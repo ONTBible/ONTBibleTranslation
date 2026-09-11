@@ -14,7 +14,7 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 1689 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
 | `CLAUDE.md` | 1783 | À trancher par l'auteur : ce document ne dit rien du het final, et c'est |
 | `SYNCHRONISATION.md` | 3176 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
-| `SYNCHRONISATION.md` | 6123 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
+| `SYNCHRONISATION.md` | 6341 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 74 | …m sans en promettre la fiche. ==À confirmer par l'auteur== — c'est le premier cas du corpus où u… |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 76 | …Elohim ==celui qui assigne==. ==À confirmer par l'auteur== : c'est le premier emploi de `ʾelohim… |
 | `brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 474 | ==Candidats intraduisibles, à trancher par l'auteur.== ==Le construit `basar ʾechad`== d'abord :… |
@@ -223,7 +223,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - *Igeret ha-Ivrim* — Lettre aux Hébreux
 - *Machazeh Yohanan* — Apocalypse
 
-## Les 181 leçons du journal
+## Les 193 leçons du journal
 
 *Dans `SYNCHRONISATION.md`, et portées à l'identique dans les trois dépôts.*
 
@@ -362,6 +362,18 @@ se découvre pas le jour où l'ordre de lecture changera.
 - La même forme, quatre fois dans la journée — et trois sont déjà écrites
 - Ce que ça change pour chaque dépôt
 - 8 septembre 2026 — une PR peut porter une condition que sa branche ne connaît pas
+- Le checkout qui choisit sa branche tout seul
+- Ce qu'une ligne absente coûte de plus qu'une ligne fausse
+- La garde de concurrence qui ne pouvait pas garder
+- Le filtre qui n'a vu que la bonne nouvelle
+- Le journal a failli se faire écraser par la fin de son propre fichier
+- Ce que la promotion ne fait pas, contrairement à ce que son nom dit
+- Le site avait le même défaut, trois fois — et l'a trouvé parce qu'on l'a nommé
+- Et la même journée leur avait déjà appris la version haute
+- Un compte de titres conservé ne dit rien de leur structure
+- Mais la convention qu'on invoquait pour le corriger n'existe pas
+- Ce que ça change pour chaque dépôt
+- La règle
 - Ce que ça change pour chaque dépôt
 - 9 septembre 2026 — les chuqqot doivent paraître sans build, et se signaler
 - 9 septembre 2026 — une glose qui enjambe un blanc avale ce qui la suit
