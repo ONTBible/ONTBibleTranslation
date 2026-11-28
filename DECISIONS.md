@@ -222,7 +222,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - *Igeret ha-Ivrim* — Lettre aux Hébreux
 - *Machazeh Yohanan* — Apocalypse
 
-## Les 180 leçons du journal
+## Les 181 leçons du journal
 
 *Dans `SYNCHRONISATION.md`, et portées à l'identique dans les trois dépôts.*
 
@@ -406,6 +406,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Le trou, et il est dans la règle elle-même
 - Ce que j'ai déjà corrigé, et qui ne suffit pas
 - Les trois sorties, et aucune n'est évidente
+- 28 novembre 2026 — un veilleur qui rougit toutes les six heures, et muet
 
 ---
 
