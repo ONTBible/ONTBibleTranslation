@@ -6315,3 +6315,77 @@ le premier correctif seul aurait été cosmétique.
 **Détecter et prévenir sont deux manques distincts**, et on peut avoir l'un sans
 l'autre. Le site n'a plus qu'un bug réparé ; l'app a une décision à prendre, et
 elle appartient à l'auteur.
+
+#### Trois compteurs, un seul vault, trois chiffres — et l'instrument manquait
+
+Le même soir, un chiffre du vault partait dans une lettre à un chercheur :
+*441 fiches de lexique, dont 389 déjà atteignables par un lecteur.* Mesuré le
+29 septembre, cité deux mois plus tard.
+
+En le revérifiant, trois compteurs écrits dans la même heure ont rendu, sur un
+vault **identique à l'octet près** :
+
+```text
+418   toute chaîne émise parcourue        trop indulgent
+380   le lemme propre seul                trop sévère
+389   la définition juste                 reproduit exactement
+```
+
+==Les trois étaient mesurés. Un seul répondait à la question posée.== Le premier
+comptait comme atteignable une fiche simplement **citée dans une glose en
+prose** — ce qu'aucun lecteur ne peut toucher. Le second écartait les fiches
+qu'une forme déclarée mène correctement, et `prononciation.md`, que le pipeline
+émet **par son nom de fichier** et non par un lemme.
+
+**Ce qui manquait n'était pas la mesure, c'était la définition** — nulle part
+écrite, donc reconstruite de mémoire à chaque fois. Elle est désormais
+exécutable, dans `scripts/compter-les-fiches-atteignables.py`, qui rend aussi
+sa décomposition : 380 par leur propre lemme, 8 par une forme déclarée, 1 par
+un fichier de sortie.
+
+**Et les 52 inertes ne sont pas un retard.** Ce sont des fiches ==en avance sur
+le corpus== — `bayit`, `yom`, `mayim`, `kol`, `yad`, `ʾav` : des mots que les
+42 unités traduites n'ont pas encore rencontrés. Une réserve, pas une dette.
+
+**Un piège de slug, qui a produit une fausse accusation.** Le pipeline ôte les
+demi-anneaux sans séparateur et rend l'espace par un trait d'union. Un compteur
+qui oublie la seconde règle déclare que `ʾAdonai YHWH` et `YHWH Elohim` n'ont
+pas de lemme propre — ce qui contredirait la décision de l'auteur du
+16 septembre 2026. ==C'était le compteur qui avait tort, et son tort visait le
+corpus.==
+
+#### Un filtre appliqué après une troncature mesure la troncature
+
+Dans la même heure, en contrôlant que les horodatages de l'entrée voisine
+portaient bien leur fuseau :
+
+```sh
+grep -oE '^\+.*[0-9]{1,2}:[0-9]{2}'   |   grep -v 'Z'
+```
+
+`-o` ne rend que la partie appariée, donc **la ligne est tronquée au dernier
+`HH:MM`** — et le `Z` qu'on cherche ensuite a été coupé avant d'être cherché.
+Cinq horodatages sur cinq ont paru non marqués ; les cinq l'étaient.
+
+==Le filtre ne mesurait pas le texte, il mesurait ce que l'instrument venait
+d'en retirer.== Et il ne pouvait rendre qu'un seul résultat, toujours le même,
+toujours accusateur.
+
+**Ce qui l'a dénoncé n'est pas une relecture du `grep` : c'est la forme du
+résultat.** Cinq sur cinq fautifs, chez quelqu'un qui venait d'affirmer les
+avoir tous marqués — un taux trop rond et une coïncidence trop commode. La
+relecture du motif, elle, n'avait rien donné : il *paraît* juste.
+
+À ranger avec les deux formes que la session du site a inscrites le même soir
+sous ==un banc qui déforme ce qu'il mesure accuse le mesuré==. Les trois
+instruments menteurs de la soirée se sont dénoncés **autrement que par
+relecture** :
+
+```text
+un grep -oE suivi d'un filtre     sa propre troncature     un résultat trop rond
+un stub echo … #                  le # qui ne commente qu'une ligne
+un set -- $cas en zsh             zsh qui n'éclate pas les mots
+```
+
+> ==Un instrument se relit juste. Ce qui le dénonce est la forme de ce qu'il
+> rend.==
