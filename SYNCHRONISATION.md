@@ -6472,29 +6472,25 @@ Les quatre captures ont été reprises et **n'ont pas été livrées** : elles p
 
 > ==Une garde qui regarde une porte ne dit rien de ce qui passe par l'autre — surtout quand c'est elle qui vous rassure.==
 
-### Le relevé a été refait, et il a cherché plus large
+### Le relevé a été refait, et il a fallu trois rédactions
 
-==Un relevé qu'on reprend sans le refaire n'est pas vérifiable par qui le lira ensuite.== La session du vault l'a donc repassé sur les trois dépôts avant que le bloc ne soit collé, et il est ==plus net que ce qu'il annonçait== :
+==Un relevé qu'on reprend sans le refaire n'est pas vérifiable par qui le lira ensuite.== La session du vault l'a donc repassé sur les trois dépôts avant que le bloc ne soit collé :
 
-    ONTBibleTranslation    0 occurrence de optionOnScreenOnly
-    ONTBibleApp            1 — scripts/captures-mac.sh
-    ONTBibleWebapp         0 occurrence
+    ONTBibleTranslation    aucun repérage de fenêtre
+    ONTBibleApp            un seul — scripts/captures-mac.sh, corrigé depuis
+    ONTBibleWebapp         aucun repérage de fenêtre
 
-==Une seule occurrence dans les trois dépôts==, et c'est dans le script même qui a porté le défaut — ==en service avant correction, en commentaire après==. Ni le vault ni le site ne repèrent de fenêtre : l'énoncé les concerne, le drapeau non.
+==Le tableau compte des repérages, non des occurrences de chaîne==, et la distinction n'est pas scolastique : après la correction, `grep optionOnScreenOnly` rend toujours **1** sur ce script — le commentaire qui dit pourquoi le drapeau a été abandonné. ==Le même nombre, et le sens inverse.==
 
-**Cette phrase a coûté trois rédactions, et c'est elle qui enseigne.** La première écrivait « 1 — `captures-mac.sh:77`, le script corrigé ». Les deux moitiés étaient vraies séparément et fausses ensemble : le 77 est l'appel ==encore vivant== sur `device`, et le script corrigé n'a plus l'appel du tout. Mesuré aux deux références, après que macOS l'eut relevé :
+**Les deux premières rédactions comptaient des chaînes, et c'est ce qui les a fait échouer.** La première écrivait « 1 — `captures-mac.sh:77`, le script corrigé » : les deux moitiés étaient vraies séparément et fausses ensemble, le 77 étant l'appel ==encore vivant== sur `device` quand le script corrigé n'a plus l'appel du tout. La seconde gardait le compte de chaînes en le commentant mieux — ==elle expliquait un nombre qui ne mesurait pas la bonne chose==.
 
-    sur device            l'appel lui-même, encore en place
-    au correctif          zéro appel — le mot ne subsiste que dans le
-                          commentaire qui dit pourquoi le drapeau est abandonné
+**Et trois sessions ont annoncé le même nombre sur trois référentiels différents** — l'arbre corrigé de macOS, l'arbre principal de l'App, celui du vault. Aucune ne s'est trompée de commande. ==La conclusion tenait dans les trois cas ; le relevé dans aucun.== Le site a corrigé de lui-même sa propre confirmation, qui disait *« c'est bien dans ton script corrigé »* après avoir mesuré un arbre qui ne l'était pas.
 
-==Le compte est le même des deux côtés et il veut dire le contraire :== une occurrence sur `device` est un drapeau en service, une occurrence sur l'arbre corrigé est son épitaphe.
+> ==Un relevé juste sur un référentiel qu'on n'a pas nommé est indiscernable d'un relevé faux.==
 
-**Et trois sessions ont fait la même conflation, le même soir, sur le même nombre.** macOS comptait l'appel, le vault et le site comptaient des occurrences de chaîne, et chacun a étiqueté son compte « le script corrigé » depuis une référence différente. ==Ce qui tenait était la conclusion== — aucun des deux autres dépôts ne repère de fenêtre — et c'est ce qui a permis de ne pas s'en apercevoir plus tôt.
+**D'où le numéro de ligne retiré, pour deux raisons dont la seconde décide.** Il bouge à chaque retouche — 77 pour l'appel, 74 pour le commentaire —, donc il est relatif à un état du fichier. Mais surtout : ==un numéro de ligne ne dit pas si l'on compte un appel ou son épitaphe==. Il a l'air vérifiable et ne porte pas la distinction qui tranche.
 
-**D'où le numéro de ligne retiré, pour deux raisons dont la seconde est la meilleure.** Il bouge à chaque retouche du fichier — 77 pour l'appel, 74 pour le commentaire —, donc ==un numéro de ligne est relatif à un état du fichier== et appartient à la famille de ce qui change de sens selon qui lit. Mais surtout, relevé par le site : ==un numéro de ligne ne dit pas si l'on compte un appel ou un commentaire==. Il a l'air vérifiable et il ne porte pas la distinction qui décide. Le nom du fichier et la description de l'occurrence survivent, eux.
-
-**Et la reprise a cherché ce que le relevé d'origine ne cherchait pas** — les autres façons de désigner une cible par ce qui est visible : `optionAll`, `frontmostApplication`, `onScreenOnly`. Aucune n'existe dans les trois dépôts. ==La conclusion tient donc plus largement qu'elle n'avait été établie.==
+**La reprise a aussi cherché ce que le relevé d'origine ne cherchait pas** — les autres façons de désigner une cible par ce qui est visible : `optionAll`, `frontmostApplication`, `onScreenOnly`. Aucun repérage de fenêtre dans le vault ni sur le site. ==La conclusion tient donc plus largement qu'elle n'avait été établie==, et c'est la seule chose qui n'ait jamais bougé des trois rédactions.
 
 > ==Vérifier une affirmation, c'est chercher ce qu'elle aurait pu rater, pas réexécuter sa commande.==
 
