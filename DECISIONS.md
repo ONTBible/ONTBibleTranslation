@@ -412,7 +412,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Une vitrine dépendait de l'écran que l'auteur regardait
 - Ce que ça change pour les voisins
 - Et une capture fraîche à la date, périmée au contenu
-- Contrôlé à la réception, par la session du vault
+- Le relevé a été refait, et il a cherché plus large
 
 ---
 

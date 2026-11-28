@@ -6472,12 +6472,18 @@ Les quatre captures ont été reprises et **n'ont pas été livrées** : elles p
 
 > ==Une garde qui regarde une porte ne dit rien de ce qui passe par l'autre — surtout quand c'est elle qui vous rassure.==
 
-### Contrôlé à la réception, par la session du vault
+### Le relevé a été refait, et il a cherché plus large
 
-Le relevé qui engage ce dépôt a été refait avant de coller le bloc, et il est ==plus net que ce qu'il annonce== :
+==Un relevé qu'on reprend sans le refaire n'est pas vérifiable par qui le lira ensuite.== La session du vault l'a donc repassé sur les trois dépôts avant que le bloc ne soit collé, et il est ==plus net que ce qu'il annonçait== :
 
-    ONTBibleTranslation    0 occurrence
+    ONTBibleTranslation    0 occurrence de optionOnScreenOnly
     ONTBibleApp            1 — scripts/captures-mac.sh:77, le script corrigé
     ONTBibleWebapp         0 occurrence
 
-==Une seule occurrence dans les trois dépôts==, et c'est bien celle de macOS. Le vault ne repère aucune fenêtre, donc l'énoncé le concerne et le drapeau non.
+==Une seule occurrence dans les trois dépôts.== Ni le vault ni le site ne repèrent de fenêtre : l'énoncé les concerne, le drapeau non.
+
+**Et la reprise a cherché ce que le relevé d'origine ne cherchait pas** — les autres façons de désigner une cible par ce qui est visible : `optionAll`, `frontmostApplication`, `onScreenOnly`. Aucune n'existe dans les trois dépôts. ==La conclusion tient donc plus largement qu'elle n'avait été établie.==
+
+> ==Vérifier une affirmation, c'est chercher ce qu'elle aurait pu rater, pas réexécuter sa commande.==
+
+La formule est de macOS, qui l'a tirée de ce contrôle-ci : il n'avait cherché que son propre drapeau, et c'est la moitié du geste.
