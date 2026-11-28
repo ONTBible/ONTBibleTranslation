@@ -406,7 +406,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Le trou, et il est dans la règle elle-même
 - Ce que j'ai déjà corrigé, et qui ne suffit pas
 - Les trois sorties, et aucune n'est évidente
-- 28 novembre 2026 — le site servait sans pouvoir être redéployé
+- 28 novembre 2026 — un veilleur qui rougit toutes les six heures, et muet
 
 ---
 
