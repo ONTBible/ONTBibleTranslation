@@ -56,6 +56,54 @@ information, et il se voit.
 
 ---
 
+## #142 · Verser l'instrument qui compte les fiches atteignables
+
+    ouverte le   28 novembre 2026, par le vault
+    vers         main
+    état         ouverte
+
+**Pourquoi.** Un chiffre du vault partait dans une lettre à un chercheur —
+*441 fiches de lexique, dont 389 déjà atteignables par un lecteur*, mesuré le
+29 septembre et cité deux mois plus tard. En le revérifiant, ==trois compteurs
+écrits dans la même heure ont rendu trois chiffres== sur un vault identique à
+l'octet près :
+
+    418   toute chaîne émise parcourue      trop indulgent
+    380   le lemme propre seul              trop sévère
+    389   la définition juste               reproduit exactement
+
+Les trois étaient mesurés ; un seul répondait à la question posée. ==Ce qui
+manquait n'était pas la mesure, c'était la définition== — nulle part écrite,
+donc reconstruite de mémoire à chaque fois.
+
+**Ce que ça engage.** Rien chez les voisins : le script lit `dist/` sans
+l'écrire, et accepte `--dist` pour ne pas dépendre de l'arbre de l'app. Il sert
+à qui cite ce chiffre — la lettre à Ran HaCohen, la page « Le pourquoi » du
+site, et toute fiche App Store qui annoncerait un compte de lexique.
+
+Pour le vault lui-même, il nomme une population qu'on n'avait pas : ==les 52
+fiches inertes sont en avance sur le corpus==, non en retard — `bayit`, `yom`,
+`mayim`, `kol`, `yad`, `ʾav`, des mots que les 42 unités traduites n'ont pas
+encore rencontrés.
+
+**Pour la relire.** Le script est éprouvé sur un cas dont on connaît la
+réponse — le `dist/` de `origin/main`, qui doit rendre 389 — et il rend aussi
+sa décomposition, qu'aucune mesure antérieure ne donnait : 380 par leur propre
+lemme, 8 par une forme déclarée, 1 par un fichier de sortie.
+
+Son docstring porte les deux mauvais compteurs et la raison de leur tort, pour
+qu'on ne les réécrive pas. Et un piège de slug y est inscrit : le pipeline rend
+l'espace par un trait d'union, et un compteur qui l'oublie ==accuse le corpus==
+de n'avoir pas de lemme propre pour `ʾAdonai YHWH` et `YHWH Elohim`, contre la
+décision de l'auteur du 16 septembre 2026.
+
+L'entrée de journal qui l'accompagne porte en outre la leçon du contrôle qui
+m'a trompé le même soir : ==un filtre appliqué après une troncature mesure la
+troncature==. `grep -oE` ne rend que la partie appariée, donc le `Z` d'un
+horodatage était coupé avant d'être cherché — cinq sur cinq déclarés fautifs,
+les cinq étaient justes. ==Ce qui l'a dénoncé est la forme du résultat, pas la
+relecture du motif.==
+
 ## #135 · La garde contre un biais est elle-même un biais
 
     ouverte le   30 septembre 2026, par la manageuse
