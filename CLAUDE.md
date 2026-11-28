@@ -53,6 +53,28 @@
 > deux sessions ont rougi là-dessus le 18 septembre 2026, et le premier
 > diagnostic — « une ligne datée » — était trop étroit : il couvrait les trois
 > cas par coïncidence et laissait dehors le plus fréquent.
+>
+> **Et il n'est pas seul : `passages/` se réengendre aussi.** `knowledge/decouper.py`
+> partage les sections du journal en passages dérivés, et la CI vérifie qu'ils
+> disent encore ce que leur source dit. **Ce n'est pas une ligne datée qui le
+> périme, c'est une longueur** : une section qui franchit le seuil de partage
+> réclame soudain un passage de plus, qui n'existe pas.
+>
+> Le mode d'échec est donc *épisodique*, et c'est ce qui le rend difficile à
+> attribuer plutôt que l'inverse — une entrée plus courte n'aurait rien produit.
+> Relevé le 28 novembre 2026 sur la PR #125, qui a rougi en réclamant deux
+> passages absents **de `main` aussi** : la mesure ne séparait rien tant qu'on
+> regardait les fichiers. Elle a tranché en construisant les deux états —
+> `origin/main` rendait 67 passages et aucun absent, la branche 69 dont deux
+> manquants.
+>
+>     python3 knowledge/decouper.py --verifier    ce qui manque, sans rien écrire
+>     python3 knowledge/decouper.py               réengendre
+>
+> **La règle est celle de `DECISIONS.md`, et elle vaut pour les deux :** un
+> artefact engendré ne se corrige pas à la main et ne se fusionne pas à la main.
+> Tout conflit sur l'un des deux est faux — on réengendre, on commite, on ne
+> lit pas le diff pour choisir un côté.
 
 ---
 
