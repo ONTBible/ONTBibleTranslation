@@ -56,6 +56,44 @@ information, et il se voit.
 
 ---
 
+## #145 · Porter l'entrée de macOS du 28 novembre
+
+    ouverte le   28 novembre 2026, par le vault
+    vers         main
+    état         ouverte
+
+**Pourquoi.** Entrée de tronc commun écrite par la session macOS dans
+l'exemplaire de l'App, et transmise au vault ==par message plutôt que déposée
+dans son arbre== — la règle de concertation le demande quand une session
+travaille dans le dossier visé. Les trois exemplaires du journal doivent
+concorder.
+
+Elle porte un défaut qui ne concerne le vault ==que par son énoncé== :
+`captures-mac.sh` repérait sa fenêtre par `.optionOnScreenOnly`, qui ne rend
+que l'espace courant, et échouait dès que l'auteur passait sur un autre Space.
+==La capture, elle, atteignait la fenêtre sans rien demander== — la panne était
+dans l'instrument qui cherche, pas dans celui qui fait.
+
+**Ce que ça engage.** Rien de direct, et c'est vérifié plutôt que repris : le
+relevé de macOS a été refait à la réception, et il est plus net que ce qu'il
+annonçait.
+
+    ONTBibleTranslation    0 occurrence de optionOnScreenOnly
+    ONTBibleApp            1 — scripts/captures-mac.sh:77, le script corrigé
+    ONTBibleWebapp         0 occurrence
+
+==Une seule occurrence dans les trois dépôts.== Le vault ne repère aucune
+fenêtre, donc le drapeau ne le touche pas. ==Ce qui traverse est l'énoncé== :
+tout outil qui désigne sa cible par ce qui est visible — fenêtre au premier
+plan, onglet actif, appareil « connecté » — hérite de ce que l'auteur fait de
+son écran, et ne le dit jamais.
+
+**Pour la relire.** Le bloc est collé ==tel que macOS l'a écrit==, sans
+reformulation, et une seule section est ajoutée en fin : le contrôle fait à la
+réception, avec ses trois chiffres. ==Un relevé qu'on reprend sans le refaire
+n'est pas vérifiable par qui le lira ensuite==, et c'est la règle dans les deux
+sens.
+
 ## #142 · Verser l'instrument qui compte les fiches atteignables
 
     ouverte le   28 novembre 2026, par le vault

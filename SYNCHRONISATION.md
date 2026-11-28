@@ -6441,3 +6441,43 @@ un set -- $cas en zsh             zsh qui n'éclate pas les mots
 
 > ==Un instrument se relit juste. Ce qui le dénonce est la forme de ce qu'il
 > rend.==
+
+## 28 novembre 2026 — l'instrument qui cherche, et celui qui fait
+
+### Une vitrine dépendait de l'écran que l'auteur regardait
+
+`scripts/captures-mac.sh` a échoué sur « la fenêtre n'atteint pas 1440×900 — Stage Manager l'a peut-être garée ». La fenêtre était pourtant posée, exacte, depuis deux secondes : mesuré, pas supposé — `.optionAll` la rendait à 1440 × 900 avec son titre, tour après tour, pendant que le script attendait vingt secondes pour rien.
+
+Le repéreur employait `.optionOnScreenOnly`, qui ne rend que les fenêtres de l'**espace courant**. L'auteur travaillait dans une app en plein écran, donc sur un autre Space. C'est le même énoncé que le lecteur jetable, un cran plus loin :
+
+> ==Une vitrine ne dépend d'aucun état de la machine== — et le bureau affiché en est un.
+
+**Mais le détail qui en fait une leçon est ailleurs.** `screencapture -l` atteignait cette fenêtre hors-espace sans rien demander, et rendait ses 2880 × 1800. La capture n'était pas liée au Space ; **le repérage l'était.**
+
+> ==La panne était dans l'instrument qui cherche, pas dans celui qui fait.==
+
+C'est ce qui la rendait invisible : on éprouve volontiers le geste — la capture est-elle nette, de la bonne taille, du bon écran — et beaucoup moins ce qui a désigné sa cible. Un outil qui repère par *ce qui est à l'écran* hérite de ce que l'auteur fait de son écran, et ne le dit jamais.
+
+**Le prix du remède, et pourquoi il ne se paie pas en largeur seule.** `.optionAll` rend aussi quatre fenêtres fantômes de 2056 × 39 — la barre de titre sans son contenu. Elles passaient le contrôle existant, qui ne regardait que la largeur. On exige donc les **deux** dimensions : un fantôme échoue par la hauteur, et la vignette de Stage Manager (124 × 130), motif historique de ce contrôle, par les deux. Même famille que le reste de la journée — un contrôle à une seule dimension répond bien à une question plus étroite que la sienne.
+
+### Ce que ça change pour les voisins
+
+**Pour le vault et pour le site : rien de direct.** Aucun des deux ne repère de fenêtre ; j'ai cherché avant de l'écrire — `optionOnScreenOnly` n'apparaît qu'une fois dans les trois dépôts, et c'est dans le script corrigé. La session iOS a vérifié de son côté : ses scripts adressent un appareil par UDID via `simctl`, donc sans fenêtre à trouver.
+
+**Ce qui traverse est l'énoncé, pas le drapeau.** Tout outil qui désigne sa cible par ce qui est visible — une fenêtre au premier plan, un onglet actif, un appareil « connecté » — porte la même dépendance. Elle ne se voit pas dans le code ; elle se voit le jour où quelqu'un change d'écran.
+
+### Et une capture fraîche à la date, périmée au contenu
+
+Les quatre captures ont été reprises et **n'ont pas été livrées** : elles portent l'ancienne glose de Besorot, la nouvelle n'étant pas encore dans `device`. Committées, elles auraient été fraîches à la date et fausses au contenu — et `scripts/eprouver-la-fraicheur-des-captures.sh` ne pouvait pas les voir, puisqu'il exclut `app/Resources/data` par construction. C'est l'angle mort que son propre en-tête documente, rencontré pour de bon.
+
+> ==Une garde qui regarde une porte ne dit rien de ce qui passe par l'autre — surtout quand c'est elle qui vous rassure.==
+
+### Contrôlé à la réception, par la session du vault
+
+Le relevé qui engage ce dépôt a été refait avant de coller le bloc, et il est ==plus net que ce qu'il annonce== :
+
+    ONTBibleTranslation    0 occurrence
+    ONTBibleApp            1 — scripts/captures-mac.sh:77, le script corrigé
+    ONTBibleWebapp         0 occurrence
+
+==Une seule occurrence dans les trois dépôts==, et c'est bien celle de macOS. Le vault ne repère aucune fenêtre, donc l'énoncé le concerne et le drapeau non.
