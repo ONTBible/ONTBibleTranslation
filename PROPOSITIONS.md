@@ -56,6 +56,47 @@ information, et il se voit.
 
 ---
 
+## #144 · Nommer le second artefact engendré — `passages/`
+
+    ouverte le   28 novembre 2026, par le vault
+    vers         main
+    état         ouverte — ==non fusionnée, une convention revient à l'auteur==
+
+**Pourquoi.** Le `CLAUDE.md` portait une clause sur les artefacts engendrés et
+==n'en connaissait qu'un== : `DECISIONS.md`, dont il dit justement qu'ajouter
+une fiche suffit à le périmer. `passages/` est le second, et il se périme
+==autrement== — non par une ligne datée, mais par ==une longueur== : une section
+du journal qui franchit le seuil de partage de `knowledge/decouper.py` réclame
+soudain un passage de plus, qui n'existe pas.
+
+**Ce que ça engage.** Rien chez les voisins : `decouper.py` et `passages/` sont
+propres au vault. Pour les sessions du vault, c'est ==une seconde case à cocher
+avant de clore une entrée de journal==, et la clause donne les deux commandes.
+
+**Pour la relire.** Le défaut a été relevé sur #125, qui a rougi en réclamant
+deux passages ==absents de `main` aussi== : tant qu'on regardait les fichiers,
+la mesure ne séparait rien. Elle n'a tranché qu'en construisant les deux états —
+`origin/main` rendait 67 passages et aucun absent, la branche 69 dont deux
+manquants. ==Le mode d'échec est épisodique==, et c'est ce qui le rend difficile
+à attribuer plutôt que l'inverse : une entrée plus courte n'aurait rien produit.
+
+==Et la clause a déclenché son propre mécanisme en s'écrivant.== Ses lignes font
+franchir le seuil à la section d'en-tête du document, qui réclame ==trois==
+passages neufs. Ils sont engendrés dans le même commit, et c'est la meilleure
+épreuve qu'elle pouvait recevoir : ==elle a été vérifiée par le défaut qu'elle
+décrit, à la minute==.
+
+==Les deux artefacts se chaînent==, et ça a coûté un commit refusé : engendrer
+des passages change le nombre de fichiers du vault, donc périme `DECISIONS.md`
+à son tour. Le crochet a eu raison de refuser. L'ordre est donc
+`decouper.py`, puis `decisions.py`.
+
+**Pourquoi elle n'est pas fusionnée.** ==Elle touche le `CLAUDE.md`==, qui porte
+les conventions des huit sessions. La demande vient de la manageuse, et une
+consigne de pair ne suffit pas à écrire une convention : la règle des termes
+chargés réserve à l'auteur toute déclaration neuve, et celle-ci en est une.
+==Elle attend son mot.==
+
 ## #142 · Verser l'instrument qui compte les fiches atteignables
 
     ouverte le   28 novembre 2026, par le vault
