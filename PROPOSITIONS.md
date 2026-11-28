@@ -56,6 +56,69 @@ information, et il se voit.
 
 ---
 
+## #143 · Relire le recueil des chuqqot à la lumière des deux neuves
+
+    ouverte le   28 novembre 2026, par le vault
+    vers         main
+    état         ouverte
+
+**Pourquoi.** La feuille d'introduction du recueil pose que ==quand une chuqqah
+est écrite, on relit tout le recueil à sa lumière==, sur cinq critères et en
+consignant ce que la relecture a changé. Deux chuqqot ont été insérées le
+26 septembre 2026, en onzième et douzième rang. ==La relecture n'avait pas été
+faite== : un `grep` sur les références de rang l'avait remplacée, ce qui est
+plus étroit que les critères — et c'est la session qui l'avait substitué qui l'a
+dit.
+
+Elle est faite ici. ==Dix des treize chuqqot ont été lues en entier== ; pour
+*la-force*, *on-ne-recoit* et *savoir*, seuls les notes, les énoncés et les
+passages désignés par les contrôles l'ont été, et les deux dernières ==ne
+reçoivent donc pas de note de relecture==, qui serait une certification fausse.
+
+**Ce que la relecture a trouvé.**
+
+- ==un renvoi mort, portant deux fautes dans une seule parenthèse== — les quatre
+  modes nommaient la chuqqah des **malʾakhim** « la deuxième » quand elle est la
+  quatrième, et citaient `les-malakhim-nont-pas-dolam.md`, un fichier qui n'a
+  jamais existé. C'est la clause de la feuille d'introduction en acte : *un
+  récit se nomme par identifiant, jamais par rang* — ici les deux ont lâché ;
+- ==quatre notes périmées==, qui demandaient à l'auteur des arbitrages qu'il a
+  rendus depuis : *tevel*, *nistar*, *seter*, *shamayim* et *maqom* sont
+  déclarés, la fiche de **lev** est écrite, la passe de **davaq** a atteint
+  `bereshit-2.md` et `bereshit-19.md`. ==Une note qui réclame une décision déjà
+  prise fait croire que la convention est plus ouverte qu'elle ne l'est== ;
+- ==une redite dont les renvois divergeaient==. La définition du **kli** est
+  reprise dans sept des treize, et trois chuqqot nommaient trois lieux
+  différents comme sa source. La table de la feuille d'introduction désigne la
+  neuvième ; les renvois y pointent désormais. ==C'est un alignement sur la
+  table, non un arbitrage neuf== — si l'auteur veut un autre lieu, c'est une
+  ligne ;
+- ==la relecture ne se consignait pas==. Deux chuqqot sur treize portaient une
+  note datée. La feuille d'introduction dit ce que ça vaut : *une relecture
+  qu'on ne peut pas dater vaut une relecture qu'on n'a pas faite*. Neuf
+  consignations sont écrites ici, ==y compris dans les deux neuves==, qui
+  obligeaient à relire le recueil sans avoir déclaré l'avoir relu ;
+- ==et rien sur les deux premiers critères==, ce qui est un résultat : aucune
+  contradiction entre les neuves et les onze, et les convergences qui existent
+  étaient déjà déclarées par les chuqqot elles-mêmes.
+
+**Ce que ça engage.** Rien chez les voisins : `dist/chuqqot.json` est émis et
+porte ==zéro entrée==, mesuré. Les chuqqot ne voyagent donc pas, aucun lecteur
+ne les touche, et le balisage vieilli qu'elles portent est ==une dette
+d'écriture et non un défaut en production==. Trois occurrences ont quand même
+été reprises là où le corps ==emploie== le mot — *lev* deux fois et *ʾadamah*
+une fois, tous deux déclarés depuis ; les mentions du type *« le mot *shamayim*
+»* sont laissées en italique et signalées, ==le §2.5 ne tranchant pas le
+balisage des mentions==.
+
+**Pour la relire.** Le journal du 28 novembre reçoit une troisième
+sous-section, demandée parce que ==trois sessions ont rapporté le même fait ce
+soir== : un instrument faux ne se dénonce que par la forme de ce qu'il rend,
+jamais par la relecture de son motif. Le vault en a produit quatre dans la
+soirée, et les quatre ont été rattrapés sur l'invraisemblance du résultat —
+trente trop rond, cinq sur cinq trop commode, 418 au lieu de 389 sur un vault
+inchangé.
+
 ## #142 · Verser l'instrument qui compte les fiches atteignables
 
     ouverte le   28 novembre 2026, par le vault

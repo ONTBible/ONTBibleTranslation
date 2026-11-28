@@ -226,6 +226,8 @@ au lieu de compter 421==.
   n'a pas d'entrée dans `lexique/` : il y est donc écrit ==nu==, sans `[[…]]`,
   plutôt que touchable vers rien. ==À écrire.==*
 
+- *==Relue le 28 novembre 2026==, à la lumière de la onzième et de la douzième — *le-desordre-est-une-distorsion* et *le-shalom-est-une-restitution*, insérées le 26 septembre et qui obligeaient à relire tout le recueil. ==Elle obligeait à relire le recueil et ne l'avait pas déclaré==, comme la douzième. Rien de son fond n'a bougé à la relecture : aucune des onze ne la contredit, et les deux reprises par l'autre bout sont déjà déclarées — ==la deuxième porte le **maqom** dont le *sar* imite la tenue==, et la douzième tire d'elle sa première phrase. ==Le seul manque était la consignation==, et la feuille d'introduction dit ce qu'elle vaut : une relecture qu'on ne peut pas dater vaut une relecture qu'on n'a pas faite.*
+
 ### Ce que la chuqqah engage dans le corpus
 
 - *Bereshit* 1:4-5 (brouillon) — *badal*, et les ténèbres qui reçoivent un nom

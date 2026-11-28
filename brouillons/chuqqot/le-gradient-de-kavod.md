@@ -178,9 +178,13 @@ textes qui comptent se trompent sur ce qu'ils ont vu.
 
 - *==Elle est en partie déjà dans le document de référence.== Le §6 a été réécrit le 30 août sur cette même matière, et il porte le gradient, l'homologie du *raqia* et du *parokhet*, et le refus de compter. La chuqqah ne le redit pas pour le plaisir : le §6 s'adresse ==au traducteur== et dit ce qu'il faut rendre ; celle-ci s'adresse ==au lecteur== et dit pourquoi. ==À trancher par l'auteur== si cette duplication doit être réduite d'un côté ou de l'autre.*
 
-- *==Trois termes travaillent ici sans être déclarés== : *raqia*, la Voûte — traduit au §3.2, donc pas un intraduisible ; *parokhet*, le voile du sanctuaire, qui n'a encore aucune occurrence dans le corpus écrit ; et *shamayim*, également traduit. ==À trancher par l'auteur== le jour où *Shemot* fera paraître le *parokhet*.*
+- *==Deux termes travaillent encore ici sans être déclarés== : *raqia*, la Voûte — traduit au §3.2, donc pas un intraduisible ; et *parokhet*, le voile du sanctuaire, qui n'a encore aucune occurrence dans le corpus écrit. ==À trancher par l'auteur== le jour où *Shemot* fera paraître le *parokhet*.*
+
+- *==Le troisième a été tranché, et cette note disait le contraire.== Elle donnait *shamayim* pour « également traduit ». Il est ==intraduisible depuis le 12 septembre 2026==, avec sa puce au §2.5 et sa fiche : le français y impose un pluriel de majesté là où l'hébreu ==n'a pas de singulier du tout==. Le corps de la chuqqah l'écrit encore en italique dans cette note ; c'est une mention du mot, non un emploi, et le cas relève du balisage des mentions que la relecture signale sans le trancher.*
 
 - *==Ce que la chuqqah laisse dehors.== La matière porte le parallèle entre le **naviʾ** et le **malʾakh**, qui fait l'objet de la cinquième chuqqah, et une application à la constitution propre de l'auteur, qui appartient à son archive personnelle. Elle porte aussi une lecture du trône et du **kavod** que le §7 réserve à l'auteur — *Yehezqel* et le Nom divin.*
+
+- *==Relue le 28 novembre 2026==, à la lumière de la onzième et de la douzième — *le-desordre-est-une-distorsion* et *le-shalom-est-une-restitution*, insérées le 26 septembre et qui obligeaient à relire tout le recueil. ==Rien du fond n'a bougé==, et une note disait le contraire de l'état des conventions : elle donnait *shamayim* pour traduit, il est intraduisible depuis le 12 septembre 2026. La douzième touche cette chuqqah sans la contredire — ==la lampe qu'elle nomme est un **kli**==, et le gradient dit pourquoi l'aptitude d'un **kli** décide de ce qu'il soutient.*
 
 ### Ce que la chuqqah engage dans le corpus
 

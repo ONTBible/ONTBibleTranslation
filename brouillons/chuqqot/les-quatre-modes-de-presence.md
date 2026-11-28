@@ -109,8 +109,8 @@ pas. Le corpus dit tantôt *« **YHWH** lui apparut »*, tantôt *« le **malʾa
 **YHWH** lui apparut »*, et il ne choisit pas. Ce n'est pas un flottement :
 ==c'est le même événement, dit une fois par sa source et une fois par son mode==.
 
-*(La deuxième chuqqah, *les-malakhim-nont-pas-dolam.md*, ne traite que de cette
-strate et donne le verset qui la formalise.)*
+*(La quatrième chuqqah, *les-malakhim-et-l-olam-prete.md*, ne traite que de
+cette strate et donne le verset qui la formalise.)*
 
 Mais ==un **ʿolam** emprunté se rend==. Et ce qui se rend n'accomplit rien qui
 dure. Il fallait donc autre chose.
@@ -277,6 +277,8 @@ ne se déduit pas de ce qui précède. ==Elle se constate.==
 - *==Les trois Shemot que cette chuqqah appelait ont reçu leur fiche== : [[Mosheh]], [[ʾEliyahu]] et le [[Sinai]]. Chacune est écrite sur ce que le corpus emploie d'eux ailleurs, et chacune déclare qu'elle sera reprise — *Shemot* et les *Melakhim* ne sont pas écrits, et le §7 réserve à l'auteur le buisson, le Nom et les Dix Paroles.*
 
 - *==Ce que la chuqqah ne nomme pas, et pourquoi.== Le §7 réserve à l'auteur le Nom divin et toute la *Berit Hadashah*, et les strates III et IV les touchent l'une et l'autre. Le texte s'en tient donc à ce que l'auteur a formulé, sans ajouter aucune désignation ni aucun renvoi que sa matière ne portait pas.*
+
+- *==Relue le 28 novembre 2026==, à la lumière de la onzième et de la douzième — *le-desordre-est-une-distorsion* et *le-shalom-est-une-restitution*, insérées le 26 septembre et qui obligeaient à relire tout le recueil. ==Un renvoi était mort et il est réparé.== Il nommait la chuqqah des **malʾakhim** « la deuxième » — elle est la quatrième — et citait un nom de fichier qui n'a jamais existé. ==Les deux fautes tenaient dans une seule parenthèse==, ce que la clause de la feuille d'introduction prédit : un récit se nomme par identifiant, jamais par rang, et ici les deux ont lâché. Rien du fond n'a bougé.*
 
 ### Ce que la chuqqah engage dans le corpus
 

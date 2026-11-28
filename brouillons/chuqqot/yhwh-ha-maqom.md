@@ -198,9 +198,11 @@ résout pas==. Toute réponse rapide ici serait une catégorie importée.
 
 - *==C'est la charnière du corpus.== La première chuqqah pose que l'**ʿolam** est un rapport de perceptibilité ; celle-ci en tire que **YHWH** n'en a aucun — non par excès de secret, mais parce qu'il est ce dans quoi tout **ʿolam** se tient. C'est de là que part la troisième, sur les quatre modes de présence.*
 
-- *==maqom n'est pas déclaré intraduisible==, et il travaille pourtant ici de bout en bout. « Lieu » en français dit un emplacement ; le **maqom** dit une ==tenue==, et la racine *qum* est celle du relèvement. ==À trancher par l'auteur== : la règle des termes chargés lui réserve toute déclaration neuve.*
+- *==Le **maqom** a été déclaré depuis, et cette note demandait qu'il le soit.== Elle posait que « Lieu » en français dit un emplacement quand le **maqom** dit une ==tenue==, et laissait la déclaration à l'auteur. Elle est faite : `**maqom**`, `**Maqom**` et `**ha-Maqom**` ont leur puce au §2.5 et leur fiche, et `**qum**` aussi — ==la racine du relèvement est désormais touchable avec le mot qu'elle fonde==. ==C'est le cœur de cette chuqqah qui est entré au glossaire==, et la note est gardée pour qu'on voie d'où la déclaration est venue.*
 
 - *==Ce que la chuqqah laisse dehors.== La matière porte une application au **kli** que l'auteur prépare et à sa propre mission. Cela appartient à son archive personnelle et n'entre pas dans le corpus. Elle porte aussi une lecture de *Ésaïe* 57:15 — il demeure dans la hauteur et avec le cœur brisé —, écartée non parce qu'elle est fausse mais parce qu'elle demande le traitement du §7 sur *Yeshayahu*, qui n'est pas écrit.*
+
+- *==Relue le 28 novembre 2026==, à la lumière de la onzième et de la douzième — *le-desordre-est-une-distorsion* et *le-shalom-est-une-restitution*, insérées le 26 septembre et qui obligeaient à relire tout le recueil. ==Rien du fond n'a bougé.== Une note a été reprise : elle réclamait la déclaration du **maqom**, qui est faite. Et la onzième s'appuie désormais sur cette chuqqah pour son second désordre — ==le *sar* qui imite **YHWH** **ha-Maqom** en se faisant un lieu== —, ce qui est une reprise par l'autre bout et n'appelle aucune correction ici.*
 
 ### Ce que la chuqqah engage dans le corpus
 
