@@ -122,7 +122,7 @@ Et la lampe est nommée, avec une précision qui change tout. *Mishlei* 20:27 :
 (נֵר) — ==44 emplois== sous `5216 a`, la lampe d'argile qu'on pose sur un
 rebord.
 
-==Une lampe ne fait pas le feu.== Elle le porte. C'est un **kli**, et la sixième
+==Une lampe ne fait pas le feu.== Elle le porte. C'est un **kli**, et la neuvième
 chuqqah dit ce qu'un **kli** est : ==ce qui est constitué pour recevoir==, et
 dont l'aptitude décide de ce qu'il peut porter. La **neshamah** — ==24 emplois==
 — a été insufflée de bouche à narines ; ==le feu ne vient pas d'elle==.
@@ -213,6 +213,8 @@ d'*Iyov* sont dans le corpus pour l'avoir fait.
 
 - *==Le Karmel est écrit nu==, sans `[[…]]` : il n'a pas de fiche dans
   `lexique/`, et un lien vers rien promet ce qu'il ne tient pas. ==À écrire.==*
+
+- *==Relue le 28 novembre 2026==, à la lumière de la onzième et de la douzième — *le-desordre-est-une-distorsion* et *le-shalom-est-une-restitution*, insérées le 26 septembre et qui obligeaient à relire tout le recueil. ==Elle obligeait à relire le recueil et ne l'avait pas déclaré.== C'est le manquement le plus net de la passe du 26 septembre : les deux chuqqot neuves demandaient aux onze autres d'être relues sans consigner l'avoir fait elles-mêmes. ==Un renvoi de celle-ci était désaligné== — elle donnait la sixième pour le lieu où est posé ce qu'un **kli** est, et la table de la feuille d'introduction désigne la neuvième ; il pointe désormais là. ==Et la définition du **kli** est reprise dans sept des treize==, avec des renvois qui envoyaient le lecteur à trois endroits différents : l'alignement sur la table est une correction, non un arbitrage neuf. ==À trancher par l'auteur== s'il veut un autre lieu — c'est une ligne.*
 
 ### Ce que la chuqqah engage dans le corpus
 

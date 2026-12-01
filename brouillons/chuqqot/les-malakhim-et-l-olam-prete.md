@@ -232,6 +232,8 @@ d'elle ne se déduit pas de ce qui précède.
 
 - *==Ce que la chuqqah laisse dehors.== La matière contient une échelle complète des êtres célestes — gardiens des nations, chiffre des peuples, ceux qui sont tombés et ce qu'ils ont cherché. Rien de tout cela n'entre ici : *Daniel* et 1 *Chanokh* ne sont pas écrits, et le *Sefar Gibbaraya* traite la chute pour lui-même. La chuqqah s'arrête où le corpus s'arrête.*
 
+- *==Relue le 28 novembre 2026==, à la lumière de la onzième et de la douzième — *le-desordre-est-une-distorsion* et *le-shalom-est-une-restitution*, insérées le 26 septembre et qui obligeaient à relire tout le recueil. ==Rien à redire, et c'est un résultat.== La chuqqah a été relue en entier : elle ne rencontre ni le désordre comme distorsion ni le **shalom** comme restitution, ses renvois par rang sont justes, et son vocabulaire est à jour des déclarations du §2.5. ==Elle est citée correctement par la quatrième== — son propre rang — depuis que le renvoi des quatre modes a été réparé.*
+
 ### Ce que la chuqqah engage dans le corpus
 
 - *Bereshit* 16 (verrouillé) — [[Hagar]] nomme **YHWH** après avoir parlé au **malʾakh**. L'oscillation y est lisible pour la première fois.

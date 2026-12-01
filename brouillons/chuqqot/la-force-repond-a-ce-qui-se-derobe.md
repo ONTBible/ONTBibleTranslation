@@ -55,11 +55,11 @@ elle ne l'a pas fait par hasard.
 *chazaq*, c'est aussi ==ce qui pèse sur vous du dehors==. La famine *chazaq* sur
 la terre (*Genèse* 41:56-57 ; 47:20) : elle est forte au sens où ==elle serre==,
 où elle ne lâche pas. Et c'est encore lui quand un mourant ==se raidit== pour
-s'asseoir sur son lit (*Genèse* 48:2), ou quand un *lev* est rendu dur et cesse
+s'asseoir sur son lit (*Genèse* 48:2), ou quand un **lev** est rendu dur et cesse
 de plier.
 
 Compte maintenant ce que ces emplois ont en commun. Une main qui retient, un mur
-qu'on rebouche, une faim qui serre, un corps qui se raidit, un *lev* qui ne
+qu'on rebouche, une faim qui serre, un corps qui se raidit, un **lev** qui ne
 cède plus. ==Chacun suppose quelque chose qui s'en va, qui cède, ou qui pousse
 en sens inverse.== Pas un seul emploi du mot ne dit une plénitude, une richesse,
 une abondance. Le français a d'autres mots pour cela, et l'hébreu aussi — mais
@@ -280,13 +280,13 @@ grand porteur de force du corpus est aussi celui que le corpus déclare le plus
 bas==.
 
 *Nombres* 12:3 : *« et l'**ʾish** [[Mosheh]] était *ʿanav* au plus haut point,
-==plus que tout **ha-ʾAdam** qui est sur la face de l'*ʾadamah*== »*. Le même
+==plus que tout **ha-ʾAdam** qui est sur la face de l'**ʾadamah**== »*. Le même
 homme tend la main sur une mer, se tient seul entre un peuple et un jugement, et
 porte quarante ans une charge que personne d'autre ne soulève.
 
 Ce n'est pas un paradoxe. C'est ==la condition==.
 
-*ʿanav* dit ==bas==, ==abaissé==. Et la cinquième chuqqah a posé ce qu'est un
+*ʿanav* dit ==bas==, ==abaissé==. Et la neuvième chuqqah a posé ce qu'est un
 **kli** : ==ce qui est apte à recevoir==, et dont l'aptitude décide de ce qui
 peut passer. Un **kli** plein de lui-même ==n'a pas de place==. Un **kli** bas
 en a.
@@ -387,6 +387,8 @@ disputé — ==bas==. Le reste demande un arbitrage que le corpus n'a pas rendu.
 - *==Ce que la chuqqah laisse dehors, et qui est la majeure partie de la matière.== L'échange déplie les neuf dons de la **Ruach** en une structure « lire / reconstruire », relit *1 Corinthiens* 13 sur la cessation des dons, et range trois catégories d'adversaires — les **Nefilim** désincarnés, les *sarim* désaxés, les **ʾanashim** de travers — vers une seconde mort entendue comme annihilation et non comme l'enfer d'Occident. ==Rien de cela n'entre ici==, et pour des raisons qui ne sont pas de goût : le §7 réserve à l'auteur les *Igerot* de Shaul et toute la question de la **tsedaqah** ; le *Machazeh Yohanan* n'est pas écrit et le §7 en interdit le traitement avant *Yehezqel*, *Daniel* et 1 *Chanokh* ; et ce que deviennent les morts est une décision qui engage le corpus entier. ==La critique de l'enfer d'Occident est juste dans son diagnostic== — elle repose sur l'âme immortelle par nature, qui est bien la catégorie grecque que le §4.7 filtre — mais une chuqqah ne se bâtit pas sur ce qu'elle réfute, et l'ONT affirme sans polémiquer (§10).*
 
 - *==Et une application personnelle a été laissée dehors==, comme dans les chuqqot précédentes : la matière se referme sur la formation que l'auteur prépare. Cela appartient à son archive et n'entre pas dans le corpus.*
+
+- *==Relue le 28 novembre 2026==, à la lumière de la onzième et de la douzième — *le-desordre-est-une-distorsion* et *le-shalom-est-une-restitution*, insérées le 26 septembre et qui obligeaient à relire tout le recueil. ==Lecture partielle, et il faut le dire.== Cette chuqqah n'a pas été relue en entier : seuls ses renvois, ses notes et les passages que les contrôles désignaient l'ont été. ==Trois corrections y ont été portées== — un renvoi sur le **kli** aligné sur la neuvième, et *lev* et *ʾadamah* passés au gras là où le corps les emploie, les deux étant déclarés depuis. ==Une relecture entière reste due==, et cette note existe pour qu'on ne la croie pas faite.*
 
 ### Ce que la chuqqah engage dans le corpus
 

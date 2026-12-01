@@ -6441,3 +6441,46 @@ un set -- $cas en zsh             zsh qui n'éclate pas les mots
 
 > ==Un instrument se relit juste. Ce qui le dénonce est la forme de ce qu'il
 > rend.==
+
+#### Un nombre invraisemblable est la seule alarme qu'un instrument faux déclenche
+
+==Trois sessions ont rapporté le même fait ce soir==, chacune sur son terrain et
+sans se lire : le site sur ses workflows, l'app sur ses veilles, le vault sur
+ses comptages. Il mérite donc sa place ici plutôt que dans l'une des trois.
+
+Le vault a produit **quatre** instruments faux en une soirée. Les voici avec ce
+qu'ils mesuraient réellement :
+
+```text
+un grep -oE suivi d'un filtre     sa propre troncature
+un compteur de fiches             toute chaîne émise, prose comprise
+30 « renvois morts »              des chemins lexique/ cherchés ailleurs
+31 termes « non balisés »         des niveaux 3, que le §2.5 interdit de baliser
+```
+
+==Les quatre fois, c'est la forme du résultat qui a arrêté la main== — jamais la
+relecture du motif :
+
+- ==trente est trop rond== pour une liste de défauts trouvés par hasard ;
+- ==cinq sur cinq fautifs== chez quelqu'un qui venait d'affirmer les avoir tous
+  corrigés est une coïncidence trop commode ;
+- ==418 au lieu de 389== sur un vault qui n'avait pas bougé d'un octet.
+
+**Et le motif, lui, paraît juste à chaque relecture.** C'est ce qui rend la
+chose structurelle et non anecdotique : relire `grep -oE '…[0-9]{1,2}:[0-9]{2}'`
+ne montre pas que `-o` tronque la ligne avant que le filtre suivant ne cherche
+dedans. Il faut ==avoir la réponse== pour voir la faute, et c'est précisément ce
+qu'on n'a pas quand on mesure.
+
+> ==Un nombre invraisemblable est la seule alarme qu'un instrument faux
+> déclenche de lui-même. Le motif n'en déclenche aucune.==
+
+**Ce qui en découle, et c'est opposable.** Un relevé dont le résultat est *rond,
+total ou unanime* se refait par un second chemin avant d'être rapporté — non
+parce qu'il est probablement faux, mais parce que ==c'est le seul moment où l'on
+peut encore le savoir==. Les quatre de ce soir ont été rattrapés ainsi ; aucun
+ne l'aurait été par une seconde lecture du code.
+
+À ranger avec ==un instrument se valide sur un cas dont on connaît la réponse==,
+qui dit quoi faire, et avec ==un banc qui déforme ce qu'il mesure accuse le
+mesuré==, qui dit ce que ça coûte. Celle-ci dit ==ce qui prévient==.

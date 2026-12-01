@@ -209,9 +209,13 @@ les textes ==font== du mot —, non sur l'étymologie seule.
 
 - *==Elle est la première parce qu'elle fonde les autres.== Toutes les chuqqot du corpus disent une facette de l'**ʿolam** — voir la feuille d'introduction. Celle-ci n'en est pas une : elle pose ce dont les autres sont des facettes. C'est une propriété de la chuqqah, non un rang de tri ; l'ordre est déclaré dans la feuille d'introduction, et nulle part ailleurs.*
 
-- *==Deux termes travaillent ici sans être déclarés== : *tevel*, la terre habitée, et *nistar* / *seter*, le caché et la cachette. Ils ne paraissent que pour montrer ce que l'**ʿolam** ==n'est pas==, et le corpus ne les emploie encore nulle part. ==À trancher par l'auteur== si l'un des deux doit recevoir sa propre entrée le jour où un texte l'emploie.*
+- *==Les trois termes que cette note donnait pour non déclarés le sont désormais.== Elle demandait à l'auteur si *tevel*, *nistar* et *seter* devaient recevoir leur propre entrée « le jour où un texte l'emploie ». ==Les trois l'ont reçue== : `**tevel**` avec les deux autres terres le 12 septembre 2026, `**nistar**` et `**seter**` avec le mode des Nistarot, chacun avec sa fiche. ==La question est gardée sous sa réponse plutôt que supprimée==, parce qu'une question garde sa valeur une fois qu'on voit ce qu'elle a produit.*
+
+- *==Et le tableau du corps les écrit encore en italique, délibérément.== Il dit ==quel mot l'hébreu emploie== pour ce que l'**ʿolam** n'est pas — c'est une mention, non un emploi. Le §2.5 ne tranche pas le balisage des mentions, et le gras y promettrait une fiche pour un mot que la phrase ne fait que nommer. ==Signalé, non tranché== : voir la note de relecture ci-dessous.*
 
 - *==Ce que la chuqqah laisse dehors.== La matière porte une articulation avec la taxonomie prophétique de l'auteur — *nigleh* et *nistar*, ce qui est dévoilé et ce qui est retenu —, et une application à sa propre constitution. Rien de cela n'entre ici : la première relève d'une chuqqah à venir sur le **naviʾ**, la seconde appartient à son archive personnelle et n'a pas à en sortir.*
+
+- *==Relue le 28 novembre 2026==, à la lumière de la onzième et de la douzième — *le-desordre-est-une-distorsion* et *le-shalom-est-une-restitution*, insérées le 26 septembre et qui obligeaient à relire tout le recueil. ==Deux choses ont bougé, et aucune n'est du fond== : les trois termes que la note précédente donnait pour non déclarés le sont, et le tableau du corps les écrit encore en italique — une mention et non un emploi, ==signalée et non tranchée==. La chuqqah ne rencontre ni le désordre comme distorsion ni le **shalom** comme restitution : elle les fonde toutes deux sans les croiser.*
 
 ### Ce que la chuqqah engage dans le corpus
 
