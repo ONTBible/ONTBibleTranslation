@@ -6449,6 +6449,13 @@ et à chaque `--dire`, et nomme le processus qui retient plus de 2 Go de
 fichiers supprimés. Cause : `CoreSimulatorService` retenait **30 Go** de
 runtimes simulateur supprimés, invisibles à `du` comme à CleanMyMac.
 
+**Ce que `lsof` mesure et que `du` ne peut pas.** `du` parcourt des dossiers ;
+un fichier supprimé n'est plus dans aucun dossier, donc `du` ne le compte pas,
+`rm` ne le rend pas, et seul le processus qui le tient ouvert peut le libérer.
+Le 2 décembre, `df` disait 412 Go occupés et `sudo du` en comptait 315. Un
+veilleur qui ne mesure que l'espace apparent est aveugle à cette espèce **par
+construction** : ne pas « simplifier » le script en retirant l'appel à `lsof`.
+
 Rien à porter dans les autres dépôts : le script ne vit qu'ici. Ce que les
 sessions doivent savoir est écrit dans le `CLAUDE.md` de la racine, section
 « Le disque se remplit tout seul » — la troisième fuite.
