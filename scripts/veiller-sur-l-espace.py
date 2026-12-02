@@ -58,6 +58,28 @@ décidons qu'il est sûr, c'est lui, et il sait des choses que nous ne savons pa
 - **elle ne remplit pas le disque avec son journal.** Le fichier est rogné à
   64 Kio — un veilleur d'espace qui grossit sans fin serait une plaisanterie.
 
+## Ce qu'elle cherche quand la place manque : les fichiers fantômes
+
+Le 2 décembre 2026, le volume occupait **412 Go** pour **315 Go** de fichiers
+comptés par `sudo du`, sans un seul snapshot. Une partie de l'écart tenait dans
+un processus : `CoreSimulatorService`, allumé depuis sept semaines, gardait
+ouverts **18 runtimes simulateur déjà supprimés — 30 Go**. Chaque mise à jour
+de runtime en ajoutait un. Ni `du`, ni CleanMyMac, ni les Réglages ne les
+voient : un fichier supprimé mais encore ouvert n'est plus dans aucun dossier,
+et il occupe toujours le disque.
+
+Donc, sous l'alerte (et à chaque `--dire`), la veille demande à `lsof +L1` qui
+retient de tels fichiers, et **nomme le processus** dans sa notification. Elle
+ne le tue pas : redémarrer `CoreSimulatorService` éteint les simulateurs des
+autres sessions, et c'est une décision qu'on prend après les avoir prévenues.
+Le geste, une fois l'accord obtenu :
+
+    xcrun simctl shutdown all
+    killall -9 com.apple.CoreSimulator.CoreSimulatorService   # launchd le relance
+
+`lsof` ne voit que les processus de la session ouverte ; ceux de root restent
+hors de portée sans `sudo`. C'est une limite connue, pas un oubli.
+
 ## Ce qu'elle laisse derrière elle
 
 Un état lisible par tout le monde, dans `~/ONTBible/.espace-disque` : une ligne,
@@ -89,6 +111,7 @@ SEUIL_NETTOYAGE = 5 * GIGA
 GARDE_ENTRE_NETTOYAGES = 3600  # une heure
 AGE_MAX_DU_VERROU = 1800  # une demi-heure
 JOURNAL_MAX = 64 * 1024
+SEUIL_FANTOMES = 2 * GIGA  # en dessous, le bruit ordinaire des processus
 INTERVALLE = 900  # un quart d'heure
 
 
@@ -153,6 +176,59 @@ def prevenir(titre: str, texte: str) -> None:
         )
     except (OSError, subprocess.SubprocessError):
         pass
+
+
+def fantomes() -> list[tuple[int, str, int]]:
+    """Les processus qui retiennent des fichiers supprimés, du plus lourd au plus léger.
+
+    Rend `(pid, commande, octets)`. Un même fichier apparaît une fois par
+    descripteur ouvert — dix fois parfois —, donc on dédoublonne par chemin à
+    l'intérieur de chaque processus avant d'additionner. Le format `-F` de
+    `lsof` (un champ par ligne, préfixé d'une lettre) se lit sans deviner où
+    finit une colonne, ce que la sortie lisible ne permet pas quand un nom
+    contient une espace.
+    """
+    try:
+        r = subprocess.run(
+            ["lsof", "-nP", "+L1", "-F", "pcsn"],
+            capture_output=True,
+            text=True,
+            timeout=120,
+        )
+    except (OSError, subprocess.SubprocessError):
+        return []
+
+    par_processus: dict[int, tuple[str, dict[str, int]]] = {}
+    pid, commande, taille = 0, "", 0
+    for ligne in r.stdout.splitlines():
+        champ, valeur = ligne[:1], ligne[1:]
+        if champ == "p":
+            pid, commande, taille = int(valeur), "", 0
+        elif champ == "c":
+            commande = valeur
+            par_processus.setdefault(pid, (commande, {}))
+        elif champ == "s":
+            taille = int(valeur) if valeur.isdigit() else 0
+        elif champ == "n" and pid:
+            par_processus.setdefault(pid, (commande, {}))[1][valeur] = taille
+            taille = 0
+
+    lourds = [
+        (p, cmd, sum(fichiers.values()))
+        for p, (cmd, fichiers) in par_processus.items()
+    ]
+    return sorted(
+        (f for f in lourds if f[2] >= SEUIL_FANTOMES), key=lambda f: -f[2]
+    )
+
+
+def dire_les_fantomes(liste: list[tuple[int, str, int]]) -> str:
+    """Une phrase courte pour la notification — le plus lourd seulement."""
+    if not liste:
+        return ""
+    pid, commande, octets = liste[0]
+    nom = commande.removeprefix("com.apple.")
+    return f" {humain(octets)} retenus en fichiers supprimés par {nom} (pid {pid})."
 
 
 def verrou_pris() -> bool:
@@ -242,6 +318,15 @@ def main() -> int:
         )
         print(f"  {seuil} — alerte à {humain(SEUIL_ALERTE)}, "
               f"nettoyage à {humain(SEUIL_NETTOYAGE)}\n")
+        liste = fantomes()
+        if liste:
+            print("  Fichiers supprimés encore ouverts — invisibles à du :")
+            for pid, commande, poids in liste:
+                print(f"    {humain(poids):>9}   {commande} (pid {pid})")
+            print("\n  Rendus quand le processus se ferme. Pour CoreSimulator :")
+            print("    xcrun simctl shutdown all && "
+                  "killall -9 com.apple.CoreSimulator.CoreSimulatorService")
+            print("  — après avoir prévenu les sessions dont les simulateurs tournent.\n")
         return 0
 
     if octets >= SEUIL_ALERTE:
@@ -254,10 +339,11 @@ def main() -> int:
     try:
         if octets >= SEUIL_NETTOYAGE:
             poser_l_etat(octets, "alerte")
-            inscrire(f"alerte — {humain(octets)} libres")
+            retenus = dire_les_fantomes(fantomes())
+            inscrire(f"alerte — {humain(octets)} libres.{retenus}")
             prevenir(
                 "ONT — l'espace disque baisse",
-                f"{humain(octets)} libres. Le nettoyage se lancera seul "
+                f"{humain(octets)} libres.{retenus} Le nettoyage se lancera seul "
                 f"sous {humain(SEUIL_NETTOYAGE)}.",
             )
             return 0
@@ -287,10 +373,11 @@ def main() -> int:
             )
             return 1
 
-        inscrire(f"nettoyé — {humain(rendu)} rendus, {humain(maintenant)} libres")
+        retenus = dire_les_fantomes(fantomes())
+        inscrire(f"nettoyé — {humain(rendu)} rendus, {humain(maintenant)} libres.{retenus}")
         prevenir(
             "ONT — espace disque rendu",
-            f"{humain(rendu)} rendus. {humain(maintenant)} libres.",
+            f"{humain(rendu)} rendus. {humain(maintenant)} libres.{retenus}",
         )
         return 0
     finally:
