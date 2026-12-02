@@ -6441,3 +6441,14 @@ un set -- $cas en zsh             zsh qui n'éclate pas les mots
 
 > ==Un instrument se relit juste. Ce qui le dénonce est la forme de ce qu'il
 > rend.==
+
+### 2 décembre 2026 — le veilleur nomme les fichiers fantômes *(local)*
+
+`scripts/veiller-sur-l-espace.py` interroge désormais `lsof +L1` sous l'alerte
+et à chaque `--dire`, et nomme le processus qui retient plus de 2 Go de
+fichiers supprimés. Cause : `CoreSimulatorService` retenait **30 Go** de
+runtimes simulateur supprimés, invisibles à `du` comme à CleanMyMac.
+
+Rien à porter dans les autres dépôts : le script ne vit qu'ici. Ce que les
+sessions doivent savoir est écrit dans le `CLAUDE.md` de la racine, section
+« Le disque se remplit tout seul » — la troisième fuite.
