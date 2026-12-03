@@ -100,7 +100,7 @@ dans le corpus qu'aux deux endroits où quelqu'un met une jonction à l'épreuve
 ## Voir aussi
 
 **davaq**, le verbe dont il sort, et où l'on voit ce que « tenir contre » veut
-dire quand il n'y a plus de bronze en jeu. La chuqqah des deux **kelim** et du
+dire quand il n'y a plus de bronze en jeu. La ḥuqqah des deux **kelim** et du
 seuil, qui part de ces deux mêmes ateliers pour en tirer autre chose.
 
 ## Formes

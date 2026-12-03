@@ -1,6 +1,6 @@
 # Deux qui deviennent **basar** **ʾechad** n'ont plus qu'un seuil
 
-*(chuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
+*(ḥuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
 
 ---
 
@@ -106,10 +106,10 @@ font plus qu'un, et l'affaire est close.
 espèce, celui qui n'a personne avec lui. **ʾechad** dit l'unité qui ==compose== :
 ce qui fait un à partir de plusieurs, ==sans que les plusieurs cessent d'être==.
 
-La différence n'est pas une nuance. ==Elle décide de toute la chuqqah.==
+La différence n'est pas une nuance. ==Elle décide de toute la ḥuqqah.==
 
 Car s'ils devenaient *yachid*, il n'y aurait plus deux termes — et la première
-chuqqah a posé qu'il faut être deux pour qu'il y ait un **ʿolam** : quelqu'un
+ḥuqqah a posé qu'il faut être deux pour qu'il y ait un **ʿolam** : quelqu'un
 qui perçoit, et quelque chose qui se dérobe. Une fusion abolirait l'**ʿolam**
 entre eux, et il n'y aurait plus rien à dire.
 
@@ -156,7 +156,7 @@ haleine==. Le mot pour celui qui s'attache : **ʾish**, et l'autre est appelé
 qui ne passe pas : **Ruach**. Et le verset suivant donne le sixième — son **lev**
 est coulé comme la pierre (*libbo yatsuq kemo ʾaven* / לִבּוֹ יָצוּק כְּמוֹ אָבֶן).
 
-==Six mots de cette chuqqah en quatre versets, et pas un mariage à l'horizon.==
+==Six mots de cette ḥuqqah en quatre versets, et pas un mariage à l'horizon.==
 
 Maintenant regarde ce que le texte fait de ces écailles, car c'est le point.
 
@@ -194,7 +194,7 @@ pourtant ==ce qui peut entrer n'est plus le même==.
 Ce qui a un seuil, l'hébreu l'appelle un **kli** : ==ce qui est apte à
 recevoir==. Un **kli** n'est pas un sac qu'on remplit — c'est une chose
 constituée ==pour==, dont l'aptitude décide de ce qu'elle peut recevoir. Et la
-cinquième chuqqah a posé que le **basar** est le **kli** de l'homme : non sa
+cinquième ḥuqqah a posé que le **basar** est le **kli** de l'homme : non sa
 prison, ==sa capacité==.
 
 > Ce qui change, quand deux **kelim** **davaq**, n'est pas leur contenu.
@@ -434,7 +434,7 @@ lectures restent ouvertes, et l'ONT n'en choisit pas (§4.11) : ou bien la
 jonction ==peut échouer==, deux **kelim** trop dissemblables se mêlant sans se
 joindre, comme le fer et l'argile ; ou bien le verset ne parle pas de deux
 personnes mais ==de deux maisons==, et ce qui ne tient pas est une dynastie, non
-un seuil. ==Rien ici ne tranche==, et la chuqqah ne peut pas faire comme si ce
+un seuil. ==Rien ici ne tranche==, et la ḥuqqah ne peut pas faire comme si ce
 verset n'existait pas.
 
 ==Trois versets donnent prise à la lecture qu'elle refuse.== On dirait volontiers
@@ -459,9 +459,9 @@ ce qui se dérobe==.
 
 ---
 
-### Notes de la chuqqah
+### Notes de la ḥuqqah
 
-- *==Cette chuqqah est écrite d'après une conversation de l'auteur==, déposée dans *restranscriptions/*. Elle n'est pas une transcription : la matière était un échange, et elle est rendue en un seul corps, dans sa voix. La thèse est la sienne — *l'union charnelle engage les **Nefesh**, et pas seulement les corps* —, ainsi que le noyau du dossier de textes. L'invariant qui la formule, l'ordre des raisons et le balisage sont du vault.*
+- *==Cette ḥuqqah est écrite d'après une conversation de l'auteur==, déposée dans *restranscriptions/*. Elle n'est pas une transcription : la matière était un échange, et elle est rendue en un seul corps, dans sa voix. La thèse est la sienne — *l'union charnelle engage les **Nefesh**, et pas seulement les corps* —, ainsi que le noyau du dossier de textes. L'invariant qui la formule, l'ordre des raisons et le balisage sont du vault.*
 
 - *==Elle a été entièrement réécrite le 11 septembre 2026==, sur renvoi de l'auteur : *pas claire, pas assez exhaustive, pas assez ONT*. L'énoncé n'a pas bougé d'un mot, ni le rang. Ce qui a changé est la manière. La version précédente ==posait une thèse et l'étayait par des tableaux de références== — un bon essai, et le §2.5 ter dit pourquoi ce n'est pas l'ONT : la **daʿat** est le connaître ==par participation==, et un texte qui explique l'époque du dehors laisse le lecteur spectateur. ==Sept scènes remplacent les trois tableaux== : l'archer de Ramot-Gilʿad, la forge du fondeur d'idoles, la main sur l'épée, la peau du Léviathan, la porte de la ville, la route de [[Moav]], la ceinture de lin.*
 
@@ -469,15 +469,15 @@ ce qui se dérobe==.
 
 - *==Ce que la réécriture a trouvé dans le témoin, et que la version précédente n'avait pas.== Relevé par lemme sur `sources/he-wlc/` — ==54 occurrences== de la racine, plus sept de ses formes nominales et de son adjectif. ==Le Léviathan est la trouvaille principale== : *Job* 41:7-9 et 41:15 emploient **ʾechad**, **ʾish**, **davaq**, **basar** et **Ruach** en quatre versets, et le verset suivant ajoute **lev** — ==sans qu'aucun mariage soit en cause==. C'est le seul endroit du corpus où l'on voie ce que ces mots veulent dire quand rien n'est en jeu, et il compte encore les écailles qu'il déclare inséparables. ==Ensuite les emplois d'atelier== : le *deveq* est le joint d'une cuirasse (*1 Rois* 22:34) et la soudure d'un fondeur d'idoles (*Ésaïe* 41:7). ==Ensuite la main sur l'épée== (*2 Samuel* 23:10). ==Ensuite la ceinture de *Jérémie* 13==, où **YHWH** donne lui-même l'image de ce qu'est un **davaq** entre lui et un peuple. ==Ensuite le causatif==, qui signifie *rattraper* (*Genèse* 31:23 ; *Juges* 20:42). ==Et les trois autres **davaq** de *Ruth*== — 2:8, 2:21 et 2:23 —, qui montrent qu'une attache en engendre d'autres.*
 
-- *==Une pièce vient du vault lui-même, et c'est la première fois.== *Genèse* 19:19, en brouillon, porte déjà un **davaq** rendu : *de peur que le **raʿ** ne me colle*. La chuqqah s'y appuie sans rien ajouter au texte. ==Deux fichiers du vault écrivent ce verbe en italique== — `bereshit-2.md` et `bereshit-19.md` — et devront passer au gras quand la passe de **davaq** les atteindra ; ==cette chuqqah ne les a pas touchés==, la décision appartenant à la session qui tient la fiche.*
+- *==Une pièce vient du vault lui-même, et c'est la première fois.== *Genèse* 19:19, en brouillon, porte déjà un **davaq** rendu : *de peur que le **raʿ** ne me colle*. La ḥuqqah s'y appuie sans rien ajouter au texte. ==Deux fichiers du vault écrivent ce verbe en italique== — `bereshit-2.md` et `bereshit-19.md` — et devront passer au gras quand la passe de **davaq** les atteindra ; ==cette ḥuqqah ne les a pas touchés==, la décision appartenant à la session qui tient la fiche.*
 
 - *==Candidats intraduisibles, à trancher par l'auteur.== ==Le construit `basar ʾechad`== d'abord : il s'écrit ici en deux gras séparés, `**basar**` et `**ʾechad**`, parce que le §2.5 déclare les deux mots et non leur couple. C'est un syntagme lexicalisé, comme **tsedaqah umishpat** et **tov varaʿ** ==qui ont, eux, leur propre puce==. ==Signalé, non tranché.== Ensuite ==*deveq*== et ses formes — le joint, la soudure, ce qui adhère —, qui paraissent ici plusieurs fois : ce sont les formes nominales de **davaq**, et le §2.5 ter veut qu'une fiche déclare les formes qui lui appartiennent. ==Elles relèvent donc de `lexique/davaq.md`, non d'une puce à part.== Enfin ==*yachid*==, qui ne vaut sans doute que comme contraire déclaré dans la fiche d'**ʾechad**, où il est déjà.*
 
 - *==Des Shemot paraissent ici sans marque, faute de fiche== : Shelomoh, Dinah, Shekhem, ʿOrpah, Ruth, Naaman, Israel, Lavan, Ramot-Gilʿad et le Léviathan. Huit en ont une et sont marqués : [[Moav]], [[Prat]], [[Yehoshua]], [[Lot]], [[Sedom]], [[Mitsrayim]], [[Pelishtim]] et [[Yaʿaqov]]. Le cas de Shekhem demande un arbitrage — `lexique/Shekhem.md` existe, mais c'est ==le lieu==, l'épaule de la terre ; l'homme de *Genèse* 34 est un homographe, et le §2.10 réserve les homographes à l'auteur.*
 
-- *==Ce qui a été écarté, et au nom de quelle règle.== La matière raisonne en « fusion de substance » : ==la substance est une catégorie d'Aristote==, et le §4.7 l'interdit — non par purisme, mais parce qu'elle fait du seuil une chose qui circulerait. La chuqqah dit donc le même fait autrement : rien ne circule, ==une aptitude change==. Deux mots grecs de la matière — *soma*, *pneuma* — sont tombés avec elle. La formule de l'auteur sur les ==maladies invisibles sexuellement transmissibles== est restée dehors pour la même raison ; ==mais le joint faible porte désormais les trois versets qui lui donnaient prise==, ce que la version précédente ne faisait pas. ==À trancher par l'auteur== s'il veut l'y faire rentrer.*
+- *==Ce qui a été écarté, et au nom de quelle règle.== La matière raisonne en « fusion de substance » : ==la substance est une catégorie d'Aristote==, et le §4.7 l'interdit — non par purisme, mais parce qu'elle fait du seuil une chose qui circulerait. La ḥuqqah dit donc le même fait autrement : rien ne circule, ==une aptitude change==. Deux mots grecs de la matière — *soma*, *pneuma* — sont tombés avec elle. La formule de l'auteur sur les ==maladies invisibles sexuellement transmissibles== est restée dehors pour la même raison ; ==mais le joint faible porte désormais les trois versets qui lui donnaient prise==, ce que la version précédente ne faisait pas. ==À trancher par l'auteur== s'il veut l'y faire rentrer.*
 
-- *==Ce que la chuqqah laisse dehors.== La matière porte une pile à cinq registres — **basar**, **Nefesh**, **lev**, **Ruach**, **Neshamah** — présentée comme un empilement d'étages. Elle n'entre pas : la fiche `lexique/basar.md` tient que ce sont ==des façons de dire l'être entier, non des étages de l'être==, et un schéma en couches superposées rétablirait le dualisme que tout le reste refuse. Seuls les deux paliers que *Genèse* 34:3 nomme lui-même sont gardés, et dans son ordre. La matière porte aussi le *kiddushin* rabbinique comme cadre du mariage : le terme est postérieur au Second Temple, et ce que l'ONT en garde est dit ici par la **berith** et par le **qodesh**.*
+- *==Ce que la ḥuqqah laisse dehors.== La matière porte une pile à cinq registres — **basar**, **Nefesh**, **lev**, **Ruach**, **Neshamah** — présentée comme un empilement d'étages. Elle n'entre pas : la fiche `lexique/basar.md` tient que ce sont ==des façons de dire l'être entier, non des étages de l'être==, et un schéma en couches superposées rétablirait le dualisme que tout le reste refuse. Seuls les deux paliers que *Genèse* 34:3 nomme lui-même sont gardés, et dans son ordre. La matière porte aussi le *kiddushin* rabbinique comme cadre du mariage : le terme est postérieur au Second Temple, et ce que l'ONT en garde est dit ici par la **berith** et par le **qodesh**.*
 
 - *==Le texte de Shaul est resté dehors, délibérément.== *El ha-Qorintiyim* 6:15-17 est la pièce que la matière tient pour décisive : il cite *Genèse* 2:24 et met en regard l'union à une prostituée et l'union à **YHWH**. Deux raisons de ne pas l'employer. D'abord le §7 : les *Igerot* de Shaul relèvent du traitement obligatoire avec l'auteur, et aucune n'est écrite. Ensuite parce que ==ce qu'il apporte, l'hébreu le portait déjà== — *Josué* 23 oppose les deux **davaq** dans un même chapitre, et il le fait sans qu'on ait à passer par *soma* et *pneuma*. ==À trancher par l'auteur== si le passage doit y entrer le jour où la lettre sera écrite.*
 
@@ -485,7 +485,7 @@ ce qui se dérobe==.
 
 - *==Une réserve de numérotation.== *Job* 40-41 porte deux découpages selon les Bibles. Les références données ici suivent ==celui du témoin hébreu==, qui est aussi celui des Bibles françaises courantes : la description des boucliers est en *Job* 41:7-9. Un lecteur d'une Bible anglaise la trouvera huit versets plus loin. ==Le §2.6 prévoit qu'un nom français porte un numéro reçu== ; il ne prévoit pas qu'un même numéro reçu diffère d'une langue à l'autre.*
 
-### Ce que la chuqqah engage dans le corpus
+### Ce que la ḥuqqah engage dans le corpus
 
 - *Genèse* 2:24 (en brouillon, §7) — **davaq** et **basar** **ʾechad**, le texte fondateur. Il relève du traitement obligatoire avec l'auteur, et son niveau 3 écrit encore *davaq* en italique.
 - *Genèse* 19:19 (en brouillon) — *pen tidbaqani haraʿah*, le **davaq** qu'on ne choisit pas ; même remarque sur le balisage.
@@ -509,4 +509,4 @@ ce qui se dérobe==.
 
 ---
 
-*Chuqqah — à valider.*
+*Ḥuqqah — à valider.*

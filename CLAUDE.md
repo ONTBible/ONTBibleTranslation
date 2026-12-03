@@ -324,17 +324,17 @@ Le réglage *Chapitre* / *Parashah* de l'app et du site n'est donc pas une préf
   `**qehillah**` (קְהִלָּה) suit la même racine — ==deux emplois en tout==, trop peu pour porter une distinction, et signalés comme tels.
 - `**ʾechad**` — intraduisible : l'unité qui ==compose== (אֶחָד). Non « un » au sens du compte, et surtout pas l'unité qui exclut, qui se dirait *yachid* (יָחִיד). C'est le mot de *basar echad* en *Genèse* 2:24 — deux qui deviennent un sans cesser d'être deux — et c'est celui du *Shema*. Un fleuve unique dont les eaux coulent en plusieurs canaux : les canaux ne multiplient pas le fleuve. Premier emploi *Genèse* 1:5 (*yom echad*).
 - `**kli**` / `**Kli**` / `**kelim**` — intraduisible : ==ce qui est apte à recevoir== (כְּלִי). De la racine כלה — contenir, mener à complétion. Non « vase » ni « récipient », qui disent un contenant passif qu'on remplit : un **kli** est ==constitué pour==, et son aptitude décide de ce qu'il peut recevoir. C'est le mot des ustensiles du Mishkan — *klei ha-qodesh*, mis à part non par leur matière mais par leur destination. Il commande toute la question de l'**ʿolam** : ce qui change le régime de perceptibilité n'est pas la chose regardée, c'est ==le **kli** qui regarde==. La **Ruach** ne se pose jamais sans lui — un **naviʾ**, une tente, un sol, un **qahal**. Pluriel `**kelim**`. Locus définitif *Shemot* 25-31, les **kelim** du Mishkan.
-- `**chuqqah**` / `**Chuqqah**` / `**chuqqot**` — intraduisible : ==l'ordonnance permanente== (חֻקָּה). De *chaqaq* (חָקַק) — ==graver, inciser dans la pierre==. *(La forme de base
+- `**ḥuqqah**` / `**Ḥuqqah**` / `**ḥuqqot**` — intraduisible : ==l'ordonnance permanente== (חֻקָּה). De *ḥaqaq* (חָקַק) — ==graver, inciser dans la pierre==. *(La forme de base
   n'est pas attestée dans le témoin, qui n'en porte que des dérivés :
   `מְחֹקֵק` le législateur, `חֲקֻקִים` gravés, `מְחֻקָּק` inscrit. C'est une forme
   de dictionnaire, et elle est gardée comme telle.)* Non « loi » ni « décret » : ce qui est gravé ==tient de soi-même==, on ne le rediscute pas, et le reste s'y appuie. À distinguer du masculin *choq* (חֹק), qui est la prescription ==ponctuelle== — l'hébreu apparie souvent les deux. C'est le nom ONT des énoncés permanents du corpus, et le pluriel donne son nom au dossier.
   ==Un mot qui nomme le texte qu'on lit ne se balise pas.== *« la première
-  chuqqah »*, *« cette chuqqah dit »* restent nus : le mot y désigne ==le genre
+  ḥuqqah »*, *« cette ḥuqqah dit »* restent nus : le mot y désigne ==le genre
   du texte sous les yeux==, non le concept. Le gras est une promesse — *ce mot
   cache quelque chose que le français rate* —, et il n'y a rien à apprendre en
   touchant le nom de ce qu'on est en train de lire. ==Une marque qui promet sans
   tenir s'use.== Même principe que le §2.10 : *le niveau 3 ne double pas la
-  marque*, parce que le contexte porte déjà la chose. On balise donc `**chuqqah**`
+  marque*, parce que le contexte porte déjà la chose. On balise donc `**ḥuqqah**`
   ==là où il désigne la chose elle-même== — la feuille d'introduction, une fiche,
   un passage qui l'explique —, et nulle part ailleurs.
 - `**tevel**` — intraduisible : la terre ==en tant qu'elle est habitée et
@@ -978,7 +978,7 @@ phonétiques ont été essayées sur ce résidu : elles ont gagné ==trois cas s
 ==Il ne dispense pas de regarder.== Un taux dit ce qu'une méthode vaut en
 moyenne ; il ne dit pas si ce cas-ci est le mauvais. La forme dérivée se lit
 avant d'être écrite, et la fiche déclare qu'elle est ==dérivée et non
-attestée== — le précédent est celui de **chuqqah**, dont la forme de base n'est
+attestée== — le précédent est celui de **ḥuqqah**, dont la forme de base n'est
 portée par aucun verset.
 
 **Garder la lettre des homographes.** Strong avait fondu des mots que l'érudition
@@ -1646,7 +1646,7 @@ propre terrain.
 
 Le reste du corpus va dans le même sens partout où la lettre géminée est une
 mem — `ʾammah`, `Ben-Ammi`, `Ammon`, `Dammesek`, `meʿammeha` — et hors de la mem :
-`mabbul`, `chattat`, `chuqqah`, `gibbor`, `tsippor`, `miqqedem`, `chiddeqel`,
+`mabbul`, `chattat`, `ḥuqqah`, `gibbor`, `tsippor`, `miqqedem`, `chiddeqel`,
 `qallel`, `challon`, `vehinneh`.
 
 ==Et la passe de cette nuit en est déjà une application==, faite avant que la
@@ -1745,7 +1745,7 @@ gratuit, exactement le moment que le §2.6 décrit pour les identifiants.
 **Cinq formes, le 8 septembre 2026 — et la passe précédente n'était pas close.**
 Relevé exhaustif du dépôt : ==101 occurrences== écrivaient un het en `kh`.
 
-    khuqqah / Khuqqah / khuqqot   →   chuqqah / Chuqqah / chuqqot     92
+    khuqqah / Khuqqah / khuqqot   →   ḥuqqah / Ḥuqqah / ḥuqqot     92
     khazah  (חָזָה)                →   chazah                           4
     khemar  (חֵמָר)                →   chemar                           2
     Khanokh (חֲנוֹךְ)               →   Chanokh                          2
@@ -2009,24 +2009,24 @@ quand 1 *Chanokh* sera écrit.==
   l'ONT==`). L'accentuation ne disparaît pas, elle cesse seulement de servir aux
   noms propres.
 
-### 2.11 Les renvois entre chuqqot — la quatrième couche
+### 2.11 Les renvois entre ḥuqqot — la quatrième couche
 
-**Décision de l'auteur du 8 septembre 2026.** Une chuqqah qui en cite une autre
+**Décision de l'auteur du 8 septembre 2026.** Une ḥuqqah qui en cite une autre
 la ==rend touchable==, et le renvoi porte sa propre couleur.
 
 #### La marque : `((cible|libellé))`
 
-**Décision de l'auteur.** Un renvoi vers une chuqqah s'écrit entre ==doubles
+**Décision de l'auteur.** Un renvoi vers une ḥuqqah s'écrit entre ==doubles
 parenthèses== :
 
-    La première chuqqah — ((l-olam-est-un-regard|L'olam est un regard)) —
+    La première ḥuqqah — ((l-olam-est-un-regard|L'olam est un regard)) —
     a posé que l'**ʿolam** est ==un rapport de perceptibilité==.
 
 La cible joint, le libellé s'affiche — même convention que `[[…]]`.
 
 **Pourquoi une marque neuve, alors que `[[…]]` existait.** La première rédaction
 de cette section proposait de réemployer `[[cible|libellé]]` et de ==distinguer
-sur la cible== : une fiche de `lexique/` donnerait un **Shem**, une chuqqah un
+sur la cible== : une fiche de `lexique/` donnerait un **Shem**, une ḥuqqah un
 renvoi. ==C'était faux, et le pipeline le disait déjà.==
 
 `inline.rs` émet tout `[[…]]` en `Shem` ==sans jamais regarder la cible==, et
@@ -2037,13 +2037,13 @@ son commentaire porte la raison :
 
 Distinguer sur la cible obligerait donc à ==résoudre avant de typer==. Et le
 défaut serait exactement celui que ce principe prévient : ==un renvoi vers une
-chuqqah pas encore écrite sortirait en **Shem**==. Or c'est le cas le plus
+ḥuqqah pas encore écrite sortirait en **Shem**==. Or c'est le cas le plus
 fréquent, puisque le corpus s'écrit.
 
 ==Une marque se détecte sur place. Une cible demande de savoir ce qui existe.==
 
 **Ce que la marque coûterait, et pourquoi elle ne le coûte pas.** `((…))` n'est
-==pas un lien Obsidian== : on ne saute plus d'une chuqqah à l'autre depuis
+==pas un lien Obsidian== : on ne saute plus d'une ḥuqqah à l'autre depuis
 l'éditeur, comme on le fait avec `[[Nom]]` vers une fiche.
 
 ==Ce prix n'en est plus un==, et c'est un fait qu'il faut inscrire parce que
@@ -2159,7 +2159,7 @@ rendre. C'est le bon sens de la dépendance : un type neuf prévient, un fichier
 neuf non.
 
 En attendant, ==ne pas écrire de renvois==. Le pipeline les laisserait tels
-quels, et le lecteur verrait les parenthèses. Les six chuqqot nomment donc les
+quels, et le lecteur verrait les parenthèses. Les six ḥuqqot nomment donc les
 autres en toutes lettres, sans marque — ==c'est délibéré==, et cela se reprendra
 quand l'émission saura les lire.
 
@@ -3154,10 +3154,10 @@ unité d'un drapeau `locked`. `dist/books/bereshit.json` contient bien *Bereshit
 une référence pour les suivantes. Ce qui voyage voyage dès qu'il est écrit.
 
 **Ce qui ne voyage pas** : `context/`, `sessions/`, `scripts/` — et tout ce qui
-n'entre dans aucun livre. C'est le cas des **chuqqot** au 9 septembre 2026 :
+n'entre dans aucun livre. C'est le cas des **ḥuqqot** au 9 septembre 2026 :
 elles vivent dans `brouillons/chuqqot/`, mais ==le pipeline organise par livre==
 et elles n'en sont pas un. `dist/books/` n'en porte aucune, et le seul écho du
-mot au manifeste est `stats/unusedEntries: chuqqah`. ==Leur chemin d'émission
+mot au manifeste est `stats/unusedEntries: ḥuqqah`. ==Leur chemin d'émission
 reste à écrire==, et c'est ce que la décision du 9 septembre demande à
 `ONTBibleApp`.
 

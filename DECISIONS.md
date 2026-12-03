@@ -27,7 +27,7 @@ désigné, et cet index n'en est qu'une table.*
 | `brouillons/chuqqot/le-gradient-de-kavod.md` | 181 | … shamayim, également traduit. ==À trancher par l'auteur== le jour où Shemot fera paraître le par… |
 | `brouillons/chuqqot/le-navi-et-l-olam-d-argile.md` | 239 | …ode de constitution du naviʾ. ==À trancher par l'auteur== : au moins chozeh me semble en être, p… |
 | `brouillons/chuqqot/le-shalom-est-une-restitution.md` | 193 | shillem et ner. À trancher par l'auteur. Rapha me paraît en être — |
-| `brouillons/chuqqot/les-quatre-modes-de-presence.md` | 271 | …sente chuqqah ne le cite pas. ==À trancher par l'auteur== : renvoyer, citer, ou laisser entièrem… |
+| `brouillons/chuqqot/les-quatre-modes-de-presence.md` | 271 | …ésente ḥuqqah ne le cite pas. ==À trancher par l'auteur== : renvoyer, citer, ou laisser entièrem… |
 | `brouillons/chuqqot/les-quatre-modes-de-presence.md` | 275 | …l'aigle en Deutéronome 32:11. ==À trancher par l'auteur== : la règle des termes chargés lui rése… |
 | `brouillons/chuqqot/on-ne-recoit-pas-une-puissance.md` | 543 | …é pire qu'un ordre imparfait. ==À trancher par l'auteur== : celle-ci pose ce que les deux autres… |
 | `brouillons/chuqqot/on-ne-recoit-pas-une-puissance.md` | 547 | ==Candidats intraduisibles, à trancher par l'auteur.== ==safah== d'abord, et c'est le plus série… |
@@ -57,7 +57,7 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 1576 | Décision de l'auteur du 12 septembre 2026, prise sur la mesure. Le corpus |
 | `CLAUDE.md` | 1609 | Décision de l'auteur du 12 septembre 2026. Le corpus écrivait ==la même |
 | `CLAUDE.md` | 1792 | Décision de l'auteur du 29 août 2026. Les noms propres reçoivent leur propre |
-| `CLAUDE.md` | 2014 | Décision de l'auteur du 8 septembre 2026. Une chuqqah qui en cite une autre |
+| `CLAUDE.md` | 2014 | Décision de l'auteur du 8 septembre 2026. Une ḥuqqah qui en cite une autre |
 | `CLAUDE.md` | 2169 | Décision de l'auteur du 8 septembre 2026. La translittération donne ==les |
 | `CLAUDE.md` | 2287 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
 | `CLAUDE.md` | 2438 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
@@ -69,7 +69,7 @@ désigné, et cet index n'en est qu'une table.*
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 42 | … pas une instance supérieure. ==Décision de l'auteur du 7 septembre 2026== : on écrit ce qu'un h… |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 80 | … hébreu ancien l'aurait écrit — décision de l'auteur du 7 septembre 2026.== Le témoin y porte « … |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-3.md` | 66 | …et l'ONT ne les accorde pas== — décision de l'auteur du 1ᵉʳ septembre 2026. |
-| `brouillons/chuqqot/chuqqot-0-intro.md` | 162 | Décision de l'auteur du 18 septembre 2026. Quand une chuqqah est écrite, |
+| `brouillons/chuqqot/chuqqot-0-intro.md` | 162 | Décision de l'auteur du 18 septembre 2026. Quand une ḥuqqah est écrite, |
 | `brouillons/chuqqot/chuqqot-0-intro.md` | 248 | Décision de l'auteur du 18 septembre 2026. ==L'auteur ne paraît pas dans les |
 | `context/malakh-en-attente.md` | 103 | qu'il est. Décision de l'auteur du 12 septembre 2026. |
 | `lexique/Moreh.md` | 203 | deux fiches le déferaient. Décision de l'auteur du 17 septembre 2026. |
@@ -140,7 +140,7 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **qahal** | Qahal | — | ✓ |
 | **ʾechad** | — | *Genèse* 1:5 (*yom echad*) | ✓ |
 | **kli** | Kli, kelim, kelim | — | ✓ |
-| **chuqqah** | Chuqqah, chuqqot | — | ✓ |
+| **ḥuqqah** | Ḥuqqah, ḥuqqot | — | ✓ |
 | **tevel** | — | — | ✓ |
 | **shamayim** | — | — | ✓ |
 | **ʾeretz** | — | — | ✓ |
@@ -360,7 +360,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Ce que ça change pour chaque dépôt
 - 8 septembre 2026 — une PR peut porter une condition que sa branche ne connaît pas
 - Ce que ça change pour chaque dépôt
-- 9 septembre 2026 — les chuqqot doivent paraître sans build, et se signaler
+- 9 septembre 2026 — les ḥuqqot doivent paraître sans build, et se signaler
 - 9 septembre 2026 — une glose qui enjambe un blanc avale ce qui la suit
 - Une dépendance inutilisée est invisible, et le jour où l'on s'en sert n'est pas celui où on l'a ajoutée
 - Le contrôle ne pouvait pas rougir

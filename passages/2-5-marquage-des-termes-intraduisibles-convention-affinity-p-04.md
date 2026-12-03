@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 4. Empreinte de la section : `5cd1d4c4dc0e4e3c`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 4. Empreinte de la section : `778b550233184d42`. Régénérer : `python3 knowledge/decouper.py`.*
 
 ==Passe du 12 septembre 2026== : 45 en forme nue, 29 avec l'article français,
   15 avec le `ha-`. Le personnage de *Toledot Adam ve-Chavah* s'écrivait jusque-là
@@ -125,17 +125,17 @@
   `**qehillah**` (קְהִלָּה) suit la même racine — ==deux emplois en tout==, trop peu pour porter une distinction, et signalés comme tels.
 - `**ʾechad**` — intraduisible : l'unité qui ==compose== (אֶחָד). Non « un » au sens du compte, et surtout pas l'unité qui exclut, qui se dirait *yachid* (יָחִיד). C'est le mot de *basar echad* en *Genèse* 2:24 — deux qui deviennent un sans cesser d'être deux — et c'est celui du *Shema*. Un fleuve unique dont les eaux coulent en plusieurs canaux : les canaux ne multiplient pas le fleuve. Premier emploi *Genèse* 1:5 (*yom echad*).
 - `**kli**` / `**Kli**` / `**kelim**` — intraduisible : ==ce qui est apte à recevoir== (כְּלִי). De la racine כלה — contenir, mener à complétion. Non « vase » ni « récipient », qui disent un contenant passif qu'on remplit : un **kli** est ==constitué pour==, et son aptitude décide de ce qu'il peut recevoir. C'est le mot des ustensiles du Mishkan — *klei ha-qodesh*, mis à part non par leur matière mais par leur destination. Il commande toute la question de l'**ʿolam** : ce qui change le régime de perceptibilité n'est pas la chose regardée, c'est ==le **kli** qui regarde==. La **Ruach** ne se pose jamais sans lui — un **naviʾ**, une tente, un sol, un **qahal**. Pluriel `**kelim**`. Locus définitif *Shemot* 25-31, les **kelim** du Mishkan.
-- `**chuqqah**` / `**Chuqqah**` / `**chuqqot**` — intraduisible : ==l'ordonnance permanente== (חֻקָּה). De *chaqaq* (חָקַק) — ==graver, inciser dans la pierre==. *(La forme de base
+- `**ḥuqqah**` / `**Ḥuqqah**` / `**ḥuqqot**` — intraduisible : ==l'ordonnance permanente== (חֻקָּה). De *ḥaqaq* (חָקַק) — ==graver, inciser dans la pierre==. *(La forme de base
   n'est pas attestée dans le témoin, qui n'en porte que des dérivés :
   `מְחֹקֵק` le législateur, `חֲקֻקִים` gravés, `מְחֻקָּק` inscrit. C'est une forme
   de dictionnaire, et elle est gardée comme telle.)* Non « loi » ni « décret » : ce qui est gravé ==tient de soi-même==, on ne le rediscute pas, et le reste s'y appuie. À distinguer du masculin *choq* (חֹק), qui est la prescription ==ponctuelle== — l'hébreu apparie souvent les deux. C'est le nom ONT des énoncés permanents du corpus, et le pluriel donne son nom au dossier.
   ==Un mot qui nomme le texte qu'on lit ne se balise pas.== *« la première
-  chuqqah »*, *« cette chuqqah dit »* restent nus : le mot y désigne ==le genre
+  ḥuqqah »*, *« cette ḥuqqah dit »* restent nus : le mot y désigne ==le genre
   du texte sous les yeux==, non le concept. Le gras est une promesse — *ce mot
   cache quelque chose que le français rate* —, et il n'y a rien à apprendre en
   touchant le nom de ce qu'on est en train de lire. ==Une marque qui promet sans
   tenir s'use.== Même principe que le §2.10 : *le niveau 3 ne double pas la
-  marque*, parce que le contexte porte déjà la chose. On balise donc `**chuqqah**`
+  marque*, parce que le contexte porte déjà la chose. On balise donc `**ḥuqqah**`
   ==là où il désigne la chose elle-même== — la feuille d'introduction, une fiche,
   un passage qui l'explique —, et nulle part ailleurs.
 - `**tevel**` — intraduisible : la terre ==en tant qu'elle est habitée et

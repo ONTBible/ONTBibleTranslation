@@ -115,7 +115,7 @@ de son espèce, celui qui n'a personne avec lui. **ʾechad** dit l'unité qui
 cessent d'être==.
 
 Le verset emploie **ʾechad**. Il ne dit donc pas que le nombre est tombé à un. La
-fiche d'**ʾechad** porte cette démonstration, et la chuqqah des deux **kelim** en
+fiche d'**ʾechad** porte cette démonstration, et la ḥuqqah des deux **kelim** en
 tire ce qu'elle engage.
 
 Cela s'accorde d'ailleurs avec ce que la parenté est déjà : deux frères sont du
@@ -125,7 +125,7 @@ personne==.
 ## Voir aussi
 
 **basar**, pour ce que le mot dit tout seul. **ʾechad**, pour l'unité qui compose.
-**davaq**, le verbe qui tient entre les deux dans le verset. Et la chuqqah des
+**davaq**, le verbe qui tient entre les deux dans le verset. Et la ḥuqqah des
 deux **kelim** et du seuil, qui part de ce construit.
 
 ## Formes

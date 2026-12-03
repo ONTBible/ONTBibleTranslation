@@ -29,7 +29,7 @@ Sa maison : [[Kenaʿan]] son père, [[Cham]] son grand-père ; ses frères [[Tsi
 ==Forme dérivée, et non attestée.== Le témoin n'écrit ce gentilé
 ==qu'à l'article== — `הַצְּמָרִי` à *Bereshit 10:18* et partout ailleurs. La forme de
 dictionnaire est donc ==reconstruite==, non relevée, et la fiche le déclare
-plutôt que de le taire. Le précédent est celui de **chuqqah**, dont aucun
+plutôt que de le taire. Le précédent est celui de **ḥuqqah**, dont aucun
 verset ne porte la forme de base.
 
 ==Ce qui a été ôté, et selon quelle règle.== L'article hébreu redouble la

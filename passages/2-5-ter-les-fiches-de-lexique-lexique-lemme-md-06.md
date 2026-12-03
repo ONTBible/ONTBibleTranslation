@@ -1,11 +1,11 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 6. Empreinte de la section : `a8e22b3c16f394d7`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 6. Empreinte de la section : `61cc273661f2f05d`. Régénérer : `python3 knowledge/decouper.py`.*
 
 ==Il ne dispense pas de regarder.== Un taux dit ce qu'une méthode vaut en
 moyenne ; il ne dit pas si ce cas-ci est le mauvais. La forme dérivée se lit
 avant d'être écrite, et la fiche déclare qu'elle est ==dérivée et non
-attestée== — le précédent est celui de **chuqqah**, dont la forme de base n'est
+attestée== — le précédent est celui de **ḥuqqah**, dont la forme de base n'est
 portée par aucun verset.
 
 **Garder la lettre des homographes.** Strong avait fondu des mots que l'érudition

@@ -1,6 +1,6 @@
 # On ne reçoit pas une puissance, on devient un **kli**
 
-*(chuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
+*(ḥuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
 
 ---
 
@@ -22,7 +22,7 @@ est achevée ==quand elle peut tenir ce pour quoi elle a été creusée==.
 aptitude change n'est pas le monde — c'est l'**ʿolam** de celui qui l'a reçue :
 ce qui se dérobait à lui cesse de s'y dérober.==
 
-La première chuqqah l'a posé, et tout tient sur ce point : l'**ʿolam** n'est pas
+La première ḥuqqah l'a posé, et tout tient sur ce point : l'**ʿolam** n'est pas
 un lieu, c'est ==le fait que quelque chose échappe à un regard donné==. Il est
 donc toujours l'**ʿolam** ==de quelqu'un==. Deux hommes devant la même scène : à
 l'un quelque chose se donne, à l'autre rien — ==et la scène n'a pas bougé==.
@@ -161,7 +161,7 @@ place quelque chose qui peut recevoir==. C'est la définition même du **kli**,
 ### La racine ne dit pas un fluide, elle dit un espace qui se fait
 
 Voici où la langue témoigne d'elle-même, et c'est l'appui le plus solide de la
-chuqqah.
+ḥuqqah.
 
 Nous nous représentons toujours la **Ruach** comme ==une matière subtile== qui
 viendrait remplir un creux. C'est l'image que « esprit » installe sans qu'on s'en
@@ -233,7 +233,7 @@ sévère : ==on ne rebâtit jamais plus loin qu'on ne voit==.
 
 ### Le seuil se déplace, il ne disparaît pas
 
-C'est la couche la plus importante, et elle sauve la chuqqah d'une exagération
+C'est la couche la plus importante, et elle sauve la ḥuqqah d'une exagération
 où tout le monde tombe.
 
 ==Commence par le sommet du Karmel.== [[ʾEliyahu]] renvoie le roi manger et
@@ -254,7 +254,7 @@ Son maître ne demande pas que l'armée s'en aille. Il demande autre chose :
 
 Les yeux s'ouvrent, et la montagne est pleine de chevaux et de chars de feu.
 ==Ils y étaient avant.== Rien n'est arrivé sur cette montagne : ==un **kli** a
-été ouvert==. C'est la première chuqqah tout entière, tenue dans une prière de
+été ouvert==. C'est la première ḥuqqah tout entière, tenue dans une prière de
 six mots.
 
 Maintenant ==redescends, et regarde le même [[ʾElisha]] un autre jour==. Une
@@ -276,17 +276,17 @@ chose.
 Le même homme, à deux chapitres de distance : il voit ce que son serviteur ne voit
 pas, et il ne voit pas ce que cette femme porte. ==Le seuil a bougé ; il n'a pas
 disparu.== Personne dans ce corpus ne cesse d'avoir un **ʿolam**. Un seul n'en a
-pas, et la deuxième chuqqah dit pourquoi : il est le **maqom** où tout **ʿolam**
+pas, et la deuxième ḥuqqah dit pourquoi : il est le **maqom** où tout **ʿolam**
 se tient.
 
-==Reste ce que cette chuqqah ne dit pas : par quoi le seuil bouge.== Elle
+==Reste ce que cette ḥuqqah ne dit pas : par quoi le seuil bouge.== Elle
 constate le déplacement — chez [[ʾEliyahu]], chez [[ʾElisha]], chez l'orfèvre —
 et n'en donne aucun mécanisme. La treizième en nomme un, et le témoin ne l'emploie
 que sept fois : la **tardemah**, ce qui tombe et dont nul ne décide.
 L'**ʾishah** est édifiée pendant que l'**ʾAdam** dort ; la **berith** des
 morceaux se passe sans que [[ʾAvram]] marche entre eux. ==L'acte constitutif a
 lieu pendant que le sujet ne peut pas intervenir== — ce qui s'accorde exactement
-avec ce que cette chuqqah soutient depuis le début : ==aucune puissance ne se
+avec ce que cette ḥuqqah soutient depuis le début : ==aucune puissance ne se
 reçoit, et l'on ne se rend pas apte à soi-même==.
 
 ### Une langue est un seuil, elle aussi
@@ -332,14 +332,14 @@ une *lashon acheret* — ==une autre langue== — qu'il parlera à ce peuple »
 d'une promesse : אֶהְפֹּךְ אֶל עַמִּים שָׂפָה בְרוּרָה — « je retournerai vers
 les peuples une *safah berurah*, ==une lèvre clarifiée== » (*Sophonie* 3:9).
 
-==La chuqqah s'arrête ici, et c'est délibéré.== Elle n'a pas à décrire ce
+==La ḥuqqah s'arrête ici, et c'est délibéré.== Elle n'a pas à décrire ce
 registre : elle a seulement à établir ==pourquoi il devait exister==, ce qui
 suit de l'énoncé et de rien d'autre. Le reste est un chantier, et il est nommé
 en note.
 
 ### Ce que la technique ne franchit pas
 
-Reste la question qui a fait naître la matière de cette chuqqah, et il faut y
+Reste la question qui a fait naître la matière de cette ḥuqqah, et il faut y
 répondre ==depuis l'intérieur du corpus==, non avec des mots venus d'ailleurs.
 
 ==Tiens-toi dans la cour de [[Parʿoh]].== Il y a là des hommes de métier, les
@@ -399,10 +399,10 @@ d'une seule aptitude==, et une direction ne se détache pas de ce dont elle est
 la direction.
 
 ==Cela dit qu'on ne les possède pas séparément. Cela ne dit pas qu'elles font la
-même chose.== La treizième chuqqah le montre sur le couple qui vient d'être cité
+même chose.== La treizième ḥuqqah le montre sur le couple qui vient d'être cité
 comme exemple : la **binah** voit ce qui se tient ==entre== les choses — elle en
 dresse la carte, et elle peut la dresser d'un pays où elle n'a jamais marché ;
-la **daʿat** entre ==dedans==. Deux opérations distinctes, et une **chuqqah**
+la **daʿat** entre ==dedans==. Deux opérations distinctes, et une **ḥuqqah**
 n'est pas accessible à la première. ==Inséparables en possession, distinctes en
 opération== : les deux énoncés tiennent ensemble, et il faut les deux pour ne pas
 lire l'un contre l'autre. C'est d'ailleurs ce que l'orfèvre montrait déjà : trois d'entre
@@ -500,7 +500,7 @@ Voici la vérité, au regard de l'ontologie hébraïque antique.
 
 ## Le joint faible
 
-==La chuqqah dit ce qu'est un **kli** et comment il opère. Elle ne dit pas
+==La ḥuqqah dit ce qu'est un **kli** et comment il opère. Elle ne dit pas
 pourquoi celui-ci et pas celui-là.==
 
 C'est sa limite, et il faut la tenir fermement parce qu'on la franchit sans s'en
@@ -512,17 +512,17 @@ puis il passe à l'ouvrage.
 Qui comblerait ce silence par un mérite — il avait été fidèle, il s'était
 préparé — importerait exactement la catégorie que le §4.7 interdit, et il la
 ferait entrer par la porte la plus discrète : celle d'une question qui semble
-légitime. ==Le texte ne répond pas ; la chuqqah non plus.==
+légitime. ==Le texte ne répond pas ; la ḥuqqah non plus.==
 
 ==Et une seconde limite, qui touche la matière dont elle est tirée.== La question
-qui a produit cette chuqqah est née devant ==une liste de neuf==, formulée en
-grec dans une lettre de Shaul. La chuqqah soutient que ces neuf ne sont pas neuf
+qui a produit cette ḥuqqah est née devant ==une liste de neuf==, formulée en
+grec dans une lettre de Shaul. La ḥuqqah soutient que ces neuf ne sont pas neuf
 choses, et elle le soutient ==sans employer la liste== : tout ce qu'on vient de
 lire est établi sur des textes hébreux, avec des verbes hébreux. C'était la seule
 manière honnête de procéder, parce que ==défaire un découpage avec l'outil qui
 l'a produit== est un exercice que le lecteur a le droit de suspecter.
 
-Mais il faut le dire dans l'autre sens aussi : ==la chuqqah n'a pas démontré que
+Mais il faut le dire dans l'autre sens aussi : ==la ḥuqqah n'a pas démontré que
 la liste est fausse==. Elle a montré que l'hébreu ne construit pas la chose
 ainsi. Ce n'est pas la même proposition, et l'écart se refermera — ou non — le
 jour où les *Igerot* seront écrites, ce que le §7 réserve à l'auteur.
@@ -532,43 +532,43 @@ registre== qui ne passe pas par le bord du dicible. Elle ne dit rien de ce
 registre — ni ce qu'il est, ni comment on y entre, ni comment on le reconnaît.
 Elle s'appuie sur deux versets, dont l'un est ==une promesse non encore
 accomplie dans le corpus écrit==. C'est peu, et c'est assumé : le sujet mérite sa
-propre chuqqah, et il ne se traitera pas en trois paragraphes.
+propre ḥuqqah, et il ne se traitera pas en trois paragraphes.
 
 ---
 
-### Notes de la chuqqah
+### Notes de la ḥuqqah
 
-- *==Cette chuqqah est écrite d'après trois conversations de l'auteur==, déposées dans *restranscriptions/*. L'énoncé est le sien, et il y est posé en question : *« est-ce que au final tous les dons du ruach ne sont pas des aptitudes à lire et interagir avec son environnement ? Être capable de le lire et de le reconstruire ? Plus que de la vulgaire magie pour impressionner. »* La chuqqah répond oui, et va d'un cran plus loin : ==une aptitude à recevoir est un **kli**, et ce qu'un **kli** déplace est un **ʿolam**==. Les scènes, l'ordre des raisons, l'extraction de l'hébreu et le balisage sont du vault.*
+- *==Cette ḥuqqah est écrite d'après trois conversations de l'auteur==, déposées dans *restranscriptions/*. L'énoncé est le sien, et il y est posé en question : *« est-ce que au final tous les dons du ruach ne sont pas des aptitudes à lire et interagir avec son environnement ? Être capable de le lire et de le reconstruire ? Plus que de la vulgaire magie pour impressionner. »* La ḥuqqah répond oui, et va d'un cran plus loin : ==une aptitude à recevoir est un **kli**, et ce qu'un **kli** déplace est un **ʿolam**==. Les scènes, l'ordre des raisons, l'extraction de l'hébreu et le balisage sont du vault.*
 
-- *==Où elle est placée, et une réserve sur ce rang.== Elle ne tient qu'à partir de la cinquième, qui pose le **basar** du **naviʾ** comme **kli** et comme puissance ; et elle prolonge la sixième, qui a montré ==un seuil se déplacer sans que rien ne circule== entre deux **kelim** joints — elle nomme la loi que ce cas suivait, et l'étend à tout **kli**. ==Elle a été inscrite à la fin de la table, et c'est un choix de prudence, non de raison== : deux chuqqot ont été écrites en parallèle par d'autres sessions, l'une déjà rangée au huitième rang, et renuméroter une décision déjà prise aurait été pire qu'un ordre imparfait. ==À trancher par l'auteur== : celle-ci pose ce que les deux autres présupposent — la huitième dit ce qu'un **kli** dépense, et l'autre vers quoi il est tourné ; toutes deux supposent qu'on sache ==ce qu'un **kli** est==. Sa place de raison serait ==juste après la sixième==.*
+- *==Où elle est placée, et une réserve sur ce rang.== Elle ne tient qu'à partir de la cinquième, qui pose le **basar** du **naviʾ** comme **kli** et comme puissance ; et elle prolonge la sixième, qui a montré ==un seuil se déplacer sans que rien ne circule== entre deux **kelim** joints — elle nomme la loi que ce cas suivait, et l'étend à tout **kli**. ==Elle a été inscrite à la fin de la table, et c'est un choix de prudence, non de raison== : deux ḥuqqot ont été écrites en parallèle par d'autres sessions, l'une déjà rangée au huitième rang, et renuméroter une décision déjà prise aurait été pire qu'un ordre imparfait. ==À trancher par l'auteur== : celle-ci pose ce que les deux autres présupposent — la huitième dit ce qu'un **kli** dépense, et l'autre vers quoi il est tourné ; toutes deux supposent qu'on sache ==ce qu'un **kli** est==. Sa place de raison serait ==juste après la sixième==.*
 
-- *==Tout l'hébreu de cette chuqqah est extrait par programme== de `sources/he-wlc`, cantillation retirée, *maqqef* rendu par une espace, et normalisé en NFC. Les lemmes ont été relus un à un là où l'argument en dépend : *heʿlim* de *2 Rois* 4:27 porte bien le lemme 5956, ==la racine de l'**ʿolam**== ; *tevunah* d'*Exode* 31:3 porte 8394 et non 998, ==ce n'est donc pas la **binah** mais sa sœur de racine==, et la chuqqah le dit ; *safah* porte le même lemme 8193 pour la lèvre, le rivage et la lisière d'une tenture.*
+- *==Tout l'hébreu de cette ḥuqqah est extrait par programme== de `sources/he-wlc`, cantillation retirée, *maqqef* rendu par une espace, et normalisé en NFC. Les lemmes ont été relus un à un là où l'argument en dépend : *heʿlim* de *2 Rois* 4:27 porte bien le lemme 5956, ==la racine de l'**ʿolam**== ; *tevunah* d'*Exode* 31:3 porte 8394 et non 998, ==ce n'est donc pas la **binah** mais sa sœur de racine==, et la ḥuqqah le dit ; *safah* porte le même lemme 8193 pour la lèvre, le rivage et la lisière d'une tenture.*
 
 - *==Candidats intraduisibles, à trancher par l'auteur.== ==*safah*== d'abord, et c'est le plus sérieux : le mot tient ensemble la lèvre, le rivage et le bord d'un tissu, et aucun mot français ne porte les trois — « langue » perd le bord, « lèvre » perd la langue. Toute la couche sur [[Bavel]] repose sur cette unité, et elle est écrite ==sans le gras== faute de puce. ==Signalé, non tranché.== Ensuite ==*maleʾ*, *nuach*, *tsalach*, *shafakh*, *lavash*== — les cinq verbes de la rencontre : ils me semblent relever de fiches de `lexique/`, non de puces du §2.5, puisqu'ils se traduisent. ==Aucune de ces cinq fiches n'existe==, et c'est un manque : ce sont les verbes par lesquels le corpus dit la chose entière. Enfin ==*revach* et *reyach*== relèvent de `lexique/ruach.md` au titre des Formes du §2.5 ter, non d'entrées à part — mais la fiche ne les déclare pas encore.*
 
 - *==Des Shemot paraissent ici sans marque, faute de fiche== : Betsalel, Gidʿon, Shaul, Yosef, Dotan, Shunem, Eldad, Medad, le Karmel. Neuf en ont une et sont marqués : [[Mosheh]], [[Bavel]], [[Parʿoh]], [[Yaʿaqov]], [[Noach]], [[Mitsrayim]], [[ʾEliyahu]], [[ʾElisha]] et [[Sinai]]. ==Betsalel est le manque qui coûte le plus== : son **Shem** dit « à l'ombre de **ʾEl** », et la fiche `lexique/kli.md` l'attend déjà nommément pour le jour où *Shemot* sera écrit.*
 
-- *==Ce qui a été écarté, et au nom de quelle règle.== La matière raisonne presque entièrement en grec : *logos sophias*, *gnôsis*, *pistis*, *charismata iamatôn*, *energêmata dynameôn*, *diakrisis pneumatôn*, *hermêneia*. Rien de cela n'entre — non par purisme, mais parce que ==chacun de ces mots porte le découpage que la chuqqah défait==. Sont tombés avec eux : le mot ==« magie »== et ses trois termes grecs, remplacés par les *chartumim*, que le corpus met en scène lui-même ; le ==« champ ruach »== comme milieu où l'on opérerait, qui refait de la **Ruach** une substance étendue et contredit la racine ; les ==« lois de la nature »== et leur violation, qui n'ont aucun répondant hébreu ; et le ==**shalom** comme intégrité restaurée==, qui est juste mais appellerait son propre traitement. La distinction ==*avoir* / *être*== a été gardée, parce qu'elle n'est pas une catégorie mais un constat de grammaire — c'est la **Ruach** qui revêt Gidʿon, non l'inverse.*
+- *==Ce qui a été écarté, et au nom de quelle règle.== La matière raisonne presque entièrement en grec : *logos sophias*, *gnôsis*, *pistis*, *charismata iamatôn*, *energêmata dynameôn*, *diakrisis pneumatôn*, *hermêneia*. Rien de cela n'entre — non par purisme, mais parce que ==chacun de ces mots porte le découpage que la ḥuqqah défait==. Sont tombés avec eux : le mot ==« magie »== et ses trois termes grecs, remplacés par les *chartumim*, que le corpus met en scène lui-même ; le ==« champ ruach »== comme milieu où l'on opérerait, qui refait de la **Ruach** une substance étendue et contredit la racine ; les ==« lois de la nature »== et leur violation, qui n'ont aucun répondant hébreu ; et le ==**shalom** comme intégrité restaurée==, qui est juste mais appellerait son propre traitement. La distinction ==*avoir* / *être*== a été gardée, parce qu'elle n'est pas une catégorie mais un constat de grammaire — c'est la **Ruach** qui revêt Gidʿon, non l'inverse.*
 
-- *==Ce que la chuqqah laisse dehors, et qui devrait devenir une chuqqah.== Toute la troisième conversation porte sur ==la *safah*== : [[Bavel]] comme démultiplication des bords, les soixante-dix **goyim** de *Bereshit* 10, *Deutéronome* 32:8 et sa variante de Qumrân, la tradition du [[Sinai]] où la voix se divise, *Ésaïe* 28:11, *Sophonie* 3:9, *Joël* 3:1 — 2:28 dans les Bibles qui suivent le latin. Il y a là ==une chuqqah entière== — sur l'**ʿolam** du dicible —, et la couche écrite ici n'en retient que ce que l'énoncé exigeait. ==À décider par l'auteur== : je la tiens pour la plus nécessaire des chuqqot à venir, et elle ne peut pas être écrite dans celle-ci sans la déséquilibrer.*
+- *==Ce que la ḥuqqah laisse dehors, et qui devrait devenir une ḥuqqah.== Toute la troisième conversation porte sur ==la *safah*== : [[Bavel]] comme démultiplication des bords, les soixante-dix **goyim** de *Bereshit* 10, *Deutéronome* 32:8 et sa variante de Qumrân, la tradition du [[Sinai]] où la voix se divise, *Ésaïe* 28:11, *Sophonie* 3:9, *Joël* 3:1 — 2:28 dans les Bibles qui suivent le latin. Il y a là ==une ḥuqqah entière== — sur l'**ʿolam** du dicible —, et la couche écrite ici n'en retient que ce que l'énoncé exigeait. ==À décider par l'auteur== : je la tiens pour la plus nécessaire des ḥuqqot à venir, et elle ne peut pas être écrite dans celle-ci sans la déséquilibrer.*
 
-- *==Une réserve de numérotation.== *Exode* 8 porte deux découpages : le témoin hébreu numérote 8:11, 8:14 et 8:15 ce que plusieurs Bibles françaises numérotent 8:15, 8:18 et 8:19, d'après le latin. Les références données ici suivent ==le témoin hébreu==, comme le fait déjà la sixième chuqqah pour *Job* 40-41. Le §2.6 prévoit qu'un nom français porte un numéro reçu ; ==il ne prévoit pas que le numéro reçu diffère selon la Bible==, et le cas se présente pour la deuxième fois.*
+- *==Une réserve de numérotation.== *Exode* 8 porte deux découpages : le témoin hébreu numérote 8:11, 8:14 et 8:15 ce que plusieurs Bibles françaises numérotent 8:15, 8:18 et 8:19, d'après le latin. Les références données ici suivent ==le témoin hébreu==, comme le fait déjà la sixième ḥuqqah pour *Job* 40-41. Le §2.6 prévoit qu'un nom français porte un numéro reçu ; ==il ne prévoit pas que le numéro reçu diffère selon la Bible==, et le cas se présente pour la deuxième fois.*
 
-- *==Relue le 26 septembre 2026==, à la lumière des deux chuqqot insérées en
+- *==Relue le 26 septembre 2026==, à la lumière des deux ḥuqqot insérées en
   onzième et douzième. ==Deux renvois par rang== vers *savoir-n-est-pas-connaitre*
   ont été portés de « la onzième » à ==la treizième==, et son titre a été
   retourné le même jour — *Connaître n'est pas savoir* est devenu *Savoir n'est
   pas connaître*, ==parce que la faute du lecteur est de croire que savoir
   suffit==, non de confondre deux mots.*
 
-- *==Et une balise a changé de nature ici.== Cette chuqqah écrivait *shalom* en
+- *==Et une balise a changé de nature ici.== Cette ḥuqqah écrivait *shalom* en
   italique, parmi les termes grecs qu'elle écartait — *« le **shalom** comme
   intégrité restaurée, qui est juste »*. Le mot ==est devenu intraduisible le
   26 septembre 2026== : il est maintenant en or et mène à `lexique/shalom.md`.
   ==La phrase disait déjà ce que la fiche démontre==, et elle le disait sans
   pouvoir y renvoyer.*
 
-### Ce que la chuqqah engage dans le corpus
+### Ce que la ḥuqqah engage dans le corpus
 
 - *Genèse* 1:4 (en brouillon) — *vayar ... ki tov*, la grammaire du regard et de la parole.
 - *Genèse* 8:21 (verrouillé) — le *reyach* qui monte, et la racine de la **Ruach** prise du côté de l'odeur.
@@ -597,4 +597,4 @@ propre chuqqah, et il ne se traitera pas en trois paragraphes.
 
 ---
 
-*Chuqqah — à valider.*
+*Ḥuqqah — à valider.*

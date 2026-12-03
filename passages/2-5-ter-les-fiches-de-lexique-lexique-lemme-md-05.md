@@ -1,6 +1,6 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 5. Empreinte de la section : `a8e22b3c16f394d7`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 5. Empreinte de la section : `61cc273661f2f05d`. Régénérer : `python3 knowledge/decouper.py`.*
 
 ==Une occurrence n'est pas une forme de citation.== Le dagesh initial d'un mot
 dépend de ce qui le précède et des accents (Gesenius §21) ; le choisir comme

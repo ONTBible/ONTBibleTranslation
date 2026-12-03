@@ -1,6 +1,6 @@
-# Savoir n'est pas connaître — et une **chuqqah** ne se sait pas
+# Savoir n'est pas connaître — et une **ḥuqqah** ne se sait pas
 
-*(chuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
+*(ḥuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
 
 ---
 
@@ -16,7 +16,7 @@ Ce n'est pas une nuance de vocabulaire. C'est ==une différence de rapport== : c
 que l'on tient devant soi, et ce dans quoi l'on est entré.
 
 Et l'hébreu ancien en tire une conséquence que nous ne tirons pas. ==Une
-**chuqqah** ne relève pas du savoir.== Elle est gravée dans le réel ; on ne
+**ḥuqqah** ne relève pas du savoir.== Elle est gravée dans le réel ; on ne
 l'apprend pas, on l'habite — ou l'on n'est pas en rapport avec elle.
 
 ## La nécessité
@@ -71,9 +71,9 @@ distingue ici pour que le lecteur n'ait pas à trancher à notre place.
 
 ### Ce qui est gravé ne s'explique pas
 
-*Chaqaq* (חָקַק) — ==graver, inciser dans la pierre==. Le témoin n'en porte que
+*Ḥaqaq* (חָקַק) — ==graver, inciser dans la pierre==. Le témoin n'en porte que
 ==dix-neuf emplois du verbe==, et c'est peu pour un mot qui nomme un genre entier.
-Mais la chose qu'il produit paraît ==cent cinq fois== : la **chuqqah**.
+Mais la chose qu'il produit paraît ==cent cinq fois== : la **ḥuqqah**.
 
 Mets-toi devant l'acte. Un homme tient un ciseau contre une dalle et frappe. La
 pierre ==résiste== : rien ne s'écrit facilement. Il faut revenir, creuser,
@@ -83,16 +83,16 @@ retour== — on n'efface pas une entaille, on peut seulement casser la pierre.
 Trois choses en découlent, et elles sont dans le geste avant d'être dans le
 mot : ==une résistance==, ==une profondeur==, ==une permanence==.
 
-C'est pourquoi la **chuqqah** n'est pas du même ordre que ses voisines. Le
+C'est pourquoi la **ḥuqqah** n'est pas du même ordre que ses voisines. Le
 témoin les tient séparées et les compte séparément :
 
     mitsvah    181    ce qui est commandé — une directive à exécuter
     choq       127    la prescription ponctuelle
     mishpat    421    le jugement rendu — une logique qu'on peut exposer
-    chuqqah    105    ce qui est GRAVÉ — une structure où l'on opère
+    ḥuqqah    105    ce qui est GRAVÉ — une structure où l'on opère
 
 Un **mishpat** s'explique : c'est sa nature même, il ==rend== une décision et
-l'on peut suivre la raison. Une **chuqqah** ne s'explique pas — non parce
+l'on peut suivre la raison. Une **ḥuqqah** ne s'explique pas — non parce
 qu'elle serait obscure, mais parce qu'elle n'est pas de l'ordre de ce qui
 s'explique. ==Elle est inscrite dans le tissu du réel, pas promulguée
 par-dessus.==
@@ -102,7 +102,7 @@ s'ouvre sur trois mots :
 
     זֹאת חֻקַּת הַתּוֹרָה     zot chuqqat ha-Torah
 
-*Ceci est la **chuqqah** de la *Torah*.* Suit le rite de la vache rousse — un
+*Ceci est la **ḥuqqah** de la *Torah*.* Suit le rite de la vache rousse — un
 rite qui ==purifie ce qui est souillé et souille ceux qui l'accomplissent==. Le
 texte ne s'en explique jamais. Ce n'est pas une omission : ==il n'y a rien à
 expliquer==, parce qu'il ne s'agit pas d'un raisonnement à suivre mais d'un
@@ -146,11 +146,11 @@ ne s'obtient sans elle. Mais elle a un plafond, et il est de nature, non de
 degré : ==elle cartographie depuis l'extérieur de ce qu'elle cartographie==.
 Elle peut produire une carte exacte d'un pays où elle n'a jamais marché.
 
-C'est exactement ce que la **chuqqah** demande et qu'elle ne peut pas donner.
-Gravée dehors, la **chuqqah** attend ==un écho au-dedans== — et un écho ne se
+C'est exactement ce que la **ḥuqqah** demande et qu'elle ne peut pas donner.
+Gravée dehors, la **ḥuqqah** attend ==un écho au-dedans== — et un écho ne se
 dessine pas, il se produit ou il ne se produit pas.
 
-==Une précaution, parce que la neuvième chuqqah dit ce qui paraît l'inverse.==
+==Une précaution, parce que la neuvième ḥuqqah dit ce qui paraît l'inverse.==
 Elle pose que les six capacités de *Yeshayahu* 11:2 sont ==six directions d'une
 seule aptitude==, et qu'on ne saurait tenir l'une sans les autres — elle prend
 d'ailleurs pour exemple ==la **daʿat** sans la **binah**==. C'est vrai, et cela
@@ -177,7 +177,7 @@ Donc quand un texte dit que quelque chose s'inscrit sur le **lev**, il ne parle
 pas d'émotion. Il parle de ==la couche où les décisions se prennent==, c'est-à-
 dire de ce qu'un être est avant d'agir.
 
-==La sixième chuqqah l'avait déjà posé==, et il faut le dire plutôt que de le
+==La sixième ḥuqqah l'avait déjà posé==, et il faut le dire plutôt que de le
 redire comme si c'était neuf : elle y montre un homme dont le mouvement ==ne
 revient pas vers lui== mais va vers le **lev** d'un autre, et elle y lit ce que
 le français perd. On redit ici le peu qu'il faut pour que celle-ci se tienne
@@ -187,7 +187,7 @@ seule ; ==le reste est là-bas==, avec la chose prise comme une main se referme.
 
 ### On ne se grave pas soi-même
 
-Si la **daʿat** d'une **chuqqah** est une inscription, alors une question se
+Si la **daʿat** d'une **ḥuqqah** est une inscription, alors une question se
 pose, et elle est brutale : ==qui grave ?==
 
 Le corpus répond par un mot qu'il emploie ==sept fois==, et jamais à la légère.
@@ -281,7 +281,7 @@ qui doit se la donner.
 *J'ai donné ma *Torah* en leur dedans, et sur leur **lev** ==je l'écrirai==.*
 
 Et il faut regarder le verbe, parce qu'il n'est pas celui qu'on attend. Ce n'est
-pas *chaqaq*, graver. ==C'est *katav*, écrire.==
+pas *ḥaqaq*, graver. ==C'est *katav*, écrire.==
 
 ==Mais l'opposition n'est pas là où l'on croit, et le témoin le dit lui-même.==
 Les tables aussi sont ==écrites== — *Shemot* 31:18 et 34:1, *Devarim* 9:10
@@ -333,7 +333,7 @@ seulement ensuite, que **YHWH** ordonne de poser la main sur lui — *samakh*,
 déjà. Il ==engage celui qui le fait== — il met son propre poids sur la réalité
 de ce que l'autre porte. C'est pourquoi on ne pose pas les mains légèrement.
 
-==La cinquième chuqqah arrive au même énoncé par l'autre bout==, et aucune des
+==La cinquième ḥuqqah arrive au même énoncé par l'autre bout==, et aucune des
 deux ne le savait. Elle parle du **naviʾ**, non du **lev**, et elle conclut :
 *l'être est invariant, les actes sont contrôlables*. C'est mot pour mot ce qui
 précède — ==ce qu'on est ne s'atteste pas soi-même, ce qu'on fait se vérifie==.
@@ -350,16 +350,16 @@ trompe ==parce qu'il s'est placé là où l'on ne voit plus==.
 
 ## Le joint faible
 
-==Le témoin ne dit jamais que la **chuqqah** exige la **daʿat**.== C'est une
-lecture, et elle est celle de cette chuqqah. Ce que le témoin donne sont les
-pièces : que *chaqaq* est un geste de gravure, que la vache rousse est nommée
-**chuqqah** sans être expliquée, que *yadaʿ* dit l'union, que *bin* dit
+==Le témoin ne dit jamais que la **ḥuqqah** exige la **daʿat**.== C'est une
+lecture, et elle est celle de cette ḥuqqah. Ce que le témoin donne sont les
+pièces : que *ḥaqaq* est un geste de gravure, que la vache rousse est nommée
+**ḥuqqah** sans être expliquée, que *yadaʿ* dit l'union, que *bin* dit
 l'entre-deux. ==L'assemblage est de nous.==
 
 ==Les sept *tardemah* ne forment pas une doctrine.== Deux seulement sont des
 actes constitutifs — *Bereshit* 2 et 15. Les cinq autres sont autre chose : une
 torpeur de jugement en *Yeshayahu* 29, une torpeur qui ==appauvrit== en
-*Mishlei* 19. Le mot ne porte donc pas à lui seul ce que cette chuqqah lui fait
+*Mishlei* 19. Le mot ne porte donc pas à lui seul ce que cette ḥuqqah lui fait
 porter ; ==c'est le voisinage des deux premières qui le fait==, et un lecteur a
 le droit de peser cette distance autrement.
 
@@ -370,13 +370,13 @@ emplois ne dit rien de l'union. ==Le mot porte les deux registres, et seul le
 contexte les sépare== — exactement comme le français porte ses deux verbes sans
 les entendre.
 
-### Notes de la chuqqah
+### Notes de la ḥuqqah
 
-- *==Cette chuqqah est écrite d'après une conversation de l'auteur==, déposée
+- *==Cette ḥuqqah est écrite d'après une conversation de l'auteur==, déposée
   dans *restranscriptions/*. L'énoncé est sa formule : *« on sait la paroi mais
   on connaît l'intérieur […] savoir, c'est les règles, la surface ; connaître,
   c'est comprendre la structure et l'intériorité »*. La distinction
-  **binah** / **daʿat**, l'articulation à la **chuqqah**, la *tardemah* comme
+  **binah** / **daʿat**, l'articulation à la **ḥuqqah**, la *tardemah* comme
   condition, le *nakar* et l'antériorité de la **daʿat** de **YHWH** sont
   également de la matière. ==La mise en forme, l'ordre des raisons, les mesures
   et le balisage sont du vault.==*
@@ -387,7 +387,7 @@ les entendre.
   *Daniel*. Elle fait de la **daʿat** ==la sixième== des capacités de
   *Yeshayahu* 11:2 : elle est ==la cinquième==, et la sixième est **yirat YHWH**.
   Elle lit *Yirmeyahu* 31:33 comme une gravure répondant à une gravure : ==le
-  verset écrit *katav*, écrire==, non *chaqaq*.*
+  verset écrit *katav*, écrire==, non *ḥaqaq*.*
 
 - *==Relue avec l'auteur le 20 septembre 2026, et quatre choses ont changé.==
   ==L'énoncé et la stratigraphie ne coupaient pas au même endroit== : l'ouverture
@@ -403,16 +403,16 @@ les entendre.
   balise 165 fois sur 257.*
 
 - *==Un arbitrage que cette relecture a rendu visible, et qui dépasse cette
-  chuqqah.== Pharaon paraît ==37 fois== dans le dépôt et n'est ==jamais==
+  ḥuqqah.== Pharaon paraît ==37 fois== dans le dépôt et n'est ==jamais==
   balisé ; *Shaul* ==101 fois==, jamais non plus. Ce n'est donc pas un oubli
   d'ici : c'est une pratique constante que rien n'a écrite, et le §2.9 dit ce
   qu'il faut en penser — ==une pratique non écrite ne se compare à rien, donc
   elle ne peut pas diverger visiblement==. ==À trancher par l'auteur== : ces noms
   relèvent-ils de la couche des **Shemot** ? La question n'appartient pas à cette
-  chuqqah, mais c'est elle qui l'a fait voir.*
+  ḥuqqah, mais c'est elle qui l'a fait voir.*
 
 - *==Six termes travaillaient ici sans être déclarés== : *yadaʿ*, *bin*,
-  **nakar**, *chaqaq*, **tardemah** et *edut*. ==Deux sont tranchés le
+  **nakar**, *ḥaqaq*, **tardemah** et *edut*. ==Deux sont tranchés le
   20 septembre 2026== — **tardemah** et **nakar** sont intraduisibles, ont leur
   puce au §2.5 et leur fiche. Ce qui a emporté la décision n'était pas le sens
   mais ==ce que le témoin fait de chacun== : six des sept **tardemah** portent
@@ -420,9 +420,9 @@ les entendre.
   faire== ; et la racine de **nakar** donne aussi ==l'étranger==, 81 emplois, si
   bien que le français coupe en deux ce que l'hébreu tient d'un geste.
   *Yadaʿ* et *bin* restent là par leurs noms, **daʿat** et **binah**, comme
-  *qahal* l'est par le sien. *Chaqaq* et *edut* ==ne sont pas tranchés==.*
+  *qahal* l'est par le sien. *Ḥaqaq* et *edut* ==ne sont pas tranchés==.*
 
-- *==Ce que la chuqqah laisse dehors, et c'est désormais une règle.== La matière
+- *==Ce que la ḥuqqah laisse dehors, et c'est désormais une règle.== La matière
   porte une application à la constitution propre de l'auteur — les deux cornes,
   la période qu'il nomme la Torpeur, le **qahal** qu'il prépare —, et c'est une
   part considérable des 1495 lignes. ==Elle n'entre pas.== L'auteur avait demandé
@@ -433,7 +433,7 @@ les entendre.
   constitutivement== à l'énoncé : elle l'aurait illustré, ce qui n'est pas le
   même geste.*
 
-### Ce que la chuqqah engage dans le corpus
+### Ce que la ḥuqqah engage dans le corpus
 
 - *Bereshit* 2:21 (brouillon) — la première *tardemah*, et l'**ʾishah** édifiée
   pendant qu'il dort.
@@ -441,7 +441,7 @@ les entendre.
 - *Bereshit* 15:12 (verrouillé) — la seconde *tardemah*, et la **berith** qui se
   passe sans celui qu'elle engage.
 - *Bereshit* 42:7-8 (à écrire) — les deux sens de *nakar* dans un verset.
-- *Bemidbar* 19:2 (à écrire) — *zot chuqqat ha-Torah*, la **chuqqah** qui ne
+- *Bemidbar* 19:2 (à écrire) — *zot chuqqat ha-Torah*, la **ḥuqqah** qui ne
   s'explique pas.
 - *Devarim* 19:15 (à écrire) — les *edim*, et pourquoi un seul ne suffit pas.
 - *Yirmeyahu* 1:5 et 31:33 (à écrire) — l'antériorité de la **daʿat**, et
@@ -451,4 +451,4 @@ les entendre.
 
 ---
 
-*Chuqqah — à valider.*
+*Ḥuqqah — à valider.*

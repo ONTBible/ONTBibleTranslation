@@ -1,6 +1,6 @@
 # Un **kli** tourné vers soi ne reçoit plus rien
 
-*(chuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part
+*(ḥuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part
 ailleurs)*
 
 ---
@@ -74,7 +74,7 @@ lui qu'on lit au [[Sinai]] quand tout le peuple répond d'une seule voix —
 *vayaʿanu khol haʿam yachdav* (*vayaʿanu khol haʿam yachdav* /
 וַיַּעֲנוּ כָל הָעָם יַחְדָּו), *Exode* 19:8. ==Rien ne les distingue à la
 lettre, et ce sont deux racines== : le §2.5 le déclare. La ressemblance est
-belle, et elle ne démontre rien — cette chuqqah ==ne s'appuie pas dessus==, et le
+belle, et elle ne démontre rien — cette ḥuqqah ==ne s'appuie pas dessus==, et le
 joint faible dit ce qu'elle y perd.
 
 ### Le mot est dit de **YHWH**, et cela tranche
@@ -103,7 +103,7 @@ Et ni l'un ni l'autre ne dit une petitesse : les deux disent ==quelque chose que
 Le document de référence a déjà séparé deux choses que le français confond. Le
 **gibbor** est ==celui qui pèse== par sa capacité de contrainte. La **gevurah**
 est ==le pouvoir de mener à terme==, et elle ne se mesure pas à ce qu'elle écrase.
-Cette chuqqah ne refait pas la distinction : elle s'appuie dessus.
+Cette ḥuqqah ne refait pas la distinction : elle s'appuie dessus.
 
 Ce qu'elle ajoute est le statut de la chose. ==Une **gevurah** ne se possède pas
 comme une couleur d'yeux. Elle se tient comme un outil.==
@@ -132,7 +132,7 @@ rayons différents : ==ce dont un homme se glorifie==, et ==ce qu'il connaît==.
 
 ### Et voici où cela touche l'**ʿolam**
 
-La première chuqqah a posé que l'**ʿolam** est ==un rapport de perceptibilité== :
+La première ḥuqqah a posé que l'**ʿolam** est ==un rapport de perceptibilité== :
 non pas un lieu, mais le fait que quelque chose se dérobe ==à un regard donné==.
 D'où sa conséquence la plus dure : deux hommes devant la même scène, et pour l'un
 quelque chose se donne, pour l'autre rien — ==sans que la scène ait bougé==. La
@@ -140,7 +140,7 @@ différence est dans le **kli**, ==ce qui est apte à recevoir==.
 
 Elle disait que le **kli** décide. Elle ne disait pas ==ce qui décide du **kli**==.
 
-Cette chuqqah en nomme une chose, et une seule : ==vers quoi il est tourné==.
+Cette ḥuqqah en nomme une chose, et une seule : ==vers quoi il est tourné==.
 
 Un **kli** est constitué ==pour== recevoir. Il ne se remplit pas de ce qui existe,
 il se remplit de ==ce devant quoi il est placé==. Tourne-le vers le **maqom** — le
@@ -152,7 +152,7 @@ Ce n'est pas une privation de sens : c'est ==le fonctionnement normal d'un
 récipient==. Rien n'est en panne. Il est simplement ==orienté ailleurs==, et il
 rend fidèlement ce qui lui est présenté.
 
-==Deux propriétés distinctes, et il faut les garder séparées.== La chuqqah du
+==Deux propriétés distinctes, et il faut les garder séparées.== La ḥuqqah du
 gradient dit qu'un **kli** ==soutient== plus ou moins de **kavod** — c'est une
 question de résistance. Celle-ci dit qu'un **kli** ==est tourné== quelque part —
 c'est une question d'orientation. Les deux ne se déduisent pas l'une de l'autre :
@@ -280,7 +280,7 @@ pour la même perte==.
 
 ### Se faire voir coûte de voir
 
-Ce qui précède se retourne, et c'est ici que la chuqqah rejoint son objet.
+Ce qui précède se retourne, et c'est ici que la ḥuqqah rejoint son objet.
 
 Celui qui est dans la *gavhut* ==se fait voir== : il monte, il s'exalte, il
 occupe un rang. Toute sa position consiste à ==être regardé==.
@@ -365,13 +365,13 @@ Voici la vérité, au regard de l'ontologie hébraïque antique.
 
 ## Le joint faible
 
-==La chuqqah a renoncé à la parenté sur laquelle sa matière reposait.==
+==La ḥuqqah a renoncé à la parenté sur laquelle sa matière reposait.==
 
 L'échange dont elle est tirée tenait **ʿanah** pour ==une racine bifurquée== :
 courber d'un côté, répondre de l'autre, et les deux se recoupant — d'où le trait
 qui fait tout le sel de la matière, *l'**ʿanav** est celui qui répond au réel tel
 qu'il est*. Le §2.5 a déclaré le 12 septembre 2026 que ==ce sont deux racines==,
-que rien ne distingue à la lettre. La chuqqah a donc été rebâtie sur *courber*
+que rien ne distingue à la lettre. La ḥuqqah a donc été rebâtie sur *courber*
 seul.
 
 ==Ce qu'elle y perd== est la dérivation, qui était élégante. ==Ce qu'elle
@@ -382,7 +382,7 @@ Et il faut dire ce qui reste indécidable. Une langue qui joue constamment sur l
 homographes ==peut très bien avoir entendu les deux== sans qu'aucun lexicographe
 le concède. Mais une résonance n'est pas une dérivation — c'est la règle que le
 §2.9 pose ailleurs sous une autre forme, ==une racine partagée n'est pas une
-intention==, et cette chuqqah se l'applique à elle-même.
+intention==, et cette ḥuqqah se l'applique à elle-même.
 
 ==Et le **gazaz** est un transport, non un mot de l'orgueil.==
 
@@ -392,7 +392,7 @@ prélève par force : la figure est réelle et le corpus la connaît, il la nomm
 autrement. L'image vient de l'auteur, et elle est juste ; ==la langue ne l'a pas
 fixée==, et un lecteur a le droit de le savoir.
 
-==Une troisième chose, que la chuqqah refuse de faire.==
+==Une troisième chose, que la ḥuqqah refuse de faire.==
 
 Le même [[Mosheh]] frappe le rocher en *Nombres* 20, après avoir dit *est-ce de ce
 rocher que ==nous== ferons sortir de l'eau ?* — alors qu'il lui avait été dit de
@@ -407,17 +407,17 @@ Le §4.9 demande de laisser le texte muet là où il l'est ; il l'est ici.
 
 ---
 
-### Notes de la chuqqah
+### Notes de la ḥuqqah
 
-- *==Cette chuqqah est écrite d'après une conversation de l'auteur==, déposée dans *restranscriptions/*. L'énoncé est le sien : *« un **ʿanav** peut utiliser la **gevurah** comme outil sans en être possédé — il prend l'outil quand le champ le demande, il pose l'outil quand le champ ne le demande plus ; l'arrogant ne peut pas poser l'outil parce que l'outil est devenu son identité »*. L'ordre des raisons, le rattachement à l'**ʿolam**, les relevés dans le témoin hébreu et le balisage sont du vault.*
+- *==Cette ḥuqqah est écrite d'après une conversation de l'auteur==, déposée dans *restranscriptions/*. L'énoncé est le sien : *« un **ʿanav** peut utiliser la **gevurah** comme outil sans en être possédé — il prend l'outil quand le champ le demande, il pose l'outil quand le champ ne le demande plus ; l'arrogant ne peut pas poser l'outil parce que l'outil est devenu son identité »*. L'ordre des raisons, le rattachement à l'**ʿolam**, les relevés dans le témoin hébreu et le balisage sont du vault.*
 
-- *==Ce que la chuqqah a écarté, et au nom de quelle règle.== La matière expose la structure en termes de ==cause principale et cause instrumentale==, et nomme les deux pathologies ==narcissisme ontologique== et ==prédation ontologique==. Les premiers sont du vocabulaire scolastique d'origine grecque, les seconds de la psychologie moderne : le §4.7 les interdit tous les quatre. La même chose se dit en hébreu fonctionnel — ==qui est le sujet, qui est l'instrument== —, et c'est ce qui est écrit ici. Le mot « ego », présent dans la matière, est écarté pour la même raison.*
+- *==Ce que la ḥuqqah a écarté, et au nom de quelle règle.== La matière expose la structure en termes de ==cause principale et cause instrumentale==, et nomme les deux pathologies ==narcissisme ontologique== et ==prédation ontologique==. Les premiers sont du vocabulaire scolastique d'origine grecque, les seconds de la psychologie moderne : le §4.7 les interdit tous les quatre. La même chose se dit en hébreu fonctionnel — ==qui est le sujet, qui est l'instrument== —, et c'est ce qui est écrit ici. Le mot « ego », présent dans la matière, est écarté pour la même raison.*
 
 - *==Le rang n'est pas écrit dans ce fichier==, conformément à la feuille d'introduction, qui le déclare et le déclare seule. ==Celui que je propose est après la cinquième== — celle du **naviʾ** : elle a établi pour un seul homme, le porteur du **davar**, ce que celle-ci généralise à tout porteur d'un **kli**, et la sixième, qui « ne tient que sur la cinquième », tient aussi bien sur celle-ci. Placée à la fin, elle irait tout autant : chacune se lit seule.*
 
-- *==Elle recoupe la huitième sur un paragraphe, et il faut le dire avant que quelqu'un le découvre.== *La force répond à ce qui se dérobe* porte une section — *le **kli** bas est celui qu'on peut traverser* — qui tient déjà *Nombres* 12:3, le **kli** plein de lui-même qui n'a pas de place, et le critère : *celui dont la prise n'est pas l'identité peut poser la prise*. Les deux chuqqot ont été écrites le même jour, de deux matières différentes, sans se lire. ==Qu'elles tombent sur le même invariant vaut mieux qu'un accord négocié== ; il reste que la duplication est réelle. Elles ne portent pourtant pas le même mot — celle-là travaille *chazaq*, la prise qui cesse avec la brèche ; celle-ci travaille **gevurah** et **ʿanav**, et ce que l'orientation d'un **kli** fait à son **ʿolam**. ==À trancher par l'auteur== si le paragraphe commun doit être retiré d'un côté.*
+- *==Elle recoupe la huitième sur un paragraphe, et il faut le dire avant que quelqu'un le découvre.== *La force répond à ce qui se dérobe* porte une section — *le **kli** bas est celui qu'on peut traverser* — qui tient déjà *Nombres* 12:3, le **kli** plein de lui-même qui n'a pas de place, et le critère : *celui dont la prise n'est pas l'identité peut poser la prise*. Les deux ḥuqqot ont été écrites le même jour, de deux matières différentes, sans se lire. ==Qu'elles tombent sur le même invariant vaut mieux qu'un accord négocié== ; il reste que la duplication est réelle. Elles ne portent pourtant pas le même mot — celle-là travaille *chazaq*, la prise qui cesse avec la brèche ; celle-ci travaille **gevurah** et **ʿanav**, et ce que l'orientation d'un **kli** fait à son **ʿolam**. ==À trancher par l'auteur== si le paragraphe commun doit être retiré d'un côté.*
 
-- *==Les termes centraux ont été déclarés pendant que cette chuqqah s'écrivait.== Elle les tenait en italique et les proposait comme candidats ; le §2.5 a déclaré le 12 septembre 2026 **ʿanav**, **ʿanavah**, **ʿani**, **ʿoni**, **ʿanah**, **gavah** et **gazaz** — les sept, en deux familles prises entières. Le balisage a été repris en conséquence. ==Aucune de ces fiches n'existe encore dans `lexique/`== : le lecteur touchera sept mots d'or sans feuille au bout. ==À écrire==, et la matière de cette chuqqah en fournit une bonne part.*
+- *==Les termes centraux ont été déclarés pendant que cette ḥuqqah s'écrivait.== Elle les tenait en italique et les proposait comme candidats ; le §2.5 a déclaré le 12 septembre 2026 **ʿanav**, **ʿanavah**, **ʿani**, **ʿoni**, **ʿanah**, **gavah** et **gazaz** — les sept, en deux familles prises entières. Le balisage a été repris en conséquence. ==Aucune de ces fiches n'existe encore dans `lexique/`== : le lecteur touchera sept mots d'or sans feuille au bout. ==À écrire==, et la matière de cette ḥuqqah en fournit une bonne part.*
 
 - *==Deux termes travaillent encore sans déclaration== : *gavhut*, la hauteur du **lev**, qui est une forme de **gavah** et pourrait retomber sur sa fiche ; et *temunah*, la forme que contemple celui de *Nombres* 12:8. ==À trancher par l'auteur.==*
 
@@ -425,9 +425,9 @@ Le §4.9 demande de laisser le texte muet là où il l'est ; il l'est ici.
 
 - *==Un **Shem** manque à l'appel.== Le **gibbor** de *Shoftim* n'est pas nommé dans le corps, parce que sa fiche n'existe pas encore dans `lexique/` et qu'un nom propre sans fiche est un mot que le lecteur touchera pour rien. La scène se tient sans lui. ==À reprendre quand *Shoftim* sera écrit.==*
 
-- *==Ce que la chuqqah laisse dehors.== La matière porte une application à la constitution propre de l'auteur, qui appartient à son archive personnelle et n'en sort pas. Elle porte aussi le parallèle avec le **naviʾ** comme instrument, qui est l'objet entier de la cinquième chuqqah et n'est repris ici que dans la mesure où il fonde le critère.*
+- *==Ce que la ḥuqqah laisse dehors.== La matière porte une application à la constitution propre de l'auteur, qui appartient à son archive personnelle et n'en sort pas. Elle porte aussi le parallèle avec le **naviʾ** comme instrument, qui est l'objet entier de la cinquième ḥuqqah et n'est repris ici que dans la mesure où il fonde le critère.*
 
-### Ce que la chuqqah engage dans le corpus
+### Ce que la ḥuqqah engage dans le corpus
 
 - *Nombres* 12:1-8 (à écrire) — l'attaque, le mot **ʿanav**, et ce que cet homme reçoit : les deux dans le même paragraphe.
 - *Genèse* 15:13 et 16:11 (verrouillés) — les deux premiers emplois de la famille : celui qui courbe, et le **ʿoni** que **YHWH** entend.
@@ -442,8 +442,8 @@ Le §4.9 demande de laisser le texte muet là où il l'est ; il l'est ici.
 - *Psaumes* 18:36 et *2 Samuel* 22:36 (à écrire) — le mot dit de **YHWH** : le nom dans un témoin, le verbe dans l'autre, au même endroit du même vers.
 - *Proverbes* 16:18-19 (à écrire) — la hauteur de **Ruach** avant la chute.
 - *Exode* 19:8 (à écrire) — l'homographe *ʿanah*-répondre, au [[Sinai]] : à ne pas confondre avec **ʿanah**, et c'est le §2.5 qui le dit.
-- Les fiches *lexique/kli.md*, *lexique/gevurah.md*, *lexique/gibbor.md* et *lexique/maqom.md* portent les quatre termes sur lesquels la chuqqah repose.
+- Les fiches *lexique/kli.md*, *lexique/gevurah.md*, *lexique/gibbor.md* et *lexique/maqom.md* portent les quatre termes sur lesquels la ḥuqqah repose.
 
 ---
 
-*Chuqqah — à valider.*
+*Ḥuqqah — à valider.*

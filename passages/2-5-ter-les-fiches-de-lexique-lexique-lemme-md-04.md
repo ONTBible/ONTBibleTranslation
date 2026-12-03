@@ -1,6 +1,6 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 4. Empreinte de la section : `a8e22b3c16f394d7`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 4. Empreinte de la section : `61cc273661f2f05d`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Et pour les deux derniers, le §2.5 ter tranche seul : ==le numéro dit quel mot
 c'est, il ne dit pas ce qu'il veut dire==. *Esther* emploie `parashah` pour

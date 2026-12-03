@@ -515,7 +515,7 @@ seules demandent une main.
 | `ONTBibleApp` | **iOS** | arbre principal — leadeuse du dépôt |
 | `ONTBibleApp-android` | **Android** | poste actif |
 | `ONTBibleApp-mac` | **macOS** | poste actif |
-| `ONTBibleApp-chuqqot` | la manageuse | PR #313 |
+| `ONTBibleApp-ḥuqqot` | la manageuse | PR #313 |
 | `ONTBibleApp-index` | ==non réclamé== | commits du 11 septembre |
 | `ONTBibleApp-journal13` | ==non réclamé== | PR #302, commits des 13-14 |
 | `ONTBibleWebapp` | **le site** | arbre principal — leadeuse du dépôt |
@@ -4709,23 +4709,23 @@ d'exceptions vieillit, un nom tient.
 
 ---
 
-### 9 septembre 2026 — les chuqqot doivent paraître sans build, et se signaler
+### 9 septembre 2026 — les ḥuqqot doivent paraître sans build, et se signaler
 
 **La décision de l'auteur, d'abord.**
 
-> Les **chuqqot** voyagent par la ==mise à jour réseau du corpus==, comme les
+> Les **ḥuqqot** voyagent par la ==mise à jour réseau du corpus==, comme les
 > fiches de `lexique/` — elles atteignent les apps ==déjà installées==, sans
 > compilation ni revue Apple. Et leur arrivée est ==notifiée au lecteur==.
 
 **Ce que ça engage, et ce n'est pas seulement du transport.** Une fiche de
 lexique arrive en silence : personne ne l'attend, et on la trouve en touchant
-un mot. Une **chuqqah** est ==un texte qu'on lit==, pas un secours qu'on
+un mot. Une **ḥuqqah** est ==un texte qu'on lit==, pas un secours qu'on
 consulte — elle n'atteint son lecteur que s'il apprend qu'elle existe.
 
 C'est pourquoi les deux moitiés de la décision tiennent ensemble : livrer sans
 build ==sans le dire== reviendrait à écrire pour un dossier.
 
-**Un préalable qui n'est qu'à l'auteur.** Les six chuqqot vivent dans
+**Un préalable qui n'est qu'à l'auteur.** Les six ḥuqqot vivent dans
 `brouillons/chuqqot/` et portent toutes la mention ==à valider==. Or le §12 du
 `CLAUDE.md` du vault pose que `brouillons/` ==ne voyage pas== dans la
 distribution, et que le passage vers `locked/` est ==l'acte de l'auteur==.
@@ -4737,14 +4737,14 @@ contenu.
 
 **Ce que ça demande à chaque dépôt.**
 
-- **`ONTBibleApp`** — que les **chuqqot** entrent dans le paquet que la mise à
+- **`ONTBibleApp`** — que les **ḥuqqot** entrent dans le paquet que la mise à
   jour réseau transporte, au même titre que les fiches, et qu'une notification
   signale leur arrivée. C'est là que tout se joue.
 - **`ONTBibleWebapp`** — le site compile `dist/` : il les aura par la
   reconstruction, sans mécanisme propre. Reste à savoir s'il les signale, et par
   quoi — il n'a pas de notification système.
 - **`ONTBibleTranslation`** — rien à écrire pour le transport. Le §12 devra
-  dire ce qu'il advient des **chuqqot** dans le flux `brouillons/` → `locked/`,
+  dire ce qu'il advient des **ḥuqqot** dans le flux `brouillons/` → `locked/`,
   puisqu'elles ne sont ni une intro ni un chapitre de slot.
 
 ---
@@ -4871,7 +4871,7 @@ que le tampon `BUILD SUCCESSFUL`, comme l'étape des tests le faisait déjà.
 
 ### La garde neuve a rougi à son premier tour, sur autre chose
 
-`verifierLeCorpus` a arrêté `chuqqot.json` : un document que le pipeline produit
+`verifierLeCorpus` a arrêté `ḥuqqot.json` : un document que le pipeline produit
 depuis le 10 septembre, dont iOS a un onglet entier, et qu'Android n'ouvre nulle
 part. Exclu de la copie, inscrit aux connus avec sa raison, écart consigné.
 
@@ -4942,12 +4942,12 @@ laissé exister le trou qu'elle devait fermer.
 
 **ONTBibleApp** — `-dontwarn com.google.errorprone.annotations.**` dans
 `proguard-rules.pro` ; le job `Android` construit `:app:bundleRelease` (environ
-3 à 4 minutes de plus sur chaque PR) ; `chuqqot.json` exclu de la copie ;
+3 à 4 minutes de plus sur chaque PR) ; `ḥuqqot.json` exclu de la copie ;
 `versionName` à `0.1.1`.
 
 **ONTBibleWebapp** — le site lit `dist/` lui aussi, et rien n'y vérifie qu'un
 document neuf a un lecteur. Deux sont arrivés en trois jours. La question à se
-poser : `prononciation.json` et `chuqqot.json` sont-ils servis, ignorés, ou
+poser : `prononciation.json` et `ḥuqqot.json` sont-ils servis, ignorés, ou
 embarqués sans être lus ?
 
 **ONTBibleTranslation** — rien à changer. Mais le vault est la source du glob :
@@ -5403,17 +5403,17 @@ Sans ces trois lignes, un pourcentage mesure le système de fichiers autant que
 la règle éprouvée.
 
 
-## 18 septembre 2026 — le dépôt a ses chuqqot, et on répare depuis elles
+## 18 septembre 2026 — le dépôt a ses ḥuqqot, et on répare depuis elles
 
 **Consigne de l'auteur**, portée aux sept sessions. Ses mots :
 
-> « au final le projet ONT lui même a ses propre chuqqot les choses graver qui
+> « au final le projet ONT lui même a ses propre ḥuqqot les choses graver qui
 > regisse le reste, et les manifestation qui en decoule »
 
-> « toujours se fier aux ONT's chuqqot pour construire et toujours reparer a
+> « toujours se fier aux ONT's ḥuqqot pour construire et toujours reparer a
 > partir d'elles »
 
-**Ce que sont les chuqqot du dépôt.** Des énoncés qu'on ==n'argumente plus== et
+**Ce que sont les ḥuqqot du dépôt.** Des énoncés qu'on ==n'argumente plus== et
 qu'on ==invoque pour trancher autre chose== : `**...**` est exclusivement
 l'intraduisible ; le témoin fait foi ; on restitue l'ambiguïté au lieu de la
 trancher (§4.11) ; aucune catégorie extérieure n'entre (§4.7) ; une seule source
@@ -5758,7 +5758,7 @@ cette branche porte que la cible n'a pas*, et elle se pose fichier par fichier.
 
 ### Le motif de fond
 
-La dixième **chuqqah** soutient qu'une **chuqqah** ==ne se sait pas, elle
+La dixième **ḥuqqah** soutient qu'une **ḥuqqah** ==ne se sait pas, elle
 s'habite==. Personne n'a jamais *appris* le §2.5 : on s'y cogne. Ce n'est pas de
 la **binah** — on ne cartographie pas ces règles depuis le dehors, on travaille
 dedans, et c'est ==en en sortant== qu'on s'en aperçoit.
@@ -5770,7 +5770,7 @@ qui ne l'ouvre que bloquée s'en sert mal — et c'est le même défaut que la b
 de connaissances a révélé le 16 : *l'outil ne dort pas parce qu'il serait
 mauvais, il dort parce que le réflexe n'est pas installé*.
 
-**Ce qu'ils partagent avec les chuqqot du corpus est la forme, non le rang.**
+**Ce qu'ils partagent avec les ḥuqqot du corpus est la forme, non le rang.**
 Les énoncés du corpus sont ceux d'une ontologie ancienne ; ceux du document de
 référence ne sont que les conventions d'un projet. L'observation vaut par sa
 structure — ce qui est gravé régit, et le reste en découle —, et elle ne tire
@@ -5895,7 +5895,7 @@ atomiquement, ==sans compilation ni revue Apple==.
 L'auteur travaille une thèse sur la motivation du langage hébreu, et un exemple
 y revient partout : la famille פ-ר — *parad* séparer, *paras* rompre, *paraq*
 arracher, *parar* briser. Un noyau « rupture » ==semble== apparaître. C'est ce
-« semble » qu'on a voulu tuer ou confirmer avant qu'il entre dans une chuqqah.
+« semble » qu'on a voulu tuer ou confirmer avant qu'il entre dans une ḥuqqah.
 
 ### Le dispositif, et pourquoi il fallait qu'il soit aveugle
 
@@ -6099,10 +6099,10 @@ question que la sienne*, prise par le bout de celui qui mesure.
 
 **Le site.** La page « Le pourquoi » fait dire à l'ONT *« une racine ne décide
 pas d'un sens, seul l'usage le fait »* (PR #161, en attente de l'auteur). Une
-chuqqah qui poserait *« rien n'est arbitraire »* aurait l'air de la contredire.
+ḥuqqah qui poserait *« rien n'est arbitraire »* aurait l'air de la contredire.
 Les deux tiennent ensemble ==à une condition== : dire que **motivé** n'est pas
 **déterminant**. Un nom délibérément choisi ne dit pas pour autant ce que la
-chose fait aujourd'hui. ==Si la chuqqah ne l'écrit pas, quelqu'un la citera un
+chose fait aujourd'hui. ==Si la ḥuqqah ne l'écrit pas, quelqu'un la citera un
 jour pour passer outre la page.==
 
 **Deux chiffres rectifiés** avant qu'ils voyagent : Blasi et al. 2016 a analysé
@@ -6116,7 +6116,7 @@ le projet reproche ailleurs.
 `restranscriptions/`, ==ignorée par git et par `decisions.py`== depuis la PR
 #127. Le dépôt est public, et *git n'oublie pas*. ==Ce qui voyage d'une
 retranscription n'est jamais le fichier — c'est ce qu'on en tire :== une
-chuqqah, une fiche, une entrée de glossaire. La présente entrée en est
+ḥuqqah, une fiche, une entrée de glossaire. La présente entrée en est
 l'application.
 
 ---

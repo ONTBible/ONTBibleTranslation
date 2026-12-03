@@ -1,6 +1,6 @@
 # 12. FONDATIONS DE RÉFÉRENCE
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 12. FONDATIONS DE RÉFÉRENCE », partie 1. Empreinte de la section : `4fa339ab50dcd362`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 12. FONDATIONS DE RÉFÉRENCE », partie 1. Empreinte de la section : `1a111aefc94437e8`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Les Fondations verrouillées sont la référence stylistique et terminologique absolue de l'ONT. Consulter ces fichiers pour vérifier la cohérence de toute nouvelle traduction.
 
@@ -31,10 +31,10 @@ unité d'un drapeau `locked`. `dist/books/bereshit.json` contient bien *Bereshit
 une référence pour les suivantes. Ce qui voyage voyage dès qu'il est écrit.
 
 **Ce qui ne voyage pas** : `context/`, `sessions/`, `scripts/` — et tout ce qui
-n'entre dans aucun livre. C'est le cas des **chuqqot** au 9 septembre 2026 :
+n'entre dans aucun livre. C'est le cas des **ḥuqqot** au 9 septembre 2026 :
 elles vivent dans `brouillons/chuqqot/`, mais ==le pipeline organise par livre==
 et elles n'en sont pas un. `dist/books/` n'en porte aucune, et le seul écho du
-mot au manifeste est `stats/unusedEntries: chuqqah`. ==Leur chemin d'émission
+mot au manifeste est `stats/unusedEntries: ḥuqqah`. ==Leur chemin d'émission
 reste à écrire==, et c'est ce que la décision du 9 septembre demande à
 `ONTBibleApp`.
 
