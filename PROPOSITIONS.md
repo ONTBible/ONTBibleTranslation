@@ -56,6 +56,57 @@ information, et il se voit.
 
 ---
 
+## #146 · La liste blanche du het — matériau pour la passe `ch` → `ḥ`
+
+    ouverte le   28 novembre 2026, par le vault
+    vers         main
+    état         ouverte — ==matériau, non convention ; attend l'auteur et le pipeline==
+
+**Pourquoi.** L'auteur a décidé le 28 novembre que le het passerait de `ch` à
+`ḥ`, après avoir vu les trois collisions de slug que le relevé a trouvées. La
+passe ==ne peut pas être mécanique== : mesuré, le corpus porte 2905 occurrences
+marquées à « ch » contre ==2662 occurrences de mots français== — « chose » 746
+fois, « chapitre » 241. Un remplacement au motif les emporterait.
+
+Ce document range les preuves pour que la passe soit faisable : chaque forme
+avec l'hébreu qui l'atteste, ou déclarée sans preuve.
+
+    1 · à convertir, het attesté            244 formes · 2302 occurrences
+    2 · à convertir, via un composant        15 formes ·  189
+    3 · exclusions déclarées                  2 formes ·  186
+    4 · fautes préexistantes, AVANT           7 formes ·   14
+    5 · à lire, comptes discordants           6 formes ·   21
+    6 · résidu déclaré, sans preuve         157 formes ·  275
+
+**Ce que ça engage, et c'est un ordre d'exécution.** ==Le pipeline change
+d'abord.== `slugify` retire les marques combinantes, donc `ḥ` devient `h`, et
+trois paires de fiches se percutent — `Haran`/`Charan`, `Ham`/`Cham`,
+`hayah`/`chayah`, chacune opposant un he à un het. ==C'est la conflation du
+8 septembre recréée structurellement==, et le précédent est dans `inline.rs` :
+les demi-anneaux sont gardés parce que `malʾakh` et `malakh` tombaient sur la
+même clé. Le correctif est demandé à iOS.
+
+**Pour la relire.** Trois choses méritent le regard plus que les listes :
+
+- ==les deux exclusions sont déclarées, non oubliées== — `ch` le nom du
+  digramme (159 occurrences) et `Bach`, le mot allemand que le §2.12 cite pour
+  expliquer le khaf (27). Les convertir produirait des phrases qui disent le
+  contraire de ce qu'elles expliquent ;
+- ==les sept fautes préexistantes se corrigent avant==, dans un commit séparé,
+  sans quoi la conversion les rend invisibles. Trois se contredisent ==dans leur
+  propre ligne==, et `lorech` pour `לֹטֵשׁ` porte ==deux lettres fausses== quand
+  la glose voisine nomme la racine *latash* ;
+- ==le résidu est déclaré et non masqué==. 157 formes sans preuve, à lire une
+  par une. Il n'est pas résolu par programme parce qu'apparier une
+  translittération à un lemme du témoin demanderait de translittérer à l'envers,
+  et le §2.5 ter l'interdit : le mode d'échec n'est pas l'inertie, c'est la
+  substitution silencieuse.
+
+**Pourquoi elle n'est pas fusionnée.** Le document vit dans `context/`, qui ne
+voyage pas, et ==il ne décide rien==. Mais la règle qu'il prépare touche 2905
+occurrences, 60 fiches et 15 fichiers verrouillés : elle appartient à l'auteur,
+et la passe attend le pipeline. ==Même réserve que #144.==
+
 ## #142 · Verser l'instrument qui compte les fiches atteignables
 
     ouverte le   28 novembre 2026, par le vault
