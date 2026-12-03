@@ -5,7 +5,7 @@ et rien, dans sa graphie, ne vous avertit quand vous vous trompez.
 
 ## Le cas qui a fait écrire cette feuille
 
-L'auteur de l'ONT prononçait [[Chanokh-qui-marche-avec-Elohim|Chanokh]]
+L'auteur de l'ONT prononçait [[Ḥanokh-qui-marche-avec-Elohim|Ḥanokh]]
 ==« cha-no-q »== : le *ch* de « chat », et le *kh* d'un *q*.
 
 Les deux consonnes sont fausses. Déplions le mot lettre par lettre —
@@ -47,7 +47,7 @@ l'œil français lit *ch* comme « chat ».
 
 Deux exemples où l'on entend la différence dans un seul mot :
 
-- **chokhmah** — le *ch* est un het, le *kh* est un khaf. ==Si les deux sonnent
+- **ḥokhmah** — le *ch* est un het, le *kh* est un khaf. ==Si les deux sonnent
   pareil, l'un des deux est faux== ;
 - **malʾakh** — l'apostrophe est un alef, qui ==coupe la syllabe== ; le *kh*
   final est un khaf.
@@ -86,7 +86,7 @@ Deux phénomènes qui expliquent des formes qu'on croirait irrégulières.
 se dit à peu près « be-ré-chit », avec un premier *e* fugitif.
 
 ==Le patach furtif== glisse un *a* avant un het ou un ayin final, pour que la
-consonne puisse se prononcer. C'est lui qui fait **ruach** et non « rouh » — le
+consonne puisse se prononcer. C'est lui qui fait **ruaḥ** et non « rouh » — le
 *a* qu'on entend ==n'est pas dans les consonnes du mot==, il est là pour rendre
 la dernière prononçable.
 
@@ -98,11 +98,11 @@ C'est aussi la raison pour laquelle le het final s'écrit *ch* et non *h* :
 Il tombe ==presque toujours sur la dernière syllabe==. C'est le contraire du
 réflexe français, qui l'attire vers l'avant du mot.
 
-- Chanokh se dit *cha-NOKH*, et non *CHA-nokh*
+- Ḥanokh se dit *cha-NOKH*, et non *CHA-nokh*
 - Avraham se dit *av-ra-HAM*, et non *a-VRA-ham*
 - Elohim se dit *e-lo-HIM*, et non *é-LO-him*
 
-Quelques mots portent l'accent sur l'avant-dernière — **chesed** se dit
+Quelques mots portent l'accent sur l'avant-dernière — **ḥesed** se dit
 *CHE-sed* —, et les fiches le signalent au cas par cas.
 
 ## Ce que chaque fiche porte

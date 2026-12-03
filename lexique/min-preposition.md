@@ -126,8 +126,8 @@ préposition, elle, ne tranche pas.
 
 ## Voir aussi
 
-*min*, l'espèce — l'homographe, et rien d'autre en commun. *ʾachar*, avec
-laquelle elle se combine : *meʾacharav*, « de derrière lui ». *ʾadamah* et
+*min*, l'espèce — l'homographe, et rien d'autre en commun. *ʾaḥar*, avec
+laquelle elle se combine : *meʾaḥarav*, « de derrière lui ». *ʾadamah* et
 l'**ʾAdam**, que ce mot relie.
 
 ## Ce sur quoi cette fiche repose

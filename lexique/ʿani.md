@@ -26,7 +26,7 @@ Or ==en huit endroits du témoin hébreu, ce qui est écrit et ce qui est lu ne 
 
 Ce n'est pas une inattention qui se répète huit fois. C'est qu'==il n'y avait rien à choisir==. Le dos est dans la même position, et ce qui l'y a mis ne change pas la position. Là où le français doit trancher entre une condition subie et une disposition tenue, ==l'hébreu n'a pas la question==.
 
-Et le cas le plus parlant est celui d'un verset qu'on cite toujours du côté de la vertu : *mieux vaut être bas de **Ruach** avec les **ʿanavim** que partager le butin avec les hautains*. ==Ce verset-là est l'un des huit.== Ses consonnes écrivent *ʿaniyim*, les courbés par la vie ; c'est la lecture qui dit *ʿanavim*. La phrase qu'on emploie pour opposer l'humilité à la pauvreté est écrite, dans le témoin, ==avec le mot de la pauvreté==.
+Et le cas le plus parlant est celui d'un verset qu'on cite toujours du côté de la vertu : *mieux vaut être bas de **Ruaḥ** avec les **ʿanavim** que partager le butin avec les hautains*. ==Ce verset-là est l'un des huit.== Ses consonnes écrivent *ʿaniyim*, les courbés par la vie ; c'est la lecture qui dit *ʿanavim*. La phrase qu'on emploie pour opposer l'humilité à la pauvreté est écrite, dans le témoin, ==avec le mot de la pauvreté==.
 
 ## Ce que le pluriel devient chez les neviʾim
 

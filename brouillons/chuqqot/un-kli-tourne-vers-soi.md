@@ -58,7 +58,7 @@ qu'on se soit courbé soi-même.
 
 Le document de référence en tire une trajectoire qu'il faut avoir vue, parce
 qu'elle est faite des trois premiers emplois de la famille : Mitsrayim ==courbe==
-un peuple (*Genèse* 15:13) ; **YHWH** entend le **ʿoni** d'une **shifchah** en
+un peuple (*Genèse* 15:13) ; **YHWH** entend le **ʿoni** d'une **shifḥah** en
 fuite, non celui de sa maîtresse (*Genèse* 16:11) ; et le plus courbé de tous
 est ==celui qui ira tenir devant Pharaon== (*Nombres* 12:3).
 
@@ -71,7 +71,7 @@ question est *qu'est-ce que c'est ?* — et non *qu'est-ce que cela dit de moi ?
 ==Un second mot s'écrit exactement pareil, et il ne faut pas les confondre.== Le
 corpus emploie un autre *ʿanah*, qui veut dire ==répondre, témoigner== : c'est
 lui qu'on lit au [[Sinai]] quand tout le peuple répond d'une seule voix —
-*vayaʿanu khol haʿam yachdav* (*vayaʿanu khol haʿam yachdav* /
+*vayaʿanu khol haʿam yaḥdav* (*vayaʿanu khol haʿam yaḥdav* /
 וַיַּעֲנוּ כָל הָעָם יַחְדָּו), *Exode* 19:8. ==Rien ne les distingue à la
 lettre, et ce sont deux racines== : le §2.5 le déclare. La ressemblance est
 belle, et elle ne démontre rien — cette ḥuqqah ==ne s'appuie pas dessus==, et le
@@ -112,7 +112,7 @@ Le corpus le dit en propres termes, et il vaut la peine d'entendre la phrase
 entière (*Jérémie* 9:22-23) :
 
 *ʾal yithallel chakham bechokhmato* — que le sage ne se glorifie pas de sa
-**chokhmah** ; *veʾal yithallel hagibbor bigvurato* (*veʾal yithallel hagibbor
+**ḥokhmah** ; *veʾal yithallel hagibbor bigvurato* (*veʾal yithallel hagibbor
 bigvurato* / וְאַל יִתְהַלֵּל הַגִּבּוֹר בִּגְבוּרָתוֹ) — que le **gibbor** ne se
 glorifie pas de sa **gevurah** ; que le riche ne se glorifie pas de sa richesse.
 
@@ -190,10 +190,10 @@ pas droit==. C'est très exactement l'opération de la **yirah** — se tenir au
 qui est le sien — prise par son autre bout.
 
 Le corpus dit d'ailleurs ce que cette position produit : *lifnei shever gaʾon,
-velifnei khishalon govah ruach* (*govah ruach* / גֹּבַהּ רוּחַ) — ==avant la
-brisure, l'exaltation ; avant la chute, la hauteur de **Ruach**== (*Proverbes*
+velifnei khishalon govah ruaḥ* (*govah ruaḥ* / גֹּבַהּ רוּחַ) — ==avant la
+brisure, l'exaltation ; avant la chute, la hauteur de **Ruaḥ**== (*Proverbes*
 16:18). Et le verset suivant met la balance à l'endroit : mieux vaut être ==bas de
-**Ruach**== avec les **ʿanavim** que partager le butin avec les hautains.
+**Ruaḥ**== avec les **ʿanavim** que partager le butin avec les hautains.
 
 ### Le coupeur, et l'honnêteté qu'on lui doit
 
@@ -259,7 +259,7 @@ pas en la regardant s'exercer : ==les deux hommes font le même geste==.
 On le sait ==au moment où l'outil se retire==.
 
 Le livre des *Shoftim* raconte un **gibbor** dont la force n'a jamais été sienne :
-elle venait sur lui, la **Ruach** ==fondait== sur lui, et elle repartait. Un soir
+elle venait sur lui, la **Ruaḥ** ==fondait== sur lui, et elle repartait. Un soir
 on le réveille en criant que l'ennemi est là. Il se lève et il dit : *je sortirai
 comme les autres fois, et je me secouerai*. Puis le texte ajoute cinq mots qui
 sont parmi les plus lourds du corpus :
@@ -415,7 +415,7 @@ Le §4.9 demande de laisser le texte muet là où il l'est ; il l'est ici.
 
 - *==Le rang n'est pas écrit dans ce fichier==, conformément à la feuille d'introduction, qui le déclare et le déclare seule. ==Celui que je propose est après la cinquième== — celle du **naviʾ** : elle a établi pour un seul homme, le porteur du **davar**, ce que celle-ci généralise à tout porteur d'un **kli**, et la sixième, qui « ne tient que sur la cinquième », tient aussi bien sur celle-ci. Placée à la fin, elle irait tout autant : chacune se lit seule.*
 
-- *==Elle recoupe la huitième sur un paragraphe, et il faut le dire avant que quelqu'un le découvre.== *La force répond à ce qui se dérobe* porte une section — *le **kli** bas est celui qu'on peut traverser* — qui tient déjà *Nombres* 12:3, le **kli** plein de lui-même qui n'a pas de place, et le critère : *celui dont la prise n'est pas l'identité peut poser la prise*. Les deux ḥuqqot ont été écrites le même jour, de deux matières différentes, sans se lire. ==Qu'elles tombent sur le même invariant vaut mieux qu'un accord négocié== ; il reste que la duplication est réelle. Elles ne portent pourtant pas le même mot — celle-là travaille *chazaq*, la prise qui cesse avec la brèche ; celle-ci travaille **gevurah** et **ʿanav**, et ce que l'orientation d'un **kli** fait à son **ʿolam**. ==À trancher par l'auteur== si le paragraphe commun doit être retiré d'un côté.*
+- *==Elle recoupe la huitième sur un paragraphe, et il faut le dire avant que quelqu'un le découvre.== *La force répond à ce qui se dérobe* porte une section — *le **kli** bas est celui qu'on peut traverser* — qui tient déjà *Nombres* 12:3, le **kli** plein de lui-même qui n'a pas de place, et le critère : *celui dont la prise n'est pas l'identité peut poser la prise*. Les deux ḥuqqot ont été écrites le même jour, de deux matières différentes, sans se lire. ==Qu'elles tombent sur le même invariant vaut mieux qu'un accord négocié== ; il reste que la duplication est réelle. Elles ne portent pourtant pas le même mot — celle-là travaille *ḥazaq*, la prise qui cesse avec la brèche ; celle-ci travaille **gevurah** et **ʿanav**, et ce que l'orientation d'un **kli** fait à son **ʿolam**. ==À trancher par l'auteur== si le paragraphe commun doit être retiré d'un côté.*
 
 - *==Les termes centraux ont été déclarés pendant que cette ḥuqqah s'écrivait.== Elle les tenait en italique et les proposait comme candidats ; le §2.5 a déclaré le 12 septembre 2026 **ʿanav**, **ʿanavah**, **ʿani**, **ʿoni**, **ʿanah**, **gavah** et **gazaz** — les sept, en deux familles prises entières. Le balisage a été repris en conséquence. ==Aucune de ces fiches n'existe encore dans `lexique/`== : le lecteur touchera sept mots d'or sans feuille au bout. ==À écrire==, et la matière de cette ḥuqqah en fournit une bonne part.*
 
@@ -440,7 +440,7 @@ Le §4.9 demande de laisser le texte muet là où il l'est ; il l'est ici.
 - *Ésaïe* 2:11-17 (à écrire) — les yeux de la *gavhut*, et la hauteur rendue à qui elle revient.
 - *Sophonie* 2:3 (à écrire) — *cherchez la ʿanavah, peut-être serez-vous mis à couvert*.
 - *Psaumes* 18:36 et *2 Samuel* 22:36 (à écrire) — le mot dit de **YHWH** : le nom dans un témoin, le verbe dans l'autre, au même endroit du même vers.
-- *Proverbes* 16:18-19 (à écrire) — la hauteur de **Ruach** avant la chute.
+- *Proverbes* 16:18-19 (à écrire) — la hauteur de **Ruaḥ** avant la chute.
 - *Exode* 19:8 (à écrire) — l'homographe *ʿanah*-répondre, au [[Sinai]] : à ne pas confondre avec **ʿanah**, et c'est le §2.5 qui le dit.
 - Les fiches *lexique/kli.md*, *lexique/gevurah.md*, *lexique/gibbor.md* et *lexique/maqom.md* portent les quatre termes sur lesquels la ḥuqqah repose.
 

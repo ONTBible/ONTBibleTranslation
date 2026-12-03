@@ -45,7 +45,7 @@ Les 51 emplois de *Genèse* 1-19, relevés sur le témoin ; le verbe y est le tr
 
 ## Formes
 
-boʾ · vayavoʾ · baʾah · boʾakha · vayaveʾ · vayeviʾeha · baʾim bayamim · tavo el-avotekha · haʾechad ba lagur
+boʾ · vayavoʾ · baʾah · boʾakha · vayaveʾ · vayeviʾeha · baʾim bayamim · tavo el-avotekha · haʾeḥad ba lagur
 
 ## Source
 

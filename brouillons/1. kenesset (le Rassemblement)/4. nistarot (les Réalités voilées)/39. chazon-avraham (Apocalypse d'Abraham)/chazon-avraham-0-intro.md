@@ -46,7 +46,7 @@ Sa réponse est architecturale, non morale : il fut porté au-dessus du firmamen
 
 ## Comment lire ce livre
 
-*Traduit, non reconstruit — mais traduit à travers deux langues qui ne sont pas la sienne.* Ce livre n'est ni *Toledot Adam ve-Chavah*, dont chaque motif devait être triangulé avant d'entrer au corps, ni *Sefar Gibbaraya*, dont les fragments devaient être recousus. Il nous arrive fait : trente-deux chapitres continus, une architecture qui tient d'un bout à l'autre. Il n'y a rien à reconstruire. Le travail est autre, et plus exigeant : ==remonter la chaîne== pour rendre à chaque mot l'hébreu qui pense dessous.
+*Traduit, non reconstruit — mais traduit à travers deux langues qui ne sont pas la sienne.* Ce livre n'est ni *Toledot Adam ve-Ḥavah*, dont chaque motif devait être triangulé avant d'entrer au corps, ni *Sefar Gibbaraya*, dont les fragments devaient être recousus. Il nous arrive fait : trente-deux chapitres continus, une architecture qui tient d'un bout à l'autre. Il n'y a rien à reconstruire. Le travail est autre, et plus exigeant : ==remonter la chaîne== pour rendre à chaque mot l'hébreu qui pense dessous.
 
 *Le mapping.* Le slavon d'église fut forgé au IXᵉ siècle pour traduire le grec biblique, et son vocabulaire calque la Septante terme à terme. Cela le rend transparent : *slava* → δόξα → **kavod** ; *zavetъ* → διαθήκη → **berith** ; *anđelъ* → ἄγγελος → **malʾakh** ; *pravda* → δικαιοσύνη → **tsedaqah** ; *sudъ* → κρίσις → **mishpat**. On ne francise jamais le mot slavon : on remonte à sa source. Deux gains valent d'être dits au lecteur — *vekъ*, que les traductions rendent « âges » ou « siècle », est en réalité **ʿolam**, déjà intraduisible dans l'ONT ; et *rai*, que l'on rend « Paradis », est le Jardin (*gan* / גַּן), car le paradis occidental n'est pas une réalité hébraïque.
 
@@ -70,7 +70,7 @@ Sa réponse est architecturale, non morale : il fut porté au-dessus du firmamen
 
 Le livre a deux versants, et une charnière nette.
 
-*Le premier versant* est terrestre et presque domestique. [[ʾAvraham]] sert dans l'atelier de [[Terach]] son père, qui taille et vend des dieux. Une idole de pierre tombe et se brise ; son père lui retaille une tête. Une idole de bois, laissée à garder le feu, y est réduite en cendres — et [[ʾAvraham]] rapporte à son père, avec ironie, qu'elle s'est admirablement occupée du foyer. De là il remonte l'échelle des éléments et n'y trouve personne qui tienne. Alors une voix vient des Cieux : *sors de la maison de ton père*. Il sort ; le feu descend et consume la maison.
+*Le premier versant* est terrestre et presque domestique. [[ʾAvraham]] sert dans l'atelier de [[Teraḥ]] son père, qui taille et vend des dieux. Une idole de pierre tombe et se brise ; son père lui retaille une tête. Une idole de bois, laissée à garder le feu, y est réduite en cendres — et [[ʾAvraham]] rapporte à son père, avec ironie, qu'elle s'est admirablement occupée du foyer. De là il remonte l'échelle des éléments et n'y trouve personne qui tienne. Alors une voix vient des Cieux : *sors de la maison de ton père*. Il sort ; le feu descend et consume la maison.
 
 *La charnière est le sacrifice de la **berith***. La voix commande les cinq animaux de *Genèse* 15:9 — une génisse de trois ans, une chèvre, un bélier, une tourterelle, un pigeon — et quarante jours sans pain ni eau. [[ʾAvraham]] tombe face contre terre, sans souffle. Un **malʾakh** est envoyé pour le relever : [[Yahoʾel]], en qui le **Shem** habite. Ils marchent quarante jours jusqu'à la montagne d'El.
 
@@ -80,11 +80,11 @@ Le livre a deux versants, et une charnière nette.
 
 | Motif | Ce qu'il porte | Ancrage |
 |---|---|---|
-| L'atelier de [[Terach]] | l'idole est une œuvre de main qui ne se sauve pas elle-même | *Yovelim* 11-12 ; Josèphe, *Ant.* 1.155 ; *Bereshit* 11 |
+| L'atelier de [[Teraḥ]] | l'idole est une œuvre de main qui ne se sauve pas elle-même | *Yovelim* 11-12 ; Josèphe, *Ant.* 1.155 ; *Bereshit* 11 |
 | *L'échelle du discernement* | on ne prouve pas **ʾEl**, on discerne qui assigne les fonctions | *Genèse* 1:14-18 (démythologisation des luminaires) |
 | Le sacrifice comme véhicule | la **berith** des morceaux n'est pas le cadre du livre : elle en est l'armature | *Bereshit* 15 (verrouillé) |
 | [[Yahoʾel]], le **malʾakh** qui porte le **Shem** | l'envoyé en qui le Nom habite — sa fonction *est* son **Shem** | *Exode* 23:20-21 ; *Bereshit* 16 (ambiguïté déjà maintenue) |
-| *==Azazel==, l'oiseau impur* | le rapace anonyme de *Genèse* 15:11, identifié ; défini par son lot, non par une nature | *Genèse* 15:11 ; 1 *==Chanokh==* 8-10 ; *Vayiqra* 16 |
+| *==Azazel==, l'oiseau impur* | le rapace anonyme de *Genèse* 15:11, identifié ; défini par son lot, non par une nature | *Genèse* 15:11 ; 1 *==Ḥanokh==* 8-10 ; *Vayiqra* 16 |
 | Le vêtement échangé | la **kavod** est un vêtement fonctionnel : ce qu'on quitte, un autre le reçoit | *Toledot* (kavod d'Adam) ; 1QS 4:22-23 ; CD 3:20 |
 | *Les oiseaux non divisés* | la Torah dit qu'il ne les divisa pas, sans dire pourquoi — ici ils portent | *Genèse* 15:10 |
 | Le chant à la place de la prosternation | le support du geste ayant disparu, la fonction migre vers la voix | *Ésaïe* 6:3 ; 4Q400-407 (Cantiques du sabbat) |
@@ -113,7 +113,7 @@ Enfin le *Machazeh Yohanan* (n° 70), qui occupe dans la *Berit Hadashah* le mod
 
 *Découpage en **parashiot** proposé.* Les chapitres slavons sont indiqués entre parenthèses à titre de repère critique ; l'ONT suit la fonction accomplie, non la division du manuscrit (§2.3).
 
-*La maison de ==Terach== :* ① l'atelier, la pierre brisée et le bois consumé (sl. 1-4) → ② l'échelle du discernement (sl. 5-7) → ③ la voix, la sortie, le feu sur la maison (sl. 8).
+*La maison de ==Teraḥ== :* ① l'atelier, la pierre brisée et le bois consumé (sl. 1-4) → ② l'échelle du discernement (sl. 5-7) → ③ la voix, la sortie, le feu sur la maison (sl. 8).
 
 *La charnière — la **berith** :* ④ les cinq animaux commandés et les quarante jours (sl. 9) → ⑤ [[Yahoʾel]] envoyé pour le relever (sl. 10-11) → ⑥ l'Horeb, les corps disposés, l'oiseau impur chassé (sl. 12-14).
 
@@ -143,8 +143,8 @@ Que la même réalité soit portée ailleurs, et légitimement, ne change rien :
 - **kavod** (*kavod* / כָּבוֹד) — *intraduisible déjà posé*. Pièce maîtresse du livre sous la forme du ==vêtement== : ce qu'un être du domaine haut a quitté est mis en réserve pour [[ʾAvraham]]. Même ontologie que la **kavod** d'Adam (*Toledot*), et même logique **kavod** / *qalal* que *Bereshit* 7-8.
 - **merkavah**, **malʾakh**, **mishpat**, **berith**, **goyim**, **tsedaqah**, **Shem** — *tous déjà posés*. Ce livre n'introduit ==aucun intraduisible neuf== : il réactive un vocabulaire acquis dans un registre nouveau.
 - *Vocabulaire hébreu restitué et traduit* — *chayot* (les vivants), *ofanim* (les roues), *tardemah* (déjà posé, *Genèse* 15:12), *gan* (le Jardin) : traduits dans le corps, niveau 3 restitué comme repère critique.
-- Noms propres déjà dans le corpus : [[ʾAvraham]], [[Terach]], Nachor, [[Haran]] le frère et [[Charan]] la ville (*Bereshit* 11-12, verrouillés). **ʾAdam** et [[Chavah]] au Jardin (sl. 23) sont des ==personnes nommées== : noms propres, non la périphrase générique du régime antédiluvien.
-- *Fondations parallèles* : ==*Bereshit* 15== avant tout (l'armature entière) ; *Bereshit* 1 (les luminaires démythologisés), *Bereshit* 11-12 ([[Terach]], *lekh-lekha*), *Bereshit* 16 (le **malʾakh** ambigu) ; Yehezqel 1 et 8-11 ; Daniel 7 ; 1 *==Chanokh==* 8-10 ; *Yovelim* 11-12.
+- Noms propres déjà dans le corpus : [[ʾAvraham]], [[Teraḥ]], Naḥor, [[Haran]] le frère et [[Ḥaran]] la ville (*Bereshit* 11-12, verrouillés). **ʾAdam** et [[Ḥavah]] au Jardin (sl. 23) sont des ==personnes nommées== : noms propres, non la périphrase générique du régime antédiluvien.
+- *Fondations parallèles* : ==*Bereshit* 15== avant tout (l'armature entière) ; *Bereshit* 1 (les luminaires démythologisés), *Bereshit* 11-12 ([[Teraḥ]], *lekh-lekha*), *Bereshit* 16 (le **malʾakh** ambigu) ; Yehezqel 1 et 8-11 ; Daniel 7 ; 1 *==Ḥanokh==* 8-10 ; *Yovelim* 11-12.
 
 ## Sources à consulter
 

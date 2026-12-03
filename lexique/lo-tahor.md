@@ -12,6 +12,6 @@ Ce qu'il faut d'abord retirer, c'est la morale. Un homme qui vient d'enterrer so
 
 Et le temps compte. On ne reste pas ==lo tahor== : on attend, on passe par l'eau — la **tevilah** —, et l'on redevient disponible. C'est un ==état transitoire==, pas une condition. La vie ordinaire fait passer sans cesse d'un côté à l'autre, et personne ne s'en émeut.
 
-Ce qui rend la catégorie plus ancienne que toute loi. Au moment d'entrer dans l'arche, ==Noach== prend sept paires des bêtes **tahor** et une paire des autres — et rien n'a encore été prescrit à personne. Le texte suppose la distinction connue, comme le jour et la nuit.
+Ce qui rend la catégorie plus ancienne que toute loi. Au moment d'entrer dans l'arche, ==Noaḥ== prend sept paires des bêtes **tahor** et une paire des autres — et rien n'a encore été prescrit à personne. Le texte suppose la distinction connue, comme le jour et la nuit.
 
 Traduire par « impur » installe une souillure là où il y a une ==incompatibilité==, et fait croire à un monde obsédé par la saleté. Il l'était par le passage : qui peut approcher, quand, et à quelles conditions. Celui dont c'est la charge est le **Kohen**, et son travail le plus constant est d'==enseigner la distinction==.

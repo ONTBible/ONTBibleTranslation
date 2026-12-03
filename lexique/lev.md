@@ -73,7 +73,7 @@ trois ne parle de cruauté :
 
 | le verbe | ce qu'il fait au lev |
 |---|---|
-| *chazaq* (וַיֶּחֱזַק) | ==le raidit== — il devient ferme, il ne plie plus |
+| *ḥazaq* (וַיֶּחֱזַק) | ==le raidit== — il devient ferme, il ne plie plus |
 | *qashah* (אַקְשֶׁה) | ==le durcit== — dur comme une chose dure |
 | *kaved* (כָּבֵד) | ==l'alourdit== |
 
@@ -156,7 +156,7 @@ pour le regard qui va au ==levav==.
 
 ## Formes
 
-lev · levav · libbo · el-libbo · el libbo · bilibbo · vayomer bilibbo · machshevot libbo · libbekhem · levavkha · yetser lev
+lev · levav · libbo · el-libbo · el libbo · bilibbo · vayomer bilibbo · maḥshevot libbo · libbekhem · levavkha · yetser lev
 
 ## Source
 

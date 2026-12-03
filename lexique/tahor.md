@@ -14,7 +14,7 @@ C'est une notion de ==compatibilité==, et l'image juste est électrique plutôt
 
 Voilà pourquoi « pur » et « impur » désorientent à ce point. Ces mots convoquent chez nous la souillure, la faute, la honte — et le lecteur en conclut qu'un monde entier a vécu dans l'obsession de la saleté. Le texte ne dit rien de tel. Il dit qu'il y a des moments où l'on approche et des moments où l'on attend, et que la vie ordinaire fait passer sans cesse de l'un à l'autre.
 
-La catégorie est là bien avant qu'aucune loi ne soit donnée. Au moment d'entrer dans l'arche, ==Noach== prend sept paires des bêtes ==tahor== et une paire des autres — et personne n'a encore reçu la moindre prescription. Le texte suppose que la distinction va de soi : elle est ==déjà opératoire== dans le monde, comme le sont le jour et la nuit.
+La catégorie est là bien avant qu'aucune loi ne soit donnée. Au moment d'entrer dans l'arche, ==Noaḥ== prend sept paires des bêtes ==tahor== et une paire des autres — et personne n'a encore reçu la moindre prescription. Le texte suppose que la distinction va de soi : elle est ==déjà opératoire== dans le monde, comme le sont le jour et la nuit.
 
 Celui dont la charge est de tenir ce passage ouvert est le **Kohen**, et son travail le plus constant n'est pas d'offrir : c'est ==d'enseigner la distinction== — quel état permet quel contact. Un geste de **binah**, appliqué au seuil.
 

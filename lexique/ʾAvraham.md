@@ -12,7 +12,7 @@ Le *h* est un ==he==, et ==il se prononce== : un vrai souffle, comme le *h* de l
 
 Écoutez ce qui se déplace. *Avram* disait ==ce qu'il est== : un père élevé, un homme de rang. *Avraham* dit ==ce dont il est l'origine==. Le nom cesse de le décrire pour désigner ce qui sortira de lui.
 
-Et il est donné à un homme de quatre-vingt-dix-neuf ans ==qui n'a qu'un fils, d'une **shifchah**==. On l'appellera « père d'une multitude » pendant les années où il n'a personne. Chaque fois que quelqu'un le nomme, ==le nom dit ce qui n'est pas encore là==.
+Et il est donné à un homme de quatre-vingt-dix-neuf ans ==qui n'a qu'un fils, d'une **shifḥah**==. On l'appellera « père d'une multitude » pendant les années où il n'a personne. Chaque fois que quelqu'un le nomme, ==le nom dit ce qui n'est pas encore là==.
 
 C'est le régime des **Shemot** dans ce corpus : un nom n'enregistre pas un état, il ==assigne une place== dans un ordre — et l'ordre tient même quand le visible le contredit.
 
@@ -52,9 +52,9 @@ Ce qui reste à venir : son cycle n'est pas entièrement écrit, et les *Igerot*
 
 Ce qu'il était : [[ʾAvram]].
 
-Sa maison : [[Sarah]] sa **ʾishah**, [[Hagar]] la **shifchah**, ==Ishmaʿel== et ==Yitschaq==.
+Sa maison : [[Sarah]] sa **ʾishah**, [[Hagar]] la **shifḥah**, ==Ishmaʿel== et ==Yitsḥaq==.
 
-Sa ligne : il descend de [[Shem-fils-de-Noach]] par ==Ever==, dont le nom donne *ivri*.
+Sa ligne : il descend de [[Shem-fils-de-Noaḥ]] par ==Ever==, dont le nom donne *ivri*.
 
 Ce que son **Shem** touche : la **berith**, la **milah**, **ʾEl Shaddai**, le **mishpat** qu'il discute, l'**ʾemunah** et la **tsedaqah** qui lui sont comptées.
 

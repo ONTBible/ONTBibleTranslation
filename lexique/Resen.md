@@ -8,7 +8,7 @@ La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » 
 
 ## Le Shem
 
-(*Resen* / רֶסֶן) — une ville d'[[ʾAssur]], située ==entre [[Ninveh]] et [[Kelach]]==.
+(*Resen* / רֶסֶן) — une ville d'[[ʾAssur]], située ==entre [[Ninveh]] et [[Kelaḥ]]==.
 
 ## Ce que le corpus en fait
 
@@ -22,7 +22,7 @@ Ce qu'on peut dire : le premier royaume humain n'est pas décrit comme un campem
 
 ## Voir aussi
 
-Sa position : entre [[Ninveh]] et [[Kelach]], dans [[ʾAssur]] — fondée par [[Nimrod]].
+Sa position : entre [[Ninveh]] et [[Kelaḥ]], dans [[ʾAssur]] — fondée par [[Nimrod]].
 
 ## Source
 

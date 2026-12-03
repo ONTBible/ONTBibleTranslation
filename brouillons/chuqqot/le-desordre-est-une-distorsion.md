@@ -35,7 +35,7 @@ deuxième jour, du quatrième, et c'est celui dont la *havdalah* garde le nom.
 Dans *Bereshit* 1, chaque chose reçoit trois choses et pas une de plus :
 ==une place, une frontière, un nom==.
 
-Regarde ce que le texte fait alors des ténèbres, car tout est là. Le *choshekh*
+Regarde ce que le texte fait alors des ténèbres, car tout est là. Le *ḥoshekh*
 (חֹשֶׁךְ) — ==80 emplois== — ==n'est pas détruit==. **ʾElohim** ne le combat ni
 ne le supprime : il fait paraître la Lumière, il ==sépare==, puis il ==nomme== la
 nuit.
@@ -89,7 +89,7 @@ On croit savoir ce qu'est le repos. Le témoin en fait ==trois choses==, et il
 les compte séparément.
 
     shavat    7673 a    69 emplois     l'activité CESSE
-    nuach     5117      67             on se POSE, on prend place
+    nuaḥ     5117      67             on se POSE, on prend place
     nafash    5314       3             on REPREND SOUFFLE
 
 *Shemot* 31:17 met les deux extrêmes dans une seule phrase : *au septième jour
@@ -180,7 +180,7 @@ une coïncidence de structure, et la ḥuqqah ne tient pas debout sur elle.
 
 ==Les esprits des **Nefilim** ne sont pas du Tanakh.== Le témoin en fait des
 êtres de chair et s'arrête là. La doctrine des esprits sortis d'eux appartient
-au Second Temple — *1 Chanokh* 15, *Yovelim* 10 —, ==qui sont du corpus de
+au Second Temple — *1 Ḥanokh* 15, *Yovelim* 10 —, ==qui sont du corpus de
 l'ONT== mais ne sont pas le témoin hébreu. ==La distinction se garde==, et le
 §4.14 la commande.
 
@@ -208,7 +208,7 @@ au lieu de compter 421==.
   porte.*
 
 - *==Quatre termes travaillent ici sans être déclarés== : *badal*, *shavat*,
-  *nuach* et *nafash*. ==Aucun ne me paraît en être==, et c'est le cas rare où la
+  *nuaḥ* et *nafash*. ==Aucun ne me paraît en être==, et c'est le cas rare où la
   retenue est le bon geste : le français les rend sans perte grave, et les
   déclarer alourdirait la page pour un gain nul. *Kilʾayim* est le cas qui
   mériterait discussion — « mélanges » ne dit pas que la chose interdite est

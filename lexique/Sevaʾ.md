@@ -20,7 +20,7 @@ C'est une chose que la table des nations rend possible et qu'on manque souvent :
 
 ## Voir aussi
 
-Sa maison : [[Koush]] son père, [[Cham]] son grand-père ; ses frères [[Chavilah]], [[Savtaʾ]], [[Raʿamah]], [[Savtekhaʾ]].
+Sa maison : [[Koush]] son père, [[Ḥam]] son grand-père ; ses frères [[Ḥavilah]], [[Savtaʾ]], [[Raʿamah]], [[Savtekhaʾ]].
 
 Le **Shem** voisin : [[Shevaʾ]], avec qui il paraît dans les *Tehilim*.
 

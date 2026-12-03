@@ -28,13 +28,13 @@ Un mot n'existe que s'il y a une distinction à tenir, et celle-ci se touche du 
 
 Voici ce qu'aucun dictionnaire ne dira, et c'est tout le mot.
 
-Un peuple entier voit venir sa ruine, et le **naviʾ** demande : *un mâle enfante-t-il ? Pourquoi donc ai-je vu tout **gever** les mains sur ses reins, comme une femme qui accouche ?* (*khol gever yadav ʿal chalatsav kayoledah* / כָל גֶּבֶר יָדָיו עַל חֲלָצָיו כַּיּוֹלֵדָה), *Jérémie* 30:6.
+Un peuple entier voit venir sa ruine, et le **naviʾ** demande : *un mâle enfante-t-il ? Pourquoi donc ai-je vu tout **gever** les mains sur ses reins, comme une femme qui accouche ?* (*khol gever yadav ʿal ḥalatsav kayoledah* / כָל גֶּבֶר יָדָיו עַל חֲלָצָיו כַּיּוֹלֵדָה), *Jérémie* 30:6.
 
 L'image ne fonctionne ==que parce que le mot veut dire ce qu'il veut dire==. Mets « homme » à la place, et il ne reste qu'un tableau bizarre. Mets *celui qui prévaut*, et la phrase mord : ceux dont on compte la force sont dans la posture de celle qui n'en a plus.
 
-Le corpus fait ce retournement ==tout le temps==, et c'est pourquoi le mot vit surtout là où il est démenti. Il paraît ==65 fois==, et ==quinze de ces fois sont dans *Iyov*== — plus que dans aucun autre livre. Un homme assis dans la cendre, qui a tout perdu, s'y appelle **gever** à chaque tour de parole : *si un **gever** meurt, revivra-t-il ?* (*ʾim yamut gever hayichyeh* / אִם יָמוּת גֶּבֶר הֲיִחְיֶה), *Iyov* 14:14.
+Le corpus fait ce retournement ==tout le temps==, et c'est pourquoi le mot vit surtout là où il est démenti. Il paraît ==65 fois==, et ==quinze de ces fois sont dans *Iyov*== — plus que dans aucun autre livre. Un homme assis dans la cendre, qui a tout perdu, s'y appelle **gever** à chaque tour de parole : *si un **gever** meurt, revivra-t-il ?* (*ʾim yamut gever hayiḥyeh* / אִם יָמוּת גֶּבֶר הֲיִחְיֶה), *Iyov* 14:14.
 
-Et quand la voix du tourbillon lui répond, elle emploie ce mot-là : *ceins donc tes reins comme un **gever*** (*ʾezar na khegever chalatseikha* / אֱזָר נָא כְגֶבֶר חֲלָצֶיךָ), *Iyov* 38:3. ==Elle ne lui dit pas d'être fort.== Elle lui dit de se tenir à la place de celui qui est compté, et de répondre.
+Et quand la voix du tourbillon lui répond, elle emploie ce mot-là : *ceins donc tes reins comme un **gever*** (*ʾezar na khegever ḥalatseikha* / אֱזָר נָא כְגֶבֶר חֲלָצֶיךָ), *Iyov* 38:3. ==Elle ne lui dit pas d'être fort.== Elle lui dit de se tenir à la place de celui qui est compté, et de répondre.
 
 ## Le mot ne juge rien
 

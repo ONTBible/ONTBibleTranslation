@@ -46,7 +46,7 @@ De l'autre, l'abri. *Yoshev beseter ʿElyon* (יֹשֵׁב בְּסֵתֶר עֶ
 
 Deux gestes, et ils ne se contredisent pas.
 
-Il ==prend== le **seter** pour sa présence : *yashet choshekh sitro* (יָשֶׁת חֹשֶׁךְ סִתְרוֹ), « il pose les ténèbres, son couvert » (*Psaumes* 18:12). Le §6 dit pourquoi ce n'est pas une dérobade : un contact non médiatisé entre deux densités inégales détruit ce qui est le moins dense. ==Le couvert est ce qui rend l'approche survivable==, et c'est le même office que le *raqiaʿ* tient à l'échelle du cosmos.
+Il ==prend== le **seter** pour sa présence : *yashet ḥoshekh sitro* (יָשֶׁת חֹשֶׁךְ סִתְרוֹ), « il pose les ténèbres, son couvert » (*Psaumes* 18:12). Le §6 dit pourquoi ce n'est pas une dérobade : un contact non médiatisé entre deux densités inégales détruit ce qui est le moins dense. ==Le couvert est ce qui rend l'approche survivable==, et c'est le même office que le *raqiaʿ* tient à l'échelle du cosmos.
 
 Il ==refuse== le **seter** pour son **davar** : *lo vaseter dibbarti* (לֹא בַסֵּתֶר דִּבַּרְתִּי), « je n'ai pas parlé à couvert » (*Ésaïe* 45:19).
 

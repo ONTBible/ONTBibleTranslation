@@ -1,6 +1,6 @@
 # 4.1 Les gloses
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 4.1 Les gloses », partie 1. Empreinte de la section : `bfd572432e012a64`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 4.1 Les gloses », partie 1. Empreinte de la section : `819e90e56692f0a8`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Le lecteur occidental ne possède pas les réalités hébraïques en tête. Les gloses sont là pour expliciter ce que le lecteur hébreu comprenait implicitement par sa langue, sa culture et son vécu quotidien. Ce n'est pas de l'invention — c'est de la médiation culturelle nécessaire, dans la tradition des Targoums.
 
@@ -14,7 +14,7 @@ la glose l'y ramène :
     performative, qui accomplit ce qu'elle énonce]*
 
 Le corpus le faisait déjà ==trente-huit fois==, sans que ce soit écrit —
-*zeʿaqah* de *zaʿaq*, *vayitschaq* de *tsachaq*, *dibber* de *davar*. La règle
+*zeʿaqah* de *zaʿaq*, *vayitsḥaq* de *tsaḥaq*, *dibber* de *davar*. La règle
 ne fait qu'en tirer la pratique.
 
 **Elle double la déclaration de la fiche, et c'est voulu.** Elles ne servent pas

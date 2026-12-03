@@ -10,7 +10,7 @@ Le mot qui désigne ce dont **ʾElohim** cesse au septième jour : toute sa ==me
 
 ==Melakhah== est ==le travail qualifié== — celui du métier, de la conception, de l'exécution réfléchie. Pas la peine, pas l'effort brut, pas ce qu'on fait à la sueur de son front. Un artisan a une ==melakhah== ; un homme qui porte des pierres n'en a pas.
 
-Or c'est ==le même mot== qui reviendra pour la construction du Tabernacle. Toute la ==melakhah== du sanctuaire — les tentures, l'or battu, les chérubins, la lampe d'une seule pièce — et ceux qui l'accomplissent sont remplis de **chokhmah**, de **binah** et de **daʿat** pour cela.
+Or c'est ==le même mot== qui reviendra pour la construction du Tabernacle. Toute la ==melakhah== du sanctuaire — les tentures, l'or battu, les chérubins, la lampe d'une seule pièce — et ceux qui l'accomplissent sont remplis de **ḥokhmah**, de **binah** et de **daʿat** pour cela.
 
 Rapproche les deux emplois et le récit se lit d'un coup. Ce dont **ʾElohim** cesse au septième jour, c'est ==l'ouvrage d'un architecte qui vient d'achever un sanctuaire==. Non pas une production, non pas un labeur : une œuvre de métier, menée à son terme, dans laquelle on va maintenant résider. Le cosmos et le Tabernacle sont décrits avec le même vocabulaire, et le corpus ne prend jamais la peine de le souligner — il compte sur le lecteur pour l'entendre.
 

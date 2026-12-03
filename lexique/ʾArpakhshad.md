@@ -16,7 +16,7 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 Ce qui compte ici n'est pas le sens du nom, c'est ==la position==.
 
-Il est ==l'ancêtre direct de la lignée qui conduira à [[ʾAvraham]]== — la ligne généalogique centrale de tout le corpus. De lui vient [[Shelach]], puis [[ʿEver]], puis [[Peleg]], et ainsi jusqu'à Terach et son fils.
+Il est ==l'ancêtre direct de la lignée qui conduira à [[ʾAvraham]]== — la ligne généalogique centrale de tout le corpus. De lui vient [[Shelaḥ]], puis [[ʿEver]], puis [[Peleg]], et ainsi jusqu'à Teraḥ et son fils.
 
 Le texte ne le souligne pas. Il le nomme comme les autres, entre [[ʾAssur]] et [[Loud]], sans un mot pour indiquer que ==toute la suite passe par lui==.
 
@@ -24,9 +24,9 @@ C'est la manière du chapitre, et elle demande d'être lue à l'envers : on ne s
 
 ## Voir aussi
 
-Sa maison : [[Shem-fils-de-Noach]] son père ; ses frères [[ʿElam]], [[ʾAssur]], [[Loud]], [[ʾAram]].
+Sa maison : [[Shem-fils-de-Noaḥ]] son père ; ses frères [[ʿElam]], [[ʾAssur]], [[Loud]], [[ʾAram]].
 
-Sa ligne : [[Shelach]] son fils, puis [[ʿEver]], [[Peleg]], et jusqu'à [[ʾAvraham]].
+Sa ligne : [[Shelaḥ]] son fils, puis [[ʿEver]], [[Peleg]], et jusqu'à [[ʾAvraham]].
 
 ## Source
 

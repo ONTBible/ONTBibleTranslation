@@ -17,7 +17,7 @@ désigné, et cet index n'en est qu'une table.*
 | `SYNCHRONISATION.md` | 6175 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 74 | …m sans en promettre la fiche. ==À confirmer par l'auteur== — c'est le premier cas du corpus où u… |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 76 | …Elohim ==celui qui assigne==. ==À confirmer par l'auteur== : c'est le premier emploi de `ʾelohim… |
-| `brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 474 | ==Candidats intraduisibles, à trancher par l'auteur.== ==Le construit `basar ʾechad`== d'abord :… |
+| `brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 474 | ==Candidats intraduisibles, à trancher par l'auteur.== ==Le construit `basar ʾeḥad`== d'abord : … |
 | `brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 478 | …on précédente ne faisait pas. ==À trancher par l'auteur== s'il veut l'y faire rentrer. |
 | `brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 482 | … à passer par soma et pneuma. ==À trancher par l'auteur== si le passage doit y entrer le jour où… |
 | `brouillons/chuqqot/l-olam-est-un-regard.md` | 212 | …es emploie encore nulle part. ==À trancher par l'auteur== si l'un des deux doit recevoir sa prop… |
@@ -25,7 +25,7 @@ désigné, et cet index n'en est qu'une table.*
 | `brouillons/chuqqot/le-desordre-est-une-distorsion.md` | 215 | une jonction et non une matière. À trancher par l'auteur. |
 | `brouillons/chuqqot/le-gradient-de-kavod.md` | 179 | …au lecteur== et dit pourquoi. ==À trancher par l'auteur== si cette duplication doit être réduite… |
 | `brouillons/chuqqot/le-gradient-de-kavod.md` | 181 | … shamayim, également traduit. ==À trancher par l'auteur== le jour où Shemot fera paraître le par… |
-| `brouillons/chuqqot/le-navi-et-l-olam-d-argile.md` | 239 | …ode de constitution du naviʾ. ==À trancher par l'auteur== : au moins chozeh me semble en être, p… |
+| `brouillons/chuqqot/le-navi-et-l-olam-d-argile.md` | 239 | …ode de constitution du naviʾ. ==À trancher par l'auteur== : au moins ḥozeh me semble en être, pu… |
 | `brouillons/chuqqot/le-shalom-est-une-restitution.md` | 193 | shillem et ner. À trancher par l'auteur. Rapha me paraît en être — |
 | `brouillons/chuqqot/les-quatre-modes-de-presence.md` | 271 | …ésente ḥuqqah ne le cite pas. ==À trancher par l'auteur== : renvoyer, citer, ou laisser entièrem… |
 | `brouillons/chuqqot/les-quatre-modes-de-presence.md` | 275 | …l'aigle en Deutéronome 32:11. ==À trancher par l'auteur== : la règle des termes chargés lui rése… |
@@ -38,7 +38,7 @@ désigné, et cet index n'en est qu'une table.*
 | `context/controle-artefact-grammaire.md` | 56 | À trancher par l'auteur. L'argument pour `ph` : il montre que la lettre est |
 | `corpus-order.md` | 212 | …e survit qu'en guèze. | fichier À confirmer par l'auteur |
 | `corpus-order.md` | 217 | … son hébreu est perdu. | témoin À confirmer par l'auteur |
-| `lexique/Shem-fils-de-Noach.md` | 13 | …un arbitrage verset par verset, réservé à l'auteur. |
+| `lexique/Shem-fils-de-Noaḥ.md` | 13 | …un arbitrage verset par verset, réservé à l'auteur. |
 | `lexique/geveret.md` | 57 | …us de l'ONT ait déjà rencontré. À trancher par l'auteur : ou bien une fiche pour chacun, ou bien… |
 | `lexique/shem.md` | 21 | …un arbitrage verset par verset, réservé à l'auteur, au lieu d'être posé en masse par une machine… |
 | `passages/2-septembre-2026-le-pipeline-d-un-arbre-perime-rend-un-rappo-03.md` | 20 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
@@ -92,7 +92,7 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 |---|---|---|:-:|
 | **ʾElohim** | ʾelohim | — | ✓ |
 | **YHWH** | — | — | ✓ |
-| **Ruach** | ruach | — | ✓ |
+| **Ruaḥ** | ruaḥ | — | ✓ |
 | **Nefesh** | nefesh | — | ✓ |
 | **Neshamah** | neshamah | — | ✓ |
 | **ʾishah** | ʾIshah, ʾishto, ʾeshet, neshei, nashim | — | ✓ |
@@ -103,7 +103,7 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **ʿOlah** | ʿolah, ʿOlot, ʿolot | — | ✓ |
 | **ʾAdam** | ha-ʾAdam | — | ✓ |
 | **mabbul** | — | — | ✓ |
-| **nacham** | — | *Genèse* 5:29 | ✓ |
+| **naḥam** | — | *Genèse* 5:29 | ✓ |
 | **ʾAdonai** | — | *Genèse* 15:2 | ✓ |
 | **ʾEl** | ʾEl ʿElyon ◆, ʾEl Roï ◆, ʾEl Shaddai ◆ | — | ✓ |
 | **YHWH Elohim** | — | — | ✓ |
@@ -112,33 +112,33 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **ʾEl Roï** | — | *Genèse* 16:13 | ✓ |
 | **Kohen** | kohen, kohanim, kohen gadol | *Genèse* 14:18 | ✓ |
 | **malʾakh** | malʾakhim | *Genèse* 16:7 | ✓ |
-| **shaliach** | shlichim | — | ✓ |
-| **shifchah** | shefachot | — | ✓ |
+| **shaliaḥ** | shlichim | — | ✓ |
+| **shifḥah** | shefachot | — | ✓ |
 | **ʾemunah** | ʾEmunah, ʾemuna | *Genèse* 15:6 | ✓ |
 | **tsedaqah** | tsedaqah umishpat | *Genèse* 15:6 | ✓ |
 | **berith** | Berith | — | ✓ |
 | **tsedeq** | — | — | ✓ |
 | **tsadiq** | tsadiqim | *Genèse* 6:9 | ✓ |
 | **rashaʿ** | reshaʿim | *Genèse* 18:23 | ✓ |
-| **chesed** | — | *Genèse* 19:19 ; traitement définitif (plus ample) réservé à son locus central — *Exode* 34:6-7 et *Ruth* | ✓ |
+| **ḥesed** | — | *Genèse* 19:19 ; traitement définitif (plus ample) réservé à son locus central — *Exode* 34:6-7 et *Ruth* | ✓ |
 | **shalom** | — | — | ✓ |
 | **tov** | — | *Genèse* 1:4 | ✓ |
 | **tov meʾod** | — | — | ✓ |
 | **tov varaʿ** | Tov varaʿ | — | ✓ |
 | **raʿ** | raʿat, raʿim | — | ✓ |
-| **chataʾ** | — | — | ✓ |
-| **chattat** | chataʾah, chataʾim | *Genèse* 4:7 | ✓ |
+| **ḥataʾ** | — | — | ✓ |
+| **ḥattat** | ḥataʾah, chataʾim | *Genèse* 4:7 | ✓ |
 | **davar** | devarim | *Genèse* 11:1 | ✓ |
 | **ʿirin** | — | — | ✓ |
 | **gibbarayaʾ** | — | — | ✓ |
 | **parashah** | parashiot | — | ✓ |
 | **basar** | — | — | ✓ |
-| **basar ʾechad** | — | — | ✓ |
+| **basar ʾeḥad** | — | — | ✓ |
 | **lev** | Lev, levav | — | ✓ |
 | **davaq** | — | — | ✓ |
 | **deveq** | devaqim | — | ✓ |
 | **qahal** | Qahal | — | ✓ |
-| **ʾechad** | — | *Genèse* 1:5 (*yom echad*) | ✓ |
+| **ʾeḥad** | — | *Genèse* 1:5 (*yom echad*) | ✓ |
 | **kli** | Kli, kelim, kelim | — | ✓ |
 | **ḥuqqah** | Ḥuqqah, ḥuqqot | — | ✓ |
 | **tevel** | — | — | ✓ |
@@ -148,29 +148,29 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **seter** | — | — | ✓ |
 | **nistar** | nistarot, Nistarot | — | ✓ |
 | **maqom** | Maqom, ha-Maqom, ha-Maqom | — | ✓ |
-| **chozeh** | Chozeh, roʿeh ◆ | — | ✓ |
+| **ḥozeh** | Ḥozeh, roʿeh ◆ | — | ✓ |
 | **roʿeh** | Roʿeh | — | ✓ |
 | **mevaser** | Mevaser | — | ✓ |
 | **moreh** | Moreh | — | ✓ |
-| **laqach** | Laqach | — | ✓ |
+| **laqaḥ** | Laqaḥ | — | ✓ |
 | **ʾEl Shaddai** | — | *Genèse* 17:1 | ✓ |
 | **milah** | — | *Bereshit* 17 | ✓ |
 | **goy** | goyim | — | ✓ |
 | **ʿorlah** | ʿarel | — | ✓ |
 | **mishpat** | mishpatim | *Bereshit* 18 | ✓ |
 | **shofet** | shoftim | — | ✓ |
-| **ʿolam** | berith-olam, ʾachuzat-ʿolam, ledorot-olam, ʿad-ʿolam, leʿolam, meʿolam | *Genèse* 3:22 (*vechai leʿolam*) | ✓ |
-| **Sheʾol** | — | *Toledot Adam ve-Chavah* | ✓ |
-| **teshuvah** | — | *Toledot Adam ve-Chavah* | ✓ |
-| **ha-satan** | — | *Toledot Adam ve-Chavah* | ✓ |
-| **tevilah** | — | *Toledot Adam ve-Chavah* | ✓ |
-| **merkavah** | — | en corps de texte : *Toledot Adam ve-Chavah* | ✓ |
+| **ʿolam** | berith-olam, ʾaḥuzat-ʿolam, ledorot-olam, ʿad-ʿolam, leʿolam, meʿolam | *Genèse* 3:22 (*veḥai leʿolam*) | ✓ |
+| **Sheʾol** | — | *Toledot Adam ve-Ḥavah* | ✓ |
+| **teshuvah** | — | *Toledot Adam ve-Ḥavah* | ✓ |
+| **ha-satan** | — | *Toledot Adam ve-Ḥavah* | ✓ |
+| **tevilah** | — | *Toledot Adam ve-Ḥavah* | ✓ |
+| **merkavah** | — | en corps de texte : *Toledot Adam ve-Ḥavah* | ✓ |
 | **Nefilim** | — | *Genèse* 6:4 | ✓ |
 | **gibbor** | gibborim, gibor | *Genèse* 6:4 | ✓ |
 | **naviʾ** | neviʾim, Neviʾim | — | ✓ |
 | **qodesh** | — | — | ✓ |
-| **Ruach ha-Qodesh** | — | — | ✓ |
-| **chokhmah** | — | — | ✓ |
+| **Ruaḥ ha-Qodesh** | — | — | ✓ |
+| **ḥokhmah** | — | — | ✓ |
 | **binah** | — | — | ✓ |
 | **ʿetsah** | — | — | ✓ |
 | **gevurah** | gevurot, gevurot | — | ✓ |

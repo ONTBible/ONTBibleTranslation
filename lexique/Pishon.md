@@ -16,15 +16,15 @@ De *push* (*push* / פּוּשׁ) — ==se répandre, jaillir en abondance==.
 
 C'est ==le premier des quatre fleuves== qui sortent d'Eden et se divisent.
 
-Il entoure ==le pays de [[Chavilah]]==, et le texte prend soin de dire ce qui s'y trouve : ==l'or, et l'or de ce pays est bon==, avec le bdellium et la pierre de shoham.
+Il entoure ==le pays de [[Ḥavilah]]==, et le texte prend soin de dire ce qui s'y trouve : ==l'or, et l'or de ce pays est bon==, avec le bdellium et la pierre de shoham.
 
 Ce détail n'est pas décoratif. Le corpus place ==les matériaux du Mishkan et du Temple== dans la description du Jardin — l'or, les pierres. ==Ce qui ornera la Maison est nommé là où l'homme fut posé.==
 
 ## Voir aussi
 
-Les autres fleuves : [[Gichon]], [[Chiddeqel]], [[Prat]].
+Les autres fleuves : [[Giḥon]], [[Ḥiddeqel]], [[Prat]].
 
-Ce qu'il entoure : [[Chavilah]] et son or.
+Ce qu'il entoure : [[Ḥavilah]] et son or.
 
 ## Source
 

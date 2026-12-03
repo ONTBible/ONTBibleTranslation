@@ -12,7 +12,7 @@ Avant tout le reste, et c'est le point de cette fiche : ce verbe est ==entièrem
 
 Regarde-le travailler dans la scène la plus concrète du corpus.
 
-[[Noach]] ouvre la fenêtre de l'arche et lâche le corbeau, qui part *yatsoʾ vashuv* — ==sortant et revenant==, sans se poser nulle part. Puis la colombe. Elle ne trouve pas où poser la plante de son pied, alors *vatashov ʾelav ʾel hatevah* — ==elle revint vers lui, à l'arche==. Il tend la main, il la reprend, il la ramène auprès de lui. Sept jours plus tard, il recommence.
+[[Noaḥ]] ouvre la fenêtre de l'arche et lâche le corbeau, qui part *yatsoʾ vashuv* — ==sortant et revenant==, sans se poser nulle part. Puis la colombe. Elle ne trouve pas où poser la plante de son pied, alors *vatashov ʾelav ʾel hatevah* — ==elle revint vers lui, à l'arche==. Il tend la main, il la reprend, il la ramène auprès de lui. Sept jours plus tard, il recommence.
 
 Voilà tout le verbe : ==un oiseau qui rentre parce qu'il n'y a nulle part ailleurs où tenir==.
 

@@ -26,7 +26,7 @@ Le §4.10 le pose comme ==unité de plénitude et d'accomplissement== : quand l'
 
 ==Sept par sept.== Au moment d'entrer dans l'arche, la consigne se dédouble : des bêtes **tahor**, *==shivah shivah==*, sept par sept ; des autres, deux par deux. Le nombre trie — ==ce qui servira à l'autel monte en plus grand nombre que ce qui survivra seulement==.
 
-==Sept jours.== [[Noach]] lâche la colombe, attend *shivat yamim*, la relâche, attend encore *shivat yamim*. Le corpus compte, et ==ne commente rien== — c'est le silence narratif du §4.9. Sept est ici la mesure d'une attente qui va jusqu'au bout.
+==Sept jours.== [[Noaḥ]] lâche la colombe, attend *shivat yamim*, la relâche, attend encore *shivat yamim*. Le corpus compte, et ==ne commente rien== — c'est le silence narratif du §4.9. Sept est ici la mesure d'une attente qui va jusqu'au bout.
 
 ==Sept ans.== Dans les généalogies, *==shevaʿ== shanim*. Le nombre y est nu, sans charge : il compte des années, et rien de plus. ==Une fiche honnête doit le dire aussi== — sept n'est pas toujours un signe.
 
@@ -37,7 +37,7 @@ Comme tous les nombres de trois à dix, il a deux formes et les emploie ==crois�
     shevaʿ      שֶׁבַע       forme nue      →  devant un nom féminin
     shivah      שִׁבְעָה      forme en -ah   →  devant un nom masculin
 
-*shevaʿ shanim* — *shanah* est féminin, le nombre est nu. La règle complète et ce qu'on en sait sont sur la fiche de *chamesh*.
+*shevaʿ shanim* — *shanah* est féminin, le nombre est nu. La règle complète et ce qu'on en sait sont sur la fiche de *ḥamesh*.
 
 ## Formes
 

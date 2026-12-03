@@ -10,13 +10,13 @@ Le *v* est un ==vet==, le *b* privé de son point durcissant. Le *h* final ne se
 
 *Tevah* (תֵּבָה) désigne un ==caisson==. Pas un navire.
 
-C'est le premier point à tenir : le corpus a des mots pour « bateau » et ==il n'en emploie aucun ici==. La *tevah* de Noach n'a ni proue, ni gouvernail, ni rame, ni voile. On ne la pilote pas. ==Elle flotte, et c'est tout ce qu'on lui demande.==
+C'est le premier point à tenir : le corpus a des mots pour « bateau » et ==il n'en emploie aucun ici==. La *tevah* de Noaḥ n'a ni proue, ni gouvernail, ni rame, ni voile. On ne la pilote pas. ==Elle flotte, et c'est tout ce qu'on lui demande.==
 
 ## Le fait qui décide de tout
 
 Ce mot ne paraît que ==dans deux récits de tout le corpus==.
 
-- la *tevah* de Noach, portée sur les eaux du **mabbul** ;
+- la *tevah* de Noaḥ, portée sur les eaux du **mabbul** ;
 - la *tevah* de [[Mosheh]], posée sur les eaux du fleuve.
 
 Deux enfants d'un même geste : quelqu'un est enfermé dans un caisson enduit de poix, confié à l'eau, ==sans aucun moyen de se diriger==, et il en ressort pour recommencer un monde.

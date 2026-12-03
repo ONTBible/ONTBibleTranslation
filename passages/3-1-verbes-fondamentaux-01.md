@@ -1,6 +1,6 @@
 # 3.1 Verbes fondamentaux
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 3.1 Verbes fondamentaux », partie 1. Empreinte de la section : `c9fc7144a388ed90`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 3.1 Verbes fondamentaux », partie 1. Empreinte de la section : `f0dcb559d12f6440`. Régénérer : `python3 knowledge/decouper.py`.*
 
 | Terme hébreu | Translittération | Traduction ONT | Ce qu'il signifie |
 |---|---|---|---|
@@ -16,7 +16,7 @@
 | בָּרַךְ | *barakh/vayevarekh* | doter | Transmission d'une capacité fonctionnelle active. Jamais "bénir". |
 | קָדַשׁ | *qadash/vayeqadesh* | consacrer | Mettre à part fonctionnellement, séparer pour le domaine divin. |
 | שָׁבַת | *shavat/vayishbot* | marquer une cessation | Cesser souverainement parce que l'œuvre est accomplie. Pas "se reposer". |
-| כָּלָה | *kalah/vayekhullu* | **kalah** | Intraduisible depuis le 12 septembre 2026 — la puce du §2.5 porte l'entrée. Le rendu « atteindre leur plénitude » est retiré : il choisissait ==l'un des deux sens== que l'hébreu tient ensemble. Le même verbe mène les Cieux et la Terre à leur terme en *Genèse* 2:1 et mène un peuple au sien ; le français doit trancher entre ==achever== et ==anéantir==, et l'hébreu ne tranche pas. Même précédent que **chataʾ** le 25 août. |
+| כָּלָה | *kalah/vayekhullu* | **kalah** | Intraduisible depuis le 12 septembre 2026 — la puce du §2.5 porte l'entrée. Le rendu « atteindre leur plénitude » est retiré : il choisissait ==l'un des deux sens== que l'hébreu tient ensemble. Le même verbe mène les Cieux et la Terre à leur terme en *Genèse* 2:1 et mène un peuple au sien ; le français doit trancher entre ==achever== et ==anéantir==, et l'hébreu ne tranche pas. Même précédent que **ḥataʾ** le 25 août. |
 | רָדָה | *radah* | gouverner | Gouvernance d'un représentant royal — autorité déléguée. |
 | כָּבַשׁ | *kavash* | prendre en charge | Prise en charge responsable d'un territoire. Pas "exploiter". |
 | מָשַׁל | *mashal* | gouverner | Gouvernance fonctionnelle sur un domaine temporel. |

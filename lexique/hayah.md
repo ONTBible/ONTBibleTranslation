@@ -4,13 +4,13 @@
 
 *ha-YAH* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-Le *h* initial est un ==he== : un simple souffle, celui qu'on fait en disant « ha ! ». ==Ce n'est pas le het raclé== de **chesed** ou de **chokhmah**. Le *h* final, lui, ==ne se prononce pas== : c'est une lettre-support qui porte la voyelle (§2.9). On dit *ha-YA*.
+Le *h* initial est un ==he== : un simple souffle, celui qu'on fait en disant « ha ! ». ==Ce n'est pas le het raclé== de **ḥesed** ou de **ḥokhmah**. Le *h* final, lui, ==ne se prononce pas== : c'est une lettre-support qui porte la voyelle (§2.9). On dit *ha-YA*.
 
 ## L'hébreu n'a pas besoin de verbe pour dire « est »
 
 Voilà ce qu'il faut savoir avant tout le reste, et le français n'a rien qui y ressemble.
 
-Pour dire *le chemin est long*, cette langue pose les deux mots côte à côte et s'arrête. *Long, le chemin.* Pas de verbe. Pour dire *Noach est **tsadiq***, elle écrit *tsadiq Noach*, et c'est fini. La copule — ce petit *est* que le français glisse partout pour relier un sujet à ce qu'il est — ==n'existe pas==.
+Pour dire *le chemin est long*, cette langue pose les deux mots côte à côte et s'arrête. *Long, le chemin.* Pas de verbe. Pour dire *Noaḥ est **tsadiq***, elle écrit *tsadiq Noaḥ*, et c'est fini. La copule — ce petit *est* que le français glisse partout pour relier un sujet à ce qu'il est — ==n'existe pas==.
 
 Alors demande-toi ce que fait le verbe *hayah* quand il paraît quand même.
 
@@ -20,7 +20,7 @@ Il ne dit pas qu'une chose *est*. Il dit qu'elle ==le devient==, ou qu'elle ==l'
 
 La construction la plus fréquente le montre sans discussion : *hayah* suivi de la particule *le-*.
 
-En *Genèse* 2:7, quand le souffle entre dans les narines, le texte ne dit pas que l'**ʾAdam** ==est== un **Nefesh** vivant. Il dit *vayehi le-nefesh chayah* — ==il le devint==. Il y a un avant et un après, et le verbe est la charnière entre les deux.
+En *Genèse* 2:7, quand le souffle entre dans les narines, le texte ne dit pas que l'**ʾAdam** ==est== un **Nefesh** vivant. Il dit *vayehi le-nefesh ḥayah* — ==il le devint==. Il y a un avant et un après, et le verbe est la charnière entre les deux.
 
 Même chose en *Genèse* 2:24 : deux ne ==sont== pas un seul **basar**, ils *hayah le* — ils ==le deviennent==. L'unité n'est pas un fait constaté, c'est ==quelque chose qui arrive==.
 
@@ -48,7 +48,7 @@ Les 135 emplois de *Genèse* 1-19, relevés sur le témoin. Les formes et les co
 
 ## Formes
 
-vayehi · vayehi khen · vayehi ʾor · yehi · vehaʾaretz haytah · biheyotam bassadeh · ger yihyeh · hayo yihyeh · vehyeh berakha · vayehi boneh · vehayah khatsadiq karashaʿ · vayehi hashemesh baʾah vaʿallatah · bali heyoti edna · chehel lihyot gibor
+vayehi · vayehi khen · vayehi ʾor · yehi · vehaʾaretz haytah · biheyotam bassadeh · ger yihyeh · hayo yihyeh · vehyeh berakha · vayehi boneh · vehayah khatsadiq karashaʿ · vayehi hashemesh baʾah vaʿallatah · bali heyoti edna · ḥehel lihyot gibor
 
 ## Source
 

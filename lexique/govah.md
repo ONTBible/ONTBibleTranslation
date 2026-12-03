@@ -24,9 +24,9 @@ Alors comment ce mot de géomètre devient-il, dans la bouche des **neviʾim**, 
 
 L'hébreu place volontiers deux noms l'un contre l'autre pour dire *la hauteur de* quelque chose. Tant que ce quelque chose est un cèdre, rien ne bouge : *sa hauteur était comme la hauteur des cèdres* (*kegovah ʾarazim govho* / כְּגֹבַהּ אֲרָזִים גָּבְהוֹ), *Amos* 2:9, d'un peuple qu'on décrit avant de le défaire.
 
-Mais mets-y une **Ruach**, et l'énoncé change de nature : *avant la brisure, l'exaltation ; avant la chute, la hauteur de **Ruach*** (*govah ruach* / גֹּבַהּ רוּחַ), *Proverbes* 16:18. Mets-y un **lev**, mets-y le nez — l'hébreu dit la *govah* du nez pour la colère qui enfle. ==Le mot n'a rien apporté de son côté. Il a mesuré ce qu'on lui a donné à mesurer.==
+Mais mets-y une **Ruaḥ**, et l'énoncé change de nature : *avant la brisure, l'exaltation ; avant la chute, la hauteur de **Ruaḥ*** (*govah ruaḥ* / גֹּבַהּ רוּחַ), *Proverbes* 16:18. Mets-y un **lev**, mets-y le nez — l'hébreu dit la *govah* du nez pour la colère qui enfle. ==Le mot n'a rien apporté de son côté. Il a mesuré ce qu'on lui a donné à mesurer.==
 
-Le compte le confirme. Sur ==17 emplois==, ==trois seulement== ont un **lev** dans le verset, et un quatrième une **Ruach**. Les treize autres sont des cèdres, des murs, des coudées et le ciel.
+Le compte le confirme. Sur ==17 emplois==, ==trois seulement== ont un **lev** dans le verset, et un quatrième une **Ruaḥ**. Les treize autres sont des cèdres, des murs, des coudées et le ciel.
 
 ## Le verset le plus étrange du mot
 
@@ -48,7 +48,7 @@ La **qomah** vient de **qum**, se lever : c'est ==ce qu'atteint ce qui s'est dre
 
 ## Ce sur quoi cette fiche repose
 
-Les 17 emplois du lemme dans le témoin, relevés par programme, avec le décompte des versets portant un **lev**, un *levav* ou une **Ruach** : ==quatre sur dix-sept==. La répartition par livre — six occurrences dans *Yehezqel*, et ==aucune dans la Torah==, comme pour le verbe **gavah**.
+Les 17 emplois du lemme dans le témoin, relevés par programme, avec le décompte des versets portant un **lev**, un *levav* ou une **Ruaḥ** : ==quatre sur dix-sept==. La répartition par livre — six occurrences dans *Yehezqel*, et ==aucune dans la Torah==, comme pour le verbe **gavah**.
 
 ## Formes
 

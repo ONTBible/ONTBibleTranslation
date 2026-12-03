@@ -125,7 +125,7 @@ l'alignement. Il tient sur les 7 953 versets.
 
 ## Le guèze, et pourquoi il est à part
 
-*1 Chanokh* ne nous est parvenu ni en hébreu ni en grec. Le seul témoin complet
+*1 Ḥanokh* ne nous est parvenu ni en hébreu ni en grec. Le seul témoin complet
 est en **guèze**, l'éthiopien classique — et le guèze traduit le grec, qui
 traduisait l'araméen. ==C'est un témoin de second degré, et le dire fait partie
 de l'honnêteté de la couche== : partout où l'araméen de Qumrân subsiste, c'est
@@ -197,7 +197,7 @@ dire ce que sa numérotation en fait.
 aucun témoin exploitable et librement réutilisable n'a encore été obtenu :
 
     06  Yovelim                    39  Chazon Avraham
-    36  Toledot Adam ve-Chavah     40  Tsavaʾat Levi
+    36  Toledot Adam ve-Ḥavah     40  Tsavaʾat Levi
     37  Sefar Gibbaraya            43  Chazon Barukh
 
 Ils survivent en guèze, en slavon, en syriaque ou par fragments araméens. Pour
@@ -326,7 +326,7 @@ manquait pour distinguer. Les plus lourds :
     7451      299    a·b·c  רַע  ·  רָעָה  ·  רָעַע
 
 **Le cas qui a ouvert le dossier, et qui s'est révélé bénin.** `2617` —
-**chesed** — a été trouvé par un écart d'une unité entre le pont et la base de
+**ḥesed** — a été trouvé par un écart d'une unité entre le pont et la base de
 connaissances, 158 contre 159. Le pont écrit `2617` 158 fois et `2617a` une
 fois, ==les deux sous le lemme חֶסֶד== ; le témoin écrit `2617 a` 245 fois et
 `2617 b` — l'opprobre — deux fois. La perte de la lettre n'y fond donc rien :

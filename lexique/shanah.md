@@ -11,7 +11,7 @@ qui porte ce son, jamais *ch*==, qui est le souffle de gorge du het.
 ==Le *h* final ne se prononce pas.== C'est une ==mater lectionis==, une
 lettre-support qui porte la voyelle sans ajouter de son (§2.9). On dit donc
 *cha-NA*, et le *h* note la lettre, non le son — exactement comme dans [[Sarah]]
-ou [[Chavah]].
+ou [[Ḥavah]].
 
 Au pluriel : *sha-NIM*. Au construit : *she-NAT*.
 
@@ -28,7 +28,7 @@ revient à ce rythme-là==, et c'est un mot que personne ne remarque.
 Il faut le prendre pour ce qu'il est : une généalogie ne donne ==que== des
 nombres, c'est sa forme entière, et elle est ==faite pour être comptée==. Le
 corpus ne fait jamais la somme lui-même — mais les sommes sont là, à l'unité,
-pour qui les pose (§4.1). [[Metoushelach]] vit neuf cent soixante-neuf *shanim*,
+pour qui les pose (§4.1). [[Metoushelaḥ]] vit neuf cent soixante-neuf *shanim*,
 et ce total tombe ==l'année même des eaux==.
 
 ## L'âge se dit en filiation

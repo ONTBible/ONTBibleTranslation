@@ -20,7 +20,7 @@ Ce n'est pas une généalogie de familles, c'est ==une carte du littoral== écri
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan]] son père, [[Cham]] son grand-père ; ses frères [[Tsidon]], [[Chet]], [[Yevousi]], [[Emori]], [[Girgashi]], [[Chivi]], [[Arqi]], [[Sini]], [[Arvadi]], [[Tsemari]], [[Chamati]].
+Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père ; ses frères [[Tsidon]], [[Ḥet]], [[Yevousi]], [[Emori]], [[Girgashi]], [[Ḥivi]], [[Arqi]], [[Sini]], [[Arvadi]], [[Tsemari]], [[Ḥamati]].
 
 ## Source
 

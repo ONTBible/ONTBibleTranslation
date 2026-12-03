@@ -127,7 +127,7 @@ que ce verbe veut dire. *Bereshit* 4 s'ouvre sur lui :
 
     וְהָאָדָם יָדַע אֶת חַוָּה אִשְׁתּוֹ
 
-*Et **ha-ʾAdam** connut [[Chavah]] son **ʾishah**.* Ce n'est pas une pudeur de
+*Et **ha-ʾAdam** connut [[Ḥavah]] son **ʾishah**.* Ce n'est pas une pudeur de
 traducteur. ==C'est le mot juste==, et c'est pourquoi il est employé : *yadaʿ*
 dit ==l'entrée dans l'intériorité==, celle où la distance de l'observation a
 cessé d'exister.
@@ -267,7 +267,7 @@ Donc la trajectoire n'est pas celle qu'on imagine. Ce n'est pas un homme qui
 cherche, trouve, et se met en route. C'est ==une connaissance qui précède== et
 un homme qui, beaucoup plus tard, ==reconnaît== ce qui le tenait déjà.
 
-C'est pourquoi le **naviʾ** n'est pas recruté mais **laqach** — saisi. Et c'est
+C'est pourquoi le **naviʾ** n'est pas recruté mais **laqaḥ** — saisi. Et c'est
 pourquoi *Yirmeyahu* peut répondre ==« je ne sais pas parler »== sans que cela
 défasse rien : il n'a pas encore la **daʿat** de sa parole, et ce n'est pas lui
 qui doit se la donner.
@@ -325,7 +325,7 @@ d'abord ce que celui-ci ==porte déjà== :
 
     אִישׁ אֲשֶׁר רוּחַ בּוֹ
 
-*Un **ʾish** en qui est **Ruach**.* ==Bo. En lui.== C'est ensuite, et
+*Un **ʾish** en qui est **Ruaḥ**.* ==Bo. En lui.== C'est ensuite, et
 seulement ensuite, que **YHWH** ordonne de poser la main sur lui — *samakh*,
 ==appuyer son poids==, quarante-huit emplois dans le témoin.
 

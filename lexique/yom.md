@@ -57,10 +57,10 @@ distinction possible==, et le *yom* en est le rythme.
 ## Le Jour Un
 
 Le premier ne porte pas d'ordinal. Les cinq suivants sont « deuxième »,
-« troisième » — celui-là est ==*yom ʾechad*==, avec le cardinal.
+« troisième » — celui-là est ==*yom ʾeḥad*==, avec le cardinal.
 
 La différence est celle qu'il y a entre *un* et *premier*. « Premier » situe dans
-une série et suppose qu'elle continue. ==**ʾechad** ne situe rien== : il pose
+une série et suppose qu'elle continue. ==**ʾeḥad** ne situe rien== : il pose
 l'unité ==qui fonde la série==. Le récit n'ouvre pas une liste, il pose ce à
 partir de quoi il y aura une liste.
 

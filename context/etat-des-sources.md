@@ -12,7 +12,7 @@ ligne porte sa source ; ce qui n'a pas été lu en source primaire est dit tel.*
 
 ## Ce qui est acquis, et que personne n'avait relevé
 
-### Toledot Adam ve-Chavah et Chazon Barukh — permission accordée
+### Toledot Adam ve-Ḥavah et Chazon Barukh — permission accordée
 
 **Ken Penner a répondu le 2 septembre 2026** à la demande ouverte chez *Online
 Critical Pseudepigrapha* (issue #34), et le dépôt a été re-licencié.
@@ -54,7 +54,7 @@ Licence lue dans l'en-tête TEI :
 > HaCohen »*.
 
 **C'est la personne qui a déjà donné son accord écrit le 1er septembre 2026**
-pour le guèze de *Chanokh*, à condition d'être tenue informée du projet. ==Le bon
+pour le guèze de *Ḥanokh*, à condition d'être tenue informée du projet. ==Le bon
 geste est de relancer ce fil==, pas d'ouvrir une démarche neuve.
 
 **Une question à lui poser franchement** : sa transcription est faite de

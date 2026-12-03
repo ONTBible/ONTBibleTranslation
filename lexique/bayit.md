@@ -34,7 +34,7 @@ toit relèvent du même homme, mangent de la même jarre et répondent ensemble.
 
 Le corpus le pose au moment le plus grave qui soit.
 
-**YHWH** dit à [[Noach]] d'entrer dans l'arche (*tevah*), *toi et toute ta maisonnée* —
+**YHWH** dit à [[Noaḥ]] d'entrer dans l'arche (*tevah*), *toi et toute ta maisonnée* —
 *kol beitekha*. Ce qui monte à bord n'est pas une famille au sens où nous
 l'entendons, avec ses affections et ses souvenirs. C'est ==la totalité de ceux
 qui vivent sous son autorité et dont il répond==. La glose verrouillée du corpus

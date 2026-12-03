@@ -72,7 +72,7 @@ Elle repose sur trois choses, et il faut être franc sur leur minceur.
 
 ==La décomposition du **Shem**==, qui est sûre : la racine עקב, le talon et le verbe, et le rendu que le §2.6 a fixé pour l'*Igeret Yaʿaqov*.
 
-==Ce que les fiches voisines portent déjà de lui==, et qui est chaque fois annoncé comme à venir : [[Bet-El]] où il dormira la tête sur une pierre et verra l'échelle avec les **malʾakhim** ; [[Charan]] et [[Nachor]], la maison d'où l'on revient prendre femme, et où il ira ; [[Seir]], dont le corpus jouera pendant tout son cycle ; et la fiche de *barakh*, qui tient déjà ==qu'une dotation partie ne se reprend pas==, et le dit sur son cas.
+==Ce que les fiches voisines portent déjà de lui==, et qui est chaque fois annoncé comme à venir : [[Bet-El]] où il dormira la tête sur une pierre et verra l'échelle avec les **malʾakhim** ; [[Ḥaran]] et [[Naḥor]], la maison d'où l'on revient prendre femme, et où il ira ; [[Seir]], dont le corpus jouera pendant tout son cycle ; et la fiche de *barakh*, qui tient déjà ==qu'une dotation partie ne se reprend pas==, et le dit sur son cas.
 
 ==Tout le cycle est à écrire== — *Bereshit* 25 à 50 : la naissance et le nom, la dotation prise, l'échelle, les vingt ans de service, la lutte au gué, le changement de **Shem**, les douze fils, et la descente en [[Mitsrayim]] d'un vieil homme qui dira attendre le **Sheʾol**. Rien de tout cela n'existe encore dans l'ONT.
 
@@ -80,8 +80,8 @@ Cette fiche sera donc reprise, et largement. ==Le personnage ne changera pas —
 
 ## Voir aussi
 
-Sa maison, pour ce qu'on en a : [[Yitschaq]] son père, [[ʾAvraham]] son grand-père. Sa mère, son frère et ses **nashim** n'ont pas encore de fiche.
+Sa maison, pour ce qu'on en a : [[Yitsḥaq]] son père, [[ʾAvraham]] son grand-père. Sa mère, son frère et ses **nashim** n'ont pas encore de fiche.
 
-Ce que son **Shem** touche : [[Bet-El]], [[Charan]], [[Nachor]], [[Seir]].
+Ce que son **Shem** touche : [[Bet-El]], [[Ḥaran]], [[Naḥor]], [[Seir]].
 
 Ce à quoi il s'oppose : [[Gavriel]] et [[Mikhaʾel]], dont les noms nomment un office et ne changent pas.

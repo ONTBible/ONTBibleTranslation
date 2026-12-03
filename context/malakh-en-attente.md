@@ -111,7 +111,7 @@ verbe : les livres où il vit — *Shoftim*, *Shemuel*, *Melakhim* — ne sont p
 
 Elle sera donc à reprendre, comme toute fiche dont le corpus n'a pas encore
 donné la matière (§2.10). Ce qui manque surtout est ==le roi que le corpus
-attend== : *Ésaïe* 11 pose sur lui la **Ruach** et ses six capacités, et c'est
+attend== : *Ésaïe* 11 pose sur lui la **Ruaḥ** et ses six capacités, et c'est
 là que **malakh** cessera d'être le mot d'une succession pour devenir celui
 d'un règne qui ne se reprend pas.
 

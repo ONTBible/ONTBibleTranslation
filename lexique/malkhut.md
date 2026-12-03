@@ -32,7 +32,7 @@ Deux scènes de la même cour montrent ce qu'on peut faire d'une charge.
 
 Dans la première, on amène une femme devant l'assemblée *avec le diadème de la **malkhut*** (*bekheter malkhut* / בְּכֶתֶר מַלְכוּת), pour montrer aux peuples qu'elle est belle. Elle refuse de venir. Plus tard, le même diadème est posé sur une autre tête (*keter malkhut beroshah* / כֶּתֶר מַלְכוּת בְּרֹאשָׁהּ). ==L'objet n'a pas changé de nature en changeant de tête== : c'est un signe qu'on met et qu'on ôte, et la charge avec lui.
 
-Dans la seconde, le roi dit trois fois à cette femme, toujours pendant qu'on boit : *jusqu'à la moitié de la **malkhut*** (*chatsi ha-malkhut* / חֲצִי הַמַּלְכוּת), et cela te sera donné. ==Remarque qu'il ne donne jamais rien de tel==, et que personne ne le lui demande. C'est une manière de dire « demande grand ».
+Dans la seconde, le roi dit trois fois à cette femme, toujours pendant qu'on boit : *jusqu'à la moitié de la **malkhut*** (*ḥatsi ha-malkhut* / חֲצִי הַמַּלְכוּת), et cela te sera donné. ==Remarque qu'il ne donne jamais rien de tel==, et que personne ne le lui demande. C'est une manière de dire « demande grand ».
 
 Mais écoute quand même ce que la formule suppose. ==On ne coupe pas un pays en deux au milieu d'un festin== ; on peut en revanche promettre la moitié de ce qu'on a la main de faire. La formule n'est possible que parce que le mot désigne ==une capacité d'agir==, et non une étendue.
 

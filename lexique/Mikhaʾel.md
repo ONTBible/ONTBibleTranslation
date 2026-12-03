@@ -18,7 +18,7 @@ Ce n'est pas une affirmation de supériorité. C'est ==une interrogation portée
 
 ## Ce que le corpus en fait
 
-Il est ==le premier **malʾakh** nommé de l'ONT==, dans *Toledot Adam ve-Chavah*, et le corpus le donne ==posté à la garde==.
+Il est ==le premier **malʾakh** nommé de l'ONT==, dans *Toledot Adam ve-Ḥavah*, et le corpus le donne ==posté à la garde==.
 
 Un **malʾakh** n'est pas défini par sa nature mais ==par sa mission== — de *laʾakh*, envoyer. Qu'il porte un nom ne change pas cela : il reste ==l'envoyé-mandaté==, et son **Shem** est un nom propre, non un intraduisible.
 

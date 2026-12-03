@@ -32,7 +32,7 @@ Il faut entendre ce que la phrase ose. Hors du Jardin, après la rupture, elle d
 
 Et le texte le retourne, méthodiquement.
 
-Il apporte une *minchah* (*minchah* / מִנְחָה) — un tribut de vassal — prise du fruit du sol qu'il travaille. Elle n'est pas regardée. Son visage tombe, et **YHWH** lui parle avant qu'il ait rien fait, pour lui dire que la **chattat** est tapie à sa porte, qu'elle le désire, ==et que lui doit la ==gouverner====. Le verbe est (*mashal* / מָשַׁל) : régner sur un domaine. On ne lui demande pas de résister à une tentation ; on lui rappelle une charge.
+Il apporte une *minḥah* (*minḥah* / מִנְחָה) — un tribut de vassal — prise du fruit du sol qu'il travaille. Elle n'est pas regardée. Son visage tombe, et **YHWH** lui parle avant qu'il ait rien fait, pour lui dire que la **ḥattat** est tapie à sa porte, qu'elle le désire, ==et que lui doit la ==gouverner====. Le verbe est (*mashal* / מָשַׁל) : régner sur un domaine. On ne lui demande pas de résister à une tentation ; on lui rappelle une charge.
 
 Il ne la tient pas. Et la sentence qui suit défait son **Shem** pièce par pièce : le sol qu'il travaillait ne lui rendra plus sa force, il sera (*naʿ va-nad* / נָע וָנָד) — mouvant et errant. ==Celui dont le nom dit « j'ai obtenu » perd toute prise sur ce qu'il tenait.==
 
@@ -42,7 +42,7 @@ Le texte ne moralise nulle part. Il laisse le nom et le destin se contredire, et
 
 La suite est ce que le récit a de plus étrange, et il faut la lire sans l'adoucir.
 
-Cet homme sans prise ==bâtit une ville== — la première du monde — et lui donne le **Shem** de son fils [[Chanokh-fils-de-Qayin|Chanokh]], qui veut dire *inauguration*. Celui qui ne peut plus tenir la terre pose ==ce qui ne bouge pas== et l'appelle du nom de la mise en service.
+Cet homme sans prise ==bâtit une ville== — la première du monde — et lui donne le **Shem** de son fils [[Ḥanokh-fils-de-Qayin|Ḥanokh]], qui veut dire *inauguration*. Celui qui ne peut plus tenir la terre pose ==ce qui ne bouge pas== et l'appelle du nom de la mise en service.
 
 Et sa lignée donne au monde trois choses que le corpus nomme ensemble : la tente et les troupeaux par [[Yaval]], la lyre et la flûte par [[Youval]], le bronze et le fer par [[Tuval-Qayin]] — dont le **Shem** porte encore le sien, sept générations plus bas.
 
@@ -52,7 +52,7 @@ Le premier obtenu n'a rien gardé, et tout ce que les hommes tiennent vient de s
 
 ## Voir aussi
 
-Sa maison : [[Chavah]] qui le nomme, [[Hevel]] son frère, [[Chanokh-fils-de-Qayin]] son fils, et [[Nod]] où il s'établit.
+Sa maison : [[Ḥavah]] qui le nomme, [[Hevel]] son frère, [[Ḥanokh-fils-de-Qayin]] son fils, et [[Nod]] où il s'établit.
 
 Ce que sa lignée donne au monde : [[Yaval]] et la tente, [[Youval]] et la lyre, [[Tuval-Qayin]] et le fer — dont le **Shem** porte encore le sien sept générations plus bas. Elle s'achève sur [[Lamekh-fils-de-Metoushael]].
 

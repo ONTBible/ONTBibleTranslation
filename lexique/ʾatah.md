@@ -60,7 +60,7 @@ haute.==
 
 > *u-vaʾta ʾel ha-tevah, ʾatah u-vanekha ve-ʾishtekha u-neshei vanekha*
 
-Le corpus fait cela trois fois, aux trois moments où [[Noach]] est compté avec
+Le corpus fait cela trois fois, aux trois moments où [[Noaḥ]] est compté avec
 les siens — pour entrer, pour être appelé, pour sortir. ==Le pronom y est la
 tête d'une liste==, rien de plus, et c'est bon à savoir : toutes les occurrences
 ne sont pas emphatiques.
@@ -97,7 +97,7 @@ vers quelqu'un, et un nom posé dessus.==
 
 C'est la construction sans verbe décrite ci-dessus, employée pour l'acte le
 plus souverain du corpus — *qara*, nommer, « faire entrer dans l'existence
-fonctionnelle » (§3.1). Et c'est ==une **shifchah** de [[Mitsrayim]] en fuite==
+fonctionnelle » (§3.1). Et c'est ==une **shifḥah** de [[Mitsrayim]] en fuite==
 qui l'accomplit.
 
 ## Le féminin et le pluriel sont ailleurs

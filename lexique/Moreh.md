@@ -170,7 +170,7 @@ ce qu'il faut affronter.
 C'est une des cinq dimensions du **naviʾ**, et elle est ==celle qui reste après
 lui==.
 
-Le **mevaser** porte au dehors, le **chozeh** pénètre ce qui est voilé, le
+Le **mevaser** porte au dehors, le **ḥozeh** pénètre ce qui est voilé, le
 **roʿeh** conduit. Le **moreh** ==construit ce qui durera== : des gens capables
 de recevoir, et donc de transmettre à leur tour.
 

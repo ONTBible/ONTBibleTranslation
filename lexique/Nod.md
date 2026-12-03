@@ -18,13 +18,13 @@ Ce n'est pas une géographie qu'on chercherait sur une carte. Aucun autre texte 
 
 ## Ce qu'on y bâtit
 
-Et c'est là, dans ce lieu qui n'en est pas un, que [[Qayin]] bâtit ==la première ville du monde== et lui donne le **Shem** de son fils [[Chanokh-fils-de-Qayin]] : Inauguration.
+Et c'est là, dans ce lieu qui n'en est pas un, que [[Qayin]] bâtit ==la première ville du monde== et lui donne le **Shem** de son fils [[Ḥanokh-fils-de-Qayin]] : Inauguration.
 
 L'errance devient un pays, puis le pays reçoit des murs. C'est la seule chose que le corpus dit de ==Nod==, et elle suffit : ==un homme sans prise y pose ce qui ne bouge pas==.
 
 ## Voir aussi
 
-Qui s'y établit : [[Qayin]], et [[Chanokh-fils-de-Qayin]] dont le **Shem** nomme la ville qu'on y bâtit.
+Qui s'y établit : [[Qayin]], et [[Ḥanokh-fils-de-Qayin]] dont le **Shem** nomme la ville qu'on y bâtit.
 
 Ce que son **Shem** touche : la sentence *na va-nad*, et l'orient d'Eden — la direction de l'éloignement dans tout *Bereshit*.
 

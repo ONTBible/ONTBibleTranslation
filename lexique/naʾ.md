@@ -71,7 +71,7 @@ revient.==
 > *hinneh naʾ hoʾalti ledaber ʾel* **ʾAdonai** — « voici, j'ai osé parler à
 > **ʾAdonai** », et je ne suis que poussière et cendre.
 >
-> *ʾal naʾ yichar la-ʾAdonai* — « que **ʾAdonai** ne s'enflamme pas ».
+> *ʾal naʾ yiḥar la-ʾAdonai* — « que **ʾAdonai** ne s'enflamme pas ».
 
 Ôtez les *naʾ* et il reste une négociation : un homme qui obtient un rabais par
 étapes. Gardez-les, et vous avez autre chose — ==un homme qui remet son propre
@@ -89,12 +89,12 @@ Deux combinaisons reviennent, et elles couvrent presque tous les emplois.
 puis l'engagement de celui qui le tend. [[Sarai]] à [[ʾAvram]] :
 *hinneh naʾ ʿatsarani* **YHWH** *mi-ledet* — « voici, **YHWH** m'a retenue
 d'enfanter ». ==Elle ne rapporte pas un fait==, elle se met dedans, et la
-phrase qui suit est celle qui la fera donner sa **shifchah**.
+phrase qui suit est celle qui la fera donner sa **shifḥah**.
 
 ==*ʾal naʾ*== — six fois. La défense pressée. [[ʾAvram]] à [[Lot]], aux points
 d'eau : *ʾal naʾ tehi merivah beini uveinekha* — « qu'il n'y ait pas, je te
 prie, de contention entre moi et entre toi ». Suit la raison :
-*ki ʾanashim ʾachim ʾanachnu*.
+*ki ʾanashim ʾaḥim ʾanachnu*.
 
 ## Une preuve qu'on aurait préféré ne pas avoir
 

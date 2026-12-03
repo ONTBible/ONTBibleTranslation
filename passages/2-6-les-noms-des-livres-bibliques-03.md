@@ -1,6 +1,6 @@
 # 2.6 Les noms des livres bibliques
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 3. Empreinte de la section : `281e51300113ed86`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 3. Empreinte de la section : `d3a4cd57c57a96c8`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Répertoire des noms — Besorot (Évangiles) :**
 | Nom français | Translittération ONT | Hébreu | Notes |

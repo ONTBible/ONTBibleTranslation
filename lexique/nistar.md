@@ -50,7 +50,7 @@ Les **Nistarot** sont l'un des quatre modes de la Kenesset (§1) — celui de la
 
 On croirait donc que ce mode ==lève== le voile, et que son nom désigne ce qui a cessé d'être voilé. ==C'est l'inverse.==
 
-Le verset ne dit pas que le voilé le restera. Il dit ==à qui il appartient==, et cela ==reste vrai après qu'on l'a vu==. Un **chozeh** traverse et revient : ce qu'il a vu ne lui est pas ==remis==. Il en garde la charge, non la propriété — et c'est pourquoi le corpus montre les siens sans force, alités, incapables de rendre compte de ce qui vient de passer devant eux.
+Le verset ne dit pas que le voilé le restera. Il dit ==à qui il appartient==, et cela ==reste vrai après qu'on l'a vu==. Un **ḥozeh** traverse et revient : ce qu'il a vu ne lui est pas ==remis==. Il en garde la charge, non la propriété — et c'est pourquoi le corpus montre les siens sans force, alités, incapables de rendre compte de ce qui vient de passer devant eux.
 
 C'est aussi pourquoi le mode porte ce nom et non *giluy* (§1). *Giluy* est un dévoilement, donc ==un état qui a changé==. **Nistarot** nomme ce qui ==ne change pas d'état quand on le regarde==.
 

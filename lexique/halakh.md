@@ -18,7 +18,7 @@ Ce n'est plus « aller quelque part ». C'est ==marcher de façon continue, habi
 
 ## Ce que le corpus en fait
 
-Deux hommes seulement sont dits *hithalekh* avec **ʾElohim** : [[Chanokh-qui-marche-avec-Elohim|Chanokh]] et [[Noach]].
+Deux hommes seulement sont dits *hithalekh* avec **ʾElohim** : [[Ḥanokh-qui-marche-avec-Elohim|Ḥanokh]] et [[Noaḥ]].
 
 Et il faut voir ce que la forme dit d'eux. Elle ne dit pas qu'ils ==sont allés vers== **ʾElohim**, comme on va vers un lieu. Elle dit qu'ils ==marchaient avec==, de façon durable — que leur vie entière était ce compagnonnage, non un épisode.
 

@@ -1,9 +1,9 @@
 # Le het se rend `ch` partout, finale comprise
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ch` partout, finale comprise », partie 3. Empreinte de la section : `448a3509929da32f`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ch` partout, finale comprise », partie 3. Empreinte de la section : `dd4514eb477f42cd`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Deux lettres, deux **Shem**, deux référents — ==une personne et un lieu==. La
-passe les a rendus tous deux par `Charan`, et le corpus a porté deux jours
+passe les a rendus tous deux par `Ḥaran`, et le corpus a porté deux jours
 ==une homonymie qu'aucun manuscrit ne connaît==. Pis : les gloses verrouillées
 de *Bereshit* 11 se sont mises à ==l'expliquer== — « les deux formes sont
 identiques en translittération française », « l'homonymie n'est pas fortuite
@@ -28,13 +28,13 @@ lui qui a tranché la séparation : une requête sur `sources/he-wlc/Gen.jsonl`,
 où les lemmes Strong séparent le 2039 du 2771a sans qu'on ait à en juger.
 
 **Séparés le 10 septembre 2026**, sur décision de l'auteur : le fils redevient
-`Haran`, la ville reste `Charan`. ==51 occurrences converties==, `lexique/Haran.md`
-écrite, `lexique/Charan.md` rendue à la ville seule, et les gloses de *Bereshit*
+`Haran`, la ville reste `Ḥaran`. ==51 occurrences converties==, `lexique/Haran.md`
+écrite, `lexique/Ḥaran.md` rendue à la ville seule, et les gloses de *Bereshit*
 11 qui expliquaient l'homonymie réécrites — ==elles disaient une chose qui
 n'était plus vraie==.
 
 **Une famille entière avait échappé au relevé, et la cause est instructive.**
 `Yitshaq` (יִצְחָק) et les deux formes verbales de sa racine — `vayitshaq`
 (וַיִּצְחַק, *et il rit*), `vatitshaq` (וַתִּצְחַק, *et elle rit*) — écrivaient
-le het en `h`, ==24 occurrences dans 10 fichiers==. Corrigées en `Yitschaq`,
-`vayitschaq`, `vatitschaq`.
+le het en `h`, ==24 occurrences dans 10 fichiers==. Corrigées en `Yitsḥaq`,
+`vayitsḥaq`, `vatitsḥaq`.

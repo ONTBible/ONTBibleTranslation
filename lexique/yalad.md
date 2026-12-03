@@ -31,7 +31,7 @@ Le verbe simple dit ==l'enfantement== : celle qui porte et met au monde. C'est c
 
 La forme employée dans le registre (*vayoled* / וַיּוֹלֶד) est un ==Hiphil== (§3.4), le causatif — *holid*, ==faire advenir==. Elle ne dit pas « il a enfanté » : elle dit ==il a fait qu'un autre advienne==. Et ce registre-là, trente versets durant, ==ne nomme aucune mère==.
 
-Ne va pas trop vite : ce n'est pas que la mère soit tenue pour rien. C'est que ce texte ne compte pas des naissances — il compte ==une transmission==. Ce qui l'intéresse est qu'une place ait été passée d'un porteur au suivant, sans rupture, depuis le premier jusqu'à [[Noach]]. Le causatif est le mot de cette passation.
+Ne va pas trop vite : ce n'est pas que la mère soit tenue pour rien. C'est que ce texte ne compte pas des naissances — il compte ==une transmission==. Ce qui l'intéresse est qu'une place ait été passée d'un porteur au suivant, sans rupture, depuis le premier jusqu'à [[Noaḥ]]. Le causatif est le mot de cette passation.
 
 Le français écrit « engendra » dans les deux cas, et l'écart disparaît. L'ONT le garde ouvert en gardant les deux verbes distincts dans les gloses.
 

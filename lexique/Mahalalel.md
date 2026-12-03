@@ -16,7 +16,7 @@ C'est la même racine que le mot qu'on emploie encore aujourd'hui pour ouvrir un
 
 Il faut regarder la lignée voisine pour voir ce que ce nom fait.
 
-Dans la ligne de [[Qayin]], deux noms portent ==**ʾEl**== — [[Mechouyael]] et [[Metoushael]] — et le divin y entre sans que rien n'en sorte : cette maison bâtit, forge et chante la vengeance, ==mais elle n'invoque pas==.
+Dans la ligne de [[Qayin]], deux noms portent ==**ʾEl**== — [[Meḥouyael]] et [[Metoushael]] — et le divin y entre sans que rien n'en sorte : cette maison bâtit, forge et chante la vengeance, ==mais elle n'invoque pas==.
 
 Dans la ligne de [[Shet]], le divin entre autrement. Au temps d'[[ʾEnosh]] on commence à ==appeler== le **Shem** de **YHWH**, et trois générations plus bas naît un homme qui s'appelle ==la louange d'**ʾElohim**==.
 
@@ -30,9 +30,9 @@ Il est ==un nom et une orientation==, dans une lignée qui va de l'appel jusqu'�
 
 ## Voir aussi
 
-Sa ligne : [[Qenan]] son père, [[Yered]] son fils, puis [[Chanokh-qui-marche-avec-Elohim]] et [[Noach]].
+Sa ligne : [[Qenan]] son père, [[Yered]] son fils, puis [[Ḥanokh-qui-marche-avec-Elohim]] et [[Noaḥ]].
 
-Les noms en ==**ʾEl**== de l'autre maison : [[Mechouyael]] et [[Metoushael]].
+Les noms en ==**ʾEl**== de l'autre maison : [[Meḥouyael]] et [[Metoushael]].
 
 ## Source
 

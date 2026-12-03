@@ -71,10 +71,10 @@ dans ce dialecte de markdown et pas dans un autre. Un parseur générique
 | dans le `.md` | niveau | ce que ça veut dire |
 |---|---|---|
 | texte ordinaire | 1 | le corps de la traduction — ce que l'hébreu dit |
-| `**chesed**` | 1 | **intraduisible** — le mot n'est pas traduit, il est posé |
+| `**ḥesed**` | 1 | **intraduisible** — le mot n'est pas traduit, il est posé |
 | `==« Jour »==` | 1 | **accentuation** — on insiste, on ne promet rien |
 | `*[glose]*` | 2 | l'implicite hébreu rendu explicite — la voix du projet |
-| `(*chasdo* / חַסְדּוֹ)` | 3 | translittération **et** hébreu, toujours les deux |
+| `(*ḥasdo* / חַסְדּוֹ)` | 3 | translittération **et** hébreu, toujours les deux |
 
 **`**…**` est réservé, strictement.** Un gras posé pour insister déclare le mot
 intraduisible : dans l'app il s'affiche en or et devient touchable, et le
@@ -167,7 +167,7 @@ travail, non — il change à chaque ouverture de panneau.
 
 | | |
 |---|---|
-| Slots | **3 rédigés sur 70** — *Bereshit*, *Toledot Adam ve-Chavah*, *Sefar Gibbaraya* |
+| Slots | **3 rédigés sur 70** — *Bereshit*, *Toledot Adam ve-Ḥavah*, *Sefar Gibbaraya* |
 | Unités | 39 chapitres + 2 feuilles d'introduction — **781 versets** |
 | Glossaire | **105 entrées**, dont 47 intraduisibles balisés |
 | Index | 2 033 occurrences |

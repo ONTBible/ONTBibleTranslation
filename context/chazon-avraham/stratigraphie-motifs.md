@@ -1,6 +1,6 @@
 # Stratigraphie des motifs — Chazon Avraham
 
-**Fonction de ce dossier.** Il est le *moteur* du livre, comme `stratigraphie-motifs.md` l'est pour *Toledot Adam ve-Chavah*. Mais son travail est différent, et il faut le dire d'emblée.
+**Fonction de ce dossier.** Il est le *moteur* du livre, comme `stratigraphie-motifs.md` l'est pour *Toledot Adam ve-Ḥavah*. Mais son travail est différent, et il faut le dire d'emblée.
 
 Pour *Toledot*, il fallait **trianguler des motifs épars** : le témoin grec donnait la scène, et l'on cherchait ailleurs si le motif laissait une trace juive indépendante. Pour *Sefar Gibbaraya*, il fallait **recoudre des fragments** araméens lacunaires.
 
@@ -63,7 +63,7 @@ Le slavon d'église a été forgé au IXᵉ siècle *pour traduire le grec bibli
 | *pravda* | δικαιοσύνη | צְדָקָה | **tsedaqah** *(posé en Bereshit 15)* |
 | *zavetъ* | διαθήκη | בְּרִית | **berith** |
 | *anđelъ* | ἄγγελος | מַלְאָךְ | **malʾakh** *(posé en Bereshit 16)* |
-| *duhъ* | πνεῦμα | רוּחַ | **Ruach** |
+| *duhъ* | πνεῦμα | רוּחַ | **Ruaḥ** |
 | *duša* | ψυχή | נֶפֶשׁ | **Nefesh** |
 | *imja* | ὄνομα | שֵׁם | **Shem** |
 | *jazyci* / *narody* | ἔθνη | גּוֹיִם | **goyim** *(jamais « nations »)* |
@@ -84,15 +84,15 @@ Le slavon d'église a été forgé au IXᵉ siècle *pour traduire le grec bibli
 
 ---
 
-## Motif 1 — L'atelier de Terach et l'échelle du discernement (ch. 1-8)
+## Motif 1 — L'atelier de Teraḥ et l'échelle du discernement (ch. 1-8)
 
-**Scène (témoin) :** Avraham sert les idoles de son père. Marumath, la pierre, tombe et sa tête se brise ; Terach lui en retaille une autre. Barisat, le bois, placé pour garder le feu, y est réduit en cendres. Puis Avraham remonte l'échelle : le feu vaut mieux que les idoles, car il les brûle — l'eau mieux que le feu, car elle l'éteint — la terre mieux que l'eau, car elle la boit — le soleil mieux que la terre, car il la fait porter — mais le soleil se couche, la lune s'obscurcit, les étoiles pâlissent. Aucun ne tient. *Celui qui les a ordonnés, lui seul est El.*
+**Scène (témoin) :** Avraham sert les idoles de son père. Marumath, la pierre, tombe et sa tête se brise ; Teraḥ lui en retaille une autre. Barisat, le bois, placé pour garder le feu, y est réduit en cendres. Puis Avraham remonte l'échelle : le feu vaut mieux que les idoles, car il les brûle — l'eau mieux que le feu, car elle l'éteint — la terre mieux que l'eau, car elle la boit — le soleil mieux que la terre, car il la fait porter — mais le soleil se couche, la lune s'obscurcit, les étoiles pâlissent. Aucun ne tient. *Celui qui les a ordonnés, lui seul est El.*
 
 **Triangulation :**
-- ***Yovelim* 11-12** — **livre n° 06 du corpus ONT.** Abram, enfant, se sépare du culte des idoles de Terach, raisonne sur les astres et finit par brûler la maison d'idoles ; Charan meurt en tentant de les sauver. Témoin juif ancien (IIᵉ s. av. l'ère), indépendant, **et déjà dans le corpus**.
+- ***Yovelim* 11-12** — **livre n° 06 du corpus ONT.** Abram, enfant, se sépare du culte des idoles de Teraḥ, raisonne sur les astres et finit par brûler la maison d'idoles ; Ḥaran meurt en tentant de les sauver. Témoin juif ancien (IIᵉ s. av. l'ère), indépendant, **et déjà dans le corpus**.
 - **Josèphe, *Antiquités* 1.155-156** — Abraham conclut à l'unicité d'El par l'irrégularité des astres : ce qui n'est pas maître de soi n'est pas El.
 - ***Bereshit Rabbah* 38:13** — le midrash de l'atelier : Abraham brise les idoles et met le bâton dans la main de la plus grande. Tardif, mais conserve la scène.
-- ***Bereshit* 11-12** (ONT, verrouillés) — Terach, Nachor, Charan, la sortie d'Our ; *lekh-lekha*. Substrat direct.
+- ***Bereshit* 11-12** (ONT, verrouillés) — Teraḥ, Naḥor, Ḥaran, la sortie d'Our ; *lekh-lekha*. Substrat direct.
 
 **Verdict : NOYAU ANCIEN**, et parmi les mieux corroborés du livre — dont un témoin *à l'intérieur du corpus ONT*.
 
@@ -102,22 +102,22 @@ Le slavon d'église a été forgé au IXᵉ siècle *pour traduire le grec bibli
 
 ---
 
-## Motif 2 — Le feu sur la maison de Terach (ch. 8)
+## Motif 2 — Le feu sur la maison de Teraḥ (ch. 8)
 
 **Scène :** la voix d'El dit à Avraham de sortir de la maison de son père ; à peine sorti, le feu descend et consume la maison avec tout ce qu'elle contient.
 
-**Triangulation :** ***Yovelim* 12:12-14** — Abram met le feu à la maison d'idoles ; Charan y périt. ***Bereshit* 11:28** (ONT verrouillé) — « Charan mourut *sur la face de* Terach son père, dans le pays de sa naissance » : une mort prématurée, en présence du père, que le texte ne s'explique pas. ***Bereshit* 12:1** (ONT verrouillé) — *lekh-lekha*, « va-t'en de la maison de ton père ».
+**Triangulation :** ***Yovelim* 12:12-14** — Abram met le feu à la maison d'idoles ; Ḥaran y périt. ***Bereshit* 11:28** (ONT verrouillé) — « Ḥaran mourut *sur la face de* Teraḥ son père, dans le pays de sa naissance » : une mort prématurée, en présence du père, que le texte ne s'explique pas. ***Bereshit* 12:1** (ONT verrouillé) — *lekh-lekha*, « va-t'en de la maison de ton père ».
 
 **Verdict : NOYAU ANCIEN.**
 
 > ⚠️ **Correction du 1ᵉʳ septembre 2026 — vérifiée sur les manuscrits.** Ce
 > paragraphe affirmait que ce livre « lit *Bereshit* 11:28 comme une question
 > laissée ouverte et y répond », c'est-à-dire qu'il expliquerait la mort de
-> **Charan**. **C'est faux du texte de base.**
+> **Ḥaran**. **C'est faux du texte de base.**
 >
 > Le **Codex Sylvester**, le plus ancien des six témoins slavons, ne nomme pas
-> Charan : le feu y prend **Terach**, sa maison et tout ce qu'elle contient,
-> « jusqu'au sol, quarante coudées ». La légende où Charan périt en sauvant les
+> Ḥaran : le feu y prend **Teraḥ**, sa maison et tout ce qu'elle contient,
+> « jusqu'au sol, quarante coudées ». La légende où Ḥaran périt en sauvant les
 > idoles est une **insertion** de trois manuscrits tardifs — A, K, R — absente
 > du Sylvester (Box 1918, note au ch. VIII).
 >
@@ -125,8 +125,8 @@ Le slavon d'église a été forgé au IXᵉ siècle *pour traduire le grec bibli
 > et rejoint *Yovelim* 12:12-14. C'est une couche de copiste, du genre exact que
 > le filtre de ce livre écarte.
 >
-> La vraie tension n'est donc pas avec le silence sur Charan, mais **frontale
-> avec *Bereshit* 11:32**, qui fait mourir Terach bien plus tard à Charan la
+> La vraie tension n'est donc pas avec le silence sur Ḥaran, mais **frontale
+> avec *Bereshit* 11:32**, qui fait mourir Teraḥ bien plus tard à Ḥaran la
 > ville. Décision de l'auteur : **restituer le témoin, gloser la divergence**,
 > ne pas harmoniser — on ne corrige pas un témoin sur la foi d'un autre. Rendu
 > dans la **parashah** ③.
@@ -185,11 +185,11 @@ Le quarantième jour de jeûne (ch. 9, 12) est en revanche une **amplification**
 
 **Triangulation :**
 - ***Bereshit* 15:11** (ONT verrouillé) — *« le rapace descendit sur les corps, et Avram le chassa »*. Le livre **identifie** le rapace anonyme de la Torah. Toute la scène est une exégèse de ce demi-verset.
-- **1 *Chanokh* 8-10** — Azazel, chef des **ʿirin**, qui livre les secrets et à qui le décret est signifié ; il est lié et jeté dans le désert.
+- **1 *Ḥanokh* 8-10** — Azazel, chef des **ʿirin**, qui livre les secrets et à qui le décret est signifié ; il est lié et jeté dans le désert.
 - ***Vayiqra* 16:8-10, 26** — le lot pour Azazel, le bouc envoyé au désert. **Non encore traité dans l'ONT.**
 - ***Sefar Gibbaraya*** (ONT verrouillé) — Azazel est déjà nommé dans les *Repères*, comme nom propre d'un des **ʿirin**, sans gras.
 
-**Verdict : NOYAU ANCIEN.** La cohérence est remarquable : la Torah pose un lot pour Azazel *au désert*, 1 *Chanokh* l'y fait lier, et ce livre le fait parler *depuis la terre* à un homme monté vers les hauteurs. Le même être, la même assignation : **le domaine bas**. C'est de l'ontologie fonctionnelle pure — Azazel n'est pas défini par une nature mauvaise mais par **un lot, un domaine assigné**, exactement comme le **malʾakh** est défini par son envoi et non par sa nature (§3).
+**Verdict : NOYAU ANCIEN.** La cohérence est remarquable : la Torah pose un lot pour Azazel *au désert*, 1 *Ḥanokh* l'y fait lier, et ce livre le fait parler *depuis la terre* à un homme monté vers les hauteurs. Le même être, la même assignation : **le domaine bas**. C'est de l'ontologie fonctionnelle pure — Azazel n'est pas défini par une nature mauvaise mais par **un lot, un domaine assigné**, exactement comme le **malʾakh** est défini par son envoi et non par sa nature (§3).
 
 **Statut du nom — décision d'auteur, voir §D.2.**
 
@@ -200,7 +200,7 @@ Le quarantième jour de jeûne (ch. 9, 12) est en revanche une **amplification**
 **Scène :** Yahoʾel à Azazel — *« La part d'Avraham est dans les cieux, et la tienne sur la terre. Le vêtement qui était le tien là-haut est mis en réserve pour lui ; et la corruption qui était sur lui passe sur toi. »*
 
 **Triangulation :**
-- ***Toledot Adam ve-Chavah*, Motif 1** (ONT verrouillé) — la **kavod** d'Adam perdue, le vêtement de gloire dont on est dévêtu. **Même ontologie, exactement.**
+- ***Toledot Adam ve-Ḥavah*, Motif 1** (ONT verrouillé) — la **kavod** d'Adam perdue, le vêtement de gloire dont on est dévêtu. **Même ontologie, exactement.**
 - **✓ Qumrân, hébreu, verbatim** — *kol kevod Adam*, « toute la **kavod** d'Adam » : **1QS 4:22-23**, **CD 3:20**, **1QHᵃ 4:14-15**. Une **kavod** perdue et **à recouvrer**, attribuée à la communauté fidèle.
 - ***Bereshit* 7-8** (ONT verrouillé) — la logique **kavod** / *qalal* : la pesanteur fonctionnelle qu'on peut alléger sans la vider.
 
@@ -238,7 +238,7 @@ Noter pour le rendu : c'est une **montée corporelle**, portée, dans un véhicu
 
 **Scène :** le feu, le trône, les quatre *chayot* à quatre faces et six ailes, qui se menacent l'un l'autre jusqu'à ce que Yahoʾel leur enseigne le chant de la paix ; les **ophanim** pleins d'yeux ; le trône de feu.
 
-**Triangulation :** **Yehezqel 1 et 10** — substrat direct et massif. **Daniel 7:9-10** — le trône de flammes, les roues de feu. **Yeshayahu 6:2** — les six ailes. ***Toledot Adam ve-Chavah*** (ONT verrouillé) — **merkavah** est **déjà au glossaire ONT**, posée là, définie comme le trône-char contemplé en vision.
+**Triangulation :** **Yehezqel 1 et 10** — substrat direct et massif. **Daniel 7:9-10** — le trône de flammes, les roues de feu. **Yeshayahu 6:2** — les six ailes. ***Toledot Adam ve-Ḥavah*** (ONT verrouillé) — **merkavah** est **déjà au glossaire ONT**, posée là, définie comme le trône-char contemplé en vision.
 
 **Verdict : NOYAU ANCIEN.** Le vocabulaire est prêt : **merkavah** est acquis, il n'y a rien de neuf à décider. Le trait propre à ce livre — les *chayot* qui **se menacent** mutuellement, et que le chant apaise — n'est attesté nulle part ailleurs : **trace possible**, à garder au corps si le texte le porte, avec signalement en note.
 
@@ -248,7 +248,7 @@ Noter pour le rendu : c'est une **montée corporelle**, portée, dans un véhicu
 
 **Scène :** El fait regarder Avraham sous le firmament où il se tient ; les étendues sont décrites, échelonnées, avec ce qui les peuple.
 
-**Triangulation :** **2 *Chanokh*** ; ***Tsavaʾat Lévi*** (n° 40 du corpus ONT) ; **2 Co 12:2** (« le troisième ciel ») — la pluralité des cieux est **attestée** dans le Second Temple, et Shaul la tient pour acquise.
+**Triangulation :** **2 *Ḥanokh*** ; ***Tsavaʾat Lévi*** (n° 40 du corpus ONT) ; **2 Co 12:2** (« le troisième ciel ») — la pluralité des cieux est **attestée** dans le Second Temple, et Shaul la tient pour acquise.
 
 **Verdict : TRACE POSSIBLE — en tension à documenter.** La difficulté n'est pas l'authenticité mais la **cohérence interne du corpus** : le CLAUDE.md §6 fixe une cosmologie à quatre niveaux (**Sheʾol** / Terre / espace habitable / Voûte / eaux supérieures) tirée de *Bereshit* 1 et 7:11. Les sept firmaments sont une **élaboration ultérieure** de cette même structure, non une contradiction — mais le §6 ne les prévoit pas.
 
@@ -278,9 +278,9 @@ Ce n'est donc pas un cas de filtrage : c'est un cas d'**extension du §6**. Deux
 
 **Triangulation :**
 - ***Bereshit* 3** (ONT **verrouillé**) — le *nachash* y est **la plus rusée des bêtes du champ**, traité **fonctionnellement**. C'est une décision prise et verrouillée.
-- ***Toledot Adam ve-Chavah*, Motif 3** (ONT verrouillé) — verdict explicite : *« Décision structurante : ne pas faire du serpent un Satan dans le corps. »*
+- ***Toledot Adam ve-Ḥavah*, Motif 3** (ONT verrouillé) — verdict explicite : *« Décision structurante : ne pas faire du serpent un Satan dans le corps. »*
 - ***Toledot*, ré-audit par la Berit Hadashah** — la ligne « serpent = **ha-satan** » y est laissée **« à trancher avec l'auteur »**, corroborée par *Machazeh Yohanan* 12:9 (« l'antique serpent »), mais en tension avec *Bereshit* 3.
-- **1 *Chanokh* 8-10 ; *Vayiqra* 16** — Azazel a son lot, mais **au désert**, et son dossier propre est celui des **ʿirin**, non celui d'Eden.
+- **1 *Ḥanokh* 8-10 ; *Vayiqra* 16** — Azazel a son lot, mais **au désert**, et son dossier propre est celui des **ʿirin**, non celui d'Eden.
 
 **Verdict : LE CARREFOUR — décision d'auteur, deuxième présentation (§D.3).**
 
@@ -313,7 +313,7 @@ Noter aussi : la structure du ch. 25 est celle de Yehezqel 8-11 — *l'abominati
 
 **Scène :** dans le tableau, un homme sort du côté **gauche** — celui des **goyim** — ; des membres du peuple de droite l'adorent, d'autres l'insultent et le frappent ; puis certains d'entre les **goyim** le suivent.
 
-**Triangulation :** aucune. Le passage n'a **aucun** parallèle juif ancien, ni à Qumrân, ni chez Chanokh, ni dans les autres *chazonot*. Les éditeurs successifs du livre — Box, Rubinkiewicz, Kulik — le tiennent unanimement pour une **interpolation chrétienne**, et Rubinkiewicz en a détaillé la couture.
+**Triangulation :** aucune. Le passage n'a **aucun** parallèle juif ancien, ni à Qumrân, ni chez Ḥanokh, ni dans les autres *chazonot*. Les éditeurs successifs du livre — Box, Rubinkiewicz, Kulik — le tiennent unanimement pour une **interpolation chrétienne**, et Rubinkiewicz en a détaillé la couture.
 
 **Verdict : DISTORSION → ÉCARTÉE.** Retirée du corps, tenue en note d'apparat comme fait de transmission.
 
@@ -331,7 +331,7 @@ Que la même réalité soit portée ailleurs, et légitimement, ne change rien i
 
 **Scène :** dix plaies décrétées sur les **goyim** à la fin des temps ; puis El envoie son élu, au son de la trompette, et rassemble son peuple ; ceux qui ont outragé sont brûlés par le feu d'Azazel.
 
-**Triangulation :** ***Shemot* 7-12** — les dix plaies sur Mitsrayim : la grille est empruntée, explicitement. ***Yeshayahu* 27:13** — le grand *shofar* qui rassemble les dispersés. **Daniel 12:1-3**. **1 *Chanokh* 10** — le feu où Azazel est jeté ; ici il en devient l'instrument.
+**Triangulation :** ***Shemot* 7-12** — les dix plaies sur Mitsrayim : la grille est empruntée, explicitement. ***Yeshayahu* 27:13** — le grand *shofar* qui rassemble les dispersés. **Daniel 12:1-3**. **1 *Ḥanokh* 10** — le feu où Azazel est jeté ; ici il en devient l'instrument.
 
 **Verdict : NOYAU ANCIEN.** Rien de neuf à décider : le vocabulaire est celui du corpus. La numérotation en dix est une reprise **structurelle** de *Shemot* — à signaler en glose comme reprise, non comme prédiction chiffrée.
 
@@ -353,8 +353,8 @@ Rendu : **ʿolam** au corps, avec la règle de translittération du construit (�
 
 | # | Motif | Statut ontologique | Destination |
 |---|---|---|---|
-| 1 | L'atelier de Terach, l'échelle du discernement | fidèle au réel | **corps** — rendre en discernement fonctionnel, jamais en démonstration |
-| 2 | Le feu sur la maison de Terach | fidèle au réel | **corps** |
+| 1 | L'atelier de Teraḥ, l'échelle du discernement | fidèle au réel | **corps** — rendre en discernement fonctionnel, jamais en démonstration |
+| 2 | Le feu sur la maison de Teraḥ | fidèle au réel | **corps** |
 | 3 | Le sacrifice de *Bereshit* 15 | fidèle au réel | **corps** — armature du livre |
 | 4 | Yahoʾel, le **malʾakh** porteur du **Shem** | fidèle au réel *(fonction)* | **corps** — **le nom : §D.1** |
 | 5 | Azazel, l'oiseau impur | fidèle au réel | **corps** — **statut du nom : §D.2** |
@@ -383,7 +383,7 @@ il dit ce qui était en jeu, et une décision sans sa question ne se relit pas.
 |---|---|
 | **régime (§E)** | **traduction filtrée**, non reconstruction — la recommandation du filtrage est retenue |
 | **D.1 Yahoʾel** | **nom propre** (UC4) : sans gras, niveau 3 et glose à la première occurrence. Le précédent de Mikhaʾel et Rafaʾel vaut ; un statut d'intraduisible aurait été rétroactif |
-| **D.2 Azazel** | **nom propre**, comme déjà posé dans le *Sefar Gibbaraya* verrouillé. Traitement définitif réservé à son locus légal, *Vayiqra* 16 — précédent **chesed** |
+| **D.2 Azazel** | **nom propre**, comme déjà posé dans le *Sefar Gibbaraya* verrouillé. Traitement définitif réservé à son locus légal, *Vayiqra* 16 — précédent **ḥesed** |
 | **D.3 Azazel en Eden** | **rendre la scène telle que le tableau la montre, gloser, ne rien trancher.** *Bereshit* 3 reste verrouillé avec le *nachash* fonctionnel ; §4.11 |
 | **D.4 les firmaments** | **la stratification entre, le chiffre n'entre pas** — et le §6 est réécrit. Voir ci-dessous |
 | **D.5 registre poétique** | **prose scandée**, en attendant que le premier *Tehilim* fixe les conventions avec l'auteur (§7) |
@@ -398,7 +398,7 @@ L'appui invoqué ne tenait pas, vérification faite :
 
 - **2 Co 12:2 dit « le troisième ciel »** — il atteste la *pluralité*, jamais le
   chiffre sept ;
-- **2 *Chanokh* n'est pas dans le corpus ONT** (seul *1 Chanokh*, n° 38), et ne
+- **2 *Ḥanokh* n'est pas dans le corpus ONT** (seul *1 Ḥanokh*, n° 38), et ne
   survit qu'en **slavon** — la même chaîne que ce livre-ci : le même témoin
   parlant deux fois, non deux témoins ;
 - ***Tsavaʾat Lévi* est le document araméen de Qumrân**, le §1 excluant les
@@ -439,11 +439,11 @@ Rien de ce qui suit n'entre au texte sans arbitrage. Classé par poids.
 
 **D.1 — Yahoʾel.** *Le plus lourd que ce livre apporte.* Un **malʾakh** nommé, en qui le **Shem** de **YHWH** habite (*Shemot* 23:21), et dont le nom même est composé de YHW + El. La règle du §3 est explicite : *tout nouvel être céleste nommé se décide avec l'auteur*. Le précédent existe — Mikhaʾel (*Toledot*) et Rafaʾel (*Sefar Gibbaraya*) sont traités en **noms propres** (UC4 : sans gras, niveau 3 + glose à la première occurrence), et gardent la fonction de **malʾakh**. Yahoʾel suivrait naturellement ce traitement. Ce qui le distingue, et qui exige l'arbitrage : **son nom contient le Nom**. Une glose sur Yahoʾel touche nécessairement à la question réservée de *Shemot* 3 — « décision la plus importante du projet après **ʾElohim** ». Question précise à trancher : jusqu'où la glose de première occurrence peut aller sans anticiper *Shemot* 3.
 
-**D.2 — Azazel.** Nom propre (UC4) comme dans *Sefar Gibbaraya*, ou terme chargé promu au glossaire ? Trois éléments pour décider : *(a)* il est **déjà** dans le corpus verrouillé comme nom propre, sans gras — changer de statut serait rétroactif ; *(b)* son locus légal est *Vayiqra* 16, **non traité**, et le §3 réserve ailleurs le traitement définitif à son locus central (précédent : **chesed** renvoyé à *Shemot* 34 et *Ruth*) ; *(c)* ici il n'est pas un concept mais **un personnage qui parle**. Recommandation : **maintenir UC4**, et réserver toute promotion à *Vayiqra* 16.
+**D.2 — Azazel.** Nom propre (UC4) comme dans *Sefar Gibbaraya*, ou terme chargé promu au glossaire ? Trois éléments pour décider : *(a)* il est **déjà** dans le corpus verrouillé comme nom propre, sans gras — changer de statut serait rétroactif ; *(b)* son locus légal est *Vayiqra* 16, **non traité**, et le §3 réserve ailleurs le traitement définitif à son locus central (précédent : **ḥesed** renvoyé à *Shemot* 34 et *Ruth*) ; *(c)* ici il n'est pas un concept mais **un personnage qui parle**. Recommandation : **maintenir UC4**, et réserver toute promotion à *Vayiqra* 16.
 
 **D.3 — Azazel en Eden (ch. 23).** *Le carrefour.* *Bereshit* 3 est **verrouillé** avec le *nachash* fonctionnel, et *Toledot* a explicitement décidé de ne pas faire du serpent un Satan dans le corps — tout en laissant la question ouverte au ré-audit. Elle revient ici sous une forme **différente et plus lourde** : non plus « le serpent est-il la fonction d'accusation ? » mais « le corrupteur d'Eden est-il **cet être-ci**, du dossier des **ʿirin** ? » — soit la fusion de deux dossiers distincts du corpus. Trois voies : *(a)* rendre le tableau tel qu'il se montre, la glose renvoyant à *Bereshit* 3 sans y toucher ; *(b)* rendre, et ouvrir une note d'apparat sur la tension ; *(c)* traiter la figure sans la nommer. **Ne pas trancher sans l'auteur.**
 
-**D.4 — Les sept firmaments (ch. 19).** Le §6 fixe une cosmologie à quatre niveaux tirée de *Bereshit* 1 et 7:11 ; l'étagement des Cieux est une élaboration du Second Temple, attestée (*Tsavaʾat Lévi*, 2 *Chanokh*, 2 Co 12:2) et non contradictoire, mais non prévue. Ce n'est pas un filtrage, c'est une **question de convention** : le §6 s'étend-il, ou ce livre rend-il l'étagement sans le chiffrer ? La question se reposera à 1 *Chanokh* (n° 38) — autant la traiter une fois.
+**D.4 — Les sept firmaments (ch. 19).** Le §6 fixe une cosmologie à quatre niveaux tirée de *Bereshit* 1 et 7:11 ; l'étagement des Cieux est une élaboration du Second Temple, attestée (*Tsavaʾat Lévi*, 2 *Ḥanokh*, 2 Co 12:2) et non contradictoire, mais non prévue. Ce n'est pas un filtrage, c'est une **question de convention** : le §6 s'étend-il, ou ce livre rend-il l'étagement sans le chiffrer ? La question se reposera à 1 *Ḥanokh* (n° 38) — autant la traiter une fois.
 
 **D.5 — Le registre poétique (ch. 17).** Le chant est le premier morceau franchement poétique que l'ONT rencontrerait, or §7 réserve l'établissement des conventions poétiques au premier *Tehilim* traité avec l'auteur. Deux voies : ouvrir le registre ici, ou rendre le chant en prose scandée en attendant. Une décision prise ici engagera *Tehilim*, *Iyov* et *Shir Hashirim*.
 
@@ -473,7 +473,7 @@ Formulation proposée pour la feuille d'introduction : *traduit et non reconstru
 
 Le dossier est bâti sur une connaissance de seconde main du texte slavon et de son dossier savant. Trois niveaux de fiabilité à distinguer :
 
-- **Solide** — la structure du livre, la chaîne de transmission, l'armature de *Bereshit* 15, le statut interpolé du ch. 29, les parallèles avec Yehezqel, Daniel, 1 *Chanokh* et *Yovelim*.
+- **Solide** — la structure du livre, la chaîne de transmission, l'armature de *Bereshit* 15, le statut interpolé du ch. 29, les parallèles avec Yehezqel, Daniel, 1 *Ḥanokh* et *Yovelim*.
 - **À vérifier à la source** — la numérotation des chapitres et versets, qui **varie d'une édition à l'autre** ; les formulations exactes citées ici, qui sont des paraphrases et non des citations ; le vocabulaire slavon du §C, dont les formes doivent être contrôlées sur une édition.
 - **À établir** — la question de savoir si le slavon porte *duši* au ch. 22 (Motif 11 bis), dont dépend un point de rendu.
 

@@ -109,12 +109,12 @@ droit :
 
 > *shlucho shel adam kemoto* — ==l'envoyé d'un **ʾAdam** est comme lui-même==.
 
-Un **shaliach** n'agit pas *à la place de* celui qui l'envoie, comme un
+Un **shaliaḥ** n'agit pas *à la place de* celui qui l'envoie, comme un
 remplaçant qu'on met là faute de mieux. Il ==est== celui qui l'envoie, pour la
 durée et dans les limites de la mission. ==L'envoi est une extension de l'être
 de celui qui envoie.==
 
-Le **malʾakh** est le **shaliach** de **YHWH** au sens le plus fort qui soit.
+Le **malʾakh** est le **shaliaḥ** de **YHWH** au sens le plus fort qui soit.
 
 ## Les conséquences
 
@@ -199,7 +199,7 @@ lui-même. Et quand elle est au sol, ==plus personne ne la regarde== : on regard
 celui qui l'a lancée.
 
 Tout ça est exact. Mais ==une pierre est inerte==, et les **malʾakhim** ont du
-*koach* (*koach* / כֹּחַ) — une force active, une participation vivante. Ils ne
+*koaḥ* (*koaḥ* / כֹּחַ) — une force active, une participation vivante. Ils ne
 sont pas de la matière qu'on propulse.
 
 Le corpus donne lui-même l'image plus juste, et elle corrige la pierre sans la
@@ -230,7 +230,7 @@ d'elle ne se déduit pas de ce qui précède.
 
 - *==La distinction est entrée au §2.10 le 8 septembre 2026.== Décision de l'auteur : la couche sépare désormais un **Shem** d'identité d'un **Shem** de fonction, ==sans changer la marque==. Un **malʾakh** nommé garde *sa marque et la terre brûlée* — l'espace chaud est saturé et une quatrième couleur n'y tiendrait pas. C'est ==la fiche== qui déclare qu'elle nomme une charge et non une personne, et qui se garde de la biographie : il n'y en a pas à écrire. La fiche de [[Gavriel]] en est le premier cas.*
 
-- *==Ce que la ḥuqqah laisse dehors.== La matière contient une échelle complète des êtres célestes — gardiens des nations, chiffre des peuples, ceux qui sont tombés et ce qu'ils ont cherché. Rien de tout cela n'entre ici : *Daniel* et 1 *Chanokh* ne sont pas écrits, et le *Sefar Gibbaraya* traite la chute pour lui-même. La ḥuqqah s'arrête où le corpus s'arrête.*
+- *==Ce que la ḥuqqah laisse dehors.== La matière contient une échelle complète des êtres célestes — gardiens des nations, chiffre des peuples, ceux qui sont tombés et ce qu'ils ont cherché. Rien de tout cela n'entre ici : *Daniel* et 1 *Ḥanokh* ne sont pas écrits, et le *Sefar Gibbaraya* traite la chute pour lui-même. La ḥuqqah s'arrête où le corpus s'arrête.*
 
 ### Ce que la ḥuqqah engage dans le corpus
 

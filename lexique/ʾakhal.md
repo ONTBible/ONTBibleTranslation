@@ -31,7 +31,7 @@ Il n'y a pas d'autre vocabulaire. Pas de mot pour « transgression », pas de mo
 
 C'est de l'ordre de ce qu'on voit sans le remarquer, et c'est pourtant ce que le texte a choisi. La rupture n'est pas décrite par une catégorie morale — ==elle est décrite par un geste que tout le monde a fait ce matin==.
 
-Et le dernier emploi du Jardin est celui qui est ==empêché== : *pen yishlach yado velaqach gam meʿets hachayim veʾakhal vechai leʿolam* (*Genèse* 3:22). Le verbe reste, et c'est la main qui est arrêtée.
+Et le dernier emploi du Jardin est celui qui est ==empêché== : *pen yishlach yado velaqach gam meʿets haḥayim veʾakhal veḥai leʿolam* (*Genèse* 3:22). Le verbe reste, et c'est la main qui est arrêtée.
 
 ## Puis il disparaît presque
 

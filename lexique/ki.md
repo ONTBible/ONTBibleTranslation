@@ -50,7 +50,7 @@ C'est aussi la forme par laquelle le corpus ==attache un **Shem** à son sens==,
 et cela vaut d'être isolé. Le **malʾakh** **YHWH** dit à [[Hagar]] : tu
 l'appelleras [[Yishmaʿel]], *ki shamaʿ* **YHWH** *ʾel ʿonyekh* — ==car **ʾEl**
 a entendu== ton affliction. Et l'**ʾAdam** nomme son **ʾishah**
-[[Chavah]], *ki hiʾ hayetah ʾem kol chai* — car elle a été la mère de tout
+[[Ḥavah]], *ki hiʾ hayetah ʾem kol ḥai* — car elle a été la mère de tout
 vivant.
 
 Dans ces versets, *ki* n'est pas un connecteur logique : c'est ==la couture

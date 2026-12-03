@@ -31,7 +31,7 @@ Les autres étapes : [[ʿAshterot-Qarnayim]], [[Ham]], [[Seir]], [[ʾEl-Paran]].
 7740 + 7156 · שָׁוֵה קִרְיָתַיִם
 
 ==Deux mots, deux numéros== — un composé, comme **YHWH Elohim** et
-**basar ʾechad**. Le témoin ne les unit pas : chacun porte le sien, sans
+**basar ʾeḥad**. Le témoin ne les unit pas : chacun porte le sien, sans
 la marque `+` qui dirait qu'un nom se continue. *Bereshit 14:5* :
 
     בְּשָׁוֵה[7740] קִרְיָתָיִם[7156]

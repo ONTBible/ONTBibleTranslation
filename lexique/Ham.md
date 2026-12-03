@@ -8,7 +8,7 @@ Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il 
 
 ## Le Shem
 
-(*Ham* / הָם) — un lieu de Transjordanie, à ne pas confondre avec [[Cham]], le fils de [[Noach]] : ==deux mots distincts en hébreu==, proches en français.
+(*Ham* / הָם) — un lieu de Transjordanie, à ne pas confondre avec [[Ḥam]], le fils de [[Noaḥ]] : ==deux mots distincts en hébreu==, proches en français.
 
 ## Ce que le corpus en fait
 
@@ -22,7 +22,7 @@ Le corpus ne le reprend pas. Il fait partie de ==l'itinéraire== que ce chapitre
 
 Ce qui s'y passe : la défaite des [[Zouzim]].
 
-À ne pas confondre avec : [[Cham]], fils de [[Noach]].
+À ne pas confondre avec : [[Ḥam]], fils de [[Noaḥ]].
 
 ## Source
 

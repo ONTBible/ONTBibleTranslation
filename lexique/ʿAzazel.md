@@ -24,7 +24,7 @@ La règle de l'ONT est de ne pas fabriquer ce lien. On relève que ==le même mo
 
 ## Voir aussi
 
-Ses compagnons : [[Shemichazah]] leur chef, [[Baraqel]], et les autres **ʿirin**.
+Ses compagnons : [[Shemiḥazah]] leur chef, [[Baraqel]], et les autres **ʿirin**.
 
 Où le **Shem** revient : *Vayiqra* 16, le bouc envoyé au désert.
 

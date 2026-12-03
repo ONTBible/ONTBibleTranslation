@@ -23,9 +23,9 @@ Les formes suffixées portent l'accent au bout : *bei-NI*, *u-vei-NE-kha*,
 ## Le mot ne dit pas une distance — il dit un lieu
 
 Commencez par une scène qui n'a rien de grand. Dans le pays d'[[ʾAssur]], deux
-villes se font face — [[Ninveh]] et [[Kelach]] —, et entre elles il y a Resen.
+villes se font face — [[Ninveh]] et [[Kelaḥ]] —, et entre elles il y a Resen.
 Le corpus ne dit pas que Resen est « à mi-chemin » : il dit qu'elle est
-*bein Ninveh uvein Kelach*.
+*bein Ninveh uvein Kelaḥ*.
 
 Voyez ce que cela suppose. ==L'entre-deux est un endroit où l'on peut se
 tenir.== Ce n'est pas un vide entre deux choses réelles, ni un intervalle
@@ -135,7 +135,7 @@ roʿei miqneh* [[ʾAvram]] *uvein roʿei miqneh* [[Lot]].
 Et c'est [[ʾAvram]] lui-même qui demande à ce que l'entre-deux reste vide :
 *al na tehi merivah beini uveinekha* — « qu'il n'y ait pas, je te prie, de
 contention entre moi et entre toi ». La suite du verset donne sa raison :
-*ki ʾanashim ʾachim ʾanachnu*.
+*ki ʾanashim ʾaḥim ʾanachnu*.
 
 Trois unités plus loin, [[Sarai]] emploie la même forme pour le contraire :
 *yishpot* **YHWH** *beini uveinekha* — que **YHWH** juge entre moi et entre

@@ -38,8 +38,8 @@ dans trois versets du corpus.
     ʿets peri ʿoseh peri le-mino ʾasher zarʿo vo
     un arbre à fruit portant fruit selon son *min*, ʾasher sa semence est EN LUI
 
-    ʾeretz ha-Chavilah ʾasher sham ha-zahav
-    le pays de Chavilah, ʾasher LÀ est l'or
+    ʾeretz ha-Ḥavilah ʾasher sham ha-zahav
+    le pays de Ḥavilah, ʾasher LÀ est l'or
 
     ha-maqom ʾasher ʾatah sham
     le **maqom**, ʾasher tu es LÀ

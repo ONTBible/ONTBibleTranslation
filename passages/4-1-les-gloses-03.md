@@ -1,6 +1,6 @@
 # 4.1 Les gloses
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 4.1 Les gloses », partie 3. Empreinte de la section : `bfd572432e012a64`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 4.1 Les gloses », partie 3. Empreinte de la section : `819e90e56692f0a8`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **La condition est dans la formulation.** La glose dit ==ce que les nombres
 donnent==, jamais ce que le texte dirait : *« la somme est là pour qui
@@ -8,7 +8,7 @@ compte »*, non *« le corpus enseigne que »*. ==Le corpus ne fait jamais la so
 lui-même==, et la glose ne doit pas le lui faire dire.
 
 Ce qui reste interdit est inchangé : tirer un ==sens== du calcul. Que
-Metoushelach meure l'année des eaux se constate ; ce que cela ==signifierait==
+Metoushelaḥ meure l'année des eaux se constate ; ce que cela ==signifierait==
 relève du commentaire, et le §4.9 demande de laisser le texte muet là où il
 l'est.
 

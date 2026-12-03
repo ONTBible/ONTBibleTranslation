@@ -99,7 +99,7 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 
 | # | Livre | Note |
 |---|---|---|
-| 36 | *Toledot Adam ve-Chavah* (Vie d'Adam et Ève) | Cas limite — à réévaluer |
+| 36 | *Toledot Adam ve-Ḥavah* (Vie d'Adam et Ève) | Cas limite — à réévaluer |
 | 37 | *Sefar Gibbaraya* (Livre des Géants) | |
 
 ### Kenesset — Nistarot (38-43)
@@ -108,7 +108,7 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 
 | # | Livre | Ancrage narratif | Note |
 |---|---|---|---|
-| 38 | *1 Chanokh* (1 Hénoch) | Antédiluvien — 7e génération d'Adam | Architecture céleste, calendrier cosmique, Fils de l'Homme |
+| 38 | *1 Ḥanokh* (1 Hénoch) | Antédiluvien — 7e génération d'Adam | Architecture céleste, calendrier cosmique, Fils de l'Homme |
 | 39 | *Chazon Avraham* (Apocalypse d'Abraham) | Patriarcal (~2000 av. EC) | Ascension et vision du Conseil divin |
 | 40 | *Tsavaʾat Lévi* (Testament de Lévi araméen de Qumrân) | Patriarcal — fils de Yaʿaqov | **Placement provisoire** — voir note ci-dessous |
 | 41 | *Daniel* | Exil babylonien (~600-535 av. EC) | Porte narrative (ch. 1-6) puis visions (ch. 7-12) |
@@ -210,7 +210,7 @@ c'est l'erreur exacte qu'une session a commise trois jours de suite : ==dire
 | # | Livre | Ce que le lecteur lit | Cause |
 |---|---|---|---|
 | 06 | *Yovelim* | Son hébreu n'a laissé que des fragments à Qumrân ; le livre entier ne survit qu'en guèze. | fichier ==À confirmer par l'auteur== |
-| 36 | *Toledot Adam ve-Chavah* | Aucun manuscrit antique ne le porte : il ne nous vient que par des témoins médiévaux. | témoin |
+| 36 | *Toledot Adam ve-Ḥavah* | Aucun manuscrit antique ne le porte : il ne nous vient que par des témoins médiévaux. | témoin |
 | 37 | *Sefar Gibbaraya* | Ses fragments araméens de Qumrân existent bien ; aucune édition n'en est encore librement réutilisable. | fichier |
 | 39 | *Chazon Avraham* | Il ne nous est parvenu qu'en slavon, et aucune édition n'en est lisible par machine. | fichier |
 | 40 | *Tsavaʾat Lévi* | Son araméen est attesté à Qumrân ; aucune édition n'en est encore librement réutilisable. | fichier |

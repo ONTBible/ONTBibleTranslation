@@ -1,6 +1,6 @@
 # 4.1 Les gloses
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 4.1 Les gloses », partie 2. Empreinte de la section : `bfd572432e012a64`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 4.1 Les gloses », partie 2. Empreinte de la section : `819e90e56692f0a8`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Et pour un livre dont le témoin est second, ce n'est pas la bonne mesure.**
 Relevé du 9 septembre 2026, par la session du pipeline. La densité par verset
@@ -13,7 +13,7 @@ Le rapport qui sépare vraiment est ==gloses / niveaux 3== :
     bereshit                   495      2,09      3,14    0,67
     chazon-avraham             157      1,04      0,25    4,21
     sefar-gibbaraya            180      0,36      0,46    0,78
-    toledot-adam-ve-chavah     106      0,40      0,58    0,69
+    toledot-adam-ve-ḥavah     106      0,40      0,58    0,69
 
 Lisez la dernière colonne. Le *Chazon Avraham* a ==le plancher de niveau 3 le
 plus bas du corpus== — 0,25, structurel, il ne nous parvient dans aucune langue
@@ -46,6 +46,6 @@ d'âges recevait quelque chose ==fait pour être compté==.
 
 Trois exemples, tous vérifiés à l'unité :
 
-    Metoushelach   187 + 182 + 600 = 969   il meurt ==l'année même des eaux==
+    Metoushelaḥ   187 + 182 + 600 = 969   il meurt ==l'année même des eaux==
     Lamekh         777 − 182 = 595         il meurt ==cinq ans avant==
     le mabbul      du 17/2 au 17/7 = 150 j des mois de ==trente jours==

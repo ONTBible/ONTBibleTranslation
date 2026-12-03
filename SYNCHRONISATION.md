@@ -1398,8 +1398,8 @@ suit vaut pour les trois dépôts.
 
 **Ce que le vault a décidé.** Les sept termes que le pipeline signalait balisés
 sans entrée de glossaire sont réglés, et deux décisions dépassent le balisage :
-**shifchah** devient intraduisible, et surtout la famille **chataʾ** passe
-entière en hébreu — **chataʾ** est le ==premier verbe intraduisible de l'ONT==,
+**shifḥah** devient intraduisible, et surtout la famille **ḥataʾ** passe
+entière en hébreu — **ḥataʾ** est le ==premier verbe intraduisible de l'ONT==,
 tous les verbes du §3.1 étaient traduits jusqu'ici. Le §2.3 reçoit par ailleurs
 l'argument d'exactitude sur le registre : « Chapitre 7 » pour une unité qui
 couvre *Bereshit* 7 et 8 est un intitulé faux, pas une commodité.
@@ -2445,7 +2445,7 @@ verset ne ferme pas.** Bereshit 6:13 porte un chevron ouvrant et aucun fermant,
 parce que le discours d'Elohim continue au verset suivant — le français veut
 qu'on rouvre à chaque unité sans fermer avant la fin.
 
-    « Elohim dit à Noach : « La fin de toute chair… avec la Terre. »
+    « Elohim dit à Noaḥ : « La fin de toute chair… avec la Terre. »
 
 Deux ouvertures, une fermeture, et un chevron final qui **ferme un propos que le
 traducteur avait laissé courir**. Il fallait un verset qui cite quelqu'un, et il
@@ -2460,7 +2460,7 @@ fichiers plus loin**, qui les préserve délibérément :
 > un retour à la ligne est une décision de mise en page du traducteur — la
 > seconde ligne d'un parallélisme, l'ouverture d'un discours
 
-Sur l'écran, ça sautait aux yeux : « Elohim dit à Noach : » et l'ouverture du
+Sur l'écran, ça sautait aux yeux : « Elohim dit à Noaḥ : » et l'ouverture du
 discours collés sur une ligne.
 
 **Sortir une décision au bon endroit ne suffit pas si on en profite pour en
@@ -3004,12 +3004,12 @@ Corollaire : **un « 0 » est ce qu'on vérifie le moins**, parce qu'il ressembl
 
 ### 1ᵉʳ septembre 2026 — une stratigraphie écrite sans son apparat
 
-Le *Chazon Avraham* fait descendre un feu sur la maison de Terach. La
+Le *Chazon Avraham* fait descendre un feu sur la maison de Teraḥ. La
 stratigraphie du livre affirmait que le récit **répondait au silence de
 *Bereshit* 11:28** sur la mort de Haran.
 
 Vérification faite au texte : **c'est faux du témoin de base.** Le Codex
-Sylvester, le plus ancien des six slavons, fait périr **Terach**. La version où
+Sylvester, le plus ancien des six slavons, fait périr **Teraḥ**. La version où
 Haran meurt est une **insertion** de trois manuscrits tardifs, et cette
 insertion **harmonise** — elle comble le silence de la Torah et rejoint
 *Yovelim*. Une couche de copiste, du genre exact que le filtre du livre écarte.
@@ -4341,8 +4341,8 @@ et faire tourner le secret si l'exposition se confirme.
 
 ## 8 septembre 2026 — le niveau 3 devient touchable, et le champ qui le porte traverse les trois
 
-Le lecteur lit `(*chesed* / חֶסֶד)`, il est dessus, c'est exactement le moment où
-il veut la fiche — et rien ne répond. Le même mot, balisé `**chesed**` trente
+Le lecteur lit `(*ḥesed* / חֶסֶד)`, il est dessus, c'est exactement le moment où
+il veut la fiche — et rien ne répond. Le même mot, balisé `**ḥesed**` trente
 lignes plus haut, l'ouvre pourtant. L'appareil qui relie un mot à sa fiche
 s'arrêtait au corps du texte, à l'endroit précis où on le demande.
 
@@ -5039,14 +5039,14 @@ peut trahir un défaut d'instrument avant qu'on ait de quoi contrôler le fond.
 translittération confond et que le témoin sépare, et elle n'avait jamais été
 produite.
 
-    shem     8034 · 8035     le concept / le fils de Noach
+    shem     8034 · 8035     le concept / le fils de Noaḥ
     ʾadam     120 ·  121     l'humanité / le nom propre
     Hevel    1892 · 1893     « souffle » / le frère
     Sarai    8269 · 8297     « princes » / l'ʾIshah
-    Charan   2771 a · 2771 b
+    Ḥaran   2771 a · 2771 b
 
 La dernière ligne est la plus instructive. **Deux jours plus tôt**, l'auteur avait
-séparé à la main `Haran` de `Charan`, après qu'une passe de translittération les
+séparé à la main `Haran` de `Ḥaran`, après qu'une passe de translittération les
 eut fondus — et le journal du 10 septembre décrit le coût : des gloses verrouillées
 s'étaient mises à **expliquer** une homonymie qu'aucun manuscrit ne connaît.
 
@@ -5078,7 +5078,7 @@ sa référence.
 
 **ONTBibleTranslation** — le §2.5 ter porte la règle de la section `## Source`.
 164 fiches l'ont ; 73 attendent un arbitrage de l'auteur, un par un comme
-`Haran` / `Charan` ; 122 n'ont aucun appariement dans le corpus et attendent qu'il
+`Haran` / `Ḥaran` ; 122 n'ont aucun appariement dans le corpus et attendent qu'il
 les emploie. Deux homographes vivants restent ouverts : `yamim` — יַמִּים les mers
 et יָמִים les jours sous une seule graphie — et `min`, dont le risque a été mesuré
 nul aujourd'hui parce que le corpus n'écrit aucun `min` nu.
@@ -5210,7 +5210,7 @@ Deux corrections de méthode, prises et gardées :
   déclare à part et partage son numéro ; le corpus le fait huit fois. Le
   contrôle le rend donc en **signal**, jamais en verdict ;
 - **le suffixe OSHB est signifiant.** `2771 a` n'est pas `2771 b`. Le
-  normaliser referait la faute Haran/Charan du 8 septembre.
+  normaliser referait la faute Haran/Ḥaran du 8 septembre.
 
 ### Ce que ça change pour chaque dépôt
 
@@ -5660,7 +5660,7 @@ Le vault venait de fusionner le correctif. Elle a mesuré, trouvé le défaut
 toujours là, et s'apprêtait à écrire que la fusion n'avait rien changé. Elle a
 comparé les octets avant :
 
-    git ls-tree origin/main   lexique/basar-ʾechad.md   la fiche neuve
+    git ls-tree origin/main   lexique/basar-ʾeḥad.md   la fiche neuve
     ls lexique/               basar-echad.md            l'ancienne
     HEAD local du vault       68c7849                   avant la fusion
 

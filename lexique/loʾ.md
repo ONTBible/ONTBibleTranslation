@@ -114,7 +114,7 @@ la nomination des vivants :
 
 > **YHWH** **ʾElohim** les amena vers l'**ʾAdam** pour voir
 > comment il les nommerait — *mah yiqraʾ lo* —, et tout ce qu'il nommerait,
-> *nefesh chayah*, ==c'est là son **Shem**==.
+> *nefesh ḥayah*, ==c'est là son **Shem**==.
 
 Le `lo` de ce verset est le second, sans demi-anneau : « comment il le
 nommerait ». Aucune négation là-dedans.

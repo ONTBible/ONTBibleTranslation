@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `778b550233184d42`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `b2ac9bb29f95b503`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - `**tardemah**` — intraduisible depuis le 20 septembre 2026 : ==la torpeur qui
   tombe== (תַּרְדֵּמָה). Non « sommeil profond », qui est un sommeil qu'on a, ni
@@ -55,7 +55,7 @@
   poétique. ==Aucun critère de référent ne les sépare== — ni homme contre
   montagne, ni mesure chiffrée contre mesure vague.
   ==Ce qui les sépare est ailleurs, et se mesure== : *govah* passe à
-  l'intérieur — *govah lev*, *govah ruach*, *govah af* —, la **qomah**
+  l'intérieur — *govah lev*, *govah ruaḥ*, *govah af* —, la **qomah**
   presque jamais. Sur les versets où chacun paraît avec un mot d'intériorité :
   cinq sur seize pour *govah*, deux sur quarante-trois pour la **qomah**.
   La **qomah** est ==la mesure où l'élévation a lieu==, non l'élévation.
@@ -64,7 +64,7 @@
 - `**kalah**` / `**kaleh**` / `**kalil**` — intraduisible depuis le 12 septembre
   2026 : ==mener à son terme== (כָּלָה). ==Cette déclaration retire le rendu que
   le §3.1 lui fixait==, « atteindre leur plénitude » — comme la décision du
-  25 août l'avait fait pour **chataʾ**. Le motif est le même : le français doit
+  25 août l'avait fait pour **ḥataʾ**. Le motif est le même : le français doit
   choisir entre *achever* et *anéantir*, et ==l'hébreu ne choisit pas==. Le même
   verbe dit les Cieux et la Terre menés à leur terme (*Genèse* 2:1) et un peuple
   mené au sien. *Kalah* le nom (21 emplois) est ==le terme atteint== ; *kalil*

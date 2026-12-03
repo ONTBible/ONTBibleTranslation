@@ -8,7 +8,7 @@ Le *ʿ* est un ==ayin== : le fond de la gorge se resserre et ==les cordes vibren
 
 Le *h* final est un ==he==, lettre-support qui ==ne s'entend pas== : on dit *ʿa-na-VA*. Le *v* du milieu, lui, est un ==vav== consonne, et il s'entend.
 
-Un atelier, ou une cour de maison, quelque part où l'on apprend un métier. Un homme âgé transmet à un plus jeune ce qu'il a mis sa vie à comprendre, et il le lui dit sous une forme qu'on retient : *la **yirat YHWH** est la discipline de la **chokhmah**, ==et devant la **kavod**, la **ʿanavah**==.*
+Un atelier, ou une cour de maison, quelque part où l'on apprend un métier. Un homme âgé transmet à un plus jeune ce qu'il a mis sa vie à comprendre, et il le lui dit sous une forme qu'on retient : *la **yirat YHWH** est la discipline de la **ḥokhmah**, ==et devant la **kavod**, la **ʿanavah**==.*
 
 Il faut entendre la construction, parce que tout est dedans. Ce n'est pas une opposition — ni « sois humble ==plutôt que== glorieux », ni « l'humilité ==vaut mieux que== l'honneur ». C'est ==un ordre de marche== : *lifnei kavod* — ==devant la **kavod**, en avant d'elle, à sa tête==. La **ʿanavah** n'est pas ce qui remplace le poids ; ==c'est ce qui passe en premier et lui ouvre le chemin==.
 

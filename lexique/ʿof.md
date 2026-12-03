@@ -8,7 +8,7 @@ Le mot vient du verbe qui veut dire ==voler==. Un ==of== (*ʿof* / עוֹף) est
 
 Ce n'est donc pas « les oiseaux ». Notre mot désigne une classe d'animaux, définie par des plumes et un bec ; le ==of== est défini par ==ce qu'il fait== et ==où il le fait==. Ce qui traverse l'air relève de cette catégorie, plumes ou non — et les listes du corpus y rangent des choses qu'un naturaliste séparerait.
 
-Le classement du premier chapitre est tout entier de cette sorte. Chaque domaine reçoit ses habitants, nommés par leur manière de l'occuper : les eaux ont le **sherets** qui grouille et les **tanninim** immenses, la terre a la **behemah** qu'on mène, le **remes** qui circule au ras du sol, la **chayah** du dehors. Et l'air a le ==of==.
+Le classement du premier chapitre est tout entier de cette sorte. Chaque domaine reçoit ses habitants, nommés par leur manière de l'occuper : les eaux ont le **sherets** qui grouille et les **tanninim** immenses, la terre a la **behemah** qu'on mène, le **remes** qui circule au ras du sol, la **ḥayah** du dehors. Et l'air a le ==of==.
 
 Le texte prend soin de préciser où il vole : *sur la face du **raqiaʿ**, dans les Cieux*. Pas dans les ==shamayim== proprement dits, qui sont au-dessus de la surface — ==contre== elle, en dessous. Le ==of== occupe l'intervalle, il ne franchit pas le plafond. Chacun son étage, et la précision n'est pas décorative : ce qui franchit les domaines produit ce qu'ont produit les **ʿirin**.
 

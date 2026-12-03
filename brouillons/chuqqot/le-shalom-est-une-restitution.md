@@ -98,7 +98,7 @@ seule ne produit pas le **shalom** : elle produit ==un vide==, et un vide est
 encore ==une place libre==.
 
 Le geste de *Bereshit* 1 est l'inverse exact, et la ḥuqqah précédente l'a
-établi : **ʾElohim** ne détruit pas le *choshekh*, ==il le nomme==. Une chose
+établi : **ʾElohim** ne détruit pas le *ḥoshekh*, ==il le nomme==. Une chose
 nommée n'est plus disponible pour autre chose. ==Nommer occupe ; retrancher
 libère.==
 
@@ -150,7 +150,7 @@ et ש־ב־ת, deux racines que ne partage que le shin. La ḥuqqah ne fait donc
 un.
 
 ==Enfin, toute maladie n'est pas une affaire de souffles.== Le corpus soigne une
-plaie avec un cataplasme de figues, et *Yovelim* 10 fait enseigner à [[Noach]]
+plaie avec un cataplasme de figues, et *Yovelim* 10 fait enseigner à [[Noaḥ]]
 ==les remèdes par les plantes== dans le chapitre même où il parle des esprits.
 Le cadre tient les deux ; ==celui qui n'en tient qu'un lit mal==, et les amis
 d'*Iyov* sont dans le corpus pour l'avoir fait.

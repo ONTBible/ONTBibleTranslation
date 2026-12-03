@@ -22,7 +22,7 @@ Dans un corpus où nommer c'est faire entrer dans l'ordre, ==un peuple nommé un
 
 ## Voir aussi
 
-Sa maison : [[Koush]] son père, [[Cham]] son grand-père ; ses frères [[Sevaʾ]], [[Chavilah]], [[Savtaʾ]], [[Raʿamah]].
+Sa maison : [[Koush]] son père, [[Ḥam]] son grand-père ; ses frères [[Sevaʾ]], [[Ḥavilah]], [[Savtaʾ]], [[Raʿamah]].
 
 ## Source
 

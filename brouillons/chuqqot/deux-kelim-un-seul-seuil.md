@@ -1,4 +1,4 @@
-# Deux qui deviennent **basar** **ʾechad** n'ont plus qu'un seuil
+# Deux qui deviennent **basar** **ʾeḥad** n'ont plus qu'un seuil
 
 *(ḥuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
 
@@ -10,7 +10,7 @@ Deux qui s'unissent ne se mélangent pas. ==Rien ne passe de l'un à l'autre.==
 
 Ce qui change est ==ce que chacun devient apte à recevoir==.
 
-> **basar** **ʾechad** ne fait pas ==un seul **kli**==. Il fait ==deux **kelim**
+> **basar** **ʾeḥad** ne fait pas ==un seul **kli**==. Il fait ==deux **kelim**
 > qui ont le même seuil==.
 
 ## La nécessité
@@ -61,8 +61,8 @@ qu'un fondeur d'idoles l'emploie pour son métier==.
 > יַעֲזָב אִישׁ אֶת אָבִיו וְאֶת אִמּוֹ וְדָבַק בְּאִשְׁתּוֹ וְהָיוּ לְבָשָׂר אֶחָד
 >
 > un **ʾish** quittera son père et sa mère, il **davaq** à son **ʾishto**
-> (*vedavaq* / וְדָבַק), et ils deviendront **basar** **ʾechad**
-> (*levasar ʾechad* / לְבָשָׂר אֶחָד) — (*Genèse* 2:24)
+> (*vedavaq* / וְדָבַק), et ils deviendront **basar** **ʾeḥad**
+> (*levasar ʾeḥad* / לְבָשָׂר אֶחָד) — (*Genèse* 2:24)
 
 Pas « s'approcher ». Pas « aimer ». Pas « épouser ». ==Un mot d'armurier.==
 
@@ -95,20 +95,20 @@ peau (*davqah ʿatsmi* / דָּבְקָה עַצְמִי, *Job* 19:20) : deux ch
 touchent et restent deux, sans plus rien entre elles. La langue **davaq** au
 palais, et l'homme ne peut plus parler. ==Toujours deux, jamais une.==
 
-### Ce que **ʾechad** interdit de dire
+### Ce que **ʾeḥad** interdit de dire
 
-On voudrait comprendre **basar** **ʾechad** comme une fusion : deux qui n'en
+On voudrait comprendre **basar** **ʾeḥad** comme une fusion : deux qui n'en
 font plus qu'un, et l'affaire est close.
 
 ==L'hébreu a un mot pour cette unité-là, et il ne l'emploie pas ici.==
 
-*Yachid* (*yachid* / יָחִיד) dit l'unité qui ==exclut== : le seul de son
-espèce, celui qui n'a personne avec lui. **ʾechad** dit l'unité qui ==compose== :
+*Yaḥid* (*yaḥid* / יָחִיד) dit l'unité qui ==exclut== : le seul de son
+espèce, celui qui n'a personne avec lui. **ʾeḥad** dit l'unité qui ==compose== :
 ce qui fait un à partir de plusieurs, ==sans que les plusieurs cessent d'être==.
 
 La différence n'est pas une nuance. ==Elle décide de toute la ḥuqqah.==
 
-Car s'ils devenaient *yachid*, il n'y aurait plus deux termes — et la première
+Car s'ils devenaient *yaḥid*, il n'y aurait plus deux termes — et la première
 ḥuqqah a posé qu'il faut être deux pour qu'il y ait un **ʿolam** : quelqu'un
 qui perçoit, et quelque chose qui se dérobe. Une fusion abolirait l'**ʿolam**
 entre eux, et il n'y aurait plus rien à dire.
@@ -118,7 +118,7 @@ des regards — ==c'est l'endroit où chacun d'eux s'arrête==.
 
 ## La stratigraphie
 
-### Le seul endroit où l'hébreu décrit un **basar** **ʾechad** du dehors
+### Le seul endroit où l'hébreu décrit un **basar** **ʾeḥad** du dehors
 
 Il existe dans le corpus un passage qui emploie ces mots-là ==tous ensemble,
 sans qu'aucun mariage soit en cause==. C'est précisément ce qui le rend
@@ -134,7 +134,7 @@ imprenable.
 >
 > סָגוּר חוֹתָם צָר
 >
-> ==**ʾechad** contre **ʾechad**, ils s'approchent ; et une **Ruach** ne vient
+> ==**ʾeḥad** contre **ʾeḥad**, ils s'approchent ; et une **Ruaḥ** ne vient
 > pas entre eux== — (*Job* 41:8)
 >
 > אֶחָד בְּאֶחָד יִגַּשׁוּ וְרוּחַ לֹא יָבוֹא בֵינֵיהֶם
@@ -150,10 +150,10 @@ imprenable.
 
 Compte ce qu'il y a dans ces quatre lignes.
 
-Le mot de *Genèse* 2:24 pour l'unité : **ʾechad**, ==dit deux fois dans la même
+Le mot de *Genèse* 2:24 pour l'unité : **ʾeḥad**, ==dit deux fois dans la même
 haleine==. Le mot pour celui qui s'attache : **ʾish**, et l'autre est appelé
 *son frère*. Le verbe : **davaq**. Le mot pour la peau : **basar**. Le souffle
-qui ne passe pas : **Ruach**. Et le verset suivant donne le sixième — son **lev**
+qui ne passe pas : **Ruaḥ**. Et le verset suivant donne le sixième — son **lev**
 est coulé comme la pierre (*libbo yatsuq kemo ʾaven* / לִבּוֹ יָצוּק כְּמוֹ אָבֶן).
 
 ==Six mots de cette ḥuqqah en quatre versets, et pas un mariage à l'horizon.==
@@ -305,8 +305,8 @@ tient toutes les autres.
 
 ==Une fille sort voir les filles du pays, et on la prend.==
 
-Le texte ne l'adoucit pas : il la vit, ==il la prit== (*vayiqqach ʾotah* /
-וַיִּקַּח אֹתָהּ), et il la coucha et l'humilia. Le verbe est **laqach**, la
+Le texte ne l'adoucit pas : il la vit, ==il la prit== (*vayiqqaḥ ʾotah* /
+וַיִּקַּח אֹתָהּ), et il la coucha et l'humilia. Le verbe est **laqaḥ**, la
 prise.
 
 Au verset suivant, ==la direction s'inverse== :
@@ -316,7 +316,7 @@ Au verset suivant, ==la direction s'inverse== :
 >
 > וַתִּדְבַּק נַפְשׁוֹ בְּדִינָה בַּת יַעֲקֹב … וַיְדַבֵּר עַל לֵב הַנַּעֲרָ
 
-C'est lui qui a **laqach**, et c'est lui qui se retrouve tenu. Et le second
+C'est lui qui a **laqaḥ**, et c'est lui qui se retrouve tenu. Et le second
 mouvement ne revient pas vers lui : ==c'est vers le **lev** de l'autre qu'il se
 tourne==. Le **lev** n'est pas le siège du sentiment en hébreu — c'est ==le lieu
 où l'on décide==, où l'on se dit une chose à soi-même et où l'on arrête un
@@ -326,11 +326,11 @@ tranche.==
 Un **naviʾ** dira plus tard ce que ce travail finit par obtenir, et il emploie
 pour cela le verbe que le corpus réserve d'ordinaire à **YHWH** :
 
-> ==la débauche, le vin et le moût **laqach** le **lev**== — (*Osée* 4:11)
+> ==la débauche, le vin et le moût **laqaḥ** le **lev**== — (*Osée* 4:11)
 >
 > זְנוּת וְיַיִן וְתִירוֹשׁ יִקַּח לֵב
 
-**laqach**, c'est ==la saisie souveraine== : celle qui ne se négocie pas, celle
+**laqaḥ**, c'est ==la saisie souveraine== : celle qui ne se négocie pas, celle
 par laquelle un **naviʾ** est constitué sans avoir rien décidé. Le mot dit donc
 que la chose ==prend== le **lev** comme une main se referme. ==Elle ne persuade
 personne.==
@@ -348,7 +348,7 @@ choisit rien. Il redoute ==ce qui va le rattraper==.
 veut dire *rejoindre quelqu'un au terme d'une poursuite*, il emploie ce
 verbe-là. Lavan court sept jours et ==le colle== — c'est-à-dire le rattrape
 (*vayadbeq ʾoto* / וַיַּדְבֵּק אֹתוֹ, *Genèse* 31:23). Et dans un jour de
-guerre : ==et la bataille le colla== (*vehamilchamah hidbiqathu* /
+guerre : ==et la bataille le colla== (*vehamilḥamah hidbiqathu* /
 וְהַמִּלְחָמָה הִדְבִּיקָתְהוּ, *Juges* 20:42).
 
 Le même mot dit donc ==adhérer== et ==rattraper==. Ce ne sont pas deux sens :
@@ -467,27 +467,27 @@ ce qui se dérobe==.
 
 - *==Deux décisions de l'auteur du 11 septembre sont appliquées ici.== **davaq** et **lev** / **levav** sont devenus intraduisibles et ont leur puce au §2.5. La version précédente les écrivait en italique et déclarait **davaq** en joint faible, faute d'être tranché : ==ce joint-là est réparé, et le joint faible ne le porte plus==. La fiche `lexique/davaq.md` était en cours d'écriture par une autre session pendant cette passe ; celle de **lev** reste à écrire.*
 
-- *==Ce que la réécriture a trouvé dans le témoin, et que la version précédente n'avait pas.== Relevé par lemme sur `sources/he-wlc/` — ==54 occurrences== de la racine, plus sept de ses formes nominales et de son adjectif. ==Le Léviathan est la trouvaille principale== : *Job* 41:7-9 et 41:15 emploient **ʾechad**, **ʾish**, **davaq**, **basar** et **Ruach** en quatre versets, et le verset suivant ajoute **lev** — ==sans qu'aucun mariage soit en cause==. C'est le seul endroit du corpus où l'on voie ce que ces mots veulent dire quand rien n'est en jeu, et il compte encore les écailles qu'il déclare inséparables. ==Ensuite les emplois d'atelier== : le *deveq* est le joint d'une cuirasse (*1 Rois* 22:34) et la soudure d'un fondeur d'idoles (*Ésaïe* 41:7). ==Ensuite la main sur l'épée== (*2 Samuel* 23:10). ==Ensuite la ceinture de *Jérémie* 13==, où **YHWH** donne lui-même l'image de ce qu'est un **davaq** entre lui et un peuple. ==Ensuite le causatif==, qui signifie *rattraper* (*Genèse* 31:23 ; *Juges* 20:42). ==Et les trois autres **davaq** de *Ruth*== — 2:8, 2:21 et 2:23 —, qui montrent qu'une attache en engendre d'autres.*
+- *==Ce que la réécriture a trouvé dans le témoin, et que la version précédente n'avait pas.== Relevé par lemme sur `sources/he-wlc/` — ==54 occurrences== de la racine, plus sept de ses formes nominales et de son adjectif. ==Le Léviathan est la trouvaille principale== : *Job* 41:7-9 et 41:15 emploient **ʾeḥad**, **ʾish**, **davaq**, **basar** et **Ruaḥ** en quatre versets, et le verset suivant ajoute **lev** — ==sans qu'aucun mariage soit en cause==. C'est le seul endroit du corpus où l'on voie ce que ces mots veulent dire quand rien n'est en jeu, et il compte encore les écailles qu'il déclare inséparables. ==Ensuite les emplois d'atelier== : le *deveq* est le joint d'une cuirasse (*1 Rois* 22:34) et la soudure d'un fondeur d'idoles (*Ésaïe* 41:7). ==Ensuite la main sur l'épée== (*2 Samuel* 23:10). ==Ensuite la ceinture de *Jérémie* 13==, où **YHWH** donne lui-même l'image de ce qu'est un **davaq** entre lui et un peuple. ==Ensuite le causatif==, qui signifie *rattraper* (*Genèse* 31:23 ; *Juges* 20:42). ==Et les trois autres **davaq** de *Ruth*== — 2:8, 2:21 et 2:23 —, qui montrent qu'une attache en engendre d'autres.*
 
 - *==Une pièce vient du vault lui-même, et c'est la première fois.== *Genèse* 19:19, en brouillon, porte déjà un **davaq** rendu : *de peur que le **raʿ** ne me colle*. La ḥuqqah s'y appuie sans rien ajouter au texte. ==Deux fichiers du vault écrivent ce verbe en italique== — `bereshit-2.md` et `bereshit-19.md` — et devront passer au gras quand la passe de **davaq** les atteindra ; ==cette ḥuqqah ne les a pas touchés==, la décision appartenant à la session qui tient la fiche.*
 
-- *==Candidats intraduisibles, à trancher par l'auteur.== ==Le construit `basar ʾechad`== d'abord : il s'écrit ici en deux gras séparés, `**basar**` et `**ʾechad**`, parce que le §2.5 déclare les deux mots et non leur couple. C'est un syntagme lexicalisé, comme **tsedaqah umishpat** et **tov varaʿ** ==qui ont, eux, leur propre puce==. ==Signalé, non tranché.== Ensuite ==*deveq*== et ses formes — le joint, la soudure, ce qui adhère —, qui paraissent ici plusieurs fois : ce sont les formes nominales de **davaq**, et le §2.5 ter veut qu'une fiche déclare les formes qui lui appartiennent. ==Elles relèvent donc de `lexique/davaq.md`, non d'une puce à part.== Enfin ==*yachid*==, qui ne vaut sans doute que comme contraire déclaré dans la fiche d'**ʾechad**, où il est déjà.*
+- *==Candidats intraduisibles, à trancher par l'auteur.== ==Le construit `basar ʾeḥad`== d'abord : il s'écrit ici en deux gras séparés, `**basar**` et `**ʾeḥad**`, parce que le §2.5 déclare les deux mots et non leur couple. C'est un syntagme lexicalisé, comme **tsedaqah umishpat** et **tov varaʿ** ==qui ont, eux, leur propre puce==. ==Signalé, non tranché.== Ensuite ==*deveq*== et ses formes — le joint, la soudure, ce qui adhère —, qui paraissent ici plusieurs fois : ce sont les formes nominales de **davaq**, et le §2.5 ter veut qu'une fiche déclare les formes qui lui appartiennent. ==Elles relèvent donc de `lexique/davaq.md`, non d'une puce à part.== Enfin ==*yaḥid*==, qui ne vaut sans doute que comme contraire déclaré dans la fiche d'**ʾeḥad**, où il est déjà.*
 
 - *==Des Shemot paraissent ici sans marque, faute de fiche== : Shelomoh, Dinah, Shekhem, ʿOrpah, Ruth, Naaman, Israel, Lavan, Ramot-Gilʿad et le Léviathan. Huit en ont une et sont marqués : [[Moav]], [[Prat]], [[Yehoshua]], [[Lot]], [[Sedom]], [[Mitsrayim]], [[Pelishtim]] et [[Yaʿaqov]]. Le cas de Shekhem demande un arbitrage — `lexique/Shekhem.md` existe, mais c'est ==le lieu==, l'épaule de la terre ; l'homme de *Genèse* 34 est un homographe, et le §2.10 réserve les homographes à l'auteur.*
 
 - *==Ce qui a été écarté, et au nom de quelle règle.== La matière raisonne en « fusion de substance » : ==la substance est une catégorie d'Aristote==, et le §4.7 l'interdit — non par purisme, mais parce qu'elle fait du seuil une chose qui circulerait. La ḥuqqah dit donc le même fait autrement : rien ne circule, ==une aptitude change==. Deux mots grecs de la matière — *soma*, *pneuma* — sont tombés avec elle. La formule de l'auteur sur les ==maladies invisibles sexuellement transmissibles== est restée dehors pour la même raison ; ==mais le joint faible porte désormais les trois versets qui lui donnaient prise==, ce que la version précédente ne faisait pas. ==À trancher par l'auteur== s'il veut l'y faire rentrer.*
 
-- *==Ce que la ḥuqqah laisse dehors.== La matière porte une pile à cinq registres — **basar**, **Nefesh**, **lev**, **Ruach**, **Neshamah** — présentée comme un empilement d'étages. Elle n'entre pas : la fiche `lexique/basar.md` tient que ce sont ==des façons de dire l'être entier, non des étages de l'être==, et un schéma en couches superposées rétablirait le dualisme que tout le reste refuse. Seuls les deux paliers que *Genèse* 34:3 nomme lui-même sont gardés, et dans son ordre. La matière porte aussi le *kiddushin* rabbinique comme cadre du mariage : le terme est postérieur au Second Temple, et ce que l'ONT en garde est dit ici par la **berith** et par le **qodesh**.*
+- *==Ce que la ḥuqqah laisse dehors.== La matière porte une pile à cinq registres — **basar**, **Nefesh**, **lev**, **Ruaḥ**, **Neshamah** — présentée comme un empilement d'étages. Elle n'entre pas : la fiche `lexique/basar.md` tient que ce sont ==des façons de dire l'être entier, non des étages de l'être==, et un schéma en couches superposées rétablirait le dualisme que tout le reste refuse. Seuls les deux paliers que *Genèse* 34:3 nomme lui-même sont gardés, et dans son ordre. La matière porte aussi le *kiddushin* rabbinique comme cadre du mariage : le terme est postérieur au Second Temple, et ce que l'ONT en garde est dit ici par la **berith** et par le **qodesh**.*
 
 - *==Le texte de Shaul est resté dehors, délibérément.== *El ha-Qorintiyim* 6:15-17 est la pièce que la matière tient pour décisive : il cite *Genèse* 2:24 et met en regard l'union à une prostituée et l'union à **YHWH**. Deux raisons de ne pas l'employer. D'abord le §7 : les *Igerot* de Shaul relèvent du traitement obligatoire avec l'auteur, et aucune n'est écrite. Ensuite parce que ==ce qu'il apporte, l'hébreu le portait déjà== — *Josué* 23 oppose les deux **davaq** dans un même chapitre, et il le fait sans qu'on ait à passer par *soma* et *pneuma*. ==À trancher par l'auteur== si le passage doit y entrer le jour où la lettre sera écrite.*
 
-- *==Un relevé pour le §4.17.== *Genèse* 34:2 enchaîne *vayar* et *vayiqqach* — il la vit, il la prit. C'est la forme que le §4.17 décrit comme ==le regard qui convoite==, rendu d'un seul verbe et toujours suivi d'une prise ; le §4.17 ne l'établit que sur les chapitres de *Bereshit* qu'il a examinés, et en voici une occurrence au-delà. ==Signalé, non tranché== : l'objet y est un pronom suffixé et non un nom plein, et le §4.17 dit lui-même qu'une règle syntaxique ne se vérifie pas sur la syntaxe.*
+- *==Un relevé pour le §4.17.== *Genèse* 34:2 enchaîne *vayar* et *vayiqqaḥ* — il la vit, il la prit. C'est la forme que le §4.17 décrit comme ==le regard qui convoite==, rendu d'un seul verbe et toujours suivi d'une prise ; le §4.17 ne l'établit que sur les chapitres de *Bereshit* qu'il a examinés, et en voici une occurrence au-delà. ==Signalé, non tranché== : l'objet y est un pronom suffixé et non un nom plein, et le §4.17 dit lui-même qu'une règle syntaxique ne se vérifie pas sur la syntaxe.*
 
 - *==Une réserve de numérotation.== *Job* 40-41 porte deux découpages selon les Bibles. Les références données ici suivent ==celui du témoin hébreu==, qui est aussi celui des Bibles françaises courantes : la description des boucliers est en *Job* 41:7-9. Un lecteur d'une Bible anglaise la trouvera huit versets plus loin. ==Le §2.6 prévoit qu'un nom français porte un numéro reçu== ; il ne prévoit pas qu'un même numéro reçu diffère d'une langue à l'autre.*
 
 ### Ce que la ḥuqqah engage dans le corpus
 
-- *Genèse* 2:24 (en brouillon, §7) — **davaq** et **basar** **ʾechad**, le texte fondateur. Il relève du traitement obligatoire avec l'auteur, et son niveau 3 écrit encore *davaq* en italique.
+- *Genèse* 2:24 (en brouillon, §7) — **davaq** et **basar** **ʾeḥad**, le texte fondateur. Il relève du traitement obligatoire avec l'auteur, et son niveau 3 écrit encore *davaq* en italique.
 - *Genèse* 19:19 (en brouillon) — *pen tidbaqani haraʿah*, le **davaq** qu'on ne choisit pas ; même remarque sur le balisage.
 - *Genèse* 31:23 (à écrire) — le causatif : rattraper, c'est coller.
 - *Genèse* 34:2-3 (à écrire) — la prise retournée, et les deux paliers dans une seule ligne.
@@ -498,14 +498,14 @@ ce qui se dérobe==.
 - *1 Rois* 11:2-4 (à écrire) — Shelomoh **davaq**, et le **levav** qui penche au temps de la vieillesse.
 - *1 Rois* 22:34 (à écrire) — les *devaqim* de la cuirasse, et la flèche qui trouve le joint.
 - *Job* 19:20 (à écrire) — les os qui **davaq** à la peau.
-- *Job* 41:7-9 et 41:15-16 (à écrire) — la pièce maîtresse : **ʾechad**, **ʾish**, **davaq**, **basar**, **Ruach**, **lev**.
+- *Job* 41:7-9 et 41:15-16 (à écrire) — la pièce maîtresse : **ʾeḥad**, **ʾish**, **davaq**, **basar**, **Ruaḥ**, **lev**.
 - *Ésaïe* 41:7 (à écrire) — la soudure que le fondeur déclare **tov**.
 - *Jérémie* 13:1-11 (à écrire) — la ceinture de lin, l'image que **YHWH** donne de l'attache.
-- *Osée* 4:11 (à écrire) — *yiqach lev*, **laqach** employé contre son sens ordinaire.
+- *Osée* 4:11 (à écrire) — *yiqach lev*, **laqaḥ** employé contre son sens ordinaire.
 - *Ruth* 1:14-16 ; 2:8 ; 2:23 (à écrire) — le contre-cas, et l'attache qui en engendre d'autres.
 - *Malachie* 2:14 (à écrire) — *eshet berithekha*, le mariage nommé **berith**.
 - *Daniel* 2:43 (à écrire) — l'araméen qui dit qu'on peut se mêler sans **davaq**.
-- Les fiches `lexique/ʾechad.md`, `lexique/basar.md`, `lexique/kli.md` et `lexique/laqach.md` portent déjà des pièces de l'énoncé ; celles de **davaq** et de **lev** restent à écrire.
+- Les fiches `lexique/ʾeḥad.md`, `lexique/basar.md`, `lexique/kli.md` et `lexique/laqaḥ.md` portent déjà des pièces de l'énoncé ; celles de **davaq** et de **lev** restent à écrire.
 
 ---
 

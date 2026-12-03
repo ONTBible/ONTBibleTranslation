@@ -10,7 +10,7 @@ déjà présent est lu à son emplacement ; les synthèses nouvelles sont attrib
 
 Le moteur consulte aussi les occurrences annotées, l’apparat SBLGNT et les
 agrégats du pont Septante. Le graphe reste documentaire : une fiche n’est pas
-assimilée à un lexème, un renvoi n’est pas une parenté. Les deux Chanokh restent
+assimilée à un lexème, un renvoi n’est pas une parenté. Les deux Ḥanokh restent
 distincts, et les deux numéros déclarés dans qahal sont conservés.
 
 `AGENTS.md` donne l’entrée à Codex. `CLAUDE.md` importe le guide partagé et un

@@ -18,9 +18,9 @@ C'est par elle que le corpus dit une chose qu'il ne dit nulle part ailleurs avec
 
 Yonah reçoit l'ordre d'y aller porter un **davar**. Il refuse, prend la mer vers [[Tarshish]] — le point le plus éloigné de la carte — et il faut un poisson pour le ramener.
 
-Et quand il finit par parler, ==la ville se retourne==. Le roi descend de son trône, la cendre est prise, et **YHWH** est **nacham** du mal qu'il avait dit de leur faire.
+Et quand il finit par parler, ==la ville se retourne==. Le roi descend de son trône, la cendre est prise, et **YHWH** est **naḥam** du mal qu'il avait dit de leur faire.
 
-Yonah en est ==furieux==. Il dit qu'il le savait, que c'est pour cela qu'il avait fui : parce qu'il connaissait **YHWH** comme lent à la colère et grand en **chesed**.
+Yonah en est ==furieux==. Il dit qu'il le savait, que c'est pour cela qu'il avait fui : parce qu'il connaissait **YHWH** comme lent à la colère et grand en **ḥesed**.
 
 Le livre se termine sur une question sans réponse — ==et moi, je n'aurais pas pitié de Ninveh, cette grande ville ?==
 

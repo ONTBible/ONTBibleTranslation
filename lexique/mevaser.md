@@ -48,7 +48,7 @@ nouvelle n'est simplement pas parvenue.
 C'est une des cinq dimensions du **naviʾ**, et elle en est la part tournée vers
 le dehors.
 
-Le **chozeh** pénètre ce qui est voilé, le **moreh** forme ceux qui restent, le
+Le **ḥozeh** pénètre ce qui est voilé, le **moreh** forme ceux qui restent, le
 **roʿeh** conduit le troupeau qu'il a. Le **mevaser**, lui, ==sort==. Il porte
 vers l'extérieur ce qui est déjà tenu pour acquis à l'intérieur.
 

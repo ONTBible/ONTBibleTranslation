@@ -46,9 +46,9 @@ Et c'est aussi là que le second *ʾet* se sépare enfin de lui — voir ci-dess
 
 Un second mot s'écrit אֵת, ==avec les mêmes lettres, les mêmes voyelles, et les mêmes déplacements de voyelle==. Il veut dire « avec ». Sa fiche est *ʾet, « avec »*.
 
-Rien dans l'écriture ne les sépare. ==Un seul verset porte les deux==, à trois mots d'écart, et c'est celui de [[Chanokh-qui-marche-avec-Elohim|Chanokh]] :
+Rien dans l'écriture ne les sépare. ==Un seul verset porte les deux==, à trois mots d'écart, et c'est celui de [[Ḥanokh-qui-marche-avec-Elohim|Ḥanokh]] :
 
-> *vayithalekh Chanokh ==ʾet==-haʾElohim ... acharei holido ==ʾet== Metoushelach*
+> *vayithalekh Ḥanokh ==ʾet==-haʾElohim ... aḥarei holido ==ʾet== Metoushelaḥ*
 
 Le premier dit ==avec qui il marchait==. Le second dit ==qui il a engendré==. Même graphie, deux offices.
 

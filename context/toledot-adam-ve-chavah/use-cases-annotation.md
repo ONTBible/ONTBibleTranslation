@@ -30,7 +30,7 @@
 - **Spécificités** : formes composées **juxtaposées sans ponctuation** (**YHWH** **ʾElohim**) ; forme construite laissée en hébreu (*laYHWH*…).
 
 ### UC1 — Intraduisible
-**Membres :** **kavod**, **Ruach**, **Nefesh**, **Neshamah**, **Shem**, **tov**, **raʿ**, **berith**, **Sheʾol**, **teshuvah**, **merkavah**, **ha-satan**, **malʾakh**, **mishpat**, **ʾemunah**, **tsedeq**… (liste §2.5 + apports par livre).
+**Membres :** **kavod**, **Ruaḥ**, **Nefesh**, **Neshamah**, **Shem**, **tov**, **raʿ**, **berith**, **Sheʾol**, **teshuvah**, **merkavah**, **ha-satan**, **malʾakh**, **mishpat**, **ʾemunah**, **tsedeq**… (liste §2.5 + apports par livre).
 - **N1** : le mot **est** l'hébreu (gras) — jamais traduit. Le gras **est** la translittération exacte (apostrophes comprises : **Sheʾol**, **malʾakh**).
 - **N3** : 1re occ. de l'unité (réappliqué si utile).
 - **N2** : 1re occ.
@@ -42,12 +42,12 @@
 - **N2** : au besoin.
 
 ### UC3 — Traduit standard *(le défaut)*
-**Membres :** *chata*→dévier, *arur*→frappé de dysfonctionnement, *minchah*→tribut, *qalal*, *radah*→gouverner, *tselem*→représentant fonctionnel, *avad*→servir…
+**Membres :** *chata*→dévier, *arur*→frappé de dysfonctionnement, *minḥah*→tribut, *qalal*, *radah*→gouverner, *tselem*→représentant fonctionnel, *avad*→servir…
 - **N1** : rendu français fixe (glossaire §3).
 - **N3 + N2** : à la **1re occurrence de l'unité**, puis le rendu français nu.
 
 ### UC4 — Nom propre
-**Membres :** Adam, Chavah, Shet, Hevel, Qayin, Mikhaʾel, Eden, lieux.
+**Membres :** Adam, Ḥavah, Shet, Hevel, Qayin, Mikhaʾel, Eden, lieux.
 - **N1** : le nom (non gras).
 - **N3** : 1re occ. **N2** : étymologie à la 1re occ. + glose d'identification maintenue sur les **5 premières occurrences ONT-wide** (§4.12).
 

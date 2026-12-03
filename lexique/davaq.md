@@ -79,7 +79,7 @@ C'est ici qu'il faut être attentif, parce que la langue française ==sépare
 d'office== ce que l'hébreu tient d'un seul mot.
 
 > un **ʾish** … **davaq** à son **ʾishah**, et ils deviennent **basar**
-> **ʾechad** (*vedavaq beʾishto* / וְדָבַק בְּאִשְׁתּוֹ) — (*Genèse* 2:24)
+> **ʾeḥad** (*vedavaq beʾishto* / וְדָבַק בְּאִשְׁתּוֹ) — (*Genèse* 2:24)
 
 > c'est à lui que tu **davaq** (*uvo tidbaq* / וּבוֹ תִדְבָּק) — (*Deutéronome* 10:20)
 
@@ -97,7 +97,7 @@ ou un peuple et **YHWH**.
 Deux rois, dans le même livre, reçoivent le verdict du narrateur ==dans la même
 formule==. Il vaut la peine de les mettre l'un sous l'autre.
 
-> il **davaq** à la **chattat** de Yaravʿam — ==il ne s'en écarta pas== —
+> il **davaq** à la **ḥattat** de Yaravʿam — ==il ne s'en écarta pas== —
 > (*2 Rois* 3:3)
 >
 > דָּבֵק לֹא סָר מִמֶּנָּה
@@ -128,7 +128,7 @@ une petite ville, et voici son argument :
 Il ne choisit rien. Il redoute ==ce qui va le rejoindre par-derrière==. Un
 **naviʾ** le dira de la même façon à ceux qui croient se sauver en descendant à
 [[Mitsrayim]] : la famine qu'ils fuient ==**davaq** derrière eux== (*sham yidbaq
-ʾachareikhem* / שָׁם יִדְבַּק אַחֲרֵיכֶם, *Jérémie* 42:16).
+ʾaḥareikhem* / שָׁם יִדְבַּק אַחֲרֵיכֶם, *Jérémie* 42:16).
 
 ==De là vient l'autre sens du verbe==, celui qui déconcerte quand on le
 rencontre : au causatif, **davaq** signifie ==rattraper==. Celui qui poursuit
@@ -141,7 +141,7 @@ S'il restait un doute sur le fait que **davaq** ne décrit pas un sentiment,
 il y a un endroit du corpus où le sujet ==n'a rien qui puisse éprouver==.
 
 > car chacun **davaq** à l'héritage de la tribu de ses pères
-> (*ki ʾish benachalato yidbequ* / כִּי אִישׁ בְּנַחֲלָתוֹ יִדְבְּקוּ) — (*Nombres* 36:9)
+> (*ki ʾish benaḥalato yidbequ* / כִּי אִישׁ בְּנַחֲלָתוֹ יִדְבְּקוּ) — (*Nombres* 36:9)
 
 Ce qui **davaq** ici est ==une parcelle de terre==, et ce à quoi elle **davaq**
 est ==un clan==. Personne n'éprouve rien. Le verbe dit seulement que le champ et

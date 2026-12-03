@@ -20,7 +20,7 @@ Retiens la place de ce verset, parce qu'elle décide de la fiche. Toute la famil
 
 Regarde ce qu'il accompagne ailleurs, et ce sont presque toujours des choses qu'on pourrait mesurer au coude.
 
-Un arbre dressé pour une potence : *un bois haut de cinquante coudées* (*ʿets gavoah chamishim ʾamah* / עֵץ גָּבֹהַּ חֲמִשִּׁים אַמָּה), *Esther* 5:14. Un meuble du sanctuaire vu en vision : *l'autel de bois, trois coudées de haut* (*hamizbeach ʿets shalosh ʾamot gavoah* / הַמִּזְבֵּחַ עֵץ שָׁלוֹשׁ אַמּוֹת גָּבֹהַּ), *Ézéchiel* 41:22. Et le verset qui dit à qui appartient quoi dans le monde : *les montagnes hautes sont pour les bouquetins* (*harim hagevohim layeʿelim* / הָרִים הַגְּבֹהִים לַיְּעֵלִים), *Psaumes* 104:18 — les hauteurs ne sont pas un trône, ce sont ==le domaine d'un animal qui grimpe==.
+Un arbre dressé pour une potence : *un bois haut de cinquante coudées* (*ʿets gavoah ḥamishim ʾamah* / עֵץ גָּבֹהַּ חֲמִשִּׁים אַמָּה), *Esther* 5:14. Un meuble du sanctuaire vu en vision : *l'autel de bois, trois coudées de haut* (*hamizbeaḥ ʿets shalosh ʾamot gavoah* / הַמִּזְבֵּחַ עֵץ שָׁלוֹשׁ אַמּוֹת גָּבֹהַּ), *Ézéchiel* 41:22. Et le verset qui dit à qui appartient quoi dans le monde : *les montagnes hautes sont pour les bouquetins* (*harim hagevohim layeʿelim* / הָרִים הַגְּבֹהִים לַיְּעֵלִים), *Psaumes* 104:18 — les hauteurs ne sont pas un trône, ce sont ==le domaine d'un animal qui grimpe==.
 
 Une potence, un autel, un rocher à bouquetins. ==Le mot ne porte aucun verdict. Il donne une dimension.==
 

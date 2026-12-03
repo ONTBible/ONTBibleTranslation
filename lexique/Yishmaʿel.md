@@ -18,9 +18,9 @@ C'est un **Shem** théophore, et il est donné avant la naissance : ==l'existenc
 
 Le nom est prononcé par le **malʾakh**, dans le désert, à une [[Hagar]] en fuite : *tu appelleras son **Shem** ==Yishmaʿel==, car **YHWH** a entendu ton affliction*.
 
-Regardez ce que ça pose. Ce n'est pas la mère qui nomme, comme [[Chavah]] le fit pour [[Qayin]]. C'est ==l'envoyé==, et il explique le nom par ==ce que **YHWH** a déjà fait==.
+Regardez ce que ça pose. Ce n'est pas la mère qui nomme, comme [[Ḥavah]] le fit pour [[Qayin]]. C'est ==l'envoyé==, et il explique le nom par ==ce que **YHWH** a déjà fait==.
 
-Et ce qu'il a entendu, c'est ==l'affliction d'une **shifchah** égyptienne sans droits==. Le **Shem** garde donc, pour toujours, ==le cri de celle qui n'avait personne==.
+Et ce qu'il a entendu, c'est ==l'affliction d'une **shifḥah** égyptienne sans droits==. Le **Shem** garde donc, pour toujours, ==le cri de celle qui n'avait personne==.
 
 Le **malʾakh** annonce aussi ce qu'il sera : ==un onagre d'homme==, sa main contre tous et la main de tous contre lui, et il demeurera ==en face de tous ses frères==. Le corpus ne le condamne pas — il décrit une liberté rétive, et il la place en face, non à l'écart.
 
@@ -28,9 +28,9 @@ Le **malʾakh** annonce aussi ce qu'il sera : ==un onagre d'homme==, sa main con
 
 ## Voir aussi
 
-Sa maison : [[Hagar]] sa mère, [[ʾAvraham]] son père, [[Sarai]] la maîtresse de sa mère, [[Yitschaq]] son frère.
+Sa maison : [[Hagar]] sa mère, [[ʾAvraham]] son père, [[Sarai]] la maîtresse de sa mère, [[Yitsḥaq]] son frère.
 
-Où il est nommé : près du puits de [[Beer-lachai-roi]], dans le désert de [[Shur]].
+Où il est nommé : près du puits de [[Beer-laḥai-roi]], dans le désert de [[Shur]].
 
 ## Source
 

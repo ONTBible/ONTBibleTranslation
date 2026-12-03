@@ -49,7 +49,7 @@ récit ==dans les yeux de celui qui voit==.
 
 Regardez la mécanique dans quatre scènes du corpus.
 
-[[Noach]] ôte le couvercle de l'arche (*tevah*), *vayarʾ vehinneh* — il examine, et
+[[Noaḥ]] ôte le couvercle de l'arche (*tevah*), *vayarʾ vehinneh* — il examine, et
 voilà, la face du sol est sèche. Quelques versets plus tôt, la colombe revient
 au soir, *vehinneh* — et voilà, une feuille d'olivier arrachée dans son bec.
 
@@ -68,7 +68,7 @@ n'était pas attendu.
 L'ONT lui donne son propre signe. Le §4.17 fixe la forme : quand l'hébreu écrit
 *raʾah* + *ʾet* + *vehinneh*, on rend ==par un tiret==, et le corpus verrouillé
 le fait déjà — « **ʾElohim** examina la Terre — et voilà qu'elle s'était
-corrompue » (*vehinneh nishchatah*).
+corrompue » (*vehinneh nishḥatah*).
 
 ## Et **ʾElohim** regarde ainsi lui aussi
 
@@ -151,7 +151,7 @@ Un dernier emploi, et c'est le plus tendre du corpus.
 « Te voici enceinte, et tu enfanteras un fils. »
 
 Notez ce qu'il ne fait pas. Il ==n'annonce pas une grossesse à venir== : il
-pointe ==ce qui est déjà là==, dans le corps d'une **shifchah** en fuite que
+pointe ==ce qui est déjà là==, dans le corps d'une **shifḥah** en fuite que
 personne n'accompagne. Le futur ne vient qu'après, dans le second verbe. Le
 premier mot de l'annonce est un doigt posé sur le présent.
 

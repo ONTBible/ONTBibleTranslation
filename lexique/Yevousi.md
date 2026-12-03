@@ -14,15 +14,15 @@ Le nom de la ville se rattache le plus probablement à *bus* (*bus* / בּוּס
 
 Et cette ville est ==Yeroushalayim==, avant qu'elle porte ce nom.
 
-David s'en emparera dans *Shemuel bet* 5. Mais elle est ==déjà inscrite ici==, dans la table des nations, comme ==une cité kenaʿani== — parmi celles que la parole de [[Noach]] a frappées de dysfonctionnement.
+David s'en emparera dans *Shemuel bet* 5. Mais elle est ==déjà inscrite ici==, dans la table des nations, comme ==une cité kenaʿani== — parmi celles que la parole de [[Noaḥ]] a frappées de dysfonctionnement.
 
-Regardez ce que le corpus construit. La ville qui portera le Bayit, le lieu où le **Shem** de **YHWH** habitera, ==commence dans cette liste, du côté de [[Cham]]==.
+Regardez ce que le corpus construit. La ville qui portera le Bayit, le lieu où le **Shem** de **YHWH** habitera, ==commence dans cette liste, du côté de [[Ḥam]]==.
 
-Ce que [[Noach]] a prononcé sur [[Kenaʿan]], David l'accomplit — non en détruisant, mais ==en transformant la cité kenaʿani en ville de **YHWH**==. Le *arur* n'a pas le dernier mot sur le lieu.
+Ce que [[Noaḥ]] a prononcé sur [[Kenaʿan]], David l'accomplit — non en détruisant, mais ==en transformant la cité kenaʿani en ville de **YHWH**==. Le *arur* n'a pas le dernier mot sur le lieu.
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan]] son père, [[Cham]] son grand-père. Ses frères kenaʿani : [[Tsidon]], [[Chet]], [[Emori]], [[Girgashi]], [[Chivi]], [[Arqi]], [[Sini]], [[Arvadi]], [[Tsemari]], [[Chamati]].
+Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père. Ses frères kenaʿani : [[Tsidon]], [[Ḥet]], [[Emori]], [[Girgashi]], [[Ḥivi]], [[Arqi]], [[Sini]], [[Arvadi]], [[Tsemari]], [[Ḥamati]].
 
 Ce que sa ville devient : Yeroushalayim, prise par David.
 
