@@ -48,7 +48,7 @@ Les 135 emplois de *Genèse* 1-19, relevés sur le témoin. Les formes et les co
 
 ## Formes
 
-vayehi · vayehi khen · vayehi ʾor · yehi · vehaʾaretz haytah · biheyotam bassadeh · ger yihyeh · hayo yihyeh · vehyeh berakha · vayehi boneh · vehayah khatsadiq karashaʿ · vayehi hachemesh baʾah vaʿallatah · bali heyoti edna · chehel lihyot gibor
+vayehi · vayehi khen · vayehi ʾor · yehi · vehaʾaretz haytah · biheyotam bassadeh · ger yihyeh · hayo yihyeh · vehyeh berakha · vayehi boneh · vehayah khatsadiq karashaʿ · vayehi hashemesh baʾah vaʿallatah · bali heyoti edna · chehel lihyot gibor
 
 ## Source
 
