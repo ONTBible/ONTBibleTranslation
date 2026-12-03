@@ -46,7 +46,7 @@ Il faut mesurer ce que ça produit. Chaque fois qu'on appelle quelqu'un par son 
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur *Bereshit* 14 et 17, sur les Shemot du *Sefar Gibbaraya* et du *Toledot Adam ve-Ḥavah*, et sur le *Chazon Avraham*, où un enfant refuse le titre à un candidat après l'autre — ==je ne l'appellerai pas **ʾEl**==.
+Elle repose sur *Bereshit* 14 et 17, sur les Shemot du *Sefar Gibbaraya* et du *Toledot Adam ve-Ḥavah*, et sur le *Ḥazon Avraham*, où un enfant refuse le titre à un candidat après l'autre — ==je ne l'appellerai pas **ʾEl**==.
 
 Beaucoup reste devant. *Shemot* 3 posera la question du Nom, et le §7 la réserve à l'auteur comme ==la décision la plus importante du projet après **ʾElohim**==. *Yeshayahu* opposera *El* aux *elilim*, les riens, par un jeu de sons que le français perd. Cette fiche sera reprise alors.
 

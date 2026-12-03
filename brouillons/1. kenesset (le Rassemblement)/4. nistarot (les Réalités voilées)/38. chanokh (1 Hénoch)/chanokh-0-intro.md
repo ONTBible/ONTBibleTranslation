@@ -16,7 +16,7 @@ Titre & **Shem** — *Ḥanokh* (חֲנוֹךְ) : de *ḥanakh* (חָנַךְ),
 
 ## Contexte historique
 
-*Ce livre est le deuxième des Nistarot dans l'ONT* — n° 38 du corpus, mode de la ==traversée architecturale==. Il précède le *Chazon Avraham* parce que l'ordre des Nistarot suit la ==chronologie du visionnaire== et non celle du scribe : [[Ḥanokh-qui-marche-avec-Elohim]] est de la septième génération, [[ʾAvraham]] des jours patriarcaux.
+*Ce livre est le deuxième des Nistarot dans l'ONT* — n° 38 du corpus, mode de la ==traversée architecturale==. Il précède le *Ḥazon Avraham* parce que l'ordre des Nistarot suit la ==chronologie du visionnaire== et non celle du scribe : [[Ḥanokh-qui-marche-avec-Elohim]] est de la septième génération, [[ʾAvraham]] des jours patriarcaux.
 
 *Il nous arrive par deux traductions.* Composé en ==araméen==, traduit en grec, puis du grec en ==guèze== entre le IVᵉ et le VIᵉ siècle. Seul le guèze survit entier, et les manuscrits que nous tenons datent du XVᵉ au XVIIIᵉ siècle. La chaîne est donc à trois maillons et dix-huit siècles séparent le **davar** araméen de nos copies.
 
@@ -51,7 +51,7 @@ L'ONT ne traduit pas : ==**ʿirin** est intraduisible==, et il l'est déjà dans
 *Il est cité avant d'être écrit, et c'est rare.* Trois livres déjà verrouillés ou en cours s'appuient sur lui :
 
 - le *Sefar Gibbaraya* (n° 37) ==présuppose son récit== : les **ʿirin**, [[Shemiḥazah]], [[ʿAzazel]], les **gibbarayaʾ** nés du franchissement des domaines, et [[Ḥanokh-qui-marche-avec-Elohim]] scribe et médiateur à qui l'on vient demander un verdict ;
-- le *Chazon Avraham* (n° 39) partage son mode et son vocabulaire — la montée, les étendues, le tableau de l'histoire vue depuis le haut ;
+- le *Ḥazon Avraham* (n° 39) partage son mode et son vocabulaire — la montée, les étendues, le tableau de l'histoire vue depuis le haut ;
 - *Genèse* 6:1-4 (verrouillé) est ce qu'il déploie : quatre versets sur les fils des **ʾelohim**, les **Nefilim** et les **gibborim**, que la Torah pose sans expliquer.
 
 *Le geste est celui de la Kenesset* : l'amplification relève ce que le texte a contracté. Elle n'ajoute pas — elle rend audible.
@@ -76,7 +76,7 @@ Et il faut donner au lecteur la date, parce qu'elle décide de ce qu'il a sous l
 
 *Distinguer la pierre de ce qu'un savant a comblé.* Les fragments sont lacunaires, et les restitutions qu'on lit dans les éditions sont des ==hypothèses d'éditeur==. Elles se consultent, elles ne se reprennent jamais telles quelles. ==Un texte lacunaire restitué n'est pas un témoin, c'est une proposition== — et la confondre avec le manuscrit serait la faute la plus grave qu'on puisse commettre ici.
 
-*Conséquence sur le niveau 3.* Comme pour le *Chazon Avraham* : là où l'araméen manque, ==toute translittération est une restitution raisonnée==, jamais une lecture de manuscrit. On restitue quand la chaîne le donne, on s'abstient quand elle ne le donne pas.
+*Conséquence sur le niveau 3.* Comme pour le *Ḥazon Avraham* : là où l'araméen manque, ==toute translittération est une restitution raisonnée==, jamais une lecture de manuscrit. On restitue quand la chaîne le donne, on s'abstient quand elle ne le donne pas.
 
 ## Vue d'ensemble
 
@@ -99,7 +99,7 @@ Et il faut donner au lecteur la date, parce qu'elle décide de ce qu'il a sous l
 Deux réserves posées d'emblée, parce qu'elles engagent la méthode :
 
 - ==les restitutions d'éditeur==, dites plus haut : hypothèses, jamais témoins ;
-- ==la préexistence des âmes==, catégorie grecque proscrite par le §4.7, qu'une lecture rapide pourrait croire trouver là où le texte parle de ==lots assignés d'avance==. Ce qui est préparé, c'est ==le lot==, non une âme en attente d'un corps. Le *Chazon Avraham* a rencontré exactement le même piège et l'a nommé.
+- ==la préexistence des âmes==, catégorie grecque proscrite par le §4.7, qu'une lecture rapide pourrait croire trouver là où le texte parle de ==lots assignés d'avance==. Ce qui est préparé, c'est ==le lot==, non une âme en attente d'un corps. Le *Ḥazon Avraham* a rencontré exactement le même piège et l'a nommé.
 
 ## Repères
 

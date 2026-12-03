@@ -1,4 +1,4 @@
-# Chazon Avraham 2
+# Ḥazon Avraham 2
 *(Apocalypse d'Abraham / חֲזוֹן אַבְרָהָם 5-7)*
 
 ---
@@ -104,4 +104,4 @@
 
 ---
 
-*Chazon Avraham 2 — à valider.*
+*Ḥazon Avraham 2 — à valider.*

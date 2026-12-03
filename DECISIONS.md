@@ -112,8 +112,8 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **ʾEl Roï** | — | *Genèse* 16:13 | ✓ |
 | **Kohen** | kohen, kohanim, kohen gadol | *Genèse* 14:18 | ✓ |
 | **malʾakh** | malʾakhim | *Genèse* 16:7 | ✓ |
-| **shaliaḥ** | shlichim | — | ✓ |
-| **shifḥah** | shefachot | — | ✓ |
+| **shaliaḥ** | shliḥim | — | ✓ |
+| **shifḥah** | shefaḥot | — | ✓ |
 | **ʾemunah** | ʾEmunah, ʾemuna | *Genèse* 15:6 | ✓ |
 | **tsedaqah** | tsedaqah umishpat | *Genèse* 15:6 | ✓ |
 | **berith** | Berith | — | ✓ |
@@ -127,7 +127,7 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **tov varaʿ** | Tov varaʿ | — | ✓ |
 | **raʿ** | raʿat, raʿim | — | ✓ |
 | **ḥataʾ** | — | — | ✓ |
-| **ḥattat** | ḥataʾah, chataʾim | *Genèse* 4:7 | ✓ |
+| **ḥattat** | ḥataʾah, ḥataʾim | *Genèse* 4:7 | ✓ |
 | **davar** | devarim | *Genèse* 11:1 | ✓ |
 | **ʿirin** | — | — | ✓ |
 | **gibbarayaʾ** | — | — | ✓ |
@@ -218,7 +218,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - *Yohanan 1:1-18* — Le Prologue
 - *Gevurot ha-Neviʾim 2* — La Pentecôte
 - *Igeret ha-Ivrim* — Lettre aux Hébreux
-- *Machazeh Yohanan* — Apocalypse
+- *Maḥazeh Yohanan* — Apocalypse
 
 ## Les 186 leçons du journal
 
@@ -413,4 +413,4 @@ se découvre pas le jour où l'ordre de lecture changera.
 
 ---
 
-*596 fichiers parcourus · 440 fiches dans `lexique/`.*
+*595 fichiers parcourus · 440 fiches dans `lexique/`.*

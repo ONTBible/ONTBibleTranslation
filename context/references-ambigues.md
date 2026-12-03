@@ -138,7 +138,7 @@ Aucun des découpages proposés ne sépare quoi que ce soit :
 |---|---|
 | `locked/` vs `brouillons/` | aucun écart — les deux citent biblique |
 | corps vs `lexique/` | aucun écart — les cinq fiches citent biblique |
-| *Bereshit* vs *Toledot* vs *Sefar Gibbaraya* vs *Chazon Avraham* | aucun écart |
+| *Bereshit* vs *Toledot* vs *Sefar Gibbaraya* vs *Ḥazon Avraham* | aucun écart |
 | unité 2 vs unité 8 vs unité 9 | aucun écart, hors les deux cas |
 
 Répartition des 47 par forme, et verdict :

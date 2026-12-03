@@ -1,4 +1,4 @@
-# Chazon Avraham 3
+# Ḥazon Avraham 3
 *(Apocalypse d'Abraham / חֲזוֹן אַבְרָהָם 8)*
 
 ---
@@ -17,7 +17,7 @@
 
 ## Sors de la maison de ton père
 
-⁸ Sors (*yatsaʾ* / יָצָא) de chez [[Teraḥ]] (*Teraḥ* / תֶּרַח) *[le père d'[[ʾAvraham]], artisan de dieux domestiques — les deux **parashiot** précédentes se sont tenues dans son atelier. Son **Shem** se rattache peut-être à *yareaḥ* (יָרֵחַ), la lune : le culte que son fils quitte serait inscrit dans son nom]* ton père, et va-t'en hors de la maison *[et le lecteur du corpus entend une phrase qu'il connaît : *va-t'en de ton pays, de ta parenté et de ==la maison de ton père==* (*Genèse* 12:1).]* *[La Torah la prononcera plus tard, à [[Ḥaran]] la ville ; ce livre la fait entendre ici, ==avant qu'elle soit écrite==, et le lecteur ne sait pas encore que c'est la même voix.]* *[==L'ordre du départ est le premier mot qu'elle adresse==, avant toute promesse et avant tout nom : ce livre place la sortie ==au commencement==, là où la Torah la place aussi]*, ⁹ afin que toi non plus tu ne sois pas tué dans les **chataʾim** *[les formes nominales de **ḥataʾ** — ==manquer sa marque== (§3.1). Ce que la maison a raté n'est pas une faute morale : c'est ==une cible==.]* *[Elle a servi ce qui ne pouvait rien servir, et le mot ne dit rien de plus. Le témoin n'accuse personne — il constate qu'on est pris ==avec ce à quoi l'on est attaché==, et c'est pourquoi la sortie doit précéder]* de la maison de ton père. »
+⁸ Sors (*yatsaʾ* / יָצָא) de chez [[Teraḥ]] (*Teraḥ* / תֶּרַח) *[le père d'[[ʾAvraham]], artisan de dieux domestiques — les deux **parashiot** précédentes se sont tenues dans son atelier. Son **Shem** se rattache peut-être à *yareaḥ* (יָרֵחַ), la lune : le culte que son fils quitte serait inscrit dans son nom]* ton père, et va-t'en hors de la maison *[et le lecteur du corpus entend une phrase qu'il connaît : *va-t'en de ton pays, de ta parenté et de ==la maison de ton père==* (*Genèse* 12:1).]* *[La Torah la prononcera plus tard, à [[Ḥaran]] la ville ; ce livre la fait entendre ici, ==avant qu'elle soit écrite==, et le lecteur ne sait pas encore que c'est la même voix.]* *[==L'ordre du départ est le premier mot qu'elle adresse==, avant toute promesse et avant tout nom : ce livre place la sortie ==au commencement==, là où la Torah la place aussi]*, ⁹ afin que toi non plus tu ne sois pas tué dans les **ḥataʾim** *[les formes nominales de **ḥataʾ** — ==manquer sa marque== (§3.1). Ce que la maison a raté n'est pas une faute morale : c'est ==une cible==.]* *[Elle a servi ce qui ne pouvait rien servir, et le mot ne dit rien de plus. Le témoin n'accuse personne — il constate qu'on est pris ==avec ce à quoi l'on est attaché==, et c'est pourquoi la sortie doit précéder]* de la maison de ton père. »
 
 ¹⁰ Et je sortis *[==aucune parole, aucune question, aucun délai==. Deux **parashiot** d'observation patiente, et quand la voix parle il sort. Le récit ne commente pas cette obéissance et ne la loue pas — il la rapporte, ce qui est plus fort]*.
 
@@ -81,4 +81,4 @@
 
 ---
 
-*Chazon Avraham 3 — à valider.*
+*Ḥazon Avraham 3 — à valider.*

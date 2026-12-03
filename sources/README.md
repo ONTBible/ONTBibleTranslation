@@ -149,7 +149,7 @@ vérifiées. Le détail, et ce qui reste ouvert, sont dans l'en-tête de
 
 ## Le latin, et une censure médiévale qu'on ne masque pas
 
-Le *Chazon Ezra* n'est conservé dans aucune langue sémitique. Son témoin
+Le *Ḥazon Ezra* n'est conservé dans aucune langue sémitique. Son témoin
 principal est le latin, par lequel il a traversé le Moyen Âge glissé en
 appendice de la Vulgate. Comme le guèze, ==c'est un témoin de second degré== :
 le latin traduit un grec perdu, qui traduisait un hébreu perdu.
@@ -168,7 +168,7 @@ Le syriaque, lui, n'a jamais subi cette censure : c'est par là que la lacune se
 comblera.
 
 **Et la numérotation est celle de la norme, parce qu'un numéro de verset est un
-système de renvoi.** « Chazon Ezra 7:120 » doit désigner la même chose ici et
+système de renvoi.** « Ḥazon Ezra 7:120 » doit désigner la même chose ici et
 partout ailleurs.
 
 La Clémentine, elle, numérote son chapitre 7 de 1 à 69 sans trou : chez elle la
@@ -196,12 +196,12 @@ dire ce que sa numérotation en fait.
 **64 livres ONT sur 70.** Les six qui restent sont le corpus étendu — ceux dont
 aucun témoin exploitable et librement réutilisable n'a encore été obtenu :
 
-    06  Yovelim                    39  Chazon Avraham
+    06  Yovelim                    39  Ḥazon Avraham
     36  Toledot Adam ve-Ḥavah     40  Tsavaʾat Levi
-    37  Sefar Gibbaraya            43  Chazon Barukh
+    37  Sefar Gibbaraya            43  Ḥazon Barukh
 
 Ils survivent en guèze, en slavon, en syriaque ou par fragments araméens. Pour
-le *Chazon Avraham*, ==il n'existe aucune édition slavonne ouverte et lisible
+le *Ḥazon Avraham*, ==il n'existe aucune édition slavonne ouverte et lisible
 par machine== : un appui long sur un de ses versets n'aura rien à montrer, et
 c'est précisément le livre en cours d'écriture.
 
@@ -418,7 +418,7 @@ reprise — seulement le lemme.
 
     ./scripts/importer-les-textes-sources.py --depots <dossier> --cloner
     ./scripts/importer-le-gueze-de-chanokh.py
-    ./scripts/importer-le-latin-de-chazon-ezra.py
+    ./scripts/importer-le-latin-de-ḥazon-ezra.py
     ./scripts/importer-l-apparat-du-sblgnt.py
     ./scripts/eprouver-les-sources.py
 

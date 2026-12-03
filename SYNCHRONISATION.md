@@ -1038,7 +1038,7 @@ glose ils restent en hébreu.**
 
     Torah              la Loi                  ⟨la Fondation⟩
     Nistarot           Écrits apocalyptiques   ⟨les Réalités voilées⟩
-    Machazeh Yohanan   Apocalypse              ⟨le machazeh de Yohanan⟩
+    Maḥazeh Yohanan   Apocalypse              ⟨le maḥazeh de Yohanan⟩
 
 Un interrupteur laisse le lecteur passer de l'un à l'autre, **allumé par
 défaut** : il faut pouvoir marcher avant de savoir. L'écart entre les deux
@@ -2916,7 +2916,7 @@ n'est vaut moins que pas de garde.
 
 ### 31 août 2026 — la chaîne de publication s'est rompue trois fois, et rien ne l'a dit
 
-Gloire a demandé que sa première **parashah** du *Chazon Avraham* atteigne les
+Gloire a demandé que sa première **parashah** du *Ḥazon Avraham* atteigne les
 lecteurs. Elle ne les atteignait pas, et **personne ne le savait**.
 
 Le déploiement d'`ontbible.com` échouait **depuis six heures**. Trois défauts
@@ -3004,7 +3004,7 @@ Corollaire : **un « 0 » est ce qu'on vérifie le moins**, parce qu'il ressembl
 
 ### 1ᵉʳ septembre 2026 — une stratigraphie écrite sans son apparat
 
-Le *Chazon Avraham* fait descendre un feu sur la maison de Teraḥ. La
+Le *Ḥazon Avraham* fait descendre un feu sur la maison de Teraḥ. La
 stratigraphie du livre affirmait que le récit **répondait au silence de
 *Bereshit* 11:28** sur la mort de Haran.
 
@@ -3052,7 +3052,7 @@ fait raboter au premier arbitrage.**
 
 ### 2 septembre 2026 — un texte écrit sur son plan, et non sur sa source
 
-Les **parashiot** ① et ② du *Chazon Avraham* ont été refaites entièrement, sur
+Les **parashiot** ① et ② du *Ḥazon Avraham* ont été refaites entièrement, sur
 les deux témoins. Elles avaient été écrites sur le plan de la stratigraphie —
 lui-même établi sans le texte sous les yeux.
 
@@ -3183,7 +3183,7 @@ pair est le meilleur moment pour remesurer**, pas pour clore. La réfutation
 
 ### 2 septembre 2026 — faire taire le `fetch` dont dépend toute la conclusion
 
-Une session a relu la feuille d'introduction du *Chazon Avraham* et conclu
+Une session a relu la feuille d'introduction du *Ḥazon Avraham* et conclu
 qu'elle ne déclarait pas son assise textuelle. Elle avait raison ==l'avant-veille==
 et tort depuis : le paragraphe manquant avait été ajouté la veille. Elle
 s'apprêtait à porter à l'auteur que son livre ne dit pas sur quoi il repose —
@@ -4004,7 +4004,7 @@ seul mécanisme restant.
 
 ### 2 septembre 2026 — faire taire le `fetch` dont dépend toute la conclusion
 
-Une session a relu la feuille d'introduction du *Chazon Avraham* et conclu
+Une session a relu la feuille d'introduction du *Ḥazon Avraham* et conclu
 qu'elle ne déclarait pas son assise textuelle. Elle avait raison ==l'avant-veille==
 et tort depuis : le paragraphe manquant avait été ajouté la veille. Elle
 s'apprêtait à porter à l'auteur que son livre ne dit pas sur quoi il repose —

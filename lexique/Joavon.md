@@ -24,7 +24,7 @@ Puis on l'a abattu à la hache. Et la phrase qui suit est celle qu'il faut reten
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur le chapitre VI du *Chazon Avraham*, dans un passage dont l'authenticité est douteuse et déclarée telle. Aucun **Shem** hébreu n'est proposé.
+Elle repose sur le chapitre VI du *Ḥazon Avraham*, dans un passage dont l'authenticité est douteuse et déclarée telle. Aucun **Shem** hébreu n'est proposé.
 
 ## Voir aussi
 

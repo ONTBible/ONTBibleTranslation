@@ -1,6 +1,6 @@
 # 2.6 Les noms des livres bibliques
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 1. Empreinte de la section : `d3a4cd57c57a96c8`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 1. Empreinte de la section : `1e35c74f54da70a8`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Règle pour le texte ONT et les noms de fichiers :** Les noms des livres bibliques sont toujours donnés dans leur forme hébraïque translittérée. Ces noms sont intraduisibles : leur titre hébreu est le vrai titre, souvent issu du premier mot du livre. Cette règle vaut aussi pour les noms de fichiers (ex. `bereshit-1.md`, pas `genese-1.md`).
 

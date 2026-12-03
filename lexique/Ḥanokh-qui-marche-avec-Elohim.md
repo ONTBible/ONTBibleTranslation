@@ -60,7 +60,7 @@ Que la tradition hénochienne ait été *courante* dans le judaïsme du Second T
 
 ## Ce que la Berit Hadashah en fait
 
-Il y a un fait que le corpus relève et qui pèse lourd : ==les **shlichim** de Yeshua tenaient cette tradition pour réelle==.
+Il y a un fait que le corpus relève et qui pèse lourd : ==les **shliḥim** de Yeshua tenaient cette tradition pour réelle==.
 
 *Igeret Yehudah* parle des **malʾakhim** « qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure » — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Et quelques versets plus loin, il ==cite nommément Ḥanokh== et sa prophétie.
 

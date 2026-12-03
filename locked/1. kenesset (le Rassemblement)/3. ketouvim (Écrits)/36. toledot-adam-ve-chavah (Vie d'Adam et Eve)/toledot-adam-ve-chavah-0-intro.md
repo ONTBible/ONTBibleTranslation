@@ -75,7 +75,7 @@ Le motif de la **kavod** perdue est le centre de gravité : retrouvé verbatim e
 
 Une convergence, elle, est plus qu'un écho : Shaul dit que *l'accusateur se transfigure en envoyé de lumière* (*El HaQorintiyim* — 2 Co 11:14) — exactement la seconde approche de **ha-satan**, et il en tire peut-être de cette tradition même. Là, la résonance ne projette rien : elle *corrobore* un réel que le livre porte — ce pourquoi ce motif, lui, entre au corps. De même, la *Berit Hadashah* re-corrobore d'autres réels qu'un premier filtrage avait coupés à tort : *==Mikhaʾel== ministre à la sépulture d'un juste* (Yehudah 9 ; Luqas 16:22), l'*immersion de retour* (Yohanan, Marqus 1:4), la *vision du char* (2 Co 12 ; Ez 1).
 
-Mais toute résonance n'entre pas au corps. Yohanan reconnaît *après coup* que l'antique serpent est **ha-satan** (*Machazeh Yohanan* — Rev 12:9). C'est une reconnaissance *seconde* : dans le témoignage de [[Ḥavah]] — la vérité primordiale — le serpent reste la créature, car la **ḥattat** est *humaine* ; l'identifier à un dieu rival déplacerait la faute hors de l'humain (dualisme). Cette reconnaissance demeure donc ici, aux Échos, non dans la voix primordiale.
+Mais toute résonance n'entre pas au corps. Yohanan reconnaît *après coup* que l'antique serpent est **ha-satan** (*Maḥazeh Yohanan* — Rev 12:9). C'est une reconnaissance *seconde* : dans le témoignage de [[Ḥavah]] — la vérité primordiale — le serpent reste la créature, car la **ḥattat** est *humaine* ; l'identifier à un dieu rival déplacerait la faute hors de l'humain (dualisme). Cette reconnaissance demeure donc ici, aux Échos, non dans la voix primordiale.
 
 ## Plan
 

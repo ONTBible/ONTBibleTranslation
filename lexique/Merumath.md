@@ -24,11 +24,11 @@ Alors [[Teraḥ]] demande une hache. Il taille un corps neuf dans une autre pier
 
 Le §3.2 dit du **Shem** qu'il est ==l'acte d'existence fonctionnelle== : nommer, c'est faire entrer dans l'ordre. Or ce nom-ci se transfère d'un bloc à l'autre par la décision d'un ouvrier, un matin, parce qu'une tête s'est détachée.
 
-Un nom qu'on déplace à la main n'est l'existence de personne. Mais il reste un nom propre, et le lecteur doit pouvoir le toucher pour comprendre pourquoi il n'en est pas un. C'est l'arbitrage de l'auteur du 7 septembre 2026 : les noms d'idoles du *Chazon Avraham* reçoivent la couche des ==Shemot== — non parce qu'ils portent, mais pour qu'on puisse voir qu'ils ne portent rien.
+Un nom qu'on déplace à la main n'est l'existence de personne. Mais il reste un nom propre, et le lecteur doit pouvoir le toucher pour comprendre pourquoi il n'en est pas un. C'est l'arbitrage de l'auteur du 7 septembre 2026 : les noms d'idoles du *Ḥazon Avraham* reçoivent la couche des ==Shemot== — non parce qu'ils portent, mais pour qu'on puisse voir qu'ils ne portent rien.
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur les quatre premiers chapitres du *Chazon Avraham* et sur la rétroversion hébraïque de son éditeur. Le jour où le slavon sera lu directement — le chantier est ouvert —, la forme du nom sera à revérifier : les manuscrits divergent déjà sur celui de son voisin de fer.
+Elle repose sur les quatre premiers chapitres du *Ḥazon Avraham* et sur la rétroversion hébraïque de son éditeur. Le jour où le slavon sera lu directement — le chantier est ouvert —, la forme du nom sera à revérifier : les manuscrits divergent déjà sur celui de son voisin de fer.
 
 ## Voir aussi
 

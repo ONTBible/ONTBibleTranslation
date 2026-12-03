@@ -28,7 +28,7 @@ Dans la tradition qui suit, il sera l'un des quatre du Conseil céleste, avec [[
 
 ## Voir aussi
 
-Les autres envoyés nommés : [[Rafaʾel]], et [[Yahoʾel]] dans le *Chazon Avraham*.
+Les autres envoyés nommés : [[Rafaʾel]], et [[Yahoʾel]] dans le *Ḥazon Avraham*.
 
 Ce qu'il exerce : la fonction de **malʾakh**.
 

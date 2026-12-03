@@ -24,7 +24,7 @@ C'est alors qu'il en change et passe aux éléments : le feu, l'eau, la terre, l
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur le chapitre VI du *Chazon Avraham*. Aucun **Shem** hébreu n'est proposé : la forme ne nous vient que du slavon, et la chaîne ne donne rien à remonter.
+Elle repose sur le chapitre VI du *Ḥazon Avraham*. Aucun **Shem** hébreu n'est proposé : la forme ne nous vient que du slavon, et la chaîne ne donne rien à remonter.
 
 ## Voir aussi
 

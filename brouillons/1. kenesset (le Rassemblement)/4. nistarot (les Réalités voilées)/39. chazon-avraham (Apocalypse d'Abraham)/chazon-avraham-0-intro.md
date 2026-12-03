@@ -5,7 +5,7 @@
 
 ---
 
-Titre & **Shem** — *Chazon ==Avraham==* (חֲזוֹן אַבְרָהָם) : « la vision d'[[ʾAvraham]] ». *Chazon* est le terme natif du Second Temple pour la vision reçue (Daniel 7:1, 8:1 ; titres de Yeshayahu, Ovadyah, Nahum, Havaquq) — jamais *giluy*, calque rabbinique tardif du grec. Le français « Apocalypse d'Abraham » n'est qu'un pont.
+Titre & **Shem** — *Ḥazon ==Avraham==* (חֲזוֹן אַבְרָהָם) : « la vision d'[[ʾAvraham]] ». *Ḥazon* est le terme natif du Second Temple pour la vision reçue (Daniel 7:1, 8:1 ; titres de Yeshayahu, Ovadyah, Nahum, Havaquq) — jamais *giluy*, calque rabbinique tardif du grec. Le français « Apocalypse d'Abraham » n'est qu'un pont.
 *Régime d'auteur* — Restitution (récit à la première personne sous le **Shem** d'[[ʾAvraham]] — *voir plus bas*).
 *Thème* — Que vit [[ʾAvraham]] dans la grande obscurité, entre les morceaux de la **berith** ?
 *Date d'émergence* — les jours patriarcaux, à la **berith** des morceaux : ce que *Bereshit* 15 dit qu'[[ʾAvraham]] a traversé (la réalité).
@@ -28,7 +28,7 @@ Titre & **Shem** — *Chazon ==Avraham==* (חֲזוֹן אַבְרָהָם) : «
 - *transmission* : la mémoire d'[[ʾAvraham]] arraché aux idoles était *courante* au Second Temple — *Yovelim* 11-12 la porte au IIᵉ siècle avant l'ère, Josèphe la connaît, le midrash la conservera ;
 - *consignation* : le témoin que nous tenons est écrit après 70 de l'ère, car il voit le sanctuaire brûlé et le peuple emmené (ch. 27).
 
-*Ce livre est donc un cas d'école de la datation à trois niveaux* — et sa place dans le corpus le montre. Il est consigné en même temps que *Chazon Ezra* et *Chazon Barukh* (n° 42 et 43), tous trois sous le coup du Ḥurban ; mais il est rangé au n° 39, avant Daniel, parce que l'ordre des Nistarot suit la ==chronologie du visionnaire== et non celle du scribe. Dater ce livre « du IIᵉ siècle » et croire l'avoir situé, ce serait prendre la consignation pour l'origine.
+*Ce livre est donc un cas d'école de la datation à trois niveaux* — et sa place dans le corpus le montre. Il est consigné en même temps que *Ḥazon Ezra* et *Ḥazon Barukh* (n° 42 et 43), tous trois sous le coup du Ḥurban ; mais il est rangé au n° 39, avant Daniel, parce que l'ordre des Nistarot suit la ==chronologie du visionnaire== et non celle du scribe. Dater ce livre « du IIᵉ siècle » et croire l'avoir situé, ce serait prendre la consignation pour l'origine.
 
 ## Régime d'auteur
 
@@ -107,7 +107,7 @@ Shaul, de la même génération, argumente tout entier sur le chapitre que ce li
 
 Shaul encore, ravi jusqu'au troisième ciel et ne sachant dire si ce fut dans le corps ou hors du corps (*El HaQorintiyim* 12:2-4) : la montée d'[[ʾAvraham]] est du même ordre — portée, corporelle, sans que rien se détache. C'est la cosmologie native d'un Hébreu du Second Temple, non le vol d'une âme.
 
-Enfin le *Machazeh Yohanan* (n° 70), qui occupe dans la *Berit Hadashah* le mode que ce livre ouvre dans la Kenesset : le trône, les vivants, les yeux, la trompette du rassemblement. Le vocabulaire est le même parce que la traversée est la même.
+Enfin le *Maḥazeh Yohanan* (n° 70), qui occupe dans la *Berit Hadashah* le mode que ce livre ouvre dans la Kenesset : le trône, les vivants, les yeux, la trompette du rassemblement. Le vocabulaire est le même parce que la traversée est la même.
 
 ## Plan
 
@@ -125,9 +125,9 @@ Enfin le *Machazeh Yohanan* (n° 70), qui occupe dans la *Berit Hadashah* le mod
 
 ## Ce qui n'entre pas au corps
 
-*Le chapitre slavon 29* — un homme sortant du côté gauche, celui des **goyim**, que les uns adorent et que les autres frappent — est ==écarté== et tenu en note d'apparat comme fait de transmission. Le motif du retrait n'est pas confessionnel : l'ONT inclut la *Berit Hadashah* tout entière et tient les **shlichim** de Yeshua pour des témoins corroborants. Trois raisons, toutes internes au livre :
+*Le chapitre slavon 29* — un homme sortant du côté gauche, celui des **goyim**, que les uns adorent et que les autres frappent — est ==écarté== et tenu en note d'apparat comme fait de transmission. Le motif du retrait n'est pas confessionnel : l'ONT inclut la *Berit Hadashah* tout entière et tient les **shliḥim** de Yeshua pour des témoins corroborants. Trois raisons, toutes internes au livre :
 
-- *c'est une greffe sur un témoin, non une couche du texte* — le seul passage sans racine hébraïque ni attestation parallèle, dans un livre copié mille ans à l'intérieur d'une compilation chrétienne. Même statut que les chapitres 1-2 et 15-16 de *Chazon Ezra*, que l'ONT écarte déjà nommément pour ce motif ;
+- *c'est une greffe sur un témoin, non une couche du texte* — le seul passage sans racine hébraïque ni attestation parallèle, dans un livre copié mille ans à l'intérieur d'une compilation chrétienne. Même statut que les chapitres 1-2 et 15-16 de *Ḥazon Ezra*, que l'ONT écarte déjà nommément pour ce motif ;
 - *elle contredit la structure de son hôte* — le livre vient d'assigner les deux lots ; faire sortir la figure décisive du côté gauche défait l'assignation qu'il construit ;
 - *elle n'affirme rien de fonctionnel* — elle décrit des réactions sans jamais dire quelle fonction est exercée. Il n'y a rien à rendre.
 
@@ -159,4 +159,4 @@ Que la même réalité soit portée ailleurs, et légitimement, ne change rien :
 
 ---
 
-*Chazon Avraham — feuille d'introduction — Version 1.0 — à valider (en attente de relecture de l'auteur)*
+*Ḥazon Avraham — feuille d'introduction — Version 1.0 — à valider (en attente de relecture de l'auteur)*

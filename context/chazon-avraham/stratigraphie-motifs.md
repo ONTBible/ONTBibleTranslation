@@ -1,10 +1,10 @@
-# Stratigraphie des motifs — Chazon Avraham
+# Stratigraphie des motifs — Ḥazon Avraham
 
 **Fonction de ce dossier.** Il est le *moteur* du livre, comme `stratigraphie-motifs.md` l'est pour *Toledot Adam ve-Ḥavah*. Mais son travail est différent, et il faut le dire d'emblée.
 
 Pour *Toledot*, il fallait **trianguler des motifs épars** : le témoin grec donnait la scène, et l'on cherchait ailleurs si le motif laissait une trace juive indépendante. Pour *Sefar Gibbaraya*, il fallait **recoudre des fragments** araméens lacunaires.
 
-Ici, ni l'un ni l'autre. Le *Chazon Avraham* nous est parvenu **entier** — trente-deux chapitres, un récit continu, une architecture qui se tient. Le travail n'est donc pas de reconstituer un texte manquant, mais de **traverser deux couches de transmission** pour retrouver l'hébreu qui pense dessous, et de **repérer les greffes** que la transmission a déposées en route. Deux gestes, deux sections : le *mapping* (§C) et le filtrage motif par motif.
+Ici, ni l'un ni l'autre. Le *Ḥazon Avraham* nous est parvenu **entier** — trente-deux chapitres, un récit continu, une architecture qui se tient. Le travail n'est donc pas de reconstituer un texte manquant, mais de **traverser deux couches de transmission** pour retrouver l'hébreu qui pense dessous, et de **repérer les greffes** que la transmission a déposées en route. Deux gestes, deux sections : le *mapping* (§C) et le filtrage motif par motif.
 
 **Ce qu'on récupère** n'est pas un rouleau perdu, mais la **forme ontologique** que le slavon transporte sans la comprendre.
 
@@ -12,7 +12,7 @@ Ici, ni l'un ni l'autre. Le *Chazon Avraham* nous est parvenu **entier** — tre
 
 ## Le problème central — une chaîne de transmission à trois maillons
 
-Le *Chazon Avraham* n'existe aujourd'hui que dans **une seule langue : le slavon d'église**. Six manuscrits, tous russes ou serbes, le plus ancien étant le *Codex Sylvester* (XIVᵉ siècle), où le livre est inséré dans la *Paleja* commentée — une compilation chrétienne de matière vétéro-testamentaire.
+Le *Ḥazon Avraham* n'existe aujourd'hui que dans **une seule langue : le slavon d'église**. Six manuscrits, tous russes ou serbes, le plus ancien étant le *Codex Sylvester* (XIVᵉ siècle), où le livre est inséré dans la *Paleja* commentée — une compilation chrétienne de matière vétéro-testamentaire.
 
 La chaîne est donc :
 
@@ -146,9 +146,9 @@ que *Bereshit* contracte. C'est le geste même de la Kenesset — l'amplificatio
 
 **Triangulation :** ***Bereshit* 15:9-10** (ONT verrouillé) — la liste est reprise **terme pour terme, dans l'ordre**. Les oiseaux non divisés (15:10) sont conservés tels quels.
 
-**Verdict : NOYAU — pièce d'armature du livre entier.** Ce n'est pas un motif parmi d'autres : c'est **la structure porteuse**. Tout le *Chazon Avraham* est une traversée architecturale du *berith bein habetarim*, verset par verset :
+**Verdict : NOYAU — pièce d'armature du livre entier.** Ce n'est pas un motif parmi d'autres : c'est **la structure porteuse**. Tout le *Ḥazon Avraham* est une traversée architecturale du *berith bein habetarim*, verset par verset :
 
-| *Bereshit* 15 (verrouillé) | *Chazon Avraham* |
+| *Bereshit* 15 (verrouillé) | *Ḥazon Avraham* |
 |---|---|
 | 15:5 — « compte les étoiles, si tu peux » | ch. 20 — El fait compter les étoiles depuis le firmament |
 | 15:9 — la liste des cinq | ch. 9 — la même, dans l'ordre |
@@ -204,7 +204,7 @@ Le quarantième jour de jeûne (ch. 9, 12) est en revanche une **amplification**
 - **✓ Qumrân, hébreu, verbatim** — *kol kevod Adam*, « toute la **kavod** d'Adam » : **1QS 4:22-23**, **CD 3:20**, **1QHᵃ 4:14-15**. Une **kavod** perdue et **à recouvrer**, attribuée à la communauté fidèle.
 - ***Bereshit* 7-8** (ONT verrouillé) — la logique **kavod** / *qalal* : la pesanteur fonctionnelle qu'on peut alléger sans la vider.
 
-**Verdict : NOYAU ANCIEN — et pièce maîtresse du livre.** Le *Chazon Avraham* fait à Avraham ce que *Toledot* fait à Adam : la **kavod** est un **vêtement fonctionnel qui se perd et se recouvre**, et qui *change de porteur*. Mieux : les deux livres se répondent. Adam perd la **kavod** ; Avraham la reçoit — et il reçoit précisément celle qu'un être du domaine haut a quittée en quittant son lot. La logique du **Sefar Gibbaraya** est là aussi (les **ʿirin** qui abandonnent leur garde), et elle boucle : *ce qu'on quitte, un autre le reçoit ; la fonction ne reste jamais vacante.*
+**Verdict : NOYAU ANCIEN — et pièce maîtresse du livre.** Le *Ḥazon Avraham* fait à Avraham ce que *Toledot* fait à Adam : la **kavod** est un **vêtement fonctionnel qui se perd et se recouvre**, et qui *change de porteur*. Mieux : les deux livres se répondent. Adam perd la **kavod** ; Avraham la reçoit — et il reçoit précisément celle qu'un être du domaine haut a quittée en quittant son lot. La logique du **Sefar Gibbaraya** est là aussi (les **ʿirin** qui abandonnent leur garde), et elle boucle : *ce qu'on quitte, un autre le reçoit ; la fonction ne reste jamais vacante.*
 
 C'est le motif à mettre au centre de la feuille d'introduction. Il fait tenir ensemble les trois livres du corpus étendu déjà écrits.
 
@@ -279,7 +279,7 @@ Ce n'est donc pas un cas de filtrage : c'est un cas d'**extension du §6**. Deux
 **Triangulation :**
 - ***Bereshit* 3** (ONT **verrouillé**) — le *nachash* y est **la plus rusée des bêtes du champ**, traité **fonctionnellement**. C'est une décision prise et verrouillée.
 - ***Toledot Adam ve-Ḥavah*, Motif 3** (ONT verrouillé) — verdict explicite : *« Décision structurante : ne pas faire du serpent un Satan dans le corps. »*
-- ***Toledot*, ré-audit par la Berit Hadashah** — la ligne « serpent = **ha-satan** » y est laissée **« à trancher avec l'auteur »**, corroborée par *Machazeh Yohanan* 12:9 (« l'antique serpent »), mais en tension avec *Bereshit* 3.
+- ***Toledot*, ré-audit par la Berit Hadashah** — la ligne « serpent = **ha-satan** » y est laissée **« à trancher avec l'auteur »**, corroborée par *Maḥazeh Yohanan* 12:9 (« l'antique serpent »), mais en tension avec *Bereshit* 3.
 - **1 *Ḥanokh* 8-10 ; *Vayiqra* 16** — Azazel a son lot, mais **au désert**, et son dossier propre est celui des **ʿirin**, non celui d'Eden.
 
 **Verdict : LE CARREFOUR — décision d'auteur, deuxième présentation (§D.3).**
@@ -287,7 +287,7 @@ Ce n'est donc pas un cas de filtrage : c'est un cas d'**extension du §6**. Deux
 Il faut être précis sur ce qui est en jeu, car ce n'est pas la même question que dans *Toledot* :
 
 - *Toledot* demandait : le serpent est-il **ha-satan** (la *fonction* d'accusation) ? — question laissée ouverte.
-- *Chazon Avraham* demande : le corrupteur d'Eden est-il **Azazel** (un être **nommé**, du dossier des **ʿirin**) ? — question **différente et plus lourde**, parce qu'elle ne fusionne pas deux fonctions mais deux **dossiers** distincts du corpus : celui d'Eden et celui de la descente des gardiens.
+- *Ḥazon Avraham* demande : le corrupteur d'Eden est-il **Azazel** (un être **nommé**, du dossier des **ʿirin**) ? — question **différente et plus lourde**, parce qu'elle ne fusionne pas deux fonctions mais deux **dossiers** distincts du corpus : celui d'Eden et celui de la descente des gardiens.
 
 Deux éléments de plus, à porter au débat :
 1. **Le détail de la grappe** est isolé, non corroboré ailleurs → **trace**, à tenir en note quoi qu'il advienne de l'identification.
@@ -303,7 +303,7 @@ Ne rien trancher ici. Le corps de *Bereshit* 3 est verrouillé ; si l'auteur mai
 
 **Triangulation :** **Yehezqel 8:3-5** — *« l'idole de la jalousie, qui provoque la jalousie »*, vue **en vision, à l'entrée du sanctuaire**. Le livre reprend la scène et sa formule. **Yehezqel 8-11** — la séquence entière : l'abomination dans le Temple, puis la **kavod** qui s'en va, puis la destruction. ***Melakhim* 25 ; *Ekha*** — le premier Ḥurban. **L'événement de 70 EC** — la destruction du Second Temple.
 
-**Verdict : NOYAU ANCIEN**, et **clé de datation du livre**. Le ch. 27 décrit un Temple brûlé et un peuple emmené : c'est **après 70 EC** que ce livre est consigné. Il est *post-Ḥurban*, comme *Chazon Ezra* et *Chazon Barukh* (n° 42 et 43) — mais placé au n° 39 parce que l'ordre des Nistarot suit la **chronologie du visionnaire**, non celle de la consignation (`corpus-order.md`). La feuille d'introduction devra le dire nettement : c'est un cas d'école pour la datation à trois niveaux (§4.14), et il faudra le montrer.
+**Verdict : NOYAU ANCIEN**, et **clé de datation du livre**. Le ch. 27 décrit un Temple brûlé et un peuple emmené : c'est **après 70 EC** que ce livre est consigné. Il est *post-Ḥurban*, comme *Ḥazon Ezra* et *Ḥazon Barukh* (n° 42 et 43) — mais placé au n° 39 parce que l'ordre des Nistarot suit la **chronologie du visionnaire**, non celle de la consignation (`corpus-order.md`). La feuille d'introduction devra le dire nettement : c'est un cas d'école pour la datation à trois niveaux (§4.14), et il faudra le montrer.
 
 Noter aussi : la structure du ch. 25 est celle de Yehezqel 8-11 — *l'abomination d'abord, la destruction ensuite*. Le livre ne dit pas « le malheur est arrivé », il dit **« voici la fonction qui a été déviée, et voilà ce qui s'ensuit »**. C'est du **mishpat** au sens du §3, pas de la déploration.
 
@@ -317,9 +317,9 @@ Noter aussi : la structure du ch. 25 est celle de Yehezqel 8-11 — *l'abominati
 
 **Verdict : DISTORSION → ÉCARTÉE.** Retirée du corps, tenue en note d'apparat comme fait de transmission.
 
-**Et il faut dire pourquoi avec exactitude, car le motif du rejet n'est pas confessionnel.** L'ONT n'écarte pas un texte parce qu'il est chrétien — il inclut toute la *Berit Hadashah* (§1), et il tient les **shlichim** de Yeshua pour des témoins corroborants (*Sefar Gibbaraya*, section *Échos*). Trois raisons, toutes internes :
+**Et il faut dire pourquoi avec exactitude, car le motif du rejet n'est pas confessionnel.** L'ONT n'écarte pas un texte parce qu'il est chrétien — il inclut toute la *Berit Hadashah* (§1), et il tient les **shliḥim** de Yeshua pour des témoins corroborants (*Sefar Gibbaraya*, section *Échos*). Trois raisons, toutes internes :
 
-1. **C'est une greffe sur un témoin, pas une couche du texte.** Le livre est copié dans une compilation chrétienne (la *Paleja*) pendant mille ans ; le passage est le seul du livre qui n'ait aucune racine hébraïque et aucune attestation parallèle. Ce n'est pas une strate de composition, c'est une **addition de transmission** — le même statut que les ch. 1-2 et 15-16 de *Chazon Ezra*, que le CLAUDE.md §1 exclut déjà nommément pour la même raison.
+1. **C'est une greffe sur un témoin, pas une couche du texte.** Le livre est copié dans une compilation chrétienne (la *Paleja*) pendant mille ans ; le passage est le seul du livre qui n'ait aucune racine hébraïque et aucune attestation parallèle. Ce n'est pas une strate de composition, c'est une **addition de transmission** — le même statut que les ch. 1-2 et 15-16 de *Ḥazon Ezra*, que le CLAUDE.md §1 exclut déjà nommément pour la même raison.
 2. **Elle contredit la logique interne du livre.** Le ch. 22 vient d'assigner les deux lots ; faire sortir la figure décisive **du côté gauche**, celui des **goyim**, défait l'assignation que le livre entier construit. Une addition qui casse la structure de son hôte se signale d'elle-même.
 3. **Elle est ontologiquement indécidable en l'état.** Le passage n'affirme rien de fonctionnel — il décrit des réactions (on adore, on insulte, on frappe) sans jamais dire quelle fonction est exercée. Il n'y a rien à rendre.
 

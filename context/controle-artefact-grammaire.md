@@ -200,6 +200,6 @@ soldées ; les six absences le sont aussi.*
 **Et une mesure a été ajoutée au §4.1 en cours de route.** La densité par verset
 suppose de l'hébreu à commenter ; là où il n'y en a pas, elle punit le
 traducteur pour un manque qui n'est pas le sien. Le rapport ==gloses / niveaux
-3== sépare ce qu'elle confond, et le *Chazon Avraham* — plancher d'hébreu le
+3== sépare ce qu'elle confond, et le *Ḥazon Avraham* — plancher d'hébreu le
 plus bas du corpus, 4,21 gloses par niveau 3 — sert de témoin : ==le découplage
 est atteignable, il a déjà été atteint ici==.

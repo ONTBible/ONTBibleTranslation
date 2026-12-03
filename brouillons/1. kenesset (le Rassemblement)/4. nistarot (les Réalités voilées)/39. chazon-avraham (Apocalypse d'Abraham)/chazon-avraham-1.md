@@ -1,4 +1,4 @@
-# Chazon Avraham 1
+# Ḥazon Avraham 1
 *(Apocalypse d'Abraham / חֲזוֹן אַבְרָהָם 1-4)*
 
 ---
@@ -93,4 +93,4 @@
 
 ---
 
-*Chazon Avraham 1 — à valider.*
+*Ḥazon Avraham 1 — à valider.*

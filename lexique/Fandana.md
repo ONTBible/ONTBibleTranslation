@@ -26,7 +26,7 @@ Le livre ne place donc pas sa scène dans un ailleurs mythique : il la met sur u
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur le chapitre II du *Chazon Avraham* et sur la note de son éditeur. Le jour où *Bereshit* 25 sera écrit, l'identification à *Paddan-Aram* pourra être reprise depuis le corpus lui-même.
+Elle repose sur le chapitre II du *Ḥazon Avraham* et sur la note de son éditeur. Le jour où *Bereshit* 25 sera écrit, l'identification à *Paddan-Aram* pourra être reprise depuis le corpus lui-même.
 
 ## Voir aussi
 

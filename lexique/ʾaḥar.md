@@ -92,7 +92,7 @@ corpus :
 
 > *ʾaḥar ha-devarim ha-ʾeleh* — après ces **devarim**.
 
-C'est la première ligne de *Bereshit* 15, celle qui précède le *machazeh* et la
+C'est la première ligne de *Bereshit* 15, celle qui précède le *maḥazeh* et la
 **berith** des morceaux. La formule ne dit rien du contenu : elle dit seulement
 que ==ce qui vient se tient derrière ce qui précède==, et elle suffit à coudre
 deux récits.
