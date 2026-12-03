@@ -64,7 +64,7 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 2730 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
 | `CLAUDE.md` | 2796 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
 | `PROPOSITIONS.md` | 3 | Décision de l'auteur du 21 septembre 2026. Toute PR s'inscrit ici, **par |
-| `PROPOSITIONS.md` | 98 | décision de l'auteur du 16 septembre 2026. |
+| `PROPOSITIONS.md` | 136 | décision de l'auteur du 16 septembre 2026. |
 | `SYNCHRONISATION.md` | 445 | Décision de l'auteur du 30 septembre 2026 : ==le durable et l'immédiat |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 42 | … pas une instance supérieure. ==Décision de l'auteur du 7 septembre 2026== : on écrit ce qu'un h… |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 80 | … hébreu ancien l'aurait écrit — décision de l'auteur du 7 septembre 2026.== Le témoin y porte « … |
@@ -220,7 +220,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - *Igeret ha-Ivrim* — Lettre aux Hébreux
 - *Machazeh Yohanan* — Apocalypse
 
-## Les 182 leçons du journal
+## Les 186 leçons du journal
 
 *Dans `SYNCHRONISATION.md`, et portées à l'identique dans les trois dépôts.*
 
@@ -406,6 +406,10 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Ce que j'ai déjà corrigé, et qui ne suffit pas
 - Les trois sorties, et aucune n'est évidente
 - 28 novembre 2026 — un veilleur qui rougit toutes les six heures, et muet
+- Une vitrine dépendait de l'écran que l'auteur regardait
+- Ce que ça change pour les voisins
+- Et une capture fraîche à la date, périmée au contenu
+- Le relevé a été refait, et il a fallu trois rédactions
 
 ---
 
