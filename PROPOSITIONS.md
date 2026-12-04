@@ -512,3 +512,42 @@ partagé== — le 22 % n'était pas un signal faible, c'était du bruit.
 Le résultat en sort plus net, pas moins : `פ-ר` est ==le seul groupe où une
 majorité de lemmes partage un mot==, 8 sur 10. Partout ailleurs le maximum est
 minoritaire, et deux fois il est au plancher.
+
+---
+
+## #149 · La chaîne de PTNK n'était pas remontée jusqu'au bout
+
+    ouverte le   4 décembre 2026, par les langues sources
+    vers         main
+    état         ouverte
+
+**Pourquoi.** La fiche de la Septante déclarait `UD_Ancient_Greek-PTNK` comme
+==« la seule chaîne irréprochable »==. Ses quatre caractéristiques sont exactes,
+et pourtant la phrase est fausse : ==son texte vient de `greekdoc.github.io`==,
+qui porte `Copyright © 2012-2020 John Barach` et **aucune licence**.
+
+C'est le défaut de `lxx-morph` une seconde fois, un cran plus loin — permissif
+en aval, rien en amont. Et le README de PTNK le dit presque : la permission de
+M. Barach a été accordée ==à ce treebank==, non au monde.
+
+**Ce que ça engage.** Rien de technique — `context/` ne voyage pas dans `dist/`.
+Mais deux choses pour les voisins :
+
+- ==un énoncé qui vaut au-delà du grec== : *un avis de copyright nu n'accorde
+  rien, et une licence permissive en aval ne dit rien de l'amont*. Deux
+  occurrences du même défaut dans la même chaîne font un motif, non un accident,
+  et toute dépendance se remonte jusqu'à une licence explicite ;
+- ==la distinction consultation / redistribution trouve son premier cas net==.
+  Elle autorise la lecture de PTNK pour mesurer et interdit son import — et elle
+  explique pourquoi CATSS reste dehors **même pour mesurer** : sa clause (3)
+  conditionne la *réception*, pas la rediffusion.
+
+**Pour la relire.** L'entrée porte aussi ==une mesure faite sans rien importer==
+— 99 noms propres des deux généalogies du NT, alignés consonne par consonne
+contre le témoin hébreu : `khaf 4/4`, `het 5/12`. Elle retourne la question de
+l'auteur : ==l'information n'est pas dans ce que le grec écrit, elle est dans ce
+qu'il omet==.
+
+Et elle garde une réserve contre elle-même : mon premier relevé testait *« le
+grec contient-il un χ »* au lieu de *« cette lettre-ci est-elle rendue »*, et le
+het y passait de 5/12 à 8/12 — ==dans le sens qui arrangeait la thèse==.
