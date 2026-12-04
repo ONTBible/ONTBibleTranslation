@@ -51,8 +51,8 @@ tenir sa place.==
 ## Voir aussi
 
 **Nefesh**, l'autre façon de dire l'être entier. **malʾakh** et **ʿolam**, pour
-ce qui n'en a pas. **ʾechad**, pour l'unité que deux **basar** peuvent faire. Et
-la chuqqah des quatre modes de présence, où cette contrainte commande la
+ce qui n'en a pas. **ʾeḥad**, pour l'unité que deux **basar** peuvent faire. Et
+la ḥuqqah des quatre modes de présence, où cette contrainte commande la
 troisième strate.
 
 ## Formes

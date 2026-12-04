@@ -12,9 +12,9 @@ Le *h* est un ==he==, et il ==s'entend== : un vrai souffle, comme le *h* de
 l'anglais *house*. On dit *ye-ho*, en deux temps, non « ye-o ».
 
 Le *ʿ* final est un ==ayin== : le fond de la gorge se resserre, et la voix passe
-quand même — le même geste que pour le *ch* de **Ruach**, mais sonore. Et pour
+quand même — le même geste que pour le *ch* de **Ruaḥ**, mais sonore. Et pour
 qu'on puisse le produire après un *ou*, l'hébreu ==glisse un petit *a* devant
-lui==. C'est le ==patach furtif==, celui-là même qui fait dire **Ruach** et non
+lui==. C'est le ==patach furtif==, celui-là même qui fait dire **Ruaḥ** et non
 « rouh ». Ce *a* n'est pas une syllabe et ne porte jamais l'accent : il est ==le
 passage== vers la consonne, rien de plus.
 
@@ -76,16 +76,16 @@ la frontière du midi promise à [[ʾAvraham]], il renvoie au livre qui porte ce
 nom-là.
 
 Le [[Yarden]] est le seuil, et on le passe à pied sec — ==le corpus refait à
-l'entrée le geste qu'il avait fait à la sortie==. Puis [[Yericho]]. Puis [[Ai]],
+l'entrée le geste qu'il avait fait à la sortie==. Puis [[Yeriḥo]]. Puis [[Ai]],
 dont le **Shem** disait « le monceau de ruines » des siècles avant qu'elle en
 devienne un, et que Yehoshua réduit en monceau après avoir d'abord échoué devant
-elle. Il se fait aussi tromper : les [[Chivi]] arrivent avec des outres crevées
+elle. Il se fait aussi tromper : les [[Ḥiwwi]] arrivent avec des outres crevées
 et du pain sec en jurant venir de loin, et l'engagement qu'il leur donne, il ne
 peut plus le reprendre quand il découvre le mensonge. ==Le corpus ne le peint
 pas infaillible==, et il tient l'engagement quand même.
 
 Une dernière chose, et elle décide de son heure. *Genèse* 15:16 dit que
-l'*ʿavon* des [[Emori]] ==n'est pas encore complet==. L'entrée n'est donc pas une
+l'*ʿawon* des [[Emori]] ==n'est pas encore complet==. L'entrée n'est donc pas une
 occasion militaire qu'on saisit quand elle passe : c'est un **mishpat** dont la
 mesure doit être pleine. Yehoshua n'ouvre pas la porte — il arrive quand elle
 s'ouvre.
@@ -98,7 +98,7 @@ Voilà où le corpus écrit son nom pour la première fois, et l'endroit surpren
 [[Bet-El]] à l'occident et [[Ai]] à l'orient. Il ne se passe rien d'autre : un
 homme plante une tente entre deux points. Et c'est là, pour dire ce que ce
 deuxième point deviendra, que le nom paraît — ==c'est elle que Yehoshua réduira
-en monceau après [[Yericho]]==.
+en monceau après [[Yeriḥo]]==.
 
 Le porteur n'est pas né. Il ne naîtra pas avant des siècles. Il n'existe dans le
 vault, à cette page, que comme ==une ombre projetée en arrière== sur une colline
@@ -131,7 +131,7 @@ Elle repose sur peu, et il faut le dire nettement.
 
 Sur la glose de [[Ai]] en *Bereshit* 12, qui est ==la seule occurrence du nom
 dans le corps du corpus==. Sur les renvois d'apparat de *Bereshit* 10 et 15 —
-les frontières, les sept peuples, les [[Chivi]] et les [[Emori]]. Sur la
+les frontières, les sept peuples, les [[Ḥiwwi]] et les [[Emori]]. Sur la
 traversée du [[Yarden]]. Et sur la racine, qui ne dépend d'aucun livre.
 
 Tout le reste manque. *Shemot*, *Bemidbar* et *Devarim* ne sont pas écrits :
@@ -146,10 +146,10 @@ aujourd'hui n'est que ce qui a déjà servi ailleurs.
 
 [[Mosheh]], dont il est l'autre moitié — l'un fait sortir, l'autre fait entrer.
 
-Ce qu'il traverse et ce qu'il prend : [[Yarden]], [[Yericho]], [[Ai]].
+Ce qu'il traverse et ce qu'il prend : [[Yarden]], [[Yeriḥo]], [[Ai]].
 
-Ceux qu'il rencontre : [[Chivi]], [[Emori]], [[Girgashi]] — les peuples de
-[[Kenaʿan]] dont l'*ʿavon* devait être plein.
+Ceux qu'il rencontre : [[Ḥiwwi]], [[Emori]], [[Girgashi]] — les peuples de
+[[Kenaʿan]] dont l'*ʿawon* devait être plein.
 
 **berith**, pour ce qu'il fait toucher terre. **naviʾ**, pour la fonction qui
 n'est pas la sienne. **Shem**, pour ce qu'un nom fait.

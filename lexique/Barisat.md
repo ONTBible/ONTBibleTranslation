@@ -22,14 +22,22 @@ Il revient. ==Barisat== est tombé à la renverse, les pieds dans le feu, affreu
 
 ## Ce que le père en fait, et qui le condamne
 
-[[Terach]] ne se trouble pas. Il conclut : *grande est la puissance de Barisat ! J'en ferai un autre aujourd'hui, et demain il préparera ma nourriture.*
+[[Teraḥ]] ne se trouble pas. Il conclut : *grande est la puissance de Barisat ! J'en ferai un autre aujourd'hui, et demain il préparera ma nourriture.*
 
 Un dieu remplaçable à la journée, dont l'office est de chauffer un repas. Il vient de dire, ==pour le défendre==, exactement ce que son fils cherchait à lui faire dire.
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur le chapitre V du *Chazon Avraham* et sur la rétroversion araméenne de son éditeur. *Ésaïe* 44:15 — l'homme qui prend du bois, s'en chauffe, en cuit son pain, et du reste se fait un dieu — porte le même raisonnement dans le corpus même ; la fiche sera reprise quand ce chapitre sera écrit.
+Elle repose sur le chapitre V du *Ḥazon Avraham* et sur la rétroversion araméenne de son éditeur. *Ésaïe* 44:15 — l'homme qui prend du bois, s'en chauffe, en cuit son pain, et du reste se fait un dieu — porte le même raisonnement dans le corpus même ; la fiche sera reprise quand ce chapitre sera écrit.
+
+## Source
+
+— · *(aucun témoin hébreu)*
+
+Le nom ne nous vient que du slavon d'église, par un grec perdu. ==Aucun numéro de Strong ne peut lui être attribué==, et aucune forme hébraïque absolue ne peut être donnée sans l'inventer.
+
+Et le passage par le grec a effacé ce qu'on voudrait savoir : cette langue ==n'a aucune pharyngale==, donc le het et le khaf y tombent sur un seul signe quand ils ne disparaissent pas. [[Zucheus]] porte le dépliage complet de cette chaîne.
 
 ## Voir aussi
 
-[[Merumath]], la pierre dont le nom dit aussi ce qu'elle est. [[Zucheus]] et [[Joavon]], l'or et l'argent contre lesquels on le pèse. [[Terach]] qui le taille, [[ʾAvraham]] qui le pose devant le feu.
+[[Merumath]], la pierre dont le nom dit aussi ce qu'elle est. [[Zucheus]] et [[Joavon]], l'or et l'argent contre lesquels on le pèse. [[Teraḥ]] qui le taille, [[ʾAvraham]] qui le pose devant le feu.

@@ -1,11 +1,11 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 6. Empreinte de la section : `a8e22b3c16f394d7`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 6. Empreinte de la section : `ab1b39a621d00616`. Régénérer : `python3 knowledge/decouper.py`.*
 
 ==Il ne dispense pas de regarder.== Un taux dit ce qu'une méthode vaut en
 moyenne ; il ne dit pas si ce cas-ci est le mauvais. La forme dérivée se lit
 avant d'être écrite, et la fiche déclare qu'elle est ==dérivée et non
-attestée== — le précédent est celui de **chuqqah**, dont la forme de base n'est
+attestée== — le précédent est celui de **ḥuqqah**, dont la forme de base n'est
 portée par aucun verset.
 
 **Garder la lettre des homographes.** Strong avait fondu des mots que l'érudition
@@ -25,9 +25,9 @@ La section porte quatre choses, et pas davantage :
   produit== et non par son seul symbole. « Serre le fond de la gorge et souffle »
   vaut mieux que « pharyngal sourd », qui ne dit à personne quoi faire de sa
   bouche ;
-- ==la faute probable==, quand elle existe. Un francophone lit `ch` comme
-  « chat » et `q` comme « que » : le dire épargne des années de prononciation
-  fausse, et l'auteur en est le témoin ;
+- ==la faute probable==, quand elle existe. Un francophone lit `ḥ` comme le *h*
+  muet de « l'heure » et `q` comme « que » : le dire épargne des années de
+  prononciation fausse, et l'auteur en est le témoin ;
 - ==rien d'autre==. Ni histoire de la langue, ni variantes régionales : la fiche
   a le reste de sa place pour cela.
 

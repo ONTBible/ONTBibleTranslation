@@ -20,7 +20,7 @@ Le sol, le sol, ==puis la verticale==. Deux mesures pour l'emprise au sol, une p
 
 C'est ainsi qu'on mesure l'arche, la table, l'autel de l'**ʿolah**, l'autel de l'encens, la cour, la tenture. Puis, des siècles plus tard, le Bayit de Shlomo, ses colonnes, ses bases, la mer de bronze. ==Trente-deux des quarante-cinq emplois du mot== sont ce troisième nombre-là, dicté après les deux autres.
 
-Et avant tout cela, ==une caisse qui flotte== : trois cents coudées la longueur de la *tevah*, cinquante coudées sa largeur, ==trente coudées sa **qomah**==. [[Noach]] reçoit ses dimensions dans l'ordre exact où Betsalel recevra les siennes.
+Et avant tout cela, ==une caisse qui flotte== : trois cents coudées la longueur de la *tevah*, cinquante coudées sa largeur, ==trente coudées sa **qomah**==. [[Noaḥ]] reçoit ses dimensions dans l'ordre exact où Betsalel recevra les siennes.
 
 ## Ce que le mot dit
 
@@ -54,7 +54,7 @@ Pis encore pour le partage : en *Shemuel* 16:7, ==l'un qualifie l'autre==. Le te
 
 ==Les deux mots se recouvrent donc presque entièrement sur tout ce qui se mesure.== Là où ils se séparent est ailleurs, et c'est net :
 
-**Govah** passe au **lev**. Le corpus écrit ==le **govah** du **lev**== de Chizqiyahu, ==le **govah** de la **ruach**== avant la chute, ==le **govah** du nez== de celui qui ne cherche pas, et il empile chez Moav le **govah**, l'orgueil et l'élévation du **lev**.
+**Govah** passe au **lev**. Le corpus écrit ==le **govah** du **lev**== de Chizqiyahu, ==le **govah** de la **ruaḥ**== avant la chute, ==le **govah** du nez== de celui qui ne cherche pas, et il empile chez Moav le **govah**, l'orgueil et l'élévation du **lev**.
 
 **Qomah** ne le fait ==jamais==. Quarante-cinq emplois, ==aucun== où elle soit un défaut. Quand le cèdre d'*Yehezqel* est repris, ce n'est pas sa **qomah** qui est coupable : le texte dit *tu t'es élevé* — le verbe de l'autre famille — ==dans== ta **qomah**. La **qomah** est ==la mesure où l'élévation a lieu==, elle n'est pas l'élévation.
 

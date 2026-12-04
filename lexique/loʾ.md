@@ -37,7 +37,7 @@ quelqu'un qui tend la main ; c'est ==la chose ne se fera pas==, énoncée comme
 on énonce un régime du monde.
 
 *ʾal* — le **malʾakh** qui presse [[Lot]] pendant que la ville brûle derrière
-lui : *ʾal tabbit ʾacharekha*. « Ne regarde pas derrière toi. » Cela se dit
+lui : *ʾal tabbit ʾaḥarekha*. « Ne regarde pas derrière toi. » Cela se dit
 ==en courant==, à un homme, à cette minute.
 
 *ʾal* encore, le premier mot du **davar** qui ouvre la **berith** des
@@ -61,7 +61,7 @@ fait.== La langue tient cette frontière sans jamais avoir eu à l'écrire.
 *mot tamut* — « mourir, tu mourras ». L'infinitif nu devant le verbe conjugué,
 et la certitude qui en résulte.
 
-*Bereshit* 3, le *nachash* répond :
+*Bereshit* 3, le *naḥash* répond :
 
 > *loʾ mot temutun*
 
@@ -114,7 +114,7 @@ la nomination des vivants :
 
 > **YHWH** **ʾElohim** les amena vers l'**ʾAdam** pour voir
 > comment il les nommerait — *mah yiqraʾ lo* —, et tout ce qu'il nommerait,
-> *nefesh chayah*, ==c'est là son **Shem**==.
+> *nefesh ḥayah*, ==c'est là son **Shem**==.
 
 Le `lo` de ce verset est le second, sans demi-anneau : « comment il le
 nommerait ». Aucune négation là-dedans.

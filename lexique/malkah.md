@@ -8,7 +8,7 @@
 
 ==Ne va donc pas chercher de gorge ici.== C'est la faute probable de qui a déjà lu deux ou trois fiches de cette racine et a pris l'habitude de racler : *mal-KHA* serait un autre mot.
 
-Le *h* final ne se prononce pas — ==lettre-support==, comme dans *Sarah* ou *Chavah* (§2.9). On dit *mal-KA*.
+Le *h* final ne se prononce pas — ==lettre-support==, comme dans *Sarah* ou *Ḥawwah* (§2.9). On dit *mal-KA*.
 
 ==La forme construite déplace l'accent== : *mal-KAT*, quand on dit la **malkah** de tel pays.
 
@@ -46,7 +46,7 @@ Le français n'a qu'un mot, « reine », et il écrase trois positions que l'hé
 
 La **malkah** est ==celle qui règne, ou celle qui se tient auprès de celui qui règne== — trente-cinq emplois. Elle est de la cour et de la carte : ou bien un pays la suit, ou bien un roi.
 
-La **geveret** est ==celle qui l'emporte dans sa maison== — neuf emplois, dont trois dans *Bereshit* 16. Elle ne va jamais avec un roi : elle va avec une **shifchah**, et les deux mots nomment ==les deux bouts d'un même rapport==. Sa fiche raconte comment elle perd sa place sans qu'on ait rien prononcé, le jour où une servante conçoit.
+La **geveret** est ==celle qui l'emporte dans sa maison== — neuf emplois, dont trois dans *Bereshit* 16. Elle ne va jamais avec un roi : elle va avec une **shifḥah**, et les deux mots nomment ==les deux bouts d'un même rapport==. Sa fiche raconte comment elle perd sa place sans qu'on ait rien prononcé, le jour où une servante conçoit.
 
 La *gevirah* est ==la mère du roi== — six emplois, ==aucun dans la Torah==. C'est une charge de cour qu'on occupe, dont on peut être démise, et qu'on déporte avec le roi et les fonctionnaires quand la ville tombe.
 
@@ -64,7 +64,7 @@ Le corpus de l'ONT n'a pas encore rencontré ce mot. Il rencontrera d'abord la *
 
 ## Voir aussi
 
-**melekh**, dont ce mot n'est pas le féminin. **geveret**, celle de la maison. **shifchah**, l'autre bout de ce rapport-là. **malkhut**, la charge dont on lui pose le diadème sur la tête. **mamlakhah**, le territoire dont elle répond quand un pays la suit.
+**melekh**, dont ce mot n'est pas le féminin. **geveret**, celle de la maison. **shifḥah**, l'autre bout de ce rapport-là. **malkhut**, la charge dont on lui pose le diadème sur la tête. **mamlakhah**, le territoire dont elle répond quand un pays la suit.
 
 ## Formes
 

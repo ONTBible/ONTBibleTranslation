@@ -64,7 +64,7 @@ que c'est extraordinaire ; il le montre et passe.
 
 L'autre mot de la racine est *mamlakhah*, le domaine tenu. Sa première paraît
 avec [[Nimrod]], et le texte l'énonce ==en nommant des villes== : [[Bavel]],
-[[ʾErekh]], [[ʾAkkad]], puis [[Ninveh]] et [[Kelach]].
+[[ʾErekh]], [[ʾAkkad]], puis [[Ninweh]] et [[Kelaḥ]].
 
 Retenez la forme de la phrase. ==Il n'y a pas de mot pour « empire » dans ce
 corpus== : il y a une énumération de lieux tenus par le même homme. Le pouvoir

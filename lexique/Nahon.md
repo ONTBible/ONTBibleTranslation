@@ -26,7 +26,7 @@ Aucun n'est proposé, et c'est délibéré. Le livre n'existe dans aucune langue
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur le chapitre I du *Chazon Avraham* et sur l'apparat critique de son édition allemande. Si la lecture automatique du slavon aboutit, le nom sera à revoir en premier : c'est celui sur lequel les témoins s'accordent le moins.
+Elle repose sur le chapitre I du *Ḥazon Avraham* et sur l'apparat critique de son édition allemande. Si la lecture automatique du slavon aboutit, le nom sera à revoir en premier : c'est celui sur lequel les témoins s'accordent le moins.
 
 ## Voir aussi
 

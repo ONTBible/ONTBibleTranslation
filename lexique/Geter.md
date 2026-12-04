@@ -16,7 +16,7 @@ Sa présence maintient la liste complète des fils d'[[ʾAram]]. C'est ce que fa
 
 ## Voir aussi
 
-Sa maison : [[ʾAram]] son père, [[Shem-fils-de-Noach]] son grand-père ; ses frères [[ʿOust]], [[Choul]], [[Mash]].
+Sa maison : [[ʾAram]] son père, [[Shem-fils-de-Noaḥ]] son grand-père ; ses frères [[ʿOust]], [[Ḥoul]], [[Mash]].
 
 ## Source
 

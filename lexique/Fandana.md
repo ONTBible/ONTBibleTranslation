@@ -14,7 +14,7 @@ Ce sont eux qui achèteront les débris.
 
 ## Probablement Paddan-Aram, et pourquoi on ne le remplace pas
 
-L'éditeur du livre le note : ==Fandana== recouvre selon toute vraisemblance *Paddan-Aram* — la « plaine d'Aram » de *Genèse* 25:20 —, le pays de la parenté d'[[ʾAvraham]], celui d'où viendra l'épouse de [[Yitschaq]], et où son petit-fils servira quatorze ans.
+L'éditeur du livre le note : ==Fandana== recouvre selon toute vraisemblance *Paddan-Aram* — la « plaine d'Aram » de *Genèse* 25:20 —, le pays de la parenté d'[[ʾAvraham]], celui d'où viendra l'épouse de [[Yitsḥaq]], et où son petit-fils servira quatorze ans.
 
 L'ONT garde pourtant la forme du témoin. La raison est de méthode : ==signaler une identification n'est pas l'imposer==. Remplacer le nom donnerait au lecteur une certitude que la chaîne ne porte pas — six manuscrits slavons, deux traductions savantes, et un éditeur qui écrit « probablement ».
 
@@ -26,7 +26,7 @@ Le livre ne place donc pas sa scène dans un ailleurs mythique : il la met sur u
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur le chapitre II du *Chazon Avraham* et sur la note de son éditeur. Le jour où *Bereshit* 25 sera écrit, l'identification à *Paddan-Aram* pourra être reprise depuis le corpus lui-même.
+Elle repose sur le chapitre II du *Ḥazon Avraham* et sur la note de son éditeur. Le jour où *Bereshit* 25 sera écrit, l'identification à *Paddan-Aram* pourra être reprise depuis le corpus lui-même.
 
 ## Voir aussi
 

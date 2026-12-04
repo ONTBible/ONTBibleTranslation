@@ -58,5 +58,5 @@ Le nom d'ordonnance : **ʾElohim**, et le pluriel à accord singulier qu'il port
 
 3068 + 430 · יְהוָה אֱלֹהִים
 
-Deux mots, deux numéros, comme **basar ʾechad** : la formule de
+Deux mots, deux numéros, comme **basar ʾeḥad** : la formule de
 *Bereshit* 2-3 est un composé, non un lemme.

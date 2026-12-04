@@ -18,7 +18,7 @@ Et c'est ce qui donne leur poids aux changements de nom. Quand ==Avram== devient
 
 ## Formes
 
-vayiqra · vatiqraʾ · qara · vayiqraʾu · vayiqra beshem YHWH · qore
+vayiqra · watiqraʾ · qara · vayiqraʾu · vayiqra beshem YHWH · qore
 
 ## Source
 

@@ -1,9 +1,9 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 2. Empreinte de la section : `a8e22b3c16f394d7`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 2. Empreinte de la section : `ab1b39a621d00616`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Pourquoi dans la fiche, et pas au §2.5.** Le §2.5 est une liste
-d'==intraduisibles== : y déclarer `vayomer` ferait d'`amar` un intraduisible, et
+d'==intraduisibles== : y déclarer `wayomer` ferait d'`amar` un intraduisible, et
 lui ferait perdre son rendu « formuler » que le §3.1 fixe. ==Les deux registres
 doivent rester séparés== — ce qui se traduit, et ce qui se touche.
 
@@ -11,7 +11,7 @@ La fiche, elle, ==sait mieux que quiconque quelles formes lui appartiennent==.
 L'information y vit avec le mot, se relit et se corrige comme le reste, et
 n'engage aucun statut.
 
-**Ce que ça produit.** Le lecteur touche `vayomer` dans une translittération de
+**Ce que ça produit.** Le lecteur touche `wayomer` dans une translittération de
 niveau 3 et arrive sur la fiche d'`amar`. Sans cette déclaration il ne touche
 rien — le mot reste lisible et ==inerte==.
 

@@ -5,6 +5,9 @@
 *SHOUV* — une seule syllabe.
 
 Le *sh* est ==le « ch » de « chat »== : dans l'ONT, c'est lui qui porte ce son, jamais le `ch`, qui est un souffle de gorge (§2.12). Le *ou* comme dans « loup ». Rien d'autre n'est difficile dans ce mot.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Faire demi-tour
 
@@ -12,7 +15,7 @@ Avant tout le reste, et c'est le point de cette fiche : ce verbe est ==entièrem
 
 Regarde-le travailler dans la scène la plus concrète du corpus.
 
-[[Noach]] ouvre la fenêtre de l'arche et lâche le corbeau, qui part *yatsoʾ vashuv* — ==sortant et revenant==, sans se poser nulle part. Puis la colombe. Elle ne trouve pas où poser la plante de son pied, alors *vatashov ʾelav ʾel hatevah* — ==elle revint vers lui, à l'arche==. Il tend la main, il la reprend, il la ramène auprès de lui. Sept jours plus tard, il recommence.
+[[Noaḥ]] ouvre la fenêtre de l'arche et lâche le corbeau, qui part *yatsoʾ washuv* — ==sortant et revenant==, sans se poser nulle part. Puis la colombe. Elle ne trouve pas où poser la plante de son pied, alors *vatashov ʾelav ʾel hatevah* — ==elle revint vers lui, à l'arche==. Il tend la main, il la reprend, il la ramène auprès de lui. Sept jours plus tard, il recommence.
 
 Voilà tout le verbe : ==un oiseau qui rentre parce qu'il n'y a nulle part ailleurs où tenir==.
 
@@ -44,7 +47,7 @@ Les 17 emplois de *Genèse* 1-19, relevés sur le témoin. La fiche de **teshuva
 
 ## Formes
 
-shuv · shuvi · vayashov · vayashuvu · tashuv · shov ʾashuv · yatsoʾ vashuv · halokh vashuv · ad-shuvekha el-haʾadamah · el-afar tashuv · vayashov ʾavraham limqomo
+shuv · shuvi · vayashov · wayashuvu · tashuv · shov ʾashuv · yatsoʾ washuv · halokh washuv · ad-shuvekha el-haʾadamah · el-afar tashuv · wayashov ʾavraham limqomo
 
 ## Source
 

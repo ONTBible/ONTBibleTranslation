@@ -14,7 +14,7 @@ Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syl
 
 Le texte l'emploie pour dire ==un mouvement==, et le verbe est précis.
 
-Après l'énumération des onze peuples, il écrit que ==les clans des Kenaʿani se dispersèrent== — *vayafoutsu*, de *puts* : s'éparpiller, essaimer.
+Après l'énumération des onze peuples, il écrit que ==les clans des Kenaʿani se dispersèrent== — *wayafoutsu*, de *puts* : s'éparpiller, essaimer.
 
 C'est le même verbe qui décrira la dispersion depuis [[Bavel]] au chapitre suivant. Mais ici il n'a ==aucune charge de jugement== : c'est simplement ==l'essaimage d'un peuple sur son territoire==, la façon dont des clans occupent une terre.
 

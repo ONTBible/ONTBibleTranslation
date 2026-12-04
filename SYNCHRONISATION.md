@@ -515,7 +515,7 @@ seules demandent une main.
 | `ONTBibleApp` | **iOS** | arbre principal — leadeuse du dépôt |
 | `ONTBibleApp-android` | **Android** | poste actif |
 | `ONTBibleApp-mac` | **macOS** | poste actif |
-| `ONTBibleApp-chuqqot` | la manageuse | PR #313 |
+| `ONTBibleApp-ḥuqqot` | la manageuse | PR #313 |
 | `ONTBibleApp-index` | ==non réclamé== | commits du 11 septembre |
 | `ONTBibleApp-journal13` | ==non réclamé== | PR #302, commits des 13-14 |
 | `ONTBibleWebapp` | **le site** | arbre principal — leadeuse du dépôt |
@@ -1038,7 +1038,7 @@ glose ils restent en hébreu.**
 
     Torah              la Loi                  ⟨la Fondation⟩
     Nistarot           Écrits apocalyptiques   ⟨les Réalités voilées⟩
-    Machazeh Yohanan   Apocalypse              ⟨le machazeh de Yohanan⟩
+    Maḥazeh Yohanan   Apocalypse              ⟨le maḥazeh de Yohanan⟩
 
 Un interrupteur laisse le lecteur passer de l'un à l'autre, **allumé par
 défaut** : il faut pouvoir marcher avant de savoir. L'écart entre les deux
@@ -1398,8 +1398,8 @@ suit vaut pour les trois dépôts.
 
 **Ce que le vault a décidé.** Les sept termes que le pipeline signalait balisés
 sans entrée de glossaire sont réglés, et deux décisions dépassent le balisage :
-**shifchah** devient intraduisible, et surtout la famille **chataʾ** passe
-entière en hébreu — **chataʾ** est le ==premier verbe intraduisible de l'ONT==,
+**shifḥah** devient intraduisible, et surtout la famille **ḥataʾ** passe
+entière en hébreu — **ḥataʾ** est le ==premier verbe intraduisible de l'ONT==,
 tous les verbes du §3.1 étaient traduits jusqu'ici. Le §2.3 reçoit par ailleurs
 l'argument d'exactitude sur le registre : « Chapitre 7 » pour une unité qui
 couvre *Bereshit* 7 et 8 est un intitulé faux, pas une commodité.
@@ -2445,7 +2445,7 @@ verset ne ferme pas.** Bereshit 6:13 porte un chevron ouvrant et aucun fermant,
 parce que le discours d'Elohim continue au verset suivant — le français veut
 qu'on rouvre à chaque unité sans fermer avant la fin.
 
-    « Elohim dit à Noach : « La fin de toute chair… avec la Terre. »
+    « Elohim dit à Noaḥ : « La fin de toute chair… avec la Terre. »
 
 Deux ouvertures, une fermeture, et un chevron final qui **ferme un propos que le
 traducteur avait laissé courir**. Il fallait un verset qui cite quelqu'un, et il
@@ -2460,7 +2460,7 @@ fichiers plus loin**, qui les préserve délibérément :
 > un retour à la ligne est une décision de mise en page du traducteur — la
 > seconde ligne d'un parallélisme, l'ouverture d'un discours
 
-Sur l'écran, ça sautait aux yeux : « Elohim dit à Noach : » et l'ouverture du
+Sur l'écran, ça sautait aux yeux : « Elohim dit à Noaḥ : » et l'ouverture du
 discours collés sur une ligne.
 
 **Sortir une décision au bon endroit ne suffit pas si on en profite pour en
@@ -2916,7 +2916,7 @@ n'est vaut moins que pas de garde.
 
 ### 31 août 2026 — la chaîne de publication s'est rompue trois fois, et rien ne l'a dit
 
-Gloire a demandé que sa première **parashah** du *Chazon Avraham* atteigne les
+Gloire a demandé que sa première **parashah** du *Ḥazon Avraham* atteigne les
 lecteurs. Elle ne les atteignait pas, et **personne ne le savait**.
 
 Le déploiement d'`ontbible.com` échouait **depuis six heures**. Trois défauts
@@ -3004,12 +3004,12 @@ Corollaire : **un « 0 » est ce qu'on vérifie le moins**, parce qu'il ressembl
 
 ### 1ᵉʳ septembre 2026 — une stratigraphie écrite sans son apparat
 
-Le *Chazon Avraham* fait descendre un feu sur la maison de Terach. La
+Le *Ḥazon Avraham* fait descendre un feu sur la maison de Teraḥ. La
 stratigraphie du livre affirmait que le récit **répondait au silence de
 *Bereshit* 11:28** sur la mort de Haran.
 
 Vérification faite au texte : **c'est faux du témoin de base.** Le Codex
-Sylvester, le plus ancien des six slavons, fait périr **Terach**. La version où
+Sylvester, le plus ancien des six slavons, fait périr **Teraḥ**. La version où
 Haran meurt est une **insertion** de trois manuscrits tardifs, et cette
 insertion **harmonise** — elle comble le silence de la Torah et rejoint
 *Yovelim*. Une couche de copiste, du genre exact que le filtre du livre écarte.
@@ -3052,7 +3052,7 @@ fait raboter au premier arbitrage.**
 
 ### 2 septembre 2026 — un texte écrit sur son plan, et non sur sa source
 
-Les **parashiot** ① et ② du *Chazon Avraham* ont été refaites entièrement, sur
+Les **parashiot** ① et ② du *Ḥazon Avraham* ont été refaites entièrement, sur
 les deux témoins. Elles avaient été écrites sur le plan de la stratigraphie —
 lui-même établi sans le texte sous les yeux.
 
@@ -3183,7 +3183,7 @@ pair est le meilleur moment pour remesurer**, pas pour clore. La réfutation
 
 ### 2 septembre 2026 — faire taire le `fetch` dont dépend toute la conclusion
 
-Une session a relu la feuille d'introduction du *Chazon Avraham* et conclu
+Une session a relu la feuille d'introduction du *Ḥazon Avraham* et conclu
 qu'elle ne déclarait pas son assise textuelle. Elle avait raison ==l'avant-veille==
 et tort depuis : le paragraphe manquant avait été ajouté la veille. Elle
 s'apprêtait à porter à l'auteur que son livre ne dit pas sur quoi il repose —
@@ -4004,7 +4004,7 @@ seul mécanisme restant.
 
 ### 2 septembre 2026 — faire taire le `fetch` dont dépend toute la conclusion
 
-Une session a relu la feuille d'introduction du *Chazon Avraham* et conclu
+Une session a relu la feuille d'introduction du *Ḥazon Avraham* et conclu
 qu'elle ne déclarait pas son assise textuelle. Elle avait raison ==l'avant-veille==
 et tort depuis : le paragraphe manquant avait été ajouté la veille. Elle
 s'apprêtait à porter à l'auteur que son livre ne dit pas sur quoi il repose —
@@ -4341,8 +4341,8 @@ et faire tourner le secret si l'exposition se confirme.
 
 ## 8 septembre 2026 — le niveau 3 devient touchable, et le champ qui le porte traverse les trois
 
-Le lecteur lit `(*chesed* / חֶסֶד)`, il est dessus, c'est exactement le moment où
-il veut la fiche — et rien ne répond. Le même mot, balisé `**chesed**` trente
+Le lecteur lit `(*ḥesed* / חֶסֶד)`, il est dessus, c'est exactement le moment où
+il veut la fiche — et rien ne répond. Le même mot, balisé `**ḥesed**` trente
 lignes plus haut, l'ouvre pourtant. L'appareil qui relie un mot à sa fiche
 s'arrêtait au corps du texte, à l'endroit précis où on le demande.
 
@@ -4351,7 +4351,7 @@ s'arrêtait au corps du texte, à l'endroit précis où on le demande.
 en a pas. Sur 2086 translittérations, **829 se résolvent** — 398 vers une entrée
 de glossaire, 431 vers un Shem — et 1257 restent inertes.
 
-**Aucune résolution morphologique, et c'est la décision.** `vayiven` vient de
+**Aucune résolution morphologique, et c'est la décision.** `wayiven` vient de
 `banah`, `lehavdil` de `badal` ; ces règles se codent. Le problème n'est pas leur
 difficulté mais leur **mode d'échec** : une règle qui se trompe ne rend pas le
 mot inerte, elle le rend touchable ==vers la mauvaise fiche==. Le lecteur arrive
@@ -4432,17 +4432,17 @@ formes fléchies, **après son corps** :
 
     ## Formes
 
-    vayomer · vayomru · amarti · vaʾomar
+    wayomer · vayomru · amarti · vaʾomar
 
 Pas au §2.5 du document de référence : celui-ci réserve `**…**` aux
-**intraduisibles**, et y déclarer `vayomer` ferait d'`amar` un intraduisible —
+**intraduisibles**, et y déclarer `wayomer` ferait d'`amar` un intraduisible —
 lui faisant perdre son rendu « formuler » du §3.1. Le même endroit ne peut pas
 dire les deux.
 
 **Le pipeline ne lisait aucune de ces sections.** Trente-quatre fiches, cent
 soixante-quatre formes écrites, zéro effet : `form_index` ne se construisait
 qu'à partir du `CLAUDE.md`. Le contrôle positif était sous le nez — `asah.md`
-déclare `vayaʿas`, et le rapport du même build l'imprimait en inerte à six
+déclare `wayaʿas`, et le rapport du même build l'imprimait en inerte à six
 occurrences. Mesuré par la session du vault sur trois états successifs du vault,
 sans lire une ligne de code.
 
@@ -4709,23 +4709,23 @@ d'exceptions vieillit, un nom tient.
 
 ---
 
-### 9 septembre 2026 — les chuqqot doivent paraître sans build, et se signaler
+### 9 septembre 2026 — les ḥuqqot doivent paraître sans build, et se signaler
 
 **La décision de l'auteur, d'abord.**
 
-> Les **chuqqot** voyagent par la ==mise à jour réseau du corpus==, comme les
+> Les **ḥuqqot** voyagent par la ==mise à jour réseau du corpus==, comme les
 > fiches de `lexique/` — elles atteignent les apps ==déjà installées==, sans
 > compilation ni revue Apple. Et leur arrivée est ==notifiée au lecteur==.
 
 **Ce que ça engage, et ce n'est pas seulement du transport.** Une fiche de
 lexique arrive en silence : personne ne l'attend, et on la trouve en touchant
-un mot. Une **chuqqah** est ==un texte qu'on lit==, pas un secours qu'on
+un mot. Une **ḥuqqah** est ==un texte qu'on lit==, pas un secours qu'on
 consulte — elle n'atteint son lecteur que s'il apprend qu'elle existe.
 
 C'est pourquoi les deux moitiés de la décision tiennent ensemble : livrer sans
 build ==sans le dire== reviendrait à écrire pour un dossier.
 
-**Un préalable qui n'est qu'à l'auteur.** Les six chuqqot vivent dans
+**Un préalable qui n'est qu'à l'auteur.** Les six ḥuqqot vivent dans
 `brouillons/chuqqot/` et portent toutes la mention ==à valider==. Or le §12 du
 `CLAUDE.md` du vault pose que `brouillons/` ==ne voyage pas== dans la
 distribution, et que le passage vers `locked/` est ==l'acte de l'auteur==.
@@ -4737,14 +4737,14 @@ contenu.
 
 **Ce que ça demande à chaque dépôt.**
 
-- **`ONTBibleApp`** — que les **chuqqot** entrent dans le paquet que la mise à
+- **`ONTBibleApp`** — que les **ḥuqqot** entrent dans le paquet que la mise à
   jour réseau transporte, au même titre que les fiches, et qu'une notification
   signale leur arrivée. C'est là que tout se joue.
 - **`ONTBibleWebapp`** — le site compile `dist/` : il les aura par la
   reconstruction, sans mécanisme propre. Reste à savoir s'il les signale, et par
   quoi — il n'a pas de notification système.
 - **`ONTBibleTranslation`** — rien à écrire pour le transport. Le §12 devra
-  dire ce qu'il advient des **chuqqot** dans le flux `brouillons/` → `locked/`,
+  dire ce qu'il advient des **ḥuqqot** dans le flux `brouillons/` → `locked/`,
   puisqu'elles ne sont ni une intro ni un chapitre de slot.
 
 ---
@@ -4871,7 +4871,7 @@ que le tampon `BUILD SUCCESSFUL`, comme l'étape des tests le faisait déjà.
 
 ### La garde neuve a rougi à son premier tour, sur autre chose
 
-`verifierLeCorpus` a arrêté `chuqqot.json` : un document que le pipeline produit
+`verifierLeCorpus` a arrêté `ḥuqqot.json` : un document que le pipeline produit
 depuis le 10 septembre, dont iOS a un onglet entier, et qu'Android n'ouvre nulle
 part. Exclu de la copie, inscrit aux connus avec sa raison, écart consigné.
 
@@ -4942,12 +4942,12 @@ laissé exister le trou qu'elle devait fermer.
 
 **ONTBibleApp** — `-dontwarn com.google.errorprone.annotations.**` dans
 `proguard-rules.pro` ; le job `Android` construit `:app:bundleRelease` (environ
-3 à 4 minutes de plus sur chaque PR) ; `chuqqot.json` exclu de la copie ;
+3 à 4 minutes de plus sur chaque PR) ; `ḥuqqot.json` exclu de la copie ;
 `versionName` à `0.1.1`.
 
 **ONTBibleWebapp** — le site lit `dist/` lui aussi, et rien n'y vérifie qu'un
 document neuf a un lecteur. Deux sont arrivés en trois jours. La question à se
-poser : `prononciation.json` et `chuqqot.json` sont-ils servis, ignorés, ou
+poser : `prononciation.json` et `ḥuqqot.json` sont-ils servis, ignorés, ou
 embarqués sans être lus ?
 
 **ONTBibleTranslation** — rien à changer. Mais le vault est la source du glob :
@@ -5039,14 +5039,14 @@ peut trahir un défaut d'instrument avant qu'on ait de quoi contrôler le fond.
 translittération confond et que le témoin sépare, et elle n'avait jamais été
 produite.
 
-    shem     8034 · 8035     le concept / le fils de Noach
+    shem     8034 · 8035     le concept / le fils de Noaḥ
     ʾadam     120 ·  121     l'humanité / le nom propre
     Hevel    1892 · 1893     « souffle » / le frère
     Sarai    8269 · 8297     « princes » / l'ʾIshah
-    Charan   2771 a · 2771 b
+    Ḥaran   2771 a · 2771 b
 
 La dernière ligne est la plus instructive. **Deux jours plus tôt**, l'auteur avait
-séparé à la main `Haran` de `Charan`, après qu'une passe de translittération les
+séparé à la main `Haran` de `Ḥaran`, après qu'une passe de translittération les
 eut fondus — et le journal du 10 septembre décrit le coût : des gloses verrouillées
 s'étaient mises à **expliquer** une homonymie qu'aucun manuscrit ne connaît.
 
@@ -5078,7 +5078,7 @@ sa référence.
 
 **ONTBibleTranslation** — le §2.5 ter porte la règle de la section `## Source`.
 164 fiches l'ont ; 73 attendent un arbitrage de l'auteur, un par un comme
-`Haran` / `Charan` ; 122 n'ont aucun appariement dans le corpus et attendent qu'il
+`Haran` / `Ḥaran` ; 122 n'ont aucun appariement dans le corpus et attendent qu'il
 les emploie. Deux homographes vivants restent ouverts : `yamim` — יַמִּים les mers
 et יָמִים les jours sous une seule graphie — et `min`, dont le risque a été mesuré
 nul aujourd'hui parce que le corpus n'écrit aucun `min` nu.
@@ -5210,7 +5210,7 @@ Deux corrections de méthode, prises et gardées :
   déclare à part et partage son numéro ; le corpus le fait huit fois. Le
   contrôle le rend donc en **signal**, jamais en verdict ;
 - **le suffixe OSHB est signifiant.** `2771 a` n'est pas `2771 b`. Le
-  normaliser referait la faute Haran/Charan du 8 septembre.
+  normaliser referait la faute Haran/Ḥaran du 8 septembre.
 
 ### Ce que ça change pour chaque dépôt
 
@@ -5403,17 +5403,17 @@ Sans ces trois lignes, un pourcentage mesure le système de fichiers autant que
 la règle éprouvée.
 
 
-## 18 septembre 2026 — le dépôt a ses chuqqot, et on répare depuis elles
+## 18 septembre 2026 — le dépôt a ses ḥuqqot, et on répare depuis elles
 
 **Consigne de l'auteur**, portée aux sept sessions. Ses mots :
 
-> « au final le projet ONT lui même a ses propre chuqqot les choses graver qui
+> « au final le projet ONT lui même a ses propre ḥuqqot les choses graver qui
 > regisse le reste, et les manifestation qui en decoule »
 
-> « toujours se fier aux ONT's chuqqot pour construire et toujours reparer a
+> « toujours se fier aux ONT's ḥuqqot pour construire et toujours reparer a
 > partir d'elles »
 
-**Ce que sont les chuqqot du dépôt.** Des énoncés qu'on ==n'argumente plus== et
+**Ce que sont les ḥuqqot du dépôt.** Des énoncés qu'on ==n'argumente plus== et
 qu'on ==invoque pour trancher autre chose== : `**...**` est exclusivement
 l'intraduisible ; le témoin fait foi ; on restitue l'ambiguïté au lieu de la
 trancher (§4.11) ; aucune catégorie extérieure n'entre (§4.7) ; une seule source
@@ -5660,8 +5660,8 @@ Le vault venait de fusionner le correctif. Elle a mesuré, trouvé le défaut
 toujours là, et s'apprêtait à écrire que la fusion n'avait rien changé. Elle a
 comparé les octets avant :
 
-    git ls-tree origin/main   lexique/basar-ʾechad.md   la fiche neuve
-    ls lexique/               basar-echad.md            l'ancienne
+    git ls-tree origin/main   lexique/basar-ʾeḥad.md   la fiche neuve
+    ls lexique/               basar-eḥad.md            l'ancienne
     HEAD local du vault       68c7849                   avant la fusion
 
 ==L'arbre qu'elle lisait n'avait pas tiré.== Elle régénère depuis ce dossier :
@@ -5758,7 +5758,7 @@ cette branche porte que la cible n'a pas*, et elle se pose fichier par fichier.
 
 ### Le motif de fond
 
-La dixième **chuqqah** soutient qu'une **chuqqah** ==ne se sait pas, elle
+La dixième **ḥuqqah** soutient qu'une **ḥuqqah** ==ne se sait pas, elle
 s'habite==. Personne n'a jamais *appris* le §2.5 : on s'y cogne. Ce n'est pas de
 la **binah** — on ne cartographie pas ces règles depuis le dehors, on travaille
 dedans, et c'est ==en en sortant== qu'on s'en aperçoit.
@@ -5770,7 +5770,7 @@ qui ne l'ouvre que bloquée s'en sert mal — et c'est le même défaut que la b
 de connaissances a révélé le 16 : *l'outil ne dort pas parce qu'il serait
 mauvais, il dort parce que le réflexe n'est pas installé*.
 
-**Ce qu'ils partagent avec les chuqqot du corpus est la forme, non le rang.**
+**Ce qu'ils partagent avec les ḥuqqot du corpus est la forme, non le rang.**
 Les énoncés du corpus sont ceux d'une ontologie ancienne ; ceux du document de
 référence ne sont que les conventions d'un projet. L'observation vaut par sa
 structure — ce qui est gravé régit, et le reste en découle —, et elle ne tire
@@ -5895,7 +5895,7 @@ atomiquement, ==sans compilation ni revue Apple==.
 L'auteur travaille une thèse sur la motivation du langage hébreu, et un exemple
 y revient partout : la famille פ-ר — *parad* séparer, *paras* rompre, *paraq*
 arracher, *parar* briser. Un noyau « rupture » ==semble== apparaître. C'est ce
-« semble » qu'on a voulu tuer ou confirmer avant qu'il entre dans une chuqqah.
+« semble » qu'on a voulu tuer ou confirmer avant qu'il entre dans une ḥuqqah.
 
 ### Le dispositif, et pourquoi il fallait qu'il soit aveugle
 
@@ -6099,10 +6099,10 @@ question que la sienne*, prise par le bout de celui qui mesure.
 
 **Le site.** La page « Le pourquoi » fait dire à l'ONT *« une racine ne décide
 pas d'un sens, seul l'usage le fait »* (PR #161, en attente de l'auteur). Une
-chuqqah qui poserait *« rien n'est arbitraire »* aurait l'air de la contredire.
+ḥuqqah qui poserait *« rien n'est arbitraire »* aurait l'air de la contredire.
 Les deux tiennent ensemble ==à une condition== : dire que **motivé** n'est pas
 **déterminant**. Un nom délibérément choisi ne dit pas pour autant ce que la
-chose fait aujourd'hui. ==Si la chuqqah ne l'écrit pas, quelqu'un la citera un
+chose fait aujourd'hui. ==Si la ḥuqqah ne l'écrit pas, quelqu'un la citera un
 jour pour passer outre la page.==
 
 **Deux chiffres rectifiés** avant qu'ils voyagent : Blasi et al. 2016 a analysé
@@ -6116,7 +6116,7 @@ le projet reproche ailleurs.
 `restranscriptions/`, ==ignorée par git et par `decisions.py`== depuis la PR
 #127. Le dépôt est public, et *git n'oublie pas*. ==Ce qui voyage d'une
 retranscription n'est jamais le fichier — c'est ce qu'on en tire :== une
-chuqqah, une fiche, une entrée de glossaire. La présente entrée en est
+ḥuqqah, une fiche, une entrée de glossaire. La présente entrée en est
 l'application.
 
 ---

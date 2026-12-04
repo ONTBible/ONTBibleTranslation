@@ -5,6 +5,9 @@
 *He-VEL* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
 Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Le Shem
 
@@ -18,9 +21,9 @@ Le même mot ouvre *Qohelet* — *havel havalim*, buée de buées — et y dési
 
 Mettez les deux noms côte à côte et le récit est déjà écrit. [[Qayin]] : *j'ai obtenu*, ce qui se tient. ==Hevel== : ce qui s'évapore.
 
-Il est berger de petit bétail, son frère sert le sol concret. Chacun apporte une *minchah* (*minchah* / מִנְחָה) — un tribut de vassal vers son suzerain. Celle de la buée est regardée ; celle de l'acquisition ne l'est pas, et le texte ne dit jamais pourquoi.
+Il est berger de petit bétail, son frère sert le sol concret. Chacun apporte une *minḥah* (*minḥah* / מִנְחָה) — un tribut de vassal vers son suzerain. Celle de la buée est regardée ; celle de l'acquisition ne l'est pas, et le texte ne dit jamais pourquoi.
 
-C'est un silence délibéré, et la règle de l'ONT est de ne pas le combler. On ne saura pas ce qui distinguait les deux tributs. Ce que le texte tient à dire, il le dit ensuite : **YHWH** parle à [[Qayin]] ==avant== qu'il ait rien fait, pour l'avertir que la **chattat** est tapie à sa porte et qu'il doit la gouverner.
+C'est un silence délibéré, et la règle de l'ONT est de ne pas le combler. On ne saura pas ce qui distinguait les deux tributs. Ce que le texte tient à dire, il le dit ensuite : **YHWH** parle à [[Qayin]] ==avant== qu'il ait rien fait, pour l'avertir que la **ḥattat** est tapie à sa porte et qu'il doit la gouverner.
 
 ## Le sang qui ne se tait pas
 
@@ -28,13 +31,13 @@ Puis il est tué, et le récit fait une chose que rien ne préparait.
 
 Son sang ==crie== depuis l'*adamah* (*ʾadamah* / אֲדָמָה). Le sol qui l'a bu devient témoin, et le cri monte. Celui dont le **Shem** dit ce qui ne se retient pas est le seul de ce chapitre dont la voix ne s'éteint pas.
 
-Le corpus s'en souviendra longtemps. *Toledot Adam ve-Chavah* reprend la scène — le sang versé hors de sa place, le sol concret devenu témoin — et en tire que le **chataʾ** entré au Jardin ==atteignit les fils==. La rupture ne reste pas où elle a commencé.
+Le corpus s'en souviendra longtemps. *Toledot Adam ve-Ḥawwah* reprend la scène — le sang versé hors de sa place, le sol concret devenu témoin — et en tire que le **ḥataʾ** entré au Jardin ==atteignit les fils==. La rupture ne reste pas où elle a commencé.
 
 ## Voir aussi
 
-Sa maison : [[Chavah]] qui l'enfante, [[Qayin]] son frère, [[Shet]] qui lui est ==posé à sa place==.
+Sa maison : [[Ḥawwah]] qui l'enfante, [[Qayin]] son frère, [[Shet]] qui lui est ==posé à sa place==.
 
-Ce que son **Shem** touche : la *minchah* qu'il apporte, la **chattat** tapie à la porte de son frère, et le **chataʾ** dont *Toledot* dit qu'il atteignit les fils.
+Ce que son **Shem** touche : la *minḥah* qu'il apporte, la **ḥattat** tapie à la porte de son frère, et le **ḥataʾ** dont *Toledot* dit qu'il atteignit les fils.
 
 ## Source
 

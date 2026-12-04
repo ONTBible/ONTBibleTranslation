@@ -10,7 +10,7 @@
 
 ## Ce que le corpus en fait
 
-[[ʾAvraham]] y dresse un **mizbeach** et y ==invoque le **Shem** de **YHWH**==, entre Bet-El et [[Ai]]. Il y reviendra au retour de [[Mitsrayim]], ==au lieu où sa tente était au commencement==, et il y invoquera de nouveau.
+[[ʾAvraham]] y dresse un **mizbeaḥ** et y ==invoque le **Shem** de **YHWH**==, entre Bet-El et [[Ai]]. Il y reviendra au retour de [[Mitsrayim]], ==au lieu où sa tente était au commencement==, et il y invoquera de nouveau.
 
 Mais le lieu prendra tout son poids une génération plus loin. C'est là que Yaʿaqov, fuyant, dormira la tête sur une pierre et verra ==l'échelle dressée avec les **malʾakhim** qui montent et descendent==. À son réveil il dira : *combien ce lieu est redoutable — ce n'est autre que la maison d'**ʾElohim**, et c'est la porte des Cieux*.
 

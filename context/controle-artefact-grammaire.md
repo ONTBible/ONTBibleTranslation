@@ -14,7 +14,7 @@ porte nulle part).
 | § | ce que l'artefact pose | verdict | mesure |
 |---|---|---|---|
 | 1 | la forme dit la fonction | conforme | c'est le §1 du CLAUDE.md |
-| 2 | het `ch`, khaf `kh`, qof `q`, tsade `ts`, shin `sh` | conforme | §2.9, fixé le jour même |
+| 2 | het `ḥ`, khaf `kh`, qof `q`, tsade `ts`, shin `sh` | conforme | §2.9 ; le het s'écrivait `ch` quand ce contrôle a été passé, et il est passé à `ḥ` le 4 décembre 2026 |
 | 2 | sin שׂ → `s`, distinct du shin | **conforme** | 14 sur 14 |
 | 2 | bet spirant → `v` | **conforme** | 243 spirants en `v`, 168 occlusifs en `b` |
 | 2 | kaf : `k` avec dagesh, `kh` sans | **divergent** | 161 justes, ==13 fautes== |
@@ -200,6 +200,6 @@ soldées ; les six absences le sont aussi.*
 **Et une mesure a été ajoutée au §4.1 en cours de route.** La densité par verset
 suppose de l'hébreu à commenter ; là où il n'y en a pas, elle punit le
 traducteur pour un manque qui n'est pas le sien. Le rapport ==gloses / niveaux
-3== sépare ce qu'elle confond, et le *Chazon Avraham* — plancher d'hébreu le
+3== sépare ce qu'elle confond, et le *Ḥazon Avraham* — plancher d'hébreu le
 plus bas du corpus, 4,21 gloses par niveau 3 — sert de témoin : ==le découplage
 est atteignable, il a déjà été atteint ici==.

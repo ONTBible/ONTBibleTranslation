@@ -10,6 +10,9 @@ Il faut commencer par là, parce que c'est déroutant et que c'est la clef. Quan
 tu lis ==Avraham==, il y a un homme derrière le nom : un homme qui a eu peur,
 qui a ri, qui a vieilli. Quand tu lis ==Gavriel==, ==il n'y a pas de « lui »== —
 il y a une charge, et le nom la nomme.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Ce que le nom dit
 

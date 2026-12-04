@@ -50,7 +50,7 @@ Les **Nistarot** sont l'un des quatre modes de la Kenesset (§1) — celui de la
 
 On croirait donc que ce mode ==lève== le voile, et que son nom désigne ce qui a cessé d'être voilé. ==C'est l'inverse.==
 
-Le verset ne dit pas que le voilé le restera. Il dit ==à qui il appartient==, et cela ==reste vrai après qu'on l'a vu==. Un **chozeh** traverse et revient : ce qu'il a vu ne lui est pas ==remis==. Il en garde la charge, non la propriété — et c'est pourquoi le corpus montre les siens sans force, alités, incapables de rendre compte de ce qui vient de passer devant eux.
+Le verset ne dit pas que le voilé le restera. Il dit ==à qui il appartient==, et cela ==reste vrai après qu'on l'a vu==. Un **ḥozeh** traverse et revient : ce qu'il a vu ne lui est pas ==remis==. Il en garde la charge, non la propriété — et c'est pourquoi le corpus montre les siens sans force, alités, incapables de rendre compte de ce qui vient de passer devant eux.
 
 C'est aussi pourquoi le mode porte ce nom et non *giluy* (§1). *Giluy* est un dévoilement, donc ==un état qui a changé==. **Nistarot** nomme ce qui ==ne change pas d'état quand on le regarde==.
 
@@ -60,7 +60,7 @@ Le mot ne vise pas seulement ce qui est au-dessus. Un homme prie : *ministarot n
 
 Il ne parle pas de fautes qu'il dissimulerait — de celles-là il aurait la **daʿat**, et il pourrait les rapporter. Il parle de ==ce qui se dérobe à son propre regard sur lui-même==. Même racine, même structure, même absence d'agent : ==ce n'est pas dissimulé, c'est hors du champ==.
 
-Et six versets plus haut, dans le même chant, le mot paraît une seconde fois : *veʾein nistar mechammato* (וְאֵין נִסְתָּר מֵחַמָּתוֹ), « et rien ne se dérobe à sa chaleur », dit du soleil qui sort d'un bout des **shamayim** et court jusqu'à l'autre. ==Rien ne peut prendre cette position-là devant lui.==
+Et six versets plus haut, dans le même chant, le mot paraît une seconde fois : *veʾein nistar meḥammato* (וְאֵין נִסְתָּר מֵחַמָּתוֹ), « et rien ne se dérobe à sa chaleur », dit du soleil qui sort d'un bout des **shamayim** et court jusqu'à l'autre. ==Rien ne peut prendre cette position-là devant lui.==
 
 Un chant, deux emplois : ce qui échappe au regard d'un homme sur lui-même, et ce qui n'échappe pas au parcours de la lumière. ==Le **nistar** est toujours relatif à un regard==, et c'est le regard qui change, jamais la chose. C'est ce que dit déjà le **kli** : ce qui décide du régime de perceptibilité n'est pas la chose regardée.
 

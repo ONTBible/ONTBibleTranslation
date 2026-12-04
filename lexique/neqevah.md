@@ -7,6 +7,9 @@
 Le premier *e* est un ==shva mobile== : une voyelle très brève, presque avalée. Le *q* est un ==qof==, produit ==contre la luette==. Le *h* final ne se prononce pas.
 
 *(Le corpus écrivait `nqevah`, sans cette première voyelle — corrigé le 8 septembre 2026 : un shva mobile se note `e`.)*
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Ce que le mot dit
 

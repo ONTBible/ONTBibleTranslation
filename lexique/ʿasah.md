@@ -20,7 +20,7 @@ Le mot voisin **melakhah** désigne ce travail-là comme métier : le travail qu
 
 ## Formes
 
-vayaʿas · naʿaseh · asah · vayaʿasu · laʿasot
+wayaʿas · naʿaseh · asah · vayaʿasu · laʿasot
 
 ## Source
 

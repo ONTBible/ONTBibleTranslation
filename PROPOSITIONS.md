@@ -150,7 +150,7 @@ relecture du motif.==
 
 **Pourquoi.** L'auteur travaille une thèse sur la motivation du langage hébreu,
 et un exemple y revient partout — la famille פ-ר, où un noyau « rupture »
-==semble== apparaître. Avant qu'il entre dans une chuqqah, on a voulu tuer ou
+==semble== apparaître. Avant qu'il entre dans une ḥuqqah, on a voulu tuer ou
 confirmer ce « semble ».
 
 Test en aveugle : פ-ר mêlée à ==sept paires tirées au sort==, huit groupes
@@ -163,7 +163,7 @@ un à la première lecture : la méthode produit ==43 % de faux positifs==.
 
 **Ce que ça engage.** Rien de technique. Mais la clause *motivé ≠ déterminant*
 engage ==la page « Le pourquoi » du site== (PR #161, en attente de l'auteur) :
-sans elle, une chuqqah sur la motivation du langage aurait l'air de contredire
+sans elle, une ḥuqqah sur la motivation du langage aurait l'air de contredire
 ce que la page affirme déjà.
 
 Et deux chiffres sont rectifiés avant de voyager : Blasi et al. 2016 a analysé
@@ -331,7 +331,7 @@ un contrôle qui signale et un refus franc.
 parseur au lieu d'un test : il ingère de la prose sans se plaindre, donc la
 faute ne se voit ni à l'écriture, ni à la construction, ni en CI.
 
-## #128 · Deux chuqqot pour une seule matière, et shalom devient intraduisible
+## #128 · Deux ḥuqqot pour une seule matière, et shalom devient intraduisible
 
     ouverte le   26 septembre 2026, par le vault
     vers         main

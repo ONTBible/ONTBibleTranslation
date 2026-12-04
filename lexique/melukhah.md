@@ -8,7 +8,7 @@ Le premier *e* est un ==shva== : une voyelle très brève, presque avalée, qu'o
 
 Le *kh* est un ==khaf== : la langue frotte contre le palais mou, le *ch* de l'allemand *Bach*, la *jota* espagnole. ==Ce n'est pas un `k`.==
 
-Le *h* final ne se prononce pas : ==lettre-support==, comme dans *Sarah* ou *Chavah* (§2.9).
+Le *h* final ne se prononce pas : ==lettre-support==, comme dans *Sarah* ou *Ḥawwah* (§2.9).
 
 La faute probable met trois erreurs dans un seul mot : *mé-LOU-ka*, avec un *é* plein, l'accent au milieu, et une occlusive à la place du frottement. Vise plutôt *me-lou-KHA*, léger au départ, appuyé à la fin.
 
@@ -16,7 +16,7 @@ La faute probable met trois erreurs dans un seul mot : *mé-LOU-ka*, avec un *é
 
 Un homme vient de perdre. Son demi-frère s'est assis sur le trône à sa place, et il va voir la mère du vainqueur pour lui demander une faveur. Il commence par un constat, et le constat est le verset qui explique ce mot mieux que tout le reste.
 
-*Tu sais que la **melukhah** était à moi*, dit-il, *et c'est sur moi que tout le peuple avait tourné sa face pour que je règne.* Puis vient la phrase : *et la **melukhah** a tourné, et elle est devenue à mon frère* (*vattissov hammelukhah vattehi leʾachi* / וַתִּסֹּב הַמְּלוּכָה וַתְּהִי לְאָחִי).
+*Tu sais que la **melukhah** était à moi*, dit-il, *et c'est sur moi que tout le peuple avait tourné sa face pour que je règne.* Puis vient la phrase : *et la **melukhah** a tourné, et elle est devenue à mon frère* (*wattissov hammelukhah wattehi leʾaḥi* / וַתִּסֹּב הַמְּלוּכָה וַתְּהִי לְאָחִי).
 
 ==Le verbe est celui d'une roue.== Il ne dit pas qu'on la lui a prise, ni qu'il l'a perdue par sa faute — il dit qu'elle ==s'est tournée==, comme une chose qui pivote et se retrouve face à quelqu'un d'autre. Et le mot qui suit est encore plus net : elle est ==devenue à== son frère. Elle n'a pas été transférée à un propriétaire ; elle est allée se poser ailleurs.
 
@@ -34,7 +34,7 @@ Un mot qui ne peut grammaticalement appartenir à personne est un mot qui nomme 
 
 Alors regarde les verbes, puisque c'est tout ce qu'il reste. ==La moitié des emplois en portent un==, et ce sont tous des verbes de déplacement.
 
-On la ==tourne== vers un homme : *il tourna la **melukhah** vers* le berger devenu roi (*vayassev ʾet hammelukhah leDavid* / וַיַּסֵּב אֶת הַמְּלוּכָה לְדָוִיד). On la ==prend de la main== d'un autre : *je prendrai la **melukhah** de la main de son fils* (*velaqachti hammelukhah miyyad beno* / וְלָקַחְתִּי הַמְּלוּכָה מִיַּד בְּנוֹ). On la ==donne dans la main== d'un usurpateur. On veut la ==ramener== à un héritier. On la ==saisit==. On la ==demande== pour quelqu'un. Et une fois, dans un lieu d'assemblée, on la ==renouvelle== — comme on remet en état une chose qui a servi.
+On la ==tourne== vers un homme : *il tourna la **melukhah** vers* le berger devenu roi (*wayassev ʾet hammelukhah leDawid* / וַיַּסֵּב אֶת הַמְּלוּכָה לְדָוִיד). On la ==prend de la main== d'un autre : *je prendrai la **melukhah** de la main de son fils* (*welaqaḥti hammelukhah miyyad beno* / וְלָקַחְתִּי הַמְּלוּכָה מִיַּד בְּנוֹ). On la ==donne dans la main== d'un usurpateur. On veut la ==ramener== à un héritier. On la ==saisit==. On la ==demande== pour quelqu'un. Et une fois, dans un lieu d'assemblée, on la ==renouvelle== — comme on remet en état une chose qui a servi.
 
 Prends du recul sur cette liste. ==Ce sont les verbes qu'on emploie pour un objet qu'on se passe.== Aucun n'est un verbe d'exercice : rien ici ne dit gouverner, juger, protéger. Ce mot ne regarde pas ce qu'un roi fait — il regarde ==le moment où la fonction change de mains==.
 

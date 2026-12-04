@@ -28,9 +28,9 @@ Après les eaux, quand la parole pose l'ordre du monde nouveau, elle énonce la
 clause qui protège le **Nefesh** humain. Et elle l'énonce ==trois fois avec le
 même mot== :
 
-    miyad kol chayah          depuis la main de toute bête sauvage
+    miyad kol ḥayah          depuis la main de toute bête sauvage
     miyad ha-ʾadam            depuis la main de l'ʾadam
-    miyad ʾish ʾachiv         depuis la main de l'ʾish son frère
+    miyad ʾish ʾaḥiw         depuis la main de l'ʾish son frère
 
 Le français du droit dirait « auprès de », ou « à ». ==L'hébreu nomme la main qui
 a fait==, et c'est d'elle que le compte se prend.
@@ -49,10 +49,10 @@ trois niveaux différents.
 - **ʾEl ʿElyon** a livré les ennemis d'[[ʾAvram]] ==dans sa main== — *beyadekha*.
   Une victoire se dit comme un transfert : ce qui était à l'un est maintenant
   dans la main de l'autre.
-- [[ʾAvram]] dit à [[Sarai]] que sa **shifchah** est ==dans sa main== — et
+- [[ʾAvram]] dit à [[Sarai]] que sa **shifḥah** est ==dans sa main== — et
   [[Sarai]] accable [[Hagar]] aussitôt. La phrase n'était pas une formule polie :
   ==elle réglait qui décidait==.
-- Le **malʾakh** renvoie [[Hagar]] ==sous les mains== de sa maîtresse — *tachat
+- Le **malʾakh** renvoie [[Hagar]] ==sous les mains== de sa maîtresse — *taḥat
   yadeha*. Sous. Pas auprès.
 
 Le français garde le tour — « entre les mains de » —, et c'est une chance : le
@@ -87,7 +87,7 @@ fait et ce dont elle répond, elle l'engage ici d'avance.
 ## Ce sur quoi cette fiche repose
 
 *Bereshit* 8 pour *beyadkhem nitanu* et pour la formule *miyad*, *Bereshit* 14
-pour *beyadekha* et *haraimoti yadi*, *Bereshit* 16 pour *tachat yadeha* et
+pour *beyadekha* et *haraimoti yadi*, *Bereshit* 16 pour *taḥat yadeha* et
 *yado vakhol*.
 
 La main de **YHWH** — celle qui frappe, qui délivre, qui se pose sur un
@@ -103,7 +103,7 @@ chose apte à recevoir.
 ## Formes
 
 yad · yadi · yado · yadeha · yadeinu · yadayim · beyad · beyadekha ·
-beyadkhem · miyad · tachat yadeha · haraimoti yadi · yado vakhol
+beyadkhem · miyad · taḥat yadeha · haraimoti yadi · yado vakhol
 
 ## Source
 

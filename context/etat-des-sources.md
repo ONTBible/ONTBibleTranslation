@@ -12,7 +12,7 @@ ligne porte sa source ; ce qui n'a pas été lu en source primaire est dit tel.*
 
 ## Ce qui est acquis, et que personne n'avait relevé
 
-### Toledot Adam ve-Chavah et Chazon Barukh — permission accordée
+### Toledot Adam ve-Ḥawwah et Ḥazon Barukh — permission accordée
 
 **Ken Penner a répondu le 2 septembre 2026** à la demande ouverte chez *Online
 Critical Pseudepigrapha* (issue #34), et le dépôt a été re-licencié.
@@ -54,7 +54,7 @@ Licence lue dans l'en-tête TEI :
 > HaCohen »*.
 
 **C'est la personne qui a déjà donné son accord écrit le 1er septembre 2026**
-pour le guèze de *Chanokh*, à condition d'être tenue informée du projet. ==Le bon
+pour le guèze de *Ḥanokh*, à condition d'être tenue informée du projet. ==Le bon
 geste est de relancer ce fil==, pas d'ouvrir une démarche neuve.
 
 **Une question à lui poser franchement** : sa transcription est faite de
@@ -94,7 +94,7 @@ adresse.
 improvisé. Un extrait annoncé `4Q530` a rendu du Targoum de Job. Charger avec la
 bibliothèque `text-fabric`, qui fait l'alignement rouleau → signes correctement.
 
-### Chazon Avraham — un slavon numérique existe
+### Ḥazon Avraham — un slavon numérique existe
 
 Kamchatnov & Milkov, « Апокриф "Откровение Авраама" в составе Палеи Толковой »,
 *Палеоросия* n° 3 (15), 2021, p. 227-265. DOI `10.47132/2618-9674_2021_3_227`.
@@ -279,11 +279,11 @@ Societies*.
 | livre | ressource | licence | action |
 |---|---|---|---|
 | Toledot | OCP `AdamEve.xml` | **CC BY 4.0 — accordé** | rien |
-| Chazon Barukh | OCP `2Bar-Syr.xml` | **CC BY 4.0 — accordé** | rien |
+| Ḥazon Barukh | OCP `2Bar-Syr.xml` | **CC BY 4.0 — accordé** | rien |
 | Yovelim | BM `LIT1697Jubilees.xml` | CC BY-SA 4.0 | **Ran HaCohen**, relance du fil |
 | Sefar Gibbaraya | `ETCBC/dss` | CC BY-NC 4.0 | van Peursen → Abegg |
 | Tsavaʾat Levi | `ETCBC/dss` | CC BY-NC 4.0 | ==la même lettre== |
-| Chazon Avraham | Paleorosia 2021 | badge « CC BY » à confirmer | rédaction SPbDA |
+| Ḥazon Avraham | Paleorosia 2021 | badge « CC BY » à confirmer | rédaction SPbDA |
 
 **Deux livres sont acquis sans rien écrire. Une seule lettre en couvre deux
 autres.**

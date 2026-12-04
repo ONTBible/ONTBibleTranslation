@@ -1,6 +1,6 @@
 # Le **naviʾ** est un **malʾakh** avec un **ʿolam** d'argile
 
-*(chuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
+*(ḥuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
 
 ---
 
@@ -27,7 +27,7 @@ C'est un mot qui décrit ==une fonction== : quelqu'un qui transmet un message. I
 ne dit rien de ce que la personne ==est==.
 
 Or les traducteurs grecs ont pris ==trois mots hébreux distincts== — *navi*,
-**roʿeh**, **chozeh** — et les ont rendus par ce seul mot. Puis le latin a repris le
+**roʿeh**, **ḥozeh** — et les ont rendus par ce seul mot. Puis le latin a repris le
 grec, et le français le latin. Nous lisons donc à ==deux traductions de
 distance==, et ce qui a été perdu au premier pas ne peut plus se retrouver aux
 suivants.
@@ -57,9 +57,9 @@ part== pour **YHWH**, ce que porte la racine du **qodesh**.
 
 ### Pourquoi il fallait un **basar**
 
-Voici la nécessité, et elle est le cœur de la chuqqah.
+Voici la nécessité, et elle est le cœur de la ḥuqqah.
 
-La quatrième chuqqah l'a posé : un **malʾakh** n'a pas de **basar**. Il prend un
+La quatrième ḥuqqah l'a posé : un **malʾakh** n'a pas de **basar**. Il prend un
 **ʿolam** pour sa mission et il le rend. Hors mission, ==il n'y a personne==.
 
 Le **naviʾ**, lui, a un **basar** ==permanent==. Il ne cesse pas d'être **ʾish**
@@ -110,9 +110,9 @@ en cinq métiers différents, confiés à cinq personnes différentes.
 
 | dimension | la racine | ce qu'elle est | découpée en |
 |---|---|---|---|
-| ==**shaliach**== | *shalach* — envoyer | il est ==lancé==, il ne part pas de lui-même | « apôtre » |
+| ==**shaliaḥ**== | *shalaḥ* — envoyer | il est ==lancé==, il ne part pas de lui-même | « apôtre » |
 | ==**roʿeh**== | *raʾah* — voir · *raʾah* — paître | il ==conduit parce qu'il voit== | « pasteur » |
-| ==**chozeh**== | *chazah* — contempler | il ==pénètre== ce qui est voilé | « prophète » |
+| ==**ḥozeh**== | *ḥazah* — contempler | il ==pénètre== ce qui est voilé | « prophète » |
 | ==**mevaser**== | *basar* — annoncer une bonne nouvelle | il ==porte== ce qui est déjà acquis vers qui l'ignore | « évangéliste » |
 | ==**moreh**== | *yarah* — pointer du doigt | il ==indique la direction== et forme des **kelim** | « docteur » |
 
@@ -129,14 +129,14 @@ indiquée==. Et le **moreh** enseigne depuis la **daʿat** — le connaître par
 participation — non depuis une information qu'on aurait lue. ==Il a visité le
 territoire dont il donne la carte.==
 
-### La distinction que le grec a écrasée : **roʿeh** et **chozeh**
+### La distinction que le grec a écrasée : **roʿeh** et **ḥozeh**
 
 C'est la perte la plus fine, et l'auteur la relève à juste titre : en français
 on dirait « prophète et prophète », comme si l'on se répétait.
 
-| | **roʿeh** | **chozeh** |
+| | **roʿeh** | **ḥozeh** |
 |---|---|---|
-| racine | *raʾah* — voir | *chazah* — contempler |
+| racine | *raʾah* — voir | *ḥazah* — contempler |
 | mode | perception prophétique ordinaire | ==vision ouverte==, intense |
 | ce que ça suppose | qu'on voie | qu'on ==pénètre== ce qui reste voilé aux autres |
 
@@ -165,9 +165,9 @@ d'entrée==.
 
 Et les cinq dimensions convergent toutes vers cet unique office :
 
-- le **shaliach** — il est lancé d'en haut vers ici
+- le **shaliaḥ** — il est lancé d'en haut vers ici
 - le **roʿeh** — il voit d'en haut pour conduire ici
-- le **chozeh** — il pénètre ce qui reste voilé
+- le **ḥozeh** — il pénètre ce qui reste voilé
 - le **mevaser** — il annonce ici ce qui est déjà acquis là-haut
 - le **moreh** — il forme ici des **kelim** capables de tenir ce poids
 
@@ -197,7 +197,7 @@ sévère : ce qui a été dit, on regarde si ça vient.
 aux deux erreurs symétriques : disqualifier un homme pour une parole, ou avaler
 n'importe quelle parole au nom de l'homme.
 
-==La treizième chuqqah arrive au même énoncé depuis un autre terrain==, et aucune
+==La treizième ḥuqqah arrive au même énoncé depuis un autre terrain==, et aucune
 des deux ne le savait en s'écrivant. Elle ne parle pas du **naviʾ** mais du
 **lev**, et elle y trouve qu'il ==ne se certifie pas lui-même== : un **lev** très
 avancé peut produire la sensation d'une reconnaissance qui n'en est pas une, et
@@ -212,7 +212,7 @@ Voici la vérité, au regard de l'ontologie hébraïque antique.
 
 ==La liste des cinq vient d'un texte grec, et il faut le dire.==
 
-C'est une lettre de Shaul qui énumère ces cinq-là. La chuqqah soutient que ce
+C'est une lettre de Shaul qui énumère ces cinq-là. La ḥuqqah soutient que ce
 sont cinq facettes d'une seule réalité et non cinq métiers — mais elle le
 soutient ==à partir d'une liste que le grec a formulée==. Elle défait donc une
 fragmentation ==avec l'outil qui l'a produite==, et un lecteur a le droit de
@@ -224,31 +224,31 @@ regroupement en cinq==, non les cinq réalités.
 
 ==Et une seconde limite.== Dire que le **naviʾ** contient les cinq ne dit pas
 ==dans quelle proportion==. Le corpus montre des hommes chez qui l'une domine —
-l'un enseigne surtout, l'autre voit surtout. La chuqqah tient que l'identité ne
+l'un enseigne surtout, l'autre voit surtout. La ḥuqqah tient que l'identité ne
 se fragmente pas ; elle ==ne prétend pas== que les cinq soient également
 développées chez chacun, et elle n'a pas de règle pour en juger.
 
 ---
 
-### Notes de la chuqqah
+### Notes de la ḥuqqah
 
-- *==Cette chuqqah est écrite d'après deux conversations de l'auteur==, déposées dans *restranscriptions/*. L'énoncé est sa formule, mot pour mot : *« en somme le **naviʾ** est un **malʾakh** avec un **ʿolam** d'argile, un **ʿolam** d'homme, et le **malʾakh** est un **naviʾ** avec un **ʿolam** temporaire, qui est structurellement conditionné par sa mission »*. Les cinq dimensions et la distinction *roʿeh* / **chozeh** sont également les siennes. La mise en forme, l'ordre des raisons et le balisage sont du vault.*
+- *==Cette ḥuqqah est écrite d'après deux conversations de l'auteur==, déposées dans *restranscriptions/*. L'énoncé est sa formule, mot pour mot : *« en somme le **naviʾ** est un **malʾakh** avec un **ʿolam** d'argile, un **ʿolam** d'homme, et le **malʾakh** est un **naviʾ** avec un **ʿolam** temporaire, qui est structurellement conditionné par sa mission »*. Les cinq dimensions et la distinction *roʿeh* / **ḥozeh** sont également les siennes. La mise en forme, l'ordre des raisons et le balisage sont du vault.*
 
 - *==Elle referme la quatrième.== Celle-là décrivait le **malʾakh** par ce qu'il n'a pas ; celle-ci décrit le **naviʾ** par ce qu'il a en plus, et les deux ne se comprennent qu'ensemble. La quatrième portait déjà le critère du surplus, qui est ici tout l'énoncé.*
 
-- *==Cinq termes travaillent ici sans être déclarés== : **roʿeh**, **chozeh**, **mevaser**, **moreh**, et **laqach** — la saisie souveraine dont l'auteur fait le mode de constitution du **naviʾ**. ==À trancher par l'auteur== : au moins **chozeh** me semble en être, puisque la distinction d'avec **roʿeh** est précisément ce que le grec a détruit, et qu'un mot français la détruirait de nouveau.*
+- *==Cinq termes travaillent ici sans être déclarés== : **roʿeh**, **ḥozeh**, **mevaser**, **moreh**, et **laqaḥ** — la saisie souveraine dont l'auteur fait le mode de constitution du **naviʾ**. ==À trancher par l'auteur== : au moins **ḥozeh** me semble en être, puisque la distinction d'avec **roʿeh** est précisément ce que le grec a détruit, et qu'un mot français la détruirait de nouveau.*
 
-- *==Ce que la chuqqah laisse dehors.== La matière porte une application à la constitution propre de l'auteur et à la communauté qu'il prépare. Cela appartient à son archive personnelle et n'entre pas dans le corpus. Elle porte aussi une critique de l'institution ecclésiale contemporaine, réduite ici au seul constat structurel — l'ONT affirme, il ne polémique pas (§10).*
+- *==Ce que la ḥuqqah laisse dehors.== La matière porte une application à la constitution propre de l'auteur et à la communauté qu'il prépare. Cela appartient à son archive personnelle et n'entre pas dans le corpus. Elle porte aussi une critique de l'institution ecclésiale contemporaine, réduite ici au seul constat structurel — l'ONT affirme, il ne polémique pas (§10).*
 
-- *==Relue le 26 septembre 2026==, à la lumière des deux chuqqot insérées en
-  onzième et douzième. ==Rien du fond n'a bougé== : la chuqqah ne rencontre ni le
+- *==Relue le 26 septembre 2026==, à la lumière des deux ḥuqqot insérées en
+  onzième et douzième. ==Rien du fond n'a bougé== : la ḥuqqah ne rencontre ni le
   désordre comme distorsion ni le **shalom** comme restitution. Un seul renvoi a
   été repris — celui qui nommait *savoir-n-est-pas-connaitre* « la onzième »,
   devenue ==la treizième==. ==Le renvoi était juste et il a cessé de l'être sans
-  qu'une ligne de cette chuqqah change== : c'est ce que coûte un renvoi par rang,
+  qu'une ligne de cette ḥuqqah change== : c'est ce que coûte un renvoi par rang,
   et la feuille d'introduction en a tiré sa clause.*
 
-### Ce que la chuqqah engage dans le corpus
+### Ce que la ḥuqqah engage dans le corpus
 
 - *Deutéronome* 18:18 (à écrire) — *je mettrai mes **devarim** dans sa bouche*, la définition fonctionnelle.
 - *Deutéronome* 18:20-22 (à écrire) — le critère de vérification des paroles.
@@ -258,4 +258,4 @@ développées chez chacun, et elle n'a pas de règle pour en juger.
 
 ---
 
-*Chuqqah — à valider.*
+*Ḥuqqah — à valider.*

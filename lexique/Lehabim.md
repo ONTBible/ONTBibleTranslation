@@ -22,7 +22,7 @@ Le corpus ne les reprend pas ailleurs. Le **Shem** parle seul, et c'est tout ce 
 
 ## Voir aussi
 
-Sa maison : [[Mitsrayim]] son père, [[Cham]] son grand-père ; ses frères [[Loudim]], [[ʿAnamim]], [[Naftuchim]], [[Patrusim]], [[Kasluchim]].
+Sa maison : [[Mitsrayim]] son père, [[Ḥam]] son grand-père ; ses frères [[Loudim]], [[ʿAnamim]], [[Naftuḥim]], [[Patrusim]], [[Kasluḥim]].
 
 La même couleur dans la lignée : [[Put]], les guerriers.
 

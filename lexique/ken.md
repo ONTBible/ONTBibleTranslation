@@ -34,11 +34,11 @@ Retire *ken* et il ne reste qu'un constat. Garde-le et tu as ==une vérification
 
 ## Un usage voisin
 
-*acharei-khen* — « après cela », littéralement ==après cette façon-là==. Le mot y sert de repère dans le temps plutôt que dans la manière, et le corpus l'emploie pour enchaîner deux scènes.
+*aḥarei-khen* — « après cela », littéralement ==après cette façon-là==. Le mot y sert de repère dans le temps plutôt que dans la manière, et le corpus l'emploie pour enchaîner deux scènes.
 
 ## Formes
 
-ken · khen · acharei-khen
+ken · khen · aḥarei-khen
 
 ## Source
 
