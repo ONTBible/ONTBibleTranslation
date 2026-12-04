@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*sha-CHAT* — deux syllabes, accent sur la dernière.
+*sha-ḤAT* — deux syllabes, accent sur la dernière.
 
 Ce mot porte ==deux sons que le français écrirait tous les deux « ch »==, et c'est le piège. Le *sh* est le « ch » de « chat », fait à l'avant avec la langue. Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle (§2.12). Un mot, deux gestes, deux endroits de la bouche.
 

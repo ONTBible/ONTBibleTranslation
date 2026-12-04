@@ -17,7 +17,7 @@ Les deux consonnes sont fausses. Déplions le mot lettre par lettre —
 - וֹ — le *holam* : un *o* long
 - ךְ — le *khaf* : un frottement contre le palais mou
 
-Soit *cha-NOKH*, deux syllabes, accent sur la seconde.
+Soit *Ḥa-NOKH*, deux syllabes, accent sur la seconde.
 
 Ce qu'il disait remplaçait ==le souffle de gorge par un « ch » de langue==, et
 ==le frottement de palais par une occlusion de luette==. Deux gestes justes, aux
@@ -33,16 +33,16 @@ Ce sont elles qui décident. Les autres suivent.
 
 | lettre | écrit | où ça se produit | comment le faire |
 |---|---|---|---|
-| ח *het* | *ch* | ==le pharynx== | Serrez le fond de la gorge comme pour souffler sur une vitre, et soufflez. Un souffle ==raclé==, sans vibration. |
+| ח *het* | *ḥ* | ==le pharynx== | Serrez le fond de la gorge comme pour souffler sur une vitre, et soufflez. Un souffle ==raclé==, sans vibration. |
 | כ ךְ *khaf* | *kh* | ==le voile du palais== | Bien plus en avant que le het. C'est le *ch* de l'allemand *Bach*, la *jota* espagnole. |
 | ק *qof* | *q* | ==la luette== | Un *k* produit ==tout au fond==. Fermez puis relâchez là où le *k* français ne va pas. |
 | ע *ayin* | *ʿ* | ==le pharynx, avec la voix== | Le même resserrement que le het, ==mais sonore==. Un son plein, un peu étranglé. |
 | א *alef* | *ʾ* | ==la glotte== | Le petit arrêt entre deux voyelles, comme dans « ah ! ah ! » prononcé nettement. |
 
-==Le het et le khaf sont le nœud.== La graphie les sépare — *ch* et *kh* — mais
-l'œil français lit *ch* comme « chat ».
+==Le het et le khaf sont le nœud.== La graphie les sépare — *ḥ* et *kh* — mais
+et l'œil français n'a de repère pour ni l'un ni l'autre.
 
-> ==Dans l'ONT, *ch* ne fait jamais le son de « chat ».== Il fait toujours un
+> ==Dans l'ONT, le *ḥ* n'est jamais le *h* muet du français.== Il fait toujours un
 > souffle de gorge.
 
 Deux exemples où l'on entend la différence dans un seul mot :

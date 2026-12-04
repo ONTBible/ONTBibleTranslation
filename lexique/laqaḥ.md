@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*la-QACH* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*la-QAḤ* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
 Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 

@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*ʾa-CHAR* — deux syllabes, accent sur la seconde.
+*ʾa-ḤAR* — deux syllabes, accent sur la seconde.
 
 - Le demi-anneau initial marque un ==alef== : l'arrêt de glotte, presque
   inaudible. Il note la lettre, non le son (§2.9).

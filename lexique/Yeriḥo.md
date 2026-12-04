@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*Ye-ri-CHO* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*Ye-ri-ḤO* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
 ==Le `ch` n'est pas celui de « chat ».== C'est un ==het== — יְרִיחוֹ — et il se fait au fond de la gorge : serre le pharynx comme pour souffler sur une vitre, et souffle. Un raclement sans voix, tout à l'arrière, là où le français ne va jamais. Le « ch » de « chat » se fait à l'avant, avec la langue et les lèvres : ==c'est le geste inverse==.
 

@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*CHET* — une syllabe.
+*ḤET* — une syllabe.
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
 

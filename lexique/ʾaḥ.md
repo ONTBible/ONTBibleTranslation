@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*ACH* — une seule syllabe.
+*AḤ* — une seule syllabe.
 
 Le *ḥ* est un ==het== (ח), et c'est là que tout se joue pour un francophone :
 serre le fond de la gorge comme pour souffler sur une vitre, puis souffle.

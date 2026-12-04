@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*CHE-sed* — deux syllabes, accent sur la première (exception : la plupart des mots portent l'accent sur la dernière).
+*ḤE-sed* — deux syllabes, accent sur la première (exception : la plupart des mots portent l'accent sur la dernière).
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant de la bouche.
 

@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*CHEN* — une syllabe.
+*ḤEN* — une syllabe.
 
 Le *ḥ* est un ==het== : un souffle raclé au fond de la gorge. ==Jamais le « ch » de « chat »==.
 
