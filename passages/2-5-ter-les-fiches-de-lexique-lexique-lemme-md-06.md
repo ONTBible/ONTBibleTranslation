@@ -1,6 +1,6 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 6. Empreinte de la section : `01bca586c2cd9fd7`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 6. Empreinte de la section : `2f9b9aa5aadf1645`. Régénérer : `python3 knowledge/decouper.py`.*
 
 ==Il ne dispense pas de regarder.== Un taux dit ce qu'une méthode vaut en
 moyenne ; il ne dit pas si ce cas-ci est le mauvais. La forme dérivée se lit
@@ -25,9 +25,9 @@ La section porte quatre choses, et pas davantage :
   produit== et non par son seul symbole. « Serre le fond de la gorge et souffle »
   vaut mieux que « pharyngal sourd », qui ne dit à personne quoi faire de sa
   bouche ;
-- ==la faute probable==, quand elle existe. Un francophone lit `ch` comme
-  « chat » et `q` comme « que » : le dire épargne des années de prononciation
-  fausse, et l'auteur en est le témoin ;
+- ==la faute probable==, quand elle existe. Un francophone lit `ḥ` comme le *h*
+  muet de « l'heure » et `q` comme « que » : le dire épargne des années de
+  prononciation fausse, et l'auteur en est le témoin ;
 - ==rien d'autre==. Ni histoire de la langue, ni variantes régionales : la fiche
   a le reste de sa place pour cela.
 

@@ -998,9 +998,9 @@ La section porte quatre choses, et pas davantage :
   produit== et non par son seul symbole. « Serre le fond de la gorge et souffle »
   vaut mieux que « pharyngal sourd », qui ne dit à personne quoi faire de sa
   bouche ;
-- ==la faute probable==, quand elle existe. Un francophone lit `ch` comme
-  « chat » et `q` comme « que » : le dire épargne des années de prononciation
-  fausse, et l'auteur en est le témoin ;
+- ==la faute probable==, quand elle existe. Un francophone lit `ḥ` comme le *h*
+  muet de « l'heure » et `q` comme « que » : le dire épargne des années de
+  prononciation fausse, et l'auteur en est le témoin ;
 - ==rien d'autre==. Ni histoire de la langue, ni variantes régionales : la fiche
   a le reste de sa place pour cela.
 
@@ -1276,7 +1276,7 @@ relevé de ce qu'il fait déjà, rendu opposable.
 
 | lettre | rendu | exemples du corpus |
 |---|---|---|
-| **ח** *het* | `ch` | **ḥesed**, **ḥokhmah**, **ḥattat**, *ḥoshekh*, *ḥayah* |
+| **ח** *het* | `ḥ` | **ḥesed**, **ḥokhmah**, **ḥattat**, *ḥoshekh*, *ḥayah* |
 | **כ** *kaf* (avec dagesh) | `k` | *kavod*, *kohen*, *kavash* |
 | **כ / ךְ** *khaf* (sans dagesh) | `kh` | cho**kh**mah, choshe**kh**, mela**kh**ah, Chano**kh** |
 | **ק** *qof* | `q` | *qadosh*, *qodesh*, *qara*, *qanah* |
@@ -1287,7 +1287,7 @@ relevé de ce qu'il fait déjà, rendu opposable.
 
 Deux distinctions portent tout le système, et il faut les tenir :
 
-- `ch` et `kh` ne sont **pas** deux graphies du même son — ils rendent deux
+- `ḥ` et `kh` ne sont **pas** deux graphies du même son — ils rendent deux
   lettres différentes, ==le het et le khaf==. Écrire « khata » pour חָטָא mettrait
   à la place du het le signe réservé au khaf ;
 - `k` et `q` séparent de même le ==kaf== du ==qof==, ce qui garde *kohen* (כֹּהֵן)
@@ -1297,7 +1297,7 @@ Deux distinctions portent tout le système, et il faut les tenir :
 2026 — ==et c'est la même règle que celle du tet et du tav ci-dessous==.
 
 Le principe que le tableau applique n'est pas « rendre la lettre » : c'est
-==distinguer ce qui se percuterait==. `ch` et `kh` séparent le het du khaf ;
+==distinguer ce qui se percuterait==. `ḥ` et `kh` séparent le het du khaf ;
 `k` et `q` séparent le kaf du qof. Le pe spirant, lui, ==n'entre en collision
 avec rien== : aucune autre lettre hébraïque ne donne `f`.
 
@@ -1423,7 +1423,7 @@ son propre terrain.
 *Bereshit* 10, finit par un ==he==. אֱלִישָׁ**ע**, le **naviʾ**, finit par un
 ==ayin==. Deux lettres, deux noms, deux personnes. Les rendre tous deux par
 `Elisha` ferait porter une seule graphie à deux **Shemot** distincts — ce que le
-tableau des consonnes refuse déjà pour `ch`/`kh` et `k`/`q`.
+tableau des consonnes refuse déjà pour `ḥ`/`kh` et `k`/`q`.
 
 **L'exception : le he directionnel.** סְפָרָה, en *Genèse* 10:30, n'est pas un
 nom finissant par he — c'est *Sefar* ==plus le ה locatif==, celui qui dit « vers ».
@@ -1440,11 +1440,67 @@ même contrôle : `minchatoh` pour מִנְחָתוֹ, qui finit par un ==vav==,
 est plus lisible qu'une pratique muette== : elle produit une faute qu'on peut
 voir.
 
-#### Le het se rend `ch` partout, finale comprise
+#### Le het s'écrit `ḥ` depuis le 4 décembre 2026 — et avant, `ch`
+
+**Décision de l'auteur.** Le het prend la lettre savante : `ḥ` (U+1E25, le *h*
+avec point souscrit). Il s'écrivait `ch` depuis l'origine du projet.
+
+    avant le 4 décembre 2026     ch        Noach · Chavah · chesed
+    depuis                        ḥ        Noaḥ · Ḥavah · ḥesed
+
+**Trois couches, et elles n'ont pas les mêmes contraintes.** C'est la décision
+du 3 décembre, et elle commande tout le reste :
+
+    le TEXTE que le lecteur lit          ḥ    la lettre savante
+    les DOSSIERS et les URL              h    l'ASCII simple
+    les NOMS DE FICHES                   ḥ    une fiche est une CLÉ de jointure
+
+La troisième ligne a demandé un arbitrage. `slugify` rend `ḥuqqah` pour le texte
+et `huqqah` pour un nom sans point : **un nom de fiche en `h` simple aurait rendu
+la fiche inerte** — le lecteur touche le mot d'or et rien ne s'ouvre. 60 fiches
+sur 440 étaient concernées. Et le repli `ḥ`→`h` dans le pipeline, qui aurait
+sauvé la règle partout, refondait `Haran` (הָרָן, he) sur `Ḥaran` (חָרָן, het) —
+la collision même que la PR #353 de l'app venait de réparer.
+
+**Pourquoi un `h` dans un chemin coûte cher.** `ḥ` se décompose en `h` +
+U+0323 : APFS stocke en NFD, Linux travaille en NFC, et la CI tourne sur Ubuntu.
+Le même nom de fichier devient alors deux chaînes selon la machine. En URL il
+faudrait l'encoder `%E1%B8%A5`, illisible et ambigu.
+
+> **La lettre savante sert l'œil du lecteur ; un chemin sert la machine.**
+
+**Et les relevés datés gardent la graphie de leur époque.** Décision de l'auteur
+du 4 décembre 2026. Quand ce document raconte une passe passée — « `Terah` →
+`Terach`, le 8 septembre » —, il garde `Terach`, parce que c'est ce qui a été
+écrit ce jour-là. Même principe que `sessions/`, où la frappe de l'auteur n'est
+jamais corrigée : ==corriger l'orthographe de ce que quelqu'un a tapé n'est pas
+une correction, c'est une réécriture==. Un journal qui se réécrit ne prouve plus
+rien.
+
+Donc un `ch` rencontré dans ce document n'est pas forcément une faute : il peut
+être ==une citation de l'état d'avant==. Les deux lectures se départagent à la
+date.
+
+**Ce que la passe a coûté, mesuré.** 3483 occurrences, 58 fiches renommées, et
+une fiche *gagnée* en atteignabilité — 388 → 389. Les deux exclusions sont
+déclarées et intactes : le `ch` qui ==nomme== le digramme (159 occurrences) et
+le `Bach` allemand que le §2.12 cite pour le khaf (27).
+
+**Et une limite qui vaut règle.** Les noms propres du *Ḥazon Avraham* n'ont pas
+été convertis, et c'est délibéré : ce livre ne nous parvient qu'en slavon, par
+un grec perdu, et le grec ==n'a aucune pharyngale== — le het et le khaf y tombent
+sur le seul chi quand ils ne disparaissent pas. La distinction que `ḥ` existe
+pour garder a été détruite deux langues en amont. `lexique/Zucheus.md` porte le
+dépliage complet.
+
+> **On ne translittère que ce qu'un témoin porte.** Le §2.9 convertit une lettre,
+> jamais une hypothèse.
+
+#### Le het se rend `ḥ` partout, finale comprise
 
 **Écrit le 8 septembre 2026, parce que la pratique existait sans la règle.**
 
-Le tableau des consonnes donne ח → `ch` sans distinguer la position, et la
+Le tableau des consonnes donne ח → `ḥ` sans distinguer la position, et la
 section sur l'alef pose une exception ==pour la finale==. On pouvait donc croire
 que le het en avait une aussi. ==Il n'en a pas.==
 
@@ -2172,7 +2228,7 @@ unes aux autres. Cette section le dit, et chaque fiche de `lexique/` en porte
 l'application à son mot.
 
 **Le besoin est réel et il vient de l'auteur lui-même** : il prononçait
-`Ḥanokh` ==« cha-no-q »==, c'est-à-dire le `ch` de « chat » et le `kh` d'un
+`Chanokh` ==« cha-no-q »==, c'est-à-dire le `ch` de « chat » et le `kh` d'un
 `q`. Les deux consonnes sont fausses, et ==rien dans la graphie ne l'en
 avertissait==. C'est le défaut normal d'une translittération sans diacritiques :
 elle est faite pour ==remonter à la lettre==, pas pour guider la bouche.
@@ -2184,22 +2240,23 @@ décident, et les autres suivent.
 
 | lettre | ONT | où ça se produit | comment le faire |
 |---|---|---|---|
-| **ח** het | `ch` | ==le pharynx== | Serre le fond de la gorge comme pour souffler sur une vitre, et souffle. C'est ==un souffle raclé==, sans vibration. Le ح arabe. ==Jamais le « ch » de « chat »== — celui-là se fait avec la langue et les lèvres, à l'avant. |
+| **ח** het | `ḥ` | ==le pharynx== | Serre le fond de la gorge comme pour souffler sur une vitre, et souffle. C'est ==un souffle raclé==, sans vibration. Le ح arabe. ==Jamais le « ch » de « chat »== — celui-là se fait avec la langue et les lèvres, à l'avant. |
 | **כ ךְ** khaf | `kh` | ==le voile du palais== | Bien plus en avant que le het. C'est le *ch* de l'allemand *Bach*, la *jota* espagnole. La langue frotte contre le palais mou. |
 | **ק** qof | `q` | ==la luette== | Un `k` produit ==tout au fond==, contre la luette. Ferme puis relâche là où le `k` français ne va pas. |
 | **ע** ayin | *(rien)* | ==le pharynx, avec la voix== | Le même resserrement que le het, ==mais sonore== : les cordes vibrent. Un son plein, un peu étranglé. Il n'a aucun signe dans la graphie ONT hors position médiane. |
 | **א** alef | *(rien)* | ==la glotte== | Le petit arrêt entre deux voyelles quand on dit « ah ! ah ! » en français. En finale, ==il ne se prononce pas== (§2.9). |
 
-==Le het et le khaf sont le nœud==, parce que la graphie les sépare — `ch` et
-`kh` — mais que l'œil français lit `ch` comme « chat ». **La règle à retenir :
-dans l'ONT, `ch` ne fait jamais le son de « chat ».** Il fait toujours un souffle
-de gorge.
+==Le het et le khaf sont le nœud==, parce que la graphie les sépare — `ḥ` et
+`kh` — et que l'œil français n'a de repère pour ni l'un ni l'autre. **La règle à
+retenir : le `ḥ` n'est pas le *h* muet du français**, celui de « l'heure » ou de
+« l'homme ». Il fait toujours un souffle de gorge, et c'est très exactement ce
+que le point sous la lettre existe pour dire.
 
 #### Les consonnes qui ne surprennent pas
 
 `b`, `d`, `g` (toujours dur, comme « gare »), `l`, `m`, `n`, `p`, `t`, `v`, `z`
 se disent comme en français. `s` est toujours sourd — jamais le `z` de « rose ».
-`sh` est le « ch » de « chat » : ==c'est lui qui porte ce son, non le `ch`==.
+`sh` est le « ch » de « chat » : ==c'est lui qui porte ce son, et lui seul==.
 `ts` se dit d'un seul geste, comme dans « tsar ». `r` roule ou racle selon les
 traditions ; ==aucune n'est fautive==.
 
@@ -2220,7 +2277,7 @@ Deux points de plus, qui expliquent des formes du corpus :
   *bereshit* se dit à peu près ==« be-ré-chit »==, avec un premier `e` fugitif ;
 - ==le patach furtif== glisse un `a` avant un het ou un ayin final, pour qu'il
   puisse se prononcer. C'est lui qui fait **ruaḥ** et non « rouh », et c'est la
-  raison pour laquelle le het final s'écrit `ch` (§2.9).
+  raison pour laquelle le het final s'écrit `ḥ` (§2.9).
 
 #### L'accent tonique
 

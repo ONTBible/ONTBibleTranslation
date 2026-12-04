@@ -1,10 +1,10 @@
-# Le het se rend `ch` partout, finale comprise
+# Le het se rend `ḥ` partout, finale comprise
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ch` partout, finale comprise », partie 1. Empreinte de la section : `dd4514eb477f42cd`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ḥ` partout, finale comprise », partie 1. Empreinte de la section : `188bb3794e1ec652`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Écrit le 8 septembre 2026, parce que la pratique existait sans la règle.**
 
-Le tableau des consonnes donne ח → `ch` sans distinguer la position, et la
+Le tableau des consonnes donne ח → `ḥ` sans distinguer la position, et la
 section sur l'alef pose une exception ==pour la finale==. On pouvait donc croire
 que le het en avait une aussi. ==Il n'en a pas.==
 

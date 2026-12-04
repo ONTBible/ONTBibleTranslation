@@ -1,6 +1,6 @@
-# Le het se rend `ch` partout, finale comprise
+# Le het se rend `ḥ` partout, finale comprise
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ch` partout, finale comprise », partie 2. Empreinte de la section : `dd4514eb477f42cd`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ḥ` partout, finale comprise », partie 2. Empreinte de la section : `188bb3794e1ec652`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - ==deux collisions homographes assumées== — `Hevron` devient `Ḥevron`, et
   `hut` (חוּט, le fil) devient `ḥut`. Le contexte les lève, mais elles
