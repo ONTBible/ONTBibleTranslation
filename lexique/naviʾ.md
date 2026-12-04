@@ -16,6 +16,10 @@ C'est pourquoi le vault le tient pour la même réalité que le **shaliaḥ**, l
 
 Et c'est ce qui donne son nom au n° 44 : *Gevurot ha-==Neviʾim==*, les **gevurot** de **YHWH** accomplies ==à travers== ses ==neviʾim==. Non pas les actes des envoyés — le sujet grammatical est celui qui envoie, et l'envoyé est l'instrument. La phrase porte l'ontologie avant qu'on ait rien expliqué.
 
+## Formes
+
+naviʾ · neviʾim · Neviʾim
+
 ## Source
 
 5030 · נָבִיא

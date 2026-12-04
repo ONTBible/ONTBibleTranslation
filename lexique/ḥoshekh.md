@@ -4,11 +4,20 @@
 
 *ḥo-SHEKH* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-Le *ch* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
+Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le *h* muet du français== — « l'heure », « l'homme » : celui-là ne se prononce pas du tout, et c'est la faute que le point sous la lettre existe pour prévenir.
 
-Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
+Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, et lui seul==.
 
 Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allemand *Bach*. ==Ni un *k*, ni un « ch » de « chat »==.
+
+==Ce mot porte les trois à la fois, et c'est pour ça qu'il faut le dire ici== : le français écrirait « ch » pour les trois. L'ONT en écrit trois choses différentes, et c'est toute la raison du point sous la lettre.
+
+    ḥ    חֹ    le pharynx         un souffle raclé, au fond de la gorge
+    sh   שֶׁ    les lèvres          le « ch » de « chat »
+    kh   ךְ     le voile du palais  le *ch* de *Bach*
+
+==Si les trois sonnent pareil dans ta bouche, deux sont faux.==
+
 
 Ferme les yeux dans une pièce que tu connais : tu sais encore où sont les murs. Descends maintenant dans une grotte, éteins, attends. Au bout d'un moment, ce n'est plus une pièce sombre — c'est ==un espace sans bords==. Tu ne sais plus si tu peux tendre le bras.
 

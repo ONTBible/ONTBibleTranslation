@@ -7,7 +7,7 @@
 Le `kh` final est un ==khaf sans dagesh== : la langue frotte contre le palais
 mou, comme le *ch* de l'allemand *Bach* ou la *jota* espagnole. Ce n'est pas le
 souffle de gorge du het — celui-là se fait bien plus bas, dans le pharynx, et
-l'ONT l'écrit `ch`.
+l'ONT l'écrit `ḥ`.
 
 La faute probable est ailleurs, et elle est grave : ==lire `malakh` comme
 `malʾakh`==. Un francophone ne voit pas la différence, et l'hébreu l'écrit par

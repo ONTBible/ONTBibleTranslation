@@ -4,7 +4,7 @@
 
 *Ḥa-NOKH* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-Le *ch* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
+Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le *h* muet du français== — « l'heure », « l'homme » : celui-là ne se prononce pas du tout, et c'est la faute que le point sous la lettre existe pour prévenir.
 
 Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allemand *Bach*. ==Ni un *k*, ni un « ch » de « chat »==.
 
