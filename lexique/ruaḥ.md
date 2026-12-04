@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*ROU-ach* — deux syllabes, accent sur la première.
+*ROU-aḥ* — deux syllabes, accent sur la première.
 
 Le *ou* comme dans « loup ». Le *ch* final est un ==het== : un souffle raclé au fond de la gorge, ==jamais « rouche »==.
 

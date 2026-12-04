@@ -4,7 +4,7 @@
 
 *CHEN* — une syllabe.
 
-Le *ch* est un ==het== : un souffle raclé au fond de la gorge. ==Jamais le « ch » de « chat »==.
+Le *ḥ* est un ==het== : un souffle raclé au fond de la gorge. ==Jamais le « ch » de « chat »==.
 
 ## Ce que le mot dit
 

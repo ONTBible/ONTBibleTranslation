@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*chokh-MAH* — deux syllabes, accent sur la seconde.
+*ḥokh-MAH* — deux syllabes, accent sur la seconde.
 
 Ce mot porte ==les deux lettres que la graphie sépare==, et c'est le meilleur endroit pour les entendre :
 

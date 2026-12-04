@@ -4,7 +4,7 @@
 
 *ACH* — une seule syllabe.
 
-Le *ch* est un ==het== (ח), et c'est là que tout se joue pour un francophone :
+Le *ḥ* est un ==het== (ח), et c'est là que tout se joue pour un francophone :
 serre le fond de la gorge comme pour souffler sur une vitre, puis souffle.
 ==Un souffle raclé, sans vibration.== Ce n'est ==jamais le « ch » de « chat »==,
 qui se fabrique avec la langue et les lèvres, tout à l'avant de la bouche. La

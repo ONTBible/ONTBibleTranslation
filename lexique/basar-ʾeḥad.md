@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*ba-SAR e-CHAD* — deux mots, ==chacun accentué sur sa dernière syllabe==, ce qui
+*ba-SAR e-ḤAD* — deux mots, ==chacun accentué sur sa dernière syllabe==, ce qui
 est la règle générale (§2.12).
 
 Le `s` de *basar* est un ==sin== (שׂ) : un `s` net et sourd, comme dans
