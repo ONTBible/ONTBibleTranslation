@@ -1,6 +1,6 @@
 # La gémination s'écrit quand elle sépare — `yamim` les jours, `yammim` les mers
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La gémination s'écrit quand elle sépare — `yamim` les jours, `yammim` les mers », partie 1. Empreinte de la section : `a83609382808876d`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La gémination s'écrit quand elle sépare — `yamim` les jours, `yammim` les mers », partie 1. Empreinte de la section : `59d46c2446652616`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Décision de l'auteur du 12 septembre 2026.** Le corpus écrivait ==la même
 graphie pour deux mots différents==, et il le faisait ==dans la même parashah== :
@@ -47,5 +47,5 @@ mem — `ʾammah`, `Ben-Ammi`, `Ammon`, `Dammesek`, `meʿammeha` — et hors de 
 
 ==Et la passe de cette nuit en est déjà une application==, faite avant que la
 règle soit écrite : le qof à dagesh fort est passé à `qq` partout, parce que le
-même וַיִּקַּח s'écrivait `vayiqach` dans une parashah et `vayiqqaḥ` dans une
+même וַיִּקַּח s'écrivait `vayiqaḥ` dans une parashah et `vayiqqaḥ` dans une
 autre. La règle ci-dessus ne fait que dire de quoi cette passe était un cas.

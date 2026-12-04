@@ -65,7 +65,7 @@ On écrit parfois « lakach ». C'est deux fautes en un mot : le ==qof== (ק) se
 
 ## Formes
 
-vayiqqaḥ · vayiqach · laqaḥ · vatiqqaḥ · vatiqach · yoqaḥ-na meat-mayim
+vayiqqaḥ · vayiqaḥ · laqaḥ · vatiqqaḥ · vatiqaḥ · yoqaḥ-na meat-mayim
 
 ## Source
 

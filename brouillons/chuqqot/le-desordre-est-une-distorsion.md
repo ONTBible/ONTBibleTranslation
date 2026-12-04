@@ -200,8 +200,8 @@ au lieu de compter 421==.
   mesures et le balisage sont du vault.==*
 
 - *==Une affirmation de la matière est corrigée ici plutôt que reprise.== Elle
-  pose que *vayanach* de *Shemot* 20:11 est ==« le même verbe »== que
-  *vayannichehu* de *Bereshit* 2:15. ==Le témoin compte deux lemmes== : `5117`
+  pose que *vayanaḥ* de *Shemot* 20:11 est ==« le même verbe »== que
+  *vayanniḥehu* de *Bereshit* 2:15. ==Le témoin compte deux lemmes== : `5117`
   pour l'un, `3240` pour l'autre. La parenté de racine est réelle et l'intuition
   tient — se poser, être posé —, mais le §2.5 ter pose que ==l'ONT sépare
   partout où le témoin sépare==. La ḥuqqah ne dit donc que ce que le témoin

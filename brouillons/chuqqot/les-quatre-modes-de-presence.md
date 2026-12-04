@@ -177,7 +177,7 @@ et deux modes d'action==.
 
 Et le *Shema* le confirme par un seul mot. Il ne dit pas *yaḥid* (*yaḥid* /
 יָחִיד), qui serait l'unité qui ==exclut== — un et pas deux. Il dit **ʾeḥad**,
-qui est le mot de *basar echad* en *Genèse* 2:24, là où deux deviennent une
+qui est le mot de *basar eḥad* en *Genèse* 2:24, là où deux deviennent une
 seul **basar**. C'est ==l'unité qui compose==.
 
 Prends l'image d'un fleuve unique dont les eaux coulent en plusieurs canaux : les
@@ -270,7 +270,7 @@ ne se déduit pas de ce qui précède. ==Elle se constate.==
 
 - *==Ce que la strate I doit à une vision, et qui n'est pas dans le corpus.== L'énoncé n'est pas chez l'auteur une déduction : il renvoie à ce qu'il a vu — *« celui que j'ai vu sans voir dans la chambre d'**ʾAdonai** »*. Le texte de cette vision vit dans son archive personnelle, et la présente ḥuqqah ne le cite pas. ==À trancher par l'auteur== : renvoyer, citer, ou laisser entièrement hors du corpus.*
 
-- *==Le **kli** a été déclaré le 8 septembre 2026==, et la ḥuqqah le nomme désormais. Il portait tout l'énoncé sans y paraître une seule fois — les quatre supports, la matière de *Genèse* 1:2 qui n'en est pas encore un, et l'invariant de l'**ʿolam** lui-même. Entrée au §2.5, fiche *lexique/kli.md*, locus définitif réservé aux **kelim** du Mishkan (*Shemot* 25-31). *basar*, *qahal* et *echad* avaient suivi le même chemin quelques jours plus tôt.*
+- *==Le **kli** a été déclaré le 8 septembre 2026==, et la ḥuqqah le nomme désormais. Il portait tout l'énoncé sans y paraître une seule fois — les quatre supports, la matière de *Genèse* 1:2 qui n'en est pas encore un, et l'invariant de l'**ʿolam** lui-même. Entrée au §2.5, fiche *lexique/kli.md*, locus définitif réservé aux **kelim** du Mishkan (*Shemot* 25-31). *basar*, *qahal* et *eḥad* avaient suivi le même chemin quelques jours plus tôt.*
 
 - *==Un terme travaille encore sans être déclaré== : *raḥaf*, le verbe de la couvaison en *Genèse* 1:2 et de l'aigle en *Deutéronome* 32:11. ==À trancher par l'auteur== : la règle des termes chargés lui réserve toute déclaration neuve.*
 
@@ -281,7 +281,7 @@ ne se déduit pas de ce qui précède. ==Elle se constate.==
 ### Ce que la ḥuqqah engage dans le corpus
 
 - *Genèse* 1:2 (verrouillé) — la **Ruaḥ** qui plane sur les eaux, lue comme un geste de couvaison et non de souffle.
-- *Genèse* 2:24 (brouillon) — *basar echad*, d'où se lit l'unité composée du *Shema*.
+- *Genèse* 2:24 (brouillon) — *basar eḥad*, d'où se lit l'unité composée du *Shema*.
 - *Shemot* 3 (à écrire, §7) — le buisson, et le Nom. La strate II s'y appuie.
 - *Exode* 33:20-23 (à écrire) — la face qu'on ne peut voir, et le dos qu'on voit.
 - *Deutéronome* 32:11 (à écrire) — l'aigle sur ses petits, qui donne le verbe de *Genèse* 1:2.

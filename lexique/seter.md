@@ -58,7 +58,7 @@ Deux scènes pour finir, et elles se répondent.
 
 Un **naviʾ** debout devant un roi : *ʾatah ʿasita vasater* (אַתָּה עָשִׂיתָ בַסָּתֶר) — « toi, tu as fait cela ==à couvert== » — et moi, dit **YHWH**, je ferai cette chose devant tout le peuple et *neged hashamesh* (וְנֶגֶד הַשָּׁמֶשׁ), ==devant le soleil== (*2 Samuel* 12:12). Le **seter** n'est pas puni : il est ==retourné==. Ce qui fut fait sans témoin sera refait avec le plus grand témoin qu'il y ait.
 
-Et la table de la femme insensée : *velechem setarim yinʿam* (וְלֶחֶם סְתָרִים יִנְעָם), « et le pain des couverts est doux » (*Proverbes* 9:17). ==Le pluriel tranche la question== : des endroits, au pluriel, jamais des savoirs. On ne met pas des secrets au pluriel dans une assiette.
+Et la table de la femme insensée : *veleḥem setarim yinʿam* (וְלֶחֶם סְתָרִים יִנְעָם), « et le pain des couverts est doux » (*Proverbes* 9:17). ==Le pluriel tranche la question== : des endroits, au pluriel, jamais des savoirs. On ne met pas des secrets au pluriel dans une assiette.
 
 ## Ce que le grec en a fait, et ce que ça nous a coûté
 

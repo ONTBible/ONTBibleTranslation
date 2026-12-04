@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 1. Empreinte de la section : `f942e2c89aeea3eb`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 1. Empreinte de la section : `119c1ba17a026d59`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Règle absolue :** Tout terme intraduisible doit être entouré de `**...**` dans les fichiers .md. Ces marqueurs permettent à Affinity Publisher de détecter automatiquement ces termes et d'appliquer le style typographique "Transliteration" lors du copier-coller.
 

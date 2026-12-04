@@ -36,10 +36,10 @@ prouve qu'ils ne disent pas la même chose.
 
 | | ce que c'est |
 |---|---|
-| *choq* (חֹק) — masculin | ==la prescription ponctuelle==. Un décret, précis, qui vise un cas |
+| *ḥoq* (חֹק) — masculin | ==la prescription ponctuelle==. Un décret, précis, qui vise un cas |
 | **ḥuqqah** (חֻקָּה) — féminin | ==l'ordonnance qui demeure==. Le statut, la disposition permanente |
 
-Un *choq* règle une situation. Une **ḥuqqah** ==définit un régime==.
+Un *ḥoq* règle une situation. Une **ḥuqqah** ==définit un régime==.
 
 Quand un texte les nomme ensemble, il ne se répète pas : il dit ==le détail et
 le cadre==, la règle et ce qui la fonde.

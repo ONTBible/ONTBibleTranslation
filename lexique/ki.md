@@ -44,7 +44,7 @@ pourquoi l'ONT rend le verset par deux verbes et non par un.
 ### La cause — parce que
 
 > *ki ʿasita zoʾt* — « parce que tu as fait cela », dit **YHWH** **ʾElohim** au
-> *nachash*.
+> *naḥash*.
 
 C'est aussi la forme par laquelle le corpus ==attache un **Shem** à son sens==,
 et cela vaut d'être isolé. Le **malʾakh** **YHWH** dit à [[Hagar]] : tu
@@ -59,7 +59,7 @@ est le mot par lequel le texte dit quoi.
 
 ### Le temps — quand
 
-> *vayehi ki hechel ha-ʾadam larov* — « et il advint, quand l'humanité commença
+> *vayehi ki heḥel ha-ʾadam larov* — « et il advint, quand l'humanité commença
 > à se multiplier ».
 >
 > *ki taʿavod ʾet ha-ʾadamah* — « quand tu travailleras le sol », dit **YHWH**

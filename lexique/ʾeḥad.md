@@ -1,4 +1,4 @@
-# echad
+# eḥad
 
 ## Prononciation
 
@@ -14,15 +14,15 @@ chose.
 ==Yaḥid== (יָחִיד) dit ==l'unique==, le seul de son espèce, celui qui n'a
 personne avec lui. C'est le mot pour un fils unique.
 
-==Echad== (*ʾeḥad* / אֶחָד) dit ==l'unité qui se compose==. Ce qui fait un, à
+==Eḥad== (*ʾeḥad* / אֶחָד) dit ==l'unité qui se compose==. Ce qui fait un, à
 partir de plusieurs, sans que les plusieurs cessent d'être.
 
 Retiens la différence sur un exemple que le corpus donne lui-même : un homme et
-une femme deviennent ==un seul **basar**==, *basar ==echad==* (*Genèse* 2:24).
+une femme deviennent ==un seul **basar**==, *basar ==eḥad==* (*Genèse* 2:24).
 Ils ne fusionnent pas en une troisième personne. Ils ne cessent pas d'être deux.
-Et pourtant ce qu'ils font n'est plus divisible. ==C'est ça, echad.==
+Et pourtant ce qu'ils font n'est plus divisible. ==C'est ça, eḥad.==
 
-Un soir et un matin font ==yom echad== (*Genèse* 1:5), le Jour Un. Deux
+Un soir et un matin font ==yom eḥad== (*Genèse* 1:5), le Jour Un. Deux
 choses, un jour.
 
 ## Là où ce mot décide de tout
@@ -30,7 +30,7 @@ choses, un jour.
 Le corpus a une phrase que tout le monde connaît, et le mot qu'elle emploie est
 celui-là :
 
-> Écoute — **YHWH** notre **ʾElohim**, **YHWH** est ==echad==.
+> Écoute — **YHWH** notre **ʾElohim**, **YHWH** est ==eḥad==.
 
 Elle ne dit pas *yaḥid*. ==Elle ne l'a jamais dit.==
 
@@ -50,7 +50,7 @@ détachés du fleuve, qu'on pourrait compter à part. Ils sont ==le mouvement du
 fleuve, arrivé quelque part==.
 
 Compter les canaux pour compter les fleuves, c'est l'erreur qu'*yaḥid*
-empêcherait de commettre — et c'est celle qu'==echad== n'interdit pas de
+empêcherait de commettre — et c'est celle qu'==eḥad== n'interdit pas de
 commettre, mais qu'il rend inutile.
 
 ## Voir aussi

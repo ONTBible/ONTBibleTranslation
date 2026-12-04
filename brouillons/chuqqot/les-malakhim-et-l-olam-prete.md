@@ -107,7 +107,7 @@ sont vrais à la fois==, l'un par la source et l'autre par le mode.
 Le droit hébreu a une formule pour cette structure, et elle vaut bien au-delà du
 droit :
 
-> *shlucho shel adam kemoto* — ==l'envoyé d'un **ʾAdam** est comme lui-même==.
+> *shluḥo shel adam kemoto* — ==l'envoyé d'un **ʾAdam** est comme lui-même==.
 
 Un **shaliaḥ** n'agit pas *à la place de* celui qui l'envoie, comme un
 remplaçant qu'on met là faute de mieux. Il ==est== celui qui l'envoie, pour la

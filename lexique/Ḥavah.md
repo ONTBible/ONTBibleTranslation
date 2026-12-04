@@ -32,7 +32,7 @@ Il relève la seule question que *Bereshit* 3 laisse ouverte en refermant la por
 
 Elle n'y est pas un personnage secondaire. Elle part avec [[Shet]] vers l'orient, jusqu'à la porte du Jardin, chercher le remède. Une **ḥayah** se jette sur son fils et le mord, et c'est elle qui crie contre la bête : ==comment ta bouche s'est-elle ouverte contre celui qu'**ʾElohim** a fait pour le représenter ?== — elle invoque le **tselem**, le mandat de représentant, contre l'animal qui l'attaque.
 
-Et c'est elle qui ==témoigne==. Elle dit comment le *nachash* les a fait sortir de leur trajectoire, comment ils furent dénudés de la **kavod**. Dans un livre qui restitue, la parole qui porte est la sienne.
+Et c'est elle qui ==témoigne==. Elle dit comment le *naḥash* les a fait sortir de leur trajectoire, comment ils furent dénudés de la **kavod**. Dans un livre qui restitue, la parole qui porte est la sienne.
 
 ## Voir aussi
 

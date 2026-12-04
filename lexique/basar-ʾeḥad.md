@@ -10,7 +10,7 @@ Le `s` de *basar* est un ==sin== (שׂ) : un `s` net et sourd, comme dans
 spontanément entre deux voyelles — et le mot « bazar » existe, ce qui n'aide pas.
 Il n'y a aucun `z` dans ce mot.
 
-Le `ch` d'*echad* est un ==het== : serre le fond de la gorge comme pour souffler
+Le `ch` d'*eḥad* est un ==het== : serre le fond de la gorge comme pour souffler
 sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la
 langue à l'avant de la bouche.
 
@@ -130,7 +130,7 @@ deux **kelim** et du seuil, qui part de ce construit.
 
 ## Formes
 
-basar ʾeḥad · basar echad · levasar ʾeḥad · levasar echad
+basar ʾeḥad · basar eḥad · levasar ʾeḥad · levasar eḥad
 
 ## Source
 

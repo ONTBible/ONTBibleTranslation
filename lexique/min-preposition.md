@@ -112,7 +112,7 @@ peut encore la soulever.
 
 Puisque la même préposition sépare, prélève et compare, elle laisse parfois
 ==trois lectures ouvertes==. Le cas le plus visible du corpus est la sentence
-sur le *nachash* :
+sur le *naḥash* :
 
 > *ʾarur ʾatah mi-kol ha-behemah*
 

@@ -87,7 +87,7 @@ C'est pourquoi la **ḥuqqah** n'est pas du même ordre que ses voisines. Le
 témoin les tient séparées et les compte séparément :
 
     mitsvah    181    ce qui est commandé — une directive à exécuter
-    choq       127    la prescription ponctuelle
+    ḥoq       127    la prescription ponctuelle
     mishpat    421    le jugement rendu — une logique qu'on peut exposer
     ḥuqqah    105    ce qui est GRAVÉ — une structure où l'on opère
 
@@ -100,7 +100,7 @@ par-dessus.==
 Le corpus en donne le cas exemplaire, et il le nomme lui-même. *Bemidbar* 19
 s'ouvre sur trois mots :
 
-    זֹאת חֻקַּת הַתּוֹרָה     zot chuqqat ha-Torah
+    זֹאת חֻקַּת הַתּוֹרָה     zot ḥuqqat ha-Torah
 
 *Ceci est la **ḥuqqah** de la *Torah*.* Suit le rite de la vache rousse — un
 rite qui ==purifie ce qui est souillé et souille ceux qui l'accomplissent==. Le
@@ -170,7 +170,7 @@ cœur du français. Le français en a fait le lieu du ressenti ; l'hébreu en fa
 s'attendrit pas : ==il cesse de pouvoir changer d'avis==.
 
 Le sentiment, lui, est ==plus bas==. Quand Yosef revoit ses frères, le
-corpus ne dit pas que son **lev** se serre — il dit que ses *rachamim*, ==les
+corpus ne dit pas que son **lev** se serre — il dit que ses *raḥamim*, ==les
 entrailles==, se sont échauffés, et il sort de la salle pour pleurer.
 
 Donc quand un texte dit que quelque chose s'inscrit sur le **lev**, il ne parle
@@ -316,7 +316,7 @@ trois==. Le témoin emploie *ed* ==soixante-dix fois==, et *edut*, le témoignag
 ==cinquante-neuf==.
 
 Et ces deux mots-là disent plus qu'une procédure. *Edut* est ==aussi le nom des
-tables== : *luchot ha-edut*, les tables du témoignage. ==La même racine nomme
+tables== : *luḥot ha-edut*, les tables du témoignage. ==La même racine nomme
 l'acte de témoigner et la pierre où la chose est inscrite== — parce que
 témoigner, dans ce monde, c'est ==confirmer qu'une inscription est réelle==.
 
@@ -441,7 +441,7 @@ les entendre.
 - *Bereshit* 15:12 (verrouillé) — la seconde *tardemah*, et la **berith** qui se
   passe sans celui qu'elle engage.
 - *Bereshit* 42:7-8 (à écrire) — les deux sens de *nakar* dans un verset.
-- *Bemidbar* 19:2 (à écrire) — *zot chuqqat ha-Torah*, la **ḥuqqah** qui ne
+- *Bemidbar* 19:2 (à écrire) — *zot ḥuqqat ha-Torah*, la **ḥuqqah** qui ne
   s'explique pas.
 - *Devarim* 19:15 (à écrire) — les *edim*, et pourquoi un seul ne suffit pas.
 - *Yirmeyahu* 1:5 et 31:33 (à écrire) — l'antériorité de la **daʿat**, et

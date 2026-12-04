@@ -47,7 +47,7 @@ Sa réponse n'est pas l'annihilation, mais l'*exil* : l'humanité survit — mai
 *Le filtre.* Le critère n'est pas la canonicité mais la *fidélité au réel* : un motif va au corps s'il est ancré dans *Bereshit* ou corroboré par un témoin juif indépendant ; il va aux notes s'il est une trace incertaine ; il est *écarté* s'il décrit un non-réel. Ainsi, retirés du corps :
 - *la montée de l'âme d'Adam aux cieux* — distorsion : l'humain est un **nefesh** incarné, non une *psyché* grecque ; il retourne à la poussière et descend au **Sheʾol** dans l'attente ;
 - *la pénitence méritoire dans les fleuves* et *l'« huile de miséricorde » messianique* — surcouches, retirées.
-- *la « satanologie » — testée motif par motif, non écartée en bloc* : **ha-satan** comme *fonction* (l'accusateur qui se transfigure en lumière) est *admis* au corps, car corroboré par Shaul (2 Co 11:14) ; restent dehors le Satan-nom-propre *dualiste* et l'identification *serpent = Satan* — le serpent reste le *nachash* fonctionnel de *Bereshit* 3.
+- *la « satanologie » — testée motif par motif, non écartée en bloc* : **ha-satan** comme *fonction* (l'accusateur qui se transfigure en lumière) est *admis* au corps, car corroboré par Shaul (2 Co 11:14) ; restent dehors le Satan-nom-propre *dualiste* et l'identification *serpent = Satan* — le serpent reste le *naḥash* fonctionnel de *Bereshit* 3.
 
 *Les trois niveaux et la division du travail.* Niveau 1 (corps, leur voix) : un savoir direct, vécu, simplement dit — les personnages *ne théorisent pas*. Niveau 2 (gloses, notre voix) : c'est là qu'on déploie les termes recouvrés (**kavod**, **Sheʾol**, **nefesh**). Niveau 3 : (translittération / hébreu). *Cette introduction portant le cadre, les gloses du corps restent légères.*
 
@@ -92,4 +92,4 @@ Mais toute résonance n'entre pas au corps. Yohanan reconnaît *après coup* que
 - **merkavah** (*merkavah* / מֶרְכָּבָה) — *intraduisible* : le trône-char de **YHWH** **ʾElohim** vu en vision (Yehezqel, Ez 1) — déjà nommé au CLAUDE.md ; premier emploi en corps de texte ici.
 - [[Mikhaʾel]] — *premier envoyé céleste nommé de l'ONT* : nom propre (sans gras), fonctionnellement un **malʾakh** (non « ange »).
 - *Noms propres* (**ʾAdam**, [[Ḥavah]], [[Shet]], [[Hevel]], [[Qayin]]) — sans gras, niveau 3 + glose à la première occurrence.
-- *Fondations parallèles* : *Bereshit* 2 (Eden-Temple, *Neshamah*, *ish* / *ishah*) et *Bereshit* 3 (le *nachash*, *tov vara*, la nudité, les [[Keruvim]], l'arbre de la Vie).
+- *Fondations parallèles* : *Bereshit* 2 (Eden-Temple, *Neshamah*, *ish* / *ishah*) et *Bereshit* 3 (le *naḥash*, *tov vara*, la nudité, les [[Keruvim]], l'arbre de la Vie).

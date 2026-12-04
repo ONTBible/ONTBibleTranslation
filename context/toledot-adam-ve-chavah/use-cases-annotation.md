@@ -42,7 +42,7 @@
 - **N2** : au besoin.
 
 ### UC3 — Traduit standard *(le défaut)*
-**Membres :** *chata*→dévier, *arur*→frappé de dysfonctionnement, *minḥah*→tribut, *qalal*, *radah*→gouverner, *tselem*→représentant fonctionnel, *avad*→servir…
+**Membres :** *ḥata*→dévier, *arur*→frappé de dysfonctionnement, *minḥah*→tribut, *qalal*, *radah*→gouverner, *tselem*→représentant fonctionnel, *avad*→servir…
 - **N1** : rendu français fixe (glossaire §3).
 - **N3 + N2** : à la **1re occurrence de l'unité**, puis le rendu français nu.
 

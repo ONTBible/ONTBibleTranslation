@@ -45,8 +45,8 @@ Tu vas demander : alors, quand un homme de ce monde-là est bouleversé, qu'est-
 qui bouge en lui ?
 
 Regarde Yosef. Ses frères sont devant lui, et il ne les a pas revus depuis des
-années. Le corpus ne dit pas que son ==lev== se serre. Il dit que ses *rachamim*
-(רַחֲמָיו) ==se sont échauffés== — et *rachamim*, ce sont ==les entrailles==,
+années. Le corpus ne dit pas que son ==lev== se serre. Il dit que ses *raḥamim*
+(רַחֲמָיו) ==se sont échauffés== — et *raḥamim*, ce sont ==les entrailles==,
 le même mot que la matrice. Puis il quitte la salle, cherche une chambre, et
 pleure dedans.
 
@@ -151,7 +151,7 @@ Six occurrences dans le corpus écrit — *Genèse* 6:5, 6:6, 8:21 (deux fois), 
 et 18:5 —, toutes sous la forme courte. ==Le locus n'est pas encore écrit== : le
 §2.5 le fixe à *Shemot* 4-14 et à *Devarim* 6:5, et cette fiche devra être reprise
 quand ils le seront. Le témoin a fourni le reste — *Genèse* 43:30 pour les
-*rachamim*, *Shemot* 14:4-8 pour l'alternance des deux formes, *1 Samuel* 16:7
+*raḥamim*, *Shemot* 14:4-8 pour l'alternance des deux formes, *1 Samuel* 16:7
 pour le regard qui va au ==levav==.
 
 ## Formes

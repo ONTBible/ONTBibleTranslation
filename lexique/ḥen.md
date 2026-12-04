@@ -34,7 +34,7 @@ Quelqu'un s'est penché vers vous. Le texte le note comme il noterait qu'un homm
 
 ## Formes
 
-ḥen · chanan · vayichan · chanun
+ḥen · ḥanan · vayiḥan · ḥanun
 
 ## Source
 

@@ -20,19 +20,19 @@ l'un de l'autre==, avec le même mot et le même suffixe.
 
 *Bereshit* 19. La ville brûle, et le **malʾakh** presse [[Lot]] :
 
-> *ʾal naʾ tabbit ʾacharekha* — ne regarde pas ==derrière toi==.
+> *ʾal naʾ tabbit ʾaḥarekha* — ne regarde pas ==derrière toi==.
 
 *Bereshit* 17. La **berith** est posée, et **ʾElohim** la porte plus loin que
 l'homme qui la reçoit :
 
-> *u-le-zarʿakha ʾacharekha* — et à ta semence ==après toi==.
+> *u-le-zarʿakha ʾaḥarekha* — et à ta semence ==après toi==.
 
-Même forme, *ʾacharekha*. Le français est obligé d'écrire deux mots
+Même forme, *ʾaḥarekha*. Le français est obligé d'écrire deux mots
 différents ; l'hébreu n'en a écrit qu'un.
 
 ## Ce que la formule de la berith dit exactement
 
-Arrêtez-vous sur *zarʿakha ʾacharekha*, parce que c'est là que le mot travaille
+Arrêtez-vous sur *zarʿakha ʾaḥarekha*, parce que c'est là que le mot travaille
 le plus.
 
 Le français « ta semence après toi » se lit comme ==une date== : plus tard, une
@@ -43,7 +43,7 @@ Ce que le texte écrit est ==le mot de la position== — celui-là même qui, de
 unités plus loin, dit à [[Lot]] de ne pas tourner la tête. ==La descendance est
 dite *derrière*.==
 
-Et la formule revient : *ʾaḥareikhem* avec [[Noaḥ]], *ʾacharekha* trois fois
+Et la formule revient : *ʾaḥareikhem* avec [[Noaḥ]], *ʾaḥarekha* trois fois
 avec [[ʾAvraham]]. Ce n'est pas une image isolée, c'est ==la façon dont le
 corpus range les générations==.
 
@@ -58,7 +58,7 @@ temps.
 Vingt-trois des quarante-deux occurrences du corpus écrit sont ==une seule
 formule==, et elle porte deux généalogies entières :
 
-> *vayechi* [N] *ʾacharei holido ʾet* [M] — et [N] vécut, ==après== avoir
+> *vayeḥi* [N] *ʾaḥarei holido ʾet* [M] — et [N] vécut, ==après== avoir
 > engendré [M], tant d'années.
 
 Elle scande *Bereshit* 5, de la première notice jusqu'à [[Noaḥ]], puis
@@ -67,7 +67,7 @@ la vie d'avant le fils de la vie d'après, et c'est cette seconde durée que le
 texte chiffre.
 
 Ce détail a une conséquence, et le §4.1 la nomme : une généalogie ne donne que
-des nombres, et elle est ==faite pour être comptée==. C'est *ʾacharei* qui rend
+des nombres, et elle est ==faite pour être comptée==. C'est *ʾaḥarei* qui rend
 le compte possible, parce que c'est lui qui découpe les vies en deux tranches
 additionnables.
 
@@ -99,12 +99,12 @@ deux récits.
 
 ## Deux formes, et pourquoi la seconde prend des suffixes si bien
 
-*ʾaḥar* est la forme simple — sept occurrences. *ʾacharei* est ==un pluriel à
+*ʾaḥar* est la forme simple — sept occurrences. *ʾaḥarei* est ==un pluriel à
 l'état construit==, littéralement « les arrières de » — vingt-trois.
 
 C'est cette forme-là qui reçoit les suffixes, et c'est normal : un construit
-appelle un complément. *ʾacharav* (ses arrières, donc derrière lui),
-*ʾacharekha*, *ʾaḥareikhem*. Le corpus emploie même *meʾaḥarav* — ==« de
+appelle un complément. *ʾaḥarav* (ses arrières, donc derrière lui),
+*ʾaḥarekha*, *ʾaḥareikhem*. Le corpus emploie même *meʾaḥarav* — ==« de
 derrière lui »== — avec la préposition du départ (voir la fiche de *min*).
 
 ## Voir aussi
@@ -115,7 +115,7 @@ derrière lui »== — avec la préposition du départ (voir la fiche de *min*).
 ## Ce sur quoi cette fiche repose
 
 Les quarante-deux occurrences du corpus écrit, relevées au témoin :
-vingt-trois *ʾacharei*, sept *ʾaḥar*, six *ʾacharekha*, quatre *ʾacharav*, un
+vingt-trois *ʾaḥarei*, sept *ʾaḥar*, six *ʾaḥarekha*, quatre *ʾaḥarav*, un
 *ʾaḥareikhem*, un *meʾaḥarav*. Les généalogies sont dans *Bereshit* 5 et
 *Bereshit* 11, la datation par le **mabbul** dans *Bereshit* 8, *Bereshit* 10
 et *Bereshit* 11, la formule de la **berith** dans *Bereshit* 8 et
@@ -123,8 +123,8 @@ et *Bereshit* 11, la formule de la **berith** dans *Bereshit* 8 et
 
 ## Formes
 
-ʾaḥar · ʾacharei · ʾacharav · ʾacharekha · ʾaḥareikhem · meʾaḥarav ·
-ʾacharei khen · ʾaḥar ha-devarim ha-ʾeleh
+ʾaḥar · ʾaḥarei · ʾaḥarav · ʾaḥarekha · ʾaḥareikhem · meʾaḥarav ·
+ʾaḥarei khen · ʾaḥar ha-devarim ha-ʾeleh
 
 ## Source
 

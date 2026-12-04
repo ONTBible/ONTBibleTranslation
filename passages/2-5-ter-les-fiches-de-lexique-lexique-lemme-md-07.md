@@ -1,6 +1,6 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 7. Empreinte de la section : `2f9b9aa5aadf1645`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 7. Empreinte de la section : `5803392a8d8d0ab2`. Régénérer : `python3 knowledge/decouper.py`.*
 
 | | ce que la fiche doit faire |
 |---|---|

@@ -13,7 +13,7 @@ graphie invite pourtant à cette faute-là, et c'est pourquoi elle est nommée i
 
 Le het est ==en finale, et il se prononce==. L'hébreu va même jusqu'à glisser un
 *a* bref devant lui pour qu'il le puisse — ==le patach furtif==, celui qui fait
-**Ruaḥ** et non « rouh ». On entend donc à peu près *a-ach*, d'un seul souffle
+**Ruaḥ** et non « rouh ». On entend donc à peu près *a-aḥ*, d'un seul souffle
 raclé.
 
 Le demi-anneau initial marque un ==alef== (א) : l'arrêt de glotte, le petit coup
@@ -115,7 +115,7 @@ deux dont l'un est l'oncle de l'autre.
 
 ## Formes
 
-ʾaḥ · ʾaḥiv · ʾaḥi · ʾachikha · ʾaḥim · ʾanshei ʾaḥim
+ʾaḥ · ʾaḥiv · ʾaḥi · ʾaḥikha · ʾaḥim · ʾanshei ʾaḥim
 
 ## Source
 

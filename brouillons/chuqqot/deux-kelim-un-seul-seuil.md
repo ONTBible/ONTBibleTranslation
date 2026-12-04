@@ -501,7 +501,7 @@ ce qui se dérobe==.
 - *Job* 41:7-9 et 41:15-16 (à écrire) — la pièce maîtresse : **ʾeḥad**, **ʾish**, **davaq**, **basar**, **Ruaḥ**, **lev**.
 - *Ésaïe* 41:7 (à écrire) — la soudure que le fondeur déclare **tov**.
 - *Jérémie* 13:1-11 (à écrire) — la ceinture de lin, l'image que **YHWH** donne de l'attache.
-- *Osée* 4:11 (à écrire) — *yiqach lev*, **laqaḥ** employé contre son sens ordinaire.
+- *Osée* 4:11 (à écrire) — *yiqaḥ lev*, **laqaḥ** employé contre son sens ordinaire.
 - *Ruth* 1:14-16 ; 2:8 ; 2:23 (à écrire) — le contre-cas, et l'attache qui en engendre d'autres.
 - *Malachie* 2:14 (à écrire) — *eshet berithekha*, le mariage nommé **berith**.
 - *Daniel* 2:43 (à écrire) — l'araméen qui dit qu'on peut se mêler sans **davaq**.

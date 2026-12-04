@@ -47,7 +47,7 @@ main.
 *ḥazaq*, c'est ==la brèche qu'on rebouche==. Le livre qui en porte le plus est
 *Néhémie* — quarante-deux emplois, et ==trente-cinq dans le seul chapitre 3==.
 Là, le mot ne veut plus dire « être fort » du tout : il veut dire ==réparer sa
-portion de mur==. Un homme après l'autre, on lit « untel *hechezik* » — untel a
+portion de mur==. Un homme après l'autre, on lit « untel *heḥezik* » — untel a
 empoigné, untel a tenu, untel a repris son pan de muraille écroulée. La langue
 a fait de « être fort » le verbe ordinaire de ==la réfection d'une brèche==, et
 elle ne l'a pas fait par hasard.
@@ -78,7 +78,7 @@ retomber, lâcher prise==. Dix versets du corpus font paraître les deux mots
 ensemble, et ils disent tous la même scène : des mains.
 
 *Jérémie* 6:24 — *« nous avons entendu la nouvelle, nos mains ont *rafah* »*.
-*Néhémie* 6:9 — *« maintenant, *chazzeq* mes mains »*. *2 Chroniques* 15:7 —
+*Néhémie* 6:9 — *« maintenant, *ḥazzeq* mes mains »*. *2 Chroniques* 15:7 —
 *« vous, soyez *ḥazaq*, et que vos mains ne *rafah* pas »*. *Proverbes* 4:13 —
 *« tiens ferme à la correction, ne la lâche pas »*.
 
@@ -323,7 +323,7 @@ Retourne au premier *ḥazaq* du corpus. C'est la prise la plus dure de tout
 pas partir, et le tirent hors d'une ville.
 
 Le verset donne le motif de cette prise, et ce n'est pas la dureté. Il dit :
-==dans la *chemlah* de **YHWH** sur lui== — l'épargne, la retenue qui préserve.
+==dans la *ḥemlah* de **YHWH** sur lui== — l'épargne, la retenue qui préserve.
 
 Voilà toute la ḥuqqah dans une ligne de récit. ==La main était ferme parce que
 l'homme était lent. Ce qui tenait la main n'était pas de la fermeté.==

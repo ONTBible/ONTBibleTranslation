@@ -17,14 +17,14 @@ C'est ici que l'hébreu fait quelque chose qu'aucune langue européenne ne fait,
 Le nombre a deux formes :
 
     ḥamesh      חָמֵשׁ       la forme nue
-    chamishah    חֲמִשָּׁה     la forme en -ah
+    ḥamishah    חֲמִשָּׁה     la forme en -ah
 
-En hébreu, une finale ==-ah== est la marque ordinaire du féminin. On attendrait donc que *chamishah* compte des choses féminines et *ḥamesh* des choses masculines. ==C'est exactement l'inverse.==
+En hébreu, une finale ==-ah== est la marque ordinaire du féminin. On attendrait donc que *ḥamishah* compte des choses féminines et *ḥamesh* des choses masculines. ==C'est exactement l'inverse.==
 
 *Bereshit* donne les deux, à quelques pages l'une de l'autre :
 
 - *==ḥamesh== shanim* — cinq ans. *Shanah*, l'année, est ==un nom féminin==, et le nombre est ==nu== ;
-- *==chamishah== ʾanashim* — cinq **ʾanashim**. Le nom est ==masculin==, et le nombre porte ==le -ah==.
+- *==ḥamishah== ʾanashim* — cinq **ʾanashim**. Le nom est ==masculin==, et le nombre porte ==le -ah==.
 
 Croisé, dans les deux sens.
 
@@ -44,11 +44,11 @@ Ce qui est certain, et ce qui sert : ==une forme en -ah devant un nom masculin n
 
 ## L'état construit
 
-*chameshet* — « les cinq de ». C'est la forme que prend *chamishah* quand le nombre s'accroche directement à ce qu'il compte.
+*ḥameshet* — « les cinq de ». C'est la forme que prend *ḥamishah* quand le nombre s'accroche directement à ce qu'il compte.
 
 ## Formes
 
-ḥamesh · chamishah · chameshet
+ḥamesh · ḥamishah · ḥameshet
 
 ## Source
 

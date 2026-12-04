@@ -22,4 +22,4 @@ Voilà pourquoi « le Saint-Esprit » ne peut pas servir ici. La formule frança
 
 C'est cette Ruaḥ qui repose sur le roi promis en *Ésaïe* 11:2, et le passage montre alors ce que « mettre à part » veut dire en acte. Elle y porte six capacités : **ḥokhmah**, **binah**, **ʿetsah**, **gevurah**, **daʿat**, **yirah**. Non pas six dons empilés — ==ce qu'elle fait quand elle repose sur quelqu'un.==
 
-Et le verset suivant les scelle par un jeu de racines que la traduction perd toujours : *vaharicho*, « il respirera », vient de רו״ח. Après les six, le texte revient à son premier mot. Le souffle est au commencement et à la fin.
+Et le verset suivant les scelle par un jeu de racines que la traduction perd toujours : *vahariḥo*, « il respirera », vient de רו״ח. Après les six, le texte revient à son premier mot. Le souffle est au commencement et à la fin.

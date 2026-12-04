@@ -77,7 +77,7 @@ L'hébreu n'a pas de verbe « être » au présent. Dans une phrase sans verbe,
     ki ʿeirom ʾatah         car nu, toi
 
 Ces trois phrases sont dans *Bereshit* 3 et *Bereshit* 4. Ce sont ==les trois
-énoncés qui réorganisent l'existence== du *nachash*, de **l'Être façonné du
+énoncés qui réorganisent l'existence== du *naḥash*, de **l'Être façonné du
 sol** et de [[Qayin]] — et aucun des trois n'a de verbe. Deux mots, posés l'un
 contre l'autre. Voir la fiche de *huʾ*, qui fait la même chose à la troisième
 personne.

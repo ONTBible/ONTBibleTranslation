@@ -138,7 +138,7 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **davaq** | — | — | ✓ |
 | **deveq** | devaqim | — | ✓ |
 | **qahal** | Qahal | — | ✓ |
-| **ʾeḥad** | — | *Genèse* 1:5 (*yom echad*) | ✓ |
+| **ʾeḥad** | — | *Genèse* 1:5 (*yom eḥad*) | ✓ |
 | **kli** | Kli, kelim, kelim | — | ✓ |
 | **ḥuqqah** | Ḥuqqah, ḥuqqot | — | ✓ |
 | **tevel** | — | — | ✓ |

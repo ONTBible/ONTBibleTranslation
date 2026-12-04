@@ -1,6 +1,6 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 2. Empreinte de la section : `2f9b9aa5aadf1645`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 2. Empreinte de la section : `5803392a8d8d0ab2`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Pourquoi dans la fiche, et pas au §2.5.** Le §2.5 est une liste
 d'==intraduisibles== : y déclarer `vayomer` ferait d'`amar` un intraduisible, et

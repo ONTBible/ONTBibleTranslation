@@ -18,7 +18,7 @@ Ouvre *Genèse* 6:11-13 et regarde le mot revenir.
 
     v.11    vatishshaḥet haʾarets          la Terre se ruina
     v.12    vehinneh nishḥatah             et voilà qu'elle s'était ruinée
-    v.12    ki hishchit kol basar           car tout basar avait ruiné sa voie
+    v.12    ki hishḥit kol basar           car tout basar avait ruiné sa voie
     v.13    hineni mashḥitam               me voici les ruinant
 
 Quatre emplois, un seul mot, et ==le passage entier tient dessus==.
@@ -39,11 +39,11 @@ Relève ses seize emplois de *Genèse* 1-19, et regarde où ils tombent :
 
 ==Deux lieux, et aucun autre.== Les eaux, et [[Sedom]]. Ce verbe n'a pas d'autre emploi dans toute cette étendue : le corpus ne s'en sert pas pour un objet cassé, pour une récolte perdue, pour une ville prise à la guerre. Il le réserve à ==ce qui cesse d'être tenable==.
 
-Et c'est par ce mot que la **berith** de *Genèse* 9 est formulée : ce qui est promis n'est pas décrit positivement, c'est ==la non-répétition de ce verbe==. *Loʾ yihyeh ʿod mabbul leshachet haʾarets*.
+Et c'est par ce mot que la **berith** de *Genèse* 9 est formulée : ce qui est promis n'est pas décrit positivement, c'est ==la non-répétition de ce verbe==. *Loʾ yihyeh ʿod mabbul leshaḥet haʾarets*.
 
 ## Ce qu'[[ʾAvraham]] demande
 
-Les quatre emplois de *Genèse* 18 sont dans sa bouche et dans celle de **YHWH** : *hatashchit* — ==ruineras-tu== ? — puis, trois fois, *loʾ ʾashḥit* — ==je ne ruinerai pas==.
+Les quatre emplois de *Genèse* 18 sont dans sa bouche et dans celle de **YHWH** : *hatashḥit* — ==ruineras-tu== ? — puis, trois fois, *loʾ ʾashḥit* — ==je ne ruinerai pas==.
 
 Il faut le remarquer : [[ʾAvraham]] ==reprend le verbe de son interlocuteur== plutôt que d'en proposer un autre. Il ne plaide pas sur un autre terrain, il ne demande pas de la douceur à la place de la ruine. Il discute ==dans les termes mêmes du **mishpat**==, et sa question porte sur le compte, non sur le principe.
 
@@ -53,7 +53,7 @@ Les 16 emplois de *Genèse* 1-19, relevés sur le témoin, avec leur forme gramm
 
 ## Formes
 
-vatishshaḥet haʾaretz · vehinneh nishḥatah · hishchit · mashḥitam · mashchitim ʾanachnu · leshachet · lifnei shaḥet YHWH · loʾ ʾashḥit · hatashchit
+vatishshaḥet haʾaretz · vehinneh nishḥatah · hishḥit · mashḥitam · mashḥitim ʾanaḥnu · leshaḥet · lifnei shaḥet YHWH · loʾ ʾashḥit · hatashḥit
 
 ## Source
 

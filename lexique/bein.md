@@ -135,7 +135,7 @@ roʿei miqneh* [[ʾAvram]] *uvein roʿei miqneh* [[Lot]].
 Et c'est [[ʾAvram]] lui-même qui demande à ce que l'entre-deux reste vide :
 *al na tehi merivah beini uveinekha* — « qu'il n'y ait pas, je te prie, de
 contention entre moi et entre toi ». La suite du verset donne sa raison :
-*ki ʾanashim ʾaḥim ʾanachnu*.
+*ki ʾanashim ʾaḥim ʾanaḥnu*.
 
 Trois unités plus loin, [[Sarai]] emploie la même forme pour le contraire :
 *yishpot* **YHWH** *beini uveinekha* — que **YHWH** juge entre moi et entre

@@ -70,7 +70,7 @@ naissance : elle dit ==l'inauguration d'une chose durable==.
   sous la tente avec du bétail.
 - Youval — *huʾ hayah ʾavi kol tofes kinnor veʿugav* : le père de tous ceux qui
   manient la lyre et la flûte.
-- [[Nimrod]] — *huʾ hechel lihyot **gibbor** ba-ʾaretz* : c'est lui qui
+- [[Nimrod]] — *huʾ heḥel lihyot **gibbor** ba-ʾaretz* : c'est lui qui
   ==inaugura== d'être **gibbor** sur la Terre.
 
 Sans le pronom, ces phrases diraient qu'un homme a eu des descendants. Avec

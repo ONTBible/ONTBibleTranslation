@@ -5661,7 +5661,7 @@ toujours là, et s'apprêtait à écrire que la fusion n'avait rien changé. Ell
 comparé les octets avant :
 
     git ls-tree origin/main   lexique/basar-ʾeḥad.md   la fiche neuve
-    ls lexique/               basar-echad.md            l'ancienne
+    ls lexique/               basar-eḥad.md            l'ancienne
     HEAD local du vault       68c7849                   avant la fusion
 
 ==L'arbre qu'elle lisait n'avait pas tiré.== Elle régénère depuis ce dossier :

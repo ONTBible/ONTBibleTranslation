@@ -71,7 +71,7 @@ Le slavon d'église a été forgé au IXᵉ siècle *pour traduire le grec bibli
 | *sudъ* | κρίσις | מִשְׁפָּט | **mishpat** *(posé en Bereshit 18)* |
 | *prestolъ* | θρόνος | כִּסֵּא | trône |
 | *kolesnica* | ἅρμα | מֶרְכָּבָה | **merkavah** *(posé en Toledot)* |
-| *životnaja* | ζῷα | חַיּוֹת | *chayot* — les vivants de Yehezqel 1 |
+| *životnaja* | ζῷα | חַיּוֹת | *ḥayot* — les vivants de Yehezqel 1 |
 | *kolesa* (pleins d'yeux) | τροχοί | אוֹפַנִּים | *ophanim* |
 | *žrьtva* | θυσία | עֹלָה / זֶבַח | **ʿolah** si elle monte, *zevach* si elle est égorgée — trancher au contexte |
 | *neizrečennyj* | ἄρρητος | — | **voir §D.4 : décision d'auteur** |
@@ -164,7 +164,7 @@ Le quarantième jour de jeûne (ch. 9, 12) est en revanche une **amplification**
 
 ## Motif 4 — Yahoʾel, le malʾakh qui porte le Shem (ch. 10-11)
 
-**Scène :** Avraham s'effondre, sans souffle. La voix envoie un **malʾakh** : *« Va, Yahoʾel, homonyme de la médiation de mon Nom ineffable, et relève cet homme. »* Yahoʾel se présente : il gouverne les *chayot* de la **merkavah**, il retient les Léviathans, il enseigne le chant aux êtres célestes, il est chargé de la menace contre les rebelles. Sa description (ch. 11) : corps de saphir, face de chrysolite, cheveux comme la neige, turban comme l'arc-en-ciel, vêtement de pourpre, sceptre d'or.
+**Scène :** Avraham s'effondre, sans souffle. La voix envoie un **malʾakh** : *« Va, Yahoʾel, homonyme de la médiation de mon Nom ineffable, et relève cet homme. »* Yahoʾel se présente : il gouverne les *ḥayot* de la **merkavah**, il retient les Léviathans, il enseigne le chant aux êtres célestes, il est chargé de la menace contre les rebelles. Sa description (ch. 11) : corps de saphir, face de chrysolite, cheveux comme la neige, turban comme l'arc-en-ciel, vêtement de pourpre, sceptre d'or.
 
 **Triangulation :**
 - ***Shemot* 23:20-21** — « J'envoie un **malʾakh** devant toi… ne te rebelle pas contre lui, car **mon Shem est en lui** ». C'est **le substrat exact**, et il est dans la Torah.
@@ -236,11 +236,11 @@ Noter pour le rendu : c'est une **montée corporelle**, portée, dans un véhicu
 
 ## Motif 9 — La merkavah (ch. 18)
 
-**Scène :** le feu, le trône, les quatre *chayot* à quatre faces et six ailes, qui se menacent l'un l'autre jusqu'à ce que Yahoʾel leur enseigne le chant de la paix ; les **ophanim** pleins d'yeux ; le trône de feu.
+**Scène :** le feu, le trône, les quatre *ḥayot* à quatre faces et six ailes, qui se menacent l'un l'autre jusqu'à ce que Yahoʾel leur enseigne le chant de la paix ; les **ophanim** pleins d'yeux ; le trône de feu.
 
 **Triangulation :** **Yehezqel 1 et 10** — substrat direct et massif. **Daniel 7:9-10** — le trône de flammes, les roues de feu. **Yeshayahu 6:2** — les six ailes. ***Toledot Adam ve-Ḥavah*** (ONT verrouillé) — **merkavah** est **déjà au glossaire ONT**, posée là, définie comme le trône-char contemplé en vision.
 
-**Verdict : NOYAU ANCIEN.** Le vocabulaire est prêt : **merkavah** est acquis, il n'y a rien de neuf à décider. Le trait propre à ce livre — les *chayot* qui **se menacent** mutuellement, et que le chant apaise — n'est attesté nulle part ailleurs : **trace possible**, à garder au corps si le texte le porte, avec signalement en note.
+**Verdict : NOYAU ANCIEN.** Le vocabulaire est prêt : **merkavah** est acquis, il n'y a rien de neuf à décider. Le trait propre à ce livre — les *ḥayot* qui **se menacent** mutuellement, et que le chant apaise — n'est attesté nulle part ailleurs : **trace possible**, à garder au corps si le texte le porte, avec signalement en note.
 
 ---
 
@@ -277,7 +277,7 @@ Ce n'est donc pas un cas de filtrage : c'est un cas d'**extension du §6**. Deux
 **Scène :** dans l'image, Avraham voit l'homme et la femme, de grande taille, enlacés ; derrière l'arbre, une figure ailée — six ailes à droite, six à gauche — tenant une grappe de raisin, qu'elle leur donne à manger. La figure est identifiée : **Azazel**. Avraham demande pourquoi ce pouvoir de corrompre lui a été donné ; réponse : sur ceux qui veulent le **raʿ**, je lui ai donné pouvoir.
 
 **Triangulation :**
-- ***Bereshit* 3** (ONT **verrouillé**) — le *nachash* y est **la plus rusée des bêtes du champ**, traité **fonctionnellement**. C'est une décision prise et verrouillée.
+- ***Bereshit* 3** (ONT **verrouillé**) — le *naḥash* y est **la plus rusée des bêtes du champ**, traité **fonctionnellement**. C'est une décision prise et verrouillée.
 - ***Toledot Adam ve-Ḥavah*, Motif 3** (ONT verrouillé) — verdict explicite : *« Décision structurante : ne pas faire du serpent un Satan dans le corps. »*
 - ***Toledot*, ré-audit par la Berit Hadashah** — la ligne « serpent = **ha-satan** » y est laissée **« à trancher avec l'auteur »**, corroborée par *Maḥazeh Yohanan* 12:9 (« l'antique serpent »), mais en tension avec *Bereshit* 3.
 - **1 *Ḥanokh* 8-10 ; *Vayiqra* 16** — Azazel a son lot, mais **au désert**, et son dossier propre est celui des **ʿirin**, non celui d'Eden.
@@ -293,7 +293,7 @@ Deux éléments de plus, à porter au débat :
 1. **Le détail de la grappe** est isolé, non corroboré ailleurs → **trace**, à tenir en note quoi qu'il advienne de l'identification.
 2. **Les douze ailes** (six et six) sont celles des *serafim* de *Yeshayahu* 6:2 — le texte donne donc à Azazel les attributs d'un être du domaine **haut**, ce qui est cohérent avec le Motif 6 : *celui qui a quitté son lot en portait un*. L'identification, même si elle n'entre pas au corps, dit quelque chose de juste sur la logique du livre.
 
-Ne rien trancher ici. Le corps de *Bereshit* 3 est verrouillé ; si l'auteur maintient sa décision, ce livre rend la scène **telle que le tableau la montre** et la glose renvoie à *Bereshit* 3 sans réécrire le *nachash*.
+Ne rien trancher ici. Le corps de *Bereshit* 3 est verrouillé ; si l'auteur maintient sa décision, ce livre rend la scène **telle que le tableau la montre** et la glose renvoie à *Bereshit* 3 sans réécrire le *naḥash*.
 
 ---
 
@@ -361,7 +361,7 @@ Rendu : **ʿolam** au corps, avec la règle de translittération du construit (�
 | 6 | L'échange des vêtements de **kavod** | fidèle au réel | **corps** — **pièce maîtresse** |
 | 7 | La montée sur l'aile des oiseaux | fidèle au réel | **corps** |
 | 8 | Le chant du **Shem** | fidèle au réel | **corps** — **registre : §D.5** |
-| 9 | La **merkavah** | fidèle au réel | **corps** (*chayot* qui se menacent → trace, note) |
+| 9 | La **merkavah** | fidèle au réel | **corps** (*ḥayot* qui se menacent → trace, note) |
 | 10 | Les sept firmaments | trace possible | **§D.4** — extension du §6, pas un filtrage |
 | 11 | Le tableau et les deux lots | fidèle au réel | **corps** (vigilance *duši* → assignation, jamais préexistence) |
 | 12 | Azazel en Eden | **carrefour** | **§D.3** — *Bereshit* 3 est verrouillé |
@@ -384,7 +384,7 @@ il dit ce qui était en jeu, et une décision sans sa question ne se relit pas.
 | **régime (§E)** | **traduction filtrée**, non reconstruction — la recommandation du filtrage est retenue |
 | **D.1 Yahoʾel** | **nom propre** (UC4) : sans gras, niveau 3 et glose à la première occurrence. Le précédent de Mikhaʾel et Rafaʾel vaut ; un statut d'intraduisible aurait été rétroactif |
 | **D.2 Azazel** | **nom propre**, comme déjà posé dans le *Sefar Gibbaraya* verrouillé. Traitement définitif réservé à son locus légal, *Vayiqra* 16 — précédent **ḥesed** |
-| **D.3 Azazel en Eden** | **rendre la scène telle que le tableau la montre, gloser, ne rien trancher.** *Bereshit* 3 reste verrouillé avec le *nachash* fonctionnel ; §4.11 |
+| **D.3 Azazel en Eden** | **rendre la scène telle que le tableau la montre, gloser, ne rien trancher.** *Bereshit* 3 reste verrouillé avec le *naḥash* fonctionnel ; §4.11 |
 | **D.4 les firmaments** | **la stratification entre, le chiffre n'entre pas** — et le §6 est réécrit. Voir ci-dessous |
 | **D.5 registre poétique** | **prose scandée**, en attendant que le premier *Tehilim* fixe les conventions avec l'auteur (§7) |
 | **D.6 « l'Innommable »** | **restituer YHWH.** La baseline du projet est explicite — *l'ONT est une restitution du corpus hébreu antique, ce n'est pas une traduction* |
@@ -441,7 +441,7 @@ Rien de ce qui suit n'entre au texte sans arbitrage. Classé par poids.
 
 **D.2 — Azazel.** Nom propre (UC4) comme dans *Sefar Gibbaraya*, ou terme chargé promu au glossaire ? Trois éléments pour décider : *(a)* il est **déjà** dans le corpus verrouillé comme nom propre, sans gras — changer de statut serait rétroactif ; *(b)* son locus légal est *Vayiqra* 16, **non traité**, et le §3 réserve ailleurs le traitement définitif à son locus central (précédent : **ḥesed** renvoyé à *Shemot* 34 et *Ruth*) ; *(c)* ici il n'est pas un concept mais **un personnage qui parle**. Recommandation : **maintenir UC4**, et réserver toute promotion à *Vayiqra* 16.
 
-**D.3 — Azazel en Eden (ch. 23).** *Le carrefour.* *Bereshit* 3 est **verrouillé** avec le *nachash* fonctionnel, et *Toledot* a explicitement décidé de ne pas faire du serpent un Satan dans le corps — tout en laissant la question ouverte au ré-audit. Elle revient ici sous une forme **différente et plus lourde** : non plus « le serpent est-il la fonction d'accusation ? » mais « le corrupteur d'Eden est-il **cet être-ci**, du dossier des **ʿirin** ? » — soit la fusion de deux dossiers distincts du corpus. Trois voies : *(a)* rendre le tableau tel qu'il se montre, la glose renvoyant à *Bereshit* 3 sans y toucher ; *(b)* rendre, et ouvrir une note d'apparat sur la tension ; *(c)* traiter la figure sans la nommer. **Ne pas trancher sans l'auteur.**
+**D.3 — Azazel en Eden (ch. 23).** *Le carrefour.* *Bereshit* 3 est **verrouillé** avec le *naḥash* fonctionnel, et *Toledot* a explicitement décidé de ne pas faire du serpent un Satan dans le corps — tout en laissant la question ouverte au ré-audit. Elle revient ici sous une forme **différente et plus lourde** : non plus « le serpent est-il la fonction d'accusation ? » mais « le corrupteur d'Eden est-il **cet être-ci**, du dossier des **ʿirin** ? » — soit la fusion de deux dossiers distincts du corpus. Trois voies : *(a)* rendre le tableau tel qu'il se montre, la glose renvoyant à *Bereshit* 3 sans y toucher ; *(b)* rendre, et ouvrir une note d'apparat sur la tension ; *(c)* traiter la figure sans la nommer. **Ne pas trancher sans l'auteur.**
 
 **D.4 — Les sept firmaments (ch. 19).** Le §6 fixe une cosmologie à quatre niveaux tirée de *Bereshit* 1 et 7:11 ; l'étagement des Cieux est une élaboration du Second Temple, attestée (*Tsavaʾat Lévi*, 2 *Ḥanokh*, 2 Co 12:2) et non contradictoire, mais non prévue. Ce n'est pas un filtrage, c'est une **question de convention** : le §6 s'étend-il, ou ce livre rend-il l'étagement sans le chiffrer ? La question se reposera à 1 *Ḥanokh* (n° 38) — autant la traiter une fois.
 

@@ -94,7 +94,7 @@ phrase qui suit est celle qui la fera donner sa **shifḥah**.
 ==*ʾal naʾ*== — six fois. La défense pressée. [[ʾAvram]] à [[Lot]], aux points
 d'eau : *ʾal naʾ tehi merivah beini uveinekha* — « qu'il n'y ait pas, je te
 prie, de contention entre moi et entre toi ». Suit la raison :
-*ki ʾanashim ʾaḥim ʾanachnu*.
+*ki ʾanashim ʾaḥim ʾanaḥnu*.
 
 ## Une preuve qu'on aurait préféré ne pas avoir
 
@@ -134,7 +134,7 @@ la bouche de [[Mosheh]] — cette fiche devra alors être reprise.
 ## Formes
 
 naʾ · nnaʾ · hinneh naʾ · ʾal naʾ · ʾim naʾ · ʾeradah naʾ · sa naʾ · boʾ naʾ ·
-ʾimri naʾ · habbet naʾ · yuqqach naʾ · suru naʾ · ʾotsiʾah naʾ · hipared naʾ ·
+ʾimri naʾ · habbet naʾ · yuqqaḥ naʾ · suru naʾ · ʾotsiʾah naʾ · hipared naʾ ·
 ʾimmaletah naʾ
 
 ## Source

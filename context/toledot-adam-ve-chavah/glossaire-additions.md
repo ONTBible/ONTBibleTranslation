@@ -61,7 +61,7 @@ Le **Sheʾol** complète la cosmologie « en bas » : sous la Terre habitable (*
 ### À ajouter en §3.2 (glossaire — Noms et concepts fondamentaux)
 
 ```
-| הַשָּׂטָן | *ha-satan* | **ha-satan** | Intraduisible. De *satan* (שָׂטָן) : accuser, s'opposer. **Ha-satan** = *l'*accusateur, une **fonction** du Conseil Divin (*Iyov* 1-2 ; *Zekharyah* 3) — non un nom propre : l'article défini « ha- » l'atteste. Non le « Satan » dualiste (dieu rival, principe métaphysique du mal — importation grecque), ni le serpent d'Eden (qui reste le *nachash* fonctionnel de *Bereshit* 3). Sa capacité à se transfigurer en lumière est corroborée par Shaul (2 Co 11:14), qui en tire peut-être de cette tradition même. Retrouvé sous le grec via le mapping Septante ↔ Kenesset (Σατανᾶς/διάβολος → הַשָּׂטָן). Traitement définitif réservé à *Iyov* (§7) ; introduit ici provisoirement. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥavah*. Laissé en hébreu. |
+| הַשָּׂטָן | *ha-satan* | **ha-satan** | Intraduisible. De *satan* (שָׂטָן) : accuser, s'opposer. **Ha-satan** = *l'*accusateur, une **fonction** du Conseil Divin (*Iyov* 1-2 ; *Zekharyah* 3) — non un nom propre : l'article défini « ha- » l'atteste. Non le « Satan » dualiste (dieu rival, principe métaphysique du mal — importation grecque), ni le serpent d'Eden (qui reste le *naḥash* fonctionnel de *Bereshit* 3). Sa capacité à se transfigurer en lumière est corroborée par Shaul (2 Co 11:14), qui en tire peut-être de cette tradition même. Retrouvé sous le grec via le mapping Septante ↔ Kenesset (Σατανᾶς/διάβολος → הַשָּׂטָן). Traitement définitif réservé à *Iyov* (§7) ; introduit ici provisoirement. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥavah*. Laissé en hébreu. |
 ```
 
 ---

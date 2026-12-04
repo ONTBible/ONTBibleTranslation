@@ -108,7 +108,7 @@ homme. Aucun d'eux n'est le verbe du transfert.
 
 Elle ==remplit== — *maleʾ*, les trois scènes ci-dessus. Elle ==se pose== et s'y
 tient — *nuaḥ* (נוּחַ), qui est le verbe de *Ésaïe* 11:2. Elle ==fond sur==
-quelqu'un — *tsalach* (צָלַח), qui dit l'irruption. Elle ==se répand== —
+quelqu'un — *tsalaḥ* (צָלַח), qui dit l'irruption. Elle ==se répand== —
 *shafakh* (שָׁפַךְ), le verbe qu'on emploie pour un liquide qu'on verse sans le
 retenir.
 
@@ -172,17 +172,17 @@ Regarde ce que la même racine donne ailleurs dans la langue.
 
 Il y a d'abord [[Yaʿaqov]], qui prépare ses troupeaux avant de rencontrer son
 frère et ordonne à ses serviteurs : וְרֶוַח תָּשִׂימוּ בֵּין עֵדֶר וּבֵין עֵדֶר —
-« vous mettrez un *revach* (רֶוַח) entre troupeau et troupeau »
+« vous mettrez un *revaḥ* (רֶוַח) entre troupeau et troupeau »
 (*Genèse* 32:17). ==Un intervalle. Un espace laissé vide entre deux choses.==
 
 Il y a ensuite [[Parʿoh]], quand les grenouilles se retirent et qu'il voit
-כִּי הָיְתָה הָרְוָחָה — « qu'il y avait la *revachah* (הָרְוָחָה) »
+כִּי הָיְתָה הָרְוָחָה — « qu'il y avait la *revaḥah* (הָרְוָחָה) »
 (*Exode* 8:11). ==Le répit. Le moment où ce qui pressait desserre, et où l'on
 peut de nouveau respirer.==
 
 Il y a enfin, dans une **parashah** déjà verrouillée, l'odeur qui monte de
 l'**ʿolah** de [[Noaḥ]] : וַיָּרַח יְהוָה אֶת רֵיחַ הַנִּיחֹחַ (*Genèse* 8:21).
-Le *reyach* (רֵיחַ), ==l'odeur== — ce qui traverse un espace vide pour
+Le *reyaḥ* (רֵיחַ), ==l'odeur== — ce qui traverse un espace vide pour
 atteindre celui qui respire, et qui n'existe pas sans cet espace.
 
 Aucun de ces mots ne parle d'une matière. ==Tous parlent d'un écart qui se
@@ -327,7 +327,7 @@ lui==.
 Le corpus connaît ce registre, et il en parle deux fois. Une fois comme d'une
 sanction : כִּי בְּלַעֲגֵי שָׂפָה וּבְלָשׁוֹן אַחֶרֶת יְדַבֵּר אֶל הָעָם הַזֶּה —
 « car c'est par des *laʿagei safah* — des ==lèvres qui bredouillent== — et par
-une *lashon acheret* — ==une autre langue== — qu'il parlera à ce peuple »
+une *lashon aḥeret* — ==une autre langue== — qu'il parlera à ce peuple »
 (*Ésaïe* 28:11), à des gens qui ont refusé la parole claire. Et une fois comme
 d'une promesse : אֶהְפֹּךְ אֶל עַמִּים שָׂפָה בְרוּרָה — « je retournerai vers
 les peuples une *safah berurah*, ==une lèvre clarifiée== » (*Sophonie* 3:9).
@@ -343,16 +343,16 @@ Reste la question qui a fait naître la matière de cette ḥuqqah, et il faut y
 répondre ==depuis l'intérieur du corpus==, non avec des mots venus d'ailleurs.
 
 ==Tiens-toi dans la cour de [[Parʿoh]].== Il y a là des hommes de métier, les
-*chartumim* de [[Mitsrayim]] (*ḥartumei Mitsrayim* / חַרְטֻמֵּי מִצְרַיִם),
+*ḥartumim* de [[Mitsrayim]] (*ḥartumei Mitsrayim* / חַרְטֻמֵּי מִצְרַיִם),
 qui savent faire ce que fait
 [[Mosheh]]. Trois fois ils refont le signe — le bâton, le sang, les grenouilles
 —, et trois fois le texte emploie la même phrase : *vayaʿasu khen hachartumim
-belateihem*, ==et les *chartumim* firent de même par leurs procédés==. À la
+belateihem*, ==et les *ḥartumim* firent de même par leurs procédés==. À la
 quatrième, la phrase revient encore, et elle ne finit pas pareil :
 
 וַיַּעֲשׂוּ כֵן הַחַרְטֻמִּים בְּלָטֵיהֶם לְהוֹצִיא אֶת הַכִּנִּים וְלֹא יָכֹלוּ
 
-et les *chartumim* firent de même par leurs procédés pour faire sortir la
+et les *ḥartumim* firent de même par leurs procédés pour faire sortir la
 vermine, ==et ils ne purent pas== (*veloʾ yakholu* / וְלֹא יָכֹלוּ) —
 (*Exode* 8:14)
 
@@ -369,7 +369,7 @@ pas comme une méthode et ne se perd pas comme un tour de main.
 
 Le corpus scelle la scène d'une manière qu'on n'invente pas : un chapitre plus
 loin, וְלֹא יָכְלוּ הַחַרְטֻמִּים לַעֲמֹד לִפְנֵי מֹשֶׁה מִפְּנֵי הַשְּׁחִין —
-« les *chartumim* ne purent se tenir devant [[Mosheh]] à cause de l'ulcère »
+« les *ḥartumim* ne purent se tenir devant [[Mosheh]] à cause de l'ulcère »
 (*Exode* 9:11). ==Celui qui prétendait manier la chose du dehors est atteint par
 elle dans son **basar**.== Il n'y avait pas de dehors.
 
@@ -382,7 +382,7 @@ Reviens à *Ésaïe* 11:2, et compte ce qui repose :
 וְנָחָה עָלָיו רוּחַ יְהוָה רוּחַ חָכְמָה וּבִינָה רוּחַ עֵצָה וּגְבוּרָה רוּחַ
 דַּעַת וְיִרְאַת יְהוָה
 
-Ce qui se pose — *venachah*, de *nuaḥ*, ==se poser et y demeurer== — est ==une
+Ce qui se pose — *venaḥah*, de *nuaḥ*, ==se poser et y demeurer== — est ==une
 **Ruaḥ**, celle de **YHWH**==. Les trois membres qui suivent ne sont pas trois
 autres ==ruachim== : ce sont ==trois façons de dire la même==, et elles portent
 six capacités appariées deux à deux : **ḥokhmah** et **binah**, **ʿetsah** et
@@ -410,7 +410,7 @@ elles, nommées ensemble, ==pour un seul métier==.
 
 Le verset le scelle par un jeu de racines que toute traduction perd. וַהֲרִיחוֹ
 בְּיִרְאַת יְהוָה — « et il respirera dans la **yirat YHWH** » (*Ésaïe* 11:3) :
-*vaharicho* est bâti sur רו״ח, ==les consonnes mêmes de la **Ruaḥ**==. Les six
+*vahariḥo* est bâti sur רו״ח, ==les consonnes mêmes de la **Ruaḥ**==. Les six
 se referment sur le souffle qui les portait.
 
 ### L'aptitude n'est pas une quantité, et elle n'a pas de garde
@@ -544,11 +544,11 @@ propre ḥuqqah, et il ne se traitera pas en trois paragraphes.
 
 - *==Tout l'hébreu de cette ḥuqqah est extrait par programme== de `sources/he-wlc`, cantillation retirée, *maqqef* rendu par une espace, et normalisé en NFC. Les lemmes ont été relus un à un là où l'argument en dépend : *heʿlim* de *2 Rois* 4:27 porte bien le lemme 5956, ==la racine de l'**ʿolam**== ; *tevunah* d'*Exode* 31:3 porte 8394 et non 998, ==ce n'est donc pas la **binah** mais sa sœur de racine==, et la ḥuqqah le dit ; *safah* porte le même lemme 8193 pour la lèvre, le rivage et la lisière d'une tenture.*
 
-- *==Candidats intraduisibles, à trancher par l'auteur.== ==*safah*== d'abord, et c'est le plus sérieux : le mot tient ensemble la lèvre, le rivage et le bord d'un tissu, et aucun mot français ne porte les trois — « langue » perd le bord, « lèvre » perd la langue. Toute la couche sur [[Bavel]] repose sur cette unité, et elle est écrite ==sans le gras== faute de puce. ==Signalé, non tranché.== Ensuite ==*maleʾ*, *nuaḥ*, *tsalach*, *shafakh*, *lavash*== — les cinq verbes de la rencontre : ils me semblent relever de fiches de `lexique/`, non de puces du §2.5, puisqu'ils se traduisent. ==Aucune de ces cinq fiches n'existe==, et c'est un manque : ce sont les verbes par lesquels le corpus dit la chose entière. Enfin ==*revach* et *reyach*== relèvent de `lexique/ruaḥ.md` au titre des Formes du §2.5 ter, non d'entrées à part — mais la fiche ne les déclare pas encore.*
+- *==Candidats intraduisibles, à trancher par l'auteur.== ==*safah*== d'abord, et c'est le plus sérieux : le mot tient ensemble la lèvre, le rivage et le bord d'un tissu, et aucun mot français ne porte les trois — « langue » perd le bord, « lèvre » perd la langue. Toute la couche sur [[Bavel]] repose sur cette unité, et elle est écrite ==sans le gras== faute de puce. ==Signalé, non tranché.== Ensuite ==*maleʾ*, *nuaḥ*, *tsalaḥ*, *shafakh*, *lavash*== — les cinq verbes de la rencontre : ils me semblent relever de fiches de `lexique/`, non de puces du §2.5, puisqu'ils se traduisent. ==Aucune de ces cinq fiches n'existe==, et c'est un manque : ce sont les verbes par lesquels le corpus dit la chose entière. Enfin ==*revaḥ* et *reyaḥ*== relèvent de `lexique/ruaḥ.md` au titre des Formes du §2.5 ter, non d'entrées à part — mais la fiche ne les déclare pas encore.*
 
 - *==Des Shemot paraissent ici sans marque, faute de fiche== : Betsalel, Gidʿon, Shaul, Yosef, Dotan, Shunem, Eldad, Medad, le Karmel. Neuf en ont une et sont marqués : [[Mosheh]], [[Bavel]], [[Parʿoh]], [[Yaʿaqov]], [[Noaḥ]], [[Mitsrayim]], [[ʾEliyahu]], [[ʾElisha]] et [[Sinai]]. ==Betsalel est le manque qui coûte le plus== : son **Shem** dit « à l'ombre de **ʾEl** », et la fiche `lexique/kli.md` l'attend déjà nommément pour le jour où *Shemot* sera écrit.*
 
-- *==Ce qui a été écarté, et au nom de quelle règle.== La matière raisonne presque entièrement en grec : *logos sophias*, *gnôsis*, *pistis*, *charismata iamatôn*, *energêmata dynameôn*, *diakrisis pneumatôn*, *hermêneia*. Rien de cela n'entre — non par purisme, mais parce que ==chacun de ces mots porte le découpage que la ḥuqqah défait==. Sont tombés avec eux : le mot ==« magie »== et ses trois termes grecs, remplacés par les *chartumim*, que le corpus met en scène lui-même ; le ==« champ ruaḥ »== comme milieu où l'on opérerait, qui refait de la **Ruaḥ** une substance étendue et contredit la racine ; les ==« lois de la nature »== et leur violation, qui n'ont aucun répondant hébreu ; et le ==**shalom** comme intégrité restaurée==, qui est juste mais appellerait son propre traitement. La distinction ==*avoir* / *être*== a été gardée, parce qu'elle n'est pas une catégorie mais un constat de grammaire — c'est la **Ruaḥ** qui revêt Gidʿon, non l'inverse.*
+- *==Ce qui a été écarté, et au nom de quelle règle.== La matière raisonne presque entièrement en grec : *logos sophias*, *gnôsis*, *pistis*, *charismata iamatôn*, *energêmata dynameôn*, *diakrisis pneumatôn*, *hermêneia*. Rien de cela n'entre — non par purisme, mais parce que ==chacun de ces mots porte le découpage que la ḥuqqah défait==. Sont tombés avec eux : le mot ==« magie »== et ses trois termes grecs, remplacés par les *ḥartumim*, que le corpus met en scène lui-même ; le ==« champ ruaḥ »== comme milieu où l'on opérerait, qui refait de la **Ruaḥ** une substance étendue et contredit la racine ; les ==« lois de la nature »== et leur violation, qui n'ont aucun répondant hébreu ; et le ==**shalom** comme intégrité restaurée==, qui est juste mais appellerait son propre traitement. La distinction ==*avoir* / *être*== a été gardée, parce qu'elle n'est pas une catégorie mais un constat de grammaire — c'est la **Ruaḥ** qui revêt Gidʿon, non l'inverse.*
 
 - *==Ce que la ḥuqqah laisse dehors, et qui devrait devenir une ḥuqqah.== Toute la troisième conversation porte sur ==la *safah*== : [[Bavel]] comme démultiplication des bords, les soixante-dix **goyim** de *Bereshit* 10, *Deutéronome* 32:8 et sa variante de Qumrân, la tradition du [[Sinai]] où la voix se divise, *Ésaïe* 28:11, *Sophonie* 3:9, *Joël* 3:1 — 2:28 dans les Bibles qui suivent le latin. Il y a là ==une ḥuqqah entière== — sur l'**ʿolam** du dicible —, et la couche écrite ici n'en retient que ce que l'énoncé exigeait. ==À décider par l'auteur== : je la tiens pour la plus nécessaire des ḥuqqot à venir, et elle ne peut pas être écrite dans celle-ci sans la déséquilibrer.*
 
@@ -571,13 +571,13 @@ propre ḥuqqah, et il ne se traitera pas en trois paragraphes.
 ### Ce que la ḥuqqah engage dans le corpus
 
 - *Genèse* 1:4 (en brouillon) — *vayar ... ki tov*, la grammaire du regard et de la parole.
-- *Genèse* 8:21 (verrouillé) — le *reyach* qui monte, et la racine de la **Ruaḥ** prise du côté de l'odeur.
-- *Genèse* 11:1 (verrouillé) — *safah ʾechat*, le bord unique avant qu'il se démultiplie.
+- *Genèse* 8:21 (verrouillé) — le *reyaḥ* qui monte, et la racine de la **Ruaḥ** prise du côté de l'odeur.
+- *Genèse* 11:1 (verrouillé) — *safah ʾeḥat*, le bord unique avant qu'il se démultiplie.
 - *Genèse* 22:17 (à écrire) — la *safah* de la mer : le rivage, dans le mot de la lèvre.
-- *Genèse* 32:17 (à écrire) — le *revach* entre deux troupeaux, l'intervalle qu'on laisse.
+- *Genèse* 32:17 (à écrire) — le *revaḥ* entre deux troupeaux, l'intervalle qu'on laisse.
 - *Genèse* 41:38 (à écrire) — une **Ruaḥ** d'**ʾElohim** en un **ʾish**, et ce qu'elle lui fait faire.
-- *Exode* 8:11, 8:14-15 (à écrire) — la *revachah*, puis les *chartumim* et le doigt d'**ʾElohim**.
-- *Exode* 9:11 (à écrire) — les *chartumim* atteints dans leur **basar**.
+- *Exode* 8:11, 8:14-15 (à écrire) — la *revaḥah*, puis les *ḥartumim* et le doigt d'**ʾElohim**.
+- *Exode* 9:11 (à écrire) — les *ḥartumim* atteints dans leur **basar**.
 - *Exode* 26:4 (à écrire) — la *safah* de la tenture, la lisière où l'on coud.
 - *Exode* 28:3 (à écrire) — les premiers hommes remplis d'une **Ruaḥ** : des tailleurs.
 - *Exode* 31:1-5 et 35:30-35 (à écrire) — Betsalel, et la **ḥokhmah** qui est un métier.
@@ -593,7 +593,7 @@ propre ḥuqqah, et il ne se traitera pas en trois paragraphes.
 - *Ésaïe* 28:11 et *Sophonie* 3:9 (à écrire) — l'autre *lashon*, et la *safah* clarifiée.
 - *Michée* 3:8 (à écrire) — rempli de **Ruaḥ**, de **mishpat** et de **gevurah**.
 - *Ézéchiel* 36:26-27 (à écrire) — le **lev** de pierre ôté, et ce qu'on met à la place.
-- Les fiches `lexique/kli.md`, `lexique/ruaḥ.md` et `lexique/ʿolam.md` portent déjà des pièces de l'énoncé ; celles de *maleʾ*, *nuaḥ*, *tsalach*, *shafakh* et *lavash* restent à écrire.
+- Les fiches `lexique/kli.md`, `lexique/ruaḥ.md` et `lexique/ʿolam.md` portent déjà des pièces de l'énoncé ; celles de *maleʾ*, *nuaḥ*, *tsalaḥ*, *shafakh* et *lavash* restent à écrire.
 
 ---
 

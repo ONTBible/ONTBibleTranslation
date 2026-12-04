@@ -8,7 +8,7 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 ## Le Shem
 
-(*Beer-laḥai-roi* / בְּאֵר לַחַי רֹאִי). Un nom en trois morceaux : *beʾer*, ==le puits== ; *lachai*, ==du Vivant== ; *roʿi*, ==qui me voit==.
+(*Beer-laḥai-roi* / בְּאֵר לַחַי רֹאִי). Un nom en trois morceaux : *beʾer*, ==le puits== ; *laḥai*, ==du Vivant== ; *roʿi*, ==qui me voit==.
 
 ==Le puits du Vivant qui me voit.==
 
