@@ -1499,6 +1499,92 @@ dépliage complet.
 > **On ne translittère que ce qu'un témoin porte.** Le §2.9 convertit une lettre,
 > jamais une hypothèse.
 
+#### Deux clés pour deux questions — la jointure est stricte, la recherche est tolérante
+
+**Demande de l'auteur du 4 décembre 2026**, et elle complète tout ce qui
+précède : *« je veux que tous les mots qu'on écrit — `ḥawwah`, `ḥawah`,
+`ḥayah`, `davar`, `dabar` — puissent être retrouvés même si ce n'est pas avec
+la lettre que moi j'ai choisie. Si l'user tape un `b` à la place, que le mot
+apparaisse quand même. »*
+
+**Ce n'est pas une exception aux trois passes — c'est leur condition.** Plus la
+graphie est fidèle au témoin, plus elle s'éloigne de ce qu'un lecteur tapera.
+Les deux services sont ==opposés==, et il faut donc ==deux clés== :
+
+    clé de JOINTURE      quelle fiche un mot d'or ouvre        STRICTE
+    clé de RECHERCHE     ce que l'user tape pour trouver       TOLÉRANTE
+
+> **Une clé de recherche peut collider. Une clé de jointure ne peut pas.**
+
+C'est l'invariant, et il tient à ==ce que coûte une collision== : en recherche
+elle rend plusieurs résultats et ==l'user choisit== ; en jointure elle ouvre la
+mauvaise fiche ==en silence==. C'est exactement la faute que la PR #353 de l'app
+a réparée en mettant les lettres savantes à l'abri du slug.
+
+#### Ce que la clé de recherche replie
+
+Tout ce qui peut s'écrire autrement, et dans les deux sens — la graphie
+d'aujourd'hui comme celle d'hier, puisque le lecteur a pu lire l'une ou l'autre :
+
+    ḥ · Ḥ          →  h      et le DIGRAMME ch de l'ancienne graphie aussi
+    kh             →  h      le khaf, qu'un lecteur confondra avec le het
+    w · W          →  v      le vav, et son ancienne graphie
+    ḇ · b          →  v      le bet, ses deux états
+    q              →  k
+    sh · ś · š     →  s
+    ts · ṣ         →  s
+    ʾ · ʿ · ' · ʼ  →  rien   les demi-anneaux et toute apostrophe
+    ww · qq · bb   →  w q b  la gémination s'écrase
+    tout le reste  →  sans diacritique, en minuscules
+
+**Et la recherche cherche DANS la clé, non son égalité.** Mesuré : `chanokh`
+échouait sur `Ḥanokh-qui-marche-avec-Elohim` parce que l'user tape ==un
+préfixe==. Les fiches de **Shemot** portent des noms longs et désambiguïsés ;
+une égalité stricte les rend introuvables.
+
+#### Ce que ça donne, mesuré sur les 440 fiches
+
+    clés de recherche distinctes              435
+    clés qui regroupent plusieurs fiches        5
+
+Et les cinq sont ==exactement les paires que ce document s'est donné du mal à
+séparer== :
+
+    « haran »   →   Haran  ·  Ḥaran        le he et le het
+    « ham »     →   Ham    ·  Ḥam
+    « hayah »   →   ḥayah  ·  hayah
+    « kenan »   →   Kenaʿan ·  Qenan
+    « seva »    →   Sevaʾ  ·  Shevaʾ
+
+==Ce n'est pas un défaut, c'est le service.== Un lecteur qui ne sait pas encore
+que `Haran` le fils et `Ḥaran` la ville sont deux **Shem** ==ne peut pas
+choisir==. La recherche lui rend les deux, et leurs fiches le lui expliquent —
+ce qui est précisément ce que la séparation du 10 septembre 2026 existe pour
+permettre.
+
+**Épreuve de la demande, sur les huit cas de l'auteur :**
+
+    tape « hawah »   → Ḥawwah      tape « dabar »  → davar
+    tape « havah »   → Ḥawwah      tape « tob »    → tov
+    tape « chavah »  → Ḥawwah      tape « anav »   → ʿanaw
+    tape « davar »   → davar       tape « chanokh »→ Ḥanokh-… (par préfixe)
+
+#### Ce que ça demande, et ce n'est pas ce dépôt
+
+Le vault ne cherche pas : il ==écrit==. Cette section est donc ==un contrat
+posé pour les liseuses et le site==, et il leur appartient de le tenir. Ce qu'il
+leur demande :
+
+- ==un champ de recherche replié== par fiche et par terme émis, à côté de la
+  clé de jointure — ==pas à sa place== ;
+- ==une recherche par sous-chaîne== sur ce champ ;
+- et quand plusieurs fiches répondent, ==les montrer toutes== plutôt que d'en
+  choisir une.
+
+==Rien à changer dans le vault==, et c'est voulu : la graphie du corpus ne doit
+jamais être rabaissée pour qu'une recherche fonctionne. ==On replie la requête,
+jamais le texte.==
+
 #### Le `v` est un bet, et le lecteur a le droit de le savoir
 
 **Écrit le 4 décembre 2026, à la demande de l'auteur**, et sa raison commande la
