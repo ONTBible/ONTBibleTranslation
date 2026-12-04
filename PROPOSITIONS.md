@@ -560,7 +560,10 @@ argument structurel — ==Ugarit découvert en 1929, donc toute la discipline pl
 jeune que le domaine public==. La prémisse est vraie, la conclusion est fausse,
 et la faute a la forme qu'il faut connaître : *une explication de pourquoi il
 est inutile de chercher*.
-## #141 · La chaîne de PTNK n'était pas remontée jusqu'au bout
+
+---
+
+## #149 · La chaîne de PTNK n'était pas remontée jusqu'au bout
 
     ouverte le   4 décembre 2026, par les langues sources
     vers         main
