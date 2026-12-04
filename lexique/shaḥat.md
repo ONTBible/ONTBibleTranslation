@@ -17,7 +17,7 @@ Autrement dit, il n'y a pas d'==état== de ruine dans ce mot. Il y a toujours qu
 Ouvre *Genèse* 6:11-13 et regarde le mot revenir.
 
     v.11    vatishshaḥet haʾarets          la Terre se ruina
-    v.12    vehinneh nishḥatah             et voilà qu'elle s'était ruinée
+    v.12    wehinneh nishḥatah             et voilà qu'elle s'était ruinée
     v.12    ki hishḥit kol basar           car tout basar avait ruiné sa voie
     v.13    hineni mashḥitam               me voici les ruinant
 
@@ -53,7 +53,7 @@ Les 16 emplois de *Genèse* 1-19, relevés sur le témoin, avec leur forme gramm
 
 ## Formes
 
-vatishshaḥet haʾaretz · vehinneh nishḥatah · hishḥit · mashḥitam · mashḥitim ʾanaḥnu · leshaḥet · lifnei shaḥet YHWH · loʾ ʾashḥit · hatashḥit
+watishshaḥet haʾaretz · wehinneh nishḥatah · hishḥit · mashḥitam · mashḥitim ʾanaḥnu · leshaḥet · lifnei shaḥet YHWH · loʾ ʾashḥit · hatashḥit
 
 ## Source
 

@@ -24,7 +24,7 @@ Un **Shem** bâti là-dessus dit donc de son porteur qu'il est ==un commencement
 
 Regardez où le texte le pose.
 
-Son père vient d'être chassé de la face de **YHWH**. Le sol lui refuse sa force, il est (*naʿ va-nad* / נָע וָנָד), mouvant et errant, et il s'établit — le mot est déjà un paradoxe — au pays de [[Nod]], l'errance faite pays.
+Son père vient d'être chassé de la face de **YHWH**. Le sol lui refuse sa force, il est (*naʿ wa-nad* / נָע וָנָד), mouvant et errant, et il s'établit — le mot est déjà un paradoxe — au pays de [[Nod]], l'errance faite pays.
 
 Et là, cet homme sans prise ==bâtit une ville==. La première du monde. Puis il lui donne le **Shem** de son fils (*Ḥanokh* / חֲנוֹךְ) : ==Inauguration==.
 

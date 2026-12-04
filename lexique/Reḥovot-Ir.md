@@ -8,7 +8,7 @@
 
 (*Reḥovot-Ir* / רְחֹבֹת עִיר). Littéralement ==les larges rues de la ville== — *rehovot* étant les places, les espaces ouverts où l'on se rassemble.
 
-Ce n'est peut-être pas un nom propre au sens strict : ==peut-être un quartier ou un faubourg de [[Ninveh]]==, désigné par ce qu'il est.
+Ce n'est peut-être pas un nom propre au sens strict : ==peut-être un quartier ou un faubourg de [[Ninweh]]==, désigné par ce qu'il est.
 
 ## Ce que le corpus en fait
 
@@ -20,7 +20,7 @@ Le premier *mamlakhah* du corpus a donc ==des faubourgs==. C'est un détail, et 
 
 ## Voir aussi
 
-Ce qu'il complète : [[Ninveh]], [[Kelaḥ]], dans [[ʾAssur]] — fondées par [[Nimrod]].
+Ce qu'il complète : [[Ninweh]], [[Kelaḥ]], dans [[ʾAssur]] — fondées par [[Nimrod]].
 
 ## Source
 

@@ -1,6 +1,6 @@
 # La gémination s'écrit quand elle sépare — `yamim` les jours, `yammim` les mers
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La gémination s'écrit quand elle sépare — `yamim` les jours, `yammim` les mers », partie 2. Empreinte de la section : `59d46c2446652616`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La gémination s'écrit quand elle sépare — `yamim` les jours, `yammim` les mers », partie 2. Empreinte de la section : `136b42f7291d8e9e`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Le garde-fou, et il décide de presque tout le reste.** ==On écrit la gémination
 qui appartient au mot ; on n'écrit pas celle qu'un article ou une préposition

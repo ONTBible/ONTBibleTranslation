@@ -20,13 +20,13 @@ Voilà pourquoi le corpus ne demande jamais qu'on plaigne un **ʿani**. Il deman
 
 Voici la chose qui tranche, et elle n'est pas un raisonnement : ==elle est dans les manuscrits, et elle se compte==.
 
-Au pluriel, **ʿani** et **ʿanav** ne diffèrent que d'une lettre. *ʿAniyim* s'écrit avec un ==yod==, *ʿanavim* avec un ==vav==. Deux traits verticaux, l'un un peu plus court que l'autre. Et le français en tire deux personnages opposés : d'un côté les pauvres, de l'autre les humbles ; une condition qu'on subit, une vertu qu'on cultive.
+Au pluriel, **ʿani** et **ʿanaw** ne diffèrent que d'une lettre. *ʿAniyim* s'écrit avec un ==yod==, *ʿanawim* avec un ==vav==. Deux traits verticaux, l'un un peu plus court que l'autre. Et le français en tire deux personnages opposés : d'un côté les pauvres, de l'autre les humbles ; une condition qu'on subit, une vertu qu'on cultive.
 
-Or ==en huit endroits du témoin hébreu, ce qui est écrit et ce qui est lu ne sont pas le même mot==. Cinq fois, les consonnes portent *ʿaniyim* et la tradition de lecture dit *ʿanavim* ; ==trois fois, c'est l'inverse==. Le scribe a sous les yeux ==ceux que l'on a courbés==, sa bouche prononce ==ceux qui sont courbés==, et il ne corrige ni l'un ni l'autre : ==il garde les deux==, l'un pour l'œil, l'autre pour la voix.
+Or ==en huit endroits du témoin hébreu, ce qui est écrit et ce qui est lu ne sont pas le même mot==. Cinq fois, les consonnes portent *ʿaniyim* et la tradition de lecture dit *ʿanawim* ; ==trois fois, c'est l'inverse==. Le scribe a sous les yeux ==ceux que l'on a courbés==, sa bouche prononce ==ceux qui sont courbés==, et il ne corrige ni l'un ni l'autre : ==il garde les deux==, l'un pour l'œil, l'autre pour la voix.
 
 Ce n'est pas une inattention qui se répète huit fois. C'est qu'==il n'y avait rien à choisir==. Le dos est dans la même position, et ce qui l'y a mis ne change pas la position. Là où le français doit trancher entre une condition subie et une disposition tenue, ==l'hébreu n'a pas la question==.
 
-Et le cas le plus parlant est celui d'un verset qu'on cite toujours du côté de la vertu : *mieux vaut être bas de **Ruaḥ** avec les **ʿanavim** que partager le butin avec les hautains*. ==Ce verset-là est l'un des huit.== Ses consonnes écrivent *ʿaniyim*, les courbés par la vie ; c'est la lecture qui dit *ʿanavim*. La phrase qu'on emploie pour opposer l'humilité à la pauvreté est écrite, dans le témoin, ==avec le mot de la pauvreté==.
+Et le cas le plus parlant est celui d'un verset qu'on cite toujours du côté de la vertu : *mieux vaut être bas de **Ruaḥ** avec les **ʿanawim** que partager le butin avec les hautains*. ==Ce verset-là est l'un des huit.== Ses consonnes écrivent *ʿaniyim*, les courbés par la vie ; c'est la lecture qui dit *ʿanawim*. La phrase qu'on emploie pour opposer l'humilité à la pauvreté est écrite, dans le témoin, ==avec le mot de la pauvreté==.
 
 ## Ce que le pluriel devient chez les neviʾim
 
@@ -34,7 +34,7 @@ Et le cas le plus parlant est celui d'un verset qu'on cite toujours du côté de
 
 Un **naviʾ** interpelle des chefs : *que vous prend-il d'écraser mon peuple et de ==broyer la face des **ʿaniyim**== ?* Un autre s'en prend à ceux qui rédigent des décrets iniques ==pour ravir le **mishpat** des **ʿaniyim** de mon peuple==, et qui font des veuves leur butin. Le grief n'est pas qu'il y ait des courbés : c'est qu'on se serve de leur position ==pour leur retirer le droit qui leur restait==.
 
-Et quand le même corpus annonce le roi qui vient, il ne dit pas qu'il sera bon : il dit qu'il jugera avec **tsedeq** et ==tranchera avec droiture pour les **ʿanavim** du pays==.
+Et quand le même corpus annonce le roi qui vient, il ne dit pas qu'il sera bon : il dit qu'il jugera avec **tsedeq** et ==tranchera avec droiture pour les **ʿanawim** du pays==.
 
 Le mot a donc fait tout le chemin. Il commence par nommer un homme à la porte de la ville qui vient emprunter ; il finit par nommer ==ceux sur qui se vérifie si un règne tient==.
 

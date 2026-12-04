@@ -48,7 +48,7 @@ elle sait nommer un fils, un père, un fils de frère. Elle ne le fait pas.
 ==Elle dit *ʾaḥim*==, et l'affaire est réglée.
 
 Un chapitre plus loin, la même désignation revient quand [[Lot]] est emmené
-captif : [[ʾAvram]] apprend que ==son frère== (*ʾaḥiv* / אָחִיו) a été pris, et
+captif : [[ʾAvram]] apprend que ==son frère== (*ʾaḥiw* / אָחִיו) a été pris, et
 il arme sa maisonnée dans l'heure. Le mot n'a pas changé de sens en route. Il
 disait déjà, au moment de la querelle, ce qu'il fait maintenant lever trois cent
 dix-huit hommes.
@@ -115,7 +115,7 @@ deux dont l'un est l'oncle de l'autre.
 
 ## Formes
 
-ʾaḥ · ʾaḥiv · ʾaḥi · ʾaḥikha · ʾaḥim · ʾanshei ʾaḥim
+ʾaḥ · ʾaḥiw · ʾaḥi · ʾaḥikha · ʾaḥim · ʾanshei ʾaḥim
 
 ## Source
 

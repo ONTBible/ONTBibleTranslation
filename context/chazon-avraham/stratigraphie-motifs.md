@@ -1,6 +1,6 @@
 # Stratigraphie des motifs — Ḥazon Avraham
 
-**Fonction de ce dossier.** Il est le *moteur* du livre, comme `stratigraphie-motifs.md` l'est pour *Toledot Adam ve-Ḥavah*. Mais son travail est différent, et il faut le dire d'emblée.
+**Fonction de ce dossier.** Il est le *moteur* du livre, comme `stratigraphie-motifs.md` l'est pour *Toledot Adam ve-Ḥawah*. Mais son travail est différent, et il faut le dire d'emblée.
 
 Pour *Toledot*, il fallait **trianguler des motifs épars** : le témoin grec donnait la scène, et l'on cherchait ailleurs si le motif laissait une trace juive indépendante. Pour *Sefar Gibbaraya*, il fallait **recoudre des fragments** araméens lacunaires.
 
@@ -200,7 +200,7 @@ Le quarantième jour de jeûne (ch. 9, 12) est en revanche une **amplification**
 **Scène :** Yahoʾel à Azazel — *« La part d'Avraham est dans les cieux, et la tienne sur la terre. Le vêtement qui était le tien là-haut est mis en réserve pour lui ; et la corruption qui était sur lui passe sur toi. »*
 
 **Triangulation :**
-- ***Toledot Adam ve-Ḥavah*, Motif 1** (ONT verrouillé) — la **kavod** d'Adam perdue, le vêtement de gloire dont on est dévêtu. **Même ontologie, exactement.**
+- ***Toledot Adam ve-Ḥawah*, Motif 1** (ONT verrouillé) — la **kavod** d'Adam perdue, le vêtement de gloire dont on est dévêtu. **Même ontologie, exactement.**
 - **✓ Qumrân, hébreu, verbatim** — *kol kevod Adam*, « toute la **kavod** d'Adam » : **1QS 4:22-23**, **CD 3:20**, **1QHᵃ 4:14-15**. Une **kavod** perdue et **à recouvrer**, attribuée à la communauté fidèle.
 - ***Bereshit* 7-8** (ONT verrouillé) — la logique **kavod** / *qalal* : la pesanteur fonctionnelle qu'on peut alléger sans la vider.
 
@@ -238,7 +238,7 @@ Noter pour le rendu : c'est une **montée corporelle**, portée, dans un véhicu
 
 **Scène :** le feu, le trône, les quatre *ḥayot* à quatre faces et six ailes, qui se menacent l'un l'autre jusqu'à ce que Yahoʾel leur enseigne le chant de la paix ; les **ophanim** pleins d'yeux ; le trône de feu.
 
-**Triangulation :** **Yehezqel 1 et 10** — substrat direct et massif. **Daniel 7:9-10** — le trône de flammes, les roues de feu. **Yeshayahu 6:2** — les six ailes. ***Toledot Adam ve-Ḥavah*** (ONT verrouillé) — **merkavah** est **déjà au glossaire ONT**, posée là, définie comme le trône-char contemplé en vision.
+**Triangulation :** **Yehezqel 1 et 10** — substrat direct et massif. **Daniel 7:9-10** — le trône de flammes, les roues de feu. **Yeshayahu 6:2** — les six ailes. ***Toledot Adam ve-Ḥawah*** (ONT verrouillé) — **merkavah** est **déjà au glossaire ONT**, posée là, définie comme le trône-char contemplé en vision.
 
 **Verdict : NOYAU ANCIEN.** Le vocabulaire est prêt : **merkavah** est acquis, il n'y a rien de neuf à décider. Le trait propre à ce livre — les *ḥayot* qui **se menacent** mutuellement, et que le chant apaise — n'est attesté nulle part ailleurs : **trace possible**, à garder au corps si le texte le porte, avec signalement en note.
 
@@ -278,7 +278,7 @@ Ce n'est donc pas un cas de filtrage : c'est un cas d'**extension du §6**. Deux
 
 **Triangulation :**
 - ***Bereshit* 3** (ONT **verrouillé**) — le *naḥash* y est **la plus rusée des bêtes du champ**, traité **fonctionnellement**. C'est une décision prise et verrouillée.
-- ***Toledot Adam ve-Ḥavah*, Motif 3** (ONT verrouillé) — verdict explicite : *« Décision structurante : ne pas faire du serpent un Satan dans le corps. »*
+- ***Toledot Adam ve-Ḥawah*, Motif 3** (ONT verrouillé) — verdict explicite : *« Décision structurante : ne pas faire du serpent un Satan dans le corps. »*
 - ***Toledot*, ré-audit par la Berit Hadashah** — la ligne « serpent = **ha-satan** » y est laissée **« à trancher avec l'auteur »**, corroborée par *Maḥazeh Yohanan* 12:9 (« l'antique serpent »), mais en tension avec *Bereshit* 3.
 - **1 *Ḥanokh* 8-10 ; *Vayiqra* 16** — Azazel a son lot, mais **au désert**, et son dossier propre est celui des **ʿirin**, non celui d'Eden.
 

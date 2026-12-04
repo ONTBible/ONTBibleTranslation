@@ -26,7 +26,7 @@ Il faut le lire pour ce que c'est : ==être hors de la ligne n'est pas être hor
 
 Sa maison : [[ʿEver]] son père, [[Peleg]] son frère.
 
-Ses fils : [[ʾAlmodad]], [[Shelef]], [[Ḥatsarmavet]], [[Yeraḥ]], [[Hadoram]], [[ʾOusal]], [[Diqlah]], [[ʿOval]], [[ʾAvimaʾel]], [[Shevaʾ]], [[ʾOfir]], [[Ḥavilah]], [[Yovav]].
+Ses fils : [[ʾAlmodad]], [[Shelef]], [[Ḥatsarmawet]], [[Yeraḥ]], [[Hadoram]], [[ʾOusal]], [[Diqlah]], [[ʿOval]], [[ʾAvimaʾel]], [[Shevaʾ]], [[ʾOfir]], [[Ḥawilah]], [[Yovav]].
 
 ## Source
 

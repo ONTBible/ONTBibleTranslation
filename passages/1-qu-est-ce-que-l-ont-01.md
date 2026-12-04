@@ -1,6 +1,6 @@
 # 1. QU'EST-CE QUE L'ONT ?
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 1. QU'EST-CE QUE L'ONT ? », partie 1. Empreinte de la section : `61c35751391bdfab`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 1. QU'EST-CE QUE L'ONT ? », partie 1. Empreinte de la section : `184d273e19b1f8ff`. Régénérer : `python3 knowledge/decouper.py`.*
 
 L'ONT est une traduction et reconstruction françaises du **corpus hébreu et araméen antique** fondées sur **l'ontologie hébraïque antique fonctionnelle**. Elle a été fondée et est dirigée par son auteur — **Shaʾeliel** (שָׁאַל + אֵל : celui qui interroge Elohim jusqu'à ce que le réel rende ce qu'il cache) — en collaboration avec Claude comme co-traducteur. Voir `context/auteur.md`.
 

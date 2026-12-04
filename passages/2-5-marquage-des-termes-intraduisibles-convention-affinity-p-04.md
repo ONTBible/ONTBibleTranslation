@@ -1,9 +1,9 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 4. Empreinte de la section : `119c1ba17a026d59`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 4. Empreinte de la section : `665ab6764b55217e`. Régénérer : `python3 knowledge/decouper.py`.*
 
 ==Passe du 12 septembre 2026== : 45 en forme nue, 29 avec l'article français,
-  15 avec le `ha-`. Le personnage de *Toledot Adam ve-Ḥavah* s'écrivait jusque-là
+  15 avec le `ha-`. Le personnage de *Toledot Adam ve-Ḥawah* s'écrivait jusque-là
   ==nu et sans balise== — le lecteur ne pouvait pas le toucher.
 - `**mabbul**` — terme technique du déluge de Noaḥ, utilisé sans traduction française dans le corps du texte à partir de Bereshit 8
 - `**naḥam**`. Premier emploi *Genèse* 5:29.
@@ -70,18 +70,18 @@
   verrouillé, et elle est reprise.
 - `**tov**` — intraduisible : ce qui est ==pleinement ajusté à sa destination== dans l'ordre cosmique. Non « beau » ni « moralement bien ». Opposé fonctionnel : **raʿ**. Premier emploi *Genèse* 1:4.
 - `**tov meʾod**` — le construit de *Genèse* 1:31, employé ==une seule fois== dans *Bereshit* 1 : non sur une œuvre, mais sur ==le cosmos entier dans sa totalité intégrée==. *Meʾod* n'y est pas un adverbe d'intensité mais la marque de la plénitude atteinte.
-- `**tov varaʿ**` / `**Tov varaʿ**` — le construit de l'arbre (*etz hadaʿat tov varaʿ*, *Genèse* 2:9) : les deux graphies, car il ouvre parfois la phrase. Ce que l'arbre propose n'est pas un contenu de plus mais ==une modalité== — juger l'ordre depuis le dehors au lieu d'y participer. Et le couple est un ==mérisme== (§4.5) : nommer les deux bouts pour dire tout ce sur quoi un verdict peut se prononcer.
+- `**tov waraʿ**` / `**Tov varaʿ**` — le construit de l'arbre (*etz hadaʿat tov waraʿ*, *Genèse* 2:9) : les deux graphies, car il ouvre parfois la phrase. Ce que l'arbre propose n'est pas un contenu de plus mais ==une modalité== — juger l'ordre depuis le dehors au lieu d'y participer. Et le couple est un ==mérisme== (§4.5) : nommer les deux bouts pour dire tout ce sur quoi un verdict peut se prononcer.
   ==Ces deux construits ont leur puce, et il a fallu la leur donner.== Ils vivaient dans celle de **tov**, donc le pipeline les tenait pour des ==formes== de ce lemme — *la première citée est le lemme, les suivantes y retombent*. Leurs fiches, `lexique/tov-meʾod.md` et `lexique/tov-varaʿ.md`, ==n'atteignaient donc aucun lecteur== : toucher le mot ouvrait la fiche de **tov**. Relevé le 12 septembre 2026 par le contrôle « Fiches sans entrée de glossaire », qui les signalait sans que personne n'aille voir pourquoi. Même raison pour `**basar ʾeḥad**`, à qui sa puce a été donnée le même jour.
-- `**raʿ**` / `**raʿat**` / `**raʿim**`. Première apparition de ce lemme (7451 a) *Genèse* 6:5. ==Locus== *Genèse* 2:9 — où le mot paraît sous 7451 b, ==celui du construit== **tov varaʿ**, qui a sa propre fiche.
+- `**raʿ**` / `**raʿat**` / `**raʿim**`. Première apparition de ce lemme (7451 a) *Genèse* 6:5. ==Locus== *Genèse* 2:9 — où le mot paraît sous 7451 b, ==celui du construit== **tov waraʿ**, qui a sa propre fiche.
 - `**ḥataʾ**` — rater sa cible, manquer sa marque. ==Le premier verbe intraduisible de l'ONT== : décision du 25 août 2026, prise en connaissance du précédent qu'elle ouvre. Pendant exact de **raʿ** — **ḥataʾ** est l'acte, **raʿ** est l'état. Première apparition du ==verbe== (2398) *Genèse* 20:6. ==Locus== *Genèse* 4:7 — mais ce verset porte le ==nom== **ḥattat** (2403 b), non le verbe : les deux se répondent et le document les déclare à part.
 - `**ḥattat**` / `**ḥataʾah**` / `**ḥataʾim**` — les formes nominales de **ḥataʾ** : le manquement devenu une chose qu'on peut nommer, et qui en *Genèse* 4:7 se tapit à la porte. Premier emploi *Genèse* 4:7.
 - `**davar**` / `**devarim**` — combiné : "le **davar** de **YHWH**". Premier emploi *Genèse* 11:1.
 - `**ʿirin**` — araméen : les éveillés, les gardiens (עִירִין). Jamais "Veilleurs". Pluriel uniquement dans les textes araméens (*Sefar Gibbaraya*, 1 *Ḥanokh*).
 - `**gibbarayaʾ**` — araméen : les puissants, les démesurés (גבריא). Jamais "géants". Lien lexical avec les **gibborim** de *Genèse* 6:4.
 - `**parashah**` / `**parashiot**` — intraduisible : la division native du texte hébreu (פָּרָשָׁה), faite d'un ==blanc== laissé par le scribe et non d'un numéro. De *parash* (פרש) — rendre distinct. La *petuhah* ouvre sur une ligne neuve, la *setumah* laisse neuf espaces au milieu de la ligne. Attestée dans les rouleaux de la mer Morte, donc ==mille ans avant== les chapitres de Stephen Langton (XIIIᵉ s.), qui sont posés *sur* le texte quand la **parashah** est *dans* le texte. C'est le nom ONT d'une unité — elle se ferme quand une fonction s'accomplit, comme un blanc de scribe. Jamais « chapitre » : voir §2.3.
-- `**basar**` — intraduisible : la chair en tant qu'==existence incarnée, fragile et partagée== (בָּשָׂר). Non « chair » au sens moral que le français a pris — ce n'est ni le contraire de l'esprit ni le siège du désir : c'est ==ce par quoi on est un vivant parmi les vivants==, ce qui meurt et ce qui peut ressusciter. C'est ce qu'un **malʾakh** n'a pas, et c'est pourquoi il ne peut ni mourir ni transformer ce qui meurt. Première apparition *Genèse* 2:21 — *vayisgor basar tachtenah*, où le mot ne dit encore que la chair du corps. ==Locus== *Genèse* 2:23 (*basar mibesari*) : c'est là qu'il porte, et c'est là que la traduction se décide.
+- `**basar**` — intraduisible : la chair en tant qu'==existence incarnée, fragile et partagée== (בָּשָׂר). Non « chair » au sens moral que le français a pris — ce n'est ni le contraire de l'esprit ni le siège du désir : c'est ==ce par quoi on est un vivant parmi les vivants==, ce qui meurt et ce qui peut ressusciter. C'est ce qu'un **malʾakh** n'a pas, et c'est pourquoi il ne peut ni mourir ni transformer ce qui meurt. Première apparition *Genèse* 2:21 — *wayisgor basar tachtenah*, où le mot ne dit encore que la chair du corps. ==Locus== *Genèse* 2:23 (*basar mibesari*) : c'est là qu'il porte, et c'est là que la traduction se décide.
 - `**basar ʾeḥad**` — intraduisible depuis le 12 septembre 2026 : le construit
-  de *Genèse* 2:24 (בָּשָׂר אֶחָד), déclaré à part comme **tov varaʿ** et
+  de *Genèse* 2:24 (בָּשָׂר אֶחָד), déclaré à part comme **tov waraʿ** et
   **tsedaqah umishpat** le sont, et pour la même raison — ==le couple dit ce
   qu'aucun des deux mots ne dit seul==. Non « une seule chair », qui fait du
   couple ==un objet== là où l'hébreu déclare ==une parenté== : « os de mes os et

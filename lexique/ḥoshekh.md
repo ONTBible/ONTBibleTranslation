@@ -23,7 +23,7 @@ Ferme les yeux dans une pièce que tu connais : tu sais encore où sont les murs
 
 C'est cela, le ==ḥoshekh== (*ḥoshekh* / חֹשֶׁךְ). Non pas l'obscurité comme diminution de lumière, mais ==l'impossibilité de distinguer quoi que ce soit== — donc l'impossibilité qu'il y ait des choses, puisque une chose est ce qui a une limite.
 
-Il faut résister à en faire un principe. Notre imaginaire a fait des ténèbres une puissance : le royaume du mal, l'adversaire de la lumière, deux forces qui se disputent le monde. Rien de tel ici. Le ==ḥoshekh== n'est le sujet d'aucun verbe, il ne veut rien, il ne combat pas. Il est ==l'état d'avant la séparation==, exactement comme le *tohu vavohu* et comme le *tehom*, ces eaux sans fond où rien n'a de bord.
+Il faut résister à en faire un principe. Notre imaginaire a fait des ténèbres une puissance : le royaume du mal, l'adversaire de la lumière, deux forces qui se disputent le monde. Rien de tel ici. Le ==ḥoshekh== n'est le sujet d'aucun verbe, il ne veut rien, il ne combat pas. Il est ==l'état d'avant la séparation==, exactement comme le *tohu wavohu* et comme le *tehom*, ces eaux sans fond où rien n'a de bord.
 
 Et le texte ne le supprime pas. C'est le détail qu'on ne remarque jamais : **ʾElohim** ne fait pas disparaître le ==ḥoshekh== — il ==sépare== la **ʾor** d'avec lui, puis il le nomme *nuit*. Ce qui était sans limite reçoit une place et un office. La nuit n'est pas un reste de chaos toléré : c'est du ==ḥoshekh== assigné, devenu la moitié d'une alternance qui fait le temps.
 

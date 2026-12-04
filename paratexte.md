@@ -46,7 +46,7 @@ Ce qui explique pourquoi *Elohim* n'est pas "des dieux" — c'est la totalité d
 - Les *binyanim* (déjà dans CLAUDE.md 3.4 — à développer pour le lecteur grand public)
 - L'état construit (*smikhut*) — deux noms liés sans préposition
 - Le verbe hébreu : accompli/inaccompli comme états fonctionnels, pas comme temps
-- La parole performative (*vayomer*) — la parole qui accomplit ce qu'elle énonce
+- La parole performative (*wayomer*) — la parole qui accomplit ce qu'elle énonce
 - Le mérisme — exprimer la totalité par les deux extrémités
 
 ---

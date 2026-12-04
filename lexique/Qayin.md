@@ -14,7 +14,7 @@ Un troupeau change de main. L'homme qui le reçoit ne l'a pas fabriqué, il ne l
 
 Le verbe ne dit ni l'achat ni la propriété au sens où nous l'entendons. Le français « acquérir » évoque une transaction, un bien qui entre dans un patrimoine ; l'hébreu pense plus large et plus engageant. *Qanah* sert pour le bétail qu'on obtient, pour le champ qu'on reprend, ==et pour ce que **YHWH** fait quand il se constitue un peuple==. Le même verbe dit la main qui se referme sur une chose et la souveraineté qui s'établit sur elle.
 
-C'est pourquoi le corpus l'emploie du haut vers le bas sans changer de mot. **ʾEl ʿElyon** est nommé (*qoneh shamayim vaʾarets* / קֹנֵה שָׁמַיִם וָאָרֶץ) — celui qui a *qanah* les Cieux et la Terre. Non « le propriétaire du ciel », ce qui n'aurait aucun sens dans ce monde : ==celui qui les a fondés et qui en répond==. Fonder et maîtriser sont une seule opération, et l'hébreu n'a pas besoin de deux mots là où le français en exige deux.
+C'est pourquoi le corpus l'emploie du haut vers le bas sans changer de mot. **ʾEl ʿElyon** est nommé (*qoneh shamayim waʾarets* / קֹנֵה שָׁמַיִם וָאָרֶץ) — celui qui a *qanah* les Cieux et la Terre. Non « le propriétaire du ciel », ce qui n'aurait aucun sens dans ce monde : ==celui qui les a fondés et qui en répond==. Fonder et maîtriser sont une seule opération, et l'hébreu n'a pas besoin de deux mots là où le français en exige deux.
 
 Voilà ce qu'un **Shem** bâti sur cette racine met sur les épaules de qui le porte. Il ne dit pas « le possesseur ». Il dit ==celui qui a été obtenu==, ou ==celui par qui l'on obtient== — l'hébreu laisse les deux ouverts, et le texte ne tranche pas.
 
@@ -34,7 +34,7 @@ Et le texte le retourne, méthodiquement.
 
 Il apporte une *minḥah* (*minḥah* / מִנְחָה) — un tribut de vassal — prise du fruit du sol qu'il travaille. Elle n'est pas regardée. Son visage tombe, et **YHWH** lui parle avant qu'il ait rien fait, pour lui dire que la **ḥattat** est tapie à sa porte, qu'elle le désire, ==et que lui doit la ==gouverner====. Le verbe est (*mashal* / מָשַׁל) : régner sur un domaine. On ne lui demande pas de résister à une tentation ; on lui rappelle une charge.
 
-Il ne la tient pas. Et la sentence qui suit défait son **Shem** pièce par pièce : le sol qu'il travaillait ne lui rendra plus sa force, il sera (*naʿ va-nad* / נָע וָנָד) — mouvant et errant. ==Celui dont le nom dit « j'ai obtenu » perd toute prise sur ce qu'il tenait.==
+Il ne la tient pas. Et la sentence qui suit défait son **Shem** pièce par pièce : le sol qu'il travaillait ne lui rendra plus sa force, il sera (*naʿ wa-nad* / נָע וָנָד) — mouvant et errant. ==Celui dont le nom dit « j'ai obtenu » perd toute prise sur ce qu'il tenait.==
 
 Le texte ne moralise nulle part. Il laisse le nom et le destin se contredire, et c'est là tout le commentaire.
 
@@ -52,11 +52,11 @@ Le premier obtenu n'a rien gardé, et tout ce que les hommes tiennent vient de s
 
 ## Voir aussi
 
-Sa maison : [[Ḥavah]] qui le nomme, [[Hevel]] son frère, [[Ḥanokh-fils-de-Qayin]] son fils, et [[Nod]] où il s'établit.
+Sa maison : [[Ḥawah]] qui le nomme, [[Hevel]] son frère, [[Ḥanokh-fils-de-Qayin]] son fils, et [[Nod]] où il s'établit.
 
 Ce que sa lignée donne au monde : [[Yaval]] et la tente, [[Youval]] et la lyre, [[Tuval-Qayin]] et le fer — dont le **Shem** porte encore le sien sept générations plus bas. Elle s'achève sur [[Lamekh-fils-de-Metoushael]].
 
-Ce que son **Shem** touche ailleurs : *qanah* revient pour **ʾEl ʿElyon**, *qoneh shamayim vaʾarets*, en *Bereshit* 14 — le même verbe, du haut vers le bas.
+Ce que son **Shem** touche ailleurs : *qanah* revient pour **ʾEl ʿElyon**, *qoneh shamayim waʾarets*, en *Bereshit* 14 — le même verbe, du haut vers le bas.
 
 ## Source
 

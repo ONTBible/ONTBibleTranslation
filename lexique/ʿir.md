@@ -63,7 +63,7 @@ Le corpus ne dit jamais qu'une *ʿir* est mauvaise. ==Il dit qui a bâti laquell
 et ce qui s'y est fait.== C'est une différence de méthode qu'il faut tenir.
 
 - [[Nimrod]] fonde une suite de villes — [[Bavel]], [[ʾErekh]], [[ʾAkkad]] au
-  pays de [[Shinʿar]], puis [[Ninveh]] et [[Kelaḥ]]. ==Un empire, dans ce
+  pays de [[Shinʿar]], puis [[Ninweh]] et [[Kelaḥ]]. ==Un empire, dans ce
   corpus, se dit comme une liste de villes== : il n'y a pas d'autre mot pour le
   dire.
 - À [[Bavel]], le projet est énoncé en toutes lettres : ==bâtissons-nous une

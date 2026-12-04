@@ -1,4 +1,4 @@
-# Arvadi
+# Arwadi
 
 ## Prononciation
 
@@ -6,7 +6,7 @@
 
 ## Le Shem
 
-(*Arvadi* / הָאַרְוָדִי) — ==Arvad==, île-cité phénicienne au large de la côte syrienne.
+(*Arwadi* / הָאַרְוָדִי) — ==Arvad==, île-cité phénicienne au large de la côte syrienne.
 
 ## Ce que le corpus en fait
 
@@ -18,7 +18,7 @@ Un peuple insulaire fournit donc à la grande cité marchande ==ses bras et sa g
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père ; ses frères [[Tsidon]], [[Ḥet]], [[Yevousi]], [[Emori]], [[Girgashi]], [[Ḥivi]], [[Arqi]], [[Sini]], [[Arvadi]], [[Tsemari]], [[Ḥamati]].
+Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père ; ses frères [[Tsidon]], [[Ḥet]], [[Yevousi]], [[Emori]], [[Girgashi]], [[Ḥiwi]], [[Arqi]], [[Sini]], [[Arwadi]], [[Tsemari]], [[Ḥamati]].
 
 ## Source
 

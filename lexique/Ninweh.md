@@ -1,4 +1,4 @@
-# Ninveh
+# Ninweh
 
 ## Prononciation
 
@@ -10,7 +10,7 @@ La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » 
 
 ## Le Shem
 
-(*Ninveh* / נִינְוֵה) — la grande ville d'Assur, sur le Tigre. Le corpus la fait fonder par [[Nimrod]], qui ==sort de [[Shinʿar]] vers Assur== pour la bâtir.
+(*Ninweh* / נִינְוֵה) — la grande ville d'Assur, sur le Tigre. Le corpus la fait fonder par [[Nimrod]], qui ==sort de [[Shinʿar]] vers Assur== pour la bâtir.
 
 ## La ville qu'on ne veut pas sauver
 
@@ -22,11 +22,11 @@ Et quand il finit par parler, ==la ville se retourne==. Le roi descend de son tr
 
 Yonah en est ==furieux==. Il dit qu'il le savait, que c'est pour cela qu'il avait fui : parce qu'il connaissait **YHWH** comme lent à la colère et grand en **ḥesed**.
 
-Le livre se termine sur une question sans réponse — ==et moi, je n'aurais pas pitié de Ninveh, cette grande ville ?==
+Le livre se termine sur une question sans réponse — ==et moi, je n'aurais pas pitié de Ninweh, cette grande ville ?==
 
 ## Ce que ça fait à la table des nations
 
-Il faut relever ce que le corpus construit ici. ==Ninveh== est fondée par [[Nimrod]], le **gibbor**, dans le chapitre qui range les peuples. Elle deviendra ==la capitale de l'empire qui déporte le royaume du septentrion==.
+Il faut relever ce que le corpus construit ici. ==Ninweh== est fondée par [[Nimrod]], le **gibbor**, dans le chapitre qui range les peuples. Elle deviendra ==la capitale de l'empire qui déporte le royaume du septentrion==.
 
 Et c'est cette ville-là que **YHWH** envoie un **naviʾ** avertir, et c'est elle qu'il épargne.
 

@@ -86,7 +86,7 @@
 ### Ancrages dans le corpus ONT
 
 - *Genèse* 11:26-32 (verrouillé) — [[Teraḥ]], [[Naḥor]], [[Haran]], [[Ur Kasdim]] : la maison où cette scène se tient.
-- *Genèse* 17:3 (verrouillé) — *vayipol Avram al-panav* : [[ʾAvraham]] tombe sur sa face, dans la position exacte où il trouve [[Merumath]] au v.8.
+- *Genèse* 17:3 (verrouillé) — *wayipol Avram al-panaw* : [[ʾAvraham]] tombe sur sa face, dans la position exacte où il trouve [[Merumath]] au v.8.
 - *Genèse* 25:20 (à écrire) — *Paddan-Aram*, que [[Fandana]] recouvre selon toute vraisemblance.
 - *Genèse* 37:25 (à écrire) — la caravane qui descend vers [[Mitsrayim]] : la même route, au même trafic.
 - *Yovelim* 11-12 (livre n° 06, déjà au corpus) — [[ʾAvraham]] enfant se sépare du culte de [[Teraḥ]]. Témoin juif du IIᵉ siècle avant l'ère, ==indépendant de celui-ci==, et qui raconte la même rupture autrement.

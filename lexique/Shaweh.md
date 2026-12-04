@@ -1,4 +1,4 @@
-# Shaveh
+# Shaweh
 
 ## Prononciation
 
@@ -8,13 +8,13 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 ## Le Shem
 
-(*Shaveh* / שָׁוֵה) dit ==la plaine==, l'espace égal. Le texte l'appelle ==la vallée de Shaveh==, et précise : ==c'est la vallée du roi==.
+(*Shaweh* / שָׁוֵה) dit ==la plaine==, l'espace égal. Le texte l'appelle ==la vallée de Shaweh==, et précise : ==c'est la vallée du roi==.
 
 ## Ce que le corpus en fait
 
 C'est ==là que tout converge==, et le chapitre y place ses deux scènes décisives.
 
-[[ʾAvraham]] revient de la poursuite. Le roi de [[Sedom]] sort à sa rencontre ==dans la vallée de Shaveh==.
+[[ʾAvraham]] revient de la poursuite. Le roi de [[Sedom]] sort à sa rencontre ==dans la vallée de Shaweh==.
 
 Et [[Malki-tsedeq]], roi de [[Shalem]], y sort aussi — avec ==du pain et du vin== —, et il le dote au nom de **ʾEl ʿElyon**.
 

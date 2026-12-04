@@ -1,6 +1,6 @@
 # 4.1 Les gloses
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 4.1 Les gloses », partie 1. Empreinte de la section : `66f81198048bcc79`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 4.1 Les gloses », partie 1. Empreinte de la section : `9a3d75540555ac0e`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Le lecteur occidental ne possède pas les réalités hébraïques en tête. Les gloses sont là pour expliciter ce que le lecteur hébreu comprenait implicitement par sa langue, sa culture et son vécu quotidien. Ce n'est pas de l'invention — c'est de la médiation culturelle nécessaire, dans la tradition des Targoums.
 
@@ -10,11 +10,11 @@ Le lecteur occidental ne possède pas les réalités hébraïques en tête. Les 
 8 septembre 2026. Quand le niveau 3 porte une ==forme fléchie== et non le lemme,
 la glose l'y ramène :
 
-    ==formula== (*vayomer* / וַיֹּאמֶר) *[*vayomer* — de *amar* : la parole
+    ==formula== (*wayomer* / וַיֹּאמֶר) *[*wayomer* — de *amar* : la parole
     performative, qui accomplit ce qu'elle énonce]*
 
 Le corpus le faisait déjà ==trente-huit fois==, sans que ce soit écrit —
-*zeʿaqah* de *zaʿaq*, *vayitsḥaq* de *tsaḥaq*, *dibber* de *davar*. La règle
+*zeʿaqah* de *zaʿaq*, *wayitsḥaq* de *tsaḥaq*, *dibber* de *davar*. La règle
 ne fait qu'en tirer la pratique.
 
 **Elle double la déclaration de la fiche, et c'est voulu.** Elles ne servent pas

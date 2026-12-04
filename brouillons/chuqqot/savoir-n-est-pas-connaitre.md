@@ -127,7 +127,7 @@ que ce verbe veut dire. *Bereshit* 4 s'ouvre sur lui :
 
     וְהָאָדָם יָדַע אֶת חַוָּה אִשְׁתּוֹ
 
-*Et **ha-ʾAdam** connut [[Ḥavah]] son **ʾishah**.* Ce n'est pas une pudeur de
+*Et **ha-ʾAdam** connut [[Ḥawah]] son **ʾishah**.* Ce n'est pas une pudeur de
 traducteur. ==C'est le mot juste==, et c'est pourquoi il est employé : *yadaʿ*
 dit ==l'entrée dans l'intériorité==, celle où la distance de l'observation a
 cessé d'exister.

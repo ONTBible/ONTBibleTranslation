@@ -18,7 +18,7 @@ Le corpus ne le reprend nulle part ailleurs. Il est ==un port dans une liste de 
 
 ## Voir aussi
 
-Sa maison : [[Koush]] son père, [[Ḥam]] son grand-père ; ses frères [[Sevaʾ]], [[Ḥavilah]], [[Raʿamah]], [[Savtekhaʾ]].
+Sa maison : [[Koush]] son père, [[Ḥam]] son grand-père ; ses frères [[Sevaʾ]], [[Ḥawilah]], [[Raʿamah]], [[Savtekhaʾ]].
 
 ## Source
 

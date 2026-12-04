@@ -124,7 +124,7 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **shalom** | — | — | ✓ |
 | **tov** | — | *Genèse* 1:4 | ✓ |
 | **tov meʾod** | — | — | ✓ |
-| **tov varaʿ** | Tov varaʿ | — | ✓ |
+| **tov waraʿ** | Tov varaʿ | — | ✓ |
 | **raʿ** | raʿat, raʿim | — | ✓ |
 | **ḥataʾ** | — | — | ✓ |
 | **ḥattat** | ḥataʾah, ḥataʾim | *Genèse* 4:7 | ✓ |
@@ -159,12 +159,12 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **ʿorlah** | ʿarel | — | ✓ |
 | **mishpat** | mishpatim | *Bereshit* 18 | ✓ |
 | **shofet** | shoftim | — | ✓ |
-| **ʿolam** | berith-olam, ʾaḥuzat-ʿolam, ledorot-olam, ʿad-ʿolam, leʿolam, meʿolam | *Genèse* 3:22 (*veḥai leʿolam*) | ✓ |
-| **Sheʾol** | — | *Toledot Adam ve-Ḥavah* | ✓ |
-| **teshuvah** | — | *Toledot Adam ve-Ḥavah* | ✓ |
-| **ha-satan** | — | *Toledot Adam ve-Ḥavah* | ✓ |
-| **tevilah** | — | *Toledot Adam ve-Ḥavah* | ✓ |
-| **merkavah** | — | en corps de texte : *Toledot Adam ve-Ḥavah* | ✓ |
+| **ʿolam** | berith-olam, ʾaḥuzat-ʿolam, ledorot-olam, ʿad-ʿolam, leʿolam, meʿolam | *Genèse* 3:22 (*weḥai leʿolam*) | ✓ |
+| **Sheʾol** | — | *Toledot Adam ve-Ḥawah* | ✓ |
+| **teshuvah** | — | *Toledot Adam ve-Ḥawah* | ✓ |
+| **ha-satan** | — | *Toledot Adam ve-Ḥawah* | ✓ |
+| **tevilah** | — | *Toledot Adam ve-Ḥawah* | ✓ |
+| **merkavah** | — | en corps de texte : *Toledot Adam ve-Ḥawah* | ✓ |
 | **Nefilim** | — | *Genèse* 6:4 | ✓ |
 | **gibbor** | gibborim, gibor | *Genèse* 6:4 | ✓ |
 | **naviʾ** | neviʾim, Neviʾim | — | ✓ |
@@ -176,8 +176,8 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **gevurah** | gevurot, gevurot | — | ✓ |
 | **daʿat** | — | — | ✓ |
 | **yirah** | yirat YHWH | — | ✓ |
-| **ʿanav** | ʿanavim | — | ✓ |
-| **ʿanavah** | — | — | ✓ |
+| **ʿanaw** | ʿanawim | — | ✓ |
+| **ʿanawah** | — | — | ✓ |
 | **ʿani** | ʿaniyim | — | ✓ |
 | **ʿoni** | — | — | ✓ |
 | **ʿanah** | — | — | ✓ |

@@ -20,7 +20,7 @@ C'est un bon rappel de ce qu'est la table des nations. Elle n'est pas un arbre b
 
 ## Voir aussi
 
-Sa maison : [[Yavan]] son père, [[Yafet]] son grand-père ; ses frères [[ʾElisha]], [[Tarshish]], [[Kitim]].
+Sa maison : [[Yawan]] son père, [[Yafet]] son grand-père ; ses frères [[ʾElisha]], [[Tarshish]], [[Kitim]].
 
 Le nom qui lui fait écho dans l'autre lignée : [[Dedan]].
 

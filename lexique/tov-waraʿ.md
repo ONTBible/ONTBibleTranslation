@@ -1,4 +1,4 @@
-# tov varaʿ
+# tov waraʿ
 
 ## Prononciation
 
@@ -12,7 +12,7 @@ Ce `ʿ` n'est pas une lettre qu'on ajoute après le `a` : c'est ==le ayin==, et 
 
 ## L'arbre
 
-Un jardin clos, et un arbre au milieu. Le corpus ne dit ni son espèce ni son fruit : il le nomme par ==ce qu'on obtient en y touchant== — l'arbre de la **daʿat** de ce qui est **tov** et de ce qui est **raʿ** (*ʿetz hadaʿat tov varaʿ* / עֵץ הַדַּעַת טוֹב וָרָע).
+Un jardin clos, et un arbre au milieu. Le corpus ne dit ni son espèce ni son fruit : il le nomme par ==ce qu'on obtient en y touchant== — l'arbre de la **daʿat** de ce qui est **tov** et de ce qui est **raʿ** (*ʿetz hadaʿat tov waraʿ* / עֵץ הַדַּעַת טוֹב וָרָע).
 
 Tiens d'abord les deux mots séparément, sinon la suite ne se voit pas. **tov** est un verdict d'atelier : la lame coupe, la chose fait ce pour quoi elle est. **raʿ** est le même verdict en creux : la lame ne coupe plus. Ni l'un ni l'autre ne parle de conduite. Ce sont ==deux constats d'ajustement==, comme on dit d'un mur qu'il est d'aplomb ou de travers.
 
@@ -32,11 +32,11 @@ De l'autre — et c'est cette entrée-là que porte l'arbre — le **tov** qu'on
 
 L'arbre est de ce second côté. ==Avant même qu'on ait touché au fruit==, le **tov** y a cessé d'être un verdict pour devenir un objet — et c'est très exactement ce que le fruit promet : non pas voir davantage, mais ==avoir de quoi juger==.
 
-La sortie du Jardin ne dément rien. **YHWH** **ʾElohim** ne dit pas que le serpent avait menti : il constate que l'adam est devenu comme l'un de nous, ==pour connaître tov varaʿ== — et c'est l'arbre de la Vie qu'il met hors d'atteinte. La place a bel et bien été prise. Ce qui est refusé, c'est ==de la tenir sans fin==.
+La sortie du Jardin ne dément rien. **YHWH** **ʾElohim** ne dit pas que le serpent avait menti : il constate que l'adam est devenu comme l'un de nous, ==pour connaître tov waraʿ== — et c'est l'arbre de la Vie qu'il met hors d'atteinte. La place a bel et bien été prise. Ce qui est refusé, c'est ==de la tenir sans fin==.
 
 ## Formes
 
-tov varaʿ · Tov varaʿ
+tov waraʿ · Tov varaʿ
 
 ## Source
 

@@ -1,6 +1,6 @@
 # Le het se rend `ḥ` partout, finale comprise
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ḥ` partout, finale comprise », partie 4. Empreinte de la section : `188bb3794e1ec652`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ḥ` partout, finale comprise », partie 4. Empreinte de la section : `45897e355aeac40b`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Le filtre les avait manquées ==parce qu'il excluait tout `h` précédé de `s`, `c`
 ou `k`==, pour ne pas compter les digrammes `sh`, `ch`, `kh` comme des het nus.

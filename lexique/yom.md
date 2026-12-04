@@ -48,7 +48,7 @@ Donc : ==un *yom* va du mêlé vers le distinct==. Ce n'est pas un intervalle en
 deux levers de soleil, c'est ==un cycle de la distinction elle-même==, qui se
 perd et se refait.
 
-Et c'est exactement ce que le récit entier raconte : un *tohu vavohu* où rien
+Et c'est exactement ce que le récit entier raconte : un *tohu wavohu* où rien
 n'est séparé, puis une séparation après l'autre. ==Chaque *yom* refait en petit
 le geste qui fonde le récit.== Voilà pourquoi il pouvait commencer avant qu'il y
 ait un soleil : la Lumière n'est pas l'éclairage, c'est ==ce qui rend la

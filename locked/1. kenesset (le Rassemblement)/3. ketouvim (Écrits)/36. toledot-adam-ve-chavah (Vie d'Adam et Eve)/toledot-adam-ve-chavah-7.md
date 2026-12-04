@@ -1,11 +1,11 @@
-# Toledot Adam ve-Ḥavah 7
+# Toledot Adam ve-Ḥawah 7
 *(Vie d'Adam et Ève / תּוֹלְדוֹת אָדָם וְחַוָּה)*
 
 ---
 
 ## La charge d'Adam à Shet
 
-¹ Et quand [[Ḥavah]] eut achevé son témoignage, **ʾAdam** appela [[Shet]] auprès de lui *[[[Shet]] — de *shat* : poser, établir. Il est le fils ==posé à la place== de [[Hevel]] (*Genèse* 4:25), et c'est par lui que la mémoire passera plutôt que par l'aîné. Le témoignage vient d'être fait devant tous les enfants ; la charge, elle, ==se donne à un seul==]*, ² et il dit : « Mon fils, tu as entendu ce que ta mère a dit ; garde-le, et ne le laisse pas tomber du milieu de tes frères *[==tomber== : la charge n'est pas de comprendre ni de commenter, mais ==de tenir quelque chose qui autrement choit==. La mémoire est traitée ici comme un objet qu'on porte à bout de bras, et qu'on peut lâcher]*.
+¹ Et quand [[Ḥawah]] eut achevé son témoignage, **ʾAdam** appela [[Shet]] auprès de lui *[[[Shet]] — de *shat* : poser, établir. Il est le fils ==posé à la place== de [[Hevel]] (*Genèse* 4:25), et c'est par lui que la mémoire passera plutôt que par l'aîné. Le témoignage vient d'être fait devant tous les enfants ; la charge, elle, ==se donne à un seul==]*, ² et il dit : « Mon fils, tu as entendu ce que ta mère a dit ; garde-le, et ne le laisse pas tomber du milieu de tes frères *[==tomber== : la charge n'est pas de comprendre ni de commenter, mais ==de tenir quelque chose qui autrement choit==. La mémoire est traitée ici comme un objet qu'on porte à bout de bras, et qu'on peut lâcher]*.
 
 ³ Car ce qui est oublié recommence *[l'oubli n'est pas ici une défaillance de la tête : ==une chose oubliée cesse d'avoir eu lieu==, et ce qui n'a pas eu lieu peut se produire encore. C'est ce motif qui commandera les tablettes du dernier chapitre]* : si la mémoire de la **kavod** perdue se perd parmi les fils des fils, ils croiront que le sol concret alourdi et la mort sont l'ordre premier des choses *[==le danger n'est pas l'ignorance, c'est la normalité==. Qui n'a jamais vu autre chose prend l'état alourdi pour l'état d'origine et ne cherche plus rien : il n'y a de perte que pour celui qui sait qu'il y a eu autre chose]*, et ils ne sauront plus qu'ils furent faits pour la présence. ⁴ Tiens donc la mémoire debout *[==debout== est le vocabulaire de ce qui tient sur ses pieds et ne s'affaisse pas — la racine *qum*, celle dont relève la **berith** qu'on fait ==tenir debout== plutôt qu'on ne la conclut. La mémoire n'est pas rangée comme on range : elle est ==soutenue==, et il faut quelqu'un dessous]*, toi et ta semence après toi, jusqu'au temps fixé où le chemin gardé sera rouvert *[==le temps fixé== (*moʿed*) est le rendez-vous, non le délai : une date arrêtée par celui qui convoque, et que celui qui attend ne fixe pas. Et « le chemin gardé » est celui que gardent les [[Keruvim]] — ==il n'a pas été détruit==, il est tenu, ce qui suppose qu'il puisse un jour se rouvrir]*.
 
@@ -18,4 +18,4 @@
 
 ---
 
-*Toledot Adam ve-Ḥavah — Version 1.0 — verrouillée.*
+*Toledot Adam ve-Ḥawah — Version 1.0 — verrouillée.*

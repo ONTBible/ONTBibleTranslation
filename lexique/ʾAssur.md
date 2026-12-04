@@ -16,7 +16,7 @@ Le **Shem** ne distingue pas le pays de son dieu. C'est une chose que le monde a
 
 Il paraît deux fois dans ce chapitre, et les deux fois comptent.
 
-D'abord comme ==destination== : [[Nimrod]] ==sort de [[Shinʿar]] vers Assur== et y bâtit [[Ninveh]], [[Reḥovot-Ir]] et [[Kelaḥ]]. La puissance née dans la plaine remonte le fleuve et fonde au septentrion.
+D'abord comme ==destination== : [[Nimrod]] ==sort de [[Shinʿar]] vers Assur== et y bâtit [[Ninweh]], [[Reḥovot-Ir]] et [[Kelaḥ]]. La puissance née dans la plaine remonte le fleuve et fonde au septentrion.
 
 Ensuite comme ==fils de [[Shem-fils-de-Noaḥ]]==, au verset 22.
 
@@ -28,7 +28,7 @@ Ce qu'Assur deviendra — l'empire qui déporte le royaume du septentrion — n'
 
 Sa maison : [[Shem-fils-de-Noaḥ]] son père ; ses frères [[ʿElam]], [[ʾArpakhshad]], [[Loud]], [[ʾAram]].
 
-Ce qu'on y bâtit : [[Ninveh]], [[Reḥovot-Ir]], [[Kelaḥ]] — par [[Nimrod]].
+Ce qu'on y bâtit : [[Ninweh]], [[Reḥovot-Ir]], [[Kelaḥ]] — par [[Nimrod]].
 
 ## Source
 

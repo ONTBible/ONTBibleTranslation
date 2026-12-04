@@ -12,7 +12,7 @@ ligne porte sa source ; ce qui n'a pas été lu en source primaire est dit tel.*
 
 ## Ce qui est acquis, et que personne n'avait relevé
 
-### Toledot Adam ve-Ḥavah et Ḥazon Barukh — permission accordée
+### Toledot Adam ve-Ḥawah et Ḥazon Barukh — permission accordée
 
 **Ken Penner a répondu le 2 septembre 2026** à la demande ouverte chez *Online
 Critical Pseudepigrapha* (issue #34), et le dépôt a été re-licencié.

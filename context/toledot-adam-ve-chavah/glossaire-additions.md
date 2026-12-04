@@ -1,8 +1,8 @@
-# Additions ONT apportées par Toledot Adam ve-Ḥavah
+# Additions ONT apportées par Toledot Adam ve-Ḥawah
 
 Ce fichier prépare l'**intégration au vault ONT** (`~/Obsidian/ONT`). Comme *Sefar Gibbaraya* a introduit **ʿirin** et **gibbarayaʾ** dans le CLAUDE.md du vault, ce livre introduit les éléments ci-dessous. Au moment de l'ajout, coller ces entrées aux sections indiquées du `CLAUDE.md` ONT, puis placer le fichier verrouillé dans le slot déjà réservé :
 
-`locked/1. kenesset (le Rassemblement)/3. ketouvim (Écrits)/36. toledot-adam-ve-ḥavah (Vie d'Adam et Eve)/toledot-adam-ve-ḥavah.md`
+`locked/1. kenesset (le Rassemblement)/3. ketouvim (Écrits)/36. toledot-adam-ve-ḥawah (Vie d'Adam et Eve)/toledot-adam-ve-ḥawah.md`
 
 *(Vérifié : ce slot existe déjà, vide, juste avant le n° 37 sefar-gibbaraya. Le livre est n° 36 des Ketouvim.)*
 
@@ -15,13 +15,13 @@ Ce fichier prépare l'**intégration au vault ONT** (`~/Obsidian/ONT`). Comme *S
 ### À ajouter en §2.5 (liste des termes à baliser `**...**`)
 
 ```
-- `**Sheʾol**` — intraduisible : le domaine des morts dans l'attente (שְׁאוֹל). Jamais « enfer » (lieu de tourment) ni « séjour des morts » édulcoré. Premier emploi *Toledot Adam ve-Ḥavah*.
+- `**Sheʾol**` — intraduisible : le domaine des morts dans l'attente (שְׁאוֹל). Jamais « enfer » (lieu de tourment) ni « séjour des morts » édulcoré. Premier emploi *Toledot Adam ve-Ḥawah*.
 ```
 
 ### À ajouter en §3.2 (glossaire — Noms et concepts fondamentaux)
 
 ```
-| שְׁאוֹל | *Sheʾol* | **Sheʾol** | Intraduisible. Le domaine bas où descendent les morts — non pas « l'enfer » (lieu de tourment, catégorie grecque/chrétienne tardive) ni « le séjour des morts » édulcoré. Le lieu du silence et de l'attente sous la Terre, où descend tout mort — **tsadiq** comme **rashaʿ** — dans la cosmologie hébraïque (§6). Opposé structurel exact de la montée de l'âme grecque : dans l'ontologie hébraïque **on descend au Sheʾol, on ne s'envole pas**. C'est le contre-concept natif qui prend la place de la *psyché* platonicienne. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥavah*. Laissé en hébreu. |
+| שְׁאוֹל | *Sheʾol* | **Sheʾol** | Intraduisible. Le domaine bas où descendent les morts — non pas « l'enfer » (lieu de tourment, catégorie grecque/chrétienne tardive) ni « le séjour des morts » édulcoré. Le lieu du silence et de l'attente sous la Terre, où descend tout mort — **tsadiq** comme **rashaʿ** — dans la cosmologie hébraïque (§6). Opposé structurel exact de la montée de l'âme grecque : dans l'ontologie hébraïque **on descend au Sheʾol, on ne s'envole pas**. C'est le contre-concept natif qui prend la place de la *psyché* platonicienne. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawah*. Laissé en hébreu. |
 ```
 
 ### Note pour §6 (structure cosmologique)
@@ -37,13 +37,13 @@ Le **Sheʾol** complète la cosmologie « en bas » : sous la Terre habitable (*
 ### À ajouter en §2.5 (liste des termes à baliser `**...**`)
 
 ```
-- `**teshuvah**` — intraduisible : le retour, le réalignement vers la présence quittée (תְּשׁוּבָה). Jamais « repentance » (culpabilité morale) ni « pénitence » (mérite). Premier emploi *Toledot Adam ve-Ḥavah*.
+- `**teshuvah**` — intraduisible : le retour, le réalignement vers la présence quittée (תְּשׁוּבָה). Jamais « repentance » (culpabilité morale) ni « pénitence » (mérite). Premier emploi *Toledot Adam ve-Ḥawah*.
 ```
 
 ### À ajouter en §3.2 (glossaire — Noms et concepts fondamentaux)
 
 ```
-| תְּשׁוּבָה | *teshuvah* | **teshuvah** | Intraduisible. De *shuv* (שׁוּב) : se retourner, revenir. Le mouvement de retour vers **YHWH** **ʾElohim** — se réorienter vers la présence quittée. Non pas « repentance » (culpabilité subjective, §4.7) ni « pénitence » (registre de mérite/satisfaction) : non un rachat par l'effort, mais l'orientation à nouveau vers la source. Même logique fonctionnelle qu'**ʾemunah** — une posture relationnelle, non un sentiment. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥavah*. Laissé en hébreu. |
+| תְּשׁוּבָה | *teshuvah* | **teshuvah** | Intraduisible. De *shuv* (שׁוּב) : se retourner, revenir. Le mouvement de retour vers **YHWH** **ʾElohim** — se réorienter vers la présence quittée. Non pas « repentance » (culpabilité subjective, §4.7) ni « pénitence » (registre de mérite/satisfaction) : non un rachat par l'effort, mais l'orientation à nouveau vers la source. Même logique fonctionnelle qu'**ʾemunah** — une posture relationnelle, non un sentiment. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawah*. Laissé en hébreu. |
 ```
 
 ---
@@ -55,13 +55,13 @@ Le **Sheʾol** complète la cosmologie « en bas » : sous la Terre habitable (*
 ### À ajouter en §2.5 (liste des termes à baliser `**...**`)
 
 ```
-- `**ha-satan**` — intraduisible : l'accusateur, la *fonction* d'accusation du Conseil Divin (הַשָּׂטָן). L'article « ha- » marque la fonction — jamais un nom propre ni un dieu rival. Traitement définitif à *Iyov*. Premier emploi *Toledot Adam ve-Ḥavah*.
+- `**ha-satan**` — intraduisible : l'accusateur, la *fonction* d'accusation du Conseil Divin (הַשָּׂטָן). L'article « ha- » marque la fonction — jamais un nom propre ni un dieu rival. Traitement définitif à *Iyov*. Premier emploi *Toledot Adam ve-Ḥawah*.
 ```
 
 ### À ajouter en §3.2 (glossaire — Noms et concepts fondamentaux)
 
 ```
-| הַשָּׂטָן | *ha-satan* | **ha-satan** | Intraduisible. De *satan* (שָׂטָן) : accuser, s'opposer. **Ha-satan** = *l'*accusateur, une **fonction** du Conseil Divin (*Iyov* 1-2 ; *Zekharyah* 3) — non un nom propre : l'article défini « ha- » l'atteste. Non le « Satan » dualiste (dieu rival, principe métaphysique du mal — importation grecque), ni le serpent d'Eden (qui reste le *naḥash* fonctionnel de *Bereshit* 3). Sa capacité à se transfigurer en lumière est corroborée par Shaul (2 Co 11:14), qui en tire peut-être de cette tradition même. Retrouvé sous le grec via le mapping Septante ↔ Kenesset (Σατανᾶς/διάβολος → הַשָּׂטָן). Traitement définitif réservé à *Iyov* (§7) ; introduit ici provisoirement. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥavah*. Laissé en hébreu. |
+| הַשָּׂטָן | *ha-satan* | **ha-satan** | Intraduisible. De *satan* (שָׂטָן) : accuser, s'opposer. **Ha-satan** = *l'*accusateur, une **fonction** du Conseil Divin (*Iyov* 1-2 ; *Zekharyah* 3) — non un nom propre : l'article défini « ha- » l'atteste. Non le « Satan » dualiste (dieu rival, principe métaphysique du mal — importation grecque), ni le serpent d'Eden (qui reste le *naḥash* fonctionnel de *Bereshit* 3). Sa capacité à se transfigurer en lumière est corroborée par Shaul (2 Co 11:14), qui en tire peut-être de cette tradition même. Retrouvé sous le grec via le mapping Septante ↔ Kenesset (Σατανᾶς/διάβολος → הַשָּׂטָן). Traitement définitif réservé à *Iyov* (§7) ; introduit ici provisoirement. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawah*. Laissé en hébreu. |
 ```
 
 ---
@@ -73,15 +73,15 @@ Rendus d'abord en français, **retenus en intraduisibles** (décision d'auteur) 
 ### À ajouter en §2.5
 
 ```
-- `**tevilah**` — intraduisible : l'immersion de retour, passer par les eaux pour se retourner vers la source (טְבִילָה). Non « baptême » ni simple « bain ». Premier emploi *Toledot Adam ve-Ḥavah*.
-- `**merkavah**` — intraduisible : le trône-char de **YHWH** **ʾElohim** vu en vision (מֶרְכָּבָה). Non « chariot » ordinaire. Déjà nommé au CLAUDE.md (Yehezqel, merkavah ch. 1) ; premier emploi en corps de texte : *Toledot Adam ve-Ḥavah*.
+- `**tevilah**` — intraduisible : l'immersion de retour, passer par les eaux pour se retourner vers la source (טְבִילָה). Non « baptême » ni simple « bain ». Premier emploi *Toledot Adam ve-Ḥawah*.
+- `**merkavah**` — intraduisible : le trône-char de **YHWH** **ʾElohim** vu en vision (מֶרְכָּבָה). Non « chariot » ordinaire. Déjà nommé au CLAUDE.md (Yehezqel, merkavah ch. 1) ; premier emploi en corps de texte : *Toledot Adam ve-Ḥawah*.
 ```
 
 ### À ajouter en §3.2
 
 ```
-| טְבִילָה | *tevilah* | **tevilah** | Intraduisible. De *taval* (טָבַל) : plonger, immerger. L'immersion de retour — passer par les eaux pour se retourner vers **YHWH** **ʾElohim** : le mouvement de la **teshuvah** rendu par le corps. Non « baptême » (catégorie chrétienne tardive) ni « pénitence » (mérite). Le mikveh du Second Temple ; l'immersion de Yohanan « pour la teshuvah » (Mc 1:4). Premier emploi dans l'ONT en *Toledot Adam ve-Ḥavah*. Laissé en hébreu. |
-| מֶרְכָּבָה | *merkavah* | **merkavah** | Intraduisible. De *rakhav* (רָכַב) : monter (un char). Le **trône-char** de **YHWH** **ʾElohim**, contemplé en vision — Yehezqel (Ez 1), mode de la traversée architecturale (Nistarot) ; Shaul ravi au troisième ciel (2 Co 12). Non un « chariot » ordinaire. Déjà mentionné au CLAUDE.md ONT (Yehezqel). Premier emploi en corps de texte en *Toledot Adam ve-Ḥavah*. Laissé en hébreu. |
+| טְבִילָה | *tevilah* | **tevilah** | Intraduisible. De *taval* (טָבַל) : plonger, immerger. L'immersion de retour — passer par les eaux pour se retourner vers **YHWH** **ʾElohim** : le mouvement de la **teshuvah** rendu par le corps. Non « baptême » (catégorie chrétienne tardive) ni « pénitence » (mérite). Le mikveh du Second Temple ; l'immersion de Yohanan « pour la teshuvah » (Mc 1:4). Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawah*. Laissé en hébreu. |
+| מֶרְכָּבָה | *merkavah* | **merkavah** | Intraduisible. De *rakhav* (רָכַב) : monter (un char). Le **trône-char** de **YHWH** **ʾElohim**, contemplé en vision — Yehezqel (Ez 1), mode de la traversée architecturale (Nistarot) ; Shaul ravi au troisième ciel (2 Co 12). Non un « chariot » ordinaire. Déjà mentionné au CLAUDE.md ONT (Yehezqel). Premier emploi en corps de texte en *Toledot Adam ve-Ḥawah*. Laissé en hébreu. |
 ```
 
 ---
@@ -101,9 +101,9 @@ Aucune addition au CLAUDE.md nécessaire — le traitement découle des règles 
 
 ## 5. Confirmation de convention (aucune addition, mais à acter)
 
-**Noms propres de personnes — sans gras.** Vérifié dans le corpus : *Bereshit* 4 rend **Qayin** sans gras (0 occurrence en gras), Ḥavah et Hevel nus ; *Bereshit* 5 rend Noaḥ nu (10/11). Seuls les **termes-catégories** et les **intraduisibles** de la liste §2.5 sont en gras. Les noms propres reçoivent niveau 3 + glose à la première occurrence (§4.12), jamais le gras.
+**Noms propres de personnes — sans gras.** Vérifié dans le corpus : *Bereshit* 4 rend **Qayin** sans gras (0 occurrence en gras), Ḥawah et Hevel nus ; *Bereshit* 5 rend Noaḥ nu (10/11). Seuls les **termes-catégories** et les **intraduisibles** de la liste §2.5 sont en gras. Les noms propres reçoivent niveau 3 + glose à la première occurrence (§4.12), jamais le gras.
 
-**Conséquence pour ce livre :** Adam, Ḥavah, Shet, Hevel, Qayin, Mikhaʾel → sans gras. **ʾadam** en gras reste réservé à l'humanité générique (sans emploi ici, puisque Adam désigne l'individu). La périphrase « l'Être façonné du sol » est propre à *Bereshit* 1-7 et **ne s'applique pas** ici : Adam est un nom propre.
+**Conséquence pour ce livre :** Adam, Ḥawah, Shet, Hevel, Qayin, Mikhaʾel → sans gras. **ʾadam** en gras reste réservé à l'humanité générique (sans emploi ici, puisque Adam désigne l'individu). La périphrase « l'Être façonné du sol » est propre à *Bereshit* 1-7 et **ne s'applique pas** ici : Adam est un nom propre.
 
 ---
 

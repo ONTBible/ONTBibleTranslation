@@ -6,7 +6,7 @@
 
 Le verbe le plus fréquent du corpus, et celui dont la traduction décide de tout le reste. **ʾElohim** ==amar== (*ʾamar* / אָמַר) : que la lumière soit. Nous écrivons *dit*, et le mot français fait aussitôt de la parole un ==compte rendu== — quelqu'un énonce quelque chose, et la chose se produit ensuite, ailleurs, par un autre moyen.
 
-Ce n'est pas ce que le texte montre. Il n'y a pas deux moments. La parole ==est== l'événement — elle ne le précède pas et ne le décrit pas : elle l'accomplit en s'énonçant. C'est pourquoi l'ONT ne traduit jamais *vayomer* par « dit », mais par ==formula== : un mot qui garde l'idée d'une parole ==qui pose== ce qu'elle nomme.
+Ce n'est pas ce que le texte montre. Il n'y a pas deux moments. La parole ==est== l'événement — elle ne le précède pas et ne le décrit pas : elle l'accomplit en s'énonçant. C'est pourquoi l'ONT ne traduit jamais *wayomer* par « dit », mais par ==formula== : un mot qui garde l'idée d'une parole ==qui pose== ce qu'elle nomme.
 
 Ce que le **davar** disait déjà autrement : dans cette langue, la parole et la chose portent le même nom, et la coupure entre les deux, qui nous paraît évidente, n'existe pas.
 
@@ -18,7 +18,7 @@ Et cela vaut aussi quand un homme ==amar==. La parole donnée engage réellement
 
 ## Formes
 
-vayomer · vayomeru · vayomru · vaʾomar · amarti · vayomer ʾelav · vayomer bilibbo
+wayomer · wayomeru · vayomru · vaʾomar · amarti · wayomer ʾelaw · wayomer bilibbo
 
 ## Source
 

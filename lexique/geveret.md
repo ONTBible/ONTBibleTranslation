@@ -6,7 +6,7 @@
 
 Le *g* est ==toujours dur==, comme dans « guerre » — ==jamais le *g* de « geste »==, qui est la faute probable devant un *e*.
 
-Le *h* final ne se prononce pas : c'est une ==lettre-support==, comme dans *Sarah* ou *Ḥavah*. On dit *gue-vi-RA*. ==À ne pas confondre avec le *h* de **gavah** et de **govah**==, qui portent un mappiq et se soufflent.
+Le *h* final ne se prononce pas : c'est une ==lettre-support==, comme dans *Sarah* ou *Ḥawah*. On dit *gue-vi-RA*. ==À ne pas confondre avec le *h* de **gavah** et de **govah**==, qui portent un mappiq et se soufflent.
 
 Le témoin, sous ce numéro, écrit le mot autrement — *gue-VÈ-rète*, accent sur l'avant-dernière. La dernière section de cette fiche dit pourquoi.
 
@@ -24,7 +24,7 @@ Ce mot ne va jamais seul. Il est ==l'autre bout de **shifḥah**==, et le corpus
 
 Le **naviʾ** annonce un jour où tout sera mis au même niveau, et il énumère les paires qu'il faudra défaire : *comme la **shifḥah**, ainsi sa maîtresse* (*kashifḥah kagevirtah* / כַּשִּׁפְחָה כַּגְּבִרְתָּהּ), *Ésaïe* 24:2 — à côté du peuple et du **kohen**, du serviteur et de son maître, de l'acheteur et du vendeur. ==On ne cite pas une femme dans cette liste : on cite un rapport.==
 
-Un proverbe compte quatre choses sous lesquelles l'**ʾeretz** tremble, et l'une est celle-ci : *une **shifḥah** qui hérite de sa maîtresse* (*veshifḥah ki tirash gevirtah* / וְשִׁפְחָה כִּי תִירַשׁ גְּבִרְתָּהּ), *Proverbes* 30:23. Le scandale n'est pas qu'une femme monte ; il est que ==les deux bouts du rapport échangent leur place==, ce qui laisse le rapport sans forme.
+Un proverbe compte quatre choses sous lesquelles l'**ʾeretz** tremble, et l'une est celle-ci : *une **shifḥah** qui hérite de sa maîtresse* (*weshifḥah ki tirash gevirtah* / וְשִׁפְחָה כִּי תִירַשׁ גְּבִרְתָּהּ), *Proverbes* 30:23. Le scandale n'est pas qu'une femme monte ; il est que ==les deux bouts du rapport échangent leur place==, ce qui laisse le rapport sans forme.
 
 Et un chant de montée s'empare de cette même paire pour dire la prière : *comme les yeux d'une **shifḥah** vers la main de sa maîtresse, ainsi nos yeux vers **YHWH*** (*keʿeinei shifḥah ʾel yad gevirtah* / כְּעֵינֵי שִׁפְחָה אֶל יַד גְּבִרְתָּהּ), *Psaumes* 123:2. ==L'image ne serait rien si le mot nommait un rang.== Elle tient parce qu'il nomme ==une attention tournée vers une main==, et qu'on attend de cette main qu'elle fasse quelque chose.
 
@@ -32,7 +32,7 @@ Et un chant de montée s'empare de cette même paire pour dire la prière : *com
 
 Le mot sort une fois de la maison, et c'est pour montrer de quoi il est fait.
 
-Une ville qui règne sur des royaumes s'entend dire qu'on ne l'appellera plus *maîtresse de royaumes* (*geveret mamlakhot* / גְּבֶרֶת מַמְלָכוֹת), *Ésaïe* 47:5. Puis le texte lui fait répéter ce qu'elle se disait : *tu as dit : **leʿolam** je serai maîtresse* (*vatomeri leʿolam ʾehyeh gevaret* / וַתֹּאמְרִי לְעוֹלָם אֶהְיֶה גְבָרֶת), verset 7.
+Une ville qui règne sur des royaumes s'entend dire qu'on ne l'appellera plus *maîtresse de royaumes* (*geveret mamlakhot* / גְּבֶרֶת מַמְלָכוֹת), *Ésaïe* 47:5. Puis le texte lui fait répéter ce qu'elle se disait : *tu as dit : **leʿolam** je serai maîtresse* (*watomeri leʿolam ʾehyeh gevaret* / וַתֹּאמְרִי לְעוֹלָם אֶהְיֶה גְבָרֶת), verset 7.
 
 Regarde le mot qu'elle emploie pour sa propre durée : **leʿolam**, l'horizon qui se dérobe au regard. ==Elle n'a pas dit qu'elle serait forte ; elle a dit qu'elle ne verrait pas la fin.== Et le verset lui reproche exactement cela, et rien d'autre : *tu n'as pas mis ces choses sur ton **lev**, tu ne t'es pas souvenue de ce qui vient après*. Une **geveret** est celle qui l'emporte ==maintenant==, et le mot ne promet rien au-delà.
 
@@ -40,7 +40,7 @@ Regarde le mot qu'elle emploie pour sa propre durée : **leʿolam**, l'horizon q
 
 Il faut le savoir, parce que le mot y paraît avant toute maîtresse de maison.
 
-Un père aveugle prononce sa dotation sur le fils qui est devant lui : « sois *gevir* pour tes frères » (*heveh gevir leʾaḥekha* / הֱוֵה גְבִיר לְאַחֶיךָ), *Genèse* 27:29. Et quand l'autre fils arrive trop tard, la réponse reprend le mot : « voici, je l'ai posé *gevir* sur toi » (*gevir* / גְּבִיר), verset 37.
+Un père aveugle prononce sa dotation sur le fils qui est devant lui : « sois *gevir* pour tes frères » (*heweh gevir leʾaḥekha* / הֱוֵה גְבִיר לְאַחֶיךָ), *Genèse* 27:29. Et quand l'autre fils arrive trop tard, la réponse reprend le mot : « voici, je l'ai posé *gevir* sur toi » (*gevir* / גְּבִיר), verset 37.
 
 ==Deux occurrences dans tout le témoin, les deux dans le même chapitre== (*Genèse* 27), et elles montrent en clair de quoi le mot est fait : ==une place au-dessus, posée par une parole==, et que celui qui la subit ne peut plus défaire. Le frère venu trop tard le demande, et la réponse est qu'il n'y a rien à reprendre. C'est très exactement ce que [[Hagar]] rencontre dans la tente, et ce que la maîtresse perd sans qu'on ait rien prononcé.
 

@@ -79,7 +79,7 @@ C'est ici qu'il faut être attentif, parce que la langue française ==sépare
 d'office== ce que l'hébreu tient d'un seul mot.
 
 > un **ʾish** … **davaq** à son **ʾishah**, et ils deviennent **basar**
-> **ʾeḥad** (*vedavaq beʾishto* / וְדָבַק בְּאִשְׁתּוֹ) — (*Genèse* 2:24)
+> **ʾeḥad** (*wedavaq beʾishto* / וְדָבַק בְּאִשְׁתּוֹ) — (*Genèse* 2:24)
 
 > c'est à lui que tu **davaq** (*uvo tidbaq* / וּבוֹ תִדְבָּק) — (*Deutéronome* 10:20)
 
@@ -151,7 +151,7 @@ empêcher qu'on les décolle.
 Et le même psaume qui disait le **Nefesh** collé à la poussière emploie le verbe
 une seconde fois, ==à la première personne et vers le haut== :
 
-> je **davaq** à tes témoignages (*davaqti veʿedvoteikha* / דָּבַקְתִּי בְעֵדְוֺתֶיךָ) —
+> je **davaq** à tes témoignages (*davaqti veʿedwoteikha* / דָּבַקְתִּי בְעֵדְוֺתֶיךָ) —
 > (*Psaumes* 119:31)
 
 Ce qui le tient au sol et ce à quoi il se tient portent ==le même verbe==. Le mot
@@ -174,8 +174,8 @@ chercher un autre.
 
 ## Formes
 
-davaq · daveq · davequ · davqah · davaqti · vedavaq · vayidbaq · yidbaq ·
-yidbequ · tidbaq · tidbaqin · tidbaqani · vatidbaq · yedubbaqu · vayadbeq ·
+davaq · daveq · davequ · davqah · davaqti · wedavaq · vayidbaq · yidbaq ·
+yidbequ · tidbaq · tidbaqin · tidbaqani · watidbaq · yedubbaqu · vayadbeq ·
 hidbaqti · hidbiqathu
 
 ## Source

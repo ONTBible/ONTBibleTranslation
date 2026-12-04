@@ -279,14 +279,14 @@ Voici l'objection que tout lecteur va former, et elle est bonne : ==le plus
 grand porteur de force du corpus est aussi celui que le corpus déclare le plus
 bas==.
 
-*Nombres* 12:3 : *« et l'**ʾish** [[Mosheh]] était *ʿanav* au plus haut point,
+*Nombres* 12:3 : *« et l'**ʾish** [[Mosheh]] était *ʿanaw* au plus haut point,
 ==plus que tout **ha-ʾAdam** qui est sur la face de l'*ʾadamah*== »*. Le même
 homme tend la main sur une mer, se tient seul entre un peuple et un jugement, et
 porte quarante ans une charge que personne d'autre ne soulève.
 
 Ce n'est pas un paradoxe. C'est ==la condition==.
 
-*ʿanav* dit ==bas==, ==abaissé==. Et la cinquième ḥuqqah a posé ce qu'est un
+*ʿanaw* dit ==bas==, ==abaissé==. Et la cinquième ḥuqqah a posé ce qu'est un
 **kli** : ==ce qui est apte à recevoir==, et dont l'aptitude décide de ce qui
 peut passer. Un **kli** plein de lui-même ==n'a pas de place==. Un **kli** bas
 en a.
@@ -366,8 +366,8 @@ entièrement : ==le mot nomme le dérobement, il ne décrit pas ce qui se dérob
 Annoncer que rien ne se dérobera n'est donc pas ==une description de ce qui
 paraîtra==, et toute page qu'on écrirait là-dessus ne viendrait plus du texte.
 
-==Enfin, *ʿanav* n'est pas tranché.== La racine ענה porte plusieurs familles que
-l'hébreu écrit pareil, et l'on tire volontiers de l'une d'elles que l'*ʿanav*
+==Enfin, *ʿanaw* n'est pas tranché.== La racine ענה porte plusieurs familles que
+l'hébreu écrit pareil, et l'on tire volontiers de l'une d'elles que l'*ʿanaw*
 serait ==celui qui répond==, l'être ajusté au réel. C'est une lecture séduisante
 et la ḥuqqah ==ne s'appuie pas dessus== : elle ne retient que ce qui n'est pas
 disputé — ==bas==. Le reste demande un arbitrage que le corpus n'a pas rendu.
@@ -382,7 +382,7 @@ disputé — ==bas==. Le reste demande un arbitrage que le corpus n'a pas rendu.
 
 - *==Une distinction de la matière a été remplacée, et il faut le dire.== L'échange oppose une « **gevurah** fonctionnelle » à une « **gevurah** ontologique ». Le couple fonction/essence est ==une catégorie grecque==, et le §4.7 l'interdit dans le corpus. Or la distinction visée est juste et la langue la porte déjà par ses propres mots : ce qui répond à une brèche est *ḥazaq*, ce qui pèse est le **kavod**. ==Le signal du §4.7 a joué exactement comme il devait== — l'argument ne tenait pas par sa catégorie, il tenait mieux sans elle.*
 
-- *==*ḥazaq* n'est pas déclaré intraduisible==, et il porte toute cette ḥuqqah. « Être fort » ne dit ni la main sur le mur de *Néhémie* 3, ni la prise sur [[Lot]], ni la famine qui serre ; et son contraire n'est pas la faiblesse mais *rafah*, le relâchement d'une prise — ce qu'aucun couple français ne rend. ==À trancher par l'auteur== : la règle des termes chargés lui réserve toute déclaration neuve. Deux autres attendent avec lui — *rafah*, et *ʿanav*, dont la fiche n'existe pas encore.*
+- *==*ḥazaq* n'est pas déclaré intraduisible==, et il porte toute cette ḥuqqah. « Être fort » ne dit ni la main sur le mur de *Néhémie* 3, ni la prise sur [[Lot]], ni la famine qui serre ; et son contraire n'est pas la faiblesse mais *rafah*, le relâchement d'une prise — ce qu'aucun couple français ne rend. ==À trancher par l'auteur== : la règle des termes chargés lui réserve toute déclaration neuve. Deux autres attendent avec lui — *rafah*, et *ʿanaw*, dont la fiche n'existe pas encore.*
 
 - *==Ce que la ḥuqqah laisse dehors, et qui est la majeure partie de la matière.== L'échange déplie les neuf dons de la **Ruaḥ** en une structure « lire / reconstruire », relit *1 Corinthiens* 13 sur la cessation des dons, et range trois catégories d'adversaires — les **Nefilim** désincarnés, les *sarim* désaxés, les **ʾanashim** de travers — vers une seconde mort entendue comme annihilation et non comme l'enfer d'Occident. ==Rien de cela n'entre ici==, et pour des raisons qui ne sont pas de goût : le §7 réserve à l'auteur les *Igerot* de Shaul et toute la question de la **tsedaqah** ; le *Maḥazeh Yohanan* n'est pas écrit et le §7 en interdit le traitement avant *Yehezqel*, *Daniel* et 1 *Ḥanokh* ; et ce que deviennent les morts est une décision qui engage le corpus entier. ==La critique de l'enfer d'Occident est juste dans son diagnostic== — elle repose sur l'âme immortelle par nature, qui est bien la catégorie grecque que le §4.7 filtre — mais une ḥuqqah ne se bâtit pas sur ce qu'elle réfute, et l'ONT affirme sans polémiquer (§10).*
 
@@ -399,7 +399,7 @@ disputé — ==bas==. Le reste demande un arbitrage que le corpus n'a pas rendu.
 - *Néhémie* 3 (à écrire) — trente-cinq fois le même verbe, pour trente-cinq portions de mur.
 - *Néhémie* 6:9 et *2 Chroniques* 15:7 (à écrire) — les mains qu'on affermit, les mains qui retombent.
 - *Ésaïe* 11:2 et 11:9 (à écrire) — les six ==ruachim==, puis le *ki* qui dit pourquoi le fauve cesse.
-- *Nombres* 12:3 (à écrire) — *ʿanav* au plus haut point, et la charge qui passe par lui.
+- *Nombres* 12:3 (à écrire) — *ʿanaw* au plus haut point, et la charge qui passe par lui.
 - Les fiches *lexique/gevurah.md*, *lexique/kavod.md* et *lexique/kli.md* portent les trois mots que cette ḥuqqah tient séparés.
 
 ---

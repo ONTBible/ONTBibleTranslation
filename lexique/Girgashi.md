@@ -20,7 +20,7 @@ Les deux choses restent distinctes, et l'ONT les tient distinctes.
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père. Ses frères kenaʿani : [[Tsidon]], [[Ḥet]], [[Yevousi]], [[Emori]], [[Girgashi]], [[Ḥivi]], [[Arqi]], [[Sini]], [[Arvadi]], [[Tsemari]], [[Ḥamati]].
+Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père. Ses frères kenaʿani : [[Tsidon]], [[Ḥet]], [[Yevousi]], [[Emori]], [[Girgashi]], [[Ḥiwi]], [[Arqi]], [[Sini]], [[Arwadi]], [[Tsemari]], [[Ḥamati]].
 
 ## Source
 

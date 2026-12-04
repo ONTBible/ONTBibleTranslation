@@ -6,7 +6,7 @@
 
 Le *kh* est un ==khaf== : la langue frotte contre le palais mou, le *ch* de l'allemand *Bach*, la *jota* espagnole. ==Ce n'est ni un `k`, ni le souffle de gorge du het==, qui se fait bien plus bas (§2.9).
 
-Le *h* final ne se prononce pas. C'est une ==lettre-support== — une *mater lectionis* —, comme dans *Sarah* ou *Ḥavah* : elle porte la voyelle et n'ajoute aucun son. On dit *mam-la-KHA*, jamais *mam-la-KHAH*.
+Le *h* final ne se prononce pas. C'est une ==lettre-support== — une *mater lectionis* —, comme dans *Sarah* ou *Ḥawah* : elle porte la voyelle et n'ajoute aucun son. On dit *mam-la-KHA*, jamais *mam-la-KHAH*.
 
 La faute probable tient en deux gestes : souffler le *h* final, et tirer l'accent vers le milieu du mot — *mam-LA-ka*. Les deux ensemble donnent un mot que personne ne reconnaîtrait.
 
@@ -18,7 +18,7 @@ Un peuple raconte ce qu'il a pris à un roi de l'autre rive. Il ne dit pas qu'il
 
 Reste sur ce chiffre un instant. ==On a compté les villes.== C'est ainsi qu'on sait la taille d'une **mamlakhah** : on énumère ce qu'elle contient, et le nombre est la mesure. Un peu plus loin le même récit reprend l'expression et dit *les villes de la **mamlakhah*** — comme on dirait les pièces d'une maison.
 
-C'est la forme que prend ce mot chaque fois qu'il devient concret. Le corpus de l'ONT l'a déjà rencontré une fois ainsi, en énumérant les villes de [[Nimrod]] : [[Bavel]], puis les autres, puis [[Ninveh]] et [[Kelaḥ]]. ==Une **mamlakhah** se dit en nommant des lieux==, parce qu'elle ==est== des lieux.
+C'est la forme que prend ce mot chaque fois qu'il devient concret. Le corpus de l'ONT l'a déjà rencontré une fois ainsi, en énumérant les villes de [[Nimrod]] : [[Bavel]], puis les autres, puis [[Ninweh]] et [[Kelaḥ]]. ==Une **mamlakhah** se dit en nommant des lieux==, parce qu'elle ==est== des lieux.
 
 ## Le mot se met au pluriel, et c'est ce qui le sépare de ses voisins
 
@@ -34,7 +34,7 @@ Et l'inverse est vrai : ==onze pour cent seulement portent un suffixe possessif=
 
 Il y a un mot que la **mamlakhah** ne quitte pas, et il est déjà connu du corpus.
 
-Un **naviʾ** est établi *sur les **goyim** et sur les **mamlakhah**, pour arracher et pour démolir, pour bâtir et pour planter*. Un autre annonce ce qui arrivera *au **goy** et à la **mamlakhah** qui ne serviront pas* (*hagoy vehamamlakhah* / הַגּוֹי וְהַמַּמְלָכָה). Un chant dit que *les **goyim** ont grondé, les **mamlakhah** ont chancelé*.
+Un **naviʾ** est établi *sur les **goyim** et sur les **mamlakhah**, pour arracher et pour démolir, pour bâtir et pour planter*. Un autre annonce ce qui arrivera *au **goy** et à la **mamlakhah** qui ne serviront pas* (*hagoy wehamamlakhah* / הַגּוֹי וְהַמַּמְלָכָה). Un chant dit que *les **goyim** ont grondé, les **mamlakhah** ont chancelé*.
 
 ==Les deux mots forment une paire==, et elle nous apprend ce qu'ils sont tous deux. Le **goy** est un peuple pris dans sa réalité constituée, avec sa terre et son roi. La **mamlakhah** est cette même réalité prise par son côté territorial. ==Ce sont les deux mots de la carte==, et c'est pourquoi on peut les énumérer, les compter, et les voir tomber l'un après l'autre.
 
@@ -44,7 +44,7 @@ Et remarque le verbe de l'arrachage et de la plantation. On ne plante pas une ch
 
 Voici l'emploi qui va le plus loin, et il est presque dans le corpus écrit.
 
-Un roi découvre qu'on lui a caché quelque chose, et il s'en plaint en des termes qui surprennent : *tu as fait venir sur moi et sur ma **mamlakhah** une grande **ḥataʾah*** (*veʿal mamlakhti ḥataʾah gedolah* / וְעַל מַמְלַכְתִּי חֲטָאָה גְדֹלָה).
+Un roi découvre qu'on lui a caché quelque chose, et il s'en plaint en des termes qui surprennent : *tu as fait venir sur moi et sur ma **mamlakhah** une grande **ḥataʾah*** (*weʿal mamlakhti ḥataʾah gedolah* / וְעַל מַמְלַכְתִּי חֲטָאָה גְדֹלָה).
 
 Arrête-toi sur la construction. Le manquement n'est pas tombé sur un homme ==et puis== sur son pays : il est tombé ==sur les deux d'un seul mouvement==, et le roi les nomme d'un même souffle. ==Un territoire attrape ce qui entre dedans.==
 

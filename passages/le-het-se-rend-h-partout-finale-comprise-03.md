@@ -1,6 +1,6 @@
 # Le het se rend `ḥ` partout, finale comprise
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ḥ` partout, finale comprise », partie 3. Empreinte de la section : `188bb3794e1ec652`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ḥ` partout, finale comprise », partie 3. Empreinte de la section : `45897e355aeac40b`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Deux lettres, deux **Shem**, deux référents — ==une personne et un lieu==. La
 passe les a rendus tous deux par `Ḥaran`, et le corpus a porté deux jours
@@ -11,7 +11,7 @@ dans un texte où les **Shem** portent la destinée ». ==Un artefact d'outil re
 comme un fait du texte==, et commenté comme tel dans un fichier verrouillé.
 
 **La règle qui l'interdisait était déjà écrite, une section plus haut.** Celle
-du he final : *« אֱלִישָׁה, fils de [[Yavan]] en *Bereshit* 10, finit par un he. אֱלִישָׁע, le
+du he final : *« אֱלִישָׁה, fils de [[Yawan]] en *Bereshit* 10, finit par un he. אֱלִישָׁע, le
 **naviʾ**, finit par un ayin. Deux lettres, deux noms, deux personnes. Les
 rendre tous deux par `Elisha` ferait porter une seule graphie à deux Shemot
 distincts. »* ==Le même cas, sur l'initiale au lieu de la finale== — et la passe
@@ -37,4 +37,4 @@ n'était plus vraie==.
 `Yitshaq` (יִצְחָק) et les deux formes verbales de sa racine — `vayitshaq`
 (וַיִּצְחַק, *et il rit*), `vatitshaq` (וַתִּצְחַק, *et elle rit*) — écrivaient
 le het en `h`, ==24 occurrences dans 10 fichiers==. Corrigées en `Yitsḥaq`,
-`vayitsḥaq`, `vatitsḥaq`.
+`wayitsḥaq`, `watitsḥaq`.

@@ -26,7 +26,7 @@ Un homme est donc le point où ==la force brute devient un État==.
 
 Elles ne sont pas choisies au hasard, et le corpus les nomme avec soin.
 
-De [[Shinʿar]] : [[Bavel]], [[ʾErekh]], [[ʾAkkad]] — les plus vieilles cités du monde. Puis il sort vers Assur et bâtit [[Ninveh]].
+De [[Shinʿar]] : [[Bavel]], [[ʾErekh]], [[ʾAkkad]] — les plus vieilles cités du monde. Puis il sort vers Assur et bâtit [[Ninweh]].
 
 ==Ce sont les deux capitales qui broieront Israël==. Le lecteur du corpus prophétique les connaît comme les puissances de la déportation, et la table des nations les inscrit ici, à leur fondation, ==sans une once de polémique==.
 
@@ -36,7 +36,7 @@ C'est la manière du texte : il pose, et il attend. La charge s'accumulera aille
 
 Sa maison : [[Koush]] son père, [[Ḥam]] son grand-père, [[Noaḥ]] son arrière-grand-père.
 
-Ce qu'il fonde : [[Bavel]], [[ʾErekh]], [[ʾAkkad]], [[Ninveh]].
+Ce qu'il fonde : [[Bavel]], [[ʾErekh]], [[ʾAkkad]], [[Ninweh]].
 
 Ce que son **Shem** touche : les **gibborim** et les **Nefilim** d'avant le **mabbul**, et le *mamlakhah* dont il est le premier.
 

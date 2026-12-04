@@ -15,9 +15,9 @@ Titre & **Shem** — *Sefar Gibbaraya* (סְפַר גִּבָּרַיָּא) : �
 
 ## Contexte historique
 
-*Ce livre est un texte de la mer Morte.* À la différence de son frère *Toledot Adam ve-Ḥavah* — connu seulement par des témoins médiévaux —, le *Sefar Gibbaraya* est *attesté par de vrais fragments araméens de Qumrân* : 1Q23-24, 2Q26, 4Q203, 4Q530-533, 6Q8. Ce sont de véritables restes antiques, non une tradition reçue de seconde main. Il fut de plus si vivant qu'il traversa les siècles jusqu'à être repris par Mani au IIIᵉ siècle : les recensions manichéennes (moyen-perse, sogdien, ouïghour) en sont des témoins secondaires.
+*Ce livre est un texte de la mer Morte.* À la différence de son frère *Toledot Adam ve-Ḥawah* — connu seulement par des témoins médiévaux —, le *Sefar Gibbaraya* est *attesté par de vrais fragments araméens de Qumrân* : 1Q23-24, 2Q26, 4Q203, 4Q530-533, 6Q8. Ce sont de véritables restes antiques, non une tradition reçue de seconde main. Il fut de plus si vivant qu'il traversa les siècles jusqu'à être repris par Mani au IIIᵉ siècle : les recensions manichéennes (moyen-perse, sogdien, ouïghour) en sont des témoins secondaires.
 
-Dans l'ordre canonique ONT, ce livre est le *n° 37*, dans les *Ketouvim* (mode d'habitation intérieure), juste après le n° 36 *Toledot Adam ve-Ḥavah*. Comme lui, c'est un *cas limite* : il pense pleinement dans le monde hébreu-araméen, mais ne nous vient qu'en fragments lacunaires. Il n'est donc pas *traduit* mais *reconstruit* — les fragments attestés commandent la trame, les transitions sont reconstruites, l'ontologie vient des sources hébraïques et araméennes.
+Dans l'ordre canonique ONT, ce livre est le *n° 37*, dans les *Ketouvim* (mode d'habitation intérieure), juste après le n° 36 *Toledot Adam ve-Ḥawah*. Comme lui, c'est un *cas limite* : il pense pleinement dans le monde hébreu-araméen, mais ne nous vient qu'en fragments lacunaires. Il n'est donc pas *traduit* mais *reconstruit* — les fragments attestés commandent la trame, les transitions sont reconstruites, l'ontologie vient des sources hébraïques et araméennes.
 
 *Datation — à ne pas confondre (voir standard §B).* L'histoire ontologico-fonctionnelle distingue :
 - *émergence* : la réalité — la sortie de garde des **ʿirin** et la démesure qui alourdit la Terre — *est* dans les jours anciens d'avant le **mabbul** ;

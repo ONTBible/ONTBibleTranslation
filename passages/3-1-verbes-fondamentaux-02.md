@@ -1,6 +1,6 @@
 # 3.1 Verbes fondamentaux
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 3.1 Verbes fondamentaux », partie 2. Empreinte de la section : `f51ea0a8f520b6fa`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 3.1 Verbes fondamentaux », partie 2. Empreinte de la section : `e233e8855212ef8d`. Régénérer : `python3 knowledge/decouper.py`.*
 
 | Terme hébreu | Translittération | Traduction ONT | Ce qu'il signifie |
 |---|---|---|---|

@@ -14,7 +14,7 @@ Le verbe suppose ==une place vide et une main qui la remplit==. Il ne dit pas la
 
 ## Celui qui est posé à la place
 
-Le **Shem** sort de la bouche de [[Ḥavah]], qui vient de perdre ses deux fils — l'un tué, l'autre banni au pays de l'errance. Elle dit qu'**ʾElohim** lui a *posé* une autre semence ==à la place de== [[Hevel]].
+Le **Shem** sort de la bouche de [[Ḥawah]], qui vient de perdre ses deux fils — l'un tué, l'autre banni au pays de l'errance. Elle dit qu'**ʾElohim** lui a *posé* une autre semence ==à la place de== [[Hevel]].
 
 C'est ce qui le distingue des autres noms du chapitre. [[Qayin]] dit ce que la mère a fait — j'ai obtenu. ==Shet== dit ce qu'**ʾElohim** a fait. Le premier porte une main humaine, le second une main divine, et entre les deux il y a eu un meurtre.
 
@@ -28,15 +28,15 @@ Et c'est du temps de son fils, précise le texte, ==qu'on commença d'invoquer l
 
 ## Celui qui marche vers Eden
 
-*Toledot Adam ve-Ḥavah* lui donne un rôle que *Bereshit* ne laisse pas deviner.
+*Toledot Adam ve-Ḥawah* lui donne un rôle que *Bereshit* ne laisse pas deviner.
 
-Il part avec sa mère vers l'orient, jusqu'à la porte du Jardin, chercher le remède pour son père mourant. En chemin une **ḥayah** (*ḥayah* / חַיָּה) se jette sur lui et le mord — et c'est [[Ḥavah]] qui crie contre la bête, invoquant le **tselem**, le mandat de représentant qu'**ʾElohim** a posé sur l'**ʾadam**.
+Il part avec sa mère vers l'orient, jusqu'à la porte du Jardin, chercher le remède pour son père mourant. En chemin une **ḥayah** (*ḥayah* / חַיָּה) se jette sur lui et le mord — et c'est [[Ḥawah]] qui crie contre la bête, invoquant le **tselem**, le mandat de représentant qu'**ʾElohim** a posé sur l'**ʾadam**.
 
 Celui dont le **Shem** dit qu'il a été posé est donc celui qui ==retourne vers la porte fermée==. Il n'obtient pas le remède ; le livre ne le lui accorde pas. Mais c'est lui qui fait le chemin.
 
 ## Voir aussi
 
-Sa maison : [[Ḥavah]] qui le nomme, [[Hevel]] à la place de qui il est posé, [[Qayin]] son frère banni.
+Sa maison : [[Ḥawah]] qui le nomme, [[Hevel]] à la place de qui il est posé, [[Qayin]] son frère banni.
 
 Sa ligne : [[ʾEnosh]] son fils, puis [[Ḥanokh-qui-marche-avec-Elohim]], [[Metoushelaḥ]], [[Noaḥ]].
 

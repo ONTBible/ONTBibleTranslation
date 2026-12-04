@@ -20,7 +20,7 @@ Le chapitre assigne à la lignée de [[Ḥam]] la fécondité et la civilisation
 
 ## Voir aussi
 
-Sa maison : [[Koush]] son père, [[Ḥam]] son grand-père ; ses frères [[Sevaʾ]], [[Ḥavilah]], [[Savtaʾ]], [[Savtekhaʾ]].
+Sa maison : [[Koush]] son père, [[Ḥam]] son grand-père ; ses frères [[Sevaʾ]], [[Ḥawilah]], [[Savtaʾ]], [[Savtekhaʾ]].
 
 Ses fils : [[Shevaʾ]] et [[Dedan]].
 

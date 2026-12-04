@@ -22,7 +22,7 @@ Il faut résister à la tentation de lire *Bereshit* 10 à travers *Yehezqel* 38
 
 ## Voir aussi
 
-Sa maison : [[Yafet]] son père ; ses frères [[Gomer]], [[Madai]], [[Yavan]], [[Tuval]], [[Meshekh]], [[Tiras]].
+Sa maison : [[Yafet]] son père ; ses frères [[Gomer]], [[Madai]], [[Yawan]], [[Tuval]], [[Meshekh]], [[Tiras]].
 
 Où le corpus le reprend : *Yehezqel* 38-39, avec [[Gomer]] et [[Togarmah]].
 

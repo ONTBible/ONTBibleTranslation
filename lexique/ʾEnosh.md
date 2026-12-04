@@ -34,7 +34,7 @@ Aucune parole ne lui est prêtée, aucun acte. Il est ==un nom et un moment==, e
 
 ## Voir aussi
 
-Sa maison : [[Shet]] son père, [[Ḥavah]] sa grand-mère.
+Sa maison : [[Shet]] son père, [[Ḥawah]] sa grand-mère.
 
 Sa ligne : elle mène à [[Ḥanokh-qui-marche-avec-Elohim]], [[Metoushelaḥ]] et [[Noaḥ]].
 

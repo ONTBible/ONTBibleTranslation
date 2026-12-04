@@ -46,7 +46,7 @@ Les 18 emplois de *Genèse* 1-19, relevés sur le témoin ; huit sont dans les s
 
 ## Formes
 
-matsaʾ · vayimtsaʾ · vayimtsaʾah · ʾemtsaʾ · matsaʾti · yimmatseʾun · vayilʾu limtsoʾ hapataḥ
+matsaʾ · vayimtsaʾ · wayimtsaʾah · ʾemtsaʾ · matsaʾti · yimmatseʾun · wayilʾu limtsoʾ hapataḥ
 
 ## Source
 

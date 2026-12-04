@@ -5,7 +5,7 @@
 
 ---
 
-Titre & **Shem** — *Toledot Adam ve-Ḥavah* (תּוֹלְדוֹת אָדָם וְחַוָּה) : « les engendrements / le récit d'Adam et de [[Ḥavah]] ».
+Titre & **Shem** — *Toledot Adam ve-Ḥawah* (תּוֹלְדוֹת אָדָם וְחַוָּה) : « les engendrements / le récit d'Adam et de [[Ḥawah]] ».
 *Régime d'auteur* — Restitution (aucun auteur nommé ; *voir plus bas*).
 *Thème* — Qu'est devenue l'humanité après la rupture avec la présence ?
 *Date d'émergence* — dès le Jardin d'Eden, à la rupture (la réalité).
@@ -28,7 +28,7 @@ Dater ce livre « du XIᵉ siècle » parce que c'est l'âge du manuscrit, ce se
 
 ## Régime d'auteur
 
-*Restitution* (voir standard §A). Ce livre n'a *aucun auteur nommé* et n'est écrit ni de la main d'Adam ni de celle de Mosheh : c'est un *tradent* qui *restitue une vérité courante* — la mémoire de ce qu'il advint d'Adam et de [[Ḥavah]], telle qu'elle circulait au Second Temple. Le nom du livre marque la *provenance* de la vérité (le couple originel), non un scribe.
+*Restitution* (voir standard §A). Ce livre n'a *aucun auteur nommé* et n'est écrit ni de la main d'Adam ni de celle de Mosheh : c'est un *tradent* qui *restitue une vérité courante* — la mémoire de ce qu'il advint d'Adam et de [[Ḥawah]], telle qu'elle circulait au Second Temple. Le nom du livre marque la *provenance* de la vérité (le couple originel), non un scribe.
 
 Ce régime n'est pas un défaut du livre — c'est sa nature. De même que la Torah est mosaïque par *autorité* et non par chaque trait de plume (*Devarim* 34 raconte la mort de Mosheh ; *Bava Batra* 14b le reconnaît depuis toujours), la Vie d'Adam et Ève est adamique par *provenance*, non par signature.
 
@@ -51,11 +51,11 @@ Sa réponse n'est pas l'annihilation, mais l'*exil* : l'humanité survit — mai
 
 *Les trois niveaux et la division du travail.* Niveau 1 (corps, leur voix) : un savoir direct, vécu, simplement dit — les personnages *ne théorisent pas*. Niveau 2 (gloses, notre voix) : c'est là qu'on déploie les termes recouvrés (**kavod**, **Sheʾol**, **nefesh**). Niveau 3 : (translittération / hébreu). *Cette introduction portant le cadre, les gloses du corps restent légères.*
 
-*La voix.* Un cadre à la 3ᵉ personne (registre *toledot*) enchâsse un *témoignage à la première personne* : au chapitre central, [[Ḥavah]] témoigne elle-même de la Chute et de la **kavod** perdue — car seul celui qui a porté la gloire peut attester de sa perte.
+*La voix.* Un cadre à la 3ᵉ personne (registre *toledot*) enchâsse un *témoignage à la première personne* : au chapitre central, [[Ḥawah]] témoigne elle-même de la Chute et de la **kavod** perdue — car seul celui qui a porté la gloire peut attester de sa perte.
 
 ## Vue d'ensemble
 
-Le livre suit l'arc de la fin d'Adam. **ʾAdam**, au terme de sa mesure, tombe malade — la première mort — et rassemble ses enfants, qui ne connaissent pas encore la douleur. [[Ḥavah]] et [[Shet]] vont supplier à la porte d'Eden l'onction de l'arbre de la Vie ; une bête se dresse contre [[Shet]] en chemin, et l'envoyé céleste refuse : le temps fixé n'est pas venu. De retour, *==Ḥavah== témoigne* : elle dit comment le serpent les a fait dévier, et comment ils furent dénudés de la **kavod**. Puis **ʾAdam** meurt — il rend la **Neshamah**, retourne à la poussière, descend au **Sheʾol** ; les luminaires s'obscurcissent ; ses fils l'ensevelissent dans l'enceinte d'Eden. [[Ḥavah]] meurt à son tour, et repose auprès de lui ; la mémoire de la gloire perdue demeure parmi leurs fils.
+Le livre suit l'arc de la fin d'Adam. **ʾAdam**, au terme de sa mesure, tombe malade — la première mort — et rassemble ses enfants, qui ne connaissent pas encore la douleur. [[Ḥawah]] et [[Shet]] vont supplier à la porte d'Eden l'onction de l'arbre de la Vie ; une bête se dresse contre [[Shet]] en chemin, et l'envoyé céleste refuse : le temps fixé n'est pas venu. De retour, *==Ḥawah== témoigne* : elle dit comment le serpent les a fait dévier, et comment ils furent dénudés de la **kavod**. Puis **ʾAdam** meurt — il rend la **Neshamah**, retourne à la poussière, descend au **Sheʾol** ; les luminaires s'obscurcissent ; ses fils l'ensevelissent dans l'enceinte d'Eden. [[Ḥawah]] meurt à son tour, et repose auprès de lui ; la mémoire de la gloire perdue demeure parmi leurs fils.
 
 ## Caractéristiques particulières
 
@@ -71,15 +71,15 @@ Le motif de la **kavod** perdue est le centre de gravité : retrouvé verbatim e
 
 ## Échos dans la Berit Hadashah
 
-*(Voix méta — ces échos éclairent le livre du dehors ; ils n'entrent pas dans le corps de la reconstruction.)* La *Berit Hadashah* réactive fortement la matière adamique : le « dernier **ʾAdam** » et l'« homme premier » (*El HaQorintiyim* — 1 Co 15), le corps de gloire, le dépouillement et le revêtement. Ce sont des *lectures rétrospectives* : légitimes ici, dans l'introduction, comme résonances du corpus ; écartées du récit lui-même, où **ʾAdam** et Ḥavah parlent depuis *leur* temps, non depuis Shaul.
+*(Voix méta — ces échos éclairent le livre du dehors ; ils n'entrent pas dans le corps de la reconstruction.)* La *Berit Hadashah* réactive fortement la matière adamique : le « dernier **ʾAdam** » et l'« homme premier » (*El HaQorintiyim* — 1 Co 15), le corps de gloire, le dépouillement et le revêtement. Ce sont des *lectures rétrospectives* : légitimes ici, dans l'introduction, comme résonances du corpus ; écartées du récit lui-même, où **ʾAdam** et Ḥawah parlent depuis *leur* temps, non depuis Shaul.
 
 Une convergence, elle, est plus qu'un écho : Shaul dit que *l'accusateur se transfigure en envoyé de lumière* (*El HaQorintiyim* — 2 Co 11:14) — exactement la seconde approche de **ha-satan**, et il en tire peut-être de cette tradition même. Là, la résonance ne projette rien : elle *corrobore* un réel que le livre porte — ce pourquoi ce motif, lui, entre au corps. De même, la *Berit Hadashah* re-corrobore d'autres réels qu'un premier filtrage avait coupés à tort : *==Mikhaʾel== ministre à la sépulture d'un juste* (Yehudah 9 ; Luqas 16:22), l'*immersion de retour* (Yohanan, Marqus 1:4), la *vision du char* (2 Co 12 ; Ez 1).
 
-Mais toute résonance n'entre pas au corps. Yohanan reconnaît *après coup* que l'antique serpent est **ha-satan** (*Maḥazeh Yohanan* — Rev 12:9). C'est une reconnaissance *seconde* : dans le témoignage de [[Ḥavah]] — la vérité primordiale — le serpent reste la créature, car la **ḥattat** est *humaine* ; l'identifier à un dieu rival déplacerait la faute hors de l'humain (dualisme). Cette reconnaissance demeure donc ici, aux Échos, non dans la voix primordiale.
+Mais toute résonance n'entre pas au corps. Yohanan reconnaît *après coup* que l'antique serpent est **ha-satan** (*Maḥazeh Yohanan* — Rev 12:9). C'est une reconnaissance *seconde* : dans le témoignage de [[Ḥawah]] — la vérité primordiale — le serpent reste la créature, car la **ḥattat** est *humaine* ; l'identifier à un dieu rival déplacerait la faute hors de l'humain (dualisme). Cette reconnaissance demeure donc ici, aux Échos, non dans la voix primordiale.
 
 ## Plan
 
-*Arc central (V1) :* ① la maladie d'Adam et le rassemblement des enfants → ② la quête du remède et la bête → ③ le témoignage de [[Ḥavah]] (la **kavod** perdue) → ④ la mort et l'ensevelissement d'Adam en [[ʿEden]] → ⑤ la mort de [[Ḥavah]].
+*Arc central (V1) :* ① la maladie d'Adam et le rassemblement des enfants → ② la quête du remède et la bête → ③ le témoignage de [[Ḥawah]] (la **kavod** perdue) → ④ la mort et l'ensevelissement d'Adam en [[ʿEden]] → ⑤ la mort de [[Ḥawah]].
 
 *Arc complet (au-delà de la V1) :* en amont, le monde alourdi après l'expulsion et la lignée ([[Qayin]], [[Hevel]], [[Shet]]) ; en aval, les tablettes de [[Shet]] — le livre comme mémoire consignée.
 
@@ -91,5 +91,5 @@ Mais toute résonance n'entre pas au corps. Yohanan reconnaît *après coup* que
 - **tevilah** (*tevilah* / טְבִילָה) — *intraduisible neuf* : l'immersion de retour (le mikveh ; l'immersion de Yohanan, Marqus 1:4) — non « baptême » ni « bain ».
 - **merkavah** (*merkavah* / מֶרְכָּבָה) — *intraduisible* : le trône-char de **YHWH** **ʾElohim** vu en vision (Yehezqel, Ez 1) — déjà nommé au CLAUDE.md ; premier emploi en corps de texte ici.
 - [[Mikhaʾel]] — *premier envoyé céleste nommé de l'ONT* : nom propre (sans gras), fonctionnellement un **malʾakh** (non « ange »).
-- *Noms propres* (**ʾAdam**, [[Ḥavah]], [[Shet]], [[Hevel]], [[Qayin]]) — sans gras, niveau 3 + glose à la première occurrence.
+- *Noms propres* (**ʾAdam**, [[Ḥawah]], [[Shet]], [[Hevel]], [[Qayin]]) — sans gras, niveau 3 + glose à la première occurrence.
 - *Fondations parallèles* : *Bereshit* 2 (Eden-Temple, *Neshamah*, *ish* / *ishah*) et *Bereshit* 3 (le *naḥash*, *tov vara*, la nudité, les [[Keruvim]], l'arbre de la Vie).

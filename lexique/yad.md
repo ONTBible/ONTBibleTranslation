@@ -30,7 +30,7 @@ même mot== :
 
     miyad kol ḥayah          depuis la main de toute bête sauvage
     miyad ha-ʾadam            depuis la main de l'ʾadam
-    miyad ʾish ʾaḥiv         depuis la main de l'ʾish son frère
+    miyad ʾish ʾaḥiw         depuis la main de l'ʾish son frère
 
 Le français du droit dirait « auprès de », ou « à ». ==L'hébreu nomme la main qui
 a fait==, et c'est d'elle que le compte se prend.

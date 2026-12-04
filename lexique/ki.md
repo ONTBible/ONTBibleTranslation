@@ -32,7 +32,7 @@ C'est l'emploi du récit d'ouverture, et il est au cœur de la formule fixe du
 §2.4 :
 
 > **ʾElohim** examina la Lumière — et constata qu'elle était **tov**.
-> *vayarʾ* **ʾElohim** *ʾet ha-ʾor ki tov*
+> *wayarʾ* **ʾElohim** *ʾet ha-ʾor ki tov*
 
 Regardez la mécanique, que le §4.17 décrit. Le regard porte d'abord sur ==une
 chose== — la Lumière, marquée par *ʾet* —, puis vient ==le constat==, dans une
@@ -50,7 +50,7 @@ C'est aussi la forme par laquelle le corpus ==attache un **Shem** à son sens==,
 et cela vaut d'être isolé. Le **malʾakh** **YHWH** dit à [[Hagar]] : tu
 l'appelleras [[Yishmaʿel]], *ki shamaʿ* **YHWH** *ʾel ʿonyekh* — ==car **ʾEl**
 a entendu== ton affliction. Et l'**ʾAdam** nomme son **ʾishah**
-[[Ḥavah]], *ki hiʾ hayetah ʾem kol ḥai* — car elle a été la mère de tout
+[[Ḥawah]], *ki hiʾ hayetah ʾem kol ḥai* — car elle a été la mère de tout
 vivant.
 
 Dans ces versets, *ki* n'est pas un connecteur logique : c'est ==la couture

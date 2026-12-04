@@ -22,7 +22,7 @@ En 38:2-3, ils sont dans l'assemblée de Gog. Le même peuple porte donc les deu
 
 ## Voir aussi
 
-Sa maison : [[Yafet]] son père ; ses frères [[Gomer]], [[Magog]], [[Madai]], [[Yavan]], [[Meshekh]], [[Tiras]].
+Sa maison : [[Yafet]] son père ; ses frères [[Gomer]], [[Magog]], [[Madai]], [[Yawan]], [[Meshekh]], [[Tiras]].
 
 Son inséparable : [[Meshekh]].
 

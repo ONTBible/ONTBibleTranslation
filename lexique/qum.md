@@ -10,13 +10,13 @@ Le *q* est un ==qof==, et c'est la seule difficulté : un `k` produit ==tout au 
 
 Tu étais assis, ou couché. Maintenant tu es debout. ==C'est tout le verbe==, et il faut le tenir dans cette platitude avant de le voir servir à autre chose.
 
-[[Lot]] est assis à la porte de [[Sedom]] quand les deux arrivent le soir ; *vayaqom liqraʾtam* — ==il se leva== à leur rencontre (*Genèse* 19:1). Un homme qui se met debout pour accueillir : rien de plus.
+[[Lot]] est assis à la porte de [[Sedom]] quand les deux arrivent le soir ; *wayaqom liqraʾtam* — ==il se leva== à leur rencontre (*Genèse* 19:1). Un homme qui se met debout pour accueillir : rien de plus.
 
 ## Se lever contre
 
 Mais un corps qui se lève ==prend une position==, et une position peut être hostile.
 
-*Genèse* 4:8, dans les champs : *vayaqom Qayin ʾel Hevel ʾaḥiv* — ==[[Qayin]] se dressa== contre son frère. Le même mot que pour [[Lot]] à la porte. Le texte ne change pas de verbe pour dire que le geste a changé de sens ; ==il laisse le lecteur voir que se mettre debout, c'est déjà se placer quelque part==.
+*Genèse* 4:8, dans les champs : *wayaqom Qayin ʾel Hevel ʾaḥiw* — ==[[Qayin]] se dressa== contre son frère. Le même mot que pour [[Lot]] à la porte. Le texte ne change pas de verbe pour dire que le geste a changé de sens ; ==il laisse le lecteur voir que se mettre debout, c'est déjà se placer quelque part==.
 
 Et c'est aussi le mot qui lance une vie entière : *qum hithalekh baʾarets* — ==lève-toi==, parcours le pays (*Genèse* 13:17). Tout commence par là. On ne va nulle part assis.
 
@@ -44,7 +44,7 @@ Les 16 emplois de *Genèse* 1-19, relevés sur le témoin, et leur répartition 
 
 ## Formes
 
-qum · qumu · qumi · vayaqom · vatiqom · vayaqumu · meqim · haqimoti · vahaqimoti · ʾaqim · qum hithalekh baʾarets
+qum · qumu · qumi · wayaqom · vatiqom · vayaqumu · meqim · haqimoti · wahaqimoti · ʾaqim · qum hithalekh baʾarets
 
 ## Source
 

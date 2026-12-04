@@ -83,7 +83,7 @@ fiche devra être reprise à mesure.
 
 ## Formes
 
-yashav · yoshev · vayeshev
+yashav · yoshev · wayeshev
 
 ## Source
 

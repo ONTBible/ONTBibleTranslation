@@ -23,9 +23,9 @@ Les formes suffixées portent l'accent au bout : *bei-NI*, *u-vei-NE-kha*,
 ## Le mot ne dit pas une distance — il dit un lieu
 
 Commencez par une scène qui n'a rien de grand. Dans le pays d'[[ʾAssur]], deux
-villes se font face — [[Ninveh]] et [[Kelaḥ]] —, et entre elles il y a Resen.
+villes se font face — [[Ninweh]] et [[Kelaḥ]] —, et entre elles il y a Resen.
 Le corpus ne dit pas que Resen est « à mi-chemin » : il dit qu'elle est
-*bein Ninveh uvein Kelaḥ*.
+*bein Ninweh uvein Kelaḥ*.
 
 Voyez ce que cela suppose. ==L'entre-deux est un endroit où l'on peut se
 tenir.== Ce n'est pas un vide entre deux choses réelles, ni un intervalle
@@ -128,7 +128,7 @@ n'est pas une image : c'est le mot ordinaire de Resen entre deux villes, et
 Une dernière chose, et elle protège d'un contresens.
 
 L'entre-deux ==ne juge pas ce qu'on y dépose==. Le corpus y met une **berith** ;
-il y met aussi une inimitié — *veʾeivah ʾashit beinkha uvein ha-ʾishah*
+il y met aussi une inimitié — *weʾeivah ʾashit beinkha uvein ha-ʾishah*
 (*Genèse* 3:15) — et une querelle de bergers autour des points d'eau, *riv bein
 roʿei miqneh* [[ʾAvram]] *uvein roʿei miqneh* [[Lot]].
 

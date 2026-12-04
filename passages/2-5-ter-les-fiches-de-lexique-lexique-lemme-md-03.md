@@ -1,6 +1,6 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 3. Empreinte de la section : `5803392a8d8d0ab2`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 3. Empreinte de la section : `ab1b39a621d00616`. Régénérer : `python3 knowledge/decouper.py`.*
 
 La fiche, elle, ==existe pour chaque mot qui en mérite une==, et elle sait ce
 qui l'identifie. C'est le même raisonnement qui avait placé les Formes ici
@@ -17,7 +17,7 @@ morphologie.
     un Strong qui se trompe est contredit par le témoin
 
 **Le cas qui l'a montré, et il est du jour même.** Le même וַיִּקַּח — qof à
-dagesh forte — s'écrit `vayiqaḥ` dans un fichier verrouillé et `vayiqqaḥ`
+dagesh forte — s'écrit `vayiqaḥ` dans un fichier verrouillé et `wayiqqaḥ`
 dans un brouillon. Une jointure par squelette ==ne verra jamais cette
 divergence== : les voyelles ôtées, les deux donnent ויקח. Le Strong la voit,
 avec une donnée que le témoin porte déjà.

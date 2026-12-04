@@ -1,4 +1,4 @@
-# Stratigraphie des motifs — Toledot Adam ve-Ḥavah
+# Stratigraphie des motifs — Toledot Adam ve-Ḥawah
 
 **Fonction de ce dossier.** Il est le *moteur* du projet. Avant toute rédaction, chaque motif de la Vie d'Adam et Eve y est daté par **triangulation** : on ne déclare un motif « ancien » que s'il laisse une trace **indépendante** dans des sources juives datables et anciennes (*Bereshit* déjà verrouillé, *Jubilés*, *1 Hénoch*, Ben Sira, Qumrân, strates anciennes du Targoum/midrash). Le texte grec/latin donne la **scène** ; ce sont les sources hébraïques qui gouvernent l'**ontologie**. Voir README §« Le problème central — les trois garde-fous ».
 
@@ -23,7 +23,7 @@ Corollaire du critère gouvernant, et **règle sur la manière dont les personna
 **Ils savaient plus que ce que nous pouvons recouvrer** — mais notre accès reste fragmentaire. Donc : on ne rend que ce qui se recouvre ; le perdu reste perdu et se respecte comme silence (§4.9) ; on ne fabrique pas le perdu pour le leur attribuer (garde contre le blanc-seing « ils savaient tout »).
 
 **Conséquence de métier — l'anachronisme à éviter n'est pas le *vocabulaire*, c'est *l'appareil de compréhension*.** Ne jamais faire d'un personnage un proto-théologien qui *raisonne en catégories développées*. D'où la division du travail entre les niveaux :
-- **Niveau 1 (corps — leur voix)** : un savoir **direct, vécu, concret, simplement dit**. Ḥavah *témoigne* d'avoir porté et perdu la kavod — elle ne la *théorise* pas. Adam *sait* qu'il retourne à la poussière — il ne *démontre* pas la mort.
+- **Niveau 1 (corps — leur voix)** : un savoir **direct, vécu, concret, simplement dit**. Ḥawah *témoigne* d'avoir porté et perdu la kavod — elle ne la *théorise* pas. Adam *sait* qu'il retourne à la poussière — il ne *démontre* pas la mort.
 - **Niveau 2 (gloses — notre voix)** : c'est là, et là seulement, qu'on déploie les termes recouvrés (**Sheʾol**, **kavod**, **nefesh**) comme pointeurs savants. Le recouvrement est *notre* acte, pas le leur.
 
 **Recouvrer le terme sous un témoin grec.** Pour un livre transmis en grec (cas limite), on ne francise pas le mot grec : on remonte au terme **hébreu source** via le **mapping Septante ↔ Kenesset** — là où le grec porte Σατανᾶς / διάβολος, la source est **ha-satan** ; là où il porte δόξα, la source est **kavod**. Pour παράδεισος, deux visages selon le contexte : en contexte édénique → le Jardin (*gan*, LXX Gn 2:8) ; en contexte de ravissement céleste → les Cieux (*shamayim*), car Shaul équivaut « paradis » et « troisième ciel » (2 Co 12:2-4) — un Hébreu rend le ravissement dans sa cosmologie native. Le « paradis » occidental (séjour détaché) n'est pas une réalité H-A. Toujours revenir à la source, jamais s'arrêter à la couche grecque.
@@ -58,7 +58,7 @@ Différence capitale : une trace incertaine, on l'*attend* ; une distorsion, on 
 
 ## Motif 1 — La kavod d'Adam perdue (le vêtement de gloire)
 
-**Scène (témoin) :** Apoc.Mos. 20-21 — Ḥavah : « j'ai été dépouillée de la gloire (*doxa*) dont j'étais revêtue ». Adam et Ḥavah se découvrent « dénudés » de la gloire, non du corps.
+**Scène (témoin) :** Apoc.Mos. 20-21 — Ḥawah : « j'ai été dépouillée de la gloire (*doxa*) dont j'étais revêtue ». Adam et Ḥawah se découvrent « dénudés » de la gloire, non du corps.
 
 **Triangulation (témoins juifs indépendants) :**
 - **✓ Qumrân, hébreu, verbatim** : *kol kevod Adam*, « toute la gloire d'Adam » — expression figée : **1QS 4:22-23** (« Dieu les a choisis pour une alliance éternelle, et à eux appartiendra toute la gloire d'Adam ») ; **CD 3:20** (« ceux qui s'y tiennent sont destinés à la vie éternelle, et toute la gloire d'Adam sera leur ») ; **1QHᵃ 4:14-15** (Hodayot). La gloire d'Adam, perdue puis **à recouvrer** par la communauté.
@@ -85,7 +85,7 @@ Différence capitale : une trace incertaine, on l'*attend* ; une distorsion, on 
 
 ---
 
-## Motif 3 — Le récit de la Chute par Ḥavah
+## Motif 3 — Le récit de la Chute par Ḥawah
 
 **Scène (témoin) :** Apoc.Mos. 15-30 — long récit à la première personne : le serpent instrument de l'adversaire, le serment, le moment de manger, « les yeux s'ouvrent », la couverture de figuier, la venue d'Elohim au jardin.
 
@@ -136,7 +136,7 @@ Différence capitale : une trace incertaine, on l'*attend* ; une distorsion, on 
 
 ## Motif 7 — Le remède : arbre de vie et guérison eschatologique (« huile de miséricorde »)
 
-**Scène (témoin) :** Apoc.Mos. 9-14 — Ḥavah et Shet envoyés au Paradis chercher l'huile de l'arbre de miséricorde ; l'être céleste refuse « jusqu'aux derniers jours ».
+**Scène (témoin) :** Apoc.Mos. 9-14 — Ḥawah et Shet envoyés au Paradis chercher l'huile de l'arbre de miséricorde ; l'être céleste refuse « jusqu'aux derniers jours ».
 
 **Triangulation :**
 - **Arbre de vie** : Gn 2-3 (ONT) — substrat.
@@ -174,7 +174,7 @@ Différence capitale : une trace incertaine, on l'*attend* ; une distorsion, on 
 
 ## Motif 10 — Les tablettes de pierre et d'argile (la transmission)
 
-**Scène (témoin) :** Vita 49-50 — Ḥavah ordonne à Shet d'écrire le récit sur deux tablettes (l'une de pierre, l'autre d'argile), pour qu'il survive au feu et à l'eau.
+**Scène (témoin) :** Vita 49-50 — Ḥawah ordonne à Shet d'écrire le récit sur deux tablettes (l'une de pierre, l'autre d'argile), pour qu'il survive au feu et à l'eau.
 
 **Triangulation :**
 - **Josèphe, *Antiquités* 1.70-71** (Iᵉʳ s. è.c.) : les descendants de Shet inscrivent leur savoir sur **deux colonnes**, l'une de brique/argile, l'autre de pierre, précisément pour survivre à la destruction par le feu et par le déluge. Motif séthien indépendant et ancien.
@@ -190,7 +190,7 @@ Différence capitale : une trace incertaine, on l'*attend* ; une distorsion, on 
 |---|---|---|---|
 | 1 | Kavod d'Adam perdue | fidèle au réel | **corps** — pièce maîtresse |
 | 2 | Rupture → mort | fidèle au réel | **corps** (médicalisation → notes) |
-| 3 | Chute racontée par Ḥavah | fidèle au réel | **corps** (serpent = *naḥash* fonctionnel ; Satan → notes) |
+| 3 | Chute racontée par Ḥawah | fidèle au réel | **corps** (serpent = *naḥash* fonctionnel ; Satan → notes) |
 | 4 | Chute de l'adversaire (refus de se prosterner) | trace possible | **note** |
 | 5 | Shet et la lignée | fidèle au réel | **corps** |
 | 6 | Eden-sanctuaire / sépulture | fidèle au réel | **corps** (choréographie angélique → notes) |
@@ -219,14 +219,14 @@ Les 16 événements du récit passés au filtre. `[G]` grec, `[L]` latin, `[2]` 
 
 **III. La mort d'Adam (le cœur)**
 9. `[2]` **Maladie et rassemblement des enfants** — Motif 2. → **CORPS** ; ~~« 70 plaies »~~ → *note*.
-10. `[G]` **Le grand récit de la Chute par Ḥavah** — Motifs 1 + 3, **la kavod perdue**. → **CORPS — pièce maîtresse**. Serpent = *naḥash* fonctionnel ; ~~satanologie~~ → *note*.
+10. `[G]` **Le grand récit de la Chute par Ḥawah** — Motifs 1 + 3, **la kavod perdue**. → **CORPS — pièce maîtresse**. Serpent = *naḥash* fonctionnel ; ~~satanologie~~ → *note*.
 11. `[2]` **La quête du remède + la bête attaque Shet** — Motifs 7 + 9. → **CORPS** : arbre de vie + désalignement (*radah*). ~~« huile de miséricorde / attente messianique »~~ → *note*.
 12. `[G]` ~~**Montée de l'âme d'Adam aux cieux**~~ — Motif 8, **distorsion** → **écarté**. *(L'attente / résurrection corporelle peut affleurer sobrement — Daniel 12.)*
 
 **IV. Sépulture et clôture**
 13. `[2]` **Signes cosmiques** (soleil et lune s'obscurcissent) — poids cosmique, non seulement personnel, de la mort de l'adam. → **CORPS** sobre (ou *note*).
 14. `[2]` **Sépulture d'Adam et Hevel dans l'enceinte d'Eden** — Motif 6. → **CORPS** ; ~~choréographie funéraire angélique~~ → *note*.
-15. `[2]` **Mort de Ḥavah, sépulture conjointe.** → **CORPS**.
+15. `[2]` **Mort de Ḥawah, sépulture conjointe.** → **CORPS**.
 16. `[L]` **Les tablettes de Shet** — Motif 10, corroboré Josèphe. → **CORPS** comme cadre de transmission.
 
 **Arc de la V1** (les blocs les mieux corroborés, dans l'ordre) : **1 → 5-6-7 → 9 → 10 → 11 → 13-14 → 15 → 16**, avec le bloc **10** (kavod perdue) comme centre de gravité. Blocs *note*/écartés tenus hors du corps dès la V1.

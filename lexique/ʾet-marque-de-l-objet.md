@@ -48,7 +48,7 @@ Un second mot s'écrit אֵת, ==avec les mêmes lettres, les mêmes voyelles, e
 
 Rien dans l'écriture ne les sépare. ==Un seul verset porte les deux==, à trois mots d'écart, et c'est celui de [[Ḥanokh-qui-marche-avec-Elohim|Ḥanokh]] :
 
-> *vayithalekh Ḥanokh ==ʾet==-haʾElohim ... aḥarei holido ==ʾet== Metoushelaḥ*
+> *wayithalekh Ḥanokh ==ʾet==-haʾElohim ... aḥarei holido ==ʾet== Metoushelaḥ*
 
 Le premier dit ==avec qui il marchait==. Le second dit ==qui il a engendré==. Même graphie, deux offices.
 

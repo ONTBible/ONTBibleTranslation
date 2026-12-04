@@ -16,11 +16,11 @@ Le nom moderne du site est ce qui frappe : ==Nimroud==. La ville que [[Nimrod]] 
 
 Le corpus ne le sait pas et ne le dit pas — c'est l'archéologie qui l'a nommée ainsi. Mais le rapprochement vaut d'être noté : ==le **Shem** a tenu==, sous la terre, pendant trois millénaires.
 
-Elle sera l'une des capitales de l'empire assyrien, avec [[Ninveh]].
+Elle sera l'une des capitales de l'empire assyrien, avec [[Ninweh]].
 
 ## Voir aussi
 
-Ce qu'elle complète : [[Ninveh]], [[Reḥovot-Ir]], dans [[ʾAssur]] — fondées par [[Nimrod]].
+Ce qu'elle complète : [[Ninweh]], [[Reḥovot-Ir]], dans [[ʾAssur]] — fondées par [[Nimrod]].
 
 ## Source
 

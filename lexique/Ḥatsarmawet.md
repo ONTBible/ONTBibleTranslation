@@ -1,4 +1,4 @@
-# Ḥatsarmavet
+# Ḥatsarmawet
 
 ## Prononciation
 
@@ -10,7 +10,7 @@ Le *ts* est un ==tsade== : d'un seul geste, comme dans « tsar ».
 
 ## Le Shem
 
-(*Ḥatsarmavet* / חֲצַרְמָוֶת). Littéralement ==la cour de la mort== — *hatser*, l'enclos ou la cour, et *mavet*, la mort.
+(*Ḥatsarmawet* / חֲצַרְמָוֶת). Littéralement ==la cour de la mort== — *hatser*, l'enclos ou la cour, et *mavet*, la mort.
 
 Le **Shem** est ==saisissant==, et le corpus ne l'explique pas.
 

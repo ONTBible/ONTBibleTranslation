@@ -34,7 +34,7 @@ C'est écrit ici pour qu'aucune lecture future ne les fonde. Celui qui rencontre
 
 ## Formes
 
-ʿinnah · ʿinnu · veʿinnu · veʿinnitem · vateʿanneha · vehitʿanni · ʿannoto · yeʿannu · ʿannotekha · teʿannun · ʿanneh · meʿannayikh
+ʿinnah · ʿinnu · weʿinnu · veʿinnitem · vateʿanneha · vehitʿanni · ʿannoto · yeʿannu · ʿannotekha · teʿannun · ʿanneh · meʿannayikh
 
 ## Source
 

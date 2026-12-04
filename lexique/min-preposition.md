@@ -102,7 +102,7 @@ L'hébreu n'a pas de « plus que ». Il dit : *grand ==hors de== X*.
 C'est étrange une seconde, puis c'est limpide : ==une comparaison est un
 écart==, et l'on mesure un écart depuis un point. [[Qayin]], *Bereshit* 4 :
 
-> *gadol ʿavoni mi-nesoʾ*
+> *gadol ʿawoni mi-nesoʾ*
 
 Le verrouillé rend « mon iniquité est trop grande à porter ». Mot à mot :
 ==grande, mon iniquité, hors de la porter== — elle a dépassé le point où l'on

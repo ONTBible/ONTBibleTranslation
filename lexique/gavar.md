@@ -10,7 +10,7 @@ Le *v* est un ==bet sans dagesh==. Le *r* est un resh : ==roulé ou raclé selon
 
 ## Quatre fois en un chapitre, et ce sont des eaux
 
-Le verbe entre dans le corpus au moment du **mabbul**, et il y entre en rafale. *Et les eaux l'emportèrent* (*vayigberu hamayim* / וַיִּגְבְּרוּ הַמַּיִם), *Genèse* 7:18. Puis : *et les eaux l'emportèrent extrêmement* (*vehamayim gavru* / וְהַמַּיִם גָּבְרוּ), verset 19. Puis au verset 20, puis au verset 24, cent cinquante jours durant.
+Le verbe entre dans le corpus au moment du **mabbul**, et il y entre en rafale. *Et les eaux l'emportèrent* (*wayigberu hamayim* / וַיִּגְבְּרוּ הַמַּיִם), *Genèse* 7:18. Puis : *et les eaux l'emportèrent extrêmement* (*wehamayim gavru* / וְהַמַּיִם גָּבְרוּ), verset 19. Puis au verset 20, puis au verset 24, cent cinquante jours durant.
 
 Sur les vingt-cinq emplois du témoin, ==cinq sont dans *Bereshit*, et quatre d'entre eux dans ce seul chapitre==. Aucun mot de la famille n'est aussi concentré.
 
@@ -22,7 +22,7 @@ Ce qu'il faut entendre dans ce verbe est donc très concret, et ce n'est pas « 
 
 Va voir la scène où le mot montre entièrement sa mécanique, parce qu'elle le fait paraître ==deux fois, pour les deux camps==.
 
-Une bataille dans le désert. [[Mosheh]] est sur la colline, les mains levées. Et le texte : *quand [[Mosheh]] levait sa main, Israel l'emportait* (*vegavar Yisrael* / וְגָבַר יִשְׂרָאֵל) ; *et quand il reposait sa main, Amaleq l'emportait* (*vegavar ʿAmaleq* / וְגָבַר עֲמָלֵק), *Exode* 17:11.
+Une bataille dans le désert. [[Mosheh]] est sur la colline, les mains levées. Et le texte : *quand [[Mosheh]] levait sa main, Israel l'emportait* (*wegavar Yisrael* / וְגָבַר יִשְׂרָאֵל) ; *et quand il reposait sa main, Amaleq l'emportait* (*wegavar ʿAmaleq* / וְגָבַר עֲמָלֵק), *Exode* 17:11.
 
 Le même verbe pour les deux. ==Il ne désigne pas un camp, il désigne une position dans un rapport== — et cette position se renverse à chaque fois qu'un bras retombe. Un mot qui nommerait une qualité ne pourrait pas basculer d'un côté à l'autre dans une seule phrase.
 
@@ -42,7 +42,7 @@ Le mot sert enfin à dire ce qui gagne à la fin, et là il change de sujet sans
 
 Regarde ce verset deux fois, parce qu'il porte ==les deux racines de cette famille de fiches dans une seule ligne== : la hauteur qui mesure l'écart, et l'emportement qui décide de l'issue. Ce qui est au-dessus n'est pas une armée : c'est une fidélité tenue. Et le verbe des eaux du **mabbul** est celui-là même qui dit ce qui a, cette fois, ==recouvert== le reste.
 
-L'autre lieu où il désigne un aîné fonctionne pareil : *car Yehudah l'emporta sur ses frères* (*ki Yehudah gavar beʾeḥav* / כִּי יְהוּדָה גָּבַר בְּאֶחָיו), *1 Chroniques* 5:2 — non parce qu'il était le plus fort, mais parce que le rang est passé par lui.
+L'autre lieu où il désigne un aîné fonctionne pareil : *car Yehudah l'emporta sur ses frères* (*ki Yehudah gavar beʾeḥaw* / כִּי יְהוּדָה גָּבַר בְּאֶחָיו), *1 Chroniques* 5:2 — non parce qu'il était le plus fort, mais parce que le rang est passé par lui.
 
 ## Ce sur quoi cette fiche repose
 
@@ -52,7 +52,7 @@ La fiche ne refait pas la distinction entre **gibbor** et **gevurah** : elle s'a
 
 ## Formes
 
-gavar · gavru · gaveru · vayigberu · vegavar · yigbar · yitgabar · yitgabaru · yegaber · higbir · vehigbir · nagbir · vegibbarti · vegibbartim
+gavar · gavru · gaveru · wayigberu · vegavar · yigbar · yitgabar · yitgabaru · yegaber · higbir · vehigbir · nagbir · vegibbarti · vegibbartim
 
 ## Source
 

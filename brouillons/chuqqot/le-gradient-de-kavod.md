@@ -189,7 +189,7 @@ textes qui comptent se trompent sur ce qu'ils ont vu.
 - *Genèse* 1:6-8 (verrouillé) — le *raqia*, tendu entre les eaux.
 - *Genèse* 7:11 (verrouillé) — les écluses d'en haut, qui supposent les eaux retenues.
 - *Deutéronome* 10:14 et *1 Rois* 8:27 (à écrire) — *shemey ha-shamayim*, l'ambiguïté maintenue.
-- *Toledot Adam ve-Ḥavah* (brouillon) — Eden comme Lieu très **qodesh**, l'homologie déjà inscrite dans sa table des motifs.
+- *Toledot Adam ve-Ḥawah* (brouillon) — Eden comme Lieu très **qodesh**, l'homologie déjà inscrite dans sa table des motifs.
 
 ---
 

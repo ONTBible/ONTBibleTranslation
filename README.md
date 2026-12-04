@@ -167,7 +167,7 @@ travail, non — il change à chaque ouverture de panneau.
 
 | | |
 |---|---|
-| Slots | **3 rédigés sur 70** — *Bereshit*, *Toledot Adam ve-Ḥavah*, *Sefar Gibbaraya* |
+| Slots | **3 rédigés sur 70** — *Bereshit*, *Toledot Adam ve-Ḥawah*, *Sefar Gibbaraya* |
 | Unités | 39 chapitres + 2 feuilles d'introduction — **781 versets** |
 | Glossaire | **105 entrées**, dont 47 intraduisibles balisés |
 | Index | 2 033 occurrences |

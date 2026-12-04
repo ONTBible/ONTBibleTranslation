@@ -22,7 +22,7 @@ Ce que [[Noaḥ]] a prononcé sur [[Kenaʿan]], David l'accomplit — non en dé
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père. Ses frères kenaʿani : [[Tsidon]], [[Ḥet]], [[Emori]], [[Girgashi]], [[Ḥivi]], [[Arqi]], [[Sini]], [[Arvadi]], [[Tsemari]], [[Ḥamati]].
+Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père. Ses frères kenaʿani : [[Tsidon]], [[Ḥet]], [[Emori]], [[Girgashi]], [[Ḥiwi]], [[Arqi]], [[Sini]], [[Arwadi]], [[Tsemari]], [[Ḥamati]].
 
 Ce que sa ville devient : Yeroushalayim, prise par David.
 

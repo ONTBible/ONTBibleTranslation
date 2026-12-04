@@ -23,7 +23,7 @@ Voici la scène. Tiens-toi dedans avant de chercher une définition.
 
 [[ʾAvraham]] vient d'apprendre qu'il aura un fils à cent ans. Il tombe la face
 contre terre, et il rit. Puis, couché là, il ==dit quelque chose== — mais rien ne
-sort de sa bouche. Le corpus écrit *vayomer bilibbo* (בְּלִבּוֹ) : il formula
+sort de sa bouche. Le corpus écrit *wayomer bilibbo* (בְּלִבּוֹ) : il formula
 ==dans son lev==.
 
 Pèse cette phrase. Il n'a pas ==ressenti== quelque chose. Il a ==prononcé un
@@ -156,7 +156,7 @@ pour le regard qui va au ==levav==.
 
 ## Formes
 
-lev · levav · libbo · el-libbo · el libbo · bilibbo · vayomer bilibbo · maḥshevot libbo · libbekhem · levavkha · yetser lev
+lev · levav · libbo · el-libbo · el libbo · bilibbo · wayomer bilibbo · maḥshevot libbo · libbekhem · levavkha · yetser lev
 
 ## Source
 

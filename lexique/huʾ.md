@@ -46,7 +46,7 @@ lecteur ne reconnaît plus. Alors le narrateur s'arrête et pose un pronom :
 
     ʿEmeq ha-Siddim — huʾ Yam ha-Melach
     ʿEn Mishpat — hiʾ [[Qadesh]]
-    ʿEmeq Shaveh — huʾ ʿEmeq ha-Melekh
+    ʿEmeq Shaweh — huʾ ʿEmeq ha-Melekh
     Belaʿ — hiʾ [[Tsoʿar]]
 
 Un mot, et l'ancien nom est raccordé à celui qu'on connaît. ==Ce n'est pas une

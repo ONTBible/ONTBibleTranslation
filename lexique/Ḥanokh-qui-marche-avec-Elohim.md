@@ -24,11 +24,11 @@ Et le corpus tire du **Shem** une seconde lecture, qui vaut pour un homme et non
 
 Puis arrive le septième depuis l'**ʾadam**, et un verbe casse le rythme.
 
-Il *cheminait* — (*vayithalekh* / וַיִּתְהַלֵּךְ), hitpael de (*halakh* / הָלַךְ). La forme compte : ce n'est pas un acte ponctuel mais ==un mode d'existence continu et réciproque==. Cheminer avec quelqu'un, dans cette langue, c'est partager le même chemin dans la durée, pas à pas. Un seul verbe, et la généalogie cesse d'être une liste.
+Il *cheminait* — (*wayithalekh* / וַיִּתְהַלֵּךְ), hitpael de (*halakh* / הָלַךְ). La forme compte : ce n'est pas un acte ponctuel mais ==un mode d'existence continu et réciproque==. Cheminer avec quelqu'un, dans cette langue, c'est partager le même chemin dans la durée, pas à pas. Un seul verbe, et la généalogie cesse d'être une liste.
 
 Il chemine ainsi trois cents ans. Et à la fin, le texte refuse son propre refrain.
 
-Il n'écrit pas *vayamot*, il mourut. Il écrit ==il n'était plus== — (*veʾeinenu* / וְאֵינֶנּוּ), littéralement *et il n'est pas là* — car **ʾElohim** l'avait pris. Le verbe est (*laqaḥ* / לָקַח), prendre, emporter, et **ʾElohim** en est le sujet actif.
+Il n'écrit pas *wayamot*, il mourut. Il écrit ==il n'était plus== — (*weʾeinenu* / וְאֵינֶנּוּ), littéralement *et il n'est pas là* — car **ʾElohim** l'avait pris. Le verbe est (*laqaḥ* / לָקַח), prendre, emporter, et **ʾElohim** en est le sujet actif.
 
 Le texte ne dit pas où, ni comment. La règle de l'ONT est de ne pas combler, et ici le silence n'est pas une lacune : ==c'est le constat même==. Un homme a cheminé avec **ʾElohim**, **ʾElohim** a cheminé avec lui jusqu'au bout du chemin, et l'a emporté. Il est le seul de tout le corpus hébreu à qui la formule de mort n'est pas appliquée.
 

@@ -30,7 +30,7 @@ L'adjectif paraît ==37 fois==. ==Dans un seul de ces versets il y a un **lev**.
 
 Et ce verset-là est précisément celui qui sépare les deux choses.
 
-Un **naviʾ** est envoyé oindre un roi. Il voit l'aîné, grand, bien fait, et il pense avoir trouvé. Alors **YHWH** l'arrête : *ne regarde pas son apparence ni la hauteur de sa **qomah*** (*veʾel gevoah qomato* / וְאֶל גְּבֹהַּ קוֹמָתוֹ) *… car l'**ʾadam** regarde aux yeux, et **YHWH** regarde au **levav*** (*vaYHWH yirʾeh lalevav* / וַיהוָה יִרְאֶה לַלֵּבָב), *1 Samuel* 16:7.
+Un **naviʾ** est envoyé oindre un roi. Il voit l'aîné, grand, bien fait, et il pense avoir trouvé. Alors **YHWH** l'arrête : *ne regarde pas son apparence ni la hauteur de sa **qomah*** (*weʾel gevoah qomato* / וְאֶל גְּבֹהַּ קוֹמָתוֹ) *… car l'**ʾadam** regarde aux yeux, et **YHWH** regarde au **levav*** (*vaYHWH yirʾeh lalevav* / וַיהוָה יִרְאֶה לַלֵּבָב), *1 Samuel* 16:7.
 
 Vois ce qui se passe. La seule fois où cet adjectif croise un **lev** dans tout le témoin, ==c'est pour être écarté par lui==. Le mot de la hauteur et le mot du lieu où l'on décide se rencontrent une fois, et la rencontre sert à dire que ==l'un ne renseigne pas sur l'autre==.
 

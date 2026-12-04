@@ -8,7 +8,7 @@ Le *ts* se dit ==d'un seul geste==, comme dans « tsar » : ce n'est pas un *t* 
 
 ## Sortir — et le contraire exact de *bo*
 
-Ce verbe et *bo* forment une paire, et le corpus s'en sert comme d'une seule opération à deux sens : ce qui entre, ce qui sort. Le soleil ==sort== le matin (*Genèse* 19:23) et ==rentre== le soir (*Genèse* 15:17). Le corbeau de [[Noaḥ]] fait les deux à la fois — *yatsoʾ vashuv*, sortant et revenant, sans jamais se poser (*Genèse* 8:7).
+Ce verbe et *bo* forment une paire, et le corpus s'en sert comme d'une seule opération à deux sens : ce qui entre, ce qui sort. Le soleil ==sort== le matin (*Genèse* 19:23) et ==rentre== le soir (*Genèse* 15:17). Le corbeau de [[Noaḥ]] fait les deux à la fois — *yatsoʾ washuv*, sortant et revenant, sans jamais se poser (*Genèse* 8:7).
 
 À la forme causative, *hotsiʾ* : ==faire sortir==. Et c'est là que le verbe devient considérable.
 
@@ -42,7 +42,7 @@ Les 34 emplois de *Genèse* 1-19 et la forme d'*Exode* 20:2 / *Deutéronome* 5:6
 
 ## Formes
 
-yatsaʾ · vayetseʾ · yatsoʾ vashuv · totseʾ haʾaretz · vatotseʾ haʾaretz · hotseʾ min hamaqom · vayotseʾ ʾoto haḥutsah · ʾasher yetseʾ mimmeekha · hashemesh yatsa al haʾarets
+yatsaʾ · vayetseʾ · yatsoʾ washuv · totseʾ haʾaretz · watotseʾ haʾaretz · hotseʾ min hamaqom · wayotseʾ ʾoto haḥutsah · ʾasher yetseʾ mimmeekha · hashemesh yatsa al haʾarets
 
 ## Source
 

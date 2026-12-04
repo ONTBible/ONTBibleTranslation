@@ -61,7 +61,7 @@ qu'un fondeur d'idoles l'emploie pour son métier==.
 > יַעֲזָב אִישׁ אֶת אָבִיו וְאֶת אִמּוֹ וְדָבַק בְּאִשְׁתּוֹ וְהָיוּ לְבָשָׂר אֶחָד
 >
 > un **ʾish** quittera son père et sa mère, il **davaq** à son **ʾishto**
-> (*vedavaq* / וְדָבַק), et ils deviendront **basar** **ʾeḥad**
+> (*wedavaq* / וְדָבַק), et ils deviendront **basar** **ʾeḥad**
 > (*levasar ʾeḥad* / לְבָשָׂר אֶחָד) — (*Genèse* 2:24)
 
 Pas « s'approcher ». Pas « aimer ». Pas « épouser ». ==Un mot d'armurier.==
@@ -78,7 +78,7 @@ texte dit qu'elle *se fatigua* —, et alors :
 
 > וַתִּדְבַּק יָדוֹ אֶל הַחֶרֶב
 >
-> et sa main **davaq** à l'épée (*vatidbaq yado* / וַתִּדְבַּק יָדוֹ) —
+> et sa main **davaq** à l'épée (*watidbaq yado* / וַתִּדְבַּק יָדוֹ) —
 > (*2 Samuel* 23:10)
 
 Quand la chose s'arrête, il faut lui ouvrir les doigts un à un.
@@ -232,7 +232,7 @@ matrimoniale produit l'attache ; il dit qu'elle ==la scelle==.
 
 Avant de raconter la fin de Shelomoh, le livre des *Rois* cite l'avertissement
 dans sa lettre — *vous n'entrerez pas en eux et eux n'entreront pas en vous*
-(*lo tavoʾu vahem vehem lo yavoʾu vakhem* / לֹא תָבֹאוּ בָהֶם וְהֵם לֹא יָבֹאוּ בָכֶם) — puis ajoute,
+(*lo tavoʾu vahem wehem lo yavoʾu vakhem* / לֹא תָבֹאוּ בָהֶם וְהֵם לֹא יָבֹאוּ בָכֶם) — puis ajoute,
 dans la même phrase :
 
 > ==c'est à elles que Shelomoh **davaq**, pour aimer==
@@ -291,7 +291,7 @@ verbe==. Seule l'orientation diffère.
 
 ==Et une attache en engendre d'autres.== Le livre ne lâche plus le mot. Dans le
 champ, le maître lui dit de **davaq** avec ses servantes (*tidbaqin* /
-תִדְבָּקִין — *Ruth* 2:8) ; elle le fait (*vatidbaq* /
+תִדְבָּקִין — *Ruth* 2:8) ; elle le fait (*watidbaq* /
 וַתִּדְבַּק — *Ruth* 2:23), ==jusqu'à la fin des deux moissons==. Une bru
 **davaq** à une belle-mère, et de là à une maisonnée, et de là à un peuple.
 
@@ -305,7 +305,7 @@ tient toutes les autres.
 
 ==Une fille sort voir les filles du pays, et on la prend.==
 
-Le texte ne l'adoucit pas : il la vit, ==il la prit== (*vayiqqaḥ ʾotah* /
+Le texte ne l'adoucit pas : il la vit, ==il la prit== (*wayiqqaḥ ʾotah* /
 וַיִּקַּח אֹתָהּ), et il la coucha et l'humilia. Le verbe est **laqaḥ**, la
 prise.
 
@@ -347,8 +347,8 @@ choisit rien. Il redoute ==ce qui va le rattraper==.
 ==Et la forme causative du verbe le dit plus crûment encore.== Quand l'hébreu
 veut dire *rejoindre quelqu'un au terme d'une poursuite*, il emploie ce
 verbe-là. Lavan court sept jours et ==le colle== — c'est-à-dire le rattrape
-(*vayadbeq ʾoto* / וַיַּדְבֵּק אֹתוֹ, *Genèse* 31:23). Et dans un jour de
-guerre : ==et la bataille le colla== (*vehamilḥamah hidbiqathu* /
+(*wayadbeq ʾoto* / וַיַּדְבֵּק אֹתוֹ, *Genèse* 31:23). Et dans un jour de
+guerre : ==et la bataille le colla== (*wehamilḥamah hidbiqathu* /
 וְהַמִּלְחָמָה הִדְבִּיקָתְהוּ, *Juges* 20:42).
 
 Le même mot dit donc ==adhérer== et ==rattraper==. Ce ne sont pas deux sens :
@@ -471,7 +471,7 @@ ce qui se dérobe==.
 
 - *==Une pièce vient du vault lui-même, et c'est la première fois.== *Genèse* 19:19, en brouillon, porte déjà un **davaq** rendu : *de peur que le **raʿ** ne me colle*. La ḥuqqah s'y appuie sans rien ajouter au texte. ==Deux fichiers du vault écrivent ce verbe en italique== — `bereshit-2.md` et `bereshit-19.md` — et devront passer au gras quand la passe de **davaq** les atteindra ; ==cette ḥuqqah ne les a pas touchés==, la décision appartenant à la session qui tient la fiche.*
 
-- *==Candidats intraduisibles, à trancher par l'auteur.== ==Le construit `basar ʾeḥad`== d'abord : il s'écrit ici en deux gras séparés, `**basar**` et `**ʾeḥad**`, parce que le §2.5 déclare les deux mots et non leur couple. C'est un syntagme lexicalisé, comme **tsedaqah umishpat** et **tov varaʿ** ==qui ont, eux, leur propre puce==. ==Signalé, non tranché.== Ensuite ==*deveq*== et ses formes — le joint, la soudure, ce qui adhère —, qui paraissent ici plusieurs fois : ce sont les formes nominales de **davaq**, et le §2.5 ter veut qu'une fiche déclare les formes qui lui appartiennent. ==Elles relèvent donc de `lexique/davaq.md`, non d'une puce à part.== Enfin ==*yaḥid*==, qui ne vaut sans doute que comme contraire déclaré dans la fiche d'**ʾeḥad**, où il est déjà.*
+- *==Candidats intraduisibles, à trancher par l'auteur.== ==Le construit `basar ʾeḥad`== d'abord : il s'écrit ici en deux gras séparés, `**basar**` et `**ʾeḥad**`, parce que le §2.5 déclare les deux mots et non leur couple. C'est un syntagme lexicalisé, comme **tsedaqah umishpat** et **tov waraʿ** ==qui ont, eux, leur propre puce==. ==Signalé, non tranché.== Ensuite ==*deveq*== et ses formes — le joint, la soudure, ce qui adhère —, qui paraissent ici plusieurs fois : ce sont les formes nominales de **davaq**, et le §2.5 ter veut qu'une fiche déclare les formes qui lui appartiennent. ==Elles relèvent donc de `lexique/davaq.md`, non d'une puce à part.== Enfin ==*yaḥid*==, qui ne vaut sans doute que comme contraire déclaré dans la fiche d'**ʾeḥad**, où il est déjà.*
 
 - *==Des Shemot paraissent ici sans marque, faute de fiche== : Shelomoh, Dinah, Shekhem, ʿOrpah, Ruth, Naaman, Israel, Lavan, Ramot-Gilʿad et le Léviathan. Huit en ont une et sont marqués : [[Moav]], [[Prat]], [[Yehoshua]], [[Lot]], [[Sedom]], [[Mitsrayim]], [[Pelishtim]] et [[Yaʿaqov]]. Le cas de Shekhem demande un arbitrage — `lexique/Shekhem.md` existe, mais c'est ==le lieu==, l'épaule de la terre ; l'homme de *Genèse* 34 est un homographe, et le §2.10 réserve les homographes à l'auteur.*
 
@@ -481,7 +481,7 @@ ce qui se dérobe==.
 
 - *==Le texte de Shaul est resté dehors, délibérément.== *El ha-Qorintiyim* 6:15-17 est la pièce que la matière tient pour décisive : il cite *Genèse* 2:24 et met en regard l'union à une prostituée et l'union à **YHWH**. Deux raisons de ne pas l'employer. D'abord le §7 : les *Igerot* de Shaul relèvent du traitement obligatoire avec l'auteur, et aucune n'est écrite. Ensuite parce que ==ce qu'il apporte, l'hébreu le portait déjà== — *Josué* 23 oppose les deux **davaq** dans un même chapitre, et il le fait sans qu'on ait à passer par *soma* et *pneuma*. ==À trancher par l'auteur== si le passage doit y entrer le jour où la lettre sera écrite.*
 
-- *==Un relevé pour le §4.17.== *Genèse* 34:2 enchaîne *vayar* et *vayiqqaḥ* — il la vit, il la prit. C'est la forme que le §4.17 décrit comme ==le regard qui convoite==, rendu d'un seul verbe et toujours suivi d'une prise ; le §4.17 ne l'établit que sur les chapitres de *Bereshit* qu'il a examinés, et en voici une occurrence au-delà. ==Signalé, non tranché== : l'objet y est un pronom suffixé et non un nom plein, et le §4.17 dit lui-même qu'une règle syntaxique ne se vérifie pas sur la syntaxe.*
+- *==Un relevé pour le §4.17.== *Genèse* 34:2 enchaîne *vayar* et *wayiqqaḥ* — il la vit, il la prit. C'est la forme que le §4.17 décrit comme ==le regard qui convoite==, rendu d'un seul verbe et toujours suivi d'une prise ; le §4.17 ne l'établit que sur les chapitres de *Bereshit* qu'il a examinés, et en voici une occurrence au-delà. ==Signalé, non tranché== : l'objet y est un pronom suffixé et non un nom plein, et le §4.17 dit lui-même qu'une règle syntaxique ne se vérifie pas sur la syntaxe.*
 
 - *==Une réserve de numérotation.== *Job* 40-41 porte deux découpages selon les Bibles. Les références données ici suivent ==celui du témoin hébreu==, qui est aussi celui des Bibles françaises courantes : la description des boucliers est en *Job* 41:7-9. Un lecteur d'une Bible anglaise la trouvera huit versets plus loin. ==Le §2.6 prévoit qu'un nom français porte un numéro reçu== ; il ne prévoit pas qu'un même numéro reçu diffère d'une langue à l'autre.*
 

@@ -22,7 +22,7 @@ Les trois maisons de [[Noaḥ]] tiennent chacune un rôle dans le même événem
 
 ## Voir aussi
 
-Sa maison : [[Yafet]] son père ; ses frères [[Gomer]], [[Magog]], [[Yavan]], [[Tuval]], [[Meshekh]], [[Tiras]].
+Sa maison : [[Yafet]] son père ; ses frères [[Gomer]], [[Magog]], [[Yawan]], [[Tuval]], [[Meshekh]], [[Tiras]].
 
 Ce sur quoi il agit : [[Bavel]], et le **mishpat** que les *neviʾim* prononcent.
 

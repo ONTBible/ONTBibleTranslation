@@ -4351,7 +4351,7 @@ s'arrêtait au corps du texte, à l'endroit précis où on le demande.
 en a pas. Sur 2086 translittérations, **829 se résolvent** — 398 vers une entrée
 de glossaire, 431 vers un Shem — et 1257 restent inertes.
 
-**Aucune résolution morphologique, et c'est la décision.** `vayiven` vient de
+**Aucune résolution morphologique, et c'est la décision.** `wayiven` vient de
 `banah`, `lehavdil` de `badal` ; ces règles se codent. Le problème n'est pas leur
 difficulté mais leur **mode d'échec** : une règle qui se trompe ne rend pas le
 mot inerte, elle le rend touchable ==vers la mauvaise fiche==. Le lecteur arrive
@@ -4432,17 +4432,17 @@ formes fléchies, **après son corps** :
 
     ## Formes
 
-    vayomer · vayomru · amarti · vaʾomar
+    wayomer · vayomru · amarti · vaʾomar
 
 Pas au §2.5 du document de référence : celui-ci réserve `**…**` aux
-**intraduisibles**, et y déclarer `vayomer` ferait d'`amar` un intraduisible —
+**intraduisibles**, et y déclarer `wayomer` ferait d'`amar` un intraduisible —
 lui faisant perdre son rendu « formuler » du §3.1. Le même endroit ne peut pas
 dire les deux.
 
 **Le pipeline ne lisait aucune de ces sections.** Trente-quatre fiches, cent
 soixante-quatre formes écrites, zéro effet : `form_index` ne se construisait
 qu'à partir du `CLAUDE.md`. Le contrôle positif était sous le nez — `asah.md`
-déclare `vayaʿas`, et le rapport du même build l'imprimait en inerte à six
+déclare `wayaʿas`, et le rapport du même build l'imprimait en inerte à six
 occurrences. Mesuré par la session du vault sur trois états successifs du vault,
 sans lire une ligne de code.
 

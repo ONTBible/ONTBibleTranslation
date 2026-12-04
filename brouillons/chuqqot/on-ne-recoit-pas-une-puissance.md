@@ -134,7 +134,7 @@ qu'on lui annonce. On ne lui promet pas qu'il recevra quelque chose :
 וְצָלְחָה עָלֶיךָ רוּחַ יְהוָה וְהִתְנַבִּיתָ עִמָּם וְנֶהְפַּכְתָּ לְאִישׁ אַחֵר
 
 et la **Ruaḥ** de **YHWH** fondra sur toi, et tu prononceras avec eux, ==et tu
-seras retourné en un autre **ʾish**== (*venehpakhta leʾish ʾaḥer* /
+seras retourné en un autre **ʾish**== (*wenehpakhta leʾish ʾaḥer* /
 וְנֶהְפַּכְתָּ לְאִישׁ אַחֵר) — (*1 Samuel* 10:6)
 
 *Nehpakhta* est le ==niphal== de *hafakh* (הָפַךְ) — la forme passive-réflexive
@@ -249,7 +249,7 @@ Son maître ne demande pas que l'armée s'en aille. Il demande autre chose :
 
 יְהוָה פְּקַח נָא אֶת עֵינָיו וְיִרְאֶה
 
-**YHWH**, ==ouvre donc ses yeux, et qu'il voie== (*peqaḥ naʾ ʾet ʿeinav* /
+**YHWH**, ==ouvre donc ses yeux, et qu'il voie== (*peqaḥ naʾ ʾet ʿeinaw* /
 פְּקַח נָא אֶת עֵינָיו) — (*2 Rois* 6:17)
 
 Les yeux s'ouvrent, et la montagne est pleine de chevaux et de chars de feu.
@@ -353,7 +353,7 @@ quatrième, la phrase revient encore, et elle ne finit pas pareil :
 וַיַּעֲשׂוּ כֵן הַחַרְטֻמִּים בְּלָטֵיהֶם לְהוֹצִיא אֶת הַכִּנִּים וְלֹא יָכֹלוּ
 
 et les *ḥartumim* firent de même par leurs procédés pour faire sortir la
-vermine, ==et ils ne purent pas== (*veloʾ yakholu* / וְלֹא יָכֹלוּ) —
+vermine, ==et ils ne purent pas== (*weloʾ yakholu* / וְלֹא יָכֹלוּ) —
 (*Exode* 8:14)
 
 Et ce sont eux qui nomment ce qui les arrête : אֶצְבַּע אֱלֹהִים הִוא — « c'est
@@ -423,7 +423,7 @@ et je prélèverai de la **Ruaḥ** qui est sur toi, et je poserai sur eux —
 (*Nombres* 11:17)
 
 Soixante-dix hommes se tiennent autour de la tente ; la **Ruaḥ** ==se pose==
-sur eux — *vatanaḥ*, encore *nuaḥ*, le verbe de *Ésaïe* 11:2 — et ils
+sur eux — *watanaḥ*, encore *nuaḥ*, le verbe de *Ésaïe* 11:2 — et ils
 prononcent. Mais lis la ligne suivante, parce qu'elle est la vraie :
 
 וַיִּשָּׁאֲרוּ שְׁנֵי אֲנָשִׁים בַּמַּחֲנֶה ... וַתָּנַח עֲלֵיהֶם הָרוּחַ
@@ -584,11 +584,11 @@ propre ḥuqqah, et il ne se traitera pas en trois paragraphes.
 - *Nombres* 11:16-29 (à écrire) — les soixante-dix, les deux du camp, et le souhait de [[Mosheh]].
 - *Deutéronome* 13:2-4 (à écrire) — le signe qui arrive et qui ne prouve rien.
 - *Juges* 6:34 (à écrire) — la **Ruaḥ** qui revêt Gidʿon, et le sujet du verbe.
-- *1 Samuel* 10:6 (à écrire) — *venehpakhta leʾish ʾaḥer*, retourné en un autre **ʾish**.
+- *1 Samuel* 10:6 (à écrire) — *wenehpakhta leʾish ʾaḥer*, retourné en un autre **ʾish**.
 - *1 Rois* 18:41-44 (à écrire) — le bruit de la pluie, et le ciel encore vide.
 - *2 Rois* 3:15 (à écrire) — le musicien qu'on fait venir avant que la main vienne.
 - *2 Rois* 4:27 (à écrire) — *heʿlim mimenni*, un **naviʾ** qui déclare son **ʿolam**.
-- *2 Rois* 6:17 (à écrire) — *peqaḥ naʾ ʾet ʿeinav* : les yeux, et non la montagne.
+- *2 Rois* 6:17 (à écrire) — *peqaḥ naʾ ʾet ʿeinaw* : les yeux, et non la montagne.
 - *Ésaïe* 11:2-3 (à écrire) — les six, et le souffle sur lequel elles se referment.
 - *Ésaïe* 28:11 et *Sophonie* 3:9 (à écrire) — l'autre *lashon*, et la *safah* clarifiée.
 - *Michée* 3:8 (à écrire) — rempli de **Ruaḥ**, de **mishpat** et de **gevurah**.

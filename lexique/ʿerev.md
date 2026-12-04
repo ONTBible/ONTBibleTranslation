@@ -29,7 +29,7 @@ La formule du récit d'ouverture dit ==le soir, puis le matin==. On y a vu une b
 
 L'ordre suit ce que fait la journée : on part du ==mêlé== et l'on va vers le ==distinct==. Chaque jour du récit refait, en petit, le geste qui fonde le récit entier — quelque chose passe de l'indistinct à l'ordonné.
 
-Le mot du commencement, *tohu vavohu*, dit d'ailleurs la même chose : ==sans ordre ni fonction ni habitant==. Le soir en est l'écho quotidien.
+Le mot du commencement, *tohu wavohu*, dit d'ailleurs la même chose : ==sans ordre ni fonction ni habitant==. Le soir en est l'écho quotidien.
 
 ## Ce sur quoi cette fiche repose
 

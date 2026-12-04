@@ -40,7 +40,7 @@ le meilleur relais dont on dispose, mais c'est devenu chez nous un connecteur
 de livre, qui introduit et n'indique rien. *Hinneh* n'introduit pas : il
 ==tend le bras==.
 
-## Le vehinneh : ce que quelqu'un découvre
+## Le wehinneh : ce que quelqu'un découvre
 
 Le mot a deux offices, et le premier est le plus beau.
 
@@ -49,15 +49,15 @@ récit ==dans les yeux de celui qui voit==.
 
 Regardez la mécanique dans quatre scènes du corpus.
 
-[[Noaḥ]] ôte le couvercle de l'arche (*tevah*), *vayarʾ vehinneh* — il examine, et
+[[Noaḥ]] ôte le couvercle de l'arche (*tevah*), *wayarʾ wehinneh* — il examine, et
 voilà, la face du sol est sèche. Quelques versets plus tôt, la colombe revient
-au soir, *vehinneh* — et voilà, une feuille d'olivier arrachée dans son bec.
+au soir, *wehinneh* — et voilà, une feuille d'olivier arrachée dans son bec.
 
-[[ʾAvraham]] lève les yeux à l'entrée de la tente, *vayarʾ vehinneh* — et
+[[ʾAvraham]] lève les yeux à l'entrée de la tente, *wayarʾ wehinneh* — et
 voilà, trois **ʾish** debout près de lui.
 
 Et [[ʾAvraham]] encore, au matin, regarde vers [[Sedom]] et [[ʿAmorah]],
-*vayarʾ vehinneh* — et voilà, la fumée du pays monte comme la fumée d'une
+*wayarʾ wehinneh* — et voilà, la fumée du pays monte comme la fumée d'une
 fournaise.
 
 Dans les quatre, ==le lecteur apprend la chose en même temps que le
@@ -66,9 +66,9 @@ dit autre chose : il ==cède le regard==. *Vehinneh* est la marque de ce qui
 n'était pas attendu.
 
 L'ONT lui donne son propre signe. Le §4.17 fixe la forme : quand l'hébreu écrit
-*raʾah* + *ʾet* + *vehinneh*, on rend ==par un tiret==, et le corpus verrouillé
+*raʾah* + *ʾet* + *wehinneh*, on rend ==par un tiret==, et le corpus verrouillé
 le fait déjà — « **ʾElohim** examina la Terre — et voilà qu'elle s'était
-corrompue » (*vehinneh nishḥatah*).
+corrompue » (*wehinneh nishḥatah*).
 
 ## Et **ʾElohim** regarde ainsi lui aussi
 
@@ -129,7 +129,7 @@ corpus emploie les deux, et ==le témoin leur donne deux entrées distinctes==.
 
 *Bereshit* 15 les met dans ==le même verset==. [[ʾAvram]] proteste :
 
-> *hen* — à moi tu n'as pas donné de semence, *vehinneh* le fils de ma maison
+> *hen* — à moi tu n'as pas donné de semence, *wehinneh* le fils de ma maison
 > m'hérite.
 
 Deux fois le même geste, deux mots différents, et rien dans le récit ne les
@@ -163,7 +163,7 @@ Trois choses.
 corps. Le premier relie deux phrases, le second désigne quelque chose qui est
 là.
 
-==La surprise.== Le français n'a rien pour *vehinneh*. On écrit « et voici »,
+==La surprise.== Le français n'a rien pour *wehinneh*. On écrit « et voici »,
 et le lecteur y voit une transition. L'hébreu y voit ==le moment où l'œil bute
 sur ce qu'il n'attendait pas==.
 
@@ -178,7 +178,7 @@ qui le tend. Voir la fiche de *naʾ*.
 
 ## Ce sur quoi cette fiche repose
 
-Les vingt-neuf occurrences du corpus écrit. Le *vehinneh* de vision :
+Les vingt-neuf occurrences du corpus écrit. Le *wehinneh* de vision :
 *Bereshit* 1 pour l'inspection finale, *Bereshit* 6 pour la Terre corrompue,
 *Bereshit* 7 pour la colombe et le sol sec, *Bereshit* 15 pour l'effroi et la
 torche, *Bereshit* 18 pour les trois **ʾish**, *Bereshit* 19 pour la fumée. Le
@@ -192,7 +192,7 @@ il traversera tout le corpus, et cette fiche gagnera à être reprise quand les
 
 ## Formes
 
-hinneh · vehinneh · hinneh naʾ · hineni · hinnakh
+hinneh · wehinneh · hinneh naʾ · hineni · hinnakh
 
 ## Source
 

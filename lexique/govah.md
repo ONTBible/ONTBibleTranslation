@@ -12,7 +12,7 @@ Le *h* final ==se prononce== : le he porte un ==mappiq==, et le *a* qui le préc
 
 ## Un nombre qu'on écrit
 
-Un homme sort du camp adverse pour défier une armée. Avant de rapporter un seul de ses mots, le texte donne sa fiche : d'où il vient, son **Shem**, puis ceci — *sa hauteur : six coudées et un empan* (*govho shesh ʾamot vazaret* / גָּבְהוֹ שֵׁשׁ אַמּוֹת וָזָרֶת), *1 Samuel* 17:4.
+Un homme sort du camp adverse pour défier une armée. Avant de rapporter un seul de ses mots, le texte donne sa fiche : d'où il vient, son **Shem**, puis ceci — *sa hauteur : six coudées et un empan* (*govho shesh ʾamot wazaret* / גָּבְהוֹ שֵׁשׁ אַמּוֹת וָזָרֶת), *1 Samuel* 17:4.
 
 C'est le mot. Il ne qualifie pas l'homme : ==il donne un chiffre==, comme on relève une mesure sur un chantier. Et c'est bien ainsi que le corpus s'en sert le plus souvent. Le portique du Bayit : sa *govah*, cent vingt. Les tables où l'on dépose les **kelim** de l'**ʿolah** : leur *govah*, une coudée. Les **shamayim** eux-mêmes s'appellent *les hauteurs des shamayim* (*govhei shamayim* / גָּבְהֵי שָׁמַיִם), *Iyov* 11:8 — et le verset demande ce qu'on pourrait bien y faire.
 
@@ -32,7 +32,7 @@ Le compte le confirme. Sur ==17 emplois==, ==trois seulement== ont un **lev** da
 
 Il faut le voir, parce qu'il défait à lui seul l'idée que la hauteur serait une faute.
 
-**YHWH** parle à un homme assis dans la cendre, qui vient de réclamer un procès. Et il lui dit, sans ironie qu'on puisse prouver : *pare-toi donc de faste et de hauteur, revêts-toi de splendeur et d'éclat* (*ʿadeh na gaʾon vagovah vehod vehadar tilbash* / עֲדֵה נָא גָאוֹן וָגֹבַהּ וְהוֹד וְהָדָר תִּלְבָּשׁ), *Iyov* 40:10.
+**YHWH** parle à un homme assis dans la cendre, qui vient de réclamer un procès. Et il lui dit, sans ironie qu'on puisse prouver : *pare-toi donc de faste et de hauteur, revêts-toi de splendeur et d'éclat* (*ʿadeh na gaʾon wagovah wehod wehadar tilbash* / עֲדֵה נָא גָאוֹן וָגֹבַהּ וְהוֹד וְהָדָר תִּלְבָּשׁ), *Iyov* 40:10.
 
 Une hauteur qu'on ==revêt==, comme un vêtement, et c'est **YHWH** qui la tend. La suite du passage montre à quoi cela engage — abaisser tout ce qui est haut, ce qu'aucun homme ne peut faire —, et le texte ne commente pas davantage.
 

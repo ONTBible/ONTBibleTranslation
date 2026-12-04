@@ -47,7 +47,7 @@
 - **N3 + N2** : à la **1re occurrence de l'unité**, puis le rendu français nu.
 
 ### UC4 — Nom propre
-**Membres :** Adam, Ḥavah, Shet, Hevel, Qayin, Mikhaʾel, Eden, lieux.
+**Membres :** Adam, Ḥawah, Shet, Hevel, Qayin, Mikhaʾel, Eden, lieux.
 - **N1** : le nom (non gras).
 - **N3** : 1re occ. **N2** : étymologie à la 1re occ. + glose d'identification maintenue sur les **5 premières occurrences ONT-wide** (§4.12).
 

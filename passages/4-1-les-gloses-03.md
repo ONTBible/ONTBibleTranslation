@@ -1,6 +1,6 @@
 # 4.1 Les gloses
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 4.1 Les gloses », partie 3. Empreinte de la section : `66f81198048bcc79`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 4.1 Les gloses », partie 3. Empreinte de la section : `9a3d75540555ac0e`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **La condition est dans la formulation.** La glose dit ==ce que les nombres
 donnent==, jamais ce que le texte dirait : *« la somme est là pour qui

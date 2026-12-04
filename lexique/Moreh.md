@@ -32,7 +32,7 @@ participe et le verbe se répondent dans le même souffle, et ils ne parlent que
 de trajectoire.
 
 La même forme sert ailleurs pour un homme méprisable qui ==fait des signes des
-doigts== : *moreh beʾetsbeʿotav* (*moreh beʾetsbeʿotav* / מֹרֶה
+doigts== : *moreh beʾetsbeʿotaw* (*moreh beʾetsbeʿotaw* / מֹרֶה
 בְּאֶצְבְּעֹתָיו). Il ne dit rien. ==Il pointe==, et cela suffit à désigner.
 
 Voilà le mot entier. Une main qui lance, une main qui montre : ==un seul geste,

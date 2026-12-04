@@ -215,7 +215,7 @@ les textes ==font== du mot —, non sur l'étymologie seule.
 
 ### Ce que la ḥuqqah engage dans le corpus
 
-- *Genèse* 3:22 (verrouillé) — *veḥai leʿolam*, premier emploi du mot dans l'ONT.
+- *Genèse* 3:22 (verrouillé) — *weḥai leʿolam*, premier emploi du mot dans l'ONT.
 - *Ecclésiaste* 3:11 (à écrire) — l'**ʿolam** mis dans le **lev**, le texte le plus décisif.
 - *Deutéronome* 32:7 (à écrire) — *yemot olam*, les jours dont plus personne ne témoigne.
 - *Psaumes* 24:7 (à écrire) — *pithei olam*, les seuils et non les murs.

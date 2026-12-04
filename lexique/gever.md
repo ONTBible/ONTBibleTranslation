@@ -28,7 +28,7 @@ Un mot n'existe que s'il y a une distinction à tenir, et celle-ci se touche du 
 
 Voici ce qu'aucun dictionnaire ne dira, et c'est tout le mot.
 
-Un peuple entier voit venir sa ruine, et le **naviʾ** demande : *un mâle enfante-t-il ? Pourquoi donc ai-je vu tout **gever** les mains sur ses reins, comme une femme qui accouche ?* (*khol gever yadav ʿal ḥalatsav kayoledah* / כָל גֶּבֶר יָדָיו עַל חֲלָצָיו כַּיּוֹלֵדָה), *Jérémie* 30:6.
+Un peuple entier voit venir sa ruine, et le **naviʾ** demande : *un mâle enfante-t-il ? Pourquoi donc ai-je vu tout **gever** les mains sur ses reins, comme une femme qui accouche ?* (*khol gever yadaw ʿal ḥalatsaw kayoledah* / כָל גֶּבֶר יָדָיו עַל חֲלָצָיו כַּיּוֹלֵדָה), *Jérémie* 30:6.
 
 L'image ne fonctionne ==que parce que le mot veut dire ce qu'il veut dire==. Mets « homme » à la place, et il ne reste qu'un tableau bizarre. Mets *celui qui prévaut*, et la phrase mord : ceux dont on compte la force sont dans la posture de celle qui n'en a plus.
 

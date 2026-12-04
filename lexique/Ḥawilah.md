@@ -1,4 +1,4 @@
-# Ḥavilah
+# Ḥawilah
 
 ## Prononciation
 
@@ -8,7 +8,7 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 ## Le Shem
 
-(*Ḥavilah* / חֲוִילָה) — ==le pays de Ḥavilah==, celui que le [[Pishon]] entoure.
+(*Ḥawilah* / חֲוִילָה) — ==le pays de Ḥawilah==, celui que le [[Pishon]] entoure.
 
 ## Ce que le corpus en fait
 

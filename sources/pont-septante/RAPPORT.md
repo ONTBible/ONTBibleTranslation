@@ -17,15 +17,15 @@ Dénombré sur l'alignement de MACULA Hebrew (Biblica, CC BY 4.0).
 | *bara* | orchestrer | 26 | **ποιέω** 46 % · **κτίζω** 23 % · **γίνομαι** 8 % |
 | *asah* | mettre en place / accomplir | 2269 | **ποιέω** 95 % · **γίνομαι** 1 % · **ἔσομαι** 0 % |
 | *yatsar* | façonner | 14 | **κεραμεύς** 64 % · **κτίζω** 7 % · **καί** 7 % |
-| *amar/vayomer* | formuler | 4894 | **ἔπω** 61 % · **λέγω** 30 % · **ἐρέω** 6 % |
-| *dibber/vayedabber* | parla (distinct de *vayomer*) | 1031 | **λόγος** 65 % · **ῥῆμα** 25 % · **πρᾶγμα** 3 % |
+| *amar/wayomer* | formuler | 4894 | **ἔπω** 61 % · **λέγω** 30 % · **ἐρέω** 6 % |
+| *dibber/wayedabber* | parla (distinct de *wayomer*) | 1031 | **λόγος** 65 % · **ῥῆμα** 25 % · **πρᾶγμα** 3 % |
 | *ra'ah/vayar* | examiner | 1041 | **εἴδω** 52 % · **ὀπτάνομαι** 16 % · **ὁράω** 10 % |
-| *badal/vayavdel* | distinguer | 29 | **διαστέλλομαι** 41 % · **διαχωρίζομαι** 17 % · **ἀφορίζω** 14 % |
+| *badal/wayavdel* | distinguer | 29 | **διαστέλλομαι** 41 % · **διαχωρίζομαι** 17 % · **ἀφορίζω** 14 % |
 | *qara/vayiqra* | nommer | 525 | **καλέω** 56 % · **ἐπικαλέομαι** 13 % · **ἀναγινώσκω** 6 % |
-| *natan/vayiten* | installer / attribuer | 1716 | **δίδωμι** 80 % · **παραδίδωμι** 5 % · **τίθημι** 4 % |
-| *barakh/vayevarekh* | doter | 235 | **εὐλογέω** 77 % · **εὐλογητός** 17 % · **ἐνευλογέω** 2 % |
-| *qadash/vayeqadesh* | consacrer | 406 | **ἅγιος** 78 % · **ἅγιον** 18 % · **ὁ** 2 % |
-| *shavat/vayishbot* | marquer une cessation | 75 | **σάββατον** 91 % · **ἀνάπαυσις** 3 % · **ἕβδομος** 3 % |
+| *natan/wayiten* | installer / attribuer | 1716 | **δίδωμι** 80 % · **παραδίδωμι** 5 % · **τίθημι** 4 % |
+| *barakh/wayevarekh* | doter | 235 | **εὐλογέω** 77 % · **εὐλογητός** 17 % · **ἐνευλογέω** 2 % |
+| *qadash/wayeqadesh* | consacrer | 406 | **ἅγιος** 78 % · **ἅγιον** 18 % · **ὁ** 2 % |
+| *shavat/wayishbot* | marquer une cessation | 75 | **σάββατον** 91 % · **ἀνάπαυσις** 3 % · **ἕβδομος** 3 % |
 | *kalah/vayekhullu* | atteindre leur plénitude | 89 | **συντελέω** 30 % · **ἐκλείπω** 21 % · **συντέλεια** 6 % |
 | *radah* | gouverner | 5 | **ἄρχω** 40 % · **ἄρχων** 20 % · **εἴδω** 20 % |
 | *kavash* | prendre en charge | 89 | **ἀμνός** 91 % · **πρόβατον** 4 % · **ἀρήν** 3 % |

@@ -79,13 +79,13 @@ Le [[Yarden]] est le seuil, et on le passe à pied sec — ==le corpus refait à
 l'entrée le geste qu'il avait fait à la sortie==. Puis [[Yeriḥo]]. Puis [[Ai]],
 dont le **Shem** disait « le monceau de ruines » des siècles avant qu'elle en
 devienne un, et que Yehoshua réduit en monceau après avoir d'abord échoué devant
-elle. Il se fait aussi tromper : les [[Ḥivi]] arrivent avec des outres crevées
+elle. Il se fait aussi tromper : les [[Ḥiwi]] arrivent avec des outres crevées
 et du pain sec en jurant venir de loin, et l'engagement qu'il leur donne, il ne
 peut plus le reprendre quand il découvre le mensonge. ==Le corpus ne le peint
 pas infaillible==, et il tient l'engagement quand même.
 
 Une dernière chose, et elle décide de son heure. *Genèse* 15:16 dit que
-l'*ʿavon* des [[Emori]] ==n'est pas encore complet==. L'entrée n'est donc pas une
+l'*ʿawon* des [[Emori]] ==n'est pas encore complet==. L'entrée n'est donc pas une
 occasion militaire qu'on saisit quand elle passe : c'est un **mishpat** dont la
 mesure doit être pleine. Yehoshua n'ouvre pas la porte — il arrive quand elle
 s'ouvre.
@@ -131,7 +131,7 @@ Elle repose sur peu, et il faut le dire nettement.
 
 Sur la glose de [[Ai]] en *Bereshit* 12, qui est ==la seule occurrence du nom
 dans le corps du corpus==. Sur les renvois d'apparat de *Bereshit* 10 et 15 —
-les frontières, les sept peuples, les [[Ḥivi]] et les [[Emori]]. Sur la
+les frontières, les sept peuples, les [[Ḥiwi]] et les [[Emori]]. Sur la
 traversée du [[Yarden]]. Et sur la racine, qui ne dépend d'aucun livre.
 
 Tout le reste manque. *Shemot*, *Bemidbar* et *Devarim* ne sont pas écrits :
@@ -148,8 +148,8 @@ aujourd'hui n'est que ce qui a déjà servi ailleurs.
 
 Ce qu'il traverse et ce qu'il prend : [[Yarden]], [[Yeriḥo]], [[Ai]].
 
-Ceux qu'il rencontre : [[Ḥivi]], [[Emori]], [[Girgashi]] — les peuples de
-[[Kenaʿan]] dont l'*ʿavon* devait être plein.
+Ceux qu'il rencontre : [[Ḥiwi]], [[Emori]], [[Girgashi]] — les peuples de
+[[Kenaʿan]] dont l'*ʿawon* devait être plein.
 
 **berith**, pour ce qu'il fait toucher terre. **naviʾ**, pour la fonction qui
 n'est pas la sienne. **Shem**, pour ce qu'un nom fait.
