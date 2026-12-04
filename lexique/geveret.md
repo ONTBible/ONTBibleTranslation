@@ -9,6 +9,9 @@ Le *g* est ==toujours dur==, comme dans « guerre » — ==jamais le *g* de « g
 Le *h* final ne se prononce pas : c'est une ==lettre-support==, comme dans *Sarah* ou *Ḥawwah*. On dit *gue-vi-RA*. ==À ne pas confondre avec le *h* de **gavah** et de **govah**==, qui portent un mappiq et se soufflent.
 
 Le témoin, sous ce numéro, écrit le mot autrement — *gue-VÈ-rète*, accent sur l'avant-dernière. La dernière section de cette fiche dit pourquoi.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Ce que le mot tient
 

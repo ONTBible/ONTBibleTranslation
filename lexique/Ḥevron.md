@@ -7,6 +7,9 @@
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
 
 La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » de « bon » ni le « an » de « banc ».
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Le Shem
 

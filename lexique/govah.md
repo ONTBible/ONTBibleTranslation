@@ -9,6 +9,9 @@ Le *g* est ==toujours dur==, comme dans « gare ».
 Le *o* est franc, comme dans « pot » — ==jamais nasal==, jamais le « on » de « bon » (§2.12).
 
 Le *h* final ==se prononce== : le he porte un ==mappiq==, et le *a* qui le précède est le ==patach furtif==, glissé là pour qu'on puisse le souffler.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Un nombre qu'on écrit
 

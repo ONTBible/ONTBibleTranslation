@@ -1499,6 +1499,72 @@ dépliage complet.
 > **On ne translittère que ce qu'un témoin porte.** Le §2.9 convertit une lettre,
 > jamais une hypothèse.
 
+#### Le `v` est un bet, et le lecteur a le droit de le savoir
+
+**Écrit le 4 décembre 2026, à la demande de l'auteur**, et sa raison commande la
+suite : *« je veux pouvoir le lire et le savoir, et je ne parle pas encore
+hébreu pour pouvoir le lire en hébreu. »*
+
+==La translittération est le seul accès à la lettre pour qui ne lit pas encore
+l'hébreu.== Un lecteur qui voit `davar` ne peut pas savoir que ce `v` est un
+**ב**, ni qu'il sonnait autrement qu'un `v` français. Cette section le lui dit.
+
+**Le bet a deux états, et le point les sépare :**
+
+    ב  AVEC dagesh     `b`     [b]    occlusive — les lèvres ferment puis s'ouvrent
+    ב  SANS dagesh     `v`     [β]    fricative BILABIALE — les deux lèvres,
+                                      sans fermer, le souffle passe entre elles
+
+**Ce n'est pas le `v` français.** Le nôtre est ==labio-dental== : lèvre
+inférieure contre les dents. Celui-ci est ==bilabial== : ==les deux lèvres==,
+comme pour un `b`, mais sans fermer. C'est, très exactement, ==un mélange de
+[b] et de [v]== — les organes du `b`, le frottement du `v`.
+
+*Réserve due : [β] est la reconstruction de l'hébreu ancien ; l'hébreu moderne
+dit un vrai [v]. ==Le témoin ne porte pas de son== — il porte une lettre et un
+point. Ce que l'ONT rend est la lettre ; le son est donné pour que le lecteur
+puisse l'approcher, non comme une attestation.*
+
+**Et l'état est souvent dicté par le mot d'avant, non par le mot lui-même.**
+Mesuré sur `sources/he-wlc/` : ==691 squelettes sur 3240== commençant par ב
+s'écrivent dans les deux états. `בשדה` paraît avec le point et sans — et c'est
+le même mot. Le dagesh lene dépend de ce qui précède et des coupures
+accentuelles (Gesenius §21).
+
+    ḥ / kh     deux LETTRES de l'alphabet          ח  et  כ
+    w / v      deux LETTRES                         ו  et  ב
+    b / v      UNE lettre, deux états — et l'état est contextuel
+
+==C'est pourquoi les trois passes ne sont pas le même geste.== Les deux
+premières ont séparé des lettres qui se percutaient. La troisième — rendre le
+bet spirant par `ḇ` — ne lèverait aucune confusion depuis que le `w` existe :
+elle rendrait ==visible l'identité de la lettre==, ce qui est un autre service,
+et celui que l'auteur demande.
+
+#### Le `ḇ` est décidé et il attend l'app — 4 décembre 2026
+
+**Décision de l'auteur : le bet spirant passera à `ḇ`** (U+1E07, `b` avec macron
+souscrit). ==La passe n'est pas lancée==, et le motif est un bloquant mesuré,
+non une hésitation.
+
+`slugify` du pipeline décompose en NFD puis ==retire les marques== : le macron
+tomberait, et `daḇar` donnerait la clé `dabar`. La lettre savante serait
+==effacée de la clé== — exactement le défaut que la PR #353 de `ONTBibleApp` a
+réparé pour le het le 28 novembre, en mettant douze lettres à l'abri avant la
+décomposition.
+
+    LETTRES_SAVANTES    ḥ Ḥ ṭ Ṭ ṣ Ṣ ḳ Ḳ š Š ś Ś      12 entrées
+    il y manque          ḇ Ḇ
+
+**Ce que la passe coûtera, mesuré le 4 décembre** : ==2393 occurrences==,
+==52 fiches renommées== — dont `davar`, `kavod`, `tov`, `naviʾ`, `teshuvah`, les
+intraduisibles les plus centraux du projet.
+
+==Ne pas la lancer avant que `ḇ` et `Ḇ` soient à l'abri du slug.== Sans cela,
+`toḇ` et un `tob` hypothétique tomberaient sur la même clé, et la distinction
+qu'on vient d'écrire serait perdue là où elle compte — dans la jointure que le
+lecteur touche.
+
 #### Le vav s'écrit `w` depuis le 4 décembre 2026 — et le bet spirant garde `v`
 
 **Décision de l'auteur.** Le ו prend `w`, le ב sans dagesh garde `v`. Le vav
@@ -2340,8 +2406,7 @@ se disent comme en français. `s` est toujours sourd — jamais le `z` de « ros
 `sh` est le « ch » de « chat » : ==c'est lui qui porte ce son, et lui seul==.
 
 Le `v` ==ne rend plus qu'une lettre== depuis le 4 décembre 2026 : le ב sans
-dagesh. Il se dit comme en français, et ==c'est le `w` qui demande un geste== —
-voir le tableau ci-dessus.
+dagesh. ==Et ce n'est pas tout à fait notre `v`== — voir juste en dessous.
 `ts` se dit d'un seul geste, comme dans « tsar ». `r` roule ou racle selon les
 traditions ; ==aucune n'est fautive==.
 
@@ -2363,6 +2428,39 @@ Deux points de plus, qui expliquent des formes du corpus :
 - ==le patach furtif== glisse un `a` avant un het ou un ayin final, pour qu'il
   puisse se prononcer. C'est lui qui fait **ruaḥ** et non « rouh », et c'est la
   raison pour laquelle le het final s'écrit `ḥ` (§2.9).
+
+#### Le `v` n'est pas notre `v` — c'est un bet qui ne ferme pas
+
+==Celui-là, un francophone le dit presque juste sans le savoir, et il peut faire
+mieux en une seconde.==
+
+Le `b` et le `v` de l'ONT sont ==la même lettre hébraïque==, le **ב**. Ce qui
+les sépare est un point à l'intérieur :
+
+    ב  avec le point     `b`     on FERME les lèvres, puis on ouvre
+    ב  sans le point     `v`     on ne ferme pas — le souffle passe
+                                 ==entre les deux lèvres==
+
+**Fais le test.** Dis « bateau » : tes lèvres se touchent et se séparent net.
+Dis maintenant « davar » à la française : ta ==lèvre du bas monte contre tes
+dents==. Ce n'est pas le même endroit.
+
+Pour l'hébreu ancien, garde ==les deux lèvres== — comme pour le `b` — mais
+==ne les ferme pas== : laisse le souffle filer entre elles. Le son qui sort est
+entre notre `b` et notre `v`, et c'est le bon.
+
+    davar      les deux lèvres, sans fermer
+    kavod      idem
+    tov        idem
+    naviʾ      idem
+
+==Un francophone qui dit simplement « davar » sera compris== : il perdra
+seulement que c'était un bet. Mais une fois qu'on sait où sont les lèvres, le
+geste ne coûte plus rien.
+
+*Réserve : l'hébreu ==moderne== dit un vrai `v` labio-dental, comme en français.
+Le bilabial est la valeur ==ancienne==, et c'est celle que l'ONT vise. Le témoin
+ne porte pas de son — il porte une lettre et un point (§2.9).*
 
 #### Une consonne doublée se tient plus longtemps
 

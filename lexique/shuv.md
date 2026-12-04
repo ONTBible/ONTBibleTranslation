@@ -5,6 +5,9 @@
 *SHOUV* — une seule syllabe.
 
 Le *sh* est ==le « ch » de « chat »== : dans l'ONT, c'est lui qui porte ce son, jamais le `ch`, qui est un souffle de gorge (§2.12). Le *ou* comme dans « loup ». Rien d'autre n'est difficile dans ce mot.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Faire demi-tour
 

@@ -5,6 +5,9 @@
 *ra-VAH* — deux syllabes, accent sur la dernière.
 
 Le *v* est un ==vet== : le même signe que le *b*, privé de son point durcissant. Le *h* final ne se prononce pas — il porte la voyelle (§2.9). On dit *ra-VA*.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Devenir nombreux
 

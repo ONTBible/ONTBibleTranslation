@@ -15,6 +15,9 @@ Le mot le confirme. Il ne dit rien du fait de prédire : il dit qu'on est ==appe
 C'est pourquoi le vault le tient pour la même réalité que le **shaliaḥ**, l'envoyé. Tout ==navi== authentique est structurellement mandaté ; tout mandaté accomplit la fonction du ==navi==. Le grec a décomposé cela en offices distincts — prophète, apôtre, évangéliste, pasteur —, et le corpus refuse ce découpage : c'est ==une seule fonction==, vue sous des angles.
 
 Et c'est ce qui donne son nom au n° 44 : *Gevurot ha-==Neviʾim==*, les **gevurot** de **YHWH** accomplies ==à travers== ses ==neviʾim==. Non pas les actes des envoyés — le sujet grammatical est celui qui envoie, et l'envoyé est l'instrument. La phrase porte l'ontologie avant qu'on ait rien expliqué.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Formes
 
