@@ -26,6 +26,14 @@ Puis on l'a abattu à la hache. Et la phrase qui suit est celle qu'il faut reten
 
 Elle repose sur le chapitre VI du *Ḥazon Avraham*, dans un passage dont l'authenticité est douteuse et déclarée telle. Aucun **Shem** hébreu n'est proposé.
 
+## Source
+
+— · *(aucun témoin hébreu)*
+
+Le nom ne nous vient que du slavon d'église, par un grec perdu. ==Aucun numéro de Strong ne peut lui être attribué==, et aucune forme hébraïque absolue ne peut être donnée sans l'inventer.
+
+Et le passage par le grec a effacé ce qu'on voudrait savoir : cette langue ==n'a aucune pharyngale==, donc le het et le khaf y tombent sur un seul signe quand ils ne disparaissent pas. [[Zucheus]] porte le dépliage complet de cette chaîne.
+
 ## Voir aussi
 
 [[Zucheus]], l'or, avec qui il se tient. [[Barisat]], le pin qu'on abat. **kavod** — la seule fiche qui explique pourquoi un arbre en a une et pas une idole.

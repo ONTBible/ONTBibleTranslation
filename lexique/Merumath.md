@@ -30,6 +30,14 @@ Un nom qu'on déplace à la main n'est l'existence de personne. Mais il reste un
 
 Elle repose sur les quatre premiers chapitres du *Ḥazon Avraham* et sur la rétroversion hébraïque de son éditeur. Le jour où le slavon sera lu directement — le chantier est ouvert —, la forme du nom sera à revérifier : les manuscrits divergent déjà sur celui de son voisin de fer.
 
+## Source
+
+— · *(aucun témoin hébreu)*
+
+Le nom ne nous vient que du slavon d'église, par un grec perdu. ==Aucun numéro de Strong ne peut lui être attribué==, et aucune forme hébraïque absolue ne peut être donnée sans l'inventer.
+
+Et le passage par le grec a effacé ce qu'on voudrait savoir : cette langue ==n'a aucune pharyngale==, donc le het et le khaf y tombent sur un seul signe quand ils ne disparaissent pas. [[Zucheus]] porte le dépliage complet de cette chaîne.
+
 ## Voir aussi
 
 [[Barisat]], le dieu de bois que le feu mange, et dont le nom annonce aussi son sort. [[Nahon]], celui de fer, aux pieds de qui on le trouve. [[Teraḥ]], qui le taille. Et **Shem**, pour ce qu'un vrai nom engage.
