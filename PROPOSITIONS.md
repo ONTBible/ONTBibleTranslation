@@ -515,7 +515,7 @@ minoritaire, et deux fois il est au plancher.
 
 ---
 
-## #141 · La chaîne de PTNK n'était pas remontée jusqu'au bout
+## #149 · La chaîne de PTNK n'était pas remontée jusqu'au bout
 
     ouverte le   4 décembre 2026, par les langues sources
     vers         main
