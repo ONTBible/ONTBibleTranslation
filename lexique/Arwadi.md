@@ -18,7 +18,7 @@ Un peuple insulaire fournit donc à la grande cité marchande ==ses bras et sa g
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père ; ses frères [[Tsidon]], [[Ḥet]], [[Yevousi]], [[Emori]], [[Girgashi]], [[Ḥiwi]], [[Arqi]], [[Sini]], [[Arwadi]], [[Tsemari]], [[Ḥamati]].
+Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père ; ses frères [[Tsidon]], [[Ḥet]], [[Yevousi]], [[Emori]], [[Girgashi]], [[Ḥiwwi]], [[Arqi]], [[Sini]], [[Arwadi]], [[Tsemari]], [[Ḥamati]].
 
 ## Source
 

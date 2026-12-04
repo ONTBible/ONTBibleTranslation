@@ -22,7 +22,7 @@ Le corpus refuse ainsi de faire de la dépossession un droit du sang. ==Elle est
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père. Ses frères kenaʿani : [[Tsidon]], [[Ḥet]], [[Yevousi]], [[Emori]], [[Girgashi]], [[Ḥiwi]], [[Arqi]], [[Sini]], [[Arwadi]], [[Tsemari]], [[Ḥamati]].
+Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père. Ses frères kenaʿani : [[Tsidon]], [[Ḥet]], [[Yevousi]], [[Emori]], [[Girgashi]], [[Ḥiwwi]], [[Arqi]], [[Sini]], [[Arwadi]], [[Tsemari]], [[Ḥamati]].
 
 Où le corpus les reprend : *Bereshit* 14 comme alliés, *Bereshit* 15 pour la mesure de leur *avon*.
 

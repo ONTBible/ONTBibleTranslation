@@ -1,6 +1,6 @@
 # Le het se rend `ḥ` partout, finale comprise
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ḥ` partout, finale comprise », partie 3. Empreinte de la section : `45897e355aeac40b`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ḥ` partout, finale comprise », partie 3. Empreinte de la section : `e414174d9ddb8466`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Deux lettres, deux **Shem**, deux référents — ==une personne et un lieu==. La
 passe les a rendus tous deux par `Ḥaran`, et le corpus a porté deux jours

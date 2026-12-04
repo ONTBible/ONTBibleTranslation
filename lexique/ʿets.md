@@ -66,7 +66,7 @@ d'entre eux.
 ## Ce sur quoi cette fiche repose
 
 *Bereshit* 2 pour les arbres du Jardin, *Bereshit* 3 pour *ʿets haḥayim*,
-*Bereshit* 6 pour *ʿatsei gofer*. Le *Toledot Adam ve-Ḥawah* revient à l'arbre
+*Bereshit* 6 pour *ʿatsei gofer*. Le *Toledot Adam ve-Ḥawwah* revient à l'arbre
 de la Vie et à l'onction qu'on en demande.
 
 Les grands emplois sont encore devant : le bois de l'**ʿolah** qu'un fils porte

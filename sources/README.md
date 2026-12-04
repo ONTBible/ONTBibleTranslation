@@ -197,7 +197,7 @@ dire ce que sa numérotation en fait.
 aucun témoin exploitable et librement réutilisable n'a encore été obtenu :
 
     06  Yovelim                    39  Ḥazon Avraham
-    36  Toledot Adam ve-Ḥawah     40  Tsavaʾat Levi
+    36  Toledot Adam ve-Ḥawwah     40  Tsavaʾat Levi
     37  Sefar Gibbaraya            43  Ḥazon Barukh
 
 Ils survivent en guèze, en slavon, en syriaque ou par fragments araméens. Pour

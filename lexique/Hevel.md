@@ -28,11 +28,11 @@ Puis il est tué, et le récit fait une chose que rien ne préparait.
 
 Son sang ==crie== depuis l'*adamah* (*ʾadamah* / אֲדָמָה). Le sol qui l'a bu devient témoin, et le cri monte. Celui dont le **Shem** dit ce qui ne se retient pas est le seul de ce chapitre dont la voix ne s'éteint pas.
 
-Le corpus s'en souviendra longtemps. *Toledot Adam ve-Ḥawah* reprend la scène — le sang versé hors de sa place, le sol concret devenu témoin — et en tire que le **ḥataʾ** entré au Jardin ==atteignit les fils==. La rupture ne reste pas où elle a commencé.
+Le corpus s'en souviendra longtemps. *Toledot Adam ve-Ḥawwah* reprend la scène — le sang versé hors de sa place, le sol concret devenu témoin — et en tire que le **ḥataʾ** entré au Jardin ==atteignit les fils==. La rupture ne reste pas où elle a commencé.
 
 ## Voir aussi
 
-Sa maison : [[Ḥawah]] qui l'enfante, [[Qayin]] son frère, [[Shet]] qui lui est ==posé à sa place==.
+Sa maison : [[Ḥawwah]] qui l'enfante, [[Qayin]] son frère, [[Shet]] qui lui est ==posé à sa place==.
 
 Ce que son **Shem** touche : la *minḥah* qu'il apporte, la **ḥattat** tapie à la porte de son frère, et le **ḥataʾ** dont *Toledot* dit qu'il atteignit les fils.
 

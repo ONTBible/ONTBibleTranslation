@@ -1,6 +1,6 @@
 # Le het se rend `ḥ` partout, finale comprise
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ḥ` partout, finale comprise », partie 1. Empreinte de la section : `45897e355aeac40b`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ḥ` partout, finale comprise », partie 1. Empreinte de la section : `e414174d9ddb8466`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Écrit le 8 septembre 2026, parce que la pratique existait sans la règle.**
 

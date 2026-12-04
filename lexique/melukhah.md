@@ -8,7 +8,7 @@ Le premier *e* est un ==shva== : une voyelle très brève, presque avalée, qu'o
 
 Le *kh* est un ==khaf== : la langue frotte contre le palais mou, le *ch* de l'allemand *Bach*, la *jota* espagnole. ==Ce n'est pas un `k`.==
 
-Le *h* final ne se prononce pas : ==lettre-support==, comme dans *Sarah* ou *Ḥawah* (§2.9).
+Le *h* final ne se prononce pas : ==lettre-support==, comme dans *Sarah* ou *Ḥawwah* (§2.9).
 
 La faute probable met trois erreurs dans un seul mot : *mé-LOU-ka*, avec un *é* plein, l'accent au milieu, et une occlusive à la place du frottement. Vise plutôt *me-lou-KHA*, léger au départ, appuyé à la fin.
 

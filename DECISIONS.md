@@ -10,9 +10,9 @@ désigné, et cet index n'en est qu'une table.*
 | Où | Ligne | Ce qui est en attente |
 |---|---:|---|
 | `CLAUDE.md` | 720 | pas : c'est un arbitrage verset par verset, réservé à l'auteur. |
-| `CLAUDE.md` | 1546 | À trancher par l'auteur ; |
-| `CLAUDE.md` | 1749 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
-| `CLAUDE.md` | 1843 | À trancher par l'auteur : ce document ne dit rien du het final, et c'est |
+| `CLAUDE.md` | 1626 | À trancher par l'auteur ; |
+| `CLAUDE.md` | 1829 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
+| `CLAUDE.md` | 1923 | À trancher par l'auteur : ce document ne dit rien du het final, et c'est |
 | `SYNCHRONISATION.md` | 3176 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
 | `SYNCHRONISATION.md` | 6175 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 74 | …m sans en promettre la fiche. ==À confirmer par l'auteur== — c'est le premier cas du corpus où u… |
@@ -53,16 +53,17 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 216 | `YHWH Elohim`. Décision de l'auteur du 16 septembre 2026. Le témoin y écrit |
 | `CLAUDE.md` | 257 | Le construit ne s'absorbe pas — décision de l'auteur du 26 septembre 2026. |
 | `CLAUDE.md` | 426 | intraduisibles, décision de l'auteur du 20 août 2026, et se balisent partout où |
-| `CLAUDE.md` | 1387 | Décision de l'auteur du 8 septembre 2026. Le ה final se translittère `h` : |
-| `CLAUDE.md` | 1632 | Décision de l'auteur du 12 septembre 2026, prise sur la mesure. Le corpus |
-| `CLAUDE.md` | 1665 | Décision de l'auteur du 12 septembre 2026. Le corpus écrivait ==la même |
-| `CLAUDE.md` | 1848 | Décision de l'auteur du 29 août 2026. Les noms propres reçoivent leur propre |
-| `CLAUDE.md` | 2070 | Décision de l'auteur du 8 septembre 2026. Une ḥuqqah qui en cite une autre |
-| `CLAUDE.md` | 2225 | Décision de l'auteur du 8 septembre 2026. La translittération donne ==les |
-| `CLAUDE.md` | 2344 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
-| `CLAUDE.md` | 2495 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
-| `CLAUDE.md` | 2787 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
-| `CLAUDE.md` | 2853 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
+| `CLAUDE.md` | 1390 | Décision de l'auteur du 8 septembre 2026. Le ה final se translittère `h` : |
+| `CLAUDE.md` | 1558 | Décision de l'auteur du 4 décembre 2026, et elle tranche un cas que la |
+| `CLAUDE.md` | 1712 | Décision de l'auteur du 12 septembre 2026, prise sur la mesure. Le corpus |
+| `CLAUDE.md` | 1745 | Décision de l'auteur du 12 septembre 2026. Le corpus écrivait ==la même |
+| `CLAUDE.md` | 1928 | Décision de l'auteur du 29 août 2026. Les noms propres reçoivent leur propre |
+| `CLAUDE.md` | 2150 | Décision de l'auteur du 8 septembre 2026. Une ḥuqqah qui en cite une autre |
+| `CLAUDE.md` | 2305 | Décision de l'auteur du 8 septembre 2026. La translittération donne ==les |
+| `CLAUDE.md` | 2447 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
+| `CLAUDE.md` | 2598 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
+| `CLAUDE.md` | 2890 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
+| `CLAUDE.md` | 2956 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
 | `PROPOSITIONS.md` | 3 | Décision de l'auteur du 21 septembre 2026. Toute PR s'inscrit ici, **par |
 | `PROPOSITIONS.md` | 136 | décision de l'auteur du 16 septembre 2026. |
 | `SYNCHRONISATION.md` | 445 | Décision de l'auteur du 30 septembre 2026 : ==le durable et l'immédiat |
@@ -160,11 +161,11 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **mishpat** | mishpatim | *Bereshit* 18 | ✓ |
 | **shofet** | shoftim | — | ✓ |
 | **ʿolam** | berith-olam, ʾaḥuzat-ʿolam, ledorot-olam, ʿad-ʿolam, leʿolam, meʿolam | *Genèse* 3:22 (*weḥai leʿolam*) | ✓ |
-| **Sheʾol** | — | *Toledot Adam ve-Ḥawah* | ✓ |
-| **teshuvah** | — | *Toledot Adam ve-Ḥawah* | ✓ |
-| **ha-satan** | — | *Toledot Adam ve-Ḥawah* | ✓ |
-| **tevilah** | — | *Toledot Adam ve-Ḥawah* | ✓ |
-| **merkavah** | — | en corps de texte : *Toledot Adam ve-Ḥawah* | ✓ |
+| **Sheʾol** | — | *Toledot Adam ve-Ḥawwah* | ✓ |
+| **teshuvah** | — | *Toledot Adam ve-Ḥawwah* | ✓ |
+| **ha-satan** | — | *Toledot Adam ve-Ḥawwah* | ✓ |
+| **tevilah** | — | *Toledot Adam ve-Ḥawwah* | ✓ |
+| **merkavah** | — | en corps de texte : *Toledot Adam ve-Ḥawwah* | ✓ |
 | **Nefilim** | — | *Genèse* 6:4 | ✓ |
 | **gibbor** | gibborim, gibor | *Genèse* 6:4 | ✓ |
 | **naviʾ** | neviʾim, Neviʾim | — | ✓ |

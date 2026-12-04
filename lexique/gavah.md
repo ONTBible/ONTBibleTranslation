@@ -8,7 +8,7 @@ Le *g* est ==toujours dur==, comme dans « gare » — jamais le *g* de « geste
 
 Le *v* est un ==bet sans dagesh== : la lettre qui fait *b* ailleurs se relâche ici en *v*.
 
-Et le *h* final ==se prononce==, ce qui est rare. Le he porte un ==mappiq== — un point à l'intérieur de la lettre, que le témoin écrit —, et un he à mappiq n'est plus une lettre-support : c'est une consonne. Souffle-le. ==Ne le lis pas comme le *h* muet de *Sarah* ou de *Ḥawah*==, où le he ne porte rien.
+Et le *h* final ==se prononce==, ce qui est rare. Le he porte un ==mappiq== — un point à l'intérieur de la lettre, que le témoin écrit —, et un he à mappiq n'est plus une lettre-support : c'est une consonne. Souffle-le. ==Ne le lis pas comme le *h* muet de *Sarah* ou de *Ḥawwah*==, où le he ne porte rien.
 
 ## Trois choses qui montent, et personne ne les accuse
 

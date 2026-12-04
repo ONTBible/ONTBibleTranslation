@@ -1,6 +1,6 @@
 # 4.1 Les gloses
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 4.1 Les gloses », partie 1. Empreinte de la section : `9a3d75540555ac0e`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 4.1 Les gloses », partie 1. Empreinte de la section : `8c9303029b469585`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Le lecteur occidental ne possède pas les réalités hébraïques en tête. Les gloses sont là pour expliciter ce que le lecteur hébreu comprenait implicitement par sa langue, sa culture et son vécu quotidien. Ce n'est pas de l'invention — c'est de la médiation culturelle nécessaire, dans la tradition des Targoums.
 

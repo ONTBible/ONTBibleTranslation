@@ -18,7 +18,7 @@ C'est un **Shem** théophore, et il est donné avant la naissance : ==l'existenc
 
 Le nom est prononcé par le **malʾakh**, dans le désert, à une [[Hagar]] en fuite : *tu appelleras son **Shem** ==Yishmaʿel==, car **YHWH** a entendu ton affliction*.
 
-Regardez ce que ça pose. Ce n'est pas la mère qui nomme, comme [[Ḥawah]] le fit pour [[Qayin]]. C'est ==l'envoyé==, et il explique le nom par ==ce que **YHWH** a déjà fait==.
+Regardez ce que ça pose. Ce n'est pas la mère qui nomme, comme [[Ḥawwah]] le fit pour [[Qayin]]. C'est ==l'envoyé==, et il explique le nom par ==ce que **YHWH** a déjà fait==.
 
 Et ce qu'il a entendu, c'est ==l'affliction d'une **shifḥah** égyptienne sans droits==. Le **Shem** garde donc, pour toujours, ==le cri de celle qui n'avait personne==.
 

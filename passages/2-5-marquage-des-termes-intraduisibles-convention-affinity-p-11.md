@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 11. Empreinte de la section : `665ab6764b55217e`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 11. Empreinte de la section : `ee9f8784315bec81`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Pourquoi il fallait l'écrire.** Le document portait 337 gras d'insistance, et
 ==la phrase qui interdit le gras d'insistance en emploie trois==, dont un sur le

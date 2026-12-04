@@ -40,7 +40,7 @@ Ce qui détruit le monde n'est pas une force étrangère venue du dehors : ==c'e
 
 Deux fois, la forme causative est redoublée par son propre infinitif nu — *harbeh ʾarbeh*, l'==infinitif absolu== du §4.16 — et les deux fois, ==c'est dit à une femme, au sujet de ce qui sortira de son corps== :
 
-    Genèse 3:16    à Ḥawah : ce sera son ʿitsavon qui sera multiplié
+    Genèse 3:16    à Ḥawwah : ce sera son ʿitsavon qui sera multiplié
     Genèse 16:10   à Hagar : ce sera son zeraʿ
 
 Même construction, même verbe, même personne qui parle à la première personne. Le texte ne commente pas le rapprochement ; ==il se contente de réemployer la formule==, et c'est au lecteur de voir qu'elle a servi deux fois.

@@ -11,7 +11,7 @@ qui porte ce son, jamais *ch*==, qui est le souffle de gorge du het.
 ==Le *h* final ne se prononce pas.== C'est une ==mater lectionis==, une
 lettre-support qui porte la voyelle sans ajouter de son (§2.9). On dit donc
 *cha-NA*, et le *h* note la lettre, non le son — exactement comme dans [[Sarah]]
-ou [[Ḥawah]].
+ou [[Ḥawwah]].
 
 Au pluriel : *sha-NIM*. Au construit : *she-NAT*.
 

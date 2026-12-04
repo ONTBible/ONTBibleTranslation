@@ -1,6 +1,6 @@
 # Le het se rend `ḥ` partout, finale comprise
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ḥ` partout, finale comprise », partie 2. Empreinte de la section : `45897e355aeac40b`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ḥ` partout, finale comprise », partie 2. Empreinte de la section : `e414174d9ddb8466`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - ==deux collisions homographes assumées== — `Hevron` devient `Ḥevron`, et
   `hut` (חוּט, le fil) devient `ḥut`. Le contexte les lève, mais elles
@@ -10,14 +10,14 @@
   « Ce que cette règle ne tranche pas encore », où l'araméen rejoint le système.
   ==À trancher par l'auteur== ;
 - ==un chantier annoncé qui n'existait pas==, et il vaut d'être gardé pour
-  cela. J'avais relevé que `Ḥiwi`, `Ḥamati`, `Ḥitti` et `Ḥorim` ont pour
+  cela. J'avais relevé que `Ḥiwwi`, `Ḥamati`, `Ḥitti` et `Ḥorim` ont pour
   hébreu `הַחִוִּי`, `הַחֲמָתִי` — donc que la translittération ==avalait
-  l'article==, et qu'il faudrait `ha-Ḥiwi`.
+  l'article==, et qu'il faudrait `ha-Ḥiwwi`.
 
-  ==Le contexte le dément en une ligne :== le corpus écrit *les [[Ḥiwi]]
-  (\*Ḥiwi\* / הַחִוִּי)*. ==Le français porte déjà l'article==, et l'hébreu cité
-  porte le sien parce que le verset l'a. Écrire `ha-Ḥiwi` donnerait *« les
-  ha-Ḥiwi »* — un article doublé. C'est le traitement de ==tous les ethnonymes==
+  ==Le contexte le dément en une ligne :== le corpus écrit *les [[Ḥiwwi]]
+  (\*Ḥiwwi\* / הַחִוִּי)*. ==Le français porte déjà l'article==, et l'hébreu cité
+  porte le sien parce que le verset l'a. Écrire `ha-Ḥiwwi` donnerait *« les
+  ha-Ḥiwwi »* — un article doublé. C'est le traitement de ==tous les ethnonymes==
   de la table des nations, het ou non : `Arwadi / הָאַרְוָדִי`,
   `Emori / הָאֱמֹרִי`.
 

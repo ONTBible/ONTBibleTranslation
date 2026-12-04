@@ -6,7 +6,7 @@
 
 Le *g* est ==toujours dur==, comme dans « guerre » — ==jamais le *g* de « geste »==, qui est la faute probable devant un *e*.
 
-Le *h* final ne se prononce pas : c'est une ==lettre-support==, comme dans *Sarah* ou *Ḥawah*. On dit *gue-vi-RA*. ==À ne pas confondre avec le *h* de **gavah** et de **govah**==, qui portent un mappiq et se soufflent.
+Le *h* final ne se prononce pas : c'est une ==lettre-support==, comme dans *Sarah* ou *Ḥawwah*. On dit *gue-vi-RA*. ==À ne pas confondre avec le *h* de **gavah** et de **govah**==, qui portent un mappiq et se soufflent.
 
 Le témoin, sous ce numéro, écrit le mot autrement — *gue-VÈ-rète*, accent sur l'avant-dernière. La dernière section de cette fiche dit pourquoi.
 

@@ -6,7 +6,7 @@
 
 Le *kh* est un ==khaf== : la langue frotte contre le palais mou, le *ch* de l'allemand *Bach*, la *jota* espagnole. ==Ce n'est ni un `k`, ni le souffle de gorge du het==, qui se fait bien plus bas (§2.9).
 
-Le *h* final ne se prononce pas. C'est une ==lettre-support== — une *mater lectionis* —, comme dans *Sarah* ou *Ḥawah* : elle porte la voyelle et n'ajoute aucun son. On dit *mam-la-KHA*, jamais *mam-la-KHAH*.
+Le *h* final ne se prononce pas. C'est une ==lettre-support== — une *mater lectionis* —, comme dans *Sarah* ou *Ḥawwah* : elle porte la voyelle et n'ajoute aucun son. On dit *mam-la-KHA*, jamais *mam-la-KHAH*.
 
 La faute probable tient en deux gestes : souffler le *h* final, et tirer l'accent vers le milieu du mot — *mam-LA-ka*. Les deux ensemble donnent un mot que personne ne reconnaîtrait.
 

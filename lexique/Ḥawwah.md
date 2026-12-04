@@ -1,4 +1,4 @@
-# Ḥawah
+# Ḥawwah
 
 ## Prononciation
 
@@ -26,7 +26,7 @@ Regardez ce que les deux noms disent l'un après l'autre. Le premier porte ce qu
 
 ## Son propre livre
 
-Un livre entier du corpus porte son **Shem** : *Toledot Adam ve-Ḥawah* (*Toledot ʾAdam we-Ḥawah* / תּוֹלְדוֹת אָדָם וְחַוָּה), les engendrements d'Adam et de ==Ḥawah==.
+Un livre entier du corpus porte son **Shem** : *Toledot Adam ve-Ḥawwah* (*Toledot ʾAdam we-Ḥawwah* / תּוֹלְדוֹת אָדָם וְחַוָּה), les engendrements d'Adam et de ==Ḥawwah==.
 
 Il relève la seule question que *Bereshit* 3 laisse ouverte en refermant la porte d'Eden : ==qu'est devenue l'humanité après la rupture avec la présence ?== Et sa réponse n'est pas l'anéantissement, mais ==l'exil== — l'humanité survit, dépouillée de la **kavod**, chassée, mortelle, et pourtant demeurée orientée vers une présence devenue inaccessible.
 
@@ -38,7 +38,7 @@ Et c'est elle qui ==témoigne==. Elle dit comment le *naḥash* les a fait sorti
 
 Ses fils : [[Qayin]] qu'elle obtient, [[Hevel]] qu'elle perd, [[Shet]] qui lui est posé.
 
-Son livre : *Toledot Adam ve-Ḥawah*, où elle témoigne et où elle marche vers Eden.
+Son livre : *Toledot Adam ve-Ḥawwah*, où elle témoigne et où elle marche vers Eden.
 
 Ce que son **Shem** touche : la **kavod** dont l'humanité est dénudée, le **tselem** qu'elle invoque contre la bête, et la **teshuvah** que le livre cherche.
 

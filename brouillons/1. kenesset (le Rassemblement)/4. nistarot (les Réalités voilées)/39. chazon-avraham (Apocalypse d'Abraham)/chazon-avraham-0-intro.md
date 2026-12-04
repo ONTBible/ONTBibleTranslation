@@ -46,7 +46,7 @@ Sa réponse est architecturale, non morale : il fut porté au-dessus du firmamen
 
 ## Comment lire ce livre
 
-*Traduit, non reconstruit — mais traduit à travers deux langues qui ne sont pas la sienne.* Ce livre n'est ni *Toledot Adam ve-Ḥawah*, dont chaque motif devait être triangulé avant d'entrer au corps, ni *Sefar Gibbaraya*, dont les fragments devaient être recousus. Il nous arrive fait : trente-deux chapitres continus, une architecture qui tient d'un bout à l'autre. Il n'y a rien à reconstruire. Le travail est autre, et plus exigeant : ==remonter la chaîne== pour rendre à chaque mot l'hébreu qui pense dessous.
+*Traduit, non reconstruit — mais traduit à travers deux langues qui ne sont pas la sienne.* Ce livre n'est ni *Toledot Adam ve-Ḥawwah*, dont chaque motif devait être triangulé avant d'entrer au corps, ni *Sefar Gibbaraya*, dont les fragments devaient être recousus. Il nous arrive fait : trente-deux chapitres continus, une architecture qui tient d'un bout à l'autre. Il n'y a rien à reconstruire. Le travail est autre, et plus exigeant : ==remonter la chaîne== pour rendre à chaque mot l'hébreu qui pense dessous.
 
 *Le mapping.* Le slavon d'église fut forgé au IXᵉ siècle pour traduire le grec biblique, et son vocabulaire calque la Septante terme à terme. Cela le rend transparent : *slava* → δόξα → **kavod** ; *zavetъ* → διαθήκη → **berith** ; *anđelъ* → ἄγγελος → **malʾakh** ; *pravda* → δικαιοσύνη → **tsedaqah** ; *sudъ* → κρίσις → **mishpat**. On ne francise jamais le mot slavon : on remonte à sa source. Deux gains valent d'être dits au lecteur — *vekъ*, que les traductions rendent « âges » ou « siècle », est en réalité **ʿolam**, déjà intraduisible dans l'ONT ; et *rai*, que l'on rend « Paradis », est le Jardin (*gan* / גַּן), car le paradis occidental n'est pas une réalité hébraïque.
 
@@ -143,7 +143,7 @@ Que la même réalité soit portée ailleurs, et légitimement, ne change rien :
 - **kavod** (*kavod* / כָּבוֹד) — *intraduisible déjà posé*. Pièce maîtresse du livre sous la forme du ==vêtement== : ce qu'un être du domaine haut a quitté est mis en réserve pour [[ʾAvraham]]. Même ontologie que la **kavod** d'Adam (*Toledot*), et même logique **kavod** / *qalal* que *Bereshit* 7-8.
 - **merkavah**, **malʾakh**, **mishpat**, **berith**, **goyim**, **tsedaqah**, **Shem** — *tous déjà posés*. Ce livre n'introduit ==aucun intraduisible neuf== : il réactive un vocabulaire acquis dans un registre nouveau.
 - *Vocabulaire hébreu restitué et traduit* — *ḥayot* (les vivants), *ofanim* (les roues), *tardemah* (déjà posé, *Genèse* 15:12), *gan* (le Jardin) : traduits dans le corps, niveau 3 restitué comme repère critique.
-- Noms propres déjà dans le corpus : [[ʾAvraham]], [[Teraḥ]], Naḥor, [[Haran]] le frère et [[Ḥaran]] la ville (*Bereshit* 11-12, verrouillés). **ʾAdam** et [[Ḥawah]] au Jardin (sl. 23) sont des ==personnes nommées== : noms propres, non la périphrase générique du régime antédiluvien.
+- Noms propres déjà dans le corpus : [[ʾAvraham]], [[Teraḥ]], Naḥor, [[Haran]] le frère et [[Ḥaran]] la ville (*Bereshit* 11-12, verrouillés). **ʾAdam** et [[Ḥawwah]] au Jardin (sl. 23) sont des ==personnes nommées== : noms propres, non la périphrase générique du régime antédiluvien.
 - *Fondations parallèles* : ==*Bereshit* 15== avant tout (l'armature entière) ; *Bereshit* 1 (les luminaires démythologisés), *Bereshit* 11-12 ([[Teraḥ]], *lekh-lekha*), *Bereshit* 16 (le **malʾakh** ambigu) ; Yehezqel 1 et 8-11 ; Daniel 7 ; 1 *==Ḥanokh==* 8-10 ; *Yovelim* 11-12.
 
 ## Sources à consulter

@@ -8,7 +8,7 @@
 
 ==Ne va donc pas chercher de gorge ici.== C'est la faute probable de qui a déjà lu deux ou trois fiches de cette racine et a pris l'habitude de racler : *mal-KHA* serait un autre mot.
 
-Le *h* final ne se prononce pas — ==lettre-support==, comme dans *Sarah* ou *Ḥawah* (§2.9). On dit *mal-KA*.
+Le *h* final ne se prononce pas — ==lettre-support==, comme dans *Sarah* ou *Ḥawwah* (§2.9). On dit *mal-KA*.
 
 ==La forme construite déplace l'accent== : *mal-KAT*, quand on dit la **malkah** de tel pays.
 

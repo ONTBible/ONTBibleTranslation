@@ -83,7 +83,7 @@ Le corpus est structuré en quatre catégories fonctionnelles. Ce ne sont pas de
 
 **Répartition du corpus étendu dans les quatre catégories :**
 
-*Ketouvim* (mode d'habitation intérieure) : *Tehilim*, *Mishlei*, *Iyov*, *Shir Hashirim*, *Ruth*, *Qohelet*, *Esther*, *Ezra-Nehemyah*, *Divrei Hayamim*, *Toledot Adam ve-Ḥawah* (Vie d'Adam et Ève — mode narratif/expérientiel dominant ; cas limite à réévaluer), *Sefar Gibbaraya* (Livre des Géants — les *gibbaraya* pris dans le drame cosmique cherchant à interpréter leurs rêves ; même structure que Iyov : mode expérientiel, pas architectural).
+*Ketouvim* (mode d'habitation intérieure) : *Tehilim*, *Mishlei*, *Iyov*, *Shir Hashirim*, *Ruth*, *Qohelet*, *Esther*, *Ezra-Nehemyah*, *Divrei Hayamim*, *Toledot Adam ve-Ḥawwah* (Vie d'Adam et Ève — mode narratif/expérientiel dominant ; cas limite à réévaluer), *Sefar Gibbaraya* (Livre des Géants — les *gibbaraya* pris dans le drame cosmique cherchant à interpréter leurs rêves ; même structure que Iyov : mode expérientiel, pas architectural).
 
 *Torah* (mode d'institution) — corpus étendu : *Yovelim* (Jubilés) — retelling normatif et législatif de Bereshit-Shemot ; les tablettes célestes et le médiateur angélique sont des dispositifs d'autorité Torah-niveau, non un contenu de traversée architecturale. Yovelim institue et ordonne — il emprunte l'épistémologie Nistarot sans en être.
 
@@ -202,7 +202,7 @@ Le réglage *Chapitre* / *Parashah* de l'app et du site n'est donc pas une préf
   elle évite ==l'article doublé==.
 
   ==Passe du 12 septembre 2026== : 45 en forme nue, 29 avec l'article français,
-  15 avec le `ha-`. Le personnage de *Toledot Adam ve-Ḥawah* s'écrivait jusque-là
+  15 avec le `ha-`. Le personnage de *Toledot Adam ve-Ḥawwah* s'écrivait jusque-là
   ==nu et sans balise== — le lecteur ne pouvait pas le toucher.
 - `**mabbul**` — terme technique du déluge de Noaḥ, utilisé sans traduction française dans le corps du texte à partir de Bereshit 8
 - `**naḥam**`. Premier emploi *Genèse* 5:29.
@@ -403,11 +403,11 @@ Le réglage *Chapitre* / *Parashah* de l'app et du site n'est donc pas une préf
 - `**mishpat**` / `**mishpatim**`. Premier emploi *Bereshit* 18.
 - `**shofet**` / `**shoftim**`. Première apparition du lemme *Genèse* 16:5, sous la forme verbale *yishpot*. ==Locus== *Genèse* 18:25, où le participe devient un titre : *shofet kol haʾarets*.
 - `**ʿolam**` — intraduisible : de la racine "caché, dissimulé" — la limite temporelle que le regard humain ne peut pas discerner. **Règle de rendu en corps de texte : translittérer le construit en entier** — `**berith-olam**`, `**ʾaḥuzat-ʿolam**`, `**ledorot-olam**`, `**ʿad-ʿolam**`, `**leʿolam**`, `**meʿolam**`. Premier emploi *Genèse* 3:22 (*weḥai leʿolam*).
-- `**Sheʾol**` — intraduisible : le domaine des morts dans l'attente (שְׁאוֹל). Jamais « enfer » ni « séjour des morts » édulcoré. Le gras porte l'apostrophe de l'alef, comme la translittération. Premier emploi *Toledot Adam ve-Ḥawah*.
-- `**teshuvah**` — intraduisible : le retour, le réalignement vers la présence quittée (תְּשׁוּבָה). Jamais « repentance » ni « pénitence ». Premier emploi *Toledot Adam ve-Ḥawah*.
-- `**ha-satan**` — intraduisible : l'accusateur, la *fonction* d'accusation du Conseil Divin (הַשָּׂטָן). L'article « ha- » marque la fonction — jamais un nom propre ni un dieu rival. Traitement définitif à *Iyov*. Premier emploi *Toledot Adam ve-Ḥawah*.
-- `**tevilah**` — intraduisible : l'immersion de retour, passer par les eaux pour se retourner vers la source (טְבִילָה). Non « baptême » ni simple « bain ». Premier emploi *Toledot Adam ve-Ḥawah*.
-- `**merkavah**` — intraduisible : le trône-char de **YHWH** **ʾElohim** vu en vision (מֶרְכָּבָה). Non « chariot » ordinaire. Premier emploi en corps de texte : *Toledot Adam ve-Ḥawah*.
+- `**Sheʾol**` — intraduisible : le domaine des morts dans l'attente (שְׁאוֹל). Jamais « enfer » ni « séjour des morts » édulcoré. Le gras porte l'apostrophe de l'alef, comme la translittération. Premier emploi *Toledot Adam ve-Ḥawwah*.
+- `**teshuvah**` — intraduisible : le retour, le réalignement vers la présence quittée (תְּשׁוּבָה). Jamais « repentance » ni « pénitence ». Premier emploi *Toledot Adam ve-Ḥawwah*.
+- `**ha-satan**` — intraduisible : l'accusateur, la *fonction* d'accusation du Conseil Divin (הַשָּׂטָן). L'article « ha- » marque la fonction — jamais un nom propre ni un dieu rival. Traitement définitif à *Iyov*. Premier emploi *Toledot Adam ve-Ḥawwah*.
+- `**tevilah**` — intraduisible : l'immersion de retour, passer par les eaux pour se retourner vers la source (טְבִילָה). Non « baptême » ni simple « bain ». Premier emploi *Toledot Adam ve-Ḥawwah*.
+- `**merkavah**` — intraduisible : le trône-char de **YHWH** **ʾElohim** vu en vision (מֶרְכָּבָה). Non « chariot » ordinaire. Premier emploi en corps de texte : *Toledot Adam ve-Ḥawwah*.
 - `**Nefilim**` — intraduisible : les êtres nés du franchissement des domaines (נְפִלִים). De *napal* (נָפַל) : tomber. ==L'ambiguïté est maintenue== — ceux qui sont tombés, ceux qui font tomber, les êtres de la chute : le texte ne tranche pas, la traduction non plus. Jamais « géants » (la Septante a lu *gigantes*, et vingt siècles d'imagerie ont suivi ; le mot ne dit pas la taille). La majuscule est celle d'une catégorie d'êtres, non d'un peuple : c'est un pluriel sans singulier attesté dans le corpus. Premier emploi *Genèse* 6:4.
 - `**gibbor**` / `**gibborim**` — intraduisible : le puissant, celui dont la force brute fait le poids (גִּבֹּר). De *gabar* (גָּבַר) : l'emporter, prévaloir. Non « héros » (catégorie grecque de l'excellence) ni « vaillant » (vertu morale) : le **gibbor** pèse par sa capacité de contrainte, jamais par la sagesse ni par la fidélité. Le corpus écrit aussi `**gibor**` — deux orthographes du même mot, les deux retombent sur cette entrée. Équivalent araméen : **gibbarayaʾ**, qui donne son titre au *Sefar Gibbaraya*. Premier emploi *Genèse* 6:4.
 
@@ -1240,7 +1240,7 @@ acceptable, ou juger que le pont vaut ce prix.
 
 ### 2.7 La feuille d'introduction
 
-Chaque livre s'ouvre par une **feuille d'introduction** qui porte, une fois en amont, tout le cadre (situation, question du livre, comment lire, motifs, plan) — au lieu de le répéter en gloses page après page. L'introduction est la voix du projet (dense) ; le corps garde la voix vécue et ses gloses restent légères. Sections types : **Titre & Shem · Régime d'auteur · Thème · Date d'émergence · Date de consignation · Contexte historique · But · Comment lire · Vue d'ensemble · Caractéristiques particulières · Échos dans la Berit Hadashah · Plan · Repères.** Fichier `*-0-intro.md` à côté du livre. Inaugurée avec *Toledot Adam ve-Ḥawah*.
+Chaque livre s'ouvre par une **feuille d'introduction** qui porte, une fois en amont, tout le cadre (situation, question du livre, comment lire, motifs, plan) — au lieu de le répéter en gloses page après page. L'introduction est la voix du projet (dense) ; le corps garde la voix vécue et ses gloses restent légères. Sections types : **Titre & Shem · Régime d'auteur · Thème · Date d'émergence · Date de consignation · Contexte historique · But · Comment lire · Vue d'ensemble · Caractéristiques particulières · Échos dans la Berit Hadashah · Plan · Repères.** Fichier `*-0-intro.md` à côté du livre. Inaugurée avec *Toledot Adam ve-Ḥawwah*.
 
 ### 2.8 Les use cases d'annotation
 
@@ -1284,6 +1284,9 @@ relevé de ce qu'il fait déjà, rendu opposable.
 | **ת** *tav* | `t` | *tohu*, *tehom*, **teshuvah** |
 | **צ** *tsade* | `ts` | *tselem*, **tsedeq** |
 | **שׁ** *shin* | `sh` | *shamayim*, **Shem**, **shaliaḥ** |
+| **ו** *vav* | `w` | *wayomer*, *Ḥawwah*, *Yawan*, *ʿanawim* |
+| **ב** *bet* (avec dagesh) | `b` | *Bavel*, *boqer*, *baraʾ* |
+| **ב** *bet* (sans dagesh) | `v` | **davar**, **kavod**, **tov**, **naviʾ** |
 
 Deux distinctions portent tout le système, et il faut les tenir :
 
@@ -1385,7 +1388,7 @@ l'était en effet.
 #### Le he final se rend `h` — sauf quand il est directionnel
 
 **Décision de l'auteur du 8 septembre 2026.** Le ה final se translittère `h` :
-*Ḥawah*, *Sarah*, *Amorah*, *Yonah*, *Mikhah*, *Nehemyah*.
+*Ḥawwah*, *Sarah*, *Amorah*, *Yonah*, *Mikhah*, *Nehemyah*.
 
 **Ce he ne se prononce pas, et la règle tient quand même.** C'est le point que
 l'auteur a soulevé le jour même, et il faut l'inscrire ici parce que la section
@@ -1446,7 +1449,7 @@ voir.
 avec point souscrit). Il s'écrivait `ch` depuis l'origine du projet.
 
     avant le 4 décembre 2026     ch        Noach · Chavah · chesed
-    depuis                        ḥ        Noaḥ · Ḥawah · ḥesed
+    depuis                        ḥ        Noaḥ · Ḥawwah · ḥesed
 
 **Trois couches, et elles n'ont pas les mêmes contraintes.** C'est la décision
 du 3 décembre, et elle commande tout le reste :
@@ -1495,6 +1498,83 @@ dépliage complet.
 
 > **On ne translittère que ce qu'un témoin porte.** Le §2.9 convertit une lettre,
 > jamais une hypothèse.
+
+#### Le vav s'écrit `w` depuis le 4 décembre 2026 — et le bet spirant garde `v`
+
+**Décision de l'auteur.** Le ו prend `w`, le ב sans dagesh garde `v`. Le vav
+s'écrivait `v` depuis l'origine du projet.
+
+    avant le 4 décembre 2026     v        vayomer · Ḥavah · ʿanavim
+    depuis                        w        wayomer · Ḥawwah · ʿanawim
+
+**Le motif est celui du het, mot pour mot.** Le `v` rendait ==deux lettres
+hébraïques==, à parts presque égales :
+
+    ב spirant     217    51,2 %     des appariements du vault
+    ו consonne    207    48,8 %
+
+    sur le témoin entier : 61,7 % de vav, 38,3 % de bet
+
+**Et la preuve tenait dans un seul mot.** `vayevarekh` / וַיְבָרֶךְ écrivait deux
+`v` qui ne sont pas la même lettre — le premier est un ו, le second un ב. Rien
+ne le disait au lecteur. ==Dix-huit mots du corpus== étaient dans ce cas.
+
+**Le corpus écrivait déjà le vav en `w`, 35 fois** — `Mahaway` 33 fois avec sa
+fiche, `walad` 2 fois en niveau 3 de *Bereshit* 11. Rapport de ==19 contre 1==,
+quand le het était à 15 contre 1 avant sa passe. Personne ne l'avait vu parce
+que ==chaque mot était cohérent avec lui-même== — la forme exacte que le §2.9
+existe pour fermer.
+
+**Treize collisions dormaient dans la racine**, et trois touchaient le
+vocabulaire déclaré du projet :
+
+    ʿanawim    עֲנָבִים les raisins 6025    ·    עֲנָוִים les courbés 6035
+    Shewaʾ     שְׁבָא le Shem 7614          ·    שְׁוָא la vanité 7724
+    gevah      גְּבַהּ la hauteur 1362       ·    גֵוָה l'orgueil 1466
+
+`lexique/ʿanaw.md` déclare `## Source 6035` — ==exactement le numéro qui
+collide==. Et sa fiche faisait déjà le départage en prose, écrivant *« un vav »*
+contre *« un yod »* : le projet avait rencontré la collision et l'avait résolue
+==en la nommant==, faute de pouvoir l'écrire.
+
+#### La règle de décision est positionnelle
+
+Un mot peut porter les deux lettres. Il faut donc trancher ==par position==, et
+non par forme :
+
+> **Le Nᵉ `v` de la translittération fait face au Nᵉ {ו consonne ou ב spirant}
+> de l'hébreu apparié, dans l'ordre de lecture.**
+
+Un mot dont les deux comptes ne concordent pas ==n'est pas converti== : il entre
+au résidu déclaré. Et ==un ו n'est pas toujours une consonne== — il sert aussi de
+voyelle, et c'est là que la règle se gagne ou se perd :
+
+    tov       טוֹב      le ו est un holam male, donc une VOYELLE  →  le v est le ב
+    Ḥawwah    חַוָּה     le ו porte un dagesh, donc une CONSONNE   →  le w
+    kavod     כָּבוֹד    le ו est un holam male                    →  le v est le ב
+
+#### Le dagesh se double, et c'est `Shabbat` qui le prouve
+
+**Décision de l'auteur du 4 décembre 2026**, et elle tranche un cas que la
+clause du 12 septembre avait ==explicitement laissé ouvert== : *« On ne tranche
+pas. Les deux graphies restent. »*
+
+Le critère n'est ni la cohérence du système ni une convention extérieure.
+C'est ==ce que le témoin porte== :
+
+    Shabbat   שַׁבָּת     le ב porte un dagesh   →   le corpus écrit bb, 7 fois
+    Ḥawwah    חַוָּה     le ו porte un dagesh   →   donc ww
+
+Le point est ==dans le manuscrit==, et il veut dire *appuie sur la consonne*.
+Le corpus le rendait déjà partout ailleurs — `mabbul`, `ḥuqqah`, `gibbor`,
+`ḥattat`, `miqqedem`, `wayiqqaḥ`. ==C'était le vav qui faisait exception==, non
+l'inverse.
+
+Dix occurrences, huit formes, deux fiches renommées. ==Le coût est nul et
+l'information est gagnée== : un lecteur qui voit `Ḥawwah` peut demander pourquoi
+deux `w` ; devant `Ḥawah` il n'a rien à demander.
+
+> **On ne translittère pas une convention, on translittère un témoin.**
 
 #### Le het se rend `ḥ` partout, finale comprise
 
@@ -1545,14 +1625,14 @@ Trois choses en sont sorties, qu'il faut garder :
   « Ce que cette règle ne tranche pas encore », où l'araméen rejoint le système.
   ==À trancher par l'auteur== ;
 - ==un chantier annoncé qui n'existait pas==, et il vaut d'être gardé pour
-  cela. J'avais relevé que `Ḥiwi`, `Ḥamati`, `Ḥitti` et `Ḥorim` ont pour
+  cela. J'avais relevé que `Ḥiwwi`, `Ḥamati`, `Ḥitti` et `Ḥorim` ont pour
   hébreu `הַחִוִּי`, `הַחֲמָתִי` — donc que la translittération ==avalait
-  l'article==, et qu'il faudrait `ha-Ḥiwi`.
+  l'article==, et qu'il faudrait `ha-Ḥiwwi`.
 
-  ==Le contexte le dément en une ligne :== le corpus écrit *les [[Ḥiwi]]
-  (\*Ḥiwi\* / הַחִוִּי)*. ==Le français porte déjà l'article==, et l'hébreu cité
-  porte le sien parce que le verset l'a. Écrire `ha-Ḥiwi` donnerait *« les
-  ha-Ḥiwi »* — un article doublé. C'est le traitement de ==tous les ethnonymes==
+  ==Le contexte le dément en une ligne :== le corpus écrit *les [[Ḥiwwi]]
+  (\*Ḥiwwi\* / הַחִוִּי)*. ==Le français porte déjà l'article==, et l'hébreu cité
+  porte le sien parce que le verset l'a. Écrire `ha-Ḥiwwi` donnerait *« les
+  ha-Ḥiwwi »* — un article doublé. C'est le traitement de ==tous les ethnonymes==
   de la table des nations, het ou non : `Arwadi / הָאַרְוָדִי`,
   `Emori / הָאֱמֹרִי`.
 
@@ -1857,7 +1937,7 @@ de concept là où il y a un **Shem**.
 
 **Pourquoi ils méritent mieux que l'accentuation.** Le bordeaux dit « ceci est
 une personne, un lieu » et s'arrête là. Or un **Shem** *porte* — ==Avraham== est
-« père d'une multitude », ==Ḥawah== « la vivante », ==Peleg== le partage,
+« père d'une multitude », ==Ḥawwah== « la vivante », ==Peleg== le partage,
 ==Bavel== la confusion. Le §3.2 le dit du **Shem** lui-même : *l'acte d'existence
 fonctionnelle*, et *nommer c'est faire entrer dans l'ordre*. Une couche qui ne
 contient que des Shemot mérite le nom de la chose qu'elle contient.
@@ -2245,6 +2325,7 @@ décident, et les autres suivent.
 | **ק** qof | `q` | ==la luette== | Un `k` produit ==tout au fond==, contre la luette. Ferme puis relâche là où le `k` français ne va pas. |
 | **ע** ayin | *(rien)* | ==le pharynx, avec la voix== | Le même resserrement que le het, ==mais sonore== : les cordes vibrent. Un son plein, un peu étranglé. Il n'a aucun signe dans la graphie ONT hors position médiane. |
 | **א** alef | *(rien)* | ==la glotte== | Le petit arrêt entre deux voyelles quand on dit « ah ! ah ! » en français. En finale, ==il ne se prononce pas== (§2.9). |
+| **ו** vav | `w` | ==les lèvres arrondies== | Le *w* de *week-end*, jamais celui de *wagon*. Les lèvres s'arrondissent et le souffle passe — c'est une ==semi-voyelle==, proche du *ou*. ==Ne jamais le dire `v`== : ce serait confondre le vav avec le bet. |
 
 ==Le het et le khaf sont le nœud==, parce que la graphie les sépare — `ḥ` et
 `kh` — et que l'œil français n'a de repère pour ni l'un ni l'autre. **La règle à
@@ -2257,6 +2338,10 @@ que le point sous la lettre existe pour dire.
 `b`, `d`, `g` (toujours dur, comme « gare »), `l`, `m`, `n`, `p`, `t`, `v`, `z`
 se disent comme en français. `s` est toujours sourd — jamais le `z` de « rose ».
 `sh` est le « ch » de « chat » : ==c'est lui qui porte ce son, et lui seul==.
+
+Le `v` ==ne rend plus qu'une lettre== depuis le 4 décembre 2026 : le ב sans
+dagesh. Il se dit comme en français, et ==c'est le `w` qui demande un geste== —
+voir le tableau ci-dessus.
 `ts` se dit d'un seul geste, comme dans « tsar ». `r` roule ou racle selon les
 traditions ; ==aucune n'est fautive==.
 
@@ -2278,6 +2363,24 @@ Deux points de plus, qui expliquent des formes du corpus :
 - ==le patach furtif== glisse un `a` avant un het ou un ayin final, pour qu'il
   puisse se prononcer. C'est lui qui fait **ruaḥ** et non « rouh », et c'est la
   raison pour laquelle le het final s'écrit `ḥ` (§2.9).
+
+#### Une consonne doublée se tient plus longtemps
+
+Quand la graphie ONT double une lettre — `Shabbat`, `mabbul`, `Ḥawwah`,
+`wayiqqaḥ`, `ḥuqqah` —, ce n'est pas un ornement : l'hébreu y porte un
+==dagesh forte==, le point qui dit *appuie sur cette consonne*.
+
+À l'oral, la consonne ==tient plus longtemps==. Le français le fait sans y
+penser dans « il **l'a** fait » par rapport à « il **a** fait » : même lettre,
+deux durées, et le sens change.
+
+    Shabbat    on appuie sur le b
+    Ḥawwah     on appuie sur le w
+    mabbul     on appuie sur le b
+
+==Un francophone a tendance à l'ignorer==, parce que notre orthographe double
+beaucoup de consonnes qui ne s'entendent pas — « donner », « pomme ». Ici elles
+s'entendent.
 
 #### L'accent tonique
 
@@ -2409,7 +2512,7 @@ Ce glossaire est **immuable**. Chaque terme hébreu a sa traduction française f
 | אֵל עֶלְיוֹן | *ʾEl ʿElyon* | El Elyon | Intraduisible. *Elyon* de *alah* (עָלָה) : monter, s'élever — El le Souverain élevé, l'El au sommet de l'ordre cosmique. Titre du dieu suprême dans les cosmologies proche-orientales voisines. En *Bereshit* 14, Malki-tsedeq l'emploie, Avram l'identifie à **YHWH** : **YHWH** **ʾEl ʿElyon**. Laissé en hébreu. |
 | אֵל רֳאִי | *ʾEl Roï* | El Roï | Intraduisible. De *El* (אֵל) + *roʿi* (רֳאִי) de *raʾah* (voir) : "El qui me voit", "El de la vision de moi". Nom divin unique dans toute la Bible — donné une seule fois, par Hagar, une servante égyptienne en fuite dans le désert. Première et unique occurrence en *Genèse* 16:13. Laissé en hébreu. |
 | אֵל שַׁדַּי | *ʾEl Shaddai* | El Shaddai | Intraduisible. Étymologie débattue : *shadad* (שָׁדַד) : puissance absolue ; ou akkadien *šadu* : montagne ; ou *she-dai* (שֶׁ-דַּי) : "Celui-qui-suffit". Ce nom accompagne les moments où **YHWH** accomplit l'impossible humain. Premier emploi en *Genèse* 17:1. Laissé en hébreu. |
-| מַלְאַךְ | *malʾakh* | malʾakh | Intraduisible. Non pas "ange" (catégorie grecque anachronique). L'envoyé-fonctionnaire de **YHWH** — de la racine *laʾakh* (envoyer, déléguer) : celui que **YHWH** mandate pour accomplir un acte dans le monde humain. Il n'est pas défini par sa nature mais par sa mission. Ambiguïté délibérée du texte : le **malʾakh** **YHWH** parle parfois en son propre nom, parfois comme **YHWH** lui-même. Pluriel : **malʾakhim**. Forme combinée : **malʾakh** **YHWH**. Premier emploi en *Genèse* 16:7. ==Malʾakhim nommés== : quand un envoyé céleste porte un nom (Mikhaʾel — premier de l'ONT, *Toledot Adam ve-Ḥawah* ; Rafaʾel — *Sefar Gibbaraya*), c'est un ==nom propre== (sans gras, niveau 3 + glose à la première occurrence, §4.12), non un intraduisible — il garde la fonction de **malʾakh**. Tout nouvel être céleste nommé se décide avec l'auteur (règle des termes chargés). |
+| מַלְאַךְ | *malʾakh* | malʾakh | Intraduisible. Non pas "ange" (catégorie grecque anachronique). L'envoyé-fonctionnaire de **YHWH** — de la racine *laʾakh* (envoyer, déléguer) : celui que **YHWH** mandate pour accomplir un acte dans le monde humain. Il n'est pas défini par sa nature mais par sa mission. Ambiguïté délibérée du texte : le **malʾakh** **YHWH** parle parfois en son propre nom, parfois comme **YHWH** lui-même. Pluriel : **malʾakhim**. Forme combinée : **malʾakh** **YHWH**. Premier emploi en *Genèse* 16:7. ==Malʾakhim nommés== : quand un envoyé céleste porte un nom (Mikhaʾel — premier de l'ONT, *Toledot Adam ve-Ḥawwah* ; Rafaʾel — *Sefar Gibbaraya*), c'est un ==nom propre== (sans gras, niveau 3 + glose à la première occurrence, §4.12), non un intraduisible — il garde la fonction de **malʾakh**. Tout nouvel être céleste nommé se décide avec l'auteur (règle des termes chargés). |
 | קָנָה | *qanah* | fonder et maîtriser | Double dimension inséparable dans l'hébreu antique : créer/fonder ET acquérir/posséder. *Qoneh shamayim vaʾarets* = "fondateur et maître des Cieux et de la Terre" — formule du dieu suprême dans les textes proche-orientaux. |
 | שָׁלִיחַ | *shaliaḥ* | **shaliaḥ** | Intraduisible. De *shalaḥ* (שָׁלַח) — envoyer, mandater. L'envoyé-mandaté : celui qui porte l'autorité de celui qui l'envoie et agit en son nom. Équivalent hébreu exact du grec *apostolos* — jamais "apôtre" dans l'ONT. Le *shaliaḥ* est défini par sa mission, pas par son statut. Pluriel : *shliḥim* (שְׁלִיחִים). Même logique fonctionnelle que *malʾakh* : défini par l'envoi, pas par la nature. |
 | שִׁפְחָה | *shifḥah* | **shifḥah** | Intraduisible. La servante attachée à la sphère d'une **ʾishah** — non « servante » au sens d'un emploi qu'on occupe, mais une ==position dans une maison==. La **shifḥah** appartient à la sphère de sa maîtresse, et c'est ce qui la rend disponible pour un acte qu'aucun contrat de travail ne prévoit : être donnée en **ʾishah** seconde afin d'engendrer au nom de la maîtresse — le droit familial proche-oriental le prévoit expressément (contrats de Nuzi). Distincte de l'*amah*, servante d'un **ʾish**, qui relève d'une autre sphère : les deux mots ne disent pas un rang mais ==à qui l'on est attaché==. Traduire « servante » efface cette appartenance, et avec elle ce que le récit met en mouvement — ==Hagar== ne change pas d'emploi, elle change de sphère. Premier emploi *Genèse* 16:1. Laissée en hébreu. |
@@ -2420,11 +2523,11 @@ Ce glossaire est **immuable**. Chaque terme hébreu a sa traduction française f
 | מִשְׁפָּט | *mishpat* | **mishpat** | Intraduisible. De *shafat* (שָׁפַט) : juger, rendre une décision. L'acte de jugement rendu dans l'ordre cosmique — la décision qui discerne et ordonne correctement les parties. Non pas "justice" au sens abstrait grec (*dikaiosyne*) : le **mishpat** est concret, situationnel. Inséparable de **tsedaqah** dans tout le corpus : *tsedaqah umishpat* — l'ordre-juste et le jugement-juste sont le couple constitutif du droit divin hébraïque. Pluriel : **mishpatim**. Premier emploi en *Bereshit* 18. |
 | נָחַם | *naḥam* | **naḥam** | Intraduisible. Deux dimensions indissociables : être saisi au fond des entrailles — une émotion viscérale qui ébranle la totalité de l'être — ET reconsidérer depuis cet endroit affecté. Non pas un simple chagrin ni un simple changement d'avis. Même racine : le **shem** de Noaḥ (*Genèse* 5:29 — *yenaḥameinu* : "il nous **naḥam**era") et la consolation prophétique (*Ésaïe* 40:1 — *nachamu nachamu ami*). Appliqué à **YHWH** en *Genèse* 6:6 — le texte ne l'atténue pas. Premier emploi *Genèse* 5:29. |
 | שֹׁפֵט | *shofet* | **shofet** | Intraduisible. De *shafat* (שָׁפַט) — même racine que **mishpat**. Celui qui exerce le **mishpat** dans une situation concrète : non pas le magistrat de tribunal (catégorie juridique moderne), mais celui qui rétablit l'ordre fonctionnel, qui discerne et ordonne. *Shofet kol haʾarets* ("le **shofet** de toute la Terre") — titre de souveraineté cosmique universelle de **YHWH** en *Genèse* 18:25. Le titre du livre *Shoftim* résonne directement : les **shoftim** d'Israël sont ceux qui exercent le **mishpat** de **YHWH** dans l'histoire concrète. Pluriel : **shoftim**. Premier emploi en *Genèse* 18:25. |
-| שְׁאוֹל | *Sheʾol* | **Sheʾol** | Intraduisible. Le domaine bas où descendent les morts — non pas « l'enfer » (lieu de tourment, catégorie grecque/chrétienne tardive) ni « le séjour des morts » édulcoré. Le lieu du silence et de l'attente sous la Terre, où descend tout mort — **tsadiq** comme **rashaʿ** — dans la cosmologie hébraïque (§6). Opposé structurel de la montée de l'âme grecque : on descend au **Sheʾol**, on ne s'envole pas. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawah*. Laissé en hébreu. |
-| תְּשׁוּבָה | *teshuvah* | **teshuvah** | Intraduisible. De *shuv* (שׁוּב) : se retourner, revenir. Le mouvement de retour vers **YHWH** **ʾElohim** — se réorienter vers la présence quittée. Non pas « repentance » (culpabilité subjective, §4.7) ni « pénitence » (mérite/satisfaction). Même logique fonctionnelle qu'**ʾemunah** — une posture relationnelle, non un sentiment. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawah*. Laissé en hébreu. |
-| הַשָּׂטָן | *ha-satan* | **ha-satan** | Intraduisible. De *satan* (שָׂטָן) : accuser, s'opposer. **ha-satan** = *l'*accusateur, une ==fonction== du Conseil Divin (*Iyov* 1-2 ; *Zekharyah* 3) — non un nom propre : l'article défini « ha- » l'atteste. Non le « Satan » dualiste (dieu rival, principe métaphysique du mal), ni le serpent d'Eden (qui reste le *naḥash* fonctionnel). Sa capacité à se transfigurer en lumière est corroborée par Shaul (2 Co 11:14). Traitement définitif réservé à *Iyov* ; introduit provisoirement en *Toledot Adam ve-Ḥawah*. Laissé en hébreu. |
-| טְבִילָה | *tevilah* | **tevilah** | Intraduisible. De *taval* (טָבַל) : plonger, immerger. L'immersion de retour — passer par les eaux pour se retourner vers **YHWH** **ʾElohim** : le mouvement de la **teshuvah** rendu par le corps. Non « baptême » (catégorie chrétienne tardive) ni « pénitence » (mérite). Le mikveh du Second Temple ; l'immersion de Yohanan « pour la teshuvah » (Mc 1:4). Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawah*. Laissé en hébreu. |
-| מֶרְכָּבָה | *merkavah* | **merkavah** | Intraduisible. De *rakhav* (רָכַב) : monter (un char). Le ==trône-char== de **YHWH** **ʾElohim**, contemplé en vision — Yehezqel (Ez 1), mode de la traversée architecturale (Nistarot) ; Shaul ravi au troisième ciel (2 Co 12). Non un « chariot » ordinaire. Premier emploi en corps de texte en *Toledot Adam ve-Ḥawah*. Laissé en hébreu. |
+| שְׁאוֹל | *Sheʾol* | **Sheʾol** | Intraduisible. Le domaine bas où descendent les morts — non pas « l'enfer » (lieu de tourment, catégorie grecque/chrétienne tardive) ni « le séjour des morts » édulcoré. Le lieu du silence et de l'attente sous la Terre, où descend tout mort — **tsadiq** comme **rashaʿ** — dans la cosmologie hébraïque (§6). Opposé structurel de la montée de l'âme grecque : on descend au **Sheʾol**, on ne s'envole pas. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawwah*. Laissé en hébreu. |
+| תְּשׁוּבָה | *teshuvah* | **teshuvah** | Intraduisible. De *shuv* (שׁוּב) : se retourner, revenir. Le mouvement de retour vers **YHWH** **ʾElohim** — se réorienter vers la présence quittée. Non pas « repentance » (culpabilité subjective, §4.7) ni « pénitence » (mérite/satisfaction). Même logique fonctionnelle qu'**ʾemunah** — une posture relationnelle, non un sentiment. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawwah*. Laissé en hébreu. |
+| הַשָּׂטָן | *ha-satan* | **ha-satan** | Intraduisible. De *satan* (שָׂטָן) : accuser, s'opposer. **ha-satan** = *l'*accusateur, une ==fonction== du Conseil Divin (*Iyov* 1-2 ; *Zekharyah* 3) — non un nom propre : l'article défini « ha- » l'atteste. Non le « Satan » dualiste (dieu rival, principe métaphysique du mal), ni le serpent d'Eden (qui reste le *naḥash* fonctionnel). Sa capacité à se transfigurer en lumière est corroborée par Shaul (2 Co 11:14). Traitement définitif réservé à *Iyov* ; introduit provisoirement en *Toledot Adam ve-Ḥawwah*. Laissé en hébreu. |
+| טְבִילָה | *tevilah* | **tevilah** | Intraduisible. De *taval* (טָבַל) : plonger, immerger. L'immersion de retour — passer par les eaux pour se retourner vers **YHWH** **ʾElohim** : le mouvement de la **teshuvah** rendu par le corps. Non « baptême » (catégorie chrétienne tardive) ni « pénitence » (mérite). Le mikveh du Second Temple ; l'immersion de Yohanan « pour la teshuvah » (Mc 1:4). Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawwah*. Laissé en hébreu. |
+| מֶרְכָּבָה | *merkavah* | **merkavah** | Intraduisible. De *rakhav* (רָכַב) : monter (un char). Le ==trône-char== de **YHWH** **ʾElohim**, contemplé en vision — Yehezqel (Ez 1), mode de la traversée architecturale (Nistarot) ; Shaul ravi au troisième ciel (2 Co 12). Non un « chariot » ordinaire. Premier emploi en corps de texte en *Toledot Adam ve-Ḥawwah*. Laissé en hébreu. |
 | גַּן | *gan* | Jardin | De *ganan* (גָּנַן) — ==protéger, entourer==. Un espace ==clos et gardé==, non « la nature » : il a des bords, on peut en être chassé. Planté par **YHWH** **ʾElohim**, et confié à l'**ʾadam** pour qu'il le ==serve== et le ==garde== — deux verbes du service sacerdotal. Non *paradeisos*, le parc royal perse dont le grec a fait un séjour d'après la mort. |
 | זֶרַע | *zeraʿ* | semence | Ce qui contient de quoi se continuer. Dit ==à la fois la graine et la descendance==, sans que l'hébreu sépare les deux — et c'est ce qui rend la promesse à Avraham lisible : le mot qui nomme le grain nomme la lignée. |
 | תּוֹלְדוֹת | *toledot* | engendrements | De *yalad* (יָלַד) — enfanter. ==La formule qui structure tout *Bereshit*== : non une liste de noms mais ==ce qui est sorti de==. S'applique aussi aux Cieux et à la Terre (*Genèse* 2:4), ce qui interdit d'y voir une simple généalogie. |
@@ -2521,7 +2624,7 @@ Le rapport qui sépare vraiment est ==gloses / niveaux 3== :
     bereshit                   495      2,09      3,14    0,67
     chazon-avraham             157      1,04      0,25    4,21
     sefar-gibbaraya            180      0,36      0,46    0,78
-    toledot-adam-ve-ḥawah     106      0,40      0,58    0,69
+    toledot-adam-ve-ḥawwah     106      0,40      0,58    0,69
 
 Lisez la dernière colonne. Le *Ḥazon Avraham* a ==le plancher de niveau 3 le
 plus bas du corpus== — 0,25, structurel, il ne nous parvient dans aucune langue
@@ -2710,7 +2813,7 @@ et cette table existe pour qu'on ne la redécouvre pas une troisième fois.
 
 **Règle absolue pour tout l'ONT :** Les prénoms et noms propres hébreux sont conservés dans leur forme hébraïque originale — jamais dans leur forme latine ou française traditionnelle.
 
-- Qayin (jamais Caïn), Hevel (jamais Abel), Ḥawah (jamais Ève), Noaḥ (jamais Noé), Avraham (jamais Abraham), etc.
+- Qayin (jamais Caïn), Hevel (jamais Abel), Ḥawwah (jamais Ève), Noaḥ (jamais Noé), Avraham (jamais Abraham), etc.
 - **Cette règle s'applique aussi aux noms géographiques :** Sedom (jamais Sodome), Amorah (jamais Gomorrhe), Yarden (jamais Jourdain), Ḥevron (jamais Hébron), Mitsrayim (jamais Égypte dans les renvois géographiques), Kenaʿan (jamais Canaan), etc. **Ethnonymes de même** : *Mitsri* (masc.) / *Mitsrit* (fém.) / *Mitsrim* (pl.) — jamais « Égyptien(ne) » (ex. « Hagar la Mitsrit », *Bereshit* 16 ; « les Mitsrim », *Bereshit* 12). Pour l'emploi **adjectival** (langue, culture, architecture d'un peuple), utiliser « de Mitsrayim » (ex. « fortifications de Mitsrayim », « titre royal de Mitsrayim »).
 - **La règle vaut dans le corps du texte ET dans les gloses** — ne jamais écrire la forme française même dans une glose d'explication.
 - Raison : les noms hébreux sont sémantiquement chargés — leur étymologie est partie intégrante du texte. Traduire le nom en efface le sens.
@@ -2974,12 +3077,12 @@ pas une cloison entre deux pièces : c'est ==une interface qui gère une transit
 de densité==. Même fonction, deux échelles — parce que c'est le même édifice.
 
 L'homologie n'est pas une image, et elle est ==déjà dans le corpus verrouillé== :
-la table des motifs de *Toledot Adam ve-Ḥawah* inscrit ==Eden = Saint des
+la table des motifs de *Toledot Adam ve-Ḥawwah* inscrit ==Eden = Saint des
 Saints== d'après *Jubilés* 8:19.
 
 ### 6.2 Les zones
 
-**En bas** — la Terre (*eretz*) — le sol habitable, posé sur les eaux primordiales souterraines (*tehom*). Plus bas encore, le **Sheʾol** — le domaine des morts dans le silence et l'attente, où descend tout mort (introduit en *Toledot Adam ve-Ḥawah*).
+**En bas** — la Terre (*eretz*) — le sol habitable, posé sur les eaux primordiales souterraines (*tehom*). Plus bas encore, le **Sheʾol** — le domaine des morts dans le silence et l'attente, où descend tout mort (introduit en *Toledot Adam ve-Ḥawwah*).
 
 **Au milieu** — l'espace habitable — l'atmosphère dans laquelle vivent les hommes et les créatures ailées.
 
@@ -3289,4 +3392,4 @@ Le balayage a ensuite été repassé sur **tout** `locked/`, `brouillons/` et `i
 
 ### 13.3 Déjà fait — ne pas refaire
 
-Onze balises `**...**` posées pour insister, et non pour déclarer un intraduisible, ont été converties en `==...==` le 12 août 2026 : `« Jour »`, `« Nuit »`, `« Cieux »`, `« Mers »`, `« Terre »` (*Bereshit* 1), `Ḥawah` (3:20), `Noaḥ` (5:29), `Sarah` (17:15), et trois métadonnées d'apparat dans *Bereshit* 19.
+Onze balises `**...**` posées pour insister, et non pour déclarer un intraduisible, ont été converties en `==...==` le 12 août 2026 : `« Jour »`, `« Nuit »`, `« Cieux »`, `« Mers »`, `« Terre »` (*Bereshit* 1), `Ḥawwah` (3:20), `Noaḥ` (5:29), `Sarah` (17:15), et trois métadonnées d'apparat dans *Bereshit* 19.
