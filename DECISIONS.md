@@ -13,8 +13,9 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 1490 | À trancher par l'auteur ; |
 | `CLAUDE.md` | 1693 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
 | `CLAUDE.md` | 1787 | À trancher par l'auteur : ce document ne dit rien du het final, et c'est |
-| `SYNCHRONISATION.md` | 3176 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
-| `SYNCHRONISATION.md` | 6175 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
+| `SYNCHRONISATION.md` | 3177 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
+| `SYNCHRONISATION.md` | 4729 | À trancher par l'auteur, et par lui seul : le §2.10 le dit, un homographe est |
+| `SYNCHRONISATION.md` | 6929 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 74 | …m sans en promettre la fiche. ==À confirmer par l'auteur== — c'est le premier cas du corpus où u… |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 76 | …Elohim ==celui qui assigne==. ==À confirmer par l'auteur== : c'est le premier emploi de `ʾelohim… |
 | `brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 474 | ==Candidats intraduisibles, à trancher par l'auteur.== ==Le construit `basar ʾechad`== d'abord :… |
@@ -220,7 +221,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - *Igeret ha-Ivrim* — Lettre aux Hébreux
 - *Machazeh Yohanan* — Apocalypse
 
-## Les 190 leçons du journal
+## Les 219 leçons du journal
 
 *Dans `SYNCHRONISATION.md`, et portées à l'identique dans les trois dépôts.*
 
@@ -334,21 +335,8 @@ se découvre pas le jour où l'ordre de lecture changera.
 - 7 septembre 2026 — `...` et `..` ne répondent pas à la même question
 - 31 août 2026 — Android avait la moitié du remède
 - 7 septembre 2026 — le journal a deux régimes, et le contrôle mesurait le mauvais
-- Ce qui a été monté
-- Ce que seul l'auteur peut faire, et qui bloque le premier tir
-- Deux exceptions assumées, écrites pour être relevées
-- Le canal bêta du cask, sur le motif de firefox@beta
-- Le premier tir du cask — vert, et deux leçons de secret au passage
-- Le contrat, validé par iOS « tel quel »
-- Les arbitrages d'écran rendus par iOS
-- `SourcesUpdater` — à cette session, sous trois conditions d'iOS
-- En attente
-- 2 septembre 2026 — faire taire le `fetch` dont dépend toute la conclusion
-- 7 septembre 2026 — `...` et `..` ne répondent pas à la même question
-- 7 septembre 2026 — le journal a deux régimes, et le contrôle mesurait le mauvais
 - 8 septembre 2026 — le secret de diffusion voyage dans Authorization, parce que la télémétrie ne filtre que ce qu'elle connaît
 - 8 septembre 2026 — une règle que son porteur viole n'est pas violée, elle a un périmètre non écrit
-- 8 septembre 2026 — le secret de diffusion voyage dans Authorization, parce que la télémétrie ne filtre que ce qu'elle connaît
 - Ce que ça change pour chaque dépôt
 - Deux défauts trouvés en chemin, et ils se ressemblent
 - Addendum du 8 septembre au soir — `## Formes`, et l'endroit où l'on déclare
@@ -368,12 +356,36 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Un numéro que le lecteur voit et qui ne distingue rien
 - Nommer, ramasser, compter — un partage de terrain, pas une hiérarchie
 - Ce que ça change pour chaque dépôt
+- Le site colore deux cent quatorze Shemot sur deux cent quinze, et n'en ouvre aucune
+- Et l'unique lien que le site sait résoudre ouvre la mauvaise fiche
+- Le contrôle qui décide s'exécute au push — donc il n'a rien dit
+- Une liste blanche protège de ce qu'elle exclut, jamais de ce qu'elle inclut
+- Le corpus s'était mis à tirer du sens de son propre défaut
+- Une règle syntaxique ne se vérifie pas sur la syntaxe
+- Une garde peut casser le contrôle qu'elle définit
+- Un zéro est vrai pour ce que l'instrument cherche, faux pour ce qu'il prétend mesurer
+- « Attesté » compte le gras, pas ce qui s'atteint
+- Ce que ça demande à chaque dépôt
+- Deux dettes constatées en passant, et non traitées ici
+- 11 septembre 2026 — deux manifestes portent presque le même nom, et on les a confondus
 - Une fiche sert le corps du texte ; elle ne sert pas le verset hébreu
 - Décision de l'auteur — la Source vit dans la fiche
 - Un instrument qui mesure deux fois la même chose rend des chiffres qui se ressemblent trop
 - Le témoin faisait déjà la distinction, avec une donnée que le dépôt contenait
 - Un artefact engendré n'a pas de date visible dans sa mesure
 - Ce que ça change pour chaque dépôt
+- Le checkout qui choisit sa branche tout seul
+- Ce qu'une ligne absente coûte de plus qu'une ligne fausse
+- La garde de concurrence qui ne pouvait pas garder
+- Le filtre qui n'a vu que la bonne nouvelle
+- Le journal a failli se faire écraser par la fin de son propre fichier
+- Ce que la promotion déclenche — et la preuve fausse qui disait l'inverse
+- Le site avait le même défaut, trois fois — et l'a trouvé parce qu'on l'a nommé
+- Et la même journée leur avait déjà appris la version haute
+- Un compte de titres conservé ne dit rien de leur structure
+- Mais la convention qu'on invoquait pour le corriger n'existe pas
+- Ce que ça change pour chaque dépôt
+- La règle
 - Le graphe porte maintenant le corpus, et il dit comment il sait
 - La classe de défaut, et c'est le fait de la journée
 - Ce que la coordination a payé, et ce qu'elle a rendu
@@ -395,6 +407,24 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Trois bancs ont mesuré leur propre attente
 - Ce que la jointure des Shemot change chez les voisins — vérifié, pas supposé
 - Un parseur indulgent fabrique des clés qui ne mènent nulle part
+- On ne lit pas un design system, on l'interroge
+- Le seul contrôle qui prouve quelque chose est celui dont on sait la réponse
+- Une garde qui s'arrête vaut mieux qu'une garde qui suit
+- Ce qu'elles ont trouvé, et qui appartient à l'app
+- Et une leçon de cascade, qui resservira partout
+- Et une leçon de vérification, qui vaut pour les trois dépôts
+- Un portage ne tient pas seulement d'accord, il rapporte
+- Le site a un réglage là où l'app en a deux, et c'est arrivé deux fois
+- Une valeur n'est portable que si l'on sait ce qu'elle compense
+- Mesurer contre la spécification n'est pas mesurer à l'exécution
+- Une propriété personnalisée ne se lit que vers le bas
+- `dist/prononciation.json` est devenu une dépendance de compilation du site
+- `dist/chuqqot.json` est émis, et ses `entries` sont vides
+- Une contrainte transmise entre sessions doit être datée ou revérifiée
+- Et une leçon de portage, qui vaut pour les trois
+- Ce qui l'a laissé passer, et qui était déjà écrit à côté
+- Ce qui traverse
+- Et la porte, qui est le vrai enseignement
 - Le dispositif, et pourquoi il fallait qu'il soit aveugle
 - Deux chiffres, deux questions, et il faut les deux
 - Le critère qui en sort, et sa clause limitative
