@@ -38,3 +38,11 @@ restranscriptions/
 
 # Le lexique hébreu téléchargé à la demande — CC BY 4.0, non redistribué ici.
 .cache/
+
+# Les permissions locales de chaque session — personnelles, non partagées.
+# Claude Code écrit ici ce qu'une session a le droit de faire sans demander ;
+# c'est le réglage d'un poste, pas une convention du projet. Suivi, le fichier
+# bloquait le rebase de qui l'avait modifié, et salissait le `git status` des
+# sept sessions qui partagent l'arbre. Les règles communes vont dans
+# `.claude/settings.json`, qui reste suivi.
+.claude/settings.local.json
