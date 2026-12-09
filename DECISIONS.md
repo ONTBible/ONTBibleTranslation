@@ -220,7 +220,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - *Igeret ha-Ivrim* — Lettre aux Hébreux
 - *Machazeh Yohanan* — Apocalypse
 
-## Les 186 leçons du journal
+## Les 190 leçons du journal
 
 *Dans `SYNCHRONISATION.md`, et portées à l'identique dans les trois dépôts.*
 
@@ -410,6 +410,10 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Ce que ça change pour les voisins
 - Et une capture fraîche à la date, périmée au contenu
 - Le relevé a été refait, et il a fallu trois rédactions
+- Ce que ça engage, et c'est nouveau
+- Et dans l'autre sens : rien
+- La règle pratique
+- Et l'adresse est posée — mesuré le 9 décembre 2026
 
 ---
 
