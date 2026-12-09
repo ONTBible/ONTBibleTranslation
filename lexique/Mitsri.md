@@ -20,9 +20,9 @@ Trois formes, et le corpus les emploie toutes trois dès *Bereshit* :
 - ==Mitsrit== (מִצְרִית), une femme — *Genèse* 16:1, et c'est [[Hagar]].
 - ==Mitsrim== (הַמִּצְרִים), le peuple — *Genèse* 12:12, quand [[ʾAvram]] descend et redoute ce qu'ils feront en voyant [[Sarai]].
 
-## La shifchah dans la tente
+## La shifḥah dans la tente
 
-Il y a une **shifchah** dans la tente de [[Sarai]], et le texte ne dit d'elle que deux choses : elle est *mitsrit*, et son **Shem** est [[Hagar]] (*Genèse* 16:1).
+Il y a une **shifḥah** dans la tente de [[Sarai]], et le texte ne dit d'elle que deux choses : elle est *mitsrit*, et son **Shem** est [[Hagar]] (*Genèse* 16:1).
 
 Ce n'est pas un état civil. Ce mot-là dit ==d'où elle vient et par quel chemin elle est arrivée là== : [[ʾAvram]] est descendu en [[Mitsrayim]] quand la famine pressait, il en est remonté avec des troupeaux et des serviteurs, et elle est ce qu'il en a rapporté. Un seul mot, posé avant même son **Shem**, et la descente du chapitre 12 se tient à nouveau dans la tente au chapitre 16.
 
@@ -48,9 +48,9 @@ Et ==la translittération ne porte pas l'article==. L'hébreu écrit presque tou
 
 ## Voir aussi
 
-Le pays dont il est tiré : [[Mitsrayim]], et sa maison — [[Cham]] son père, [[Koush]] et [[Kenaʿan]] ses frères.
+Le pays dont il est tiré : [[Mitsrayim]], et sa maison — [[Ḥam]] son père, [[Koush]] et [[Kenaʿan]] ses frères.
 
-Qui le porte dans le corpus écrit : [[Hagar]] la Mitsrit, la **shifchah** de [[Sarai]] ; et les Mitsrim qui voient [[Sarai]] en *Bereshit* 12.
+Qui le porte dans le corpus écrit : [[Hagar]] la Mitsrit, la **shifḥah** de [[Sarai]] ; et les Mitsrim qui voient [[Sarai]] en *Bereshit* 12.
 
 Le même procédé sur un autre pays : [[Kenaʿani]], l'habitant de [[Kenaʿan]].
 

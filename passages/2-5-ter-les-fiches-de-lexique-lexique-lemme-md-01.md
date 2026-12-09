@@ -1,14 +1,14 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 1. Empreinte de la section : `a8e22b3c16f394d7`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 1. Empreinte de la section : `ab1b39a621d00616`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Règle :** l'explication qu'un lecteur reçoit en touchant un mot d'or ne
 s'écrit pas ici, mais dans `lexique/`, un fichier par terme, nommé par son
-lemme — `lexique/chesed.md`.
+lemme — `lexique/ḥesed.md`.
 
 **Pourquoi une seconde source.** Ce document est écrit *pour le traducteur* :
 ses entrées consignent un arbitrage — pourquoi **ʾElohim** reste en hébreu, ce
-que « grâce » raterait de **chesed**. Le lecteur du 21ᵉ siècle qui touche le mot
+que « grâce » raterait de **ḥesed**. Le lecteur du 21ᵉ siècle qui touche le mot
 n'a pas cette question. Il en a une autre, à laquelle rien ne répondait : ce que
 le mot voulait dire pour qui l'écrivait. La fiche d'**ʾElohim** tenait en deux
 phrases, celle de **YHWH** était la plus courte des cent cinq.
@@ -44,4 +44,4 @@ ni revue Apple.
 fléchies que le corpus emploie et qui doivent mener ici.
 
     ## Formes
-    vayomer · vayomru · amarti · vaʾomar
+    wayomer · vayomru · amarti · vaʾomar

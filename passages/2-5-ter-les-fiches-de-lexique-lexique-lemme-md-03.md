@@ -1,6 +1,6 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 3. Empreinte de la section : `a8e22b3c16f394d7`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 3. Empreinte de la section : `ab1b39a621d00616`. Régénérer : `python3 knowledge/decouper.py`.*
 
 La fiche, elle, ==existe pour chaque mot qui en mérite une==, et elle sait ce
 qui l'identifie. C'est le même raisonnement qui avait placé les Formes ici
@@ -17,15 +17,15 @@ morphologie.
     un Strong qui se trompe est contredit par le témoin
 
 **Le cas qui l'a montré, et il est du jour même.** Le même וַיִּקַּח — qof à
-dagesh forte — s'écrit `vayiqach` dans un fichier verrouillé et `vayiqqach`
+dagesh forte — s'écrit `vayiqaḥ` dans un fichier verrouillé et `wayiqqaḥ`
 dans un brouillon. Une jointure par squelette ==ne verra jamais cette
 divergence== : les voyelles ôtées, les deux donnent ויקח. Le Strong la voit,
 avec une donnée que le témoin porte déjà.
 
 **Quand le témoin ne porte pas le mot.** Décision de l'auteur du 16 septembre
 2026. Certains intraduisibles de l'ONT sont ==du Second Temple ou rabbiniques== :
-`**milah**`, `**tevilah**`, `**shaliach**`. Le témoin porte leur racine et pas
-leur nom — il a *mul*, *taval*, *shalach*, et aucun des trois substantifs.
+`**milah**`, `**tevilah**`, `**shaliaḥ**`. Le témoin porte leur racine et pas
+leur nom — il a *mul*, *taval*, *shalaḥ*, et aucun des trois substantifs.
 
 La Source le ==déclare== au lieu de se taire :
 

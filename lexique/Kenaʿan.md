@@ -12,7 +12,7 @@ La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » 
 
 De *kanaʿ* (*kanaʿ* / כָּנַע) — ==s'agenouiller, être soumis, plier==.
 
-Le nom porte donc dans sa racine ce qui lui arrivera, et le corpus le relève : il est prononcé ==avant que l'incident n'ait lieu==. Le narrateur nomme le fils de [[Cham]] au moment où il introduit la scène de la vigne, et le lecteur hébreu entend déjà l'agenouillement dans le nom.
+Le nom porte donc dans sa racine ce qui lui arrivera, et le corpus le relève : il est prononcé ==avant que l'incident n'ait lieu==. Le narrateur nomme le fils de [[Ḥam]] au moment où il introduit la scène de la vigne, et le lecteur hébreu entend déjà l'agenouillement dans le nom.
 
 ==La généalogie n'est pas neutre== — elle prépare ce qui va être prononcé.
 
@@ -20,7 +20,7 @@ Le nom porte donc dans sa racine ce qui lui arrivera, et le corpus le relève : 
 
 C'est le point difficile du chapitre, et l'ONT ne l'adoucit pas.
 
-[[Cham]] voit la nudité de son père et le dit dehors. Mais le *arur* que [[Noach]] prononce au réveil ne tombe pas sur [[Cham]] : ==il tombe sur ==Kenaʿan==, son fils==, qui n'était pas dans la scène.
+[[Ḥam]] voit la nudité de son père et le dit dehors. Mais le *arur* que [[Noaḥ]] prononce au réveil ne tombe pas sur [[Ḥam]] : ==il tombe sur ==Kenaʿan==, son fils==, qui n'était pas dans la scène.
 
 Le texte ne l'explique pas. Il ne dit pas pourquoi le fils porte ce que le père a fait, et la règle de l'ONT est de ne pas combler ce silence. On note ce que le texte fait — il déplace la parole d'une génération — et on ne fabrique pas la raison.
 
@@ -36,7 +36,7 @@ Ce dernier point est décisif pour ne pas mal lire : ==ce n'est pas le *arur* d'
 
 ## Voir aussi
 
-Sa maison : [[Cham]] son père, [[Noach]] son grand-père, [[Shem-fils-de-Noach]] et [[Yafet]] ses grands-oncles.
+Sa maison : [[Ḥam]] son père, [[Noaḥ]] son grand-père, [[Shem-fils-de-Noaḥ]] et [[Yafet]] ses grands-oncles.
 
 Ce que son **Shem** touche : le *arur* prononcé sur lui, l'*avon* de ses peuples, et la terre promise qu'il nomme.
 

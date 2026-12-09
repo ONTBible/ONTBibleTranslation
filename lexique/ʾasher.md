@@ -38,8 +38,8 @@ dans trois versets du corpus.
     ʿets peri ʿoseh peri le-mino ʾasher zarʿo vo
     un arbre à fruit portant fruit selon son *min*, ʾasher sa semence est EN LUI
 
-    ʾeretz ha-Chavilah ʾasher sham ha-zahav
-    le pays de Chavilah, ʾasher LÀ est l'or
+    ʾeretz ha-Ḥawilah ʾasher sham ha-zahav
+    le pays de Ḥawilah, ʾasher LÀ est l'or
 
     ha-maqom ʾasher ʾatah sham
     le **maqom**, ʾasher tu es LÀ
@@ -89,7 +89,7 @@ signaler vaut mieux que de les revendiquer.
 Une soudure revient constamment : *kol ʾasher*, « la totalité de ce que ».
 
 C'est par elle que le corpus embrasse une œuvre entière d'un seul regard —
-*vayarʾ* **ʾElohim** *ʾet kol ʾasher ʿasah*. Sans *ʾasher*, il n'y aurait pas
+*wayarʾ* **ʾElohim** *ʾet kol ʾasher ʿasah*. Sans *ʾasher*, il n'y aurait pas
 d'objet à inspecter ; sans *kol*, il n'y aurait pas de totalité. ==À eux deux,
 ces deux mots-outils fabriquent le cosmos comme chose unique.== Voir la fiche
 de *kol*.

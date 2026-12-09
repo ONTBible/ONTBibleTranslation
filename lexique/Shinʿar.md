@@ -34,7 +34,7 @@ La plaine reviendra dans le corpus comme ==le lieu de l'empire==. C'est le pays 
 
 ## Voir aussi
 
-Le repère opposé : [[ʾArarat]], la montagne où [[Noach]] se pose.
+Le repère opposé : [[ʾArarat]], la montagne où [[Noaḥ]] se pose.
 
 Ce que la plaine porte : la ville et la tour, le **Shem** que les hommes se font, et le *balal* qui les disperse.
 

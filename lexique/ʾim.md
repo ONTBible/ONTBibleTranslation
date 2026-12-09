@@ -20,11 +20,11 @@ Il ne pose pas une hypothèse au sens où une démonstration en pose une. Il ==o
 
 *Bereshit* 4. [[Qayin]] a vu son tribut écarté, son visage est tombé, et **YHWH** lui adresse une phrase entièrement bâtie sur ce mot :
 
-> *halo ==ʾim== teitiv seʾet ve==ʾim== lo teitiv lapetach ==chattat== rovets*
+> *halo ==ʾim== teitiv seʾet ve==ʾim== lo teitiv lapetach ==ḥattat== rovets*
 
 Deux *ʾim*, face à face. ==Si tu fais bien==… et ==si tu ne fais pas bien==…
 
-Regarde où le corpus place la **chattat** : ==dans la seconde branche, et à la porte==. Elle n'est pas dans [[Qayin]], elle n'est pas encore advenue — elle est tapie ==à l'entrée de la voie qu'il n'a pas encore prise==.
+Regarde où le corpus place la **ḥattat** : ==dans la seconde branche, et à la porte==. Elle n'est pas dans [[Qayin]], elle n'est pas encore advenue — elle est tapie ==à l'entrée de la voie qu'il n'a pas encore prise==.
 
 C'est la particule qui construit cette scène. Sans elle, il n'y a qu'un avertissement. Avec elle, il y a ==deux chemins et un homme devant==, et le texte ne dit pas encore lequel il prendra.
 

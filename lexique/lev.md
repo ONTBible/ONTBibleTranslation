@@ -23,7 +23,7 @@ Voici la scène. Tiens-toi dedans avant de chercher une définition.
 
 [[ʾAvraham]] vient d'apprendre qu'il aura un fils à cent ans. Il tombe la face
 contre terre, et il rit. Puis, couché là, il ==dit quelque chose== — mais rien ne
-sort de sa bouche. Le corpus écrit *vayomer bilibbo* (בְּלִבּוֹ) : il formula
+sort de sa bouche. Le corpus écrit *wayomer bilibbo* (בְּלִבּוֹ) : il formula
 ==dans son lev==.
 
 Pèse cette phrase. Il n'a pas ==ressenti== quelque chose. Il a ==prononcé un
@@ -45,8 +45,8 @@ Tu vas demander : alors, quand un homme de ce monde-là est bouleversé, qu'est-
 qui bouge en lui ?
 
 Regarde Yosef. Ses frères sont devant lui, et il ne les a pas revus depuis des
-années. Le corpus ne dit pas que son ==lev== se serre. Il dit que ses *rachamim*
-(רַחֲמָיו) ==se sont échauffés== — et *rachamim*, ce sont ==les entrailles==,
+années. Le corpus ne dit pas que son ==lev== se serre. Il dit que ses *raḥamim*
+(רַחֲמָיו) ==se sont échauffés== — et *raḥamim*, ce sont ==les entrailles==,
 le même mot que la matrice. Puis il quitte la salle, cherche une chambre, et
 pleure dedans.
 
@@ -73,7 +73,7 @@ trois ne parle de cruauté :
 
 | le verbe | ce qu'il fait au lev |
 |---|---|
-| *chazaq* (וַיֶּחֱזַק) | ==le raidit== — il devient ferme, il ne plie plus |
+| *ḥazaq* (וַיֶּחֱזַק) | ==le raidit== — il devient ferme, il ne plie plus |
 | *qashah* (אַקְשֶׁה) | ==le durcit== — dur comme une chose dure |
 | *kaved* (כָּבֵד) | ==l'alourdit== |
 
@@ -151,12 +151,12 @@ Six occurrences dans le corpus écrit — *Genèse* 6:5, 6:6, 8:21 (deux fois), 
 et 18:5 —, toutes sous la forme courte. ==Le locus n'est pas encore écrit== : le
 §2.5 le fixe à *Shemot* 4-14 et à *Devarim* 6:5, et cette fiche devra être reprise
 quand ils le seront. Le témoin a fourni le reste — *Genèse* 43:30 pour les
-*rachamim*, *Shemot* 14:4-8 pour l'alternance des deux formes, *1 Samuel* 16:7
+*raḥamim*, *Shemot* 14:4-8 pour l'alternance des deux formes, *1 Samuel* 16:7
 pour le regard qui va au ==levav==.
 
 ## Formes
 
-lev · levav · libbo · el-libbo · el libbo · bilibbo · vayomer bilibbo · machshevot libbo · libbekhem · levavkha · yetser lev
+lev · levav · libbo · el-libbo · el libbo · bilibbo · wayomer bilibbo · maḥshevot libbo · libbekhem · levavkha · yetser lev
 
 ## Source
 

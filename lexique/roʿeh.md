@@ -48,7 +48,7 @@ n'a pas de mot pour ça.
 Le **roʿeh** est une des cinq dimensions du **naviʾ**, et elle a un voisin dont
 il faut la séparer.
 
-Le **chozeh** contemple ce qui reste voilé — il ==pénètre==. Le **roʿeh** voit
+Le **ḥozeh** contemple ce qui reste voilé — il ==pénètre==. Le **roʿeh** voit
 ==le chemin==, ce qui vient, le danger. Ce n'est pas une différence de dignité :
 c'est ==une différence de profondeur d'accès==, que le grec a effacée en fondant
 les deux dans un seul mot.

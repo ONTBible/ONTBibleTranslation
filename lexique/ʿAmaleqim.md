@@ -12,7 +12,7 @@ L'étymologie ne se laisse pas prendre, et il vaut mieux le dire que de choisir.
 
 (*ʿAmaleq* / עֲמָלֵק) n'a pas de racine hébraïque assurée. On a proposé *am* (עַם), le peuple, suivi d'un second élément qu'on n'arrive pas à fixer ; on a proposé une racine ==lécher, lapper==, ce qui donnerait un peuple nommé d'après le geste de boire au creux de la main dans un pays sans puits. Aucune ne s'impose, et le corpus ne dit rien.
 
-Ce silence est plus instructif qu'une étymologie forcée. Les *Shemot* que le texte veut expliquer, il les explique — [[Peleg]] pour le partage, [[Bavel]] pour la confusion, [[Chanokh-fils-de-Qayin|Chanokh]] pour l'inauguration. Quand il se tait, ==c'est qu'il transmet un nom reçu==, sans le retravailler. ==Amaleq== est de ceux-là.
+Ce silence est plus instructif qu'une étymologie forcée. Les *Shemot* que le texte veut expliquer, il les explique — [[Peleg]] pour le partage, [[Bavel]] pour la confusion, [[Ḥanokh-fils-de-Qayin|Ḥanokh]] pour l'inauguration. Quand il se tait, ==c'est qu'il transmet un nom reçu==, sans le retravailler. ==Amaleq== est de ceux-là.
 
 Ce qu'on sait tient au pays. Les Amaleqim sont le peuple du désert méridional, entre [[Kenaʿan]] et [[Mitsrayim]] — la bande sèche du Négev et au-delà. Non des sédentaires : ==des nomades du sec==, qui se déplacent avec leurs troupeaux entre des points d'eau qu'ils sont seuls à connaître, et qui vivent en partie de ce qu'ils prennent aux caravanes obligées de traverser chez eux.
 
@@ -44,7 +44,7 @@ Leur pays et ses bornes : [[Kenaʿan]] au septentrion, [[Mitsrayim]] à l'occide
 
 L'autre nom donné trop tôt : [[Ur Kasdim]], où le narrateur emploie de la même façon une désignation postérieure de mille ans.
 
-Ceux qui les frappent : [[Kedorlaomer]], [[ʾAmrafel]], [[ʾAryokh]], [[Tidʿal]], et les peuples anciens balayés dans la même descente — [[Refaim]], [[Zouzim]], [[ʾEmim]], [[Chorim]].
+Ceux qui les frappent : [[Kedorlaomer]], [[ʾAmrafel]], [[ʾAryokh]], [[Tidʿal]], et les peuples anciens balayés dans la même descente — [[Refaim]], [[Zouzim]], [[ʾEmim]], [[Ḥorim]].
 
 ## Source
 

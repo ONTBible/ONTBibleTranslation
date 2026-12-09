@@ -1,6 +1,6 @@
 # La gémination s'écrit quand elle sépare — `yamim` les jours, `yammim` les mers
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La gémination s'écrit quand elle sépare — `yamim` les jours, `yammim` les mers », partie 1. Empreinte de la section : `d8d543dcac3efde7`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La gémination s'écrit quand elle sépare — `yamim` les jours, `yammim` les mers », partie 1. Empreinte de la section : `136b42f7291d8e9e`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Décision de l'auteur du 12 septembre 2026.** Le corpus écrivait ==la même
 graphie pour deux mots différents==, et il le faisait ==dans la même parashah== :
@@ -8,7 +8,7 @@ graphie pour deux mots différents==, et il le faisait ==dans la même parashah=
     (*yamim* / יַמִּים)   les Mers    *Bereshit* 1, v.10
     (*yamim* / יָמִים)    les jours   *Bereshit* 1, v.14
 
-Treize lignes d'écart dans un même fichier. C'est le cas de `Haran` / `Charan`
+Treize lignes d'écart dans un même fichier. C'est le cas de `Haran` / `Ḥaran`
 du 8 septembre rencontré une seconde fois — ==deux mots que l'hébreu n'a jamais
 confondus, rendus par une seule graphie française==.
 
@@ -42,10 +42,10 @@ propre terrain.
 
 Le reste du corpus va dans le même sens partout où la lettre géminée est une
 mem — `ʾammah`, `Ben-Ammi`, `Ammon`, `Dammesek`, `meʿammeha` — et hors de la mem :
-`mabbul`, `chattat`, `chuqqah`, `gibbor`, `tsippor`, `miqqedem`, `chiddeqel`,
-`qallel`, `challon`, `vehinneh`.
+`mabbul`, `ḥattat`, `ḥuqqah`, `gibbor`, `tsippor`, `miqqedem`, `ḥiddeqel`,
+`qallel`, `ḥallon`, `wehinneh`.
 
 ==Et la passe de cette nuit en est déjà une application==, faite avant que la
 règle soit écrite : le qof à dagesh fort est passé à `qq` partout, parce que le
-même וַיִּקַּח s'écrivait `vayiqach` dans une parashah et `vayiqqach` dans une
+même וַיִּקַּח s'écrivait `vayiqaḥ` dans une parashah et `wayiqqaḥ` dans une
 autre. La règle ci-dessus ne fait que dire de quoi cette passe était un cas.

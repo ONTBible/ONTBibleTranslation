@@ -60,7 +60,7 @@ haute.==
 
 > *u-vaʾta ʾel ha-tevah, ʾatah u-vanekha ve-ʾishtekha u-neshei vanekha*
 
-Le corpus fait cela trois fois, aux trois moments où [[Noach]] est compté avec
+Le corpus fait cela trois fois, aux trois moments où [[Noaḥ]] est compté avec
 les siens — pour entrer, pour être appelé, pour sortir. ==Le pronom y est la
 tête d'une liste==, rien de plus, et c'est bon à savoir : toutes les occurrences
 ne sont pas emphatiques.
@@ -77,7 +77,7 @@ L'hébreu n'a pas de verbe « être » au présent. Dans une phrase sans verbe,
     ki ʿeirom ʾatah         car nu, toi
 
 Ces trois phrases sont dans *Bereshit* 3 et *Bereshit* 4. Ce sont ==les trois
-énoncés qui réorganisent l'existence== du *nachash*, de **l'Être façonné du
+énoncés qui réorganisent l'existence== du *naḥash*, de **l'Être façonné du
 sol** et de [[Qayin]] — et aucun des trois n'a de verbe. Deux mots, posés l'un
 contre l'autre. Voir la fiche de *huʾ*, qui fait la même chose à la troisième
 personne.
@@ -97,7 +97,7 @@ vers quelqu'un, et un nom posé dessus.==
 
 C'est la construction sans verbe décrite ci-dessus, employée pour l'acte le
 plus souverain du corpus — *qara*, nommer, « faire entrer dans l'existence
-fonctionnelle » (§3.1). Et c'est ==une **shifchah** de [[Mitsrayim]] en fuite==
+fonctionnelle » (§3.1). Et c'est ==une **shifḥah** de [[Mitsrayim]] en fuite==
 qui l'accomplit.
 
 ## Le féminin et le pluriel sont ailleurs

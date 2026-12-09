@@ -24,6 +24,6 @@ En plaçant ==Gilgamesh== parmi eux, ==le corpus retourne une gloire==. Il ne ni
 
 ## Voir aussi
 
-Ceux avec qui il est rangé : [[ʾOhyah]], [[Hahyah]], [[Chobabish]], les **gibbarayaʾ**.
+Ceux avec qui il est rangé : [[ʾOhyah]], [[Hahyah]], [[Ḥobabish]], les **gibbarayaʾ**.
 
 Ce que son **Shem** touche : les **gibborim** et les **Nefilim** de *Bereshit* 6, et les *anshei ha-shem*.

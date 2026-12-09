@@ -34,9 +34,9 @@ Aucune parole ne lui est prêtée, aucun acte. Il est ==un nom et un moment==, e
 
 ## Voir aussi
 
-Sa maison : [[Shet]] son père, [[Chavah]] sa grand-mère.
+Sa maison : [[Shet]] son père, [[Ḥawwah]] sa grand-mère.
 
-Sa ligne : elle mène à [[Chanokh-qui-marche-avec-Elohim]], [[Metoushelach]] et [[Noach]].
+Sa ligne : elle mène à [[Ḥanokh-qui-marche-avec-Elohim]], [[Metoushelaḥ]] et [[Noaḥ]].
 
 Ce que son **Shem** touche : l'**ʾAdam**, dont il est l'autre face — le mandat d'un côté, la fragilité de l'autre.
 

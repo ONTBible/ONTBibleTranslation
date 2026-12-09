@@ -60,5 +60,5 @@ aujourd'hui n'est que ce qui a déjà servi ailleurs.
 ## Voir aussi
 
 **naviʾ**, pour ce qu'il est. **malʾakh** et **ʿolam**, pour ce qu'il a vu de dos.
-**davar**, pour ce qu'il porte. Et [[Chanokh-qui-marche-avec-Elohim]], l'autre
+**davar**, pour ce qu'il porte. Et [[Ḥanokh-qui-marche-avec-Elohim]], l'autre
 homme du corpus dont la fin échappe au récit ordinaire.

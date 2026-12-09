@@ -14,6 +14,9 @@ chose, avant qu'un mot soit prononcé.
 Voilà un **mevaser**. Et note d'abord ceci, qui commande tout le reste :
 ==quand il arrive, l'affaire est déjà réglée==. Il ne vient pas annoncer une
 bataille. Il vient annoncer ==une victoire remportée==.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Ce que le mot dit
 
@@ -48,7 +51,7 @@ nouvelle n'est simplement pas parvenue.
 C'est une des cinq dimensions du **naviʾ**, et elle en est la part tournée vers
 le dehors.
 
-Le **chozeh** pénètre ce qui est voilé, le **moreh** forme ceux qui restent, le
+Le **ḥozeh** pénètre ce qui est voilé, le **moreh** forme ceux qui restent, le
 **roʿeh** conduit le troupeau qu'il a. Le **mevaser**, lui, ==sort==. Il porte
 vers l'extérieur ce qui est déjà tenu pour acquis à l'intérieur.
 

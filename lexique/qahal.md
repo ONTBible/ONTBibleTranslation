@@ -101,9 +101,9 @@ deux emplois== : la fiche le signale, elle ne l'explique pas.
 
 ## Voir aussi
 
-[[Sinai]], où le mot est posé. **kavod** et **Ruach ha-Qodesh**, pour ce qui
+[[Sinai]], où le mot est posé. **kavod** et **Ruaḥ ha-Qodesh**, pour ce qui
 descend et pour ce qui demeure. **ʿolam**, pour ce que la nuée cache. Et la
-chuqqah des quatre modes de présence, dont ce mot porte la quatrième strate.
+ḥuqqah des quatre modes de présence, dont ce mot porte la quatrième strate.
 
 ## Formes
 

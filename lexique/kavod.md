@@ -16,6 +16,9 @@ Son contraire éclaire le tout. C'est *qalal* : alléger, réduire le poids. Qua
 Le même mot vaut du bas en haut de l'échelle, et c'est ce qui frappe : la ==kavod== d'un homme, celle d'une terre, celle d'un roi, et la ==kavod== de **YHWH** lui-même. Pas deux registres, pas de saut vers le figuré. La même logique de pesanteur, portée jusqu'à ce qui pèse le plus.
 
 C'est pourquoi, lorsque la ==kavod== de **YHWH** remplit un lieu, personne ne peut y rester debout pour son service. Ce n'est pas que la lumière éblouisse : c'est qu'il n'y a plus de place. Quelque chose de trop dense occupe le volume.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Source
 

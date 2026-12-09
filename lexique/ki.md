@@ -32,7 +32,7 @@ C'est l'emploi du récit d'ouverture, et il est au cœur de la formule fixe du
 §2.4 :
 
 > **ʾElohim** examina la Lumière — et constata qu'elle était **tov**.
-> *vayarʾ* **ʾElohim** *ʾet ha-ʾor ki tov*
+> *wayarʾ* **ʾElohim** *ʾet ha-ʾor ki tov*
 
 Regardez la mécanique, que le §4.17 décrit. Le regard porte d'abord sur ==une
 chose== — la Lumière, marquée par *ʾet* —, puis vient ==le constat==, dans une
@@ -44,13 +44,13 @@ pourquoi l'ONT rend le verset par deux verbes et non par un.
 ### La cause — parce que
 
 > *ki ʿasita zoʾt* — « parce que tu as fait cela », dit **YHWH** **ʾElohim** au
-> *nachash*.
+> *naḥash*.
 
 C'est aussi la forme par laquelle le corpus ==attache un **Shem** à son sens==,
 et cela vaut d'être isolé. Le **malʾakh** **YHWH** dit à [[Hagar]] : tu
 l'appelleras [[Yishmaʿel]], *ki shamaʿ* **YHWH** *ʾel ʿonyekh* — ==car **ʾEl**
 a entendu== ton affliction. Et l'**ʾAdam** nomme son **ʾishah**
-[[Chavah]], *ki hiʾ hayetah ʾem kol chai* — car elle a été la mère de tout
+[[Ḥawwah]], *ki hiʾ hayetah ʾem kol ḥai* — car elle a été la mère de tout
 vivant.
 
 Dans ces versets, *ki* n'est pas un connecteur logique : c'est ==la couture
@@ -59,7 +59,7 @@ est le mot par lequel le texte dit quoi.
 
 ### Le temps — quand
 
-> *vayehi ki hechel ha-ʾadam larov* — « et il advint, quand l'humanité commença
+> *vayehi ki heḥel ha-ʾadam larov* — « et il advint, quand l'humanité commença
 > à se multiplier ».
 >
 > *ki taʿavod ʾet ha-ʾadamah* — « quand tu travailleras le sol », dit **YHWH**

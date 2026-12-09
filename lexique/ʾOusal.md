@@ -12,7 +12,7 @@
 
 C'est un des cas où la table des nations ==touche une ville encore debout==.
 
-Le corpus ne le reprend pas ailleurs. Sa mention range un centre urbain majeur de l'Arabie du Sud dans la maison de [[Shem-fils-de-Noach]], par [[Yoqtan]].
+Le corpus ne le reprend pas ailleurs. Sa mention range un centre urbain majeur de l'Arabie du Sud dans la maison de [[Shem-fils-de-Noaḥ]], par [[Yoqtan]].
 
 Et cela suffit à dire quelque chose de la carte que ce chapitre dessine : ==elle descend jusqu'au bout de la péninsule==, et elle y nomme les villes une par une.
 

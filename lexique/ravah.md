@@ -5,6 +5,9 @@
 *ra-VAH* — deux syllabes, accent sur la dernière.
 
 Le *v* est un ==vet== : le même signe que le *b*, privé de son point durcissant. Le *h* final ne se prononce pas — il porte la voyelle (§2.9). On dit *ra-VA*.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Devenir nombreux
 
@@ -19,7 +22,7 @@ Cinq fois dans *Genèse* 1-19, ce verbe paraît dans la formule qui dote un viva
     Genèse 1:22    aux grouillements des eaux et aux créatures ailées
     Genèse 1:28    à l'humain
     Genèse 8:17    à tout ce qui sort de l'arche
-    Genèse 9:1     à Noach et à ses fils
+    Genèse 9:1     à Noaḥ et à ses fils
     Genèse 9:7     deux fois dans le même verset
 
 Un espace ordonné n'est pas achevé tant qu'il est vide. Le verbe est ==l'instrument du remplissage== : ce qui est doté ne reçoit pas un bien, il reçoit ==la capacité de faire nombre==.
@@ -30,7 +33,7 @@ Et note où les cinq tombent : deux au premier jour du monde, trois ==juste apr�
 
 Entre les deux, il y a *Genèse* 7:17-18, et c'est le cœur de cette fiche.
 
-Les eaux montent, et le texte écrit *vayirbu hamayim* — ==les eaux se multiplièrent==. Le verbe est ==celui de la dotation==, mot pour mot, forme pour forme.
+Les eaux montent, et le texte écrit *wayirbu hamayim* — ==les eaux se multiplièrent==. Le verbe est ==celui de la dotation==, mot pour mot, forme pour forme.
 
 Arrête-toi là-dessus. Le corpus avait à sa disposition tout un vocabulaire de violence — la brutalité, l'écrasement, la ruine. Il n'en emploie aucun pour dire ce que font les eaux. Il emploie ==le verbe de la bénédiction==.
 
@@ -40,7 +43,7 @@ Ce qui détruit le monde n'est pas une force étrangère venue du dehors : ==c'e
 
 Deux fois, la forme causative est redoublée par son propre infinitif nu — *harbeh ʾarbeh*, l'==infinitif absolu== du §4.16 — et les deux fois, ==c'est dit à une femme, au sujet de ce qui sortira de son corps== :
 
-    Genèse 3:16    à Chavah : ce sera son ʿitsavon qui sera multiplié
+    Genèse 3:16    à Ḥawwah : ce sera son ʿitsavon qui sera multiplié
     Genèse 16:10   à Hagar : ce sera son zeraʿ
 
 Même construction, même verbe, même personne qui parle à la première personne. Le texte ne commente pas le rapprochement ; ==il se contente de réemployer la formule==, et c'est au lecteur de voir qu'elle a servi deux fois.
@@ -51,7 +54,7 @@ Les 16 emplois de *Genèse* 1-19, relevés sur le témoin, et leur répartition 
 
 ## Formes
 
-revu · ufaru verabu · vayirbu · harbeh ʾarbeh · ʾarbeh · vehirbeiti · yireb
+revu · ufaru verabu · wayirbu · harbeh ʾarbeh · ʾarbeh · vehirbeiti · yireb
 
 ## Source
 

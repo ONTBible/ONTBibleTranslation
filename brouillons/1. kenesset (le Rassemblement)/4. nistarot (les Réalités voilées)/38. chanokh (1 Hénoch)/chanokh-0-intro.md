@@ -5,8 +5,8 @@
 
 ---
 
-Titre & **Shem** — *Chanokh* (חֲנוֹךְ) : de *chanakh* (חָנַךְ), ==inaugurer, mettre en service==. Le **Shem** dit le passage de l'achevé au servant — l'instant où une chose bâtie commence à faire ce pour quoi elle a été bâtie. La fiche de [[Chanokh-qui-marche-avec-Elohim]] en porte le détail, et une seconde lecture que le corpus tire du même mot : ==le dédicacé, l'initié== — celui qu'on a ouvert à ce qu'il ne verrait pas seul.
-*Régime d'auteur* — Restitution (récit sous le **Shem** de [[Chanokh-qui-marche-avec-Elohim]] — *voir plus bas*).
+Titre & **Shem** — *Ḥanokh* (חֲנוֹךְ) : de *ḥanakh* (חָנַךְ), ==inaugurer, mettre en service==. Le **Shem** dit le passage de l'achevé au servant — l'instant où une chose bâtie commence à faire ce pour quoi elle a été bâtie. La fiche de [[Ḥanokh-qui-marche-avec-Elohim]] en porte le détail, et une seconde lecture que le corpus tire du même mot : ==le dédicacé, l'initié== — celui qu'on a ouvert à ce qu'il ne verrait pas seul.
+*Régime d'auteur* — Restitution (récit sous le **Shem** de [[Ḥanokh-qui-marche-avec-Elohim]] — *voir plus bas*).
 *Thème* — Que vit celui que **ʾElohim** prit, et qui ne mourut pas ?
 *Date d'émergence* — les jours d'avant le **mabbul**, à la septième génération depuis l'**ʾAdam** : ce que *Bereshit* 5 contracte en six versets.
 *Date de transmission* — courante au Second Temple, et pas marginalement : Qumrân en garde plusieurs copies, *Yovelim* la connaît, l'*Igeret Yehudah* la cite comme **davar**.
@@ -16,7 +16,7 @@ Titre & **Shem** — *Chanokh* (חֲנוֹךְ) : de *chanakh* (חָנַךְ), =
 
 ## Contexte historique
 
-*Ce livre est le deuxième des Nistarot dans l'ONT* — n° 38 du corpus, mode de la ==traversée architecturale==. Il précède le *Chazon Avraham* parce que l'ordre des Nistarot suit la ==chronologie du visionnaire== et non celle du scribe : [[Chanokh-qui-marche-avec-Elohim]] est de la septième génération, [[ʾAvraham]] des jours patriarcaux.
+*Ce livre est le deuxième des Nistarot dans l'ONT* — n° 38 du corpus, mode de la ==traversée architecturale==. Il précède le *Ḥazon Avraham* parce que l'ordre des Nistarot suit la ==chronologie du visionnaire== et non celle du scribe : [[Ḥanokh-qui-marche-avec-Elohim]] est de la septième génération, [[ʾAvraham]] des jours patriarcaux.
 
 *Il nous arrive par deux traductions.* Composé en ==araméen==, traduit en grec, puis du grec en ==guèze== entre le IVᵉ et le VIᵉ siècle. Seul le guèze survit entier, et les manuscrits que nous tenons datent du XVᵉ au XVIIIᵉ siècle. La chaîne est donc à trois maillons et dix-huit siècles séparent le **davar** araméen de nos copies.
 
@@ -26,7 +26,7 @@ Titre & **Shem** — *Chanokh* (חֲנוֹךְ) : de *chanakh* (חָנַךְ), =
 
 ## Régime d'auteur
 
-*Restitution* (§4.15). Le livre parle sous le **Shem** de [[Chanokh-qui-marche-avec-Elohim]], et il n'est évidemment pas de sa main — il voit des choses que sept générations n'auraient pas su écrire.
+*Restitution* (§4.15). Le livre parle sous le **Shem** de [[Ḥanokh-qui-marche-avec-Elohim]], et il n'est évidemment pas de sa main — il voit des choses que sept générations n'auraient pas su écrire.
 
 Ce que ce régime déclare est précis : ==cette vision appartient à celui qui a traversé sans mourir==. Le §4.15 le pose — le nom marque la provenance et l'autorité d'une vérité, non le scribe physique. Et le choix n'a rien d'arbitraire : de tout le corpus hébreu, un seul homme est dit avoir cheminé avec **ʾElohim** au point que **ʾElohim** le prit, et que la formule de mort ne lui fut jamais appliquée. Écrire sous son **Shem**, c'est dire que ce qu'on transmet relève du ==savoir de celui-là==, le seul témoin de l'ère d'avant le **mabbul** à n'avoir pas eu à revenir.
 
@@ -50,15 +50,15 @@ L'ONT ne traduit pas : ==**ʿirin** est intraduisible==, et il l'est déjà dans
 
 *Il est cité avant d'être écrit, et c'est rare.* Trois livres déjà verrouillés ou en cours s'appuient sur lui :
 
-- le *Sefar Gibbaraya* (n° 37) ==présuppose son récit== : les **ʿirin**, [[Shemichazah]], [[ʿAzazel]], les **gibbarayaʾ** nés du franchissement des domaines, et [[Chanokh-qui-marche-avec-Elohim]] scribe et médiateur à qui l'on vient demander un verdict ;
-- le *Chazon Avraham* (n° 39) partage son mode et son vocabulaire — la montée, les étendues, le tableau de l'histoire vue depuis le haut ;
+- le *Sefar Gibbaraya* (n° 37) ==présuppose son récit== : les **ʿirin**, [[Shemiḥazah]], [[ʿAzazel]], les **gibbarayaʾ** nés du franchissement des domaines, et [[Ḥanokh-qui-marche-avec-Elohim]] scribe et médiateur à qui l'on vient demander un verdict ;
+- le *Ḥazon Avraham* (n° 39) partage son mode et son vocabulaire — la montée, les étendues, le tableau de l'histoire vue depuis le haut ;
 - *Genèse* 6:1-4 (verrouillé) est ce qu'il déploie : quatre versets sur les fils des **ʾelohim**, les **Nefilim** et les **gibborim**, que la Torah pose sans expliquer.
 
 *Le geste est celui de la Kenesset* : l'amplification relève ce que le texte a contracté. Elle n'ajoute pas — elle rend audible.
 
 ## Échos dans la Berit Hadashah
 
-*Et ils sont directs, ce qui n'est pas fréquent.* L'*Igeret Yehudah* (n° 68) parle des **malʾakhim** *« qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure »* — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Quelques versets plus loin, elle ==cite nommément Chanokh== et sa prophétie.
+*Et ils sont directs, ce qui n'est pas fréquent.* L'*Igeret Yehudah* (n° 68) parle des **malʾakhim** *« qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure »* — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Quelques versets plus loin, elle ==cite nommément Ḥanokh== et sa prophétie.
 
 Il faut lire ce que ça produit dans le bon sens, et le vault le formule ainsi : la *Berit Hadashah* ==ne projette rien — elle corrobore==. Une lettre du corpus cite comme **davar** prophétique un texte de ce courant, et son auteur suppose que ses lecteurs le connaissent.
 
@@ -76,7 +76,7 @@ Et il faut donner au lecteur la date, parce qu'elle décide de ce qu'il a sous l
 
 *Distinguer la pierre de ce qu'un savant a comblé.* Les fragments sont lacunaires, et les restitutions qu'on lit dans les éditions sont des ==hypothèses d'éditeur==. Elles se consultent, elles ne se reprennent jamais telles quelles. ==Un texte lacunaire restitué n'est pas un témoin, c'est une proposition== — et la confondre avec le manuscrit serait la faute la plus grave qu'on puisse commettre ici.
 
-*Conséquence sur le niveau 3.* Comme pour le *Chazon Avraham* : là où l'araméen manque, ==toute translittération est une restitution raisonnée==, jamais une lecture de manuscrit. On restitue quand la chaîne le donne, on s'abstient quand elle ne le donne pas.
+*Conséquence sur le niveau 3.* Comme pour le *Ḥazon Avraham* : là où l'araméen manque, ==toute translittération est une restitution raisonnée==, jamais une lecture de manuscrit. On restitue quand la chaîne le donne, on s'abstient quand elle ne le donne pas.
 
 ## Vue d'ensemble
 
@@ -99,7 +99,7 @@ Et il faut donner au lecteur la date, parce qu'elle décide de ce qu'il a sous l
 Deux réserves posées d'emblée, parce qu'elles engagent la méthode :
 
 - ==les restitutions d'éditeur==, dites plus haut : hypothèses, jamais témoins ;
-- ==la préexistence des âmes==, catégorie grecque proscrite par le §4.7, qu'une lecture rapide pourrait croire trouver là où le texte parle de ==lots assignés d'avance==. Ce qui est préparé, c'est ==le lot==, non une âme en attente d'un corps. Le *Chazon Avraham* a rencontré exactement le même piège et l'a nommé.
+- ==la préexistence des âmes==, catégorie grecque proscrite par le §4.7, qu'une lecture rapide pourrait croire trouver là où le texte parle de ==lots assignés d'avance==. Ce qui est préparé, c'est ==le lot==, non une âme en attente d'un corps. Le *Ḥazon Avraham* a rencontré exactement le même piège et l'a nommé.
 
 ## Repères
 
@@ -107,9 +107,9 @@ Deux réserves posées d'emblée, parce qu'elles engagent la méthode :
 - *Genèse* 6:1-4 (verrouillé) — les **Nefilim**, les **gibborim**, les fils des **ʾelohim**.
 - *Sefar Gibbaraya* (n° 37) — le seul livre du corpus qui présuppose celui-ci.
 - *Yovelim* (n° 06) — témoin juif indépendant qui connaît la même matière.
-- *Igeret Yehudah* (n° 68) — cite Chanokh nommément.
+- *Igeret Yehudah* (n° 68) — cite Ḥanokh nommément.
 - *Fragments araméens de Qumrân*, grottes 1 et 4 — le témoin le plus proche de la source.
 
 ---
 
-*Chanokh — feuille d'introduction, à valider.*
+*Ḥanokh — feuille d'introduction, à valider.*

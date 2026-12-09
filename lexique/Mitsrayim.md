@@ -12,11 +12,11 @@ La forme du mot est ==un duel== — (*Mitsrayim* / מִצְרַיִם), la termi
 
 Le corpus ne s'attarde pas sur cette étymologie. Ce qu'il en fait, c'est ==une puissance==, et il la range dès la table des nations.
 
-## Le fils de Cham
+## Le fils de Ḥam
 
-Il est fils de [[Cham]], et le corpus tire un fil que le lecteur français ne verrait pas.
+Il est fils de [[Ḥam]], et le corpus tire un fil que le lecteur français ne verrait pas.
 
-Le nom de [[Cham]] évoque ==l'ardeur, la chaleur vitale== — non comme une description du climat, mais comme ==une modalité ontologique== : la force qui fait fructifier l'*adamah*. Et les *Tehilim* appellent ==Mitsrayim== du nom d'*Eretz Cham*, la terre de Cham.
+Le nom de [[Ḥam]] évoque ==l'ardeur, la chaleur vitale== — non comme une description du climat, mais comme ==une modalité ontologique== : la force qui fait fructifier l'*adamah*. Et les *Tehilim* appellent ==Mitsrayim== du nom d'*Eretz Ḥam*, la terre de Ḥam.
 
 Sa lignée porte donc ==les grandes puissances de civilisation matérielle== — ==Mitsrayim==, [[Koush]] — celles qui bâtissent, organisent et fécondent le monde physique. Le corpus le dit sans mépris : c'est une fonction dans l'ordre, pas un défaut.
 
@@ -30,7 +30,7 @@ Et c'est là que le peuple sera un jour ==affligé== — le même verbe, *anah*,
 
 ## Voir aussi
 
-Sa maison : [[Cham]] son père, [[Koush]] son frère, [[Kenaʿan]] son frère.
+Sa maison : [[Ḥam]] son père, [[Koush]] son frère, [[Kenaʿan]] son frère.
 
 Ce que son **Shem** touche : [[Hagar]] la Mitsrit, la descente d'Avram, et l'affliction qui répond à l'affliction.
 

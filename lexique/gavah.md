@@ -8,11 +8,11 @@ Le *g* est ==toujours dur==, comme dans « gare » — jamais le *g* de « geste
 
 Le *v* est un ==bet sans dagesh== : la lettre qui fait *b* ailleurs se relâche ici en *v*.
 
-Et le *h* final ==se prononce==, ce qui est rare. Le he porte un ==mappiq== — un point à l'intérieur de la lettre, que le témoin écrit —, et un he à mappiq n'est plus une lettre-support : c'est une consonne. Souffle-le. ==Ne le lis pas comme le *h* muet de *Sarah* ou de *Chavah*==, où le he ne porte rien.
+Et le *h* final ==se prononce==, ce qui est rare. Le he porte un ==mappiq== — un point à l'intérieur de la lettre, que le témoin écrit —, et un he à mappiq n'est plus une lettre-support : c'est une consonne. Souffle-le. ==Ne le lis pas comme le *h* muet de *Sarah* ou de *Ḥawwah*==, où le he ne porte rien.
 
 ## Trois choses qui montent, et personne ne les accuse
 
-Un roi rebâtit la muraille extérieure de sa ville. Elle passe par la vallée, contourne l'épaulement de la colline, et le texte ajoute deux mots : *il la fit monter beaucoup* (*vayagbiheha meʾod* / וַיַּגְבִּיהֶהָ מְאֹד), *2 Chroniques* 33:14. C'est ce verbe-là.
+Un roi rebâtit la muraille extérieure de sa ville. Elle passe par la vallée, contourne l'épaulement de la colline, et le texte ajoute deux mots : *il la fit monter beaucoup* (*wayagbiheha meʾod* / וַיַּגְבִּיהֶהָ מְאֹד), *2 Chroniques* 33:14. C'est ce verbe-là.
 
 Un aigle dresse son nid dans la roche, et **YHWH** demande à un homme si c'est sur son ordre que *l'aigle monte* (*yagbiah nasher* / יַגְבִּיהַּ נָשֶׁר), *Iyov* 39:27. Encore ce verbe, et il est dit ==en éloge== : c'est **YHWH** qui vante la bête.
 
@@ -24,7 +24,7 @@ Un mur, un aigle, les **shamayim**. ==Rien de tout cela n'est coupable d'être h
 
 Nous avons deux mots là où l'hébreu n'en a qu'un. *Haut* décrit ; *orgueilleux* juge. Quand l'hébreu veut dire ce que nous appelons l'orgueil, ==il ne change pas de mot== : il dit de quoi il parle.
 
-Cela se compte, et le compte est le meilleur argument de cette fiche. Le verbe paraît ==34 fois== dans le témoin. ==Dix fois seulement il y a un **lev** dans le verset==, et ces dix-là portent presque tous l'acte d'accusation qu'on croyait lire partout. Un roi entre au sanctuaire brûler l'encens qui ne lui revient pas, et le texte l'explique ainsi : *son **lev** monta jusqu'à détruire* (*gavah libbo* / גָּבַהּ לִבּוֹ), *2 Chroniques* 26:16. Le prince d'une ville marchande s'entend dire : *ton **lev** est monté, et tu as dit : je suis **ʾEl*** (*gavah libbekha vatomer ʾEl ʾani* / גָּבַהּ לִבְּךָ וַתֹּאמֶר אֵל אָנִי), *Ézéchiel* 28:2.
+Cela se compte, et le compte est le meilleur argument de cette fiche. Le verbe paraît ==34 fois== dans le témoin. ==Dix fois seulement il y a un **lev** dans le verset==, et ces dix-là portent presque tous l'acte d'accusation qu'on croyait lire partout. Un roi entre au sanctuaire brûler l'encens qui ne lui revient pas, et le texte l'explique ainsi : *son **lev** monta jusqu'à détruire* (*gavah libbo* / גָּבַהּ לִבּוֹ), *2 Chroniques* 26:16. Le prince d'une ville marchande s'entend dire : *ton **lev** est monté, et tu as dit : je suis **ʾEl*** (*gavah libbekha watomer ʾEl ʾani* / גָּבַהּ לִבְּךָ וַתֹּאמֶר אֵל אָנִי), *Ézéchiel* 28:2.
 
 Les ==vingt-quatre autres== ne parlent de rien de tel. Ce sont des murs, des arbres, des aigles, des étincelles qui montent, les **shamayim** — et **YHWH** lui-même.
 
@@ -46,7 +46,7 @@ Voici ce qui ferme la question.
 
 *Et **YHWH** Tsevaot monta dans le **mishpat**, et l'**ʾEl** consacré fut consacré dans la **tsedaqah*** (*vayigbah YHWH tsevaot bamishpat* / וַיִּגְבַּה יְהוָה צְבָאוֹת בַּמִּשְׁפָּט), *Ésaïe* 5:16.
 
-Un mot qui nommerait un défaut de caractère ne pourrait pas être employé de lui. Il l'est, ==et dans le même souffle que le **mishpat** et la **tsedaqah**== — c'est-à-dire au moment même où l'ordre est rendu droit. Le verbe est dit aussi de celui qu'il envoie : *il sera exalté, élevé, et très haut* (*yarum venisa vegavah meʾod* / יָרוּם וְנִשָּׂא וְגָבַהּ מְאֹד), *Ésaïe* 52:13.
+Un mot qui nommerait un défaut de caractère ne pourrait pas être employé de lui. Il l'est, ==et dans le même souffle que le **mishpat** et la **tsedaqah**== — c'est-à-dire au moment même où l'ordre est rendu droit. Le verbe est dit aussi de celui qu'il envoie : *il sera exalté, élevé, et très haut* (*yarum wenisa wegavah meʾod* / יָרוּם וְנִשָּׂא וְגָבַהּ מְאֹד), *Ésaïe* 52:13.
 
 ## L'autre bout : ce que refuse celui qui se tient bas
 
@@ -54,7 +54,7 @@ Alors on entend la prière autrement. *YHWH, mon **lev** n'est pas monté, mes y
 
 Il ne renonce à aucune taille. Le verset suivant le compare à un enfant sevré contre sa mère, qui n'a rien perdu de la sienne. Ce qu'il refuse est ==d'être lui-même la chose qui monte==.
 
-C'est là que ce mot touche le **ʿanav**, celui qui est courbé. Entre les deux, il n'y a ==aucune quantité== à répartir : il y a deux orientations. Et le témoin le montre par ses couples — l'hébreu n'oppose pas **gavah** à la faiblesse, il l'oppose à *shafel*, ce qui est bas : *j'ai abaissé l'arbre haut, j'ai fait monter l'arbre bas* (*Ézéchiel* 17:24). ==Ce n'est pas une échelle où l'on occupe un rang. C'est une paire que **YHWH** retourne.==
+C'est là que ce mot touche le **ʿanaw**, celui qui est courbé. Entre les deux, il n'y a ==aucune quantité== à répartir : il y a deux orientations. Et le témoin le montre par ses couples — l'hébreu n'oppose pas **gavah** à la faiblesse, il l'oppose à *shafel*, ce qui est bas : *j'ai abaissé l'arbre haut, j'ai fait monter l'arbre bas* (*Ézéchiel* 17:24). ==Ce n'est pas une échelle où l'on occupe un rang. C'est une paire que **YHWH** retourne.==
 
 ## Ce sur quoi cette fiche repose
 
