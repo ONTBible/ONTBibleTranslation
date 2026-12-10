@@ -229,10 +229,72 @@ Aucune base juridique n'est citée. Et l'auteur déclare lui-même :
 > *« the work of a **self-taught student of Koine, not a trained classicist** …
 > **Verify against an authoritative edition before citing.** »*
 
-**La seule chaîne irréprochable** : `UD_Ancient_Greek-PTNK`, CC BY-SA 4.0,
-morphologie ==manuelle==, texte du **Codex Alexandrinus** — donc hors de toute la
-question Rahlfs/CATSS. Couverture : ==Genèse et Ruth==, soit 7 % de la Septante —
-et la totalité de ce que le vault a écrit dans la Torah.
+**`UD_Ancient_Greek-PTNK` paraissait irréprochable, et ne l'est pas.** Relevé
+corrigé le 4 décembre 2026. Ses quatre caractéristiques sont exactes —
+**CC BY-SA 4.0**, morphologie ==manuelle== (*« Lemmas: manual native »*), texte
+du **Codex Alexandrinus**, couverture ==Genèse 1-50 et Ruth==, 39 000 jetons,
+soit 7 % de la Septante et la totalité de ce que le vault a écrit dans la Torah.
+
+==Mais son texte vient de `greekdoc.github.io`==, et ce maillon n'avait pas été
+remonté :
+
+    Copyright © 2012-2020 John Barach at GreekDoc.com
+    — aucune licence, aucune mention de réutilisation
+
+**C'est la faute de `lxx-morph` une seconde fois, un cran plus loin** : licence
+permissive en aval, rien en amont. Le README de PTNK le dit presque —
+*« John Barach for granting permission to use his morphological annotations **in
+this treebank** »* : ==une permission accordée à eux, non une licence au monde==.
+
+> **Un avis de copyright nu n'accorde rien. Et une licence permissive en aval ne
+> dit rien de l'amont.**
+>
+> Deux occurrences du même défaut dans la même chaîne d'approvisionnement :
+> ==ce n'est pas un accident, c'est un motif==. Toute dépendance se remonte
+> jusqu'à une licence explicite, ou elle n'est pas acquise.
+
+**Une réserve honnête sur la force de cette réclamation.** Le texte du Codex
+Alexandrinus est antique et ne s'approprie pas ; ce que M. Barach pourrait
+revendiquer est ==sa transcription==, et une transcription fidèle d'un manuscrit
+ancien a une prétention mince à l'originalité. ==Mince n'est pas nulle==, et ce
+n'est pas une base pour une app distribuée.
+
+### Ce que la distinction consultation / redistribution change ici
+
+La règle posée le 29 septembre — ==consulter n'est pas redistribuer== — sépare
+nettement les deux usages, et c'est elle qui rend ce dossier praticable :
+
+    MESURER avec PTNK        aucune permission : rien n'est rediffusé
+    IMPORTER dans sources/   il faudrait une licence sur greekdoc, qui n'existe pas
+
+**Et c'est elle qui explique pourquoi CATSS reste dehors même pour mesurer.**
+Sa clause (3) conditionne ==la réception== des données à un formulaire signé, et
+non leur rediffusion. ==Une clause qui mord sur la lecture est la seule qui
+survive à cette distinction== — la clause non-commerciale, elle, n'y survit pas.
+
+### Et nous n'avons besoin de personne pour commencer
+
+Mesuré le 4 décembre sur `sources/grc-sblgnt/` et `sources/he-wlc/` seuls : les
+deux généalogies du Nouveau Testament donnent **99 noms propres distincts**, et
+nous possédons les deux côtés. Aligné consonne par consonne :
+
+    khaf    gardé  4 / 4     toutes positions
+    het     gardé  5 / 12    0/2 finale · 1/4 initiale · 4/6 médiane
+
+> ==Un χ grec est compatible avec les deux — il ne discrimine pas. C'est une
+> consonne **absente** là où l'hébreu en a une qui pointe vers le het, jamais
+> vers le khaf.==
+
+`Νῶε` pour נֹחַ, `Θάρα` pour תָּרַח, `Εὕα` pour חַוָּה, `Ἰσαάκ` pour יִצְחָק :
+le het tombe. Le khaf ne tombe pas une fois sur quatre.
+
+**Ce que ça ne règle pas.** Un `ch` en position ==médiane== est l'angle mort de
+la méthode : c'est la seule case où les deux lettres se rendent pareil. PTNK
+multiplierait l'échantillon par vingt sans déplacer ce point — ==l'information
+est dans l'omission, et un mot qui a sa consonne n'en fournit aucune==.
+
+**Si l'import devient utile**, la voie est une licence explicite demandée à
+**John Barach** sur `greekdoc` — correspondance à ouvrir, non ouverte à ce jour.
 
 **Le projet de James Tauber n'a jamais abouti** : dormant depuis 2017, et sa
 méthode se calait de toute façon sur CATSS. **STEPBible TAGOT n'est pas sorti**,
