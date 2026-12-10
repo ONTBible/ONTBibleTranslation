@@ -339,7 +339,7 @@ def expliquer(temoin: Copie, ecartee: Copie) -> None:
     for t in manquants:
         print(f"     {ecartee.nom} ne porte pas :\n         {t}")
     for t in seuls_ici:
-        print(f"     seul {ecartee.nom} porte :\n         {t}")
+        print(f"     {ecartee.nom} porte, {temoin.nom} non :\n         {t}")
     print()
 
 
@@ -371,8 +371,21 @@ def divergence(votants: list[Copie]) -> int:
     print()
 
     # Un écart se montre depuis quelque part — mais ce point de vue n'élit rien.
-    # L'en-tête « X vs Y » nomme les deux côtés, et « seul X porte » se lit dans
-    # les deux sens.
+    # L'en-tête « X vs Y » nomme les deux côtés.
+    #
+    # Il disait aussi que « seul X porte » se lisait dans les deux sens, et
+    # c'était faux. Le fait est **relatif à la paire** ; le mot « seul » est
+    # **absolu**. Le 9 décembre 2026, le rapport a annoncé le même titre —
+    # « ### 28 novembre 2026 — un veilleur qui rougit » — comme « seul porté »
+    # par le vault à la ligne 283 et par le site à la ligne 443. Les deux
+    # énoncés étaient justes dans leur paire, et leur conjonction est
+    # impossible. Le titre est dans les deux fichiers, vérifié à la ligne.
+    #
+    # Personne ne lit un rapport de cinq cents lignes en gardant son en-tête
+    # en tête : on en lit la fin. Une formulation qui n'est vraie qu'avec son
+    # contexte sera donc lue sans lui, et elle mentira. Le rendu nomme
+    # maintenant les deux dépôts dans la ligne même, comme « X ne porte pas »
+    # le faisait déjà — aucune information de plus, aucun mot absolu.
     temoin = ordonnes[0][0]
     for lot in ordonnes[1:]:
         expliquer(temoin, lot[0])
