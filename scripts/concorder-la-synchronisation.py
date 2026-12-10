@@ -143,6 +143,50 @@ def racine() -> Path:
     return Path(__file__).resolve().parent.parent.parent
 
 
+def exemplaires(base: Path) -> list[Path]:
+    """Les dossiers dont la copie se compare : la racine, ses enfants, et les
+    arbres de travail rangés **un cran plus bas**.
+
+    ## Pourquoi un cran de plus
+
+    Jusqu'au 10 décembre 2026, seuls les enfants directs de `~/ONTBible/`
+    étaient lus. Des sessions ont commencé à ranger leurs worktrees dans un
+    sous-dossier — `admin/ONTBibleWebapp-admin` —, et ceux-là n'entraient plus
+    dans le relevé : une divergence introduite depuis eux n'était vue par
+    personne avant d'atteindre `main`, c'est-à-dire le trou exact que ce
+    contrôle existe pour fermer. *Un contrôle qui ne regarde qu'un niveau de
+    dossiers mesure l'habitude, pas l'arborescence.* (PRO-274)
+
+    ## Ce qui est retenu en bas, et pourquoi pas davantage
+
+    Un dossier du second niveau n'entre que s'il porte `SYNCHRONISATION.md`
+    **et** un `.git` : c'est la marque d'un arbre de travail, et le nom n'en dit
+    rien — chaque session choisit le sien. Une copie égarée sans `.git` n'est
+    qu'un fichier, et la compter ferait voter une sauvegarde.
+
+    On ne descend **ni dans un dossier caché**, ni **à l'intérieur d'un arbre de
+    travail** : sous un dépôt, un `SYNCHRONISATION.md` est un fichier du dépôt,
+    pas un exemplaire de plus — et parcourir `ONTBibleApp` en entier coûterait
+    un relevé lent pour ne rien trouver.
+
+    Le premier niveau reste tel qu'il était, sans exiger de `.git` : la racine
+    et ses voisins immédiats se lisent comme avant, et un exemplaire qui n'est
+    pas un dépôt y est rapporté comme tel.
+    """
+    trouves = [base] if (base / FICHIER).exists() else []
+    enfants = sorted(d for d in base.iterdir() if d.is_dir())
+    trouves += [d for d in enfants if (d / FICHIER).exists()]
+    for d in enfants:
+        if d.name.startswith(".") or (d / ".git").exists() or (d / FICHIER).exists():
+            continue
+        try:
+            dessous = sorted(p for p in d.iterdir() if p.is_dir() and not p.name.startswith("."))
+        except OSError:
+            continue
+        trouves += [p for p in dessous if (p / FICHIER).exists() and (p / ".git").exists()]
+    return trouves
+
+
 def git(depot: Path, *args: str) -> str | None:
     """La sortie de `git`, ou `None` si la commande échoue.
 
@@ -214,7 +258,9 @@ class Copie:
     """Une copie du fichier : ce qu'elle porte sur le disque, et ce qui fait foi."""
 
     def __init__(self, dossier: Path, base: Path) -> None:
-        self.nom = dossier.name if dossier != base else "racine"
+        # Le chemin relatif, et non le seul nom : deux sous-dossiers peuvent
+        # ranger un worktree du même nom. Pour un enfant direct, c'est le nom.
+        self.nom = str(dossier.relative_to(base)) if dossier != base else "racine"
         self.disque = (dossier / FICHIER).read_text(encoding="utf-8")
 
         self.dossier = dossier
@@ -497,15 +543,27 @@ def main() -> int:
     )
     options = arguments.parse_args()
 
-    dossiers = [base] if (base / FICHIER).exists() else []
-    dossiers += sorted(
-        d for d in base.iterdir() if d.is_dir() and (d / FICHIER).exists()
-    )
+    dossiers = exemplaires(base)
     if len(dossiers) < 2:
         print(f"Une seule copie sous {base} — rien à comparer.")
         return 0
 
-    copies = [Copie(d, base) for d in dossiers]
+    # **Un exemplaire qui disparaît pendant le relevé se nomme, il ne fait pas
+    # tomber les autres.** Le 10 décembre 2026, un worktree démonté entre la
+    # découverte et la lecture a levé `FileNotFoundError` et le relevé entier
+    # s'est arrêté — alors que les autres copies étaient là, et lisibles. Les
+    # sessions démontent leurs arbres à toute heure : la fenêtre n'est pas un
+    # accident, c'est l'état normal d'une machine partagée. (PRO-274)
+    copies: list[Copie] = []
+    for d in dossiers:
+        try:
+            copies.append(Copie(d, base))
+        except OSError as erreur:
+            nom = str(d.relative_to(base)) if d != base else "racine"
+            print(f"  ✗ {nom} a disparu pendant le relevé ({type(erreur).__name__}) — écarté, le reste est mesuré.")
+    if len(copies) < 2:
+        print(f"Moins de deux copies lisibles sous {base} — rien à comparer.")
+        return 0
 
     # Un worktree n'est pas un exemplaire de plus : il partage l'autorité de son
     # arbre principal. Le laisser dans le décompte compterait deux fois le même
