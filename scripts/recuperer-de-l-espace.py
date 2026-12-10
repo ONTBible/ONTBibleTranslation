@@ -22,6 +22,38 @@ campagne de tests d'interface, qui réinstalle l'app à chaque cas mesuré, l'av
 porté à **89 Go** pour deux simulateurs. Personne ne le nomme jamais : on
 soupçonne `DerivedData`, qui était vide.
 
+**Et ce gisement-là n'existe plus — mesuré le 9 décembre 2026.** Sur macOS 27,
+`CoreDevice/DeviceFS` n'est plus un dossier : c'est un **montage FSKit** adossé
+au conteneur de `CoreDeviceService`, en lecture seule, ses miroirs portant le
+flag `uchg`. Un `rm` y est refusé fichier par fichier et `df` ne bouge pas d'un
+octet.
+
+Pire : ce que `du` y compte n'appartient pas à ce chemin. Chaque
+`device-*.localized` y expose **les données de l'appareil et le runtime iOS** —
+`root/System`, `root/private` —, c'est-à-dire des octets qui vivent dans
+`CoreSimulator/Devices` et dans les volumes de runtime, vus une seconde fois à
+travers la vue. D'où un relevé qui dépasse le magasin qu'il prétend mesurer :
+53,6 Go annoncés pour 36,0 Go de conteneurs réels.
+
+Et ce relevé **bouge sans que personne ne touche à rien** : seul un simulateur
+*allumé* expose son `root`. Éprouvé sur un cas dont on connaît la réponse — des
+quatre miroirs, le seul qui porte un `root/` est le seul que `simctl list
+devices booted` déclare allumé. Un chiffre qui dépend de ce qui tourne n'est pas
+une taille.
+
+Le raisonnement de septembre n'était pas faux ; **le système a bougé sous lui**.
+Mais l'outil annonçait depuis un gisement qui ne rendrait rien, et il le
+proposait *en premier*, `sur=True`. Comme `veiller-sur-l-espace.py` appelle
+`--nettoyer` tout seul sous 5 Go — donc sans `--tout`, donc sur les postes sûrs
+—, le filet automatique dépensait son effort sur un fantôme **au moment exact
+de la crise**. Et sans crier : le garde-fou des fichiers protégés l'empêchait
+d'échouer, si bien que l'outil annonçait puis ne rendait rien.
+
+Le critère de détection est l'**écart de `st_dev`**, jamais la version du
+système : un montage se reconnaît, une version se devine et se périme. Là où
+`DeviceFS` est un montage, le script ne le parcourt plus et ne le propose
+jamais, pas même avec `--tout`.
+
 **Les `DerivedData` égarés dans `/tmp`** — sept dossiers de 3,4 Go, un par
 session, aux noms inventés à la volée (`dd-vault`, `dd-test`, `dd-signe`…).
 Chaque instance qui compile s'en crée un ; aucune ne le nettoie. Vingt-quatre
@@ -65,6 +97,14 @@ class Poste:
     cout: str
     #: Vrai si le contenu se refabrique tout seul, sans décision humaine.
     sur: bool = True
+    #: Faux si l'outil ne doit **jamais** y toucher — ni avec `--nettoyer`, ni
+    #: avec `--tout`. Un tel poste est mesuré et nommé, et son coût dit le geste
+    #: humain qui le rendrait. Il existe parce que les deux états précédents ne
+    #: couvraient pas le cas d'un endroit dont on veut **connaître** la taille
+    #: sans qu'aucun drapeau n'autorise à l'effacer : `sur=False` promettait
+    #: encore `--tout`, et `--tout` se lance en crise, c'est-à-dire au pire
+    #: moment pour découvrir qu'on ne voulait pas de ce poste-là.
+    rendable: bool = True
 
     def taille(self) -> int:
         return sum(_poids(c) for c in self.chemins if c.exists())
@@ -86,6 +126,45 @@ def _poids(chemin: Path) -> int:
             except OSError:
                 pass
     return total
+
+
+def _monte(chemin: Path) -> bool:
+    """Vrai si ce chemin est un point de montage — mesuré, non deviné.
+
+    Le critère est l'écart de `st_dev` avec le parent : deux inodes d'un même
+    système de fichiers partagent ce numéro, un montage le change. C'est ce qui
+    sépare un **dossier** d'une **vue** sur un magasin qui vit ailleurs — et
+    sur cette machine l'écart est franc, 805306372 contre 16777229.
+
+    On ne regarde pas la version de macOS, délibérément. Une version se devine,
+    se périme, et il faut y repenser à chaque mise à jour ; un montage se
+    reconnaît, et la reconnaissance restera vraie le jour où Apple changera
+    encore d'avis — dans un sens comme dans l'autre.
+    """
+    try:
+        return chemin.stat().st_dev != chemin.parent.stat().st_dev
+    except OSError:
+        return False
+
+
+def note_des_miroirs(dev: Path) -> str | None:
+    """Ce qu'il faut dire quand `DeviceFS` est une vue et non un gisement.
+
+    Rendre `None` quand il n'y a rien à signaler : le dossier est absent, ou
+    c'est un vrai dossier et les postes ci-dessous s'en occupent.
+    """
+    miroirs = dev / "CoreDevice/DeviceFS"
+    if not miroirs.exists() or not _monte(miroirs):
+        return None
+    return (
+        "  CoreDevice/DeviceFS est un montage FSKit, pas un dossier.\n"
+        "  Il n'a aucun octet à lui : ce que `du` y compte est les données\n"
+        "  des appareils et le runtime iOS, vus une seconde fois à travers\n"
+        "  la vue — et seul un simulateur allumé expose les siennes, donc le\n"
+        "  total bougerait sans que personne ne touche à rien.\n"
+        "  Rien à y supprimer — ses miroirs sont en lecture seule, flag uchg.\n"
+        "  Les octets des conteneurs sont comptés ci-dessous, une seule fois.\n"
+    )
 
 
 def _miroirs(dev: Path) -> tuple[list[Path], list[Path]]:
@@ -111,6 +190,16 @@ def _miroirs(dev: Path) -> tuple[list[Path], list[Path]]:
     resynchronisation. L'outil efface : il doit échouer vers la prudence.
     Ce n'est pas un défaut à corriger.
     """
+    miroirs = dev / "CoreDevice/DeviceFS"
+    # **Une vue n'est pas un gisement.** Quand `DeviceFS` est monté, il n'y a
+    # ni octet à lui ni rien à y supprimer : on ne rend aucun poste, et
+    # `note_des_miroirs` le dit en clair. Ne pas le parcourir n'est pas qu'une
+    # précaution — `_poids` marcherait sur des dizaines de gigaoctets d'inodes
+    # pour rendre un chiffre qui compte des blocs appartenant à autrui, et qui
+    # varie selon les simulateurs allumés.
+    if _monte(miroirs):
+        return [], []
+
     simulateurs = dev / "CoreSimulator/Devices"
     sims: list[Path] = []
     physiques: list[Path] = []
@@ -134,6 +223,23 @@ def postes() -> list[Poste]:
             physiques,
             "une resynchronisation complète au prochain branchement de l'appareil",
             sur=False,
+        ),
+        # **Le magasin réel, celui que la vue montrait en double.** Il est
+        # réel, lui : 36,0 Go mesurés le 9 décembre 2026. Mais il n'est pas
+        # rendable, et c'est le principe même du module — « pas de conteneur de
+        # simulateur : ceux-là coûtent une recompilation ou un état de lecture,
+        # et c'est à un humain d'en décider ». Un `rm` dessus laisserait en
+        # outre CoreSimulator avec des appareils qu'il croit encore avoir.
+        #
+        # Il est nommé plutôt que passé sous silence parce que c'est la seule
+        # façon d'empêcher la faute que l'ancien poste provoquait : chercher
+        # au mauvais endroit. On dit où sont les octets, et par quel geste.
+        Poste(
+            "Conteneurs des simulateurs",
+            [dev / "CoreSimulator/Devices"],
+            "xcrun simctl delete unavailable, puis simctl erase sur ceux qu'on garde",
+            sur=False,
+            rendable=False,
         ),
         Poste(
             "DerivedData égarés dans /tmp",
@@ -210,11 +316,24 @@ def main() -> int:
 
     print(f"\n  Libre au départ : {humain(libre())}\n")
 
+    note = note_des_miroirs(MAISON / "Library/Developer")
+    if note:
+        print(note)
+
     liste = postes()
     total = 0
     differe = 0
     for p in liste:
         t = p.taille()
+        # **Un poste non rendable ne compte dans aucun total.** L'additionner
+        # promettrait un espace qu'aucun drapeau ne rendra — c'est exactement
+        # la faute que les miroirs `CoreDevice` commettaient. Il est nommé,
+        # mesuré, et son coût dit le geste humain : c'est tout son office.
+        if not p.rendable:
+            if t:
+                print(f"  {humain(t):>10}   {p.nom}   — relevé seulement")
+                print(f"               se rend par : {p.cout}")
+            continue
         total += t
         if not p.sur:
             differe += t
@@ -259,6 +378,11 @@ def main() -> int:
 
     avant = libre()
     for p in liste:
+        # `rendable=False` tient **même sous `--tout`** : c'est sa raison
+        # d'être, et `--tout` se lance en crise — au pire moment pour
+        # découvrir qu'on ne voulait pas de ce poste-là.
+        if not p.rendable:
+            continue
         if not p.sur and not args.tout:
             continue
         for c in p.chemins:
