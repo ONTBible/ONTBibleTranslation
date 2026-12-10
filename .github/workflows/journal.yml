@@ -121,12 +121,39 @@ jobs:
             echo "::error::Le secret DECLENCHEUR manque. Voir l'en-tête de propager.yml."
             exit 1
           fi
-          for depot in ONTBibleApp ONTBibleWebapp; do
-            if ! gh api "repos/ONTBible/$depot/actions/permissions" >/dev/null 2>&1; then
-              echo "::error::DECLENCHEUR n'a pas le droit Actions sur $depot."
-              echo "::error::Vérifier : resource owner = ONTBible, permission Actions = Read and write, jeton non expiré."
-              exit 1
+          # **La sonde de `propager.yml`, reprise à l'identique — pour la
+          # seconde fois.** La première copie interrogeait `actions/permissions`,
+          # qui exige le droit *Administration* et non *Actions* : elle a rendu
+          # « pas le droit Actions » 23 fois sur 23, du 11 septembre au
+          # 10 décembre 2026, avec un jeton que `propager.yml` employait au même
+          # moment sans un échec. `propager.yml` avait corrigé sa sonde ; la
+          # copie ne l'a jamais appris. Son message faux a fait conclure qu'il
+          # manquait un jeton. (PRO-276)
+          #
+          # **Si l'une des deux sondes change, l'autre change avec.** Un
+          # commentaire ne casse pas la compilation : c'est tout le danger d'une
+          # garde recopiée, et la raison de ce paragraphe.
+          for depot in ONTBible/ONTBibleApp ONTBible/ONTBibleWebapp; do
+            if reponse=$(gh api "repos/$depot/actions/workflows" --jq '.total_count' 2>&1); then
+              echo "  $depot : $reponse workflows visibles"
+              continue
             fi
+            echo "::error::Le jeton ne voit pas les workflows de $depot."
+            echo "::error::Réponse de l'API : $reponse"
+            case "$reponse" in
+              *401*|*"Bad credentials"*)
+                echo "::error::401 — le jeton est invalide ou expiré. En regénérer un."
+                ;;
+              *403*)
+                echo "::error::403 — le jeton est reconnu mais n'a pas le droit."
+                echo "::error::Permissions du jeton → Repository permissions → Actions : Read and write."
+                ;;
+              *404*|*"Not Found"*)
+                echo "::error::404 — GitHub ne distingue pas « absent » de « interdit »."
+                echo "::error::Les trois causes, dans leur ordre de fréquence, sont dans l'en-tête de propager.yml."
+                ;;
+            esac
+            exit 1
           done
           echo "Le jeton ouvre les deux dépôts."
 
@@ -145,6 +172,14 @@ jobs:
       #
       # Relevé par la session du site, qui venait de tenir le même ordre sur le
       # contrat des nœuds : **le receveur d'abord, l'émetteur ensuite.**
+      # ⚠️ **Le receveur de l'app manque, et il ne faut pas l'ajouter à la
+      # légère.** Mesuré le 10 décembre 2026 : absent des quatre branches de
+      # `ONTBibleApp`. Tant qu'il manque, ce workflow s'arrête ici, avant
+      # l'étape qui écrit — et c'est ce qui le rend inoffensif. Le jour où on
+      # l'ajoute, la propagation commence : si les trois copies divergent
+      # encore, une copie refaite depuis le vault effacerait les entrées que les
+      # autres portent seules. Le receveur doit fusionner **par union**, et les
+      # troncs concorder avant le premier tir. (PRO-276)
       - name: Le receveur existe chez chacun
         env:
           GH_TOKEN: ${{ secrets.DECLENCHEUR }}
@@ -152,12 +187,13 @@ jobs:
           set -euo pipefail
           manquants=""
           for depot in ONTBibleApp ONTBibleWebapp; do
-            if ! gh api "repos/ONTBible/$depot/actions/workflows/journal.yml" >/dev/null 2>&1; then
+            if ! reponse=$(gh api "repos/ONTBible/$depot/actions/workflows/journal.yml" --jq '.state' 2>&1); then
               manquants="$manquants $depot"
+              echo "  $depot : $reponse"
             fi
           done
           if [ -n "$manquants" ]; then
-            echo "::error::Aucun receveur sur main de :$manquants"
+            echo "::error::Aucun receveur sur la branche par défaut de :$manquants"
             echo "::error::Le journal ne peut pas y être rapporté tant que journal.yml n'y est pas fusionné."
             echo "::error::Ce n'est pas un problème de jeton — l'étape précédente l'a éprouvé."
             exit 1
