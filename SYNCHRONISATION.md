@@ -7416,3 +7416,102 @@ symptôme. Et le geste, le jour où la page doit déménager : **relancer
 `fiche.yml` avec la nouvelle adresse dans `ADRESSE` avant de déployer le
 renommage**, sinon la fiche pointe dans le vide pendant que nos trois dépôts
 restent au vert.
+
+## 10 décembre 2026 — cinq instruments qui répondaient à côté, et un dépôt public
+
+Une journée de corrections dans le vault, et presque chacune tient au même
+motif que ce journal traque depuis le 30 août : **un instrument qui rend une
+réponse bien formée à une autre question que celle qu'on lui pose.** Cinq cas,
+et chacun a sa parade pour les trois dépôts.
+
+### Le dépôt est public, et rien ne le rappelle au moment d'écrire
+
+Les trois dépôts sont **publics**. Le 9 décembre, du travail personnel de
+l'auteur est resté une journée sur une branche publique ; le 10, un fichier de
+doctrine qui portait des données personnelles a failli y entrer. Le second a
+été arrêté au moment de pousser **par le classifieur de permissions**, et non
+par une relecture.
+
+Les deux ont rejoint un dépôt privé, sur décision de l'auteur, et `sessions/`
+est sorti du suivi (#157) pour la même raison. Le retrait d'une branche
+publique **réduit** l'exposition, il ne l'annule pas : une branche lue un jour
+a pu être copiée. (PRO-272)
+
+> ==Avant de pousser du contenu personnel, se demander s'il peut être lu par
+> n'importe qui.== Ce journal, les trois `CLAUDE.md` et tout le corpus le
+> sont.
+
+### Retirer un fichier du suivi l'efface chez les autres
+
+`git rm --cached` garde le fichier **chez soi**. Dans tout autre arbre de
+travail, la prochaine mise à jour depuis `main` l'**efface du disque** — et
+refuse de fusionner s'il y avait été modifié. Mesuré deux fois le même jour :
+`.claude/settings.local.json` (#152), puis `sessions/` (#157), effacé de
+l'arbre principal par la mise à jour et rendu depuis une sauvegarde faite avant.
+
+**Pour les trois dépôts :** qui sort un fichier du suivi prévient les sessions
+qui tiennent un worktree, avec le geste — le mettre de côté, mettre à jour, le
+remettre.
+
+### zsh mange le deux-points, et un zéro de commande non lancée
+
+Deux pièges du shell, rencontrés dans l'heure :
+
+```text
+git push origin "$M:refs/heads/x"     `:r` est un modificateur zsh — le refspec
+                                      envoyé était du charabia, et l'échec a
+                                      ressemblé à un refus du serveur
+git grep … --include=*.md             zsh tente le motif comme un nom de fichier,
+git log … --format=%G?                ne trouve rien, et ne lance pas la commande
+```
+
+Le second est le pire : la ligne affichait **« 0 »**, et ce zéro n'était pas
+une mesure. **Pour les trois dépôts :** `${var}` devant un deux-points, et les
+arguments à motif entre guillemets. *Un zéro se valide sur un cas dont on
+connaît la réponse* — c'est ce qui l'a démasqué.
+
+### Une garde recopiée ne suit pas sa source
+
+`journal.yml` devait refaire seul les copies de ce journal chez l'app et le
+site. **Il n'a jamais tourné** : 23 exécutions, 23 échecs, un seul message —
+« le jeton n'a pas le droit Actions ». Faux : sa sonde interrogeait
+`actions/permissions`, qui exige le droit *Administration*, et `propager.yml`
+employait le même secret au même moment sans un échec. Il avait corrigé sa
+sonde ; la copie ne l'a jamais appris, et son message a fait conclure qu'il
+manquait un jeton. Diagnostic de la manageuse, vérifié sur les 23 journaux.
+Corrigé dans #160. (PRO-276)
+
+Derrière la sonde, un vrai manque : **l'app n'a aucun receveur**, sur aucune
+de ses quatre branches. Le mécanisme qui devait rendre ce journal engendré
+n'a donc jamais fonctionné — une part de l'explication des trois copies qui
+divergent depuis des mois.
+
+> ⚠️ ==Ne pas ajouter ce receveur tant que les troncs divergent.== Une copie
+> refaite depuis le vault effacerait les entrées que les autres portent
+> seules : la défaillance du 25 août. Il faut un receveur qui fusionne par
+> union, et des troncs qui concordent avant le premier tir.
+
+### Un montage n'est pas un gisement
+
+Sur macOS 27, `~/Library/Developer/CoreDevice/DeviceFS` n'est plus un dossier :
+c'est un **montage FSKit**, en lecture seule. `recuperer-de-l-espace.py` le
+proposait en tête, « coûte : rien », et le veilleur l'aurait visé seul sous
+5 Go — **30,4 Go promis pour 104 Mo rendus**. Et ce que `du` y comptait
+appartenait à d'autres : les données des simulateurs allumés et le runtime iOS,
+vus à travers la vue. Relevé par la session stockage, corrigé dans #155 : le
+montage se reconnaît à l'**écart de `st_dev`** avec son parent, jamais à une
+version de système.
+
+> ==`du` répond toujours, même quand il parcourt une vue sur les octets d'un
+> autre.== Avant de promettre de l'espace, demander à qui sont les blocs.
+
+### Et le contrôle de concordance lui-même
+
+Il ne voyait que les enfants directs de `~/ONTBible/` — or des worktrees se
+rangent désormais dans un sous-dossier — et un exemplaire démonté pendant le
+relevé le faisait tomber en entier. Les deux sont corrigés dans #159
+(PRO-274) : un cran de plus, réservé à ce qui porte un `.git`, et l'exemplaire
+disparu se nomme au lieu de tout arrêter.
+
+*Écrite dans le vault seul : les trois troncs divergent au moment de l'écrire —
+324, 260 et 361 titres. À porter par union, jamais par copie.*

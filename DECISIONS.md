@@ -221,7 +221,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - *Igeret ha-Ivrim* — Lettre aux Hébreux
 - *Machazeh Yohanan* — Apocalypse
 
-## Les 220 leçons du journal
+## Les 226 leçons du journal
 
 *Dans `SYNCHRONISATION.md`, et portées à l'identique dans les trois dépôts.*
 
@@ -445,6 +445,12 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Et dans l'autre sens : rien
 - La règle pratique
 - Et l'adresse est posée — mesuré le 9 décembre 2026
+- Le dépôt est public, et rien ne le rappelle au moment d'écrire
+- Retirer un fichier du suivi l'efface chez les autres
+- zsh mange le deux-points, et un zéro de commande non lancée
+- Une garde recopiée ne suit pas sa source
+- Un montage n'est pas un gisement
+- Et le contrôle de concordance lui-même
 
 ---
 
