@@ -61,7 +61,13 @@ IGNORES = {".git", "sources", "utilities", "node_modules", "dist", ".github",
            # décrit le DÉPÔT, pas le disque — il balaie par rglob, qui ne
            # fait pas la différence, et il compterait seize fichiers que
            # personne ne peut voir.
-           "restranscriptions"}
+           "restranscriptions",
+           # Les transcriptions de conversations, sorties du suivi le
+           # 10 décembre 2026 pour la même raison : présentes sur le disque de
+           # qui travaille, absentes d'un clone neuf. Sans cette ligne, l'index
+           # engendré ici compterait trois fichiers de plus que celui de la CI,
+           # et elle rougirait sur un écart que personne ne verrait venir.
+           "sessions"}
 
 # **L'index ne s'indexe pas lui-même.** Sans cette ligne il se cite, et chaque
 # exécution recopie ses propres lignes dans les suivantes : la table grossit à

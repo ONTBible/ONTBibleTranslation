@@ -46,3 +46,9 @@ restranscriptions/
 # sept sessions qui partagent l'arbre. Les règles communes vont dans
 # `.claude/settings.json`, qui reste suivi.
 .claude/settings.local.json
+
+# Les transcriptions de conversations de l'auteur — sorties du suivi le
+# 10 décembre 2026, sur sa décision, comme restranscriptions/ depuis #127.
+# Le dépôt est public, et l'une d'elles liait ses trois noms. Les fichiers
+# restent sur le disque, intacts : on ne les publie plus, on ne les réécrit pas.
+sessions/
