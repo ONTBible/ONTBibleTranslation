@@ -14,13 +14,13 @@ class Consultation(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         self.vault = Path(self.tmp.name).resolve()
-        for dossier in ("lexique", "brouillons", "locked", "sources/he-wlc", "sessions"):
+        for dossier in ("lexique", "corpus/brouillons", "corpus/locked", "sources/he-wlc", "sessions"):
             (self.vault / dossier).mkdir(parents=True)
         self.ecrire("CLAUDE.md", "# Conventions\n\nUn rendu demeure discutable.\n")
         self.ecrire("lexique/qahal.md", "# qahal\n\nUn nom et un verbe.\n\n## Voir aussi\n\n[[Sinai]]\n\n## Formes\n\nqahal · vayiqahalu\n\n## Source\n\n6951 + 6950 · קָהָל\n")
         self.ecrire("lexique/Sinai.md", "# Sinai\n\nUne montagne.\n")
-        self.ecrire("brouillons/exemple.md", "# Essai\n\nUne lecture incertaine.\n")
-        self.ecrire("locked/exemple.md", "# Texte\n\nUne lecture relue.\n")
+        self.ecrire("corpus/brouillons/exemple.md", "# Essai\n\nUne lecture incertaine.\n")
+        self.ecrire("corpus/locked/exemple.md", "# Texte\n\nUne lecture relue.\n")
         self.ecrire("sources/MANIFEST.json", json.dumps({"sources": {"he-wlc": {
             "attribution": "Témoin de test", "livres": {"Gen": {}},
             "texte": {"licence": "domaine public"}}}}))

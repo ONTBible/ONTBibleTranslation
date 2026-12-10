@@ -69,9 +69,7 @@ on:
     # tout de suite parce que les premières fiches arrivaient avec une
     # modification de `CLAUDE.md`, qui déclenchait à leur place.
     paths:
-      - "locked/**"
-      - "brouillons/**"
-      - "in-writing/**"
+      - "corpus/**"
       - "CLAUDE.md"
       - "lexique/**"
       - ".github/workflows/propager.yml"

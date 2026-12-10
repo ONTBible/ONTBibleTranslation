@@ -157,7 +157,7 @@ def main() -> int:
         return 2
     for arg in sys.argv[1:]:
         for chemin in Path(".").rglob(arg if arg.endswith(".md") else f"{arg}.md"):
-            if chemin.parts[0] not in ("locked", "brouillons", "in-writing"):
+            if chemin.parts[:2] not in (("corpus", "locked"), ("corpus", "brouillons"), ("corpus", "in-writing")):
                 continue
             print(f"  {chemin.name:<32} {porter(chemin):>4} conversions")
     return 0

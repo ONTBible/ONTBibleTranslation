@@ -16,27 +16,27 @@ désigné, et cet index n'en est qu'une table.*
 | `SYNCHRONISATION.md` | 3177 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
 | `SYNCHRONISATION.md` | 4729 | À trancher par l'auteur, et par lui seul : le §2.10 le dit, un homographe est |
 | `SYNCHRONISATION.md` | 6929 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
-| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 74 | …m sans en promettre la fiche. ==À confirmer par l'auteur== — c'est le premier cas du corpus où u… |
-| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 76 | …Elohim ==celui qui assigne==. ==À confirmer par l'auteur== : c'est le premier emploi de `ʾelohim… |
-| `brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 474 | ==Candidats intraduisibles, à trancher par l'auteur.== ==Le construit `basar ʾechad`== d'abord :… |
-| `brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 478 | …on précédente ne faisait pas. ==À trancher par l'auteur== s'il veut l'y faire rentrer. |
-| `brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 482 | … à passer par soma et pneuma. ==À trancher par l'auteur== si le passage doit y entrer le jour où… |
-| `brouillons/chuqqot/l-olam-est-un-regard.md` | 212 | …es emploie encore nulle part. ==À trancher par l'auteur== si l'un des deux doit recevoir sa prop… |
-| `brouillons/chuqqot/la-force-repond-a-ce-qui-se-derobe.md` | 385 | …ucun couple français ne rend. ==À trancher par l'auteur== : la règle des termes chargés lui rése… |
-| `brouillons/chuqqot/le-desordre-est-une-distorsion.md` | 215 | une jonction et non une matière. À trancher par l'auteur. |
-| `brouillons/chuqqot/le-gradient-de-kavod.md` | 179 | …au lecteur== et dit pourquoi. ==À trancher par l'auteur== si cette duplication doit être réduite… |
-| `brouillons/chuqqot/le-gradient-de-kavod.md` | 181 | … shamayim, également traduit. ==À trancher par l'auteur== le jour où Shemot fera paraître le par… |
-| `brouillons/chuqqot/le-navi-et-l-olam-d-argile.md` | 239 | …ode de constitution du naviʾ. ==À trancher par l'auteur== : au moins chozeh me semble en être, p… |
-| `brouillons/chuqqot/le-shalom-est-une-restitution.md` | 193 | shillem et ner. À trancher par l'auteur. Rapha me paraît en être — |
-| `brouillons/chuqqot/les-quatre-modes-de-presence.md` | 271 | …sente chuqqah ne le cite pas. ==À trancher par l'auteur== : renvoyer, citer, ou laisser entièrem… |
-| `brouillons/chuqqot/les-quatre-modes-de-presence.md` | 275 | …l'aigle en Deutéronome 32:11. ==À trancher par l'auteur== : la règle des termes chargés lui rése… |
-| `brouillons/chuqqot/on-ne-recoit-pas-une-puissance.md` | 543 | …é pire qu'un ordre imparfait. ==À trancher par l'auteur== : celle-ci pose ce que les deux autres… |
-| `brouillons/chuqqot/on-ne-recoit-pas-une-puissance.md` | 547 | ==Candidats intraduisibles, à trancher par l'auteur.== ==safah== d'abord, et c'est le plus série… |
-| `brouillons/chuqqot/savoir-n-est-pas-connaitre.md` | 410 | elle ne peut pas diverger visiblement. À trancher par l'auteur== : ces noms |
-| `brouillons/chuqqot/un-kli-tourne-vers-soi.md` | 418 | …on d'un kli fait à son ʿolam. ==À trancher par l'auteur== si le paragraphe commun doit être reti… |
-| `brouillons/chuqqot/un-kli-tourne-vers-soi.md` | 422 | …temple celui de Nombres 12:8. ==À trancher par l'auteur.== |
-| `brouillons/chuqqot/yhwh-ha-maqom.md` | 201 | … qum est celle du relèvement. ==À trancher par l'auteur== : la règle des termes chargés lui rése… |
 | `context/controle-artefact-grammaire.md` | 56 | À trancher par l'auteur. L'argument pour `ph` : il montre que la lettre est |
+| `corpus/brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 74 | …m sans en promettre la fiche. ==À confirmer par l'auteur== — c'est le premier cas du corpus où u… |
+| `corpus/brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 76 | …Elohim ==celui qui assigne==. ==À confirmer par l'auteur== : c'est le premier emploi de `ʾelohim… |
+| `corpus/brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 474 | ==Candidats intraduisibles, à trancher par l'auteur.== ==Le construit `basar ʾechad`== d'abord :… |
+| `corpus/brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 478 | …on précédente ne faisait pas. ==À trancher par l'auteur== s'il veut l'y faire rentrer. |
+| `corpus/brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 482 | … à passer par soma et pneuma. ==À trancher par l'auteur== si le passage doit y entrer le jour où… |
+| `corpus/brouillons/chuqqot/l-olam-est-un-regard.md` | 212 | …es emploie encore nulle part. ==À trancher par l'auteur== si l'un des deux doit recevoir sa prop… |
+| `corpus/brouillons/chuqqot/la-force-repond-a-ce-qui-se-derobe.md` | 385 | …ucun couple français ne rend. ==À trancher par l'auteur== : la règle des termes chargés lui rése… |
+| `corpus/brouillons/chuqqot/le-desordre-est-une-distorsion.md` | 215 | une jonction et non une matière. À trancher par l'auteur. |
+| `corpus/brouillons/chuqqot/le-gradient-de-kavod.md` | 179 | …au lecteur== et dit pourquoi. ==À trancher par l'auteur== si cette duplication doit être réduite… |
+| `corpus/brouillons/chuqqot/le-gradient-de-kavod.md` | 181 | … shamayim, également traduit. ==À trancher par l'auteur== le jour où Shemot fera paraître le par… |
+| `corpus/brouillons/chuqqot/le-navi-et-l-olam-d-argile.md` | 239 | …ode de constitution du naviʾ. ==À trancher par l'auteur== : au moins chozeh me semble en être, p… |
+| `corpus/brouillons/chuqqot/le-shalom-est-une-restitution.md` | 193 | shillem et ner. À trancher par l'auteur. Rapha me paraît en être — |
+| `corpus/brouillons/chuqqot/les-quatre-modes-de-presence.md` | 271 | …sente chuqqah ne le cite pas. ==À trancher par l'auteur== : renvoyer, citer, ou laisser entièrem… |
+| `corpus/brouillons/chuqqot/les-quatre-modes-de-presence.md` | 275 | …l'aigle en Deutéronome 32:11. ==À trancher par l'auteur== : la règle des termes chargés lui rése… |
+| `corpus/brouillons/chuqqot/on-ne-recoit-pas-une-puissance.md` | 543 | …é pire qu'un ordre imparfait. ==À trancher par l'auteur== : celle-ci pose ce que les deux autres… |
+| `corpus/brouillons/chuqqot/on-ne-recoit-pas-une-puissance.md` | 547 | ==Candidats intraduisibles, à trancher par l'auteur.== ==safah== d'abord, et c'est le plus série… |
+| `corpus/brouillons/chuqqot/savoir-n-est-pas-connaitre.md` | 410 | elle ne peut pas diverger visiblement. À trancher par l'auteur== : ces noms |
+| `corpus/brouillons/chuqqot/un-kli-tourne-vers-soi.md` | 418 | …on d'un kli fait à son ʿolam. ==À trancher par l'auteur== si le paragraphe commun doit être reti… |
+| `corpus/brouillons/chuqqot/un-kli-tourne-vers-soi.md` | 422 | …temple celui de Nombres 12:8. ==À trancher par l'auteur.== |
+| `corpus/brouillons/chuqqot/yhwh-ha-maqom.md` | 201 | … qum est celle du relèvement. ==À trancher par l'auteur== : la règle des termes chargés lui rése… |
 | `corpus-order.md` | 212 | …e survit qu'en guèze. | fichier À confirmer par l'auteur |
 | `corpus-order.md` | 217 | … son hébreu est perdu. | témoin À confirmer par l'auteur |
 | `lexique/Shem-fils-de-Noach.md` | 13 | …un arbitrage verset par verset, réservé à l'auteur. |
@@ -67,15 +67,15 @@ désigné, et cet index n'en est qu'une table.*
 | `PROPOSITIONS.md` | 3 | Décision de l'auteur du 21 septembre 2026. Toute PR s'inscrit ici, **par |
 | `PROPOSITIONS.md` | 136 | décision de l'auteur du 16 septembre 2026. |
 | `SYNCHRONISATION.md` | 445 | Décision de l'auteur du 30 septembre 2026 : ==le durable et l'immédiat |
-| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 42 | … pas une instance supérieure. ==Décision de l'auteur du 7 septembre 2026== : on écrit ce qu'un h… |
-| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 80 | … hébreu ancien l'aurait écrit — décision de l'auteur du 7 septembre 2026.== Le témoin y porte « … |
-| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-3.md` | 66 | …et l'ONT ne les accorde pas== — décision de l'auteur du 1ᵉʳ septembre 2026. |
-| `brouillons/chuqqot/chuqqot-0-intro.md` | 162 | Décision de l'auteur du 18 septembre 2026. Quand une chuqqah est écrite, |
-| `brouillons/chuqqot/chuqqot-0-intro.md` | 248 | Décision de l'auteur du 18 septembre 2026. ==L'auteur ne paraît pas dans les |
 | `context/malakh-en-attente.md` | 103 | qu'il est. Décision de l'auteur du 12 septembre 2026. |
+| `corpus/brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 42 | … pas une instance supérieure. ==Décision de l'auteur du 7 septembre 2026== : on écrit ce qu'un h… |
+| `corpus/brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 80 | … hébreu ancien l'aurait écrit — décision de l'auteur du 7 septembre 2026.== Le témoin y porte « … |
+| `corpus/brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-3.md` | 66 | …et l'ONT ne les accorde pas== — décision de l'auteur du 1ᵉʳ septembre 2026. |
+| `corpus/brouillons/chuqqot/chuqqot-0-intro.md` | 162 | Décision de l'auteur du 18 septembre 2026. Quand une chuqqah est écrite, |
+| `corpus/brouillons/chuqqot/chuqqot-0-intro.md` | 248 | Décision de l'auteur du 18 septembre 2026. ==L'auteur ne paraît pas dans les |
+| `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-5.md` | 89 | …t écrit et verrouillé. Décision arrêtée le 20 août 2026 : intraduisible, l'ambiguïté de napal ma… |
 | `lexique/Moreh.md` | 203 | deux fiches le déferaient. Décision de l'auteur du 17 septembre 2026. |
 | `lexique/YHWH.md` | 88 | …ion sépare la particule du Nom, décision de l'auteur du 16 septembre 2026, et c'est la règle du … |
-| `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-5.md` | 89 | …t écrit et verrouillé. Décision arrêtée le 20 août 2026 : intraduisible, l'ambiguïté de napal ma… |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 17 | `YHWH Elohim`. Décision de l'auteur du 16 septembre 2026. Le témoin y écrit |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 58 | Le construit ne s'absorbe pas — décision de l'auteur du 26 septembre 2026. |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-06.md` | 17 | intraduisibles, décision de l'auteur du 20 août 2026, et se balisent partout où |

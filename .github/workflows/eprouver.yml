@@ -175,9 +175,36 @@ jobs:
           vault = pathlib.Path("ONTBibleTranslation")
           lus = set()
 
+          # Le corpus vit sous `corpus/` depuis le 10 décembre 2026, et le
+          # pipeline y résout ses arbres quand le dossier existe — constante
+          # `CORPUS`. Sans elle, ses arbres sont lus à la racine du vault.
+          corpus = re.search(r'pub const CORPUS: &str = "([^"]+)"', config)
+          prefixe = (
+              corpus.group(1) + "/"
+              if corpus and (vault / corpus.group(1)).is_dir()
+              else ""
+          )
+
+          # Le dossier est **le dernier littéral de chaque tuple**. La forme
+          # `("locked", "locked")` est devenue `(Status::Locked, "locked")`, et
+          # l'ancien motif — deux chaînes de suite — ne trouvait plus rien :
+          # du 9 septembre au 10 décembre 2026, ce contrôle n'a vu ni `locked`
+          # ni `brouillons`, et passait vert. Relevé en préparant `corpus/`.
           trees = re.search(r"TREES[^=]*=\s*\[(.*?)\];", config, re.S)
-          if trees:
-              lus.update(re.findall(r'"[^"]+",\s*"([^"]+)"', trees.group(1)))
+          noms = re.findall(r'"([^"]+)"\s*\)', trees.group(1)) if trees else []
+          if not noms:
+              sys.exit("TREES introuvable ou vide — le relevé est cassé, pas le filtre")
+
+          # Un arbre que le pipeline ouvre et que le vault n'a pas : le pipeline
+          # ne lirait rien, sans erreur. C'est le cas d'un vault déménagé jugé
+          # par un pipeline qui ne connaît pas encore `corpus/`.
+          absents = [prefixe + n for n in noms if not (vault / (prefixe + n)).is_dir()]
+          if absents:
+              print("::error::Le pipeline ouvre des arbres que le vault n'a pas :")
+              for a in absents:
+                  print(f"::error::  {a}")
+              sys.exit(1)
+          lus.update(prefixe + n for n in noms)
 
           # Toute constante de chaîne dont la valeur **existe dans le vault**.
           #
@@ -189,6 +216,8 @@ jobs:
           for valeur in re.findall(r'pub const [A-Z_]+: &str = "([^"]+)"', config):
               if (vault / valeur).exists():
                   lus.add(valeur)
+              elif prefixe and (vault / (prefixe + valeur)).exists():
+                  lus.add(prefixe + valeur)
 
           if not lus:
               sys.exit("aucune constante relevée — le relevé est cassé, pas le filtre")
@@ -199,11 +228,14 @@ jobs:
               sys.exit("propager.yml n'a plus de bloc « paths »")
           surveilles = set(re.findall(r'"([^"]+)"', bloc.group(1)))
 
+          # Un motif `dossier/**` couvre le dossier et tout ce qu'il contient :
+          # `corpus/**` surveille `corpus/locked`.
           def couvert(cible: str) -> bool:
-              return any(
-                  c == cible or c == f"{cible}/**" or c.rstrip("/*") == cible
-                  for c in surveilles
-              )
+              for c in surveilles:
+                  base = c[:-3] if c.endswith("/**") else c
+                  if cible == base or cible.startswith(base + "/"):
+                      return True
+              return False
 
           manquants = sorted(c for c in lus if not couvert(c))
           if manquants:

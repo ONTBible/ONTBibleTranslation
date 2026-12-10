@@ -21,7 +21,7 @@ import sys
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
-ZONES = ("locked", "brouillons", "lexique")
+ZONES = ("corpus/locked", "corpus/brouillons", "lexique")
 
 # Un lien de Shem voisine les mêmes caractères qu'une glose, et il produit des
 # faux positifs dans les deux sens — mesurés le 8 septembre 2026 :

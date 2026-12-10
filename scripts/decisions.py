@@ -347,8 +347,8 @@ def chercher(terme: str) -> int:
             else "une fiche" if rel.startswith("lexique/")
             else "un dossier de travail" if rel.startswith("context/")
             else "l'ordre du corpus" if rel == "corpus-order.md"
-            else "un brouillon" if rel.startswith("brouillons/")
-            else "un texte verrouillé" if rel.startswith("locked/")
+            else "un brouillon" if rel.startswith("corpus/brouillons/")
+            else "un texte verrouillé" if rel.startswith("corpus/locked/")
             else "ailleurs"
         )
         for n, ligne in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):

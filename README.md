@@ -90,7 +90,8 @@ Onze balises ont déjà été converties de l'un vers l'autre le 12 août 2026
 ## L'arborescence porte l'ordre canonique
 
 ```
-locked/ · brouillons/ · in-writing/
+corpus/
+ └── locked/ · brouillons/ · in-writing/
    └── 1. kenesset (le Rassemblement)     ou  2. berit-hadashah
          └── 1. torah (la Fondation)      2. neviim · 3. ketouvim · 4. nistarot
                └── 01. bereshit (Genèse)
@@ -112,11 +113,14 @@ Leurs initiales font *Kenesset* (כְּנֶסֶת), le nom du corpus dans l'ONT.
 
 ## Trois dossiers, un seul fait référence
 
+Les trois vivent sous `corpus/` depuis le 10 décembre 2026, pour qu'une
+recherche dans le texte ne ramasse pas les outils, les sources et les notes.
+
 | dossier | ce qu'il contient | distribué ? |
 |---|---|---|
-| `locked/` | les unités verrouillées — **la référence absolue** | oui |
-| `brouillons/` | rédigé, en attente de la relecture de l'auteur | non |
-| `in-writing/` | l'arborescence vide des 70 slots — le squelette | non |
+| `corpus/locked/` | les unités verrouillées — **la référence absolue** | oui |
+| `corpus/brouillons/` | rédigé, en attente de la relecture de l'auteur | non |
+| `corpus/in-writing/` | l'arborescence vide des 70 slots — le squelette | non |
 
 `brouillons/` **miroite exactement** l'arborescence de `locked/` : valider, c'est
 déplacer un fichier vers le chemin identique et passer son pied de « à valider »

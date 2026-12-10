@@ -30,7 +30,8 @@ def chemin_sur(vault, relatif):
 
 def section_source(vault, fichier, ancre):
     p = chemin_sur(vault, fichier)
-    nature = documents.FICHIERS.get(fichier, documents.DOSSIERS.get(Path(fichier).parts[0], "document"))
+    nature = documents.FICHIERS.get(fichier) or next(
+        (n for d, n in documents.DOSSIERS.items() if fichier.startswith(d + "/")), "document")
     doc = documents.lire(vault, p, nature)
     titres = []
     for i, _, _ in documents.sections(doc):

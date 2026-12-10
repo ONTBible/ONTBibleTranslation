@@ -16,7 +16,7 @@ class BaseDeConnaissances(unittest.TestCase):
         self.addCleanup(self.tmp.cleanup)
         self.vault = Path(self.tmp.name).resolve()
         for dossier in ("knowledge", "lexique", "sources/he-wlc", "sources/grc-byz",
-                        "sources/grc-sblgnt", "sources/pont-septante", "brouillons", "locked"):
+                        "sources/grc-sblgnt", "sources/pont-septante", "corpus/brouillons", "corpus/locked"):
             (self.vault / dossier).mkdir(parents=True)
         self.ecrire("CLAUDE.md", "# Règles\n\n## Prudence\n\nUne décision reste ouverte.\n\n### Exception\n\nCette réserve compte.\n\n## Suite\n\nAutre règle.\n")
         self.ecrire("lexique/qahal.md", "# qahal\n\nUne assemblée.\n\n## Formes\n\nqahal · Qahal\n\n## Source\n\n6951 + 6950 · קהל\n\n## Voir aussi\n\n[[Sinai]] et [[Inconnu]]\n")
@@ -304,7 +304,7 @@ class BaseDeConnaissances(unittest.TestCase):
         # « letre-faconne-du-sol », sans tiret après le l. Une approximation qui la
         # rendait par un tiret a fait renommer une fiche juste, et coupé soixante
         # mots d'or de leur définition.
-        self.ecrire("locked/unite.md", "¹ Et **l'Être façonné du sol** fut posé.\n")
+        self.ecrire("corpus/locked/unite.md", "¹ Et **l'Être façonné du sol** fut posé.\n")
         self.ecrire("lexique/letre-faconne-du-sol.md", "# letre\n\nLa périphrase.\n")
         self.assertEqual(kb.controles(self.vault)["bloquants"], 0,
                          "le nom sans tiret est celui que le pipeline engendre")
@@ -327,7 +327,7 @@ class BaseDeConnaissances(unittest.TestCase):
         # trouve rien — une promesse rompue. Un lien de Shem sans fiche est la
         # liste de ce qui reste à écrire, et le pipeline l'émet exprès pour
         # qu'elle reste visible.
-        self.ecrire("locked/unite.md", "¹ Et [[Yosef]] formula devant **chesed**.\n")
+        self.ecrire("corpus/locked/unite.md", "¹ Et [[Yosef]] formula devant **chesed**.\n")
         self.ecrire("lexique/chesed.md", "# chesed\n\nLa fidélité loyale.\n")
         r = kb.controles(self.vault)
         self.assertEqual(r["bloquants"], 0,
@@ -343,7 +343,7 @@ class BaseDeConnaissances(unittest.TestCase):
         self.assertNotIn("Yosef", gras, "un lien de Shem n'est pas un gras")
 
     def test_controles_voient_un_terme_qu_aucune_fiche_ne_sert(self):
-        self.ecrire("locked/unite.md", "¹ Et **termeorphelin** fut posé.\n")
+        self.ecrire("corpus/locked/unite.md", "¹ Et **termeorphelin** fut posé.\n")
         r = kb.controles(self.vault)
         manquants = [c["terme"] for c in r["constats"] if c["controle"] == "terme_inatteignable"]
         self.assertIn("termeorphelin", manquants)

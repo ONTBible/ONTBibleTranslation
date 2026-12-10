@@ -291,8 +291,8 @@ print("instrument éprouvé : 6 témoins, dont 3 qui doivent être signalés\n")
 
 ecartes, total, fautes = [], 0, 0
 par_classe = {}
-for chemin in sorted(glob.glob("locked/**/*.md", recursive=True) +
-                     glob.glob("brouillons/**/*.md", recursive=True)):
+for chemin in sorted(glob.glob("corpus/locked/**/*.md", recursive=True) +
+                     glob.glob("corpus/brouillons/**/*.md", recursive=True)):
     r = controler(chemin)
     if r is None:
         continue

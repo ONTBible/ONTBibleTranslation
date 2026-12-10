@@ -10,8 +10,8 @@ import sqlite3
 import sys
 import unicodedata
 
-DOSSIERS = {"lexique": "explication_ONT", "locked": "traduction_verrouillee",
-            "brouillons": "brouillon", "context": "note_de_travail",
+DOSSIERS = {"lexique": "explication_ONT", "corpus/locked": "traduction_verrouillee",
+            "corpus/brouillons": "brouillon", "context": "note_de_travail",
             # Engendré par knowledge/decouper.py, jamais édité à la main : les
             # sections trop grosses des documents de référence, recoupées pour
             # que le classement par BM25 cesse de les diluer.
@@ -220,7 +220,7 @@ def inventaire(vault):
                         "versets_declares": meta.get("totaux", {}).get("versets"),
                         "manifest": "sources/MANIFEST.json"})
     return {"documents": dict(Counter(d["nature"] for d in docs)), "sources": sources,
-            "exclus_recherche": ["sessions", "README.md", "DECISIONS.md", "scripts", "in-writing"],
+            "exclus_recherche": ["sessions", "README.md", "DECISIONS.md", "scripts", "corpus/in-writing"],
             "limites": ["Recherche lexicale sur les documents Markdown sélectionnés.",
                         "Versets sources consultables par référence.",
                         "Pont Septante et apparats non interrogeables dans cette version.",
