@@ -221,7 +221,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - *Igeret ha-Ivrim* — Lettre aux Hébreux
 - *Machazeh Yohanan* — Apocalypse
 
-## Les 226 leçons du journal
+## Les 228 leçons du journal
 
 *Dans `SYNCHRONISATION.md`, et portées à l'identique dans les trois dépôts.*
 
@@ -451,6 +451,8 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Une garde recopiée ne suit pas sa source
 - Un montage n'est pas un gisement
 - Et le contrôle de concordance lui-même
+- Le contrat, pour les trois clients
+- Un défaut trouvé en chemin
 
 ---
 
