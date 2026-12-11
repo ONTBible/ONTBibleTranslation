@@ -1946,7 +1946,7 @@ Le cas de ==Chanokh== le montre. Sa fiche repose aujourd'hui sur quatre livres :
 *Bereshit* 5 lui donne six versets, le *Sefar Gibbaraya* le montre en fonction —
 scribe, médiateur, celui qui prononce le décret —, et l'intro de ce même livre
 relève que l'*Igeret Yehudah* le ==cite nommément==. Le jour où 1 *Chanokh*
-(n° 38) et l'*Igeret Yehudah* (n° 68) seront écrits, la fiche devra être reprise :
+(n° 38) et l'*Igeret Yehudah* (n° 69) seront écrits, la fiche devra être reprise :
 le personnage n'aura pas changé, mais ce que le corpus en dit, oui.
 
 **D'où la règle d'écriture :** une fiche de **Shem** se termine en disant ==sur

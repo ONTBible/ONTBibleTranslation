@@ -58,7 +58,7 @@ L'ONT ne traduit pas : ==**ʿirin** est intraduisible==, et il l'est déjà dans
 
 ## Échos dans la Berit Hadashah
 
-*Et ils sont directs, ce qui n'est pas fréquent.* L'*Igeret Yehudah* (n° 68) parle des **malʾakhim** *« qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure »* — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Quelques versets plus loin, elle ==cite nommément Chanokh== et sa prophétie.
+*Et ils sont directs, ce qui n'est pas fréquent.* L'*Igeret Yehudah* (n° 69) parle des **malʾakhim** *« qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure »* — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Quelques versets plus loin, elle ==cite nommément Chanokh== et sa prophétie.
 
 Il faut lire ce que ça produit dans le bon sens, et le vault le formule ainsi : la *Berit Hadashah* ==ne projette rien — elle corrobore==. Une lettre du corpus cite comme **davar** prophétique un texte de ce courant, et son auteur suppose que ses lecteurs le connaissent.
 
@@ -107,7 +107,7 @@ Deux réserves posées d'emblée, parce qu'elles engagent la méthode :
 - *Genèse* 6:1-4 (verrouillé) — les **Nefilim**, les **gibborim**, les fils des **ʾelohim**.
 - *Sefar Gibbaraya* (n° 37) — le seul livre du corpus qui présuppose celui-ci.
 - *Yovelim* (n° 06) — témoin juif indépendant qui connaît la même matière.
-- *Igeret Yehudah* (n° 68) — cite Chanokh nommément.
+- *Igeret Yehudah* (n° 69) — cite Chanokh nommément.
 - *Fragments araméens de Qumrân*, grottes 1 et 4 — le témoin le plus proche de la source.
 
 ---

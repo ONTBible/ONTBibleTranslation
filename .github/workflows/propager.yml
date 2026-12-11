@@ -51,7 +51,7 @@ name: Propager
 
 on:
   push:
-    branches: [main]
+    branches: [lambda-corpus]
     # Seulement ce que le pipeline lit vraiment. Les valeurs viennent de ses
     # constantes — `pipeline/src/config.rs` : `TREES`, `SKELETON`, `REFERENCE`.
     # Un fichier Affinity, une note de session, un paratexte ne produisent pas
@@ -84,6 +84,11 @@ concurrency:
 
 jobs:
   propager:
+    # Un dépôt privé ne propage rien. Une copie privée du vault porte ce
+    # fichier sans ses secrets : le 10 décembre 2026, sept poussées y ont
+    # rougi sur sept. Et le jour où on lui donnerait le secret, une poussée
+    # privée déclencherait les déploiements publics.
+    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
 
     steps:

@@ -1,6 +1,6 @@
 # Les sept rôles — se trouver sans se nommer
 
-*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « Les sept rôles — se trouver sans se nommer », partie 1. Empreinte de la section : `41560335b94beb36`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « Les sept rôles — se trouver sans se nommer », partie 1. Empreinte de la section : `9eee7d4b35f9b28b`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Posé le 7 septembre 2026, à la demande de l'auteur** : « je veux que vous
 communiquiez toutes l'une à l'autre pour vous connaître ». Les sept sessions se
@@ -24,7 +24,7 @@ depuis quel annuaire on nomme.
   communes). À joindre pour : tout ce qui traverse plus d'un dépôt, un registre
   ou une carte à diffuser, une règle commune (rulesets, CI exigée), le disque.
 
-- **Le vault** — `ONTBibleTranslation` sur `main` : le `CLAUDE.md` (balisage
+- **Le vault** — `ONTBibleTranslation` sur `lambda-corpus` : le `CLAUDE.md` (balisage
   §2.5 / §2.5 bis / §2.10, glossaire §3), les fiches de `lexique/`,
   `corpus-order.md`, la rédaction des **parashiot**, des introductions et des
   fiches ; l'index `DECISIONS.md` (`scripts/decisions.py`) et les contrôles de

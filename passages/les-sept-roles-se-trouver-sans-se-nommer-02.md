@@ -1,6 +1,6 @@
 # Les sept rôles — se trouver sans se nommer
 
-*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « Les sept rôles — se trouver sans se nommer », partie 2. Empreinte de la section : `41560335b94beb36`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « Les sept rôles — se trouver sans se nommer », partie 2. Empreinte de la section : `9eee7d4b35f9b28b`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - **iOS / iPadOS** — `app/Sources`, `app/Packages` (ONTKit, ONTData,
   ONTDesignSystem, ONTFeatures), le widget, `app/Tests` et `app/UITests`. Les

@@ -85,8 +85,8 @@ personne ne peut se servir.
 Pour chaque dépôt, **deux états**, parce qu'ils ne répondent pas à la même
 question :
 
-- l'état **publié** — `origin/dev` pour l'app, `origin/main` pour le vault et le
-  site. C'est lui qui fait foi entre les dépôts : ce qui est fusionné est ce que
+- l'état **publié** — `origin/dev` pour l'app, `origin/lambda-corpus` pour le
+  vault, `origin/main` pour le site. C'est lui qui fait foi entre les dépôts : ce qui est fusionné est ce que
   la personne suivante recevra ;
 - le fichier **sur le disque**, qui est ce qu'une session lit *maintenant* — et
   qui peut être une branche en cours, ou un worktree sur une autre branche.
@@ -126,10 +126,11 @@ from pathlib import Path
 FICHIER = "SYNCHRONISATION.md"
 
 # Le dépôt, et la branche où son exemplaire fait foi. L'app intègre sur `dev` —
-# `main` y est l'App Store, plusieurs promotions en retard.
+# `app-store` y est l'App Store, plusieurs promotions en retard. Le vault a
+# renommé `main` en `lambda-corpus` le 11 décembre 2026.
 BRANCHES = {
     "ONTBibleApp": "dev",
-    "ONTBibleTranslation": "main",
+    "ONTBibleTranslation": "lambda-corpus",
     "ONTBibleWebapp": "main",
 }
 

@@ -25,7 +25,7 @@ temps.
 La session manageuse a relevé l'état de l'arbre et en a fait une copie ; la
 session du vault en a fait une seconde, puis a vérifié le travail avant d'y
 toucher — 29 tests verts, zéro bloquant au contrôle de graphe. L'auteur a
-tranché : porter le travail sur une branche à son nom, depuis `origin/main`,
+tranché : porter le travail sur une branche à son nom, depuis `origin/lambda-corpus`,
 plutôt que de le laisser dépendre d'un arbre que sept sessions partagent.
 
 **Le commit dit qu'il n'est pas de celui qui l'a poussé**, et pourquoi la
@@ -280,7 +280,7 @@ non commité n'y appartient à personne, et rien ne le signale à qui passe.
 **La parade tient en une commande**, et c'est celle que les six autres sessions
 emploient :
 
-    git worktree add ../mon-chantier -b ma-branche origin/main
+    git worktree add ../mon-chantier -b ma-branche origin/lambda-corpus
 
 Le dossier est à soi, la branche est à soi, le `.git` reste commun. Le `switch`
 d'une autre session ne déplace plus les fichiers, et le conflit devient
