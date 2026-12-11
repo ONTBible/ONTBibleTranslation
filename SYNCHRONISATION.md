@@ -7648,3 +7648,57 @@ comptait seize endroits ; le site en a trouvé un dix-septième, `veiller.yml`,
 qui clone le vault chaque nuit. Le relevé passait par `head -10` et rendait
 quatorze lignes : ==les quatre dernières ont été coupées sans un mot==. Un
 plafond d'affichage n'est pas une mesure — compter avant de tronquer.
+
+## 11 décembre 2026, midi — l'atelier est servi depuis S3, et pousser n'est plus publier
+
+**Ce qui traverse** : le backend sert chaque canal de l'atelier depuis un objet
+S3, et non plus depuis le seul zip de la Lambda. App #606, en production depuis
+11:21Z. ==Une publication atteint les lecteurs dans la minute, sans
+redéploiement== ; un déploiement embarque toujours les deux paquets dans le zip,
+en repli si S3 était injoignable.
+
+    canal     branche du dépôt privé    objet S3
+    publié    lambda-atelier            lambda-atelier/atelier.json.gz
+    essai     lambda-atelier-essai      lambda-atelier-essai/atelier.json.gz
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | ==pousser sur une branche du dépôt privé ne change plus rien pour les lecteurs== : le canal suit quand on le publie — `empaqueter-l-atelier.sh`, puis `publish-workshop.sh <canal>`. Une promotion se termine donc par la publication du canal publié. Écrit dans le `PRIVE.md` du dépôt privé |
+| `ONTBibleApp` | #606 : le port `WorkshopStore` et son adaptateur S3 — une copie par canal, revalidée par ETag toutes les 60 s, des délais de 2 et 3 s, le paquet servi gardé sur toute erreur. Les cliquets de l'empaquetage, de la publication et du déploiement lisent le servi de chaque canal, et un paquet ne part que sur le canal de sa branche. #612 : les scripts prennent l'identité AWS du projet. #614 : chaque revalidation se dit au journal, et la minute se compte à l'heure murale. Le droit S3 d'`ont-app` vit dans `ont-deploy`, à côté de celui du site |
+| `ONTBibleWebapp` | rien à porter pour qu'il continue de marcher, constaté avec la session du site : il n'appelle `/atelier` nulle part. Son écran `/admin` ==ne propose pas encore le droit `atelier-essai` à l'octroi==, et c'est sans danger — *« If the backend gains a key, the screen simply does not offer it yet »* ; `granted_with` conserve les clés qu'il n'affiche pas. L'y ajouter revient au porteur de `/admin` (PRO-269) |
+
+**Deux identités pour une même infrastructure.** Terraform employait le profil
+`ont`, que `backend/terraform/main.tf` pose comme l'identité du projet ; les
+scripts appelaient `aws` avec le profil par défaut du poste. Rien ne le montrait
+tant qu'ils ne lisaient que la Lambda. Le bucket l'a rendu visible, et de la
+pire façon : ==le déploiement refusait en annonçant un atelier amputé, là où il
+n'y avait qu'un accès refusé==. La session iOS l'a dit en une ligne : *« un
+message trompeur sur une garde, c'est une garde qu'on finit par contourner »*.
+#612 aligne les scripts sur Terraform — jamais par-dessus un `AWS_PROFILE` déjà
+posé, rien en CI —, et le refus nomme désormais son code.
+
+**Une réussite qui ne dit pas d'où elle vient ne prouve rien.** Le zip de repli
+portait les mêmes octets que S3 : une réponse réussie ne disait pas sa source,
+et un objet introuvable retombe sur le zip sans une ligne de journal. Le journal
+de la Lambda, lui, n'écrivait que les échecs — zéro erreur sur quarante
+invocations ne disait donc rien de plus. On a republié l'essai sous une
+estampille neuve, que seul S3 avait ; l'app ne l'a pas annoncée, et rien ne
+permettait de savoir pourquoi. Les durées s'accordaient avec une relecture —
+315 ms sur un environnement chaud, 751 ms sur un neuf —, ==mais une durée n'est
+pas une source==. #614 rend la preuve permanente : chaque revalidation écrit sa
+source, son ETag et son estampille. La première ligne est arrivée à 12:30:23Z, une seconde après une relance de l'app de l'auteur : ==« atelier : relu dans S3 »==, sur la clé de l'essai, avec l'estampille 12:04:13Z et l'ETag de l'objet servi. La ligne dit sa source elle-même. Les deux écarts d'horloge manquaient encore — c'était la première lecture de cet environnement — : la revalidation suivante les portera.
+
+**Une horloge qui ne compte peut-être pas le gel.** La minute de revalidation
+se mesurait avec `Instant`, c'est-à-dire CLOCK_MONOTONIC. Lambda gèle un
+environnement entre deux invocations, et personne — ni iOS, ni le vault — ne
+savait si l'horloge de l'invité compte ce temps-là. S'il ne le comptait pas, un
+environnement peu sollicité ne relirait presque jamais. #614 décide à l'heure
+murale, ce qui ne coûte rien si la crainte était vaine, et ==garde les deux
+écarts au journal== : la question se tranchera sur pièce, et non par
+raisonnement.
+
+**Un relevé qui garde trois lignes ne prouve pas l'étape d'avant.**
+`deployer-backend.sh` ne garde de `terraform apply` que `tail -3`, c'est-à-dire
+les sorties ; la ligne « Apply complete » passe avant elles. Le plan complet,
+refait juste après avec l'environnement exact du script, a rendu « No changes »
+: c'est lui la preuve, pas le relevé.
