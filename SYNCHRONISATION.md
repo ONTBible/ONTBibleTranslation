@@ -44,7 +44,8 @@ Un seul projet, découpé par la technique, pas par le sujet. Org GitHub :
 | [`ONTBibleApp`](https://github.com/ONTBible/ONTBibleApp) | le pipeline Rust, la liseuse iOS, le backend AWS |
 | [`ONTBibleWebapp`](https://github.com/ONTBible/ONTBibleWebapp) | `ontbible.com` — Leptos et Axum, et **les originaux de la marque** |
 
-Tous portent le même ruleset : `main` protégée, passage par pull request,
+Tous portent le même ruleset : la branche par défaut protégée — `lambda-corpus`
+pour le vault, `main` pour le site, `app-store` pour l'app —, passage par pull request,
 **signatures exigées**, suppression de la branche après fusion.
 
 ---
@@ -98,7 +99,7 @@ l'ordre :
 4. **L'inscrire ici** : dans le tableau des dépôts, dans le schéma des
    dépendances, et dans les copies à resynchroniser s'il en introduit.
    Répercuter le fichier partout, racine comprise.
-5. **Lui donner le même ruleset** sur GitHub : `main` protégée, pull request,
+5. **Lui donner le même ruleset** sur GitHub : sa branche par défaut protégée, pull request,
    signatures, suppression de branche après fusion.
 
 ---
@@ -284,7 +285,7 @@ depuis quel annuaire on nomme.
   communes). À joindre pour : tout ce qui traverse plus d'un dépôt, un registre
   ou une carte à diffuser, une règle commune (rulesets, CI exigée), le disque.
 
-- **Le vault** — `ONTBibleTranslation` sur `main` : le `CLAUDE.md` (balisage
+- **Le vault** — `ONTBibleTranslation` sur `lambda-corpus` : le `CLAUDE.md` (balisage
   §2.5 / §2.5 bis / §2.10, glossaire §3), les fiches de `lexique/`,
   `corpus-order.md`, la rédaction des **parashiot**, des introductions et des
   fiches ; l'index `DECISIONS.md` (`scripts/decisions.py`) et les contrôles de
@@ -7606,3 +7607,44 @@ fassent la même chose :
 | un 422 montre le message du serveur (`{"error": …}`) | c'est lui qui sait ce qu'il a refusé |
 
 Rien à porter côté vault : il n'a pas d'écran.
+
+## 11 décembre 2026, la nuit — `main` devient `lambda-corpus`, et l'atelier a deux canaux
+
+**Ce qui traverse** : la branche du vault public s'appelle désormais
+`lambda-corpus`. Décision de l'auteur, prise au sélecteur après une discussion
+d'architecture avec la session iOS : ==une branche porte le nom de ce qu'elle
+livre==, comme `device` ou `app-store` dans l'app. Celle-ci livre le corpus que
+sert `ontbible.com/corpus/`, où les apps installées prennent leurs mises à jour.
+
+Le dépôt privé suit la même règle, avec une branche par canal de l'atelier — le
+serveur en sert deux depuis la PR #601 de l'app :
+
+    lambda-corpus  ⊆  lambda-atelier  ⊆  lambda-atelier-essai
+    (public)          (droit atelier :    (droit atelier-essai :
+                       les testeurs)       l'auteur)
+
+Le travail privé entre par l'essai. La promotion vers `lambda-atelier` est un
+fast-forward, sur décision de l'auteur. Les descentes du public entrent dans
+`lambda-atelier`, qui se fusionne ensuite dans l'essai. ==Ce qu'un canal sert
+est la pointe d'une branche== : au départ, d45dd81 pour les testeurs, et
+c400f79 pour l'essai.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | renommé par l'API de GitHub : la branche par défaut, le ruleset (il vise `~DEFAULT_BRANCH`) et les six PR ouvertes ont suivi. `journal.yml` et `propager.yml` déclenchent sur `lambda-corpus` ; `concorder-la-synchronisation.py` et `cartographier-la-flotte.py` lisent `origin/lambda-corpus`. Dans un worktree : `git fetch --prune`, puis base `origin/lambda-corpus` |
+| `ONTBibleApp` | #604 : les cinq checkouts du vault passent à `ref: lambda-corpus`, et l'empaquetage lit `prive/lambda-atelier` — le canal essai, `ONT_ATELIER_REF=prive/lambda-atelier-essai`. Les paliers de `webapp` à `app-store` le reçoivent par promotion |
+| `ONTBibleWebapp` | #257 : `deployer.yml`, `eprouver.yml`, `veiller.yml`, et l'adresse brute de `journal.yml`. Son `main` à lui ne change pas |
+
+**Pourquoi l'ordre comptait.** Un renommage ne réécrit aucun fichier : il
+déplace la branche, et tout ce qui la nomme ==continue de nommer l'ancienne==.
+Le 31 août, l'app avait renommé `main` en `app-store` ; une condition AWS est
+restée sur `main`, et le backend s'est déployé à la main pendant des jours sans
+que personne le voie (`backend/terraform/ci.tf`). Cette fois, l'app et le site
+ont préparé leur PR avant le renommage, et les fusions de corpus du vault sont
+restées gelées jusqu'à la leur.
+
+**Un plafond d'affichage a caché un consommateur.** L'inventaire du vault
+comptait seize endroits ; le site en a trouvé un dix-septième, `veiller.yml`,
+qui clone le vault chaque nuit. Le relevé passait par `head -10` et rendait
+quatorze lignes : ==les quatre dernières ont été coupées sans un mot==. Un
+plafond d'affichage n'est pas une mesure — compter avant de tronquer.
