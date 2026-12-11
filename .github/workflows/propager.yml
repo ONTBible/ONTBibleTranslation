@@ -51,7 +51,7 @@ name: Propager
 
 on:
   push:
-    branches: [main]
+    branches: [lambda-corpus]
     # Seulement ce que le pipeline lit vraiment. Les valeurs viennent de ses
     # constantes — `pipeline/src/config.rs` : `TREES`, `SKELETON`, `REFERENCE`.
     # Un fichier Affinity, une note de session, un paratexte ne produisent pas

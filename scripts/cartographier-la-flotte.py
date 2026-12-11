@@ -368,7 +368,7 @@ def comparer_les_propositions() -> int:
         # d'intégration. Relevé par la session des langues sources après
         # qu'elle eut lu sa propre branche en croyant lire `main` ; je viens
         # de commettre la même faute sur cet outil-ci.
-        base = "device" if depot == "ONTBibleApp" else "main"
+        base = {"ONTBibleApp": "device", "ONTBibleTranslation": "lambda-corpus"}.get(depot, "main")
         g = subprocess.run(
             ["git", "-C", str(racine), "show", f"origin/{base}:PROPOSITIONS.md"],
             capture_output=True, text=True, check=False, timeout=30,

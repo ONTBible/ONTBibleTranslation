@@ -91,7 +91,7 @@ name: Journal
 
 on:
   push:
-    branches: [main]
+    branches: [lambda-corpus]
     paths:
       - SYNCHRONISATION.md
   # Pour rejouer une propagation sans toucher au fichier — après un secret
