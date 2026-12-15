@@ -199,6 +199,11 @@ annonce la règle de demain comme « celle qui vient » doit être repris le jou
 elle arrive== ; rien ne l'avait rappelé. La règle en service bloque désormais,
 l'ancienne signale.
 
-Ça ne traverse pas, sauf un point d'information transmis au site : sa table de
-redirections voit pour la première fois deux lemmes vivants partager une
-ancienne clé, `roeh`, et la tranche par l'ordre des codes.
+Ça ne traverse pas, sauf un point d'information transmis au site. Sa table de
+redirections voit pour la première fois, dans le glossaire réel, deux lemmes
+vivants partager une ancienne clé — `roeh`, mesuré : aucune avant —, et la
+tranche par l'ordre des codes. ==Le cas était prévu== : une épreuve du site le
+tenait déjà sur `ʿani` / `ʾani`. Et une adresse change de sens, ce que le site
+a relevé : `/fr/reader/lexicon/roʿeh`, indexée, servait le voyant et servira le
+berger, sans redirection possible puisque `roʿeh` est un lemme vivant. C'est le
+prix de la correction : l'ancienne clé portait la mauvaise lettre.
