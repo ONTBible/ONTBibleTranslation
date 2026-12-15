@@ -23,22 +23,30 @@ percevoir dans la vision==.
 Il ne dit pas qu'on aperçoit quelque chose. Il dit qu'on ==traverse== ce qui, à
 un regard ordinaire, reste fermé.
 
-## Ce qui le sépare du roʿeh
+## Ce qui le sépare du roʾeh
 
 | | ce qu'il fait | ce qu'il atteint |
 |---|---|---|
-| **roʿeh** | il ==voit== | ce qui vient, le chemin, le danger |
+| **roʾeh** | il ==voit== | ce qui vient, le chemin, le danger |
 | **chozeh** | il ==pénètre== | ce qui reste voilé aux autres |
 
-Les deux sont des dimensions du même **naviʾ**, et l'un n'est pas le rang
+Les deux sont des manières de voir du même **naviʾ**, et l'un n'est pas le rang
 supérieur de l'autre. C'est ==une différence de profondeur d'accès==, non de
 mérite.
 
-## Ce que le grec a détruit ici, et c'est le cas le plus net
+## Ce que le grec a fait des trois mots
 
-Les traducteurs grecs ont pris **chozeh**, **roʿeh** et **naviʾ** — trois mots
-distincts — et les ont rendus par un seul : *prophētēs*, ==celui qui parle
-devant==.
+La Septante commence le travail sans l'achever. Le **naviʾ** y devient presque
+toujours *prophētēs*, ==celui qui parle devant==. Mais pour le **roʾeh** elle
+garde souvent un mot de regard, *blepôn*, « celui qui voit », et pour le
+**chozeh** elle hésite entre *prophētēs* et *horôn*, qui voit encore.
+
+C'est le grec de la *Berit Hadashah* qui achève : il n'a plus que *prophētēs*
+pour **chozeh**, **roʾeh** et **naviʾ**.
+
+*(Mesuré sur le pont Septante : 257 appariements pour le **naviʾ**, mais 10
+seulement pour le **roʾeh** et 6 pour le **chozeh** — assez pour voir que la
+Septante n'a pas tout fondu, trop peu pour en tirer un pourcentage ferme.)*
 
 Regarde ce que ce mot unique retient : ==une fonction de porte-voix==. Quelqu'un
 qui transmet un message.

@@ -285,18 +285,28 @@ class BaseDeConnaissances(unittest.TestCase):
                 self.assertIn("KB-0001", json.loads(r.stdout)["hookSpecificOutput"]["additionalContext"])
 
     def test_controles_voient_deux_fiches_qui_se_percutent(self):
+        # Sous le slug en service, l'espace et le trait d'union ne séparent rien :
+        # deux fiches ainsi nommées se recouvrent, et c'est bloquant.
+        self.ecrire("lexique/ʾEl ʿElyon.md", "# ʾEl ʿElyon\n\nLe Très-Haut.\n")
+        self.ecrire("lexique/ʾel-ʿelyon.md", "# ʾel-ʿelyon\n\nUn doublon.\n")
+        r = kb.controles(self.vault)
+        bloquantes = [c for c in r["constats"] if c["controle"] == "collision_de_cle"
+                      and c["gravite"] == "bloquant"]
+        self.assertEqual(len(bloquantes), 1, "la collision doit être vue")
+        self.assertEqual(bloquantes[0]["regle"], "slug actuel")
+        self.assertEqual(sorted(bloquantes[0]["fiches"]), ["ʾEl ʿElyon", "ʾel-ʿelyon"])
+
+    def test_le_demi_anneau_separe_deux_fiches(self):
         # Le cas du 12 septembre : malakh le verbe et malʾakh l'envoyé, deux mots
-        # que l'hébreu sépare par un alef, une seule clé tant que le slug pardonne.
+        # que l'hébreu sépare par un alef. Le pipeline les sépare depuis fcc0a94b ;
+        # l'ancienne règle les confondait, et n'est plus qu'un signal.
         self.ecrire("lexique/malakh.md", "# malakh\n\nRégner.\n")
         self.ecrire("lexique/malʾakh.md", "# malʾakh\n\nL'envoyé.\n")
         r = kb.controles(self.vault)
         collisions = [c for c in r["constats"] if c["controle"] == "collision_de_cle"]
-        self.assertTrue(collisions, "la collision doit être vue")
-        self.assertEqual(r["bloquants"], len(collisions))
+        self.assertEqual(r["bloquants"], 0)
+        self.assertEqual([c["gravite"] for c in collisions], ["signal"])
         self.assertEqual(sorted(collisions[0]["fiches"]), ["malakh", "malʾakh"])
-        self.assertEqual(collisions[0]["regle"], "slug actuel")
-        # Sous le demi-anneau signifiant elles cessent de se percuter.
-        self.assertNotIn("demi-anneau signifiant", [c["regle"] for c in collisions])
 
     def test_l_apostrophe_tombe_et_ne_devient_pas_un_separateur(self):
         # Épreuve de régression, écrite sur une faute commise. Le slug du pipeline
