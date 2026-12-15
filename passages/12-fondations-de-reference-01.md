@@ -1,6 +1,6 @@
 # 12. FONDATIONS DE RÉFÉRENCE
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 12. FONDATIONS DE RÉFÉRENCE », partie 1. Empreinte de la section : `4fa339ab50dcd362`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 12. FONDATIONS DE RÉFÉRENCE », partie 1. Empreinte de la section : `b6c1847041f31893`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Les Fondations verrouillées sont la référence stylistique et terminologique absolue de l'ONT. Consulter ces fichiers pour vérifier la cohérence de toute nouvelle traduction.
 

@@ -26,8 +26,9 @@ Il faut commencer par là, parce que le mot français nous empêche de voir.
 C'est un mot qui décrit ==une fonction== : quelqu'un qui transmet un message. Il
 ne dit rien de ce que la personne ==est==.
 
-Or les traducteurs grecs ont pris ==trois mots hébreux distincts== — *navi*,
-**roʿeh**, **chozeh** — et les ont rendus par ce seul mot. Puis le latin a repris le
+Or le grec de la *Berit Hadashah* n'a que ce mot pour ==trois mots hébreux
+distincts== — *navi*, **roʾeh**, **chozeh**. La Septante gardait encore un mot
+de regard pour le voyant, *blepôn* ; la *Berit Hadashah* ne l'a plus. Puis le latin a repris le
 grec, et le français le latin. Nous lisons donc à ==deux traductions de
 distance==, et ce qui a été perdu au premier pas ne peut plus se retrouver aux
 suivants.
@@ -111,16 +112,18 @@ en cinq métiers différents, confiés à cinq personnes différentes.
 | dimension | la racine | ce qu'elle est | découpée en |
 |---|---|---|---|
 | ==**shaliach**== | *shalach* — envoyer | il est ==lancé==, il ne part pas de lui-même | « apôtre » |
-| ==**roʿeh**== | *raʾah* — voir · *raʾah* — paître | il ==conduit parce qu'il voit== | « pasteur » |
+| ==**roʿeh**== | *raʿah* — paître | il ==conduit== ceux qu'on lui confie, et ne conduit qu'en voyant | « pasteur » |
 | ==**chozeh**== | *chazah* — contempler | il ==pénètre== ce qui est voilé | « prophète » |
 | ==**mevaser**== | *basar* — annoncer une bonne nouvelle | il ==porte== ce qui est déjà acquis vers qui l'ignore | « évangéliste » |
 | ==**moreh**== | *yarah* — pointer du doigt | il ==indique la direction== et forme des **kelim** | « docteur » |
 
 Deux choses sautent aux yeux quand on met les racines côte à côte.
 
-==*Roʿeh* est un seul mot pour deux verbes.== Voir, et paître. Ce n'est pas un
-hasard de la langue : celui qui conduit le troupeau ==voit le chemin avant que
-le troupeau n'y marche==, et discerne le danger que les bêtes ne discernent pas.
+==*Roʿeh* ressemble à *roʾeh*.== Le berger (רֹעֶה, ayin) et le voyant (רֹאֶה,
+alef) ne sont pas un seul mot : une lettre les sépare, et deux racines. Mais ils
+se ressemblent à l'oreille, et la ressemblance dit quelque chose de vrai : celui
+qui conduit le troupeau ==voit le chemin avant que le troupeau n'y marche==, et
+discerne le danger que les bêtes ne discernent pas.
 Un « pasteur » qui ne voit rien n'est pas un **roʿeh** — c'est un gestionnaire.
 
 ==*Moreh* et *Torah* ont la même racine.== Celle qui veut dire ==pointer du
@@ -129,23 +132,23 @@ indiquée==. Et le **moreh** enseigne depuis la **daʿat** — le connaître par
 participation — non depuis une information qu'on aurait lue. ==Il a visité le
 territoire dont il donne la carte.==
 
-### La distinction que le grec a écrasée : **roʿeh** et **chozeh**
+### La distinction que le grec a écrasée : **roʾeh** et **chozeh**
 
 C'est la perte la plus fine, et l'auteur la relève à juste titre : en français
 on dirait « prophète et prophète », comme si l'on se répétait.
 
-| | **roʿeh** | **chozeh** |
+| | **roʾeh** | **chozeh** |
 |---|---|---|
 | racine | *raʾah* — voir | *chazah* — contempler |
 | mode | perception prophétique ordinaire | ==vision ouverte==, intense |
 | ce que ça suppose | qu'on voie | qu'on ==pénètre== ce qui reste voilé aux autres |
 
 Un texte ancien signale d'ailleurs la bascule des mots : ==celui qu'on appelle
-aujourd'hui **naviʾ** s'appelait autrefois **roʿeh**==. Ce n'est pas dire que les
+aujourd'hui **naviʾ** s'appelait autrefois **roʾeh**==. Ce n'est pas dire que les
 deux sont un ; c'est dire que ==l'usage a bougé==, et l'ONT s'en tient à ce que
 le texte porte.
 
-Le grec, en fondant les trois en un, a rendu invisible ==la gradation de
+Le grec de la *Berit Hadashah*, en fondant les trois en un, a rendu invisible ==la gradation de
 profondeur== dans l'accès. On parle de « prophètes » sans plus savoir si l'on
 désigne une identité, un mode de vision ordinaire, ou une contemplation de ce
 qui est voilé.
@@ -166,7 +169,7 @@ d'entrée==.
 Et les cinq dimensions convergent toutes vers cet unique office :
 
 - le **shaliach** — il est lancé d'en haut vers ici
-- le **roʿeh** — il voit d'en haut pour conduire ici
+- le **roʿeh** — il conduit ici, en voyant d'en haut le chemin
 - le **chozeh** — il pénètre ce qui reste voilé
 - le **mevaser** — il annonce ici ce qui est déjà acquis là-haut
 - le **moreh** — il forme ici des **kelim** capables de tenir ce poids
@@ -232,11 +235,13 @@ développées chez chacun, et elle n'a pas de règle pour en juger.
 
 ### Notes de la chuqqah
 
-- *==Cette chuqqah est écrite d'après deux conversations de l'auteur==, déposées dans *restranscriptions/*. L'énoncé est sa formule, mot pour mot : *« en somme le **naviʾ** est un **malʾakh** avec un **ʿolam** d'argile, un **ʿolam** d'homme, et le **malʾakh** est un **naviʾ** avec un **ʿolam** temporaire, qui est structurellement conditionné par sa mission »*. Les cinq dimensions et la distinction *roʿeh* / **chozeh** sont également les siennes. La mise en forme, l'ordre des raisons et le balisage sont du vault.*
+- *==Cette chuqqah est écrite d'après deux conversations de l'auteur==, déposées dans *restranscriptions/*. L'énoncé est sa formule, mot pour mot : *« en somme le **naviʾ** est un **malʾakh** avec un **ʿolam** d'argile, un **ʿolam** d'homme, et le **malʾakh** est un **naviʾ** avec un **ʿolam** temporaire, qui est structurellement conditionné par sa mission »*. Les cinq dimensions et la distinction *roʾeh* / **chozeh** sont également les siennes. La mise en forme, l'ordre des raisons et le balisage sont du vault.*
+
+- *==Corrigée le 16 décembre 2026.== Elle disait que *roʿeh* était « un seul mot pour deux verbes », voir et paître. C'était faux : le voyant (רֹאֶה) porte un ==alef==, le berger (רֹעֶה) un ==ayin==, et le témoin les numérote à part. L'erreur venait de la réponse transcrite, non des notes de l'auteur, qui séparaient déjà le berger du voyant. Décision de l'auteur : deux intraduisibles, le **roʿeh** parmi les cinq dimensions, le **roʾeh** du côté de la vision avec le **chozeh**, et la parenté gardée comme lecture.*
 
 - *==Elle referme la quatrième.== Celle-là décrivait le **malʾakh** par ce qu'il n'a pas ; celle-ci décrit le **naviʾ** par ce qu'il a en plus, et les deux ne se comprennent qu'ensemble. La quatrième portait déjà le critère du surplus, qui est ici tout l'énoncé.*
 
-- *==Cinq termes travaillent ici sans être déclarés== : **roʿeh**, **chozeh**, **mevaser**, **moreh**, et **laqach** — la saisie souveraine dont l'auteur fait le mode de constitution du **naviʾ**. ==À trancher par l'auteur== : au moins **chozeh** me semble en être, puisque la distinction d'avec **roʿeh** est précisément ce que le grec a détruit, et qu'un mot français la détruirait de nouveau.*
+- *==Cinq termes travaillent ici sans être déclarés== : **roʿeh**, **chozeh**, **mevaser**, **moreh**, et **laqach** — la saisie souveraine dont l'auteur fait le mode de constitution du **naviʾ**. ==À trancher par l'auteur== : au moins **chozeh** me semble en être, puisque la distinction d'avec **roʾeh** est précisément ce que le grec a détruit, et qu'un mot français la détruirait de nouveau.*
 
 - *==Ce que la chuqqah laisse dehors.== La matière porte une application à la constitution propre de l'auteur et à la communauté qu'il prépare. Cela appartient à son archive personnelle et n'entre pas dans le corpus. Elle porte aussi une critique de l'institution ecclésiale contemporaine, réduite ici au seul constat structurel — l'ONT affirme, il ne polémique pas (§10).*
 
@@ -252,7 +257,7 @@ développées chez chacun, et elle n'a pas de règle pour en juger.
 
 - *Deutéronome* 18:18 (à écrire) — *je mettrai mes **devarim** dans sa bouche*, la définition fonctionnelle.
 - *Deutéronome* 18:20-22 (à écrire) — le critère de vérification des paroles.
-- *1 Samuel* 9:9 (à écrire) — la bascule de **roʿeh** vers **naviʾ**, signalée par le texte lui-même.
+- *1 Samuel* 9:9 (à écrire) — la bascule de **roʾeh** vers **naviʾ**, signalée par le texte lui-même.
 - *Ésaïe* 52:7 (à écrire) — le **mevaser** et ses pieds sur les montagnes.
 - *Bereshit* 18 (verrouillé) — Avraham qui marchande : l'interface dans l'autre sens, qu'un **malʾakh** ne fait jamais.
 

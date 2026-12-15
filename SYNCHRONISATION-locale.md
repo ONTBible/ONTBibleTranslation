@@ -176,3 +176,34 @@ restent identiques ; aucun fichier n’a été installé. Le rapport daté dans
 du script et des notices testés. Le contrôle de concordance réel retourne 1 ;
 les quatre troncs principaux restent différents. La suite nécessite les
 droits d’installation et l’accès aux sessions pour éprouver leur usage réel.
+
+### 16 décembre 2026 — le voyant et le berger, et un contrôle resté trois mois en arrière *(local)*
+
+Le vault tenait un seul intraduisible, *roʿeh*, pour deux mots que l'hébreu
+sépare d'une lettre : רֹאֶה, le voyant (alef, `7203 a`), et רֹעֶה, le berger
+(ayin, `7462 b`). Sa puce affirmait que « l'hébreu écrit pareil » voir et
+paître. Décision de l'auteur : deux intraduisibles, deux fiches, le berger
+parmi les cinq dimensions du **naviʾ**, et la parenté gardée comme lecture.
+
+La faute avait deux couches. La phrase venait d'une réponse transcrite, non
+des notes de l'auteur, qui séparaient déjà les deux. Et la passe des
+demi-anneaux du 8 septembre avait donné au voyant l'ayin du berger, comme elle
+l'avait fait pour « qui me voit » en *Bereshit* 16:13. Un relevé des 2 354
+annotations n'a trouvé que ce mot écrit avec le mauvais demi-anneau ; il en a
+aussi trouvé 242 qui en omettent un, et ce chantier-là reste ouvert.
+
+Le contrôle de collision de `knowledge/consulter.py` a bloqué la séparation :
+il retirait les demi-anneaux sous le nom de « slug actuel ». Le pipeline, lui,
+les garde depuis le 12 septembre (fcc0a94b, sur `app-store`). ==Un contrôle qui
+annonce la règle de demain comme « celle qui vient » doit être repris le jour où
+elle arrive== ; rien ne l'avait rappelé. La règle en service bloque désormais,
+l'ancienne signale.
+
+Ça ne traverse pas, sauf un point d'information transmis au site. Sa table de
+redirections voit pour la première fois, dans le glossaire réel, deux lemmes
+vivants partager une ancienne clé — `roeh`, mesuré : aucune avant —, et la
+tranche par l'ordre des codes. ==Le cas était prévu== : une épreuve du site le
+tenait déjà sur `ʿani` / `ʾani`. Et une adresse change de sens, ce que le site
+a relevé : `/fr/reader/lexicon/roʿeh`, indexée, servait le voyant et servira le
+berger, sans redirection possible puisque `roʿeh` est un lemme vivant. C'est le
+prix de la correction : l'ancienne clé portait la mauvaise lettre.

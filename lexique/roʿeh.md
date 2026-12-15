@@ -4,121 +4,63 @@
 
 *ro-ʿÉ* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syllabe==, comme dans « ah ! ah ! » prononcé nettement.
+Le *ʿ* est un ==ayin== : serre le fond de la gorge comme pour le het, ==mais avec la voix== — les cordes vibrent. Un son plein, un peu étranglé, entre *ro* et *é*.
 
-Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-support, qui porte la voyelle sans ajouter de son. On dit *ro-ʿÉ*. ==Ne pas l'aspirer== — et ne pas le confondre avec le he initial de *hineni*, qui s'entend, lui.
+Le *h* final est un ==he==, et il ==ne se prononce pas== : on dit *ro-ʿÉ*.
 
-Un homme est assis sur une hauteur, au-dessus du troupeau. Il ne fait rien —
-c'est ce qu'on croit en le regardant.
+==Ne pas le confondre avec **roʾeh**==, le voyant, que seule cette lettre sépare : là, un simple arrêt de la glotte ; ici, la gorge serrée qui vibre.
 
-En réalité il travaille, et son travail est ==de voir== : où l'herbe sera encore
-là dans trois jours, par où l'eau se rejoint, quelle combe cache un fauve. Le
-troupeau, lui, ne voit que le mètre devant ses pattes.
+Il fait nuit sur la steppe. Les bêtes dorment serrées dans un enclos de pierres sèches, et l'homme s'est couché en travers de l'ouverture : ==rien n'entre sans passer sur lui==. Il ne dort qu'à moitié. Un bruit dans la combe, et il est debout.
 
-Quand il se lève et que les bêtes le suivent, ==la conduite a déjà eu lieu==.
-Elle s'est faite là-haut, dans le regard.
+Le jour, il marche devant. Il sait où l'herbe sera encore dans trois jours, par où l'eau se rejoint, quelle combe cache un fauve. Le troupeau, lui, ne voit que le mètre devant ses pattes. Quand l'homme se lève et que les bêtes le suivent, ==la conduite a déjà eu lieu== : elle s'est faite dans son regard.
 
-## Un mot, deux verbes
+## Le premier berger du corpus
 
-C'est ce que **roʿeh** (רֹאֶה) porte, et l'hébreu l'écrit d'une façon qui
-surprend : ==deux verbes différents s'écrivent avec les mêmes lettres==.
+C'est un frère cadet. ==[[Hevel]] fut **roʿeh** de petit bétail== (*roʿeh tson* / רֹעֵה צֹאן), et son aîné travaillait l'**ʾadamah** (*Bereshit* 4:2). Le texte nomme deux métiers avant de raconter un meurtre, et c'est le berger qui tombe.
 
-    raʾah   רָאָה     voir, percevoir, discerner
-    raʾah   רָעָה     paître, conduire un troupeau
+Plus loin, ce sont les **roʿim** d'[[ʾAvram]] et ceux de [[Lot]] qui se disputent les pâturages (*Bereshit* 13:7), et la dispute sépare deux maisons.
 
-Ce n'est pas un accident de la langue, et l'ONT ne choisit pas entre les deux.
-Le **roʿeh** est ==celui qui conduit parce qu'il voit==, et l'ordre compte : la
-vision précède la conduite et la fonde.
+## Un titre de roi
 
-> Pas de **roʿeh** sans regard. ==Un homme qui mène sans voir ne mène pas — il
-> suit le troupeau en marchant devant.==
+Le mot ne reste pas dans les champs. Au Proche-Orient ancien, ==un roi se disait le berger de son peuple== — Hammurabi s'en pare dans le prologue de son code —, et le corpus reprend le titre. Le **roʿeh** d'Israël, c'est celui qui le conduit : un **melekh**, un chef.
 
-## Ce que « pasteur » a laissé tomber
+Et **YHWH** le prend pour lui. [[Yaʿaqov]], au soir de sa vie, nomme ==**ʾElohim** qui a été mon berger depuis que j'existe== (*ha-ʾElohim ha-roʿeh ʾoti* / הָאֱלֹהִים הָרֹעֶה אֹתִי) — *Bereshit* 48:15. Et le psaume le dit en trois mots : *YHWH roʿi*, ==**YHWH** est mon berger== (*Tehilim* 23:1).
 
-Le mot français ne garde que la moitié qui se voit : la conduite, le soin, la
-proximité avec les bêtes.
+## Le chapitre des mauvais bergers
 
-Ce qui disparaît est ==la moitié qui fonde l'autre==. Un « pasteur » qui ne
-discerne rien — qui administre, organise, réconforte, sans jamais voir où mène
-le chemin — n'est pas un **roʿeh** diminué. ==C'est autre chose==, et l'hébreu
-n'a pas de mot pour ça.
+La racine paraît ==trente et une fois== dans un seul chapitre, *Yehezqel* 34. **YHWH** y parle contre les **roʿim** d'Israël, ==qui se paissent eux-mêmes== : ils mangent la graisse, ils s'habillent de la laine, et ils ne paissent pas le troupeau. Puis il dit : ==je chercherai moi-même mes brebis==.
+
+C'est la mesure du mot. Un **roʿeh** se juge à ==ce que devient le troupeau==, non à ce que le troupeau lui rapporte.
+
+## Voir pour conduire — une lecture
+
+Le **roʿeh** ressemble à l'oreille au **roʾeh**, le voyant. ==Ce n'est pas le même mot== :
+
+    רֹעֶה   ayin   roʿeh   celui qui conduit    de raʿah, paître    7462 b
+    רֹאֶה   alef   roʾeh   celui qui voit       de raʾah, voir      7203 a
+
+Une lettre les sépare, et deux racines. Mais la ressemblance dit quelque chose de vrai, et l'ONT la garde ==comme une lecture, non comme un fait de l'hébreu== : on ne conduit pas sans voir. Le berger ==voit le chemin avant que le troupeau n'y marche==.
+
+D'où ce que « pasteur » a laissé tomber. Le mot français garde le soin, la proximité, la conduite. Un « pasteur » qui ne voit rien — qui administre, organise, réconforte, sans jamais voir où mène le chemin — n'est pas un **roʿeh** diminué. ==C'est un gestionnaire.==
 
 ## Sa place parmi les cinq
 
-Le **roʿeh** est une des cinq dimensions du **naviʾ**, et elle a un voisin dont
-il faut la séparer.
+Le **roʿeh** est une des ==cinq dimensions du **naviʾ**==, avec le **shaliach**, le **chozeh**, le **mevaser** et le **moreh**. Le **naviʾ** ne fait pas que recevoir et dire : ==il porte ceux qu'on lui confie==. L'Occident a fait de cette dimension un métier à part, et l'a nommé « pasteur ».
 
-Le **chozeh** contemple ce qui reste voilé — il ==pénètre==. Le **roʿeh** voit
-==le chemin==, ce qui vient, le danger. Ce n'est pas une différence de dignité :
-c'est ==une différence de profondeur d'accès==, que le grec a effacée en fondant
-les deux dans un seul mot.
+## Ce que cette fiche a remplacé
 
-Un texte ancien signale d'ailleurs que l'usage a bougé : ==celui qu'on appelle
-aujourd'hui **naviʾ** s'appelait autrefois **roʿeh**==. Le corpus le note
-lui-même, et l'ONT s'en tient à ce qu'il porte.
+Jusqu'au 16 décembre 2026, une seule fiche, *roʿeh*, tenait le berger et le voyant, au motif que l'hébreu écrirait pareil *voir* et *paître*. ==C'était faux== : la fiche du **roʾeh** dit comment l'erreur est née. Décision de l'auteur : deux mots, deux fiches.
 
-## Les deux racines, et leurs numéros
+## Ce sur quoi cette fiche repose
 
-Le témoin les compte à part, et l'ONT les garde à part :
+*Bereshit* 4 et 13, traduits, et le relevé du témoin. *Bereshit* 48, *Tehilim* 23 et *Yehezqel* 34 ne le sont pas encore : elle se reprendra quand ils le seront.
 
-    7200    רָאָה    voir            1305 emplois
-    7462 b  רָעָה    paître           156 emplois
+## Formes
 
-==La Source ci-dessous ne porte que la première==, parce qu'elle n'a qu'une
-forme absolue à donner et que ce sont deux graphies. Le **roʿeh** de l'ONT est
-le ==point où les deux se rejoignent==.
-
-==Cette fiche affirmait que 7203 « n'est attesté nulle part dans le témoin ».
-C'était faux==, et corrigé le 16 septembre 2026. Le témoin en porte ==cinq
-occurrences en quatre versets==, dont *1 Shemuel* 9:9 — ==le verset que cette
-fiche cite elle-même== quelques lignes plus haut :
-
-    7203 a   הָרֹאֶה    1 Shemuel 9:9 (×2), 9:11, 9:18, 9:19   HTd/Vqrmsa
-
-*(Le témoin porte aussi un `7203 b`, une fois, en* Yeshayahu *28:7 — mais
-==c'est un autre mot==, et la Source ci-dessous dit pourquoi il n'est pas
-revendiqué.)*
-
-Et la morphologie dit ce que l'affirmation fausse empêchait de voir :
-==les cinq emplois de 1 Samuel sont étiquetés participe== — `Vqrmsa`, qal
-participe masculin singulier — et non nom. Le témoin traite donc « le voyant »
-comme ==un participe pourvu d'un article==, ce que cette fiche soutenait. Il
-lui donne simplement un numéro, là où elle croyait qu'il n'en avait aucun.
-
-==Ce que le français appelle « le voyant » n'a toujours pas de mot à lui en
-hébreu.== Il a un participe, et il faut choisir de quel verbe. La conclusion
-tenait ; c'est la preuve qui était fausse.
+roʿim · roʿeh tson · Roʿeh
 
 ## Source
 
-7203 a · רֹאֶה
+7462 b · רָעָה
 
-==Le numéro du Voyant, non celui du verbe voir.== Décision de l'auteur du
-18 septembre 2026. La fiche déclarait `7200`, qui est le numéro de *raʾah* et
-celui de `lexique/raʾah.md` — ==deux fiches réclamaient donc la même clé==, et
-la liseuse, ne pouvant départager, n'en ouvrait aucune.
-
-Le témoin sépare, et il le fait ==par l'article== :
-
-    7203 a   הָרֹאֶה    1 Shemuel 9:9 (×2), 9:11, 9:18, 9:19   Td/Vqrmsa
-    7200     רֹאֶה      Bereshit 13:15, 31:5, 31:43, 39:23…     Vqrmsa, nu
-
-Sous `7203`, le mot est ==une charge== : on se déplace pour trouver le Voyant,
-il a une maison, il se présente comme tel. Sous `7200`, quelqu'un ==est en train
-de voir==, et cela finira. ==La lettre augmentée compte, et dans les deux sens== (§2.5 ter). Une fiche qui
-déclarerait `7203` nu ==ne joindrait rien== : le témoin n'écrit jamais ce numéro
-sans lettre. Et `7203 b` ==n'est pas ce mot-ci== : *Yeshayahu* 28:7 écrit
-`בָּרֹאֶה`, rangé par la préposition `b/` dans la même série que *dans le vin* et
-*dans la boisson forte* — ==la chose vue, non celui qui voit==, et le **kohen**
-et le **naviʾ** y sont ceux qui chancellent. La revendiquer enverrait le lecteur
-du Voyant vers l'égarement des ivrognes.
-
-==Ce que cette Source n'atteint pas, et il faut le dire.== Cinq emplois portent
-le mot comme titre — *Hanani le **roʿeh***, *Shemuel le **roʿeh*** — et le
-témoin les range sous `7200` en les étiquetant ==noms== (`1 Divrei Hayamim` 9:22,
-26:28, 29:29 ; `2 Divrei Hayamim` 16:7, 16:10). ==L'étiquette morphologique y dit
-l'inverse du numéro.== Ils sont inatteignables aujourd'hui et le restent : les
-départager demanderait une règle morphologique que le §2.5 ter interdit.
-
-Et `1 Divrei Hayamim` 2:52 porte la même graphie sous `7204` — ==Haroeh, un
-**Shem**==, qui relève du §2.10 et ne doit jamais ouvrir cette fiche.
+Le berger n'a pas de numéro à lui : le témoin le range sous le verbe *paître*, dont il est le participe. Sous ce numéro, ==91 emplois== disent le berger, 65 le verbe.

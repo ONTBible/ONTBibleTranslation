@@ -623,10 +623,16 @@ def controles(vault):
     déclaration qui n'atteint rien. Les contrôles existants comparent chaque
     élément à l'ensemble ; aucun ne compare les éléments entre eux."""
     def cle(texte, demi_anneaux_signifiants):
-        # inline.rs:123 — l'apostrophe tombe toujours ; le demi-anneau tombe sous
-        # la règle d'aujourd'hui et compte sous celle qui vient. Ce qui reste
-        # devient un tiret. Écrire une approximation d'ici coûte cher : c'est
-        # ainsi qu'une fiche juste a été renommée le 16 septembre.
+        # inline.rs:123 — l'apostrophe tombe toujours ; le demi-anneau COMPTE,
+        # depuis fcc0a94b (12 septembre 2026), qui est sur `app-store` — la
+        # branche que la CI de ce dépôt compile. Ce qui reste devient un tiret.
+        # Écrire une approximation d'ici coûte cher : c'est ainsi qu'une fiche
+        # juste a été renommée le 16 septembre.
+        #
+        # Ce contrôle a gardé l'ancienne règle pour « slug actuel » trois mois
+        # après qu'elle eut cessé de l'être. Relevé le 16 décembre 2026, quand
+        # il a bloqué roʾeh et roʿeh — le voyant et le berger, qu'un alef et un
+        # ayin séparent, et que le pipeline sépare.
         t = re.sub(r"['\u2019\u02bc]", "", documents.normaliser(texte))
         if demi_anneaux_signifiants:
             return re.sub(r"[^a-z0-9\u02be\u02bf]+", "-", t).strip("-")
@@ -634,16 +640,24 @@ def controles(vault):
 
     fiches = sorted((vault / "lexique").glob("*.md"))
     constats = []
-    for signifiants, regle in ((False, "slug actuel"), (True, "demi-anneau signifiant")):
+    # La règle en service bloque. L'ancienne ne fait que signaler : deux fiches
+    # qu'elle confondrait sont distinctes pour le pipeline, mais un lecteur qui
+    # oublie le demi-anneau en écrivant n'atteindra ni l'une ni l'autre.
+    for signifiants, regle, gravite in ((True, "slug actuel", "bloquant"),
+                                        (False, "slug d'avant le 12 septembre 2026", "signal")):
         groupes = {}
         for f in fiches:
             groupes.setdefault(cle(f.stem, signifiants), []).append(f.stem)
         for k, v in sorted(groupes.items()):
             if len(v) > 1:
-                constats.append({"controle": "collision_de_cle", "gravite": "bloquant",
+                constats.append({"controle": "collision_de_cle", "gravite": gravite,
                                  "regle": regle, "cle": k, "fiches": sorted(v),
-                                 "explication": "Deux fiches se recouvriraient : un mot d'or "
-                                                "ouvrirait l'autre, et rien ne le dirait."})
+                                 "explication": ("Deux fiches se recouvriraient : un mot d'or "
+                                                 "ouvrirait l'autre, et rien ne le dirait.")
+                                                if gravite == "bloquant" else
+                                                ("Distinctes pour le pipeline, que le demi-anneau "
+                                                 "sépare. Une graphie qui l'omet n'atteint "
+                                                 "aucune des deux.")})
     g = graphe(vault, None, False, True)
     # Deux couches, deux gravités — et le graphe porte déjà la distinction dans
     # son prédicat : « emploie » vient d'un `**terme**`, « nomme » d'un `[[Nom]]`.
