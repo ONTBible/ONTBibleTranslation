@@ -1,6 +1,6 @@
 # Le het se rend `ch` partout, finale comprise
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ch` partout, finale comprise », partie 3. Empreinte de la section : `448a3509929da32f`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ch` partout, finale comprise », partie 3. Empreinte de la section : `45025ca2a98e6336`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Deux lettres, deux **Shem**, deux référents — ==une personne et un lieu==. La
 passe les a rendus tous deux par `Charan`, et le corpus a porté deux jours

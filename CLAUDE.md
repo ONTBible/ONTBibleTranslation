@@ -1317,16 +1317,89 @@ elle-même*. Une pratique non écrite ne se compare à rien ; elle ne peut donc 
 diverger visiblement. Ce qui suit ne change aucune ligne du corpus — c'est le
 relevé de ce qu'il fait déjà, rendu opposable.
 
+#### La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus
+
+**Décision de l'auteur, prise ce jour-là d'un seul tenant**, pour régler ce qui
+traînait. Le het passe à `ḥ`, le vav consonne à `w`, les préfixes prennent un
+trait d'union, et la règle des demi-anneaux du 9 septembre s'applique ==en
+entier==. Une seule graphie pour tout ce que le projet écrit.
+
+Cinq règles. Elles ==remplacent== ce que les sections suivantes disent sur les
+mêmes points ; ces sections restent écrites, comme l'histoire des décisions
+qu'elles portaient.
+
+| | avant | désormais | exemples |
+|---|---|---|---|
+| **ח** *het* | `ch` | ==`ḥ`== | Noaḥ, **ḥesed**, **ruaḥ**, Ḥanokh |
+| **ו** *vav* consonne | `v` | ==`w`==, `ww` s'il est géminé | Dawid, Ḥawwah, *wa-yehi*, *tiqwah* |
+| **ב** *bet* sans dagesh | `v` | `v`, inchangé | ʾAvraham, **davar**, **lev** |
+| **א** **ע** alef, ayin | marqués à peu près | ==partout==, muets compris | *reʾshit*, *roʾsh*, *loʾ*, Yeḥezqeʾl |
+| préfixes inséparables | collés | ==trait d'union== | *ha-shamayim*, *be-reʾshit*, *wa-yomer*, *le-ʿolam* |
+
+**1. Le het se rend `ḥ`.** Le `ch` avait été choisi pour séparer le het du khaf
+(`kh`), et il le faisait. Mais l'œil français lit `ch` comme « chat », et le
+§2.12 devait le combattre à chaque fiche. Le point souscrit dit exactement ce
+qu'il faut : ==un *h* qui n'en est pas un==. Avec lui, `ch` sort du système ; le
+khaf garde `kh`. Le pipeline protège déjà `ḥ` dans ses clés (`LETTRES_SAVANTES`).
+
+**2. Le vav consonne se rend `w`.** `v` rendait ==deux lettres==, le bet sans
+dagesh et le vav : la collision exacte que ce tableau refuse pour `ch`/`kh` et
+`k`/`q`. Le vav prend donc `w` partout où il est consonne : la conjonction et le
+vav consécutif (*we-*, *wa-*), le milieu d'un mot (*Dawid*, *tiqwah*), le nom de
+la lettre (*waw*). Géminé, il s'écrit `ww` (*Ḥawwah*, *shiwwiti*). Quand il porte
+une voyelle, il reste voyelle : `o` (holam), `u` (shuruq, et la conjonction *u-*).
+Le bet sans dagesh garde `v`.
+
+**3. L'alef et l'ayin se marquent partout, muets compris.** C'est la règle du
+9 septembre prise entière : à l'initiale, au milieu, en finale, et que la lettre
+s'entende ou non. La question est ==quelle lettre est là==, non ce qu'on entend.
+Le vault marquait l'alef muet une fois sur deux (*vayarʾ* oui, *reshit* non) ; ce
+n'est plus un choix au cas par cas. L'ayin s'entend (§2.12) et distingue des mots
+— *ʿed* le témoin, *ʾed* la vapeur de *Bereshit* 2:6 ; l'alef ne s'entend
+presque pas en tête, mais il dit quelle lettre est là.
+
+**4. Les préfixes inséparables prennent un trait d'union** : *be-*/*ba-*, *ke-*/*ka-*, *le-*/*la-*, *mi-*/*me-*, *we-*/*wa-*/*u-*,
+*ha-*, *she-*, devant un mot qu'on trouve seul au dictionnaire — *ha-shamayim*,
+*be-reʾshit*, *wa-yomer*, *mi-pi*, *u-khe-ʿetsem*. Trois précisions :
+
+- ==une préposition qui porte un suffixe reste d'un bloc== — *lakhem*, *bo*,
+  *mimmeni* — et de même ==une préposition composée que le dictionnaire donne
+  comme une entrée== — *lifnei*, *lefanai*, *mipnei* ;
+- l'article absorbé par une préposition donne ==un seul préfixe== : *ba-*, *la-*,
+  *ka-* (*ba-shamayim*) ;
+- le redoublement que l'article produit ==ne s'écrit pas== (*ha-shamayim*, non
+  *hash-shamayim*), selon la règle du 12 septembre ; et le maqqef se rend par un
+  trait d'union, comme avant (*ʿad-ʿolam*, *ʾet-ha-ʾadamah*).
+
+**5. Les noms des livres suivent, et les identifiants avec eux.** *Be-reʾshit*,
+*Wa-yiqraʾ*, *Be-midbar*, *Shir ha-Shirim*, *Divrei ha-Yamim*, *Yeḥezqeʾl*,
+*Ḥazon ʾAvraham*. Le pont français reste sous chaque titre. Les dossiers, les
+noms de fichiers, les identifiants de livres et les adresses suivent aussi —
+décision du même jour, ==avec la migration des surlignages et des positions de
+lecture== sur les trois plateformes.
+
+**Ce que la réforme ne touche pas.** L'écriture hébraïque. Les témoins de
+`sources/`. Les archives des paroles de l'auteur — `sessions/`,
+`restranscriptions/`. Et les journaux, qui citent les formes de leur temps : une
+entrée du 8 septembre qui écrit `Chanokh` dit ce qui était vrai ce jour-là.
+
+**Comment elle s'applique.** En cinq étapes, chacune sa pull request, mesurée
+avec le vrai pipeline ; le plan est dans `context/chantier-de-la-graphie.md`.
+==Aucune forme n'est devinée== : chaque `v` et chaque `ch` est confronté à la
+lettre hébraïque qu'il rend, et ce qui ne s'aligne pas est relu, non converti.
+
 #### Les consonnes
 
 | lettre | rendu | exemples du corpus |
 |---|---|---|
-| **ח** *het* | `ch` | **chesed**, **chokhmah**, **chattat**, *choshekh*, *chayah* |
+| **ח** *het* | ~~`ch`~~ ==`ḥ`== depuis le 16 décembre 2026 | **ḥesed**, **ḥokhmah**, **ḥattat**, *ḥoshekh*, *ḥayah* |
 | **כ** *kaf* (avec dagesh) | `k` | *kavod*, *kohen*, *kavash* |
 | **כ / ךְ** *khaf* (sans dagesh) | `kh` | cho**kh**mah, choshe**kh**, mela**kh**ah, Chano**kh** |
 | **ק** *qof* | `q` | *qadosh*, *qodesh*, *qara*, *qanah* |
 | **ט** *tet* | `t` | **tov**, **tevilah** |
 | **ת** *tav* | `t` | *tohu*, *tehom*, **teshuvah** |
+| **ב** *bet* (sans dagesh) | `v` | **davar**, **lev**, ʾAvraham |
+| **ו** *vav* (consonne) | ==`w`== depuis le 16 décembre 2026 | Dawid, Ḥawwah, *wa-yehi*, *tiqwah* |
 | **צ** *tsade* | `ts` | *tselem*, **tsedeq** |
 | **שׁ** *shin* | `sh` | *shamayim*, **Shem**, **shaliach** |
 
@@ -1486,6 +1559,8 @@ est plus lisible qu'une pratique muette== : elle produit une faute qu'on peut
 voir.
 
 #### Le het se rend `ch` partout, finale comprise
+
+*==Remplacé le 16 décembre 2026== : le het se rend désormais `ḥ` (voir « La réforme du 16 décembre 2026 » en tête de cette section). Ce qui suit est l'histoire de la règle précédente.*
 
 **Écrit le 8 septembre 2026, parce que la pratique existait sans la règle.**
 
@@ -2229,21 +2304,23 @@ décident, et les autres suivent.
 
 | lettre | ONT | où ça se produit | comment le faire |
 |---|---|---|---|
-| **ח** het | `ch` | ==le pharynx== | Serre le fond de la gorge comme pour souffler sur une vitre, et souffle. C'est ==un souffle raclé==, sans vibration. Le ح arabe. ==Jamais le « ch » de « chat »== — celui-là se fait avec la langue et les lèvres, à l'avant. |
+| **ח** het | `ḥ` | ==le pharynx== | Serre le fond de la gorge comme pour souffler sur une vitre, et souffle. C'est ==un souffle raclé==, sans vibration. Le ح arabe. ==Jamais le « ch » de « chat »== — celui-là se fait avec la langue et les lèvres, à l'avant. |
 | **כ ךְ** khaf | `kh` | ==le voile du palais== | Bien plus en avant que le het. C'est le *ch* de l'allemand *Bach*, la *jota* espagnole. La langue frotte contre le palais mou. |
 | **ק** qof | `q` | ==la luette== | Un `k` produit ==tout au fond==, contre la luette. Ferme puis relâche là où le `k` français ne va pas. |
-| **ע** ayin | *(rien)* | ==le pharynx, avec la voix== | Le même resserrement que le het, ==mais sonore== : les cordes vibrent. Un son plein, un peu étranglé. Il n'a aucun signe dans la graphie ONT hors position médiane. |
-| **א** alef | *(rien)* | ==la glotte== | Le petit arrêt entre deux voyelles quand on dit « ah ! ah ! » en français. En finale, ==il ne se prononce pas== (§2.9). |
+| **ע** ayin | `ʿ` | ==le pharynx, avec la voix== | Le même resserrement que le het, ==mais sonore== : les cordes vibrent. Un son plein, un peu étranglé. Il s'écrit `ʿ` partout, à l'initiale comprise, depuis le 9 septembre 2026. |
+| **א** alef | `ʾ` | ==la glotte== | Le petit arrêt entre deux voyelles quand on dit « ah ! ah ! » en français. Muet en finale et souvent au milieu, ==il s'écrit quand même== `ʾ` (§2.9, réforme du 16 décembre 2026). |
 
-==Le het et le khaf sont le nœud==, parce que la graphie les sépare — `ch` et
-`kh` — mais que l'œil français lit `ch` comme « chat ». **La règle à retenir :
-dans l'ONT, `ch` ne fait jamais le son de « chat ».** Il fait toujours un souffle
-de gorge.
+==Le het et le khaf sont le nœud==, parce que la graphie les sépare — `ḥ` et
+`kh`. Jusqu'au 16 décembre 2026 le het s'écrivait `ch`, que l'œil français lit
+comme « chat » ; il s'écrit désormais `ḥ`, et le point souscrit dit ce qu'il
+faut savoir : ==un *h* qui n'en est pas un==. **La règle à retenir : `ḥ` est
+toujours un souffle de gorge.**
 
 #### Les consonnes qui ne surprennent pas
 
 `b`, `d`, `g` (toujours dur, comme « gare »), `l`, `m`, `n`, `p`, `t`, `v`, `z`
-se disent comme en français. `s` est toujours sourd — jamais le `z` de « rose ».
+se disent comme en français. `w` — le vav consonne, depuis le 16 décembre
+2026 — se dit comme dans « oui » : *Dawid*, *Ḥawwah*. `s` est toujours sourd — jamais le `z` de « rose ».
 `sh` est le « ch » de « chat » : ==c'est lui qui porte ce son, non le `ch`==.
 `ts` se dit d'un seul geste, comme dans « tsar ». `r` roule ou racle selon les
 traditions ; ==aucune n'est fautive==.
