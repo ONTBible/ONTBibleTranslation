@@ -123,8 +123,10 @@ Ces conventions sont **immuables** et s'appliquent à tout l'ONT sans exception.
 **Niveau 3 — Termes hébreux** : (translittération / הָעִבְרִית). Toujours les deux — la translittération ET l'hébreu, séparés par une barre oblique.
 
 **Une seconde langue au niveau 3 : le grec — décision de l'auteur du 15 décembre 2026.**
-À partir de la *Berit Hadashah*, le niveau 3 peut porter, après une barre
-verticale, ==le mot grec== que le texte emploie ou qu'il appelle :
+==Dans la *Berit Hadashah* et dans tout corpus qui la suit, le niveau 3 porte
+l'hébreu ET le grec== : après une barre verticale, ==le mot grec== que le texte
+emploie ou qu'il appelle. C'est la norme, et non une option — une annotation qui
+n'aurait que l'hébreu y est une annotation à compléter :
 
     (*qahal* / קָהָל | *ekklêsia* / ἐκκλησία)
     (*Ruach ha-Qodesh* / רוּחַ הַקֹּדֶשׁ | *to Hagion Pneuma* / τὸ ἅγιον πνεῦμα)
@@ -140,9 +142,27 @@ La forme a été inaugurée dans un texte de l'atelier, et elle vaut ==dès la
 pas, tout ce qui suit la première barre oblique tombe dans la case de l'hébreu.
 Un texte qui l'emploie attend donc ce support avant de paraître.
 
-La translittération du grec n'est pas encore fixée par une règle. Les premiers
-emplois écrivent η en `ê` et υ en `u` — *ekklêsia*, *dunamis* — et serviront de
-précédent.
+**Comment s'écrit le grec translittéré.** Premiers emplois et décision de
+l'auteur du 15 décembre 2026 :
+
+| lettre | rendu | exemples |
+|---|---|---|
+| η *êta* | `ê` | *ekklêsia* |
+| υ *upsilon* | `u` | *dunamis*, *kurios* |
+| φ *phi* | `f` | *sofia*, *fobos* |
+| θ *thêta* | `th` | *theos* |
+| κ *kappa* | `k` | *ekklêsia*, *kardia* |
+| esprit rude | `h` | *Hagion* |
+
+==Le φ se rend `f`, jamais `ph`== : c'est la règle du pe spirant au §2.9,
+appliquée au grec pour la même raison — `ph` paierait un digramme sans rien
+distinguer, aucune autre lettre grecque ne donnant `f`. Et υ se rend `u`, qui
+est, pour un lecteur francophone, ==le son même de la lettre==. Le reste de
+l'alphabet se fixera au premier emploi, sur le même principe.
+
+Le mot grec se choisit ==sur la mesure, non de mémoire== : le pont Septante
+dit comment la Septante rend chaque mot hébreu — *lev* donne καρδία à 93 %,
+*chokhmah* σοφία à 94 %, *yirah* φόβος à 89 %.
 
 ### 2.2 Numérotation des versets
 
