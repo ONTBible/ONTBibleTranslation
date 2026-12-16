@@ -822,3 +822,19 @@ session iOS en reliant les noms courts.
 
 **Ce que ça engage.** Rien : le slug ne change pas (`ezra-nehemyah`).
 
+## #219 · Relancer le site quand corpus-order.md, sources/ ou huqqot/ changent
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** `propager.yml` ne relançait le site que pour `locked/`,
+`brouillons/`, `in-writing/`, `CLAUDE.md` et `lexique/`. Le pipeline lit aussi
+`corpus-order.md` (le titre et le nom court de chaque livre depuis ONTBibleApp
+#674), `sources/` et `huqqot/`. Une correction de titre seule attendait la
+fusion suivante pour paraître.
+
+**Ce que ça engage.** Pour l'app : le contrôle d'`eprouver` ne voit que les
+constantes de chemin de `config.rs`, donc ni `corpus-order.md` ni `sources/`.
+Les déclarer en constantes les ferait garder.
+

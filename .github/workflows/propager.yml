@@ -68,12 +68,21 @@ on:
     # fiche corrigée seule ne partait pas en ligne. Le défaut n'a pas été vu
     # tout de suite parce que les premières fiches arrivaient avec une
     # modification de `CLAUDE.md`, qui déclenchait à leur place.
+    #
+    # Et c'est arrivé de nouveau, relevé le 16 décembre 2026 (#218) :
+    # `corpus-order.md` (l'ordre, puis le titre et le nom court de chaque
+    # livre), `sources/` et `huqqot/` étaient lus et pas surveillés. Les deux
+    # premiers échappent au contrôle d'`eprouver`, qui ne voit que les
+    # constantes de chemin de `config.rs`.
     paths:
       - "locked/**"
       - "brouillons/**"
       - "in-writing/**"
       - "CLAUDE.md"
       - "lexique/**"
+      - "corpus-order.md"
+      - "sources/**"
+      - "huqqot/**"
       - ".github/workflows/propager.yml"
   workflow_dispatch:
 
