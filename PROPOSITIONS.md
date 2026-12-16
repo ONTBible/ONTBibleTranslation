@@ -810,3 +810,15 @@ majuscule : c'est le mot que l'app reconnaît pour le passer en chiffre.
 deux passeront ensemble à la graphie réformée, à l'étape 5. Côté privé, la
 colonne existait déjà, et les Lettres ont reçu leurs noms dans l'essai.
 
+## #217 · Écrire Ezra-Nehemyah avec son trait d'union au §2.6
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Le §2.6 était seul à écrire *Ezra Nehemyah*, alors que
+`corpus-order.md` et le dossier du livre écrivent *Ezra-Nehemyah*. Relevé par la
+session iOS en reliant les noms courts.
+
+**Ce que ça engage.** Rien : le slug ne change pas (`ezra-nehemyah`).
+

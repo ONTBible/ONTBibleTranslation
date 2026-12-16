@@ -1184,6 +1184,16 @@ où ils seront écrits.
 
 **Logique :** Le nom hébreu est le nom réel de la section. Le nom français (Genèse, Exode...) sert uniquement de repère pour que le lecteur occidental s'y retrouve dans sa Bible traditionnelle — il apparaît en sous-titre, jamais comme désignation principale.
 
+**Où se corrige le nom d'un livre — depuis le 16 décembre 2026.** Le titre que
+les apps et le site affichent, comme le nom court, se lit dans
+**`corpus-order.md`** : la cellule `Livre`, partie en italique, sans le pont, et
+la colonne `Court`, reliées au livre par le numéro `#` (pipeline, ONTBibleApp
+#674). ==Un titre se corrige donc dans `corpus-order.md`==. Les tableaux
+ci-dessous restent la source de **la forme qu'un renvoi doit reconnaître** dans
+le texte (*Bereshit* 9:8, *Genèse* 9:25), et le repli du titre quand
+`corpus-order.md` ne le donne pas. Une forme changée ici sans l'être là-bas ne
+change rien à l'écran.
+
 **Répertoire des noms hébraïques — Torah :**
 | Nom français | Nom hébreu | Translittération | Hébreu |
 |---|---|---|---|
@@ -1231,7 +1241,7 @@ où ils seront écrits.
 | Esdras | *Ezra* | עֶזְרָא |
 | Néhémie | *Nehemyah* | נְחֶמְיָה |
 | Chroniques (1-2) | *Divrei Hayamim* | דִּבְרֵי הַיָּמִים |
-| Esdras-Néhémie | *Ezra Nehemyah* | עֶזְרָא נְחֶמְיָה |
+| Esdras-Néhémie | *Ezra-Nehemyah* | עֶזְרָא נְחֶמְיָה |
 | Jubilés | *Yovelim* | יוֹבְלִים |
 | Hénoch | *Ḥanokh* | חֲנוֹךְ |
 | Testament de Lévi | *Tsavaʾat Levi* | צַוָּאַת לֵוִי |
