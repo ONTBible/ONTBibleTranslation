@@ -195,6 +195,10 @@ Tradition of Biblical Hebrew* I (OBP 2020, CC BY 4.0) : §I.1.2, p. 150-154 ;
 
 ## Les paragraphes de lecture — après les majuscules
 
+**Fait le 16 décembre 2026, la nuit** (#245) : 41 unités, 446 lignes vides
+retirées ; la règle est au §2.3. L'auteur : « lance sans me demander, avance
+sans que je ne vérifie, je verrai dans l'app ».
+
 Demande de l'auteur à la session iOS : la lecture n'a pas de paragraphes, *« c'est
 un peu indigeste »*. La liseuse fond tous les versets d'une section en un bloc,
 parce que le vault met presque toujours une ligne vide entre deux versets.

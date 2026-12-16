@@ -9,15 +9,15 @@ désigné, et cet index n'en est qu'une table.*
 
 | Où | Ligne | Ce qui est en attente |
 |---|---:|---|
-| `CLAUDE.md` | 824 | pas : c'est un arbitrage verset par verset, réservé à l'auteur. |
-| `CLAUDE.md` | 2032 | À trancher par l'auteur ; |
-| `CLAUDE.md` | 2235 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
-| `CLAUDE.md` | 2329 | À trancher par l'auteur : ce document ne dit rien du het final, et c'est |
+| `CLAUDE.md` | 843 | pas : c'est un arbitrage verset par verset, réservé à l'auteur. |
+| `CLAUDE.md` | 2051 | À trancher par l'auteur ; |
+| `CLAUDE.md` | 2254 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
+| `CLAUDE.md` | 2348 | À trancher par l'auteur : ce document ne dit rien du het final, et c'est |
 | `SYNCHRONISATION.md` | 3294 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
 | `SYNCHRONISATION.md` | 4963 | À trancher par l'auteur, et par lui seul : le §2.10 le dit, un homographe est |
 | `SYNCHRONISATION.md` | 8486 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
-| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 74 | …m sans en promettre la fiche. ==À confirmer par l'auteur== — c'est le premier cas du corpus où u… |
-| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 76 | …Elohim ==celui qui assigne==. ==À confirmer par l'auteur== : c'est le premier emploi de `ʾelohim… |
+| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 60 | …m sans en promettre la fiche. ==À confirmer par l'auteur== — c'est le premier cas du corpus où u… |
+| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 62 | …Elohim ==celui qui assigne==. ==À confirmer par l'auteur== : c'est le premier emploi de `ʾelohim… |
 | `context/controle-artefact-grammaire.md` | 56 | À trancher par l'auteur. L'argument pour `ph` : il montre que la lettre est |
 | `corpus-order.md` | 212 | …e survit qu'en guèze. | fichier À confirmer par l'auteur |
 | `corpus-order.md` | 217 | … son hébreu est perdu. | témoin À confirmer par l'auteur |
@@ -34,49 +34,50 @@ désigné, et cet index n'en est qu'une table.*
 |---|---:|---|
 | `CLAUDE.md` | 125 | Une seconde langue au niveau 3 : le grec — décision de l'auteur du 15 décembre 2026. |
 | `CLAUDE.md` | 179 | …ses offrent les deux registres. Décision de l'auteur du 25 août 2026 : quand une parashah ne rec… |
-| `CLAUDE.md` | 207 | …, sauf le **Shem** de **YHWH**, décision de l'auteur du 16 décembre 2026 (voir « La majuscule d'… |
-| `CLAUDE.md` | 258 | `YHWH ʾElohim`. Décision de l'auteur du 16 septembre 2026. Le témoin y écrit |
-| `CLAUDE.md` | 299 | Le construit ne s'absorbe pas — décision de l'auteur du 26 septembre 2026. |
-| `CLAUDE.md` | 321 | …ne. Premier emploi Genèse 3:24. Décision de l'auteur du 16 décembre 2026 : un intraduisible, non… |
-| `CLAUDE.md` | 323 | …`parashiyyot` (פָּרָשִׁיּוֹת) — décision de l'auteur du 16 décembre 2026 : le yod porte un dages… |
-| `CLAUDE.md` | 439 | …r. Le profil de Haran et Ḥaran. Décision de l'auteur du 16 décembre 2026 : deux intraduisibles, … |
-| `CLAUDE.md` | 457 | … plus que ce qui est d'ʾElohim (décision de l'auteur du 16 décembre 2026, après cette liste). C'… |
-| `CLAUDE.md` | 458 | …3). Premier emploi Genèse 14:5. Décision de l'auteur du 16 décembre 2026 : un intraduisible, non… |
-| `CLAUDE.md` | 473 | intraduisibles, décision de l'auteur du 20 août 2026, et se balisent partout où |
-| `CLAUDE.md` | 674 | La majuscule d'un intraduisible — décision de l'auteur du 16 décembre 2026. |
-| `CLAUDE.md` | 1345 | décision de l'auteur du 16 décembre 2026.** Dans une trentaine de chapitres, |
-| `CLAUDE.md` | 1440 | C'est la décision de l'auteur du 16 décembre 2026, l'après-midi : elle revient |
-| `CLAUDE.md` | 1460 | Yeshuaʿ* suit la règle, décision de l'auteur du 16 décembre 2026, le |
-| `CLAUDE.md` | 1636 | Décision de l'auteur du 8 septembre 2026. Le ה final se translittère `h` : |
-| `CLAUDE.md` | 1850 | C'est le `v` français. Décision de l'auteur du 16 décembre 2026 : *« Vav |
-| `CLAUDE.md` | 1963 | Décision de l'auteur du 4 décembre 2026, et elle tranche un cas que la |
-| `CLAUDE.md` | 2118 | Décision de l'auteur du 12 septembre 2026, prise sur la mesure. Le corpus |
-| `CLAUDE.md` | 2151 | Décision de l'auteur du 12 septembre 2026. Le corpus écrivait ==la même |
-| `CLAUDE.md` | 2334 | Décision de l'auteur du 29 août 2026. Les noms propres reçoivent leur propre |
-| `CLAUDE.md` | 2616 | Décision de l'auteur du 8 septembre 2026. Une ḥuqqah qui en cite une autre |
-| `CLAUDE.md` | 2771 | Décision de l'auteur du 8 septembre 2026. La translittération donne ==les |
-| `CLAUDE.md` | 2794 | …chement avec le bet ; KB-0075). Décision de l'auteur du 16 décembre 2026 : « Vav [w], bet [v] ». |
-| `CLAUDE.md` | 2915 | Décision de l'auteur du 16 décembre 2026 : *« toutes les quotes je les veux |
-| `CLAUDE.md` | 2972 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
-| `CLAUDE.md` | 3123 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
-| `CLAUDE.md` | 3415 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
-| `CLAUDE.md` | 3481 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
+| `CLAUDE.md` | 183 | Les paragraphes de lecture — décision de l'auteur du 16 décembre 2026. La |
+| `CLAUDE.md` | 226 | …, sauf le **Shem** de **YHWH**, décision de l'auteur du 16 décembre 2026 (voir « La majuscule d'… |
+| `CLAUDE.md` | 277 | `YHWH ʾElohim`. Décision de l'auteur du 16 septembre 2026. Le témoin y écrit |
+| `CLAUDE.md` | 318 | Le construit ne s'absorbe pas — décision de l'auteur du 26 septembre 2026. |
+| `CLAUDE.md` | 340 | …ne. Premier emploi Genèse 3:24. Décision de l'auteur du 16 décembre 2026 : un intraduisible, non… |
+| `CLAUDE.md` | 342 | …`parashiyyot` (פָּרָשִׁיּוֹת) — décision de l'auteur du 16 décembre 2026 : le yod porte un dages… |
+| `CLAUDE.md` | 458 | …r. Le profil de Haran et Ḥaran. Décision de l'auteur du 16 décembre 2026 : deux intraduisibles, … |
+| `CLAUDE.md` | 476 | … plus que ce qui est d'ʾElohim (décision de l'auteur du 16 décembre 2026, après cette liste). C'… |
+| `CLAUDE.md` | 477 | …3). Premier emploi Genèse 14:5. Décision de l'auteur du 16 décembre 2026 : un intraduisible, non… |
+| `CLAUDE.md` | 492 | intraduisibles, décision de l'auteur du 20 août 2026, et se balisent partout où |
+| `CLAUDE.md` | 693 | La majuscule d'un intraduisible — décision de l'auteur du 16 décembre 2026. |
+| `CLAUDE.md` | 1364 | décision de l'auteur du 16 décembre 2026.** Dans une trentaine de chapitres, |
+| `CLAUDE.md` | 1459 | C'est la décision de l'auteur du 16 décembre 2026, l'après-midi : elle revient |
+| `CLAUDE.md` | 1479 | Yeshuaʿ* suit la règle, décision de l'auteur du 16 décembre 2026, le |
+| `CLAUDE.md` | 1655 | Décision de l'auteur du 8 septembre 2026. Le ה final se translittère `h` : |
+| `CLAUDE.md` | 1869 | C'est le `v` français. Décision de l'auteur du 16 décembre 2026 : *« Vav |
+| `CLAUDE.md` | 1982 | Décision de l'auteur du 4 décembre 2026, et elle tranche un cas que la |
+| `CLAUDE.md` | 2137 | Décision de l'auteur du 12 septembre 2026, prise sur la mesure. Le corpus |
+| `CLAUDE.md` | 2170 | Décision de l'auteur du 12 septembre 2026. Le corpus écrivait ==la même |
+| `CLAUDE.md` | 2353 | Décision de l'auteur du 29 août 2026. Les noms propres reçoivent leur propre |
+| `CLAUDE.md` | 2635 | Décision de l'auteur du 8 septembre 2026. Une ḥuqqah qui en cite une autre |
+| `CLAUDE.md` | 2790 | Décision de l'auteur du 8 septembre 2026. La translittération donne ==les |
+| `CLAUDE.md` | 2813 | …chement avec le bet ; KB-0075). Décision de l'auteur du 16 décembre 2026 : « Vav [w], bet [v] ». |
+| `CLAUDE.md` | 2934 | Décision de l'auteur du 16 décembre 2026 : *« toutes les quotes je les veux |
+| `CLAUDE.md` | 2991 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
+| `CLAUDE.md` | 3142 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
+| `CLAUDE.md` | 3434 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
+| `CLAUDE.md` | 3500 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
 | `PROPOSITIONS.md` | 3 | Décision de l'auteur du 21 septembre 2026. Toute PR s'inscrit ici, **par |
 | `PROPOSITIONS.md` | 136 | décision de l'auteur du 16 septembre 2026. |
 | `PROPOSITIONS.md` | 896 | Pourquoi. Décision de l'auteur du 16 décembre 2026, l'après-midi, prise |
 | `SYNCHRONISATION.md` | 541 | Décision de l'auteur du 30 septembre 2026 : ==le durable et l'immédiat |
-| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 42 | … pas une instance supérieure. ==Décision de l'auteur du 7 septembre 2026== : on écrit ce qu'un h… |
-| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 80 | … hébreu ancien l'aurait écrit — décision de l'auteur du 7 septembre 2026.== Le témoin y porte « … |
-| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-3.md` | 66 | …et l'ONT ne les accorde pas== — décision de l'auteur du 1ᵉʳ septembre 2026. |
+| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 32 | … pas une instance supérieure. ==Décision de l'auteur du 7 septembre 2026== : on écrit ce qu'un h… |
+| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 62 | … hébreu ancien l'aurait écrit — décision de l'auteur du 7 septembre 2026.== Le témoin y porte « … |
+| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-3.md` | 55 | …et l'ONT ne les accorde pas== — décision de l'auteur du 1ᵉʳ septembre 2026. |
 | `context/chantier-de-la-graphie.md` | 98 | Décision de l'auteur du 16 décembre 2026 : toute citation porte ses « », le |
-| `context/chantier-de-la-graphie.md` | 202 | Décision de l'auteur du 16 décembre 2026, au sélecteur : ==les blancs du scribe, |
-| `context/chantier-de-la-graphie.md` | 230 | Décision de l'auteur du 16 décembre 2026 : *« je veux que le dossier chuqqot |
+| `context/chantier-de-la-graphie.md` | 206 | Décision de l'auteur du 16 décembre 2026, au sélecteur : ==les blancs du scribe, |
+| `context/chantier-de-la-graphie.md` | 234 | Décision de l'auteur du 16 décembre 2026 : *« je veux que le dossier chuqqot |
 | `context/malakh-en-attente.md` | 103 | qu'il est. Décision de l'auteur du 12 septembre 2026. |
 | `lexique/Moreh.md` | 203 | deux fiches le déferaient. Décision de l'auteur du 17 septembre 2026. |
 | `lexique/Tsevoyim.md` | 14 | … ; elles n'en font plus qu'une, décision de l'auteur du 16 décembre 2026. |
 | `lexique/YHWH.md` | 88 | …ion sépare la particule du Nom, décision de l'auteur du 16 septembre 2026, et c'est la règle du … |
 | `lexique/roʾeh.md` | 68 | …oyant, non celui du verbe voir. Décision de l'auteur du 18 septembre 2026. La fiche déclarait d'… |
-| `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-5.md` | 89 | …t écrit et verrouillé. Décision arrêtée le 20 août 2026 : intraduisible, l'ambiguïté de napal ma… |
+| `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-5.md` | 68 | …t écrit et verrouillé. Décision arrêtée le 20 août 2026 : intraduisible, l'ambiguïté de napal ma… |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-02.md` | 13 | …, sauf le **Shem** de **YHWH**, décision de l'auteur du 16 décembre 2026 (voir « La majuscule d'… |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 17 | `YHWH ʾElohim`. Décision de l'auteur du 16 septembre 2026. Le témoin y écrit |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 58 | Le construit ne s'absorbe pas — décision de l'auteur du 26 septembre 2026. |

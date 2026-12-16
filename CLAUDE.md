@@ -180,6 +180,25 @@ Les chapitres de l'ONT sont des **unités fonctionnelles** — un bloc se clôt 
 
 Le réglage *Chapitre* / *Parashah* de l'app et du site n'est donc pas une préférence de registre. C'est une **béquille** : « Chapitre » permet d'avancer avant de savoir, et cesse d'être exact dès que l'unité s'écarte du découpage reçu. La fiche `lexique/parashah.md` porte l'explication que le lecteur reçoit ; la présente règle porte celle qui engage le traducteur.
 
+**Les paragraphes de lecture — décision de l'auteur du 16 décembre 2026.** La
+liseuse fondait tous les versets d'une section en un seul bloc, et la lecture
+était *« un peu indigeste »*. Au sélecteur : ==les blancs du scribe, plus des
+paragraphes de sens==.
+
+- **Un livre qui a un témoin hébreu** coupe toujours là où le scribe a laissé
+  un blanc, *petuḥah* ou *setumah* (relevés dans
+  `sources/he-wlc/scribal-breaks.json`) — c'est la raison même qui fait d'une
+  unité une **parashah**. À l'intérieur d'un bloc trop long, on coupe au sens :
+  là où la scène, le locuteur, le temps ou le lieu change.
+- **Un livre sans témoin hébreu** n'a que des paragraphes de sens.
+- **La marque** est un paragraphe Markdown : les versets d'un même paragraphe se
+  suivent sans ligne vide, et une ligne vide sépare deux paragraphes.
+
+L'auteur n'a pas voulu valider les coupures une à une (*« je verrai dans
+l'app »*). La première passe, le même soir, a retiré 446 lignes vides dans 41
+unités, sans changer une lettre : *Bereshit* passe de 483 blocs de versets à
+151, en respectant ses 51 blancs du scribe.
+
 ### 2.4 Formules fixes
 
 **Formule d'accomplissement :** "Et il advint, et demeura conformément à ce qui avait été formulé" (*wayehi khen* / וַיְהִי-כֵן)

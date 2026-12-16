@@ -13502,3 +13502,19 @@ change (`berith` → `berit`), et sa paire est dans la table des renommages.
 Les tables du §2.6, qui reconnaissent les renvois écrits dans le texte, ne
 changent pas : un « *Daniel* 7:1 » reste reconnu.
 
+## 16 décembre 2026, la nuit — des paragraphes de lecture
+
+**Ce qui traverse** : la lecture ne fond plus tous les versets d'une section en
+un bloc. Décision de l'auteur : ==les blancs du scribe, plus des paragraphes de
+sens== (§2.3), sans relecture coupure par coupure — *« je verrai dans
+l'app »*. 41 unités, 446 lignes vides retirées, pas une lettre changée ; les
+51 blancs du scribe de *Genèse* 1 à 19 sont respectés. Le pipeline en fait déjà
+des blocs de versets : *Bereshit* passe de 483 à 151 blocs, les versets émis ne
+changent pas.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | les 41 unités et la règle au §2.3 (#245) |
+| `ONTBibleApp` | ==un nœud `break` termine désormais 445 versets== : `parse_lines` relie les lignes d'un paragraphe par un `break`, et `split_verses` le laisse au verset précédent. iOS rogne les sauts de bord ; le pipeline devrait ne pas l'émettre |
+| `ONTBibleWebapp` | `verse.rs` rend chaque `Node::Break` en `<br />` : sans rognage, chaque verset repartirait à la ligne. Le site rogne un `break` de bord de verset avant que le vault fusionne |
+
