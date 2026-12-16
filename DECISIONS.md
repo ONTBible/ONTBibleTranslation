@@ -52,7 +52,7 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 2282 | Décision de l'auteur du 29 août 2026. Les noms propres reçoivent leur propre |
 | `CLAUDE.md` | 2523 | Décision de l'auteur du 8 septembre 2026. Une ḥuqqah qui en cite une autre |
 | `CLAUDE.md` | 2678 | Décision de l'auteur du 8 septembre 2026. La translittération donne ==les |
-| `CLAUDE.md` | 2701 | …han, vol. I, §I.1.6 ; KB-0075). Décision de l'auteur du 16 décembre 2026 : « Vav [w], bet [v] ». |
+| `CLAUDE.md` | 2701 | …chement avec le bet ; KB-0075). Décision de l'auteur du 16 décembre 2026 : « Vav [w], bet [v] ». |
 | `CLAUDE.md` | 2741 | Décision de l'auteur du 16 décembre 2026 : « Vav [w], bet [v] ». |
 | `CLAUDE.md` | 2816 | Décision de l'auteur du 16 décembre 2026 : *« toutes les quotes je les veux |
 | `CLAUDE.md` | 2873 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
