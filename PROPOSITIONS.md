@@ -604,7 +604,7 @@ het y passait de 5/12 à 8/12 — ==dans le sens qui arrangeait la thèse==.
 
     ouverte le   16 décembre 2026, par les langues sources
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (24f68f2)
 
 **Pourquoi.** La règle écrite avec #195 donnait au bet sans dagesh une
 fricative ==bilabiale== [β], présentée comme « la valeur ancienne », et 50
@@ -630,7 +630,7 @@ générale vient d'al-Fāsī. Blau et Joüon-Muraoka n'ont pas été lus.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte — attend le retour de l'auteur
+    état         fusionnée le 16 décembre 2026 (40608c7), sur l'accord de l'auteur
 
 **Pourquoi.** L'auteur a voulu « tout d'un coup » ce qui traînait depuis le
 3 décembre : ḥ pour le het, w pour le vav consonne, ḇ pour le bet spirant, ʾ et
@@ -663,7 +663,7 @@ trois citations fausses sont sorties du contrôle (Gn 11:28, Ex 1:11-12, Ḥoḇ
 
     ouverte le   16 décembre 2026, par le vault
     vers         reprendre-la-graphie (#197), puis lambda-corpus
-    état         ouverte — empilée sur #197
+    état         fusionnée le 16 décembre 2026 (c3b0296)
 
 **Pourquoi.** Décision de l'auteur : `huqqot/` au même niveau que le corpus,
 avec `in-writing/`, `brouillons/` et `locked/`. L'`in-writing/` est servi au droit
@@ -701,7 +701,7 @@ portée par #197, avec celles des PR empilées.
 
     ouverte le   16 décembre 2026, par le vault
     vers         majuscules-d-intraduisible sur reprendre-la-graphie (#197)
-    état         ouverte — empilée sur #197
+    état         fusionnée le 16 décembre 2026 (6c3cc6b)
 
 **Pourquoi.** Décision de l'auteur : un intraduisible s'écrit en minuscule, sauf
 quand il désigne celui d'ʾElohim (§2.5). La majuscule disait jusque-là
@@ -720,7 +720,7 @@ minuscules. Le site et l'app voient seulement une casse différente.
 
     ouverte le   16 décembre 2026, par le vault
     vers         majuscules-d-intraduisible (#204), puis lambda-corpus
-    état         ouverte — empilée sur #204
+    état         fusionnée le 16 décembre 2026 (19859d9)
 
 **Pourquoi.** L'auteur veut des « » à toute citation, et l'italique dedans :
 le retrait seul ne dit pas qu'on cite (§2.13). La même passe finit la graphie
@@ -742,7 +742,7 @@ attend la correction là-bas, sans rien changer chez lui.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (2e3cdc1)
 
 **Pourquoi.** La règle de fin de travail veut une entrée de tronc commun pour la
 réforme fusionnée ce matin (#197, #204, #205, #199 ; ONTBibleWebapp#283).
