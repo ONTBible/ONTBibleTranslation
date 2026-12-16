@@ -45,8 +45,8 @@ Obsidian ouvre comme un carnet. C'est aussi l'entrée d'une chaîne de
 construction. Rien de ce que le lecteur lit n'est recopié à la main.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/schemas/chaine-dark.svg">
-  <img src="docs/schemas/chaine-light.svg" alt="Le vault, ce dépôt, porte la traduction en Markdown sur la branche lambda-corpus. À chaque fusion, propager.yml relance le site, dont le déploiement fait lire le vault par le pipeline Rust d'ONTBibleApp. Le pipeline écrit dist/ : un fichier JSON par livre, plus le glossaire, les noms et le verset du jour. dist/ est embarqué au build dans les liseuses — iPhone, iPad, Mac, Android — et compilé au déploiement dans le site ontbible.com. Le site publie ontbible.com/corpus/, un format public, d'où les liseuses se mettent à jour sans passer par l'App Store. Les liseuses et le site appellent le backend pour le compte du lecteur. Un dépôt privé, qui porte les textes en cours, fournit au backend l'atelier, réservé aux testeurs.">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/chain-dark.svg">
+  <img src="docs/diagrams/chain-light.svg" alt="Le vault, ce dépôt, porte la traduction en Markdown sur la branche lambda-corpus. À chaque fusion, propager.yml relance le site, dont le déploiement fait lire le vault par le pipeline Rust d'ONTBibleApp. Le pipeline écrit dist/ : un fichier JSON par livre, plus le glossaire, les noms et le verset du jour. dist/ est embarqué au build dans les liseuses — iPhone, iPad, Mac, Android — et compilé au déploiement dans le site ontbible.com. Le site publie ontbible.com/corpus/, un format public, d'où les liseuses se mettent à jour sans passer par l'App Store. Les liseuses et le site appellent le backend pour le compte du lecteur. Un dépôt privé, qui porte les textes en cours, fournit au backend l'atelier, réservé aux testeurs.">
 </picture>
 
 | maillon | ce qui s'y passe |
@@ -70,8 +70,8 @@ Deux conséquences, et la seconde est la plus exigeante :
 ## L'arbre du vault
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/schemas/arbre-dark.svg">
-  <img src="docs/schemas/arbre-light.svg" alt="Le cycle d'une unité. in-writing/ est l'atelier : ses textes vivent au dépôt privé, et ici il ne garde que les 70 dossiers vides. Sortie de l'atelier, une unité entre dans brouillons/, où elle attend la relecture de l'auteur mais voyage déjà. Validée, elle passe au même chemin dans locked/, la référence. Le pipeline d'ONTBibleApp lit ce cycle, et lit aussi ce qui donne sa forme au texte : CLAUDE.md, les conventions et le glossaire ; corpus-order.md, l'ordre des 70 livres ; lexique/, 440 fiches ; sources/, les témoins. La base de connaissances consulte ces mêmes fichiers. Restent ici sans voyager : knowledge/, la base ; passages/, engendré ; scripts/, les outils et les crochets ; context/, les dossiers de travail.">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/tree-dark.svg">
+  <img src="docs/diagrams/tree-light.svg" alt="Le cycle d'une unité. in-writing/ est l'atelier : ses textes vivent au dépôt privé, et ici il ne garde que les 70 dossiers vides. Sortie de l'atelier, une unité entre dans brouillons/, où elle attend la relecture de l'auteur mais voyage déjà. Validée, elle passe au même chemin dans locked/, la référence. Le pipeline d'ONTBibleApp lit ce cycle, et lit aussi ce qui donne sa forme au texte : CLAUDE.md, les conventions et le glossaire ; corpus-order.md, l'ordre des 70 livres ; lexique/, 440 fiches ; sources/, les témoins. La base de connaissances consulte ces mêmes fichiers. Restent ici sans voyager : knowledge/, la base ; passages/, engendré ; scripts/, les outils et les crochets ; context/, les dossiers de travail.">
 </picture>
 
 ### Les dossiers
@@ -134,8 +134,8 @@ nom ==avant que personne n'ait bougé==]*.
 ```
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/schemas/couches-dark.svg">
-  <img src="docs/schemas/couches-light.svg" alt="Bereshit 11:14, soit Genèse 11:14, dans l'ordre où le vault l'écrit. D'abord [[Shelaḥ]], un nom propre en terre brûlée : touché, il ouvre sa fiche de nom. Puis (*Shelaḥ* / שֶׁלַח), le niveau 3 : la translittération et l'hébreu, qui s'affiche ou se masque. Puis « vécut trente ans et engendra », le niveau 1 : le corps, à l'encre. Puis la glose entre *[ et ]*, le niveau 2 : ce que le mot porte. Elle contient **shem**, un intraduisible en or qui ouvre sa fiche de lexique, et ==traverser, passer outre==, une accentuation qui ne promet aucune fiche.">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/layers-dark.svg">
+  <img src="docs/diagrams/layers-light.svg" alt="Bereshit 11:14, soit Genèse 11:14, dans l'ordre où le vault l'écrit. D'abord [[Shelaḥ]], un nom propre en terre brûlée : touché, il ouvre sa fiche de nom. Puis (*Shelaḥ* / שֶׁלַח), le niveau 3 : la translittération et l'hébreu, qui s'affiche ou se masque. Puis « vécut trente ans et engendra », le niveau 1 : le corps, à l'encre. Puis la glose entre *[ et ]*, le niveau 2 : ce que le mot porte. Elle contient **shem**, un intraduisible en or qui ouvre sa fiche de lexique, et ==traverser, passer outre==, une accentuation qui ne promet aucune fiche.">
 </picture>
 
 | on écrit | c'est | dans ce verset | dans la liseuse | nœud du corpus |
@@ -360,8 +360,8 @@ Le mode d'emploi est dans [`knowledge/README.md`](knowledge/README.md) et
 ## La garde
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/schemas/garde-dark.svg">
-  <img src="docs/schemas/garde-light.svg" alt="Un commit se fait sur sa branche ; les crochets locaux commit-msg et pre-commit préviennent. Il part dans une pull request, inscrite dans PROPOSITIONS.md. La CI eprouver est exigée avant toute fusion : elle vérifie que le corpus se construit, que DECISIONS.md et passages/ sont à jour, et que la base retrouve ses preuves. Au vert, la fusion signée entre dans lambda-corpus. propager.yml relance alors le site et attend que /corpus/ porte la nouvelle version.">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/guard-dark.svg">
+  <img src="docs/diagrams/guard-light.svg" alt="Un commit se fait sur sa branche ; les crochets locaux commit-msg et pre-commit préviennent. Il part dans une pull request, inscrite dans PROPOSITIONS.md. La CI eprouver est exigée avant toute fusion : elle vérifie que le corpus se construit, que DECISIONS.md et passages/ sont à jour, et que la base retrouve ses preuves. Au vert, la fusion signée entre dans lambda-corpus. propager.yml relance alors le site et attend que /corpus/ porte la nouvelle version.">
 </picture>
 
 | garde | où | ce qu'elle refuse |
@@ -462,7 +462,7 @@ détail est dans [`LICENSE`](LICENSE).
 ---
 
 Les schémas de cette page sont écrits en [D2](https://d2lang.com) dans
-`docs/schemas/`, et rendus deux fois — sombre et clair — par
+`docs/diagrams/`, et rendus deux fois — sombre et clair — par
 `diagrams/render.py` du dépôt [`ONTBible/.github`](https://github.com/ONTBible/.github),
 avec le style commun aux dépôts du projet.
 
