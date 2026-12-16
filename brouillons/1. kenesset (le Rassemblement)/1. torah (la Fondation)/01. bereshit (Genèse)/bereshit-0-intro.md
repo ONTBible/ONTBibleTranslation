@@ -105,7 +105,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 - *Yovelim* (n° 06) le récrit d'un bout à l'autre, comme une Torah dictée au Sinaï par un **malʾakh** — et c'est lui qui nomme le Jardin le Saint des Saints.
 - *Toledot Adam ve-Chavah* (n° 36) suit l'**ʾAdam** et Chavah hors du Jardin, jusqu'à leur mort.
 - *Sefar Gibbaraya* (n° 37) donne la parole aux **gibbarayaʾ** de *Genèse* 6:4, pris dans un drame qu'ils ne comprennent pas.
-- 1 *Ḥanokh* (n° 38) dit ce que vit celui que **ʾElohim** prit.
+- *Ḥanokh* (n° 38) dit ce que vit celui que **ʾElohim** prit.
 - *Ḥazon Avraham* (n° 39) raconte la jeunesse d'ʾAvram parmi les idoles, puis la vision des morceaux de *Genèse* 15.
 
 ## Échos dans la Berit Hadashah
@@ -150,7 +150,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 - *Ce que le livre pose pour tout le corpus.* Un grand nombre d'intraduisibles de l'ONT y paraissent pour la première fois : **ʾElohim**, **shamayim**, **ʾeretz**, **toḇ**, **ruaḥ**, **nefesh**, **ʾAdam**, **ʾadamah**, **YHWH ʾElohim**, **ʾish** et **ʾishshah**, **ḥattaʾt**, **mabbul**, **nefilim**, **berith**, **kohen**, **ʾEl ʿElyon**, **ʾemunah**, **tsedaqah**, **malʾakh**, **ʾEl Roʾï**, **ʾEl Shaddai**, **milah**, **mishpat**.
 - *Le témoin.* Le *Westminster Leningrad Codex*, transcription du codex de Leningrad, avec la morphologie de l'*OSHB*.
 - *Une convergence.* John H. Walton, *The Lost World of Genesis One* : le cosmos comme Temple, et la création comme assignation de fonctions.
-- *Les livres qui le relèvent.* *Yovelim* (n° 06), *Toledot Adam ve-Chavah* (n° 36), *Sefar Gibbaraya* (n° 37), 1 *Ḥanokh* (n° 38), *Ḥazon Avraham* (n° 39).
+- *Les livres qui le relèvent.* *Yovelim* (n° 06), *Toledot Adam ve-Chavah* (n° 36), *Sefar Gibbaraya* (n° 37), *Ḥanokh* (n° 38), *Ḥazon Avraham* (n° 39).
 
 ---
 

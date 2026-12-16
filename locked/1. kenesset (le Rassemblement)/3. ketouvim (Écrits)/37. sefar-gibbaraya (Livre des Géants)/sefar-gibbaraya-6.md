@@ -33,7 +33,7 @@
 ### Parallèles bibliques éventuels
 
 - *Genèse* 5:24 : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] marche avec **ʾElohim** (*ʾelohim* / אֱלֹהִים).
-- 1 *==Ḥanokh==* 12-16 : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] envoyé vers les **ʿirin**.
+- *==Ḥanokh==* 12-16 : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] envoyé vers les **ʿirin**.
 - *Daniel* 2 : le songe requiert révélation.
 
 ---

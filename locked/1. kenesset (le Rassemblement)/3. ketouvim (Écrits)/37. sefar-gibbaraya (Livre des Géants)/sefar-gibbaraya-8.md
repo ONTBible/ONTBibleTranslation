@@ -17,13 +17,13 @@
 
 ¹⁴ Ils voulaient des jours, mais les jours n'étaient plus donnés *[==donnés== : les jours d'un vivant ne lui appartiennent pas, ils lui sont comptés — c'est la logique de *Genèse* 6:3, où une limite est posée sur la durée de l'**ʾAdam**. Demander des jours, c'est demander qu'on rouvre une allocation ; ==et l'on ne rouvre pas ce qu'on n'a pas fixé soi-même==]*. ¹⁵ Ils voulaient un **shem**, mais leur **shem** devenait signe de jugement *[un **shem** ne se garde pas tout seul : il dure ==parce que quelqu'un le répète==. C'est pour cela qu'on dresse des stèles et qu'on tient des listes de rois — pour que le nom soit encore prononcé quand la bouche qui le portait ne le pourra plus. Celui des **gibbarayaʾ** sera prononcé, et longtemps ; mais ==comme l'exemple de ce qu'il ne faut pas devenir==. Le nom tient, et il tient contre son porteur]*. ¹⁶ Ils voulaient que leurs fils demeurent, mais leurs fils étaient eux-mêmes la preuve que la limite avait été rompue *[==un fils est normalement ce qui continue un nom==, et c'est la seule survie que ce monde connaisse : on demeure dans celui qui porte après soi. Ici la ligne se retourne. Le fils n'atteste plus le père, ==il l'accuse== — son existence même est la trace du franchissement. Il n'y a pas moyen de garder l'un sans l'autre, et c'est pourquoi la demande ne pouvait pas aboutir]*.
 
-¹⁷ Alors l'assemblée des **gibbarayaʾ** connut sa fin avant que les eaux ne viennent *[==avant==, et ce seul mot ordonne le livre. Ce qui vient par l'eau au chapitre suivant ==n'ajoute rien à la sentence==, il l'exécute. Entre le décret et les eaux s'ouvre donc un intervalle, et le corpus ne dit pas ce qui s'y passe : combien de temps ils vivent encore en le sachant, ni ce qu'ils en font. ==Le silence est laissé==]*. ¹⁸ La mort de leur **nefesh** fut annoncée dans la vision ; la chute de leur chair fut préparée dans le décret *[le **nefesh** ==annoncé== dans la vision, la chair ==préparée== dans le décret, les esprits ==gardés== pour les jours d'après : les trois ne finissent pas ensemble, ==et le troisième ne finit pas du tout==. Ce dernier point est ==une expansion de l'ONT==, appuyée sur 1 *==Ḥanokh==* 15-16 et signalée comme telle dans les notes du chapitre]* ; l'errance de leurs esprits *[souffles issus d'une naissance hors ordre, sans lieu stable parmi les morts ni parmi les vivants]* fut gardée pour les jours d'après.
+¹⁷ Alors l'assemblée des **gibbarayaʾ** connut sa fin avant que les eaux ne viennent *[==avant==, et ce seul mot ordonne le livre. Ce qui vient par l'eau au chapitre suivant ==n'ajoute rien à la sentence==, il l'exécute. Entre le décret et les eaux s'ouvre donc un intervalle, et le corpus ne dit pas ce qui s'y passe : combien de temps ils vivent encore en le sachant, ni ce qu'ils en font. ==Le silence est laissé==]*. ¹⁸ La mort de leur **nefesh** fut annoncée dans la vision ; la chute de leur chair fut préparée dans le décret *[le **nefesh** ==annoncé== dans la vision, la chair ==préparée== dans le décret, les esprits ==gardés== pour les jours d'après : les trois ne finissent pas ensemble, ==et le troisième ne finit pas du tout==. Ce dernier point est ==une expansion de l'ONT==, appuyée sur *==Ḥanokh==* 15-16 et signalée comme telle dans les notes du chapitre]* ; l'errance de leurs esprits *[souffles issus d'une naissance hors ordre, sans lieu stable parmi les morts ni parmi les vivants]* fut gardée pour les jours d'après.
 
 ### Notes philologiques
 
 - Le retour de [[Mahaway]] est reconstruit à partir du motif attesté du **malʾakh** envoyé.
 - Le contenu sur les accusateurs célestes reprend 4Q531 fragment 17.
-- Les esprits errants relèvent surtout de 1 *==Ḥanokh==* 15-16 et sont donc signalés comme expansion.
+- Les esprits errants relèvent surtout de *==Ḥanokh==* 15-16 et sont donc signalés comme expansion.
 - Le vocabulaire du décret (*din*) reprend la logique judiciaire des fragments ; le corps du texte n'en donne pas une restitution diplomatique.
 
 ### Notes ontologiques
@@ -35,7 +35,7 @@
 ### Parallèles bibliques éventuels
 
 - *Daniel* 5 : le puissant troublé par l'écriture.
-- 1 *==Ḥanokh==* 13-14 : demande d'intercession des **ʿirin**.
+- *==Ḥanokh==* 13-14 : demande d'intercession des **ʿirin**.
 - *Genèse* 6:3 : limite imposée aux jours de l'**ʾAdam**.
 
 ---

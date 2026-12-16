@@ -52,7 +52,7 @@ Le corpus lui donne donc trois fonctions d'un seul tenant : ==scribe du domaine 
 
 Sa stature va plus loin que ses actes, et c'est un point d'ontologie plutôt que d'histoire.
 
-Tout un courant du Second Temple s'écrit ==sous son nom== — le cycle de 1 *Ḥanokh*, dont le *Sefar Gibbaraya* présuppose le récit des **ʿirin** et le déploie. Le §4.15 nomme ce régime : *auteur qui restitue*. Le nom ne désigne pas la main qui a tenu le calame ; il déclare ==à qui la vérité appartient==.
+Tout un courant du Second Temple s'écrit ==sous son nom== — le cycle de *Ḥanokh*, dont le *Sefar Gibbaraya* présuppose le récit des **ʿirin** et le déploie. Le §4.15 nomme ce régime : *auteur qui restitue*. Le nom ne désigne pas la main qui a tenu le calame ; il déclare ==à qui la vérité appartient==.
 
 Ce n'est donc pas une fraude, et il faut le dire clairement pour ne pas lire ces livres avec nos catégories. Écrire sous le **shem** de ==Ḥanokh==, c'est affirmer que ce qu'on transmet relève du savoir de celui qui cheminait avec **ʾElohim** — ==le témoin des choses cachées==, et le seul de l'ère d'avant le **mabbul** à avoir traversé sans mourir.
 
