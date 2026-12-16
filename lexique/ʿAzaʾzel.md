@@ -33,4 +33,4 @@ Où le **shem** revient : *Vayiqra* 16, le bouc envoyé au désert.
 5799 · עֲזָאזֵל
 
 Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Vayiqra 16:8*.
+retrouvé à *Lévitique* 16:8.

@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*E-li-ya-HOU* — quatre syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*ʾE-li-YA-hou* — quatre syllabes, accent sur ==l'avant-dernière==, comme dans tous les noms en *-yahu* : c'est l'une des exceptions que le §2.12 annonce. Les accents du témoin le portent sur *ya*.
 
 Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==.
 

@@ -433,7 +433,7 @@ Le réglage *Chapitre* / *Parashah* de l'app et du site n'est donc pas une préf
   ==cela reste vrai après qu'on l'a vu==. La forme minuscule vaut pour le concept
   partout ailleurs.
 - `**maqom**` / `**Maqom**` / `**ha-Maqom**` — intraduisible : ==le lieu où une chose tient debout== (מָקוֹם). De *qum* (קוּם) — se lever, prendre position ; c'est la racine du relèvement. Non « lieu » au sens d'un emplacement, ni *topos* au sens grec d'un contenant ==indifférent à ce qu'il contient== : le **maqom** est ==actif==, il maintient debout ce qui s'y trouve. Composé `**ha-Maqom**` — ==le Lieu== —, titre divin : **YHWH** est le **maqom** du monde, et le monde n'est pas son **maqom**.
-- `**ḥozeh**` / `**Ḥozeh**` — intraduisible : ==celui qui contemple ce qui reste voilé== (חֹזֶה). De *ḥazah* (חָזָה) — contempler, percevoir dans la vision. ==Distinct du **roʾeh**==, le voyant, et c'est toute la question. La Septante les fond à moitié — elle garde souvent un mot de regard, *blepôn* ou *horôn* —, et le grec de la *Berit Hadashah* n'a plus que *prophêtês*, effaçant ==la gradation de profondeur== dans l'accès visionnaire. Le **roʾeh** voit ; le **ḥozeh** ==pénètre==. Écrire « hozeh » effacerait le point que le §2.9 met sous le het.
+- `**ḥozeh**` / `**Ḥozeh**` — intraduisible : ==celui qui contemple ce qui reste voilé== (חֹזֶה). De *ḥazah* (חָזָה) — contempler, percevoir dans la vision. ==Distinct du **roʾeh**==, le voyant, et c'est toute la question. La Septante les fond à moitié — elle garde souvent un mot de regard, *blepôn* ou *horôn* —, et le grec de la *Berit Hadashah* n'a plus que *profêtês*, effaçant ==la gradation de profondeur== dans l'accès visionnaire. Le **roʾeh** voit ; le **ḥozeh** ==pénètre==. Écrire « hozeh » effacerait le point que le §2.9 met sous le het.
 - `**roʾeh**` / `**Roʾeh**` — intraduisible : ==celui qui voit== (רֹאֶה), le titre du voyant. Participe de *raʾah* (רָאָה) — voir —, avec l'==alef==. Le témoin le numérote à part, `7203 a`, et ses cinq emplois sont tous en *1 Shemuel* 9 : on va le trouver chez lui, les filles du puits savent où il est, et il se présente — *ʾanokhi ha-roʾeh*. Le narrateur s'arrête même pour prévenir que ==celui qu'on appelle aujourd'hui **naviʾ** s'appelait autrefois **roʾeh**== (9:9). Non « voyant » au sens de la voyance : le **roʾeh** ne devine pas, il voit ce que **YHWH** lui montre. Il se tient ==du côté de la vision==, avec le **ḥozeh**, qui pénètre ce qui reste voilé.
 - `**roʿeh**` / `**Roʿeh**` / `**roʿim**` — intraduisible : ==celui qui conduit le troupeau== (רֹעֶה), le berger. Participe de *raʿah* (רָעָה) — paître —, avec l'==ayin==. Le témoin le range sous `7462 b`, qui compte ==91 emplois== comme titre ou nom. C'est le métier de Hevel (*Genèse* 4:2), le titre que les rois du Proche-Orient se donnaient, et celui que **YHWH** prend pour lui (*Tehilim* 23:1). Non « pasteur », qui en a fait une charge d'Église. Une des ==cinq dimensions du **naviʾ**==, avec le **shaliaḥ**, le **ḥozeh**, le **mevasser** et le **moreh**.
   ==Cette puce faisait des deux mots un seul== — *« deux verbes que l'hébreu écrit pareil »*. C'était faux : רֹאֶה porte un ==alef==, רֹעֶה un ==ayin==, et le témoin les numérote à part. La phrase venait d'une réponse transcrite, non des notes de l'auteur, qui séparaient déjà le berger du voyant ; et la passe des demi-anneaux du 8 septembre 2026 avait donné au voyant l'ayin du berger. ==Le profil de [[Haran]] et [[Ḥaran]]==. Décision de l'auteur du 16 décembre 2026 : deux intraduisibles, deux fiches.
@@ -1340,6 +1340,22 @@ numérotation propre à confondre.
 Le jour où l'un d'eux sera traduit, il faudra ==une marque explicite== pour ses
 renvois internes — la forme `Daniel 7, v.1` du §2.6, ou la forme double. C'est
 écrit ici pour qu'on le sache ==avant== d'écrire le livre, et non après.
+
+**Quand l'hébreu et les Bibles françaises ne numérotent pas pareil —
+décision de l'auteur du 16 décembre 2026.** Dans une trentaine de chapitres,
+les versets ne portent pas le même numéro dans le texte hébreu et dans les
+Bibles françaises : *Genèse* 32:29 de l'hébreu est 32:28 chez Segond, *Osée*
+2:18 est 2:16, *Joël* 3:1 est 2:28, *Malachie* 3:22 est 4:4. ==La numérotation
+de l'hébreu vient d'abord, celle des Bibles françaises suit entre
+parenthèses== :
+
+    Genèse 32:29 (32:28)
+    Osée 2:18 (2:16)
+
+C'est la numérotation du témoin (`sources/he-wlc/`), donc celle où le lecteur
+de l'app et du site retrouve le verset hébreu ; la parenthèse garde le pont
+vers sa Bible. Quand les deux numérotations coïncident, une seule s'écrit.
+Relevé en écrivant les fiches de noms des Lettres, où trois usages coexistaient.
 
 **Une réserve, pour ne pas la découvrir trop tard.** Certains noms français
 portent des catégories que l'ONT ==refuse explicitement== : « Apocalypse » est le

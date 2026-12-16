@@ -910,7 +910,7 @@ l'histoire des décisions restent écrits avec la graphie du jour. Le privé
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (44c489b)
 
 **Pourquoi.** #227 a ajouté à `context/renommages-de-la-graphie.json` une
 paire par fiche renommée. Neuf visent une fiche que le pipeline n'émet pas
@@ -921,4 +921,26 @@ plus : elles ne redirigeaient rien.
 **Ce que ça engage.** 168 paires → 159, toutes vers l'un des 379 lemmes
 servis (mesuré sur une construction de 1e0fd06). Débloque le redéploiement
 du site (sa PR #305).
+
+## #233 · La numérotation de l'hébreu d'abord, et cinq corrections relevées par les fiches
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** En écrivant les fiches de noms des Lettres, onze sous-agents ont
+cité des versets dont la numérotation diffère entre l'hébreu et les Bibles
+françaises, de trois façons différentes. L'auteur a tranché au sélecteur :
+==la numérotation de l'hébreu d'abord, la française entre parenthèses==. Le
+§2.6 la dit désormais.
+
+**Et cinq défauts du public qu'ils ont relevés en passant** :
+- `ʾEliyyahu.md` mettait l'accent sur la dernière syllabe ; le témoin le porte
+  sur *ya* (28 occurrences sur 28 en *1 Rois*) ;
+- `ʿAzaʾzel.md` et `Rafaʾel.md` écrivaient un nom hébreu de livre devant un
+  numéro (§2.6) ;
+- le §2.5 écrivait *prophêtês*, quand le §2.1 rend φ par `f` ;
+- *Efrayim*, deux fois, sans son alef (`ʾAdmah.md`, *Bereshit* 10).
+
+**Ce que ça engage.** Rien chez les voisins : aucune clé ne change.
 
