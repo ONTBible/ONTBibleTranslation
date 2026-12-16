@@ -97,7 +97,7 @@ Le corpus est structuré en quatre catégories fonctionnelles. Ce ne sont pas de
 
 | Mode | Corpus *Berit Hadashah* | Fonction parallèle |
 |---|---|---|
-| **Besorot** (la Fondation — Évangiles) | **Besorot** (בְּשׂוֹרוֹת) — *besorah* : annonce royale d'un acte accompli. Subdivisées en *Eduyot* (*Marqus*, *Matityahu*, *Luqas* — trois témoins au sens de *Deutéronome* 19:15) et *Bereshit ha-Yohanan* (séparée — *besorah* cosmique-inaugurale, écho de *Bereshit* 1) | Institue qui est Yeshua — fondation cosmique, *davar* inaugurale |
+| **Besorot** (la Fondation — Évangiles) | **Besorot** (בְּשׂוֹרוֹת) — *besorah* : annonce royale d'un acte accompli. Subdivisées en *Eduyot* (*Marqus*, *Matityahu*, *Luqas* — trois témoins au sens de *Deutéronome* 19:15) et *Bereshit ha-Yohanan* (séparée — *besorah* cosmique-inaugurale, écho de *Bereshit* 1) | Institue qui est Yeshuaʿ — fondation cosmique, *davar* inaugurale |
 | **Neviʾim** | **Igerot** (אִגְּרוֹת) — lettres adressées, *devarim* fonctionnels | Confrontation covenantale depuis la position du *mishpat* — lecture de l'alignement/désalignement des communautés dans la *berith* |
 | **Ketouvim** | **Gevurot ha-Neviʾim** (גְּבוּרוֹת הַנְּבִיאִים) — les *gevurot* de **YHWH** accomplies *à travers* ses *neviʾim* | Chronique narrative des actes de puissance de **YHWH** dans l'histoire — mode expérientiel et testimonial |
 | **Nistarot** | **Maḥazeh Yohanan** (מַחֲזֵה יוֹחָנָן) — même terme qu'en *Genèse* 15:1, dans la lignée de Yehezqel, Daniel et Ḥanokh | Traversée architecturale — les structures invisibles derrière l'histoire, le cosmos racheté |
@@ -1456,6 +1456,12 @@ Le vault marquait l'alef muet une fois sur deux (*vayarʾ* oui, *reshit* non) ; 
 n'est plus un choix au cas par cas. L'ayin s'entend (§2.12) et distingue des mots
 — *ʿed* le témoin, *ʾed* la vapeur de *Bereshit* 2:6 ; l'alef ne s'entend
 presque pas en tête, mais il dit quelle lettre est là.
+
+==*Yeshuaʿ* suit la règle==, décision de l'auteur du 16 décembre 2026, le
+soir : *« Yeshuaʿ partout »*. יֵשׁוּעַ finit par un ayin, comme *Yehoshuaʿ*, dont
+il est la forme courte. Le grec, qui n'a pas de gutturale, l'a perdu
+(*Iêsous*), et le vault écrivait encore *Yeshua* : dix emplois dans le vault
+public, et plus de cinq cents dans l'atelier.
 
 **4. Les préfixes inséparables prennent un trait d'union** : *be-*/*ba-*, *ke-*/*ka-*, *le-*/*la-*, *mi-*/*me-*, *we-*/*wa-*/*u-*,
 *ha-*, *she-*, devant un mot qu'on trouve seul au dictionnaire — *ha-shamayim*,

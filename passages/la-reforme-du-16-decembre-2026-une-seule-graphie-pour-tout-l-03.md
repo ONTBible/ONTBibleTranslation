@@ -1,6 +1,10 @@
 # La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 3. Empreinte de la section : `9fed12da3a853557`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 3. Empreinte de la section : `fc38f308eff19b00`. Régénérer : `python3 knowledge/decouper.py`.*
+
+**4. Les préfixes inséparables prennent un trait d'union** : *be-*/*ba-*, *ke-*/*ka-*, *le-*/*la-*, *mi-*/*me-*, *we-*/*wa-*/*u-*,
+*ha-*, *she-*, devant un mot qu'on trouve seul au dictionnaire — *ha-shamayim*,
+*be-reʾshit*, *wa-yoʾmer*, *mi-pi*, *u-khe-ʿetsem*. Trois précisions :
 
 - ==une préposition qui porte un suffixe reste d'un bloc== — *lakhem*, *bo*,
   *mimmenni* — et de même ==une préposition composée que le dictionnaire donne
@@ -39,8 +43,3 @@ la dernière étape du chantier.
 `sources/`. Les archives des paroles de l'auteur — `sessions/`,
 `restranscriptions/`. Et les journaux, qui citent les formes de leur temps : une
 entrée du 8 septembre qui écrit `Chanokh` dit ce qui était vrai ce jour-là.
-
-**Comment elle s'applique.** En cinq étapes, chacune sa pull request, mesurée
-avec le vrai pipeline ; le plan est dans `context/chantier-de-la-graphie.md`.
-==Aucune forme n'est devinée== : chaque `v` et chaque `ch` est confronté à la
-lettre hébraïque qu'il rend, et ce qui ne s'aligne pas est relu, non converti.

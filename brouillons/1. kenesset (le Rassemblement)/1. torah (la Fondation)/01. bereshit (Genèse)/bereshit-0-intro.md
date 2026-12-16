@@ -113,7 +113,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 *Ces lectures viennent après, et c'est ici qu'elles ont leur place* — non dans le corps, où *Bereshit* parle à ses premiers lecteurs.
 
 - *Bereshit ha-Yohanan* (n° 47) porte son nom ONT pour une raison : la *besorah* de Yohanan s'ouvre sur le premier mot de ce livre. Comment y lire ce qui suit — le *Logos* comme le **Davar** de *Bereshit* 1 — est une décision réservée, qui se prendra à son lieu.
-- *Matityahu* (n° 45) s'ouvre sur « *le livre des engendrements de Yeshua* » : la formule de *Genèse* 5:1, telle que la Septante l'avait mise en grec. *Luqas* (n° 46) fait remonter la sienne jusqu'à l'**ʾAdam**, « fils d'**ʾElohim** ».
+- *Matityahu* (n° 45) s'ouvre sur « *le livre des engendrements de Yeshuaʿ* » : la formule de *Genèse* 5:1, telle que la Septante l'avait mise en grec. *Luqas* (n° 46) fait remonter la sienne jusqu'à l'**ʾAdam**, « fils d'**ʾElohim** ».
 - *El ha-Romiyim* (n° 49), *El ha-Galatiyim* (n° 52) et *Igeret Yaʿaqov* (n° 59) citent *Genèse* 15:6 : l'**ʾemunah** d'ʾAvram comptée en **tsedaqah**. Et Shaul lit l'**ʾAdam** comme la figure de celui qui devait venir (*El ha-Romiyim* 5) : c'est la lecture rétrospective par excellence, et c'est pourquoi elle reste ici.
 - *Igeret ha-Ivrim* (n° 61) bâtit un chapitre sur [[Malki-tsedeq]], et en fait défiler un autre de témoins de l'**ʾemunah** : Hevel, Ḥanokh, Noaḥ, ʾAvraham, Sarah, Yitsḥaq, Yaʿaqov, Yosef.
 - *Igeret Kefa* (n° 60 et 68) et *Igeret Yehudah* (n° 69) rappellent Noaḥ, [[Sedom]] et [[ʿAmorah]] ; Yehudah cite Ḥanokh nommément.

@@ -235,7 +235,7 @@ Les 16 événements du récit passés au filtre. `[G]` grec, `[L]` latin, `[2]` 
 
 ## Ré-audit des coupes par la Berit Hadashah
 
-**Principe.** Les *shaliachim* de Yeshua vivaient dans un monde où ces textes anciens étaient des **sources**. Là où la *Berit Hadashah* reprend un motif adamique, elle le **corrobore** comme réel recouvré — au même titre qu'un témoin de la Kenesset. On relit donc chaque coupe : ai-je écarté un réel ? (Précédent : *ha-satan* déguisé en lumière, corroboré par 2 Co 11:14.)
+**Principe.** Les *shaliachim* de Yeshuaʿ vivaient dans un monde où ces textes anciens étaient des **sources**. Là où la *Berit Hadashah* reprend un motif adamique, elle le **corrobore** comme réel recouvré — au même titre qu'un témoin de la Kenesset. On relit donc chaque coupe : ai-je écarté un réel ? (Précédent : *ha-satan* déguisé en lumière, corroboré par 2 Co 11:14.)
 
 | Coupe | Corroboration BH / Kenesset | Verdict révisé |
 |---|---|---|
