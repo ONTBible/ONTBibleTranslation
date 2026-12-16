@@ -257,6 +257,26 @@ projet : elle relève de l'auteur, non d'une session.
 
 ==Une limite mesurée et déclarée vaut mieux qu'un témoin retouché.==
 
+## `he-wlc/scribal-breaks.json` — les blancs du scribe
+
+Le scribe ouvrait une section en laissant un blanc : une *petuḥah* (פ), où la
+ligne s'arrête et le texte reprend à la ligne suivante, ou une *setumah* (ס),
+un espace au milieu de la ligne. C'est la division native du texte, celle qui
+donne son nom à la **parashah** (§2.3 du `CLAUDE.md`).
+
+morphhb les porte (`<seg type="x-pe">`, `<seg type="x-samekh">`), mais
+l'importeur du témoin ne garde que les mots et les notes, et les jetait.
+`scripts/import-scribal-breaks.py` les relève **au même commit amont** que le
+témoin (il refuse un clone qui n'y est pas) : 1 181 *petuḥot* et 1 981
+*setumot*, dont 90 tombent au milieu d'un verset (Gn 35:22, par exemple).
+C'est pourquoi la position se donne en mots (`words_before`, `verse_words`).
+
+==Les fichiers du témoin ne bougent pas.== Le manifeste ne déclare pas ce
+fichier, donc `sources.rs` ne l'émet pas : comme le pont, c'est un outil de
+travail. Il sert le découpage de la lecture en paragraphes, décision de
+l'auteur du 16 décembre 2026 : les blancs du scribe, plus des paragraphes de
+sens à l'intérieur des blocs trop longs.
+
 ## `pont-septante/` — un outil de travail, jamais un témoin
 
 Décision de l'auteur du 9 septembre 2026 : **le pont n'est pas déclaré au
