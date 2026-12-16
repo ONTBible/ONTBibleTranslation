@@ -26,13 +26,13 @@ Ce qu'il faut en savoir tient en un fait : ==il n'a pas de genre==. Le témoin l
 
 *Bereshit* 23 ouvre sur la vie de [[Sarah]]. Le français dit : cent vingt-sept ans. L'hébreu dit :
 
-> « *==meʾah== shanah we-==ʿesrim== shanah we-==sheḇaʿ== shanim* »
+> « *==meʾah== shanah we-==ʿesrim== shanah we-==shevaʿ== shanim* »
 
 Cent ans, et vingt ans, et sept ans. ==Le mot « ans » revient trois fois==, une fois par nombre, et le total n'est écrit nulle part. Le corpus donne ==les pièces==, et laisse la somme à qui compte — ce qui est la règle des généalogies de *Bereshit* (§4.1).
 
 ## Ce que cent pèse dans un récit
 
-Il n'est pas toujours une quantité. [[ʾAḇraham]] tombe sur sa face et rit, et ce qu'il se formule est ceci :
+Il n'est pas toujours une quantité. [[ʾAvraham]] tombe sur sa face et rit, et ce qu'il se formule est ceci :
 
 > « *à un fils de ==meʾah== shanah, un enfant naîtra-t-il ?* »
 

@@ -24,9 +24,9 @@ Il meurt ==avant son père==, à [[ʾUr Kasdim]], dans le pays de sa naissance.
 
 Il faut se tenir là pour comprendre ce que la phrase pèse. Dans ce monde, un **ʾish** ne se continue pas par sa mémoire : il se continue par sa maison. Un fils enterre son père, reprend son nom, ses bêtes, son sol, et la lignée avance d'un cran. Depuis *Bereshit* 5, la généalogie ne fait pas autre chose : X vécut, engendra, mourut — ==toujours dans cet ordre==, et jamais une fois autrement, pendant vingt générations.
 
-Haran est ==le premier du corpus à casser cet ordre==. *ʿal-penei Teraḥ ʾaḇiw* : en présence de son père, ou devant lui — l'hébreu laisse les deux lectures, et les deux disent la même chose. Le vieil homme est là, debout, et c'est lui qui reste.
+Haran est ==le premier du corpus à casser cet ordre==. *ʿal-penei Teraḥ ʾaviw* : en présence de son père, ou devant lui — l'hébreu laisse les deux lectures, et les deux disent la même chose. Le vieil homme est là, debout, et c'est lui qui reste.
 
-Le récit ne dit pas de quoi il meurt. Il dit ==où== : *be-erets moladeto*, dans le pays de sa naissance. Et c'est le mot même que **YHWH** emploiera au premier verset de *Bereshit* 12 pour ordonner à son frère d'en sortir — *mi-moladetekha*, « de ta terre natale ». ==Ce dont [[ʾAḇraham]] devra sortir est ce dans quoi son frère est mort.==
+Le récit ne dit pas de quoi il meurt. Il dit ==où== : *be-erets moladeto*, dans le pays de sa naissance. Et c'est le mot même que **YHWH** emploiera au premier verset de *Bereshit* 12 pour ordonner à son frère d'en sortir — *mi-moladetekha*, « de ta terre natale ». ==Ce dont [[ʾAvraham]] devra sortir est ce dans quoi son frère est mort.==
 
 ## Ce qu'il laisse
 
@@ -42,7 +42,7 @@ Haran ne subsiste donc pas par un nom, mais ==par ce que ses enfants deviennent=
 
 ## Ailleurs dans le corpus
 
-Le *Ḥazon Avraham* le fait paraître vivant, dans l'atelier de [[Teraḥ]] : c'est ==son frère==, celui dont l'**ʾelohim** d'or, [[Zucheus]], a plus de **kaḇod** que celui de l'enfant. Le témoin slavon le nomme *Ora* et *Oron*, deux formes du même **shem**, et l'ONT les rend telles quelles en les glosant.
+Le *Ḥazon Avraham* le fait paraître vivant, dans l'atelier de [[Teraḥ]] : c'est ==son frère==, celui dont l'**ʾelohim** d'or, [[Zucheus]], a plus de **kavod** que celui de l'enfant. Le témoin slavon le nomme *Ora* et *Oron*, deux formes du même **shem**, et l'ONT les rend telles quelles en les glosant.
 
 Trois manuscrits tardifs de ce même livre ajoutent qu'il périt dans l'incendie du temple d'idoles. ==Le témoin le plus ancien ne le dit pas==, et l'ONT ne le retient pas : c'est une couche de copiste, venue combler le silence de *Genèse* 11:28. Le motif existe ailleurs — *Jubilés* 12:12-14 le porte, indépendamment —, mais le livre n'est pas encore écrit.
 
@@ -54,7 +54,7 @@ Ce qui reste à venir : *Yovelim* (n° 06), qui raconte le feu. Le jour où ce l
 
 ## Voir aussi
 
-Sa maison : [[Teraḥ]] son père, [[ʾAḇraham]] et [[Naḥor]] ses frères, [[Lot]], [[Milkah]] et [[Yiskah]] ses enfants.
+Sa maison : [[Teraḥ]] son père, [[ʾAvraham]] et [[Naḥor]] ses frères, [[Lot]], [[Milkah]] et [[Yiskah]] ses enfants.
 
 Le lieu de sa mort : [[ʾUr Kasdim]], la ville d'où la maison sort et où lui reste.
 

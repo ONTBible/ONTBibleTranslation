@@ -35,7 +35,7 @@ Une ville n'est donc pas ici un choix, c'est ==une conséquence==. Il y a de l'e
 
 La seconde chose tient à la première, et c'est elle qui fera de ce **shem** un enjeu.
 
-Le [[Yarden]] se traverse — pas partout, à des gués. Et le gué qui compte débouche là. Qui vient de l'orient — du désert, de [[Moʾaḇ]], de tout ce qui est au-delà du fleuve — passe par Yeriḥo ou ne passe pas.
+Le [[Yarden]] se traverse — pas partout, à des gués. Et le gué qui compte débouche là. Qui vient de l'orient — du désert, de [[Moʾav]], de tout ce qui est au-delà du fleuve — passe par Yeriḥo ou ne passe pas.
 
 Elle est donc ==la première ville du pays== au sens strict : la première qu'on rencontre en entrant, et la porte qu'il faut ouvrir avant toutes les autres. Une ville de plaine, basse, gardée par des murs, assise sur son eau.
 

@@ -10,15 +10,15 @@
 
 ## Ce que le corpus en fait
 
-[[ʾAḇraham]] y dresse un **mizbeaḥ** et y ==invoque le **Shem** de **YHWH**==, entre Bet-ʾEl et [[ʿAi]]. Il y reviendra au retour de [[Mitsrayim]], ==au lieu où sa tente était au commencement==, et il y invoquera de nouveau.
+[[ʾAvraham]] y dresse un **mizbeaḥ** et y ==invoque le **Shem** de **YHWH**==, entre Bet-ʾEl et [[ʿAi]]. Il y reviendra au retour de [[Mitsrayim]], ==au lieu où sa tente était au commencement==, et il y invoquera de nouveau.
 
-Mais le lieu prendra tout son poids une génération plus loin. C'est là que Yaʿaqoḇ, fuyant, dormira la tête sur une pierre et verra ==l'échelle dressée avec les **malʾakhim** qui montent et descendent==. À son réveil il dira : « *combien ce lieu est redoutable — ce n'est autre que la maison d'**ʾElohim**, et c'est la porte des Cieux* ».
+Mais le lieu prendra tout son poids une génération plus loin. C'est là que Yaʿaqov, fuyant, dormira la tête sur une pierre et verra ==l'échelle dressée avec les **malʾakhim** qui montent et descendent==. À son réveil il dira : « *combien ce lieu est redoutable — ce n'est autre que la maison d'**ʾElohim**, et c'est la porte des Cieux* ».
 
-Le **shem** est donc ==donné avant d'être mérité==. [[ʾAḇraham]] passe dans un lieu qui s'appelle déjà la maison d'**ʾElohim** ; son petit-fils découvrira pourquoi.
+Le **shem** est donc ==donné avant d'être mérité==. [[ʾAvraham]] passe dans un lieu qui s'appelle déjà la maison d'**ʾElohim** ; son petit-fils découvrira pourquoi.
 
 ## Voir aussi
 
-Qui y campe : [[ʾAḇraham]], entre Bet-ʾEl et [[ʿAi]] ; puis Yaʿaqoḇ.
+Qui y campe : [[ʾAvraham]], entre Bet-ʾEl et [[ʿAi]] ; puis Yaʿaqov.
 
 Ce que son **shem** touche : la porte des Cieux, et les **malʾakhim** de l'échelle.
 

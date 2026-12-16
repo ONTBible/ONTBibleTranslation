@@ -24,7 +24,7 @@ Sa lignée porte donc ==les grandes puissances de civilisation matérielle== —
 
 Dans la suite du corpus, il devient ==un mouvement== avant d'être un lieu. On *descend* en ==Mitsrayim== — quand la famine presse, quand la terre promise ne nourrit plus.
 
-ʾAḇram y descend et en revient avec des richesses et des servantes, dont [[Hagar]] la Mitsrit. Le corpus relève que ==ce séjour laisse une trace== : elle porte dans son origine la mémoire de cette fissure.
+ʾAvram y descend et en revient avec des richesses et des servantes, dont [[Hagar]] la Mitsrit. Le corpus relève que ==ce séjour laisse une trace== : elle porte dans son origine la mémoire de cette fissure.
 
 Et c'est là que le peuple sera un jour ==affligé== — le même verbe, *anah*, que celui de l'affliction infligée à [[Hagar]]. Le corpus construit l'écho longtemps à l'avance.
 
@@ -32,7 +32,7 @@ Et c'est là que le peuple sera un jour ==affligé== — le même verbe, *anah*,
 
 Sa maison : [[Ḥam]] son père, [[Koush]] son frère, [[Kenaʿan]] son frère.
 
-Ce que son **shem** touche : [[Hagar]] la Mitsrit, la descente d'ʾAḇram, et l'affliction qui répond à l'affliction.
+Ce que son **shem** touche : [[Hagar]] la Mitsrit, la descente d'ʾAvram, et l'affliction qui répond à l'affliction.
 
 Ce qui reste à écrire : le pays traverse *Bereshit* 12, 16, 37-50 et tout *Shemot* ; cette fiche s'enrichira à mesure.
 

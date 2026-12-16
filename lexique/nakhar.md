@@ -18,7 +18,7 @@ Yehudah a laissé un sceau, un cordon et un bâton en gage à une femme qu'il a 
 
 Les frères de Yosef trempent la tunique dans le sang d'un bouc et la portent à leur père. « *Reconnais donc si c'est la tunique de ton fils.* » ==Il reconnaît==, et il déchire ses vêtements.
 
-Et la troisième est la plus terrible, parce que ==celui qui tend l'objet ne sait pas ce qu'il tend==. [[Yaʿaqoḇ]] fouillé par Laḇan lui dit : « *reconnais pour toi ce qui est à toi chez moi, et prends-le* » — puis ajoute que celui chez qui l'on trouvera les dieux ==ne vivra pas==. Il ignore que Rachel les a pris, et qu'elle est assise dessus.
+Et la troisième est la plus terrible, parce que ==celui qui tend l'objet ne sait pas ce qu'il tend==. [[Yaʿaqov]] fouillé par Lavan lui dit : « *reconnais pour toi ce qui est à toi chez moi, et prends-le* » — puis ajoute que celui chez qui l'on trouvera les dieux ==ne vivra pas==. Il ignore que Rachel les a pris, et qu'elle est assise dessus.
 
 ## Ce que le mot fait vraiment
 
@@ -67,4 +67,4 @@ nakhar · hikkir · hakker · hakker naʾ · wa-yakkirem · wa-yitnakker · nokh
 
 ## Voir aussi
 
-La **binah**, qui cartographie du dehors et ne peut pas faire ce que celui-ci fait. La **daʿat**, qui est ce qu'on porte au-dedans et dont **nakhar** est la sortie. Yosef, Yehudah et [[Yaʿaqoḇ]], les trois hommes du *hakker naʾ*.
+La **binah**, qui cartographie du dehors et ne peut pas faire ce que celui-ci fait. La **daʿat**, qui est ce qu'on porte au-dedans et dont **nakhar** est la sortie. Yosef, Yehudah et [[Yaʿaqov]], les trois hommes du *hakker naʾ*.

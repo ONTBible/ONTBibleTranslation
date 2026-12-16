@@ -34,18 +34,18 @@ Relève ses seize emplois de *Genèse* 1-19, et regarde où ils tombent :
     Genèse 6       cinq       le mabbul
     Genèse 9       deux       la promesse de ne plus recommencer
     Genèse 13      un         avant que YHWH ne ruine Sedom
-    Genèse 18      quatre     l'intercession de ʾAḇraham
+    Genèse 18      quatre     l'intercession de ʾAvraham
     Genèse 19      quatre     les deux envoyés dans la ville
 
 ==Deux lieux, et aucun autre.== Les eaux, et [[Sedom]]. Ce verbe n'a pas d'autre emploi dans toute cette étendue : le corpus ne s'en sert pas pour un objet cassé, pour une récolte perdue, pour une ville prise à la guerre. Il le réserve à ==ce qui cesse d'être tenable==.
 
 Et c'est par ce mot que la **Berith** de *Genèse* 9 est formulée : ce qui est promis n'est pas décrit positivement, c'est ==la non-répétition de ce verbe==. « *Loʾ yihyeh ʿod mabbul le-shaḥet ha-ʾarets* ».
 
-## Ce qu'[[ʾAḇraham]] demande
+## Ce qu'[[ʾAvraham]] demande
 
 Les quatre emplois de *Genèse* 18 sont dans sa bouche et dans celle de **YHWH** : *ha-tashḥit* — ==ruineras-tu== ? — puis, trois fois, *loʾ ʾashḥit* — ==je ne ruinerai pas==.
 
-Il faut le remarquer : [[ʾAḇraham]] ==reprend le verbe de son interlocuteur== plutôt que d'en proposer un autre. Il ne plaide pas sur un autre terrain, il ne demande pas de la douceur à la place de la ruine. Il discute ==dans les termes mêmes du **mishpat**==, et sa question porte sur le compte, non sur le principe.
+Il faut le remarquer : [[ʾAvraham]] ==reprend le verbe de son interlocuteur== plutôt que d'en proposer un autre. Il ne plaide pas sur un autre terrain, il ne demande pas de la douceur à la place de la ruine. Il discute ==dans les termes mêmes du **mishpat**==, et sa question porte sur le compte, non sur le principe.
 
 ## Ce sur quoi cette fiche repose
 

@@ -12,7 +12,7 @@
 
 C'est là qu'habite ==Iyov==.
 
-Le livre qui porte son **shem** s'ouvre ainsi : *ʾish hayah ḇe-ʾerets-ʿOuts* — ==un **ʾish** était dans le pays d'ʿOuts==. Sept mots, et tout le livre tient dedans.
+Le livre qui porte son **shem** s'ouvre ainsi : *ʾish hayah ve-ʾerets-ʿOuts* — ==un **ʾish** était dans le pays d'ʿOuts==. Sept mots, et tout le livre tient dedans.
 
 Ce détail géographique n'en est pas un. La question la plus dure du corpus — celle de l'**ʾish** **tsaddiq** qui souffre sans raison, et qui demande des comptes — ==n'est pas posée depuis Israël==. Elle est posée ==depuis l'intérieur du monde sémitique==, depuis un territoire qui tient sa généalogie de [[Shem-fils-de-Noaḥ]] par [[ʾAram]].
 

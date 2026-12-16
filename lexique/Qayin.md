@@ -44,7 +44,7 @@ La suite est ce que le récit a de plus étrange, et il faut la lire sans l'adou
 
 Cet homme sans prise ==bâtit une ville== — la première du monde — et lui donne le **shem** de son fils [[Ḥanokh-fils-de-Qayin|Ḥanokh]], qui veut dire *inauguration*. Celui qui ne peut plus tenir la terre pose ==ce qui ne bouge pas== et l'appelle du nom de la mise en service.
 
-Et sa lignée donne au monde trois choses que le corpus nomme ensemble : la tente et les troupeaux par [[Yaḇal]], la lyre et la flûte par [[Youḇal]], le bronze et le fer par [[Tuḇal-Qayin]] — dont le **shem** porte encore le sien, sept générations plus bas.
+Et sa lignée donne au monde trois choses que le corpus nomme ensemble : la tente et les troupeaux par [[Yaval]], la lyre et la flûte par [[Youval]], le bronze et le fer par [[Tuval-Qayin]] — dont le **shem** porte encore le sien, sept générations plus bas.
 
 Elle s'achève sur [[Lamekh-fils-de-Metoushael|Lamekh]], qui chante avoir tué pour une blessure et se promet soixante-dix-sept fois la protection que **YHWH** avait posée sur son ancêtre.
 
@@ -52,9 +52,9 @@ Le premier obtenu n'a rien gardé, et tout ce que les hommes tiennent vient de s
 
 ## Voir aussi
 
-Sa maison : [[Ḥawwah]] qui le nomme, [[Heḇel]] son frère, [[Ḥanokh-fils-de-Qayin]] son fils, et [[Nod]] où il s'établit.
+Sa maison : [[Ḥawwah]] qui le nomme, [[Hevel]] son frère, [[Ḥanokh-fils-de-Qayin]] son fils, et [[Nod]] où il s'établit.
 
-Ce que sa lignée donne au monde : [[Yaḇal]] et la tente, [[Youḇal]] et la lyre, [[Tuḇal-Qayin]] et le fer — dont le **shem** porte encore le sien sept générations plus bas. Elle s'achève sur [[Lamekh-fils-de-Metoushael]].
+Ce que sa lignée donne au monde : [[Yaval]] et la tente, [[Youval]] et la lyre, [[Tuval-Qayin]] et le fer — dont le **shem** porte encore le sien sept générations plus bas. Elle s'achève sur [[Lamekh-fils-de-Metoushael]].
 
 Ce que son **shem** touche ailleurs : *qanah* revient pour **ʾEl ʿElyon**, *qoneh shamayim wa-ʾarets*, en *Bereshit* 14 — le même verbe, du haut vers le bas.
 

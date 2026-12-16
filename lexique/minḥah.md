@@ -12,9 +12,9 @@ Un petit roi apporte des présents à un roi plus grand. Ce n'est pas un cadeau 
 
 C'est le vocabulaire du ==vassal envers son suzerain==, et il est courant dans tout le Proche-Orient. On envoie une ==minḥah== quand on veut dire qu'on ne conteste pas le rang de l'autre. La refuser, ou refuser de l'apporter, est une déclaration.
 
-Ce qui compte pour lire le corpus, c'est que le mot n'est ==pas encore un terme technique du service==. Quand il paraît pour la première fois, il n'y a ni sanctuaire, ni **kohen**, ni prescription : ce sont deux frères qui apportent chacun quelque chose. ==Qayin== des fruits du sol, ==Heḇel== des premiers-nés de son troupeau.
+Ce qui compte pour lire le corpus, c'est que le mot n'est ==pas encore un terme technique du service==. Quand il paraît pour la première fois, il n'y a ni sanctuaire, ni **kohen**, ni prescription : ce sont deux frères qui apportent chacun quelque chose. ==Qayin== des fruits du sol, ==Hevel== des premiers-nés de son troupeau.
 
-Et le texte dit alors une chose que les traductions rendent d'ordinaire trop vite. Il ne dit pas que l'une des deux ==minḥah== était meilleure. Il dit que **YHWH** ==raʾah== vers ==Heḇel== et vers sa ==minḥah==, et vers ==Qayin== et sa ==minḥah== il ne ==raʾah== pas. Le regard porte ==sur l'homme d'abord==, et sur son geste ensuite. Ce n'est pas une question de produit.
+Et le texte dit alors une chose que les traductions rendent d'ordinaire trop vite. Il ne dit pas que l'une des deux ==minḥah== était meilleure. Il dit que **YHWH** ==raʾah== vers ==Hevel== et vers sa ==minḥah==, et vers ==Qayin== et sa ==minḥah== il ne ==raʾah== pas. Le regard porte ==sur l'homme d'abord==, et sur son geste ensuite. Ce n'est pas une question de produit.
 
 Ce qui suit le confirme : **YHWH** parle à ==Qayin== avant qu'il ait rien fait, et ne discute pas de son offrande. Il lui parle de ce qui est tapi à sa porte, et de ce qu'il a charge de gouverner.
 

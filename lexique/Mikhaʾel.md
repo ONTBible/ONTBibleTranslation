@@ -32,7 +32,7 @@ Les autres envoyés nommés : [[Rafaʾel]], et [[Yahoʾel]] dans le *Ḥazon Avr
 
 Ce qu'il exerce : la fonction de **malʾakh**.
 
-Ceux qui gardent avec lui : les **keruḇim**.
+Ceux qui gardent avec lui : les **keruvim**.
 
 ## Source
 

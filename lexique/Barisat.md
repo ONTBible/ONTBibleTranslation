@@ -40,4 +40,4 @@ Et le passage par le grec a effacé ce qu'on voudrait savoir : cette langue ==n'
 
 ## Voir aussi
 
-[[Merumath]], la pierre dont le nom dit aussi ce qu'elle est. [[Zucheus]] et [[Joavon]], l'or et l'argent contre lesquels on le pèse. [[Teraḥ]] qui le taille, [[ʾAḇraham]] qui le pose devant le feu.
+[[Merumath]], la pierre dont le nom dit aussi ce qu'elle est. [[Zucheus]] et [[Joavon]], l'or et l'argent contre lesquels on le pèse. [[Teraḥ]] qui le taille, [[ʾAvraham]] qui le pose devant le feu.

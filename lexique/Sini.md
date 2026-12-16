@@ -18,7 +18,7 @@ La règle de l'ONT est de ne pas fabriquer une histoire à qui n'en a pas. ==Il 
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père ; ses frères [[Tsidon]], [[Ḥet]], [[Yeḇousi]], [[ʾEmori]], [[Girgashi]], [[Ḥiwwi]], [[ʿArqi]], [[Sini]], [[ʾArwadi]], [[Tsemari]], [[Ḥamati]].
+Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père ; ses frères [[Tsidon]], [[Ḥet]], [[Yevousi]], [[ʾEmori]], [[Girgashi]], [[Ḥiwwi]], [[ʿArqi]], [[Sini]], [[ʾArwadi]], [[Tsemari]], [[Ḥamati]].
 
 ## Source
 

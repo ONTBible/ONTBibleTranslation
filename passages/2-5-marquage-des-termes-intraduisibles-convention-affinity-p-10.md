@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 10. Empreinte de la section : `9c22ee4299f8b034`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 10. Empreinte de la section : `f19768129503fabe`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **La majuscule d'un intraduisible — décision de l'auteur du 16 décembre 2026.**
 Elle tient en une phrase :
@@ -9,22 +9,22 @@ Elle tient en une phrase :
 > d'ʾElohim.==
 
 Ses mots : *« je ne le veux en majuscule quand on parle du ruah de Elohim »* ;
-pour **nefesh** et **neshamah**, « même logique » ; pour **shem**, **kaḇod**,
-**daḇar** et **ḥokhmah**, « pareil pour tout » ; et pour les catégories d'êtres,
+pour **nefesh** et **neshamah**, « même logique » ; pour **shem**, **kavod**,
+**davar** et **ḥokhmah**, « pareil pour tout » ; et pour les catégories d'êtres,
 *« nefilim, kerubim, refaim etc… aucune raison d'être en majuscules »*.
 
 - ==Celui d'ʾElohim prend la majuscule== : sa **Ruaḥ** (*Genèse* 1:2), « ma
   **Ruaḥ** » dans la bouche de **YHWH** (*Genèse* 6:3), **Ruaḥ ha-Qodesh**, son
-  **Shem**, sa **Kaḇod**, son **Daḇar**, sa **Ḥokhmah** quand elle parle
-  (*Proverbes* 8), et de même sa **Ḥesed**, sa **Berith**, son **Leḇ**.
+  **Shem**, sa **Kavod**, son **Davar**, sa **Ḥokhmah** quand elle parle
+  (*Proverbes* 8), et de même sa **Ḥesed**, sa **Berith**, son **Lev**.
 - ==Les noms divins gardent la leur== : **YHWH**, **ʾEl**, **ʾEl ʿElyon**,
   **ʾAdonai**… **ʾElohim** la prend quand il désigne Dieu ; les **ʾelohim** des
   nations restent en minuscule.
 - ==Un lieu la garde== : le **Sheʾol**, *« parce que c'est un lieu, comme un
   pays »*.
 - ==Tout le reste s'écrit en minuscule==, catégories d'êtres comprises :
-  **nefilim**, **keruḇim**, **refaʾim**, **kohen**, **tahor**, **ʿolah**,
-  **ʾishshah**, **ʾish**, le **shem** d'un homme, la **kaḇod** du sol, la
+  **nefilim**, **keruvim**, **refaʾim**, **kohen**, **tahor**, **ʿolah**,
+  **ʾishshah**, **ʾish**, le **shem** d'un homme, la **kavod** du sol, la
   **ruaḥ** qui est le vent ou le souffle d'un vivant.
 - ==Restent à part==, parce qu'ils fonctionnent comme des noms propres :
   **ʾAdam** (décision du 12 septembre 2026), et **Nistarot** quand il nomme le

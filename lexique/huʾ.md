@@ -24,7 +24,7 @@ côte à côte, et l'affirmation naît de leur juxtaposition. Ou bien il met
 *huʾ* entre les deux — et c'est alors ==le pronom qui fait le travail du
 verbe==.
 
-    be-sha-gam huʾ ḇasar         car lui, **basar**
+    be-sha-gam huʾ vasar         car lui, **basar**
     taʾawah huʾ la-ʿeinayim      désirable, lui, pour les yeux
     wehuʾ khohen le-ʾEl ʿElyon  et lui, **kohen** d'**ʾEl ʿElyon**
 
@@ -32,9 +32,9 @@ Le français ne peut écrire ces phrases sans ajouter un verbe. Il faut savoir
 qu'on l'ajoute. ==Dans l'hébreu, l'identité ne se prédique pas : elle se
 pose.==
 
-Cela vaut aussi pour le **Daḇar** le plus lourd de *Bereshit* 6 : quand
+Cela vaut aussi pour le **Davar** le plus lourd de *Bereshit* 6 : quand
 **YHWH** limite les jours de l'humain, la raison tient en trois mots —
-*be-sha-gam huʾ ḇasar*. Pas de verbe, pas de nuance : deux termes appariés par
+*be-sha-gam huʾ vasar*. Pas de verbe, pas de nuance : deux termes appariés par
 un pronom.
 
 ## Le huʾ qui identifie — l'apparat du corpus
@@ -63,12 +63,12 @@ pronom==, il y a trois mille ans.
 
 Deuxième emploi, et il est décisif pour les généalogies.
 
-« *huʾ hayah ʾaḇi* » — « *c'est lui qui fut le père de* ». La formule ne dit pas la
+« *huʾ hayah ʾavi* » — « *c'est lui qui fut le père de* ». La formule ne dit pas la
 naissance : elle dit ==l'inauguration d'une chose durable==.
 
-- Yaḇal — « *huʾ hayah ʾaḇi yosheḇ ʾohel u-miqneh* » : « *le père de ceux qui habitent
+- Yaval — « *huʾ hayah ʾavi yoshev ʾohel u-miqneh* » : « *le père de ceux qui habitent
   sous la tente avec du bétail* ».
-- Youḇal — « *huʾ hayah ʾaḇi kol tofes kinnor we-ʿugaḇ* » : « *le père de tous ceux qui
+- Youval — « *huʾ hayah ʾavi kol tofes kinnor we-ʿugav* » : « *le père de tous ceux qui
   manient la lyre et la flûte* ».
 - [[Nimrod]] — « *huʾ heḥel li-hyot **gibbor** ba-ʾaretz* » : « *c'est lui qui
   ==inaugura== d'être **gibbor** sur la Terre* ».
@@ -77,8 +77,8 @@ Sans le pronom, ces phrases diraient qu'un homme a eu des descendants. Avec
 lui, elles disent que ==quelque chose a commencé à cet endroit== et n'a plus
 cessé. C'est le pronom qui isole la personne et lui épingle le commencement.
 
-Et la fin de *Bereshit* 19 emploie la même formule, deux fois, pour [[Moʾaḇ]] et
-Ben-ʿAmmi : *huʾ ʾaḇi* — jusqu'à ce jour.
+Et la fin de *Bereshit* 19 emploie la même formule, deux fois, pour [[Moʾav]] et
+Ben-ʿAmmi : *huʾ ʾavi* — jusqu'à ce jour.
 
 ## Ce que le scribe écrivait, et ce qu'il faut savoir
 
@@ -120,7 +120,7 @@ trente-huit au masculin, quinze en הִוא et deux en הִיא. Les quatre
 identifications de *Bereshit* 14, les formules de fondation de *Bereshit* 4,
 *Bereshit* 9, *Bereshit* 10 et *Bereshit* 19, les clauses sans verbe de
 *Bereshit* 3, *Bereshit* 6 et *Bereshit* 14. Les quatre fleuves de
-*Bereshit* 2 emploient la même construction identifiante — « *huʾ ha-soḇeḇ* »,
+*Bereshit* 2 emploient la même construction identifiante — « *huʾ ha-sovev* »,
 « *c'est lui qui entoure* ».
 
 ## Formes

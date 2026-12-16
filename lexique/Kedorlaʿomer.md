@@ -14,14 +14,14 @@ Il est ==roi d'[[ʿElam]]==, et le chef réel de la coalition — c'est à lui q
 
 Ce détail chronologique est ce qui rend la guerre lisible. Ce n'est pas une razzia : c'est ==une expédition punitive== contre des vassaux qui ont cessé de payer.
 
-Et le corpus la raconte avec une précision de chancellerie — quatre rois nommés, cinq rois nommés, un itinéraire complet, des peuples frappés au passage. ==C'est le chapitre le plus politique de tout *Bereshit*==, et [[ʾAḇraham]] y entre non comme un patriarche mais comme ==un chef de guerre== qui arme trois cent dix-huit hommes.
+Et le corpus la raconte avec une précision de chancellerie — quatre rois nommés, cinq rois nommés, un itinéraire complet, des peuples frappés au passage. ==C'est le chapitre le plus politique de tout *Bereshit*==, et [[ʾAvraham]] y entre non comme un patriarche mais comme ==un chef de guerre== qui arme trois cent dix-huit hommes.
 
 ## Voir aussi
 
 Les quatre rois de la coalition : [[ʾAmrafel]], [[ʾAryokh]], [[Kedorlaʿomer]], [[Tidʿal]].
-Les cinq rois révoltés : [[Beraʿ]], [[Birshaʿ]], [[Shinʾaḇ]], [[Shemʾeḇer]], et le roi de [[Belaʿ]].
+Les cinq rois révoltés : [[Beraʿ]], [[Birshaʿ]], [[Shinʾav]], [[Shemʾever]], et le roi de [[Belaʿ]].
 
-Ce qu'il domine : [[Sedom]], [[ʿAmorah]], [[ʾAdmah]], [[Tseḇoyim]] et [[Belaʿ]] — les cinq de la vallée de [[Siddim]].
+Ce qu'il domine : [[Sedom]], [[ʿAmorah]], [[ʾAdmah]], [[Tsevoyim]] et [[Belaʿ]] — les cinq de la vallée de [[Siddim]].
 
 ## Source
 

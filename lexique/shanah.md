@@ -49,13 +49,13 @@ céleste — et ==à une classe d'âge==.
 
 Un homme n'a donc pas ses années comme on a un bien. ==Il en relève.== Il est de
 ceux qui en ont cent, comme on est de telle maison, et c'est sur ce chiffre-là
-que le rire d'[[ʾAḇraham]] vient buter.
+que le rire d'[[ʾAvraham]] vient buter.
 
 ## Le nombre dit une durée, pas toujours un compte
 
 Il faut s'y attendre, parce que le corpus le fait sans prévenir.
 
-**YHWH** annonce à [[ʾAḇram]] que sa descendance sera opprimée ==quatre cents
+**YHWH** annonce à [[ʾAvram]] que sa descendance sera opprimée ==quatre cents
 *shanah*== — puis, quelques versets plus loin, qu'ils reviendront ==à la
 quatrième génération==. ==Les deux indications ne se réconcilient pas
 arithmétiquement==, et le corpus ne les réconcilie pas.

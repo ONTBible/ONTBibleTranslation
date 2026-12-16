@@ -20,7 +20,7 @@ Regarde ce que ça implique de la mort. Quand la ==ruaḥ== se retire, ce qui re
 
 Le corpus distingue soigneusement trois mots qu'on confond toujours. La **nefesh** est la vie concrète, celle qui a soif — et les bêtes en ont autant que l'homme. La **neshamah** est le souffle reçu par contact direct, bouche contre narines, et l'**ʾAdam** seul le reçoit. La ==ruaḥ== est ce qui meut, chez l'homme comme dans le monde. Trois mots, trois opérations, aucun n'est « l'âme ».
 
-Et c'est cette même ==Ruaḥ== qui, dans *Ésaïe* 11:2, repose sur le roi promis en portant six capacités — **ḥokhmah**, **binah**, **ʿetsah**, **geḇurah**, **daʿat**, **yirʾah**. Non pas six dons posés côte à côte : ce que fait ==la Ruaḥ ha-Qodesh== quand elle repose sur quelqu'un.
+Et c'est cette même ==Ruaḥ== qui, dans *Ésaïe* 11:2, repose sur le roi promis en portant six capacités — **ḥokhmah**, **binah**, **ʿetsah**, **gevurah**, **daʿat**, **yirʾah**. Non pas six dons posés côte à côte : ce que fait ==la Ruaḥ ha-Qodesh== quand elle repose sur quelqu'un.
 
 ## Formes
 

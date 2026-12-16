@@ -886,3 +886,23 @@ le §2.5 ter.
 après : 2 511 liens morts pour 217 lemmes, puis 2 498 pour 211. Les 211 qui
 restent sont des noms propres sans fiche, l'étape 4 du chantier de la
 graphie. Rien chez les voisins.
+
+## #227 · Écrire le bet sans dagesh « v » et non plus « ḇ »
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Décision de l'auteur du 16 décembre 2026, l'après-midi, prise
+dans la session du site et confirmée au sélecteur du vault : le bet sans dagesh
+s'écrit `v`, comme l'hébreu se prononce aujourd'hui. Le vav s'écrit `w` depuis
+la réforme du matin, donc un `v` est toujours un bet.
+
+**Ce que ça engage.** 3 314 lettres dans 375 fichiers, 63 fiches renommées,
+par `scripts/convert-bet-to-v.py`. Mesuré par deux constructions du corpus :
+379 lemmes avant, 379 après, et chacun retrouve son homologue. La table
+`context/renommages-de-la-graphie.json` passe à 168 paires (cibles finales,
+pas de chaîne) pour les redirections du site. Le texte des journaux et
+l'histoire des décisions restent écrits avec la graphie du jour. Le privé
+(Lettres et fiches de noms) suit à la descente.
+

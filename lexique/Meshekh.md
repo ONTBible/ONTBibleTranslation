@@ -12,7 +12,7 @@ Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allem
 
 (*Meshekh* / מֶשֶׁךְ) désigne ==les peuples du Caucase==, dans les montagnes qui ferment le monde connu au septentrion.
 
-Il paraît presque toujours avec [[Tuḇal]], au point que les deux forment ==un seul bloc== dans le vocabulaire des *Neḇiʾim*.
+Il paraît presque toujours avec [[Tuval]], au point que les deux forment ==un seul bloc== dans le vocabulaire des *Neviʾim*.
 
 ## Le lieu d'où l'on est loin
 
@@ -26,9 +26,9 @@ C'est un des rares cas où un nom de la table des nations sert, dans la poésie,
 
 ## Voir aussi
 
-Sa maison : [[Yafet]] son père ; ses frères [[Gomer]], [[Magog]], [[Madai]], [[Yawan]], [[Tuḇal]], [[Tiras]].
+Sa maison : [[Yafet]] son père ; ses frères [[Gomer]], [[Magog]], [[Madai]], [[Yawan]], [[Tuval]], [[Tiras]].
 
-Son inséparable : [[Tuḇal]].
+Son inséparable : [[Tuval]].
 
 Où le corpus le reprend : *Tehilim* 120, et l'assemblée de Gog en *Yehezqel* 38.
 

@@ -64,7 +64,7 @@ de *loʾ*.
 *Bereshit* 18 est l'endroit où la particule travaille le plus, et où l'on voit
 le mieux ce qu'elle fait.
 
-[[ʾAḇraham]] se tient devant **YHWH** et fait descendre le compte — cinquante,
+[[ʾAvraham]] se tient devant **YHWH** et fait descendre le compte — cinquante,
 quarante-cinq, quarante, trente, vingt, dix. ==À chaque marche, le mot
 revient.==
 
@@ -86,13 +86,13 @@ C'est cela que la particule dit et que le français ne sait pas porter. Non
 Deux combinaisons reviennent, et elles couvrent presque tous les emplois.
 
 ==*hinneh naʾ*== — huit fois. Le doigt qui montre (voir la fiche de *hinneh*),
-puis l'engagement de celui qui le tend. [[Sarai]] à [[ʾAḇram]] :
+puis l'engagement de celui qui le tend. [[Sarai]] à [[ʾAvram]] :
 « *hinneh naʾ ʿatsarani **YHWH** mi-ledet* » — « *voici, **YHWH** m'a retenue
 d'enfanter* ». ==Elle ne rapporte pas un fait==, elle se met dedans, et la
 phrase qui suit est celle qui la fera donner sa **shifḥah**.
 
-==*ʾal naʾ*== — six fois. La défense pressée. [[ʾAḇram]] à [[Lot]], aux points
-d'eau : « *ʾal naʾ tehi meriḇah beini u-ḇeinekha* » — « *qu'il n'y ait pas, je te
+==*ʾal naʾ*== — six fois. La défense pressée. [[ʾAvram]] à [[Lot]], aux points
+d'eau : « *ʾal naʾ tehi merivah beini u-veinekha* » — « *qu'il n'y ait pas, je te
 prie, de contention entre moi et entre toi* ». Suit la raison :
 « *ki ʾanashim ʾaḥim ʾanaḥnu* ».
 

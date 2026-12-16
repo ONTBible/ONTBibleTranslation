@@ -14,7 +14,7 @@ De *naʿam* (*naʿam* / נָעַם) — être agréable, doux. ==La douceur==, a
 
 ## Ce que le texte ne dit pas d'elle
 
-Fille de [[Tsillah]], sœur de [[Tuḇal-Qayin]]. Elle est nommée, et c'est tout.
+Fille de [[Tsillah]], sœur de [[Tuval-Qayin]]. Elle est nommée, et c'est tout.
 
 Aucune fonction ne lui est assignée. Aucun acte ne lui est attribué. Aucune descendance ne part d'elle. Le texte la pose et passe à la ligne suivante.
 
@@ -30,7 +30,7 @@ Le texte le pose et se tait. C'est sa manière, et le silence est ici l'informat
 
 ## Voir aussi
 
-Sa maison : [[Tsillah]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Tuḇal-Qayin]] son frère, [[Yaḇal]] et [[Youḇal]] du premier lit.
+Sa maison : [[Tsillah]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Tuval-Qayin]] son frère, [[Yaval]] et [[Youval]] du premier lit.
 
 Ce que son **shem** touche : celui d'[[ʿAdah]] et celui de [[Tsillah]] — les trois femmes de cette lignée, nommées par ce qu'elles sont.
 

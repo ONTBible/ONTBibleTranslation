@@ -86,7 +86,7 @@ que le français rend par autre chose.
 
 ### Empêcher de
 
-[[Sarai]] à [[ʾAḇram]], *Bereshit* 16 :
+[[Sarai]] à [[ʾAvram]], *Bereshit* 16 :
 
 > « *hinneh naʾ ʿatsarani **YHWH** mi-ledet* »
 

@@ -14,9 +14,9 @@ Notre justice est une ==abstraction== — une idée qu'on peut discuter en soi, 
 
 Le mot va donc rarement seul. Il forme un couple avec **tsedaqah**, et le corpus les tient presque toujours ensemble : la **tsedaqah** est l'ordre juste, le ==mishpat== est le jugement qui le rétablit. L'un est l'état, l'autre l'acte. Séparés, chacun devient une abstraction — exactement ce qui est arrivé en français, où « justice » a fini par recouvrir les deux et n'en dire plus aucun.
 
-De là, le titre le plus lourd du corpus. Quand ==ʾAḇraham== plaide pour ==Sedom== et lance ==le shofet de toute la Terre ne rendrait-il pas le mishpat ?==, il ne demande pas si **YHWH** est un être juste dans l'absolu. Il demande s'il ==rendra la décision==, dans cette affaire-là, sur cette ville-là. La question porte sur un acte, pas sur une qualité — et c'est ce qui la rend possible.
+De là, le titre le plus lourd du corpus. Quand ==ʾAvraham== plaide pour ==Sedom== et lance ==le shofet de toute la Terre ne rendrait-il pas le mishpat ?==, il ne demande pas si **YHWH** est un être juste dans l'absolu. Il demande s'il ==rendra la décision==, dans cette affaire-là, sur cette ville-là. La question porte sur un acte, pas sur une qualité — et c'est ce qui la rend possible.
 
-C'est aussi la fonction du **naḇiʾ**, qu'on prend d'ordinaire pour un annonceur d'avenir : il regarde ce qui est, il lit où l'alliance est tenue ou trahie, et il ==prononce le mishpat== sur ce qu'il voit. Le pluriel **mishpatim** désigne, lui, les décisions déjà rendues et devenues règles — une jurisprudence avant la loi.
+C'est aussi la fonction du **naviʾ**, qu'on prend d'ordinaire pour un annonceur d'avenir : il regarde ce qui est, il lit où l'alliance est tenue ou trahie, et il ==prononce le mishpat== sur ce qu'il voit. Le pluriel **mishpatim** désigne, lui, les décisions déjà rendues et devenues règles — une jurisprudence avant la loi.
 
 ## Source
 

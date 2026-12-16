@@ -16,9 +16,9 @@ C'est là ce que le mot dit, et il ne dit rien de plus. Non pas un rang dans une
 
 Le corpus le met dans toutes les bouches, et jamais dans la même situation.
 
-[[Sarah]] rit en elle-même derrière la tente et formule : « *et mon maître est vieux* » (*Genèse* 18:12). Elle parle d'[[ʾAḇraham]], son **ʾish**, et elle l'appelle *ʾadoni* — dans la phrase la plus intime du chapitre.
+[[Sarah]] rit en elle-même derrière la tente et formule : « *et mon maître est vieux* » (*Genèse* 18:12). Elle parle d'[[ʾAvraham]], son **ʾish**, et elle l'appelle *ʾadoni* — dans la phrase la plus intime du chapitre.
 
-Les fils de [[Ḥet]], à la porte de la ville, disent *ʾadoni* à [[ʾAḇraham]] pour lui vendre un tombeau (*Genèse* 23:6). Ils négocient : le mot ouvre la négociation, il ne la clôt pas.
+Les fils de [[Ḥet]], à la porte de la ville, disent *ʾadoni* à [[ʾAvraham]] pour lui vendre un tombeau (*Genèse* 23:6). Ils négocient : le mot ouvre la négociation, il ne la clôt pas.
 
 Et en [[Mitsrayim]], un homme vendu par ses frères a un *ʾadon* qui l'achète. Jeté en prison, il n'en change pas pour autant : c'est ==son *ʾadon*== qui l'y a mis (*Genèse* 39:20), et les murs ne rompent pas le rapport. L'hébreu écrit là *ʾadonei* — ==un pluriel pour un seul homme== : la forme de déférence ==ne se réserve donc pas au divin==, et il faut le savoir avant de lire la section suivante. Bien plus tard, ces mêmes frères se tiendront devant l'homme qui tient le grain et ne sauront dire que *ʾadoni*, treize fois en un chapitre (*Genèse* 44), ==sans savoir à qui ils le disent==.
 
@@ -44,7 +44,7 @@ Une prudence, parce qu'elle est due : ==les points-voyelles sont tardifs==. Ils 
 
 Il y a un endroit où les trois se touchent, et c'est le chapitre que l'ONT a déjà refusé de résoudre.
 
-En *Genèse* 18:3, [[ʾAḇraham]] voit trois **ʾish** debout près de lui et s'adresse à eux — ou à l'un d'eux, ou à **YHWH** dont la présence vient d'être signalée. Il dit אֲדֹנָי, ==avec les voyelles du titre==. Et le témoin hébreu, lui, range le mot sous ==l'entrée ordinaire==, non sous le titre : il lit « mon maître », adressé à un hôte.
+En *Genèse* 18:3, [[ʾAvraham]] voit trois **ʾish** debout près de lui et s'adresse à eux — ou à l'un d'eux, ou à **YHWH** dont la présence vient d'être signalée. Il dit אֲדֹנָי, ==avec les voyelles du titre==. Et le témoin hébreu, lui, range le mot sous ==l'entrée ordinaire==, non sous le titre : il lit « mon maître », adressé à un hôte.
 
 Un chapitre plus loin, [[Lot]] dit les mêmes consonnes à deux **malʾakhim**, cette fois ==avec le patach== : mes maîtres, au pluriel, et le témoin range aussi sous l'ordinaire. Puis, plus loin dans le même chapitre, il les redit ==avec le qamets== — et le témoin range cette fois sous le titre.
 

@@ -28,11 +28,11 @@ Ce n'est pas une inattention qui se répète huit fois. C'est qu'==il n'y avait 
 
 Et le cas le plus parlant est celui d'un verset qu'on cite toujours du côté de la vertu : « *mieux vaut être bas de **ruaḥ** avec les **ʿanawim** que partager le butin avec les hautains* ». ==Ce verset-là est l'un des huit.== Ses consonnes écrivent *ʿaniyyim*, les courbés par la vie ; c'est la lecture qui dit *ʿanawim*. La phrase qu'on emploie pour opposer l'humilité à la pauvreté est écrite, dans le témoin, ==avec le mot de la pauvreté==.
 
-## Ce que le pluriel devient chez les **neḇiʾim**
+## Ce que le pluriel devient chez les **neviʾim**
 
 À partir de là, le mot cesse d'être une catégorie et devient ==un critère de **mishpat**==. Ce n'est plus le **ʿani** qu'on décrit, c'est ==ce qu'on lui fait== qui mesure un royaume.
 
-Un **naḇiʾ** interpelle des chefs : « *que vous prend-il d'écraser mon peuple et de ==broyer la face des **ʿaniyyim**== ?* » Un autre s'en prend à ceux qui rédigent des décrets iniques ==pour ravir le **mishpat** des **ʿaniyyim** de mon peuple==, et qui font des veuves leur butin. Le grief n'est pas qu'il y ait des courbés : c'est qu'on se serve de leur position ==pour leur retirer le droit qui leur restait==.
+Un **naviʾ** interpelle des chefs : « *que vous prend-il d'écraser mon peuple et de ==broyer la face des **ʿaniyyim**== ?* » Un autre s'en prend à ceux qui rédigent des décrets iniques ==pour ravir le **mishpat** des **ʿaniyyim** de mon peuple==, et qui font des veuves leur butin. Le grief n'est pas qu'il y ait des courbés : c'est qu'on se serve de leur position ==pour leur retirer le droit qui leur restait==.
 
 Et quand le même corpus annonce le roi qui vient, il ne dit pas qu'il sera bon : il dit qu'il jugera avec **tsedeq** et ==tranchera avec droiture pour les **ʿanawim** du pays==.
 

@@ -22,7 +22,7 @@ Ce qui se passe là est un connaître, et c'en est même ==le cas exemplaire== :
 
 ## Ce que ça change à l'arbre
 
-*ʿEtz ha-daʿat toḇ wa-raʿ* — l'arbre du connaître **toḇ** et **raʿ**.
+*ʿEtz ha-daʿat tov wa-raʿ* — l'arbre du connaître **tov** et **raʿ**.
 
 Si *yadaʿ* était « savoir », l'arbre offrirait une information : apprendre ce qui est bon et ce qui est mauvais. Mais alors la faute serait de s'instruire, ce qui n'a aucun sens dans ce corpus.
 

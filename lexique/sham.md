@@ -46,7 +46,7 @@ le lui dirait.
 Voici la seconde raison, et c'est un fait de langue qu'on ne remarque qu'en le
 cherchant.
 
-Le corpus écrit, en *Bereshit* 19 : [[ʾAḇraham]] retourne ==vers le lieu où il
+Le corpus écrit, en *Bereshit* 19 : [[ʾAvraham]] retourne ==vers le lieu où il
 s'était tenu devant la face de **YHWH**==. L'hébreu de cette phrase dit,
 littéralement :
 

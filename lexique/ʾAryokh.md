@@ -21,7 +21,7 @@ C'est ce qui distingue *Bereshit* 14 du reste du cycle : là où les autres chap
 ## Voir aussi
 
 Les quatre rois de la coalition : [[ʾAmrafel]], [[ʾAryokh]], [[Kedorlaʿomer]], [[Tidʿal]].
-Les cinq rois révoltés : [[Beraʿ]], [[Birshaʿ]], [[Shinʾaḇ]], [[Shemʾeḇer]], et le roi de [[Belaʿ]].
+Les cinq rois révoltés : [[Beraʿ]], [[Birshaʿ]], [[Shinʾav]], [[Shemʾever]], et le roi de [[Belaʿ]].
 
 ## Source
 

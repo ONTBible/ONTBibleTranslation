@@ -24,11 +24,11 @@ Et ce qu'il a entendu, c'est ==l'affliction d'une **shifḥah** égyptienne sans
 
 Le **malʾakh** annonce aussi ce qu'il sera : ==un onagre d'homme==, sa main contre tous et la main de tous contre lui, et il demeurera ==en face de tous ses frères==. Le corpus ne le condamne pas — il décrit une liberté rétive, et il la place en face, non à l'écart.
 
-[[ʾAḇraham]] le circoncira à treize ans, dans la même journée que lui-même.
+[[ʾAvraham]] le circoncira à treize ans, dans la même journée que lui-même.
 
 ## Voir aussi
 
-Sa maison : [[Hagar]] sa mère, [[ʾAḇraham]] son père, [[Sarai]] la maîtresse de sa mère, [[Yitsḥaq]] son frère.
+Sa maison : [[Hagar]] sa mère, [[ʾAvraham]] son père, [[Sarai]] la maîtresse de sa mère, [[Yitsḥaq]] son frère.
 
 Où il est nommé : près du puits de [[Beʾer-laḥai-roʾi]], dans le désert de [[Shur]].
 

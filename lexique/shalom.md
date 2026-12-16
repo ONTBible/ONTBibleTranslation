@@ -19,7 +19,7 @@ vers l'avant et avale les nasales ; l'hébreu fait l'inverse des deux.
 Un enfant vient de mourir. Sa mère a fermé la porte de la chambre sur lui, sellé
 une ânesse, et traversé la plaine jusqu'au Karmel.
 
-Le **naḇiʾ** la voit venir de loin. Il envoie son serviteur au-devant, avec trois
+Le **naviʾ** la voit venir de loin. Il envoie son serviteur au-devant, avec trois
 questions :
 
     הֲשָׁלוֹם לָךְ · הֲשָׁלוֹם לְאִישֵׁךְ · הֲשָׁלוֹם לַיָּלֶד
@@ -41,7 +41,7 @@ si le compte est complet.==
 Alors mesure la réponse de la mère. Son fils est mort, et elle dit *« **shalom** »*.
 Elle ne ment pas et ne se console pas : ==elle refuse de déclarer un manque
 qu'elle vient précisément faire combler==. Elle passe devant le serviteur, monte
-jusqu'au **naḇiʾ**, et saisit ses pieds.
+jusqu'au **naviʾ**, et saisit ses pieds.
 
 ## Ce que la racine porte, et que « paix » ne porte pas
 
@@ -73,7 +73,7 @@ avant.
     2 Melakhim  20      1 Shemuel   18      2 Shemuel 16
 
 ==Yirmeyahu est en tête, et ce n'est pas un hasard== : c'est le livre où des
-**neḇiʾim** crient *« **shalom**, **shalom** »* quand il n'y en a pas, et où la
+**neviʾim** crient *« **shalom**, **shalom** »* quand il n'y en a pas, et où la
 question devient de savoir ==qui a le droit de déclarer le compte complet==.
 
 ## Ce que les formes portent

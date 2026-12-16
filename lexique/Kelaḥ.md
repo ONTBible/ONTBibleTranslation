@@ -20,7 +20,7 @@ Elle sera l'une des capitales de l'empire assyrien, avec [[Ninweh]].
 
 ## Voir aussi
 
-Ce qu'elle complète : [[Ninweh]], [[Reḥoḇot-ʿIr]], dans [[ʾAssur]] — fondées par [[Nimrod]].
+Ce qu'elle complète : [[Ninweh]], [[Reḥovot-ʿIr]], dans [[ʾAssur]] — fondées par [[Nimrod]].
 
 ## Source
 

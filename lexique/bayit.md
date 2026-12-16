@@ -34,7 +34,7 @@ toit relèvent du même homme, mangent de la même jarre et répondent ensemble.
 
 Le corpus le pose au moment le plus grave qui soit.
 
-**YHWH** dit à [[Noaḥ]] d'entrer dans l'arche (*teḇah*), « *toi et toute ta maisonnée* » —
+**YHWH** dit à [[Noaḥ]] d'entrer dans l'arche (*tevah*), « *toi et toute ta maisonnée* » —
 *kol-beitekha*. Ce qui monte à bord n'est pas une famille au sens où nous
 l'entendons, avec ses affections et ses souvenirs. C'est ==la totalité de ceux
 qui vivent sous son autorité et dont il répond==. La glose verrouillée du corpus
@@ -46,7 +46,7 @@ structure qui tienne debout toute seule.
 
 ## La maison qui n'a pas de fils
 
-Reprenez la plainte d'[[ʾAḇram]]. Il n'a pas d'enfant, et celui qui héritera est
+Reprenez la plainte d'[[ʾAvram]]. Il n'a pas d'enfant, et celui qui héritera est
 *ben-meshiq beiti* — l'intendant ==de ma maison==. Deux versets plus loin, il le
 nomme autrement encore : *ben-bayit*, ==un fils de maison==.
 

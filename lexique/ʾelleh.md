@@ -21,7 +21,7 @@ Relève les ==treize== endroits où *Bereshit* écrit *toledot*, les engendremen
     veʾelleh toledot benei Noaḥ  les fils de Noaḥ
     ʾelleh toledot Shem         Shem
     veʾelleh toledot Teraḥ     Teraḥ
-    ...                          Yishmaʿeʾl, Yitsḥaq, ʿEsav, Yaʿaqoḇ
+    ...                          Yishmaʿeʾl, Yitsḥaq, ʿEsav, Yaʿaqov
 
 Ce n'est pas un démonstratif qui montre en arrière. ==C'est une charnière qui ouvre.== Il annonce : *ce qui vient est ce qui est sorti de*. Le livre ne se divise pas en chapitres — il se divise ==à chaque fois que ce mot paraît==.
 

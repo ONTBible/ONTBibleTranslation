@@ -10,6 +10,8 @@ fichier porte **le plan** : ce qui se fait, dans quel ordre, et qui le fait.
     préfixes         collés → trait d'union          hashamayim → ha-shamayim
     livres           suivent                          Bereshit → Be-reʾshit
     identifiants     suivent, EN ASCII                bereshit → be-reshit
+    ב sans dagesh    v   →  v           inchangé : décidé `ḇ`, appliqué le matin,
+                                         rendu à `v` l'après-midi (#227)
 
 **Trois couches, et chacune sa contrainte** (règle de l'auteur du 3 décembre,
 confirmée le 16) :

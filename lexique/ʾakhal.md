@@ -43,7 +43,7 @@ Le premier retour vaut d'être noté. *Genèse* 9:4 — la première chose inter
 
 Les deux derniers emplois de cette étendue sont ==des repas partagés==, à deux chapitres d'intervalle.
 
-*Genèse* 18:8 : [[ʾAḇraham]] dresse le beurre, le lait et le veau devant les trois, se tient debout près d'eux sous l'arbre, et *wa-yoʾkhelu* — ==ils mangèrent==.
+*Genèse* 18:8 : [[ʾAvraham]] dresse le beurre, le lait et le veau devant les trois, se tient debout près d'eux sous l'arbre, et *wa-yoʾkhelu* — ==ils mangèrent==.
 
 *Genèse* 19:3 : [[Lot]] presse les deux, leur fait un festin, cuit des pains sans levain, et *wa-yoʾkhelu* — ==ils mangèrent==.
 

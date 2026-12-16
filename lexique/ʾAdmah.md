@@ -12,7 +12,7 @@ De *ʾadamah* (*ʾadamah* / אֲדָמָה) — ==le sol concret==, la glaise cu
 
 Elle appartient aux ==villes de la plaine==, anéanties avec [[Sedom]] et [[ʿAmorah]].
 
-*Deutéronome* 29:22 les nomme ensemble — ==Sedom, ʿAmorah, ʾAdmah et Tseḇoyim== — comme le souvenir de ce qui arrive à une terre : soufre, sel, embrasement, rien qui pousse.
+*Deutéronome* 29:22 les nomme ensemble — ==Sedom, ʿAmorah, ʾAdmah et Tsevoyim== — comme le souvenir de ce qui arrive à une terre : soufre, sel, embrasement, rien qui pousse.
 
 Et *Osée* 11:8 en fait autre chose. **YHWH** y dit : « *comment te livrerais-je, Efrayim ? comment te rendrais-je semblable à ==Adma== ?* » — et son **Naḥam** s'émeut au-dedans de lui.
 
@@ -20,7 +20,7 @@ Une ville dont le nom dit ==le sol== devient donc ==la mesure de ce qu'on ne veu
 
 ## Voir aussi
 
-Ses jumelles : [[Sedom]], [[ʿAmorah]], [[Tseḇoyim]].
+Ses jumelles : [[Sedom]], [[ʿAmorah]], [[Tsevoyim]].
 
 Où le corpus la reprend : *Devarim* 29 et *Hoshea* 11.
 

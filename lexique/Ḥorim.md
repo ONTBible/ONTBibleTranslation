@@ -22,7 +22,7 @@ Ils paraissent une fois, dans la campagne des quatre rois de l'orient, et la men
 
 [[Kedorlaʿomer]] et ses alliés descendent en frappant tout ce qui se trouve sur leur route : les **refaʾim**, les [[Zouzim]], les [[ʾEmim]] — puis les Ḥorim dans leur montagne de [[Seʿir]], jusqu'à [[ʾEl-Paʾran]] aux abords du désert. Quatre peuples anciens, quatre lieux, et pas un mot d'explication.
 
-Le texte ne juge pas cette campagne. Il énumère, et ==l'énumération est elle-même l'information== : elle dit l'étendue de ce que ces rois pouvaient balayer, et donc ce que [[ʾAḇram]] affrontera avec trois cent dix-huit hommes.
+Le texte ne juge pas cette campagne. Il énumère, et ==l'énumération est elle-même l'information== : elle dit l'étendue de ce que ces rois pouvaient balayer, et donc ce que [[ʾAvram]] affrontera avec trois cent dix-huit hommes.
 
 ## Ceux qui étaient là avant
 

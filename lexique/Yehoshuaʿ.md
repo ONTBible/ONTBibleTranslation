@@ -60,19 +60,19 @@ le pied.
 
 Yehoshuaʿ est l'autre moitié du geste, et c'est là toute sa fonction.
 
-Il n'est pas un **naḇiʾ** : le corpus ne lui confie pas un **daḇar** à porter
+Il n'est pas un **naviʾ** : le corpus ne lui confie pas un **davar** à porter
 devant un peuple, ni un **mishpat** à prononcer sur ce qu'il voit. Il n'est pas
 un roi non plus — il n'y a pas encore de roi. Il est ==celui qui fait entrer== :
 celui sous lequel une promesse cesse d'être une parole et devient ==du sol sous
 des pieds==.
 
 Vois ce que cela demande. La **Berith** de *Bereshit* 15 est unilatérale —
-**YHWH** seul passe entre les morceaux, et [[ʾAḇram]] dort. Elle nomme un
+**YHWH** seul passe entre les morceaux, et [[ʾAvram]] dort. Elle nomme un
 domaine, du fleuve de [[Mitsrayim]] au [[Prat]]. Mais une **berith** qui reste
 une parole n'a encore rien fait tenir debout : il faut un jour que quelqu'un
 franchisse une eau, compte des collines et trace des limites. Le corpus l'a
 inscrit lui-même dans son apparat : quand il veut dire ==où passe exactement==
-la frontière du midi promise à [[ʾAḇraham]], il renvoie au livre qui porte ce
+la frontière du midi promise à [[ʾAvraham]], il renvoie au livre qui porte ce
 nom-là.
 
 Le [[Yarden]] est le seuil, et on le passe à pied sec — ==le corpus refait à
@@ -94,7 +94,7 @@ s'ouvre.
 
 Voilà où le corpus écrit son nom pour la première fois, et l'endroit surprend.
 
-*Bereshit* 12. [[ʾAḇram]] défait son campement et le retend sur la montagne,
+*Bereshit* 12. [[ʾAvram]] défait son campement et le retend sur la montagne,
 [[Bet-ʾEl]] à l'occident et [[ʿAi]] à l'orient. Il ne se passe rien d'autre : un
 homme plante une tente entre deux points. Et c'est là, pour dire ce que ce
 deuxième point deviendra, que le nom paraît — ==c'est elle que Yehoshuaʿ réduira
@@ -117,7 +117,7 @@ faite.==
 
 ## Le livre qui porte son nom
 
-Il y en a un. *Yehoshua* (יְהוֹשֻׁעַ) ouvre les **Neḇiʾim** au répertoire de
+Il y en a un. *Yehoshua* (יְהוֹשֻׁעַ) ouvre les **Neviʾim** au répertoire de
 l'ONT, juste après la Torah, et il n'est pas écrit.
 
 Rien de ce que cette fiche vient de dire n'en vient donc directement : tout a été
@@ -151,5 +151,5 @@ Ce qu'il traverse et ce qu'il prend : [[Yarden]], [[Yeriḥo]], [[ʿAi]].
 Ceux qu'il rencontre : [[Ḥiwwi]], [[ʾEmori]], [[Girgashi]] — les peuples de
 [[Kenaʿan]] dont l'*ʿawon* devait être plein.
 
-**berith**, pour ce qu'il fait toucher terre. **naḇiʾ**, pour la fonction qui
+**berith**, pour ce qu'il fait toucher terre. **naviʾ**, pour la fonction qui
 n'est pas la sienne. **Shem**, pour ce qu'un nom fait.

@@ -20,7 +20,7 @@ Le mot est apparenté à *berekh*, le genou. Fléchir le genou et transmettre un
 
 ## Formes
 
-wa-yeḇarekh · u-ḇerakhti · meḇarakhekha · wa-yeḇarakhehu
+wa-yevarekh · u-verakhti · mevarakhekha · wa-yevarakhehu
 
 ## Source
 

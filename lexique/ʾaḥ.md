@@ -38,8 +38,8 @@ mienne tirent du même fond==.
 
 Le corpus le démontre par une scène, et il la pose sans commentaire.
 
-[[ʾAḇram]] et [[Lot]] ont trop de bêtes pour un seul pâturage. Leurs bergers se
-querellent aux points d'eau. [[ʾAḇram]] va voir son neveu et lui dit qu'il n'y
+[[ʾAvram]] et [[Lot]] ont trop de bêtes pour un seul pâturage. Leurs bergers se
+querellent aux points d'eau. [[ʾAvram]] va voir son neveu et lui dit qu'il n'y
 aura pas de contention entre eux, ==car nous sommes des **ʾish** frères==
 (*ʾanshei ʾaḥim* / אַנְשֵׁי אַחִים).
 
@@ -48,7 +48,7 @@ elle sait nommer un fils, un père, un fils de frère. Elle ne le fait pas.
 ==Elle dit *ʾaḥim*==, et l'affaire est réglée.
 
 Un chapitre plus loin, la même désignation revient quand [[Lot]] est emmené
-captif : [[ʾAḇram]] apprend que ==son frère== (*ʾaḥiw* / אָחִיו) a été pris, et
+captif : [[ʾAvram]] apprend que ==son frère== (*ʾaḥiw* / אָחִיו) a été pris, et
 il arme sa maisonnée dans l'heure. Le mot n'a pas changé de sens en route. Il
 disait déjà, au moment de la querelle, ce qu'il fait maintenant lever trois cent
 dix-huit hommes.
@@ -59,7 +59,7 @@ Voilà le point que le français rate, et il le rate parce qu'il a fait de
 « frère » un ==état civil==.
 
 Être le *ʾaḥ* de quelqu'un, dans ce monde, ==c'est être tenu==. Sa captivité
-est à vous de défaire, et [[ʾAḇram]] le montre sans qu'on ait besoin de le lui
+est à vous de défaire, et [[ʾAvram]] le montre sans qu'on ait besoin de le lui
 dire : il apprend, il arme, il part. Le droit de cette maisonnée pose autour du
 mot d'autres charges encore — la dette qu'on relève, le mort qu'on ensevelit, la
 terre qu'on rachète pour qu'elle ne sorte pas de la famille —, et le corpus les
@@ -71,12 +71,12 @@ qu'il nomme la personne.
 
 D'où le fait qu'on puisse être appelé *ʾaḥ* par quelqu'un qui n'est pas de
 votre sang : ==on ne constate pas un fait, on énonce une obligation==. Quand
-[[ʾAḇram]] dit *ʾanshei ʾaḥim*, il ne renseigne pas [[Lot]] sur leur généalogie.
+[[ʾAvram]] dit *ʾanshei ʾaḥim*, il ne renseigne pas [[Lot]] sur leur généalogie.
 Il lui rappelle ce qu'ils se doivent.
 
 ## La question de Qayin
 
-Le sol vient de boire le sang. **YHWH** demande à [[Qayin]] où est [[Heḇel]]
+Le sol vient de boire le sang. **YHWH** demande à [[Qayin]] où est [[Hevel]]
 ==ton frère== — et [[Qayin]] répond en reprenant le mot :
 
 > « *Je ne sais pas. Suis-je le gardien de mon frère* (*ʾaḥi* / אֲחִי) ? »
@@ -110,7 +110,7 @@ obligation. On peut être frère de quelqu'un sans rien lui devoir. On ne peut p
 
 ==Le pluriel qui n'est pas une addition.== *ʾaḥim* ne dit pas « plusieurs
 frères » comme on dit plusieurs pierres. Il dit ==des gens pris dans un même
-lien==, ce qui est pourquoi [[ʾAḇram]] peut employer le mot pour un groupe de
+lien==, ce qui est pourquoi [[ʾAvram]] peut employer le mot pour un groupe de
 deux dont l'un est l'oncle de l'autre.
 
 ## Formes

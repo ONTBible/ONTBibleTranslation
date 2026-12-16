@@ -57,7 +57,7 @@ troisième strate.
 
 ## Formes
 
-basar · kol-basar · u-ḇasar mi-bshari · basar ʿarlatkhem
+basar · kol-basar · u-vasar mi-bshari · basar ʿarlatkhem
 
 ## Source
 

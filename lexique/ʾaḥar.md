@@ -44,7 +44,7 @@ unités plus loin, dit à [[Lot]] de ne pas tourner la tête. ==La descendance e
 dite *derrière*.==
 
 Et la formule revient : *ʾaḥareikhem* avec [[Noaḥ]], *ʾaḥarekha* trois fois
-avec [[ʾAḇraham]]. Ce n'est pas une image isolée, c'est ==la façon dont le
+avec [[ʾAvraham]]. Ce n'est pas une image isolée, c'est ==la façon dont le
 corpus range les générations==.
 
 On s'en tiendra là. Ce que cette position ==signifie== — si ceux qui viennent
@@ -90,7 +90,7 @@ et tout ce qui suit est situé par rapport à son dos.
 Une dernière formule, et c'est celle qui ouvre l'une des grandes unités du
 corpus :
 
-> « *ʾaḥar ha-deḇarim ha-ʾelleh* » — « *après ces **deḇarim*** ».
+> « *ʾaḥar ha-devarim ha-ʾelleh* » — « *après ces **devarim*** ».
 
 C'est la première ligne de *Bereshit* 15, celle qui précède le *maḥazeh* et la
 **berith** des morceaux. La formule ne dit rien du contenu : elle dit seulement
@@ -124,7 +124,7 @@ et *Bereshit* 11, la formule de la **Berith** dans *Bereshit* 8 et
 ## Formes
 
 ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw ·
-ʾaḥarei khen · ʾaḥar ha-deḇarim ha-ʾelleh
+ʾaḥarei khen · ʾaḥar ha-devarim ha-ʾelleh
 
 ## Source
 

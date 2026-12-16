@@ -18,7 +18,7 @@ Dans une liste de peuples de la péninsule arabique, nommer un palmier n'est pas
 
 ## Voir aussi
 
-Sa maison : [[Yoqtan]] son père, [[ʿEḇer]] son grand-père ; ses douze frères peuplent la péninsule arabique.
+Sa maison : [[Yoqtan]] son père, [[ʿEver]] son grand-père ; ses douze frères peuplent la péninsule arabique.
 
 ## Source
 

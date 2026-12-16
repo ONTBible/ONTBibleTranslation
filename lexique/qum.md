@@ -16,7 +16,7 @@ Tu étais assis, ou couché. Maintenant tu es debout. ==C'est tout le verbe==, e
 
 Mais un corps qui se lève ==prend une position==, et une position peut être hostile.
 
-*Genèse* 4:8, dans les champs : « *wa-yaqom Qayin ʾel Heḇel ʾaḥiw* » — « *==[[Qayin]] se dressa== contre son frère* ». Le même mot que pour [[Lot]] à la porte. Le texte ne change pas de verbe pour dire que le geste a changé de sens ; ==il laisse le lecteur voir que se mettre debout, c'est déjà se placer quelque part==.
+*Genèse* 4:8, dans les champs : « *wa-yaqom Qayin ʾel Hevel ʾaḥiw* » — « *==[[Qayin]] se dressa== contre son frère* ». Le même mot que pour [[Lot]] à la porte. Le texte ne change pas de verbe pour dire que le geste a changé de sens ; ==il laisse le lecteur voir que se mettre debout, c'est déjà se placer quelque part==.
 
 Et c'est aussi le mot qui lance une vie entière : *qum hithallekh ba-ʾarets* — ==lève-toi==, parcours le pays (*Genèse* 13:17). Tout commence par là. On ne va nulle part assis.
 

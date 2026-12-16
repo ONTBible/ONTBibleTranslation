@@ -28,7 +28,7 @@ Le détail du dos tourné n'est pas un ornement narratif. Dans une scène dont t
 
 C'est ce que le corpus met sur ce nom-là. La ligne qui portera la **Berith** n'est pas déclarée supérieure : elle est déclarée ==celle dont **YHWH** est l'**ʾElohim**==. La dotation passe par la relation, pas par le rang.
 
-De lui vient ==ʿEḇer==, dont le nom donne *ʿiḇri* — l'hébreu, ==celui qui passe de l'autre côté== —, puis Teraḥ, puis ʾAḇraham. Toute la suite du corpus descend de ce fils-là.
+De lui vient ==ʿEver==, dont le nom donne *ʿivri* — l'hébreu, ==celui qui passe de l'autre côté== —, puis Teraḥ, puis ʾAvraham. Toute la suite du corpus descend de ce fils-là.
 
 ## Voir aussi
 
@@ -36,6 +36,6 @@ Le mot dont il porte le nom : **shem** — l'acte d'existence fonctionnelle, à 
 
 Sa maison : [[Noaḥ]] son père, [[Ḥam]] et [[Yafet]] ses frères.
 
-Ce que sa ligne touche : ==ʿEḇer== et le nom *ʿiḇri*, la table des nations de *Bereshit* 10, et la **Berith** d'Avraham.
+Ce que sa ligne touche : ==ʿEver== et le nom *ʿivri*, la table des nations de *Bereshit* 10, et la **Berith** d'Avraham.
 
 Ce qui reste à écrire : sa descendance se déploie en *Bereshit* 10 et 11, déjà écrits ; cette fiche s'enrichira quand la couche des shemot y sera portée.

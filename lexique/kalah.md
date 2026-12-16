@@ -10,11 +10,11 @@ Le septième jour s'ouvre sur ce verbe : les Cieux et l'**ʾeretz** furent ==kal
 
 L'hébreu penche de l'autre côté. ==Kalah== dit ==être complet, être plein, être accompli dans sa totalité== — non pas que le travail cesse, mais qu'il ==ne manque plus rien==. La nuance est celle qui sépare un chantier interrompu d'une maison finie.
 
-Ce qui change la couleur du septième jour. Il ne vient pas après un effort ; il vient après une ==complétude==. Rien ne reste à ajouter parce que chaque domaine a ses habitants, chaque habitant son office, et le représentant du souverain est en poste au centre. C'est pourquoi le verbe suivant est **shaḇat** — cesser, non par fatigue mais parce que l'ouvrage tient debout.
+Ce qui change la couleur du septième jour. Il ne vient pas après un effort ; il vient après une ==complétude==. Rien ne reste à ajouter parce que chaque domaine a ses habitants, chaque habitant son office, et le représentant du souverain est en poste au centre. C'est pourquoi le verbe suivant est **shavat** — cesser, non par fatigue mais parce que l'ouvrage tient debout.
 
 Le texte ajoute d'ailleurs une expression qu'on remarque rarement : *toute leur armée*. Le mot dit une troupe rangée, chacun à son rang. Ce qui a été ==kalah==, ce n'est pas une quantité de matière — c'est ==une organisation complète==.
 
-Le verbe reviendra, très exactement, pour le Tabernacle : ==Mosheh== ==kalah== l'ouvrage, et alors la **Kaḇod** de **YHWH** remplit la demeure. Les mêmes mots, dans le même ordre, que pour le monde — d'abord la complétude, puis la prise de résidence. Le corpus construit le sanctuaire comme il a construit le cosmos, et le vocabulaire le dit avant qu'aucun commentaire ne l'explique.
+Le verbe reviendra, très exactement, pour le Tabernacle : ==Mosheh== ==kalah== l'ouvrage, et alors la **Kavod** de **YHWH** remplit la demeure. Les mêmes mots, dans le même ordre, que pour le monde — d'abord la complétude, puis la prise de résidence. Le corpus construit le sanctuaire comme il a construit le cosmos, et le vocabulaire le dit avant qu'aucun commentaire ne l'explique.
 
 Un mot voisin, *kilayon*, dit l'épuisement, ce qui se consume jusqu'au bout. La racine tient les deux : ce qui est mené à son terme, pour le meilleur ou pour l'usure.
 

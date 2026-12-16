@@ -68,11 +68,11 @@ Les quatre-vingt-onze emplois du lemme dans le témoin, relevés par programme a
 
 La répartition entre les trois mots a été éprouvée sur les Chroniques, ==qui emploient les deux premiers dans le même livre== : la **malkhut** y garde zéro pluriel et cinquante-sept pour cent de suffixes, la **mamlakhah** vingt-sept pour cent de pluriels et aucun suffixe. ==La distinction n'est donc pas un effet d'époque==, elle tient à l'intérieur d'un seul auteur.
 
-Le corpus de l'ONT n'a pas encore rencontré ce mot : son unique emploi dans la Torah est un oracle des Nombres, et il y porte déjà son suffixe. La fiche sera reprise quand les *Neḇiʾim* et les livres de la cour seront écrits.
+Le corpus de l'ONT n'a pas encore rencontré ce mot : son unique emploi dans la Torah est un oracle des Nombres, et il y porte déjà son suffixe. La fiche sera reprise quand les *Neviʾim* et les livres de la cour seront écrits.
 
 ## Voir aussi
 
-**melekh**, celui qui tient la charge. **mamlakhah**, le territoire. **melukhah**, la fonction qui se transmet. **kaḇod**, le poids d'une fonction. **ʿolam**, l'horizon où le compte des années s'arrête.
+**melekh**, celui qui tient la charge. **mamlakhah**, le territoire. **melukhah**, la fonction qui se transmet. **kavod**, le poids d'une fonction. **ʿolam**, l'horizon où le compte des années s'arrête.
 
 ## Formes
 

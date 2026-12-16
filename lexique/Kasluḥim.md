@@ -22,7 +22,7 @@ Un nom qu'on ne reverra jamais porte donc ==le peuple qu'on rencontrera le plus=
 
 ## Voir aussi
 
-Sa maison : [[Mitsrayim]] son père, [[Ḥam]] son grand-père ; ses frères [[Loudim]], [[ʿAnamim]], [[Lehaḇim]], [[Naftuḥim]], [[Patrusim]].
+Sa maison : [[Mitsrayim]] son père, [[Ḥam]] son grand-père ; ses frères [[Loudim]], [[ʿAnamim]], [[Lehavim]], [[Naftuḥim]], [[Patrusim]].
 
 Ce qui sort de lui : [[Pelishtim]].
 
