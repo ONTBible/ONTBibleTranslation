@@ -36,7 +36,7 @@ Un secret est ==un contenu==, et il est à celui qui le sait. Un **seter** est =
 
 C'est le point qui surprend, et il faut le tenir jusqu'au bout : le corpus emploie ce mot ==pour les deux camps==, sans changer de ton.
 
-D'un côté, l'embuscade. *ʾArur makkeh reʿehu ba-sater* (אָרוּר מַכֵּה רֵעֵהוּ בַּסָּתֶר) — frappé de dysfonctionnement, celui qui frappe son prochain ==à couvert== (*Deutéronome* 27:24). C'est de là aussi qu'on vient chuchoter l'appel à servir d'autres **ʾelohim** (*Deutéronome* 13:7), qui est le premier emploi du mot dans le corpus.
+D'un côté, l'embuscade. *ʾArur makkeh reʿehu ba-sater* (אָרוּר מַכֵּה רֵעֵהוּ בַּסָּתֶר) — frappé de dysfonctionnement, celui qui frappe son prochain ==à couvert== (*Deutéronome* 27:24). C'est de là aussi qu'on vient chuchoter l'appel à servir d'autres **ʾelohim** (*Deutéronome* 13:7 (13:6)), qui est le premier emploi du mot dans le corpus.
 
 De l'autre, l'abri. *Yoshev be-seter ʿElyon* (יֹשֵׁב בְּסֵתֶר עֶלְיוֹן) — celui qui habite ==au couvert du Très-Haut== (*Psaumes* 91:1). Et **YHWH** lui-même : « *ʾattah seter li* » (אַתָּה סֵתֶר לִי), « *==tu es mon couvert==* » (*Psaumes* 32:7).
 

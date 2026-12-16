@@ -11,7 +11,7 @@ Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**,
 
 (*Tsevoyim* / צְבֹיִים) — l'une des cinq villes de la plaine, dont le roi est [[Shemʾever]].
 
-Le témoin écrit ce nom de plusieurs façons : וּצְבֹיִם en *Genèse* 10:19, צביים en consonnes seules en *Genèse* 14:2 et 14:8 et en *Deutéronome* 29:22, et כִּצְבֹאיִם, avec un alef, en *Osée* 11:8. ==C'est une seule ville==, et le yod y est partout une consonne qui porte la voyelle *i* : la graphie ONT est donc une, *Tsevoyim*. Le vault écrivait *Tsevoim* en *Bereshit* 10, en omettant ce yod, et deux fiches existaient pour une ville ; elles n'en font plus qu'une, décision de l'auteur du 16 décembre 2026.
+Le témoin écrit ce nom de plusieurs façons : וּצְבֹיִם en *Genèse* 10:19, צביים en consonnes seules en *Genèse* 14:2 et 14:8 et en *Deutéronome* 29:22 (29:23), et כִּצְבֹאיִם, avec un alef, en *Osée* 11:8. ==C'est une seule ville==, et le yod y est partout une consonne qui porte la voyelle *i* : la graphie ONT est donc une, *Tsevoyim*. Le vault écrivait *Tsevoim* en *Bereshit* 10, en omettant ce yod, et deux fiches existaient pour une ville ; elles n'en font plus qu'une, décision de l'auteur du 16 décembre 2026.
 
 ## Ce que le corpus en fait
 
@@ -19,7 +19,7 @@ Elle appartient aux cinq villes soumises à [[Kedorlaʿomer]] et révoltées apr
 
 Et elle sera anéantie avec [[Sedom]] — mais ==pour une autre raison et bien plus tard==. Le corpus ne confond pas les deux événements, et l'ONT non plus : ==la guerre des rois n'est pas le **mishpat**==.
 
-Le corpus la nomme presque toujours ==avec [[ʾAdmah]]==. *Deutéronome* 29:22 les range dans la même phrase, et *Osée* 11:8 les met toutes deux dans la bouche de **YHWH** — « *comment te rendrais-je semblable à [[ʾAdmah]], te traiterais-je comme Tsevoyim ?* » — pour dire ==ce qu'il ne veut pas faire== à son propre peuple.
+Le corpus la nomme presque toujours ==avec [[ʾAdmah]]==. *Deutéronome* 29:22 (29:23) les range dans la même phrase, et *Osée* 11:8 les met toutes deux dans la bouche de **YHWH** — « *comment te rendrais-je semblable à [[ʾAdmah]], te traiterais-je comme Tsevoyim ?* » — pour dire ==ce qu'il ne veut pas faire== à son propre peuple.
 
 Ce couple-là sert donc ==au refus== là où le couple [[Sedom]]-[[ʿAmorah]] sert ==au verdict==. Les quatre villes sont détruites ensemble, mais le corpus ne les emploie pas pour la même chose.
 
