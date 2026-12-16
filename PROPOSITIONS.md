@@ -599,3 +599,29 @@ qu'il omet==.
 Et elle garde une réserve contre elle-même : mon premier relevé testait *« le
 grec contient-il un χ »* au lieu de *« cette lettre-ci est-elle rendue »*, et le
 het y passait de 5/12 à 8/12 — ==dans le sens qui arrangeait la thèse==.
+
+## #203 · Donner à la KB la prononciation tibérienne du bet et du vav
+
+    ouverte le   16 décembre 2026, par les langues sources
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** La règle écrite avec #195 donnait au bet sans dagesh une
+fricative ==bilabiale== [β], présentée comme « la valeur ancienne », et 50
+fiches de la branche de la graphie la répétaient. ==Aucune source n'était
+citée.== Khan (2020, CC BY 4.0) décrit le contraire pour la tradition
+tibérienne, celle dont viennent les points du témoin : le bet sans dagesh y est
+un [v] ==labio-dental==, et le vav consonne aussi, en Palestine. Gesenius §6
+tient l'occlusive pour l'articulation originale. KB-0074 et KB-0075 portent ces
+repères, pour que les sessions les retrouvent sans relire Khan.
+
+**Ce que ça engage.** Rien chez les voisins : la KB ne voyage ni vers l'app ni
+vers le site. ==La règle et les fiches ne changent pas ici.== La valeur à
+enseigner au lecteur est une décision posée à l'auteur par le vault, et la
+correction se fera d'un seul tenant après sa réponse.
+
+**Pour la relire.** Hidāyat al-Qāriʾ dit que le bet rafe se prononce « en
+fermant légèrement les lèvres ». C'est probablement l'origine du [β], et Khan y
+voit un trait secondaire qu'aucune autre source ne confirme. Le même traité ne
+rapproche le vav du bet rafe que ==pour le vav en fin de mot== ; la règle
+générale vient d'al-Fāsī. Blau et Joüon-Muraoka n'ont pas été lus.
