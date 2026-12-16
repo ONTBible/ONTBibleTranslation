@@ -1231,7 +1231,7 @@ où ils seront écrits.
 | Esdras | *Ezra* | עֶזְרָא |
 | Néhémie | *Nehemyah* | נְחֶמְיָה |
 | Chroniques (1-2) | *Divrei Hayamim* | דִּבְרֵי הַיָּמִים |
-| Esdras-Néhémie | *Ezra Nehemyah* | עֶזְרָא נְחֶמְיָה |
+| Esdras-Néhémie | *Ezra-Nehemyah* | עֶזְרָא נְחֶמְיָה |
 | Jubilés | *Yovelim* | יוֹבְלִים |
 | Hénoch | *Ḥanokh* | חֲנוֹךְ |
 | Testament de Lévi | *Tsavaʾat Levi* | צַוָּאַת לֵוִי |

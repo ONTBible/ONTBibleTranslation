@@ -1,6 +1,6 @@
 # 2.6 Les noms des livres bibliques
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 2. Empreinte de la section : `60cefe5aca7fd481`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 2. Empreinte de la section : `f6f83a83cc545d37`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Répertoire des noms hébraïques — Torah :**
 | Nom français | Nom hébreu | Translittération | Hébreu |
@@ -49,7 +49,7 @@
 | Esdras | *Ezra* | עֶזְרָא |
 | Néhémie | *Nehemyah* | נְחֶמְיָה |
 | Chroniques (1-2) | *Divrei Hayamim* | דִּבְרֵי הַיָּמִים |
-| Esdras-Néhémie | *Ezra Nehemyah* | עֶזְרָא נְחֶמְיָה |
+| Esdras-Néhémie | *Ezra-Nehemyah* | עֶזְרָא נְחֶמְיָה |
 | Jubilés | *Yovelim* | יוֹבְלִים |
 | Hénoch | *Ḥanokh* | חֲנוֹךְ |
 | Testament de Lévi | *Tsavaʾat Levi* | צַוָּאַת לֵוִי |
