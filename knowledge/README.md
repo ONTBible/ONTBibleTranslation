@@ -192,6 +192,11 @@ distinguent les descriptions des sources de leur application à l’audit ONT.
 Les questions d’évaluation vérifient aussi la présence des réserves : retrouver
 une forme attestée ou majoritaire ne prouve pas sa qualité de forme de citation.
 
+Les notices KB-0074 et KB-0075 portent la prononciation du bet sans dagesh
+et du vav consonne selon Khan (2020), avec GKC §6 pour le bet. Elles séparent
+la tradition tibérienne, dont viennent les points du témoin, des couches plus
+anciennes et de la tradition babylonienne.
+
 Ajouter une notice au domaine concerné, avec un nouvel identifiant. Quand le
 fait existe déjà, déclarer son ancre. Pour un apport extérieur, rédiger une
 synthèse attribuée après consultation du passage pertinent ; ne pas recopier
