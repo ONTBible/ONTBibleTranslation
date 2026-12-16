@@ -18,6 +18,10 @@ Le même mot vaut du bas en haut de l'échelle, et c'est ce qui frappe : la ==ka
 C'est pourquoi, lorsque la ==Kaḇod== de **YHWH** remplit un lieu, personne ne peut y rester debout pour son service. Ce n'est pas que la lumière éblouisse : c'est qu'il n'y a plus de place. Quelque chose de trop dense occupe le volume.
 Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et c'est ==notre *v*==, celui de « vase ». Si l'ONT ne l'écrit pas simplement *v*, c'est pour que la lettre se voie : un bet, et non un vav, qui s'écrit *w*.
 
+## Formes
+
+kaḇod · keḇodi
+
 ## Source
 
 3519 · כָּבוֹד

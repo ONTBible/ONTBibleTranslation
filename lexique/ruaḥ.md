@@ -22,6 +22,10 @@ Le corpus distingue soigneusement trois mots qu'on confond toujours. La **nefesh
 
 Et c'est cette même ==Ruaḥ== qui, dans *Ésaïe* 11:2, repose sur le roi promis en portant six capacités — **ḥokhmah**, **binah**, **ʿetsah**, **geḇurah**, **daʿat**, **yirʾah**. Non pas six dons posés côte à côte : ce que fait ==la Ruaḥ ha-Qodesh== quand elle repose sur quelqu'un.
 
+## Formes
+
+ruaḥ · ruḥot · ruḥi
+
 ## Source
 
 7307 · רוּחַ

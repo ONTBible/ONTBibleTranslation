@@ -19,6 +19,10 @@ Et il se dit dans les deux sens, ce qui surprend toujours. **YHWH** a du ==Ḥes
 
 Son premier emploi dans le corpus tient en une phrase de fuyard. ==Lot== sort de ==Sedom== et dit que le ==ḥesed== qu'on lui a fait a ==gardé sa nefesh== — sa vie même, au sens concret. Ce n'est pas une politesse : quelqu'un a tenu, et il est vivant.
 
+## Formes
+
+ḥesed · ḥasdo
+
 ## Source
 
 2617 a · חֶסֶד
