@@ -1,6 +1,6 @@
 # 2 septembre 2026 — le pipeline d'un arbre périmé rend un rapport faux
 
-*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « 2 septembre 2026 — le pipeline d'un arbre périmé rend un rapport faux », partie 2. Empreinte de la section : `a165bcf57accca3a`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « 2 septembre 2026 — le pipeline d'un arbre périmé rend un rapport faux », partie 2. Empreinte de la section : `eecff00eeaf2f78f`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - **Une forme dérivée s'émet elle-même comme lemme.** `**gibborim**` sort en
   `lemma: "gibborim"`, quand l'entrée s'appelle `gibbor` et déclare

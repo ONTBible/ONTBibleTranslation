@@ -1,6 +1,6 @@
 # 2 septembre 2026 — le pipeline d'un arbre périmé rend un rapport faux
 
-*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « 2 septembre 2026 — le pipeline d'un arbre périmé rend un rapport faux », partie 3. Empreinte de la section : `a165bcf57accca3a`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « 2 septembre 2026 — le pipeline d'un arbre périmé rend un rapport faux », partie 3. Empreinte de la section : `eecff00eeaf2f78f`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Et l'app ne reste pas muette devant un lemme absent : elle ouvre une feuille et
 écrit *« Terme non documenté — ce mot est balisé dans le texte mais n'a pas
@@ -24,3 +24,5 @@ autant que ce que l'app lit.
 Corollaire de méthode, gagné en se trompant : **une hypothèse réfutée par un
 pair est le meilleur moment pour remesurer**, pas pour clore. La réfutation
 était juste et le défaut existait quand même — deux étages plus bas.
+
+---
