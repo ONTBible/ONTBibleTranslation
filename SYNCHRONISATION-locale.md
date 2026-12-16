@@ -177,6 +177,46 @@ du script et des notices testés. Le contrôle de concordance réel retourne 1 ;
 les quatre troncs principaux restent différents. La suite nécessite les
 droits d’installation et l’accès aux sessions pour éprouver leur usage réel.
 
+### 28 novembre 2026 — trois compteurs, un seul vault, trois chiffres, et l'instrument manquait *(local)*
+
+Le même soir, un chiffre du vault partait dans une lettre à un chercheur :
+*441 fiches de lexique, dont 389 déjà atteignables par un lecteur.* Mesuré le
+29 septembre, cité deux mois plus tard.
+
+En le revérifiant, trois compteurs écrits dans la même heure ont rendu, sur un
+vault **identique à l'octet près** :
+
+```text
+418   toute chaîne émise parcourue        trop indulgent
+380   le lemme propre seul                trop sévère
+389   la définition juste                 reproduit exactement
+```
+
+==Les trois étaient mesurés. Un seul répondait à la question posée.== Le premier
+comptait comme atteignable une fiche simplement **citée dans une glose en
+prose** — ce qu'aucun lecteur ne peut toucher. Le second écartait les fiches
+qu'une forme déclarée mène correctement, et `prononciation.md`, que le pipeline
+émet **par son nom de fichier** et non par un lemme.
+
+**Ce qui manquait n'était pas la mesure, c'était la définition** — nulle part
+écrite, donc reconstruite de mémoire à chaque fois. Elle est désormais
+exécutable, dans `scripts/compter-les-fiches-atteignables.py`, qui rend aussi
+sa décomposition : 380 par leur propre lemme, 8 par une forme déclarée, 1 par
+un fichier de sortie.
+
+**Et les 52 inertes ne sont pas un retard.** Ce sont des fiches ==en avance sur
+le corpus== — `bayit`, `yom`, `mayim`, `kol`, `yad`, `ʾav` : des mots que les
+42 unités traduites n'ont pas encore rencontrés. Une réserve, pas une dette.
+
+**Un piège de slug, qui a produit une fausse accusation.** Le pipeline ôte les
+demi-anneaux sans séparateur et rend l'espace par un trait d'union. Un compteur
+qui oublie la seconde règle déclare que `ʾAdonai YHWH` et `YHWH Elohim` n'ont
+pas de lemme propre — ce qui contredirait la décision de l'auteur du
+16 septembre 2026. ==C'était le compteur qui avait tort, et son tort visait le
+corpus.==
+
+*Sortie du tronc le 16 décembre 2026, à la réconciliation des trois copies : c'est la divergence que le tronc déclare au 28 novembre (« La divergence déclarée du vault — 38 lignes »). Elle était écrite en ligne dans la copie du vault ; elle vit désormais ici, avec les autres entrées locales.*
+
 ### 16 décembre 2026 — le voyant et le berger, et un contrôle resté trois mois en arrière *(local)*
 
 Le vault tenait un seul intraduisible, *roʿeh*, pour deux mots que l'hébreu

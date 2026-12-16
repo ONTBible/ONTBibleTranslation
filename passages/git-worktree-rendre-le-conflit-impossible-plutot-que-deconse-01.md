@@ -1,6 +1,6 @@
 # `git worktree` — rendre le conflit impossible plutôt que déconseillé
 
-*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « `git worktree` — rendre le conflit impossible plutôt que déconseillé », partie 1. Empreinte de la section : `3d60905440bddcb8`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « `git worktree` — rendre le conflit impossible plutôt que déconseillé », partie 1. Empreinte de la section : `fddbc93c7bb8015e`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Posé le 24 août 2026.** Deux sessions travaillaient en parallèle sur
 `ONTBibleApp` ; l'une a changé de branche pendant que l'autre écrivait. Rien n'a

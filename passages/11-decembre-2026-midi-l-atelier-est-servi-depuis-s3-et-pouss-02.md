@@ -1,6 +1,6 @@
 # 11 décembre 2026, midi — l'atelier est servi depuis S3, et pousser n'est plus publier
 
-*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « 11 décembre 2026, midi — l'atelier est servi depuis S3, et pousser n'est plus publier », partie 2. Empreinte de la section : `3e545c9a3ddab45e`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « 11 décembre 2026, midi — l'atelier est servi depuis S3, et pousser n'est plus publier », partie 2. Empreinte de la section : `48094235f10c006e`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Deux identités pour une même infrastructure.** Terraform employait le profil
 `ont`, que `backend/terraform/main.tf` pose comme l'identité du projet ; les

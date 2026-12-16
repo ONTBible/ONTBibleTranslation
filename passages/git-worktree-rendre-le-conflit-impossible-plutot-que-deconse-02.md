@@ -1,6 +1,6 @@
 # `git worktree` — rendre le conflit impossible plutôt que déconseillé
 
-*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « `git worktree` — rendre le conflit impossible plutôt que déconseillé », partie 2. Empreinte de la section : `3d60905440bddcb8`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « `git worktree` — rendre le conflit impossible plutôt que déconseillé », partie 2. Empreinte de la section : `fddbc93c7bb8015e`. Régénérer : `python3 knowledge/decouper.py`.*
 
 5. **Un worktree retient sa branche, même fusionnée.** `git branch -d` refuse —
    « cannot delete branch used by worktree » — et la suppression automatique
@@ -10,7 +10,7 @@
    sur le distant, et il n'y a plus rien à retenir.
 
 6. **Ne jamais écrire dans la copie de la racine puis diffuser.**
-   `~/ONTBible/SYNCHRONISATION.md` se présente comme la source des quatre, et
+   `~/ONTBible/SYNCHRONISATION.md` se présente comme la source de toutes, et
    c'est la seule que **rien** ne synchronise : la racine n'est pas un dépôt,
    aucun `pull` ne l'atteint, aucune fusion ne la corrige. Elle dérive donc en
    silence, et la recopier dans les dépôts n'y perd rien — elle y **impose un
@@ -38,6 +38,9 @@
    --count origin/<branche>...HEAD` avant de toucher un arbre qu'on ne vient pas
    de quitter — et `git pull --ff-only` après toute commande `gh` qui écrit.
 
-**Ce que ça ne remplace pas.** Se parler. Le worktree protège les fichiers, pas
-les décisions : deux sessions qui refondent le même module chacune de leur côté
-produiront deux refontes, proprement isolées et incompatibles.
+8. **Le monter sous `~/ONTBible/`, jamais ailleurs.** Le contrôle de concordance
+   du vault — `scripts/concorder-la-synchronisation.py` — **balaie
+   `~/ONTBible/`**. C'est ce qui le rend meilleur qu'une liste en dur : il voit
+   les worktrees, et ils sont un exemplaire de plus chacun. Mesuré le 12
+   septembre : **seize copies de ce fichier** vivent sous ce dossier, dont dix
+   worktrees de l'app.
