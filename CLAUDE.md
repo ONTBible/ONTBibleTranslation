@@ -2465,6 +2465,47 @@ nom veut dire, qui le porte et quelle fonction il tient, ce que le récit fait d
 son sens, et — pour un lieu — où il se trouve et ce qu'il pèse dans le monde du
 texte. Jamais l'article d'encyclopédie : la scène, comme partout ailleurs.
 
+#### Une fiche par personne — décision de l'auteur, rappelée le 16 décembre 2026
+
+**Ses mots :** *« c'est une fiche par personne, c'est déjà une question qu'on a
+eu l'occasion d'aborder à Ḥanokh »*. Le précédent date de l'ouverture de la
+couche (#46, 30 août 2026) : le fils de Qayin et celui qui marche avec
+**ʾElohim** portent le même **shem**, et chacun a sa fiche. ==Une fiche de
+**shem** porte une personne, ou un lieu ; jamais un nom et la liste de ses
+porteurs.==
+
+**Pourquoi l'écrire.** La règle ne vivait que dans les fiches. Le 16 décembre,
+une consigne d'écriture a dit l'inverse — « une fiche pour le nom, qui
+distingue les porteurs » —, et des fiches écrites ce jour-là ont réuni
+plusieurs personnes sous un seul nom. Une règle qu'aucun texte ne porte ne se
+compare à rien (§2.9).
+
+**Le nom de la fiche : un descripteur pour chacun.** Décision de l'auteur, au
+sélecteur, le même soir. Quand plusieurs personnes portent un nom et qu'il en
+faut plusieurs fiches, ==aucune ne garde le nom nu== : `Ḥanokh-fils-de-Qayin`
+et `Ḥanokh-qui-marche-avec-ʾElohim`, et non `Ḥanokh` et un autre. Le
+descripteur se choisit ==comme les Hébreux distinguaient deux hommes du même
+nom== — *« on fait [comme] les Hébreux faisaient »* : par le père (*ben*,
+« fils de »), par la fonction (*ha-naviʾ*), par le lieu, selon ce que le texte
+fait lui-même pour cette personne. `Lamekh-fils-de-Metoushelaḥ`,
+`Natan-le-naviʾ`, `Shaʾul-de-Tarsos`. ==Un lieu se nomme dans sa langue
+d'origine==, jamais dans sa forme française : *Tarsos* (Ταρσός, §2.1), non
+« Tarse » — décision de l'auteur du même soir.
+
+Le lien garde le nom que le lecteur lit : `[[Shaʾul-de-Tarsos|Shaʾul]]`.
+
+**Ce qui en découle.**
+
+- ==Une personne n'a de fiche que si un lien la touche.== Un porteur que le
+  corpus ne fait pas paraître n'en reçoit pas ; la fiche d'un autre peut le
+  nommer en une phrase.
+- ==Un numéro de Strong ne va qu'à une seule fiche.== Le témoin numérote le
+  nom, non la personne, et le pipeline laisse inerte un mot que deux fiches
+  revendiquent. La personne que le témoin nomme le plus sous ce numéro le
+  prend ; les autres écrivent `— · <hébreu>`, et une note dit pourquoi.
+- ==Un homme qui porte deux formes de son nom== n'a qu'une fiche, et les liens
+  de l'autre forme s'écrivent `[[Clé|autre forme]]`.
+
 #### Une fiche de Shem n'est jamais finie
 
 **Quand un livre est écrit, il faut repasser sur les fiches de ses Shemot.**
