@@ -24,7 +24,7 @@ Puis vient ce qui étonne : le *arur* que [[Noaḥ]] prononce ne tombe pas sur l
 
 ## Ce que sa maison devient
 
-*Bereshit* 10 fait de lui l'ancêtre d'une part du monde connu — et notamment de ==Mitsrayim== et de ==Kenaʿan==, c'est-à-dire des deux peuples que le récit d'Israël rencontrera le plus durement.
+*Bereshit* 10 fait de lui l'ancêtre d'une part du monde connu — et notamment de ==Mitsrayim== et de ==Kenaʿan==, c'est-à-dire des deux peuples que le récit de Yisraʾel rencontrera le plus durement.
 
 Il faut le lire pour ce que c'est : ==une carte des nations==, non un jugement sur des lignées. Le corpus range les peuples ; il ne les hiérarchise pas par le sang.
 

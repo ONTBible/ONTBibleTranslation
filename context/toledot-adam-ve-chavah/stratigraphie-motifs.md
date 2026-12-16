@@ -126,7 +126,7 @@ Différence capitale : une trace incertaine, on l'*attend* ; une distorsion, on 
 
 **Triangulation :**
 - **Eden = Temple cosmique** : déjà posé par l'ONT (*Bereshit* 2, Eden comme Temple) — l'adam-prêtre y *sert* (*avad*).
-- **✓ Jubilés 8:19** (IIᵉ s. av. ; **livre n° 06 du corpus ONT**) : « le jardin d'Eden est le Saint des Saints et la demeure du Seigneur » (avec le Sinaï et Sion, trois lieux saints se faisant face).
+- **✓ Jubilés 8:19** (IIᵉ s. av. ; **livre n° 06 du corpus ONT**) : « le jardin d'Eden est le Saint des Saints et la demeure du Seigneur » (avec le Sinai et Sion, trois lieux saints se faisant face).
 - **✓ Jubilés 4:29** : Adam « enseveli dans la terre de sa création, le premier enseveli en terre » — sépulture dans l'enceinte même de sa formation.
 - **Ézéchiel 28:14** : « la montagne sainte » d'Eden.
 

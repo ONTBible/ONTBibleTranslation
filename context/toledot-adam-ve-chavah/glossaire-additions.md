@@ -111,7 +111,7 @@ Aucune addition au CLAUDE.md nécessaire — le traitement découle des règles 
 
 **À expliciter dans le CLAUDE.md ONT (§2.5), car cela vaut pour tout l'ONT.** La forme en gras d'un intraduisible **est sa translittération exacte** — apostrophes et diacritiques compris —, jamais une francisation. Le gras du corps et la translittération de niveau 3 doivent **coïncider caractère pour caractère**.
 
-Le corpus l'applique déjà implicitement : `**malʾakh**`, `**ʿirin**`, `**tov meʾod**`, `**ʾEl Roï**`. On l'énonce désormais comme règle. Conséquence pour ce livre : **Sheʾol** (et non « Sheʾol ») — le gras porte l'apostrophe de l'aleph, comme la translittération *Sheʾol*.
+Le corpus l'applique déjà implicitement : `**malʾakh**`, `**ʿirin**`, `**tov meʾod**`, `**ʾEl Roʾi**`. On l'énonce désormais comme règle. Conséquence pour ce livre : **Sheʾol** (et non « Sheʾol ») — le gras porte l'apostrophe de l'aleph, comme la translittération *Sheʾol*.
 
 ---
 

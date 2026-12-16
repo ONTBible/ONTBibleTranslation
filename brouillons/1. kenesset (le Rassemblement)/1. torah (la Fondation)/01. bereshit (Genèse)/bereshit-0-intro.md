@@ -102,7 +102,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 
 *Aucun livre n'est autant relevé.* *Bereshit* contracte : six versets pour [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], quatre pour les **nefilim**, un silence sur la jeunesse d'ʾAvram. Le corpus de l'ONT relève ces contractions, et c'est le geste même de la Kenesset : l'amplification n'ajoute pas, elle rend audible ce que le texte avait contracté.
 
-- *Yovelim* (n° 06) le récrit d'un bout à l'autre, comme une Torah dictée au Sinaï par un **malʾakh** — et c'est lui qui nomme le Jardin le Saint des Saints.
+- *Yovelim* (n° 06) le récrit d'un bout à l'autre, comme une Torah dictée au Sinai par un **malʾakh** — et c'est lui qui nomme le Jardin le Saint des Saints.
 - *Toledot Adam ve-Chavah* (n° 36) suit l'**ʾAdam** et Chavah hors du Jardin, jusqu'à leur mort.
 - *Sefar Gibbaraya* (n° 37) donne la parole aux **gibbarayaʾ** de *Genèse* 6:4, pris dans un drame qu'ils ne comprennent pas.
 - *Ḥanokh* (n° 38) dit ce que vit celui que **ʾElohim** prit.
@@ -138,7 +138,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 - *Bereshit* 13 · *Genèse* 13 — ʾAvram et [[Lot]] se séparent.
 - *Bereshit* 14 · *Genèse* 14 — la guerre des rois ; [[Malki-tsedeq]], **kohen** d'**ʾEl ʿElyon**.
 - *Bereshit* 15 · *Genèse* 15 — la **Berit** entre les morceaux ; l'**ʾemunah** comptée en **tsedaqah**.
-- *Bereshit* 16 · *Genèse* 16 — [[Hagar]] ; le **malʾakh** **YHWH** ; **ʾEl Roʾï**.
+- *Bereshit* 16 · *Genèse* 16 — [[Hagar]] ; le **malʾakh** **YHWH** ; **ʾEl Roʾi**.
 - *Bereshit* 17 · *Genèse* 17 — **ʾEl Shaddai** ; la **milah** ; [[ʾAvraham]] et [[Sarah]].
 - *Bereshit* 18 · *Genèse* 18 — les trois **ʾish** ; le **mishpat** de [[Sedom]].
 - *Bereshit* 19 · *Genèse* 19 — [[Sedom]] et [[ʿAmorah]] ; Lot.
@@ -147,7 +147,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 
 ## Repères
 
-- *Ce que le livre pose pour tout le corpus.* Un grand nombre d'intraduisibles de l'ONT y paraissent pour la première fois : **ʾElohim**, **shamayim**, **ʾeretz**, **tov**, **ruaḥ**, **nefesh**, **ʾAdam**, **ʾadamah**, **YHWH ʾElohim**, **ʾish** et **ʾishshah**, **ḥattaʾt**, **mabbul**, **nefilim**, **berit**, **kohen**, **ʾEl ʿElyon**, **ʾemunah**, **tsedaqah**, **malʾakh**, **ʾEl Roʾï**, **ʾEl Shaddai**, **milah**, **mishpat**.
+- *Ce que le livre pose pour tout le corpus.* Un grand nombre d'intraduisibles de l'ONT y paraissent pour la première fois : **ʾElohim**, **shamayim**, **ʾeretz**, **tov**, **ruaḥ**, **nefesh**, **ʾAdam**, **ʾadamah**, **YHWH ʾElohim**, **ʾish** et **ʾishshah**, **ḥattaʾt**, **mabbul**, **nefilim**, **berit**, **kohen**, **ʾEl ʿElyon**, **ʾemunah**, **tsedaqah**, **malʾakh**, **ʾEl Roʾi**, **ʾEl Shaddai**, **milah**, **mishpat**.
 - *Le témoin.* Le *Westminster Leningrad Codex*, transcription du codex de Leningrad, avec la morphologie de l'*OSHB*.
 - *Une convergence.* John H. Walton, *The Lost World of Genesis One* : le cosmos comme Temple, et la création comme assignation de fonctions.
 - *Les livres qui le relèvent.* *Yovelim* (n° 06), *Toledot Adam ve-Chavah* (n° 36), *Sefar Gibbaraya* (n° 37), *Ḥanokh* (n° 38), *Ḥazon Avraham* (n° 39).

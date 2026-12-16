@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 4. Empreinte de la section : `c90428281333eac6`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 4. Empreinte de la section : `105f3f7eef363d5d`. Régénérer : `python3 knowledge/decouper.py`.*
 
 ==Passe du 12 septembre 2026== : 45 en forme nue, 29 avec l'article français,
   15 avec le `ha-`. Le personnage de *Toledot Adam ve-Ḥawwah* s'écrivait jusque-là
@@ -8,7 +8,7 @@
 - `**mabbul**` — terme technique du déluge de Noaḥ, utilisé sans traduction française dans le corps du texte à partir de Bereshit 8
 - `**naḥam**`. Premier emploi *Genèse* 5:29.
 - `**ʾAdonai**` — s'écrit seul ou combiné : `**ʾAdonai** **YHWH**`. Premier emploi *Genèse* 15:2.
-- `**ʾEl**` — intraduisible depuis le 31 août 2026 : le nom du dieu au sommet de l'ordre (אֵל), au singulier. **Se balise aussi dans les gloses qui expliquent un Shem théophore** — « **ʾEl** entend » pour Yishmaʿel, « qui est comme **ʾEl** ? » pour Mikhaʾel, « **ʾEl** guérit » pour Rafaʾel : c'est le même **ʾEl**, et le lecteur doit pouvoir le toucher là où il le rencontre. ==Ne pas baliser== la particule à l'intérieur d'une translittération de niveau 3 — `(*ʾel* / אֵל)` la porte déjà —, ni les composés qui ont leur propre entrée : `**ʾEl ʿElyon**`, `**ʾEl Roʾï**`, `**ʾEl Shaddai**`.
+- `**ʾEl**` — intraduisible depuis le 31 août 2026 : le nom du dieu au sommet de l'ordre (אֵל), au singulier. **Se balise aussi dans les gloses qui expliquent un Shem théophore** — « **ʾEl** entend » pour Yishmaʿel, « qui est comme **ʾEl** ? » pour Mikhaʾel, « **ʾEl** guérit » pour Rafaʾel : c'est le même **ʾEl**, et le lecteur doit pouvoir le toucher là où il le rencontre. ==Ne pas baliser== la particule à l'intérieur d'une translittération de niveau 3 — `(*ʾel* / אֵל)` la porte déjà —, ni les composés qui ont leur propre entrée : `**ʾEl ʿElyon**`, `**ʾEl Roʾi**`, `**ʾEl Shaddai**`.
 - `**YHWH ʾElohim**` — deux mots, les deux en gras. La formule de *Bereshit* 2-3,
   où elle paraît vingt fois de suite puis presque plus jamais dans la Torah : celui
   qui a ordonné le cosmos est celui qui parle à cet homme-là. ==Ne pas anticiper le
@@ -23,7 +23,7 @@
   corps la rend touchable ==sans qu'aucun verset change==. Premier emploi
   *Genèse* 15:2.
 - `**ʾEl ʿElyon**` — deux mots, les deux en gras. Combiné : `**YHWH** **ʾEl ʿElyon**`. Premier emploi *Bereshit* 14.
-- `**ʾEl Roʾï**` — deux mots, les deux en gras. Premier emploi *Genèse* 16:13.
+- `**ʾEl Roʾi**` — deux mots, les deux en gras. Premier emploi *Genèse* 16:13.
 - `**Kohen**` / `**kohen**` / `**kohanim**` / `**kohen gadol**`. Premier emploi *Genèse* 14:18.
 - `**malʾakh**` / `**malʾakhim**` — combiné : `**malʾakh** **YHWH**`. Premier emploi *Genèse* 16:7.
 - `**shaliaḥ**` / `**shliḥim**`

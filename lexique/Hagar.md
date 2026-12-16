@@ -22,7 +22,7 @@ Elle est **shifḥah** — attachée à la sphère de [[Sarai]], et c'est cette 
 
 Elle ne change pas de travail quand on la donne à ʾAvram : elle ==change de sphère==. L'enfant qu'elle portera doit remonter, par-dessus elle, jusqu'à la maîtresse. Le droit familial du Proche-Orient prévoit le cas, avec ses clauses.
 
-Puis elle conçoit, et la hiérarchie se retourne : sa maîtresse ==devient légère== à ses yeux — elle perd de la **kavod**. [[Sarai]] l'accable, du verbe *anah*, ==celui-là même qui décrira l'affliction d'Israël en [[Mitsrayim]]==. Le corpus construit l'écho à l'envers : la Mitsrit est affligée par la maison de la promesse avant que la maison de la promesse ne le soit par ==Mitsrayim==.
+Puis elle conçoit, et la hiérarchie se retourne : sa maîtresse ==devient légère== à ses yeux — elle perd de la **kavod**. [[Sarai]] l'accable, du verbe *anah*, ==celui-là même qui décrira l'affliction de Yisraʾel en [[Mitsrayim]]==. Le corpus construit l'écho à l'envers : la Mitsrit est affligée par la maison de la promesse avant que la maison de la promesse ne le soit par ==Mitsrayim==.
 
 Et elle s'enfuit.
 
@@ -34,7 +34,7 @@ Le **malʾakh** de **YHWH** la trouve près d'une source du désert — premièr
 
 Il l'appelle par son statut — **shifḥah** de [[Sarai]] — et lui demande d'où elle vient et où elle va. Elle répond qu'elle fuit.
 
-Puis elle fait ce qu'aucun patriarche ne fait : elle ==donne un **Shem** à **YHWH**==. Elle l'appelle **ʾEl Roʾï**, ==l'**ʾEl** qui me voit==. C'est le seul nom divin de tout le corpus donné par un être humain, et il est donné par ==une servante étrangère, sans droits, dans un désert==.
+Puis elle fait ce qu'aucun patriarche ne fait : elle ==donne un **Shem** à **YHWH**==. Elle l'appelle **ʾEl Roʾi**, ==l'**ʾEl** qui me voit==. C'est le seul nom divin de tout le corpus donné par un être humain, et il est donné par ==une servante étrangère, sans droits, dans un désert==.
 
 Le texte l'enregistre sans commenter. La règle de l'ONT est de ne pas ajouter ce qu'il tait — mais on peut relever ce qu'il fait : ==il place l'acte de nomination le plus audacieux du corpus dans la bouche de la plus dépourvue==.
 
@@ -42,7 +42,7 @@ Le texte l'enregistre sans commenter. La règle de l'ONT est de ne pas ajouter c
 
 Sa maison : [[Sarai]] dont elle est la **shifḥah**, [[ʾAvraham]], et ==Ishmaʿel== son fils dont le **shem** dit *ʾEl entend*.
 
-Ce que son **shem** touche : **ʾEl Roʾï** qu'elle nomme, le **malʾakh** qui la trouve, le *ger* dont elle porte la condition, et ==Beʾer-laḥai-roʾi==, le puits du Vivant qui me voit.
+Ce que son **shem** touche : **ʾEl Roʾi** qu'elle nomme, le **malʾakh** qui la trouve, le *ger* dont elle porte la condition, et ==Beʾer-laḥai-roʾi==, le puits du Vivant qui me voit.
 
 Ce qui reste à écrire : son récit est en *Bereshit* 16 et 21 ; la couche des shemot n'y est pas encore portée, et cette fiche sera reprise.
 

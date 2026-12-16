@@ -14,7 +14,7 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 ## Ce que le corpus en fait
 
-C'est [[Hagar]] qui le donne, après avoir nommé **ʾEl Roʾï**.
+C'est [[Hagar]] qui le donne, après avoir nommé **ʾEl Roʾi**.
 
 Et il faut mesurer ce qui se passe là. Une **shifḥah** égyptienne, enceinte, en fuite, sans statut ni recours, ==donne un **Shem** à **YHWH**== — le seul nom divin de tout le corpus donné par un être humain. Puis ==elle nomme le lieu== d'après ce qu'elle vient de comprendre.
 
@@ -24,7 +24,7 @@ Et le corpus y revient : c'est près de ce puits que [[Yitsḥaq]] habitera, bie
 
 ## Voir aussi
 
-Qui le nomme : [[Hagar]], après **ʾEl Roʾï**.
+Qui le nomme : [[Hagar]], après **ʾEl Roʾi**.
 
 Où il se trouve : entre [[Qadesh]] et [[Bared]], sur le chemin de [[Shur]].
 

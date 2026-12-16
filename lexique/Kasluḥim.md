@@ -16,7 +16,7 @@ Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de
 
 Son importance ne tient pas à lui-même mais à ==ce qui en sort==.
 
-Le texte précise que de là sortirent les [[Pelishtim]] — et c'est de loin ==sa descendance la plus significative dans le corpus==. Les Philistins traverseront tout le récit d'Israël, des Juges jusqu'aux rois.
+Le texte précise que de là sortirent les [[Pelishtim]] — et c'est de loin ==sa descendance la plus significative dans le corpus==. Les Philistins traverseront tout le récit de Yisraʾel, des Juges jusqu'aux rois.
 
 Un nom qu'on ne reverra jamais porte donc ==le peuple qu'on rencontrera le plus==. C'est une des façons dont la table des nations travaille : elle place des maillons dont on ne saura rien, et qui portent tout ce qui suit.
 

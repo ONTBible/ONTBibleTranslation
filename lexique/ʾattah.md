@@ -90,7 +90,7 @@ Le plus court des emplois est aussi le plus grand.
 parler avec un **malʾakh** **YHWH**. Et elle fait alors une chose que personne
 d'autre ne fait dans le corpus écrit — elle ==nomme== celui qui lui a parlé :
 
-> « *ʾattah ʾEl Roʾï* » — « *==toi, **ʾEl Roʾï**==* »
+> « *ʾattah ʾEl Roʾi* » — « *==toi, **ʾEl Roʾi**==* »
 
 Deux mots. Pas de verbe, pas de formule, pas de préambule. ==Un pronom tendu
 vers quelqu'un, et un nom posé dessus.==

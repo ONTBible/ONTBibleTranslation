@@ -41,9 +41,9 @@ Elle est donc ==la première ville du pays== au sens strict : la première qu'on
 
 ## Ce que le corpus en fait
 
-Le corpus ne la nomme encore ==qu'une fois==, et de biais : dans une glose sur [[ʿAi]], ==pour dater==. ʿAï sera réduite en monceau ==après Yeriḥo==.
+Le corpus ne la nomme encore ==qu'une fois==, et de biais : dans une glose sur [[ʿAi]], ==pour dater==. ʿAi sera réduite en monceau ==après Yeriḥo==.
 
-Ce « après » porte tout. Yeriḥo est prise la première, et ce qui y est pris n'est pas mis à profit : la ville d'entrée ==revient entière== à **YHWH**, comme les prémices d'une moisson reviennent avant que la moisson soit à qui la coupe. Puis quelqu'un en garde une part — et c'est devant ʿAï, la ville suivante, petite et sans importance, que l'affaire se paie.
+Ce « après » porte tout. Yeriḥo est prise la première, et ce qui y est pris n'est pas mis à profit : la ville d'entrée ==revient entière== à **YHWH**, comme les prémices d'une moisson reviennent avant que la moisson soit à qui la coupe. Puis quelqu'un en garde une part — et c'est devant ʿAi, la ville suivante, petite et sans importance, que l'affaire se paie.
 
 L'ordre des deux villes est donc un **mishpat** avant d'être une chronologie. La première porte dit ==à qui appartient ce qu'il y a derrière== ; celui qui en retient quelque chose n'a pas volé un objet, ==il a contredit une réponse déjà donnée==.
 

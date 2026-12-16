@@ -88,7 +88,7 @@ Et il faut donner au lecteur la date, parce qu'elle décide de ce qu'il a sous l
 
 ③ Le livre des luminaires *(ch. 72-82)* — le compte des jours, les portes du soleil, le calendrier de trois cent soixante-quatre jours. Le mode y change : ce n'est plus une vision, c'est un relevé.
 
-④ Le livre des songes *(ch. 83-90)* — deux visions, dont l'histoire d'Israël déroulée sous la figure d'un troupeau.
+④ Le livre des songes *(ch. 83-90)* — deux visions, dont l'histoire de Yisraʾel déroulée sous la figure d'un troupeau.
 
 ⑤ L'épître *(ch. 91-108)* — l'adresse aux générations à venir, les malheurs, et la fin.
 

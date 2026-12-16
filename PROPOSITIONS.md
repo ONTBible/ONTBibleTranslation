@@ -1020,7 +1020,7 @@ Closes #242.
 par le site d'après la table. Les apps affichent les nouveaux titres.
 
 
-## #247 · Le titre d'une fiche se lit, et le tréma de Metoushaʾel
+## #247 · Le titre d'une fiche se lit, et plus aucun tréma
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
@@ -1029,10 +1029,9 @@ par le site d'après la table. Les apps affichent les nouveaux titres.
 **Pourquoi.** L'auteur, relayé par la session iOS : *« c'est quoi cette UX
 éclatée, mets plutôt "Lamekh, fils de…" »*. L'app affiche désormais la ligne
 `# …` d'une fiche (#729 de l'app). Le §2.10 dit la forme du titre, et les deux
-fiches renommées par #241 la reçoivent. Le tréma de *Metoushaʾël* et
-*Meḥouyaʾël* était un reste d'avant la réforme : il marquait l'alef
-(« Metoushaël »), et le `ʾ` posé par la conversion le marque désormais. Closes
-#246.
+fiches renommées par #241 la reçoivent. Et le tréma quitte les
+translittérations, sans exception (*« ʾEl Roʾï corrige, pas d'exception »*) :
+c'était un reste d'avant la réforme, que `ʾ` et `y` remplacent. Closes #246.
 
 **Ce que ça engage.** Aucune clé ne change. Le journal de #243 est corrigé pour
 *ʿAmos*.
