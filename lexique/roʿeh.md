@@ -45,7 +45,7 @@ D'où ce que « pasteur » a laissé tomber. Le mot français garde le soin, la 
 
 ## Sa place parmi les cinq
 
-Le **roʿeh** est une des ==cinq dimensions du **naviʾ**==, avec le **shaliach**, le **chozeh**, le **mevaser** et le **moreh**. Le **naviʾ** ne fait pas que recevoir et dire : ==il porte ceux qu'on lui confie==. L'Occident a fait de cette dimension un métier à part, et l'a nommé « pasteur ».
+Le **roʿeh** est une des ==cinq dimensions du **naviʾ**==, avec le **shaliaḥ**, le **ḥozeh**, le **mevaser** et le **moreh**. Le **naviʾ** ne fait pas que recevoir et dire : ==il porte ceux qu'on lui confie==. L'Occident a fait de cette dimension un métier à part, et l'a nommé « pasteur ».
 
 ## Ce que cette fiche a remplacé
 

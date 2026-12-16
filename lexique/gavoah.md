@@ -20,7 +20,7 @@ Retiens la place de ce verset, parce qu'elle décide de la fiche. Toute la famil
 
 Regarde ce qu'il accompagne ailleurs, et ce sont presque toujours des choses qu'on pourrait mesurer au coude.
 
-Un arbre dressé pour une potence : *un bois haut de cinquante coudées* (*ʿets gavoah chamishim ʾamah* / עֵץ גָּבֹהַּ חֲמִשִּׁים אַמָּה), *Esther* 5:14. Un meuble du sanctuaire vu en vision : *l'autel de bois, trois coudées de haut* (*hamizbeach ʿets shalosh ʾamot gavoah* / הַמִּזְבֵּחַ עֵץ שָׁלוֹשׁ אַמּוֹת גָּבֹהַּ), *Ézéchiel* 41:22. Et le verset qui dit à qui appartient quoi dans le monde : *les montagnes hautes sont pour les bouquetins* (*harim hagevohim layeʿelim* / הָרִים הַגְּבֹהִים לַיְּעֵלִים), *Psaumes* 104:18 — les hauteurs ne sont pas un trône, ce sont ==le domaine d'un animal qui grimpe==.
+Un arbre dressé pour une potence : *un bois haut de cinquante coudées* (*ʿets gavoah ḥamishim ʾamah* / עֵץ גָּבֹהַּ חֲמִשִּׁים אַמָּה), *Esther* 5:14. Un meuble du sanctuaire vu en vision : *l'autel de bois, trois coudées de haut* (*hamizbeaḥ ʿets shalosh ʾamot gavoah* / הַמִּזְבֵּחַ עֵץ שָׁלוֹשׁ אַמּוֹת גָּבֹהַּ), *Ézéchiel* 41:22. Et le verset qui dit à qui appartient quoi dans le monde : *les montagnes hautes sont pour les bouquetins* (*harim hagevohim layeʿelim* / הָרִים הַגְּבֹהִים לַיְּעֵלִים), *Psaumes* 104:18 — les hauteurs ne sont pas un trône, ce sont ==le domaine d'un animal qui grimpe==.
 
 Une potence, un autel, un rocher à bouquetins. ==Le mot ne porte aucun verdict. Il donne une dimension.==
 
@@ -30,7 +30,7 @@ L'adjectif paraît ==37 fois==. ==Dans un seul de ces versets il y a un **lev**.
 
 Et ce verset-là est précisément celui qui sépare les deux choses.
 
-Un **naviʾ** est envoyé oindre un roi. Il voit l'aîné, grand, bien fait, et il pense avoir trouvé. Alors **YHWH** l'arrête : *ne regarde pas son apparence ni la hauteur de sa **qomah*** (*veʾel gevoah qomato* / וְאֶל גְּבֹהַּ קוֹמָתוֹ) *… car l'**ʾadam** regarde aux yeux, et **YHWH** regarde au **levav*** (*vaYHWH yirʾeh lalevav* / וַיהוָה יִרְאֶה לַלֵּבָב), *1 Samuel* 16:7.
+Un **naviʾ** est envoyé oindre un roi. Il voit l'aîné, grand, bien fait, et il pense avoir trouvé. Alors **YHWH** l'arrête : *ne regarde pas son apparence ni la hauteur de sa **qomah*** (*weʾel gevoah qomato* / וְאֶל גְּבֹהַּ קוֹמָתוֹ) *… car l'**ʾadam** regarde aux yeux, et **YHWH** regarde au **levav*** (*vaYHWH yirʾeh lalevav* / וַיהוָה יִרְאֶה לַלֵּבָב), *1 Samuel* 16:7.
 
 Vois ce qui se passe. La seule fois où cet adjectif croise un **lev** dans tout le témoin, ==c'est pour être écarté par lui==. Le mot de la hauteur et le mot du lieu où l'on décide se rencontrent une fois, et la rencontre sert à dire que ==l'un ne renseigne pas sur l'autre==.
 

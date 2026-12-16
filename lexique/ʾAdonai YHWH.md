@@ -58,4 +58,4 @@ Elle sera reprise : *Yehezqel* l'emploie plus de deux cents fois à lui seul, et
 
 136 + 3069 · אֲדֹנָי יְהוִה
 
-Deux mots, deux numéros, comme **YHWH Elohim** et **basar ʾechad** : c'est un composé, non un lemme.
+Deux mots, deux numéros, comme **YHWH Elohim** et **basar ʾeḥad** : c'est un composé, non un lemme.

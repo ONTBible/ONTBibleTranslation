@@ -14,7 +14,7 @@ Le verbe est ordinaire et il est partout dans le corpus : on *descend* en ==Mits
 
 Ce qui rend ce **Shem** frappant est ce qui vient après lui.
 
-Il engendre [[Chanokh-qui-marche-avec-Elohim]] — l'homme que le texte refuse de faire mourir, celui dont il écrit ==il n'était plus, car **ʾElohim** l'avait pris==.
+Il engendre [[Ḥanokh-qui-marche-avec-Elohim]] — l'homme que le texte refuse de faire mourir, celui dont il écrit ==il n'était plus, car **ʾElohim** l'avait pris==.
 
 Le père s'appelle ==la descente==, et le fils est le seul du corpus hébreu à ne pas descendre au **Sheʾol**. Le corpus ne commente pas ce voisinage. Il place les deux noms l'un après l'autre, et passe à la génération suivante.
 
@@ -22,7 +22,7 @@ C'est sa manière, et la règle de l'ONT est de ne pas la remplir. On relève le
 
 ## Voir aussi
 
-Sa ligne : [[Mahalalel]] son père, [[Chanokh-qui-marche-avec-Elohim]] son fils, puis [[Metoushelach]] et [[Noach]].
+Sa ligne : [[Mahalalel]] son père, [[Ḥanokh-qui-marche-avec-Elohim]] son fils, puis [[Metoushelaḥ]] et [[Noaḥ]].
 
 Ce que son **Shem** touche : le **Sheʾol**, où l'on descend — et dont son fils est dispensé.
 

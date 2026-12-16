@@ -12,17 +12,17 @@
 
 Et c'est là que ce nom devient intéressant, parce qu'il crée ==une tension que le texte laisse debout==.
 
-La ville fondatrice de la première grande puissance ==sémitique== est ici placée ==dans le domaine de [[Nimrod]]==, fils de [[Koush]], de la lignée de [[Cham]].
+La ville fondatrice de la première grande puissance ==sémitique== est ici placée ==dans le domaine de [[Nimrod]]==, fils de [[Koush]], de la lignée de [[Ḥam]].
 
 La table des nations ne cherche pas à harmoniser cela. ==Elle l'inscrit.==
 
-C'est une des raisons pour lesquelles il faut se garder de lire ce chapitre comme une généalogie du sang. Il range les peuples ==tels qu'on les connaissait== — par langue, par territoire, par affinité politique — et il accepte les recouvrements que le réel produit. Un empire sémitique peut naître dans une ville rangée chez [[Cham]] : le corpus le note et continue.
+C'est une des raisons pour lesquelles il faut se garder de lire ce chapitre comme une généalogie du sang. Il range les peuples ==tels qu'on les connaissait== — par langue, par territoire, par affinité politique — et il accepte les recouvrements que le réel produit. Un empire sémitique peut naître dans une ville rangée chez [[Ḥam]] : le corpus le note et continue.
 
 ## Voir aussi
 
 Son domaine : [[Nimrod]] qui la tient, avec [[Bavel]] et [[ʾErekh]], dans [[Shinʿar]].
 
-La lignée qui la range : [[Koush]], [[Cham]] — et celle que son empire portera : [[Shem-fils-de-Noach]].
+La lignée qui la range : [[Koush]], [[Ḥam]] — et celle que son empire portera : [[Shem-fils-de-Noaḥ]].
 
 ## Source
 

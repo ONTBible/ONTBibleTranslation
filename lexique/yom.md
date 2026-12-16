@@ -48,7 +48,7 @@ Donc : ==un *yom* va du mêlé vers le distinct==. Ce n'est pas un intervalle en
 deux levers de soleil, c'est ==un cycle de la distinction elle-même==, qui se
 perd et se refait.
 
-Et c'est exactement ce que le récit entier raconte : un *tohu vavohu* où rien
+Et c'est exactement ce que le récit entier raconte : un *tohu wavohu* où rien
 n'est séparé, puis une séparation après l'autre. ==Chaque *yom* refait en petit
 le geste qui fonde le récit.== Voilà pourquoi il pouvait commencer avant qu'il y
 ait un soleil : la Lumière n'est pas l'éclairage, c'est ==ce qui rend la
@@ -57,10 +57,10 @@ distinction possible==, et le *yom* en est le rythme.
 ## Le Jour Un
 
 Le premier ne porte pas d'ordinal. Les cinq suivants sont « deuxième »,
-« troisième » — celui-là est ==*yom ʾechad*==, avec le cardinal.
+« troisième » — celui-là est ==*yom ʾeḥad*==, avec le cardinal.
 
 La différence est celle qu'il y a entre *un* et *premier*. « Premier » situe dans
-une série et suppose qu'elle continue. ==**ʾechad** ne situe rien== : il pose
+une série et suppose qu'elle continue. ==**ʾeḥad** ne situe rien== : il pose
 l'unité ==qui fonde la série==. Le récit n'ouvre pas une liste, il pose ce à
 partir de quoi il y aura une liste.
 

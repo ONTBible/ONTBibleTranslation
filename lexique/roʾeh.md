@@ -32,9 +32,9 @@ Il écrit pour des lecteurs qui ne connaissent plus le mot. ==Le titre est sorti
 
 Ce que le français appelle « le voyant » n'a pas de mot à lui en hébreu. Il a ==un participe==, *celui qui voit*, et le témoin l'étiquette ainsi : `Vqrmsa`, qal participe masculin singulier, ==pourvu d'un article==. Le titre est un verbe en train de se faire, qu'on a fini par nommer.
 
-## Le voisin du dedans : le chozeh
+## Le voisin du dedans : le ḥozeh
 
-Le **chozeh** contemple ce qui reste voilé — il ==pénètre==. Le **roʾeh** voit ==ce qui vient== : l'ânesse perdue, l'homme annoncé la veille. Ce n'est pas une différence de dignité : c'est ==une différence de profondeur d'accès==. Les deux se tiennent du côté de la vision.
+Le **ḥozeh** contemple ce qui reste voilé — il ==pénètre==. Le **roʾeh** voit ==ce qui vient== : l'ânesse perdue, l'homme annoncé la veille. Ce n'est pas une différence de dignité : c'est ==une différence de profondeur d'accès==. Les deux se tiennent du côté de la vision.
 
 ## Le voisin du dehors : le roʿeh
 
@@ -49,7 +49,7 @@ Deux lettres, deux racines, deux numéros. La parenté entre voir et conduire es
 
 Quand la Septante traduit *1 Shemuel* 9, elle n'écrit pas *prophētēs* : elle écrit ==*blepôn*, « celui qui voit »==. Elle a gardé le regard. Mesuré sur le pont Septante : 6 des 10 appariements du **roʾeh**, assez pour le voir, trop peu pour un pourcentage ferme.
 
-C'est le grec de la *Berit Hadashah* qui n'a plus que *prophētēs* — un seul mot là où l'hébreu en avait trois : le **naviʾ**, le **roʾeh** et le **chozeh**.
+C'est le grec de la *Berit Hadashah* qui n'a plus que *prophētēs* — un seul mot là où l'hébreu en avait trois : le **naviʾ**, le **roʾeh** et le **ḥozeh**.
 
 ## Ce que cette fiche a dit de faux
 

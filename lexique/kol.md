@@ -85,7 +85,7 @@ L'hébreu n'a pas de mot pour « aucun ». Il prend *kol* et il le nie.
 
 *Bereshit* 8, la **berith** noachide :
 
-> *veloʾ yikaret kol basar ʿod mi-mei ha-mabbul*
+> *weloʾ yikaret kol basar ʿod mi-mei ha-mabbul*
 
 Mot à mot : « et ne sera pas retranchée ==la totalité de la chair== encore, par
 les eaux du **mabbul** ». Le français doit écrire « aucune chair ne sera plus

@@ -8,7 +8,7 @@
 
 Deux mots, et il faut les prendre séparément.
 
-(*ʾUr* / אוּר) est une grande cité du bas Euphrate, sumérienne, vieille de plus de mille ans quand [[Terach]] y vit. Des quais, des entrepôts, des tablettes par milliers, et au centre une ziggurat à degrés dédiée au dieu-lune — *Sin* chez les Akkadiens, *Nanna* chez les Sumériens. Ce n'est pas un village d'où l'on part faute de mieux : c'est ==l'un des lieux les plus civilisés du monde d'alors==.
+(*ʾUr* / אוּר) est une grande cité du bas Euphrate, sumérienne, vieille de plus de mille ans quand [[Teraḥ]] y vit. Des quais, des entrepôts, des tablettes par milliers, et au centre une ziggurat à degrés dédiée au dieu-lune — *Sin* chez les Akkadiens, *Nanna* chez les Sumériens. Ce n'est pas un village d'où l'on part faute de mieux : c'est ==l'un des lieux les plus civilisés du monde d'alors==.
 
 Et l'hébreu entend autre chose dans ces trois lettres, sans que ce soit l'étymologie de la ville : אוּר, c'est ==la flamme, le feu, la lumière==. Le mot de la fournaise. L'oreille hébraïque ne pouvait pas ne pas l'entendre, et une longue tradition de lecture s'est engouffrée là. Le texte, lui, ne dit rien de tel — il nomme une ville. ==L'ONT restitue et ne tranche pas== : l'homonymie est dans la langue, elle n'est pas dans le récit.
 
@@ -18,7 +18,7 @@ Ensemble : ==Ur de chez les Kasdim==. Le second mot distingue cette Ur-là d'une
 
 ## Un anachronisme, et il faut le dire
 
-Les [[Kasdim]] comme puissance historique sont ==tardifs==. Ils dominent la Babylonie au premier millénaire, mille ans après l'époque où le récit place [[Terach]] et sa maison.
+Les [[Kasdim]] comme puissance historique sont ==tardifs==. Ils dominent la Babylonie au premier millénaire, mille ans après l'époque où le récit place [[Teraḥ]] et sa maison.
 
 Le texte emploie donc une désignation qui n'existait pas encore, pour situer un lieu à l'usage de qui l'écoute. C'est exactement ce qu'il fait ailleurs avec les [[ʿAmaleqim]], nommés d'après un ancêtre qui n'est pas né. ==Le narrateur nomme les lieux dans la langue de son auditeur, pas dans celle de ses personnages== — et le signaler n'affaiblit pas le texte, cela montre comment il travaille.
 
@@ -26,9 +26,9 @@ Le texte emploie donc une désignation qui n'existait pas encore, pour situer un
 
 Ce lieu ne sert qu'à une chose dans le corpus, et elle est immense : ==c'est le point d'où l'on sort==.
 
-[[Haran]] y meurt, du vivant de son père, dans le pays de sa naissance — la première mort d'un fils devant son père que le corpus rapporte. Puis [[Terach]] prend son fils [[ʾAvram]], sa belle-fille [[Sarai]] et son petit-fils [[Lot]], et ils sortent d'Ur pour aller au pays de [[Kenaʿan]].
+[[Haran]] y meurt, du vivant de son père, dans le pays de sa naissance — la première mort d'un fils devant son père que le corpus rapporte. Puis [[Teraḥ]] prend son fils [[ʾAvram]], sa belle-fille [[Sarai]] et son petit-fils [[Lot]], et ils sortent d'Ur pour aller au pays de [[Kenaʿan]].
 
-Et ils n'y arrivent pas. Ils s'arrêtent à [[Charan]] — la ville dont le **Shem** ne tient qu'à une lettre de celui du fils mort, un het là où [[Haran]] portait un he — et ils s'y établissent. ==Le premier voyage s'arrête à mi-chemin, et c'est là que Terach meurt.== Le *lekh-lekha* de *Bereshit* 12 reprendra une marche déjà commencée et interrompue.
+Et ils n'y arrivent pas. Ils s'arrêtent à [[Ḥaran]] — la ville dont le **Shem** ne tient qu'à une lettre de celui du fils mort, un het là où [[Haran]] portait un he — et ils s'y établissent. ==Le premier voyage s'arrête à mi-chemin, et c'est là que Teraḥ meurt.== Le *lekh-lekha* de *Bereshit* 12 reprendra une marche déjà commencée et interrompue.
 
 ## Ce que YHWH en fait, et qui change tout
 
@@ -50,9 +50,9 @@ Elle repose sur *Bereshit* 11 et 15, les deux seules unités où le lieu paraît
 
 ## Voir aussi
 
-La maison qui en sort : [[Terach]] le père, [[Haran]] le fils qui y meurt, [[ʾAvram]], [[Sarai]], [[Lot]], [[Nachor]] et [[Milkah]].
+La maison qui en sort : [[Teraḥ]] le père, [[Haran]] le fils qui y meurt, [[ʾAvram]], [[Sarai]], [[Lot]], [[Naḥor]] et [[Milkah]].
 
-L'étape où le voyage s'arrête : [[Charan]] la ville, à une lettre du **Shem** de [[Haran]] le fils mort — le corpus laisse les deux se répondre sans expliquer.
+L'étape où le voyage s'arrête : [[Ḥaran]] la ville, à une lettre du **Shem** de [[Haran]] le fils mort — le corpus laisse les deux se répondre sans expliquer.
 
 Le fleuve et le pays : [[Prat]], le grand fleuve de la promesse, et [[Shinʿar]], l'autre grande plaine du même monde, celle de [[Bavel]].
 

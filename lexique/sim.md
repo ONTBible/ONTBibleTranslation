@@ -32,7 +32,7 @@ Les emplois de *Bereshit*, et le contraste avec *natan*, dont la fiche est voisi
 
 ## Formes
 
-sim · vayasem · sam · lasim · yasim
+sim · wayasem · sam · lasim · yasim
 
 ## Source
 

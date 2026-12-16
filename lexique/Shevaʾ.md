@@ -5,6 +5,9 @@
 *She-VA* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
 Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Le Shem
 
@@ -20,11 +23,11 @@ C'est de là que vient ==la Reine==, et le corpus en fait l'une de ses grandes i
 
 Ce voyage est ==la reconnaissance de la **kavod** de **YHWH** par une puissance étrangère== — non par conquête, non par contrainte : par une souveraine qui vient voir et qui repart convaincue.
 
-Et *Psaumes* 72:10 le reprend dans la vision : les rois de ==Sheva== et de [[Sevaʾ]] apporteront leurs présents. La fécondité de la lignée de [[Cham]] ==monte vers Yeroushalayim avec ce qu'elle a==.
+Et *Psaumes* 72:10 le reprend dans la vision : les rois de ==Sheva== et de [[Sevaʾ]] apporteront leurs présents. La fécondité de la lignée de [[Ḥam]] ==monte vers Yeroushalayim avec ce qu'elle a==.
 
 ## Voir aussi
 
-Sa maison : [[Raʿamah]] son père, [[Koush]] son grand-père, [[Cham]] son arrière-grand-père ; son frère [[Dedan]].
+Sa maison : [[Raʿamah]] son père, [[Koush]] son grand-père, [[Ḥam]] son arrière-grand-père ; son frère [[Dedan]].
 
 Le **Shem** voisin : [[Sevaʾ]].
 

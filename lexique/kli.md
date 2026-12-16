@@ -34,7 +34,7 @@ décidé.==
 
 Voici ce qui rend le **kli** central, bien au-delà de l'atelier.
 
-La **Ruach** de **YHWH** ==ne se pose jamais sans **kli**==. Le corpus ne la
+La **Ruaḥ** de **YHWH** ==ne se pose jamais sans **kli**==. Le corpus ne la
 montre pas une seule fois flottant à l'état libre. Elle cherche toujours quelque
 chose sur quoi reposer — un **naviʾ**, une tente, un sol, une montagne, un
 **qahal**.
@@ -76,7 +76,7 @@ l'auteur l'a formulée — l'**ʿolam** est fonction du regard, jamais objet du
 regard, donc ==du **kli**==.
 
 Le locus définitif est *Shemot*, qui n'est pas écrit. La fiche sera reprise quand
-il le sera : le mot y reçoit son traitement complet, avec la **chokhmah** de
+il le sera : le mot y reçoit son traitement complet, avec la **ḥokhmah** de
 Betsalel, qui est la compétence de faire un **kli** qui aboutisse.
 
 ## Source

@@ -46,7 +46,7 @@ Le corpus la place à un endroit qu'on ne peut pas ne pas voir.
 [[Qayin]] vient d'être renvoyé de la face de **YHWH**. Il est ==errant==, sans
 sol qui lui réponde. Et c'est lui — ==l'homme qui ne peut plus se poser== — qui
 édifie la première *ʿir*, et lui donne le **Shem** de son fils
-[[Chanokh-fils-de-Qayin|Chanokh]].
+[[Ḥanokh-fils-de-Qayin|Ḥanokh]].
 
 Le verbe employé est *banah*, celui de l'architecte, le même qui a servi à
 édifier l'**ʾIshah**. Et la forme hébraïque n'est pas celle d'un acte achevé d'un
@@ -63,7 +63,7 @@ Le corpus ne dit jamais qu'une *ʿir* est mauvaise. ==Il dit qui a bâti laquell
 et ce qui s'y est fait.== C'est une différence de méthode qu'il faut tenir.
 
 - [[Nimrod]] fonde une suite de villes — [[Bavel]], [[ʾErekh]], [[ʾAkkad]] au
-  pays de [[Shinʿar]], puis [[Ninveh]] et [[Kelach]]. ==Un empire, dans ce
+  pays de [[Shinʿar]], puis [[Ninweh]] et [[Kelaḥ]]. ==Un empire, dans ce
   corpus, se dit comme une liste de villes== : il n'y a pas d'autre mot pour le
   dire.
 - À [[Bavel]], le projet est énoncé en toutes lettres : ==bâtissons-nous une

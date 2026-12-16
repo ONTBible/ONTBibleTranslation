@@ -5,6 +5,9 @@
 *Tou-VAL* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
 Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de « lune ».
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Le Shem
 
@@ -22,7 +25,7 @@ En 38:2-3, ils sont dans l'assemblée de Gog. Le même peuple porte donc les deu
 
 ## Voir aussi
 
-Sa maison : [[Yafet]] son père ; ses frères [[Gomer]], [[Magog]], [[Madai]], [[Yavan]], [[Meshekh]], [[Tiras]].
+Sa maison : [[Yafet]] son père ; ses frères [[Gomer]], [[Magog]], [[Madai]], [[Yawan]], [[Meshekh]], [[Tiras]].
 
 Son inséparable : [[Meshekh]].
 

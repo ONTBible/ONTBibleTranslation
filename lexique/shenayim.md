@@ -20,7 +20,7 @@ Le duel ne sert pas partout : il sert pour ==ce qui va naturellement par deux==.
 
 *shenayim* est masculin, *shtayim* est féminin, et chacun va avec un nom de son propre genre. ==Accord direct, sans surprise.==
 
-Ce qui mérite d'être dit, c'est que ce ne sera plus vrai au nombre suivant. À partir de trois et jusqu'à dix, l'hébreu ==croise les genres== : un nombre de forme féminine compte des noms masculins. Un et deux sont les deux seuls à se comporter normalement — voir la fiche de *chamesh*.
+Ce qui mérite d'être dit, c'est que ce ne sera plus vrai au nombre suivant. À partir de trois et jusqu'à dix, l'hébreu ==croise les genres== : un nombre de forme féminine compte des noms masculins. Un et deux sont les deux seuls à se comporter normalement — voir la fiche de *ḥamesh*.
 
 ## L'état construit, qui est la forme qu'on rencontre
 
@@ -29,7 +29,7 @@ Dans la phrase, on lit rarement *shenayim* nu. On lit *shnei* — « les deux de
 Le corpus l'écrit ainsi partout :
 
 - *shnei hameʾorot*, ==les deux luminaires== de *Bereshit* 1, posés pour gouverner le jour et la nuit ;
-- *shenayim mikol*, ==deux de chaque== espèce vivante que [[Noach]] fait entrer dans l'arche ;
+- *shenayim mikol*, ==deux de chaque== espèce vivante que [[Noaḥ]] fait entrer dans l'arche ;
 - *shnei hamalʾakhim*, ==les deux **malʾakhim**== qui arrivent à [[Sedom]] le soir ;
 - *shtey nashim*, ==les deux **nashim**== de [[Lamekh-fils-de-Metoushael|Lamekh]], la première fois que le corpus en compte deux pour un seul **ʾish**.
 

@@ -10,15 +10,15 @@ désigné, et cet index n'en est qu'une table.*
 | Où | Ligne | Ce qui est en attente |
 |---|---:|---|
 | `CLAUDE.md` | 765 | pas : c'est un arbitrage verset par verset, réservé à l'auteur. |
-| `CLAUDE.md` | 1627 | À trancher par l'auteur ; |
-| `CLAUDE.md` | 1830 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
-| `CLAUDE.md` | 1924 | À trancher par l'auteur : ce document ne dit rien du het final, et c'est |
+| `CLAUDE.md` | 1918 | À trancher par l'auteur ; |
+| `CLAUDE.md` | 2121 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
+| `CLAUDE.md` | 2215 | À trancher par l'auteur : ce document ne dit rien du het final, et c'est |
 | `SYNCHRONISATION.md` | 3178 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
 | `SYNCHRONISATION.md` | 4730 | À trancher par l'auteur, et par lui seul : le §2.10 le dit, un homographe est |
 | `SYNCHRONISATION.md` | 6930 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 74 | …m sans en promettre la fiche. ==À confirmer par l'auteur== — c'est le premier cas du corpus où u… |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 76 | …Elohim ==celui qui assigne==. ==À confirmer par l'auteur== : c'est le premier emploi de `ʾelohim… |
-| `brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 474 | ==Candidats intraduisibles, à trancher par l'auteur.== ==Le construit `basar ʾechad`== d'abord :… |
+| `brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 474 | ==Candidats intraduisibles, à trancher par l'auteur.== ==Le construit `basar ʾeḥad`== d'abord : … |
 | `brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 478 | …on précédente ne faisait pas. ==À trancher par l'auteur== s'il veut l'y faire rentrer. |
 | `brouillons/chuqqot/deux-kelim-un-seul-seuil.md` | 482 | … à passer par soma et pneuma. ==À trancher par l'auteur== si le passage doit y entrer le jour où… |
 | `brouillons/chuqqot/l-olam-est-un-regard.md` | 212 | …es emploie encore nulle part. ==À trancher par l'auteur== si l'un des deux doit recevoir sa prop… |
@@ -26,9 +26,9 @@ désigné, et cet index n'en est qu'une table.*
 | `brouillons/chuqqot/le-desordre-est-une-distorsion.md` | 215 | une jonction et non une matière. À trancher par l'auteur. |
 | `brouillons/chuqqot/le-gradient-de-kavod.md` | 179 | …au lecteur== et dit pourquoi. ==À trancher par l'auteur== si cette duplication doit être réduite… |
 | `brouillons/chuqqot/le-gradient-de-kavod.md` | 181 | … shamayim, également traduit. ==À trancher par l'auteur== le jour où Shemot fera paraître le par… |
-| `brouillons/chuqqot/le-navi-et-l-olam-d-argile.md` | 244 | …ode de constitution du naviʾ. ==À trancher par l'auteur== : au moins chozeh me semble en être, p… |
+| `brouillons/chuqqot/le-navi-et-l-olam-d-argile.md` | 244 | …ode de constitution du naviʾ. ==À trancher par l'auteur== : au moins ḥozeh me semble en être, pu… |
 | `brouillons/chuqqot/le-shalom-est-une-restitution.md` | 193 | shillem et ner. À trancher par l'auteur. Rapha me paraît en être — |
-| `brouillons/chuqqot/les-quatre-modes-de-presence.md` | 271 | …sente chuqqah ne le cite pas. ==À trancher par l'auteur== : renvoyer, citer, ou laisser entièrem… |
+| `brouillons/chuqqot/les-quatre-modes-de-presence.md` | 271 | …ésente ḥuqqah ne le cite pas. ==À trancher par l'auteur== : renvoyer, citer, ou laisser entièrem… |
 | `brouillons/chuqqot/les-quatre-modes-de-presence.md` | 275 | …l'aigle en Deutéronome 32:11. ==À trancher par l'auteur== : la règle des termes chargés lui rése… |
 | `brouillons/chuqqot/on-ne-recoit-pas-une-puissance.md` | 543 | …é pire qu'un ordre imparfait. ==À trancher par l'auteur== : celle-ci pose ce que les deux autres… |
 | `brouillons/chuqqot/on-ne-recoit-pas-une-puissance.md` | 547 | ==Candidats intraduisibles, à trancher par l'auteur.== ==safah== d'abord, et c'est le plus série… |
@@ -39,12 +39,12 @@ désigné, et cet index n'en est qu'une table.*
 | `context/controle-artefact-grammaire.md` | 56 | À trancher par l'auteur. L'argument pour `ph` : il montre que la lettre est |
 | `corpus-order.md` | 212 | …e survit qu'en guèze. | fichier À confirmer par l'auteur |
 | `corpus-order.md` | 217 | … son hébreu est perdu. | témoin À confirmer par l'auteur |
-| `lexique/Shem-fils-de-Noach.md` | 13 | …un arbitrage verset par verset, réservé à l'auteur. |
-| `lexique/geveret.md` | 57 | …us de l'ONT ait déjà rencontré. À trancher par l'auteur : ou bien une fiche pour chacun, ou bien… |
+| `lexique/Shem-fils-de-Noaḥ.md` | 13 | …un arbitrage verset par verset, réservé à l'auteur. |
+| `lexique/geveret.md` | 60 | …us de l'ONT ait déjà rencontré. À trancher par l'auteur : ou bien une fiche pour chacun, ou bien… |
 | `lexique/shem.md` | 21 | …un arbitrage verset par verset, réservé à l'auteur, au lieu d'être posé en masse par une machine… |
 | `passages/2-septembre-2026-le-pipeline-d-un-arbre-perime-rend-un-rappo-03.md` | 20 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
 | `passages/la-gemination-s-ecrit-quand-elle-separe-yamim-les-jours-yamm-02.md` | 41 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
-| `passages/le-het-se-rend-ch-partout-finale-comprise-02.md` | 11 | À trancher par l'auteur ; |
+| `passages/le-het-se-rend-h-partout-finale-comprise-02.md` | 11 | À trancher par l'auteur ; |
 
 ## Décisions datées
 
@@ -54,25 +54,26 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 179 | …ses offrent les deux registres. Décision de l'auteur du 25 août 2026 : quand une parashah ne rec… |
 | `CLAUDE.md` | 258 | `YHWH Elohim`. Décision de l'auteur du 16 septembre 2026. Le témoin y écrit |
 | `CLAUDE.md` | 299 | Le construit ne s'absorbe pas — décision de l'auteur du 26 septembre 2026. |
-| `CLAUDE.md` | 438 | …. Le profil de Haran et Charan. Décision de l'auteur du 16 décembre 2026 : deux intraduisibles, … |
+| `CLAUDE.md` | 438 | …r. Le profil de Haran et Ḥaran. Décision de l'auteur du 16 décembre 2026 : deux intraduisibles, … |
 | `CLAUDE.md` | 471 | intraduisibles, décision de l'auteur du 20 août 2026, et se balisent partout où |
-| `CLAUDE.md` | 1522 | Décision de l'auteur du 8 septembre 2026. Le ה final se translittère `h` : |
-| `CLAUDE.md` | 1713 | Décision de l'auteur du 12 septembre 2026, prise sur la mesure. Le corpus |
-| `CLAUDE.md` | 1746 | Décision de l'auteur du 12 septembre 2026. Le corpus écrivait ==la même |
-| `CLAUDE.md` | 1929 | Décision de l'auteur du 29 août 2026. Les noms propres reçoivent leur propre |
-| `CLAUDE.md` | 2151 | Décision de l'auteur du 8 septembre 2026. Une chuqqah qui en cite une autre |
-| `CLAUDE.md` | 2306 | Décision de l'auteur du 8 septembre 2026. La translittération donne ==les |
-| `CLAUDE.md` | 2426 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
-| `CLAUDE.md` | 2577 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
-| `CLAUDE.md` | 2869 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
-| `CLAUDE.md` | 2935 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
+| `CLAUDE.md` | 1529 | Décision de l'auteur du 8 septembre 2026. Le ה final se translittère `h` : |
+| `CLAUDE.md` | 1849 | Décision de l'auteur du 4 décembre 2026, et elle tranche un cas que la |
+| `CLAUDE.md` | 2004 | Décision de l'auteur du 12 septembre 2026, prise sur la mesure. Le corpus |
+| `CLAUDE.md` | 2037 | Décision de l'auteur du 12 septembre 2026. Le corpus écrivait ==la même |
+| `CLAUDE.md` | 2220 | Décision de l'auteur du 29 août 2026. Les noms propres reçoivent leur propre |
+| `CLAUDE.md` | 2442 | Décision de l'auteur du 8 septembre 2026. Une ḥuqqah qui en cite une autre |
+| `CLAUDE.md` | 2597 | Décision de l'auteur du 8 septembre 2026. La translittération donne ==les |
+| `CLAUDE.md` | 2771 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
+| `CLAUDE.md` | 2922 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
+| `CLAUDE.md` | 3214 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
+| `CLAUDE.md` | 3280 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
 | `PROPOSITIONS.md` | 3 | Décision de l'auteur du 21 septembre 2026. Toute PR s'inscrit ici, **par |
 | `PROPOSITIONS.md` | 136 | décision de l'auteur du 16 septembre 2026. |
 | `SYNCHRONISATION.md` | 446 | Décision de l'auteur du 30 septembre 2026 : ==le durable et l'immédiat |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 42 | … pas une instance supérieure. ==Décision de l'auteur du 7 septembre 2026== : on écrit ce qu'un h… |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 80 | … hébreu ancien l'aurait écrit — décision de l'auteur du 7 septembre 2026.== Le témoin y porte « … |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-3.md` | 66 | …et l'ONT ne les accorde pas== — décision de l'auteur du 1ᵉʳ septembre 2026. |
-| `brouillons/chuqqot/chuqqot-0-intro.md` | 162 | Décision de l'auteur du 18 septembre 2026. Quand une chuqqah est écrite, |
+| `brouillons/chuqqot/chuqqot-0-intro.md` | 162 | Décision de l'auteur du 18 septembre 2026. Quand une ḥuqqah est écrite, |
 | `brouillons/chuqqot/chuqqot-0-intro.md` | 248 | Décision de l'auteur du 18 septembre 2026. ==L'auteur ne paraît pas dans les |
 | `context/malakh-en-attente.md` | 103 | qu'il est. Décision de l'auteur du 12 septembre 2026. |
 | `lexique/Moreh.md` | 203 | deux fiches le déferaient. Décision de l'auteur du 17 septembre 2026. |
@@ -81,7 +82,7 @@ désigné, et cet index n'en est qu'une table.*
 | `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-5.md` | 89 | …t écrit et verrouillé. Décision arrêtée le 20 août 2026 : intraduisible, l'ambiguïté de napal ma… |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 17 | `YHWH Elohim`. Décision de l'auteur du 16 septembre 2026. Le témoin y écrit |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 58 | Le construit ne s'absorbe pas — décision de l'auteur du 26 septembre 2026. |
-| `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 197 | …. Le profil de Haran et Charan. Décision de l'auteur du 16 décembre 2026 : deux intraduisibles, … |
+| `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 197 | …r. Le profil de Haran et Ḥaran. Décision de l'auteur du 16 décembre 2026 : deux intraduisibles, … |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-06.md` | 17 | intraduisibles, décision de l'auteur du 20 août 2026, et se balisent partout où |
 | `passages/3-1-verbes-fondamentaux-02.md` | 9 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
 | `passages/4-1-les-gloses-01.md` | 25 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
@@ -97,7 +98,7 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 |---|---|---|:-:|
 | **ʾElohim** | ʾelohim | — | ✓ |
 | **YHWH** | — | — | ✓ |
-| **Ruach** | ruach | — | ✓ |
+| **Ruaḥ** | ruaḥ | — | ✓ |
 | **Nefesh** | nefesh | — | ✓ |
 | **Neshamah** | neshamah | — | ✓ |
 | **ʾishah** | ʾIshah, ʾishto, ʾeshet, neshei, nashim | — | ✓ |
@@ -108,7 +109,7 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **ʿOlah** | ʿolah, ʿOlot, ʿolot | — | ✓ |
 | **ʾAdam** | ha-ʾAdam | — | ✓ |
 | **mabbul** | — | — | ✓ |
-| **nacham** | — | *Genèse* 5:29 | ✓ |
+| **naḥam** | — | *Genèse* 5:29 | ✓ |
 | **ʾAdonai** | — | *Genèse* 15:2 | ✓ |
 | **ʾEl** | ʾEl ʿElyon ◆, ʾEl Roï ◆, ʾEl Shaddai ◆ | — | ✓ |
 | **YHWH Elohim** | — | — | ✓ |
@@ -117,35 +118,35 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **ʾEl Roï** | — | *Genèse* 16:13 | ✓ |
 | **Kohen** | kohen, kohanim, kohen gadol | *Genèse* 14:18 | ✓ |
 | **malʾakh** | malʾakhim | *Genèse* 16:7 | ✓ |
-| **shaliach** | shlichim | — | ✓ |
-| **shifchah** | shefachot | — | ✓ |
+| **shaliaḥ** | shliḥim | — | ✓ |
+| **shifḥah** | shefaḥot | — | ✓ |
 | **ʾemunah** | ʾEmunah, ʾemuna | *Genèse* 15:6 | ✓ |
 | **tsedaqah** | tsedaqah umishpat | *Genèse* 15:6 | ✓ |
 | **berith** | Berith | — | ✓ |
 | **tsedeq** | — | — | ✓ |
 | **tsadiq** | tsadiqim | *Genèse* 6:9 | ✓ |
 | **rashaʿ** | reshaʿim | *Genèse* 18:23 | ✓ |
-| **chesed** | — | *Genèse* 19:19 ; traitement définitif (plus ample) réservé à son locus central — *Exode* 34:6-7 et *Ruth* | ✓ |
+| **ḥesed** | — | *Genèse* 19:19 ; traitement définitif (plus ample) réservé à son locus central — *Exode* 34:6-7 et *Ruth* | ✓ |
 | **shalom** | — | — | ✓ |
 | **tov** | — | *Genèse* 1:4 | ✓ |
 | **tov meʾod** | — | — | ✓ |
-| **tov varaʿ** | Tov varaʿ | — | ✓ |
+| **tov waraʿ** | Tov varaʿ | — | ✓ |
 | **raʿ** | raʿat, raʿim | — | ✓ |
-| **chataʾ** | — | — | ✓ |
-| **chattat** | chataʾah, chataʾim | *Genèse* 4:7 | ✓ |
+| **ḥataʾ** | — | — | ✓ |
+| **ḥattat** | ḥataʾah, ḥataʾim | *Genèse* 4:7 | ✓ |
 | **davar** | devarim | *Genèse* 11:1 | ✓ |
 | **ʿirin** | — | — | ✓ |
 | **gibbarayaʾ** | — | — | ✓ |
 | **parashah** | parashiot | — | ✓ |
 | **basar** | — | — | ✓ |
-| **basar ʾechad** | — | — | ✓ |
+| **basar ʾeḥad** | — | — | ✓ |
 | **lev** | Lev, levav | — | ✓ |
 | **davaq** | — | — | ✓ |
 | **deveq** | devaqim | — | ✓ |
 | **qahal** | Qahal | — | ✓ |
-| **ʾechad** | — | *Genèse* 1:5 (*yom echad*) | ✓ |
+| **ʾeḥad** | — | *Genèse* 1:5 (*yom eḥad*) | ✓ |
 | **kli** | Kli, kelim, kelim | — | ✓ |
-| **chuqqah** | Chuqqah, chuqqot | — | ✓ |
+| **ḥuqqah** | Ḥuqqah, ḥuqqot | — | ✓ |
 | **tevel** | — | — | ✓ |
 | **shamayim** | — | — | ✓ |
 | **ʾeretz** | — | — | ✓ |
@@ -153,37 +154,37 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **seter** | — | — | ✓ |
 | **nistar** | nistarot, Nistarot | — | ✓ |
 | **maqom** | Maqom, ha-Maqom, ha-Maqom | — | ✓ |
-| **chozeh** | Chozeh | — | ✓ |
+| **ḥozeh** | Ḥozeh | — | ✓ |
 | **roʾeh** | Roʾeh | — | ✓ |
 | **roʿeh** | Roʿeh, roʿim | — | ✓ |
 | **mevaser** | Mevaser | — | ✓ |
 | **moreh** | Moreh | — | ✓ |
-| **laqach** | Laqach | — | ✓ |
+| **laqaḥ** | Laqaḥ | — | ✓ |
 | **ʾEl Shaddai** | — | *Genèse* 17:1 | ✓ |
 | **milah** | — | *Bereshit* 17 | ✓ |
 | **goy** | goyim | — | ✓ |
 | **ʿorlah** | ʿarel | — | ✓ |
 | **mishpat** | mishpatim | *Bereshit* 18 | ✓ |
 | **shofet** | shoftim | — | ✓ |
-| **ʿolam** | berith-olam, ʾachuzat-ʿolam, ledorot-olam, ʿad-ʿolam, leʿolam, meʿolam | *Genèse* 3:22 (*vechai leʿolam*) | ✓ |
-| **Sheʾol** | — | *Toledot Adam ve-Chavah* | ✓ |
-| **teshuvah** | — | *Toledot Adam ve-Chavah* | ✓ |
-| **ha-satan** | — | *Toledot Adam ve-Chavah* | ✓ |
-| **tevilah** | — | *Toledot Adam ve-Chavah* | ✓ |
-| **merkavah** | — | en corps de texte : *Toledot Adam ve-Chavah* | ✓ |
+| **ʿolam** | berith-olam, ʾaḥuzat-ʿolam, ledorot-olam, ʿad-ʿolam, leʿolam, meʿolam | *Genèse* 3:22 (*weḥai leʿolam*) | ✓ |
+| **Sheʾol** | — | *Toledot Adam ve-Ḥawwah* | ✓ |
+| **teshuvah** | — | *Toledot Adam ve-Ḥawwah* | ✓ |
+| **ha-satan** | — | *Toledot Adam ve-Ḥawwah* | ✓ |
+| **tevilah** | — | *Toledot Adam ve-Ḥawwah* | ✓ |
+| **merkavah** | — | en corps de texte : *Toledot Adam ve-Ḥawwah* | ✓ |
 | **Nefilim** | — | *Genèse* 6:4 | ✓ |
 | **gibbor** | gibborim, gibor | *Genèse* 6:4 | ✓ |
 | **naviʾ** | neviʾim, Neviʾim | — | ✓ |
 | **qodesh** | — | — | ✓ |
-| **Ruach ha-Qodesh** | — | — | ✓ |
-| **chokhmah** | — | — | ✓ |
+| **Ruaḥ ha-Qodesh** | — | — | ✓ |
+| **ḥokhmah** | — | — | ✓ |
 | **binah** | — | — | ✓ |
 | **ʿetsah** | — | — | ✓ |
 | **gevurah** | gevurot, gevurot | — | ✓ |
 | **daʿat** | — | — | ✓ |
 | **yirah** | yirat YHWH | — | ✓ |
-| **ʿanav** | ʿanavim | — | ✓ |
-| **ʿanavah** | — | — | ✓ |
+| **ʿanaw** | ʿanawim | — | ✓ |
+| **ʿanawah** | — | — | ✓ |
 | **ʿani** | ʿaniyim | — | ✓ |
 | **ʿoni** | — | — | ✓ |
 | **ʿanah** | — | — | ✓ |
@@ -224,7 +225,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - *Yohanan 1:1-18* — Le Prologue
 - *Gevurot ha-Neviʾim 2* — La Pentecôte
 - *Igeret ha-Ivrim* — Lettre aux Hébreux
-- *Machazeh Yohanan* — Apocalypse
+- *Maḥazeh Yohanan* — Apocalypse
 
 ## Les 228 leçons du journal
 
@@ -461,4 +462,4 @@ se découvre pas le jour où l'ordre de lecture changera.
 
 ---
 
-*602 fichiers parcourus · 441 fiches dans `lexique/`.*
+*601 fichiers parcourus · 441 fiches dans `lexique/`.*

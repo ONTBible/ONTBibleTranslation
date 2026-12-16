@@ -35,11 +35,11 @@ dans le sol ou déjà dans un mur.
 Deux emplois du mot se répondent dans les premiers chapitres, et le corpus ==ne
 les rapproche jamais==.
 
-D'un côté, au milieu du Jardin, les deux arbres : *ʿets hachayim*, l'arbre de la
+D'un côté, au milieu du Jardin, les deux arbres : *ʿets haḥayim*, l'arbre de la
 Vie, et l'arbre de la **daʿat** du **tov** et du **raʿ**. Ce sont des arbres
 qu'on regarde, dont on mange, et dont l'un sera fermé par les [[Keruvim]].
 
-De l'autre, la consigne à [[Noach]] : fais-toi une arche de *ʿatsei gofer* —
+De l'autre, la consigne à [[Noaḥ]] : fais-toi une arche de *ʿatsei gofer* —
 ==du bois de gofer==. Le corpus précise qu'on ignore ce qu'était ce bois, et il
 ajoute que cela n'importe pas : ce qui compte est la structure et sa fonction.
 
@@ -65,8 +65,8 @@ d'entre eux.
 
 ## Ce sur quoi cette fiche repose
 
-*Bereshit* 2 pour les arbres du Jardin, *Bereshit* 3 pour *ʿets hachayim*,
-*Bereshit* 6 pour *ʿatsei gofer*. Le *Toledot Adam ve-Chavah* revient à l'arbre
+*Bereshit* 2 pour les arbres du Jardin, *Bereshit* 3 pour *ʿets haḥayim*,
+*Bereshit* 6 pour *ʿatsei gofer*. Le *Toledot Adam ve-Ḥawwah* revient à l'arbre
 de la Vie et à l'onction qu'on en demande.
 
 Les grands emplois sont encore devant : le bois de l'**ʿolah** qu'un fils porte
@@ -81,7 +81,7 @@ nom. *gan*, l'espace où ces arbres sont plantés. *tevah*, faite de ce bois.
 
 ## Formes
 
-ʿets · ʿetz · ets · etz · ʿetsim · ʿatsei · ʿets gofer · ʿets hachayim ·
+ʿets · ʿetz · ets · etz · ʿetsim · ʿatsei · ʿets gofer · ʿets haḥayim ·
 ʿets hadaʿat
 
 ## Source

@@ -20,7 +20,7 @@ Et le mot circule ensuite dans cette famille comme un fil. Une femme mal aimée 
 
 Puis vient la reprise qui donne au mot toute sa portée. Un buisson brûle sans se consumer, une voix appelle un berger par son nom, et la première chose qu'elle lui dit est celle-ci : *raʾoh raʾiti ʾet **ʿoni** ʿami ʾasher beMitsrayim* — ==voir, j'ai vu la courbure de mon peuple qui est en [[Mitsrayim]]==. Puis : *j'ai entendu leur cri*.
 
-C'est exactement ce qui avait été dit à la source. ==Le même mot, le même verbe de perception==, et l'un des deux termes est une **shifchah** en fuite, l'autre tout un peuple. Le corpus ne hiérarchise pas : la courbure d'une femme sans statut et celle d'un peuple entier sous la corvée sont nommées par ==le même nom==, et vues par le même regard. Quiconque a lu la scène de la source sait déjà, en arrivant au buisson, ce qui va suivre.
+C'est exactement ce qui avait été dit à la source. ==Le même mot, le même verbe de perception==, et l'un des deux termes est une **shifḥah** en fuite, l'autre tout un peuple. Le corpus ne hiérarchise pas : la courbure d'une femme sans statut et celle d'un peuple entier sous la corvée sont nommées par ==le même nom==, et vues par le même regard. Quiconque a lu la scène de la source sait déjà, en arrivant au buisson, ce qui va suivre.
 
 Voilà ce que le mot porte, et ce que « misère » ou « affliction » laissent tomber. ==Le **ʿoni** n'est pas un malheur qui arrive ; c'est un poids que quelqu'un a posé==, et le corpus tient qu'il est perçu — entendu à la source, vu au buisson — avant même qu'on l'ait crié.
 

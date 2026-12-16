@@ -18,6 +18,9 @@ français ne descend jamais. ==Faute probable== : le lire comme le « qu » de
 Le `v` est un ==vet==, le *bet* privé de son point. La fiche de **davaq** explique
 pourquoi cette lettre-là s'écrit tantôt `v` et tantôt `b` selon sa place dans le
 mot.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## La chose, avant le mot
 
@@ -100,7 +103,7 @@ dans le corpus qu'aux deux endroits où quelqu'un met une jonction à l'épreuve
 ## Voir aussi
 
 **davaq**, le verbe dont il sort, et où l'on voit ce que « tenir contre » veut
-dire quand il n'y a plus de bronze en jeu. La chuqqah des deux **kelim** et du
+dire quand il n'y a plus de bronze en jeu. La ḥuqqah des deux **kelim** et du
 seuil, qui part de ces deux mêmes ateliers pour en tirer autre chose.
 
 ## Formes

@@ -8,7 +8,7 @@
 
 (*Loudim* / לוּדִים) — un ==peuple d'Afrique du Nord==, dans la sphère de [[Mitsrayim]].
 
-À ne pas confondre avec [[Loud]], fils de [[Shem-fils-de-Noach]] : ==deux peuples distincts portant un **Shem** proche dans deux lignées différentes==. Le corpus les range séparément et ne les relie pas.
+À ne pas confondre avec [[Loud]], fils de [[Shem-fils-de-Noaḥ]] : ==deux peuples distincts portant un **Shem** proche dans deux lignées différentes==. Le corpus les range séparément et ne les relie pas.
 
 ## Ce que le corpus en fait
 
@@ -18,7 +18,7 @@ Le corpus ne les reprend pas ailleurs sous cette forme. Ce qu'ils tiennent dans 
 
 ## Voir aussi
 
-Sa maison : [[Mitsrayim]] son père, [[Cham]] son grand-père ; ses frères [[ʿAnamim]], [[Lehabim]], [[Naftuchim]], [[Patrusim]], [[Kasluchim]].
+Sa maison : [[Mitsrayim]] son père, [[Ḥam]] son grand-père ; ses frères [[ʿAnamim]], [[Lehabim]], [[Naftuḥim]], [[Patrusim]], [[Kasluḥim]].
 
 Le **Shem** voisin, dans l'autre lignée : [[Loud]].
 

@@ -5,6 +5,9 @@
 *Sav-te-KHA* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
 Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allemand *Bach*. ==Ni un *k*, ni un « ch » de « chat »==.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Le Shem
 
@@ -22,7 +25,7 @@ Dans un corpus où nommer c'est faire entrer dans l'ordre, ==un peuple nommé un
 
 ## Voir aussi
 
-Sa maison : [[Koush]] son père, [[Cham]] son grand-père ; ses frères [[Sevaʾ]], [[Chavilah]], [[Savtaʾ]], [[Raʿamah]].
+Sa maison : [[Koush]] son père, [[Ḥam]] son grand-père ; ses frères [[Sevaʾ]], [[Ḥawilah]], [[Savtaʾ]], [[Raʿamah]].
 
 ## Source
 

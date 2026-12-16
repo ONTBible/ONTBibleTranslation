@@ -6,7 +6,7 @@
 
 Le *ʿ* est un ==ayin== : le fond de la gorge se resserre comme pour le het, ==mais les cordes vibrent== — un son plein, un peu étranglé. Il se marque et il se prononce (§2.9, décision du 9 septembre 2026).
 
-Et le *a* qui le précède n'est pas une voyelle du mot : c'est le ==patach furtif==, un /a/ que l'hébreu glisse avant un ayin ou un het final pour qu'il puisse se dire. Le mécanisme est exactement celui de **Ruach**, qu'on prononce *ROU-ach* et non « rouh ». Voilà pourquoi l'accent ne descend pas sur cette syllabe : ==elle n'en est pas vraiment une==.
+Et le *a* qui le précède n'est pas une voyelle du mot : c'est le ==patach furtif==, un /a/ que l'hébreu glisse avant un ayin ou un het final pour qu'il puisse se dire. Le mécanisme est exactement celui de **Ruaḥ**, qu'on prononce *ROU-ach* et non « rouh ». Voilà pourquoi l'accent ne descend pas sur cette syllabe : ==elle n'en est pas vraiment une==.
 
 ==La faute probable== : lire *ze-RA* à la française, en avalant la fin. Le mot ne finit pas sur la voyelle, il finit ==dans la gorge==.
 

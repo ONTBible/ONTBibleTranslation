@@ -27,7 +27,7 @@ C'est ce qui décide du mot, et ça se mesure. Sept emplois, et ==six d'entre eu
     Iyov 33:15         même formule, même heure
     Mishlei 19:15      la paresse FAIT TOMBER une **tardemah**
 
-Le septième, *Yeshayahu* 29:10, change de verbe et garde la structure : **YHWH** ==verse== sur eux une **Ruach** de **tardemah**.
+Le septième, *Yeshayahu* 29:10, change de verbe et garde la structure : **YHWH** ==verse== sur eux une **Ruaḥ** de **tardemah**.
 
 ==Personne, dans aucun de ces versets, n'entre dans une **tardemah**.== Elle tombe, ou on la verse. Le sujet est toujours ==celui sur qui==, jamais celui qui.
 
@@ -69,4 +69,4 @@ Racine : 7290 · *radam*, ==déclaré à part par le témoin== et non repris ici
 
 ## Voir aussi
 
-L'**ʾishah** édifiée pendant la première, la **berith** conclue pendant la seconde. Le **seter**, qui ne juge pas non plus ce qui s'y tient. Et **laqach**, la saisie qui ne se négocie pas — l'autre mot du corpus pour ce qui vous arrive sans votre accord.
+L'**ʾishah** édifiée pendant la première, la **berith** conclue pendant la seconde. Le **seter**, qui ne juge pas non plus ce qui s'y tient. Et **laqaḥ**, la saisie qui ne se négocie pas — l'autre mot du corpus pour ce qui vous arrive sans votre accord.

@@ -5,6 +5,9 @@
 *É-REV* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
 Le *v* est un ==vet== : le même signe que le *b*, sans le point qui le durcit.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Ce que le mot dit
 
@@ -29,7 +32,7 @@ La formule du récit d'ouverture dit ==le soir, puis le matin==. On y a vu une b
 
 L'ordre suit ce que fait la journée : on part du ==mêlé== et l'on va vers le ==distinct==. Chaque jour du récit refait, en petit, le geste qui fonde le récit entier — quelque chose passe de l'indistinct à l'ordonné.
 
-Le mot du commencement, *tohu vavohu*, dit d'ailleurs la même chose : ==sans ordre ni fonction ni habitant==. Le soir en est l'écho quotidien.
+Le mot du commencement, *tohu wavohu*, dit d'ailleurs la même chose : ==sans ordre ni fonction ni habitant==. Le soir en est l'écho quotidien.
 
 ## Ce sur quoi cette fiche repose
 

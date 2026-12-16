@@ -16,7 +16,7 @@ C'est ce qui le distingue de tous les autres envoyés nommés : ==il porte le No
 
 ## Ce que le corpus en fait
 
-Il paraît dans le *Chazon Avraham*, où il est ==le médiateur angélique== qui accompagne [[ʾAvraham]] dans la traversée.
+Il paraît dans le *Ḥazon Avraham*, où il est ==le médiateur angélique== qui accompagne [[ʾAvraham]] dans la traversée.
 
 Et le corpus place là ==une difficulté qu'il ne résout pas==. Un envoyé qui porte le Nom dans son **Shem** se tient à la limite exacte de ce que le §3 dit du **malʾakh** : *l'ambiguïté délibérée du texte — le **malʾakh** parle parfois en son propre nom, parfois comme **YHWH** lui-même*.
 
@@ -28,6 +28,6 @@ L'ONT ne tranche pas. Et le §3 pose la règle pour tout nouvel être céleste n
 
 Les autres envoyés nommés : [[Mikhaʾel]], [[Rafaʾel]].
 
-Où il paraît : le *Chazon Avraham*.
+Où il paraît : le *Ḥazon Avraham*.
 
 Ce qu'il exerce : la fonction de **malʾakh**.

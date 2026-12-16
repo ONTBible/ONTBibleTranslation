@@ -26,11 +26,11 @@ Sa phrase, si l'on écoute bien, n'est pas de l'incrédulité pure — c'est ==l
 
 Puis on lui dit qu'elle a ri. Elle le nie — ==elle eut peur==, précise le texte. Et la réponse ne la condamne pas : *non, tu as ri*.
 
-Le corpus ne moralise pas. ==Il garde.== Et le nom du fils gardera le rire avec lui : ==Yitschaq==, *il rit* — de sorte que le doute de sa mère est ==inscrit dans le **Shem** de l'héritier==, et prononcé chaque fois qu'on l'appelle.
+Le corpus ne moralise pas. ==Il garde.== Et le nom du fils gardera le rire avec lui : ==Yitsḥaq==, *il rit* — de sorte que le doute de sa mère est ==inscrit dans le **Shem** de l'héritier==, et prononcé chaque fois qu'on l'appelle.
 
 ## Sa mort, et le premier morceau de terre
 
-Elle meurt à [[Chevron]], et [[ʾAvraham]] achète pour l'ensevelir la grotte de Makhpelah — comptant l'argent devant témoins, refusant qu'on la lui donne.
+Elle meurt à [[Ḥevron]], et [[ʾAvraham]] achète pour l'ensevelir la grotte de Makhpelah — comptant l'argent devant témoins, refusant qu'on la lui donne.
 
 C'est ==le seul terrain== que celui à qui toute la terre est promise possédera jamais de son vivant. Un tombeau. La promesse tient sur une **berith** ; ce qu'il tient dans la main est ==l'endroit où il pose sa **ʾishah**==.
 
@@ -42,7 +42,7 @@ C'est ==le seul terrain== que celui à qui toute la terre est promise possédera
 
 Ce qu'elle était : [[Sarai]].
 
-Sa maison : [[ʾAvraham]] son **ʾish**, ==Yitschaq== son fils, [[Hagar]] et ==Ishmaʿel== qu'elle renvoie.
+Sa maison : [[ʾAvraham]] son **ʾish**, ==Yitsḥaq== son fils, [[Hagar]] et ==Ishmaʿel== qu'elle renvoie.
 
 Ce que son **Shem** touche : la reformulation simultanée de celui d'[[ʾAvraham]], et la **berith** de *Bereshit* 17.
 

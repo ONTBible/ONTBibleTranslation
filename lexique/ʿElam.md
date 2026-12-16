@@ -10,7 +10,7 @@
 
 ## Ce que le corpus en fait
 
-Sa place ==en tête de la liste de [[Shem-fils-de-Noach]]== n'est pas anodine : elle souligne ==l'étendue orientale du monde sémitique==, bien au-delà de ce qu'on lui prête d'ordinaire.
+Sa place ==en tête de la liste de [[Shem-fils-de-Noaḥ]]== n'est pas anodine : elle souligne ==l'étendue orientale du monde sémitique==, bien au-delà de ce qu'on lui prête d'ordinaire.
 
 Et le corpus prophétique lui donne ==une destinée double==, ce qui est rare.
 
@@ -22,7 +22,7 @@ Un peuple de la table des nations reçoit donc, comme Israël, ==une dispersion 
 
 ## Voir aussi
 
-Sa maison : [[Shem-fils-de-Noach]] son père ; ses frères [[ʾAssur]], [[ʾArpakhshad]], [[Loud]], [[ʾAram]].
+Sa maison : [[Shem-fils-de-Noaḥ]] son père ; ses frères [[ʾAssur]], [[ʾArpakhshad]], [[Loud]], [[ʾAram]].
 
 Où le corpus le reprend : *Yeshayahu* 21, et l'oracle de *Yirmeyahu* 49.
 

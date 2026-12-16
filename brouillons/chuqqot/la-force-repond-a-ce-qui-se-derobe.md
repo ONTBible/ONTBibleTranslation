@@ -1,6 +1,6 @@
 # La force répond à ce qui se dérobe — et cesse avec lui
 
-*(chuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
+*(ḥuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
 
 ---
 
@@ -26,33 +26,33 @@ Elle est ==au milieu==. Et un milieu, ça se traverse.
 
 ### Le mot ne dit jamais la plénitude — il dit la prise
 
-Le mot hébreu est *chazaq* (*chazaq* / חָזַק). On le traduit « être fort », et
+Le mot hébreu est *ḥazaq* (*ḥazaq* / חָזַק). On le traduit « être fort », et
 la traduction n'est pas fausse ; elle est ==muette sur ce que le mot fait==.
 
 Alors regarde ce que la racine donne ailleurs dans la langue. C'est là qu'on la
 surprend à dire ce qu'elle dit vraiment, et le corpus est ici d'une constance
 qui ne laisse aucune place au doute.
 
-*chazaq*, c'est ==la main qui empoigne quelqu'un qui ne bouge pas==. En *Genèse*
+*ḥazaq*, c'est ==la main qui empoigne quelqu'un qui ne bouge pas==. En *Genèse*
 19:16, les **ʾanashim** saisissent la main de [[Lot]], celle de sa **ʾishah** et
 celle de ses deux filles, parce que l'homme s'attarde et que la ville va
 tomber. Quatre mains sont nommées, et ==aucune ne s'est levée d'elle-même==.
 
-*chazaq*, c'est ==la main qu'on referme sur un enfant qui glisse==. En *Genèse*
+*ḥazaq*, c'est ==la main qu'on referme sur un enfant qui glisse==. En *Genèse*
 21:18, [[Hagar]] est dans le désert, l'outre est vide, elle a posé le petit
 sous un arbrisseau pour ne pas le voir mourir — et il lui est dit de le
 relever, et ==de tenir sa main ferme sur lui==. C'est le mot. C'est la même
 main.
 
-*chazaq*, c'est ==la brèche qu'on rebouche==. Le livre qui en porte le plus est
+*ḥazaq*, c'est ==la brèche qu'on rebouche==. Le livre qui en porte le plus est
 *Néhémie* — quarante-deux emplois, et ==trente-cinq dans le seul chapitre 3==.
 Là, le mot ne veut plus dire « être fort » du tout : il veut dire ==réparer sa
-portion de mur==. Un homme après l'autre, on lit « untel *hechezik* » — untel a
+portion de mur==. Un homme après l'autre, on lit « untel *heḥezik* » — untel a
 empoigné, untel a tenu, untel a repris son pan de muraille écroulée. La langue
 a fait de « être fort » le verbe ordinaire de ==la réfection d'une brèche==, et
 elle ne l'a pas fait par hasard.
 
-*chazaq*, c'est aussi ==ce qui pèse sur vous du dehors==. La famine *chazaq* sur
+*ḥazaq*, c'est aussi ==ce qui pèse sur vous du dehors==. La famine *ḥazaq* sur
 la terre (*Genèse* 41:56-57 ; 47:20) : elle est forte au sens où ==elle serre==,
 où elle ne lâche pas. Et c'est encore lui quand un mourant ==se raidit== pour
 s'asseoir sur son lit (*Genèse* 48:2), ou quand un *lev* est rendu dur et cesse
@@ -65,7 +65,7 @@ en sens inverse.== Pas un seul emploi du mot ne dit une plénitude, une richesse
 une abondance. Le français a d'autres mots pour cela, et l'hébreu aussi — mais
 ce ne sont pas ceux-là.
 
-> ==*chazaq* ne nomme jamais ce qu'un être possède. Il nomme ce qu'un être fait
+> ==*ḥazaq* ne nomme jamais ce qu'un être possède. Il nomme ce qu'un être fait
 > quand quelque chose lui échappe.==
 
 ### Son contraire n'est pas la faiblesse — c'est la main qui lâche
@@ -73,19 +73,19 @@ ce ne sont pas ceux-là.
 La langue le confirme par son antonyme, et c'est le contrôle le plus propre
 qu'on puisse demander à un mot : ==de quoi est-il l'inverse ?==
 
-Le contraire de *chazaq* est *rafah* (*rafah* / רָפָה) — ==se relâcher, laisser
+Le contraire de *ḥazaq* est *rafah* (*rafah* / רָפָה) — ==se relâcher, laisser
 retomber, lâcher prise==. Dix versets du corpus font paraître les deux mots
 ensemble, et ils disent tous la même scène : des mains.
 
 *Jérémie* 6:24 — *« nous avons entendu la nouvelle, nos mains ont *rafah* »*.
-*Néhémie* 6:9 — *« maintenant, *chazzeq* mes mains »*. *2 Chroniques* 15:7 —
-*« vous, soyez *chazaq*, et que vos mains ne *rafah* pas »*. *Proverbes* 4:13 —
+*Néhémie* 6:9 — *« maintenant, *ḥazzeq* mes mains »*. *2 Chroniques* 15:7 —
+*« vous, soyez *ḥazaq*, et que vos mains ne *rafah* pas »*. *Proverbes* 4:13 —
 *« tiens ferme à la correction, ne la lâche pas »*.
 
 Comprends ce que cela décide. Si le contraire de la force était la faiblesse,
 la force serait ==une quantité== qu'on aurait plus ou moins. Mais le contraire
 de la force, dans cette langue, est ==le relâchement d'une prise==. Ce qui veut
-dire que *chazaq* et *rafah* ne mesurent rien du tout : ils décrivent ==deux
+dire que *ḥazaq* et *rafah* ne mesurent rien du tout : ils décrivent ==deux
 états d'une main sur une chose qui n'est pas acquise==.
 
 Une main ne serre que ce qu'elle risque de perdre.
@@ -97,7 +97,7 @@ Voici maintenant le point qui renverse tout, et il tient dans un seul verbe.
 Quand **YHWH** commande la force, il la motive. Toujours. Et ==jamais par la
 capacité de celui à qui il parle==.
 
-*Deutéronome* 31:6 : *« Soyez *chazaq* et *ʾamats*, ne craignez pas, ne
+*Deutéronome* 31:6 : *« Soyez *ḥazaq* et *ʾamats*, ne craignez pas, ne
 tremblez pas devant eux — car **YHWH** ton **ʾElohim**, c'est lui qui marche
 avec toi ; ==il ne te *rafah* pas== et ne t'abandonne pas. »*
 
@@ -108,7 +108,7 @@ mot pour mot en *1 Chroniques* 28:20, quand un roi passe un chantier à son
 fils.
 
 Et le compagnon obligé de la formule est toujours le même : ==ne crains pas==.
-Sept fois sur sept, *chazaq weʾamats* arrive collé à *al tira*. Or la peur n'est
+Sept fois sur sept, *ḥazaq weʾamats* arrive collé à *al tira*. Or la peur n'est
 pas l'inverse du courage : c'est ==l'état d'un **kli** devant ce dont il ne voit
 pas l'issue==. On ne dit jamais « ne crains pas » à propos de ce qui est sous
 les yeux et déjà réglé.
@@ -127,7 +127,7 @@ confirmer.
 
 ### Ce que la force est, une fois dit en hébreu
 
-La première chuqqah du corpus a posé que l'**ʿolam** n'est ni un lieu ni une
+La première ḥuqqah du corpus a posé que l'**ʿolam** n'est ni un lieu ni une
 durée : c'est ==le fait qu'il y ait quelque chose qui échappe à un regard
 donné==. Non pas *où ?*, non pas *combien de temps ?*, mais ==pour qui, et à
 quelle condition ?==
@@ -141,7 +141,7 @@ garder ne s'impose pas d'elle-même ; le mur n'est pas debout ; la main de
 Dans chacun de ces cas, le **kli** doit ==tenir à ce qui est dans son **ʿolam**==,
 et cette tenue lui coûte.
 
-> ==Ce coût est ce que la langue appelle *chazaq*.== La force n'est pas une
+> ==Ce coût est ce que la langue appelle *ḥazaq*.== La force n'est pas une
 > qualité de l'être : c'est ==la dépense d'un **kli** qui tient à ce qui ne se
 > montre pas à lui==.
 
@@ -152,7 +152,7 @@ spéculation : ==là où rien ne se dérobe, il n'y a plus rien à tenir==.
 
 ### Là où le mot ne paraît pas — et c'est mesurable
 
-*chazaq* paraît ==290 fois== dans le corpus hébreu. Dans tout *Bereshit*, il
+*ḥazaq* paraît ==290 fois== dans le corpus hébreu. Dans tout *Bereshit*, il
 paraît ==six fois==. Et la première de ces six est ==*Genèse* 19:16==.
 
 Arrête-toi là-dessus, parce que c'est vérifiable et que ça ne se plaide pas.
@@ -169,7 +169,7 @@ régime ordinaire==. Rien n'y est retenu ; il n'y a donc rien à quoi il faille
 tenir contre le doute.
 
 C'est la même structure, vue par l'autre bout : ==pas d'**ʿolam** pour ce
-**kli**-là, donc pas de *chazaq*==. Le mot n'était pas interdit dans le Jardin.
+**kli**-là, donc pas de *ḥazaq*==. Le mot n'était pas interdit dans le Jardin.
 Il n'avait ==rien à y faire==.
 
 *(Un mot d'honnêteté, qui sera repris au joint faible : une absence ne démontre
@@ -200,8 +200,8 @@ chose promise n'a ==jamais paru à aucun de ceux qui vont entrer==.
 C'est le texte décisif, et il est décisif parce qu'il porte ==les deux états à
 la fois==, à sept versets d'écart, sans qu'on ait à joindre deux livres.
 
-Au verset 2, une **ruach** unique repose sur le roi promis, et elle porte six
-capacités appariées : la **chokhmah** et la **binah**, l'**ʿetsah** et la
+Au verset 2, une **ruaḥ** unique repose sur le roi promis, et elle porte six
+capacités appariées : la **ḥokhmah** et la **binah**, l'**ʿetsah** et la
 **gevurah**, la **daʿat** et la **yirat YHWH**. La **gevurah** est là, et elle y
 est à sa place : ==le champ, à ce moment du texte, est encore un champ où il
 faut faire aboutir contre quelque chose==.
@@ -216,7 +216,7 @@ que== :
 Trois choses sont dans cette phrase, et il faut les prendre une à une.
 
 ==Le verbe est *maleʾ*== — remplir. C'est le verbe même de *Ésaïe* 6:3, *toute
-l'**ʾeretz** est remplie de son **kavod***, sur lequel la chuqqah de **YHWH**
+l'**ʾeretz** est remplie de son **kavod***, sur lequel la ḥuqqah de **YHWH**
 **ha-Maqom** s'appuie déjà. Remplir ne veut pas dire « être présent en beaucoup
 d'endroits » : cela veut dire ==qu'il ne reste nulle part de vide==.
 
@@ -243,7 +243,7 @@ On demande alors : *« la force de **YHWH** cesserait-elle donc ? »* La questio
 est mal posée, et elle est mal posée parce que le français n'a qu'un mot là où
 l'hébreu en a trois.
 
-*chazaq* ==tient contre==. Il lui faut quelque chose qui cède, qui glisse ou qui
+*ḥazaq* ==tient contre==. Il lui faut quelque chose qui cède, qui glisse ou qui
 pousse en sens inverse — c'est tout ce qui précède.
 
 La **gevurah** ==fait aboutir==. Le corpus la sépare déjà du **gibbor** : le
@@ -279,14 +279,14 @@ Voici l'objection que tout lecteur va former, et elle est bonne : ==le plus
 grand porteur de force du corpus est aussi celui que le corpus déclare le plus
 bas==.
 
-*Nombres* 12:3 : *« et l'**ʾish** [[Mosheh]] était *ʿanav* au plus haut point,
+*Nombres* 12:3 : *« et l'**ʾish** [[Mosheh]] était *ʿanaw* au plus haut point,
 ==plus que tout **ha-ʾAdam** qui est sur la face de l'*ʾadamah*== »*. Le même
 homme tend la main sur une mer, se tient seul entre un peuple et un jugement, et
 porte quarante ans une charge que personne d'autre ne soulève.
 
 Ce n'est pas un paradoxe. C'est ==la condition==.
 
-*ʿanav* dit ==bas==, ==abaissé==. Et la cinquième chuqqah a posé ce qu'est un
+*ʿanaw* dit ==bas==, ==abaissé==. Et la cinquième ḥuqqah a posé ce qu'est un
 **kli** : ==ce qui est apte à recevoir==, et dont l'aptitude décide de ce qui
 peut passer. Un **kli** plein de lui-même ==n'a pas de place==. Un **kli** bas
 en a.
@@ -318,14 +318,14 @@ bord==.
 
 ### Et la scène qui dit tout, parce qu'elle est la première
 
-Retourne au premier *chazaq* du corpus. C'est la prise la plus dure de tout
+Retourne au premier *ḥazaq* du corpus. C'est la prise la plus dure de tout
 *Bereshit* : deux **ʾanashim** empoignent quatre mains d'un homme qui ne veut
 pas partir, et le tirent hors d'une ville.
 
 Le verset donne le motif de cette prise, et ce n'est pas la dureté. Il dit :
-==dans la *chemlah* de **YHWH** sur lui== — l'épargne, la retenue qui préserve.
+==dans la *ḥemlah* de **YHWH** sur lui== — l'épargne, la retenue qui préserve.
 
-Voilà toute la chuqqah dans une ligne de récit. ==La main était ferme parce que
+Voilà toute la ḥuqqah dans une ligne de récit. ==La main était ferme parce que
 l'homme était lent. Ce qui tenait la main n'était pas de la fermeté.==
 
 Voici la vérité, au regard de l'ontologie hébraïque antique.
@@ -334,74 +334,74 @@ Voici la vérité, au regard de l'ontologie hébraïque antique.
 
 ==Le silence du Jardin est un silence, et un silence ne démontre pas.==
 
-C'est la pièce la plus visible de cette chuqqah, et c'est la plus fragile. Que
-*chazaq* n'entre dans le corpus qu'en *Genèse* 19:16 est ==un fait mesuré==. Que
+C'est la pièce la plus visible de cette ḥuqqah, et c'est la plus fragile. Que
+*ḥazaq* n'entre dans le corpus qu'en *Genèse* 19:16 est ==un fait mesuré==. Que
 ce soit ==parce que== rien ne se dérobait avant est ==une lecture==. Le corpus ne
 dit nulle part qu'il n'y avait pas besoin de force dans le Jardin ; il n'emploie
 pas le mot, ce qui n'est pas la même chose. Et le récit du Jardin est ==court== :
 beaucoup de mots n'y paraissent pas.
 
-Ce que la chuqqah peut soutenir sans réserve est plus modeste et suffit : ==le
+Ce que la ḥuqqah peut soutenir sans réserve est plus modeste et suffit : ==le
 mot, partout où il paraît, suppose une prise sur ce qui n'est pas acquis==. Les
 290 emplois le montrent ; les six de *Bereshit* le montrent ; aucun ne le
 contredit. Le silence du Jardin ==s'accorde== avec cela, il ne le fonde pas.
 
 ==Le mot de *Ésaïe* 11:9 n'est pas celui que le corpus déclare.== Le verset
 écrit *deʿah*, et l'ONT déclare **daʿat**. Même racine, ==pas le même mot== :
-deux formes sœurs, et la chuqqah s'appuie sur la parenté. Un lecteur a le droit
+deux formes sœurs, et la ḥuqqah s'appuie sur la parenté. Un lecteur a le droit
 de peser autrement cette distance — c'est la même prudence que la première
-chuqqah s'impose sur *ʿelem* et *ʿalmah*.
+ḥuqqah s'impose sur *ʿelem* et *ʿalmah*.
 
 ==Et une confusion qu'il faut interdire d'avance.== Dire que plus rien ne se
 dérobera ==à la créature== n'est pas dire que **YHWH** cessera de dépasser ce
-qu'elle en tient. La deuxième chuqqah pose qu'il n'a ==aucun **ʿolam**==, parce
+qu'elle en tient. La deuxième ḥuqqah pose qu'il n'a ==aucun **ʿolam**==, parce
 qu'il est ce dans quoi tout **ʿolam** se tient — ==c'est un énoncé sur lui, non
 sur nous==. Les deux phrases n'ont ni le même sujet ni la même portée, et les
 faire glisser l'une dans l'autre produirait une créature qui aurait fait le tour
 de son **ʾElohim**.
 
-==Et ce que cette chuqqah ne décrit pas.== Elle ne dit rien de ce qu'on verra.
-La limite est celle que la première chuqqah s'est donnée, et elle vaut ici
+==Et ce que cette ḥuqqah ne décrit pas.== Elle ne dit rien de ce qu'on verra.
+La limite est celle que la première ḥuqqah s'est donnée, et elle vaut ici
 entièrement : ==le mot nomme le dérobement, il ne décrit pas ce qui se dérobe==.
 Annoncer que rien ne se dérobera n'est donc pas ==une description de ce qui
 paraîtra==, et toute page qu'on écrirait là-dessus ne viendrait plus du texte.
 
-==Enfin, *ʿanav* n'est pas tranché.== La racine ענה porte plusieurs familles que
-l'hébreu écrit pareil, et l'on tire volontiers de l'une d'elles que l'*ʿanav*
+==Enfin, *ʿanaw* n'est pas tranché.== La racine ענה porte plusieurs familles que
+l'hébreu écrit pareil, et l'on tire volontiers de l'une d'elles que l'*ʿanaw*
 serait ==celui qui répond==, l'être ajusté au réel. C'est une lecture séduisante
-et la chuqqah ==ne s'appuie pas dessus== : elle ne retient que ce qui n'est pas
+et la ḥuqqah ==ne s'appuie pas dessus== : elle ne retient que ce qui n'est pas
 disputé — ==bas==. Le reste demande un arbitrage que le corpus n'a pas rendu.
 
 ---
 
-### Notes de la chuqqah
+### Notes de la ḥuqqah
 
-- *==Cette chuqqah est écrite d'après un échange de l'auteur==, déposé dans *restranscriptions/* sous le titre « Force divine et l'ordre éternel ». Elle n'en est pas la transcription : la matière était un échange, elle est rendue en un seul corps, dans sa voix. L'énoncé est le sien — *« la force est réponse à une nécessité […] si tout est réparé plus besoin de force ; la douceur, la tendresse sont donc des choses bien plus importantes parce que c'est ce qui restera à la fin »*. Le relevé du mot dans le témoin hébreu, l'ordre des raisons et le balisage sont du vault.*
+- *==Cette ḥuqqah est écrite d'après un échange de l'auteur==, déposé dans *restranscriptions/* sous le titre « Force divine et l'ordre éternel ». Elle n'en est pas la transcription : la matière était un échange, elle est rendue en un seul corps, dans sa voix. L'énoncé est le sien — *« la force est réponse à une nécessité […] si tout est réparé plus besoin de force ; la douceur, la tendresse sont donc des choses bien plus importantes parce que c'est ce qui restera à la fin »*. Le relevé du mot dans le témoin hébreu, l'ordre des raisons et le balisage sont du vault.*
 
-- *==Le titre de la matière porte deux mots que l'ONT refuse, et c'est par là qu'il a fallu commencer.== « Éternel » est précisément ce que le §2.5 écarte en déclarant **ʿolam** intraduisible : l'hébreu ne pense pas une durée sans fin mais ==l'horizon qui se dérobe==. Un « ordre éternel » n'est donc pas un ordre qui dure toujours — c'est ==un ordre dont on ne voit pas le bord==, et c'est ce déplacement qui a rendu la chuqqah possible. « Force divine », de son côté, recouvre trois mots que le corpus sépare déjà : *chazaq*, **gevurah**, **kavod**.*
+- *==Le titre de la matière porte deux mots que l'ONT refuse, et c'est par là qu'il a fallu commencer.== « Éternel » est précisément ce que le §2.5 écarte en déclarant **ʿolam** intraduisible : l'hébreu ne pense pas une durée sans fin mais ==l'horizon qui se dérobe==. Un « ordre éternel » n'est donc pas un ordre qui dure toujours — c'est ==un ordre dont on ne voit pas le bord==, et c'est ce déplacement qui a rendu la ḥuqqah possible. « Force divine », de son côté, recouvre trois mots que le corpus sépare déjà : *ḥazaq*, **gevurah**, **kavod**.*
 
-- *==Une distinction de la matière a été remplacée, et il faut le dire.== L'échange oppose une « **gevurah** fonctionnelle » à une « **gevurah** ontologique ». Le couple fonction/essence est ==une catégorie grecque==, et le §4.7 l'interdit dans le corpus. Or la distinction visée est juste et la langue la porte déjà par ses propres mots : ce qui répond à une brèche est *chazaq*, ce qui pèse est le **kavod**. ==Le signal du §4.7 a joué exactement comme il devait== — l'argument ne tenait pas par sa catégorie, il tenait mieux sans elle.*
+- *==Une distinction de la matière a été remplacée, et il faut le dire.== L'échange oppose une « **gevurah** fonctionnelle » à une « **gevurah** ontologique ». Le couple fonction/essence est ==une catégorie grecque==, et le §4.7 l'interdit dans le corpus. Or la distinction visée est juste et la langue la porte déjà par ses propres mots : ce qui répond à une brèche est *ḥazaq*, ce qui pèse est le **kavod**. ==Le signal du §4.7 a joué exactement comme il devait== — l'argument ne tenait pas par sa catégorie, il tenait mieux sans elle.*
 
-- *==*chazaq* n'est pas déclaré intraduisible==, et il porte toute cette chuqqah. « Être fort » ne dit ni la main sur le mur de *Néhémie* 3, ni la prise sur [[Lot]], ni la famine qui serre ; et son contraire n'est pas la faiblesse mais *rafah*, le relâchement d'une prise — ce qu'aucun couple français ne rend. ==À trancher par l'auteur== : la règle des termes chargés lui réserve toute déclaration neuve. Deux autres attendent avec lui — *rafah*, et *ʿanav*, dont la fiche n'existe pas encore.*
+- *==*ḥazaq* n'est pas déclaré intraduisible==, et il porte toute cette ḥuqqah. « Être fort » ne dit ni la main sur le mur de *Néhémie* 3, ni la prise sur [[Lot]], ni la famine qui serre ; et son contraire n'est pas la faiblesse mais *rafah*, le relâchement d'une prise — ce qu'aucun couple français ne rend. ==À trancher par l'auteur== : la règle des termes chargés lui réserve toute déclaration neuve. Deux autres attendent avec lui — *rafah*, et *ʿanaw*, dont la fiche n'existe pas encore.*
 
-- *==Ce que la chuqqah laisse dehors, et qui est la majeure partie de la matière.== L'échange déplie les neuf dons de la **Ruach** en une structure « lire / reconstruire », relit *1 Corinthiens* 13 sur la cessation des dons, et range trois catégories d'adversaires — les **Nefilim** désincarnés, les *sarim* désaxés, les **ʾanashim** de travers — vers une seconde mort entendue comme annihilation et non comme l'enfer d'Occident. ==Rien de cela n'entre ici==, et pour des raisons qui ne sont pas de goût : le §7 réserve à l'auteur les *Igerot* de Shaul et toute la question de la **tsedaqah** ; le *Machazeh Yohanan* n'est pas écrit et le §7 en interdit le traitement avant *Yehezqel*, *Daniel* et 1 *Chanokh* ; et ce que deviennent les morts est une décision qui engage le corpus entier. ==La critique de l'enfer d'Occident est juste dans son diagnostic== — elle repose sur l'âme immortelle par nature, qui est bien la catégorie grecque que le §4.7 filtre — mais une chuqqah ne se bâtit pas sur ce qu'elle réfute, et l'ONT affirme sans polémiquer (§10).*
+- *==Ce que la ḥuqqah laisse dehors, et qui est la majeure partie de la matière.== L'échange déplie les neuf dons de la **Ruaḥ** en une structure « lire / reconstruire », relit *1 Corinthiens* 13 sur la cessation des dons, et range trois catégories d'adversaires — les **Nefilim** désincarnés, les *sarim* désaxés, les **ʾanashim** de travers — vers une seconde mort entendue comme annihilation et non comme l'enfer d'Occident. ==Rien de cela n'entre ici==, et pour des raisons qui ne sont pas de goût : le §7 réserve à l'auteur les *Igerot* de Shaul et toute la question de la **tsedaqah** ; le *Maḥazeh Yohanan* n'est pas écrit et le §7 en interdit le traitement avant *Yehezqel*, *Daniel* et 1 *Ḥanokh* ; et ce que deviennent les morts est une décision qui engage le corpus entier. ==La critique de l'enfer d'Occident est juste dans son diagnostic== — elle repose sur l'âme immortelle par nature, qui est bien la catégorie grecque que le §4.7 filtre — mais une ḥuqqah ne se bâtit pas sur ce qu'elle réfute, et l'ONT affirme sans polémiquer (§10).*
 
-- *==Et une application personnelle a été laissée dehors==, comme dans les chuqqot précédentes : la matière se referme sur la formation que l'auteur prépare. Cela appartient à son archive et n'entre pas dans le corpus.*
+- *==Et une application personnelle a été laissée dehors==, comme dans les ḥuqqot précédentes : la matière se referme sur la formation que l'auteur prépare. Cela appartient à son archive et n'entre pas dans le corpus.*
 
-### Ce que la chuqqah engage dans le corpus
+### Ce que la ḥuqqah engage dans le corpus
 
-- *Genèse* 19:16 (brouillon) — le premier *chazaq* de l'ONT, ==et il est déjà glosé== : *« ce n'est pas une main tendue que l'on prend : c'est une prise ferme sur quelqu'un qui ne bouge pas »*. La chuqqah ne fait qu'étendre ce que le corpus avait déjà vu.
+- *Genèse* 19:16 (brouillon) — le premier *ḥazaq* de l'ONT, ==et il est déjà glosé== : *« ce n'est pas une main tendue que l'on prend : c'est une prise ferme sur quelqu'un qui ne bouge pas »*. La ḥuqqah ne fait qu'étendre ce que le corpus avait déjà vu.
 - *Genèse* 21:18 (à écrire) — la main de [[Hagar]] refermée sur [[Yishmaʿel]].
-- *Genèse* 41:56-57 et 47:20 (à écrire) — la famine qui *chazaq* sur la terre.
+- *Genèse* 41:56-57 et 47:20 (à écrire) — la famine qui *ḥazaq* sur la terre.
 - *Genèse* 48:2 (à écrire) — le mourant qui se raidit pour s'asseoir.
-- *Deutéronome* 31:6-7, 23 (à écrire) — *chazaq weʾamats*, et le *lo yarpekha* qui le motive.
+- *Deutéronome* 31:6-7, 23 (à écrire) — *ḥazaq weʾamats*, et le *lo yarpekha* qui le motive.
 - *Josué* 1:6-9 et 1:18 (à écrire) — quatre fois en un chapitre, à la traversée du [[Yarden]].
 - *Néhémie* 3 (à écrire) — trente-cinq fois le même verbe, pour trente-cinq portions de mur.
 - *Néhémie* 6:9 et *2 Chroniques* 15:7 (à écrire) — les mains qu'on affermit, les mains qui retombent.
 - *Ésaïe* 11:2 et 11:9 (à écrire) — les six ==ruachim==, puis le *ki* qui dit pourquoi le fauve cesse.
-- *Nombres* 12:3 (à écrire) — *ʿanav* au plus haut point, et la charge qui passe par lui.
-- Les fiches *lexique/gevurah.md*, *lexique/kavod.md* et *lexique/kli.md* portent les trois mots que cette chuqqah tient séparés.
+- *Nombres* 12:3 (à écrire) — *ʿanaw* au plus haut point, et la charge qui passe par lui.
+- Les fiches *lexique/gevurah.md*, *lexique/kavod.md* et *lexique/kli.md* portent les trois mots que cette ḥuqqah tient séparés.
 
 ---
 
-*Chuqqah — à valider.*
+*Ḥuqqah — à valider.*

@@ -1,11 +1,11 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 2. Empreinte de la section : `4cb42341c377eafb`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 2. Empreinte de la section : `af746ce48b4eee66`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Liste complète des termes à baliser :**
 - `**ʾElohim**` / `**ʾelohim**`
 - `**YHWH**`
-- `**Ruach**` / `**ruach**`
+- `**Ruaḥ**` / `**ruaḥ**`
 - `**Nefesh**` / `**nefesh**`
 - `**Neshamah**` / `**neshamah**`
 - `**ʾishah**` / `**ʾIshah**` et formes dérivées : `**ʾishto**`, `**ʾeshet**`, `**neshei**` (pluriel construit), `**nashim**` (pluriel absolu)

@@ -1,6 +1,6 @@
 # Le **shalom** est une restitution
 
-*(chuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
+*(ḥuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
 
 ---
 
@@ -9,7 +9,7 @@
 > Il ne s'agit pas d'abord de chasser les ténèbres, de donner des coups d'épée à
 > l'obscurité. Il s'agit d'allumer les lumières que nous sommes.
 
-La chuqqah qui précède pose que le désordre n'existe pas de manière intrinsèque :
+La ḥuqqah qui précède pose que le désordre n'existe pas de manière intrinsèque :
 il est ==une distorsion de l'ordre==. Celle-ci en tire ce qui suit — si le mal
 est une torsion, alors ==la réponse n'est pas le retranchement, c'est le
 redressement==.
@@ -48,7 +48,7 @@ chose qui se tenait==.
 
 ### Le **shalom** est un remboursement
 
-Voici ce qui décide de toute la chuqqah, et ce n'est pas une intuition : c'est
+Voici ce qui décide de toute la ḥuqqah, et ce n'est pas une intuition : c'est
 la morphologie.
 
 **shalom** (שָׁלוֹם) — ==237 emplois== — vient de la racine ש־ל־ם, dont le sens
@@ -76,7 +76,7 @@ souhaiter à quelqu'un n'est pas lui souhaiter la tranquillité.
 antérieur.== On ne restitue pas ce qui n'a jamais appartenu ; on ne relève pas
 ce qui n'a jamais tenu.
 
-C'est le joint exact avec la chuqqah précédente, et il se lit dans les deux
+C'est le joint exact avec la ḥuqqah précédente, et il se lit dans les deux
 sens : ==le désordre n'est pensable comme déplacement que parce qu'il y avait
 une place==, et ==la guérison n'est possible comme restitution que pour la même
 raison==. Une doctrine qui ferait du mal une substance devrait faire de la
@@ -97,14 +97,14 @@ pire que le premier.
 seule ne produit pas le **shalom** : elle produit ==un vide==, et un vide est
 encore ==une place libre==.
 
-Le geste de *Bereshit* 1 est l'inverse exact, et la chuqqah précédente l'a
-établi : **ʾElohim** ne détruit pas le *choshekh*, ==il le nomme==. Une chose
+Le geste de *Bereshit* 1 est l'inverse exact, et la ḥuqqah précédente l'a
+établi : **ʾElohim** ne détruit pas le *ḥoshekh*, ==il le nomme==. Une chose
 nommée n'est plus disponible pour autre chose. ==Nommer occupe ; retrancher
 libère.==
 
 ### L'épée ouvre, la lampe remplit
 
-L'épée n'est pas écartée, et il faut le dire, sinon la chuqqah devient une
+L'épée n'est pas écartée, et il faut le dire, sinon la ḥuqqah devient une
 douceur.
 
 La première épée du corpus est celle de *Bereshit* 3:24 : une flamme tournoyante
@@ -123,12 +123,12 @@ Et la lampe est nommée, avec une précision qui change tout. *Mishlei* 20:27 :
 rebord.
 
 ==Une lampe ne fait pas le feu.== Elle le porte. C'est un **kli**, et la sixième
-chuqqah dit ce qu'un **kli** est : ==ce qui est constitué pour recevoir==, et
+ḥuqqah dit ce qu'un **kli** est : ==ce qui est constitué pour recevoir==, et
 dont l'aptitude décide de ce qu'il peut porter. La **neshamah** — ==24 emplois==
 — a été insufflée de bouche à narines ; ==le feu ne vient pas d'elle==.
 
 « Allumer les lumières que nous sommes » veut donc dire ==laisser la lampe
-porter ce qu'elle a reçu==, et non s'éclairer soi-même. La dixième chuqqah dit
+porter ce qu'elle a reçu==, et non s'éclairer soi-même. La dixième ḥuqqah dit
 ce qui arrive quand on confond les deux.
 
 ## Le joint faible
@@ -141,23 +141,23 @@ pensent une unité==.
 
 ==Le rapprochement du **shalom** et du *shillem* est plus solide==, parce qu'il est
 morphologique et non sémantique — c'est la même racine, et il n'y a rien à
-croire. Si une pièce de cette chuqqah devait survivre à la critique, c'est
+croire. Si une pièce de cette ḥuqqah devait survivre à la critique, c'est
 celle-là.
 
 ==Et le **shalom** n'est pas de la même racine que le *shabbat*.== Ce sont ש־ל־ם
-et ש־ב־ת, deux racines que ne partage que le shin. La chuqqah ne fait donc
+et ש־ב־ת, deux racines que ne partage que le shin. La ḥuqqah ne fait donc
 ==aucun pont== entre la restitution et la cessation, et il ne faut pas en lire
 un.
 
 ==Enfin, toute maladie n'est pas une affaire de souffles.== Le corpus soigne une
-plaie avec un cataplasme de figues, et *Yovelim* 10 fait enseigner à [[Noach]]
+plaie avec un cataplasme de figues, et *Yovelim* 10 fait enseigner à [[Noaḥ]]
 ==les remèdes par les plantes== dans le chapitre même où il parle des esprits.
 Le cadre tient les deux ; ==celui qui n'en tient qu'un lit mal==, et les amis
 d'*Iyov* sont dans le corpus pour l'avoir fait.
 
-### Notes de la chuqqah
+### Notes de la ḥuqqah
 
-- *==Cette chuqqah est écrite d'après une conversation de l'auteur==, déposée
+- *==Cette ḥuqqah est écrite d'après une conversation de l'auteur==, déposée
   dans `restranscriptions/`. L'énoncé est sa formule — *« il ne s'agit pas
   d'abord de chasser les ténèbres […] il s'agit d'allumer les lumières que nous
   sommes »*. ==La matière portait un seul mouvement ; l'auteur a demandé qu'elle
@@ -181,7 +181,7 @@ d'*Iyov* sont dans le corpus pour l'avoir fait.
   ==le verset allégué était faux==, et rien dans la phrase ne l'aurait signalé.*
 
 - *==**shalom** a été déclaré intraduisible le 26 septembre 2026==, sur décision
-  de l'auteur prise pendant l'écriture de cette chuqqah — qui portait la question
+  de l'auteur prise pendant l'écriture de cette ḥuqqah — qui portait la question
   en note ouverte. ==C'est le mot central du titre==, et il est désormais
   touchable comme l'**ʿolam** de la première et le **YHWH** de la deuxième. Ce
   qui a emporté la décision est ==morphologique et non sémantique== : la racine
@@ -205,7 +205,7 @@ d'*Iyov* sont dans le corpus pour l'avoir fait.
   profil après le *pe* et l'alef : ==on énumère les formes, on ne soustrait pas
   les autres==.*
 
-- *==Ce que la chuqqah laisse dehors.== La matière porte une application à la
+- *==Ce que la ḥuqqah laisse dehors.== La matière porte une application à la
   santé de l'auteur et à sa propre constitution. ==Elle n'entre pas== — règle de
   la feuille d'introduction, ==la manière de Shaul de Tarse==. Rien de cette part
   n'aurait ajouté constitutivement à l'énoncé : elle l'aurait illustré, ce qui
@@ -214,7 +214,7 @@ d'*Iyov* sont dans le corpus pour l'avoir fait.
 - *==Le Karmel est écrit nu==, sans `[[…]]` : il n'a pas de fiche dans
   `lexique/`, et un lien vers rien promet ce qu'il ne tient pas. ==À écrire.==*
 
-### Ce que la chuqqah engage dans le corpus
+### Ce que la ḥuqqah engage dans le corpus
 
 - *Bereshit* 2:1 (brouillon) — **kalah**, le terme atteint, et la cessation qui
   le suit.
@@ -224,7 +224,7 @@ d'*Iyov* sont dans le corpus pour l'avoir fait.
 - *Shemot* 22:5 (à écrire) — *shalem yeshallem*, la restitution en droit, et
   l'infinitif redoublé du §4.16.
 - *1 Melakhim* 18:30 (à écrire) — *rapha* employé d'un autel renversé.
-  ==C'est le verset porteur de la chuqqah.==
+  ==C'est le verset porteur de la ḥuqqah.==
 - *Mishlei* 20:27 (à écrire) — la **neshamah** comme lampe, et le feu qui n'est
   pas d'elle.
 - *Matityahu* 12:43-45 (à écrire) — la maison balayée, et le vide qui est encore
@@ -232,4 +232,4 @@ d'*Iyov* sont dans le corpus pour l'avoir fait.
 
 ---
 
-*Chuqqah — à valider.*
+*Ḥuqqah — à valider.*

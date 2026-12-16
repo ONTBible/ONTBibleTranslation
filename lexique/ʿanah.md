@@ -14,15 +14,15 @@ Voilà le premier emploi du mot dans le corpus, et il faut entendre ce qu'il dit
 
 La grammaire le confirme si nettement qu'on peut la compter. Sur les quatre-vingts emplois du témoin, ==cinquante-huit sont au piel==, la forme intensive active : quelqu'un courbe quelqu'un. Six seulement sont au hitpael, la forme où l'on s'applique à soi-même ce que le verbe fait. ==Le mot n'est donc pas d'abord un état, c'est un acte==, et il a presque toujours un auteur et une victime.
 
-Ce qui suit dans le récit est ce qu'on attendrait le moins. Un seul chapitre plus loin, le verbe reparaît — et ce n'est pas [[Mitsrayim]] qui l'accomplit. C'est la maison de celui qui dormait. Une **shifchah** est enceinte, sa maîtresse se trouve allégée à ses yeux, et l'**ʾish** répond : *elle est dans ta main, fais-lui ce qui est **tov** à tes yeux*. Alors le texte écrit le mot : *vateʿanneha* — ==et [[Sarai]] la courba==, et [[Hagar]] s'enfuit devant sa face.
+Ce qui suit dans le récit est ce qu'on attendrait le moins. Un seul chapitre plus loin, le verbe reparaît — et ce n'est pas [[Mitsrayim]] qui l'accomplit. C'est la maison de celui qui dormait. Une **shifḥah** est enceinte, sa maîtresse se trouve allégée à ses yeux, et l'**ʾish** répond : *elle est dans ta main, fais-lui ce qui est **tov** à tes yeux*. Alors le texte écrit le mot : *vateʿanneha* — ==et [[Sarai]] la courba==, et [[Hagar]] s'enfuit devant sa face.
 
 Mets les deux phrases côte à côte. Le verbe annoncé contre la semence de [[ʾAvram]] ==par des gens de [[Mitsrayim]]== est accompli par la maison de [[ʾAvram]] ==sur une femme de [[Mitsrayim]]==, avant qu'un seul de ses descendants ait posé le pied là-bas. Le texte ne commente pas le rapprochement ; il se contente de poser les deux verbes à un chapitre d'écart et de laisser le lecteur les reconnaître.
 
-Et le mot revient une troisième fois dans la même scène, retourné. Le **malʾakh** trouve la fugitive près d'une source et lui dit de rentrer — *vehitʿanni tachat yadeiha*, ==courbe-toi sous ses mains==. Cette fois la forme est le hitpael : elle n'est plus courbée, ==elle se courbe==. C'est le même geste, et ce n'est plus le même verbe, parce que ce n'est plus le même sujet qui l'accomplit. La langue tient les deux dans un seul mot ; le français en aurait fabriqué deux.
+Et le mot revient une troisième fois dans la même scène, retourné. Le **malʾakh** trouve la fugitive près d'une source et lui dit de rentrer — *vehitʿanni taḥat yadeiha*, ==courbe-toi sous ses mains==. Cette fois la forme est le hitpael : elle n'est plus courbée, ==elle se courbe==. C'est le même geste, et ce n'est plus le même verbe, parce que ce n'est plus le même sujet qui l'accomplit. La langue tient les deux dans un seul mot ; le français en aurait fabriqué deux.
 
 Puis la phrase du dormeur arrive à échéance. Des chefs de corvée sont établis sur un peuple, *lemaʿan ʿannoto besivlotam* — ==afin de le courber sous leurs charges== —, et il bâtit des villes-magasins pour [[Parʿoh]]. Le verset suivant ajoute ce qui est peut-être la chose la plus étrange du corpus sur ce mot : ==plus on le courbait, plus il se multipliait et se répandait==. La charge qui devait réduire produit le contraire de ce qu'elle vise.
 
-Et le verbe finit par entrer dans le droit. Au [[Sinai]], il est interdit — *kol ʾalmanah veyatom lo teʿannun*, ==vous ne courberez aucune veuve ni aucun orphelin== —, et l'interdit s'assortit d'une garantie qui reprend mot pour mot ce qui avait été fait pour la **shifchah** : *si tu le courbes, et qu'il crie vers moi, ==entendre, j'entendrai son cri==*. Ce qui s'était produit une fois pour une femme seule près d'une source devient une clause opposable, valable pour n'importe qui. Le peuple qu'on avait courbé reçoit la loi de ne pas courber.
+Et le verbe finit par entrer dans le droit. Au [[Sinai]], il est interdit — *kol ʾalmanah veyatom lo teʿannun*, ==vous ne courberez aucune veuve ni aucun orphelin== —, et l'interdit s'assortit d'une garantie qui reprend mot pour mot ce qui avait été fait pour la **shifḥah** : *si tu le courbes, et qu'il crie vers moi, ==entendre, j'entendrai son cri==*. Ce qui s'était produit une fois pour une femme seule près d'une source devient une clause opposable, valable pour n'importe qui. Le peuple qu'on avait courbé reçoit la loi de ne pas courber.
 
 ## Un second verbe s'écrit exactement pareil
 
@@ -34,7 +34,7 @@ C'est écrit ici pour qu'aucune lecture future ne les fonde. Celui qui rencontre
 
 ## Formes
 
-ʿinnah · ʿinnu · veʿinnu · veʿinnitem · vateʿanneha · vehitʿanni · ʿannoto · yeʿannu · ʿannotekha · teʿannun · ʿanneh · meʿannayikh
+ʿinnah · ʿinnu · weʿinnu · veʿinnitem · vateʿanneha · vehitʿanni · ʿannoto · yeʿannu · ʿannotekha · teʿannun · ʿanneh · meʿannayikh
 
 ## Source
 

@@ -38,7 +38,7 @@ Le **tevel** est ==l'étendue habitée==, et on n'en fait ==rien==. C'est la tro
 
 Rendre **tevel** par « le monde » installe le *kosmos* grec : ==un tout ordonné qu'on contemple du dehors==, dont on peut faire la théorie précisément parce qu'on n'y est pas. C'est un objet de regard.
 
-Le **tevel** n'est jamais regardé du dehors. Il est ==sous les pieds et plein de gens==. Personne, dans le corpus, ne le contemple : on y habite, on y est jugé, la **chokhmah** y joue.
+Le **tevel** n'est jamais regardé du dehors. Il est ==sous les pieds et plein de gens==. Personne, dans le corpus, ne le contemple : on y habite, on y est jugé, la **ḥokhmah** y joue.
 
 Et « l'univers » ne vaut pas mieux : c'est ==un total de choses==, quand le **tevel** est ==un total de vivants==.
 

@@ -33,7 +33,7 @@ Ce qu'il éclaire : le *riv* entre les bergers d'[[ʾAvraham]] et de [[Lot]].
 ==Forme dérivée, et non attestée.== Le témoin n'écrit ce gentilé
 ==qu'à l'article== — `הַפְּרִזִּי` à *Bereshit 13:7* et partout ailleurs. La forme de
 dictionnaire est donc ==reconstruite==, non relevée, et la fiche le déclare
-plutôt que de le taire. Le précédent est celui de **chuqqah**, dont aucun
+plutôt que de le taire. Le précédent est celui de **ḥuqqah**, dont aucun
 verset ne porte la forme de base.
 
 ==Ce qui a été ôté, et selon quelle règle.== L'article hébreu redouble la

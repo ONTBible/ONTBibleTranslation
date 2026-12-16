@@ -32,7 +32,7 @@ participe et le verbe se répondent dans le même souffle, et ils ne parlent que
 de trajectoire.
 
 La même forme sert ailleurs pour un homme méprisable qui ==fait des signes des
-doigts== : *moreh beʾetsbeʿotav* (*moreh beʾetsbeʿotav* / מֹרֶה
+doigts== : *moreh beʾetsbeʿotaw* (*moreh beʾetsbeʿotaw* / מֹרֶה
 בְּאֶצְבְּעֹתָיו). Il ne dit rien. ==Il pointe==, et cela suffit à désigner.
 
 Voilà le mot entier. Une main qui lance, une main qui montre : ==un seul geste,
@@ -170,7 +170,7 @@ ce qu'il faut affronter.
 C'est une des cinq dimensions du **naviʾ**, et elle est ==celle qui reste après
 lui==.
 
-Le **mevaser** porte au dehors, le **chozeh** pénètre ce qui est voilé, le
+Le **mevaser** porte au dehors, le **ḥozeh** pénètre ce qui est voilé, le
 **roʿeh** conduit. Le **moreh** ==construit ce qui durera== : des gens capables
 de recevoir, et donc de transmettre à leur tour.
 

@@ -22,7 +22,7 @@ La différence se voit dans une scène.
 
 *Bereshit* 3. L'**ʾIshah** prend du fruit, et mange. Puis vient la clause que le corpus écrit ainsi :
 
-> *vatiten ==gam== leʾishah ʿimah*
+> *watiten ==gam== leʾishah ʿimah*
 
 Elle en donna ==aussi== à son **ʾish** avec elle.
 
@@ -36,7 +36,7 @@ C'est le trait à retenir de *gam*, et il vaut partout où on le rencontre : ==l
 
 ## Formes
 
-gam · vegam
+gam · wegam
 
 ## Source
 

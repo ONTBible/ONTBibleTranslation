@@ -1,10 +1,10 @@
-# Les chuqqot — ce qu'elles sont, et dans quel ordre les lire
+# Les ḥuqqot — ce qu'elles sont, et dans quel ordre les lire
 
-*(feuille d'introduction du corpus des chuqqot — §2.7)*
+*(feuille d'introduction du corpus des ḥuqqot — §2.7)*
 
-Une **chuqqah** (*chuqqah* / חֻקָּה) est un ==énoncé permanent== : ce que l'ontologie
+Une **ḥuqqah** (*ḥuqqah* / חֻקָּה) est un ==énoncé permanent== : ce que l'ontologie
 hébraïque antique tient pour établi, écrit une fois et opposable partout. De
-*chaqaq* (חָקַק) — ==graver, inciser dans la pierre==. *(Le mot s'écrit nu ici, et
+*ḥaqaq* (חָקַק) — ==graver, inciser dans la pierre==. *(Le mot s'écrit nu ici, et
 le §2.5 dit pourquoi : ==un mot qui nomme le texte qu'on lit ne se balise pas==. Le
 gras promet qu'un mot cache ce que le français rate, et il n'y a rien à apprendre en touchant le nom de ce qu'on est en train de lire.)* Non pas une opinion qu'on
 défend, non pas un commentaire qui accompagne un texte : ce qui est gravé tient
@@ -16,8 +16,8 @@ d'une même chose==.
 
 ## Cette chose est l'**ʿolam**
 
-Décision de l'auteur : le corpus des chuqqot est ordonné autour de l'**ʿolam**,
-et chaque chuqqah en éclaire une part.
+Décision de l'auteur : le corpus des ḥuqqot est ordonné autour de l'**ʿolam**,
+et chaque ḥuqqah en éclaire une part.
 
 Ce n'est pas un thème choisi. C'est que l'**ʿolam** ==commande tout le reste== :
 si l'**ʿolam** est le fait qu'il y ait quelque chose qui échappe à un regard
@@ -41,7 +41,7 @@ a guère d'autres.
 | 10 | *un-kli-tourne-vers-soi* | ce qu'un **kli** perd quand il se retourne sur lui-même : se faire voir coûte de voir |
 | 11 | *le-desordre-est-une-distorsion* | ce qu'est le désordre : non une substance, mais ==l'ordre tordu== — et ce qui n'a nulle part où tenir |
 | 12 | *le-shalom-est-une-restitution* | ce qu'est la guérison : non un retranchement, mais ==ce qui est rendu== |
-| 13 | *savoir-n-est-pas-connaitre* | ==comment on connaît l'une quelconque des douze autres== — et pourquoi une **chuqqah** ne se sait pas |
+| 13 | *savoir-n-est-pas-connaitre* | ==comment on connaît l'une quelconque des douze autres== — et pourquoi une **ḥuqqah** ne se sait pas |
 
 ==Le rang est déclaré ici, et nulle part ailleurs.== Les fichiers ne portent
 aucun numéro, délibérément : un ordre inscrit à la fois dans un nom de fichier et
@@ -66,7 +66,7 @@ l'auteur== : sa place de raison serait juste après la sixième.
 ==La treizième est à sa place de raison, elle.== Elle ne fonde pas ==ce que les
 autres disent== — c'est l'office de la première — mais ==la façon dont on les
 reçoit==. On aurait donc pu la mettre en tête, et ==ce serait la contredire== :
-elle soutient qu'une **chuqqah** ne se sait pas mais s'habite, et la placer
+elle soutient qu'une **ḥuqqah** ne se sait pas mais s'habite, et la placer
 devant demanderait au lecteur de la savoir ==avant de l'avoir habitée==. À la
 fin, elle nomme ce qu'il vient de faire douze fois. C'est le même raisonnement que
 le §2.9 tient sur lui-même : ==la règle vient après la pratique, pour la rendre
@@ -80,11 +80,11 @@ l'alphabet : la seconde serait arrivée ==première== et la première
 elle ne l'empêche que si l'on pense à l'écrire.
 
 ==Ce paragraphe les nommait par leur rang, et il a fallu le réécrire== le
-26 septembre 2026, quand deux chuqqot se sont insérées en onzième et douzième.
+26 septembre 2026, quand deux ḥuqqot se sont insérées en onzième et douzième.
 Il disait « la dixième » et « la onzième » d'un fait daté ; les rangs ayant
 bougé, ==la phrase est devenue fausse sur une histoire qui, elle, n'avait pas
 changé==. Un récit se nomme donc par identifiant, jamais par rang — ==le rang
-dit où une chuqqah se lit aujourd'hui, pas ce qui lui est arrivé==.
+dit où une ḥuqqah se lit aujourd'hui, pas ce qui lui est arrivé==.
 
 La sixième est placée là parce qu'elle ==ne tient que sur la cinquième== : il
 faut avoir posé que le **basar** est le **kli** de l'homme, et qu'il est une
@@ -113,11 +113,11 @@ motif est celui que la treizième porte elle-même : elle nomme ce que le lecteu
 vient de faire, ==et il faut donc qu'elle vienne après tout ce qu'il a fait==. La
 neuvième avait été inscrite à la suite pour ne pas écraser la décision d'un
 voisin ; ici ==rien n'était écrasé==, puisque les rangs déplacés étaient les
-nôtres et que le seul qui bougeait était celui d'une chuqqah dont la place est
+nôtres et que le seul qui bougeait était celui d'une ḥuqqah dont la place est
 ==structurellement la dernière==.
 
 ==On peut en lire une seule.== Chacune redit le peu qu'il faut savoir des
-autres, et renvoie à elles pour le reste — c'est délibéré : ==une chuqqah qui
+autres, et renvoie à elles pour le reste — c'est délibéré : ==une ḥuqqah qui
 exige d'avoir lu les cinq précédentes n'est pas un énoncé permanent, c'est un
 chapitre==.
 
@@ -129,12 +129,12 @@ Cinq mouvements, toujours les mêmes :
 - ==la nécessité== — pourquoi il ne pouvait pas en être autrement ;
 - ==la stratigraphie== — les couches, et ce qui les sépare ;
 - ==les conséquences== — ce qui suit, et qu'on ne voit pas d'abord ;
-- ==le joint faible== — ==où la chuqqah cesse de tenir toute seule==, dit par
+- ==le joint faible== — ==où la ḥuqqah cesse de tenir toute seule==, dit par
   elle-même.
 
 Le dernier mouvement n'est pas une précaution de style. Un énoncé qui ne dirait
 pas où il s'arrête se ferait passer pour plus solide qu'il n'est, et le lecteur
-n'aurait aucun moyen de le savoir. ==Une chuqqah déclare son assise.==
+n'aurait aucun moyen de le savoir. ==Une ḥuqqah déclare son assise.==
 
 ## Pour qui elles sont écrites
 
@@ -152,14 +152,14 @@ croit avoir été sobre quand on a été muet.
 
 ## D'où vient leur matière
 
-De conversations de l'auteur, déposées dans *restranscriptions/*. Une chuqqah
+De conversations de l'auteur, déposées dans *restranscriptions/*. Une ḥuqqah
 n'en est jamais la transcription : la matière était un échange, elle est rendue
 ==en un seul corps, dans sa voix==. Chacune dit en note de quoi elle est tirée,
 et ce qu'elle a laissé dehors.
 
-## Une chuqqah neuve oblige à relire les anciennes
+## Une ḥuqqah neuve oblige à relire les anciennes
 
-==Décision de l'auteur du 18 septembre 2026.== Quand une **chuqqah** est écrite,
+==Décision de l'auteur du 18 septembre 2026.== Quand une **ḥuqqah** est écrite,
 ==on relit tout le recueil à sa lumière== — et l'on demande, pour chacune des
 autres, s'il faut la densifier, la détailler, ou la corriger.
 
@@ -171,36 +171,36 @@ souvent en rendant visible ==ce qu'elles avaient dit sans le savoir==.
 
 ==Ce que la relecture cherche, et dans cet ordre :==
 
-- ==une contradiction apparente==. Deux chuqqot peuvent être vraies ensemble et
+- ==une contradiction apparente==. Deux ḥuqqot peuvent être vraies ensemble et
   se lire comme opposées. C'est le cas le plus coûteux, parce que ==le lecteur
   tranchera à notre place== s'il ne trouve nulle part la clause qui les accorde ;
-- ==un énoncé déjà porté par l'autre bout==. Deux chuqqot arrivent parfois à la
+- ==un énoncé déjà porté par l'autre bout==. Deux ḥuqqot arrivent parfois à la
   même chose depuis deux terrains, sans se nommer. Chacune gagne à ==dire que
   l'autre y arrive autrement== ;
-- ==un mécanisme neuf qui manquait ailleurs==. Une chuqqah décrit souvent ce
+- ==un mécanisme neuf qui manquait ailleurs==. Une ḥuqqah décrit souvent ce
   qu'une autre avait seulement constaté ;
-- ==une redite non déclarée==. Redire est permis — ==une chuqqah qui exige
+- ==une redite non déclarée==. Redire est permis — ==une ḥuqqah qui exige
   d'avoir lu les cinq précédentes n'est pas un énoncé permanent, c'est un
   chapitre== — mais redire sans renvoyer prive le lecteur du reste ;
-- ==le rang==. Une chuqqah neuve ne s'inscrit pas seule à la table d'ordre, et
+- ==le rang==. Une ḥuqqah neuve ne s'inscrit pas seule à la table d'ordre, et
   ==sans rang elle n'en a aucun== : l'ordre deviendrait celui de l'alphabet.
 
-==Ce que la relecture ne fait pas.== Elle ==n'uniformise pas==. Les chuqqot vont
+==Ce que la relecture ne fait pas.== Elle ==n'uniformise pas==. Les ḥuqqot vont
 du simple au triple en longueur, et rien ici ne fixe de mesure : une facette
 demande ce qu'elle demande. ==Un écart de densité se relève, il ne se condamne
 pas== — le juger sans critère déclaré serait publier un taux sans dire sa cible.
 
 ==Et elle se consigne.== Ce que la relecture a changé se dit dans les notes de
-la chuqqah touchée, avec ==laquelle l'a provoqué==. Sans cela, personne ne peut
-savoir si une chuqqah a été relue depuis la dernière — ==et une relecture qu'on
+la ḥuqqah touchée, avec ==laquelle l'a provoqué==. Sans cela, personne ne peut
+savoir si une ḥuqqah a été relue depuis la dernière — ==et une relecture qu'on
 ne peut pas dater vaut une relecture qu'on n'a pas faite==.
 
 ## Le dépôt qui les porte en a aussi
 
 ==Observation de l'auteur du 18 septembre 2026==, et elle vaut d'être inscrite
-parce qu'elle dit ==ce qu'est une chuqqah mieux qu'une définition== :
+parce qu'elle dit ==ce qu'est une ḥuqqah mieux qu'une définition== :
 
-> au final le projet ONT lui-même a ses propres **chuqqot**, les choses gravées
+> au final le projet ONT lui-même a ses propres **ḥuqqot**, les choses gravées
 > qui régissent le reste, et les manifestations qui en découlent
 
 Le document de référence du vault porte en effet des énoncés qu'on ==n'argumente
@@ -220,7 +220,7 @@ l'écriture a produit n'est pas la règle : c'est que ==la divergence devienne
 visible==. Le même §2.9 le dit : *une pratique non écrite ne se compare à rien,
 donc elle ne peut pas diverger visiblement*.
 
-==C'est *chaqaq* au sens propre.== On ne grave pas pour créer — le graveur ne
+==C'est *ḥaqaq* au sens propre.== On ne grave pas pour créer — le graveur ne
 peut rien ajouter, il ne peut qu'entailler plus profond. On grave pour que la
 chose ==tienne de soi-même== et que le reste puisse s'y appuyer.
 
@@ -237,8 +237,8 @@ document de référence ne sont que des conventions d'un projet. ==Ce qu'ils
 partagent est la forme==, non le rang — être gravé, n'avoir pas à se justifier
 chaque fois, et faire tenir ce qui s'appuie dessus.
 
-Une dernière chose, et c'est la dixième chuqqah qui la donne. Elle soutient
-qu'une **chuqqah** ==ne se sait pas, elle s'habite==. Personne, dans ce projet,
+Une dernière chose, et c'est la dixième ḥuqqah qui la donne. Elle soutient
+qu'une **ḥuqqah** ==ne se sait pas, elle s'habite==. Personne, dans ce projet,
 n'a jamais ==appris== le §2.5 : on s'y cogne. ==Ce n'est pas de la **binah**==
 — on ne cartographie pas ces règles depuis le dehors, on travaille dedans, et
 c'est en en sortant qu'on s'en aperçoit.
@@ -246,7 +246,7 @@ c'est en en sortant qu'on s'en aperçoit.
 ## Ce qu'elles ne disent pas de celui qui les écrit
 
 ==Décision de l'auteur du 18 septembre 2026.== ==L'auteur ne paraît pas dans les
-chuqqot.== Sa matière les nourrit ; sa vie, non.
+ḥuqqot.== Sa matière les nourrit ; sa vie, non.
 
 Il ne l'a pas posé comme une pudeur, et le motif vaut d'être rendu entier parce
 que ==c'est lui qui commande l'exception== :
@@ -266,21 +266,21 @@ non de lui-même. ==L'expérience est portée, le porteur ne se réclame pas.==
 
 Elle rejoint ce que le **naviʾ** de Netsaret pose ailleurs : ==un témoignage
 qu'on se rend à soi-même n'établit rien==. C'est exactement ce que la dixième
-chuqqah mesure sur le **lev** — il ne se certifie pas lui-même, et il faut des
+ḥuqqah mesure sur le **lev** — il ne se certifie pas lui-même, et il faut des
 *edim*. ==La règle d'écriture est le même énoncé, appliqué à celui qui écrit.==
 
 ==Donc : ce qui est arrivé à l'auteur peut être abordé, à deux conditions.==
 
 - ==Que cela ajoute constitutivement au propos.== Non qu'il l'illustre, non qu'il
   l'appuie, non qu'il l'orne : ==qu'il y ajoute ce sans quoi l'énoncé serait
-  moins vrai==. Une chuqqah qui tient sans lui s'écrit sans lui.
+  moins vrai==. Une ḥuqqah qui tient sans lui s'écrit sans lui.
 - ==Toujours à la manière de Shaul.== L'expérience se dit, ==la personne ne se
   nomme pas==. Et son nom interne ne sort d'aucune façon : la règle est générale
-  au projet, et une chuqqah est du corpus distribué.
+  au projet, et une ḥuqqah est du corpus distribué.
 
 ==Ce que cette décision corrige.== Le 18 septembre, l'auteur a demandé qu'une
-chuqqah soit écrite *« sur tout »* — et cela avait été lu comme *« ma vie
-comprise »*. ==Il voulait dire : sur tout le corpus.== La chuqqah avait donc posé
+ḥuqqah soit écrite *« sur tout »* — et cela avait été lu comme *« ma vie
+comprise »*. ==Il voulait dire : sur tout le corpus.== La ḥuqqah avait donc posé
 la question en note plutôt que de trancher ; elle est tranchée ici, et la note
 n'a plus à la porter.
 

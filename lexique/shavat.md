@@ -17,3 +17,6 @@ Car dans tout le Proche-Orient ancien, un dieu qui cesse et se tient dans son te
 C'est aussi le seul jour que **ʾElohim** *barakh* et met à part. Un jour n'a pourtant rien à faire croître — mais il reçoit une capacité propre, et **qadash** le retire du compte des jours utiles. Le premier ==qodesh== du corpus n'est ni un lieu ni un objet : c'est ==du temps==.
 
 Le mot donnera *Shabbat*, et ce qu'on y fait suit exactement le verbe : on ==cesse==. Non pour récupérer, mais pour tenir, une fois par semaine, la posture de celui qui n'a plus à produire pour exister.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.

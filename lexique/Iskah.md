@@ -20,7 +20,7 @@ Ce qu'on peut relever tient à sa place : dans une généalogie qui ne nomme pre
 
 ## Voir aussi
 
-Sa maison : [[Haran]] son père, [[Lot]] et [[Milkah]] son frère et sa sœur, [[Terach]] son grand-père.
+Sa maison : [[Haran]] son père, [[Lot]] et [[Milkah]] son frère et sa sœur, [[Teraḥ]] son grand-père.
 
 ## Source
 

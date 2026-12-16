@@ -178,7 +178,7 @@ redevenir ce qu'elle est : ==un engagement dont on ne verra pas le terme==, fait
 
 **malʾakh**, qui n'en a pas et en reçoit un. **naviʾ**, dont le seuil se déplace.
 [[Mosheh]], qui n'en voit que le dos. **kavod**, dont les portes s'ouvrent.
-**berith**, dont la durée se mesure par ce mot. Et la chuqqah des quatre modes de
+**berith**, dont la durée se mesure par ce mot. Et la ḥuqqah des quatre modes de
 présence, où les emplois travaillent tous ensemble.
 
 ## Source

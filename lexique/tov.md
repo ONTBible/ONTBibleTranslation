@@ -17,6 +17,9 @@ Voilà pourquoi « bon » ne convient pas, et pourquoi « bien » est pire encor
 Ce qui change entièrement la lecture de l'arbre. Il n'est pas l'arbre du Bien et du Mal, deux majuscules et une morale : c'est celui de la **daʿat** du ==tov== et du **raʿ** — la capacité de décider soi-même ==ce qui est ajusté et ce qui ne l'est pas==, au lieu de le recevoir. Non pas devenir capable de faute : devenir juge de l'ordre.
 
 Son contraire, **raʿ**, suit la même logique en creux : ce qui rate sa destination, ce qui s'écarte de l'ordre. Ni l'un ni l'autre ne parle de morale. Les deux parlent d'ajustement.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Source
 

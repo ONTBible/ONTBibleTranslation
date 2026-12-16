@@ -5,6 +5,9 @@
 *Tou-VAL Qa-YIN* — 2 mots, chacun accentué sur sa dernière syllabe, ==qui est la règle générale== (§2.12).
 
 Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Le Shem
 
@@ -38,7 +41,7 @@ Sa maison : [[Tsillah]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Na�
 
 Son ancêtre, dont il porte le **Shem** : [[Qayin]].
 
-Ce que son métal touche : le *chamas* qui remplira la Terre, et les **gibborim** dont la force fera le poids avant le **mabbul**.
+Ce que son métal touche : le *ḥamas* qui remplira la Terre, et les **gibborim** dont la force fera le poids avant le **mabbul**.
 
 ## Source
 

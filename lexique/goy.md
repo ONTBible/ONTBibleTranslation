@@ -13,7 +13,7 @@ Un **goy** (*goy* / גּוֹי) est ==un peuple précis== : celui-ci, avec sa la
 son sol, ses rois. Pas « un païen », pas « un étranger ».
 
 La table du chapitre dix les compte un par un, soixante-dix, rangés par lignée :
-les fils de [[Yafet]], ceux de [[Cham]], ceux de Shem, chacun ==selon sa langue,
+les fils de [[Yafet]], ceux de [[Ḥam]], ceux de Shem, chacun ==selon sa langue,
 selon sa famille, dans son territoire==. Ce ne sont ni des tribus flottantes ni
 des catégories d'esprit. Ce sont des peuples avec ==une langue, un sol et une
 organisation== — et c'est cela, des **goyim**.

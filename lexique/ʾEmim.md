@@ -10,7 +10,7 @@
 
 ## Ce que le corpus en fait
 
-Peuple ancien de [[Shaveh-Qiryatayim]], frappé par la coalition.
+Peuple ancien de [[Shaweh-Qiryatayim]], frappé par la coalition.
 
 *Deutéronome* 2:10-11 y reviendra pour préciser : ils étaient ==un peuple grand et nombreux, de haute taille comme les [[Refaim]]== — et les Moabites les appelaient ==Emim==.
 
@@ -20,7 +20,7 @@ Le corpus construit donc, par ces noms, ==une couche de peuples d'avant==. On ne
 
 Ceux qu'on frappe avec eux : [[Refaim]], [[Zouzim]], Horiens.
 
-Où : à [[Shaveh-Qiryatayim]].
+Où : à [[Shaweh-Qiryatayim]].
 
 ## Source
 

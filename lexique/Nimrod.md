@@ -10,7 +10,7 @@ L'étymologie est incertaine, et le corpus ne la propose pas. On y entend peut-�
 
 Et c'est un fait à relever plutôt qu'à combler : ==le texte ne commente pas ce **Shem**==, alors qu'il commente presque tous les autres de ce chapitre. Il laisse ==le récit établir l'homme==.
 
-Ce qu'il dit, en revanche, est sa provenance : il sort de [[Koush]], fils de [[Cham]]. Or la lignée de [[Cham]] porte ==la chaleur vitale, la fécondité, la force qui bâtit==. ==Nimrod== en est cette puissance ==portée à son expression politique et militaire maximale==.
+Ce qu'il dit, en revanche, est sa provenance : il sort de [[Koush]], fils de [[Ḥam]]. Or la lignée de [[Ḥam]] porte ==la chaleur vitale, la fécondité, la force qui bâtit==. ==Nimrod== en est cette puissance ==portée à son expression politique et militaire maximale==.
 
 ## Celui qui commence
 
@@ -26,7 +26,7 @@ Un homme est donc le point où ==la force brute devient un État==.
 
 Elles ne sont pas choisies au hasard, et le corpus les nomme avec soin.
 
-De [[Shinʿar]] : [[Bavel]], [[ʾErekh]], [[ʾAkkad]] — les plus vieilles cités du monde. Puis il sort vers Assur et bâtit [[Ninveh]].
+De [[Shinʿar]] : [[Bavel]], [[ʾErekh]], [[ʾAkkad]] — les plus vieilles cités du monde. Puis il sort vers Assur et bâtit [[Ninweh]].
 
 ==Ce sont les deux capitales qui broieront Israël==. Le lecteur du corpus prophétique les connaît comme les puissances de la déportation, et la table des nations les inscrit ici, à leur fondation, ==sans une once de polémique==.
 
@@ -34,9 +34,9 @@ C'est la manière du texte : il pose, et il attend. La charge s'accumulera aille
 
 ## Voir aussi
 
-Sa maison : [[Koush]] son père, [[Cham]] son grand-père, [[Noach]] son arrière-grand-père.
+Sa maison : [[Koush]] son père, [[Ḥam]] son grand-père, [[Noaḥ]] son arrière-grand-père.
 
-Ce qu'il fonde : [[Bavel]], [[ʾErekh]], [[ʾAkkad]], [[Ninveh]].
+Ce qu'il fonde : [[Bavel]], [[ʾErekh]], [[ʾAkkad]], [[Ninweh]].
 
 Ce que son **Shem** touche : les **gibborim** et les **Nefilim** d'avant le **mabbul**, et le *mamlakhah* dont il est le premier.
 

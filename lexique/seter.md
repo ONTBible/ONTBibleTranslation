@@ -46,7 +46,7 @@ De l'autre, l'abri. *Yoshev beseter ʿElyon* (יֹשֵׁב בְּסֵתֶר עֶ
 
 Deux gestes, et ils ne se contredisent pas.
 
-Il ==prend== le **seter** pour sa présence : *yashet choshekh sitro* (יָשֶׁת חֹשֶׁךְ סִתְרוֹ), « il pose les ténèbres, son couvert » (*Psaumes* 18:12). Le §6 dit pourquoi ce n'est pas une dérobade : un contact non médiatisé entre deux densités inégales détruit ce qui est le moins dense. ==Le couvert est ce qui rend l'approche survivable==, et c'est le même office que le *raqiaʿ* tient à l'échelle du cosmos.
+Il ==prend== le **seter** pour sa présence : *yashet ḥoshekh sitro* (יָשֶׁת חֹשֶׁךְ סִתְרוֹ), « il pose les ténèbres, son couvert » (*Psaumes* 18:12). Le §6 dit pourquoi ce n'est pas une dérobade : un contact non médiatisé entre deux densités inégales détruit ce qui est le moins dense. ==Le couvert est ce qui rend l'approche survivable==, et c'est le même office que le *raqiaʿ* tient à l'échelle du cosmos.
 
 Il ==refuse== le **seter** pour son **davar** : *lo vaseter dibbarti* (לֹא בַסֵּתֶר דִּבַּרְתִּי), « je n'ai pas parlé à couvert » (*Ésaïe* 45:19).
 
@@ -58,7 +58,7 @@ Deux scènes pour finir, et elles se répondent.
 
 Un **naviʾ** debout devant un roi : *ʾatah ʿasita vasater* (אַתָּה עָשִׂיתָ בַסָּתֶר) — « toi, tu as fait cela ==à couvert== » — et moi, dit **YHWH**, je ferai cette chose devant tout le peuple et *neged hashamesh* (וְנֶגֶד הַשָּׁמֶשׁ), ==devant le soleil== (*2 Samuel* 12:12). Le **seter** n'est pas puni : il est ==retourné==. Ce qui fut fait sans témoin sera refait avec le plus grand témoin qu'il y ait.
 
-Et la table de la femme insensée : *velechem setarim yinʿam* (וְלֶחֶם סְתָרִים יִנְעָם), « et le pain des couverts est doux » (*Proverbes* 9:17). ==Le pluriel tranche la question== : des endroits, au pluriel, jamais des savoirs. On ne met pas des secrets au pluriel dans une assiette.
+Et la table de la femme insensée : *veleḥem setarim yinʿam* (וְלֶחֶם סְתָרִים יִנְעָם), « et le pain des couverts est doux » (*Proverbes* 9:17). ==Le pluriel tranche la question== : des endroits, au pluriel, jamais des savoirs. On ne met pas des secrets au pluriel dans une assiette.
 
 ## Ce que le grec en a fait, et ce que ça nous a coûté
 

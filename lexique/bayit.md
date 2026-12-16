@@ -34,8 +34,8 @@ toit relèvent du même homme, mangent de la même jarre et répondent ensemble.
 
 Le corpus le pose au moment le plus grave qui soit.
 
-**YHWH** dit à [[Noach]] d'entrer dans l'arche (*tevah*), *toi et toute ta maisonnée* —
-*kol beitecha*. Ce qui monte à bord n'est pas une famille au sens où nous
+**YHWH** dit à [[Noaḥ]] d'entrer dans l'arche (*tevah*), *toi et toute ta maisonnée* —
+*kol beitekha*. Ce qui monte à bord n'est pas une famille au sens où nous
 l'entendons, avec ses affections et ses souvenirs. C'est ==la totalité de ceux
 qui vivent sous son autorité et dont il répond==. La glose verrouillée du corpus
 le dit exactement ainsi : ==une unité de gouvernance==.
@@ -73,7 +73,7 @@ ils sont dans le mot, et cette fiche sera reprise quand ils paraîtront.
 
 ## Ce sur quoi cette fiche repose
 
-*Bereshit* 7 pour *kol beitecha*, *Bereshit* 15 pour *ben-bayit* et *beiti*.
+*Bereshit* 7 pour *kol beitekha*, *Bereshit* 15 pour *ben-bayit* et *beiti*.
 [[Bet-El]] et les autres lieux en *beit-* portent la forme construite dans
 *Bereshit* 12, 13 et 28.
 
@@ -89,8 +89,8 @@ s'y trouve. **ʾish**, qui quitte son père et sa mère.
 
 ## Formes
 
-bayit · beit · beiti · beitecha · batim · ben-bayit · ben-meshiq beiti ·
-kol beitecha
+bayit · beit · beiti · beitekha · batim · ben-bayit · ben-meshiq beiti ·
+kol beitekha
 
 ## Source
 

@@ -1,6 +1,6 @@
 # Standard ONT — La feuille d'introduction
 
-**Statut :** convention ONT-wide **inaugurée** avec *Toledot Adam ve-Chavah*. À promouvoir au `CLAUDE.md` du vault (nouvelle section, p. ex. §2.7). Vaut ensuite pour **tout** livre de l'ONT.
+**Statut :** convention ONT-wide **inaugurée** avec *Toledot Adam ve-Ḥawwah*. À promouvoir au `CLAUDE.md` du vault (nouvelle section, p. ex. §2.7). Vaut ensuite pour **tout** livre de l'ONT.
 
 **Note de méthode — convergence, non dérivation.** L'introduction ONT ne se calque sur rien : elle **découle de l'ontologie du réel**, comme tout l'ONT. Là où une bible d'étude existante — la *Esprit et Vie* (version française de la *Full Life*, Stamps & Adams) — touche le même réel, elle **rejoint** l'ONT ; on l'observe comme *confirmation*, jamais comme *source*. Exemple net : son introduction de Job distingue déjà « deux niveaux de datation » — elle a effleuré ce que l'ONT nomme émergence / consignation (§B). L'ONT ne le tient pas d'elle, mais du réel, qu'elle aussi a partiellement recouvré. On ne rejette pas l'existant : on rejette la **fausse ontologie de la substance**. Ce qui, dans l'existant, touche le réel, converge ici.
 
@@ -58,7 +58,7 @@ Les trois découlent du principe **déclin/recouvrement** (voir `stratigraphie-m
 ## Portée
 
 - **Livre canonique traduit** : en-tête + Contexte historique · But · Vue d'ensemble · Caractéristiques particulières · Échos · Plan · Repères. « Comment lire » se réduit (pas de filtre de reconstruction, mais rappel des niveaux et des enjeux de traduction).
-- **Reconstruction** (cas limite : *Toledot Adam ve-Chavah*, *Sefar Gibbaraya*) : toutes les sections, « Comment lire » pleine (le filtre est vital).
+- **Reconstruction** (cas limite : *Toledot Adam ve-Ḥawwah*, *Sefar Gibbaraya*) : toutes les sections, « Comment lire » pleine (le filtre est vital).
 
 ## Emplacement
 

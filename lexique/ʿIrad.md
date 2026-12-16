@@ -14,13 +14,13 @@ Mais le texte ne le dit pas, et l'ONT ne tranche pas ce que l'hébreu laisse ouv
 
 ## Ce qu'on sait
 
-Fils de [[Chanokh-fils-de-Qayin]], troisième dans la ligne de [[Qayin]]. Il engendre [[Mechouyael]], et la généalogie continue.
+Fils de [[Ḥanokh-fils-de-Qayin]], troisième dans la ligne de [[Qayin]]. Il engendre [[Meḥouyael]], et la généalogie continue.
 
 C'est tout. Il est ==un maillon==, et le corpus le donne pour tel : sans parole, sans acte, sans fin racontée. La lignée passe par lui pour arriver à [[Lamekh-fils-de-Metoushael]], où elle s'arrête.
 
 ## Voir aussi
 
-Sa ligne : [[Qayin]], [[Chanokh-fils-de-Qayin]] son père, [[Mechouyael]] son fils, puis [[Metoushael]] et [[Lamekh-fils-de-Metoushael]].
+Sa ligne : [[Qayin]], [[Ḥanokh-fils-de-Qayin]] son père, [[Meḥouyael]] son fils, puis [[Metoushael]] et [[Lamekh-fils-de-Metoushael]].
 
 ## Source
 

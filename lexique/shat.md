@@ -89,7 +89,7 @@ ligne qui avait été coupée a été ==remise debout==.
 Il faut lire les deux passages ensemble, parce que le corpus les a écrits avec
 ==le même verbe et le même objet==.
 
-Dans le Jardin, la sentence tombe sur le *nachash* : *veʾeivah* ==ʾashit==
+Dans le Jardin, la sentence tombe sur le *naḥash* : *weʾeivah* ==ʾashit==
 (אָשִׁית) — « et une inimitié, je poserai » — entre toi et l'**ʾishah**, entre
 ta semence et sa semence.
 

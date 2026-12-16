@@ -20,7 +20,7 @@ C'est un mouvement que la table des nations produit souvent : ==elle range des p
 
 ## Voir aussi
 
-Sa maison : [[Yafet]] son père, [[Noach]] son grand-père ; ses frères [[Magog]], [[Madai]], [[Yavan]], [[Tuval]], [[Meshekh]], [[Tiras]].
+Sa maison : [[Yafet]] son père, [[Noaḥ]] son grand-père ; ses frères [[Magog]], [[Madai]], [[Yawan]], [[Tuval]], [[Meshekh]], [[Tiras]].
 
 Ses fils : [[ʾAshkenaz]], [[Rifat]], [[Togarmah]].
 

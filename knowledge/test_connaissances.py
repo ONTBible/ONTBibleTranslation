@@ -296,6 +296,14 @@ class BaseDeConnaissances(unittest.TestCase):
         self.assertEqual(bloquantes[0]["regle"], "slug actuel")
         self.assertEqual(sorted(bloquantes[0]["fiches"]), ["ʾEl ʿElyon", "ʾel-ʿelyon"])
 
+    def test_la_lettre_savante_separe_deux_fiches(self):
+        # Haran le fils (הָרָן, he) et Ḥaran la ville (חָרָן, het) : deux Shemot,
+        # deux clés pour le pipeline, qui garde ḥ dans `LETTRES_SAVANTES`.
+        self.ecrire("lexique/Haran.md", "# Haran\n\nLe fils.\n")
+        self.ecrire("lexique/Ḥaran.md", "# Ḥaran\n\nLa ville.\n")
+        r = kb.controles(self.vault)
+        self.assertEqual(r["bloquants"], 0)
+
     def test_le_demi_anneau_separe_deux_fiches(self):
         # Le cas du 12 septembre : malakh le verbe et malʾakh l'envoyé, deux mots
         # que l'hébreu sépare par un alef. Le pipeline les sépare depuis fcc0a94b ;

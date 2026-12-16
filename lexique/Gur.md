@@ -26,7 +26,7 @@ Un copiste a donc reconnu le geste et l'a ramené vers la règle qu'il connaissa
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur le chapitre II du *Chazon Avraham* et sur l'apparat de ses deux éditions. Aucun **Shem** hébreu n'est proposé : la forme ne nous vient que du slavon, et le fleuve n'est identifié à aucun cours d'eau connu.
+Elle repose sur le chapitre II du *Ḥazon Avraham* et sur l'apparat de ses deux éditions. Aucun **Shem** hébreu n'est proposé : la forme ne nous vient que du slavon, et le fleuve n'est identifié à aucun cours d'eau connu.
 
 ## Voir aussi
 

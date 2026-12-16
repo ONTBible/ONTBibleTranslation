@@ -20,7 +20,7 @@ Il regarde ==en arrière==, vers ce qui vient d'être dit, et déclare que la ch
 
 *Bereshit* 1 le place ==six fois==, toujours au même endroit : après que **ʾElohim** a formulé, et avant que le jour se compte.
 
-> *vayehi ==khen==*
+> *wayehi ==khen==*
 
 Le corpus l'écrit ici *khen*, sans dagesh, parce que le mot précédent finit par une voyelle et que le kaf s'amollit à son contact. ==C'est le même mot que *ken*== — la graphie change, pas le vocabulaire.
 
@@ -34,11 +34,11 @@ Retire *ken* et il ne reste qu'un constat. Garde-le et tu as ==une vérification
 
 ## Un usage voisin
 
-*acharei-khen* — « après cela », littéralement ==après cette façon-là==. Le mot y sert de repère dans le temps plutôt que dans la manière, et le corpus l'emploie pour enchaîner deux scènes.
+*aḥarei-khen* — « après cela », littéralement ==après cette façon-là==. Le mot y sert de repère dans le temps plutôt que dans la manière, et le corpus l'emploie pour enchaîner deux scènes.
 
 ## Formes
 
-ken · khen · acharei-khen
+ken · khen · aḥarei-khen
 
 ## Source
 

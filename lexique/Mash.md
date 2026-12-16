@@ -18,7 +18,7 @@ L'ONT garde ce que *Bereshit* écrit, et signale la variante sans trancher. C'es
 
 ## Voir aussi
 
-Sa maison : [[ʾAram]] son père, [[Shem-fils-de-Noach]] son grand-père ; ses frères [[ʿOust]], [[Choul]], [[Geter]].
+Sa maison : [[ʾAram]] son père, [[Shem-fils-de-Noaḥ]] son grand-père ; ses frères [[ʿOust]], [[Ḥoul]], [[Geter]].
 
 La forme voisine dans l'autre lignée : [[Meshekh]].
 

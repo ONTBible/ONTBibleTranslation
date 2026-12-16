@@ -16,7 +16,7 @@ Titre & **Shem** — *Bereshit* (בְּרֵאשִׁית) : le premier mot du liv
 
 ## Contexte historique
 
-*Ce livre est le premier de la Torah et de tout le corpus* — n° 01, mode de l'==Institution==. La Torah ne raconte pas d'abord : elle ==constitue==. Le cosmos y passe du *tohu vavohu* — là matériellement, inexistant fonctionnellement — à un ordre où chaque chose a ses bords, son nom et son office. *Bereshit* en est la fondation : ce que les autres livres supposent y est posé une première fois.
+*Ce livre est le premier de la Torah et de tout le corpus* — n° 01, mode de l'==Institution==. La Torah ne raconte pas d'abord : elle ==constitue==. Le cosmos y passe du *tohu wavohu* — là matériellement, inexistant fonctionnellement — à un ordre où chaque chose a ses bords, son nom et son office. *Bereshit* en est la fondation : ce que les autres livres supposent y est posé une première fois.
 
 *Il parle à un monde qui avait déjà ses récits d'origine.* À Babylone, un dieu fend le corps d'un monstre des eaux pour en faire le ciel et la terre, et les hommes sont façonnés pour porter la corvée des dieux. *Bereshit* reprend les mêmes pièces et leur ôte leur divinité. Les eaux primordiales — *tehom*, parent par la langue du nom que Babylone donnait à sa déesse des eaux — ne sont plus personne. Les grands dragons des eaux deviennent des vivants parmi d'autres. Et les deux grands luminaires ne sont pas nommés : chez les voisins, leurs noms étaient des noms de dieux.
 
@@ -38,7 +38,7 @@ Le régime dit donc ==à qui appartient== ce qui est transmis, non quelle main a
 
 > *Comment ce qui était là sans fonction devient-il un monde — et à qui ce monde est-il confié ?*
 
-Sa réponse avance ==en se resserrant==. D'abord le cosmos entier, ordonné en sept jours et déclaré **tov meʾod**. Puis l'**ʾAdam**, placé au Jardin pour le servir et le garder. Puis, chaque fois que l'ordre se défait — au Jardin, à la porte de [[Qayin]], sous les **Nefilim**, à [[Bavel]] —, le livre ne recommence pas tout : il ==désigne une lignée== pour porter ce qui a été confié. [[Shet]] à la place de [[Hevel]], [[Noach]] dans un monde corrompu, [[ʾAvram]] après la dispersion.
+Sa réponse avance ==en se resserrant==. D'abord le cosmos entier, ordonné en sept jours et déclaré **tov meʾod**. Puis l'**ʾAdam**, placé au Jardin pour le servir et le garder. Puis, chaque fois que l'ordre se défait — au Jardin, à la porte de [[Qayin]], sous les **Nefilim**, à [[Bavel]] —, le livre ne recommence pas tout : il ==désigne une lignée== pour porter ce qui a été confié. [[Shet]] à la place de [[Hevel]], [[Noaḥ]] dans un monde corrompu, [[ʾAvram]] après la dispersion.
 
 Le dernier resserrement est une famille, et le livre se ferme hors du pays : Yosef meurt en [[Mitsrayim]], on le couche dans un coffre, et il fait jurer aux siens de remonter ses os. *Bereshit* s'ouvre sur les **shamayim** et l'**ʾeretz** ; il se ferme sur une promesse de retour.
 
@@ -60,7 +60,7 @@ Le dernier resserrement est une famille, et le livre se ferme hors du pays : Yos
 
 *Ce que l'ONT laisse ouvert.* Quand l'hébreu porte deux lectures, la glose les donne toutes deux sans trancher. Et quand le texte se tait — le corbeau, puis la colombe, sans un mot du narrateur —, les gloses se taisent avec lui.
 
-*Les noms gardent leur forme.* Un nom hébreu porte un sens que sa forme latine efface : [[Noach]] porte le **nacham** que son père attend de lui. [[Mitsrayim]], [[Kenaʿan]] et [[Bavel]] gardent de même leur nom hébreu, et l'orient, l'occident, le septentrion et le midi remplacent les points cardinaux d'aujourd'hui.
+*Les noms gardent leur forme.* Un nom hébreu porte un sens que sa forme latine efface : [[Noaḥ]] porte le **naḥam** que son père attend de lui. [[Mitsrayim]], [[Kenaʿan]] et [[Bavel]] gardent de même leur nom hébreu, et l'orient, l'occident, le septentrion et le midi remplacent les points cardinaux d'aujourd'hui.
 
 ## Vue d'ensemble
 
@@ -70,19 +70,19 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 
 - *Genèse* 1:1 – 2:3 — le prologue : l'orchestration en sept jours.
 - *Genèse* 2:4 — les engendrements des **shamayim** et de l'**ʾeretz** : le Jardin, la rupture, [[Qayin]] et [[Hevel]].
-- *Genèse* 5:1 — le livre des engendrements de l'**ʾAdam** : dix générations jusqu'à [[Noach]].
-- *Genèse* 6:9 — Noach : le **mabbul**, puis la **berith**.
-- *Genèse* 10:1 — les fils de Noach : la table des **goyim**, et [[Bavel]].
+- *Genèse* 5:1 — le livre des engendrements de l'**ʾAdam** : dix générations jusqu'à [[Noaḥ]].
+- *Genèse* 6:9 — Noaḥ : le **mabbul**, puis la **berith**.
+- *Genèse* 10:1 — les fils de Noaḥ : la table des **goyim**, et [[Bavel]].
 - *Genèse* 11:10 — Shem : dix générations jusqu'à [[ʾAvram]].
-- *Genèse* 11:27 — [[Terach]] : le cycle d'[[ʾAvraham]].
+- *Genèse* 11:27 — [[Teraḥ]] : le cycle d'[[ʾAvraham]].
 - *Genèse* 25:12 — [[Yishmaʿel]].
-- *Genèse* 25:19 — [[Yitschaq]] : le cycle de [[Yaʿaqov]].
+- *Genèse* 25:19 — [[Yitsḥaq]] : le cycle de [[Yaʿaqov]].
 - *Genèse* 36:1 et 36:9 — ʿEsav.
 - *Genèse* 37:2 — Yaʿaqov : le cycle de Yosef.
 
-*Deux fois dix générations.* De l'**ʾAdam** à Noach, dix ; de Shem à ʾAvram, dix encore. Le compte est dans le texte, et il suffit de le faire.
+*Deux fois dix générations.* De l'**ʾAdam** à Noaḥ, dix ; de Shem à ʾAvram, dix encore. Le compte est dans le texte, et il suffit de le faire.
 
-*Les lignées qu'il quitte, il les nomme d'abord.* Avant Shet, la descendance de Qayin ; avant Shem, celles de [[Yafet]] et de [[Cham]] ; avant Yitschaq, les douze princes de Yishmaʿel ; avant le cycle de Yosef, les chefs et les rois d'ʿEsav. Le livre ne les maudit pas : Yishmaʿel est doté, et des rois règnent dans la lignée d'ʿEsav bien avant qu'il y en ait dans celle de Yaʿaqov. Il leur donne leur place, les compte, puis ==suit la lignée qui porte ce qui a été confié==.
+*Les lignées qu'il quitte, il les nomme d'abord.* Avant Shet, la descendance de Qayin ; avant Shem, celles de [[Yafet]] et de [[Ḥam]] ; avant Yitsḥaq, les douze princes de Yishmaʿel ; avant le cycle de Yosef, les chefs et les rois d'ʿEsav. Le livre ne les maudit pas : Yishmaʿel est doté, et des rois règnent dans la lignée d'ʿEsav bien avant qu'il y en ait dans celle de Yaʿaqov. Il leur donne leur place, les compte, puis ==suit la lignée qui porte ce qui a été confié==.
 
 ## Caractéristiques particulières
 
@@ -90,23 +90,23 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 
 *Deux récits, deux manières de nommer.* La première **parashah** nomme **ʾElohim** trente-cinq fois et ne dit jamais **YHWH**. La deuxième ouvre la formule **YHWH Elohim**, qui revient vingt fois en *Bereshit* 2 et 3 — et une seule fois dans tout le reste de la Torah. Celui qui a ordonné le cosmos est celui qui parle à cet homme-là, dans ce jardin-là. Ce que dit le Nom lui-même attend son lieu, *Exode* 3, et l'ONT ne l'anticipe pas.
 
-*La rupture est une affaire de fonction.* *Bereshit* 3 raconte une ==rupture de fonction== : ce qui est atteint continue d'exister, mais ne remplit plus son office — le serpent rampe encore, l'**ʾadamah** produit encore, à travers l'épine. Le mot qu'on rend d'ordinaire par « péché » n'y paraît pas une seule fois. Il attend la **parashah** suivante, à la porte de [[Qayin]], où la **chattat** est tapie comme une bête. **chataʾ**, c'est ==manquer la cible==.
+*La rupture est une affaire de fonction.* *Bereshit* 3 raconte une ==rupture de fonction== : ce qui est atteint continue d'exister, mais ne remplit plus son office — le serpent rampe encore, l'**ʾadamah** produit encore, à travers l'épine. Le mot qu'on rend d'ordinaire par « péché » n'y paraît pas une seule fois. Il attend la **parashah** suivante, à la porte de [[Qayin]], où la **ḥattat** est tapie comme une bête. **ḥataʾ**, c'est ==manquer la cible==.
 
-*Le **mabbul** défait ce que le commencement avait séparé.* Les eaux d'en haut et d'en bas se rejoignent ; le monde ne disparaît pas, il ==retourne à l'indistinct==. Puis une **Ruach** repasse sur l'**ʾeretz**, comme elle planait sur les eaux au commencement, et tout est séparé de nouveau. La **berith** qui suit est unilatérale : **ʾElohim** seul s'engage, et Noach n'a rien à promettre.
+*Le **mabbul** défait ce que le commencement avait séparé.* Les eaux d'en haut et d'en bas se rejoignent ; le monde ne disparaît pas, il ==retourne à l'indistinct==. Puis une **Ruaḥ** repasse sur l'**ʾeretz**, comme elle planait sur les eaux au commencement, et tout est séparé de nouveau. La **berith** qui suit est unilatérale : **ʾElohim** seul s'engage, et Noaḥ n'a rien à promettre.
 
-*Les noms portent.* Le livre explique sans cesse les noms qu'il donne. [[Chavah]], la vivante. [[Peleg]], « car en ses jours l'**ʾeretz** fut partagée ». [[Bavel]], la confusion. [[Yishmaʿel]], « **ʾEl** entend ». [[ʾAvram]] devenu [[ʾAvraham]], père d'une multitude de **goyim**. C'est pourquoi l'ONT ne les traduit pas, et pourquoi chaque **Shem** a sa fiche : ==le nom est la désignation de la nature==, non une étiquette posée dessus.
+*Les noms portent.* Le livre explique sans cesse les noms qu'il donne. [[Ḥawwah]], la vivante. [[Peleg]], « car en ses jours l'**ʾeretz** fut partagée ». [[Bavel]], la confusion. [[Yishmaʿel]], « **ʾEl** entend ». [[ʾAvram]] devenu [[ʾAvraham]], père d'une multitude de **goyim**. C'est pourquoi l'ONT ne les traduit pas, et pourquoi chaque **Shem** a sa fiche : ==le nom est la désignation de la nature==, non une étiquette posée dessus.
 
-*Les nombres se comptent.* Une généalogie ne donne que des nombres, et ils sont faits pour être additionnés. Qui fait la somme voit [[Metoushelach]] mourir l'année même des eaux. Le texte ne fait jamais l'addition lui-même ; les gloses la posent, sans en tirer de sens.
+*Les nombres se comptent.* Une généalogie ne donne que des nombres, et ils sont faits pour être additionnés. Qui fait la somme voit [[Metoushelaḥ]] mourir l'année même des eaux. Le texte ne fait jamais l'addition lui-même ; les gloses la posent, sans en tirer de sens.
 
 ## Ce que le corpus relève de ce livre
 
-*Aucun livre n'est autant relevé.* *Bereshit* contracte : six versets pour [[Chanokh-qui-marche-avec-Elohim|Chanokh]], quatre pour les **Nefilim**, un silence sur la jeunesse d'ʾAvram. Le corpus de l'ONT relève ces contractions, et c'est le geste même de la Kenesset : l'amplification n'ajoute pas, elle rend audible ce que le texte avait contracté.
+*Aucun livre n'est autant relevé.* *Bereshit* contracte : six versets pour [[Ḥanokh-qui-marche-avec-Elohim|Ḥanokh]], quatre pour les **Nefilim**, un silence sur la jeunesse d'ʾAvram. Le corpus de l'ONT relève ces contractions, et c'est le geste même de la Kenesset : l'amplification n'ajoute pas, elle rend audible ce que le texte avait contracté.
 
 - *Yovelim* (n° 06) le récrit d'un bout à l'autre, comme une Torah dictée au Sinaï par un **malʾakh** — et c'est lui qui nomme le Jardin le Saint des Saints.
 - *Toledot Adam ve-Chavah* (n° 36) suit l'**ʾAdam** et Chavah hors du Jardin, jusqu'à leur mort.
 - *Sefar Gibbaraya* (n° 37) donne la parole aux **gibbarayaʾ** de *Genèse* 6:4, pris dans un drame qu'ils ne comprennent pas.
-- 1 *Chanokh* (n° 38) dit ce que vit celui que **ʾElohim** prit.
-- *Chazon Avraham* (n° 39) raconte la jeunesse d'ʾAvram parmi les idoles, puis la vision des morceaux de *Genèse* 15.
+- 1 *Ḥanokh* (n° 38) dit ce que vit celui que **ʾElohim** prit.
+- *Ḥazon Avraham* (n° 39) raconte la jeunesse d'ʾAvram parmi les idoles, puis la vision des morceaux de *Genèse* 15.
 
 ## Échos dans la Berit Hadashah
 
@@ -115,9 +115,9 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 - *Bereshit ha-Yohanan* (n° 47) porte son nom ONT pour une raison : la *besorah* de Yohanan s'ouvre sur le premier mot de ce livre. Comment y lire ce qui suit — le *Logos* comme le **davar** de *Bereshit* 1 — est une décision réservée, qui se prendra à son lieu.
 - *Matityahu* (n° 45) s'ouvre sur « le livre des engendrements de Yeshua » : la formule de *Genèse* 5:1, telle que la Septante l'avait mise en grec. *Luqas* (n° 46) fait remonter la sienne jusqu'à l'**ʾAdam**, « fils d'**ʾElohim** ».
 - *El ha-Romiyim* (n° 49), *El ha-Galatiyim* (n° 52) et *Igeret Yaʿaqov* (n° 59) citent *Genèse* 15:6 : l'**ʾemunah** d'ʾAvram comptée en **tsedaqah**. Et Shaul lit l'**ʾAdam** comme la figure de celui qui devait venir (*El ha-Romiyim* 5) : c'est la lecture rétrospective par excellence, et c'est pourquoi elle reste ici.
-- *Igeret ha-Ivrim* (n° 61) bâtit un chapitre sur [[Malki-tsedeq]], et en fait défiler un autre de témoins de l'**ʾemunah** : Hevel, Chanokh, Noach, ʾAvraham, Sarah, Yitschaq, Yaʿaqov, Yosef.
-- *Igeret Kefa* (n° 60 et 68) et *Igeret Yehudah* (n° 69) rappellent Noach, [[Sedom]] et [[ʿAmorah]] ; Yehudah cite Chanokh nommément.
-- *Machazeh Yohanan* (n° 70) se ferme où *Bereshit* s'ouvre : l'arbre de la vie, et le fleuve.
+- *Igeret ha-Ivrim* (n° 61) bâtit un chapitre sur [[Malki-tsedeq]], et en fait défiler un autre de témoins de l'**ʾemunah** : Hevel, Ḥanokh, Noaḥ, ʾAvraham, Sarah, Yitsḥaq, Yaʿaqov, Yosef.
+- *Igeret Kefa* (n° 60 et 68) et *Igeret Yehudah* (n° 69) rappellent Noaḥ, [[Sedom]] et [[ʿAmorah]] ; Yehudah cite Ḥanokh nommément.
+- *Maḥazeh Yohanan* (n° 70) se ferme où *Bereshit* s'ouvre : l'arbre de la vie, et le fleuve.
 
 ## Plan
 
@@ -125,15 +125,15 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 
 - *Bereshit* 1 · *Genèse* 1:1 – 2:3 — l'orchestration en sept jours.
 - *Bereshit* 2 · *Genèse* 2:4-25 — le Jardin ; **YHWH Elohim** ; l'**ʾAdam** façonné, l'**ʾishah** édifiée.
-- *Bereshit* 3 · *Genèse* 3 — la rupture ; le *nachash*.
-- *Bereshit* 4 · *Genèse* 4 — [[Qayin]] et [[Hevel]] ; la **chattat** à la porte.
-- *Bereshit* 5 · *Genèse* 5 — dix générations ; [[Chanokh-qui-marche-avec-Elohim|Chanokh]], qui marche avec **ʾElohim**.
+- *Bereshit* 3 · *Genèse* 3 — la rupture ; le *naḥash*.
+- *Bereshit* 4 · *Genèse* 4 — [[Qayin]] et [[Hevel]] ; la **ḥattat** à la porte.
+- *Bereshit* 5 · *Genèse* 5 — dix générations ; [[Ḥanokh-qui-marche-avec-Elohim|Ḥanokh]], qui marche avec **ʾElohim**.
 - *Bereshit* 6 · *Genèse* 6 — les **Nefilim** ; l'arche.
 - *Bereshit* 7 · *Genèse* 7-8 — le **mabbul** : la dé-création, puis la re-création.
-- *Bereshit* 8 · *Genèse* 9:1-17 — la **berith** de [[Noach]].
+- *Bereshit* 8 · *Genèse* 9:1-17 — la **berith** de [[Noaḥ]].
 - *Bereshit* 9 · *Genèse* 9:18-29 — la vigne ; [[Kenaʿan]].
 - *Bereshit* 10 · *Genèse* 10 — la table des **goyim** ; [[Nimrod]].
-- *Bereshit* 11 · *Genèse* 11 — [[Bavel]] ; de Shem à [[Terach]].
+- *Bereshit* 11 · *Genèse* 11 — [[Bavel]] ; de Shem à [[Teraḥ]].
 - *Bereshit* 12 · *Genèse* 12 — l'appel d'[[ʾAvram]] ; la descente en [[Mitsrayim]].
 - *Bereshit* 13 · *Genèse* 13 — ʾAvram et [[Lot]] se séparent.
 - *Bereshit* 14 · *Genèse* 14 — la guerre des rois ; [[Malki-tsedeq]], **kohen** d'**ʾEl ʿElyon**.
@@ -143,14 +143,14 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 - *Bereshit* 18 · *Genèse* 18 — les trois **ʾish** ; le **mishpat** de [[Sedom]].
 - *Bereshit* 19 · *Genèse* 19 — [[Sedom]] et [[ʿAmorah]] ; Lot.
 
-*À venir* — *Genèse* 20 à 50 : la fin du cycle d'ʾAvraham, les engendrements de Yishmaʿel et de Yitschaq, le cycle de Yaʿaqov, ʿEsav, et le cycle de Yosef.
+*À venir* — *Genèse* 20 à 50 : la fin du cycle d'ʾAvraham, les engendrements de Yishmaʿel et de Yitsḥaq, le cycle de Yaʿaqov, ʿEsav, et le cycle de Yosef.
 
 ## Repères
 
-- *Ce que le livre pose pour tout le corpus.* Un grand nombre d'intraduisibles de l'ONT y paraissent pour la première fois : **ʾElohim**, **shamayim**, **ʾeretz**, **tov**, **Ruach**, **Nefesh**, **ʾAdam**, **ʾadamah**, **YHWH Elohim**, **ʾish** et **ʾishah**, **chattat**, **mabbul**, **Nefilim**, **berith**, **kohen**, **ʾEl ʿElyon**, **ʾemunah**, **tsedaqah**, **malʾakh**, **ʾEl Roï**, **ʾEl Shaddai**, **milah**, **mishpat**.
+- *Ce que le livre pose pour tout le corpus.* Un grand nombre d'intraduisibles de l'ONT y paraissent pour la première fois : **ʾElohim**, **shamayim**, **ʾeretz**, **tov**, **Ruaḥ**, **Nefesh**, **ʾAdam**, **ʾadamah**, **YHWH Elohim**, **ʾish** et **ʾishah**, **ḥattat**, **mabbul**, **Nefilim**, **berith**, **kohen**, **ʾEl ʿElyon**, **ʾemunah**, **tsedaqah**, **malʾakh**, **ʾEl Roï**, **ʾEl Shaddai**, **milah**, **mishpat**.
 - *Le témoin.* Le *Westminster Leningrad Codex*, transcription du codex de Leningrad, avec la morphologie de l'*OSHB*.
 - *Une convergence.* John H. Walton, *The Lost World of Genesis One* : le cosmos comme Temple, et la création comme assignation de fonctions.
-- *Les livres qui le relèvent.* *Yovelim* (n° 06), *Toledot Adam ve-Chavah* (n° 36), *Sefar Gibbaraya* (n° 37), 1 *Chanokh* (n° 38), *Chazon Avraham* (n° 39).
+- *Les livres qui le relèvent.* *Yovelim* (n° 06), *Toledot Adam ve-Chavah* (n° 36), *Sefar Gibbaraya* (n° 37), 1 *Ḥanokh* (n° 38), *Ḥazon Avraham* (n° 39).
 
 ---
 

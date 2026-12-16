@@ -20,7 +20,7 @@ Traduire les deux verbes par « dire » efface tout cela — et avec, la différ
 
 ## Formes
 
-vayedabber · dibber
+wayedabber · dibber
 
 ## Source
 

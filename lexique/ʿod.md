@@ -29,10 +29,10 @@ Il dit ==plus jamais==. La continuation qu'il portait devient ==une porte
 close==.
 
 Et le corpus s'en sert pour poser l'engagement le plus large qu'il ait énoncé
-jusque-là. Après les eaux, **ʾElohim** établit sa **berith** avec [[Noach]] et
+jusque-là. Après les eaux, **ʾElohim** établit sa **berith** avec [[Noaḥ]] et
 avec tout ce qui vit, et la clause est celle-ci :
 
-> *velo ʿod* — et ==jamais plus== toute chair ne sera tranchée par les eaux du
+> *welo ʿod* — et ==jamais plus== toute chair ne sera tranchée par les eaux du
 > **mabbul**.
 
 Tout tient dans ce petit mot. ==Ce n'est pas une promesse d'améliorer les
@@ -61,7 +61,7 @@ d'être dans le récit.==
 
 ## Ce sur quoi cette fiche repose
 
-*Bereshit* 8 pour *velo ʿod* dans la **berith** noachide, *Bereshit* 18 pour
+*Bereshit* 8 pour *welo ʿod* dans la **berith** noachide, *Bereshit* 18 pour
 [[ʾAvraham]] debout et pour les reprises de l'intercession.
 
 ## Voir aussi
@@ -71,7 +71,7 @@ durée que la **berith** traverse.
 
 ## Formes
 
-ʿod · od · velo ʿod · ʿod ʿomed · vayosef ʿod
+ʿod · od · welo ʿod · ʿod ʿomed · wayosef ʿod
 
 ## Source
 

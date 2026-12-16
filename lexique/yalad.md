@@ -10,10 +10,10 @@ Aucune lettre ne demande un geste que le français ne fasse : le *y* est celui d
 
 Deux formes du corpus portent l'accent sur ==l'avant-dernière== syllabe, et il faut le signaler parce que c'est le contraire de la règle :
 
-    vayoled    vay-YO-led    et non vayo-LED
+    wayoled    vay-YO-led    et non vayo-LED
     yeled      YÉ-led        et non ye-LED
 
-Dans *vayoled*, le *y* est ==redoublé== — la lettre porte un point qui la tient deux temps. On le tient un instant de plus, sans forcer.
+Dans *wayoled*, le *y* est ==redoublé== — la lettre porte un point qui la tient deux temps. On le tient un instant de plus, sans forcer.
 
 ## Ce que le mot dit
 
@@ -29,9 +29,9 @@ C'est ici que le mot se dédouble, et l'ONT le rend visible parce que le corpus 
 
 Le verbe simple dit ==l'enfantement== : celle qui porte et met au monde. C'est ce qu'on lit quand [[Koush]] engendre [[Nimrod]], d'un seul trait, comme on constate un fait.
 
-La forme employée dans le registre (*vayoled* / וַיּוֹלֶד) est un ==Hiphil== (§3.4), le causatif — *holid*, ==faire advenir==. Elle ne dit pas « il a enfanté » : elle dit ==il a fait qu'un autre advienne==. Et ce registre-là, trente versets durant, ==ne nomme aucune mère==.
+La forme employée dans le registre (*wayoled* / וַיּוֹלֶד) est un ==Hiphil== (§3.4), le causatif — *holid*, ==faire advenir==. Elle ne dit pas « il a enfanté » : elle dit ==il a fait qu'un autre advienne==. Et ce registre-là, trente versets durant, ==ne nomme aucune mère==.
 
-Ne va pas trop vite : ce n'est pas que la mère soit tenue pour rien. C'est que ce texte ne compte pas des naissances — il compte ==une transmission==. Ce qui l'intéresse est qu'une place ait été passée d'un porteur au suivant, sans rupture, depuis le premier jusqu'à [[Noach]]. Le causatif est le mot de cette passation.
+Ne va pas trop vite : ce n'est pas que la mère soit tenue pour rien. C'est que ce texte ne compte pas des naissances — il compte ==une transmission==. Ce qui l'intéresse est qu'une place ait été passée d'un porteur au suivant, sans rupture, depuis le premier jusqu'à [[Noaḥ]]. Le causatif est le mot de cette passation.
 
 Le français écrit « engendra » dans les deux cas, et l'écart disparaît. L'ONT le garde ouvert en gardant les deux verbes distincts dans les gloses.
 
@@ -61,7 +61,7 @@ Les *toledot* relèvent de leur propre fiche et ne sont pas repris ici.
 
 ## Formes
 
-vayoled · yaldah
+wayoled · yaldah
 
 ## Source
 

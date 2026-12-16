@@ -20,19 +20,19 @@ Le corpus l'emploie huit cent trente-trois fois. C'est peu — et le chiffre est
 
 L'ONT l'écrit déjà, deux fois, dans des unités verrouillées — *Bereshit* 5 et *Bereshit* 6 :
 
-> *vayithalekh Chanokh ==ʾet==-haʾElohim*
+> *wayithalekh Ḥanokh ==ʾet==-haʾElohim*
 
-[[Chanokh-qui-marche-avec-Elohim|Chanokh]] cheminait ==avec== **ʾElohim**. Change la particule et tu changes toute la scène : « vers **ʾElohim** » ferait de lui un homme en route pour quelque part ; « devant **ʾElohim** » en ferait un homme sous un regard. ==Avec== dit qu'ils étaient deux sur le même chemin.
+[[Ḥanokh-qui-marche-avec-Elohim|Ḥanokh]] cheminait ==avec== **ʾElohim**. Change la particule et tu changes toute la scène : « vers **ʾElohim** » ferait de lui un homme en route pour quelque part ; « devant **ʾElohim** » en ferait un homme sous un regard. ==Avec== dit qu'ils étaient deux sur le même chemin.
 
-La formule revient sur [[Noach]] au chapitre suivant, dans les mêmes mots. Elle nomme ==un mode d'existence==, non un épisode : ce que ces deux hommes-là ont eu, et que le corpus ne dit d'aucun autre avant le **mabbul**.
+La formule revient sur [[Noaḥ]] au chapitre suivant, dans les mêmes mots. Elle nomme ==un mode d'existence==, non un épisode : ce que ces deux hommes-là ont eu, et que le corpus ne dit d'aucun autre avant le **mabbul**.
 
 ## L'autre ʾet, et comment le distinguer
 
 Le second mot qui s'écrit אֵת ==ne se traduit par rien== : il plante un panneau devant l'objet du verbe. Sa fiche est *ʾet, la marque de l'objet*.
 
-Les deux ont ==les mêmes lettres, les mêmes voyelles, les mêmes déplacements de voyelle==. Aucune graphie ne les sépare, et le verset de [[Chanokh-qui-marche-avec-Elohim|Chanokh]] les porte tous les deux à trois mots d'écart :
+Les deux ont ==les mêmes lettres, les mêmes voyelles, les mêmes déplacements de voyelle==. Aucune graphie ne les sépare, et le verset de [[Ḥanokh-qui-marche-avec-Elohim|Ḥanokh]] les porte tous les deux à trois mots d'écart :
 
-> *vayithalekh Chanokh ==ʾet==-haʾElohim ... acharei holido ==ʾet== Metoushelach*
+> *wayithalekh Ḥanokh ==ʾet==-haʾElohim ... aḥarei holido ==ʾet== Metoushelaḥ*
 
 Deux choses aident, et une seule est mécanique :
 

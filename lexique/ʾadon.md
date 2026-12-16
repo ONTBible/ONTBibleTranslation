@@ -18,7 +18,7 @@ Le corpus le met dans toutes les bouches, et jamais dans la même situation.
 
 [[Sarah]] rit en elle-même derrière la tente et formule : *« et mon maître est vieux »* (*Genèse* 18:12). Elle parle d'[[ʾAvraham]], son **ʾish**, et elle l'appelle *ʾadoni* — dans la phrase la plus intime du chapitre.
 
-Les fils de [[Chet]], à la porte de la ville, disent *ʾadoni* à [[ʾAvraham]] pour lui vendre un tombeau (*Genèse* 23:6). Ils négocient : le mot ouvre la négociation, il ne la clôt pas.
+Les fils de [[Ḥet]], à la porte de la ville, disent *ʾadoni* à [[ʾAvraham]] pour lui vendre un tombeau (*Genèse* 23:6). Ils négocient : le mot ouvre la négociation, il ne la clôt pas.
 
 Et en [[Mitsrayim]], un homme vendu par ses frères a un *ʾadon* qui l'achète. Jeté en prison, il n'en change pas pour autant : c'est ==son *ʾadon*== qui l'y a mis (*Genèse* 39:20), et les murs ne rompent pas le rapport. L'hébreu écrit là *ʾadonei* — ==un pluriel pour un seul homme== : la forme de déférence ==ne se réserve donc pas au divin==, et il faut le savoir avant de lire la section suivante. Bien plus tard, ces mêmes frères se tiendront devant l'homme qui tient le grain et ne sauront dire que *ʾadoni*, treize fois en un chapitre (*Genèse* 44), ==sans savoir à qui ils le disent==.
 

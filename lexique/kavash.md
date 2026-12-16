@@ -17,6 +17,9 @@ Et la phrase où le verbe apparaît fixe le cadre avant de le donner. L'homme vi
 Le second chapitre dit la même charge dans un autre vocabulaire, et c'est ce qui lève l'ambiguïté pour de bon. L'homme y est placé pour *avad* et *shamar* le Jardin — servir et garder, la paire exacte qui décrira le travail des lévites dans le Tabernacle. Le domaine à prendre en charge est ==un sanctuaire==, et son occupant en est le desservant.
 
 Deux vocabulaires, celui du palais et celui du temple, pour une seule fonction. Rien dans ni l'un ni l'autre n'autorise à épuiser ce qu'on a reçu à tenir.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Source
 

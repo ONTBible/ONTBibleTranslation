@@ -99,7 +99,7 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 
 | # | Livre | Note |
 |---|---|---|
-| 36 | *Toledot Adam ve-Chavah* (Vie d'Adam et Ève) | Cas limite — à réévaluer |
+| 36 | *Toledot Adam ve-Ḥawwah* (Vie d'Adam et Ève) | Cas limite — à réévaluer |
 | 37 | *Sefar Gibbaraya* (Livre des Géants) | |
 
 ### Kenesset — Nistarot (38-43)
@@ -108,12 +108,12 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 
 | # | Livre | Ancrage narratif | Note |
 |---|---|---|---|
-| 38 | *1 Chanokh* (1 Hénoch) | Antédiluvien — 7e génération d'Adam | Architecture céleste, calendrier cosmique, Fils de l'Homme |
-| 39 | *Chazon Avraham* (Apocalypse d'Abraham) | Patriarcal (~2000 av. EC) | Ascension et vision du Conseil divin |
+| 38 | *1 Ḥanokh* (1 Hénoch) | Antédiluvien — 7e génération d'Adam | Architecture céleste, calendrier cosmique, Fils de l'Homme |
+| 39 | *Ḥazon Avraham* (Apocalypse d'Abraham) | Patriarcal (~2000 av. EC) | Ascension et vision du Conseil divin |
 | 40 | *Tsavaʾat Lévi* (Testament de Lévi araméen de Qumrân) | Patriarcal — fils de Yaʿaqov | **Placement provisoire** — voir note ci-dessous |
 | 41 | *Daniel* | Exil babylonien (~600-535 av. EC) | Porte narrative (ch. 1-6) puis visions (ch. 7-12) |
-| 42 | *Chazon Ezra* (2 Ezra) | Post-destruction | Ch. 3-14 uniquement — lamentation et questionnement |
-| 43 | *Chazon Barukh* (Apocalypse de Baruch syriaque) | Post-destruction | Consolation et restauration eschatologique — **mot final des Nistarot** |
+| 42 | *Ḥazon Ezra* (2 Ezra) | Post-destruction | Ch. 3-14 uniquement — lamentation et questionnement |
+| 43 | *Ḥazon Barukh* (Apocalypse de Baruch syriaque) | Post-destruction | Consolation et restauration eschatologique — **mot final des Nistarot** |
 
 **Note *Tsavaʾat Lévi* (40) :** placement provisoire en Nistarot. Le Document araméen de Lévi de Qumrân contient une vision sacerdotale et une instruction angélique (→ Nistarot), mais aussi une instruction patriarcale à ses fils (→ Ketouvim possible). Décision suspendue à la lecture du texte.
 
@@ -179,7 +179,7 @@ Conteneur : `62. igerot-aharei-hahurban`
 
 | # | Livre |
 |---|---|
-| 70 | *Machazeh Yohanan* — texte unique |
+| 70 | *Maḥazeh Yohanan* — texte unique |
 
 ---
 
@@ -210,16 +210,16 @@ c'est l'erreur exacte qu'une session a commise trois jours de suite : ==dire
 | # | Livre | Ce que le lecteur lit | Cause |
 |---|---|---|---|
 | 06 | *Yovelim* | Son hébreu n'a laissé que des fragments à Qumrân ; le livre entier ne survit qu'en guèze. | fichier ==À confirmer par l'auteur== |
-| 36 | *Toledot Adam ve-Chavah* | Aucun manuscrit antique ne le porte : il ne nous vient que par des témoins médiévaux. | témoin |
+| 36 | *Toledot Adam ve-Ḥawwah* | Aucun manuscrit antique ne le porte : il ne nous vient que par des témoins médiévaux. | témoin |
 | 37 | *Sefar Gibbaraya* | Ses fragments araméens de Qumrân existent bien ; aucune édition n'en est encore librement réutilisable. | fichier |
-| 39 | *Chazon Avraham* | Il ne nous est parvenu qu'en slavon, et aucune édition n'en est lisible par machine. | fichier |
+| 39 | *Ḥazon Avraham* | Il ne nous est parvenu qu'en slavon, et aucune édition n'en est lisible par machine. | fichier |
 | 40 | *Tsavaʾat Lévi* | Son araméen est attesté à Qumrân ; aucune édition n'en est encore librement réutilisable. | fichier |
-| 43 | *Chazon Barukh* | Il ne survit qu'en syriaque ; son hébreu est perdu. | témoin ==À confirmer par l'auteur== |
+| 43 | *Ḥazon Barukh* | Il ne survit qu'en syriaque ; son hébreu est perdu. | témoin ==À confirmer par l'auteur== |
 
 **Quatre de ces six phrases reposent sur la feuille d'introduction du livre**,
 qui est l'organe où le §2.7 établit sa chaîne de transmission — *Toledot*
 (« aucun manuscrit antique »), *Sefar Gibbaraya* (« 1Q23-24, 2Q26, 4Q203,
-4Q530-533, 6Q8 »), *Chazon Avraham* (« quatre maillons du slavon »), et
+4Q530-533, 6Q8 »), *Ḥazon Avraham* (« quatre maillons du slavon »), et
 *Tsavaʾat Lévi* par sa parenté de dossier avec le *Gibbaraya*.
 
 **Les deux autres n'ont pas encore d'introduction**, donc leur chaîne n'a pas

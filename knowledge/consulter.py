@@ -9,6 +9,7 @@ import json
 import os
 from pathlib import Path
 import re
+import unicodedata
 import sqlite3
 import sys
 
@@ -618,6 +619,20 @@ def graphe(vault, ident=None, inclure_lexique=False, inclure_corpus=False):
             "portee": "Graphe documentaire. Une fiche n'est pas un lexème ; un numéro déclaré n'identifie pas une personne. Les relations éditoriales ne sont pas des faits bibliques."}
 
 
+LETTRES_SAVANTES = "ḥḤṭṬṣṢḳḲšŠśŚḇḆ"
+
+
+def cle_savante(texte):
+    """La forme que `slugify` (inline.rs) donne à un nom avant d'en faire une
+    clé : minuscules, marques combinantes retirées, ==sauf== sur les lettres
+    savantes, qui sont des consonnes de l'hébreu et non des accents."""
+    abri = {c: chr(0xF8F0 + i) for i, c in enumerate(LETTRES_SAVANTES)}
+    retour = {v: k for k, v in abri.items()}
+    protege = "".join(abri.get(c, c) for c in unicodedata.normalize("NFC", texte))
+    sans = "".join(c for c in unicodedata.normalize("NFD", protege) if not unicodedata.combining(c))
+    return "".join(retour.get(c, c) for c in sans).casefold()
+
+
 def controles(vault):
     """Ce que seul un graphe voit : deux entrées qui se percutent, et une
     déclaration qui n'atteint rien. Les contrôles existants comparent chaque
@@ -633,7 +648,12 @@ def controles(vault):
         # après qu'elle eut cessé de l'être. Relevé le 16 décembre 2026, quand
         # il a bloqué roʾeh et roʿeh — le voyant et le berger, qu'un alef et un
         # ayin séparent, et que le pipeline sépare.
-        t = re.sub(r"['\u2019\u02bc]", "", documents.normaliser(texte))
+        # Les lettres savantes se mettent à l'abri AVANT la décomposition, comme
+        # `LETTRES_SAVANTES` dans inline.rs : sans cela `ḥ` tombe sur `h`, et
+        # Haran (הָרָן, he) percute Ḥaran (חָרָן, het) — la conflation du
+        # 8 septembre, refaite par l'instrument qui devait la voir. Relevé le
+        # 16 décembre 2026 en fusionnant la passe du het (#148).
+        t = re.sub(r"['\u2019\u02bc]", "", cle_savante(texte))
         if demi_anneaux_signifiants:
             return re.sub(r"[^a-z0-9\u02be\u02bf]+", "-", t).strip("-")
         return re.sub(r"[^a-z0-9]+", "-", re.sub(r"[\u02be\u02bf]", "", t)).strip("-")

@@ -3,6 +3,9 @@
 ## Prononciation
 
 *Sav-TA* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Le Shem
 
@@ -18,7 +21,7 @@ Le corpus ne le reprend nulle part ailleurs. Il est ==un port dans une liste de 
 
 ## Voir aussi
 
-Sa maison : [[Koush]] son père, [[Cham]] son grand-père ; ses frères [[Sevaʾ]], [[Chavilah]], [[Raʿamah]], [[Savtekhaʾ]].
+Sa maison : [[Koush]] son père, [[Ḥam]] son grand-père ; ses frères [[Sevaʾ]], [[Ḥawilah]], [[Raʿamah]], [[Savtekhaʾ]].
 
 ## Source
 

@@ -46,7 +46,7 @@ parce que ==le lecteur doit savoir ce qu'il regarde==.
 
 ==Le mérisme.== Apparié à *min* — « depuis » —, il dit ==la totalité en nommant
 les deux bouts== (§4.5). Quand les **ʾanashim** de [[Sedom]] entourent la maison
-*minaʿar veʿad zaqen*, ==du jeune au vieillard==, la phrase ne décrit pas une
+*minaʿar weʿad zaqen*, ==du jeune au vieillard==, la phrase ne décrit pas une
 foule d'âges variés : elle ferme le compte. ==Personne n'est resté dehors.== Le
 français fait le même geste avec « de… à… », et le lecteur doit seulement
 reconnaître qu'il s'agit d'une figure, non d'une observation.
@@ -78,7 +78,7 @@ sens tout autre. *sham*, autre petit mot qu'un homonyme guette.
 
 ## Formes
 
-ʿad · ad · ʿadei · ʿad hayom · ʿad-shuvekha · minaʿar veʿad zaqen
+ʿad · ad · ʿadei · ʿad hayom · ʿad-shuvekha · minaʿar weʿad zaqen
 
 ## Source
 

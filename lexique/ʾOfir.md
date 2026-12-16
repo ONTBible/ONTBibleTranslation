@@ -14,7 +14,7 @@ C'est vers lui que Shelomo enverra ses flottes — *Melakhim alef* 9:28 et 10:11
 
 Et ce que cet or devient compte : ==c'est l'or du Bayit==. La richesse la plus pure du monde connu revient ==orner la Maison de **YHWH**==.
 
-Regardez la boucle que le corpus ferme. [[Shem-fils-de-Noach]] a reçu ==la modalité de la révélation== — c'est dans sa lignée que le **davar** sera reçu. Et ce sont ==les fils de [[Yoqtan]]==, la branche qui ne porte pas la **berith**, qui ==soutiennent le Temple par leurs richesses terrestres==.
+Regardez la boucle que le corpus ferme. [[Shem-fils-de-Noaḥ]] a reçu ==la modalité de la révélation== — c'est dans sa lignée que le **davar** sera reçu. Et ce sont ==les fils de [[Yoqtan]]==, la branche qui ne porte pas la **berith**, qui ==soutiennent le Temple par leurs richesses terrestres==.
 
 Chaque maison apporte ce qu'elle a. C'est la thèse de ce chapitre, énoncée nulle part et visible partout.
 

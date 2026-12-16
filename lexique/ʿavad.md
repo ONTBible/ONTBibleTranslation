@@ -15,6 +15,9 @@ Ce qui change entièrement ce qu'on croit lire au chapitre deux. L'adam n'est pa
 Et cela éclaire la sanction. Ce qui est atteint après la fracture, ce n'est pas son droit à la vie : c'est ==son service==. Le sol ne répond plus comme il répondait ; le même verbe reste, l'exercice devient peine. On ne l'a pas privé de son office, on l'a laissé dedans, dégradé.
 
 C'est aussi de ce verbe que vient le mot pour l'esclave, *eved*. La langue ne distingue pas par le mot celui qui sert un roi de celui qui sert un maître : elle distingue par ce à quoi l'on est assigné, et par qui.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
+
+Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
 ## Source
 

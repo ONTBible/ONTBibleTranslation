@@ -12,7 +12,7 @@ La faute probable est ailleurs qu'en phonétique : on lit *kalil* comme une vari
 
 ## La scène
 
-Tu es au **mizbeach**, et l'on apporte une offrande de grain.
+Tu es au **mizbeaḥ**, et l'on apporte une offrande de grain.
 
 Ce qui se passe d'ordinaire, tu l'as déjà vu : le **kohen** en prélève une poignée, la fait fumer, ==et le reste est mangé==. Les **kohanim** en vivent. C'est leur pain, puisqu'ils n'ont pas de champ.
 
@@ -38,7 +38,7 @@ Puis *Ekha* 2 le retourne. Les passants sifflent devant la ville et demandent : 
 
 Et le mot lui-même bascule avec elle. *Devarim* 13 ordonne, pour la ville qui s'est détournée, de brûler la ville et tout son butin ==**kalil** pour **YHWH**== — ==le vocabulaire de l'offrande, appliqué à une ville==. *Shoftim* 20 le montre accompli : Binyamin se retourne, et voici que ==la ville entière montait vers les **shamayim**==.
 
-C'est le même geste que sur le **mizbeach**. Monter tout entier. ==Et rien ne dit, dans le mot, si ce qui monte est reçu ou détruit.==
+C'est le même geste que sur le **mizbeaḥ**. Monter tout entier. ==Et rien ne dit, dans le mot, si ce qui monte est reçu ou détruit.==
 
 ## La racine, et pourquoi elle tient ensemble
 

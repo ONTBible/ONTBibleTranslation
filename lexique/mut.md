@@ -28,11 +28,11 @@ Et comme exister, ici, c'est ==tenir une fonction==, la mort est d'abord la pert
 
 ## Ce sur quoi cette fiche repose
 
-*Genèse* 2:17 et 3:4 ; les généalogies de *Bereshit* 5, où la formule *vayamot* referme chaque vie ; l'entrée **Sheʾol** du §3.2.
+*Genèse* 2:17 et 3:4 ; les généalogies de *Bereshit* 5, où la formule *wayamot* referme chaque vie ; l'entrée **Sheʾol** du §3.2.
 
 ## Formes
 
-mut · mot · vayamot · tamut · temutun · mot tamut · lo mot temutun · met · vayamut · lehamit
+mut · mot · wayamot · tamut · temutun · mot tamut · lo mot temutun · met · vayamut · lehamit
 
 ## Source
 

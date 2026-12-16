@@ -102,7 +102,7 @@ L'hébreu n'a pas de « plus que ». Il dit : *grand ==hors de== X*.
 C'est étrange une seconde, puis c'est limpide : ==une comparaison est un
 écart==, et l'on mesure un écart depuis un point. [[Qayin]], *Bereshit* 4 :
 
-> *gadol ʿavoni mi-nesoʾ*
+> *gadol ʿawoni mi-nesoʾ*
 
 Le verrouillé rend « mon iniquité est trop grande à porter ». Mot à mot :
 ==grande, mon iniquité, hors de la porter== — elle a dépassé le point où l'on
@@ -112,7 +112,7 @@ peut encore la soulever.
 
 Puisque la même préposition sépare, prélève et compare, elle laisse parfois
 ==trois lectures ouvertes==. Le cas le plus visible du corpus est la sentence
-sur le *nachash* :
+sur le *naḥash* :
 
 > *ʾarur ʾatah mi-kol ha-behemah*
 
@@ -126,8 +126,8 @@ préposition, elle, ne tranche pas.
 
 ## Voir aussi
 
-*min*, l'espèce — l'homographe, et rien d'autre en commun. *ʾachar*, avec
-laquelle elle se combine : *meʾacharav*, « de derrière lui ». *ʾadamah* et
+*min*, l'espèce — l'homographe, et rien d'autre en commun. *ʾaḥar*, avec
+laquelle elle se combine : *meʾaḥarav*, « de derrière lui ». *ʾadamah* et
 l'**ʾAdam**, que ce mot relie.
 
 ## Ce sur quoi cette fiche repose

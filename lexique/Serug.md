@@ -12,7 +12,7 @@ Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de
 
 ## Ce que le corpus en fait
 
-Maillon de la ligne entre [[Reʿu]] et [[Nachor]], grand-père de [[Terach]].
+Maillon de la ligne entre [[Reʿu]] et [[Naḥor]], grand-père de [[Teraḥ]].
 
 Le corpus ne lui donne ni parole ni acte. Il tient une place dans la descente qui mène d'[[ʿEver]] à [[ʾAvraham]], et c'est cette place qui compte.
 
@@ -20,7 +20,7 @@ On peut relever que la liste de *Bereshit* 11 ==ne dit jamais « et il mourut »
 
 ## Voir aussi
 
-Sa ligne : [[Reʿu]] son père, [[Nachor]] son fils, puis [[Terach]] et [[ʾAvraham]].
+Sa ligne : [[Reʿu]] son père, [[Naḥor]] son fils, puis [[Teraḥ]] et [[ʾAvraham]].
 
 ## Source
 
