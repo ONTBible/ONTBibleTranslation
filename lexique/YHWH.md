@@ -11,7 +11,7 @@ Quatre lettres, et ==aucun accord sur la façon de les dire==. Ce que la fiche p
 
 Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==. C'est la première faute, et la plus coûteuse : un francophone qui lit « Yahvé » ne fait sonner ni l'un ni l'autre des deux *h*.
 
-==Le *W* n'est pas un *v*==, et ce n'est pas un détail. La troisième lettre est un ==waw== : le *w* de l'anglais *water*, les lèvres arrondies. L'hébreu moderne le prononce *v*, et c'est ce *v* tardif qui a donné « Yahvé » — ==une lettre remplacée par une autre==. Tardif, mais pas moderne : la tradition tibérienne de Palestine disait déjà le waw *v* aux IXᵉ-Xᵉ siècles, et un rouleau de Qumrân (4Q111) laisse penser que ce *v* existait peut-être dès le Second Temple (Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*, 2020, §I.1.6, p. 171-173, et Introduction, p. 67-68).
+==Le *W* n'est pas un *v*==, et ce n'est pas un détail. La troisième lettre est un ==waw== : le *w* de l'anglais *water*, les lèvres arrondies. L'hébreu moderne le prononce *v*, et c'est ce *v* tardif qui a donné « Yahvé » — ==une lettre remplacée par une autre==. Tardif, mais pas moderne : la tradition tibérienne de Palestine disait déjà le waw *v* aux IXᵉ-Xᵉ siècles, et un rouleau de Qumrân (4Q111) laisse penser que ce *v* existait peut-être dès le Second Temple (Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*, 2020, §I.1.6 : p. 171-173 pour la Palestine ; p. 188 pour 4Q111, que Khan donne comme un indice possible, non comme une preuve).
 
 ==Mais le waw fait ici quelque chose de plus== : dans les **shemot** qui portent le Nom, il ne sonne pas comme une consonne du tout. Il porte ==une voyelle==.
 
