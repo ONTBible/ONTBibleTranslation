@@ -40,7 +40,7 @@ on énonce un régime du monde.
 lui : « *ʾal tabbit ʾaḥarekha* ». « *Ne regarde pas derrière toi.* » Cela se dit
 ==en courant==, à un homme, à cette minute.
 
-*ʾal* encore, le premier mot du **Davar** qui ouvre la **Berith** des
+*ʾal* encore, le premier mot du **Davar** qui ouvre la **Berit** des
 morceaux : « *ʾal tiraʾ [[ʾAvram]]* » — « *ne crains pas* ». Ce n'est pas un
 constat sur la peur : c'est une demande adressée à un homme effrayé.
 

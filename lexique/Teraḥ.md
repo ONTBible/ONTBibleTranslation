@@ -14,7 +14,7 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 Et cette étymologie, si elle tient, ==dit quelque chose de considérable==.
 
-Ur des [[Kasdim]], d'où cette famille part, était ==un centre majeur du culte de Sin, le dieu-lune==. Le **shem** du père d'[[ʾAvraham]] porterait donc ==l'horizon religieux d'où sort la **Berith**==.
+Ur des [[Kasdim]], d'où cette famille part, était ==un centre majeur du culte de Sin, le dieu-lune==. Le **shem** du père d'[[ʾAvraham]] porterait donc ==l'horizon religieux d'où sort la **Berit**==.
 
 Le corpus ne le commente pas, et l'ONT ne tranche pas l'étymologie. Mais le fait mérite d'être posé : ==celui à qui **YHWH** parlera vient d'une maison qui servait la lune==.
 

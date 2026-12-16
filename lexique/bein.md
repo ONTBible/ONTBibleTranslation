@@ -62,7 +62,7 @@ L'hébreu le ==pose de chaque côté==, comme on planterait deux piquets. Et qua
 il y a trois parties, il le pose trois fois. Voyez *Bereshit* 8, le signe de
 l'arc :
 
-> « *Voici le signe de la **Berith** que je donne* beini *— et* u-veineikhem *— et*
+> « *Voici le signe de la **Berit** que je donne* beini *— et* u-veineikhem *— et*
 > u-vein *tout **nefesh** vivant qui est avec vous.* »
 
 ==Trois *bein* dans un verset.== Chaque partie reçoit le sien. Ce n'est pas une
@@ -89,14 +89,14 @@ entre-deux, et de ces entre-deux le cosmos devient lisible. Celui qui reçoit
 plus tard la **binah** reçoit ==de faire le même geste== : tracer où passe la
 frontière.
 
-## Le même mot fait tenir la berith
+## Le même mot fait tenir la berit
 
 Puis le mot change de camp, et c'est le retournement à voir.
 
-Après le **mabbul**, la **Berith** est posée *beini u-veineikhem* — entre moi
+Après le **mabbul**, la **Berit** est posée *beini u-veineikhem* — entre moi
 et entre vous. Avec [[ʾAvraham]], la formule scande tout *Bereshit* 17 :
 *beini u-veinekha*, et la **milah** y est donnée comme ==signe de la
-**berith** *beini u-veineikhem*==. ==Dix occurrences dans cette seule
+**berit** *beini u-veineikhem*==. ==Dix occurrences dans cette seule
 unité== — c'est l'unité la plus dense du corpus écrit.
 
 Le mot qui ==séparait== la Lumière des Ténèbres est celui qui ==lie== **YHWH**
@@ -104,7 +104,7 @@ Le mot qui ==séparait== la Lumière des Ténèbres est celui qui ==lie== **YHWH
 
 Il n'y a là aucune contradiction, et c'est tout l'intérêt. ==Un entre-deux
 n'écarte pas et ne joint pas : il fait les deux à la fois==, parce qu'il faut
-être deux pour qu'il y ait un entre. La **Berith** ne fond pas **YHWH** et
+être deux pour qu'il y ait un entre. La **Berit** ne fond pas **YHWH** et
 [[ʾAvraham]] l'un dans l'autre ; elle ==ouvre entre eux un lieu== et y installe
 un signe. C'est exactement le geste de *Bereshit* 1, retourné vers la relation.
 
@@ -116,7 +116,7 @@ Les bêtes sont fendues, les moitiés disposées face à face, et le jour tombe.
 Une fournaise fumante et une torche de feu passent — *bein ha-gezarim
 haʾeleh*, ==entre ces morceaux==.
 
-Personne d'autre ne passe. [[ʾAvram]] dort. La **Berith** est unilatérale, et le
+Personne d'autre ne passe. [[ʾAvram]] dort. La **Berit** est unilatérale, et le
 §2.5 le dit : elle ne se conclut pas, elle ==se fait tenir debout==.
 
 Regardez où cela se joue. ==Le lieu de l'acte est l'entre-deux lui-même.== Ce
@@ -127,7 +127,7 @@ n'est pas une image : c'est le mot ordinaire de Resen entre deux villes, et
 
 Une dernière chose, et elle protège d'un contresens.
 
-L'entre-deux ==ne juge pas ce qu'on y dépose==. Le corpus y met une **berith** ;
+L'entre-deux ==ne juge pas ce qu'on y dépose==. Le corpus y met une **berit** ;
 il y met aussi une inimitié — « *we-ʾeivah ʾashit beinkha u-vein ha-ʾishshah* »
 (*Genèse* 3:15) — et une querelle de bergers autour des points d'eau, « *riv bein
 roʿei miqneh [[ʾAvram]] u-vein roʿei miqneh [[Lot]]* ».
@@ -147,14 +147,14 @@ jugement — est l'affaire du récit, jamais celle du mot.
 ## Voir aussi
 
 **binah**, qui est ce mot devenu une capacité. *badal* (§3.1), le verbe qui
-ouvre l'entre-deux. **berith**, ce qu'on y installe. **mishpat**, ce qui s'y
+ouvre l'entre-deux. **berit**, ce qu'on y installe. **mishpat**, ce qui s'y
 rend.
 
 ## Ce sur quoi cette fiche repose
 
 Les cinquante occurrences du corpus écrit, relevées au témoin et comptées par
 unité : neuf dans *Bereshit* 1, quatre dans *Bereshit* 3, ==douze dans
-*Bereshit* 8== pour la **Berith** noachide, deux dans *Bereshit* 10 pour Resen,
+*Bereshit* 8== pour la **Berit** noachide, deux dans *Bereshit* 10 pour Resen,
 huit dans *Bereshit* 13 pour la querelle et son apaisement, une dans
 *Bereshit* 15 pour les morceaux, quatre dans *Bereshit* 16 pour le jugement
 demandé, et ==dix dans *Bereshit* 17==.

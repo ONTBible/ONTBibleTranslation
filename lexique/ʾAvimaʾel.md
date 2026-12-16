@@ -15,7 +15,7 @@ Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**,
 
 C'est ==le seul **shem** explicitement théophore relatif à **ʾElohim** dans toute la liste de [[Yoqtan]]==, et il faut s'y arrêter.
 
-Ces treize fils peuplent la péninsule arabique, à l'extrême du monde connu, loin de la ligne qui portera la **Berith**. Et là, ==au plus lointain==, un homme s'appelle ==mon père est **ʾElohim**==.
+Ces treize fils peuplent la péninsule arabique, à l'extrême du monde connu, loin de la ligne qui portera la **Berit**. Et là, ==au plus lointain==, un homme s'appelle ==mon père est **ʾElohim**==.
 
 Le corpus ne le commente pas. Mais il l'écrit, et c'est cohérent avec ce que fait tout ce chapitre : ==dans la lignée de [[Shem-fils-de-Noaḥ]], même les descendants les plus éloignés portent la trace d'une relation==.
 

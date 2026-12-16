@@ -7,8 +7,8 @@
 
 Titre & **shem** — *Ḥazon ==Avraham==* (חֲזוֹן אַבְרָהָם) : « la vision d'[[ʾAvraham]] ». *Ḥazon* est le terme natif du Second Temple pour la vision reçue (Daniel 7:1, 8:1 ; titres de Yeshayahu, Ovadyah, Nahum, Havaquq) — jamais *giluy*, calque rabbinique tardif du grec. Le français « Apocalypse d'Abraham » n'est qu'un pont.
 *Régime d'auteur* — Restitution (récit à la première personne sous le **shem** d'[[ʾAvraham]] — *voir plus bas*).
-*Thème* — Que vit [[ʾAvraham]] dans la grande obscurité, entre les morceaux de la **Berith** ?
-*Date d'émergence* — les jours patriarcaux, à la **Berith** des morceaux : ce que *Bereshit* 15 dit qu'[[ʾAvraham]] a traversé (la réalité).
+*Thème* — Que vit [[ʾAvraham]] dans la grande obscurité, entre les morceaux de la **Berit** ?
+*Date d'émergence* — les jours patriarcaux, à la **Berit** des morceaux : ce que *Bereshit* 15 dit qu'[[ʾAvraham]] a traversé (la réalité).
 *Date de consignation* — après le Ḥurban de 70 de l'ère : le livre voit le Temple brûlé (ch. 27) — vraisemblablement fin du Iᵉʳ, début du IIᵉ siècle (l'écrit).
 
 ---
@@ -34,21 +34,21 @@ Titre & **shem** — *Ḥazon ==Avraham==* (חֲזוֹן אַבְרָהָם) : �
 
 *Restitution* (standard §A). Le livre parle à la première personne sous le **shem** d'[[ʾAvraham]], et il n'est évidemment pas de sa main : il voit le Temple brûlé, deux mille ans après lui. Le **shem** marque ici la ==provenance et l'autorité== d'une vérité, non le scribe physique — le même régime que la Torah, mosaïque par autorité et non par chaque trait de plume.
 
-Ce n'est pas une fraude, et il faut voir précisément ce que ce régime déclare. Écrire sous le **shem** d'[[ʾAvraham]], c'est dire : *cette vision appartient à celui à qui la **Berith** fut donnée*. Le livre ne s'invente pas un patron prestigieux — il rattache son contenu au seul homme dont la Torah dit qu'il fut plongé dans une obscurité épaisse et à qui il fut montré ce qui viendrait (*Genèse* 15:12-16). La revendication est exacte : il déploie ce que sa source contracte.
+Ce n'est pas une fraude, et il faut voir précisément ce que ce régime déclare. Écrire sous le **shem** d'[[ʾAvraham]], c'est dire : *cette vision appartient à celui à qui la **Berit** fut donnée*. Le livre ne s'invente pas un patron prestigieux — il rattache son contenu au seul homme dont la Torah dit qu'il fut plongé dans une obscurité épaisse et à qui il fut montré ce qui viendrait (*Genèse* 15:12-16). La revendication est exacte : il déploie ce que sa source contracte.
 
 ## But
 
 *Bereshit* 15 contracte en vingt et un versets une nuit immense. **YHWH** commande cinq animaux, [[ʾAvram]] les partage, un rapace descend sur les corps, une *tardemah* tombe, une grande obscurité et un effroi le saisissent, il lui est dit quatre cents ans et une quatrième génération, un four fumant passe entre les morceaux — et le texte passe à [[Hagar]]. Ce livre relève ce que *Bereshit* laisse contracté :
 
-> *Que vit ʾAvraham dans la grande obscurité, entre les morceaux de la **Berith** ?*
+> *Que vit ʾAvraham dans la grande obscurité, entre les morceaux de la **Berit** ?*
 
-Sa réponse est architecturale, non morale : il fut porté au-dessus du firmament et il vit ==l'ordre du réel depuis le lieu où il est décidé== — le trône, les vivants, les étendues, puis l'histoire entière déployée comme une image sous ses yeux, jusqu'au sanctuaire brûlé et jusqu'à la fin. Ce que la **Berith** engageait, il lui fut donné de le voir engagé.
+Sa réponse est architecturale, non morale : il fut porté au-dessus du firmament et il vit ==l'ordre du réel depuis le lieu où il est décidé== — le trône, les vivants, les étendues, puis l'histoire entière déployée comme une image sous ses yeux, jusqu'au sanctuaire brûlé et jusqu'à la fin. Ce que la **Berit** engageait, il lui fut donné de le voir engagé.
 
 ## Comment lire ce livre
 
 *Traduit, non reconstruit — mais traduit à travers deux langues qui ne sont pas la sienne.* Ce livre n'est ni *Toledot Adam ve-Ḥawwah*, dont chaque motif devait être triangulé avant d'entrer au corps, ni *Sefar Gibbaraya*, dont les fragments devaient être recousus. Il nous arrive fait : trente-deux chapitres continus, une architecture qui tient d'un bout à l'autre. Il n'y a rien à reconstruire. Le travail est autre, et plus exigeant : ==remonter la chaîne== pour rendre à chaque mot l'hébreu qui pense dessous.
 
-*Le mapping.* Le slavon d'église fut forgé au IXᵉ siècle pour traduire le grec biblique, et son vocabulaire calque la Septante terme à terme. Cela le rend transparent : *slava* → δόξα → **kavod** ; *zavetъ* → διαθήκη → **berith** ; *anđelъ* → ἄγγελος → **malʾakh** ; *pravda* → δικαιοσύνη → **tsedaqah** ; *sudъ* → κρίσις → **mishpat**. On ne francise jamais le mot slavon : on remonte à sa source. Deux gains valent d'être dits au lecteur — *vekъ*, que les traductions rendent « âges » ou « siècle », est en réalité **ʿolam**, déjà intraduisible dans l'ONT ; et *rai*, que l'on rend « Paradis », est le Jardin (*gan* / גַּן), car le paradis occidental n'est pas une réalité hébraïque.
+*Le mapping.* Le slavon d'église fut forgé au IXᵉ siècle pour traduire le grec biblique, et son vocabulaire calque la Septante terme à terme. Cela le rend transparent : *slava* → δόξα → **kavod** ; *zavetъ* → διαθήκη → **berit** ; *anđelъ* → ἄγγελος → **malʾakh** ; *pravda* → δικαιοσύνη → **tsedaqah** ; *sudъ* → κρίσις → **mishpat**. On ne francise jamais le mot slavon : on remonte à sa source. Deux gains valent d'être dits au lecteur — *vekъ*, que les traductions rendent « âges » ou « siècle », est en réalité **ʿolam**, déjà intraduisible dans l'ONT ; et *rai*, que l'on rend « Paradis », est le Jardin (*gan* / גַּן), car le paradis occidental n'est pas une réalité hébraïque.
 
 *Conséquence sur le niveau 3.* Aucun mot de ce livre ne nous parvient dans sa langue. ==Toute translittération hébraïque de ce livre est une restitution raisonnée==, jamais une lecture de manuscrit. Cela se tient avec rigueur : on restitue le terme quand la chaîne le donne, on s'abstient quand elle ne le donne pas. C'est une probité plus grande que celle d'une reconstruction, non moindre.
 
@@ -72,7 +72,7 @@ Le livre a deux versants, et une charnière nette.
 
 *Le premier versant* est terrestre et presque domestique. [[ʾAvraham]] sert dans l'atelier de [[Teraḥ]] son père, qui taille et vend des dieux. Une idole de pierre tombe et se brise ; son père lui retaille une tête. Une idole de bois, laissée à garder le feu, y est réduite en cendres — et [[ʾAvraham]] rapporte à son père, avec ironie, qu'elle s'est admirablement occupée du foyer. De là il remonte l'échelle des éléments et n'y trouve personne qui tienne. Alors une voix vient des Cieux : « *sors de la maison de ton père* ». Il sort ; le feu descend et consume la maison.
 
-*La charnière est le sacrifice de la **Berith***. La voix commande les cinq animaux de *Genèse* 15:9 — une génisse de trois ans, une chèvre, un bélier, une tourterelle, un pigeon — et quarante jours sans pain ni eau. [[ʾAvraham]] tombe face contre terre, sans souffle. Un **malʾakh** est envoyé pour le relever : [[Yahoʾel]], en qui le **Shem** habite. Ils marchent quarante jours jusqu'à la montagne d'**ʾEl**.
+*La charnière est le sacrifice de la **Berit***. La voix commande les cinq animaux de *Genèse* 15:9 — une génisse de trois ans, une chèvre, un bélier, une tourterelle, un pigeon — et quarante jours sans pain ni eau. [[ʾAvraham]] tombe face contre terre, sans souffle. Un **malʾakh** est envoyé pour le relever : [[Yahoʾel]], en qui le **Shem** habite. Ils marchent quarante jours jusqu'à la montagne d'**ʾEl**.
 
 *Le second versant est vertical.* [[ʾAvraham]] dispose les corps ; les oiseaux, il ne les divise pas. Un oiseau impur descend sur les pièces et lui parle pieusement pour le faire redescendre — c'est [[ʿAzaʾzel]], et [[Yahoʾel]] le chasse en lui disant que le vêtement qu'il portait en haut est désormais réservé à cet homme. Au soir, une fumée comme d'une fournaise ; les **malʾakhim** montent et descendent ; et [[ʾAvraham]] monte, porté sur l'aile des deux oiseaux restés entiers. Il n'y a plus de terre où se prosterner : [[Yahoʾel]] lui enseigne un chant, et c'est le chant qui tient lieu de prosternation. Il voit alors le feu, le trône, les quatre vivants aux quatre faces, les roues pleines d'yeux. Puis il lui est dit de regarder en bas — et l'histoire entière lui est montrée comme une image déployée : l'abîme, les eaux, le Jardin, la multitude des peuples séparés en deux lots, le meurtre, le sanctuaire, l'idole de la jalousie, les **goyim** qui entrent et brûlent le Temple. [[ʾAvraham]] crie. Il lui est répondu, il demande combien de temps, et le livre se referme sur une durée qui ne se laisse pas fixer : la quatrième génération de cent ans, une heure de l'**ʿolam**.
 
@@ -82,7 +82,7 @@ Le livre a deux versants, et une charnière nette.
 |---|---|---|
 | L'atelier de [[Teraḥ]] | l'idole est une œuvre de main qui ne se sauve pas elle-même | *Yovelim* 11-12 ; Josèphe, *Ant.* 1.155 ; *Bereshit* 11 |
 | *L'échelle du discernement* | on ne prouve pas **ʾEl**, on discerne qui assigne les fonctions | *Genèse* 1:14-18 (démythologisation des luminaires) |
-| Le sacrifice comme véhicule | la **Berith** des morceaux n'est pas le cadre du livre : elle en est l'armature | *Bereshit* 15 (verrouillé) |
+| Le sacrifice comme véhicule | la **Berit** des morceaux n'est pas le cadre du livre : elle en est l'armature | *Bereshit* 15 (verrouillé) |
 | [[Yahoʾel]], le **malʾakh** qui porte le **Shem** | l'envoyé en qui le Nom habite — sa fonction *est* son **shem** | *Exode* 23:20-21 ; *Bereshit* 16 (ambiguïté déjà maintenue) |
 | *==ʿAzaʾzel==, l'oiseau impur* | le rapace anonyme de *Genèse* 15:11, identifié ; défini par son lot, non par une nature | *Genèse* 15:11 ; *==Ḥanokh==* 8-10 ; *Vayiqra* 16 |
 | Le vêtement échangé | la **kavod** est un vêtement fonctionnel : ce qu'on quitte, un autre le reçoit | *Toledot* (kavod d'**ʾAdam**) ; 1QS 4:22-23 ; CD 3:20 |
@@ -93,7 +93,7 @@ Le livre a deux versants, et une charnière nette.
 | L'idole de la jalousie | l'abomination dans le sanctuaire, puis la destruction — l'ordre est celui du **mishpat** | Ézéchiel 8:3-5 ; 8-11 |
 | *La quatrième génération* | la durée donnée et non résolue — le livre ne tranche pas davantage que sa source | *Genèse* 15:13-16 (ambiguïté maintenue, verrouillée) |
 
-Le fait décisif : *ce livre est une traversée de* Bereshit *15, verset par verset*. Les cinq animaux dans l'ordre, le rapace, les oiseaux entiers, la *tardemah*, le four fumant, les étoiles à compter, les quatre cents ans — chaque élément de la nuit de la **Berith** devient une pièce de l'architecture. Ce n'est pas un livre qui cite *Bereshit* 15 : c'est un livre qui l'habite.
+Le fait décisif : *ce livre est une traversée de* Bereshit *15, verset par verset*. Les cinq animaux dans l'ordre, le rapace, les oiseaux entiers, la *tardemah*, le four fumant, les étoiles à compter, les quatre cents ans — chaque élément de la nuit de la **Berit** devient une pièce de l'architecture. Ce n'est pas un livre qui cite *Bereshit* 15 : c'est un livre qui l'habite.
 
 Et une convergence qui mérite d'être relevée. Le livre se referme sur « *le quatrième engendrement de cent ans* » — c'est-à-dire qu'un lecteur qui pensait en hébreu à la fin du Iᵉʳ siècle a buté sur la même ambiguïté que l'ONT en *Bereshit* 15 (quatre cents ans *ou* quatrième génération), et qu'il ne l'a pas tranchée non plus : il l'a combinée. La décision de maintenir l'ambiguïté (§4.11) trouve ici un témoin ancien qui l'a prise avant nous.
 
@@ -115,7 +115,7 @@ Enfin le *Maḥazeh Yohanan* (n° 70), qui occupe dans la *Berit Hadashah* le mo
 
 *La maison de ==Teraḥ== :* ① l'atelier, la pierre brisée et le bois consumé (sl. 1-4) → ② l'échelle du discernement (sl. 5-7) → ③ la voix, la sortie, le feu sur la maison (sl. 8).
 
-*La charnière — la **Berith** :* ④ les cinq animaux commandés et les quarante jours (sl. 9) → ⑤ [[Yahoʾel]] envoyé pour le relever (sl. 10-11) → ⑥ l'Horeb, les corps disposés, l'oiseau impur chassé (sl. 12-14).
+*La charnière — la **Berit** :* ④ les cinq animaux commandés et les quarante jours (sl. 9) → ⑤ [[Yahoʾel]] envoyé pour le relever (sl. 10-11) → ⑥ l'Horeb, les corps disposés, l'oiseau impur chassé (sl. 12-14).
 
 *La montée :* ⑦ le feu, l'aile des oiseaux, le chant qui remplace la prosternation (sl. 15-17) → ⑧ la **merkavah** — le trône, les vivants, les roues (sl. 18).
 
@@ -138,10 +138,10 @@ Que la même réalité soit portée ailleurs, et légitimement, ne change rien :
 ## Repères
 
 - [[Yahoʾel]] (*Yahoʾel* / יַהוֹאֵל) — ==nom propre== (non balisé), **malʾakh** envoyé relever [[ʾAvraham]]. Son **shem** compose YHW et **ʾEl** : il *dit* sa fonction — l'envoyé en qui le Nom habite (*Exode* 23:21). Niveau 3 et glose à la première occurrence. ==Statut arrêté avec l'auteur avant rédaction du corps== ; précédents : ==Mikhaʾel== (*Toledot*), ==Rafaʾel== (*Sefar Gibbaraya*).
-- [[ʿAzaʾzel]] (*ʿAzaʾzel* / עֲזָאזֵל) — ==nom propre== (non balisé), déjà nommé dans le corpus (*Sefar Gibbaraya*, parmi les **ʿirin**). Ici il parle : il vient en oiseau impur sur les corps de la **Berith**, et son lot est ==la terre==. Défini par son domaine assigné, non par une nature — même logique fonctionnelle que le **malʾakh**. Traitement définitif réservé à son locus légal, *Vayiqra* 16.
+- [[ʿAzaʾzel]] (*ʿAzaʾzel* / עֲזָאזֵל) — ==nom propre== (non balisé), déjà nommé dans le corpus (*Sefar Gibbaraya*, parmi les **ʿirin**). Ici il parle : il vient en oiseau impur sur les corps de la **Berit**, et son lot est ==la terre==. Défini par son domaine assigné, non par une nature — même logique fonctionnelle que le **malʾakh**. Traitement définitif réservé à son locus légal, *Vayiqra* 16.
 - **ʿolam** (*ʿolam* / עוֹלָם) — *intraduisible déjà posé* (§3, premier emploi *Genèse* 3:22). Restitué sous le slavon *vekъ* là où les traductions donnent « âges » ou « siècle ». Le livre s'ouvre sur la promesse de les montrer et se referme sur « *une heure de l'**ʿolam*** ».
 - **kavod** (*kavod* / כָּבוֹד) — *intraduisible déjà posé*. Pièce maîtresse du livre sous la forme du ==vêtement== : ce qu'un être du domaine haut a quitté est mis en réserve pour [[ʾAvraham]]. Même ontologie que la **kavod** d'ʾAdam (*Toledot*), et même logique **kavod** / *qalal* que *Bereshit* 7-8.
-- **merkavah**, **malʾakh**, **mishpat**, **berith**, **goyim**, **tsedaqah**, **shem** — *tous déjà posés*. Ce livre n'introduit ==aucun intraduisible neuf== : il réactive un vocabulaire acquis dans un registre nouveau.
+- **merkavah**, **malʾakh**, **mishpat**, **berit**, **goyim**, **tsedaqah**, **shem** — *tous déjà posés*. Ce livre n'introduit ==aucun intraduisible neuf== : il réactive un vocabulaire acquis dans un registre nouveau.
 - *Vocabulaire hébreu restitué et traduit* — *ḥayyot* (les vivants), *ofanim* (les roues), *tardemah* (déjà posé, *Genèse* 15:12), *gan* (le Jardin) : traduits dans le corps, niveau 3 restitué comme repère critique.
 - Noms propres déjà dans le corpus : [[ʾAvraham]], [[Teraḥ]], Naḥor, [[Haran]] le frère et [[Ḥaran]] la ville (*Bereshit* 11-12, verrouillés). **ʾAdam** et [[Ḥawwah]] au Jardin (sl. 23) sont des ==personnes nommées== : noms propres, non la périphrase générique du régime antédiluvien.
 - *Fondations parallèles* : ==*Bereshit* 15== avant tout (l'armature entière) ; *Bereshit* 1 (les luminaires démythologisés), *Bereshit* 11-12 ([[Teraḥ]], *lekh-lekha*), *Bereshit* 16 (le **malʾakh** ambigu) ; Yehezqel 1 et 8-11 ; Daniel 7 ; *==Ḥanokh==* 8-10 ; *Yovelim* 11-12.

@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 10. Empreinte de la section : `cd3a9732521ddc9e`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 10. Empreinte de la section : `c90428281333eac6`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **La majuscule d'un intraduisible — décision de l'auteur du 16 décembre 2026.**
 Elle tient en une phrase :
@@ -16,7 +16,7 @@ pour **nefesh** et **neshamah**, « même logique » ; pour **shem**, **kavod**,
 - ==Celui d'ʾElohim prend la majuscule== : sa **Ruaḥ** (*Genèse* 1:2), « ma
   **Ruaḥ** » dans la bouche de **YHWH** (*Genèse* 6:3), **Ruaḥ ha-Qodesh**, son
   **Shem**, sa **Kavod**, son **Davar**, sa **Ḥokhmah** quand elle parle
-  (*Proverbes* 8), et de même sa **Ḥesed**, sa **Berith**, son **Lev**.
+  (*Proverbes* 8), et de même sa **Ḥesed**, sa **Berit**, son **Lev**.
 - ==Les noms divins gardent la leur== : **YHWH**, **ʾEl**, **ʾEl ʿElyon**,
   **ʾAdonai**… **ʾElohim** la prend quand il désigne Dieu ; les **ʾelohim** des
   nations restent en minuscule.

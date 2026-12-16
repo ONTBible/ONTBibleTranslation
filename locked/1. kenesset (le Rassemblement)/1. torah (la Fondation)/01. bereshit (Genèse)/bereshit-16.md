@@ -41,7 +41,7 @@
 
 ¹⁵ Et [[Hagar]] enfanta à [[ʾAvram]] un fils — et [[ʾAvram]] appela le **shem** de son fils que [[Hagar]] avait enfanté : [[Yishmaʿeʾl]].
 
-¹⁶ Et [[ʾAvram]] était fils de quatre-vingts ans et six ans (*ben-shemonim shanah we-shesh shanim* / בֶּן-שְׁמֹנִים שָׁנָה וְשֵׁשׁ שָׁנִים) *[ben-shemonim shanah we-shesh shanim — il avait quatre-vingt-six ans. [[ʾAvram]] avait soixante-quinze ans en quittant [[Ḥaran]] (Genèse 12:4) et dix ans de plus quand [[Sarai]] donne [[Hagar]] (v.3) : la comptabilité précise des âges marque les étapes de la promesse encore inaccomplie. La **Berith** de Bereshit 17 reformulera tout — [[Yishmaʿeʾl]] aura alors treize ans (Genèse 17:25)]* quand [[Hagar]] enfanta [[Yishmaʿeʾl]] à [[ʾAvram]].
+¹⁶ Et [[ʾAvram]] était fils de quatre-vingts ans et six ans (*ben-shemonim shanah we-shesh shanim* / בֶּן-שְׁמֹנִים שָׁנָה וְשֵׁשׁ שָׁנִים) *[ben-shemonim shanah we-shesh shanim — il avait quatre-vingt-six ans. [[ʾAvram]] avait soixante-quinze ans en quittant [[Ḥaran]] (Genèse 12:4) et dix ans de plus quand [[Sarai]] donne [[Hagar]] (v.3) : la comptabilité précise des âges marque les étapes de la promesse encore inaccomplie. La **Berit** de Bereshit 17 reformulera tout — [[Yishmaʿeʾl]] aura alors treize ans (Genèse 17:25)]* quand [[Hagar]] enfanta [[Yishmaʿeʾl]] à [[ʾAvram]].
 
 ---
 
@@ -56,4 +56,4 @@
 - *Ḥamas (חָמָס) — déjà posé en Genèse 6:11. Violence structurelle, injustice renversant l'ordre — ici au niveau personnel et légal*
 - *ʿAnah (עָנָה) — affliger, accabler. Écho interne : [[Sarai]] afflicte [[Hagar]] (v.6) → **YHWH** entend son affliction *ʿonyekh* (v.11) → inscrit dans le **shem** d'Yishmaʿeʾl. Même terme décrit l'affliction d'Israël en [[Mitsrayim]]*
 - *Peraʾ ʾadam (פֶּרֶא אָדָם) — "l'**ʾAdam** onagre" : l'être humain à l'état d'onagre sauvage. Description fonctionnelle, pas malédiction*
-- *Bereshit 17 : Genèse 17:1-27 — la **Berith** de la circoncision, [[ʾAvraham]] et [[Sarah]] (reformulation des **shem**), la promesse sur [[Yishmaʿeʾl]]. ==Avertissement== : Bereshit 17 est un chapitre de décisions majeures — **ʾEl Shaddai** (nouveau nom divin), la **milah** comme signe de la **Berith**, reformulation des **shem** d'[[ʾAvraham]] et de [[Sarai]]. À traiter avec l'auteur avant toute rédaction.*
+- *Bereshit 17 : Genèse 17:1-27 — la **Berit** de la circoncision, [[ʾAvraham]] et [[Sarah]] (reformulation des **shem**), la promesse sur [[Yishmaʿeʾl]]. ==Avertissement== : Bereshit 17 est un chapitre de décisions majeures — **ʾEl Shaddai** (nouveau nom divin), la **milah** comme signe de la **Berit**, reformulation des **shem** d'[[ʾAvraham]] et de [[Sarai]]. À traiter avec l'auteur avant toute rédaction.*

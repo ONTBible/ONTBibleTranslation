@@ -34,7 +34,7 @@ Sa fonction est structurelle plus que morale, et c'est ce que le français rate 
 
 Il bâtit la *tevah*, il traverse le **mabbul** — la dé-création temporaire —, et il ressort sur une Terre où les eaux se retirent comme au premier jour. **ʾElohim** fait passer une **ruaḥ** sur l'**ʾeretz** : les deux mots de *Genèse* 1:2, **ruaḥ** et **ʾElohim**, reviennent ensemble, et ==le corpus signale par son vocabulaire qu'il s'agit d'une re-création==.
 
-C'est lui qui bâtit le premier **mizbeaḥ** et fait monter l'**ʿolah**. C'est à lui qu'est posée la première **Berith** unilatérale — où **ʾElohim** seul s'engage, et où il n'est rien demandé en retour.
+C'est lui qui bâtit le premier **mizbeaḥ** et fait monter l'**ʿolah**. C'est à lui qu'est posée la première **Berit** unilatérale — où **ʾElohim** seul s'engage, et où il n'est rien demandé en retour.
 
 Et c'est de lui que repart l'humanité entière : [[Shem-fils-de-Noaḥ|Shem]], [[Ḥam]] et [[Yafet]], dont *Bereshit* 10 fera toutes les nations.
 
@@ -54,7 +54,7 @@ Sa maison : [[Lamekh-fils-de-Metoushelaḥ]] son père qui le nomme, [[Metoushel
 
 Celui qui chemine avant lui : [[Ḥanokh-qui-marche-avec-ʾElohim]], seul autre homme de l'ère d'avant le **mabbul** dont le texte dise qu'il *cheminait*.
 
-Ce que son **shem** touche : *shavat* et la cessation du septième jour, le **naḥam** de son père et celui de **YHWH**, la **Berith**, l'**ʿolah**, et la **kavod** que l'*ʾadamah* ne perdra plus.
+Ce que son **shem** touche : *shavat* et la cessation du septième jour, le **naḥam** de son père et celui de **YHWH**, la **Berit**, l'**ʿolah**, et la **kavod** que l'*ʾadamah* ne perdra plus.
 
 Ce qui reste à écrire : le récit de sa traversée est en *Bereshit* 6 à 9, déjà écrits ; cette fiche s'enrichira si les *Nistarot* ou les *Besorot* le reprennent.
 

@@ -18,7 +18,7 @@ On s'est beaucoup moqué de ce ciel-là, en y voyant l'erreur scientifique d'un 
 
 Ce qui donne au **mabbul** sa mécanique précise. Les écluses du ==raqiaʿ== s'ouvrent, les sources du *tehom* se fendent — les deux réserves que la surface tenait séparées se rejoignent. Le déluge n'est pas une pluie exceptionnelle : c'est ==la structure porteuse qui cède==.
 
-Et c'est pourquoi la **Berith** qui suit porte tout son poids, avec un signe placé exactement là : l'arc, dans la nuée. Un signe posé sur la surface même dont la rupture avait défait le monde.
+Et c'est pourquoi la **Berit** qui suit porte tout son poids, avec un signe placé exactement là : l'arc, dans la nuée. Un signe posé sur la surface même dont la rupture avait défait le monde.
 
 Le corpus place les luminaires *dans* le ==raqiaʿ==, comme des lampes fixées à un plafond — et là encore, ce n'est pas de l'astronomie : c'est de l'assignation. Chacun reçoit sa place et son office.
 

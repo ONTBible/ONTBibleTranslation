@@ -21,9 +21,9 @@ Le même geste est fait au même moment sur sa **ʾishshah** : [[Sarai]] devient
 
 ## Le signe entré dans la chair
 
-Avec le nom vient la **milah**. Le signe de la **Berith** n'est pas gravé sur une stèle ni consigné dans un contrat : ==il est incisé dans le corps==, et à l'endroit par lequel une descendance passe.
+Avec le nom vient la **milah**. Le signe de la **Berit** n'est pas gravé sur une stèle ni consigné dans un contrat : ==il est incisé dans le corps==, et à l'endroit par lequel une descendance passe.
 
-Tenez-vous là un instant. Ce qui est promis est une lignée ; le signe est posé ==sur l'organe même de la lignée==. Il ne se montre pas, il ne se retire pas, et il voyage avec celui qui le porte. Tous les hommes de sa maison le reçoivent le jour même, ==les esclaves compris==, achetés d'un étranger : la **Berith** ne suit pas le sang, elle suit la maison.
+Tenez-vous là un instant. Ce qui est promis est une lignée ; le signe est posé ==sur l'organe même de la lignée==. Il ne se montre pas, il ne se retire pas, et il voyage avec celui qui le porte. Tous les hommes de sa maison le reçoivent le jour même, ==les esclaves compris==, achetés d'un étranger : la **Berit** ne suit pas le sang, elle suit la maison.
 
 ## Celui qui discute le mishpat
 
@@ -57,7 +57,7 @@ Sa maison : [[Sarah]] sa **ʾishshah**, [[Hagar]] la **shifḥah**, ==Ishmaʿel=
 
 Sa ligne : il descend de [[Shem-fils-de-Noaḥ]] par ==ʿEver==, dont le nom donne *ʿivri*.
 
-Ce que son **shem** touche : la **Berith**, la **milah**, **ʾEl Shaddai**, le **mishpat** qu'il discute, l'**ʾemunah** et la **tsedaqah** qui lui sont comptées.
+Ce que son **shem** touche : la **Berit**, la **milah**, **ʾEl Shaddai**, le **mishpat** qu'il discute, l'**ʾemunah** et la **tsedaqah** qui lui sont comptées.
 
 ## Source
 

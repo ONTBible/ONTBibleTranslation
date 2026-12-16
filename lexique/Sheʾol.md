@@ -16,7 +16,7 @@ Voilà pourquoi « l'enfer » est un contresens qui empêche de lire. Notre enfe
 
 « Le séjour des morts » est plus honnête et reste faible : cela sonne comme une adresse, un endroit où l'on réside. L'hébreu dit quelque chose de plus nu — le bas, le silence, l'attente.
 
-Ce qui donne son poids à la manière dont le corpus parle de la vie. Puisque rien de bon n'est attendu en bas, tout se joue ==ici== : la descendance, la terre, le **shem** qu'on laisse, la **berith** qui court plus loin que soi. Quand ==ʾAvram== s'inquiète de n'avoir pas d'héritier, ce n'est pas une inquiétude sentimentale — c'est que sans fils, tout s'arrête, et il n'y a pas d'ailleurs pour continuer.
+Ce qui donne son poids à la manière dont le corpus parle de la vie. Puisque rien de bon n'est attendu en bas, tout se joue ==ici== : la descendance, la terre, le **shem** qu'on laisse, la **berit** qui court plus loin que soi. Quand ==ʾAvram== s'inquiète de n'avoir pas d'héritier, ce n'est pas une inquiétude sentimentale — c'est que sans fils, tout s'arrête, et il n'y a pas d'ailleurs pour continuer.
 
 Le mot garde son apostrophe dans le corpus, comme la translittération : l'alef s'entend.
 

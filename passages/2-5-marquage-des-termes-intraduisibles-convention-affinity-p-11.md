@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 11. Empreinte de la section : `cd3a9732521ddc9e`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 11. Empreinte de la section : `c90428281333eac6`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - ==*Genèse* 2:7== — *« Majuscule à Gn 2:7 seulement »*. Au moment où **YHWH**
   **ʾElohim** la donne, c'est son souffle : **Neshamah**. Une fois donnée, c'est
@@ -12,7 +12,7 @@
 - ==*benei ha-ʾelohim*== (*Genèse* 6:2, 4) — *« Fils d'ʾElohim partout »*, la
   lecture du vault verrouillé. Le français écrit « fils d'**ʾElohim** » ; la
   translittération ne change pas.
-- ==La **Berith** d'**ʾElohim**== — *« Garder les 144 »* : les emplois montés
+- ==La **Berit** d'**ʾElohim**== — *« Garder les 144 »* : les emplois montés
   d'après le contexte gardent leur majuscule.
 
 **Ce qu'elle remplace.** Trois règles disaient le contraire : la majuscule des

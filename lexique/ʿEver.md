@@ -19,7 +19,7 @@ De son **shem** vient *ʿivri* — ==l'hébreu==, celui qui a traversé. [[ʾAvr
 
 Et il se tient à ==une bifurcation==. Ses deux fils partent dans deux directions : [[Peleg]], par qui la ligne continue vers Teraḥ et [[ʾAvraham]] ; et [[Yoqtan]], dont sortent treize peuples de la péninsule arabique.
 
-La maison qui portera la **Berith** et celle qui peuplera l'Arabie ==partent du même homme==. Le corpus le pose sans commentaire — mais c'est là que la table des nations cesse d'être une carte et devient ==un récit==.
+La maison qui portera la **Berit** et celle qui peuplera l'Arabie ==partent du même homme==. Le corpus le pose sans commentaire — mais c'est là que la table des nations cesse d'être une carte et devient ==un récit==.
 
 ## Voir aussi
 

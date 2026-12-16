@@ -31,7 +31,7 @@ La glose verrouillée du corpus le dit en toutes lettres — « *non pas génit
 fondateur d'un mode d'existence* ». Retenez la formule, elle vaut pour tout le
 reste.
 
-## D'où le nom qui porte la Berith
+## D'où le nom qui porte la Berit
 
 Quand **YHWH** change le **shem** d'[[ʾAvram]], la formule qu'il emploie est
 *ʾav hamon goyim* — ==père d'une multitude de **goyim**==.
@@ -42,7 +42,7 @@ plupart ne sortiront pas de lui, et au moment où la phrase est prononcée il n'
 Il pose ==une origine== — celle à partir de laquelle une multitude tiendra.
 
 C'est le même geste que pour [[Yaval]], à l'échelle des nations. Et c'est
-pourquoi le nouveau **shem** ==est== la **Berith** : on ne lui donne pas un titre,
+pourquoi le nouveau **shem** ==est== la **Berit** : on ne lui donne pas un titre,
 on l'installe à une place, et la place est celle d'un commencement.
 
 Le corpus le refait une fois de plus, plus bas et sans éclat : [[Lot]] a un
@@ -89,7 +89,7 @@ pas encore lieu ici — est une autre affaire, et cette fiche devra être repris
 ## Voir aussi
 
 *ben* et *bat*, l'autre bout du lien. *toledot*, la formule des engendrements.
-**berith**, que ce mot porte. **Shem**, qui change quand la place change.
+**berit**, que ce mot porte. **Shem**, qui change quand la place change.
 **Sheʾol**, où les *ʾavot* attendent.
 
 ## Formes

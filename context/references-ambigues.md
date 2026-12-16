@@ -57,9 +57,9 @@ abrégés en `bereshit-N.md` ; ceux de *Toledot* en `toledot-N.md`.
 | # | fichier | référence écrite | ce que la glose annonce | lecture biblique | lecture ONT | verdict | preuve |
 |---|---|---|---|---|---|---|---|
 | 1 | bereshit-10.md L18 | `Bereshit 2:10` | *vayipared* — le fleuve du Jardin se divise en quatre bras | Gn 2:10 — le fleuve, quatre bras | Gn 2:14 — le Ḥiddeqel et le Prat | **biblique** | la glose décrit littéralement Gn 2:10 |
-| 2 | bereshit-10.md L22 | `Bereshit 9:8` | Kenaʿan frappé de dysfonctionnement par la prononciation de Noaḥ | Gn 9:8 — « **ʾElohim** formula à Noaḥ », ouverture de la **berith** | Gn 9:25 — « Kenaʿan est frappé de dysfonctionnement » | **ONT** | seule la lecture ONT porte l'*arur* ; la biblique ne dit rien de Kenaʿan |
+| 2 | bereshit-10.md L22 | `Bereshit 9:8` | Kenaʿan frappé de dysfonctionnement par la prononciation de Noaḥ | Gn 9:8 — « **ʾElohim** formula à Noaḥ », ouverture de la **berit** | Gn 9:25 — « Kenaʿan est frappé de dysfonctionnement » | **ONT** | seule la lecture ONT porte l'*arur* ; la biblique ne dit rien de Kenaʿan |
 | 3 | bereshit-10.md L24 | `Bereshit 2:11-12` | Ḥawilah — pays de l'or, du *bdellium*, de la pierre de *shoham* | Gn 2:11-12 — exactement ces trois | Gn 2:15-16 — le mandat, puis l'instruction | **biblique** | les trois matériaux sont nommés |
-| 4 | bereshit-10.md L72 | `Bereshit 9:9` | « le programme de *YHWH Elohim Shem* » | Gn 9:9 — « me voici, j'établis mon **berith** » | Gn 9:26 — « Acclamé soit **YHWH**, **ʾElohim** de Shem » | **ONT** | la glose cite la formule mot pour mot ; elle n'est qu'en Gn 9:26 |
+| 4 | bereshit-10.md L72 | `Bereshit 9:9` | « le programme de *YHWH Elohim Shem* » | Gn 9:9 — « me voici, j'établis mon **berit** » | Gn 9:26 — « Acclamé soit **YHWH**, **ʾElohim** de Shem » | **ONT** | la glose cite la formule mot pour mot ; elle n'est qu'en Gn 9:26 |
 | 5 | bereshit-10.md L74 | `Bereshit 2:11-12` | la Ḥawilah du fleuve, distincte des deux de la table des nations | Gn 2:11-12 | Gn 2:15-16 | **biblique** | même preuve que #3 |
 | 6 | bereshit-10.md L82 | `*Bereshit* 2:10` | *parad* au niphal — le fleuve d'Eden se divisant en quatre bras | Gn 2:10 | Gn 2:14 | **biblique** | même preuve que #1 |
 | 7 | bereshit-10.md L91 | `Bereshit 2:10` | note de pied : *nifredou*, même racine que *vayipared* | Gn 2:10 | Gn 2:14 | **biblique** | même preuve que #1 |
@@ -69,7 +69,7 @@ abrégés en `bereshit-N.md` ; ceux de *Toledot* en `toledot-N.md`.
 | 11 | bereshit-15.md L64 | `Bereshit 2:21` | note de pied : écho du sommeil de l'**ʾadam** | Gn 2:21 | Gn 2:25 | **biblique** | même preuve que #9 |
 | 12 | bereshit-16.md L10 | `Bereshit 2:22` | *wayiven et-hatsela* — cité en hébreu | Gn 2:22 | *n'existe pas* | **biblique** (borne) | l'hébreu cité est celui de Gn 2:22 |
 | 13 | bereshit-17.md L24 | `*Bereshit* 2:15` | *shamar* — la garde du Jardin | Gn 2:15 — « pour le servir et le garder » | Gn 2:19 — le façonnage des bêtes | **biblique** | seule Gn 2:15 porte *shamar* |
-| 14 | bereshit-17.md L28 | `*Bereshit* 9:12` | *ot* — le signe de l'arc dans la nuée | Gn 9:12 — « Voici le signe de la **berith** » | Gn 9:29 — Noaḥ mourut | **biblique** | seule la biblique porte le signe |
+| 14 | bereshit-17.md L28 | `*Bereshit* 9:12` | *ot* — le signe de l'arc dans la nuée | Gn 9:12 — « Voici le signe de la **berit** » | Gn 9:29 — Noaḥ mourut | **biblique** | seule la biblique porte le signe |
 | 15 | bereshit-17.md L50 | `*Bereshit* 2:1-2` | *kalah* — les Cieux et la Terre atteignent leur plénitude, puis la cessation | Gn 2:1-2 — exactement cela | Gn 2:4-5 — les *toledot*, l'absence d'arbrisseau | **biblique** | Gn 2:1-3 relève de l'unité **1** ; en lecture ONT la référence eût été `Bereshit 1:32` |
 | 16 | bereshit-18.md L62 | `*Bereshit* 2:7, 3:19` | *afar* — la poussière dont l'**ʾadam** est fait | Gn 2:7 — *ʿafar min ha-ʾadamah* | Gn 2:10 — le fleuve | **biblique** | l'appariement avec 3:19, biblique lui aussi, ferme la lecture |
 | 17 | bereshit-6.md L19 | `Bereshit 2:9` | **raʿ** « déjà posé » | Gn 2:9 — l'arbre de la **daʿat tov waraʿ** | Gn 2:13 — le Giḥon | **biblique** | le §2.5 fixe le premier emploi de **raʿ** en *Bereshit* 2:9 |
@@ -213,7 +213,7 @@ Les deux glissements sont donc **un défaut de destination déjà en production*
 
 | écrit | où le lien mène aujourd'hui | où la glose voulait mener |
 |---|---|---|
-| `Bereshit 9:8` | unité 8, verset ⁸ — l'ouverture de la **berith** | unité 9, verset ⁸ — l'*arur* sur Kenaʿan |
+| `Bereshit 9:8` | unité 8, verset ⁸ — l'ouverture de la **berit** | unité 9, verset ⁸ — l'*arur* sur Kenaʿan |
 | `Bereshit 9:9` | unité 8, verset ⁹ — « me voici » | unité 9, verset ⁹ — *barukh YHWH Elohei Shem* |
 
 Le lecteur qui touche « Kenaʿan frappé de dysfonctionnement » arrive sur un

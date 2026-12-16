@@ -32,7 +32,7 @@ Le corpus ne moralise pas. ==Il garde.== Et le nom du fils gardera le rire avec 
 
 Elle meurt à [[Ḥevron]], et [[ʾAvraham]] achète pour l'ensevelir la grotte de Makhpelah — comptant l'argent devant témoins, refusant qu'on la lui donne.
 
-C'est ==le seul terrain== que celui à qui toute la terre est promise possédera jamais de son vivant. Un tombeau. La promesse tient sur une **Berith** ; ce qu'il tient dans la main est ==l'endroit où il pose sa **ʾishshah**==.
+C'est ==le seul terrain== que celui à qui toute la terre est promise possédera jamais de son vivant. Un tombeau. La promesse tient sur une **Berit** ; ce qu'il tient dans la main est ==l'endroit où il pose sa **ʾishshah**==.
 
 ## Ce sur quoi cette fiche repose
 
@@ -44,7 +44,7 @@ Ce qu'elle était : [[Sarai]].
 
 Sa maison : [[ʾAvraham]] son **ʾish**, ==Yitsḥaq== son fils, [[Hagar]] et ==Ishmaʿel== qu'elle renvoie.
 
-Ce que son **shem** touche : la reformulation simultanée de celui d'[[ʾAvraham]], et la **Berith** de *Bereshit* 17.
+Ce que son **shem** touche : la reformulation simultanée de celui d'[[ʾAvraham]], et la **Berit** de *Bereshit* 17.
 
 ## Source
 

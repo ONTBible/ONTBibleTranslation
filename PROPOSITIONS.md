@@ -994,7 +994,7 @@ change de nom. Le patriarche Yaʿaqov, s'il prend un descripteur, en changera un
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (f9f3b8f)
 
 **Pourquoi.** La règle de #239 appliquée aux deux fiches publiques dont le nom
 a désormais d'autres porteurs dans le vault : `Yaʿaqov-fils-de-Yitsḥaq` et
@@ -1003,4 +1003,19 @@ deux paires ajoutées à la table des renommages, deux repointées. Closes #240.
 
 **Ce que ça engage.** Le site redirige les deux anciennes adresses d'après la
 table. L'entrée du journal dit ce qui traverse.
+
+## #243 · Les titres des livres à la graphie réformée, et le tav en t
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Deux décisions de l'auteur, au sélecteur : « Tous les titres »
+(l'étape 5 de la réforme, pour les titres et les noms courts de
+`corpus-order.md`, les identifiants attendant leur migration) et « t partout »
+(**berit**, *Rut*, *ʾEster*). La table des titres lui a été montrée avant.
+Closes #242.
+
+**Ce que ça engage.** Une clé du lexique change (`berith` → `berit`), redirigée
+par le site d'après la table. Les apps affichent les nouveaux titres.
 

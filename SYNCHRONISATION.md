@@ -13478,3 +13478,27 @@ Dix liens publics recâblés, dont deux dans la puce de **nakhar** du `CLAUDE.md
 | `ONTBibleWebapp` | les deux redirections, lues dans la table ; une fiche servie sous chaque nouvelle clé |
 | `ONTBibleApp` | les fiches de shem se rangent sous leur nouvelle clé ; un lien `ont-terme://yaʿaqov` gardé quelque part n'ouvrirait plus rien |
 
+## 16 décembre 2026, la nuit — les titres des livres à la graphie réformée, et le tav en `t`
+
+**Ce qui traverse** : les titres et les noms courts que les apps et le site
+lisent dans `corpus-order.md` (#674 de l'app) passent à la graphie de la
+réforme — décision de l'auteur, au sélecteur : « Tous les titres ». *Bereshit*
+devient *Be-reʾshit*, *Tsavaʾat Lévi* devient *Tsawwaʾat Lewi*, *Daniel*
+devient *Daniyyeʾl*, *Tehilim* *Tehillim*, *Iyov* *ʾIyyov*, *Igeret*
+*ʾIggeret*. Les titres de la Berit Hadashah gardent leurs formes hébraïques
+(*Marqus*, *ʾEl Timotiyyos*). ==Ni les identifiants ni les ponts français ne
+bougent== : les surlignages, les positions et `Ponts.xcstrings` tiennent.
+
+Et le tav se rend `t`, jamais `th` — « t partout » : **berith** devient
+**berit**, *Ruth* devient *Rut*, *Esther* devient *ʾEster*. Une clé du lexique
+change (`berith` → `berit`), et sa paire est dans la table des renommages.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | `corpus-order.md` (56 titres, les noms courts), **berit** dans 66 fichiers, la fiche renommée, §2.9 |
+| `ONTBibleWebapp` | la redirection `berith` → `berit`, lue dans la table ; les nouveaux titres à l'affichage |
+| `ONTBibleApp` | les nouveaux titres et noms courts ; le numéro reste le dernier mot, avec sa majuscule (« Qorintiyyim Alef »), comme l'app le lit. Pour *Daniyyeʾl*, *Rut*, *ʾEster* et *ʿAmos*, le pont français ne redit plus le titre : le sous-titre réapparaît |
+
+Les tables du §2.6, qui reconnaissent les renvois écrits dans le texte, ne
+changent pas : un « *Daniel* 7:1 » reste reconnu.
+

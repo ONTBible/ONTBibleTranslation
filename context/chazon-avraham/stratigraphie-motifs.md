@@ -61,7 +61,7 @@ Le slavon d'église a été forgé au IXᵉ siècle *pour traduire le grec bibli
 | *slava* | δόξα | כָּבוֹד | **kavod** *(intraduisible, déjà au glossaire)* |
 | *vekъ* / *vecy* | αἰών | עוֹלָם | **ʿolam** — et le construit translittéré en entier (§3) |
 | *pravda* | δικαιοσύνη | צְדָקָה | **tsedaqah** *(posé en Bereshit 15)* |
-| *zavetъ* | διαθήκη | בְּרִית | **berith** |
+| *zavetъ* | διαθήκη | בְּרִית | **berit** |
 | *anđelъ* | ἄγγελος | מַלְאָךְ | **malʾakh** *(posé en Bereshit 16)* |
 | *duhъ* | πνεῦμα | רוּחַ | **Ruaḥ** |
 | *duša* | ψυχή | נֶפֶשׁ | **Nefesh** |
@@ -146,7 +146,7 @@ que *Bereshit* contracte. C'est le geste même de la Kenesset — l'amplificatio
 
 **Triangulation :** ***Bereshit* 15:9-10** (ONT verrouillé) — la liste est reprise **terme pour terme, dans l'ordre**. Les oiseaux non divisés (15:10) sont conservés tels quels.
 
-**Verdict : NOYAU — pièce d'armature du livre entier.** Ce n'est pas un motif parmi d'autres : c'est **la structure porteuse**. Tout le *Ḥazon Avraham* est une traversée architecturale du *berith bein habetarim*, verset par verset :
+**Verdict : NOYAU — pièce d'armature du livre entier.** Ce n'est pas un motif parmi d'autres : c'est **la structure porteuse**. Tout le *Ḥazon Avraham* est une traversée architecturale du *berit bein habetarim*, verset par verset :
 
 | *Bereshit* 15 (verrouillé) | *Ḥazon Avraham* |
 |---|---|
