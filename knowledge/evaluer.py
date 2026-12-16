@@ -12,7 +12,7 @@ import consulter as kb
 CAS = [
     ("Pourquoi qahal a deux numéros Strong ?", ["KB-0011"], ["6951", "6950"]),
     ("Différence entre geveret et gevirah et arbitrage ouvert", ["KB-0028"], ["À trancher par l'auteur"]),
-    ("Distinguer les deux personnes Chanokh et le fils de Qayin", ["KB-0012"], ["Chanokh-fils-de-Qayin"]),
+    ("Distinguer les deux personnes Chanokh et le fils de Qayin", ["KB-0012"], ["Ḥanokh-fils-de-Qayin"]),
     ("Le piel veut-il toujours dire intensif ?", ["KB-0006"], ["causatif", "Gesenius"]),
     ("Comprendre l'infinitif absolu et son rendu ONT", ["KB-0007", "KB-0029"], ["113", "4.16"]),
     ("Datation du Second Temple et manuscrits de Qumrân", ["KB-0014", "KB-0015"], ["Israel Antiquities Authority"]),
