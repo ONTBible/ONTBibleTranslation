@@ -10,13 +10,13 @@
 
 Le français dit « les Chaldéens ». C'est la forme grecque *Chaldaioi* passée par le latin, et le §4.12 l'écarte comme il écarte Sodome pour [[Sedom]] et l'Égypte pour [[Mitsrayim]] : ==un nom qui a traversé deux langues avant d'arriver n'est plus le nom==. Kasdim est ce que le texte écrit.
 
-L'étymologie ne se laisse pas fixer, et le corpus ne la commente pas. On a rapproché le **Shem** de ==Kesed==, neveu d'[[ʾAvram]] par [[Nachor]] — la table des peuples aime ce genre de rattachement —, mais rien dans le texte ne l'établit. ==L'ONT ne comble pas.==
+L'étymologie ne se laisse pas fixer, et le corpus ne la commente pas. On a rapproché le **Shem** de ==Kesed==, neveu d'[[ʾAḇram]] par [[Naḥor]] — la table des peuples aime ce genre de rattachement —, mais rien dans le texte ne l'établit. ==L'ONT ne comble pas.==
 
 ## Un nom qui arrive mille ans trop tôt
 
 Voici ce qu'il faut tenir pour lire correctement les deux versets où il paraît.
 
-Les Kasdim comme puissance historique sont ==tardifs==. Ils apparaissent dans les sources au premier millénaire, s'installent dans le sud babylonien, et finissent par prendre Babylone elle-même. L'époque où le récit place [[Terach]] et sa maison à Ur est ==antérieure de mille ans==.
+Les Kasdim comme puissance historique sont ==tardifs==. Ils apparaissent dans les sources au premier millénaire, s'installent dans le sud babylonien, et finissent par prendre Babylone elle-même. L'époque où le récit place [[Teraḥ]] et sa maison à Ur est ==antérieure de mille ans==.
 
 Le narrateur emploie donc une désignation qui n'existait pas encore, pour situer un lieu à l'usage de qui l'écoute. Il fait exactement pareil avec les [[ʿAmaleqim]], nommés d'après un ancêtre qui n'est pas né. ==Le texte nomme les lieux dans la langue de son auditeur, non dans celle de ses personnages== — et le voir n'affaiblit rien : cela montre depuis quand on parle.
 
@@ -24,7 +24,7 @@ Le narrateur emploie donc une désignation qui n'existait pas encore, pour situe
 
 C'est le point qui donne à ce **Shem** tout son poids, et il faut le poser lentement parce que le texte, lui, ne le dit jamais.
 
-[[ʾAvram]] sort d'[[Ur Kasdim]]. C'est le premier départ du corpus, et **YHWH** s'en réclamera comme d'un acte fondateur : *je suis **YHWH** qui t'ai fait sortir d'Ur Kasdim*.
+[[ʾAḇram]] sort d'[[ʾUr Kasdim]]. C'est le premier départ du corpus, et **YHWH** s'en réclamera comme d'un acte fondateur : *je suis **YHWH** qui t'ai fait sortir d'Ur Kasdim*.
 
 Et mille ans plus tard, dans le même corpus, ce nom revient — mais comme ==l'empire==. Les Kasdim sont alors la puissance néo-babylonienne : celle qui monte contre Yerushalaim, qui brûle le Bayit, et qui emmène le peuple là d'où il était parti. *Yirmeyahu* les nomme sans cesse ; *Havaquq* bâtit tout son livre sur la question de savoir comment **YHWH** peut employer un tel instrument.
 
@@ -40,8 +40,8 @@ Elle repose sur *Bereshit* 11 et 15, et sur ce que le corpus fera de ce nom dans
 
 ## Voir aussi
 
-La ville et le départ : [[Ur Kasdim]], d'où sort la maison de [[Terach]] — [[ʾAvram]], [[Sarai]], [[Lot]], et [[Haran]] qui y meurt avant le voyage.
+La ville et le départ : [[ʾUr Kasdim]], d'où sort la maison de [[Teraḥ]] — [[ʾAḇram]], [[Sarai]], [[Lot]], et [[Haran]] qui y meurt avant le voyage.
 
-Le pays et ses fleuves : [[Shinʿar]], l'autre nom de cette plaine dans le corpus, celle de [[Bavel]] ; et [[Prat]], le grand fleuve qui borne la promesse.
+Le pays et ses fleuves : [[Shinʿar]], l'autre nom de cette plaine dans le corpus, celle de [[Baḇel]] ; et [[Prat]], le grand fleuve qui borne la promesse.
 
 L'autre nom donné trop tôt : [[ʿAmaleqim]], par le même procédé de narrateur.

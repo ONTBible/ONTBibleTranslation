@@ -20,15 +20,15 @@ La différence se voit dans une scène.
 
 ## Le verset où tout se joue sur ce mot
 
-*Bereshit* 3. L'**ʾIshah** prend du fruit, et mange. Puis vient la clause que le corpus écrit ainsi :
+*Bereshit* 3. L'**ʾIshshah** prend du fruit, et mange. Puis vient la clause que le corpus écrit ainsi :
 
-> *vatiten ==gam== leʾishah ʿimah*
+> *watiten ==gam== leʾishah ʿimah*
 
 Elle en donna ==aussi== à son **ʾish** avec elle.
 
 Sans *gam*, on lirait deux actes : elle mange, puis elle donne. Avec *gam*, ==l'acte est un seul, étendu à deux==. Ce qu'elle a fait, il le fait — pas à sa suite, pas en second : ==dans le même mouvement, sous le même énoncé==.
 
-Et le mot suivant achève de le dire : *ʿimah*, ==avec elle==. Le corpus ne le place pas là par hasard. Il était présent.
+Et le mot suivant achève de le dire : *ʿimmah*, ==avec elle==. Le corpus ne le place pas là par hasard. Il était présent.
 
 ## Un mot qui pèse plus qu'il n'en a l'air
 
@@ -36,7 +36,7 @@ C'est le trait à retenir de *gam*, et il vaut partout où on le rencontre : ==l
 
 ## Formes
 
-gam · vegam
+gam · we-gam
 
 ## Source
 

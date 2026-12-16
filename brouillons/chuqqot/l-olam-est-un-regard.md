@@ -1,6 +1,6 @@
 # L'**ʿolam** est un regard, non un lieu
 
-*(chuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
+*(ḥuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
 
 ---
 
@@ -28,8 +28,8 @@ la surprend à dire ce qu'elle dit vraiment :
 
 | mot | ce qu'il désigne |
 |---|---|
-| *elem* (עֶלֶם) | le jeune homme — l'âge où l'on est ==encore caché==, non encore manifeste dans sa force |
-| *almah* (עַלְמָה) | la jeune femme — celle dont ==le potentiel n'est pas encore paru== |
+| *ʿelem* (עֶלֶם) | le jeune homme — l'âge où l'on est ==encore caché==, non encore manifeste dans sa force |
+| *ʿalmah* (עַלְמָה) | la jeune femme — celle dont ==le potentiel n'est pas encore paru== |
 | *neʿelam* (נֶעֱלָם) | ce qui est rendu obscur, ==ce qui se dérobe== |
 
 Aucun de ces mots ne parle de distance ni de durée. Tous parlent de ==quelque
@@ -78,8 +78,8 @@ n'aurait pas eu besoin de les forger.
 
 | pour dire | l'hébreu emploie | et non |
 |---|---|---|
-| la terre habitée | *tevel* (תֵּבֵל) | **ʿolam** |
-| la terre comme sol, comme domaine | *eretz* (אֶרֶץ) | **ʿolam** |
+| la terre habitée | *teḇel* (תֵּבֵל) | **ʿolam** |
+| la terre comme sol, comme domaine | *ʾeretz* (אֶרֶץ) | **ʿolam** |
 | ce qui est caché, la cachette | *nistar*, *seter* | **ʿolam** |
 
 L'**ʿolam** n'est donc ==aucune de ces choses==. Il n'est pas le contenant, il
@@ -109,14 +109,14 @@ C'est pourquoi la formulation exacte est celle-ci :
 
 ### Trois textes où l'on voit la différence
 
-*Ecclésiaste* 3:11 — ==il a mis l'**ʿolam** dans leur **lev**==.
+*Ecclésiaste* 3:11 — ==il a mis l'**ʿolam** dans leur **leḇ**==.
 
 Si **ʿolam** voulait dire « le monde », la phrase serait plate : il a mis le monde
-dans le **lev** des hommes, soit. Si c'était « l'éternité », ce serait une jolie
+dans le **leḇ** des hommes, soit. Si c'était « l'éternité », ce serait une jolie
 image sans contenu.
 
 Mais si **ʿolam** est ==la structure du dérobement==, la phrase devient précise et
-lourde : ce qui a été mis dans le **lev** de l'homme, c'est ==la conscience que
+lourde : ce qui a été mis dans le **leḇ** de l'homme, c'est ==la conscience que
 quelque chose lui échappe toujours==. Il est bâti pour sentir qu'il y a un
 au-delà de sa vue, ==sans pouvoir en atteindre les bords==. Le verset le dit
 d'ailleurs juste après.
@@ -160,7 +160,7 @@ La différence n'est pas dans ce qui est regardé. Elle est dans ==la constituti
 de celui qui regarde== — dans son **kli**.
 
 C'est ce qui explique, sans aucun recours au merveilleux, ce que fait un
-**naviʾ**. Il ne reçoit pas un supplément d'information. ==Son seuil est déplacé==,
+**naḇiʾ**. Il ne reçoit pas un supplément d'information. ==Son seuil est déplacé==,
 de sorte que ce qui reste dans l'**ʿolam** pour les autres se donne à lui.
 L'**ʿolam** n'a pas changé — ==le **kli** a changé==.
 
@@ -183,7 +183,7 @@ Voici la vérité, au regard de l'ontologie hébraïque antique.
 
 ## Le joint faible
 
-==Cette chuqqah dit ce que le mot nomme, non ce qui existe.==
+==Cette ḥuqqah dit ce que le mot nomme, non ce qui existe.==
 
 C'est sa limite, et il faut la tenir fermement, parce qu'on la franchit sans
 s'en apercevoir. Dire que l'**ʿolam** est un rapport de perception ne dit ==rien==
@@ -191,36 +191,36 @@ sur ce qui se tient de l'autre côté du seuil, ni si quelque chose s'y tient.
 Le mot nomme le dérobement ; ==il ne décrit pas ce qui se dérobe==.
 
 Qui conclurait « donc tout est affaire de perception, et rien n'est réellement
-là » aurait fait exactement ==la faute que la chuqqah combat==, mais dans l'autre
+là » aurait fait exactement ==la faute que la ḥuqqah combat==, mais dans l'autre
 sens : il aurait encore pris un rapport pour une substance.
 
 ==Et une seconde limite, plus discrète.== Les voyelles de l'hébreu ancien ont
 été notées ==bien après== que ces textes furent écrits. *elem*, *almah* et
 **ʿolam** partagent les mêmes consonnes ; que la langue ait senti la parenté est
 sûr, et le corpus la fait travailler. Mais ==une parenté de racine n'est pas une
-démonstration==, et cette chuqqah s'appuie d'abord sur les emplois — sur ce que
+démonstration==, et cette ḥuqqah s'appuie d'abord sur les emplois — sur ce que
 les textes ==font== du mot —, non sur l'étymologie seule.
 
 ---
 
-### Notes de la chuqqah
+### Notes de la ḥuqqah
 
-- *==Cette chuqqah est écrite d'après une conjecture de l'auteur==, déposée dans *restranscriptions/*. Elle n'est pas une transcription : la matière était un échange, et elle est rendue en un seul corps, dans sa voix, à sa demande. La conjecture — *le mot ne porte pas le lieu d'où on le regarde, il porte uniquement le fait qu'on le regarde* — est la sienne ; l'invariant qui la formule, la mise en forme et le balisage sont du vault.*
+- *==Cette ḥuqqah est écrite d'après une conjecture de l'auteur==, déposée dans *restranscriptions/*. Elle n'est pas une transcription : la matière était un échange, et elle est rendue en un seul corps, dans sa voix, à sa demande. La conjecture — *le mot ne porte pas le lieu d'où on le regarde, il porte uniquement le fait qu'on le regarde* — est la sienne ; l'invariant qui la formule, la mise en forme et le balisage sont du vault.*
 
-- *==Elle est la première parce qu'elle fonde les autres.== Toutes les chuqqot du corpus disent une facette de l'**ʿolam** — voir la feuille d'introduction. Celle-ci n'en est pas une : elle pose ce dont les autres sont des facettes. C'est une propriété de la chuqqah, non un rang de tri ; l'ordre est déclaré dans la feuille d'introduction, et nulle part ailleurs.*
+- *==Elle est la première parce qu'elle fonde les autres.== Toutes les ḥuqqot du corpus disent une facette de l'**ʿolam** — voir la feuille d'introduction. Celle-ci n'en est pas une : elle pose ce dont les autres sont des facettes. C'est une propriété de la ḥuqqah, non un rang de tri ; l'ordre est déclaré dans la feuille d'introduction, et nulle part ailleurs.*
 
-- *==Deux termes travaillent ici sans être déclarés== : *tevel*, la terre habitée, et *nistar* / *seter*, le caché et la cachette. Ils ne paraissent que pour montrer ce que l'**ʿolam** ==n'est pas==, et le corpus ne les emploie encore nulle part. ==À trancher par l'auteur== si l'un des deux doit recevoir sa propre entrée le jour où un texte l'emploie.*
+- *==Deux termes travaillent ici sans être déclarés== : *teḇel*, la terre habitée, et *nistar* / *seter*, le caché et la cachette. Ils ne paraissent que pour montrer ce que l'**ʿolam** ==n'est pas==, et le corpus ne les emploie encore nulle part. ==À trancher par l'auteur== si l'un des deux doit recevoir sa propre entrée le jour où un texte l'emploie.*
 
-- *==Ce que la chuqqah laisse dehors.== La matière porte une articulation avec la taxonomie prophétique de l'auteur — *nigleh* et *nistar*, ce qui est dévoilé et ce qui est retenu —, et une application à sa propre constitution. Rien de cela n'entre ici : la première relève d'une chuqqah à venir sur le **naviʾ**, la seconde appartient à son archive personnelle et n'a pas à en sortir.*
+- *==Ce que la ḥuqqah laisse dehors.== La matière porte une articulation avec la taxonomie prophétique de l'auteur — *nigleh* et *nistar*, ce qui est dévoilé et ce qui est retenu —, et une application à sa propre constitution. Rien de cela n'entre ici : la première relève d'une ḥuqqah à venir sur le **naḇiʾ**, la seconde appartient à son archive personnelle et n'a pas à en sortir.*
 
-### Ce que la chuqqah engage dans le corpus
+### Ce que la ḥuqqah engage dans le corpus
 
-- *Genèse* 3:22 (verrouillé) — *vechai leʿolam*, premier emploi du mot dans l'ONT.
-- *Ecclésiaste* 3:11 (à écrire) — l'**ʿolam** mis dans le **lev**, le texte le plus décisif.
-- *Deutéronome* 32:7 (à écrire) — *yemot olam*, les jours dont plus personne ne témoigne.
-- *Psaumes* 24:7 (à écrire) — *pithei olam*, les seuils et non les murs.
+- *Genèse* 3:22 (verrouillé) — *we-ḥai le-ʿolam*, premier emploi du mot dans l'ONT.
+- *Ecclésiaste* 3:11 (à écrire) — l'**ʿolam** mis dans le **leḇ**, le texte le plus décisif.
+- *Deutéronome* 32:7 (à écrire) — *yemot ʿolam*, les jours dont plus personne ne témoigne.
+- *Psaumes* 24:7 (à écrire) — *pitḥei ʿolam*, les seuils et non les murs.
 - La fiche *lexique/olam.md* porte le même invariant, et le déplie pour le lecteur qui touche le mot dans une **parashah**.
 
 ---
 
-*Chuqqah — à valider.*
+*Ḥuqqah — à valider.*

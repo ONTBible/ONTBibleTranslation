@@ -150,7 +150,7 @@ relecture du motif.==
 
 **Pourquoi.** L'auteur travaille une thèse sur la motivation du langage hébreu,
 et un exemple y revient partout — la famille פ-ר, où un noyau « rupture »
-==semble== apparaître. Avant qu'il entre dans une chuqqah, on a voulu tuer ou
+==semble== apparaître. Avant qu'il entre dans une ḥuqqah, on a voulu tuer ou
 confirmer ce « semble ».
 
 Test en aveugle : פ-ר mêlée à ==sept paires tirées au sort==, huit groupes
@@ -163,7 +163,7 @@ un à la première lecture : la méthode produit ==43 % de faux positifs==.
 
 **Ce que ça engage.** Rien de technique. Mais la clause *motivé ≠ déterminant*
 engage ==la page « Le pourquoi » du site== (PR #161, en attente de l'auteur) :
-sans elle, une chuqqah sur la motivation du langage aurait l'air de contredire
+sans elle, une ḥuqqah sur la motivation du langage aurait l'air de contredire
 ce que la page affirme déjà.
 
 Et deux chiffres sont rectifiés avant de voyager : Blasi et al. 2016 a analysé
@@ -331,7 +331,7 @@ un contrôle qui signale et un refus franc.
 parseur au lieu d'un test : il ingère de la prose sans se plaindre, donc la
 faute ne se voit ni à l'écriture, ni à la construction, ni en CI.
 
-## #128 · Deux chuqqot pour une seule matière, et shalom devient intraduisible
+## #128 · Deux ḥuqqot pour une seule matière, et shalom devient intraduisible
 
     ouverte le   26 septembre 2026, par le vault
     vers         main
@@ -625,3 +625,94 @@ fermant légèrement les lèvres ». C'est probablement l'origine du [β], et Kh
 voit un trait secondaire qu'aucune autre source ne confirme. Le même traité ne
 rapproche le vav du bet rafe que ==pour le vav en fin de mot== ; la règle
 générale vient d'al-Fāsī. Blau et Joüon-Muraoka n'ont pas été lus.
+
+## #197 · Convertir le corpus à la graphie de la réforme du 16 décembre
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte — attend le retour de l'auteur
+
+**Pourquoi.** L'auteur a voulu « tout d'un coup » ce qui traînait depuis le
+3 décembre : ḥ pour le het, w pour le vav consonne, ḇ pour le bet spirant, ʾ et
+ʿ marqués partout, préfixes au trait d'union, redoublement écrit. Elle reprend
+#148, qui avait converti le het et le vav. La conversion est ==alignée sur
+l'hébreu pointé du témoin== : 928 formes que la règle ne tranchait pas seule
+ont été résolues avec leur preuve (`scripts/corrections-expertes.json`), et
+trois citations fausses sont sorties du contrôle (Gn 11:28, Ex 1:11-12, Ḥoḇah).
+
+**Ce que ça engage.**
+- ==148 clés du lexique et des Shemot changent==, et `keruḇim`, `refaʾim` et
+  `moreh` passent du Shem à l'intraduisible.
+- La table `context/renommages-de-la-graphie.json` va des clés vivantes aux
+  clés finales. Elle a été vérifiée contre deux constructions réelles du
+  pipeline.
+- **Le site** a sa PR prête (ONTBibleWebapp#283, 297 redirections) et fusionne
+  juste après celle-ci. ==Fusionner met la réforme en production sur
+  ontbible.com== : c'est pourquoi elle attend l'auteur.
+- Les noms de livres et les identifiants d'unités ne bougent pas : c'est
+  l'étape 5, avec la migration des données des lecteurs.
+
+**Pour la relire.**
+- Le plan est dans `context/chantier-de-la-graphie.md`.
+- Les lignes de syllabes des fiches suivent la lettre (`ḥa-NOKH`), comme
+  l'exemple du §2.12.
+- La prononciation du ḇ et du w, que ces fiches décrivent, est fausse dans la
+  règle de #195 (voir #203). Sa correction attend une décision de l'auteur.
+
+## #199 · Donner aux ḥuqqot leur propre arbre, et les sortir du vault public
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         reprendre-la-graphie (#197), puis lambda-corpus
+    état         ouverte — empilée sur #197
+
+**Pourquoi.** Décision de l'auteur : `huqqot/` au même niveau que le corpus,
+avec `in-writing/`, `brouillons/` et `locked/`. L'`in-writing/` est servi au droit
+atelier, et toutes les ḥuqqot y sont pour l'instant.
+
+**Ce que ça engage.**
+- Le dépôt privé reçoit les quatorze textes dans `huqqot/in-writing/`, ==dans
+  le commit de la descente== (sinon la descente les supprime).
+- Le pipeline apprend `huqqot/` (ONTBibleApp#661, session iOS).
+- Le site n'a rien à suivre : son `/chuqqot` est l'adresse de sa page.
+- Rien ne régresse : aucune ḥuqqah n'est verrouillée, donc aucun lecteur, ni
+  public ni atelier, n'en voit une aujourd'hui.
+
+**Pour la relire.** L'historique git garde ce qui a été public.
+
+## #201 · Relever les blancs du scribe que l'importeur du témoin jetait
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         fusionnée le 16 décembre 2026 (f644795) — entrée écrite après coup
+
+**Pourquoi.** L'auteur trouve la lecture « un peu indigeste » faute de
+paragraphes. Il a décidé : les blancs du scribe, plus des paragraphes de sens.
+morphhb portait les *petuḥot* et les *setumot*, mais l'importeur les jetait.
+
+**Ce que ça engage.** Rien chez les voisins. `sources/he-wlc/scribal-breaks.json`
+n'est pas déclaré au manifeste, donc rien n'est émis. La liseuse (iOS) rendra
+un paragraphe par bloc quand le vault aura regroupé ses versets.
+
+**Pour la relire.** 90 des 3 162 blancs tombent au milieu d'un verset : la
+position se donne donc en mots. Cette entrée manquait à la fusion ; elle est
+portée par #197, avec celles des PR empilées.
+
+## #204 · Mettre en minuscule ce qui n'est pas d'ʾElohim
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         majuscules-d-intraduisible sur reprendre-la-graphie (#197)
+    état         ouverte — empilée sur #197
+
+**Pourquoi.** Décision de l'auteur : un intraduisible s'écrit en minuscule, sauf
+quand il désigne celui d'ʾElohim (§2.5). La majuscule disait jusque-là
+l'importance d'un mot ; elle ne dit plus qu'une seule chose.
+
+**Ce que ça engage.** Aucune clé ne change, puisque le slug met tout en
+minuscules. Le site et l'app voient seulement une casse différente.
+
+**Pour la relire.**
+- Passe faite à la lecture : 1 256 changements de casse.
+- 74 emplois ambigus gardent leur forme et attendent l'auteur : *Gn* 2:7,
+  *Gn* 8:1, *benei ha-ʾelohim*.
+- Les 144 Berith montées d'après le contexte sont le choix le plus lourd.
+

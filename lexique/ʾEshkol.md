@@ -12,7 +12,7 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 ## Ce que le corpus en fait
 
-Second des trois alliés [[Emori]] d'[[ʾAvraham]], avec [[ʿAner]] et [[Mamreʾ]].
+Second des trois alliés [[ʾEmori]] d'[[ʾAḇraham]], avec [[ʿAner]] et [[Mamreʾ]].
 
 Le **Shem** porte loin dans le corpus. C'est du ==torrent d'Eshkol== que les explorateurs rapporteront, une génération plus tard, ==une grappe si lourde qu'il faudra deux hommes et une perche== pour la porter — la preuve que le pays est bon, dans le même récit où ils diront qu'on ne peut pas y monter.
 

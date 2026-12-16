@@ -14,13 +14,13 @@ Le *ts* est un ==tsade== : d'un seul geste, comme dans « tsar ».
 
 Le corpus ne le reprend pas.
 
-Comme [[Arqi]] et [[Sini]], il fait partie de ==l'énumération du littoral==. Ces trois noms, mis bout à bout, donnent la côte phénicienne telle que le monde antique la connaissait — ==une suite de ports, chacun nommé==.
+Comme [[ʿArqi]] et [[Sini]], il fait partie de ==l'énumération du littoral==. Ces trois noms, mis bout à bout, donnent la côte phénicienne telle que le monde antique la connaissait — ==une suite de ports, chacun nommé==.
 
 C'est un point qui vaut d'être relevé sur la méthode du chapitre : il ne résume pas. Là où il aurait pu dire *les Phéniciens*, ==il nomme chaque ville==.
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan]] son père, [[Cham]] son grand-père ; ses frères [[Tsidon]], [[Chet]], [[Yevousi]], [[Emori]], [[Girgashi]], [[Chivi]], [[Arqi]], [[Sini]], [[Arvadi]], [[Tsemari]], [[Chamati]].
+Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père ; ses frères [[Tsidon]], [[Ḥet]], [[Yeḇousi]], [[ʾEmori]], [[Girgashi]], [[Ḥiwwi]], [[ʿArqi]], [[Sini]], [[ʾArwadi]], [[Tsemari]], [[Ḥamati]].
 
 ## Source
 
@@ -29,7 +29,7 @@ Sa maison : [[Kenaʿan]] son père, [[Cham]] son grand-père ; ses frères [[Tsi
 ==Forme dérivée, et non attestée.== Le témoin n'écrit ce gentilé
 ==qu'à l'article== — `הַצְּמָרִי` à *Bereshit 10:18* et partout ailleurs. La forme de
 dictionnaire est donc ==reconstruite==, non relevée, et la fiche le déclare
-plutôt que de le taire. Le précédent est celui de **chuqqah**, dont aucun
+plutôt que de le taire. Le précédent est celui de **ḥuqqah**, dont aucun
 verset ne porte la forme de base.
 
 ==Ce qui a été ôté, et selon quelle règle.== L'article hébreu redouble la

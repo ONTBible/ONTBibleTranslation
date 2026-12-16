@@ -10,9 +10,9 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 Il y a plusieurs façons de dire « humain » dans cette langue, et elles ne disent pas la même chose. C'est une richesse que le français n'a pas, et qu'il faut tenir.
 
-L'**ʾAdam** — *ha-adam* (*ha-adam* / הָאָדָם) — nomme l'humain par ==son origine et son office== : tiré de l'*adamah*, chargé de gouverner. C'est un mot de mandat.
+L'**ʾAdam** — *ha-ʾadam* (*ha-ʾadam* / הָאָדָם) — nomme l'humain par ==son origine et son office== : tiré de l'*ʾadamah*, chargé de gouverner. C'est un mot de mandat.
 
-*Enosh* (*ʾenosh* / אֱנוֹשׁ) le nomme par sa ==fragilité==. C'est l'être qui casse, qui use, qui meurt — la racine évoque la faiblesse et l'atteinte. Le mot ne décrit pas un rang dans l'ordre cosmique, il décrit ==une condition subie==.
+*ʾEnosh* (*ʾenosh* / אֱנוֹשׁ) le nomme par sa ==fragilité==. C'est l'être qui casse, qui use, qui meurt — la racine évoque la faiblesse et l'atteinte. Le mot ne décrit pas un rang dans l'ordre cosmique, il décrit ==une condition subie==.
 
 Les deux sont vrais du même être. L'un dit ce qu'il a reçu à tenir, l'autre ce qu'il est quand il se regarde.
 
@@ -34,9 +34,9 @@ Aucune parole ne lui est prêtée, aucun acte. Il est ==un nom et un moment==, e
 
 ## Voir aussi
 
-Sa maison : [[Shet]] son père, [[Chavah]] sa grand-mère.
+Sa maison : [[Shet]] son père, [[Ḥawwah]] sa grand-mère.
 
-Sa ligne : elle mène à [[Chanokh-qui-marche-avec-Elohim]], [[Metoushelach]] et [[Noach]].
+Sa ligne : elle mène à [[Ḥanokh-qui-marche-avec-ʾElohim]], [[Metoushelaḥ]] et [[Noaḥ]].
 
 Ce que son **Shem** touche : l'**ʾAdam**, dont il est l'autre face — le mandat d'un côté, la fragilité de l'autre.
 

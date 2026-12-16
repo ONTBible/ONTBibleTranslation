@@ -20,9 +20,9 @@ Le corpus ne le reprend nulle part ailleurs. Il est ==un nom de frontière==, et
 
 ## Voir aussi
 
-Sa maison : [[Yafet]] son père ; ses frères [[Gomer]], [[Magog]], [[Madai]], [[Yavan]], [[Tuval]], [[Meshekh]].
+Sa maison : [[Yafet]] son père ; ses frères [[Gomer]], [[Magog]], [[Madai]], [[Yawan]], [[Tuḇal]], [[Meshekh]].
 
-La direction qu'il ferme : celle de [[Tarshish]] et de [[Kitim]], les lointains de la mer.
+La direction qu'il ferme : celle de [[Tarshish]] et de [[Kittim]], les lointains de la mer.
 
 ## Source
 

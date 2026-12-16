@@ -7,7 +7,7 @@
 Le `kh` final est un ==khaf sans dagesh== : la langue frotte contre le palais
 mou, comme le *ch* de l'allemand *Bach* ou la *jota* espagnole. Ce n'est pas le
 souffle de gorge du het — celui-là se fait bien plus bas, dans le pharynx, et
-l'ONT l'écrit `ch`.
+l'ONT l'écrit `ḥ`.
 
 La faute probable est ailleurs, et elle est grave : ==lire `malakh` comme
 `malʾakh`==. Un francophone ne voit pas la différence, et l'hébreu l'écrit par
@@ -111,7 +111,7 @@ verbe : les livres où il vit — *Shoftim*, *Shemuel*, *Melakhim* — ne sont p
 
 Elle sera donc à reprendre, comme toute fiche dont le corpus n'a pas encore
 donné la matière (§2.10). Ce qui manque surtout est ==le roi que le corpus
-attend== : *Ésaïe* 11 pose sur lui la **Ruach** et ses six capacités, et c'est
+attend== : *Ésaïe* 11 pose sur lui la **Ruaḥ** et ses six capacités, et c'est
 là que **malakh** cessera d'être le mot d'une succession pour devenir celui
 d'un règne qui ne se reprend pas.
 

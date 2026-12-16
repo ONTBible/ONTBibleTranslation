@@ -26,15 +26,15 @@ verbe==.
 
     beshaggam huʾ vasar         car lui, **basar**
     taʾavah huʾ laʿeinayim      désirable, lui, pour les yeux
-    vehuʾ khohen le-ʾEl ʿElyon  et lui, **kohen** d'**ʾEl ʿElyon**
+    wehuʾ khohen le-ʾEl ʿElyon  et lui, **kohen** d'**ʾEl ʿElyon**
 
 Le français ne peut écrire ces phrases sans ajouter un verbe. Il faut savoir
 qu'on l'ajoute. ==Dans l'hébreu, l'identité ne se prédique pas : elle se
 pose.==
 
-Cela vaut aussi pour le **davar** le plus lourd de *Bereshit* 6 : quand
+Cela vaut aussi pour le **daḇar** le plus lourd de *Bereshit* 6 : quand
 **YHWH** limite les jours de l'humain, la raison tient en trois mots —
-*beshaggam huʾ vasar*. Pas de verbe, pas de nuance : deux termes appariés par
+*be-sha-gam huʾ ḇasar*. Pas de verbe, pas de nuance : deux termes appariés par
 un pronom.
 
 ## Le huʾ qui identifie — l'apparat du corpus
@@ -46,7 +46,7 @@ lecteur ne reconnaît plus. Alors le narrateur s'arrête et pose un pronom :
 
     ʿEmeq ha-Siddim — huʾ Yam ha-Melach
     ʿEn Mishpat — hiʾ [[Qadesh]]
-    ʿEmeq Shaveh — huʾ ʿEmeq ha-Melekh
+    ʿEmeq Shaweh — huʾ ʿEmeq ha-Melekh
     Belaʿ — hiʾ [[Tsoʿar]]
 
 Un mot, et l'ancien nom est raccordé à celui qu'on connaît. ==Ce n'est pas une
@@ -63,22 +63,22 @@ pronom==, il y a trois mille ans.
 
 Deuxième emploi, et il est décisif pour les généalogies.
 
-*huʾ hayah ʾavi* — « c'est lui qui fut le père de ». La formule ne dit pas la
+*huʾ hayah ʾaḇi* — « c'est lui qui fut le père de ». La formule ne dit pas la
 naissance : elle dit ==l'inauguration d'une chose durable==.
 
-- Yaval — *huʾ hayah ʾavi yoshev ʾohel u-miqneh* : le père de ceux qui habitent
+- Yaḇal — *huʾ hayah ʾaḇi yosheḇ ʾohel u-miqneh* : le père de ceux qui habitent
   sous la tente avec du bétail.
-- Youval — *huʾ hayah ʾavi kol tofes kinnor veʿugav* : le père de tous ceux qui
+- Youḇal — *huʾ hayah ʾaḇi kol tofes kinnor we-ʿugaḇ* : le père de tous ceux qui
   manient la lyre et la flûte.
-- [[Nimrod]] — *huʾ hechel lihyot **gibbor** ba-ʾaretz* : c'est lui qui
+- [[Nimrod]] — *huʾ heḥel lihyot **gibbor** ba-ʾaretz* : c'est lui qui
   ==inaugura== d'être **gibbor** sur la Terre.
 
 Sans le pronom, ces phrases diraient qu'un homme a eu des descendants. Avec
 lui, elles disent que ==quelque chose a commencé à cet endroit== et n'a plus
 cessé. C'est le pronom qui isole la personne et lui épingle le commencement.
 
-Et la fin de *Bereshit* 19 emploie la même formule, deux fois, pour [[Moav]] et
-Ben-Ammi : *huʾ ʾavi* — jusqu'à ce jour.
+Et la fin de *Bereshit* 19 emploie la même formule, deux fois, pour [[Moʾaḇ]] et
+Ben-ʿAmmi : *huʾ ʾaḇi* — jusqu'à ce jour.
 
 ## Ce que le scribe écrivait, et ce qu'il faut savoir
 
@@ -109,7 +109,7 @@ d'information qui n'était pas écrite.
 
 ## Voir aussi
 
-*ʾatah*, qui fait la même chose à la deuxième personne — et qui porte, comme
+*ʾattah*, qui fait la même chose à la deuxième personne — et qui porte, comme
 celui-ci, des phrases entières sans verbe. *ʾasher*, l'autre mot invariable qui
 soutient la syntaxe du corpus.
 
@@ -120,12 +120,12 @@ trente-huit au masculin, quinze en הִוא et deux en הִיא. Les quatre
 identifications de *Bereshit* 14, les formules de fondation de *Bereshit* 4,
 *Bereshit* 9, *Bereshit* 10 et *Bereshit* 19, les clauses sans verbe de
 *Bereshit* 3, *Bereshit* 6 et *Bereshit* 14. Les quatre fleuves de
-*Bereshit* 2 emploient la même construction identifiante — *huʾ ha-sovev*,
+*Bereshit* 2 emploient la même construction identifiante — *huʾ ha-soḇeḇ*,
 « c'est lui qui entoure ».
 
 ## Formes
 
-huʾ · vehuʾ · hiʾ · hahuʾ · hahiʾ
+huʾ · we-huʾ · hiʾ · ha-huʾ · ha-hiʾ
 
 ## Source
 

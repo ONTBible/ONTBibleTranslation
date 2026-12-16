@@ -1,0 +1,597 @@
+{
+  "schema": 1,
+  "lexicon": [
+    {
+      "from": "ai",
+      "to": "ʿai"
+    },
+    {
+      "from": "arqi",
+      "to": "ʿarqi"
+    },
+    {
+      "from": "arvadi",
+      "to": "ʾarwadi"
+    },
+    {
+      "from": "basar-ʾechad",
+      "to": "basar-ʾeḥad"
+    },
+    {
+      "from": "bavel",
+      "to": "baḇel"
+    },
+    {
+      "from": "beer-lachai-roi",
+      "to": "beʾer-laḥai-roʾi"
+    },
+    {
+      "from": "ben-ammi",
+      "to": "ben-ʿammi"
+    },
+    {
+      "from": "bet-el",
+      "to": "bet-ʾel"
+    },
+    {
+      "from": "cham",
+      "to": "ḥam"
+    },
+    {
+      "from": "chamati",
+      "to": "ḥamati"
+    },
+    {
+      "from": "chanokh-fils-de-qayin",
+      "to": "ḥanokh-fils-de-qayin"
+    },
+    {
+      "from": "chanokh-qui-marche-avec-elohim",
+      "to": "ḥanokh-qui-marche-avec-ʾelohim"
+    },
+    {
+      "from": "charan",
+      "to": "ḥaran"
+    },
+    {
+      "from": "chataʾ",
+      "to": "ḥataʾ"
+    },
+    {
+      "from": "chatsarmavet",
+      "to": "ḥatsarmawet"
+    },
+    {
+      "from": "chatsatson-tamar",
+      "to": "ḥatsatson-tamar"
+    },
+    {
+      "from": "chattat",
+      "to": "ḥattaʾt"
+    },
+    {
+      "from": "chavah",
+      "to": "ḥawwah"
+    },
+    {
+      "from": "chavilah",
+      "to": "ḥawilah"
+    },
+    {
+      "from": "chayah",
+      "to": "ḥayyah"
+    },
+    {
+      "from": "chen",
+      "to": "ḥen"
+    },
+    {
+      "from": "chesed",
+      "to": "ḥesed"
+    },
+    {
+      "from": "chet",
+      "to": "ḥet"
+    },
+    {
+      "from": "chevron",
+      "to": "ḥeḇron"
+    },
+    {
+      "from": "chiddeqel",
+      "to": "ḥiddeqel"
+    },
+    {
+      "from": "chitti",
+      "to": "ḥitti"
+    },
+    {
+      "from": "chivi",
+      "to": "ḥiwwi"
+    },
+    {
+      "from": "chobabish",
+      "to": "ḥobabish"
+    },
+    {
+      "from": "chokhmah",
+      "to": "ḥokhmah"
+    },
+    {
+      "from": "chorim",
+      "to": "ḥorim"
+    },
+    {
+      "from": "choshekh",
+      "to": "ḥoshekh"
+    },
+    {
+      "from": "choul",
+      "to": "ḥoul"
+    },
+    {
+      "from": "chovah",
+      "to": "ḥoḇah"
+    },
+    {
+      "from": "chozeh",
+      "to": "ḥozeh"
+    },
+    {
+      "from": "chuqqah",
+      "to": "ḥuqqah"
+    },
+    {
+      "from": "davaq",
+      "to": "daḇaq"
+    },
+    {
+      "from": "davar",
+      "to": "daḇar"
+    },
+    {
+      "from": "deveq",
+      "to": "deḇeq"
+    },
+    {
+      "from": "emori",
+      "to": "ʾemori"
+    },
+    {
+      "from": "gavah",
+      "to": "gaḇah"
+    },
+    {
+      "from": "gavar",
+      "to": "gaḇar"
+    },
+    {
+      "from": "gavriel",
+      "to": "gaḇriʾel"
+    },
+    {
+      "from": "geveret",
+      "to": "geḇeret"
+    },
+    {
+      "from": "gevurah",
+      "to": "geḇurah"
+    },
+    {
+      "from": "gichon",
+      "to": "giḥon"
+    },
+    {
+      "from": "hevel",
+      "to": "heḇel"
+    },
+    {
+      "from": "iskah",
+      "to": "yiskah"
+    },
+    {
+      "from": "kasluchim",
+      "to": "kasluḥim"
+    },
+    {
+      "from": "kavash",
+      "to": "kaḇash"
+    },
+    {
+      "from": "kavod",
+      "to": "kaḇod"
+    },
+    {
+      "from": "kedorlaomer",
+      "to": "kedorlaʿomer"
+    },
+    {
+      "from": "kelach",
+      "to": "kelaḥ"
+    },
+    {
+      "from": "keruvim",
+      "to": "keruḇ"
+    },
+    {
+      "from": "kitim",
+      "to": "kittim"
+    },
+    {
+      "from": "lamekh-fils-de-metoushelach",
+      "to": "lamekh-fils-de-metoushelaḥ"
+    },
+    {
+      "from": "laqach",
+      "to": "laqaḥ"
+    },
+    {
+      "from": "lehabim",
+      "to": "lehaḇim"
+    },
+    {
+      "from": "lev",
+      "to": "leḇ"
+    },
+    {
+      "from": "levanon",
+      "to": "leḇanon"
+    },
+    {
+      "from": "lo-tahor",
+      "to": "loʾ-tahor"
+    },
+    {
+      "from": "mahalalel",
+      "to": "mahalalʾel"
+    },
+    {
+      "from": "mechouyael",
+      "to": "meḥouyaʾel"
+    },
+    {
+      "from": "melakhah",
+      "to": "melaʾkhah"
+    },
+    {
+      "from": "meorot",
+      "to": "meʾorot"
+    },
+    {
+      "from": "merkavah",
+      "to": "merkaḇah"
+    },
+    {
+      "from": "metoushael",
+      "to": "metoushaʾel"
+    },
+    {
+      "from": "metoushelach",
+      "to": "metoushelaḥ"
+    },
+    {
+      "from": "mevaser",
+      "to": "meḇasser"
+    },
+    {
+      "from": "minchah",
+      "to": "minḥah"
+    },
+    {
+      "from": "mizbeach",
+      "to": "mizbeaḥ"
+    },
+    {
+      "from": "moav",
+      "to": "moʾaḇ"
+    },
+    {
+      "from": "nacham",
+      "to": "naḥam"
+    },
+    {
+      "from": "nachor",
+      "to": "naḥor"
+    },
+    {
+      "from": "naftuchim",
+      "to": "naftuḥim"
+    },
+    {
+      "from": "nakar",
+      "to": "nakhar"
+    },
+    {
+      "from": "naviʾ",
+      "to": "naḇiʾ"
+    },
+    {
+      "from": "negev",
+      "to": "negeḇ"
+    },
+    {
+      "from": "neqevah",
+      "to": "neqeḇah"
+    },
+    {
+      "from": "ninveh",
+      "to": "ninweh"
+    },
+    {
+      "from": "noach",
+      "to": "noaḥ"
+    },
+    {
+      "from": "paran",
+      "to": "paʾran"
+    },
+    {
+      "from": "perizi",
+      "to": "perizzi"
+    },
+    {
+      "from": "rechovot-ir",
+      "to": "reḥoḇot-ʿir"
+    },
+    {
+      "from": "refaim",
+      "to": "refaʾim"
+    },
+    {
+      "from": "ruach",
+      "to": "ruaḥ"
+    },
+    {
+      "from": "ruach-ha-qodesh",
+      "to": "ruaḥ-ha-qodesh"
+    },
+    {
+      "from": "savtaʾ",
+      "to": "saḇtaʾ"
+    },
+    {
+      "from": "savtekhaʾ",
+      "to": "saḇtekhaʾ"
+    },
+    {
+      "from": "seir",
+      "to": "seʿir"
+    },
+    {
+      "from": "sevaʾ",
+      "to": "seḇaʾ"
+    },
+    {
+      "from": "shaliach",
+      "to": "shaliaḥ"
+    },
+    {
+      "from": "shavat",
+      "to": "shaḇat"
+    },
+    {
+      "from": "shaveh",
+      "to": "shaweh"
+    },
+    {
+      "from": "shaveh-qiryatayim",
+      "to": "shaweh-qiryatayim"
+    },
+    {
+      "from": "shelach",
+      "to": "shelaḥ"
+    },
+    {
+      "from": "shem-fils-de-noach",
+      "to": "shem-fils-de-noaḥ"
+    },
+    {
+      "from": "shemever",
+      "to": "shemʾeḇer"
+    },
+    {
+      "from": "shemichazah",
+      "to": "shemiḥazah"
+    },
+    {
+      "from": "shevaʾ",
+      "to": "sheḇaʾ"
+    },
+    {
+      "from": "shifchah",
+      "to": "shifḥah"
+    },
+    {
+      "from": "shinav",
+      "to": "shinʾaḇ"
+    },
+    {
+      "from": "terach",
+      "to": "teraḥ"
+    },
+    {
+      "from": "teshuvah",
+      "to": "teshuḇah"
+    },
+    {
+      "from": "tevah",
+      "to": "teḇah"
+    },
+    {
+      "from": "tevel",
+      "to": "teḇel"
+    },
+    {
+      "from": "tevilah",
+      "to": "teḇilah"
+    },
+    {
+      "from": "tohu-vavohu",
+      "to": "tohu-wa-ḇohu"
+    },
+    {
+      "from": "tov",
+      "to": "toḇ"
+    },
+    {
+      "from": "tov-meʾod",
+      "to": "toḇ-meʾod"
+    },
+    {
+      "from": "tov-varaʿ",
+      "to": "toḇ-wa-raʿ"
+    },
+    {
+      "from": "tsadiq",
+      "to": "tsaddiq"
+    },
+    {
+      "from": "tsevoim",
+      "to": "tseḇoyim"
+    },
+    {
+      "from": "tsevoyim",
+      "to": "tseḇoyim"
+    },
+    {
+      "from": "tuval",
+      "to": "tuḇal"
+    },
+    {
+      "from": "tuval-qayin",
+      "to": "tuḇal-qayin"
+    },
+    {
+      "from": "ur-kasdim",
+      "to": "ʾur-kasdim"
+    },
+    {
+      "from": "yaval",
+      "to": "yaḇal"
+    },
+    {
+      "from": "yavan",
+      "to": "yawan"
+    },
+    {
+      "from": "yaʿaqov",
+      "to": "yaʿaqoḇ"
+    },
+    {
+      "from": "yehoshua",
+      "to": "yehoshuaʿ"
+    },
+    {
+      "from": "yerach",
+      "to": "yeraḥ"
+    },
+    {
+      "from": "yericho",
+      "to": "yeriḥo"
+    },
+    {
+      "from": "yevousi",
+      "to": "yeḇousi"
+    },
+    {
+      "from": "yhwh-elohim",
+      "to": "yhwh-ʾelohim"
+    },
+    {
+      "from": "yirah",
+      "to": "yirʾah"
+    },
+    {
+      "from": "yishmaʿel",
+      "to": "yishmaʿeʾl"
+    },
+    {
+      "from": "yitschaq",
+      "to": "yitsḥaq"
+    },
+    {
+      "from": "youval",
+      "to": "youḇal"
+    },
+    {
+      "from": "yovav",
+      "to": "yoḇaḇ"
+    },
+    {
+      "from": "ʾavimaʾel",
+      "to": "ʾaḇimaʾel"
+    },
+    {
+      "from": "ʾavraham",
+      "to": "ʾaḇraham"
+    },
+    {
+      "from": "ʾavram",
+      "to": "ʾaḇram"
+    },
+    {
+      "from": "ʾechad",
+      "to": "ʾeḥad"
+    },
+    {
+      "from": "ʾel-paran",
+      "to": "ʾel-paʾran"
+    },
+    {
+      "from": "ʾel-roi",
+      "to": "ʾel-roʾi"
+    },
+    {
+      "from": "ʾeliezer",
+      "to": "ʾeliʿezer"
+    },
+    {
+      "from": "ʾelisha",
+      "to": "ʾelishah"
+    },
+    {
+      "from": "ʾishah",
+      "to": "ʾishshah"
+    },
+    {
+      "from": "ʾousal",
+      "to": "ʾouzal"
+    },
+    {
+      "from": "ʿanav",
+      "to": "ʿanaw"
+    },
+    {
+      "from": "ʿanavah",
+      "to": "ʿanawah"
+    },
+    {
+      "from": "ʿavad",
+      "to": "ʿaḇad"
+    },
+    {
+      "from": "ʿazah",
+      "to": "ʿazzah"
+    },
+    {
+      "from": "ʿazazel",
+      "to": "ʿazaʾzel"
+    },
+    {
+      "from": "ʿerev",
+      "to": "ʿereḇ"
+    },
+    {
+      "from": "ʿever",
+      "to": "ʿeḇer"
+    },
+    {
+      "from": "ʿoust",
+      "to": "ʿouts"
+    },
+    {
+      "from": "ʿoval",
+      "to": "ʿoḇal"
+    }
+  ]
+}

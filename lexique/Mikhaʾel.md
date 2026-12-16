@@ -10,7 +10,7 @@ Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syl
 
 ## Le Shem
 
-(*Mikhaʾel* / מִיכָאֵל). Un nom qui est ==une question==, et c'est rare : *mi* — qui — *kha* — comme — *El*.
+(*Mikhaʾel* / מִיכָאֵל). Un nom qui est ==une question==, et c'est rare : *mi* — qui — *kha* — comme — *ʾEl*.
 
 ==Qui est comme **ʾEl** ?==
 
@@ -18,7 +18,7 @@ Ce n'est pas une affirmation de supériorité. C'est ==une interrogation portée
 
 ## Ce que le corpus en fait
 
-Il est ==le premier **malʾakh** nommé de l'ONT==, dans *Toledot Adam ve-Chavah*, et le corpus le donne ==posté à la garde==.
+Il est ==le premier **malʾakh** nommé de l'ONT==, dans *Toledot Adam ve-Ḥawwah*, et le corpus le donne ==posté à la garde==.
 
 Un **malʾakh** n'est pas défini par sa nature mais ==par sa mission== — de *laʾakh*, envoyer. Qu'il porte un nom ne change pas cela : il reste ==l'envoyé-mandaté==, et son **Shem** est un nom propre, non un intraduisible.
 
@@ -28,11 +28,11 @@ Dans la tradition qui suit, il sera l'un des quatre du Conseil céleste, avec [[
 
 ## Voir aussi
 
-Les autres envoyés nommés : [[Rafaʾel]], et [[Yahoʾel]] dans le *Chazon Avraham*.
+Les autres envoyés nommés : [[Rafaʾel]], et [[Yahoʾel]] dans le *Ḥazon Avraham*.
 
 Ce qu'il exerce : la fonction de **malʾakh**.
 
-Ceux qui gardent avec lui : les [[Keruvim]].
+Ceux qui gardent avec lui : les **keruḇim**.
 
 ## Source
 

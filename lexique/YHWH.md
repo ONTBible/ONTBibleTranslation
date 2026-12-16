@@ -49,14 +49,14 @@ On peut le prendre sur le fait, et c'est le corpus lui-même qui s'en charge. Qu
 
 Reste alors ce que le Nom a laissé ==là où personne n'a songé à le couvrir== : dans les **Shemot**. Un père qui appelle son fils *Yirmeyahu* ne récite pas le Nom — il en emploie un morceau, et ce morceau a traversé les siècles à découvert, dans la bouche de tout le monde.
 
-    en tête    Yeho-   7252 emplois    Yehoshua · Yehonatan · Yehoshafat
+    en tête    Yeho-   7252 emplois    Yehoshuaʿ · Yehonatan · Yehoshafat
                Yo-      524            Yonatan · Yosef
     en queue   -yahu    841            Yirmeyahu · Yeshayahu
                -yah     816            Shemayah
 
 Regarde les voyelles, et non les lettres. Le morceau de queue porte un ==a== franc — *yah*. Celui de tête porte un ==e== — *yeho*. On croirait deux Noms.
 
-C'est ici que ==l'oral tranche==, et c'est pourquoi le désaccord n'en est pas un. En hébreu, une voyelle qui se trouve loin de l'accent, dans une syllabe ouverte, ==s'affaiblit en passant dans la bouche== : c'est ce qui fait *devarim* au pluriel de **davar**, et *nevi'im* au pluriel de **naviʾ**. Un *yahw-* placé devant un long nom devient *yeho-* ==parce qu'on parle vite==, non parce qu'une règle d'écriture l'a décidé. Le *a* de la queue est donc le même que le *e* de la tête, entendu à une autre place.
+C'est ici que ==l'oral tranche==, et c'est pourquoi le désaccord n'en est pas un. En hébreu, une voyelle qui se trouve loin de l'accent, dans une syllabe ouverte, ==s'affaiblit en passant dans la bouche== : c'est ce qui fait *deḇarim* au pluriel de **daḇar**, et *nevi'im* au pluriel de **naḇiʾ**. Un *yahw-* placé devant un long nom devient *yeho-* ==parce qu'on parle vite==, non parce qu'une règle d'écriture l'a décidé. Le *a* de la queue est donc le même que le *e* de la tête, entendu à une autre place.
 
 Un dernier indice, et il est minuscule. Le verbe dont le Nom paraît sortir — *hawah*, être, devenir — ==ne subsiste qu'à six exemplaires== dans tout le corpus hébreu, l'usage courant disant *hayah*. Et de ces six, ==un seul== porte la forme qu'aurait le Nom :
 
@@ -75,11 +75,11 @@ Quant à « Jéhovah », il n'est pas une reconstruction ratée : c'est ==l'appa
 
 Reste ce que l'ONT refuse de faire : rendre ==YHWH== par « le Seigneur ». Le procédé est ancien et respectable, et il a un coût que le lecteur ne peut pas voir — il ==efface la différence entre un nom propre et un titre==, et rend illisibles les pages qui jouent précisément sur cet écart, où le texte dit **ʾElohim** à un verset et ==YHWH== au suivant parce que la relation vient de changer de registre.
 
-Le nom se combine, et chaque combinaison ouvre une dimension : ==YHWH== **ʾEl ʿElyon**, quand ==Avram== reconnaît dans le dieu très-haut de ==Malki-tsedeq== son propre **ʾElohim** ; **ʾEl Shaddai**, aux moments où l'impossible humain est accompli ; **ʾAdonai** ==YHWH==, quand la maîtrise souveraine est en cause ; **ʾEl Roï**, « **ʾEl** qui me voit » — le seul nom divin de toute la Bible donné par une femme, ==Hagar==, esclave égyptienne sans droits, seule dans un désert.
+Le nom se combine, et chaque combinaison ouvre une dimension : ==YHWH== **ʾEl ʿElyon**, quand ==ʾAḇram== reconnaît dans le dieu très-haut de ==Malki-tsedeq== son propre **ʾElohim** ; **ʾEl Shaddai**, aux moments où l'impossible humain est accompli ; **ʾAdonai** ==YHWH==, quand la maîtrise souveraine est en cause ; **ʾEl Roʾï**, « **ʾEl** qui me voit » — le seul nom divin de toute la Bible donné par une femme, ==Hagar==, esclave égyptienne sans droits, seule dans un désert.
 
 ## Formes
 
-la-YHWH · ba-YHWH · va-YHWH · me-YHWH · ka-YHWH · u-me-YHWH · u-va-YHWH · ve-la-YHWH · ha-YHWH · she-YHWH · laYHWH · vaYHWH
+la-YHWH · ba-YHWH · wa-YHWH · me-YHWH · ka-YHWH · u-me-YHWH · u-ḇa-YHWH · we-la-YHWH · ha-YHWH · she-YHWH · la-YHWH · wa-YHWH
 
 ## Ce que les formes préfixées portent
 

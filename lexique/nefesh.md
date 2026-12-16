@@ -19,7 +19,7 @@ Tu comprends alors ce qui est en jeu quand un texte demande d'aimer **YHWH** de 
 
 ## Formes
 
-nefesh · hanefesh · nafshi · nafshekha · benafsho · nefesh chayah · nefesh hachayah · himmalet al nafshekha · venichreta hanefesh hahi meʿammeha
+nefesh · ha-nefesh · nafshi · nafshekha · ḇe-nafsho · nefesh ḥayyah · nefesh ha-ḥayyah · himmalet ʿal-nafshekha · we-nikhretah ha-nefesh ha-hiʾ me-ʿammeha
 
 ## Source
 

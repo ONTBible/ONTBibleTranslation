@@ -14,7 +14,7 @@ Ce que le mot désigne, ce n'est donc pas une liste de gens. C'est ==ce qui est 
 
 Nous lisons « généalogie » et nous pensons : un arbre, des dates, des ancêtres. Une pièce d'archive.
 
-Regarde alors ce qui gêne : le corpus emploie *toledot* pour ==les Cieux et la Terre== — *elleh toledot hashamayim vehaʾarets*. Or les Cieux n'ont pas de descendance.
+Regarde alors ce qui gêne : le corpus emploie *toledot* pour ==les Cieux et la Terre== — *ʾelleh toledot ha-shamayim we-ha-ʾarets*. Or les Cieux n'ont pas de descendance.
 
 La formule ne dit pas « voici les ancêtres ». Elle dit ==voici ce qui est sorti de ceci==. Une généalogie n'en est qu'un cas particulier, celui où la chose qui produit est un homme.
 
@@ -30,7 +30,7 @@ Les emplois de *Bereshit*, dont celui des Cieux et de la Terre en 2:4 — le plu
 
 ## Formes
 
-toledot · toledotam · toledotav · elleh toledot
+toledot · toledotam · toledotaw · ʾelleh toledot
 
 ## Source
 

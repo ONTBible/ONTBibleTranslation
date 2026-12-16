@@ -18,7 +18,7 @@ Il ouvre la liste des treize fils de [[Yoqtan]] — la plus longue énumération
 
 ## Voir aussi
 
-Sa maison : [[Yoqtan]] son père, [[ʿEver]] son grand-père ; ses douze frères peuplent la péninsule arabique.
+Sa maison : [[Yoqtan]] son père, [[ʿEḇer]] son grand-père ; ses douze frères peuplent la péninsule arabique.
 
 ## Source
 

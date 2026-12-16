@@ -94,7 +94,7 @@ qu’une notice relève d’un domaine, qu’elle se documente dans une source,
 qu’une fiche déclare une forme ou renvoie à une autre fiche. `consulter_avec`
 est un parcours éditorial explicite.
 
-Les deux Chanokh restent deux fiches. Une fiche qui déclare plusieurs numéros
+Les deux Ḥanokh restent deux fiches. Une fiche qui déclare plusieurs numéros
 ne devient pas automatiquement un lexème unique. Les identifiants des notices
 sont persistants ; ceux des fichiers et formes décrivent l’état courant du
 vault et peuvent changer à sa régénération. Les relations de parenté, les

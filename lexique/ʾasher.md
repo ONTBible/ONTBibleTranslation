@@ -38,10 +38,10 @@ dans trois versets du corpus.
     ʿets peri ʿoseh peri le-mino ʾasher zarʿo vo
     un arbre à fruit portant fruit selon son *min*, ʾasher sa semence est EN LUI
 
-    ʾeretz ha-Chavilah ʾasher sham ha-zahav
-    le pays de Chavilah, ʾasher LÀ est l'or
+    ʾeretz ha-Ḥawilah ʾasher sham ha-zahav
+    le pays de Ḥawilah, ʾasher LÀ est l'or
 
-    ha-maqom ʾasher ʾatah sham
+    ha-maqom ʾasher ʾattah sham
     le **maqom**, ʾasher tu es LÀ
 
 En français : *dont* la semence est en lui, *où* est l'or, *où* tu te tiens.
@@ -75,7 +75,7 @@ d'**ʾElohim** venaient vers les filles de l'humain ». Ici *ʾasher* ne relie p
 
 ==Et le témoin sépare ce que la langue avait soudé.== L'hébreu forme des
 conjonctions en collant une préposition devant : *kaʾasher* (כַּאֲשֶׁר),
-« comme, lorsque », que le corpus emploie huit fois — *vayehi kaʾasher hiqriv
+« comme, lorsque », que le corpus emploie huit fois — *wayehi kaʾasher hiqriv
 lavoʾ Mitsraymah*, « et il advint, lorsqu'il approcha d'entrer vers
 [[Mitsrayim]] ».
 
@@ -89,7 +89,7 @@ signaler vaut mieux que de les revendiquer.
 Une soudure revient constamment : *kol ʾasher*, « la totalité de ce que ».
 
 C'est par elle que le corpus embrasse une œuvre entière d'un seul regard —
-*vayarʾ* **ʾElohim** *ʾet kol ʾasher ʿasah*. Sans *ʾasher*, il n'y aurait pas
+*wa-yarʾ* **ʾElohim** *ʾet kol ʾasher ʿasah*. Sans *ʾasher*, il n'y aurait pas
 d'objet à inspecter ; sans *kol*, il n'y aurait pas de totalité. ==À eux deux,
 ces deux mots-outils fabriquent le cosmos comme chose unique.== Voir la fiche
 de *kol*.
@@ -110,14 +110,14 @@ l'hébreu n'a pas fait.
 
 ## Voir aussi
 
-*kol*, son partenaire le plus fréquent. *huʾ* et *ʾatah*, les autres mots
+*kol*, son partenaire le plus fréquent. *huʾ* et *ʾattah*, les autres mots
 invariables qui soutiennent la syntaxe. *ki*, qui ouvre lui aussi des
 propositions et qu'on confond parfois avec lui.
 
 ## Ce sur quoi cette fiche repose
 
 Les cent trois occurrences du corpus écrit, relevées au témoin : cent deux
-*ʾasher* nus et un *vaʾasher*, ==et pas une seule variante de graphie==. Les
+*ʾasher* nus et un *wa-ʾasher*, ==et pas une seule variante de graphie==. Les
 huit *kaʾasher* relèvent d'une entrée voisine et ne sont pas comptés ici.
 
 Les exemples de pronom de rappel sont pris à *Bereshit* 1,
@@ -126,7 +126,7 @@ conjonction à *Bereshit* 12.
 
 ## Formes
 
-ʾasher · vaʾasher · kol ʾasher
+ʾasher · wa-ʾasher · kol ʾasher
 
 ## Source
 

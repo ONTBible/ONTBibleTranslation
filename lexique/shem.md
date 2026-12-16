@@ -14,11 +14,11 @@ Regarde alors la première page autrement. **ʾElohim** sépare la lumière de l
 
 Et regarde ce qu'on donne à faire à l'homme, aussitôt façonné. **YHWH** **ʾElohim** fait défiler devant lui les **Nefesh** vivants ==pour voir comment il les appellerait, et tout ce que l'adam appela, c'est son Shem==. Ce n'est pas un jeu de vocabulaire confié à un enfant. C'est le premier acte de gouvernement du **tselem** : assigner à chaque être sa place dans le monde dont il a la charge.
 
-De là, tout le corpus devient lisible. Changer le ==Shem== de quelqu'un, ce n'est pas lui trouver un surnom : ==Avram== devient ==Avraham== au moment où sa fonction change, et il n'y a rien de plus à dire — le nom ==est== la fonction. Un homme sans ==Shem== n'est pas un anonyme, c'est quelqu'un que l'ordre ne porte pas. Et quand les bâtisseurs de la tour disent ==faisons-nous un Shem==, ils n'annoncent pas qu'ils veulent la gloire : ils annoncent qu'ils vont s'assigner eux-mêmes leur place, sans la recevoir. C'est toute leur faute, et elle tient en trois mots.
+De là, tout le corpus devient lisible. Changer le ==Shem== de quelqu'un, ce n'est pas lui trouver un surnom : ==ʾAḇram== devient ==ʾAḇraham== au moment où sa fonction change, et il n'y a rien de plus à dire — le nom ==est== la fonction. Un homme sans ==Shem== n'est pas un anonyme, c'est quelqu'un que l'ordre ne porte pas. Et quand les bâtisseurs de la tour disent ==faisons-nous un Shem==, ils n'annoncent pas qu'ils veulent la gloire : ils annoncent qu'ils vont s'assigner eux-mêmes leur place, sans la recevoir. C'est toute leur faute, et elle tient en trois mots.
 
 Le mot désigne aussi, par extension, ce que le renom porte au loin. Les **gibborim** d'avant les eaux sont *anshei ha-shem*, « les hommes du ==Shem== » : leur nom court, et rien derrière — un ==Shem== de démesure, non d'ordre. La distinction est fine et le corpus la tient partout.
 
-Un dernier point, qui explique une bizarrerie de la traduction. Le même mot sert de nom propre à l'un des fils de ==Noach==. La casse ne les sépare pas en hébreu, et le corpus ONT mêle les deux sens sur 213 occurrences : c'est pourquoi le balisage de ce mot-là reste un arbitrage verset par verset, réservé à l'auteur, au lieu d'être posé en masse par une machine.
+Un dernier point, qui explique une bizarrerie de la traduction. Le même mot sert de nom propre à l'un des fils de ==Noaḥ==. La casse ne les sépare pas en hébreu, et le corpus ONT mêle les deux sens sur 213 occurrences : c'est pourquoi le balisage de ce mot-là reste un arbitrage verset par verset, réservé à l'auteur, au lieu d'être posé en masse par une machine.
 
 ## Source
 

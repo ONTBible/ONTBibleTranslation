@@ -20,13 +20,13 @@ translittération de l'ONT, et ==il n'y a aucun rapport entre eux==.
 
 - מִן — *mem, noun* : la préposition, celle de cette fiche. ==Le point d'où
   l'on part.==
-- מִין — *mem, ==yod==, noun* : l'espèce, celle qui donne *lemino*, « selon son
+- מִין — *mem, ==yod==, noun* : l'espèce, celle qui donne *le-mino*, « selon son
   *min* ». Elle a sa propre fiche.
 
 L'hébreu ne les a jamais confondus — ==c'est notre alphabet qui les
 rapproche==. Le repère est simple : ==seul sur la ligne, c'est presque toujours
 la préposition== ; l'espèce vient, elle, avec ce qui la rattache à quelqu'un —
-*lemino*, *lemineha*, *leminehem*.
+*le-mino*, *le-minah*, *le-minehem*.
 
 ## Ce que le mot dit
 
@@ -52,7 +52,7 @@ matière ; ==« hors de »==, qui dit une origine qu'on a quittée.
 Et le corpus referme la boucle avec le même mot. Quand la sentence tombe,
 *Bereshit* 3 :
 
-> tu retourneras vers l'*ʾadamah*, car *mi-mennah* — ==hors d'elle== — tu as
+> tu retourneras vers l'*ʾadamah*, car *mimmennah* — ==hors d'elle== — tu as
 > été pris.
 
 *Min*, puis *min*. ==Ce qui est sorti y rentre==, et la préposition du départ
@@ -64,7 +64,7 @@ Voici une chose pratique, que rien ne dit et qui déroute.
 
 Dans le corpus écrit, la préposition paraît ==quarante fois== sous une forme
 qu'on peut isoler : vingt-huit fois libre, מִן, et douze fois soudée à un
-suffixe — *mi-mennu*, *mi-mennah*, *mi-mekha*.
+suffixe — *mimmennu*, *mimmennah*, *mimmekha*.
 
 Mais ==ce n'est pas là qu'elle travaille le plus==. Le plus souvent, elle
 ==s'assimile dans le mot suivant== : le noun disparaît et redouble la première
@@ -86,7 +86,7 @@ que le français rend par autre chose.
 
 ### Empêcher de
 
-[[Sarai]] à [[ʾAvram]], *Bereshit* 16 :
+[[Sarai]] à [[ʾAḇram]], *Bereshit* 16 :
 
 > *hinneh naʾ ʿatsarani* **YHWH** *mi-ledet*
 
@@ -102,7 +102,7 @@ L'hébreu n'a pas de « plus que ». Il dit : *grand ==hors de== X*.
 C'est étrange une seconde, puis c'est limpide : ==une comparaison est un
 écart==, et l'on mesure un écart depuis un point. [[Qayin]], *Bereshit* 4 :
 
-> *gadol ʿavoni mi-nesoʾ*
+> *gadol ʿawoni mi-nesoʾ*
 
 Le verrouillé rend « mon iniquité est trop grande à porter ». Mot à mot :
 ==grande, mon iniquité, hors de la porter== — elle a dépassé le point où l'on
@@ -112,9 +112,9 @@ peut encore la soulever.
 
 Puisque la même préposition sépare, prélève et compare, elle laisse parfois
 ==trois lectures ouvertes==. Le cas le plus visible du corpus est la sentence
-sur le *nachash* :
+sur le *naḥash* :
 
-> *ʾarur ʾatah mi-kol ha-behemah*
+> *ʾarur ʾattah mi-kol ha-behemah*
 
     séparatif    frappé de dysfonctionnement, hors de toutes les bêtes
     partitif     ... parmi toutes les bêtes
@@ -126,14 +126,14 @@ préposition, elle, ne tranche pas.
 
 ## Voir aussi
 
-*min*, l'espèce — l'homographe, et rien d'autre en commun. *ʾachar*, avec
-laquelle elle se combine : *meʾacharav*, « de derrière lui ». *ʾadamah* et
+*min*, l'espèce — l'homographe, et rien d'autre en commun. *ʾaḥar*, avec
+laquelle elle se combine : *meʾaḥaraw*, « de derrière lui ». *ʾadamah* et
 l'**ʾAdam**, que ce mot relie.
 
 ## Ce sur quoi cette fiche repose
 
 Les quarante occurrences isolables du corpus écrit, relevées au témoin :
-vingt-huit *min* libres, sept *mi-mennu*, quatre *mi-mennah*, un *mi-mekha*.
+vingt-huit *min* libres, sept *mimmennu*, quatre *mimmennah*, un *mimmekha*.
 Le façonnement est dans *Bereshit* 2, le retour dans *Bereshit* 3, la stérilité
 dans *Bereshit* 16, la comparaison dans *Bereshit* 4, la sentence ambiguë dans
 *Bereshit* 3. ==Les formes assimilées ne sont pas comptées== : le témoin les
@@ -141,7 +141,7 @@ range avec le mot qu'elles précèdent, comme dit plus haut.
 
 ## Formes
 
-min · mimennu · mimennah · mimekha
+min · mimmennu · mimmennah · mimmekha
 
 ## Ce qui n'est pas déclaré ici, et pourquoi
 

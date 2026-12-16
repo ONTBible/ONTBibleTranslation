@@ -1,6 +1,6 @@
 # **YHWH** n'est pas *dans* un lieu — il *est* le lieu
 
-*(chuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
+*(ḥuqqah — son rang est déclaré dans la feuille d'introduction, et nulle part ailleurs)*
 
 ---
 
@@ -58,7 +58,7 @@ réponse ne se renverse pas : ce qui tient n'a besoin de rien pour être tenu.
 
 ### Ce que ça fait à la question de l'**ʿolam**
 
-La première chuqqah a posé que l'**ʿolam** est ==un rapport de perceptibilité== —
+La première ḥuqqah a posé que l'**ʿolam** est ==un rapport de perceptibilité== —
 le fait que quelque chose se dérobe à un regard.
 
 Alors ceci suit, et c'est la charnière du corpus entier :
@@ -72,13 +72,13 @@ qui est le **maqom** de tout cela n'a pas de dehors où se retirer.
 
 ## La stratigraphie
 
-### Ce que les **neviʾim** en portent, sans jamais l'appeler ainsi
+### Ce que les **neḇiʾim** en portent, sans jamais l'appeler ainsi
 
 Le mot *ha-Maqom* comme nom est tardif. Mais ==la chose est ancienne==, et les
-**neviʾim** la portent chacun à leur façon.
+**neḇiʾim** la portent chacun à leur façon.
 
 ==La plénitude qui ne laisse pas de vide.== *Ésaïe* 6:3 — ==toute l'**ʾeretz**
-est remplie de son **kavod**==. Le verbe est *male* (מָלֵא), ==remplir==. Ce
+est remplie de son **kaḇod**==. Le verbe est *maleʾ* (מָלֵא), ==remplir==. Ce
 n'est pas « on trouve sa présence en divers endroits » : c'est qu'il ==n'y a
 nulle part de vide==. Le même verbe revient chez *Jérémie* 23:24 : ==est-ce que
 je ne remplis pas les **shamayim** et l'**ʾeretz** ?==
@@ -99,7 +99,7 @@ qu'il est partout à la fois. Il dit que ==« près » et « loin » ne sont pas
 catégories qui s'appliquent à lui==. On ne le situe pas.
 
 ==Et la preuve par les faits, qui est la plus forte.== *Yehezqel* voit la
-**merkavah** ==à Bavel==, hors de la terre d'Israël, alors que le Temple est
+**merkaḇah** ==à Baḇel==, hors de la terre d'Israël, alors que le Temple est
 détruit.
 
 Si **YHWH** avait été logé dans son Temple, cette vision serait impossible : le
@@ -112,9 +112,9 @@ lui.==
 
 | couche | ce qui s'y passe |
 |---|---|
-| ==vécue== | la présence habite le Mishkan, puis le Temple. Personne ne théorise ; on éprouve un **kavod** qui pèse en un lieu. |
-| ==éprouvée== | l'exil pose la question de force : si le Temple tombe, **YHWH** est-il vaincu ? Les **neviʾim** répondent — il n'était pas lié au Temple, c'est le Temple qui lui était lié. |
-| ==nommée== | après la seconde destruction, la formule devient un nom. Elle ne découvre rien : elle ==fixe== ce que les **neviʾim** avaient posé. |
+| ==vécue== | la présence habite le Mishkan, puis le Temple. Personne ne théorise ; on éprouve un **kaḇod** qui pèse en un lieu. |
+| ==éprouvée== | l'exil pose la question de force : si le Temple tombe, **YHWH** est-il vaincu ? Les **neḇiʾim** répondent — il n'était pas lié au Temple, c'est le Temple qui lui était lié. |
+| ==nommée== | après la seconde destruction, la formule devient un nom. Elle ne découvre rien : elle ==fixe== ce que les **neḇiʾim** avaient posé. |
 
 ==C'est une distillation, non une invention.== Et c'est important pour l'ONT :
 le nom est tardif, mais la structure qu'il nomme est dans les textes anciens.
@@ -160,7 +160,7 @@ pas contraint. Un dieu attaché à son sanctuaire n'y habite pas : il y est rete
 Celui qui est le **maqom** de tout, quand il se pose en un lieu, ==fait quelque
 chose== — il rend approchable ce qui ne l'était pas.
 
-C'est ce que la chuqqah suivante déplie : ==comment celui qui n'a aucun **ʿolam**
+C'est ce que la ḥuqqah suivante déplie : ==comment celui qui n'a aucun **ʿolam**
 se rend perceptible==.
 
 Voici la vérité, au regard de l'ontologie hébraïque antique.
@@ -170,8 +170,8 @@ Voici la vérité, au regard de l'ontologie hébraïque antique.
 ==Le nom n'est pas biblique, et il ne faut pas le faire croire.==
 
 *ha-Maqom* comme nom de **YHWH** appartient à la couche rabbinique. Aucun
-**naviʾ** ne l'emploie. La chuqqah tient que la ==structure== est ancienne et
-attestée — la plénitude, le refus des distances, la **merkavah** en exil —, mais
+**naḇiʾ** ne l'emploie. La ḥuqqah tient que la ==structure== est ancienne et
+attestée — la plénitude, le refus des distances, la **merkaḇah** en exil —, mais
 ==la formule qui la nomme est postérieure==, et un lecteur a le droit de peser
 autrement la distance entre les deux.
 
@@ -184,7 +184,7 @@ qui vient d'ailleurs ==finit toujours par apporter avec elle ce qu'on n'avait pa
 demandé==. Ici : l'idée d'une loi impersonnelle, quand *qum* dit ==quelqu'un qui
 tient debout==.
 
-==Et ce que la chuqqah ne tranche pas.== Si le monde est en lui, en quel sens
+==Et ce que la ḥuqqah ne tranche pas.== Si le monde est en lui, en quel sens
 est-il ==distinct== de lui ? Le corpus maintient les deux — rien n'est hors de
 **YHWH**, et le monde n'est pas **YHWH** — sans jamais expliquer comment les deux
 tiennent ensemble. Le §4.11 s'applique : ==on restitue l'ambiguïté, on ne la
@@ -192,24 +192,24 @@ résout pas==. Toute réponse rapide ici serait une catégorie importée.
 
 ---
 
-### Notes de la chuqqah
+### Notes de la ḥuqqah
 
-- *==Cette chuqqah est écrite d'après une question de l'auteur==, déposée dans *restranscriptions/* : *« **YHWH** ha-maqom cherche à décrire qu'**ʾAdonai** est lui-même le lieu dans lequel le réel prend place ? Quel **naviʾ** du livre saint parle de ça ? »* La question est la sienne, et elle porte déjà la thèse ; la mise en forme, l'ordre des raisons et le balisage sont du vault.*
+- *==Cette ḥuqqah est écrite d'après une question de l'auteur==, déposée dans *restranscriptions/* : *« **YHWH** ha-maqom cherche à décrire qu'**ʾAdonai** est lui-même le lieu dans lequel le réel prend place ? Quel **naḇiʾ** du livre saint parle de ça ? »* La question est la sienne, et elle porte déjà la thèse ; la mise en forme, l'ordre des raisons et le balisage sont du vault.*
 
-- *==C'est la charnière du corpus.== La première chuqqah pose que l'**ʿolam** est un rapport de perceptibilité ; celle-ci en tire que **YHWH** n'en a aucun — non par excès de secret, mais parce qu'il est ce dans quoi tout **ʿolam** se tient. C'est de là que part la troisième, sur les quatre modes de présence.*
+- *==C'est la charnière du corpus.== La première ḥuqqah pose que l'**ʿolam** est un rapport de perceptibilité ; celle-ci en tire que **YHWH** n'en a aucun — non par excès de secret, mais parce qu'il est ce dans quoi tout **ʿolam** se tient. C'est de là que part la troisième, sur les quatre modes de présence.*
 
 - *==maqom n'est pas déclaré intraduisible==, et il travaille pourtant ici de bout en bout. « Lieu » en français dit un emplacement ; le **maqom** dit une ==tenue==, et la racine *qum* est celle du relèvement. ==À trancher par l'auteur== : la règle des termes chargés lui réserve toute déclaration neuve.*
 
-- *==Ce que la chuqqah laisse dehors.== La matière porte une application au **kli** que l'auteur prépare et à sa propre mission. Cela appartient à son archive personnelle et n'entre pas dans le corpus. Elle porte aussi une lecture de *Ésaïe* 57:15 — il demeure dans la hauteur et avec le cœur brisé —, écartée non parce qu'elle est fausse mais parce qu'elle demande le traitement du §7 sur *Yeshayahu*, qui n'est pas écrit.*
+- *==Ce que la ḥuqqah laisse dehors.== La matière porte une application au **kli** que l'auteur prépare et à sa propre mission. Cela appartient à son archive personnelle et n'entre pas dans le corpus. Elle porte aussi une lecture de *Ésaïe* 57:15 — il demeure dans la hauteur et avec le cœur brisé —, écartée non parce qu'elle est fausse mais parce qu'elle demande le traitement du §7 sur *Yeshayahu*, qui n'est pas écrit.*
 
-### Ce que la chuqqah engage dans le corpus
+### Ce que la ḥuqqah engage dans le corpus
 
-- *Ésaïe* 6:3 (à écrire, §7 — le Deutéro-Yeshayahu est réservé) — *melo kol haʾaretz kevodo*.
+- *Ésaïe* 6:3 (à écrire, §7 — le Deutéro-Yeshayahu est réservé) — *meloʾ khol ha-ʾaretz keḇodo*.
 - *Ésaïe* 66:1-2 (à écrire) — le trône, le tabouret, et le **maqom** du repos.
 - *Jérémie* 23:23-24 (à écrire) — de près et de loin, et le verbe *male*.
-- *Yehezqel* 1 (à écrire) — la **merkavah** vue à Bavel, la preuve par l'événement.
+- *Yehezqel* 1 (à écrire) — la **merkaḇah** vue à Baḇel, la preuve par l'événement.
 - *Psaumes* 139:7-10 (à écrire) — les Cieux, le **Sheʾol**, les ailes de l'aurore.
 
 ---
 
-*Chuqqah — à valider.*
+*Ḥuqqah — à valider.*

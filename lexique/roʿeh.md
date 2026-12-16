@@ -16,15 +16,15 @@ Le jour, il marche devant. Il sait où l'herbe sera encore dans trois jours, par
 
 ## Le premier berger du corpus
 
-C'est un frère cadet. ==[[Hevel]] fut **roʿeh** de petit bétail== (*roʿeh tson* / רֹעֵה צֹאן), et son aîné travaillait l'**ʾadamah** (*Bereshit* 4:2). Le texte nomme deux métiers avant de raconter un meurtre, et c'est le berger qui tombe.
+C'est un frère cadet. ==[[Heḇel]] fut **roʿeh** de petit bétail== (*roʿeh tsoʾn* / רֹעֵה צֹאן), et son aîné travaillait l'**ʾadamah** (*Bereshit* 4:2). Le texte nomme deux métiers avant de raconter un meurtre, et c'est le berger qui tombe.
 
-Plus loin, ce sont les **roʿim** d'[[ʾAvram]] et ceux de [[Lot]] qui se disputent les pâturages (*Bereshit* 13:7), et la dispute sépare deux maisons.
+Plus loin, ce sont les **roʿim** d'[[ʾAḇram]] et ceux de [[Lot]] qui se disputent les pâturages (*Bereshit* 13:7), et la dispute sépare deux maisons.
 
 ## Un titre de roi
 
 Le mot ne reste pas dans les champs. Au Proche-Orient ancien, ==un roi se disait le berger de son peuple== — Hammurabi s'en pare dans le prologue de son code —, et le corpus reprend le titre. Le **roʿeh** d'Israël, c'est celui qui le conduit : un **melekh**, un chef.
 
-Et **YHWH** le prend pour lui. [[Yaʿaqov]], au soir de sa vie, nomme ==**ʾElohim** qui a été mon berger depuis que j'existe== (*ha-ʾElohim ha-roʿeh ʾoti* / הָאֱלֹהִים הָרֹעֶה אֹתִי) — *Bereshit* 48:15. Et le psaume le dit en trois mots : *YHWH roʿi*, ==**YHWH** est mon berger== (*Tehilim* 23:1).
+Et **YHWH** le prend pour lui. [[Yaʿaqoḇ]], au soir de sa vie, nomme ==**ʾElohim** qui a été mon berger depuis que j'existe== (*ha-ʾElohim ha-roʿeh ʾoti* / הָאֱלֹהִים הָרֹעֶה אֹתִי) — *Bereshit* 48:15. Et le psaume le dit en trois mots : *YHWH roʿi*, ==**YHWH** est mon berger== (*Tehilim* 23:1).
 
 ## Le chapitre des mauvais bergers
 
@@ -45,7 +45,7 @@ D'où ce que « pasteur » a laissé tomber. Le mot français garde le soin, la 
 
 ## Sa place parmi les cinq
 
-Le **roʿeh** est une des ==cinq dimensions du **naviʾ**==, avec le **shaliach**, le **chozeh**, le **mevaser** et le **moreh**. Le **naviʾ** ne fait pas que recevoir et dire : ==il porte ceux qu'on lui confie==. L'Occident a fait de cette dimension un métier à part, et l'a nommé « pasteur ».
+Le **roʿeh** est une des ==cinq dimensions du **naḇiʾ**==, avec le **shaliaḥ**, le **ḥozeh**, le **meḇasser** et le **moreh**. Le **naḇiʾ** ne fait pas que recevoir et dire : ==il porte ceux qu'on lui confie==. L'Occident a fait de cette dimension un métier à part, et l'a nommé « pasteur ».
 
 ## Ce que cette fiche a remplacé
 
@@ -57,7 +57,7 @@ Jusqu'au 16 décembre 2026, une seule fiche, *roʿeh*, tenait le berger et le vo
 
 ## Formes
 
-roʿim · roʿeh tson · Roʿeh
+roʿim · roʿeh tsoʾn · Roʿeh
 
 ## Source
 

@@ -23,9 +23,9 @@ Les formes suffixées portent l'accent au bout : *bei-NI*, *u-vei-NE-kha*,
 ## Le mot ne dit pas une distance — il dit un lieu
 
 Commencez par une scène qui n'a rien de grand. Dans le pays d'[[ʾAssur]], deux
-villes se font face — [[Ninveh]] et [[Kelach]] —, et entre elles il y a Resen.
+villes se font face — [[Ninweh]] et [[Kelaḥ]] —, et entre elles il y a Resen.
 Le corpus ne dit pas que Resen est « à mi-chemin » : il dit qu'elle est
-*bein Ninveh uvein Kelach*.
+*bein Ninweh u-ḇein Kelaḥ*.
 
 Voyez ce que cela suppose. ==L'entre-deux est un endroit où l'on peut se
 tenir.== Ce n'est pas un vide entre deux choses réelles, ni un intervalle
@@ -38,7 +38,7 @@ Gardez cette image. Tout le reste en découle.
 Le premier *bein* du corpus est au quatrième verset, et il est au cœur de
 l'opération qui fait le monde.
 
-> **ʾElohim** examina la Lumière — et constata qu'elle était **tov**. Et
+> **ʾElohim** examina la Lumière — et constata qu'elle était **toḇ**. Et
 > **ʾElohim** distingua *bein* la Lumière et *bein* les Ténèbres.
 
 Le verbe qui sépare est *badal* (§3.1). ==*Bein* n'est pas le verbe== : il est
@@ -62,8 +62,8 @@ L'hébreu le ==pose de chaque côté==, comme on planterait deux piquets. Et qua
 il y a trois parties, il le pose trois fois. Voyez *Bereshit* 8, le signe de
 l'arc :
 
-> Voici le signe de la **berith** que je donne *beini* — et *uveineikhem* — et
-> *uvein* tout **Nefesh** vivant qui est avec vous.
+> Voici le signe de la **berith** que je donne *beini* — et *u-ḇeineikhem* — et
+> *u-ḇein* tout **Nefesh** vivant qui est avec vous.
 
 ==Trois *bein* dans un verset.== Chaque partie reçoit le sien. Ce n'est pas une
 lourdeur de style : c'est la façon dont la langue ==distribue l'espace== entre
@@ -93,10 +93,10 @@ frontière.
 
 Puis le mot change de camp, et c'est le retournement à voir.
 
-Après le **mabbul**, la **berith** est posée *beini uveineikhem* — entre moi
-et entre vous. Avec [[ʾAvraham]], la formule scande tout *Bereshit* 17 :
-*beini uveinekha*, et la **milah** y est donnée comme ==signe de la
-**berith** *beini uveineikhem*==. ==Dix occurrences dans cette seule
+Après le **mabbul**, la **berith** est posée *beini u-ḇeineikhem* — entre moi
+et entre vous. Avec [[ʾAḇraham]], la formule scande tout *Bereshit* 17 :
+*beini u-ḇeinekha*, et la **milah** y est donnée comme ==signe de la
+**berith** *beini u-ḇeineikhem*==. ==Dix occurrences dans cette seule
 unité== — c'est l'unité la plus dense du corpus écrit.
 
 Le mot qui ==séparait== la Lumière des Ténèbres est celui qui ==lie== **YHWH**
@@ -105,7 +105,7 @@ Le mot qui ==séparait== la Lumière des Ténèbres est celui qui ==lie== **YHWH
 Il n'y a là aucune contradiction, et c'est tout l'intérêt. ==Un entre-deux
 n'écarte pas et ne joint pas : il fait les deux à la fois==, parce qu'il faut
 être deux pour qu'il y ait un entre. La **berith** ne fond pas **YHWH** et
-[[ʾAvraham]] l'un dans l'autre ; elle ==ouvre entre eux un lieu== et y installe
+[[ʾAḇraham]] l'un dans l'autre ; elle ==ouvre entre eux un lieu== et y installe
 un signe. C'est exactement le geste de *Bereshit* 1, retourné vers la relation.
 
 ## On peut traverser l'entre-deux
@@ -116,7 +116,7 @@ Les bêtes sont fendues, les moitiés disposées face à face, et le jour tombe.
 Une fournaise fumante et une torche de feu passent — *bein ha-gezarim
 haʾeleh*, ==entre ces morceaux==.
 
-Personne d'autre ne passe. [[ʾAvram]] dort. La **berith** est unilatérale, et le
+Personne d'autre ne passe. [[ʾAḇram]] dort. La **berith** est unilatérale, et le
 §2.5 le dit : elle ne se conclut pas, elle ==se fait tenir debout==.
 
 Regardez où cela se joue. ==Le lieu de l'acte est l'entre-deux lui-même.== Ce
@@ -128,17 +128,17 @@ n'est pas une image : c'est le mot ordinaire de Resen entre deux villes, et
 Une dernière chose, et elle protège d'un contresens.
 
 L'entre-deux ==ne juge pas ce qu'on y dépose==. Le corpus y met une **berith** ;
-il y met aussi une inimitié — *veʾeivah ʾashit beinkha uvein ha-ʾishah*
+il y met aussi une inimitié — *we-ʾeiḇah ʾashit beinkha u-ḇein ha-ʾishshah*
 (*Genèse* 3:15) — et une querelle de bergers autour des points d'eau, *riv bein
-roʿei miqneh* [[ʾAvram]] *uvein roʿei miqneh* [[Lot]].
+roʿei miqneh* [[ʾAḇram]] *u-ḇein roʿei miqneh* [[Lot]].
 
-Et c'est [[ʾAvram]] lui-même qui demande à ce que l'entre-deux reste vide :
-*al na tehi merivah beini uveinekha* — « qu'il n'y ait pas, je te prie, de
+Et c'est [[ʾAḇram]] lui-même qui demande à ce que l'entre-deux reste vide :
+*ʾal naʾ tehi meriḇah beini u-ḇeinekha* — « qu'il n'y ait pas, je te prie, de
 contention entre moi et entre toi ». La suite du verset donne sa raison :
-*ki ʾanashim ʾachim ʾanachnu*.
+*ki ʾanashim ʾaḥim ʾanaḥnu*.
 
 Trois unités plus loin, [[Sarai]] emploie la même forme pour le contraire :
-*yishpot* **YHWH** *beini uveinekha* — que **YHWH** juge entre moi et entre
+*yishpot* **YHWH** *beini u-ḇeinekha* — que **YHWH** juge entre moi et entre
 toi. ==L'entre-deux devient alors le lieu du **mishpat**.==
 
 Un entre-deux est un espace ouvert. Ce qu'on y place — un signe, une haine, un
@@ -165,8 +165,8 @@ préposition devient une capacité.
 
 ## Formes
 
-bein · vein · beini · beinkha · uveinekha · uveineikhem · uveineikha ·
-bein hagezarim
+bein · bein · beini · beinkha · u-ḇeinekha · u-ḇeineikhem · u-ḇeineikha ·
+bein ha-gezarim
 
 ## Le bet qui perd son dagesh
 

@@ -16,7 +16,7 @@ Et c'est ce qui rattache ce verbe à toute une famille. La **binah** sépare ent
 
 ## Formes
 
-vayavdel · lehavdil · ulehavdil
+wa-yaḇdel · le-haḇdil · u-le-haḇdil
 
 ## Source
 

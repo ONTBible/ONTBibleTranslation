@@ -76,9 +76,9 @@ pas avant qu'on l'ait convoqué : il n'y a pas d'assemblée qui attendrait
 quelque part qu'on la réunisse. ==L'acte et la chose portent le même
 mot parce qu'ils arrivent ensemble.==
 
-Regarde les formes que le verbe prend. Le hiphil — *vayaqhel*, « et il
+Regarde les formes que le verbe prend. Le hiphil — *wa-yaqhel*, « et il
 fit s'assembler » — a presque toujours pour sujet ==celui qui a
-autorité== : Mosheh, un roi, **YHWH**. Le niphal — *vayiqahalu*, « et
+autorité== : Mosheh, un roi, **YHWH**. Le niphal — *wa-yiqqahalu*, « et
 ils s'assemblèrent » — a pour sujet ==le peuple==. La langue distingue
 donc ce que le français fond : ==on convoque, ou l'on est convoqué==,
 et ce n'est jamais le même qui fait les deux.
@@ -101,14 +101,14 @@ deux emplois== : la fiche le signale, elle ne l'explique pas.
 
 ## Voir aussi
 
-[[Sinai]], où le mot est posé. **kavod** et **Ruach ha-Qodesh**, pour ce qui
+[[Sinai]], où le mot est posé. **kaḇod** et **Ruaḥ ha-Qodesh**, pour ce qui
 descend et pour ce qui demeure. **ʿolam**, pour ce que la nuée cache. Et la
-chuqqah des quatre modes de présence, dont ce mot porte la quatrième strate.
+ḥuqqah des quatre modes de présence, dont ce mot porte la quatrième strate.
 
 ## Formes
 
-qahal · Qahal · haqahal · qehal · biqhal · qehalim · yom ha-qahal · kol ha-qahal ·
-vayaqhel · vayiqahel · vayiqahalu · niqhalu · yaqhel · hiqhil · nuqhal ·
+qahal · Qahal · ha-qahal · qehal · bi-qhal · qehalim · yom ha-qahal · kol ha-qahal ·
+wa-yaqhel · wa-yiqqahel · wa-yiqqahalu · niqhalu · yaqhel · hiqhil · nuqhal ·
 qehillah · qehillat
 
 ## Source

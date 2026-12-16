@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 8. Empreinte de la section : `4cb42341c377eafb`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 8. Empreinte de la section : `28d1264c0488154f`. Régénérer : `python3 knowledge/decouper.py`.*
 
 malkhut     91    4 % de pluriels ·  48 % de suffixes possessifs
       mamlakhah  117   31 %             ·  11 %
@@ -22,6 +22,6 @@ malkhut     91    4 % de pluriels ·  48 % de suffixes possessifs
   deux dans le même livre==, et la distinction y tient — zéro pluriel et 57 % de
   suffixes pour l'une, 27 % de pluriels et zéro suffixe pour l'autre.
 - `**malkah**` — intraduisible : ==celle qui règne== (מַלְכָּה), 35 emplois.
-  À distinguer de `**geveret**`, qui l'emporte ==dans sa maison==, et de
+  À distinguer de `**geḇeret**`, qui l'emporte ==dans sa maison==, et de
   *gevirah*, qui est ==la mère du roi== : trois positions féminines que le
   français range toutes sous « reine », et que l'hébreu tient séparées.

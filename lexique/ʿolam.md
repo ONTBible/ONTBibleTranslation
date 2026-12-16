@@ -21,16 +21,16 @@ Alors reprenons depuis la racine.
 
 ## La racine ne parle pas du temps
 
-Elle est *'alam* (עָלַם), et elle veut dire : ==être caché, être dissimulé,
+Elle est *ʿalam* (עָלַם), et elle veut dire : ==être caché, être dissimulé,
 être voilé à la perception==.
 
 Pas « être loin ». Pas « durer ». ==Être soustrait au regard.==
 
 Regarde ce que la même racine donne ailleurs, tu verras qu'elle est constante :
 
-- *'elem* (עֶלֶם) — un jeune homme. Pourquoi ? Parce que c'est l'âge où l'on
+- *ʿelem* (עֶלֶם) — un jeune homme. Pourquoi ? Parce que c'est l'âge où l'on
   est ==encore caché==, où ce qu'on va devenir n'est pas encore manifeste.
-- *'almah* (עַלְמָה) — une jeune femme, ==celle qui n'a pas encore rendu
+- *ʿalmah* (עַלְמָה) — une jeune femme, ==celle qui n'a pas encore rendu
   visible== ce qu'elle porte. C'est le mot d'*Ésaïe* 7:14, et tout le débat
   autour de ce verset vient de là : il ne dit pas la virginité, qui se dit
   *betulah* (בְּתוּלָה). Il dit ==le non-encore-manifesté==.
@@ -72,12 +72,12 @@ pour l'un et hors de l'==olam== pour l'autre, ==selon ce que le regardant est
 constitué pour voir==. La différence n'est pas dans la chose. Elle est dans le
 vase qui regarde.
 
-C'est ce qui décrit exactement ce qui arrive au **naviʾ** : dans la vision, ce
+C'est ce qui décrit exactement ce qui arrive au **naḇiʾ** : dans la vision, ce
 n'est pas le monde qui s'ouvre — ==c'est son seuil qui se déplace==. Ce qui était
 dans l'==olam== devient manifeste. ==L'olam n'a pas bougé. Le regardant, si.==
 
 ==Et les « deux olam » ne sont pas deux mondes.== La tradition tardive parlera de
-l'*olam ha-zeh* et de l'*olam ha-ba*, ce monde-ci et le monde à venir, et cette
+l'*ʿolam ha-zeh* et de l'*ʿolam ha-baʾ*, ce monde-ci et le monde à venir, et cette
 opposition a fini par ressembler à deux étages superposés — ici-bas, l'au-delà.
 Ce ne sont pas deux lieux. Ce sont ==deux régimes de visibilité== : ce qui est
 présentement accessible, et ce qui excède le seuil.
@@ -119,7 +119,7 @@ dérobent à la mémoire== : ceux que plus personne ne peut avoir vus.
 
 Si ==olam== était un lieu, ses portes seraient des murs percés. S'il est un
 seuil de perception, ses portes sont ==des points de basculement== — et ce que
-le roi de **kavod** franchit là n'est pas une frontière de territoire.
+le roi de **kaḇod** franchit là n'est pas une frontière de territoire.
 
 ## Un être peut en recevoir un
 
@@ -134,7 +134,7 @@ Et le corpus dit qu'un **malʾakh** ==n'a pas d'olam à lui==. Il paraît tantô
 comme un feu, tantôt comme un vent, tantôt comme un homme — non parce qu'il
 change de forme, mais parce qu'==aucune forme ne lui appartient==. Elle lui est
 assignée avec la mission : *il fait de ses **malʾakhim** des vents, de ses
-serviteurs une flamme de feu* (*Psaumes* 104:4). Le verbe est *asah*, faire — et
+serviteurs une flamme de feu* (*Psaumes* 104:4). Le verbe est *ʿasah*, faire — et
 c'est **YHWH** qui fait, à l'envoi.
 
 Ça se tient parfaitement avec l'invariant. Si ==olam== est ce qui règle la
@@ -176,9 +176,9 @@ redevenir ce qu'elle est : ==un engagement dont on ne verra pas le terme==, fait
 
 ## Voir aussi
 
-**malʾakh**, qui n'en a pas et en reçoit un. **naviʾ**, dont le seuil se déplace.
-[[Mosheh]], qui n'en voit que le dos. **kavod**, dont les portes s'ouvrent.
-**berith**, dont la durée se mesure par ce mot. Et la chuqqah des quatre modes de
+**malʾakh**, qui n'en a pas et en reçoit un. **naḇiʾ**, dont le seuil se déplace.
+[[Mosheh]], qui n'en voit que le dos. **kaḇod**, dont les portes s'ouvrent.
+**berith**, dont la durée se mesure par ce mot. Et la ḥuqqah des quatre modes de
 présence, où les emplois travaillent tous ensemble.
 
 ## Source

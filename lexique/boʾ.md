@@ -16,7 +16,7 @@ L'hébreu n'en a qu'un, et ==ce n'est pas une pauvreté de vocabulaire==. Ce ver
 
 Tiens-toi dehors, le soir, dans ce monde-là.
 
-Le matin, le soleil ==sort== : *Genèse* 19:23 écrit *hashemesh yatsaʾ ʿal haʾarets*, le soleil sortit sur la Terre. Le soir, il ==entre== : *Genèse* 15:17 dit *hashemesh baʾah*, le soleil était entré. Sorti, rentré. Comme un ouvrier, comme un troupeau, comme un homme qui revient chez lui.
+Le matin, le soleil ==sort== : *Genèse* 19:23 écrit *ha-shemesh yatsaʾ ʿal ha-ʾarets*, le soleil sortit sur la Terre. Le soir, il ==entre== : *Genèse* 15:17 dit *ha-shemesh baʾah*, le soleil était entré. Sorti, rentré. Comme un ouvrier, comme un troupeau, comme un homme qui revient chez lui.
 
 Il n'y a donc ni lever ni coucher dans cette langue, ==il y a une sortie et une rentrée==. Et l'occident, ce n'est pas une direction abstraite : c'est ==l'endroit par où le soleil rentre==.
 
@@ -24,7 +24,7 @@ Le français a deux mots de position — lever, coucher — là où l'hébreu a 
 
 ## Une frontière est un voyage, pas une ligne
 
-Cinq fois dans *Genèse* 10-19, le corpus délimite un territoire avec une forme de ce verbe : *boʾakha* — littéralement ==« ton venir jusqu'à »==.
+Cinq fois dans *Genèse* 10-19, le corpus délimite un territoire avec une forme de ce verbe : *boʾakhah* — littéralement ==« ton venir jusqu'à »==.
 
     le territoire du Kenaʿani va de Tsidon boʾakha Gerar
     leur habitation va de Meshaʾ boʾakha Sefar
@@ -37,7 +37,7 @@ C'est une carte faite de trajets. On ne peut pas la regarder d'en haut : ==il fa
 
 À la forme causative, le verbe devient *amener* — faire que quelque chose arrive là où l'on est.
 
-C'est ce que fait **YHWH** **ʾElohim** en *Genèse* 2:19, quand il ==amène== les vivants devant l'**ʾAdam** pour qu'il les nomme ; et au verset 22, quand il ==l'amène== vers lui. C'est aussi ce que font [[Qayin]] et [[Hevel]] en *Genèse* 4:3-4 : ils ==font venir== leur tribut. Personne n'« offre » dans le texte — ==on amène quelque chose devant quelqu'un==, et le geste est le même que celui d'un vassal devant son suzerain.
+C'est ce que fait **YHWH** **ʾElohim** en *Genèse* 2:19, quand il ==amène== les vivants devant l'**ʾAdam** pour qu'il les nomme ; et au verset 22, quand il ==l'amène== vers lui. C'est aussi ce que font [[Qayin]] et [[Heḇel]] en *Genèse* 4:3-4 : ils ==font venir== leur tribut. Personne n'« offre » dans le texte — ==on amène quelque chose devant quelqu'un==, et le geste est le même que celui d'un vassal devant son suzerain.
 
 ## Ce sur quoi cette fiche repose
 
@@ -45,7 +45,7 @@ Les 51 emplois de *Genèse* 1-19, relevés sur le témoin ; le verbe y est le tr
 
 ## Formes
 
-boʾ · vayavoʾ · baʾah · boʾakha · vayaveʾ · vayeviʾeha · baʾim bayamim · tavo el-avotekha · haʾechad ba lagur
+boʾ · wa-yaḇoʾ · baʾah · boʾakhah · wa-yaḇeʾ · wa-yeḇiʾeha · baʾim ba-yamim · taḇoʾ ʾel-ʾaḇotekha · ha-ʾeḥad baʾ-la-gur
 
 ## Source
 

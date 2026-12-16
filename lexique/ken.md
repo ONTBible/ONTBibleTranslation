@@ -20,7 +20,7 @@ Il regarde ==en arrière==, vers ce qui vient d'être dit, et déclare que la ch
 
 *Bereshit* 1 le place ==six fois==, toujours au même endroit : après que **ʾElohim** a formulé, et avant que le jour se compte.
 
-> *vayehi ==khen==*
+> *wayehi ==khen==*
 
 Le corpus l'écrit ici *khen*, sans dagesh, parce que le mot précédent finit par une voyelle et que le kaf s'amollit à son contact. ==C'est le même mot que *ken*== — la graphie change, pas le vocabulaire.
 
@@ -30,15 +30,15 @@ Ce que la formule dit, le §2.4 le fixe : *et il advint, et demeura conformémen
 - ==et demeura== — elle n'a pas eu lieu puis cessé ;
 - ==conformément== — elle a eu lieu ==dans la forme que la parole avait posée==, et pas dans une autre.
 
-Retire *ken* et il ne reste qu'un constat. Garde-le et tu as ==une vérification== : ce qui a été formulé et ce qui est advenu ==se recouvrent==. C'est le mot qui ferme la boucle entre le **davar** et le fait.
+Retire *ken* et il ne reste qu'un constat. Garde-le et tu as ==une vérification== : ce qui a été formulé et ce qui est advenu ==se recouvrent==. C'est le mot qui ferme la boucle entre le **daḇar** et le fait.
 
 ## Un usage voisin
 
-*acharei-khen* — « après cela », littéralement ==après cette façon-là==. Le mot y sert de repère dans le temps plutôt que dans la manière, et le corpus l'emploie pour enchaîner deux scènes.
+*ʾaḥarei-khen* — « après cela », littéralement ==après cette façon-là==. Le mot y sert de repère dans le temps plutôt que dans la manière, et le corpus l'emploie pour enchaîner deux scènes.
 
 ## Formes
 
-ken · khen · acharei-khen
+ken · khen · ʾaḥarei-khen
 
 ## Source
 

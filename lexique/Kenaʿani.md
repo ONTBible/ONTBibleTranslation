@@ -14,17 +14,17 @@ Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syl
 
 Le texte l'emploie pour dire ==un mouvement==, et le verbe est précis.
 
-Après l'énumération des onze peuples, il écrit que ==les clans des Kenaʿani se dispersèrent== — *vayafoutsu*, de *puts* : s'éparpiller, essaimer.
+Après l'énumération des onze peuples, il écrit que ==les clans des Kenaʿani se dispersèrent== — *wa-yafoutsu*, de *puts* : s'éparpiller, essaimer.
 
-C'est le même verbe qui décrira la dispersion depuis [[Bavel]] au chapitre suivant. Mais ici il n'a ==aucune charge de jugement== : c'est simplement ==l'essaimage d'un peuple sur son territoire==, la façon dont des clans occupent une terre.
+C'est le même verbe qui décrira la dispersion depuis [[Baḇel]] au chapitre suivant. Mais ici il n'a ==aucune charge de jugement== : c'est simplement ==l'essaimage d'un peuple sur son territoire==, la façon dont des clans occupent une terre.
 
-Et dans la suite du corpus, ==le Kenaʿani== devient une formule fixe : *le Kenaʿani était alors dans le pays*. Le texte la répète pour rappeler, chaque fois qu'[[ʾAvraham]] traverse, que ==la terre promise est habitée==.
+Et dans la suite du corpus, ==le Kenaʿani== devient une formule fixe : *le Kenaʿani était alors dans le pays*. Le texte la répète pour rappeler, chaque fois qu'[[ʾAḇraham]] traverse, que ==la terre promise est habitée==.
 
 ## Voir aussi
 
 Le pays dont il est l'habitant : [[Kenaʿan]], et les onze peuples de sa liste.
 
-Où le corpus le reprend : la formule *le Kenaʿani était alors dans le pays*, tout au long du cycle d'[[ʾAvraham]].
+Où le corpus le reprend : la formule *le Kenaʿani était alors dans le pays*, tout au long du cycle d'[[ʾAḇraham]].
 
 ## Source
 

@@ -12,7 +12,7 @@ L'étymologie est incertaine ; certains y entendent une racine du mouvement.
 
 ## Ce que le corpus en fait
 
-Il appartient à la série que le corpus énumère en descendant : ==[[Refaim]], Zouzim, [[ʾEmim]], Horiens== — quatre peuples anciens balayés en chemin.
+Il appartient à la série que le corpus énumère en descendant : ==**refaʾim**, Zouzim, [[ʾEmim]], Horiens== — quatre peuples anciens balayés en chemin.
 
 Cette énumération n'est pas décorative. Elle dit que ==la coalition traverse un monde plus vieux qu'elle==, et le corpus prend soin de nommer ce qui disparaît.
 
@@ -20,7 +20,7 @@ On ne le retrouvera pas. ==C'est un nom qui ne sert qu'une fois==, et qui attest
 
 ## Voir aussi
 
-Ceux qu'on frappe avec lui : [[Refaim]], [[ʾEmim]], Horiens.
+Ceux qu'on frappe avec lui : **refaʾim**, [[ʾEmim]], Horiens.
 
 Où : à [[Ham]].
 
@@ -31,7 +31,7 @@ Où : à [[Ham]].
 ==Forme dérivée, et non attestée.== Le témoin n'écrit ce gentilé
 ==qu'à l'article== — `הַזּוּזִים` à *Bereshit 14:5* et partout ailleurs. La forme de
 dictionnaire est donc ==reconstruite==, non relevée, et la fiche le déclare
-plutôt que de le taire. Le précédent est celui de **chuqqah**, dont aucun
+plutôt que de le taire. Le précédent est celui de **ḥuqqah**, dont aucun
 verset ne porte la forme de base.
 
 ==Ce qui a été ôté, et selon quelle règle.== L'article hébreu redouble la

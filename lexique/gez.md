@@ -44,7 +44,7 @@ Et le **kohen** n'a pas de terre. Il ne sème pas, il ne tond pas. Ce qui lui ar
 
 ## Formes
 
-gez · gizzei · migez
+gez · gizzei · mi-gez
 
 ## Source
 

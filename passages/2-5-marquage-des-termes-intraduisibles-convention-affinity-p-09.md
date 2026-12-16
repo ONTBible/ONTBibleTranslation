@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `4cb42341c377eafb`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `28d1264c0488154f`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - `**tardemah**` — intraduisible depuis le 20 septembre 2026 : ==la torpeur qui
   tombe== (תַּרְדֵּמָה). Non « sommeil profond », qui est un sommeil qu'on a, ni
@@ -8,7 +8,7 @@
   ne la met jamais avec un verbe de faire== : six de ses sept emplois portent
   *napal* — tomber, faire tomber — et le septième, *Yeshayahu* 29:10, la fait
   ==verser==. Le sujet est toujours ==celui sur qui==, jamais celui qui.
-  ==Deux emplois portent des actes constitutifs== : l'**ʾishah** édifiée pendant
+  ==Deux emplois portent des actes constitutifs== : l'**ʾishshah** édifiée pendant
   que l'**ʾAdam** dort (*Genèse* 2:21), et la **berith** des morceaux qui se
   passe sans Avram (*Genèse* 15:12) — il ne marche pas entre les moitiés, il
   regarde après coup. ==Elle n'est pas toujours une faveur== : *Yeshayahu* 29 en
@@ -18,7 +18,7 @@
   ==Ne pas confondre avec *radam*==, le verbe de la même racine : il a ses sept
   emplois à lui et aucun ne recoupe les sept du nom. *Daniel* 8:18 est
   régulièrement cité comme une **tardemah** — ==le nom n'y est pas==.
-- `**nakar**` — intraduisible depuis le 20 septembre 2026 : ==ranger quelqu'un
+- `**nakhar**` — intraduisible depuis le 20 septembre 2026 : ==ranger quelqu'un
   du dedans ou du dehors== (נָכַר). Non « reconnaître », qui n'en dit que la
   moitié : ==la même racine fait l'inverse==. *Genèse* 42:7 le montre dans un
   seul verset — Yosef *hikir* ses frères et se *vayitnaker*, « il se rendit
@@ -55,16 +55,16 @@
   poétique. ==Aucun critère de référent ne les sépare== — ni homme contre
   montagne, ni mesure chiffrée contre mesure vague.
   ==Ce qui les sépare est ailleurs, et se mesure== : *govah* passe à
-  l'intérieur — *govah lev*, *govah ruach*, *govah af* —, la **qomah**
+  l'intérieur — *govah lev*, *govah ruaḥ*, *govah af* —, la **qomah**
   presque jamais. Sur les versets où chacun paraît avec un mot d'intériorité :
   cinq sur seize pour *govah*, deux sur quarante-trois pour la **qomah**.
   La **qomah** est ==la mesure où l'élévation a lieu==, non l'élévation.
   Relevé le 12 septembre 2026 par l'agent qui écrivait la fiche, contre la
   puce que je venais d'écrire : ==je l'avais déduite au lieu de la mesurer==.
-- `**kalah**` / `**kaleh**` / `**kalil**` — intraduisible depuis le 12 septembre
+- `**kalah**` / `**kalleh**` / `**kalil**` — intraduisible depuis le 12 septembre
   2026 : ==mener à son terme== (כָּלָה). ==Cette déclaration retire le rendu que
   le §3.1 lui fixait==, « atteindre leur plénitude » — comme la décision du
-  25 août l'avait fait pour **chataʾ**. Le motif est le même : le français doit
+  25 août l'avait fait pour **ḥataʾ**. Le motif est le même : le français doit
   choisir entre *achever* et *anéantir*, et ==l'hébreu ne choisit pas==. Le même
   verbe dit les Cieux et la Terre menés à leur terme (*Genèse* 2:1) et un peuple
   mené au sien. *Kalah* le nom (21 emplois) est ==le terme atteint== ; *kalil*

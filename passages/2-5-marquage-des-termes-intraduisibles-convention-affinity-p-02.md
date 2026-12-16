@@ -1,18 +1,18 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 2. Empreinte de la section : `4cb42341c377eafb`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 2. Empreinte de la section : `28d1264c0488154f`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Liste complète des termes à baliser :**
 - `**ʾElohim**` / `**ʾelohim**`
 - `**YHWH**`
-- `**Ruach**` / `**ruach**`
+- `**Ruaḥ**` / `**ruaḥ**`
 - `**Nefesh**` / `**nefesh**`
 - `**Neshamah**` / `**neshamah**`
-- `**ʾishah**` / `**ʾIshah**` et formes dérivées : `**ʾishto**`, `**ʾeshet**`, `**neshei**` (pluriel construit), `**nashim**` (pluriel absolu)
+- `**ʾishshah**` / `**ʾIshshah**` et formes dérivées : `**ʾishto**`, `**ʾeshet**`, `**neshei**` (pluriel construit), `**nashim**` (pluriel absolu)
 - `**ʾish**` / `**ʾIsh**` et formes dérivées : `**ʾanashim**` (pluriel absolu), `**ʾanshei**` (pluriel construit) — **RÈGLE DE DÉDUCTION : toute forme dérivée d'un terme intraduisible est elle-même intraduisible. Ne jamais rendre *anashim* par "hommes".**
-- `**Shem**` / `**Shemot**` (pluriel) quand c'est le concept — lowercase `**shem**` toujours ; uppercase `**Shem**` quand précédé de "le / son / leur / du / des / ce / un / ton / mon" ou suivi d'une translittération minuscule
-- `**kavod**` / `**Kavod**`
-- `**Tahor**` / `**tahor**` / `**lo tahor**`
+- `**Shem**` / `**Shemot**` (pluriel) quand c'est le concept — ==en minuscule, `**shem**`, sauf le **Shem** de **YHWH**==, décision de l'auteur du 16 décembre 2026 (voir « La majuscule d'un intraduisible », après cette liste). La règle précédente faisait dépendre la majuscule du déterminant qui précédait — *le, son, leur…* — et rien de ce qu'elle distinguait n'était dans le mot
+- `**kaḇod**` / `**Kaḇod**`
+- `**Tahor**` / `**tahor**` / `**loʾ tahor**`
 - `**ʿOlah**` / `**ʿolah**` / `**ʿOlot**` / `**ʿolot**`
 - ==La périphrase « l'Être façonné du sol » est retirée le 28 septembre 2026==, sur décision de l'auteur. Elle rendait le générique *ha-adam* dans *Bereshit* 1-7 et dans tout récit antédiluvien, ==pour faire voir l'étymologie== *ʾadamah* → *ʾadam* que le français ne peut pas faire entendre.
   ==Elle a été retirée parce qu'elle faisait l'inverse de ce qu'elle promettait.== Deux motifs, et le second est le plus fort :

@@ -6,21 +6,21 @@
 
 ## Le Shem
 
-De *adamah* (*ʾadamah* / אֲדָמָה) — ==le sol concret==, la glaise cultivable. Le **Shem** de la ville porte donc ==la dimension terrestre== dans son nom même.
+De *ʾadamah* (*ʾadamah* / אֲדָמָה) — ==le sol concret==, la glaise cultivable. Le **Shem** de la ville porte donc ==la dimension terrestre== dans son nom même.
 
 ## Ce que le corpus en fait
 
 Elle appartient aux ==villes de la plaine==, anéanties avec [[Sedom]] et [[ʿAmorah]].
 
-*Deutéronome* 29:22 les nomme ensemble — ==Sedom, Amora, Adma et Tsevoim== — comme le souvenir de ce qui arrive à une terre : soufre, sel, embrasement, rien qui pousse.
+*Deutéronome* 29:22 les nomme ensemble — ==Sedom, ʿAmorah, ʾAdmah et Tseḇoyim== — comme le souvenir de ce qui arrive à une terre : soufre, sel, embrasement, rien qui pousse.
 
-Et *Osée* 11:8 en fait autre chose. **YHWH** y dit : *comment te livrerais-je, Efrayim ? comment te rendrais-je semblable à ==Adma== ?* — et son **nacham** s'émeut au-dedans de lui.
+Et *Osée* 11:8 en fait autre chose. **YHWH** y dit : *comment te livrerais-je, Efrayim ? comment te rendrais-je semblable à ==Adma== ?* — et son **naḥam** s'émeut au-dedans de lui.
 
 Une ville dont le nom dit ==le sol== devient donc ==la mesure de ce qu'on ne veut pas faire subir==. Le corpus s'en sert pour dire un refus.
 
 ## Voir aussi
 
-Ses jumelles : [[Sedom]], [[ʿAmorah]], [[Tsevoim]].
+Ses jumelles : [[Sedom]], [[ʿAmorah]], [[Tseḇoyim]].
 
 Où le corpus la reprend : *Devarim* 29 et *Hoshea* 11.
 

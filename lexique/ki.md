@@ -31,8 +31,8 @@ rapports incompatibles. Voici les trois, tous dans le corpus.
 C'est l'emploi du récit d'ouverture, et il est au cœur de la formule fixe du
 §2.4 :
 
-> **ʾElohim** examina la Lumière — et constata qu'elle était **tov**.
-> *vayarʾ* **ʾElohim** *ʾet ha-ʾor ki tov*
+> **ʾElohim** examina la Lumière — et constata qu'elle était **toḇ**.
+> *wa-yarʾ* **ʾElohim** *ʾet ha-ʾor ki toḇ*
 
 Regardez la mécanique, que le §4.17 décrit. Le regard porte d'abord sur ==une
 chose== — la Lumière, marquée par *ʾet* —, puis vient ==le constat==, dans une
@@ -44,13 +44,13 @@ pourquoi l'ONT rend le verset par deux verbes et non par un.
 ### La cause — parce que
 
 > *ki ʿasita zoʾt* — « parce que tu as fait cela », dit **YHWH** **ʾElohim** au
-> *nachash*.
+> *naḥash*.
 
 C'est aussi la forme par laquelle le corpus ==attache un **Shem** à son sens==,
 et cela vaut d'être isolé. Le **malʾakh** **YHWH** dit à [[Hagar]] : tu
-l'appelleras [[Yishmaʿel]], *ki shamaʿ* **YHWH** *ʾel ʿonyekh* — ==car **ʾEl**
-a entendu== ton affliction. Et l'**ʾAdam** nomme son **ʾishah**
-[[Chavah]], *ki hiʾ hayetah ʾem kol chai* — car elle a été la mère de tout
+l'appelleras [[Yishmaʿeʾl]], *ki shamaʿ* **YHWH** *ʾel ʿonyekh* — ==car **ʾEl**
+a entendu== ton affliction. Et l'**ʾAdam** nomme son **ʾishshah**
+[[Ḥawwah]], *ki hiʾ hayetah ʾem kol ḥai* — car elle a été la mère de tout
 vivant.
 
 Dans ces versets, *ki* n'est pas un connecteur logique : c'est ==la couture
@@ -59,10 +59,10 @@ est le mot par lequel le texte dit quoi.
 
 ### Le temps — quand
 
-> *vayehi ki hechel ha-ʾadam larov* — « et il advint, quand l'humanité commença
+> *wa-yehi ki heḥel ha-ʾadam la-roḇ* — « et il advint, quand l'humanité commença
 > à se multiplier ».
 >
-> *ki taʿavod ʾet ha-ʾadamah* — « quand tu travailleras le sol », dit **YHWH**
+> *ki taʿaḇod ʾet ha-ʾadamah* — « quand tu travailleras le sol », dit **YHWH**
 > à [[Qayin]].
 
 Même mot, même graphie, et ==rien dans l'hébreu ne signale le changement==.
@@ -85,8 +85,8 @@ restent ouvertes, le §4.11 demande de les restituer plutôt que de trancher.
 
 Une combinaison à connaître, car elle inverse le sens.
 
-*Bereshit* 15, quand [[ʾAvram]] proteste qu'un homme de sa maison va hériter,
-le **davar** de **YHWH** répond :
+*Bereshit* 15, quand [[ʾAḇram]] proteste qu'un homme de sa maison va hériter,
+le **daḇar** de **YHWH** répond :
 
 > *loʾ yirashkha zeh, ki ʾim ʾasher yetseʾ mi-meʿekha huʾ yirashekha*
 >
@@ -106,7 +106,7 @@ qu'à un nom. *loʾ*, que *ki ʾim* suit. *hinneh*, qui ouvre une parole quand
 ## Ce sur quoi cette fiche repose
 
 Les soixante-dix-sept occurrences du corpus écrit, relevées au témoin :
-soixante-seize *ki* et un *khi* sans dagesh. Le constat est dans *Bereshit* 1
+soixante-seize *ki* et un *ki* sans dagesh. Le constat est dans *Bereshit* 1
 et *Bereshit* 6 ; les étymologies de **Shem** dans *Bereshit* 3 et
 *Bereshit* 16 ; la cause dans *Bereshit* 3 ; le temps dans *Bereshit* 4 et
 *Bereshit* 6 ; *ki ʾim* dans *Bereshit* 15. ==La formule du §2.4 n'a pas encore
@@ -115,7 +115,7 @@ et *Bereshit* 6 ; les étymologies de **Shem** dans *Bereshit* 3 et
 
 ## Formes
 
-ki · khi · ki ʾim · ki ʿal ken
+ki · ki · ki ʾim · ki ʿal ken
 
 ## Source
 

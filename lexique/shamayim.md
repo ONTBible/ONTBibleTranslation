@@ -20,7 +20,7 @@ Le corpus dira plus tard que les ==shamayim== ne peuvent pas contenir **YHWH** �
 
 ## Formes
 
-shamayim · hashamayim · vashamayim · verosho vashamayim · meʿof hashamayim · hashamayim ve'haʾaretz · meʾet YHWH min hashamayim
+shamayim · ha-shamayim · ḇa-shamayim · we-roʾsho ḇa-shamayim · me-ʿof ha-shamayim · ha-shamayim we-ha-ʾaretz · meʾet YHWH min-ha-shamayim
 
 ## Source
 

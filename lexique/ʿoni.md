@@ -8,7 +8,7 @@ Le *ʿ* est un ==ayin== : le fond de la gorge se resserre et ==les cordes vibren
 
 Le *o* est ==très bref==, presque avalé. Et surtout : ==il n'est pas nasal==. Un lecteur francophone voit un *o* suivi d'un *n* et dit « on », comme dans « bon » — ==c'est la faute la plus probable sur ce mot==, et elle le rend méconnaissable. Il faut détacher : *ʿo-n-i*, trois sons dans deux syllabes.
 
-Une source dans le désert, sur la route de Shour. Une femme y est assise, enceinte, en fuite. Elle n'a plus de maison : elle appartenait à la sphère d'une maîtresse, on l'a donnée à l'**ʾish**, elle a conçu, et le poids de la maison s'est retourné contre elle. Elle est sortie, et il n'y a rien devant. Un **malʾakh** la trouve là et lui dit trois choses : tu es enceinte, tu enfanteras un fils, tu appelleras son **Shem** [[Yishmaʿel]] — ==parce que **YHWH** a entendu ton **ʿoni**==.
+Une source dans le désert, sur la route de Shour. Une femme y est assise, enceinte, en fuite. Elle n'a plus de maison : elle appartenait à la sphère d'une maîtresse, on l'a donnée à l'**ʾish**, elle a conçu, et le poids de la maison s'est retourné contre elle. Elle est sortie, et il n'y a rien devant. Un **malʾakh** la trouve là et lui dit trois choses : tu es enceinte, tu enfanteras un fils, tu appelleras son **Shem** [[Yishmaʿeʾl]] — ==parce que **YHWH** a entendu ton **ʿoni**==.
 
 Arrête-toi sur le verbe. ==On n'entend pas une charge.== On entend un cri, une plainte, une voix. Le texte écrit pourtant *shamaʿ* : **YHWH** a ==entendu== la courbure elle-même. La chose sous laquelle [[Hagar]] ploie a une voix, ==sans qu'elle ait eu besoin de crier==, et cette voix a porté.
 
@@ -20,13 +20,13 @@ Et le mot circule ensuite dans cette famille comme un fil. Une femme mal aimée 
 
 Puis vient la reprise qui donne au mot toute sa portée. Un buisson brûle sans se consumer, une voix appelle un berger par son nom, et la première chose qu'elle lui dit est celle-ci : *raʾoh raʾiti ʾet **ʿoni** ʿami ʾasher beMitsrayim* — ==voir, j'ai vu la courbure de mon peuple qui est en [[Mitsrayim]]==. Puis : *j'ai entendu leur cri*.
 
-C'est exactement ce qui avait été dit à la source. ==Le même mot, le même verbe de perception==, et l'un des deux termes est une **shifchah** en fuite, l'autre tout un peuple. Le corpus ne hiérarchise pas : la courbure d'une femme sans statut et celle d'un peuple entier sous la corvée sont nommées par ==le même nom==, et vues par le même regard. Quiconque a lu la scène de la source sait déjà, en arrivant au buisson, ce qui va suivre.
+C'est exactement ce qui avait été dit à la source. ==Le même mot, le même verbe de perception==, et l'un des deux termes est une **shifḥah** en fuite, l'autre tout un peuple. Le corpus ne hiérarchise pas : la courbure d'une femme sans statut et celle d'un peuple entier sous la corvée sont nommées par ==le même nom==, et vues par le même regard. Quiconque a lu la scène de la source sait déjà, en arrivant au buisson, ce qui va suivre.
 
 Voilà ce que le mot porte, et ce que « misère » ou « affliction » laissent tomber. ==Le **ʿoni** n'est pas un malheur qui arrive ; c'est un poids que quelqu'un a posé==, et le corpus tient qu'il est perçu — entendu à la source, vu au buisson — avant même qu'on l'ait crié.
 
 ## Formes
 
-ʿoni · ʿonyi · ʿonyekh · ʿonyenu · ʿonyam · beʿonyi · beʿonyo · baʿoni · meʿoni
+ʿoni · ʿonyi · ʿonyekh · ʿonyenu · ʿonyam · be-ʿonyi · be-ʿonyo · ba-ʿoni · me-ʿoni
 
 ## Source
 

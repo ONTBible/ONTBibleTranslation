@@ -23,15 +23,15 @@ Qadmoni dit donc ==celui de devant== — l'Oriental, et par la même syllabe l'A
 
 Elle traverse le corpus, et à chaque fois elle emporte les deux sens avec elle.
 
-Le Jardin est planté (*miqqedem* / מִקֶּדֶם) — à l'orient, ou depuis l'origine ; les deux lectures tiennent, et l'ONT ne les sépare pas. Les [[Keruvim]] sont postés à l'orient du Jardin, du côté d'où l'on regarde. Et quand [[Lot]] choisit le bassin du [[Yarden]], le texte dit qu'il part *miqqedem* — un déplacement vers l'orient qui est, dans ce récit, ==un éloignement fonctionnel==.
+Le Jardin est planté (*mi-qedem* / מִקֶּדֶם) — à l'orient, ou depuis l'origine ; les deux lectures tiennent, et l'ONT ne les sépare pas. Les **keruḇim** sont postés à l'orient du Jardin, du côté d'où l'on regarde. Et quand [[Lot]] choisit le bassin du [[Yarden]], le texte dit qu'il part *mi-qedem* — un déplacement vers l'orient qui est, dans ce récit, ==un éloignement fonctionnel==.
 
 C'est pourquoi un peuple nommé « ceux de devant » n'est pas seulement situé sur une carte. Le **Shem** le place ==du côté de l'origine==, dans la direction d'où l'on vient.
 
 ## Ce que le texte en dit, et pas davantage
 
-Une ligne. Ils sont le troisième nom de la liste des dix peuples que **YHWH** énumère à [[ʾAvram]] après la **berith** coupée entre les morceaux, entre le Qenizi et le [[Chitti]].
+Une ligne. Ils sont le troisième nom de la liste des dix peuples que **YHWH** énumère à [[ʾAḇram]] après la **berith** coupée entre les morceaux, entre le Qenizi et le [[Ḥitti]].
 
-Aucune ville ne leur est donnée, aucun territoire précisé, aucun acte. ==Ils n'apparaissent nulle part ailleurs dans tout le corpus== — ni dans la table des nations, ni dans les récits de conquête, ni chez les **neviʾim**. C'est le seul peuple de cette liste dont on ne saura jamais rien de plus.
+Aucune ville ne leur est donnée, aucun territoire précisé, aucun acte. ==Ils n'apparaissent nulle part ailleurs dans tout le corpus== — ni dans la table des nations, ni dans les récits de conquête, ni chez les **neḇiʾim**. C'est le seul peuple de cette liste dont on ne saura jamais rien de plus.
 
 Le silence est ici l'information, et il faut le laisser tel quel. Un nom qui ne dit que « ceux de l'orient » et qui ne revient jamais tient peut-être une population que le narrateur ne savait plus nommer autrement — ==un peuple d'avant, désigné par le fait même qu'il était là avant==. Le texte ne le dit pas ; il se contente de l'inscrire dans ce que la promesse recouvre.
 
@@ -41,11 +41,11 @@ Elle repose sur *Genèse* 15:19, unique mention, et sur la racine *qedem* telle 
 
 ## Voir aussi
 
-La racine ailleurs : le Jardin planté *miqqedem*, les [[Keruvim]] postés à l'orient, et [[Lot]] qui s'en va *miqqedem* vers le bassin du [[Yarden]].
+La racine ailleurs : le Jardin planté *mi-qedem*, les **keruḇim** postés à l'orient, et [[Lot]] qui s'en va *mi-qedem* vers le bassin du [[Yarden]].
 
-Les neuf autres de la liste : [[Qeni]], [[Chitti]], [[Perizi]], [[Refaim]], [[Emori]], [[Kenaʿani]], [[Girgashi]], [[Yevousi]], et le Qenizi.
+Les neuf autres de la liste : [[Qeni]], [[Ḥitti]], [[Perizzi]], **refaʾim**, [[ʾEmori]], [[Kenaʿani]], [[Girgashi]], [[Yeḇousi]], et le Qenizi.
 
-Les autres peuples que le corpus nomme sans les raconter : [[Chorim]], [[Zouzim]], [[ʾEmim]] — tous des peuples d'avant.
+Les autres peuples que le corpus nomme sans les raconter : [[Ḥorim]], [[Zouzim]], [[ʾEmim]] — tous des peuples d'avant.
 
 ## Source
 
@@ -54,7 +54,7 @@ Les autres peuples que le corpus nomme sans les raconter : [[Chorim]], [[Zouzim]
 ==Forme dérivée, et non attestée.== Le témoin n'écrit ce gentilé
 ==qu'à l'article== — `הַקַּדְמֹנִי` à *Bereshit 15:19* et partout ailleurs. La forme de
 dictionnaire est donc ==reconstruite==, non relevée, et la fiche le déclare
-plutôt que de le taire. Le précédent est celui de **chuqqah**, dont aucun
+plutôt que de le taire. Le précédent est celui de **ḥuqqah**, dont aucun
 verset ne porte la forme de base.
 
 ==Ce qui a été ôté, et selon quelle règle.== L'article hébreu redouble la

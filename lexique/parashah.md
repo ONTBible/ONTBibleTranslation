@@ -16,7 +16,7 @@ Retenez le geste, parce que tout est là. La division n'est pas ==posée sur== l
 
 Le mot vient de ==פרש==, ==parash== : ==rendre distinct==, séparer une chose d'une autre pour qu'on la voie. Le même verbe sert quand on ==expose== clairement une affaire, quand on ==tranche== un cas obscur. Une ==parashah== n'est donc pas un segment : c'est ==ce qui a été rendu distinct== parce que ça formait un tout.
 
-Et c'est pourquoi elle tombe où elle tombe. Le scribe n'a pas compté de lignes ni cherché un rythme régulier. Il a attendu ==qu'une chose soit accomplie==. Certaines ==parashiot== font quelques versets, d'autres plusieurs colonnes. L'irrégularité n'est pas un défaut de méthode — elle ==est== la méthode. Une division qui tomberait tous les trente versets ne dirait plus rien de ce qu'elle divise.
+Et c'est pourquoi elle tombe où elle tombe. Le scribe n'a pas compté de lignes ni cherché un rythme régulier. Il a attendu ==qu'une chose soit accomplie==. Certaines ==parashiyyot== font quelques versets, d'autres plusieurs colonnes. L'irrégularité n'est pas un défaut de méthode — elle ==est== la méthode. Une division qui tomberait tous les trente versets ne dirait plus rien de ce qu'elle divise.
 
 Ces blancs sont vieux. On les trouve dans les rouleaux de la mer Morte, recopiés siècle après siècle avec le même soin que les lettres. Un copiste qui déplaçait un blanc ==modifiait le texte==, et il le savait.
 
@@ -27,6 +27,10 @@ Ces découpes-là sont ==posées sur== le texte, ==par-dessus== les blancs ancie
 L'ONT écrit ses unités selon le premier principe et non le second. Une unité se ferme quand une fonction s'accomplit, exactement comme un blanc de scribe. C'est pourquoi la septième de *Bereshit* recouvre ce que Langton appelle les chapitres 7 et 8 : entre les deux, rien ne s'était achevé.
 
 Le renvoi classique reste affiché à côté, parce qu'il faut bien retrouver « Genèse 9 » quand on le cherche. Mais il est là comme une ==béquille==, pas comme une charpente.
+
+## Formes
+
+parashiyyot
 
 ## Source
 

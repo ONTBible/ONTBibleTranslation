@@ -18,14 +18,22 @@ Son nom flotte lui aussi : *Joauv*, *Joav*, *Jav* selon les manuscrits.
 
 Une seule chose, et elle est belle : ==c'est le seul moment du livre où l'on regarde l'arbre==.
 
-Avant d'être un dieu, [[Barisat]] était un pin debout — *enraciné sur la terre, grand et admirable, avec la **kavod** de ses branches et de ses fleurs*. Il ==avait== une **kavod** : celle d'un arbre, qui est réelle et qui est la sienne.
+Avant d'être un dieu, [[Barisat]] était un pin debout — *enraciné sur la terre, grand et admirable, avec la **kaḇod** de ses branches et de ses fleurs*. Il ==avait== une **kaḇod** : celle d'un arbre, qui est réelle et qui est la sienne.
 
 Puis on l'a abattu à la hache. Et la phrase qui suit est celle qu'il faut retenir : la hache ne l'a pas élevé au rang de dieu — ==elle l'a fait descendre du rang d'arbre==.
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur le chapitre VI du *Chazon Avraham*, dans un passage dont l'authenticité est douteuse et déclarée telle. Aucun **Shem** hébreu n'est proposé.
+Elle repose sur le chapitre VI du *Ḥazon Avraham*, dans un passage dont l'authenticité est douteuse et déclarée telle. Aucun **Shem** hébreu n'est proposé.
+
+## Source
+
+— · *(aucun témoin hébreu)*
+
+Le nom ne nous vient que du slavon d'église, par un grec perdu. ==Aucun numéro de Strong ne peut lui être attribué==, et aucune forme hébraïque absolue ne peut être donnée sans l'inventer.
+
+Et le passage par le grec a effacé ce qu'on voudrait savoir : cette langue ==n'a aucune pharyngale==, donc le het et le khaf y tombent sur un seul signe quand ils ne disparaissent pas. [[Zucheus]] porte le dépliage complet de cette chaîne.
 
 ## Voir aussi
 
-[[Zucheus]], l'or, avec qui il se tient. [[Barisat]], le pin qu'on abat. **kavod** — la seule fiche qui explique pourquoi un arbre en a une et pas une idole.
+[[Zucheus]], l'or, avec qui il se tient. [[Barisat]], le pin qu'on abat. **kaḇod** — la seule fiche qui explique pourquoi un arbre en a une et pas une idole.

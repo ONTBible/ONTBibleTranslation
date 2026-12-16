@@ -38,7 +38,7 @@ pas du soleil, parce qu'il ne mesure pas une rotation.
 Regardez les deux mots que la formule met bout à bout, et regardez d'où ils
 viennent.
 
-- *erev*, le soir, vient de *arav* — ==se mêler==. Le moment où les contours se
+- *ʿereḇ*, le soir, vient de *ʿaraḇ* — ==se mêler==. Le moment où les contours se
   confondent, où l'on ne distingue plus l'olivier du rocher.
 - *boqer*, le matin, vient de *baqar* — ==fendre, examiner==. La racine qu'on
   emploie pour inspecter un troupeau, bête par bête. Le moment où les choses
@@ -48,7 +48,7 @@ Donc : ==un *yom* va du mêlé vers le distinct==. Ce n'est pas un intervalle en
 deux levers de soleil, c'est ==un cycle de la distinction elle-même==, qui se
 perd et se refait.
 
-Et c'est exactement ce que le récit entier raconte : un *tohu vavohu* où rien
+Et c'est exactement ce que le récit entier raconte : un *tohu wa-ḇohu* où rien
 n'est séparé, puis une séparation après l'autre. ==Chaque *yom* refait en petit
 le geste qui fonde le récit.== Voilà pourquoi il pouvait commencer avant qu'il y
 ait un soleil : la Lumière n'est pas l'éclairage, c'est ==ce qui rend la
@@ -57,19 +57,19 @@ distinction possible==, et le *yom* en est le rythme.
 ## Le Jour Un
 
 Le premier ne porte pas d'ordinal. Les cinq suivants sont « deuxième »,
-« troisième » — celui-là est ==*yom ʾechad*==, avec le cardinal.
+« troisième » — celui-là est ==*yom ʾeḥad*==, avec le cardinal.
 
 La différence est celle qu'il y a entre *un* et *premier*. « Premier » situe dans
-une série et suppose qu'elle continue. ==**ʾechad** ne situe rien== : il pose
+une série et suppose qu'elle continue. ==**ʾeḥad** ne situe rien== : il pose
 l'unité ==qui fonde la série==. Le récit n'ouvre pas une liste, il pose ce à
 partir de quoi il y aura une liste.
 
 ## Quand le mot cesse de compter
 
-*Beyom* — ==« au jour de », « au jour où »== — n'enferme rien dans vingt-quatre
+*Be-yom* — ==« au jour de », « au jour où »== — n'enferme rien dans vingt-quatre
 heures. *Bereshit* 2 l'emploie pour couvrir ==tout l'ouvrage== : « au jour où
 **YHWH** **ʾElohim** fit la Terre et les Cieux », six *yom* rassemblés dans un
-seul *beyom*.
+seul *be-yom*.
 
 C'est une manière hébraïque de dire ==« lorsque »==. Le mot n'a pas changé de
 sens : il n'avait simplement jamais été ==une unité de compte==, et le voir
@@ -78,12 +78,12 @@ servir ainsi le montre mieux que tout.
 ## Ce sur quoi cette fiche repose
 
 *Bereshit* 1 en entier — la formule du soir et du matin, le Jour Un, les
-luminaires du quatrième jour —, *Bereshit* 2 pour *beyom*, et les §2.4 et §3.2
-de la référence, qui fixent la formule et les deux racines *arav* et *baqar*.
+luminaires du quatrième jour —, *Bereshit* 2 pour *be-yom*, et les §2.4 et §3.2
+de la référence, qui fixent la formule et les deux racines *ʿaraḇ* et *baqar*.
 
 ## Formes
 
-yom · beyom
+yom · be-yom
 
 ## Source
 

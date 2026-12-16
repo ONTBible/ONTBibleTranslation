@@ -46,7 +46,7 @@ parce que ==le lecteur doit savoir ce qu'il regarde==.
 
 ==Le mérisme.== Apparié à *min* — « depuis » —, il dit ==la totalité en nommant
 les deux bouts== (§4.5). Quand les **ʾanashim** de [[Sedom]] entourent la maison
-*minaʿar veʿad zaqen*, ==du jeune au vieillard==, la phrase ne décrit pas une
+*mi-naʿar we-ʿad-zaqen*, ==du jeune au vieillard==, la phrase ne décrit pas une
 foule d'âges variés : elle ferme le compte. ==Personne n'est resté dehors.== Le
 français fait le même geste avec « de… à… », et le lecteur doit seulement
 reconnaître qu'il s'agit d'une figure, non d'une observation.
@@ -67,7 +67,7 @@ pas besoin d'être remarquable pour être là.==
 
 ## Ce sur quoi cette fiche repose
 
-*Bereshit* 3 pour *ʿad-shuvekha*, *Bereshit* 8 et 9 pour les composés en
+*Bereshit* 3 pour *ʿad-shuḇekha*, *Bereshit* 8 et 9 pour les composés en
 **ʿolam**, *Bereshit* 19 pour le mérisme, et le témoin hébreu pour le relevé des
 trois lemmes.
 
@@ -78,7 +78,7 @@ sens tout autre. *sham*, autre petit mot qu'un homonyme guette.
 
 ## Formes
 
-ʿad · ad · ʿadei · ʿad hayom · ʿad-shuvekha · minaʿar veʿad zaqen
+ʿad · ʿad · ʿadei · ʿad ha-yom · ʿad-shuḇekha · mi-naʿar we-ʿad-zaqen
 
 ## Source
 

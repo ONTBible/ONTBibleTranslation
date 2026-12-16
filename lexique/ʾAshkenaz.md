@@ -12,19 +12,19 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 Un mot pour qui le lit aujourd'hui : ce **Shem** sera repris au Moyen Âge pour désigner les communautés juives d'Europe centrale et orientale. ==Cet emploi n'est pas celui du corpus==, et il ne faut pas le projeter ici. Dans *Bereshit* 10, il est un peuple de cavaliers, et rien d'autre.
 
-## Convoqué contre Bavel
+## Convoqué contre Baḇel
 
-Il revient dans les *Neviʾim* avec une fonction précise.
+Il revient dans les *Neḇiʾim* avec une fonction précise.
 
-*Jérémie* 51:27 le convoque ==avec [[ʾArarat]] et Mini contre [[Bavel]]==. Trois puissances du septentrion appelées à monter contre l'empire — et le prophète les nomme comme on nomme des instruments.
+*Jérémie* 51:27 le convoque ==avec [[ʾArarat]] et Mini contre [[Baḇel]]==. Trois puissances du septentrion appelées à monter contre l'empire — et le prophète les nomme comme on nomme des instruments.
 
-C'est le même motif que pour [[Madai]] : ==une lignée de [[Yafet]] exécute un **mishpat** prononcé depuis la lignée de [[Shem-fils-de-Noach]]==. Les peuples de la carte deviennent les mains d'un jugement qu'ils n'ont pas prononcé.
+C'est le même motif que pour [[Madai]] : ==une lignée de [[Yafet]] exécute un **mishpat** prononcé depuis la lignée de [[Shem-fils-de-Noaḥ]]==. Les peuples de la carte deviennent les mains d'un jugement qu'ils n'ont pas prononcé.
 
 ## Voir aussi
 
 Sa maison : [[Gomer]] son père, [[Yafet]] son grand-père ; ses frères [[Rifat]] et [[Togarmah]].
 
-Ceux avec qui il monte : [[ʾArarat]], contre [[Bavel]].
+Ceux avec qui il monte : [[ʾArarat]], contre [[Baḇel]].
 
 ## Source
 

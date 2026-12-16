@@ -90,7 +90,7 @@ la référence, qui pose le cosmos comme un édifice à degrés de proximité.
 
 ## Formes
 
-mayim · hamayim
+mayim · ha-mayim
 
 ## Source
 

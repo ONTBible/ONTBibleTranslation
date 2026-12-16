@@ -6,11 +6,11 @@
 
 ## Le Shem
 
-De *adah* (*ʿadah* / עָדָה) — parer, orner. ==La parure== : ce qu'on ajoute à une chose non pour la rendre utile, mais pour qu'elle se voie.
+De *ʿadah* (*ʿadah* / עָדָה) — parer, orner. ==La parure== : ce qu'on ajoute à une chose non pour la rendre utile, mais pour qu'elle se voie.
 
 ## Ce que les femmes de cette lignée reçoivent
 
-Elle est la première des deux **ʾishah** de [[Lamekh-fils-de-Metoushael]], et son nom demande qu'on regarde le chapitre entier.
+Elle est la première des deux **ʾishshah** de [[Lamekh-fils-de-Metoushael]], et son nom demande qu'on regarde le chapitre entier.
 
 Les hommes y reçoivent des **Shem** ==de fonction ou d'acte== : l'acquisition, l'inauguration, celui qui mène, celui qui coule, celui qui aiguise. Les femmes reçoivent des **Shem** ==de qualité perçue== : la parure pour elle, l'ombre pour [[Tsillah]], la douceur pour [[Naʿamah]].
 
@@ -20,7 +20,7 @@ Le texte ne le commente pas. Il le fait, régulièrement, et la règle de l'ONT 
 
 Et c'est là que le chapitre devient intéressant.
 
-Elle est mère de [[Yaval]], père de ceux qui habitent sous la tente avec les troupeaux, et de [[Youval]], père de tous ceux qui manient la lyre et la flûte.
+Elle est mère de [[Yaḇal]], père de ceux qui habitent sous la tente avec les troupeaux, et de [[Youḇal]], père de tous ceux qui manient la lyre et la flûte.
 
 La parure enfante ==l'habitation nomade et la musique== — deux façons de rendre le monde tenable, dont l'une est justement ce qu'on ajoute pour que la vie se voie. Le corpus ne tire pas ce fil ; il le pose.
 
@@ -28,7 +28,7 @@ C'est aussi devant elle, avec [[Tsillah]], que son **ʾish** chante le premier p
 
 ## Voir aussi
 
-Sa maison : [[Lamekh-fils-de-Metoushael]] son **ʾish**, [[Tsillah]] l'autre **ʾishah**, [[Yaval]] et [[Youval]] ses fils.
+Sa maison : [[Lamekh-fils-de-Metoushael]] son **ʾish**, [[Tsillah]] l'autre **ʾishshah**, [[Yaḇal]] et [[Youḇal]] ses fils.
 
 Ce que son **Shem** touche : celui de [[Tsillah]] et celui de [[Naʿamah]] — les trois femmes de cette lignée, nommées par ce qu'elles sont.
 

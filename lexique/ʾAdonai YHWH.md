@@ -30,13 +30,13 @@ Et voilà ce qu'il faut en retenir : ==aucun autre mot du corpus ne change de vo
 
 ## Pourquoi ce n'est pas un second Nom
 
-Les lexiques donnent `3069` à cette forme, quand le Nom porte `3068`. Deux numéros, et il serait tentant d'en conclure deux mots : c'est ce que l'ONT fait ailleurs, pour **deveq** contre **davaq**, ou pour les deux [[Moreh]].
+Les lexiques donnent `3069` à cette forme, quand le Nom porte `3068`. Deux numéros, et il serait tentant d'en conclure deux mots : c'est ce que l'ONT fait ailleurs, pour **deḇeq** contre **daḇaq**, ou pour les deux **Moreh**.
 
 Ici, non. ==Les consonnes sont les mêmes, quatre sur quatre.== Ce qui diffère est un appareil ajouté mille ans après la rédaction, et qui ne prétend pas noter le Nom — il note ==ce qu'il faut dire à sa place==.
 
 Le §2.5 ter le pose déjà : le numéro dit quel mot c'est, il ne dit pas ce qu'il veut dire. Il ne dit pas non plus qu'il y en a deux.
 
-## Là où [[ʾAvram]] l'emploie
+## Là où [[ʾAḇram]] l'emploie
 
 *Bereshit* 15, deux fois — au v.2 et au v.8, la même adresse à l'ouverture et au milieu.
 
@@ -52,10 +52,10 @@ Elle sera reprise : *Yehezqel* l'emploie plus de deux cents fois à lui seul, et
 
 ## Voir aussi
 
-**ʾAdonai**, le titre et ce qu'il vient du mot de tous les jours. **YHWH**, dont la fiche porte la mesure des vocalisations et des **Shemot** théophores. **YHWH Elohim**, l'autre composé du corpus, et le précédent dont celui-ci suit la forme.
+**ʾAdonai**, le titre et ce qu'il vient du mot de tous les jours. **YHWH**, dont la fiche porte la mesure des vocalisations et des **Shemot** théophores. **YHWH ʾElohim**, l'autre composé du corpus, et le précédent dont celui-ci suit la forme.
 
 ## Source
 
 136 + 3069 · אֲדֹנָי יְהוִה
 
-Deux mots, deux numéros, comme **YHWH Elohim** et **basar ʾechad** : c'est un composé, non un lemme.
+Deux mots, deux numéros, comme **YHWH ʾElohim** et **basar ʾeḥad** : c'est un composé, non un lemme.

@@ -18,7 +18,7 @@ Ce qui donne son poids au **mabbul** : ce ne sont pas des champs qui sont noyés
 
 ## Formes
 
-eretz · erets · haʾarets · haʾaretz · vaʾarets · baʾarets · eretz megureikhah · erets Kenaʿan · eretz chavilah · niflega haʾarets · vatishshachet haʾaretz
+ʾeretz · ʾerets · ha-ʾarets · ha-ʾaretz · wa-ʾarets · ba-ʾarets · ʾeretz megureikha · ʾerets Kenaʿan · ʾeretz ḥawilah · niflegah ha-ʾarets · wa-tishshaḥet ha-ʾaretz
 
 ## Source
 

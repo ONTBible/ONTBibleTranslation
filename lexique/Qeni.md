@@ -10,7 +10,7 @@ Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
 Une enclume qui se déplace.
 
-(*Qeni* / הַקֵּינִי) se rattache à *qin* (*qin* / קַיִן) — ==la lance, et celui qui la forge==. Le mot désigne l'objet de métal pointu et, par la main qui le fait, le métier : le forgeron.
+(*Qeni* / הַקֵּינִי) se rattache à *qayin* (*qayin* / קַיִן) — ==la lance, et celui qui la forge==. Le mot désigne l'objet de métal pointu et, par la main qui le fait, le métier : le forgeron.
 
 Il faut se représenter ce que cela veut dire dans ce monde-là. Le métal ne se travaille pas partout : il faut du minerai, du charbon, un souffle, et un savoir qui ne s'improvise pas. Les villages n'ont pas de forge. Alors la forge ==vient à eux== — un homme et sa famille, des outils sur une bête, qui s'installent trois jours au bord du campement, refont les pointes, ressoudent les lames, et repartent.
 
@@ -20,7 +20,7 @@ Et le **Shem** touche à celui de [[Qayin]] par les mêmes consonnes. Le corpus 
 
 ## Ce que le texte en fait
 
-Ils ouvrent la liste des dix peuples que **YHWH** énumère à [[ʾAvram]] après la **berith** coupée entre les morceaux — la seule fois où le corpus les nomme jusqu'ici.
+Ils ouvrent la liste des dix peuples que **YHWH** énumère à [[ʾAḇram]] après la **berith** coupée entre les morceaux — la seule fois où le corpus les nomme jusqu'ici.
 
 La place n'est pas indifférente. Cette liste dit l'étendue de ce qui est promis, et elle commence par ==le peuple le moins territorial de tous==. Un forgeron nomade ne tient pas un pays ; il traverse ceux des autres. Le premier nom de la promesse est celui de gens qui n'ont pas de terre à céder.
 
@@ -36,9 +36,9 @@ Tout leur poids est devant. *Shemot* fera d'un Qeni le beau-père de Mosheh — 
 
 Leur pays : [[Kenaʿan]] et [[Mitsrayim]] entre lesquels ils circulent, et [[Qadesh]] dans la même région sèche.
 
-Les neuf autres de la liste : [[Qadmoni]], [[Chitti]], [[Perizi]], [[Refaim]], [[Emori]], [[Kenaʿani]], [[Girgashi]], [[Yevousi]] — et le Qenizi, que le corpus nomme sans le gloser.
+Les neuf autres de la liste : [[Qadmoni]], [[Ḥitti]], [[Perizzi]], **refaʾim**, [[ʾEmori]], [[Kenaʿani]], [[Girgashi]], [[Yeḇousi]] — et le Qenizi, que le corpus nomme sans le gloser.
 
-Le son que le **Shem** partage : [[Qayin]], dont le corpus tire le nom d'un autre verbe, et dont la lignée donne au monde le bronze et le fer par [[Tuval-Qayin]].
+Le son que le **Shem** partage : [[Qayin]], dont le corpus tire le nom d'un autre verbe, et dont la lignée donne au monde le bronze et le fer par [[Tuḇal-Qayin]].
 
 ## Source
 

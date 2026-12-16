@@ -14,7 +14,7 @@ Reste à l'enfant à s'en débarrasser. Il les jette dans les eaux du ==Gur==, q
 
 ## Pourquoi cette insistance
 
-Parce que c'est un argument, et qu'il servira quelques versets plus loin. Quand [[ʾAvraham]] récapitule ce qu'il a vu, il compte : [[Merumath]] est tombé et n'a pas pu se relever ; les cinq autres n'ont pu ni se secourir ni faire de mal à l'âne qui les a brisés ; ==et leurs morceaux ne sont pas remontés du fleuve==.
+Parce que c'est un argument, et qu'il servira quelques versets plus loin. Quand [[ʾAḇraham]] récapitule ce qu'il a vu, il compte : [[Merumath]] est tombé et n'a pas pu se relever ; les cinq autres n'ont pu ni se secourir ni faire de mal à l'âne qui les a brisés ; ==et leurs morceaux ne sont pas remontés du fleuve==.
 
 Quatre constats de charge non tenue. ==Ce qu'on jette à l'eau ne remonte pas== est le dernier, et le fleuve n'est là que pour le rendre vérifiable.
 
@@ -26,7 +26,7 @@ Un copiste a donc reconnu le geste et l'a ramené vers la règle qu'il connaissa
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur le chapitre II du *Chazon Avraham* et sur l'apparat de ses deux éditions. Aucun **Shem** hébreu n'est proposé : la forme ne nous vient que du slavon, et le fleuve n'est identifié à aucun cours d'eau connu.
+Elle repose sur le chapitre II du *Ḥazon Avraham* et sur l'apparat de ses deux éditions. Aucun **Shem** hébreu n'est proposé : la forme ne nous vient que du slavon, et le fleuve n'est identifié à aucun cours d'eau connu.
 
 ## Voir aussi
 
