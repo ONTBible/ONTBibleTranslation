@@ -35,7 +35,7 @@ qu'on emploie pour abandonner. Il ne s'éloigne pas : ==il laisse==.
 Voici ce qu'il faut avoir en tête avant de relire *Genèse* 2:24, et ce n'est pas
 une subtilité : c'est l'usage ordinaire de la langue, partout ailleurs.
 
-Lavan reconnaît [[Yaʿaqov]], arrivé chez lui après un mois :
+Lavan reconnaît [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿaqov]], arrivé chez lui après un mois :
 
 > « *==tu es mon os et mon **basar**==* »
 >

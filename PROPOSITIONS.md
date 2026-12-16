@@ -977,7 +977,7 @@ nom, donc aucune clé ne change et rien n'est à rediriger.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (b20d66b)
 
 **Pourquoi.** La règle des deux Ḥanokh ne vivait que dans les fiches, et une
 consigne d'écriture l'a contredite le jour même. Décision de l'auteur, rappelée
@@ -989,4 +989,18 @@ et pour les numéros de Strong. Closes #238.
 **Ce que ça engage.** Rien chez les voisins tant qu'aucune fiche publique ne
 change de nom. Le patriarche Yaʿaqov, s'il prend un descripteur, en changera un
 — ce sera une PR à part, avec sa redirection.
+
+## #241 · Renommer Yaʿaqov et Yehoshuaʿ : une fiche par personne
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** La règle de #239 appliquée aux deux fiches publiques dont le nom
+a désormais d'autres porteurs dans le vault : `Yaʿaqov-fils-de-Yitsḥaq` et
+`Yehoshuaʿ-fils-de-Nun`. Dix liens publics recâblés, en gardant le nom affiché ;
+deux paires ajoutées à la table des renommages, deux repointées. Closes #240.
+
+**Ce que ça engage.** Le site redirige les deux anciennes adresses d'après la
+table. L'entrée du journal dit ce qui traverse.
 

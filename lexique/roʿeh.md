@@ -24,7 +24,7 @@ Plus loin, ce sont les **roʿim** d'[[ʾAvram]] et ceux de [[Lot]] qui se disput
 
 Le mot ne reste pas dans les champs. Au Proche-Orient ancien, ==un roi se disait le berger de son peuple== — Hammurabi s'en pare dans le prologue de son code —, et le corpus reprend le titre. Le **roʿeh** d'Israël, c'est celui qui le conduit : un **melekh**, un chef.
 
-Et **YHWH** le prend pour lui. [[Yaʿaqov]], au soir de sa vie, nomme ==**ʾElohim** qui a été mon berger depuis que j'existe== (*ha-ʾElohim ha-roʿeh ʾoti* / הָאֱלֹהִים הָרֹעֶה אֹתִי) — *Bereshit* 48:15. Et le psaume le dit en trois mots : *YHWH roʿi*, ==**YHWH** est mon berger== (*Tehilim* 23:1).
+Et **YHWH** le prend pour lui. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿaqov]], au soir de sa vie, nomme ==**ʾElohim** qui a été mon berger depuis que j'existe== (*ha-ʾElohim ha-roʿeh ʾoti* / הָאֱלֹהִים הָרֹעֶה אֹתִי) — *Bereshit* 48:15. Et le psaume le dit en trois mots : *YHWH roʿi*, ==**YHWH** est mon berger== (*Tehilim* 23:1).
 
 ## Le chapitre des mauvais bergers
 

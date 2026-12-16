@@ -28,7 +28,7 @@ Titre & **shem** — *Bereshit* (בְּרֵאשִׁית) : le premier mot du liv
 
 *Restitution.* *Bereshit* ne nomme pas son auteur, et rien de ce qu'il raconte ne se passe sous les yeux de [[Mosheh]] : tout y précède sa naissance. Le livre appartient pourtant à la Torah que le corpus entier rattache à lui — « *le livre de la Torah de Mosheh* », disent *Yehoshua* et *Nehemyah*.
 
-Ce rattachement est une ==autorité==, non une signature, et la Torah le laisse voir elle-même. *Devarim* raconte la mort et l'ensevelissement de Mosheh : on n'écrit pas sa propre mort. *Genèse* 12:6 note que « *le [[Kenaʿani]] était alors dans le pays* » — un regard qui sait que ce n'est plus le cas. Et les Sages le savaient bien avant nous : le Talmud attribue à [[Yehoshuaʿ]] les derniers versets de la Torah (*Bava Batra* 14b-15a).
+Ce rattachement est une ==autorité==, non une signature, et la Torah le laisse voir elle-même. *Devarim* raconte la mort et l'ensevelissement de Mosheh : on n'écrit pas sa propre mort. *Genèse* 12:6 note que « *le [[Kenaʿani]] était alors dans le pays* » — un regard qui sait que ce n'est plus le cas. Et les Sages le savaient bien avant nous : le Talmud attribue à [[Yehoshuaʿ-fils-de-Nun|Yehoshuaʿ]] les derniers versets de la Torah (*Bava Batra* 14b-15a).
 
 Le régime dit donc ==à qui appartient== ce qui est transmis, non quelle main a tenu le calame. Pour *Bereshit*, cela veut dire une chose précise : tout ce que le livre rapporte s'est passé avant Mosheh, et il le rend sous l'autorité de celui à qui **YHWH** parlait face à face.
 
@@ -76,7 +76,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 - *Genèse* 11:10 — Shem : dix générations jusqu'à [[ʾAvram]].
 - *Genèse* 11:27 — [[Teraḥ]] : le cycle d'[[ʾAvraham]].
 - *Genèse* 25:12 — [[Yishmaʿeʾl]].
-- *Genèse* 25:19 — [[Yitsḥaq]] : le cycle de [[Yaʿaqov]].
+- *Genèse* 25:19 — [[Yitsḥaq]] : le cycle de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿaqov]].
 - *Genèse* 36:1 et 36:9 — ʿEsav.
 - *Genèse* 37:2 — Yaʿaqov : le cycle de Yosef.
 
