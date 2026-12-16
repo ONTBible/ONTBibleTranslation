@@ -1,6 +1,6 @@
 # 11 décembre 2026, midi — l'atelier est servi depuis S3, et pousser n'est plus publier
 
-*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « 11 décembre 2026, midi — l'atelier est servi depuis S3, et pousser n'est plus publier », partie 1. Empreinte de la section : `3e545c9a3ddab45e`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `SYNCHRONISATION.md`, section « 11 décembre 2026, midi — l'atelier est servi depuis S3, et pousser n'est plus publier », partie 1. Empreinte de la section : `48094235f10c006e`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Ce qui traverse** : le backend sert chaque canal de l'atelier depuis un objet
 S3, et non plus depuis le seul zip de la Lambda. App #606, en production depuis
