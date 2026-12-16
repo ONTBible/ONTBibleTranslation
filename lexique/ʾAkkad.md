@@ -1,4 +1,4 @@
-# Akkad
+# ʾAkkad
 
 ## Prononciation
 

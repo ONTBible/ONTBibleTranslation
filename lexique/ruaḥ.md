@@ -18,7 +18,7 @@ Une traduction doit trancher à chaque occurrence, et chaque tranchage coupe deu
 
 Regarde ce que ça implique de la mort. Quand la ==ruaḥ== se retire, ce qui reste n'est pas un corps privé de son âme, au sens où l'âme serait partie ailleurs. C'est ce qui ==ne bouge plus== — le soufflet qui ne souffle plus. L'hébreu ne pense pas un dedans immatériel séparable d'un dehors matériel ; c'est une distribution grecque, et elle arrive mille ans après.
 
-Le corpus distingue soigneusement trois mots qu'on confond toujours. La **nefesh** est la vie concrète, celle qui a soif — et les bêtes en ont autant que l'homme. La **Neshamah** est le souffle reçu par contact direct, bouche contre narines, et l'adam seul le reçoit. La ==ruaḥ== est ce qui meut, chez l'homme comme dans le monde. Trois mots, trois opérations, aucun n'est « l'âme ».
+Le corpus distingue soigneusement trois mots qu'on confond toujours. La **nefesh** est la vie concrète, celle qui a soif — et les bêtes en ont autant que l'homme. La **Neshamah** est le souffle reçu par contact direct, bouche contre narines, et l'**ʾAdam** seul le reçoit. La ==ruaḥ== est ce qui meut, chez l'homme comme dans le monde. Trois mots, trois opérations, aucun n'est « l'âme ».
 
 Et c'est cette même ==Ruaḥ== qui, dans *Ésaïe* 11:2, repose sur le roi promis en portant six capacités — **ḥokhmah**, **binah**, **ʿetsah**, **geḇurah**, **daʿat**, **yirʾah**. Non pas six dons posés côte à côte : ce que fait ==la Ruaḥ ha-Qodesh== quand elle repose sur quelqu'un.
 

@@ -3,7 +3,7 @@
 
 ---
 
-## La charge d'Adam à Shet
+## La charge d'**ʾAdam** à Shet
 
 ¹ Et quand [[Ḥawwah]] eut achevé son témoignage, **ʾAdam** appela [[Shet]] auprès de lui *[[[Shet]] — de *shat* : poser, établir. Il est le fils ==posé à la place== de [[Heḇel]] (*Genèse* 4:25), et c'est par lui que la mémoire passera plutôt que par l'aîné. Le témoignage vient d'être fait devant tous les enfants ; la charge, elle, ==se donne à un seul==]*, ² et il dit : « Mon fils, tu as entendu ce que ta mère a dit ; garde-le, et ne le laisse pas tomber du milieu de tes frères *[==tomber== : la charge n'est pas de comprendre ni de commenter, mais ==de tenir quelque chose qui autrement choit==. La mémoire est traitée ici comme un objet qu'on porte à bout de bras, et qu'on peut lâcher]*.
 

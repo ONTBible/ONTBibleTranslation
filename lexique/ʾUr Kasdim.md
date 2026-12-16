@@ -34,7 +34,7 @@ Et ils n'y arrivent pas. Ils s'arrêtent à [[Ḥaran]] — la ville dont le **s
 
 Trois chapitres plus loin, la ville revient dans une phrase qui n'est pas une indication géographique.
 
-> « Je suis **YHWH** qui t'ai fait sortir d'Ur Kasdim. »
+> « *Je suis **YHWH** qui t'ai fait sortir d'ʾUr Kasdim.* »
 
 Regardez la forme. C'est ==la formule d'auto-présentation de l'alliance==, celle qui identifie **YHWH** par un acte accompli plutôt que par un attribut. Et l'acte retenu est une ==sortie==.
 

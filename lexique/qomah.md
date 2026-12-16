@@ -48,7 +48,7 @@ On oppose volontiers **qomah** à **goḇah**, en disant que l'une serait la hau
 
 ==Le témoin ne soutient pas ce partage==, et il vaut mieux le dire que le répéter.
 
-Golyat est un homme, et le texte écrit ==son **goḇah**== : six coudées et un empan. L'Emori d'*Amos* 2 est un peuple, et ==son **goḇah** était comme le **goḇah** des cèdres==. Le cèdre d'*Yehezqel* 31 et la vigne d'*Yehezqel* 19 portent ==les deux mots dans le même verset==. *Yeshayahu* 10 les met ==en parallèle poétique==, ce qui est la façon hébraïque de dire qu'ils se répondent. Et le porche du Temple, chez *Divrei Hayamim*, reçoit sa troisième mesure en **goḇah** là où le Mishkan la recevait en **qomah**.
+Golyat est un homme, et le texte écrit ==son **goḇah**== : six coudées et un empan. L'ʾEmori d'*Amos* 2 est un peuple, et ==son **goḇah** était comme le **goḇah** des cèdres==. Le cèdre d'*Yehezqel* 31 et la vigne d'*Yehezqel* 19 portent ==les deux mots dans le même verset==. *Yeshayahu* 10 les met ==en parallèle poétique==, ce qui est la façon hébraïque de dire qu'ils se répondent. Et le porche du Temple, chez *Divrei Hayamim*, reçoit sa troisième mesure en **goḇah** là où le Mishkan la recevait en **qomah**.
 
 Pis encore pour le partage : en *Shemuel* 16:7, ==l'un qualifie l'autre==. Le texte dit *geḇoah* ==de sa **qomah**== — l'adjectif de la première famille portant sur le nom de la seconde. Si un homme ne pouvait pas avoir de **goḇah**, la phrase serait impossible.
 

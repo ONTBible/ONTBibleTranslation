@@ -1,4 +1,4 @@
-# Admah
+# ʾAdmah
 
 ## Prononciation
 

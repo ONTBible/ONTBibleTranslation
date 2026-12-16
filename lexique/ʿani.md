@@ -28,7 +28,7 @@ Ce n'est pas une inattention qui se répète huit fois. C'est qu'==il n'y avait 
 
 Et le cas le plus parlant est celui d'un verset qu'on cite toujours du côté de la vertu : *mieux vaut être bas de **ruaḥ** avec les **ʿanawim** que partager le butin avec les hautains*. ==Ce verset-là est l'un des huit.== Ses consonnes écrivent *ʿaniyyim*, les courbés par la vie ; c'est la lecture qui dit *ʿanawim*. La phrase qu'on emploie pour opposer l'humilité à la pauvreté est écrite, dans le témoin, ==avec le mot de la pauvreté==.
 
-## Ce que le pluriel devient chez les neviʾim
+## Ce que le pluriel devient chez les **neḇiʾim**
 
 À partir de là, le mot cesse d'être une catégorie et devient ==un critère de **mishpat**==. Ce n'est plus le **ʿani** qu'on décrit, c'est ==ce qu'on lui fait== qui mesure un royaume.
 

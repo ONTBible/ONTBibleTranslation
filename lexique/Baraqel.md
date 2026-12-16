@@ -8,13 +8,13 @@ Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
 ## Le shem
 
-*Baraq* (*baraq* / בָּרָק) — ==l'éclair== — et *ʾel*. ==Éclair d'El==.
+*Baraq* (*baraq* / בָּרָק) — ==l'éclair== — et *ʾel*. ==Éclair d'**ʾEl**==.
 
 ## Ce que le corpus en fait
 
 Il est l'un des **ʿirin**, et ==le père de [[Mahaway]]==.
 
-Ce **shem** dit quelque chose de leur condition. Ces êtres portent ==des noms qui contiennent **ʾEl**== — l'éclair d'El, mon **shem** a vu — et ce sont eux qui franchissent le domaine.
+Ce **shem** dit quelque chose de leur condition. Ces êtres portent ==des noms qui contiennent **ʾEl**== — l'éclair d'**ʾEl**, mon **shem** a vu — et ce sont eux qui franchissent le domaine.
 
 On a déjà vu le motif dans la lignée de [[Qayin]], où [[Meḥouyaʾel]] et [[Metoushaʾel]] portent ==**ʾEl**== sans que la maison invoque. ==Porter le divin dans son nom et se tenir à son rang sont deux choses différentes.==
 

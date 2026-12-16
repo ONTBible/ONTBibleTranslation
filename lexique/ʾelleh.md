@@ -16,7 +16,7 @@ Traduire *ʾelleh* par « ceux-ci » n'est pas faux, et c'est pourtant passer à
 
 Relève les ==treize== endroits où *Bereshit* écrit *toledot*, les engendrements. Deux sont pris dans une liste et ne titrent rien ; ==les onze autres sont des en-têtes de section, et dix commencent par ce mot== :
 
-    ʾelleh toledot hashamayim   les Cieux et la Terre
+    ʾelleh toledot ha-shamayim   les Cieux et la Terre
     ʾelleh toledot Noaḥ        Noaḥ
     veʾelleh toledot benei Noaḥ  les fils de Noaḥ
     ʾelleh toledot Shem         Shem

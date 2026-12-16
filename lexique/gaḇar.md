@@ -10,7 +10,7 @@ Le *ḇ* est un ==bet sans dagesh== : le trait souscrit signale ==le son *v*==. 
 
 ## Quatre fois en un chapitre, et ce sont des eaux
 
-Le verbe entre dans le corpus au moment du **mabbul**, et il y entre en rafale. *Et les eaux l'emportèrent* (*wa-yigberu ha-mayim* / וַיִּגְבְּרוּ הַמַּיִם), *Genèse* 7:18. Puis : *et les eaux l'emportèrent extrêmement* (*we-ha-mayim gaḇru* / וְהַמַּיִם גָּבְרוּ), verset 19. Puis au verset 20, puis au verset 24, cent cinquante jours durant.
+Le verbe entre dans le corpus au moment du **mabbul**, et il y entre en rafale. *Et les eaux l'emportèrent* (*wa-yigberu ha-mayim* / וַיִּגְבְּרוּ הַמַּיִם), *Genèse* 7:18. Puis : « *et les eaux l'emportèrent extrêmement* » (*we-ha-mayim gaḇru* / וְהַמַּיִם גָּבְרוּ), verset 19. Puis au verset 20, puis au verset 24, cent cinquante jours durant.
 
 Sur les vingt-cinq emplois du témoin, ==cinq sont dans *Bereshit*, et quatre d'entre eux dans ce seul chapitre==. Aucun mot de la famille n'est aussi concentré.
 

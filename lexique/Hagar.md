@@ -30,11 +30,11 @@ Et elle s'enfuit.
 
 C'est là que le corpus fait quelque chose qu'il ne refait jamais.
 
-Le **malʾakh** de **YHWH** la trouve près d'une source du désert — première occurrence d'un **malʾakh** dans tout l'ONT. Pas auprès d'Avram, qui a la promesse. Pas auprès de [[Sarai]], qui a la maison. ==Auprès d'elle, qui n'a rien==.
+Le **malʾakh** de **YHWH** la trouve près d'une source du désert — première occurrence d'un **malʾakh** dans tout l'ONT. Pas auprès d'ʾAḇram, qui a la promesse. Pas auprès de [[Sarai]], qui a la maison. ==Auprès d'elle, qui n'a rien==.
 
 Il l'appelle par son statut — **shifḥah** de [[Sarai]] — et lui demande d'où elle vient et où elle va. Elle répond qu'elle fuit.
 
-Puis elle fait ce qu'aucun patriarche ne fait : elle ==donne un **Shem** à **YHWH**==. Elle l'appelle **ʾEl Roʾï**, ==l'El qui me voit==. C'est le seul nom divin de tout le corpus donné par un être humain, et il est donné par ==une servante étrangère, sans droits, dans un désert==.
+Puis elle fait ce qu'aucun patriarche ne fait : elle ==donne un **Shem** à **YHWH**==. Elle l'appelle **ʾEl Roʾï**, ==l'**ʾEl** qui me voit==. C'est le seul nom divin de tout le corpus donné par un être humain, et il est donné par ==une servante étrangère, sans droits, dans un désert==.
 
 Le texte l'enregistre sans commenter. La règle de l'ONT est de ne pas ajouter ce qu'il tait — mais on peut relever ce qu'il fait : ==il place l'acte de nomination le plus audacieux du corpus dans la bouche de la plus dépourvue==.
 

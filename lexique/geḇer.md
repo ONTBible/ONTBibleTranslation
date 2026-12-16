@@ -12,7 +12,7 @@ Les deux *e* se disent comme dans « mer ». Le *ḇ* est un ==bet sans dagesh==
 
 Une colonne sort d'un pays et le texte la chiffre : *environ six cent mille à pied* — et le mot dont il se sert pour ces hommes-là est celui de cette fiche, au pluriel — *sans compter les petits enfants* (*ragli ha-geḇarim leḇad mi-taf* / רַגְלִי הַגְּבָרִים לְבַד מִטָּף), *Exode* 12:37.
 
-Voilà le premier office du mot. ==Il compte.== Il ne dit pas « les êtres humains » — cela, c'est **ʾadam**, l'espèce. Il ne dit pas « les maris », « les compagnons », « ceux d'en face » — cela, c'est **ʾish**, qui dit toujours une relation. Il dit ==les hommes qui pèsent dans un compte==, ceux dont la présence change ce qu'un camp peut faire.
+Voilà le premier office du mot. ==Il compte.== Il ne dit pas « les êtres humains » — cela, c'est **ʾAdam**, l'espèce. Il ne dit pas « les maris », « les compagnons », « ceux d'en face » — cela, c'est **ʾish**, qui dit toujours une relation. Il dit ==les hommes qui pèsent dans un compte==, ceux dont la présence change ce qu'un camp peut faire.
 
 Le corpus le montre encore mieux quand il cherche un coupable. On approche par tribus, puis par clans, puis par maisons, et enfin — dernière division, celle où il n'y a plus rien à subdiviser — *homme par homme*, et c'est encore ce mot (*la-geḇarim* / לַגְּבָרִים), *Josué* 7:14. ==Le **geḇer** est l'unité qui ne se partage plus.==
 
@@ -20,7 +20,7 @@ Le corpus le montre encore mieux quand il cherche un coupable. On approche par t
 
 L'hébreu en a donc trois, et ils ne se remplacent pas.
 
-**ʾadam** dit ==l'espèce==, et il vient de l'**ʾadamah**, le sol dont elle est tirée. **ʾish** dit ==la relation== : il y a toujours quelqu'un en face, une **ʾishshah**, un frère, un compagnon. **geḇer** dit ==celui qui prévaut== — c'est la racine de **gaḇar**, l'emporter, et donc celle de **gibbor** et de **geḇurah**.
+**ʾAdam** dit ==l'espèce==, et il vient de l'**ʾadamah**, le sol dont elle est tirée. **ʾish** dit ==la relation== : il y a toujours quelqu'un en face, une **ʾishshah**, un frère, un compagnon. **geḇer** dit ==celui qui prévaut== — c'est la racine de **gaḇar**, l'emporter, et donc celle de **gibbor** et de **geḇurah**.
 
 Un mot n'existe que s'il y a une distinction à tenir, et celle-ci se touche du doigt : on ne dénombre pas une espèce, et on ne dénombre pas une relation. ==On dénombre des forces.==
 
@@ -40,7 +40,7 @@ Et quand la voix du tourbillon lui répond, elle emploie ce mot-là : *ceins don
 
 Deux versets voisins le prouvent, écrits par la même main et bâtis pareil.
 
-*Maudit le **geḇer** qui se confie en l'**ʾadam*** (*ʾarur ha-geḇer* / אָרוּר הַגֶּבֶר), *Jérémie* 17:5. Cinq lignes plus bas : *doté le **geḇer** qui se confie en **YHWH*** (*barukh ha-geḇer* / בָּרוּךְ הַגֶּבֶר), *Jérémie* 17:7.
+*Maudit le **geḇer** qui se confie en l'**ʾAdam*** (*ʾarur ha-geḇer* / אָרוּר הַגֶּבֶר), *Jérémie* 17:5. Cinq lignes plus bas : *doté le **geḇer** qui se confie en **YHWH*** (*barukh ha-geḇer* / בָּרוּךְ הַגֶּבֶר), *Jérémie* 17:7.
 
 Même mot, deux issues opposées. ==La force de celui qu'on nomme n'est pas en cause== ; ce qui décide est l'objet de son appui. Le mot dit ce que l'homme pèse, jamais ce qu'il vaut.
 

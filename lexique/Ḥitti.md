@@ -38,7 +38,7 @@ Rien de cela n'est écrit dans l'ONT. Quand *Bereshit* 23 le sera, cette fiche d
 
 Sa maison : [[Ḥet]] son père, [[Kenaʿan]] son grand-père, [[Ḥam]] au-dessus — et ses frères kenaʿani, [[Tsidon]], [[ʾEmori]], [[Girgashi]], [[Yeḇousi]], [[Ḥiwwi]].
 
-Les neuf autres de la liste : [[Qeni]], [[Qadmoni]], [[Perizzi]], **refaʾim**, [[ʾEmori]], [[Kenaʿani]], [[Girgashi]], [[Yeḇousi]], et le Qenizi.
+Les neuf autres de la liste : [[Qeni]], [[Qadmoni]], [[Perizzi]], **refaʾim**, [[ʾEmori]], [[Kenaʿani]], [[Girgashi]], [[Yeḇousi]], et le Qenizzi.
 
 Le lieu où on les rencontrera : [[Ḥeḇron]], premier ancrage durable d'[[ʾAḇraham]] dans le pays.
 

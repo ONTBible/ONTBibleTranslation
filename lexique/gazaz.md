@@ -32,11 +32,11 @@ Et le mot revient là où l'on ne l'attend pas : *Yeshayahu* 53 montre une brebi
 
 Le corpus ne raconte jamais une tonte comme un travail. Il la raconte comme ==un rassemblement==.
 
-On y monte de loin. Yehudah quitte sa maison et monte vers ses tondeurs avec son ami d'Adoullam. Lavan s'en va tondre son troupeau, et l'absence dure. Naval fait tondre ses trois mille brebis au Karmel, et le soir il y a chez lui ==un festin comme un festin de roi==. Avshalom réunit ses tondeurs à Baʿal-Chatsor et fait inviter ==tous les fils du roi==.
+On y monte de loin. Yehudah quitte sa maison et monte vers ses tondeurs avec son ami d'Adoullam. Laḇan s'en va tondre son troupeau, et l'absence dure. Naval fait tondre ses trois mille brebis au Karmel, et le soir il y a chez lui ==un festin comme un festin de roi==. Avshalom réunit ses tondeurs à Baʿal-Chatsor et fait inviter ==tous les fils du roi==.
 
 La raison est simple, et elle tient à ce qu'on vient de voir. La tonte est le jour où ==le troupeau rend sans qu'on ait à le tuer==. C'est du gain pur : la richesse arrive, et le capital reste debout dans l'enclos. On mange, on boit, on est riche d'un coup et sans perte.
 
-Il faut pourtant noter ce que le corpus place à chaque fois dans ces journées-là, car il ne s'en cache pas. Pendant que Lavan tond, Rachel emporte les teraphim de son père. Tamar guette Yehudah sur la route de la tonte. Les hommes de David sont éconduits à la tonte de Naval, et Naval meurt. Amnon est tué au festin de la tonte d'Avshalom.
+Il faut pourtant noter ce que le corpus place à chaque fois dans ces journées-là, car il ne s'en cache pas. Pendant que Laḇan tond, Rachel emporte les teraphim de son père. Tamar guette Yehudah sur la route de la tonte. Les hommes de David sont éconduits à la tonte de Naval, et Naval meurt. Amnon est tué au festin de la tonte d'Avshalom.
 
 Quatre tontes racontées, ==quatre fois quelqu'un prend quelque chose==. Le jour où l'on a la garde baissée et le vin haut est le jour où l'on se fait prendre. Le corpus le montre sans le commenter, et le §4.9 demande de le laisser ainsi.
 

@@ -1,4 +1,4 @@
-# Eden
+# ʿEden
 
 ## Prononciation
 
@@ -16,9 +16,9 @@ Le corpus le nomme ici ==comme une mesure==.
 
 Quand [[Lot]] lève les yeux sur la plaine du [[Yarden]], le texte dit qu'elle est bien arrosée ==comme le jardin de **YHWH**==, ==comme le pays de [[Mitsrayim]]== — et il précise : *avant que **YHWH** ne détruise [[Sedom]] et [[ʿAmorah]]*.
 
-Trois choses dans une phrase. La plaine ressemble à Eden. Elle ressemble aussi à [[Mitsrayim]], le pays d'où l'on remonte. Et ==le narrateur annonce déjà sa destruction==.
+Trois choses dans une phrase. La plaine ressemble à ʿEden. Elle ressemble aussi à [[Mitsrayim]], le pays d'où l'on remonte. Et ==le narrateur annonce déjà sa destruction==.
 
-Eden sert donc ici ==de terme de comparaison pour ce qui va être détruit==. Le lecteur qui connaît la suite entend l'ironie ; celui qui la découvre voit seulement que c'est beau.
+ʿEden sert donc ici ==de terme de comparaison pour ce qui va être détruit==. Le lecteur qui connaît la suite entend l'ironie ; celui qui la découvre voit seulement que c'est beau.
 
 C'est la manière du corpus quand il tient quelque chose de lourd : ==il le dit dans une incise==.
 

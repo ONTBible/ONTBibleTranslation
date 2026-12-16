@@ -50,7 +50,7 @@ Le corpus écrit, en *Bereshit* 19 : [[ʾAḇraham]] retourne ==vers le lieu où
 s'était tenu devant la face de **YHWH**==. L'hébreu de cette phrase dit,
 littéralement :
 
-    el ha-maqom asher ʿamad sham
+    ʾel-ha-maqom ʾasher-ʿamad sham
     vers le lieu que il s'était tenu là
 
 ==Le « là » n'est pas une lourdeur.== Il est nécessaire. Le relatif hébreu
@@ -70,7 +70,7 @@ même terminaison qui fait *Mitsraymah*, « vers Mitsrayim » : une lettre qui
 n'appartient pas au mot et qui marque un mouvement (§2.9).
 
 Le corpus l'emploie une fois, et la scène est sèche. Les rois vaincus de
-[[Sedom]] et d'Amorah s'enfuient — *vayipelu shammah*, ==ils y tombèrent==, dans
+[[Sedom]] et d'ʿAmorah s'enfuient — *vayipelu shammah*, ==ils y tombèrent==, dans
 les puits de bitume de leur propre vallée.
 
 ## Ce sur quoi cette fiche repose

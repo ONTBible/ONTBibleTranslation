@@ -36,7 +36,7 @@ la chose sur les épaules.
 sienne, qu'il fait tenir debout, à lui de bout en bout. Puis la phrase se
 retourne :
 
-> *we-ʾattah ʾet beriti tishmor* — ==et toi==, tu garderas ma **Berith**.
+> « *we-ʾattah ʾet beriti tishmor* » — « *==et toi==, tu garderas ma **Berith**.* »
 
 Le verbe seul aurait suffi. Le pronom fait basculer le poids : après quatre
 versets où **ʾElohim** est le sujet de tout, ==l'homme est nommé==.
@@ -44,8 +44,8 @@ versets où **ʾElohim** est le sujet de tout, ==l'homme est nommé==.
 *Bereshit* 6, même geste. Le plan de l'arche (*teḇah*) vient d'être donné en détail
 — dimensions, étages, poix. Et la parole se referme sur :
 
-> *we-ʾattah qaḥ lekha mi-kol maʾakhal* — ==et toi==, prends-toi de toute
-> nourriture.
+> « *we-ʾattah qaḥ lekha mi-kol maʾakhal* » — « *==et toi==, prends-toi de toute
+> nourriture.* »
 
 L'ouvrage était décrit ; le pronom le remet dans des mains.
 
@@ -58,7 +58,7 @@ ne peut pas porter la suite : sa terminaison dit « tu », et l'on ne coordonne
 pas des gens à une terminaison. ==Il faut d'abord dire le « tu » à voix
 haute.==
 
-> *u-ḇaʾta ʾel ha-teḇah, ʾattah u-ḇanekha we-ʾishtekha u-neshei ḇanekha*
+> « *u-ḇaʾta ʾel ha-teḇah, ʾattah u-ḇanekha we-ʾishtekha u-neshei ḇanekha* »
 
 Le corpus fait cela trois fois, aux trois moments où [[Noaḥ]] est compté avec
 les siens — pour entrer, pour être appelé, pour sortir. ==Le pronom y est la
@@ -90,7 +90,7 @@ Le plus court des emplois est aussi le plus grand.
 parler avec un **malʾakh** **YHWH**. Et elle fait alors une chose que personne
 d'autre ne fait dans le corpus écrit — elle ==nomme== celui qui lui a parlé :
 
-> *ʾattah ʾEl Roʾï* — ==toi, **ʾEl Roʾï**==
+> « *ʾattah ʾEl Roʾï* » — « *==toi, **ʾEl Roʾï**==* »
 
 Deux mots. Pas de verbe, pas de formule, pas de préambule. ==Un pronom tendu
 vers quelqu'un, et un nom posé dessus.==

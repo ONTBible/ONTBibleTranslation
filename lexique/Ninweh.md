@@ -10,7 +10,7 @@ La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » 
 
 ## Le shem
 
-(*Ninweh* / נִינְוֵה) — la grande ville d'Assur, sur le Tigre. Le corpus la fait fonder par [[Nimrod]], qui ==sort de [[Shinʿar]] vers Assur== pour la bâtir.
+(*Ninweh* / נִינְוֵה) — la grande ville d'ʾAssur, sur le Tigre. Le corpus la fait fonder par [[Nimrod]], qui ==sort de [[Shinʿar]] vers ʾAssur== pour la bâtir.
 
 ## La ville qu'on ne veut pas sauver
 
@@ -32,7 +32,7 @@ Et c'est cette ville-là que **YHWH** envoie un **naḇiʾ** avertir, et c'est e
 
 ## Voir aussi
 
-Qui la fonde : [[Nimrod]], sorti de [[Shinʿar]] vers Assur.
+Qui la fonde : [[Nimrod]], sorti de [[Shinʿar]] vers ʾAssur.
 
 Sa sœur en fondation : [[Baḇel]] — les deux capitales qui broieront Israël.
 

@@ -1,4 +1,4 @@
-# akhal
+# ʾakhal
 
 ## Prononciation
 
@@ -18,7 +18,7 @@ Compte-les. Sur les vingt-six emplois de ce verbe dans *Genèse* 1-19, ==vingt e
 
 Et regarde ce que ces dix-sept portent. ==Tout ce qui se passe dans le Jardin se dit avec ce verbe, et avec lui seul :==
 
-    la permission        ʾakhol tokhel — manger, tu mangeras
+    la permission        ʾakhol toʾkhel — manger, tu mangeras
     l'interdit           tu n'en mangeras pas
     la question          est-ce que vous ne mangerez de rien ?
     la réponse           nous mangeons du fruit des arbres

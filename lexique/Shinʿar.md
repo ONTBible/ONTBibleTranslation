@@ -12,7 +12,7 @@ La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » 
 
 ## Le shem
 
-(*Shinʿar* / שִׁנְעָר) est le nom hébreu de ==la plaine de Mésopotamie méridionale== — le pays des grands fleuves, celui de Sumer et d'Akkad, plus tard celui de Baḇel.
+(*Shinʿar* / שִׁנְעָר) est le nom hébreu de ==la plaine de Mésopotamie méridionale== — le pays des grands fleuves, celui de Sumer et d'ʾAkkad, plus tard celui de Baḇel.
 
 L'étymologie n'est pas assurée, et le corpus ne la propose pas. Ce qu'il donne est ==une position dans le monde== : la plaine, au midi des montagnes d'[[ʾArarat]].
 

@@ -14,7 +14,7 @@ De *push* (*push* / פּוּשׁ) — ==se répandre, jaillir en abondance==.
 
 ## Ce que le corpus en fait
 
-C'est ==le premier des quatre fleuves== qui sortent d'Eden et se divisent.
+C'est ==le premier des quatre fleuves== qui sortent d'ʿEden et se divisent.
 
 Il entoure ==le pays de [[Ḥawilah]]==, et le texte prend soin de dire ce qui s'y trouve : ==l'or, et l'or de ce pays est bon==, avec le bdellium et la pierre de shoham.
 

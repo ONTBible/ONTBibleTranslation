@@ -64,7 +64,7 @@ Le dernier resserrement est une famille, et le livre se ferme hors du pays : Yos
 
 ## Vue d'ensemble
 
-*Le livre se découpe lui-même.* Une formule y revient onze fois : *ʾelleh toledot* (אֵלֶּה תּוֹלְדוֹת), « voici les engendrements de… » — une fois *zeh sefer toledot*, « voici le livre des engendrements ». Le mot ne dit pas une liste de noms mais ==ce qui est sorti de== : il s'applique d'abord aux **shamayim** et à l'**ʾeretz**, ce qui interdit d'y voir une simple généalogie.
+*Le livre se découpe lui-même.* Une formule y revient onze fois : « *ʾelleh toledot* » (אֵלֶּה תּוֹלְדוֹת), « *voici les engendrements de…* » — une fois *zeh sefer toledot*, « voici le livre des engendrements ». Le mot ne dit pas une liste de noms mais ==ce qui est sorti de== : il s'applique d'abord aux **shamayim** et à l'**ʾeretz**, ce qui interdit d'y voir une simple généalogie.
 
 Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav en reçoit deux :
 
@@ -100,7 +100,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 
 ## Ce que le corpus relève de ce livre
 
-*Aucun livre n'est autant relevé.* *Bereshit* contracte : six versets pour [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], quatre pour les **nefilim**, un silence sur la jeunesse d'ʾAvram. Le corpus de l'ONT relève ces contractions, et c'est le geste même de la Kenesset : l'amplification n'ajoute pas, elle rend audible ce que le texte avait contracté.
+*Aucun livre n'est autant relevé.* *Bereshit* contracte : six versets pour [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], quatre pour les **nefilim**, un silence sur la jeunesse d'ʾAḇram. Le corpus de l'ONT relève ces contractions, et c'est le geste même de la Kenesset : l'amplification n'ajoute pas, elle rend audible ce que le texte avait contracté.
 
 - *Yovelim* (n° 06) le récrit d'un bout à l'autre, comme une Torah dictée au Sinaï par un **malʾakh** — et c'est lui qui nomme le Jardin le Saint des Saints.
 - *Toledot Adam ve-Chavah* (n° 36) suit l'**ʾAdam** et Chavah hors du Jardin, jusqu'à leur mort.
@@ -143,7 +143,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 - *Bereshit* 18 · *Genèse* 18 — les trois **ʾish** ; le **mishpat** de [[Sedom]].
 - *Bereshit* 19 · *Genèse* 19 — [[Sedom]] et [[ʿAmorah]] ; Lot.
 
-*À venir* — *Genèse* 20 à 50 : la fin du cycle d'ʾAvraham, les engendrements de Yishmaʿeʾl et de Yitsḥaq, le cycle de Yaʿaqoḇ, ʿEsav, et le cycle de Yosef.
+*À venir* — *Genèse* 20 à 50 : la fin du cycle d'ʾAḇraham, les engendrements de Yishmaʿeʾl et de Yitsḥaq, le cycle de Yaʿaqoḇ, ʿEsav, et le cycle de Yosef.
 
 ## Repères
 

@@ -28,7 +28,7 @@ Dater ce livre « de l'époque de Mani » parce que ses versions les plus compl�
 
 ## Régime d'auteur
 
-*Restitution* (voir standard §A). Ce livre n'a *aucun auteur nommé*. Il appartient au courant *hénochien* : il présuppose le récit des **ʿirin** de 1 *==Ḥanokh==* 6-16 et le déploie. Comme pour toute la littérature de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], le nom marque la *provenance et l'autorité* d'une vérité — le savoir du scribe céleste qui « marche avec **ʾElohim** » (*Genèse* 5:24) —, non un scribe physique. Ce n'est pas une fraude : c'est déclarer que cette vérité appartient au courant de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], témoin des choses cachées.
+*Restitution* (voir standard §A). Ce livre n'a *aucun auteur nommé*. Il appartient au courant *hénochien* : il présuppose le récit des **ʿirin** de 1 *==Ḥanokh==* 6-16 et le déploie. Comme pour toute la littérature de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], le nom marque la *provenance et l'autorité* d'une vérité — le savoir du scribe céleste qui « *marche avec **ʾElohim*** » (*Genèse* 5:24) —, non un scribe physique. Ce n'est pas une fraude : c'est déclarer que cette vérité appartient au courant de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], témoin des choses cachées.
 
 ## But
 
@@ -88,7 +88,7 @@ De même, les esprits sans repos issus des **gibbarayaʾ** (1 *==Ḥanokh==* 15-
 - **gibbarayaʾ** (*gibbarayaʾ* / גבריא) — *intraduisible* (CLAUDE.md §2.5) : araméen, les puissants, les démesurés — forme araméenne des **gibborim** de *Genèse* 6:4. Jamais « géants ».
 - **mabbul** (*mabbul* / מַבּוּל) — *intraduisible* (déjà posé, *Bereshit* 8) : le déluge noachique comme dé-création temporaire, non simple inondation.
 - *Vocabulaire araméen technique* — *razin* (secrets), *ḥelmin* (songes), *peshar* (déchiffrement), *din* (décret), *ḥabalaʾ* (dommage), *qebalah* (plainte judiciaire), *kenishtaʾ* (assemblée) : *traduits* dans le corps, l'araméen persistant en niveau 3 comme repère critique. Ils ne sont *pas* promus intraduisibles — aucun terme chargé neuf n'est introduit au corpus par ce livre.
-- Noms des **ʿirin** : [[Shemiḥazah]] (« mon **shem** a vu »), [[ʿAzaʾzel]], [[Baraqel]] (« éclair d'El »). Noms des **gibbarayaʾ** : [[ʾOhyah]], [[Hahyah]]/[[Ahyah]] (vocalisation laissée ouverte), [[Mahaway]], [[Gilgamesh]] et [[Ḥobabish]] (reclassés sous jugement). [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] le scribe ; [[Rafaʾel]] (« **ʾEl** guérit »), **malʾakh** du décret et de la restauration ; [[Noaḥ]], la racine gardée. Tous sans gras, niveau 3 + glose à la première occurrence.
+- Noms des **ʿirin** : [[Shemiḥazah]] (« mon **shem** a vu »), [[ʿAzaʾzel]], [[Baraqel]] (« éclair d'**ʾEl** »). Noms des **gibbarayaʾ** : [[ʾOhyah]], [[Hahyah]]/[[Ahyah]] (vocalisation laissée ouverte), [[Mahaway]], [[Gilgamesh]] et [[Ḥobabish]] (reclassés sous jugement). [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] le scribe ; [[Rafaʾel]] (« **ʾEl** guérit »), **malʾakh** du décret et de la restauration ; [[Noaḥ]], la racine gardée. Tous sans gras, niveau 3 + glose à la première occurrence.
 - *Fondations parallèles* : *Bereshit* 1 (création par distinctions), *Genèse* 6:1-4 (le noyau bref des **ʿirin** et des **gibborim**), *Bereshit* 6-9 (corruption, **mabbul**, re-création) ; le cycle de 1 *==Ḥanokh==* 6-16.
 
 ## Relecture interne du récit

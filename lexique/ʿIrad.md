@@ -1,4 +1,4 @@
-# Irad
+# ʿIrad
 
 ## Prononciation
 

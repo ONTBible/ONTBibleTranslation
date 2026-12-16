@@ -42,7 +42,7 @@ Ce qu'on peut dire sans inventer : il est le premier être humain dont le **shem
 
 ## Voir aussi
 
-Le même **shem**, porté par un autre : [[Ḥanokh-qui-marche-avec-ʾElohim]] — sept générations après l'**ʾadam** dans l'autre lignée, celui qui ne meurt pas. Le corpus le note lui-même : deux ==Ḥanokh== dans les deux lignées, et *l'humanité reste une, même divisée*.
+Le même **shem**, porté par un autre : [[Ḥanokh-qui-marche-avec-ʾElohim]] — sept générations après l'**ʾAdam** dans l'autre lignée, celui qui ne meurt pas. Le corpus le note lui-même : deux ==Ḥanokh== dans les deux lignées, et *l'humanité reste une, même divisée*.
 
 Son père et sa maison : [[Qayin]], [[Nod]], [[ʿIrad]].
 

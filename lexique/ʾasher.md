@@ -35,10 +35,10 @@ Par un ==petit mot laissé à l'intérieur de la proposition==, qui reprend le
 nom. Les grammairiens l'appellent le pronom de rappel. Regardez-le travailler
 dans trois versets du corpus.
 
-    ʿets peri ʿoseh peri le-mino ʾasher zarʿo vo
+    ʿets peri ʿoseh peri le-mino ʾasher zarʿo ḇo
     un arbre à fruit portant fruit selon son *min*, ʾasher sa semence est EN LUI
 
-    ʾeretz ha-Ḥawilah ʾasher sham ha-zahav
+    ʾeretz ha-Ḥawilah ʾasher sham ha-zahaḇ
     le pays de Ḥawilah, ʾasher LÀ est l'or
 
     ha-maqom ʾasher ʾattah sham
@@ -75,7 +75,7 @@ d'**ʾElohim** venaient vers les filles de l'humain ». Ici *ʾasher* ne relie p
 
 ==Et le témoin sépare ce que la langue avait soudé.== L'hébreu forme des
 conjonctions en collant une préposition devant : *kaʾasher* (כַּאֲשֶׁר),
-« comme, lorsque », que le corpus emploie huit fois — *wayehi kaʾasher hiqriv
+« comme, lorsque », que le corpus emploie huit fois — *wa-yehi kaʾasher hiqriv
 lavoʾ Mitsraymah*, « et il advint, lorsqu'il approcha d'entrer vers
 [[Mitsrayim]] ».
 

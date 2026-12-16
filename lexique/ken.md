@@ -20,7 +20,7 @@ Il regarde ==en arrière==, vers ce qui vient d'être dit, et déclare que la ch
 
 *Bereshit* 1 le place ==six fois==, toujours au même endroit : après que **ʾElohim** a formulé, et avant que le jour se compte.
 
-> *wayehi ==khen==*
+> « *wa-yehi ==khen==* »
 
 Le corpus l'écrit ici *khen*, sans dagesh, parce que le mot précédent finit par une voyelle et que le kaf s'amollit à son contact. ==C'est le même mot que *ken*== — la graphie change, pas le vocabulaire.
 

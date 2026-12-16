@@ -1,4 +1,4 @@
-# Adah
+# ʿAdah
 
 ## Prononciation
 

@@ -10,7 +10,7 @@ Le *w* final est un ==vav== consonne, et il s'entend nettement : les lèvres s'a
 
 Une tente au milieu d'un camp, dans un désert. Deux personnes y parlent d'un troisième, et elles parlent assez haut pour qu'on les entende : *est-ce seulement par lui que **YHWH** a parlé ? N'a-t-il pas parlé par nous aussi ?* Ce sont son frère et sa sœur. L'homme visé est là. Il ne répond rien.
 
-C'est à ce moment précis, entre l'accusation et ce qui va suivre, que le narrateur glisse une phrase qui n'appartient à personne dans la scène — ni au reproche, ni à la défense : *wehaʾish [[Mosheh]] ʿanayw meʾod, mikol haʾadam ʾasher ʿal penei haʾadamah* — ==et l'**ʾish** [[Mosheh]] était **ʿanaw** beaucoup, plus que tout l'**ʾadam** sur la face du sol==.
+C'est à ce moment précis, entre l'accusation et ce qui va suivre, que le narrateur glisse une phrase qui n'appartient à personne dans la scène — ni au reproche, ni à la défense : *we-ha-ʾish [[Mosheh]] ʿanayw meʾod, mi-kol ha-ʾadam ʾasher ʿal penei ha-ʾadamah* — ==et l'**ʾish** [[Mosheh]] était **ʿanaw** beaucoup, plus que tout l'**ʾAdam** sur la face du sol==.
 
 ==C'est le premier emploi du mot dans la Torah, et il n'y en aura pas d'autre.== Le corpus ne l'emploie que vingt fois en tout, et il attend ce moment-là pour le poser.
 

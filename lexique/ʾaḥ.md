@@ -79,7 +79,7 @@ Il lui rappelle ce qu'ils se doivent.
 Le sol vient de boire le sang. **YHWH** demande à [[Qayin]] où est [[Heḇel]]
 ==ton frère== — et [[Qayin]] répond en reprenant le mot :
 
-> Je ne sais pas. Suis-je le gardien de mon frère (*ʾaḥi* / אֲחִי) ?
+> « *Je ne sais pas. Suis-je le gardien de mon frère* (*ʾaḥi* / אֲחִי) ? »
 
 Le mot paraît ==deux fois dans le même verset==, une fois dans la question et
 une fois dans la réponse, et c'est là tout le procès.

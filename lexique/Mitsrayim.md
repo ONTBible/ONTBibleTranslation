@@ -32,7 +32,7 @@ Et c'est là que le peuple sera un jour ==affligé== — le même verbe, *anah*,
 
 Sa maison : [[Ḥam]] son père, [[Koush]] son frère, [[Kenaʿan]] son frère.
 
-Ce que son **shem** touche : [[Hagar]] la Mitsrit, la descente d'Avram, et l'affliction qui répond à l'affliction.
+Ce que son **shem** touche : [[Hagar]] la Mitsrit, la descente d'ʾAḇram, et l'affliction qui répond à l'affliction.
 
 Ce qui reste à écrire : le pays traverse *Bereshit* 12, 16, 37-50 et tout *Shemot* ; cette fiche s'enrichira à mesure.
 

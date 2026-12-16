@@ -32,7 +32,7 @@ lui : c'est ==ce qui rayonne de lui==, sa puissance propre, l'atmosphère qu'il
 crée autour de lui. On peut en parler comme on parlerait de son poids. Elle n'est
 jamais autonome, jamais séparable de sa source — et pourtant elle peut passer.
 
-C'est pourquoi le corpus dit sans difficulté *la **ruaḥ** d'Eliyahu*, comme il
+C'est pourquoi le corpus dit sans difficulté *la **ruaḥ** d'ʾEliyyahu*, comme il
 dit *la **ruaḥ** d'un roi* qui se répand sur sa maison. Le tour est ordinaire en
 hébreu. Il devient décisif dès qu'on l'applique à **YHWH** : ==la **Ruaḥ** de
 **YHWH**== ne nomme pas quelqu'un d'autre que lui — elle nomme ==sa puissance en

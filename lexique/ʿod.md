@@ -32,8 +32,8 @@ Et le corpus s'en sert pour poser l'engagement le plus large qu'il ait énoncé
 jusque-là. Après les eaux, **ʾElohim** établit sa **Berith** avec [[Noaḥ]] et
 avec tout ce qui vit, et la clause est celle-ci :
 
-> *we-loʾ ʿod* — et ==jamais plus== toute chair ne sera tranchée par les eaux du
-> **mabbul**.
+> « *we-loʾ ʿod* » — « *et ==jamais plus== toute chair ne sera tranchée par les eaux du
+> **mabbul*** ».
 
 Tout tient dans ce petit mot. ==Ce n'est pas une promesse d'améliorer les
 choses== : c'est la déclaration qu'une chose ==n'aura plus lieu==. Le mot de la

@@ -14,13 +14,13 @@ Regardez où ce possessif place la dignité. Elle est souveraine ==de quelqu'un=
 
 C'est exactement la même borne que porte le nom de son **ʾish** : [[ʾAḇram]], père élevé, dit lui aussi une dignité tournée vers l'intérieur. Les deux noms enferment ce qu'ils honorent.
 
-## Celle qui est aqarah
+## Celle qui est ʿaqarah
 
-Le corpus la pose par un mot avant de la faire agir. Dans la généalogie de *Bereshit* 11, au milieu des naissances qui s'enchaînent, une phrase s'arrête : *Sarai était ==aqarah== (*ʿaqarah* / עֲקָרָה) — elle n'avait pas d'enfant*.
+Le corpus la pose par un mot avant de la faire agir. Dans la généalogie de *Bereshit* 11, au milieu des naissances qui s'enchaînent, une phrase s'arrête : *Sarai était ==ʿaqarah== (*ʿaqarah* / עֲקָרָה) — elle n'avait pas d'enfant*.
 
 Mesurez ce que cela fait dans le récit. La promesse faite à son **ʾish** est une promesse de ==descendance==. Et la femme qui doit la porter ==ne le peut pas==. Le corpus construit sa tension centrale sur cette ligne, et la tient pendant vingt-cinq ans de narration.
 
-Il ne s'agit pas d'un malheur privé. Dans ce monde, une maison qui n'engendre pas ==cesse d'exister== : plus de nom, plus de terre transmise, plus personne pour porter les morts. Être ==aqarah==, c'est être une maison sans lendemain.
+Il ne s'agit pas d'un malheur privé. Dans ce monde, une maison qui n'engendre pas ==cesse d'exister== : plus de nom, plus de terre transmise, plus personne pour porter les morts. Être ==ʿaqarah==, c'est être une maison sans lendemain.
 
 ## Ce qu'elle fait, et dans quel langage
 

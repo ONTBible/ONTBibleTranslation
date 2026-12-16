@@ -31,8 +31,8 @@ rapports incompatibles. Voici les trois, tous dans le corpus.
 C'est l'emploi du récit d'ouverture, et il est au cœur de la formule fixe du
 §2.4 :
 
-> **ʾElohim** examina la Lumière — et constata qu'elle était **toḇ**.
-> *wa-yarʾ* **ʾElohim** *ʾet ha-ʾor ki toḇ*
+> « ***ʾElohim** examina la Lumière — et constata qu'elle était **toḇ**.* »
+> « *wa-yarʾ **ʾElohim** ʾet ha-ʾor ki toḇ* »
 
 Regardez la mécanique, que le §4.17 décrit. Le regard porte d'abord sur ==une
 chose== — la Lumière, marquée par *ʾet* —, puis vient ==le constat==, dans une
@@ -43,7 +43,7 @@ pourquoi l'ONT rend le verset par deux verbes et non par un.
 
 ### La cause — parce que
 
-> *ki ʿasita zoʾt* — « parce que tu as fait cela », dit **YHWH** **ʾElohim** au
+> « *ki ʿasita zoʾt* » — « *parce que tu as fait cela* », dit **YHWH** **ʾElohim** au
 > *naḥash*.
 
 C'est aussi la forme par laquelle le corpus ==attache un **shem** à son sens==,
@@ -59,10 +59,10 @@ est le mot par lequel le texte dit quoi.
 
 ### Le temps — quand
 
-> *wa-yehi ki heḥel ha-ʾadam la-roḇ* — « et il advint, quand l'humanité commença
-> à se multiplier ».
+> « *wa-yehi ki heḥel ha-ʾadam la-roḇ* » — « *et il advint, quand l'humanité commença
+> à se multiplier* ».
 >
-> *ki taʿaḇod ʾet ha-ʾadamah* — « quand tu travailleras le sol », dit **YHWH**
+> « *ki taʿaḇod ʾet ha-ʾadamah* » — « *quand tu travailleras le sol* », dit **YHWH**
 > à [[Qayin]].
 
 Même mot, même graphie, et ==rien dans l'hébreu ne signale le changement==.
@@ -88,10 +88,10 @@ Une combinaison à connaître, car elle inverse le sens.
 *Bereshit* 15, quand [[ʾAḇram]] proteste qu'un homme de sa maison va hériter,
 le **Daḇar** de **YHWH** répond :
 
-> *loʾ yirashkha zeh, ki ʾim ʾasher yetseʾ mi-meʿekha huʾ yirashekha*
+> « *loʾ yirashkha zeh, ki ʾim ʾasher yetseʾ mi-meʿekha huʾ yirashekha* »
 >
-> celui-ci ne t'héritera pas — ==mais bien== celui qui sortira de tes
-> entrailles, c'est lui qui t'héritera.
+> « *celui-ci ne t'héritera pas — ==mais bien== celui qui sortira de tes
+> entrailles, c'est lui qui t'héritera.* »
 
 Après une négation, *ki ʾim* ne dit plus « car si » : il dit ==« mais au
 contraire »==. La paire fonctionne comme un bloc, et c'est elle qui fait

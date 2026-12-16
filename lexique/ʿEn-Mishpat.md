@@ -1,4 +1,4 @@
-# En-Mishpat
+# ʿEn-Mishpat
 
 ## Prononciation
 
@@ -18,7 +18,7 @@ Ce nom est ==saisissant== là où il est placé.
 
 La coalition, en remontant, y frappe le pays des Amaleqites et des [[ʾEmori]]. Le lieu s'appelle ==la source du **mishpat**==, et ce qui s'y passe est une campagne militaire.
 
-Le corpus ne commente pas. Mais il donne les deux noms du lieu — ==En-Mishpat, c'est [[Qadesh]]== — et un lecteur du corpus entier sait ce que Qadesh deviendra : ==l'endroit où une génération entière sera jugée== et ne passera pas.
+Le corpus ne commente pas. Mais il donne les deux noms du lieu — ==ʿEn-Mishpat, c'est [[Qadesh]]== — et un lecteur du corpus entier sait ce que Qadesh deviendra : ==l'endroit où une génération entière sera jugée== et ne passera pas.
 
 Un lieu qui porte le **mishpat** dans son nom, et où le **mishpat** tombera. ==Le texte pose, et n'explique jamais ces choses-là.==
 

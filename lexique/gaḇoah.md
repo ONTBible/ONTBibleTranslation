@@ -30,11 +30,11 @@ L'adjectif paraît ==37 fois==. ==Dans un seul de ces versets il y a un **leḇ*
 
 Et ce verset-là est précisément celui qui sépare les deux choses.
 
-Un **naḇiʾ** est envoyé oindre un roi. Il voit l'aîné, grand, bien fait, et il pense avoir trouvé. Alors **YHWH** l'arrête : *ne regarde pas son apparence ni la hauteur de sa **qomah*** (*we-ʾel geḇoah qomato* / וְאֶל גְּבֹהַּ קוֹמָתוֹ) *… car l'**ʾadam** regarde aux yeux, et **YHWH** regarde au **leḇaḇ*** (*wa-YHWH yirʾeh la-leḇaḇ* / וַיהוָה יִרְאֶה לַלֵּבָב), *1 Samuel* 16:7.
+Un **naḇiʾ** est envoyé oindre un roi. Il voit l'aîné, grand, bien fait, et il pense avoir trouvé. Alors **YHWH** l'arrête : *ne regarde pas son apparence ni la hauteur de sa **qomah*** (*we-ʾel geḇoah qomato* / וְאֶל גְּבֹהַּ קוֹמָתוֹ) *… car l'**ʾAdam** regarde aux yeux, et **YHWH** regarde au **leḇaḇ*** (*wa-YHWH yirʾeh la-leḇaḇ* / וַיהוָה יִרְאֶה לַלֵּבָב), *1 Samuel* 16:7.
 
 Vois ce qui se passe. La seule fois où cet adjectif croise un **leḇ** dans tout le témoin, ==c'est pour être écarté par lui==. Le mot de la hauteur et le mot du lieu où l'on décide se rencontrent une fois, et la rencontre sert à dire que ==l'un ne renseigne pas sur l'autre==.
 
-Et le texte a préparé son piège. Le roi qu'on va déposer avait été présenté à son entrée par ce même adjectif : *plus haut que tout le peuple, des épaules et au-dessus* (*1 Samuel* 9:2). La taille ne mentait pas. ==Elle ne disait simplement rien de ce qu'on lui avait fait dire.==
+Et le texte a préparé son piège. Le roi qu'on va déposer avait été présenté à son entrée par ce même adjectif : « *plus haut que tout le peuple, des épaules et au-dessus* » (*1 Samuel* 9:2). La taille ne mentait pas. ==Elle ne disait simplement rien de ce qu'on lui avait fait dire.==
 
 ## Pourquoi il faut un adjectif à part
 

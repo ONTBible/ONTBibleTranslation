@@ -30,7 +30,7 @@ verset qui interdit cette lecture==, et il suffit à lui seul.
 
 **YHWH** parle, et il parle de son propre mouvement :
 
-> *ʾeradah naʾ we-ʾerʾeh* — « que je descende donc, et que je voie ».
+> « *ʾeradah naʾ we-ʾerʾeh* » — « *que je descende donc, et que je voie* ».
 
 Il s'agit de la descente sur [[Sedom]], après que la *zeʿaqah* est montée
 jusqu'à lui. ==Personne n'est prié de rien.== Aucun interlocuteur n'a à
@@ -68,10 +68,10 @@ le mieux ce qu'elle fait.
 quarante-cinq, quarante, trente, vingt, dix. ==À chaque marche, le mot
 revient.==
 
-> *hinneh naʾ hoʾalti le-dabber ʾel* **ʾAdonai** — « voici, j'ai osé parler à
-> **ʾAdonai** », et je ne suis que poussière et cendre.
+> « *hinneh naʾ hoʾalti le-dabber ʾel **ʾAdonai*** » — « *voici, j'ai osé parler à
+> **ʾAdonai*** », et je ne suis que poussière et cendre.
 >
-> *ʾal naʾ yiḥar la-ʾAdonai* — « que **ʾAdonai** ne s'enflamme pas ».
+> « *ʾal naʾ yiḥar la-ʾAdonai* » — « *que **ʾAdonai** ne s'enflamme pas* ».
 
 Ôtez les *naʾ* et il reste une négociation : un homme qui obtient un rabais par
 étapes. Gardez-les, et vous avez autre chose — ==un homme qui remet son propre

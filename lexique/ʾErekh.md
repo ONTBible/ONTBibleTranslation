@@ -1,4 +1,4 @@
-# Erekh
+# ʾErekh
 
 ## Prononciation
 
@@ -18,7 +18,7 @@ Elle sert ==une profondeur==. En plaçant [[Nimrod]] à la tête d'[[ʾErekh]], 
 
 Ce n'est pas un détail d'érudition : c'est ce qui donne au premier *mamlakhah* son épaisseur. Le premier royaume humain n'est pas une invention récente du récit — il occupe ==les lieux où la civilisation a effectivement commencé==.
 
-Le corpus ne dit rien de plus d'==Erekh==, et la règle de l'ONT est de ne pas lui inventer un destin. Elle est ==un point d'ancrage==.
+Le corpus ne dit rien de plus d'==ʾErekh==, et la règle de l'ONT est de ne pas lui inventer un destin. Elle est ==un point d'ancrage==.
 
 ## Voir aussi
 

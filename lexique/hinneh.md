@@ -40,7 +40,7 @@ le meilleur relais dont on dispose, mais c'est devenu chez nous un connecteur
 de livre, qui introduit et n'indique rien. *Hinneh* n'introduit pas : il
 ==tend le bras==.
 
-## Le wehinneh : ce que quelqu'un découvre
+## Le we-hinneh : ce que quelqu'un découvre
 
 Le mot a deux offices, et le premier est le plus beau.
 
@@ -77,8 +77,8 @@ Voici ce qu'on ne remarque pas en lisant vite.
 La toute dernière inspection du récit d'ouverture — celle qui couvre le cosmos
 entier — passe par cette particule :
 
-> **ʾElohim** examina tout ce qu'il avait mis en place — et voilà, **toḇ
-> meʾod**.
+> « ***ʾElohim** examina tout ce qu'il avait mis en place — et voilà,
+> **toḇ meʾod**.* »
 
 *We-hinneh toḇ meʾod*. ==Le regard qui évalue emploie le mot de la découverte.==
 Ce n'est pas une négligence de style : c'est le même verbe *raʾah*, le même
@@ -129,8 +129,8 @@ corpus emploie les deux, et ==le témoin leur donne deux entrées distinctes==.
 
 *Bereshit* 15 les met dans ==le même verset==. [[ʾAḇram]] proteste :
 
-> *hen* — à moi tu n'as pas donné de semence, *we-hinneh* le fils de ma maison
-> m'hérite.
+> « hen *— à moi tu n'as pas donné de semence,* we-hinneh *le fils de ma maison
+> m'hérite.* »
 
 Deux fois le même geste, deux mots différents, et rien dans le récit ne les
 oppose.

@@ -16,7 +16,7 @@ Un roi rebâtit la muraille extérieure de sa ville. Elle passe par la vallée, 
 
 Un aigle dresse son nid dans la roche, et **YHWH** demande à un homme si c'est sur son ordre que *l'aigle monte* (*yagbiah nasher* / יַגְבִּיהַּ נָשֶׁר), *Iyov* 39:27. Encore ce verbe, et il est dit ==en éloge== : c'est **YHWH** qui vante la bête.
 
-*Les **shamayim** sont hauts au-dessus de l'**ʾeretz*** (*gaḇhu shamayim me-ʾarets* / גָבְהוּ שָׁמַיִם מֵאָרֶץ), *Ésaïe* 55:9 — *ainsi mes chemins sont hauts au-dessus de vos chemins*. Le même verbe deux fois dans une ligne, pour l'écart entre **YHWH** et nous.
+*Les **shamayim** sont hauts au-dessus de l'**ʾeretz*** (*gaḇhu shamayim me-ʾarets* / גָבְהוּ שָׁמַיִם מֵאָרֶץ), *Ésaïe* 55:9 — « *ainsi mes chemins sont hauts au-dessus de vos chemins* ». Le même verbe deux fois dans une ligne, pour l'écart entre **YHWH** et nous.
 
 Un mur, un aigle, les **shamayim**. ==Rien de tout cela n'est coupable d'être haut.==
 
@@ -54,7 +54,7 @@ Alors on entend la prière autrement. *YHWH, mon **leḇ** n'est pas monté, mes
 
 Il ne renonce à aucune taille. Le verset suivant le compare à un enfant sevré contre sa mère, qui n'a rien perdu de la sienne. Ce qu'il refuse est ==d'être lui-même la chose qui monte==.
 
-C'est là que ce mot touche le **ʿanaw**, celui qui est courbé. Entre les deux, il n'y a ==aucune quantité== à répartir : il y a deux orientations. Et le témoin le montre par ses couples — l'hébreu n'oppose pas **gaḇah** à la faiblesse, il l'oppose à *shafel*, ce qui est bas : *j'ai abaissé l'arbre haut, j'ai fait monter l'arbre bas* (*Ézéchiel* 17:24). ==Ce n'est pas une échelle où l'on occupe un rang. C'est une paire que **YHWH** retourne.==
+C'est là que ce mot touche le **ʿanaw**, celui qui est courbé. Entre les deux, il n'y a ==aucune quantité== à répartir : il y a deux orientations. Et le témoin le montre par ses couples — l'hébreu n'oppose pas **gaḇah** à la faiblesse, il l'oppose à *shafel*, ce qui est bas : « *j'ai abaissé l'arbre haut, j'ai fait monter l'arbre bas* » (*Ézéchiel* 17:24). ==Ce n'est pas une échelle où l'on occupe un rang. C'est une paire que **YHWH** retourne.==
 
 ## Ce sur quoi cette fiche repose
 

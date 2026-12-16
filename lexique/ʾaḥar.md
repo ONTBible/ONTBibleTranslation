@@ -20,12 +20,12 @@ l'un de l'autre==, avec le même mot et le même suffixe.
 
 *Bereshit* 19. La ville brûle, et le **malʾakh** presse [[Lot]] :
 
-> *ʾal naʾ tabbit ʾaḥarekha* — ne regarde pas ==derrière toi==.
+> « *ʾal naʾ tabbit ʾaḥarekha* » — « *ne regarde pas ==derrière toi==* ».
 
 *Bereshit* 17. La **Berith** est posée, et **ʾElohim** la porte plus loin que
 l'homme qui la reçoit :
 
-> *u-le-zarʿakha ʾaḥarekha* — et à ta semence ==après toi==.
+> « *u-le-zarʿakha ʾaḥarekha* » — « *et à ta semence ==après toi==* ».
 
 Même forme, *ʾaḥarekha*. Le français est obligé d'écrire deux mots
 différents ; l'hébreu n'en a écrit qu'un.
@@ -76,7 +76,7 @@ additionnables.
 Quatre fois, le corpus date par ==ce qu'on a derrière soi== plutôt que par un
 chiffre :
 
-> *ʾaḥar ha-mabbul* — après le **mabbul**.
+> « *ʾaḥar ha-mabbul* » — « *après le **mabbul*** ».
 
 [[Noaḥ]] vit trois cent cinquante ans *ʾaḥar ha-mabbul*. Des fils naissent aux
 fils de [[Noaḥ]] *ʾaḥar ha-mabbul*. Les **goyim** se séparent sur la Terre
@@ -90,7 +90,7 @@ et tout ce qui suit est situé par rapport à son dos.
 Une dernière formule, et c'est celle qui ouvre l'une des grandes unités du
 corpus :
 
-> *ʾaḥar ha-deḇarim ha-ʾelleh* — après ces **deḇarim**.
+> « *ʾaḥar ha-deḇarim ha-ʾelleh* » — « *après ces **deḇarim*** ».
 
 C'est la première ligne de *Bereshit* 15, celle qui précède le *maḥazeh* et la
 **berith** des morceaux. La formule ne dit rien du contenu : elle dit seulement

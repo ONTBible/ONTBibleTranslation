@@ -29,7 +29,7 @@ Dis « bateau », puis garde la même position de lèvres sans les fermer : c'es
 Un nourrisson est au bras de sa mère. Il n'a pas soif comme nous avons soif : il
 en est au point où la bouche ==ne fabrique plus rien==.
 
-> ==la langue du nourrisson **daḇaq** à son palais, dans la soif== —
+> « *==la langue du nourrisson **daḇaq** à son palais, dans la soif==* » —
 > (*Lamentations* 4:4)
 >
 > דָּבַק לְשׁוֹן יוֹנֵק … בַּצָּמָא
@@ -81,10 +81,10 @@ position, non un sentiment.
 C'est ici qu'il faut être attentif, parce que la langue française ==sépare
 d'office== ce que l'hébreu tient d'un seul mot.
 
-> un **ʾish** … **daḇaq** à son **ʾishshah**, et ils deviennent **basar**
-> **ʾeḥad** (*we-daḇaq be-ʾishto* / וְדָבַק בְּאִשְׁתּוֹ) — (*Genèse* 2:24)
+> « *un **ʾish** … **daḇaq** à son **ʾishshah**, et ils deviennent **basar**
+> **ʾeḥad*** » (*we-daḇaq be-ʾishto* / וְדָבַק בְּאִשְׁתּוֹ) — (*Genèse* 2:24)
 
-> c'est à lui que tu **daḇaq** (*u-ḇo tidbaq* / וּבוֹ תִדְבָּק) — (*Deutéronome* 10:20)
+> « *c'est à lui que tu **daḇaq*** » (*u-ḇo tidbaq* / וּבוֹ תִדְבָּק) — (*Deutéronome* 10:20)
 
 Nous appelons la première ==l'union conjugale== et la seconde ==la fidélité
 religieuse==, et nous les rangeons dans deux compartiments qui ne communiquent
@@ -100,12 +100,12 @@ ou un peuple et **YHWH**.
 Deux rois, dans le même livre, reçoivent le verdict du narrateur ==dans la même
 formule==. Il vaut la peine de les mettre l'un sous l'autre.
 
-> il **daḇaq** à la **ḥattaʾt** de Yaravʿam — ==il ne s'en écarta pas== —
+> « *il **daḇaq** à la **ḥattaʾt** de Yaraḇʿam — ==il ne s'en écarta pas==* » —
 > (*2 Rois* 3:3)
 >
 > דָּבֵק לֹא סָר מִמֶּנָּה
 
-> il **daḇaq** à **YHWH** — ==il ne s'écarta pas de derrière lui== —
+> « *il **daḇaq** à **YHWH** — ==il ne s'écarta pas de derrière lui==* » —
 > (*2 Rois* 18:6)
 >
 > וַיִּדְבַּק בַּיהוָה לֹא סָר מֵאַחֲרָיו
@@ -125,7 +125,7 @@ celui du Jardin.
 [[Lot]] vient d'être tiré de [[Sedom]]. On lui ordonne la montagne ; il marchande
 une petite ville, et voici son argument :
 
-> de peur que le **raʿ** ne me **daḇaq** (*pen tidbaqani ha-raʿah* /
+> « *de peur que le **raʿ** ne me **daḇaq*** » (*pen tidbaqani ha-raʿah* /
 > פֶּן תִּדְבָּקַנִי הָרָעָה) — (*Genèse* 19:19)
 
 Il ne choisit rien. Il redoute ==ce qui va le rejoindre par-derrière==. Un
@@ -143,7 +143,7 @@ changer de mot.
 S'il restait un doute sur le fait que **daḇaq** ne décrit pas un sentiment,
 il y a un endroit du corpus où le sujet ==n'a rien qui puisse éprouver==.
 
-> car chacun **daḇaq** à l'héritage de la tribu de ses pères
+> « *car chacun **daḇaq** à l'héritage de la tribu de ses pères* »
 > (*ki ʾish be-naḥalato yidbequ* / כִּי אִישׁ בְּנַחֲלָתוֹ יִדְבְּקוּ) — (*Nombres* 36:9)
 
 Ce qui **daḇaq** ici est ==une parcelle de terre==, et ce à quoi elle **daḇaq**
@@ -154,7 +154,7 @@ empêcher qu'on les décolle.
 Et le même psaume qui disait le **nefesh** collé à la poussière emploie le verbe
 une seconde fois, ==à la première personne et vers le haut== :
 
-> je **daḇaq** à tes témoignages (*daḇaqti ḇe-ʿedwoteikha* / דָּבַקְתִּי בְעֵדְוֺתֶיךָ) —
+> « *je **daḇaq** à tes témoignages* » (*daḇaqti ḇe-ʿedwoteikha* / דָּבַקְתִּי בְעֵדְוֺתֶיךָ) —
 > (*Psaumes* 119:31)
 
 Ce qui le tient au sol et ce à quoi il se tient portent ==le même verbe==. Le mot

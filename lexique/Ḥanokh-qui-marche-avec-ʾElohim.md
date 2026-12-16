@@ -22,7 +22,7 @@ Et le corpus tire du **shem** une seconde lecture, qui vaut pour un homme et non
 
 *Bereshit* 5 est une machine. Chaque homme vit tant d'années, engendre, vit encore tant d'années, engendre des fils et des filles — ==et il mourut==. Le refrain revient huit fois, identique, et c'est ce qui rend le chapitre implacable : la mort entrée en *Bereshit* 3 fait son travail, ligne après ligne.
 
-Puis arrive le septième depuis l'**ʾadam**, et un verbe casse le rythme.
+Puis arrive le septième depuis l'**ʾAdam**, et un verbe casse le rythme.
 
 Il *cheminait* — (*wa-yithallekh* / וַיִּתְהַלֵּךְ), hitpael de (*halakh* / הָלַךְ). La forme compte : ce n'est pas un acte ponctuel mais ==un mode d'existence continu et réciproque==. Cheminer avec quelqu'un, dans cette langue, c'est partager le même chemin dans la durée, pas à pas. Un seul verbe, et la généalogie cesse d'être une liste.
 
@@ -40,7 +40,7 @@ Le *Sefar Gibbaraya* le montre en fonction. Les **gibbarayaʾ** — les démesur
 
 Et le texte prend soin de dire comment il fut appelé :
 
-> *Il ne l'appela pas comme on appelle un devin des nations, ni comme on cherche un faiseur de prodiges.*
+> « *Il ne l'appela pas comme on appelle un devin des nations, ni comme on cherche un faiseur de prodiges.* »
 
 C'est la définition du **naḇiʾ**, écrite en creux. Le **naḇiʾ** ne prédit pas d'abord — il ==lit l'alliance dans l'histoire== et prononce le **mishpat** sur ce qu'il y voit. Ceux qui ont rompu les domaines viennent chercher, non un présage, mais ==un verdict sur ce qu'ils ont fait==.
 

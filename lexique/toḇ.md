@@ -10,7 +10,7 @@ Garde ce geste, parce que c'est lui qui revient sept fois dans la première page
 
 À chaque étape, **ʾElohim** ==examine== — le verbe est celui du regard qui vérifie, pas de l'admiration — et constate : ==toḇ==. Ce n'est pas un compliment adressé à son propre ouvrage. C'est le ==contrôle d'un ajustement== : la séparation tient, le domaine est peuplé de ce qui lui convient, la chose occupe la place qui est la sienne. On dirait, dans un atelier : *ça marche*.
 
-D'où l'étrangeté de la seule fois où le mot manque. Après le sixième jour, tout a été déclaré ==toḇ==, et voici que **YHWH** **ʾElohim** dit ==loʾ toḇ== — pas ajusté — que l'adam soit seul. Rien n'est cassé, rien n'a mal tourné : il manque quelque chose pour que cela fonctionne. Le premier défaut du monde n'est pas une faute, c'est une ==incomplétude==.
+D'où l'étrangeté de la seule fois où le mot manque. Après le sixième jour, tout a été déclaré ==toḇ==, et voici que **YHWH** **ʾElohim** dit ==loʾ toḇ== — pas ajusté — que l'**ʾAdam** soit seul. Rien n'est cassé, rien n'a mal tourné : il manque quelque chose pour que cela fonctionne. Le premier défaut du monde n'est pas une faute, c'est une ==incomplétude==.
 
 Voilà pourquoi « bon » ne convient pas, et pourquoi « bien » est pire encore. Ces mots-là traînent avec eux une morale — le bien opposé au mal, une échelle de valeurs, un jugement porté sur une conduite. Le ==toḇ== ne juge personne : il ==constate un fonctionnement==. Un or est ==toḇ== quand il est pur ; un arbre est ==toḇ== pour la nourriture quand il nourrit ; une terre est ==toḇ== quand elle porte.
 

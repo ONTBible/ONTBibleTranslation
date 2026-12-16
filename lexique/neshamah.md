@@ -10,7 +10,7 @@ Le premier chapitre ne montre jamais **ʾElohim** en train de toucher quoi que c
 
 Puis, au chapitre suivant, quelqu'un s'agenouille dans la terre. Il pétrit. Il approche son visage — et il ==souffle dans des narines==. C'est le geste le plus proche de tout le corpus, et le mot pour ce qu'il transmet est ==Neshamah== (*neshamah* / נְשָׁמָה).
 
-Il faut mesurer ce que le texte fait là. Les bêtes, les oiseaux, les poissons sont des **nefesh** vivants dans les mêmes termes que l'adam — le texte le dit deux fois, aux versets 20 et 24. La vie ne le distingue pas. Ce qu'il reçoit et qu'ils ne reçoivent pas, c'est ce souffle-ci, donné ==bouche contre narines==, sans intermédiaire.
+Il faut mesurer ce que le texte fait là. Les bêtes, les oiseaux, les poissons sont des **nefesh** vivants dans les mêmes termes que l'**ʾAdam** — le texte le dit deux fois, aux versets 20 et 24. La vie ne le distingue pas. Ce qu'il reçoit et qu'ils ne reçoivent pas, c'est ce souffle-ci, donné ==bouche contre narines==, sans intermédiaire.
 
 Et il ne faut pas se hâter d'y voir une âme. La ==Neshamah== n'est pas une pièce immatérielle logée dans un corps, qui en sortirait à la mort pour aller ailleurs : cette architecture est grecque et le corpus l'ignore. La ==Neshamah== est ==le souffle même==, celui qui entre et sort de toi maintenant, et qui vient de là. On ne l'a pas ; on la respire.
 

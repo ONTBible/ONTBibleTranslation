@@ -1,4 +1,4 @@
-# Amorah
+# ʿAmorah
 
 ## Prononciation
 
@@ -12,7 +12,7 @@ Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-supp
 
 ## Ce que le corpus en fait
 
-Elle ne paraît presque jamais seule. ==Le couple [[Sedom]]-Amorah== devient dans tout le corpus ==la formule de la dysfonction totale== — les *Neḇiʾim* l'emploient comme on emploie une mesure.
+Elle ne paraît presque jamais seule. ==Le couple [[Sedom]]-ʿAmorah== devient dans tout le corpus ==la formule de la dysfonction totale== — les *Neḇiʾim* l'emploient comme on emploie une mesure.
 
 *Ésaïe* 1:9-10 s'adresse à Yeroushalayim en l'appelant *chefs de Sedom, peuple d'Amorah*. *Amos* 4:11, *Jérémie* 49:18 la reprennent.
 

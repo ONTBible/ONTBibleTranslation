@@ -24,8 +24,8 @@ côte à côte, et l'affirmation naît de leur juxtaposition. Ou bien il met
 *huʾ* entre les deux — et c'est alors ==le pronom qui fait le travail du
 verbe==.
 
-    beshaggam huʾ vasar         car lui, **basar**
-    taʾavah huʾ laʿeinayim      désirable, lui, pour les yeux
+    be-sha-gam huʾ ḇasar         car lui, **basar**
+    taʾawah huʾ la-ʿeinayim      désirable, lui, pour les yeux
     wehuʾ khohen le-ʾEl ʿElyon  et lui, **kohen** d'**ʾEl ʿElyon**
 
 Le français ne peut écrire ces phrases sans ajouter un verbe. Il faut savoir
@@ -44,7 +44,7 @@ C'est l'emploi le plus frappant, et il est concentré dans *Bereshit* 14.
 Le récit de la guerre des rois est plein de noms de lieux anciens, que son
 lecteur ne reconnaît plus. Alors le narrateur s'arrête et pose un pronom :
 
-    ʿEmeq ha-Siddim — huʾ Yam ha-Melach
+    ʿEmeq ha-Siddim — huʾ Yam ha-Melaḥ
     ʿEn Mishpat — hiʾ [[Qadesh]]
     ʿEmeq Shaweh — huʾ ʿEmeq ha-Melekh
     Belaʿ — hiʾ [[Tsoʿar]]
@@ -70,7 +70,7 @@ naissance : elle dit ==l'inauguration d'une chose durable==.
   sous la tente avec du bétail.
 - Youḇal — *huʾ hayah ʾaḇi kol tofes kinnor we-ʿugaḇ* : le père de tous ceux qui
   manient la lyre et la flûte.
-- [[Nimrod]] — *huʾ heḥel lihyot **gibbor** ba-ʾaretz* : c'est lui qui
+- [[Nimrod]] — *huʾ heḥel li-hyot **gibbor** ba-ʾaretz* : c'est lui qui
   ==inaugura== d'être **gibbor** sur la Terre.
 
 Sans le pronom, ces phrases diraient qu'un homme a eu des descendants. Avec

@@ -29,7 +29,7 @@ C'est pourquoi un peuple nommé « ceux de devant » n'est pas seulement situé 
 
 ## Ce que le texte en dit, et pas davantage
 
-Une ligne. Ils sont le troisième nom de la liste des dix peuples que **YHWH** énumère à [[ʾAḇram]] après la **Berith** coupée entre les morceaux, entre le Qenizi et le [[Ḥitti]].
+Une ligne. Ils sont le troisième nom de la liste des dix peuples que **YHWH** énumère à [[ʾAḇram]] après la **Berith** coupée entre les morceaux, entre le Qenizzi et le [[Ḥitti]].
 
 Aucune ville ne leur est donnée, aucun territoire précisé, aucun acte. ==Ils n'apparaissent nulle part ailleurs dans tout le corpus== — ni dans la table des nations, ni dans les récits de conquête, ni chez les **neḇiʾim**. C'est le seul peuple de cette liste dont on ne saura jamais rien de plus.
 
@@ -43,7 +43,7 @@ Elle repose sur *Genèse* 15:19, unique mention, et sur la racine *qedem* telle 
 
 La racine ailleurs : le Jardin planté *mi-qedem*, les **keruḇim** postés à l'orient, et [[Lot]] qui s'en va *mi-qedem* vers le bassin du [[Yarden]].
 
-Les neuf autres de la liste : [[Qeni]], [[Ḥitti]], [[Perizzi]], **refaʾim**, [[ʾEmori]], [[Kenaʿani]], [[Girgashi]], [[Yeḇousi]], et le Qenizi.
+Les neuf autres de la liste : [[Qeni]], [[Ḥitti]], [[Perizzi]], **refaʾim**, [[ʾEmori]], [[Kenaʿani]], [[Girgashi]], [[Yeḇousi]], et le Qenizzi.
 
 Les autres peuples que le corpus nomme sans les raconter : [[Ḥorim]], [[Zouzim]], [[ʾEmim]] — tous des peuples d'avant.
 

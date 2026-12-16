@@ -1,4 +1,4 @@
-# Amaleqim
+# ʿAmaleqim
 
 ## Prononciation
 
@@ -12,15 +12,15 @@ L'étymologie ne se laisse pas prendre, et il vaut mieux le dire que de choisir.
 
 (*ʿAmaleq* / עֲמָלֵק) n'a pas de racine hébraïque assurée. On a proposé *ʿam* (עַם), le peuple, suivi d'un second élément qu'on n'arrive pas à fixer ; on a proposé une racine ==lécher, lapper==, ce qui donnerait un peuple nommé d'après le geste de boire au creux de la main dans un pays sans puits. Aucune ne s'impose, et le corpus ne dit rien.
 
-Ce silence est plus instructif qu'une étymologie forcée. Les *shemot* que le texte veut expliquer, il les explique — [[Peleg]] pour le partage, [[Baḇel]] pour la confusion, [[Ḥanokh-fils-de-Qayin|Ḥanokh]] pour l'inauguration. Quand il se tait, ==c'est qu'il transmet un nom reçu==, sans le retravailler. ==Amaleq== est de ceux-là.
+Ce silence est plus instructif qu'une étymologie forcée. Les *shemot* que le texte veut expliquer, il les explique — [[Peleg]] pour le partage, [[Baḇel]] pour la confusion, [[Ḥanokh-fils-de-Qayin|Ḥanokh]] pour l'inauguration. Quand il se tait, ==c'est qu'il transmet un nom reçu==, sans le retravailler. ==ʿAmaleq== est de ceux-là.
 
-Ce qu'on sait tient au pays. Les Amaleqim sont le peuple du désert méridional, entre [[Kenaʿan]] et [[Mitsrayim]] — la bande sèche du Négeḇ et au-delà. Non des sédentaires : ==des nomades du sec==, qui se déplacent avec leurs troupeaux entre des points d'eau qu'ils sont seuls à connaître, et qui vivent en partie de ce qu'ils prennent aux caravanes obligées de traverser chez eux.
+Ce qu'on sait tient au pays. Les ʿAmaleqim sont le peuple du désert méridional, entre [[Kenaʿan]] et [[Mitsrayim]] — la bande sèche du Négeḇ et au-delà. Non des sédentaires : ==des nomades du sec==, qui se déplacent avec leurs troupeaux entre des points d'eau qu'ils sont seuls à connaître, et qui vivent en partie de ce qu'ils prennent aux caravanes obligées de traverser chez eux.
 
 ## Un nom qui vient trop tôt, et le texte le sait
 
 Voici ce que cette entrée a de plus remarquable, et il faut le poser franchement : ==à l'heure du récit, ce peuple ne peut pas s'appeler ainsi==.
 
-==Amaleq== est le petit-fils d'==Esav==, qui n'est pas né. Son grand-père n'est pas né. [[ʾAḇram]] n'a pas encore de fils. Quand [[Kedorlaʿomer]] frappe « tout le champ des Amaleqim », il frappe un territoire dont le nom sera formé plusieurs générations plus tard.
+==ʿAmaleq== est le petit-fils d'==Esav==, qui n'est pas né. Son grand-père n'est pas né. [[ʾAḇram]] n'a pas encore de fils. Quand [[Kedorlaʿomer]] frappe « tout le champ des ʿAmaleqim », il frappe un territoire dont le nom sera formé plusieurs générations plus tard.
 
 Ce n'est pas une erreur, c'est ==une manière de parler au lecteur==. Le narrateur situe un lieu par la désignation que son auditoire connaît, comme on dirait aujourd'hui « il traversa la Bourgogne » d'un voyageur du IVᵉ siècle. [[ʾUr Kasdim]] fonctionne exactement pareil : les [[Kasdim]] sont une puissance tardive de mille ans.
 
