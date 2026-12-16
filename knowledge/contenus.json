@@ -211,6 +211,27 @@
       "consulte_le": "2026-09-15",
       "attribution": "TEI Consortium, Guidelines P5, version en ligne consultée",
       "limite": "Vocabulaire d’édition documentaire ; le vault n’adopte pas implicitement ces balises XML ni un nouvel apparat."
+    },
+    "khan2020_bet": {
+      "titre": "Khan, The Tiberian Pronunciation Tradition of Biblical Hebrew, vol. I, §I.1.2 Bet (p. 150–154)",
+      "url": "https://doi.org/10.11647/OBP.0163",
+      "consulte_le": "2026-12-16",
+      "attribution": "Geoffrey Khan, Open Book Publishers, 2020, vol. I ; CC BY 4.0",
+      "limite": "Décrit la tradition de lecture tibérienne du haut Moyen Âge, celle des points massorétiques ; elle ne restitue pas directement l’hébreu de l’époque biblique. Blau et Joüon-Muraoka n’ont pas été consultés pour cette notice."
+    },
+    "khan2020_vav": {
+      "titre": "Khan, The Tiberian Pronunciation Tradition of Biblical Hebrew, vol. I, §I.1.6 Vav (p. 171–190) et Introduction (p. 67–68)",
+      "url": "https://doi.org/10.11647/OBP.0163",
+      "consulte_le": "2026-12-16",
+      "attribution": "Geoffrey Khan, Open Book Publishers, 2020, vol. I ; CC BY 4.0",
+      "limite": "Distingue des traditions régionales médiévales et en tire des hypothèses de chronologie ; les attestations de Qumrân citées sont sporadiques et données comme indices."
+    },
+    "gkc6": {
+      "titre": "Gesenius–Kautzsch–Cowley, Hebrew Grammar, §6 n",
+      "url": "https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/6._Pronunciation_and_Division_of_Consonants",
+      "consulte_le": "2026-12-16",
+      "attribution": "Grammaire, édition anglaise de 1910 ; transcription Wikisource",
+      "limite": "Description historique ; la grammaire rapporte la double prononciation à l’époque où la ponctuation actuelle est apparue et n’en donne pas de transcription phonétique."
     }
   },
   "notices": [
@@ -2247,6 +2268,86 @@
         {
           "predicat": "consulter_avec",
           "objet": "KB-0009",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0074",
+      "domaine": "grammaire",
+      "titre": "Bet sans dagesh : [v] labio-dental dans la tradition tibérienne",
+      "aliases": [
+        "bet",
+        "beth",
+        "bet rafe",
+        "rafe",
+        "dagesh",
+        "begadkefat",
+        "spirante",
+        "fricative",
+        "labio-dental",
+        "labiodental",
+        "bilabial",
+        "prononciation",
+        "tibérien",
+        "tibérienne",
+        "massorètes"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "Khan (§I.1.2) décrit le bet sans dagesh de la tradition tibérienne comme une fricative labio-dentale [v], et le bet avec dagesh comme l’occlusive bilabiale [b]. Hidāyat al-Qāriʾ dit que le bet rafe se prononce en fermant légèrement les lèvres ; Khan juge que, pris seul, ce passage pourrait décrire un bilabial, mais qu’aucune autre source ne le confirme : il y voit un trait secondaire. Le même traité dit que, chez les Palestiniens, tout vav consonne en fin de mot se prononce comme un bet rafe ; les transcriptions karaïtes en arabe échangent bāʾ et wāw, et rendent parfois le bet rafe par fāʾ. Quelques פ écrits pour un bet spirant à Qumrân (4Q6, Gn 34:1 ; 4Q78, Jl 1:17) pourraient indiquer que le [v] existait déjà au Second Temple. GKC §6 n tient l’occlusive pour l’articulation originale et entend les deux sons comme b et v. Application ONT : la distinction b / ḇ transcrit le dagesh des massorètes ; la valeur que leur tradition lui donne est [v]. Une fricative bilabiale [β] n’est attestée par aucune des sources consultées ici.",
+      "sources": [
+        {
+          "source": "khan2020_bet"
+        },
+        {
+          "source": "gkc6"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0075",
+          "statut": "parcours_editorial"
+        },
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0072",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0075",
+      "domaine": "grammaire",
+      "titre": "Vav consonne : [v] en Palestine, [w] en Irak et avant les massorètes",
+      "aliases": [
+        "vav",
+        "waw",
+        "wāw",
+        "consonne",
+        "semi-voyelle",
+        "labio-dental",
+        "bilabial",
+        "w",
+        "v",
+        "prononciation",
+        "tibérien",
+        "tibérienne",
+        "babylonien",
+        "babylonienne",
+        "transcription"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "Khan (§I.1.6) rapporte que, selon al-Fāsī (Xe siècle), le vav consonne se prononçait labio-dental [v] en Palestine, avec ou sans dagesh : le même son que le bet sans dagesh. En Irak, la tradition babylonienne le prononçait bilabial [w], et les traditions de lecture modernes prolongent cette répartition. Ben Asher et Ben Naftali lisent toutefois פֻוָה avec [w], après la voyelle [uː]. Les transcriptions grecques (ου, υ) et latines (u) d’avant les massorètes supposent un [w] ; un פ écrit pour un vav à Qumrân (4Q111, Lm 1:17) pourrait indiquer que le [v] existait déjà au Second Temple. Khan rattache le passage au [v], dans la Palestine de l’Antiquité tardive, au passage parallèle de [w] à [v] en grec (Introduction, p. 67–68). Application ONT : écrire w pour le vav et ḇ pour le bet sépare deux lettres ; en tibérien palestinien, elles se prononçaient de la même façon. Le [w] appartient à la couche antérieure et à la tradition babylonienne.",
+      "sources": [
+        {
+          "source": "khan2020_vav"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0074",
           "statut": "parcours_editorial"
         }
       ]

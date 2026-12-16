@@ -55,6 +55,8 @@ CAS = [
     ("La voyelle de l’article est-elle la voyelle du nom ?", ["KB-0071"], ["ne permet pas d’attribuer toute voyelle du nom"]),
     ("Le dagesh initial dépend-il des accents du mot précédent ?", ["KB-0072"], ["coupures accentuelles", "exceptions"]),
     ("Une forme nue majoritaire est-elle forcément la forme de citation ?", ["KB-0073"], ["conventions lexicographiques", "trois questions distinctes"]),
+    ("Le bet sans dagesh se prononce-t-il [β] bilabial ou [v] labio-dental ?", ["KB-0074"], ["labio-dental", "trait secondaire"]),
+    ("Le vav consonne se disait-il w ou v chez les Tibériens ?", ["KB-0075"], ["Palestine", "babylonienne"]),
     ("Merci, peux-tu vérifier si le piel veut toujours dire intensif ?", ["KB-0006"], ["causatif", "Gesenius"]),
     ("Les tests passent. La session du vault demande si la forme nue majoritaire est forcément la forme de citation.", ["KB-0073"], ["trois questions distinctes"]),
 ]
