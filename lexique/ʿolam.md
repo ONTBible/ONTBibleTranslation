@@ -119,7 +119,7 @@ dérobent à la mémoire== : ceux que plus personne ne peut avoir vus.
 
 Si ==olam== était un lieu, ses portes seraient des murs percés. S'il est un
 seuil de perception, ses portes sont ==des points de basculement== — et ce que
-le roi de **kaḇod** franchit là n'est pas une frontière de territoire.
+le roi de **Kaḇod** franchit là n'est pas une frontière de territoire.
 
 ## Un être peut en recevoir un
 

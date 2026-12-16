@@ -22,7 +22,7 @@ l'un de l'autre==, avec le même mot et le même suffixe.
 
 > *ʾal naʾ tabbit ʾaḥarekha* — ne regarde pas ==derrière toi==.
 
-*Bereshit* 17. La **berith** est posée, et **ʾElohim** la porte plus loin que
+*Bereshit* 17. La **Berith** est posée, et **ʾElohim** la porte plus loin que
 l'homme qui la reçoit :
 
 > *u-le-zarʿakha ʾaḥarekha* — et à ta semence ==après toi==.
@@ -30,7 +30,7 @@ l'homme qui la reçoit :
 Même forme, *ʾaḥarekha*. Le français est obligé d'écrire deux mots
 différents ; l'hébreu n'en a écrit qu'un.
 
-## Ce que la formule de la berith dit exactement
+## Ce que la formule de la Berith dit exactement
 
 Arrêtez-vous sur *zarʿakha ʾaḥarekha*, parce que c'est là que le mot travaille
 le plus.
@@ -118,7 +118,7 @@ Les quarante-deux occurrences du corpus écrit, relevées au témoin :
 vingt-trois *ʾaḥarei*, sept *ʾaḥar*, six *ʾaḥarekha*, quatre *ʾaḥaraw*, un
 *ʾaḥareikhem*, un *meʾaḥaraw*. Les généalogies sont dans *Bereshit* 5 et
 *Bereshit* 11, la datation par le **mabbul** dans *Bereshit* 8, *Bereshit* 10
-et *Bereshit* 11, la formule de la **berith** dans *Bereshit* 8 et
+et *Bereshit* 11, la formule de la **Berith** dans *Bereshit* 8 et
 *Bereshit* 17, la défense faite à [[Lot]] dans *Bereshit* 19.
 
 ## Formes

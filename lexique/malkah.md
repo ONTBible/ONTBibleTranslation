@@ -56,9 +56,9 @@ Tiens l'écart ainsi : ==la **malkah** est à côté du trône, la **geḇeret**
 
 Les trente-cinq emplois du lemme dans le témoin, relevés par programme et lus un par un, ce que leur nombre permet : huit en construit sur un nom de pays, vingt-trois sous l'article et sans complément, deux au pluriel, ==zéro suffixe possessif==, ==zéro emploi dans la Torah==.
 
-Le silence sur la femme qui a réellement régné a été ==vérifié et non supposé== : les dix-sept occurrences de son **Shem** ont été croisées avec les trente-cinq du mot, et ==les deux ensembles ne se rencontrent jamais==.
+Le silence sur la femme qui a réellement régné a été ==vérifié et non supposé== : les dix-sept occurrences de son **shem** ont été croisées avec les trente-cinq du mot, et ==les deux ensembles ne se rencontrent jamais==.
 
-Les deux voisines ont été distinguées de la même façon, sur les numéros du témoin et non à l'oreille. ==C'est la précaution qui manquait le 8 septembre==, quand deux **Shem** ont été fondus faute d'avoir regardé l'hébreu avant la translittération.
+Les deux voisines ont été distinguées de la même façon, sur les numéros du témoin et non à l'oreille. ==C'est la précaution qui manquait le 8 septembre==, quand deux **shem** ont été fondus faute d'avoir regardé l'hébreu avant la translittération.
 
 Le corpus de l'ONT n'a pas encore rencontré ce mot. Il rencontrera d'abord la **geḇeret**, qu'il a déjà traduite, et cette fiche devra être relue quand les livres de la cour seront écrits.
 

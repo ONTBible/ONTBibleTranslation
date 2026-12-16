@@ -35,7 +35,7 @@ on y voit qui entre, on y règle les affaires, on y rend le jugement. [[Lot]] es
 assis à la porte de [[Sedom]] quand les envoyés arrivent.
 
 Une *ʿir* de ce monde-là, ce n'est donc pas une population : c'est ==une
-enceinte, une porte, et un **Shem**==. Beaucoup n'étaient guère plus qu'un gros
+enceinte, une porte, et un **shem**==. Beaucoup n'étaient guère plus qu'un gros
 village ceint d'un mur — et cela suffisait à en faire une *ʿir*, parce que ==ce
 qui fait la ville est la limite, pas le nombre==.
 
@@ -45,11 +45,11 @@ Le corpus la place à un endroit qu'on ne peut pas ne pas voir.
 
 [[Qayin]] vient d'être renvoyé de la face de **YHWH**. Il est ==errant==, sans
 sol qui lui réponde. Et c'est lui — ==l'homme qui ne peut plus se poser== — qui
-édifie la première *ʿir*, et lui donne le **Shem** de son fils
+édifie la première *ʿir*, et lui donne le **shem** de son fils
 [[Ḥanokh-fils-de-Qayin|Ḥanokh]].
 
 Le verbe employé est *banah*, celui de l'architecte, le même qui a servi à
-édifier l'**ʾIshshah**. Et la forme hébraïque n'est pas celle d'un acte achevé d'un
+édifier l'**ʾishshah**. Et la forme hébraïque n'est pas celle d'un acte achevé d'un
 coup : ==« et il fut bâtissant »==, une occupation qui dure.
 
 Retenez la scène telle qu'elle est, sans la juger : ==celui qui ne peut pas
@@ -67,7 +67,7 @@ et ce qui s'y est fait.== C'est une différence de méthode qu'il faut tenir.
   corpus, se dit comme une liste de villes== : il n'y a pas d'autre mot pour le
   dire.
 - À [[Baḇel]], le projet est énoncé en toutes lettres : ==bâtissons-nous une
-  ville et une tour, et faisons-nous un **Shem**==. La *ʿir* y est un moyen, et
+  ville et une tour, et faisons-nous un **shem**==. La *ʿir* y est un moyen, et
   ce qu'elle sert à obtenir est un nom que personne n'a donné.
 - À [[Sedom]], elle devient ==une unité de jugement==. **YHWH** ne pèse pas des
   individus : il pèse ==la ville==, et la question d'[[ʾAḇraham]] porte sur le

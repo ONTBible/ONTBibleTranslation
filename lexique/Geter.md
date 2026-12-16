@@ -4,7 +4,7 @@
 
 *Ge-TER* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*Geter* / גֶּתֶר) — localisation incertaine. Peut-être en rapport avec Geth, l'une des grandes villes des [[Pelishtim]].
 

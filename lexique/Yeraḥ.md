@@ -6,13 +6,13 @@
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
 
-## Le Shem
+## Le shem
 
 De *yeraḥ* (*yeraḥ* / יֶרַח) — ==la lune==, et par extension ==le mois lunaire==.
 
 ## Ce que le corpus en fait
 
-Le **Shem** est ==astronomique==, et il porte ce que la lune sert à faire dans ce monde : ==mesurer le temps==.
+Le **shem** est ==astronomique==, et il porte ce que la lune sert à faire dans ce monde : ==mesurer le temps==.
 
 C'est la fonction que *Bereshit* 1 assigne aux luminaires — être des signes pour les *moʿadim*, les temps fixés, les jours et les années. Un peuple porte donc dans son nom ==l'instrument du calendrier==.
 

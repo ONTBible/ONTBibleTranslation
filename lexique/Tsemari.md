@@ -6,7 +6,7 @@
 
 Le *ts* est un ==tsade== : d'un seul geste, comme dans « tsar ».
 
-## Le Shem
+## Le shem
 
 (*Tsemari* / הַצְּמָרִי) — peut-être ==Sumur==, la Simyra des textes égyptiens : un des ports phéniciens du septentrion, sur la côte syrienne.
 

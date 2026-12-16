@@ -6,7 +6,7 @@
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
 
-## Le Shem
+## Le shem
 
 (*Teraḥ* / תֶּרַח) — peut-être de *yareaḥ* (*yareaḥ* / יָרֵחַ), ==la lune==.
 
@@ -14,7 +14,7 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 Et cette étymologie, si elle tient, ==dit quelque chose de considérable==.
 
-Ur des [[Kasdim]], d'où cette famille part, était ==un centre majeur du culte de Sin, le dieu-lune==. Le **Shem** du père d'[[ʾAḇraham]] porterait donc ==l'horizon religieux d'où sort la **berith**==.
+Ur des [[Kasdim]], d'où cette famille part, était ==un centre majeur du culte de Sin, le dieu-lune==. Le **shem** du père d'[[ʾAḇraham]] porterait donc ==l'horizon religieux d'où sort la **Berith**==.
 
 Le corpus ne le commente pas, et l'ONT ne tranche pas l'étymologie. Mais le fait mérite d'être posé : ==celui à qui **YHWH** parlera vient d'une maison qui servait la lune==.
 
@@ -26,7 +26,7 @@ Son mouvement est inachevé. Il prend [[ʾAḇraham]], [[Sarai]] et [[Lot]], il 
 
 Sa maison : [[Naḥor]] son père, ses fils [[ʾAḇraham]], [[Naḥor]] et [[Haran]], son petit-fils [[Lot]].
 
-Ce que son **Shem** touche : Ur des [[Kasdim]] et le culte lunaire, et le voyage vers [[Kenaʿan]] qu'il n'achève pas.
+Ce que son **shem** touche : Ur des [[Kasdim]] et le culte lunaire, et le voyage vers [[Kenaʿan]] qu'il n'achève pas.
 
 ## Source
 

@@ -40,7 +40,7 @@ Cela vaut jusque dans notre langue, et c'est la conséquence pratique : rendre l
 
 ## Ce qu'il reste à reprendre
 
-Cette fiche repose sur *Nombres* 12, qui n'est pas encore écrit dans l'ONT, et sur les emplois du mot chez les **neḇiʾim** et dans les *Tehilim*, qui ne le sont pas non plus. Le **Shem** de [[Mosheh]] porte ailleurs ce qui lui appartient en propre ; ce qui est ici est ==ce que le mot fait de lui==, non l'inverse.
+Cette fiche repose sur *Nombres* 12, qui n'est pas encore écrit dans l'ONT, et sur les emplois du mot chez les **neḇiʾim** et dans les *Tehilim*, qui ne le sont pas non plus. Le **shem** de [[Mosheh]] porte ailleurs ce qui lui appartient en propre ; ce qui est ici est ==ce que le mot fait de lui==, non l'inverse.
 
 Le jour où *Nombres*, *Yeshayahu* et les *Tehilim* seront traduits, ==il faudra revenir== : le mot n'aura pas changé, mais ce que le corpus en montre, oui.
 

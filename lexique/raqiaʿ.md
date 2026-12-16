@@ -5,7 +5,7 @@
 *ra-QI-aʿ* — trois syllabes, accent sur ==l'avant-dernière==. C'est l'exception
 que le §2.12 annonce, et elle tient tout entière au ayin final : le *a* qui le
 précède est un ==patach furtif==, un /a/ glissé pour que le ayin puisse se dire.
-Le mécanisme est exactement celui de **Ruaḥ** — *ROU-ach*, et non « rouh ».
+Le mécanisme est exactement celui de **ruaḥ** — *ROU-ach*, et non « rouh ».
 L'accent ne descend pas sur cette syllabe, ==parce qu'elle n'en est pas vraiment une==.
 
 Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
@@ -18,7 +18,7 @@ On s'est beaucoup moqué de ce ciel-là, en y voyant l'erreur scientifique d'un 
 
 Ce qui donne au **mabbul** sa mécanique précise. Les écluses du ==raqia== s'ouvrent, les sources du *tehom* se fendent — les deux réserves que la surface tenait séparées se rejoignent. Le déluge n'est pas une pluie exceptionnelle : c'est ==la structure porteuse qui cède==.
 
-Et c'est pourquoi la **berith** qui suit porte tout son poids, avec un signe placé exactement là : l'arc, dans la nuée. Un signe posé sur la surface même dont la rupture avait défait le monde.
+Et c'est pourquoi la **Berith** qui suit porte tout son poids, avec un signe placé exactement là : l'arc, dans la nuée. Un signe posé sur la surface même dont la rupture avait défait le monde.
 
 Le corpus place les luminaires *dans* le ==raqia==, comme des lampes fixées à un plafond — et là encore, ce n'est pas de l'astronomie : c'est de l'assignation. Chacun reçoit sa place et son office.
 

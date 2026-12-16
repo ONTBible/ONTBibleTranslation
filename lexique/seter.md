@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*SÉ-ter* — deux syllabes, accent sur la ==première==. C'est l'une des exceptions que le §2.12 annonce : la règle générale met l'accent au bout du mot, et les noms bâtis sur ce moule — **Nefesh**, *erev*, *boqer* — le prennent à revers.
+*SÉ-ter* — deux syllabes, accent sur la ==première==. C'est l'une des exceptions que le §2.12 annonce : la règle générale met l'accent au bout du mot, et les noms bâtis sur ce moule — **nefesh**, *erev*, *boqer* — le prennent à revers.
 
 Aucune lettre difficile ici. Le *s* est un ==samekh==, toujours sourd : jamais le *z* de « rose ». Le premier *e* est fermé comme dans « été », le second ouvert comme dans « mer ».
 

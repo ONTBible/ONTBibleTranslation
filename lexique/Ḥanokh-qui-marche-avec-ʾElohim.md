@@ -8,7 +8,7 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allemand *Bach*. ==Ni un *k*, ni un « ch » de « chat »==.
 
-## Le Shem
+## Le shem
 
 Une maison est finie. Les murs tiennent, le toit est posé, et pourtant on n'y habite pas encore — il manque le jour où l'on y entre, où elle cesse d'être un chantier pour devenir un lieu où l'on vit. Ce jour-là s'appelle *ḥanakh* (*ḥanakh* / חָנַךְ).
 
@@ -16,7 +16,7 @@ Le verbe dit ==le passage de l'achevé au servant== : l'instant où une chose b�
 
 Il se distingue de (*qadash* / קָדַשׁ), qui met à part pour un office. *Qadash* retire du monde ordinaire ; *ḥanakh* ==met en service==. Le français les confond sous « consacrer » et perd la moitié de chaque. La fête de *Hanoukah* porte cette racine, pour un Temple qu'on ne rebâtit pas mais qu'on ==remet en marche==.
 
-Et le corpus tire du **Shem** une seconde lecture, qui vaut pour un homme et non pour une maison : ==le dédicacé, l'initié==. Celui qu'on a mis en service, et qu'on a ouvert à ce qu'il ne verrait pas seul.
+Et le corpus tire du **shem** une seconde lecture, qui vaut pour un homme et non pour une maison : ==le dédicacé, l'initié==. Celui qu'on a mis en service, et qu'on a ouvert à ce qu'il ne verrait pas seul.
 
 ## L'homme qui rompt le rythme
 
@@ -34,7 +34,7 @@ Le texte ne dit pas où, ni comment. La règle de l'ONT est de ne pas combler, e
 
 ## Le naḇiʾ de l'ère d'avant le mabbul
 
-Six versets en *Bereshit*, et une stature immense partout ailleurs. C'est le trait le plus frappant de ce **Shem** : ==le corpus en dit peu et s'appuie sur lui énormément==.
+Six versets en *Bereshit*, et une stature immense partout ailleurs. C'est le trait le plus frappant de ce **shem** : ==le corpus en dit peu et s'appuie sur lui énormément==.
 
 Le *Sefar Gibbaraya* le montre en fonction. Les **gibbarayaʾ** — les démesurés nés du franchissement des domaines — sont pris dans des songes qu'ils ne savent pas lire. Ils ne consultent ni un devin ni un de leurs pères **ʿirin**. Ils envoient ==Mahaway== vers lui, à travers les régions sèches et les lieux où le chemin se perd, ==jusqu'au lieu où il demeurait, loin de l'assemblée des violents==.
 
@@ -54,7 +54,7 @@ Sa stature va plus loin que ses actes, et c'est un point d'ontologie plutôt que
 
 Tout un courant du Second Temple s'écrit ==sous son nom== — le cycle de 1 *Ḥanokh*, dont le *Sefar Gibbaraya* présuppose le récit des **ʿirin** et le déploie. Le §4.15 nomme ce régime : *auteur qui restitue*. Le nom ne désigne pas la main qui a tenu le calame ; il déclare ==à qui la vérité appartient==.
 
-Ce n'est donc pas une fraude, et il faut le dire clairement pour ne pas lire ces livres avec nos catégories. Écrire sous le **Shem** de ==Ḥanokh==, c'est affirmer que ce qu'on transmet relève du savoir de celui qui cheminait avec **ʾElohim** — ==le témoin des choses cachées==, et le seul de l'ère d'avant le **mabbul** à avoir traversé sans mourir.
+Ce n'est donc pas une fraude, et il faut le dire clairement pour ne pas lire ces livres avec nos catégories. Écrire sous le **shem** de ==Ḥanokh==, c'est affirmer que ce qu'on transmet relève du savoir de celui qui cheminait avec **ʾElohim** — ==le témoin des choses cachées==, et le seul de l'ère d'avant le **mabbul** à avoir traversé sans mourir.
 
 Que la tradition hénochienne ait été *courante* dans le judaïsme du Second Temple, et centrale à Qumrân, dit le reste : il n'était pas une curiosité marginale. Il était ==l'autorité de son époque sur ce que le regard ordinaire ne traverse pas==.
 
@@ -68,11 +68,11 @@ Ce n'est pas une allusion littéraire. Une lettre de la *Berit Hadashah* cite co
 
 Il faut lire ce que ça produit dans le bon sens, et le vault le formule ainsi : la *Berit Hadashah* ==ne projette rien — elle corrobore==. Elle atteste que la transgression des gardiens est un réel recouvré, et que le courant hénochien portait ==une vérité, non une fable==.
 
-C'est pourquoi ce **Shem** ne se lit pas comme celui d'un personnage secondaire de généalogie. Depuis *Bereshit* 5 jusqu'aux *Igerot*, en passant par le *Sefar Gibbaraya* et tout le cycle qui porte son nom, il est ==l'autorité de l'ère d'avant le **mabbul** sur ce que le regard ordinaire ne traverse pas==.
+C'est pourquoi ce **shem** ne se lit pas comme celui d'un personnage secondaire de généalogie. Depuis *Bereshit* 5 jusqu'aux *Igerot*, en passant par le *Sefar Gibbaraya* et tout le cycle qui porte son nom, il est ==l'autorité de l'ère d'avant le **mabbul** sur ce que le regard ordinaire ne traverse pas==.
 
 ## Voir aussi
 
-Le même **Shem**, porté par un autre : [[Ḥanokh-fils-de-Qayin]] — le fils du banni, dont le père donne le nom à la première ville du monde. Le corpus relève lui-même les deux ==Ḥanokh== dans les deux lignées, et en tire que *l'humanité reste une, même divisée*.
+Le même **shem**, porté par un autre : [[Ḥanokh-fils-de-Qayin]] — le fils du banni, dont le père donne le nom à la première ville du monde. Le corpus relève lui-même les deux ==Ḥanokh== dans les deux lignées, et en tire que *l'humanité reste une, même divisée*.
 
 Sa lignée : [[Metoushelaḥ]] son fils, qui vivra plus longtemps que quiconque, puis [[Lamekh-fils-de-Metoushelaḥ]] et [[Noaḥ]].
 

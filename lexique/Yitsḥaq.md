@@ -10,13 +10,13 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
-## Le Shem
+## Le shem
 
 De *tsaḥaq* (*tsaḥaq* / צָחַק) — ==rire==. *Yitsḥaq* : ==il rit==.
 
 ## Ce que le corpus en fait
 
-Le **Shem** est donné avant la naissance, et il garde ==le rire de ses deux parents==.
+Le **shem** est donné avant la naissance, et il garde ==le rire de ses deux parents==.
 
 [[ʾAḇraham]] rit en tombant sur sa face, quand **ʾEl Shaddai** lui annonce un fils à cent ans. [[Sarai]] rit en elle-même, derrière l'entrée de la tente, et le nie ensuite.
 

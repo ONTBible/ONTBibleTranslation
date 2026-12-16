@@ -6,11 +6,11 @@
 
 Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
 
-## Le Shem
+## Le shem
 
 (*ʾAshkenaz* / אַשְׁכְּנַז) désigne ==les peuples des steppes au septentrion de la mer Noire== — les *Ashkuza* que les textes assyriens nomment, cavaliers redoutés.
 
-Un mot pour qui le lit aujourd'hui : ce **Shem** sera repris au Moyen Âge pour désigner les communautés juives d'Europe centrale et orientale. ==Cet emploi n'est pas celui du corpus==, et il ne faut pas le projeter ici. Dans *Bereshit* 10, il est un peuple de cavaliers, et rien d'autre.
+Un mot pour qui le lit aujourd'hui : ce **shem** sera repris au Moyen Âge pour désigner les communautés juives d'Europe centrale et orientale. ==Cet emploi n'est pas celui du corpus==, et il ne faut pas le projeter ici. Dans *Bereshit* 10, il est un peuple de cavaliers, et rien d'autre.
 
 ## Convoqué contre Baḇel
 

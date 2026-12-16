@@ -6,7 +6,7 @@
 
 Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==.
 
-## Le Shem
+## Le shem
 
 De *hadar* (*hadar* / הָדָר) — ==la splendeur, la majesté==. On lit *la splendeur est élevée*, ou *Hadad est élevé*.
 
@@ -14,7 +14,7 @@ De *hadar* (*hadar* / הָדָר) — ==la splendeur, la majesté==. On lit *la 
 
 Et cette seconde lecture ouvre quelque chose. ==Hadad est un dieu du panthéon sémitique==, le dieu de l'orage.
 
-Un **Shem** théophore de ce genre indique ==un monde où les noms divins s'inscrivent dans les lignées des peuples== — où l'on s'appelle par le dieu qu'on sert. Le corpus l'enregistre sans polémique.
+Un **shem** théophore de ce genre indique ==un monde où les noms divins s'inscrivent dans les lignées des peuples== — où l'on s'appelle par le dieu qu'on sert. Le corpus l'enregistre sans polémique.
 
 Sa présence dans la liste de [[Yoqtan]] témoigne de ==la complexité religieuse de l'Arabie du Sud antique==. La table des nations ne range pas des croyants et des païens : elle range ==des peuples tels qu'ils étaient==.
 

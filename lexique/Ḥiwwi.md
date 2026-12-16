@@ -6,7 +6,7 @@
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
 
-## Le Shem
+## Le shem
 
 (*Ḥiwwi* / הַחִוִּי) — ==les Hivvites==, peuple kenaʿani réparti en plusieurs points du pays.
 

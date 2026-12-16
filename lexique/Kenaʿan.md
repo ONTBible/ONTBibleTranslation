@@ -8,7 +8,7 @@ Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syl
 
 La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » de « bon » ni le « an » de « banc ».
 
-## Le Shem
+## Le shem
 
 De *kanaʿ* (*kanaʿ* / כָּנַע) — ==s'agenouiller, être soumis, plier==.
 
@@ -28,7 +28,7 @@ Et *arur* ne signifie pas la suppression. C'est ==la dotation qui demeure mais d
 
 ## Le pays qui portera le nom
 
-Le **Shem** devient ensuite ==celui d'un pays==, et c'est là que le corpus l'emploie le plus.
+Le **shem** devient ensuite ==celui d'un pays==, et c'est là que le corpus l'emploie le plus.
 
 Le pays de ==Kenaʿan== est la terre promise à ʾAḇraham, celle qu'il traverse sans la posséder, celle où il achète une seule caverne pour y enterrer sa **ʾishshah**. Ses peuples figureront dans la liste de ceux qu'il faudra déposséder — sept peuples ==dont l'*avon* était complet au temps de la conquête==, précise le corpus.
 
@@ -38,7 +38,7 @@ Ce dernier point est décisif pour ne pas mal lire : ==ce n'est pas le *arur* d'
 
 Sa maison : [[Ḥam]] son père, [[Noaḥ]] son grand-père, [[Shem-fils-de-Noaḥ]] et [[Yafet]] ses grands-oncles.
 
-Ce que son **Shem** touche : le *arur* prononcé sur lui, l'*avon* de ses peuples, et la terre promise qu'il nomme.
+Ce que son **shem** touche : le *arur* prononcé sur lui, l'*avon* de ses peuples, et la terre promise qu'il nomme.
 
 Ce qui reste à écrire : le pays traverse tout *Bereshit* 12 à 50 ; cette fiche s'enrichira à mesure que la couche y sera portée.
 

@@ -4,11 +4,11 @@
 
 *Pe-riz-ZI* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*Perizzi* / הַפְּרִזִּי) — d'une racine qui dit ==le hameau ouvert==, le village sans murailles.
 
-Le **Shem** désigne peut-être moins un peuple qu'==un mode d'habitation== : ceux qui vivent hors des villes fortifiées.
+Le **shem** désigne peut-être moins un peuple qu'==un mode d'habitation== : ceux qui vivent hors des villes fortifiées.
 
 ## Ce que le corpus en fait
 

@@ -4,7 +4,7 @@
 
 *Se-DOM* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*Sedom* / סְדֹם) — l'une des villes de la plaine du Yarden.
 

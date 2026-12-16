@@ -65,15 +65,15 @@ encore, et c'est elle qui prend la parole pour nommer.
 Écoute les deux mots l'un contre l'autre, dans l'ordre où ils sortent de sa
 bouche :
 
-    ...et elle appela son Shem    SHET    (שֵׁת)
+    ...et elle appela son shem    SHET    (שֵׁת)
     ...car                        SHAT    li ʾElohim    (שָׁת)
 
-Le **Shem** qu'elle donne et le verbe qu'elle prononce ==sont le même son==.
+Le **shem** qu'elle donne et le verbe qu'elle prononce ==sont le même son==.
 Deux lettres, shin et tav ; seule la voyelle change. En hébreu un jeu de mots
 se joue sur les consonnes — et celui-ci ne se tient pas à côté du nom, ==il est
 le nom==.
 
-Le français ne peut pas l'entendre : le **Shem** reste en hébreu, le verbe
+Le français ne peut pas l'entendre : le **shem** reste en hébreu, le verbe
 passe en français, et les deux n'ont plus une lettre commune. Le verset devient
 alors une explication en deux temps — on donne un nom, puis on dit pourquoi. En
 hébreu il n'y a pas deux temps. ==Elle prononce l'acte, et l'enfant s'appelle
@@ -129,7 +129,7 @@ Les six autres emplois de la *Genèse* sont lus dans le témoin hébreu et
 n'appartiennent encore à aucune **parashah** de l'ONT. Cette fiche sera reprise
 quand elles seront écrites.
 
-La fiche de [[Shet]] porte le **Shem** ; celle-ci porte le verbe dont il sort.
+La fiche de [[Shet]] porte le **shem** ; celle-ci porte le verbe dont il sort.
 *Sim* et *natan*, ses deux voisins, ont chacun la leur.
 
 ## Formes

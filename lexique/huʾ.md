@@ -32,7 +32,7 @@ Le français ne peut écrire ces phrases sans ajouter un verbe. Il faut savoir
 qu'on l'ajoute. ==Dans l'hébreu, l'identité ne se prédique pas : elle se
 pose.==
 
-Cela vaut aussi pour le **daḇar** le plus lourd de *Bereshit* 6 : quand
+Cela vaut aussi pour le **Daḇar** le plus lourd de *Bereshit* 6 : quand
 **YHWH** limite les jours de l'humain, la raison tient en trois mots —
 *be-sha-gam huʾ ḇasar*. Pas de verbe, pas de nuance : deux termes appariés par
 un pronom.

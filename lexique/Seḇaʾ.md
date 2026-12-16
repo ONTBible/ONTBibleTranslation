@@ -7,11 +7,11 @@ Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב*
 
 Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
-## Le Shem
+## Le shem
 
 (*Seḇaʾ* / סְבָא) désigne des ==peuples de l'Arabie du Sud ou de l'Afrique orientale== — les deux rives de la mer Rouge, que le monde antique ne séparait pas nettement.
 
-À ne pas confondre avec [[Sheḇaʾ]], son voisin dans la même lignée et dans la même région : ==deux **Shem** proches, deux peuples distincts==, et le corpus les tient séparés.
+À ne pas confondre avec [[Sheḇaʾ]], son voisin dans la même lignée et dans la même région : ==deux **shem** proches, deux peuples distincts==, et le corpus les tient séparés.
 
 ## Ce que le corpus en fait
 
@@ -25,7 +25,7 @@ C'est une chose que la table des nations rend possible et qu'on manque souvent :
 
 Sa maison : [[Koush]] son père, [[Ḥam]] son grand-père ; ses frères [[Ḥawilah]], [[Saḇtaʾ]], [[Raʿamah]], [[Saḇtekhaʾ]].
 
-Le **Shem** voisin : [[Sheḇaʾ]], avec qui il paraît dans les *Tehilim*.
+Le **shem** voisin : [[Sheḇaʾ]], avec qui il paraît dans les *Tehilim*.
 
 ## Source
 

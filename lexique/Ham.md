@@ -6,7 +6,7 @@
 
 Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==.
 
-## Le Shem
+## Le shem
 
 (*Ham* / הָם) — un lieu de Transjordanie, à ne pas confondre avec [[Ḥam]], le fils de [[Noaḥ]] : ==deux mots distincts en hébreu==, proches en français.
 

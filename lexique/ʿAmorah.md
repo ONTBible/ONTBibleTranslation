@@ -6,7 +6,7 @@
 
 Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-support, qui porte la voyelle sans ajouter de son. On dit *A-mo-RA*. ==Ne pas l'aspirer== — et ne pas le confondre avec le he initial de *hineni*, qui s'entend, lui.
 
-## Le Shem
+## Le shem
 
 (*ʿAmorah* / עֲמֹרָה) — ==la deuxième grande ville de la plaine du Yarden==.
 

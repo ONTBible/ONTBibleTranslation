@@ -6,7 +6,7 @@
 
 Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allemand *Bach*. ==Ni un *k*, ni un « ch » de « chat »==.
 
-## Le Shem
+## Le shem
 
 (*ʾErekh* / אֶרֶךְ) est ==Uruk== — et ce nom-là, l'archéologie le connaît bien.
 

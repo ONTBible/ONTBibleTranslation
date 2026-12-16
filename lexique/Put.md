@@ -6,7 +6,7 @@
 
 Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de « lune ».
 
-## Le Shem
+## Le shem
 
 (*Put* / פּוּט) désigne ==la Libye== — le territoire à l'occident de [[Mitsrayim]], sur la côte africaine.
 

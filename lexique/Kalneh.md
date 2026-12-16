@@ -6,7 +6,7 @@
 
 Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allemand *Bach*. ==Ni un *k*, ni un « ch » de « chat »==.
 
-## Le Shem
+## Le shem
 
 (*Kalneh* / כַּלְנֵה) — une ville du pays de [[Shinʿar]], dans le domaine de [[Nimrod]].
 

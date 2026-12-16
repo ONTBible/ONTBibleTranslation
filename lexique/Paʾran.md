@@ -6,7 +6,7 @@
 
 La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » de « bon » ni le « an » de « banc ».
 
-## Le Shem
+## Le shem
 
 (*Paʾran* / פָּארָן) — ==le grand désert== au midi de [[Kenaʿan]], entre le pays et la péninsule.
 

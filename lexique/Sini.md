@@ -4,7 +4,7 @@
 
 *Si-NI* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*Sini* / הַסִּינִי) — probablement un peuple de la ==côte libanaise==, peut-être le site de Sin, entre Arqa et Tripoli.
 

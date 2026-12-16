@@ -6,7 +6,7 @@
 
 Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
 
-## Le Shem
+## Le shem
 
 (*Girgashi* / הַגִּרְגָּשִׁי) — un peuple kenaʿani dont ==les textes ougaritiques attestent la présence==.
 

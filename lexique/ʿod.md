@@ -29,7 +29,7 @@ Il dit ==plus jamais==. La continuation qu'il portait devient ==une porte
 close==.
 
 Et le corpus s'en sert pour poser l'engagement le plus large qu'il ait énoncé
-jusque-là. Après les eaux, **ʾElohim** établit sa **berith** avec [[Noaḥ]] et
+jusque-là. Après les eaux, **ʾElohim** établit sa **Berith** avec [[Noaḥ]] et
 avec tout ce qui vit, et la clause est celle-ci :
 
 > *we-loʾ ʿod* — et ==jamais plus== toute chair ne sera tranchée par les eaux du
@@ -61,7 +61,7 @@ d'être dans le récit.==
 
 ## Ce sur quoi cette fiche repose
 
-*Bereshit* 8 pour *we-loʾ ʿod* dans la **berith** noachide, *Bereshit* 18 pour
+*Bereshit* 8 pour *we-loʾ ʿod* dans la **Berith** noachide, *Bereshit* 18 pour
 [[ʾAḇraham]] debout et pour les reprises de l'intercession.
 
 ## Voir aussi

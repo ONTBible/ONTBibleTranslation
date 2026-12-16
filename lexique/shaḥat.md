@@ -39,7 +39,7 @@ Relève ses seize emplois de *Genèse* 1-19, et regarde où ils tombent :
 
 ==Deux lieux, et aucun autre.== Les eaux, et [[Sedom]]. Ce verbe n'a pas d'autre emploi dans toute cette étendue : le corpus ne s'en sert pas pour un objet cassé, pour une récolte perdue, pour une ville prise à la guerre. Il le réserve à ==ce qui cesse d'être tenable==.
 
-Et c'est par ce mot que la **berith** de *Genèse* 9 est formulée : ce qui est promis n'est pas décrit positivement, c'est ==la non-répétition de ce verbe==. *Loʾ yihyeh ʿod mabbul le-shaḥet ha-ʾarets*.
+Et c'est par ce mot que la **Berith** de *Genèse* 9 est formulée : ce qui est promis n'est pas décrit positivement, c'est ==la non-répétition de ce verbe==. *Loʾ yihyeh ʿod mabbul le-shaḥet ha-ʾarets*.
 
 ## Ce qu'[[ʾAḇraham]] demande
 

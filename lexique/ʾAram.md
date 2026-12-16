@@ -4,7 +4,7 @@
 
 *A-RAM* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*ʾAram* / אֲרָם) — ==les Araméens==, peuples des steppes et des cités de Syrie et de haute Mésopotamie.
 

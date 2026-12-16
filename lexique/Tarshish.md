@@ -6,7 +6,7 @@
 
 Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
 
-## Le Shem
+## Le shem
 
 (*Tarshish* / תַּרְשִׁישׁ) est ==un port à l'extrémité occidentale de la Méditerranée== — probablement dans l'Hispanie. Le bout du monde navigable.
 

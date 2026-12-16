@@ -7,11 +7,11 @@ Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב*
 
 Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
-## Le Shem
+## Le shem
 
 (*Moʾaḇ* / מוֹאָב) — le corpus l'entend comme *me-ʾaḇ* (*me-ʾaḇ* / מֵאָב) : ==du père==.
 
-==Le **Shem** inscrit l'origine dans le nom==, et cette origine est celle que le récit vient de raconter.
+==Le **shem** inscrit l'origine dans le nom==, et cette origine est celle que le récit vient de raconter.
 
 ## Ce que le corpus en fait
 

@@ -4,7 +4,7 @@
 
 *ʾOu-ZAL* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*ʾOuzal* / אוּזָל) — probablement ==Sanaa==, l'actuelle capitale du Yémen, dont le nom antique *Awzal* est attesté.
 

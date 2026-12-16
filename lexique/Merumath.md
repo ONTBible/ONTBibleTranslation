@@ -20,11 +20,11 @@ Rien. C'est tout le propos.
 
 Alors [[Teraḥ]] demande une hache. Il taille un corps neuf dans une autre pierre, y pose la tête tombée, et broie le reste. Ce qui se tient debout à la fin n'est plus rien de ce qui était là — et porte pourtant le même nom.
 
-## Pourquoi ce n'est pas un **Shem**, et pourquoi il en porte quand même la marque
+## Pourquoi ce n'est pas un **shem**, et pourquoi il en porte quand même la marque
 
-Le §3.2 dit du **Shem** qu'il est ==l'acte d'existence fonctionnelle== : nommer, c'est faire entrer dans l'ordre. Or ce nom-ci se transfère d'un bloc à l'autre par la décision d'un ouvrier, un matin, parce qu'une tête s'est détachée.
+Le §3.2 dit du **shem** qu'il est ==l'acte d'existence fonctionnelle== : nommer, c'est faire entrer dans l'ordre. Or ce nom-ci se transfère d'un bloc à l'autre par la décision d'un ouvrier, un matin, parce qu'une tête s'est détachée.
 
-Un nom qu'on déplace à la main n'est l'existence de personne. Mais il reste un nom propre, et le lecteur doit pouvoir le toucher pour comprendre pourquoi il n'en est pas un. C'est l'arbitrage de l'auteur du 7 septembre 2026 : les noms d'idoles du *Ḥazon Avraham* reçoivent la couche des ==Shemot== — non parce qu'ils portent, mais pour qu'on puisse voir qu'ils ne portent rien.
+Un nom qu'on déplace à la main n'est l'existence de personne. Mais il reste un nom propre, et le lecteur doit pouvoir le toucher pour comprendre pourquoi il n'en est pas un. C'est l'arbitrage de l'auteur du 7 septembre 2026 : les noms d'idoles du *Ḥazon Avraham* reçoivent la couche des ==shemot== — non parce qu'ils portent, mais pour qu'on puisse voir qu'ils ne portent rien.
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
@@ -40,4 +40,4 @@ Et le passage par le grec a effacé ce qu'on voudrait savoir : cette langue ==n'
 
 ## Voir aussi
 
-[[Barisat]], le dieu de bois que le feu mange, et dont le nom annonce aussi son sort. [[Nahon]], celui de fer, aux pieds de qui on le trouve. [[Teraḥ]], qui le taille. Et **Shem**, pour ce qu'un vrai nom engage.
+[[Barisat]], le dieu de bois que le feu mange, et dont le nom annonce aussi son sort. [[Nahon]], celui de fer, aux pieds de qui on le trouve. [[Teraḥ]], qui le taille. Et **shem**, pour ce qu'un vrai nom engage.

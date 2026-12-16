@@ -20,7 +20,7 @@ Gaḇriʾel (*Gaḇriʾel* / גַּבְרִיאֵל) se compose de *geḇer* (ג
 
 *Geḇer* vient de *gaḇar* (גָּבַר) — l'emporter, prévaloir. C'est la racine de la
 **geḇurah**, la capacité d'accomplir, et celle du **gibbor**, celui qui pèse. Le
-nom dit donc : ==la **geḇurah** de **ʾEl**==.
+nom dit donc : ==la **Geḇurah** de **ʾEl**==.
 
 Et remarque où il pointe. Il ne dit pas ce que Gaḇriʾel est ; il dit ==ce que
 **ʾEl** fait==. Comme [[Mikhaʾel]] — « qui est comme **ʾEl** ? » — et comme
@@ -69,7 +69,7 @@ que le nom porte : ==pas de caractère, pas d'histoire, pas de préférence==.
 ==Elle ne repose sur aucun texte écrit de l'ONT.== C'est à dire franchement, et
 c'est rare : Gaḇriʾel n'apparaît dans aucune **parashah** rédigée à ce jour.
 
-Elle repose sur trois choses seulement — la décomposition de son **Shem**, qui
+Elle repose sur trois choses seulement — la décomposition de son **shem**, qui
 est sûre ; la structure du **malʾakh** telle que le corpus la donne partout
 ailleurs ; et le fait que ses deux compagnons de fonction, [[Mikhaʾel]] et
 [[Rafaʾel]], ont leur fiche et paraissent, eux, dans des livres écrits.
@@ -78,6 +78,6 @@ Elle sera donc reprise, et il faut s'y attendre. *Daniel* le fait paraître deux
 fois, et les *Besorot* une fois encore ; aucun des deux n'est écrit. ==Le
 personnage ne changera pas — ce que le corpus en dit, oui.==
 
-C'est aussi ==la première fiche d'un **Shem** de fonction== depuis que le §2.10
+C'est aussi ==la première fiche d'un **shem** de fonction== depuis que le §2.10
 distingue un office d'un porteur. Elle se garde donc de la biographie : il n'y en
 a pas à écrire.

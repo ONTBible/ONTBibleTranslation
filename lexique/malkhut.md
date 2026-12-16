@@ -48,7 +48,7 @@ Il lui explique que tant qu'un certain homme sera vivant sur l'*ʾadamah*, *tu n
 
 Le mot monte enfin là où il ne peut plus se compter en années.
 
-Un chant dit que **YHWH** a établi son trône dans les *shamayim*, *et sa **malkhut** gouverne sur tout* (*u-malkhuto ba-kol mashalah* / וּמַלְכוּתוֹ בַּכֹּל מָשָׁלָה) — le verbe est celui de la gouvernance déléguée, celui-là même qui est donné aux luminaires sur le temps.
+Un chant dit que **YHWH** a établi son trône dans les *shamayim*, *et sa **Malkhut** gouverne sur tout* (*u-malkhuto ba-kol mashalah* / וּמַלְכוּתוֹ בַּכֹּל מָשָׁלָה) — le verbe est celui de la gouvernance déléguée, celui-là même qui est donné aux luminaires sur le temps.
 
 Un autre va plus loin et prend le mot par son point faible. Toute **malkhut** d'homme se date : elle a une première année et une dernière. Alors le chant écrit *ta **malkhut** est une **malkhut** de tous les **ʿolam*** (*malkhutekha malkhut kol ʿolamim* / מַלְכוּתְךָ מַלְכוּת כָּל עֹלָמִים). ==Il ne dit pas qu'elle est grande, il dit qu'on ne peut pas en compter les années== — et l'**ʿolam** est très exactement l'horizon que le regard n'atteint pas.
 

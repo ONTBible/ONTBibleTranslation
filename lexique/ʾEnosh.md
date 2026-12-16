@@ -6,7 +6,7 @@
 
 Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
 
-## Le Shem
+## Le shem
 
 Il y a plusieurs façons de dire « humain » dans cette langue, et elles ne disent pas la même chose. C'est une richesse que le français n'a pas, et qu'il faut tenir.
 
@@ -38,7 +38,7 @@ Sa maison : [[Shet]] son père, [[Ḥawwah]] sa grand-mère.
 
 Sa ligne : elle mène à [[Ḥanokh-qui-marche-avec-ʾElohim]], [[Metoushelaḥ]] et [[Noaḥ]].
 
-Ce que son **Shem** touche : l'**ʾAdam**, dont il est l'autre face — le mandat d'un côté, la fragilité de l'autre.
+Ce que son **shem** touche : l'**ʾAdam**, dont il est l'autre face — le mandat d'un côté, la fragilité de l'autre.
 
 ## Source
 

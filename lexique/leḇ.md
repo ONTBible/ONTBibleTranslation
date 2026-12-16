@@ -112,7 +112,7 @@ Le témoin porte deux entrées différentes pour ces trois lignes. ==La langue, 
 n'a rien distingué.==
 
 C'est la forme longue que retient le *Shemaʿ* — *de tout ton **leḇaḇ**
-(לְבָבְךָ), de tout ton **Nefesh**, de toute ta force*. Et c'est elle encore
+(לְבָבְךָ), de tout ton **nefesh**, de toute ta force*. Et c'est elle encore
 quand **YHWH** dit à Shemuel que l'homme regarde aux yeux ==et que lui regarde au
 levav== (לַלֵּבָב). Lis bien l'opposition : elle ne met pas l'apparence en face
 du sentiment. Elle met ==ce qui se voit== en face de ==l'endroit où l'on

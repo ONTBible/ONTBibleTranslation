@@ -4,11 +4,11 @@
 
 *Lou-DIM* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*Loudim* / לוּדִים) — un ==peuple d'Afrique du Nord==, dans la sphère de [[Mitsrayim]].
 
-À ne pas confondre avec [[Loud]], fils de [[Shem-fils-de-Noaḥ]] : ==deux peuples distincts portant un **Shem** proche dans deux lignées différentes==. Le corpus les range séparément et ne les relie pas.
+À ne pas confondre avec [[Loud]], fils de [[Shem-fils-de-Noaḥ]] : ==deux peuples distincts portant un **shem** proche dans deux lignées différentes==. Le corpus les range séparément et ne les relie pas.
 
 ## Ce que le corpus en fait
 
@@ -20,7 +20,7 @@ Le corpus ne les reprend pas ailleurs sous cette forme. Ce qu'ils tiennent dans 
 
 Sa maison : [[Mitsrayim]] son père, [[Ḥam]] son grand-père ; ses frères [[ʿAnamim]], [[Lehaḇim]], [[Naftuḥim]], [[Patrusim]], [[Kasluḥim]].
 
-Le **Shem** voisin, dans l'autre lignée : [[Loud]].
+Le **shem** voisin, dans l'autre lignée : [[Loud]].
 
 ## Source
 

@@ -10,7 +10,7 @@ Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syl
 
 La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » de « bon » ni le « an » de « banc ».
 
-## Le Shem
+## Le shem
 
 (*Shinʿar* / שִׁנְעָר) est le nom hébreu de ==la plaine de Mésopotamie méridionale== — le pays des grands fleuves, celui de Sumer et d'Akkad, plus tard celui de Baḇel.
 
@@ -20,9 +20,9 @@ L'étymologie n'est pas assurée, et le corpus ne la propose pas. Ce qu'il donne
 
 Sa fonction dans le récit tient à sa forme, et le texte y insiste.
 
-Après le **mabbul**, l'humanité descend des montagnes et ==trouve une plaine==. Ils s'y établissent, et c'est là qu'ils disent : *bâtissons-nous une ville et une tour dont la tête soit dans les Cieux, et faisons-nous un **Shem**.*
+Après le **mabbul**, l'humanité descend des montagnes et ==trouve une plaine==. Ils s'y établissent, et c'est là qu'ils disent : *bâtissons-nous une ville et une tour dont la tête soit dans les Cieux, et faisons-nous un **shem**.*
 
-Regardez l'opposition que le corpus construit. Sur les montagnes d'[[ʾArarat]], un homme ==se pose== parce qu'**ʾElohim** l'a fait cesser d'errer. Dans la plaine de ==Shinʿar==, des hommes ==se posent== pour ne plus être dispersés, et se donnent un **Shem** à eux-mêmes.
+Regardez l'opposition que le corpus construit. Sur les montagnes d'[[ʾArarat]], un homme ==se pose== parce qu'**ʾElohim** l'a fait cesser d'errer. Dans la plaine de ==Shinʿar==, des hommes ==se posent== pour ne plus être dispersés, et se donnent un **shem** à eux-mêmes.
 
 Le premier reçoit son repos. Les seconds le fabriquent.
 
@@ -36,9 +36,9 @@ La plaine reviendra dans le corpus comme ==le lieu de l'empire==. C'est le pays 
 
 Le repère opposé : [[ʾArarat]], la montagne où [[Noaḥ]] se pose.
 
-Ce que la plaine porte : la ville et la tour, le **Shem** que les hommes se font, et le *balal* qui les disperse.
+Ce que la plaine porte : la ville et la tour, le **shem** que les hommes se font, et le *balal* qui les disperse.
 
-Ce qui reste à écrire : le récit est en *Bereshit* 11, déjà écrit ; cette fiche s'enrichira quand la couche des Shemot y sera portée.
+Ce qui reste à écrire : le récit est en *Bereshit* 11, déjà écrit ; cette fiche s'enrichira quand la couche des shemot y sera portée.
 
 ## Source
 

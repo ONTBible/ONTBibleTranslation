@@ -8,7 +8,7 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
-## Le Shem
+## Le shem
 
 (*Ḥiddeqel* / חִדֶּקֶל) — ==le Tigre==, l'un des deux grands fleuves de Mésopotamie.
 

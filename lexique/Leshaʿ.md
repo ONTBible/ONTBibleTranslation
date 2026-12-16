@@ -6,7 +6,7 @@
 
 Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
 
-## Le Shem
+## Le shem
 
 (*Leshaʿ* / לָשַׁע) — localisation incertaine. Peut-être Laïsh, au septentrion, peut-être un site de la plaine du Yarden.
 

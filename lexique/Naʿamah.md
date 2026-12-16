@@ -8,7 +8,7 @@ Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syl
 
 Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-support, qui porte la voyelle sans ajouter de son. On dit *Na-ʿa-MA*. ==Ne pas l'aspirer== — et ne pas le confondre avec le he initial de *hineni*, qui s'entend, lui.
 
-## Le Shem
+## Le shem
 
 De *naʿam* (*naʿam* / נָעַם) — être agréable, doux. ==La douceur==, au sens de ce qui rend une chose bonne à vivre : un chemin qui va bien, une parole qui repose, un lieu où l'on se tient volontiers.
 
@@ -32,7 +32,7 @@ Le texte le pose et se tait. C'est sa manière, et le silence est ici l'informat
 
 Sa maison : [[Tsillah]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Tuḇal-Qayin]] son frère, [[Yaḇal]] et [[Youḇal]] du premier lit.
 
-Ce que son **Shem** touche : celui d'[[ʿAdah]] et celui de [[Tsillah]] — les trois femmes de cette lignée, nommées par ce qu'elles sont.
+Ce que son **shem** touche : celui d'[[ʿAdah]] et celui de [[Tsillah]] — les trois femmes de cette lignée, nommées par ce qu'elles sont.
 
 ## Source
 

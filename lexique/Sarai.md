@@ -6,7 +6,7 @@
 
 La finale est un ==yod==, qui fait ici une diphtongue : on entend le *a* puis le *i*, ==détachés==, comme dans « haïr ». Ne pas dire *sa-RÉ*.
 
-## Le Shem
+## Le shem
 
 (*Sarai* / שָׂרַי) — de *sar* (*sar* / שַׂר), ==le prince, le chef==, celui qui a autorité. La finale *-ai* est un possessif ancien : ==ma princesse==, ==ma souveraine==.
 
@@ -34,7 +34,7 @@ C'est une femme qui connaît le droit et qui s'en sert.
 
 ## Où ce nom s'arrête
 
-En *Bereshit* 17, dans la même scène qui reformule celui de son **ʾish**, **ʾElohim** dit : *Sarai sa **ʾishshah**, tu ne l'appelleras plus Sarai — car [[Sarah]] est son **Shem**.*
+En *Bereshit* 17, dans la même scène qui reformule celui de son **ʾish**, **ʾElohim** dit : *Sarai sa **ʾishshah**, tu ne l'appelleras plus Sarai — car [[Sarah]] est son **shem**.*
 
 Une seule lettre tombe. ==Le possessif==. Ce qui l'attachait à une maison la quitte, et la dignité reste sans propriétaire.
 

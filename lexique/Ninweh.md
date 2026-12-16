@@ -8,7 +8,7 @@ Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-supp
 
 La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » de « bon » ni le « an » de « banc ».
 
-## Le Shem
+## Le shem
 
 (*Ninweh* / נִינְוֵה) — la grande ville d'Assur, sur le Tigre. Le corpus la fait fonder par [[Nimrod]], qui ==sort de [[Shinʿar]] vers Assur== pour la bâtir.
 
@@ -20,7 +20,7 @@ Yonah reçoit l'ordre d'y aller porter un **daḇar**. Il refuse, prend la mer v
 
 Et quand il finit par parler, ==la ville se retourne==. Le roi descend de son trône, la cendre est prise, et **YHWH** est **naḥam** du mal qu'il avait dit de leur faire.
 
-Yonah en est ==furieux==. Il dit qu'il le savait, que c'est pour cela qu'il avait fui : parce qu'il connaissait **YHWH** comme lent à la colère et grand en **ḥesed**.
+Yonah en est ==furieux==. Il dit qu'il le savait, que c'est pour cela qu'il avait fui : parce qu'il connaissait **YHWH** comme lent à la colère et grand en **Ḥesed**.
 
 Le livre se termine sur une question sans réponse — ==et moi, je n'aurais pas pitié de Ninweh, cette grande ville ?==
 

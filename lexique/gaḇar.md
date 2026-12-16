@@ -38,7 +38,7 @@ C'est la même distinction que le corpus tient entre le **gibbor** et la **geḇ
 
 Le mot sert enfin à dire ce qui gagne à la fin, et là il change de sujet sans changer de sens.
 
-*Car autant les **shamayim** sont hauts au-dessus de l'**ʾeretz*** (*ki khi-gḇoah shamayim* / כִּי כִגְבֹהַּ שָׁמַיִם), *autant son **ḥesed** l'emporte sur ceux qui le craignent* (*gaḇar ḥasdo* / גָּבַר חַסְדּוֹ), *Psaumes* 103:11.
+*Car autant les **shamayim** sont hauts au-dessus de l'**ʾeretz*** (*ki khi-gḇoah shamayim* / כִּי כִגְבֹהַּ שָׁמַיִם), *autant son **Ḥesed** l'emporte sur ceux qui le craignent* (*gaḇar ḥasdo* / גָּבַר חַסְדּוֹ), *Psaumes* 103:11.
 
 Regarde ce verset deux fois, parce qu'il porte ==les deux racines de cette famille de fiches dans une seule ligne== : la hauteur qui mesure l'écart, et l'emportement qui décide de l'issue. Ce qui est au-dessus n'est pas une armée : c'est une fidélité tenue. Et le verbe des eaux du **mabbul** est celui-là même qui dit ce qui a, cette fois, ==recouvert== le reste.
 

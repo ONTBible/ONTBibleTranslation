@@ -4,7 +4,7 @@
 
 *Ba-RED* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*Bared* / בָּרֶד) — d'une racine qui dit ==la grêle==.
 

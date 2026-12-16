@@ -8,7 +8,7 @@ Le *ts* est un ==tsade== : un seul geste, comme dans « tsar ». Jamais deux tem
 
 ==La faute probable est au pluriel.== Un francophone lit `-rim` comme le « im » de « simple », ==nasal==. L'hébreu n'a aucune voyelle nasale : on dit *mits-ri-m*, le `i` de « lit », puis le `m` détaché derrière lui.
 
-## Le Shem
+## Le shem
 
 Ce n'est pas un nom : c'est ==un nom tiré d'un nom==. L'hébreu prend [[Mitsrayim]], le pays, et lui ajoute ==la finale *-i*== : מִצְרִי, celui qui en est. Le procédé est régulier — il donne [[Kenaʿani]] à partir de [[Kenaʿan]], et toute la liste des peuples de *Bereshit* 10 est bâtie ainsi.
 
@@ -22,9 +22,9 @@ Trois formes, et le corpus les emploie toutes trois dès *Bereshit* :
 
 ## La shifḥah dans la tente
 
-Il y a une **shifḥah** dans la tente de [[Sarai]], et le texte ne dit d'elle que deux choses : elle est *mitsrit*, et son **Shem** est [[Hagar]] (*Genèse* 16:1).
+Il y a une **shifḥah** dans la tente de [[Sarai]], et le texte ne dit d'elle que deux choses : elle est *mitsrit*, et son **shem** est [[Hagar]] (*Genèse* 16:1).
 
-Ce n'est pas un état civil. Ce mot-là dit ==d'où elle vient et par quel chemin elle est arrivée là== : [[ʾAḇram]] est descendu en [[Mitsrayim]] quand la famine pressait, il en est remonté avec des troupeaux et des serviteurs, et elle est ce qu'il en a rapporté. Un seul mot, posé avant même son **Shem**, et la descente du chapitre 12 se tient à nouveau dans la tente au chapitre 16.
+Ce n'est pas un état civil. Ce mot-là dit ==d'où elle vient et par quel chemin elle est arrivée là== : [[ʾAḇram]] est descendu en [[Mitsrayim]] quand la famine pressait, il en est remonté avec des troupeaux et des serviteurs, et elle est ce qu'il en a rapporté. Un seul mot, posé avant même son **shem**, et la descente du chapitre 12 se tient à nouveau dans la tente au chapitre 16.
 
 Le corpus construit longtemps à l'avance. [[Hagar]] la Mitsrit sera affligée — *anah* — par sa maîtresse ; et c'est du même verbe que la descendance d'[[ʾAḇraham]] sera un jour affligée ==en [[Mitsrayim]]==. Le mot qui la désigne porte déjà ==le nom du lieu où ce verbe-là reviendra==.
 

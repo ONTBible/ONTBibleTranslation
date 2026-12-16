@@ -6,7 +6,7 @@
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
 
-## Le Shem
+## Le shem
 
 (*Ḥawilah* / חֲוִילָה) — ==le pays de Ḥawilah==, celui que le [[Pishon]] entoure.
 
@@ -20,7 +20,7 @@ Les localisations proposées ne s'accordent d'ailleurs pas entre elles. Pour le 
 
 Et le nom y revient ==trois fois, dans trois lignées différentes== — chez [[Koush]] et chez [[Yoqtan]].
 
-La règle de l'ONT est de ==ne pas fabriquer l'unité de ces occurrences==. Le corpus ne dit pas que c'est le même lieu au sens où un géographe l'entendrait ; il emploie le même **Shem**, et laisse le lecteur porter l'un vers l'autre. ==Relever que le texte réemploie est déjà une information== — la fabriquer en serait une fausse.
+La règle de l'ONT est de ==ne pas fabriquer l'unité de ces occurrences==. Le corpus ne dit pas que c'est le même lieu au sens où un géographe l'entendrait ; il emploie le même **shem**, et laisse le lecteur porter l'un vers l'autre. ==Relever que le texte réemploie est déjà une information== — la fabriquer en serait une fausse.
 
 Ce qui compte ici : ==ce qui ornera le sanctuaire est nommé dans la description du Jardin==.
 

@@ -8,17 +8,17 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
 
-## Le Shem
+## Le shem
 
-Un nom composé et transparent : *shemi* (*shemi* / שְׁמִי) — ==mon **Shem**== — et *ḥazah* (*ḥazah* / חָזָה) : ==il a vu==.
+Un nom composé et transparent : *shemi* (*shemi* / שְׁמִי) — ==mon **shem**== — et *ḥazah* (*ḥazah* / חָזָה) : ==il a vu==.
 
-==Mon **Shem** a vu.==
+==Mon **shem** a vu.==
 
 ## Ce que le corpus en fait
 
 Il est ==le chef des **ʿirin**==, ceux qui ont quitté leur garde.
 
-Et son **Shem** ==porte la mémoire de la transgression collective==. C'est là ce qu'il faut voir : dans un corpus où *ḥazah* est le verbe de la vision prophétique — celui du *maḥazeh*, celui du *ḥazon* —, ==le chef de ceux qui ont franchi le domaine s'appelle *ce que mon nom a vu*==.
+Et son **shem** ==porte la mémoire de la transgression collective==. C'est là ce qu'il faut voir : dans un corpus où *ḥazah* est le verbe de la vision prophétique — celui du *maḥazeh*, celui du *ḥazon* —, ==le chef de ceux qui ont franchi le domaine s'appelle *ce que mon nom a vu*==.
 
 La faculté est la même. ==Voir ce qui est voilé== peut se recevoir ou se prendre, et la différence n'est pas dans l'acte mais dans le mandat.
 

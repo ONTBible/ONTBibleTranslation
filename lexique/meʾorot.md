@@ -18,7 +18,7 @@ Chez les peuples voisins, le soleil et la lune ==sont des dieux==, avec des noms
 
 Le récit hébreu les mentionne — ==et ne les nomme pas==. Il dit « le grand porte-lumière » et « le petit porte-lumière ». Les mots hébreux pour soleil et lune existent pourtant, et il ne les emploie pas ici.
 
-Ce n'est pas de la pudeur. ==Refuser un nom, c'est refuser une existence fonctionnelle== — le §3.2 le pose pour le **Shem** : nommer, c'est faire entrer dans l'ordre. Ne pas nommer les deux plus grands dieux du voisinage, c'est dire qu'ils ==n'ont pas de place à ce rang==.
+Ce n'est pas de la pudeur. ==Refuser un nom, c'est refuser une existence fonctionnelle== — le §3.2 le pose pour le **shem** : nommer, c'est faire entrer dans l'ordre. Ne pas nommer les deux plus grands dieux du voisinage, c'est dire qu'ils ==n'ont pas de place à ce rang==.
 
 ## Et ce que le mot leur donne à la place
 

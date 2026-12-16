@@ -17,7 +17,7 @@ Dis « bateau », puis garde la même position de lèvres sans les fermer : c'es
 
 ## Un nom voisin, à ne pas confondre
 
-Le pays de Saba s'écrit [[Sheḇaʾ]] — même son à l'oreille française, ==et ce n'est pas le même mot==. Il finit par un ==alef==, celui-ci par un ==ayin==. Deux lettres, deux **Shem**, deux choses : un nombre et un peuple.
+Le pays de Saba s'écrit [[Sheḇaʾ]] — même son à l'oreille française, ==et ce n'est pas le même mot==. Il finit par un ==alef==, celui-ci par un ==ayin==. Deux lettres, deux **shem**, deux choses : un nombre et un peuple.
 
 C'est le cas que le §2.9 nomme à propos d'Elishah et d'Elishaʿ : ==deux noms que l'hébreu n'a jamais confondus==, et qu'une seule graphie française fondrait.
 

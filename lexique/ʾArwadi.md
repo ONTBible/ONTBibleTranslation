@@ -4,7 +4,7 @@
 
 *ʾAr-wa-DI* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*ʾArwadi* / הָאַרְוָדִי) — ==Arvad==, île-cité phénicienne au large de la côte syrienne.
 

@@ -6,11 +6,11 @@
 
 Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
-## Le Shem
+## Le shem
 
 Tournez-vous pour vous orienter. Dans ce monde, on ne se tourne pas vers le septentrion — ==on fait face au levant==.
 
-C'est tout le sens de (*qedem* / קֶדֶם), la racine du **Shem**. Le mot dit ==ce qui est devant==, et de là deux choses que le français sépare et que l'hébreu tient ensemble :
+C'est tout le sens de (*qedem* / קֶדֶם), la racine du **shem**. Le mot dit ==ce qui est devant==, et de là deux choses que le français sépare et que l'hébreu tient ensemble :
 
 - ==l'orient==, parce que c'est la direction qu'on a en face quand on s'oriente ;
 - ==l'ancien==, ==ce qui vient avant==, l'origine, les temps d'autrefois.
@@ -25,11 +25,11 @@ Elle traverse le corpus, et à chaque fois elle emporte les deux sens avec elle.
 
 Le Jardin est planté (*mi-qedem* / מִקֶּדֶם) — à l'orient, ou depuis l'origine ; les deux lectures tiennent, et l'ONT ne les sépare pas. Les **keruḇim** sont postés à l'orient du Jardin, du côté d'où l'on regarde. Et quand [[Lot]] choisit le bassin du [[Yarden]], le texte dit qu'il part *mi-qedem* — un déplacement vers l'orient qui est, dans ce récit, ==un éloignement fonctionnel==.
 
-C'est pourquoi un peuple nommé « ceux de devant » n'est pas seulement situé sur une carte. Le **Shem** le place ==du côté de l'origine==, dans la direction d'où l'on vient.
+C'est pourquoi un peuple nommé « ceux de devant » n'est pas seulement situé sur une carte. Le **shem** le place ==du côté de l'origine==, dans la direction d'où l'on vient.
 
 ## Ce que le texte en dit, et pas davantage
 
-Une ligne. Ils sont le troisième nom de la liste des dix peuples que **YHWH** énumère à [[ʾAḇram]] après la **berith** coupée entre les morceaux, entre le Qenizi et le [[Ḥitti]].
+Une ligne. Ils sont le troisième nom de la liste des dix peuples que **YHWH** énumère à [[ʾAḇram]] après la **Berith** coupée entre les morceaux, entre le Qenizi et le [[Ḥitti]].
 
 Aucune ville ne leur est donnée, aucun territoire précisé, aucun acte. ==Ils n'apparaissent nulle part ailleurs dans tout le corpus== — ni dans la table des nations, ni dans les récits de conquête, ni chez les **neḇiʾim**. C'est le seul peuple de cette liste dont on ne saura jamais rien de plus.
 
@@ -37,7 +37,7 @@ Le silence est ici l'information, et il faut le laisser tel quel. Un nom qui ne 
 
 ## Ce que la fiche porte
 
-Elle repose sur *Genèse* 15:19, unique mention, et sur la racine *qedem* telle que le corpus l'emploie déjà ailleurs. Contrairement aux autres *Shemot* de cette liste, ==il n'y a rien à attendre== : aucun livre à venir ne les reprendra. La fiche est complète parce que le corpus l'est.
+Elle repose sur *Genèse* 15:19, unique mention, et sur la racine *qedem* telle que le corpus l'emploie déjà ailleurs. Contrairement aux autres *shemot* de cette liste, ==il n'y a rien à attendre== : aucun livre à venir ne les reprendra. La fiche est complète parce que le corpus l'est.
 
 ## Voir aussi
 

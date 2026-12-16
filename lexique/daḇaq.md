@@ -54,7 +54,7 @@ devenu une prise.
 C'est un mot de surfaces et de mains. L'hébreu l'emploie pour des mottes de terre
 que la pluie soude en un seul bloc (*uregavim yedubbaqu* / וּרְגָבִים יְדֻבָּקוּ, *Job*
 38:38), pour une tache qui est restée dans une paume (*u-ḇe-khappai daḇaq muʾum* /
-וּבְכַפַּי דָּבַק מֻאוּם, *Job* 31:7), pour un **Nefesh** qui **daḇaq** à la poussière et n'arrive
+וּבְכַפַּי דָּבַק מֻאוּם, *Job* 31:7), pour un **nefesh** qui **daḇaq** à la poussière et n'arrive
 plus à se relever (*daḇqah le-ʿafar nafshi* / דָּבְקָה לֶעָפָר נַפְשִׁי, *Psaumes* 119:25).
 
 ==Et c'est ce même mot, sans changer d'un degré==, que le corpus emploie pour un
@@ -151,7 +151,7 @@ est ==un clan==. Personne n'éprouve rien. Le verbe dit seulement que le champ e
 la tribu ==ne se sépareront pas==, et que si une loi doit exister, c'est pour
 empêcher qu'on les décolle.
 
-Et le même psaume qui disait le **Nefesh** collé à la poussière emploie le verbe
+Et le même psaume qui disait le **nefesh** collé à la poussière emploie le verbe
 une seconde fois, ==à la première personne et vers le haut== :
 
 > je **daḇaq** à tes témoignages (*daḇaqti ḇe-ʿedwoteikha* / דָּבַקְתִּי בְעֵדְוֺתֶיךָ) —

@@ -35,7 +35,7 @@
 
 - *Genèse* 1:6-10 : séparation des eaux et apparition du sec.
 - *Genèse* 7:11 : eaux d'en haut et d'en bas.
-- *Genèse* 8:20-22 : **ʿOlah** (*ʿolah* / עֹלָה), re-création et stabilisation du monde.
+- *Genèse* 8:20-22 : **ʿolah** (*ʿolah* / עֹלָה), re-création et stabilisation du monde.
 
 ---
 

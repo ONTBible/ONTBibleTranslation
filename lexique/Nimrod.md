@@ -4,11 +4,11 @@
 
 *Nim-ROD* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 L'étymologie est incertaine, et le corpus ne la propose pas. On y entend peut-être *marad* (*marad* / מָרַד) — ==se rebeller, résister== — mais rien dans le texte ne le confirme.
 
-Et c'est un fait à relever plutôt qu'à combler : ==le texte ne commente pas ce **Shem**==, alors qu'il commente presque tous les autres de ce chapitre. Il laisse ==le récit établir l'homme==.
+Et c'est un fait à relever plutôt qu'à combler : ==le texte ne commente pas ce **shem**==, alors qu'il commente presque tous les autres de ce chapitre. Il laisse ==le récit établir l'homme==.
 
 Ce qu'il dit, en revanche, est sa provenance : il sort de [[Koush]], fils de [[Ḥam]]. Or la lignée de [[Ḥam]] porte ==la chaleur vitale, la fécondité, la force qui bâtit==. ==Nimrod== en est cette puissance ==portée à son expression politique et militaire maximale==.
 
@@ -38,7 +38,7 @@ Sa maison : [[Koush]] son père, [[Ḥam]] son grand-père, [[Noaḥ]] son arri�
 
 Ce qu'il fonde : [[Baḇel]], [[ʾErekh]], [[ʾAkkad]], [[Ninweh]].
 
-Ce que son **Shem** touche : les **gibborim** et les **Nefilim** d'avant le **mabbul**, et le *mamlakhah* dont il est le premier.
+Ce que son **shem** touche : les **gibborim** et les **nefilim** d'avant le **mabbul**, et le *mamlakhah* dont il est le premier.
 
 ## Source
 

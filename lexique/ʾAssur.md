@@ -6,11 +6,11 @@
 
 Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de « lune ».
 
-## Le Shem
+## Le shem
 
 (*ʾAssur* / אַשּׁוּר) porte trois choses à la fois, et c'est rare : ==le territoire==, ==la puissance== qui en sort, et ==le dieu national assyrien== dont la ville capitale portait le nom.
 
-Le **Shem** ne distingue pas le pays de son dieu. C'est une chose que le monde antique faisait couramment, et que le corpus laisse voir sans la commenter.
+Le **shem** ne distingue pas le pays de son dieu. C'est une chose que le monde antique faisait couramment, et que le corpus laisse voir sans la commenter.
 
 ## Ce que le corpus en fait
 

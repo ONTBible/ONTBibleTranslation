@@ -4,7 +4,7 @@
 
 *Ge-RAR* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*Gerar* / גְּרָר) — une ville au ==midi de [[Kenaʿan]]==, sur la route qui descend vers [[Mitsrayim]].
 

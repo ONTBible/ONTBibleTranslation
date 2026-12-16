@@ -7,7 +7,7 @@ Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב*
 
 Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
-## Le Shem
+## Le shem
 
 (*Saḇtaʾ* / סַבְתָּא) — probablement ==une ville portuaire de l'Arabie du Sud==, peut-être Shabwat, capitale du royaume de Hadramaout.
 

@@ -4,7 +4,7 @@
 
 *A-NER* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*ʿAner* / עָנֵר) — l'un des trois alliés d'[[ʾAḇraham]], *baʿalei ḇerit* — ==maîtres d'alliance== avec lui.
 

@@ -4,7 +4,7 @@
 
 *ʿAz-ZA* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*ʿAzzah* / עַזָּה) — ==Gaza==, sur la côte, au point où la route d'[[Mitsrayim]] entre en [[Kenaʿan]].
 

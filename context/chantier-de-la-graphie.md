@@ -164,6 +164,63 @@ nomme quelqu'un ou un lieu ; un intraduisible dit ce qu'est une chose==. Une
 catégorie d'êtres est donc un intraduisible, même au pluriel et même avec une
 majuscule.
 
+## La prononciation du ḇ et du w — question posée à l'auteur
+
+Relevé d'ANA du 16 décembre 2026, sur Khan, *The Tiberian Pronunciation
+Tradition of Biblical Hebrew* I (OBP 2020, CC BY 4.0) : §I.1.2, p. 150-154 ;
+§I.1.6, p. 171-190 ; et Gesenius §6n.
+
+- En tibérien (la tradition qui a posé les points que l'ONT translittère), le
+  bet sans dagesh est un **[v] labio-dental** (Khan, p. 150 et 153). Le vav
+  consonne est **le même [v]** dans la tradition palestinienne, d'après
+  al-Fāsī (Khan, p. 152-153). Le *Hidāyat al-Qāriʾ* ne le dit que du vav en
+  fin de mot. Notices KB-0074 et KB-0075 (PR #203 d'ANA).
+- Avant les massorètes, le vav se disait [w] (grec ου, latin *u*) ; le bet,
+  [b]. **Aucune source lue ne donne [β]** pour le bet spirant.
+- **À corriger d'un seul tenant, après la réponse de l'auteur** :
+  - `CLAUDE.md` l.1783-1791 et l.2749-2751 : « [β] est la reconstruction de
+    l'hébreu ancien », « le bilabial est la valeur ancienne ». Écrit dans #195,
+    sans source ;
+  - l.2682 : « Ne jamais le dire `v` » pour le vav ;
+  - 50 fiches au gabarit « entre les deux lèvres » ;
+  - `ʿanaw.md`, `toḇ-wa-raʿ.md` (« jamais un *v* ») et `YHWH.md` (« ce *v*
+    tardif… vingt-cinq siècles »).
+  `daḇaq.md` (« comme dans vase ») porte déjà la valeur tibérienne.
+- La graphie garde `ḇ` et `w` séparés, quelle que soit la réponse : deux
+  lettres, même pour un seul son. C'est le principe du he final au §2.9.
+
+## Les paragraphes de lecture — après les majuscules
+
+Demande de l'auteur à la session iOS : la lecture n'a pas de paragraphes, *« c'est
+un peu indigeste »*. La liseuse fond tous les versets d'une section en un bloc,
+parce que le vault met presque toujours une ligne vide entre deux versets.
+
+Décision de l'auteur du 16 décembre 2026, au sélecteur : ==les blancs du scribe,
+plus des paragraphes de sens==.
+
+- **Kenesset** : on coupe toujours là où le scribe a laissé un blanc, *petuḥah*
+  ou *setumah*. C'est la même raison qui fait d'une unité ONT une **parashah**
+  (§2.3). À l'intérieur des blocs trop longs, le vault propose des paragraphes
+  de sens, que l'auteur valide.
+- **Livres sans témoin hébreu** : seulement des paragraphes de sens.
+- **La marque** : un paragraphe Markdown, donc une ligne vide entre deux
+  paragraphes, et les versets d'un même paragraphe dans le même bloc. Rien de
+  neuf à lire pour le pipeline, qui en fait déjà un seul `Block::Verses`.
+- **Pourquoi pas les blancs seuls** : mesuré sur `morphhb/wlc/Gen.xml`, il y a
+  92 blancs dans Genèse (42 pe, 50 samekh). Sur Gn 1-19, ils donnent 51
+  paragraphes, la plupart de 2 à 5 versets, mais sept de plus de 20, dont un
+  de 71.
+
+Ordre de travail :
+1. `scripts/importer-les-textes-sources.py` garde les `<seg type="x-pe">` et
+   `x-samekh` qu'il jette aujourd'hui (un champ par verset) ;
+2. le regroupement de *Bereshit* ;
+3. la règle s'écrit au §2.3 de `CLAUDE.md`.
+
+La liseuse (iOS) rend un bloc par paragraphe. Une unité qui n'a que des blocs
+d'un seul verset garde la fusion actuelle, si bien que rien ne se dégrade
+pendant la transition.
+
 ## Les ḥuqqot sortent du public — juste après la graphie
 
 Décision de l'auteur du 16 décembre 2026 : *« je veux que le dossier chuqqot
@@ -190,7 +247,7 @@ l'instant toutes les huqqot sont en atelier. »* Moment choisi au sélecteur :
   et servir `huqqot/in-writing/` à l'atelier. Tant qu'il ne l'a pas appris,
   rien ne régresse : aucun lecteur ne voit les ḥuqqot aujourd'hui, l'atelier
   compris.
-- **Le site** nomme le dossier dans `scripts/verifier-composition.py`.
+- **Le site** n'a rien à suivre : aucun de ses fichiers ne lit ce dossier. Le `/chuqqot` de son `scripts/verifier-composition.py` est l'adresse de sa page. Je l'avais d'abord cru sur la foi d'un `grep`, sans lire la ligne.
 - **L'histoire git garde ce qui a été public.** Les dix textes y restent
   lisibles aux commits passés : seule une réécriture de l'historique les
   effacerait, et elle n'est pas demandée.
