@@ -7702,3 +7702,36 @@ raisonnement.
 les sorties ; la ligne « Apply complete » passe avant elles. Le plan complet,
 refait juste après avec l'environnement exact du script, a rendu « No changes »
 : c'est lui la preuve, pas le relevé.
+
+## 16 décembre 2026, le matin — la graphie réformée, d'un seul tenant
+
+**Ce qui traverse** : le vault écrit désormais la graphie que l'auteur a voulue
+« tout d'un coup ». ḥ pour le het, w pour le vav consonne, ḇ pour le bet
+spirant, ʾ et ʿ partout (alef muet compris), les préfixes au trait d'union, et
+le redoublement propre au mot (ʾishshah). Fusionnée ce matin : vault #197, #204,
+#205 et #199. ==148 clés du lexique et des Shemot changent==, et le site les
+redirige : #283, en production à 10:45Z, 297 redirections d'un seul saut.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | #197 : la conversion, alignée sur l'hébreu pointé du témoin, et la table `context/renommages-de-la-graphie.json` (des clés vivantes aux clés finales, vérifiée contre deux constructions réelles du pipeline). #204 : un intraduisible s'écrit en minuscule, sauf quand il désigne celui d'ʾElohim (§2.5). #205 : toute citation s'écrit « *…* » (§2.13). #199 : les ḥuqqot quittent le vault public pour `huqqot/in-writing/` du dépôt privé (droit atelier). #201 : les blancs du scribe sont relevés, pour les paragraphes de lecture |
+| `ONTBibleApp` | ==aucun identifiant d'unité ni de livre ne change== : les noms de livres attendent l'étape 5, avec la migration des données des lecteurs. #661 apprend `huqqot/` au pipeline, et sert son `in-writing/` à l'atelier. L'onglet devient « Ḥuqqot ». Reste à faire : le pipeline émet le `>` des citations des fiches comme du texte (35 paragraphes, visible en production), à émettre en `quote` ; et la liseuse rendra un bloc par paragraphe |
+| `ONTBibleWebapp` | #283 : les redirections, le libellé « Ḥuqqot », la prose réformée. Sa garde de composition, qui ne visitait que 33 pages fixes, a vérifié les 379 fiches et les 47 unités : aucune faute |
+
+**Une épreuve qui passe par accident n'éprouve rien.** Le contrôle de collision
+de la KB mettait les lettres savantes à l'abri, puis sa dernière expression les
+supprimait. L'épreuve écrite pour Haran (הָרָן) et Ḥaran (חָרָן) passait quand
+même : « aran » diffère encore de « haran ». C'est *shaḇat* et *shaḥat*, tous
+deux réduits à « shaat », qui l'ont montré. ==Un instrument se valide sur un cas
+où la mauvaise réponse échouerait==, pas seulement sur un cas dont on connaît
+la réponse.
+
+**Une règle écrite sans source a tenu une nuit.** La règle de #195 donnait au
+bet spirant une prononciation bilabiale, présentée comme « la valeur ancienne ».
+La session des langues sources a lu Khan (2020) : la tradition tibérienne le dit
+[v]. Elle a écrit les notices KB-0074 et KB-0075, et l'auteur a tranché : bet
+[v], vav [w].
+
+**Ce qu'un `grep` compte n'est pas ce qu'il dit.** Le vault a annoncé au site
+que son `verifier-composition.py` lisait le dossier des ḥuqqot, sur la foi d'un
+compte de mots. C'était l'adresse d'une page du site, et le site l'a montré.
