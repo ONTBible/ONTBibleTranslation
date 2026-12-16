@@ -22,7 +22,7 @@ l'un de l'autre==, avec le même mot et le même suffixe.
 
 > « *ʾal naʾ tabbit ʾaḥarekha* » — « *ne regarde pas ==derrière toi==* ».
 
-*Bereshit* 17. La **Berith** est posée, et **ʾElohim** la porte plus loin que
+*Bereshit* 17. La **Berit** est posée, et **ʾElohim** la porte plus loin que
 l'homme qui la reçoit :
 
 > « *u-le-zarʿakha ʾaḥarekha* » — « *et à ta semence ==après toi==* ».
@@ -30,7 +30,7 @@ l'homme qui la reçoit :
 Même forme, *ʾaḥarekha*. Le français est obligé d'écrire deux mots
 différents ; l'hébreu n'en a écrit qu'un.
 
-## Ce que la formule de la Berith dit exactement
+## Ce que la formule de la Berit dit exactement
 
 Arrêtez-vous sur *zarʿakha ʾaḥarekha*, parce que c'est là que le mot travaille
 le plus.
@@ -93,7 +93,7 @@ corpus :
 > « *ʾaḥar ha-devarim ha-ʾelleh* » — « *après ces **devarim*** ».
 
 C'est la première ligne de *Bereshit* 15, celle qui précède le *maḥazeh* et la
-**berith** des morceaux. La formule ne dit rien du contenu : elle dit seulement
+**berit** des morceaux. La formule ne dit rien du contenu : elle dit seulement
 que ==ce qui vient se tient derrière ce qui précède==, et elle suffit à coudre
 deux récits.
 
@@ -110,7 +110,7 @@ derrière lui »== — avec la préposition du départ (voir la fiche de *min*).
 ## Voir aussi
 
 *min*, la préposition du point de départ, qui se combine avec celle-ci.
-**berith**, dont la formule porte ce mot. **mabbul**, ce qu'on a derrière soi.
+**berit**, dont la formule porte ce mot. **mabbul**, ce qu'on a derrière soi.
 
 ## Ce sur quoi cette fiche repose
 
@@ -118,7 +118,7 @@ Les quarante-deux occurrences du corpus écrit, relevées au témoin :
 vingt-trois *ʾaḥarei*, sept *ʾaḥar*, six *ʾaḥarekha*, quatre *ʾaḥaraw*, un
 *ʾaḥareikhem*, un *meʾaḥaraw*. Les généalogies sont dans *Bereshit* 5 et
 *Bereshit* 11, la datation par le **mabbul** dans *Bereshit* 8, *Bereshit* 10
-et *Bereshit* 11, la formule de la **Berith** dans *Bereshit* 8 et
+et *Bereshit* 11, la formule de la **Berit** dans *Bereshit* 8 et
 *Bereshit* 17, la défense faite à [[Lot]] dans *Bereshit* 19.
 
 ## Formes

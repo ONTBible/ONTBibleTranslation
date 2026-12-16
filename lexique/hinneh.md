@@ -94,7 +94,7 @@ vers son propre acte==, et le donne comme déjà tenu.
   semence. Le verbe est ==accompli== : la dotation est présentée comme faite.
 - « *hineni meviʾ ʾet ha-mabbul* » — « *me voici amenant le **mabbul*** ». Le verbe est
   ==un participe== : l'acte est en cours, sous le doigt.
-- « *ʾani hinneh veriti ʾittakh* » — « *moi, voici ma **Berith** avec toi* ». ==Aucun
+- « *ʾani hinneh veriti ʾittakh* » — « *moi, voici ma **Berit** avec toi* ». ==Aucun
   verbe du tout== : rien qu'un pronom, la particule, et la chose.
 
 Dans les trois, *hinneh* ne prépare pas une information. Il ==produit une
@@ -137,7 +137,7 @@ oppose.
 
 Il faut surtout savoir ceci, qui ne se devine pas : ==les *hineni* de
 *Bereshit* 6 et *Bereshit* 8 — « *me voici détruisant* », « *me voici faisant
-tenir ma **Berith*** » — sont rangés par le témoin sous *hen*, non sous
+tenir ma **Berit*** » — sont rangés par le témoin sous *hen*, non sous
 *hinneh*==. Ils ne mènent donc pas ici. C'est une décision de lexicographe,
 pas un fait du récit, et elle est signalée plutôt que corrigée.
 

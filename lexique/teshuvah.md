@@ -14,7 +14,7 @@ Rien d'intérieur là-dedans. C'est un mouvement, et il se voit — on peut le c
 
 D'où l'écart avec les mots que nous mettons dessus. « Repentance » désigne un sentiment : la culpabilité, le remords, quelque chose qui se passe au-dedans et que personne ne peut vérifier. « Pénitence » est pire encore, qui ajoute l'idée de ==payer== — un mérite, une satisfaction offerte pour compenser. Le corpus ne demande ni l'un ni l'autre. Il demande qu'on ==revienne==.
 
-Ce qui suppose qu'on soit parti de quelque part, et c'est le point. La ==teshuvah== n'est pas un progrès moral, une amélioration de soi : c'est ==le retour vers une présence quittée==. Il y avait une relation, un lieu où l'on se tenait ; on s'en est éloigné ; on y revient. Le mot présuppose la **berith** — on ne revient qu'à ce dont on relevait.
+Ce qui suppose qu'on soit parti de quelque part, et c'est le point. La ==teshuvah== n'est pas un progrès moral, une amélioration de soi : c'est ==le retour vers une présence quittée==. Il y avait une relation, un lieu où l'on se tenait ; on s'en est éloigné ; on y revient. Le mot présuppose la **berit** — on ne revient qu'à ce dont on relevait.
 
 Elle appartient à la même famille que l'**ʾemunah** et la **yirʾah**, et les trois se tiennent : l'**ʾemunah** est l'appui qui ne cède pas, la **yirʾah** est la place occupée, la ==teshuvah== est le retour à cette place quand on l'a quittée. Aucune n'est un état d'âme. Toutes sont ==des manières de se tenir==, vérifiables.
 

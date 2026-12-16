@@ -42,7 +42,7 @@ Prends du recul sur cette liste. ==Ce sont les verbes qu'on emploie pour un obje
 
 Il y a une expression que le corpus emploie quatre fois, toujours dans des récits de catastrophe, et elle est la preuve écrite de tout ce qui précède.
 
-Quand on emmène des jeunes gens d'un palais vaincu pour les former à la cour du vainqueur, on les prend « *de la semence de la **melukhah*** » (*mi-zeraʿ ha-melukhah* / מִזֶּרַע הַמְּלוּכָה). Quand un homme assassine le gouverneur laissé sur place, le récit prend soin de dire qu'il était, lui aussi, « *de la semence de la **melukhah*** ». Un **naviʾ** raconte enfin qu'un empereur a pris quelqu'un « *de la semence de la **melukhah*** » et a coupé une **berith** avec lui.
+Quand on emmène des jeunes gens d'un palais vaincu pour les former à la cour du vainqueur, on les prend « *de la semence de la **melukhah*** » (*mi-zeraʿ ha-melukhah* / מִזֶּרַע הַמְּלוּכָה). Quand un homme assassine le gouverneur laissé sur place, le récit prend soin de dire qu'il était, lui aussi, « *de la semence de la **melukhah*** ». Un **naviʾ** raconte enfin qu'un empereur a pris quelqu'un « *de la semence de la **melukhah*** » et a coupé une **berit** avec lui.
 
 *Zeraʿ* est la semence : ==ce qui contient de quoi se continuer==, et qui dit d'un seul mot la graine et la descendance. Alors la formule se lit d'elle-même. ==La **melukhah** a une lignée== — un canal par lequel elle passe —, et ce canal est ce qu'un vainqueur surveille en premier. On ne prend pas ces jeunes gens parce qu'ils sont nobles : on les prend parce qu'ils sont ==la voie par où la chose pourrait revenir==.
 
@@ -72,7 +72,7 @@ Le mot ==ne paraît pas dans la Torah==, et le corpus de l'ONT ne l'a donc pas e
 
 ## Voir aussi
 
-**melekh**, celui qui reçoit la chose. **malkhut**, la charge une fois tenue. **mamlakhah**, le territoire. **berith**, la structure d'engagement qu'un vainqueur coupe avec la semence qu'il a prise. **naviʾ**, celui qui annonce le dernier tour.
+**melekh**, celui qui reçoit la chose. **malkhut**, la charge une fois tenue. **mamlakhah**, le territoire. **berit**, la structure d'engagement qu'un vainqueur coupe avec la semence qu'il a prise. **naviʾ**, celui qui annonce le dernier tour.
 
 ## Formes
 

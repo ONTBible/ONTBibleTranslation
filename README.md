@@ -269,7 +269,7 @@ une manière d'engager le réel (§1).
 | Kenesset | Nistarot | 38 à 43 | la traversée architecturale |
 | Berit Hadashah | Besorot | 44 à 47 | la fondation |
 | Berit Hadashah | Ketouvim | 48 | la chronique des *gevurot* |
-| Berit Hadashah | Neviʾim (les Igerot) | 49 à 69 | la confrontation dans la *berith* |
+| Berit Hadashah | Neviʾim (les Igerot) | 49 à 69 | la confrontation dans la *berit* |
 | Berit Hadashah | Nistarot | 70 | la traversée architecturale |
 
 Les initiales des quatre modes font *Kenesset* (כְּנֶסֶת), le nom du corpus

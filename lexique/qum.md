@@ -24,17 +24,17 @@ Et c'est aussi le mot qui lance une vie entière : *qum hithallekh ba-ʾarets* �
 
 À la forme causative — *heqim* — le verbe cesse de parler du corps qui se lève et parle de ==ce qu'on met debout==.
 
-Et ici, un fait de comptage qui décide de la fiche : sur les seize emplois de *Genèse* 1-19, ==sept sont la forme causative appliquée à la **berith**==, et à rien d'autre. *Genèse* 6:18, 9:9, 9:11, 9:17, 17:7, 17:19, 17:21. Presque la moitié du verbe, pour un seul objet.
+Et ici, un fait de comptage qui décide de la fiche : sur les seize emplois de *Genèse* 1-19, ==sept sont la forme causative appliquée à la **berit**==, et à rien d'autre. *Genèse* 6:18, 9:9, 9:11, 9:17, 17:7, 17:19, 17:21. Presque la moitié du verbe, pour un seul objet.
 
-Le §3.2 le dit déjà, et le compte le confirme : la **berith** n'est pas ==coupée== (*karat*, le verbe ordinaire des traités), elle est ==faite tenir debout==. La différence est fonctionnelle et non stylistique. Un traité qu'on coupe est un acte entre deux parties qui s'obligent ; ==une chose qu'on met debout tient par celui qui l'a dressée==, et elle continue de tenir même si l'autre s'effondre.
+Le §3.2 le dit déjà, et le compte le confirme : la **berit** n'est pas ==coupée== (*karat*, le verbe ordinaire des traités), elle est ==faite tenir debout==. La différence est fonctionnelle et non stylistique. Un traité qu'on coupe est un acte entre deux parties qui s'obligent ; ==une chose qu'on met debout tient par celui qui l'a dressée==, et elle continue de tenir même si l'autre s'effondre.
 
-C'est exactement pourquoi la **Berith** de *Genèse* 15 est unilatérale. ==On ne dresse pas une pierre à deux==.
+C'est exactement pourquoi la **Berit** de *Genèse* 15 est unilatérale. ==On ne dresse pas une pierre à deux==.
 
 ## D'où vient **maqom**
 
 Le mot **maqom** est bâti sur ce verbe.
 
-Ne le lis pas comme un emplacement, un point sur une carte, un contenant indifférent à ce qu'il contient. Une fois que tu as vu *qum* faire son travail — un corps qui se met debout, une **berith** qu'on dresse —, le nom devient évident : un **maqom** est ==l'endroit où une chose se tient debout==, et qui l'y tient.
+Ne le lis pas comme un emplacement, un point sur une carte, un contenant indifférent à ce qu'il contient. Une fois que tu as vu *qum* faire son travail — un corps qui se met debout, une **berit** qu'on dresse —, le nom devient évident : un **maqom** est ==l'endroit où une chose se tient debout==, et qui l'y tient.
 
 C'est la même racine, et c'est le même geste, une fois pour ce qui se lève et une fois pour le lieu qui le porte.
 

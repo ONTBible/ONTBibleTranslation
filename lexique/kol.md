@@ -56,7 +56,7 @@ Le corpus verrouillé le dit déjà, dans sa glose de *Bereshit* 6 :
 > l'humanité et les bêtes dans le même mot.* »
 
 Retenez la conséquence. Quand la corruption est déclarée sur *kol-basar*, puis
-la destruction annoncée sur *kol-basar*, puis la **Berith** posée avec *kol
+la destruction annoncée sur *kol-basar*, puis la **Berit** posée avec *kol
 basar*, ==ce n'est pas une figure de style qui revient== : c'est le même
 substantif, et il désigne à chaque fois le même bloc — sans qu'on puisse
 décider s'il faut le lire comme un ensemble ou comme une distribution.
@@ -83,7 +83,7 @@ forme absolue tombe comme un poing.
 
 L'hébreu n'a pas de mot pour « aucun ». Il prend *kol* et il le nie.
 
-*Bereshit* 8, la **Berith** noachide :
+*Bereshit* 8, la **Berit** noachide :
 
 > « *we-loʾ yikkaret kol basar ʿod mi-mei ha-mabbul* »
 
@@ -122,7 +122,7 @@ L'hébreu ne l'a jamais fait.
 
 ==La totalisation.== *Kol* ne renforce pas ce qui suit : il en ==fabrique un
 ensemble==, et c'est cet ensemble-là qui devient sujet, objet, ou partie d'une
-**berith**.
+**berit**.
 
 ## Ce sur quoi cette fiche repose
 
@@ -130,7 +130,7 @@ Les cent soixante-dix occurrences du corpus écrit, relevées au témoin : cent
 trente et une à l'état construit, trente-sept à l'état absolu, et deux formes
 suffixées — *kullah*, *le-khullam*. Les treize *kol-basar* de *Bereshit* 6 à
 *Bereshit* 8, la clôture de *Bereshit* 8 sur *ʾet kol*, la négation totalisante
-de la **Berith** noachide, et le *kol ʾasher ʿasah* de *Bereshit* 1. La glose
+de la **Berit** noachide, et le *kol ʾasher ʿasah* de *Bereshit* 1. La glose
 citée est celle de *Bereshit* 6, verrouillée.
 
 ## Formes

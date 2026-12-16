@@ -166,10 +166,10 @@ empêche un état d'être ==sans horizon==.
 Quand ==**ʿolam**== entre dans un construit, le vault translittère ==le groupe
 entier== plutôt que d'en traduire la moitié :
 
-    berith-ʿolam · ʾaḥuzzat-ʿolam · le-dorot-ʿolam · ʿad-ʿolam · le-ʿolam · me-ʿolam
+    berit-ʿolam · ʾaḥuzzat-ʿolam · le-dorot-ʿolam · ʿad-ʿolam · le-ʿolam · me-ʿolam
 
 Couper le construit reviendrait à rendre en français le mot qui porte justement
-ce que le français ne sait pas dire. Et une *berith-==ʿolam==* cesse alors d'être
+ce que le français ne sait pas dire. Et une *berit-==ʿolam==* cesse alors d'être
 un « contrat éternel » — une affirmation sur la structure du temps — pour
 redevenir ce qu'elle est : ==un engagement dont on ne verra pas le terme==, fait
 à des gens qui savent qu'ils vont mourir.
@@ -178,7 +178,7 @@ redevenir ce qu'elle est : ==un engagement dont on ne verra pas le terme==, fait
 
 **malʾakh**, qui n'en a pas et en reçoit un. **naviʾ**, dont le seuil se déplace.
 [[Mosheh]], qui n'en voit que le dos. **kavod**, dont les portes s'ouvrent.
-**berith**, dont la durée se mesure par ce mot. Et la ḥuqqah des quatre modes de
+**berit**, dont la durée se mesure par ce mot. Et la ḥuqqah des quatre modes de
 présence, où les emplois travaillent tous ensemble.
 
 ## Source

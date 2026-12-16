@@ -12,7 +12,7 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 Le nom recouvre en réalité deux choses que le texte ne distingue pas, et il vaut mieux le savoir.
 
-Il y a les ==Hittites d'Anatolie== — une des grandes puissances de l'Âge du Bronze, avec sa capitale à Hattusa, ses archives sur tablettes, ses traités de vassalité rédigés selon une forme que les chercheurs comparent à celle de la **berith**. Un empire qui a tenu tête à [[Mitsrayim]] et signé avec lui le plus ancien traité de paix qu'on possède.
+Il y a les ==Hittites d'Anatolie== — une des grandes puissances de l'Âge du Bronze, avec sa capitale à Hattusa, ses archives sur tablettes, ses traités de vassalité rédigés selon une forme que les chercheurs comparent à celle de la **berit**. Un empire qui a tenu tête à [[Mitsrayim]] et signé avec lui le plus ancien traité de paix qu'on possède.
 
 Et il y a les ==fils de Ḥet== de [[Kenaʿan]] — un groupe installé dans la montagne, autour de [[Ḥevron]], que le récit patriarcal fréquente de près.
 
@@ -20,7 +20,7 @@ Le corpus emploie le même mot pour les deux, sans jamais s'expliquer. ==L'ONT r
 
 ## Ce que le texte en fait ici
 
-Ils sont le quatrième nom de la liste des dix peuples que **YHWH** énumère à [[ʾAvram]] après la **Berith** coupée entre les morceaux — et c'est leur seule apparition dans les unités écrites à ce jour.
+Ils sont le quatrième nom de la liste des dix peuples que **YHWH** énumère à [[ʾAvram]] après la **Berit** coupée entre les morceaux — et c'est leur seule apparition dans les unités écrites à ce jour.
 
 La place vaut d'être notée. Dans cette énumération de peuples dont la plupart sont petits, sans ville ou sans mémoire — [[Qeni]] les forgerons nomades, [[Qadmoni]] dont on ne saura jamais rien —, ==celui-ci est un empire==. La promesse ne recouvre pas seulement des campements : elle nomme aussi ce qui pèse.
 

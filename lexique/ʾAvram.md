@@ -34,15 +34,15 @@ Il lève trois cent dix-huit hommes de sa maison pour aller reprendre ce même [
 
 Le corpus ne fait pas de lui un modèle. Il fait de lui ==quelqu'un à qui il arrive quelque chose==.
 
-## La Berith, tant qu'il est encore ʾAvram
+## La Berit, tant qu'il est encore ʾAvram
 
 C'est en *Bereshit* 15, et c'est capital : ==tout est déjà donné avant que son **shem** ne change==.
 
 Il est mené dehors et invité à compter les étoiles. Il ==**ʾemuna**== en **YHWH** — il s'appuie, il pose son poids — et cela lui est compté à **tsedaqah**.
 
-Puis vient la **Berith** entre les morceaux. Les bêtes sont fendues, la nuit tombe, une torpeur le prend — la même que celle de *Bereshit* 2 —, et ==**YHWH** seul passe entre les pièces==. ʾAvram dort. Rien ne lui est demandé.
+Puis vient la **Berit** entre les morceaux. Les bêtes sont fendues, la nuit tombe, une torpeur le prend — la même que celle de *Bereshit* 2 —, et ==**YHWH** seul passe entre les pièces==. ʾAvram dort. Rien ne lui est demandé.
 
-Une **berith** de ce monde se scelle en marchant ==tous les deux== entre les morceaux : *que je devienne comme ces bêtes si je romps*. Ici l'un des deux dort, et l'autre passe seul. ==L'engagement ne dépend pas de lui==, et c'est pourquoi il tiendra.
+Une **berit** de ce monde se scelle en marchant ==tous les deux== entre les morceaux : *que je devienne comme ces bêtes si je romps*. Ici l'un des deux dort, et l'autre passe seul. ==L'engagement ne dépend pas de lui==, et c'est pourquoi il tiendra.
 
 ## Où ce nom s'arrête
 
@@ -60,7 +60,7 @@ Ce qu'il devient : [[ʾAvraham]].
 
 Sa maison : [[Teraḥ]] son père, [[Sarai]] sa **ʾishshah**, [[Lot]] son neveu, [[Hagar]] la Mitsrit.
 
-Ce que son histoire touche : la **Berith**, l'**ʾemunah**, la **tsedaqah**, **ʾEl ʿElyon** et le **kohen** [[Malki-tsedeq]].
+Ce que son histoire touche : la **Berit**, l'**ʾemunah**, la **tsedaqah**, **ʾEl ʿElyon** et le **kohen** [[Malki-tsedeq]].
 
 ## Source
 

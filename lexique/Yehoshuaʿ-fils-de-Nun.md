@@ -66,9 +66,9 @@ un roi non plus — il n'y a pas encore de roi. Il est ==celui qui fait entrer==
 celui sous lequel une promesse cesse d'être une parole et devient ==du sol sous
 des pieds==.
 
-Vois ce que cela demande. La **Berith** de *Bereshit* 15 est unilatérale —
+Vois ce que cela demande. La **Berit** de *Bereshit* 15 est unilatérale —
 **YHWH** seul passe entre les morceaux, et [[ʾAvram]] dort. Elle nomme un
-domaine, du fleuve de [[Mitsrayim]] au [[Prat]]. Mais une **berith** qui reste
+domaine, du fleuve de [[Mitsrayim]] au [[Prat]]. Mais une **berit** qui reste
 une parole n'a encore rien fait tenir debout : il faut un jour que quelqu'un
 franchisse une eau, compte des collines et trace des limites. Le corpus l'a
 inscrit lui-même dans son apparat : quand il veut dire ==où passe exactement==
@@ -151,5 +151,5 @@ Ce qu'il traverse et ce qu'il prend : [[Yarden]], [[Yeriḥo]], [[ʿAi]].
 Ceux qu'il rencontre : [[Ḥiwwi]], [[ʾEmori]], [[Girgashi]] — les peuples de
 [[Kenaʿan]] dont l'*ʿawon* devait être plein.
 
-**berith**, pour ce qu'il fait toucher terre. **naviʾ**, pour la fonction qui
+**berit**, pour ce qu'il fait toucher terre. **naviʾ**, pour la fonction qui
 n'est pas la sienne. **Shem**, pour ce qu'un nom fait.

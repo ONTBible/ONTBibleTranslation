@@ -23,10 +23,10 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 
 | # | Livre | Court | Hébreu |
 |---|---|---|---|
-| 01 | *Bereshit* (Genèse) | Bereshit | בְּרֵאשִׁית |
+| 01 | *Be-reʾshit* (Genèse) | Be-reʾshit | בְּרֵאשִׁית |
 | 02 | *Shemot* (Exode) | Shemot | שְׁמוֹת |
-| 03 | *Vayiqra* (Lévitique) | Vayiqra | וַיִּקְרָא |
-| 04 | *Bemidbar* (Nombres) | Bemidbar | בְּמִדְבַּר |
+| 03 | *Wa-yiqraʾ* (Lévitique) | Wa-yiqraʾ | וַיִּקְרָא |
+| 04 | *Be-midbar* (Nombres) | Be-midbar | בְּמִדְבַּר |
 | 05 | *Devarim* (Deutéronome) | Devarim | דְּבָרִים |
 | 06 | *Yovelim* (Jubilés) — corpus étendu | Yovelim | יוֹבְלִים |
 
@@ -36,9 +36,9 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 
 | # | Livre | Court |
 |---|---|---|
-| 07 | *Yehoshua* (Josué) | Yehoshua |
+| 07 | *Yehoshuaʿ* (Josué) | Yehoshuaʿ |
 | 08 | *Shoftim* (Juges) | Shoftim |
-| 09 | *Shemuel* (Samuel) | Shemuel |
+| 09 | *Shemuʾel* (Samuel) | Shemuʾel |
 | 10 | *Melakhim* (Rois) | Melakhim |
 
 **Neviʾim Aharonim** (arc émotionnel : destruction → vision → consolation) :
@@ -46,24 +46,24 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 | # | Livre | Court | Note |
 |---|---|---|---|
 | 11 | *Yirmeyahu* (Jérémie) | Yirmeyahu | |
-| 12 | *Ekha* (Lamentations) | Ekha | Attaché à Yirmeyahu — lien historique direct |
-| 13 | *Yehezqel* (Ézéchiel) | Yehezqel | |
-| 14 | *Yeshayahu* (Ésaïe) | Yeshayahu | En dernier : clôture sur la consolation |
+| 12 | *ʾEkhah* (Lamentations) | ʾEkhah | Attaché à Yirmeyahu — lien historique direct |
+| 13 | *Yeḥezqeʾl* (Ézéchiel) | Yeḥezqeʾl | |
+| 14 | *Yeshaʿyahu* (Ésaïe) | Yeshaʿyahu | En dernier : clôture sur la consolation |
 
 **Trei Asar** (les Douze — arc de la crise assyrienne à la clôture prophétique) :
 
 | # | Livre | Court |
 |---|---|---|
-| 15 | *Hoshea* (Osée) | Hoshea |
-| 16 | *Yoel* (Joël) | Yoel |
-| 17 | *Amos* | Amos |
-| 18 | *Ovadyah* (Abdias) | Ovadyah |
+| 15 | *Hosheaʿ* (Osée) | Hosheaʿ |
+| 16 | *Yoʾel* (Joël) | Yoʾel |
+| 17 | *ʿAmos* (Amos) | ʿAmos |
+| 18 | *ʿOvadyah* (Abdias) | ʿOvadyah |
 | 19 | *Yonah* (Jonas) | Yonah |
 | 20 | *Mikhah* (Michée) | Mikhah |
-| 21 | *Nahum* (Nahoum) | Nahum |
-| 22 | *Havaquq* (Habacuc) | Havaquq |
+| 21 | *Naḥum* (Nahoum) | Naḥum |
+| 22 | *Ḥavaqquq* (Habacuc) | Ḥavaqquq |
 | 23 | *Tsefanyah* (Sophonie) | Tsefanyah |
-| 24 | *Haggai* (Aggée) | Haggai |
+| 24 | *Ḥaggai* (Aggée) | Ḥaggai |
 | 25 | *Zekharyah* (Zacharie) | Zekharyah |
 | 26 | *Malʾakhi* (Malachie) | Malʾakhi |
 
@@ -73,18 +73,18 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 
 | # | Livre | Court |
 |---|---|---|
-| 27 | *Tehilim* (Psaumes) | Tehilim |
+| 27 | *Tehillim* (Psaumes) | Tehillim |
 | 28 | *Mishlei* (Proverbes) | Mishlei |
-| 29 | *Iyov* (Job) | Iyov |
+| 29 | *ʾIyyov* (Job) | ʾIyyov |
 
 **Cinq Megillot** (ordre liturgique des fêtes) :
 
 | # | Livre | Court | Fête |
 |---|---|---|---|
-| 30 | *Shir Hashirim* (Cantique) | Shir Hashirim | Pessa'h |
-| 31 | *Ruth* | Ruth | Shavouot |
+| 30 | *Shir ha-Shirim* (Cantique) | Shir ha-Shirim | Pessa'h |
+| 31 | *Rut* (Ruth) | Rut | Shavouot |
 | 32 | *Qohelet* (Ecclésiaste) | Qohelet | Soukkot |
-| 33 | *Esther* | Esther | Pourim |
+| 33 | *ʾEster* (Esther) | ʾEster | Pourim |
 
 *Note : Ekha (Lamentations) est placé en Neviʾim après Yirmeyahu — le regroupement des Megillot est rabbinique post-70 EC, pas Second Temple.*
 
@@ -92,15 +92,15 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 
 | # | Livre | Court | Note |
 |---|---|---|---|
-| 34 | *Ezra-Nehemyah* | Ezra-Nehemyah | |
-| 35 | *Divrei Hayamim* (Chroniques) | Divrei Hayamim | En dernier : son dernier verset ouvre sur le retour |
+| 34 | *ʿEzraʾ-Neḥemyah* | ʿEzraʾ-Neḥemyah | |
+| 35 | *Divrei ha-Yamim* (Chroniques) | Divrei ha-Yamim | En dernier : son dernier verset ouvre sur le retour |
 
 **Corpus étendu :**
 
 | # | Livre | Court | Note |
 |---|---|---|---|
-| 36 | *Toledot Adam ve-Ḥawwah* (Vie d'Adam et Ève) | Adam ve-Ḥawwah | Cas limite — à réévaluer |
-| 37 | *Sefar Gibbaraya* (Livre des Géants) | Gibbaraya | |
+| 36 | *Toledot ʾAdam we-Ḥawwah* (Vie d'Adam et Ève) | ʾAdam we-Ḥawwah | Cas limite — à réévaluer |
+| 37 | *Sefar Gibbarayaʾ* (Livre des Géants) | Gibbarayaʾ | |
 
 ### Kenesset — Nistarot (38-43)
 
@@ -109,10 +109,10 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 | # | Livre | Court | Ancrage narratif | Note |
 |---|---|---|---|---|
 | 38 | *Ḥanokh* (Hénoch) | Ḥanokh | Antédiluvien — 7e génération d'Adam | Architecture céleste, calendrier cosmique, Fils de l'Homme |
-| 39 | *Ḥazon Avraham* (Apocalypse d'Abraham) | Avraham | Patriarcal (~2000 av. EC) | Ascension et vision du Conseil divin |
-| 40 | *Tsavaʾat Lévi* (Testament de Lévi araméen de Qumrân) | Lévi | Patriarcal — fils de Yaʿaqov | **Placement provisoire** — voir note ci-dessous |
-| 41 | *Daniel* | Daniel | Exil babylonien (~600-535 av. EC) | Porte narrative (ch. 1-6) puis visions (ch. 7-12) |
-| 42 | *Ḥazon Ezra* (2 Ezra) | Ḥazon Ezra | Post-destruction | Ch. 3-14 uniquement — lamentation et questionnement |
+| 39 | *Ḥazon ʾAvraham* (Apocalypse d'Abraham) | ʾAvraham | Patriarcal (~2000 av. EC) | Ascension et vision du Conseil divin |
+| 40 | *Tsawwaʾat Lewi* (Testament de Lévi araméen de Qumrân) | Lewi | Patriarcal — fils de Yaʿaqov | **Placement provisoire** — voir note ci-dessous |
+| 41 | *Daniyyeʾl* (Daniel) | Daniyyeʾl | Exil babylonien (~600-535 av. EC) | Porte narrative (ch. 1-6) puis visions (ch. 7-12) |
+| 42 | *Ḥazon ʿEzraʾ* (2 Ezra) | Ḥazon ʿEzraʾ | Post-destruction | Ch. 3-14 uniquement — lamentation et questionnement |
 | 43 | *Ḥazon Barukh* (Apocalypse de Baruch syriaque) | Barukh | Post-destruction | Consolation et restauration eschatologique — **mot final des Nistarot** |
 
 **Note *Tsavaʾat Lévi* (40) :** placement provisoire en Nistarot. Le Document araméen de Lévi de Qumrân contient une vision sacerdotale et une instruction angélique (→ Nistarot), mais aussi une instruction patriarcale à ses fils (→ Ketouvim possible). Décision suspendue à la lecture du texte.
@@ -126,9 +126,9 @@ Conteneur : `44. eduyot` (numéro de son premier livre).
 | # | Livre | Court | Groupe | Note |
 |---|---|---|---|---|
 | 44 | *Marqus* | Marqus | Eduyot | Première *besorah* rédigée |
-| 45 | *Matityahu* | Matityahu | Eduyot | |
+| 45 | *Mattityahu* | Mattityahu | Eduyot | |
 | 46 | *Luqas* | Luqas | Eduyot | |
-| 47 | *Bereshit ha-Yohanan* | Bereshit ha-Yohanan | Séparée | *Besorah* cosmique-inaugurale — écho de *Bereshit* 1 |
+| 47 | *Be-reʾshit ha-Yoḥanan* | Be-reʾshit ha-Yoḥanan | Séparée | *Besorah* cosmique-inaugurale — écho de *Bereshit* 1 |
 
 ## Berit Hadashah — Ketouvim (48)
 
@@ -146,19 +146,19 @@ Conteneur : `49. igerot-lifnei-hahurban`
 
 | # | Livre | Court | Date approx. | Note |
 |---|---|---|---|---|
-| 49 | *El ha-Romiyim* (Romains) | Romiyim | ~57 EC | |
-| 50 | *El ha-Qorintiyim alef* (1 Corinthiens) | Qorintiyim Alef | ~54 EC | |
-| 51 | *El ha-Qorintiyim bet* (2 Corinthiens) | Qorintiyim Bet | ~57 EC | |
-| 52 | *El ha-Galatiyim* (Galates) | Galatiyim | ~49-55 EC | |
-| 53 | *El ha-Efesiyim* (Éphésiens) | Efesiyim | ~60-62 EC | Authent. paulinienne probable ; deutéro-paulinienne ~80-90 EC possible — flaggé |
-| 54 | *El ha-Filipiyim* (Philippiens) | Filipiyim | ~60-62 EC | |
-| 55 | *El ha-Qolossiyim* (Colossiens) | Qolossiyim | ~60-62 EC | Même statut qu'Éphésiens — flaggé |
-| 56 | *El ha-Tessaloniqiyim alef* (1 Thessaloniciens) | Tessaloniqiyim Alef | ~50 EC | |
-| 57 | *El ha-Tessaloniqiyim bet* (2 Thessaloniciens) | Tessaloniqiyim Bet | ~51 EC | |
-| 58 | *El Filemon* (Philémon) | Filemon | ~60-62 EC | |
-| 59 | *Igeret Yaʿaqov* (Lettre de Yaʿaqov) | Yaʿaqov | ~45-62 EC | La plus hébraïque — sagesse fonctionnelle |
-| 60 | *Igeret Kefa alef* (1 Kefa) | Kefa Alef | ~60-64 EC | |
-| 61 | *Igeret ha-Ivrim* (Lettre aux Hébreux) | Ivrim | ~60-70 EC | **Dernier mot du Bayit vivant** — méditation sur le système lévitique en présent |
+| 49 | *ʾEl ha-Romiyyim* (Romains) | Romiyyim | ~57 EC | |
+| 50 | *ʾEl ha-Qorintiyyim Alef* (1 Corinthiens) | Qorintiyyim Alef | ~54 EC | |
+| 51 | *ʾEl ha-Qorintiyyim Bet* (2 Corinthiens) | Qorintiyyim Bet | ~57 EC | |
+| 52 | *ʾEl ha-Galatiyyim* (Galates) | Galatiyyim | ~49-55 EC | |
+| 53 | *ʾEl ha-ʾEfesiyyim* (Éphésiens) | ʾEfesiyyim | ~60-62 EC | Authent. paulinienne probable ; deutéro-paulinienne ~80-90 EC possible — flaggé |
+| 54 | *ʾEl ha-Filippiyyim* (Philippiens) | Filippiyyim | ~60-62 EC | |
+| 55 | *ʾEl ha-Qolossiyyim* (Colossiens) | Qolossiyyim | ~60-62 EC | Même statut qu'Éphésiens — flaggé |
+| 56 | *ʾEl ha-Tessaloniqiyyim Alef* (1 Thessaloniciens) | Tessaloniqiyyim Alef | ~50 EC | |
+| 57 | *ʾEl ha-Tessaloniqiyyim Bet* (2 Thessaloniciens) | Tessaloniqiyyim Bet | ~51 EC | |
+| 58 | *ʾEl Filemon* (Philémon) | Filemon | ~60-62 EC | |
+| 59 | *ʾIggeret Yaʿaqov* (Lettre de Yaʿaqov) | Yaʿaqov | ~45-62 EC | La plus hébraïque — sagesse fonctionnelle |
+| 60 | *ʾIggeret Kefaʾ Alef* (1 Kefa) | Kefaʾ Alef | ~60-64 EC | |
+| 61 | *ʾIggeret ha-ʿIvrim* (Lettre aux Hébreux) | ʿIvrim | ~60-70 EC | **Dernier mot du Bayit vivant** — méditation sur le système lévitique en présent |
 
 ### Igerot *aḥarei ha-Ḥurban* — monde post-destruction (62-69)
 
@@ -166,20 +166,20 @@ Conteneur : `62. igerot-aharei-hahurban`
 
 | # | Livre | Court | Date approx. | Note |
 |---|---|---|---|---|
-| 62 | *El Timotiyos alef* (1 Timothée) | Timotiyos Alef | ~90-110 EC | Pastorale — deutéro-paulinienne, reconstruction institutionnelle |
-| 63 | *El Timotiyos bet* (2 Timothée) | Timotiyos Bet | ~90-110 EC | |
-| 64 | *El Titos* (Tite) | Titos | ~90-110 EC | |
-| 65 | *Igeret Yohanan alef* (1 Yohanan) | Yohanan Alef | ~85-100 EC | |
-| 66 | *Igeret Yohanan bet* (2 Yohanan) | Yohanan Bet | ~90-100 EC | |
-| 67 | *Igeret Yohanan gimel* (3 Yohanan) | Yohanan Gimel | ~90-100 EC | |
-| 68 | *Igeret Kefa bet* (2 Kefa) | Kefa Bet | ~80-125 EC | Paire avec Yehudah — matériau commun |
-| 69 | *Igeret Yehudah* (Lettre de Yehudah) | Yehudah | ~65-100 EC | **Mot final des Igerot** |
+| 62 | *ʾEl Timotiyyos Alef* (1 Timothée) | Timotiyyos Alef | ~90-110 EC | Pastorale — deutéro-paulinienne, reconstruction institutionnelle |
+| 63 | *ʾEl Timotiyyos Bet* (2 Timothée) | Timotiyyos Bet | ~90-110 EC | |
+| 64 | *ʾEl Titos* (Tite) | Titos | ~90-110 EC | |
+| 65 | *ʾIggeret Yoḥanan Alef* (1 Yohanan) | Yoḥanan Alef | ~85-100 EC | |
+| 66 | *ʾIggeret Yoḥanan Bet* (2 Yohanan) | Yoḥanan Bet | ~90-100 EC | |
+| 67 | *ʾIggeret Yoḥanan Gimel* (3 Yohanan) | Yoḥanan Gimel | ~90-100 EC | |
+| 68 | *ʾIggeret Kefaʾ Bet* (2 Kefa) | Kefaʾ Bet | ~80-125 EC | Paire avec Yehudah — matériau commun |
+| 69 | *ʾIggeret Yehudah* (Lettre de Yehudah) | Yehudah | ~65-100 EC | **Mot final des Igerot** |
 
 ## Berit Hadashah — Nistarot (70)
 
 | # | Livre | Court |
 |---|---|---|
-| 70 | *Maḥazeh Yohanan* — texte unique | Maḥazeh |
+| 70 | *Maḥazeh Yoḥanan* — texte unique | Maḥazeh |
 
 ---
 
@@ -210,10 +210,10 @@ c'est l'erreur exacte qu'une session a commise trois jours de suite : ==dire
 | # | Livre | Ce que le lecteur lit | Cause |
 |---|---|---|---|
 | 06 | *Yovelim* | Son hébreu n'a laissé que des fragments à Qumrân ; le livre entier ne survit qu'en guèze. | fichier ==À confirmer par l'auteur== |
-| 36 | *Toledot Adam ve-Ḥawwah* | Aucun manuscrit antique ne le porte : il ne nous vient que par des témoins médiévaux. | témoin |
-| 37 | *Sefar Gibbaraya* | Ses fragments araméens de Qumrân existent bien ; aucune édition n'en est encore librement réutilisable. | fichier |
-| 39 | *Ḥazon Avraham* | Il ne nous est parvenu qu'en slavon, et aucune édition n'en est lisible par machine. | fichier |
-| 40 | *Tsavaʾat Lévi* | Son araméen est attesté à Qumrân ; aucune édition n'en est encore librement réutilisable. | fichier |
+| 36 | *Toledot ʾAdam we-Ḥawwah* | Aucun manuscrit antique ne le porte : il ne nous vient que par des témoins médiévaux. | témoin |
+| 37 | *Sefar Gibbarayaʾ* | Ses fragments araméens de Qumrân existent bien ; aucune édition n'en est encore librement réutilisable. | fichier |
+| 39 | *Ḥazon ʾAvraham* | Il ne nous est parvenu qu'en slavon, et aucune édition n'en est lisible par machine. | fichier |
+| 40 | *Tsawwaʾat Lewi* | Son araméen est attesté à Qumrân ; aucune édition n'en est encore librement réutilisable. | fichier |
 | 43 | *Ḥazon Barukh* | Il ne survit qu'en syriaque ; son hébreu est perdu. | témoin ==À confirmer par l'auteur== |
 
 **Quatre de ces six phrases reposent sur la feuille d'introduction du livre**,

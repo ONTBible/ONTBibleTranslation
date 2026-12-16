@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `cd3a9732521ddc9e`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `c90428281333eac6`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - `**tardemah**` — intraduisible depuis le 20 septembre 2026 : ==la torpeur qui
   tombe== (תַּרְדֵּמָה). Non « sommeil profond », qui est un sommeil qu'on a, ni
@@ -9,7 +9,7 @@
   *napal* — tomber, faire tomber — et le septième, *Yeshayahu* 29:10, la fait
   ==verser==. Le sujet est toujours ==celui sur qui==, jamais celui qui.
   ==Deux emplois portent des actes constitutifs== : l'**ʾishshah** édifiée pendant
-  que l'**ʾAdam** dort (*Genèse* 2:21), et la **berith** des morceaux qui se
+  que l'**ʾAdam** dort (*Genèse* 2:21), et la **berit** des morceaux qui se
   passe sans Avram (*Genèse* 15:12) — il ne marche pas entre les moitiés, il
   regarde après coup. ==Elle n'est pas toujours une faveur== : *Yeshayahu* 29 en
   fait un jugement, *Mishlei* 19:15 la fait tomber par la paresse. Le mot dit
@@ -44,7 +44,7 @@
   c'est ==l'un des verbes les plus employés du corpus==, et c'est la racine de
   **maqom**, le lieu qui maintient debout ce qui s'y trouve. Non « se lever » au
   sens du réveil : *qum* est ce qui ==prend position==, et c'est pourquoi une
-  **berith** ne se conclut pas mais ==se fait tenir debout== — *meqim*, hiphil de
+  **berit** ne se conclut pas mais ==se fait tenir debout== — *meqim*, hiphil de
   cette racine (§3.2).
 - `**qomah**` — intraduisible : ==la hauteur d'une chose dressée== (קוֹמָה), 45
   emplois. De *qum* : non une mesure abstraite mais ==ce qu'atteint ce qui se
