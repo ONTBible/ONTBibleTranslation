@@ -759,7 +759,7 @@ l'écart.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (f56478e)
 
 **Pourquoi.** Cinq réponses de l'auteur au sélecteur, ce matin : « Vav [w], bet
 [v] » ; la majuscule de la neshamah à Gn 2:7 seulement ; la ruaḥ de Gn 8:1 en
@@ -779,7 +779,7 @@ Gn 1:2.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (f9d0c7e)
 
 **Pourquoi.** Décision de l'auteur : « pour Ḥanokh, peu importe la langue, je ne
 veux pas le 1 devant ». Le « 1 » distinguait le livre de 2 et 3 Hénoch, qui ne
@@ -796,7 +796,7 @@ l'étape 5, puisque ce sont des identifiants.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (4f91909)
 
 **Pourquoi.** L'auteur veut un nom court pour tous les livres, affiché par
 défaut dans les apps, le nom complet restant au réglage « Noms complets ». Il a
@@ -814,7 +814,7 @@ colonne existait déjà, et les Lettres ont reçu leurs noms dans l'essai.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (bffdab3)
 
 **Pourquoi.** Le §2.6 était seul à écrire *Ezra Nehemyah*, alors que
 `corpus-order.md` et le dossier du livre écrivent *Ezra-Nehemyah*. Relevé par la
@@ -826,7 +826,7 @@ session iOS en reliant les noms courts.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (bb482d9)
 
 **Pourquoi.** `propager.yml` ne relançait le site que pour `locked/`,
 `brouillons/`, `in-writing/`, `CLAUDE.md` et `lexique/`. Le pipeline lit aussi
@@ -836,5 +836,21 @@ fusion suivante pour paraître.
 
 **Ce que ça engage.** Pour l'app : le contrôle d'`eprouver` ne voit que les
 constantes de chemin de `config.rs`, donc ni `corpus-order.md` ni `sources/`.
-Les déclarer en constantes les ferait garder.
+Les déclarer en constantes les ferait garder — fait par iOS dans ONTBibleApp
+#681.
+
+## #221 · Mettre le README du vault à jour, avec des schémas
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Demande de l'auteur : « mets tous mes readme.md à jour ». Le
+README disait encore que seul le verrouillé voyage, et ignorait
+`lambda-corpus`, `/corpus/`, la graphie du 16 décembre, `huqqot/` et
+`PROPOSITIONS.md`.
+
+**Ce que ça engage.** Rien chez les voisins. Les schémas sont écrits en D2 dans
+`docs/schemas/`, rendus par `diagrams/render.py` de `ONTBible/.github`. Un
+changement de ce style se reporte ici en relançant le rendu.
 

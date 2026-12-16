@@ -1,0 +1,18 @@
+# Les couches d'un verset : Bereshit 11:14, tel que le vault l'écrit.
+# Rendu : python3 <ONTBible/.github>/diagrams/render.py docs/schemas/couches.d2 docs/schemas
+direction: down
+
+verset: "Bereshit 11:14 · Genèse 11:14\ndans l'ordre où il s'écrit" {class: title}
+shem: "[[Shelaḥ]]\nun nom propre, en terre brûlée\ntouché : sa fiche de nom" {class: tool}
+n3: "(*Shelaḥ* / שֶׁלַח)\nniveau 3 : translittération et hébreu\ns'affiche ou se masque" {class: data}
+corps: "vécut trente ans et engendra\nniveau 1 : le corps, à l'encre" {class: reader}
+glose: "niveau 2 : la glose *[ … ]*" {
+  class: group
+  terme: "**shem**\nun intraduisible, en or\ntouché : sa fiche de lexique" {class: source}
+  accent: "==traverser, passer outre==\nune accentuation\nne promet aucune fiche" {class: detail}
+}
+
+verset -> shem: "d'abord" {class: arrow}
+shem -> n3: "puis" {class: arrow}
+n3 -> corps: "puis" {class: arrow}
+corps -> glose: "puis, ce que\nle mot porte" {class: arrow}
