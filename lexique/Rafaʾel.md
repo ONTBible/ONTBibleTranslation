@@ -31,4 +31,4 @@ Où il paraît : la lettre de [[Ḥanokh-qui-marche-avec-ʾElohim]] à [[Shemi�
 7501 · רָפָאֵל
 
 Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *1 Divrei Hayamim 26:7*.
+retrouvé à *1 Chroniques* 26:7.
