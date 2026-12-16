@@ -962,7 +962,7 @@ journal pour le `v` du bet et la numérotation.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (ba67d70)
 
 **Pourquoi.** Décision de l'auteur, au sélecteur : « Yeshuaʿ partout ».
 יֵשׁוּעַ finit par un ayin, et la règle 3 de la réforme marque l'ayin à toutes
@@ -972,4 +972,21 @@ chantier de la graphie. Closes #236.
 
 **Ce que ça engage.** Rien chez les voisins : aucune fiche publique ne porte ce
 nom, donc aucune clé ne change et rien n'est à rediriger.
+
+## #239 · Écrire au §2.10 : une fiche de shem par personne
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** La règle des deux Ḥanokh ne vivait que dans les fiches, et une
+consigne d'écriture l'a contredite le jour même. Décision de l'auteur, rappelée
+et complétée le 16 décembre : une fiche par personne, un descripteur pour
+chacun quand un nom en a plusieurs, choisi comme les Hébreux distinguaient
+(père, fonction, lieu). Écrite au §2.10, avec ce qui en découle pour les liens
+et pour les numéros de Strong. Closes #238.
+
+**Ce que ça engage.** Rien chez les voisins tant qu'aucune fiche publique ne
+change de nom. Le patriarche Yaʿaqov, s'il prend un descripteur, en changera un
+— ce sera une PR à part, avec sa redirection.
 
