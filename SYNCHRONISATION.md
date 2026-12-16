@@ -13586,6 +13586,6 @@ tout cela.
 
 | dépôt | ce que ça engage |
 |---|---|
-| `ONTBibleTranslation` | 5 feuilles d'introduction, 11 fiches, §2.7 |
+| `ONTBibleTranslation` | 5 feuilles d'introduction, 10 fiches, §2.7 |
 | `ONTBibleApp` | rendre `##` et `###` nettement distincts (taille, couleur) dans les introductions, les fiches et les ḥuqqot |
 | `ONTBibleWebapp` | la même distinction, là où le site affiche ces pages |
