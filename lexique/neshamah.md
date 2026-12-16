@@ -18,6 +18,10 @@ Ce qui donne son poids à une phrase qu'on lit d'ordinaire sans y penser. Après
 
 Le corpus tient donc trois mots que les traductions fondent en un seul : la **nefesh**, la vie concrète qui a soif ; la **ruaḥ**, ce qui meut, dans l'homme comme dans le monde ; et la ==neshamah==, le souffle reçu par contact. Trois opérations distinctes. Aucune n'est « l'âme ».
 
+## Formes
+
+neshamah · nishmato
+
 ## Source
 
 5397 · נְשָׁמָה

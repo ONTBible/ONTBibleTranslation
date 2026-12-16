@@ -843,7 +843,7 @@ Les déclarer en constantes les ferait garder — fait par iOS dans ONTBibleApp
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (4f29350)
 
 **Pourquoi.** Demande de l'auteur : « mets tous mes readme.md à jour ». Le
 README disait encore que seul le verrouillé voyage, et ignorait
@@ -858,7 +858,7 @@ changement de ce style se reporte ici en relançant le rendu.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (3078ce1)
 
 **Pourquoi.** Demande de la manageuse : les noms de fichiers et de dossiers
 s'écrivent en anglais, et le site comme la page de l'org rangent leurs schémas
@@ -869,3 +869,20 @@ français : `chaine`, `arbre`, `couches`, `garde` deviennent `chain`, `tree`,
 **Ce que ça engage.** Rien chez les voisins. Le README suit, et la commande de
 rendu en tête de chaque `.d2` aussi.
 
+## #225 · Déclarer six formes fléchies que les Lettres emploient
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Le pipeline de l'atelier relève, sur le canal essai, des liens en
+gras qui n'ouvrent aucune fiche. Six d'entre eux sont des formes fléchies
+d'intraduisibles qu'aucune fiche ne déclarait : *ruḥot* et *ruḥi* (**ruaḥ**),
+*keḇodi* (**kaḇod**), *ḥasdo* (**ḥesed**), *nafsho* (**nefesh**), *nishmato*
+(**neshamah**). La section « Formes » de chaque fiche les porte désormais, selon
+le §2.5 ter.
+
+**Ce que ça engage.** Mesuré par deux constructions du canal essai, avant et
+après : 2 511 liens morts pour 217 lemmes, puis 2 498 pour 211. Les 211 qui
+restent sont des noms propres sans fiche, l'étape 4 du chantier de la
+graphie. Rien chez les voisins.
