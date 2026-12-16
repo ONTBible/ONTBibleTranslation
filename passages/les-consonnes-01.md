@@ -1,6 +1,6 @@
 # Les consonnes
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Les consonnes », partie 1. Empreinte de la section : `caaec5110be27818`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Les consonnes », partie 1. Empreinte de la section : `a0b9996009eb3c2a`. Régénérer : `python3 knowledge/decouper.py`.*
 
 | lettre | rendu | exemples du corpus |
 |---|---|---|

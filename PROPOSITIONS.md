@@ -1008,7 +1008,7 @@ table. L'entrée du journal dit ce qui traverse.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (9ee5530)
 
 **Pourquoi.** Deux décisions de l'auteur, au sélecteur : « Tous les titres »
 (l'étape 5 de la réforme, pour les titres et les noms courts de
@@ -1019,6 +1019,18 @@ Closes #242.
 **Ce que ça engage.** Une clé du lexique change (`berith` → `berit`), redirigée
 par le site d'après la table. Les apps affichent les nouveaux titres.
 
+## #245 · Des paragraphes de lecture
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         fusionnée (ab8c7a2)
+
+**Pourquoi.** Décision de l'auteur : les blancs du scribe, plus des paragraphes
+de sens. 41 unités, 446 lignes vides retirées, pas une lettre changée (contrôle
+éprouvé sur des fautes plantées) ; la règle au §2.3. Closes #244.
+
+**Ce que ça engage.** Le site doit rogner le `break` qui termine un verset avant
+la fusion ; le pipeline devrait cesser de l'émettre.
 
 ## #247 · Le titre d'une fiche se lit, et plus aucun tréma
 

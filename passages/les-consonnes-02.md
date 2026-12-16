@@ -1,6 +1,6 @@
 # Les consonnes
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Les consonnes », partie 2. Empreinte de la section : `caaec5110be27818`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Les consonnes », partie 2. Empreinte de la section : `a0b9996009eb3c2a`. Régénérer : `python3 knowledge/decouper.py`.*
 
 ==Le balayage a été fait par liste blanche, et il fallait.== Un filtre qui
 excluait le français aurait converti *Pharaon*, *téléphone*, *Euphrate*,
@@ -24,8 +24,8 @@ l'ancienne clé), *Rut* et *ʾEster* ; les ponts français « Ruth » et « Esth
 restent sous les titres.
 
 **Une translittération ne porte jamais de tréma** — décision de l'auteur du
-16 décembre 2026, la nuit : *« ʾEl Roʾï corrige, pas d'exception »*. Le tréma
-est un signe du français : dans *Metoushaël* ou *Laïsh*, il disait qu'on ne lit
+16 décembre 2026, la nuit : *« ʾEl Roʾi corrige, pas d'exception »*. Le tréma
+est un signe du français : dans *Metoushaʾel* ou *Layish*, il disait qu'on ne lit
 pas une diphtongue. Le système en a d'autres pour le dire : `ʾ` marque l'alef
 (*Metoushaʾel*, *ʾEl Roʾi*), `y` marque le yod (*Layish*). Avec les deux, la
 lettre était marquée deux fois. Selon l'auteur, un tréma signale souvent un mot
