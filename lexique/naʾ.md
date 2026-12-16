@@ -30,7 +30,7 @@ verset qui interdit cette lecture==, et il suffit à lui seul.
 
 **YHWH** parle, et il parle de son propre mouvement :
 
-> *ʾeradah naʾ veʾerʾeh* — « que je descende donc, et que je voie ».
+> *ʾeradah naʾ we-ʾerʾeh* — « que je descende donc, et que je voie ».
 
 Il s'agit de la descente sur [[Sedom]], après que la *zeʿaqah* est montée
 jusqu'à lui. ==Personne n'est prié de rien.== Aucun interlocuteur n'a à
@@ -44,7 +44,7 @@ un, donc *naʾ* est autre chose.
 
 Voici ce qu'on peut en dire sans rien ajouter.
 
-*Na* ==attache l'énoncé à celui qui le prononce, et au moment où il le
+*Naʾ* ==attache l'énoncé à celui qui le prononce, et au moment où il le
 prononce==. Il ne modifie pas le contenu de la demande : il modifie ==la
 position du locuteur par rapport à elle==. Avec *naʾ*, celui qui parle n'énonce
 pas une règle qui vaudrait toujours — il ==s'engage, ici, dans ce cas-ci==.
@@ -64,11 +64,11 @@ de *loʾ*.
 *Bereshit* 18 est l'endroit où la particule travaille le plus, et où l'on voit
 le mieux ce qu'elle fait.
 
-[[ʾAvraham]] se tient devant **YHWH** et fait descendre le compte — cinquante,
+[[ʾAḇraham]] se tient devant **YHWH** et fait descendre le compte — cinquante,
 quarante-cinq, quarante, trente, vingt, dix. ==À chaque marche, le mot
 revient.==
 
-> *hinneh naʾ hoʾalti ledaber ʾel* **ʾAdonai** — « voici, j'ai osé parler à
+> *hinneh naʾ hoʾalti le-dabber ʾel* **ʾAdonai** — « voici, j'ai osé parler à
 > **ʾAdonai** », et je ne suis que poussière et cendre.
 >
 > *ʾal naʾ yiḥar la-ʾAdonai* — « que **ʾAdonai** ne s'enflamme pas ».
@@ -86,13 +86,13 @@ C'est cela que la particule dit et que le français ne sait pas porter. Non
 Deux combinaisons reviennent, et elles couvrent presque tous les emplois.
 
 ==*hinneh naʾ*== — huit fois. Le doigt qui montre (voir la fiche de *hinneh*),
-puis l'engagement de celui qui le tend. [[Sarai]] à [[ʾAvram]] :
+puis l'engagement de celui qui le tend. [[Sarai]] à [[ʾAḇram]] :
 *hinneh naʾ ʿatsarani* **YHWH** *mi-ledet* — « voici, **YHWH** m'a retenue
 d'enfanter ». ==Elle ne rapporte pas un fait==, elle se met dedans, et la
 phrase qui suit est celle qui la fera donner sa **shifḥah**.
 
-==*ʾal naʾ*== — six fois. La défense pressée. [[ʾAvram]] à [[Lot]], aux points
-d'eau : *ʾal naʾ tehi merivah beini uveinekha* — « qu'il n'y ait pas, je te
+==*ʾal naʾ*== — six fois. La défense pressée. [[ʾAḇram]] à [[Lot]], aux points
+d'eau : *ʾal naʾ tehi meriḇah beini u-ḇeinekha* — « qu'il n'y ait pas, je te
 prie, de contention entre moi et entre toi ». Suit la raison :
 *ki ʾanashim ʾaḥim ʾanaḥnu*.
 
@@ -133,8 +133,8 @@ la bouche de [[Mosheh]] — cette fiche devra alors être reprise.
 
 ## Formes
 
-naʾ · nnaʾ · hinneh naʾ · ʾal naʾ · ʾim naʾ · ʾeradah naʾ · sa naʾ · boʾ naʾ ·
-ʾimri naʾ · habbet naʾ · yuqqaḥ naʾ · suru naʾ · ʾotsiʾah naʾ · hipared naʾ ·
+naʾ · nnaʾ · hinneh naʾ · ʾal naʾ · ʾim naʾ · ʾeradah naʾ · saʾ naʾ · boʾ naʾ ·
+ʾimri naʾ · habbet naʾ · yuqqaḥ naʾ · suru naʾ · ʾotsiʾah naʾ · hippared naʾ ·
 ʾimmaletah naʾ
 
 ## Source

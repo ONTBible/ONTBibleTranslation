@@ -1,6 +1,6 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 6. Empreinte de la section : `ab1b39a621d00616`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 6. Empreinte de la section : `ecc553f72679f210`. Régénérer : `python3 knowledge/decouper.py`.*
 
 ==Il ne dispense pas de regarder.== Un taux dit ce qu'une méthode vaut en
 moyenne ; il ne dit pas si ce cas-ci est le mauvais. La forme dérivée se lit
@@ -19,7 +19,7 @@ translittération ne la lui donne pas (§2.12).
 
 La section porte quatre choses, et pas davantage :
 
-- ==le mot découpé en syllabes, accent marqué== — `cha-NOKH`, la majuscule
+- ==le mot découpé en syllabes, accent marqué== — `ḥa-NOKH`, la majuscule
   portant l'accent tonique ;
 - ==chaque lettre que le français ne fait pas==, expliquée par ==le geste qui la
   produit== et non par son seul symbole. « Serre le fond de la gorge et souffle »

@@ -10,19 +10,19 @@ Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
 L'étymologie ne se laisse pas prendre, et il vaut mieux le dire que de choisir.
 
-(*ʿAmaleq* / עֲמָלֵק) n'a pas de racine hébraïque assurée. On a proposé *am* (עַם), le peuple, suivi d'un second élément qu'on n'arrive pas à fixer ; on a proposé une racine ==lécher, lapper==, ce qui donnerait un peuple nommé d'après le geste de boire au creux de la main dans un pays sans puits. Aucune ne s'impose, et le corpus ne dit rien.
+(*ʿAmaleq* / עֲמָלֵק) n'a pas de racine hébraïque assurée. On a proposé *ʿam* (עַם), le peuple, suivi d'un second élément qu'on n'arrive pas à fixer ; on a proposé une racine ==lécher, lapper==, ce qui donnerait un peuple nommé d'après le geste de boire au creux de la main dans un pays sans puits. Aucune ne s'impose, et le corpus ne dit rien.
 
-Ce silence est plus instructif qu'une étymologie forcée. Les *Shemot* que le texte veut expliquer, il les explique — [[Peleg]] pour le partage, [[Bavel]] pour la confusion, [[Ḥanokh-fils-de-Qayin|Ḥanokh]] pour l'inauguration. Quand il se tait, ==c'est qu'il transmet un nom reçu==, sans le retravailler. ==Amaleq== est de ceux-là.
+Ce silence est plus instructif qu'une étymologie forcée. Les *Shemot* que le texte veut expliquer, il les explique — [[Peleg]] pour le partage, [[Baḇel]] pour la confusion, [[Ḥanokh-fils-de-Qayin|Ḥanokh]] pour l'inauguration. Quand il se tait, ==c'est qu'il transmet un nom reçu==, sans le retravailler. ==Amaleq== est de ceux-là.
 
-Ce qu'on sait tient au pays. Les Amaleqim sont le peuple du désert méridional, entre [[Kenaʿan]] et [[Mitsrayim]] — la bande sèche du Négev et au-delà. Non des sédentaires : ==des nomades du sec==, qui se déplacent avec leurs troupeaux entre des points d'eau qu'ils sont seuls à connaître, et qui vivent en partie de ce qu'ils prennent aux caravanes obligées de traverser chez eux.
+Ce qu'on sait tient au pays. Les Amaleqim sont le peuple du désert méridional, entre [[Kenaʿan]] et [[Mitsrayim]] — la bande sèche du Négeḇ et au-delà. Non des sédentaires : ==des nomades du sec==, qui se déplacent avec leurs troupeaux entre des points d'eau qu'ils sont seuls à connaître, et qui vivent en partie de ce qu'ils prennent aux caravanes obligées de traverser chez eux.
 
 ## Un nom qui vient trop tôt, et le texte le sait
 
 Voici ce que cette entrée a de plus remarquable, et il faut le poser franchement : ==à l'heure du récit, ce peuple ne peut pas s'appeler ainsi==.
 
-==Amaleq== est le petit-fils d'==Esav==, qui n'est pas né. Son grand-père n'est pas né. [[ʾAvram]] n'a pas encore de fils. Quand [[Kedorlaomer]] frappe « tout le champ des Amaleqim », il frappe un territoire dont le nom sera formé plusieurs générations plus tard.
+==Amaleq== est le petit-fils d'==Esav==, qui n'est pas né. Son grand-père n'est pas né. [[ʾAḇram]] n'a pas encore de fils. Quand [[Kedorlaʿomer]] frappe « tout le champ des Amaleqim », il frappe un territoire dont le nom sera formé plusieurs générations plus tard.
 
-Ce n'est pas une erreur, c'est ==une manière de parler au lecteur==. Le narrateur situe un lieu par la désignation que son auditoire connaît, comme on dirait aujourd'hui « il traversa la Bourgogne » d'un voyageur du IVᵉ siècle. [[Ur Kasdim]] fonctionne exactement pareil : les [[Kasdim]] sont une puissance tardive de mille ans.
+Ce n'est pas une erreur, c'est ==une manière de parler au lecteur==. Le narrateur situe un lieu par la désignation que son auditoire connaît, comme on dirait aujourd'hui « il traversa la Bourgogne » d'un voyageur du IVᵉ siècle. [[ʾUr Kasdim]] fonctionne exactement pareil : les [[Kasdim]] sont une puissance tardive de mille ans.
 
 Le §4.11 commande de ne pas résoudre ce que le texte laisse ouvert, et il n'y a rien à résoudre ici — mais il y a quelque chose à ==ne pas effacer==. Un lecteur qui prend la mention pour une donnée chronologique se trompera de mille ans ; un lecteur qui y voit la voix du narrateur entend juste.
 
@@ -42,9 +42,9 @@ Elle repose sur une seule mention, *Genèse* 14:7, et sur ce que la géographie 
 
 Leur pays et ses bornes : [[Kenaʿan]] au septentrion, [[Mitsrayim]] à l'occident, et [[Qadesh]] — appelée [[ʿEn-Mishpat]] dans ce même verset — au cœur de leur territoire.
 
-L'autre nom donné trop tôt : [[Ur Kasdim]], où le narrateur emploie de la même façon une désignation postérieure de mille ans.
+L'autre nom donné trop tôt : [[ʾUr Kasdim]], où le narrateur emploie de la même façon une désignation postérieure de mille ans.
 
-Ceux qui les frappent : [[Kedorlaomer]], [[ʾAmrafel]], [[ʾAryokh]], [[Tidʿal]], et les peuples anciens balayés dans la même descente — [[Refaim]], [[Zouzim]], [[ʾEmim]], [[Ḥorim]].
+Ceux qui les frappent : [[Kedorlaʿomer]], [[ʾAmrafel]], [[ʾAryokh]], [[Tidʿal]], et les peuples anciens balayés dans la même descente — **refaʾim**, [[Zouzim]], [[ʾEmim]], [[Ḥorim]].
 
 ## Source
 

@@ -10,7 +10,7 @@ Rien ici ne piège un francophone, et c'est assez rare dans ce lexique pour êtr
 
 Fin de la Torah. Un vieil homme parle devant tout le peuple rassemblé. Il vient d'étendre devant eux, sans rien épargner, ce qui attend celui qui tient et celui qui lâche — le fer du ciel, la semelle qui s'use, les noms effacés de dessous les **shamayim**.
 
-Puis il s'arrête, et dit une phrase qui ==referme ce qu'il vient d'ouvrir== : *hanistarot laYHWH ʾEloheinu* (הַנִּסְתָּרֹת לַיהוָה אֱלֹהֵינוּ) — ce qui est voilé est à **YHWH** notre **ʾElohim** — *vehaniglot lanu ulevaneinu* (וְהַנִּגְלֹת לָׄנׄוּׄ וּׄלְׄבָׄנֵׄיׄנׄוּׄ) — et ce qui est découvert est à nous et à nos fils.
+Puis il s'arrête, et dit une phrase qui ==referme ce qu'il vient d'ouvrir== : *ha-nistarot la-YHWH ʾEloheinu* (הַנִּסְתָּרֹת לַיהוָה אֱלֹהֵינוּ) — ce qui est voilé est à **YHWH** notre **ʾElohim** — *we-ha-niglot lanu u-le-ḇaneinu* (וְהַנִּגְלֹת לָׄנׄוּׄ וּׄלְׄבָׄנֵׄיׄנׄוּׄ) — et ce qui est découvert est à nous et à nos fils.
 
 Maintenant regarde ce que les scribes ont fait de ce verset-là, et d'aucun autre alentour. Au-dessus de *lanu ulevaneinu*, « à nous et à nos fils », ils ont posé ==dix points==, un par lettre. Le témoin les porte encore ; ils sont dans la ligne ci-dessus, au-dessus des lettres. Personne, dans toute la tradition, n'a jamais su dire avec certitude ce qu'ils signalent.
 
@@ -24,7 +24,7 @@ Le niphal est la voix moyenne de l'hébreu (§3.4) : ni tout à fait passive, ni
 
 Un passif français appelle ==quelqu'un qui agit==. Dire d'une chose qu'elle est « cachée », c'est demander aussitôt : cachée par qui, et pourquoi nous la soustrait-on ? ==Le niphal n'appelle personne.== Il dit que la chose ==se dérobe d'elle-même==, sans que nul ne l'ait ôtée du champ.
 
-Le témoin le montre ailleurs avec la même forme, et le cas est décisif parce qu'il est banal : *hanishʾarim vehanistarim* (הַנִּשְׁאָרִים וְהַנִּסְתָּרִים), « ceux qui restent et ceux qui ==se tiennent hors de vue== » (*Deutéronome* 7:20). Il s'agit d'hommes qui fuient devant une armée. ==Personne ne les a cachés ; ils se sont mis à couvert eux-mêmes.==
+Le témoin le montre ailleurs avec la même forme, et le cas est décisif parce qu'il est banal : *ha-nishʾarim we-ha-nistarim* (הַנִּשְׁאָרִים וְהַנִּסְתָּרִים), « ceux qui restent et ceux qui ==se tiennent hors de vue== » (*Deutéronome* 7:20). Il s'agit d'hommes qui fuient devant une armée. ==Personne ne les a cachés ; ils se sont mis à couvert eux-mêmes.==
 
 ## Une mesure, qui dit la même chose
 
@@ -56,11 +56,11 @@ C'est aussi pourquoi le mode porte ce nom et non *giluy* (§1). *Giluy* est un d
 
 ## Et il y a un nistar en dedans
 
-Le mot ne vise pas seulement ce qui est au-dessus. Un homme prie : *ministarot naqqeni* (מִנִּסְתָּרוֹת נַקֵּנִי), « ==de ce qui m'est voilé==, purifie-moi » (*Psaumes* 19:13). Il vient de demander, juste avant : les égarements, qui les discerne ?
+Le mot ne vise pas seulement ce qui est au-dessus. Un homme prie : *mi-nistarot naqqeni* (מִנִּסְתָּרוֹת נַקֵּנִי), « ==de ce qui m'est voilé==, purifie-moi » (*Psaumes* 19:13). Il vient de demander, juste avant : les égarements, qui les discerne ?
 
 Il ne parle pas de fautes qu'il dissimulerait — de celles-là il aurait la **daʿat**, et il pourrait les rapporter. Il parle de ==ce qui se dérobe à son propre regard sur lui-même==. Même racine, même structure, même absence d'agent : ==ce n'est pas dissimulé, c'est hors du champ==.
 
-Et six versets plus haut, dans le même chant, le mot paraît une seconde fois : *veʾein nistar meḥammato* (וְאֵין נִסְתָּר מֵחַמָּתוֹ), « et rien ne se dérobe à sa chaleur », dit du soleil qui sort d'un bout des **shamayim** et court jusqu'à l'autre. ==Rien ne peut prendre cette position-là devant lui.==
+Et six versets plus haut, dans le même chant, le mot paraît une seconde fois : *we-ʾein nistar me-ḥammato* (וְאֵין נִסְתָּר מֵחַמָּתוֹ), « et rien ne se dérobe à sa chaleur », dit du soleil qui sort d'un bout des **shamayim** et court jusqu'à l'autre. ==Rien ne peut prendre cette position-là devant lui.==
 
 Un chant, deux emplois : ce qui échappe au regard d'un homme sur lui-même, et ce qui n'échappe pas au parcours de la lumière. ==Le **nistar** est toujours relatif à un regard==, et c'est le regard qui change, jamais la chose. C'est ce que dit déjà le **kli** : ce qui décide du régime de perceptibilité n'est pas la chose regardée.
 
@@ -72,7 +72,7 @@ Aucun livre du mode des **Nistarot** n'est encore écrit dans l'ONT. La fiche de
 
 ## Formes
 
-nistar · nistarot · Nistarot · hanistarot · hanistarim · ministarot
+nistar · nistarot · Nistarot · ha-nistarot · ha-nistarim · mi-nistarot
 
 ## Source
 

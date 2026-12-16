@@ -8,7 +8,7 @@
 
 Un enfant ramasse les copeaux de l'atelier de son père pour allumer le feu de midi. Sous les éclats, il trouve un petit dieu de pin couché à sa gauche, et sur le front on a écrit son nom — parce que sans cette inscription, rien ne le distinguerait d'un morceau de bois.
 
-Le nom se lit en araméen : *bar 'ishta* (בַּר אִשְׁתָּא), ==fils du feu==.
+Le nom se lit en araméen : *bar ʾishtaʾ* (בַּר אִשְׁתָּא), ==fils du feu==.
 
 Retenez-le, parce que le récit ne vous le rappellera pas. On va poser ce dieu devant les flammes pour qu'il les garde. Et le feu va le manger.
 
@@ -40,4 +40,4 @@ Et le passage par le grec a effacé ce qu'on voudrait savoir : cette langue ==n'
 
 ## Voir aussi
 
-[[Merumath]], la pierre dont le nom dit aussi ce qu'elle est. [[Zucheus]] et [[Joavon]], l'or et l'argent contre lesquels on le pèse. [[Teraḥ]] qui le taille, [[ʾAvraham]] qui le pose devant le feu.
+[[Merumath]], la pierre dont le nom dit aussi ce qu'elle est. [[Zucheus]] et [[Joavon]], l'or et l'argent contre lesquels on le pèse. [[Teraḥ]] qui le taille, [[ʾAḇraham]] qui le pose devant le feu.

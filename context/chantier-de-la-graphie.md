@@ -89,6 +89,144 @@ clients externes (Pinkha). L'emplacement exact se décide avec iOS et le site.
 est un lemme vivant du glossaire produit (une 301 vers une 404 est pire qu'une
 404), et aucun `from` n'est lui-même un lemme vivant.
 
+## Après la conversion, dans la même branche : les guillemets des citations
+
+Décision de l'auteur du 16 décembre 2026 : ==toute citation porte ses « »==, le
+retrait seul ne suffit pas. Toute citation s'écrit en italique dans ses
+guillemets, « *traduction* » (l'hébreu, s'il est donné, hors des guillemets ;
+ce qui était en italique repasse en romain) ; une citation dans une citation prend
+“ ” ; l'espace intérieure est insécable. Une mise en avant qui ne cite
+personne — la question d'un livre, une phrase qu'une fiche met en relief —
+garde son retrait, sans guillemets (décision du même jour).
+
+Relevé du 16 décembre : ==20 versets cités sans guillemets== dans le vault. Ils
+se traitent ==après== l'application de la conversion, parce que l'outil refuse
+d'appliquer sur une ligne qui a changé depuis son essai. La règle s'écrit alors
+au §2 du `CLAUDE.md`.
+
+## La majuscule d'un intraduisible — après la conversion
+
+Décisions de l'auteur du 16 décembre 2026, en trois temps : *« je ne le veux en
+majuscule quand on parle du ruah de Elohim »* ; pour nefesh et neshamah,
+« même logique » ; puis, pour Shem, Kaḇod, Daḇar et Ḥokhmah, « pareil pour
+tout ». La règle générale :
+
+> ==Un intraduisible s'écrit en minuscule, sauf quand il désigne celui
+> d'ʾElohim.==
+
+- **Celui d'ʾElohim prend la majuscule** : sa **Ruaḥ** (Gn 1:2), **Ruaḥ
+  ha-Qodesh**, « ma **Ruaḥ** » dans la bouche de **YHWH** (Gn 6:3), son **Shem**,
+  sa **Kaḇod**, son **Daḇar**, sa **Ḥokhmah** (Mishlei 8), et de même sa
+  **Ḥesed**, sa **Berith**, son **Lev** (Gn 6:6)…
+- **Les noms divins gardent la leur** (YHWH, ʾEl, ʾEl ʿElyon…). **ʾElohim**
+  prend la majuscule quand il désigne Dieu, et les *ʾelohim* (« dieux ») restent
+  en minuscule.
+- **Un lieu qui fonctionne comme un nom** la garde : **Sheʾol**, « parce que
+  c'est un lieu, comme un pays ». De même **Moreh** dans le nom du chêne de
+  Gn 12:6.
+- **Tout le reste passe en minuscule**, catégories d'êtres comprises : *nefilim*,
+  *keruḇim*, *refaim* (« aucune raison d'être en majuscules »), *kohen*,
+  *tahor*, *ʿolah*, *ʾishah*, *ʾish*, le *shem* d'un homme, la *kaḇod* du sol.
+- Restent à part, comme noms propres : **ʾAdam** (décision du 12 septembre), et
+  **Nistarot** quand il nomme le quatrième mode de la Kenesset.
+
+Les règles du §2.5 qui disaient le contraire sont remplacées : la majuscule
+« des intraduisibles majeurs » (Ruach, Nefesh, Neshamah), la majuscule de
+**Shem** après les déterminants, et celle de **Nefilim** « d'une catégorie
+d'êtres ».
+
+Elle se fait ==emploi par emploi, à la lecture==, après la conversion qui touche
+les mêmes lignes : seul le contexte dit si la *ruaḥ* est le vent ou celle
+d'ʾElohim. Le français force ici un choix que l'hébreu ne fait pas, une lettre
+capitale ; le §4.11 s'applique donc aux cas ambigus (Gn 8:1) — la fermeture qui
+coûte le moins, et une glose qui dit que le français a été forcé. Les cas
+ambigus sont soumis à l'auteur.
+
+## L'audit des deux couches — 16 décembre 2026, à écrire au §2.10
+
+Sur demande de l'auteur, les 220 Shemot et les 161 intraduisibles ont été relus
+pour trouver ceux qui étaient rangés dans la mauvaise couche.
+
+- **Trois Shemot étaient des intraduisibles**, et passent en or : *keruḇ* /
+  *keruḇim* (une catégorie d'êtres, non un nom), *Moreh* (le chêne de
+  Gn 12:6 porte le mot dans son nom ; « le chêne de **Moreh** »), *Refaim*
+  (une catégorie d'êtres, de la famille des **Nefilim**). Décisions de l'auteur.
+- **Goyyim reste un Shem** : en Gn 14:1, le mot sert de nom propre, opaque.
+- **Aucun intraduisible ne passe en Shem.** Les noms divins (YHWH, ʾEl, ʾEl
+  ʿElyon, ʾEl Roï, ʾEl Shaddai, et leurs composés) restent en or : ils révèlent
+  ce qu'ils nomment, et le §2.8 (UC0) le veut ainsi. *Sheʾol* reste un
+  intraduisible : un domaine du cosmos, comme *shamayim* et *ʾeretz*, même s'il
+  ne prend jamais l'article. Décisions de l'auteur.
+- *Tsevoim* et *Tsevoyim* étaient deux fiches pour une même ville : fusionnées.
+
+Le critère, à écrire au §2.10 pour que la question ne se repose pas : ==un Shem
+nomme quelqu'un ou un lieu ; un intraduisible dit ce qu'est une chose==. Une
+catégorie d'êtres est donc un intraduisible, même au pluriel et même avec une
+majuscule.
+
+## Les ḥuqqot sortent du public — juste après la graphie
+
+Décision de l'auteur du 16 décembre 2026 : *« je veux que le dossier chuqqot
+bientôt huqqot soit au même niveau que corpus, et que donc il y ait dedans
+in-writing, brouillons et locked. Comme pour le corpus, ce qui est en
+in-writing est accessible à ceux qui ont l'entitlement atelier. Et pour
+l'instant toutes les huqqot sont en atelier. »* Moment choisi au sélecteur :
+==juste après la fusion de la graphie== (#197).
+
+    huqqot/                      à la racine, à côté de corpus/
+      in-writing/                privé seulement : droit atelier — les 10 ḥuqqot
+      brouillons/                public, vide pour l'instant
+      locked/                    public, vide pour l'instant
+
+- **Le vault public** perd `brouillons/chuqqot/` et gagne `huqqot/brouillons/`
+  et `huqqot/locked/` vides. Ses textes qui nomment l'ancien chemin suivent :
+  le §12 et le §2.11 de `CLAUDE.md`, les scripts et la KB.
+- **Le privé** reçoit les dix fichiers dans `huqqot/in-writing/`, ==dans le
+  commit de la descente== (`git mv`, sha256 avant et après — `PRIVE.md`),
+  sinon la descente les supprime. Pousser vers `lambda-atelier` reste soumis à
+  l'accord de l'auteur.
+- **Le pipeline** (iOS) lit aujourd'hui `{arbre}/chuqqot/` et ne publie que le
+  verrouillé (règle du 9 septembre, inchangée). Il doit apprendre `huqqot/`,
+  et servir `huqqot/in-writing/` à l'atelier. Tant qu'il ne l'a pas appris,
+  rien ne régresse : aucun lecteur ne voit les ḥuqqot aujourd'hui, l'atelier
+  compris.
+- **Le site** nomme le dossier dans `scripts/verifier-composition.py`.
+- **L'histoire git garde ce qui a été public.** Les dix textes y restent
+  lisibles aux commits passés : seule une réécriture de l'historique les
+  effacerait, et elle n'est pas demandée.
+
+## Le déménagement vers `corpus/` — après la graphie, à la prochaine promotion
+
+La branche `pro-ranger-le-corpus` (10 décembre) range `locked/`, `brouillons/`
+et `in-writing/` sous un seul dossier `corpus/`, à la demande de l'auteur : une
+recherche dans le texte ne doit plus ramasser les outils, les sources et les
+notes.
+
+**Sa condition n'est pas remplie au 16 décembre** : le pipeline qui lit
+`corpus/` (`pub const CORPUS`) est sur `dev` et `device`, pas sur `app-store`,
+contre lequel la CI du vault se vérifie. Décision de l'auteur du 16 décembre :
+==après la graphie, à la prochaine promotion de l'app jusqu'à `app-store`==, qui
+reste la sienne. Après la graphie, parce que le déménagement déplace tous les
+fichiers que la conversion modifie.
+
+Le jour venu : remettre la branche sur `lambda-corpus` (13 commits de retard au
+16 décembre, et toute la graphie en plus), refaire le `git mv` plutôt que de
+fusionner 200 renommages sur des fichiers convertis, et faire le déménagement
+du privé dans le commit de la descente (`git mv` des dossiers privés, sha256
+avant et après — mémoire `project_depot_prive`).
+
+Remis par l'assistante Vault le 16 décembre (branche à la tête **27aab2f**,
+issue **#164**, à fermer par « Closes #164 »). Ce qu'il faut reprendre de
+32d1e64, hors renommages : `propager.yml` (`paths: corpus/**`) ; le contrôle
+d'`eprouver.yml` qui résout `CORPUS` (il passe contre le `config.rs` de
+`beta-test` et rougit contre celui d'`app-store`, en nommant `locked` et
+`brouillons` — la CI gardera l'ordre seule) ; cinq scripts
+(`decisions.py:350-351`, `eprouver-les-citations.py:294-295`,
+`marquer-les-noms-propres.py:47`, `porter-les-shemot.py:160`,
+`verifier-le-balisage.py:24`) ; `kb-prototype/consulter.py` et
+`knowledge/consulter.py` avec leurs tests ; `README.md` ; et les chemins du §12
+de `CLAUDE.md`.
+
 ## Ce que l'étape 2 change chez les voisins
 
 - **Le site se redéploie à chaque fusion dans le vault**, et une épreuve exige
@@ -125,7 +263,30 @@ les surlignages, les positions de lecture, les onglets récents et `/sync`.
 - **Le vault fusionne en dernier**, quand les quatre sont prêts.
 
 La table : la clé `books` du même fichier, ancien identifiant → nouveau, en
-ASCII.
+ASCII — **et les unités avec eux**. Relevé par la manageuse : un identifiant
+d'unité porte le nom de son livre (`chapters[].id` vaut `bereshit-1`, qui
+deviendra `be-reshit-1`), et il entre dans les adresses (`/fr/lire/{livre}/{unité}`),
+dans `chapterId`, donc dans les surlignages, et dans les références que Pinkha
+stocke (`bereshit/bereshit-1?v=…`). Renommer un livre sans ses unités
+laisserait toutes ces références orphelines.
+
+Forme convenue avec le site, dans le même fichier que le lexique :
+
+    {"schema": 1,
+     "lexicon": [{"from", "to"}, …],
+     "books":   [{"from": "bereshit",   "to": "be-reshit"}, …],
+     "units":   [{"from": "bereshit-1", "to": "be-reshit-1"}, …]}
+
+- **une liste plate d'unités** : un client qui ne tient qu'un `chapterId`
+  (un surlignage, une référence de Pinkha) le traduit en une recherche, sans
+  connaître son livre ;
+- **une table écrite, jamais déduite** par remplacement de préfixe : le motif
+  tient aujourd'hui (46 unités sur 46 commencent par l'id de leur livre),
+  mais une unité qui ne le suivrait pas serait mal traduite en silence ;
+- **ses conditions** : chaque `to` existe dans ce que le pipeline produit,
+  aucun `from` n'y est vivant, aucun doublon, et ==chaque unité d'un livre
+  renommé figure dans `units`== — sinon un surlignage sur elle devient
+  orphelin.
 
 ## Ce que le chantier ne touche pas
 

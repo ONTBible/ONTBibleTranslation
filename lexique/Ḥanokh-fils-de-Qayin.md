@@ -42,8 +42,8 @@ Ce qu'on peut dire sans inventer : il est le premier être humain dont le **Shem
 
 ## Voir aussi
 
-Le même **Shem**, porté par un autre : [[Ḥanokh-qui-marche-avec-Elohim]] — sept générations après l'**ʾadam** dans l'autre lignée, celui qui ne meurt pas. Le corpus le note lui-même : deux ==Ḥanokh== dans les deux lignées, et *l'humanité reste une, même divisée*.
+Le même **Shem**, porté par un autre : [[Ḥanokh-qui-marche-avec-ʾElohim]] — sept générations après l'**ʾadam** dans l'autre lignée, celui qui ne meurt pas. Le corpus le note lui-même : deux ==Ḥanokh== dans les deux lignées, et *l'humanité reste une, même divisée*.
 
 Son père et sa maison : [[Qayin]], [[Nod]], [[ʿIrad]].
 
-Ce que sa lignée donnera : [[Yaval]], [[Youval]], [[Tuval-Qayin]], [[Lamekh-fils-de-Metoushael]].
+Ce que sa lignée donnera : [[Yaḇal]], [[Youḇal]], [[Tuḇal-Qayin]], [[Lamekh-fils-de-Metoushael]].

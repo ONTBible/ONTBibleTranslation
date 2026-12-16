@@ -2,11 +2,11 @@
 
 ## Prononciation
 
-*ʿa-NAV* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*ʿa-NAW* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
 Le *ʿ* est un ==ayin== : le fond de la gorge se resserre et ==les cordes vibrent==. ==La faute du lecteur francophone est de ne rien prononcer==, et de lire « anav ».
 
-Le *v* final est un ==vav== consonne, et il s'entend nettement. Au pluriel, *ʿa-na-VIM*, accent encore sur la dernière.
+Le *w* final est un ==vav== consonne, et il s'entend nettement : les lèvres s'arrondissent, comme pour le *w* de *week-end* — ==jamais un *v*==, qui serait un bet. Au pluriel, *ʿa-na-VIM*, accent encore sur la dernière.
 
 Une tente au milieu d'un camp, dans un désert. Deux personnes y parlent d'un troisième, et elles parlent assez haut pour qu'on les entende : *est-ce seulement par lui que **YHWH** a parlé ? N'a-t-il pas parlé par nous aussi ?* Ce sont son frère et sa sœur. L'homme visé est là. Il ne répond rien.
 
@@ -32,7 +32,7 @@ C'est ce qui fait de la phrase de la tente un ==hapax de fonction== autant que d
 
 ## Ce que le scribe n'a pas séparé
 
-Au pluriel, **ʿanaw** et **ʿani** ne diffèrent que d'une lettre : un ==vav== ici, un ==yod== là. Et ==en huit endroits du témoin, ce qui est écrit et ce qui est lu ne sont pas le même mot==. Trois fois, les consonnes portent *ʿanawim* et la voix qui lit dit *ʿaniyim* ; cinq fois, c'est l'inverse.
+Au pluriel, **ʿanaw** et **ʿani** ne diffèrent que d'une lettre : un ==vav== ici, un ==yod== là. Et ==en huit endroits du témoin, ce qui est écrit et ce qui est lu ne sont pas le même mot==. Trois fois, les consonnes portent *ʿanawim* et la voix qui lit dit *ʿaniyyim* ; cinq fois, c'est l'inverse.
 
 Ce n'est pas un flottement d'inattention répété huit fois. ==Il n'y avait rien à choisir== : le dos est dans la même position, et ce qui l'y a mis ne change pas la position. Le scribe garde donc les deux, ==l'un pour l'œil et l'autre pour la bouche==, et ne tranche pas. Là où le français doit décider entre une condition subie et une disposition tenue, l'hébreu n'a pas la question.
 
@@ -40,13 +40,13 @@ Cela vaut jusque dans notre langue, et c'est la conséquence pratique : rendre l
 
 ## Ce qu'il reste à reprendre
 
-Cette fiche repose sur *Nombres* 12, qui n'est pas encore écrit dans l'ONT, et sur les emplois du mot chez les **neviʾim** et dans les *Tehilim*, qui ne le sont pas non plus. Le **Shem** de [[Mosheh]] porte ailleurs ce qui lui appartient en propre ; ce qui est ici est ==ce que le mot fait de lui==, non l'inverse.
+Cette fiche repose sur *Nombres* 12, qui n'est pas encore écrit dans l'ONT, et sur les emplois du mot chez les **neḇiʾim** et dans les *Tehilim*, qui ne le sont pas non plus. Le **Shem** de [[Mosheh]] porte ailleurs ce qui lui appartient en propre ; ce qui est ici est ==ce que le mot fait de lui==, non l'inverse.
 
 Le jour où *Nombres*, *Yeshayahu* et les *Tehilim* seront traduits, ==il faudra revenir== : le mot n'aura pas changé, mais ce que le corpus en montre, oui.
 
 ## Formes
 
-ʿanaw · ʿanayw · ʿanawim · vaʿanavim · ʿanvei · leʿanvei
+ʿanaw · ʿanayw · ʿanawim · wa-ʿanawim · ʿanwei · le-ʿanwei
 
 ## Source
 

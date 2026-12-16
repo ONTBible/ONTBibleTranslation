@@ -1,17 +1,17 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 7. Empreinte de la section : `af746ce48b4eee66`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 7. Empreinte de la section : `28d1264c0488154f`. Régénérer : `python3 knowledge/decouper.py`.*
 
-- `**ḥokhmah**` — intraduisible : la compétence qui fait aboutir (חָכְמָה). Non « sagesse » (contemplation, catégorie grecque) : la **ḥokhmah** est ==opératoire==. C'est elle dont Betsalel est rempli pour bâtir le Mishkan, elle qu'ont le tisserand, le marin, le forgeron. Elle ajuste une chose à sa destination — l'opération dont **tov** est le résultat. Locus définitif *Ésaïe* 11:2.
+- `**ḥokhmah**` — intraduisible : la compétence qui fait aboutir (חָכְמָה). Non « sagesse » (contemplation, catégorie grecque) : la **ḥokhmah** est ==opératoire==. C'est elle dont Betsalel est rempli pour bâtir le Mishkan, elle qu'ont le tisserand, le marin, le forgeron. Elle ajuste une chose à sa destination — l'opération dont **toḇ** est le résultat. Locus définitif *Ésaïe* 11:2.
 - `**binah**` — intraduisible : le discernement qui ==sépare entre== (בִּינָה). De *bin*, apparenté à *bein* (בֵּין) — « entre ». Non « intelligence » ni « compréhension » : la **binah** ne saisit pas un contenu, elle trace une frontière — le geste même par lequel **ʾElohim** sépare en *Bereshit* 1. Elle est à la **ḥokhmah** ce que distinguer est à réussir. Locus définitif *Ésaïe* 11:2.
 - `**ʿetsah**` — intraduisible : le dessein arrêté (עֵצָה). De *yaʿats* (יָעַץ) — délibérer, résoudre. Non « conseil » au sens d'un avis qu'on donne et qu'on peut ne pas suivre : l'**ʿetsah** est le plan qu'on a ==résolu== de tenir. C'est le terme du Conseil Divin. Locus définitif *Ésaïe* 11:2.
-- `**gevurah**` / `**gevurot**` — intraduisible : la capacité d'accomplir (גְּבוּרָה). De *gabar* (גָּבַר) — l'emporter, prévaloir ; même racine que **gibbor**, et c'est la distinction à tenir : le **gibbor** est celui qui pèse, la **gevurah** est le pouvoir de faire aboutir. Non « force » (physique) ni « puissance » (domination). Pluriel `**gevurot**` : les actes où elle se manifeste — d'où *Gevurot ha-Neviʾim*, le nom ONT du n° 44. Locus définitif *Ésaïe* 11:2.
+- `**geḇurah**` / `**geḇurot**` — intraduisible : la capacité d'accomplir (גְּבוּרָה). De *gabar* (גָּבַר) — l'emporter, prévaloir ; même racine que **gibbor**, et c'est la distinction à tenir : le **gibbor** est celui qui pèse, la **geḇurah** est le pouvoir de faire aboutir. Non « force » (physique) ni « puissance » (domination). Pluriel `**geḇurot**` : les actes où elle se manifeste — d'où *Gevurot ha-Neviʾim*, le nom ONT du n° 44. Locus définitif *Ésaïe* 11:2.
 - `**daʿat**` — intraduisible : le connaître par participation (דַּעַת). De *yada* (יָדַע). Non « connaissance » (un regard extérieur posé sur un objet) : la **daʿat** suppose d'être ==à l'intérieur== de ce que l'on connaît — d'où son emploi pour l'union conjugale en *Genèse* 4:1. C'est la **daʿat** de l'arbre de *Genèse* 2:9 (*etz hadaʿat tov vara*). Locus définitif *Ésaïe* 11:2.
-- `**yirah**` / `**yirat YHWH**` — intraduisible : la reconnaissance de sa place devant ce qui dépasse (יִרְאָה). De *yare* (יָרֵא). Non « crainte » ni « peur » — ce n'est pas un affect, c'est une ==posture== : se tenir au rang qui est le sien devant **YHWH**. Même logique fonctionnelle qu'**ʾemunah** et **teshuvah**. *Ésaïe* 11:3 la scelle par un jeu de racines que la traduction perd : *vahariḥo* (וַהֲרִיחוֹ) — « il respirera » — vient de רו״ח, les consonnes mêmes de **ruaḥ**. Les six capacités se referment sur le souffle qui les portait. Locus définitif *Ésaïe* 11:3.
+- `**yirʾah**` / `**yirʾat YHWH**` — intraduisible : la reconnaissance de sa place devant ce qui dépasse (יִרְאָה). De *yare* (יָרֵא). Non « crainte » ni « peur » — ce n'est pas un affect, c'est une ==posture== : se tenir au rang qui est le sien devant **YHWH**. Même logique fonctionnelle qu'**ʾemunah** et **teshuḇah**. *Ésaïe* 11:3 la scelle par un jeu de racines que la traduction perd : *vahariḥo* (וַהֲרִיחוֹ) — « il respirera » — vient de רו״ח, les consonnes mêmes de **ruaḥ**. Les six capacités se referment sur le souffle qui les portait. Locus définitif *Ésaïe* 11:3.
 - `**ʿanaw**` / `**ʿanawim**` — intraduisible depuis le 12 septembre 2026 :
   ==celui qui est courbé== (עָנָו). Non « humble » : le français en a fait une
   vertu qu'on cultive et une modestie qu'on affiche, quand l'hébreu dit
-  ==une position du corps sous une charge==. Même logique que **yirah**, qui
+  ==une position du corps sous une charge==. Même logique que **yirʾah**, qui
   n'est pas un affect mais une posture — et ==le mot le prouve par sa parenté==
   (voir `**ʿani**` ci-dessous).
   ==Son premier emploi de la Torah est Mosheh==, en *Nombres* 12:3 : *l'**ʾish**
@@ -24,7 +24,7 @@
   Non « l'humilité », qui nomme une disposition morale. Quatre occurrences
   seulement dans tout le témoin, ==aucune dans la Torah== : le mot abstrait est
   tardif, la chose est ancienne.
-- `**ʿani**` / `**ʿaniyim**` — intraduisible : ==celui que l'on a courbé== (עָנִי).
+- `**ʿani**` / `**ʿaniyyim**` — intraduisible : ==celui que l'on a courbé== (עָנִי).
   Non « le pauvre » ni « l'affligé », qui nomment une condition économique ou un
   état d'âme.
   ==C'est la même racine que **ʿanaw**, et c'est tout l'enjeu.== Le français
@@ -44,24 +44,24 @@
   faut la voir : Mitsrayim courbe (*Genèse* 15:13), **YHWH** entend la courbée
   (*Genèse* 16:11), et le plus courbé de tous est celui qui affrontera Pharaon
   (*Nombres* 12:3).
-- `**gavah**` / `**gavoah**` / `**govah**` — intraduisible depuis le 12 septembre
+- `**gaḇah**` / `**gaḇoah**` / `**goḇah**` — intraduisible depuis le 12 septembre
   2026 : ==s'élever, être haut== (גָּבַהּ). ==L'exact opposé de **ʿanaw**==, et
   c'est pourquoi les deux sont déclarés ensemble : l'un est courbé, l'autre se
   dresse. Non « orgueilleux », qui nomme un défaut de caractère — l'hébreu dit
   ==une hauteur==, et la même racine sert pour une montagne, un arbre, un mur et
-  un **lev**. *Gavoah* (37 emplois) est ce qui est haut ; *govah* (17) est la
+  un **leḇ**. *Gavoah* (37 emplois) est ce qui est haut ; *govah* (17) est la
   hauteur elle-même ; *gavah* (34) est le mouvement de s'élever. ==Rien n'y est
   moral tant qu'on ne dit pas ce qui s'élève== : une tour qui monte est *gavoah*
-  sans être coupable, et c'est le **lev** qui monte qui l'est.
-- `**gavar**` / `**gever**` — intraduisible : ==l'emporter, être le plus fort==
-  (גָּבַר). La famille de **gevurah** et de **gibbor**, que le §2.5 déclare déjà,
+  sans être coupable, et c'est le **leḇ** qui monte qui l'est.
+- `**gaḇar**` / `**geḇer**` — intraduisible : ==l'emporter, être le plus fort==
+  (גָּבַר). La famille de **geḇurah** et de **gibbor**, que le §2.5 déclare déjà,
   et qu'il faut prendre entière. *Gever* (65 emplois) est ==l'homme en tant qu'il
   prévaut== — un autre mot qu'**ʾish**, qui dit la relation, et qu'**ʾadam**, qui
   dit l'espèce. Le verbe paraît 25 fois, et il dit ce que le nom promet.
   ⚠️ ==*Gever* a un homographe, et il est dans la Torah== : `6100`, *ʿEtsyon
   Gever*, le port d'Edom — sept emplois dont *Nombres* 33:35-36 et *Deutéronome*
   2:8. ==Mêmes consonnes, mêmes voyelles== : seul le numéro les sépare.
-- `**geveret**` — intraduisible : ==celle qui l'emporte dans sa maison== (גְּבֶרֶת),
+- `**geḇeret**` — intraduisible : ==celle qui l'emporte dans sa maison== (גְּבֶרֶת),
   9 emplois. C'est ==le mot de *Bereshit* 16==, où il paraît trois fois et
   s'apparie à **shifḥah** : Hagar change de sphère, et les deux mots nomment les
   deux bouts du rapport.

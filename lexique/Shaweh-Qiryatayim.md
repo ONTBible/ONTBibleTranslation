@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*Sha-VEH Qir-ya-ta-YIM* — 2 mots, chacun accentué sur sa dernière syllabe, ==qui est la règle générale== (§2.12).
+*Sha-WEH Qir-ya-ta-YIM* — 2 mots, chacun accentué sur sa dernière syllabe, ==qui est la règle générale== (§2.12).
 
 Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
 
@@ -24,13 +24,13 @@ Le corpus ne dit pas lesquelles. ==Le nom garde le nombre et perd les noms.==
 
 Ce qui s'y passe : la défaite des [[ʾEmim]].
 
-Les autres étapes : [[ʿAshterot-Qarnayim]], [[Ham]], [[Seir]], [[ʾEl-Paran]].
+Les autres étapes : [[ʿAshterot-Qarnayim]], [[Ham]], [[Seʿir]], [[ʾEl-Paʾran]].
 
 ## Source
 
 7740 + 7156 · שָׁוֵה קִרְיָתַיִם
 
-==Deux mots, deux numéros== — un composé, comme **YHWH Elohim** et
+==Deux mots, deux numéros== — un composé, comme **YHWH ʾElohim** et
 **basar ʾeḥad**. Le témoin ne les unit pas : chacun porte le sien, sans
 la marque `+` qui dirait qu'un nom se continue. *Bereshit 14:5* :
 

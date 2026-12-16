@@ -5,7 +5,7 @@ et rien, dans sa graphie, ne vous avertit quand vous vous trompez.
 
 ## Le cas qui a fait écrire cette feuille
 
-L'auteur de l'ONT prononçait [[Ḥanokh-qui-marche-avec-Elohim|Ḥanokh]]
+L'auteur de l'ONT prononçait [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]]
 ==« cha-no-q »== : le *ch* de « chat », et le *kh* d'un *q*.
 
 Les deux consonnes sont fausses. Déplions le mot lettre par lettre —
@@ -75,14 +75,14 @@ plus tard. Elles se lisent simplement.
 - *ou* — comme « loup »
 
 ==Aucune voyelle n'est nasale.== Jamais le « on » de « bon » ni le « an » de
-« banc ». Un *o* suivi d'un *n* se dit ==o-n==, détaché : **kavod** se dit
+« banc ». Un *o* suivi d'un *n* se dit ==o-n==, détaché : **kaḇod** se dit
 *ka-VOD*, jamais « ka-von ».
 
 ## Le shva et le patach furtif
 
 Deux phénomènes qui expliquent des formes qu'on croirait irrégulières.
 
-==Le shva== est une voyelle très brève, presque avalée, notée *e* : *bereshit*
+==Le shva== est une voyelle très brève, presque avalée, notée *e* : *be-reʾshit*
 se dit à peu près « be-ré-chit », avec un premier *e* fugitif.
 
 ==Le patach furtif== glisse un *a* avant un het ou un ayin final, pour que la
@@ -99,8 +99,8 @@ Il tombe ==presque toujours sur la dernière syllabe==. C'est le contraire du
 réflexe français, qui l'attire vers l'avant du mot.
 
 - Ḥanokh se dit *cha-NOKH*, et non *CHA-nokh*
-- Avraham se dit *av-ra-HAM*, et non *a-VRA-ham*
-- Elohim se dit *e-lo-HIM*, et non *é-LO-him*
+- ʾAḇraham se dit *av-ra-HAM*, et non *a-VRA-ham*
+- ʾElohim se dit *e-lo-HIM*, et non *é-LO-him*
 
 Quelques mots portent l'accent sur l'avant-dernière — **ḥesed** se dit
 *CHE-sed* —, et les fiches le signalent au cas par cas.

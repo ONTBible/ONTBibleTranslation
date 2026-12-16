@@ -20,7 +20,7 @@ Ce qu'il faut en savoir tient en un fait : ==il n'a pas de genre==. Le témoin l
 
 *meʾot* est le pluriel : des centaines. Le corpus l'emploie à chaque page des généalogies de *Bereshit* 5 — *neuf cents ans*, *huit cents ans*.
 
-*matayim* est ==le duel== : deux cents. L'hébreu a une forme grammaticale réservée aux paires, et cent la prend pour dire son double. Le mot ne ressemble plus du tout à *meʾah* ; ==c'est pourtant lui==. Un lecteur qui ne le sait pas passe à côté sans rien voir.
+*maʾtayim* est ==le duel== : deux cents. L'hébreu a une forme grammaticale réservée aux paires, et cent la prend pour dire son double. Le mot ne ressemble plus du tout à *meʾah* ; ==c'est pourtant lui==. Un lecteur qui ne le sait pas passe à côté sans rien voir.
 
 ## L'hébreu ne fait pas l'addition
 
@@ -32,7 +32,7 @@ Cent ans, et vingt ans, et sept ans. ==Le mot « ans » revient trois fois==, un
 
 ## Ce que cent pèse dans un récit
 
-Il n'est pas toujours une quantité. [[ʾAvraham]] tombe sur sa face et rit, et ce qu'il se formule est ceci :
+Il n'est pas toujours une quantité. [[ʾAḇraham]] tombe sur sa face et rit, et ce qu'il se formule est ceci :
 
 > à un fils de ==meʾah== shanah, un enfant naîtra-t-il ?
 
@@ -40,7 +40,7 @@ Le nombre n'est pas là pour mesurer un âge — il est là pour ==mesurer une i
 
 ## Formes
 
-meʾah · meʾot · meʾat · matayim
+meʾah · meʾot · meʾat · maʾtayim
 
 ## Source
 

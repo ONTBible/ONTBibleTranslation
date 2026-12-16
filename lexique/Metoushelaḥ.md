@@ -20,7 +20,7 @@ L'ONT ne tranche pas ce que l'hébreu laisse ouvert. Mais il faut relever ce que
 
 Neuf cent soixante-neuf ans. Personne, dans tout le corpus hébreu, ne vit plus longtemps.
 
-Et cette durée n'est pas une curiosité : elle est ==une place dans un compte==. Il naît de [[Ḥanokh-qui-marche-avec-Elohim]], le seul homme que la mort n'atteint pas — et il devient celui qui la subit le plus tard. Le père traverse sans mourir, le fils meurt après tout le monde.
+Et cette durée n'est pas une curiosité : elle est ==une place dans un compte==. Il naît de [[Ḥanokh-qui-marche-avec-ʾElohim]], le seul homme que la mort n'atteint pas — et il devient celui qui la subit le plus tard. Le père traverse sans mourir, le fils meurt après tout le monde.
 
 Il engendre [[Lamekh-fils-de-Metoushelaḥ]], qui engendre [[Noaḥ]]. L'arithmétique du chapitre, si on la suit, place sa mort ==l'année même du **mabbul**==. Le texte ne le souligne pas ; il donne les nombres et laisse compter.
 
@@ -28,9 +28,9 @@ Si la lecture *quand il mourra, cela viendra* est la bonne, le **Shem** aurait d
 
 ## Voir aussi
 
-Sa maison : [[Ḥanokh-qui-marche-avec-Elohim]] son père, [[Lamekh-fils-de-Metoushelaḥ]] son fils, [[Noaḥ]] son petit-fils.
+Sa maison : [[Ḥanokh-qui-marche-avec-ʾElohim]] son père, [[Lamekh-fils-de-Metoushelaḥ]] son fils, [[Noaḥ]] son petit-fils.
 
-Le **Shem** voisin qu'il ne faut pas confondre : [[Metoushael]], de la ligne de [[Qayin]] — un nom proche, une autre lignée.
+Le **Shem** voisin qu'il ne faut pas confondre : [[Metoushaʾel]], de la ligne de [[Qayin]] — un nom proche, une autre lignée.
 
 Ce que son **Shem** touche : le **mabbul** dont le chapitre laisse calculer la date, et la mort à laquelle son père a échappé.
 

@@ -10,7 +10,7 @@ Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-supp
 
 Un mot qui tient deux choses que le français sépare, et qui ne les tient pas par confusion : ==fonder== et ==posséder== — et le mot qui les tient ensemble est *qanah* (*qanah* / קָנָה). Celui qui a fait une chose en est le maître ; celui qui en est le maître l'a faite. L'hébreu ne voit pas là deux idées.
 
-D'où la difficulté de la formule que ==Malki-tsedeq== prononce sur ==Avram== : **ʾEl ʿElyon**, ==qoneh== des Cieux et de la **ʾeretz**. Traduire par « créateur » perd la maîtrise ; traduire par « possesseur » perd la fondation. Il faut les deux : ==celui qui les a fondés et qui les tient==.
+D'où la difficulté de la formule que ==Malki-tsedeq== prononce sur ==ʾAḇram== : **ʾEl ʿElyon**, ==qoneh== des Cieux et de la **ʾeretz**. Traduire par « créateur » perd la maîtrise ; traduire par « possesseur » perd la fondation. Il faut les deux : ==celui qui les a fondés et qui les tient==.
 
 Ce lien-là n'est pas une bizarrerie de vocabulaire — c'est l'ontologie du corpus en un mot. Ce qui fait exister une chose, c'est de lui assigner sa place ; et celui qui assigne est par là même celui qui gouverne. Fonder et tenir sont ==le même acte==, vu à deux moments.
 

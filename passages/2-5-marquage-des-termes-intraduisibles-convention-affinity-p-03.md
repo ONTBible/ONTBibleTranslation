@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 3. Empreinte de la section : `af746ce48b4eee66`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 3. Empreinte de la section : `28d1264c0488154f`. Régénérer : `python3 knowledge/decouper.py`.*
 
 ==Trois formes, un seul lemme== — et c'est ==l'article qui les départage, non
   la casse== :

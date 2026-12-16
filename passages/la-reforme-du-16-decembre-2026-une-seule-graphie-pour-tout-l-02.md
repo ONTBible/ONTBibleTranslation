@@ -1,6 +1,6 @@
 # La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 2. Empreinte de la section : `f1f05b7a9778ce84`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 2. Empreinte de la section : `b9cffa5a095386a3`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **3. L'alef et l'ayin se marquent partout, muets compris.** C'est la règle du
 9 septembre prise entière : à l'initiale, au milieu, en finale, et que la lettre
@@ -12,10 +12,10 @@ presque pas en tête, mais il dit quelle lettre est là.
 
 **4. Les préfixes inséparables prennent un trait d'union** : *be-*/*ba-*, *ke-*/*ka-*, *le-*/*la-*, *mi-*/*me-*, *we-*/*wa-*/*u-*,
 *ha-*, *she-*, devant un mot qu'on trouve seul au dictionnaire — *ha-shamayim*,
-*be-reʾshit*, *wa-yomer*, *mi-pi*, *u-khe-ʿetsem*. Trois précisions :
+*be-reʾshit*, *wa-yoʾmer*, *mi-pi*, *u-khe-ʿetsem*. Trois précisions :
 
 - ==une préposition qui porte un suffixe reste d'un bloc== — *lakhem*, *bo*,
-  *mimmeni* — et de même ==une préposition composée que le dictionnaire donne
+  *mimmenni* — et de même ==une préposition composée que le dictionnaire donne
   comme une entrée== — *lifnei*, *lefanai*, *mipnei* ;
 - l'article absorbé par une préposition donne ==un seul préfixe== : *ba-*, *la-*,
   *ka-* (*ba-shamayim*) ;
@@ -25,7 +25,7 @@ presque pas en tête, mais il dit quelle lettre est là.
 
 **5. Les noms des livres suivent, et les identifiants avec eux — en ASCII.**
 Les titres prennent la graphie entière : *Be-reʾshit*, *Wa-yiqraʾ*,
-*Be-midbar*, *Shir ha-Shirim*, *Divrei ha-Yamim*, *Yeḥezqeʾl*, *Ḥazon
+*Be-midbar*, *Shir ha-Shirim*, *Diḇrei ha-Yamim*, *Yeḥezqeʾl*, *Ḥazon
 ʾAḇraham*. Le pont français reste sous chaque titre.
 
 Les identifiants suivent aussi, mais ==sans lettre savante==. C'est la règle de

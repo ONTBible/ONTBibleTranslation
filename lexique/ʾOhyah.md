@@ -28,4 +28,4 @@ Son frère : [[Hahyah]] — ou [[Ahyah]], selon la vocalisation.
 
 Ceux dont ils sortent : les **ʿirin**, dont [[Shemiḥazah]].
 
-Qui ils envoient : [[Mahaway]], vers [[Ḥanokh-qui-marche-avec-Elohim]].
+Qui ils envoient : [[Mahaway]], vers [[Ḥanokh-qui-marche-avec-ʾElohim]].

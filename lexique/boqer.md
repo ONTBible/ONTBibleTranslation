@@ -16,7 +16,7 @@ Donc le matin ne se contente pas d'éclairer. ==Il fend.== Il rend les choses de
 
 ## Le couple qu'il forme
 
-- *erev* (עֶרֶב) — mêler : les contours se perdent
+- *ʿereḇ* (עֶרֶב) — mêler : les contours se perdent
 - *boqer* (בֹּקֶר) — fendre : les contours reviennent
 
 Les deux mots ne sont pas « fin » et « début » : ce sont ==deux opérations inverses sur la distinction==. Et c'est pourquoi la formule du récit d'ouverture les met dans cet ordre — du mêlé vers le distinct, chaque jour refaisant le geste qui fonde le récit.
@@ -33,7 +33,7 @@ Un monde où exister c'est occuper une place distincte a besoin d'un moment où 
 
 ## Formes
 
-boqer · haboqer · vaboqer · livqarim
+boqer · ha-boqer · vaboqer · li-ḇqarim
 
 ## Source
 

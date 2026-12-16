@@ -8,7 +8,7 @@ Deux hommes s'engagent l'un envers l'autre. On amène des bêtes, on les fend en
 
 Retiens la scène, parce qu'elle éclaire ce que le corpus en fait.
 
-==Avram== prépare les bêtes, les fend, écarte les rapaces jusqu'au soir. Puis un sommeil profond tombe sur lui, et ce qui passe entre les morceaux dans l'obscurité — un four fumant, une torche de feu — n'est pas lui. Il ne passe pas. ==Il regarde.== L'engagement est pris ==d'un seul côté==, et c'est ce que le récit voulait montrer : la ==berith== n'est pas un contrat entre deux parties qui se doivent réciproquement quelque chose.
+==ʾAḇram== prépare les bêtes, les fend, écarte les rapaces jusqu'au soir. Puis un sommeil profond tombe sur lui, et ce qui passe entre les morceaux dans l'obscurité — un four fumant, une torche de feu — n'est pas lui. Il ne passe pas. ==Il regarde.== L'engagement est pris ==d'un seul côté==, et c'est ce que le récit voulait montrer : la ==berith== n'est pas un contrat entre deux parties qui se doivent réciproquement quelque chose.
 
 Le mot que nous mettons dessus, « alliance », traîne l'idée d'un accord négocié entre puissances. Rien de tel ici. Avec ==Noaḥ==, après les eaux, **ʾElohim** seul s'engage — et ==Noaḥ== n'est même pas invité à promettre quoi que ce soit. Le texte emploie d'ailleurs un autre verbe à cet endroit : non plus *karat*, couper, mais *meqim*, de *qum* — ==faire se tenir debout==. L'alliance ne se conclut pas, elle ==est dressée==, comme on dresse un mât. Elle tient par la parole de celui qui la pose, et par elle seule.
 

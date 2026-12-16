@@ -10,7 +10,7 @@ Le `s` de *basar* est un ==sin== (שׂ) : un `s` net et sourd, comme dans
 spontanément entre deux voyelles — et le mot « bazar » existe, ce qui n'aide pas.
 Il n'y a aucun `z` dans ce mot.
 
-Le `ch` d'*eḥad* est un ==het== : serre le fond de la gorge comme pour souffler
+Le `ḥ` d'*ʾeḥad* est un ==het== : serre le fond de la gorge comme pour souffler
 sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la
 langue à l'avant de la bouche.
 
@@ -27,7 +27,7 @@ Si on le tue, ce sont les hommes de cette maison qui iront réclamer son sang.
 Pour dire qui il est, il ne dit pas son métier ni son âge. ==Il dit de qui il est
 le **basar**.==
 
-Et pour ce départ, le verset emploie un verbe dur (*yaʿazov* / יַעֲזָב), celui
+Et pour ce départ, le verset emploie un verbe dur (*yaʿazoḇ* / יַעֲזָב), celui
 qu'on emploie pour abandonner. Il ne s'éloigne pas : ==il laisse==.
 
 ## Le mot que l'hébreu emploie pour dire la parenté
@@ -35,7 +35,7 @@ qu'on emploie pour abandonner. Il ne s'éloigne pas : ==il laisse==.
 Voici ce qu'il faut avoir en tête avant de relire *Genèse* 2:24, et ce n'est pas
 une subtilité : c'est l'usage ordinaire de la langue, partout ailleurs.
 
-Lavan reconnaît [[Yaʿaqov]], arrivé chez lui après un mois :
+Lavan reconnaît [[Yaʿaqoḇ]], arrivé chez lui après un mois :
 
 > ==tu es mon os et mon **basar**==
 >
@@ -47,7 +47,7 @@ Yehudah plaide pour qu'on ne tue pas Yosef :
 >
 > אָחִינוּ בְשָׂרֵנוּ הוּא
 
-Les tribus viennent à [[Ḥevron]] proclamer David roi :
+Les tribus viennent à [[Ḥeḇron]] proclamer David roi :
 
 > ==nous voici : nous sommes ton os et ton **basar**==
 >
@@ -66,7 +66,7 @@ elles disent le proche de son **basar** (*sheʾer besaro* / שְׁאֵר בְּ�
 
 ## Ce que le verset dit, une fois qu'on le sait
 
-Reprends alors la scène du Jardin. L'**ʾish** reconnaît l'**ʾishah** qui vient
+Reprends alors la scène du Jardin. L'**ʾish** reconnaît l'**ʾishshah** qui vient
 d'être édifiée, et la phrase qu'il prononce ==est exactement la formule de
 parenté== :
 
@@ -78,10 +78,10 @@ Ce n'est pas un compliment, et ce n'est pas une observation anatomique. C'est la
 phrase de Lavan, la phrase de Yehudah, la phrase des tribus — ==dite avant qu'il
 existe la moindre maison à laquelle se rattacher==.
 
-Le verset suivant en tire la conséquence, et le narrateur le signale : *al ken*,
-« c'est pourquoi ». Un **ʾish** quitte son père et sa mère, il **davaq** à son
-**ʾishah**, et ils deviennent **basar** **ʾeḥad**
-(*levasar ʾeḥad* / לְבָשָׂר אֶחָד).
+Le verset suivant en tire la conséquence, et le narrateur le signale : *ʿal-ken*,
+« c'est pourquoi ». Un **ʾish** quitte son père et sa mère, il **daḇaq** à son
+**ʾishshah**, et ils deviennent **basar** **ʾeḥad**
+(*le-ḇasar ʾeḥad* / לְבָשָׂר אֶחָד).
 
 > **basar ʾeḥad** ne décrit pas ce qui se passe entre deux corps.
 > ==C'est une déclaration de parenté.==
@@ -125,12 +125,12 @@ personne==.
 ## Voir aussi
 
 **basar**, pour ce que le mot dit tout seul. **ʾeḥad**, pour l'unité qui compose.
-**davaq**, le verbe qui tient entre les deux dans le verset. Et la ḥuqqah des
+**daḇaq**, le verbe qui tient entre les deux dans le verset. Et la ḥuqqah des
 deux **kelim** et du seuil, qui part de ce construit.
 
 ## Formes
 
-basar ʾeḥad · basar eḥad · levasar ʾeḥad · levasar eḥad
+basar ʾeḥad · basar ʾeḥad · le-ḇasar ʾeḥad · le-ḇasar ʾeḥad
 
 ## Source
 

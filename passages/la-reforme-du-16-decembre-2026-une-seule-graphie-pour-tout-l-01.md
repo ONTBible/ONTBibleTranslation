@@ -1,6 +1,6 @@
 # La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 1. Empreinte de la section : `f1f05b7a9778ce84`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 1. Empreinte de la section : `b9cffa5a095386a3`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Décisions de l'auteur, réunies le 16 décembre 2026** pour régler d'un seul
 tenant ce qui traînait. Trois avaient été prises ==le 4 décembre== — le het en
@@ -20,7 +20,7 @@ qu'elles portaient.
 | **ו** *vav* consonne | `v` | ==`w`==, `ww` s'il est géminé | Dawid, Ḥawwah, *wa-yehi*, *tiqwah* |
 | **ב** *bet* sans dagesh | `v` | ==`ḇ`== | ʾAḇraham, **daḇar**, **toḇ**, **leḇ** |
 | **א** **ע** alef, ayin | marqués à peu près | ==partout==, muets compris | *reʾshit*, *roʾsh*, *loʾ*, Yeḥezqeʾl |
-| préfixes inséparables | collés | ==trait d'union== | *ha-shamayim*, *be-reʾshit*, *wa-yomer*, *le-ʿolam* |
+| préfixes inséparables | collés | ==trait d'union== | *ha-shamayim*, *be-reʾshit*, *wa-yoʾmer*, *le-ʿolam* |
 
 **1. Le het se rend `ḥ`.** Le `ch` avait été choisi pour séparer le het du khaf
 (`kh`), et il le faisait. Mais l'œil français lit `ch` comme « chat », et le

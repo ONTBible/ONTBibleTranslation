@@ -20,7 +20,7 @@ Le sol, le sol, ==puis la verticale==. Deux mesures pour l'emprise au sol, une p
 
 C'est ainsi qu'on mesure l'arche, la table, l'autel de l'**ʿolah**, l'autel de l'encens, la cour, la tenture. Puis, des siècles plus tard, le Bayit de Shlomo, ses colonnes, ses bases, la mer de bronze. ==Trente-deux des quarante-cinq emplois du mot== sont ce troisième nombre-là, dicté après les deux autres.
 
-Et avant tout cela, ==une caisse qui flotte== : trois cents coudées la longueur de la *tevah*, cinquante coudées sa largeur, ==trente coudées sa **qomah**==. [[Noaḥ]] reçoit ses dimensions dans l'ordre exact où Betsalel recevra les siennes.
+Et avant tout cela, ==une caisse qui flotte== : trois cents coudées la longueur de la *teḇah*, cinquante coudées sa largeur, ==trente coudées sa **qomah**==. [[Noaḥ]] reçoit ses dimensions dans l'ordre exact où Betsalel recevra les siennes.
 
 ## Ce que le mot dit
 
@@ -34,7 +34,7 @@ D'où sa nature : la **qomah** est ==une dimension, jamais une qualité==. Elle 
 
 Le mot sert aussi pour les vivants, et là il devient tranchant.
 
-Shemuel arrive chez Yishai pour désigner un roi. Le fils aîné entre — grand, bâti, évident. Shemuel le regarde et pense : c'est lui. Et **YHWH** l'arrête : ==ne regarde pas son apparence, ni la hauteur de sa **qomah**==, car je l'ai rejeté. L'homme voit aux yeux, **YHWH** voit au **lev**.
+Shemuel arrive chez Yishai pour désigner un roi. Le fils aîné entre — grand, bâti, évident. Shemuel le regarde et pense : c'est lui. Et **YHWH** l'arrête : ==ne regarde pas son apparence, ni la hauteur de sa **qomah**==, car je l'ai rejeté. L'homme voit aux yeux, **YHWH** voit au **leḇ**.
 
 Le livre emploie ce mot une seconde fois, et c'est sur Shaul. À Eyn-Dor, la nuit, quand tout est fini pour lui : il se hâte, et il ==tombe de toute la plénitude de sa **qomah** vers la terre==. L'hébreu dit ==le plein de sa **qomah**== — toute cette hauteur-là, d'un coup, à plat.
 
@@ -44,25 +44,25 @@ Et *Yeshayahu* 10 achève le motif sans nommer personne : ==les hauts de **qomah
 
 ## Une distinction qu'il faut poser exactement
 
-On oppose volontiers **qomah** à **govah**, en disant que l'une serait la hauteur de ce qui s'est levé et l'autre celle de ce qui est haut sans s'être levé — une montagne aurait un **govah**, un homme une **qomah**.
+On oppose volontiers **qomah** à **goḇah**, en disant que l'une serait la hauteur de ce qui s'est levé et l'autre celle de ce qui est haut sans s'être levé — une montagne aurait un **goḇah**, un homme une **qomah**.
 
 ==Le témoin ne soutient pas ce partage==, et il vaut mieux le dire que le répéter.
 
-Golyat est un homme, et le texte écrit ==son **govah**== : six coudées et un empan. L'Emori d'*Amos* 2 est un peuple, et ==son **govah** était comme le **govah** des cèdres==. Le cèdre d'*Yehezqel* 31 et la vigne d'*Yehezqel* 19 portent ==les deux mots dans le même verset==. *Yeshayahu* 10 les met ==en parallèle poétique==, ce qui est la façon hébraïque de dire qu'ils se répondent. Et le porche du Temple, chez *Divrei Hayamim*, reçoit sa troisième mesure en **govah** là où le Mishkan la recevait en **qomah**.
+Golyat est un homme, et le texte écrit ==son **goḇah**== : six coudées et un empan. L'Emori d'*Amos* 2 est un peuple, et ==son **goḇah** était comme le **goḇah** des cèdres==. Le cèdre d'*Yehezqel* 31 et la vigne d'*Yehezqel* 19 portent ==les deux mots dans le même verset==. *Yeshayahu* 10 les met ==en parallèle poétique==, ce qui est la façon hébraïque de dire qu'ils se répondent. Et le porche du Temple, chez *Divrei Hayamim*, reçoit sa troisième mesure en **goḇah** là où le Mishkan la recevait en **qomah**.
 
-Pis encore pour le partage : en *Shemuel* 16:7, ==l'un qualifie l'autre==. Le texte dit *gevoah* ==de sa **qomah**== — l'adjectif de la première famille portant sur le nom de la seconde. Si un homme ne pouvait pas avoir de **govah**, la phrase serait impossible.
+Pis encore pour le partage : en *Shemuel* 16:7, ==l'un qualifie l'autre==. Le texte dit *geḇoah* ==de sa **qomah**== — l'adjectif de la première famille portant sur le nom de la seconde. Si un homme ne pouvait pas avoir de **goḇah**, la phrase serait impossible.
 
 ==Les deux mots se recouvrent donc presque entièrement sur tout ce qui se mesure.== Là où ils se séparent est ailleurs, et c'est net :
 
-**Govah** passe au **lev**. Le corpus écrit ==le **govah** du **lev**== de Chizqiyahu, ==le **govah** de la **ruaḥ**== avant la chute, ==le **govah** du nez== de celui qui ne cherche pas, et il empile chez Moav le **govah**, l'orgueil et l'élévation du **lev**.
+**Goḇah** passe au **leḇ**. Le corpus écrit ==le **goḇah** du **leḇ**== de Chizqiyahu, ==le **goḇah** de la **ruaḥ**== avant la chute, ==le **goḇah** du nez== de celui qui ne cherche pas, et il empile chez Moʾaḇ le **goḇah**, l'orgueil et l'élévation du **leḇ**.
 
 **Qomah** ne le fait ==jamais==. Quarante-cinq emplois, ==aucun== où elle soit un défaut. Quand le cèdre d'*Yehezqel* est repris, ce n'est pas sa **qomah** qui est coupable : le texte dit *tu t'es élevé* — le verbe de l'autre famille — ==dans== ta **qomah**. La **qomah** est ==la mesure où l'élévation a lieu==, elle n'est pas l'élévation.
 
-Voilà le vrai partage, et il est plus utile que l'autre : ==**qomah** est ce qu'on mesure, **govah** est ce qui peut monter à la tête==. La fiche de **govah** tient l'autre bout de cette distinction.
+Voilà le vrai partage, et il est plus utile que l'autre : ==**qomah** est ce qu'on mesure, **goḇah** est ce qui peut monter à la tête==. La fiche de **goḇah** tient l'autre bout de cette distinction.
 
 ## Ce sur quoi cette fiche repose
 
-Les quarante-cinq emplois relevés au témoin `sources/he-wlc`, et les familles de **govah**, **gavoah** et **gavah** relevées avec eux pour éprouver la distinction.
+Les quarante-cinq emplois relevés au témoin `sources/he-wlc`, et les familles de **goḇah**, **gaḇoah** et **gaḇah** relevées avec eux pour éprouver la distinction.
 
 Le locus du mot est *Shemot* 25-31, les **kelim** du Mishkan, qui n'est pas écrit. La fiche sera reprise quand il le sera — et de nouveau quand *Shemuel* le sera, car c'est là que la **qomah** cesse d'être une mesure pour devenir une question.
 

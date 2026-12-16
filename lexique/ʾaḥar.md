@@ -6,7 +6,7 @@
 
 - Le demi-anneau initial marque un ==alef== : l'arrêt de glotte, presque
   inaudible. Il note la lettre, non le son (§2.9).
-- Le `ch` est un ==het==. Serre le fond de la gorge comme pour souffler sur une
+- Le `ḥ` est un ==het==. Serre le fond de la gorge comme pour souffler sur une
   vitre, et souffle : ==un souffle raclé, sans vibration==. ==Jamais le « ch »
   de « chat »==, qui se fabrique avec la langue à l'avant de la bouche (§2.12).
 - Le `r` est un resh ; il roule ou racle selon les traditions.
@@ -44,7 +44,7 @@ unités plus loin, dit à [[Lot]] de ne pas tourner la tête. ==La descendance e
 dite *derrière*.==
 
 Et la formule revient : *ʾaḥareikhem* avec [[Noaḥ]], *ʾaḥarekha* trois fois
-avec [[ʾAvraham]]. Ce n'est pas une image isolée, c'est ==la façon dont le
+avec [[ʾAḇraham]]. Ce n'est pas une image isolée, c'est ==la façon dont le
 corpus range les générations==.
 
 On s'en tiendra là. Ce que cette position ==signifie== — si ceux qui viennent
@@ -58,7 +58,7 @@ temps.
 Vingt-trois des quarante-deux occurrences du corpus écrit sont ==une seule
 formule==, et elle porte deux généalogies entières :
 
-> *vayeḥi* [N] *ʾaḥarei holido ʾet* [M] — et [N] vécut, ==après== avoir
+> *wa-yeḥi* [N] *ʾaḥarei holido ʾet* [M] — et [N] vécut, ==après== avoir
 > engendré [M], tant d'années.
 
 Elle scande *Bereshit* 5, de la première notice jusqu'à [[Noaḥ]], puis
@@ -90,7 +90,7 @@ et tout ce qui suit est situé par rapport à son dos.
 Une dernière formule, et c'est celle qui ouvre l'une des grandes unités du
 corpus :
 
-> *ʾaḥar ha-devarim ha-ʾeleh* — après ces **devarim**.
+> *ʾaḥar ha-deḇarim ha-ʾelleh* — après ces **deḇarim**.
 
 C'est la première ligne de *Bereshit* 15, celle qui précède le *maḥazeh* et la
 **berith** des morceaux. La formule ne dit rien du contenu : elle dit seulement
@@ -103,8 +103,8 @@ deux récits.
 l'état construit==, littéralement « les arrières de » — vingt-trois.
 
 C'est cette forme-là qui reçoit les suffixes, et c'est normal : un construit
-appelle un complément. *ʾaḥarav* (ses arrières, donc derrière lui),
-*ʾaḥarekha*, *ʾaḥareikhem*. Le corpus emploie même *meʾaḥarav* — ==« de
+appelle un complément. *ʾaḥaraw* (ses arrières, donc derrière lui),
+*ʾaḥarekha*, *ʾaḥareikhem*. Le corpus emploie même *meʾaḥaraw* — ==« de
 derrière lui »== — avec la préposition du départ (voir la fiche de *min*).
 
 ## Voir aussi
@@ -115,16 +115,16 @@ derrière lui »== — avec la préposition du départ (voir la fiche de *min*).
 ## Ce sur quoi cette fiche repose
 
 Les quarante-deux occurrences du corpus écrit, relevées au témoin :
-vingt-trois *ʾaḥarei*, sept *ʾaḥar*, six *ʾaḥarekha*, quatre *ʾaḥarav*, un
-*ʾaḥareikhem*, un *meʾaḥarav*. Les généalogies sont dans *Bereshit* 5 et
+vingt-trois *ʾaḥarei*, sept *ʾaḥar*, six *ʾaḥarekha*, quatre *ʾaḥaraw*, un
+*ʾaḥareikhem*, un *meʾaḥaraw*. Les généalogies sont dans *Bereshit* 5 et
 *Bereshit* 11, la datation par le **mabbul** dans *Bereshit* 8, *Bereshit* 10
 et *Bereshit* 11, la formule de la **berith** dans *Bereshit* 8 et
 *Bereshit* 17, la défense faite à [[Lot]] dans *Bereshit* 19.
 
 ## Formes
 
-ʾaḥar · ʾaḥarei · ʾaḥarav · ʾaḥarekha · ʾaḥareikhem · meʾaḥarav ·
-ʾaḥarei khen · ʾaḥar ha-devarim ha-ʾeleh
+ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw ·
+ʾaḥarei khen · ʾaḥar ha-deḇarim ha-ʾelleh
 
 ## Source
 

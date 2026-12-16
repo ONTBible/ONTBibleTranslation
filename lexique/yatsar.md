@@ -14,13 +14,13 @@ Ce qui fait toute la distance avec le chapitre précédent. Là, **ʾElohim** **
 
 Le verbe suppose toujours ==une matière première==, et c'est ce qui l'oppose exactement à **baraʾ**, dont le corpus ne dit jamais avec quoi. On ==yatsar== *de* quelque chose. On **baraʾ** sans que la question se pose.
 
-Il faut aussi le tenir à distance de **banah**, le verbe de l'architecte, employé pour la **ʾIshah**. On ne pétrit pas une structure : on l'édifie. Trois verbes, trois gestes, et le texte choisit à chaque fois — l'adam est modelé, la **ʾIshah** est bâtie, et les deux sont **baraʾ** en tant qu'ils entrent dans l'ordre.
+Il faut aussi le tenir à distance de **banah**, le verbe de l'architecte, employé pour la **ʾIshshah**. On ne pétrit pas une structure : on l'édifie. Trois verbes, trois gestes, et le texte choisit à chaque fois — l'adam est modelé, la **ʾIshshah** est bâtie, et les deux sont **baraʾ** en tant qu'ils entrent dans l'ordre.
 
-Le mot reviendra chez les **neviʾim** avec toute sa charge : un peuple entre les mains de celui qui l'a ==yatsar==, comme l'argile dans la main du potier — qui peut reprendre ce qui rate et remonter la pièce. L'image n'est pas une menace. Elle dit que rien n'est fini tant que la main est là.
+Le mot reviendra chez les **neḇiʾim** avec toute sa charge : un peuple entre les mains de celui qui l'a ==yatsar==, comme l'argile dans la main du potier — qui peut reprendre ce qui rate et remonter la pièce. L'image n'est pas une menace. Elle dit que rien n'est fini tant que la main est là.
 
 ## Formes
 
-wayitser · yatsar
+wa-yitser · yatsar
 
 ## Source
 

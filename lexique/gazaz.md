@@ -50,7 +50,7 @@ C'est exactement ce que dit le **qodesh** ailleurs : rien n'est mis à part par 
 
 ## Formes
 
-gazaz · gozez · gozezim · gozezei · ligzoz · bigzoz · lagoz · tagoz · vayagoz · gozzi · nagozzu
+gazaz · gozez · gozezim · gozezei · li-gzoz · bi-gzoz · la-goz · tagoz · wa-yagoz · gozzi · nagozzu
 
 ## Source
 

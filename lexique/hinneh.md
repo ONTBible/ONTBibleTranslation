@@ -25,13 +25,13 @@ Les formes suffixées déplacent l'accent : *hin-NI*, *hin-NAKH*.
 Voici la scène la plus dépouillée du corpus, et il faut commencer par elle.
 
 Trois **ʾish** sont assis sous le térébinthe. Ils ont mangé. L'un d'eux
-demande : « Où est [[Sarah]] ta **ʾishah** ? »
+demande : « Où est [[Sarah]] ta **ʾishshah** ? »
 
-[[ʾAvraham]] répond ==deux mots== : *hinneh vaʾohel*.
+[[ʾAḇraham]] répond ==deux mots== : *hinneh ḇa-ʾohel*.
 
 Traduire « elle est dans la tente » est exact et ==rate tout==. Il n'y a pas de
 verbe dans la réponse hébraïque, et il n'y a pas de sujet. Il y a ==une
-direction==. [[ʾAvraham]] ne renseigne pas : il ==montre==. Et ce qu'il montre
+direction==. [[ʾAḇraham]] ne renseigne pas : il ==montre==. Et ce qu'il montre
 se trouve à quelques pas de là, derrière une toile, en train d'écouter — de
 sorte que toute l'annonce qui suit traverse cette distance-là.
 
@@ -44,31 +44,31 @@ de livre, qui introduit et n'indique rien. *Hinneh* n'introduit pas : il
 
 Le mot a deux offices, et le premier est le plus beau.
 
-Précédé du *vav*, il vient ==après un verbe de vision== et fait basculer le
+Précédé du *waw*, il vient ==après un verbe de vision== et fait basculer le
 récit ==dans les yeux de celui qui voit==.
 
 Regardez la mécanique dans quatre scènes du corpus.
 
-[[Noaḥ]] ôte le couvercle de l'arche (*tevah*), *wayarʾ wehinneh* — il examine, et
+[[Noaḥ]] ôte le couvercle de l'arche (*teḇah*), *wa-yarʾ we-hinneh* — il examine, et
 voilà, la face du sol est sèche. Quelques versets plus tôt, la colombe revient
-au soir, *wehinneh* — et voilà, une feuille d'olivier arrachée dans son bec.
+au soir, *we-hinneh* — et voilà, une feuille d'olivier arrachée dans son bec.
 
-[[ʾAvraham]] lève les yeux à l'entrée de la tente, *wayarʾ wehinneh* — et
+[[ʾAḇraham]] lève les yeux à l'entrée de la tente, *wa-yarʾ we-hinneh* — et
 voilà, trois **ʾish** debout près de lui.
 
-Et [[ʾAvraham]] encore, au matin, regarde vers [[Sedom]] et [[ʿAmorah]],
-*wayarʾ wehinneh* — et voilà, la fumée du pays monte comme la fumée d'une
+Et [[ʾAḇraham]] encore, au matin, regarde vers [[Sedom]] et [[ʿAmorah]],
+*wa-yarʾ we-hinneh* — et voilà, la fumée du pays monte comme la fumée d'une
 fournaise.
 
 Dans les quatre, ==le lecteur apprend la chose en même temps que le
 personnage==. Le narrateur aurait pu dire « il vit que le sol était sec ». Il
-dit autre chose : il ==cède le regard==. *Vehinneh* est la marque de ce qui
+dit autre chose : il ==cède le regard==. *We-hinneh* est la marque de ce qui
 n'était pas attendu.
 
 L'ONT lui donne son propre signe. Le §4.17 fixe la forme : quand l'hébreu écrit
-*raʾah* + *ʾet* + *wehinneh*, on rend ==par un tiret==, et le corpus verrouillé
+*raʾah* + *ʾet* + *we-hinneh*, on rend ==par un tiret==, et le corpus verrouillé
 le fait déjà — « **ʾElohim** examina la Terre — et voilà qu'elle s'était
-corrompue » (*wehinneh nishḥatah*).
+corrompue » (*we-hinneh nishḥatah*).
 
 ## Et **ʾElohim** regarde ainsi lui aussi
 
@@ -77,10 +77,10 @@ Voici ce qu'on ne remarque pas en lisant vite.
 La toute dernière inspection du récit d'ouverture — celle qui couvre le cosmos
 entier — passe par cette particule :
 
-> **ʾElohim** examina tout ce qu'il avait mis en place — et voilà, **tov
+> **ʾElohim** examina tout ce qu'il avait mis en place — et voilà, **toḇ
 > meʾod**.
 
-*Vehinneh tov meʾod*. ==Le regard qui évalue emploie le mot de la découverte.==
+*We-hinneh toḇ meʾod*. ==Le regard qui évalue emploie le mot de la découverte.==
 Ce n'est pas une négligence de style : c'est le même verbe *raʾah*, le même
 mouvement d'inspection (§4.17), et la particule qui met le lecteur ==dans
 l'œil du maître d'œuvre== plutôt que devant son verdict.
@@ -90,11 +90,11 @@ l'œil du maître d'œuvre== plutôt que devant son verdict.
 Seul, en tête d'une parole, *hinneh* fait autre chose. Le locuteur ==pointe
 vers son propre acte==, et le donne comme déjà tenu.
 
-- *hinneh natati lakhem* — « voici, je vous ai donné » toute herbe portant
+- *hinneh natatti lakhem* — « voici, je vous ai donné » toute herbe portant
   semence. Le verbe est ==accompli== : la dotation est présentée comme faite.
-- *hineni meviʾ ʾet ha-mabbul* — « me voici amenant le **mabbul** ». Le verbe est
+- *hineni meḇiʾ ʾet ha-mabbul* — « me voici amenant le **mabbul** ». Le verbe est
   ==un participe== : l'acte est en cours, sous le doigt.
-- *ʾani hinneh beriti ʾitakh* — « moi, voici ma **berith** avec toi ». ==Aucun
+- *ʾani hinneh ḇeriti ʾittakh* — « moi, voici ma **berith** avec toi ». ==Aucun
   verbe du tout== : rien qu'un pronom, la particule, et la chose.
 
 Dans les trois, *hinneh* ne prépare pas une information. Il ==produit une
@@ -111,7 +111,7 @@ condition posée d'avance.
 
 Et le corpus fait quelque chose d'inattendu avec cette forme. ==Dans le corpus
 écrit, une seule voix la dit, et c'est celle de **YHWH**== :
-*waʾani hineni meviʾ ʾet ha-mabbul mayim ʿal ha-ʾaretz*.
+*wa-ʾani hineni meḇiʾ ʾet ha-mabbul mayim ʿal ha-ʾaretz*.
 
 Pesez cela. La forme par laquelle un homme se rendra disponible est ici celle
 par laquelle **YHWH** ==se désigne lui-même comme l'auteur de ce qui vient==.
@@ -127,9 +127,9 @@ L'hébreu a ==deux particules de désignation==, et elles se ressemblent :
 *hinneh* (הִנֵּה), celle de cette fiche, et *hen* (הֵן), plus courte. Le
 corpus emploie les deux, et ==le témoin leur donne deux entrées distinctes==.
 
-*Bereshit* 15 les met dans ==le même verset==. [[ʾAvram]] proteste :
+*Bereshit* 15 les met dans ==le même verset==. [[ʾAḇram]] proteste :
 
-> *hen* — à moi tu n'as pas donné de semence, *wehinneh* le fils de ma maison
+> *hen* — à moi tu n'as pas donné de semence, *we-hinneh* le fils de ma maison
 > m'hérite.
 
 Deux fois le même geste, deux mots différents, et rien dans le récit ne les
@@ -163,7 +163,7 @@ Trois choses.
 corps. Le premier relie deux phrases, le second désigne quelque chose qui est
 là.
 
-==La surprise.== Le français n'a rien pour *wehinneh*. On écrit « et voici »,
+==La surprise.== Le français n'a rien pour *we-hinneh*. On écrit « et voici »,
 et le lecteur y voit une transition. L'hébreu y voit ==le moment où l'œil bute
 sur ce qu'il n'attendait pas==.
 
@@ -178,21 +178,21 @@ qui le tend. Voir la fiche de *naʾ*.
 
 ## Ce sur quoi cette fiche repose
 
-Les vingt-neuf occurrences du corpus écrit. Le *wehinneh* de vision :
+Les vingt-neuf occurrences du corpus écrit. Le *we-hinneh* de vision :
 *Bereshit* 1 pour l'inspection finale, *Bereshit* 6 pour la Terre corrompue,
 *Bereshit* 7 pour la colombe et le sol sec, *Bereshit* 15 pour l'effroi et la
 torche, *Bereshit* 18 pour les trois **ʾish**, *Bereshit* 19 pour la fumée. Le
 *hinneh* de déclaration : *Bereshit* 1, *Bereshit* 6, *Bereshit* 8,
-*Bereshit* 17. La réponse de [[ʾAvraham]] sur la tente et l'annonce à [[Hagar]]
+*Bereshit* 17. La réponse de [[ʾAḇraham]] sur la tente et l'annonce à [[Hagar]]
 sont dans *Bereshit* 18 et *Bereshit* 16. L'unique *hineni* de ce lemme est
 dans *Bereshit* 6 ; les deux autres du corpus relèvent de *hen*, comme dit
 plus haut. ==Le mot n'a pas de locus assigné== :
 il traversera tout le corpus, et cette fiche gagnera à être reprise quand les
-**neviʾim** seront écrits — c'est là que *hineni* devient une réponse d'homme.
+**neḇiʾim** seront écrits — c'est là que *hineni* devient une réponse d'homme.
 
 ## Formes
 
-hinneh · wehinneh · hinneh naʾ · hineni · hinnakh
+hinneh · we-hinneh · hinneh naʾ · hineni · hinnakh
 
 ## Source
 

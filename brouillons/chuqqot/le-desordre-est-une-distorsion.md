@@ -15,7 +15,7 @@ d'ordre : c'est ==l'ordre lui-même, tordu==. Ce qui est tordu est encore là,
 entier, et c'est pourquoi il peut être redressé — là où ce qui aurait été
 anéanti ne le pourrait pas.
 
-Le **raʿ** n'est donc pas le contraire du **tov** comme le noir est le contraire
+Le **raʿ** n'est donc pas le contraire du **toḇ** comme le noir est le contraire
 du blanc. ==Il en est la torsion.==
 
 Et si cela est vrai, une conséquence suit avant toute doctrine : ==on ne défait
@@ -48,18 +48,18 @@ son heure et son office.
 
 ### Ce que « harmonie » attrape et ce qu'il rate
 
-Le mot du corpus pour l'état ajusté est **tov** — ==410 emplois== sous le lemme
+Le mot du corpus pour l'état ajusté est **toḇ** — ==410 emplois== sous le lemme
 `2896 a`. On le rend volontiers par « harmonie », et l'image porte : chaque
 chose à sa place, en rapport juste avec les autres.
 
 ==Mais l'harmonie grecque est une proportion==, un rapport de nombres, et le
-§4.7 filtre exactement cela. **tov** ne mesure rien. Il dit ==l'ajustement d'une
-chose à sa destination== — et c'est pourquoi le premier *lo tov* du corpus n'est
-pas une faute morale mais ==un manque== : *il n'est pas **tov** que l'**ʾAdam**
+§4.7 filtre exactement cela. **toḇ** ne mesure rien. Il dit ==l'ajustement d'une
+chose à sa destination== — et c'est pourquoi le premier *loʾ-toḇ* du corpus n'est
+pas une faute morale mais ==un manque== : *il n'est pas **toḇ** que l'**ʾAdam**
 soit seul*.
 
 « Harmonie » est donc ==une bonne image et une mauvaise définition==. On la
-garde comme image, et l'on définit avec **tov**.
+garde comme image, et l'on définit avec **toḇ**.
 
 ## La stratigraphie
 
@@ -88,7 +88,7 @@ l'autre côté==.
 On croit savoir ce qu'est le repos. Le témoin en fait ==trois choses==, et il
 les compte séparément.
 
-    shavat    7673 a    69 emplois     l'activité CESSE
+    shaḇat    7673 a    69 emplois     l'activité CESSE
     nuaḥ     5117      67             on se POSE, on prend place
     nafash    5314       3             on REPREND SOUFFLE
 
@@ -143,7 +143,7 @@ d'eux debout contre un envoyé pendant vingt et un jours — ==se fait un lieu==
 Il tient un espace, et cet espace devient habitable pour ce qui n'a de place
 nulle part ailleurs.
 
-    **YHWH** **ha-Maqom**   le lieu où toute chose tient debout dans le **tov**
+    **YHWH** **ha-Maqom**   le lieu où toute chose tient debout dans le **toḇ**
     le sar                  un lieu tenu pour le **raʿ**
 
 ==C'est la même structure retournée==, et c'est ce qui la rend lisible : là où
@@ -200,14 +200,14 @@ au lieu de compter 421==.
   mesures et le balisage sont du vault.==*
 
 - *==Une affirmation de la matière est corrigée ici plutôt que reprise.== Elle
-  pose que *vayanaḥ* de *Shemot* 20:11 est ==« le même verbe »== que
-  *vayanniḥehu* de *Bereshit* 2:15. ==Le témoin compte deux lemmes== : `5117`
+  pose que *wa-yanaḥ* de *Shemot* 20:11 est ==« le même verbe »== que
+  *wa-yanniḥehu* de *Bereshit* 2:15. ==Le témoin compte deux lemmes== : `5117`
   pour l'un, `3240` pour l'autre. La parenté de racine est réelle et l'intuition
   tient — se poser, être posé —, mais le §2.5 ter pose que ==l'ONT sépare
   partout où le témoin sépare==. La ḥuqqah ne dit donc que ce que le témoin
   porte.*
 
-- *==Quatre termes travaillent ici sans être déclarés== : *badal*, *shavat*,
+- *==Quatre termes travaillent ici sans être déclarés== : *badal*, *shaḇat*,
   *nuaḥ* et *nafash*. ==Aucun ne me paraît en être==, et c'est le cas rare où la
   retenue est le bon geste : le français les rend sans perte grave, et les
   déclarer alourdirait la page pour un gain nul. *Kilʾayim* est le cas qui

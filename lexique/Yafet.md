@@ -10,7 +10,7 @@ De *patah* (*patah* / פָּתָה) — étendre, élargir, faire de la place.
 
 Le **Shem** porte donc ==une dotation avant qu'elle ne soit prononcée==, et le corpus le souligne : le nom contient déjà ce que [[Noaḥ]] lui formulera plus tard — *qu'**ʾElohim** élargisse ==Yafet==*.
 
-C'est un cas de figure que l'ONT relève quand il se présente : ==le nom précède la parole qui l'accomplit==. On l'a vu pour [[Hevel]], dont le nom disait la brièveté avant le récit ; ici il dit l'élargissement avant la dotation.
+C'est un cas de figure que l'ONT relève quand il se présente : ==le nom précède la parole qui l'accomplit==. On l'a vu pour [[Heḇel]], dont le nom disait la brièveté avant le récit ; ici il dit l'élargissement avant la dotation.
 
 ## Le frère qui couvre
 

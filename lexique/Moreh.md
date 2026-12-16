@@ -20,8 +20,8 @@ Ce sont deux gestes différents, et l'hébreu nomme le second.
 **Moreh** (מוֹרֶה) vient de *yarah* (*yarah* / יָרָה) — et le premier sens de ce
 verbe n'est pas d'enseigner. C'est ==jeter, lancer, décocher==.
 
-Le chant de la mer l'emploie pour ce qu'on fait d'une armée : *yarah vayam*
-(*yarah vayam* / יָרָה בַיָּם) — il l'a ==jetée== dans la mer. Rien d'un
+Le chant de la mer l'emploie pour ce qu'on fait d'une armée : *yarah ḇa-yam*
+(*yarah ḇa-yam* / יָרָה בַיָּם) — il l'a ==jetée== dans la mer. Rien d'un
 professeur.
 
 Et le mot **moreh** lui-même, exactement sous cette forme, désigne ==l'archer en
@@ -32,7 +32,7 @@ participe et le verbe se répondent dans le même souffle, et ils ne parlent que
 de trajectoire.
 
 La même forme sert ailleurs pour un homme méprisable qui ==fait des signes des
-doigts== : *moreh beʾetsbeʿotaw* (*moreh beʾetsbeʿotaw* / מֹרֶה
+doigts== : *moreh be-ʾetsbeʿotaw* (*moreh be-ʾetsbeʿotaw* / מֹרֶה
 בְּאֶצְבְּעֹתָיו). Il ne dit rien. ==Il pointe==, et cela suffit à désigner.
 
 Voilà le mot entier. Une main qui lance, une main qui montre : ==un seul geste,
@@ -50,8 +50,8 @@ ramollit une terre devenue pierre et qui ==ouvre la saison des labours==. Sans
 elle on ne peut pas même entamer le sol. Tout le reste de l'année en dépend.
 
 *Yoel* la nomme dans un verset qui porte le mot deux fois. La seconde fois, il
-n'y a aucune ambiguïté — l'hébreu écrit *geshem moreh umalqosh*
-(*geshem moreh umalqosh* / גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ) : la pluie, celle du
+n'y a aucune ambiguïté — l'hébreu écrit *geshem moreh u-malqosh*
+(*geshem moreh u-malqosh* / גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ) : la pluie, celle du
 début et celle de la fin, les deux bornes de l'année agricole.
 
 Regarde maintenant ce que la pluie fait. ==Elle est lancée d'en haut vers en
@@ -64,8 +64,8 @@ mots parce qu'elle n'a pas deux gestes.
 
 ### Et la première moitié du verset ne se tranche pas
 
-La même phrase de *Yoel* commence par *natan lakhem ʾet-hamoreh litsdaqah*
-(*hamoreh litsdaqah* / הַמּוֹרֶה לִצְדָקָה), et là ==l'hébreu laisse les deux
+La même phrase de *Yoel* commence par *natan lakhem ʾet-ha-moreh li-tsdaqah*
+(*ha-moreh li-tsdaqah* / הַמּוֹרֶה לִצְדָקָה), et là ==l'hébreu laisse les deux
 lectures disponibles== :
 
 - ==il vous a donné la pluie précoce pour la **tsedaqah**== — la pluie comme
@@ -131,22 +131,22 @@ tenir debout ce qui s'y trouve. Puis il s'arrête sous un arbre :
 Un grand arbre isolé, dans ce monde, n'est pas un décor. C'est ==ce qu'on voit
 de loin== quand tout le reste est plat et sec, le seul endroit d'ombre à des
 heures de marche, le repère qu'on donne à qui doit vous retrouver. On s'assied
-là parce que c'est là qu'on s'assied. Les gens du pays le savent aussi : c'est
-sous cet arbre-ci qu'on tranche les affaires et qu'on prête serment.
+là parce que c'est là qu'on s'assied. ==Ce qui suit est une lecture, non le verset== : on a vu
+dans *ʾelon Moreh* un arbre où l'on venait chercher une direction. Le nom s'y prête, et le corpus connaît d'autres arbres où l'on vient chercher une parole — le palmier sous lequel Devorah rend le **mishpat** (*Juges* 4:5). ==Le verset, lui, ne nomme que le lieu et l'arbre.==
 
-Donc [[ʾAvram]] n'est pas dans un désert. Il est ==au point le plus visible du
+Donc [[ʾAḇram]] n'est pas dans un désert. Il est ==au point le plus visible du
 pays d'un autre==, sans rien pour l'y tenir.
 
 Et c'est là, sous cet arbre-là, que **YHWH** ==se laisse voir de lui== et lui
 dit : *à ta semence je donnerai cette terre*. Première halte, première fois
 qu'il se laisse voir dans le pays, première parole de la promesse — ==toutes au
-même endroit==.
+même endroit==. Et [[ʾAḇram]] y bâtit un autel (*mizbeaḥ* / מִזְבֵּחַ) à **YHWH**, qui s'était laissé voir de lui (*Bereshit* 12:7).
 
 ## Ce que le nom du lieu fait
 
 Reprends alors le nom de l'arbre.
 
-[[ʾAvram]] reçoit sa direction ==à l'endroit qui s'appelle « celui qui montre la
+[[ʾAḇram]] reçoit sa direction ==à l'endroit qui s'appelle « celui qui montre la
 direction »==.
 
 Le corpus pose le fait et n'en dit pas un mot de plus. La fiche non plus.
@@ -159,25 +159,25 @@ Le nom revient deux fois, et jamais comme un simple point sur une carte.
 (*ʾelonei Moreh* / אֵלוֹנֵי מֹרֶה), les chênes de Moreh — pour situer les
 montagnes de la parole donnée et de la parole retirée, du côté de Gilgal.
 
-*Shoftim* nomme une ==colline== : *Givʿat ha-Moreh*
-(*Givʿat ha-Moreh* / גִּבְעַת הַמּוֹרֶה). Gidʿon campe en face, à la source de
+*Shoftim* nomme une ==colline== : *Giḇʿat ha-Moreh*
+(*Giḇʿat ha-Moreh* / גִּבְעַת הַמּוֹרֶה). Gidʿon campe en face, à la source de
 Charod ; le camp de Midyan s'étend au septentrion, dans la vallée, ==depuis
 cette colline-là==. Le lieu qui montre la direction est cette fois du côté de
 ce qu'il faut affronter.
 
 ## Sa place parmi les cinq
 
-C'est une des cinq dimensions du **naviʾ**, et elle est ==celle qui reste après
+C'est une des cinq dimensions du **naḇiʾ**, et elle est ==celle qui reste après
 lui==.
 
-Le **mevaser** porte au dehors, le **ḥozeh** pénètre ce qui est voilé, le
+Le **meḇasser** porte au dehors, le **ḥozeh** pénètre ce qui est voilé, le
 **roʿeh** conduit. Le **moreh** ==construit ce qui durera== : des gens capables
 de recevoir, et donc de transmettre à leur tour.
 
 ## Sur quoi cette fiche repose
 
 Un seul texte de l'ONT est écrit à ce jour : *Genèse* 12:6, verrouillé, où
-[[ʾAvram]] s'arrête sous le chêne. Tout le reste a été ==lu dans l'hébreu, non
+[[ʾAḇram]] s'arrête sous le chêne. Tout le reste a été ==lu dans l'hébreu, non
 encore traduit== — *Deutéronome* 11:30 et *Juges* 7:1 pour le lieu, *Joël* 2:23
 pour la pluie, *Exode* 15:4, *1 Samuel* 20:36 et *Proverbes* 6:13 pour le geste
 de *yarah*.

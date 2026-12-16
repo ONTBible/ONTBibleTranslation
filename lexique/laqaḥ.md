@@ -21,7 +21,7 @@ C'est un mot ordinaire. On l'emploie pour prendre du bois, prendre une femme,
 prendre une ville. Rien d'exalté : ==quelqu'un tend la main et prend==.
 
 Et c'est précisément parce qu'il est ordinaire qu'il porte ce qu'il porte.
-L'hébreu ne réserve pas un vocabulaire spécial à la constitution d'un **naviʾ**.
+L'hébreu ne réserve pas un vocabulaire spécial à la constitution d'un **naḇiʾ**.
 Il emploie ==le verbe de tous les jours==, et cela dit ce qu'il faut : ==il n'y
 a pas eu de négociation==.
 
@@ -39,18 +39,18 @@ répond, donc une part d'initiative laissée au second.
 
 Le **laqaḥ** ne fait rien de tout cela. ==Il prend.==
 
-## Ce que ça décide du navi
+## Ce que ça décide du naḇiʾ
 
-De là suit ce qui distingue un **naviʾ** de ce que nous appelons un métier.
+De là suit ce qui distingue un **naḇiʾ** de ce que nous appelons un métier.
 
 Son identité ne vient pas de ce qu'il fait, ni de ce qu'il sait, ni d'une
 formation reçue. ==Elle vient d'avoir été saisi==, et elle ne dépend donc de rien
 qu'il puisse acquérir ou perdre.
 
-> ==Le **naviʾ** est avant de faire.==
+> ==Le **naḇiʾ** est avant de faire.==
 
 C'est aussi ce qui explique une chose qui déconcerte : il peut ==se tromper sur
-une parole particulière== sans cesser d'être **naviʾ**. Son identité tient à la
+une parole particulière== sans cesser d'être **naḇiʾ**. Son identité tient à la
 saisie, ses paroles restent vérifiables. ==L'être est invariant, les actes sont
 contrôlables.==
 
@@ -61,11 +61,11 @@ structure de ce qu'il est.
 ## Une note de graphie
 
 On écrit parfois « lakach ». C'est deux fautes en un mot : le ==qof== (ק) se rend
-`q`, et la finale est un ==het== (ח), donc `ch`. La forme juste est **laqaḥ**.
+`q`, et la finale est un ==het== (ח), donc `ḥ`. La forme juste est **laqaḥ**.
 
 ## Formes
 
-wayiqqaḥ · vayiqaḥ · laqaḥ · watiqqaḥ · vatiqaḥ · yoqaḥ-na meat-mayim
+wa-yiqqaḥ · wa-yiqqaḥ · laqaḥ · wa-tiqqaḥ · wa-tiqqaḥ · yoqqaḥ-naʾ meʿat-mayim
 
 ## Source
 

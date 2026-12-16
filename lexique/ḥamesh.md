@@ -19,7 +19,7 @@ Le nombre a deux formes :
     ḥamesh      חָמֵשׁ       la forme nue
     ḥamishah    חֲמִשָּׁה     la forme en -ah
 
-En hébreu, une finale ==-ah== est la marque ordinaire du féminin. On attendrait donc que *ḥamishah* compte des choses féminines et *ḥamesh* des choses masculines. ==C'est exactement l'inverse.==
+En hébreu, une finale ==-ah== est la marque ordinaire du féminin. On attendrait donc que *ḥamishshah* compte des choses féminines et *ḥamesh* des choses masculines. ==C'est exactement l'inverse.==
 
 *Bereshit* donne les deux, à quelques pages l'une de l'autre :
 
@@ -44,11 +44,11 @@ Ce qui est certain, et ce qui sert : ==une forme en -ah devant un nom masculin n
 
 ## L'état construit
 
-*ḥameshet* — « les cinq de ». C'est la forme que prend *ḥamishah* quand le nombre s'accroche directement à ce qu'il compte.
+*ḥameshet* — « les cinq de ». C'est la forme que prend *ḥamishshah* quand le nombre s'accroche directement à ce qu'il compte.
 
 ## Formes
 
-ḥamesh · ḥamishah · ḥameshet
+ḥamesh · ḥamishshah · ḥameshet
 
 ## Source
 

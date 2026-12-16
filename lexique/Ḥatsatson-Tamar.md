@@ -8,11 +8,11 @@ Le *ts* est un ==tsade== : d'un seul geste, comme dans « tsar ».
 
 ## Le Shem
 
-(*Ḥatsatson-Tamar* / חַצְצֹן תָּמָר). *Hatsatson* et *tamar* — ==le palmier==. Le nom dit ==la taille des palmiers== ou le lieu où ils se tiennent.
+(*Ḥatsatson-Tamar* / חַצְצֹן תָּמָר). *Ḥatsatson* et *tamar* — ==le palmier==. Le nom dit ==la taille des palmiers== ou le lieu où ils se tiennent.
 
 ## Ce que le corpus en fait
 
-Dernière étape avant la vallée de [[Siddim]], et le corpus précise qu'==il s'agit des [[Emori]]== qui y habitent.
+Dernière étape avant la vallée de [[Siddim]], et le corpus précise qu'==il s'agit des [[ʾEmori]]== qui y habitent.
 
 Le lieu sera identifié plus tard à Ein-Gedi, l'oasis de la mer du Sel — ==une source d'eau douce au bord de l'eau la plus salée du monde==.
 

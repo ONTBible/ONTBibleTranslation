@@ -16,9 +16,9 @@ C'est le même **Shem** que porte [[Lamekh-fils-de-Metoushael]], dans l'autre li
 
 Ce qu'il fait tient en un verset, et c'est considérable.
 
-Il engendre un fils et le nomme [[Noaḥ]], en disant : *celui-ci nous== **naḥam**==era de notre ouvrage et de la peine de nos mains, à cause de l'*adamah* que **YHWH** a frappée de dysfonctionnement.*
+Il engendre un fils et le nomme [[Noaḥ]], en disant : *celui-ci nous== **naḥam**==era de notre ouvrage et de la peine de nos mains, à cause de l'*ʾadamah* que **YHWH** a frappée de dysfonctionnement.*
 
-Il faut entendre ce qu'il y a dans cette phrase. Elle nomme ==le mal exact== dont sa génération souffre : non le péché, non la violence — ==le sol qui résiste==, depuis la sentence de *Bereshit* 3 et celle de [[Qayin]]. Des siècles de labeur sur une *adamah* qui ne rend plus sa force.
+Il faut entendre ce qu'il y a dans cette phrase. Elle nomme ==le mal exact== dont sa génération souffre : non le péché, non la violence — ==le sol qui résiste==, depuis la sentence de *Bereshit* 3 et celle de [[Qayin]]. Des siècles de labeur sur une *ʾadamah* qui ne rend plus sa force.
 
 Et elle formule une ==attente==. Il ne prophétise pas ; il nomme son fils de ce qu'il espère. Le **Shem** est une demande adressée à l'avenir.
 
@@ -36,6 +36,6 @@ Celui-ci dit : *celui-ci nous soulagera*. L'un se venge, l'autre attend d'être 
 
 Le même **Shem**, porté par un autre : [[Lamekh-fils-de-Metoushael]], et son chant de vengeance.
 
-Sa maison : [[Metoushelaḥ]] son père, [[Ḥanokh-qui-marche-avec-Elohim]] son grand-père, [[Noaḥ]] son fils.
+Sa maison : [[Metoushelaḥ]] son père, [[Ḥanokh-qui-marche-avec-ʾElohim]] son grand-père, [[Noaḥ]] son fils.
 
-Ce que sa parole touche : le **naḥam**, dont c'est le premier emploi du corpus, et l'*adamah* frappée depuis *Bereshit* 3.
+Ce que sa parole touche : le **naḥam**, dont c'est le premier emploi du corpus, et l'*ʾadamah* frappée depuis *Bereshit* 3.

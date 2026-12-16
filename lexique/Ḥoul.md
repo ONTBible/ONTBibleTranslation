@@ -18,7 +18,7 @@ Ce qu'on peut en dire tient au **Shem** seul, et il faut se garder d'en tirer tr
 
 ## Voir aussi
 
-Sa maison : [[ʾAram]] son père, [[Shem-fils-de-Noaḥ]] son grand-père ; ses frères [[ʿOust]], [[Geter]], [[Mash]].
+Sa maison : [[ʾAram]] son père, [[Shem-fils-de-Noaḥ]] son grand-père ; ses frères [[ʿOuts]], [[Geter]], [[Mash]].
 
 ## Source
 

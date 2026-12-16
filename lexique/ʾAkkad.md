@@ -20,7 +20,7 @@ C'est une des raisons pour lesquelles il faut se garder de lire ce chapitre comm
 
 ## Voir aussi
 
-Son domaine : [[Nimrod]] qui la tient, avec [[Bavel]] et [[ʾErekh]], dans [[Shinʿar]].
+Son domaine : [[Nimrod]] qui la tient, avec [[Baḇel]] et [[ʾErekh]], dans [[Shinʿar]].
 
 La lignée qui la range : [[Koush]], [[Ḥam]] — et celle que son empire portera : [[Shem-fils-de-Noaḥ]].
 

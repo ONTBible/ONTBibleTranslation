@@ -1,6 +1,6 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 1. Empreinte de la section : `ab1b39a621d00616`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 1. Empreinte de la section : `ecc553f72679f210`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Règle :** l'explication qu'un lecteur reçoit en touchant un mot d'or ne
 s'écrit pas ici, mais dans `lexique/`, un fichier par terme, nommé par son

@@ -202,11 +202,11 @@ Le réglage *Chapitre* / *Parashah* de l'app et du site n'est donc pas une préf
 - `**Ruaḥ**` / `**ruaḥ**`
 - `**Nefesh**` / `**nefesh**`
 - `**Neshamah**` / `**neshamah**`
-- `**ʾishah**` / `**ʾIshah**` et formes dérivées : `**ʾishto**`, `**ʾeshet**`, `**neshei**` (pluriel construit), `**nashim**` (pluriel absolu)
+- `**ʾishshah**` / `**ʾIshshah**` et formes dérivées : `**ʾishto**`, `**ʾeshet**`, `**neshei**` (pluriel construit), `**nashim**` (pluriel absolu)
 - `**ʾish**` / `**ʾIsh**` et formes dérivées : `**ʾanashim**` (pluriel absolu), `**ʾanshei**` (pluriel construit) — **RÈGLE DE DÉDUCTION : toute forme dérivée d'un terme intraduisible est elle-même intraduisible. Ne jamais rendre *anashim* par "hommes".**
-- `**Shem**` / `**Shemot**` (pluriel) quand c'est le concept — lowercase `**shem**` toujours ; uppercase `**Shem**` quand précédé de "le / son / leur / du / des / ce / un / ton / mon" ou suivi d'une translittération minuscule
-- `**kavod**` / `**Kavod**`
-- `**Tahor**` / `**tahor**` / `**lo tahor**`
+- `**Shem**` / `**Shemot**` (pluriel) quand c'est le concept — ==en minuscule, `**shem**`, sauf le **Shem** de **YHWH**==, décision de l'auteur du 16 décembre 2026 (voir « La majuscule d'un intraduisible », après cette liste). La règle précédente faisait dépendre la majuscule du déterminant qui précédait — *le, son, leur…* — et rien de ce qu'elle distinguait n'était dans le mot
+- `**kaḇod**` / `**Kaḇod**`
+- `**Tahor**` / `**tahor**` / `**loʾ tahor**`
 - `**ʿOlah**` / `**ʿolah**` / `**ʿOlot**` / `**ʿolot**`
 - ==La périphrase « l'Être façonné du sol » est retirée le 28 septembre 2026==, sur décision de l'auteur. Elle rendait le générique *ha-adam* dans *Bereshit* 1-7 et dans tout récit antédiluvien, ==pour faire voir l'étymologie== *ʾadamah* → *ʾadam* que le français ne peut pas faire entendre.
   ==Elle a été retirée parce qu'elle faisait l'inverse de ce qu'elle promettait.== Deux motifs, et le second est le plus fort :
@@ -249,13 +249,13 @@ Le réglage *Chapitre* / *Parashah* de l'app et du site n'est donc pas une préf
 - `**mabbul**` — terme technique du déluge de Noaḥ, utilisé sans traduction française dans le corps du texte à partir de Bereshit 8
 - `**naḥam**`. Premier emploi *Genèse* 5:29.
 - `**ʾAdonai**` — s'écrit seul ou combiné : `**ʾAdonai** **YHWH**`. Premier emploi *Genèse* 15:2.
-- `**ʾEl**` — intraduisible depuis le 31 août 2026 : le nom du dieu au sommet de l'ordre (אֵל), au singulier. **Se balise aussi dans les gloses qui expliquent un Shem théophore** — « **ʾEl** entend » pour Yishmaʿel, « qui est comme **ʾEl** ? » pour Mikhaʾel, « **ʾEl** guérit » pour Rafaʾel : c'est le même **ʾEl**, et le lecteur doit pouvoir le toucher là où il le rencontre. ==Ne pas baliser== la particule à l'intérieur d'une translittération de niveau 3 — `(*ʾel* / אֵל)` la porte déjà —, ni les composés qui ont leur propre entrée : `**ʾEl ʿElyon**`, `**ʾEl Roï**`, `**ʾEl Shaddai**`.
-- `**YHWH Elohim**` — deux mots, les deux en gras. La formule de *Bereshit* 2-3,
+- `**ʾEl**` — intraduisible depuis le 31 août 2026 : le nom du dieu au sommet de l'ordre (אֵל), au singulier. **Se balise aussi dans les gloses qui expliquent un Shem théophore** — « **ʾEl** entend » pour Yishmaʿel, « qui est comme **ʾEl** ? » pour Mikhaʾel, « **ʾEl** guérit » pour Rafaʾel : c'est le même **ʾEl**, et le lecteur doit pouvoir le toucher là où il le rencontre. ==Ne pas baliser== la particule à l'intérieur d'une translittération de niveau 3 — `(*ʾel* / אֵל)` la porte déjà —, ni les composés qui ont leur propre entrée : `**ʾEl ʿElyon**`, `**ʾEl Roʾï**`, `**ʾEl Shaddai**`.
+- `**YHWH ʾElohim**` — deux mots, les deux en gras. La formule de *Bereshit* 2-3,
   où elle paraît vingt fois de suite puis presque plus jamais dans la Torah : celui
   qui a ordonné le cosmos est celui qui parle à cet homme-là. ==Ne pas anticiper le
   traitement de **YHWH**==, que le §7 réserve à *Exode* 3:1-15.
 - `**ʾAdonai YHWH**` — deux mots, les deux en gras, et ==un lemme à part== comme
-  `**YHWH Elohim**`. Décision de l'auteur du 16 septembre 2026. Le témoin y écrit
+  `**YHWH ʾElohim**`. Décision de l'auteur du 16 septembre 2026. Le témoin y écrit
   le Nom ==avec d'autres voyelles que partout ailleurs== — יְהוִה et non יְהוָה —, et
   les lexiques lui donnent pour cela ==un numéro distinct==, 3069. Ce n'est pas un
   second Nom : c'est ==une seconde consigne de lecture==, pour le cas où la
@@ -264,16 +264,16 @@ Le réglage *Chapitre* / *Parashah* de l'app et du site n'est donc pas une préf
   corps la rend touchable ==sans qu'aucun verset change==. Premier emploi
   *Genèse* 15:2.
 - `**ʾEl ʿElyon**` — deux mots, les deux en gras. Combiné : `**YHWH** **ʾEl ʿElyon**`. Premier emploi *Bereshit* 14.
-- `**ʾEl Roï**` — deux mots, les deux en gras. Premier emploi *Genèse* 16:13.
+- `**ʾEl Roʾï**` — deux mots, les deux en gras. Premier emploi *Genèse* 16:13.
 - `**Kohen**` / `**kohen**` / `**kohanim**` / `**kohen gadol**`. Premier emploi *Genèse* 14:18.
 - `**malʾakh**` / `**malʾakhim**` — combiné : `**malʾakh** **YHWH**`. Premier emploi *Genèse* 16:7.
 - `**shaliaḥ**` / `**shliḥim**`
-- `**shifḥah**` / `**shefaḥot**` (pluriel) — la servante attachée à la sphère d'une **ʾishah**, distincte de l'*amah* (servante d'un **ʾish**). Première apparition *Genèse* 12:16, au pluriel et parmi les biens que Pharaon donne. ==Locus== *Genèse* 16:1 — Hagar, où le mot engage le récit.
+- `**shifḥah**` / `**shefaḥot**` (pluriel) — la servante attachée à la sphère d'une **ʾishshah**, distincte de l'*amah* (servante d'un **ʾish**). Première apparition *Genèse* 12:16, au pluriel et parmi les biens que Pharaon donne. ==Locus== *Genèse* 16:1 — Hagar, où le mot engage le récit.
 - `**ʾemunah**` / `**ʾEmunah**` (nom) — forme verbale : `**ʾemuna**` (sans h — délibéré, ne pas corriger). Premier emploi *Genèse* 15:6.
-- `**tsedaqah**` / `**tsedaqah umishpat**` — le construit apparié, couple constitutif du droit divin, déclaré ici comme **yirat YHWH** l'est sous **yirah**. Premier emploi *Genèse* 15:6.
+- `**tsedaqah**` / `**tsedaqah u-mishpat**` — le construit apparié, couple constitutif du droit divin, déclaré ici comme **yirʾat YHWH** l'est sous **yirʾah**. Premier emploi *Genèse* 15:6.
 - `**berith**` / `**Berith**` — intraduisible depuis le 8 septembre 2026 : la structure d'engagement (בְּרִית). Non « alliance », qui suggère un contrat entre égaux : la **berith** de *Bereshit* 15 est ==unilatérale== — **YHWH** seul passe entre les morceaux, et Avraham dort. Elle ne se conclut pas, elle se ==fait tenir debout== (*meqim*, de *qum*), et c'est pourquoi elle ne dépend pas de la fidélité de celui qui la reçoit. ==La pratique avait déjà tranché== : le corpus l'écrivait en gras 65 fois pour 59 « alliance », et le §3.2 disait encore l'inverse.
-- `**tsedeq**` — intraduisible : l'ordre juste cosmique (צֶדֶק). Le §3.2 le déclarait déjà, ==sans que le §2.5 le liste== — donc le pipeline ne savait pas le résoudre et il sortait en or sans fiche. Oubli de liste corrigé le 8 septembre 2026. Ses trois dérivés y étaient, eux : **tsadiq**, **tsedaqah**, et le rendu du couple **tsedaqah umishpat**.
-- `**tsadiq**` / `**tsadiqim**`. Premier emploi *Genèse* 6:9.
+- `**tsedeq**` — intraduisible : l'ordre juste cosmique (צֶדֶק). Le §3.2 le déclarait déjà, ==sans que le §2.5 le liste== — donc le pipeline ne savait pas le résoudre et il sortait en or sans fiche. Oubli de liste corrigé le 8 septembre 2026. Ses trois dérivés y étaient, eux : **tsaddiq**, **tsedaqah**, et le rendu du couple **tsedaqah u-mishpat**.
+- `**tsaddiq**` / `**tsaddiqim**`. Premier emploi *Genèse* 6:9.
 - `**rashaʿ**` / `**reshaʿim**`. Premier emploi *Genèse* 18:23.
 - `**ḥesed**`. Premier emploi *Genèse* 19:19 ; traitement définitif (plus ample) réservé à son locus central — *Exode* 34:6-7 et *Ruth*.
 - `**shalom**` — intraduisible depuis le 26 septembre 2026 : ==l'état d'une
@@ -297,7 +297,7 @@ Le réglage *Chapitre* / *Parashah* de l'app et du site n'est donc pas une préf
   conversion en masse l'emporterait ; la passe du 26 septembre s'est faite par
   ==liste blanche==, comme celles du *pe* et de l'alef.
   ==Le construit ne s'absorbe pas — décision de l'auteur du 26 septembre 2026.==
-  Là où **ʿolam** translittère le construit en entier — `**leʿolam**`, `**ʿad-ʿolam**` —, **shalom** garde ==la préposition en français== et ne met en
+  Là où **ʿolam** translittère le construit en entier — `**le-ʿolam**`, `**ʿad-ʿolam**` —, **shalom** garde ==la préposition en français== et ne met en
   or que le nom : *Bereshit* 15:15 écrit `en **shalom** (*beshalom* /
   בְּשָׁלוֹם)`, et non la forme absorbée. ==Le lecteur touche ainsi le lemme nu== et
   arrive sur la fiche sans passer par une forme fléchie.
@@ -309,21 +309,22 @@ Le réglage *Chapitre* / *Parashah* de l'app et du site n'est donc pas une préf
   cohérence des règles entre elles, c'est ce que chaque mot fait.==
   ==Une seule occurrence== était concernée dans tout le corpus, en fichier
   verrouillé, et elle est reprise.
-- `**tov**` — intraduisible : ce qui est ==pleinement ajusté à sa destination== dans l'ordre cosmique. Non « beau » ni « moralement bien ». Opposé fonctionnel : **raʿ**. Premier emploi *Genèse* 1:4.
-- `**tov meʾod**` — le construit de *Genèse* 1:31, employé ==une seule fois== dans *Bereshit* 1 : non sur une œuvre, mais sur ==le cosmos entier dans sa totalité intégrée==. *Meʾod* n'y est pas un adverbe d'intensité mais la marque de la plénitude atteinte.
-- `**tov waraʿ**` / `**Tov varaʿ**` — le construit de l'arbre (*etz hadaʿat tov waraʿ*, *Genèse* 2:9) : les deux graphies, car il ouvre parfois la phrase. Ce que l'arbre propose n'est pas un contenu de plus mais ==une modalité== — juger l'ordre depuis le dehors au lieu d'y participer. Et le couple est un ==mérisme== (§4.5) : nommer les deux bouts pour dire tout ce sur quoi un verdict peut se prononcer.
-  ==Ces deux construits ont leur puce, et il a fallu la leur donner.== Ils vivaient dans celle de **tov**, donc le pipeline les tenait pour des ==formes== de ce lemme — *la première citée est le lemme, les suivantes y retombent*. Leurs fiches, `lexique/tov-meʾod.md` et `lexique/tov-varaʿ.md`, ==n'atteignaient donc aucun lecteur== : toucher le mot ouvrait la fiche de **tov**. Relevé le 12 septembre 2026 par le contrôle « Fiches sans entrée de glossaire », qui les signalait sans que personne n'aille voir pourquoi. Même raison pour `**basar ʾeḥad**`, à qui sa puce a été donnée le même jour.
-- `**raʿ**` / `**raʿat**` / `**raʿim**`. Première apparition de ce lemme (7451 a) *Genèse* 6:5. ==Locus== *Genèse* 2:9 — où le mot paraît sous 7451 b, ==celui du construit== **tov waraʿ**, qui a sa propre fiche.
-- `**ḥataʾ**` — rater sa cible, manquer sa marque. ==Le premier verbe intraduisible de l'ONT== : décision du 25 août 2026, prise en connaissance du précédent qu'elle ouvre. Pendant exact de **raʿ** — **ḥataʾ** est l'acte, **raʿ** est l'état. Première apparition du ==verbe== (2398) *Genèse* 20:6. ==Locus== *Genèse* 4:7 — mais ce verset porte le ==nom== **ḥattat** (2403 b), non le verbe : les deux se répondent et le document les déclare à part.
-- `**ḥattat**` / `**ḥataʾah**` / `**ḥataʾim**` — les formes nominales de **ḥataʾ** : le manquement devenu une chose qu'on peut nommer, et qui en *Genèse* 4:7 se tapit à la porte. Premier emploi *Genèse* 4:7.
-- `**davar**` / `**devarim**` — combiné : "le **davar** de **YHWH**". Premier emploi *Genèse* 11:1.
+- `**toḇ**` — intraduisible : ce qui est ==pleinement ajusté à sa destination== dans l'ordre cosmique. Non « beau » ni « moralement bien ». Opposé fonctionnel : **raʿ**. Premier emploi *Genèse* 1:4.
+- `**toḇ meʾod**` — le construit de *Genèse* 1:31, employé ==une seule fois== dans *Bereshit* 1 : non sur une œuvre, mais sur ==le cosmos entier dans sa totalité intégrée==. *Meʾod* n'y est pas un adverbe d'intensité mais la marque de la plénitude atteinte.
+- `**toḇ wa-raʿ**` / `**Toḇ wa-raʿ**` — le construit de l'arbre (*etz hadaʿat tov waraʿ*, *Genèse* 2:9) : les deux graphies, car il ouvre parfois la phrase. Ce que l'arbre propose n'est pas un contenu de plus mais ==une modalité== — juger l'ordre depuis le dehors au lieu d'y participer. Et le couple est un ==mérisme== (§4.5) : nommer les deux bouts pour dire tout ce sur quoi un verdict peut se prononcer.
+  ==Ces deux construits ont leur puce, et il a fallu la leur donner.== Ils vivaient dans celle de **toḇ**, donc le pipeline les tenait pour des ==formes== de ce lemme — *la première citée est le lemme, les suivantes y retombent*. Leurs fiches, `lexique/tov-meʾod.md` et `lexique/tov-varaʿ.md`, ==n'atteignaient donc aucun lecteur== : toucher le mot ouvrait la fiche de **toḇ**. Relevé le 12 septembre 2026 par le contrôle « Fiches sans entrée de glossaire », qui les signalait sans que personne n'aille voir pourquoi. Même raison pour `**basar ʾeḥad**`, à qui sa puce a été donnée le même jour.
+- `**raʿ**` / `**raʿat**` / `**raʿim**`. Première apparition de ce lemme (7451 a) *Genèse* 6:5. ==Locus== *Genèse* 2:9 — où le mot paraît sous 7451 b, ==celui du construit== **toḇ wa-raʿ**, qui a sa propre fiche.
+- `**ḥataʾ**` — rater sa cible, manquer sa marque. ==Le premier verbe intraduisible de l'ONT== : décision du 25 août 2026, prise en connaissance du précédent qu'elle ouvre. Pendant exact de **raʿ** — **ḥataʾ** est l'acte, **raʿ** est l'état. Première apparition du ==verbe== (2398) *Genèse* 20:6. ==Locus== *Genèse* 4:7 — mais ce verset porte le ==nom== **ḥattaʾt** (2403 b), non le verbe : les deux se répondent et le document les déclare à part.
+- `**ḥattaʾt**` / `**ḥataʾah**` / `**ḥattaʾim**` — les formes nominales de **ḥataʾ** : le manquement devenu une chose qu'on peut nommer, et qui en *Genèse* 4:7 se tapit à la porte. Premier emploi *Genèse* 4:7.
+- `**daḇar**` / `**deḇarim**` — combiné : "le **daḇar** de **YHWH**". Premier emploi *Genèse* 11:1.
 - `**ʿirin**` — araméen : les éveillés, les gardiens (עִירִין). Jamais "Veilleurs". Pluriel uniquement dans les textes araméens (*Sefar Gibbaraya*, 1 *Ḥanokh*).
+- `**keruḇ**` / `**keruḇim**` — intraduisible : ==le gardien du seuil== (כְּרוּב / כְּרֻבִים). Une ==catégorie d'êtres==, non un nom propre — même famille que **malʾakh** et **ʿirin** : défini par la fonction qu'il tient, non par un nom. Non « chérubin », dont l'imagerie a fait un enfant ailé : le **keruḇ** garde une limite qu'on ne franchit pas — le chemin de l'arbre de la Vie, le voile du Mishkan, le trône. Premier emploi *Genèse* 3:24. ==Décision de l'auteur du 16 décembre 2026 : un intraduisible, non un **Shem**.==
 - `**gibbarayaʾ**` — araméen : les puissants, les démesurés (גבריא). Jamais "géants". Lien lexical avec les **gibborim** de *Genèse* 6:4.
-- `**parashah**` / `**parashiot**` — intraduisible : la division native du texte hébreu (פָּרָשָׁה), faite d'un ==blanc== laissé par le scribe et non d'un numéro. De *parash* (פרש) — rendre distinct. La *petuhah* ouvre sur une ligne neuve, la *setumah* laisse neuf espaces au milieu de la ligne. Attestée dans les rouleaux de la mer Morte, donc ==mille ans avant== les chapitres de Stephen Langton (XIIIᵉ s.), qui sont posés *sur* le texte quand la **parashah** est *dans* le texte. C'est le nom ONT d'une unité — elle se ferme quand une fonction s'accomplit, comme un blanc de scribe. Jamais « chapitre » : voir §2.3.
+- `**parashah**` / `**parashiyyot**` — intraduisible : la division native du texte hébreu (פָּרָשָׁה), faite d'un ==blanc== laissé par le scribe et non d'un numéro. De *parash* (פרש) — rendre distinct. La *petuhah* ouvre sur une ligne neuve, la *setumah* laisse neuf espaces au milieu de la ligne. Attestée dans les rouleaux de la mer Morte, donc ==mille ans avant== les chapitres de Stephen Langton (XIIIᵉ s.), qui sont posés *sur* le texte quand la **parashah** est *dans* le texte. C'est le nom ONT d'une unité — elle se ferme quand une fonction s'accomplit, comme un blanc de scribe. Jamais « chapitre » : voir §2.3. Pluriel `**parashiyyot**` (פָּרָשִׁיּוֹת) — décision de l'auteur du 16 décembre 2026 : le yod porte un dagesh fort, et la réforme écrit le redoublement propre au mot. Le corpus écrivait *parashiot*.
 - `**basar**` — intraduisible : la chair en tant qu'==existence incarnée, fragile et partagée== (בָּשָׂר). Non « chair » au sens moral que le français a pris — ce n'est ni le contraire de l'esprit ni le siège du désir : c'est ==ce par quoi on est un vivant parmi les vivants==, ce qui meurt et ce qui peut ressusciter. C'est ce qu'un **malʾakh** n'a pas, et c'est pourquoi il ne peut ni mourir ni transformer ce qui meurt. Première apparition *Genèse* 2:21 — *wayisgor basar tachtenah*, où le mot ne dit encore que la chair du corps. ==Locus== *Genèse* 2:23 (*basar mibesari*) : c'est là qu'il porte, et c'est là que la traduction se décide.
 - `**basar ʾeḥad**` — intraduisible depuis le 12 septembre 2026 : le construit
-  de *Genèse* 2:24 (בָּשָׂר אֶחָד), déclaré à part comme **tov waraʿ** et
-  **tsedaqah umishpat** le sont, et pour la même raison — ==le couple dit ce
+  de *Genèse* 2:24 (בָּשָׂר אֶחָד), déclaré à part comme **toḇ wa-raʿ** et
+  **tsedaqah u-mishpat** le sont, et pour la même raison — ==le couple dit ce
   qu'aucun des deux mots ne dit seul==. Non « une seule chair », qui fait du
   couple ==un objet== là où l'hébreu déclare ==une parenté== : « os de mes os et
   **basar** de mon **basar** » est la formule par laquelle Lavan reconnaît
@@ -333,39 +334,39 @@ Le réglage *Chapitre* / *Parashah* de l'app et du site n'est donc pas une préf
   une sortie== : on n'entre pas dans une parenté sans laisser celle où l'on
   était. Et l'unité est **ʾeḥad**, celle qui compose, non *yaḥid*, celle qui
   exclut. Premier emploi *Genèse* 2:24.
-- `**lev**` / `**Lev**` / `**levav**` — intraduisible depuis le 11 septembre 2026 :
+- `**leḇ**` / `**Leḇ**` / `**leḇaḇ**` — intraduisible depuis le 11 septembre 2026 :
   ==le lieu où l'on décide== (לֵב / לֵבָב). Non « cœur » : le français en a fait le
   siège du sentiment, quand l'hébreu en fait celui de ==la délibération==. C'est
-  dans son **lev** qu'on se dit une chose à soi-même, qu'on arrête un dessein,
-  qu'on se raidit. Le **lev** de Pharaon ne s'attendrit pas et ne s'émeut pas —
+  dans son **leḇ** qu'on se dit une chose à soi-même, qu'on arrête un dessein,
+  qu'on se raidit. Le **leḇ** de Pharaon ne s'attendrit pas et ne s'émeut pas —
   ==il se durcit==, c'est-à-dire qu'il cesse de pouvoir changer d'avis. Deux
   formes pour un mot : `lev` et `levav`, que l'hébreu emploie indifféremment.
   ==Ne pas confondre avec ses faux voisins== — *levado* (לְבַדּוֹ, « seul ») vient
   de *bad*, et *levenah* (לְבֵנָה, « brique ») de *laban* : ==la ressemblance est
   dans notre translittération, pas dans la racine==. Locus définitif *Shemot*
-  4-14, le **lev** de Pharaon, et *Devarim* 6:5.
-- `**davaq**` — intraduisible depuis le 11 septembre 2026 : ==l'adhérence qu'on
+  4-14, le **leḇ** de Pharaon, et *Devarim* 6:5.
+- `**daḇaq**` — intraduisible depuis le 11 septembre 2026 : ==l'adhérence qu'on
   ne défait pas== (דָּבַק). Non « s'attacher », qui dit une proximité qu'on peut
   reprendre : *davaq* colle, et ce qui est collé ne se sépare plus sans
   déchirure. ==C'est le même verbe des deux côtés==, et c'est tout l'enjeu —
-  l'**ʾish** qui *davaq* à son **ʾishah** en *Genèse* 2:24, et Israel qui *davaq*
+  l'**ʾish** qui *davaq* à son **ʾishshah** en *Genèse* 2:24, et Israel qui *davaq*
   à **YHWH** en *Deutéronome* 10:20. Le français sépare en deux registres, le
   conjugal et le religieux, ce que l'hébreu tient d'un seul mot. *Josué* 23
   oppose les deux emplois à quatre versets d'écart. Premier emploi *Genèse* 2:24.
-- `**deveq**` / `**devaqim**` — intraduisible depuis le 12 septembre 2026 :
+- `**deḇeq**` / `**deḇaqim**` — intraduisible depuis le 12 septembre 2026 :
   ==l'endroit où deux choses sont tenues ensemble== (דֶּבֶק). Le nom sort de
-  **davaq**, mais ==le témoin le compte à part du verbe==, et l'ONT sépare
+  **daḇaq**, mais ==le témoin le compte à part du verbe==, et l'ONT sépare
   partout où le témoin sépare. Non « la colle », qui est un produit qu'on
-  achète au pot : un **deveq** n'existe que ==là où deux choses sont déjà l'une
+  achète au pot : un **deḇeq** n'existe que ==là où deux choses sont déjà l'une
   contre l'autre==. Le verbe dit ==que ça tient==, le nom dit ==où==. Trois
   occurrences en tout : les *devaqim* d'une cuirasse, là où la flèche passe
   (*1 Rois* 22:34, repris en *2 Chroniques* 18:33), et la soudure qu'un fondeur
-  déclare **tov** (*Ésaïe* 41:7).
+  déclare **toḇ** (*Ésaïe* 41:7).
 - `**qahal**` / `**Qahal**` — intraduisible : l'assemblée ==convoquée par une autorité== (קָהָל). Non « assemblée » ni « communauté », qui laissent croire à une réunion qu'on décide : au **qahal** on ==est appelé==. C'est le mot du jour du [[Sinai]] (*Deutéronome* 9:10, *yom ha-qahal*), et c'est celui que le grec rendra par *ekklesia*. 123 emplois.
   ==Le verbe s'écrit exactement comme le nom==, et il est déclaré ici plutôt qu'à part : `6950`, 38 emplois, pas une lettre de différence. Ce n'est pas la contrainte d'outil de **malakh** — c'est ==un fait de la langue==, et il dit ce que le mot veut dire : le **qahal** n'existe pas avant qu'on l'ait convoqué, donc ==l'acte et la chose portent le même nom==. Le hiphil *vayaqhel* a pour sujet ==celui qui appelle==, le niphal *vayiqahalu* ==ceux qui viennent== : la langue sépare les deux rôles que le français fond dans « s'assembler ».
   `**qehillah**` (קְהִלָּה) suit la même racine — ==deux emplois en tout==, trop peu pour porter une distinction, et signalés comme tels.
 - `**ʾeḥad**` — intraduisible : l'unité qui ==compose== (אֶחָד). Non « un » au sens du compte, et surtout pas l'unité qui exclut, qui se dirait *yaḥid* (יָחִיד). C'est le mot de *basar eḥad* en *Genèse* 2:24 — deux qui deviennent un sans cesser d'être deux — et c'est celui du *Shema*. Un fleuve unique dont les eaux coulent en plusieurs canaux : les canaux ne multiplient pas le fleuve. Premier emploi *Genèse* 1:5 (*yom eḥad*).
-- `**kli**` / `**Kli**` / `**kelim**` — intraduisible : ==ce qui est apte à recevoir== (כְּלִי). De la racine כלה — contenir, mener à complétion. Non « vase » ni « récipient », qui disent un contenant passif qu'on remplit : un **kli** est ==constitué pour==, et son aptitude décide de ce qu'il peut recevoir. C'est le mot des ustensiles du Mishkan — *klei ha-qodesh*, mis à part non par leur matière mais par leur destination. Il commande toute la question de l'**ʿolam** : ce qui change le régime de perceptibilité n'est pas la chose regardée, c'est ==le **kli** qui regarde==. La **Ruaḥ** ne se pose jamais sans lui — un **naviʾ**, une tente, un sol, un **qahal**. Pluriel `**kelim**`. Locus définitif *Shemot* 25-31, les **kelim** du Mishkan.
+- `**kli**` / `**Kli**` / `**kelim**` — intraduisible : ==ce qui est apte à recevoir== (כְּלִי). De la racine כלה — contenir, mener à complétion. Non « vase » ni « récipient », qui disent un contenant passif qu'on remplit : un **kli** est ==constitué pour==, et son aptitude décide de ce qu'il peut recevoir. C'est le mot des ustensiles du Mishkan — *klei ha-qodesh*, mis à part non par leur matière mais par leur destination. Il commande toute la question de l'**ʿolam** : ce qui change le régime de perceptibilité n'est pas la chose regardée, c'est ==le **kli** qui regarde==. La **Ruaḥ** ne se pose jamais sans lui — un **naḇiʾ**, une tente, un sol, un **qahal**. Pluriel `**kelim**`. Locus définitif *Shemot* 25-31, les **kelim** du Mishkan.
 - `**ḥuqqah**` / `**Ḥuqqah**` / `**ḥuqqot**` — intraduisible : ==l'ordonnance permanente== (חֻקָּה). De *ḥaqaq* (חָקַק) — ==graver, inciser dans la pierre==. *(La forme de base
   n'est pas attestée dans le témoin, qui n'en porte que des dérivés :
   `מְחֹקֵק` le législateur, `חֲקֻקִים` gravés, `מְחֻקָּק` inscrit. C'est une forme
@@ -379,13 +380,13 @@ Le réglage *Chapitre* / *Parashah* de l'app et du site n'est donc pas une préf
   marque*, parce que le contexte porte déjà la chose. On balise donc `**ḥuqqah**`
   ==là où il désigne la chose elle-même== — la feuille d'introduction, une fiche,
   un passage qui l'explique —, et nulle part ailleurs.
-- `**tevel**` — intraduisible : la terre ==en tant qu'elle est habitée et
+- `**teḇel**` — intraduisible : la terre ==en tant qu'elle est habitée et
   productive== (תֵּבֵל). Non « le monde », qui importe le *kosmos* grec — un tout
   ordonné qu'on contemple du dehors —, ni « l'univers ». Le mot ==ne prend jamais
   l'article== : il fonctionne comme un nom propre, et l'hébreu l'apparie à
   *ʾeretz* dans le parallélisme poétique sans que les deux se confondent. C'est
   ==la troisième terre== du corpus : l'**ʾeretz** est le domaine, l'*ʾadamah* est
-  le sol qu'on travaille, le **tevel** est l'étendue en tant qu'elle porte des
+  le sol qu'on travaille, le **teḇel** est l'étendue en tant qu'elle porte des
   vivants. Les rendre tous trois par « terre » ferait disparaître deux
   distinctions que la langue tient. Premier emploi *1 Samuel* 2:8.
 - `**shamayim**` — intraduisible depuis le 12 septembre 2026 : ==ce qui se
@@ -410,7 +411,7 @@ Le réglage *Chapitre* / *Parashah* de l'app et du site n'est donc pas une préf
   ==ce n'est pas le domaine qui est atteint, c'est ce qui nourrit==.
   ==Les trois terres sont désormais intraduisibles ensemble==, sur décision de
   l'auteur du 12 septembre : l'**ʾeretz** est le domaine, l'**ʾadamah** est le
-  sol, le **tevel** est l'étendue en tant qu'elle porte des vivants. Les rendre
+  sol, le **teḇel** est l'étendue en tant qu'elle porte des vivants. Les rendre
   tous trois par « terre » faisait disparaître deux distinctions que la langue
   tient, et en rendre deux seulement laissait le lecteur voir un mot d'or à côté
   d'un mot français ==là où l'hébreu les oppose dans le même verset==.
@@ -433,32 +434,33 @@ Le réglage *Chapitre* / *Parashah* de l'app et du site n'est donc pas une préf
   partout ailleurs.
 - `**maqom**` / `**Maqom**` / `**ha-Maqom**` — intraduisible : ==le lieu où une chose tient debout== (מָקוֹם). De *qum* (קוּם) — se lever, prendre position ; c'est la racine du relèvement. Non « lieu » au sens d'un emplacement, ni *topos* au sens grec d'un contenant ==indifférent à ce qu'il contient== : le **maqom** est ==actif==, il maintient debout ce qui s'y trouve. Composé `**ha-Maqom**` — ==le Lieu== —, titre divin : **YHWH** est le **maqom** du monde, et le monde n'est pas son **maqom**.
 - `**ḥozeh**` / `**Ḥozeh**` — intraduisible : ==celui qui contemple ce qui reste voilé== (חֹזֶה). De *ḥazah* (חָזָה) — contempler, percevoir dans la vision. ==Distinct du **roʾeh**==, le voyant, et c'est toute la question. La Septante les fond à moitié — elle garde souvent un mot de regard, *blepôn* ou *horôn* —, et le grec de la *Berit Hadashah* n'a plus que *prophêtês*, effaçant ==la gradation de profondeur== dans l'accès visionnaire. Le **roʾeh** voit ; le **ḥozeh** ==pénètre==. Écrire « hozeh » effacerait le point que le §2.9 met sous le het.
-- `**roʾeh**` / `**Roʾeh**` — intraduisible : ==celui qui voit== (רֹאֶה), le titre du voyant. Participe de *raʾah* (רָאָה) — voir —, avec l'==alef==. Le témoin le numérote à part, `7203 a`, et ses cinq emplois sont tous en *1 Shemuel* 9 : on va le trouver chez lui, les filles du puits savent où il est, et il se présente — *ʾanokhi ha-roʾeh*. Le narrateur s'arrête même pour prévenir que ==celui qu'on appelle aujourd'hui **naviʾ** s'appelait autrefois **roʾeh**== (9:9). Non « voyant » au sens de la voyance : le **roʾeh** ne devine pas, il voit ce que **YHWH** lui montre. Il se tient ==du côté de la vision==, avec le **ḥozeh**, qui pénètre ce qui reste voilé.
-- `**roʿeh**` / `**Roʿeh**` / `**roʿim**` — intraduisible : ==celui qui conduit le troupeau== (רֹעֶה), le berger. Participe de *raʿah* (רָעָה) — paître —, avec l'==ayin==. Le témoin le range sous `7462 b`, qui compte ==91 emplois== comme titre ou nom. C'est le métier de Hevel (*Genèse* 4:2), le titre que les rois du Proche-Orient se donnaient, et celui que **YHWH** prend pour lui (*Tehilim* 23:1). Non « pasteur », qui en a fait une charge d'Église. Une des ==cinq dimensions du **naviʾ**==, avec le **shaliaḥ**, le **ḥozeh**, le **mevaser** et le **moreh**.
+- `**roʾeh**` / `**Roʾeh**` — intraduisible : ==celui qui voit== (רֹאֶה), le titre du voyant. Participe de *raʾah* (רָאָה) — voir —, avec l'==alef==. Le témoin le numérote à part, `7203 a`, et ses cinq emplois sont tous en *1 Shemuel* 9 : on va le trouver chez lui, les filles du puits savent où il est, et il se présente — *ʾanokhi ha-roʾeh*. Le narrateur s'arrête même pour prévenir que ==celui qu'on appelle aujourd'hui **naḇiʾ** s'appelait autrefois **roʾeh**== (9:9). Non « voyant » au sens de la voyance : le **roʾeh** ne devine pas, il voit ce que **YHWH** lui montre. Il se tient ==du côté de la vision==, avec le **ḥozeh**, qui pénètre ce qui reste voilé.
+- `**roʿeh**` / `**Roʿeh**` / `**roʿim**` — intraduisible : ==celui qui conduit le troupeau== (רֹעֶה), le berger. Participe de *raʿah* (רָעָה) — paître —, avec l'==ayin==. Le témoin le range sous `7462 b`, qui compte ==91 emplois== comme titre ou nom. C'est le métier de Hevel (*Genèse* 4:2), le titre que les rois du Proche-Orient se donnaient, et celui que **YHWH** prend pour lui (*Tehilim* 23:1). Non « pasteur », qui en a fait une charge d'Église. Une des ==cinq dimensions du **naḇiʾ**==, avec le **shaliaḥ**, le **ḥozeh**, le **meḇasser** et le **moreh**.
   ==Cette puce faisait des deux mots un seul== — *« deux verbes que l'hébreu écrit pareil »*. C'était faux : רֹאֶה porte un ==alef==, רֹעֶה un ==ayin==, et le témoin les numérote à part. La phrase venait d'une réponse transcrite, non des notes de l'auteur, qui séparaient déjà le berger du voyant ; et la passe des demi-anneaux du 8 septembre 2026 avait donné au voyant l'ayin du berger. ==Le profil de [[Haran]] et [[Ḥaran]]==. Décision de l'auteur du 16 décembre 2026 : deux intraduisibles, deux fiches.
   ==La parenté reste, comme lecture et non comme fait.== Les deux mots ==se ressemblent à l'oreille==, et la ressemblance dit quelque chose de vrai : le berger voit le chemin avant que le troupeau n'y marche. Un « pasteur » qui ne voit rien n'est pas un **roʿeh**, c'est un gestionnaire.
-- `**mevaser**` / `**Mevaser**` — intraduisible : ==celui qui porte l'annonce d'une chose déjà accomplie== (מְבַשֵּׂר). De *basar* (בָּשַׂר) — annoncer une bonne nouvelle ; même racine que **basar**, la chair, ==ce qui suggère une annonce portée par un corps qui court==. Non « évangéliste » (métier tardif) : le **mevaser** est le crieur qui apporte ==la victoire déjà remportée== à ceux qui ne la savent pas encore.
+- `**meḇasser**` / `**Meḇasser**` — intraduisible : ==celui qui porte l'annonce d'une chose déjà accomplie== (מְבַשֵּׂר). De *basar* (בָּשַׂר) — annoncer une bonne nouvelle ; même racine que **basar**, la chair, ==ce qui suggère une annonce portée par un corps qui court==. Non « évangéliste » (métier tardif) : le **meḇasser** est le crieur qui apporte ==la victoire déjà remportée== à ceux qui ne la savent pas encore.
 - `**moreh**` / `**Moreh**` — intraduisible : ==celui qui pointe du doigt la direction== (מוֹרֶה). De *yarah* (יָרָה) — indiquer, viser. ==Même racine que *Torah*==, et c'est ce qui la découvre : la *Torah* n'est pas d'abord un code, c'est ==une direction indiquée==. Non « docteur » ni « enseignant » (savoir transmis) : le **moreh** enseigne depuis la **daʿat**, ==il a visité le territoire dont il donne la carte==.
-- `**laqaḥ**` / `**Laqaḥ**` — intraduisible : ==la saisie souveraine== (לָקַח). Prendre, saisir, emmener. Non « appeler » ni « choisir », qui laissent au saisi une part d'initiative : le **laqaḥ** ==ne se négocie pas==. C'est le mode de constitution du **naviʾ** — il n'est pas quelqu'un qui décide de prophétiser, il est ==celui sur qui la main s'est posée==. Écrire « lakach » manquerait deux lettres : le ==qof== veut `q`, et la finale est un ==het==.
+- `**laqaḥ**` / `**Laqaḥ**` — intraduisible : ==la saisie souveraine== (לָקַח). Prendre, saisir, emmener. Non « appeler » ni « choisir », qui laissent au saisi une part d'initiative : le **laqaḥ** ==ne se négocie pas==. C'est le mode de constitution du **naḇiʾ** — il n'est pas quelqu'un qui décide de prophétiser, il est ==celui sur qui la main s'est posée==. Écrire « lakach » manquerait deux lettres : le ==qof== veut `q`, et la finale est un ==het==.
 
-- `**ʾEl Shaddai**` — deux mots, les deux en gras. Même traitement qu'**ʾEl ʿElyon** et **ʾEl Roï**. Premier emploi *Genèse* 17:1.
+- `**ʾEl Shaddai**` — deux mots, les deux en gras. Même traitement qu'**ʾEl ʿElyon** et **ʾEl Roʾï**. Premier emploi *Genèse* 17:1.
 - `**milah**`. Premier emploi *Bereshit* 17.
 - `**goy**` / `**goyim**` — forme construite : *goyei* → toujours **goyim**, jamais "nations"
 - `**ʿorlah**` / `**ʿarel**`
 - `**mishpat**` / `**mishpatim**`. Premier emploi *Bereshit* 18.
 - `**shofet**` / `**shoftim**`. Première apparition du lemme *Genèse* 16:5, sous la forme verbale *yishpot*. ==Locus== *Genèse* 18:25, où le participe devient un titre : *shofet kol haʾarets*.
-- `**ʿolam**` — intraduisible : de la racine "caché, dissimulé" — la limite temporelle que le regard humain ne peut pas discerner. **Règle de rendu en corps de texte : translittérer le construit en entier** — `**berith-olam**`, `**ʾaḥuzat-ʿolam**`, `**ledorot-olam**`, `**ʿad-ʿolam**`, `**leʿolam**`, `**meʿolam**`. Premier emploi *Genèse* 3:22 (*weḥai leʿolam*).
+- `**ʿolam**` — intraduisible : de la racine "caché, dissimulé" — la limite temporelle que le regard humain ne peut pas discerner. **Règle de rendu en corps de texte : translittérer le construit en entier** — `**berith-ʿolam**`, `**ʾaḥuzzat-ʿolam**`, `**le-dorot-ʿolam**`, `**ʿad-ʿolam**`, `**le-ʿolam**`, `**me-ʿolam**`. Premier emploi *Genèse* 3:22 (*weḥai leʿolam*).
 - `**Sheʾol**` — intraduisible : le domaine des morts dans l'attente (שְׁאוֹל). Jamais « enfer » ni « séjour des morts » édulcoré. Le gras porte l'apostrophe de l'alef, comme la translittération. Premier emploi *Toledot Adam ve-Ḥawwah*.
-- `**teshuvah**` — intraduisible : le retour, le réalignement vers la présence quittée (תְּשׁוּבָה). Jamais « repentance » ni « pénitence ». Premier emploi *Toledot Adam ve-Ḥawwah*.
+- `**teshuḇah**` — intraduisible : le retour, le réalignement vers la présence quittée (תְּשׁוּבָה). Jamais « repentance » ni « pénitence ». Premier emploi *Toledot Adam ve-Ḥawwah*.
 - `**ha-satan**` — intraduisible : l'accusateur, la *fonction* d'accusation du Conseil Divin (הַשָּׂטָן). L'article « ha- » marque la fonction — jamais un nom propre ni un dieu rival. Traitement définitif à *Iyov*. Premier emploi *Toledot Adam ve-Ḥawwah*.
-- `**tevilah**` — intraduisible : l'immersion de retour, passer par les eaux pour se retourner vers la source (טְבִילָה). Non « baptême » ni simple « bain ». Premier emploi *Toledot Adam ve-Ḥawwah*.
-- `**merkavah**` — intraduisible : le trône-char de **YHWH** **ʾElohim** vu en vision (מֶרְכָּבָה). Non « chariot » ordinaire. Premier emploi en corps de texte : *Toledot Adam ve-Ḥawwah*.
-- `**Nefilim**` — intraduisible : les êtres nés du franchissement des domaines (נְפִלִים). De *napal* (נָפַל) : tomber. ==L'ambiguïté est maintenue== — ceux qui sont tombés, ceux qui font tomber, les êtres de la chute : le texte ne tranche pas, la traduction non plus. Jamais « géants » (la Septante a lu *gigantes*, et vingt siècles d'imagerie ont suivi ; le mot ne dit pas la taille). La majuscule est celle d'une catégorie d'êtres, non d'un peuple : c'est un pluriel sans singulier attesté dans le corpus. Premier emploi *Genèse* 6:4.
-- `**gibbor**` / `**gibborim**` — intraduisible : le puissant, celui dont la force brute fait le poids (גִּבֹּר). De *gabar* (גָּבַר) : l'emporter, prévaloir. Non « héros » (catégorie grecque de l'excellence) ni « vaillant » (vertu morale) : le **gibbor** pèse par sa capacité de contrainte, jamais par la sagesse ni par la fidélité. Le corpus écrit aussi `**gibor**` — deux orthographes du même mot, les deux retombent sur cette entrée. Équivalent araméen : **gibbarayaʾ**, qui donne son titre au *Sefar Gibbaraya*. Premier emploi *Genèse* 6:4.
+- `**teḇilah**` — intraduisible : l'immersion de retour, passer par les eaux pour se retourner vers la source (טְבִילָה). Non « baptême » ni simple « bain ». Premier emploi *Toledot Adam ve-Ḥawwah*.
+- `**merkaḇah**` — intraduisible : le trône-char de **YHWH** **ʾElohim** vu en vision (מֶרְכָּבָה). Non « chariot » ordinaire. Premier emploi en corps de texte : *Toledot Adam ve-Ḥawwah*.
+- `**Nefilim**` — intraduisible : les êtres nés du franchissement des domaines (נְפִלִים). De *napal* (נָפַל) : tomber. ==L'ambiguïté est maintenue== — ceux qui sont tombés, ceux qui font tomber, les êtres de la chute : le texte ne tranche pas, la traduction non plus. Jamais « géants » (la Septante a lu *gigantes*, et vingt siècles d'imagerie ont suivi ; le mot ne dit pas la taille). Il s'écrit ==en minuscule==, `**nefilim**`, comme **keruḇim** et **refaʾim** : c'est une catégorie d'êtres, et la majuscule ne dit plus que ce qui est d'**ʾElohim** (décision de l'auteur du 16 décembre 2026, après cette liste). C'est un pluriel sans singulier attesté dans le corpus. Premier emploi *Genèse* 6:4.
+- `**refaʾim**` / `**Refaʾim**` — intraduisible : ==les ombres, ou les êtres d'une stature redoutable== (רְפָאִים). Une ==catégorie d'êtres==, non un nom propre — même famille que **Nefilim** : un vestige de la démesure d'avant, que la coalition de *Bereshit* 14 frappe en descendant. Le mot porte ==deux sens que l'hébreu tient ensemble== — les ombres, les morts (de la racine רפה, s'affaiblir), et une stature redoutable —, et l'ONT ne tranche pas. ==Le témoin les compte à part== : 7496 pour les ombres (*Psaumes* 88:11, *Proverbes* 9:18, *Job* 26:5), 7497 b pour le peuple (*Genèse* 14:5 et 15:20, *Deutéronome* 2-3). Premier emploi *Genèse* 14:5. ==Décision de l'auteur du 16 décembre 2026 : un intraduisible, non un **Shem**.==
+- `**gibbor**` / `**gibborim**` — intraduisible : le puissant, celui dont la force brute fait le poids (גִּבֹּר). De *gabar* (גָּבַר) : l'emporter, prévaloir. Non « héros » (catégorie grecque de l'excellence) ni « vaillant » (vertu morale) : le **gibbor** pèse par sa capacité de contrainte, jamais par la sagesse ni par la fidélité. Le corpus écrit aussi `**gibbor**` — deux orthographes du même mot, les deux retombent sur cette entrée. Équivalent araméen : **gibbarayaʾ**, qui donne son titre au *Sefar Gibbaraya*. Premier emploi *Genèse* 6:4.
 
-- `**naviʾ**` / `**neviʾim**` / `**Neviʾim**` — intraduisible : celui que **YHWH** envoie porter son **davar** dans le temps visible (נָבִיא). Jamais « prophète » au sens courant — devin, annonceur d'avenir : le **naviʾ** ne prédit pas d'abord, il ==lit l'alliance dans l'histoire== et prononce le **mishpat** sur ce qu'il y voit. Sa fonction est celle du **shaliaḥ** (§2.6, note terminologique) : une seule réalité, que le grec a décomposée. Pluriel **neviʾim** ; forme construite dans *Gevurot ha-Neviʾim*, nom ONT du n° 44.
+- `**naḇiʾ**` / `**neḇiʾim**` / `**Neḇiʾim**` — intraduisible : celui que **YHWH** envoie porter son **daḇar** dans le temps visible (נָבִיא). Jamais « prophète » au sens courant — devin, annonceur d'avenir : le **naḇiʾ** ne prédit pas d'abord, il ==lit l'alliance dans l'histoire== et prononce le **mishpat** sur ce qu'il y voit. Sa fonction est celle du **shaliaḥ** (§2.6, note terminologique) : une seule réalité, que le grec a décomposée. Pluriel **neḇiʾim** ; forme construite dans *Gevurot ha-Neviʾim*, nom ONT du n° 44.
 - `**qodesh**` — intraduisible : l'état d'être mis à part pour un office (קֹדֶשׁ). Jamais « sainteté » — l'hébreu ne nomme pas une perfection morale mais une ==assignation==. Forme adjectivale déjà fixée au §3 : **qadosh**.
-- `**Ruaḥ ha-Qodesh**` — intraduisible : la **Ruaḥ** en tant qu'elle met à part (רוּחַ הַקֹּדֶשׁ). Jamais « le Saint-Esprit » (§4.7). ==Capitalisée comme Ruaḥ, Nefesh et Neshamah== — les intraduisibles majeurs portent la majuscule, et le composé la garde sur ses deux termes pleins : `Ruaḥ ha-Qodesh`, jamais `ruaḥ ha-qodesh`. Les trois mots en gras d'un seul tenant, l'article compris. C'est elle qui repose sur le roi promis en *Ésaïe* 11:2 et qui y porte les six capacités ci-dessous.
+- `**Ruaḥ ha-Qodesh**` — intraduisible : la **Ruaḥ** en tant qu'elle met à part (רוּחַ הַקֹּדֶשׁ). Jamais « le Saint-Esprit » (§4.7). ==Capitalisée parce qu'elle est la ruaḥ d'**ʾElohim**== (« La majuscule d'un intraduisible », après cette liste), et le composé garde la majuscule sur ses deux termes pleins : `Ruaḥ ha-Qodesh`, jamais `ruaḥ ha-qodesh`. Les trois mots en gras d'un seul tenant, l'article compris. C'est elle qui repose sur le roi promis en *Ésaïe* 11:2 et qui y porte les six capacités ci-dessous.
 
 **Les six ruachim de *Ésaïe* 11:2-3.** *(Pas de titre `####` ici : le
 pipeline découpe le document à chaque titre, et un sous-titre fermerait le §2.5
@@ -479,16 +481,16 @@ a suivi. L'hébreu n'a pas ce septième. L'ONT s'en tient à ce que le texte por
 intelligence », « conseil et force » : chaque paire hébraïque oppose deux
 opérations distinctes, et les synonymes français les écrasent en une seule.
 
-- `**ḥokhmah**` — intraduisible : la compétence qui fait aboutir (חָכְמָה). Non « sagesse » (contemplation, catégorie grecque) : la **ḥokhmah** est ==opératoire==. C'est elle dont Betsalel est rempli pour bâtir le Mishkan, elle qu'ont le tisserand, le marin, le forgeron. Elle ajuste une chose à sa destination — l'opération dont **tov** est le résultat. Locus définitif *Ésaïe* 11:2.
+- `**ḥokhmah**` — intraduisible : la compétence qui fait aboutir (חָכְמָה). Non « sagesse » (contemplation, catégorie grecque) : la **ḥokhmah** est ==opératoire==. C'est elle dont Betsalel est rempli pour bâtir le Mishkan, elle qu'ont le tisserand, le marin, le forgeron. Elle ajuste une chose à sa destination — l'opération dont **toḇ** est le résultat. Locus définitif *Ésaïe* 11:2.
 - `**binah**` — intraduisible : le discernement qui ==sépare entre== (בִּינָה). De *bin*, apparenté à *bein* (בֵּין) — « entre ». Non « intelligence » ni « compréhension » : la **binah** ne saisit pas un contenu, elle trace une frontière — le geste même par lequel **ʾElohim** sépare en *Bereshit* 1. Elle est à la **ḥokhmah** ce que distinguer est à réussir. Locus définitif *Ésaïe* 11:2.
 - `**ʿetsah**` — intraduisible : le dessein arrêté (עֵצָה). De *yaʿats* (יָעַץ) — délibérer, résoudre. Non « conseil » au sens d'un avis qu'on donne et qu'on peut ne pas suivre : l'**ʿetsah** est le plan qu'on a ==résolu== de tenir. C'est le terme du Conseil Divin. Locus définitif *Ésaïe* 11:2.
-- `**gevurah**` / `**gevurot**` — intraduisible : la capacité d'accomplir (גְּבוּרָה). De *gabar* (גָּבַר) — l'emporter, prévaloir ; même racine que **gibbor**, et c'est la distinction à tenir : le **gibbor** est celui qui pèse, la **gevurah** est le pouvoir de faire aboutir. Non « force » (physique) ni « puissance » (domination). Pluriel `**gevurot**` : les actes où elle se manifeste — d'où *Gevurot ha-Neviʾim*, le nom ONT du n° 44. Locus définitif *Ésaïe* 11:2.
+- `**geḇurah**` / `**geḇurot**` — intraduisible : la capacité d'accomplir (גְּבוּרָה). De *gabar* (גָּבַר) — l'emporter, prévaloir ; même racine que **gibbor**, et c'est la distinction à tenir : le **gibbor** est celui qui pèse, la **geḇurah** est le pouvoir de faire aboutir. Non « force » (physique) ni « puissance » (domination). Pluriel `**geḇurot**` : les actes où elle se manifeste — d'où *Gevurot ha-Neviʾim*, le nom ONT du n° 44. Locus définitif *Ésaïe* 11:2.
 - `**daʿat**` — intraduisible : le connaître par participation (דַּעַת). De *yada* (יָדַע). Non « connaissance » (un regard extérieur posé sur un objet) : la **daʿat** suppose d'être ==à l'intérieur== de ce que l'on connaît — d'où son emploi pour l'union conjugale en *Genèse* 4:1. C'est la **daʿat** de l'arbre de *Genèse* 2:9 (*etz hadaʿat tov vara*). Locus définitif *Ésaïe* 11:2.
-- `**yirah**` / `**yirat YHWH**` — intraduisible : la reconnaissance de sa place devant ce qui dépasse (יִרְאָה). De *yare* (יָרֵא). Non « crainte » ni « peur » — ce n'est pas un affect, c'est une ==posture== : se tenir au rang qui est le sien devant **YHWH**. Même logique fonctionnelle qu'**ʾemunah** et **teshuvah**. *Ésaïe* 11:3 la scelle par un jeu de racines que la traduction perd : *vahariḥo* (וַהֲרִיחוֹ) — « il respirera » — vient de רו״ח, les consonnes mêmes de **ruaḥ**. Les six capacités se referment sur le souffle qui les portait. Locus définitif *Ésaïe* 11:3.
+- `**yirʾah**` / `**yirʾat YHWH**` — intraduisible : la reconnaissance de sa place devant ce qui dépasse (יִרְאָה). De *yare* (יָרֵא). Non « crainte » ni « peur » — ce n'est pas un affect, c'est une ==posture== : se tenir au rang qui est le sien devant **YHWH**. Même logique fonctionnelle qu'**ʾemunah** et **teshuḇah**. *Ésaïe* 11:3 la scelle par un jeu de racines que la traduction perd : *vahariḥo* (וַהֲרִיחוֹ) — « il respirera » — vient de רו״ח, les consonnes mêmes de **ruaḥ**. Les six capacités se referment sur le souffle qui les portait. Locus définitif *Ésaïe* 11:3.
 - `**ʿanaw**` / `**ʿanawim**` — intraduisible depuis le 12 septembre 2026 :
   ==celui qui est courbé== (עָנָו). Non « humble » : le français en a fait une
   vertu qu'on cultive et une modestie qu'on affiche, quand l'hébreu dit
-  ==une position du corps sous une charge==. Même logique que **yirah**, qui
+  ==une position du corps sous une charge==. Même logique que **yirʾah**, qui
   n'est pas un affect mais une posture — et ==le mot le prouve par sa parenté==
   (voir `**ʿani**` ci-dessous).
   ==Son premier emploi de la Torah est Mosheh==, en *Nombres* 12:3 : *l'**ʾish**
@@ -501,7 +503,7 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   Non « l'humilité », qui nomme une disposition morale. Quatre occurrences
   seulement dans tout le témoin, ==aucune dans la Torah== : le mot abstrait est
   tardif, la chose est ancienne.
-- `**ʿani**` / `**ʿaniyim**` — intraduisible : ==celui que l'on a courbé== (עָנִי).
+- `**ʿani**` / `**ʿaniyyim**` — intraduisible : ==celui que l'on a courbé== (עָנִי).
   Non « le pauvre » ni « l'affligé », qui nomment une condition économique ou un
   état d'âme.
   ==C'est la même racine que **ʿanaw**, et c'est tout l'enjeu.== Le français
@@ -521,24 +523,24 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   faut la voir : Mitsrayim courbe (*Genèse* 15:13), **YHWH** entend la courbée
   (*Genèse* 16:11), et le plus courbé de tous est celui qui affrontera Pharaon
   (*Nombres* 12:3).
-- `**gavah**` / `**gavoah**` / `**govah**` — intraduisible depuis le 12 septembre
+- `**gaḇah**` / `**gaḇoah**` / `**goḇah**` — intraduisible depuis le 12 septembre
   2026 : ==s'élever, être haut== (גָּבַהּ). ==L'exact opposé de **ʿanaw**==, et
   c'est pourquoi les deux sont déclarés ensemble : l'un est courbé, l'autre se
   dresse. Non « orgueilleux », qui nomme un défaut de caractère — l'hébreu dit
   ==une hauteur==, et la même racine sert pour une montagne, un arbre, un mur et
-  un **lev**. *Gavoah* (37 emplois) est ce qui est haut ; *govah* (17) est la
+  un **leḇ**. *Gavoah* (37 emplois) est ce qui est haut ; *govah* (17) est la
   hauteur elle-même ; *gavah* (34) est le mouvement de s'élever. ==Rien n'y est
   moral tant qu'on ne dit pas ce qui s'élève== : une tour qui monte est *gavoah*
-  sans être coupable, et c'est le **lev** qui monte qui l'est.
-- `**gavar**` / `**gever**` — intraduisible : ==l'emporter, être le plus fort==
-  (גָּבַר). La famille de **gevurah** et de **gibbor**, que le §2.5 déclare déjà,
+  sans être coupable, et c'est le **leḇ** qui monte qui l'est.
+- `**gaḇar**` / `**geḇer**` — intraduisible : ==l'emporter, être le plus fort==
+  (גָּבַר). La famille de **geḇurah** et de **gibbor**, que le §2.5 déclare déjà,
   et qu'il faut prendre entière. *Gever* (65 emplois) est ==l'homme en tant qu'il
   prévaut== — un autre mot qu'**ʾish**, qui dit la relation, et qu'**ʾadam**, qui
   dit l'espèce. Le verbe paraît 25 fois, et il dit ce que le nom promet.
   ⚠️ ==*Gever* a un homographe, et il est dans la Torah== : `6100`, *ʿEtsyon
   Gever*, le port d'Edom — sept emplois dont *Nombres* 33:35-36 et *Deutéronome*
   2:8. ==Mêmes consonnes, mêmes voyelles== : seul le numéro les sépare.
-- `**geveret**` — intraduisible : ==celle qui l'emporte dans sa maison== (גְּבֶרֶת),
+- `**geḇeret**` — intraduisible : ==celle qui l'emporte dans sa maison== (גְּבֶרֶת),
   9 emplois. C'est ==le mot de *Bereshit* 16==, où il paraît trois fois et
   s'apparie à **shifḥah** : Hagar change de sphère, et les deux mots nomment les
   deux bouts du rapport.
@@ -595,7 +597,7 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   deux dans le même livre==, et la distinction y tient — zéro pluriel et 57 % de
   suffixes pour l'une, 27 % de pluriels et zéro suffixe pour l'autre.
 - `**malkah**` — intraduisible : ==celle qui règne== (מַלְכָּה), 35 emplois.
-  À distinguer de `**geveret**`, qui l'emporte ==dans sa maison==, et de
+  À distinguer de `**geḇeret**`, qui l'emporte ==dans sa maison==, et de
   *gevirah*, qui est ==la mère du roi== : trois positions féminines que le
   français range toutes sous « reine », et que l'hébreu tient séparées.
 
@@ -605,7 +607,7 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   ne la met jamais avec un verbe de faire== : six de ses sept emplois portent
   *napal* — tomber, faire tomber — et le septième, *Yeshayahu* 29:10, la fait
   ==verser==. Le sujet est toujours ==celui sur qui==, jamais celui qui.
-  ==Deux emplois portent des actes constitutifs== : l'**ʾishah** édifiée pendant
+  ==Deux emplois portent des actes constitutifs== : l'**ʾishshah** édifiée pendant
   que l'**ʾAdam** dort (*Genèse* 2:21), et la **berith** des morceaux qui se
   passe sans Avram (*Genèse* 15:12) — il ne marche pas entre les moitiés, il
   regarde après coup. ==Elle n'est pas toujours une faveur== : *Yeshayahu* 29 en
@@ -615,7 +617,7 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   ==Ne pas confondre avec *radam*==, le verbe de la même racine : il a ses sept
   emplois à lui et aucun ne recoupe les sept du nom. *Daniel* 8:18 est
   régulièrement cité comme une **tardemah** — ==le nom n'y est pas==.
-- `**nakar**` — intraduisible depuis le 20 septembre 2026 : ==ranger quelqu'un
+- `**nakhar**` — intraduisible depuis le 20 septembre 2026 : ==ranger quelqu'un
   du dedans ou du dehors== (נָכַר). Non « reconnaître », qui n'en dit que la
   moitié : ==la même racine fait l'inverse==. *Genèse* 42:7 le montre dans un
   seul verset — Yosef *hikir* ses frères et se *vayitnaker*, « il se rendit
@@ -658,7 +660,7 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   La **qomah** est ==la mesure où l'élévation a lieu==, non l'élévation.
   Relevé le 12 septembre 2026 par l'agent qui écrivait la fiche, contre la
   puce que je venais d'écrire : ==je l'avais déduite au lieu de la mesurer==.
-- `**kalah**` / `**kaleh**` / `**kalil**` — intraduisible depuis le 12 septembre
+- `**kalah**` / `**kalleh**` / `**kalil**` — intraduisible depuis le 12 septembre
   2026 : ==mener à son terme== (כָּלָה). ==Cette déclaration retire le rendu que
   le §3.1 lui fixait==, « atteindre leur plénitude » — comme la décision du
   25 août l'avait fait pour **ḥataʾ**. Le motif est le même : le français doit
@@ -668,6 +670,47 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   (15) est ==ce qui est entier==, et c'est le mot de l'**ʿolah** consumée en
   totalité. ==Même racine que **kli**== — ce qui contient et ce qui mène à
   complétion sont un seul geste, et c'est ce que la puce de **kli** posait déjà.
+
+**La majuscule d'un intraduisible — décision de l'auteur du 16 décembre 2026.**
+Elle tient en une phrase :
+
+> ==Un intraduisible s'écrit en minuscule, sauf quand il désigne celui
+> d'ʾElohim.==
+
+Ses mots : *« je ne le veux en majuscule quand on parle du ruah de Elohim »* ;
+pour **nefesh** et **neshamah**, « même logique » ; pour **shem**, **kaḇod**,
+**daḇar** et **ḥokhmah**, « pareil pour tout » ; et pour les catégories d'êtres,
+*« nefilim, kerubim, refaim etc… aucune raison d'être en majuscules »*.
+
+- ==Celui d'ʾElohim prend la majuscule== : sa **Ruaḥ** (*Genèse* 1:2), « ma
+  **Ruaḥ** » dans la bouche de **YHWH** (*Genèse* 6:3), **Ruaḥ ha-Qodesh**, son
+  **Shem**, sa **Kaḇod**, son **Daḇar**, sa **Ḥokhmah** quand elle parle
+  (*Proverbes* 8), et de même sa **Ḥesed**, sa **Berith**, son **Leḇ**.
+- ==Les noms divins gardent la leur== : **YHWH**, **ʾEl**, **ʾEl ʿElyon**,
+  **ʾAdonai**… **ʾElohim** la prend quand il désigne Dieu ; les **ʾelohim** des
+  nations restent en minuscule.
+- ==Un lieu la garde== : le **Sheʾol**, *« parce que c'est un lieu, comme un
+  pays »*.
+- ==Tout le reste s'écrit en minuscule==, catégories d'êtres comprises :
+  **nefilim**, **keruḇim**, **refaʾim**, **kohen**, **tahor**, **ʿolah**,
+  **ʾishshah**, **ʾish**, le **shem** d'un homme, la **kaḇod** du sol, la
+  **ruaḥ** qui est le vent ou le souffle d'un vivant.
+- ==Restent à part==, parce qu'ils fonctionnent comme des noms propres :
+  **ʾAdam** (décision du 12 septembre 2026), et **Nistarot** quand il nomme le
+  quatrième mode de la Kenesset.
+
+==Ce que la règle demande, c'est de lire.== Seul le contexte dit si la
+**ruaḥ** est le vent ou celle d'**ʾElohim** : la passe se fait emploi par
+emploi, jamais par remplacement. Et quand le verset laisse les deux ouverts —
+*Genèse* 8:1, où **ʾElohim** fait passer une **ruaḥ** sur l'**ʾeretz** —, le
+français force un choix que l'hébreu ne fait pas : le §4.11 s'applique, et la
+glose dit que la majuscule a été forcée.
+
+**Ce qu'elle remplace.** Trois règles disaient le contraire : la majuscule des
+« intraduisibles majeurs » (**Ruaḥ**, **Nefesh**, **Neshamah**), celle de
+**Shem** après les déterminants, et celle des **nefilim** « d'une catégorie
+d'êtres ». La majuscule y servait à dire ==l'importance== d'un mot. Elle ne dit
+plus maintenant ==qu'une seule chose==.
 
 **Appliquer dès la rédaction** — ne pas attendre une passe séparée.
 
@@ -1037,7 +1080,7 @@ translittération ne la lui donne pas (§2.12).
 
 La section porte quatre choses, et pas davantage :
 
-- ==le mot découpé en syllabes, accent marqué== — `cha-NOKH`, la majuscule
+- ==le mot découpé en syllabes, accent marqué== — `ḥa-NOKH`, la majuscule
   portant l'accent tonique ;
 - ==chaque lettre que le français ne fait pas==, expliquée par ==le geste qui la
   produit== et non par son seul symbole. « Serre le fond de la gorge et souffle »
@@ -1337,7 +1380,7 @@ qu'elles portaient.
 | **ו** *vav* consonne | `v` | ==`w`==, `ww` s'il est géminé | Dawid, Ḥawwah, *wa-yehi*, *tiqwah* |
 | **ב** *bet* sans dagesh | `v` | ==`ḇ`== | ʾAḇraham, **daḇar**, **toḇ**, **leḇ** |
 | **א** **ע** alef, ayin | marqués à peu près | ==partout==, muets compris | *reʾshit*, *roʾsh*, *loʾ*, Yeḥezqeʾl |
-| préfixes inséparables | collés | ==trait d'union== | *ha-shamayim*, *be-reʾshit*, *wa-yomer*, *le-ʿolam* |
+| préfixes inséparables | collés | ==trait d'union== | *ha-shamayim*, *be-reʾshit*, *wa-yoʾmer*, *le-ʿolam* |
 
 **1. Le het se rend `ḥ`.** Le `ch` avait été choisi pour séparer le het du khaf
 (`kh`), et il le faisait. Mais l'œil français lit `ch` comme « chat », et le
@@ -1366,10 +1409,10 @@ presque pas en tête, mais il dit quelle lettre est là.
 
 **4. Les préfixes inséparables prennent un trait d'union** : *be-*/*ba-*, *ke-*/*ka-*, *le-*/*la-*, *mi-*/*me-*, *we-*/*wa-*/*u-*,
 *ha-*, *she-*, devant un mot qu'on trouve seul au dictionnaire — *ha-shamayim*,
-*be-reʾshit*, *wa-yomer*, *mi-pi*, *u-khe-ʿetsem*. Trois précisions :
+*be-reʾshit*, *wa-yoʾmer*, *mi-pi*, *u-khe-ʿetsem*. Trois précisions :
 
 - ==une préposition qui porte un suffixe reste d'un bloc== — *lakhem*, *bo*,
-  *mimmeni* — et de même ==une préposition composée que le dictionnaire donne
+  *mimmenni* — et de même ==une préposition composée que le dictionnaire donne
   comme une entrée== — *lifnei*, *lefanai*, *mipnei* ;
 - l'article absorbé par une préposition donne ==un seul préfixe== : *ba-*, *la-*,
   *ka-* (*ba-shamayim*) ;
@@ -1379,7 +1422,7 @@ presque pas en tête, mais il dit quelle lettre est là.
 
 **5. Les noms des livres suivent, et les identifiants avec eux — en ASCII.**
 Les titres prennent la graphie entière : *Be-reʾshit*, *Wa-yiqraʾ*,
-*Be-midbar*, *Shir ha-Shirim*, *Divrei ha-Yamim*, *Yeḥezqeʾl*, *Ḥazon
+*Be-midbar*, *Shir ha-Shirim*, *Diḇrei ha-Yamim*, *Yeḥezqeʾl*, *Ḥazon
 ʾAḇraham*. Le pont français reste sous chaque titre.
 
 Les identifiants suivent aussi, mais ==sans lettre savante==. C'est la règle de
@@ -2423,6 +2466,25 @@ retourné vers soi, chez un être constitué pour la transparence. Le
 *Sefar Gibbaraya* les fait déjà paraître, et leurs fiches existent. ==À reprendre
 quand 1 *Ḥanokh* sera écrit.==
 
+#### Ce qui sépare un Shem d'un intraduisible — 16 décembre 2026
+
+Audit des deux couches, à la demande de l'auteur : *« vérifie s'il y a d'autres
+shems qui sont en fait des intras »*, puis l'inverse. Le critère :
+
+> ==Un **shem** nomme quelqu'un ou un lieu ; un intraduisible dit ce qu'est une
+> chose.==
+
+- ==Passent à l'intraduisible== : **keruḇim** (*« keruvim c'est un intra pas un
+  shem »*), **refaʾim** et **moreh**. Ce sont des catégories et des fonctions, et
+  le lecteur qui les touche doit apprendre ce qu'elles sont, non qui elles sont.
+- ==Restent des Shemot== : *Goyyim* (*Genèse* 14:1), qui nomme là un peuple ou
+  un lieu. *Tseḇoim* et *Tseḇoyim* étaient ==deux fiches pour une seule ville==,
+  écrite de deux façons par le texte : elles sont fondues en `Tseḇoyim`.
+- ==Restent en or, et c'est une décision, non une exception oubliée== : les
+  noms divins, qui sont la couche UC0 (§2.8), et le **Sheʾol**. Il garde la
+  majuscule d'un lieu et l'or d'un intraduisible : le mot français qui le
+  situerait, « enfer », dit autre chose.
+
 #### Ce que la couche ne prend pas
 
 - **Les homographes restent à l'auteur.** `Shem` le fils de Noaḥ est un
@@ -2711,9 +2773,9 @@ s'entendent.
 Il tombe ==presque toujours sur la dernière syllabe==. C'est le contraire du
 réflexe français, qui l'attire vers l'avant du mot.
 
-    Ḥanokh      cha-NOKH        et non CHA-nokh
-    Avraham      av-ra-HAM       et non a-VRA-ham
-    Elohim       é-lo-HIM        et non é-LO-him
+    Ḥanokh       ḥa-NOKH         et non ḤA-nokh
+    ʾAḇraham     ʾaḇ-ra-HAM      et non ʾa-ḆRA-ham
+    ʾElohim      ʾé-lo-HIM       et non ʾé-LO-him
 
 Quelques mots portent l'accent sur l'avant-dernière, et les fiches le signalent
 au cas par cas.
@@ -2753,22 +2815,22 @@ Ce glossaire est **immuable**. Chaque terme hébreu a sa traduction française f
 | בָּרָא | *baraʾ* | orchestrer | Inaugurer dans l'existence fonctionnelle. Sujet exclusif : Elohim. Jamais de matière première mentionnée. |
 | עָשָׂה | *ʿasah* | mettre en place / accomplir | Réaliser concrètement. Dimension structurelle de la parole divine. |
 | יָצַר | *yatsar* | façonner | Verbe du potier. Acte matériel et artisanal. Toujours suivi d'une matière première. |
-| אָמַר | *ʾamar/wayomer* | formuler | Parole performative — qui en s'énonçant accomplit ce qu'elle énonce. |
-| דִּבֶּר | *dibber/wayedabber* | parla (distinct de *wayomer*) | De la même racine que **davar**. Communication relationnelle directe, adressée à quelqu'un. Non pas la parole cosmique performative de *wayomer* — la parole dans sa dimension d'adresse personnelle. Rendu "parla" pour maintenir la distinction avec "formula" (*wayomer*). |
-| רָאָה | *raʾah/vayar* | examiner | Regard évaluateur du maître d'œuvre — inspection fonctionnelle. |
-| בָּדַל | *badal/wayavdel* | distinguer | Séparer, différencier. Même racine que la *havdalah* juive. |
-| קָרָא | *qaraʾ/vayiqra* | nommer | Acte souverain — faire entrer dans l'existence fonctionnelle. |
-| נָתַן | *natan/wayiten* | installer / attribuer | Donner, placer, attribuer. Acte de placement précis et intentionnel. |
-| בָּרַךְ | *barakh/wayevarekh* | doter | Transmission d'une capacité fonctionnelle active. Jamais "bénir". |
-| קָדַשׁ | *qadash/wayeqadesh* | consacrer | Mettre à part fonctionnellement, séparer pour le domaine divin. |
-| שָׁבַת | *shavat/wayishbot* | marquer une cessation | Cesser souverainement parce que l'œuvre est accomplie. Pas "se reposer". |
-| כָּלָה | *kalah/vayekhullu* | **kalah** | Intraduisible depuis le 12 septembre 2026 — la puce du §2.5 porte l'entrée. Le rendu « atteindre leur plénitude » est retiré : il choisissait ==l'un des deux sens== que l'hébreu tient ensemble. Le même verbe mène les Cieux et la Terre à leur terme en *Genèse* 2:1 et mène un peuple au sien ; le français doit trancher entre ==achever== et ==anéantir==, et l'hébreu ne tranche pas. Même précédent que **ḥataʾ** le 25 août. |
+| אָמַר | *ʾamar/wa-yoʾmer* | formuler | Parole performative — qui en s'énonçant accomplit ce qu'elle énonce. |
+| דִּבֶּר | *dibber/wa-yedabber* | parla (distinct de *wayomer*) | De la même racine que **daḇar**. Communication relationnelle directe, adressée à quelqu'un. Non pas la parole cosmique performative de *wayomer* — la parole dans sa dimension d'adresse personnelle. Rendu "parla" pour maintenir la distinction avec "formula" (*wayomer*). |
+| רָאָה | *raʾah/wa-yarʾ* | examiner | Regard évaluateur du maître d'œuvre — inspection fonctionnelle. |
+| בָּדַל | *badal/wa-yaḇdel* | distinguer | Séparer, différencier. Même racine que la *havdalah* juive. |
+| קָרָא | *qaraʾ/wa-yiqraʾ* | nommer | Acte souverain — faire entrer dans l'existence fonctionnelle. |
+| נָתַן | *natan/wa-yitten* | installer / attribuer | Donner, placer, attribuer. Acte de placement précis et intentionnel. |
+| בָּרַךְ | *barakh/wa-yeḇarekh* | doter | Transmission d'une capacité fonctionnelle active. Jamais "bénir". |
+| קָדַשׁ | *qadash/wa-yeqaddesh* | consacrer | Mettre à part fonctionnellement, séparer pour le domaine divin. |
+| שָׁבַת | *shaḇat/wa-yishbot* | marquer une cessation | Cesser souverainement parce que l'œuvre est accomplie. Pas "se reposer". |
+| כָּלָה | *kalah/wa-yekhullu* | **kalah** | Intraduisible depuis le 12 septembre 2026 — la puce du §2.5 porte l'entrée. Le rendu « atteindre leur plénitude » est retiré : il choisissait ==l'un des deux sens== que l'hébreu tient ensemble. Le même verbe mène les Cieux et la Terre à leur terme en *Genèse* 2:1 et mène un peuple au sien ; le français doit trancher entre ==achever== et ==anéantir==, et l'hébreu ne tranche pas. Même précédent que **ḥataʾ** le 25 août. |
 | רָדָה | *radah* | gouverner | Gouvernance d'un représentant royal — autorité déléguée. |
-| כָּבַשׁ | *kavash* | prendre en charge | Prise en charge responsable d'un territoire. Pas "exploiter". |
+| כָּבַשׁ | *kaḇash* | prendre en charge | Prise en charge responsable d'un territoire. Pas "exploiter". |
 | מָשַׁל | *mashal* | gouverner | Gouvernance fonctionnelle sur un domaine temporel. |
-| עָבַד | *ʿavad* | servir | Service sacerdotal — les lévites *avad* le Tabernacle, les prêtres *avad* le Temple. L'adam dans le Jardin est un prêtre, pas un agriculteur. |
+| עָבַד | *ʿaḇad* | servir | Service sacerdotal — les lévites *avad* le Tabernacle, les prêtres *avad* le Temple. L'adam dans le Jardin est un prêtre, pas un agriculteur. |
 | בָּנָה | *banah* | édifia | Bâtir, construire — terme de l'architecte. Distinct de *yatsar* (potier). La femme est érigée comme on construit un temple ou une ville. |
-| חָטָא | *ḥataʾ* | **ḥataʾ** | Intraduisible — ==le premier verbe intraduisible de l'ONT==, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, de manquer sa marque : le tireur qui vise et dont la flèche passe à côté, l'homme qui marche et dont le pied ne trouve pas la pierre. Non « dévier », qui suppose une route dont on s'écarte — l'hébreu ne connaît pas la route, il connaît ==la cible==. Et surtout non « pécher » : le français a reçu ce mot chargé de faute morale, alors que **ḥataʾ** dit d'abord un ==manque d'ajustement==, un geste qui n'atteint pas ce à quoi il était destiné. Distinct de **raʿ**, qui est l'état dysfonctionnel : **ḥataʾ** est ==l'acte==, **raʿ** est ==l'état==. Les formes nominales suivent — **ḥattat**, **ḥataʾah**, **ḥataʾim**. Laissé en hébreu. |
+| חָטָא | *ḥataʾ* | **ḥataʾ** | Intraduisible — ==le premier verbe intraduisible de l'ONT==, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, de manquer sa marque : le tireur qui vise et dont la flèche passe à côté, l'homme qui marche et dont le pied ne trouve pas la pierre. Non « dévier », qui suppose une route dont on s'écarte — l'hébreu ne connaît pas la route, il connaît ==la cible==. Et surtout non « pécher » : le français a reçu ce mot chargé de faute morale, alors que **ḥataʾ** dit d'abord un ==manque d'ajustement==, un geste qui n'atteint pas ce à quoi il était destiné. Distinct de **raʿ**, qui est l'état dysfonctionnel : **ḥataʾ** est ==l'acte==, **raʿ** est ==l'état==. Les formes nominales suivent — **ḥattaʾt**, **ḥataʾah**, **ḥattaʾim**. Laissé en hébreu. |
 | הָלַךְ | *halakh* | marcher | Se mouvoir, aller. Au ==hitpael== — *hithalekh* — il prend le sens d'==une marche partagée==, un aller-avec dans la durée : c'est la forme employée pour Ḥanokh et pour Noaḥ. Le simple *halakh* dit le déplacement, le *hithalekh* dit ==la compagnie==. |
 | מוּת | *mut* | mourir | Cesser de vivre. ==Non l'anéantissement== : le mort descend au **Sheʾol**, où il demeure dans le silence et l'attente. L'infinitif absolu redoublé — *mot tamut* (§4.16) — n'ajoute pas d'intensité mais ==la certitude== : mourir est ce que l'acte est. |
 | יָדַע | *yadaʿ* | connaître | ==Connaître par participation==, en étant engagé dans ce qu'on connaît — d'où son emploi pour l'union conjugale en *Genèse* 4:1, qui n'est pas un euphémisme mais le sens plein. Donne la **daʿat**. Non « savoir », qui pose un regard extérieur. |
@@ -2782,7 +2844,7 @@ Ce glossaire est **immuable**. Chaque terme hébreu a sa traduction française f
 | אֱלֹהִים | *ʾElohim* | Elohim | Laissé en hébreu — intraduisible sans perte. Pluriel hébreu avec accord grammatical singulier. Même traitement que Ruaḥ, Nefesh, Neshamah. |
 | אוֹר | *ʾor* | Lumière | Non pas la lumière physique — l'Ordre lui-même. Ce qui rend toute distinction possible. |
 | חֹשֶׁךְ | *ḥoshekh* | Ténèbres | L'absence de toute lumière — donc l'impossibilité de distinguer quoi que ce soit. |
-| תֹהוּ וָבֹהוּ | *tohu wavohu* | sans ordre ni fonction ni habitant | Un espace non nommé, non délimité, non assigné — présent matériellement mais inexistant fonctionnellement. |
+| תֹהוּ וָבֹהוּ | *tohu wa-ḇohu* | sans ordre ni fonction ni habitant | Un espace non nommé, non délimité, non assigné — présent matériellement mais inexistant fonctionnellement. |
 | תְהוֹם | *tehom* | eaux primordiales | L'océan sans fond, sans limite, sans bord — les eaux d'avant toute ordination. Apparenté à Tiamat. |
 | רוּחַ | *ruaḥ* | Ruaḥ | Intraduisible : souffle, vent, esprit — trois dimensions inséparables. Toujours laissé en hébreu. |
 | רָקִיעַ | *raqiaʿ* | Voûte | Surface délimitante tendue entre les eaux d'en haut et d'en bas. |
@@ -2790,75 +2852,75 @@ Ce glossaire est **immuable**. Chaque terme hébreu a sa traduction française f
 | אֶרֶץ | *ʾeretz* | **ʾeretz** | Intraduisible depuis le 12 septembre 2026 — la puce du §2.5 porte l'entrée. Le rendu « Terre » est retiré : il faisait choisir à chaque verset entre ==le pays d'un peuple== et ==l'étendue sous les Cieux==, que l'hébreu dit d'un seul mot. |
 | אֲדָמָה | *ʾadamah* | **ʾadamah** | Intraduisible depuis le 12 septembre 2026 — la puce du §2.5 porte l'entrée. Le rendu « sol concret » était juste et ==perdait la parenté avec **ʾadam**==, que l'hébreu écrit dans les lettres. |
 | אָדָם | *ʾadam* | **ʾAdam** | Intraduisible, ==partout et sans critère d'ère== depuis le 28 septembre 2026. Le rendu « l'Être façonné du sol », qui valait pour *Bereshit* 1-7 et pour tout récit antédiluvien, est ==retiré== : la puce du §2.5 porte les deux motifs. ==Le personnage et l'espèce sont le même mot== — décision du 12 septembre 2026 —, et ce qui les départage est ==l'article que l'hébreu écrit lui-même==, non la casse du français : `**ʾAdam**` nu, `l'**ʾAdam**` quand l'article est du français, `**ha-ʾAdam**` quand le verset porte le `ha-`. ==Deux passes ont été faites puis défaites avant celle-ci== : l'une unifiait sur la minuscule ==au motif qu'elle n'affirmait rien==, ce qui est faux ; l'autre gardait la périphrase ==au motif qu'elle montrait l'étymologie==, ce qui était vrai avant que *ʾadamah* devienne intraduisible et ne l'est plus. Le §4.11 porte la clause sur les formes que le français force. |
-| אִשָּׁה / אִישׁ | *ʾishah* / *ʾish* | Ishah / Ish | Intraduisible. Non pas "femme/homme" au sens social. L'ishah est édifiée (banah) pour faire face à l'ish — "os de mes os, chair de ma chair." Le lien ish/ishah est une alliance de l'être même. *Ishto* = sa ishah (forme possessive). *Eshet* = ishah de (forme construite). *Neshei* = pluriel construit. Laissé en hébreu comme Ruaḥ et Nefesh. ==RÈGLE ABSOLUE — accord du possessif : toujours "ta/sa/ma ishah", jamais "ton/son/mon ishah" même devant voyelle. Le hiatus est délibéré — il rend le genre féminin visible. Erreur récurrente à ne jamais reproduire.== |
+| אִשָּׁה / אִישׁ | *ʾishshah* / *ʾish* | Ishah / Ish | Intraduisible. Non pas "femme/homme" au sens social. L'ishah est édifiée (banah) pour faire face à l'ish — "os de mes os, chair de ma chair." Le lien ish/ishah est une alliance de l'être même. *Ishto* = sa ishah (forme possessive). *Eshet* = ishah de (forme construite). *Neshei* = pluriel construit. Laissé en hébreu comme Ruaḥ et Nefesh. ==RÈGLE ABSOLUE — accord du possessif : toujours "ta/sa/ma ishah", jamais "ton/son/mon ishah" même devant voyelle. Le hiatus est délibéré — il rend le genre féminin visible. Erreur récurrente à ne jamais reproduire.== |
 | נֶפֶשׁ | *nefesh* | Nefesh | Intraduisible. Non pas "l'âme" grecque — le principe vital concret et incarné. Toujours laissé en hébreu. |
 | צֶלֶם | *tselem* | représentant fonctionnel | Statue représentative d'un roi. L'être humain est le tselem d'Elohim sur la Terre. |
 | דְּמוּת | *demut* | modelé sur | Conformité au caractère et à la manière d'être d'Elohim. Renforce *tselem*. |
 | שֵׁם | *shem* | Shem | Intraduisible. Non pas "le nom" au sens français — l'acte d'existence fonctionnelle lui-même. Nommer c'est faire entrer dans l'ordre. Laisser en hébreu comme Ruaḥ et Nefesh. |
-| טוֹב | *tov* | **tov** | Intraduisible. Non pas "beau" ou "moralement bien" : ce qui est pleinement ajusté à sa destination dans l'ordre cosmique, ce qui accomplit sa fonction. Opposé : **raʿ**. |
-| טוֹב מְאֹד | *tov meʾod* | **tov meʾod** | Intraduisible. **tov** + *meʾod* (l'intensificateur de plénitude totale). Utilisé une seule fois dans Bereshit 1 — pour le cosmos entier dans sa totalité intégrée. |
-| רַע | *raʿ* | **raʿ** | Intraduisible. Opposé fonctionnel de **tov** — ce qui rate sa destination, ce qui s'écarte de l'ordre cosmique. Non pas "le Mal" au sens moral grec. Formes : *ra* (adjectif/nom), *raʿat* (construit : "le ra de"), *raʿim* (pluriel). |
-| מְלַאכָה | *melakhah* | œuvre architecturale | Travail qualifié de l'architecte. Même mot pour la construction du Tabernacle. |
+| טוֹב | *toḇ* | **toḇ** | Intraduisible. Non pas "beau" ou "moralement bien" : ce qui est pleinement ajusté à sa destination dans l'ordre cosmique, ce qui accomplit sa fonction. Opposé : **raʿ**. |
+| טוֹב מְאֹד | *toḇ meʾod* | **toḇ meʾod** | Intraduisible. **toḇ** + *meʾod* (l'intensificateur de plénitude totale). Utilisé une seule fois dans Bereshit 1 — pour le cosmos entier dans sa totalité intégrée. |
+| רַע | *raʿ* | **raʿ** | Intraduisible. Opposé fonctionnel de **toḇ** — ce qui rate sa destination, ce qui s'écarte de l'ordre cosmique. Non pas "le Mal" au sens moral grec. Formes : *ra* (adjectif/nom), *raʿat* (construit : "le ra de"), *raʿim* (pluriel). |
+| מְלַאכָה | *melaʾkhah* | œuvre architecturale | Travail qualifié de l'architecte. Même mot pour la construction du Tabernacle. |
 | קָדוֹשׁ | *qadosh* | consacré / sacré | Mis à part fonctionnellement pour le domaine divin. Non pas "moralement pur". |
-| נָבִיא | *naviʾ* | **naviʾ** | Intraduisible. Celui que **YHWH** envoie porter son **davar** dans le temps visible. De la racine *nava* — être appelé, porter la parole d'un autre. Non « prophète » au sens que le français a pris : un devin, quelqu'un qui annonce l'avenir. Le **naviʾ** annonce parfois, mais ce n'est pas sa fonction — sa fonction est de ==lire l'alliance dans l'histoire== et de prononcer le **mishpat** sur ce qu'il y voit : où le peuple, le roi, le Temple sont alignés ou désalignés. Il regarde le présent avant le futur. Sa réalité fonctionnelle est celle du **shaliaḥ**, l'envoyé : le grec les a décomposés en fonctions distinctes (§2.6, note terminologique), l'hébreu n'en connaît qu'une. Pluriel **neviʾim** — d'où *Gevurot ha-Neviʾim*, nom ONT du n° 44 : les **gevurot** de **YHWH** accomplies *à travers* ses **neviʾim**, où **YHWH** est le sujet et le **naviʾ** l'instrument. Laissé en hébreu. |
+| נָבִיא | *naḇiʾ* | **naḇiʾ** | Intraduisible. Celui que **YHWH** envoie porter son **daḇar** dans le temps visible. De la racine *nava* — être appelé, porter la parole d'un autre. Non « prophète » au sens que le français a pris : un devin, quelqu'un qui annonce l'avenir. Le **naḇiʾ** annonce parfois, mais ce n'est pas sa fonction — sa fonction est de ==lire l'alliance dans l'histoire== et de prononcer le **mishpat** sur ce qu'il y voit : où le peuple, le roi, le Temple sont alignés ou désalignés. Il regarde le présent avant le futur. Sa réalité fonctionnelle est celle du **shaliaḥ**, l'envoyé : le grec les a décomposés en fonctions distinctes (§2.6, note terminologique), l'hébreu n'en connaît qu'une. Pluriel **neḇiʾim** — d'où *Gevurot ha-Neviʾim*, nom ONT du n° 44 : les **geḇurot** de **YHWH** accomplies *à travers* ses **neḇiʾim**, où **YHWH** est le sujet et le **naḇiʾ** l'instrument. Laissé en hébreu. |
 | קֹדֶשׁ | *qodesh* | **qodesh** | Intraduisible. La forme nominale de **qadosh** : non pas la qualité d'être pur, mais ==l'état d'être mis à part pour un office==. De la racine *qadash* — séparer, réserver. Un ustensile devient **qodesh** quand il cesse d'être disponible pour l'usage ordinaire ; un temps devient **qodesh** quand il est retiré du compte des jours utiles. Rien n'est **qodesh** par nature : tout l'est par assignation. Le mot appartient donc à la même famille d'opérations que **binah** — séparer entre —, et c'est ce qui le rend intraduisible : « sainteté » en français nomme une perfection morale, là où l'hébreu nomme une ==mise à part fonctionnelle==. Laissé en hébreu. |
-| רוּחַ הַקֹּדֶשׁ | *Ruaḥ ha-Qodesh* | **Ruaḥ ha-Qodesh** | Intraduisible. La **Ruaḥ** en tant qu'elle ==met à part== — non « le Saint-Esprit » (formule chargée de dix-sept siècles de dogmatique trinitaire, §4.7), non « souffle sacré » (qui en ferait une qualité au lieu d'une opération). L'article *ha-* porte tout le sens : ce n'est pas une **Ruaḥ** parmi d'autres, c'est ==la== **Ruaḥ**, celle de **YHWH**, désignée par ce qu'elle fait — elle sépare, assigne, consacre à un office. C'est la même **Ruaḥ** qui repose sur le roi promis en *Ésaïe* 11:2 et qui y porte les six capacités : **ḥokhmah**, **binah**, **ʿetsah**, **gevurah**, **daʿat** et **yirat YHWH**. Formes attestées dans le corpus hébreu : *Psaumes* 51:13, *Ésaïe* 63:10-11. Traitement définitif réservé à son locus. Laissée en hébreu. |
+| רוּחַ הַקֹּדֶשׁ | *Ruaḥ ha-Qodesh* | **Ruaḥ ha-Qodesh** | Intraduisible. La **Ruaḥ** en tant qu'elle ==met à part== — non « le Saint-Esprit » (formule chargée de dix-sept siècles de dogmatique trinitaire, §4.7), non « souffle sacré » (qui en ferait une qualité au lieu d'une opération). L'article *ha-* porte tout le sens : ce n'est pas une **Ruaḥ** parmi d'autres, c'est ==la== **Ruaḥ**, celle de **YHWH**, désignée par ce qu'elle fait — elle sépare, assigne, consacre à un office. C'est la même **Ruaḥ** qui repose sur le roi promis en *Ésaïe* 11:2 et qui y porte les six capacités : **ḥokhmah**, **binah**, **ʿetsah**, **geḇurah**, **daʿat** et **yirʾat YHWH**. Formes attestées dans le corpus hébreu : *Psaumes* 51:13, *Ésaïe* 63:10-11. Traitement définitif réservé à son locus. Laissée en hébreu. |
 | בְּרִית | *berith* | **berith** | Structure fonctionnelle d'engagement. Développé en Bereshit 8 : ici unilatérale — Elohim seul s'engage, Noaḥ n'est pas invité à promettre. Non pas un contrat bilatéral mais une déclaration souveraine de fidélité permanente. Meqim (qum : faire se tenir) et non karat (couper) — l'alliance se tient debout par la parole d'Elohim seul. |
 | נְשָׁמָה | *neshamah* | **Neshamah** | Intraduisible. Le souffle qu'**ʾElohim** insuffle dans les narines de l'**ʾAdam** — *wayipaḥ beʾapaw nishmat ḥayim*. À ne pas confondre avec la **Ruaḥ**, qui est aussi le vent et l'esprit, ni avec le **Nefesh**, que les animaux ont également. La **Neshamah** est ==ce qui est donné de bouche à narines==, dans un geste de proximité que le corpus ne répète pour aucune autre créature. Non « l'âme » (catégorie grecque : une part détachable qui survit au corps). Premier emploi *Genèse* 2:7. Laissée en hébreu. |
-| אֱמוּנָה | *ʾemunah* | **ʾemunah** | Intraduisible. De *aman* (אָמַן) — être ferme, porter, tenir bon ; le mot dont vient *amen*. ==Ce sur quoi on peut poser son poids.== Non « la foi » au sens d'une opinion tenue pour vraie : l'**ʾemunah** n'est pas un contenu de croyance mais ==une posture d'appui==. Le verbe est un hiphil — *heʾemin*, traiter comme ferme, s'appuyer sur —, que l'ONT rend **ʾemuna** (sans h, délibéré). Même logique fonctionnelle que **teshuvah** et **yirah** : une manière de se tenir, non un sentiment. Premier emploi *Genèse* 15:6. Laissée en hébreu. |
-| צַדִּיק | *tsadiq* | **tsadiq** | Intraduisible. Forme adjectivale de **tsedeq** : ==celui qui est ajusté à l'ordre juste==. Non « le juste » au sens moral — la **tsedaqah** n'est pas une vertu de caractère mais ==une conformité structurelle==, et le corpus le montre en appelant **tsadiq** un Noaḥ qui finira ivre sous sa tente. Opposé fonctionnel : **rashaʿ**, celui qui est de travers. La paire est constitutive du droit divin hébraïque. Pluriel **tsadiqim**. Premier emploi *Genèse* 6:9. Laissé en hébreu. |
+| אֱמוּנָה | *ʾemunah* | **ʾemunah** | Intraduisible. De *aman* (אָמַן) — être ferme, porter, tenir bon ; le mot dont vient *amen*. ==Ce sur quoi on peut poser son poids.== Non « la foi » au sens d'une opinion tenue pour vraie : l'**ʾemunah** n'est pas un contenu de croyance mais ==une posture d'appui==. Le verbe est un hiphil — *heʾemin*, traiter comme ferme, s'appuyer sur —, que l'ONT rend **ʾemuna** (sans h, délibéré). Même logique fonctionnelle que **teshuḇah** et **yirʾah** : une manière de se tenir, non un sentiment. Premier emploi *Genèse* 15:6. Laissée en hébreu. |
+| צַדִּיק | *tsaddiq* | **tsaddiq** | Intraduisible. Forme adjectivale de **tsedeq** : ==celui qui est ajusté à l'ordre juste==. Non « le juste » au sens moral — la **tsedaqah** n'est pas une vertu de caractère mais ==une conformité structurelle==, et le corpus le montre en appelant **tsaddiq** un Noaḥ qui finira ivre sous sa tente. Opposé fonctionnel : **rashaʿ**, celui qui est de travers. La paire est constitutive du droit divin hébraïque. Pluriel **tsaddiqim**. Premier emploi *Genèse* 6:9. Laissé en hébreu. |
 | צְדָקָה | *tsedaqah* | **tsedaqah** | Intraduisible. Forme nominale de **tsedeq** : ==l'état ou l'acte d'être ajusté à l'ordre==. Jamais « justice » (*dikaiosyne*, catégorie grecque) ni « justification » (catégorie théologique tardive) — deux rendus que toutes les traductions existantes emploient et que l'ONT refuse. Inséparable du **mishpat** : *tsedaqah umishpat*, l'ordre-juste et le jugement-juste, sont le couple du droit divin. C'est elle qui est ==comptée== à Avraham en *Genèse* 15:6, non gagnée par lui. Premier emploi *Genèse* 15:6. Laissée en hébreu. |
 | מַבּוּל | *mabbul* | **mabbul** | Intraduisible. Le terme technique des eaux de *Bereshit* 6-9, et de nulle part ailleurs dans la Torah — le corpus ne l'emploie pour aucune autre inondation. Non « le déluge » (mot latin banalisé, appliqué à toute crue) : le **mabbul** est ==une dé-création temporaire==, le retour des eaux d'en haut et d'en bas sur un monde dont les écluses se rouvrent. Ce que *Bereshit* 1 avait séparé se remêle, puis la **Ruaḥ** repasse sur les eaux comme au commencement. Premier emploi *Genèse* 6:17. Laissé en hébreu. |
-| חֶסֶד | *ḥesed* | **ḥesed** | Intraduisible. La fidélité loyale envers celui à qui l'on est lié par une **berith** : tenir parole et agir pour son bien, dans la durée. Non pas "bonté" (trop faible — rate la loyauté engagée), ni "grâce" (catégorie théologique tardive de la faveur imméritée — importée, §4.7), ni "miséricorde" (le **ḥesed** est *dû* à l'intérieur d'un lien, non simple pitié). S'étend de la fidélité de **YHWH** envers les siens (*ḥasdo* — qui « dure **leʿolam** », *Tehilim* 136) jusqu'à la loyauté entre humains liés (Ruth envers Naomi). Premier emploi en *Genèse* 19:19 — le **ḥesed** qui garde le **Nefesh** de Lot. Même logique relationnelle qu'**ʾemunah** : une posture de fidélité, non un sentiment. Traitement définitif (plus ample) réservé à son locus central — *Exode* 34:6-7 (*rav ḥesed*) et *Ruth*. Laissé en hébreu. |
+| חֶסֶד | *ḥesed* | **ḥesed** | Intraduisible. La fidélité loyale envers celui à qui l'on est lié par une **berith** : tenir parole et agir pour son bien, dans la durée. Non pas "bonté" (trop faible — rate la loyauté engagée), ni "grâce" (catégorie théologique tardive de la faveur imméritée — importée, §4.7), ni "miséricorde" (le **ḥesed** est *dû* à l'intérieur d'un lien, non simple pitié). S'étend de la fidélité de **YHWH** envers les siens (*ḥasdo* — qui « dure **le-ʿolam** », *Tehilim* 136) jusqu'à la loyauté entre humains liés (Ruth envers Naomi). Premier emploi en *Genèse* 19:19 — le **ḥesed** qui garde le **Nefesh** de Lot. Même logique relationnelle qu'**ʾemunah** : une posture de fidélité, non un sentiment. Traitement définitif (plus ample) réservé à son locus central — *Exode* 34:6-7 (*rav ḥesed*) et *Ruth*. Laissé en hébreu. |
 | שָׁלוֹם | *shalom* | **shalom** | Intraduisible depuis le 26 septembre 2026. ==L'état d'une chose à qui l'on a rendu ce qui lui manquait== — non « la paix », qui nomme ==une absence== quand l'hébreu nomme ==une complétude==. La racine ש־ל־ם dit ==être entier, sans manque==, et elle donne au piel *shillem*, ==restituer== (`7999 a`, 103 emplois) : un mot ==de droit==, celui de *shalem yeshallem*, *Shemot* 22:5. ==C'est la morphologie qui tranche, non le contexte== — le mot porte la réparation dans sa racine. Employé comme question à qui revient — *ha-**shalom** lekha ?* —, il demande ==si le compte est complet==, non si l'on va bien. À distinguer de **kalah**, qui est ==le terme atteint== d'un processus, là où le **shalom** est ==le manque comblé== d'un état. ==237 emplois==, sans lettre augmentée. Ne pas confondre avec le **Shem** *Avshalom*. Laissé en hébreu. |
-| עוֹלָם | *ʿolam* | **ʿolam** | Intraduisible. De la racine "caché, dissimulé" : la limite temporelle que le regard humain ne peut pas discerner — l'horizon qui se dérobe. Non pas l'éternité abstraite des Grecs (*aeternitas*), mais ce qui est au-delà du visible. ==Règle de rendu en corps de texte : translittérer le construit en entier.== *Berit olam* → **berith-olam**. *Achuzat olam* → **ʾaḥuzat-ʿolam**. *Ledorot olam* → **ledorot-olam**. *Ad-olam* → **ʿad-ʿolam**. *Leʿolam* → **leʿolam**. *Meʿolam* → **meʿolam**. Premier emploi *Genèse* 3:22 (*weḥai leʿolam*). |
+| עוֹלָם | *ʿolam* | **ʿolam** | Intraduisible. De la racine "caché, dissimulé" : la limite temporelle que le regard humain ne peut pas discerner — l'horizon qui se dérobe. Non pas l'éternité abstraite des Grecs (*aeternitas*), mais ce qui est au-delà du visible. ==Règle de rendu en corps de texte : translittérer le construit en entier.== *Berit olam* → **berith-ʿolam**. *Achuzat olam* → **ʾaḥuzzat-ʿolam**. *Ledorot olam* → **le-dorot-ʿolam**. *Ad-olam* → **ʿad-ʿolam**. *Leʿolam* → **le-ʿolam**. *Meʿolam* → **me-ʿolam**. Premier emploi *Genèse* 3:22 (*weḥai leʿolam*). |
 | פָּנִים | *panim* | face | Non pas une surface neutre — une surface orientée vers, en relation avec. |
 | מוֹעֵד | *moʿed* | temps fixé | Le rendez-vous sacré, l'assemblée convoquée. Non pas "saison". |
-| חַטָּאת | *ḥattat* | **ḥattat** | Intraduisible. Forme nominale de **ḥataʾ** — le manquement lui-même, devenu une chose qu'on peut nommer. Personnifié en *Genèse* 4:7 comme une bête tapie à l'entrée, couchée et guettant : la **ḥattat** n'y est pas une abstraction morale mais ==une présence qui attend==. Jamais « le péché » (catégorie morale grecque, qui déplace le mot du manquement vers la culpabilité). Formes : **ḥattat**, **ḥataʾah** (*Genèse* 18:20), **ḥataʾim** (le pluriel adjectival, *Genèse* 13:13). ==Attention à la finale== : חַטָּאת se termine par un ==tav==, donc **ḥattat** — le corpus a longtemps écrit « chattah », qui est l'habit de l'autre mot, חַטָּאָה, finale en ==he==. Les deux existent en hébreu biblique et l'ONT emploie les deux : **ḥattat** en *Genèse* 4:7, **ḥataʾah** en *Genèse* 18:20. Corrigé le 28 août 2026. Laissée en hébreu. |
+| חַטָּאת | *ḥattaʾt* | **ḥattaʾt** | Intraduisible. Forme nominale de **ḥataʾ** — le manquement lui-même, devenu une chose qu'on peut nommer. Personnifié en *Genèse* 4:7 comme une bête tapie à l'entrée, couchée et guettant : la **ḥattaʾt** n'y est pas une abstraction morale mais ==une présence qui attend==. Jamais « le péché » (catégorie morale grecque, qui déplace le mot du manquement vers la culpabilité). Formes : **ḥattaʾt**, **ḥataʾah** (*Genèse* 18:20), **ḥattaʾim** (le pluriel adjectival, *Genèse* 13:13). ==Attention à la finale== : חַטָּאת se termine par un ==tav==, donc **ḥattaʾt** — le corpus a longtemps écrit « chattah », qui est l'habit de l'autre mot, חַטָּאָה, finale en ==he==. Les deux existent en hébreu biblique et l'ONT emploie les deux : **ḥattaʾt** en *Genèse* 4:7, **ḥataʾah** en *Genèse* 18:20. Corrigé le 28 août 2026. Laissée en hébreu. |
 | מִנְחָה | *minḥah* | tribut | Geste du vassal vers son suzerain — non pas encore un terme sacrificiel technique. Apporter un tribut c'est reconnaître une autorité supérieure. |
 | אָרוּר | *ʾarur* | frappé de dysfonctionnement | Opposé de *barakh* (doter) — non pas l'absence de dotation, mais sa perversion. La dotation demeure mais devient dysfonctionnelle. Le serpent continue de se mouvoir, l'adamah continue de produire, Qayin continue de vivre : mais tout cela est atteint dans sa fonction. |
 | קַלֵּל | *qallel* | retirer de sa kavod | De *qalal* — alléger, réduire le poids fonctionnel. Non pas supprimer totalement : l'adamah conserve de la kavod après *Bereshit* 3, elle fonctionne encore. *Qallel* allège — il ne vide pas. Opposé exact de *barakh* (doter, alourdir de capacité). Première occurrence *Genèse* 8:21 — YHWH promet de ne plus en retirer davantage. |
-| כָּבוֹד | *kavod* | kavod | Intraduisible. De *kaved* (כָּבֵד) — être lourd, peser. La pesanteur fonctionnelle d'une réalité dans l'ordre cosmique : sa substance, son poids d'existence, sa densité dans l'ordre divin. Opposé de *qalal* (légèreté, vide). S'étend de la kavod d'une réalité créée jusqu'à la kavod de YHWH lui-même — la même racine, la même logique de pesanteur fonctionnelle. Laissé en hébreu. |
-| חָכְמָה | *ḥokhmah* | **ḥokhmah** | Intraduisible. La compétence qui fait aboutir. Non « sagesse » — la sagesse grecque contemple, la **ḥokhmah** *opère* : elle est ce dont Betsalel est rempli pour bâtir le Mishkan (*Exode* 31:3), ce qu'ont le tisserand, le marin, le forgeron. Savoir-faire qui ajuste une chose à sa destination — l'opération dont **tov** est le résultat constaté. Première des six ==ruachim== de *Ésaïe* 11:2, appariée à **binah**. Laissée en hébreu. |
+| כָּבוֹד | *kaḇod* | kavod | Intraduisible. De *kaved* (כָּבֵד) — être lourd, peser. La pesanteur fonctionnelle d'une réalité dans l'ordre cosmique : sa substance, son poids d'existence, sa densité dans l'ordre divin. Opposé de *qalal* (légèreté, vide). S'étend de la kavod d'une réalité créée jusqu'à la kavod de YHWH lui-même — la même racine, la même logique de pesanteur fonctionnelle. Laissé en hébreu. |
+| חָכְמָה | *ḥokhmah* | **ḥokhmah** | Intraduisible. La compétence qui fait aboutir. Non « sagesse » — la sagesse grecque contemple, la **ḥokhmah** *opère* : elle est ce dont Betsalel est rempli pour bâtir le Mishkan (*Exode* 31:3), ce qu'ont le tisserand, le marin, le forgeron. Savoir-faire qui ajuste une chose à sa destination — l'opération dont **toḇ** est le résultat constaté. Première des six ==ruachim== de *Ésaïe* 11:2, appariée à **binah**. Laissée en hébreu. |
 | בִּינָה | *binah* | **binah** | Intraduisible. Le discernement qui ==sépare entre==. De *bin* (בִּין), apparenté à *bein* (בֵּין) — « entre ». Non « intelligence » ni « compréhension » : la **binah** ne saisit pas un contenu, elle trace une frontière — le geste même par lequel **ʾElohim** sépare la lumière de l'obscurité en *Bereshit* 1. Elle est à la **ḥokhmah** ce que distinguer est à réussir. Deuxième des six ==ruachim== de *Ésaïe* 11:2. Laissée en hébreu. |
-| עֵצָה | *ʿetsah* | **ʿetsah** | Intraduisible. Le dessein arrêté. De *yaʿats* (יָעַץ) — délibérer, résoudre. Non « conseil » au sens d'un avis qu'on donne et qu'on peut écarter : l'**ʿetsah** est le plan qu'on a *résolu* de tenir, et qui engage celui qui l'a formé. Terme du Conseil Divin, où l'**ʿetsah** de **YHWH** se forme et tient. Troisième des six ==ruachim== de *Ésaïe* 11:2, appariée à **gevurah** — le dessein et le pouvoir de l'accomplir. Laissée en hébreu. |
-| גְּבוּרָה | *gevurah* | **gevurah** | Intraduisible. La capacité d'accomplir. De *gabar* (גָּבַר) — l'emporter, prévaloir ; même racine que **gibbor**, et la distinction est le cœur de l'entrée : le **gibbor** est *celui qui pèse*, la **gevurah** est *le pouvoir de faire aboutir*. Non « force » (physique) ni « puissance » (domination) : la **gevurah** ne se mesure pas à ce qu'elle écrase mais à ce qu'elle mène à terme. Pluriel **gevurot** — les actes où elle se manifeste, d'où *Gevurot ha-Neviʾim*, nom ONT du n° 44 (§2.6). Quatrième des six ==ruachim== de *Ésaïe* 11:2. Laissée en hébreu. |
+| עֵצָה | *ʿetsah* | **ʿetsah** | Intraduisible. Le dessein arrêté. De *yaʿats* (יָעַץ) — délibérer, résoudre. Non « conseil » au sens d'un avis qu'on donne et qu'on peut écarter : l'**ʿetsah** est le plan qu'on a *résolu* de tenir, et qui engage celui qui l'a formé. Terme du Conseil Divin, où l'**ʿetsah** de **YHWH** se forme et tient. Troisième des six ==ruachim== de *Ésaïe* 11:2, appariée à **geḇurah** — le dessein et le pouvoir de l'accomplir. Laissée en hébreu. |
+| גְּבוּרָה | *geḇurah* | **geḇurah** | Intraduisible. La capacité d'accomplir. De *gabar* (גָּבַר) — l'emporter, prévaloir ; même racine que **gibbor**, et la distinction est le cœur de l'entrée : le **gibbor** est *celui qui pèse*, la **geḇurah** est *le pouvoir de faire aboutir*. Non « force » (physique) ni « puissance » (domination) : la **geḇurah** ne se mesure pas à ce qu'elle écrase mais à ce qu'elle mène à terme. Pluriel **geḇurot** — les actes où elle se manifeste, d'où *Gevurot ha-Neviʾim*, nom ONT du n° 44 (§2.6). Quatrième des six ==ruachim== de *Ésaïe* 11:2. Laissée en hébreu. |
 | דַּעַת | *daʿat* | **daʿat** | Intraduisible. Le connaître par participation. De *yada* (יָדַע) — connaître en étant engagé dans ce que l'on connaît. Non « connaissance » : le savoir français est un regard *extérieur* posé sur un objet, la **daʿat** suppose d'être ==à l'intérieur==. D'où son emploi pour l'union conjugale en *Genèse* 4:1, qui n'est pas un euphémisme mais le sens plein. C'est la **daʿat** de l'arbre — *etz hadaʿat tov vara*, *Genèse* 2:9 — et ce que l'arbre propose n'est pas un contenu de plus, c'est une *modalité* : juger l'ordre depuis le dehors au lieu d'y participer. Cinquième des six ==ruachim== de *Ésaïe* 11:2. Laissée en hébreu. |
-| יִרְאָה | *yirah* | **yirah** | Intraduisible. La reconnaissance de sa place devant ce qui dépasse. De *yare* (יָרֵא). Non « crainte » ni « peur » — ce n'est pas un affect mais une ==posture==, celle qui se tient au rang qui est le sien devant **YHWH** ; même logique fonctionnelle qu'**ʾemunah** et **teshuvah**, qui ne sont pas non plus des sentiments. Forme construite **yirat YHWH**. Sixième des six ==ruachim== de *Ésaïe* 11:2 — et *Ésaïe* 11:3 les scelle par un jeu de racines que toute traduction perd : *vahariḥo* (וַהֲרִיחוֹ), « il respirera », vient de רו״ח, les consonnes mêmes de **ruaḥ**. Les six capacités se referment sur le souffle qui les portait. Laissée en hébreu. |
-| טָהוֹר / לֹא טָהוֹר | *tahor* / *lo tahor* | Tahor / lo tahor | Intraduisible. Non pas "pur/impur" au sens moral ou hygiénique — pureté fonctionnelle rituelle : ce qui peut entrer en contact avec le domaine sacré sans le perturber, et ce qui ne le peut pas. Première occurrence en *Genèse* 7:2 — catégorie déjà opératoire avant le Sinai. Laissé en hébreu dans le corps du texte, expliqué dans les gloses. |
+| יִרְאָה | *yirʾah* | **yirʾah** | Intraduisible. La reconnaissance de sa place devant ce qui dépasse. De *yare* (יָרֵא). Non « crainte » ni « peur » — ce n'est pas un affect mais une ==posture==, celle qui se tient au rang qui est le sien devant **YHWH** ; même logique fonctionnelle qu'**ʾemunah** et **teshuḇah**, qui ne sont pas non plus des sentiments. Forme construite **yirʾat YHWH**. Sixième des six ==ruachim== de *Ésaïe* 11:2 — et *Ésaïe* 11:3 les scelle par un jeu de racines que toute traduction perd : *vahariḥo* (וַהֲרִיחוֹ), « il respirera », vient de רו״ח, les consonnes mêmes de **ruaḥ**. Les six capacités se referment sur le souffle qui les portait. Laissée en hébreu. |
+| טָהוֹר / לֹא טָהוֹר | *tahor* / *loʾ tahor* | Tahor / lo tahor | Intraduisible. Non pas "pur/impur" au sens moral ou hygiénique — pureté fonctionnelle rituelle : ce qui peut entrer en contact avec le domaine sacré sans le perturber, et ce qui ne le peut pas. Première occurrence en *Genèse* 7:2 — catégorie déjà opératoire avant le Sinai. Laissé en hébreu dans le corps du texte, expliqué dans les gloses. |
 | עֹלָה | *ʿolah* | Olah | Intraduisible. De *alah* (עָלָה) — monter, s'élever. L'offrande qui monte vers Elohim dans la fumée. Jamais "holocauste" (terme grec chargé d'histoire moderne) ni "burnt offering" (catégorie rituelle chrétienne). Premier emploi en *Genèse* 8:20 — acte inaugural après la re-création. Laissé en hébreu dans le corps du texte, expliqué dans les gloses. |
 | מִזְבֵּחַ | *mizbeaḥ* | autel | De *zavaḥ* — égorger, sacrifier. Littéralement "le lieu d'égorgement". Traduit "autel" avec niveau 3 obligatoire à chaque première occurrence dans une Fondation : ==autel== (*mizbeaḥ* / מִזְבֵּחַ). |
 | כֹּהֵן | *kohen* | Kohen | Intraduisible. Non pas "prêtre" (catégorie romaine/catholique anachronique qui réduit le terme à la fonction sacrificielle). Le **kohen** hébreu est l'intermédiaire fonctionnel qui maintient l'interface entre le domaine humain et le domaine divin — il tient les deux côtés ouverts l'un à l'autre. Pluriel : **kohanim**. Forme construite : *kohen* de/de l'alliance. Premier emploi en *Genèse* 14:18 — Malki-tsedeq, **kohen** de **ʾEl ʿElyon**. Central dans tout Vayiqra. Laissé en hébreu. |
-| צֶדֶק | *tsedeq* | tsedeq | Intraduisible. L'ordre juste cosmique, la conformité structurelle au bon fonctionnement de la réalité. Non pas "justice" au sens moral grec (*dikaiosyne*). Trois formes intraduisibles issues de cette racine : **tsedeq** (le concept), **tsadiq** (l'adjectif : celui qui est dans l'ordre juste — premier emploi Genèse 6:9), **tsedaqah** (la forme nominale : l'état ou l'acte de juste-ordre — premier emploi Genèse 15:6). |
-| רָשָׁע | *rashaʿ* | **rashaʿ** | Intraduisible. L'opposé fonctionnel de **tsadiq** : celui dont l'existence est structurellement déviée de l'ordre cosmique. Non pas "méchant" au sens moral subjectif — celui qui est de travers dans l'ordre fonctionnel. La paire **tsadiq**/**rashaʿ** est constitutive du droit divin hébraïque et de tout le corpus des Neviʾim. Pluriel : **reshaʿim**. Premier emploi en *Genèse* 18:23. |
+| צֶדֶק | *tsedeq* | tsedeq | Intraduisible. L'ordre juste cosmique, la conformité structurelle au bon fonctionnement de la réalité. Non pas "justice" au sens moral grec (*dikaiosyne*). Trois formes intraduisibles issues de cette racine : **tsedeq** (le concept), **tsaddiq** (l'adjectif : celui qui est dans l'ordre juste — premier emploi Genèse 6:9), **tsedaqah** (la forme nominale : l'état ou l'acte de juste-ordre — premier emploi Genèse 15:6). |
+| רָשָׁע | *rashaʿ* | **rashaʿ** | Intraduisible. L'opposé fonctionnel de **tsaddiq** : celui dont l'existence est structurellement déviée de l'ordre cosmique. Non pas "méchant" au sens moral subjectif — celui qui est de travers dans l'ordre fonctionnel. La paire **tsaddiq**/**rashaʿ** est constitutive du droit divin hébraïque et de tout le corpus des Neviʾim. Pluriel : **reshaʿim**. Premier emploi en *Genèse* 18:23. |
 | אֲדֹנָי | *ʾAdonai* | Adonai | Intraduisible. De *adon* (אָדוֹן) : le maître, le seigneur — *Adonai* = "mon seigneur/maître". Titre de maîtrise souveraine absolue adressé à **YHWH**. Distinct d'**ʾElohim** et de **YHWH**. Dans l'usage liturgique hébreu, *Adonai* deviendra la substitution prononcée pour **YHWH**. S'écrit seul ou combiné : **ʾAdonai** **YHWH**. Premier emploi en *Genèse* 15:2. |
-| אֵל | *ʾEl* | **ʾEl** | Intraduisible depuis le 31 août 2026. Le nom du dieu au sommet de l'ordre, au ==singulier== — la forme que tout le Levant partage, et derrière laquelle **ʾElohim** est le pluriel. Non « Dieu » : le mot français arrive chargé de dix-sept siècles de dogmatique, quand *El* ne dit qu'==une place== — celui qui assigne, celui dont dépend ce qui ne dépend de rien d'autre. C'est ce partage du mot avec les voisins qui rend possible la scène de *Bereshit* 14 : Malki-tsedeq bénit par **ʾEl ʿElyon**, et Avram répond en identifiant ce nom à **YHWH** — l'échange n'a de sens que si les deux hommes emploient ==le même mot==. Il vit surtout ==dans les Shemot== : Mikhaʾel (« qui est comme **ʾEl** ? »), Rafaʾel (« **ʾEl** guérit »), Yishmaʿel (« **ʾEl** entend »), Israel, Bet-El. Composés déclarés à part : **ʾEl ʿElyon**, **ʾEl Roï**, **ʾEl Shaddai**. Laissé en hébreu. |
+| אֵל | *ʾEl* | **ʾEl** | Intraduisible depuis le 31 août 2026. Le nom du dieu au sommet de l'ordre, au ==singulier== — la forme que tout le Levant partage, et derrière laquelle **ʾElohim** est le pluriel. Non « Dieu » : le mot français arrive chargé de dix-sept siècles de dogmatique, quand *El* ne dit qu'==une place== — celui qui assigne, celui dont dépend ce qui ne dépend de rien d'autre. C'est ce partage du mot avec les voisins qui rend possible la scène de *Bereshit* 14 : Malki-tsedeq bénit par **ʾEl ʿElyon**, et Avram répond en identifiant ce nom à **YHWH** — l'échange n'a de sens que si les deux hommes emploient ==le même mot==. Il vit surtout ==dans les Shemot== : Mikhaʾel (« qui est comme **ʾEl** ? »), Rafaʾel (« **ʾEl** guérit »), Yishmaʿel (« **ʾEl** entend »), Israel, Bet-El. Composés déclarés à part : **ʾEl ʿElyon**, **ʾEl Roʾï**, **ʾEl Shaddai**. Laissé en hébreu. |
 | אֵל עֶלְיוֹן | *ʾEl ʿElyon* | El Elyon | Intraduisible. *Elyon* de *alah* (עָלָה) : monter, s'élever — El le Souverain élevé, l'El au sommet de l'ordre cosmique. Titre du dieu suprême dans les cosmologies proche-orientales voisines. En *Bereshit* 14, Malki-tsedeq l'emploie, Avram l'identifie à **YHWH** : **YHWH** **ʾEl ʿElyon**. Laissé en hébreu. |
-| אֵל רֳאִי | *ʾEl Roï* | El Roï | Intraduisible. De *El* (אֵל) + *roʾi* (רֳאִי) de *raʾah* (voir) : "El qui me voit", "El de la vision de moi". Nom divin unique dans toute la Bible — donné une seule fois, par Hagar, une servante égyptienne en fuite dans le désert. Première et unique occurrence en *Genèse* 16:13. Laissé en hébreu. |
+| אֵל רֳאִי | *ʾEl Roʾï* | El Roï | Intraduisible. De *El* (אֵל) + *roʾi* (רֳאִי) de *raʾah* (voir) : "El qui me voit", "El de la vision de moi". Nom divin unique dans toute la Bible — donné une seule fois, par Hagar, une servante égyptienne en fuite dans le désert. Première et unique occurrence en *Genèse* 16:13. Laissé en hébreu. |
 | אֵל שַׁדַּי | *ʾEl Shaddai* | El Shaddai | Intraduisible. Étymologie débattue : *shadad* (שָׁדַד) : puissance absolue ; ou akkadien *šadu* : montagne ; ou *she-dai* (שֶׁ-דַּי) : "Celui-qui-suffit". Ce nom accompagne les moments où **YHWH** accomplit l'impossible humain. Premier emploi en *Genèse* 17:1. Laissé en hébreu. |
 | מַלְאַךְ | *malʾakh* | malʾakh | Intraduisible. Non pas "ange" (catégorie grecque anachronique). L'envoyé-fonctionnaire de **YHWH** — de la racine *laʾakh* (envoyer, déléguer) : celui que **YHWH** mandate pour accomplir un acte dans le monde humain. Il n'est pas défini par sa nature mais par sa mission. Ambiguïté délibérée du texte : le **malʾakh** **YHWH** parle parfois en son propre nom, parfois comme **YHWH** lui-même. Pluriel : **malʾakhim**. Forme combinée : **malʾakh** **YHWH**. Premier emploi en *Genèse* 16:7. ==Malʾakhim nommés== : quand un envoyé céleste porte un nom (Mikhaʾel — premier de l'ONT, *Toledot Adam ve-Ḥawwah* ; Rafaʾel — *Sefar Gibbaraya*), c'est un ==nom propre== (sans gras, niveau 3 + glose à la première occurrence, §4.12), non un intraduisible — il garde la fonction de **malʾakh**. Tout nouvel être céleste nommé se décide avec l'auteur (règle des termes chargés). |
 | קָנָה | *qanah* | fonder et maîtriser | Double dimension inséparable dans l'hébreu antique : créer/fonder ET acquérir/posséder. *Qoneh shamayim vaʾarets* = "fondateur et maître des Cieux et de la Terre" — formule du dieu suprême dans les textes proche-orientaux. |
 | שָׁלִיחַ | *shaliaḥ* | **shaliaḥ** | Intraduisible. De *shalaḥ* (שָׁלַח) — envoyer, mandater. L'envoyé-mandaté : celui qui porte l'autorité de celui qui l'envoie et agit en son nom. Équivalent hébreu exact du grec *apostolos* — jamais "apôtre" dans l'ONT. Le *shaliaḥ* est défini par sa mission, pas par son statut. Pluriel : *shliḥim* (שְׁלִיחִים). Même logique fonctionnelle que *malʾakh* : défini par l'envoi, pas par la nature. |
-| שִׁפְחָה | *shifḥah* | **shifḥah** | Intraduisible. La servante attachée à la sphère d'une **ʾishah** — non « servante » au sens d'un emploi qu'on occupe, mais une ==position dans une maison==. La **shifḥah** appartient à la sphère de sa maîtresse, et c'est ce qui la rend disponible pour un acte qu'aucun contrat de travail ne prévoit : être donnée en **ʾishah** seconde afin d'engendrer au nom de la maîtresse — le droit familial proche-oriental le prévoit expressément (contrats de Nuzi). Distincte de l'*amah*, servante d'un **ʾish**, qui relève d'une autre sphère : les deux mots ne disent pas un rang mais ==à qui l'on est attaché==. Traduire « servante » efface cette appartenance, et avec elle ce que le récit met en mouvement — ==Hagar== ne change pas d'emploi, elle change de sphère. Premier emploi *Genèse* 16:1. Laissée en hébreu. |
-| דָּבָר | *davar* | **davar** | Intraduisible. La parole ET la chose simultanément — en hébreu antique, la parole et la réalité qu'elle désigne sont le même mot. La distinction française parole/chose n'existe pas : **davar** est à la fois l'événement et la parole qui le nomme. Pluriel : **devarim**. *Devar YHWH* = le **davar** de **YHWH**. Premier emploi en *Genèse* 11:1 (*devarim aḥadim*). |
+| שִׁפְחָה | *shifḥah* | **shifḥah** | Intraduisible. La servante attachée à la sphère d'une **ʾishshah** — non « servante » au sens d'un emploi qu'on occupe, mais une ==position dans une maison==. La **shifḥah** appartient à la sphère de sa maîtresse, et c'est ce qui la rend disponible pour un acte qu'aucun contrat de travail ne prévoit : être donnée en **ʾishshah** seconde afin d'engendrer au nom de la maîtresse — le droit familial proche-oriental le prévoit expressément (contrats de Nuzi). Distincte de l'*amah*, servante d'un **ʾish**, qui relève d'une autre sphère : les deux mots ne disent pas un rang mais ==à qui l'on est attaché==. Traduire « servante » efface cette appartenance, et avec elle ce que le récit met en mouvement — ==Hagar== ne change pas d'emploi, elle change de sphère. Premier emploi *Genèse* 16:1. Laissée en hébreu. |
+| דָּבָר | *daḇar* | **daḇar** | Intraduisible. La parole ET la chose simultanément — en hébreu antique, la parole et la réalité qu'elle désigne sont le même mot. La distinction française parole/chose n'existe pas : **daḇar** est à la fois l'événement et la parole qui le nomme. Pluriel : **deḇarim**. *Devar YHWH* = le **daḇar** de **YHWH**. Premier emploi en *Genèse* 11:1 (*devarim aḥadim*). |
 | מִילָה | *milah* | **milah** | Intraduisible. De *mul* (מוּל) : circoncire. L'acte par lequel le signe de la **berith** est incisé dans la chair. Non pas "circoncision" — le terme latin réduit l'acte à sa dimension physique et perd la dimension covenantale de l'inscription. Premier emploi en *Bereshit* 17. |
 | גּוֹי / גּוֹיִם | *goy* | **goy** | Intraduisible. Le peuple-nation dans sa réalité territoriale, ethnique et politique constituée. Non pas "les nations" (abstraction) ni "les gentils" (catégorie religieuse tardive). Présent dès *Bereshit* 10 dans la table des nations ; terme actif de la promesse à Avraham en *Genèse* 17:4 (*av hamon goyim* : père d'une multitude de **goyim**). |
 | עָרְלָה / עָרֵל | *ʿorlah* / *ʿarel* | **ʿorlah** / **ʿarel** | Intraduisible. De *aral* (עָרַל) : être couvert, non ouvert. La chair de l'**ʿorlah** est le lieu du signe de la **berith** ; mais le terme s'étend métaphoriquement : **ʿorlah** du cœur (*Deutéronome* 10:16), **ʿorlah** des lèvres (*Exode* 6:12), **ʿorlah** du fruit (*Lévitique* 19:23). **ʿarel** : celui qui a encore son **ʿorlah**, dont la chair n'a pas reçu le signe. Premier emploi en *Genèse* 17:11. |
 | מִשְׁפָּט | *mishpat* | **mishpat** | Intraduisible. De *shafat* (שָׁפַט) : juger, rendre une décision. L'acte de jugement rendu dans l'ordre cosmique — la décision qui discerne et ordonne correctement les parties. Non pas "justice" au sens abstrait grec (*dikaiosyne*) : le **mishpat** est concret, situationnel. Inséparable de **tsedaqah** dans tout le corpus : *tsedaqah umishpat* — l'ordre-juste et le jugement-juste sont le couple constitutif du droit divin hébraïque. Pluriel : **mishpatim**. Premier emploi en *Bereshit* 18. |
 | נָחַם | *naḥam* | **naḥam** | Intraduisible. Deux dimensions indissociables : être saisi au fond des entrailles — une émotion viscérale qui ébranle la totalité de l'être — ET reconsidérer depuis cet endroit affecté. Non pas un simple chagrin ni un simple changement d'avis. Même racine : le **shem** de Noaḥ (*Genèse* 5:29 — *yenaḥameinu* : "il nous **naḥam**era") et la consolation prophétique (*Ésaïe* 40:1 — *nachamu nachamu ami*). Appliqué à **YHWH** en *Genèse* 6:6 — le texte ne l'atténue pas. Premier emploi *Genèse* 5:29. |
 | שֹׁפֵט | *shofet* | **shofet** | Intraduisible. De *shafat* (שָׁפַט) — même racine que **mishpat**. Celui qui exerce le **mishpat** dans une situation concrète : non pas le magistrat de tribunal (catégorie juridique moderne), mais celui qui rétablit l'ordre fonctionnel, qui discerne et ordonne. *Shofet kol haʾarets* ("le **shofet** de toute la Terre") — titre de souveraineté cosmique universelle de **YHWH** en *Genèse* 18:25. Le titre du livre *Shoftim* résonne directement : les **shoftim** d'Israël sont ceux qui exercent le **mishpat** de **YHWH** dans l'histoire concrète. Pluriel : **shoftim**. Premier emploi en *Genèse* 18:25. |
-| שְׁאוֹל | *Sheʾol* | **Sheʾol** | Intraduisible. Le domaine bas où descendent les morts — non pas « l'enfer » (lieu de tourment, catégorie grecque/chrétienne tardive) ni « le séjour des morts » édulcoré. Le lieu du silence et de l'attente sous la Terre, où descend tout mort — **tsadiq** comme **rashaʿ** — dans la cosmologie hébraïque (§6). Opposé structurel de la montée de l'âme grecque : on descend au **Sheʾol**, on ne s'envole pas. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawwah*. Laissé en hébreu. |
-| תְּשׁוּבָה | *teshuvah* | **teshuvah** | Intraduisible. De *shuv* (שׁוּב) : se retourner, revenir. Le mouvement de retour vers **YHWH** **ʾElohim** — se réorienter vers la présence quittée. Non pas « repentance » (culpabilité subjective, §4.7) ni « pénitence » (mérite/satisfaction). Même logique fonctionnelle qu'**ʾemunah** — une posture relationnelle, non un sentiment. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawwah*. Laissé en hébreu. |
+| שְׁאוֹל | *Sheʾol* | **Sheʾol** | Intraduisible. Le domaine bas où descendent les morts — non pas « l'enfer » (lieu de tourment, catégorie grecque/chrétienne tardive) ni « le séjour des morts » édulcoré. Le lieu du silence et de l'attente sous la Terre, où descend tout mort — **tsaddiq** comme **rashaʿ** — dans la cosmologie hébraïque (§6). Opposé structurel de la montée de l'âme grecque : on descend au **Sheʾol**, on ne s'envole pas. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawwah*. Laissé en hébreu. |
+| תְּשׁוּבָה | *teshuḇah* | **teshuḇah** | Intraduisible. De *shuv* (שׁוּב) : se retourner, revenir. Le mouvement de retour vers **YHWH** **ʾElohim** — se réorienter vers la présence quittée. Non pas « repentance » (culpabilité subjective, §4.7) ni « pénitence » (mérite/satisfaction). Même logique fonctionnelle qu'**ʾemunah** — une posture relationnelle, non un sentiment. Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawwah*. Laissé en hébreu. |
 | הַשָּׂטָן | *ha-satan* | **ha-satan** | Intraduisible. De *satan* (שָׂטָן) : accuser, s'opposer. **ha-satan** = *l'*accusateur, une ==fonction== du Conseil Divin (*Iyov* 1-2 ; *Zekharyah* 3) — non un nom propre : l'article défini « ha- » l'atteste. Non le « Satan » dualiste (dieu rival, principe métaphysique du mal), ni le serpent d'Eden (qui reste le *naḥash* fonctionnel). Sa capacité à se transfigurer en lumière est corroborée par Shaul (2 Co 11:14). Traitement définitif réservé à *Iyov* ; introduit provisoirement en *Toledot Adam ve-Ḥawwah*. Laissé en hébreu. |
-| טְבִילָה | *tevilah* | **tevilah** | Intraduisible. De *taval* (טָבַל) : plonger, immerger. L'immersion de retour — passer par les eaux pour se retourner vers **YHWH** **ʾElohim** : le mouvement de la **teshuvah** rendu par le corps. Non « baptême » (catégorie chrétienne tardive) ni « pénitence » (mérite). Le mikveh du Second Temple ; l'immersion de Yohanan « pour la teshuvah » (Mc 1:4). Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawwah*. Laissé en hébreu. |
-| מֶרְכָּבָה | *merkavah* | **merkavah** | Intraduisible. De *rakhav* (רָכַב) : monter (un char). Le ==trône-char== de **YHWH** **ʾElohim**, contemplé en vision — Yehezqel (Ez 1), mode de la traversée architecturale (Nistarot) ; Shaul ravi au troisième ciel (2 Co 12). Non un « chariot » ordinaire. Premier emploi en corps de texte en *Toledot Adam ve-Ḥawwah*. Laissé en hébreu. |
+| טְבִילָה | *teḇilah* | **teḇilah** | Intraduisible. De *taval* (טָבַל) : plonger, immerger. L'immersion de retour — passer par les eaux pour se retourner vers **YHWH** **ʾElohim** : le mouvement de la **teshuḇah** rendu par le corps. Non « baptême » (catégorie chrétienne tardive) ni « pénitence » (mérite). Le mikveh du Second Temple ; l'immersion de Yohanan « pour la teshuvah » (Mc 1:4). Premier emploi dans l'ONT en *Toledot Adam ve-Ḥawwah*. Laissé en hébreu. |
+| מֶרְכָּבָה | *merkaḇah* | **merkaḇah** | Intraduisible. De *rakhav* (רָכַב) : monter (un char). Le ==trône-char== de **YHWH** **ʾElohim**, contemplé en vision — Yehezqel (Ez 1), mode de la traversée architecturale (Nistarot) ; Shaul ravi au troisième ciel (2 Co 12). Non un « chariot » ordinaire. Premier emploi en corps de texte en *Toledot Adam ve-Ḥawwah*. Laissé en hébreu. |
 | גַּן | *gan* | Jardin | De *ganan* (גָּנַן) — ==protéger, entourer==. Un espace ==clos et gardé==, non « la nature » : il a des bords, on peut en être chassé. Planté par **YHWH** **ʾElohim**, et confié à l'**ʾadam** pour qu'il le ==serve== et le ==garde== — deux verbes du service sacerdotal. Non *paradeisos*, le parc royal perse dont le grec a fait un séjour d'après la mort. |
 | זֶרַע | *zeraʿ* | semence | Ce qui contient de quoi se continuer. Dit ==à la fois la graine et la descendance==, sans que l'hébreu sépare les deux — et c'est ce qui rend la promesse à Avraham lisible : le mot qui nomme le grain nomme la lignée. |
 | תּוֹלְדוֹת | *toledot* | engendrements | De *yalad* (יָלַד) — enfanter. ==La formule qui structure tout *Bereshit*== : non une liste de noms mais ==ce qui est sorti de==. S'applique aussi aux Cieux et à la Terre (*Genèse* 2:4), ce qui interdit d'y voir une simple généalogie. |
-| עֶרֶב | *ʿerev* | soir | De *arav* (עָרַב) — ==se mêler== : le moment où les contours cessent d'être distincts. Non une position du soleil, ==une phase de la distinction== — ce qui est cohérent avec une Lumière posée trois jours avant les luminaires. |
+| עֶרֶב | *ʿereḇ* | soir | De *arav* (עָרַב) — ==se mêler== : le moment où les contours cessent d'être distincts. Non une position du soleil, ==une phase de la distinction== — ce qui est cohérent avec une Lumière posée trois jours avant les luminaires. |
 | בֹּקֶר | *boqer* | matin | De *baqar* (בָּקַר) — ==examiner, discerner== : le moment où les choses redeviennent discernables. Apparié à *erev* dans la formule du §2.4, et les deux nomment ==le rythme de la distinction==, non le lever et le coucher. |
 | חֵן | *ḥen* | faveur | De *ḥanan* (חָנַן) — ==se pencher vers==. Dit ==une seule chose== : l'initiative appartient à celui qui donne. Il ne dit ==rien== du mérite de celui qui reçoit — ni qu'il en avait, ni qu'il n'en avait pas. « Faveur imméritée » importe donc une catégorie que l'hébreu n'emploie pas ici (§4.7). |
-| תֵּבָה | *tevah* | arche | ==Non un navire== : le mot ne désigne aucune embarcation ailleurs, et il n'y a ni gouvernail, ni voile, ni proue. Une caisse qui flotte. Le corpus ne l'emploie qu'ici et pour le coffret de Moshe sur le Nil — ==deux fois, deux sauvetages par les eaux==. |
+| תֵּבָה | *teḇah* | arche | ==Non un navire== : le mot ne désigne aucune embarcation ailleurs, et il n'y a ni gouvernail, ni voile, ni proue. Une caisse qui flotte. Le corpus ne l'emploie qu'ici et pour le coffret de Moshe sur le Nil — ==deux fois, deux sauvetages par les eaux==. |
 
 ### 3.3 Créatures et catégories vivantes
 
@@ -2870,12 +2932,12 @@ Ce glossaire est **immuable**. Chaque terme hébreu a sa traduction française f
 | כָּנָף | *kanaf* | aile | Ce qui permet d'habiter le domaine aérien. |
 | בְּהֵמָה | *behemah* | grands quadrupèdes | Les animaux de l'espace proche de l'homme — domestiques et domesticables. |
 | רֶמֶשׂ | *remes* | rampants | De *ramas* — se mouvoir au ras du sol. |
-| חַיָּה | *ḥayah* | bêtes sauvages | La vitalité brute, la force animale non domestiquée. |
-| נְפִלִים | *nefilim* | **Nefilim** | Intraduisible. De *napal* (נָפַל) — tomber. Ceux qui sont tombés, ceux qui font tomber, ou les êtres de la chute : ==l'ambiguïté est délibérément maintenue==, le texte ne tranche pas. Jamais « géants » — la Septante a lu *gigantes* et l'imagerie a suivi, mais le mot ne dit rien de la taille. Ce sont des êtres ==sans identité fonctionnelle== : ni gardiens des Cieux ni serviteurs de la Terre, un poids déplacé entre les domaines que le franchissement de *Genèse* 6:1-4 a produit. Leur écho traverse le corpus — les **gibborim** du même verset, les ==Refaim== de *Bereshit* 14, ==Nimrod== « inauguration du **gibbor** » en *Genèse* 10:8, et tout le *Sefar Gibbaraya*. Premier emploi *Genèse* 6:4. Laissé en hébreu. |
+| חַיָּה | *ḥayyah* | bêtes sauvages | La vitalité brute, la force animale non domestiquée. |
+| נְפִלִים | *nefilim* | **Nefilim** | Intraduisible. De *napal* (נָפַל) — tomber. Ceux qui sont tombés, ceux qui font tomber, ou les êtres de la chute : ==l'ambiguïté est délibérément maintenue==, le texte ne tranche pas. Jamais « géants » — la Septante a lu *gigantes* et l'imagerie a suivi, mais le mot ne dit rien de la taille. Ce sont des êtres ==sans identité fonctionnelle== : ni gardiens des Cieux ni serviteurs de la Terre, un poids déplacé entre les domaines que le franchissement de *Genèse* 6:1-4 a produit. Leur écho traverse le corpus — les **gibborim** du même verset, les **refaʾim** de *Bereshit* 14, ==Nimrod== « inauguration du **gibbor** » en *Genèse* 10:8, et tout le *Sefar Gibbaraya*. Premier emploi *Genèse* 6:4. Laissé en hébreu. |
 | גִּבֹּר | *gibbor* | **gibbor** | Intraduisible. De *gabar* (גָּבַר) — l'emporter, prévaloir. Celui dont la force brute fait le poids dans l'ordre des hommes. Non « héros » (l'excellence grecque) ni « vaillant » (vertu morale) : le **gibbor** ne pèse ni par la sagesse ni par la fidélité, seulement par sa capacité de contrainte. Pluriel **gibborim** ; le corpus écrit aussi *gibor*. Équivalent araméen **gibbarayaʾ**, titre du livre n° 37. *Genèse* 6:4 les nomme *anshei ha-shem* — « les hommes du **Shem** » : leur renom est un **Shem** de démesure, non d'ordre, et c'est ce que le *Sefar Gibbaraya* retourne en plaçant ==Gilgamesh== parmi eux. Premier emploi *Genèse* 6:4. Laissé en hébreu. |
 | זָכָר | *zakhar* | mâle | Terme ==fonctionnel et biologique==, non social. Employé pour les animaux comme pour l'humain, et c'est le point : *Genèse* 1:27 ne décrit pas des rôles mais ==une capacité d'engendrer==. Distinct d'**ʾish**, qui dit la relation. |
-| נְקֵבָה | *neqevah* | femelle | De *naqav* (נָקַב) — ==percer==. Terme fonctionnel apparié à *zakhar*, et employé de même pour les bêtes. Distinct d'**ʾishah** comme *zakhar* l'est d'**ʾish** : ==le couple biologique n'est pas le couple relationnel==. |
-| מְאֹרֹת | *meorot* | luminaires | De *or* (אוֹר), la Lumière du premier jour — ==mais ce ne sont pas la même chose==. Le verset 3 inaugure l'Ordre ; les *meorot* sont ==les instruments par lesquels il se mesure==. Délibérément non nommés « soleil » et « lune », qui sont des noms de divinités chez les voisins (§4.3). |
+| נְקֵבָה | *neqeḇah* | femelle | De *naqav* (נָקַב) — ==percer==. Terme fonctionnel apparié à *zakhar*, et employé de même pour les bêtes. Distinct d'**ʾishshah** comme *zakhar* l'est d'**ʾish** : ==le couple biologique n'est pas le couple relationnel==. |
+| מְאֹרֹת | *meʾorot* | luminaires | De *or* (אוֹר), la Lumière du premier jour — ==mais ce ne sont pas la même chose==. Le verset 3 inaugure l'Ordre ; les *meorot* sont ==les instruments par lesquels il se mesure==. Délibérément non nommés « soleil » et « lune », qui sont des noms de divinités chez les voisins (§4.3). |
 
 ### 3.4 Les formes verbales hébraïques (*binyanim*)
 

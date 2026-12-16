@@ -89,8 +89,8 @@ ligne qui avait été coupée a été ==remise debout==.
 Il faut lire les deux passages ensemble, parce que le corpus les a écrits avec
 ==le même verbe et le même objet==.
 
-Dans le Jardin, la sentence tombe sur le *naḥash* : *weʾeivah* ==ʾashit==
-(אָשִׁית) — « et une inimitié, je poserai » — entre toi et l'**ʾishah**, entre
+Dans le Jardin, la sentence tombe sur le *naḥash* : *we-ʾeiḇah* ==ʾashit==
+(אָשִׁית) — « et une inimitié, je poserai » — entre toi et l'**ʾishshah**, entre
 ta semence et sa semence.
 
 À la fin du chapitre suivant, hors du Jardin, le même mot revient dans une
@@ -106,7 +106,7 @@ Trois des huit emplois de la *Genèse* font la même chose, et c'est un geste,
 non un déplacement.
 
 Un vieillard dont les yeux ne voient presque plus tend les bras vers ses deux
-petits-fils et ==couche== sa droite sur la tête du cadet — *vayashet*
+petits-fils et ==couche== sa droite sur la tête du cadet — *wa-yashet*
 (וַיָּשֶׁת) —, les mains croisées. Le père des enfants voit le geste et
 veut redresser la main ; il n'y arrive pas. La main posée a ==déjà institué==
 quelque chose.
@@ -134,7 +134,7 @@ La fiche de [[Shet]] porte le **Shem** ; celle-ci porte le verbe dont il sort.
 
 ## Formes
 
-shat · ʾashit · yashit · vayashet · shatam · vishitehu
+shat · ʾashit · yashit · wa-yashet · shatam · wi-shitehu
 
 ## Source
 

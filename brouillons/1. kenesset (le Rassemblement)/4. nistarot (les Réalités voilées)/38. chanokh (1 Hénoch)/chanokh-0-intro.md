@@ -5,20 +5,20 @@
 
 ---
 
-Titre & **Shem** — *Ḥanokh* (חֲנוֹךְ) : de *ḥanakh* (חָנַךְ), ==inaugurer, mettre en service==. Le **Shem** dit le passage de l'achevé au servant — l'instant où une chose bâtie commence à faire ce pour quoi elle a été bâtie. La fiche de [[Ḥanokh-qui-marche-avec-Elohim]] en porte le détail, et une seconde lecture que le corpus tire du même mot : ==le dédicacé, l'initié== — celui qu'on a ouvert à ce qu'il ne verrait pas seul.
-*Régime d'auteur* — Restitution (récit sous le **Shem** de [[Ḥanokh-qui-marche-avec-Elohim]] — *voir plus bas*).
+Titre & **Shem** — *Ḥanokh* (חֲנוֹךְ) : de *ḥanakh* (חָנַךְ), ==inaugurer, mettre en service==. Le **Shem** dit le passage de l'achevé au servant — l'instant où une chose bâtie commence à faire ce pour quoi elle a été bâtie. La fiche de [[Ḥanokh-qui-marche-avec-ʾElohim]] en porte le détail, et une seconde lecture que le corpus tire du même mot : ==le dédicacé, l'initié== — celui qu'on a ouvert à ce qu'il ne verrait pas seul.
+*Régime d'auteur* — Restitution (récit sous le **Shem** de [[Ḥanokh-qui-marche-avec-ʾElohim]] — *voir plus bas*).
 *Thème* — Que vit celui que **ʾElohim** prit, et qui ne mourut pas ?
 *Date d'émergence* — les jours d'avant le **mabbul**, à la septième génération depuis l'**ʾAdam** : ce que *Bereshit* 5 contracte en six versets.
-*Date de transmission* — courante au Second Temple, et pas marginalement : Qumrân en garde plusieurs copies, *Yovelim* la connaît, l'*Igeret Yehudah* la cite comme **davar**.
+*Date de transmission* — courante au Second Temple, et pas marginalement : Qumrân en garde plusieurs copies, *Yovelim* la connaît, l'*Igeret Yehudah* la cite comme **daḇar**.
 *Date de consignation* — araméen, IIIᵉ–Iᵉʳ siècle avant l'ère, par couches — le *Livre des Veilleurs* étant la plus ancienne.
 
 ---
 
 ## Contexte historique
 
-*Ce livre est le deuxième des Nistarot dans l'ONT* — n° 38 du corpus, mode de la ==traversée architecturale==. Il précède le *Ḥazon Avraham* parce que l'ordre des Nistarot suit la ==chronologie du visionnaire== et non celle du scribe : [[Ḥanokh-qui-marche-avec-Elohim]] est de la septième génération, [[ʾAvraham]] des jours patriarcaux.
+*Ce livre est le deuxième des Nistarot dans l'ONT* — n° 38 du corpus, mode de la ==traversée architecturale==. Il précède le *Ḥazon Avraham* parce que l'ordre des Nistarot suit la ==chronologie du visionnaire== et non celle du scribe : [[Ḥanokh-qui-marche-avec-ʾElohim]] est de la septième génération, [[ʾAḇraham]] des jours patriarcaux.
 
-*Il nous arrive par deux traductions.* Composé en ==araméen==, traduit en grec, puis du grec en ==guèze== entre le IVᵉ et le VIᵉ siècle. Seul le guèze survit entier, et les manuscrits que nous tenons datent du XVᵉ au XVIIIᵉ siècle. La chaîne est donc à trois maillons et dix-huit siècles séparent le **davar** araméen de nos copies.
+*Il nous arrive par deux traductions.* Composé en ==araméen==, traduit en grec, puis du grec en ==guèze== entre le IVᵉ et le VIᵉ siècle. Seul le guèze survit entier, et les manuscrits que nous tenons datent du XVᵉ au XVIIIᵉ siècle. La chaîne est donc à trois maillons et dix-huit siècles séparent le **daḇar** araméen de nos copies.
 
 *Et l'araméen est revenu.* En 1947, les grottes 1 et 4 de Qumrân ont rendu des fragments — publiés en 1976. Ils ne couvrent pas tout, loin de là, mais partout où ils parlent, ==c'est eux qui priment==. Ce n'est pas une préférence d'érudit : c'est le critère d'inclusion du projet. Le guèze est la traduction d'une traduction, et l'ONT n'entre dans un texte que par la langue où il pense.
 
@@ -26,7 +26,7 @@ Titre & **Shem** — *Ḥanokh* (חֲנוֹךְ) : de *ḥanakh* (חָנַךְ),
 
 ## Régime d'auteur
 
-*Restitution* (§4.15). Le livre parle sous le **Shem** de [[Ḥanokh-qui-marche-avec-Elohim]], et il n'est évidemment pas de sa main — il voit des choses que sept générations n'auraient pas su écrire.
+*Restitution* (§4.15). Le livre parle sous le **Shem** de [[Ḥanokh-qui-marche-avec-ʾElohim]], et il n'est évidemment pas de sa main — il voit des choses que sept générations n'auraient pas su écrire.
 
 Ce que ce régime déclare est précis : ==cette vision appartient à celui qui a traversé sans mourir==. Le §4.15 le pose — le nom marque la provenance et l'autorité d'une vérité, non le scribe physique. Et le choix n'a rien d'arbitraire : de tout le corpus hébreu, un seul homme est dit avoir cheminé avec **ʾElohim** au point que **ʾElohim** le prit, et que la formule de mort ne lui fut jamais appliquée. Écrire sous son **Shem**, c'est dire que ce qu'on transmet relève du ==savoir de celui-là==, le seul témoin de l'ère d'avant le **mabbul** à n'avoir pas eu à revenir.
 
@@ -50,7 +50,7 @@ L'ONT ne traduit pas : ==**ʿirin** est intraduisible==, et il l'est déjà dans
 
 *Il est cité avant d'être écrit, et c'est rare.* Trois livres déjà verrouillés ou en cours s'appuient sur lui :
 
-- le *Sefar Gibbaraya* (n° 37) ==présuppose son récit== : les **ʿirin**, [[Shemiḥazah]], [[ʿAzazel]], les **gibbarayaʾ** nés du franchissement des domaines, et [[Ḥanokh-qui-marche-avec-Elohim]] scribe et médiateur à qui l'on vient demander un verdict ;
+- le *Sefar Gibbaraya* (n° 37) ==présuppose son récit== : les **ʿirin**, [[Shemiḥazah]], [[ʿAzaʾzel]], les **gibbarayaʾ** nés du franchissement des domaines, et [[Ḥanokh-qui-marche-avec-ʾElohim]] scribe et médiateur à qui l'on vient demander un verdict ;
 - le *Ḥazon Avraham* (n° 39) partage son mode et son vocabulaire — la montée, les étendues, le tableau de l'histoire vue depuis le haut ;
 - *Genèse* 6:1-4 (verrouillé) est ce qu'il déploie : quatre versets sur les fils des **ʾelohim**, les **Nefilim** et les **gibborim**, que la Torah pose sans expliquer.
 
@@ -60,7 +60,7 @@ L'ONT ne traduit pas : ==**ʿirin** est intraduisible==, et il l'est déjà dans
 
 *Et ils sont directs, ce qui n'est pas fréquent.* L'*Igeret Yehudah* (n° 69) parle des **malʾakhim** *« qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure »* — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Quelques versets plus loin, elle ==cite nommément Ḥanokh== et sa prophétie.
 
-Il faut lire ce que ça produit dans le bon sens, et le vault le formule ainsi : la *Berit Hadashah* ==ne projette rien — elle corrobore==. Une lettre du corpus cite comme **davar** prophétique un texte de ce courant, et son auteur suppose que ses lecteurs le connaissent.
+Il faut lire ce que ça produit dans le bon sens, et le vault le formule ainsi : la *Berit Hadashah* ==ne projette rien — elle corrobore==. Une lettre du corpus cite comme **daḇar** prophétique un texte de ce courant, et son auteur suppose que ses lecteurs le connaissent.
 
 ## Comment lire ce livre
 

@@ -10,7 +10,7 @@ Le *h* initial est un ==he== : un simple souffle, celui qu'on fait en disant « 
 
 Voilà ce qu'il faut savoir avant tout le reste, et le français n'a rien qui y ressemble.
 
-Pour dire *le chemin est long*, cette langue pose les deux mots côte à côte et s'arrête. *Long, le chemin.* Pas de verbe. Pour dire *Noaḥ est **tsadiq***, elle écrit *tsadiq Noaḥ*, et c'est fini. La copule — ce petit *est* que le français glisse partout pour relier un sujet à ce qu'il est — ==n'existe pas==.
+Pour dire *le chemin est long*, cette langue pose les deux mots côte à côte et s'arrête. *Long, le chemin.* Pas de verbe. Pour dire *Noaḥ est **tsaddiq***, elle écrit *tsaddiq Noaḥ*, et c'est fini. La copule — ce petit *est* que le français glisse partout pour relier un sujet à ce qu'il est — ==n'existe pas==.
 
 Alors demande-toi ce que fait le verbe *hayah* quand il paraît quand même.
 
@@ -20,7 +20,7 @@ Il ne dit pas qu'une chose *est*. Il dit qu'elle ==le devient==, ou qu'elle ==l'
 
 La construction la plus fréquente le montre sans discussion : *hayah* suivi de la particule *le-*.
 
-En *Genèse* 2:7, quand le souffle entre dans les narines, le texte ne dit pas que l'**ʾAdam** ==est== un **Nefesh** vivant. Il dit *wayehi le-nefesh ḥayah* — ==il le devint==. Il y a un avant et un après, et le verbe est la charnière entre les deux.
+En *Genèse* 2:7, quand le souffle entre dans les narines, le texte ne dit pas que l'**ʾAdam** ==est== un **Nefesh** vivant. Il dit *wa-yehi le-nefesh ḥayyah* — ==il le devint==. Il y a un avant et un après, et le verbe est la charnière entre les deux.
 
 Même chose en *Genèse* 2:24 : deux ne ==sont== pas un seul **basar**, ils *hayah le* — ils ==le deviennent==. L'unité n'est pas un fait constaté, c'est ==quelque chose qui arrive==.
 
@@ -28,11 +28,11 @@ Garde cette construction en tête : partout où tu la rencontres, le français d
 
 ## Vayehi — la charnière du récit
 
-Une seule forme de ce verbe paraît ==sept cent quatre-vingt-deux fois== dans le corpus hébreu : *wayehi*, « et il advint ».
+Une seule forme de ce verbe paraît ==sept cent quatre-vingt-deux fois== dans le corpus hébreu : *wa-yehi*, « et il advint ».
 
 Ce n'est pas un mot de contenu, c'est ==un mot d'articulation==. Il ouvre une scène, il marque qu'on passe d'un état de choses à un autre, il pose le pied du récit sur la marche suivante. Quand un narrateur veut dire *voici ce qui arriva alors*, il écrit ce mot-là.
 
-Deux emplois de *Bereshit* 1 valent d'être tenus ensemble. Le premier est la formule d'accomplissement, *wayehi khen* (§2.4) : ce qui a été formulé ==advient et demeure==. Le second est le rythme des jours — *wayehi ʿerev wayehi voqer*. Dans les deux cas, le même verbe dit que ==quelque chose a basculé==, jamais que quelque chose existait déjà.
+Deux emplois de *Bereshit* 1 valent d'être tenus ensemble. Le premier est la formule d'accomplissement, *wa-yehi-khen* (§2.4) : ce qui a été formulé ==advient et demeure==. Le second est le rythme des jours — *wa-yehi ʿereḇ wa-yehi ḇoqer*. Dans les deux cas, le même verbe dit que ==quelque chose a basculé==, jamais que quelque chose existait déjà.
 
 Et la formule la plus courte du corpus est de la même famille : *yehi ʾor*. On la traduit « que la lumière soit », et le français y met une existence. L'hébreu y met ==un avènement== : qu'elle advienne.
 
@@ -48,7 +48,7 @@ Les 135 emplois de *Genèse* 1-19, relevés sur le témoin. Les formes et les co
 
 ## Formes
 
-wayehi · wayehi khen · wayehi ʾor · yehi · wehaʾaretz haytah · biheyotam bassadeh · ger yihyeh · hayo yihyeh · wehyeh berakha · wayehi boneh · wehayah khatsadiq karashaʿ · wayehi hashemesh baʾah waʿallatah · bali heyoti edna · ḥehel lihyot gibor
+wa-yehi · wa-yehi-khen · wa-yehi ʾor · yehi · we-ha-ʾaretz haytah · bi-heyotam ba-sadeh · ger yihyeh · hayo yihyeh · we-hyeh berakhah · wa-yehi boneh · we-hayah kha-tsaddiq ka-rashaʿ · wa-yehi ha-shemesh baʾah wa-ʿalatah · ʾaḥarei ḇeloti hayetah-li ʿednah · heḥel li-hyot gibbor
 
 ## Source
 

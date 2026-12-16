@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*Ḥa-tsar-ma-VET* — quatre syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*Ḥa-tsar-ma-WET* — quatre syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
 
@@ -24,7 +24,7 @@ On relèvera seulement ceci : dans une liste de treize noms qui disent la mesure
 
 ## Voir aussi
 
-Sa maison : [[Yoqtan]] son père, [[ʿEver]] son grand-père ; ses douze frères peuplent la péninsule arabique.
+Sa maison : [[Yoqtan]] son père, [[ʿEḇer]] son grand-père ; ses douze frères peuplent la péninsule arabique.
 
 ## Source
 

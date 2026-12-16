@@ -127,7 +127,7 @@ que ce verbe veut dire. *Bereshit* 4 s'ouvre sur lui :
 
     וְהָאָדָם יָדַע אֶת חַוָּה אִשְׁתּוֹ
 
-*Et **ha-ʾAdam** connut [[Ḥawwah]] son **ʾishah**.* Ce n'est pas une pudeur de
+*Et **ha-ʾAdam** connut [[Ḥawwah]] son **ʾishshah**.* Ce n'est pas une pudeur de
 traducteur. ==C'est le mot juste==, et c'est pourquoi il est employé : *yadaʿ*
 dit ==l'entrée dans l'intériorité==, celle où la distance de l'observation a
 cessé d'exister.
@@ -159,27 +159,27 @@ la même chose==. Un homme qui a l'une a l'autre ; mais quand il cartographie, c
 n'est pas par elles deux qu'il cartographie. ==Inséparables en possession,
 distinctes en opération.==
 
-### Le **lev** n'est pas le siège du sentiment
+### Le **leḇ** n'est pas le siège du sentiment
 
 Il faut poser cela ici, parce que sans lui la suite se lit de travers.
 
-Le **lev** (לֵב) — ==595 emplois==, plus ==252== pour **levav** — n'est pas le
+Le **leḇ** (לֵב) — ==595 emplois==, plus ==252== pour **leḇaḇ** — n'est pas le
 cœur du français. Le français en a fait le lieu du ressenti ; l'hébreu en fait
-==le lieu où l'on décide==. C'est dans son **lev** qu'un homme se dit une chose
-à lui-même, qu'il arrête un dessein, qu'il se raidit. Le **lev** de Pharaon ne
+==le lieu où l'on décide==. C'est dans son **leḇ** qu'un homme se dit une chose
+à lui-même, qu'il arrête un dessein, qu'il se raidit. Le **leḇ** de Pharaon ne
 s'attendrit pas : ==il cesse de pouvoir changer d'avis==.
 
 Le sentiment, lui, est ==plus bas==. Quand Yosef revoit ses frères, le
-corpus ne dit pas que son **lev** se serre — il dit que ses *raḥamim*, ==les
+corpus ne dit pas que son **leḇ** se serre — il dit que ses *raḥamim*, ==les
 entrailles==, se sont échauffés, et il sort de la salle pour pleurer.
 
-Donc quand un texte dit que quelque chose s'inscrit sur le **lev**, il ne parle
+Donc quand un texte dit que quelque chose s'inscrit sur le **leḇ**, il ne parle
 pas d'émotion. Il parle de ==la couche où les décisions se prennent==, c'est-à-
 dire de ce qu'un être est avant d'agir.
 
 ==La sixième ḥuqqah l'avait déjà posé==, et il faut le dire plutôt que de le
 redire comme si c'était neuf : elle y montre un homme dont le mouvement ==ne
-revient pas vers lui== mais va vers le **lev** d'un autre, et elle y lit ce que
+revient pas vers lui== mais va vers le **leḇ** d'un autre, et elle y lit ce que
 le français perd. On redit ici le peu qu'il faut pour que celle-ci se tienne
 seule ; ==le reste est là-bas==, avec la chose prise comme une main se referme.
 
@@ -197,8 +197,8 @@ Le corpus répond par un mot qu'il emploie ==sept fois==, et jamais à la légè
 
 La **tardemah** (*tardemah* / תַּרְדֵּמָה) — ==ce qui tombe sur quelqu'un==, et dont on ne décide pas.
 Regarde les deux premières : dans l'une, **YHWH** **ʾElohim** fait tomber la
-*tardemah* sur l'**ʾAdam** et ==l'**ʾishah** est édifiée pendant qu'il dort== ;
-dans l'autre, elle tombe sur [[ʾAvram]] et ==la **berith** des morceaux se passe
+*tardemah* sur l'**ʾAdam** et ==l'**ʾishshah** est édifiée pendant qu'il dort== ;
+dans l'autre, elle tombe sur [[ʾAḇram]] et ==la **berith** des morceaux se passe
 sans lui== — il ne marche pas entre les moitiés, il regarde après coup.
 
 ==Le point commun n'est pas le sommeil. C'est que l'acte constitutif a lieu
@@ -215,22 +215,22 @@ elle appartient au joint faible== — on la pose parce qu'elle éclaire, non par
 qu'un verset la porte.
 
 > On ne sort pas d'une formation en ayant mieux compris. On en sort quand le
-> **lev** porte l'empreinte — et l'empreinte ne se pose pas soi-même.
+> **leḇ** porte l'empreinte — et l'empreinte ne se pose pas soi-même.
 
 ### On reconnaît, on ne découvre pas
 
 D'où la question suivante : à quoi voit-on que c'est fait ?
 
 Pas à une compréhension plus claire. ==À une reconnaissance== — et le corpus a
-un mot pour cela, employé ==quarante-neuf fois== : **nakar** (*nakar* / נָכַר).
+un mot pour cela, employé ==quarante-neuf fois== : **nakhar** (*nakhar* / נָכַר).
 
 La scène est dans *Bereshit* 42, et elle porte ==les deux sens dans un seul
 verset== :
 
     וַיַּרְא יוֹסֵף אֶת אֶחָיו וַיַּכִּרֵם וַיִּתְנַכֵּר אֲלֵיהֶם
 
-Yosef voit ses frères. Il les *hikir* — il les reconnaît. Et aussitôt il se
-*vayitnaker* : ==la même racine retournée sur soi==, « il se rendit
+Yosef voit ses frères. Il les *hikkir* — il les reconnaît. Et aussitôt il se
+*wa-yitnakker* : ==la même racine retournée sur soi==, « il se rendit
 méconnaissable ». Puis le verset suivant referme la boucle : *il les reconnut,
 et eux ne le reconnurent pas.*
 
@@ -242,12 +242,12 @@ qu'une chose du dehors y réponde==.
 C'est là toute la différence avec la **binah** :
 
     comprendre    va du dehors vers le dedans    « je saisis maintenant »
-    nakar         va du dedans vers le dehors    « c'est cela »
+    nakhar         va du dedans vers le dehors    « c'est cela »
 
-Et le témoin ajoute un détail qui vaut d'être vu : *nakar* paraît presque
+Et le témoin ajoute un détail qui vaut d'être vu : *nakhar* paraît presque
 toujours ==au hiphil==, la forme causative. On ne reconnaît pas passivement —
-==on fait la reconnaissance==. [[Yaʿaqov]] devant la tunique de son fils,
-Yehudah devant son propre sceau — *hakker na*, ==« reconnais donc »==, et ce
+==on fait la reconnaissance==. [[Yaʿaqoḇ]] devant la tunique de son fils,
+Yehudah devant son propre sceau — *hakker naʾ*, ==« reconnais donc »==, et ce
 qui suit n'est jamais une information : c'est un homme rattrapé par ce qu'il
 portait déjà.
 
@@ -267,7 +267,7 @@ Donc la trajectoire n'est pas celle qu'on imagine. Ce n'est pas un homme qui
 cherche, trouve, et se met en route. C'est ==une connaissance qui précède== et
 un homme qui, beaucoup plus tard, ==reconnaît== ce qui le tenait déjà.
 
-C'est pourquoi le **naviʾ** n'est pas recruté mais **laqaḥ** — saisi. Et c'est
+C'est pourquoi le **naḇiʾ** n'est pas recruté mais **laqaḥ** — saisi. Et c'est
 pourquoi *Yirmeyahu* peut répondre ==« je ne sais pas parler »== sans que cela
 défasse rien : il n'a pas encore la **daʿat** de sa parole, et ce n'est pas lui
 qui doit se la donner.
@@ -278,7 +278,7 @@ qui doit se la donner.
 
     נָתַתִּי אֶת תּוֹרָתִי בְּקִרְבָּם וְעַל לִבָּם אֶכְתֲּבֶנָּה
 
-*J'ai donné ma *Torah* en leur dedans, et sur leur **lev** ==je l'écrirai==.*
+*J'ai donné ma *Torah* en leur dedans, et sur leur **leḇ** ==je l'écrirai==.*
 
 Et il faut regarder le verbe, parce qu'il n'est pas celui qu'on attend. Ce n'est
 pas *ḥaqaq*, graver. ==C'est *katav*, écrire.==
@@ -290,19 +290,19 @@ verset : *le mikhtav — l'écrit d'**ʾElohim** — était* ==charut== *sur les
 tables*, ==un écrit qui est gravé==.
 
 Ce qui sépare donc *Yirmeyahu* 31:33 des tables n'est pas le verbe : ==c'est le
-support==. Même main, même acte d'écrire, et la pierre d'un côté, ==le **lev**
+support==. Même main, même acte d'écrire, et la pierre d'un côté, ==le **leḇ**
 de l'autre==.
 
 Et c'est plus fort ainsi. Si le verbe changeait, on pourrait croire à deux
 opérations différentes. Il ne change pas : ==l'opération est la même, et ce qui
 est promis est un changement de matière==. Le verset n'annonce pas une seconde
-entaille — il annonce ==que le **lev** cesse d'être de la pierre==.
+entaille — il annonce ==que le **leḇ** cesse d'être de la pierre==.
 
-### Le **lev** ne se certifie pas lui-même
+### Le **leḇ** ne se certifie pas lui-même
 
 Reste le danger, et il faut le nommer parce qu'il est réel.
 
-Un **lev** très avancé en **binah** peut produire ==la sensation== d'une
+Un **leḇ** très avancé en **binah** peut produire ==la sensation== d'une
 reconnaissance qui n'en est pas une. Il a cartographié si finement qu'il croit
 habiter. ==Et de l'intérieur, les deux ne se distinguent pas.==
 
@@ -316,11 +316,11 @@ trois==. Le témoin emploie *ed* ==soixante-dix fois==, et *edut*, le témoignag
 ==cinquante-neuf==.
 
 Et ces deux mots-là disent plus qu'une procédure. *Edut* est ==aussi le nom des
-tables== : *luḥot ha-edut*, les tables du témoignage. ==La même racine nomme
+tables== : *luḥot ha-ʿedut*, les tables du témoignage. ==La même racine nomme
 l'acte de témoigner et la pierre où la chose est inscrite== — parce que
 témoigner, dans ce monde, c'est ==confirmer qu'une inscription est réelle==.
 
-Un dernier geste le montre. Quand [[Mosheh]] établit [[Yehoshua]], le texte dit
+Un dernier geste le montre. Quand [[Mosheh]] établit [[Yehoshuaʿ]], le texte dit
 d'abord ce que celui-ci ==porte déjà== :
 
     אִישׁ אֲשֶׁר רוּחַ בּוֹ
@@ -334,18 +334,18 @@ déjà. Il ==engage celui qui le fait== — il met son propre poids sur la réal
 de ce que l'autre porte. C'est pourquoi on ne pose pas les mains légèrement.
 
 ==La cinquième ḥuqqah arrive au même énoncé par l'autre bout==, et aucune des
-deux ne le savait. Elle parle du **naviʾ**, non du **lev**, et elle conclut :
+deux ne le savait. Elle parle du **naḇiʾ**, non du **leḇ**, et elle conclut :
 *l'être est invariant, les actes sont contrôlables*. C'est mot pour mot ce qui
 précède — ==ce qu'on est ne s'atteste pas soi-même, ce qu'on fait se vérifie==.
-Deux entrées, un seul énoncé ; qu'il se retrouve depuis le **naviʾ** et depuis le
-**lev** est ce qui lui donne son poids.
+Deux entrées, un seul énoncé ; qu'il se retrouve depuis le **naḇiʾ** et depuis le
+**leḇ** est ce qui lui donne son poids.
 
 ==Et la dixième y ajoute ce qui manque ici.== Elle montre que celui qui se met en
 hauteur ==cesse de voir== : *tissateru*, dans *Tsefanyah* 2:3, vient de *satar*
 — la racine du **seter**, l'endroit d'où l'on n'est pas vu, et du **nistar**, ce
 qui se dérobe de soi-même. ==Le vocabulaire même de l'**ʿolam**.== Donc un
 regard tourné vers soi ne perd pas seulement son crédit : ==il perd son
-champ==. Le **lev** qui se certifie lui-même ne se trompe pas par orgueil, il se
+champ==. Le **leḇ** qui se certifie lui-même ne se trompe pas par orgueil, il se
 trompe ==parce qu'il s'est placé là où l'on ne voit plus==.
 
 ## Le joint faible
@@ -377,7 +377,7 @@ les entendre.
   on connaît l'intérieur […] savoir, c'est les règles, la surface ; connaître,
   c'est comprendre la structure et l'intériorité »*. La distinction
   **binah** / **daʿat**, l'articulation à la **ḥuqqah**, la *tardemah* comme
-  condition, le *nakar* et l'antériorité de la **daʿat** de **YHWH** sont
+  condition, le *nakhar* et l'antériorité de la **daʿat** de **YHWH** sont
   également de la matière. ==La mise en forme, l'ordre des raisons, les mesures
   et le balisage sont du vault.==*
 
@@ -385,7 +385,7 @@ les entendre.
   que reprises.== Elle range *Daniel* 8:18 parmi les *tardemah* : ==le nom n'y
   est pas==, c'est le verbe *radam*, et *tardemah* ne paraît jamais dans
   *Daniel*. Elle fait de la **daʿat** ==la sixième== des capacités de
-  *Yeshayahu* 11:2 : elle est ==la cinquième==, et la sixième est **yirat YHWH**.
+  *Yeshayahu* 11:2 : elle est ==la cinquième==, et la sixième est **yirʾat YHWH**.
   Elle lit *Yirmeyahu* 31:33 comme une gravure répondant à une gravure : ==le
   verset écrit *katav*, écrire==, non *ḥaqaq*.*
 
@@ -412,12 +412,12 @@ les entendre.
   ḥuqqah, mais c'est elle qui l'a fait voir.*
 
 - *==Six termes travaillaient ici sans être déclarés== : *yadaʿ*, *bin*,
-  **nakar**, *ḥaqaq*, **tardemah** et *edut*. ==Deux sont tranchés le
-  20 septembre 2026== — **tardemah** et **nakar** sont intraduisibles, ont leur
+  **nakhar**, *ḥaqaq*, **tardemah** et *edut*. ==Deux sont tranchés le
+  20 septembre 2026== — **tardemah** et **nakhar** sont intraduisibles, ont leur
   puce au §2.5 et leur fiche. Ce qui a emporté la décision n'était pas le sens
   mais ==ce que le témoin fait de chacun== : six des sept **tardemah** portent
   *napal*, tomber, et le septième se verse — ==aucune ne va avec un verbe de
-  faire== ; et la racine de **nakar** donne aussi ==l'étranger==, 81 emplois, si
+  faire== ; et la racine de **nakhar** donne aussi ==l'étranger==, 81 emplois, si
   bien que le français coupe en deux ce que l'hébreu tient d'un geste.
   *Yadaʿ* et *bin* restent là par leurs noms, **daʿat** et **binah**, comme
   *qahal* l'est par le sien. *Ḥaqaq* et *edut* ==ne sont pas tranchés==.*
@@ -435,19 +435,19 @@ les entendre.
 
 ### Ce que la ḥuqqah engage dans le corpus
 
-- *Bereshit* 2:21 (brouillon) — la première *tardemah*, et l'**ʾishah** édifiée
+- *Bereshit* 2:21 (brouillon) — la première *tardemah*, et l'**ʾishshah** édifiée
   pendant qu'il dort.
 - *Bereshit* 4:1 (verrouillé) — *yadaʿ* dans son emploi le plus plein.
 - *Bereshit* 15:12 (verrouillé) — la seconde *tardemah*, et la **berith** qui se
   passe sans celui qu'elle engage.
-- *Bereshit* 42:7-8 (à écrire) — les deux sens de *nakar* dans un verset.
-- *Bemidbar* 19:2 (à écrire) — *zot ḥuqqat ha-Torah*, la **ḥuqqah** qui ne
+- *Bereshit* 42:7-8 (à écrire) — les deux sens de *nakhar* dans un verset.
+- *Bemidbar* 19:2 (à écrire) — *zoʾt ḥuqqat ha-Torah*, la **ḥuqqah** qui ne
   s'explique pas.
 - *Devarim* 19:15 (à écrire) — les *edim*, et pourquoi un seul ne suffit pas.
 - *Yirmeyahu* 1:5 et 31:33 (à écrire) — l'antériorité de la **daʿat**, et
-  l'écriture sur le **lev**.
+  l'écriture sur le **leḇ**.
 - *Yeshayahu* 11:2 (à écrire, locus des six capacités) — **daʿat** appariée à
-  **yirat YHWH**, et ce que l'appariement veut dire.
+  **yirʾat YHWH**, et ce que l'appariement veut dire.
 
 ---
 

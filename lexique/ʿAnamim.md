@@ -18,7 +18,7 @@ Dans un corpus où nommer c'est faire entrer dans l'ordre, ==être nommé une fo
 
 ## Voir aussi
 
-Sa maison : [[Mitsrayim]] son père, [[Ḥam]] son grand-père ; ses frères [[Loudim]], [[Lehabim]], [[Naftuḥim]], [[Patrusim]], [[Kasluḥim]].
+Sa maison : [[Mitsrayim]] son père, [[Ḥam]] son grand-père ; ses frères [[Loudim]], [[Lehaḇim]], [[Naftuḥim]], [[Patrusim]], [[Kasluḥim]].
 
 ## Source
 

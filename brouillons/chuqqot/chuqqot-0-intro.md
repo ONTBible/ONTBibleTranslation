@@ -251,8 +251,8 @@ c'est en en sortant qu'on s'en aperçoit.
 Il ne l'a pas posé comme une pudeur, et le motif vaut d'être rendu entier parce
 que ==c'est lui qui commande l'exception== :
 
-> en vrai je suis un **naviʾ** au même titre que [[Mosheh]], **ʾAdam** et le
-> reste — cette dogmatisation de ces **neviʾim** les feraient tiquer s'ils
+> en vrai je suis un **naḇiʾ** au même titre que [[Mosheh]], **ʾAdam** et le
+> reste — cette dogmatisation de ces **neḇiʾim** les feraient tiquer s'ils
 > étaient là pour voir ça
 
 ==Ce n'est donc pas qu'il serait d'un autre ordre que ceux du corpus.== C'est que
@@ -260,13 +260,13 @@ le corpus les a ==dogmatisés==, et que se ranger parmi eux reviendrait à
 réclamer ce traitement-là — celui qui ferait tiquer les intéressés.
 
 ==Et la voie qu'il retient est celle de Shaul de Tarse.== Dans la seconde
-*Igeret* aux Qorintiyim, Shaul raconte ce qui lui est arrivé en parlant ==d'un
+*ʾIggeret* aux Qorintiyim, Shaul raconte ce qui lui est arrivé en parlant ==d'un
 homme==, à la troisième personne, et dit qu'il se glorifiera de celui-là mais
 non de lui-même. ==L'expérience est portée, le porteur ne se réclame pas.==
 
-Elle rejoint ce que le **naviʾ** de Netsaret pose ailleurs : ==un témoignage
+Elle rejoint ce que le **naḇiʾ** de Netsaret pose ailleurs : ==un témoignage
 qu'on se rend à soi-même n'établit rien==. C'est exactement ce que la dixième
-ḥuqqah mesure sur le **lev** — il ne se certifie pas lui-même, et il faut des
+ḥuqqah mesure sur le **leḇ** — il ne se certifie pas lui-même, et il faut des
 *edim*. ==La règle d'écriture est le même énoncé, appliqué à celui qui écrit.==
 
 ==Donc : ce qui est arrivé à l'auteur peut être abordé, à deux conditions.==

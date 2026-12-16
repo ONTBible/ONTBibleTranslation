@@ -8,7 +8,7 @@ Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de
 
 ## La pierre de tromperie
 
-Vous entrez dans l'atelier d'un fabricant de dieux, à [[Ur Kasdim]]. Contre le mur, un bloc de calcaire qu'on a taillé en forme d'homme assis. Il a un nom, et ce nom dit ce qu'il est : *even merumah* (אֶבֶן מְרוּמָה) — ==la pierre de tromperie==.
+Vous entrez dans l'atelier d'un fabricant de dieux, à [[ʾUr Kasdim]]. Contre le mur, un bloc de calcaire qu'on a taillé en forme d'homme assis. Il a un nom, et ce nom dit ce qu'il est : *even merumah* (אֶבֶן מְרוּמָה) — ==la pierre de tromperie==.
 
 Ce n'est pas nous qui le disons. C'est le nom que le témoin lui donne, et l'hébraïsant qui a établi la traduction anglaise du livre le remonte en note. Le récit n'aura donc jamais à juger cette idole : ==il lui suffit de l'appeler par son nom==.
 
@@ -16,7 +16,7 @@ Ce n'est pas nous qui le disons. C'est le nom que le témoin lui donne, et l'hé
 
 Rien. C'est tout le propos.
 
-[[ʾAvraham]] le trouve ==déjà tombé==, face contre terre, aux pieds d'un dieu de fer. Personne ne l'a renversé. Il est trop lourd pour qu'un enfant le relève seul ; il faut deux hommes, et pendant qu'ils le soulèvent, ==la tête lui reste dans la main==.
+[[ʾAḇraham]] le trouve ==déjà tombé==, face contre terre, aux pieds d'un dieu de fer. Personne ne l'a renversé. Il est trop lourd pour qu'un enfant le relève seul ; il faut deux hommes, et pendant qu'ils le soulèvent, ==la tête lui reste dans la main==.
 
 Alors [[Teraḥ]] demande une hache. Il taille un corps neuf dans une autre pierre, y pose la tête tombée, et broie le reste. Ce qui se tient debout à la fin n'est plus rien de ce qui était là — et porte pourtant le même nom.
 

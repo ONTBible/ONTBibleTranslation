@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*Ḥa-vi-LAH* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*Ḥa-wi-LAH* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
 
@@ -32,7 +32,7 @@ Ce qui compte ici : ==ce qui ornera le sanctuaire est nommé dans la description
 
 Le fleuve qui l'entoure : [[Pishon]].
 
-Dans la table des nations : [[Koush]] et [[Yoqtan]], et les frères [[Sevaʾ]], [[Savtaʾ]], [[Raʿamah]], [[Savtekhaʾ]].
+Dans la table des nations : [[Koush]] et [[Yoqtan]], et les frères [[Seḇaʾ]], [[Saḇtaʾ]], [[Raʿamah]], [[Saḇtekhaʾ]].
 
 ## Source
 

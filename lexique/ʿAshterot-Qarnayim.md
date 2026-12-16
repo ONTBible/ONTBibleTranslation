@@ -20,13 +20,13 @@ C'est le premier lieu frappé par la coalition, et il est en Transjordanie.
 
 Ce que ce **Shem** montre, sans que le corpus le commente, est ==l'état religieux du pays==. Les villes portent les noms des dieux qu'on y sert, et le texte les nomme ==sans polémique== — il ne les corrige pas, il ne les évite pas.
 
-C'est la même sobriété que pour [[Hadoram]] chez [[Yoqtan]] : ==le corpus enregistre le monde tel qu'il est nommé==, et réserve sa polémique aux endroits qui comptent, comme *Bab-ilim* devenu [[Bavel]].
+C'est la même sobriété que pour [[Hadoram]] chez [[Yoqtan]] : ==le corpus enregistre le monde tel qu'il est nommé==, et réserve sa polémique aux endroits qui comptent, comme *Bab-ilim* devenu [[Baḇel]].
 
 ## Voir aussi
 
-Ce qui s'y passe : la défaite des [[Refaim]].
+Ce qui s'y passe : la défaite des **refaʾim**.
 
-Les autres étapes : [[Ham]], [[Shaweh-Qiryatayim]], [[Seir]], [[ʾEl-Paran]].
+Les autres étapes : [[Ham]], [[Shaweh-Qiryatayim]], [[Seʿir]], [[ʾEl-Paʾran]].
 
 ## Source
 

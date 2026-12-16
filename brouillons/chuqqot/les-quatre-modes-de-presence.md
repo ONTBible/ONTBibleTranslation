@@ -70,7 +70,7 @@ façon de paraître ; ici, rien ne paraît.
 Voici le second fait, et il tient tout le reste.
 
 La **Ruaḥ** de **YHWH** ==ne flotte pas à l'état libre==. Elle cherche toujours
-quelque chose sur quoi reposer : un **naviʾ**, une tente, un sol, une montagne.
+quelque chose sur quoi reposer : un **naḇiʾ**, une tente, un sol, une montagne.
 L'hébreu a un mot pour ce support — le **kli** —, et le corpus ne montre jamais
 la **Ruaḥ** opérant sans lui.
 
@@ -117,7 +117,7 @@ dure. Il fallait donc autre chose.
 
 ### Deuxième support : assumé
 
-Le **davar** de **YHWH** est vivant au point qu'il ne pouvait plus s'accomplir
+Le **daḇar** de **YHWH** est vivant au point qu'il ne pouvait plus s'accomplir
 que par ==l'incarnation sans fin== d'un fils de **ha-ʾAdam** : un vrai **basar**,
 un vrai **Nefesh**, une vraie mort, une vraie résurrection.
 
@@ -148,7 +148,7 @@ séparable de sa source.
 
 Alors suis le raisonnement, il est court.
 
-Celui qui portait le **davar** monte. Son corps singulier n'est donc plus sur la
+Celui qui portait le **daḇar** monte. Son corps singulier n'est donc plus sur la
 terre. Or sa **Ruaḥ**, pour opérer, doit avoir un support. Et ==le seul corps
 qui reste est le corps rassemblé==.
 
@@ -175,9 +175,9 @@ qui agirait pour son compte, c'est poser sur un texte ancien une formulation
 forgée ==mille ans plus tard==. Le texte, lui, ne connaît qu'==une seule source
 et deux modes d'action==.
 
-Et le *Shema* le confirme par un seul mot. Il ne dit pas *yaḥid* (*yaḥid* /
+Et le *Shemaʿ* le confirme par un seul mot. Il ne dit pas *yaḥid* (*yaḥid* /
 יָחִיד), qui serait l'unité qui ==exclut== — un et pas deux. Il dit **ʾeḥad**,
-qui est le mot de *basar eḥad* en *Genèse* 2:24, là où deux deviennent une
+qui est le mot de *basar ʾeḥad* en *Genèse* 2:24, là où deux deviennent une
 seul **basar**. C'est ==l'unité qui compose==.
 
 Prends l'image d'un fleuve unique dont les eaux coulent en plusieurs canaux : les
@@ -192,7 +192,7 @@ même que *Deutéronome* 32:11 emploie pour l'aigle au-dessus de ses petits.
 Un geste de couvaison, non de souffle. Sur une matière qui n'est ==pas encore un
 **kli**==, parce qu'aucun **kli** n'est encore possible.
 
-La **Ruaḥ** prépare, le **davar** orchestre, le **kli** reçoit.
+La **Ruaḥ** prépare, le **daḇar** orchestre, le **kli** reçoit.
 
 ## Les conséquences
 
@@ -203,13 +203,13 @@ chaleur qui en irradie : la chaleur n'est pas un second soleil posé à côté d
 premier.
 
 C'est pour cela que le corpus dit *la **ruaḥ** de quelqu'un* comme il dirait son
-poids. La **ruaḥ** d'[[ʾEliyahu]] se transmet. La **ruaḥ** d'un roi se répand sur
+poids. La **ruaḥ** d'[[ʾEliyyahu]] se transmet. La **ruaḥ** d'un roi se répand sur
 sa maison. ==Elle n'est jamais un être à côté.==
 
 ### Le mode a changé une fois dans l'histoire, et une seule
 
 Avant, la **Ruaḥ** ==tombait sur==, elle remplissait, et elle quittait. Elle
-visitait sans demeurer — un juge, un roi, un **naviʾ**, pour le temps d'une
+visitait sans demeurer — un juge, un roi, un **naḇiʾ**, pour le temps d'une
 charge.
 
 Après, ==elle demeure==.
@@ -255,7 +255,7 @@ obligeait. Ce qui est dit ici n'est donc pas qu'il le fallait, mais ==qu'il l'a
 fait==.
 
 ==Et c'est là que la ḥuqqah cesse de tenir toute seule==, ce qu'il faut savoir
-en la lisant. Le **davar** et la **Ruaḥ** sont l'un et l'autre personnels dans
+en la lisant. Le **daḇar** et la **Ruaḥ** sont l'un et l'autre personnels dans
 le corpus — ==ils contristèrent sa **Ruaḥ** de **qodesh**== —, mais
 ==« personnel » entraîne-t-il « mode d'existence incarné distinct » ?== La suite
 ne se déduit pas de ce qui précède. ==Elle se constate.==
@@ -270,18 +270,18 @@ ne se déduit pas de ce qui précède. ==Elle se constate.==
 
 - *==Ce que la strate I doit à une vision, et qui n'est pas dans le corpus.== L'énoncé n'est pas chez l'auteur une déduction : il renvoie à ce qu'il a vu — *« celui que j'ai vu sans voir dans la chambre d'**ʾAdonai** »*. Le texte de cette vision vit dans son archive personnelle, et la présente ḥuqqah ne le cite pas. ==À trancher par l'auteur== : renvoyer, citer, ou laisser entièrement hors du corpus.*
 
-- *==Le **kli** a été déclaré le 8 septembre 2026==, et la ḥuqqah le nomme désormais. Il portait tout l'énoncé sans y paraître une seule fois — les quatre supports, la matière de *Genèse* 1:2 qui n'en est pas encore un, et l'invariant de l'**ʿolam** lui-même. Entrée au §2.5, fiche *lexique/kli.md*, locus définitif réservé aux **kelim** du Mishkan (*Shemot* 25-31). *basar*, *qahal* et *eḥad* avaient suivi le même chemin quelques jours plus tôt.*
+- *==Le **kli** a été déclaré le 8 septembre 2026==, et la ḥuqqah le nomme désormais. Il portait tout l'énoncé sans y paraître une seule fois — les quatre supports, la matière de *Genèse* 1:2 qui n'en est pas encore un, et l'invariant de l'**ʿolam** lui-même. Entrée au §2.5, fiche *lexique/kli.md*, locus définitif réservé aux **kelim** du Mishkan (*Shemot* 25-31). *basar*, *qahal* et *ʾeḥad* avaient suivi le même chemin quelques jours plus tôt.*
 
 - *==Un terme travaille encore sans être déclaré== : *raḥaf*, le verbe de la couvaison en *Genèse* 1:2 et de l'aigle en *Deutéronome* 32:11. ==À trancher par l'auteur== : la règle des termes chargés lui réserve toute déclaration neuve.*
 
-- *==Les trois Shemot que cette ḥuqqah appelait ont reçu leur fiche== : [[Mosheh]], [[ʾEliyahu]] et le [[Sinai]]. Chacune est écrite sur ce que le corpus emploie d'eux ailleurs, et chacune déclare qu'elle sera reprise — *Shemot* et les *Melakhim* ne sont pas écrits, et le §7 réserve à l'auteur le buisson, le Nom et les Dix Paroles.*
+- *==Les trois Shemot que cette ḥuqqah appelait ont reçu leur fiche== : [[Mosheh]], [[ʾEliyyahu]] et le [[Sinai]]. Chacune est écrite sur ce que le corpus emploie d'eux ailleurs, et chacune déclare qu'elle sera reprise — *Shemot* et les *Melakhim* ne sont pas écrits, et le §7 réserve à l'auteur le buisson, le Nom et les Dix Paroles.*
 
 - *==Ce que la ḥuqqah ne nomme pas, et pourquoi.== Le §7 réserve à l'auteur le Nom divin et toute la *Berit Hadashah*, et les strates III et IV les touchent l'une et l'autre. Le texte s'en tient donc à ce que l'auteur a formulé, sans ajouter aucune désignation ni aucun renvoi que sa matière ne portait pas.*
 
 ### Ce que la ḥuqqah engage dans le corpus
 
 - *Genèse* 1:2 (verrouillé) — la **Ruaḥ** qui plane sur les eaux, lue comme un geste de couvaison et non de souffle.
-- *Genèse* 2:24 (brouillon) — *basar eḥad*, d'où se lit l'unité composée du *Shema*.
+- *Genèse* 2:24 (brouillon) — *basar ʾeḥad*, d'où se lit l'unité composée du *Shemaʿ*.
 - *Shemot* 3 (à écrire, §7) — le buisson, et le Nom. La strate II s'y appuie.
 - *Exode* 33:20-23 (à écrire) — la face qu'on ne peut voir, et le dos qu'on voit.
 - *Deutéronome* 32:11 (à écrire) — l'aigle sur ses petits, qui donne le verbe de *Genèse* 1:2.

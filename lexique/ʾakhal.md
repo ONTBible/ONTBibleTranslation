@@ -31,21 +31,21 @@ Il n'y a pas d'autre vocabulaire. Pas de mot pour « transgression », pas de mo
 
 C'est de l'ordre de ce qu'on voit sans le remarquer, et c'est pourtant ce que le texte a choisi. La rupture n'est pas décrite par une catégorie morale — ==elle est décrite par un geste que tout le monde a fait ce matin==.
 
-Et le dernier emploi du Jardin est celui qui est ==empêché== : *pen yishlach yado velaqach gam meʿets haḥayim veʾakhal weḥai leʿolam* (*Genèse* 3:22). Le verbe reste, et c'est la main qui est arrêtée.
+Et le dernier emploi du Jardin est celui qui est ==empêché== : *pen yishlaḥ yado we-laqaḥ gam me-ʿets ha-ḥayyim we-ʾakhal we-ḥai le-ʿolam* (*Genèse* 3:22). Le verbe reste, et c'est la main qui est arrêtée.
 
 ## Puis il disparaît presque
 
 Après *Genèse* 3, le verbe s'éteint : cinq emplois en seize chapitres.
 
-Le premier retour vaut d'être noté. *Genèse* 9:4 — la première chose interdite au monde d'après les eaux est encore ==une manière de manger== : *ʾakh basar benafsho damo loʾ tokhelu*. Le monde recommence, et il recommence avec une règle de table.
+Le premier retour vaut d'être noté. *Genèse* 9:4 — la première chose interdite au monde d'après les eaux est encore ==une manière de manger== : *ʾakh basar be-nafsho damo loʾ toʾkhelu*. Le monde recommence, et il recommence avec une règle de table.
 
 ## Et il finit par un repas
 
 Les deux derniers emplois de cette étendue sont ==des repas partagés==, à deux chapitres d'intervalle.
 
-*Genèse* 18:8 : [[ʾAvraham]] dresse le beurre, le lait et le veau devant les trois, se tient debout près d'eux sous l'arbre, et *vayoʾkhelu* — ==ils mangèrent==.
+*Genèse* 18:8 : [[ʾAḇraham]] dresse le beurre, le lait et le veau devant les trois, se tient debout près d'eux sous l'arbre, et *wa-yoʾkhelu* — ==ils mangèrent==.
 
-*Genèse* 19:3 : [[Lot]] presse les deux, leur fait un festin, cuit des pains sans levain, et *vayoʾkhelu* — ==ils mangèrent==.
+*Genèse* 19:3 : [[Lot]] presse les deux, leur fait un festin, cuit des pains sans levain, et *wa-yoʾkhelu* — ==ils mangèrent==.
 
 La même forme, deux fois, dans les deux maisons qui accueillent. Le corpus ne dit rien de ce rapprochement et ==il n'y a rien à en conclure de plus que ce qui est là== : le verbe qui avait ouvert la brèche est aussi celui qu'on emploie quand on reçoit quelqu'un chez soi.
 
@@ -55,7 +55,7 @@ Les 26 emplois de *Genèse* 1-19, relevés sur le témoin et comptés par chapit
 
 ## Formes
 
-ʾakhal · ʾakhol tokhel · tokhel · watokhal · wayokhal · vayoʾkhelu · beyom ʾakholekha
+ʾakhal · ʾakhol toʾkhel · toʾkhel · wa-toʾkhal · wa-yoʾkhal · wa-yoʾkhelu · be-yom ʾakholekha
 
 ## Source
 

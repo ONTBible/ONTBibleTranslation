@@ -49,7 +49,7 @@ sol qui lui réponde. Et c'est lui — ==l'homme qui ne peut plus se poser== —
 [[Ḥanokh-fils-de-Qayin|Ḥanokh]].
 
 Le verbe employé est *banah*, celui de l'architecte, le même qui a servi à
-édifier l'**ʾIshah**. Et la forme hébraïque n'est pas celle d'un acte achevé d'un
+édifier l'**ʾIshshah**. Et la forme hébraïque n'est pas celle d'un acte achevé d'un
 coup : ==« et il fut bâtissant »==, une occupation qui dure.
 
 Retenez la scène telle qu'elle est, sans la juger : ==celui qui ne peut pas
@@ -62,16 +62,16 @@ soi-même pour tenir==.
 Le corpus ne dit jamais qu'une *ʿir* est mauvaise. ==Il dit qui a bâti laquelle,
 et ce qui s'y est fait.== C'est une différence de méthode qu'il faut tenir.
 
-- [[Nimrod]] fonde une suite de villes — [[Bavel]], [[ʾErekh]], [[ʾAkkad]] au
+- [[Nimrod]] fonde une suite de villes — [[Baḇel]], [[ʾErekh]], [[ʾAkkad]] au
   pays de [[Shinʿar]], puis [[Ninweh]] et [[Kelaḥ]]. ==Un empire, dans ce
   corpus, se dit comme une liste de villes== : il n'y a pas d'autre mot pour le
   dire.
-- À [[Bavel]], le projet est énoncé en toutes lettres : ==bâtissons-nous une
+- À [[Baḇel]], le projet est énoncé en toutes lettres : ==bâtissons-nous une
   ville et une tour, et faisons-nous un **Shem**==. La *ʿir* y est un moyen, et
   ce qu'elle sert à obtenir est un nom que personne n'a donné.
 - À [[Sedom]], elle devient ==une unité de jugement==. **YHWH** ne pèse pas des
-  individus : il pèse ==la ville==, et la question d'[[ʾAvraham]] porte sur le
-  nombre de **tsadiqim** qu'il y faudrait pour qu'elle tienne. Une *ʿir* peut
+  individus : il pèse ==la ville==, et la question d'[[ʾAḇraham]] porte sur le
+  nombre de **tsaddiqim** qu'il y faudrait pour qu'elle tienne. Une *ʿir* peut
   donc être épargnée ou renversée ==d'un seul tenant==, parce qu'elle est ==une
   chose== et non une addition de gens.
 
@@ -80,7 +80,7 @@ et ce qui s'y est fait.== C'est une différence de méthode qu'il faut tenir.
 Il faut voir ce à quoi la ville s'oppose dans le corpus, et ce n'est pas le
 désert : c'est ==la tente==.
 
-[[ʾAvram]] traverse tout le pays de [[Kenaʿan]] et ==ne bâtit aucune *ʿir*==. Il
+[[ʾAḇram]] traverse tout le pays de [[Kenaʿan]] et ==ne bâtit aucune *ʿir*==. Il
 dresse des tentes et édifie des autels. [[Lot]], lui, plante d'abord ses tentes
 ==jusqu'à== [[Sedom]] — aux abords —, puis un chapitre plus loin il y est assis,
 dedans. ==Le corpus ne raconte pas ce déplacement, il le constate.==
@@ -91,13 +91,13 @@ un mur.
 ## Ce sur quoi cette fiche repose
 
 *Bereshit* 4 pour la première ville, *Bereshit* 10 pour les villes de
-[[Nimrod]], *Bereshit* 11 pour [[Bavel]], *Bereshit* 13, 14 et 18-19 pour
+[[Nimrod]], *Bereshit* 11 pour [[Baḇel]], *Bereshit* 13, 14 et 18-19 pour
 [[Lot]] et [[Sedom]]. Les villes des livres suivants, et la porte comme lieu du
 **mishpat**, demanderont que cette fiche soit reprise.
 
 ## Formes
 
-ʿir · haʿir
+ʿir · ha-ʿir
 
 ## Source
 

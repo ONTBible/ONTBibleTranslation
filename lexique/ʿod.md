@@ -24,7 +24,7 @@ un point, et c'est ce qui arrive quand on le nie.
 
 ## Nié, il ferme
 
-Voici le point. Sous la négation — *lo ʿod* —, le mot ne dit pas « pas encore ».
+Voici le point. Sous la négation — *loʾ ʿod* —, le mot ne dit pas « pas encore ».
 Il dit ==plus jamais==. La continuation qu'il portait devient ==une porte
 close==.
 
@@ -32,7 +32,7 @@ Et le corpus s'en sert pour poser l'engagement le plus large qu'il ait énoncé
 jusque-là. Après les eaux, **ʾElohim** établit sa **berith** avec [[Noaḥ]] et
 avec tout ce qui vit, et la clause est celle-ci :
 
-> *welo ʿod* — et ==jamais plus== toute chair ne sera tranchée par les eaux du
+> *we-loʾ ʿod* — et ==jamais plus== toute chair ne sera tranchée par les eaux du
 > **mabbul**.
 
 Tout tient dans ce petit mot. ==Ce n'est pas une promesse d'améliorer les
@@ -47,7 +47,7 @@ définitivement quelque chose, c'est souvent ce mot-là qu'il emploie.
 L'autre emploi est aussi discret et vaut d'être vu.
 
 Les **ʾish** se détournent et vont vers [[Sedom]]. Et le texte note :
-*veʾAvraham ʿod ʿomed lifnei YHWH* — ==et [[ʾAvraham]] était encore debout
+*we-ʾAḇraham ʿodennu ʿomed lifnei YHWH* — ==et [[ʾAḇraham]] était encore debout
 devant **YHWH**==.
 
 Le mot ne fait rien d'autre que dire ==qu'il n'a pas bougé==. Mais c'est
@@ -55,14 +55,14 @@ exactement ce que le verset a à dire : les autres partent, lui reste. Toute
 l'intercession qui suit — cinquante, quarante-cinq, quarante, jusqu'à dix —
 tient sur cette immobilité, et le narrateur la marque d'un mot de trois lettres.
 
-Le même mot scande d'ailleurs les reprises : [[ʾAvraham]] *ajouta encore* de
+Le même mot scande d'ailleurs les reprises : [[ʾAḇraham]] *ajouta encore* de
 parler, et *encore*, et *encore*. ==La persistance est dans le vocabulaire avant
 d'être dans le récit.==
 
 ## Ce sur quoi cette fiche repose
 
-*Bereshit* 8 pour *welo ʿod* dans la **berith** noachide, *Bereshit* 18 pour
-[[ʾAvraham]] debout et pour les reprises de l'intercession.
+*Bereshit* 8 pour *we-loʾ ʿod* dans la **berith** noachide, *Bereshit* 18 pour
+[[ʾAḇraham]] debout et pour les reprises de l'intercession.
 
 ## Voir aussi
 
@@ -71,7 +71,7 @@ durée que la **berith** traverse.
 
 ## Formes
 
-ʿod · od · welo ʿod · ʿod ʿomed · wayosef ʿod
+ʿod · ʿod · we-loʾ ʿod · ʿod ʿomed · wa-yosef ʿod
 
 ## Source
 

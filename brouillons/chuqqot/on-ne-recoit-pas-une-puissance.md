@@ -46,12 +46,12 @@ tout se décide, et la réponse décevra quiconque attend des visions.
 
 וְאַתָּה תְּדַבֵּר אֶל כָּל חַכְמֵי לֵב אֲשֶׁר מִלֵּאתִיו רוּחַ חָכְמָה
 
-et toi, tu parleras à tous ceux dont le **lev** a la **ḥokhmah**
-(*ḥakhmei lev* / חַכְמֵי לֵב), ==que j'ai remplis d'une **Ruaḥ** de
+et toi, tu parleras à tous ceux dont le **leḇ** a la **ḥokhmah**
+(*ḥakhmei leḇ* / חַכְמֵי לֵב), ==que j'ai remplis d'une **Ruaḥ** de
 **ḥokhmah**== (*ruaḥ ḥokhmah* / רוּחַ חָכְמָה) — (*Exode* 28:3)
 
 Ce sont les premiers hommes de tout le corpus dont il est dit qu'ils ont été
-==remplis== d'une **Ruaḥ**. Ce ne sont ni des **neviʾim**, ni des rois, ni des
+==remplis== d'une **Ruaḥ**. Ce ne sont ni des **neḇiʾim**, ni des rois, ni des
 **kohanim**. ==Ce sont des gens qui savent tailler du tissu.==
 
 Un seul les précède, et il ne dément rien. [[Parʿoh]] dit de Yosef :
@@ -66,7 +66,7 @@ bronze ; il taille la pierre pour la sertir et il sculpte le bois.
 וָאֲמַלֵּא אֹתוֹ רוּחַ אֱלֹהִים בְּחָכְמָה וּבִתְבוּנָה וּבְדַעַת וּבְכָל מְלָאכָה
 
 et je l'ai rempli d'une **Ruaḥ** d'**ʾElohim** en **ḥokhmah**, en *tevunah*
-et en **daʿat**, et en toute œuvre architecturale (*melakhah* / מְלָאכָה) —
+et en **daʿat**, et en toute œuvre architecturale (*melaʾkhah* / מְלָאכָה) —
 (*Exode* 31:3)
 
 Regarde ce que porte cette **Ruaḥ**, et compare-le à ce qu'on t'a dit qu'elle
@@ -75,17 +75,17 @@ même racine que la **binah** — le discernement qui sépare entre. **daʿat** 
 connaître par participation. ==Trois des six capacités de *Ésaïe* 11:2, posées
 sur un homme qui découpe des pierres.==
 
-==Et maintenant tiens-toi devant un **naviʾ**== qui, lui, ne fabrique rien :
+==Et maintenant tiens-toi devant un **naḇiʾ**== qui, lui, ne fabrique rien :
 
 וְאוּלָם אָנֹכִי מָלֵאתִי כֹחַ אֶת רוּחַ יְהוָה וּמִשְׁפָּט וּגְבוּרָה לְהַגִּיד
 לְיַעֲקֹב פִּשְׁעוֹ
 
 et moi, je suis rempli de force — de la **Ruaḥ** de **YHWH**, et de
-**mishpat**, et de **gevurah** — pour déclarer à [[Yaʿaqov]] sa révolte
+**mishpat**, et de **geḇurah** — pour déclarer à [[Yaʿaqoḇ]] sa révolte
 (*pishʿo* / פִּשְׁעוֹ) — (*Michée* 3:8)
 
 Le verbe est ==le même== : *maleʾ* (מָלֵא), remplir. Le même mot pour
-un tailleur, pour un orfèvre et pour un **naviʾ**. ==La langue n'a pas deux
+un tailleur, pour un orfèvre et pour un **naḇiʾ**. ==La langue n'a pas deux
 registres== — un pour les métiers et un pour les choses d'en haut. Elle en a un
 seul, et c'est celui d'==un **kli** qui a été rendu apte==.
 
@@ -116,7 +116,7 @@ Et il y en a un cinquième, qui à lui seul retourne la question :
 
 וְרוּחַ יְהוָה לָבְשָׁה אֶת גִּדְעוֹן
 
-et la **Ruaḥ** de **YHWH** ==revêtit== Gidʿon (*lavshah* / לָבְשָׁה) —
+et la **Ruaḥ** de **YHWH** ==revêtit== Gidʿon (*laḇshah* / לָבְשָׁה) —
 (*Juges* 6:34)
 
 Lis-le encore une fois, et ne corrige pas ce que tu lis. Le sujet du verbe n'est
@@ -134,7 +134,7 @@ qu'on lui annonce. On ne lui promet pas qu'il recevra quelque chose :
 וְצָלְחָה עָלֶיךָ רוּחַ יְהוָה וְהִתְנַבִּיתָ עִמָּם וְנֶהְפַּכְתָּ לְאִישׁ אַחֵר
 
 et la **Ruaḥ** de **YHWH** fondra sur toi, et tu prononceras avec eux, ==et tu
-seras retourné en un autre **ʾish**== (*wenehpakhta leʾish ʾaḥer* /
+seras retourné en un autre **ʾish**== (*we-nehpakhta le-ʾish ʾaḥer* /
 וְנֶהְפַּכְתָּ לְאִישׁ אַחֵר) — (*1 Samuel* 10:6)
 
 *Nehpakhta* est le ==niphal== de *hafakh* (הָפַךְ) — la forme passive-réflexive
@@ -148,9 +148,9 @@ regarde ==ce qu'il donne== :
 וְנָתַתִּי לָכֶם לֵב חָדָשׁ וְרוּחַ חֲדָשָׁה אֶתֵּן בְּקִרְבְּכֶם וַהֲסִרֹתִי אֶת
 לֵב הָאֶבֶן מִבְּשַׂרְכֶם וְנָתַתִּי לָכֶם לֵב בָּשָׂר
 
-et je vous donnerai un **lev** neuf, et une **Ruaḥ** neuve je donnerai
-==au-dedans de vous== (*beqirbekhem* / בְּקִרְבְּכֶם) ; et j'ôterai le **lev** de
-pierre de votre **basar**, et je vous donnerai un **lev** de **basar** —
+et je vous donnerai un **leḇ** neuf, et une **Ruaḥ** neuve je donnerai
+==au-dedans de vous== (*be-qirbekhem* / בְּקִרְבְּכֶם) ; et j'ôterai le **leḇ** de
+pierre de votre **basar**, et je vous donnerai un **leḇ** de **basar** —
 (*Ézéchiel* 36:26)
 
 Regarde ce qui est donné, et l'affaire est close. ==Ce n'est pas une capacité,
@@ -170,13 +170,13 @@ en petit==.
 
 Regarde ce que la même racine donne ailleurs dans la langue.
 
-Il y a d'abord [[Yaʿaqov]], qui prépare ses troupeaux avant de rencontrer son
+Il y a d'abord [[Yaʿaqoḇ]], qui prépare ses troupeaux avant de rencontrer son
 frère et ordonne à ses serviteurs : וְרֶוַח תָּשִׂימוּ בֵּין עֵדֶר וּבֵין עֵדֶר —
-« vous mettrez un *revaḥ* (רֶוַח) entre troupeau et troupeau »
+« vous mettrez un *rewaḥ* (רֶוַח) entre troupeau et troupeau »
 (*Genèse* 32:17). ==Un intervalle. Un espace laissé vide entre deux choses.==
 
 Il y a ensuite [[Parʿoh]], quand les grenouilles se retirent et qu'il voit
-כִּי הָיְתָה הָרְוָחָה — « qu'il y avait la *revaḥah* (הָרְוָחָה) »
+כִּי הָיְתָה הָרְוָחָה — « qu'il y avait la *rewaḥah* (הָרְוָחָה) »
 (*Exode* 8:11). ==Le répit. Le moment où ce qui pressait desserre, et où l'on
 peut de nouveau respirer.==
 
@@ -210,7 +210,7 @@ Regarde la grammaire de *Bereshit* 1, et compte les temps :
 
 וַיַּרְא אֱלֹהִים אֶת הָאוֹר כִּי טוֹב וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ
 
-et **ʾElohim** examina la Lumière — et constata qu'elle était **tov** ; et
+et **ʾElohim** examina la Lumière — et constata qu'elle était **toḇ** ; et
 **ʾElohim** distingua la Lumière des Ténèbres — (*Genèse* 1:4)
 
 Formuler, puis examiner, puis distinguer. Le regard n'est ni avant l'ouvrage ni
@@ -219,7 +219,7 @@ c'est ==le regard du maître d'œuvre, non celui de l'admirateur== : on inspecte
 pour vérifier qu'une chose remplit son office. Et ce qui suit l'inspection n'est
 pas un commentaire : c'est ==le geste suivant==, qui sépare.
 
-Et voici pourquoi les deux bords ne peuvent pas se séparer. Un **davar**, en
+Et voici pourquoi les deux bords ne peuvent pas se séparer. Un **daḇar**, en
 hébreu, ==est à la fois la parole et la chose== — le §3 le pose pour tout l'ONT,
 et ce n'est pas une curiosité de vocabulaire. Cela veut dire que ==dire une
 chose au niveau où elle se tient, c'est agir à ce niveau==. Il n'y a pas d'abord
@@ -236,7 +236,7 @@ sévère : ==on ne rebâtit jamais plus loin qu'on ne voit==.
 C'est la couche la plus importante, et elle sauve la ḥuqqah d'une exagération
 où tout le monde tombe.
 
-==Commence par le sommet du Karmel.== [[ʾEliyahu]] renvoie le roi manger et
+==Commence par le sommet du Karmel.== [[ʾEliyyahu]] renvoie le roi manger et
 boire, parce que, dit-il, כִּי קוֹל הֲמוֹן הַגָּשֶׁם — « il y a ==le bruit d'une
 pluie abondante== » (*1 Rois* 18:41). Le ciel est vide. Sept fois il faudra
 encore envoyer son serviteur regarder du côté de la mer avant qu'une nuée
@@ -244,7 +244,7 @@ paraisse, grosse comme une paume. ==Lui l'entendait déjà.== Il n'a rien fait
 venir : ce qui se dérobait aux autres ne se dérobait pas à lui.
 
 ==Monte maintenant sur la colline de Dotan, un matin.== La ville est encerclée ;
-le serviteur d'[[ʾElisha]] sort, voit les chevaux et les chars, et perd courage.
+le serviteur d'[[ʾElishah]] sort, voit les chevaux et les chars, et perd courage.
 Son maître ne demande pas que l'armée s'en aille. Il demande autre chose :
 
 יְהוָה פְּקַח נָא אֶת עֵינָיו וְיִרְאֶה
@@ -257,19 +257,19 @@ Les yeux s'ouvrent, et la montagne est pleine de chevaux et de chars de feu.
 été ouvert==. C'est la première ḥuqqah tout entière, tenue dans une prière de
 six mots.
 
-Maintenant ==redescends, et regarde le même [[ʾElisha]] un autre jour==. Une
+Maintenant ==redescends, et regarde le même [[ʾElishah]] un autre jour==. Une
 femme vient de Shunem jusqu'à la montagne, se jette à ses pieds, et il ne sait
 pas pourquoi.
 Son serviteur veut l'écarter ; il l'en empêche, et il dit ceci :
 
 וַיהוָה הֶעְלִים מִמֶּנִּי וְלֹא הִגִּיד לִי
 
-et **YHWH** ==me l'a rendu caché==, et il ne me l'a pas dit (*heʿlim mimenni* /
+et **YHWH** ==me l'a rendu caché==, et il ne me l'a pas dit (*heʿlim mimmenni* /
 הֶעְלִים מִמֶּנִּי) — (*2 Rois* 4:27)
 
 Arrête-toi sur ce verbe, parce qu'il est le même que celui de l'**ʿolam**. *Heʿlim*
 est le ==hiphil== — la forme causative — de la racine *ʿalam* (עָלַם) :
-==faire que cela se dérobe==. Un **naviʾ** y déclare lui-même, en toutes lettres, ==qu'il y a
+==faire que cela se dérobe==. Un **naḇiʾ** y déclare lui-même, en toutes lettres, ==qu'il y a
 quelque chose dans son **ʿolam**== — et il le dit avec le mot qui nomme la
 chose.
 
@@ -280,11 +280,11 @@ pas, et la deuxième ḥuqqah dit pourquoi : il est le **maqom** où tout **ʿol
 se tient.
 
 ==Reste ce que cette ḥuqqah ne dit pas : par quoi le seuil bouge.== Elle
-constate le déplacement — chez [[ʾEliyahu]], chez [[ʾElisha]], chez l'orfèvre —
+constate le déplacement — chez [[ʾEliyyahu]], chez [[ʾElishah]], chez l'orfèvre —
 et n'en donne aucun mécanisme. La treizième en nomme un, et le témoin ne l'emploie
 que sept fois : la **tardemah**, ce qui tombe et dont nul ne décide.
-L'**ʾishah** est édifiée pendant que l'**ʾAdam** dort ; la **berith** des
-morceaux se passe sans que [[ʾAvram]] marche entre eux. ==L'acte constitutif a
+L'**ʾishshah** est édifiée pendant que l'**ʾAdam** dort ; la **berith** des
+morceaux se passe sans que [[ʾAḇram]] marche entre eux. ==L'acte constitutif a
 lieu pendant que le sujet ne peut pas intervenir== — ce qui s'accorde exactement
 avec ce que cette ḥuqqah soutient depuis le début : ==aucune puissance ne se
 reçoit, et l'on ne se rend pas apte à soi-même==.
@@ -306,15 +306,15 @@ donc de ce qui peut être dit, donc de ce qui peut être reçu et transmis. Le �
 le tient pour tout l'ONT : ==nommer, c'est faire entrer dans l'ordre== — et ce
 qu'une langue ne nomme pas reste dehors.
 
-Alors relis la première phrase de [[Bavel]] :
+Alors relis la première phrase de [[Baḇel]] :
 
 וַיְהִי כָל הָאָרֶץ שָׂפָה אֶחָת וּדְבָרִים אֲחָדִים
 
-et toute l'**ʾeretz** était une seule *safah* et des **devarim** unifiés —
+et toute l'**ʾeretz** était une seule *safah* et des **deḇarim** unifiés —
 (*Genèse* 11:1)
 
 Ce qui est brouillé ensuite n'est pas un lexique. ==C'est un bord qui se
-démultiplie.== Après [[Bavel]], chaque communauté habite ==sa propre lisière du
+démultiplie.== Après [[Baḇel]], chaque communauté habite ==sa propre lisière du
 dicible== — et deux hommes qui ne partagent pas la même *safah* n'ont pas
 seulement du mal à se comprendre : ils n'ont pas ==les mêmes choses nommables==.
 
@@ -327,7 +327,7 @@ lui==.
 Le corpus connaît ce registre, et il en parle deux fois. Une fois comme d'une
 sanction : כִּי בְּלַעֲגֵי שָׂפָה וּבְלָשׁוֹן אַחֶרֶת יְדַבֵּר אֶל הָעָם הַזֶּה —
 « car c'est par des *laʿagei safah* — des ==lèvres qui bredouillent== — et par
-une *lashon aḥeret* — ==une autre langue== — qu'il parlera à ce peuple »
+une *lashon ʾaḥeret* — ==une autre langue== — qu'il parlera à ce peuple »
 (*Ésaïe* 28:11), à des gens qui ont refusé la parole claire. Et une fois comme
 d'une promesse : אֶהְפֹּךְ אֶל עַמִּים שָׂפָה בְרוּרָה — « je retournerai vers
 les peuples une *safah berurah*, ==une lèvre clarifiée== » (*Sophonie* 3:9).
@@ -343,17 +343,17 @@ Reste la question qui a fait naître la matière de cette ḥuqqah, et il faut y
 répondre ==depuis l'intérieur du corpus==, non avec des mots venus d'ailleurs.
 
 ==Tiens-toi dans la cour de [[Parʿoh]].== Il y a là des hommes de métier, les
-*ḥartumim* de [[Mitsrayim]] (*ḥartumei Mitsrayim* / חַרְטֻמֵּי מִצְרַיִם),
+*ḥartummim* de [[Mitsrayim]] (*ḥartummei Mitsrayim* / חַרְטֻמֵּי מִצְרַיִם),
 qui savent faire ce que fait
 [[Mosheh]]. Trois fois ils refont le signe — le bâton, le sang, les grenouilles
 —, et trois fois le texte emploie la même phrase : *vayaʿasu khen hachartumim
-belateihem*, ==et les *ḥartumim* firent de même par leurs procédés==. À la
+belateihem*, ==et les *ḥartummim* firent de même par leurs procédés==. À la
 quatrième, la phrase revient encore, et elle ne finit pas pareil :
 
 וַיַּעֲשׂוּ כֵן הַחַרְטֻמִּים בְּלָטֵיהֶם לְהוֹצִיא אֶת הַכִּנִּים וְלֹא יָכֹלוּ
 
-et les *ḥartumim* firent de même par leurs procédés pour faire sortir la
-vermine, ==et ils ne purent pas== (*weloʾ yakholu* / וְלֹא יָכֹלוּ) —
+et les *ḥartummim* firent de même par leurs procédés pour faire sortir la
+vermine, ==et ils ne purent pas== (*we-loʾ yakholu* / וְלֹא יָכֹלוּ) —
 (*Exode* 8:14)
 
 Et ce sont eux qui nomment ce qui les arrête : אֶצְבַּע אֱלֹהִים הִוא — « c'est
@@ -369,7 +369,7 @@ pas comme une méthode et ne se perd pas comme un tour de main.
 
 Le corpus scelle la scène d'une manière qu'on n'invente pas : un chapitre plus
 loin, וְלֹא יָכְלוּ הַחַרְטֻמִּים לַעֲמֹד לִפְנֵי מֹשֶׁה מִפְּנֵי הַשְּׁחִין —
-« les *ḥartumim* ne purent se tenir devant [[Mosheh]] à cause de l'ulcère »
+« les *ḥartummim* ne purent se tenir devant [[Mosheh]] à cause de l'ulcère »
 (*Exode* 9:11). ==Celui qui prétendait manier la chose du dehors est atteint par
 elle dans son **basar**.== Il n'y avait pas de dehors.
 
@@ -382,19 +382,19 @@ Reviens à *Ésaïe* 11:2, et compte ce qui repose :
 וְנָחָה עָלָיו רוּחַ יְהוָה רוּחַ חָכְמָה וּבִינָה רוּחַ עֵצָה וּגְבוּרָה רוּחַ
 דַּעַת וְיִרְאַת יְהוָה
 
-Ce qui se pose — *venaḥah*, de *nuaḥ*, ==se poser et y demeurer== — est ==une
+Ce qui se pose — *we-naḥah*, de *nuaḥ*, ==se poser et y demeurer== — est ==une
 **Ruaḥ**, celle de **YHWH**==. Les trois membres qui suivent ne sont pas trois
 autres ==ruachim== : ce sont ==trois façons de dire la même==, et elles portent
 six capacités appariées deux à deux : **ḥokhmah** et **binah**, **ʿetsah** et
-**gevurah**, **daʿat** et **yirat YHWH**.
+**geḇurah**, **daʿat** et **yirʾat YHWH**.
 
 ==Six, et non sept.== Les traducteurs grecs ont dédoublé la dernière en piété et
 en crainte, et le latin les a suivis. L'hébreu n'a pas ce septième, et l'ONT s'en
 tient à ce que le texte porte.
 
 Et voici pourquoi cela décide de toute la question. Si c'étaient six choses, on
-pourrait en avoir trois et pas les autres — on pourrait avoir la **gevurah**
-sans la **yirah**, la **daʿat** sans la **binah**. ==Mais ce sont six directions
+pourrait en avoir trois et pas les autres — on pourrait avoir la **geḇurah**
+sans la **yirʾah**, la **daʿat** sans la **binah**. ==Mais ce sont six directions
 d'une seule aptitude==, et une direction ne se détache pas de ce dont elle est
 la direction.
 
@@ -409,8 +409,8 @@ lire l'un contre l'autre. C'est d'ailleurs ce que l'orfèvre montrait déjà : t
 elles, nommées ensemble, ==pour un seul métier==.
 
 Le verset le scelle par un jeu de racines que toute traduction perd. וַהֲרִיחוֹ
-בְּיִרְאַת יְהוָה — « et il respirera dans la **yirat YHWH** » (*Ésaïe* 11:3) :
-*vahariḥo* est bâti sur רו״ח, ==les consonnes mêmes de la **Ruaḥ**==. Les six
+בְּיִרְאַת יְהוָה — « et il respirera dans la **yirʾat YHWH** » (*Ésaïe* 11:3) :
+*wa-hariḥo* est bâti sur רו״ח, ==les consonnes mêmes de la **Ruaḥ**==. Les six
 se referment sur le souffle qui les portait.
 
 ### L'aptitude n'est pas une quantité, et elle n'a pas de garde
@@ -423,7 +423,7 @@ et je prélèverai de la **Ruaḥ** qui est sur toi, et je poserai sur eux —
 (*Nombres* 11:17)
 
 Soixante-dix hommes se tiennent autour de la tente ; la **Ruaḥ** ==se pose==
-sur eux — *watanaḥ*, encore *nuaḥ*, le verbe de *Ésaïe* 11:2 — et ils
+sur eux — *wa-tanaḥ*, encore *nuaḥ*, le verbe de *Ésaïe* 11:2 — et ils
 prononcent. Mais lis la ligne suivante, parce qu'elle est la vraie :
 
 וַיִּשָּׁאֲרוּ שְׁנֵי אֲנָשִׁים בַּמַּחֲנֶה ... וַתָּנַח עֲלֵיהֶם הָרוּחַ
@@ -437,7 +437,7 @@ ils prononcèrent dans le camp — (*Nombres* 11:26)
 était pour rien, ni le rang, ni la procédure. Quand on vient s'en plaindre à
 [[Mosheh]], sa réponse ferme le dossier pour tout le corpus : וּמִי יִתֵּן כָּל
 עַם יְהוָה נְבִיאִים — « et qui donnera que ==tout le peuple de **YHWH**== soit
-**neviʾim** ! » (*Nombres* 11:29).
+**neḇiʾim** ! » (*Nombres* 11:29).
 
 C'est ce qu'une aptitude permet et qu'une puissance interdirait. ==Une puissance
 est une quantité== : ce qui est à l'un n'est pas à l'autre, et il faut donc la
@@ -449,7 +449,7 @@ partout. Le souhait de [[Mosheh]] n'est pas une générosité de caractère : c'
 
 Conséquence qui surprend, et qui délivre d'une exigence fausse.
 
-Un roi vient consulter un **naviʾ** et attend une réponse. Le **naviʾ** ne
+Un roi vient consulter un **naḇiʾ** et attend une réponse. Le **naḇiʾ** ne
 répond pas. Il demande ==qu'on lui amène un musicien== :
 
 וְעַתָּה קְחוּ לִי מְנַגֵּן וְהָיָה כְּנַגֵּן הַמְנַגֵּן וַתְּהִי עָלָיו יַד יְהוָה
@@ -478,9 +478,9 @@ où elle est la plus tentante.==
 כִּי יָקוּם בְּקִרְבְּךָ נָבִיא ... וְנָתַן אֵלֶיךָ אוֹת אוֹ מוֹפֵת וּבָא הָאוֹת
 וְהַמּוֹפֵת ... לֹא תִשְׁמַע אֶל דִּבְרֵי הַנָּבִיא הַהוּא
 
-s'il se lève au milieu de toi un **naviʾ** ... et qu'il te donne un signe ou un
+s'il se lève au milieu de toi un **naḇiʾ** ... et qu'il te donne un signe ou un
 prodige, ==et que le signe et le prodige arrivent== ... ==tu n'écouteras pas
-les **devarim** de ce **naviʾ**== — (*Deutéronome* 13:2-4)
+les **deḇarim** de ce **naḇiʾ**== — (*Deutéronome* 13:2-4)
 
 Mesure ce que le texte fait ici. ==Il ne dit pas que le prodige était truqué.==
 Il l'accorde : le signe est arrivé. Et il le tient pour ==sans valeur
@@ -488,7 +488,7 @@ probante==, parce que celui qui l'a fait appelle à aller vers d'autres **ʾeloh
 
 Ce qui atteste n'est donc jamais ==l'ampleur== d'un acte. C'est ==l'ajustement==
 — vers quoi l'opération oriente celui qui la reçoit. C'est la même mesure que le
-§3 emploie partout : **tov** ne veut pas dire impressionnant, il veut dire
+§3 emploie partout : **toḇ** ne veut pas dire impressionnant, il veut dire
 ==ajusté à sa destination==.
 
 Et c'est ce qui achève de séparer le **kli** du procédé. ==Un procédé se juge à
@@ -540,17 +540,17 @@ propre ḥuqqah, et il ne se traitera pas en trois paragraphes.
 
 - *==Cette ḥuqqah est écrite d'après trois conversations de l'auteur==, déposées dans *restranscriptions/*. L'énoncé est le sien, et il y est posé en question : *« est-ce que au final tous les dons du ruaḥ ne sont pas des aptitudes à lire et interagir avec son environnement ? Être capable de le lire et de le reconstruire ? Plus que de la vulgaire magie pour impressionner. »* La ḥuqqah répond oui, et va d'un cran plus loin : ==une aptitude à recevoir est un **kli**, et ce qu'un **kli** déplace est un **ʿolam**==. Les scènes, l'ordre des raisons, l'extraction de l'hébreu et le balisage sont du vault.*
 
-- *==Où elle est placée, et une réserve sur ce rang.== Elle ne tient qu'à partir de la cinquième, qui pose le **basar** du **naviʾ** comme **kli** et comme puissance ; et elle prolonge la sixième, qui a montré ==un seuil se déplacer sans que rien ne circule== entre deux **kelim** joints — elle nomme la loi que ce cas suivait, et l'étend à tout **kli**. ==Elle a été inscrite à la fin de la table, et c'est un choix de prudence, non de raison== : deux ḥuqqot ont été écrites en parallèle par d'autres sessions, l'une déjà rangée au huitième rang, et renuméroter une décision déjà prise aurait été pire qu'un ordre imparfait. ==À trancher par l'auteur== : celle-ci pose ce que les deux autres présupposent — la huitième dit ce qu'un **kli** dépense, et l'autre vers quoi il est tourné ; toutes deux supposent qu'on sache ==ce qu'un **kli** est==. Sa place de raison serait ==juste après la sixième==.*
+- *==Où elle est placée, et une réserve sur ce rang.== Elle ne tient qu'à partir de la cinquième, qui pose le **basar** du **naḇiʾ** comme **kli** et comme puissance ; et elle prolonge la sixième, qui a montré ==un seuil se déplacer sans que rien ne circule== entre deux **kelim** joints — elle nomme la loi que ce cas suivait, et l'étend à tout **kli**. ==Elle a été inscrite à la fin de la table, et c'est un choix de prudence, non de raison== : deux ḥuqqot ont été écrites en parallèle par d'autres sessions, l'une déjà rangée au huitième rang, et renuméroter une décision déjà prise aurait été pire qu'un ordre imparfait. ==À trancher par l'auteur== : celle-ci pose ce que les deux autres présupposent — la huitième dit ce qu'un **kli** dépense, et l'autre vers quoi il est tourné ; toutes deux supposent qu'on sache ==ce qu'un **kli** est==. Sa place de raison serait ==juste après la sixième==.*
 
 - *==Tout l'hébreu de cette ḥuqqah est extrait par programme== de `sources/he-wlc`, cantillation retirée, *maqqef* rendu par une espace, et normalisé en NFC. Les lemmes ont été relus un à un là où l'argument en dépend : *heʿlim* de *2 Rois* 4:27 porte bien le lemme 5956, ==la racine de l'**ʿolam**== ; *tevunah* d'*Exode* 31:3 porte 8394 et non 998, ==ce n'est donc pas la **binah** mais sa sœur de racine==, et la ḥuqqah le dit ; *safah* porte le même lemme 8193 pour la lèvre, le rivage et la lisière d'une tenture.*
 
-- *==Candidats intraduisibles, à trancher par l'auteur.== ==*safah*== d'abord, et c'est le plus sérieux : le mot tient ensemble la lèvre, le rivage et le bord d'un tissu, et aucun mot français ne porte les trois — « langue » perd le bord, « lèvre » perd la langue. Toute la couche sur [[Bavel]] repose sur cette unité, et elle est écrite ==sans le gras== faute de puce. ==Signalé, non tranché.== Ensuite ==*maleʾ*, *nuaḥ*, *tsalaḥ*, *shafakh*, *lavash*== — les cinq verbes de la rencontre : ils me semblent relever de fiches de `lexique/`, non de puces du §2.5, puisqu'ils se traduisent. ==Aucune de ces cinq fiches n'existe==, et c'est un manque : ce sont les verbes par lesquels le corpus dit la chose entière. Enfin ==*revaḥ* et *reyaḥ*== relèvent de `lexique/ruaḥ.md` au titre des Formes du §2.5 ter, non d'entrées à part — mais la fiche ne les déclare pas encore.*
+- *==Candidats intraduisibles, à trancher par l'auteur.== ==*safah*== d'abord, et c'est le plus sérieux : le mot tient ensemble la lèvre, le rivage et le bord d'un tissu, et aucun mot français ne porte les trois — « langue » perd le bord, « lèvre » perd la langue. Toute la couche sur [[Baḇel]] repose sur cette unité, et elle est écrite ==sans le gras== faute de puce. ==Signalé, non tranché.== Ensuite ==*maleʾ*, *nuaḥ*, *tsalaḥ*, *shafakh*, *laḇash*== — les cinq verbes de la rencontre : ils me semblent relever de fiches de `lexique/`, non de puces du §2.5, puisqu'ils se traduisent. ==Aucune de ces cinq fiches n'existe==, et c'est un manque : ce sont les verbes par lesquels le corpus dit la chose entière. Enfin ==*rewaḥ* et *reyaḥ*== relèvent de `lexique/ruaḥ.md` au titre des Formes du §2.5 ter, non d'entrées à part — mais la fiche ne les déclare pas encore.*
 
-- *==Des Shemot paraissent ici sans marque, faute de fiche== : Betsalel, Gidʿon, Shaul, Yosef, Dotan, Shunem, Eldad, Medad, le Karmel. Neuf en ont une et sont marqués : [[Mosheh]], [[Bavel]], [[Parʿoh]], [[Yaʿaqov]], [[Noaḥ]], [[Mitsrayim]], [[ʾEliyahu]], [[ʾElisha]] et [[Sinai]]. ==Betsalel est le manque qui coûte le plus== : son **Shem** dit « à l'ombre de **ʾEl** », et la fiche `lexique/kli.md` l'attend déjà nommément pour le jour où *Shemot* sera écrit.*
+- *==Des Shemot paraissent ici sans marque, faute de fiche== : Betsalel, Gidʿon, Shaul, Yosef, Dotan, Shunem, Eldad, Medad, le Karmel. Neuf en ont une et sont marqués : [[Mosheh]], [[Baḇel]], [[Parʿoh]], [[Yaʿaqoḇ]], [[Noaḥ]], [[Mitsrayim]], [[ʾEliyyahu]], [[ʾElishah]] et [[Sinai]]. ==Betsalel est le manque qui coûte le plus== : son **Shem** dit « à l'ombre de **ʾEl** », et la fiche `lexique/kli.md` l'attend déjà nommément pour le jour où *Shemot* sera écrit.*
 
-- *==Ce qui a été écarté, et au nom de quelle règle.== La matière raisonne presque entièrement en grec : *logos sophias*, *gnôsis*, *pistis*, *charismata iamatôn*, *energêmata dynameôn*, *diakrisis pneumatôn*, *hermêneia*. Rien de cela n'entre — non par purisme, mais parce que ==chacun de ces mots porte le découpage que la ḥuqqah défait==. Sont tombés avec eux : le mot ==« magie »== et ses trois termes grecs, remplacés par les *ḥartumim*, que le corpus met en scène lui-même ; le ==« champ ruaḥ »== comme milieu où l'on opérerait, qui refait de la **Ruaḥ** une substance étendue et contredit la racine ; les ==« lois de la nature »== et leur violation, qui n'ont aucun répondant hébreu ; et le ==**shalom** comme intégrité restaurée==, qui est juste mais appellerait son propre traitement. La distinction ==*avoir* / *être*== a été gardée, parce qu'elle n'est pas une catégorie mais un constat de grammaire — c'est la **Ruaḥ** qui revêt Gidʿon, non l'inverse.*
+- *==Ce qui a été écarté, et au nom de quelle règle.== La matière raisonne presque entièrement en grec : *logos sophias*, *gnôsis*, *pistis*, *charismata iamatôn*, *energêmata dynameôn*, *diakrisis pneumatôn*, *hermêneia*. Rien de cela n'entre — non par purisme, mais parce que ==chacun de ces mots porte le découpage que la ḥuqqah défait==. Sont tombés avec eux : le mot ==« magie »== et ses trois termes grecs, remplacés par les *ḥartummim*, que le corpus met en scène lui-même ; le ==« champ ruaḥ »== comme milieu où l'on opérerait, qui refait de la **Ruaḥ** une substance étendue et contredit la racine ; les ==« lois de la nature »== et leur violation, qui n'ont aucun répondant hébreu ; et le ==**shalom** comme intégrité restaurée==, qui est juste mais appellerait son propre traitement. La distinction ==*avoir* / *être*== a été gardée, parce qu'elle n'est pas une catégorie mais un constat de grammaire — c'est la **Ruaḥ** qui revêt Gidʿon, non l'inverse.*
 
-- *==Ce que la ḥuqqah laisse dehors, et qui devrait devenir une ḥuqqah.== Toute la troisième conversation porte sur ==la *safah*== : [[Bavel]] comme démultiplication des bords, les soixante-dix **goyim** de *Bereshit* 10, *Deutéronome* 32:8 et sa variante de Qumrân, la tradition du [[Sinai]] où la voix se divise, *Ésaïe* 28:11, *Sophonie* 3:9, *Joël* 3:1 — 2:28 dans les Bibles qui suivent le latin. Il y a là ==une ḥuqqah entière== — sur l'**ʿolam** du dicible —, et la couche écrite ici n'en retient que ce que l'énoncé exigeait. ==À décider par l'auteur== : je la tiens pour la plus nécessaire des ḥuqqot à venir, et elle ne peut pas être écrite dans celle-ci sans la déséquilibrer.*
+- *==Ce que la ḥuqqah laisse dehors, et qui devrait devenir une ḥuqqah.== Toute la troisième conversation porte sur ==la *safah*== : [[Baḇel]] comme démultiplication des bords, les soixante-dix **goyim** de *Bereshit* 10, *Deutéronome* 32:8 et sa variante de Qumrân, la tradition du [[Sinai]] où la voix se divise, *Ésaïe* 28:11, *Sophonie* 3:9, *Joël* 3:1 — 2:28 dans les Bibles qui suivent le latin. Il y a là ==une ḥuqqah entière== — sur l'**ʿolam** du dicible —, et la couche écrite ici n'en retient que ce que l'énoncé exigeait. ==À décider par l'auteur== : je la tiens pour la plus nécessaire des ḥuqqot à venir, et elle ne peut pas être écrite dans celle-ci sans la déséquilibrer.*
 
 - *==Une réserve de numérotation.== *Exode* 8 porte deux découpages : le témoin hébreu numérote 8:11, 8:14 et 8:15 ce que plusieurs Bibles françaises numérotent 8:15, 8:18 et 8:19, d'après le latin. Les références données ici suivent ==le témoin hébreu==, comme le fait déjà la sixième ḥuqqah pour *Job* 40-41. Le §2.6 prévoit qu'un nom français porte un numéro reçu ; ==il ne prévoit pas que le numéro reçu diffère selon la Bible==, et le cas se présente pour la deuxième fois.*
 
@@ -570,30 +570,30 @@ propre ḥuqqah, et il ne se traitera pas en trois paragraphes.
 
 ### Ce que la ḥuqqah engage dans le corpus
 
-- *Genèse* 1:4 (en brouillon) — *vayar ... ki tov*, la grammaire du regard et de la parole.
+- *Genèse* 1:4 (en brouillon) — *wa-yarʾ ... ki toḇ*, la grammaire du regard et de la parole.
 - *Genèse* 8:21 (verrouillé) — le *reyaḥ* qui monte, et la racine de la **Ruaḥ** prise du côté de l'odeur.
 - *Genèse* 11:1 (verrouillé) — *safah ʾeḥat*, le bord unique avant qu'il se démultiplie.
 - *Genèse* 22:17 (à écrire) — la *safah* de la mer : le rivage, dans le mot de la lèvre.
-- *Genèse* 32:17 (à écrire) — le *revaḥ* entre deux troupeaux, l'intervalle qu'on laisse.
+- *Genèse* 32:17 (à écrire) — le *rewaḥ* entre deux troupeaux, l'intervalle qu'on laisse.
 - *Genèse* 41:38 (à écrire) — une **Ruaḥ** d'**ʾElohim** en un **ʾish**, et ce qu'elle lui fait faire.
-- *Exode* 8:11, 8:14-15 (à écrire) — la *revaḥah*, puis les *ḥartumim* et le doigt d'**ʾElohim**.
-- *Exode* 9:11 (à écrire) — les *ḥartumim* atteints dans leur **basar**.
+- *Exode* 8:11, 8:14-15 (à écrire) — la *rewaḥah*, puis les *ḥartummim* et le doigt d'**ʾElohim**.
+- *Exode* 9:11 (à écrire) — les *ḥartummim* atteints dans leur **basar**.
 - *Exode* 26:4 (à écrire) — la *safah* de la tenture, la lisière où l'on coud.
 - *Exode* 28:3 (à écrire) — les premiers hommes remplis d'une **Ruaḥ** : des tailleurs.
 - *Exode* 31:1-5 et 35:30-35 (à écrire) — Betsalel, et la **ḥokhmah** qui est un métier.
 - *Nombres* 11:16-29 (à écrire) — les soixante-dix, les deux du camp, et le souhait de [[Mosheh]].
 - *Deutéronome* 13:2-4 (à écrire) — le signe qui arrive et qui ne prouve rien.
 - *Juges* 6:34 (à écrire) — la **Ruaḥ** qui revêt Gidʿon, et le sujet du verbe.
-- *1 Samuel* 10:6 (à écrire) — *wenehpakhta leʾish ʾaḥer*, retourné en un autre **ʾish**.
+- *1 Samuel* 10:6 (à écrire) — *we-nehpakhta le-ʾish ʾaḥer*, retourné en un autre **ʾish**.
 - *1 Rois* 18:41-44 (à écrire) — le bruit de la pluie, et le ciel encore vide.
 - *2 Rois* 3:15 (à écrire) — le musicien qu'on fait venir avant que la main vienne.
-- *2 Rois* 4:27 (à écrire) — *heʿlim mimenni*, un **naviʾ** qui déclare son **ʿolam**.
+- *2 Rois* 4:27 (à écrire) — *heʿlim mimmenni*, un **naḇiʾ** qui déclare son **ʿolam**.
 - *2 Rois* 6:17 (à écrire) — *peqaḥ naʾ ʾet ʿeinaw* : les yeux, et non la montagne.
 - *Ésaïe* 11:2-3 (à écrire) — les six, et le souffle sur lequel elles se referment.
 - *Ésaïe* 28:11 et *Sophonie* 3:9 (à écrire) — l'autre *lashon*, et la *safah* clarifiée.
-- *Michée* 3:8 (à écrire) — rempli de **Ruaḥ**, de **mishpat** et de **gevurah**.
-- *Ézéchiel* 36:26-27 (à écrire) — le **lev** de pierre ôté, et ce qu'on met à la place.
-- Les fiches `lexique/kli.md`, `lexique/ruaḥ.md` et `lexique/ʿolam.md` portent déjà des pièces de l'énoncé ; celles de *maleʾ*, *nuaḥ*, *tsalaḥ*, *shafakh* et *lavash* restent à écrire.
+- *Michée* 3:8 (à écrire) — rempli de **Ruaḥ**, de **mishpat** et de **geḇurah**.
+- *Ézéchiel* 36:26-27 (à écrire) — le **leḇ** de pierre ôté, et ce qu'on met à la place.
+- Les fiches `lexique/kli.md`, `lexique/ruaḥ.md` et `lexique/ʿolam.md` portent déjà des pièces de l'énoncé ; celles de *maleʾ*, *nuaḥ*, *tsalaḥ*, *shafakh* et *laḇash* restent à écrire.
 
 ---
 

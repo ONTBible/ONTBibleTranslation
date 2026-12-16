@@ -45,18 +45,18 @@ bloc — et non une simple insistance.
 
 Et l'hébreu ne choisit pas entre les deux.
 
-*Kol basar* est ==toute chair== — l'ensemble du vivant pris comme un seul
+*Kol-basar* est ==toute chair== — l'ensemble du vivant pris comme un seul
 corps — et ==chaque chair== — chaque bête, chaque **ʾish**, un par un. La
 langue ne dispose pas de deux mots, donc elle ne tranche pas ; et le §4.11
 demande de ne pas trancher à sa place.
 
 Le corpus verrouillé le dit déjà, dans sa glose de *Bereshit* 6 :
 
-> *kol basar* — ==toute chair==, et l'expression ==ne trie pas== : elle met
+> *kol-basar* — ==toute chair==, et l'expression ==ne trie pas== : elle met
 > l'humanité et les bêtes dans le même mot.
 
-Retenez la conséquence. Quand la corruption est déclarée sur *kol basar*, puis
-la destruction annoncée sur *kol basar*, puis la **berith** posée avec *kol
+Retenez la conséquence. Quand la corruption est déclarée sur *kol-basar*, puis
+la destruction annoncée sur *kol-basar*, puis la **berith** posée avec *kol
 basar*, ==ce n'est pas une figure de style qui revient== : c'est le même
 substantif, et il désigne à chaque fois le même bloc — sans qu'on puisse
 décider s'il faut le lire comme un ensemble ou comme une distribution.
@@ -85,7 +85,7 @@ L'hébreu n'a pas de mot pour « aucun ». Il prend *kol* et il le nie.
 
 *Bereshit* 8, la **berith** noachide :
 
-> *weloʾ yikaret kol basar ʿod mi-mei ha-mabbul*
+> *we-loʾ yikkaret kol basar ʿod mi-mei ha-mabbul*
 
 Mot à mot : « et ne sera pas retranchée ==la totalité de la chair== encore, par
 les eaux du **mabbul** ». Le français doit écrire « aucune chair ne sera plus
@@ -105,7 +105,7 @@ ce que ».
 C'est par elle que le corpus embrasse une œuvre d'un seul regard. Le récit
 d'ouverture s'y achève :
 
-> **ʾElohim** examina ==*ʾet kol ʾasher ʿasah*== — et voilà, **tov meʾod**.
+> **ʾElohim** examina ==*ʾet kol ʾasher ʿasah*== — et voilà, **toḇ meʾod**.
 
 Le regard ne porte pas sur les créatures une à une. Il porte sur ==un objet
 unique== que la langue vient de constituer : le-tout-ce-qu'il-a-mis-en-place.
@@ -128,14 +128,14 @@ ensemble==, et c'est cet ensemble-là qui devient sujet, objet, ou partie d'une
 
 Les cent soixante-dix occurrences du corpus écrit, relevées au témoin : cent
 trente et une à l'état construit, trente-sept à l'état absolu, et deux formes
-suffixées — *kullah*, *lekhullam*. Les treize *kol basar* de *Bereshit* 6 à
+suffixées — *kullah*, *le-khullam*. Les treize *kol-basar* de *Bereshit* 6 à
 *Bereshit* 8, la clôture de *Bereshit* 8 sur *ʾet kol*, la négation totalisante
 de la **berith** noachide, et le *kol ʾasher ʿasah* de *Bereshit* 1. La glose
 citée est celle de *Bereshit* 6, verrouillée.
 
 ## Formes
 
-kol · khol · kullah · lekhullam · kol basar · kol ha-ʾaretz · kol ʾasher
+kol · khol · kullah · le-khullam · kol-basar · kol ha-ʾaretz · kol ʾasher
 
 ## Source
 

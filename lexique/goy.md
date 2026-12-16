@@ -35,14 +35,14 @@ Et cette projection rend illisible ce qui suit.
 
 ## Israël est un goy, et le corpus ne s'en cache pas
 
-La promesse dit à [[ʾAvram]] : *je ferai de toi un grand **goy***.
+La promesse dit à [[ʾAḇram]] : *je ferai de toi un grand **goy***.
 
 Ce n'est pas un accident de vocabulaire. ==Être un **goy**, c'est la forme
 normale de l'existence collective==, et la promesse porte exactement là-dessus :
 une descendance, une terre, une organisation, un nom qui compte parmi les
 autres.
 
-Ce qui déplace ce qu'on croit lire ensuite. Quand [[ʾAvraham]] reçoit d'être le
+Ce qui déplace ce qu'on croit lire ensuite. Quand [[ʾAḇraham]] reçoit d'être le
 père d'une *multitude de* **goyim**, il ne s'agit pas d'un rayonnement
 spirituel : il s'agit de ==peuples entiers==, avec leurs rois et leurs langues,
 rattachés à lui.
@@ -73,7 +73,7 @@ partageaient un lemme. Décision de l'auteur : une seule.
 
 ## Formes
 
-goy · goyim · goyei · begoyeihem · goy gadol · iyei hagoyim · kol goyei haʾarets
+goy · goyim · goyei · be-goyeihem · goy gadol · ʾiyyei ha-goyim · kol goyei ha-ʾarets
 
 ## Source
 

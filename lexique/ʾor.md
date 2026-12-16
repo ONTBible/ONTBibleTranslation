@@ -18,7 +18,7 @@ L'ONT écrit la ==or== avec la majuscule là où c'est l'Ordre lui-même qui est
 
 ## Formes
 
-or · haʾor
+ʾor · ha-ʾor
 
 ## Source
 

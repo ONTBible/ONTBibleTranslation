@@ -20,7 +20,7 @@ Mais le corpus dit sur eux une chose qu'on manque presque toujours, et elle est 
 
 *Amos* 9:7 : **YHWH** revendique lui-même la direction de leur migration — ==les Pelishtim, ne les ai-je pas fait monter de Kaftor ?== Dans la même phrase, il rappelle qu'il a fait monter Israël de [[Mitsrayim]].
 
-Le *navi* met donc ==les deux exodes sur le même plan==. Celui qui conduit Israël conduit aussi ses ennemis, et il le dit pour désarmer toute prétention. La table des nations les range chez [[Ḥam]] ; *Amos* rappelle qui les a menés.
+Le *naḇiʾ* met donc ==les deux exodes sur le même plan==. Celui qui conduit Israël conduit aussi ses ennemis, et il le dit pour désarmer toute prétention. La table des nations les range chez [[Ḥam]] ; *Amos* rappelle qui les a menés.
 
 ## Voir aussi
 

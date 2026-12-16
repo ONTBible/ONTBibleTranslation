@@ -12,7 +12,7 @@ Un trou dans la roche.
 
 (*ḥor* / חֹר) désigne le creux, la cavité, l'ouverture percée — le terrier où la bête se glisse, la faille où l'on se met à l'abri du vent. Les Ḥorim sont ==ceux du creux== : ceux dont la demeure est dans la pierre, non posée dessus.
 
-Il faut voir le pays pour entendre le nom. La montagne de [[Seir]] est un massif de grès rouge, tendre, strié, et le vent et l'eau y ont travaillé pendant des millénaires. On n'y bâtit pas d'abord : ==on y taille==. On agrandit une cavité, on lisse une paroi, on creuse un escalier, et l'on obtient une maison qui n'a coûté aucune pierre. C'est le pays qui produira plus tard les façades taillées de Pétra, dans la même roche et par le même geste.
+Il faut voir le pays pour entendre le nom. La montagne de [[Seʿir]] est un massif de grès rouge, tendre, strié, et le vent et l'eau y ont travaillé pendant des millénaires. On n'y bâtit pas d'abord : ==on y taille==. On agrandit une cavité, on lisse une paroi, on creuse un escalier, et l'on obtient une maison qui n'a coûté aucune pierre. C'est le pays qui produira plus tard les façades taillées de Pétra, dans la même roche et par le même geste.
 
 Un **Shem** qui dit l'habitat plutôt que l'ancêtre est rare dans le corpus. La plupart des peuples s'y nomment d'un père — les fils de [[Kenaʿan]], les fils de [[Yawan]]. Ceux-ci se nomment de ==l'endroit où ils dorment==.
 
@@ -20,9 +20,9 @@ Un **Shem** qui dit l'habitat plutôt que l'ancêtre est rare dans le corpus. La
 
 Ils paraissent une fois, dans la campagne des quatre rois de l'orient, et la mention est une ligne d'itinéraire.
 
-[[Kedorlaomer]] et ses alliés descendent en frappant tout ce qui se trouve sur leur route : les [[Refaim]], les [[Zouzim]], les [[ʾEmim]] — puis les Ḥorim dans leur montagne de [[Seir]], jusqu'à [[ʾEl-Paran]] aux abords du désert. Quatre peuples anciens, quatre lieux, et pas un mot d'explication.
+[[Kedorlaʿomer]] et ses alliés descendent en frappant tout ce qui se trouve sur leur route : les **refaʾim**, les [[Zouzim]], les [[ʾEmim]] — puis les Ḥorim dans leur montagne de [[Seʿir]], jusqu'à [[ʾEl-Paʾran]] aux abords du désert. Quatre peuples anciens, quatre lieux, et pas un mot d'explication.
 
-Le texte ne juge pas cette campagne. Il énumère, et ==l'énumération est elle-même l'information== : elle dit l'étendue de ce que ces rois pouvaient balayer, et donc ce que [[ʾAvram]] affrontera avec trois cent dix-huit hommes.
+Le texte ne juge pas cette campagne. Il énumère, et ==l'énumération est elle-même l'information== : elle dit l'étendue de ce que ces rois pouvaient balayer, et donc ce que [[ʾAḇram]] affrontera avec trois cent dix-huit hommes.
 
 ## Ceux qui étaient là avant
 
@@ -30,7 +30,7 @@ Leur fonction dans le corpus est celle d'un ==peuple d'avant==, et ils la partag
 
 Le monde de *Bereshit* 14 n'est pas vide. Il est plein de peuples anciens, de stature redoutable ou de mémoire longue, que le récit nomme au passage sans les raconter. Ils ne sont pas les acteurs de l'alliance — ils sont ==le sol sur lequel elle sera posée==, et le texte tient à ce qu'on sache qu'il y avait quelqu'un.
 
-Et ils seront déplacés. *Deutéronome* 2:12 le dira sans détour : les fils d'==Esav== ont pris la montagne de [[Seir]] aux Ḥorim, comme ==Israel== fera pour le pays de son héritage. Le rapprochement est du texte, non de nous — le corpus regarde sa propre installation à travers celle des autres, ==et ne se donne pas un régime à part==.
+Et ils seront déplacés. *Deutéronome* 2:12 le dira sans détour : les fils d'==Esav== ont pris la montagne de [[Seʿir]] aux Ḥorim, comme ==Israel== fera pour le pays de son héritage. Le rapprochement est du texte, non de nous — le corpus regarde sa propre installation à travers celle des autres, ==et ne se donne pas un régime à part==.
 
 ## Ce que la fiche porte, et ce qu'elle attend
 
@@ -38,11 +38,11 @@ Elle repose sur une seule mention, *Genèse* 14:6, et sur ce que *Devarim* 2 en 
 
 ## Voir aussi
 
-Leur montagne : [[Seir]], le massif de grès qui leur donne leur nom autant qu'il les abrite.
+Leur montagne : [[Seʿir]], le massif de grès qui leur donne leur nom autant qu'il les abrite.
 
-Les autres peuples anciens de la même campagne : [[Refaim]], [[Zouzim]], [[ʾEmim]] — tous nommés en passant, tous frappés, aucun raconté.
+Les autres peuples anciens de la même campagne : **refaʾim**, [[Zouzim]], [[ʾEmim]] — tous nommés en passant, tous frappés, aucun raconté.
 
-Ceux qui les balaient : [[Kedorlaomer]] et ses trois alliés, [[ʾAmrafel]], [[ʾAryokh]], [[Tidʿal]].
+Ceux qui les balaient : [[Kedorlaʿomer]] et ses trois alliés, [[ʾAmrafel]], [[ʾAryokh]], [[Tidʿal]].
 
 ## Source
 

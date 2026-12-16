@@ -16,13 +16,13 @@ Sa portée dépasse de loin celle d'un peuple, et c'est par ==la langue==.
 
 Un fils de [[Shem-fils-de-Noaḥ]] donne donc ==la langue dans laquelle une partie de la Kenesset sera consignée==. Ce n'est pas rien : la table des nations range ici, sans le dire, ==l'instrument de sa propre transmission==.
 
-Et la famille d'[[ʾAvraham]] viendra de là. Paddan-Aram est le pays d'où l'on rappelle les épouses, et le corpus dira d'Israël qu'il descend d'==un Araméen errant==.
+Et la famille d'[[ʾAḇraham]] viendra de là. Paddan-Aram est le pays d'où l'on rappelle les épouses, et le corpus dira d'Israël qu'il descend d'==un Araméen errant==.
 
 ## Voir aussi
 
 Sa maison : [[Shem-fils-de-Noaḥ]] son père ; ses frères [[ʿElam]], [[ʾAssur]], [[ʾArpakhshad]], [[Loud]].
 
-Ses fils : [[ʿOust]], [[Ḥoul]], [[Geter]], [[Mash]].
+Ses fils : [[ʿOuts]], [[Ḥoul]], [[Geter]], [[Mash]].
 
 Ce que sa langue porte : le *Sefar Gibbaraya*, et des parties de *Daniel* et d'*Ezra*.
 

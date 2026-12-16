@@ -84,7 +84,7 @@ dit le fils.==
 Le corpus prononce ce mot pour la première fois dans la bouche d'un homme qui
 se vante.
 
-[[Lamekh-fils-de-Metoushael|Lamekh]] convoque ses deux **ʾishah** — [[ʿAdah]]
+[[Lamekh-fils-de-Metoushael|Lamekh]] convoque ses deux **ʾishshah** — [[ʿAdah]]
 et [[Tsillah]] — et leur demande d'écouter. C'est le premier poème de l'ONT, et
 il est bâti comme les poèmes hébreux : deux fois la même phrase, la seconde
 ==montant d'un cran== sur la première.
@@ -96,7 +96,7 @@ La seconde ligne doit renchérir, et le mot par lequel elle renchérit est
 celui-ci. La seconde atteinte est ==moindre== — une meurtrissure, non une
 blessure —, et celui qu'il a tué pour elle est ==plus jeune==. ==La
 disproportion est dans le vocabulaire avant d'être dans le récit==, et c'est
-lui qui l'y met, pour être admiré de ses **ʾishah**.
+lui qui l'y met, pour être admiré de ses **ʾishshah**.
 
 ## Et l'autre bout du même mot
 
@@ -126,7 +126,7 @@ viennent de la même racine, aussi.
 
 ## Formes
 
-yeled · hayeled · yeladim · hayeladim · yaldeihen · yeladav
+yeled · ha-yeled · yeladim · ha-yeladim · yaldeihen · yeladaw
 
 ## Source
 

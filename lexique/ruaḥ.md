@@ -4,7 +4,7 @@
 
 *ROU-aḥ* — deux syllabes, accent sur la première.
 
-Le *ou* comme dans « loup ». Le *ch* final est un ==het== : un souffle raclé au fond de la gorge, ==jamais « rouche »==.
+Le *ou* comme dans « loup ». Le *ḥ* final est un ==het== : un souffle raclé au fond de la gorge, ==jamais « rouche »==.
 
 Et le *a* qui le précède n'est pas une voyelle du mot : c'est le ==patach
 furtif==, un /a/ que l'hébreu glisse avant un het ou un ayin final pour qu'il
@@ -20,7 +20,7 @@ Regarde ce que ça implique de la mort. Quand la ==Ruaḥ== se retire, ce qui re
 
 Le corpus distingue soigneusement trois mots qu'on confond toujours. La **Nefesh** est la vie concrète, celle qui a soif — et les bêtes en ont autant que l'homme. La **Neshamah** est le souffle reçu par contact direct, bouche contre narines, et l'adam seul le reçoit. La ==Ruaḥ== est ce qui meut, chez l'homme comme dans le monde. Trois mots, trois opérations, aucun n'est « l'âme ».
 
-Et c'est cette même ==Ruaḥ== qui, dans *Ésaïe* 11:2, repose sur le roi promis en portant six capacités — **ḥokhmah**, **binah**, **ʿetsah**, **gevurah**, **daʿat**, **yirah**. Non pas six dons posés côte à côte : ce que fait ==la Ruaḥ ha-Qodesh== quand elle repose sur quelqu'un.
+Et c'est cette même ==Ruaḥ== qui, dans *Ésaïe* 11:2, repose sur le roi promis en portant six capacités — **ḥokhmah**, **binah**, **ʿetsah**, **geḇurah**, **daʿat**, **yirʾah**. Non pas six dons posés côte à côte : ce que fait ==la Ruaḥ ha-Qodesh== quand elle repose sur quelqu'un.
 
 ## Source
 

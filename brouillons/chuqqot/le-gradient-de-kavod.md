@@ -19,7 +19,7 @@ escalier, des paliers, une hauteur. Ce n'est pas ce que le corpus décrit.
 
 ### Ce qui gradue n'est pas la hauteur, c'est le poids
 
-Le mot est **kavod**, et il vient de *kaved* (*kaved* / כָּבֵד) — ==être lourd,
+Le mot est **kaḇod**, et il vient de *kaḇed* (*kaḇed* / כָּבֵד) — ==être lourd,
 peser==.
 
 Ce n'est donc pas une gloire au sens d'un éclat ou d'une réputation. C'est ==la
@@ -27,7 +27,7 @@ densité de présence== d'une réalité : son poids d'existence.
 
 Alors la structure du cosmos n'est pas une distance à parcourir. C'est ==un
 gradient de densité==. Ce qui sépare une zone d'une autre n'est pas un nombre de
-lieues : c'est ==combien de **kavod** on peut y soutenir sans être détruit==.
+lieues : c'est ==combien de **kaḇod** on peut y soutenir sans être détruit==.
 
 ### Pourquoi il faut que ce soit gradué
 
@@ -55,11 +55,11 @@ Dans le sanctuaire, il y a un voile — le *parokhet*. On croit qu'il sépare de
 pièces. Il fait autre chose : il ==gère une transition de densité==. De part et
 d'autre, ce qu'il faut être pour se tenir là n'est pas le même.
 
-Dans le cosmos, il y a le *raqia*, la Voûte. Et il fait ==exactement la même
+Dans le cosmos, il y a le *raqiaʿ*, la Voûte. Et il fait ==exactement la même
 chose==, à l'autre échelle.
 
 - dans le *Bayit*, le *parokhet* — entre le Lieu et le Lieu très **qodesh**
-- dans le cosmos, le *raqia* — entre l'espace habitable et ce qui est au-dessus
+- dans le cosmos, le *raqiaʿ* — entre l'espace habitable et ce qui est au-dessus
 
 Ce n'est pas une comparaison poétique. ==C'est le même édifice==, décrit deux
 fois : le sanctuaire est une maquette du cosmos, le cosmos est le sanctuaire en
@@ -90,7 +90,7 @@ Rendre « le septième firmament » ne serait pas une précision : ce serait
 
 ==Ce qui ne veut pas dire que l'étagement n'existe pas.== Il existe, et il se
 rend pleinement : les zones, ce qui les peuple, ce qu'il faut pour y tenir. Le
-gradient de **kavod** est hébreu, et il se restitue entier.
+gradient de **kaḇod** est hébreu, et il se restitue entier.
 
 > ==On rend ce que la zone fait. On ne rend pas le rang qu'elle occupe.==
 
@@ -134,10 +134,10 @@ La première ḥuqqah a posé que l'**ʿolam** dépend du **kli** — de ce qui 
 à recevoir. Le gradient dit ==pourquoi== l'aptitude compte à ce point.
 
 Un **kli** ne se contente pas de percevoir plus ou moins. Il ==soutient== plus ou
-moins de **kavod**. Ce n'est pas une question d'acuité, c'est une question de
+moins de **kaḇod**. Ce n'est pas une question d'acuité, c'est une question de
 ==résistance==.
 
-D'où la fonction du **naviʾ**, telle que la cinquième ḥuqqah la donne : il n'est
+D'où la fonction du **naḇiʾ**, telle que la cinquième ḥuqqah la donne : il n'est
 pas seulement celui qui voit plus loin. Il est ==celui qui transforme
 l'intensité== — qui la rend portable pour ceux qui ne la soutiendraient pas.
 ==Son **basar** est ce qui absorbe l'écart.==
@@ -174,19 +174,19 @@ textes qui comptent se trompent sur ce qu'ils ont vu.
 
 ### Notes de la ḥuqqah
 
-- *==Cette ḥuqqah est écrite d'après une conversation de l'auteur==, déposée dans *restranscriptions/*, qui s'ouvre sur sa question — *« 7 cieux ou 3 ? »* — et se referme sur sa propre formulation : *« les shamayim de shamayim sont ce que c'est le Saint des Saints, comme si les cieux est temple, temple stratifié, et la stratification est nécessairement et structurellement liée à la **kavod** **YHWH** »*. C'est cette phrase qui est l'énoncé ; le reste la déplie.*
+- *==Cette ḥuqqah est écrite d'après une conversation de l'auteur==, déposée dans *restranscriptions/*, qui s'ouvre sur sa question — *« 7 cieux ou 3 ? »* — et se referme sur sa propre formulation : *« les shamayim de shamayim sont ce que c'est le Saint des Saints, comme si les cieux est temple, temple stratifié, et la stratification est nécessairement et structurellement liée à la **kaḇod** **YHWH** »*. C'est cette phrase qui est l'énoncé ; le reste la déplie.*
 
 - *==Elle est en partie déjà dans le document de référence.== Le §6 a été réécrit le 30 août sur cette même matière, et il porte le gradient, l'homologie du *raqia* et du *parokhet*, et le refus de compter. La ḥuqqah ne le redit pas pour le plaisir : le §6 s'adresse ==au traducteur== et dit ce qu'il faut rendre ; celle-ci s'adresse ==au lecteur== et dit pourquoi. ==À trancher par l'auteur== si cette duplication doit être réduite d'un côté ou de l'autre.*
 
 - *==Trois termes travaillent ici sans être déclarés== : *raqia*, la Voûte — traduit au §3.2, donc pas un intraduisible ; *parokhet*, le voile du sanctuaire, qui n'a encore aucune occurrence dans le corpus écrit ; et *shamayim*, également traduit. ==À trancher par l'auteur== le jour où *Shemot* fera paraître le *parokhet*.*
 
-- *==Ce que la ḥuqqah laisse dehors.== La matière porte le parallèle entre le **naviʾ** et le **malʾakh**, qui fait l'objet de la cinquième ḥuqqah, et une application à la constitution propre de l'auteur, qui appartient à son archive personnelle. Elle porte aussi une lecture du trône et du **kavod** que le §7 réserve à l'auteur — *Yehezqel* et le Nom divin.*
+- *==Ce que la ḥuqqah laisse dehors.== La matière porte le parallèle entre le **naḇiʾ** et le **malʾakh**, qui fait l'objet de la cinquième ḥuqqah, et une application à la constitution propre de l'auteur, qui appartient à son archive personnelle. Elle porte aussi une lecture du trône et du **kaḇod** que le §7 réserve à l'auteur — *Yehezqel* et le Nom divin.*
 
 ### Ce que la ḥuqqah engage dans le corpus
 
 - *Exode* 33:20 (à écrire) — *l'homme ne peut me voir et vivre*, la raison du gradient.
 - *Exode* 26:33 (à écrire) — le *parokhet*, et ce qu'il sépare.
-- *Genèse* 1:6-8 (verrouillé) — le *raqia*, tendu entre les eaux.
+- *Genèse* 1:6-8 (verrouillé) — le *raqiaʿ*, tendu entre les eaux.
 - *Genèse* 7:11 (verrouillé) — les écluses d'en haut, qui supposent les eaux retenues.
 - *Deutéronome* 10:14 et *1 Rois* 8:27 (à écrire) — *shemey ha-shamayim*, l'ambiguïté maintenue.
 - *Toledot Adam ve-Ḥawwah* (brouillon) — Eden comme Lieu très **qodesh**, l'homologie déjà inscrite dans sa table des motifs.

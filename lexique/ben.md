@@ -52,17 +52,17 @@ maison, une espèce, une classe d'âge, un ordre céleste. La filiation est
 
 ## La scène qui le prouve, et c'est une plainte
 
-[[ʾAvram]] n'a pas d'enfant. Il le dit à **YHWH** de la façon la plus nue qui
+[[ʾAḇram]] n'a pas d'enfant. Il le dit à **YHWH** de la façon la plus nue qui
 soit — *je m'en vais sans enfant* — et il nomme celui qui héritera à sa place :
-*ben-meshiq beiti*, ==l'héritier de ma maison==, qui est [[ʾEliezer]].
+*ben-meshiq beiti*, ==l'héritier de ma maison==, qui est [[ʾEliʿezer]].
 
 Le mot qu'il emploie pour désigner ce non-fils est *ben*. Il dit ==fils de ma
 maison== pour parler de l'homme qui héritera ==faute de fils==.
 
-C'est là qu'on touche la chose. [[ʾAvram]] ne fait pas un jeu de mots
-malheureux : il emploie ==le mot exact==. [[ʾEliezer]] est bien un *ben* — il
+C'est là qu'on touche la chose. [[ʾAḇram]] ne fait pas un jeu de mots
+malheureux : il emploie ==le mot exact==. [[ʾEliʿezer]] est bien un *ben* — il
 appartient à cette maison, il en répond, elle lui reviendra. Ce qui lui manque
-n'est pas l'appartenance, ==c'est le sang==. Et la plainte d'[[ʾAvram]] tient
+n'est pas l'appartenance, ==c'est le sang==. Et la plainte d'[[ʾAḇram]] tient
 tout entière dans cet écart que le mot ne marque pas.
 
 Le français doit choisir entre « fils » et « serviteur », et en choisissant il
@@ -81,8 +81,8 @@ politique écrite avec ce mot-là.
 
 Et c'est aussi pourquoi la formule fonctionne dans l'autre sens. Quand deux
 filles de [[Lot]] enfantent, l'un des nouveau-nés reçoit pour nom
-[[Ben-Ammi]] — ==fils de mon parent== —, et le texte ajoute qu'il est l'ancêtre
-des *benei Ammon*. ==Un peuple entier tient dans le mot qui a servi à nommer un
+[[Ben-ʿAmmi]] — ==fils de mon parent== —, et le texte ajoute qu'il est l'ancêtre
+des *benei ʿAmmon*. ==Un peuple entier tient dans le mot qui a servi à nommer un
 nourrisson.==
 
 ## Il n'est pas l'enfanté
@@ -97,8 +97,8 @@ d'être né. *Ben* regarde ==vers le haut et autour==, vers ce dont on relève.
 ## Ce sur quoi cette fiche repose
 
 *Bereshit* 6 pour les *benei ha-ʾelohim*, *Bereshit* 11 pour les *benei
-haʾadam*, *Bereshit* 15 pour [[ʾEliezer]] et le *ben-bayit*, *Bereshit* 16 et 17
-pour l'âge dit en filiation, *Bereshit* 19 pour [[Ben-Ammi]]. Les généalogies de
+haʾadam*, *Bereshit* 15 pour [[ʾEliʿezer]] et le *ben-bayit*, *Bereshit* 16 et 17
+pour l'âge dit en filiation, *Bereshit* 19 pour [[Ben-ʿAmmi]]. Les généalogies de
 *Bereshit* 5, 10 et 11 en portent la masse.
 
 Ce mot traverse tout le corpus et il en est l'un des plus fréquents : cette
@@ -107,15 +107,15 @@ ailleurs — et en particulier le jour où *ben ʾadam* deviendra un titre.
 
 ## Voir aussi
 
-*bat*, son exact pendant féminin. *ʾav*, qui fait le même travail par l'autre
+*bat*, son exact pendant féminin. *ʾaḇ*, qui fait le même travail par l'autre
 bout. *yeled*, l'enfanté. *bayit*, la maison dont on est le *ben*. *toledot*,
 la formule qui structure les listes. **shem**, qui fait exister ce que la liste nomme.
 
 ## Formes
 
-ben · benei · beno · ben-bayit · ben-baqar · ben nekhar ·
-ben-meshiq · ben-meah shanah · ben-shemonim shanah · ben-shemonat yamim ·
-benei ha-elohim · benei haʾadam
+ben · benei · beno · ben-bayit · ben-baqar · ben-nekhar ·
+ben-meshiq · ben-meʾah shanah · ben-shemonim shanah · ben-shemonat yamim ·
+benei ha-ʾelohim · benei ha-ʾadam
 
 ## Source
 

@@ -30,15 +30,15 @@ Ce que la formule dit, le §2.4 le fixe : *et il advint, et demeura conformémen
 - ==et demeura== — elle n'a pas eu lieu puis cessé ;
 - ==conformément== — elle a eu lieu ==dans la forme que la parole avait posée==, et pas dans une autre.
 
-Retire *ken* et il ne reste qu'un constat. Garde-le et tu as ==une vérification== : ce qui a été formulé et ce qui est advenu ==se recouvrent==. C'est le mot qui ferme la boucle entre le **davar** et le fait.
+Retire *ken* et il ne reste qu'un constat. Garde-le et tu as ==une vérification== : ce qui a été formulé et ce qui est advenu ==se recouvrent==. C'est le mot qui ferme la boucle entre le **daḇar** et le fait.
 
 ## Un usage voisin
 
-*aḥarei-khen* — « après cela », littéralement ==après cette façon-là==. Le mot y sert de repère dans le temps plutôt que dans la manière, et le corpus l'emploie pour enchaîner deux scènes.
+*ʾaḥarei-khen* — « après cela », littéralement ==après cette façon-là==. Le mot y sert de repère dans le temps plutôt que dans la manière, et le corpus l'emploie pour enchaîner deux scènes.
 
 ## Formes
 
-ken · khen · aḥarei-khen
+ken · khen · ʾaḥarei-khen
 
 ## Source
 

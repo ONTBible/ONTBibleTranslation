@@ -653,9 +653,20 @@ def controles(vault):
         # Haran (הָרָן, he) percute Ḥaran (חָרָן, het) — la conflation du
         # 8 septembre, refaite par l'instrument qui devait la voir. Relevé le
         # 16 décembre 2026 en fusionnant la passe du het (#148).
-        t = re.sub(r"['\u2019\u02bc]", "", cle_savante(texte))
+        #
+        # Et la regex qui suit doit les garder aussi : elle les supprimait, si
+        # bien que shaḇat et shaḥat tombaient tous deux sur « shaat ». Le test
+        # de Haran passait par accident — « aran » diffère encore de « haran ».
+        # Relevé le 16 décembre 2026 par la passe de la graphie.
+        apostrophes = r"['\u2019\u02bc]"
         if demi_anneaux_signifiants:
-            return re.sub(r"[^a-z0-9\u02be\u02bf]+", "-", t).strip("-")
+            t = re.sub(apostrophes, "", cle_savante(texte))
+            garde = "a-z0-9\u02be\u02bf" + LETTRES_SAVANTES.casefold()
+            return re.sub(f"[^{garde}]+", "-", t).strip("-")
+        # L'ancienne règle, d'avant fcc0a94b : toute marque tombe, ḥ compris.
+        decompose = unicodedata.normalize("NFD", texte)
+        t = "".join(c for c in decompose if not unicodedata.combining(c)).casefold()
+        t = re.sub(apostrophes, "", t)
         return re.sub(r"[^a-z0-9]+", "-", re.sub(r"[\u02be\u02bf]", "", t)).strip("-")
 
     fiches = sorted((vault / "lexique").glob("*.md"))

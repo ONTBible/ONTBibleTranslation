@@ -18,15 +18,15 @@ Trois formes, et le corpus les emploie toutes trois dès *Bereshit* :
 
 - ==Mitsri== (מִצְרִי), un homme — *Genèse* 39:1, où celui qui achète un esclave descendu de [[Kenaʿan]] est nommé *ʾish mitsri* : un **ʾish**, et de là-bas.
 - ==Mitsrit== (מִצְרִית), une femme — *Genèse* 16:1, et c'est [[Hagar]].
-- ==Mitsrim== (הַמִּצְרִים), le peuple — *Genèse* 12:12, quand [[ʾAvram]] descend et redoute ce qu'ils feront en voyant [[Sarai]].
+- ==Mitsrim== (הַמִּצְרִים), le peuple — *Genèse* 12:12, quand [[ʾAḇram]] descend et redoute ce qu'ils feront en voyant [[Sarai]].
 
 ## La shifḥah dans la tente
 
 Il y a une **shifḥah** dans la tente de [[Sarai]], et le texte ne dit d'elle que deux choses : elle est *mitsrit*, et son **Shem** est [[Hagar]] (*Genèse* 16:1).
 
-Ce n'est pas un état civil. Ce mot-là dit ==d'où elle vient et par quel chemin elle est arrivée là== : [[ʾAvram]] est descendu en [[Mitsrayim]] quand la famine pressait, il en est remonté avec des troupeaux et des serviteurs, et elle est ce qu'il en a rapporté. Un seul mot, posé avant même son **Shem**, et la descente du chapitre 12 se tient à nouveau dans la tente au chapitre 16.
+Ce n'est pas un état civil. Ce mot-là dit ==d'où elle vient et par quel chemin elle est arrivée là== : [[ʾAḇram]] est descendu en [[Mitsrayim]] quand la famine pressait, il en est remonté avec des troupeaux et des serviteurs, et elle est ce qu'il en a rapporté. Un seul mot, posé avant même son **Shem**, et la descente du chapitre 12 se tient à nouveau dans la tente au chapitre 16.
 
-Le corpus construit longtemps à l'avance. [[Hagar]] la Mitsrit sera affligée — *anah* — par sa maîtresse ; et c'est du même verbe que la descendance d'[[ʾAvraham]] sera un jour affligée ==en [[Mitsrayim]]==. Le mot qui la désigne porte déjà ==le nom du lieu où ce verbe-là reviendra==.
+Le corpus construit longtemps à l'avance. [[Hagar]] la Mitsrit sera affligée — *anah* — par sa maîtresse ; et c'est du même verbe que la descendance d'[[ʾAḇraham]] sera un jour affligée ==en [[Mitsrayim]]==. Le mot qui la désigne porte déjà ==le nom du lieu où ce verbe-là reviendra==.
 
 ## Quand le pays veut dire le peuple
 

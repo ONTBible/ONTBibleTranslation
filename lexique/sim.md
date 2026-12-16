@@ -18,7 +18,7 @@ Dans un monde où exister c'est ==occuper une place assignée==, un verbe qui di
 
 *Sim* est celui du geste qui ==met chaque chose où elle doit être==. On le trouve pour disposer les pierres, établir des frontières, placer un homme à un poste. Il ne crée rien : ==il ordonne ce qui existe déjà==.
 
-C'est la différence avec *bara*, qui inaugure une existence fonctionnelle, et avec *asah*, qui met en place concrètement. *Sim* vient après : ==il range==.
+C'est la différence avec *bara*, qui inaugure une existence fonctionnelle, et avec *ʿasah*, qui met en place concrètement. *Sim* vient après : ==il range==.
 
 ## Un emploi qui va plus loin
 
@@ -32,7 +32,7 @@ Les emplois de *Bereshit*, et le contraste avec *natan*, dont la fiche est voisi
 
 ## Formes
 
-sim · wayasem · sam · lasim · yasim
+sim · wa-yasem · sam · lasim · yasim
 
 ## Source
 

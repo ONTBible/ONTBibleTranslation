@@ -14,17 +14,17 @@ C'est l'un des rares noms de cette liste dont l'histoire écrite ailleurs confir
 
 Ce que le corpus en fait est frappant, et c'est une structure qu'il répète.
 
-Les *Neviʾim* les désignent comme ==l'instrument du **mishpat** de **YHWH** sur [[Bavel]]==. *Ésaïe* 13:17 : *j'excite contre eux les* ==Madai==. *Jérémie* 51:11 le reprend.
+Les *Neḇiʾim* les désignent comme ==l'instrument du **mishpat** de **YHWH** sur [[Baḇel]]==. *Ésaïe* 13:17 : *j'excite contre eux les* ==Madai==. *Jérémie* 51:11 le reprend.
 
-Regardez ce que ça produit dans la table. ==Madai== est fils de [[Yafet]] ; ==Bavel== relève de la lignée de [[Ḥam]] par [[Koush]] et [[Nimrod]]. ==Une lignée exécute donc le jugement prononcé sur une autre==, et le jugement, lui, vient de la lignée de [[Shem-fils-de-Noaḥ]] par les *neviʾim*.
+Regardez ce que ça produit dans la table. ==Madai== est fils de [[Yafet]] ; ==Baḇel== relève de la lignée de [[Ḥam]] par [[Koush]] et [[Nimrod]]. ==Une lignée exécute donc le jugement prononcé sur une autre==, et le jugement, lui, vient de la lignée de [[Shem-fils-de-Noaḥ]] par les *neḇiʾim*.
 
 Les trois maisons de [[Noaḥ]] tiennent chacune un rôle dans le même événement. Ce n'est pas une hiérarchie de valeur : c'est ==une répartition de fonctions==, et c'est ainsi que la table des nations doit se lire.
 
 ## Voir aussi
 
-Sa maison : [[Yafet]] son père ; ses frères [[Gomer]], [[Magog]], [[Yawan]], [[Tuval]], [[Meshekh]], [[Tiras]].
+Sa maison : [[Yafet]] son père ; ses frères [[Gomer]], [[Magog]], [[Yawan]], [[Tuḇal]], [[Meshekh]], [[Tiras]].
 
-Ce sur quoi il agit : [[Bavel]], et le **mishpat** que les *neviʾim* prononcent.
+Ce sur quoi il agit : [[Baḇel]], et le **mishpat** que les *neḇiʾim* prononcent.
 
 ## Source
 

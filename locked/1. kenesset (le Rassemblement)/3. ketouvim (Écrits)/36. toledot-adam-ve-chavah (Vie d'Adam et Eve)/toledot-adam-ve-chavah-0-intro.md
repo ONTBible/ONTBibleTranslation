@@ -20,7 +20,7 @@ Titre & **Shem** — *Toledot Adam ve-Ḥawwah* (תּוֹלְדוֹת אָדָם
 Dans l'ordre canonique ONT, ce livre est le *n° 36*, dans les *Ketouvim* (mode d'habitation intérieure), juste avant le n° 37 *Sefar Gibbaraya*. C'est un *cas limite* : un livre qui pense encore dans le monde hébreu, mais qui ne nous vient qu'en grec. Il n'est donc pas *traduit* mais *reconstruit* — le témoin grec commande la trame, l'ontologie vient des sources hébraïques.
 
 *Datation — à ne pas confondre (voir standard §B).* L'histoire ontologico-fonctionnelle distingue :
-- *émergence* : la réalité — l'humanité dépouillée de la **kavod** — entre dans le monde *dès ==Eden==*, à la rupture de *Bereshit* 3 ;
+- *émergence* : la réalité — l'humanité dépouillée de la **kaḇod** — entre dans le monde *dès ==Eden==*, à la rupture de *Bereshit* 3 ;
 - *transmission* : la tradition adamique était *courante* dans le judaïsme du Second Temple ;
 - *consignation* : le témoin grec est mis par écrit vers le *Iᵉʳ siècle* de l'ère, et copié au Moyen Âge.
 
@@ -38,7 +38,7 @@ Ce régime n'est pas un défaut du livre — c'est sa nature. De même que la To
 
 > *Qu'est devenue l'humanité après la rupture avec la présence ?*
 
-Sa réponse n'est pas l'annihilation, mais l'*exil* : l'humanité survit — mais dépouillée de la **kavod**, chassée d'Eden, mortelle, et pourtant demeurée orientée vers une présence devenue inaccessible. Là où *Bereshit* est sobre, ce livre déploie l'implicite : la mémoire de la gloire, la nostalgie d'Eden, le poids de l'exil.
+Sa réponse n'est pas l'annihilation, mais l'*exil* : l'humanité survit — mais dépouillée de la **kaḇod**, chassée d'Eden, mortelle, et pourtant demeurée orientée vers une présence devenue inaccessible. Là où *Bereshit* est sobre, ce livre déploie l'implicite : la mémoire de la gloire, la nostalgie d'Eden, le poids de l'exil.
 
 ## Comment lire ce livre
 
@@ -49,25 +49,25 @@ Sa réponse n'est pas l'annihilation, mais l'*exil* : l'humanité survit — mai
 - *la pénitence méritoire dans les fleuves* et *l'« huile de miséricorde » messianique* — surcouches, retirées.
 - *la « satanologie » — testée motif par motif, non écartée en bloc* : **ha-satan** comme *fonction* (l'accusateur qui se transfigure en lumière) est *admis* au corps, car corroboré par Shaul (2 Co 11:14) ; restent dehors le Satan-nom-propre *dualiste* et l'identification *serpent = Satan* — le serpent reste le *naḥash* fonctionnel de *Bereshit* 3.
 
-*Les trois niveaux et la division du travail.* Niveau 1 (corps, leur voix) : un savoir direct, vécu, simplement dit — les personnages *ne théorisent pas*. Niveau 2 (gloses, notre voix) : c'est là qu'on déploie les termes recouvrés (**kavod**, **Sheʾol**, **nefesh**). Niveau 3 : (translittération / hébreu). *Cette introduction portant le cadre, les gloses du corps restent légères.*
+*Les trois niveaux et la division du travail.* Niveau 1 (corps, leur voix) : un savoir direct, vécu, simplement dit — les personnages *ne théorisent pas*. Niveau 2 (gloses, notre voix) : c'est là qu'on déploie les termes recouvrés (**kaḇod**, **Sheʾol**, **nefesh**). Niveau 3 : (translittération / hébreu). *Cette introduction portant le cadre, les gloses du corps restent légères.*
 
-*La voix.* Un cadre à la 3ᵉ personne (registre *toledot*) enchâsse un *témoignage à la première personne* : au chapitre central, [[Ḥawwah]] témoigne elle-même de la Chute et de la **kavod** perdue — car seul celui qui a porté la gloire peut attester de sa perte.
+*La voix.* Un cadre à la 3ᵉ personne (registre *toledot*) enchâsse un *témoignage à la première personne* : au chapitre central, [[Ḥawwah]] témoigne elle-même de la Chute et de la **kaḇod** perdue — car seul celui qui a porté la gloire peut attester de sa perte.
 
 ## Vue d'ensemble
 
-Le livre suit l'arc de la fin d'Adam. **ʾAdam**, au terme de sa mesure, tombe malade — la première mort — et rassemble ses enfants, qui ne connaissent pas encore la douleur. [[Ḥawwah]] et [[Shet]] vont supplier à la porte d'Eden l'onction de l'arbre de la Vie ; une bête se dresse contre [[Shet]] en chemin, et l'envoyé céleste refuse : le temps fixé n'est pas venu. De retour, *==Ḥawwah== témoigne* : elle dit comment le serpent les a fait dévier, et comment ils furent dénudés de la **kavod**. Puis **ʾAdam** meurt — il rend la **Neshamah**, retourne à la poussière, descend au **Sheʾol** ; les luminaires s'obscurcissent ; ses fils l'ensevelissent dans l'enceinte d'Eden. [[Ḥawwah]] meurt à son tour, et repose auprès de lui ; la mémoire de la gloire perdue demeure parmi leurs fils.
+Le livre suit l'arc de la fin d'Adam. **ʾAdam**, au terme de sa mesure, tombe malade — la première mort — et rassemble ses enfants, qui ne connaissent pas encore la douleur. [[Ḥawwah]] et [[Shet]] vont supplier à la porte d'Eden l'onction de l'arbre de la Vie ; une bête se dresse contre [[Shet]] en chemin, et l'envoyé céleste refuse : le temps fixé n'est pas venu. De retour, *==Ḥawwah== témoigne* : elle dit comment le serpent les a fait dévier, et comment ils furent dénudés de la **kaḇod**. Puis **ʾAdam** meurt — il rend la **Neshamah**, retourne à la poussière, descend au **Sheʾol** ; les luminaires s'obscurcissent ; ses fils l'ensevelissent dans l'enceinte d'Eden. [[Ḥawwah]] meurt à son tour, et repose auprès de lui ; la mémoire de la gloire perdue demeure parmi leurs fils.
 
 ## Caractéristiques particulières
 
 | Motif | Ce qu'il porte | Ancrage |
 |---|---|---|
-| La **kavod** perdue | la nudité découverte n'est pas celle du corps mais le dépouillement de la gloire fonctionnelle | *kol kevod Adam* — Qumrân (1QS 4:22-23 ; CD 3:20 ; 1QHᵃ 4:14-15) ; 4Q504 ; Ben Sira 49:16 |
-| *Rupture → mort* | la mort entrée par la **ḥattat** ; retour à la poussière, non envol de l'âme | *Bereshit* 2-3 ; *Jubilés* 4:29-30 |
+| La **kaḇod** perdue | la nudité découverte n'est pas celle du corps mais le dépouillement de la gloire fonctionnelle | *kol keḇod ʾAdam* — Qumrân (1QS 4:22-23 ; CD 3:20 ; 1QHᵃ 4:14-15) ; 4Q504 ; Ben Sira 49:16 |
+| *Rupture → mort* | la mort entrée par la **ḥattaʾt** ; retour à la poussière, non envol de l'âme | *Bereshit* 2-3 ; *Jubilés* 4:29-30 |
 | *Eden-sanctuaire / sépulture* | **ʾAdam** enseveli dans l'enceinte d'où il fut tiré | *Jubilés* 8:19 ([[ʿEden]] = Saint des Saints) ; 4:29 |
 | *Les vivants désalignés* | les bêtes ne reconnaissent plus l'**ʾAdam** dé-glorifié — le négatif de *radah* | *Genèse* 1:26-28 |
 | *La transmission* | [[Shet]] garde la mémoire de la gloire perdue | Josèphe, *Ant.* 1.70-71 |
 
-Le motif de la **kavod** perdue est le centre de gravité : retrouvé verbatim en hébreu à Qumrân, il prouve que la reconstruction *recouvre* un réel plutôt qu'elle ne le projette.
+Le motif de la **kaḇod** perdue est le centre de gravité : retrouvé verbatim en hébreu à Qumrân, il prouve que la reconstruction *recouvre* un réel plutôt qu'elle ne le projette.
 
 ## Échos dans la Berit Hadashah
 
@@ -75,21 +75,21 @@ Le motif de la **kavod** perdue est le centre de gravité : retrouvé verbatim e
 
 Une convergence, elle, est plus qu'un écho : Shaul dit que *l'accusateur se transfigure en envoyé de lumière* (*El HaQorintiyim* — 2 Co 11:14) — exactement la seconde approche de **ha-satan**, et il en tire peut-être de cette tradition même. Là, la résonance ne projette rien : elle *corrobore* un réel que le livre porte — ce pourquoi ce motif, lui, entre au corps. De même, la *Berit Hadashah* re-corrobore d'autres réels qu'un premier filtrage avait coupés à tort : *==Mikhaʾel== ministre à la sépulture d'un juste* (Yehudah 9 ; Luqas 16:22), l'*immersion de retour* (Yohanan, Marqus 1:4), la *vision du char* (2 Co 12 ; Ez 1).
 
-Mais toute résonance n'entre pas au corps. Yohanan reconnaît *après coup* que l'antique serpent est **ha-satan** (*Maḥazeh Yohanan* — Rev 12:9). C'est une reconnaissance *seconde* : dans le témoignage de [[Ḥawwah]] — la vérité primordiale — le serpent reste la créature, car la **ḥattat** est *humaine* ; l'identifier à un dieu rival déplacerait la faute hors de l'humain (dualisme). Cette reconnaissance demeure donc ici, aux Échos, non dans la voix primordiale.
+Mais toute résonance n'entre pas au corps. Yohanan reconnaît *après coup* que l'antique serpent est **ha-satan** (*Maḥazeh Yohanan* — Rev 12:9). C'est une reconnaissance *seconde* : dans le témoignage de [[Ḥawwah]] — la vérité primordiale — le serpent reste la créature, car la **ḥattaʾt** est *humaine* ; l'identifier à un dieu rival déplacerait la faute hors de l'humain (dualisme). Cette reconnaissance demeure donc ici, aux Échos, non dans la voix primordiale.
 
 ## Plan
 
-*Arc central (V1) :* ① la maladie d'Adam et le rassemblement des enfants → ② la quête du remède et la bête → ③ le témoignage de [[Ḥawwah]] (la **kavod** perdue) → ④ la mort et l'ensevelissement d'Adam en [[ʿEden]] → ⑤ la mort de [[Ḥawwah]].
+*Arc central (V1) :* ① la maladie d'Adam et le rassemblement des enfants → ② la quête du remède et la bête → ③ le témoignage de [[Ḥawwah]] (la **kaḇod** perdue) → ④ la mort et l'ensevelissement d'Adam en [[ʿEden]] → ⑤ la mort de [[Ḥawwah]].
 
-*Arc complet (au-delà de la V1) :* en amont, le monde alourdi après l'expulsion et la lignée ([[Qayin]], [[Hevel]], [[Shet]]) ; en aval, les tablettes de [[Shet]] — le livre comme mémoire consignée.
+*Arc complet (au-delà de la V1) :* en amont, le monde alourdi après l'expulsion et la lignée ([[Qayin]], [[Heḇel]], [[Shet]]) ; en aval, les tablettes de [[Shet]] — le livre comme mémoire consignée.
 
 ## Repères
 
 - **Sheʾol** (*Sheʾol* / שְׁאוֹל) — *intraduisible neuf*, introduit par ce livre : le domaine des morts dans l'attente, non « l'enfer ».
-- **teshuvah** (*teshuvah* / תְּשׁוּבָה) — *intraduisible neuf* : le retour, le réalignement vers la présence quittée — non « repentance » (culpabilité) ni « pénitence » (mérite). Parallèle à **ʾemunah**.
+- **teshuḇah** (*teshuḇah* / תְּשׁוּבָה) — *intraduisible neuf* : le retour, le réalignement vers la présence quittée — non « repentance » (culpabilité) ni « pénitence » (mérite). Parallèle à **ʾemunah**.
 - **ha-satan** (*ha-satan* / הַשָּׂטָן) — **intraduisible neuf (provisoire — définitif à *Iyov*)** : l'accusateur, la *fonction* d'accusation du Conseil ; l'article « ha- » marque la fonction, non un nom propre. Retrouvé sous le grec via le mapping Septante ↔ Kenesset.
-- **tevilah** (*tevilah* / טְבִילָה) — *intraduisible neuf* : l'immersion de retour (le mikveh ; l'immersion de Yohanan, Marqus 1:4) — non « baptême » ni « bain ».
-- **merkavah** (*merkavah* / מֶרְכָּבָה) — *intraduisible* : le trône-char de **YHWH** **ʾElohim** vu en vision (Yehezqel, Ez 1) — déjà nommé au CLAUDE.md ; premier emploi en corps de texte ici.
+- **teḇilah** (*teḇilah* / טְבִילָה) — *intraduisible neuf* : l'immersion de retour (le mikveh ; l'immersion de Yohanan, Marqus 1:4) — non « baptême » ni « bain ».
+- **merkaḇah** (*merkaḇah* / מֶרְכָּבָה) — *intraduisible* : le trône-char de **YHWH** **ʾElohim** vu en vision (Yehezqel, Ez 1) — déjà nommé au CLAUDE.md ; premier emploi en corps de texte ici.
 - [[Mikhaʾel]] — *premier envoyé céleste nommé de l'ONT* : nom propre (sans gras), fonctionnellement un **malʾakh** (non « ange »).
-- *Noms propres* (**ʾAdam**, [[Ḥawwah]], [[Shet]], [[Hevel]], [[Qayin]]) — sans gras, niveau 3 + glose à la première occurrence.
-- *Fondations parallèles* : *Bereshit* 2 (Eden-Temple, *Neshamah*, *ish* / *ishah*) et *Bereshit* 3 (le *naḥash*, *tov vara*, la nudité, les [[Keruvim]], l'arbre de la Vie).
+- *Noms propres* (**ʾAdam**, [[Ḥawwah]], [[Shet]], [[Heḇel]], [[Qayin]]) — sans gras, niveau 3 + glose à la première occurrence.
+- *Fondations parallèles* : *Bereshit* 2 (Eden-Temple, *Neshamah*, *ʾish* / *ʾishshah*) et *Bereshit* 3 (le *naḥash*, *toḇ wa-raʿ*, la nudité, les **keruḇim**, l'arbre de la Vie).

@@ -54,7 +54,7 @@ prête, sans jamais s'en étonner :
 
 Et *Psaumes* 104:4 donne le verbe qui tranche : ==il fait de ses **malʾakhim** des vents, de ses
 serviteurs une flamme de feu==. Le verbe est
-*asah* (*ʿasah* / עָשָׂה), ==faire, mettre en place==. Ce n'est pas une propriété
+*ʿasah* (*ʿasah* / עָשָׂה), ==faire, mettre en place==. Ce n'est pas une propriété
 qu'ils auraient. C'est ==**YHWH** qui assigne la forme, à l'envoi==.
 
 ### Pourquoi cette forme-là, et pas une autre
@@ -91,9 +91,9 @@ Ce n'est pas une confusion. ==C'est une précision.==
 
 *Exode* 23:21, où **YHWH** parle du **malʾakh** qu'il envoie devant le peuple :
 
-> ==car mon **Shem** est en lui== — *ki shemi beqirbo* (*ki shemi beqirbo* / כִּי שְׁמִי בְּקִרְבּוֹ)
+> ==car mon **Shem** est en lui== — *ki shemi be-qirbo* (*ki shemi be-qirbo* / כִּי שְׁמִי בְּקִרְבּוֹ)
 
-*Beqirbo* : ==en son dedans==. Le **Shem** de **YHWH** — non pas son étiquette,
+*Be-qirbo* : ==en son dedans==. Le **Shem** de **YHWH** — non pas son étiquette,
 mais la totalité de ce qu'il est (§3.2) — est ==déposé à l'intérieur du
 **malʾakh** pendant la mission==.
 
@@ -107,7 +107,7 @@ sont vrais à la fois==, l'un par la source et l'autre par le mode.
 Le droit hébreu a une formule pour cette structure, et elle vaut bien au-delà du
 droit :
 
-> *shluḥo shel adam kemoto* — ==l'envoyé d'un **ʾAdam** est comme lui-même==.
+> *shluḥo shel ʾadam kemoto* — ==l'envoyé d'un **ʾAdam** est comme lui-même==.
 
 Un **shaliaḥ** n'agit pas *à la place de* celui qui l'envoie, comme un
 remplaçant qu'on met là faute de mieux. Il ==est== celui qui l'envoie, pour la
@@ -127,7 +127,7 @@ ce qui précède. Regarde plutôt ce que ces noms disent :
 |---|---|---|
 | [[Mikhaʾel]] | *mi* — *kha* — **ʾEl** | ==qui est comme **ʾEl** ?== |
 | [[Rafaʾel]] | *rafa* — **ʾEl** | ==**ʾEl** guérit== |
-| [[Gavriel]] | *gever* — **ʾEl** | ==la **gevurah** de **ʾEl**== |
+| [[Gaḇriʾel]] | *geḇer* — **ʾEl** | ==la **geḇurah** de **ʾEl**== |
 
 Trois observations, et la troisième est la plus lourde.
 
@@ -163,9 +163,9 @@ Le premier crée un porteur. ==Le second nomme un office.==
 deux missions. S'il reste quelqu'un — qui vit, qui vieillit, qui souffre —, le
 nom désigne ==un porteur==. S'il ne reste personne, le nom désigne ==un office==.
 
-Et c'est exactement ce qui sépare un **malʾakh** d'un **naviʾ**, qui font pourtant
-le même geste : recevoir un **davar**, le porter aux hommes. Le **naviʾ**
-==excède== sa mission ; son **basar** continue entre les **devarim**, et c'est ce
+Et c'est exactement ce qui sépare un **malʾakh** d'un **naḇiʾ**, qui font pourtant
+le même geste : recevoir un **daḇar**, le porter aux hommes. Le **naḇiʾ**
+==excède== sa mission ; son **basar** continue entre les **deḇarim**, et c'est ce
 surplus qui authentifie ce qu'il porte. Le **malʾakh** ==est== sa mission, sans
 reste.
 
@@ -226,9 +226,9 @@ d'elle ne se déduit pas de ce qui précède.
 
 - *==C'est une facette de l'olam, et non un sujet à part.== Décision de l'auteur : chaque ḥuqqah éclaire une part de ce que l'**ʿolam** est. Celle-ci porte la deuxième strate des quatre modes de présence, et elle repose entièrement sur un point de la fiche *lexique/olam.md* : un **malʾakh** n'a pas d'**ʿolam** propre parce qu'il n'a rien qui soit perceptible de lui-même.*
 
-- *==[[Gavriel]] a reçu sa fiche le 8 septembre 2026==, sur décision de l'auteur, et il est donc balisé comme [[Mikhaʾel]] et [[Rafaʾel]]. La graphie ne relevait pas de l'arbitrage : le §2.9 rend le *bet* sans dagesh par *v*, donc Gavriel et non « Gabriel », qui est passé par le grec. La fiche déclare ce qu'elle n'a pas — ==aucune occurrence dans une **parashah** écrite== —, et qu'elle sera reprise quand *Daniel* le sera.*
+- *==[[Gaḇriʾel]] a reçu sa fiche le 8 septembre 2026==, sur décision de l'auteur, et il est donc balisé comme [[Mikhaʾel]] et [[Rafaʾel]]. La graphie ne relevait pas de l'arbitrage : le §2.9 rend le *bet* sans dagesh par *v*, donc Gavriel et non « Gabriel », qui est passé par le grec. La fiche déclare ce qu'elle n'a pas — ==aucune occurrence dans une **parashah** écrite== —, et qu'elle sera reprise quand *Daniel* le sera.*
 
-- *==La distinction est entrée au §2.10 le 8 septembre 2026.== Décision de l'auteur : la couche sépare désormais un **Shem** d'identité d'un **Shem** de fonction, ==sans changer la marque==. Un **malʾakh** nommé garde *sa marque et la terre brûlée* — l'espace chaud est saturé et une quatrième couleur n'y tiendrait pas. C'est ==la fiche== qui déclare qu'elle nomme une charge et non une personne, et qui se garde de la biographie : il n'y en a pas à écrire. La fiche de [[Gavriel]] en est le premier cas.*
+- *==La distinction est entrée au §2.10 le 8 septembre 2026.== Décision de l'auteur : la couche sépare désormais un **Shem** d'identité d'un **Shem** de fonction, ==sans changer la marque==. Un **malʾakh** nommé garde *sa marque et la terre brûlée* — l'espace chaud est saturé et une quatrième couleur n'y tiendrait pas. C'est ==la fiche== qui déclare qu'elle nomme une charge et non une personne, et qui se garde de la biographie : il n'y en a pas à écrire. La fiche de [[Gaḇriʾel]] en est le premier cas.*
 
 - *==Ce que la ḥuqqah laisse dehors.== La matière contient une échelle complète des êtres célestes — gardiens des nations, chiffre des peuples, ceux qui sont tombés et ce qu'ils ont cherché. Rien de tout cela n'entre ici : *Daniel* et 1 *Ḥanokh* ne sont pas écrits, et le *Sefar Gibbaraya* traite la chute pour lui-même. La ḥuqqah s'arrête où le corpus s'arrête.*
 
@@ -237,9 +237,9 @@ d'elle ne se déduit pas de ce qui précède.
 - *Bereshit* 16 (verrouillé) — [[Hagar]] nomme **YHWH** après avoir parlé au **malʾakh**. L'oscillation y est lisible pour la première fois.
 - *Bereshit* 18 (verrouillé) — trois hommes qui mangent, et que le texte ne nomme jamais **malʾakhim**.
 - *Shemot* 3 (à écrire, §7) — la flamme, et le passage immédiat au Nom.
-- *Exode* 23:21 (à écrire) — *ki shemi beqirbo*, la clef de toute la ḥuqqah.
+- *Exode* 23:21 (à écrire) — *ki shemi be-qirbo*, la clef de toute la ḥuqqah.
 - *Juges* 13:20 (à écrire) — le **malʾakh** qui monte dans la flamme.
-- *Psaumes* 104:4 (à écrire) — *asah*, le verbe qui assigne la forme.
+- *Psaumes* 104:4 (à écrire) — *ʿasah*, le verbe qui assigne la forme.
 
 ---
 

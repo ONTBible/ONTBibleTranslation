@@ -35,9 +35,9 @@ dans le sol ou déjà dans un mur.
 Deux emplois du mot se répondent dans les premiers chapitres, et le corpus ==ne
 les rapproche jamais==.
 
-D'un côté, au milieu du Jardin, les deux arbres : *ʿets haḥayim*, l'arbre de la
-Vie, et l'arbre de la **daʿat** du **tov** et du **raʿ**. Ce sont des arbres
-qu'on regarde, dont on mange, et dont l'un sera fermé par les [[Keruvim]].
+D'un côté, au milieu du Jardin, les deux arbres : *ʿets ha-ḥayyim*, l'arbre de la
+Vie, et l'arbre de la **daʿat** du **toḇ** et du **raʿ**. Ce sont des arbres
+qu'on regarde, dont on mange, et dont l'un sera fermé par les **keruḇim**.
 
 De l'autre, la consigne à [[Noaḥ]] : fais-toi une arche de *ʿatsei gofer* —
 ==du bois de gofer==. Le corpus précise qu'on ignore ce qu'était ce bois, et il
@@ -54,18 +54,18 @@ que c'est un seul mot, parce que sa traduction le lui cache.
 Un dernier point, qu'il faut tenir pour lire le Jardin.
 
 Quand **YHWH** **ʾElohim** fait pousser depuis le sol ==tout *ʿets* désirable à
-voir et **tov** pour la nourriture==, les deux qualités sont énoncées ensemble.
-L'arbre est beau ==et== il nourrit — et **tov** ne dit pas ici une saveur
+voir et **toḇ** pour la nourriture==, les deux qualités sont énoncées ensemble.
+L'arbre est beau ==et== il nourrit — et **toḇ** ne dit pas ici une saveur
 agréable mais ==l'ajustement à sa destination== : cet arbre fait ce pour quoi il
 est là.
 
-C'est le même mot **tov** que l'**ʾishah** emploiera au moment de tendre la main.
+C'est le même mot **toḇ** que l'**ʾishshah** emploiera au moment de tendre la main.
 Le corpus le pose d'abord sur les arbres du Jardin ; il le reprendra à un seul
 d'entre eux.
 
 ## Ce sur quoi cette fiche repose
 
-*Bereshit* 2 pour les arbres du Jardin, *Bereshit* 3 pour *ʿets haḥayim*,
+*Bereshit* 2 pour les arbres du Jardin, *Bereshit* 3 pour *ʿets ha-ḥayyim*,
 *Bereshit* 6 pour *ʿatsei gofer*. Le *Toledot Adam ve-Ḥawwah* revient à l'arbre
 de la Vie et à l'onction qu'on en demande.
 
@@ -75,14 +75,14 @@ de siège. Fiche à reprendre.
 
 ## Voir aussi
 
-**daʿat**, dont un arbre porte le nom. **tov** et **raʿ**, les deux termes de ce
-nom. *gan*, l'espace où ces arbres sont plantés. *tevah*, faite de ce bois.
-[[Keruvim]], qui en ferment un.
+**daʿat**, dont un arbre porte le nom. **toḇ** et **raʿ**, les deux termes de ce
+nom. *gan*, l'espace où ces arbres sont plantés. *teḇah*, faite de ce bois.
+**keruḇim**, qui en ferment un.
 
 ## Formes
 
-ʿets · ʿetz · ets · etz · ʿetsim · ʿatsei · ʿets gofer · ʿets haḥayim ·
-ʿets hadaʿat
+ʿets · ʿetz · ʿets · ʿetz · ʿetsim · ʿatsei · ʿets gofer · ʿets ha-ḥayyim ·
+ʿets ha-daʿat
 
 ## Source
 

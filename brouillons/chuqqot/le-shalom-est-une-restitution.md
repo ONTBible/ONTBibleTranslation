@@ -27,10 +27,10 @@ Le français sépare *guérir* et *réparer*. L'un s'emploie d'un corps, l'autre
 d'un objet ; on soigne un malade, on répare une chaise, et personne ne les
 échange.
 
-L'hébreu n'a pas cette frontière. *Rapha* (רָפָא) — ==67 emplois== — sert pour
+L'hébreu n'a pas cette frontière. *Rafaʾ* (רָפָא) — ==67 emplois== — sert pour
 les deux.
 
-Sur le Karmel, devant le peuple assemblé, un **naviʾ** relève des pierres jetées
+Sur le Karmel, devant le peuple assemblé, un **naḇiʾ** relève des pierres jetées
 à terre :
 
     וַיְרַפֵּא אֶת מִזְבַּח יְהוָה הֶהָרוּס

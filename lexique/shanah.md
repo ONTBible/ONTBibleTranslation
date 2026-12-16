@@ -43,19 +43,19 @@ d'un nombre d'années== :
     ben-shemonim shanah weshesh shanim  fils de quatre-vingts ans et six ans
 
 Ce n'est pas une curiosité pittoresque. C'est ==la même construction que
-*ben-bayit*, *ben nekhar* ou *benei ha-ʾelohim*== : *ben* pose une appartenance,
+*ben-bayit*, *ben-nekhar* ou *benei ha-ʾelohim*== : *ben* pose une appartenance,
 et le contexte dit à quoi. On appartient à une maison, à un peuple, à un ordre
 céleste — et ==à une classe d'âge==.
 
 Un homme n'a donc pas ses années comme on a un bien. ==Il en relève.== Il est de
 ceux qui en ont cent, comme on est de telle maison, et c'est sur ce chiffre-là
-que le rire d'[[ʾAvraham]] vient buter.
+que le rire d'[[ʾAḇraham]] vient buter.
 
 ## Le nombre dit une durée, pas toujours un compte
 
 Il faut s'y attendre, parce que le corpus le fait sans prévenir.
 
-**YHWH** annonce à [[ʾAvram]] que sa descendance sera opprimée ==quatre cents
+**YHWH** annonce à [[ʾAḇram]] que sa descendance sera opprimée ==quatre cents
 *shanah*== — puis, quelques versets plus loin, qu'ils reviendront ==à la
 quatrième génération==. ==Les deux indications ne se réconcilient pas
 arithmétiquement==, et le corpus ne les réconcilie pas.
@@ -115,8 +115,8 @@ ne compte pas.
 
 ## Formes
 
-shanah · shanim · shenat · shenei · arba-meot shanah · ben-meah shanah ·
-bat-tishʿim shanah · ben-shemonim shanah weshesh shanim
+shanah · shanim · shenat · shenei · ʾarbaʿ-meʾot shanah · ben-meʾah shanah ·
+bat-tishʿim shanah · ben-shemonim shanah we-shesh shanim
 
 ## Source
 

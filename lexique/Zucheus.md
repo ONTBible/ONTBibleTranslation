@@ -12,7 +12,7 @@ Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de
 
 ## Le dieu d'or, et pourquoi il gagne
 
-Il appartient à [[Haran]], le frère d'[[ʾAvraham]], et il se tient dans le temple consacré. Quand l'enfant veut montrer à son père que son propre dieu ne vaut rien, c'est celui-ci qu'il met dans l'autre plateau.
+Il appartient à [[Haran]], le frère d'[[ʾAḇraham]], et il se tient dans le temple consacré. Quand l'enfant veut montrer à son père que son propre dieu ne vaut rien, c'est celui-ci qu'il met dans l'autre plateau.
 
 L'argument est d'un artisan, et il est imparable dans ses propres termes : ==Zucheus== est fait d'or, *que les gens estiment beaucoup*, et quand il vieillira ==on le refondra==. [[Merumath]], lui, est de pierre : abîmé, il ne sera pas renouvelé.
 
@@ -20,7 +20,7 @@ Ce qui décide de la dignité d'un dieu, dans cette maison, c'est donc ==sa rép
 
 ## L'échelle qu'il sert à monter, et qui casse
 
-[[ʾAvraham]] ne conteste pas encore. ==Il se sert de l'échelle== : l'or au-dessus de l'argent, l'argent au-dessus de la pierre, la pierre au-dessus du bois. Il la mène jusqu'où elle casse — et elle casse en haut, parce que celui qui s'y trouve est seulement ==plus cher==.
+[[ʾAḇraham]] ne conteste pas encore. ==Il se sert de l'échelle== : l'or au-dessus de l'argent, l'argent au-dessus de la pierre, la pierre au-dessus du bois. Il la mène jusqu'où elle casse — et elle casse en haut, parce que celui qui s'y trouve est seulement ==plus cher==.
 
 C'est alors qu'il en change et passe aux éléments : le feu, l'eau, la terre, les luminaires. Là non plus il ne trouvera personne, et il finira par demander que celui qu'il cherche ==se laisse voir de lui-même==.
 
@@ -70,8 +70,8 @@ La passe du het du 4 décembre 2026 a donc laissé ce nom ==et toute sa famille=
 
 Le nom ne nous vient que du slavon d'église, par un grec perdu. ==Aucun numéro de Strong ne peut lui être attribué==, et aucune forme hébraïque absolue ne peut être donnée sans l'inventer.
 
-Même forme de déclaration que **tevilah**, dont le témoin porte la racine et non le nom : ==le tiret dit que le mot n'a pas de numéro==, et la note dit pourquoi. L'absence cesse d'être un silence.
+Même forme de déclaration que **teḇilah**, dont le témoin porte la racine et non le nom : ==le tiret dit que le mot n'a pas de numéro==, et la note dit pourquoi. L'absence cesse d'être un silence.
 
 ## Voir aussi
 
-[[Joavon]], l'argent, qui se tient avec lui au-dessus des autres. [[Merumath]] la pierre et [[Barisat]] le bois, qu'il surpasse. [[Haran]], son propriétaire — que le témoin nomme aussi *Ora* et *Oron*. Et **kavod**, le mot que l'enfant emploie pour peser.
+[[Joavon]], l'argent, qui se tient avec lui au-dessus des autres. [[Merumath]] la pierre et [[Barisat]] le bois, qu'il surpasse. [[Haran]], son propriétaire — que le témoin nomme aussi *Ora* et *Oron*. Et **kaḇod**, le mot que l'enfant emploie pour peser.

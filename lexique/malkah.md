@@ -18,7 +18,7 @@ Elle a entendu parler d'un roi, très loin au midi, et elle se met en route. Le 
 
 Puis elle ==donne== — cent vingt talents d'or, des aromates comme on n'en reverra pas —, et il donne à son tour, *tout ce qu'elle avait désiré, ce qu'elle avait demandé*. Et elle s'en retourne dans son pays.
 
-Le mot qui la nomme est celui de cette fiche, et il est ==toujours en construit== : la **malkah** *de* son pays (*umalkat Shevaʾ* / וּמַלְכַּת שְׁבָא). ==Huit fois dans le témoin, jamais autrement.== Elle n'est pas « une reine » ; elle est ==celle qui répond d'un lieu nommé==, exactement comme un **melekh** répond du sien. C'est pourquoi elle voyage seule, décide seule, donne seule et repart : ==il n'y a personne au-dessus d'elle dans son pays==.
+Le mot qui la nomme est celui de cette fiche, et il est ==toujours en construit== : la **malkah** *de* son pays (*u-malkat Sheḇaʾ* / וּמַלְכַּת שְׁבָא). ==Huit fois dans le témoin, jamais autrement.== Elle n'est pas « une reine » ; elle est ==celle qui répond d'un lieu nommé==, exactement comme un **melekh** répond du sien. C'est pourquoi elle voyage seule, décide seule, donne seule et repart : ==il n'y a personne au-dessus d'elle dans son pays==.
 
 ## L'autre position : celle qui se tient à côté
 
@@ -30,7 +30,7 @@ Regarde une scène. Le roi donne un festin de sept jours dans la cour du jardin 
 
 Voilà la seconde position. ==Ce n'est pas un rang inférieur, c'est un rang adossé== : elle a sa maison, ses femmes, ses eunuques, et un pouvoir réel — la suite du livre le montre assez, puisque tout s'y joue sur ce qu'une **malkah** peut demander à un roi et à quel prix. Mais elle ne répond d'aucun territoire, et c'est la différence.
 
-Un chant de noces le confirme d'un seul trait en mettant le mot au pluriel, à côté des concubines et des jeunes filles : *soixante sont des **malkah***, *quatre-vingts des concubines* (*melakhot ufilagshim* / מְלָכוֹת וּפִילַגְשִׁים). ==On ne compte pas ainsi des souveraines.== On compte ainsi ==des positions dans une maison==.
+Un chant de noces le confirme d'un seul trait en mettant le mot au pluriel, à côté des concubines et des jeunes filles : *soixante sont des **malkah***, *quatre-vingts des concubines* (*melakhot u-filagshim* / מְלָכוֹת וּפִילַגְשִׁים). ==On ne compte pas ainsi des souveraines.== On compte ainsi ==des positions dans une maison==.
 
 ## Ce que le mot ne fait jamais
 
@@ -46,11 +46,11 @@ Le français n'a qu'un mot, « reine », et il écrase trois positions que l'hé
 
 La **malkah** est ==celle qui règne, ou celle qui se tient auprès de celui qui règne== — trente-cinq emplois. Elle est de la cour et de la carte : ou bien un pays la suit, ou bien un roi.
 
-La **geveret** est ==celle qui l'emporte dans sa maison== — neuf emplois, dont trois dans *Bereshit* 16. Elle ne va jamais avec un roi : elle va avec une **shifḥah**, et les deux mots nomment ==les deux bouts d'un même rapport==. Sa fiche raconte comment elle perd sa place sans qu'on ait rien prononcé, le jour où une servante conçoit.
+La **geḇeret** est ==celle qui l'emporte dans sa maison== — neuf emplois, dont trois dans *Bereshit* 16. Elle ne va jamais avec un roi : elle va avec une **shifḥah**, et les deux mots nomment ==les deux bouts d'un même rapport==. Sa fiche raconte comment elle perd sa place sans qu'on ait rien prononcé, le jour où une servante conçoit.
 
-La *gevirah* est ==la mère du roi== — six emplois, ==aucun dans la Torah==. C'est une charge de cour qu'on occupe, dont on peut être démise, et qu'on déporte avec le roi et les fonctionnaires quand la ville tombe.
+La *geḇirah* est ==la mère du roi== — six emplois, ==aucun dans la Torah==. C'est une charge de cour qu'on occupe, dont on peut être démise, et qu'on déporte avec le roi et les fonctionnaires quand la ville tombe.
 
-Tiens l'écart ainsi : ==la **malkah** est à côté du trône, la **geveret** est dans la maison, la *gevirah* est devant le trône et l'a mis au monde==. Aucune des trois n'est le féminin de **melekh**, et c'est le mot français qui a inventé qu'elles étaient la même.
+Tiens l'écart ainsi : ==la **malkah** est à côté du trône, la **geḇeret** est dans la maison, la *geḇirah* est devant le trône et l'a mis au monde==. Aucune des trois n'est le féminin de **melekh**, et c'est le mot français qui a inventé qu'elles étaient la même.
 
 ## Ce sur quoi cette fiche repose
 
@@ -60,11 +60,11 @@ Le silence sur la femme qui a réellement régné a été ==vérifié et non sup
 
 Les deux voisines ont été distinguées de la même façon, sur les numéros du témoin et non à l'oreille. ==C'est la précaution qui manquait le 8 septembre==, quand deux **Shem** ont été fondus faute d'avoir regardé l'hébreu avant la translittération.
 
-Le corpus de l'ONT n'a pas encore rencontré ce mot. Il rencontrera d'abord la **geveret**, qu'il a déjà traduite, et cette fiche devra être relue quand les livres de la cour seront écrits.
+Le corpus de l'ONT n'a pas encore rencontré ce mot. Il rencontrera d'abord la **geḇeret**, qu'il a déjà traduite, et cette fiche devra être relue quand les livres de la cour seront écrits.
 
 ## Voir aussi
 
-**melekh**, dont ce mot n'est pas le féminin. **geveret**, celle de la maison. **shifḥah**, l'autre bout de ce rapport-là. **malkhut**, la charge dont on lui pose le diadème sur la tête. **mamlakhah**, le territoire dont elle répond quand un pays la suit.
+**melekh**, dont ce mot n'est pas le féminin. **geḇeret**, celle de la maison. **shifḥah**, l'autre bout de ce rapport-là. **malkhut**, la charge dont on lui pose le diadème sur la tête. **mamlakhah**, le territoire dont elle répond quand un pays la suit.
 
 ## Formes
 

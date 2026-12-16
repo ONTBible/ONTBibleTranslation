@@ -21,15 +21,15 @@ Relève les ==treize== endroits où *Bereshit* écrit *toledot*, les engendremen
     veʾelleh toledot benei Noaḥ  les fils de Noaḥ
     ʾelleh toledot Shem         Shem
     veʾelleh toledot Teraḥ     Teraḥ
-    ...                          Yishmaʿel, Yitsḥaq, ʿEsav, Yaʿaqov
+    ...                          Yishmaʿeʾl, Yitsḥaq, ʿEsav, Yaʿaqoḇ
 
 Ce n'est pas un démonstratif qui montre en arrière. ==C'est une charnière qui ouvre.== Il annonce : *ce qui vient est ce qui est sorti de*. Le livre ne se divise pas en chapitres — il se divise ==à chaque fois que ce mot paraît==.
 
-Et le premier de tous ne porte sur personne : *ʾelleh toledot hashamayim vehaʾarets*. Les engendrements ==des Cieux et de la Terre==. Le mot ouvre une section dont le sujet n'est pas un homme — ce qui interdit d'y lire une simple généalogie (§3.2).
+Et le premier de tous ne porte sur personne : *ʾelleh toledot ha-shamayim we-ha-ʾarets*. Les engendrements ==des Cieux et de la Terre==. Le mot ouvre une section dont le sujet n'est pas un homme — ce qui interdit d'y lire une simple généalogie (§3.2).
 
 ## Au pluriel, l'hébreu cesse de distinguer les genres
 
-Au singulier, la langue a deux démonstratifs : *zeh* pour le masculin, *zot* pour le féminin.
+Au singulier, la langue a deux démonstratifs : *zeh* pour le masculin, *zoʾt* pour le féminin.
 
 Au pluriel, ==elle n'en a plus qu'un==. *ʾelleh* sert pour les deux, et le témoin le classe comme ==sans genre==. Une chose que le français, qui garde « ceux-ci » et « celles-ci », rend plus divisée qu'elle n'est.
 

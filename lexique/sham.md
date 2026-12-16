@@ -46,7 +46,7 @@ le lui dirait.
 Voici la seconde raison, et c'est un fait de langue qu'on ne remarque qu'en le
 cherchant.
 
-Le corpus écrit, en *Bereshit* 19 : [[ʾAvraham]] retourne ==vers le lieu où il
+Le corpus écrit, en *Bereshit* 19 : [[ʾAḇraham]] retourne ==vers le lieu où il
 s'était tenu devant la face de **YHWH**==. L'hébreu de cette phrase dit,
 littéralement :
 
@@ -54,7 +54,7 @@ littéralement :
     vers le lieu que il s'était tenu là
 
 ==Le « là » n'est pas une lourdeur.== Il est nécessaire. Le relatif hébreu
-*asher* est ==invariable== : il ne se décline pas, il ne dit ni « où », ni
+*ʾasher* est ==invariable== : il ne se décline pas, il ne dit ni « où », ni
 « dont », ni « auquel ». Il ouvre seulement une relative, et c'est ensuite ==un
 mot de reprise== qui dit à quelle place le lieu se rattache. Ici, *sham*.
 

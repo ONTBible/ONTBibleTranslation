@@ -14,7 +14,7 @@ français, `in` note la voyelle nasale de « lin », et le mot devient « main �
 ## Ce que le mot dit
 
 *Min* (מִין) désigne l'espèce. La formule qui le porte dans le corpus est
-toujours la même : ==*lemino*, « selon son *min* »==.
+toujours la même : ==*le-mino*, « selon son *min* »==.
 
 Il faut résister à la première impression. Ce n'est ==pas un mot de biologie==.
 Il n'y a ici ni classification, ni arbre du vivant, ni question sur ce qui
@@ -59,8 +59,8 @@ seulement l'animal.
 
 La formule reparaît au moment le plus improbable du corpus. Dans les consignes du
 coffre, en *Bereshit* 6, elle est répétée ==trois fois dans un seul verset== :
-les créatures ailées *lemino*, les grands quadrupèdes *lemino*, les rampants
-*lemino*.
+les créatures ailées *le-mino*, les grands quadrupèdes *le-mino*, les rampants
+*le-mino*.
 
 Voyez ce que cela veut dire. Les eaux vont recouvrir ce que la séparation avait
 dégagé ; tout ce qui a été distingué va être ==remêlé==. Et ce que le coffre
@@ -93,23 +93,23 @@ de l'ONT, et ==il n'y a aucun rapport entre eux==.
 
 - מִין — *mem, yod, noun* : l'espèce, celui de cette fiche.
 - מִן — *mem, noun*, ==sans le yod== : la préposition « depuis, hors de »,
-  celle qui dit *min haʾadamah*, « hors du sol ».
+  celle qui dit *min-ha-ʾadamah*, « hors du sol ».
 
 L'hébreu ne les a jamais confondus — ==c'est notre alphabet qui les rapproche==.
 Quand le mot paraît seul, ==c'est presque toujours la préposition== ; le *min* de
-l'espèce vient, lui, avec ce qui le rattache à quelqu'un : *lemino*, *lemineha*,
-*leminehem*.
+l'espèce vient, lui, avec ce qui le rattache à quelqu'un : *le-mino*, *le-minah*,
+*le-minehem*.
 
 ## Ce sur quoi cette fiche repose
 
 *Bereshit* 1, où la formule scande le troisième et le cinquième jour, et
 *Bereshit* 6, où elle entre dans le coffre. Le §3.3 de la référence pour les
 catégories du vivant. *Vayiqra* reprendra le mot pour les bêtes **tahor** et
-**lo tahor** : la fiche devra alors être reprise.
+**loʾ tahor** : la fiche devra alors être reprise.
 
 ## Formes
 
-lemino · lemineha · leminehem · leminehu
+le-mino · le-minah · le-minehem · le-minehu
 
 ## Source
 

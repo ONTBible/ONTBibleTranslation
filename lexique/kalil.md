@@ -60,7 +60,7 @@ Et il ne dit pas non plus que ce qui est **kalil** serait meilleur. L'offrande d
 
 ## Formes
 
-kalil · kelil · kelilat · ve-khalil · u-khelil
+kalil · kelil · kelilat · we-khalil · u-khelil
 
 ## Source
 

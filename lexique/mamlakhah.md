@@ -14,17 +14,17 @@ La faute probable tient en deux gestes : souffler le *h* final, et tirer l'accen
 
 ## Soixante villes
 
-Un peuple raconte ce qu'il a pris à un roi de l'autre rive. Il ne dit pas qu'il a conquis un grand pays. Il dit : toute une région de l'autre rive, ==soixante villes==, *la **mamlakhah** de ce roi-là* (*mamlekhet ʿOg baBashan* / מַמְלֶכֶת עוֹג בַּבָּשָׁן).
+Un peuple raconte ce qu'il a pris à un roi de l'autre rive. Il ne dit pas qu'il a conquis un grand pays. Il dit : toute une région de l'autre rive, ==soixante villes==, *la **mamlakhah** de ce roi-là* (*mamlekhet ʿOg ba-Bashan* / מַמְלֶכֶת עוֹג בַּבָּשָׁן).
 
 Reste sur ce chiffre un instant. ==On a compté les villes.== C'est ainsi qu'on sait la taille d'une **mamlakhah** : on énumère ce qu'elle contient, et le nombre est la mesure. Un peu plus loin le même récit reprend l'expression et dit *les villes de la **mamlakhah*** — comme on dirait les pièces d'une maison.
 
-C'est la forme que prend ce mot chaque fois qu'il devient concret. Le corpus de l'ONT l'a déjà rencontré une fois ainsi, en énumérant les villes de [[Nimrod]] : [[Bavel]], puis les autres, puis [[Ninweh]] et [[Kelaḥ]]. ==Une **mamlakhah** se dit en nommant des lieux==, parce qu'elle ==est== des lieux.
+C'est la forme que prend ce mot chaque fois qu'il devient concret. Le corpus de l'ONT l'a déjà rencontré une fois ainsi, en énumérant les villes de [[Nimrod]] : [[Baḇel]], puis les autres, puis [[Ninweh]] et [[Kelaḥ]]. ==Une **mamlakhah** se dit en nommant des lieux==, parce qu'elle ==est== des lieux.
 
 ## Le mot se met au pluriel, et c'est ce qui le sépare de ses voisins
 
 Compte maintenant les cent dix-sept emplois du témoin. ==Quarante-neuf sont au pluriel== — près de deux sur cinq.
 
-Ce seul chiffre tranche la question. Une charge ne se pluralise pas : on n'a pas plusieurs royautés, on a une fonction et on la tient. ==Mais des territoires se comptent==, et le corpus les compte sans arrêt : *toutes les **mamlakhah** de la Terre* (*kol mamlekhot haʾarets* / כָּל מַמְלְכוֹת הָאָרֶץ). L'expression revient jusqu'à l'usure, et le mot qui l'ouvre est *kol*, « tout » — ==vingt-sept fois== dans le témoin. On ne dit *kol* que de ce qui fait nombre.
+Ce seul chiffre tranche la question. Une charge ne se pluralise pas : on n'a pas plusieurs royautés, on a une fonction et on la tient. ==Mais des territoires se comptent==, et le corpus les compte sans arrêt : *toutes les **mamlakhah** de la Terre* (*kol mamlekhot ha-ʾarets* / כָּל מַמְלְכוֹת הָאָרֶץ). L'expression revient jusqu'à l'usure, et le mot qui l'ouvre est *kol*, « tout » — ==vingt-sept fois== dans le témoin. On ne dit *kol* que de ce qui fait nombre.
 
 Regarde aussi ce que le mot régit quand il est en construit : ==dix-neuf fois, c'est *ʾerets*==, le domaine terrestre. Pas un homme — ==une terre==.
 
@@ -34,7 +34,7 @@ Et l'inverse est vrai : ==onze pour cent seulement portent un suffixe possessif=
 
 Il y a un mot que la **mamlakhah** ne quitte pas, et il est déjà connu du corpus.
 
-Un **naviʾ** est établi *sur les **goyim** et sur les **mamlakhah**, pour arracher et pour démolir, pour bâtir et pour planter*. Un autre annonce ce qui arrivera *au **goy** et à la **mamlakhah** qui ne serviront pas* (*hagoy wehamamlakhah* / הַגּוֹי וְהַמַּמְלָכָה). Un chant dit que *les **goyim** ont grondé, les **mamlakhah** ont chancelé*.
+Un **naḇiʾ** est établi *sur les **goyim** et sur les **mamlakhah**, pour arracher et pour démolir, pour bâtir et pour planter*. Un autre annonce ce qui arrivera *au **goy** et à la **mamlakhah** qui ne serviront pas* (*ha-goy we-ha-mamlakhah* / הַגּוֹי וְהַמַּמְלָכָה). Un chant dit que *les **goyim** ont grondé, les **mamlakhah** ont chancelé*.
 
 ==Les deux mots forment une paire==, et elle nous apprend ce qu'ils sont tous deux. Le **goy** est un peuple pris dans sa réalité constituée, avec sa terre et son roi. La **mamlakhah** est cette même réalité prise par son côté territorial. ==Ce sont les deux mots de la carte==, et c'est pourquoi on peut les énumérer, les compter, et les voir tomber l'un après l'autre.
 
@@ -44,7 +44,7 @@ Et remarque le verbe de l'arrachage et de la plantation. On ne plante pas une ch
 
 Voici l'emploi qui va le plus loin, et il est presque dans le corpus écrit.
 
-Un roi découvre qu'on lui a caché quelque chose, et il s'en plaint en des termes qui surprennent : *tu as fait venir sur moi et sur ma **mamlakhah** une grande **ḥataʾah*** (*weʿal mamlakhti ḥataʾah gedolah* / וְעַל מַמְלַכְתִּי חֲטָאָה גְדֹלָה).
+Un roi découvre qu'on lui a caché quelque chose, et il s'en plaint en des termes qui surprennent : *tu as fait venir sur moi et sur ma **mamlakhah** une grande **ḥataʾah*** (*we-ʿal mamlakhti ḥataʾah gedolah* / וְעַל מַמְלַכְתִּי חֲטָאָה גְדֹלָה).
 
 Arrête-toi sur la construction. Le manquement n'est pas tombé sur un homme ==et puis== sur son pays : il est tombé ==sur les deux d'un seul mouvement==, et le roi les nomme d'un même souffle. ==Un territoire attrape ce qui entre dedans.==
 

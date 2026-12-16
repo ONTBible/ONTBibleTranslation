@@ -18,8 +18,8 @@ La règle de l'ONT est de ne pas trancher. On note que ==le texte emploie un mot
 
 ## Voir aussi
 
-Les quatre rois de la coalition : [[ʾAmrafel]], [[ʾAryokh]], [[Kedorlaomer]], [[Tidʿal]].
-Les cinq rois révoltés : [[Beraʿ]], [[Birshaʿ]], [[Shinav]], [[Shemever]], et le roi de [[Belaʿ]].
+Les quatre rois de la coalition : [[ʾAmrafel]], [[ʾAryokh]], [[Kedorlaʿomer]], [[Tidʿal]].
+Les cinq rois révoltés : [[Beraʿ]], [[Birshaʿ]], [[Shinʾaḇ]], [[Shemʾeḇer]], et le roi de [[Belaʿ]].
 
 ## Source
 

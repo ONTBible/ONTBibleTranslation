@@ -28,9 +28,9 @@ Dans la phrase, on lit rarement *shenayim* nu. On lit *shnei* — « les deux de
 
 Le corpus l'écrit ainsi partout :
 
-- *shnei hameʾorot*, ==les deux luminaires== de *Bereshit* 1, posés pour gouverner le jour et la nuit ;
+- *shnei ha-meʾorot*, ==les deux luminaires== de *Bereshit* 1, posés pour gouverner le jour et la nuit ;
 - *shenayim mikol*, ==deux de chaque== espèce vivante que [[Noaḥ]] fait entrer dans l'arche ;
-- *shnei hamalʾakhim*, ==les deux **malʾakhim**== qui arrivent à [[Sedom]] le soir ;
+- *shnei ha-malʾakhim*, ==les deux **malʾakhim**== qui arrivent à [[Sedom]] le soir ;
 - *shtey nashim*, ==les deux **nashim**== de [[Lamekh-fils-de-Metoushael|Lamekh]], la première fois que le corpus en compte deux pour un seul **ʾish**.
 
 Et *shneim-ʿasar*, douze, ==garde le deux visible à l'intérieur== : deux-et-dix.

@@ -18,7 +18,7 @@ Le corpus ne les reprend pas ailleurs sous cette forme. Ce qu'ils tiennent dans 
 
 ## Voir aussi
 
-Sa maison : [[Mitsrayim]] son père, [[Ḥam]] son grand-père ; ses frères [[ʿAnamim]], [[Lehabim]], [[Naftuḥim]], [[Patrusim]], [[Kasluḥim]].
+Sa maison : [[Mitsrayim]] son père, [[Ḥam]] son grand-père ; ses frères [[ʿAnamim]], [[Lehaḇim]], [[Naftuḥim]], [[Patrusim]], [[Kasluḥim]].
 
 Le **Shem** voisin, dans l'autre lignée : [[Loud]].
 

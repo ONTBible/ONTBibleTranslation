@@ -34,7 +34,7 @@ surprend à dire ce qu'elle dit vraiment, et le corpus est ici d'une constance
 qui ne laisse aucune place au doute.
 
 *ḥazaq*, c'est ==la main qui empoigne quelqu'un qui ne bouge pas==. En *Genèse*
-19:16, les **ʾanashim** saisissent la main de [[Lot]], celle de sa **ʾishah** et
+19:16, les **ʾanashim** saisissent la main de [[Lot]], celle de sa **ʾishshah** et
 celle de ses deux filles, parce que l'homme s'attarde et que la ville va
 tomber. Quatre mains sont nommées, et ==aucune ne s'est levée d'elle-même==.
 
@@ -47,7 +47,7 @@ main.
 *ḥazaq*, c'est ==la brèche qu'on rebouche==. Le livre qui en porte le plus est
 *Néhémie* — quarante-deux emplois, et ==trente-cinq dans le seul chapitre 3==.
 Là, le mot ne veut plus dire « être fort » du tout : il veut dire ==réparer sa
-portion de mur==. Un homme après l'autre, on lit « untel *heḥezik* » — untel a
+portion de mur==. Un homme après l'autre, on lit « untel *heḥeziq* » — untel a
 empoigné, untel a tenu, untel a repris son pan de muraille écroulée. La langue
 a fait de « être fort » le verbe ordinaire de ==la réfection d'une brèche==, et
 elle ne l'a pas fait par hasard.
@@ -55,11 +55,11 @@ elle ne l'a pas fait par hasard.
 *ḥazaq*, c'est aussi ==ce qui pèse sur vous du dehors==. La famine *ḥazaq* sur
 la terre (*Genèse* 41:56-57 ; 47:20) : elle est forte au sens où ==elle serre==,
 où elle ne lâche pas. Et c'est encore lui quand un mourant ==se raidit== pour
-s'asseoir sur son lit (*Genèse* 48:2), ou quand un *lev* est rendu dur et cesse
+s'asseoir sur son lit (*Genèse* 48:2), ou quand un *leḇ* est rendu dur et cesse
 de plier.
 
 Compte maintenant ce que ces emplois ont en commun. Une main qui retient, un mur
-qu'on rebouche, une faim qui serre, un corps qui se raidit, un *lev* qui ne
+qu'on rebouche, une faim qui serre, un corps qui se raidit, un *leḇ* qui ne
 cède plus. ==Chacun suppose quelque chose qui s'en va, qui cède, ou qui pousse
 en sens inverse.== Pas un seul emploi du mot ne dit une plénitude, une richesse,
 une abondance. Le français a d'autres mots pour cela, et l'hébreu aussi — mais
@@ -108,12 +108,12 @@ mot pour mot en *1 Chroniques* 28:20, quand un roi passe un chantier à son
 fils.
 
 Et le compagnon obligé de la formule est toujours le même : ==ne crains pas==.
-Sept fois sur sept, *ḥazaq weʾamats* arrive collé à *al tira*. Or la peur n'est
+Sept fois sur sept, *ḥazaq we-ʾamats* arrive collé à *ʾal tiraʾ*. Or la peur n'est
 pas l'inverse du courage : c'est ==l'état d'un **kli** devant ce dont il ne voit
 pas l'issue==. On ne dit jamais « ne crains pas » à propos de ce qui est sous
 les yeux et déjà réglé.
 
-Regarde enfin ==ce qu'il faut tenir==, dans chacun des cas. [[Yehoshua]]
+Regarde enfin ==ce qu'il faut tenir==, dans chacun des cas. [[Yehoshuaʿ]]
 l'entend quatre fois dans un seul chapitre, et les quatre motifs sont déclarés :
 ==parce que c'est toi qui feras hériter ce peuple== d'une terre qu'aucun vivant
 présent ne l'a vu tenir (*Josué* 1:6) ; ==pour garder et faire toute la Torah==
@@ -121,7 +121,7 @@ présent ne l'a vu tenir (*Josué* 1:6) ; ==pour garder et faire toute la Torah=
 ces trois motifs parle d'ennemis, et encore : par prétérition.
 
 Le deuxième est le plus instructif, parce qu'il ne parle d'aucun adversaire.
-==Il faut être fort pour garder un **davar**== — c'est-à-dire pour continuer
+==Il faut être fort pour garder un **daḇar**== — c'est-à-dire pour continuer
 d'agir d'après quelque chose que rien, dans le champ visible, ne vient
 confirmer.
 
@@ -159,7 +159,7 @@ Arrête-toi là-dessus, parce que c'est vérifiable et que ça ne se plaide pas.
 
 Pas une occurrence dans le Jardin. Pas une au moment où l'**ʾAdam** en est
 chassé. Pas une pendant le **mabbul**, où un seul homme bâtit une caisse pendant
-que le monde se remêle. Pas une à [[Bavel]]. Le mot n'entre dans le corpus ==qu'à
+que le monde se remêle. Pas une à [[Baḇel]]. Le mot n'entre dans le corpus ==qu'à
 [[Sedom]]==, et il n'y entre pas comme un ordre : ==il y entre comme une main==.
 
 Regarde ce que le Jardin donne à la place. On y entend le *qol* de **YHWH**
@@ -180,8 +180,8 @@ est une lecture.)*
 
 Il apparaît quand il y a un seuil, et il apparaît en rafale.
 
-[[Mosheh]] le prononce sur tout le peuple, puis sur [[Yehoshua]] devant les yeux
-de tous, et **YHWH** le redit lui-même à [[Yehoshua]] (*Deutéronome* 31:6, 7,
+[[Mosheh]] le prononce sur tout le peuple, puis sur [[Yehoshuaʿ]] devant les yeux
+de tous, et **YHWH** le redit lui-même à [[Yehoshuaʿ]] (*Deutéronome* 31:6, 7,
 23). Puis le chapitre suivant de l'histoire le répète encore quatre fois
 (*Josué* 1:6, 7, 9, 18).
 
@@ -202,7 +202,7 @@ la fois==, à sept versets d'écart, sans qu'on ait à joindre deux livres.
 
 Au verset 2, une **ruaḥ** unique repose sur le roi promis, et elle porte six
 capacités appariées : la **ḥokhmah** et la **binah**, l'**ʿetsah** et la
-**gevurah**, la **daʿat** et la **yirat YHWH**. La **gevurah** est là, et elle y
+**geḇurah**, la **daʿat** et la **yirʾat YHWH**. La **geḇurah** est là, et elle y
 est à sa place : ==le champ, à ce moment du texte, est encore un champ où il
 faut faire aboutir contre quelque chose==.
 
@@ -216,7 +216,7 @@ que== :
 Trois choses sont dans cette phrase, et il faut les prendre une à une.
 
 ==Le verbe est *maleʾ*== — remplir. C'est le verbe même de *Ésaïe* 6:3, *toute
-l'**ʾeretz** est remplie de son **kavod***, sur lequel la ḥuqqah de **YHWH**
+l'**ʾeretz** est remplie de son **kaḇod***, sur lequel la ḥuqqah de **YHWH**
 **ha-Maqom** s'appuie déjà. Remplir ne veut pas dire « être présent en beaucoup
 d'endroits » : cela veut dire ==qu'il ne reste nulle part de vide==.
 
@@ -246,12 +246,12 @@ l'hébreu en a trois.
 *ḥazaq* ==tient contre==. Il lui faut quelque chose qui cède, qui glisse ou qui
 pousse en sens inverse — c'est tout ce qui précède.
 
-La **gevurah** ==fait aboutir==. Le corpus la sépare déjà du **gibbor** : le
-**gibbor** est celui qui pèse par sa capacité de contrainte, la **gevurah** est
+La **geḇurah** ==fait aboutir==. Le corpus la sépare déjà du **gibbor** : le
+**gibbor** est celui qui pèse par sa capacité de contrainte, la **geḇurah** est
 le pouvoir de mener une chose à son terme. Elle se mesure ==à l'ouvrage debout==,
 pas à ce qu'elle a écrasé.
 
-Le **kavod** ==pèse==. De *kaved*, être lourd. C'est la densité de présence d'une
+Le **kaḇod** ==pèse==. De *kaḇed*, être lourd. C'est la densité de présence d'une
 réalité, et ==un poids n'a besoin de rien qui pousse en face pour être lourd==.
 Une pierre ne pèse pas davantage parce qu'on la conteste.
 
@@ -378,9 +378,9 @@ disputé — ==bas==. Le reste demande un arbitrage que le corpus n'a pas rendu.
 
 - *==Cette ḥuqqah est écrite d'après un échange de l'auteur==, déposé dans *restranscriptions/* sous le titre « Force divine et l'ordre éternel ». Elle n'en est pas la transcription : la matière était un échange, elle est rendue en un seul corps, dans sa voix. L'énoncé est le sien — *« la force est réponse à une nécessité […] si tout est réparé plus besoin de force ; la douceur, la tendresse sont donc des choses bien plus importantes parce que c'est ce qui restera à la fin »*. Le relevé du mot dans le témoin hébreu, l'ordre des raisons et le balisage sont du vault.*
 
-- *==Le titre de la matière porte deux mots que l'ONT refuse, et c'est par là qu'il a fallu commencer.== « Éternel » est précisément ce que le §2.5 écarte en déclarant **ʿolam** intraduisible : l'hébreu ne pense pas une durée sans fin mais ==l'horizon qui se dérobe==. Un « ordre éternel » n'est donc pas un ordre qui dure toujours — c'est ==un ordre dont on ne voit pas le bord==, et c'est ce déplacement qui a rendu la ḥuqqah possible. « Force divine », de son côté, recouvre trois mots que le corpus sépare déjà : *ḥazaq*, **gevurah**, **kavod**.*
+- *==Le titre de la matière porte deux mots que l'ONT refuse, et c'est par là qu'il a fallu commencer.== « Éternel » est précisément ce que le §2.5 écarte en déclarant **ʿolam** intraduisible : l'hébreu ne pense pas une durée sans fin mais ==l'horizon qui se dérobe==. Un « ordre éternel » n'est donc pas un ordre qui dure toujours — c'est ==un ordre dont on ne voit pas le bord==, et c'est ce déplacement qui a rendu la ḥuqqah possible. « Force divine », de son côté, recouvre trois mots que le corpus sépare déjà : *ḥazaq*, **geḇurah**, **kaḇod**.*
 
-- *==Une distinction de la matière a été remplacée, et il faut le dire.== L'échange oppose une « **gevurah** fonctionnelle » à une « **gevurah** ontologique ». Le couple fonction/essence est ==une catégorie grecque==, et le §4.7 l'interdit dans le corpus. Or la distinction visée est juste et la langue la porte déjà par ses propres mots : ce qui répond à une brèche est *ḥazaq*, ce qui pèse est le **kavod**. ==Le signal du §4.7 a joué exactement comme il devait== — l'argument ne tenait pas par sa catégorie, il tenait mieux sans elle.*
+- *==Une distinction de la matière a été remplacée, et il faut le dire.== L'échange oppose une « **geḇurah** fonctionnelle » à une « **geḇurah** ontologique ». Le couple fonction/essence est ==une catégorie grecque==, et le §4.7 l'interdit dans le corpus. Or la distinction visée est juste et la langue la porte déjà par ses propres mots : ce qui répond à une brèche est *ḥazaq*, ce qui pèse est le **kaḇod**. ==Le signal du §4.7 a joué exactement comme il devait== — l'argument ne tenait pas par sa catégorie, il tenait mieux sans elle.*
 
 - *==*ḥazaq* n'est pas déclaré intraduisible==, et il porte toute cette ḥuqqah. « Être fort » ne dit ni la main sur le mur de *Néhémie* 3, ni la prise sur [[Lot]], ni la famine qui serre ; et son contraire n'est pas la faiblesse mais *rafah*, le relâchement d'une prise — ce qu'aucun couple français ne rend. ==À trancher par l'auteur== : la règle des termes chargés lui réserve toute déclaration neuve. Deux autres attendent avec lui — *rafah*, et *ʿanaw*, dont la fiche n'existe pas encore.*
 
@@ -391,10 +391,10 @@ disputé — ==bas==. Le reste demande un arbitrage que le corpus n'a pas rendu.
 ### Ce que la ḥuqqah engage dans le corpus
 
 - *Genèse* 19:16 (brouillon) — le premier *ḥazaq* de l'ONT, ==et il est déjà glosé== : *« ce n'est pas une main tendue que l'on prend : c'est une prise ferme sur quelqu'un qui ne bouge pas »*. La ḥuqqah ne fait qu'étendre ce que le corpus avait déjà vu.
-- *Genèse* 21:18 (à écrire) — la main de [[Hagar]] refermée sur [[Yishmaʿel]].
+- *Genèse* 21:18 (à écrire) — la main de [[Hagar]] refermée sur [[Yishmaʿeʾl]].
 - *Genèse* 41:56-57 et 47:20 (à écrire) — la famine qui *ḥazaq* sur la terre.
 - *Genèse* 48:2 (à écrire) — le mourant qui se raidit pour s'asseoir.
-- *Deutéronome* 31:6-7, 23 (à écrire) — *ḥazaq weʾamats*, et le *lo yarpekha* qui le motive.
+- *Deutéronome* 31:6-7, 23 (à écrire) — *ḥazaq we-ʾamats*, et le *loʾ yarpekha* qui le motive.
 - *Josué* 1:6-9 et 1:18 (à écrire) — quatre fois en un chapitre, à la traversée du [[Yarden]].
 - *Néhémie* 3 (à écrire) — trente-cinq fois le même verbe, pour trente-cinq portions de mur.
 - *Néhémie* 6:9 et *2 Chroniques* 15:7 (à écrire) — les mains qu'on affermit, les mains qui retombent.

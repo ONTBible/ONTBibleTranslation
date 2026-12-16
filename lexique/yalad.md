@@ -29,7 +29,7 @@ C'est ici que le mot se dédouble, et l'ONT le rend visible parce que le corpus 
 
 Le verbe simple dit ==l'enfantement== : celle qui porte et met au monde. C'est ce qu'on lit quand [[Koush]] engendre [[Nimrod]], d'un seul trait, comme on constate un fait.
 
-La forme employée dans le registre (*wayoled* / וַיּוֹלֶד) est un ==Hiphil== (§3.4), le causatif — *holid*, ==faire advenir==. Elle ne dit pas « il a enfanté » : elle dit ==il a fait qu'un autre advienne==. Et ce registre-là, trente versets durant, ==ne nomme aucune mère==.
+La forme employée dans le registre (*wa-yoled* / וַיּוֹלֶד) est un ==Hiphil== (§3.4), le causatif — *holid*, ==faire advenir==. Elle ne dit pas « il a enfanté » : elle dit ==il a fait qu'un autre advienne==. Et ce registre-là, trente versets durant, ==ne nomme aucune mère==.
 
 Ne va pas trop vite : ce n'est pas que la mère soit tenue pour rien. C'est que ce texte ne compte pas des naissances — il compte ==une transmission==. Ce qui l'intéresse est qu'une place ait été passée d'un porteur au suivant, sans rupture, depuis le premier jusqu'à [[Noaḥ]]. Le causatif est le mot de cette passation.
 
@@ -47,7 +47,7 @@ Vient aussi de cette racine *toledot* (תּוֹלְדוֹת) — les engendremen
 
 Un verbe se mesure aussi à son absence, et celle-ci commande un cycle entier.
 
-[[Sarai]], **ʾishah** (*ʾeshet*) d'[[ʾAvram]], ==n'avait pas enfanté pour lui== (*loʾ yaldah lo* / לֹא יָלְדָה לוֹ). La phrase est posée nue, en tête de chapitre, sans un mot de reproche ni de consolation.
+[[Sarai]], **ʾishshah** (*ʾeshet*) d'[[ʾAḇram]], ==n'avait pas enfanté pour lui== (*loʾ yaldah lo* / לֹא יָלְדָה לוֹ). La phrase est posée nue, en tête de chapitre, sans un mot de reproche ni de consolation.
 
 Tiens ce qu'elle ne dit pas. Elle ne dit pas qu'elle a manqué à quelque chose. Dans un monde où exister c'est tenir une fonction, l'absence d'enfant est ==un état== — quelque chose qui n'a pas eu lieu, pas quelqu'un qui a failli. Le texte le constate comme il constate une famine ou une sécheresse.
 
@@ -61,7 +61,7 @@ Les *toledot* relèvent de leur propre fiche et ne sont pas repris ici.
 
 ## Formes
 
-wayoled · yaldah
+wa-yoled · yaldah
 
 ## Source
 

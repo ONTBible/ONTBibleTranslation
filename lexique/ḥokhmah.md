@@ -18,7 +18,7 @@ Arrête-toi sur ce que tu viens de lire. Le mot que les traductions rendent par 
 
 Pour l'homme qui écrit cela, il n'y a pas là deux mots. Nous en avons deux — « sagesse » et « habileté » —, et nous les rangeons dans des mondes séparés : l'un pour l'esprit, l'autre pour les mains. Lui n'aperçoit pas la coupure. Bien mener sa maison, bien tailler une pierre, bien tenir sa langue relèvent du même savoir : celui qui ==fait aboutir==, qui ajuste une chose à ce pour quoi elle est.
 
-C'est ce qui lie la ==ḥokhmah== à **tov**. Quand **ʾElohim** examine son ouvrage et constate qu'il est **tov**, il ne dit pas qu'il le trouve beau : il constate que cela tient son office. La ==ḥokhmah== est l'opération, **tov** le verdict. L'une est le geste, l'autre ce qu'on voit quand le geste a porté. D'où une chose qui déroute : la ==ḥokhmah== ne se démontre pas. Elle se vérifie comme un mur d'aplomb.
+C'est ce qui lie la ==ḥokhmah== à **toḇ**. Quand **ʾElohim** examine son ouvrage et constate qu'il est **toḇ**, il ne dit pas qu'il le trouve beau : il constate que cela tient son office. La ==ḥokhmah== est l'opération, **toḇ** le verdict. L'une est le geste, l'autre ce qu'on voit quand le geste a porté. D'où une chose qui déroute : la ==ḥokhmah== ne se démontre pas. Elle se vérifie comme un mur d'aplomb.
 
 Relis *Mishlei* avec ça en tête, et le livre change de nature. Ce n'est pas un recueil de conseils moraux. C'est un manuel d'ajustement : comment tenir sa parole, ses comptes, sa maison, sa colère, de façon que cela ==fonctionne==. Non pas être vertueux — être ajusté.
 

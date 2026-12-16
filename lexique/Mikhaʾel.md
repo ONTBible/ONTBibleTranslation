@@ -10,7 +10,7 @@ Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syl
 
 ## Le Shem
 
-(*Mikhaʾel* / מִיכָאֵל). Un nom qui est ==une question==, et c'est rare : *mi* — qui — *kha* — comme — *El*.
+(*Mikhaʾel* / מִיכָאֵל). Un nom qui est ==une question==, et c'est rare : *mi* — qui — *kha* — comme — *ʾEl*.
 
 ==Qui est comme **ʾEl** ?==
 
@@ -32,7 +32,7 @@ Les autres envoyés nommés : [[Rafaʾel]], et [[Yahoʾel]] dans le *Ḥazon Avr
 
 Ce qu'il exerce : la fonction de **malʾakh**.
 
-Ceux qui gardent avec lui : les [[Keruvim]].
+Ceux qui gardent avec lui : les **keruḇim**.
 
 ## Source
 
