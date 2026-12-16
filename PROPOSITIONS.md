@@ -926,7 +926,7 @@ du site (sa PR #305).
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (7561e0f)
 
 **Pourquoi.** En écrivant les fiches de noms des Lettres, onze sous-agents ont
 cité des versets dont la numérotation diffère entre l'hébreu et les Bibles
@@ -943,4 +943,18 @@ françaises, de trois façons différentes. L'auteur a tranché au sélecteur :
 - *Efrayim*, deux fois, sans son alef (`ʾAdmah.md`, *Bereshit* 10).
 
 **Ce que ça engage.** Rien chez les voisins : aucune clé ne change.
+
+## #235 · Les numéros français des renvois publics, et le journal de l'après-midi
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** La règle de #233 appliquée au public : douze renvois tombent sur
+un verset que les Bibles françaises numérotent autrement — *Deutéronome* 29:22
+(29:23), 29:28 (29:29), 13:7 (13:6), *Joël* 4:10 (3:10), et *Genèse* 32:31
+(32:30) dans *Bereshit* 16, qui citait le numéro français seul. Et l'entrée du
+journal pour le `v` du bet et la numérotation.
+
+**Ce que ça engage.** Rien chez les voisins.
 

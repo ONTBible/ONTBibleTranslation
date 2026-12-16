@@ -66,7 +66,7 @@ Un chant, deux emplois : ce qui échappe au regard d'un homme sur lui-même, et 
 
 ## Ce sur quoi cette fiche repose
 
-Les quatre-vingt-une occurrences de la racine dans le témoin hébreu, dont trois seulement donnent le participe substantivé qui fait ce mot : *Deutéronome* 29:28, *Deutéronome* 7:20 et *Psaumes* 19:13.
+Les quatre-vingt-une occurrences de la racine dans le témoin hébreu, dont trois seulement donnent le participe substantivé qui fait ce mot : *Deutéronome* 29:28 (29:29), *Deutéronome* 7:20 et *Psaumes* 19:13.
 
 Aucun livre du mode des **Nistarot** n'est encore écrit dans l'ONT. La fiche devra être reprise quand ils le seront — le mot ne changera pas, mais ce que le corpus en montre, oui.
 
