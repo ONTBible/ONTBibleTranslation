@@ -13,9 +13,9 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 1961 | À trancher par l'auteur ; |
 | `CLAUDE.md` | 2164 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
 | `CLAUDE.md` | 2258 | À trancher par l'auteur : ce document ne dit rien du het final, et c'est |
-| `SYNCHRONISATION.md` | 3178 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
-| `SYNCHRONISATION.md` | 4730 | À trancher par l'auteur, et par lui seul : le §2.10 le dit, un homographe est |
-| `SYNCHRONISATION.md` | 6930 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
+| `SYNCHRONISATION.md` | 3294 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
+| `SYNCHRONISATION.md` | 4963 | À trancher par l'auteur, et par lui seul : le §2.10 le dit, un homographe est |
+| `SYNCHRONISATION.md` | 8486 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 74 | …m sans en promettre la fiche. ==À confirmer par l'auteur== — c'est le premier cas du corpus où u… |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 76 | …Elohim ==celui qui assigne==. ==À confirmer par l'auteur== : c'est le premier emploi de `ʾelohim… |
 | `context/controle-artefact-grammaire.md` | 56 | À trancher par l'auteur. L'argument pour `ph` : il montre que la lettre est |
@@ -58,7 +58,7 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 3373 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
 | `PROPOSITIONS.md` | 3 | Décision de l'auteur du 21 septembre 2026. Toute PR s'inscrit ici, **par |
 | `PROPOSITIONS.md` | 136 | décision de l'auteur du 16 septembre 2026. |
-| `SYNCHRONISATION.md` | 446 | Décision de l'auteur du 30 septembre 2026 : ==le durable et l'immédiat |
+| `SYNCHRONISATION.md` | 541 | Décision de l'auteur du 30 septembre 2026 : ==le durable et l'immédiat |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 42 | … pas une instance supérieure. ==Décision de l'auteur du 7 septembre 2026== : on écrit ce qu'un h… |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 80 | … hébreu ancien l'aurait écrit — décision de l'auteur du 7 septembre 2026.== Le témoin y porte « … |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-3.md` | 66 | …et l'ONT ne les accorde pas== — décision de l'auteur du 1ᵉʳ septembre 2026. |
@@ -226,10 +226,12 @@ se découvre pas le jour où l'ordre de lecture changera.
 - *Igeret ha-Ivrim* — Lettre aux Hébreux
 - *Maḥazeh Yohanan* — Apocalypse
 
-## Les 228 leçons du journal
+## Les 425 leçons du journal
 
 *Dans `SYNCHRONISATION.md`, et portées à l'identique dans les trois dépôts.*
 
+- Ce que ça n'autorise pas
+- `/corpus/` — Pinkha lit le texte, depuis le 16 décembre 2026
 - La règle
 - L'arbre de travail se tient à un seul — ou, mieux, on n'en partage pas
 - `git worktree` — rendre le conflit impossible plutôt que déconseillé
@@ -311,7 +313,6 @@ se découvre pas le jour où l'ordre de lecture changera.
 - 1ᵉʳ septembre 2026 — le seuil de contraste du projet a enfin une raison
 - 2 septembre 2026 — un texte écrit sur son plan, et non sur sa source
 - 2 septembre 2026 — le pipeline d'un arbre périmé rend un rapport faux
-- 2 septembre 2026 — faire taire le `fetch` dont dépend toute la conclusion
 - Les guillemets français encadrent d'espaces
 - L'apostrophe n'est pas un guillemet
 - Ce que ça dit du portage
@@ -337,6 +338,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Les arbitrages d'écran rendus par iOS
 - `SourcesUpdater` — à cette session, sous trois conditions d'iOS
 - En attente
+- 2 septembre 2026 — faire taire le `fetch` dont dépend toute la conclusion
 - 7 septembre 2026 — `...` et `..` ne répondent pas à la même question
 - 31 août 2026 — Android avait la moitié du remède
 - 7 septembre 2026 — le journal a deux régimes, et le contrôle mesurait le mauvais
@@ -346,21 +348,23 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Deux défauts trouvés en chemin, et ils se ressemblent
 - Addendum du 8 septembre au soir — `## Formes`, et l'endroit où l'on déclare
 - Ce que ça change pour les trois clients — vérifié, pas supposé
-- Les quatre silences
-- Pourquoi le simulateur passait, et l'appareil non
-- Une hypothèse n'est pas un diagnostic, même quand elle est vraie
-- La même forme, quatre fois dans la journée — et trois sont déjà écrites
-- Ce que ça change pour chaque dépôt
-- 8 septembre 2026 — une PR peut porter une condition que sa branche ne connaît pas
 - Ce que ça change pour chaque dépôt
 - 9 septembre 2026 — les chuqqot doivent paraître sans build, et se signaler
 - 9 septembre 2026 — une glose qui enjambe un blanc avale ce qui la suit
+- La clé de jointure est la position, jamais le numéro affiché
+- Ce que ça change pour chaque dépôt
+- Correction au compte de l'addendum d'hier soir — quatorze fiches, pas sept
+- Remesure après les quinze entrées du §3 — et une régression qu'elle a trouvée
 - Une dépendance inutilisée est invisible, et le jour où l'on s'en sert n'est pas celui où on l'a ajoutée
 - Le contrôle ne pouvait pas rougir
 - La garde neuve a rougi à son premier tour, sur autre chose
 - Un numéro que le lecteur voit et qui ne distingue rien
 - Nommer, ramasser, compter — un partage de terrain, pas une hiérarchie
 - Ce que ça change pour chaque dépôt
+- Ce que ça change pour chaque dépôt
+- La leçon, et elle vaut au-delà du cas
+- Ce que ça change pour chaque dépôt
+- Dix lacunes relevées au premier passage
 - Le site colore deux cent quatorze Shemot sur deux cent quinze, et n'en ouvre aucune
 - Et l'unique lien que le site sait résoudre ouvre la mauvaise fiche
 - Le contrôle qui décide s'exécute au push — donc il n'a rien dit
@@ -372,7 +376,19 @@ se découvre pas le jour où l'ordre de lecture changera.
 - « Attesté » compte le gras, pas ce qui s'atteint
 - Ce que ça demande à chaque dépôt
 - Deux dettes constatées en passant, et non traitées ici
+- Le renvoi biblique, vu par deux mécanismes qui s'ignorent
+- Trois conteneurs, et un seul était visité
+- Le nombre que personne ne comparait
+- `device` ne nomme pas une seule chose
+- Deux arbitrages qui ont corrigé un raisonnement cohérent
+- Ce que ça change pour chaque dépôt
 - 11 septembre 2026 — deux manifestes portent presque le même nom, et on les a confondus
+- Les quatre silences
+- Pourquoi le simulateur passait, et l'appareil non
+- Une hypothèse n'est pas un diagnostic, même quand elle est vraie
+- La même forme, quatre fois dans la journée — et trois sont déjà écrites
+- Ce que ça change pour chaque dépôt
+- 8 septembre 2026 — une PR peut porter une condition que sa branche ne connaît pas
 - Une fiche sert le corps du texte ; elle ne sert pas le verset hébreu
 - Décision de l'auteur — la Source vit dans la fiche
 - Un instrument qui mesure deux fois la même chose rend des chiffres qui se ressemblent trop
@@ -384,6 +400,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - La garde de concurrence qui ne pouvait pas garder
 - Le filtre qui n'a vu que la bonne nouvelle
 - Le journal a failli se faire écraser par la fin de son propre fichier
+- Ce que la promotion ne fait pas, contrairement à ce que son nom dit
 - Ce que la promotion déclenche — et la preuve fausse qui disait l'inverse
 - Le site avait le même défaut, trois fois — et l'a trouvé parce qu'on l'a nommé
 - Et la même journée leur avait déjà appris la version haute
@@ -397,6 +414,28 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Ce que ça change pour chaque dépôt
 - Une leçon de coordination, payée sans dégât
 - Mesurer au lieu de refuser — et le protocole qui fait passer 70 % à 98 %
+- Le contrat, arrêté à trois dépôts dans la même soirée
+- Trois tables, une garde, et la mauvaise porte
+- Le même défaut, un étage plus haut
+- Ce qui remplace le hasard : ne comparer que ce que le témoin déclare
+- Trois fois j'ai demandé qu'on écrive ce qui était écrit
+- Et une leçon sur les instruments, pour la sixième fois de la semaine
+- Où un modèle a sa place, et où il n'en a pas
+- Ce que ça change pour chaque dépôt
+- Mesuré et laissé
+- Ce qui traverse, et c'est l'essentiel de la journée
+- La forme du jour, nommée par la session Android
+- Ce qui est posé, et pour les trois dépôts
+- Ce qui attend l'auteur
+- Le compte que quatre phrases affirmaient
+- La garde qui mesurait le thème en croyant mesurer le rendu
+- Et la vitrine dépendait encore de la machine, trois fois
+- Le manifeste pouvait mentir, et ne mentait qu'en silence
+- Mon propre faux, et il est le plus instructif des trois
+- Ce que l'arbitrage du vault a rendu
+- Ce que ça change pour chaque dépôt
+- Et une quatrième, une heure après avoir écrit les trois
+- Une règle sur les questions, qui n'est pas une règle de style
 - Les deux gestes
 - La preuve, sur une seule journée
 - La nuance sans laquelle la consigne devient un dogme
@@ -408,10 +447,22 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Un contrôle vert est une affirmation sur l'instant où il a tourné
 - Deux instruments justes peuvent couvrir le même angle
 - Le motif de fond
+- Les titres de fiche ne suivaient pas le réglage du lecteur
+- La teinte était à un cran
+- La chaîne Android n'avait aucun script
+- Ce que ça change pour chaque dépôt
+- Le motif de la journée
 - L'épreuve existait, et elle était juste
 - Trois bancs ont mesuré leur propre attente
 - Ce que la jointure des Shemot change chez les voisins — vérifié, pas supposé
 - Un parseur indulgent fabrique des clés qui ne mènent nulle part
+- Une comparaison n'est honnête qu'à la taille où la chose sera vue
+- Un `cd` qui échoue laisse le shell où il était
+- Ce qui l'a révélé, et ce qui ne l'aurait jamais fait
+- Une garde qui prend son monde en paramètre
+- Une porte posée avant d'en avoir besoin
+- Le cas des tests prime, et l'ordre ne se relit pas
+- Ce que ça change pour chaque dépôt
 - On ne lit pas un design system, on l'interroge
 - Le seul contrôle qui prouve quelque chose est celui dont on sait la réponse
 - Une garde qui s'arrête vaut mieux qu'une garde qui suit
@@ -427,9 +478,25 @@ se découvre pas le jour où l'ordre de lecture changera.
 - `dist/chuqqot.json` est émis, et ses `entries` sont vides
 - Une contrainte transmise entre sessions doit être datée ou revérifiée
 - Et une leçon de portage, qui vaut pour les trois
+- Mesuré chez les deux voisins : ils ne portent pas ce défaut
+- Et pourtant la même fausse affirmation est déjà arrivée chez l'app
+- Ce qui explique que personne n'ait tranché, et qui manquait au relevé
+- La garde, et pourquoi elle exclut les commentaires
+- La leçon d'instrument, et elle vaut pour les huit sessions
+- La fenêtre faisait quatre heures, et personne ne l'avait vue venir
+- L'invariant : la tolérance n'est pas symétrique, donc l'ordre est forcé
+- Ce qui a permis de le trancher, et qui n'était pas la lecture du code
 - Ce qui l'a laissé passer, et qui était déjà écrit à côté
 - Ce qui traverse
 - Et la porte, qui est le vrai enseignement
+- Ce que ni l'un ni l'autre des deux dépôts ne pouvait voir seul
+- Et la comparaison au pixel vaut mieux qu'une promesse
+- Le risque qui reste, et pourquoi on ne l'automatise pas
+- Ce qui traverse chez l'app : le fichier d'association
+- Ce qui ne bouge pas, et qu'il faut savoir avoir vérifié
+- Ce que le vault et le pipeline ne voient pas changer
+- Une seule adresse s'indexe
+- Et une garde d'égalité entre dépôts a mis la CI en file d'attente
 - Le dispositif, et pourquoi il fallait qu'il soit aveugle
 - Deux chiffres, deux questions, et il faut les deux
 - Le critère qui en sort, et sa clause limitative
@@ -440,12 +507,12 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Le trou, et il est dans la règle elle-même
 - Ce que j'ai déjà corrigé, et qui ne suffit pas
 - Les trois sorties, et aucune n'est évidente
-- 28 novembre 2026 — un veilleur qui rougit toutes les six heures, et muet
-- 2 décembre 2026 — le veilleur nomme les fichiers fantômes *(local)*
 - Une vitrine dépendait de l'écran que l'auteur regardait
 - Ce que ça change pour les voisins
 - Et une capture fraîche à la date, périmée au contenu
 - Le relevé a été refait, et il a fallu trois rédactions
+- 28 novembre 2026 — un veilleur qui rougit toutes les six heures, et muet
+- 2 décembre 2026 — le veilleur nomme les fichiers fantômes *(local)*
 - Ce que ça engage, et c'est nouveau
 - Et dans l'autre sens : rien
 - La règle pratique
@@ -456,9 +523,139 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Une garde recopiée ne suit pas sa source
 - Un montage n'est pas un gisement
 - Et le contrôle de concordance lui-même
+- La branche ne peut pas être écrite d'avance
+- La garde mesure ce qui est embarqué, pas ce qui a été publié
+- Et la veille parlera, cette fois
+- Le profil du site datait déjà ses écritures
+- Trois exclusions, et l'ordre est le mécanisme
+- La garde rejoue la règle d'Apple, elle ne relit pas la liste
+- Ce que la correction ne fait pas
+- Et l'app ne peut pas s'en défendre — mesuré chez le voisin
+- Un second défaut, qui n'est pas celui-ci et qu'il ne faut pas confondre
+- Et la rupture de l'atelier est arrivée par l'arbre partagé
+- Ce qui a été mesuré, et écarté
+- Le défaut qui empêchait de savoir
+- Le suspect, qui était écrit dans notre propre code
+- Ce que la soirée aura coûté, et ce qu'elle montre
+- Le journal a répondu, et il désigne notre propre prédiction
+- On ne répare pas la prédiction, on cesse de s'y fier seule
+- Et l'instrument a menti une fois de plus, dans le même tour
+- Le site annonce une forme que ses deux liseuses ne savent pas lire
+- Ce qui reste à trancher, et qui n'est pas un correctif
+- Et notre documentation affirmait plus qu'elle ne savait
+- Le manifeste d'Android est inscrit ici, parce que rien d'autre ne le peut
+- Et le site partageait lui-même la forme illisible
+- La garde rejoue le `guard` des liseuses, et porte un témoin négatif
+- Deux scripts qui n'ont rien appliqué, dans le même chantier
+- La conséquence, et c'est elle qui décide
+- Le bouton ne demande rien à un magasin
+- Trois endroits, un seul défaut, et le troisième n'avait jamais été vu
+- Ce que la bande ne fait pas
+- Ce que ça coûte, pesé et assumé
+- Deux épreuves retournées, et leur histoire gardée
+- Ce qui reste ouvert
+- Et le saut de mise en page, mesuré à 120 images par seconde
+- L'`accessibilityUrl` ne vit ni sur la déclaration, ni sur une localisation
+- Ce que ça change pour les voisins : le site porte désormais une charge publique
+- `supportsLargerText` existe sur macOS, et vaut `null`
+- Une condition copiée a survécu à l'intérieur de sa propre correction
+- `gh pr merge` est autorisé d'office, et la chaîne de promotion tient quand même
+- 1. `Status` a gagné une variante, et le site ne compilera plus
+- 2. Ce qu'un type neuf **ne** fait **pas** rougir
+- 3. Le site date sa position et ses surlignages, jamais son profil
+- Ce que l'atelier ne traverse pas, et c'est le point
+- Et une leçon de mesure, répétée trois fois dans la journée
+- Le geste ne se transposait pas, et la portée était plus large
+- L'asymétrie qui donne à Android la seule vraie borne
+- Deux défauts sortis de l'épreuve, et non du code
+- Le second défaut, trouvé en mesurant le premier — et refermé le soir même
+- Ce que ça demande à chaque dépôt
+- Ce que personne n'a mesuré, et qu'il ne faut pas supposer
+- Pourquoi `/droits` ne pouvait pas servir
+- `LireLAdministration`, et pas `Administrer`
+- La colonne que seul un écran peut porter
+- Ce que la réservation des noms a fermé, et ce qu'elle n'a pas fermé
+- Ce que ça change pour les voisins : rien, et c'est mesuré
+- `/admin`, à la racine — et ce que ça évite par construction
+- Les deux refus ne se replient pas l'un sur l'autre
+- Le site ne compile plus en local, et ce n'est pas ce chantier
+- Deux pièges d'outillage, payés ce soir
+- Ce que le jet 1 ne montre pas, et pourquoi c'est écrit
+- Ce qui reste ouvert
+- La connexion ne peut pas aboutir en local, par construction
+- Ce qui coûtait n'était pas l'échec, c'était son allure
+- Et ça explique un second mystère, déjà écrit ailleurs
+- Le garde-fou posé dans la foulée, et qui n'est pas dans ce dépôt
+- Ce qu'il montrait n'était pas ce que je regardais
+- Les deux disent des choses différentes, d'où deux places
+- Trois choses que la forme de Notion apporte, et qu'un bandeau ne peut pas
+- Et le centrage ne passe pas par une translation
+- Ce que ça engage pour les deux autres dépôts
+- Pourquoi personne ne l'a vu, et pourquoi ça comptait quand même
+- Le correctif est structurel, pas une correction de sept pages
+- Et la mesure du témoin a menti trois fois avant de dire vrai
+- `/admin` pose sa propre politique de cache
+- Ce qui a changé
+- Un jeton peut être mort
+- Ce que ça engage pour les deux autres dépôts
+- Deux instruments qui mentaient
+- `accent-color` n'est pas un style
+- Le banc a trouvé le second défaut, que personne ne cherchait
+- Trois captures avant d'en obtenir une du site
+- Et le pli des rayons prend le ressort du Mac
+- Et la Bible de la webapp déplie, comme l'app
+- Ce que le Swift dit, et que l'œil ne disait pas
+- L'icône dorée est une règle d'iPad, pas une règle de l'app
+- Une mesure relayée, vérifiée, et fausse
+- Ce qui reste
+- Le repli
+- L'instrument des couleurs
+- Le défaut qui revient quatre fois, et qui est une règle
+- Et ce que les captures ont montré sans qu'aucun nombre ne le dise
+- Ces symboles ont maintenant un lecteur de plus, et la CI ne le voit pas
+- Le défaut que ce chantier a trouvé chez nous
+- Deux pièges de mesure, puisqu'ils se répètent
+- Ce qui est porté, et ce qui ne l'est pas
+- Le témoin a disparu le matin même où on le posait
+- Et un piège de filtre, qui n'a rien de Rust
+- Ce que l'app et le site font du même mot, et ce n'est pas la même chose
+- Ce que le renommage dégrade vraiment
+- Pourquoi l'épinglage a été écarté
+- Mon épreuve passait au vert sans rien mesurer
+- Ce qui traverse, et à qui
+- Ce que le site en a fait — et la section « Administrer »
+- Un deuxième appelant authentifié rend une course atteignable
+- La langue par défaut est l'anglais, sur les deux apps
+- Trois rôles de couleur que seul iOS avait
+- Ce qui n'a pas été vu
+- Le même défaut, un cran plus loin — trouvé par iOS en portant le premier
+- Et la dernière fusion de la famille : un `null` qui disait deux choses — PRO-265
+- La page de lecture était renversée depuis toujours — #449, PRO-267
+- Le nom de l'app, et la signature qui ne le suit pas — #451, PRO-268
+- Lire une adresse n'est pas la réclamer — #450, PRO-266
+- Deux instruments qui ont répondu sans mesurer
 - Le contrat, pour les trois clients
 - Un défaut trouvé en chemin
+- Vingt-neuf phrases qu'aucun catalogue n'aurait traduites
+- L'instrument a menti quatre fois, sans erreur
+- Ce qui traverse, et à qui
+- Le contrat, lu dans le backend et non attendu d'un client
+- Deux règles d'iOS qui fermaient deux défauts de #460, avant la fusion
+- Une requête « en vol » ne se voit que si l'épreuve la retient
+- Sur Android : la demande au lancement, et ce qui n'a pas d'objet
+- Ce que ça change pour les voisins
+- Ce que ça change pour les voisins
+- Android : la carte rangée à min(86 %, 410 dp)
+- Android : les notions ONT en japonais et en chinois
+- Android : le droit `atelier-essai` porte son nom, « Essai »
+- Android, parité de #608, lot B : la recherche nomme le livre, et un titre mène à son verset
+- Android, parité de #608, lot D : le focus d'arrivée
+- Android, parité de #608, lot C : Récents, le texte par onglet, le nom court
+- Android : le fond des écrans d'onglet s'assombrit
+- Ce que ça change pour les voisins
+- Ce que ça change pour les voisins
+- Ce que ça change pour les voisins
 
 ---
 
-*588 fichiers parcourus · 440 fiches dans `lexique/`.*
+*597 fichiers parcourus · 440 fiches dans `lexique/`.*
