@@ -891,7 +891,7 @@ graphie. Rien chez les voisins.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (1e0fd06)
 
 **Pourquoi.** Décision de l'auteur du 16 décembre 2026, l'après-midi, prise
 dans la session du site et confirmée au sélecteur du vault : le bet sans dagesh
@@ -905,4 +905,20 @@ par `scripts/convert-bet-to-v.py`. Mesuré par deux constructions du corpus :
 pas de chaîne) pour les redirections du site. Le texte des journaux et
 l'histoire des décisions restent écrits avec la graphie du jour. Le privé
 (Lettres et fiches de noms) suit à la descente.
+
+## #231 · Retirer de la table les paires dont la cible n'est pas servie
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** #227 a ajouté à `context/renommages-de-la-graphie.json` une
+paire par fiche renommée. Neuf visent une fiche que le pipeline n'émet pas
+(ni glossaire ni Shemot) : la CI du site les refuse, une redirection vers une
+fiche non servie mènerait à une 404. Leur source n'a jamais été servie non
+plus : elles ne redirigeaient rien.
+
+**Ce que ça engage.** 168 paires → 159, toutes vers l'un des 379 lemmes
+servis (mesuré sur une construction de 1e0fd06). Débloque le redéploiement
+du site (sa PR #305).
 

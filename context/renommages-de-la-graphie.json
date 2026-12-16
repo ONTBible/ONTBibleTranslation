@@ -170,16 +170,8 @@
       "to": "gavar"
     },
     {
-      "from": "gaḇoah",
-      "to": "gavoah"
-    },
-    {
       "from": "gaḇriʾel",
       "to": "gavriʾel"
-    },
-    {
-      "from": "geḇer",
-      "to": "gever"
     },
     {
       "from": "geḇeret",
@@ -192,10 +184,6 @@
     {
       "from": "gichon",
       "to": "giḥon"
-    },
-    {
-      "from": "goḇah",
-      "to": "govah"
     },
     {
       "from": "heḇel",
@@ -350,20 +338,12 @@
       "to": "noaḥ"
     },
     {
-      "from": "négeḇ",
-      "to": "négev"
-    },
-    {
       "from": "paran",
       "to": "paʾran"
     },
     {
       "from": "perizi",
       "to": "perizzi"
-    },
-    {
-      "from": "raḇah",
-      "to": "ravah"
     },
     {
       "from": "rechovot-ir",
@@ -442,10 +422,6 @@
       "to": "shevaʾ"
     },
     {
-      "from": "sheḇaʿ-sept",
-      "to": "shevaʿ-sept"
-    },
-    {
       "from": "shifchah",
       "to": "shifḥah"
     },
@@ -456,10 +432,6 @@
     {
       "from": "shinʾaḇ",
       "to": "shinʾav"
-    },
-    {
-      "from": "shuḇ",
-      "to": "shuv"
     },
     {
       "from": "terach",
@@ -530,10 +502,6 @@
       "to": "ʾur-kasdim"
     },
     {
-      "from": "yashaḇ",
-      "to": "yashav"
-    },
-    {
       "from": "yavan",
       "to": "yawan"
     },
@@ -584,10 +552,6 @@
     {
       "from": "yoḇaḇ",
       "to": "yovav"
-    },
-    {
-      "from": "ʾaḇ",
-      "to": "ʾav"
     },
     {
       "from": "ʾaḇimaʾel",
