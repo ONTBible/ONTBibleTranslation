@@ -759,7 +759,7 @@ l'écart.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (f56478e)
 
 **Pourquoi.** Cinq réponses de l'auteur au sélecteur, ce matin : « Vav [w], bet
 [v] » ; la majuscule de la neshamah à Gn 2:7 seulement ; la ruaḥ de Gn 8:1 en
@@ -779,7 +779,7 @@ Gn 1:2.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (f9d0c7e)
 
 **Pourquoi.** Décision de l'auteur : « pour Ḥanokh, peu importe la langue, je ne
 veux pas le 1 devant ». Le « 1 » distinguait le livre de 2 et 3 Hénoch, qui ne
@@ -796,7 +796,7 @@ l'étape 5, puisque ce sont des identifiants.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (4f91909)
 
 **Pourquoi.** L'auteur veut un nom court pour tous les livres, affiché par
 défaut dans les apps, le nom complet restant au réglage « Noms complets ». Il a
