@@ -21,9 +21,9 @@
 
 ### Notes philologiques
 
-- Le décret détaillé dépend surtout de 1 *==Ḥanokh==* 10, présupposé par le Livre des Géants.
+- Le décret détaillé dépend surtout de *==Ḥanokh==* 10, présupposé par le Livre des Géants.
 - [[ʿAzaʾzel]] et [[Shemiḥazah]] sont intégrés par cohérence avec le cycle des **ʿirin**.
-- Les esprits des **gibbarayaʾ** viennent surtout de 1 *==Ḥanokh==* 15-16.
+- Les esprits des **gibbarayaʾ** viennent surtout de *==Ḥanokh==* 15-16.
 
 ### Notes ontologiques
 
@@ -33,8 +33,8 @@
 
 ### Parallèles bibliques éventuels
 
-- 1 *==Ḥanokh==* 10 : jugement des **ʿirin** et destruction des **gibbarayaʾ**.
-- 1 *==Ḥanokh==* 15-16 : origine des esprits mauvais.
+- *==Ḥanokh==* 10 : jugement des **ʿirin** et destruction des **gibbarayaʾ**.
+- *==Ḥanokh==* 15-16 : origine des esprits mauvais.
 - *Genèse* 6:13 : fin de toute chair violente.
 
 ---

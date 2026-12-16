@@ -125,7 +125,7 @@ l'alignement. Il tient sur les 7 953 versets.
 
 ## Le guèze, et pourquoi il est à part
 
-*1 Ḥanokh* ne nous est parvenu ni en hébreu ni en grec. Le seul témoin complet
+*Ḥanokh* ne nous est parvenu ni en hébreu ni en grec. Le seul témoin complet
 est en **guèze**, l'éthiopien classique — et le guèze traduit le grec, qui
 traduisait l'araméen. ==C'est un témoin de second degré, et le dire fait partie
 de l'honnêteté de la couche== : partout où l'araméen de Qumrân subsiste, c'est

@@ -35,7 +35,7 @@
 
 - *Genèse* 10:8-12 : [[Nimrod]] comme **gibbor**.
 - *Daniel* 2 et 4 : songe, puissance, décret et interprétation.
-- 1 *==Ḥanokh==* 15-16 : impossibilité d'une place stable pour les **gibbarayaʾ**.
+- *==Ḥanokh==* 15-16 : impossibilité d'une place stable pour les **gibbarayaʾ**.
 
 ---
 

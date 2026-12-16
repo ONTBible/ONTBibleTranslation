@@ -21,14 +21,14 @@ Dans l'ordre canonique ONT, ce livre est le *n° 37*, dans les *Ketouvim* (mode 
 
 *Datation — à ne pas confondre (voir standard §B).* L'histoire ontologico-fonctionnelle distingue :
 - *émergence* : la réalité — la sortie de garde des **ʿirin** et la démesure qui alourdit la Terre — *est* dans les jours anciens d'avant le **mabbul** ;
-- *transmission* : la tradition hénochienne des **ʿirin** était *courante* dans le judaïsme du Second Temple (cycle de 1 *==Ḥanokh==*, milieu de Qumrân) ;
+- *transmission* : la tradition hénochienne des **ʿirin** était *courante* dans le judaïsme du Second Temple (cycle de *==Ḥanokh==*, milieu de Qumrân) ;
 - *consignation* : les copies araméennes que nous tenons sont des IIᵉ–Iᵉʳ siècles avant l'ère.
 
 Dater ce livre « de l'époque de Mani » parce que ses versions les plus complètes sont manichéennes, ce serait prendre la dernière copie pour l'origine.
 
 ## Régime d'auteur
 
-*Restitution* (voir standard §A). Ce livre n'a *aucun auteur nommé*. Il appartient au courant *hénochien* : il présuppose le récit des **ʿirin** de 1 *==Ḥanokh==* 6-16 et le déploie. Comme pour toute la littérature de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], le nom marque la *provenance et l'autorité* d'une vérité — le savoir du scribe céleste qui « *marche avec **ʾElohim*** » (*Genèse* 5:24) —, non un scribe physique. Ce n'est pas une fraude : c'est déclarer que cette vérité appartient au courant de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], témoin des choses cachées.
+*Restitution* (voir standard §A). Ce livre n'a *aucun auteur nommé*. Il appartient au courant *hénochien* : il présuppose le récit des **ʿirin** de *==Ḥanokh==* 6-16 et le déploie. Comme pour toute la littérature de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], le nom marque la *provenance et l'autorité* d'une vérité — le savoir du scribe céleste qui « *marche avec **ʾElohim*** » (*Genèse* 5:24) —, non un scribe physique. Ce n'est pas une fraude : c'est déclarer que cette vérité appartient au courant de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], témoin des choses cachées.
 
 ## But
 
@@ -42,7 +42,7 @@ Sa réponse est structurelle, non morale d'abord : quand les **ʿirin** franchis
 
 *Déclin et recouvrement.* Ce livre ne suppose pas une humanité « primitive » qui se raffinerait après elle — présupposé évolutionniste moderne. L'ontologie hébraïque pense l'inverse : origine ordonnée → transgression → dé-création corrective. Les fragments que nous tenons sont des *restes* d'un savoir plus plein.
 
-*Le filtre.* Le critère n'est pas la canonicité mais la *fidélité au réel* : un motif va au corps s'il est attesté par les fragments ou corroboré par un témoin juif indépendant (1 *==Ḥanokh==*, *Bereshit*) ; il va aux notes s'il est une trace incertaine ; il est *écarté* ou *reclassé* s'il porte une catégorie étrangère. Ainsi :
+*Le filtre.* Le critère n'est pas la canonicité mais la *fidélité au réel* : un motif va au corps s'il est attesté par les fragments ou corroboré par un témoin juif indépendant (*==Ḥanokh==*, *Bereshit*) ; il va aux notes s'il est une trace incertaine ; il est *écarté* ou *reclassé* s'il porte une catégorie étrangère. Ainsi :
 - *admis au corps* : la descente des **ʿirin**, la transmission des *razin* hors mandat, l'union à travers les domaines, la naissance des **gibbarayaʾ**, la Terre alourdie, les deux songes (le jardin, la tablette lavée), la mission de [[Mahaway]] vers [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], la lettre du scribe (4Q203 fr. 8), le décret, le **mabbul** comme dé-création temporaire ;
 - *tenu aux notes* (trace possible, distribution incertaine) : la répartition exacte des songes entre les rêveurs, la topographie du voyage de [[Mahaway]], la forme continue de la lettre de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] ;
 - *reclassé, non célébré* : [[Gilgamesh]] et [[Ḥobabish]] — noms héroïques des nations — ne sont pas exaltés comme héros d'épopée mais *placés sous le décret* ; le cadre juif retourne la mémoire héroïque en mémoire de démesure antédiluvienne.
@@ -57,13 +57,13 @@ Le livre suit l'arc de la démesure antédiluvienne et de sa fin. Des **ʿirin**
 
 | Motif | Ce qu'il porte | Ancrage |
 |---|---|---|
-| La sortie de domaine des **ʿirin** | la faute n'est pas la puissance mais l'abandon de la garde qui définit la fonction | 1 *==Ḥanokh==* 6-8 ; *Genèse* 6:1-4 |
-| *Le savoir détaché du service* | les *razin* livrés hors mandat : la connaissance coupée de la garde défait les limites | 1 *==Ḥanokh==* 7-8 ; 4Q203 |
-| Les **gibbarayaʾ**, anomalie de fonction | ni gardiens des Cieux ni serviteurs de la Terre — un poids déplacé entre les domaines | *Genèse* 6:4 (**gibborim**, **nefilim**) ; 1 *==Ḥanokh==* 15-16 |
-| *La Terre alourdie* | l'appétit sans limite change l'abondance en manque ; le sang versé, le sol témoin | *Genèse* 4:10 ; 6:11-13 ; 1 *==Ḥanokh==* 7-9 |
+| La sortie de domaine des **ʿirin** | la faute n'est pas la puissance mais l'abandon de la garde qui définit la fonction | *==Ḥanokh==* 6-8 ; *Genèse* 6:1-4 |
+| *Le savoir détaché du service* | les *razin* livrés hors mandat : la connaissance coupée de la garde défait les limites | *==Ḥanokh==* 7-8 ; 4Q203 |
+| Les **gibbarayaʾ**, anomalie de fonction | ni gardiens des Cieux ni serviteurs de la Terre — un poids déplacé entre les domaines | *Genèse* 6:4 (**gibborim**, **nefilim**) ; *==Ḥanokh==* 15-16 |
+| *La Terre alourdie* | l'appétit sans limite change l'abondance en manque ; le sang versé, le sol témoin | *Genèse* 4:10 ; 6:11-13 ; *==Ḥanokh==* 7-9 |
 | *Les deux songes* | jardin défait (feu/eaux, racine gardée) ; tablette lavée (noms effacés, un reste) | 4Q530 ; 6Q8 ; *Daniel* 4 et 7 |
 | [[Mahaway]], **malʾakh** inversé | envoyé *d'en bas* vers [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] — l'inverse du **malʾakh** **YHWH** mandaté d'en haut | 4Q530-531 ; versions manichéennes |
-| *La lettre de ==Ḥanokh==* | le jugement inscrit là où la tablette montrait l'effacement ; [[Rafaʾel]] prépare les liens | 4Q203 fr. 8 ; 1 *==Ḥanokh==* 10 |
+| *La lettre de ==Ḥanokh==* | le jugement inscrit là où la tablette montrait l'effacement ; [[Rafaʾel]] prépare les liens | 4Q203 fr. 8 ; *==Ḥanokh==* 10 |
 | Le **mabbul**, dé-création temporaire | il défait pour rétablir : recouvre la confusion, remet la Terre sous distinction | *Bereshit* 6-8 (synthèse ONT) |
 
 Le fait décisif : *ce livre est attesté en araméen à Qumrân*. La reconstruction *recouvre* des fragments réels — elle ne projette pas un mythe tardif sur un texte perdu.
@@ -72,7 +72,7 @@ Le fait décisif : *ce livre est attesté en araméen à Qumrân*. La reconstruc
 
 *(Voix méta — ces échos éclairent le livre du dehors ; ils n'entrent pas dans le corps de la reconstruction.)* Les **shliḥim** de Yeshua tenaient la tradition des **ʿirin** pour *réelle* : *Kefaʾ* dit les envoyés qui ont dévié « *livrés aux liens* » dans l'attente du **mishpat** (2 Kefa 2:4) ; *Yehudah* parle des **malʾakhim** « *qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure* » (Yehudah 6) — c'est mot pour mot la *sortie de garde* des **ʿirin** — et il *cite nommément Ḥanokh* (Yehudah 14-15). Là, la *Berit Hadashah* ne projette rien : elle *corrobore* que la transgression des gardiens est un réel recouvré, et que le courant hénochien portait une vérité, non une fable.
 
-De même, les esprits sans repos issus des **gibbarayaʾ** (1 *==Ḥanokh==* 15-16 ; ce livre, ch. 8-9) sous-tendent le substrat que les *Besorot* présupposent quand Yeshua rencontre des esprits qui n'ont pas de lieu (*Marqus* 5:9-13). Ce sont des *résonances de corpus* : légitimes ici, dans l'introduction ; le corps, lui, parle depuis *les jours anciens*, non depuis les **shliḥim**.
+De même, les esprits sans repos issus des **gibbarayaʾ** (*==Ḥanokh==* 15-16 ; ce livre, ch. 8-9) sous-tendent le substrat que les *Besorot* présupposent quand Yeshua rencontre des esprits qui n'ont pas de lieu (*Marqus* 5:9-13). Ce sont des *résonances de corpus* : légitimes ici, dans l'introduction ; le corps, lui, parle depuis *les jours anciens*, non depuis les **shliḥim**.
 
 ## Plan
 
@@ -89,7 +89,7 @@ De même, les esprits sans repos issus des **gibbarayaʾ** (1 *==Ḥanokh==* 15-
 - **mabbul** (*mabbul* / מַבּוּל) — *intraduisible* (déjà posé, *Bereshit* 8) : le déluge noachique comme dé-création temporaire, non simple inondation.
 - *Vocabulaire araméen technique* — *razin* (secrets), *ḥelmin* (songes), *peshar* (déchiffrement), *din* (décret), *ḥabalaʾ* (dommage), *qebalah* (plainte judiciaire), *kenishtaʾ* (assemblée) : *traduits* dans le corps, l'araméen persistant en niveau 3 comme repère critique. Ils ne sont *pas* promus intraduisibles — aucun terme chargé neuf n'est introduit au corpus par ce livre.
 - Noms des **ʿirin** : [[Shemiḥazah]] (« mon **shem** a vu »), [[ʿAzaʾzel]], [[Baraqel]] (« éclair d'**ʾEl** »). Noms des **gibbarayaʾ** : [[ʾOhyah]], [[Hahyah]]/[[Ahyah]] (vocalisation laissée ouverte), [[Mahaway]], [[Gilgamesh]] et [[Ḥobabish]] (reclassés sous jugement). [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] le scribe ; [[Rafaʾel]] (« **ʾEl** guérit »), **malʾakh** du décret et de la restauration ; [[Noaḥ]], la racine gardée. Tous sans gras, niveau 3 + glose à la première occurrence.
-- *Fondations parallèles* : *Bereshit* 1 (création par distinctions), *Genèse* 6:1-4 (le noyau bref des **ʿirin** et des **gibborim**), *Bereshit* 6-9 (corruption, **mabbul**, re-création) ; le cycle de 1 *==Ḥanokh==* 6-16.
+- *Fondations parallèles* : *Bereshit* 1 (création par distinctions), *Genèse* 6:1-4 (le noyau bref des **ʿirin** et des **gibborim**), *Bereshit* 6-9 (corruption, **mabbul**, re-création) ; le cycle de *==Ḥanokh==* 6-16.
 
 ## Relecture interne du récit
 
@@ -106,14 +106,14 @@ Le livre contextualise son propre récit par les songes, l'écriture de [[Ḥano
 
 Le corps distingue en permanence l'attesté du reconstruit. Récapitulatif au niveau du livre (le détail fragment par fragment est en pied de chaque chapitre) :
 
-- Descente des **ʿirin**, secrets, corruption (ch. 1) : attesté par fragments, fortement soutenu par 1 *==Ḥanokh==*.
+- Descente des **ʿirin**, secrets, corruption (ch. 1) : attesté par fragments, fortement soutenu par *==Ḥanokh==*.
 - Noms des **gibbarayaʾ** (ch. 3) : attestés de manière fragmentaire et par traditions parallèles.
-- Violence et consommation, la Terre alourdie (ch. 2) : attestées par fragments et par 1 *==Ḥanokh==* ; la confession du puissant reprend 4Q531 fr. 17.
+- Violence et consommation, la Terre alourdie (ch. 2) : attestées par fragments et par *==Ḥanokh==* ; la confession du puissant reprend 4Q531 fr. 17.
 - Songes du jardin et de la tablette (ch. 4-5) : attestés (4Q530, 6Q8), mais leur distribution exacte entre rêveurs reste discutée.
 - [[Mahaway]] **malʾakh** des **gibbarayaʾ** vers [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] (ch. 6) : attesté comme motif central.
 - Lettre de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] (ch. 7) : attestée en 4Q203 fr. 8, reconstruite ici de façon continue.
-- Décret détaillé contre [[ʿAzaʾzel]], [[Shemiḥazah]] et les **gibbarayaʾ** (ch. 9) : surtout 1 *==Ḥanokh==* 10.
-- Esprits errants issus des **gibbarayaʾ** (ch. 8-9) : surtout 1 *==Ḥanokh==* 15-16, signalés comme expansion.
+- Décret détaillé contre [[ʿAzaʾzel]], [[Shemiḥazah]] et les **gibbarayaʾ** (ch. 9) : surtout *==Ḥanokh==* 10.
+- Esprits errants issus des **gibbarayaʾ** (ch. 8-9) : surtout *==Ḥanokh==* 15-16, signalés comme expansion.
 - Lecture du **mabbul** comme dé-création temporaire (ch. 10) : interprétation ONT à partir de *Bereshit* 6-8.
 
 ## Sources consultées
@@ -122,4 +122,4 @@ Le corps distingue en permanence l'attesté du reconstruit. Récapitulatif au ni
 - Discussion du rêve du jardin, de 4Q530, de 6Q8 et des parallèles manichéens : [A. Orlov, "The Flooded Arboretums"](https://www.marquette.edu/maqom/flood55.html).
 - Présentation et transcription araméenne secondaire de 4Q203, 4Q530-533 : [Book of Giants, Tianmu Anglican Church](https://tianmu.org/good-work-library/judean/dead-sea-scrolls/rewritten-scripture/book-of-giants).
 - Loren T. Stuckenbruck, "The Sequencing of Fragments Belonging to the Qumran Book of Giants", *Journal for the Study of the Pseudepigrapha* 16, 1997.
-- Józef Milik, *The Books of Enoch* ; George Nickelsburg, travaux sur 1 *==Ḥanokh==* ; Annette Yoshiko Reed, travaux sur les **ʿirin** ; Matthew Goff, travaux sur [[Gilgamesh]] dans le Livre des Géants.
+- Józef Milik, *The Books of Enoch* ; George Nickelsburg, travaux sur *==Ḥanokh==* ; Annette Yoshiko Reed, travaux sur les **ʿirin** ; Matthew Goff, travaux sur [[Gilgamesh]] dans le Livre des Géants.

@@ -39,7 +39,7 @@
 
 - *Genèse* 4:10 : le sang qui crie depuis le sol.
 - *Genèse* 6:11-13 : la Terre remplie de violence.
-- 1 *==Ḥanokh==* 7-9 : dévoration, sang et plainte.
+- *==Ḥanokh==* 7-9 : dévoration, sang et plainte.
 
 ---
 

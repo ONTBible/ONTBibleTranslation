@@ -18,7 +18,7 @@ Les deux vont ensemble, et c'est ce qui vaut d'être vu. Dans la lettre que [[�
 
 Lier n'est donc pas ici l'opposé de guérir : ==c'est ce qui rend la guérison possible==, parce que la Terre a été alourdie et qu'il faut la décharger.
 
-Dans la tradition de 1 *Ḥanokh*, il est ==l'un des quatre **malʾakhim** du Conseil céleste==.
+Dans la tradition de *Ḥanokh*, il est ==l'un des quatre **malʾakhim** du Conseil céleste==.
 
 ## Voir aussi
 

@@ -87,7 +87,7 @@ Le corpus est structuré en quatre catégories fonctionnelles. Ce ne sont pas de
 
 *Torah* (mode d'institution) — corpus étendu : *Yovelim* (Jubilés) — retelling normatif et législatif de Bereshit-Shemot ; les tablettes célestes et le médiateur angélique sont des dispositifs d'autorité Torah-niveau, non un contenu de traversée architecturale. Yovelim institue et ordonne — il emprunte l'épistémologie Nistarot sans en être.
 
-*Nistarot* (mode de traversée architecturale) : *Daniel*, *1 Ḥanokh*, *Ḥazon Avraham* (Apocalypse d'Abraham), *Ḥazon Ezra* (2 Ezra — ch. 3-14 uniquement ; ch. 1-2 et 15-16 sont des additions chrétiennes hellénisées exclues), *Ḥazon Barukh* (Apocalypse de Baruch — syriaque, original hébreu probable), *Tsavaʾat Lévi* (Testament de Lévi araméen de Qumrân — pas les Testaments des 12 Patriarches dans leur ensemble, trop christianisés).
+*Nistarot* (mode de traversée architecturale) : *Daniel*, *Ḥanokh*, *Ḥazon Avraham* (Apocalypse d'Abraham), *Ḥazon Ezra* (2 Ezra — ch. 3-14 uniquement ; ch. 1-2 et 15-16 sont des additions chrétiennes hellénisées exclues), *Ḥazon Barukh* (Apocalypse de Baruch — syriaque, original hébreu probable), *Tsavaʾat Lévi* (Testament de Lévi araméen de Qumrân — pas les Testaments des 12 Patriarches dans leur ensemble, trop christianisés).
 
 **Terminologie ONT pour les textes de vision :** *ḥazon* (חָזוֹן — vision prophétique reçue, terme natif du Second Temple : Daniel 7:1, 8:1 ; titres de Yeshayahu, Ovadyah, Nahum, Havaquq) pour tous les textes de vision SAUF le *Maḥazeh Yohanan* qui garde *maḥazeh* (מַחֲזֵה) — décision délibérée pour créer l'écho avec *Genèse* 15:1 (*bamaḥazeh*) : la vision inaugurale de la *berith* et la vision finale du cosmos racheté dans la même modalité. Ne pas utiliser *giluy* (hébreu rabbinique tardif, calque du grec *apokalypsis*) — le terme natif est *ḥazon*.
 
@@ -100,7 +100,7 @@ Le corpus est structuré en quatre catégories fonctionnelles. Ce ne sont pas de
 | **Besorot** (la Fondation — Évangiles) | **Besorot** (בְּשׂוֹרוֹת) — *besorah* : annonce royale d'un acte accompli. Subdivisées en *Eduyot* (*Marqus*, *Matityahu*, *Luqas* — trois témoins au sens de *Deutéronome* 19:15) et *Bereshit ha-Yohanan* (séparée — *besorah* cosmique-inaugurale, écho de *Bereshit* 1) | Institue qui est Yeshua — fondation cosmique, *davar* inaugurale |
 | **Neviʾim** | **Igerot** (אִגְּרוֹת) — lettres adressées, *devarim* fonctionnels | Confrontation covenantale depuis la position du *mishpat* — lecture de l'alignement/désalignement des communautés dans la *berith* |
 | **Ketouvim** | **Gevurot ha-Neviʾim** (גְּבוּרוֹת הַנְּבִיאִים) — les *gevurot* de **YHWH** accomplies *à travers* ses *neviʾim* | Chronique narrative des actes de puissance de **YHWH** dans l'histoire — mode expérientiel et testimonial |
-| **Nistarot** | **Maḥazeh Yohanan** (מַחֲזֵה יוֹחָנָן) — même terme qu'en *Genèse* 15:1, dans la lignée de Yehezqel, Daniel et 1 Ḥanokh | Traversée architecturale — les structures invisibles derrière l'histoire, le cosmos racheté |
+| **Nistarot** | **Maḥazeh Yohanan** (מַחֲזֵה יוֹחָנָן) — même terme qu'en *Genèse* 15:1, dans la lignée de Yehezqel, Daniel et Ḥanokh | Traversée architecturale — les structures invisibles derrière l'histoire, le cosmos racheté |
 
 **Note terminologique — *navi* / *shaliaḥ* : une seule réalité fonctionnelle.** Tout *navi* authentique est structurellement un *shaliaḥ* et tout *shaliaḥ* accomplit la fonction du *navi* — ils ne sont pas deux catégories analytiquement distinctes. La décomposition *navi* / *shaliaḥ* / *evangeliste* / *pasteur* / *enseignant* (Éphésiens 4:11) est une décompression grecque d'une réalité hébraïque unifiée. Ne jamais traiter ces termes comme des fonctions mutuellement exclusives dans l'ONT.
 
@@ -317,7 +317,7 @@ Le réglage *Chapitre* / *Parashah* de l'app et du site n'est donc pas une préf
 - `**ḥataʾ**` — rater sa cible, manquer sa marque. ==Le premier verbe intraduisible de l'ONT== : décision du 25 août 2026, prise en connaissance du précédent qu'elle ouvre. Pendant exact de **raʿ** — **ḥataʾ** est l'acte, **raʿ** est l'état. Première apparition du ==verbe== (2398) *Genèse* 20:6. ==Locus== *Genèse* 4:7 — mais ce verset porte le ==nom== **ḥattaʾt** (2403 b), non le verbe : les deux se répondent et le document les déclare à part.
 - `**ḥattaʾt**` / `**ḥataʾah**` / `**ḥattaʾim**` — les formes nominales de **ḥataʾ** : le manquement devenu une chose qu'on peut nommer, et qui en *Genèse* 4:7 se tapit à la porte. Premier emploi *Genèse* 4:7.
 - `**daḇar**` / `**deḇarim**` — combiné : "le **daḇar** de **YHWH**". Premier emploi *Genèse* 11:1.
-- `**ʿirin**` — araméen : les éveillés, les gardiens (עִירִין). Jamais "Veilleurs". Pluriel uniquement dans les textes araméens (*Sefar Gibbaraya*, 1 *Ḥanokh*).
+- `**ʿirin**` — araméen : les éveillés, les gardiens (עִירִין). Jamais "Veilleurs". Pluriel uniquement dans les textes araméens (*Sefar Gibbaraya*, *Ḥanokh*).
 - `**keruḇ**` / `**keruḇim**` — intraduisible : ==le gardien du seuil== (כְּרוּב / כְּרֻבִים). Une ==catégorie d'êtres==, non un nom propre — même famille que **malʾakh** et **ʿirin** : défini par la fonction qu'il tient, non par un nom. Non « chérubin », dont l'imagerie a fait un enfant ailé : le **keruḇ** garde une limite qu'on ne franchit pas — le chemin de l'arbre de la Vie, le voile du Mishkan, le trône. Premier emploi *Genèse* 3:24. ==Décision de l'auteur du 16 décembre 2026 : un intraduisible, non un **Shem**.==
 - `**gibbarayaʾ**` — araméen : les puissants, les démesurés (גבריא). Jamais "géants". Lien lexical avec les **gibborim** de *Genèse* 6:4.
 - `**parashah**` / `**parashiyyot**` — intraduisible : la division native du texte hébreu (פָּרָשָׁה), faite d'un ==blanc== laissé par le scribe et non d'un numéro. De *parash* (פרש) — rendre distinct. La *petuhah* ouvre sur une ligne neuve, la *setumah* laisse neuf espaces au milieu de la ligne. Attestée dans les rouleaux de la mer Morte, donc ==mille ans avant== les chapitres de Stephen Langton (XIIIᵉ s.), qui sont posés *sur* le texte quand la **parashah** est *dans* le texte. C'est le nom ONT d'une unité — elle se ferme quand une fonction s'accomplit, comme un blanc de scribe. Jamais « chapitre » : voir §2.3. Pluriel `**parashiyyot**` (פָּרָשִׁיּוֹת) — décision de l'auteur du 16 décembre 2026 : le yod porte un dagesh fort, et la réforme écrit le redoublement propre au mot. Le corpus écrivait *parashiot*.
@@ -1233,7 +1233,7 @@ où ils seront écrits.
 | Chroniques (1-2) | *Divrei Hayamim* | דִּבְרֵי הַיָּמִים |
 | Esdras-Néhémie | *Ezra Nehemyah* | עֶזְרָא נְחֶמְיָה |
 | Jubilés | *Yovelim* | יוֹבְלִים |
-| 1 Hénoch | *Ḥanokh* | חֲנוֹךְ |
+| Hénoch | *Ḥanokh* | חֲנוֹךְ |
 | Testament de Lévi | *Tsavaʾat Levi* | צַוָּאַת לֵוִי |
 | 2 Ezra | *Ḥazon Ezra* | חֲזוֹן עֶזְרָא |
 | Apocalypse de Baruch | *Ḥazon Barukh* | חֲזוֹן בָּרוּךְ |
@@ -2435,7 +2435,7 @@ qu'un nouveau livre la fait paraître.
 Le cas de ==Ḥanokh== le montre. Sa fiche repose aujourd'hui sur quatre livres :
 *Bereshit* 5 lui donne six versets, le *Sefar Gibbaraya* le montre en fonction —
 scribe, médiateur, celui qui prononce le décret —, et l'intro de ce même livre
-relève que l'*Igeret Yehudah* le ==cite nommément==. Le jour où 1 *Ḥanokh*
+relève que l'*Igeret Yehudah* le ==cite nommément==. Le jour où *Ḥanokh*
 (n° 38) et l'*Igeret Yehudah* (n° 69) seront écrits, la fiche devra être reprise :
 le personnage n'aura pas changé, mais ce que le corpus en dit, oui.
 
@@ -2483,7 +2483,7 @@ un **Shem** change ==parce qu'un porteur a changé==.
 ==eux-mêmes== — ceux qui sont tombés — ne sont ni l'un ni l'autre : un nom
 retourné vers soi, chez un être constitué pour la transparence. Le
 *Sefar Gibbaraya* les fait déjà paraître, et leurs fiches existent. ==À reprendre
-quand 1 *Ḥanokh* sera écrit.==
+quand *Ḥanokh* sera écrit.==
 
 #### Ce qui sépare un Shem d'un intraduisible — 16 décembre 2026
 
@@ -3640,7 +3640,7 @@ Ces passages introduisent des concepts nouveaux majeurs ou des décisions qui en
 - *Kafar* / *kippurim* — l'expiation fonctionnelle au centre de l'argumentation
 
 ***Maḥazeh Yohanan*** — Apocalypse
-- Dense en références à Yehezqel, Daniel et 1 Ḥanokh — ne pas traiter avant que ces textes soient au moins partiellement fondés dans l'ONT
+- Dense en références à Yehezqel, Daniel et Ḥanokh — ne pas traiter avant que ces textes soient au moins partiellement fondés dans l'ONT
 - Le Conseil Divin, les quatre vivants (*ḥayot*), la *kavod* de YHWH — vocabulaire déjà posé mais à réactiver dans ce registre
 
 ---

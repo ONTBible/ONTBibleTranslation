@@ -1,5 +1,5 @@
 # CHANOKH
-*(1 Hénoch / חֲנוֹךְ)*
+*(Hénoch / חֲנוֹךְ)*
 
 *Feuille d'introduction ONT. Elle porte le cadre du livre une fois, en amont, afin que le corps garde la voix vécue et que les gloses restent légères. Sa structure ne dérive de rien : elle découle de ce qu'une lecture ontologique du réel exige. Là où une bible d'étude existante touche le même réel, elle rejoint l'ONT — convergence, non source.*
 
