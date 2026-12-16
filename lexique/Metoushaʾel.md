@@ -1,4 +1,4 @@
-# Metoushaʾël
+# Metoushaʾel
 
 ## Prononciation
 
@@ -8,7 +8,7 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 ## Le shem
 
-Second nom de la lignée à porter ==**ʾEl**==, juste après [[Meḥouyaʾel]]. Le nom s'écrit (*Metoushaʾël* / מְתוּשָׁאֵל) et se décompose en *methu* — l'homme, au sens ancien qu'on ne retrouve plus que dans les noms composés — et *shaël*, ==demandé==.
+Second nom de la lignée à porter ==**ʾEl**==, juste après [[Meḥouyaʾel]]. Le nom s'écrit (*Metoushaʾel* / מְתוּשָׁאֵל) et se décompose en *methu* — l'homme, au sens ancien qu'on ne retrouve plus que dans les noms composés — et *shaël*, ==demandé==.
 
 ==L'homme demandé d'**ʾEl**==, ou l'homme d'**ʾEl**. Un **shem** qui dit qu'on l'a réclamé, ou qu'on le tient de quelqu'un — dans les deux cas, ==que son existence vient d'ailleurs que de ses parents==.
 

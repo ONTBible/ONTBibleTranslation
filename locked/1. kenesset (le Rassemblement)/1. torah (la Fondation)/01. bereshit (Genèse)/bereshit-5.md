@@ -35,7 +35,7 @@
 
 ¹⁴ Tous les jours de [[Qenan]] furent neuf cent dix ans — et il mourut.
 
-¹⁵ [[Mahalalʾel]] (*Mahalalʾel* / מַהֲלַלְאֵל) vécut soixante-cinq ans et engendra [[Yered]] (*Yered* / יֶרֶד) *[[[Yered]] — de yarad : descendre. Un nom de mouvement vers le bas, vers la terre]* *[==les deux listes se ressemblent==, et le corpus ne dit pas pourquoi. La ligne de [[Qayin]] en *Bereshit* 4 donnait [[Ḥanokh-fils-de-Qayin|Ḥanokh]], [[ʿIrad]], [[Meḥouyaʾel|Meḥouyaʾël]], [[Metoushaʾel|Metoushaʾël]], [[Lamekh-fils-de-Metoushael|Lamekh]] ; celle-ci donne [[Yered]], [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], [[Metoushelaḥ]], [[Lamekh-fils-de-Metoushelaḥ|Lamekh]]. Deux lignes distinctes, ou ==une même mémoire entendue deux fois== : le corpus ne tranche pas, et la traduction non plus]*.
+¹⁵ [[Mahalalʾel]] (*Mahalalʾel* / מַהֲלַלְאֵל) vécut soixante-cinq ans et engendra [[Yered]] (*Yered* / יֶרֶד) *[[[Yered]] — de yarad : descendre. Un nom de mouvement vers le bas, vers la terre]* *[==les deux listes se ressemblent==, et le corpus ne dit pas pourquoi. La ligne de [[Qayin]] en *Bereshit* 4 donnait [[Ḥanokh-fils-de-Qayin|Ḥanokh]], [[ʿIrad]], [[Meḥouyaʾel|Meḥouyaʾel]], [[Metoushaʾel|Metoushaʾel]], [[Lamekh-fils-de-Metoushael|Lamekh]] ; celle-ci donne [[Yered]], [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], [[Metoushelaḥ]], [[Lamekh-fils-de-Metoushelaḥ|Lamekh]]. Deux lignes distinctes, ou ==une même mémoire entendue deux fois== : le corpus ne tranche pas, et la traduction non plus]*.
 
 ¹⁶ Après avoir engendré [[Yered]], [[Mahalalʾel]] vécut huit cent trente ans et engendra des fils et des filles.
 

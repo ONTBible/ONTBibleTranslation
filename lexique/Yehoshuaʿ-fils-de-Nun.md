@@ -1,4 +1,4 @@
-# Yehoshuaʿ-fils-de-Nun
+# Yehoshuaʿ, fils de Nun
 
 ## Prononciation
 

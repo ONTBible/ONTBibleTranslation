@@ -2502,6 +2502,13 @@ d'origine==, jamais dans sa forme française : *Tarsos* (Ταρσός, §2.1), n
 
 Le lien garde le nom que le lecteur lit : `[[Shaʾul-de-Tarsos|Shaʾul]]`.
 
+**Le titre d'une fiche se lit, le nom du fichier est une clé.** Décision de
+l'auteur, relayée par la session iOS : *« c'est quoi cette UX éclatée, mets
+plutôt "Lamekh, fils de…" »*. La ligne `# …` d'une fiche à descripteur porte le
+nom lisible, et l'app l'affiche (#729 de l'app) : `# Lamekh, fils de
+Metoushelaḥ`, `# Natan, le naviʾ` — une virgule devant une apposition, aucune
+devant un lieu (`# Shaʾul de Tarsos`). Le fichier, lui, garde la clé.
+
 **Ce qui en découle.**
 
 - ==Une personne n'a de fiche que si un lien la touche.== Un porteur que le

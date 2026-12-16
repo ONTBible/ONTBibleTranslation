@@ -1,4 +1,4 @@
-# Lamekh, fils de Metoushaʾël
+# Lamekh, fils de Metoushaʾel
 
 ## Prononciation
 
