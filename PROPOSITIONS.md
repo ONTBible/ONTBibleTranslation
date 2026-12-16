@@ -755,3 +755,23 @@ l'écart.
 **Pour la relire.** Le titre exact est celui que la manageuse cherchera :
 « 16 décembre 2026, le matin — la graphie réformée, d'un seul tenant ».
 
+## #210 · Appliquer les décisions de l'auteur du 16 décembre
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Cinq réponses de l'auteur au sélecteur, ce matin : « Vav [w], bet
+[v] » ; la majuscule de la neshamah à Gn 2:7 seulement ; la ruaḥ de Gn 8:1 en
+minuscule ; « fils d'ʾElohim » partout ; les 144 Berith gardées. La règle de
+#195 donnait au bet une prononciation bilabiale sans source, et #203 a établi
+le [v] tibérien.
+
+**Ce que ça engage.** Aucune clé ne change. Le site et l'app voient d'autres
+prononciations dans 50 fiches et quelques casses différentes.
+
+**Pour la relire.** Le vav reste [w] **par choix** : la tradition tibérienne
+le disait [v], et le §2.12 le dit maintenant. En chemin, le témoin a démenti
+trois phrases du vault qui faisaient de Gn 8:1 une reprise « mot pour mot » de
+Gn 1:2.
+
