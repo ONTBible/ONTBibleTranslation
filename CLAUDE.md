@@ -1371,12 +1371,29 @@ presque pas en tête, mais il dit quelle lettre est là.
   *hash-shamayim*), selon la règle du 12 septembre ; et le maqqef se rend par un
   trait d'union, comme avant (*ʿad-ʿolam*, *ʾet-ha-ʾadamah*).
 
-**5. Les noms des livres suivent, et les identifiants avec eux.** *Be-reʾshit*,
-*Wa-yiqraʾ*, *Be-midbar*, *Shir ha-Shirim*, *Divrei ha-Yamim*, *Yeḥezqeʾl*,
-*Ḥazon ʾAvraham*. Le pont français reste sous chaque titre. Les dossiers, les
-noms de fichiers, les identifiants de livres et les adresses suivent aussi —
-décision du même jour, ==avec la migration des surlignages et des positions de
-lecture== sur les trois plateformes.
+**5. Les noms des livres suivent, et les identifiants avec eux — en ASCII.**
+Les titres prennent la graphie entière : *Be-reʾshit*, *Wa-yiqraʾ*,
+*Be-midbar*, *Shir ha-Shirim*, *Divrei ha-Yamim*, *Yeḥezqeʾl*, *Ḥazon
+ʾAvraham*. Le pont français reste sous chaque titre.
+
+Les identifiants suivent aussi, mais ==sans lettre savante==. C'est la règle de
+l'auteur du 3 décembre 2026 — *« Quand il s'agit de documents, de noms de
+fichiers etc, mets juste h simple »* —, confirmée le 16 décembre :
+
+    le TEXTE que le lecteur lit       ḥ  ʾ  ʿ           Ḥazon ʾAvraham
+    le NOM d'une fiche                ḥ  ʾ  ʿ           ḥesed, roʾeh — c'est une clé de jointure
+    dossiers, fichiers, adresses,     h, w, trait       hazon-avraham, be-reshit,
+    identifiants de livres et clés    d'union, sans ʾ ʿ  wa-yiqra
+
+Un `ḥ` dans un chemin se décompose différemment sur APFS (NFD) et sous Linux
+(NFC), s'encode en `%E1%B8%A5` dans une adresse, et doit être échappé dans
+chaque script. ==La lettre savante sert l'œil du lecteur ; un chemin sert la
+machine.== Le nom d'une fiche fait exception parce qu'il ==est== sa clé : une
+fiche nommée `hesed` ne serait jamais trouvée par le mot d'or `ḥesed`.
+
+Renommer les identifiants coûte ==une migration== : ils entrent dans les
+surlignages, les positions de lecture et les données synchronisées. Elle est
+la dernière étape du chantier.
 
 **Ce que la réforme ne touche pas.** L'écriture hébraïque. Les témoins de
 `sources/`. Les archives des paroles de l'auteur — `sessions/`,

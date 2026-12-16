@@ -1,6 +1,6 @@
 # La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 1. Empreinte de la section : `7fdc0b2b3cb48ed9`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 1. Empreinte de la section : `8c5142c09ccef65b`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Décision de l'auteur, prise ce jour-là d'un seul tenant**, pour régler ce qui
 traînait. Le het passe à `ḥ`, le vav consonne à `w`, les préfixes prennent un
