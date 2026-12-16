@@ -6,9 +6,7 @@ et rien, dans sa graphie, ne vous avertit quand vous vous trompez.
 ## Le cas qui a fait écrire cette feuille
 
 L'auteur de l'ONT prononçait [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]]
-==« cha-no-q »== : le *ch* de « chat », et le *kh* d'un *q*.
-
-Les deux consonnes sont fausses. Déplions le mot lettre par lettre —
+==« cha-no-q »== : le *ch* de « chat », et le *kh* d'un *q*. Les deux consonnes sont fausses. Déplions le mot lettre par lettre —
 חֲנוֹךְ :
 
 - ח — le *het* : un souffle raclé au fond de la gorge
@@ -21,9 +19,7 @@ Soit *Ḥa-NOKH*, deux syllabes, accent sur la seconde.
 
 Ce qu'il disait remplaçait ==le souffle de gorge par un « ch » de langue==, et
 ==le frottement de palais par une occlusion de luette==. Deux gestes justes, aux
-deux mauvais endroits.
-
-Rien dans la graphie ne pouvait l'en avertir : une translittération sans signes
+deux mauvais endroits. Rien dans la graphie ne pouvait l'en avertir : une translittération sans signes
 diacritiques est faite pour ==remonter à la lettre==, jamais pour guider la
 bouche. Cette feuille comble ce trou.
 
@@ -55,9 +51,7 @@ Deux exemples où l'on entend la différence dans un seul mot :
 ## Les consonnes qui ne surprennent pas
 
 *b*, *d*, *g* (toujours dur, comme « gare »), *l*, *m*, *n*, *p*, *t*, *v*, *z*
-se disent comme en français.
-
-Cinq précisions qui évitent des fautes :
+se disent comme en français. Cinq précisions qui évitent des fautes :
 
 - *s* est toujours ==sourd== — jamais le *z* de « rose » ;
 - *sh* est le ==« ch » de « chat »==. C'est lui qui porte ce son, jamais *ch* ;

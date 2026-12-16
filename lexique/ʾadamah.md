@@ -6,9 +6,9 @@
 
 Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-support, qui porte la voyelle sans ajouter de son. On dit *a-da-MA*. ==Ne pas l'aspirer== — et ne pas le confondre avec le he initial de *hineni*, qui s'entend, lui.
 
-Ce n'est ni la planète, ni le territoire, ni le paysage. L'==**ʾadamah**== (*ʾadamah* / אֲדָמָה) est ==la terre qu'on retourne== — la glaise sous l'ongle, celle qui colle aux mains, celle dont on tire du pain à condition d'y passer ses journées.
+## Ce que le mot dit
 
-L'hébreu a d'autres mots pour le reste. *Erets* dit le pays, le territoire, ce qu'un peuple habite et ce qu'un roi gouverne. L'==**ʾadamah**== est plus petite et plus concrète : c'est le sol, à portée de bêche.
+Ce n'est ni la planète, ni le territoire, ni le paysage. L'==**ʾadamah**== (*ʾadamah* / אֲדָמָה) est ==la terre qu'on retourne== — la glaise sous l'ongle, celle qui colle aux mains, celle dont on tire du pain à condition d'y passer ses journées. L'hébreu a d'autres mots pour le reste. *Erets* dit le pays, le territoire, ce qu'un peuple habite et ce qu'un roi gouverne. L'==**ʾadamah**== est plus petite et plus concrète : c'est le sol, à portée de bêche.
 
 Or c'est de ce mot-là qu'est tiré celui qui désigne l'être humain — *adam*. Une lettre d'écart, et personne dans cette langue ne peut prononcer l'un sans entendre l'autre. C'est pourquoi l'ONT écrit ==l'**ʾAdam**== plutôt que « l'homme » : le français a deux mots sans rapport, et la parenté disparaît.
 

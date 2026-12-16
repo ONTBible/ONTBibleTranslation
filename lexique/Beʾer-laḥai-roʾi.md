@@ -14,9 +14,7 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 ## Ce que le corpus en fait
 
-C'est [[Hagar]] qui le donne, après avoir nommé **ʾEl Roʾi**.
-
-Et il faut mesurer ce qui se passe là. Une **shifḥah** égyptienne, enceinte, en fuite, sans statut ni recours, ==donne un **Shem** à **YHWH**== — le seul nom divin de tout le corpus donné par un être humain. Puis ==elle nomme le lieu== d'après ce qu'elle vient de comprendre.
+C'est [[Hagar]] qui le donne, après avoir nommé **ʾEl Roʾi**. Et il faut mesurer ce qui se passe là. Une **shifḥah** égyptienne, enceinte, en fuite, sans statut ni recours, ==donne un **Shem** à **YHWH**== — le seul nom divin de tout le corpus donné par un être humain. Puis ==elle nomme le lieu== d'après ce qu'elle vient de comprendre.
 
 Le puits garde donc ==la trace d'une rencontre== qui n'a eu aucun témoin. Rien ne s'y est bâti, aucun **mizbeaḥ** n'y est dressé. Seul le nom demeure.
 

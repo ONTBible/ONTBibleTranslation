@@ -6,17 +6,11 @@
 
 ## Le shem
 
-L'étymologie est ==débattue==, et l'ONT ne tranche pas.
-
-On y lit *az* (*ʿaz* / עַז) — ==fort==, et aussi ==le bouc== — avec *ʾel* ; ou bien une forme de *azal* : ==s'en aller entièrement==.
-
-Les deux lectures convergent vers ==une figure du déplacement vers le désert==, et de ==la faute portée hors du camp==.
+L'étymologie est ==débattue==, et l'ONT ne tranche pas. On y lit *az* (*ʿaz* / עַז) — ==fort==, et aussi ==le bouc== — avec *ʾel* ; ou bien une forme de *azal* : ==s'en aller entièrement==. Les deux lectures convergent vers ==une figure du déplacement vers le désert==, et de ==la faute portée hors du camp==.
 
 ## Ce que le corpus en fait
 
-Il est l'un des **ʿirin**, dans le récit de la sortie de garde.
-
-Et son **shem** ==porte plus loin que ce récit==. Le rituel de *Vayiqra* 16 enverra un bouc ==pour ʿAzaʾzel== dans le désert, chargé de ce que le camp ne peut pas garder — et le mot y est le même.
+Il est l'un des **ʿirin**, dans le récit de la sortie de garde. Et son **shem** ==porte plus loin que ce récit==. Le rituel de *Vayiqra* 16 enverra un bouc ==pour ʿAzaʾzel== dans le désert, chargé de ce que le camp ne peut pas garder — et le mot y est le même.
 
 Le corpus ne relie pas explicitement le *'ir* et le rituel. Mais ==les deux disent le même geste== : ce qui ne peut pas rester à l'intérieur est envoyé au-dehors, et le désert reçoit ce que l'ordre expulse.
 

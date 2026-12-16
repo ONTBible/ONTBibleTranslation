@@ -8,6 +8,8 @@ Le *ʿ* est un ==ayin== : le fond de la gorge se resserre et ==les cordes vibren
 
 Le *w* final est un ==vav== consonne, et il s'entend nettement : les lèvres s'arrondissent, comme pour le *w* de *week-end* — ==jamais un *v*==, qui serait un bet. Au pluriel, *ʿa-na-WIM*, accent encore sur la dernière.
 
+## Ce que le mot dit
+
 Une tente au milieu d'un camp, dans un désert. Deux personnes y parlent d'un troisième, et elles parlent assez haut pour qu'on les entende : « *est-ce seulement par lui que **YHWH** a parlé ? N'a-t-il pas parlé par nous aussi ?* » Ce sont son frère et sa sœur. L'homme visé est là. Il ne répond rien.
 
 C'est à ce moment précis, entre l'accusation et ce qui va suivre, que le narrateur glisse une phrase qui n'appartient à personne dans la scène — ni au reproche, ni à la défense : « *we-ha-ʾish [[Mosheh]] ʿanayw meʾod, mi-kol ha-ʾadam ʾasher ʿal penei ha-ʾadamah* » — « *==et l'**ʾish** [[Mosheh]] était **ʿanaw** beaucoup, plus que tout l'**ʾAdam** sur la face du sol==* ».

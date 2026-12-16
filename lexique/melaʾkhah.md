@@ -6,9 +6,9 @@
 
 Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allemand *Bach*. ==Ni un *k*, ni un « ch » de « chat »==.
 
-Le mot qui désigne ce dont **ʾElohim** cesse au septième jour : toute sa ==melaʾkhah== (*melaʾkhah* / מְלַאכָה), l'ouvrage qu'il avait fait. Et c'est un mot précis, qu'il ne faut pas traduire par « travail » tout court.
+## Ce que le mot dit
 
-==Melaʾkhah== est ==le travail qualifié== — celui du métier, de la conception, de l'exécution réfléchie. Pas la peine, pas l'effort brut, pas ce qu'on fait à la sueur de son front. Un artisan a une ==melaʾkhah== ; un homme qui porte des pierres n'en a pas.
+Le mot qui désigne ce dont **ʾElohim** cesse au septième jour : toute sa ==melaʾkhah== (*melaʾkhah* / מְלַאכָה), l'ouvrage qu'il avait fait. Et c'est un mot précis, qu'il ne faut pas traduire par « travail » tout court. ==Melaʾkhah== est ==le travail qualifié== — celui du métier, de la conception, de l'exécution réfléchie. Pas la peine, pas l'effort brut, pas ce qu'on fait à la sueur de son front. Un artisan a une ==melaʾkhah== ; un homme qui porte des pierres n'en a pas.
 
 Or c'est ==le même mot== qui reviendra pour la construction du Tabernacle. Toute la ==melaʾkhah== du sanctuaire — les tentures, l'or battu, les chérubins, la lampe d'une seule pièce — et ceux qui l'accomplissent sont remplis de **ḥokhmah**, de **binah** et de **daʿat** pour cela.
 

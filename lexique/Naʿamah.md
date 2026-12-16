@@ -22,9 +22,7 @@ Ce silence n'est pas ordinaire ici, et c'est ce qui le rend lisible. ==Tous les 
 
 ## Pourquoi on ne comblera pas
 
-La règle de l'ONT est de ne pas remplir ce que le texte laisse vide, et c'est ici qu'elle coûte le plus, parce que la tentation est forte : on voudrait lui donner un rôle.
-
-On ne sait pas pourquoi elle est là. Ce qu'on peut dire sans inventer tient en une observation de place : ==au terme d'une lignée qui s'achève sur un chant de vengeance et sur les premières lames, le dernier nom prononcé est celui de la douceur==.
+La règle de l'ONT est de ne pas remplir ce que le texte laisse vide, et c'est ici qu'elle coûte le plus, parce que la tentation est forte : on voudrait lui donner un rôle. On ne sait pas pourquoi elle est là. Ce qu'on peut dire sans inventer tient en une observation de place : ==au terme d'une lignée qui s'achève sur un chant de vengeance et sur les premières lames, le dernier nom prononcé est celui de la douceur==.
 
 Le texte le pose et se tait. C'est sa manière, et le silence est ici l'information.
 

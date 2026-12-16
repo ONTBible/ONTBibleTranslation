@@ -9,6 +9,7 @@ Le *g* est ==toujours dur==, comme dans « gare ».
 Le *o* est franc, comme dans « pot » — ==jamais nasal==, jamais le « on » de « bon » (§2.12).
 
 Le *h* final ==se prononce== : le he porte un ==mappiq==, et le *a* qui le précède est le ==patach furtif==, glissé là pour qu'on puisse le souffler.
+
 Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## Un nombre qu'on écrit

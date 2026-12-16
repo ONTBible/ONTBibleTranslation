@@ -18,9 +18,7 @@ Quand un texte dit *Tarshish*, il dit ==aussi loin qu'un navire puisse aller==.
 
 ## La direction de la fuite
 
-Et c'est de là que vient son emploi le plus lourd.
-
-Yonah reçoit une commission et prend la mer ==vers Tarshish==. Le texte ne dit pas qu'il va quelque part : il dit qu'il va ==loin de la face de **YHWH**==, et il choisit le point le plus éloigné que la carte propose.
+Et c'est de là que vient son emploi le plus lourd. Yonah reçoit une commission et prend la mer ==vers Tarshish==. Le texte ne dit pas qu'il va quelque part : il dit qu'il va ==loin de la face de **YHWH**==, et il choisit le point le plus éloigné que la carte propose.
 
 ==Tarshish== devient donc ==la direction de la fuite== — non un refuge, mais l'extrémité vers laquelle on se jette quand on refuse un envoi. Le **naviʾ** qui ne veut pas porter son **davar** prend le bateau qui va le plus loin.
 

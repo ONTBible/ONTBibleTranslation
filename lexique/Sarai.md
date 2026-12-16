@@ -8,9 +8,7 @@ La finale est un ==yod==, qui fait ici une diphtongue : on entend le *a* puis le
 
 ## Le shem
 
-(*Sarai* / שָׂרַי) — de *sar* (*sar* / שַׂר), ==le prince, le chef==, celui qui a autorité. La finale *-ai* est un possessif ancien : ==ma princesse==, ==ma souveraine==.
-
-Regardez où ce possessif place la dignité. Elle est souveraine ==de quelqu'un==, dans une maison, sous un toit. Son rang est réel et il est ==borné== — il a un propriétaire, une adresse, des murs.
+(*Sarai* / שָׂרַי) — de *sar* (*sar* / שַׂר), ==le prince, le chef==, celui qui a autorité. La finale *-ai* est un possessif ancien : ==ma princesse==, ==ma souveraine==. Regardez où ce possessif place la dignité. Elle est souveraine ==de quelqu'un==, dans une maison, sous un toit. Son rang est réel et il est ==borné== — il a un propriétaire, une adresse, des murs.
 
 C'est exactement la même borne que porte le nom de son **ʾish** : [[ʾAvram]], père élevé, dit lui aussi une dignité tournée vers l'intérieur. Les deux noms enferment ce qu'ils honorent.
 
@@ -34,9 +32,7 @@ C'est une femme qui connaît le droit et qui s'en sert.
 
 ## Où ce nom s'arrête
 
-En *Bereshit* 17, dans la même scène qui reformule celui de son **ʾish**, **ʾElohim** dit : « *Sarai sa **ʾishshah**, tu ne l'appelleras plus Sarai — car [[Sarah]] est son **shem**.* »
-
-Une seule lettre tombe. ==Le possessif==. Ce qui l'attachait à une maison la quitte, et la dignité reste sans propriétaire.
+En *Bereshit* 17, dans la même scène qui reformule celui de son **ʾish**, **ʾElohim** dit : « *Sarai sa **ʾishshah**, tu ne l'appelleras plus Sarai — car [[Sarah]] est son **shem**.* » Une seule lettre tombe. ==Le possessif==. Ce qui l'attachait à une maison la quitte, et la dignité reste sans propriétaire.
 
 ## Ce sur quoi cette fiche repose
 

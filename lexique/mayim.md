@@ -17,9 +17,7 @@ on dit *ma-YIM* avec un `i` de « lit » puis un `m` tenu, comme dans « intime 
 
 *Mayim* (מַיִם) nomme l'eau — et il le fait ==sans singulier==. On ne dit pas
 « une eau » : la forme est toujours celle d'un pluriel, comme si la langue ne
-savait pas nommer une eau seule mais seulement ==une étendue==.
-
-Ce n'est pas une curiosité de grammaire. Dans ce monde, l'eau n'est jamais un
+savait pas nommer une eau seule mais seulement ==une étendue==. Ce n'est pas une curiosité de grammaire. Dans ce monde, l'eau n'est jamais un
 objet qu'on tient : c'est ==une masse qui a des bords, ou qui n'en a pas==. Toute
 la question du cosmos hébreu tient dans cette alternative.
 
@@ -51,9 +49,7 @@ c'est ==une limite posée==, qui tient parce que quelqu'un la tient.
 ## Pourquoi les écluses ne sont pas une image
 
 Quand *Bereshit* 7 dit que ==les écluses des Cieux s'ouvrirent==, il ne cherche
-pas une belle façon de dire qu'il a beaucoup plu.
-
-Voyez la chose comme on la voyait : ==une vanne dans un canal d'irrigation==. Un
+pas une belle façon de dire qu'il a beaucoup plu. Voyez la chose comme on la voyait : ==une vanne dans un canal d'irrigation==. Un
 homme la lève, l'eau passe ; il la rabat, l'eau s'arrête. L'eau ne s'est pas
 fabriquée et elle n'a forcé aucune paroi — ==elle était là, tenue, et on a levé
 ce qui la tenait==.
@@ -71,9 +67,7 @@ une assignation, et elle peut cesser.
 ## Ce que la Terre doit à l'eau
 
 Au troisième jour, rien n'est fabriqué. Les *mayim* qui sont sous les Cieux sont
-==convoqués en un seul **maqom**==, et le sol sec apparaît.
-
-Il était déjà là. ==Il n'est pas créé, il est dégagé== — donc visible, donc
+==convoqués en un seul **maqom**==, et le sol sec apparaît. Il était déjà là. ==Il n'est pas créé, il est dégagé== — donc visible, donc
 discernable, donc nommable, donc habitable. La Terre n'existe pas parce qu'on
 l'aurait faite : elle existe parce que ==l'eau a reçu une place, et que cette
 place n'est pas partout==.

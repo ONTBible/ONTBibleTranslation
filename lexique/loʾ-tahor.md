@@ -4,9 +4,9 @@
 
 *lo ta-HOR* — 2 mots, chacun accentué sur sa dernière syllabe, ==qui est la règle générale== (§2.12).
 
-Deux mots, pas un : ==loʾ==, la négation, et **tahor**, l'état qui permet le contact avec le domaine mis à part. Le corpus dit donc littéralement ==pas tahor== — et cette formulation négative n'est pas un hasard de style.
+## Ce que le mot dit
 
-Elle dit que ==l'état de référence est le tahor==, et que le reste se définit par rapport à lui. On n'a pas deux catégories opposées et symétriques : on a un état qui permet, et sa négation.
+Deux mots, pas un : ==loʾ==, la négation, et **tahor**, l'état qui permet le contact avec le domaine mis à part. Le corpus dit donc littéralement ==pas tahor== — et cette formulation négative n'est pas un hasard de style. Elle dit que ==l'état de référence est le tahor==, et que le reste se définit par rapport à lui. On n'a pas deux catégories opposées et symétriques : on a un état qui permet, et sa négation.
 
 Ce qu'il faut d'abord retirer, c'est la morale. Un homme qui vient d'enterrer son père est ==loʾ tahor== (*loʾ tahor* / לֹא טָהוֹר), et il a fait exactement ce qu'il devait. Une femme qui vient d'accoucher l'est aussi. Toucher un mort, donner la vie, guérir : ce ne sont ni des fautes ni des saletés. Ce sont ==des situations qui rendent le contact impossible pour un temps==.
 

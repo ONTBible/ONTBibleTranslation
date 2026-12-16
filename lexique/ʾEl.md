@@ -26,9 +26,7 @@ Un texte qui aurait forgé son propre terme n'aurait rien pu faire de cette scè
 
 ## **ʾElohim**, et pourquoi ce n'est pas la même chose
 
-**ʾElohim** est un pluriel. *ʾEl* est le singulier derrière.
-
-Le corpus emploie **ʾElohim** avec un accord au singulier — un pluriel grammatical pour un sujet unique, ce qui n'a d'équivalent nulle part en français. Et il emploie *ʾEl* quand il veut la forme nue : dans les shemot, dans les titres composés, dans la bouche de qui vient du dehors.
+**ʾElohim** est un pluriel. *ʾEl* est le singulier derrière. Le corpus emploie **ʾElohim** avec un accord au singulier — un pluriel grammatical pour un sujet unique, ce qui n'a d'équivalent nulle part en français. Et il emploie *ʾEl* quand il veut la forme nue : dans les shemot, dans les titres composés, dans la bouche de qui vient du dehors.
 
 Ce n'est pas une variation de style. **ʾElohim** dit ==celui qui ordonne le cosmos== ; *ʾEl* dit ==celui qui est en haut==. Les deux se recouvrent largement, et le texte ne les explique jamais — il les emploie, et laisse le lecteur voir que le premier fait quelque chose quand le second occupe une place.
 
@@ -46,9 +44,7 @@ Il faut mesurer ce que ça produit. Chaque fois qu'on appelle quelqu'un par son 
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur *Bereshit* 14 et 17, sur les shemot du *Sefar Gibbaraya* et du *Toledot Adam ve-Ḥawwah*, et sur le *Ḥazon Avraham*, où un enfant refuse le titre à un candidat après l'autre — ==je ne l'appellerai pas **ʾEl**==.
-
-Beaucoup reste devant. *Shemot* 3 posera la question du Nom, et le §7 la réserve à l'auteur comme ==la décision la plus importante du projet après **ʾElohim**==. *Yeshayahu* opposera *ʾEl* aux *elilim*, les riens, par un jeu de sons que le français perd. Cette fiche sera reprise alors.
+Elle repose sur *Bereshit* 14 et 17, sur les shemot du *Sefar Gibbaraya* et du *Toledot Adam ve-Ḥawwah*, et sur le *Ḥazon Avraham*, où un enfant refuse le titre à un candidat après l'autre — ==je ne l'appellerai pas **ʾEl**==. Beaucoup reste devant. *Shemot* 3 posera la question du Nom, et le §7 la réserve à l'auteur comme ==la décision la plus importante du projet après **ʾElohim**==. *Yeshayahu* opposera *ʾEl* aux *elilim*, les riens, par un jeu de sons que le français perd. Cette fiche sera reprise alors.
 
 ## Voir aussi
 

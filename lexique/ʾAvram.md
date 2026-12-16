@@ -8,17 +8,13 @@ Aucune consonne difficile : le *v* est un ==bet sans dagesh==, et il se dit comm
 
 ## Le shem
 
-(*ʾAvram* / אַבְרָם) — de *ʾav* (אָב), le père, et d'une racine qui dit ==la hauteur==. Soit ==père élevé==, ou *père de hauteur*.
-
-C'est un nom de dignité, et il faut voir vers où il pointe : ==vers celui qui le porte==. Il dit son rang, sa position, ce qu'il est. Un homme s'appelle ainsi et l'on sait ce qu'il vaut dans sa maison.
+(*ʾAvram* / אַבְרָם) — de *ʾav* (אָב), le père, et d'une racine qui dit ==la hauteur==. Soit ==père élevé==, ou *père de hauteur*. C'est un nom de dignité, et il faut voir vers où il pointe : ==vers celui qui le porte==. Il dit son rang, sa position, ce qu'il est. Un homme s'appelle ainsi et l'on sait ce qu'il vaut dans sa maison.
 
 Retenez cela, parce que c'est exactement ce qui va lui être retiré.
 
 ## Celui à qui il est dit de partir
 
-Le corpus l'introduit par deux mots dont il ne lève pas l'ambiguïté : *lekh-lekha* — va pour toi, va vers toi, va-t'en.
-
-Ce qu'on lui demande de quitter est énuméré dans l'ordre du resserrement : son pays, sa parenté, la maison de son père. On va du plus large au plus intime, et le dernier terme est le vrai : ==la maison du père==, c'est-à-dire tout ce qui donnait son nom un sens.
+Le corpus l'introduit par deux mots dont il ne lève pas l'ambiguïté : *lekh-lekha* — va pour toi, va vers toi, va-t'en. Ce qu'on lui demande de quitter est énuméré dans l'ordre du resserrement : son pays, sa parenté, la maison de son père. On va du plus large au plus intime, et le dernier terme est le vrai : ==la maison du père==, c'est-à-dire tout ce qui donnait son nom un sens.
 
 Il part sans qu'on lui dise où. Le texte ne dit pas qu'il croit — il dit qu'il ==va==.
 
@@ -28,9 +24,7 @@ Tenez-vous dans le récit plutôt que devant le personnage.
 
 Une famine arrive, il descend vers [[Mitsrayim]], et il fait passer sa **ʾishshah** pour sa sœur ==parce qu'il a peur d'être tué==. Le texte l'enregistre sans commentaire. Il le fera une seconde fois.
 
-Il laisse [[Lot]] choisir le premier, et [[Lot]] prend le meilleur.
-
-Il lève trois cent dix-huit hommes de sa maison pour aller reprendre ce même [[Lot]] à quatre rois, et il gagne. Puis il refuse le butin, ==pour que nul ne puisse dire qu'un homme l'a enrichi==.
+Il laisse [[Lot]] choisir le premier, et [[Lot]] prend le meilleur. Il lève trois cent dix-huit hommes de sa maison pour aller reprendre ce même [[Lot]] à quatre rois, et il gagne. Puis il refuse le butin, ==pour que nul ne puisse dire qu'un homme l'a enrichi==.
 
 Le corpus ne fait pas de lui un modèle. Il fait de lui ==quelqu'un à qui il arrive quelque chose==.
 
@@ -46,9 +40,7 @@ Une **berit** de ce monde se scelle en marchant ==tous les deux== entre les morc
 
 ## Où ce nom s'arrête
 
-En *Bereshit* 17, **ʾEl Shaddai** lui apparaît et reformule son **shem**. *ʾAvram* cesse d'exister — le corpus ne l'emploie plus jamais après ce verset.
-
-Ce n'est pas un surnom qu'on ajoute. C'est ==le père élevé qui disparaît== pour que paraisse le père d'une multitude : le possessif particulier tombe, l'universel s'ouvre. Le même geste est fait au même moment sur [[Sarai]].
+En *Bereshit* 17, **ʾEl Shaddai** lui apparaît et reformule son **shem**. *ʾAvram* cesse d'exister — le corpus ne l'emploie plus jamais après ce verset. Ce n'est pas un surnom qu'on ajoute. C'est ==le père élevé qui disparaît== pour que paraisse le père d'une multitude : le possessif particulier tombe, l'universel s'ouvre. Le même geste est fait au même moment sur [[Sarai]].
 
 ## Ce sur quoi cette fiche repose
 

@@ -10,9 +10,7 @@
 
 ## Ce que le corpus en fait
 
-Le corpus ne le reprend nulle part, et le rapprochement avec Geth reste ==une conjecture que l'ONT ne tranche pas==.
-
-Sa présence maintient la liste complète des fils d'[[ʾAram]]. C'est ce que fait ce chapitre : il nomme les quatre, même quand trois d'entre eux ne reviendront jamais.
+Le corpus ne le reprend nulle part, et le rapprochement avec Geth reste ==une conjecture que l'ONT ne tranche pas==. Sa présence maintient la liste complète des fils d'[[ʾAram]]. C'est ce que fait ce chapitre : il nomme les quatre, même quand trois d'entre eux ne reviendront jamais.
 
 ## Voir aussi
 

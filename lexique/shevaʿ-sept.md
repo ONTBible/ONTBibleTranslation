@@ -11,19 +11,16 @@ Le premier *e* est un ==shva==, très bref, presque avalé : *sh'va* plutôt que
 Le ==ayin== final porte son demi-anneau `ʿ` (§2.9) et ==il se prononce== : c'est le même resserrement du fond de la gorge que le het, ==mais avec la voix== — les cordes vibrent. Un son plein, un peu étranglé, qui ferme la syllabe.
 
 La faute probable est de s'arrêter au *a* et de ne rien faire du ayin. Le mot finit alors en « chva », et la lettre disparaît.
+
 Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## Un nom voisin, à ne pas confondre
 
-Le pays de Saba s'écrit [[Shevaʾ]] — même son à l'oreille française, ==et ce n'est pas le même mot==. Il finit par un ==alef==, celui-ci par un ==ayin==. Deux lettres, deux **shem**, deux choses : un nombre et un peuple.
-
-C'est le cas que le §2.9 nomme à propos d'ʾElishah et d'ʾElishaʿ : ==deux noms que l'hébreu n'a jamais confondus==, et qu'une seule graphie française fondrait.
+Le pays de Saba s'écrit [[Shevaʾ]] — même son à l'oreille française, ==et ce n'est pas le même mot==. Il finit par un ==alef==, celui-ci par un ==ayin==. Deux lettres, deux **shem**, deux choses : un nombre et un peuple. C'est le cas que le §2.9 nomme à propos d'ʾElishah et d'ʾElishaʿ : ==deux noms que l'hébreu n'a jamais confondus==, et qu'une seule graphie française fondrait.
 
 ## Ce que sept compte dans le corpus
 
-Le §4.10 le pose comme ==unité de plénitude et d'accomplissement== : quand l'hébreu écrit sept, il dit souvent moins une quantité qu'==une chose menée à son terme==.
-
-*Bereshit* le donne à voir trois fois, et chaque fois autrement.
+Le §4.10 le pose comme ==unité de plénitude et d'accomplissement== : quand l'hébreu écrit sept, il dit souvent moins une quantité qu'==une chose menée à son terme==. *Bereshit* le donne à voir trois fois, et chaque fois autrement.
 
 ==Sept par sept.== Au moment d'entrer dans l'arche, la consigne se dédouble : des bêtes **tahor**, *==shivʿah shivʿah==*, sept par sept ; des autres, deux par deux. Le nombre trie — ==ce qui servira à l'autel monte en plus grand nombre que ce qui survivra seulement==.
 

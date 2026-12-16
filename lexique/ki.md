@@ -21,9 +21,7 @@ Voici ce qu'il faut avoir compris.
 
 *Ki* n'est ni vague ni polyvalent au sens où un mot français peut l'être. Il
 fait ==une seule chose== : il ==rattache ce qui suit à ce qui précède==. Ce
-qu'il ne fait pas, c'est dire ==de quelle façon==.
-
-Le français, lui, doit choisir entre *que*, *car* et *quand* — trois mots, trois
+qu'il ne fait pas, c'est dire ==de quelle façon==. Le français, lui, doit choisir entre *que*, *car* et *quand* — trois mots, trois
 rapports incompatibles. Voici les trois, tous dans le corpus.
 
 ### Le contenu — ce qui a été constaté
@@ -75,9 +73,7 @@ une imprécision ancienne.
 ==Ce n'est pas que *ki* soit imprécis.== C'est que l'hébreu ne tient pas le
 rapport entre deux propositions pour une information ==qu'il faudrait
 écrire==. Il pose les deux propositions, il les noue, et le rapport ==se lit
-dans la situation==.
-
-Le français ne peut pas faire cela. En traduisant, on choisit — et, comme pour
+dans la situation==. Le français ne peut pas faire cela. En traduisant, on choisit — et, comme pour
 *ʾasher*, ==le choix est du traducteur, pas du texte==. Là où deux lectures
 restent ouvertes, le §4.11 demande de les restituer plutôt que de trancher.
 

@@ -34,9 +34,7 @@ Et pèse le verbe. On ne ==reçoit== pas la faveur, on ne la ==mérite== pas : =
 
 ## Le verbe de l'intercession
 
-Et puis, brusquement, ==huit des dix-huit emplois== de *Genèse* 1-19 se rassemblent dans une seule conversation : *Genèse* 18:26-32, [[ʾAvraham]] devant **YHWH** au sujet de [[Sedom]].
-
-Toute sa plaidoirie tient sur ce verbe et sur rien d'autre. *ʾim ʾemtsaʾ* — ==si je trouve== cinquante, quarante-cinq, quarante, trente, vingt, dix. Puis la forme passive prend le relais : *yimmatseʾun* — ==s'il s'en trouve==, et il n'y a plus de sujet qui cherche.
+Et puis, brusquement, ==huit des dix-huit emplois== de *Genèse* 1-19 se rassemblent dans une seule conversation : *Genèse* 18:26-32, [[ʾAvraham]] devant **YHWH** au sujet de [[Sedom]]. Toute sa plaidoirie tient sur ce verbe et sur rien d'autre. *ʾim ʾemtsaʾ* — ==si je trouve== cinquante, quarante-cinq, quarante, trente, vingt, dix. Puis la forme passive prend le relais : *yimmatseʾun* — ==s'il s'en trouve==, et il n'y a plus de sujet qui cherche.
 
 Regarde ce que [[ʾAvraham]] demande réellement. Il ne demande pas qu'on renonce au **mishpat** ; il demande ==qu'on compte==. Sa question n'est pas *seras-tu clément ?* mais *combien en faut-il pour que le lieu tienne ?* — et c'est pourquoi le verbe est celui-ci et non un verbe de pitié.
 

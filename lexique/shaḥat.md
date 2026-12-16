@@ -43,9 +43,7 @@ Et c'est par ce mot que la **Berit** de *Genèse* 9 est formulée : ce qui est p
 
 ## Ce qu'[[ʾAvraham]] demande
 
-Les quatre emplois de *Genèse* 18 sont dans sa bouche et dans celle de **YHWH** : *ha-tashḥit* — ==ruineras-tu== ? — puis, trois fois, *loʾ ʾashḥit* — ==je ne ruinerai pas==.
-
-Il faut le remarquer : [[ʾAvraham]] ==reprend le verbe de son interlocuteur== plutôt que d'en proposer un autre. Il ne plaide pas sur un autre terrain, il ne demande pas de la douceur à la place de la ruine. Il discute ==dans les termes mêmes du **mishpat**==, et sa question porte sur le compte, non sur le principe.
+Les quatre emplois de *Genèse* 18 sont dans sa bouche et dans celle de **YHWH** : *ha-tashḥit* — ==ruineras-tu== ? — puis, trois fois, *loʾ ʾashḥit* — ==je ne ruinerai pas==. Il faut le remarquer : [[ʾAvraham]] ==reprend le verbe de son interlocuteur== plutôt que d'en proposer un autre. Il ne plaide pas sur un autre terrain, il ne demande pas de la douceur à la place de la ruine. Il discute ==dans les termes mêmes du **mishpat**==, et sa question porte sur le compte, non sur le principe.
 
 ## Ce sur quoi cette fiche repose
 

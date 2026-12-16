@@ -15,7 +15,6 @@ Le *d* final est un ==dalet== et il se prononce, comme le *d* de « salade ».
 
 *ʿAd* (*ʿad* / עַד) est une préposition : ==jusqu'à==. Elle marque ==le
 terme d'une étendue==, dans l'espace comme dans le temps.
-
 C'est tout, et cette fiche ne prétendra pas le contraire. ==Le français dit
 exactement la même chose avec « jusqu'à ».== Il n'y a ici ni champ sémantique
 perdu, ni catégorie que la traduction écraserait.

@@ -6,15 +6,11 @@
 
 ## Le shem
 
-(*Zouzim* / זוּזִים) — peuple ancien de la Transjordanie, frappé par la coalition à [[Ham]].
-
-L'étymologie est incertaine ; certains y entendent une racine du mouvement.
+(*Zouzim* / זוּזִים) — peuple ancien de la Transjordanie, frappé par la coalition à [[Ham]]. L'étymologie est incertaine ; certains y entendent une racine du mouvement.
 
 ## Ce que le corpus en fait
 
-Il appartient à la série que le corpus énumère en descendant : ==**refaʾim**, Zouzim, [[ʾEmim]], Horiens== — quatre peuples anciens balayés en chemin.
-
-Cette énumération n'est pas décorative. Elle dit que ==la coalition traverse un monde plus vieux qu'elle==, et le corpus prend soin de nommer ce qui disparaît.
+Il appartient à la série que le corpus énumère en descendant : ==**refaʾim**, Zouzim, [[ʾEmim]], Horiens== — quatre peuples anciens balayés en chemin. Cette énumération n'est pas décorative. Elle dit que ==la coalition traverse un monde plus vieux qu'elle==, et le corpus prend soin de nommer ce qui disparaît.
 
 On ne le retrouvera pas. ==C'est un nom qui ne sert qu'une fois==, et qui atteste que quelqu'un habitait là.
 

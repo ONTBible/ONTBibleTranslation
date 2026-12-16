@@ -42,9 +42,7 @@ Puis la maison est frappée. Les (*negaʿim* / נְגָעִים) tombent sur ell
 
 ## Ce que la fiche porte, et ce qu'elle attend
 
-Elle repose sur *Bereshit* 12, seule unité écrite où le titre paraît, et sur ce que le corpus fait ailleurs des noms de rois.
-
-Tout le reste est devant : *Bereshit* 40-41 avec ==Yosef== devant la maison, puis *Shemot*, où ce **shem** cesse d'être un décor et devient l'adversaire. La fiche sera reprise quand ces unités seront écrites — le titre n'aura pas changé, mais ce que le corpus en dit, oui.
+Elle repose sur *Bereshit* 12, seule unité écrite où le titre paraît, et sur ce que le corpus fait ailleurs des noms de rois. Tout le reste est devant : *Bereshit* 40-41 avec ==Yosef== devant la maison, puis *Shemot*, où ce **shem** cesse d'être un décor et devient l'adversaire. La fiche sera reprise quand ces unités seront écrites — le titre n'aura pas changé, mais ce que le corpus en dit, oui.
 
 ## Voir aussi
 

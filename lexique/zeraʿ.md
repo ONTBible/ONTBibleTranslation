@@ -12,9 +12,7 @@ Et le *a* qui le précède n'est pas une voyelle du mot : c'est le ==patach furt
 
 ## Ce que le mot dit
 
-*Zeraʿ* (זֶרַע) vient de זָרַע — ==semer==. C'est ==la semence==, ce qu'on jette en terre.
-
-Et le mot ne quitte jamais cette image. Là où le français dit « descendance » — une abstraction, une lignée sur un papier —, l'hébreu dit ==ce qui a été semé et qui lèvera==.
+*Zeraʿ* (זֶרַע) vient de זָרַע — ==semer==. C'est ==la semence==, ce qu'on jette en terre. Et le mot ne quitte jamais cette image. Là où le français dit « descendance » — une abstraction, une lignée sur un papier —, l'hébreu dit ==ce qui a été semé et qui lèvera==.
 
 ## Ce que « descendance » perd
 
@@ -28,9 +26,7 @@ Trois choses, et chacune compte.
 
 ## Pourquoi c'est un mot de promesse
 
-Regarde ce que la promesse dit vraiment : elle ne dit pas « tu auras des enfants ». Elle dit ==quelque chose est semé==, et le reste appartient au temps.
-
-Dans un monde où exister c'est tenir une fonction, un *zeraʿ* est ==une fonction déposée qui n'a pas encore paru==. Ce qui n'est pas encore visible n'est pas pour autant absent — c'est le mot qui porte cette différence.
+Regarde ce que la promesse dit vraiment : elle ne dit pas « tu auras des enfants ». Elle dit ==quelque chose est semé==, et le reste appartient au temps. Dans un monde où exister c'est tenir une fonction, un *zeraʿ* est ==une fonction déposée qui n'a pas encore paru==. Ce qui n'est pas encore visible n'est pas pour autant absent — c'est le mot qui porte cette différence.
 
 ## Ce sur quoi cette fiche repose
 

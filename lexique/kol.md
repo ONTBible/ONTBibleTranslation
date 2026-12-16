@@ -27,9 +27,7 @@ qui se dit, non le signe qui est écrit.
 Voici la première chose à défaire, et tout le reste en dépend.
 
 Le français « tout » est un ==déterminant== : il se range devant un nom, il
-s'accorde avec lui, et il ne pèse rien — on le dit sans y penser.
-
-*Kol* est ==un nom==. Un nom qui signifie *la totalité*, et qui se place devant
+s'accorde avec lui, et il ne pèse rien — on le dit sans y penser. *Kol* est ==un nom==. Un nom qui signifie *la totalité*, et qui se place devant
 un autre nom ==en état construit==, comme on dirait « le troupeau de » ou « la
 maison de ».
 
@@ -48,9 +46,7 @@ Et l'hébreu ne choisit pas entre les deux.
 *Kol-basar* est ==toute chair== — l'ensemble du vivant pris comme un seul
 corps — et ==chaque chair== — chaque bête, chaque **ʾish**, un par un. La
 langue ne dispose pas de deux mots, donc elle ne tranche pas ; et le §4.11
-demande de ne pas trancher à sa place.
-
-Le corpus verrouillé le dit déjà, dans sa glose de *Bereshit* 6 :
+demande de ne pas trancher à sa place. Le corpus verrouillé le dit déjà, dans sa glose de *Bereshit* 6 :
 
 > « kol-basar *— ==toute chair==, et l'expression ==ne trie pas== : elle met
 > l'humanité et les bêtes dans le même mot.* »
@@ -81,9 +77,7 @@ forme absolue tombe comme un poing.
 
 ## Kol et la négation : la façon hébraïque de dire « aucun »
 
-L'hébreu n'a pas de mot pour « aucun ». Il prend *kol* et il le nie.
-
-*Bereshit* 8, la **Berit** noachide :
+L'hébreu n'a pas de mot pour « aucun ». Il prend *kol* et il le nie. *Bereshit* 8, la **Berit** noachide :
 
 > « *we-loʾ yikkaret kol basar ʿod mi-mei ha-mabbul* »
 
@@ -91,18 +85,14 @@ Mot à mot : « *et ne sera pas retranchée ==la totalité de la chair== encore
 les eaux du **mabbul*** ». Le français doit écrire « aucune chair ne sera plus
 retranchée », et ==il déplace la négation== : chez lui, elle distribue, elle
 tombe sur chaque chair prise à part ; en hébreu, ==elle porte sur le bloc
-entier==.
-
-C'est une différence réelle et elle se sent : la promesse hébraïque ne dit pas
+entier==. C'est une différence réelle et elle se sent : la promesse hébraïque ne dit pas
 qu'aucun individu ne périra — elle dit que ==la totalité ne sera plus
 retranchée==. Voir la fiche de *loʾ*.
 
 ## Kol ʾasher — la façon de totaliser un acte
 
 Le dernier emploi à connaître est une soudure : *kol ʾasher*, « la totalité de
-ce que ».
-
-C'est par elle que le corpus embrasse une œuvre d'un seul regard. Le récit
+ce que ». C'est par elle que le corpus embrasse une œuvre d'un seul regard. Le récit
 d'ouverture s'y achève :
 
 > « ***ʾElohim** examina* ==ʾet kol ʾasher ʿasah== *— et voilà, **tov meʾod**.* »

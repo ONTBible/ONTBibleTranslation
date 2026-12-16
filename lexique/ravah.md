@@ -5,6 +5,7 @@
 *ra-VAH* — deux syllabes, accent sur la dernière.
 
 Le *v* est un ==vet== : le même signe que le *b*, privé de son point durcissant. Le *h* final ne se prononce pas — il porte la voyelle (§2.9). On dit *ra-VA*.
+
 Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## Devenir nombreux
@@ -23,9 +24,7 @@ Cinq fois dans *Genèse* 1-19, ce verbe paraît dans la formule qui dote un viva
     Genèse 9:1     à Noaḥ et à ses fils
     Genèse 9:7     deux fois dans le même verset
 
-Un espace ordonné n'est pas achevé tant qu'il est vide. Le verbe est ==l'instrument du remplissage== : ce qui est doté ne reçoit pas un bien, il reçoit ==la capacité de faire nombre==.
-
-Et note où les cinq tombent : deux au premier jour du monde, trois ==juste après les eaux==. La même parole, dite deux fois, de part et d'autre du **mabbul**.
+Un espace ordonné n'est pas achevé tant qu'il est vide. Le verbe est ==l'instrument du remplissage== : ce qui est doté ne reçoit pas un bien, il reçoit ==la capacité de faire nombre==. Et note où les cinq tombent : deux au premier jour du monde, trois ==juste après les eaux==. La même parole, dite deux fois, de part et d'autre du **mabbul**.
 
 ## Le même verbe, retourné
 

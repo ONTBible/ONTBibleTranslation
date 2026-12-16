@@ -20,9 +20,7 @@ Le corpus emploie le même mot pour les deux, sans jamais s'expliquer. ==L'ONT r
 
 ## Ce que le texte en fait ici
 
-Ils sont le quatrième nom de la liste des dix peuples que **YHWH** énumère à [[ʾAvram]] après la **Berit** coupée entre les morceaux — et c'est leur seule apparition dans les unités écrites à ce jour.
-
-La place vaut d'être notée. Dans cette énumération de peuples dont la plupart sont petits, sans ville ou sans mémoire — [[Qeni]] les forgerons nomades, [[Qadmoni]] dont on ne saura jamais rien —, ==celui-ci est un empire==. La promesse ne recouvre pas seulement des campements : elle nomme aussi ce qui pèse.
+Ils sont le quatrième nom de la liste des dix peuples que **YHWH** énumère à [[ʾAvram]] après la **Berit** coupée entre les morceaux — et c'est leur seule apparition dans les unités écrites à ce jour. La place vaut d'être notée. Dans cette énumération de peuples dont la plupart sont petits, sans ville ou sans mémoire — [[Qeni]] les forgerons nomades, [[Qadmoni]] dont on ne saura jamais rien —, ==celui-ci est un empire==. La promesse ne recouvre pas seulement des campements : elle nomme aussi ce qui pèse.
 
 ## Ce qui vient, et qui change tout
 

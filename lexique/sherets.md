@@ -8,9 +8,9 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 Le *ts* est un ==tsade== : d'un seul geste, comme dans « tsar ».
 
-Le cinquième jour, les eaux ==sherets== (*sherets* / שֶׁרֶץ) — et le verbe ne dit pas qu'elles se remplissent : il dit qu'elles ==fourmillent==. Une eau vue de près, en été, où l'on ne distingue plus les individus mais un mouvement continu.
+## Ce que le mot dit
 
-Le ==sherets== est cette catégorie-là : ==le grouillement dense et foisonnant==, propre au milieu aquatique. Ce n'est pas une espèce, pas même un groupe d'espèces — c'est ==une façon d'occuper un domaine==, par le nombre plutôt que par la taille.
+Le cinquième jour, les eaux ==sherets== (*sherets* / שֶׁרֶץ) — et le verbe ne dit pas qu'elles se remplissent : il dit qu'elles ==fourmillent==. Une eau vue de près, en été, où l'on ne distingue plus les individus mais un mouvement continu. Le ==sherets== est cette catégorie-là : ==le grouillement dense et foisonnant==, propre au milieu aquatique. Ce n'est pas une espèce, pas même un groupe d'espèces — c'est ==une façon d'occuper un domaine==, par le nombre plutôt que par la taille.
 
 Ce qui montre comment le premier chapitre peuple ses domaines. Il n'énumère pas des animaux, il installe des ==manières d'habiter==. Dans les eaux, le ==sherets== et les grands **tanninim** — l'infiniment nombreux et l'immense. Sur la terre, la **behemah** qu'on mène, le **remes** qui circule en dessous, la **ḥayyah** du dehors. Chaque domaine reçoit ce qui le remplit, et le texte vérifie à chaque fois que c'est **tov**.
 

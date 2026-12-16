@@ -14,11 +14,7 @@ Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
 ## Ce que le corpus en fait
 
-Il paraît deux fois dans le corpus, et l'écart entre les deux dit quelque chose.
-
-En *Bereshit* 2, il est ==l'un des quatre fleuves qui sortent d'ʿEden== — nommé avec le Pishon, le Guihon et le Perat, dans la description du Jardin.
-
-En *Bereshit* 10, il est ==le fleuve sur lequel [[Nimrod]] bâtit [[Ninweh]]==.
+Il paraît deux fois dans le corpus, et l'écart entre les deux dit quelque chose. En *Bereshit* 2, il est ==l'un des quatre fleuves qui sortent d'ʿEden== — nommé avec le Pishon, le Guihon et le Perat, dans la description du Jardin. En *Bereshit* 10, il est ==le fleuve sur lequel [[Nimrod]] bâtit [[Ninweh]]==.
 
 Le même cours d'eau porte donc ==le souvenir du Jardin et l'assise du premier empire==. Le corpus ne relie pas explicitement les deux mentions, et la règle de l'ONT est de ne pas fabriquer ce lien — mais un lecteur du corpus entier les entend ensemble.
 

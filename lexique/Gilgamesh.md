@@ -16,9 +16,7 @@ Le corpus le place ici ==sous décret==, et c'est un geste considérable.
 
 Ce nom appartient à la mémoire de Sumer et d'ʾAkkad. Le mettre parmi les **gibbarayaʾ** revient à dire : ==celui que les nations chantent comme un héros est de ceux-là==.
 
-Et c'est exactement ce que le §3.3 fait du mot **gibbor**. Ce n'est pas ==le héros== au sens grec — l'excellence — ni le vaillant au sens de la vertu : ==le **gibbor** pèse par sa capacité de contrainte==, et rien d'autre.
-
-*Genèse* 6:4 appelle ces êtres ==*anshei ha-shem*==, les hommes du **shem** : leur renom est un **shem** de démesure, non d'ordre.
+Et c'est exactement ce que le §3.3 fait du mot **gibbor**. Ce n'est pas ==le héros== au sens grec — l'excellence — ni le vaillant au sens de la vertu : ==le **gibbor** pèse par sa capacité de contrainte==, et rien d'autre. *Genèse* 6:4 appelle ces êtres ==*anshei ha-shem*==, les hommes du **shem** : leur renom est un **shem** de démesure, non d'ordre.
 
 En plaçant ==Gilgamesh== parmi eux, ==le corpus retourne une gloire==. Il ne nie pas que ces hommes aient existé ni qu'on les ait chantés ; il dit ==ce qu'ils pesaient==.
 

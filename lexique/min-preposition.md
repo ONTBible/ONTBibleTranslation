@@ -31,9 +31,7 @@ la préposition== ; l'espèce vient, elle, avec ce qui la rattache à quelqu'un 
 ## Ce que le mot dit
 
 Une seule chose, et toute la fiche en découle : ==le point de départ==. Hors
-de, à partir de, loin de.
-
-Non pas la provenance abstraite, mais ==l'endroit qu'on quitte==. Une chose
+de, à partir de, loin de. Non pas la provenance abstraite, mais ==l'endroit qu'on quitte==. Une chose
 était là, elle n'y est plus, et *min* nomme le là.
 
 ## Le verset qui porte tout
@@ -64,9 +62,7 @@ Voici une chose pratique, que rien ne dit et qui déroute.
 
 Dans le corpus écrit, la préposition paraît ==quarante fois== sous une forme
 qu'on peut isoler : vingt-huit fois libre, מִן, et douze fois soudée à un
-suffixe — *mimmennu*, *mimmennah*, *mimmekha*.
-
-Mais ==ce n'est pas là qu'elle travaille le plus==. Le plus souvent, elle
+suffixe — *mimmennu*, *mimmennah*, *mimmekha*. Mais ==ce n'est pas là qu'elle travaille le plus==. Le plus souvent, elle
 ==s'assimile dans le mot suivant== : le noun disparaît et redouble la première
 consonne du mot d'après.
 
@@ -97,9 +93,7 @@ montre rien.
 
 ### Comparer
 
-L'hébreu n'a pas de « plus que ». Il dit : *grand ==hors de== X*.
-
-C'est étrange une seconde, puis c'est limpide : ==une comparaison est un
+L'hébreu n'a pas de « plus que ». Il dit : *grand ==hors de== X*. C'est étrange une seconde, puis c'est limpide : ==une comparaison est un
 écart==, et l'on mesure un écart depuis un point. [[Qayin]], *Bereshit* 4 :
 
 > « *gadol ʿawoni mi-nesoʾ* »

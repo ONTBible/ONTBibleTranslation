@@ -28,9 +28,7 @@ La formule revient sur [[Noaḥ]] au chapitre suivant, dans les mêmes mots. Ell
 
 ## L'autre ʾet, et comment le distinguer
 
-Le second mot qui s'écrit אֵת ==ne se traduit par rien== : il plante un panneau devant l'objet du verbe. Sa fiche est *ʾet, la marque de l'objet*.
-
-Les deux ont ==les mêmes lettres, les mêmes voyelles, les mêmes déplacements de voyelle==. Aucune graphie ne les sépare, et le verset de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] les porte tous les deux à trois mots d'écart :
+Le second mot qui s'écrit אֵת ==ne se traduit par rien== : il plante un panneau devant l'objet du verbe. Sa fiche est *ʾet, la marque de l'objet*. Les deux ont ==les mêmes lettres, les mêmes voyelles, les mêmes déplacements de voyelle==. Aucune graphie ne les sépare, et le verset de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] les porte tous les deux à trois mots d'écart :
 
 > « *wa-yithallekh Ḥanokh ==ʾet==-ha-ʾElohim ... ʾaḥarei holido ==ʾet== Metoushelaḥ* »
 

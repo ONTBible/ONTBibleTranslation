@@ -9,6 +9,7 @@ Le *g* est ==toujours dur==, comme dans « guerre » — ==jamais le *g* de « g
 Le *h* final ne se prononce pas : c'est une ==lettre-support==, comme dans *Sarah* ou *Ḥawwah*. On dit *gue-vi-RA*. ==À ne pas confondre avec le *h* de **gavah** et de **govah**==, qui portent un mappiq et se soufflent.
 
 Le témoin, sous ce numéro, écrit le mot autrement — *gue-VÈ-rète*, accent sur l'avant-dernière. La dernière section de cette fiche dit pourquoi.
+
 Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## Ce que le mot tient

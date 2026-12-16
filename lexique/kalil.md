@@ -12,9 +12,7 @@ La faute probable est ailleurs qu'en phonétique : on lit *kalil* comme une vari
 
 ## La scène
 
-Tu es au **mizbeaḥ**, et l'on apporte une offrande de grain.
-
-Ce qui se passe d'ordinaire, tu l'as déjà vu : le **kohen** en prélève une poignée, la fait fumer, ==et le reste est mangé==. Les **kohanim** en vivent. C'est leur pain, puisqu'ils n'ont pas de champ.
+Tu es au **mizbeaḥ**, et l'on apporte une offrande de grain. Ce qui se passe d'ordinaire, tu l'as déjà vu : le **kohen** en prélève une poignée, la fait fumer, ==et le reste est mangé==. Les **kohanim** en vivent. C'est leur pain, puisqu'ils n'ont pas de champ.
 
 Mais aujourd'hui c'est ==l'offrande d'un **kohen** pour lui-même==, et la règle change d'un mot. *Vayiqra* 6 : elle sera ==**kalil** portée en fumée==. Et le verset suivant ferme la porte : toute offrande de **kohen** sera **kalil** — ==elle ne sera pas mangée==.
 
@@ -54,9 +52,7 @@ Contenir, mener à complétion, être entier — un seul geste. Et la même ambi
 
 ## Ce qu'il ne faut pas y lire
 
-Le mot ne dit ==rien de la pureté morale== de ce qui est offert, ni du mérite de celui qui offre. Il dit ==une quantité : tout==, et un mode : ==sans reste==.
-
-Et il ne dit pas non plus que ce qui est **kalil** serait meilleur. L'offrande dont on mange une part n'est pas incomplète : elle a une autre destination, et cette destination est ==de nourrir le **kohen**==. Ce qui est **kalil** n'est pas supérieur — il est ==sans retour==.
+Le mot ne dit ==rien de la pureté morale== de ce qui est offert, ni du mérite de celui qui offre. Il dit ==une quantité : tout==, et un mode : ==sans reste==. Et il ne dit pas non plus que ce qui est **kalil** serait meilleur. L'offrande dont on mange une part n'est pas incomplète : elle a une autre destination, et cette destination est ==de nourrir le **kohen**==. Ce qui est **kalil** n'est pas supérieur — il est ==sans retour==.
 
 ## Formes
 

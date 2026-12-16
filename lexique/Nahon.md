@@ -16,9 +16,7 @@ Un dieu de pierre gisant face contre terre devant un dieu de fer. La position es
 
 ## Trois manuscrits, trois noms
 
-Le témoin le plus ancien l'appelle *Naviison*, un deuxième ==Nahon==, un troisième *Nahin*. L'ONT garde la forme de l'édition retenue et signale l'écart plutôt que de choisir en silence (§4.11).
-
-Cette divergence dit quelque chose du livre : il ne nous parvient qu'en slavon, par six manuscrits, et ==aucun nom d'idole n'y est stable==. Ceux dont l'hébreu se laisse remonter — [[Merumath]], [[Barisat]] — le sont parce que leur sens les tient ; celui-ci n'a que sa graphie, et sa graphie flotte.
+Le témoin le plus ancien l'appelle *Naviison*, un deuxième ==Nahon==, un troisième *Nahin*. L'ONT garde la forme de l'édition retenue et signale l'écart plutôt que de choisir en silence (§4.11). Cette divergence dit quelque chose du livre : il ne nous parvient qu'en slavon, par six manuscrits, et ==aucun nom d'idole n'y est stable==. Ceux dont l'hébreu se laisse remonter — [[Merumath]], [[Barisat]] — le sont parce que leur sens les tient ; celui-ci n'a que sa graphie, et sa graphie flotte.
 
 ## Pourquoi il n'a pas de **shem** hébreu
 

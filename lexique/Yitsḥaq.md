@@ -16,9 +16,7 @@ De *tsaḥaq* (*tsaḥaq* / צָחַק) — ==rire==. *Yitsḥaq* : ==il rit==.
 
 ## Ce que le corpus en fait
 
-Le **shem** est donné avant la naissance, et il garde ==le rire de ses deux parents==.
-
-[[ʾAvraham]] rit en tombant sur sa face, quand **ʾEl Shaddai** lui annonce un fils à cent ans. [[Sarai]] rit en elle-même, derrière l'entrée de la tente, et le nie ensuite.
+Le **shem** est donné avant la naissance, et il garde ==le rire de ses deux parents==. [[ʾAvraham]] rit en tombant sur sa face, quand **ʾEl Shaddai** lui annonce un fils à cent ans. [[Sarai]] rit en elle-même, derrière l'entrée de la tente, et le nie ensuite.
 
 Le corpus ne reproche ni l'un ni l'autre. Il ==garde==, et il inscrit le rire dans le nom de l'enfant — de sorte qu'on ne pourra plus l'appeler sans le redire.
 

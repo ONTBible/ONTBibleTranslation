@@ -26,9 +26,7 @@ Puis arrive le septième depuis l'**ʾAdam**, et un verbe casse le rythme.
 
 Il *cheminait* — (*wa-yithallekh* / וַיִּתְהַלֵּךְ), hitpael de (*halakh* / הָלַךְ). La forme compte : ce n'est pas un acte ponctuel mais ==un mode d'existence continu et réciproque==. Cheminer avec quelqu'un, dans cette langue, c'est partager le même chemin dans la durée, pas à pas. Un seul verbe, et la généalogie cesse d'être une liste.
 
-Il chemine ainsi trois cents ans. Et à la fin, le texte refuse son propre refrain.
-
-Il n'écrit pas *wa-yamot*, il mourut. Il écrit ==il n'était plus== — (*we-ʾeinennu* / וְאֵינֶנּוּ), littéralement *et il n'est pas là* — car **ʾElohim** l'avait pris. Le verbe est (*laqaḥ* / לָקַח), prendre, emporter, et **ʾElohim** en est le sujet actif.
+Il chemine ainsi trois cents ans. Et à la fin, le texte refuse son propre refrain. Il n'écrit pas *wa-yamot*, il mourut. Il écrit ==il n'était plus== — (*we-ʾeinennu* / וְאֵינֶנּוּ), littéralement *et il n'est pas là* — car **ʾElohim** l'avait pris. Le verbe est (*laqaḥ* / לָקַח), prendre, emporter, et **ʾElohim** en est le sujet actif.
 
 Le texte ne dit pas où, ni comment. La règle de l'ONT est de ne pas combler, et ici le silence n'est pas une lacune : ==c'est le constat même==. Un homme a cheminé avec **ʾElohim**, **ʾElohim** a cheminé avec lui jusqu'au bout du chemin, et l'a emporté. Il est le seul de tout le corpus hébreu à qui la formule de mort n'est pas appliquée.
 
@@ -36,9 +34,7 @@ Le texte ne dit pas où, ni comment. La règle de l'ONT est de ne pas combler, e
 
 Six versets en *Bereshit*, et une stature immense partout ailleurs. C'est le trait le plus frappant de ce **shem** : ==le corpus en dit peu et s'appuie sur lui énormément==.
 
-Le *Sefar Gibbaraya* le montre en fonction. Les **gibbarayaʾ** — les démesurés nés du franchissement des domaines — sont pris dans des songes qu'ils ne savent pas lire. Ils ne consultent ni un devin ni un de leurs pères **ʿirin**. Ils envoient ==Mahaway== vers lui, à travers les régions sèches et les lieux où le chemin se perd, ==jusqu'au lieu où il demeurait, loin de l'assemblée des violents==.
-
-Et le texte prend soin de dire comment il fut appelé :
+Le *Sefar Gibbaraya* le montre en fonction. Les **gibbarayaʾ** — les démesurés nés du franchissement des domaines — sont pris dans des songes qu'ils ne savent pas lire. Ils ne consultent ni un devin ni un de leurs pères **ʿirin**. Ils envoient ==Mahaway== vers lui, à travers les régions sèches et les lieux où le chemin se perd, ==jusqu'au lieu où il demeurait, loin de l'assemblée des violents==. Et le texte prend soin de dire comment il fut appelé :
 
 > « *Il ne l'appela pas comme on appelle un devin des nations, ni comme on cherche un faiseur de prodiges.* »
 
@@ -62,9 +58,7 @@ Que la tradition hénochienne ait été *courante* dans le judaïsme du Second T
 
 Il y a un fait que le corpus relève et qui pèse lourd : ==les **shliḥim** de Yeshuaʿ tenaient cette tradition pour réelle==.
 
-*Igeret Yehudah* parle des **malʾakhim** « *qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure* » — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Et quelques versets plus loin, il ==cite nommément Ḥanokh== et sa prophétie.
-
-Ce n'est pas une allusion littéraire. Une lettre de la *Berit Hadashah* cite comme **davar** prophétique un texte du courant hénochien, et son auteur suppose que ses lecteurs le connaissent.
+*Igeret Yehudah* parle des **malʾakhim** « *qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure* » — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Et quelques versets plus loin, il ==cite nommément Ḥanokh== et sa prophétie. Ce n'est pas une allusion littéraire. Une lettre de la *Berit Hadashah* cite comme **davar** prophétique un texte du courant hénochien, et son auteur suppose que ses lecteurs le connaissent.
 
 Il faut lire ce que ça produit dans le bon sens, et le vault le formule ainsi : la *Berit Hadashah* ==ne projette rien — elle corrobore==. Elle atteste que la transgression des gardiens est un réel recouvré, et que le courant hénochien portait ==une vérité, non une fable==.
 

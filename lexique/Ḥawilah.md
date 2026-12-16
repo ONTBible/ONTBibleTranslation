@@ -18,9 +18,7 @@ Regardez ce que ça produit. ==Ce qui ornait le Jardin se retrouve plus loin dan
 
 Les localisations proposées ne s'accordent d'ailleurs pas entre elles. Pour le pays du Jardin, on regarde vers le ==nord-occident de l'Arabie==, connu de l'Antiquité pour son or. Pour celui de la table des nations, vers ==l'Arabie du Midi ou l'Afrique de l'orient==, dans la sphère de [[Koush]].
 
-Et le nom y revient ==trois fois, dans trois lignées différentes== — chez [[Koush]] et chez [[Yoqtan]].
-
-La règle de l'ONT est de ==ne pas fabriquer l'unité de ces occurrences==. Le corpus ne dit pas que c'est le même lieu au sens où un géographe l'entendrait ; il emploie le même **shem**, et laisse le lecteur porter l'un vers l'autre. ==Relever que le texte réemploie est déjà une information== — la fabriquer en serait une fausse.
+Et le nom y revient ==trois fois, dans trois lignées différentes== — chez [[Koush]] et chez [[Yoqtan]]. La règle de l'ONT est de ==ne pas fabriquer l'unité de ces occurrences==. Le corpus ne dit pas que c'est le même lieu au sens où un géographe l'entendrait ; il emploie le même **shem**, et laisse le lecteur porter l'un vers l'autre. ==Relever que le texte réemploie est déjà une information== — la fabriquer en serait une fausse.
 
 Ce qui compte ici : ==ce qui ornera le sanctuaire est nommé dans la description du Jardin==.
 

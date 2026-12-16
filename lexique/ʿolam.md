@@ -23,7 +23,6 @@ Alors reprenons depuis la racine.
 
 Elle est *ʿalam* (עָלַם), et elle veut dire : ==être caché, être dissimulé,
 être voilé à la perception==.
-
 Pas « être loin ». Pas « durer ». ==Être soustrait au regard.==
 
 Regarde ce que la même racine donne ailleurs, tu verras qu'elle est constante :
@@ -87,7 +86,6 @@ présentement accessible, et ce qui excède le seuil.
 Les traducteurs grecs ont rendu ==**ʿolam**== par *aiôn*, un mot chargé de philosophie
 platonicienne où il désigne la durée éternelle de l'intelligible, par opposition
 au temps changeant du sensible.
-
 Trois dégâts en sont sortis, et ils sont encore dans nos Bibles :
 
 - ==on a spatialisé== — *aiôn* est devenu « monde », puis en latin tantôt
@@ -141,7 +139,6 @@ c'est **YHWH** qui fait, à l'envoi.
 visibilité, alors ==n'avoir pas d'**ʿolam** propre==, c'est n'avoir rien qui soit
 perceptible de soi-même : il faut qu'on t'en donne un pour que tu paraisses, et
 tu le rends après.
-
 C'est aussi pourquoi [[Mosheh]] ne voit qu'un dos. On ne peut voir d'un ==**ʿolam**==
 emprunté que le ==**ʿolam**== — jamais celui qui s'en est vêtu.
 
@@ -152,7 +149,6 @@ présence : ==celui-là ne rend pas le sien==.
 
 Chassé du Jardin, l'homme l'est pour qu'il n'étende pas la main vers l'arbre de
 la Vie et ne vive *le-==ʿolam==* (*Genèse* 3:22).
-
 Presque toutes les Bibles écrivent « éternellement », et l'on comprend alors une
 faveur qu'on lui retire. Lis le mot pour ce qu'il dit, et la phrase se retourne :
 vivre ==au-delà de ce que le regard peut atteindre==, ==dans l'état où il vient

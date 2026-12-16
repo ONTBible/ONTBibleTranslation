@@ -15,9 +15,7 @@ Ce qui suit ne lui est pas ==proposé==.
 
 ## Ce que le mot dit
 
-**Laqaḥ** (לָקַח) veut dire ==prendre, saisir, emmener==.
-
-C'est un mot ordinaire. On l'emploie pour prendre du bois, prendre une femme,
+**Laqaḥ** (לָקַח) veut dire ==prendre, saisir, emmener==. C'est un mot ordinaire. On l'emploie pour prendre du bois, prendre une femme,
 prendre une ville. Rien d'exalté : ==quelqu'un tend la main et prend==.
 
 Et c'est précisément parce qu'il est ordinaire qu'il porte ce qu'il porte.

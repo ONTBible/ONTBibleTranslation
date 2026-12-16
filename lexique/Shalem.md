@@ -12,9 +12,7 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 ## Ce que le corpus en fait
 
-C'est la ville de [[Malki-tsedeq]], le roi-**kohen** de **ʾEl ʿElyon**.
-
-Les traditions ultérieures l'identifient à Yeroushalayim — *Psaumes* 76:3 le fait explicitement. ==Mais le texte lui-même ne fait pas cette identification==, et le corpus le note : ==l'ambiguïté est maintenue==.
+C'est la ville de [[Malki-tsedeq]], le roi-**kohen** de **ʾEl ʿElyon**. Les traditions ultérieures l'identifient à Yeroushalayim — *Psaumes* 76:3 le fait explicitement. ==Mais le texte lui-même ne fait pas cette identification==, et le corpus le note : ==l'ambiguïté est maintenue==.
 
 L'ONT ne tranche donc pas. Ce qu'on peut dire est ce que le nom porte : ==le roi de la plénitude, dont le **shem** dit l'ordre juste, sort à la rencontre d'[[ʾAvraham]] avec du pain et du vin==.
 

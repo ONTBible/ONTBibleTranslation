@@ -5,6 +5,7 @@
 *Sav-te-KHAʾ* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
 Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allemand *Bach*. ==Ni un *k*, ni un « ch » de « chat »==.
+
 Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## Le shem
@@ -15,9 +16,7 @@ Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**,
 
 Il faut dire ce qu'il est, et ne pas dire plus.
 
-Le corpus le nomme une fois, dans la liste des fils de [[Koush]], et ne le reprend jamais. Aucun *naviʾ* ne s'y réfère, aucun récit ne l'emploie.
-
-Sa mention ==maintient l'exhaustivité de la table== : aucun fils de [[Koush]] n'est laissé sans **shem**. Et c'est en soi une information sur ce que fait ce chapitre — ==il ne garde pas seulement ce qui servira==. Nommer tout le monde est le geste, même quand rien n'en découle.
+Le corpus le nomme une fois, dans la liste des fils de [[Koush]], et ne le reprend jamais. Aucun *naviʾ* ne s'y réfère, aucun récit ne l'emploie. Sa mention ==maintient l'exhaustivité de la table== : aucun fils de [[Koush]] n'est laissé sans **shem**. Et c'est en soi une information sur ce que fait ce chapitre — ==il ne garde pas seulement ce qui servira==. Nommer tout le monde est le geste, même quand rien n'en découle.
 
 Dans un corpus où nommer c'est faire entrer dans l'ordre, ==un peuple nommé une seule fois est un peuple qui existe==.
 

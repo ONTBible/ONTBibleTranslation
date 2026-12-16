@@ -20,7 +20,6 @@ Voilà pourquoi ce mot ne se traduit pas par « loi ».
 
 **Ḥuqqah** (חֻקָּה) vient de *ḥaqaq* (*ḥaqaq* / חָקַק) — ==graver, inciser
 dans la pierre==.
-
 Regarde ce que ça engage. Une parole se rétracte, une tablette de cire se
 lisse, un rouleau se corrige. ==Une pierre gravée, non.== Ce qui est incisé
 tient de soi-même, et le reste s'appuie dessus.
@@ -40,7 +39,6 @@ prouve qu'ils ne disent pas la même chose.
 | **ḥuqqah** (חֻקָּה) — féminin | ==l'ordonnance qui demeure==. Le statut, la disposition permanente |
 
 Un *ḥoq* règle une situation. Une **ḥuqqah** ==définit un régime==.
-
 Quand un texte les nomme ensemble, il ne se répète pas : il dit ==le détail et
 le cadre==, la règle et ce qui la fonde.
 
@@ -59,7 +57,6 @@ serait pas gravé — ce serait ==un chapitre==.
 
 Une chose encore, qui n'est pas une image. Le graveur ne peut pas ==ajouter==.
 S'il se trompe, il enlève davantage, ou il recommence sur une autre pierre.
-
 C'est pourquoi chaque **ḥuqqah** du corpus se termine en disant ==où elle cesse
 de tenir toute seule==. Ce n'est pas une précaution de style : c'est la seule
 façon honnête de graver quelque chose qu'on ne pourra pas retoucher sans que ça

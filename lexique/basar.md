@@ -12,7 +12,6 @@ désir et de la faiblesse morale. Les deux sont arrivées plus tard, par le grec
 et par des siècles de prédication.
 
 Le ==basar== (*basar* / בָּשָׂר) hébreu ne dit ni l'un ni l'autre.
-
 Il dit ==l'existence incarnée== : ce par quoi tu es un vivant parmi les vivants.
 Ce qui a faim, ce qui saigne, ce qui vieillit. Ce qui meurt.
 
@@ -25,7 +24,6 @@ ne le pense pas comme ça.
 Le ==basar== n'est pas ta part basse. C'est ==toi, en tant que tu es palpable et
 mortel==. De même que le **nefesh** n'est pas ton âme enfermée dans ce corps :
 c'est toi en tant que tu es vivant — et les bêtes en ont un aussi.
-
 Ce sont deux façons de dire l'être entier, pas deux étages de l'être.
 
 Et c'est pourquoi le corpus peut dire d'un homme et d'une femme qu'ils
@@ -35,11 +33,9 @@ touchent, il parle de deux existences qui n'en font plus qu'une.
 ## Ce que seul le basar peut faire
 
 Retiens ceci, parce qu'un raisonnement entier du corpus repose dessus.
-
 Un **malʾakh** n'a pas de ==basar==. Il prend un **ʿolam** de feu ou de fumée le
 temps d'une mission, puis il le rend — et un **ʿolam** emprunté ne meurt pas,
 parce qu'il n'a jamais vraiment vécu.
-
 Donc un **malʾakh** ne peut ni mourir ni ressusciter. Donc il ne peut ==rien
 changer à la condition de ce qui meurt==.
 

@@ -93,7 +93,6 @@ s'ouvre.
 ## Un nom d'avenir dans le passé d'un autre
 
 Voilà où le corpus écrit son nom pour la première fois, et l'endroit surprend.
-
 *Bereshit* 12. [[ʾAvram]] défait son campement et le retend sur la montagne,
 [[Bet-ʾEl]] à l'occident et [[ʿAi]] à l'orient. Il ne se passe rien d'autre : un
 homme plante une tente entre deux points. Et c'est là, pour dire ce que ce
@@ -119,7 +118,6 @@ faite.==
 
 Il y en a un. *Yehoshua* (יְהוֹשֻׁעַ) ouvre les **Neviʾim** au répertoire de
 l'ONT, juste après la Torah, et il n'est pas écrit.
-
 Rien de ce que cette fiche vient de dire n'en vient donc directement : tout a été
 lu ==dans l'apparat des autres livres==, là où les gloses de *Bereshit* renvoient
 vers lui pour situer une frontière, un peuple, une ville. Le livre existe comme
@@ -128,7 +126,6 @@ vers lui pour situer une frontière, un peuple, une ville. Le livre existe comme
 ## Ce que la fiche porte, et ce qui reste à venir
 
 Elle repose sur peu, et il faut le dire nettement.
-
 Sur la glose de [[ʿAi]] en *Bereshit* 12, qui est ==la seule occurrence du nom
 dans le corps du corpus==. Sur les renvois d'apparat de *Bereshit* 10 et 15 —
 les frontières, les sept peuples, les [[Ḥiwwi]] et les [[ʾEmori]]. Sur la

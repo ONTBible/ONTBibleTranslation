@@ -34,9 +34,7 @@ Un chant de noces le confirme d'un seul trait en mettant le mot au pluriel, à c
 
 ## Ce que le mot ne fait jamais
 
-Il y a une femme, dans tout le corpus, qui a réellement tenu le trône. Elle a régné six ans sur le pays, elle a fait exécuter la descendance royale, et les récits la nomment dix-sept fois.
-
-==Pas une seule de ces dix-sept fois ne l'appelle **malkah**.== Le corpus emploie pour elle le verbe — elle *régna* —, et jamais le nom.
+Il y a une femme, dans tout le corpus, qui a réellement tenu le trône. Elle a régné six ans sur le pays, elle a fait exécuter la descendance royale, et les récits la nomment dix-sept fois. ==Pas une seule de ces dix-sept fois ne l'appelle **malkah**.== Le corpus emploie pour elle le verbe — elle *régna* —, et jamais le nom.
 
 Ne saute pas par-dessus ce silence. Il dit que ce mot n'est pas simplement le féminin de **melekh** : ==une femme qui exerce la charge n'en reçoit pas pour autant le titre==, et une femme qui porte le titre à la cour perse n'exerce pas la charge. ==Le mot suit la position, pas le pouvoir.== C'est d'ailleurs pourquoi il peut nommer aussi bien celle qui vient du midi que celle qui donne un banquet de femmes : dans les deux cas, il nomme ==la place occupée==, et c'est le complément — un pays, ou rien — qui dit laquelle.
 
@@ -56,9 +54,7 @@ Tiens l'écart ainsi : ==la **malkah** est à côté du trône, la **geveret** e
 
 Les trente-cinq emplois du lemme dans le témoin, relevés par programme et lus un par un, ce que leur nombre permet : huit en construit sur un nom de pays, vingt-trois sous l'article et sans complément, deux au pluriel, ==zéro suffixe possessif==, ==zéro emploi dans la Torah==.
 
-Le silence sur la femme qui a réellement régné a été ==vérifié et non supposé== : les dix-sept occurrences de son **shem** ont été croisées avec les trente-cinq du mot, et ==les deux ensembles ne se rencontrent jamais==.
-
-Les deux voisines ont été distinguées de la même façon, sur les numéros du témoin et non à l'oreille. ==C'est la précaution qui manquait le 8 septembre==, quand deux **shem** ont été fondus faute d'avoir regardé l'hébreu avant la translittération.
+Le silence sur la femme qui a réellement régné a été ==vérifié et non supposé== : les dix-sept occurrences de son **shem** ont été croisées avec les trente-cinq du mot, et ==les deux ensembles ne se rencontrent jamais==. Les deux voisines ont été distinguées de la même façon, sur les numéros du témoin et non à l'oreille. ==C'est la précaution qui manquait le 8 septembre==, quand deux **shem** ont été fondus faute d'avoir regardé l'hébreu avant la translittération.
 
 Le corpus de l'ONT n'a pas encore rencontré ce mot. Il rencontrera d'abord la **geveret**, qu'il a déjà traduite, et cette fiche devra être relue quand les livres de la cour seront écrits.
 

@@ -41,9 +41,7 @@ chose sur quoi reposer — un **naviʾ**, une tente, un sol, une montagne, un
 
 Ce n'est pas une faiblesse. C'est ==la condition même de la perceptibilité==.
 Pour qu'une chose entre dans le regard de quelqu'un, il faut qu'elle ait quelque
-chose de perceptible ; et le **kli**, c'est exactement ça.
-
-D'où la conséquence, qui touche l'**ʿolam** :
+chose de perceptible ; et le **kli**, c'est exactement ça. D'où la conséquence, qui touche l'**ʿolam** :
 
 > ==Ce qui change le régime de perceptibilité n'est pas la chose regardée. C'est
 > le **kli** qui regarde.==
@@ -73,9 +71,7 @@ aptitude==.
 *Shemot* 25-31 et 35-40, où les **kelim** du Mishkan sont commandés puis faits ;
 le vocabulaire des *klei ha-qodesh* ; et la question de l'**ʿolam** telle que
 l'auteur l'a formulée — l'**ʿolam** est fonction du regard, jamais objet du
-regard, donc ==du **kli**==.
-
-Le locus définitif est *Shemot*, qui n'est pas écrit. La fiche sera reprise quand
+regard, donc ==du **kli**==. Le locus définitif est *Shemot*, qui n'est pas écrit. La fiche sera reprise quand
 il le sera : le mot y reçoit son traitement complet, avec la **ḥokhmah** de
 Betsalel, qui est la compétence de faire un **kli** qui aboutisse.
 

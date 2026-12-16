@@ -18,6 +18,7 @@ occlusive — *da==v==aq*, mais *tid==b==aq*, *wa-yad==b==eq*. ==Une seule lettr
 deux prononciations selon sa place dans le mot.==
 
 Le `d` est un dalet ordinaire, et n'accroche pas.
+
 Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## La chose, avant le mot
@@ -37,9 +38,7 @@ Arrête-toi sur ce qui vient de se produire, parce que ce n'est pas une image.
 Une langue et un palais se touchent tout le jour sans jamais tenir ensemble. Ce
 qui les en empêche est ==une pellicule d'eau== si mince que personne ne la sent.
 Retire-la : les deux surfaces se posent l'une sur l'autre, et ==l'enfant ne peut
-plus crier==.
-
-Rien n'a été ajouté. ==Quelque chose a été retiré==, et le simple contact est
+plus crier==. Rien n'a été ajouté. ==Quelque chose a été retiré==, et le simple contact est
 devenu une prise.
 
 > **davaq** ne nomme pas un lien qu'on noue. Il nomme ==ce qui reste quand il n'y
@@ -47,9 +46,7 @@ devenu une prise.
 
 ## Ce que le mot dit
 
-**davaq** (דָּבַק) veut dire ==coller, adhérer, tenir contre==.
-
-C'est un mot de surfaces et de mains. L'hébreu l'emploie pour des mottes de terre
+**davaq** (דָּבַק) veut dire ==coller, adhérer, tenir contre==. C'est un mot de surfaces et de mains. L'hébreu l'emploie pour des mottes de terre
 que la pluie soude en un seul bloc (*uregavim yedubbaqu* / וּרְגָבִים יְדֻבָּקוּ, *Job*
 38:38), pour une tache qui est restée dans une paume (*u-ve-khappai davaq muʾum* /
 וּבְכַפַּי דָּבַק מֻאוּם, *Job* 31:7), pour un **nefesh** qui **davaq** à la poussière et n'arrive
@@ -87,9 +84,7 @@ d'office== ce que l'hébreu tient d'un seul mot.
 Nous appelons la première ==l'union conjugale== et la seconde ==la fidélité
 religieuse==, et nous les rangeons dans deux compartiments qui ne communiquent
 pas. ==L'hébreu n'a pas ces deux compartiments.== Il a un verbe, et il l'emploie
-aux deux endroits sans le prévenir.
-
-Ce n'est pas une coïncidence de vocabulaire : c'est ==une thèse sur ce qu'est
+aux deux endroits sans le prévenir. Ce n'est pas une coïncidence de vocabulaire : c'est ==une thèse sur ce qu'est
 l'attachement==. Deux surfaces que plus rien ne sépare — que ce soit deux êtres
 ou un peuple et **YHWH**.
 

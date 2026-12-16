@@ -12,11 +12,7 @@ Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-supp
 
 ## La puissance équestre
 
-Ce que le corpus en retient est très concret, et c'est ce qui rend le portrait vivant.
-
-*Ézéchiel* 27:14 le montre commerçant avec Tyr — et la marchandise est nommée : ==des chevaux, des cavaliers et des mulets==. Les hautes terres du Caucase fournissaient les montures du Proche-Orient, et le prophète le sait.
-
-Puis 38:6 le fait venir ==du fin fond du septentrion== dans l'assemblée de Gog.
+Ce que le corpus en retient est très concret, et c'est ce qui rend le portrait vivant. *Ézéchiel* 27:14 le montre commerçant avec Tyr — et la marchandise est nommée : ==des chevaux, des cavaliers et des mulets==. Les hautes terres du Caucase fournissaient les montures du Proche-Orient, et le prophète le sait. Puis 38:6 le fait venir ==du fin fond du septentrion== dans l'assemblée de Gog.
 
 Les deux passages disent la même chose sous deux angles : ==la mobilité==. Ce peuple est celui qui donne aux autres de quoi se déplacer vite, et celui qui vient de plus loin que tous. Dans une lignée dont le **shem** du père dit ==l'élargissement==, il porte la dimension ==équestre== de l'expansion.
 

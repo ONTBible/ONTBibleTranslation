@@ -12,16 +12,12 @@ La faute probable est de dire les deux à l'avant, comme dans « chamèche ».
 
 ## Cinq a deux formes, et il choisit à l'envers
 
-C'est ici que l'hébreu fait quelque chose qu'aucune langue européenne ne fait, et qu'un lecteur français ne devinera jamais seul.
-
-Le nombre a deux formes :
+C'est ici que l'hébreu fait quelque chose qu'aucune langue européenne ne fait, et qu'un lecteur français ne devinera jamais seul. Le nombre a deux formes :
 
     ḥamesh      חָמֵשׁ       la forme nue
     ḥamishah    חֲמִשָּׁה     la forme en -ah
 
-En hébreu, une finale ==-ah== est la marque ordinaire du féminin. On attendrait donc que *ḥamishshah* compte des choses féminines et *ḥamesh* des choses masculines. ==C'est exactement l'inverse.==
-
-*Bereshit* donne les deux, à quelques pages l'une de l'autre :
+En hébreu, une finale ==-ah== est la marque ordinaire du féminin. On attendrait donc que *ḥamishshah* compte des choses féminines et *ḥamesh* des choses masculines. ==C'est exactement l'inverse.== *Bereshit* donne les deux, à quelques pages l'une de l'autre :
 
 - *==ḥamesh== shanim* — cinq ans. *Shanah*, l'année, est ==un nom féminin==, et le nombre est ==nu== ;
 - *==ḥamishah== ʾanashim* — cinq **ʾanashim**. Le nom est ==masculin==, et le nombre porte ==le -ah==.
@@ -30,17 +26,11 @@ Croisé, dans les deux sens.
 
 ## Jusqu'où va ce croisement
 
-Relevé sur tout le corpus, forme par forme : ==il vaut de trois à dix==, et là seulement.
-
-Un et deux s'accordent ==normalement== — *ʾeḥad* avec un masculin, *ʾaḥat* avec un féminin ; *shenayim* avec un masculin, *shtayim* avec un féminin. Cent n'a ==pas de genre du tout== et va avec n'importe quoi.
-
-Il y a donc une fenêtre, de trois à dix, où la langue inverse — et de part et d'autre, elle se tient droite.
+Relevé sur tout le corpus, forme par forme : ==il vaut de trois à dix==, et là seulement. Un et deux s'accordent ==normalement== — *ʾeḥad* avec un masculin, *ʾaḥat* avec un féminin ; *shenayim* avec un masculin, *shtayim* avec un féminin. Cent n'a ==pas de genre du tout== et va avec n'importe quoi. Il y a donc une fenêtre, de trois à dix, où la langue inverse — et de part et d'autre, elle se tient droite.
 
 ## Ce qu'on ne sait pas
 
-==Pourquoi ce croisement existe n'est pas établi.== On l'observe partout, dans toutes les langues sémitiques ; on n'a pas d'explication qui tienne, et cette fiche n'en inventera pas.
-
-Ce qui est certain, et ce qui sert : ==une forme en -ah devant un nom masculin n'est pas une faute du scribe==. C'est la langue qui fonctionne. Un lecteur qui la corrige mentalement corrige l'hébreu.
+==Pourquoi ce croisement existe n'est pas établi.== On l'observe partout, dans toutes les langues sémitiques ; on n'a pas d'explication qui tienne, et cette fiche n'en inventera pas. Ce qui est certain, et ce qui sert : ==une forme en -ah devant un nom masculin n'est pas une faute du scribe==. C'est la langue qui fonctionne. Un lecteur qui la corrige mentalement corrige l'hébreu.
 
 ## L'état construit
 

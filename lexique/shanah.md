@@ -20,9 +20,7 @@ Au pluriel : *sha-NIM*. Au construit : *she-NAT*.
 Ouvrez *Bereshit* 5. Ce chapitre est fait ==presque uniquement de ce mot-là==,
 répété selon une formule que rien ne varie : un homme vécut tant de *shanim*, il
 engendra, il vécut encore tant de *shanim*, il engendra des fils et des filles,
-et le total de ses jours fut de tant. Puis il mourut.
-
-Cent fois dans dix-neuf unités de l'ONT. ==Aucun autre mot du corpus écrit ne
+et le total de ses jours fut de tant. Puis il mourut. Cent fois dans dix-neuf unités de l'ONT. ==Aucun autre mot du corpus écrit ne
 revient à ce rythme-là==, et c'est un mot que personne ne remarque.
 
 Il faut le prendre pour ce qu'il est : une généalogie ne donne ==que== des
@@ -73,9 +71,7 @@ Voici le piège de cette fiche, et il est bien pire qu'une affaire de voyelles.
 
 L'hébreu a un autre mot, *shenayim*, qui veut dire ==deux==. Son construit
 s'écrit שְׁנֵי — et le construit dual de *shanah*, ==les années de==,
-s'écrit שְׁנֵי aussi.
-
-==La même chaîne. Les mêmes points-voyelles. La même étiquette grammaticale.==
+s'écrit שְׁנֵי aussi. ==La même chaîne. Les mêmes points-voyelles. La même étiquette grammaticale.==
 Le témoin la porte cent soixante-quatre fois et l'attribue tantôt à l'un des
 deux mots, tantôt à l'autre — cent quarante-quatre fois « deux de », vingt fois
 « les années de ».
@@ -101,9 +97,7 @@ rapprochement est traditionnel, et le témoin employé ici ne le porte pas.)*
 ## Ce sur quoi cette fiche repose
 
 Les généalogies de *Bereshit* 5 et 11 pour la masse des emplois, *Bereshit* 15
-pour les quatre cents *shanah*, *Bereshit* 16 et 17 pour l'âge dit en filiation.
-
-Le calendrier, les fêtes, l'année sabbatique et le jubilé — tout ce qui fera de
+pour les quatre cents *shanah*, *Bereshit* 16 et 17 pour l'âge dit en filiation. Le calendrier, les fêtes, l'année sabbatique et le jubilé — tout ce qui fera de
 ce mot ==une structure et non un compte== — sont encore devant. Fiche à
 reprendre.
 

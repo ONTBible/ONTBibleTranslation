@@ -30,9 +30,7 @@ verbe==.
 
 Le français ne peut écrire ces phrases sans ajouter un verbe. Il faut savoir
 qu'on l'ajoute. ==Dans l'hébreu, l'identité ne se prédique pas : elle se
-pose.==
-
-Cela vaut aussi pour le **Davar** le plus lourd de *Bereshit* 6 : quand
+pose.== Cela vaut aussi pour le **Davar** le plus lourd de *Bereshit* 6 : quand
 **YHWH** limite les jours de l'humain, la raison tient en trois mots —
 *be-sha-gam huʾ vasar*. Pas de verbe, pas de nuance : deux termes appariés par
 un pronom.
@@ -75,9 +73,7 @@ naissance : elle dit ==l'inauguration d'une chose durable==.
 
 Sans le pronom, ces phrases diraient qu'un homme a eu des descendants. Avec
 lui, elles disent que ==quelque chose a commencé à cet endroit== et n'a plus
-cessé. C'est le pronom qui isole la personne et lui épingle le commencement.
-
-Et la fin de *Bereshit* 19 emploie la même formule, deux fois, pour [[Moʾav]] et
+cessé. C'est le pronom qui isole la personne et lui épingle le commencement. Et la fin de *Bereshit* 19 emploie la même formule, deux fois, pour [[Moʾav]] et
 Ben-ʿAmmi : *huʾ ʾavi* — jusqu'à ce jour.
 
 ## Ce que le scribe écrivait, et ce qu'il faut savoir
@@ -86,9 +82,7 @@ Voici un fait du témoin, et il vaut d'être vu parce qu'il ne se devine pas.
 
 Dans le corpus écrit, le pronom ==féminin== est noté ==quinze fois== הִוא —
 he, ==vav==, alef — et ==deux fois seulement== הִיא, avec le yod qu'on
-attendrait.
-
-Regardez ce que cela veut dire. ==Le rouleau écrit les mêmes trois lettres pour
+attendrait. Regardez ce que cela veut dire. ==Le rouleau écrit les mêmes trois lettres pour
 « lui » et pour « elle ».== Le point-voyelle qui les distingue — un shuruq pour
 le masculin, un hiriq pour le féminin — a été ajouté ==bien plus tard==. Celui
 qui lisait le rouleau n'avait que le contexte.

@@ -8,9 +8,7 @@ Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
 ## Le shem
 
-L'étymologie ne se laisse pas prendre, et il vaut mieux le dire que de choisir.
-
-(*ʿAmaleq* / עֲמָלֵק) n'a pas de racine hébraïque assurée. On a proposé *ʿam* (עַם), le peuple, suivi d'un second élément qu'on n'arrive pas à fixer ; on a proposé une racine ==lécher, lapper==, ce qui donnerait un peuple nommé d'après le geste de boire au creux de la main dans un pays sans puits. Aucune ne s'impose, et le corpus ne dit rien.
+L'étymologie ne se laisse pas prendre, et il vaut mieux le dire que de choisir. (*ʿAmaleq* / עֲמָלֵק) n'a pas de racine hébraïque assurée. On a proposé *ʿam* (עַם), le peuple, suivi d'un second élément qu'on n'arrive pas à fixer ; on a proposé une racine ==lécher, lapper==, ce qui donnerait un peuple nommé d'après le geste de boire au creux de la main dans un pays sans puits. Aucune ne s'impose, et le corpus ne dit rien.
 
 Ce silence est plus instructif qu'une étymologie forcée. Les *shemot* que le texte veut expliquer, il les explique — [[Peleg]] pour le partage, [[Bavel]] pour la confusion, [[Ḥanokh-fils-de-Qayin|Ḥanokh]] pour l'inauguration. Quand il se tait, ==c'est qu'il transmet un nom reçu==, sans le retravailler. ==ʿAmaleq== est de ceux-là.
 

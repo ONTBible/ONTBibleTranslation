@@ -12,9 +12,7 @@
 
 Il mène les cinq révoltés, il est battu, et il tombe dans les puits de bitume de la vallée de [[Siddim]].
 
-Puis il revient. Après la victoire d'[[ʾAvraham]], ==il sort à sa rencontre== et lui offre un marché : « *donne-moi les **nefesh**, et prends les biens pour toi* ».
-
-Et [[ʾAvraham]] refuse tout — ==jusqu'à un fil et une courroie de sandale== — « *afin que tu ne dises pas : c'est moi qui ai enrichi [[ʾAvraham]]* ».
+Puis il revient. Après la victoire d'[[ʾAvraham]], ==il sort à sa rencontre== et lui offre un marché : « *donne-moi les **nefesh**, et prends les biens pour toi* ». Et [[ʾAvraham]] refuse tout — ==jusqu'à un fil et une courroie de sandale== — « *afin que tu ne dises pas : c'est moi qui ai enrichi [[ʾAvraham]]* ».
 
 La scène est placée juste après celle de [[Malki-tsedeq]], et le contraste est le sujet. ==Un roi apporte du pain et du vin et dote au nom de **ʾEl ʿElyon** ; l'autre propose un partage.== [[ʾAvraham]] reçoit du premier et ne prend rien du second.
 

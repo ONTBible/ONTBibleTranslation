@@ -6,6 +6,8 @@
 
 Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-support, qui porte la voyelle sans ajouter de son. On dit *yi-RA*. ==Ne pas l'aspirer== — et ne pas le confondre avec le he initial de *hineni*, qui s'entend, lui.
 
+## Ce que le mot dit
+
 Une montagne fume au bord d'un désert. Le peuple se tient en bas, à distance marquée, et ce qui monte de là-haut n'est pas une menace : c'est une présence trop grande pour l'endroit où ils sont. Personne ne fuit. Personne ne se jette en avant non plus. Ils ==se tiennent à leur place== — et c'est exactement ce que le mot dit.
 
 « Crainte » ne convient pas, « peur » encore moins. Ces mots-là nomment un affect, quelque chose qui vous prend et que vous subissez. La ==yirʾah== n'est pas un sentiment : c'est ==une posture==, la seule qui soit juste quand on se trouve devant ce qui vous dépasse. Elle a le même mouvement que le serviteur qui reste debout à trois pas du trône — non parce qu'il tremble, mais parce que c'est là que se tient un serviteur.

@@ -15,9 +15,7 @@ dans « ombre ».
 ## Ce que le mot dit
 
 *Yom* (יוֹם) nomme le jour. Mais ==pas ce que le français appelle un jour==, et
-la différence n'est pas de durée : elle est de nature.
-
-Un jour français est ==une position du soleil== — un tour, une rotation, une
+la différence n'est pas de durée : elle est de nature. Un jour français est ==une position du soleil== — un tour, une rotation, une
 chose qu'on mesure sur un cadran. Le *yom* du récit d'ouverture ne peut pas être
 cela, et le texte s'arrange pour qu'on ne puisse pas s'y tromper.
 
@@ -28,9 +26,7 @@ Comptez avec le récit.
 La Lumière est posée au premier *yom*. Les luminaires — ce que nous appelons le
 soleil et la lune — n'arrivent qu'au quatrième. ==Il y a donc trois *yom*
 entiers avant qu'il existe quoi que ce soit dont on pourrait compter les
-tours.==
-
-Ce n'est pas une difficulté du texte : c'est ==son argument==. Le *yom* ne dépend
+tours.== Ce n'est pas une difficulté du texte : c'est ==son argument==. Le *yom* ne dépend
 pas du soleil, parce qu'il ne mesure pas une rotation.
 
 ## Ce qu'il mesure, alors
@@ -57,9 +53,7 @@ distinction possible==, et le *yom* en est le rythme.
 ## Le Jour Un
 
 Le premier ne porte pas d'ordinal. Les cinq suivants sont « deuxième »,
-« troisième » — celui-là est ==*yom ʾeḥad*==, avec le cardinal.
-
-La différence est celle qu'il y a entre *un* et *premier*. « Premier » situe dans
+« troisième » — celui-là est ==*yom ʾeḥad*==, avec le cardinal. La différence est celle qu'il y a entre *un* et *premier*. « Premier » situe dans
 une série et suppose qu'elle continue. ==**ʾeḥad** ne situe rien== : il pose
 l'unité ==qui fonde la série==. Le récit n'ouvre pas une liste, il pose ce à
 partir de quoi il y aura une liste.
@@ -69,9 +63,7 @@ partir de quoi il y aura une liste.
 *Be-yom* — ==« au jour de », « au jour où »== — n'enferme rien dans vingt-quatre
 heures. *Bereshit* 2 l'emploie pour couvrir ==tout l'ouvrage== : « *au jour où
 **YHWH** **ʾElohim** fit la Terre et les Cieux* », six *yom* rassemblés dans un
-seul *be-yom*.
-
-C'est une manière hébraïque de dire ==« lorsque »==. Le mot n'a pas changé de
+seul *be-yom*. C'est une manière hébraïque de dire ==« lorsque »==. Le mot n'a pas changé de
 sens : il n'avait simplement jamais été ==une unité de compte==, et le voir
 servir ainsi le montre mieux que tout.
 

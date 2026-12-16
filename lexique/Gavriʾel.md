@@ -4,19 +4,20 @@
 
 *Gav-ri-ʾEL* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
+
+## Avant le nom
+
 Ce nom ne désigne personne.
 
 Il faut commencer par là, parce que c'est déroutant et que c'est la clef. Quand
 tu lis ==ʾAvraham==, il y a un homme derrière le nom : un homme qui a eu peur,
 qui a ri, qui a vieilli. Quand tu lis ==Gavriʾel==, ==il n'y a pas de « lui »== —
 il y a une charge, et le nom la nomme.
-Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## Ce que le nom dit
 
-Gavriʾel (*Gavriʾel* / גַּבְרִיאֵל) se compose de *gever* (גֶּבֶר) et de **ʾEl**.
-
-*Gever* vient de *gavar* (גָּבַר) — l'emporter, prévaloir. C'est la racine de la
+Gavriʾel (*Gavriʾel* / גַּבְרִיאֵל) se compose de *gever* (גֶּבֶר) et de **ʾEl**. *Gever* vient de *gavar* (גָּבַר) — l'emporter, prévaloir. C'est la racine de la
 **gevurah**, la capacité d'accomplir, et celle du **gibbor**, celui qui pèse. Le
 nom dit donc : ==la **Gevurah** de **ʾEl**==.
 
@@ -56,18 +57,14 @@ Le nom, c'est ==la fonction devenue nommable parce qu'elle dure==.
 
 Gavriʾel est celui par qui passe ==l'annonce des ruptures d'époque== : le moment
 où un ordre s'achève et où un autre commence, dit à quelqu'un qui ne l'avait pas
-demandé.
-
-Ce n'est pas « le messager » en général — tout **malʾakh** porte un **davar**.
+demandé. Ce n'est pas « le messager » en général — tout **malʾakh** porte un **davar**.
 C'est ==cette annonce-là==, celle qui ouvre un temps. Et c'est le seul contenu
 que le nom porte : ==pas de caractère, pas d'histoire, pas de préférence==.
 
 ## Ce sur quoi cette fiche repose, et ce qui manque
 
 ==Elle ne repose sur aucun texte écrit de l'ONT.== C'est à dire franchement, et
-c'est rare : Gavriʾel n'apparaît dans aucune **parashah** rédigée à ce jour.
-
-Elle repose sur trois choses seulement — la décomposition de son **shem**, qui
+c'est rare : Gavriʾel n'apparaît dans aucune **parashah** rédigée à ce jour. Elle repose sur trois choses seulement — la décomposition de son **shem**, qui
 est sûre ; la structure du **malʾakh** telle que le corpus la donne partout
 ailleurs ; et le fait que ses deux compagnons de fonction, [[Mikhaʾel]] et
 [[Rafaʾel]], ont leur fiche et paraissent, eux, dans des livres écrits.

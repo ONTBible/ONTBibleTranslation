@@ -10,9 +10,7 @@ La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » 
 
 ## Le shem
 
-De *kanaʿ* (*kanaʿ* / כָּנַע) — ==s'agenouiller, être soumis, plier==.
-
-Le nom porte donc dans sa racine ce qui lui arrivera, et le corpus le relève : il est prononcé ==avant que l'incident n'ait lieu==. Le narrateur nomme le fils de [[Ḥam]] au moment où il introduit la scène de la vigne, et le lecteur hébreu entend déjà l'agenouillement dans le nom.
+De *kanaʿ* (*kanaʿ* / כָּנַע) — ==s'agenouiller, être soumis, plier==. Le nom porte donc dans sa racine ce qui lui arrivera, et le corpus le relève : il est prononcé ==avant que l'incident n'ait lieu==. Le narrateur nomme le fils de [[Ḥam]] au moment où il introduit la scène de la vigne, et le lecteur hébreu entend déjà l'agenouillement dans le nom.
 
 ==La généalogie n'est pas neutre== — elle prépare ce qui va être prononcé.
 
@@ -28,9 +26,7 @@ Et *arur* ne signifie pas la suppression. C'est ==la dotation qui demeure mais d
 
 ## Le pays qui portera le nom
 
-Le **shem** devient ensuite ==celui d'un pays==, et c'est là que le corpus l'emploie le plus.
-
-Le pays de ==Kenaʿan== est la terre promise à ʾAvraham, celle qu'il traverse sans la posséder, celle où il achète une seule caverne pour y enterrer sa **ʾishshah**. Ses peuples figureront dans la liste de ceux qu'il faudra déposséder — sept peuples ==dont l'*avon* était complet au temps de la conquête==, précise le corpus.
+Le **shem** devient ensuite ==celui d'un pays==, et c'est là que le corpus l'emploie le plus. Le pays de ==Kenaʿan== est la terre promise à ʾAvraham, celle qu'il traverse sans la posséder, celle où il achète une seule caverne pour y enterrer sa **ʾishshah**. Ses peuples figureront dans la liste de ceux qu'il faudra déposséder — sept peuples ==dont l'*avon* était complet au temps de la conquête==, précise le corpus.
 
 Ce dernier point est décisif pour ne pas mal lire : ==ce n'est pas le *arur* d'un ancêtre qui justifie la dépossession==, c'est un *avon* accompli. Le corpus tient les deux séparés.
 

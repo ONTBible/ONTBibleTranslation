@@ -18,9 +18,7 @@ Le *o* n'est ==jamais nasal== : c'est le *o* de « pot », et non le « on » de
 
 ## Une langue qui ne peut pas dire « le plus »
 
-Un homme veut dire qu'une chose est la meilleure. Il n'a pas de quoi.
-
-L'hébreu ne possède ==aucune machine à superlatif== — rien qui corresponde à
+Un homme veut dire qu'une chose est la meilleure. Il n'a pas de quoi. L'hébreu ne possède ==aucune machine à superlatif== — rien qui corresponde à
 notre *-issime*, à notre « le plus », à notre « très » gradué. Quand il veut
 l'extrême, il lui faut le fabriquer autrement : il ==répète le mot==, ou il
 ==redouble la chose par une autre==. « Le serviteur des serviteurs » (*ʿeved ʿavadim*), *qodesh qodashim* —
@@ -63,11 +61,7 @@ l'ordre entier a atteint sa mesure.
 ## Redoublé, dans les deux directions
 
 Quand *meʾod* lui-même ne suffit plus, l'hébreu fait ce qu'il fait toujours : il
-le répète. *Meʾod meʾod* (*meʾod meʾod* / מְאֹד מְאֹד).
-
-La forme paraît deux fois dans le corpus, et ==elle sert deux fois à l'opposé==.
-
-Les eaux du **mabbul** dominent *meʾod meʾod* sur la Terre, et les hautes
+le répète. *Meʾod meʾod* (*meʾod meʾod* / מְאֹד מְאֹד). La forme paraît deux fois dans le corpus, et ==elle sert deux fois à l'opposé==. Les eaux du **mabbul** dominent *meʾod meʾod* sur la Terre, et les hautes
 montagnes disparaissent. Puis, des chapitres plus loin, **ʾEl Shaddai** annonce à
 [[ʾAvram]] qu'il le multipliera *meʾod meʾod*.
 
@@ -95,9 +89,7 @@ qui compte assez pour faire bouger quelqu'un==.
 ## Ce que « très » perd
 
 « Très » est un ==curseur== : il place une chose plus haut sur une échelle dont
-les crans sont donnés d'avance. On peut toujours être plus que très.
-
-*Meʾod* n'est pas un curseur, c'est ==un plein==. Il ne dit pas qu'on a monté
+les crans sont donnés d'avance. On peut toujours être plus que très. *Meʾod* n'est pas un curseur, c'est ==un plein==. Il ne dit pas qu'on a monté
 d'un degré ; il dit qu'il n'y a plus de marge — que la chose est là ==autant
 qu'elle peut être==. C'est pour cela qu'on peut le redoubler sans que ce soit
 absurde : on ne redouble pas un degré, on ==insiste sur un comble==.

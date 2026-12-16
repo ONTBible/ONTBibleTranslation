@@ -9,13 +9,12 @@ Le *e* initial est un ==shva==, une voyelle très brève, presque avalée. On ne
 Le *v* est un ==bet spirant== — la lettre ב sans son point intérieur. C'est la même lettre qui fait *b* quand elle ouvre un mot et *v* quand une voyelle la précède : une seule lettre, deux états, et ici c'est le second.
 
 La voyelle devant le *n* final ==n'est pas nasale== : on détache le *o* du *n*, jamais le « on » de « bon ».
+
 Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## Le shem, et le blanc qu'il nomme
 
-(*Levanon* / לְבָנוֹן) — ==le Liban==. Bâti sur *lavan* (*lavan* / לָבָן), ==le blanc==. Le nom ne décrit ni une forme ni une hauteur : il décrit ==une couleur aperçue de loin==.
-
-Deux blancs se disputent ce **shem** :
+(*Levanon* / לְבָנוֹן) — ==le Liban==. Bâti sur *lavan* (*lavan* / לָבָן), ==le blanc==. Le nom ne décrit ni une forme ni une hauteur : il décrit ==une couleur aperçue de loin==. Deux blancs se disputent ce **shem** :
 
 - ==la neige==, qui tient sur les crêtes quand la plaine brûle. C'est le seul blanc du paysage en plein été, et on le voit d'en bas ;
 - ==la pierre==, un calcaire pâle que le soleil rend éclatant.
@@ -24,9 +23,7 @@ Le corpus n'explique nulle part ce **shem**, et rien ne permet de choisir entre 
 
 ## Le bois qu'il faut faire venir de loin
 
-Regarde ce qui pousse dans le pays. L'olivier, le figuier, le sycomore, le tamaris : des arbres courts, tordus, noueux. On en tire du fruit, de l'ombre, du charbon — on n'en tire pas ==une poutre==. Pour un linteau droit de quelques coudées, il faut déjà chercher.
-
-Puis, au septentrion, au-dessus de la côte, une montagne couverte d'arbres qui montent ==tout droit== : des dizaines de coudées sans une branche, un bois qui ne pourrit pas, que la vermine ne creuse pas, et qui sent.
+Regarde ce qui pousse dans le pays. L'olivier, le figuier, le sycomore, le tamaris : des arbres courts, tordus, noueux. On en tire du fruit, de l'ombre, du charbon — on n'en tire pas ==une poutre==. Pour un linteau droit de quelques coudées, il faut déjà chercher. Puis, au septentrion, au-dessus de la côte, une montagne couverte d'arbres qui montent ==tout droit== : des dizaines de coudées sans une branche, un bois qui ne pourrit pas, que la vermine ne creuse pas, et qui sent.
 
 Ce bois-là, on ne l'achète pas — ==on va le chercher==. On abat sur la pente, on traîne le tronc jusqu'à la mer à force d'hommes et de bêtes, on lie les troncs en radeaux qu'on fait longer la côte, on les débarque, et on les remonte à l'intérieur des terres. Des mois. Et avant tout cela, ==un accord avec des rois qui ne sont pas les siens== : les artisans et le bois viennent du même endroit, la côte de [[Tsidon]].
 
@@ -44,9 +41,7 @@ C'est ce que le songeur du *Sefar Gibbaraya* comprend en s'éveillant, le souffl
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur ==une seule glose== — celle du songe de l'arbre, au *Sefar Gibbaraya*, où le Levanon ne paraît que pour éclairer une image reçue. ==Le lieu lui-même n'est raconté nulle part== dans ce qui est écrit à ce jour.
-
-Deux ensembles le reprendront, et la fiche devra l'être avec eux : *Yehezqel* 31, qui déploie le cèdre en entier et l'abat ; et *Melakhim*, où le bois cesse d'être une image pour devenir ==une charpente==, celle de la maison bâtie pour **YHWH**. Ce qu'elle porte aujourd'hui n'est que ce qui a déjà servi à comprendre autre chose.
+Elle repose sur ==une seule glose== — celle du songe de l'arbre, au *Sefar Gibbaraya*, où le Levanon ne paraît que pour éclairer une image reçue. ==Le lieu lui-même n'est raconté nulle part== dans ce qui est écrit à ce jour. Deux ensembles le reprendront, et la fiche devra l'être avec eux : *Yehezqel* 31, qui déploie le cèdre en entier et l'abat ; et *Melakhim*, où le bois cesse d'être une image pour devenir ==une charpente==, celle de la maison bâtie pour **YHWH**. Ce qu'elle porte aujourd'hui n'est que ce qui a déjà servi à comprendre autre chose.
 
 ## Voir aussi
 

@@ -6,6 +6,8 @@
 
 Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de « lune ».
 
+## Ce que le mot dit
+
 Le serpent est ==ʾarur== (*ʾarur* / אָרוּר), et pourtant il continue de se mouvoir. L'*adamah* est ==ʾarur==, et elle continue de produire. ==Qayin== est ==ʾarur==, et il fonde une ville. Tiens ces trois faits ensemble, et l'idée de malédiction s'effondre — parce qu'aucun d'eux n'a rien perdu.
 
 C'est le point le plus contre-intuitif du mot, et le plus important : ==ʾarur== n'est ==pas l'absence de dotation==. C'est sa ==perversion==. Ce qui a été **barakh** reçoit une capacité active ; ce qui est ==ʾarur== la garde, et elle se met à fonctionner de travers.

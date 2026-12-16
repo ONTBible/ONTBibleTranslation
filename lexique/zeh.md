@@ -22,9 +22,7 @@ On le rencontre surtout accroché à l'article, ==derrière== le nom qu'il dési
 
 > « *==zeh== sefer toledot ʾadam* »
 
-Ce n'est ni une variante de style ni une inadvertance. Regarde ce qui suit le mot : ==*sefer*==. Ailleurs, la formule annonce ==des engendrements== ; ici, elle annonce ==un écrit qui les contient==.
-
-Le démonstratif change parce que ce qu'il désigne a changé de nature. *ʾelleh toledot* dit *voici ceux qui sont sortis de*. *Zeh sefer* dit ==*voici l'objet que tu as sous les yeux*== — une chose au singulier, qu'on peut tenir.
+Ce n'est ni une variante de style ni une inadvertance. Regarde ce qui suit le mot : ==*sefer*==. Ailleurs, la formule annonce ==des engendrements== ; ici, elle annonce ==un écrit qui les contient==. Le démonstratif change parce que ce qu'il désigne a changé de nature. *ʾelleh toledot* dit *voici ceux qui sont sortis de*. *Zeh sefer* dit ==*voici l'objet que tu as sous les yeux*== — une chose au singulier, qu'on peut tenir.
 
 C'est le seul endroit de *Bereshit* où le corpus ==nomme un livre à l'intérieur du livre==, et c'est un démonstratif qui le signale.
 

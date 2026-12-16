@@ -24,9 +24,7 @@ C'est pourquoi le rendre par « faveur imméritée » est une faute et non une n
 
 ## Ce que la formule décrit vraiment
 
-*Trouver du **ḥen** aux yeux de* décrit ==un état de la relation==, constaté. Pas une transaction, pas une récompense, pas une remise de dette.
-
-Quelqu'un s'est penché vers vous. Le texte le note comme il noterait qu'un homme s'est levé ou qu'une porte s'est ouverte : ==c'est un fait, pas un bilan==.
+*Trouver du **ḥen** aux yeux de* décrit ==un état de la relation==, constaté. Pas une transaction, pas une récompense, pas une remise de dette. Quelqu'un s'est penché vers vous. Le texte le note comme il noterait qu'un homme s'est levé ou qu'une porte s'est ouverte : ==c'est un fait, pas un bilan==.
 
 ## Ce sur quoi cette fiche repose
 

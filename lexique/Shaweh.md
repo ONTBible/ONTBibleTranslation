@@ -14,9 +14,7 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 C'est ==là que tout converge==, et le chapitre y place ses deux scènes décisives.
 
-[[ʾAvraham]] revient de la poursuite. Le roi de [[Sedom]] sort à sa rencontre ==dans la vallée de Shaweh==.
-
-Et [[Malki-tsedeq]], roi de [[Shalem]], y sort aussi — avec ==du pain et du vin== —, et il le dote au nom de **ʾEl ʿElyon**.
+[[ʾAvraham]] revient de la poursuite. Le roi de [[Sedom]] sort à sa rencontre ==dans la vallée de Shaweh==. Et [[Malki-tsedeq]], roi de [[Shalem]], y sort aussi — avec ==du pain et du vin== —, et il le dote au nom de **ʾEl ʿElyon**.
 
 Deux rois viennent au même endroit. ==L'un apporte, l'autre propose un partage.== [[ʾAvraham]] reçoit du premier, donne le dixième de tout, et ne prend rien du second.
 

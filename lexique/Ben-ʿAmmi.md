@@ -10,9 +10,7 @@
 
 ## Ce que le corpus en fait
 
-C'est la cadette des filles de [[Lot]] qui le nomme, après sa sœur.
-
-Là où l'aînée avait dit ==du père== sans détour, la cadette dit ==fils de mon parent== — c'est ==plus voilé==, et le corpus laisse la nuance sans la commenter.
+C'est la cadette des filles de [[Lot]] qui le nomme, après sa sœur. Là où l'aînée avait dit ==du père== sans détour, la cadette dit ==fils de mon parent== — c'est ==plus voilé==, et le corpus laisse la nuance sans la commenter.
 
 On peut relever ce qu'il y a de cohérent là-dedans : le **shem** du père, [[Lot]], vient de *lut*, ==s'envelopper, voiler==. La ==dernière scène== de son récit produit un nom qui ==enveloppe ce qu'il dit==.
 

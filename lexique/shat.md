@@ -103,9 +103,7 @@ le même verbe sur le même objet, et il se tait.
 ## La main qu'on couche sur une tête
 
 Trois des huit emplois de la *Genèse* font la même chose, et c'est un geste,
-non un déplacement.
-
-Un vieillard dont les yeux ne voient presque plus tend les bras vers ses deux
+non un déplacement. Un vieillard dont les yeux ne voient presque plus tend les bras vers ses deux
 petits-fils et ==couche== sa droite sur la tête du cadet — *wa-yashet*
 (וַיָּשֶׁת) —, les mains croisées. Le père des enfants voit le geste et
 veut redresser la main ; il n'y arrive pas. La main posée a ==déjà institué==
@@ -123,9 +121,7 @@ semences — ==le même acte, à l'échelle d'un corps==.
 ## Ce sur quoi cette fiche repose
 
 Les deux emplois écrits du corpus : le verdict de *Bereshit* 3 et la naissance
-de [[Shet]] en *Bereshit* 4, tous deux verrouillés.
-
-Les six autres emplois de la *Genèse* sont lus dans le témoin hébreu et
+de [[Shet]] en *Bereshit* 4, tous deux verrouillés. Les six autres emplois de la *Genèse* sont lus dans le témoin hébreu et
 n'appartiennent encore à aucune **parashah** de l'ONT. Cette fiche sera reprise
 quand elles seront écrites.
 

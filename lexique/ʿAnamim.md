@@ -10,9 +10,7 @@
 
 ## Ce que le corpus en fait
 
-Le **shem** est ==peu attesté hors de cette liste==, et l'ONT ne lui fabriquera pas d'histoire.
-
-Ce qu'il fait ici est de ==maintenir l'exhaustivité de la cartographie== des peuples issus de [[Mitsrayim]]. La table ne garde pas seulement ce qui servira plus tard : elle nomme tout ce qu'elle connaît.
+Le **shem** est ==peu attesté hors de cette liste==, et l'ONT ne lui fabriquera pas d'histoire. Ce qu'il fait ici est de ==maintenir l'exhaustivité de la cartographie== des peuples issus de [[Mitsrayim]]. La table ne garde pas seulement ce qui servira plus tard : elle nomme tout ce qu'elle connaît.
 
 Dans un corpus où nommer c'est faire entrer dans l'ordre, ==être nommé une fois suffit à exister==.
 

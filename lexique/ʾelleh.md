@@ -29,9 +29,7 @@ Et le premier de tous ne porte sur personne : *ʾelleh toledot ha-shamayim we-ha
 
 ## Au pluriel, l'hébreu cesse de distinguer les genres
 
-Au singulier, la langue a deux démonstratifs : *zeh* pour le masculin, *zoʾt* pour le féminin.
-
-Au pluriel, ==elle n'en a plus qu'un==. *ʾelleh* sert pour les deux, et le témoin le classe comme ==sans genre==. Une chose que le français, qui garde « ceux-ci » et « celles-ci », rend plus divisée qu'elle n'est.
+Au singulier, la langue a deux démonstratifs : *zeh* pour le masculin, *zoʾt* pour le féminin. Au pluriel, ==elle n'en a plus qu'un==. *ʾelleh* sert pour les deux, et le témoin le classe comme ==sans genre==. Une chose que le français, qui garde « ceux-ci » et « celles-ci », rend plus divisée qu'elle n'est.
 
 ## Une exception, et c'est la plus intéressante
 

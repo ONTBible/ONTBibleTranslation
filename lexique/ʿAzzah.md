@@ -10,9 +10,7 @@
 
 ## Ce que le corpus en fait
 
-C'est ==un carrefour==, et cette position lui vaut d'être dans toutes les histoires de la région.
-
-Elle marque ici la frontière du territoire kenaʿani vers le midi-occident. Plus tard, elle sera l'une des villes des [[Pelishtim]] — et c'est là que Shimshon finira, aveugle, entre les colonnes.
+C'est ==un carrefour==, et cette position lui vaut d'être dans toutes les histoires de la région. Elle marque ici la frontière du territoire kenaʿani vers le midi-occident. Plus tard, elle sera l'une des villes des [[Pelishtim]] — et c'est là que Shimshon finira, aveugle, entre les colonnes.
 
 Le corpus la nomme d'abord comme ==un repère de carte==. Ce qu'elle deviendra est ailleurs.
 

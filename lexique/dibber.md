@@ -4,6 +4,8 @@
 
 *dib-BER* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
+## Ce que le mot dit
+
 Deux verbes pour parler, et le corpus ne les emploie jamais l'un pour l'autre.
 
 **ʾamar** est la parole qui institue : *que la lumière soit*. Elle n'a pas besoin de destinataire — elle pose ce qu'elle nomme, et l'ONT la rend par ==formuler==.

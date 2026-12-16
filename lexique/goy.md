@@ -10,9 +10,7 @@ générale du §2.12, et le réflexe français la déplace vers l'avant.
 ## Un peuple précis, pas une catégorie
 
 Un **goy** (*goy* / גּוֹי) est ==un peuple précis== : celui-ci, avec sa langue,
-son sol, ses rois. Pas « un païen », pas « un étranger ».
-
-La table du chapitre dix les compte un par un, soixante-dix, rangés par lignée :
+son sol, ses rois. Pas « un païen », pas « un étranger ». La table du chapitre dix les compte un par un, soixante-dix, rangés par lignée :
 les fils de [[Yafet]], ceux de [[Ḥam]], ceux de Shem, chacun ==selon sa langue,
 selon sa famille, dans son territoire==. Ce ne sont ni des tribus flottantes ni
 des catégories d'esprit. Ce sont des peuples avec ==une langue, un sol et une
@@ -35,9 +33,7 @@ Et cette projection rend illisible ce qui suit.
 
 ## Yisraʾel est un goy, et le corpus ne s'en cache pas
 
-La promesse dit à [[ʾAvram]] : « *je ferai de toi un grand **goy*** ».
-
-Ce n'est pas un accident de vocabulaire. ==Être un **goy**, c'est la forme
+La promesse dit à [[ʾAvram]] : « *je ferai de toi un grand **goy*** ». Ce n'est pas un accident de vocabulaire. ==Être un **goy**, c'est la forme
 normale de l'existence collective==, et la promesse porte exactement là-dessus :
 une descendance, une terre, une organisation, un nom qui compte parmi les
 autres.

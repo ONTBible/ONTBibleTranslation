@@ -13589,3 +13589,27 @@ tout cela.
 | `ONTBibleTranslation` | 5 feuilles d'introduction, 10 fiches, §2.7 |
 | `ONTBibleApp` | rendre `##` et `###` nettement distincts (taille, couleur) dans les introductions, les fiches et les ḥuqqot |
 | `ONTBibleWebapp` | la même distinction, là où le site affiche ces pages |
+
+## 17 décembre 2026 — de vrais paragraphes partout où l'on lit
+
+**Ce qui traverse** : l'auteur lit tout dans l'app, avec une vue très basse, et
+la page était faite de lignes isolées — dans les fiches, 41 à 43 % des
+paragraphes ne faisaient qu'une phrase. Décision au sélecteur : « Les
+paragraphes », partout où un lecteur lit.
+
+- **Les paragraphes de sens** : deux paragraphes qui développent la même idée
+  sont réunis, 2 à 5 phrases, 120 mots au plus ; une phrase voulue seule le
+  reste. Seuls les blancs changent : le texte sans blancs est identique,
+  fichier par fichier.
+- **Le corps des fiches a son titre** : 111 fiches enchaînaient le corps sur la
+  prononciation, si bien que « Prononciation » coiffait toute la fiche. Il
+  reçoit `## Ce que le mot dit`.
+- **La ligne du bet** (« Le *v* est un bet sans dagesh… »), collée à la ligne
+  d'avant dans une cinquantaine de fiches, redevient un paragraphe de la
+  prononciation.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | 425 fichiers, la règle au §2.5 ter |
+| `ONTBibleApp` | rien à changer : des paragraphes plus pleins, un `##` de plus par fiche concernée |
+| `ONTBibleWebapp` | rien à changer, même rendu |

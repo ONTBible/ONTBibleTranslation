@@ -47,15 +47,11 @@ Deux lettres, deux racines, deux numéros. La parenté entre voir et conduire es
 
 ## Ce que le grec en a fait
 
-Quand la Septante traduit *1 Shemuel* 9, elle n'écrit pas *prophētēs* : elle écrit ==*blepôn*, « celui qui voit »==. Elle a gardé le regard. Mesuré sur le pont Septante : 6 des 10 appariements du **roʾeh**, assez pour le voir, trop peu pour un pourcentage ferme.
-
-C'est le grec de la *Berit Hadashah* qui n'a plus que *prophētēs* — un seul mot là où l'hébreu en avait trois : le **naviʾ**, le **roʾeh** et le **ḥozeh**.
+Quand la Septante traduit *1 Shemuel* 9, elle n'écrit pas *prophētēs* : elle écrit ==*blepôn*, « celui qui voit »==. Elle a gardé le regard. Mesuré sur le pont Septante : 6 des 10 appariements du **roʾeh**, assez pour le voir, trop peu pour un pourcentage ferme. C'est le grec de la *Berit Hadashah* qui n'a plus que *prophētēs* — un seul mot là où l'hébreu en avait trois : le **naviʾ**, le **roʾeh** et le **ḥozeh**.
 
 ## Ce que cette fiche a dit de faux
 
-Jusqu'au 16 décembre 2026, elle s'appelait *roʿeh* — avec l'ayin du berger — et affirmait que *voir* et *paître* ==s'écrivent avec les mêmes lettres==. Elle citait pourtant les deux verbes en hébreu, et ==on y voyait l'alef et l'ayin== côte à côte.
-
-La phrase venait d'une réponse transcrite, non des notes de l'auteur, qui séparaient déjà le berger du voyant. Et la passe des demi-anneaux du 8 septembre 2026 avait donné au voyant l'ayin du berger. ==Un relevé qui cite son propre contre-exemple sans le lire.==
+Jusqu'au 16 décembre 2026, elle s'appelait *roʿeh* — avec l'ayin du berger — et affirmait que *voir* et *paître* ==s'écrivent avec les mêmes lettres==. Elle citait pourtant les deux verbes en hébreu, et ==on y voyait l'alef et l'ayin== côte à côte. La phrase venait d'une réponse transcrite, non des notes de l'auteur, qui séparaient déjà le berger du voyant. Et la passe des demi-anneaux du 8 septembre 2026 avait donné au voyant l'ayin du berger. ==Un relevé qui cite son propre contre-exemple sans le lire.==
 
 ## Formes
 

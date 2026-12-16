@@ -38,15 +38,11 @@ Ce n'est pas une règle de politesse grammaticale, c'est une information sur la 
 
 Accroche-lui un suffixe et il cesse d'être muet. *ʾoto* — « lui », en tant qu'objet. *ʾotam* — « eux ». *ʾetkhem* — « vous ».
 
-Là, il devient un mot qu'on lit et qu'on dit, et il porte à lui seul ce que le français étale en deux mots. Le corpus l'emploie ainsi ==plus de seize cents fois==.
-
-Et c'est aussi là que le second *ʾet* se sépare enfin de lui — voir ci-dessous.
+Là, il devient un mot qu'on lit et qu'on dit, et il porte à lui seul ce que le français étale en deux mots. Le corpus l'emploie ainsi ==plus de seize cents fois==. Et c'est aussi là que le second *ʾet* se sépare enfin de lui — voir ci-dessous.
 
 ## L'autre ʾet, et pourquoi il faut le savoir
 
-Un second mot s'écrit אֵת, ==avec les mêmes lettres, les mêmes voyelles, et les mêmes déplacements de voyelle==. Il veut dire « avec ». Sa fiche est *ʾet, « avec »*.
-
-Rien dans l'écriture ne les sépare. ==Un seul verset porte les deux==, à trois mots d'écart, et c'est celui de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] :
+Un second mot s'écrit אֵת, ==avec les mêmes lettres, les mêmes voyelles, et les mêmes déplacements de voyelle==. Il veut dire « avec ». Sa fiche est *ʾet, « avec »*. Rien dans l'écriture ne les sépare. ==Un seul verset porte les deux==, à trois mots d'écart, et c'est celui de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] :
 
 > « *wa-yithallekh Ḥanokh ==ʾet==-ha-ʾElohim ... ʾaḥarei holido ==ʾet== Metoushelaḥ* »
 

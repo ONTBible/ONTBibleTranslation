@@ -24,9 +24,7 @@ Un **shem** bâti là-dessus dit donc de son porteur qu'il est ==un commencement
 
 Regardez où le texte le pose.
 
-Son père vient d'être chassé de la face de **YHWH**. Le sol lui refuse sa force, il est (*naʿ wa-nad* / נָע וָנָד), mouvant et errant, et il s'établit — le mot est déjà un paradoxe — au pays de [[Nod]], l'errance faite pays.
-
-Et là, cet homme sans prise ==bâtit une ville==. La première du monde. Puis il lui donne le **shem** de son fils (*Ḥanokh* / חֲנוֹךְ) : ==Inauguration==.
+Son père vient d'être chassé de la face de **YHWH**. Le sol lui refuse sa force, il est (*naʿ wa-nad* / נָע וָנָד), mouvant et errant, et il s'établit — le mot est déjà un paradoxe — au pays de [[Nod]], l'errance faite pays. Et là, cet homme sans prise ==bâtit une ville==. La première du monde. Puis il lui donne le **shem** de son fils (*Ḥanokh* / חֲנוֹךְ) : ==Inauguration==.
 
 Ce que fait [[Qayin]] est plus fort qu'une consolation. Il ne peut plus tenir la terre, alors il pose ==ce qui ne bouge pas== et l'appelle du nom de la mise en service. Le banni fonde, et il nomme sa fondation d'après un enfant. La ville portera le nom du fils, et le fils portera le sens de la ville, sans qu'on puisse dire lequel a nommé l'autre.
 
@@ -34,9 +32,7 @@ Le texte ne juge pas ce geste. Il le rapporte, et passe à la génération suiva
 
 ## Ce que le corpus ne dit pas de lui
 
-Presque tout. Il engendre [[ʿIrad]], et la généalogie continue.
-
-Aucune parole ne lui est prêtée, aucun acte, aucune fin. Il est ==un nom et une ville==, et c'est la règle de l'ONT de ne pas combler ce que le texte laisse vide.
+Presque tout. Il engendre [[ʿIrad]], et la généalogie continue. Aucune parole ne lui est prêtée, aucun acte, aucune fin. Il est ==un nom et une ville==, et c'est la règle de l'ONT de ne pas combler ce que le texte laisse vide.
 
 Ce qu'on peut dire sans inventer : il est le premier être humain dont le **shem** serve à nommer un lieu. Après lui, la lignée donnera au monde la tente, la musique et le fer — et finira sur un chant de vengeance.
 

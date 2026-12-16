@@ -10,9 +10,7 @@ Rien ici ne demande un geste que le français ne fasse pas. Le *g* est ==toujour
 
 ## La scène
 
-C'est le printemps, et le troupeau porte sur le dos ce qu'il a fabriqué tout l'hiver.
-
-L'homme prend une brebis, la renverse, la cale entre ses genoux. Les lames se ferment au ras de la peau et remontent. La toison vient ==d'une seule pièce==, épaisse, grasse de suint, encore tiède. Il la pose de côté.
+C'est le printemps, et le troupeau porte sur le dos ce qu'il a fabriqué tout l'hiver. L'homme prend une brebis, la renverse, la cale entre ses genoux. Les lames se ferment au ras de la peau et remontent. La toison vient ==d'une seule pièce==, épaisse, grasse de suint, encore tiède. Il la pose de côté.
 
 Puis il lâche la bête.
 

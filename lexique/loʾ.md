@@ -13,9 +13,7 @@ Deux sons pour trois lettres écrites.
 ## Ce que le mot fait, et rien de plus
 
 *Loʾ* nie ==un fait==. Il dit : cela n'est pas, cela n'a pas eu lieu, cela
-n'aura pas lieu.
-
-C'est tout, et il n'y a pas lieu d'en tirer davantage. Ce qui mérite d'être su
+n'aura pas lieu. C'est tout, et il n'y a pas lieu d'en tirer davantage. Ce qui mérite d'être su
 n'est pas dans ce mot-ci — c'est dans ==le voisin que le français confond avec
 lui==.
 
@@ -49,9 +47,7 @@ constat sur la peur : c'est une demande adressée à un homme effrayé.
 Il est simple, et il est dans le corpus.
 
 ==*ʾal* reçoit la particule *naʾ*. *Loʾ* jamais.== Dans le corpus écrit : six
-*ʾal naʾ*, ==zéro *loʾ naʾ*==.
-
-La raison se voit d'elle-même. *Naʾ* engage celui qui parle dans ce qu'il
+*ʾal naʾ*, ==zéro *loʾ naʾ*==. La raison se voit d'elle-même. *Naʾ* engage celui qui parle dans ce qu'il
 demande (voir sa fiche). ==On peut presser une demande ; on ne presse pas un
 fait.== La langue tient cette frontière sans jamais avoir eu à l'écrire.
 
@@ -59,16 +55,12 @@ fait.== La langue tient cette frontière sans jamais avoir eu à l'écrire.
 
 *Bereshit* 2 pose l'interdit avec la construction que le §4.16 décrit :
 *mot tamut* — « mourir, tu mourras ». L'infinitif nu devant le verbe conjugué,
-et la certitude qui en résulte.
-
-*Bereshit* 3, le *naḥash* répond :
+et la certitude qui en résulte. *Bereshit* 3, le *naḥash* répond :
 
 > « *loʾ mot temutun* »
 
 Regardez ce qu'il fait. Il ne conteste pas le contenu, il ==reprend la
-forme== — le même doublement, la même machine — et il pose *loʾ* devant.
-
-C'est une contre-parole ==de puissance formelle égale==. Ce qui portait
+forme== — le même doublement, la même machine — et il pose *loʾ* devant. C'est une contre-parole ==de puissance formelle égale==. Ce qui portait
 l'irréversibilité de la mort porte désormais celle de la survie. Et le mot qui
 fait tout le travail est celui-ci, en tête, ==seul et bref==.
 
@@ -77,13 +69,9 @@ effacerait l'affrontement.
 
 ## Kol et loʾ : la façon de dire « aucun »
 
-L'hébreu n'a pas de mot pour « aucun ». Il nie *kol*, la totalité.
-
-*Bereshit* 8 : « *we-loʾ yikkaret kol basar ʿod* » — « *et ne sera pas retranchée la
+L'hébreu n'a pas de mot pour « aucun ». Il nie *kol*, la totalité. *Bereshit* 8 : « *we-loʾ yikkaret kol basar ʿod* » — « *et ne sera pas retranchée la
 totalité de la chair encore* ». Le français écrit « aucune chair ne sera plus
-retranchée », et il ==déplace la négation== du bloc vers les individus.
-
-Voir la fiche de *kol*.
+retranchée », et il ==déplace la négation== du bloc vers les individus. Voir la fiche de *kol*.
 
 ## Un homographe — que l'ONT a cessé d'avoir
 
@@ -103,9 +91,7 @@ du 9 septembre 2026 (§2.9) : l'alef se marque ==partout, finale comprise==.
 
 ==Le demi-anneau fait tout le travail.== Il ne note pas un son — l'alef finale
 est quiescente, elle ne s'entend pas — mais il note ==une lettre==, et cette
-lettre-là sépare deux mots que rien d'autre ne séparait.
-
-C'est l'argument même de la décision, vérifié sur un cas : *on ne prend pas la
+lettre-là sépare deux mots que rien d'autre ne séparait. C'est l'argument même de la décision, vérifié sur un cas : *on ne prend pas la
 moitié d'un système*. Une convention qui n'aurait noté que ce qui s'entend
 aurait laissé les deux mots se confondre.
 

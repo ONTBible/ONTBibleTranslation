@@ -18,9 +18,7 @@ Maintenant regarde ce que les scribes ont fait de ce verset-là, et d'aucun autr
 
 ## Ce que le mot dit
 
-**Nistar** (*nistar* / נִסְתָּר) est le ==niphal== de la racine ס־ת־ר (*satar*) — la même que **seter**, le couvert.
-
-Le niphal est la voix moyenne de l'hébreu (§3.4) : ni tout à fait passive, ni tout à fait réfléchie. Et c'est là que tout se joue.
+**Nistar** (*nistar* / נִסְתָּר) est le ==niphal== de la racine ס־ת־ר (*satar*) — la même que **seter**, le couvert. Le niphal est la voix moyenne de l'hébreu (§3.4) : ni tout à fait passive, ni tout à fait réfléchie. Et c'est là que tout se joue.
 
 Un passif français appelle ==quelqu'un qui agit==. Dire d'une chose qu'elle est « cachée », c'est demander aussitôt : cachée par qui, et pourquoi nous la soustrait-on ? ==Le niphal n'appelle personne.== Il dit que la chose ==se dérobe d'elle-même==, sans que nul ne l'ait ôtée du champ.
 
@@ -30,9 +28,7 @@ Le témoin le montre ailleurs avec la même forme, et le cas est décisif parce 
 
 Le corpus hébreu emploie cette racine ==quatre-vingt-une fois==, et jamais au hasard des formes. Quarante-quatre fois au ==hiphil== — faire se dérober, soustraire une chose au regard. Trente fois au ==niphal== — se dérober. Cinq fois au ==hitpael==, se tenir à couvert. Une fois au piel, une au pual.
 
-Et ==zéro fois au qal==. La forme simple — celle qui dirait platement « cacher », un sujet et un objet — n'existe nulle part dans le corpus hébreu. Cette racine ne connaît que des modes où ==le sujet et l'objet ne sont pas ceux qu'on croit== : ou bien on fait en sorte que la chose se dérobe, ou bien elle se dérobe seule.
-
-C'est un fait de langue, et il décide de la traduction : ==il n'y a pas de verbe « cacher » derrière **nistar**==.
+Et ==zéro fois au qal==. La forme simple — celle qui dirait platement « cacher », un sujet et un objet — n'existe nulle part dans le corpus hébreu. Cette racine ne connaît que des modes où ==le sujet et l'objet ne sont pas ceux qu'on croit== : ou bien on fait en sorte que la chose se dérobe, ou bien elle se dérobe seule. C'est un fait de langue, et il décide de la traduction : ==il n'y a pas de verbe « cacher » derrière **nistar**==.
 
 Le grec l'a d'ailleurs entendu ainsi, et c'est la seule fois où il faut le créditer. Sur quarante-quatre rendus de cette racine, la solution majoritaire — près de six sur dix — n'est pas le verbe « cacher » mais *apostrephô*, ==se détourner==. C'est l'idiome du visage qui se retire, non celui de la main qui dissimule. Le verbe « cacher » n'arrive qu'en second, à un quart.
 
@@ -46,9 +42,7 @@ Le grec l'a d'ailleurs entendu ainsi, et c'est la seule fois où il faut le cré
 
 ## Ce que cela change pour le quatrième mode
 
-Les **Nistarot** sont l'un des quatre modes de la Kenesset (§1) — celui de la traversée architecturale : le conseil divin, les hiérarchies célestes, les puissances derrière les empires.
-
-On croirait donc que ce mode ==lève== le voile, et que son nom désigne ce qui a cessé d'être voilé. ==C'est l'inverse.==
+Les **Nistarot** sont l'un des quatre modes de la Kenesset (§1) — celui de la traversée architecturale : le conseil divin, les hiérarchies célestes, les puissances derrière les empires. On croirait donc que ce mode ==lève== le voile, et que son nom désigne ce qui a cessé d'être voilé. ==C'est l'inverse.==
 
 Le verset ne dit pas que le voilé le restera. Il dit ==à qui il appartient==, et cela ==reste vrai après qu'on l'a vu==. Un **ḥozeh** traverse et revient : ce qu'il a vu ne lui est pas ==remis==. Il en garde la charge, non la propriété — et c'est pourquoi le corpus montre les siens sans force, alités, incapables de rendre compte de ce qui vient de passer devant eux.
 
@@ -66,9 +60,7 @@ Un chant, deux emplois : ce qui échappe au regard d'un homme sur lui-même, et 
 
 ## Ce sur quoi cette fiche repose
 
-Les quatre-vingt-une occurrences de la racine dans le témoin hébreu, dont trois seulement donnent le participe substantivé qui fait ce mot : *Deutéronome* 29:28 (29:29), *Deutéronome* 7:20 et *Psaumes* 19:13.
-
-Aucun livre du mode des **Nistarot** n'est encore écrit dans l'ONT. La fiche devra être reprise quand ils le seront — le mot ne changera pas, mais ce que le corpus en montre, oui.
+Les quatre-vingt-une occurrences de la racine dans le témoin hébreu, dont trois seulement donnent le participe substantivé qui fait ce mot : *Deutéronome* 29:28 (29:29), *Deutéronome* 7:20 et *Psaumes* 19:13. Aucun livre du mode des **Nistarot** n'est encore écrit dans l'ONT. La fiche devra être reprise quand ils le seront — le mot ne changera pas, mais ce que le corpus en montre, oui.
 
 ## Formes
 

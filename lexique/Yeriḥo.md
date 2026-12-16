@@ -33,17 +33,13 @@ Une ville n'est donc pas ici un choix, c'est ==une conséquence==. Il y a de l'e
 
 ## La première porte du pays
 
-La seconde chose tient à la première, et c'est elle qui fera de ce **shem** un enjeu.
-
-Le [[Yarden]] se traverse — pas partout, à des gués. Et le gué qui compte débouche là. Qui vient de l'orient — du désert, de [[Moʾav]], de tout ce qui est au-delà du fleuve — passe par Yeriḥo ou ne passe pas.
+La seconde chose tient à la première, et c'est elle qui fera de ce **shem** un enjeu. Le [[Yarden]] se traverse — pas partout, à des gués. Et le gué qui compte débouche là. Qui vient de l'orient — du désert, de [[Moʾav]], de tout ce qui est au-delà du fleuve — passe par Yeriḥo ou ne passe pas.
 
 Elle est donc ==la première ville du pays== au sens strict : la première qu'on rencontre en entrant, et la porte qu'il faut ouvrir avant toutes les autres. Une ville de plaine, basse, gardée par des murs, assise sur son eau.
 
 ## Ce que le corpus en fait
 
-Le corpus ne la nomme encore ==qu'une fois==, et de biais : dans une glose sur [[ʿAi]], ==pour dater==. ʿAi sera réduite en monceau ==après Yeriḥo==.
-
-Ce « après » porte tout. Yeriḥo est prise la première, et ce qui y est pris n'est pas mis à profit : la ville d'entrée ==revient entière== à **YHWH**, comme les prémices d'une moisson reviennent avant que la moisson soit à qui la coupe. Puis quelqu'un en garde une part — et c'est devant ʿAi, la ville suivante, petite et sans importance, que l'affaire se paie.
+Le corpus ne la nomme encore ==qu'une fois==, et de biais : dans une glose sur [[ʿAi]], ==pour dater==. ʿAi sera réduite en monceau ==après Yeriḥo==. Ce « après » porte tout. Yeriḥo est prise la première, et ce qui y est pris n'est pas mis à profit : la ville d'entrée ==revient entière== à **YHWH**, comme les prémices d'une moisson reviennent avant que la moisson soit à qui la coupe. Puis quelqu'un en garde une part — et c'est devant ʿAi, la ville suivante, petite et sans importance, que l'affaire se paie.
 
 L'ordre des deux villes est donc un **mishpat** avant d'être une chronologie. La première porte dit ==à qui appartient ce qu'il y a derrière== ; celui qui en retient quelque chose n'a pas volé un objet, ==il a contredit une réponse déjà donnée==.
 

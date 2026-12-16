@@ -10,9 +10,7 @@ Le *h* final ==ne se prononce pas==. C'est une lettre-support, qui porte la voye
 
 ## Ce qui tombe
 
-Regarde l'homme du Jardin. Il est debout, entier, et il vient de nommer toutes les bêtes sans trouver personne qui lui fasse face. Puis quelque chose ==lui tombe dessus==, et pendant qu'il n'est plus là, ==on lui retire une côte et l'on édifie l'**ʾishshah**==.
-
-Il ne dort pas d'avoir sommeil. Il ne s'est pas couché. ==Une chose est tombée sur lui==, et l'acte qui va décider de toute sa vie a lieu ==pendant qu'il ne peut pas intervenir==.
+Regarde l'homme du Jardin. Il est debout, entier, et il vient de nommer toutes les bêtes sans trouver personne qui lui fasse face. Puis quelque chose ==lui tombe dessus==, et pendant qu'il n'est plus là, ==on lui retire une côte et l'on édifie l'**ʾishshah**==. Il ne dort pas d'avoir sommeil. Il ne s'est pas couché. ==Une chose est tombée sur lui==, et l'acte qui va décider de toute sa vie a lieu ==pendant qu'il ne peut pas intervenir==.
 
 C'est cela, une **tardemah**.
 
@@ -37,9 +35,7 @@ C'est ce que « sommeil profond » rate entièrement. Un sommeil profond est un 
 
 Regarde ce que les deux premiers emplois ont en commun, parce que c'est là que le mot pèse le plus lourd.
 
-Dans l'un, l'**ʾishshah** est édifiée ==pendant qu'il dort== : il ne la voit pas venir, il la reçoit finie.
-
-Dans l'autre, la **Berit** des morceaux se passe ==sans celui qu'elle engage==. ʾAvram a découpé les bêtes, il a chassé les rapaces toute la journée — et au moment où l'engagement se prend, ==il n'est plus là==. Il ne marche pas entre les moitiés. ==Il regarde après coup.==
+Dans l'un, l'**ʾishshah** est édifiée ==pendant qu'il dort== : il ne la voit pas venir, il la reçoit finie. Dans l'autre, la **Berit** des morceaux se passe ==sans celui qu'elle engage==. ʾAvram a découpé les bêtes, il a chassé les rapaces toute la journée — et au moment où l'engagement se prend, ==il n'est plus là==. Il ne marche pas entre les moitiés. ==Il regarde après coup.==
 
 Le point commun n'est pas le sommeil. C'est que ==l'acte constitutif a lieu hors de portée de celui qu'il constitue==.
 
@@ -53,9 +49,7 @@ Le mot ne dit donc pas ==une bonne chose==. Il dit ==une chose subie==, et le r�
 
 ## Ce n'est pas *radam*, et le témoin les sépare
 
-Le verbe de la même racine, *radam* (רָדַם), a ==ses sept emplois à lui== — et aucun ne recoupe les sept de la **tardemah** : *Shoftim* 4:21, *Yonah* 1:5 et 1:6, *Tehilim* 76:7, *Mishlei* 10:5, *Daniel* 8:18 et 10:9.
-
-C'est *Daniel* 8:18 que l'on cite souvent comme une **tardemah** — Daniel tombe étourdi devant celui qui lui parle. ==Le nom n'y est pas== : c'est le verbe, et le témoin ne les confond jamais.
+Le verbe de la même racine, *radam* (רָדַם), a ==ses sept emplois à lui== — et aucun ne recoupe les sept de la **tardemah** : *Shoftim* 4:21, *Yonah* 1:5 et 1:6, *Tehilim* 76:7, *Mishlei* 10:5, *Daniel* 8:18 et 10:9. C'est *Daniel* 8:18 que l'on cite souvent comme une **tardemah** — Daniel tombe étourdi devant celui qui lui parle. ==Le nom n'y est pas== : c'est le verbe, et le témoin ne les confond jamais.
 
 ## Formes
 

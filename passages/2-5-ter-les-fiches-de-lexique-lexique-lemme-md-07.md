@@ -1,6 +1,11 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 7. Empreinte de la section : `ecc553f72679f210`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 7. Empreinte de la section : `32e61c68e4558ded`. Régénérer : `python3 knowledge/decouper.py`.*
+
+**Le critère : la fiche doit agir dans les six ruachim.** Ce n'est ni
+l'exactitude ni la densité qui font une fiche — c'est qu'elle opère selon les
+six capacités de *Ésaïe* 11:2-3, qui sont aussi bien la règle d'écriture que
+l'objet du corpus.
 
 | | ce que la fiche doit faire |
 |---|---|

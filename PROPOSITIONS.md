@@ -1080,3 +1080,18 @@ la section précédente. Règle au §2.7. Closes #250.
 
 **Ce que ça engage.** Aucun mot ne change, hors la note de prononciation, qui
 écrivait encore le het en *ch*. L'app rend `##` et `###` distincts.
+
+## #253 · De vrais paragraphes, et un titre au corps de chaque fiche
+
+    ouverte le   17 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** L'auteur, au sélecteur : « Les paragraphes », partout où un
+lecteur lit. Les paragraphes qui développaient la même idée sont réunis, sans
+changer un mot ; le corps des fiches qui suivait la prononciation sans titre
+reçoit le sien ; la ligne du bet collée à la ligne d'avant est décollée. Règle
+au §2.5 ter. Closes #252.
+
+**Ce que ça engage.** 425 fichiers, presque tous des fiches. Les apps affichent
+des paragraphes plus pleins et un titre au corps des fiches.

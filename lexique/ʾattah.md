@@ -18,9 +18,7 @@ l'accent : on ne dit ni *ATA-h* ni *A-ta*.
 Voici ce qu'il faut savoir avant d'ouvrir un verset.
 
 En hébreu, ==le verbe porte déjà la personne==. *Tishmor* veut dire « tu
-garderas » — le `t` initial le dit, et il n'y a rien à ajouter.
-
-Donc, chaque fois que *ʾattah* paraît devant un verbe conjugué, ==il est
+garderas » — le `t` initial le dit, et il n'y a rien à ajouter. Donc, chaque fois que *ʾattah* paraît devant un verbe conjugué, ==il est
 grammaticalement inutile==. Il n'apporte aucune information que la forme verbale
 ne portait pas.
 
@@ -77,8 +75,7 @@ L'hébreu n'a pas de verbe « être » au présent. Dans une phrase sans verbe,
     ki ʿeirom ʾattah         car nu, toi
 
 Ces trois phrases sont dans *Bereshit* 3 et *Bereshit* 4. Ce sont ==les trois
-énoncés qui réorganisent l'existence== du *naḥash*, de **l'Être façonné du
-sol** et de [[Qayin]] — et aucun des trois n'a de verbe. Deux mots, posés l'un
+énoncés qui réorganisent l'existence== du *naḥash*, de l'**ʾAdam** et de [[Qayin]] — et aucun des trois n'a de verbe. Deux mots, posés l'un
 contre l'autre. Voir la fiche de *huʾ*, qui fait la même chose à la troisième
 personne.
 
@@ -108,9 +105,7 @@ trouvera pas.
 Le témoin range ==sous des entrées distinctes== le féminin *ʾatt* (אַתְּ) et le
 pluriel *ʾattem* (אַתֶּם). Le corpus écrit emploie les deux — « *ʾishshah yefat
 marʾeh ʾatt* », « *une **ʾishshah** belle de vue, toi* », dit [[ʾAvram]] à [[Sarai]] à
-l'entrée de [[Mitsrayim]], et c'est exactement la même construction sans verbe.
-
-Ce sont des ==mots voisins, pas des formes de celui-ci==, et ils mèneront à
+l'entrée de [[Mitsrayim]], et c'est exactement la même construction sans verbe. Ce sont des ==mots voisins, pas des formes de celui-ci==, et ils mèneront à
 leurs propres fiches.
 
 ## Une nuance de graphie

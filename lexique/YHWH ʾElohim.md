@@ -10,23 +10,17 @@ Pour *Elohim* : *é-lo-HIM*, trois syllabes, accent sur la dernière. Le *h* est
 
 ## Deux noms qu'on ne trouve pas ensemble
 
-(*YHWH ʾElohim* / יְהוָה אֱלֹהִים) — vingt fois de suite en *Bereshit* 2 et 3, puis presque plus jamais dans toute la Torah.
-
-Il faut sentir l'étrangeté avant d'en chercher la raison. Le corpus vient de passer un récit entier — *Bereshit* 1 — à dire **ʾElohim**, et seulement **ʾElohim** : trente-cinq fois, sans une exception. Puis, au verset 4, ==les deux noms se collent==, et ils ne se décolleront plus jusqu'à la sortie du Jardin.
+(*YHWH ʾElohim* / יְהוָה אֱלֹהִים) — vingt fois de suite en *Bereshit* 2 et 3, puis presque plus jamais dans toute la Torah. Il faut sentir l'étrangeté avant d'en chercher la raison. Le corpus vient de passer un récit entier — *Bereshit* 1 — à dire **ʾElohim**, et seulement **ʾElohim** : trente-cinq fois, sans une exception. Puis, au verset 4, ==les deux noms se collent==, et ils ne se décolleront plus jusqu'à la sortie du Jardin.
 
 ## Ce que chacun apporte
 
-Tenez-vous devant le récit qui précède.
-
-**ʾElohim** est celui qui ==ordonne le cosmos==. Il sépare, il nomme, il assigne. Il ne s'adresse à personne : il formule, et la chose advient. C'est le nom d'une fonction souveraine, et il ne suppose ==aucun vis-à-vis==.
+Tenez-vous devant le récit qui précède. **ʾElohim** est celui qui ==ordonne le cosmos==. Il sépare, il nomme, il assigne. Il ne s'adresse à personne : il formule, et la chose advient. C'est le nom d'une fonction souveraine, et il ne suppose ==aucun vis-à-vis==.
 
 **YHWH**, lui, est ==un nom propre==. On ne l'a pas encore reçu — il ne sera expliqué qu'à [[Mosheh]] devant le buisson, et le §7 de l'ONT réserve cette explication à son lieu. Mais on peut déjà voir ce qu'il fait dans une phrase : c'est le nom par lequel ==quelqu'un peut être appelé==.
 
 ## Ce que la juxtaposition produit
 
-Regardez ce qui change entre les deux récits, sans rien ajouter au texte.
-
-En *Bereshit* 1, **ʾElohim** parle et cela est. En *Bereshit* 2, **YHWH ʾElohim** ==façonne de la poussière avec ses mains==, ==souffle dans des narines==, ==plante un jardin==, ==fait passer les bêtes devant l'homme pour voir comment il les appellera==, ==marche dans le jardin à la brise du jour==, ==coud des tuniques de peau==.
+Regardez ce qui change entre les deux récits, sans rien ajouter au texte. En *Bereshit* 1, **ʾElohim** parle et cela est. En *Bereshit* 2, **YHWH ʾElohim** ==façonne de la poussière avec ses mains==, ==souffle dans des narines==, ==plante un jardin==, ==fait passer les bêtes devant l'homme pour voir comment il les appellera==, ==marche dans le jardin à la brise du jour==, ==coud des tuniques de peau==.
 
 Ce n'est pas un autre dieu. C'est ==le même, à portée de voix==.
 

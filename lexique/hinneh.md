@@ -45,18 +45,12 @@ de livre, qui introduit et n'indique rien. *Hinneh* n'introduit pas : il
 Le mot a deux offices, et le premier est le plus beau.
 
 Précédé du *waw*, il vient ==après un verbe de vision== et fait basculer le
-récit ==dans les yeux de celui qui voit==.
-
-Regardez la mécanique dans quatre scènes du corpus.
+récit ==dans les yeux de celui qui voit==. Regardez la mécanique dans quatre scènes du corpus.
 
 [[Noaḥ]] ôte le couvercle de l'arche (*tevah*), *wa-yarʾ we-hinneh* — il examine, et
 voilà, la face du sol est sèche. Quelques versets plus tôt, la colombe revient
-au soir, *we-hinneh* — et voilà, une feuille d'olivier arrachée dans son bec.
-
-[[ʾAvraham]] lève les yeux à l'entrée de la tente, *wa-yarʾ we-hinneh* — et
-voilà, trois **ʾish** debout près de lui.
-
-Et [[ʾAvraham]] encore, au matin, regarde vers [[Sedom]] et [[ʿAmorah]],
+au soir, *we-hinneh* — et voilà, une feuille d'olivier arrachée dans son bec. [[ʾAvraham]] lève les yeux à l'entrée de la tente, *wa-yarʾ we-hinneh* — et
+voilà, trois **ʾish** debout près de lui. Et [[ʾAvraham]] encore, au matin, regarde vers [[Sedom]] et [[ʿAmorah]],
 *wa-yarʾ we-hinneh* — et voilà, la fumée du pays monte comme la fumée d'une
 fournaise.
 
@@ -102,18 +96,14 @@ garantie== : ce que je montre, je le tiens.
 
 ## Hineni — se montrer soi-même
 
-La forme suffixée retourne le doigt vers celui qui parle.
-
-Le français dit « me voici », et ce n'est pas mal — à condition d'entendre que
+La forme suffixée retourne le doigt vers celui qui parle. Le français dit « me voici », et ce n'est pas mal — à condition d'entendre que
 ce n'est ==pas un renseignement de position==. Celui qui dit *hineni* ne dit
 pas où il est. Il se ==met dans la main de l'autre== : disponible, sans
 condition posée d'avance.
 
 Et le corpus fait quelque chose d'inattendu avec cette forme. ==Dans le corpus
 écrit, une seule voix la dit, et c'est celle de **YHWH**== :
-« *wa-ʾani hineni meviʾ ʾet ha-mabbul mayim ʿal ha-ʾaretz* ».
-
-Pesez cela. La forme par laquelle un homme se rendra disponible est ici celle
+« *wa-ʾani hineni meviʾ ʾet ha-mabbul mayim ʿal ha-ʾaretz* ». Pesez cela. La forme par laquelle un homme se rendra disponible est ici celle
 par laquelle **YHWH** ==se désigne lui-même comme l'auteur de ce qui vient==.
 Il ne prédit pas le **mabbul** : il montre du doigt celui qui l'amène, et c'est
 lui.
@@ -125,9 +115,7 @@ dessus.
 
 L'hébreu a ==deux particules de désignation==, et elles se ressemblent :
 *hinneh* (הִנֵּה), celle de cette fiche, et *hen* (הֵן), plus courte. Le
-corpus emploie les deux, et ==le témoin leur donne deux entrées distinctes==.
-
-*Bereshit* 15 les met dans ==le même verset==. [[ʾAvram]] proteste :
+corpus emploie les deux, et ==le témoin leur donne deux entrées distinctes==. *Bereshit* 15 les met dans ==le même verset==. [[ʾAvram]] proteste :
 
 > « hen *— à moi tu n'as pas donné de semence,* we-hinneh *le fils de ma maison
 > m'hérite.* »

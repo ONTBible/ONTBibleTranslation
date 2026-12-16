@@ -16,9 +16,7 @@ Le jour, il marche devant. Il sait où l'herbe sera encore dans trois jours, par
 
 ## Le premier berger du corpus
 
-C'est un frère cadet. ==[[Hevel]] fut **roʿeh** de petit bétail== (*roʿeh tsoʾn* / רֹעֵה צֹאן), et son aîné travaillait l'**ʾadamah** (*Bereshit* 4:2). Le texte nomme deux métiers avant de raconter un meurtre, et c'est le berger qui tombe.
-
-Plus loin, ce sont les **roʿim** d'[[ʾAvram]] et ceux de [[Lot]] qui se disputent les pâturages (*Bereshit* 13:7), et la dispute sépare deux maisons.
+C'est un frère cadet. ==[[Hevel]] fut **roʿeh** de petit bétail== (*roʿeh tsoʾn* / רֹעֵה צֹאן), et son aîné travaillait l'**ʾadamah** (*Bereshit* 4:2). Le texte nomme deux métiers avant de raconter un meurtre, et c'est le berger qui tombe. Plus loin, ce sont les **roʿim** d'[[ʾAvram]] et ceux de [[Lot]] qui se disputent les pâturages (*Bereshit* 13:7), et la dispute sépare deux maisons.
 
 ## Un titre de roi
 

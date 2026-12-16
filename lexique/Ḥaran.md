@@ -12,9 +12,7 @@ La faute la plus coûteuse n'est pas de mal prononcer : c'est ==de confondre ce 
 
 ## Le shem
 
-(*Ḥaran* / חָרָן) — une ville, non une personne.
-
-Elle se tient ==au haut de la Mésopotamie==, sur la route qui remonte l'Euphrate avant de redescendre vers le pays de [[Kenaʿan]]. C'est un carrefour de caravanes : on y arrive du midi, on en repart vers l'occident. ==C'est une étape, pas une destination== — et c'est exactement ce que le récit en fait.
+(*Ḥaran* / חָרָן) — une ville, non une personne. Elle se tient ==au haut de la Mésopotamie==, sur la route qui remonte l'Euphrate avant de redescendre vers le pays de [[Kenaʿan]]. C'est un carrefour de caravanes : on y arrive du midi, on en repart vers l'occident. ==C'est une étape, pas une destination== — et c'est exactement ce que le récit en fait.
 
 Une chose la rattache à ce que la maison quitte, et il faut dire d'où elle vient. Ce n'est pas le texte qui la donne : c'est ==ce que l'on sait du monde de ce temps-là==. [[ʾUr Kasdim]] est un grand centre du culte de Sin, le dieu-lune ; Ḥaran en est l'autre. La maison de [[Teraḥ]] — dont le **shem** se rattache peut-être à *yareaḥ*, la lune — quitte ainsi une ville de la lune et s'arrête dans une autre. ==Le texte ne le remarque pas==, et l'ONT ne le remarque pas à sa place.
 

@@ -17,7 +17,6 @@ faute-là. Le *d* final se prononce.
 
 *ʿOd* (*ʿod* / עוֹד) dit ==que ça continue==. Selon la phrase : encore, toujours,
 de nouveau, en plus.
-
 C'est un petit mot ordinaire, et cette fiche ne lui prêtera pas de mystère.
 ==Le français le rend sans perte== avec « encore ». Ce qu'il faut savoir tient en
 un point, et c'est ce qui arrive quand on le nie.

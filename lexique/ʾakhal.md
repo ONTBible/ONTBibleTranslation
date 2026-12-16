@@ -14,9 +14,7 @@ Ce qui mérite d'être vu est ailleurs : ==dans la façon dont le corpus le dist
 
 ## Vingt et un emplois sur vingt-six, dans le Jardin
 
-Compte-les. Sur les vingt-six emplois de ce verbe dans *Genèse* 1-19, ==vingt et un sont dans les deux seuls chapitres du Jardin== — quatre en *Genèse* 2, dix-sept en *Genèse* 3.
-
-Et regarde ce que ces dix-sept portent. ==Tout ce qui se passe dans le Jardin se dit avec ce verbe, et avec lui seul :==
+Compte-les. Sur les vingt-six emplois de ce verbe dans *Genèse* 1-19, ==vingt et un sont dans les deux seuls chapitres du Jardin== — quatre en *Genèse* 2, dix-sept en *Genèse* 3. Et regarde ce que ces dix-sept portent. ==Tout ce qui se passe dans le Jardin se dit avec ce verbe, et avec lui seul :==
 
     la permission        ʾakhol toʾkhel — manger, tu mangeras
     l'interdit           tu n'en mangeras pas
@@ -27,17 +25,13 @@ Et regarde ce que ces dix-sept portent. ==Tout ce qui se passe dans le Jardin se
     la réponse d'excuse  elle m'en a donné, et j'ai mangé
     la conséquence       tu mangeras la poussière · tu mangeras ton pain
 
-Il n'y a pas d'autre vocabulaire. Pas de mot pour « transgression », pas de mot pour « faute », pas de mot pour « chute ». ==Il y a une bouche, un fruit, et un verbe répété dix-sept fois.==
-
-C'est de l'ordre de ce qu'on voit sans le remarquer, et c'est pourtant ce que le texte a choisi. La rupture n'est pas décrite par une catégorie morale — ==elle est décrite par un geste que tout le monde a fait ce matin==.
+Il n'y a pas d'autre vocabulaire. Pas de mot pour « transgression », pas de mot pour « faute », pas de mot pour « chute ». ==Il y a une bouche, un fruit, et un verbe répété dix-sept fois.== C'est de l'ordre de ce qu'on voit sans le remarquer, et c'est pourtant ce que le texte a choisi. La rupture n'est pas décrite par une catégorie morale — ==elle est décrite par un geste que tout le monde a fait ce matin==.
 
 Et le dernier emploi du Jardin est celui qui est ==empêché== : « *pen yishlaḥ yado we-laqaḥ gam me-ʿets ha-ḥayyim we-ʾakhal we-ḥai le-ʿolam* » (*Genèse* 3:22). Le verbe reste, et c'est la main qui est arrêtée.
 
 ## Puis il disparaît presque
 
-Après *Genèse* 3, le verbe s'éteint : cinq emplois en seize chapitres.
-
-Le premier retour vaut d'être noté. *Genèse* 9:4 — la première chose interdite au monde d'après les eaux est encore ==une manière de manger== : « *ʾakh basar be-nafsho damo loʾ toʾkhelu* ». Le monde recommence, et il recommence avec une règle de table.
+Après *Genèse* 3, le verbe s'éteint : cinq emplois en seize chapitres. Le premier retour vaut d'être noté. *Genèse* 9:4 — la première chose interdite au monde d'après les eaux est encore ==une manière de manger== : « *ʾakh basar be-nafsho damo loʾ toʾkhelu* ». Le monde recommence, et il recommence avec une règle de table.
 
 ## Et il finit par un repas
 

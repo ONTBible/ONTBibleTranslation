@@ -6,6 +6,8 @@
 
 Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
 
+## Ce que le mot dit
+
 Un mur qui penche. Il tient encore, on passe dessous tous les jours, et pourtant il n'est plus d'aplomb. Quelque chose, dans son assise, s'est déplacé. L'hébreu appelle ==**rashaʿ**== (*rashaʿ* / רָשָׁע) l'homme dont l'existence est ainsi — non pas écroulée, ==déviée==.
 
 Il est l'exact envers du **tsaddiq**, et la paire est constitutive : là où le **tsaddiq** tient l'axe, le ==**rashaʿ**== s'en écarte. Ni l'un ni l'autre ne se mesure à un compte de fautes. On mesure ==un alignement==.
