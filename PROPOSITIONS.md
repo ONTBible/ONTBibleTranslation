@@ -716,3 +716,25 @@ minuscules. Le site et l'app voient seulement une casse différente.
   *Gn* 8:1, *benei ha-ʾelohim*.
 - Les 144 Berith montées d'après le contexte sont le choix le plus lourd.
 
+## #205 · Mettre les citations entre guillemets, et finir la graphie du texte nu
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         majuscules-d-intraduisible (#204), puis lambda-corpus
+    état         ouverte — empilée sur #204
+
+**Pourquoi.** L'auteur veut des « » à toute citation, et l'italique dedans :
+le retrait seul ne dit pas qu'on cite (§2.13). La même passe finit la graphie
+que #197 laissait dans le texte nu (883 formes) et dans les têtes de notes (53).
+
+**Ce que ça engage.** Aucune clé ne change. Les +135 occurrences sont des
+intraduisibles mis en gras, donc touchables. Le défaut du `>` émis comme texte
+dans les fiches est chez le pipeline (iOS) : le site le voit en production et
+attend la correction là-bas, sans rien changer chez lui.
+
+**Pour la relire.**
+- 213 italiques longues des fiches attendent une lecture : ce sont presque
+  toutes des versets cités.
+- Une citation translittérée reste italique en entier, avec son gras et ses
+  `==` dedans. Sinon, « l'italique repasse en romain » mettrait tout le verset
+  en romain.
+
