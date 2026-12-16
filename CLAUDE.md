@@ -704,7 +704,23 @@ pour **nefesh** et **neshamah**, « même logique » ; pour **shem**, **kaḇod*
 emploi, jamais par remplacement. Et quand le verset laisse les deux ouverts —
 *Genèse* 8:1, où **ʾElohim** fait passer une **ruaḥ** sur l'**ʾeretz** —, le
 français force un choix que l'hébreu ne fait pas : le §4.11 s'applique, et la
-glose dit que la majuscule a été forcée.
+glose dit que la casse a été forcée.
+
+**Les cas tranchés par l'auteur le 16 décembre 2026**, parmi ceux que la passe
+avait laissés en attente :
+
+- ==*Genèse* 2:7== — *« Majuscule à Gn 2:7 seulement »*. Au moment où **YHWH**
+  **ʾElohim** la donne, c'est son souffle : **Neshamah**. Une fois donnée, c'est
+  celle de l'homme : **neshamah** — à sa mort, dans *Toledot*, dans les fiches.
+  La glose du verset dit que la majuscule est forcée.
+- ==*Genèse* 8:1== — *« Minuscule, écho dans la glose »*. L'hébreu dit *ruaḥ*
+  sans possessif : **ruaḥ**. La glose garde l'écho de *Genèse* 1:2 et dit que la
+  casse est forcée.
+- ==*benei ha-ʾelohim*== (*Genèse* 6:2, 4) — *« Fils d'ʾElohim partout »*, la
+  lecture du vault verrouillé. Le français écrit « fils d'**ʾElohim** » ; la
+  translittération ne change pas.
+- ==La **Berith** d'**ʾElohim**== — *« Garder les 144 »* : les emplois montés
+  d'après le contexte gardent leur majuscule.
 
 **Ce qu'elle remplace.** Trois règles disaient le contraire : la majuscule des
 « intraduisibles majeurs » (**Ruaḥ**, **Nefesh**, **Neshamah**), celle de
@@ -1775,23 +1791,26 @@ hébreu pour pouvoir le lire en hébreu. »*
 
 ==La translittération est le seul accès à la lettre pour qui ne lit pas encore
 l'hébreu.== Un lecteur qui voit `davar` ne peut pas savoir que ce `v` est un
-**ב**, ni qu'il sonnait autrement qu'un `v` français. Cette section le lui dit.
+**ב**. Cette section le lui dit.
 
 **Le bet a deux états, et le point les sépare :**
 
     ב  AVEC dagesh     `b`     [b]    occlusive — les lèvres ferment puis s'ouvrent
-    ב  SANS dagesh     `v`     [β]    fricative BILABIALE — les deux lèvres,
-                                      sans fermer, le souffle passe entre elles
+    ב  SANS dagesh     `v`     [v]    fricative labio-dentale — la lèvre du bas
+                                      contre les dents, le v de « vase »
 
-**Ce n'est pas le `v` français.** Le nôtre est ==labio-dental== : lèvre
-inférieure contre les dents. Celui-ci est ==bilabial== : ==les deux lèvres==,
-comme pour un `b`, mais sans fermer. C'est, très exactement, ==un mélange de
-[b] et de [v]== — les organes du `b`, le frottement du `v`.
+**C'est le `v` français.** Décision de l'auteur du 16 décembre 2026 : *« Vav
+[w], bet [v] »*. La tradition tibérienne, celle dont viennent les points du
+témoin, dit le bet sans dagesh [v], labio-dental (Khan, *The Tiberian
+Pronunciation Tradition of Biblical Hebrew*, vol. I, OBP 2020, CC BY 4.0,
+§I.1.2, p. 150-153 ; KB-0074). ==Ce que le lecteur apprend ici est une lettre,
+non un son== : le `v` qu'il lit est un ב, le même signe que le `b`.
 
-*Réserve due : [β] est la reconstruction de l'hébreu ancien ; l'hébreu moderne
-dit un vrai [v]. ==Le témoin ne porte pas de son== — il porte une lettre et un
-point. Ce que l'ONT rend est la lettre ; le son est donné pour que le lecteur
-puisse l'approcher, non comme une attestation.*
+*Cette section donnait au bet sans dagesh un [β] bilabial, « reconstruction de
+l'hébreu ancien ». Aucune source lue ne le soutient : Khan y voit un trait
+secondaire, tiré d'un seul passage de Hidāyat al-Qāriʾ qu'aucune autre source ne
+confirme. ==Le témoin ne porte pas de son== — il porte une lettre et un point ;
+le son est donné pour que le lecteur l'approche, non comme une attestation.*
 
 **Et l'état est souvent dicté par le mot d'avant, non par le mot lui-même.**
 Mesuré sur `sources/he-wlc/` : ==691 squelettes sur 3240== commençant par ב
@@ -2679,7 +2698,7 @@ décident, et les autres suivent.
 | **ק** qof | `q` | ==la luette== | Un `k` produit ==tout au fond==, contre la luette. Ferme puis relâche là où le `k` français ne va pas. |
 | **ע** ayin | `ʿ` | ==le pharynx, avec la voix== | Le même resserrement que le het, ==mais sonore== : les cordes vibrent. Un son plein, un peu étranglé. Il s'écrit `ʿ` partout, à l'initiale comprise, depuis le 9 septembre 2026. |
 | **א** alef | `ʾ` | ==la glotte== | Le petit arrêt entre deux voyelles quand on dit « ah ! ah ! » en français. Muet en finale et souvent au milieu, ==il s'écrit quand même== `ʾ` (§2.9, réforme du 16 décembre 2026). |
-| **ו** vav | `w` | ==les lèvres arrondies== | Le *w* de *week-end*, jamais celui de *wagon*. Les lèvres s'arrondissent et le souffle passe — c'est une ==semi-voyelle==, proche du *ou*. ==Ne jamais le dire `v`== : ce serait confondre le vav avec le bet. |
+| **ו** vav | `w` | ==les lèvres arrondies== | Le *w* de *week-end*, jamais celui de *wagon*. Les lèvres s'arrondissent et le souffle passe — c'est une ==semi-voyelle==, proche du *ou*. ==Ne jamais le dire `v`== : c'est un choix, celui de la valeur ancienne [w], que les transcriptions grecques (ου) et latines (*u*) attestent. La tradition tibérienne de Palestine le disait [v], comme le bet sans dagesh (Khan, vol. I, §I.1.6 ; KB-0075). Décision de l'auteur du 16 décembre 2026 : *« Vav [w], bet [v] »*. |
 
 ==Le het et le khaf sont le nœud==, parce que la graphie les sépare — `ḥ` et
 `kh` — et que l'œil français n'a de repère pour ni l'un ni l'autre. **La règle à
@@ -2694,7 +2713,7 @@ se disent comme en français. `s` est toujours sourd — jamais le `z` de « ros
 `sh` est le « ch » de « chat » : ==c'est lui qui porte ce son, et lui seul==.
 
 Le `v` ==ne rend plus qu'une lettre== depuis le 4 décembre 2026 : le ב sans
-dagesh. ==Et ce n'est pas tout à fait notre `v`== — voir juste en dessous.
+dagesh. ==Et c'est bien notre `v`== — voir juste en dessous.
 `ts` se dit d'un seul geste, comme dans « tsar ». `r` roule ou racle selon les
 traditions ; ==aucune n'est fautive==.
 
@@ -2717,38 +2736,28 @@ Deux points de plus, qui expliquent des formes du corpus :
   puisse se prononcer. C'est lui qui fait **ruaḥ** et non « rouh », et c'est la
   raison pour laquelle le het final s'écrit `ḥ` (§2.9).
 
-#### Le `v` n'est pas notre `v` — c'est un bet qui ne ferme pas
+#### Le `ḇ` est notre `v` — le trait dit seulement que c'est un bet
 
-==Celui-là, un francophone le dit presque juste sans le savoir, et il peut faire
-mieux en une seconde.==
+**Décision de l'auteur du 16 décembre 2026** : *« Vav [w], bet [v] »*.
 
-Le `b` et le `v` de l'ONT sont ==la même lettre hébraïque==, le **ב**. Ce qui
+Le `b` et le `ḇ` de l'ONT sont ==la même lettre hébraïque==, le **ב**. Ce qui
 les sépare est un point à l'intérieur :
 
     ב  avec le point     `b`     on FERME les lèvres, puis on ouvre
-    ב  sans le point     `v`     on ne ferme pas — le souffle passe
-                                 ==entre les deux lèvres==
+    ב  sans le point     `ḇ`     la lèvre du bas contre les dents :
+                                 le v de « vase »
 
-**Fais le test.** Dis « bateau » : tes lèvres se touchent et se séparent net.
-Dis maintenant « davar » à la française : ta ==lèvre du bas monte contre tes
-dents==. Ce n'est pas le même endroit.
+Le son est ==notre `v`==, labio-dental : *daḇar* se dit « da-VAR », *kaḇod*
+« ka-VOD ». Le trait souscrit n'ajoute aucun geste — il dit seulement que la
+lettre est un bet, le même signe que le `b`, et non un vav, qui s'écrit `w`.
 
-Pour l'hébreu ancien, garde ==les deux lèvres== — comme pour le `b` — mais
-==ne les ferme pas== : laisse le souffle filer entre elles. Le son qui sort est
-entre notre `b` et notre `v`, et c'est le bon.
+C'est la valeur de la tradition tibérienne, celle dont viennent les points du
+témoin (Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*, vol. I,
+OBP 2020, CC BY 4.0, §I.1.2, p. 150-153 ; KB-0074).
 
-    davar      les deux lèvres, sans fermer
-    kavod      idem
-    tov        idem
-    naviʾ      idem
-
-==Un francophone qui dit simplement « davar » sera compris== : il perdra
-seulement que c'était un bet. Mais une fois qu'on sait où sont les lèvres, le
-geste ne coûte plus rien.
-
-*Réserve : l'hébreu ==moderne== dit un vrai `v` labio-dental, comme en français.
-Le bilabial est la valeur ==ancienne==, et c'est celle que l'ONT vise. Le témoin
-ne porte pas de son — il porte une lettre et un point (§2.9).*
+*Cette section enseignait un [β] bilabial — « les deux lèvres, sans fermer » —
+comme la valeur ancienne. Aucune source lue ne le soutient. Le témoin ne porte
+pas de son : il porte une lettre et un point (§2.9).*
 
 #### Une consonne doublée se tient plus longtemps
 
@@ -3136,7 +3145,7 @@ Chaque glose doit se fonder **exclusivement** sur : la sémantique hébraïque d
 
 Quand un passage reprend délibérément le vocabulaire d'un passage antérieur pour créer un écho structurel, le signaler dans les gloses pour le lecteur français qui ne perçoit pas l'hébreu. Formule type : *[écho délibéré de Gn 1:2 — même formulation hébraïque]*.
 
-**Exemple appliqué :** En *Bereshit* 8, le *ruaḥ* d'Elohim sur les eaux (v.1) reprend mot pour mot *Genèse* 1:2 — c'est la signature littéraire de la re-création. Ce chiasme décréation/re-création (les eaux montent → tout périt ; les eaux descendent → la Terre réapparaît) doit être rendu visible dans les gloses à chaque reprise lexicale significative.
+**Exemple appliqué :** En *Bereshit* 7 (*Genèse* 8:1), **ʾElohim** fait passer une *ruaḥ* sur l'**ʾeretz** : les deux mots de *Genèse* 1:2, *ruaḥ* et **ʾElohim**, reviennent ensemble — c'est la signature littéraire de la re-création. Ce n'est pas une reprise mot pour mot, et la glose ne doit pas le dire : *Genèse* 1:2 porte le construit (*ruaḥ ʾElohim*), *Genèse* 8:1 une **ruaḥ** sans possessif, sur l'**ʾeretz** et non sur les eaux. Le vault l'a écrit trois fois (ici, et dans les fiches de [[Noaḥ]] et du **mabbul**), corrigé le 16 décembre 2026 sur le témoin. Ce chiasme décréation/re-création (les eaux montent → tout périt ; les eaux descendent → la Terre réapparaît) doit être rendu visible dans les gloses à chaque reprise lexicale significative.
 
 ### 4.9 Le silence narratif délibéré
 

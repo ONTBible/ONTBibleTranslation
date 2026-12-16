@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 2. Empreinte de la section : `28d1264c0488154f`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 2. Empreinte de la section : `471167d2051b1ddb`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Liste complète des termes à baliser :**
 - `**ʾElohim**` / `**ʾelohim**`

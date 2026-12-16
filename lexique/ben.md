@@ -39,7 +39,7 @@ pour le voir.
     ben-baqar          fils du gros bétail      un veau
     ben-meʾah shanah    fils de cent ans         un centenaire
     benei ha-ʾadam      fils de l'ʾadam          l'humanité entière
-    benei ha-ʾelohim   fils des ʾElohim         les êtres du Conseil Divin
+    benei ha-ʾelohim   fils d'ʾElohim           les êtres du Conseil Divin
 
 Lisez la colonne de droite. ==Un veau n'est pas le fils du bétail.== Un
 centenaire n'est le fils de rien du tout. Et les êtres du Conseil Divin ne sont

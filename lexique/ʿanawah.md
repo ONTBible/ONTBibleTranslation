@@ -6,7 +6,7 @@
 
 Le *ʿ* est un ==ayin== : le fond de la gorge se resserre et ==les cordes vibrent==. Ne pas l'escamoter.
 
-Le *h* final est un ==he==, lettre-support qui ==ne s'entend pas== : on dit *ʿa-na-VA*. Le *w* du milieu, lui, est un ==vav== consonne, et il s'entend : les lèvres s'arrondissent, comme pour le *w* de *week-end* — ==jamais un *v*==, qui serait un bet.
+Le *h* final est un ==he==, lettre-support qui ==ne s'entend pas== : on dit *ʿa-na-WA*. Le *w* du milieu, lui, est un ==vav== consonne, et il s'entend : les lèvres s'arrondissent, comme pour le *w* de *week-end* — ==jamais un *v*==, qui serait un bet.
 
 Un atelier, ou une cour de maison, quelque part où l'on apprend un métier. Un homme âgé transmet à un plus jeune ce qu'il a mis sa vie à comprendre, et il le lui dit sous une forme qu'on retient : « *la **yirʾat YHWH** est la discipline de la **ḥokhmah**, ==et devant la **kaḇod**, la **ʿanawah**==.* »
 

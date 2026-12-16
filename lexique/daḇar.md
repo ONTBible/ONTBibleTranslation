@@ -13,9 +13,7 @@ Suis alors la première page avec cette clé. **ʾElohim** dit *que la lumière 
 De là, une expression que les traductions rendent en la vidant : *devar YHWH*. « La parole de **YHWH** » suggère un message reçu, un contenu transmis, quelque chose qu'on pourrait noter. Le ==Daḇar== de **YHWH**, c'est ==la parole et ce qu'elle fait advenir== — et c'est pourquoi le corpus dit qu'il *tombe* sur un **naḇiʾ**, qu'il *arrive*, qu'il *s'accomplit*. Une parole ne s'accomplit pas, chez nous. Un ==daḇar==, si.
 
 Le pluriel **deḇarim** donne son nom au cinquième livre — que le grec a appelé *Deutéronome*, « seconde loi », en le rangeant du côté du texte juridique. En hébreu, ce sont ==les **deḇarim**== : les paroles-événements, ce qui a été dit et ce qui s'est passé, sans qu'on ait à choisir.
-Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
-
-Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
+Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et c'est ==notre *v*==, celui de « vase ». Si l'ONT ne l'écrit pas simplement *v*, c'est pour que la lettre se voie : un bet, et non un vav, qui s'écrit *w*.
 
 ## Source
 

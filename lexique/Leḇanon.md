@@ -9,9 +9,7 @@ Le *e* initial est un ==shva==, une voyelle très brève, presque avalée. On ne
 Le *ḇ* est un ==bet spirant== — la lettre ב sans son point intérieur. C'est la même lettre qui fait *b* quand elle ouvre un mot et *v* quand une voyelle la précède : une seule lettre, deux états, et ici c'est le second.
 
 La voyelle devant le *n* final ==n'est pas nasale== : on détache le *o* du *n*, jamais le « on » de « bon ».
-Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
-
-Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
+Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et c'est ==notre *v*==, celui de « vase ». Si l'ONT ne l'écrit pas simplement *v*, c'est pour que la lettre se voie : un bet, et non un vav, qui s'écrit *w*.
 
 ## Le shem, et le blanc qu'il nomme
 
