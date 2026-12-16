@@ -1,6 +1,6 @@
 # La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 2. Empreinte de la section : `9fed12da3a853557`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 2. Empreinte de la section : `fc38f308eff19b00`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **2. Le vav consonne se rend `w`, et le bet sans dagesh `v`.** `v` rendait
 ==deux lettres==, le bet sans dagesh et le vav : la collision exacte que ce
@@ -29,6 +29,8 @@ n'est plus un choix au cas par cas. L'ayin s'entend (§2.12) et distingue des mo
 — *ʿed* le témoin, *ʾed* la vapeur de *Bereshit* 2:6 ; l'alef ne s'entend
 presque pas en tête, mais il dit quelle lettre est là.
 
-**4. Les préfixes inséparables prennent un trait d'union** : *be-*/*ba-*, *ke-*/*ka-*, *le-*/*la-*, *mi-*/*me-*, *we-*/*wa-*/*u-*,
-*ha-*, *she-*, devant un mot qu'on trouve seul au dictionnaire — *ha-shamayim*,
-*be-reʾshit*, *wa-yoʾmer*, *mi-pi*, *u-khe-ʿetsem*. Trois précisions :
+==*Yeshuaʿ* suit la règle==, décision de l'auteur du 16 décembre 2026, le
+soir : *« Yeshuaʿ partout »*. יֵשׁוּעַ finit par un ayin, comme *Yehoshuaʿ*, dont
+il est la forme courte. Le grec, qui n'a pas de gutturale, l'a perdu
+(*Iêsous*), et le vault écrivait encore *Yeshua* : dix emplois dans le vault
+public, et plus de cinq cents dans l'atelier.

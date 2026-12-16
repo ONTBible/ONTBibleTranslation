@@ -873,7 +873,7 @@ rendu en tête de chaque `.d2` aussi.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (a362060)
 
 **Pourquoi.** Le pipeline de l'atelier relève, sur le canal essai, des liens en
 gras qui n'ouvrent aucune fiche. Six d'entre eux sont des formes fléchies
@@ -948,7 +948,7 @@ françaises, de trois façons différentes. L'auteur a tranché au sélecteur :
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (6d1e1e5)
 
 **Pourquoi.** La règle de #233 appliquée au public : douze renvois tombent sur
 un verset que les Bibles françaises numérotent autrement — *Deutéronome* 29:22
@@ -957,4 +957,19 @@ un verset que les Bibles françaises numérotent autrement — *Deutéronome* 29
 journal pour le `v` du bet et la numérotation.
 
 **Ce que ça engage.** Rien chez les voisins.
+
+## #237 · Écrire Yeshuaʿ avec son ayin, partout
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Décision de l'auteur, au sélecteur : « Yeshuaʿ partout ».
+יֵשׁוּעַ finit par un ayin, et la règle 3 de la réforme marque l'ayin à toutes
+les positions. Dix emplois du vault public écrivaient encore *Yeshua*, en
+prose ; ils sont convertis, et la décision est écrite au §2.9 et dans le
+chantier de la graphie. Closes #236.
+
+**Ce que ça engage.** Rien chez les voisins : aucune fiche publique ne porte ce
+nom, donc aucune clé ne change et rien n'est à rediriger.
 

@@ -101,7 +101,7 @@ Et une convergence qui mérite d'être relevée. Le livre se referme sur « *le
 
 *(Voix méta — ces échos éclairent le livre du dehors ; ils n'entrent pas dans son corps.)*
 
-L'écho le plus net est aussi le plus surprenant. Dans *Bereshit ha-Yohanan* 8:56, Yeshua dit : « [[ʾAvraham]] *votre père a tressailli de voir mon jour ; il l'a vu, et il s'est réjoui.* » La phrase suppose acquise, chez ses auditeurs, ==une tradition où il fut montré à ʾAvraham ce qui viendrait== — ce qui est précisément la revendication de ce livre. Elle ne la tire pas d'ici, et ce livre ne la tire pas de là : les deux témoignent d'un réel qui circulait.
+L'écho le plus net est aussi le plus surprenant. Dans *Bereshit ha-Yohanan* 8:56, Yeshuaʿ dit : « [[ʾAvraham]] *votre père a tressailli de voir mon jour ; il l'a vu, et il s'est réjoui.* » La phrase suppose acquise, chez ses auditeurs, ==une tradition où il fut montré à ʾAvraham ce qui viendrait== — ce qui est précisément la revendication de ce livre. Elle ne la tire pas d'ici, et ce livre ne la tire pas de là : les deux témoignent d'un réel qui circulait.
 
 Shaul, de la même génération, argumente tout entier sur le chapitre que ce livre traverse : « [[ʾAvraham]] *fit **ʾemuna** à **ʾElohim**, et cela lui fut compté comme **tsedaqah*** » (*Genèse* 15:6, repris en *El HaRomiyim* 4 et *El HaGalatiyim* 3). Deux lectures d'un même chapitre, contemporaines et indépendantes : l'une déploie ce qu'[[ʾAvraham]] *crut*, l'autre ce qu'il *vit*.
 
@@ -125,7 +125,7 @@ Enfin le *Maḥazeh Yohanan* (n° 70), qui occupe dans la *Berit Hadashah* le mo
 
 ## Ce qui n'entre pas au corps
 
-*Le chapitre slavon 29* — un homme sortant du côté gauche, celui des **goyim**, que les uns adorent et que les autres frappent — est ==écarté== et tenu en note d'apparat comme fait de transmission. Le motif du retrait n'est pas confessionnel : l'ONT inclut la *Berit Hadashah* tout entière et tient les **shliḥim** de Yeshua pour des témoins corroborants. Trois raisons, toutes internes au livre :
+*Le chapitre slavon 29* — un homme sortant du côté gauche, celui des **goyim**, que les uns adorent et que les autres frappent — est ==écarté== et tenu en note d'apparat comme fait de transmission. Le motif du retrait n'est pas confessionnel : l'ONT inclut la *Berit Hadashah* tout entière et tient les **shliḥim** de Yeshuaʿ pour des témoins corroborants. Trois raisons, toutes internes au livre :
 
 - *c'est une greffe sur un témoin, non une couche du texte* — le seul passage sans racine hébraïque ni attestation parallèle, dans un livre copié mille ans à l'intérieur d'une compilation chrétienne. Même statut que les chapitres 1-2 et 15-16 de *Ḥazon Ezra*, que l'ONT écarte déjà nommément pour ce motif ;
 - *elle contredit la structure de son hôte* — le livre vient d'assigner les deux lots ; faire sortir la figure décisive du côté gauche défait l'assignation qu'il construit ;

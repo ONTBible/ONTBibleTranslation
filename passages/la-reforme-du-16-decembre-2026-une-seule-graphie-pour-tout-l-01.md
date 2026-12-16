@@ -1,6 +1,6 @@
 # La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 1. Empreinte de la section : `9fed12da3a853557`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 1. Empreinte de la section : `fc38f308eff19b00`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Décisions de l'auteur, réunies le 16 décembre 2026** pour régler d'un seul
 tenant ce qui traînait. Trois avaient été prises ==le 4 décembre== — le het en
