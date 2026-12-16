@@ -10,6 +10,13 @@ Chaque livre s'ouvre par une **feuille d'introduction** qui porte **une fois, en
 
 ## Structure de l'introduction ONT
 
+> **Depuis le 17 décembre 2026, chaque élément est un titre `##`** (§2.7, vault
+> #251). L'en-tête n'est plus un bloc de lignes `*Étiquette* — texte` : *Titre*,
+> *Régime d'auteur*, *Thème* et les *Dates* sont des sections, dans cet ordre,
+> puis viennent les sections en prose. Le *Régime d'auteur* n'en fait plus
+> qu'une : la phrase courte l'ouvre, le développement suit — il n'y a plus de
+> point 2 séparé ci-dessous.
+
 **En-tête — bloc de référence rapide** :
 - **Titre & Shem** *(ONT)* — nom hébreu translittéré + hébreu, et le français en pont.
 - **Régime d'auteur** *(ONT — remplace « Auteur »)* — attesté / de sa main **ou** restitution (voir §A).
