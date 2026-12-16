@@ -12,7 +12,7 @@ Une garde, et elle vaut d'être posée : la finale n'est ==pas== **ʾEl**. Tant 
 
 Une femme chante. Elle est restée longtemps sans enfant, et elle vient de rendre celui qu'elle a reçu. Son chant ne parle pas d'elle : il parle de ce qui se renverse — le pauvre relevé de la poussière, l'indigent tiré du tas de cendres et assis parmi les princes.
 
-Puis, pour finir, elle dit où tout cela se passe : *ki la-YHWH metsuqei ʾerets, wa-yashet ʿaleihem teḇel* (כִּי לַיהוָה מְצֻקֵי אֶרֶץ וַיָּשֶׁת עֲלֵיהֶם תֵּבֵל) — les piliers de l'**ʾeretz** sont à **YHWH**, et il a ==posé dessus== le **teḇel**.
+Puis, pour finir, elle dit où tout cela se passe : « *ki la-YHWH metsuqei ʾerets, wa-yashet ʿaleihem teḇel* » (כִּי לַיהוָה מְצֻקֵי אֶרֶץ וַיָּשֶׁת עֲלֵיהֶם תֵּבֵל) — « *les piliers de l'**ʾeretz** sont à **YHWH**, et il a ==posé dessus== le **teḇel*** ».
 
 Retiens l'image, parce qu'elle est le mot entier : des colonnes, et sur les colonnes, ==quelque chose qu'on pose==. Le **teḇel** n'est pas le sol. ==C'est ce que le sol porte.==
 

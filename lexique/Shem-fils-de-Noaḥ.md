@@ -24,7 +24,7 @@ Le détail du dos tourné n'est pas un ornement narratif. Dans une scène dont t
 
 ## La dotation, et ce qui en sort
 
-[[Noaḥ]] formule ensuite sur lui une parole d'une forme unique : il ne le dote pas lui, il ==dote **YHWH**== — *béni soit **YHWH**, **ʾElohim** de ==Shem==*.
+[[Noaḥ]] formule ensuite sur lui une parole d'une forme unique : il ne le dote pas lui, il ==dote **YHWH**== — « *béni soit **YHWH**, **ʾElohim** de ==Shem==* ».
 
 C'est ce que le corpus met sur ce nom-là. La ligne qui portera la **Berith** n'est pas déclarée supérieure : elle est déclarée ==celle dont **YHWH** est l'**ʾElohim**==. La dotation passe par la relation, pas par le rang.
 

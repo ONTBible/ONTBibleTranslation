@@ -38,7 +38,7 @@ Trois chapitres plus loin, la ville revient dans une phrase qui n'est pas une in
 
 Regardez la forme. C'est ==la formule d'auto-présentation de l'alliance==, celle qui identifie **YHWH** par un acte accompli plutôt que par un attribut. Et l'acte retenu est une ==sortie==.
 
-Le lecteur qui connaît la suite du corpus reconnaît la phrase avant de savoir pourquoi : « Je suis **YHWH** ton **ʾElohim**, qui t'ai fait sortir du pays de [[Mitsrayim]] ». Même verbe, même structure, même fonction — le Nom se dit par la délivrance qu'il a opérée.
+Le lecteur qui connaît la suite du corpus reconnaît la phrase avant de savoir pourquoi : « *Je suis **YHWH** ton **ʾElohim**, qui t'ai fait sortir du pays de [[Mitsrayim]]* ». Même verbe, même structure, même fonction — le Nom se dit par la délivrance qu'il a opérée.
 
 Or celle-ci vient ==avant==. Avant la descente, avant l'esclavage, avant la mer. ==La première sortie du corpus n'est pas celle de Mitsrayim : c'est celle d'Ur.== Et elle ne sort de rien de terrible — on quitte une grande ville pour des tentes. Ce qu'on quitte n'est pas une oppression, c'est ==un monde qui fonctionnait sans **YHWH**==, la maison du dieu-lune et le pays de la naissance.
 

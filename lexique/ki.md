@@ -48,10 +48,10 @@ pourquoi l'ONT rend le verset par deux verbes et non par un.
 
 C'est aussi la forme par laquelle le corpus ==attache un **shem** à son sens==,
 et cela vaut d'être isolé. Le **malʾakh** **YHWH** dit à [[Hagar]] : tu
-l'appelleras [[Yishmaʿeʾl]], *ki shamaʿ* **YHWH** *ʾel ʿonyekh* — ==car **ʾEl**
-a entendu== ton affliction. Et l'**ʾAdam** nomme son **ʾishshah**
-[[Ḥawwah]], *ki hiʾ hayetah ʾem kol ḥai* — car elle a été la mère de tout
-vivant.
+l'appelleras [[Yishmaʿeʾl]], « *ki shamaʿ **YHWH** ʾel ʿonyekh* » — « *==car **ʾEl**
+a entendu== ton affliction* ». Et l'**ʾAdam** nomme son **ʾishshah**
+[[Ḥawwah]], « *ki hiʾ hayetah ʾem kol ḥai* » — « *car elle a été la mère de tout
+vivant* ».
 
 Dans ces versets, *ki* n'est pas un connecteur logique : c'est ==la couture
 entre un nom et ce qu'il porte==. Le §2.10 dit qu'un **shem** *porte* ; *ki*

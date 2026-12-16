@@ -87,8 +87,8 @@ L'hébreu n'a pas de mot pour « aucun ». Il prend *kol* et il le nie.
 
 > « *we-loʾ yikkaret kol basar ʿod mi-mei ha-mabbul* »
 
-Mot à mot : « et ne sera pas retranchée ==la totalité de la chair== encore, par
-les eaux du **mabbul** ». Le français doit écrire « aucune chair ne sera plus
+Mot à mot : « *et ne sera pas retranchée ==la totalité de la chair== encore, par
+les eaux du **mabbul*** ». Le français doit écrire « aucune chair ne sera plus
 retranchée », et ==il déplace la négation== : chez lui, elle distribue, elle
 tombe sur chaque chair prise à part ; en hébreu, ==elle porte sur le bloc
 entier==.

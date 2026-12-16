@@ -133,8 +133,8 @@ la manière dont il s'inscrit dans ce qui se voit.
 Et le corpus dit qu'un **malʾakh** ==n'a pas d'**ʿolam** à lui==. Il paraît tantôt
 comme un feu, tantôt comme un vent, tantôt comme un homme — non parce qu'il
 change de forme, mais parce qu'==aucune forme ne lui appartient==. Elle lui est
-assignée avec la mission : *il fait de ses **malʾakhim** des vents, de ses
-serviteurs une flamme de feu* (*Psaumes* 104:4). Le verbe est *ʿasah*, faire — et
+assignée avec la mission : « *il fait de ses **malʾakhim** des vents, de ses
+serviteurs une flamme de feu* » (*Psaumes* 104:4). Le verbe est *ʿasah*, faire — et
 c'est **YHWH** qui fait, à l'envoi.
 
 Ça se tient parfaitement avec l'invariant. Si ==**ʿolam**== est ce qui règle la

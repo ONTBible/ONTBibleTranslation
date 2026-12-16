@@ -110,7 +110,7 @@ formule==. Il vaut la peine de les mettre l'un sous l'autre.
 >
 > וַיִּדְבַּק בַּיהוָה לֹא סָר מֵאַחֲרָיו
 
-Même verbe, même second membre — *loʾ sar*, « il ne s'écarta pas ». Yehoram et
+Même verbe, même second membre — « *loʾ sar* », « *il ne s'écarta pas* ». Yehoram et
 Chizqiyahu ne sont pas jugés sur ce qu'ils ont ressenti, ni sur ce qu'ils ont
 déclaré. ==Ils sont jugés sur ce dont ils ne se sont pas décollés.==
 

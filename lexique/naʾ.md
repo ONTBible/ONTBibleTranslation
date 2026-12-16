@@ -87,22 +87,22 @@ Deux combinaisons reviennent, et elles couvrent presque tous les emplois.
 
 ==*hinneh naʾ*== — huit fois. Le doigt qui montre (voir la fiche de *hinneh*),
 puis l'engagement de celui qui le tend. [[Sarai]] à [[ʾAḇram]] :
-*hinneh naʾ ʿatsarani* **YHWH** *mi-ledet* — « voici, **YHWH** m'a retenue
-d'enfanter ». ==Elle ne rapporte pas un fait==, elle se met dedans, et la
+« *hinneh naʾ ʿatsarani **YHWH** mi-ledet* » — « *voici, **YHWH** m'a retenue
+d'enfanter* ». ==Elle ne rapporte pas un fait==, elle se met dedans, et la
 phrase qui suit est celle qui la fera donner sa **shifḥah**.
 
 ==*ʾal naʾ*== — six fois. La défense pressée. [[ʾAḇram]] à [[Lot]], aux points
-d'eau : *ʾal naʾ tehi meriḇah beini u-ḇeinekha* — « qu'il n'y ait pas, je te
-prie, de contention entre moi et entre toi ». Suit la raison :
-*ki ʾanashim ʾaḥim ʾanaḥnu*.
+d'eau : « *ʾal naʾ tehi meriḇah beini u-ḇeinekha* » — « *qu'il n'y ait pas, je te
+prie, de contention entre moi et entre toi* ». Suit la raison :
+« *ki ʾanashim ʾaḥim ʾanaḥnu* ».
 
 ## Une preuve qu'on aurait préféré ne pas avoir
 
 Il faut la donner quand même, parce qu'elle ferme la question de la politesse.
 
 À la porte de sa maison assiégée, [[Lot]] emploie la particule ==deux fois dans
-un seul verset== pour offrir ses deux filles à la foule : *hinneh naʾ li shtei
-vanot*, puis *ʾotsiʾah naʾ ʾethen ʾaleikhem*.
+un seul verset== pour offrir ses deux filles à la foule : « *hinneh naʾ li shtei
+vanot* », puis « *ʾotsiʾah naʾ ʾethen ʾaleikhem* ».
 
 Rien, dans ce que cet homme fait là, n'est de l'ordre de la courtoisie. La
 particule y est pourtant, avec sa force entière. ==Ce n'est donc pas un

@@ -15,7 +15,7 @@ c'est YHWH.==
 
 Ce n'est pas une pieuse formule. C'est exactement la question sur laquelle il
 passera sa vie, dans un royaume qui sert le Baal, et il la posera un jour au
-peuple entier dans ces termes : *jusqu'à quand boiterez-vous des deux côtés ?* Il
+peuple entier dans ces termes : « *jusqu'à quand boiterez-vous des deux côtés ?* » Il
 porte dans son nom la phrase qu'il passera sa vie à faire dire aux autres.
 
 ## Ce qu'il apporte au corpus, et pourquoi il paraît ici

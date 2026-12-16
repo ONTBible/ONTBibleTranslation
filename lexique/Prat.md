@@ -12,7 +12,7 @@
 
 Il sert ici de ==borne==, et c'est la plus vaste que le corpus donne.
 
-Dans la **Berith** entre les morceaux, **YHWH** dit : *à ta semence j'ai donné cette terre, ==depuis le fleuve de [[Mitsrayim]] jusqu'au grand fleuve, le fleuve Prat==*.
+Dans la **Berith** entre les morceaux, **YHWH** dit : « *à ta semence j'ai donné cette terre, ==depuis le fleuve de [[Mitsrayim]] jusqu'au grand fleuve, le fleuve Prat==* ».
 
 Deux fleuves, et entre eux tout le Croissant. C'est ==l'étendue maximale== jamais nommée pour la promesse, et elle est prononcée à un homme qui ne possède rien et n'a pas d'enfant.
 

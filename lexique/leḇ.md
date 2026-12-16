@@ -28,7 +28,7 @@ sort de sa bouche. Le corpus écrit *wa-yoʾmer bi-libbo* (בְּלִבּוֹ) :
 
 Pèse cette phrase. Il n'a pas ==ressenti== quelque chose. Il a ==prononcé un
 énoncé== que personne n'a entendu, et cet énoncé a un sujet, un verbe, une
-objection : « Un homme de cent ans engendrerait-il ? » C'est un raisonnement. Il
+objection : « *Un homme de cent ans engendrerait-il ?* » C'est un raisonnement. Il
 se tient quelque part, et l'hébreu dit où.
 
 Neuf unités plus tôt, la même formule, mais le sujet est **YHWH** : au sortir du
@@ -111,8 +111,8 @@ On peut le voir se faire, à quatre versets d'écart, dans le même récit et su
 Le témoin porte deux entrées différentes pour ces trois lignes. ==La langue, elle,
 n'a rien distingué.==
 
-C'est la forme longue que retient le *Shemaʿ* — *de tout ton **leḇaḇ**
-(לְבָבְךָ), de tout ton **nefesh**, de toute ta force*. Et c'est elle encore
+C'est la forme longue que retient le *Shemaʿ* — « *de tout ton **leḇaḇ**
+(לְבָבְךָ), de tout ton **nefesh**, de toute ta force* ». Et c'est elle encore
 quand **YHWH** dit à Shemuel que l'homme regarde aux yeux ==et que lui regarde au
 **leḇaḇ**== (לַלֵּבָב). Lis bien l'opposition : elle ne met pas l'apparence en face
 du sentiment. Elle met ==ce qui se voit== en face de ==l'endroit où l'on

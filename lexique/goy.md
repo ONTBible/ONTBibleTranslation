@@ -35,7 +35,7 @@ Et cette projection rend illisible ce qui suit.
 
 ## Israël est un goy, et le corpus ne s'en cache pas
 
-La promesse dit à [[ʾAḇram]] : *je ferai de toi un grand **goy***.
+La promesse dit à [[ʾAḇram]] : « *je ferai de toi un grand **goy*** ».
 
 Ce n'est pas un accident de vocabulaire. ==Être un **goy**, c'est la forme
 normale de l'existence collective==, et la promesse porte exactement là-dessus :

@@ -2819,6 +2819,10 @@ l'italique du coup »*. Le retrait seul ne suffit pas à dire qu'on cite.
   balisage, `**…**`, qui le rend touchable, et un **shem** garde le sien,
   `[[…]]`.
 - **Une citation qui en contient une autre** : « … “ … ” … ».
+- **Une citation qui commence par un shem garde `[[…]]` avant l'italique** :
+  « [[ʾAḇraham]] *votre père…* », et non « *[[ʾAḇraham]]…* ». Pour le
+  pipeline, `*[` ouvre une glose : la seconde forme rend des marqueurs
+  déséquilibrés. Relevé le 16 décembre 2026 en appliquant cette règle.
 - **L'espace à l'intérieur des « » est insécable** (U+00A0), pour que le
   guillemet ne reste jamais seul en bout de ligne.
 - **Une mise en avant qui ne cite personne garde son retrait, sans

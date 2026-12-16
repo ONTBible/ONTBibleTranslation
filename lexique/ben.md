@@ -53,7 +53,7 @@ maison, une espèce, une classe d'âge, un ordre céleste. La filiation est
 ## La scène qui le prouve, et c'est une plainte
 
 [[ʾAḇram]] n'a pas d'enfant. Il le dit à **YHWH** de la façon la plus nue qui
-soit — *je m'en vais sans enfant* — et il nomme celui qui héritera à sa place :
+soit — « *je m'en vais sans enfant* » — et il nomme celui qui héritera à sa place :
 *ben-meshiq beiti*, ==l'héritier de ma maison==, qui est [[ʾEliʿezer]].
 
 Le mot qu'il emploie pour désigner ce non-fils est *ben*. Il dit ==fils de ma

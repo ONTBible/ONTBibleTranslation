@@ -31,13 +31,13 @@ Il n'y a pas d'autre vocabulaire. Pas de mot pour « transgression », pas de mo
 
 C'est de l'ordre de ce qu'on voit sans le remarquer, et c'est pourtant ce que le texte a choisi. La rupture n'est pas décrite par une catégorie morale — ==elle est décrite par un geste que tout le monde a fait ce matin==.
 
-Et le dernier emploi du Jardin est celui qui est ==empêché== : *pen yishlaḥ yado we-laqaḥ gam me-ʿets ha-ḥayyim we-ʾakhal we-ḥai le-ʿolam* (*Genèse* 3:22). Le verbe reste, et c'est la main qui est arrêtée.
+Et le dernier emploi du Jardin est celui qui est ==empêché== : « *pen yishlaḥ yado we-laqaḥ gam me-ʿets ha-ḥayyim we-ʾakhal we-ḥai le-ʿolam* » (*Genèse* 3:22). Le verbe reste, et c'est la main qui est arrêtée.
 
 ## Puis il disparaît presque
 
 Après *Genèse* 3, le verbe s'éteint : cinq emplois en seize chapitres.
 
-Le premier retour vaut d'être noté. *Genèse* 9:4 — la première chose interdite au monde d'après les eaux est encore ==une manière de manger== : *ʾakh basar be-nafsho damo loʾ toʾkhelu*. Le monde recommence, et il recommence avec une règle de table.
+Le premier retour vaut d'être noté. *Genèse* 9:4 — la première chose interdite au monde d'après les eaux est encore ==une manière de manger== : « *ʾakh basar be-nafsho damo loʾ toʾkhelu* ». Le monde recommence, et il recommence avec une règle de table.
 
 ## Et il finit par un repas
 

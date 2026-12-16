@@ -12,7 +12,7 @@ Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-supp
 
 Un jeune homme cherche depuis trois jours les ânesses de son père, et ne les trouve pas. Il veut rentrer. Son serviteur le retient : il y a dans cette ville un **ʾish** d'**ʾElohim**, et ce qu'il dit arrive. ==Allons chez le **roʾeh**.==
 
-En montant vers la ville, ils croisent des jeunes filles qui sortent puiser l'eau, et ils leur demandent : *le **roʾeh** est-il ici ?* Puis, au milieu de la porte, le jeune homme aborde un inconnu : *dis-moi où est la maison du **roʾeh***. L'inconnu répond : ==*c'est moi, le **roʾeh***== (*ʾanokhi ha-roʾeh* / אָנֹכִי הָרֹאֶה).
+En montant vers la ville, ils croisent des jeunes filles qui sortent puiser l'eau, et ils leur demandent : « *le **roʾeh** est-il ici ?* » Puis, au milieu de la porte, le jeune homme aborde un inconnu : « *dis-moi où est la maison du **roʾeh*** ». L'inconnu répond : « *==c'est moi, le **roʾeh**==* » (*ʾanokhi ha-roʾeh* / אָנֹכִי הָרֹאֶה).
 
 ## Un titre qu'on va trouver chez lui
 

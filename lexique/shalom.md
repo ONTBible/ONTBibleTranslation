@@ -24,8 +24,8 @@ questions :
 
     הֲשָׁלוֹם לָךְ · הֲשָׁלוֹם לְאִישֵׁךְ · הֲשָׁלוֹם לַיָּלֶד
 
-*Est-ce **shalom** pour toi ? Est-ce **shalom** pour ton **ʾish** ? Est-ce
-**shalom** pour l'enfant ?* Et elle répond un seul mot : ==**shalom**==
+« *Est-ce **shalom** pour toi ? Est-ce **shalom** pour ton **ʾish** ? Est-ce
+**shalom** pour l'enfant ?* » Et elle répond un seul mot : ==**shalom**==
 (*2 Melakhim* 4:26).
 
 Arrête-toi sur ce qui vient de se passer. ==Ce n'est pas une politesse.== C'est
@@ -34,8 +34,8 @@ la question qu'on pose à qui revient d'un voyage, d'une bataille, d'une absence
 quelque chose ?*
 
 Yosef la pose de même à ses frères, qu'il n'a pas vus depuis vingt ans
-(*Bereshit* 43:27) : *il leur demanda leur **shalom***, puis *est-ce **shalom**
-pour votre père, le vieillard ?* Il ne demande pas s'ils vont bien. ==Il demande
+(*Bereshit* 43:27) : « *il leur demanda leur **shalom*** », puis « *est-ce **shalom**
+pour votre père, le vieillard ?* » Il ne demande pas s'ils vont bien. ==Il demande
 si le compte est complet.==
 
 Alors mesure la réponse de la mère. Son fils est mort, et elle dit *« **shalom** »*.

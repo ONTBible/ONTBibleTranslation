@@ -12,7 +12,7 @@ Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-supp
 
 Une seule lettre a changé, et il faut voir ce qu'elle emportait. *Sarai* disait ==ma== souveraine — souveraine de quelqu'un, dans un lieu. *Sarah* dit ==la== souveraine. Le rang reste, la clôture tombe.
 
-Et le corpus lui donne aussitôt la portée : *elle deviendra des **goyim**, des rois de peuples sortiront d'elle*. La dignité qui tenait dans une tente ==passe à l'échelle des nations==.
+Et le corpus lui donne aussitôt la portée : « *elle deviendra des **goyim**, des rois de peuples sortiront d'elle* ». La dignité qui tenait dans une tente ==passe à l'échelle des nations==.
 
 C'est le même mouvement, à la même heure, dans la même phrase, que celui qui fait de [[ʾAḇram]] un [[ʾAḇraham]]. ==Les deux noms sont ouverts ensemble==, et c'est ce qui fait de la scène de *Bereshit* 17 une reformulation de couple et non deux décisions séparées.
 
@@ -22,7 +22,7 @@ La promesse lui est enfin adressée à elle. Trois **ʾish** sont assis sous les
 
 Elle est ==derrière l'entrée de la tente==, hors de vue, et elle rit ==en elle-même==. Le corpus prend soin de noter les deux : le lieu, et l'intériorité. Personne ne pouvait la voir ; personne ne pouvait l'entendre.
 
-Sa phrase, si l'on écoute bien, n'est pas de l'incrédulité pure — c'est ==l'inventaire d'un corps== : *après que je suis usée, aurais-je encore cette jouissance ? et mon **ʾish** est vieux*. Elle compte ce qu'elle a.
+Sa phrase, si l'on écoute bien, n'est pas de l'incrédulité pure — c'est ==l'inventaire d'un corps== : « *après que je suis usée, aurais-je encore cette jouissance ? et mon **ʾish** est vieux* ». Elle compte ce qu'elle a.
 
 Puis on lui dit qu'elle a ri. Elle le nie — ==elle eut peur==, précise le texte. Et la réponse ne la condamne pas : *non, tu as ri*.
 

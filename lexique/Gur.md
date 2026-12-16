@@ -10,7 +10,7 @@ Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de
 
 Trois dieux se sont brisés en tombant d'un âne. Les marchands ont payé les morceaux au même prix que les entiers — pour eux c'est de la matière, et la matière garde son cours.
 
-Reste à l'enfant à s'en débarrasser. Il les jette dans les eaux du ==Gur==, qui coule à cet endroit. Le récit prend trois formules pour dire la même chose : *ils s'enfoncèrent dans la profondeur, et il n'y eut plus rien d'eux*.
+Reste à l'enfant à s'en débarrasser. Il les jette dans les eaux du ==Gur==, qui coule à cet endroit. Le récit prend trois formules pour dire la même chose : « *ils s'enfoncèrent dans la profondeur, et il n'y eut plus rien d'eux* ».
 
 ## Pourquoi cette insistance
 

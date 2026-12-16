@@ -20,7 +20,7 @@ Le lecteur qui touche l'une ou l'autre arrive ici : ==c'est la translittération
 
 C'est [[Lot]] qui le donne, et la scène est étrange.
 
-Les **malʾakhim** le pressent de fuir vers la montagne. Il refuse — il a peur que le mal ne l'atteigne et qu'il ne meure. Et il négocie : *voici, cette ville est proche pour y fuir, et ==elle est petite== ; que je m'y sauve, n'est-elle pas petite ?*
+Les **malʾakhim** le pressent de fuir vers la montagne. Il refuse — il a peur que le mal ne l'atteigne et qu'il ne meure. Et il négocie : « *voici, cette ville est proche pour y fuir, et ==elle est petite== ; que je m'y sauve, n'est-elle pas petite ?* »
 
 La ville reçoit son **shem** de ==l'argument par lequel il l'obtient==.
 

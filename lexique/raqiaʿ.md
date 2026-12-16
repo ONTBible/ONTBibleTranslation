@@ -12,7 +12,7 @@ Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
 Lève les yeux par temps clair. Le bleu paraît solide, tendu, comme une surface — et ce n'est pas une naïveté d'ancien : c'est ce qu'on voit. L'hébreu appelle ==raqiaʿ== (*raqiaʿ* / רָקִיעַ) cette surface, et le verbe dont le mot vient, *raqa*, désigne ==le métal qu'on martèle pour l'étendre en feuille==.
 
-Ce que le texte décrit n'est donc pas l'atmosphère. C'est ==une surface délimitante==, martelée entre les eaux d'en haut et les eaux d'en bas. Sa fonction est dans sa définition même : *séparer les eaux d'avec les eaux*. Elle ne produit rien, elle ==tient== — c'est un mur porteur.
+Ce que le texte décrit n'est donc pas l'atmosphère. C'est ==une surface délimitante==, martelée entre les eaux d'en haut et les eaux d'en bas. Sa fonction est dans sa définition même : « *séparer les eaux d'avec les eaux* ». Elle ne produit rien, elle ==tient== — c'est un mur porteur.
 
 On s'est beaucoup moqué de ce ciel-là, en y voyant l'erreur scientifique d'un peuple ancien qui aurait cru le firmament solide. Le reproche manque son objet. Le texte ne fait pas de l'astronomie : il décrit ==la structure fonctionnelle du monde habitable== — un espace dégagé entre deux masses d'eau, et ce qui empêche celles-ci de le refermer. À ce compte, la description est exacte : il y a bien de l'eau au-dessus, et il y a bien quelque chose qui fait qu'elle ne tombe pas toute à la fois.
 

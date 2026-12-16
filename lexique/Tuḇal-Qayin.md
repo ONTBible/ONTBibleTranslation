@@ -33,7 +33,7 @@ Regardez l'ensemble, parce que c'est là que le chapitre devient grand.
 
 La ligne du banni — celui que le sol a rejeté, qui n'a plus de prise sur rien — est celle qui donne à l'humanité ==ce qu'on emporte, ce qu'on joue, et ce qui tranche==. La tente, la lyre, le fer.
 
-Le texte ne condamne pas ces choses. Il les nomme comme des commencements, avec le vocabulaire de la paternité : *père de tous ceux qui*. La culture humaine vient de la maison de [[Qayin]], et le corpus le dit sans détour.
+Le texte ne condamne pas ces choses. Il les nomme comme des commencements, avec le vocabulaire de la paternité : « *père de tous ceux qui* ». La culture humaine vient de la maison de [[Qayin]], et le corpus le dit sans détour.
 
 ## Voir aussi
 

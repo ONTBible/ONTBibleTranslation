@@ -67,8 +67,8 @@ partir de quoi il y aura une liste.
 ## Quand le mot cesse de compter
 
 *Be-yom* — ==« au jour de », « au jour où »== — n'enferme rien dans vingt-quatre
-heures. *Bereshit* 2 l'emploie pour couvrir ==tout l'ouvrage== : « au jour où
-**YHWH** **ʾElohim** fit la Terre et les Cieux », six *yom* rassemblés dans un
+heures. *Bereshit* 2 l'emploie pour couvrir ==tout l'ouvrage== : « *au jour où
+**YHWH** **ʾElohim** fit la Terre et les Cieux* », six *yom* rassemblés dans un
 seul *be-yom*.
 
 C'est une manière hébraïque de dire ==« lorsque »==. Le mot n'a pas changé de

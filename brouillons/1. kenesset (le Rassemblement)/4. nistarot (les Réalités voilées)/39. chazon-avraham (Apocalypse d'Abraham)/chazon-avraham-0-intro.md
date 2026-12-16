@@ -70,7 +70,7 @@ Sa réponse est architecturale, non morale : il fut porté au-dessus du firmamen
 
 Le livre a deux versants, et une charnière nette.
 
-*Le premier versant* est terrestre et presque domestique. [[ʾAḇraham]] sert dans l'atelier de [[Teraḥ]] son père, qui taille et vend des dieux. Une idole de pierre tombe et se brise ; son père lui retaille une tête. Une idole de bois, laissée à garder le feu, y est réduite en cendres — et [[ʾAḇraham]] rapporte à son père, avec ironie, qu'elle s'est admirablement occupée du foyer. De là il remonte l'échelle des éléments et n'y trouve personne qui tienne. Alors une voix vient des Cieux : *sors de la maison de ton père*. Il sort ; le feu descend et consume la maison.
+*Le premier versant* est terrestre et presque domestique. [[ʾAḇraham]] sert dans l'atelier de [[Teraḥ]] son père, qui taille et vend des dieux. Une idole de pierre tombe et se brise ; son père lui retaille une tête. Une idole de bois, laissée à garder le feu, y est réduite en cendres — et [[ʾAḇraham]] rapporte à son père, avec ironie, qu'elle s'est admirablement occupée du foyer. De là il remonte l'échelle des éléments et n'y trouve personne qui tienne. Alors une voix vient des Cieux : « *sors de la maison de ton père* ». Il sort ; le feu descend et consume la maison.
 
 *La charnière est le sacrifice de la **Berith***. La voix commande les cinq animaux de *Genèse* 15:9 — une génisse de trois ans, une chèvre, un bélier, une tourterelle, un pigeon — et quarante jours sans pain ni eau. [[ʾAḇraham]] tombe face contre terre, sans souffle. Un **malʾakh** est envoyé pour le relever : [[Yahoʾel]], en qui le **Shem** habite. Ils marchent quarante jours jusqu'à la montagne d'**ʾEl**.
 
@@ -95,7 +95,7 @@ Le livre a deux versants, et une charnière nette.
 
 Le fait décisif : *ce livre est une traversée de* Bereshit *15, verset par verset*. Les cinq animaux dans l'ordre, le rapace, les oiseaux entiers, la *tardemah*, le four fumant, les étoiles à compter, les quatre cents ans — chaque élément de la nuit de la **Berith** devient une pièce de l'architecture. Ce n'est pas un livre qui cite *Bereshit* 15 : c'est un livre qui l'habite.
 
-Et une convergence qui mérite d'être relevée. Le livre se referme sur « le quatrième engendrement de cent ans » — c'est-à-dire qu'un lecteur qui pensait en hébreu à la fin du Iᵉʳ siècle a buté sur la même ambiguïté que l'ONT en *Bereshit* 15 (quatre cents ans *ou* quatrième génération), et qu'il ne l'a pas tranchée non plus : il l'a combinée. La décision de maintenir l'ambiguïté (§4.11) trouve ici un témoin ancien qui l'a prise avant nous.
+Et une convergence qui mérite d'être relevée. Le livre se referme sur « *le quatrième engendrement de cent ans* » — c'est-à-dire qu'un lecteur qui pensait en hébreu à la fin du Iᵉʳ siècle a buté sur la même ambiguïté que l'ONT en *Bereshit* 15 (quatre cents ans *ou* quatrième génération), et qu'il ne l'a pas tranchée non plus : il l'a combinée. La décision de maintenir l'ambiguïté (§4.11) trouve ici un témoin ancien qui l'a prise avant nous.
 
 ## Échos dans la Berit Hadashah
 
@@ -139,7 +139,7 @@ Que la même réalité soit portée ailleurs, et légitimement, ne change rien :
 
 - [[Yahoʾel]] (*Yahoʾel* / יַהוֹאֵל) — ==nom propre== (non balisé), **malʾakh** envoyé relever [[ʾAḇraham]]. Son **shem** compose YHW et **ʾEl** : il *dit* sa fonction — l'envoyé en qui le Nom habite (*Exode* 23:21). Niveau 3 et glose à la première occurrence. ==Statut arrêté avec l'auteur avant rédaction du corps== ; précédents : ==Mikhaʾel== (*Toledot*), ==Rafaʾel== (*Sefar Gibbaraya*).
 - [[ʿAzaʾzel]] (*ʿAzaʾzel* / עֲזָאזֵל) — ==nom propre== (non balisé), déjà nommé dans le corpus (*Sefar Gibbaraya*, parmi les **ʿirin**). Ici il parle : il vient en oiseau impur sur les corps de la **Berith**, et son lot est ==la terre==. Défini par son domaine assigné, non par une nature — même logique fonctionnelle que le **malʾakh**. Traitement définitif réservé à son locus légal, *Vayiqra* 16.
-- **ʿolam** (*ʿolam* / עוֹלָם) — *intraduisible déjà posé* (§3, premier emploi *Genèse* 3:22). Restitué sous le slavon *vekъ* là où les traductions donnent « âges » ou « siècle ». Le livre s'ouvre sur la promesse de les montrer et se referme sur « une heure de l'**ʿolam** ».
+- **ʿolam** (*ʿolam* / עוֹלָם) — *intraduisible déjà posé* (§3, premier emploi *Genèse* 3:22). Restitué sous le slavon *vekъ* là où les traductions donnent « âges » ou « siècle ». Le livre s'ouvre sur la promesse de les montrer et se referme sur « *une heure de l'**ʿolam*** ».
 - **kaḇod** (*kaḇod* / כָּבוֹד) — *intraduisible déjà posé*. Pièce maîtresse du livre sous la forme du ==vêtement== : ce qu'un être du domaine haut a quitté est mis en réserve pour [[ʾAḇraham]]. Même ontologie que la **kaḇod** d'ʾAdam (*Toledot*), et même logique **kaḇod** / *qalal* que *Bereshit* 7-8.
 - **merkaḇah**, **malʾakh**, **mishpat**, **berith**, **goyim**, **tsedaqah**, **shem** — *tous déjà posés*. Ce livre n'introduit ==aucun intraduisible neuf== : il réactive un vocabulaire acquis dans un registre nouveau.
 - *Vocabulaire hébreu restitué et traduit* — *ḥayyot* (les vivants), *ofanim* (les roues), *tardemah* (déjà posé, *Genèse* 15:12), *gan* (le Jardin) : traduits dans le corps, niveau 3 restitué comme repère critique.

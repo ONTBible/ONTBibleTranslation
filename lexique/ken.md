@@ -24,7 +24,7 @@ Il regarde ==en arrière==, vers ce qui vient d'être dit, et déclare que la ch
 
 Le corpus l'écrit ici *khen*, sans dagesh, parce que le mot précédent finit par une voyelle et que le kaf s'amollit à son contact. ==C'est le même mot que *ken*== — la graphie change, pas le vocabulaire.
 
-Ce que la formule dit, le §2.4 le fixe : *et il advint, et demeura conformément à ce qui avait été formulé*. Trois choses y tiennent ensemble, et la troisième est portée par ce mot seul :
+Ce que la formule dit, le §2.4 le fixe : « *et il advint, et demeura conformément à ce qui avait été formulé* ». Trois choses y tiennent ensemble, et la troisième est portée par ce mot seul :
 
 - ==il advint== — la chose a eu lieu ;
 - ==et demeura== — elle n'a pas eu lieu puis cessé ;

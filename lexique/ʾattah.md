@@ -53,7 +53,7 @@ L'ouvrage était décrit ; le pronom le remet dans des mains.
 
 Deuxième office, et celui-là est ==une nécessité mécanique== de la langue.
 
-Quand il faut dire « tu entreras, toi et tes fils et ta **ʾishshah** », le verbe
+Quand il faut dire « *tu entreras, toi et tes fils et ta **ʾishshah*** », le verbe
 ne peut pas porter la suite : sa terminaison dit « tu », et l'on ne coordonne
 pas des gens à une terminaison. ==Il faut d'abord dire le « tu » à voix
 haute.==
@@ -106,8 +106,8 @@ Il faut le dire, parce qu'un lecteur qui cherchera ces formes ici ne les
 trouvera pas.
 
 Le témoin range ==sous des entrées distinctes== le féminin *ʾatt* (אַתְּ) et le
-pluriel *ʾattem* (אַתֶּם). Le corpus écrit emploie les deux — *ʾishshah yefat
-marʾeh ʾatt*, « une **ʾishshah** belle de vue, toi », dit [[ʾAḇram]] à [[Sarai]] à
+pluriel *ʾattem* (אַתֶּם). Le corpus écrit emploie les deux — « *ʾishshah yefat
+marʾeh ʾatt* », « *une **ʾishshah** belle de vue, toi* », dit [[ʾAḇram]] à [[Sarai]] à
 l'entrée de [[Mitsrayim]], et c'est exactement la même construction sans verbe.
 
 Ce sont des ==mots voisins, pas des formes de celui-ci==, et ils mèneront à

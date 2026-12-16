@@ -10,7 +10,7 @@ Les deux *e* se disent comme dans « mer ». Le *ḇ* est un ==bet sans dagesh==
 
 ## L'homme qu'on compte
 
-Une colonne sort d'un pays et le texte la chiffre : *environ six cent mille à pied* — et le mot dont il se sert pour ces hommes-là est celui de cette fiche, au pluriel — *sans compter les petits enfants* (*ragli ha-geḇarim leḇad mi-taf* / רַגְלִי הַגְּבָרִים לְבַד מִטָּף), *Exode* 12:37.
+Une colonne sort d'un pays et le texte la chiffre : « *environ six cent mille à pied* » — et le mot dont il se sert pour ces hommes-là est celui de cette fiche, au pluriel — « *sans compter les petits enfants* » (*ragli ha-geḇarim leḇad mi-taf* / רַגְלִי הַגְּבָרִים לְבַד מִטָּף), *Exode* 12:37.
 
 Voilà le premier office du mot. ==Il compte.== Il ne dit pas « les êtres humains » — cela, c'est **ʾAdam**, l'espèce. Il ne dit pas « les maris », « les compagnons », « ceux d'en face » — cela, c'est **ʾish**, qui dit toujours une relation. Il dit ==les hommes qui pèsent dans un compte==, ceux dont la présence change ce qu'un camp peut faire.
 
@@ -28,19 +28,19 @@ Un mot n'existe que s'il y a une distinction à tenir, et celle-ci se touche du 
 
 Voici ce qu'aucun dictionnaire ne dira, et c'est tout le mot.
 
-Un peuple entier voit venir sa ruine, et le **naḇiʾ** demande : *un mâle enfante-t-il ? Pourquoi donc ai-je vu tout **geḇer** les mains sur ses reins, comme une femme qui accouche ?* (*khol geḇer yadaw ʿal ḥalatsaw ka-yoledah* / כָל גֶּבֶר יָדָיו עַל חֲלָצָיו כַּיּוֹלֵדָה), *Jérémie* 30:6.
+Un peuple entier voit venir sa ruine, et le **naḇiʾ** demande : « *un mâle enfante-t-il ? Pourquoi donc ai-je vu tout **geḇer** les mains sur ses reins, comme une femme qui accouche ?* » (*khol geḇer yadaw ʿal ḥalatsaw ka-yoledah* / כָל גֶּבֶר יָדָיו עַל חֲלָצָיו כַּיּוֹלֵדָה), *Jérémie* 30:6.
 
 L'image ne fonctionne ==que parce que le mot veut dire ce qu'il veut dire==. Mets « homme » à la place, et il ne reste qu'un tableau bizarre. Mets *celui qui prévaut*, et la phrase mord : ceux dont on compte la force sont dans la posture de celle qui n'en a plus.
 
-Le corpus fait ce retournement ==tout le temps==, et c'est pourquoi le mot vit surtout là où il est démenti. Il paraît ==65 fois==, et ==quinze de ces fois sont dans *Iyov*== — plus que dans aucun autre livre. Un homme assis dans la cendre, qui a tout perdu, s'y appelle **geḇer** à chaque tour de parole : *si un **geḇer** meurt, revivra-t-il ?* (*ʾim yamut geḇer ha-yiḥyeh* / אִם יָמוּת גֶּבֶר הֲיִחְיֶה), *Iyov* 14:14.
+Le corpus fait ce retournement ==tout le temps==, et c'est pourquoi le mot vit surtout là où il est démenti. Il paraît ==65 fois==, et ==quinze de ces fois sont dans *Iyov*== — plus que dans aucun autre livre. Un homme assis dans la cendre, qui a tout perdu, s'y appelle **geḇer** à chaque tour de parole : « *si un **geḇer** meurt, revivra-t-il ?* » (*ʾim yamut geḇer ha-yiḥyeh* / אִם יָמוּת גֶּבֶר הֲיִחְיֶה), *Iyov* 14:14.
 
-Et quand la voix du tourbillon lui répond, elle emploie ce mot-là : *ceins donc tes reins comme un **geḇer*** (*ʾezar naʾ khe-geḇer ḥalatseikha* / אֱזָר נָא כְגֶבֶר חֲלָצֶיךָ), *Iyov* 38:3. ==Elle ne lui dit pas d'être fort.== Elle lui dit de se tenir à la place de celui qui est compté, et de répondre.
+Et quand la voix du tourbillon lui répond, elle emploie ce mot-là : « *ceins donc tes reins comme un **geḇer*** » (*ʾezar naʾ khe-geḇer ḥalatseikha* / אֱזָר נָא כְגֶבֶר חֲלָצֶיךָ), *Iyov* 38:3. ==Elle ne lui dit pas d'être fort.== Elle lui dit de se tenir à la place de celui qui est compté, et de répondre.
 
 ## Le mot ne juge rien
 
 Deux versets voisins le prouvent, écrits par la même main et bâtis pareil.
 
-*Maudit le **geḇer** qui se confie en l'**ʾAdam*** (*ʾarur ha-geḇer* / אָרוּר הַגֶּבֶר), *Jérémie* 17:5. Cinq lignes plus bas : *doté le **geḇer** qui se confie en **YHWH*** (*barukh ha-geḇer* / בָּרוּךְ הַגֶּבֶר), *Jérémie* 17:7.
+« *Maudit le **geḇer** qui se confie en l'**ʾAdam*** » (*ʾarur ha-geḇer* / אָרוּר הַגֶּבֶר), *Jérémie* 17:5. Cinq lignes plus bas : « *doté le **geḇer** qui se confie en **YHWH*** » (*barukh ha-geḇer* / בָּרוּךְ הַגֶּבֶר), *Jérémie* 17:7.
 
 Même mot, deux issues opposées. ==La force de celui qu'on nomme n'est pas en cause== ; ce qui décide est l'objet de son appui. Le mot dit ce que l'homme pèse, jamais ce qu'il vaut.
 
@@ -48,7 +48,7 @@ Même mot, deux issues opposées. ==La force de celui qu'on nomme n'est pas en c
 
 Reste la ligne où les deux familles du corpus se rencontrent, et il faut la citer telle quelle.
 
-*Moi, le **geḇer** qui a vu le **ʿoni*** (*ʾani ha-geḇer raʾah ʿoni* / אֲנִי הַגֶּבֶר רָאָה עֳנִי), *Lamentations* 3:1.
+« *Moi, le **geḇer** qui a vu le **ʿoni*** » (*ʾani ha-geḇer raʾah ʿoni* / אֲנִי הַגֶּבֶר רָאָה עֳנִי), *Lamentations* 3:1.
 
 Le mot de celui qui prévaut, et le mot de la courbure sous laquelle on ploie, dans la même bouche et dans la même proposition. ==Il ne dit pas qu'il a cessé d'être un **geḇer**.== Il dit qu'un **geḇer** est celui à qui cela est arrivé — et c'est la phrase qui ouvre le chapitre le plus long du livre.
 

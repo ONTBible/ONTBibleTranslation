@@ -14,11 +14,11 @@ Un homme tend un objet à un autre et dit trois mots : ==*hakker naʾ*==, « rec
 
 Ça arrive ==trois fois dans *Bereshit*==, et jamais ailleurs dans le témoin. Les trois fois, quelque chose se referme.
 
-Yehudah a laissé un sceau, un cordon et un bâton en gage à une femme qu'il a prise au bord de la route. Trois mois plus tard, on lui annonce que sa belle-fille est enceinte ; il ordonne qu'on la brûle. Elle fait porter les trois objets et dit : *reconnais donc à qui sont ce sceau, ce cordon, ce bâton*. ==Il reconnaît.== Et ce qu'il dit ensuite n'est pas une information reçue : c'est un homme rattrapé.
+Yehudah a laissé un sceau, un cordon et un bâton en gage à une femme qu'il a prise au bord de la route. Trois mois plus tard, on lui annonce que sa belle-fille est enceinte ; il ordonne qu'on la brûle. Elle fait porter les trois objets et dit : « *reconnais donc à qui sont ce sceau, ce cordon, ce bâton* ». ==Il reconnaît.== Et ce qu'il dit ensuite n'est pas une information reçue : c'est un homme rattrapé.
 
-Les frères de Yosef trempent la tunique dans le sang d'un bouc et la portent à leur père. *Reconnais donc si c'est la tunique de ton fils.* ==Il reconnaît==, et il déchire ses vêtements.
+Les frères de Yosef trempent la tunique dans le sang d'un bouc et la portent à leur père. « *Reconnais donc si c'est la tunique de ton fils.* » ==Il reconnaît==, et il déchire ses vêtements.
 
-Et la troisième est la plus terrible, parce que ==celui qui tend l'objet ne sait pas ce qu'il tend==. [[Yaʿaqoḇ]] fouillé par Laḇan lui dit : *reconnais pour toi ce qui est à toi chez moi, et prends-le* — puis ajoute que celui chez qui l'on trouvera les dieux ==ne vivra pas==. Il ignore que Rachel les a pris, et qu'elle est assise dessus.
+Et la troisième est la plus terrible, parce que ==celui qui tend l'objet ne sait pas ce qu'il tend==. [[Yaʿaqoḇ]] fouillé par Laḇan lui dit : « *reconnais pour toi ce qui est à toi chez moi, et prends-le* » — puis ajoute que celui chez qui l'on trouvera les dieux ==ne vivra pas==. Il ignore que Rachel les a pris, et qu'elle est assise dessus.
 
 ## Ce que le mot fait vraiment
 
@@ -26,7 +26,7 @@ Regarde la scène de *Bereshit* 42, où le mot paraît ==deux fois dans un seul 
 
     וַיַּרְא יוֹסֵף אֶת אֶחָיו וַיַּכִּרֵם וַיִּתְנַכֵּר אֲלֵיהֶם
 
-Yosef voit ses frères. Il les *hikkir* — ==il les reconnaît==. Et dans le même souffle il se *wa-yitnakker* : ==la même racine retournée sur soi==, « il se rendit étranger à eux ».
+Yosef voit ses frères. Il les *hikkir* — ==il les reconnaît==. Et dans le même souffle il se *wa-yitnakker* : ==la même racine retournée sur soi==, « *il se rendit étranger à eux* ».
 
 Un mot, deux directions. ==Ranger quelqu'un du dedans, ou se ranger soi-même du dehors.==
 
@@ -49,7 +49,7 @@ Et le témoin le confirme par la grammaire : sur les ==49 emplois== du verbe, ==
 
 Un dernier trait, et il est dans le même *Bereshit* 42. Le verset qui suit dit :
 
-*Et il les reconnut, et eux ne le reconnurent pas.*
+« *Et il les reconnut, et eux ne le reconnurent pas.* »
 
 Les deux propositions emploient le même verbe. ==La différence n'est pas dans l'information disponible== — elle est identique des deux côtés. Elle est dans ce que chacun porte.
 

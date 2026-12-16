@@ -90,7 +90,7 @@ que le français rend par autre chose.
 
 > « *hinneh naʾ ʿatsarani **YHWH** mi-ledet* »
 
-« Voici, **YHWH** m'a retenue ==d'enfanter== ». Mot à mot : ==retenue hors
+« *Voici, **YHWH** m'a retenue ==d'enfanter==* ». Mot à mot : ==retenue hors
 d'enfanter==. Ce dont on est empêché est ce dont on est ==tenu à distance==, et
 c'est la préposition du départ qui le dit. Le français emploie « de » et ne
 montre rien.
@@ -104,7 +104,7 @@ C'est étrange une seconde, puis c'est limpide : ==une comparaison est un
 
 > « *gadol ʿawoni mi-nesoʾ* »
 
-Le verrouillé rend « mon iniquité est trop grande à porter ». Mot à mot :
+Le verrouillé rend « *mon iniquité est trop grande à porter* ». Mot à mot :
 ==grande, mon iniquité, hors de la porter== — elle a dépassé le point où l'on
 peut encore la soulever.
 

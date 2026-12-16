@@ -69,15 +69,15 @@ traducteur.
 Le même mot fait deux autres offices, avec la même graphie.
 
 ==Il introduit un contenu.== *Bereshit* 6, à propos des **nefilim** :
-*ʾasher yavoʾu benei ha-**ʾElohim** ʾel benot ha-ʾadam* — « quand / que les fils
-d'**ʾElohim** venaient vers les filles de l'humain ». Ici *ʾasher* ne relie pas
+« *ʾasher yavoʾu benei ha-**ʾElohim** ʾel benot ha-ʾadam* » — « *quand / que les fils
+d'**ʾElohim** venaient vers les filles de l'humain* ». Ici *ʾasher* ne relie pas
 à un nom : il ouvre une proposition entière.
 
 ==Et le témoin sépare ce que la langue avait soudé.== L'hébreu forme des
 conjonctions en collant une préposition devant : *kaʾasher* (כַּאֲשֶׁר),
-« comme, lorsque », que le corpus emploie huit fois — *wa-yehi kaʾasher hiqriv
-lavoʾ Mitsraymah*, « et il advint, lorsqu'il approcha d'entrer vers
-[[Mitsrayim]] ».
+« comme, lorsque », que le corpus emploie huit fois — « *wa-yehi kaʾasher hiqriv
+lavoʾ Mitsraymah* », « *et il advint, lorsqu'il approcha d'entrer vers
+[[Mitsrayim]]* ».
 
 Or le témoin range *kaʾasher* sous ==une autre entrée== que *ʾasher* nu. Ce
 n'est pas un fait du récit, c'est une décision de lexicographe — et elle a une

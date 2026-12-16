@@ -62,7 +62,7 @@ Que la tradition hénochienne ait été *courante* dans le judaïsme du Second T
 
 Il y a un fait que le corpus relève et qui pèse lourd : ==les **shliḥim** de Yeshua tenaient cette tradition pour réelle==.
 
-*Igeret Yehudah* parle des **malʾakhim** « qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure » — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Et quelques versets plus loin, il ==cite nommément Ḥanokh== et sa prophétie.
+*Igeret Yehudah* parle des **malʾakhim** « *qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure* » — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Et quelques versets plus loin, il ==cite nommément Ḥanokh== et sa prophétie.
 
 Ce n'est pas une allusion littéraire. Une lettre de la *Berit Hadashah* cite comme **daḇar** prophétique un texte du courant hénochien, et son auteur suppose que ses lecteurs le connaissent.
 
@@ -72,7 +72,7 @@ C'est pourquoi ce **shem** ne se lit pas comme celui d'un personnage secondaire 
 
 ## Voir aussi
 
-Le même **shem**, porté par un autre : [[Ḥanokh-fils-de-Qayin]] — le fils du banni, dont le père donne le nom à la première ville du monde. Le corpus relève lui-même les deux ==Ḥanokh== dans les deux lignées, et en tire que *l'humanité reste une, même divisée*.
+Le même **shem**, porté par un autre : [[Ḥanokh-fils-de-Qayin]] — le fils du banni, dont le père donne le nom à la première ville du monde. Le corpus relève lui-même les deux ==Ḥanokh== dans les deux lignées, et en tire que « *l'humanité reste une, même divisée* ».
 
 Sa lignée : [[Metoushelaḥ]] son fils, qui vivra plus longtemps que quiconque, puis [[Lamekh-fils-de-Metoushelaḥ]] et [[Noaḥ]].
 

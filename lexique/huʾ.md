@@ -63,15 +63,15 @@ pronom==, il y a trois mille ans.
 
 Deuxième emploi, et il est décisif pour les généalogies.
 
-*huʾ hayah ʾaḇi* — « c'est lui qui fut le père de ». La formule ne dit pas la
+« *huʾ hayah ʾaḇi* » — « *c'est lui qui fut le père de* ». La formule ne dit pas la
 naissance : elle dit ==l'inauguration d'une chose durable==.
 
-- Yaḇal — *huʾ hayah ʾaḇi yosheḇ ʾohel u-miqneh* : le père de ceux qui habitent
-  sous la tente avec du bétail.
-- Youḇal — *huʾ hayah ʾaḇi kol tofes kinnor we-ʿugaḇ* : le père de tous ceux qui
-  manient la lyre et la flûte.
-- [[Nimrod]] — *huʾ heḥel li-hyot **gibbor** ba-ʾaretz* : c'est lui qui
-  ==inaugura== d'être **gibbor** sur la Terre.
+- Yaḇal — « *huʾ hayah ʾaḇi yosheḇ ʾohel u-miqneh* » : « *le père de ceux qui habitent
+  sous la tente avec du bétail* ».
+- Youḇal — « *huʾ hayah ʾaḇi kol tofes kinnor we-ʿugaḇ* » : « *le père de tous ceux qui
+  manient la lyre et la flûte* ».
+- [[Nimrod]] — « *huʾ heḥel li-hyot **gibbor** ba-ʾaretz* » : « *c'est lui qui
+  ==inaugura== d'être **gibbor** sur la Terre* ».
 
 Sans le pronom, ces phrases diraient qu'un homme a eu des descendants. Avec
 lui, elles disent que ==quelque chose a commencé à cet endroit== et n'a plus
@@ -120,8 +120,8 @@ trente-huit au masculin, quinze en הִוא et deux en הִיא. Les quatre
 identifications de *Bereshit* 14, les formules de fondation de *Bereshit* 4,
 *Bereshit* 9, *Bereshit* 10 et *Bereshit* 19, les clauses sans verbe de
 *Bereshit* 3, *Bereshit* 6 et *Bereshit* 14. Les quatre fleuves de
-*Bereshit* 2 emploient la même construction identifiante — *huʾ ha-soḇeḇ*,
-« c'est lui qui entoure ».
+*Bereshit* 2 emploient la même construction identifiante — « *huʾ ha-soḇeḇ* »,
+« *c'est lui qui entoure* ».
 
 ## Formes
 

@@ -22,7 +22,7 @@ Une chose la rattache à ce que la maison quitte, et il faut dire d'où elle vie
 
 C'est ==le lieu où un voyage s'arrête sans avoir abouti==.
 
-Le verset dit la destination sans ambiguïté : [[Teraḥ]] prend son fils, son petit-fils et sa belle-fille, et ils sortent d'Ur ==pour aller au pays de [[Kenaʿan]]==. Puis la phrase se casse : *ils arrivèrent jusqu'à Ḥaran, et ils s'y établirent*. On ne saura jamais pourquoi. Le texte n'invoque ni obstacle, ni fatigue, ni changement d'avis.
+Le verset dit la destination sans ambiguïté : [[Teraḥ]] prend son fils, son petit-fils et sa belle-fille, et ils sortent d'Ur ==pour aller au pays de [[Kenaʿan]]==. Puis la phrase se casse : « *ils arrivèrent jusqu'à Ḥaran, et ils s'y établirent* ». On ne saura jamais pourquoi. Le texte n'invoque ni obstacle, ni fatigue, ni changement d'avis.
 
 Ils s'y établissent — le verbe est celui qu'on emploie pour ==s'asseoir==, prendre racine. Et [[Teraḥ]] y meurt, à deux cent cinq ans, ==à mi-chemin==. C'est la seule mort du corpus qui tombe au milieu d'une route.
 

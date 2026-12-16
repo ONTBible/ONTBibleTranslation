@@ -15,7 +15,7 @@ De *yaḇal* (*yaḇal* / יָבָל) — conduire, mener. Le nom porte exacteme
 
 Il est dit ==père de ceux qui habitent sous la tente et parmi les troupeaux==.
 
-Pas le premier berger : ==le père d'un mode de vie==. La formule du corpus est celle de la paternité fondatrice — *père de tous ceux qui* — et elle nomme un commencement, pas une invention.
+Pas le premier berger : ==le père d'un mode de vie==. La formule du corpus est celle de la paternité fondatrice — « *père de tous ceux qui* » — et elle nomme un commencement, pas une invention.
 
 Ce mode-là répond à celui de son ancêtre. [[Qayin]] avait bâti une ville, ==ce qui ne bouge pas==, parce que le sol lui refusait sa force. Son descendant fonde l'inverse : ==la maison qu'on plie et qu'on emporte==, qui suit les bêtes et n'appartient à aucun lieu.
 

@@ -14,7 +14,7 @@ Un enfant est posé sur le fleuve dans une caisse enduite de poix, parce qu'un r
 a ordonné qu'on jette les garçons. Une fille de ce roi le trouve, le garde, et
 c'est ==elle== qui le nomme : ==Mosheh== (*Mosheh* / מֹשֶׁה).
 
-Le texte donne la raison qu'elle en donne : *parce que je l'ai tiré des eaux*.
+Le texte donne la raison qu'elle en donne : « *parce que je l'ai tiré des eaux* ».
 En hébreu, *mashah* (מָשָׁה) veut dire ==tirer hors de l'eau==. Et la forme du
 nom est active : non pas « celui qui a été tiré », mais ==celui qui tire==.
 
@@ -38,15 +38,15 @@ qui traverse transmet une profondeur.
 
 ## La face, le dos, et ce que ça nous apprend
 
-C'est à lui qu'il est dit : *tu ne peux pas voir ma face et vivre*. On le place
+C'est à lui qu'il est dit : « *tu ne peux pas voir ma face et vivre* ». On le place
 dans le creux d'un rocher, une main le couvre, et il ne voit qu'==un dos==.
 
 La scène passe souvent pour un refus. Elle n'en est pas un — elle décrit ==une
 contrainte de structure==. Ce qui est vu là est un mode de présence emprunté, et
 d'un mode emprunté on ne peut voir que le mode. Le corpus le dit ailleurs sans
 détour : ce dos est ==celui d'un **malʾakh**==, et c'est pourquoi il n'y a jamais
-contradiction entre *« **YHWH** lui apparut »* et *« le **malʾakh** de **YHWH**
-lui apparut »*. C'est le même événement, dit une fois par sa source, une fois par
+contradiction entre « ***YHWH** lui apparut* » et « *le **malʾakh** de **YHWH**
+lui apparut* ». C'est le même événement, dit une fois par sa source, une fois par
 son vêtement.
 
 ## Ce que la fiche porte, et ce qui reste à venir

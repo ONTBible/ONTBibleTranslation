@@ -138,7 +138,7 @@ Donc [[ʾAḇram]] n'est pas dans un désert. Il est ==au point le plus visible 
 pays d'un autre==, sans rien pour l'y tenir.
 
 Et c'est là, sous cet arbre-là, que **YHWH** ==se laisse voir de lui== et lui
-dit : *à ta semence je donnerai cette terre*. Première halte, première fois
+dit : « *à ta semence je donnerai cette terre* ». Première halte, première fois
 qu'il se laisse voir dans le pays, première parole de la promesse — ==toutes au
 même endroit==. Et [[ʾAḇram]] y bâtit un autel (*mizbeaḥ* / מִזְבֵּחַ) à **YHWH**, qui s'était laissé voir de lui (*Bereshit* 12:7).
 

@@ -18,7 +18,7 @@ C'est le fait qui demande d'être relevé, parce qu'il est facile à manquer et 
 
 Le corpus construit deux généalogies parallèles, et il y met délibérément des noms qui se répondent. [[Ḥanokh-fils-de-Qayin]] et [[Ḥanokh-qui-marche-avec-ʾElohim]]. [[Lamekh-fils-de-Metoushael]] et [[Lamekh-fils-de-Metoushelaḥ]]. [[Metoushaʾel]] et [[Metoushelaḥ]]. Et ici [[Qayin]] et ==Qenan==.
 
-Ce n'est pas une pauvreté d'invention : c'est ==une thèse sur l'humanité==. La glose du corpus le dit — *l'humanité reste une, même divisée*. Les deux lignées ne sont pas deux espèces, l'une mauvaise et l'autre bonne. Elles portent les mêmes noms, et se distinguent par ==ce qu'elles font==.
+Ce n'est pas une pauvreté d'invention : c'est ==une thèse sur l'humanité==. La glose du corpus le dit — « *l'humanité reste une, même divisée* ». Les deux lignées ne sont pas deux espèces, l'une mauvaise et l'autre bonne. Elles portent les mêmes noms, et se distinguent par ==ce qu'elles font==.
 
 Car la différence est là, et elle est nette. La ligne de [[Qayin]] bâtit, forge, chante la vengeance. Celle de [[Shet]] — celle de ==Qenan== — est celle où, au temps d'[[ʾEnosh]], ==l'on commence à invoquer le **Shem** de **YHWH**==.
 

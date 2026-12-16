@@ -26,9 +26,9 @@ Titre & **shem** — *Bereshit* (בְּרֵאשִׁית) : le premier mot du liv
 
 ## Régime d'auteur
 
-*Restitution.* *Bereshit* ne nomme pas son auteur, et rien de ce qu'il raconte ne se passe sous les yeux de [[Mosheh]] : tout y précède sa naissance. Le livre appartient pourtant à la Torah que le corpus entier rattache à lui — « le livre de la Torah de Mosheh », disent *Yehoshua* et *Nehemyah*.
+*Restitution.* *Bereshit* ne nomme pas son auteur, et rien de ce qu'il raconte ne se passe sous les yeux de [[Mosheh]] : tout y précède sa naissance. Le livre appartient pourtant à la Torah que le corpus entier rattache à lui — « *le livre de la Torah de Mosheh* », disent *Yehoshua* et *Nehemyah*.
 
-Ce rattachement est une ==autorité==, non une signature, et la Torah le laisse voir elle-même. *Devarim* raconte la mort et l'ensevelissement de Mosheh : on n'écrit pas sa propre mort. *Genèse* 12:6 note que « le [[Kenaʿani]] était alors dans le pays » — un regard qui sait que ce n'est plus le cas. Et les Sages le savaient bien avant nous : le Talmud attribue à [[Yehoshuaʿ]] les derniers versets de la Torah (*Bava Batra* 14b-15a).
+Ce rattachement est une ==autorité==, non une signature, et la Torah le laisse voir elle-même. *Devarim* raconte la mort et l'ensevelissement de Mosheh : on n'écrit pas sa propre mort. *Genèse* 12:6 note que « *le [[Kenaʿani]] était alors dans le pays* » — un regard qui sait que ce n'est plus le cas. Et les Sages le savaient bien avant nous : le Talmud attribue à [[Yehoshuaʿ]] les derniers versets de la Torah (*Bava Batra* 14b-15a).
 
 Le régime dit donc ==à qui appartient== ce qui est transmis, non quelle main a tenu le calame. Pour *Bereshit*, cela veut dire une chose précise : tout ce que le livre rapporte s'est passé avant Mosheh, et il le rend sous l'autorité de celui à qui **YHWH** parlait face à face.
 
@@ -54,7 +54,7 @@ Le dernier resserrement est une famille, et le livre se ferme hors du pays : Yos
 
 *Ce que les couleurs disent.* Un mot en or est un intraduisible : il reste en hébreu parce que le français le trahirait, et on ouvre sa fiche en le touchant. Un nom en terre brûlée est un **shem** — une personne, un lieu, un peuple —, et sa fiche dit ce que le nom porte. Le bordeaux souligne, sans rien ouvrir.
 
-*Des formules fixes.* « **ʾElohim** formula » : la parole qui accomplit ce qu'elle énonce. « Et il advint, et demeura conformément à ce qui avait été formulé. » Et « **ʾElohim** examina et constata que c'était **toḇ** » — ni beau ni bien : ==ajusté à ce pour quoi c'est fait==.
+*Des formules fixes.* « ***ʾElohim** formula* » : la parole qui accomplit ce qu'elle énonce. « *Et il advint, et demeura conformément à ce qui avait été formulé.* » Et « ***ʾElohim** examina et constata que c'était **toḇ*** » — ni beau ni bien : ==ajusté à ce pour quoi c'est fait==.
 
 *L'**ʾAdam**.* Un seul mot pour le personnage et pour l'espèce, parce que l'hébreu n'en a qu'un. C'est l'article qui les départage, et l'ONT le garde là où le verset l'écrit : **ha-ʾAdam**. Sa parenté avec l'**ʾadamah**, le sol dont il est tiré, se voit dans les lettres : deux mots d'or côte à côte.
 
@@ -64,7 +64,7 @@ Le dernier resserrement est une famille, et le livre se ferme hors du pays : Yos
 
 ## Vue d'ensemble
 
-*Le livre se découpe lui-même.* Une formule y revient onze fois : « *ʾelleh toledot* » (אֵלֶּה תּוֹלְדוֹת), « *voici les engendrements de…* » — une fois *zeh sefer toledot*, « voici le livre des engendrements ». Le mot ne dit pas une liste de noms mais ==ce qui est sorti de== : il s'applique d'abord aux **shamayim** et à l'**ʾeretz**, ce qui interdit d'y voir une simple généalogie.
+*Le livre se découpe lui-même.* Une formule y revient onze fois : « *ʾelleh toledot* » (אֵלֶּה תּוֹלְדוֹת), « *voici les engendrements de…* » — une fois « *zeh sefer toledot* », « *voici le livre des engendrements* ». Le mot ne dit pas une liste de noms mais ==ce qui est sorti de== : il s'applique d'abord aux **shamayim** et à l'**ʾeretz**, ce qui interdit d'y voir une simple généalogie.
 
 Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav en reçoit deux :
 
@@ -94,7 +94,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 
 *Le **mabbul** défait ce que le commencement avait séparé.* Les eaux d'en haut et d'en bas se rejoignent ; le monde ne disparaît pas, il ==retourne à l'indistinct==. Puis une **Ruaḥ** repasse sur l'**ʾeretz**, comme elle planait sur les eaux au commencement, et tout est séparé de nouveau. La **Berith** qui suit est unilatérale : **ʾElohim** seul s'engage, et Noaḥ n'a rien à promettre.
 
-*Les noms portent.* Le livre explique sans cesse les noms qu'il donne. [[Ḥawwah]], la vivante. [[Peleg]], « car en ses jours l'**ʾeretz** fut partagée ». [[Baḇel]], la confusion. [[Yishmaʿeʾl]], « **ʾEl** entend ». [[ʾAḇram]] devenu [[ʾAḇraham]], père d'une multitude de **goyim**. C'est pourquoi l'ONT ne les traduit pas, et pourquoi chaque **shem** a sa fiche : ==le nom est la désignation de la nature==, non une étiquette posée dessus.
+*Les noms portent.* Le livre explique sans cesse les noms qu'il donne. [[Ḥawwah]], la vivante. [[Peleg]], « *car en ses jours l'**ʾeretz** fut partagée* ». [[Baḇel]], la confusion. [[Yishmaʿeʾl]], « **ʾEl** entend ». [[ʾAḇram]] devenu [[ʾAḇraham]], père d'une multitude de **goyim**. C'est pourquoi l'ONT ne les traduit pas, et pourquoi chaque **shem** a sa fiche : ==le nom est la désignation de la nature==, non une étiquette posée dessus.
 
 *Les nombres se comptent.* Une généalogie ne donne que des nombres, et ils sont faits pour être additionnés. Qui fait la somme voit [[Metoushelaḥ]] mourir l'année même des eaux. Le texte ne fait jamais l'addition lui-même ; les gloses la posent, sans en tirer de sens.
 
@@ -113,7 +113,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 *Ces lectures viennent après, et c'est ici qu'elles ont leur place* — non dans le corps, où *Bereshit* parle à ses premiers lecteurs.
 
 - *Bereshit ha-Yohanan* (n° 47) porte son nom ONT pour une raison : la *besorah* de Yohanan s'ouvre sur le premier mot de ce livre. Comment y lire ce qui suit — le *Logos* comme le **Daḇar** de *Bereshit* 1 — est une décision réservée, qui se prendra à son lieu.
-- *Matityahu* (n° 45) s'ouvre sur « le livre des engendrements de Yeshua » : la formule de *Genèse* 5:1, telle que la Septante l'avait mise en grec. *Luqas* (n° 46) fait remonter la sienne jusqu'à l'**ʾAdam**, « fils d'**ʾElohim** ».
+- *Matityahu* (n° 45) s'ouvre sur « *le livre des engendrements de Yeshua* » : la formule de *Genèse* 5:1, telle que la Septante l'avait mise en grec. *Luqas* (n° 46) fait remonter la sienne jusqu'à l'**ʾAdam**, « fils d'**ʾElohim** ».
 - *El ha-Romiyim* (n° 49), *El ha-Galatiyim* (n° 52) et *Igeret Yaʿaqov* (n° 59) citent *Genèse* 15:6 : l'**ʾemunah** d'ʾAvram comptée en **tsedaqah**. Et Shaul lit l'**ʾAdam** comme la figure de celui qui devait venir (*El ha-Romiyim* 5) : c'est la lecture rétrospective par excellence, et c'est pourquoi elle reste ici.
 - *Igeret ha-Ivrim* (n° 61) bâtit un chapitre sur [[Malki-tsedeq]], et en fait défiler un autre de témoins de l'**ʾemunah** : Heḇel, Ḥanokh, Noaḥ, ʾAḇraham, Sarah, Yitsḥaq, Yaʿaqoḇ, Yosef.
 - *Igeret Kefa* (n° 60 et 68) et *Igeret Yehudah* (n° 69) rappellent Noaḥ, [[Sedom]] et [[ʿAmorah]] ; Yehudah cite Ḥanokh nommément.

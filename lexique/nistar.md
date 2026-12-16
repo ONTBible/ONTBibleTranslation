@@ -12,7 +12,7 @@ Fin de la Torah. Un vieil homme parle devant tout le peuple rassemblé. Il vient
 
 Puis il s'arrête, et dit une phrase qui ==referme ce qu'il vient d'ouvrir== : *ha-nistarot la-YHWH ʾEloheinu* (הַנִּסְתָּרֹת לַיהוָה אֱלֹהֵינוּ) — ce qui est voilé est à **YHWH** notre **ʾElohim** — *we-ha-niglot lanu u-le-ḇaneinu* (וְהַנִּגְלֹת לָׄנׄוּׄ וּׄלְׄבָׄנֵׄיׄנׄוּׄ) — et ce qui est découvert est à nous et à nos fils.
 
-Maintenant regarde ce que les scribes ont fait de ce verset-là, et d'aucun autre alentour. Au-dessus de *lanu ulevaneinu*, « à nous et à nos fils », ils ont posé ==dix points==, un par lettre. Le témoin les porte encore ; ils sont dans la ligne ci-dessus, au-dessus des lettres. Personne, dans toute la tradition, n'a jamais su dire avec certitude ce qu'ils signalent.
+Maintenant regarde ce que les scribes ont fait de ce verset-là, et d'aucun autre alentour. Au-dessus de « *lanu ulevaneinu* », « *à nous et à nos fils* », ils ont posé ==dix points==, un par lettre. Le témoin les porte encore ; ils sont dans la ligne ci-dessus, au-dessus des lettres. Personne, dans toute la tradition, n'a jamais su dire avec certitude ce qu'ils signalent.
 
 ==Le verset qui nomme le voilé porte sur lui-même une marque que personne ne sait lire.==
 

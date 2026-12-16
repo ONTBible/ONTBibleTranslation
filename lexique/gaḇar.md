@@ -22,13 +22,13 @@ Ce qu'il faut entendre dans ce verbe est donc très concret, et ce n'est pas « 
 
 Va voir la scène où le mot montre entièrement sa mécanique, parce qu'elle le fait paraître ==deux fois, pour les deux camps==.
 
-Une bataille dans le désert. [[Mosheh]] est sur la colline, les mains levées. Et le texte : *quand [[Mosheh]] levait sa main, Israel l'emportait* (*we-gaḇar Yisraʾel* / וְגָבַר יִשְׂרָאֵל) ; *et quand il reposait sa main, Amaleq l'emportait* (*we-gaḇar ʿAmaleq* / וְגָבַר עֲמָלֵק), *Exode* 17:11.
+Une bataille dans le désert. [[Mosheh]] est sur la colline, les mains levées. Et le texte : « *quand [[Mosheh]] levait sa main, Israel l'emportait* » (*we-gaḇar Yisraʾel* / וְגָבַר יִשְׂרָאֵל) ; « *et quand il reposait sa main, Amaleq l'emportait* » (*we-gaḇar ʿAmaleq* / וְגָבַר עֲמָלֵק), *Exode* 17:11.
 
 Le même verbe pour les deux. ==Il ne désigne pas un camp, il désigne une position dans un rapport== — et cette position se renverse à chaque fois qu'un bras retombe. Un mot qui nommerait une qualité ne pourrait pas basculer d'un côté à l'autre dans une seule phrase.
 
 ## Ce que le verbe refuse
 
-Et voici la ligne qui empêche d'en faire un éloge de la force. Un chant dit : *car ce n'est pas par la vigueur qu'un **ʾish** l'emporte* (*ki loʾ ḇe-khoaḥ yigbar ʾish* / כִּי לֹא בְכֹחַ יִגְבַּר אִישׁ), *1 Samuel* 2:9.
+Et voici la ligne qui empêche d'en faire un éloge de la force. Un chant dit : « *car ce n'est pas par la vigueur qu'un **ʾish** l'emporte* » (*ki loʾ ḇe-khoaḥ yigbar ʾish* / כִּי לֹא בְכֹחַ יִגְבַּר אִישׁ), *1 Samuel* 2:9.
 
 Le verbe est là, ==et la vigueur lui est retirée==. On peut donc l'emporter sans vigueur, et avoir de la vigueur sans l'emporter : ce sont deux choses, et l'hébreu les tient séparées. Ce que la phrase dit vraiment est plus simple encore — ==l'emportement est une place, et les places se donnent==.
 
@@ -38,11 +38,11 @@ C'est la même distinction que le corpus tient entre le **gibbor** et la **geḇ
 
 Le mot sert enfin à dire ce qui gagne à la fin, et là il change de sujet sans changer de sens.
 
-*Car autant les **shamayim** sont hauts au-dessus de l'**ʾeretz*** (*ki khi-gḇoah shamayim* / כִּי כִגְבֹהַּ שָׁמַיִם), *autant son **Ḥesed** l'emporte sur ceux qui le craignent* (*gaḇar ḥasdo* / גָּבַר חַסְדּוֹ), *Psaumes* 103:11.
+« *Car autant les **shamayim** sont hauts au-dessus de l'**ʾeretz*** » (*ki khi-gḇoah shamayim* / כִּי כִגְבֹהַּ שָׁמַיִם), « *autant son **Ḥesed** l'emporte sur ceux qui le craignent* » (*gaḇar ḥasdo* / גָּבַר חַסְדּוֹ), *Psaumes* 103:11.
 
 Regarde ce verset deux fois, parce qu'il porte ==les deux racines de cette famille de fiches dans une seule ligne== : la hauteur qui mesure l'écart, et l'emportement qui décide de l'issue. Ce qui est au-dessus n'est pas une armée : c'est une fidélité tenue. Et le verbe des eaux du **mabbul** est celui-là même qui dit ce qui a, cette fois, ==recouvert== le reste.
 
-L'autre lieu où il désigne un aîné fonctionne pareil : *car Yehudah l'emporta sur ses frères* (*ki Yehudah gaḇar be-ʾeḥaw* / כִּי יְהוּדָה גָּבַר בְּאֶחָיו), *1 Chroniques* 5:2 — non parce qu'il était le plus fort, mais parce que le rang est passé par lui.
+L'autre lieu où il désigne un aîné fonctionne pareil : « *car Yehudah l'emporta sur ses frères* » (*ki Yehudah gaḇar be-ʾeḥaw* / כִּי יְהוּדָה גָּבַר בְּאֶחָיו), *1 Chroniques* 5:2 — non parce qu'il était le plus fort, mais parce que le rang est passé par lui.
 
 ## Ce sur quoi cette fiche repose
 

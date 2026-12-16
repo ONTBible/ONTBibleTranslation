@@ -8,7 +8,7 @@ Aucune lettre difficile ici. Le *s* est un ==samekh==, toujours sourd : jamais l
 
 ## La salle qu'on vide
 
-Un homme monte l'escalier d'une chambre haute, en été. Il dit sept mots au roi assis là : *j'ai un **daḇar** de **seter** pour toi, ô roi* (*deḇar seter* / דְּבַר סֵתֶר). Le roi lève la main, et tous ceux qui se tenaient dans la salle sortent.
+Un homme monte l'escalier d'une chambre haute, en été. Il dit sept mots au roi assis là : « *j'ai un **daḇar** de **seter** pour toi, ô roi* » (*deḇar seter* / דְּבַר סֵתֶר). Le roi lève la main, et tous ceux qui se tenaient dans la salle sortent.
 
 Regarde ce qui vient d'arriver. ==Rien n'a encore été dit.== Aucune chose n'a changé de mains, aucune nouvelle n'a été livrée. Ce qui a changé, c'est ==la pièce== : elle est devenue un endroit d'où l'on n'est pas vu. Et c'est là, seulement là, que le poignard sort.
 

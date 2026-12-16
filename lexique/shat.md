@@ -90,7 +90,7 @@ Il faut lire les deux passages ensemble, parce que le corpus les a écrits avec
 ==le même verbe et le même objet==.
 
 Dans le Jardin, la sentence tombe sur le *naḥash* : *we-ʾeiḇah* ==ʾashit==
-(אָשִׁית) — « et une inimitié, je poserai » — entre toi et l'**ʾishshah**, entre
+(אָשִׁית) — « *et une inimitié, je poserai* » — entre toi et l'**ʾishshah**, entre
 ta semence et sa semence.
 
 À la fin du chapitre suivant, hors du Jardin, le même mot revient dans une

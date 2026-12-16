@@ -34,7 +34,7 @@ C'est une femme qui connaît le droit et qui s'en sert.
 
 ## Où ce nom s'arrête
 
-En *Bereshit* 17, dans la même scène qui reformule celui de son **ʾish**, **ʾElohim** dit : *Sarai sa **ʾishshah**, tu ne l'appelleras plus Sarai — car [[Sarah]] est son **shem**.*
+En *Bereshit* 17, dans la même scène qui reformule celui de son **ʾish**, **ʾElohim** dit : « *Sarai sa **ʾishshah**, tu ne l'appelleras plus Sarai — car [[Sarah]] est son **shem**.* »
 
 Une seule lettre tombe. ==Le possessif==. Ce qui l'attachait à une maison la quitte, et la dignité reste sans propriétaire.
 

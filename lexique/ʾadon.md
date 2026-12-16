@@ -50,7 +50,7 @@ Un chapitre plus loin, [[Lot]] dit les mêmes consonnes à deux **malʾakhim**, 
 
 ==Le même mot, les mêmes voyelles, deux entrées différentes.== En 18:3 le qamets est rangé sous l'ordinaire ; en 19:18 le même qamets est rangé sous le titre. ==Ce n'est donc pas la graphie qui décide== — c'est ce qu'on a jugé de la scène.
 
-La glose verrouillée de *Bereshit* 18 le disait déjà : *le texte ne résout pas*. Le témoin ne le résout pas davantage — ==il hésite exactement là où l'ONT hésite== (§4.11).
+La glose verrouillée de *Bereshit* 18 le disait déjà : « *le texte ne résout pas* ». Le témoin ne le résout pas davantage — ==il hésite exactement là où l'ONT hésite== (§4.11).
 
 ## Voir aussi
 

@@ -47,8 +47,8 @@ définitivement quelque chose, c'est souvent ce mot-là qu'il emploie.
 L'autre emploi est aussi discret et vaut d'être vu.
 
 Les **ʾish** se détournent et vont vers [[Sedom]]. Et le texte note :
-*we-ʾAḇraham ʿodennu ʿomed lifnei YHWH* — ==et [[ʾAḇraham]] était encore debout
-devant **YHWH**==.
+« *we-ʾAḇraham ʿodennu ʿomed lifnei YHWH* » — « *==et [[ʾAḇraham]] était encore debout
+devant **YHWH**==* ».
 
 Le mot ne fait rien d'autre que dire ==qu'il n'a pas bougé==. Mais c'est
 exactement ce que le verset a à dire : les autres partent, lui reste. Toute

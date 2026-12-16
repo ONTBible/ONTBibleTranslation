@@ -51,8 +51,8 @@ très précisément ==la capacité de tracer entre==. Le *min* est ==une de ces
 frontières==, posée, non trouvée.
 
 D'où sa place dans la phrase, qu'il faut voir. La formule ne s'attache pas à la
-créature : elle s'attache à ==l'acte de la faire paraître== — *que la Terre fasse
-sortir le vivant lemineha*. ==Ce qui est assigné, c'est le sortir==, et pas
+créature : elle s'attache à ==l'acte de la faire paraître== — « *que la Terre fasse
+sortir le vivant lemineha* ». ==Ce qui est assigné, c'est le sortir==, et pas
 seulement l'animal.
 
 ## Ce que le coffre emporte
