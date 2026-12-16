@@ -625,8 +625,8 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   *nokhri* 45 emplois, *nekhar* 36. ==Le français coupe en deux ce que l'hébreu
   tient d'un seul geste.==
   ==L'impératif ne paraît que trois fois, toutes dans *Bereshit*== — *hakker na*,
-  « reconnais donc » : Yehudah devant son sceau, [[Yaʿaqov]] devant la
-  tunique, et [[Yaʿaqov]] encore devant Lavan, ==sans savoir que sa propre
+  « reconnais donc » : Yehudah devant son sceau, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿaqov]] devant la
+  tunique, et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿaqov]] encore devant Lavan, ==sans savoir que sa propre
   parole condamne Rachel==. Les trois fois, celui qui reconnaît est
   ==rattrapé par ce qu'il portait déjà==.
   38 des 49 emplois sont ==au hiphil== : on ne reconnaît pas passivement, ==on

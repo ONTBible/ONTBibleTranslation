@@ -13453,3 +13453,28 @@ liens, aucune citation des Lettres. Le canal essai les sert avec 0 lien mort.
   `DECISIONS.md` et a été défait avant toute poussée. Depuis, les descentes
   passent par un script en `set -euo pipefail` qui vérifie son dossier
   (`git rev-parse --show-toplevel`) avant d'écrire.
+
+## 16 décembre 2026, le soir — une fiche de shem par personne : Yaʿaqov et Yehoshuaʿ prennent leur descripteur
+
+**Ce qui traverse** : deux clés du lexique publiées changent. `yaʿaqov` devient
+`yaʿaqov-fils-de-yitsḥaq`, et `yehoshuaʿ` devient `yehoshuaʿ-fils-de-nun`. Les
+deux paires sont dans `context/renommages-de-la-graphie.json`, avec les deux
+paires de la réforme qui y menaient (`yaʿaqoḇ`, `yehoshua`), repointées pour
+qu'aucune chaîne ne se forme.
+
+**La règle**, écrite au §2.10 par #239 : *« c'est une fiche par personne »*,
+comme les deux Ḥanokh depuis la #46 ; et quand plusieurs personnes portent un
+nom, chacune prend un descripteur, choisi *« comme les Hébreux faisaient »* —
+par le père, la fonction, le lieu. Le vault porte désormais d'autres Yaʿaqov et
+d'autres Yehoshuaʿ (ceux de la Berit Hadashah, le kohen gadol du retour) : le
+patriarche et le fils de Nun prennent donc le leur.
+
+Le lien garde le nom que le lecteur lit : `[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿaqov]]`.
+Dix liens publics recâblés, dont deux dans la puce de **nakhar** du `CLAUDE.md`.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | ce changement (#241), et les deux fiches renommées |
+| `ONTBibleWebapp` | les deux redirections, lues dans la table ; une fiche servie sous chaque nouvelle clé |
+| `ONTBibleApp` | les fiches de shem se rangent sous leur nouvelle clé ; un lien `ont-terme://yaʿaqov` gardé quelque part n'ouvrirait plus rien |
+

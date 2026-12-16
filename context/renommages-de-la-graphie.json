@@ -507,7 +507,7 @@
     },
     {
       "from": "yaʿaqoḇ",
-      "to": "yaʿaqov"
+      "to": "yaʿaqov-fils-de-yitsḥaq"
     },
     {
       "from": "yaḇal",
@@ -515,7 +515,7 @@
     },
     {
       "from": "yehoshua",
-      "to": "yehoshuaʿ"
+      "to": "yehoshuaʿ-fils-de-nun"
     },
     {
       "from": "yerach",
@@ -636,6 +636,14 @@
     {
       "from": "ḥoḇah",
       "to": "ḥovah"
+    },
+    {
+      "from": "yaʿaqov",
+      "to": "yaʿaqov-fils-de-yitsḥaq"
+    },
+    {
+      "from": "yehoshuaʿ",
+      "to": "yehoshuaʿ-fils-de-nun"
     }
   ]
 }

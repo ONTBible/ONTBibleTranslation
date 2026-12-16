@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `8de77edeaa8ae0c2`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `cd3a9732521ddc9e`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - `**tardemah**` — intraduisible depuis le 20 septembre 2026 : ==la torpeur qui
   tombe== (תַּרְדֵּמָה). Non « sommeil profond », qui est un sommeil qu'on a, ni
@@ -26,8 +26,8 @@
   *nokhri* 45 emplois, *nekhar* 36. ==Le français coupe en deux ce que l'hébreu
   tient d'un seul geste.==
   ==L'impératif ne paraît que trois fois, toutes dans *Bereshit*== — *hakker na*,
-  « reconnais donc » : Yehudah devant son sceau, [[Yaʿaqov]] devant la
-  tunique, et [[Yaʿaqov]] encore devant Lavan, ==sans savoir que sa propre
+  « reconnais donc » : Yehudah devant son sceau, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿaqov]] devant la
+  tunique, et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿaqov]] encore devant Lavan, ==sans savoir que sa propre
   parole condamne Rachel==. Les trois fois, celui qui reconnaît est
   ==rattrapé par ce qu'il portait déjà==.
   38 des 49 emplois sont ==au hiphil== : on ne reconnaît pas passivement, ==on
