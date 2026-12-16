@@ -21,7 +21,7 @@ Le texte raconte ==sans une ligne de jugement==, et c'est ce qui rend le passage
 
 Et le nom que l'aînée donne ==énonce ce qu'elle a fait== : *du père*. Elle ne le cache pas.
 
-Le peuple de ==Moʾav== sera l'adversaire constant d'Israël. Et pourtant : c'est de ==Moʾav== que vient Ruth, ==et de Ruth que vient David==. Le corpus ne referme jamais complètement.
+Le peuple de ==Moʾav== sera l'adversaire constant de Yisraʾel. Et pourtant : c'est de ==Moʾav== que vient Ruth, ==et de Ruth que vient David==. Le corpus ne referme jamais complètement.
 
 ## Voir aussi
 

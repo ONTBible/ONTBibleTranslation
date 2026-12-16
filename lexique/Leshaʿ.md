@@ -8,7 +8,7 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 ## Le shem
 
-(*Leshaʿ* / לָשַׁע) — localisation incertaine. Peut-être Laïsh, au septentrion, peut-être un site de la plaine du Yarden.
+(*Leshaʿ* / לָשַׁע) — localisation incertaine. Peut-être Layish, au septentrion, peut-être un site de la plaine du Yarden.
 
 ## Ce que le corpus en fait
 

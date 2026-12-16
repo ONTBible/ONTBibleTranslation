@@ -1,6 +1,6 @@
 # 1. QU'EST-CE QUE L'ONT ?
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 1. QU'EST-CE QUE L'ONT ? », partie 5. Empreinte de la section : `b6d06d7a726b554e`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 1. QU'EST-CE QUE L'ONT ? », partie 5. Empreinte de la section : `5e8fdcbabc6716d8`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Note terminologique — *navi* / *shaliaḥ* : une seule réalité fonctionnelle.** Tout *navi* authentique est structurellement un *shaliaḥ* et tout *shaliaḥ* accomplit la fonction du *navi* — ils ne sont pas deux catégories analytiquement distinctes. La décomposition *navi* / *shaliaḥ* / *evangeliste* / *pasteur* / *enseignant* (Éphésiens 4:11) est une décompression grecque d'une réalité hébraïque unifiée. Ne jamais traiter ces termes comme des fonctions mutuellement exclusives dans l'ONT.
 

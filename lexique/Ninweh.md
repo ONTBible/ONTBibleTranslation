@@ -34,7 +34,7 @@ Et c'est cette ville-là que **YHWH** envoie un **naviʾ** avertir, et c'est ell
 
 Qui la fonde : [[Nimrod]], sorti de [[Shinʿar]] vers ʾAssur.
 
-Sa sœur en fondation : [[Bavel]] — les deux capitales qui broieront Israël.
+Sa sœur en fondation : [[Bavel]] — les deux capitales qui broieront Yisraʾel.
 
 Où le corpus la reprend : le livre de Yonah, et les oracles de Nahum.
 

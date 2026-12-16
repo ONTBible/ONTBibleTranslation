@@ -13497,7 +13497,7 @@ change (`berith` → `berit`), et sa paire est dans la table des renommages.
 |---|---|
 | `ONTBibleTranslation` | `corpus-order.md` (56 titres, les noms courts), **berit** dans 66 fichiers, la fiche renommée, §2.9 |
 | `ONTBibleWebapp` | la redirection `berith` → `berit`, lue dans la table ; les nouveaux titres à l'affichage |
-| `ONTBibleApp` | les nouveaux titres et noms courts ; le numéro reste le dernier mot, avec sa majuscule (« Qorintiyyim Alef »), comme l'app le lit. Pour *Daniyyeʾl*, *Rut*, *ʾEster* et *ʿAmos*, le pont français ne redit plus le titre : le sous-titre réapparaît |
+| `ONTBibleApp` | les nouveaux titres et noms courts ; le numéro reste le dernier mot, avec sa majuscule (« Qorintiyyim Alef »), comme l'app le lit. Pour *Daniyyeʾl*, *Rut* et *ʾEster*, le pont français ne redit plus le titre : le sous-titre réapparaît (pas pour *ʿAmos* : le pipeline compare sans les demi-anneaux, et « Amos » y redit le titre) |
 
 Les tables du §2.6, qui reconnaissent les renvois écrits dans le texte, ne
 changent pas : un « *Daniel* 7:1 » reste reconnu.
@@ -13518,3 +13518,27 @@ changent pas.
 | `ONTBibleApp` | ==un nœud `break` termine désormais 445 versets== : `parse_lines` relie les lignes d'un paragraphe par un `break`, et `split_verses` le laisse au verset précédent. iOS rogne les sauts de bord ; le pipeline devrait ne pas l'émettre |
 | `ONTBibleWebapp` | `verse.rs` rend chaque `Node::Break` en `<br />` : sans rognage, chaque verset repartirait à la ligne. Le site rogne un `break` de bord de verset avant que le vault fusionne |
 
+## 16 décembre 2026, la nuit — le titre d'une fiche se lit, le nom du fichier reste une clé
+
+**Ce qui traverse** : l'auteur trouvait le lexique « éclaté » —
+`Lamekh-fils-de-Metoushael` affiché tel quel. L'app affiche désormais la ligne
+`# …` de la fiche, et, quand elle ne fait que redire le nom du fichier, un nom
+rendu lisible (#729 de l'app). Le vault écrit les titres : une virgule devant
+une apposition (*Lamekh, fils de Metoushelaḥ*, *Natan, le naviʾ*), aucune devant
+un lieu (*Shaʾul de Tarsos*). Règle au §2.10.
+
+Et le tréma quitte les translittérations, sans exception — décision de l'auteur :
+*« ʾEl Roʾï corrige, pas d'exception »*. Avant la réforme il marquait l'alef ou
+le yod à la française (« Metoushaël », « Laïsh ») ; `ʾ` et `y` le font
+maintenant. 135 emplois, dont des unités verrouillées : **ʾEl Roʾi**,
+*Metoushaʾel*, *Meḥouyaʾel*, *Layish*, *ʿAi*, *Sarai*, *Beʾer-laḥai-roʾi*. Là
+où retirer le tréma laissait une forme française, le nom a pris sa forme
+hébraïque (§4.12) : *Yisraʾel* (49), *Mosheh*, *Sinai*, *Yishmaʿeʾl*. Les mots
+français, les ponts et les titres d'œuvres gardent le leur. Aucune clé ne
+change.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | §2.10 et §2.9, les titres de `Yaʿaqov-fils-de-Yitsḥaq` et `Yehoshuaʿ-fils-de-Nun`, le tréma retiré |
+| `ONTBibleApp` | #729 : le titre affiché est le `# …`, avec un repli lisible |
+| `ONTBibleWebapp` | rien à porter tant que le site affiche le titre que le pipeline émet ; à vérifier s'il dérive le sien de la clé, et si sa prose écrit « El Roï » ou « Israël » |

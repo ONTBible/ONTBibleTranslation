@@ -8,11 +8,11 @@ La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » 
 
 ## Le shem
 
-(*Dan* / דָּן) — de *din*, ==juger==. Le **shem** paraît ici non comme une tribu mais comme ==un lieu== : Laïsh, la ville la plus septentrionale du pays, qui prendra ce nom.
+(*Dan* / דָּן) — de *din*, ==juger==. Le **shem** paraît ici non comme une tribu mais comme ==un lieu== : Layish, la ville la plus septentrionale du pays, qui prendra ce nom.
 
 ## Ce que le corpus en fait
 
-Sa mention dans ce chapitre est ==incertaine et indirecte== : le corpus propose Laïsh/Dan comme identification possible de [[Leshaʿ]], le point qui ferme la frontière kenaʿani au septentrion.
+Sa mention dans ce chapitre est ==incertaine et indirecte== : le corpus propose Layish/Dan comme identification possible de [[Leshaʿ]], le point qui ferme la frontière kenaʿani au septentrion.
 
 L'ONT ne tranche pas.
 

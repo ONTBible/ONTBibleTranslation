@@ -28,7 +28,7 @@ Elles ne sont pas choisies au hasard, et le corpus les nomme avec soin.
 
 De [[Shinʿar]] : [[Bavel]], [[ʾErekh]], [[ʾAkkad]] — les plus vieilles cités du monde. Puis il sort vers ʾAssur et bâtit [[Ninweh]].
 
-==Ce sont les deux capitales qui broieront Israël==. Le lecteur du corpus prophétique les connaît comme les puissances de la déportation, et la table des nations les inscrit ici, à leur fondation, ==sans une once de polémique==.
+==Ce sont les deux capitales qui broieront Yisraʾel==. Le lecteur du corpus prophétique les connaît comme les puissances de la déportation, et la table des nations les inscrit ici, à leur fondation, ==sans une once de polémique==.
 
 C'est la manière du texte : il pose, et il attend. La charge s'accumulera ailleurs.
 

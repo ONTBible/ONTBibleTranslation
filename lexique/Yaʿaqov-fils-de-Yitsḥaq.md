@@ -1,4 +1,4 @@
-# Yaʿaqov-fils-de-Yitsḥaq
+# Yaʿaqov, fils de Yitsḥaq
 
 ## Prononciation
 

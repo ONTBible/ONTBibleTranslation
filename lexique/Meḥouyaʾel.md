@@ -1,4 +1,4 @@
-# Meḥouyaʾël
+# Meḥouyaʾel
 
 ## Prononciation
 

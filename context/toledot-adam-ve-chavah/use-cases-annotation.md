@@ -23,7 +23,7 @@
 ## Détail des use cases
 
 ### UC0 — Noms divins *(le plus sacré)*
-**Membres :** **YHWH**, **ʾElohim**, **ʾAdonai**, **ʾEl ʿElyon**, **ʾEl Shaddai**, **ʾEl Roï**, et les composés (**YHWH** **ʾElohim**, **YHWH** **ʾEl ʿElyon**…).
+**Membres :** **YHWH**, **ʾElohim**, **ʾAdonai**, **ʾEl ʿElyon**, **ʾEl Shaddai**, **ʾEl Roʾi**, et les composés (**YHWH** **ʾElohim**, **YHWH** **ʾEl ʿElyon**…).
 - **N1** : toujours en hébreu, en **gras**, majuscule ; **jamais traduits**.
 - **N3** : les Fondations le portent à chaque occurrence ou presque ; plancher = UC2-b (≥ 1×/chapitre).
 - **N2** : la **glose fondatrice** sur le Nom est donnée **une seule fois dans tout le corpus** (décision §7, à traiter avec l'auteur), non répétée par unité.

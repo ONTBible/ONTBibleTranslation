@@ -24,7 +24,7 @@ Et ce qu'il voit n'est pas de la voyance. La veille, **YHWH** lui a dit à l'ore
 
 Au milieu de la scène, le narrateur s'interrompt :
 
-> « *Autrefois en Israël, quand on allait consulter **ʾElohim**, on disait : allons chez le **roʾeh**. Car celui qu'on appelle aujourd'hui **naviʾ**, on l'appelait autrefois **roʾeh**.* » (*1 Shemuel* 9:9)
+> « *Autrefois en Yisraʾel, quand on allait consulter **ʾElohim**, on disait : allons chez le **roʾeh**. Car celui qu'on appelle aujourd'hui **naviʾ**, on l'appelait autrefois **roʾeh**.* » (*1 Shemuel* 9:9)
 
 Il écrit pour des lecteurs qui ne connaissent plus le mot. ==Le titre est sorti de l'usage==, et le **naviʾ** a pris sa place. Ce n'est pas dire que les deux sont un : c'est dire que ==l'usage a bougé==. Le **naviʾ** nomme celui sur qui la main s'est posée ; le **roʾeh** nommait ce qu'il fait — il voit.
 

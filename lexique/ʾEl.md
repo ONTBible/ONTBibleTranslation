@@ -52,7 +52,7 @@ Beaucoup reste devant. *Shemot* 3 posera la question du Nom, et le §7 la réser
 
 ## Voir aussi
 
-Les composés, qui ont chacun leur entrée : **ʾEl ʿElyon** — celui d'en haut, que [[Malki-tsedeq]] prononce ; **ʾEl Roʾï** — *l'**ʾEl** qui me voit*, donné une seule fois dans tout le corpus, par [[Hagar]] ; **ʾEl Shaddai**, qui accompagne l'impossible.
+Les composés, qui ont chacun leur entrée : **ʾEl ʿElyon** — celui d'en haut, que [[Malki-tsedeq]] prononce ; **ʾEl Roʾi** — *l'**ʾEl** qui me voit*, donné une seule fois dans tout le corpus, par [[Hagar]] ; **ʾEl Shaddai**, qui accompagne l'impossible.
 
 Le pluriel : **ʾElohim**, et l'écart qui les sépare.
 

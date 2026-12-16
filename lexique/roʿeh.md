@@ -22,13 +22,13 @@ Plus loin, ce sont les **roʿim** d'[[ʾAvram]] et ceux de [[Lot]] qui se disput
 
 ## Un titre de roi
 
-Le mot ne reste pas dans les champs. Au Proche-Orient ancien, ==un roi se disait le berger de son peuple== — Hammurabi s'en pare dans le prologue de son code —, et le corpus reprend le titre. Le **roʿeh** d'Israël, c'est celui qui le conduit : un **melekh**, un chef.
+Le mot ne reste pas dans les champs. Au Proche-Orient ancien, ==un roi se disait le berger de son peuple== — Hammurabi s'en pare dans le prologue de son code —, et le corpus reprend le titre. Le **roʿeh** de Yisraʾel, c'est celui qui le conduit : un **melekh**, un chef.
 
 Et **YHWH** le prend pour lui. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿaqov]], au soir de sa vie, nomme ==**ʾElohim** qui a été mon berger depuis que j'existe== (*ha-ʾElohim ha-roʿeh ʾoti* / הָאֱלֹהִים הָרֹעֶה אֹתִי) — *Bereshit* 48:15. Et le psaume le dit en trois mots : *YHWH roʿi*, ==**YHWH** est mon berger== (*Tehilim* 23:1).
 
 ## Le chapitre des mauvais bergers
 
-La racine paraît ==trente et une fois== dans un seul chapitre, *Yehezqel* 34. **YHWH** y parle contre les **roʿim** d'Israël, ==qui se paissent eux-mêmes== : ils mangent la graisse, ils s'habillent de la laine, et ils ne paissent pas le troupeau. Puis il dit : ==je chercherai moi-même mes brebis==.
+La racine paraît ==trente et une fois== dans un seul chapitre, *Yehezqel* 34. **YHWH** y parle contre les **roʿim** de Yisraʾel, ==qui se paissent eux-mêmes== : ils mangent la graisse, ils s'habillent de la laine, et ils ne paissent pas le troupeau. Puis il dit : ==je chercherai moi-même mes brebis==.
 
 C'est la mesure du mot. Un **roʿeh** se juge à ==ce que devient le troupeau==, non à ce que le troupeau lui rapporte.
 

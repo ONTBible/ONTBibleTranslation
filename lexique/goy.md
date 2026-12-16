@@ -23,7 +23,7 @@ Le mot est concret de bout en bout. Rien d'abstrait, rien de religieux.
 ## Les deux traductions courantes trahissent, chacune à sa façon
 
 « Les nations » fait ==une abstraction== : un collectif vague, l'humanité en
-dehors d'Israël, une masse sans contour. Le texte, lui, nomme des peuples qu'on
+dehors de Yisraʾel, une masse sans contour. Le texte, lui, nomme des peuples qu'on
 peut compter.
 
 « Les gentils » est pire. Le mot vient du latin par la traduction chrétienne, et
@@ -33,7 +33,7 @@ trace des frontières de langue et de sol.
 
 Et cette projection rend illisible ce qui suit.
 
-## Israël est un goy, et le corpus ne s'en cache pas
+## Yisraʾel est un goy, et le corpus ne s'en cache pas
 
 La promesse dit à [[ʾAvram]] : « *je ferai de toi un grand **goy*** ».
 

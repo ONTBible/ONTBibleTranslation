@@ -157,7 +157,7 @@ pour trouver ceux qui étaient rangés dans la mauvaise couche.
   (une catégorie d'êtres, de la famille des **Nefilim**). Décisions de l'auteur.
 - **Goyyim reste un Shem** : en Gn 14:1, le mot sert de nom propre, opaque.
 - **Aucun intraduisible ne passe en Shem.** Les noms divins (YHWH, ʾEl, ʾEl
-  ʿElyon, ʾEl Roï, ʾEl Shaddai, et leurs composés) restent en or : ils révèlent
+  ʿElyon, ʾEl Roʾi, ʾEl Shaddai, et leurs composés) restent en or : ils révèlent
   ce qu'ils nomment, et le §2.8 (UC0) le veut ainsi. *Sheʾol* reste un
   intraduisible : un domaine du cosmos, comme *shamayim* et *ʾeretz*, même s'il
   ne prend jamais l'article. Décisions de l'auteur.

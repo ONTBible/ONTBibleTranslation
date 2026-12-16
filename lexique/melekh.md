@@ -55,7 +55,7 @@ s'appelle [[Malki-tsedeq]] : ==mon roi est le **tsedeq**==. Le nom d'un homme
 énonce la définition de sa charge, et c'est la seule définition que le corpus en
 donne.
 
-Et cet homme-là fait une seconde chose qu'aucun roi d'Israël ne refera : il est
+Et cet homme-là fait une seconde chose qu'aucun roi de Yisraʾel ne refera : il est
 *melekh* ==et== **kohen** dans la même personne. Il apporte le pain et le vin, il
 dote [[ʾAvram]] au nom d'**ʾEl ʿElyon**, et il disparaît. Le corpus ne dit pas
 que c'est extraordinaire ; il le montre et passe.
@@ -89,7 +89,7 @@ ce qui est très exactement le mode de la parole qui accomplit en s'énonçant.
 rois et pour [[Malki-tsedeq]], *Bereshit* 17 pour les *melakhim* promis à
 [[ʾAvraham]] et à [[Sarah]].
 
-Le corpus n'a pas encore de roi d'Israël, et c'est là que ce mot deviendra
+Le corpus n'a pas encore de roi de Yisraʾel, et c'est là que ce mot deviendra
 brûlant — le jour où un peuple demandera un *melekh* pour être comme les
 **goyim**. Cette fiche sera reprise à ce moment-là, et elle devra l'être.
 
