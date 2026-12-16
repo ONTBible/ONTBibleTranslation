@@ -1,0 +1,16 @@
+# La garde : d'un commit à la fusion, puis au lecteur.
+# Rendu : python3 <ONTBible/.github>/diagrams/render.py docs/schemas/garde.d2 docs/schemas
+direction: down
+
+commit: "Un commit, sur sa branche\nles crochets locaux préviennent\ncommit-msg · pre-commit" {class: tool}
+pr: "Une pull request\ninscrite dans PROPOSITIONS.md" {class: data}
+ci: "La CI eprouver\nexigée avant toute fusion" {class: source}
+controles: "le corpus se construit\nDECISIONS.md et passages/ à jour\nla base retrouve ses preuves" {class: detail}
+fusion: "Une fusion signée\ndans lambda-corpus" {class: reader}
+propager: "propager.yml\nrelance le site,\nattend /corpus/" {class: tool}
+
+commit -> pr {class: arrow}
+pr -> ci {class: arrow}
+ci -> controles: "vérifie" {class: arrow}
+ci -> fusion: "au vert" {class: arrow-gold}
+fusion -> propager {class: arrow}

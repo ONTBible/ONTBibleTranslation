@@ -822,3 +822,18 @@ session iOS en reliant les noms courts.
 
 **Ce que ça engage.** Rien : le slug ne change pas (`ezra-nehemyah`).
 
+## #221 · Mettre le README du vault à jour, avec des schémas
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Demande de l'auteur : « mets tous mes readme.md à jour ». Le
+README disait encore que seul le verrouillé voyage, et ignorait
+`lambda-corpus`, `/corpus/`, la graphie du 16 décembre, `huqqot/` et
+`PROPOSITIONS.md`.
+
+**Ce que ça engage.** Rien chez les voisins. Les schémas sont écrits en D2 dans
+`docs/schemas/`, rendus par `diagrams/render.py` de `ONTBible/.github`. Un
+changement de ce style se reporte ici en relançant le rendu.
+

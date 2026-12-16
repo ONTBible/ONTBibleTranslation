@@ -1,0 +1,36 @@
+# L'arbre du vault : ce qui voyage et ce qui reste.
+# Rendu : python3 <ONTBible/.github>/diagrams/render.py docs/schemas/arbre.d2 docs/schemas
+direction: down
+
+texte: "Le cycle d'une unité" {
+  class: group
+  inwriting: "in-writing/\nl'atelier : au dépôt privé\nici, les 70 dossiers vides" {class: detail}
+  brouillons: "brouillons/\nattend la relecture\nvoyage déjà" {class: reader}
+  locked: "locked/\nverrouillé\nla référence" {class: source}
+  inwriting -> brouillons: "sorti\nde l'atelier" {class: arrow}
+  brouillons -> locked: "validé,\nmême chemin" {class: arrow-gold}
+}
+
+appui: "Ce qui donne sa forme au texte" {
+  class: group
+  grid-columns: 2
+  claude: "CLAUDE.md\nconventions, glossaire" {class: data}
+  ordre: "corpus-order.md\nl'ordre des 70 livres" {class: data}
+  lexique: "lexique/\n440 fiches" {class: reader}
+  sources: "sources/\nles témoins" {class: data}
+}
+
+pipeline: "Le pipeline d'ONTBibleApp\nen fait le corpus" {class: tool}
+
+reste: "Reste ici, ne voyage pas" {
+  class: group
+  grid-columns: 2
+  knowledge: "knowledge/\nla base" {class: detail}
+  passages: "passages/\nengendré" {class: detail}
+  scripts: "scripts/\noutils, crochets" {class: detail}
+  context: "context/\ndossiers de travail" {class: detail}
+}
+
+texte -> pipeline: "lit" {class: arrow-gold}
+appui -> pipeline: "lit" {class: arrow}
+appui -> reste: "la base les consulte" {class: arrow}

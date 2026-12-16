@@ -1,0 +1,22 @@
+# La chaîne : du vault au lecteur.
+# Rendu : python3 <ONTBible/.github>/diagrams/render.py docs/schemas/chaine.d2 docs/schemas
+direction: down
+
+vault: "Le vault — ce dépôt\nla traduction, en Markdown\nbranche lambda-corpus" {class: source; shape: cylinder}
+pipeline: "Le pipeline\nRust, dans ONTBibleApp\nlit, vérifie, type chaque couche" {class: tool}
+dist: "dist/\nun JSON par livre\n+ glossaire, noms, verset du jour" {class: data; shape: page}
+app: "Les liseuses\niPhone · iPad · Mac · Android\ncorpus embarqué" {class: reader}
+site: "ontbible.com\nLeptos + Axum\ncorpus compilé dedans" {class: reader}
+cdn: "ontbible.com/corpus/\nun format public" {class: data; shape: cloud}
+backend: "Le backend\ncomptes · synchronisation" {class: tool}
+prive: "Un dépôt privé\nles textes en cours" {class: detail}
+
+vault -> pipeline: "à chaque fusion,\npropager.yml relance le site" {class: arrow-gold}
+pipeline -> dist: "écrit" {class: arrow}
+dist -> app: "au build" {class: arrow}
+dist -> site: "au déploiement" {class: arrow}
+site -> cdn: "publie" {class: arrow}
+cdn -> app: "mise à jour\nsans App Store" {class: arrow-gold}
+app -> backend: "un compte" {class: arrow}
+site -> backend: "un compte" {class: arrow}
+prive -> backend: "l'atelier,\npour les testeurs" {class: arrow}
