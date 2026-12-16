@@ -37,9 +37,7 @@ Le français écrit « engendra » dans les deux cas, et l'écart disparaît. L'
 
 ## Ce qui naît porte le nom du verbe
 
-De *yalad* vient *yeled* (יֶלֶד) — ==celui qui a été enfanté==. Un enfant, un jeune.
-
-Le mot ne paraît pas d'abord dans une scène tendre. [[Lamekh-fils-de-Metoushael|Lamekh]] chante qu'il a tué un **ʾish** pour une blessure, et un *yeled* pour une meurtrissure. Le choix du mot est ==la moitié de l'accusation== : ce n'était pas un adversaire, c'était un plus jeune. La disproportion est dans le vocabulaire avant d'être dans le récit.
+De *yalad* vient *yeled* (יֶלֶד) — ==celui qui a été enfanté==. Un enfant, un jeune. Le mot ne paraît pas d'abord dans une scène tendre. [[Lamekh-fils-de-Metoushael|Lamekh]] chante qu'il a tué un **ʾish** pour une blessure, et un *yeled* pour une meurtrissure. Le choix du mot est ==la moitié de l'accusation== : ce n'était pas un adversaire, c'était un plus jeune. La disproportion est dans le vocabulaire avant d'être dans le récit.
 
 Vient aussi de cette racine *toledot* (תּוֹלְדוֹת) — les engendrements, la formule qui découpe tout *Bereshit*. Elle a sa propre fiche : ce n'est pas une liste de gens, c'est ==ce qui est sorti de==.
 
@@ -55,9 +53,7 @@ Et c'est ce constat sec qui met tout en mouvement : le détour par [[Hagar]], la
 
 ## Ce sur quoi cette fiche repose
 
-Le registre de *Bereshit* 5, où la forme causative revient trente versets de suite ; l'engendrement simple de *Bereshit* 10 ; le chant de [[Lamekh-fils-de-Metoushael|Lamekh]] en *Bereshit* 4, seul emploi de *yeled* jusqu'ici ; et l'ouverture de *Bereshit* 16.
-
-Les *toledot* relèvent de leur propre fiche et ne sont pas repris ici.
+Le registre de *Bereshit* 5, où la forme causative revient trente versets de suite ; l'engendrement simple de *Bereshit* 10 ; le chant de [[Lamekh-fils-de-Metoushael|Lamekh]] en *Bereshit* 4, seul emploi de *yeled* jusqu'ici ; et l'ouverture de *Bereshit* 16. Les *toledot* relèvent de leur propre fiche et ne sont pas repris ici.
 
 ## Formes
 

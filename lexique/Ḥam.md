@@ -8,9 +8,7 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 ## Le shem
 
-L'étymologie est incertaine. On y a entendu la chaleur, ou une racine liée aux terres du midi — les deux restent des conjectures, et l'ONT ne tranche pas ce que l'hébreu laisse ouvert.
-
-Le nom s'écrit (*Ḥam* / חָם). Ce que le corpus établit, en revanche, est sa place : ==le second des trois fils de [[Noaḥ]]==, avec [[Shem-fils-de-Noaḥ|Shem]] et [[Yafet]].
+L'étymologie est incertaine. On y a entendu la chaleur, ou une racine liée aux terres du midi — les deux restent des conjectures, et l'ONT ne tranche pas ce que l'hébreu laisse ouvert. Le nom s'écrit (*Ḥam* / חָם). Ce que le corpus établit, en revanche, est sa place : ==le second des trois fils de [[Noaḥ]]==, avec [[Shem-fils-de-Noaḥ|Shem]] et [[Yafet]].
 
 ## Le fils qui voit
 
@@ -24,9 +22,7 @@ Puis vient ce qui étonne : le *arur* que [[Noaḥ]] prononce ne tombe pas sur l
 
 ## Ce que sa maison devient
 
-*Bereshit* 10 fait de lui l'ancêtre d'une part du monde connu — et notamment de ==Mitsrayim== et de ==Kenaʿan==, c'est-à-dire des deux peuples que le récit de Yisraʾel rencontrera le plus durement.
-
-Il faut le lire pour ce que c'est : ==une carte des nations==, non un jugement sur des lignées. Le corpus range les peuples ; il ne les hiérarchise pas par le sang.
+*Bereshit* 10 fait de lui l'ancêtre d'une part du monde connu — et notamment de ==Mitsrayim== et de ==Kenaʿan==, c'est-à-dire des deux peuples que le récit de Yisraʾel rencontrera le plus durement. Il faut le lire pour ce que c'est : ==une carte des nations==, non un jugement sur des lignées. Le corpus range les peuples ; il ne les hiérarchise pas par le sang.
 
 ## Voir aussi
 

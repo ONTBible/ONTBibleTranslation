@@ -32,9 +32,7 @@ D'où la règle, et elle tient en une ligne : ==le mot ne juge pas. Il attend qu
 
 ## Le verset qui interdit de conclure trop vite
 
-On se rabattrait volontiers sur la formule : ce ne serait pas la hauteur qui condamne, ce serait ==le **lev** qui monte==. Le témoin dit non, et il le dit une seule fois, ce qui suffit.
-
-Un roi de Yehudah ôte les hauts lieux de son pays, et le texte écrit, pour le louer : « *son **lev** monta dans les chemins de **YHWH*** » (*wa-yigbah libbo be-darkhei YHWH* / וַיִּגְבַּהּ לִבּוֹ בְּדַרְכֵי יְהוָה), *2 Chroniques* 17:6.
+On se rabattrait volontiers sur la formule : ce ne serait pas la hauteur qui condamne, ce serait ==le **lev** qui monte==. Le témoin dit non, et il le dit une seule fois, ce qui suffit. Un roi de Yehudah ôte les hauts lieux de son pays, et le texte écrit, pour le louer : « *son **lev** monta dans les chemins de **YHWH*** » (*wa-yigbah libbo be-darkhei YHWH* / וַיִּגְבַּהּ לִבּוֹ בְּדַרְכֵי יְהוָה), *2 Chroniques* 17:6.
 
 Même verbe, même sujet, ==et c'est un éloge==. Ce qui a changé n'est pas la hauteur du **lev** : c'est ce ==dans quoi== il est monté. Le **lev** est le lieu où l'on arrête un dessein ; un **lev** qui monte dans les chemins de **YHWH** a grandi dans ce pour quoi il était fait, et l'autre a grandi dans sa propre force jusqu'à franchir un seuil qui n'était pas le sien.
 
@@ -50,9 +48,7 @@ Un mot qui nommerait un défaut de caractère ne pourrait pas être employé de 
 
 ## L'autre bout : ce que refuse celui qui se tient bas
 
-Alors on entend la prière autrement. « *YHWH, mon **lev** n'est pas monté, mes yeux ne se sont pas élevés* » (*YHWH loʾ gavah libbi we-loʾ ramu ʿeinai* / יְהוָה לֹא גָבַהּ לִבִּי וְלֹא רָמוּ עֵינַי), *Psaumes* 131:1.
-
-Il ne renonce à aucune taille. Le verset suivant le compare à un enfant sevré contre sa mère, qui n'a rien perdu de la sienne. Ce qu'il refuse est ==d'être lui-même la chose qui monte==.
+Alors on entend la prière autrement. « *YHWH, mon **lev** n'est pas monté, mes yeux ne se sont pas élevés* » (*YHWH loʾ gavah libbi we-loʾ ramu ʿeinai* / יְהוָה לֹא גָבַהּ לִבִּי וְלֹא רָמוּ עֵינַי), *Psaumes* 131:1. Il ne renonce à aucune taille. Le verset suivant le compare à un enfant sevré contre sa mère, qui n'a rien perdu de la sienne. Ce qu'il refuse est ==d'être lui-même la chose qui monte==.
 
 C'est là que ce mot touche le **ʿanaw**, celui qui est courbé. Entre les deux, il n'y a ==aucune quantité== à répartir : il y a deux orientations. Et le témoin le montre par ses couples — l'hébreu n'oppose pas **gavah** à la faiblesse, il l'oppose à *shafel*, ce qui est bas : « *j'ai abaissé l'arbre haut, j'ai fait monter l'arbre bas* » (*Ézéchiel* 17:24). ==Ce n'est pas une échelle où l'on occupe un rang. C'est une paire que **YHWH** retourne.==
 

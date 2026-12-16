@@ -8,6 +8,8 @@ Le *ʿ* est un ==ayin==. Serre le fond de la gorge comme pour le het, puis ==lai
 
 Le *h* final est un ==he==, lettre-support qui ==ne s'entend pas== : on dit *ʿa-NA*.
 
+## Ce que le mot dit
+
 Un homme dort. Le soleil vient de se coucher, un sommeil lourd est tombé sur lui, et avec le sommeil une obscurité qui pèse. C'est dans ce noir-là qu'une phrase lui est donnée, et elle ne parle pas de lui : elle parle de ceux qui viendront après lui. Ils seront étrangers dans un pays qui n'est pas le leur, ils serviront, et ==on les **ʿanah**era== — quatre cents ans. [[ʾAvram]] n'a pas encore d'enfant. Il dort, et on lui annonce le dos de sa descendance.
 
 Voilà le premier emploi du mot dans le corpus, et il faut entendre ce qu'il dit exactement. Pas « ils souffriront ». Pas « ils seront malheureux ». ==**ʿanah** veut dire courber, faire ployer== — c'est un geste qu'on fait subir à quelqu'un, et qui se voit de dos.

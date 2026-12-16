@@ -16,9 +16,7 @@ Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de
 
 Ce que ce **shem** rend visible est ==une division interne==, et elle est instructive.
 
-[[Mitsrayim]] est un duel — ==les deux pays==, Haute et Basse vallée réunies sous une couronne. Et la table des nations ==peuple ce duel== : elle range sous lui des fils qui correspondent à ses régions.
-
-La géopolitique réelle d'un pays à deux terres est donc ==inscrite dans la généalogie==, et non plaquée dessus. C'est une des choses que ce chapitre fait avec le plus de soin : ==il range les peuples comme ils se connaissaient eux-mêmes==.
+[[Mitsrayim]] est un duel — ==les deux pays==, Haute et Basse vallée réunies sous une couronne. Et la table des nations ==peuple ce duel== : elle range sous lui des fils qui correspondent à ses régions. La géopolitique réelle d'un pays à deux terres est donc ==inscrite dans la généalogie==, et non plaquée dessus. C'est une des choses que ce chapitre fait avec le plus de soin : ==il range les peuples comme ils se connaissaient eux-mêmes==.
 
 ## Voir aussi
 

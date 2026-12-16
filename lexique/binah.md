@@ -6,6 +6,8 @@
 
 Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-support, qui porte la voyelle sans ajouter de son. On dit *bi-NA*. ==Ne pas l'aspirer== — et ne pas le confondre avec le he initial de *hineni*, qui s'entend, lui.
 
+## Ce que le mot dit
+
 Deux femmes se présentent devant le roi. Elles habitent la même maison, elles ont accouché à trois jours d'intervalle, un des enfants est mort dans la nuit. Chacune dit que le vivant est le sien. Il n'y a pas de témoin, pas de preuve, rien que deux paroles qui se contredisent mot pour mot.
 
 Ce que ==Shlomo== avait demandé pour gouverner, quelques chapitres plus tôt, ce n'était ni la richesse ni la longue vie : c'était ==un cœur qui écoute, pour discerner entre le tov et le raʿ==. Entre. Le mot hébreu pour « entre » est *bein*, et c'est de lui qu'est faite la ==binah== (*binah* / בִּינָה).

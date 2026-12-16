@@ -15,9 +15,7 @@ fin.
 
 ## Ce que le mot dit
 
-*Sham* (*sham* / שָׁם) veut dire ==là==. Un adverbe de lieu, et rien de plus.
-
-Cette fiche ne prétendra pas qu'il cache une profondeur. ==Il n'en cache pas.==
+*Sham* (*sham* / שָׁם) veut dire ==là==. Un adverbe de lieu, et rien de plus. Cette fiche ne prétendra pas qu'il cache une profondeur. ==Il n'en cache pas.==
 Elle existe pour deux autres raisons, et toutes deux sont mécaniques.
 
 ### Il s'écrit comme le mot le plus lourd du corpus
@@ -30,9 +28,7 @@ Regardez ces deux mots :
 ==Ce sont les mêmes consonnes.== Trois lettres, shin-mem, et seule la voyelle les
 sépare — un *a* d'un côté, un *é* de l'autre. Ôtez les points, comme le faisait
 l'écriture ancienne, et ==les deux mots sont une seule chaîne==, employée près de
-dix-sept cents fois dans le témoin.
-
-L'un est un adverbe qui dit « là ». L'autre est **shem** — l'acte d'existence
+dix-sept cents fois dans le témoin. L'un est un adverbe qui dit « là ». L'autre est **shem** — l'acte d'existence
 fonctionnelle, l'un des mots qui portent toute l'ontologie de l'ONT.
 
 Aucune règle ne les sépare à l'œil. C'est le meilleur exemple du corpus de ce à
@@ -67,9 +63,7 @@ pas une insistance du texte.
 
 Le mot prend un ==he directionnel== et devient *shammah* — ==vers là==. C'est la
 même terminaison qui fait *Mitsraymah*, « vers Mitsrayim » : une lettre qui
-n'appartient pas au mot et qui marque un mouvement (§2.9).
-
-Le corpus l'emploie une fois, et la scène est sèche. Les rois vaincus de
+n'appartient pas au mot et qui marque un mouvement (§2.9). Le corpus l'emploie une fois, et la scène est sèche. Les rois vaincus de
 [[Sedom]] et d'ʿAmorah s'enfuient — *vayipelu shammah*, ==ils y tombèrent==, dans
 les puits de bitume de leur propre vallée.
 

@@ -10,9 +10,7 @@
 
 ## Ce que le corpus en fait
 
-Le détail décide de la bataille. La vallée est ==pleine de puits de bitume==, et quand les rois de [[Sedom]] et d'[[ʿAmorah]] fuient, ==ils y tombent==.
-
-Ce n'est pas une image : le bitume affleure réellement dans cette région, et on l'exploitait. ==La géographie gagne la guerre.==
+Le détail décide de la bataille. La vallée est ==pleine de puits de bitume==, et quand les rois de [[Sedom]] et d'[[ʿAmorah]] fuient, ==ils y tombent==. Ce n'est pas une image : le bitume affleure réellement dans cette région, et on l'exploitait. ==La géographie gagne la guerre.==
 
 Et la précision « *c'est la mer du Sel* » fait quelque chose de plus. Elle dit que ==le lieu n'existe plus comme vallée== : ce qui était une plaine habitée est sous l'eau salée quand le texte s'écrit.
 

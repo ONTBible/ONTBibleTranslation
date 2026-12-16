@@ -12,9 +12,7 @@ De *palag* (*palag* / פָּלַג) — ==fendre en deux, diviser==, et aussi cr
 
 Son **shem** ==anticipe l'événement==, et le texte le dit dans la même phrase : « *car en ses jours la Terre fut divisée* » — *niflegah ha-ʾarets*, la même racine.
 
-C'est un procédé que le corpus emploie plusieurs fois et qu'il faut savoir reconnaître : ==il nomme avant de raconter==. La division de *Bereshit* 11 — les langues confondues à [[Bavel]], les hommes dispersés — ==est déjà inscrite dans ce **shem**==, deux chapitres avant qu'elle arrive.
-
-Comme pour [[Hevel]] dont le nom disait la brièveté, comme pour [[Yafet]] dont le nom portait la dotation à venir : ==le **shem** précède l'événement qui l'accomplit==.
+C'est un procédé que le corpus emploie plusieurs fois et qu'il faut savoir reconnaître : ==il nomme avant de raconter==. La division de *Bereshit* 11 — les langues confondues à [[Bavel]], les hommes dispersés — ==est déjà inscrite dans ce **shem**==, deux chapitres avant qu'elle arrive. Comme pour [[Hevel]] dont le nom disait la brièveté, comme pour [[Yafet]] dont le nom portait la dotation à venir : ==le **shem** précède l'événement qui l'accomplit==.
 
 Et c'est par lui que passe la ligne. La branche qui mène à [[ʾAvraham]] est celle qui porte le nom de ==la division==.
 

@@ -40,9 +40,7 @@ Et quand la voix du tourbillon lui répond, elle emploie ce mot-là : « *ceins
 
 Deux versets voisins le prouvent, écrits par la même main et bâtis pareil.
 
-« *Maudit le **gever** qui se confie en l'**ʾAdam*** » (*ʾarur ha-gever* / אָרוּר הַגֶּבֶר), *Jérémie* 17:5. Cinq lignes plus bas : « *doté le **gever** qui se confie en **YHWH*** » (*barukh ha-gever* / בָּרוּךְ הַגֶּבֶר), *Jérémie* 17:7.
-
-Même mot, deux issues opposées. ==La force de celui qu'on nomme n'est pas en cause== ; ce qui décide est l'objet de son appui. Le mot dit ce que l'homme pèse, jamais ce qu'il vaut.
+« *Maudit le **gever** qui se confie en l'**ʾAdam*** » (*ʾarur ha-gever* / אָרוּר הַגֶּבֶר), *Jérémie* 17:5. Cinq lignes plus bas : « *doté le **gever** qui se confie en **YHWH*** » (*barukh ha-gever* / בָּרוּךְ הַגֶּבֶר), *Jérémie* 17:7. Même mot, deux issues opposées. ==La force de celui qu'on nomme n'est pas en cause== ; ce qui décide est l'objet de son appui. Le mot dit ce que l'homme pèse, jamais ce qu'il vaut.
 
 ## Le **gever** qui a vu la courbure
 

@@ -20,17 +20,13 @@ Et le **shem** touche à celui de [[Qayin]] par les mêmes consonnes. Le corpus 
 
 ## Ce que le texte en fait
 
-Ils ouvrent la liste des dix peuples que **YHWH** énumère à [[ʾAvram]] après la **Berit** coupée entre les morceaux — la seule fois où le corpus les nomme jusqu'ici.
-
-La place n'est pas indifférente. Cette liste dit l'étendue de ce qui est promis, et elle commence par ==le peuple le moins territorial de tous==. Un forgeron nomade ne tient pas un pays ; il traverse ceux des autres. Le premier nom de la promesse est celui de gens qui n'ont pas de terre à céder.
+Ils ouvrent la liste des dix peuples que **YHWH** énumère à [[ʾAvram]] après la **Berit** coupée entre les morceaux — la seule fois où le corpus les nomme jusqu'ici. La place n'est pas indifférente. Cette liste dit l'étendue de ce qui est promis, et elle commence par ==le peuple le moins territorial de tous==. Un forgeron nomade ne tient pas un pays ; il traverse ceux des autres. Le premier nom de la promesse est celui de gens qui n'ont pas de terre à céder.
 
 Le corpus ne commente pas, et c'est sa manière. Il énumère, et laisse la liste faire son effet.
 
 ## Ce que la fiche porte, et ce qu'elle attend
 
-Elle repose sur *Genèse* 15:19, une seule mention, et sur ce que la racine permet de dire sans inventer.
-
-Tout leur poids est devant. *Shemot* fera d'un Qeni le beau-père de Mosheh — celui qui accueille le fuyard, lui donne sa fille, et lui conseille de déléguer le **mishpat** ; *Shoftim* les montrera campant parmi Yisraʾel sans s'y fondre, et l'un d'eux tranchera une bataille sous une tente. Rien de cela n'est écrit. Quand ces livres le seront, ce **shem** cessera d'être une ligne de liste — et la fiche sera reprise, comme le §2.10 le prévoit pour tout **shem** que le corpus continue de faire paraître.
+Elle repose sur *Genèse* 15:19, une seule mention, et sur ce que la racine permet de dire sans inventer. Tout leur poids est devant. *Shemot* fera d'un Qeni le beau-père de Mosheh — celui qui accueille le fuyard, lui donne sa fille, et lui conseille de déléguer le **mishpat** ; *Shoftim* les montrera campant parmi Yisraʾel sans s'y fondre, et l'un d'eux tranchera une bataille sous une tente. Rien de cela n'est écrit. Quand ces livres le seront, ce **shem** cessera d'être une ligne de liste — et la fiche sera reprise, comme le §2.10 le prévoit pour tout **shem** que le corpus continue de faire paraître.
 
 ## Voir aussi
 

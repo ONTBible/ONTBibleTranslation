@@ -14,9 +14,7 @@ De *qatan* (*qatan* / קָטָן) — ==petit, moindre, le cadet==.
 
 ## Ce que le corpus en fait
 
-Et le corpus fait immédiatement mentir le nom : ==de lui sortira une longue lignée de treize fils==, tous nommés, qui peuplent la péninsule arabique.
-
-Le cadet a donc ==la plus longue descendance de tout le chapitre==. Le texte ne le souligne pas, mais il l'écrit — treize noms d'affilée, là où les autres branches en donnent trois ou quatre.
+Et le corpus fait immédiatement mentir le nom : ==de lui sortira une longue lignée de treize fils==, tous nommés, qui peuplent la péninsule arabique. Le cadet a donc ==la plus longue descendance de tout le chapitre==. Le texte ne le souligne pas, mais il l'écrit — treize noms d'affilée, là où les autres branches en donnent trois ou quatre.
 
 C'est le second fils d'[[ʿEver]], celui par qui ==la ligne ne passe pas==. La **Berit** ira à [[Peleg]]. Et pourtant c'est lui que la table détaille le plus.
 

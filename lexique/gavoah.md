@@ -26,9 +26,7 @@ Une potence, un autel, un rocher à bouquetins. ==Le mot ne porte aucun verdict.
 
 ## Le compte, et l'unique exception
 
-L'adjectif paraît ==37 fois==. ==Dans un seul de ces versets il y a un **lev**.== Un sur trente-sept.
-
-Et ce verset-là est précisément celui qui sépare les deux choses.
+L'adjectif paraît ==37 fois==. ==Dans un seul de ces versets il y a un **lev**.== Un sur trente-sept. Et ce verset-là est précisément celui qui sépare les deux choses.
 
 Un **naviʾ** est envoyé oindre un roi. Il voit l'aîné, grand, bien fait, et il pense avoir trouvé. Alors **YHWH** l'arrête : « *ne regarde pas son apparence ni la hauteur de sa **qomah*** » (*we-ʾel gevoah qomato* / וְאֶל גְּבֹהַּ קוֹמָתוֹ) « *… car l'**ʾAdam** regarde aux yeux, et **YHWH** regarde au **levav*** » (*wa-YHWH yirʾeh la-levav* / וַיהוָה יִרְאֶה לַלֵּבָב), *1 Samuel* 16:7.
 

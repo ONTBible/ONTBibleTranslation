@@ -6,6 +6,8 @@
 
 Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-support, qui porte la voyelle sans ajouter de son. On dit *be-he-MA*. ==Ne pas l'aspirer== — et ne pas le confondre avec le he initial de *hineni*, qui s'entend, lui.
 
+## Ce que le mot dit
+
 Le troupeau qui rentre le soir, les bêtes de somme sous le bât, l'âne au piquet devant la maison. La ==behemah== (*behemah* / בְּהֵמָה), ce sont ==les animaux de l'espace proche== — ceux qu'on mène, qu'on nourrit, qu'on compte, et dont la vie est mêlée à celle des hommes.
 
 Le sixième jour range le vivant terrestre en trois, et le classement n'est pas celui d'un naturaliste. Nous trierions par forme ; le texte trie ==par rapport à l'espace habité== : la ==behemah==, qu'on mène ; le **remes**, qui se meut au ras du sol ; la **ḥayyah** de l'**ʾeretz**, la vie du dehors qu'on ne mène pas. Trois rapports, pas trois espèces.

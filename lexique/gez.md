@@ -28,17 +28,13 @@ Ce n'est pas une extension par image. C'est ==la même opération vue deux fois=
 
 Garde un instant le *Tehilim* 72, parce que le souhait y est plus précis qu'il n'en a l'air.
 
-Un pré qu'on vient de faucher est un champ blessé. Les tiges sont à vif, la terre est nue, et sous le soleil du Levant elle peut griller avant que rien ne reparte. ==C'est le moment le plus vulnérable de l'année pour ce pré.== La pluie qui tombe alors ne fait pas pousser de l'herbe nouvelle : elle fait que ==le retranchement n'a pas été le dernier mot==.
-
-Ce qu'on demande au roi, c'est cela — arriver ==à l'endroit où l'on vient de prendre==.
+Un pré qu'on vient de faucher est un champ blessé. Les tiges sont à vif, la terre est nue, et sous le soleil du Levant elle peut griller avant que rien ne reparte. ==C'est le moment le plus vulnérable de l'année pour ce pré.== La pluie qui tombe alors ne fait pas pousser de l'herbe nouvelle : elle fait que ==le retranchement n'a pas été le dernier mot==. Ce qu'on demande au roi, c'est cela — arriver ==à l'endroit où l'on vient de prendre==.
 
 Et les **gez** du roi, chez Amos, disent l'autre côté de la même réalité : le souverain fauche le premier, et le peuple attend le regain. ==Celui qui coupe et celui qui fait revenir la pluie est le même.== Le corpus pose les deux images sans les rapprocher lui-même.
 
 ## Le premier de la tonte
 
-*Devarim* 18 range le **gez** parmi ==les prémices==, à côté du grain, du vin et de l'huile.
-
-Ce classement dit quelque chose. Les prémices ne sont pas un impôt calculé sur un total ; c'est ==la première part, prélevée avant qu'on sache combien il y en aura==. On donne en premier, donc on donne sans compter.
+*Devarim* 18 range le **gez** parmi ==les prémices==, à côté du grain, du vin et de l'huile. Ce classement dit quelque chose. Les prémices ne sont pas un impôt calculé sur un total ; c'est ==la première part, prélevée avant qu'on sache combien il y en aura==. On donne en premier, donc on donne sans compter.
 
 Et le **kohen** n'a pas de terre. Il ne sème pas, il ne tond pas. Ce qui lui arrive, ==c'est ce qu'un autre a fait pousser== — ce qui est précisément la définition du **gez**.
 

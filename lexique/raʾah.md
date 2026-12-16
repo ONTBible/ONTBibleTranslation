@@ -8,9 +8,9 @@ Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syl
 
 Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-support, qui porte la voyelle sans ajouter de son. On dit *ra-'A*. ==Ne pas l'aspirer== — et ne pas le confondre avec le he initial de *hineni*, qui s'entend, lui.
 
-Sept fois dans le premier chapitre, **ʾElohim** ==raʾah== (*raʾah* / רָאָה). On traduit « il vit », et le lecteur imagine un regard admiratif posé sur un beau paysage.
+## Ce que le mot dit
 
-Le verbe travaille autrement. C'est ==le regard du maître d'œuvre== — celui qui parcourt le chantier à la fin de la journée, qui vérifie un aplomb, qui met la main sur un joint. On ne contemple pas : ==on inspecte==.
+Sept fois dans le premier chapitre, **ʾElohim** ==raʾah== (*raʾah* / רָאָה). On traduit « il vit », et le lecteur imagine un regard admiratif posé sur un beau paysage. Le verbe travaille autrement. C'est ==le regard du maître d'œuvre== — celui qui parcourt le chantier à la fin de la journée, qui vérifie un aplomb, qui met la main sur un joint. On ne contemple pas : ==on inspecte==.
 
 D'où ce qui suit invariablement : **ʾElohim** ==raʾah== que c'était **tov** — c'est-à-dire *ajusté à sa destination*. Ce n'est pas un compliment adressé à son propre ouvrage, c'est un ==constat de conformité==. L'ONT rend le verbe par ==examiner== pour cette raison : le mot garde le geste de vérification que « voir » a perdu.
 

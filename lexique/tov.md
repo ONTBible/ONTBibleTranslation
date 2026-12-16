@@ -4,6 +4,10 @@
 
 *TOV* — une syllabe.
 
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
+
+## Ce que le mot dit
+
 Un homme prend une lame et l'essaie sur une branche. Elle coupe net. Il dit : ==tov== (*tov* / טוֹב). Il ne dit pas qu'elle est belle, ni qu'elle est bonne au sens où l'on parle d'un homme bon. Il dit qu'==elle fait ce pour quoi elle est==.
 
 Garde ce geste, parce que c'est lui qui revient sept fois dans la première page.
@@ -17,7 +21,6 @@ Voilà pourquoi « bon » ne convient pas, et pourquoi « bien » est pire encor
 Ce qui change entièrement la lecture de l'arbre. Il n'est pas l'arbre du Bien et du Mal, deux majuscules et une morale : c'est celui de la **daʿat** du ==tov== et du **raʿ** — la capacité de décider soi-même ==ce qui est ajusté et ce qui ne l'est pas==, au lieu de le recevoir. Non pas devenir capable de faute : devenir juge de l'ordre.
 
 Son contraire, **raʿ**, suit la même logique en creux : ce qui rate sa destination, ce qui s'écarte de l'ordre. Ni l'un ni l'autre ne parle de morale. Les deux parlent d'ajustement.
-Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## Source
 

@@ -18,9 +18,7 @@ toujours la même : ==*le-mino*, « selon son *min* »==.
 
 Il faut résister à la première impression. Ce n'est ==pas un mot de biologie==.
 Il n'y a ici ni classification, ni arbre du vivant, ni question sur ce qui
-descend de quoi.
-
-C'est ==un mot d'ordonnancement== : il dit ==la limite que le vivant ne franchit
+descend de quoi. C'est ==un mot d'ordonnancement== : il dit ==la limite que le vivant ne franchit
 pas==.
 
 ## La scène : ce qu'on voit dans un champ
@@ -60,9 +58,7 @@ seulement l'animal.
 La formule reparaît au moment le plus improbable du corpus. Dans les consignes du
 coffre, en *Bereshit* 6, elle est répétée ==trois fois dans un seul verset== :
 les créatures ailées *le-mino*, les grands quadrupèdes *le-mino*, les rampants
-*le-mino*.
-
-Voyez ce que cela veut dire. Les eaux vont recouvrir ce que la séparation avait
+*le-mino*. Voyez ce que cela veut dire. Les eaux vont recouvrir ce que la séparation avait
 dégagé ; tout ce qui a été distingué va être ==remêlé==. Et ce que le coffre
 emporte avec les bêtes, c'est ==la formule intacte==.
 
@@ -75,9 +71,7 @@ c'est à cette condition qu'un monde peut être reposé après.
 Il faut dire ce qui arrive alors, et il faut le dire avec précaution.
 
 *Bereshit* 6 raconte un franchissement : des fils d'**ʾElohim** prennent des
-filles de l'**ʾAdam**, et de ce croisement paraît quelque chose.
-
-==Le corpus n'emploie pas le mot *min* dans ce passage==, et c'est justement ce
+filles de l'**ʾAdam**, et de ce croisement paraît quelque chose. ==Le corpus n'emploie pas le mot *min* dans ce passage==, et c'est justement ce
 qu'il faut remarquer. Ce qui en sort n'est ==pas nommé « selon son espèce »==,
 parce qu'il n'y a aucune espèce à laquelle le rapporter. Le texte doit forger
 d'autres noms — **nefilim**, **gibborim** —, des noms d'êtres ==que rien ne

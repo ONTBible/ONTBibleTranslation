@@ -18,6 +18,7 @@ Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allem
 
 ==Si les trois sonnent pareil dans ta bouche, deux sont faux.==
 
+## Ce que le mot dit
 
 Ferme les yeux dans une pièce que tu connais : tu sais encore où sont les murs. Descends maintenant dans une grotte, éteins, attends. Au bout d'un moment, ce n'est plus une pièce sombre — c'est ==un espace sans bords==. Tu ne sais plus si tu peux tendre le bras.
 

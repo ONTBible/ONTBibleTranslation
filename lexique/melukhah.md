@@ -64,9 +64,7 @@ L'image tient en une ligne : ==on compte une **mamlakhah** en villes, une **malk
 
 ## Ce sur quoi cette fiche repose
 
-Les vingt-quatre emplois du lemme, ==relevés et lus un par un==, ce que leur petit nombre permet. La morphologie de chacun : zéro pluriel, zéro suffixe possessif, zéro construit en tête, vingt articles définis sur vingt-quatre.
-
-Les verbes ont été comptés dans une fenêtre de quatre mots : ==douze emplois sur vingt-quatre portent un verbe de déplacement==, contre un quart pour chacun des deux autres mots de la racine. Ce rapport du simple au double est la mesure qui fonde cette fiche.
+Les vingt-quatre emplois du lemme, ==relevés et lus un par un==, ce que leur petit nombre permet. La morphologie de chacun : zéro pluriel, zéro suffixe possessif, zéro construit en tête, vingt articles définis sur vingt-quatre. Les verbes ont été comptés dans une fenêtre de quatre mots : ==douze emplois sur vingt-quatre portent un verbe de déplacement==, contre un quart pour chacun des deux autres mots de la racine. Ce rapport du simple au double est la mesure qui fonde cette fiche.
 
 Le mot ==ne paraît pas dans la Torah==, et le corpus de l'ONT ne l'a donc pas encore rencontré. Il deviendra brûlant le jour où un peuple demandera un roi : l'un des tout premiers emplois est « *le **mishpat** de la **melukhah*** », écrit dans un livre et déposé ce jour-là. Cette fiche sera reprise alors.
 

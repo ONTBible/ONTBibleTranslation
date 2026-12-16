@@ -19,7 +19,6 @@ L'hébreu a deux mots là où le français n'en a qu'un.
 
 **Ḥozeh** (חֹזֶה) vient de *ḥazah* (*ḥazah* / חָזָה) — ==contempler,
 percevoir dans la vision==.
-
 Il ne dit pas qu'on aperçoit quelque chose. Il dit qu'on ==traverse== ce qui, à
 un regard ordinaire, reste fermé.
 
@@ -40,7 +39,6 @@ La Septante commence le travail sans l'achever. Le **naviʾ** y devient presque
 toujours *prophētēs*, ==celui qui parle devant==. Mais pour le **roʾeh** elle
 garde souvent un mot de regard, *blepôn*, « celui qui voit », et pour le
 **ḥozeh** elle hésite entre *prophētēs* et *horôn*, qui voit encore.
-
 C'est le grec de la *Berit Hadashah* qui achève : il n'a plus que *prophētēs*
 pour **ḥozeh**, **roʾeh** et **naviʾ**.
 
@@ -50,7 +48,6 @@ Septante n'a pas tout fondu, trop peu pour en tirer un pourcentage ferme.)*
 
 Regarde ce que ce mot unique retient : ==une fonction de porte-voix==. Quelqu'un
 qui transmet un message.
-
 Et regarde ce qu'il perd : ==la gradation de profondeur==. Après cette
 traduction, on ne peut plus dire, en lisant un texte, si l'on parle d'une
 identité, d'une vision ordinaire, ou d'une contemplation de ce qui est voilé.

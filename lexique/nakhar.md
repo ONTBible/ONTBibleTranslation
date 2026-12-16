@@ -10,9 +10,7 @@ Attention seulement à la forme que le corpus emploie le plus : *hikir* (הִכ�
 
 ## La scène
 
-Un homme tend un objet à un autre et dit trois mots : ==*hakker naʾ*==, « reconnais donc ».
-
-Ça arrive ==trois fois dans *Bereshit*==, et jamais ailleurs dans le témoin. Les trois fois, quelque chose se referme.
+Un homme tend un objet à un autre et dit trois mots : ==*hakker naʾ*==, « reconnais donc ». Ça arrive ==trois fois dans *Bereshit*==, et jamais ailleurs dans le témoin. Les trois fois, quelque chose se referme.
 
 Yehudah a laissé un sceau, un cordon et un bâton en gage à une femme qu'il a prise au bord de la route. Trois mois plus tard, on lui annonce que sa belle-fille est enceinte ; il ordonne qu'on la brûle. Elle fait porter les trois objets et dit : « *reconnais donc à qui sont ce sceau, ce cordon, ce bâton* ». ==Il reconnaît.== Et ce qu'il dit ensuite n'est pas une information reçue : c'est un homme rattrapé.
 
@@ -26,9 +24,7 @@ Regarde la scène de *Bereshit* 42, où le mot paraît ==deux fois dans un seul 
 
     וַיַּרְא יוֹסֵף אֶת אֶחָיו וַיַּכִּרֵם וַיִּתְנַכֵּר אֲלֵיהֶם
 
-Yosef voit ses frères. Il les *hikkir* — ==il les reconnaît==. Et dans le même souffle il se *wa-yitnakker* : ==la même racine retournée sur soi==, « *il se rendit étranger à eux* ».
-
-Un mot, deux directions. ==Ranger quelqu'un du dedans, ou se ranger soi-même du dehors.==
+Yosef voit ses frères. Il les *hikkir* — ==il les reconnaît==. Et dans le même souffle il se *wa-yitnakker* : ==la même racine retournée sur soi==, « *il se rendit étranger à eux* ». Un mot, deux directions. ==Ranger quelqu'un du dedans, ou se ranger soi-même du dehors.==
 
 C'est pourquoi la racine donne aussi ==l'étranger==. Le témoin écrit *nokhri* ==45 fois== et *nekhar* ==36 fois== : celui qui n'est pas des nôtres. ==Le français coupe ici en deux ce que l'hébreu tient d'un seul geste== — reconnaître quelqu'un pour sien, et le tenir pour autre, sont la même opération conduite dans deux sens.
 

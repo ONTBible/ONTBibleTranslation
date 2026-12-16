@@ -18,9 +18,7 @@ Ensemble : ==Ur de chez les Kasdim==. Le second mot distingue cette Ur-là d'une
 
 ## Un anachronisme, et il faut le dire
 
-Les [[Kasdim]] comme puissance historique sont ==tardifs==. Ils dominent la Babylonie au premier millénaire, mille ans après l'époque où le récit place [[Teraḥ]] et sa maison.
-
-Le texte emploie donc une désignation qui n'existait pas encore, pour situer un lieu à l'usage de qui l'écoute. C'est exactement ce qu'il fait ailleurs avec les [[ʿAmaleqim]], nommés d'après un ancêtre qui n'est pas né. ==Le narrateur nomme les lieux dans la langue de son auditeur, pas dans celle de ses personnages== — et le signaler n'affaiblit pas le texte, cela montre comment il travaille.
+Les [[Kasdim]] comme puissance historique sont ==tardifs==. Ils dominent la Babylonie au premier millénaire, mille ans après l'époque où le récit place [[Teraḥ]] et sa maison. Le texte emploie donc une désignation qui n'existait pas encore, pour situer un lieu à l'usage de qui l'écoute. C'est exactement ce qu'il fait ailleurs avec les [[ʿAmaleqim]], nommés d'après un ancêtre qui n'est pas né. ==Le narrateur nomme les lieux dans la langue de son auditeur, pas dans celle de ses personnages== — et le signaler n'affaiblit pas le texte, cela montre comment il travaille.
 
 ## Le premier départ
 
@@ -36,9 +34,7 @@ Trois chapitres plus loin, la ville revient dans une phrase qui n'est pas une in
 
 > « *Je suis **YHWH** qui t'ai fait sortir d'ʾUr Kasdim.* »
 
-Regardez la forme. C'est ==la formule d'auto-présentation de l'alliance==, celle qui identifie **YHWH** par un acte accompli plutôt que par un attribut. Et l'acte retenu est une ==sortie==.
-
-Le lecteur qui connaît la suite du corpus reconnaît la phrase avant de savoir pourquoi : « *Je suis **YHWH** ton **ʾElohim**, qui t'ai fait sortir du pays de [[Mitsrayim]]* ». Même verbe, même structure, même fonction — le Nom se dit par la délivrance qu'il a opérée.
+Regardez la forme. C'est ==la formule d'auto-présentation de l'alliance==, celle qui identifie **YHWH** par un acte accompli plutôt que par un attribut. Et l'acte retenu est une ==sortie==. Le lecteur qui connaît la suite du corpus reconnaît la phrase avant de savoir pourquoi : « *Je suis **YHWH** ton **ʾElohim**, qui t'ai fait sortir du pays de [[Mitsrayim]]* ». Même verbe, même structure, même fonction — le Nom se dit par la délivrance qu'il a opérée.
 
 Or celle-ci vient ==avant==. Avant la descente, avant l'esclavage, avant la mer. ==La première sortie du corpus n'est pas celle de Mitsrayim : c'est celle d'Ur.== Et elle ne sort de rien de terrible — on quitte une grande ville pour des tentes. Ce qu'on quitte n'est pas une oppression, c'est ==un monde qui fonctionnait sans **YHWH**==, la maison du dieu-lune et le pays de la naissance.
 

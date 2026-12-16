@@ -12,9 +12,7 @@
 
 Il est [[ʾEmori]], et c'est ce qui compte.
 
-[[ʾAvraham]] habite aux chênes de [[Mamreʾ]] l'[[ʾEmori]], ==frère d'[[ʾEshkol]] et frère d'ʿAner==, et le texte précise qu'ils sont ==*baʿalei verit* d'[[ʾAvram]]==.
-
-Celui à qui la terre est promise a donc ==des alliés parmi ceux qui l'habitent==, et il monte au combat avec eux.
+[[ʾAvraham]] habite aux chênes de [[Mamreʾ]] l'[[ʾEmori]], ==frère d'[[ʾEshkol]] et frère d'ʿAner==, et le texte précise qu'ils sont ==*baʿalei verit* d'[[ʾAvram]]==. Celui à qui la terre est promise a donc ==des alliés parmi ceux qui l'habitent==, et il monte au combat avec eux.
 
 Et quand il refuse tout butin du roi de [[Sedom]], il fait une exception : « *seulement ce qu'ont mangé les jeunes gens, et ==la part des **ʾish** qui sont allés avec moi== — ʿAner, [[ʾEshkol]] et [[Mamreʾ]], qu'ils prennent leur part* ».
 

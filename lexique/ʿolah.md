@@ -6,6 +6,8 @@
 
 Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-support, qui porte la voyelle sans ajouter de son. On dit *o-LA*. ==Ne pas l'aspirer== — et ne pas le confondre avec le he initial de *hineni*, qui s'entend, lui.
 
+## Ce que le mot dit
+
 Une bête est placée sur le **mizbeaḥ**, et le feu la prend tout entière. Rien n'est mis de côté, rien n'est mangé, rien ne revient à personne — et de tout cela il ne reste qu'une chose qui bouge : ==la fumée qui monte==.
 
 Le nom de l'offrande vient de là. La racine *alah* veut dire monter, s'élever ; l'==**ʿolah**== est ==celle qui monte==. Le mot ne décrit ni la mort de la bête, ni son sang, ni le geste du **kohen** : il décrit ==la direction==.

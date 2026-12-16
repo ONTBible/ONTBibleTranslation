@@ -14,11 +14,7 @@ De *shalaḥ* (*shalaḥ* / שָׁלַח) — ==envoyer, lancer==. C'est le mêm
 
 ## Ce que le corpus en fait
 
-Son **shem** est donc ==un mouvement orienté vers==, et sa place dans la lignée le confirme.
-
-Il est ==le maillon entre [[ʾArpakhshad]] et [[ʿEver]]== — le chaînon par lequel la ligne centrale du corpus passe pour arriver à la désignation *ʿivri*.
-
-Le texte ne dit rien de lui : ni acte, ni parole, ni durée qui frappe. Il ==transmet==, et son nom dit exactement cela.
+Son **shem** est donc ==un mouvement orienté vers==, et sa place dans la lignée le confirme. Il est ==le maillon entre [[ʾArpakhshad]] et [[ʿEver]]== — le chaînon par lequel la ligne centrale du corpus passe pour arriver à la désignation *ʿivri*. Le texte ne dit rien de lui : ni acte, ni parole, ni durée qui frappe. Il ==transmet==, et son nom dit exactement cela.
 
 Et ce nom porte une logique qui traversera tout le corpus. De **YHWH** qui envoie ses *neviʾim*, jusqu'aux **shliḥim** de la *Berit Hadashah* : ==l'envoi est une structure==, et elle est déjà nommée ici, dans une généalogie où personne ne parle.
 

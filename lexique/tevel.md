@@ -10,9 +10,7 @@ Une garde, et elle vaut d'être posée : la finale n'est ==pas== **ʾEl**. Tant 
 
 ## Ce qu'on pose sur les colonnes
 
-Une femme chante. Elle est restée longtemps sans enfant, et elle vient de rendre celui qu'elle a reçu. Son chant ne parle pas d'elle : il parle de ce qui se renverse — le pauvre relevé de la poussière, l'indigent tiré du tas de cendres et assis parmi les princes.
-
-Puis, pour finir, elle dit où tout cela se passe : « *ki la-YHWH metsuqei ʾerets, wa-yashet ʿaleihem tevel* » (כִּי לַיהוָה מְצֻקֵי אֶרֶץ וַיָּשֶׁת עֲלֵיהֶם תֵּבֵל) — « *les piliers de l'**ʾeretz** sont à **YHWH**, et il a ==posé dessus== le **tevel*** ».
+Une femme chante. Elle est restée longtemps sans enfant, et elle vient de rendre celui qu'elle a reçu. Son chant ne parle pas d'elle : il parle de ce qui se renverse — le pauvre relevé de la poussière, l'indigent tiré du tas de cendres et assis parmi les princes. Puis, pour finir, elle dit où tout cela se passe : « *ki la-YHWH metsuqei ʾerets, wa-yashet ʿaleihem tevel* » (כִּי לַיהוָה מְצֻקֵי אֶרֶץ וַיָּשֶׁת עֲלֵיהֶם תֵּבֵל) — « *les piliers de l'**ʾeretz** sont à **YHWH**, et il a ==posé dessus== le **tevel*** ».
 
 Retiens l'image, parce qu'elle est le mot entier : des colonnes, et sur les colonnes, ==quelque chose qu'on pose==. Le **tevel** n'est pas le sol. ==C'est ce que le sol porte.==
 
@@ -36,9 +34,7 @@ Le **tevel** est ==l'étendue habitée==, et on n'en fait ==rien==. C'est la tro
 
 ## Ce que « le monde » importe
 
-Rendre **tevel** par « le monde » installe le *kosmos* grec : ==un tout ordonné qu'on contemple du dehors==, dont on peut faire la théorie précisément parce qu'on n'y est pas. C'est un objet de regard.
-
-Le **tevel** n'est jamais regardé du dehors. Il est ==sous les pieds et plein de gens==. Personne, dans le corpus, ne le contemple : on y habite, on y est jugé, la **Ḥokhmah** y joue.
+Rendre **tevel** par « le monde » installe le *kosmos* grec : ==un tout ordonné qu'on contemple du dehors==, dont on peut faire la théorie précisément parce qu'on n'y est pas. C'est un objet de regard. Le **tevel** n'est jamais regardé du dehors. Il est ==sous les pieds et plein de gens==. Personne, dans le corpus, ne le contemple : on y habite, on y est jugé, la **Ḥokhmah** y joue.
 
 Et « l'univers » ne vaut pas mieux : c'est ==un total de choses==, quand le **tevel** est ==un total de vivants==.
 
@@ -58,9 +54,7 @@ Trois emplois suffisent à montrer la fonction.
 
 ## Ce sur quoi cette fiche repose
 
-Les trente-six emplois du témoin hébreu, dont ==quinze dans le seul psautier== — plus que partout ailleurs. Aucune unité de l'ONT n'en porte encore un : le premier emploi canonique est *1 Samuel* 2:8, et le locus qui décidera du traitement est les *Tehilim*, que le §7 réserve à l'auteur pour l'établissement du registre poétique.
-
-La fiche sera reprise quand ils seront écrits.
+Les trente-six emplois du témoin hébreu, dont ==quinze dans le seul psautier== — plus que partout ailleurs. Aucune unité de l'ONT n'en porte encore un : le premier emploi canonique est *1 Samuel* 2:8, et le locus qui décidera du traitement est les *Tehilim*, que le §7 réserve à l'auteur pour l'établissement du registre poétique. La fiche sera reprise quand ils seront écrits.
 
 ## Formes
 

@@ -8,6 +8,8 @@ Le *ʿ* est un ==ayin== : le fond de la gorge se resserre et ==les cordes vibren
 
 Ne pas le confondre avec **ʿoni**, qui s'en distingue par la première voyelle : *ʿa-NI* est ==celui qui porte==, *ʿo-NI* est ==ce qu'il porte==.
 
+## Ce que le mot dit
+
 La porte de la ville, là où l'on juge. Un homme s'avance qui n'a plus de quoi semer, et il vient emprunter de l'argent. Il n'est pas venu mendier — il vient contracter, devant témoins, comme n'importe qui. Et la première fois que le corpus emploie ce mot, ==c'est dans une loi qui règle ce moment-là== : « *si tu prêtes de l'argent à mon peuple, au **ʿani** qui est avec toi, tu ne seras pas pour lui comme un créancier, vous ne lui imposerez pas d'intérêt.* »
 
 Regarde ==où== cette phrase est posée. Trois versets plus haut, le même recueil interdit le verbe : « *vous ne courberez aucune veuve ni aucun orphelin* » — **ʿanah**, courber, faire ployer. Puis vient la garantie : « *s'il crie vers moi, entendre, j'entendrai son cri* ». Et c'est seulement ensuite, le geste une fois défendu, que le texte nomme ==l'homme que ce geste fabrique==.

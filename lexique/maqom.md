@@ -17,9 +17,7 @@ L'hébreu a un mot pour cette question, et le français ne l'a pas.
 ## Ce que le mot dit
 
 **Maqom** (מָקוֹם) vient de *qum* (*qum* / קוּם) — ==se lever, se tenir debout,
-prendre position==.
-
-C'est la racine du ==relèvement== : celle qu'on emploie pour ce qui est remis
+prendre position==. C'est la racine du ==relèvement== : celle qu'on emploie pour ce qui est remis
 debout après être tombé.
 
 Un **maqom**, ce n'est donc pas un emplacement. C'est ==le lieu où une chose
@@ -54,17 +52,13 @@ De là un titre : **ha-Maqom** — ==le Lieu==.
 Ce n'est pas une manière élégante de dire qu'il est partout. C'est dire que
 ==les catégories de « près » et de « loin » ne s'appliquent pas à lui==, parce
 qu'elles supposent un espace où il serait situé — et il est ce dans quoi tout
-espace se tient.
-
-Un **naviʾ** le formule presque comme une définition : « *suis-je un **ʾElohim** de
+espace se tient. Un **naviʾ** le formule presque comme une définition : « *suis-je un **ʾElohim** de
 près, et non un **ʾElohim** de loin ?* »
 
 ## Ce que ça change pour qui cherche
 
 Chercher, pour nous, c'est ==franchir une distance==. Aller là où l'autre se
-trouve, et ne pas l'avoir tant qu'on n'y est pas.
-
-Mais s'il n'y a pas de dehors, ==il n'y a pas de trajet==. Ce qui change n'est
+trouve, et ne pas l'avoir tant qu'on n'y est pas. Mais s'il n'y a pas de dehors, ==il n'y a pas de trajet==. Ce qui change n'est
 jamais sa position : c'est ==la nôtre==, et surtout ce que nous sommes devenus
 capables de recevoir.
 

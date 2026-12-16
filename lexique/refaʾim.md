@@ -10,9 +10,7 @@
 
 ## Ce que le corpus en fait
 
-Le corpus les range parmi ==les peuples anciens== des régions orientales du [[Yarden]], que la coalition frappe en descendant.
-
-Et leur présence ==évoque les **nefilim** de *Bereshit* 6==. Le corpus le dit lui-même : ils sont ==un vestige des peuples d'avant l'ordre actuel des nations==.
+Le corpus les range parmi ==les peuples anciens== des régions orientales du [[Yarden]], que la coalition frappe en descendant. Et leur présence ==évoque les **nefilim** de *Bereshit* 6==. Le corpus le dit lui-même : ils sont ==un vestige des peuples d'avant l'ordre actuel des nations==.
 
 C'est un motif qui traverse le corpus. Après le **mabbul**, quelque chose de la démesure d'avant subsiste — [[Nimrod]] qui ==commence à être un **gibbor**==, les **refaʾim** et les [[ʾEmim]] et les [[Zouzim]] que la coalition écrase, et plus tard Og de Bashan dont on montrera le lit.
 

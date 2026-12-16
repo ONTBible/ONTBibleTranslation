@@ -8,9 +8,7 @@ Le *q* est un ==qof== : un `k` produit ==tout au fond, contre la luette==.
 
 ## Ce que le mot dit
 
-*Boqer* (בֹּקֶר) vient de בָּקַר — ==fendre, ouvrir en deux, examiner==.
-
-C'est un verbe de ==séparation active==. La même racine donne le verbe qu'on emploie pour ==inspecter un troupeau== : passer les bêtes une à une, les distinguer, voir laquelle boite.
+*Boqer* (בֹּקֶר) vient de בָּקַר — ==fendre, ouvrir en deux, examiner==. C'est un verbe de ==séparation active==. La même racine donne le verbe qu'on emploie pour ==inspecter un troupeau== : passer les bêtes une à une, les distinguer, voir laquelle boite.
 
 Donc le matin ne se contente pas d'éclairer. ==Il fend.== Il rend les choses de nouveau distinctes les unes des autres.
 

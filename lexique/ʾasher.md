@@ -20,9 +20,7 @@ l'accent vers le début, à la française. On dit *a-CHÈR*.
 Voici le fait à voir avant tout, et il se mesure.
 
 Dans le corpus écrit, *ʾasher* paraît ==cent trois fois==, et le témoin ne
-donne ==qu'une seule graphie== : אֲשֶׁר, toujours la même, sans exception.
-
-Mettez cela en face du français. Pour relier une proposition à ce qui la
+donne ==qu'une seule graphie== : אֲשֶׁר, toujours la même, sans exception. Mettez cela en face du français. Pour relier une proposition à ce qui la
 précède, il nous faut : *qui*, *que*, *dont*, *où*, *lequel*, *auquel*,
 *duquel*, *à laquelle*. Huit mots au moins, qui s'accordent en genre, en
 nombre, et qui changent selon la fonction.
@@ -77,18 +75,14 @@ d'**ʾElohim** venaient vers les filles de l'humain* ». Ici *ʾasher* ne relie
 conjonctions en collant une préposition devant : *kaʾasher* (כַּאֲשֶׁר),
 « comme, lorsque », que le corpus emploie huit fois — « *wa-yehi kaʾasher hiqriv
 lavoʾ Mitsraymah* », « *et il advint, lorsqu'il approcha d'entrer vers
-[[Mitsrayim]]* ».
-
-Or le témoin range *kaʾasher* sous ==une autre entrée== que *ʾasher* nu. Ce
+[[Mitsrayim]]* ». Or le témoin range *kaʾasher* sous ==une autre entrée== que *ʾasher* nu. Ce
 n'est pas un fait du récit, c'est une décision de lexicographe — et elle a une
 conséquence concrète : ==ces huit occurrences-là ne mènent pas ici==. Le
 signaler vaut mieux que de les revendiquer.
 
 ## Le partenaire de kol
 
-Une soudure revient constamment : *kol ʾasher*, « la totalité de ce que ».
-
-C'est par elle que le corpus embrasse une œuvre entière d'un seul regard —
+Une soudure revient constamment : *kol ʾasher*, « la totalité de ce que ». C'est par elle que le corpus embrasse une œuvre entière d'un seul regard —
 *wa-yarʾ* **ʾElohim** *ʾet kol ʾasher ʿasah*. Sans *ʾasher*, il n'y aurait pas
 d'objet à inspecter ; sans *kol*, il n'y aurait pas de totalité. ==À eux deux,
 ces deux mots-outils fabriquent le cosmos comme chose unique.== Voir la fiche
@@ -100,9 +94,7 @@ Une dernière remarque, et elle est plus large que ce mot.
 
 Un relatif français ==porte de l'information== : « laquelle » vous dit que
 l'antécédent est féminin singulier. *ʾasher* n'en porte aucune. Il ne
-désambiguïse rien.
-
-Cela veut dire que, dans les phrases longues du corpus — et il y en a —, ==c'est
+désambiguïse rien. Cela veut dire que, dans les phrases longues du corpus — et il y en a —, ==c'est
 le sens qui doit retrouver l'antécédent==, jamais l'accord. Le §4.11 en tire ce
 qu'il faut en tirer : là où l'hébreu laisse deux lectures ouvertes, on les
 restitue toutes deux plutôt que de les fermer par un accord français que
@@ -118,9 +110,7 @@ propositions et qu'on confond parfois avec lui.
 
 Les cent trois occurrences du corpus écrit, relevées au témoin : cent deux
 *ʾasher* nus et un *wa-ʾasher*, ==et pas une seule variante de graphie==. Les
-huit *kaʾasher* relèvent d'une entrée voisine et ne sont pas comptés ici.
-
-Les exemples de pronom de rappel sont pris à *Bereshit* 1,
+huit *kaʾasher* relèvent d'une entrée voisine et ne sont pas comptés ici. Les exemples de pronom de rappel sont pris à *Bereshit* 1,
 *Bereshit* 2 et *Bereshit* 13 ; la proposition de contenu à *Bereshit* 6 ; la
 conjonction à *Bereshit* 12.
 

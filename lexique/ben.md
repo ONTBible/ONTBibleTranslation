@@ -55,7 +55,6 @@ maison, une espèce, une classe d'âge, un ordre céleste. La filiation est
 [[ʾAvram]] n'a pas d'enfant. Il le dit à **YHWH** de la façon la plus nue qui
 soit — « *je m'en vais sans enfant* » — et il nomme celui qui héritera à sa place :
 *ben-meshiq beiti*, ==l'héritier de ma maison==, qui est [[ʾEliʿezer]].
-
 Le mot qu'il emploie pour désigner ce non-fils est *ben*. Il dit ==fils de ma
 maison== pour parler de l'homme qui héritera ==faute de fils==.
 
@@ -100,7 +99,6 @@ d'être né. *Ben* regarde ==vers le haut et autour==, vers ce dont on relève.
 ha-ʾadam*, *Bereshit* 15 pour [[ʾEliʿezer]] et le *ben-bayit*, *Bereshit* 16 et 17
 pour l'âge dit en filiation, *Bereshit* 19 pour [[Ben-ʿAmmi]]. Les généalogies de
 *Bereshit* 5, 10 et 11 en portent la masse.
-
 Ce mot traverse tout le corpus et il en est l'un des plus fréquents : cette
 fiche devra être reprise chaque fois qu'un livre nouveau le fera travailler
 ailleurs — et en particulier le jour où *ben ʾadam* deviendra un titre.

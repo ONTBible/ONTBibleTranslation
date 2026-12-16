@@ -5,6 +5,7 @@
 *ʿÉ-REV* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
 Le *v* est un ==vet== : le même signe que le *b*, sans le point qui le durcit.
+
 Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## Ce que le mot dit
@@ -26,9 +27,7 @@ C'est un couple, et il n'est pas décoratif. Dans un monde où exister c'est ==a
 
 ## Pourquoi le corpus les nomme dans cet ordre
 
-La formule du récit d'ouverture dit ==le soir, puis le matin==. On y a vu une bizarrerie de calendrier, et c'est plus profond.
-
-L'ordre suit ce que fait la journée : on part du ==mêlé== et l'on va vers le ==distinct==. Chaque jour du récit refait, en petit, le geste qui fonde le récit entier — quelque chose passe de l'indistinct à l'ordonné.
+La formule du récit d'ouverture dit ==le soir, puis le matin==. On y a vu une bizarrerie de calendrier, et c'est plus profond. L'ordre suit ce que fait la journée : on part du ==mêlé== et l'on va vers le ==distinct==. Chaque jour du récit refait, en petit, le geste qui fonde le récit entier — quelque chose passe de l'indistinct à l'ordonné.
 
 Le mot du commencement, *tohu wa-vohu*, dit d'ailleurs la même chose : ==sans ordre ni fonction ni habitant==. Le soir en est l'écho quotidien.
 

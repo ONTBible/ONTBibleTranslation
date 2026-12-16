@@ -22,9 +22,7 @@ Et c'est mesurable dans le témoin, ce n'est pas une impression. Sur les quatre-
 
 Prends les quatre-vingt-onze emplois et regarde la fin du mot. ==Quarante-quatre portent un suffixe possessif== — *sa* **malkhut**, *ta* **malkhut**, *leur* **malkhut**. Et quand le mot n'a pas de suffixe, il est presque toujours suivi d'un nom : ==vingt-cinq fois il régit un nom propre==, la **malkhut** d'un tel.
 
-Additionne : sur quatre-vingt-onze emplois, ==les deux tiers rattachent la chose à quelqu'un==. Ce n'est pas un détail de grammaire, c'est la définition du mot rendue visible. ==Une **malkhut** est toujours la **malkhut** de quelqu'un==, parce qu'une charge est ce qui pèse sur des épaules nommées.
-
-Le siège le dit aussi. Le grand roi est assis « *sur le trône de sa **malkhut*** » (*kisseʾ malkhuto* / כִּסֵּא מַלְכוּתוֹ), et le trône n'est pas la **malkhut** : il est ==le meuble d'où on l'exerce==.
+Additionne : sur quatre-vingt-onze emplois, ==les deux tiers rattachent la chose à quelqu'un==. Ce n'est pas un détail de grammaire, c'est la définition du mot rendue visible. ==Une **malkhut** est toujours la **malkhut** de quelqu'un==, parce qu'une charge est ce qui pèse sur des épaules nommées. Le siège le dit aussi. Le grand roi est assis « *sur le trône de sa **malkhut*** » (*kisseʾ malkhuto* / כִּסֵּא מַלְכוּתוֹ), et le trône n'est pas la **malkhut** : il est ==le meuble d'où on l'exerce==.
 
 ## Ce qu'on pose sur une tête, et ce qu'on offre à un banquet
 
@@ -64,9 +62,7 @@ Garde l'image, elle suffit : ==on compte une **mamlakhah** en villes, une **malk
 
 ## Ce sur quoi cette fiche repose
 
-Les quatre-vingt-onze emplois du lemme dans le témoin, relevés par programme avec leur morphologie : un pluriel, quarante-quatre suffixes possessifs, vingt-cinq régimes de nom propre, douze formules de datation.
-
-La répartition entre les trois mots a été éprouvée sur les Chroniques, ==qui emploient les deux premiers dans le même livre== : la **malkhut** y garde zéro pluriel et cinquante-sept pour cent de suffixes, la **mamlakhah** vingt-sept pour cent de pluriels et aucun suffixe. ==La distinction n'est donc pas un effet d'époque==, elle tient à l'intérieur d'un seul auteur.
+Les quatre-vingt-onze emplois du lemme dans le témoin, relevés par programme avec leur morphologie : un pluriel, quarante-quatre suffixes possessifs, vingt-cinq régimes de nom propre, douze formules de datation. La répartition entre les trois mots a été éprouvée sur les Chroniques, ==qui emploient les deux premiers dans le même livre== : la **malkhut** y garde zéro pluriel et cinquante-sept pour cent de suffixes, la **mamlakhah** vingt-sept pour cent de pluriels et aucun suffixe. ==La distinction n'est donc pas un effet d'époque==, elle tient à l'intérieur d'un seul auteur.
 
 Le corpus de l'ONT n'a pas encore rencontré ce mot : son unique emploi dans la Torah est un oracle des Nombres, et il y porte déjà son suffixe. La fiche sera reprise quand les *Neviʾim* et les livres de la cour seront écrits.
 

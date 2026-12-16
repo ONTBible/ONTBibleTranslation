@@ -12,9 +12,7 @@ La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » 
 
 ## Ce que le corpus en fait
 
-Sa mention dans ce chapitre est ==incertaine et indirecte== : le corpus propose Layish/Dan comme identification possible de [[Leshaʿ]], le point qui ferme la frontière kenaʿani au septentrion.
-
-L'ONT ne tranche pas.
+Sa mention dans ce chapitre est ==incertaine et indirecte== : le corpus propose Layish/Dan comme identification possible de [[Leshaʿ]], le point qui ferme la frontière kenaʿani au septentrion. L'ONT ne tranche pas.
 
 Ce qui est sûr est ce que ce **shem** deviendra : ==la borne du septentrion==. La formule *de Dan jusqu'à Beer-Sheva* dira, dans tout le corpus, ==l'étendue entière du pays== — d'une extrémité à l'autre.
 

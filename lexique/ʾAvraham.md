@@ -5,17 +5,14 @@
 *ʾav-ra-HAM* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
 Le *h* est un ==he==, et ==il se prononce== : un vrai souffle, comme le *h* de l'anglais *house*. Il est ==au milieu du mot==, non à la fin — c'est là toute la différence, car un he final serait muet. Ne pas le laisser tomber comme le fait le français.
+
 Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## Le shem
 
-(*ʾAvraham* / אַבְרָהָם) — le nom d'[[ʾAvram]] avec, inscrit dedans, *hamon* (הֲמוֹן) : ==la multitude==. Père d'une multitude de **goyim**.
+(*ʾAvraham* / אַבְרָהָם) — le nom d'[[ʾAvram]] avec, inscrit dedans, *hamon* (הֲמוֹן) : ==la multitude==. Père d'une multitude de **goyim**. Écoutez ce qui se déplace. *ʾAvram* disait ==ce qu'il est== : un père élevé, un homme de rang. *ʾAvraham* dit ==ce dont il est l'origine==. Le nom cesse de le décrire pour désigner ce qui sortira de lui.
 
-Écoutez ce qui se déplace. *ʾAvram* disait ==ce qu'il est== : un père élevé, un homme de rang. *ʾAvraham* dit ==ce dont il est l'origine==. Le nom cesse de le décrire pour désigner ce qui sortira de lui.
-
-Et il est donné à un homme de quatre-vingt-dix-neuf ans ==qui n'a qu'un fils, d'une **shifḥah**==. On l'appellera « père d'une multitude » pendant les années où il n'a personne. Chaque fois que quelqu'un le nomme, ==le nom dit ce qui n'est pas encore là==.
-
-C'est le régime des **shemot** dans ce corpus : un nom n'enregistre pas un état, il ==assigne une place== dans un ordre — et l'ordre tient même quand le visible le contredit.
+Et il est donné à un homme de quatre-vingt-dix-neuf ans ==qui n'a qu'un fils, d'une **shifḥah**==. On l'appellera « père d'une multitude » pendant les années où il n'a personne. Chaque fois que quelqu'un le nomme, ==le nom dit ce qui n'est pas encore là==. C'est le régime des **shemot** dans ce corpus : un nom n'enregistre pas un état, il ==assigne une place== dans un ordre — et l'ordre tient même quand le visible le contredit.
 
 Le même geste est fait au même moment sur sa **ʾishshah** : [[Sarai]] devient [[Sarah]].
 
@@ -29,9 +26,7 @@ Tenez-vous là un instant. Ce qui est promis est une lignée ; le signe est pos�
 
 En *Bereshit* 18, il fait quelque chose que personne n'avait fait.
 
-**YHWH** descend voir [[Sedom]]. ʾAvraham se tient devant lui et ==négocie== : et s'il y a cinquante **tsaddiqim** ? quarante-cinq ? dix ?
-
-On lit souvent cela comme un marchandage pour sauver la ville. ==Ce n'est pas ce qu'il demande.== Sa phrase est celle-ci : « *le **shofet** de toute la Terre ne fera-t-il pas **mishpat** ?* » Il ne demande pas qu'on suspende le jugement — il demande qu'il soit ==juste==, c'est-à-dire qu'il ne balaie pas le **tsaddiq** avec le **rashaʿ**.
+**YHWH** descend voir [[Sedom]]. ʾAvraham se tient devant lui et ==négocie== : et s'il y a cinquante **tsaddiqim** ? quarante-cinq ? dix ? On lit souvent cela comme un marchandage pour sauver la ville. ==Ce n'est pas ce qu'il demande.== Sa phrase est celle-ci : « *le **shofet** de toute la Terre ne fera-t-il pas **mishpat** ?* » Il ne demande pas qu'on suspende le jugement — il demande qu'il soit ==juste==, c'est-à-dire qu'il ne balaie pas le **tsaddiq** avec le **rashaʿ**.
 
 Un homme se lève devant celui qui juge tout, et lui rappelle sa propre règle. Le corpus l'enregistre sans le blâmer.
 
@@ -45,9 +40,7 @@ Il n'est pas ==un juste== au sens moral. La **tsedaqah** qui lui est comptée es
 
 ## Ce sur quoi cette fiche repose
 
-*Bereshit* 17 à 25. Avant le changement de **shem**, voir [[ʾAvram]].
-
-Ce qui reste à venir : son cycle n'est pas entièrement écrit, et les *Igerot* de Shaul le relisent de bout en bout — cette fiche sera reprise quand elles le seront.
+*Bereshit* 17 à 25. Avant le changement de **shem**, voir [[ʾAvram]]. Ce qui reste à venir : son cycle n'est pas entièrement écrit, et les *Igerot* de Shaul le relisent de bout en bout — cette fiche sera reprise quand elles le seront.
 
 ## Voir aussi
 

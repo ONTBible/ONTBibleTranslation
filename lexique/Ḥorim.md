@@ -18,9 +18,7 @@ Un **shem** qui dit l'habitat plutôt que l'ancêtre est rare dans le corpus. La
 
 ## Ce que le texte en dit, et pas davantage
 
-Ils paraissent une fois, dans la campagne des quatre rois de l'orient, et la mention est une ligne d'itinéraire.
-
-[[Kedorlaʿomer]] et ses alliés descendent en frappant tout ce qui se trouve sur leur route : les **refaʾim**, les [[Zouzim]], les [[ʾEmim]] — puis les Ḥorim dans leur montagne de [[Seʿir]], jusqu'à [[ʾEl-Paʾran]] aux abords du désert. Quatre peuples anciens, quatre lieux, et pas un mot d'explication.
+Ils paraissent une fois, dans la campagne des quatre rois de l'orient, et la mention est une ligne d'itinéraire. [[Kedorlaʿomer]] et ses alliés descendent en frappant tout ce qui se trouve sur leur route : les **refaʾim**, les [[Zouzim]], les [[ʾEmim]] — puis les Ḥorim dans leur montagne de [[Seʿir]], jusqu'à [[ʾEl-Paʾran]] aux abords du désert. Quatre peuples anciens, quatre lieux, et pas un mot d'explication.
 
 Le texte ne juge pas cette campagne. Il énumère, et ==l'énumération est elle-même l'information== : elle dit l'étendue de ce que ces rois pouvaient balayer, et donc ce que [[ʾAvram]] affrontera avec trois cent dix-huit hommes.
 

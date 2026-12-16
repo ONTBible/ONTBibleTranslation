@@ -20,9 +20,7 @@ vers la fin. Les deux sont fausses, et la seconde plus que la première.
 ## Ce que le mot fait
 
 *Melekh* (*melekh* / מֶלֶךְ) nomme celui qui tient un lieu — sa décision y
-fait loi, sa protection l'abrite, son ordre le fait fonctionner.
-
-Il faut savoir ce que le mot ==ne== dit pas, parce que le français le dit à sa
+fait loi, sa protection l'abrite, son ordre le fait fonctionner. Il faut savoir ce que le mot ==ne== dit pas, parce que le français le dit à sa
 place. « Roi » arrive chargé de mille ans d'Europe : une dynastie, une couronne,
 un sacre, une pyramide de vassaux, un territoire vaste. ==Rien de tout cela
 n'est dans le mot hébreu==, et si vous l'y mettez vous ne comprendrez plus la
@@ -48,9 +46,7 @@ Trois cent dix-huit hommes défont une coalition de quatre rois. Ce n'est pas qu
 
 Dans tout ce monde-là, la fonction du *melekh* est ==de tenir l'ordre juste du
 lieu== : que les récoltes rentrent, que le jugement se rende à la porte, que
-l'étranger ne pille pas. Il n'est pas propriétaire de son pays — il en ==répond==.
-
-Le corpus le pose dans un **shem**, sans le commenter. Le roi de [[Shalem]]
+l'étranger ne pille pas. Il n'est pas propriétaire de son pays — il en ==répond==. Le corpus le pose dans un **shem**, sans le commenter. Le roi de [[Shalem]]
 s'appelle [[Malki-tsedeq]] : ==mon roi est le **tsedeq**==. Le nom d'un homme
 énonce la définition de sa charge, et c'est la seule définition que le corpus en
 donne.
@@ -64,9 +60,7 @@ que c'est extraordinaire ; il le montre et passe.
 
 L'autre mot de la racine est *mamlakhah*, le domaine tenu. Sa première paraît
 avec [[Nimrod]], et le texte l'énonce ==en nommant des villes== : [[Bavel]],
-[[ʾErekh]], [[ʾAkkad]], puis [[Ninweh]] et [[Kelaḥ]].
-
-Retenez la forme de la phrase. ==Il n'y a pas de mot pour « empire » dans ce
+[[ʾErekh]], [[ʾAkkad]], puis [[Ninweh]] et [[Kelaḥ]]. Retenez la forme de la phrase. ==Il n'y a pas de mot pour « empire » dans ce
 corpus== : il y a une énumération de lieux tenus par le même homme. Le pouvoir
 politique n'est pas une abstraction qu'on nomme — c'est ==une addition de murs
 et de portes==.
@@ -87,9 +81,7 @@ ce qui est très exactement le mode de la parole qui accomplit en s'énonçant.
 
 *Bereshit* 10 pour la *mamlakhah* de [[Nimrod]], *Bereshit* 14 pour les neuf
 rois et pour [[Malki-tsedeq]], *Bereshit* 17 pour les *melakhim* promis à
-[[ʾAvraham]] et à [[Sarah]].
-
-Le corpus n'a pas encore de roi de Yisraʾel, et c'est là que ce mot deviendra
+[[ʾAvraham]] et à [[Sarah]]. Le corpus n'a pas encore de roi de Yisraʾel, et c'est là que ce mot deviendra
 brûlant — le jour où un peuple demandera un *melekh* pour être comme les
 **goyim**. Cette fiche sera reprise à ce moment-là, et elle devra l'être.
 

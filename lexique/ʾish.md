@@ -6,6 +6,8 @@
 
 Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
 
+## Ce que le mot dit
+
 Il y a d'abord un être façonné du sol, et le texte ne l'appelle jamais ==**ʾIsh**== (*ʾish* / אִישׁ). Il l'appelle *adam*, du mot *adamah* — la terre travaillée. Il est ce qui a été tiré du sol, et rien d'autre. Il n'y a pas d'==**ʾIsh**== dans le Jardin tant qu'il est seul.
 
 Le mot n'apparaît qu'à l'instant où quelqu'un se tient en face. Celle-ci sera appelée **ʾishshah**, dit-il, parce qu'elle a été prise de l'==**ʾIsh**== — et c'est en la nommant qu'il se nomme. Avant elle, il était l'==**ʾAdam**==. Après elle, il est un ==**ʾIsh**==, et il ne peut plus l'être autrement.

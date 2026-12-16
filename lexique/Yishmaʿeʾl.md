@@ -10,15 +10,11 @@ Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syl
 
 ## Le shem
 
-De *shamaʿ* (*shamaʿ* / שָׁמַע) — ==entendre== — et d'==**ʾEl**==. ==**ʾEl** entend==, ou ==**ʾEl** a entendu==.
-
-C'est un **shem** théophore, et il est donné avant la naissance : ==l'existence même de cet enfant dira un acte de **YHWH**==.
+De *shamaʿ* (*shamaʿ* / שָׁמַע) — ==entendre== — et d'==**ʾEl**==. ==**ʾEl** entend==, ou ==**ʾEl** a entendu==. C'est un **shem** théophore, et il est donné avant la naissance : ==l'existence même de cet enfant dira un acte de **YHWH**==.
 
 ## Ce que le corpus en fait
 
-Le nom est prononcé par le **malʾakh**, dans le désert, à une [[Hagar]] en fuite : « *tu appelleras son **shem** ==Yishmaʿeʾl==, car **YHWH** a entendu ton affliction* ».
-
-Regardez ce que ça pose. Ce n'est pas la mère qui nomme, comme [[Ḥawwah]] le fit pour [[Qayin]]. C'est ==l'envoyé==, et il explique le nom par ==ce que **YHWH** a déjà fait==.
+Le nom est prononcé par le **malʾakh**, dans le désert, à une [[Hagar]] en fuite : « *tu appelleras son **shem** ==Yishmaʿeʾl==, car **YHWH** a entendu ton affliction* ». Regardez ce que ça pose. Ce n'est pas la mère qui nomme, comme [[Ḥawwah]] le fit pour [[Qayin]]. C'est ==l'envoyé==, et il explique le nom par ==ce que **YHWH** a déjà fait==.
 
 Et ce qu'il a entendu, c'est ==l'affliction d'une **shifḥah** égyptienne sans droits==. Le **shem** garde donc, pour toujours, ==le cri de celle qui n'avait personne==.
 

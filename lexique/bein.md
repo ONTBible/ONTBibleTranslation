@@ -72,7 +72,6 @@ ceux qu'il concerne.
 ## D'où vient la binah
 
 Voici ce que cette fiche existe pour montrer.
-
 La **binah** — le discernement, la deuxième des six ==ruachim== de *Ésaïe* 11:2
 — est bâtie sur ce mot-ci. Le §2.5 le déclare : *de bin, apparenté à bein —
 « entre »*.
@@ -92,7 +91,6 @@ frontière.
 ## Le même mot fait tenir la berit
 
 Puis le mot change de camp, et c'est le retournement à voir.
-
 Après le **mabbul**, la **Berit** est posée *beini u-veineikhem* — entre moi
 et entre vous. Avec [[ʾAvraham]], la formule scande tout *Bereshit* 17 :
 *beini u-veinekha*, et la **milah** y est donnée comme ==signe de la
@@ -111,7 +109,6 @@ un signe. C'est exactement le geste de *Bereshit* 1, retourné vers la relation.
 ## On peut traverser l'entre-deux
 
 Et *Bereshit* 15 le prend au mot.
-
 Les bêtes sont fendues, les moitiés disposées face à face, et le jour tombe.
 Une fournaise fumante et une torche de feu passent — *bein ha-gezarim
 haʾeleh*, ==entre ces morceaux==.
@@ -126,7 +123,6 @@ n'est pas une image : c'est le mot ordinaire de Resen entre deux villes, et
 ## Ce qu'on met dans l'entre-deux ne dépend pas de lui
 
 Une dernière chose, et elle protège d'un contresens.
-
 L'entre-deux ==ne juge pas ce qu'on y dépose==. Le corpus y met une **berit** ;
 il y met aussi une inimitié — « *we-ʾeivah ʾashit beinkha u-vein ha-ʾishshah* »
 (*Genèse* 3:15) — et une querelle de bergers autour des points d'eau, « *riv bein
@@ -158,7 +154,6 @@ unité : neuf dans *Bereshit* 1, quatre dans *Bereshit* 3, ==douze dans
 huit dans *Bereshit* 13 pour la querelle et son apaisement, une dans
 *Bereshit* 15 pour les morceaux, quatre dans *Bereshit* 16 pour le jugement
 demandé, et ==dix dans *Bereshit* 17==.
-
 ==Le locus de la **binah** n'est pas écrit== — le §2.5 le fixe à *Ésaïe* 11:2 —
 et cette fiche devra être reprise quand il le sera : c'est là que la
 préposition devient une capacité.

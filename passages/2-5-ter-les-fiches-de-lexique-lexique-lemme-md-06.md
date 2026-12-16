@@ -1,6 +1,6 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 6. Empreinte de la section : `ecc553f72679f210`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 6. Empreinte de la section : `32e61c68e4558ded`. Régénérer : `python3 knowledge/decouper.py`.*
 
 ==Il ne dispense pas de regarder.== Un taux dit ce qu'une méthode vaut en
 moyenne ; il ne dit pas si ce cas-ci est le mauvais. La forme dérivée se lit
@@ -34,7 +34,13 @@ La section porte quatre choses, et pas davantage :
 ==Une fiche de **Shem** la porte aussi==, et pour la même raison — un nom qu'on
 ne sait pas dire est un nom qu'on ne dit pas.
 
-**Le critère : la fiche doit agir dans les six ruachim.** Ce n'est ni
-l'exactitude ni la densité qui font une fiche — c'est qu'elle opère selon les
-six capacités de *Ésaïe* 11:2-3, qui sont aussi bien la règle d'écriture que
-l'objet du corpus.
+**Le corps de la fiche a son titre, et ses paragraphes sont de vrais
+paragraphes** — décisions de l'auteur du 17 décembre 2026, qui lit tout dans
+l'app avec une vue très basse. Après la prononciation, le corps s'ouvre par un
+titre `##` — `## Le shem` pour un nom, `## Ce que le mot dit` pour un mot, ou un
+titre propre à la scène —, sans quoi le lecteur voit « Prononciation »
+au-dessus de toute la fiche : cent onze fiches étaient dans ce cas. Une section
+qui est une partie de la précédente prend `###`. Et les paragraphes sont *de
+sens* : 2 à 5 phrases, 120 mots au plus ; une phrase reste seule quand elle est
+voulue — une ligne en `==…==`, une chute, un pivot qui annonce la section.
+Cela vaut partout où l'on lit : fiches, ḥuqqot, feuilles d'introduction.

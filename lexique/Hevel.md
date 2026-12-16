@@ -5,13 +5,12 @@
 *He-VEL* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
 Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==.
+
 Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## Le shem
 
-Prononcez-le : une expiration, presque rien. *Hevel* (*Hevel* / הֶבֶל) — c'est le mot de la buée sur une vitre froide, du souffle qu'on voit dans l'air d'hiver et qui n'est déjà plus là.
-
-Le texte ne l'explique pas, et il n'a pas à le faire : quiconque parle la langue l'entend. ==Le nom porte le destin avant que le récit ne l'atteigne.== Un lecteur hébreu sait, à la seconde où l'enfant est nommé, qu'il ne durera pas.
+Prononcez-le : une expiration, presque rien. *Hevel* (*Hevel* / הֶבֶל) — c'est le mot de la buée sur une vitre froide, du souffle qu'on voit dans l'air d'hiver et qui n'est déjà plus là. Le texte ne l'explique pas, et il n'a pas à le faire : quiconque parle la langue l'entend. ==Le nom porte le destin avant que le récit ne l'atteigne.== Un lecteur hébreu sait, à la seconde où l'enfant est nommé, qu'il ne durera pas.
 
 Le même mot ouvre *Qohelet* — *havel havalim*, buée de buées — et y désigne tout ce qui échappe à la prise : le travail, la richesse, la mémoire des hommes. Ce n'est pas « vanité » au sens de futilité méprisable ; c'est ==ce qui ne se retient pas==.
 

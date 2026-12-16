@@ -12,15 +12,11 @@ L'étymologie est débattue, et le corpus maintient les deux lectures plutôt qu
 
 La résonance hébraïque la plus forte est celle de *ger* (*ger* / גֵּר) — ==l'étranger résident==, celui qui habite un pays sans y avoir de droits. Le mot vient d'être posé quelques versets plus haut, quand **YHWH** annonce à ʾAvram que sa descendance sera *ger* dans un pays qui n'est pas le sien.
 
-L'autre lecture vient de ==Mitsrayim== : *hagar*, ==la fugitive==.
-
-Les deux disent la même chose sous deux angles, et c'est peut-être pourquoi le texte ne tranche pas : ==celle qui n'est de nulle part==, et qui s'enfuit.
+L'autre lecture vient de ==Mitsrayim== : *hagar*, ==la fugitive==. Les deux disent la même chose sous deux angles, et c'est peut-être pourquoi le texte ne tranche pas : ==celle qui n'est de nulle part==, et qui s'enfuit.
 
 ## Ce qu'elle est dans la maison
 
-Elle est **shifḥah** — attachée à la sphère de [[Sarai]], et c'est cette appartenance qui la rend disponible pour ce qui va se passer.
-
-Elle ne change pas de travail quand on la donne à ʾAvram : elle ==change de sphère==. L'enfant qu'elle portera doit remonter, par-dessus elle, jusqu'à la maîtresse. Le droit familial du Proche-Orient prévoit le cas, avec ses clauses.
+Elle est **shifḥah** — attachée à la sphère de [[Sarai]], et c'est cette appartenance qui la rend disponible pour ce qui va se passer. Elle ne change pas de travail quand on la donne à ʾAvram : elle ==change de sphère==. L'enfant qu'elle portera doit remonter, par-dessus elle, jusqu'à la maîtresse. Le droit familial du Proche-Orient prévoit le cas, avec ses clauses.
 
 Puis elle conçoit, et la hiérarchie se retourne : sa maîtresse ==devient légère== à ses yeux — elle perd de la **kavod**. [[Sarai]] l'accable, du verbe *anah*, ==celui-là même qui décrira l'affliction de Yisraʾel en [[Mitsrayim]]==. Le corpus construit l'écho à l'envers : la Mitsrit est affligée par la maison de la promesse avant que la maison de la promesse ne le soit par ==Mitsrayim==.
 

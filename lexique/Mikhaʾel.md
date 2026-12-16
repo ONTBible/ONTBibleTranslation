@@ -18,11 +18,7 @@ Ce n'est pas une affirmation de supériorité. C'est ==une interrogation portée
 
 ## Ce que le corpus en fait
 
-Il est ==le premier **malʾakh** nommé de l'ONT==, dans *Toledot Adam ve-Ḥawwah*, et le corpus le donne ==posté à la garde==.
-
-Un **malʾakh** n'est pas défini par sa nature mais ==par sa mission== — de *laʾakh*, envoyer. Qu'il porte un nom ne change pas cela : il reste ==l'envoyé-mandaté==, et son **shem** est un nom propre, non un intraduisible.
-
-C'est une distinction que le §2.5 tient : `**malʾakh**` est la fonction, ==Mikhaʾel== est celui qui l'exerce. Le corpus nomme peu d'envoyés ; quand il le fait, ==il ouvre une décision qui revient à l'auteur==.
+Il est ==le premier **malʾakh** nommé de l'ONT==, dans *Toledot Adam ve-Ḥawwah*, et le corpus le donne ==posté à la garde==. Un **malʾakh** n'est pas défini par sa nature mais ==par sa mission== — de *laʾakh*, envoyer. Qu'il porte un nom ne change pas cela : il reste ==l'envoyé-mandaté==, et son **shem** est un nom propre, non un intraduisible. C'est une distinction que le §2.5 tient : `**malʾakh**` est la fonction, ==Mikhaʾel== est celui qui l'exerce. Le corpus nomme peu d'envoyés ; quand il le fait, ==il ouvre une décision qui revient à l'auteur==.
 
 Dans la tradition qui suit, il sera l'un des quatre du Conseil céleste, avec [[Rafaʾel]].
 

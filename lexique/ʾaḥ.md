@@ -67,9 +67,7 @@ fera paraître à leur place.
 
 Ce qui compte ici est la forme de la chose. Le lien n'est pas un sentiment qu'on
 éprouve — ==c'est une charge qu'on porte==, et le mot la nomme en même temps
-qu'il nomme la personne.
-
-D'où le fait qu'on puisse être appelé *ʾaḥ* par quelqu'un qui n'est pas de
+qu'il nomme la personne. D'où le fait qu'on puisse être appelé *ʾaḥ* par quelqu'un qui n'est pas de
 votre sang : ==on ne constate pas un fait, on énonce une obligation==. Quand
 [[ʾAvram]] dit *ʾanshei ʾaḥim*, il ne renseigne pas [[Lot]] sur leur généalogie.
 Il lui rappelle ce qu'ils se doivent.
@@ -82,9 +80,7 @@ Le sol vient de boire le sang. **YHWH** demande à [[Qayin]] où est [[Hevel]]
 > « *Je ne sais pas. Suis-je le gardien de mon frère* (*ʾaḥi* / אֲחִי) ? »
 
 Le mot paraît ==deux fois dans le même verset==, une fois dans la question et
-une fois dans la réponse, et c'est là tout le procès.
-
-Entendue en français, la phrase sonne comme une insolence. En hébreu, elle est
+une fois dans la réponse, et c'est là tout le procès. Entendue en français, la phrase sonne comme une insolence. En hébreu, elle est
 ==une question de droit==, et elle est mal posée à dessein. [[Qayin]] feint
 d'ignorer que ==le mot qu'il vient d'employer contient déjà la réponse== : dire
 *ʾaḥi*, c'est dire qu'on en répond. Il demande si la charge existe en se servant

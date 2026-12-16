@@ -44,7 +44,6 @@ est la façon dont celui-là est un.
 ## Une image, pour tenir les deux bouts
 
 Prends un fleuve dont les eaux se partagent en plusieurs canaux.
-
 Les canaux ne font pas plusieurs fleuves. Ils ne sont pas non plus des morceaux
 détachés du fleuve, qu'on pourrait compter à part. Ils sont ==le mouvement du
 fleuve, arrivé quelque part==.

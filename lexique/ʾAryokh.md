@@ -14,9 +14,7 @@ Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allem
 
 Second de la coalition, et le corpus ne dit rien de plus de lui.
 
-Sa présence sert ==la précision du récit==. Ce chapitre nomme neuf rois, deux vallées, sept peuples frappés en chemin — ==il donne des noms que rien n'oblige à donner==.
-
-C'est ce qui distingue *Bereshit* 14 du reste du cycle : là où les autres chapitres racontent des rencontres et des promesses, ==celui-ci lit comme une chronique==.
+Sa présence sert ==la précision du récit==. Ce chapitre nomme neuf rois, deux vallées, sept peuples frappés en chemin — ==il donne des noms que rien n'oblige à donner==. C'est ce qui distingue *Bereshit* 14 du reste du cycle : là où les autres chapitres racontent des rencontres et des promesses, ==celui-ci lit comme une chronique==.
 
 ## Voir aussi
 

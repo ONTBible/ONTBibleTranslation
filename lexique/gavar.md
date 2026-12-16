@@ -12,9 +12,7 @@ Le *v* est un ==bet sans dagesh==. Le *r* est un resh : ==roulé ou raclé selon
 
 Le verbe entre dans le corpus au moment du **mabbul**, et il y entre en rafale. *Et les eaux l'emportèrent* (*wa-yigberu ha-mayim* / וַיִּגְבְּרוּ הַמַּיִם), *Genèse* 7:18. Puis : « *et les eaux l'emportèrent extrêmement* » (*we-ha-mayim gavru* / וְהַמַּיִם גָּבְרוּ), verset 19. Puis au verset 20, puis au verset 24, cent cinquante jours durant.
 
-Sur les vingt-cinq emplois du témoin, ==cinq sont dans *Bereshit*, et quatre d'entre eux dans ce seul chapitre==. Aucun mot de la famille n'est aussi concentré.
-
-Et le corpus a déjà dit ce que cela veut dire. C'est la racine de **gibbor**, le puissant, et de **gevurah**, la capacité d'accomplir : ==les eaux font ici ce que faisaient les **gibborim** du chapitre précédent==. Elles pèsent, elles dominent, elles l'emportent — et le texte emploie leur mot.
+Sur les vingt-cinq emplois du témoin, ==cinq sont dans *Bereshit*, et quatre d'entre eux dans ce seul chapitre==. Aucun mot de la famille n'est aussi concentré. Et le corpus a déjà dit ce que cela veut dire. C'est la racine de **gibbor**, le puissant, et de **gevurah**, la capacité d'accomplir : ==les eaux font ici ce que faisaient les **gibborim** du chapitre précédent==. Elles pèsent, elles dominent, elles l'emportent — et le texte emploie leur mot.
 
 Ce qu'il faut entendre dans ce verbe est donc très concret, et ce n'est pas « être fort ». C'est ==être au-dessus de l'autre à ce moment-ci==. Deux poids sur une balance, et l'un des deux descend.
 
@@ -46,9 +44,7 @@ L'autre lieu où il désigne un aîné fonctionne pareil : « *car Yehudah l'em
 
 ## Ce sur quoi cette fiche repose
 
-Les 25 emplois du lemme dans le témoin, relevés par programme : sept dans la Torah, dont cinq dans *Bereshit* et quatre dans le seul chapitre des eaux. Le rendu de *Genèse* 7:18 dans le corpus de l'ONT, qui glose déjà la racine et le lien aux **gibborim**.
-
-La fiche ne refait pas la distinction entre **gibbor** et **gevurah** : elle s'appuie dessus, et leurs fiches la portent.
+Les 25 emplois du lemme dans le témoin, relevés par programme : sept dans la Torah, dont cinq dans *Bereshit* et quatre dans le seul chapitre des eaux. Le rendu de *Genèse* 7:18 dans le corpus de l'ONT, qui glose déjà la racine et le lien aux **gibborim**. La fiche ne refait pas la distinction entre **gibbor** et **gevurah** : elle s'appuie dessus, et leurs fiches la portent.
 
 ## Formes
 

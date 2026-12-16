@@ -8,9 +8,11 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de « lune ».
 
-Un homme marche sur une route. Il s'arrête, il fait demi-tour, il repart dans l'autre sens. Voilà l'image entière, et le mot ne dit rien de plus : la racine *shuv* veut dire ==revenir==, et la ==teshuvah== (*teshuvah* / תְּשׁוּבָה) est le retour.
+Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
-Rien d'intérieur là-dedans. C'est un mouvement, et il se voit — on peut le constater de l'extérieur, comme on constate qu'un homme qui allait vers le nord va maintenant vers le sud.
+## Ce que le mot dit
+
+Un homme marche sur une route. Il s'arrête, il fait demi-tour, il repart dans l'autre sens. Voilà l'image entière, et le mot ne dit rien de plus : la racine *shuv* veut dire ==revenir==, et la ==teshuvah== (*teshuvah* / תְּשׁוּבָה) est le retour. Rien d'intérieur là-dedans. C'est un mouvement, et il se voit — on peut le constater de l'extérieur, comme on constate qu'un homme qui allait vers le nord va maintenant vers le sud.
 
 D'où l'écart avec les mots que nous mettons dessus. « Repentance » désigne un sentiment : la culpabilité, le remords, quelque chose qui se passe au-dedans et que personne ne peut vérifier. « Pénitence » est pire encore, qui ajoute l'idée de ==payer== — un mérite, une satisfaction offerte pour compenser. Le corpus ne demande ni l'un ni l'autre. Il demande qu'on ==revienne==.
 
@@ -21,7 +23,6 @@ Elle appartient à la même famille que l'**ʾemunah** et la **yirʾah**, et les
 C'est pourquoi la **tevilah** peut en être le geste : passer par les eaux, c'est faire avec le corps le demi-tour que le mot décrit. Le mouvement rendu visible.
 
 Et c'est pourquoi les **neviʾim** ne demandent presque jamais aux hommes de se sentir coupables. Ils leur disent : *revenez*. Le verbe est à l'impératif, et il s'adresse aux pieds.
-Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## Source
 

@@ -18,6 +18,7 @@ français ne descend jamais. ==Faute probable== : le lire comme le « qu » de
 Le `v` est un ==vet==, le *bet* privé de son point. La fiche de **davaq** explique
 pourquoi cette lettre-là s'écrit tantôt `v` et tantôt `b` selon sa place dans le
 mot.
+
 Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## La chose, avant le mot
@@ -26,9 +27,7 @@ Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**,
 
 Sur l'établi il y a des feuilles de bronze, du cuir tanné, une alêne et du fil.
 La commande est pour un homme qui devra bander un arc, se retourner sur son char
-et lever le bras au-dessus de sa tête.
-
-Il pourrait la faire d'une seule pièce. ==Un homme dans une seule pièce de bronze
+et lever le bras au-dessus de sa tête. Il pourrait la faire d'une seule pièce. ==Un homme dans une seule pièce de bronze
 ne se retourne pas.==
 
 Alors il découpe des centaines de petites plaques et les coud sur le cuir en les
@@ -45,9 +44,7 @@ nom.
 
 ## Ce que le mot dit
 
-**deveq** (דֶּבֶק) : ==l'endroit où deux choses sont tenues ensemble==.
-
-Le nom sort du verbe **davaq**, tenir contre. Et il faut garder la différence,
+**deveq** (דֶּבֶק) : ==l'endroit où deux choses sont tenues ensemble==. Le nom sort du verbe **davaq**, tenir contre. Et il faut garder la différence,
 parce que le français n'a pas deux mots pour la porter : ==le verbe dit que ça
 tient, le nom dit où==.
 

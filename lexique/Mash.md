@@ -12,9 +12,7 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 ## Ce que le corpus en fait
 
-*Divrei Hayamim alef* 1:17 donne le nom sous la forme ==Meshekh==, ce qui crée une confusion avec le fils de [[Yafet]] — ==deux lignées, deux formes proches==, et le corpus ne les concilie pas.
-
-L'ONT garde ce que *Bereshit* écrit, et signale la variante sans trancher. C'est la même situation que pour [[Rifat]] et son *Difath* : ==les listes généalogiques varient d'un livre à l'autre, et cette variation est un fait du corpus==, non une erreur à corriger.
+*Divrei Hayamim alef* 1:17 donne le nom sous la forme ==Meshekh==, ce qui crée une confusion avec le fils de [[Yafet]] — ==deux lignées, deux formes proches==, et le corpus ne les concilie pas. L'ONT garde ce que *Bereshit* écrit, et signale la variante sans trancher. C'est la même situation que pour [[Rifat]] et son *Difath* : ==les listes généalogiques varient d'un livre à l'autre, et cette variation est un fait du corpus==, non une erreur à corriger.
 
 ## Voir aussi
 

@@ -18,9 +18,7 @@ Ce sont deux gestes différents, et l'hébreu nomme le second.
 ## Ce que le mot dit
 
 **Moreh** (מוֹרֶה) vient de *yarah* (*yarah* / יָרָה) — et le premier sens de ce
-verbe n'est pas d'enseigner. C'est ==jeter, lancer, décocher==.
-
-Le chant de la mer l'emploie pour ce qu'on fait d'une armée : *yarah va-yam*
+verbe n'est pas d'enseigner. C'est ==jeter, lancer, décocher==. Le chant de la mer l'emploie pour ce qu'on fait d'une armée : *yarah va-yam*
 (*yarah va-yam* / יָרָה בַיָּם) — il l'a ==jetée== dans la mer. Rien d'un
 professeur.
 
@@ -36,9 +34,7 @@ doigts== : *moreh be-ʾetsbeʿotaw* (*moreh be-ʾetsbeʿotaw* / מֹרֶה
 בְּאֶצְבְּעֹתָיו). Il ne dit rien. ==Il pointe==, et cela suffit à désigner.
 
 Voilà le mot entier. Une main qui lance, une main qui montre : ==un seul geste,
-et il part toujours d'ici vers là-bas==.
-
-Enseigner, dans cette langue, c'est ==diriger l'attention de quelqu'un vers un
+et il part toujours d'ici vers là-bas==. Enseigner, dans cette langue, c'est ==diriger l'attention de quelqu'un vers un
 endroit précis==. Ce n'est pas remplir — c'est viser.
 
 ## La pluie porte le même nom
@@ -100,9 +96,7 @@ cela passe »==. Le mot lui-même le dit, et nous ne l'entendions plus.
 
 Le mot français dit quelqu'un qui ==possède un savoir== et le transmet. On
 mesure sa compétence à ce qu'il sait, et l'on peut savoir beaucoup sans avoir
-rien vécu.
-
-Le **moreh** enseigne depuis la **daʿat** — le connaître ==par participation==,
+rien vécu. Le **moreh** enseigne depuis la **daʿat** — le connaître ==par participation==,
 celui qui suppose d'avoir été à l'intérieur de ce qu'on connaît.
 
 D'où l'invariant :
@@ -168,9 +162,7 @@ ce qu'il faut affronter.
 ## Sa place parmi les cinq
 
 C'est une des cinq dimensions du **naviʾ**, et elle est ==celle qui reste après
-lui==.
-
-Le **mevasser** porte au dehors, le **ḥozeh** pénètre ce qui est voilé, le
+lui==. Le **mevasser** porte au dehors, le **ḥozeh** pénètre ce qui est voilé, le
 **roʿeh** conduit. Le **moreh** ==construit ce qui durera== : des gens capables
 de recevoir, et donc de transmettre à leur tour.
 

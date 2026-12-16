@@ -20,7 +20,6 @@ que rien n'annonce.
 
 Quatre murs, un toit de branches et de terre battue, une cour où l'on cuit le
 pain. Voilà le bâtiment, et le mot le dit.
-
 Mais entrez, et comptez qui vit là : un homme, ses femmes, ses fils, les femmes
 de ses fils, les enfants, les serviteurs nés sous ce toit, ceux qu'on a
 achetés, les bergers, et les bêtes. Trente personnes, parfois cent.
@@ -33,7 +32,6 @@ toit relèvent du même homme, mangent de la même jarre et répondent ensemble.
 ## Une unité de gouvernance, pas une famille
 
 Le corpus le pose au moment le plus grave qui soit.
-
 **YHWH** dit à [[Noaḥ]] d'entrer dans l'arche (*tevah*), « *toi et toute ta maisonnée* » —
 *kol-beitekha*. Ce qui monte à bord n'est pas une famille au sens où nous
 l'entendons, avec ses affections et ses souvenirs. C'est ==la totalité de ceux
@@ -76,7 +74,6 @@ ils sont dans le mot, et cette fiche sera reprise quand ils paraîtront.
 *Bereshit* 7 pour *kol-beitekha*, *Bereshit* 15 pour *ben-bayit* et *beiti*.
 [[Bet-ʾEl]] et les autres lieux en *beit-* portent la forme construite dans
 *Bereshit* 12, 13 et 28.
-
 ==Le gros du mot est encore devant.== La maison comme lignée, la maison comme
 demeure divine, et les lois qui régissent qui en est : rien de cela n'est écrit
 ici. Fiche à reprendre.

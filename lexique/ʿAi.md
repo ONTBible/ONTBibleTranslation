@@ -10,9 +10,7 @@
 
 ## Ce que le corpus en fait
 
-Elle sert d'abord de ==repère== : [[ʾAvraham]] dresse sa tente ==entre [[Bet-ʾEl]] à l'occident et ʿAi à l'orient==, et c'est là qu'il bâtit un **mizbeaḥ**.
-
-Le corpus la reprendra bien plus tard, et le nom se réalisera. Yehoshuaʿ l'attaquera, échouera d'abord — à cause de ce qui avait été pris à [[Yeriḥo]] —, puis la prendra et ==en fera un monceau à jamais==. Le texte emploie le mot du nom.
+Elle sert d'abord de ==repère== : [[ʾAvraham]] dresse sa tente ==entre [[Bet-ʾEl]] à l'occident et ʿAi à l'orient==, et c'est là qu'il bâtit un **mizbeaḥ**. Le corpus la reprendra bien plus tard, et le nom se réalisera. Yehoshuaʿ l'attaquera, échouera d'abord — à cause de ce qui avait été pris à [[Yeriḥo]] —, puis la prendra et ==en fera un monceau à jamais==. Le texte emploie le mot du nom.
 
 Un lieu s'appelle donc ==la ruine== des siècles avant d'en devenir une. Comme [[Peleg]] dont le **shem** annonçait la division, ==le nom précède l'événement==.
 

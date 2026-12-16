@@ -55,9 +55,7 @@ larmes. C'est là qu'on est pris.
 
 Le ==lev== n'est pas là. Il est ==au-dessus==, et il travaille : il pèse, il
 compare, il tranche. Notre mot « cœur » a fini par tenir les deux offices à la
-fois, et c'est exactement pour cela qu'il ne peut plus rendre celui-ci.
-
-Ce n'est pas que le ==lev== ignore la joie — le corpus dit d'un homme qu'il en
+fois, et c'est exactement pour cela qu'il ne peut plus rendre celui-ci. Ce n'est pas que le ==lev== ignore la joie — le corpus dit d'un homme qu'il en
 verra un autre et ==se réjouira dans son lev==. Mais ce que le ==lev== fait de la
 joie, c'est encore ==la peser==.
 
@@ -66,9 +64,7 @@ joie, c'est encore ==la peser==.
 C'est ici que le mot se joue, et l'écart avec le français y est le plus grand.
 
 Un lecteur français lit « son cœur s'endurcit » et comprend : il devient méchant,
-il cesse d'avoir pitié. ==Ce n'est pas ce qui est écrit.==
-
-Le récit de *Shemot* 4 à 14 emploie ==trois verbes== sur ce ==lev==, et aucun des
+il cesse d'avoir pitié. ==Ce n'est pas ce qui est écrit.== Le récit de *Shemot* 4 à 14 emploie ==trois verbes== sur ce ==lev==, et aucun des
 trois ne parle de cruauté :
 
 | le verbe | ce qu'il fait au lev |
@@ -99,9 +95,7 @@ ne sont pas deux nuances du même : ce sont deux histoires.
 
 Le corpus écrit tantôt `lev` (לֵב), tantôt `levav` (לֵבָב). Ce ne sont pas
 deux mots : c'est ==un mot à deux tailles==, et la langue prend l'une ou l'autre
-sans qu'aucun sens change.
-
-On peut le voir se faire, à quatre versets d'écart, dans le même récit et sur
+sans qu'aucun sens change. On peut le voir se faire, à quatre versets d'écart, dans le même récit et sur
 ==le même homme== :
 
     Shemot 14:4   je raidirai le lev de Pharaon
@@ -128,9 +122,7 @@ fabrique==, et dont l'hébreu est innocent.
 
 Ni l'un ni l'autre ne vient du ==lev==. Leur *lamed* initial n'est pas la
 première lettre du mot : c'est ==la préposition « à, pour »== collée devant autre
-chose.
-
-Et le hasard veut que le second soit sous nos yeux depuis *Bereshit* 11 : les
+chose. Et le hasard veut que le second soit sous nos yeux depuis *Bereshit* 11 : les
 bâtisseurs de [[Bavel]] se disent ==faisons des levenim==. Il n'y a pas un seul
 ==lev== dans toute la tour — vérifié au témoin —, malgré ce que la page laisse
 croire à l'œil français.

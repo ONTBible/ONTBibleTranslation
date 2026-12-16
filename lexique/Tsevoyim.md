@@ -5,6 +5,7 @@
 *Tse-vo-YIM* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
 Le *ts* est un ==tsade== : d'un seul geste, comme dans « tsar ».
+
 Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## Le shem
@@ -15,9 +16,7 @@ Le témoin écrit ce nom de plusieurs façons : וּצְבֹיִם en *Genèse* 
 
 ## Ce que le corpus en fait
 
-Elle appartient aux cinq villes soumises à [[Kedorlaʿomer]] et révoltées après douze ans.
-
-Et elle sera anéantie avec [[Sedom]] — mais ==pour une autre raison et bien plus tard==. Le corpus ne confond pas les deux événements, et l'ONT non plus : ==la guerre des rois n'est pas le **mishpat**==.
+Elle appartient aux cinq villes soumises à [[Kedorlaʿomer]] et révoltées après douze ans. Et elle sera anéantie avec [[Sedom]] — mais ==pour une autre raison et bien plus tard==. Le corpus ne confond pas les deux événements, et l'ONT non plus : ==la guerre des rois n'est pas le **mishpat**==.
 
 Le corpus la nomme presque toujours ==avec [[ʾAdmah]]==. *Deutéronome* 29:22 (29:23) les range dans la même phrase, et *Osée* 11:8 les met toutes deux dans la bouche de **YHWH** — « *comment te rendrais-je semblable à [[ʾAdmah]], te traiterais-je comme Tsevoyim ?* » — pour dire ==ce qu'il ne veut pas faire== à son propre peuple.
 

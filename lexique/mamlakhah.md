@@ -26,9 +26,7 @@ Compte maintenant les cent dix-sept emplois du témoin. ==Quarante-neuf sont au 
 
 Ce seul chiffre tranche la question. Une charge ne se pluralise pas : on n'a pas plusieurs royautés, on a une fonction et on la tient. ==Mais des territoires se comptent==, et le corpus les compte sans arrêt : « *toutes les **mamlakhah** de la Terre* » (*kol mamlekhot ha-ʾarets* / כָּל מַמְלְכוֹת הָאָרֶץ). L'expression revient jusqu'à l'usure, et le mot qui l'ouvre est *kol*, « tout » — ==vingt-sept fois== dans le témoin. On ne dit *kol* que de ce qui fait nombre.
 
-Regarde aussi ce que le mot régit quand il est en construit : ==dix-neuf fois, c'est *ʾerets*==, le domaine terrestre. Pas un homme — ==une terre==.
-
-Et l'inverse est vrai : ==onze pour cent seulement portent un suffixe possessif==. Une **mamlakhah** n'a pas besoin d'appartenir à quelqu'un pour exister. Elle est là, sur la carte, et les rois passent dessus.
+Regarde aussi ce que le mot régit quand il est en construit : ==dix-neuf fois, c'est *ʾerets*==, le domaine terrestre. Pas un homme — ==une terre==. Et l'inverse est vrai : ==onze pour cent seulement portent un suffixe possessif==. Une **mamlakhah** n'a pas besoin d'appartenir à quelqu'un pour exister. Elle est là, sur la carte, et les rois passent dessus.
 
 ## Elle va toujours avec le **goy**
 
@@ -68,9 +66,7 @@ L'image tient en une ligne : ==on compte une **mamlakhah** en villes, une **malk
 
 ## Ce sur quoi cette fiche repose
 
-Les cent dix-sept emplois du lemme dans le témoin, relevés par programme avec leur morphologie : quarante-neuf pluriels, treize suffixes possessifs seulement, dix-neuf régimes sur *ʾerets*, vingt-sept emplois précédés de *kol*.
-
-Les douze emplois de la Torah ont été lus un par un. ==Ils disent tous un territoire== : deux royaumes transjordaniens donnés en héritage et comptés en villes, la **mamlakhah** de [[Nimrod]] énumérée en cités, celle d'un roi de la plaine atteinte par une **ḥataʾah**, et la **mamlakhah** de **kohanim** du [[Sinai]].
+Les cent dix-sept emplois du lemme dans le témoin, relevés par programme avec leur morphologie : quarante-neuf pluriels, treize suffixes possessifs seulement, dix-neuf régimes sur *ʾerets*, vingt-sept emplois précédés de *kol*. Les douze emplois de la Torah ont été lus un par un. ==Ils disent tous un territoire== : deux royaumes transjordaniens donnés en héritage et comptés en villes, la **mamlakhah** de [[Nimrod]] énumérée en cités, celle d'un roi de la plaine atteinte par une **ḥataʾah**, et la **mamlakhah** de **kohanim** du [[Sinai]].
 
 La distinction d'avec la **malkhut** a été éprouvée sur les Chroniques, ==qui emploient les deux dans le même livre== : la **mamlakhah** y garde vingt-sept pour cent de pluriels et aucun suffixe, la **malkhut** zéro pluriel et cinquante-sept pour cent de suffixes. ==La différence n'est donc pas un effet d'époque.==
 

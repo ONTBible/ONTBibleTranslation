@@ -15,9 +15,7 @@ vont par paires.
 ## Ce que la main tient
 
 *Yad* (*yad* / יָד) nomme la main, l'organe, celui qui saisit et qui
-frappe. Le français a le mot.
-
-Ce qu'il n'a pas, ou plus, c'est ==l'usage== : dans cette langue, la main est le
+frappe. Le français a le mot. Ce qu'il n'a pas, ou plus, c'est ==l'usage== : dans cette langue, la main est le
 lieu où l'on situe ==le pouvoir, l'acte et le compte à rendre==. Ce n'est pas une
 figure de style qu'on décoderait. C'est ==où la chose se passe==, et le corpus
 parle ainsi partout, y compris dans ses formulations les plus techniques.
@@ -78,9 +76,7 @@ Un dernier emploi, et c'est un geste qu'on peut voir.
 
 Le roi de [[Sedom]] propose à [[ʾAvram]] de garder les biens. [[ʾAvram]] refuse,
 et il ouvre sa réponse ainsi : *haraimoti yadi*, ==j'ai levé ma main== vers
-**YHWH** **ʾEl ʿElyon**.
-
-C'est la formule du serment. On ne jure pas par des mots seulement : ==on met sa
+**YHWH** **ʾEl ʿElyon**. C'est la formule du serment. On ne jure pas par des mots seulement : ==on met sa
 main dans la scène==, du côté de celui qu'on prend à témoin. Ce que la main a
 fait et ce dont elle répond, elle l'engage ici d'avance.
 
@@ -88,9 +84,7 @@ fait et ce dont elle répond, elle l'engage ici d'avance.
 
 *Bereshit* 8 pour *be-yadkhem nittanu* et pour la formule *mi-yad*, *Bereshit* 14
 pour *be-yadekha* et *haraimoti yadi*, *Bereshit* 16 pour *taḥat yadeha* et
-*yado va-kol*.
-
-La main de **YHWH** — celle qui frappe, qui délivre, qui se pose sur un
+*yado va-kol*. La main de **YHWH** — celle qui frappe, qui délivre, qui se pose sur un
 **naviʾ** — n'est pas encore dans le corpus écrit. C'est le plus grand emploi du
 mot, et il manque : fiche à reprendre.
 

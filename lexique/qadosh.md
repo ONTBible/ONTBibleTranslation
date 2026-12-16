@@ -8,6 +8,8 @@ Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
 Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
 
+## Ce que le mot dit
+
 La forme adjectivale de ce que le **qodesh** nomme : ce qui ==a été mis à part pour un office==. Un ustensile, un jour, un lieu, un homme — le mot dit toujours la même chose, et jamais une qualité intrinsèque.
 
 Il faut y insister parce que le mot français rend l'inverse. « Saint » désigne chez nous quelqu'un de moralement supérieur : on est saint par ce qu'on est devenu, par vertu accumulée, et l'Église en dresse des listes. Rien de tel ici. Est ==qadosh== (*qadosh* / קָדוֹשׁ) ce qui a été ==retiré de l'usage ordinaire== — ni meilleur, ni plus pur : ==assigné ailleurs==.

@@ -6,9 +6,7 @@
 
 ## Le shem
 
-(*Kasdim* / כַּשְׂדִּים) est le nom hébreu du peuple de la basse Mésopotamie, dans le pays des deux fleuves, là où l'Euphrate ralentit avant les marais.
-
-Le français dit « les Chaldéens ». C'est la forme grecque *Chaldaioi* passée par le latin, et le §4.12 l'écarte comme il écarte Sodome pour [[Sedom]] et l'Égypte pour [[Mitsrayim]] : ==un nom qui a traversé deux langues avant d'arriver n'est plus le nom==. Kasdim est ce que le texte écrit.
+(*Kasdim* / כַּשְׂדִּים) est le nom hébreu du peuple de la basse Mésopotamie, dans le pays des deux fleuves, là où l'Euphrate ralentit avant les marais. Le français dit « les Chaldéens ». C'est la forme grecque *Chaldaioi* passée par le latin, et le §4.12 l'écarte comme il écarte Sodome pour [[Sedom]] et l'Égypte pour [[Mitsrayim]] : ==un nom qui a traversé deux langues avant d'arriver n'est plus le nom==. Kasdim est ce que le texte écrit.
 
 L'étymologie ne se laisse pas fixer, et le corpus ne la commente pas. On a rapproché le **shem** de ==Kesed==, neveu d'[[ʾAvram]] par [[Naḥor]] — la table des peuples aime ce genre de rattachement —, mais rien dans le texte ne l'établit. ==L'ONT ne comble pas.==
 
@@ -34,9 +32,7 @@ Le corpus ne commente pas cette symétrie. Il se contente d'employer le même mo
 
 ## Ce que la fiche porte, et ce qu'elle attend
 
-Elle repose sur *Bereshit* 11 et 15, et sur ce que le corpus fera de ce nom dans des livres qui ne sont pas écrits — *Yirmeyahu*, *Havaquq*, *Melakhim*, *Daniel*. La boucle décrite plus haut est visible depuis les deux versets déjà là ; elle ne sera ==démontrée== que quand l'autre extrémité existera.
-
-À reprendre alors, et c'est un cas d'école de la règle du §2.10 : une fiche de **shem** n'est jamais finie, parce qu'un peuple gagne un rôle chaque fois qu'un nouveau livre le fait paraître.
+Elle repose sur *Bereshit* 11 et 15, et sur ce que le corpus fera de ce nom dans des livres qui ne sont pas écrits — *Yirmeyahu*, *Havaquq*, *Melakhim*, *Daniel*. La boucle décrite plus haut est visible depuis les deux versets déjà là ; elle ne sera ==démontrée== que quand l'autre extrémité existera. À reprendre alors, et c'est un cas d'école de la règle du §2.10 : une fiche de **shem** n'est jamais finie, parce qu'un peuple gagne un rôle chaque fois qu'un nouveau livre le fait paraître.
 
 ## Voir aussi
 

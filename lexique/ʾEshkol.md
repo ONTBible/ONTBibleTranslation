@@ -14,9 +14,7 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 Second des trois alliés [[ʾEmori]] d'[[ʾAvraham]], avec [[ʿAner]] et [[Mamreʾ]].
 
-Le **shem** porte loin dans le corpus. C'est du ==torrent d'ʾEshkol== que les explorateurs rapporteront, une génération plus tard, ==une grappe si lourde qu'il faudra deux hommes et une perche== pour la porter — la preuve que le pays est bon, dans le même récit où ils diront qu'on ne peut pas y monter.
-
-Le corpus ne relie pas l'homme et le torrent. Mais il emploie deux fois le même mot, ==et il dit la fécondité de cette terre les deux fois==.
+Le **shem** porte loin dans le corpus. C'est du ==torrent d'ʾEshkol== que les explorateurs rapporteront, une génération plus tard, ==une grappe si lourde qu'il faudra deux hommes et une perche== pour la porter — la preuve que le pays est bon, dans le même récit où ils diront qu'on ne peut pas y monter. Le corpus ne relie pas l'homme et le torrent. Mais il emploie deux fois le même mot, ==et il dit la fécondité de cette terre les deux fois==.
 
 ## Voir aussi
 

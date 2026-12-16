@@ -8,6 +8,8 @@ Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
 Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-support, qui porte la voyelle sans ajouter de son. On dit *qa-NA*. ==Ne pas l'aspirer== — et ne pas le confondre avec le he initial de *hineni*, qui s'entend, lui.
 
+## Ce que le mot dit
+
 Un mot qui tient deux choses que le français sépare, et qui ne les tient pas par confusion : ==fonder== et ==posséder== — et le mot qui les tient ensemble est *qanah* (*qanah* / קָנָה). Celui qui a fait une chose en est le maître ; celui qui en est le maître l'a faite. L'hébreu ne voit pas là deux idées.
 
 D'où la difficulté de la formule que ==Malki-tsedeq== prononce sur ==ʾAvram== : **ʾEl ʿElyon**, ==qoneh== des Cieux et de la **ʾeretz**. Traduire par « créateur » perd la maîtrise ; traduire par « possesseur » perd la fondation. Il faut les deux : ==celui qui les a fondés et qui les tient==.

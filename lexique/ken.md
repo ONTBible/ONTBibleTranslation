@@ -12,9 +12,7 @@ La faute probable est donc française deux fois : nasaliser la finale, et ne pas
 
 ## Ainsi, de cette façon
 
-Ce n'est pas « oui », et ce n'est pas « alors ». *Ken* dit ==la manière== : de cette façon-là, conformément à cela.
-
-Il regarde ==en arrière==, vers ce qui vient d'être dit, et déclare que la chose s'est faite ==selon ce modèle==.
+Ce n'est pas « oui », et ce n'est pas « alors ». *Ken* dit ==la manière== : de cette façon-là, conformément à cela. Il regarde ==en arrière==, vers ce qui vient d'être dit, et déclare que la chose s'est faite ==selon ce modèle==.
 
 ## La formule d'accomplissement
 

@@ -10,9 +10,7 @@ La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » 
 
 ## Le shem
 
-Le nom est bâti sur la racine de *qanah* (*qanah* / קָנָה) — obtenir, et répondre de ce qu'on tient. La même que celle de [[Qayin]].
-
-C'est le fait qui demande d'être relevé, parce qu'il est facile à manquer et qu'il porte tout : ==un homme de la lignée de [[Shet]] porte le nom du premier meurtrier==, à une lettre près.
+Le nom est bâti sur la racine de *qanah* (*qanah* / קָנָה) — obtenir, et répondre de ce qu'on tient. La même que celle de [[Qayin]]. C'est le fait qui demande d'être relevé, parce qu'il est facile à manquer et qu'il porte tout : ==un homme de la lignée de [[Shet]] porte le nom du premier meurtrier==, à une lettre près.
 
 ## Ce que la répétition dit
 

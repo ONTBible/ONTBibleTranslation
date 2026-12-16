@@ -8,25 +8,19 @@ Le *ts* est un ==tsade== : d'un seul geste, comme dans « tsar ».
 
 ## Le shem
 
-La forme du mot est ==un duel== — (*Mitsrayim* / מִצְרַיִם), la terminaison *-ayim* de ce qui va par deux, comme les mains ou les yeux. On y a lu ==les deux pays== : la Haute et la Basse vallée, réunies sous une couronne.
-
-Le corpus ne s'attarde pas sur cette étymologie. Ce qu'il en fait, c'est ==une puissance==, et il la range dès la table des nations.
+La forme du mot est ==un duel== — (*Mitsrayim* / מִצְרַיִם), la terminaison *-ayim* de ce qui va par deux, comme les mains ou les yeux. On y a lu ==les deux pays== : la Haute et la Basse vallée, réunies sous une couronne. Le corpus ne s'attarde pas sur cette étymologie. Ce qu'il en fait, c'est ==une puissance==, et il la range dès la table des nations.
 
 ## Le fils de Ḥam
 
 Il est fils de [[Ḥam]], et le corpus tire un fil que le lecteur français ne verrait pas.
 
-Le nom de [[Ḥam]] évoque ==l'ardeur, la chaleur vitale== — non comme une description du climat, mais comme ==une modalité ontologique== : la force qui fait fructifier l'*ʾadamah*. Et les *Tehilim* appellent ==Mitsrayim== du nom d'*ʾEretz Ḥam*, la terre de Ḥam.
-
-Sa lignée porte donc ==les grandes puissances de civilisation matérielle== — ==Mitsrayim==, [[Koush]] — celles qui bâtissent, organisent et fécondent le monde physique. Le corpus le dit sans mépris : c'est une fonction dans l'ordre, pas un défaut.
+Le nom de [[Ḥam]] évoque ==l'ardeur, la chaleur vitale== — non comme une description du climat, mais comme ==une modalité ontologique== : la force qui fait fructifier l'*ʾadamah*. Et les *Tehilim* appellent ==Mitsrayim== du nom d'*ʾEretz Ḥam*, la terre de Ḥam. Sa lignée porte donc ==les grandes puissances de civilisation matérielle== — ==Mitsrayim==, [[Koush]] — celles qui bâtissent, organisent et fécondent le monde physique. Le corpus le dit sans mépris : c'est une fonction dans l'ordre, pas un défaut.
 
 ## Le pays où l'on descend
 
 Dans la suite du corpus, il devient ==un mouvement== avant d'être un lieu. On *descend* en ==Mitsrayim== — quand la famine presse, quand la terre promise ne nourrit plus.
 
-ʾAvram y descend et en revient avec des richesses et des servantes, dont [[Hagar]] la Mitsrit. Le corpus relève que ==ce séjour laisse une trace== : elle porte dans son origine la mémoire de cette fissure.
-
-Et c'est là que le peuple sera un jour ==affligé== — le même verbe, *anah*, que celui de l'affliction infligée à [[Hagar]]. Le corpus construit l'écho longtemps à l'avance.
+ʾAvram y descend et en revient avec des richesses et des servantes, dont [[Hagar]] la Mitsrit. Le corpus relève que ==ce séjour laisse une trace== : elle porte dans son origine la mémoire de cette fissure. Et c'est là que le peuple sera un jour ==affligé== — le même verbe, *anah*, que celui de l'affliction infligée à [[Hagar]]. Le corpus construit l'écho longtemps à l'avance.
 
 ## Voir aussi
 

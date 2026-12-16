@@ -8,6 +8,8 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
 
+## Ce que le mot dit
+
 Une maison de tentes, quelque part entre ==Kenaʿan== et le désert. Il y a la maîtresse, il y a son **ʾish**, il y a les bêtes, et il y a une femme dont tout le monde sait à qui elle tient. Pas *pour qui elle travaille* — ==à qui elle est attachée==. Si on demandait à quelqu'un de cette maison ce qu'elle fait, la question tomberait à côté ; on répondrait de quelle sphère elle relève. Cette femme est une ==shifḥah== (*shifḥah* / שִׁפְחָה).
 
 Le mot ne nomme donc pas un emploi. Il nomme ==une position dans une maison== : la **shifḥah** appartient à la sphère de sa maîtresse, comme une chose appartient à un domaine plutôt qu'à un propriétaire.

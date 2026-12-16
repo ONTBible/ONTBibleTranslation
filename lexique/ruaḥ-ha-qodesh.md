@@ -10,6 +10,8 @@ Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
 Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
 
+## Ce que le mot dit
+
 Trois mots, et il faut les prendre un par un pour que la formule cesse d'être un bloc.
 
 **Ruaḥ** : ce qui ne se voit pas et qui meut — le vent dans un défilé, le souffle qui entre et sort de toi, ce qui fait bouger sans avoir de forme. Un seul mot pour les trois, et la langue n'y voit pas trois sens.

@@ -38,7 +38,6 @@ le plus.
 Le français « ta semence après toi » se lit comme ==une date== : plus tard, une
 fois que tu n'y seras plus. On y entend une succession dans le temps, et rien
 d'autre.
-
 Ce que le texte écrit est ==le mot de la position== — celui-là même qui, deux
 unités plus loin, dit à [[Lot]] de ne pas tourner la tête. ==La descendance est
 dite *derrière*.==
@@ -101,7 +100,6 @@ deux récits.
 
 *ʾaḥar* est la forme simple — sept occurrences. *ʾaḥarei* est ==un pluriel à
 l'état construit==, littéralement « les arrières de » — vingt-trois.
-
 C'est cette forme-là qui reçoit les suffixes, et c'est normal : un construit
 appelle un complément. *ʾaḥaraw* (ses arrières, donc derrière lui),
 *ʾaḥarekha*, *ʾaḥareikhem*. Le corpus emploie même *meʾaḥaraw* — ==« de

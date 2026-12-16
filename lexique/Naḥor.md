@@ -8,9 +8,7 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 ## Le shem
 
-(*Naḥor* / נָחוֹר). De *nahar* — ==souffler fort, renifler==. Un nom de ==souffle puissant==.
-
-Deux hommes le portent dans la même généalogie : ==Naḥor== grand-père d'[[ʾAvraham]], et ==Naḥor== son frère. Le corpus le signale au passage.
+(*Naḥor* / נָחוֹר). De *nahar* — ==souffler fort, renifler==. Un nom de ==souffle puissant==. Deux hommes le portent dans la même généalogie : ==Naḥor== grand-père d'[[ʾAvraham]], et ==Naḥor== son frère. Le corpus le signale au passage.
 
 ## Ce que le corpus en fait
 

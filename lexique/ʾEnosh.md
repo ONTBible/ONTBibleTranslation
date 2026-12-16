@@ -20,17 +20,13 @@ Les deux sont vrais du même être. L'un dit ce qu'il a reçu à tenir, l'autre 
 
 Regardez où le texte le place, parce que tout est là.
 
-Le fils de [[Shet]] s'appelle ==ʾEnosh==, et c'est ==en son temps== qu'on commença d'invoquer le **Shem** de **YHWH**.
-
-L'invocation n'apparaît pas au moment du mandat royal, ni au moment de la puissance. Elle apparaît ==au moment où l'humain se nomme lui-même *le fragile*==.
+Le fils de [[Shet]] s'appelle ==ʾEnosh==, et c'est ==en son temps== qu'on commença d'invoquer le **Shem** de **YHWH**. L'invocation n'apparaît pas au moment du mandat royal, ni au moment de la puissance. Elle apparaît ==au moment où l'humain se nomme lui-même *le fragile*==.
 
 Ce n'est pas une coïncidence de vocabulaire, c'est la structure du passage : ==on appelle quand on a cessé de se croire suffisant==. Le nom dit l'état d'où monte la prière — et le corpus, en le posant là, dit d'où vient le culte.
 
 ## Ce que le texte ne dit pas
 
-Rien d'autre. Il engendre, il vit, il meurt selon le refrain de *Bereshit* 5.
-
-Aucune parole ne lui est prêtée, aucun acte. Il est ==un nom et un moment==, et c'est le moment qui compte : celui où la lignée de [[Shet]] se met à appeler pendant que celle de [[Qayin]] bâtit, forge et chante.
+Rien d'autre. Il engendre, il vit, il meurt selon le refrain de *Bereshit* 5. Aucune parole ne lui est prêtée, aucun acte. Il est ==un nom et un moment==, et c'est le moment qui compte : celui où la lignée de [[Shet]] se met à appeler pendant que celle de [[Qayin]] bâtit, forge et chante.
 
 ## Voir aussi
 

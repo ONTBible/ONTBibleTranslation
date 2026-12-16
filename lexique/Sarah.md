@@ -30,9 +30,7 @@ Le corpus ne moralise pas. ==Il garde.== Et le nom du fils gardera le rire avec 
 
 ## Sa mort, et le premier morceau de terre
 
-Elle meurt à [[Ḥevron]], et [[ʾAvraham]] achète pour l'ensevelir la grotte de Makhpelah — comptant l'argent devant témoins, refusant qu'on la lui donne.
-
-C'est ==le seul terrain== que celui à qui toute la terre est promise possédera jamais de son vivant. Un tombeau. La promesse tient sur une **Berit** ; ce qu'il tient dans la main est ==l'endroit où il pose sa **ʾishshah**==.
+Elle meurt à [[Ḥevron]], et [[ʾAvraham]] achète pour l'ensevelir la grotte de Makhpelah — comptant l'argent devant témoins, refusant qu'on la lui donne. C'est ==le seul terrain== que celui à qui toute la terre est promise possédera jamais de son vivant. Un tombeau. La promesse tient sur une **Berit** ; ce qu'il tient dans la main est ==l'endroit où il pose sa **ʾishshah**==.
 
 ## Ce sur quoi cette fiche repose
 

@@ -81,9 +81,7 @@ Il faut lire ce que ça produit dans le bon sens, et le vault le formule ainsi :
 
 *La règle de préséance, et elle est absolue.* Partout où un fragment araméen de Qumrân recouvre le passage, ==c'est lui le texte==, et le guèze devient un témoin secondaire qu'on consulte. Partout ailleurs, on travaille sur une traduction de traduction, et la feuille le dira à chaque unité concernée.
 
-*Sur quel guèze on travaille, et pourquoi ça se dit.* L'ONT part de l'édition de ==Dillmann==, Leipzig 1851 — la première édition critique du texte guèze, établie sur cinq manuscrits.
-
-Et il faut donner au lecteur la date, parce qu'elle décide de ce qu'il a sous les yeux : ==Dillmann établit son texte en 1851, et les fragments araméens ne sortent de terre qu'en 1947==. Le guèze qu'on lui oppose n'a donc ==jamais été corrigé par l'araméen== — son éditeur ne pouvait pas le connaître. Les éditions postérieures ont lu davantage, et la plus récente avait les fragments sous les yeux.
+*Sur quel guèze on travaille, et pourquoi ça se dit.* L'ONT part de l'édition de ==Dillmann==, Leipzig 1851 — la première édition critique du texte guèze, établie sur cinq manuscrits. Et il faut donner au lecteur la date, parce qu'elle décide de ce qu'il a sous les yeux : ==Dillmann établit son texte en 1851, et les fragments araméens ne sortent de terre qu'en 1947==. Le guèze qu'on lui oppose n'a donc ==jamais été corrigé par l'araméen== — son éditeur ne pouvait pas le connaître. Les éditions postérieures ont lu davantage, et la plus récente avait les fragments sous les yeux.
 
 Ça change la nature de la règle de préséance qui suit. Ce n'est pas l'arbitrage entre deux témoins également informés : c'est ==la correction d'un texte plus ancien par un témoin que son propre éditeur n'a jamais vu==. Quand l'araméen parle, il ne contredit pas Dillmann — il lui apporte ce qui lui manquait.
 
@@ -107,9 +105,7 @@ Et il faut donner au lecteur la date, parce qu'elle décide de ce qu'il a sous l
 
 ## Ce qui n'entre pas au corps
 
-*Le filtre est intra-scène* — on tranche au motif, jamais au livre entier, et le travail de stratigraphie reste à faire, motif par motif, avant que la moindre ligne du corps soit écrite.
-
-Deux réserves posées d'emblée, parce qu'elles engagent la méthode :
+*Le filtre est intra-scène* — on tranche au motif, jamais au livre entier, et le travail de stratigraphie reste à faire, motif par motif, avant que la moindre ligne du corps soit écrite. Deux réserves posées d'emblée, parce qu'elles engagent la méthode :
 
 - ==les restitutions d'éditeur==, dites plus haut : hypothèses, jamais témoins ;
 - ==la préexistence des âmes==, catégorie grecque proscrite par le §4.7, qu'une lecture rapide pourrait croire trouver là où le texte parle de ==lots assignés d'avance==. Ce qui est préparé, c'est ==le lot==, non une âme en attente d'un corps. Le *Ḥazon Avraham* a rencontré exactement le même piège et l'a nommé.

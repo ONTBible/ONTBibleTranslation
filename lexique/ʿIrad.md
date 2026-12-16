@@ -14,9 +14,7 @@ Mais le texte ne le dit pas, et l'ONT ne tranche pas ce que l'hébreu laisse ouv
 
 ## Ce qu'on sait
 
-Fils de [[Ḥanokh-fils-de-Qayin]], troisième dans la ligne de [[Qayin]]. Il engendre [[Meḥouyaʾel]], et la généalogie continue.
-
-C'est tout. Il est ==un maillon==, et le corpus le donne pour tel : sans parole, sans acte, sans fin racontée. La lignée passe par lui pour arriver à [[Lamekh-fils-de-Metoushael]], où elle s'arrête.
+Fils de [[Ḥanokh-fils-de-Qayin]], troisième dans la ligne de [[Qayin]]. Il engendre [[Meḥouyaʾel]], et la généalogie continue. C'est tout. Il est ==un maillon==, et le corpus le donne pour tel : sans parole, sans acte, sans fin racontée. La lignée passe par lui pour arriver à [[Lamekh-fils-de-Metoushael]], où elle s'arrête.
 
 ## Voir aussi
 

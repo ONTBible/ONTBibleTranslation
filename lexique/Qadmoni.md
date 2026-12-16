@@ -8,9 +8,7 @@ Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
 ## Le shem
 
-Tournez-vous pour vous orienter. Dans ce monde, on ne se tourne pas vers le septentrion — ==on fait face au levant==.
-
-C'est tout le sens de (*qedem* / קֶדֶם), la racine du **shem**. Le mot dit ==ce qui est devant==, et de là deux choses que le français sépare et que l'hébreu tient ensemble :
+Tournez-vous pour vous orienter. Dans ce monde, on ne se tourne pas vers le septentrion — ==on fait face au levant==. C'est tout le sens de (*qedem* / קֶדֶם), la racine du **shem**. Le mot dit ==ce qui est devant==, et de là deux choses que le français sépare et que l'hébreu tient ensemble :
 
 - ==l'orient==, parce que c'est la direction qu'on a en face quand on s'oriente ;
 - ==l'ancien==, ==ce qui vient avant==, l'origine, les temps d'autrefois.

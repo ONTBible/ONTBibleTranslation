@@ -19,7 +19,6 @@ ornement : ==il note une lettre==, et cette lettre a un geste.
 
 *ʿIr* (עִיר) nomme la ville. Le corpus ne donne pas l'origine du mot, et cette
 fiche ne la devine pas.
-
 En revanche il dit très précisément ==ce qu'une ville a==, et c'est là qu'il faut
 regarder.
 

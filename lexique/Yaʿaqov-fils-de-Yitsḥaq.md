@@ -32,9 +32,7 @@ Il faut voir ce que cela fait à un nom. La première lecture est ==un constat==
 
 Dans ce monde, un **shem** n'est pas une étiquette qu'on porte : c'est ==l'acte d'existence fonctionnelle== lui-même. Nommer, c'est faire entrer une chose dans l'ordre à une place donnée.
 
-Alors mesure ce que celui-ci fait.
-
-Cet homme sera appelé vingt fois par jour, par sa mère, par ses bergers, par ses fils. Et chaque fois qu'on l'appellera, ==on redira qu'il est arrivé second== et qu'il tenait le pied de l'autre. Le nom ne raconte pas un souvenir de famille : il ==maintient== une position. Un **shem** fait de la place qu'on n'a pas eue est chose rare, et celui-ci en est un.
+Alors mesure ce que celui-ci fait. Cet homme sera appelé vingt fois par jour, par sa mère, par ses bergers, par ses fils. Et chaque fois qu'on l'appellera, ==on redira qu'il est arrivé second== et qu'il tenait le pied de l'autre. Le nom ne raconte pas un souvenir de famille : il ==maintient== une position. Un **shem** fait de la place qu'on n'a pas eue est chose rare, et celui-ci en est un.
 
 Et un nom qui porte une annonce peut se retourner. Celui qui aura été devancé pourra un jour prendre ce nom et le lancer comme un chef d'accusation — « *n'est-ce pas pour cela qu'on l'a appelé ainsi ?* » ==Cette scène-là n'est pas écrite== ; elle est en *Bereshit* 27, et elle attend. Mais elle est déjà tout entière dans le mot, et c'est pourquoi elle est nommée ici.
 
@@ -46,17 +44,13 @@ Le songeur y voit des eaux se lever, et la glose oppose deux régimes de la mêm
 
 Tiens-toi dans ce pays un instant pour comprendre le poids de cette part. La pluie y vient à sa saison, on la voit arriver de loin, et certaines années elle ne vient pas. La rosée, elle, ==vient toutes les nuits==, sans nuage, sans bruit, sans qu'on la voie venir. On sort au matin et la pierre est mouillée. Ce n'est pas beaucoup d'eau — c'est ==de l'eau qu'on ne demande pas et qui est là==.
 
-Recevoir la rosée en part, ce n'est donc pas recevoir une réserve : c'est recevoir ==ce qui revient==. Et le verset la nomme *rosée des Cieux* — elle ne monte pas du sol, ==elle descend==, et c'est de là qu'elle tient d'être une part et non un rendement.
-
-La glose s'en sert par contraste : la même eau, venue en masse, ne dépose plus rien, ==elle couvre==.
+Recevoir la rosée en part, ce n'est donc pas recevoir une réserve : c'est recevoir ==ce qui revient==. Et le verset la nomme *rosée des Cieux* — elle ne monte pas du sol, ==elle descend==, et c'est de là qu'elle tient d'être une part et non un rendement. La glose s'en sert par contraste : la même eau, venue en masse, ne dépose plus rien, ==elle couvre==.
 
 Voilà l'unique endroit où le corpus rédigé le laisse paraître : ==comme celui à qui la rosée est donnée==. Comment elle lui vient, et ce qu'il en fait, appartient à des **parashiyyot** qui ne sont pas écrites.
 
 ## Un shem qui doit changer
 
-Il faut le dire ici, parce que c'est ce que ce nom a de plus rare dans tout le corpus : ==il ne restera pas==.
-
-Un jour, celui qui le porte recevra un autre **shem** — ==Israel==. Et le §2.10 se sert précisément de ce cas pour trancher une question générale : ici, ==un **shem** change parce qu'un porteur a changé==.
+Il faut le dire ici, parce que c'est ce que ce nom a de plus rare dans tout le corpus : ==il ne restera pas==. Un jour, celui qui le porte recevra un autre **shem** — ==Israel==. Et le §2.10 se sert précisément de ce cas pour trancher une question générale : ici, ==un **shem** change parce qu'un porteur a changé==.
 
 Mets-le en face de [[Gavriʾel]], de [[Mikhaʾel]], de [[Rafaʾel]]. Quand on demande son nom à un **malʾakh**, il refuse : il est *peliʾ* (*peliʾ* / פֶּלִאי), insondable. Ce n'est pas une dérobade — ==il n'a pas de nom d'identité à donner==, parce qu'il n'y a personne derrière la fonction. Son nom nomme une charge, et une charge ne se transforme pas.
 

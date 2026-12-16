@@ -12,11 +12,7 @@ Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syl
 
 ## Ce que le corpus en fait
 
-Il paraît dans le *Sefar Gibbaraya*, et sa charge y est double : ==le jugement et la restauration de la Terre==.
-
-Les deux vont ensemble, et c'est ce qui vaut d'être vu. Dans la lettre que [[Ḥanokh-qui-marche-avec-ʾElohim]] écrit sur la tablette, il est dit que ==les liens sont préparés== pour ceux qui ont quitté leur limite — et le **malʾakh** qui les prépare s'appelle ==**ʾEl** guérit==.
-
-Lier n'est donc pas ici l'opposé de guérir : ==c'est ce qui rend la guérison possible==, parce que la Terre a été alourdie et qu'il faut la décharger.
+Il paraît dans le *Sefar Gibbaraya*, et sa charge y est double : ==le jugement et la restauration de la Terre==. Les deux vont ensemble, et c'est ce qui vaut d'être vu. Dans la lettre que [[Ḥanokh-qui-marche-avec-ʾElohim]] écrit sur la tablette, il est dit que ==les liens sont préparés== pour ceux qui ont quitté leur limite — et le **malʾakh** qui les prépare s'appelle ==**ʾEl** guérit==. Lier n'est donc pas ici l'opposé de guérir : ==c'est ce qui rend la guérison possible==, parce que la Terre a été alourdie et qu'il faut la décharger.
 
 Dans la tradition de *Ḥanokh*, il est ==l'un des quatre **malʾakhim** du Conseil céleste==.
 

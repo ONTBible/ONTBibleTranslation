@@ -21,9 +21,7 @@ Il y a dans le corpus un verset où le mot se laisse prendre sur le fait.
 
 [[ʿAdah]] enfante [[Yaval]], et le texte dit qu'il fut *ʾavi* de ceux qui
 habitent les tentes et gardent le bétail. Son frère [[Youval]] est *ʾavi* de
-ceux qui jouent de la cithare et de la flûte.
-
-Ces hommes n'ont engendré personne. ==Ils ont commencé quelque chose.== Ce que
+ceux qui jouent de la cithare et de la flûte. Ces hommes n'ont engendré personne. ==Ils ont commencé quelque chose.== Ce que
 le mot pose ici n'est pas une descendance mais ==une origine== : à partir d'eux,
 une façon d'être au monde existe, et tous ceux qui la vivront relèveront d'eux.
 
@@ -34,9 +32,7 @@ reste.
 ## D'où le nom qui porte la Berit
 
 Quand **YHWH** change le **shem** d'[[ʾAvram]], la formule qu'il emploie est
-*ʾav hamon goyim* — ==père d'une multitude de **goyim**==.
-
-Lisez-la avec ce qui précède. [[ʾAvraham]] n'engendrera pas ces peuples : la
+*ʾav hamon goyim* — ==père d'une multitude de **goyim**==. Lisez-la avec ce qui précède. [[ʾAvraham]] n'engendrera pas ces peuples : la
 plupart ne sortiront pas de lui, et au moment où la phrase est prononcée il n'a
 ==aucun== fils de [[Sarah]]. Le mot ne décrit donc pas un fait de reproduction.
 Il pose ==une origine== — celle à partir de laquelle une multitude tiendra.
@@ -54,9 +50,7 @@ berceau par la seule vertu de ce mot.==
 Voici l'emploi que le français rend mot pour mot et comprend de travers.
 
 **YHWH** dit à [[ʾAvram]] qu'il vivra vieux, et qu'ensuite — *tavo
-el-ʾavotekha*. ==Tu viendras vers tes pères.==
-
-Ce n'est pas une image pour dire qu'on meurt. C'est ==une direction==. Les
+el-ʾavotekha*. ==Tu viendras vers tes pères.== Ce n'est pas une image pour dire qu'on meurt. C'est ==une direction==. Les
 *ʾavot* forment quelque chose qui est là, en bas, et qui attend : on les rejoint
 comme on rejoint une maisonnée. Mourir, dans cette langue, c'est ==changer de
 place dans une chaîne dont on ne sort pas==.
@@ -80,9 +74,7 @@ des peuples, des âges et des ordres célestes sans jamais changer de mot.
 
 *Bereshit* 4 pour [[Yaval]] et [[Youval]], *Bereshit* 15 pour *tavo
 el-ʾavotekha*, *Bereshit* 17 pour *ʾav hamon goyim*, *Bereshit* 19 pour les
-*benei* Ammon.
-
-Ce que le corpus fera de ce mot quand **YHWH** sera nommé *ʾav* — ce qui n'a
+*benei* Ammon. Ce que le corpus fera de ce mot quand **YHWH** sera nommé *ʾav* — ce qui n'a
 pas encore lieu ici — est une autre affaire, et cette fiche devra être reprise
 à ce moment-là.
 

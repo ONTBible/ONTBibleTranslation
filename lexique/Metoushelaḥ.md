@@ -10,9 +10,7 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 ## Le shem
 
-Le nom s'écrit (*Metoushelaḥ* / מְתוּשֶׁלַח), et son étymologie est débattue — les deux lectures disponibles sont très différentes.
-
-*Methu* est l'homme, au sens ancien qu'on ne retrouve que dans les noms composés. La seconde part se lit soit *shelaḥ* — ==l'arme, le trait qu'on lance== —, soit comme une forme de *shalaḥ*, envoyer : d'où ==quand il mourra, cela viendra==.
+Le nom s'écrit (*Metoushelaḥ* / מְתוּשֶׁלַח), et son étymologie est débattue — les deux lectures disponibles sont très différentes. *Methu* est l'homme, au sens ancien qu'on ne retrouve que dans les noms composés. La seconde part se lit soit *shelaḥ* — ==l'arme, le trait qu'on lance== —, soit comme une forme de *shalaḥ*, envoyer : d'où ==quand il mourra, cela viendra==.
 
 L'ONT ne tranche pas ce que l'hébreu laisse ouvert. Mais il faut relever ce que la seconde lecture ferait de ce nom : ==une horloge==. Un **shem** qui ne dit pas qui l'on est, mais ==ce que sa mort déclenchera==.
 

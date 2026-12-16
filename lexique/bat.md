@@ -37,7 +37,6 @@ nombres-là.
 
 Une seule fois avant les eaux, le corpus met des *benot* au centre d'une scène,
 et la scène est celle qui précède la ruine.
-
 Les fils d'**ʾElohim** ==virent== que les filles de l'**ʾAdam**
 étaient **tov**. Le mot qui les nomme, *benot ha-ʾadam*, ne dit rien d'elles
 sinon ==de quel côté de la frontière elles se tiennent== : elles sont du côté du
@@ -51,7 +50,6 @@ Le français « les filles des hommes » laisse entendre une beauté et une jeun
 ## Ce que les listes en font, et ce qu'elles n'en font pas
 
 Il faut le dire sans le commenter, parce que c'est ce que le corpus fait.
-
 Les généalogies portent chacune la même clause : ==et il engendra des fils et
 des filles==. Les *banot* y sont donc, à chaque génération, dans le compte. Mais
 la liste ne retient un **shem** que pour ceux qui continuent la chaîne, et les
@@ -66,7 +64,6 @@ et [[Tsillah]] sont nommées parce que d'elles sortent les fondateurs des métie
 Sans les points-voyelles, בַּת nu s'écrit comme un autre mot entièrement :
 une ==mesure de capacité==, le *bat*, dont on remplit les jarres. Treize fois
 dans le témoin.
-
 Il n'y a aucun rapport entre les deux, et c'est justement le point : ==la
 graphie ne le dit pas==. C'est à cela que sert le numéro qui ferme cette fiche.
 Il ne dit pas ce que le mot signifie — ==il dit quel mot c'est==.
@@ -76,7 +73,6 @@ Il ne dit pas ce que le mot signifie — ==il dit quel mot c'est==.
 *Bereshit* 6 pour les *benot ha-ʾadam*, *Bereshit* 17 pour *bat-tishʿim shanah*,
 et les généalogies de *Bereshit* 4, 5 et 11 pour la clause des fils et des
 filles. Le *Sefar Gibbaraya* reprend les *benot ha-ʾadam* dans la même scène.
-
 Cette fiche est ==maigre par la faute du corpus écrit==, non du mot : les récits
 où une *bat* agit — [[Sarah]] devant un roi, les filles de [[Lot]], et plus tard
 tout un livre qui porte le nom d'une belle-fille — sont pour la plupart encore

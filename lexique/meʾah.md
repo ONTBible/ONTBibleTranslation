@@ -12,9 +12,7 @@ La faute probable est de tout avaler en « méa », d'une seule coulée. Il y a 
 
 ## Cent, et rien d'autre
 
-C'est un nombre. Il ne cache pas de concept, il ne porte pas de charge — il compte.
-
-Ce qu'il faut en savoir tient en un fait : ==il n'a pas de genre==. Le témoin le classe comme commun, et il va aussi bien avec un nom masculin qu'avec un nom féminin, sans changer de forme. C'est une exception dans le système — cinq et sept, ses voisins, ont deux formes et doivent choisir.
+C'est un nombre. Il ne cache pas de concept, il ne porte pas de charge — il compte. Ce qu'il faut en savoir tient en un fait : ==il n'a pas de genre==. Le témoin le classe comme commun, et il va aussi bien avec un nom masculin qu'avec un nom féminin, sans changer de forme. C'est une exception dans le système — cinq et sept, ses voisins, ont deux formes et doivent choisir.
 
 ## Le pluriel et le duel
 

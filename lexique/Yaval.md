@@ -3,6 +3,7 @@
 ## Prononciation
 
 *Ya-VAL* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+
 Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## Le shem
@@ -11,9 +12,7 @@ De *yaval* (*yaval* / יָבָל) — conduire, mener. Le nom porte exactement l
 
 ## Le père d'une façon d'habiter
 
-Il est dit ==père de ceux qui habitent sous la tente et parmi les troupeaux==.
-
-Pas le premier berger : ==le père d'un mode de vie==. La formule du corpus est celle de la paternité fondatrice — « *père de tous ceux qui* » — et elle nomme un commencement, pas une invention.
+Il est dit ==père de ceux qui habitent sous la tente et parmi les troupeaux==. Pas le premier berger : ==le père d'un mode de vie==. La formule du corpus est celle de la paternité fondatrice — « *père de tous ceux qui* » — et elle nomme un commencement, pas une invention.
 
 Ce mode-là répond à celui de son ancêtre. [[Qayin]] avait bâti une ville, ==ce qui ne bouge pas==, parce que le sol lui refusait sa force. Son descendant fonde l'inverse : ==la maison qu'on plie et qu'on emporte==, qui suit les bêtes et n'appartient à aucun lieu.
 

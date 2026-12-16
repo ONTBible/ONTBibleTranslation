@@ -20,9 +20,7 @@ Voilà ce qu'un **shem** bâti sur cette racine met sur les épaules de qui le p
 
 ## Le premier fils
 
-Une femme vient d'enfanter, la première fois que cela arrive. Elle sort du Jardin depuis peu, elle a entendu ce qui a été dit de la douleur, et elle tient un enfant vivant dans les bras.
-
-Ce qu'elle fait alors est un acte, pas une émotion : ==elle nomme==. Elle dit (*qaniti ʾish ʾet-YHWH* / קָנִיתִי אִישׁ אֶת־יְהוָה) — j'ai obtenu un **ʾish** avec **YHWH** — et le **shem** qu'elle pose sort du verbe même de sa phrase.
+Une femme vient d'enfanter, la première fois que cela arrive. Elle sort du Jardin depuis peu, elle a entendu ce qui a été dit de la douleur, et elle tient un enfant vivant dans les bras. Ce qu'elle fait alors est un acte, pas une émotion : ==elle nomme==. Elle dit (*qaniti ʾish ʾet-YHWH* / קָנִיתִי אִישׁ אֶת־יְהוָה) — j'ai obtenu un **ʾish** avec **YHWH** — et le **shem** qu'elle pose sort du verbe même de sa phrase.
 
 C'est presque unique dans le corpus. Ailleurs un **shem** est donné et le texte laisse le lecteur en chercher le sens ; ici ==la nomination et son explication tombent dans le même souffle==. La mère dit ce qu'elle a fait, et l'enfant s'appellera de ce qu'elle a dit.
 
@@ -44,9 +42,7 @@ La suite est ce que le récit a de plus étrange, et il faut la lire sans l'adou
 
 Cet homme sans prise ==bâtit une ville== — la première du monde — et lui donne le **shem** de son fils [[Ḥanokh-fils-de-Qayin|Ḥanokh]], qui veut dire *inauguration*. Celui qui ne peut plus tenir la terre pose ==ce qui ne bouge pas== et l'appelle du nom de la mise en service.
 
-Et sa lignée donne au monde trois choses que le corpus nomme ensemble : la tente et les troupeaux par [[Yaval]], la lyre et la flûte par [[Youval]], le bronze et le fer par [[Tuval-Qayin]] — dont le **shem** porte encore le sien, sept générations plus bas.
-
-Elle s'achève sur [[Lamekh-fils-de-Metoushael|Lamekh]], qui chante avoir tué pour une blessure et se promet soixante-dix-sept fois la protection que **YHWH** avait posée sur son ancêtre.
+Et sa lignée donne au monde trois choses que le corpus nomme ensemble : la tente et les troupeaux par [[Yaval]], la lyre et la flûte par [[Youval]], le bronze et le fer par [[Tuval-Qayin]] — dont le **shem** porte encore le sien, sept générations plus bas. Elle s'achève sur [[Lamekh-fils-de-Metoushael|Lamekh]], qui chante avoir tué pour une blessure et se promet soixante-dix-sept fois la protection que **YHWH** avait posée sur son ancêtre.
 
 Le premier obtenu n'a rien gardé, et tout ce que les hommes tiennent vient de sa maison.
 

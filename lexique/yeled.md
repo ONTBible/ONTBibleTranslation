@@ -114,9 +114,7 @@ un peuple en marche.
 ## Ce sur quoi cette fiche repose
 
 Le chant de [[Lamekh-fils-de-Metoushael|Lamekh]] en *Bereshit* 4, verrouillé :
-==le seul emploi écrit du mot à ce jour==.
-
-Les dix-huit autres emplois de la *Genèse* sont lus dans le témoin hébreu —
+==le seul emploi écrit du mot à ce jour==. Les dix-huit autres emplois de la *Genèse* sont lus dans le témoin hébreu —
 l'enfant d'[[Hagar]] au désert, les enfants de la caravane, le dernier-né qu'un
 frère plaide devant un gouverneur. ==Ces chapitres ne sont pas encore écrits==,
 et cette fiche devra être reprise quand ils le seront.

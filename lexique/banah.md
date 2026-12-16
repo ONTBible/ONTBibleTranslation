@@ -6,6 +6,8 @@
 
 Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-support, qui porte la voyelle sans ajouter de son. On dit *ba-NA*. ==Ne pas l'aspirer== — et ne pas le confondre avec le he initial de *hineni*, qui s'entend, lui.
 
+## Ce que le mot dit
+
 Deux verbes, deux façons de faire un être humain, et le texte prend soin de ne pas employer le même.
 
 Pour l'**ʾAdam** : *yatsar*, le verbe du potier. On pétrit, on modèle, on donne forme à une matière molle avec les mains. Le mot est celui de l'artisan penché sur son tour.

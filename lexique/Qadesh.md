@@ -14,9 +14,7 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 ## Ce que le corpus en fait
 
-Il sert ici de ==repère géographique== : le puits de [[Beʾer-laḥai-roʾi]] est ==entre Qadesh et [[Bared]]==.
-
-Mais ce lieu portera bien plus loin dans le corpus. C'est à Qadesh-Barnea que le peuple s'arrêtera après la sortie de [[Mitsrayim]] ; c'est de là que partiront les explorateurs de la terre ; c'est là qu'aura lieu le refus d'entrer, et c'est là que Miryam mourra.
+Il sert ici de ==repère géographique== : le puits de [[Beʾer-laḥai-roʾi]] est ==entre Qadesh et [[Bared]]==. Mais ce lieu portera bien plus loin dans le corpus. C'est à Qadesh-Barnea que le peuple s'arrêtera après la sortie de [[Mitsrayim]] ; c'est de là que partiront les explorateurs de la terre ; c'est là qu'aura lieu le refus d'entrer, et c'est là que Miryam mourra.
 
 Un nom qui dit ==la mise à part== devient ainsi ==le lieu où une génération est mise à part de la promesse==. Le corpus ne le dit pas ici ; il pose le repère, et le remplira ailleurs.
 

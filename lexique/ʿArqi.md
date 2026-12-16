@@ -12,9 +12,7 @@ Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
 ## Ce que le corpus en fait
 
-Le corpus ne le reprend pas ailleurs.
-
-Sa mention tient à ce que fait cette portion de la liste : ==elle descend la côte==, ville par ville, du midi vers le septentrion. [[Tsidon]] d'abord, puis les ports plus hauts.
+Le corpus ne le reprend pas ailleurs. Sa mention tient à ce que fait cette portion de la liste : ==elle descend la côte==, ville par ville, du midi vers le septentrion. [[Tsidon]] d'abord, puis les ports plus hauts.
 
 Ce n'est pas une généalogie de familles, c'est ==une carte du littoral== écrite en noms de fils. La table des nations mêle les deux formes sans prévenir, et il faut le savoir pour ne pas chercher des personnes là où il y a des lieux.
 

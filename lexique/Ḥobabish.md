@@ -14,9 +14,7 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 ## Ce que le corpus en fait
 
-Comme [[Gilgamesh]], il vient ==d'un autre monde de récits== et se retrouve rangé ici.
-
-Ce que le livre fait par ces deux noms mérite d'être nommé : il ==reconnaît que d'autres peuples se souvenaient de ces êtres==, et il les range dans son propre ordre.
+Comme [[Gilgamesh]], il vient ==d'un autre monde de récits== et se retrouve rangé ici. Ce que le livre fait par ces deux noms mérite d'être nommé : il ==reconnaît que d'autres peuples se souvenaient de ces êtres==, et il les range dans son propre ordre.
 
 Ce n'est ni un emprunt ni une polémique. C'est la même opération que pour les *tanninim* de *Bereshit* 1 — les dragons des eaux, divinités chaotiques ailleurs, ==**nefesh** vivants parmi d'autres== ici. ==Le corpus n'ignore pas les récits voisins : il les replace.==
 

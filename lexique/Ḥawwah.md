@@ -26,9 +26,7 @@ Regardez ce que les deux noms disent l'un après l'autre. Le premier porte ce qu
 
 ## Son propre livre
 
-Un livre entier du corpus porte son **shem** : *Toledot Adam ve-Ḥawwah* (*Toledot ʾAdam we-Ḥawwah* / תּוֹלְדוֹת אָדָם וְחַוָּה), les engendrements d'**ʾAdam** et de ==Ḥawwah==.
-
-Il relève la seule question que *Bereshit* 3 laisse ouverte en refermant la porte d'ʿEden : ==qu'est devenue l'humanité après la rupture avec la présence ?== Et sa réponse n'est pas l'anéantissement, mais ==l'exil== — l'humanité survit, dépouillée de la **kavod**, chassée, mortelle, et pourtant demeurée orientée vers une présence devenue inaccessible.
+Un livre entier du corpus porte son **shem** : *Toledot Adam ve-Ḥawwah* (*Toledot ʾAdam we-Ḥawwah* / תּוֹלְדוֹת אָדָם וְחַוָּה), les engendrements d'**ʾAdam** et de ==Ḥawwah==. Il relève la seule question que *Bereshit* 3 laisse ouverte en refermant la porte d'ʿEden : ==qu'est devenue l'humanité après la rupture avec la présence ?== Et sa réponse n'est pas l'anéantissement, mais ==l'exil== — l'humanité survit, dépouillée de la **kavod**, chassée, mortelle, et pourtant demeurée orientée vers une présence devenue inaccessible.
 
 Elle n'y est pas un personnage secondaire. Elle part avec [[Shet]] vers l'orient, jusqu'à la porte du Jardin, chercher le remède. Une **ḥayyah** se jette sur son fils et le mord, et c'est elle qui crie contre la bête : ==comment ta bouche s'est-elle ouverte contre celui qu'**ʾElohim** a fait pour le représenter ?== — elle invoque le **tselem**, le mandat de représentant, contre l'animal qui l'attaque.
 

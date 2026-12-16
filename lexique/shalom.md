@@ -17,9 +17,7 @@ vers l'avant et avale les nasales ; l'hébreu fait l'inverse des deux.
 ## La question qu'on pose à quelqu'un qui revient
 
 Un enfant vient de mourir. Sa mère a fermé la porte de la chambre sur lui, sellé
-une ânesse, et traversé la plaine jusqu'au Karmel.
-
-Le **naviʾ** la voit venir de loin. Il envoie son serviteur au-devant, avec trois
+une ânesse, et traversé la plaine jusqu'au Karmel. Le **naviʾ** la voit venir de loin. Il envoie son serviteur au-devant, avec trois
 questions :
 
     הֲשָׁלוֹם לָךְ · הֲשָׁלוֹם לְאִישֵׁךְ · הֲשָׁלוֹם לַיָּלֶד
@@ -46,9 +44,7 @@ jusqu'au **naviʾ**, et saisit ses pieds.
 ## Ce que la racine porte, et que « paix » ne porte pas
 
 ש־ל־ם ne veut pas dire d'abord l'absence de guerre. Elle veut dire ==être entier,
-sans manque==.
-
-Et c'est la même racine qui donne, au piel, le verbe du droit : *shillem*,
+sans manque==. Et c'est la même racine qui donne, au piel, le verbe du droit : *shillem*,
 ==restituer==, ==103 emplois==. Un feu part et emporte le grain d'un voisin —
 *shalem yeshallem*, ==restituer, il restituera== (*Shemot* 22:5). Une bête broute
 le champ d'autrui, on rend du meilleur de son propre champ.

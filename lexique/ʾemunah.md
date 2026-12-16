@@ -8,6 +8,8 @@ Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-supp
 
 Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de « lune ».
 
+## Ce que le mot dit
+
 Un enfant porté sur le bras d'une nourrice. Un poteau planté qui tient la tente contre le vent. Une main qu'on relève, et qui reste levée parce qu'un autre la soutient. Ces trois images viennent de la même racine que ==**ʾemunah**== (*ʾemunah* / אֱמוּנָה), et elles disent toutes la même chose : ==ce qui tient bon, et sur quoi on peut s'appuyer==.
 
 Ce n'est donc pas ce que nous appelons la foi. Notre foi est une adhésion de l'esprit : croire que quelque chose est vrai sans pouvoir le prouver, un contenu qu'on tient pour tel. L'==**ʾemunah**== ne dit rien d'un contenu. Elle dit ==une fidélité qui dure== — un appui qui ne cède pas quand on met du poids dessus.

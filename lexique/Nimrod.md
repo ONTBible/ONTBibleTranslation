@@ -6,9 +6,7 @@
 
 ## Le shem
 
-L'étymologie est incertaine, et le corpus ne la propose pas. On y entend peut-être *marad* (*marad* / מָרַד) — ==se rebeller, résister== — mais rien dans le texte ne le confirme.
-
-Et c'est un fait à relever plutôt qu'à combler : ==le texte ne commente pas ce **shem**==, alors qu'il commente presque tous les autres de ce chapitre. Il laisse ==le récit établir l'homme==.
+L'étymologie est incertaine, et le corpus ne la propose pas. On y entend peut-être *marad* (*marad* / מָרַד) — ==se rebeller, résister== — mais rien dans le texte ne le confirme. Et c'est un fait à relever plutôt qu'à combler : ==le texte ne commente pas ce **shem**==, alors qu'il commente presque tous les autres de ce chapitre. Il laisse ==le récit établir l'homme==.
 
 Ce qu'il dit, en revanche, est sa provenance : il sort de [[Koush]], fils de [[Ḥam]]. Or la lignée de [[Ḥam]] porte ==la chaleur vitale, la fécondité, la force qui bâtit==. ==Nimrod== en est cette puissance ==portée à son expression politique et militaire maximale==.
 
@@ -26,9 +24,7 @@ Un homme est donc le point où ==la force brute devient un État==.
 
 Elles ne sont pas choisies au hasard, et le corpus les nomme avec soin.
 
-De [[Shinʿar]] : [[Bavel]], [[ʾErekh]], [[ʾAkkad]] — les plus vieilles cités du monde. Puis il sort vers ʾAssur et bâtit [[Ninweh]].
-
-==Ce sont les deux capitales qui broieront Yisraʾel==. Le lecteur du corpus prophétique les connaît comme les puissances de la déportation, et la table des nations les inscrit ici, à leur fondation, ==sans une once de polémique==.
+De [[Shinʿar]] : [[Bavel]], [[ʾErekh]], [[ʾAkkad]] — les plus vieilles cités du monde. Puis il sort vers ʾAssur et bâtit [[Ninweh]]. ==Ce sont les deux capitales qui broieront Yisraʾel==. Le lecteur du corpus prophétique les connaît comme les puissances de la déportation, et la table des nations les inscrit ici, à leur fondation, ==sans une once de polémique==.
 
 C'est la manière du texte : il pose, et il attend. La charge s'accumulera ailleurs.
 

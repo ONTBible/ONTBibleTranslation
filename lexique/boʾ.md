@@ -18,9 +18,7 @@ Tiens-toi dehors, le soir, dans ce monde-là.
 
 Le matin, le soleil ==sort== : *Genèse* 19:23 écrit *ha-shemesh yatsaʾ ʿal ha-ʾarets*, le soleil sortit sur la Terre. Le soir, il ==entre== : *Genèse* 15:17 dit *ha-shemesh baʾah*, le soleil était entré. Sorti, rentré. Comme un ouvrier, comme un troupeau, comme un homme qui revient chez lui.
 
-Il n'y a donc ni lever ni coucher dans cette langue, ==il y a une sortie et une rentrée==. Et l'occident, ce n'est pas une direction abstraite : c'est ==l'endroit par où le soleil rentre==.
-
-Le français a deux mots de position — lever, coucher — là où l'hébreu a deux mots de mouvement. Rien ne se perd de l'information ; ==ce qui se perd, c'est que le ciel soit habité par quelqu'un qui va et vient==.
+Il n'y a donc ni lever ni coucher dans cette langue, ==il y a une sortie et une rentrée==. Et l'occident, ce n'est pas une direction abstraite : c'est ==l'endroit par où le soleil rentre==. Le français a deux mots de position — lever, coucher — là où l'hébreu a deux mots de mouvement. Rien ne se perd de l'information ; ==ce qui se perd, c'est que le ciel soit habité par quelqu'un qui va et vient==.
 
 ## Une frontière est un voyage, pas une ligne
 
@@ -35,9 +33,7 @@ C'est une carte faite de trajets. On ne peut pas la regarder d'en haut : ==il fa
 
 ## Faire venir
 
-À la forme causative, le verbe devient *amener* — faire que quelque chose arrive là où l'on est.
-
-C'est ce que fait **YHWH** **ʾElohim** en *Genèse* 2:19, quand il ==amène== les vivants devant l'**ʾAdam** pour qu'il les nomme ; et au verset 22, quand il ==l'amène== vers lui. C'est aussi ce que font [[Qayin]] et [[Hevel]] en *Genèse* 4:3-4 : ils ==font venir== leur tribut. Personne n'« offre » dans le texte — ==on amène quelque chose devant quelqu'un==, et le geste est le même que celui d'un vassal devant son suzerain.
+À la forme causative, le verbe devient *amener* — faire que quelque chose arrive là où l'on est. C'est ce que fait **YHWH** **ʾElohim** en *Genèse* 2:19, quand il ==amène== les vivants devant l'**ʾAdam** pour qu'il les nomme ; et au verset 22, quand il ==l'amène== vers lui. C'est aussi ce que font [[Qayin]] et [[Hevel]] en *Genèse* 4:3-4 : ils ==font venir== leur tribut. Personne n'« offre » dans le texte — ==on amène quelque chose devant quelqu'un==, et le geste est le même que celui d'un vassal devant son suzerain.
 
 ## Ce sur quoi cette fiche repose
 

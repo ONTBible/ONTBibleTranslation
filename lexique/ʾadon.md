@@ -24,9 +24,7 @@ Et en [[Mitsrayim]], un homme vendu par ses frères a un *ʾadon* qui l'achète.
 
 ## Le mot nu, et où il paraît
 
-Presque toujours il porte un possessif. La forme ==nue== — *ʾadon*, sans « mon », sans « son » — ne paraît que deux fois dans *Bereshit*, et les deux fois dans la même bouche, à deux versets d'écart (*Genèse* 45:8-9) : *le-ʾadon le-khol beito*, ==*ʾadon* pour toute sa maison==.
-
-C'est cohérent. ==On ne devient pas « maître » en général==, on l'est de quelque chose et pour quelqu'un. Le mot ne se détache du possessif qu'au moment précis où un homme est ==installé== sur une maison entière.
+Presque toujours il porte un possessif. La forme ==nue== — *ʾadon*, sans « mon », sans « son » — ne paraît que deux fois dans *Bereshit*, et les deux fois dans la même bouche, à deux versets d'écart (*Genèse* 45:8-9) : *le-ʾadon le-khol beito*, ==*ʾadon* pour toute sa maison==. C'est cohérent. ==On ne devient pas « maître » en général==, on l'est de quelque chose et pour quelqu'un. Le mot ne se détache du possessif qu'au moment précis où un homme est ==installé== sur une maison entière.
 
 ## Trois voyelles sous le même noun
 

@@ -21,9 +21,7 @@ d'union : *ʾeradah-naʾ*, *ʾal-naʾ*.
 
 Les traductions rendent *naʾ* par « je te prie », « de grâce », ou ne le rendent
 pas du tout. Les trois sont des solutions de désespoir, et la première est
-==franchement fausse==.
-
-Elle fait de *naʾ* une formule de politesse. Or il y a dans le corpus écrit ==un
+==franchement fausse==. Elle fait de *naʾ* une formule de politesse. Or il y a dans le corpus écrit ==un
 verset qui interdit cette lecture==, et il suffit à lui seul.
 
 ### Le verset qui tranche
@@ -62,9 +60,7 @@ de *loʾ*.
 ## L'intercession, ou le mot regardé à la loupe
 
 *Bereshit* 18 est l'endroit où la particule travaille le plus, et où l'on voit
-le mieux ce qu'elle fait.
-
-[[ʾAvraham]] se tient devant **YHWH** et fait descendre le compte — cinquante,
+le mieux ce qu'elle fait. [[ʾAvraham]] se tient devant **YHWH** et fait descendre le compte — cinquante,
 quarante-cinq, quarante, trente, vingt, dix. ==À chaque marche, le mot
 revient.==
 

@@ -12,9 +12,7 @@ Le *ts* est un ==tsade== : d'un seul geste, comme dans « tsar ».
 
 ## Ce que le corpus en fait
 
-Le corpus ne le reprend pas.
-
-Comme [[ʿArqi]] et [[Sini]], il fait partie de ==l'énumération du littoral==. Ces trois noms, mis bout à bout, donnent la côte phénicienne telle que le monde antique la connaissait — ==une suite de ports, chacun nommé==.
+Le corpus ne le reprend pas. Comme [[ʿArqi]] et [[Sini]], il fait partie de ==l'énumération du littoral==. Ces trois noms, mis bout à bout, donnent la côte phénicienne telle que le monde antique la connaissait — ==une suite de ports, chacun nommé==.
 
 C'est un point qui vaut d'être relevé sur la méthode du chapitre : il ne résume pas. Là où il aurait pu dire *les Phéniciens*, ==il nomme chaque ville==.
 

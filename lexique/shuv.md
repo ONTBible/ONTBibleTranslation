@@ -4,7 +4,8 @@
 
 *SHOUV* — une seule syllabe.
 
-Le *sh* est ==le « ch » de « chat »== : dans l'ONT, c'est lui qui porte ce son, jamais le `ch`, qui est un souffle de gorge (§2.12). Le *ou* comme dans « loup ». Rien d'autre n'est difficile dans ce mot.
+Le *sh* est ==le « ch » de « chat »== : dans l'ONT, c'est lui qui porte ce son, jamais le `ḥ`, qui est un souffle de gorge (§2.12). Le *ou* comme dans « loup ». Rien d'autre n'est difficile dans ce mot.
+
 Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
 
 ## Faire demi-tour
