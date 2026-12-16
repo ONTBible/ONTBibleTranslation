@@ -792,3 +792,21 @@ dans les sept langues de l'app, sont chez iOS. Le nom court sera « Ḥanokh »
 **Pour la relire.** Les noms de dossiers gardent « (1 Hénoch) » jusqu'à
 l'étape 5, puisque ce sont des identifiants.
 
+## #215 · Donner un nom court à chaque livre
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** L'auteur veut un nom court pour tous les livres, affiché par
+défaut dans les apps, le nom complet restant au réglage « Noms complets ». Il a
+validé la table du vault au sélecteur.
+
+**Ce que ça engage.** Le pipeline lit la colonne `Court` par son en-tête
+(`config::short_names`, iOS). Alef / Bet / Gimel en dernier mot, avec la
+majuscule : c'est le mot que l'app reconnaît pour le passer en chiffre.
+
+**Pour la relire.** Les noms courts gardent la graphie des noms complets, et les
+deux passeront ensemble à la graphie réformée, à l'étape 5. Côté privé, la
+colonne existait déjà, et les Lettres ont reçu leurs noms dans l'essai.
+
