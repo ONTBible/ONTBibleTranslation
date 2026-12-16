@@ -775,3 +775,20 @@ le disait [v], et le §2.12 le dit maintenant. En chemin, le témoin a démenti
 trois phrases du vault qui faisaient de Gn 8:1 une reprise « mot pour mot » de
 Gn 1:2.
 
+## #213 · Retirer le « 1 » devant Ḥanokh, dans toutes les langues
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Décision de l'auteur : « pour Ḥanokh, peu importe la langue, je ne
+veux pas le 1 devant ». Le « 1 » distinguait le livre de 2 et 3 Hénoch, qui ne
+sont pas dans le corpus.
+
+**Ce que ça engage.** Le pont émis devient « Hénoch ». Les ponts de l'interface,
+dans les sept langues de l'app, sont chez iOS. Le nom court sera « Ḥanokh »
+(table des noms courts, chez iOS).
+
+**Pour la relire.** Les noms de dossiers gardent « (1 Hénoch) » jusqu'à
+l'étape 5, puisque ce sont des identifiants.
+
