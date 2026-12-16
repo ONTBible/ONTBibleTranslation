@@ -6,7 +6,7 @@
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
 
-## Le Shem
+## Le shem
 
 (*Beʾer-laḥai-roʾi* / בְּאֵר לַחַי רֹאִי). Un nom en trois morceaux : *beʾer*, ==le puits== ; *laḥai*, ==du Vivant== ; *roʾi*, ==qui me voit==.
 

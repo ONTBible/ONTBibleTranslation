@@ -6,7 +6,7 @@
 
 Le *ḇ* est un ==vet== : le même signe que le *b*, sans le point qui le durcit ; le trait souscrit signale ==le son *v*==. Les deux *e* sont fermés, comme dans « été ».
 
-Une garde, et elle vaut d'être posée : la finale n'est ==pas== **ʾEl**. Tant de **Shemot** du corpus finissent par ce nom — [[Mikhaʾel]], [[Rafaʾel]] — qu'on entend un théophore là où il n'y en a pas. Le *l* de **teḇel** appartient à la racine, et à rien d'autre.
+Une garde, et elle vaut d'être posée : la finale n'est ==pas== **ʾEl**. Tant de **shemot** du corpus finissent par ce nom — [[Mikhaʾel]], [[Rafaʾel]] — qu'on entend un théophore là où il n'y en a pas. Le *l* de **teḇel** appartient à la racine, et à rien d'autre.
 
 ## Ce qu'on pose sur les colonnes
 
@@ -38,7 +38,7 @@ Le **teḇel** est ==l'étendue habitée==, et on n'en fait ==rien==. C'est la t
 
 Rendre **teḇel** par « le monde » installe le *kosmos* grec : ==un tout ordonné qu'on contemple du dehors==, dont on peut faire la théorie précisément parce qu'on n'y est pas. C'est un objet de regard.
 
-Le **teḇel** n'est jamais regardé du dehors. Il est ==sous les pieds et plein de gens==. Personne, dans le corpus, ne le contemple : on y habite, on y est jugé, la **ḥokhmah** y joue.
+Le **teḇel** n'est jamais regardé du dehors. Il est ==sous les pieds et plein de gens==. Personne, dans le corpus, ne le contemple : on y habite, on y est jugé, la **Ḥokhmah** y joue.
 
 Et « l'univers » ne vaut pas mieux : c'est ==un total de choses==, quand le **teḇel** est ==un total de vivants==.
 

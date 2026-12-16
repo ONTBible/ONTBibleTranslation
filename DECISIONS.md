@@ -82,7 +82,8 @@ désigné, et cet index n'en est qu'une table.*
 | `brouillons/chuqqot/chuqqot-0-intro.md` | 162 | Décision de l'auteur du 18 septembre 2026. Quand une ḥuqqah est écrite, |
 | `brouillons/chuqqot/chuqqot-0-intro.md` | 248 | Décision de l'auteur du 18 septembre 2026. ==L'auteur ne paraît pas dans les |
 | `context/chantier-de-la-graphie.md` | 94 | Décision de l'auteur du 16 décembre 2026 : toute citation porte ses « », le |
-| `context/chantier-de-la-graphie.md` | 169 | Décision de l'auteur du 16 décembre 2026 : *« je veux que le dossier chuqqot |
+| `context/chantier-de-la-graphie.md` | 198 | Décision de l'auteur du 16 décembre 2026, au sélecteur : ==les blancs du scribe, |
+| `context/chantier-de-la-graphie.md` | 226 | Décision de l'auteur du 16 décembre 2026 : *« je veux que le dossier chuqqot |
 | `context/malakh-en-attente.md` | 103 | qu'il est. Décision de l'auteur du 12 septembre 2026. |
 | `lexique/Moreh.md` | 203 | deux fiches le déferaient. Décision de l'auteur du 17 septembre 2026. |
 | `lexique/Tseḇoyim.md` | 16 | … ; elles n'en font plus qu'une, décision de l'auteur du 16 décembre 2026. |

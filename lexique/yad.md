@@ -25,7 +25,7 @@ parle ainsi partout, y compris dans ses formulations les plus techniques.
 ## La formule du droit : depuis la main
 
 Après les eaux, quand la parole pose l'ordre du monde nouveau, elle énonce la
-clause qui protège le **Nefesh** humain. Et elle l'énonce ==trois fois avec le
+clause qui protège le **nefesh** humain. Et elle l'énonce ==trois fois avec le
 même mot== :
 
     mi-yad kol ḥayyah        depuis la main de toute bête sauvage

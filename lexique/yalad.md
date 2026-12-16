@@ -19,7 +19,7 @@ Dans *wayoled*, le *y* est ==redoublé== — la lettre porte un point qui la tie
 
 *Yalad* (יָלַד) est le verbe de ==l'enfantement==. Mettre au monde, faire sortir de soi un vivant qui n'y était pas.
 
-Écoute une liste lue à voix haute, comme on la lisait. Trente versets, et toujours la même charpente : un homme vécut tant d'années, ==et il engendra==, puis il vécut tant d'années encore, puis il mourut. Trois nombres, un **Shem**, et ce verbe qui revient comme un battement.
+Écoute une liste lue à voix haute, comme on la lisait. Trente versets, et toujours la même charpente : un homme vécut tant d'années, ==et il engendra==, puis il vécut tant d'années encore, puis il mourut. Trois nombres, un **shem**, et ce verbe qui revient comme un battement.
 
 Ce qui frappe à l'oreille, ce n'est pas la monotonie — c'est que rien d'autre ne soit retenu. Ces hommes ont labouré, bâti, aimé, souffert. Le registre n'en dit pas un mot. Il ne garde que ==ce qui a passé==, et le verbe qui l'a fait passer.
 

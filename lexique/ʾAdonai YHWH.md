@@ -52,7 +52,7 @@ Elle sera reprise : *Yehezqel* l'emploie plus de deux cents fois à lui seul, et
 
 ## Voir aussi
 
-**ʾAdonai**, le titre et ce qu'il vient du mot de tous les jours. **YHWH**, dont la fiche porte la mesure des vocalisations et des **Shemot** théophores. **YHWH ʾElohim**, l'autre composé du corpus, et le précédent dont celui-ci suit la forme.
+**ʾAdonai**, le titre et ce qu'il vient du mot de tous les jours. **YHWH**, dont la fiche porte la mesure des vocalisations et des **shemot** théophores. **YHWH ʾElohim**, l'autre composé du corpus, et le précédent dont celui-ci suit la forme.
 
 ## Source
 

@@ -4,7 +4,7 @@
 
 *ʾE-mo-RI* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*ʾEmori* / הָאֱמֹרִי) — ==les ʾEmori==, peuple majeur présent à la fois en [[Kenaʿan]] et en [[Shinʿar]]. L'un des plus étendus de la région.
 

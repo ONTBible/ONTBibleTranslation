@@ -8,13 +8,13 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
 
-## Le Shem
+## Le shem
 
 De *shalaḥ* (*shalaḥ* / שָׁלַח) — ==envoyer, lancer==. C'est le même *shalaḥ* qui donne **shaliaḥ**, l'envoyé-mandaté.
 
 ## Ce que le corpus en fait
 
-Son **Shem** est donc ==un mouvement orienté vers==, et sa place dans la lignée le confirme.
+Son **shem** est donc ==un mouvement orienté vers==, et sa place dans la lignée le confirme.
 
 Il est ==le maillon entre [[ʾArpakhshad]] et [[ʿEḇer]]== — le chaînon par lequel la ligne centrale du corpus passe pour arriver à la désignation *ʿiḇri*.
 
@@ -26,7 +26,7 @@ Et ce nom porte une logique qui traversera tout le corpus. De **YHWH** qui envoi
 
 Sa maison : [[ʾArpakhshad]] son père, [[ʿEḇer]] son fils ; plus haut [[Shem-fils-de-Noaḥ]].
 
-Ce que son **Shem** touche : **shaliaḥ**, et le **malʾakh** — tous deux définis par l'envoi, non par la nature.
+Ce que son **shem** touche : **shaliaḥ**, et le **malʾakh** — tous deux définis par l'envoi, non par la nature.
 
 ## Source
 

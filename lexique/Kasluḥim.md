@@ -8,7 +8,7 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de « lune ».
 
-## Le Shem
+## Le shem
 
 (*Kasluḥim* / כַּסְלֻחִים) — un peuple de la ==côte méditerranéenne orientale==. Sa localisation exacte est débattue, et l'ONT ne tranche pas.
 

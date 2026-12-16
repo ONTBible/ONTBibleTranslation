@@ -4,9 +4,9 @@
 
 *LOT* — une syllabe.
 
-## Le Shem
+## Le shem
 
-De *lut* (*lut* / לוּט) — ==s'envelopper, se couvrir, voiler==. Un **Shem** d'==enveloppement et d'opacité==.
+De *lut* (*lut* / לוּט) — ==s'envelopper, se couvrir, voiler==. Un **shem** d'==enveloppement et d'opacité==.
 
 Le corpus relève lui-même qu'il ==portera son sens dans le récit de [[Sedom]]== — un homme dont le nom dit ce qui se voile, et qui finira dans une grotte.
 
@@ -26,7 +26,7 @@ Il faudra que des **malʾakhim** le prennent par la main pour l'en faire sortir,
 
 Sa maison : [[Haran]] son père mort avant [[Teraḥ]], [[ʾAḇraham]] son oncle, [[Milkah]] et [[Yiskah]] ses sœurs.
 
-Ce que son **Shem** touche : [[Sedom]] où il descend, [[Tsoʿar]] où il se réfugie, et le **ḥesed** dont il dira qu'il a gardé son **Nefesh**.
+Ce que son **shem** touche : [[Sedom]] où il descend, [[Tsoʿar]] où il se réfugie, et le **ḥesed** dont il dira qu'il a gardé son **nefesh**.
 
 ## Source
 

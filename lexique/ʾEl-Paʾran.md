@@ -4,7 +4,7 @@
 
 *ʾEl Paʾ-RAN* — 2 mots, chacun accentué sur sa dernière syllabe, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*ʾEl-Paʾran* / אֵיל פָּארָן). *ʾEl* peut être ici ==le grand arbre== — comme dans *elon* — ou le nom divin. ==Paʾran== est le désert au midi.
 

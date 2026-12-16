@@ -4,11 +4,11 @@
 
 *LOUD* — une syllabe.
 
-## Le Shem
+## Le shem
 
 (*Loud* / לוּד) — les Lydiens d'Anatolie occidentale, dans la sphère sémitique.
 
-À distinguer des [[Loudim]], fils de [[Mitsrayim]] : ==deux peuples distincts portant un **Shem** proche dans deux lignées différentes==. Le corpus les range séparément.
+À distinguer des [[Loudim]], fils de [[Mitsrayim]] : ==deux peuples distincts portant un **shem** proche dans deux lignées différentes==. Le corpus les range séparément.
 
 ## Ce que le corpus en fait
 
@@ -20,7 +20,7 @@ C'est à peu près tout ce que le corpus en fait, et l'ONT ne lui fabriquera pas
 
 Sa maison : [[Shem-fils-de-Noaḥ]] son père ; ses frères [[ʿElam]], [[ʾAssur]], [[ʾArpakhshad]], [[ʾAram]].
 
-Le **Shem** voisin, dans l'autre lignée : [[Loudim]].
+Le **shem** voisin, dans l'autre lignée : [[Loudim]].
 
 ## Source
 

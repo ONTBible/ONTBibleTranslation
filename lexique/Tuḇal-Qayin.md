@@ -9,7 +9,7 @@ Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב*
 
 Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
-## Le Shem
+## Le shem
 
 Son nom porte celui de l'ancêtre : ==Qayin== y est, entier, à la fin. Sept générations plus bas, le fondateur de la lignée revient dans la bouche qu'on emploie pour appeler son descendant.
 
@@ -39,7 +39,7 @@ Le texte ne condamne pas ces choses. Il les nomme comme des commencements, avec 
 
 Sa maison : [[Tsillah]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Naʿamah]] sa sœur, et ses demi-frères [[Yaḇal]] et [[Youḇal]].
 
-Son ancêtre, dont il porte le **Shem** : [[Qayin]].
+Son ancêtre, dont il porte le **shem** : [[Qayin]].
 
 Ce que son métal touche : le *ḥamas* qui remplira la Terre, et les **gibborim** dont la force fera le poids avant le **mabbul**.
 

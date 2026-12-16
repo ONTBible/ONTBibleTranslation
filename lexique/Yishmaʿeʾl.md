@@ -8,19 +8,19 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syllabe==, comme dans « ah ! ah ! » prononcé nettement.
 
-## Le Shem
+## Le shem
 
 De *shamaʿ* (*shamaʿ* / שָׁמַע) — ==entendre== — et d'==**ʾEl**==. ==**ʾEl** entend==, ou ==**ʾEl** a entendu==.
 
-C'est un **Shem** théophore, et il est donné avant la naissance : ==l'existence même de cet enfant dira un acte de **YHWH**==.
+C'est un **shem** théophore, et il est donné avant la naissance : ==l'existence même de cet enfant dira un acte de **YHWH**==.
 
 ## Ce que le corpus en fait
 
-Le nom est prononcé par le **malʾakh**, dans le désert, à une [[Hagar]] en fuite : *tu appelleras son **Shem** ==Yishmaʿeʾl==, car **YHWH** a entendu ton affliction*.
+Le nom est prononcé par le **malʾakh**, dans le désert, à une [[Hagar]] en fuite : *tu appelleras son **shem** ==Yishmaʿeʾl==, car **YHWH** a entendu ton affliction*.
 
 Regardez ce que ça pose. Ce n'est pas la mère qui nomme, comme [[Ḥawwah]] le fit pour [[Qayin]]. C'est ==l'envoyé==, et il explique le nom par ==ce que **YHWH** a déjà fait==.
 
-Et ce qu'il a entendu, c'est ==l'affliction d'une **shifḥah** égyptienne sans droits==. Le **Shem** garde donc, pour toujours, ==le cri de celle qui n'avait personne==.
+Et ce qu'il a entendu, c'est ==l'affliction d'une **shifḥah** égyptienne sans droits==. Le **shem** garde donc, pour toujours, ==le cri de celle qui n'avait personne==.
 
 Le **malʾakh** annonce aussi ce qu'il sera : ==un onagre d'homme==, sa main contre tous et la main de tous contre lui, et il demeurera ==en face de tous ses frères==. Le corpus ne le condamne pas — il décrit une liberté rétive, et il la place en face, non à l'écart.
 

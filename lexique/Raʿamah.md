@@ -6,7 +6,7 @@
 
 Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syllabe==, comme dans « ah ! ah ! » prononcé nettement.
 
-## Le Shem
+## Le shem
 
 (*Raʿamah* / רַעְמָה) désigne des ==peuples de l'Arabie du Sud==, dans la région des routes de l'encens.
 

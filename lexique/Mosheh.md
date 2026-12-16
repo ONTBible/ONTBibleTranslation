@@ -20,7 +20,7 @@ nom est active : non pas « celui qui a été tiré », mais ==celui qui tire==.
 
 C'est la première chose à voir, et elle décide de tout le reste. On l'a nommé
 d'après ce qu'on lui a fait, et le nom dit ce ==qu'il fera== : il tirera un
-peuple hors des eaux. Il ne le sait pas encore. Personne ne le sait. Le **Shem**
+peuple hors des eaux. Il ne le sait pas encore. Personne ne le sait. Le **shem**
 est posé quatre-vingts ans avant que la chose arrive.
 
 ## Ce qu'il est dans le corpus, et ce qu'il n'est pas

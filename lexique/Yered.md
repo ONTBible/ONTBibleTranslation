@@ -4,7 +4,7 @@
 
 *Ye-RED* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 De *yarad* (*yarad* / יָרַד) — descendre. ==Un nom de mouvement vers le bas==, vers la terre.
 
@@ -12,7 +12,7 @@ Le verbe est ordinaire et il est partout dans le corpus : on *descend* en ==Mits
 
 ## Le père de celui qui monte
 
-Ce qui rend ce **Shem** frappant est ce qui vient après lui.
+Ce qui rend ce **shem** frappant est ce qui vient après lui.
 
 Il engendre [[Ḥanokh-qui-marche-avec-ʾElohim]] — l'homme que le texte refuse de faire mourir, celui dont il écrit ==il n'était plus, car **ʾElohim** l'avait pris==.
 
@@ -24,7 +24,7 @@ C'est sa manière, et la règle de l'ONT est de ne pas la remplir. On relève le
 
 Sa ligne : [[Mahalalʾel]] son père, [[Ḥanokh-qui-marche-avec-ʾElohim]] son fils, puis [[Metoushelaḥ]] et [[Noaḥ]].
 
-Ce que son **Shem** touche : le **Sheʾol**, où l'on descend — et dont son fils est dispensé.
+Ce que son **shem** touche : le **Sheʾol**, où l'on descend — et dont son fils est dispensé.
 
 ## Source
 

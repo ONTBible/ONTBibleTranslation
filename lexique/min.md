@@ -80,7 +80,7 @@ filles de l'**ʾAdam**, et de ce croisement paraît quelque chose.
 ==Le corpus n'emploie pas le mot *min* dans ce passage==, et c'est justement ce
 qu'il faut remarquer. Ce qui en sort n'est ==pas nommé « selon son espèce »==,
 parce qu'il n'y a aucune espèce à laquelle le rapporter. Le texte doit forger
-d'autres noms — **Nefilim**, **gibborim** —, des noms d'êtres ==que rien ne
+d'autres noms — **nefilim**, **gibborim** —, des noms d'êtres ==que rien ne
 range==.
 
 C'est le seul commentaire que le texte autorise, et la fiche s'y tient : ==là où

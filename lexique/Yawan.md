@@ -6,7 +6,7 @@
 
 La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » de « bon » ni le « an » de « banc ».
 
-## Le Shem
+## Le shem
 
 (*Yawan* / יָוָן) est le nom hébreu de ==la Grèce== — plus exactement des Ioniens, les Grecs d'Asie Mineure que le Proche-Orient rencontrait le premier. Le mot et *Iônia* sont le même nom.
 
@@ -14,7 +14,7 @@ Il est fils de [[Yafet]], dans la table des nations.
 
 ## Ce que ce nom fait dans l'ONT
 
-Il faut le dire franchement, parce que ce **Shem** touche ==la raison d'être du projet==.
+Il faut le dire franchement, parce que ce **shem** touche ==la raison d'être du projet==.
 
 [[Noaḥ]] formule sur [[Yafet]] une dotation qui joue de son nom : ==qu'**ʾElohim** l'élargisse==, *yaft*. Le texte dote — et le corpus relève ce que l'histoire en a fait.
 
@@ -32,7 +32,7 @@ Et le corpus tient les deux faits ensemble sans les concilier : ==la dotation é
 
 Sa maison : [[Yafet]] son père, [[Noaḥ]] son grand-père.
 
-Ce que son **Shem** touche : la dotation de [[Yafet]], les tentes de [[Shem-fils-de-Noaḥ]], et le critère d'exclusion du §1.
+Ce que son **shem** touche : la dotation de [[Yafet]], les tentes de [[Shem-fils-de-Noaḥ]], et le critère d'exclusion du §1.
 
 ## Source
 

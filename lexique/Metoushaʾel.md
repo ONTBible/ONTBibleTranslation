@@ -6,11 +6,11 @@
 
 Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
 
-## Le Shem
+## Le shem
 
 Second nom de la lignée à porter ==**ʾEl**==, juste après [[Meḥouyaʾel]]. Le nom s'écrit (*Metoushaʾël* / מְתוּשָׁאֵל) et se décompose en *methu* — l'homme, au sens ancien qu'on ne retrouve plus que dans les noms composés — et *shaël*, ==demandé==.
 
-==L'homme demandé d'El==, ou l'homme d'El. Un **Shem** qui dit qu'on l'a réclamé, ou qu'on le tient de quelqu'un — dans les deux cas, ==que son existence vient d'ailleurs que de ses parents==.
+==L'homme demandé d'El==, ou l'homme d'El. Un **shem** qui dit qu'on l'a réclamé, ou qu'on le tient de quelqu'un — dans les deux cas, ==que son existence vient d'ailleurs que de ses parents==.
 
 La racine *shaal*, demander, est la même que celle du nom que l'auteur de l'ONT porte en interne : celui qui interroge jusqu'à ce que le réel rende ce qu'il cache.
 
@@ -26,7 +26,7 @@ Le corpus ne commente pas cette extinction. Il la laisse se voir dans la suite d
 
 Sa ligne : [[Meḥouyaʾel]] son père, [[Lamekh-fils-de-Metoushael]] son fils, et avant eux [[ʿIrad]], [[Ḥanokh-fils-de-Qayin]], [[Qayin]].
 
-Le **Shem** voisin qu'il ne faut pas confondre : [[Metoushelaḥ]], de l'autre lignée — celui qui vivra le plus longtemps de tous.
+Le **shem** voisin qu'il ne faut pas confondre : [[Metoushelaḥ]], de l'autre lignée — celui qui vivra le plus longtemps de tous.
 
 ## Source
 

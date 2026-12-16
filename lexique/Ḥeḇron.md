@@ -11,7 +11,7 @@ Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב*
 
 Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
-## Le Shem
+## Le shem
 
 De *ḥaḇer* (*ḥaḇer* / חָבֵר) — ==s'associer, se lier==. ==Le lieu de l'alliance==, littéralement le lieu où l'on se joint.
 

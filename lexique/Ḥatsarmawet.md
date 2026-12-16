@@ -8,11 +8,11 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 Le *ts* est un ==tsade== : d'un seul geste, comme dans « tsar ».
 
-## Le Shem
+## Le shem
 
 (*Ḥatsarmawet* / חֲצַרְמָוֶת). Littéralement ==la cour de la mort== — *hatser*, l'enclos ou la cour, et *mavet*, la mort.
 
-Le **Shem** est ==saisissant==, et le corpus ne l'explique pas.
+Le **shem** est ==saisissant==, et le corpus ne l'explique pas.
 
 ## Ce que le corpus en fait
 

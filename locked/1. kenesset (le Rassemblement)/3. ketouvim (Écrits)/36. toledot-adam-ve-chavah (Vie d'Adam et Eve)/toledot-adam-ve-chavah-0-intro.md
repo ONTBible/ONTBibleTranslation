@@ -5,7 +5,7 @@
 
 ---
 
-Titre & **Shem** — *Toledot Adam ve-Ḥawwah* (תּוֹלְדוֹת אָדָם וְחַוָּה) : « les engendrements / le récit d'Adam et de [[Ḥawwah]] ».
+Titre & **shem** — *Toledot Adam ve-Ḥawwah* (תּוֹלְדוֹת אָדָם וְחַוָּה) : « les engendrements / le récit d'Adam et de [[Ḥawwah]] ».
 *Régime d'auteur* — Restitution (aucun auteur nommé ; *voir plus bas*).
 *Thème* — Qu'est devenue l'humanité après la rupture avec la présence ?
 *Date d'émergence* — dès le Jardin d'Eden, à la rupture (la réalité).

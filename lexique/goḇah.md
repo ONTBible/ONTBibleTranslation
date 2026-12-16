@@ -15,7 +15,7 @@ Dis « bateau », puis garde la même position de lèvres sans les fermer : c'es
 
 ## Un nombre qu'on écrit
 
-Un homme sort du camp adverse pour défier une armée. Avant de rapporter un seul de ses mots, le texte donne sa fiche : d'où il vient, son **Shem**, puis ceci — *sa hauteur : six coudées et un empan* (*goḇho shesh ʾammot wa-zaret* / גָּבְהוֹ שֵׁשׁ אַמּוֹת וָזָרֶת), *1 Samuel* 17:4.
+Un homme sort du camp adverse pour défier une armée. Avant de rapporter un seul de ses mots, le texte donne sa fiche : d'où il vient, son **shem**, puis ceci — *sa hauteur : six coudées et un empan* (*goḇho shesh ʾammot wa-zaret* / גָּבְהוֹ שֵׁשׁ אַמּוֹת וָזָרֶת), *1 Samuel* 17:4.
 
 C'est le mot. Il ne qualifie pas l'homme : ==il donne un chiffre==, comme on relève une mesure sur un chantier. Et c'est bien ainsi que le corpus s'en sert le plus souvent. Le portique du Bayit : sa *goḇah*, cent vingt. Les tables où l'on dépose les **kelim** de l'**ʿolah** : leur *goḇah*, une coudée. Les **shamayim** eux-mêmes s'appellent *les hauteurs des shamayim* (*goḇhei shamayim* / גָּבְהֵי שָׁמַיִם), *Iyov* 11:8 — et le verset demande ce qu'on pourrait bien y faire.
 
@@ -27,9 +27,9 @@ Alors comment ce mot de géomètre devient-il, dans la bouche des **neḇiʾim**
 
 L'hébreu place volontiers deux noms l'un contre l'autre pour dire *la hauteur de* quelque chose. Tant que ce quelque chose est un cèdre, rien ne bouge : *sa hauteur était comme la hauteur des cèdres* (*ke-goḇah ʾarazim goḇho* / כְּגֹבַהּ אֲרָזִים גָּבְהוֹ), *Amos* 2:9, d'un peuple qu'on décrit avant de le défaire.
 
-Mais mets-y une **Ruaḥ**, et l'énoncé change de nature : *avant la brisure, l'exaltation ; avant la chute, la hauteur de **Ruaḥ*** (*goḇah ruaḥ* / גֹּבַהּ רוּחַ), *Proverbes* 16:18. Mets-y un **leḇ**, mets-y le nez — l'hébreu dit la *goḇah* du nez pour la colère qui enfle. ==Le mot n'a rien apporté de son côté. Il a mesuré ce qu'on lui a donné à mesurer.==
+Mais mets-y une **ruaḥ**, et l'énoncé change de nature : *avant la brisure, l'exaltation ; avant la chute, la hauteur de **ruaḥ*** (*goḇah ruaḥ* / גֹּבַהּ רוּחַ), *Proverbes* 16:18. Mets-y un **leḇ**, mets-y le nez — l'hébreu dit la *goḇah* du nez pour la colère qui enfle. ==Le mot n'a rien apporté de son côté. Il a mesuré ce qu'on lui a donné à mesurer.==
 
-Le compte le confirme. Sur ==17 emplois==, ==trois seulement== ont un **leḇ** dans le verset, et un quatrième une **Ruaḥ**. Les treize autres sont des cèdres, des murs, des coudées et le ciel.
+Le compte le confirme. Sur ==17 emplois==, ==trois seulement== ont un **leḇ** dans le verset, et un quatrième une **ruaḥ**. Les treize autres sont des cèdres, des murs, des coudées et le ciel.
 
 ## Le verset le plus étrange du mot
 
@@ -51,7 +51,7 @@ La **qomah** vient de **qum**, se lever : c'est ==ce qu'atteint ce qui s'est dre
 
 ## Ce sur quoi cette fiche repose
 
-Les 17 emplois du lemme dans le témoin, relevés par programme, avec le décompte des versets portant un **leḇ**, un *leḇaḇ* ou une **Ruaḥ** : ==quatre sur dix-sept==. La répartition par livre — six occurrences dans *Yehezqel*, et ==aucune dans la Torah==, comme pour le verbe **gaḇah**.
+Les 17 emplois du lemme dans le témoin, relevés par programme, avec le décompte des versets portant un **leḇ**, un *leḇaḇ* ou une **ruaḥ** : ==quatre sur dix-sept==. La répartition par livre — six occurrences dans *Yehezqel*, et ==aucune dans la Torah==, comme pour le verbe **gaḇah**.
 
 ## Formes
 

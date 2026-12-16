@@ -8,7 +8,7 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de « lune ».
 
-## Le Shem
+## Le shem
 
 (*Shur* / שׁוּר) — d'une racine qui dit ==le mur==, la muraille : peut-être la ligne de fortifications qui fermait la frontière orientale de [[Mitsrayim]].
 

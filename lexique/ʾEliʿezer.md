@@ -4,7 +4,7 @@
 
 *ʾE-li-ʿe-ZER* — quatre syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 De *ʾEl* et d'*ezer* (*ʿezer* / עֵזֶר) — l'aide, le secours. ==Mon **ʾEl** est mon secours==.
 
@@ -18,7 +18,7 @@ Et c'est lui qu'[[ʾAḇraham]] nomme dans sa plainte. **YHWH** vient de lui dir
 
 La situation est celle du droit familial de l'époque : sans fils, ==l'intendant hérite==. [[ʾAḇraham]] ne se plaint pas d'être seul, il constate ==que la promesse n'a pas de porteur==.
 
-Et son **Shem** rend la scène plus dure encore : celui qui devrait hériter s'appelle ==mon **ʾEl** est mon secours==. Le corpus ne le souligne pas. ==Il porte le bon nom, et il n'est pas le fils.==
+Et son **shem** rend la scène plus dure encore : celui qui devrait hériter s'appelle ==mon **ʾEl** est mon secours==. Le corpus ne le souligne pas. ==Il porte le bon nom, et il n'est pas le fils.==
 
 ## Voir aussi
 

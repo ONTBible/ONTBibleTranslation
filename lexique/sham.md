@@ -25,7 +25,7 @@ Elle existe pour deux autres raisons, et toutes deux sont mécaniques.
 Regardez ces deux mots :
 
     שָׁם      là           huit cent trente-quatre fois
-    שֵׁם      le Shem      huit cent soixante-quatre fois
+    שֵׁם      le shem      huit cent soixante-quatre fois
 
 ==Ce sont les mêmes consonnes.== Trois lettres, shin-mem, et seule la voyelle les
 sépare — un *a* d'un côté, un *é* de l'autre. Ôtez les points, comme le faisait

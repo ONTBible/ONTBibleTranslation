@@ -9,7 +9,7 @@ Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב*
 
 Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
-## Le Shem
+## Le shem
 
 (*ʾAḇraham* / אַבְרָהָם) — le nom d'[[ʾAḇram]] avec, inscrit dedans, *hamon* (הֲמוֹן) : ==la multitude==. Père d'une multitude de **goyim**.
 
@@ -17,15 +17,15 @@ Dis « bateau », puis garde la même position de lèvres sans les fermer : c'es
 
 Et il est donné à un homme de quatre-vingt-dix-neuf ans ==qui n'a qu'un fils, d'une **shifḥah**==. On l'appellera « père d'une multitude » pendant les années où il n'a personne. Chaque fois que quelqu'un le nomme, ==le nom dit ce qui n'est pas encore là==.
 
-C'est le régime des **Shemot** dans ce corpus : un nom n'enregistre pas un état, il ==assigne une place== dans un ordre — et l'ordre tient même quand le visible le contredit.
+C'est le régime des **shemot** dans ce corpus : un nom n'enregistre pas un état, il ==assigne une place== dans un ordre — et l'ordre tient même quand le visible le contredit.
 
 Le même geste est fait au même moment sur sa **ʾishshah** : [[Sarai]] devient [[Sarah]].
 
 ## Le signe entré dans la chair
 
-Avec le nom vient la **milah**. Le signe de la **berith** n'est pas gravé sur une stèle ni consigné dans un contrat : ==il est incisé dans le corps==, et à l'endroit par lequel une descendance passe.
+Avec le nom vient la **milah**. Le signe de la **Berith** n'est pas gravé sur une stèle ni consigné dans un contrat : ==il est incisé dans le corps==, et à l'endroit par lequel une descendance passe.
 
-Tenez-vous là un instant. Ce qui est promis est une lignée ; le signe est posé ==sur l'organe même de la lignée==. Il ne se montre pas, il ne se retire pas, et il voyage avec celui qui le porte. Tous les hommes de sa maison le reçoivent le jour même, ==les esclaves compris==, achetés d'un étranger : la **berith** ne suit pas le sang, elle suit la maison.
+Tenez-vous là un instant. Ce qui est promis est une lignée ; le signe est posé ==sur l'organe même de la lignée==. Il ne se montre pas, il ne se retire pas, et il voyage avec celui qui le porte. Tous les hommes de sa maison le reçoivent le jour même, ==les esclaves compris==, achetés d'un étranger : la **Berith** ne suit pas le sang, elle suit la maison.
 
 ## Celui qui discute le mishpat
 
@@ -47,7 +47,7 @@ Il n'est pas ==un juste== au sens moral. La **tsedaqah** qui lui est comptée es
 
 ## Ce sur quoi cette fiche repose
 
-*Bereshit* 17 à 25. Avant le changement de **Shem**, voir [[ʾAḇram]].
+*Bereshit* 17 à 25. Avant le changement de **shem**, voir [[ʾAḇram]].
 
 Ce qui reste à venir : son cycle n'est pas entièrement écrit, et les *Igerot* de Shaul le relisent de bout en bout — cette fiche sera reprise quand elles le seront.
 
@@ -59,7 +59,7 @@ Sa maison : [[Sarah]] sa **ʾishshah**, [[Hagar]] la **shifḥah**, ==Ishmaʿel=
 
 Sa ligne : il descend de [[Shem-fils-de-Noaḥ]] par ==ʿEḇer==, dont le nom donne *ʿiḇri*.
 
-Ce que son **Shem** touche : la **berith**, la **milah**, **ʾEl Shaddai**, le **mishpat** qu'il discute, l'**ʾemunah** et la **tsedaqah** qui lui sont comptées.
+Ce que son **shem** touche : la **Berith**, la **milah**, **ʾEl Shaddai**, le **mishpat** qu'il discute, l'**ʾemunah** et la **tsedaqah** qui lui sont comptées.
 
 ## Source
 

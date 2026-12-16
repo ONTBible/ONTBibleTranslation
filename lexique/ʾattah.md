@@ -32,11 +32,11 @@ chose==. Il reste à voir quoi.
 Premier office. Le pronom ==détache quelqu'un== de ce qui l'entoure et lui met
 la chose sur les épaules.
 
-*Bereshit* 17. **ʾElohim** vient de parler longuement de la **berith** — la
+*Bereshit* 17. **ʾElohim** vient de parler longuement de la **Berith** — la
 sienne, qu'il fait tenir debout, à lui de bout en bout. Puis la phrase se
 retourne :
 
-> *we-ʾattah ʾet beriti tishmor* — ==et toi==, tu garderas ma **berith**.
+> *we-ʾattah ʾet beriti tishmor* — ==et toi==, tu garderas ma **Berith**.
 
 Le verbe seul aurait suffi. Le pronom fait basculer le poids : après quatre
 versets où **ʾElohim** est le sujet de tout, ==l'homme est nommé==.

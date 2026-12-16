@@ -13,16 +13,16 @@ Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב*
 
 Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
-## Le Shem, et le blanc qu'il nomme
+## Le shem, et le blanc qu'il nomme
 
 (*Leḇanon* / לְבָנוֹן) — ==le Liban==. Bâti sur *laḇan* (*laḇan* / לָבָן), ==le blanc==. Le nom ne décrit ni une forme ni une hauteur : il décrit ==une couleur aperçue de loin==.
 
-Deux blancs se disputent ce **Shem** :
+Deux blancs se disputent ce **shem** :
 
 - ==la neige==, qui tient sur les crêtes quand la plaine brûle. C'est le seul blanc du paysage en plein été, et on le voit d'en bas ;
 - ==la pierre==, un calcaire pâle que le soleil rend éclatant.
 
-Le corpus n'explique nulle part ce **Shem**, et rien ne permet de choisir entre les deux : l'ONT ne tranche donc pas (§4.11). Ce qui est sûr est ce que les deux lectures ont en commun : ==cette montagne est nommée par ce qu'on en aperçoit depuis ailleurs==. Personne ne l'a appelée d'après ce qu'on y trouve en y montant.
+Le corpus n'explique nulle part ce **shem**, et rien ne permet de choisir entre les deux : l'ONT ne tranche donc pas (§4.11). Ce qui est sûr est ce que les deux lectures ont en commun : ==cette montagne est nommée par ce qu'on en aperçoit depuis ailleurs==. Personne ne l'a appelée d'après ce qu'on y trouve en y montant.
 
 ## Le bois qu'il faut faire venir de loin
 
@@ -36,7 +36,7 @@ Alors une poutre de cèdre dans une maison n'est pas un matériau, c'est ==un r�
 
 ## Ce que le corpus fait de sa hauteur
 
-Le **Shem** entre dans le corpus ==comme une image, non comme un lieu==.
+Le **shem** entre dans le corpus ==comme une image, non comme un lieu==.
 
 Dans tout le Levant, l'arbre haut est la figure reçue d'un règne qui dure, et le cèdre du Leḇanon en est le plus haut exemplaire disponible. *Yehezqel* 31 prendra l'image à son compte : il déploiera [[ʾAssur]] en cèdre du Leḇanon, plus haut que tous les arbres du jardin, ses branches abritant les bêtes et les oiseaux — ==puis il le montrera abattu==.
 

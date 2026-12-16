@@ -13,7 +13,7 @@ Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il 
 
 ==Le *W* n'est pas un *v*==, et ce n'est pas un détail. La troisième lettre est un ==waw== : le *w* de l'anglais *water*, les lèvres arrondies. L'hébreu moderne le prononce *v*, et c'est ce *v* tardif qui a donné « Yahvé » — ==une lettre remplacée par une autre==, vingt-cinq siècles après coup.
 
-==Mais le waw fait ici quelque chose de plus== : dans les **Shemot** qui portent le Nom, il ne sonne pas comme une consonne du tout. Il porte ==une voyelle==.
+==Mais le waw fait ici quelque chose de plus== : dans les **shemot** qui portent le Nom, il ne sonne pas comme une consonne du tout. Il porte ==une voyelle==.
 
     173 fois   ו + shuruq   →  ou    ʾAvihuʾ · viYhudah
      84 fois   ו + holam    →  o     viYhoshafat · viYhoshuaʿ
@@ -47,7 +47,7 @@ On peut le prendre sur le fait, et c'est le corpus lui-même qui s'en charge. Qu
 
 ==Un nom ne change pas de voyelles à cause de son voisin.== Une consigne de lecture, si. La démonstration n'est pas dans un traité : elle est dans le texte, et il suffit de compter.
 
-Reste alors ce que le Nom a laissé ==là où personne n'a songé à le couvrir== : dans les **Shemot**. Un père qui appelle son fils *Yirmeyahu* ne récite pas le Nom — il en emploie un morceau, et ce morceau a traversé les siècles à découvert, dans la bouche de tout le monde.
+Reste alors ce que le Nom a laissé ==là où personne n'a songé à le couvrir== : dans les **shemot**. Un père qui appelle son fils *Yirmeyahu* ne récite pas le Nom — il en emploie un morceau, et ce morceau a traversé les siècles à découvert, dans la bouche de tout le monde.
 
     en tête    Yeho-   7252 emplois    Yehoshuaʿ · Yehonatan · Yehoshafat
                Yo-      524            Yonatan · Yosef

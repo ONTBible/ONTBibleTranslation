@@ -4,7 +4,7 @@
 
 *ʿA-zaʾ-ZEL* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 L'étymologie est ==débattue==, et l'ONT ne tranche pas.
 
@@ -16,7 +16,7 @@ Les deux lectures convergent vers ==une figure du déplacement vers le désert==
 
 Il est l'un des **ʿirin**, dans le récit de la sortie de garde.
 
-Et son **Shem** ==porte plus loin que ce récit==. Le rituel de *Vayiqra* 16 enverra un bouc ==pour ʿAzaʾzel== dans le désert, chargé de ce que le camp ne peut pas garder — et le mot y est le même.
+Et son **shem** ==porte plus loin que ce récit==. Le rituel de *Vayiqra* 16 enverra un bouc ==pour ʿAzaʾzel== dans le désert, chargé de ce que le camp ne peut pas garder — et le mot y est le même.
 
 Le corpus ne relie pas explicitement le *'ir* et le rituel. Mais ==les deux disent le même geste== : ce qui ne peut pas rester à l'intérieur est envoyé au-dehors, et le désert reçoit ce que l'ordre expulse.
 
@@ -26,7 +26,7 @@ La règle de l'ONT est de ne pas fabriquer ce lien. On relève que ==le même mo
 
 Ses compagnons : [[Shemiḥazah]] leur chef, [[Baraqel]], et les autres **ʿirin**.
 
-Où le **Shem** revient : *Vayiqra* 16, le bouc envoyé au désert.
+Où le **shem** revient : *Vayiqra* 16, le bouc envoyé au désert.
 
 ## Source
 

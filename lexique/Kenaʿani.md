@@ -6,9 +6,9 @@
 
 Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syllabe==, comme dans « ah ! ah ! » prononcé nettement.
 
-## Le Shem
+## Le shem
 
-(*Kenaʿani* / הַכְּנַעֲנִי) — ==le Kenaʿani==, l'habitant de [[Kenaʿan]] : l'ethnonyme tiré du **Shem** du pays.
+(*Kenaʿani* / הַכְּנַעֲנִי) — ==le Kenaʿani==, l'habitant de [[Kenaʿan]] : l'ethnonyme tiré du **shem** du pays.
 
 ## Ce que le corpus en fait
 

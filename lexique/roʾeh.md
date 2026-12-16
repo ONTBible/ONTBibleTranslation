@@ -76,7 +76,7 @@ Sous `7203`, le mot est ==une charge== : on se déplace pour trouver le Voyant, 
 
 ==Ce que cette Source n'atteint pas, et il faut le dire.== Cinq emplois portent le mot comme titre — *Hanani le **roʾeh***, *Shemuel le **roʾeh*** — et le témoin les range sous `7200` en les étiquetant ==noms== (`1 Divrei Hayamim` 9:22, 26:28, 29:29 ; `2 Divrei Hayamim` 16:7, 16:10). ==L'étiquette morphologique y dit l'inverse du numéro.== Ils sont inatteignables aujourd'hui et le restent : les départager demanderait une règle morphologique que le §2.5 ter interdit.
 
-Et `1 Divrei Hayamim` 2:52 porte la même graphie sous `7204` — ==Haroeh, un **Shem**==, qui relève du §2.10 et ne doit jamais ouvrir cette fiche.
+Et `1 Divrei Hayamim` 2:52 porte la même graphie sous `7204` — ==Haroeh, un **shem**==, qui relève du §2.10 et ne doit jamais ouvrir cette fiche.
 
 ## Ce sur quoi cette fiche repose
 

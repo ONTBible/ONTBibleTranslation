@@ -89,9 +89,9 @@ shalom · be-shalom · le-shalom · ha-shalom · we-shalom · shelomi
 ## Ne pas confondre
 
 ==Avshalom== (אַבְשָׁלוֹם) ==n'est pas une forme de ce mot== dans le corpus : c'est
-un **Shem**, celui du fils de David — *« mon père est **shalom** »*. Le mot y est
+un **shem**, celui du fils de David — *« mon père est **shalom** »*. Le mot y est
 bien, et il y est ==comme composant d'un nom propre==, non comme le terme. Il
-relève du §2.10 et de la couche des **Shemot**, non de cette fiche.
+relève du §2.10 et de la couche des **shemot**, non de cette fiche.
 
 *(Le piège n'est pas théorique : une conversion en masse du mot vers sa forme
 balisée l'aurait emporté. La distinction est notée ici pour que la prochaine

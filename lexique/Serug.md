@@ -6,7 +6,7 @@
 
 Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de « lune ».
 
-## Le Shem
+## Le shem
 
 (*Serug* / שְׂרוּג) — d'une racine qui dit ==l'entrelacement==, ce qui s'enroule et se tresse.
 

@@ -20,7 +20,7 @@ Le témoin le plus ancien l'appelle *Naviison*, un deuxième ==Nahon==, un trois
 
 Cette divergence dit quelque chose du livre : il ne nous parvient qu'en slavon, par six manuscrits, et ==aucun nom d'idole n'y est stable==. Ceux dont l'hébreu se laisse remonter — [[Merumath]], [[Barisat]] — le sont parce que leur sens les tient ; celui-ci n'a que sa graphie, et sa graphie flotte.
 
-## Pourquoi il n'a pas de **Shem** hébreu
+## Pourquoi il n'a pas de **shem** hébreu
 
 Aucun n'est proposé, et c'est délibéré. Le livre n'existe dans aucune langue qui soit la sienne : toute translittération y est une ==restitution raisonnée==, jamais une lecture de manuscrit. On restitue quand la chaîne donne quelque chose — et ici elle ne donne rien.
 

@@ -8,13 +8,13 @@ Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une 
 
 Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de « lune ».
 
-## Le Shem
+## Le shem
 
 (*Naftuḥim* / נַפְתֻּחִים) — peut-être ==le Delta du Nil==, la Basse [[Mitsrayim]] dans sa dimension propre : Memphis et ses environs.
 
 ## Ce que le corpus en fait
 
-Ce que ce **Shem** rend visible est ==une division interne==, et elle est instructive.
+Ce que ce **shem** rend visible est ==une division interne==, et elle est instructive.
 
 [[Mitsrayim]] est un duel — ==les deux pays==, Haute et Basse vallée réunies sous une couronne. Et la table des nations ==peuple ce duel== : elle range sous lui des fils qui correspondent à ses régions.
 

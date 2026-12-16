@@ -8,11 +8,11 @@ Le *ts* est un ==tsade== : d'un seul geste, comme dans « tsar ».
 
 Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
-## Le Shem
+## Le shem
 
 (*Malki-tsedeq* / מַלְכִּי-צֶדֶק). Un nom composé et transparent : *malki* — ==mon roi== ou ==roi de== — et *tsedeq*, ==l'ordre juste==. ==Roi de justice==, ou ==mon roi est **tsedeq**==.
 
-Il est roi de ==Shalem==, dont le **Shem** dit ==la plénitude, l'entier== — et qui deviendra Yeroushalayim.
+Il est roi de ==Shalem==, dont le **shem** dit ==la plénitude, l'entier== — et qui deviendra Yeroushalayim.
 
 ## Ce que le corpus en fait
 

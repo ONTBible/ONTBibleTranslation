@@ -62,8 +62,8 @@ L'hébreu le ==pose de chaque côté==, comme on planterait deux piquets. Et qua
 il y a trois parties, il le pose trois fois. Voyez *Bereshit* 8, le signe de
 l'arc :
 
-> Voici le signe de la **berith** que je donne *beini* — et *u-ḇeineikhem* — et
-> *u-ḇein* tout **Nefesh** vivant qui est avec vous.
+> Voici le signe de la **Berith** que je donne *beini* — et *u-ḇeineikhem* — et
+> *u-ḇein* tout **nefesh** vivant qui est avec vous.
 
 ==Trois *bein* dans un verset.== Chaque partie reçoit le sien. Ce n'est pas une
 lourdeur de style : c'est la façon dont la langue ==distribue l'espace== entre
@@ -93,7 +93,7 @@ frontière.
 
 Puis le mot change de camp, et c'est le retournement à voir.
 
-Après le **mabbul**, la **berith** est posée *beini u-ḇeineikhem* — entre moi
+Après le **mabbul**, la **Berith** est posée *beini u-ḇeineikhem* — entre moi
 et entre vous. Avec [[ʾAḇraham]], la formule scande tout *Bereshit* 17 :
 *beini u-ḇeinekha*, et la **milah** y est donnée comme ==signe de la
 **berith** *beini u-ḇeineikhem*==. ==Dix occurrences dans cette seule
@@ -104,7 +104,7 @@ Le mot qui ==séparait== la Lumière des Ténèbres est celui qui ==lie== **YHWH
 
 Il n'y a là aucune contradiction, et c'est tout l'intérêt. ==Un entre-deux
 n'écarte pas et ne joint pas : il fait les deux à la fois==, parce qu'il faut
-être deux pour qu'il y ait un entre. La **berith** ne fond pas **YHWH** et
+être deux pour qu'il y ait un entre. La **Berith** ne fond pas **YHWH** et
 [[ʾAḇraham]] l'un dans l'autre ; elle ==ouvre entre eux un lieu== et y installe
 un signe. C'est exactement le geste de *Bereshit* 1, retourné vers la relation.
 
@@ -116,7 +116,7 @@ Les bêtes sont fendues, les moitiés disposées face à face, et le jour tombe.
 Une fournaise fumante et une torche de feu passent — *bein ha-gezarim
 haʾeleh*, ==entre ces morceaux==.
 
-Personne d'autre ne passe. [[ʾAḇram]] dort. La **berith** est unilatérale, et le
+Personne d'autre ne passe. [[ʾAḇram]] dort. La **Berith** est unilatérale, et le
 §2.5 le dit : elle ne se conclut pas, elle ==se fait tenir debout==.
 
 Regardez où cela se joue. ==Le lieu de l'acte est l'entre-deux lui-même.== Ce
@@ -154,7 +154,7 @@ rend.
 
 Les cinquante occurrences du corpus écrit, relevées au témoin et comptées par
 unité : neuf dans *Bereshit* 1, quatre dans *Bereshit* 3, ==douze dans
-*Bereshit* 8== pour la **berith** noachide, deux dans *Bereshit* 10 pour Resen,
+*Bereshit* 8== pour la **Berith** noachide, deux dans *Bereshit* 10 pour Resen,
 huit dans *Bereshit* 13 pour la querelle et son apaisement, une dans
 *Bereshit* 15 pour les morceaux, quatre dans *Bereshit* 16 pour le jugement
 demandé, et ==dix dans *Bereshit* 17==.

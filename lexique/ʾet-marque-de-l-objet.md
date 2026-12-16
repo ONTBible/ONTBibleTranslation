@@ -30,7 +30,7 @@ Alors le scribe plante ==ʾet== devant celui qui subit. Le panneau ne dit rien d
 
 ## Il ne se plante que devant ce qu'on peut montrer du doigt
 
-Relève ce qui suit la particule, sur tout le corpus : ==quatre-vingt-dix-sept fois sur cent==, le mot qui vient derrière porte l'article, ou est un **Shem**, ou est accroché à un autre nom, ou porte un possessif. Autrement dit : ==une chose déterminée==, une chose qu'on pourrait désigner.
+Relève ce qui suit la particule, sur tout le corpus : ==quatre-vingt-dix-sept fois sur cent==, le mot qui vient derrière porte l'article, ou est un **shem**, ou est accroché à un autre nom, ou porte un possessif. Autrement dit : ==une chose déterminée==, une chose qu'on pourrait désigner.
 
 Ce n'est pas une règle de politesse grammaticale, c'est une information sur la phrase. En *Bereshit* 1:1, le verbe n'atteint pas « des cieux » parmi d'autres possibles — il atteint ==ceux-là==. La particule le dit, et le français ne peut le dire qu'en changeant d'article.
 

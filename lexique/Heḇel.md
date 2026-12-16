@@ -9,7 +9,7 @@ Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב*
 
 Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
-## Le Shem
+## Le shem
 
 Prononcez-le : une expiration, presque rien. *Heḇel* (*Heḇel* / הֶבֶל) — c'est le mot de la buée sur une vitre froide, du souffle qu'on voit dans l'air d'hiver et qui n'est déjà plus là.
 
@@ -29,7 +29,7 @@ C'est un silence délibéré, et la règle de l'ONT est de ne pas le combler. On
 
 Puis il est tué, et le récit fait une chose que rien ne préparait.
 
-Son sang ==crie== depuis l'*ʾadamah* (*ʾadamah* / אֲדָמָה). Le sol qui l'a bu devient témoin, et le cri monte. Celui dont le **Shem** dit ce qui ne se retient pas est le seul de ce chapitre dont la voix ne s'éteint pas.
+Son sang ==crie== depuis l'*ʾadamah* (*ʾadamah* / אֲדָמָה). Le sol qui l'a bu devient témoin, et le cri monte. Celui dont le **shem** dit ce qui ne se retient pas est le seul de ce chapitre dont la voix ne s'éteint pas.
 
 Le corpus s'en souviendra longtemps. *Toledot Adam ve-Ḥawwah* reprend la scène — le sang versé hors de sa place, le sol concret devenu témoin — et en tire que le **ḥataʾ** entré au Jardin ==atteignit les fils==. La rupture ne reste pas où elle a commencé.
 
@@ -37,7 +37,7 @@ Le corpus s'en souviendra longtemps. *Toledot Adam ve-Ḥawwah* reprend la scèn
 
 Sa maison : [[Ḥawwah]] qui l'enfante, [[Qayin]] son frère, [[Shet]] qui lui est ==posé à sa place==.
 
-Ce que son **Shem** touche : la *minḥah* qu'il apporte, la **ḥattaʾt** tapie à la porte de son frère, et le **ḥataʾ** dont *Toledot* dit qu'il atteignit les fils.
+Ce que son **shem** touche : la *minḥah* qu'il apporte, la **ḥattaʾt** tapie à la porte de son frère, et le **ḥataʾ** dont *Toledot* dit qu'il atteignit les fils.
 
 ## Source
 

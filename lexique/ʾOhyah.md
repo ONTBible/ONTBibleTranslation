@@ -6,7 +6,7 @@
 
 Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-support, qui porte la voyelle sans ajouter de son. On dit *Oh-YA*. ==Ne pas l'aspirer== — et ne pas le confondre avec le he initial de *hineni*, qui s'entend, lui.
 
-## Le Shem
+## Le shem
 
 (*ʾOhyah* / אוהיה) — l'étymologie est incertaine : ==la racine hébraïque n'est pas identifiable avec certitude== dans les fragments.
 

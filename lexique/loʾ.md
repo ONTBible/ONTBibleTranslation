@@ -40,7 +40,7 @@ on énonce un régime du monde.
 lui : *ʾal tabbit ʾaḥarekha*. « Ne regarde pas derrière toi. » Cela se dit
 ==en courant==, à un homme, à cette minute.
 
-*ʾal* encore, le premier mot du **daḇar** qui ouvre la **berith** des
+*ʾal* encore, le premier mot du **Daḇar** qui ouvre la **Berith** des
 morceaux : *ʾal tiraʾ* [[ʾAḇram]] — « ne crains pas ». Ce n'est pas un
 constat sur la peur : c'est une demande adressée à un homme effrayé.
 
@@ -114,7 +114,7 @@ la nomination des vivants :
 
 > **YHWH** **ʾElohim** les amena vers l'**ʾAdam** pour voir
 > comment il les nommerait — *mah-yiqraʾ-lo* —, et tout ce qu'il nommerait,
-> *nefesh ḥayyah*, ==c'est là son **Shem**==.
+> *nefesh ḥayyah*, ==c'est là son **shem**==.
 
 Le `lo` de ce verset est le second, sans demi-anneau : « comment il le
 nommerait ». Aucune négation là-dedans.

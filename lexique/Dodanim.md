@@ -4,7 +4,7 @@
 
 *Do-da-NIM* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*Dodanim* / דֹּדָנִים) — peut-être ==les Dardaniens==, peut-être ==les Rhodiens== : des peuples insulaires de la mer Égée. L'ONT ne tranche pas ce que le corpus laisse ouvert.
 
@@ -12,7 +12,7 @@
 
 Ce qui vaut d'être relevé est un ==écho==, et il faut le lire sans en faire trop.
 
-Le **Shem** résonne avec [[Dedan]], fils de [[Raʿamah]] dans la lignée de [[Ḥam]]. ==Deux peuples distincts, deux lignées différentes, des noms voisins.==
+Le **shem** résonne avec [[Dedan]], fils de [[Raʿamah]] dans la lignée de [[Ḥam]]. ==Deux peuples distincts, deux lignées différentes, des noms voisins.==
 
 Le corpus ne dit pas qu'ils sont parents. Il les range chacun à sa place, et laisse la ressemblance se voir. Ce que ça signale, c'est ==la complexité des contacts autour de la Méditerranée== : les peuples se croisent, empruntent, se nomment les uns les autres, et la carte garde la trace de ces échanges sans les expliquer.
 

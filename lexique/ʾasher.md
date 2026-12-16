@@ -68,7 +68,7 @@ traducteur.
 
 Le même mot fait deux autres offices, avec la même graphie.
 
-==Il introduit un contenu.== *Bereshit* 6, à propos des **Nefilim** :
+==Il introduit un contenu.== *Bereshit* 6, à propos des **nefilim** :
 *ʾasher yavoʾu benei ha-**ʾElohim** ʾel benot ha-ʾadam* — « quand / que les fils
 d'**ʾElohim** venaient vers les filles de l'humain ». Ici *ʾasher* ne relie pas
 à un nom : il ouvre une proposition entière.

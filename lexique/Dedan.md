@@ -6,7 +6,7 @@
 
 La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » de « bon » ni le « an » de « banc ».
 
-## Le Shem
+## Le shem
 
 (*Dedan* / דְּדָן) est une ==tribu d'Arabie centrale==, et un ==nœud du commerce caravanier== antique — l'un des points où les routes du désert se croisent.
 
@@ -20,7 +20,7 @@ Puis *Jérémie* 49:8, dans un oracle contre Edom, dit aux habitants de ==Dedan=
 
 Un peuple de caravanes est donc aussi ==un peuple qui sait disparaître==. C'est sa force et sa parade.
 
-Le **Shem** résonne enfin avec [[Dodanim]], dans la lignée de [[Yafet]] — ==deux noms voisins dans deux maisons différentes==, et le corpus ne les relie pas.
+Le **shem** résonne enfin avec [[Dodanim]], dans la lignée de [[Yafet]] — ==deux noms voisins dans deux maisons différentes==, et le corpus ne les relie pas.
 
 ## Voir aussi
 

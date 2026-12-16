@@ -4,7 +4,7 @@
 
 *Kaf-to-RIM* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*Kaftorim* / כַּפְתֹּרִים) — ==Kaftor==, la Crète, ou plus largement les peuples de la mer Égée.
 

@@ -56,13 +56,13 @@ Le mot de celui qui prévaut, et le mot de la courbure sous laquelle on ploie, d
 
 Attention à un mot qui s'écrit exactement pareil et qui n'est pas celui-ci.
 
-Au bord d'une mer méridionale, en territoire d'Edom, il y a un port d'où partent les flottes : *ʿEtsyon Geḇer* (*be-ʿEtsyon Gaḇer* / בְּעֶצְיוֹן גָּבֶר), *Nombres* 33:35. Le second élément de ce **Shem** a ==les mêmes lettres et les mêmes voyelles== que le mot de cette fiche, et ce n'est pas lui : le témoin lui donne un autre numéro et le marque comme nom propre. Il paraît sept fois, dont ==deux dans la Torah==, aux étapes du désert et sur la route qui longe Edom.
+Au bord d'une mer méridionale, en territoire d'Edom, il y a un port d'où partent les flottes : *ʿEtsyon Geḇer* (*be-ʿEtsyon Gaḇer* / בְּעֶצְיוֹן גָּבֶר), *Nombres* 33:35. Le second élément de ce **shem** a ==les mêmes lettres et les mêmes voyelles== que le mot de cette fiche, et ce n'est pas lui : le témoin lui donne un autre numéro et le marque comme nom propre. Il paraît sept fois, dont ==deux dans la Torah==, aux étapes du désert et sur la route qui longe Edom.
 
 Un lecteur qui toucherait ce mot-là ne doit pas arriver ici. ==Rien dans la graphie ne les sépare ; seul le témoin les sépare==, et c'est la raison d'être du numéro porté en bas de cette fiche.
 
 ## Ce sur quoi cette fiche repose
 
-Les 65 emplois du lemme dans le témoin, relevés par programme, et leur répartition par livre : quinze dans *Iyov*, neuf dans *Yirmeyahu*, neuf dans les *Tehilim*, huit dans *Mishlei*, six dans la Torah. La vérification de l'homographe, faite sur le témoin avant l'écriture : sept occurrences de la même chaîne sous un autre lemme, toutes dans un **Shem** de lieu.
+Les 65 emplois du lemme dans le témoin, relevés par programme, et leur répartition par livre : quinze dans *Iyov*, neuf dans *Yirmeyahu*, neuf dans les *Tehilim*, huit dans *Mishlei*, six dans la Torah. La vérification de l'homographe, faite sur le témoin avant l'écriture : sept occurrences de la même chaîne sous un autre lemme, toutes dans un **shem** de lieu.
 
 ## Formes
 

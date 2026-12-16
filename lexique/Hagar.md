@@ -6,7 +6,7 @@
 
 Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==.
 
-## Le Shem
+## Le shem
 
 L'étymologie est débattue, et le corpus maintient les deux lectures plutôt que d'en choisir une.
 
@@ -40,11 +40,11 @@ Le texte l'enregistre sans commenter. La règle de l'ONT est de ne pas ajouter c
 
 ## Voir aussi
 
-Sa maison : [[Sarai]] dont elle est la **shifḥah**, [[ʾAḇraham]], et ==Ishmaʿel== son fils dont le **Shem** dit *ʾEl entend*.
+Sa maison : [[Sarai]] dont elle est la **shifḥah**, [[ʾAḇraham]], et ==Ishmaʿel== son fils dont le **shem** dit *ʾEl entend*.
 
-Ce que son **Shem** touche : **ʾEl Roʾï** qu'elle nomme, le **malʾakh** qui la trouve, le *ger* dont elle porte la condition, et ==Beʾer-laḥai-roʾi==, le puits du Vivant qui me voit.
+Ce que son **shem** touche : **ʾEl Roʾï** qu'elle nomme, le **malʾakh** qui la trouve, le *ger* dont elle porte la condition, et ==Beʾer-laḥai-roʾi==, le puits du Vivant qui me voit.
 
-Ce qui reste à écrire : son récit est en *Bereshit* 16 et 21 ; la couche des Shemot n'y est pas encore portée, et cette fiche sera reprise.
+Ce qui reste à écrire : son récit est en *Bereshit* 16 et 21 ; la couche des shemot n'y est pas encore portée, et cette fiche sera reprise.
 
 ## Source
 

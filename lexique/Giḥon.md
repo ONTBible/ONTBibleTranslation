@@ -10,7 +10,7 @@ Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de
 
 La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » de « bon » ni le « an » de « banc ».
 
-## Le Shem
+## Le shem
 
 De *giaḥ* (*giaḥ* / גִּיחַ) — ==jaillir, sourdre avec force==.
 
@@ -24,7 +24,7 @@ Les quatre fleuves posent une géographie qui ne se laisse pas cartographier : l
 
 ==Le corpus ne s'en explique pas.== Il donne quatre noms, deux qu'on peut suivre et deux qu'on ne peut pas, et la règle de l'ONT est de ne pas résoudre ce que le texte laisse ainsi.
 
-Le **Shem** reviendra pour ==la source de Yeroushalayim==, celle où Shelomo sera oint roi. Le corpus ne relie pas les deux.
+Le **shem** reviendra pour ==la source de Yeroushalayim==, celle où Shelomo sera oint roi. Le corpus ne relie pas les deux.
 
 ## Voir aussi
 

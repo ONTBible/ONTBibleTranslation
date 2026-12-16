@@ -4,11 +4,11 @@
 
 *Ya-FET* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 De *patah* (*patah* / פָּתָה) — étendre, élargir, faire de la place.
 
-Le **Shem** porte donc ==une dotation avant qu'elle ne soit prononcée==, et le corpus le souligne : le nom contient déjà ce que [[Noaḥ]] lui formulera plus tard — *qu'**ʾElohim** élargisse ==Yafet==*.
+Le **shem** porte donc ==une dotation avant qu'elle ne soit prononcée==, et le corpus le souligne : le nom contient déjà ce que [[Noaḥ]] lui formulera plus tard — *qu'**ʾElohim** élargisse ==Yafet==*.
 
 C'est un cas de figure que l'ONT relève quand il se présente : ==le nom précède la parole qui l'accomplit==. On l'a vu pour [[Heḇel]], dont le nom disait la brièveté avant le récit ; ici il dit l'élargissement avant la dotation.
 
@@ -22,7 +22,7 @@ Le détail du dos tourné n'est pas un ornement. Il dit ==un refus délibéré d
 
 ## La dotation
 
-[[Noaḥ]] formule ensuite sur lui une parole qui joue de son **Shem** : qu'**ʾElohim** ==l'élargisse==, et qu'il demeure dans les tentes de [[Shem-fils-de-Noaḥ|Shem]].
+[[Noaḥ]] formule ensuite sur lui une parole qui joue de son **shem** : qu'**ʾElohim** ==l'élargisse==, et qu'il demeure dans les tentes de [[Shem-fils-de-Noaḥ|Shem]].
 
 L'hébreu de cette dernière phrase est ambigu — on ne sait pas avec certitude qui demeure dans les tentes de qui —, et l'ONT maintient l'ambiguïté plutôt que de la résoudre.
 
@@ -30,7 +30,7 @@ L'hébreu de cette dernière phrase est ambigu — on ne sait pas avec certitude
 
 Sa maison : [[Noaḥ]] son père, [[Shem-fils-de-Noaḥ|Shem]] et [[Ḥam]] ses frères.
 
-Ce que son **Shem** touche : la dotation que son père lui formule, et la table des nations de *Bereshit* 10 où sa descendance s'étend.
+Ce que son **shem** touche : la dotation que son père lui formule, et la table des nations de *Bereshit* 10 où sa descendance s'étend.
 
 ## Source
 

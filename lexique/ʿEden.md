@@ -6,7 +6,7 @@
 
 La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » de « bon » ni le « an » de « banc ».
 
-## Le Shem
+## Le shem
 
 (*ʿEden* / עֵדֶן) — d'une racine qui dit ==le délice, la profusion==, et peut-être aussi, par un mot voisin, ==la steppe fertile==.
 

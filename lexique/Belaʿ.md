@@ -4,7 +4,7 @@
 
 *Be-LA* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*Belaʿ* / בֶּלַע) — et le texte précise aussitôt : ==c'est [[Tsoʿar]]==.
 

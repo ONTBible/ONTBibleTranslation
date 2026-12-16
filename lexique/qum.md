@@ -28,7 +28,7 @@ Et ici, un fait de comptage qui décide de la fiche : sur les seize emplois de *
 
 Le §3.2 le dit déjà, et le compte le confirme : la **berith** n'est pas ==coupée== (*karat*, le verbe ordinaire des traités), elle est ==faite tenir debout==. La différence est fonctionnelle et non stylistique. Un traité qu'on coupe est un acte entre deux parties qui s'obligent ; ==une chose qu'on met debout tient par celui qui l'a dressée==, et elle continue de tenir même si l'autre s'effondre.
 
-C'est exactement pourquoi la **berith** de *Genèse* 15 est unilatérale. ==On ne dresse pas une pierre à deux==.
+C'est exactement pourquoi la **Berith** de *Genèse* 15 est unilatérale. ==On ne dresse pas une pierre à deux==.
 
 ## D'où vient **maqom**
 

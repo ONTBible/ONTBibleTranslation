@@ -91,8 +91,8 @@ d'ignorer que ==le mot qu'il vient d'employer contient déjà la réponse== : di
 du terme qui l'institue.
 
 Et le corpus ne laisse pas la question ouverte. Après le **mabbul**, quand la
-parole pose l'ordre du monde nouveau, elle réclame le **Nefesh** de l'humain
-==de la main de l'**ʾIsh** son frère== : ce que le récit de [[Qayin]] avait
+parole pose l'ordre du monde nouveau, elle réclame le **nefesh** de l'humain
+==de la main de l'**ʾish** son frère== : ce que le récit de [[Qayin]] avait
 laissé sans clause devient ==la position de tout **ʾish** devant tout autre==.
 
 ## Ce que « frère » perd

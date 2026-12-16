@@ -56,7 +56,7 @@ La glose verrouillée de *Bereshit* 18 le disait déjà : *le texte ne résout p
 
 Ce que ce mot devient : **ʾAdonai**, le titre — et sa fiche porte ce qui arrivera à la lecture du Nom au Second Temple.
 
-Les autres façons de nommer, qui ne disent pas la même chose : **ʾEl** est la place au sommet de l'ordre, **ʾElohim** la puissance qui ordonne, **YHWH** le nom propre de la **berith**. *ʾAdon* n'est aucune des trois : ==il dit un rapport==, et un rapport peut lier deux hommes.
+Les autres façons de nommer, qui ne disent pas la même chose : **ʾEl** est la place au sommet de l'ordre, **ʾElohim** la puissance qui ordonne, **YHWH** le nom propre de la **Berith**. *ʾAdon* n'est aucune des trois : ==il dit un rapport==, et un rapport peut lier deux hommes.
 
 ## Formes
 
