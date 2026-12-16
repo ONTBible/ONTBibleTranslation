@@ -24,7 +24,7 @@ que le cas le plus fréquent.
 Le corpus le montre dans la scène la plus serrée qui soit. [[ʾAḇraham]] vient
 d'apprendre qu'il aura un fils. Il rit en dedans, et il pose deux nombres :
 
-    ben-meah shanah      fils de cent ans
+    ben-meʾah shanah      fils de cent ans
     bat-tishʿim shanah   fille de quatre-vingt-dix ans
 
 ==Personne n'est ici le fils ni la fille de qui que ce soit.== Les deux mots

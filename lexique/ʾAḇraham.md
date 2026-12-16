@@ -33,7 +33,7 @@ En *Bereshit* 18, il fait quelque chose que personne n'avait fait.
 
 **YHWH** descend voir [[Sedom]]. ʾAḇraham se tient devant lui et ==négocie== : et s'il y a cinquante **tsaddiqim** ? quarante-cinq ? dix ?
 
-On lit souvent cela comme un marchandage pour sauver la ville. ==Ce n'est pas ce qu'il demande.== Sa phrase est celle-ci : *le **shofet** de toute la Terre ne fera-t-il pas **mishpat** ?* Il ne demande pas qu'on suspende le jugement — il demande qu'il soit ==juste==, c'est-à-dire qu'il ne balaie pas le **tsaddiq** avec le **rashaʿ**.
+On lit souvent cela comme un marchandage pour sauver la ville. ==Ce n'est pas ce qu'il demande.== Sa phrase est celle-ci : « *le **shofet** de toute la Terre ne fera-t-il pas **mishpat** ?* » Il ne demande pas qu'on suspende le jugement — il demande qu'il soit ==juste==, c'est-à-dire qu'il ne balaie pas le **tsaddiq** avec le **rashaʿ**.
 
 Un homme se lève devant celui qui juge tout, et lui rappelle sa propre règle. Le corpus l'enregistre sans le blâmer.
 

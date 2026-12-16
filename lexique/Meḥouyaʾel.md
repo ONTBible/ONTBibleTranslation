@@ -12,7 +12,7 @@ Un nom composé, et le second élément est ==**ʾEl**==. C'est la première foi
 
 Le premier élément vient de *maḥah* (*maḥah* / מָחָה) — effacer, essuyer jusqu'à faire disparaître. C'est le verbe même de ce que le **mabbul** fera plus tard de la terre habitée : ==effacer ce qui était écrit dessus==.
 
-D'où un nom qui se lit ==frappé d'El== ou ==effacé par **ʾEl**==, et l'hébreu ne choisit pas entre les deux. La règle de l'ONT est de maintenir l'ambiguïté quand le texte la maintient.
+D'où un nom qui se lit ==frappé d'**ʾEl**== ou ==effacé par **ʾEl**==, et l'hébreu ne choisit pas entre les deux. La règle de l'ONT est de maintenir l'ambiguïté quand le texte la maintient.
 
 ## Le divin dans la ligne du banni
 

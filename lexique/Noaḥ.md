@@ -20,7 +20,7 @@ Le nom est donc ==une attente formulée à voix haute==, dans un monde où le so
 
 ## Celui qui trouve grâce
 
-Le corpus le présente au moment le plus noir. La Terre est remplie de *ḥamas*, toute chair a corrompu sa voie, et **YHWH** est **naḥam** d'avoir fait l'**ʾadam** — saisi aux entrailles, et reconsidérant depuis cet endroit.
+Le corpus le présente au moment le plus noir. La Terre est remplie de *ḥamas*, toute chair a corrompu sa voie, et **YHWH** est **naḥam** d'avoir fait l'**ʾAdam** — saisi aux entrailles, et reconsidérant depuis cet endroit.
 
 Puis vient une phrase qui retourne tout : ==mais ==Noaḥ== trouva grâce aux yeux de **YHWH**==.
 

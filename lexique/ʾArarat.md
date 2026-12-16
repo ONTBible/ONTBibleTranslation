@@ -1,4 +1,4 @@
-# Ararat
+# ʾArarat
 
 ## Prononciation
 
@@ -12,7 +12,7 @@ Le corpus ne l'explique donc pas par une racine : il ==nomme un lieu du monde co
 
 ## Là où la teḇah se pose
 
-Le nom paraît une seule fois dans *Bereshit*, et à un instant précis : la *teḇah* s'arrête ==sur les montagnes d'Ararat==, le septième mois, le dix-septième jour.
+Le nom paraît une seule fois dans *Bereshit*, et à un instant précis : la *teḇah* s'arrête ==sur les montagnes d'ʾArarat==, le septième mois, le dix-septième jour.
 
 Il faut entendre le verbe. Elle ne s'échoue pas, elle ne s'écrase pas : elle ==se pose==. Et l'homme qui la conduit s'appelle [[Noaḥ]], de *nuaḥ* — se poser, cesser d'errer.
 

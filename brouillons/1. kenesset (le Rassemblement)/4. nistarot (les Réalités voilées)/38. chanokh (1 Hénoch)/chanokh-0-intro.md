@@ -38,7 +38,7 @@ Ce que ce régime déclare est précis : ==cette vision appartient à celui qui 
 
 Sa réponse est architecturale : il fut mené à travers les étendues et il vit ==les structures que le regard ordinaire ne traverse pas== — le trône et ce qui l'entoure, les gardiens qui ont quitté leur garde, les luminaires et le compte des jours, les lots assignés, et le terme.
 
-## Les irin, et le mot que dix-huit siècles ont perdu
+## Les **ʿirin**, et le mot que dix-huit siècles ont perdu
 
 *C'est ce que ce livre apporte de plus lourd au corpus, et c'est aussi ce que la chaîne a le plus abîmé.*
 
@@ -58,7 +58,7 @@ L'ONT ne traduit pas : ==**ʿirin** est intraduisible==, et il l'est déjà dans
 
 ## Échos dans la Berit Hadashah
 
-*Et ils sont directs, ce qui n'est pas fréquent.* L'*Igeret Yehudah* (n° 69) parle des **malʾakhim** *« qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure »* — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Quelques versets plus loin, elle ==cite nommément Ḥanokh== et sa prophétie.
+*Et ils sont directs, ce qui n'est pas fréquent.* L'*Igeret Yehudah* (n° 69) parle des **malʾakhim** « *qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure* » — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Quelques versets plus loin, elle ==cite nommément Ḥanokh== et sa prophétie.
 
 Il faut lire ce que ça produit dans le bon sens, et le vault le formule ainsi : la *Berit Hadashah* ==ne projette rien — elle corrobore==. Une lettre du corpus cite comme **daḇar** prophétique un texte de ce courant, et son auteur suppose que ses lecteurs le connaissent.
 

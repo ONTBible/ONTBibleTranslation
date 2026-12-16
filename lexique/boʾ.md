@@ -1,4 +1,4 @@
-# bo
+# boʾ
 
 ## Prononciation
 

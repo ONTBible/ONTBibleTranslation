@@ -24,7 +24,7 @@ Le narrateur emploie donc une désignation qui n'existait pas encore, pour situe
 
 C'est le point qui donne à ce **shem** tout son poids, et il faut le poser lentement parce que le texte, lui, ne le dit jamais.
 
-[[ʾAḇram]] sort d'[[ʾUr Kasdim]]. C'est le premier départ du corpus, et **YHWH** s'en réclamera comme d'un acte fondateur : *je suis **YHWH** qui t'ai fait sortir d'Ur Kasdim*.
+[[ʾAḇram]] sort d'[[ʾUr Kasdim]]. C'est le premier départ du corpus, et **YHWH** s'en réclamera comme d'un acte fondateur : « *je suis **YHWH** qui t'ai fait sortir d'ʾUr Kasdim* ».
 
 Et mille ans plus tard, dans le même corpus, ce nom revient — mais comme ==l'empire==. Les Kasdim sont alors la puissance néo-babylonienne : celle qui monte contre Yerushalaim, qui brûle le Bayit, et qui emmène le peuple là d'où il était parti. *Yirmeyahu* les nomme sans cesse ; *Havaquq* bâtit tout son livre sur la question de savoir comment **YHWH** peut employer un tel instrument.
 

@@ -1,4 +1,4 @@
-# Adon
+# ʾAdon
 
 ## Prononciation
 
@@ -16,7 +16,7 @@ C'est là ce que le mot dit, et il ne dit rien de plus. Non pas un rang dans une
 
 Le corpus le met dans toutes les bouches, et jamais dans la même situation.
 
-[[Sarah]] rit en elle-même derrière la tente et formule : *« et mon maître est vieux »* (*Genèse* 18:12). Elle parle d'[[ʾAḇraham]], son **ʾish**, et elle l'appelle *ʾadoni* — dans la phrase la plus intime du chapitre.
+[[Sarah]] rit en elle-même derrière la tente et formule : « *et mon maître est vieux* » (*Genèse* 18:12). Elle parle d'[[ʾAḇraham]], son **ʾish**, et elle l'appelle *ʾadoni* — dans la phrase la plus intime du chapitre.
 
 Les fils de [[Ḥet]], à la porte de la ville, disent *ʾadoni* à [[ʾAḇraham]] pour lui vendre un tombeau (*Genèse* 23:6). Ils négocient : le mot ouvre la négociation, il ne la clôt pas.
 
@@ -50,7 +50,7 @@ Un chapitre plus loin, [[Lot]] dit les mêmes consonnes à deux **malʾakhim**, 
 
 ==Le même mot, les mêmes voyelles, deux entrées différentes.== En 18:3 le qamets est rangé sous l'ordinaire ; en 19:18 le même qamets est rangé sous le titre. ==Ce n'est donc pas la graphie qui décide== — c'est ce qu'on a jugé de la scène.
 
-La glose verrouillée de *Bereshit* 18 le disait déjà : *le texte ne résout pas*. Le témoin ne le résout pas davantage — ==il hésite exactement là où l'ONT hésite== (§4.11).
+La glose verrouillée de *Bereshit* 18 le disait déjà : « *le texte ne résout pas* ». Le témoin ne le résout pas davantage — ==il hésite exactement là où l'ONT hésite== (§4.11).
 
 ## Voir aussi
 

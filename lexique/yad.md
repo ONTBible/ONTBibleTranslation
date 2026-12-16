@@ -29,8 +29,8 @@ clause qui protège le **nefesh** humain. Et elle l'énonce ==trois fois avec le
 même mot== :
 
     mi-yad kol ḥayyah        depuis la main de toute bête sauvage
-    miyad ha-ʾadam            depuis la main de l'ʾadam
-    miyad ʾish ʾaḥiw         depuis la main de l'ʾish son frère
+    mi-yad ha-ʾadam            depuis la main de l'ʾadam
+    mi-yad ʾish ʾaḥiw         depuis la main de l'ʾish son frère
 
 Le français du droit dirait « auprès de », ou « à ». ==L'hébreu nomme la main qui
 a fait==, et c'est d'elle que le compte se prend.

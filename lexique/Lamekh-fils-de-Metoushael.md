@@ -1,4 +1,4 @@
-# Lamekh, fils de Metoushaël
+# Lamekh, fils de Metoushaʾël
 
 ## Prononciation
 
@@ -22,8 +22,8 @@ Le texte le rapporte sans un mot de jugement. C'est sa manière quand il tient q
 
 Et la suite parle. Il s'adresse à ses deux **ʾishshah** — le premier morceau versifié du corpus s'ouvre sur ce nom-là — et voici ce qu'il chante :
 
-> J'ai tué un **ʾish** pour ma blessure, un enfant pour ma meurtrissure.
-> Si [[Qayin]] est vengé sept fois, ==Lamekh== le sera soixante-dix-sept fois.
+> « *J'ai tué un **ʾish** pour ma blessure, un enfant pour ma meurtrissure.
+> Si [[Qayin]] est vengé sept fois, ==Lamekh== le sera soixante-dix-sept fois.* »
 
 Il faut mesurer ce qu'il fait là. **YHWH** avait posé un signe sur son ancêtre — une ==protection==, pour que celui qui le trouverait ne le frappe pas, et la vengeance septuple en était la garantie. C'était un acte de **YHWH**, reçu par un banni qui n'avait rien demandé.
 
@@ -41,7 +41,7 @@ Le corpus ne dit pas que l'un cause l'autre. Il les pose côte à côte, et se t
 
 ## Voir aussi
 
-Le même **shem**, porté par un autre : le [[Lamekh-fils-de-Metoushelaḥ]] de la ligne de [[Shet]], père de [[Noaḥ]] — celui qui nomme son fils en disant qu'il les **naḥam**era. Le corpus relève lui-même la coïncidence, et en tire que *l'humanité reste une, même divisée*.
+Le même **shem**, porté par un autre : le [[Lamekh-fils-de-Metoushelaḥ]] de la ligne de [[Shet]], père de [[Noaḥ]] — celui qui nomme son fils en disant qu'il les **naḥam**era. Le corpus relève lui-même la coïncidence, et en tire que « *l'humanité reste une, même divisée* ».
 
 Sa maison : [[Metoushaʾel]] son père, [[ʿAdah]] et [[Tsillah]] ses **ʾishshah**, et leurs quatre enfants.
 

@@ -1,4 +1,4 @@
-# El
+# ʾEl
 
 ## Prononciation
 
@@ -8,7 +8,7 @@
 
 Vous voyagez d'Ougarit à Babylone, et partout on vous parle du dieu d'en haut. Les langues changent, la syllabe non : (*ʾEl* / אֵל). Deux lettres, un souffle. C'est le mot le plus court et le plus partagé du Levant.
 
-Il ne désigne pas une personnalité mais ==une place== : ==celui qui est au sommet de l'ordre==, celui dont tout dépend et qui ne dépend de rien. À Ougarit, El siège au conseil des dieux et c'est lui qui décide ; les autres exécutent. La fonction est claire avant même qu'on demande qui l'occupe.
+Il ne désigne pas une personnalité mais ==une place== : ==celui qui est au sommet de l'ordre==, celui dont tout dépend et qui ne dépend de rien. À Ougarit, **ʾEl** siège au conseil des dieux et c'est lui qui décide ; les autres exécutent. La fonction est claire avant même qu'on demande qui l'occupe.
 
 Et c'est pour ça que le français « Dieu » ne peut pas le rendre. Notre mot arrive chargé de dix-sept siècles de théologie — il vient avec un dogme, une majuscule, une histoire. *ʾEl* n'apporte rien de tout ça. Il ==nomme un rang==, et laisse entière la question de savoir qui le tient.
 
@@ -18,13 +18,13 @@ C'est le point le plus contre-intuitif, et il faut s'y arrêter.
 
 On s'attendrait à ce qu'un texte qui refuse les dieux des nations refuse aussi leur vocabulaire. Il fait l'inverse : il ==garde le mot== et lui dispute son occupant.
 
-Regardez *Bereshit* 14. [[Malki-tsedeq]], roi de [[Shalem]], sort à la rencontre d'[[ʾAḇram]] et le bénit par **ʾEl ʿElyon**, *fondateur des Cieux et de la Terre*. C'est un roi kenaʿani qui parle, dans les mots de son propre culte. Et [[ʾAḇram]] répond en levant la main : *j'ai levé la main vers **YHWH**, **ʾEl ʿElyon**, fondateur des Cieux et de la Terre*.
+Regardez *Bereshit* 14. [[Malki-tsedeq]], roi de [[Shalem]], sort à la rencontre d'[[ʾAḇram]] et le bénit par **ʾEl ʿElyon**, « *fondateur des Cieux et de la Terre* ». C'est un roi kenaʿani qui parle, dans les mots de son propre culte. Et [[ʾAḇram]] répond en levant la main : « *j'ai levé la main vers **YHWH**, **ʾEl ʿElyon**, fondateur des Cieux et de la Terre* ».
 
 Il ne corrige pas le vocabulaire du roi. ==Il ajoute un nom devant.== L'échange n'a de sens que parce que ==les deux hommes emploient le même mot== — l'un désigne la place, l'autre dit qui l'occupe.
 
 Un texte qui aurait forgé son propre terme n'aurait rien pu faire de cette scène.
 
-## Elohim, et pourquoi ce n'est pas la même chose
+## **ʾElohim**, et pourquoi ce n'est pas la même chose
 
 **ʾElohim** est un pluriel. *ʾEl* est le singulier derrière.
 

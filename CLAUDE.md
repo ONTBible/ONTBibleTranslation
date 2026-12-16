@@ -2802,6 +2802,37 @@ Toute fiche de `lexique/` ouvre par une section ==Prononciation==, placée
 lettre non triviale expliquée par ==le geste qui la produit==, et la faute
 probable d'un lecteur francophone quand elle existe. Voir §2.5 ter.
 
+### 2.13 Les citations — « *…* »
+
+**Décision de l'auteur du 16 décembre 2026** : *« toutes les quotes je les veux
+avec des « », c'est bizarre d'avoir juste une indente »*, puis *« ajoute aussi
+l'italique du coup »*. Le retrait seul ne suffit pas à dire qu'on cite.
+
+- **Toute citation s'écrit en italique dans ses guillemets** : « *…* ». Cela
+  vaut pour un verset en français ou en translittération, et pour un texte cité
+  (Josèphe, un traité, une parole rapportée). Une citation en retrait (`>`)
+  prend ses guillemets aussi.
+- **La ligne hébraïque d'un verset reste hors des guillemets** : elle est le
+  témoin, la ligne française est la citation.
+- **Dans une citation en italique, ce qui était en italique repasse en
+  romain** : *des* keruḇim *portaient le char*. Un intraduisible garde son
+  balisage, `**…**`, qui le rend touchable, et un **shem** garde le sien,
+  `[[…]]`.
+- **Une citation qui en contient une autre** : « … “ … ” … ».
+- **Une citation qui commence par un shem garde `[[…]]` avant l'italique** :
+  « [[ʾAḇraham]] *votre père…* », et non « *[[ʾAḇraham]]…* ». Pour le
+  pipeline, `*[` ouvre une glose : la seconde forme rend des marqueurs
+  déséquilibrés. Relevé le 16 décembre 2026 en appliquant cette règle.
+- **L'espace à l'intérieur des « » est insécable** (U+00A0), pour que le
+  guillemet ne reste jamais seul en bout de ligne.
+- **Une mise en avant qui ne cite personne garde son retrait, sans
+  guillemets** : c'est la phrase que le texte veut faire voir, non la parole
+  d'un autre. Décision de l'auteur du même jour : « Les laisser ».
+
+Le corps d'une **parashah** n'est pas concerné : c'est la traduction elle-même,
+non une citation. Les paroles rapportées *dans* le récit gardent les « » qu'elles
+ont déjà, sans italique.
+
 ---
 
 ## 3. TERMINOLOGIE FIXÉE — GLOSSAIRE COMPLET

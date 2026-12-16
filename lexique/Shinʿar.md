@@ -12,7 +12,7 @@ La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » 
 
 ## Le shem
 
-(*Shinʿar* / שִׁנְעָר) est le nom hébreu de ==la plaine de Mésopotamie méridionale== — le pays des grands fleuves, celui de Sumer et d'Akkad, plus tard celui de Baḇel.
+(*Shinʿar* / שִׁנְעָר) est le nom hébreu de ==la plaine de Mésopotamie méridionale== — le pays des grands fleuves, celui de Sumer et d'ʾAkkad, plus tard celui de Baḇel.
 
 L'étymologie n'est pas assurée, et le corpus ne la propose pas. Ce qu'il donne est ==une position dans le monde== : la plaine, au midi des montagnes d'[[ʾArarat]].
 
@@ -20,7 +20,7 @@ L'étymologie n'est pas assurée, et le corpus ne la propose pas. Ce qu'il donne
 
 Sa fonction dans le récit tient à sa forme, et le texte y insiste.
 
-Après le **mabbul**, l'humanité descend des montagnes et ==trouve une plaine==. Ils s'y établissent, et c'est là qu'ils disent : *bâtissons-nous une ville et une tour dont la tête soit dans les Cieux, et faisons-nous un **shem**.*
+Après le **mabbul**, l'humanité descend des montagnes et ==trouve une plaine==. Ils s'y établissent, et c'est là qu'ils disent : « *bâtissons-nous une ville et une tour dont la tête soit dans les Cieux, et faisons-nous un **shem**.* »
 
 Regardez l'opposition que le corpus construit. Sur les montagnes d'[[ʾArarat]], un homme ==se pose== parce qu'**ʾElohim** l'a fait cesser d'errer. Dans la plaine de ==Shinʿar==, des hommes ==se posent== pour ne plus être dispersés, et se donnent un **shem** à eux-mêmes.
 

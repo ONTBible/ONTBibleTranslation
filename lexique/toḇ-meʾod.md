@@ -14,7 +14,7 @@ Ce que le texte constate à ce moment-là, c'est donc autre chose que la somme d
 
 C'est pourquoi le corpus ne réemploie jamais l'expression. Elle ne qualifie pas un objet, si excellent soit-il — elle qualifie ==un système complet en état de marche==, et il n'y en a qu'un.
 
-Et cela éclaire, par contraste, le seul ==loʾ toḇ== du récit : l'adam seul. Rien n'est cassé dans la pièce, tout y est **toḇ**. Ce qui manque est de l'ordre de l'ensemble — une intégration incomplète. Le premier défaut du monde n'est pas une faute : c'est un système qui n'est pas encore ==meʾod==.
+Et cela éclaire, par contraste, le seul ==loʾ toḇ== du récit : l'**ʾAdam** seul. Rien n'est cassé dans la pièce, tout y est **toḇ**. Ce qui manque est de l'ordre de l'ensemble — une intégration incomplète. Le premier défaut du monde n'est pas une faute : c'est un système qui n'est pas encore ==meʾod==.
 Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
 
 Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.

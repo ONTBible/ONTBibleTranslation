@@ -14,7 +14,7 @@ Le mot *ezer* est celui-là même qui décrit l'**ʾishshah** en *Bereshit* 2 : 
 
 Il est ==l'intendant de la maison== d'[[ʾAḇraham]], et le texte le dit ==de [[Dammeseq]]== : un Syrien de Damas.
 
-Et c'est lui qu'[[ʾAḇraham]] nomme dans sa plainte. **YHWH** vient de lui dire qu'il est son bouclier et sa récompense — et [[ʾAḇraham]] répond : *que me donneras-tu ? je m'en vais sans enfant, et ==le fils de ma maison, c'est ʾEliʿezer de Dammeseq==*.
+Et c'est lui qu'[[ʾAḇraham]] nomme dans sa plainte. **YHWH** vient de lui dire qu'il est son bouclier et sa récompense — et [[ʾAḇraham]] répond : « *que me donneras-tu ? je m'en vais sans enfant, et ==le fils de ma maison, c'est ʾEliʿezer de Dammeseq==* ».
 
 La situation est celle du droit familial de l'époque : sans fils, ==l'intendant hérite==. [[ʾAḇraham]] ne se plaint pas d'être seul, il constate ==que la promesse n'a pas de porteur==.
 

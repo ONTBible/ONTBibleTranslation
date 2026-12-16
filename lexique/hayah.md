@@ -26,7 +26,7 @@ Même chose en *Genèse* 2:24 : deux ne ==sont== pas un seul **basar**, ils *hay
 
 Garde cette construction en tête : partout où tu la rencontres, le français dira « être » et l'hébreu aura dit « passer à ».
 
-## Vayehi — la charnière du récit
+## Wa-yehi — la charnière du récit
 
 Une seule forme de ce verbe paraît ==sept cent quatre-vingt-deux fois== dans le corpus hébreu : *wa-yehi*, « et il advint ».
 

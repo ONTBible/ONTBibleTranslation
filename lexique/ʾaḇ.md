@@ -27,8 +27,8 @@ Ces hommes n'ont engendré personne. ==Ils ont commencé quelque chose.== Ce que
 le mot pose ici n'est pas une descendance mais ==une origine== : à partir d'eux,
 une façon d'être au monde existe, et tous ceux qui la vivront relèveront d'eux.
 
-La glose verrouillée du corpus le dit en toutes lettres — *non pas géniteur mais
-fondateur d'un mode d'existence*. Retenez la formule, elle vaut pour tout le
+La glose verrouillée du corpus le dit en toutes lettres — « *non pas géniteur mais
+fondateur d'un mode d'existence* ». Retenez la formule, elle vaut pour tout le
 reste.
 
 ## D'où le nom qui porte la Berith

@@ -12,11 +12,11 @@ Le **shem** désigne peut-être moins un peuple qu'==un mode d'habitation== : ce
 
 ## Ce que le corpus en fait
 
-Il paraît toujours ==avec le Kenaʿani==, dans une formule qui revient : *le Kenaʿani et le Perizzi habitaient alors dans le pays*.
+Il paraît toujours ==avec le Kenaʿani==, dans une formule qui revient : « *le Kenaʿani et le Perizzi habitaient alors dans le pays* ».
 
 Le texte l'emploie au moment où les bergers d'[[ʾAḇraham]] et ceux de [[Lot]] se disputent — et cette précision change la scène. Le *riḇ* entre les deux maisons se passe ==sous les yeux de ceux qui habitent déjà là==.
 
-C'est pour cela qu'[[ʾAḇraham]] propose la séparation : *qu'il n'y ait pas de dispute entre moi et toi, car nous sommes des **ʾish** frères*. La présence des habitants ==rend la querelle publique==, et il y a une **kaḇod** à préserver.
+C'est pour cela qu'[[ʾAḇraham]] propose la séparation : « *qu'il n'y ait pas de dispute entre moi et toi, car nous sommes des **ʾish** frères* ». La présence des habitants ==rend la querelle publique==, et il y a une **kaḇod** à préserver.
 
 Le corpus ne le dit pas. Il place la formule dans la phrase, et laisse le lecteur voir qui regarde.
 

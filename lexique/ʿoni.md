@@ -18,7 +18,7 @@ Le français dirait « son affliction », et il déplacerait tout à l'intérieu
 
 Et le mot circule ensuite dans cette famille comme un fil. Une femme mal aimée dans une maison à deux épouses enfante son premier fils et dit : *raʾah **YHWH** beʿonyi* — ==**YHWH** a vu ma courbure==. Un homme qui s'enfuit de chez son beau-père après vingt ans de service dit que **ʾElohim** a vu *ʿonyi*, la sienne. Un fils vendu par ses frères, devenu puissant dans un pays étranger, nomme son second enfant d'après *ʾerets ʿonyi* — ==le pays de ma courbure==. À chaque fois, quelqu'un est dans une maison où sa place est fausse, et il emploie ce mot-là.
 
-Puis vient la reprise qui donne au mot toute sa portée. Un buisson brûle sans se consumer, une voix appelle un berger par son nom, et la première chose qu'elle lui dit est celle-ci : *raʾoh raʾiti ʾet **ʿoni** ʿami ʾasher beMitsrayim* — ==voir, j'ai vu la courbure de mon peuple qui est en [[Mitsrayim]]==. Puis : *j'ai entendu leur cri*.
+Puis vient la reprise qui donne au mot toute sa portée. Un buisson brûle sans se consumer, une voix appelle un berger par son nom, et la première chose qu'elle lui dit est celle-ci : « *raʾoh raʾiti ʾet **ʿoni** ʿami ʾasher beMitsrayim* » — « *==voir, j'ai vu la courbure de mon peuple qui est en [[Mitsrayim]]==* ». Puis : « *j'ai entendu leur cri* ».
 
 C'est exactement ce qui avait été dit à la source. ==Le même mot, le même verbe de perception==, et l'un des deux termes est une **shifḥah** en fuite, l'autre tout un peuple. Le corpus ne hiérarchise pas : la courbure d'une femme sans statut et celle d'un peuple entier sous la corvée sont nommées par ==le même nom==, et vues par le même regard. Quiconque a lu la scène de la source sait déjà, en arrivant au buisson, ce qui va suivre.
 

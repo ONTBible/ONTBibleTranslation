@@ -20,7 +20,7 @@ Le corpus l'emploie huit cent trente-trois fois. C'est peu — et le chiffre est
 
 L'ONT l'écrit déjà, deux fois, dans des unités verrouillées — *Bereshit* 5 et *Bereshit* 6 :
 
-> *wayithalekh Ḥanokh ==ʾet==-haʾElohim*
+> « *wa-yithallekh Ḥanokh ==ʾet==-ha-ʾElohim* »
 
 [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] cheminait ==avec== **ʾElohim**. Change la particule et tu changes toute la scène : « vers **ʾElohim** » ferait de lui un homme en route pour quelque part ; « devant **ʾElohim** » en ferait un homme sous un regard. ==Avec== dit qu'ils étaient deux sur le même chemin.
 
@@ -32,7 +32,7 @@ Le second mot qui s'écrit אֵת ==ne se traduit par rien== : il plante un pann
 
 Les deux ont ==les mêmes lettres, les mêmes voyelles, les mêmes déplacements de voyelle==. Aucune graphie ne les sépare, et le verset de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] les porte tous les deux à trois mots d'écart :
 
-> *wayithalekh Ḥanokh ==ʾet==-haʾElohim ... aḥarei holido ==ʾet== Metoushelaḥ*
+> « *wa-yithallekh Ḥanokh ==ʾet==-ha-ʾElohim ... ʾaḥarei holido ==ʾet== Metoushelaḥ* »
 
 Deux choses aident, et une seule est mécanique :
 

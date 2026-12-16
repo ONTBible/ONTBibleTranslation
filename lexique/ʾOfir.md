@@ -1,4 +1,4 @@
-# Ofir
+# ʾOfir
 
 ## Prononciation
 
@@ -6,7 +6,7 @@
 
 ## Le shem
 
-(*ʾOfir* / אוֹפִיר) — ==Ofir==, le pays de l'or.
+(*ʾOfir* / אוֹפִיר) — ==ʾOfir==, le pays de l'or.
 
 ## Ce que le corpus en fait
 

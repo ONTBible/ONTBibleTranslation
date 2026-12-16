@@ -17,7 +17,7 @@ C'est le verbe du fleuve qu'on franchit, de la frontière qu'on passe, du seuil 
 
 Il est ==le point de convergence de toute la table des nations==.
 
-De son **shem** vient *ʿiḇri* — ==l'hébreu==, celui qui a traversé. [[ʾAḇraham]] sera appelé ainsi le premier : *ha-ʿiḇri*, celui qui vient de l'autre côté du fleuve. Le corpus maintient d'ailleurs la double étymologie — descendant d'Ever, ou celui qui a passé — et ne tranche pas.
+De son **shem** vient *ʿiḇri* — ==l'hébreu==, celui qui a traversé. [[ʾAḇraham]] sera appelé ainsi le premier : *ha-ʿiḇri*, celui qui vient de l'autre côté du fleuve. Le corpus maintient d'ailleurs la double étymologie — descendant d'ʿEḇer, ou celui qui a passé — et ne tranche pas.
 
 Et il se tient à ==une bifurcation==. Ses deux fils partent dans deux directions : [[Peleg]], par qui la ligne continue vers Teraḥ et [[ʾAḇraham]] ; et [[Yoqtan]], dont sortent treize peuples de la péninsule arabique.
 

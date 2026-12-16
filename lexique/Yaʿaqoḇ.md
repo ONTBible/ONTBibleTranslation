@@ -36,7 +36,7 @@ Alors mesure ce que celui-ci fait.
 
 Cet homme sera appelé vingt fois par jour, par sa mère, par ses bergers, par ses fils. Et chaque fois qu'on l'appellera, ==on redira qu'il est arrivé second== et qu'il tenait le pied de l'autre. Le nom ne raconte pas un souvenir de famille : il ==maintient== une position. Un **shem** fait de la place qu'on n'a pas eue est chose rare, et celui-ci en est un.
 
-Et un nom qui porte une annonce peut se retourner. Celui qui aura été devancé pourra un jour prendre ce nom et le lancer comme un chef d'accusation — *n'est-ce pas pour cela qu'on l'a appelé ainsi ?* ==Cette scène-là n'est pas écrite== ; elle est en *Bereshit* 27, et elle attend. Mais elle est déjà tout entière dans le mot, et c'est pourquoi elle est nommée ici.
+Et un nom qui porte une annonce peut se retourner. Celui qui aura été devancé pourra un jour prendre ce nom et le lancer comme un chef d'accusation — « *n'est-ce pas pour cela qu'on l'a appelé ainsi ?* » ==Cette scène-là n'est pas écrite== ; elle est en *Bereshit* 27, et elle attend. Mais elle est déjà tout entière dans le mot, et c'est pourquoi elle est nommée ici.
 
 ## Ce que le corpus écrit en fait : la rosée
 

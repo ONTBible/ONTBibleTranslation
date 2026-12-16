@@ -16,7 +16,7 @@ Le détail n'est pas gratuit. [[Tsoʿar]] est la ville que [[Lot]] obtiendra en 
 
 Le texte la nomme donc ici sous son nom ancien, et prend la peine de dire lequel elle portera. ==Il place le refuge sur la carte avant qu'on ait besoin de fuir.==
 
-Son roi n'est pas nommé, seul de tous — le corpus dit *le roi de Bela, c'est-à-dire Tsoʿar*, et passe.
+Son roi n'est pas nommé, seul de tous — le corpus dit « *le roi de Bela, c'est-à-dire Tsoʿar* », et passe.
 
 ## Voir aussi
 

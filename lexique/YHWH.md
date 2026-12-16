@@ -27,9 +27,9 @@ C'est cela, le *o* de *Yeho-* et le *ou* de *-yahu* : ==ce n'est pas une voyelle
 ==Les trois fautes, rassemblées== : le *h* rendu muet ; le *w* prononcé *v* ; et l'accent porté sur la première syllabe. ==Aucune des trois ne vient d'une hésitation sur les voyelles== — elles portent toutes sur des lettres dont la valeur est connue, et elles sont donc évitables même sans savoir dire le Nom.
 
 
-Tu es devant un buisson qui brûle sans se consumer, dans un désert où tu gardes les bêtes d'un autre. Une voix t'envoie devant un roi. Tu poses la question qu'un homme de ce temps-là pose forcément : *si l'on me demande quel est ton nom, que dirai-je ?* — parce qu'un dieu sans nom n'est l'interlocuteur de personne, et qu'on ne se présente pas devant Pharaon au nom d'une puissance anonyme.
+Tu es devant un buisson qui brûle sans se consumer, dans un désert où tu gardes les bêtes d'un autre. Une voix t'envoie devant un roi. Tu poses la question qu'un homme de ce temps-là pose forcément : « *si l'on me demande quel est ton nom, que dirai-je ?* » — parce qu'un dieu sans nom n'est l'interlocuteur de personne, et qu'on ne se présente pas devant Pharaon au nom d'une puissance anonyme.
 
-La réponse que tu reçois n'est pas une définition. C'est ==Ehyeh asher Ehyeh==. On la traduit « Je suis celui qui suis », et cette formule sent la métaphysique grecque à plein nez — l'Être qui se fonde lui-même. L'hébreu n'a pas cette pensée. Son verbe *hayah* ne dit pas la substance qui subsiste, il dit ==la présence qui agit== : celle qui se tient là et opère. Entends plutôt : ==Je serai là comme je serai là==. Ce n'est pas une réponse sur ce qu'il est. C'est une promesse d'accompagnement.
+La réponse que tu reçois n'est pas une définition. C'est ==ʾEhyeh ʾasher ʾEhyeh==. On la traduit « Je suis celui qui suis », et cette formule sent la métaphysique grecque à plein nez — l'Être qui se fonde lui-même. L'hébreu n'a pas cette pensée. Son verbe *hayah* ne dit pas la substance qui subsiste, il dit ==la présence qui agit== : celle qui se tient là et opère. Entends plutôt : ==Je serai là comme je serai là==. Ce n'est pas une réponse sur ce qu'il est. C'est une promesse d'accompagnement.
 
 De cette racine viennent les quatre lettres, יהוה. Un ==nom propre==, et c'est la différence qui compte : *elohim* peut se dire d'autres puissances, ==YHWH== ne désigne que lui.
 

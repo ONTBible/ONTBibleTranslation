@@ -22,7 +22,7 @@ Et le corpus tire du **shem** une seconde lecture, qui vaut pour un homme et non
 
 *Bereshit* 5 est une machine. Chaque homme vit tant d'années, engendre, vit encore tant d'années, engendre des fils et des filles — ==et il mourut==. Le refrain revient huit fois, identique, et c'est ce qui rend le chapitre implacable : la mort entrée en *Bereshit* 3 fait son travail, ligne après ligne.
 
-Puis arrive le septième depuis l'**ʾadam**, et un verbe casse le rythme.
+Puis arrive le septième depuis l'**ʾAdam**, et un verbe casse le rythme.
 
 Il *cheminait* — (*wa-yithallekh* / וַיִּתְהַלֵּךְ), hitpael de (*halakh* / הָלַךְ). La forme compte : ce n'est pas un acte ponctuel mais ==un mode d'existence continu et réciproque==. Cheminer avec quelqu'un, dans cette langue, c'est partager le même chemin dans la durée, pas à pas. Un seul verbe, et la généalogie cesse d'être une liste.
 
@@ -40,7 +40,7 @@ Le *Sefar Gibbaraya* le montre en fonction. Les **gibbarayaʾ** — les démesur
 
 Et le texte prend soin de dire comment il fut appelé :
 
-> *Il ne l'appela pas comme on appelle un devin des nations, ni comme on cherche un faiseur de prodiges.*
+> « *Il ne l'appela pas comme on appelle un devin des nations, ni comme on cherche un faiseur de prodiges.* »
 
 C'est la définition du **naḇiʾ**, écrite en creux. Le **naḇiʾ** ne prédit pas d'abord — il ==lit l'alliance dans l'histoire== et prononce le **mishpat** sur ce qu'il y voit. Ceux qui ont rompu les domaines viennent chercher, non un présage, mais ==un verdict sur ce qu'ils ont fait==.
 
@@ -62,7 +62,7 @@ Que la tradition hénochienne ait été *courante* dans le judaïsme du Second T
 
 Il y a un fait que le corpus relève et qui pèse lourd : ==les **shliḥim** de Yeshua tenaient cette tradition pour réelle==.
 
-*Igeret Yehudah* parle des **malʾakhim** « qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure » — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Et quelques versets plus loin, il ==cite nommément Ḥanokh== et sa prophétie.
+*Igeret Yehudah* parle des **malʾakhim** « *qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure* » — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Et quelques versets plus loin, il ==cite nommément Ḥanokh== et sa prophétie.
 
 Ce n'est pas une allusion littéraire. Une lettre de la *Berit Hadashah* cite comme **daḇar** prophétique un texte du courant hénochien, et son auteur suppose que ses lecteurs le connaissent.
 
@@ -72,7 +72,7 @@ C'est pourquoi ce **shem** ne se lit pas comme celui d'un personnage secondaire 
 
 ## Voir aussi
 
-Le même **shem**, porté par un autre : [[Ḥanokh-fils-de-Qayin]] — le fils du banni, dont le père donne le nom à la première ville du monde. Le corpus relève lui-même les deux ==Ḥanokh== dans les deux lignées, et en tire que *l'humanité reste une, même divisée*.
+Le même **shem**, porté par un autre : [[Ḥanokh-fils-de-Qayin]] — le fils du banni, dont le père donne le nom à la première ville du monde. Le corpus relève lui-même les deux ==Ḥanokh== dans les deux lignées, et en tire que « *l'humanité reste une, même divisée* ».
 
 Sa lignée : [[Metoushelaḥ]] son fils, qui vivra plus longtemps que quiconque, puis [[Lamekh-fils-de-Metoushelaḥ]] et [[Noaḥ]].
 

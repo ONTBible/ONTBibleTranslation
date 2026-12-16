@@ -16,7 +16,7 @@ Le nom porte donc dans sa racine ce qui lui arrivera, et le corpus le relève : 
 
 ==La généalogie n'est pas neutre== — elle prépare ce qui va être prononcé.
 
-## Celui sur qui tombe le arur
+## Celui sur qui tombe le ʾarur
 
 C'est le point difficile du chapitre, et l'ONT ne l'adoucit pas.
 

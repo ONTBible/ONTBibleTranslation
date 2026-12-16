@@ -28,7 +28,7 @@ sort de sa bouche. Le corpus écrit *wa-yoʾmer bi-libbo* (בְּלִבּוֹ) :
 
 Pèse cette phrase. Il n'a pas ==ressenti== quelque chose. Il a ==prononcé un
 énoncé== que personne n'a entendu, et cet énoncé a un sujet, un verbe, une
-objection : « Un homme de cent ans engendrerait-il ? » C'est un raisonnement. Il
+objection : « *Un homme de cent ans engendrerait-il ?* » C'est un raisonnement. Il
 se tient quelque part, et l'hébreu dit où.
 
 Neuf unités plus tôt, la même formule, mais le sujet est **YHWH** : au sortir du
@@ -105,16 +105,16 @@ On peut le voir se faire, à quatre versets d'écart, dans le même récit et su
 ==le même homme== :
 
     Shemot 14:4   je raidirai le leḇ de Pharaon
-    Shemot 14:5   et le levav de Pharaon fut retourné
+    Shemot 14:5   et le leḇaḇ de Pharaon fut retourné
     Shemot 14:8   YHWH raidit le leḇ de Pharaon
 
 Le témoin porte deux entrées différentes pour ces trois lignes. ==La langue, elle,
 n'a rien distingué.==
 
-C'est la forme longue que retient le *Shemaʿ* — *de tout ton **leḇaḇ**
-(לְבָבְךָ), de tout ton **nefesh**, de toute ta force*. Et c'est elle encore
+C'est la forme longue que retient le *Shemaʿ* — « *de tout ton **leḇaḇ**
+(לְבָבְךָ), de tout ton **nefesh**, de toute ta force* ». Et c'est elle encore
 quand **YHWH** dit à Shemuel que l'homme regarde aux yeux ==et que lui regarde au
-levav== (לַלֵּבָב). Lis bien l'opposition : elle ne met pas l'apparence en face
+**leḇaḇ**== (לַלֵּבָב). Lis bien l'opposition : elle ne met pas l'apparence en face
 du sentiment. Elle met ==ce qui se voit== en face de ==l'endroit où l'on
 décide==.
 
@@ -123,8 +123,8 @@ décide==.
 Ceci n'est pas une curiosité de philologue. C'est un piège que ==notre alphabet
 fabrique==, et dont l'hébreu est innocent.
 
-    levado    לְבַדּוֹ    « lui seul »   de *bad*
-    levenah   לְבֵנִים   « brique »     de *laban*
+    leḇaddo    לְבַדּוֹ    « lui seul »   de *bad*
+    leḇenah   לְבֵנִים   « brique »     de *laban*
 
 Ni l'un ni l'autre ne vient du ==leḇ==. Leur *lamed* initial n'est pas la
 première lettre du mot : c'est ==la préposition « à, pour »== collée devant autre
@@ -152,7 +152,7 @@ et 18:5 —, toutes sous la forme courte. ==Le locus n'est pas encore écrit== :
 §2.5 le fixe à *Shemot* 4-14 et à *Devarim* 6:5, et cette fiche devra être reprise
 quand ils le seront. Le témoin a fourni le reste — *Genèse* 43:30 pour les
 *raḥamim*, *Shemot* 14:4-8 pour l'alternance des deux formes, *1 Samuel* 16:7
-pour le regard qui va au ==levav==.
+pour le regard qui va au ==**leḇaḇ**==.
 
 ## Formes
 

@@ -38,9 +38,9 @@ Voici ce que le français ne peut pas rendre sans le dire.
 L'hébreu n'a pas de tournure pour « avoir cent ans ». Il dit qu'on ==est le fils
 d'un nombre d'années== :
 
-    ben-meah shanah                   fils de cent ans
+    ben-meʾah shanah                   fils de cent ans
     bat-tishʿim shanah                fille de quatre-vingt-dix ans
-    ben-shemonim shanah weshesh shanim  fils de quatre-vingts ans et six ans
+    ben-shemonim shanah we-shesh shanim  fils de quatre-vingts ans et six ans
 
 Ce n'est pas une curiosité pittoresque. C'est ==la même construction que
 *ben-bayit*, *ben-nekhar* ou *benei ha-ʾelohim*== : *ben* pose une appartenance,

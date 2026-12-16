@@ -11,7 +11,7 @@ Car ce que l'hébreu mesure avec ce mot, ce n'est pas une brillance : c'est ==le
 
 D'où ce que « gloire » manque. Notre gloire est un rayonnement, une réputation, quelque chose qui se voit et se dit de loin ; elle appartient au registre de l'apparence. La ==kaḇod== appartient au registre du ==poids==, c'est-à-dire de l'être. Elle ne se montre pas, elle ==pèse==.
 
-Son contraire éclaire le tout. C'est *qalal* : alléger, réduire le poids. Quand l'adamah est frappée après le Jardin, elle n'est pas maudite au sens d'un sort jeté — elle est ==allégée==, retirée d'une part de sa ==kaḇod==. Elle fonctionne encore, elle porte moins. La différence est immense, et le mot « malédiction » l'écrase entièrement.
+Son contraire éclaire le tout. C'est *qalal* : alléger, réduire le poids. Quand l'**ʾadamah** est frappée après le Jardin, elle n'est pas maudite au sens d'un sort jeté — elle est ==allégée==, retirée d'une part de sa ==kaḇod==. Elle fonctionne encore, elle porte moins. La différence est immense, et le mot « malédiction » l'écrase entièrement.
 
 Le même mot vaut du bas en haut de l'échelle, et c'est ce qui frappe : la ==kaḇod== d'un homme, celle d'une terre, celle d'un roi, et la ==Kaḇod== de **YHWH** lui-même. Pas deux registres, pas de saut vers le figuré. La même logique de pesanteur, portée jusqu'à ce qui pèse le plus.
 

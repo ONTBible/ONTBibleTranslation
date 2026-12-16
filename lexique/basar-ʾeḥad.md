@@ -35,21 +35,21 @@ qu'on emploie pour abandonner. Il ne s'éloigne pas : ==il laisse==.
 Voici ce qu'il faut avoir en tête avant de relire *Genèse* 2:24, et ce n'est pas
 une subtilité : c'est l'usage ordinaire de la langue, partout ailleurs.
 
-Lavan reconnaît [[Yaʿaqoḇ]], arrivé chez lui après un mois :
+Laḇan reconnaît [[Yaʿaqoḇ]], arrivé chez lui après un mois :
 
-> ==tu es mon os et mon **basar**==
+> « *==tu es mon os et mon **basar**==* »
 >
 > אַךְ עַצְמִי וּבְשָׂרִי אָתָּה
 
 Yehudah plaide pour qu'on ne tue pas Yosef :
 
-> ==c'est notre frère, notre **basar**==
+> « *==c'est notre frère, notre **basar**==* »
 >
 > אָחִינוּ בְשָׂרֵנוּ הוּא
 
 Les tribus viennent à [[Ḥeḇron]] proclamer David roi :
 
-> ==nous voici : nous sommes ton os et ton **basar**==
+> « *==nous voici : nous sommes ton os et ton **basar**==* »
 >
 > הִנְנוּ עַצְמְךָ וּבְשָׂרְךָ אֲנָחְנוּ
 
@@ -70,12 +70,12 @@ Reprends alors la scène du Jardin. L'**ʾish** reconnaît l'**ʾishshah** qui v
 d'être édifiée, et la phrase qu'il prononce ==est exactement la formule de
 parenté== :
 
-> ==os de mes os et **basar** de mon **basar**==
+> « *==os de mes os et **basar** de mon **basar**==* »
 >
 > עֶצֶם מֵעֲצָמַי וּבָשָׂר מִבְּשָׂרִי
 
 Ce n'est pas un compliment, et ce n'est pas une observation anatomique. C'est la
-phrase de Lavan, la phrase de Yehudah, la phrase des tribus — ==dite avant qu'il
+phrase de Laḇan, la phrase de Yehudah, la phrase des tribus — ==dite avant qu'il
 existe la moindre maison à laquelle se rattacher==.
 
 Le verset suivant en tire la conséquence, et le narrateur le signale : *ʿal-ken*,

@@ -51,7 +51,7 @@
 
 - *==Ce que la voix ne fait pas== (v.6). Elle répond « me voici » et ne donne aucun **Shem**. Le rendu s'y tient strictement : aucune formule d'auto-présentation, aucun jeu sur *ehyeh*. La question du Nom relève de *Shemot* 3, que le §7 réserve à l'auteur comme ==la décision la plus importante du projet après **ʾElohim**==, et un livre des Nistarot n'a pas à la trancher par la bande.*
 
-- *==Asaf== (v.9) — « afin que tu ne sois pas emporté ». Le verbe dit *recueillir, ramasser avec*, et c'est ce qui écarte la lecture morale : ==il n'y a pas de sentence contre [[ʾAḇraham]]==, il y a un lot dont il sortirait ou non. Rester, c'est partager le sort de ce à quoi l'on tient. Le §4.7 interdit la culpabilité subjective comme catégorie ; le texte, lui, ne la connaît pas.*
+- *==ʾAsaf== (v.9) — « afin que tu ne sois pas emporté ». Le verbe dit *recueillir, ramasser avec*, et c'est ce qui écarte la lecture morale : ==il n'y a pas de sentence contre [[ʾAḇraham]]==, il y a un lot dont il sortirait ou non. Rester, c'est partager le sort de ce à quoi l'on tient. Le §4.7 interdit la culpabilité subjective comme catégorie ; le texte, lui, ne la connaît pas.*
 
 - *==Le feu qui avait déjà mangé.== Le même verbe *ʾakhal* revient de la **parashah** ②, où le feu avait mangé [[Barisat]], le dieu de bois qu'on avait posé pour le garder. ==Ce qui a consumé un dieu consume la maison qui les fabriquait== : le récit n'a pas besoin de le dire, il lui suffit de reprendre le mot.*
 

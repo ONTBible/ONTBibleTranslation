@@ -18,7 +18,7 @@ Comme [[Pishon]], ==le nom dit le mouvement de l'eau== plutôt qu'un lieu.
 
 ## Ce que le corpus en fait
 
-Second des quatre fleuves d'Eden. Il entoure ==le pays de [[Koush]]==.
+Second des quatre fleuves d'ʿEden. Il entoure ==le pays de [[Koush]]==.
 
 Les quatre fleuves posent une géographie qui ne se laisse pas cartographier : le [[Ḥiddeqel]] et le [[Prat]] sont réels et connus, le ==Guihon== et le [[Pishon]] ne le sont pas.
 

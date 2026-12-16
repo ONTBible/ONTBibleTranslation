@@ -9,7 +9,7 @@ Dis « bateau », puis garde la même position de lèvres sans les fermer : c'es
 
 ## Le shem
 
-(*Yeḇousi* / הַיְבוּסִי) — celui de ==Yevous== (*Yeḇous* / יְבוּס). Le **shem** du peuple est celui de sa ville, et l'hébreu le forme au singulier gentilice : ==un seul mot pour tout un peuple==, comme il dit [[ʾEmori]], [[Kenaʿani]], [[Girgashi]].
+(*Yeḇousi* / הַיְבוּסִי) — celui de ==Yeḇous== (*Yeḇous* / יְבוּס). Le **shem** du peuple est celui de sa ville, et l'hébreu le forme au singulier gentilice : ==un seul mot pour tout un peuple==, comme il dit [[ʾEmori]], [[Kenaʿani]], [[Girgashi]].
 
 Le nom de la ville se rattache le plus probablement à *bus* (*bus* / בּוּס) — ==fouler, piétiner==. Le lieu foulé : l'aire qu'on bat du pied, le sol tassé par le passage. Le corpus ne l'explique nulle part, et l'ONT ne comble pas — mais la racine est là, et elle donne au nom une couleur de ==seuil== plutôt que de forteresse.
 

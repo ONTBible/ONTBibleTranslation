@@ -20,7 +20,7 @@ On le rencontre surtout accroché à l'article, ==derrière== le nom qu'il dési
 
 *Bereshit* porte onze en-têtes en *toledot*, les engendrements, et ==dix ouvrent par *ʾelleh*==. Un seul ouvre autrement, et c'est celui-ci :
 
-> *==zeh== sefer toledot ʾadam*
+> « *==zeh== sefer toledot ʾadam* »
 
 Ce n'est ni une variante de style ni une inadvertance. Regarde ce qui suit le mot : ==*sefer*==. Ailleurs, la formule annonce ==des engendrements== ; ici, elle annonce ==un écrit qui les contient==.
 

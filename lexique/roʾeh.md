@@ -12,7 +12,7 @@ Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-supp
 
 Un jeune homme cherche depuis trois jours les ânesses de son père, et ne les trouve pas. Il veut rentrer. Son serviteur le retient : il y a dans cette ville un **ʾish** d'**ʾElohim**, et ce qu'il dit arrive. ==Allons chez le **roʾeh**.==
 
-En montant vers la ville, ils croisent des jeunes filles qui sortent puiser l'eau, et ils leur demandent : *le **roʾeh** est-il ici ?* Puis, au milieu de la porte, le jeune homme aborde un inconnu : *dis-moi où est la maison du **roʾeh***. L'inconnu répond : ==*c'est moi, le **roʾeh***== (*ʾanokhi ha-roʾeh* / אָנֹכִי הָרֹאֶה).
+En montant vers la ville, ils croisent des jeunes filles qui sortent puiser l'eau, et ils leur demandent : « *le **roʾeh** est-il ici ?* » Puis, au milieu de la porte, le jeune homme aborde un inconnu : « *dis-moi où est la maison du **roʾeh*** ». L'inconnu répond : « *==c'est moi, le **roʾeh**==* » (*ʾanokhi ha-roʾeh* / אָנֹכִי הָרֹאֶה).
 
 ## Un titre qu'on va trouver chez lui
 
@@ -24,7 +24,7 @@ Et ce qu'il voit n'est pas de la voyance. La veille, **YHWH** lui a dit à l'ore
 
 Au milieu de la scène, le narrateur s'interrompt :
 
-> *Autrefois en Israël, quand on allait consulter **ʾElohim**, on disait : allons chez le **roʾeh**. Car celui qu'on appelle aujourd'hui **naḇiʾ**, on l'appelait autrefois **roʾeh**.* (*1 Shemuel* 9:9)
+> « *Autrefois en Israël, quand on allait consulter **ʾElohim**, on disait : allons chez le **roʾeh**. Car celui qu'on appelle aujourd'hui **naḇiʾ**, on l'appelait autrefois **roʾeh**.* » (*1 Shemuel* 9:9)
 
 Il écrit pour des lecteurs qui ne connaissent plus le mot. ==Le titre est sorti de l'usage==, et le **naḇiʾ** a pris sa place. Ce n'est pas dire que les deux sont un : c'est dire que ==l'usage a bougé==. Le **naḇiʾ** nomme celui sur qui la main s'est posée ; le **roʾeh** nommait ce qu'il fait — il voit.
 

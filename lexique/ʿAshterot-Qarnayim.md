@@ -1,4 +1,4 @@
-# Ashterot-Qarnayim
+# ʿAshterot-Qarnayim
 
 ## Prononciation
 

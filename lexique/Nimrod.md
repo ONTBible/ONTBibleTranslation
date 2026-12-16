@@ -18,7 +18,7 @@ Le verbe employé pour lui est ==celui d'un commencement==, et il revient deux f
 
 Il ==commença d'être un **gibbor** sur la Terre== — et le mot est celui des démesurés d'avant le **mabbul**, ceux dont la force faisait le poids. Le corpus rebranche donc, par ce seul mot, ==la démesure d'avant les eaux sur l'histoire d'après==.
 
-Puis vient l'autre commencement : *le *reʾshit* de son domaine royal fut ==Baḇel==*. Le mot est celui qui ouvre tout le corpus — *bereshit*. Ce qui commence ici, c'est ==le règne humain organisé en entité politique==, le *mamlakhah*, dont c'est le premier emploi dans l'ONT.
+Puis vient l'autre commencement : *le *reʾshit* de son domaine royal fut ==Baḇel==*. Le mot est celui qui ouvre tout le corpus — *be-reʾshit*. Ce qui commence ici, c'est ==le règne humain organisé en entité politique==, le *mamlakhah*, dont c'est le premier emploi dans l'ONT.
 
 Un homme est donc le point où ==la force brute devient un État==.
 
@@ -26,7 +26,7 @@ Un homme est donc le point où ==la force brute devient un État==.
 
 Elles ne sont pas choisies au hasard, et le corpus les nomme avec soin.
 
-De [[Shinʿar]] : [[Baḇel]], [[ʾErekh]], [[ʾAkkad]] — les plus vieilles cités du monde. Puis il sort vers Assur et bâtit [[Ninweh]].
+De [[Shinʿar]] : [[Baḇel]], [[ʾErekh]], [[ʾAkkad]] — les plus vieilles cités du monde. Puis il sort vers ʾAssur et bâtit [[Ninweh]].
 
 ==Ce sont les deux capitales qui broieront Israël==. Le lecteur du corpus prophétique les connaît comme les puissances de la déportation, et la table des nations les inscrit ici, à leur fondation, ==sans une once de polémique==.
 

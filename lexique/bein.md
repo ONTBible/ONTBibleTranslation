@@ -38,8 +38,8 @@ Gardez cette image. Tout le reste en découle.
 Le premier *bein* du corpus est au quatrième verset, et il est au cœur de
 l'opération qui fait le monde.
 
-> **ʾElohim** examina la Lumière — et constata qu'elle était **toḇ**. Et
-> **ʾElohim** distingua *bein* la Lumière et *bein* les Ténèbres.
+> « ***ʾElohim** examina la Lumière — et constata qu'elle était **toḇ**. Et
+> **ʾElohim** distingua* bein *la Lumière et* bein *les Ténèbres.* »
 
 Le verbe qui sépare est *badal* (§3.1). ==*Bein* n'est pas le verbe== : il est
 ce que le verbe ouvre. **ʾElohim** ne pousse pas deux choses l'une loin de
@@ -62,8 +62,8 @@ L'hébreu le ==pose de chaque côté==, comme on planterait deux piquets. Et qua
 il y a trois parties, il le pose trois fois. Voyez *Bereshit* 8, le signe de
 l'arc :
 
-> Voici le signe de la **Berith** que je donne *beini* — et *u-ḇeineikhem* — et
-> *u-ḇein* tout **nefesh** vivant qui est avec vous.
+> « *Voici le signe de la **Berith** que je donne* beini *— et* u-ḇeineikhem *— et*
+> u-ḇein *tout **nefesh** vivant qui est avec vous.* »
 
 ==Trois *bein* dans un verset.== Chaque partie reçoit le sien. Ce n'est pas une
 lourdeur de style : c'est la façon dont la langue ==distribue l'espace== entre
@@ -128,14 +128,14 @@ n'est pas une image : c'est le mot ordinaire de Resen entre deux villes, et
 Une dernière chose, et elle protège d'un contresens.
 
 L'entre-deux ==ne juge pas ce qu'on y dépose==. Le corpus y met une **berith** ;
-il y met aussi une inimitié — *we-ʾeiḇah ʾashit beinkha u-ḇein ha-ʾishshah*
-(*Genèse* 3:15) — et une querelle de bergers autour des points d'eau, *riv bein
-roʿei miqneh* [[ʾAḇram]] *u-ḇein roʿei miqneh* [[Lot]].
+il y met aussi une inimitié — « *we-ʾeiḇah ʾashit beinkha u-ḇein ha-ʾishshah* »
+(*Genèse* 3:15) — et une querelle de bergers autour des points d'eau, « *riḇ bein
+roʿei miqneh [[ʾAḇram]] u-ḇein roʿei miqneh [[Lot]]* ».
 
 Et c'est [[ʾAḇram]] lui-même qui demande à ce que l'entre-deux reste vide :
-*ʾal naʾ tehi meriḇah beini u-ḇeinekha* — « qu'il n'y ait pas, je te prie, de
-contention entre moi et entre toi ». La suite du verset donne sa raison :
-*ki ʾanashim ʾaḥim ʾanaḥnu*.
+« *ʾal naʾ tehi meriḇah beini u-ḇeinekha* » — « *qu'il n'y ait pas, je te prie, de
+contention entre moi et entre toi* ». La suite du verset donne sa raison :
+« *ki ʾanashim ʾaḥim ʾanaḥnu* ».
 
 Trois unités plus loin, [[Sarai]] emploie la même forme pour le contraire :
 *yishpot* **YHWH** *beini u-ḇeinekha* — que **YHWH** juge entre moi et entre

@@ -1,4 +1,4 @@
-# Anamim
+# ʿAnamim
 
 ## Prononciation
 

@@ -76,7 +76,7 @@ Et il advint, et demeura conformément à ce qui avait été formulé (*wa-yehi-
 
 ²³ Il y eut un soir (*ʿereḇ* / עֶרֶב), puis un matin (*boqer* / בֹּקֶר) — ce fut le cinquième jour (*yom ḥamishi* / יוֹם חֲמִישִׁי).
 
-## Sixième Jour — Le vivant terrestre et l'adam
+## Sixième Jour — Le vivant terrestre et l'**ʾAdam**
 
 ²⁴ **ʾElohim** (*ʾelohim* / אֱלֹהִים) formula (*wa-yoʾmer* / וַיֹּאמֶר) :
 « Que l'**ʾeretz** fasse émerger (*totseʾ ha-ʾaretz* / תּוֹצֵא הָאָרֶץ) *[comme au verset 12 : ==les bêtes sortent du sol==, elles en sont issues. Ce sont ==des êtres de terre==, et le verset 25 le redira par le mot même de *ʾadamah*]* des **nefesh** vivants (*nefesh ḥayyah* / נֶפֶשׁ חַיָּה) selon leur espèce : les grands quadrupèdes (*behemah* / בְּהֵמָה) *[==les bêtes de l'espace proche== — celles qu'on mène, qu'on attelle, qu'on trait. La catégorie n'est pas zoologique, elle est ==de proximité==]*, les rampants (*remes* / רֶמֶשׂ) *[de *ramas* (רָמַשׂ) — ==se mouvoir au ras du sol==, en contact avec lui]*, et les bêtes sauvages (*ḥayto-ʾeretz* / חַיְתוֹ-אֶרֶץ) *[de *ḥayyah* (חַיָּה), ==le vivant à l'état brut==, celui qui habite hors de l'espace tenu par l'homme]*, chacune selon son espèce (*le-minah* / לְמִינָהּ). »
@@ -124,9 +124,9 @@ quatre points que les règles du jour rendaient exigibles :
 - *les ==racines== sont nommées à chaque forme fléchie (§4.1), ce que le
   chapitre ne faisait que trois fois ;*
 - *les ==binyanim== sont dits là où ils portent le sens — le piel de*
-  meraḥefet*, les hiphil de* badal*,* tadshe*,* lehaʾir *;*
+  meraḥefet*, les hiphil de* badal*,* tadshe*,* le-haʾir *;*
 - *le ==duel== de* mayim *et* shamayim*, et les ==états construits== —*
-  ruaḥ elohim*,* nefesh ḥayah*,* raqiaʿ hashamayim *— qui lient sans
+  ruaḥ elohim*,* nefesh ḥayah*,* raqiaʿ ha-shamayim *— qui lient sans
   préposition ;*
 - *le ==silence du deuxième jour== est relevé sans être résolu (§4.11) : le
   corpus n'y déclare rien* **toḇ**, *et ne dit pas pourquoi.*

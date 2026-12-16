@@ -31,7 +31,7 @@ première scène où il paraît.
 ## Neuf rois dans une vallée
 
 Voici cette scène. Quatre rois marchent contre cinq. On les nomme tous : roi
-d'Elam, roi d'Ellasar, roi d'Adma, roi de [[Sedom]], roi d'Amorah, et les
+d'ʿElam, roi d'ʾEllasar, roi d'Adma, roi de [[Sedom]], roi d'ʿAmorah, et les
 autres. Ils rangent leurs hommes en ordre de bataille dans une vallée criblée de
 puits de bitume, et les vaincus y tombent.
 

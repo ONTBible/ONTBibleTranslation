@@ -1,4 +1,4 @@
-# Ohyah
+# ʾOhyah
 
 ## Prononciation
 

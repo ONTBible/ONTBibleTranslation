@@ -30,7 +30,7 @@ entre les deux se referme un peu plus à chaque instant. L'hébreu appelle cela 
 d'abord un état intérieur, c'est ==un manque de place==. On est serré.
 
 Maintenant la troupe s'écarte. Le terrain s'ouvre, l'homme peut respirer, se
-retourner, marcher. Le verbe de ce qui vient d'arriver est ==yasha== (*yashaʿ* /
+retourner, marcher. Le verbe de ce qui vient d'arriver est ==yashaʿ== (*yashaʿ* /
 יָשַׁע), et sa racine ne dit ni pardon ni rachat : elle dit ==qu'on a fait de la
 place à quelqu'un qui n'en avait plus==. Élargir, dégager, rendre le mouvement
 possible.

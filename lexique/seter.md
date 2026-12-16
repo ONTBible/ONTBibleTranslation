@@ -8,7 +8,7 @@ Aucune lettre difficile ici. Le *s* est un ==samekh==, toujours sourd : jamais l
 
 ## La salle qu'on vide
 
-Un homme monte l'escalier d'une chambre haute, en été. Il dit sept mots au roi assis là : *j'ai un **daḇar** de **seter** pour toi, ô roi* (*deḇar seter* / דְּבַר סֵתֶר). Le roi lève la main, et tous ceux qui se tenaient dans la salle sortent.
+Un homme monte l'escalier d'une chambre haute, en été. Il dit sept mots au roi assis là : « *j'ai un **daḇar** de **seter** pour toi, ô roi* » (*deḇar seter* / דְּבַר סֵתֶר). Le roi lève la main, et tous ceux qui se tenaient dans la salle sortent.
 
 Regarde ce qui vient d'arriver. ==Rien n'a encore été dit.== Aucune chose n'a changé de mains, aucune nouvelle n'a été livrée. Ce qui a changé, c'est ==la pièce== : elle est devenue un endroit d'où l'on n'est pas vu. Et c'est là, seulement là, que le poignard sort.
 
@@ -38,7 +38,7 @@ C'est le point qui surprend, et il faut le tenir jusqu'au bout : le corpus emplo
 
 D'un côté, l'embuscade. *ʾArur makkeh reʿehu ba-sater* (אָרוּר מַכֵּה רֵעֵהוּ בַּסָּתֶר) — frappé de dysfonctionnement, celui qui frappe son prochain ==à couvert== (*Deutéronome* 27:24). C'est de là aussi qu'on vient chuchoter l'appel à servir d'autres **ʾelohim** (*Deutéronome* 13:7), qui est le premier emploi du mot dans le corpus.
 
-De l'autre, l'abri. *Yosheḇ be-seter ʿElyon* (יֹשֵׁב בְּסֵתֶר עֶלְיוֹן) — celui qui habite ==au couvert du Très-Haut== (*Psaumes* 91:1). Et **YHWH** lui-même : *ʾattah seter li* (אַתָּה סֵתֶר לִי), « ==tu es mon couvert== » (*Psaumes* 32:7).
+De l'autre, l'abri. *Yosheḇ be-seter ʿElyon* (יֹשֵׁב בְּסֵתֶר עֶלְיוֹן) — celui qui habite ==au couvert du Très-Haut== (*Psaumes* 91:1). Et **YHWH** lui-même : « *ʾattah seter li* » (אַתָּה סֵתֶר לִי), « *==tu es mon couvert==* » (*Psaumes* 32:7).
 
 ==Le même mot.== Rien dans le vocable ne dit si ce qui s'y tient est **toḇ** ou **raʿ** ; il dit seulement ==qu'on n'y est pas vu==. Ce qui juge, c'est ce qu'on y fait.
 
@@ -46,9 +46,9 @@ De l'autre, l'abri. *Yosheḇ be-seter ʿElyon* (יֹשֵׁב בְּסֵתֶר �
 
 Deux gestes, et ils ne se contredisent pas.
 
-Il ==prend== le **seter** pour sa présence : *yashet ḥoshekh sitro* (יָשֶׁת חֹשֶׁךְ סִתְרוֹ), « il pose les ténèbres, son couvert » (*Psaumes* 18:12). Le §6 dit pourquoi ce n'est pas une dérobade : un contact non médiatisé entre deux densités inégales détruit ce qui est le moins dense. ==Le couvert est ce qui rend l'approche survivable==, et c'est le même office que le *raqiaʿ* tient à l'échelle du cosmos.
+Il ==prend== le **seter** pour sa présence : « *yashet ḥoshekh sitro* » (יָשֶׁת חֹשֶׁךְ סִתְרוֹ), « *il pose les ténèbres, son couvert* » (*Psaumes* 18:12). Le §6 dit pourquoi ce n'est pas une dérobade : un contact non médiatisé entre deux densités inégales détruit ce qui est le moins dense. ==Le couvert est ce qui rend l'approche survivable==, et c'est le même office que le *raqiaʿ* tient à l'échelle du cosmos.
 
-Il ==refuse== le **seter** pour son **daḇar** : *loʾ ḇa-seter dibbarti* (לֹא בַסֵּתֶר דִּבַּרְתִּי), « je n'ai pas parlé à couvert » (*Ésaïe* 45:19).
+Il ==refuse== le **seter** pour son **daḇar** : « *loʾ ḇa-seter dibbarti* » (לֹא בַסֵּתֶר דִּבַּרְתִּי), « *je n'ai pas parlé à couvert* » (*Ésaïe* 45:19).
 
 C'est une distinction que le français perd tout entière, faute d'avoir deux mots : ==ce qui se dérobe au regard n'est pas ce qui se dérobe à l'oreille==. Sa présence est voilée ; sa parole, jamais.
 
@@ -56,9 +56,9 @@ C'est une distinction que le français perd tout entière, faute d'avoir deux mo
 
 Deux scènes pour finir, et elles se répondent.
 
-Un **naḇiʾ** debout devant un roi : *ʾattah ʿasita ḇa-sater* (אַתָּה עָשִׂיתָ בַסָּתֶר) — « toi, tu as fait cela ==à couvert== » — et moi, dit **YHWH**, je ferai cette chose devant tout le peuple et *neged hashamesh* (וְנֶגֶד הַשָּׁמֶשׁ), ==devant le soleil== (*2 Samuel* 12:12). Le **seter** n'est pas puni : il est ==retourné==. Ce qui fut fait sans témoin sera refait avec le plus grand témoin qu'il y ait.
+Un **naḇiʾ** debout devant un roi : « *ʾattah ʿasita ḇa-sater* » (אַתָּה עָשִׂיתָ בַסָּתֶר) — « *toi, tu as fait cela ==à couvert==* » — et moi, dit **YHWH**, je ferai cette chose devant tout le peuple et *neged ha-shamesh* (וְנֶגֶד הַשָּׁמֶשׁ), ==devant le soleil== (*2 Samuel* 12:12). Le **seter** n'est pas puni : il est ==retourné==. Ce qui fut fait sans témoin sera refait avec le plus grand témoin qu'il y ait.
 
-Et la table de la femme insensée : *we-leḥem setarim yinʿam* (וְלֶחֶם סְתָרִים יִנְעָם), « et le pain des couverts est doux » (*Proverbes* 9:17). ==Le pluriel tranche la question== : des endroits, au pluriel, jamais des savoirs. On ne met pas des secrets au pluriel dans une assiette.
+Et la table de la femme insensée : « *we-leḥem setarim yinʿam* » (וְלֶחֶם סְתָרִים יִנְעָם), « *et le pain des couverts est doux* » (*Proverbes* 9:17). ==Le pluriel tranche la question== : des endroits, au pluriel, jamais des savoirs. On ne met pas des secrets au pluriel dans une assiette.
 
 ## Ce que le grec en a fait, et ce que ça nous a coûté
 
