@@ -854,3 +854,18 @@ README disait encore que seul le verrouillé voyage, et ignorait
 `docs/schemas/`, rendus par `diagrams/render.py` de `ONTBible/.github`. Un
 changement de ce style se reporte ici en relançant le rendu.
 
+## #223 · Ranger les schémas du README dans docs/diagrams/, sous des noms anglais
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Demande de la manageuse : les noms de fichiers et de dossiers
+s'écrivent en anglais, et le site comme la page de l'org rangent leurs schémas
+dans `diagrams/`. #221 les avait mis dans `docs/schemas/`, sous des noms
+français : `chaine`, `arbre`, `couches`, `garde` deviennent `chain`, `tree`,
+`layers`, `guard`.
+
+**Ce que ça engage.** Rien chez les voisins. Le README suit, et la commande de
+rendu en tête de chaque `.d2` aussi.
+
