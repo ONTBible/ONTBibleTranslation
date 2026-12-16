@@ -27,7 +27,7 @@ ne portait pas.
 Un mot inutile qui paraît seize fois dans le corpus écrit ==fait quelque
 chose==. Il reste à voir quoi.
 
-## Il isole
+### Il isole
 
 Premier office. Le pronom ==détache quelqu'un== de ce qui l'entoure et lui met
 la chose sur les épaules.
@@ -49,7 +49,7 @@ versets où **ʾElohim** est le sujet de tout, ==l'homme est nommé==.
 
 L'ouvrage était décrit ; le pronom le remet dans des mains.
 
-## Il accroche une liste au verbe
+### Il accroche une liste au verbe
 
 Deuxième office, et celui-là est ==une nécessité mécanique== de la langue.
 
@@ -65,7 +65,7 @@ les siens — pour entrer, pour être appelé, pour sortir. ==Le pronom y est la
 tête d'une liste==, rien de plus, et c'est bon à savoir : toutes les occurrences
 ne sont pas emphatiques.
 
-## Il tient lieu de verbe
+### Il tient lieu de verbe
 
 Troisième office, et c'est le plus étranger pour un francophone.
 

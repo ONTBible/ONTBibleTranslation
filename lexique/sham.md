@@ -20,7 +20,7 @@ fin.
 Cette fiche ne prétendra pas qu'il cache une profondeur. ==Il n'en cache pas.==
 Elle existe pour deux autres raisons, et toutes deux sont mécaniques.
 
-## Il s'écrit comme le mot le plus lourd du corpus
+### Il s'écrit comme le mot le plus lourd du corpus
 
 Regardez ces deux mots :
 
@@ -41,7 +41,7 @@ signifie, il dit quel mot c'est==. Sans lui, un lecteur qui touche le mot dans u
 verset hébreu arriverait ==une fois sur deux sur la mauvaise fiche==, et rien ne
 le lui dirait.
 
-## Il rattrape ce que l'hébreu ne peut pas dire autrement
+### Il rattrape ce que l'hébreu ne peut pas dire autrement
 
 Voici la seconde raison, et c'est un fait de langue qu'on ne remarque qu'en le
 cherchant.

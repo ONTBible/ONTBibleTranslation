@@ -5,13 +5,27 @@
 
 ---
 
-Titre & **shem** — *Sefar Gibbaraya* (סְפַר גִּבָּרַיָּא) : « le Livre des **gibbarayaʾ** — des puissants, des démesurés ». Titre araméen ; le français « Livre des Géants » n'est qu'un pont, car **gibbarayaʾ** n'est pas « géants » (voir *Repères*).
-*Régime d'auteur* — Restitution (aucun auteur nommé ; provenance hénochienne — *voir plus bas*).
-*Thème* — Que devient le monde quand les gardiens du seuil quittent leur garde ?
-*Date d'émergence* — les jours anciens d'avant le **mabbul**, à la descente des **ʿirin** (la réalité).
-*Date de consignation* — copies araméennes de Qumrân (~IIᵉ–Iᵉʳ s. av. l'ère) ; recensions manichéennes ultérieures (l'écrit).
+## Titre & **shem**
 
----
+*Sefar Gibbaraya* (סְפַר גִּבָּרַיָּא) : « le Livre des **gibbarayaʾ** — des puissants, des démesurés ». Titre araméen ; le français « Livre des Géants » n'est qu'un pont, car **gibbarayaʾ** n'est pas « géants » (voir *Repères*).
+
+## Régime d'auteur
+
+Restitution (aucun auteur nommé ; provenance hénochienne).
+
+*Restitution* (voir standard §A). Ce livre n'a *aucun auteur nommé*. Il appartient au courant *hénochien* : il présuppose le récit des **ʿirin** de *==Ḥanokh==* 6-16 et le déploie. Comme pour toute la littérature de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], le nom marque la *provenance et l'autorité* d'une vérité — le savoir du scribe céleste qui « *marche avec **ʾElohim*** » (*Genèse* 5:24) —, non un scribe physique. Ce n'est pas une fraude : c'est déclarer que cette vérité appartient au courant de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], témoin des choses cachées.
+
+## Thème
+
+Que devient le monde quand les gardiens du seuil quittent leur garde ?
+
+## Date d'émergence
+
+Les jours anciens d'avant le **mabbul**, à la descente des **ʿirin** (la réalité).
+
+## Date de consignation
+
+Copies araméennes de Qumrân (~IIᵉ–Iᵉʳ s. av. l'ère) ; recensions manichéennes ultérieures (l'écrit).
 
 ## Contexte historique
 
@@ -25,10 +39,6 @@ Dans l'ordre canonique ONT, ce livre est le *n° 37*, dans les *Ketouvim* (mode 
 - *consignation* : les copies araméennes que nous tenons sont des IIᵉ–Iᵉʳ siècles avant l'ère.
 
 Dater ce livre « de l'époque de Mani » parce que ses versions les plus complètes sont manichéennes, ce serait prendre la dernière copie pour l'origine.
-
-## Régime d'auteur
-
-*Restitution* (voir standard §A). Ce livre n'a *aucun auteur nommé*. Il appartient au courant *hénochien* : il présuppose le récit des **ʿirin** de *==Ḥanokh==* 6-16 et le déploie. Comme pour toute la littérature de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], le nom marque la *provenance et l'autorité* d'une vérité — le savoir du scribe céleste qui « *marche avec **ʾElohim*** » (*Genèse* 5:24) —, non un scribe physique. Ce n'est pas une fraude : c'est déclarer que cette vérité appartient au courant de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]], témoin des choses cachées.
 
 ## But
 

@@ -22,7 +22,7 @@ C'est un petit mot ordinaire, et cette fiche ne lui prêtera pas de mystère.
 ==Le français le rend sans perte== avec « encore ». Ce qu'il faut savoir tient en
 un point, et c'est ce qui arrive quand on le nie.
 
-## Nié, il ferme
+### Nié, il ferme
 
 Voici le point. Sous la négation — *loʾ ʿod* —, le mot ne dit pas « pas encore ».
 Il dit ==plus jamais==. La continuation qu'il portait devient ==une porte
@@ -42,7 +42,7 @@ continuation, retourné, devient le mot de l'irrévocable.
 Retenez-le, parce que le corpus y reviendra : quand un texte hébreu veut fermer
 définitivement quelque chose, c'est souvent ce mot-là qu'il emploie.
 
-## Affirmé, il tient une position
+### Affirmé, il tient une position
 
 L'autre emploi est aussi discret et vaut d'être vu.
 

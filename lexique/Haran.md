@@ -28,7 +28,7 @@ Haran est ==le premier du corpus à casser cet ordre==. *ʿal-penei Teraḥ ʾav
 
 Le récit ne dit pas de quoi il meurt. Il dit ==où== : *be-erets moladeto*, dans le pays de sa naissance. Et c'est le mot même que **YHWH** emploiera au premier verset de *Bereshit* 12 pour ordonner à son frère d'en sortir — *mi-moladetekha*, « de ta terre natale ». ==Ce dont [[ʾAvraham]] devra sortir est ce dans quoi son frère est mort.==
 
-## Ce qu'il laisse
+### Ce qu'il laisse
 
 Trois enfants, et pas de ligne à lui.
 

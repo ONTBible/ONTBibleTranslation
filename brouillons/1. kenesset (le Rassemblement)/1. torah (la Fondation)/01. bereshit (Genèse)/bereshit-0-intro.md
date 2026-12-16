@@ -5,14 +5,35 @@
 
 ---
 
-Titre & **shem** — *Bereshit* (בְּרֵאשִׁית) : le premier mot du livre, devenu son nom. *Be-*, « dans », et *reʾshit*, de la racine ראשׁ — ==la tête==, ce qui vient en tête. Le mot ==ne porte pas d'article== : l'hébreu ne dit pas « au commencement », il dit ==un commencer==, et la première **parashah** s'ouvre donc sur « Quand ». Le nom français, *Genèse*, vient du grec *genesis*, par lequel la Septante rend les *toledot*, les engendrements. Le nom grec retient ==la formule qui structure le livre== ; le nom hébreu, ==le geste qui l'ouvre==.
-*Régime d'auteur* — Restitution : la Torah est mosaïque par autorité et par provenance, non par chaque trait de plume (*voir plus bas*).
-*Thème* — Comment ce qui était là sans fonction devient-il un monde — et à qui ce monde est-il confié quand l'ordre se défait ?
-*Date d'émergence* — le commencement lui-même, puis les générations que le livre compte de l'**ʾAdam** à Yosef. Il se date de l'intérieur, en vies d'hommes, et aucun calendrier du dehors ne le contient.
-*Date de transmission* — ce qui se récitait avant de s'écrire : des généalogies, des noms qu'on explique, des lieux qu'on montre encore « jusqu'à ce jour ». Au Second Temple, le livre circule entier : Qumrân en garde des copies, et *Yovelim* le récrit.
-*Date de consignation* — pas d'une seule main, et la Torah le laisse voir (*voir plus bas*). Le plus ancien témoin complet est le codex de Leningrad, du début du XIᵉ siècle ; les plus anciens fragments viennent de Qumrân, plus de mille ans avant lui.
+## Titre & **shem**
 
----
+*Bereshit* (בְּרֵאשִׁית) : le premier mot du livre, devenu son nom. *Be-*, « dans », et *reʾshit*, de la racine ראשׁ — ==la tête==, ce qui vient en tête. Le mot ==ne porte pas d'article== : l'hébreu ne dit pas « au commencement », il dit ==un commencer==, et la première **parashah** s'ouvre donc sur « Quand ». Le nom français, *Genèse*, vient du grec *genesis*, par lequel la Septante rend les *toledot*, les engendrements. Le nom grec retient ==la formule qui structure le livre== ; le nom hébreu, ==le geste qui l'ouvre==.
+
+## Régime d'auteur
+
+Restitution : la Torah est mosaïque par autorité et par provenance, non par chaque trait de plume.
+
+*Restitution.* *Bereshit* ne nomme pas son auteur, et rien de ce qu'il raconte ne se passe sous les yeux de [[Mosheh]] : tout y précède sa naissance. Le livre appartient pourtant à la Torah que le corpus entier rattache à lui — « *le livre de la Torah de Mosheh* », disent *Yehoshua* et *Nehemyah*.
+
+Ce rattachement est une ==autorité==, non une signature, et la Torah le laisse voir elle-même. *Devarim* raconte la mort et l'ensevelissement de Mosheh : on n'écrit pas sa propre mort. *Genèse* 12:6 note que « *le [[Kenaʿani]] était alors dans le pays* » — un regard qui sait que ce n'est plus le cas. Et les Sages le savaient bien avant nous : le Talmud attribue à [[Yehoshuaʿ-fils-de-Nun|Yehoshuaʿ]] les derniers versets de la Torah (*Bava Batra* 14b-15a).
+
+Le régime dit donc ==à qui appartient== ce qui est transmis, non quelle main a tenu le calame. Pour *Bereshit*, cela veut dire une chose précise : tout ce que le livre rapporte s'est passé avant Mosheh, et il le rend sous l'autorité de celui à qui **YHWH** parlait face à face.
+
+## Thème
+
+Comment ce qui était là sans fonction devient-il un monde — et à qui ce monde est-il confié quand l'ordre se défait ?
+
+## Date d'émergence
+
+Le commencement lui-même, puis les générations que le livre compte de l'**ʾAdam** à Yosef. Il se date de l'intérieur, en vies d'hommes, et aucun calendrier du dehors ne le contient.
+
+## Date de transmission
+
+Ce qui se récitait avant de s'écrire : des généalogies, des noms qu'on explique, des lieux qu'on montre encore « jusqu'à ce jour ». Au Second Temple, le livre circule entier : Qumrân en garde des copies, et *Yovelim* le récrit.
+
+## Date de consignation
+
+Pas d'une seule main, et la Torah le laisse voir (*voir plus bas*). Le plus ancien témoin complet est le codex de Leningrad, du début du XIᵉ siècle ; les plus anciens fragments viennent de Qumrân, plus de mille ans avant lui.
 
 ## Contexte historique
 
@@ -23,14 +44,6 @@ Titre & **shem** — *Bereshit* (בְּרֵאשִׁית) : le premier mot du liv
 *La même opération court tout le livre.* [[Bavel]], que ses bâtisseurs disaient « porte des dieux », reçoit en *Bereshit* 11 une autre étymologie : *balal*, la confusion. Le récit ne réfute pas la ville ; il ==lui retire son nom==, et lui en donne un qui dit ce qu'elle a produit.
 
 *Le Temple avant le Temple.* Chez ces mêmes voisins, une demeure divine s'achevait en sept jours, et le dieu, l'ouvrage fini, ==y prenait place== : le repos d'un dieu n'était pas sa fatigue, c'était son installation. *Bereshit* 1 a cette forme, et l'ONT la rend : au septième jour, **ʾElohim** ==marque une cessation==, il ne se repose pas. Le cosmos n'est pas une usine dont on sort un produit ; c'est un Temple qu'on inaugure. Le Jardin en sera le lieu le plus intérieur, et *Yovelim* l'appellera en toutes lettres le Saint des Saints.
-
-## Régime d'auteur
-
-*Restitution.* *Bereshit* ne nomme pas son auteur, et rien de ce qu'il raconte ne se passe sous les yeux de [[Mosheh]] : tout y précède sa naissance. Le livre appartient pourtant à la Torah que le corpus entier rattache à lui — « *le livre de la Torah de Mosheh* », disent *Yehoshua* et *Nehemyah*.
-
-Ce rattachement est une ==autorité==, non une signature, et la Torah le laisse voir elle-même. *Devarim* raconte la mort et l'ensevelissement de Mosheh : on n'écrit pas sa propre mort. *Genèse* 12:6 note que « *le [[Kenaʿani]] était alors dans le pays* » — un regard qui sait que ce n'est plus le cas. Et les Sages le savaient bien avant nous : le Talmud attribue à [[Yehoshuaʿ-fils-de-Nun|Yehoshuaʿ]] les derniers versets de la Torah (*Bava Batra* 14b-15a).
-
-Le régime dit donc ==à qui appartient== ce qui est transmis, non quelle main a tenu le calame. Pour *Bereshit*, cela veut dire une chose précise : tout ce que le livre rapporte s'est passé avant Mosheh, et il le rend sous l'autorité de celui à qui **YHWH** parlait face à face.
 
 ## But
 

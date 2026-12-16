@@ -5,13 +5,29 @@
 
 ---
 
-Titre & **shem** — *Toledot Adam ve-Ḥawwah* (תּוֹלְדוֹת אָדָם וְחַוָּה) : « les engendrements / le récit d'**ʾAdam** et de [[Ḥawwah]] ».
-*Régime d'auteur* — Restitution (aucun auteur nommé ; *voir plus bas*).
-*Thème* — Qu'est devenue l'humanité après la rupture avec la présence ?
-*Date d'émergence* — dès le Jardin d'ʿEden, à la rupture (la réalité).
-*Date de consignation* — ~Iᵉʳ s. de l'ère (recension grecque) ; témoins médiévaux (l'écrit).
+## Titre & **shem**
 
----
+*Toledot Adam ve-Ḥawwah* (תּוֹלְדוֹת אָדָם וְחַוָּה) : « les engendrements / le récit d'**ʾAdam** et de [[Ḥawwah]] ».
+
+## Régime d'auteur
+
+Restitution (aucun auteur nommé).
+
+*Restitution* (voir standard §A). Ce livre n'a *aucun auteur nommé* et n'est écrit ni de la main d'**ʾAdam** ni de celle de Mosheh : c'est un *tradent* qui *restitue une vérité courante* — la mémoire de ce qu'il advint d'**ʾAdam** et de [[Ḥawwah]], telle qu'elle circulait au Second Temple. Le nom du livre marque la *provenance* de la vérité (le couple originel), non un scribe.
+
+Ce régime n'est pas un défaut du livre — c'est sa nature. De même que la Torah est mosaïque par *autorité* et non par chaque trait de plume (*Devarim* 34 raconte la mort de Mosheh ; *Bava Batra* 14b le reconnaît depuis toujours), la Vie d'Adam et Ève est adamique par *provenance*, non par signature.
+
+## Thème
+
+Qu'est devenue l'humanité après la rupture avec la présence ?
+
+## Date d'émergence
+
+Dès le Jardin d'ʿEden, à la rupture (la réalité).
+
+## Date de consignation
+
+~Iᵉʳ s. de l'ère (recension grecque) ; témoins médiévaux (l'écrit).
 
 ## Contexte historique
 
@@ -25,12 +41,6 @@ Dans l'ordre canonique ONT, ce livre est le *n° 36*, dans les *Ketouvim* (mode 
 - *consignation* : le témoin grec est mis par écrit vers le *Iᵉʳ siècle* de l'ère, et copié au Moyen Âge.
 
 Dater ce livre « du XIᵉ siècle » parce que c'est l'âge du manuscrit, ce serait scruter la tombe et manquer le corps.
-
-## Régime d'auteur
-
-*Restitution* (voir standard §A). Ce livre n'a *aucun auteur nommé* et n'est écrit ni de la main d'**ʾAdam** ni de celle de Mosheh : c'est un *tradent* qui *restitue une vérité courante* — la mémoire de ce qu'il advint d'**ʾAdam** et de [[Ḥawwah]], telle qu'elle circulait au Second Temple. Le nom du livre marque la *provenance* de la vérité (le couple originel), non un scribe.
-
-Ce régime n'est pas un défaut du livre — c'est sa nature. De même que la Torah est mosaïque par *autorité* et non par chaque trait de plume (*Devarim* 34 raconte la mort de Mosheh ; *Bava Batra* 14b le reconnaît depuis toujours), la Vie d'Adam et Ève est adamique par *provenance*, non par signature.
 
 ## But
 

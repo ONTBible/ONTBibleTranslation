@@ -13565,3 +13565,27 @@ vault).
 | `ONTBibleTranslation` | huit puces au §2.5 |
 | `ONTBibleApp` | émettre les fiches de vocabulaire et les joindre par Strong ; iOS et Android les ouvrent depuis le mot hébreu |
 | `ONTBibleWebapp` | la même ouverture sur le site, une fois le pipeline prêt |
+
+## 17 décembre 2026 — une vraie hiérarchie de titres, pour des yeux qui en ont besoin
+
+**Ce qui traverse** : demande de l'auteur, *« tu sais toi-même que mes yeux ont
+besoin d'aide »*. Un vrai titre est rendu plus gros, l'œil s'y pose, et VoiceOver
+parcourt une page titre par titre ; une étiquette en italique n'est rien de
+tout cela.
+
+- **Les feuilles d'introduction** prennent un `##` par section : *Titre*,
+  *Régime d'auteur*, *Thème*, les *Dates*, puis *Contexte historique*… Le
+  *Régime d'auteur* se disait deux fois ; au sélecteur, « Fondre en une
+  section » : la phrase courte ouvre la section, le développement suit (§2.7).
+- **Les fiches** passent en `###` une section qui est une partie de la
+  précédente : les épisodes sous « Ce que le corpus en fait », les emplois
+  qu'une section annonce. Prononciation, Formes, Source, Voir aussi et « Ce sur
+  quoi… » restent des `##` sans sous-titre — le pipeline lit `## Formes` et
+  `## Source`.
+- La note de prononciation écrivait encore le het en *ch* ; elle écrit *ḥ*.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | 5 feuilles d'introduction, 10 fiches, §2.7 |
+| `ONTBibleApp` | rendre `##` et `###` nettement distincts (taille, couleur) dans les introductions, les fiches et les ḥuqqot |
+| `ONTBibleWebapp` | la même distinction, là où le site affiche ces pages |
