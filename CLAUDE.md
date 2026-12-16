@@ -542,7 +542,7 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   faut la voir : Mitsrayim courbe (*Genèse* 15:13), **YHWH** entend la courbée
   (*Genèse* 16:11), et le plus courbé de tous est celui qui affrontera Pharaon
   (*Nombres* 12:3).
-- `**gavah**` / `**gavoah**` / `**govah**` — intraduisible depuis le 12 septembre
+- `**gavah**` — intraduisible depuis le 12 septembre
   2026 : ==s'élever, être haut== (גָּבַהּ). ==L'exact opposé de **ʿanaw**==, et
   c'est pourquoi les deux sont déclarés ensemble : l'un est courbé, l'autre se
   dresse. Non « orgueilleux », qui nomme un défaut de caractère — l'hébreu dit
@@ -551,7 +551,9 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   hauteur elle-même ; *gavah* (34) est le mouvement de s'élever. ==Rien n'y est
   moral tant qu'on ne dit pas ce qui s'élève== : une tour qui monte est *gavoah*
   sans être coupable, et c'est le **lev** qui monte qui l'est.
-- `**gavar**` / `**gever**` — intraduisible : ==l'emporter, être le plus fort==
+- `**gavoah**` — intraduisible : ==ce qui est haut== (גָּבֹהַּ), 37 emplois — une montagne, un arbre, un mur, un **lev**. Sa famille est déclarée sous **gavah** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **gavah**.
+- `**govah**` — intraduisible : ==la hauteur elle-même== (גֹּבַהּ), 17 emplois. Elle passe à l'intérieur — *govah lev*, *govah ruaḥ* — là où la **qomah** ne passe presque jamais. Sa famille est déclarée sous **gavah** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **gavah**.
+- `**gavar**` — intraduisible : ==l'emporter, être le plus fort==
   (גָּבַר). La famille de **gevurah** et de **gibbor**, que le §2.5 déclare déjà,
   et qu'il faut prendre entière. *Gever* (65 emplois) est ==l'homme en tant qu'il
   prévaut== — un autre mot qu'**ʾish**, qui dit la relation, et qu'**ʾadam**, qui
@@ -559,6 +561,7 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   ⚠️ ==*Gever* a un homographe, et il est dans la Torah== : `6100`, *ʿEtsyon
   Gever*, le port d'Edom — sept emplois dont *Nombres* 33:35-36 et *Deutéronome*
   2:8. ==Mêmes consonnes, mêmes voyelles== : seul le numéro les sépare.
+- `**gever**` — intraduisible : ==l'homme en tant qu'il prévaut== (גֶּבֶר), 65 emplois. ⚠️ *ʿEtsyon Gever* (6100) a les mêmes lettres et les mêmes voyelles. Sa famille est déclarée sous **gavar** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **gavar**.
 - `**geveret**` — intraduisible : ==celle qui l'emporte dans sa maison== (גְּבֶרֶת),
   9 emplois. C'est ==le mot de *Bereshit* 16==, où il paraît trois fois et
   s'apparie à **shifḥah** : Hagar change de sphère, et les deux mots nomment les
@@ -590,7 +593,7 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   la fiche le porte. 347 emplois, et il dit souvent ==l'accession== plus que
   l'exercice : *vayimlokh tachtav*, il régna à sa place, est la formule des
   listes royales.
-- `**malkhut**` / `**mamlakhah**` / `**melukhah**` — intraduisible : ==l'exercice
+- `**malkhut**` — intraduisible : ==l'exercice
   et le domaine de la royauté== (מַלְכוּת · מַמְלָכָה · מְלוּכָה). Trois mots
   pour ce que le français dit par « royaume » et « royauté ». ==La répartition est mesurée, et
   elle est grammaticale avant d'être sémantique== — relevée sur les 232 emplois
@@ -615,6 +618,8 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   l'écart pouvait n'être qu'un effet d'époque. ==Les Chroniques emploient les
   deux dans le même livre==, et la distinction y tient — zéro pluriel et 57 % de
   suffixes pour l'une, 27 % de pluriels et zéro suffixe pour l'autre.
+- `**mamlakhah**` — intraduisible : ==le territoire de la royauté== (מַמְלָכָה), 117 emplois : elle se pluralise, et on la compte en villes. Sa famille est déclarée sous **malkhut** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **malkhut**.
+- `**melukhah**` — intraduisible : ==la royauté en tant qu'elle se transmet== (מְלוּכָה), 24 emplois : jamais de pluriel, jamais de suffixe. Sa famille est déclarée sous **malkhut** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **malkhut**.
 - `**malkah**` — intraduisible : ==celle qui règne== (מַלְכָּה), 35 emplois.
   À distinguer de `**geveret**`, qui l'emporte ==dans sa maison==, et de
   *gevirah*, qui est ==la mère du roi== : trois positions féminines que le
@@ -651,13 +656,15 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   38 des 49 emplois sont ==au hiphil== : on ne reconnaît pas passivement, ==on
   fait la reconnaissance==. C'est ce qui le sépare de la **binah** — elle va du
   dehors vers le dedans, lui ==du dedans vers le dehors==.
-- `**gazaz**` / `**gez**` / `**gizzah**` — intraduisible : ==tondre, retrancher
+- `**gazaz**` — intraduisible : ==tondre, retrancher
   ce qui a poussé== (גָּזַז). Non « tondre » au sens du métier : le mot dit
   ==l'acte de séparer d'un vivant ce qu'il a produit==, et il sert pour la laine
   comme pour l'herbe fauchée. *Gez* (4 emplois) est ==la tonte== — la chose
   retranchée ; *gizzah* (7) est ==la toison==, celle que Gidʿon étend sur l'aire.
   La tonte est une fête dans le corpus, et c'est le moment où un troupeau rend
   ce qu'il a fait pousser ==sans qu'on ait à le tuer==.
+- `**gez**` — intraduisible : ==la tonte==, la chose retranchée (גֵּז), 4 emplois. Sa famille est déclarée sous **gazaz** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **gazaz**.
+- `**gizzah**` — intraduisible : ==la toison== (גִּזָּה), 7 emplois — celle que Gidʿon étend sur l'aire. Sa famille est déclarée sous **gazaz** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **gazaz**.
 - `**qum**` — intraduisible : ==se lever, tenir debout== (קוּם). 627 emplois :
   c'est ==l'un des verbes les plus employés du corpus==, et c'est la racine de
   **maqom**, le lieu qui maintient debout ce qui s'y trouve. Non « se lever » au
@@ -679,7 +686,7 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   La **qomah** est ==la mesure où l'élévation a lieu==, non l'élévation.
   Relevé le 12 septembre 2026 par l'agent qui écrivait la fiche, contre la
   puce que je venais d'écrire : ==je l'avais déduite au lieu de la mesurer==.
-- `**kalah**` / `**kalleh**` / `**kalil**` — intraduisible depuis le 12 septembre
+- `**kalah**` / `**kalleh**` — intraduisible depuis le 12 septembre
   2026 : ==mener à son terme== (כָּלָה). ==Cette déclaration retire le rendu que
   le §3.1 lui fixait==, « atteindre leur plénitude » — comme la décision du
   25 août l'avait fait pour **ḥataʾ**. Le motif est le même : le français doit
@@ -689,6 +696,7 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   (15) est ==ce qui est entier==, et c'est le mot de l'**ʿolah** consumée en
   totalité. ==Même racine que **kli**== — ce qui contient et ce qui mène à
   complétion sont un seul geste, et c'est ce que la puce de **kli** posait déjà.
+- `**kalil**` — intraduisible : ==ce qui est entier== (כָּלִיל), 15 emplois — le mot de l'**ʿolah** consumée en totalité. Sa famille est déclarée sous **kalah** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **kalah**.
 
 **La majuscule d'un intraduisible — décision de l'auteur du 16 décembre 2026.**
 Elle tient en une phrase :

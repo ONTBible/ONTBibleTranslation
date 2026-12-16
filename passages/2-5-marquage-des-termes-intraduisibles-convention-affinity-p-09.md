@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `105f3f7eef363d5d`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `eed221475cac7ce8`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - `**tardemah**` — intraduisible depuis le 20 septembre 2026 : ==la torpeur qui
   tombe== (תַּרְדֵּמָה). Non « sommeil profond », qui est un sommeil qu'on a, ni
@@ -33,13 +33,15 @@
   38 des 49 emplois sont ==au hiphil== : on ne reconnaît pas passivement, ==on
   fait la reconnaissance==. C'est ce qui le sépare de la **binah** — elle va du
   dehors vers le dedans, lui ==du dedans vers le dehors==.
-- `**gazaz**` / `**gez**` / `**gizzah**` — intraduisible : ==tondre, retrancher
+- `**gazaz**` — intraduisible : ==tondre, retrancher
   ce qui a poussé== (גָּזַז). Non « tondre » au sens du métier : le mot dit
   ==l'acte de séparer d'un vivant ce qu'il a produit==, et il sert pour la laine
   comme pour l'herbe fauchée. *Gez* (4 emplois) est ==la tonte== — la chose
   retranchée ; *gizzah* (7) est ==la toison==, celle que Gidʿon étend sur l'aire.
   La tonte est une fête dans le corpus, et c'est le moment où un troupeau rend
   ce qu'il a fait pousser ==sans qu'on ait à le tuer==.
+- `**gez**` — intraduisible : ==la tonte==, la chose retranchée (גֵּז), 4 emplois. Sa famille est déclarée sous **gazaz** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **gazaz**.
+- `**gizzah**` — intraduisible : ==la toison== (גִּזָּה), 7 emplois — celle que Gidʿon étend sur l'aire. Sa famille est déclarée sous **gazaz** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **gazaz**.
 - `**qum**` — intraduisible : ==se lever, tenir debout== (קוּם). 627 emplois :
   c'est ==l'un des verbes les plus employés du corpus==, et c'est la racine de
   **maqom**, le lieu qui maintient debout ce qui s'y trouve. Non « se lever » au
@@ -61,7 +63,7 @@
   La **qomah** est ==la mesure où l'élévation a lieu==, non l'élévation.
   Relevé le 12 septembre 2026 par l'agent qui écrivait la fiche, contre la
   puce que je venais d'écrire : ==je l'avais déduite au lieu de la mesurer==.
-- `**kalah**` / `**kalleh**` / `**kalil**` — intraduisible depuis le 12 septembre
+- `**kalah**` / `**kalleh**` — intraduisible depuis le 12 septembre
   2026 : ==mener à son terme== (כָּלָה). ==Cette déclaration retire le rendu que
   le §3.1 lui fixait==, « atteindre leur plénitude » — comme la décision du
   25 août l'avait fait pour **ḥataʾ**. Le motif est le même : le français doit
@@ -71,3 +73,4 @@
   (15) est ==ce qui est entier==, et c'est le mot de l'**ʿolah** consumée en
   totalité. ==Même racine que **kli**== — ce qui contient et ce qui mène à
   complétion sont un seul geste, et c'est ce que la puce de **kli** posait déjà.
+- `**kalil**` — intraduisible : ==ce qui est entier== (כָּלִיל), 15 emplois — le mot de l'**ʿolah** consumée en totalité. Sa famille est déclarée sous **kalah** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **kalah**.

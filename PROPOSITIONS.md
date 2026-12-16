@@ -1047,3 +1047,20 @@ c'était un reste d'avant la réforme, que `ʾ` et `y` remplacent. Closes #246.
 
 **Ce que ça engage.** Aucune clé ne change. Le journal de #243 est corrigé pour
 *ʿAmos*.
+
+## #249 · Huit formes reçoivent leur puce, et le vocabulaire deviendra touchable
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Le rapport de build liste les fiches qu'aucun lecteur n'atteint.
+Huit sont des formes rangées sous un autre lemme par leur puce du §2.5 :
+*gavoah*, *govah*, *gever*, *gez*, *gizzah*, *kalil*, *mamlakhah*,
+*melukhah*. Elles reçoivent leur puce, comme **tov meʾod** le 12 septembre
+2026. Les 52 autres sont du vocabulaire courant ; l'auteur a décidé de les
+rendre touchables par le mot hébreu (« Les rendre touchables »), travail des
+clients. Closes #248.
+
+**Ce que ça engage.** Le glossaire émis passe de 163 à 171 entrées. Un lecteur
+qui touche **gever** ouvre désormais sa fiche, non celle de **gavar**.

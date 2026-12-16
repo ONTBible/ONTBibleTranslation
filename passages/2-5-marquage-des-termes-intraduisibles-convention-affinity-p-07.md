@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 7. Empreinte de la section : `105f3f7eef363d5d`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 7. Empreinte de la section : `eed221475cac7ce8`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - `**ḥokhmah**` — intraduisible : la compétence qui fait aboutir (חָכְמָה). Non « sagesse » (contemplation, catégorie grecque) : la **ḥokhmah** est ==opératoire==. C'est elle dont Betsalel est rempli pour bâtir le Mishkan, elle qu'ont le tisserand, le marin, le forgeron. Elle ajuste une chose à sa destination — l'opération dont **tov** est le résultat. Locus définitif *Ésaïe* 11:2.
 - `**binah**` — intraduisible : le discernement qui ==sépare entre== (בִּינָה). De *bin*, apparenté à *bein* (בֵּין) — « entre ». Non « intelligence » ni « compréhension » : la **binah** ne saisit pas un contenu, elle trace une frontière — le geste même par lequel **ʾElohim** sépare en *Bereshit* 1. Elle est à la **ḥokhmah** ce que distinguer est à réussir. Locus définitif *Ésaïe* 11:2.
@@ -44,7 +44,7 @@
   faut la voir : Mitsrayim courbe (*Genèse* 15:13), **YHWH** entend la courbée
   (*Genèse* 16:11), et le plus courbé de tous est celui qui affrontera Pharaon
   (*Nombres* 12:3).
-- `**gavah**` / `**gavoah**` / `**govah**` — intraduisible depuis le 12 septembre
+- `**gavah**` — intraduisible depuis le 12 septembre
   2026 : ==s'élever, être haut== (גָּבַהּ). ==L'exact opposé de **ʿanaw**==, et
   c'est pourquoi les deux sont déclarés ensemble : l'un est courbé, l'autre se
   dresse. Non « orgueilleux », qui nomme un défaut de caractère — l'hébreu dit
@@ -53,7 +53,9 @@
   hauteur elle-même ; *gavah* (34) est le mouvement de s'élever. ==Rien n'y est
   moral tant qu'on ne dit pas ce qui s'élève== : une tour qui monte est *gavoah*
   sans être coupable, et c'est le **lev** qui monte qui l'est.
-- `**gavar**` / `**gever**` — intraduisible : ==l'emporter, être le plus fort==
+- `**gavoah**` — intraduisible : ==ce qui est haut== (גָּבֹהַּ), 37 emplois — une montagne, un arbre, un mur, un **lev**. Sa famille est déclarée sous **gavah** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **gavah**.
+- `**govah**` — intraduisible : ==la hauteur elle-même== (גֹּבַהּ), 17 emplois. Elle passe à l'intérieur — *govah lev*, *govah ruaḥ* — là où la **qomah** ne passe presque jamais. Sa famille est déclarée sous **gavah** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **gavah**.
+- `**gavar**` — intraduisible : ==l'emporter, être le plus fort==
   (גָּבַר). La famille de **gevurah** et de **gibbor**, que le §2.5 déclare déjà,
   et qu'il faut prendre entière. *Gever* (65 emplois) est ==l'homme en tant qu'il
   prévaut== — un autre mot qu'**ʾish**, qui dit la relation, et qu'**ʾadam**, qui
@@ -61,6 +63,7 @@
   ⚠️ ==*Gever* a un homographe, et il est dans la Torah== : `6100`, *ʿEtsyon
   Gever*, le port d'Edom — sept emplois dont *Nombres* 33:35-36 et *Deutéronome*
   2:8. ==Mêmes consonnes, mêmes voyelles== : seul le numéro les sépare.
+- `**gever**` — intraduisible : ==l'homme en tant qu'il prévaut== (גֶּבֶר), 65 emplois. ⚠️ *ʿEtsyon Gever* (6100) a les mêmes lettres et les mêmes voyelles. Sa famille est déclarée sous **gavar** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **gavar**.
 - `**geveret**` — intraduisible : ==celle qui l'emporte dans sa maison== (גְּבֶרֶת),
   9 emplois. C'est ==le mot de *Bereshit* 16==, où il paraît trois fois et
   s'apparie à **shifḥah** : Hagar change de sphère, et les deux mots nomment les
@@ -92,7 +95,7 @@
   la fiche le porte. 347 emplois, et il dit souvent ==l'accession== plus que
   l'exercice : *vayimlokh tachtav*, il régna à sa place, est la formule des
   listes royales.
-- `**malkhut**` / `**mamlakhah**` / `**melukhah**` — intraduisible : ==l'exercice
+- `**malkhut**` — intraduisible : ==l'exercice
   et le domaine de la royauté== (מַלְכוּת · מַמְלָכָה · מְלוּכָה). Trois mots
   pour ce que le français dit par « royaume » et « royauté ». ==La répartition est mesurée, et
   elle est grammaticale avant d'être sémantique== — relevée sur les 232 emplois
