@@ -8,7 +8,7 @@ Le *ts* est un ==tsade== : d'un seul geste, comme dans « tsar ».
 
 Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-support, qui porte la voyelle sans ajouter de son. On dit *Tsil-LA*. ==Ne pas l'aspirer== — et ne pas le confondre avec le he initial de *hineni*, qui s'entend, lui.
 
-## Le Shem
+## Le shem
 
 De *tsel* (*tsel* / צֵל) — l'ombre. Et l'ombre, dans ce monde-là, n'est pas la part sombre de quelque chose.
 
@@ -18,7 +18,7 @@ Le français fait de l'ombre un manque de lumière. L'hébreu en fait ==un abri=
 
 ## L'ombre qui enfante le tranchant
 
-Seconde des deux **ʾishshah** de [[Lamekh-fils-de-Metoushael]], nommée après [[ʿAdah]]. Comme elle, son **Shem** dit une qualité perçue et non une fonction.
+Seconde des deux **ʾishshah** de [[Lamekh-fils-de-Metoushael]], nommée après [[ʿAdah]]. Comme elle, son **shem** dit une qualité perçue et non une fonction.
 
 Elle enfante [[Tuḇal-Qayin]], celui qui aiguise tout instrument de bronze et de fer, et [[Naʿamah]], dont on ne dit rien.
 
@@ -30,7 +30,7 @@ C'est devant elle et devant [[ʿAdah]] que son **ʾish** chante avoir tué pour 
 
 Sa maison : [[Lamekh-fils-de-Metoushael]] son **ʾish**, [[ʿAdah]] l'autre **ʾishshah**, [[Tuḇal-Qayin]] et [[Naʿamah]] ses enfants.
 
-Ce que son **Shem** touche : celui d'[[ʿAdah]] et celui de [[Naʿamah]] — les trois femmes de cette lignée, nommées par ce qu'elles sont.
+Ce que son **shem** touche : celui d'[[ʿAdah]] et celui de [[Naʿamah]] — les trois femmes de cette lignée, nommées par ce qu'elles sont.
 
 ## Source
 

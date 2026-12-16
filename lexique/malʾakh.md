@@ -21,9 +21,9 @@ Voilà pourquoi « ange » est un contresens si complet qu'il empêche de lire. 
 
 Et l'ambiguïté est ==délibérée==. Le ==malʾakh== de **YHWH** parle tantôt en son nom propre, tantôt comme **YHWH** lui-même, et le texte ne tranche jamais. Ce n'est pas une négligence de rédaction : un envoyé porte l'autorité de qui l'envoie, au point qu'on ne sait plus qui parle — et c'est précisément le point.
 
-Le corpus tient une règle serrée là-dessus. Quand un envoyé céleste reçoit un ==Shem== propre — ==Mikhaʾel==, ==Rafaʾel== —, ce nom est un nom propre et non un titre : il ne cesse pas d'être un ==malʾakh== pour autant. La fonction reste, le nom s'ajoute.
+Le corpus tient une règle serrée là-dessus. Quand un envoyé céleste reçoit un ==shem== propre — ==Mikhaʾel==, ==Rafaʾel== —, ce nom est un nom propre et non un titre : il ne cesse pas d'être un ==malʾakh== pour autant. La fonction reste, le nom s'ajoute.
 
-C'est aussi ce qui donne son poids à la scène la plus dénuée du corpus. Une esclave égyptienne, sans droits, enceinte, en fuite dans un désert. Le ==malʾakh== de **YHWH** la trouve près d'une source — et c'est elle, ==Hagar==, qui donnera à **YHWH** un nom que personne d'autre ne lui donne dans toute la Bible : **ʾEl Roʾï**, l'El qui me voit.
+C'est aussi ce qui donne son poids à la scène la plus dénuée du corpus. Une esclave égyptienne, sans droits, enceinte, en fuite dans un désert. Le ==malʾakh== de **YHWH** la trouve près d'une source — et c'est elle, ==Hagar==, qui donnera à **YHWH** un nom que personne d'autre ne lui donne dans toute la Bible : **ʾEl Roʾï**, l'**ʾEl** qui me voit.
 
 ## Source
 

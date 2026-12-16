@@ -51,10 +51,11 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 2263 | Décision de l'auteur du 29 août 2026. Les noms propres reçoivent leur propre |
 | `CLAUDE.md` | 2504 | Décision de l'auteur du 8 septembre 2026. Une ḥuqqah qui en cite une autre |
 | `CLAUDE.md` | 2659 | Décision de l'auteur du 8 septembre 2026. La translittération donne ==les |
-| `CLAUDE.md` | 2833 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
-| `CLAUDE.md` | 2984 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
-| `CLAUDE.md` | 3276 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
-| `CLAUDE.md` | 3342 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
+| `CLAUDE.md` | 2807 | Décision de l'auteur du 16 décembre 2026 : *« toutes les quotes je les veux |
+| `CLAUDE.md` | 2864 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
+| `CLAUDE.md` | 3015 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
+| `CLAUDE.md` | 3307 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
+| `CLAUDE.md` | 3373 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
 | `PROPOSITIONS.md` | 3 | Décision de l'auteur du 21 septembre 2026. Toute PR s'inscrit ici, **par |
 | `PROPOSITIONS.md` | 136 | décision de l'auteur du 16 septembre 2026. |
 | `SYNCHRONISATION.md` | 446 | Décision de l'auteur du 30 septembre 2026 : ==le durable et l'immédiat |
@@ -62,7 +63,8 @@ désigné, et cet index n'en est qu'une table.*
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 80 | … hébreu ancien l'aurait écrit — décision de l'auteur du 7 septembre 2026.== Le témoin y porte « … |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-3.md` | 66 | …et l'ONT ne les accorde pas== — décision de l'auteur du 1ᵉʳ septembre 2026. |
 | `context/chantier-de-la-graphie.md` | 94 | Décision de l'auteur du 16 décembre 2026 : toute citation porte ses « », le |
-| `context/chantier-de-la-graphie.md` | 169 | Décision de l'auteur du 16 décembre 2026 : *« je veux que le dossier chuqqot |
+| `context/chantier-de-la-graphie.md` | 198 | Décision de l'auteur du 16 décembre 2026, au sélecteur : ==les blancs du scribe, |
+| `context/chantier-de-la-graphie.md` | 226 | Décision de l'auteur du 16 décembre 2026 : *« je veux que le dossier chuqqot |
 | `context/malakh-en-attente.md` | 103 | qu'il est. Décision de l'auteur du 12 septembre 2026. |
 | `lexique/Moreh.md` | 203 | deux fiches le déferaient. Décision de l'auteur du 17 septembre 2026. |
 | `lexique/Tseḇoyim.md` | 16 | … ; elles n'en font plus qu'une, décision de l'auteur du 16 décembre 2026. |

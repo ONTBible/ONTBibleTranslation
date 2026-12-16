@@ -6,7 +6,7 @@
 
 Aucune consonne difficile : le *v* est un ==bet sans dagesh==, et il se dit comme en français. La voyelle devant le *m* ==n'est pas nasale== — on détache *ra-m*, jamais le « am » de « camp ».
 
-## Le Shem
+## Le shem
 
 (*ʾAḇram* / אַבְרָם) — de *ʾaḇ* (אָב), le père, et d'une racine qui dit ==la hauteur==. Soit ==père élevé==, ou *père de hauteur*.
 
@@ -34,19 +34,19 @@ Il lève trois cent dix-huit hommes de sa maison pour aller reprendre ce même [
 
 Le corpus ne fait pas de lui un modèle. Il fait de lui ==quelqu'un à qui il arrive quelque chose==.
 
-## La berith, tant qu'il est encore ʾAḇram
+## La Berith, tant qu'il est encore ʾAḇram
 
-C'est en *Bereshit* 15, et c'est capital : ==tout est déjà donné avant que son **Shem** ne change==.
+C'est en *Bereshit* 15, et c'est capital : ==tout est déjà donné avant que son **shem** ne change==.
 
 Il est mené dehors et invité à compter les étoiles. Il ==**ʾemuna**== en **YHWH** — il s'appuie, il pose son poids — et cela lui est compté à **tsedaqah**.
 
-Puis vient la **berith** entre les morceaux. Les bêtes sont fendues, la nuit tombe, une torpeur le prend — la même que celle de *Bereshit* 2 —, et ==**YHWH** seul passe entre les pièces==. ʾAḇram dort. Rien ne lui est demandé.
+Puis vient la **Berith** entre les morceaux. Les bêtes sont fendues, la nuit tombe, une torpeur le prend — la même que celle de *Bereshit* 2 —, et ==**YHWH** seul passe entre les pièces==. ʾAḇram dort. Rien ne lui est demandé.
 
 Une **berith** de ce monde se scelle en marchant ==tous les deux== entre les morceaux : *que je devienne comme ces bêtes si je romps*. Ici l'un des deux dort, et l'autre passe seul. ==L'engagement ne dépend pas de lui==, et c'est pourquoi il tiendra.
 
 ## Où ce nom s'arrête
 
-En *Bereshit* 17, **ʾEl Shaddai** lui apparaît et reformule son **Shem**. *ʾAḇram* cesse d'exister — le corpus ne l'emploie plus jamais après ce verset.
+En *Bereshit* 17, **ʾEl Shaddai** lui apparaît et reformule son **shem**. *ʾAḇram* cesse d'exister — le corpus ne l'emploie plus jamais après ce verset.
 
 Ce n'est pas un surnom qu'on ajoute. C'est ==le père élevé qui disparaît== pour que paraisse le père d'une multitude : le possessif particulier tombe, l'universel s'ouvre. Le même geste est fait au même moment sur [[Sarai]].
 
@@ -60,7 +60,7 @@ Ce qu'il devient : [[ʾAḇraham]].
 
 Sa maison : [[Teraḥ]] son père, [[Sarai]] sa **ʾishshah**, [[Lot]] son neveu, [[Hagar]] la Mitsrit.
 
-Ce que son histoire touche : la **berith**, l'**ʾemunah**, la **tsedaqah**, **ʾEl ʿElyon** et le **kohen** [[Malki-tsedeq]].
+Ce que son histoire touche : la **Berith**, l'**ʾemunah**, la **tsedaqah**, **ʾEl ʿElyon** et le **kohen** [[Malki-tsedeq]].
 
 ## Source
 

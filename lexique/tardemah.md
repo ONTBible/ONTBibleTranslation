@@ -27,7 +27,7 @@ C'est ce qui décide du mot, et ça se mesure. Sept emplois, et ==six d'entre eu
     Iyov 33:15         même formule, même heure
     Mishlei 19:15      la paresse FAIT TOMBER une **tardemah**
 
-Le septième, *Yeshayahu* 29:10, change de verbe et garde la structure : **YHWH** ==verse== sur eux une **Ruaḥ** de **tardemah**.
+Le septième, *Yeshayahu* 29:10, change de verbe et garde la structure : **YHWH** ==verse== sur eux une **ruaḥ** de **tardemah**.
 
 ==Personne, dans aucun de ces versets, n'entre dans une **tardemah**.== Elle tombe, ou on la verse. Le sujet est toujours ==celui sur qui==, jamais celui qui.
 
@@ -39,7 +39,7 @@ Regarde ce que les deux premiers emplois ont en commun, parce que c'est là que 
 
 Dans l'un, l'**ʾishshah** est édifiée ==pendant qu'il dort== : il ne la voit pas venir, il la reçoit finie.
 
-Dans l'autre, la **berith** des morceaux se passe ==sans celui qu'elle engage==. ʾAḇram a découpé les bêtes, il a chassé les rapaces toute la journée — et au moment où l'engagement se prend, ==il n'est plus là==. Il ne marche pas entre les moitiés. ==Il regarde après coup.==
+Dans l'autre, la **Berith** des morceaux se passe ==sans celui qu'elle engage==. ʾAḇram a découpé les bêtes, il a chassé les rapaces toute la journée — et au moment où l'engagement se prend, ==il n'est plus là==. Il ne marche pas entre les moitiés. ==Il regarde après coup.==
 
 Le point commun n'est pas le sommeil. C'est que ==l'acte constitutif a lieu hors de portée de celui qu'il constitue==.
 
@@ -69,4 +69,4 @@ Racine : 7290 · *radam*, ==déclaré à part par le témoin== et non repris ici
 
 ## Voir aussi
 
-L'**ʾishshah** édifiée pendant la première, la **berith** conclue pendant la seconde. Le **seter**, qui ne juge pas non plus ce qui s'y tient. Et **laqaḥ**, la saisie qui ne se négocie pas — l'autre mot du corpus pour ce qui vous arrive sans votre accord.
+L'**ʾishshah** édifiée pendant la première, la **Berith** conclue pendant la seconde. Le **seter**, qui ne juge pas non plus ce qui s'y tient. Et **laqaḥ**, la saisie qui ne se négocie pas — l'autre mot du corpus pour ce qui vous arrive sans votre accord.

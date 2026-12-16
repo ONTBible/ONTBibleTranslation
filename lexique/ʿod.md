@@ -29,11 +29,11 @@ Il dit ==plus jamais==. La continuation qu'il portait devient ==une porte
 close==.
 
 Et le corpus s'en sert pour poser l'engagement le plus large qu'il ait énoncé
-jusque-là. Après les eaux, **ʾElohim** établit sa **berith** avec [[Noaḥ]] et
+jusque-là. Après les eaux, **ʾElohim** établit sa **Berith** avec [[Noaḥ]] et
 avec tout ce qui vit, et la clause est celle-ci :
 
-> *we-loʾ ʿod* — et ==jamais plus== toute chair ne sera tranchée par les eaux du
-> **mabbul**.
+> « *we-loʾ ʿod* » — « *et ==jamais plus== toute chair ne sera tranchée par les eaux du
+> **mabbul*** ».
 
 Tout tient dans ce petit mot. ==Ce n'est pas une promesse d'améliorer les
 choses== : c'est la déclaration qu'une chose ==n'aura plus lieu==. Le mot de la
@@ -47,8 +47,8 @@ définitivement quelque chose, c'est souvent ce mot-là qu'il emploie.
 L'autre emploi est aussi discret et vaut d'être vu.
 
 Les **ʾish** se détournent et vont vers [[Sedom]]. Et le texte note :
-*we-ʾAḇraham ʿodennu ʿomed lifnei YHWH* — ==et [[ʾAḇraham]] était encore debout
-devant **YHWH**==.
+« *we-ʾAḇraham ʿodennu ʿomed lifnei YHWH* » — « *==et [[ʾAḇraham]] était encore debout
+devant **YHWH**==* ».
 
 Le mot ne fait rien d'autre que dire ==qu'il n'a pas bougé==. Mais c'est
 exactement ce que le verset a à dire : les autres partent, lui reste. Toute
@@ -61,7 +61,7 @@ d'être dans le récit.==
 
 ## Ce sur quoi cette fiche repose
 
-*Bereshit* 8 pour *we-loʾ ʿod* dans la **berith** noachide, *Bereshit* 18 pour
+*Bereshit* 8 pour *we-loʾ ʿod* dans la **Berith** noachide, *Bereshit* 18 pour
 [[ʾAḇraham]] debout et pour les reprises de l'intercession.
 
 ## Voir aussi

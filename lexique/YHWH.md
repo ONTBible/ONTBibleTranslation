@@ -13,7 +13,7 @@ Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il 
 
 ==Le *W* n'est pas un *v*==, et ce n'est pas un détail. La troisième lettre est un ==waw== : le *w* de l'anglais *water*, les lèvres arrondies. L'hébreu moderne le prononce *v*, et c'est ce *v* tardif qui a donné « Yahvé » — ==une lettre remplacée par une autre==, vingt-cinq siècles après coup.
 
-==Mais le waw fait ici quelque chose de plus== : dans les **Shemot** qui portent le Nom, il ne sonne pas comme une consonne du tout. Il porte ==une voyelle==.
+==Mais le waw fait ici quelque chose de plus== : dans les **shemot** qui portent le Nom, il ne sonne pas comme une consonne du tout. Il porte ==une voyelle==.
 
     173 fois   ו + shuruq   →  ou    ʾAvihuʾ · viYhudah
      84 fois   ו + holam    →  o     viYhoshafat · viYhoshuaʿ
@@ -27,9 +27,9 @@ C'est cela, le *o* de *Yeho-* et le *ou* de *-yahu* : ==ce n'est pas une voyelle
 ==Les trois fautes, rassemblées== : le *h* rendu muet ; le *w* prononcé *v* ; et l'accent porté sur la première syllabe. ==Aucune des trois ne vient d'une hésitation sur les voyelles== — elles portent toutes sur des lettres dont la valeur est connue, et elles sont donc évitables même sans savoir dire le Nom.
 
 
-Tu es devant un buisson qui brûle sans se consumer, dans un désert où tu gardes les bêtes d'un autre. Une voix t'envoie devant un roi. Tu poses la question qu'un homme de ce temps-là pose forcément : *si l'on me demande quel est ton nom, que dirai-je ?* — parce qu'un dieu sans nom n'est l'interlocuteur de personne, et qu'on ne se présente pas devant Pharaon au nom d'une puissance anonyme.
+Tu es devant un buisson qui brûle sans se consumer, dans un désert où tu gardes les bêtes d'un autre. Une voix t'envoie devant un roi. Tu poses la question qu'un homme de ce temps-là pose forcément : « *si l'on me demande quel est ton nom, que dirai-je ?* » — parce qu'un dieu sans nom n'est l'interlocuteur de personne, et qu'on ne se présente pas devant Pharaon au nom d'une puissance anonyme.
 
-La réponse que tu reçois n'est pas une définition. C'est ==Ehyeh asher Ehyeh==. On la traduit « Je suis celui qui suis », et cette formule sent la métaphysique grecque à plein nez — l'Être qui se fonde lui-même. L'hébreu n'a pas cette pensée. Son verbe *hayah* ne dit pas la substance qui subsiste, il dit ==la présence qui agit== : celle qui se tient là et opère. Entends plutôt : ==Je serai là comme je serai là==. Ce n'est pas une réponse sur ce qu'il est. C'est une promesse d'accompagnement.
+La réponse que tu reçois n'est pas une définition. C'est ==ʾEhyeh ʾasher ʾEhyeh==. On la traduit « Je suis celui qui suis », et cette formule sent la métaphysique grecque à plein nez — l'Être qui se fonde lui-même. L'hébreu n'a pas cette pensée. Son verbe *hayah* ne dit pas la substance qui subsiste, il dit ==la présence qui agit== : celle qui se tient là et opère. Entends plutôt : ==Je serai là comme je serai là==. Ce n'est pas une réponse sur ce qu'il est. C'est une promesse d'accompagnement.
 
 De cette racine viennent les quatre lettres, יהוה. Un ==nom propre==, et c'est la différence qui compte : *elohim* peut se dire d'autres puissances, ==YHWH== ne désigne que lui.
 
@@ -47,7 +47,7 @@ On peut le prendre sur le fait, et c'est le corpus lui-même qui s'en charge. Qu
 
 ==Un nom ne change pas de voyelles à cause de son voisin.== Une consigne de lecture, si. La démonstration n'est pas dans un traité : elle est dans le texte, et il suffit de compter.
 
-Reste alors ce que le Nom a laissé ==là où personne n'a songé à le couvrir== : dans les **Shemot**. Un père qui appelle son fils *Yirmeyahu* ne récite pas le Nom — il en emploie un morceau, et ce morceau a traversé les siècles à découvert, dans la bouche de tout le monde.
+Reste alors ce que le Nom a laissé ==là où personne n'a songé à le couvrir== : dans les **shemot**. Un père qui appelle son fils *Yirmeyahu* ne récite pas le Nom — il en emploie un morceau, et ce morceau a traversé les siècles à découvert, dans la bouche de tout le monde.
 
     en tête    Yeho-   7252 emplois    Yehoshuaʿ · Yehonatan · Yehoshafat
                Yo-      524            Yonatan · Yosef

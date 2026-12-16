@@ -32,7 +32,7 @@ Et le mot sert aussi pour ce qui est ==d'une seule étoffe==. Le manteau de l'ep
 
 Voici le point où le mot devient inquiétant, et il faut le suivre sans l'adoucir.
 
-Le corpus emploie **kalil** pour ==la beauté achevée==. *Yehezqel* 16 dit de Yerushalayim que son **Shem** est sorti parmi les **goyim** à cause de sa beauté, ==car elle était **kalil**== par la parure posée sur elle. Tsor dit d'elle-même : ==je suis achevée de beauté==. Et la complainte sur le roi de Tsor reprend le même mot.
+Le corpus emploie **kalil** pour ==la beauté achevée==. *Yehezqel* 16 dit de Yerushalayim que son **shem** est sorti parmi les **goyim** à cause de sa beauté, ==car elle était **kalil**== par la parure posée sur elle. Tsor dit d'elle-même : ==je suis achevée de beauté==. Et la complainte sur le roi de Tsor reprend le même mot.
 
 Puis *Ekha* 2 le retourne. Les passants sifflent devant la ville et demandent : ==est-ce là la ville qu'on appelait achevée de beauté==, joie de toute la terre ?
 

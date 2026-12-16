@@ -24,8 +24,8 @@ questions :
 
     הֲשָׁלוֹם לָךְ · הֲשָׁלוֹם לְאִישֵׁךְ · הֲשָׁלוֹם לַיָּלֶד
 
-*Est-ce **shalom** pour toi ? Est-ce **shalom** pour ton **ʾish** ? Est-ce
-**shalom** pour l'enfant ?* Et elle répond un seul mot : ==**shalom**==
+« *Est-ce **shalom** pour toi ? Est-ce **shalom** pour ton **ʾish** ? Est-ce
+**shalom** pour l'enfant ?* » Et elle répond un seul mot : ==**shalom**==
 (*2 Melakhim* 4:26).
 
 Arrête-toi sur ce qui vient de se passer. ==Ce n'est pas une politesse.== C'est
@@ -34,8 +34,8 @@ la question qu'on pose à qui revient d'un voyage, d'une bataille, d'une absence
 quelque chose ?*
 
 Yosef la pose de même à ses frères, qu'il n'a pas vus depuis vingt ans
-(*Bereshit* 43:27) : *il leur demanda leur **shalom***, puis *est-ce **shalom**
-pour votre père, le vieillard ?* Il ne demande pas s'ils vont bien. ==Il demande
+(*Bereshit* 43:27) : « *il leur demanda leur **shalom*** », puis « *est-ce **shalom**
+pour votre père, le vieillard ?* » Il ne demande pas s'ils vont bien. ==Il demande
 si le compte est complet.==
 
 Alors mesure la réponse de la mère. Son fils est mort, et elle dit *« **shalom** »*.
@@ -89,9 +89,9 @@ shalom · be-shalom · le-shalom · ha-shalom · we-shalom · shelomi
 ## Ne pas confondre
 
 ==Avshalom== (אַבְשָׁלוֹם) ==n'est pas une forme de ce mot== dans le corpus : c'est
-un **Shem**, celui du fils de David — *« mon père est **shalom** »*. Le mot y est
+un **shem**, celui du fils de David — *« mon père est **shalom** »*. Le mot y est
 bien, et il y est ==comme composant d'un nom propre==, non comme le terme. Il
-relève du §2.10 et de la couche des **Shemot**, non de cette fiche.
+relève du §2.10 et de la couche des **shemot**, non de cette fiche.
 
 *(Le piège n'est pas théorique : une conversion en masse du mot vers sa forme
 balisée l'aurait emporté. La distinction est notée ici pour que la prochaine

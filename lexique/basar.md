@@ -23,7 +23,7 @@ spontanément l'homme en morceaux — un corps, et quelque chose dedans. L'hébr
 ne le pense pas comme ça.
 
 Le ==basar== n'est pas ta part basse. C'est ==toi, en tant que tu es palpable et
-mortel==. De même que le **Nefesh** n'est pas ton âme enfermée dans ce corps :
+mortel==. De même que le **nefesh** n'est pas ton âme enfermée dans ce corps :
 c'est toi en tant que tu es vivant — et les bêtes en ont un aussi.
 
 Ce sont deux façons de dire l'être entier, pas deux étages de l'être.

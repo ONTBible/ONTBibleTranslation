@@ -31,8 +31,8 @@ rapports incompatibles. Voici les trois, tous dans le corpus.
 C'est l'emploi du récit d'ouverture, et il est au cœur de la formule fixe du
 §2.4 :
 
-> **ʾElohim** examina la Lumière — et constata qu'elle était **toḇ**.
-> *wa-yarʾ* **ʾElohim** *ʾet ha-ʾor ki toḇ*
+> « ***ʾElohim** examina la Lumière — et constata qu'elle était **toḇ**.* »
+> « *wa-yarʾ **ʾElohim** ʾet ha-ʾor ki toḇ* »
 
 Regardez la mécanique, que le §4.17 décrit. Le regard porte d'abord sur ==une
 chose== — la Lumière, marquée par *ʾet* —, puis vient ==le constat==, dans une
@@ -43,26 +43,26 @@ pourquoi l'ONT rend le verset par deux verbes et non par un.
 
 ### La cause — parce que
 
-> *ki ʿasita zoʾt* — « parce que tu as fait cela », dit **YHWH** **ʾElohim** au
+> « *ki ʿasita zoʾt* » — « *parce que tu as fait cela* », dit **YHWH** **ʾElohim** au
 > *naḥash*.
 
-C'est aussi la forme par laquelle le corpus ==attache un **Shem** à son sens==,
+C'est aussi la forme par laquelle le corpus ==attache un **shem** à son sens==,
 et cela vaut d'être isolé. Le **malʾakh** **YHWH** dit à [[Hagar]] : tu
-l'appelleras [[Yishmaʿeʾl]], *ki shamaʿ* **YHWH** *ʾel ʿonyekh* — ==car **ʾEl**
-a entendu== ton affliction. Et l'**ʾAdam** nomme son **ʾishshah**
-[[Ḥawwah]], *ki hiʾ hayetah ʾem kol ḥai* — car elle a été la mère de tout
-vivant.
+l'appelleras [[Yishmaʿeʾl]], « *ki shamaʿ **YHWH** ʾel ʿonyekh* » — « *==car **ʾEl**
+a entendu== ton affliction* ». Et l'**ʾAdam** nomme son **ʾishshah**
+[[Ḥawwah]], « *ki hiʾ hayetah ʾem kol ḥai* » — « *car elle a été la mère de tout
+vivant* ».
 
 Dans ces versets, *ki* n'est pas un connecteur logique : c'est ==la couture
-entre un nom et ce qu'il porte==. Le §2.10 dit qu'un **Shem** *porte* ; *ki*
+entre un nom et ce qu'il porte==. Le §2.10 dit qu'un **shem** *porte* ; *ki*
 est le mot par lequel le texte dit quoi.
 
 ### Le temps — quand
 
-> *wa-yehi ki heḥel ha-ʾadam la-roḇ* — « et il advint, quand l'humanité commença
-> à se multiplier ».
+> « *wa-yehi ki heḥel ha-ʾadam la-roḇ* » — « *et il advint, quand l'humanité commença
+> à se multiplier* ».
 >
-> *ki taʿaḇod ʾet ha-ʾadamah* — « quand tu travailleras le sol », dit **YHWH**
+> « *ki taʿaḇod ʾet ha-ʾadamah* » — « *quand tu travailleras le sol* », dit **YHWH**
 > à [[Qayin]].
 
 Même mot, même graphie, et ==rien dans l'hébreu ne signale le changement==.
@@ -86,12 +86,12 @@ restent ouvertes, le §4.11 demande de les restituer plutôt que de trancher.
 Une combinaison à connaître, car elle inverse le sens.
 
 *Bereshit* 15, quand [[ʾAḇram]] proteste qu'un homme de sa maison va hériter,
-le **daḇar** de **YHWH** répond :
+le **Daḇar** de **YHWH** répond :
 
-> *loʾ yirashkha zeh, ki ʾim ʾasher yetseʾ mi-meʿekha huʾ yirashekha*
+> « *loʾ yirashkha zeh, ki ʾim ʾasher yetseʾ mi-meʿekha huʾ yirashekha* »
 >
-> celui-ci ne t'héritera pas — ==mais bien== celui qui sortira de tes
-> entrailles, c'est lui qui t'héritera.
+> « *celui-ci ne t'héritera pas — ==mais bien== celui qui sortira de tes
+> entrailles, c'est lui qui t'héritera.* »
 
 Après une négation, *ki ʾim* ne dit plus « car si » : il dit ==« mais au
 contraire »==. La paire fonctionne comme un bloc, et c'est elle qui fait
@@ -107,7 +107,7 @@ qu'à un nom. *loʾ*, que *ki ʾim* suit. *hinneh*, qui ouvre une parole quand
 
 Les soixante-dix-sept occurrences du corpus écrit, relevées au témoin :
 soixante-seize *ki* et un *ki* sans dagesh. Le constat est dans *Bereshit* 1
-et *Bereshit* 6 ; les étymologies de **Shem** dans *Bereshit* 3 et
+et *Bereshit* 6 ; les étymologies de **shem** dans *Bereshit* 3 et
 *Bereshit* 16 ; la cause dans *Bereshit* 3 ; le temps dans *Bereshit* 4 et
 *Bereshit* 6 ; *ki ʾim* dans *Bereshit* 15. ==La formule du §2.4 n'a pas encore
 été suivie hors de *Bereshit*== : cette fiche gagnera à être reprise quand

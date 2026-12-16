@@ -1,10 +1,10 @@
-# Amrafel
+# ʾAmrafel
 
 ## Prononciation
 
 *Am-ra-FEL* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*ʾAmrafel* / אַמְרָפֶל) — roi de [[Shinʿar]]. L'étymologie n'est pas assurée et le corpus ne la propose pas.
 

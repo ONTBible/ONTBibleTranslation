@@ -6,9 +6,9 @@
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
 
-## Le Shem
+## Le shem
 
-(*Ḥitti* / הַחִתִּי) — ==celui de [[Ḥet]]==. Le **Shem** du peuple est celui de son père : la table des nations fait de [[Ḥet]] le second fils de [[Kenaʿan]], et le corpus dit *benei Ḥet*, ==les fils de Ḥet==, là où il dira ailleurs « le Ḥitti ». Un seul mot au singulier gentilice pour toute une maison.
+(*Ḥitti* / הַחִתִּי) — ==celui de [[Ḥet]]==. Le **shem** du peuple est celui de son père : la table des nations fait de [[Ḥet]] le second fils de [[Kenaʿan]], et le corpus dit *benei Ḥet*, ==les fils de Ḥet==, là où il dira ailleurs « le Ḥitti ». Un seul mot au singulier gentilice pour toute une maison.
 
 Le nom recouvre en réalité deux choses que le texte ne distingue pas, et il vaut mieux le savoir.
 
@@ -20,13 +20,13 @@ Le corpus emploie le même mot pour les deux, sans jamais s'expliquer. ==L'ONT r
 
 ## Ce que le texte en fait ici
 
-Ils sont le quatrième nom de la liste des dix peuples que **YHWH** énumère à [[ʾAḇram]] après la **berith** coupée entre les morceaux — et c'est leur seule apparition dans les unités écrites à ce jour.
+Ils sont le quatrième nom de la liste des dix peuples que **YHWH** énumère à [[ʾAḇram]] après la **Berith** coupée entre les morceaux — et c'est leur seule apparition dans les unités écrites à ce jour.
 
 La place vaut d'être notée. Dans cette énumération de peuples dont la plupart sont petits, sans ville ou sans mémoire — [[Qeni]] les forgerons nomades, [[Qadmoni]] dont on ne saura jamais rien —, ==celui-ci est un empire==. La promesse ne recouvre pas seulement des campements : elle nomme aussi ce qui pèse.
 
 ## Ce qui vient, et qui change tout
 
-Il faut le dire ici parce que ce **Shem** est de ceux dont le rôle est presque entièrement devant.
+Il faut le dire ici parce que ce **shem** est de ceux dont le rôle est presque entièrement devant.
 
 *Bereshit* 23 fera des *benei Ḥet* les interlocuteurs de la première transaction foncière du corpus. [[Sarah]] meurt à [[Ḥeḇron]], et [[ʾAḇraham]] — à qui la terre entière vient d'être promise — se tient devant eux et dit qu'il est ==*ger vetoshav*==, un étranger résidant, et qu'il n'a pas où enterrer sa morte. Il achète la grotte de Makhpelah à Efron le Ḥitti, au poids d'argent, devant témoins, à la porte de la ville.
 
@@ -38,7 +38,7 @@ Rien de cela n'est écrit dans l'ONT. Quand *Bereshit* 23 le sera, cette fiche d
 
 Sa maison : [[Ḥet]] son père, [[Kenaʿan]] son grand-père, [[Ḥam]] au-dessus — et ses frères kenaʿani, [[Tsidon]], [[ʾEmori]], [[Girgashi]], [[Yeḇousi]], [[Ḥiwwi]].
 
-Les neuf autres de la liste : [[Qeni]], [[Qadmoni]], [[Perizzi]], **refaʾim**, [[ʾEmori]], [[Kenaʿani]], [[Girgashi]], [[Yeḇousi]], et le Qenizi.
+Les neuf autres de la liste : [[Qeni]], [[Qadmoni]], [[Perizzi]], **refaʾim**, [[ʾEmori]], [[Kenaʿani]], [[Girgashi]], [[Yeḇousi]], et le Qenizzi.
 
 Le lieu où on les rencontrera : [[Ḥeḇron]], premier ancrage durable d'[[ʾAḇraham]] dans le pays.
 

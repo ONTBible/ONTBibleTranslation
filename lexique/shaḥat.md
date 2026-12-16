@@ -16,9 +16,9 @@ Autrement dit, il n'y a pas d'==état== de ruine dans ce mot. Il y a toujours qu
 
 Ouvre *Genèse* 6:11-13 et regarde le mot revenir.
 
-    v.11    vatishshaḥet haʾarets          la Terre se ruina
-    v.12    wehinneh nishḥatah             et voilà qu'elle s'était ruinée
-    v.12    ki hishḥit kol basar           car tout basar avait ruiné sa voie
+    v.11    wa-tishshaḥet ha-ʾarets          la Terre se ruina
+    v.12    we-hinneh nishḥatah             et voilà qu'elle s'était ruinée
+    v.12    ki hishḥit kol-basar           car tout basar avait ruiné sa voie
     v.13    hineni mashḥitam               me voici les ruinant
 
 Quatre emplois, un seul mot, et ==le passage entier tient dessus==.
@@ -39,7 +39,7 @@ Relève ses seize emplois de *Genèse* 1-19, et regarde où ils tombent :
 
 ==Deux lieux, et aucun autre.== Les eaux, et [[Sedom]]. Ce verbe n'a pas d'autre emploi dans toute cette étendue : le corpus ne s'en sert pas pour un objet cassé, pour une récolte perdue, pour une ville prise à la guerre. Il le réserve à ==ce qui cesse d'être tenable==.
 
-Et c'est par ce mot que la **berith** de *Genèse* 9 est formulée : ce qui est promis n'est pas décrit positivement, c'est ==la non-répétition de ce verbe==. *Loʾ yihyeh ʿod mabbul le-shaḥet ha-ʾarets*.
+Et c'est par ce mot que la **Berith** de *Genèse* 9 est formulée : ce qui est promis n'est pas décrit positivement, c'est ==la non-répétition de ce verbe==. « *Loʾ yihyeh ʿod mabbul le-shaḥet ha-ʾarets* ».
 
 ## Ce qu'[[ʾAḇraham]] demande
 

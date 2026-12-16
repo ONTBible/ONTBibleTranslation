@@ -14,9 +14,9 @@ D'où la difficulté de la formule que ==Malki-tsedeq== prononce sur ==ʾAḇram
 
 Ce lien-là n'est pas une bizarrerie de vocabulaire — c'est l'ontologie du corpus en un mot. Ce qui fait exister une chose, c'est de lui assigner sa place ; et celui qui assigne est par là même celui qui gouverne. Fonder et tenir sont ==le même acte==, vu à deux moments.
 
-Le verbe sert par ailleurs pour les affaires les plus ordinaires : acheter un champ, acquérir une bête, payer un prix. Rien de solennel. C'est le mot d'un contrat, et il faut le garder pour entendre la formule du **Kohen** : elle emploie le vocabulaire du marché pour dire ce que **ʾEl ʿElyon** est à l'égard des deux domaines.
+Le verbe sert par ailleurs pour les affaires les plus ordinaires : acheter un champ, acquérir une bête, payer un prix. Rien de solennel. C'est le mot d'un contrat, et il faut le garder pour entendre la formule du **kohen** : elle emploie le vocabulaire du marché pour dire ce que **ʾEl ʿElyon** est à l'égard des deux domaines.
 
-Et c'est le premier mot que prononce ==Ḥawwah== après le Jardin, en nommant son fils : ==j'ai qanah un ish avec YHWH==. Traduire par « j'ai acquis » la fait sonner comme une propriétaire ; par « j'ai produit », comme une fabricante. Le mot dit les deux, et davantage : ==quelque chose a été fondé, et il est à moi==. Le nom de ==Qayin== vient de là.
+Et c'est le premier mot que prononce ==Ḥawwah== après le Jardin, en nommant son fils : ==j'ai qanah un **ʾish** avec YHWH==. Traduire par « j'ai acquis » la fait sonner comme une propriétaire ; par « j'ai produit », comme une fabricante. Le mot dit les deux, et davantage : ==quelque chose a été fondé, et il est à moi==. Le nom de ==Qayin== vient de là.
 
 Le corpus place ainsi, à quelques versets d'écart, la fondation du monde et la naissance d'un enfant sous le même verbe. Il ne commente pas.
 

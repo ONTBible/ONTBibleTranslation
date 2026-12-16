@@ -22,7 +22,7 @@ C'est la différence avec *bara*, qui inaugure une existence fonctionnelle, et a
 
 ## Un emploi qui va plus loin
 
-Le corpus l'emploie aussi pour ==poser un **Shem**== — *sim shem*. Et là, le geste ordinaire devient autre chose.
+Le corpus l'emploie aussi pour ==poser un **shem**== — *sim shem*. Et là, le geste ordinaire devient autre chose.
 
 Poser un nom sur quelqu'un, dans cette langue, c'est le faire entrer dans l'ordre (§3.2). Le verbe du rangement devient donc le verbe de ==l'assignation== : on ne pose pas une étiquette, ==on met un être à sa place==.
 

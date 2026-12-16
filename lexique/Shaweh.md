@@ -6,7 +6,7 @@
 
 Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
 
-## Le Shem
+## Le shem
 
 (*Shaweh* / שָׁוֵה) dit ==la plaine==, l'espace égal. Le texte l'appelle ==la vallée de Shaweh==, et précise : ==c'est la vallée du roi==.
 

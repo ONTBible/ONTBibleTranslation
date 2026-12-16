@@ -1,10 +1,10 @@
-# Elam
+# ʿElam
 
 ## Prononciation
 
 *E-LAM* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*ʿElam* / עֵילָם) — ==l'Élam==, empire antique à l'orient de [[Shinʿar]], dans l'actuel Iran du midi-occident.
 

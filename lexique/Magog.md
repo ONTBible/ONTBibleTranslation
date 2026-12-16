@@ -4,7 +4,7 @@
 
 *Ma-GOG* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*Magog* / מָגוֹג) désigne ==un territoire au-delà du Caucase== — le lointain septentrion, la limite de ce que le monde connu pouvait nommer.
 
@@ -12,7 +12,7 @@ Dans la table des nations, il n'est rien de plus : ==un **goy** parmi d'autres==
 
 ## Ce que le corpus en fait
 
-C'est ailleurs que le **Shem** prend son poids, et il vaut la peine de mesurer l'écart.
+C'est ailleurs que le **shem** prend son poids, et il vaut la peine de mesurer l'écart.
 
 *Yehezqel* 38-39 fait de ==Gog de Magog== le nom de ==la coalition des peuples du lointain septentrion== dans l'assemblée eschatologique — la puissance qui monte de l'extrémité du monde contre la terre rassemblée.
 

@@ -1,10 +1,10 @@
-# Ararat
+# ʾArarat
 
 ## Prononciation
 
 *A-ra-RAT* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 Ce n'est pas un mot hébreu. (*ʾArarat* / אֲרָרָט) est la forme sous laquelle l'hébreu écrit ==Ourartou== — un royaume réel, situé dans les hautes terres de l'Arménie antique, au septentrion de [[Shinʿar]].
 
@@ -12,11 +12,11 @@ Le corpus ne l'explique donc pas par une racine : il ==nomme un lieu du monde co
 
 ## Là où la teḇah se pose
 
-Le nom paraît une seule fois dans *Bereshit*, et à un instant précis : la *teḇah* s'arrête ==sur les montagnes d'Ararat==, le septième mois, le dix-septième jour.
+Le nom paraît une seule fois dans *Bereshit*, et à un instant précis : la *teḇah* s'arrête ==sur les montagnes d'ʾArarat==, le septième mois, le dix-septième jour.
 
 Il faut entendre le verbe. Elle ne s'échoue pas, elle ne s'écrase pas : elle ==se pose==. Et l'homme qui la conduit s'appelle [[Noaḥ]], de *nuaḥ* — se poser, cesser d'errer.
 
-Le corpus le relève lui-même : ==l'arche accomplit ce **Shem** en se posant==. Le nom de l'homme et le geste du navire se rejoignent sur cette montagne.
+Le corpus le relève lui-même : ==l'arche accomplit ce **shem** en se posant==. Le nom de l'homme et le geste du navire se rejoignent sur cette montagne.
 
 ## Le premier sol du monde recommencé
 
@@ -26,7 +26,7 @@ Le corpus ne fait rien de plus de ce lieu — aucun peuple n'en sort dans la tab
 
 ## Voir aussi
 
-Qui s'y pose : [[Noaḥ]], et la *teḇah* qui accomplit son **Shem**.
+Qui s'y pose : [[Noaḥ]], et la *teḇah* qui accomplit son **shem**.
 
 Le repère qui le situe : [[Shinʿar]], au midi — la plaine où l'humanité se rassemblera ensuite pour bâtir.
 

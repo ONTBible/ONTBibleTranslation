@@ -14,7 +14,7 @@ Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de
 
 Il appartient à [[Haran]], le frère d'[[ʾAḇraham]], et il se tient dans le temple consacré. Quand l'enfant veut montrer à son père que son propre dieu ne vaut rien, c'est celui-ci qu'il met dans l'autre plateau.
 
-L'argument est d'un artisan, et il est imparable dans ses propres termes : ==Zucheus== est fait d'or, *que les gens estiment beaucoup*, et quand il vieillira ==on le refondra==. [[Merumath]], lui, est de pierre : abîmé, il ne sera pas renouvelé.
+L'argument est d'un artisan, et il est imparable dans ses propres termes : ==Zucheus== est fait d'or, « *que les gens estiment beaucoup* », et quand il vieillira ==on le refondra==. [[Merumath]], lui, est de pierre : abîmé, il ne sera pas renouvelé.
 
 Ce qui décide de la dignité d'un dieu, dans cette maison, c'est donc ==sa réparabilité==. L'enfant vient de faire dire à l'échelle de son père qu'un dieu vaut exactement ce que vaut sa matière.
 
@@ -26,7 +26,7 @@ C'est alors qu'il en change et passe aux éléments : le feu, l'eau, la terre, l
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur le chapitre VI du *Ḥazon Avraham*. Aucun **Shem** hébreu n'est proposé : la forme ne nous vient que du slavon, et la chaîne ne donne rien à remonter.
+Elle repose sur le chapitre VI du *Ḥazon Avraham*. Aucun **shem** hébreu n'est proposé : la forme ne nous vient que du slavon, et la chaîne ne donne rien à remonter.
 
 ## Ce que le nom ne peut plus dire
 

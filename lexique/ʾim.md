@@ -20,7 +20,7 @@ Il ne pose pas une hypothèse au sens où une démonstration en pose une. Il ==o
 
 *Bereshit* 4. [[Qayin]] a vu son tribut écarté, son visage est tombé, et **YHWH** lui adresse une phrase entièrement bâtie sur ce mot :
 
-> *ha-loʾ ==ʾim== teitiv seʾet we-==ʾim== loʾ teitiv la-petaḥ ==ḥattaʾt== roḇets*
+> « *ha-loʾ ==ʾim== teitiv seʾet we-==ʾim== loʾ teitiv la-petaḥ ==ḥattaʾt== roḇets* »
 
 Deux *ʾim*, face à face. ==Si tu fais bien==… et ==si tu ne fais pas bien==…
 
@@ -34,9 +34,9 @@ Voici l'emploi qu'aucune traduction ne rend mot à mot, et qu'il faut connaître
 
 Dans un serment, l'hébreu ouvre une condition ==et n'en écrit jamais la suite==. *Bereshit* 14 le donne : [[ʾAḇram]] jure devant le roi de [[Sedom]] —
 
-> *==ʾim== michut weʿad seroch naʿal ve==ʾim== ʾeqach mikol ʾasher lakh*
+> « *==ʾim== mi-ḥut we-ʿad serokh naʿal we-==ʾim== ʾeqqaḥ mi-kol ʾasher lakh* »
 
-Littéralement : « ==si== d'un fil jusqu'à une lanière de sandale, et ==si== je prends quoi que ce soit de ce qui est à toi… ». Et rien ne suit.
+Littéralement : « *==si== d'un fil jusqu'à une lanière de sandale, et ==si== je prends quoi que ce soit de ce qui est à toi…* ». Et rien ne suit.
 
 Ce qui manque est la malédiction que le jureur appelle sur lui-même s'il ment — ==trop grave pour être prononcée==, donc laissée en blanc. La phrase reste ouverte, et l'ouverture ==est== le serment.
 

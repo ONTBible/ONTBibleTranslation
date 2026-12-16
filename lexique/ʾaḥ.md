@@ -79,7 +79,7 @@ Il lui rappelle ce qu'ils se doivent.
 Le sol vient de boire le sang. **YHWH** demande à [[Qayin]] où est [[Heḇel]]
 ==ton frère== — et [[Qayin]] répond en reprenant le mot :
 
-> Je ne sais pas. Suis-je le gardien de mon frère (*ʾaḥi* / אֲחִי) ?
+> « *Je ne sais pas. Suis-je le gardien de mon frère* (*ʾaḥi* / אֲחִי) ? »
 
 Le mot paraît ==deux fois dans le même verset==, une fois dans la question et
 une fois dans la réponse, et c'est là tout le procès.
@@ -91,8 +91,8 @@ d'ignorer que ==le mot qu'il vient d'employer contient déjà la réponse== : di
 du terme qui l'institue.
 
 Et le corpus ne laisse pas la question ouverte. Après le **mabbul**, quand la
-parole pose l'ordre du monde nouveau, elle réclame le **Nefesh** de l'humain
-==de la main de l'**ʾIsh** son frère== : ce que le récit de [[Qayin]] avait
+parole pose l'ordre du monde nouveau, elle réclame le **nefesh** de l'humain
+==de la main de l'**ʾish** son frère== : ce que le récit de [[Qayin]] avait
 laissé sans clause devient ==la position de tout **ʾish** devant tout autre==.
 
 ## Ce que « frère » perd

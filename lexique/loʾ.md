@@ -37,11 +37,11 @@ quelqu'un qui tend la main ; c'est ==la chose ne se fera pas==, énoncée comme
 on énonce un régime du monde.
 
 *ʾal* — le **malʾakh** qui presse [[Lot]] pendant que la ville brûle derrière
-lui : *ʾal tabbit ʾaḥarekha*. « Ne regarde pas derrière toi. » Cela se dit
+lui : « *ʾal tabbit ʾaḥarekha* ». « *Ne regarde pas derrière toi.* » Cela se dit
 ==en courant==, à un homme, à cette minute.
 
-*ʾal* encore, le premier mot du **daḇar** qui ouvre la **berith** des
-morceaux : *ʾal tiraʾ* [[ʾAḇram]] — « ne crains pas ». Ce n'est pas un
+*ʾal* encore, le premier mot du **Daḇar** qui ouvre la **Berith** des
+morceaux : « *ʾal tiraʾ [[ʾAḇram]]* » — « *ne crains pas* ». Ce n'est pas un
 constat sur la peur : c'est une demande adressée à un homme effrayé.
 
 ## Le test qui les sépare
@@ -63,7 +63,7 @@ et la certitude qui en résulte.
 
 *Bereshit* 3, le *naḥash* répond :
 
-> *loʾ mot temutun*
+> « *loʾ mot temutun* »
 
 Regardez ce qu'il fait. Il ne conteste pas le contenu, il ==reprend la
 forme== — le même doublement, la même machine — et il pose *loʾ* devant.
@@ -79,8 +79,8 @@ effacerait l'affrontement.
 
 L'hébreu n'a pas de mot pour « aucun ». Il nie *kol*, la totalité.
 
-*Bereshit* 8 : *we-loʾ yikkaret kol basar ʿod* — « et ne sera pas retranchée la
-totalité de la chair encore ». Le français écrit « aucune chair ne sera plus
+*Bereshit* 8 : « *we-loʾ yikkaret kol basar ʿod* » — « *et ne sera pas retranchée la
+totalité de la chair encore* ». Le français écrit « aucune chair ne sera plus
 retranchée », et il ==déplace la négation== du bloc vers les individus.
 
 Voir la fiche de *kol*.
@@ -112,9 +112,9 @@ aurait laissé les deux mots se confondre.
 Et le corpus les met à quelques mots l'un de l'autre. *Bereshit* 2, la scène de
 la nomination des vivants :
 
-> **YHWH** **ʾElohim** les amena vers l'**ʾAdam** pour voir
-> comment il les nommerait — *mah-yiqraʾ-lo* —, et tout ce qu'il nommerait,
-> *nefesh ḥayyah*, ==c'est là son **Shem**==.
+> « ***YHWH** **ʾElohim** les amena vers l'**ʾAdam** pour voir
+> comment il les nommerait —* mah-yiqraʾ-lo *—, et tout ce qu'il nommerait,*
+> nefesh ḥayyah*, ==c'est là son **shem**==.* »
 
 Le `lo` de ce verset est le second, sans demi-anneau : « comment il le
 nommerait ». Aucune négation là-dedans.

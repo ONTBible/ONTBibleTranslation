@@ -16,7 +16,7 @@ Voilà pourquoi « sainteté » ne peut pas servir. Le mot français dit une per
 
 Ce qui devient saisissant à la première occurrence du corpus. Ce qui est mis à part avant tout le reste n'est ni un objet, ni un lieu, ni un homme : c'est ==un jour==. **ʾElohim** *barakh* le septième et le **qadash**. On retire du temps de la circulation ordinaire — ce qui est autrement plus difficile que de ranger un ustensile, puisque le temps ne se pose pas sur une étagère.
 
-Tout un vocabulaire se range alors derrière celui-là. **Qadosh** qualifie ce qui a été mis à part ; le **Kohen** tient l'interface entre ce domaine et l'usage courant ; le **tahor** est l'état qui permet le contact ; le **badal** du premier chapitre est le même geste, à l'échelle du cosmos. Une seule opération — ==séparer== —, déclinée du septième jour jusqu'au seuil du sanctuaire.
+Tout un vocabulaire se range alors derrière celui-là. **Qadosh** qualifie ce qui a été mis à part ; le **kohen** tient l'interface entre ce domaine et l'usage courant ; le **tahor** est l'état qui permet le contact ; le **badal** du premier chapitre est le même geste, à l'échelle du cosmos. Une seule opération — ==séparer== —, déclinée du septième jour jusqu'au seuil du sanctuaire.
 
 Et c'est de cette racine que vient la **Ruaḥ ha-Qodesh** : non pas la Ruaḥ douée d'une qualité, mais la Ruaḥ ==en tant qu'elle met à part==.
 

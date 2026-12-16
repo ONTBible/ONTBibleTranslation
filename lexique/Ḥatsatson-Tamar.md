@@ -6,7 +6,7 @@
 
 Le *ts* est un ==tsade== : d'un seul geste, comme dans « tsar ».
 
-## Le Shem
+## Le shem
 
 (*Ḥatsatson-Tamar* / חַצְצֹן תָּמָר). *Ḥatsatson* et *tamar* — ==le palmier==. Le nom dit ==la taille des palmiers== ou le lieu où ils se tiennent.
 

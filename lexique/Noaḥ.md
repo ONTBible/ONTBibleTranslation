@@ -6,7 +6,7 @@
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
 
-## Le Shem
+## Le shem
 
 De *nuaḥ* (*nuaḥ* / נוּחַ) — se poser, trouver sa demeure, ==cesser d'errer==.
 
@@ -14,13 +14,13 @@ Le mot ne dit pas le sommeil ni l'inaction. Il dit ==l'arrêt de celui qui cherc
 
 C'est la même famille que *shaḇat* — la cessation souveraine de *Bereshit* 1, celle d'**ʾElohim** au septième jour. On n'y cesse pas de fatigue : ==on cesse parce que l'œuvre tient==.
 
-Et le **Shem** est posé sur un enfant né dans une génération qui ne tient rien. Son père le nomme en disant : *celui-ci nous== **naḥam**==era* — nous soulagera de notre ouvrage et de la peine de nos mains, à cause de l'*ʾadamah* que **YHWH** a frappée de dysfonctionnement.
+Et le **shem** est posé sur un enfant né dans une génération qui ne tient rien. Son père le nomme en disant : *celui-ci nous== **naḥam**==era* — nous soulagera de notre ouvrage et de la peine de nos mains, à cause de l'*ʾadamah* que **YHWH** a frappée de dysfonctionnement.
 
 Le nom est donc ==une attente formulée à voix haute==, dans un monde où le sol résiste depuis [[Qayin]].
 
 ## Celui qui trouve grâce
 
-Le corpus le présente au moment le plus noir. La Terre est remplie de *ḥamas*, toute chair a corrompu sa voie, et **YHWH** est **naḥam** d'avoir fait l'**ʾadam** — saisi aux entrailles, et reconsidérant depuis cet endroit.
+Le corpus le présente au moment le plus noir. La Terre est remplie de *ḥamas*, toute chair a corrompu sa voie, et **YHWH** est **naḥam** d'avoir fait l'**ʾAdam** — saisi aux entrailles, et reconsidérant depuis cet endroit.
 
 Puis vient une phrase qui retourne tout : ==mais ==Noaḥ== trouva grâce aux yeux de **YHWH**==.
 
@@ -34,11 +34,11 @@ Sa fonction est structurelle plus que morale, et c'est ce que le français rate 
 
 Il bâtit la *teḇah*, il traverse le **mabbul** — la dé-création temporaire —, et il ressort sur une Terre où les eaux se retirent comme au premier jour. Le **ruaḥ** d'**ʾElohim** passe sur les eaux, mot pour mot comme en *Genèse* 1:2 : ==le corpus signale par son vocabulaire qu'il s'agit d'une re-création==.
 
-C'est lui qui bâtit le premier **mizbeaḥ** et fait monter l'**ʿolah**. C'est à lui qu'est posée la première **berith** unilatérale — où **ʾElohim** seul s'engage, et où il n'est rien demandé en retour.
+C'est lui qui bâtit le premier **mizbeaḥ** et fait monter l'**ʿolah**. C'est à lui qu'est posée la première **Berith** unilatérale — où **ʾElohim** seul s'engage, et où il n'est rien demandé en retour.
 
 Et c'est de lui que repart l'humanité entière : [[Shem-fils-de-Noaḥ|Shem]], [[Ḥam]] et [[Yafet]], dont *Bereshit* 10 fera toutes les nations.
 
-## Ce que son Shem finit par dire
+## Ce que son shem finit par dire
 
 L'attente de son père s'accomplit, mais pas comme elle était formulée.
 
@@ -54,7 +54,7 @@ Sa maison : [[Lamekh-fils-de-Metoushelaḥ]] son père qui le nomme, [[Metoushel
 
 Celui qui chemine avant lui : [[Ḥanokh-qui-marche-avec-ʾElohim]], seul autre homme de l'ère d'avant le **mabbul** dont le texte dise qu'il *cheminait*.
 
-Ce que son **Shem** touche : *shaḇat* et la cessation du septième jour, le **naḥam** de son père et celui de **YHWH**, la **berith**, l'**ʿolah**, et la **kaḇod** que l'*ʾadamah* ne perdra plus.
+Ce que son **shem** touche : *shaḇat* et la cessation du septième jour, le **naḥam** de son père et celui de **YHWH**, la **Berith**, l'**ʿolah**, et la **kaḇod** que l'*ʾadamah* ne perdra plus.
 
 Ce qui reste à écrire : le récit de sa traversée est en *Bereshit* 6 à 9, déjà écrits ; cette fiche s'enrichira si les *Nistarot* ou les *Besorot* le reprennent.
 

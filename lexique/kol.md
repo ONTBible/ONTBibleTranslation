@@ -34,7 +34,7 @@ un autre nom ==en état construit==, comme on dirait « le troupeau de » ou « 
 maison de ».
 
     kol ha-ʾaretz     la totalité de la Terre
-    kol basar         la totalité de la chair
+    kol-basar         la totalité de la chair
     kol yemei chayekha  la totalité des jours de ta vie
 
 Ce n'est pas une subtilité de grammairien. Cela veut dire que, chaque fois que
@@ -52,11 +52,11 @@ demande de ne pas trancher à sa place.
 
 Le corpus verrouillé le dit déjà, dans sa glose de *Bereshit* 6 :
 
-> *kol-basar* — ==toute chair==, et l'expression ==ne trie pas== : elle met
-> l'humanité et les bêtes dans le même mot.
+> « kol-basar *— ==toute chair==, et l'expression ==ne trie pas== : elle met
+> l'humanité et les bêtes dans le même mot.* »
 
 Retenez la conséquence. Quand la corruption est déclarée sur *kol-basar*, puis
-la destruction annoncée sur *kol-basar*, puis la **berith** posée avec *kol
+la destruction annoncée sur *kol-basar*, puis la **Berith** posée avec *kol
 basar*, ==ce n'est pas une figure de style qui revient== : c'est le même
 substantif, et il désigne à chaque fois le même bloc — sans qu'on puisse
 décider s'il faut le lire comme un ensemble ou comme une distribution.
@@ -74,7 +74,7 @@ L'absolu se traduit alors par « le tout », « l'ensemble », et il a du poids
 parce qu'il n'a rien devant lui. Regardez comment *Bereshit* 8 clôt la
 concession alimentaire faite après le **mabbul** :
 
-> comme la verdure des herbes, je vous ai donné ==*ʾet kol*==.
+> « *comme la verdure des herbes, je vous ai donné* ==ʾet kol==. »
 
 Le verset se ferme sur ce mot nu. Pas « toutes choses » : ==le tout==. La
 forme absolue tombe comme un poing.
@@ -83,12 +83,12 @@ forme absolue tombe comme un poing.
 
 L'hébreu n'a pas de mot pour « aucun ». Il prend *kol* et il le nie.
 
-*Bereshit* 8, la **berith** noachide :
+*Bereshit* 8, la **Berith** noachide :
 
-> *we-loʾ yikkaret kol basar ʿod mi-mei ha-mabbul*
+> « *we-loʾ yikkaret kol basar ʿod mi-mei ha-mabbul* »
 
-Mot à mot : « et ne sera pas retranchée ==la totalité de la chair== encore, par
-les eaux du **mabbul** ». Le français doit écrire « aucune chair ne sera plus
+Mot à mot : « *et ne sera pas retranchée ==la totalité de la chair== encore, par
+les eaux du **mabbul*** ». Le français doit écrire « aucune chair ne sera plus
 retranchée », et ==il déplace la négation== : chez lui, elle distribue, elle
 tombe sur chaque chair prise à part ; en hébreu, ==elle porte sur le bloc
 entier==.
@@ -97,7 +97,7 @@ C'est une différence réelle et elle se sent : la promesse hébraïque ne dit p
 qu'aucun individu ne périra — elle dit que ==la totalité ne sera plus
 retranchée==. Voir la fiche de *loʾ*.
 
-## Kol asher — la façon de totaliser un acte
+## Kol ʾasher — la façon de totaliser un acte
 
 Le dernier emploi à connaître est une soudure : *kol ʾasher*, « la totalité de
 ce que ».
@@ -105,7 +105,7 @@ ce que ».
 C'est par elle que le corpus embrasse une œuvre d'un seul regard. Le récit
 d'ouverture s'y achève :
 
-> **ʾElohim** examina ==*ʾet kol ʾasher ʿasah*== — et voilà, **toḇ meʾod**.
+> « ***ʾElohim** examina* ==ʾet kol ʾasher ʿasah== *— et voilà, **toḇ meʾod**.* »
 
 Le regard ne porte pas sur les créatures une à une. Il porte sur ==un objet
 unique== que la langue vient de constituer : le-tout-ce-qu'il-a-mis-en-place.
@@ -130,7 +130,7 @@ Les cent soixante-dix occurrences du corpus écrit, relevées au témoin : cent
 trente et une à l'état construit, trente-sept à l'état absolu, et deux formes
 suffixées — *kullah*, *le-khullam*. Les treize *kol-basar* de *Bereshit* 6 à
 *Bereshit* 8, la clôture de *Bereshit* 8 sur *ʾet kol*, la négation totalisante
-de la **berith** noachide, et le *kol ʾasher ʿasah* de *Bereshit* 1. La glose
+de la **Berith** noachide, et le *kol ʾasher ʿasah* de *Bereshit* 1. La glose
 citée est celle de *Bereshit* 6, verrouillée.
 
 ## Formes

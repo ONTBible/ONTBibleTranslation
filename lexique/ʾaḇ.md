@@ -27,13 +27,13 @@ Ces hommes n'ont engendré personne. ==Ils ont commencé quelque chose.== Ce que
 le mot pose ici n'est pas une descendance mais ==une origine== : à partir d'eux,
 une façon d'être au monde existe, et tous ceux qui la vivront relèveront d'eux.
 
-La glose verrouillée du corpus le dit en toutes lettres — *non pas géniteur mais
-fondateur d'un mode d'existence*. Retenez la formule, elle vaut pour tout le
+La glose verrouillée du corpus le dit en toutes lettres — « *non pas géniteur mais
+fondateur d'un mode d'existence* ». Retenez la formule, elle vaut pour tout le
 reste.
 
-## D'où le nom qui porte la berith
+## D'où le nom qui porte la Berith
 
-Quand **YHWH** change le **Shem** d'[[ʾAḇram]], la formule qu'il emploie est
+Quand **YHWH** change le **shem** d'[[ʾAḇram]], la formule qu'il emploie est
 *ʾaḇ hamon goyim* — ==père d'une multitude de **goyim**==.
 
 Lisez-la avec ce qui précède. [[ʾAḇraham]] n'engendrera pas ces peuples : la
@@ -42,7 +42,7 @@ plupart ne sortiront pas de lui, et au moment où la phrase est prononcée il n'
 Il pose ==une origine== — celle à partir de laquelle une multitude tiendra.
 
 C'est le même geste que pour [[Yaḇal]], à l'échelle des nations. Et c'est
-pourquoi le nouveau **Shem** ==est== la **berith** : on ne lui donne pas un titre,
+pourquoi le nouveau **shem** ==est== la **Berith** : on ne lui donne pas un titre,
 on l'installe à une place, et la place est celle d'un commencement.
 
 Le corpus le refait une fois de plus, plus bas et sans éclat : [[Lot]] a un

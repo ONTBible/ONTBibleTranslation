@@ -9,7 +9,7 @@ Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב*
 
 Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
-## Le Shem
+## Le shem
 
 (*Saḇtekhaʾ* / סַבְתְּכָא) est ==peu attesté hors de cette liste== — probablement une communauté tribale de la péninsule arabique méridionale.
 
@@ -19,7 +19,7 @@ Il faut dire ce qu'il est, et ne pas dire plus.
 
 Le corpus le nomme une fois, dans la liste des fils de [[Koush]], et ne le reprend jamais. Aucun *naḇiʾ* ne s'y réfère, aucun récit ne l'emploie.
 
-Sa mention ==maintient l'exhaustivité de la table== : aucun fils de [[Koush]] n'est laissé sans **Shem**. Et c'est en soi une information sur ce que fait ce chapitre — ==il ne garde pas seulement ce qui servira==. Nommer tout le monde est le geste, même quand rien n'en découle.
+Sa mention ==maintient l'exhaustivité de la table== : aucun fils de [[Koush]] n'est laissé sans **shem**. Et c'est en soi une information sur ce que fait ce chapitre — ==il ne garde pas seulement ce qui servira==. Nommer tout le monde est le geste, même quand rien n'en découle.
 
 Dans un corpus où nommer c'est faire entrer dans l'ordre, ==un peuple nommé une seule fois est un peuple qui existe==.
 

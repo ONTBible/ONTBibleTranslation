@@ -1,4 +1,4 @@
-# Lamekh, fils de Metoushaël
+# Lamekh, fils de Metoushaʾël
 
 ## Prononciation
 
@@ -6,11 +6,11 @@
 
 Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allemand *Bach*. ==Ni un *k*, ni un « ch » de « chat »==.
 
-## Le Shem
+## Le shem
 
 Le nom s'écrit (*Lamekh* / לֶמֶךְ), et son étymologie se dérobe — c'est déjà un fait. Les racines proposées — quelque chose comme *le vigoureux* — restent des conjectures, et le texte ne l'explique pas.
 
-Dans un chapitre où presque tous les **Shem** s'ouvrent — l'acquisition, la buée, l'inauguration, la parure, l'ombre —, ==celui-là reste fermé==. La règle de l'ONT est de ne pas combler : on dira donc qu'on ne sait pas, et on lira l'homme par ses actes, puisque c'est tout ce qu'on a.
+Dans un chapitre où presque tous les **shem** s'ouvrent — l'acquisition, la buée, l'inauguration, la parure, l'ombre —, ==celui-là reste fermé==. La règle de l'ONT est de ne pas combler : on dira donc qu'on ne sait pas, et on lira l'homme par ses actes, puisque c'est tout ce qu'on a.
 
 ## Le premier à rompre la mesure
 
@@ -22,8 +22,8 @@ Le texte le rapporte sans un mot de jugement. C'est sa manière quand il tient q
 
 Et la suite parle. Il s'adresse à ses deux **ʾishshah** — le premier morceau versifié du corpus s'ouvre sur ce nom-là — et voici ce qu'il chante :
 
-> J'ai tué un **ʾish** pour ma blessure, un enfant pour ma meurtrissure.
-> Si [[Qayin]] est vengé sept fois, ==Lamekh== le sera soixante-dix-sept fois.
+> « *J'ai tué un **ʾish** pour ma blessure, un enfant pour ma meurtrissure.
+> Si [[Qayin]] est vengé sept fois, ==Lamekh== le sera soixante-dix-sept fois.* »
 
 Il faut mesurer ce qu'il fait là. **YHWH** avait posé un signe sur son ancêtre — une ==protection==, pour que celui qui le trouverait ne le frappe pas, et la vengeance septuple en était la garantie. C'était un acte de **YHWH**, reçu par un banni qui n'avait rien demandé.
 
@@ -41,7 +41,7 @@ Le corpus ne dit pas que l'un cause l'autre. Il les pose côte à côte, et se t
 
 ## Voir aussi
 
-Le même **Shem**, porté par un autre : le [[Lamekh-fils-de-Metoushelaḥ]] de la ligne de [[Shet]], père de [[Noaḥ]] — celui qui nomme son fils en disant qu'il les **naḥam**era. Le corpus relève lui-même la coïncidence, et en tire que *l'humanité reste une, même divisée*.
+Le même **shem**, porté par un autre : le [[Lamekh-fils-de-Metoushelaḥ]] de la ligne de [[Shet]], père de [[Noaḥ]] — celui qui nomme son fils en disant qu'il les **naḥam**era. Le corpus relève lui-même la coïncidence, et en tire que « *l'humanité reste une, même divisée* ».
 
 Sa maison : [[Metoushaʾel]] son père, [[ʿAdah]] et [[Tsillah]] ses **ʾishshah**, et leurs quatre enfants.
 

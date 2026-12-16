@@ -17,9 +17,9 @@ Dis « bateau », puis garde la même position de lèvres sans les fermer : c'es
 
 ## Un nom voisin, à ne pas confondre
 
-Le pays de Saba s'écrit [[Sheḇaʾ]] — même son à l'oreille française, ==et ce n'est pas le même mot==. Il finit par un ==alef==, celui-ci par un ==ayin==. Deux lettres, deux **Shem**, deux choses : un nombre et un peuple.
+Le pays de Saba s'écrit [[Sheḇaʾ]] — même son à l'oreille française, ==et ce n'est pas le même mot==. Il finit par un ==alef==, celui-ci par un ==ayin==. Deux lettres, deux **shem**, deux choses : un nombre et un peuple.
 
-C'est le cas que le §2.9 nomme à propos d'Elishah et d'Elishaʿ : ==deux noms que l'hébreu n'a jamais confondus==, et qu'une seule graphie française fondrait.
+C'est le cas que le §2.9 nomme à propos d'ʾElishah et d'ʾElishaʿ : ==deux noms que l'hébreu n'a jamais confondus==, et qu'une seule graphie française fondrait.
 
 ## Ce que sept compte dans le corpus
 
@@ -27,17 +27,17 @@ Le §4.10 le pose comme ==unité de plénitude et d'accomplissement== : quand l'
 
 *Bereshit* le donne à voir trois fois, et chaque fois autrement.
 
-==Sept par sept.== Au moment d'entrer dans l'arche, la consigne se dédouble : des bêtes **tahor**, *==shivah shivah==*, sept par sept ; des autres, deux par deux. Le nombre trie — ==ce qui servira à l'autel monte en plus grand nombre que ce qui survivra seulement==.
+==Sept par sept.== Au moment d'entrer dans l'arche, la consigne se dédouble : des bêtes **tahor**, *==shiḇʿah shiḇʿah==*, sept par sept ; des autres, deux par deux. Le nombre trie — ==ce qui servira à l'autel monte en plus grand nombre que ce qui survivra seulement==.
 
 ==Sept jours.== [[Noaḥ]] lâche la colombe, attend *shiḇʿat yamim*, la relâche, attend encore *shiḇʿat yamim*. Le corpus compte, et ==ne commente rien== — c'est le silence narratif du §4.9. Sept est ici la mesure d'une attente qui va jusqu'au bout.
 
-==Sept ans.== Dans les généalogies, *==shevaʿ== shanim*. Le nombre y est nu, sans charge : il compte des années, et rien de plus. ==Une fiche honnête doit le dire aussi== — sept n'est pas toujours un signe.
+==Sept ans.== Dans les généalogies, *==sheḇaʿ== shanim*. Le nombre y est nu, sans charge : il compte des années, et rien de plus. ==Une fiche honnête doit le dire aussi== — sept n'est pas toujours un signe.
 
 ## Il s'accorde à l'envers
 
 Comme tous les nombres de trois à dix, il a deux formes et les emploie ==croisées== :
 
-    shevaʿ      שֶׁבַע       forme nue      →  devant un nom féminin
+    sheḇaʿ      שֶׁבַע       forme nue      →  devant un nom féminin
     shivah      שִׁבְעָה      forme en -ah   →  devant un nom masculin
 
 *sheḇaʿ shanim* — *shanah* est féminin, le nombre est nu. La règle complète et ce qu'on en sait sont sur la fiche de *ḥamesh*.

@@ -6,7 +6,7 @@
 
 Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
-## Le Shem
+## Le shem
 
 (*ʿArqi* / הָעַרְקִי) — un peuple de la ==côte phénicienne==, peut-être la ville d'Arqa au septentrion du Liban.
 

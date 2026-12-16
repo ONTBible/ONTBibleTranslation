@@ -20,9 +20,9 @@ La différence se voit dans une scène.
 
 ## Le verset où tout se joue sur ce mot
 
-*Bereshit* 3. L'**ʾIshshah** prend du fruit, et mange. Puis vient la clause que le corpus écrit ainsi :
+*Bereshit* 3. L'**ʾishshah** prend du fruit, et mange. Puis vient la clause que le corpus écrit ainsi :
 
-> *watiten ==gam== leʾishah ʿimah*
+> « *wa-titten ==gam== le-ʾishah ʿimmah* »
 
 Elle en donna ==aussi== à son **ʾish** avec elle.
 

@@ -8,7 +8,7 @@ Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'es
 
 Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
-## Le Shem
+## Le shem
 
 (*Shaweh-Qiryatayim* / שָׁוֵה קִרְיָתַיִם). *Shaweh* dit ==la plaine== ; *qiryatayim* est un duel : ==les deux cités==. ==La plaine des deux cités==.
 

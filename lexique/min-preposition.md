@@ -40,8 +40,8 @@ Non pas la provenance abstraite, mais ==l'endroit qu'on quitte==. Une chose
 
 C'est le septième de *Bereshit* 2, et il est bâti sur cette préposition.
 
-> **YHWH** **ʾElohim** façonna l'**ʾAdam**, poussière *min*
-> l'*ʾadamah* — ==hors du sol==.
+> « ***YHWH** **ʾElohim** façonna l'**ʾAdam**, poussière* min
+> *l'*ʾadamah *— ==hors du sol==.* »
 
 Pesez ce que la préposition fait ici. Le §3.2 donne l'étymologie qui commande
 toute la scène : *ʾadam* et *ʾadamah* sortent de la même racine, et la
@@ -52,8 +52,8 @@ matière ; ==« hors de »==, qui dit une origine qu'on a quittée.
 Et le corpus referme la boucle avec le même mot. Quand la sentence tombe,
 *Bereshit* 3 :
 
-> tu retourneras vers l'*ʾadamah*, car *mimmennah* — ==hors d'elle== — tu as
-> été pris.
+> « *tu retourneras vers l'*ʾadamah*, car* mimmennah *— ==hors d'elle== — tu as
+> été pris.* »
 
 *Min*, puis *min*. ==Ce qui est sorti y rentre==, et la préposition du départ
 est celle qui fait l'inclusion.
@@ -88,9 +88,9 @@ que le français rend par autre chose.
 
 [[Sarai]] à [[ʾAḇram]], *Bereshit* 16 :
 
-> *hinneh naʾ ʿatsarani* **YHWH** *mi-ledet*
+> « *hinneh naʾ ʿatsarani **YHWH** mi-ledet* »
 
-« Voici, **YHWH** m'a retenue ==d'enfanter== ». Mot à mot : ==retenue hors
+« *Voici, **YHWH** m'a retenue ==d'enfanter==* ». Mot à mot : ==retenue hors
 d'enfanter==. Ce dont on est empêché est ce dont on est ==tenu à distance==, et
 c'est la préposition du départ qui le dit. Le français emploie « de » et ne
 montre rien.
@@ -102,9 +102,9 @@ L'hébreu n'a pas de « plus que ». Il dit : *grand ==hors de== X*.
 C'est étrange une seconde, puis c'est limpide : ==une comparaison est un
 écart==, et l'on mesure un écart depuis un point. [[Qayin]], *Bereshit* 4 :
 
-> *gadol ʿawoni mi-nesoʾ*
+> « *gadol ʿawoni mi-nesoʾ* »
 
-Le verrouillé rend « mon iniquité est trop grande à porter ». Mot à mot :
+Le verrouillé rend « *mon iniquité est trop grande à porter* ». Mot à mot :
 ==grande, mon iniquité, hors de la porter== — elle a dépassé le point où l'on
 peut encore la soulever.
 
@@ -114,7 +114,7 @@ Puisque la même préposition sépare, prélève et compare, elle laisse parfois
 ==trois lectures ouvertes==. Le cas le plus visible du corpus est la sentence
 sur le *naḥash* :
 
-> *ʾarur ʾattah mi-kol ha-behemah*
+> « *ʾarur ʾattah mi-kol ha-behemah* »
 
     séparatif    frappé de dysfonctionnement, hors de toutes les bêtes
     partitif     ... parmi toutes les bêtes

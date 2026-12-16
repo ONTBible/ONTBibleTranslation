@@ -4,7 +4,7 @@
 
 *Dam-me-SEK* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*Dammeseq* / דַּמָּשֶׂק) — ==Damas==, la grande cité de Syrie, l'une des plus anciennement habitées du monde.
 
@@ -16,7 +16,7 @@ C'est de là que vient [[ʾEliʿezer]], l'intendant qui devrait hériter faute d
 
 Et c'est jusqu'à ==Ḥoḇah, au septentrion de Dammeseq==, qu'[[ʾAḇraham]] poursuit les rois de la coalition pour délivrer [[Lot]]. Le corpus s'en sert pour dire ==jusqu'où il est allé== : très loin, bien au-delà de ce qu'un homme aux trois cent dix-huit serviteurs devrait pouvoir.
 
-Elle deviendra, dans les *Neḇiʾim*, la capitale d'Aram et l'adversaire constant du royaume du septentrion. Ici, elle n'est encore que ==la ville d'où vient un serviteur fidèle==.
+Elle deviendra, dans les *Neḇiʾim*, la capitale d'ʾAram et l'adversaire constant du royaume du septentrion. Ici, elle n'est encore que ==la ville d'où vient un serviteur fidèle==.
 
 ## Voir aussi
 

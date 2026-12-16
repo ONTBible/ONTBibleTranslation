@@ -12,9 +12,9 @@ Le *h* est un ==he==, et il ==s'entend== : un vrai souffle, comme le *h* de
 l'anglais *house*. On dit *ye-ho*, en deux temps, non « ye-o ».
 
 Le *ʿ* final est un ==ayin== : le fond de la gorge se resserre, et la voix passe
-quand même — le même geste que pour le *ch* de **Ruaḥ**, mais sonore. Et pour
+quand même — le même geste que pour le *ch* de **ruaḥ**, mais sonore. Et pour
 qu'on puisse le produire après un *ou*, l'hébreu ==glisse un petit *a* devant
-lui==. C'est le ==patach furtif==, celui-là même qui fait dire **Ruaḥ** et non
+lui==. C'est le ==patach furtif==, celui-là même qui fait dire **ruaḥ** et non
 « rouh ». Ce *a* n'est pas une syllabe et ne porte jamais l'accent : il est ==le
 passage== vers la consonne, rien de plus.
 
@@ -22,7 +22,7 @@ passage== vers la consonne, rien de plus.
 français avale les siens et en laissant tomber le ayin. Il ne reste alors que des
 voyelles, et plus rien pour les tenir.
 
-## Le Shem
+## Le shem
 
 Un homme est acculé. Une troupe devant lui, une muraille derrière, et l'espace
 entre les deux se referme un peu plus à chaque instant. L'hébreu appelle cela une
@@ -30,7 +30,7 @@ entre les deux se referme un peu plus à chaque instant. L'hébreu appelle cela 
 d'abord un état intérieur, c'est ==un manque de place==. On est serré.
 
 Maintenant la troupe s'écarte. Le terrain s'ouvre, l'homme peut respirer, se
-retourner, marcher. Le verbe de ce qui vient d'arriver est ==yasha== (*yashaʿ* /
+retourner, marcher. Le verbe de ce qui vient d'arriver est ==yashaʿ== (*yashaʿ* /
 יָשַׁע), et sa racine ne dit ni pardon ni rachat : elle dit ==qu'on a fait de la
 place à quelqu'un qui n'en avait plus==. Élargir, dégager, rendre le mouvement
 possible.
@@ -42,7 +42,7 @@ fonction ne peut plus s'exercer. Un homme au mur ne peut plus rien faire — c'e
 cela, dans l'ordre hébreu, que d'être perdu.
 
 Le nom se découpe alors sans effort : *Yeho-*, la forme brève du Nom qui ouvre
-tant de **Shemot**, et *shuaʿ*, de cette racine-là. Soit une phrase entière
+tant de **shemot**, et *shuaʿ*, de cette racine-là. Soit une phrase entière
 (*Yehoshuaʿ* / יְהוֹשֻׁעַ) : ==**YHWH** fait de la place==. « **YHWH** délivre »,
 si l'on va vite.
 
@@ -66,7 +66,7 @@ un roi non plus — il n'y a pas encore de roi. Il est ==celui qui fait entrer==
 celui sous lequel une promesse cesse d'être une parole et devient ==du sol sous
 des pieds==.
 
-Vois ce que cela demande. La **berith** de *Bereshit* 15 est unilatérale —
+Vois ce que cela demande. La **Berith** de *Bereshit* 15 est unilatérale —
 **YHWH** seul passe entre les morceaux, et [[ʾAḇram]] dort. Elle nomme un
 domaine, du fleuve de [[Mitsrayim]] au [[Prat]]. Mais une **berith** qui reste
 une parole n'a encore rien fait tenir debout : il faut un jour que quelqu'un
@@ -77,7 +77,7 @@ nom-là.
 
 Le [[Yarden]] est le seuil, et on le passe à pied sec — ==le corpus refait à
 l'entrée le geste qu'il avait fait à la sortie==. Puis [[Yeriḥo]]. Puis [[ʿAi]],
-dont le **Shem** disait « le monceau de ruines » des siècles avant qu'elle en
+dont le **shem** disait « le monceau de ruines » des siècles avant qu'elle en
 devienne un, et que Yehoshuaʿ réduit en monceau après avoir d'abord échoué devant
 elle. Il se fait aussi tromper : les [[Ḥiwwi]] arrivent avec des outres crevées
 et du pain sec en jurant venir de loin, et l'engagement qu'il leur donne, il ne
@@ -106,7 +106,7 @@ où un autre homme campe.
 
 C'est le mouvement inverse de celui d'[[ʿAi]], et les deux se répondent. Le
 **Shem** d'[[ʿAi]] annonce ce que la ville sera, comme celui de [[Peleg]]
-annonçait la division : ==le nom précède l'événement==. Le **Shem** de Yehoshuaʿ,
+annonçait la division : ==le nom précède l'événement==. Le **shem** de Yehoshuaʿ,
 lui, ==revient depuis l'événement== pour se poser sur une page où il n'a encore
 personne à désigner.
 
@@ -136,7 +136,7 @@ traversée du [[Yarden]]. Et sur la racine, qui ne dépend d'aucun livre.
 
 Tout le reste manque. *Shemot*, *Bemidbar* et *Devarim* ne sont pas écrits :
 comment il paraît la première fois, ce qu'il fait auprès de [[Mosheh]], le
-==changement de son propre **Shem**==, la charge qui lui est remise — rien de
+==changement de son propre **shem**==, la charge qui lui est remise — rien de
 cela n'est encore dans le vault. Son livre ne l'est pas davantage : le partage
 du domaine, les villes de refuge, le **qahal** de la fin. ==Cette fiche sera
 reprise en entier== le jour où ces textes existeront, et ce qu'elle porte

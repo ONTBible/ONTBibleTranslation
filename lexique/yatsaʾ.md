@@ -1,4 +1,4 @@
-# yatsa
+# yatsaʾ
 
 ## Prononciation
 
@@ -16,7 +16,7 @@ Ce verbe et *bo* forment une paire, et le corpus s'en sert comme d'une seule op�
 
 Avant tout emploi humain, le verbe appartient au sol.
 
-En *Genèse* 1:12 et 1:24, la Terre ==fait sortir== l'herbe, les arbres, les vivants. Elle n'est pas un atelier qui fabrique : elle est ==ce dont les choses sortent==. Le fleuve d'Eden de même — *nahar yotseʾ me-ʿEden*, un fleuve ==qui sort== d'Eden (*Genèse* 2:10).
+En *Genèse* 1:12 et 1:24, la Terre ==fait sortir== l'herbe, les arbres, les vivants. Elle n'est pas un atelier qui fabrique : elle est ==ce dont les choses sortent==. Le fleuve d'ʿEden de même — *nahar yotseʾ me-ʿEden*, un fleuve ==qui sort== d'ʿEden (*Genèse* 2:10).
 
 Retiens l'image : dans ce monde, ce qui vit n'est pas posé sur la terre, ==il en est sorti==. La différence n'est pas poétique, elle est fonctionnelle — un sol qui produit est un sol qui a une charge, et un sol frappé de dysfonctionnement (*ʾarur*) est un sol qui cesse de faire sortir.
 
@@ -24,7 +24,7 @@ Retiens l'image : dans ce monde, ce qui vit n'est pas posé sur la terre, ==il e
 
 Et puis il y a une forme, exactement une, qui porte tout le reste.
 
-*Genèse* 15:7 : **YHWH** se présente à [[ʾAḇram]] par *ʾasher hotseʾtikha me-ʾUr Kasdim* — ==celui qui t'a fait sortir d'Ur Kasdim==.
+*Genèse* 15:7 : **YHWH** se présente à [[ʾAḇram]] par *ʾasher hotseʾtikha me-ʾUr Kasdim* — ==celui qui t'a fait sortir d'ʾUr Kasdim==.
 
 Ouvre maintenant *Exode* 20:2, la première des Dix Paroles. ==Le mot est le même==, à la lettre, au point et à la personne : *ʾasher hotseʾtikha me-ʾerets Mitsrayim*. Le témoin écrit exactement la même forme aux deux endroits. Ce n'est pas une ressemblance de traduction : c'est ==un seul mot==, employé une fois pour un homme seul et une fois pour un peuple entier.
 

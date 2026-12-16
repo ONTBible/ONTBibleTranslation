@@ -16,7 +16,7 @@ Tu étais assis, ou couché. Maintenant tu es debout. ==C'est tout le verbe==, e
 
 Mais un corps qui se lève ==prend une position==, et une position peut être hostile.
 
-*Genèse* 4:8, dans les champs : *wa-yaqom Qayin ʾel Heḇel ʾaḥiw* — ==[[Qayin]] se dressa== contre son frère. Le même mot que pour [[Lot]] à la porte. Le texte ne change pas de verbe pour dire que le geste a changé de sens ; ==il laisse le lecteur voir que se mettre debout, c'est déjà se placer quelque part==.
+*Genèse* 4:8, dans les champs : « *wa-yaqom Qayin ʾel Heḇel ʾaḥiw* » — « *==[[Qayin]] se dressa== contre son frère* ». Le même mot que pour [[Lot]] à la porte. Le texte ne change pas de verbe pour dire que le geste a changé de sens ; ==il laisse le lecteur voir que se mettre debout, c'est déjà se placer quelque part==.
 
 Et c'est aussi le mot qui lance une vie entière : *qum hithallekh ba-ʾarets* — ==lève-toi==, parcours le pays (*Genèse* 13:17). Tout commence par là. On ne va nulle part assis.
 
@@ -28,7 +28,7 @@ Et ici, un fait de comptage qui décide de la fiche : sur les seize emplois de *
 
 Le §3.2 le dit déjà, et le compte le confirme : la **berith** n'est pas ==coupée== (*karat*, le verbe ordinaire des traités), elle est ==faite tenir debout==. La différence est fonctionnelle et non stylistique. Un traité qu'on coupe est un acte entre deux parties qui s'obligent ; ==une chose qu'on met debout tient par celui qui l'a dressée==, et elle continue de tenir même si l'autre s'effondre.
 
-C'est exactement pourquoi la **berith** de *Genèse* 15 est unilatérale. ==On ne dresse pas une pierre à deux==.
+C'est exactement pourquoi la **Berith** de *Genèse* 15 est unilatérale. ==On ne dresse pas une pierre à deux==.
 
 ## D'où vient **maqom**
 

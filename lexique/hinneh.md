@@ -25,7 +25,7 @@ Les formes suffixées déplacent l'accent : *hin-NI*, *hin-NAKH*.
 Voici la scène la plus dépouillée du corpus, et il faut commencer par elle.
 
 Trois **ʾish** sont assis sous le térébinthe. Ils ont mangé. L'un d'eux
-demande : « Où est [[Sarah]] ta **ʾishshah** ? »
+demande : « *Où est [[Sarah]] ta **ʾishshah** ?* »
 
 [[ʾAḇraham]] répond ==deux mots== : *hinneh ḇa-ʾohel*.
 
@@ -40,7 +40,7 @@ le meilleur relais dont on dispose, mais c'est devenu chez nous un connecteur
 de livre, qui introduit et n'indique rien. *Hinneh* n'introduit pas : il
 ==tend le bras==.
 
-## Le wehinneh : ce que quelqu'un découvre
+## Le we-hinneh : ce que quelqu'un découvre
 
 Le mot a deux offices, et le premier est le plus beau.
 
@@ -67,8 +67,8 @@ n'était pas attendu.
 
 L'ONT lui donne son propre signe. Le §4.17 fixe la forme : quand l'hébreu écrit
 *raʾah* + *ʾet* + *we-hinneh*, on rend ==par un tiret==, et le corpus verrouillé
-le fait déjà — « **ʾElohim** examina la Terre — et voilà qu'elle s'était
-corrompue » (*we-hinneh nishḥatah*).
+le fait déjà — « ***ʾElohim** examina la Terre — et voilà qu'elle s'était
+corrompue* » (*we-hinneh nishḥatah*).
 
 ## Et **ʾElohim** regarde ainsi lui aussi
 
@@ -77,8 +77,8 @@ Voici ce qu'on ne remarque pas en lisant vite.
 La toute dernière inspection du récit d'ouverture — celle qui couvre le cosmos
 entier — passe par cette particule :
 
-> **ʾElohim** examina tout ce qu'il avait mis en place — et voilà, **toḇ
-> meʾod**.
+> « ***ʾElohim** examina tout ce qu'il avait mis en place — et voilà,
+> **toḇ meʾod**.* »
 
 *We-hinneh toḇ meʾod*. ==Le regard qui évalue emploie le mot de la découverte.==
 Ce n'est pas une négligence de style : c'est le même verbe *raʾah*, le même
@@ -90,11 +90,11 @@ l'œil du maître d'œuvre== plutôt que devant son verdict.
 Seul, en tête d'une parole, *hinneh* fait autre chose. Le locuteur ==pointe
 vers son propre acte==, et le donne comme déjà tenu.
 
-- *hinneh natatti lakhem* — « voici, je vous ai donné » toute herbe portant
+- « *hinneh natatti lakhem* » — « *voici, je vous ai donné* » toute herbe portant
   semence. Le verbe est ==accompli== : la dotation est présentée comme faite.
-- *hineni meḇiʾ ʾet ha-mabbul* — « me voici amenant le **mabbul** ». Le verbe est
+- « *hineni meḇiʾ ʾet ha-mabbul* » — « *me voici amenant le **mabbul*** ». Le verbe est
   ==un participe== : l'acte est en cours, sous le doigt.
-- *ʾani hinneh ḇeriti ʾittakh* — « moi, voici ma **berith** avec toi ». ==Aucun
+- « *ʾani hinneh ḇeriti ʾittakh* » — « *moi, voici ma **Berith** avec toi* ». ==Aucun
   verbe du tout== : rien qu'un pronom, la particule, et la chose.
 
 Dans les trois, *hinneh* ne prépare pas une information. Il ==produit une
@@ -111,7 +111,7 @@ condition posée d'avance.
 
 Et le corpus fait quelque chose d'inattendu avec cette forme. ==Dans le corpus
 écrit, une seule voix la dit, et c'est celle de **YHWH**== :
-*wa-ʾani hineni meḇiʾ ʾet ha-mabbul mayim ʿal ha-ʾaretz*.
+« *wa-ʾani hineni meḇiʾ ʾet ha-mabbul mayim ʿal ha-ʾaretz* ».
 
 Pesez cela. La forme par laquelle un homme se rendra disponible est ici celle
 par laquelle **YHWH** ==se désigne lui-même comme l'auteur de ce qui vient==.
@@ -129,15 +129,15 @@ corpus emploie les deux, et ==le témoin leur donne deux entrées distinctes==.
 
 *Bereshit* 15 les met dans ==le même verset==. [[ʾAḇram]] proteste :
 
-> *hen* — à moi tu n'as pas donné de semence, *we-hinneh* le fils de ma maison
-> m'hérite.
+> « hen *— à moi tu n'as pas donné de semence,* we-hinneh *le fils de ma maison
+> m'hérite.* »
 
 Deux fois le même geste, deux mots différents, et rien dans le récit ne les
 oppose.
 
 Il faut surtout savoir ceci, qui ne se devine pas : ==les *hineni* de
-*Bereshit* 6 et *Bereshit* 8 — « me voici détruisant », « me voici faisant
-tenir ma **berith** » — sont rangés par le témoin sous *hen*, non sous
+*Bereshit* 6 et *Bereshit* 8 — « *me voici détruisant* », « *me voici faisant
+tenir ma **Berith*** » — sont rangés par le témoin sous *hen*, non sous
 *hinneh*==. Ils ne mènent donc pas ici. C'est une décision de lexicographe,
 pas un fait du récit, et elle est signalée plutôt que corrigée.
 
@@ -146,9 +146,9 @@ pas un fait du récit, et elle est signalée plutôt que corrigée.
 Un dernier emploi, et c'est le plus tendre du corpus.
 
 [[Hagar]] est en fuite, seule, près d'une source du chemin de Shur. Un
-**malʾakh** **YHWH** la trouve et lui dit : *hinnakh harah veyoladt ben*.
+**malʾakh** **YHWH** la trouve et lui dit : « *hinnakh harah veyoladt ben* ».
 
-« Te voici enceinte, et tu enfanteras un fils. »
+« *Te voici enceinte, et tu enfanteras un fils.* »
 
 Notez ce qu'il ne fait pas. Il ==n'annonce pas une grossesse à venir== : il
 pointe ==ce qui est déjà là==, dans le corps d'une **shifḥah** en fuite que

@@ -1,4 +1,4 @@
-# Aryokh
+# ʾAryokh
 
 ## Prononciation
 
@@ -6,9 +6,9 @@
 
 Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allemand *Bach*. ==Ni un *k*, ni un « ch » de « chat »==.
 
-## Le Shem
+## Le shem
 
-(*ʾAryokh* / אַרְיוֹךְ) — roi d'Ellasar. Le nom est hourrite ou élamite ; il n'est pas hébreu.
+(*ʾAryokh* / אַרְיוֹךְ) — roi d'ʾEllasar. Le nom est hourrite ou élamite ; il n'est pas hébreu.
 
 ## Ce que le corpus en fait
 

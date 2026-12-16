@@ -8,7 +8,7 @@ Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syl
 
 Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==.
 
-## Le Shem
+## Le shem
 
 (*Yahoʾel* / יַהוֹאֵל). Un nom composé de deux noms divins : ==Yaho==, forme brève de **YHWH**, et ==**ʾEl**==.
 
@@ -18,7 +18,7 @@ C'est ce qui le distingue de tous les autres envoyés nommés : ==il porte le No
 
 Il paraît dans le *Ḥazon Avraham*, où il est ==le médiateur angélique== qui accompagne [[ʾAḇraham]] dans la traversée.
 
-Et le corpus place là ==une difficulté qu'il ne résout pas==. Un envoyé qui porte le Nom dans son **Shem** se tient à la limite exacte de ce que le §3 dit du **malʾakh** : *l'ambiguïté délibérée du texte — le **malʾakh** parle parfois en son propre nom, parfois comme **YHWH** lui-même*.
+Et le corpus place là ==une difficulté qu'il ne résout pas==. Un envoyé qui porte le Nom dans son **shem** se tient à la limite exacte de ce que le §3 dit du **malʾakh** : « *l'ambiguïté délibérée du texte — le **malʾakh** parle parfois en son propre nom, parfois comme **YHWH** lui-même* ».
 
 Ici l'ambiguïté est ==dans le nom==, avant même la parole.
 

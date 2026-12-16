@@ -10,7 +10,7 @@ Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de
 
 Trois dieux se sont brisés en tombant d'un âne. Les marchands ont payé les morceaux au même prix que les entiers — pour eux c'est de la matière, et la matière garde son cours.
 
-Reste à l'enfant à s'en débarrasser. Il les jette dans les eaux du ==Gur==, qui coule à cet endroit. Le récit prend trois formules pour dire la même chose : *ils s'enfoncèrent dans la profondeur, et il n'y eut plus rien d'eux*.
+Reste à l'enfant à s'en débarrasser. Il les jette dans les eaux du ==Gur==, qui coule à cet endroit. Le récit prend trois formules pour dire la même chose : « *ils s'enfoncèrent dans la profondeur, et il n'y eut plus rien d'eux* ».
 
 ## Pourquoi cette insistance
 
@@ -26,7 +26,7 @@ Un copiste a donc reconnu le geste et l'a ramené vers la règle qu'il connaissa
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur le chapitre II du *Ḥazon Avraham* et sur l'apparat de ses deux éditions. Aucun **Shem** hébreu n'est proposé : la forme ne nous vient que du slavon, et le fleuve n'est identifié à aucun cours d'eau connu.
+Elle repose sur le chapitre II du *Ḥazon Avraham* et sur l'apparat de ses deux éditions. Aucun **shem** hébreu n'est proposé : la forme ne nous vient que du slavon, et le fleuve n'est identifié à aucun cours d'eau connu.
 
 ## Voir aussi
 

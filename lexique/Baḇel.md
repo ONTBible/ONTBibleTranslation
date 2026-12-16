@@ -4,7 +4,7 @@
 
 *Ba-ḆEL* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem, et la querelle qu'il porte
+## Le shem, et la querelle qu'il porte
 
 Les Babyloniens lisaient leur ville *Bab-ilim* — ==la porte des dieux==. C'était une revendication : ici passe ce qui vient d'en haut.
 
@@ -16,7 +16,7 @@ Le corpus la nomme deux fois, et il faut mesurer la distance.
 
 Dans la table des nations, elle est ==la première ville du premier royaume humain==, fondée par [[Nimrod]] dans [[Shinʿar]]. Le texte la nomme ==sans polémique== : un lieu, une fondation, un fait.
 
-En *Bereshit* 11, elle devient le lieu où l'on bâtit une tour pour ==se faire un **Shem**== — et où les langues se confondent. C'est là que le *balal* est prononcé.
+En *Bereshit* 11, elle devient le lieu où l'on bâtit une tour pour ==se faire un **shem**== — et où les langues se confondent. C'est là que le *balal* est prononcé.
 
 ==La charge s'accumule à travers le corpus==, elle n'est pas donnée d'emblée. C'est une des manières du texte : il nomme d'abord neutre, puis il revient.
 
@@ -32,7 +32,7 @@ Qui la fonde : [[Nimrod]], dans [[Shinʿar]] — avec [[ʾErekh]] et [[ʾAkkad]]
 
 Ce qui monte contre elle : [[Madai]], [[ʾAshkenaz]], [[ʾArarat]].
 
-Ce que son **Shem** touche : le *balal* et le **Shem** que les hommes se font en *Bereshit* 11.
+Ce que son **shem** touche : le *balal* et le **shem** que les hommes se font en *Bereshit* 11.
 
 ## Source
 

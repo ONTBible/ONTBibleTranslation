@@ -1,14 +1,14 @@
-# Irad
+# ʿIrad
 
 ## Prononciation
 
 *I-RAD* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 L'étymologie n'est pas assurée. On y entend peut-être *ʿir* (*ʿir* / עִיר) — la ville — et une racine de descente, ce qui donnerait quelque chose comme ==celui qui descend de la ville==, ou ==la ville descend==.
 
-Si la lecture tient, le nom prolongerait le geste du grand-père. [[Qayin]] bâtit la première ville et la nomme du **Shem** de son fils ; le fils de ce fils porterait la ville dans son propre nom. ==Trois générations à s'appeler par ce qu'on a fondé.==
+Si la lecture tient, le nom prolongerait le geste du grand-père. [[Qayin]] bâtit la première ville et la nomme du **shem** de son fils ; le fils de ce fils porterait la ville dans son propre nom. ==Trois générations à s'appeler par ce qu'on a fondé.==
 
 Mais le texte ne le dit pas, et l'ONT ne tranche pas ce que l'hébreu laisse ouvert.
 

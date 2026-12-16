@@ -14,7 +14,7 @@ La faute probable est de vouloir le dire fort. Il ne porte pas la voix : il s'ef
 
 Ouvre le premier verset du corpus et compte les mots. L'hébreu en a sept ; le français en met dix ou douze. Deux des sept ==ne passent pas du tout== :
 
-> *bereshit baraʾ ʾElohim ==ʾet== hashamayim ve==ʾet== haʾarets*
+> « *be-reʾshit baraʾ ʾElohim ==ʾet== ha-shamayim we-==ʾet== ha-ʾarets* »
 
 Devant les Cieux, une particule. Devant la Terre, la même. Aucune traduction française ne les rend, parce qu'il n'y a rien à rendre : ce n'est pas un mot qu'on prononce dans une phrase, ==c'est un panneau planté devant un mot==.
 
@@ -30,7 +30,7 @@ Alors le scribe plante ==ʾet== devant celui qui subit. Le panneau ne dit rien d
 
 ## Il ne se plante que devant ce qu'on peut montrer du doigt
 
-Relève ce qui suit la particule, sur tout le corpus : ==quatre-vingt-dix-sept fois sur cent==, le mot qui vient derrière porte l'article, ou est un **Shem**, ou est accroché à un autre nom, ou porte un possessif. Autrement dit : ==une chose déterminée==, une chose qu'on pourrait désigner.
+Relève ce qui suit la particule, sur tout le corpus : ==quatre-vingt-dix-sept fois sur cent==, le mot qui vient derrière porte l'article, ou est un **shem**, ou est accroché à un autre nom, ou porte un possessif. Autrement dit : ==une chose déterminée==, une chose qu'on pourrait désigner.
 
 Ce n'est pas une règle de politesse grammaticale, c'est une information sur la phrase. En *Bereshit* 1:1, le verbe n'atteint pas « des cieux » parmi d'autres possibles — il atteint ==ceux-là==. La particule le dit, et le français ne peut le dire qu'en changeant d'article.
 
@@ -48,7 +48,7 @@ Un second mot s'écrit אֵת, ==avec les mêmes lettres, les mêmes voyelles, e
 
 Rien dans l'écriture ne les sépare. ==Un seul verset porte les deux==, à trois mots d'écart, et c'est celui de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] :
 
-> *wayithalekh Ḥanokh ==ʾet==-haʾElohim ... aḥarei holido ==ʾet== Metoushelaḥ*
+> « *wa-yithallekh Ḥanokh ==ʾet==-ha-ʾElohim ... ʾaḥarei holido ==ʾet== Metoushelaḥ* »
 
 Le premier dit ==avec qui il marchait==. Le second dit ==qui il a engendré==. Même graphie, deux offices.
 

@@ -15,7 +15,7 @@ Dis « bateau », puis garde la même position de lèvres sans les fermer : c'es
 
 ## Ce que le mot tient
 
-Une maison de tentes, quelque part entre [[Kenaʿan]] et le désert. Il y a une femme à qui la maison appartient, et il y a une **shifḥah** qui relève de sa sphère. Un jour la **shifḥah** conçoit, et le texte écrit une seule ligne pour dire ce qui vient de se briser : *sa maîtresse devint légère à ses yeux* (*geḇirtah* / גְּבִרְתָּהּ), *Genèse* 16:4.
+Une maison de tentes, quelque part entre [[Kenaʿan]] et le désert. Il y a une femme à qui la maison appartient, et il y a une **shifḥah** qui relève de sa sphère. Un jour la **shifḥah** conçoit, et le texte écrit une seule ligne pour dire ce qui vient de se briser : « *sa maîtresse devint légère à ses yeux* » (*geḇirtah* / גְּבִרְתָּהּ), *Genèse* 16:4.
 
 Le mot de cette fiche est celui-là. ==Il est bâti sur **gaḇar**, l'emporter== — la même racine que **gibbor** et que **geḇurah** —, et il le dit au féminin : ==celle qui l'emporte chez elle==.
 
@@ -25,25 +25,25 @@ Ce n'est donc pas un titre qu'on porte. C'est ==une position qui tient ou qui ne
 
 Ce mot ne va jamais seul. Il est ==l'autre bout de **shifḥah**==, et le corpus les emploie presque toujours par paire, ce qui est la meilleure preuve qu'ils ne nomment pas deux personnes mais ==une relation, prise par ses deux extrémités==.
 
-Le **naḇiʾ** annonce un jour où tout sera mis au même niveau, et il énumère les paires qu'il faudra défaire : *comme la **shifḥah**, ainsi sa maîtresse* (*ka-shifḥah ka-geḇirtah* / כַּשִּׁפְחָה כַּגְּבִרְתָּהּ), *Ésaïe* 24:2 — à côté du peuple et du **kohen**, du serviteur et de son maître, de l'acheteur et du vendeur. ==On ne cite pas une femme dans cette liste : on cite un rapport.==
+Le **naḇiʾ** annonce un jour où tout sera mis au même niveau, et il énumère les paires qu'il faudra défaire : « *comme la **shifḥah**, ainsi sa maîtresse* » (*ka-shifḥah ka-geḇirtah* / כַּשִּׁפְחָה כַּגְּבִרְתָּהּ), *Ésaïe* 24:2 — à côté du peuple et du **kohen**, du serviteur et de son maître, de l'acheteur et du vendeur. ==On ne cite pas une femme dans cette liste : on cite un rapport.==
 
-Un proverbe compte quatre choses sous lesquelles l'**ʾeretz** tremble, et l'une est celle-ci : *une **shifḥah** qui hérite de sa maîtresse* (*we-shifḥah ki tirash geḇirtah* / וְשִׁפְחָה כִּי תִירַשׁ גְּבִרְתָּהּ), *Proverbes* 30:23. Le scandale n'est pas qu'une femme monte ; il est que ==les deux bouts du rapport échangent leur place==, ce qui laisse le rapport sans forme.
+Un proverbe compte quatre choses sous lesquelles l'**ʾeretz** tremble, et l'une est celle-ci : « *une **shifḥah** qui hérite de sa maîtresse* » (*we-shifḥah ki tirash geḇirtah* / וְשִׁפְחָה כִּי תִירַשׁ גְּבִרְתָּהּ), *Proverbes* 30:23. Le scandale n'est pas qu'une femme monte ; il est que ==les deux bouts du rapport échangent leur place==, ce qui laisse le rapport sans forme.
 
-Et un chant de montée s'empare de cette même paire pour dire la prière : *comme les yeux d'une **shifḥah** vers la main de sa maîtresse, ainsi nos yeux vers **YHWH*** (*ke-ʿeinei shifḥah ʾel yad geḇirtah* / כְּעֵינֵי שִׁפְחָה אֶל יַד גְּבִרְתָּהּ), *Psaumes* 123:2. ==L'image ne serait rien si le mot nommait un rang.== Elle tient parce qu'il nomme ==une attention tournée vers une main==, et qu'on attend de cette main qu'elle fasse quelque chose.
+Et un chant de montée s'empare de cette même paire pour dire la prière : « *comme les yeux d'une **shifḥah** vers la main de sa maîtresse, ainsi nos yeux vers **YHWH*** » (*ke-ʿeinei shifḥah ʾel yad geḇirtah* / כְּעֵינֵי שִׁפְחָה אֶל יַד גְּבִרְתָּהּ), *Psaumes* 123:2. ==L'image ne serait rien si le mot nommait un rang.== Elle tient parce qu'il nomme ==une attention tournée vers une main==, et qu'on attend de cette main qu'elle fasse quelque chose.
 
 ## Quand une ville se donne ce nom
 
 Le mot sort une fois de la maison, et c'est pour montrer de quoi il est fait.
 
-Une ville qui règne sur des royaumes s'entend dire qu'on ne l'appellera plus *maîtresse de royaumes* (*geḇeret mamlakhot* / גְּבֶרֶת מַמְלָכוֹת), *Ésaïe* 47:5. Puis le texte lui fait répéter ce qu'elle se disait : *tu as dit : **le-ʿolam** je serai maîtresse* (*wa-toʾmeri le-ʿolam ʾehyeh geḇaret* / וַתֹּאמְרִי לְעוֹלָם אֶהְיֶה גְבָרֶת), verset 7.
+Une ville qui règne sur des royaumes s'entend dire qu'on ne l'appellera plus « *maîtresse de royaumes* » (*geḇeret mamlakhot* / גְּבֶרֶת מַמְלָכוֹת), *Ésaïe* 47:5. Puis le texte lui fait répéter ce qu'elle se disait : « *tu as dit : **le-ʿolam** je serai maîtresse* » (*wa-toʾmeri le-ʿolam ʾehyeh geḇaret* / וַתֹּאמְרִי לְעוֹלָם אֶהְיֶה גְבָרֶת), verset 7.
 
-Regarde le mot qu'elle emploie pour sa propre durée : **le-ʿolam**, l'horizon qui se dérobe au regard. ==Elle n'a pas dit qu'elle serait forte ; elle a dit qu'elle ne verrait pas la fin.== Et le verset lui reproche exactement cela, et rien d'autre : *tu n'as pas mis ces choses sur ton **leḇ**, tu ne t'es pas souvenue de ce qui vient après*. Une **geḇeret** est celle qui l'emporte ==maintenant==, et le mot ne promet rien au-delà.
+Regarde le mot qu'elle emploie pour sa propre durée : **le-ʿolam**, l'horizon qui se dérobe au regard. ==Elle n'a pas dit qu'elle serait forte ; elle a dit qu'elle ne verrait pas la fin.== Et le verset lui reproche exactement cela, et rien d'autre : « *tu n'as pas mis ces choses sur ton **leḇ**, tu ne t'es pas souvenue de ce qui vient après* ». Une **geḇeret** est celle qui l'emporte ==maintenant==, et le mot ne promet rien au-delà.
 
 ## La même racine au masculin, et elle est dans *Bereshit*
 
 Il faut le savoir, parce que le mot y paraît avant toute maîtresse de maison.
 
-Un père aveugle prononce sa dotation sur le fils qui est devant lui : « sois *geḇir* pour tes frères » (*heweh geḇir le-ʾaḥekha* / הֱוֵה גְבִיר לְאַחֶיךָ), *Genèse* 27:29. Et quand l'autre fils arrive trop tard, la réponse reprend le mot : « voici, je l'ai posé *geḇir* sur toi » (*geḇir* / גְּבִיר), verset 37.
+Un père aveugle prononce sa dotation sur le fils qui est devant lui : « *sois* geḇir *pour tes frères* » (*heweh geḇir le-ʾaḥekha* / הֱוֵה גְבִיר לְאַחֶיךָ), *Genèse* 27:29. Et quand l'autre fils arrive trop tard, la réponse reprend le mot : « *voici, je l'ai posé* geḇir *sur toi* » (*geḇir* / גְּבִיר), verset 37.
 
 ==Deux occurrences dans tout le témoin, les deux dans le même chapitre== (*Genèse* 27), et elles montrent en clair de quoi le mot est fait : ==une place au-dessus, posée par une parole==, et que celui qui la subit ne peut plus défaire. Le frère venu trop tard le demande, et la réponse est qu'il n'y a rien à reprendre. C'est très exactement ce que [[Hagar]] rencontre dans la tente, et ce que la maîtresse perd sans qu'on ait rien prononcé.
 

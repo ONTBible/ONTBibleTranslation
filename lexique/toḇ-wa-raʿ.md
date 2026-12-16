@@ -20,7 +20,7 @@ Les accoler n'en fait pas une liste de deux choses à apprendre. L'hébreu dit s
 
 L'arbre n'offre donc pas un contenu de plus. Il offre ==une place==.
 
-Et c'est la **daʿat** qui le dit, pour qui l'entend. Connaître, en hébreu, c'est connaître ==du dedans== : le même verbe dit l'union conjugale. Or l'adam avait déjà cette **daʿat** — c'est depuis elle qu'il nommait les vivants, debout à l'intérieur d'un ordre dont il tenait sa part. Ce que l'arbre propose n'est pas d'en savoir davantage : c'est ==de connaître le même monde depuis au-dessus de lui==. Prononcer le verdict au lieu de le recevoir. Non pas devenir capable de faute — ==devenir juge==.
+Et c'est la **daʿat** qui le dit, pour qui l'entend. Connaître, en hébreu, c'est connaître ==du dedans== : le même verbe dit l'union conjugale. Or l'**ʾAdam** avait déjà cette **daʿat** — c'est depuis elle qu'il nommait les vivants, debout à l'intérieur d'un ordre dont il tenait sa part. Ce que l'arbre propose n'est pas d'en savoir davantage : c'est ==de connaître le même monde depuis au-dessus de lui==. Prononcer le verdict au lieu de le recevoir. Non pas devenir capable de faute — ==devenir juge==.
 
 ## Ce que le témoin avait déjà séparé
 
@@ -32,7 +32,7 @@ De l'autre — et c'est cette entrée-là que porte l'arbre — le **toḇ** qu'
 
 L'arbre est de ce second côté. ==Avant même qu'on ait touché au fruit==, le **toḇ** y a cessé d'être un verdict pour devenir un objet — et c'est très exactement ce que le fruit promet : non pas voir davantage, mais ==avoir de quoi juger==.
 
-La sortie du Jardin ne dément rien. **YHWH** **ʾElohim** ne dit pas que le serpent avait menti : il constate que l'adam est devenu comme l'un de nous, ==pour connaître toḇ wa-raʿ== — et c'est l'arbre de la Vie qu'il met hors d'atteinte. La place a bel et bien été prise. Ce qui est refusé, c'est ==de la tenir sans fin==.
+La sortie du Jardin ne dément rien. **YHWH** **ʾElohim** ne dit pas que le serpent avait menti : il constate que l'**ʾAdam** est devenu comme l'un de nous, ==pour connaître toḇ wa-raʿ== — et c'est l'arbre de la Vie qu'il met hors d'atteinte. La place a bel et bien été prise. Ce qui est refusé, c'est ==de la tenir sans fin==.
 
 ## Formes
 

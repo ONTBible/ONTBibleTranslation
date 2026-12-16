@@ -26,7 +26,7 @@ Ce qu'il faut en savoir tient en un fait : ==il n'a pas de genre==. Le témoin l
 
 *Bereshit* 23 ouvre sur la vie de [[Sarah]]. Le français dit : cent vingt-sept ans. L'hébreu dit :
 
-> *==meʾah== shanah ve==ʿesrim== shanah ve==shevaʿ== shanim*
+> « *==meʾah== shanah we-==ʿesrim== shanah we-==sheḇaʿ== shanim* »
 
 Cent ans, et vingt ans, et sept ans. ==Le mot « ans » revient trois fois==, une fois par nombre, et le total n'est écrit nulle part. Le corpus donne ==les pièces==, et laisse la somme à qui compte — ce qui est la règle des généalogies de *Bereshit* (§4.1).
 
@@ -34,7 +34,7 @@ Cent ans, et vingt ans, et sept ans. ==Le mot « ans » revient trois fois==, un
 
 Il n'est pas toujours une quantité. [[ʾAḇraham]] tombe sur sa face et rit, et ce qu'il se formule est ceci :
 
-> à un fils de ==meʾah== shanah, un enfant naîtra-t-il ?
+> « *à un fils de ==meʾah== shanah, un enfant naîtra-t-il ?* »
 
 Le nombre n'est pas là pour mesurer un âge — il est là pour ==mesurer une impossibilité==. C'est l'argument entier de sa phrase, et il tient dans un chiffre.
 

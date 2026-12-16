@@ -8,7 +8,7 @@ Le *ts* est un ==tsade== : d'un seul geste, comme dans « tsar ».
 
 La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » de « bon » ni le « an » de « banc ».
 
-## Le Shem
+## Le shem
 
 (*Tsidon* / צִידֹן) — ==Sidon==, la grande cité phénicienne de la côte. Elle est le ==fils premier-né de [[Kenaʿan]]== : dans cette table, ==la Phénicie est l'aîné du monde kenaʿani==.
 

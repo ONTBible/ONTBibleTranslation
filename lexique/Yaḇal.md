@@ -7,7 +7,7 @@ Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב*
 
 Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
-## Le Shem
+## Le shem
 
 De *yaḇal* (*yaḇal* / יָבָל) — conduire, mener. Le nom porte exactement le métier, et il se répond avec ceux de ses frères : [[Youḇal]] dit ce qui coule, [[Tuḇal-Qayin]] porte la même première syllabe. ==Trois noms bâtis sur l'idée de mener==, donnés ensemble.
 
@@ -15,7 +15,7 @@ De *yaḇal* (*yaḇal* / יָבָל) — conduire, mener. Le nom porte exacteme
 
 Il est dit ==père de ceux qui habitent sous la tente et parmi les troupeaux==.
 
-Pas le premier berger : ==le père d'un mode de vie==. La formule du corpus est celle de la paternité fondatrice — *père de tous ceux qui* — et elle nomme un commencement, pas une invention.
+Pas le premier berger : ==le père d'un mode de vie==. La formule du corpus est celle de la paternité fondatrice — « *père de tous ceux qui* » — et elle nomme un commencement, pas une invention.
 
 Ce mode-là répond à celui de son ancêtre. [[Qayin]] avait bâti une ville, ==ce qui ne bouge pas==, parce que le sol lui refusait sa force. Son descendant fonde l'inverse : ==la maison qu'on plie et qu'on emporte==, qui suit les bêtes et n'appartient à aucun lieu.
 

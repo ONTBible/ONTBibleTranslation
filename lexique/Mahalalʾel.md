@@ -6,11 +6,11 @@
 
 Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==.
 
-## Le Shem
+## Le shem
 
 Un nom composé, et transparent : (*Mahalalʾel* / מַהֲלַלְאֵל) — *hallel*, la louange, et ==**ʾEl**==. ==La louange d'**ʾElohim**==.
 
-C'est la même racine que le mot qu'on emploie encore aujourd'hui pour ouvrir un chant — *halleluyah*, louez *Yah*. Le **Shem** ne décrit donc ni un trait de caractère ni un acte : il ==inscrit une orientation== dans le nom même de l'homme.
+C'est la même racine que le mot qu'on emploie encore aujourd'hui pour ouvrir un chant — *halleluyah*, louez *Yah*. Le **shem** ne décrit donc ni un trait de caractère ni un acte : il ==inscrit une orientation== dans le nom même de l'homme.
 
 ## Où le corpus le place
 

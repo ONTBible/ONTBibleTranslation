@@ -12,9 +12,9 @@ Un verbe si courant qu'on ne le regarde plus : donner. Mais l'hébreu s'en sert 
 
 Le premier chapitre le montre bien. **ʾElohim** ==natan== les luminaires dans le **raqiaʿ** — il ne les offre à personne, il les ==installe== à leur poste, pour qu'ils gouvernent le jour et la nuit. Le même verbe qu'on emploierait pour poser une pierre dans un mur.
 
-Et il l'emploie encore pour la nourriture : *je vous ai ==natan== toute herbe portant semence*. Ce n'est pas un cadeau qu'on pourrait ne pas faire — c'est ==une assignation== : voilà ce qui vous revient, voilà de quoi vous vivrez. Le verbe distribue les domaines et ce qui va avec.
+Et il l'emploie encore pour la nourriture : « *je vous ai ==natan== toute herbe portant semence* ». Ce n'est pas un cadeau qu'on pourrait ne pas faire — c'est ==une assignation== : voilà ce qui vous revient, voilà de quoi vous vivrez. Le verbe distribue les domaines et ce qui va avec.
 
-C'est ce qui rend saisissante la phrase de l'**ʾIsh** au moment de la fracture. Interrogé, il répond : ==la ʾIshshah que tu as natan pour être avec moi==. Il ne dit pas « celle que tu m'as donnée » au sens d'un présent — il dit ==celle que tu as placée là==. En un verbe, il renvoie l'affaire à celui qui a fait le placement.
+C'est ce qui rend saisissante la phrase de l'**ʾish** au moment de la fracture. Interrogé, il répond : ==la ʾishshah que tu as natan pour être avec moi==. Il ne dit pas « celle que tu m'as donnée » au sens d'un présent — il dit ==celle que tu as placée là==. En un verbe, il renvoie l'affaire à celui qui a fait le placement.
 
 Le mot travaille aussi dans le vocabulaire de la **berith** : on ==natan== une alliance, on la ==pose==, comme on dresse un mât. Elle n'est pas offerte à discuter — elle est ==installée==, et l'on vit dedans.
 

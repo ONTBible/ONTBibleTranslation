@@ -9,7 +9,7 @@ Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב*
 
 Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
 
-## Le Shem
+## Le shem
 
 (*Tseḇoyim* / צְבֹיִים) — l'une des cinq villes de la plaine, dont le roi est [[Shemʾeḇer]].
 
@@ -21,7 +21,7 @@ Elle appartient aux cinq villes soumises à [[Kedorlaʿomer]] et révoltées apr
 
 Et elle sera anéantie avec [[Sedom]] — mais ==pour une autre raison et bien plus tard==. Le corpus ne confond pas les deux événements, et l'ONT non plus : ==la guerre des rois n'est pas le **mishpat**==.
 
-Le corpus la nomme presque toujours ==avec [[ʾAdmah]]==. *Deutéronome* 29:22 les range dans la même phrase, et *Osée* 11:8 les met toutes deux dans la bouche de **YHWH** — *comment te rendrais-je semblable à [[ʾAdmah]], te traiterais-je comme Tseḇoyim ?* — pour dire ==ce qu'il ne veut pas faire== à son propre peuple.
+Le corpus la nomme presque toujours ==avec [[ʾAdmah]]==. *Deutéronome* 29:22 les range dans la même phrase, et *Osée* 11:8 les met toutes deux dans la bouche de **YHWH** — « *comment te rendrais-je semblable à [[ʾAdmah]], te traiterais-je comme Tseḇoyim ?* » — pour dire ==ce qu'il ne veut pas faire== à son propre peuple.
 
 Ce couple-là sert donc ==au refus== là où le couple [[Sedom]]-[[ʿAmorah]] sert ==au verdict==. Les quatre villes sont détruites ensemble, mais le corpus ne les emploie pas pour la même chose.
 

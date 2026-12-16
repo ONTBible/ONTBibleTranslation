@@ -8,13 +8,13 @@ Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il 
 
 La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « an » de « banc ».
 
-La faute probable a ici ==deux formes opposées==, et il faut les nommer toutes deux. Un lecteur français escamote le *h* et dit « Aran ». Un lecteur qui a déjà rencontré [[Ḥaran]] fait l'inverse : il racle le fond de la gorge. Or ==c'est précisément cette lettre qui sépare les deux **Shem**== — le fils porte un souffle léger, הָרָן ; la ville porte un souffle raclé, חָרָן. Escamoter l'un ou racler l'autre, c'est confondre un frère avec une étape du voyage.
+La faute probable a ici ==deux formes opposées==, et il faut les nommer toutes deux. Un lecteur français escamote le *h* et dit « Aran ». Un lecteur qui a déjà rencontré [[Ḥaran]] fait l'inverse : il racle le fond de la gorge. Or ==c'est précisément cette lettre qui sépare les deux **shem**== — le fils porte un souffle léger, הָרָן ; la ville porte un souffle raclé, חָרָן. Escamoter l'un ou racler l'autre, c'est confondre un frère avec une étape du voyage.
 
-## Le Shem
+## Le shem
 
 (*Haran* / הָרָן) — et le corpus ==ne l'explique pas==.
 
-Il faut mesurer ce silence. Dans les cinq versets où Haran paraît, presque tous les autres noms sont ouverts : [[Lot]] vient de *lut*, s'envelopper ; [[Milkah]] de *melekh*, la reine ; [[Yiskah]] de *sakah*, regarder ; [[Sarai]] de *sar*, la souveraine ; et le **Shem** de [[Teraḥ]] lui-même se rattache peut-être à *yareaḥ*, la lune du pays qu'ils quittent. Autour de lui, ==toute la maison porte un sens qu'on peut dire==.
+Il faut mesurer ce silence. Dans les cinq versets où Haran paraît, presque tous les autres noms sont ouverts : [[Lot]] vient de *lut*, s'envelopper ; [[Milkah]] de *melekh*, la reine ; [[Yiskah]] de *sakah*, regarder ; [[Sarai]] de *sar*, la souveraine ; et le **shem** de [[Teraḥ]] lui-même se rattache peut-être à *yareaḥ*, la lune du pays qu'ils quittent. Autour de lui, ==toute la maison porte un sens qu'on peut dire==.
 
 Lui, non. Le fils qui meurt le premier est aussi ==celui dont le nom ne dit rien==. Le texte ne le commente pas ; il ne comble pas ce vide, et l'ONT ne le comble pas non plus.
 
@@ -42,7 +42,7 @@ Haran ne subsiste donc pas par un nom, mais ==par ce que ses enfants deviennent=
 
 ## Ailleurs dans le corpus
 
-Le *Ḥazon Avraham* le fait paraître vivant, dans l'atelier de [[Teraḥ]] : c'est ==son frère==, celui dont l'**ʾelohim** d'or, [[Zucheus]], a plus de **kaḇod** que celui de l'enfant. Le témoin slavon le nomme *Ora* et *Oron*, deux formes du même **Shem**, et l'ONT les rend telles quelles en les glosant.
+Le *Ḥazon Avraham* le fait paraître vivant, dans l'atelier de [[Teraḥ]] : c'est ==son frère==, celui dont l'**ʾelohim** d'or, [[Zucheus]], a plus de **kaḇod** que celui de l'enfant. Le témoin slavon le nomme *Ora* et *Oron*, deux formes du même **shem**, et l'ONT les rend telles quelles en les glosant.
 
 Trois manuscrits tardifs de ce même livre ajoutent qu'il périt dans l'incendie du temple d'idoles. ==Le témoin le plus ancien ne le dit pas==, et l'ONT ne le retient pas : c'est une couche de copiste, venue combler le silence de *Genèse* 11:28. Le motif existe ailleurs — *Jubilés* 12:12-14 le porte, indépendamment —, mais le livre n'est pas encore écrit.
 
@@ -58,7 +58,7 @@ Sa maison : [[Teraḥ]] son père, [[ʾAḇraham]] et [[Naḥor]] ses frères, [
 
 Le lieu de sa mort : [[ʾUr Kasdim]], la ville d'où la maison sort et où lui reste.
 
-À ne pas confondre : [[Ḥaran]], la ville où le voyage s'arrête. ==Un het là où lui porte un he== — deux **Shem** que l'hébreu n'a jamais confondus, et que l'ONT distingue depuis le 10 septembre 2026.
+À ne pas confondre : [[Ḥaran]], la ville où le voyage s'arrête. ==Un het là où lui porte un he== — deux **shem** que l'hébreu n'a jamais confondus, et que l'ONT distingue depuis le 10 septembre 2026.
 
 ## Source
 

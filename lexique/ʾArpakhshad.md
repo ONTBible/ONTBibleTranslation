@@ -1,4 +1,4 @@
-# Arpakhshad
+# ʾArpakhshad
 
 ## Prononciation
 
@@ -8,7 +8,7 @@ Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allem
 
 Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
 
-## Le Shem
+## Le shem
 
 (*ʾArpakhshad* / אַרְפַּכְשַׁד) — l'étymologie est incertaine et le corpus ne la propose pas.
 

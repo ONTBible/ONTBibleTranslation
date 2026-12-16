@@ -6,7 +6,7 @@
 
 Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==.
 
-## Le Shem
+## Le shem
 
 (*Ham* / הָם) — un lieu de Transjordanie, à ne pas confondre avec [[Ḥam]], le fils de [[Noaḥ]] : ==deux mots distincts en hébreu==, proches en français.
 
@@ -14,7 +14,7 @@ Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il 
 
 C'est là que la coalition frappe les [[Zouzim]].
 
-Le corpus ne le reprend pas. Il fait partie de ==l'itinéraire== que ce chapitre trace avec une précision inhabituelle : Ashterot-Qarnayim, Ham, Shaweh-Qiryatayim, Seʿir, ʾEl-Paʾran, puis le retour par En-Mishpat.
+Le corpus ne le reprend pas. Il fait partie de ==l'itinéraire== que ce chapitre trace avec une précision inhabituelle : ʿAshterot-Qarnayim, Ham, Shaweh-Qiryatayim, Seʿir, ʾEl-Paʾran, puis le retour par ʿEn-Mishpat.
 
 ==Six lieux nommés pour une campagne militaire==, dans un livre qui passe des siècles en un verset. C'est la mesure de l'attention que *Bereshit* 14 porte à ce qui s'est réellement passé.
 

@@ -31,7 +31,7 @@ première scène où il paraît.
 ## Neuf rois dans une vallée
 
 Voici cette scène. Quatre rois marchent contre cinq. On les nomme tous : roi
-d'Elam, roi d'Ellasar, roi d'Adma, roi de [[Sedom]], roi d'Amorah, et les
+d'ʿElam, roi d'ʾEllasar, roi d'Adma, roi de [[Sedom]], roi d'ʿAmorah, et les
 autres. Ils rangent leurs hommes en ordre de bataille dans une vallée criblée de
 puits de bitume, et les vaincus y tombent.
 
@@ -50,7 +50,7 @@ Dans tout ce monde-là, la fonction du *melekh* est ==de tenir l'ordre juste du
 lieu== : que les récoltes rentrent, que le jugement se rende à la porte, que
 l'étranger ne pille pas. Il n'est pas propriétaire de son pays — il en ==répond==.
 
-Le corpus le pose dans un **Shem**, sans le commenter. Le roi de [[Shalem]]
+Le corpus le pose dans un **shem**, sans le commenter. Le roi de [[Shalem]]
 s'appelle [[Malki-tsedeq]] : ==mon roi est le **tsedeq**==. Le nom d'un homme
 énonce la définition de sa charge, et c'est la seule définition que le corpus en
 donne.

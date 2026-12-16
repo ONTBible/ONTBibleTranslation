@@ -24,15 +24,15 @@ côte à côte, et l'affirmation naît de leur juxtaposition. Ou bien il met
 *huʾ* entre les deux — et c'est alors ==le pronom qui fait le travail du
 verbe==.
 
-    beshaggam huʾ vasar         car lui, **basar**
-    taʾavah huʾ laʿeinayim      désirable, lui, pour les yeux
+    be-sha-gam huʾ ḇasar         car lui, **basar**
+    taʾawah huʾ la-ʿeinayim      désirable, lui, pour les yeux
     wehuʾ khohen le-ʾEl ʿElyon  et lui, **kohen** d'**ʾEl ʿElyon**
 
 Le français ne peut écrire ces phrases sans ajouter un verbe. Il faut savoir
 qu'on l'ajoute. ==Dans l'hébreu, l'identité ne se prédique pas : elle se
 pose.==
 
-Cela vaut aussi pour le **daḇar** le plus lourd de *Bereshit* 6 : quand
+Cela vaut aussi pour le **Daḇar** le plus lourd de *Bereshit* 6 : quand
 **YHWH** limite les jours de l'humain, la raison tient en trois mots —
 *be-sha-gam huʾ ḇasar*. Pas de verbe, pas de nuance : deux termes appariés par
 un pronom.
@@ -44,7 +44,7 @@ C'est l'emploi le plus frappant, et il est concentré dans *Bereshit* 14.
 Le récit de la guerre des rois est plein de noms de lieux anciens, que son
 lecteur ne reconnaît plus. Alors le narrateur s'arrête et pose un pronom :
 
-    ʿEmeq ha-Siddim — huʾ Yam ha-Melach
+    ʿEmeq ha-Siddim — huʾ Yam ha-Melaḥ
     ʿEn Mishpat — hiʾ [[Qadesh]]
     ʿEmeq Shaweh — huʾ ʿEmeq ha-Melekh
     Belaʿ — hiʾ [[Tsoʿar]]
@@ -63,15 +63,15 @@ pronom==, il y a trois mille ans.
 
 Deuxième emploi, et il est décisif pour les généalogies.
 
-*huʾ hayah ʾaḇi* — « c'est lui qui fut le père de ». La formule ne dit pas la
+« *huʾ hayah ʾaḇi* » — « *c'est lui qui fut le père de* ». La formule ne dit pas la
 naissance : elle dit ==l'inauguration d'une chose durable==.
 
-- Yaḇal — *huʾ hayah ʾaḇi yosheḇ ʾohel u-miqneh* : le père de ceux qui habitent
-  sous la tente avec du bétail.
-- Youḇal — *huʾ hayah ʾaḇi kol tofes kinnor we-ʿugaḇ* : le père de tous ceux qui
-  manient la lyre et la flûte.
-- [[Nimrod]] — *huʾ heḥel lihyot **gibbor** ba-ʾaretz* : c'est lui qui
-  ==inaugura== d'être **gibbor** sur la Terre.
+- Yaḇal — « *huʾ hayah ʾaḇi yosheḇ ʾohel u-miqneh* » : « *le père de ceux qui habitent
+  sous la tente avec du bétail* ».
+- Youḇal — « *huʾ hayah ʾaḇi kol tofes kinnor we-ʿugaḇ* » : « *le père de tous ceux qui
+  manient la lyre et la flûte* ».
+- [[Nimrod]] — « *huʾ heḥel li-hyot **gibbor** ba-ʾaretz* » : « *c'est lui qui
+  ==inaugura== d'être **gibbor** sur la Terre* ».
 
 Sans le pronom, ces phrases diraient qu'un homme a eu des descendants. Avec
 lui, elles disent que ==quelque chose a commencé à cet endroit== et n'a plus
@@ -120,8 +120,8 @@ trente-huit au masculin, quinze en הִוא et deux en הִיא. Les quatre
 identifications de *Bereshit* 14, les formules de fondation de *Bereshit* 4,
 *Bereshit* 9, *Bereshit* 10 et *Bereshit* 19, les clauses sans verbe de
 *Bereshit* 3, *Bereshit* 6 et *Bereshit* 14. Les quatre fleuves de
-*Bereshit* 2 emploient la même construction identifiante — *huʾ ha-soḇeḇ*,
-« c'est lui qui entoure ».
+*Bereshit* 2 emploient la même construction identifiante — « *huʾ ha-soḇeḇ* »,
+« *c'est lui qui entoure* ».
 
 ## Formes
 

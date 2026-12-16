@@ -6,13 +6,13 @@
 
 Le *ḇ* est un ==vet== : le même signe que le *b*, sans le point qui le durcit ; le trait souscrit signale ==le son *v*==. Les deux *e* sont fermés, comme dans « été ».
 
-Une garde, et elle vaut d'être posée : la finale n'est ==pas== **ʾEl**. Tant de **Shemot** du corpus finissent par ce nom — [[Mikhaʾel]], [[Rafaʾel]] — qu'on entend un théophore là où il n'y en a pas. Le *l* de **teḇel** appartient à la racine, et à rien d'autre.
+Une garde, et elle vaut d'être posée : la finale n'est ==pas== **ʾEl**. Tant de **shemot** du corpus finissent par ce nom — [[Mikhaʾel]], [[Rafaʾel]] — qu'on entend un théophore là où il n'y en a pas. Le *l* de **teḇel** appartient à la racine, et à rien d'autre.
 
 ## Ce qu'on pose sur les colonnes
 
 Une femme chante. Elle est restée longtemps sans enfant, et elle vient de rendre celui qu'elle a reçu. Son chant ne parle pas d'elle : il parle de ce qui se renverse — le pauvre relevé de la poussière, l'indigent tiré du tas de cendres et assis parmi les princes.
 
-Puis, pour finir, elle dit où tout cela se passe : *ki la-YHWH metsuqei ʾerets, wa-yashet ʿaleihem teḇel* (כִּי לַיהוָה מְצֻקֵי אֶרֶץ וַיָּשֶׁת עֲלֵיהֶם תֵּבֵל) — les piliers de l'**ʾeretz** sont à **YHWH**, et il a ==posé dessus== le **teḇel**.
+Puis, pour finir, elle dit où tout cela se passe : « *ki la-YHWH metsuqei ʾerets, wa-yashet ʿaleihem teḇel* » (כִּי לַיהוָה מְצֻקֵי אֶרֶץ וַיָּשֶׁת עֲלֵיהֶם תֵּבֵל) — « *les piliers de l'**ʾeretz** sont à **YHWH**, et il a ==posé dessus== le **teḇel*** ».
 
 Retiens l'image, parce qu'elle est le mot entier : des colonnes, et sur les colonnes, ==quelque chose qu'on pose==. Le **teḇel** n'est pas le sol. ==C'est ce que le sol porte.==
 
@@ -32,13 +32,13 @@ Le **teḇel** est ==l'étendue habitée==, et on n'en fait ==rien==. C'est la t
 
 ==Il ne paraît jamais en prose.== Les trente-six emplois sont ==tous dans des poèmes== — le psautier, *Yeshayahu*, *Iyov*, *Mishlei*, et les trois chants enchâssés dans les récits, dont celui de la femme qui rend son fils. ==Pas une seule fois pour situer un champ, une ville, une frontière.== On ne se rend pas au **teḇel**. On le chante.
 
-==Il traîne ses habitants avec lui.== Sur les trente-six emplois, ==quatorze== portent dans le même verset un mot de ce qui l'habite : *teḇel we-yoshḇei ḇah* (תֵּבֵל וְיֹשְׁבֵי בָהּ), « le **teḇel** et ceux qui y demeurent » ; *teḇel we-khol tseʾetsaʾeha* (תֵּבֵל וְכָל צֶאֱצָאֶיהָ), « le **teḇel** et tout ce qui en sort ». Le mot appelle le peuplement comme *ʿereḇ* appelle *boqer*.
+==Il traîne ses habitants avec lui.== Sur les trente-six emplois, ==quatorze== portent dans le même verset un mot de ce qui l'habite : « *teḇel we-yoshḇei ḇah* » (תֵּבֵל וְיֹשְׁבֵי בָהּ), « *le **teḇel** et ceux qui y demeurent* » ; « *teḇel we-khol tseʾetsaʾeha* » (תֵּבֵל וְכָל צֶאֱצָאֶיהָ), « *le **teḇel** et tout ce qui en sort* ». Le mot appelle le peuplement comme *ʿereḇ* appelle *boqer*.
 
 ## Ce que « le monde » importe
 
 Rendre **teḇel** par « le monde » installe le *kosmos* grec : ==un tout ordonné qu'on contemple du dehors==, dont on peut faire la théorie précisément parce qu'on n'y est pas. C'est un objet de regard.
 
-Le **teḇel** n'est jamais regardé du dehors. Il est ==sous les pieds et plein de gens==. Personne, dans le corpus, ne le contemple : on y habite, on y est jugé, la **ḥokhmah** y joue.
+Le **teḇel** n'est jamais regardé du dehors. Il est ==sous les pieds et plein de gens==. Personne, dans le corpus, ne le contemple : on y habite, on y est jugé, la **Ḥokhmah** y joue.
 
 Et « l'univers » ne vaut pas mieux : c'est ==un total de choses==, quand le **teḇel** est ==un total de vivants==.
 
@@ -50,11 +50,11 @@ Les traducteurs grecs, eux, ont vu juste, et il faut le noter parce que c'est ra
 
 Trois emplois suffisent à montrer la fonction.
 
-==Il est posé, et il tient.== *Tikkon teḇel bal timmot* (תִּכּוֹן תֵּבֵל בַּל תִּמּוֹט), « le **teḇel** est établi, il ne vacillera pas » (*Psaumes* 96:10). La phrase suit immédiatement « **YHWH** règne » : ==la stabilité de l'étendue habitée est l'effet du règne==, non une propriété de la matière. Retire le règne, et ce n'est pas la matière qui manque — c'est la tenue, ce que dit déjà le **maqom**.
+==Il est posé, et il tient.== « *Tikkon teḇel bal timmot* » (תִּכּוֹן תֵּבֵל בַּל תִּמּוֹט), « *le **teḇel** est établi, il ne vacillera pas* » (*Psaumes* 96:10). La phrase suit immédiatement « **YHWH** règne » : ==la stabilité de l'étendue habitée est l'effet du règne==, non une propriété de la matière. Retire le règne, et ce n'est pas la matière qui manque — c'est la tenue, ce que dit déjà le **maqom**.
 
-==Il n'a aucun propriétaire humain.== *Ki li teḇel u-meloʾah* (כִּי לִי תֵבֵל וּמְלֹאָהּ), « car à moi le **teḇel** et ce qui le remplit » (*Psaumes* 50:12). On achète un champ d'**ʾadamah**, on reçoit une **ʾeretz** en héritage. ==Le **teḇel**, jamais== : le corpus ne connaît personne qui en possède une part.
+==Il n'a aucun propriétaire humain.== « *Ki li teḇel u-meloʾah* » (כִּי לִי תֵבֵל וּמְלֹאָהּ), « *car à moi le **teḇel** et ce qui le remplit* » (*Psaumes* 50:12). On achète un champ d'**ʾadamah**, on reçoit une **ʾeretz** en héritage. ==Le **teḇel**, jamais== : le corpus ne connaît personne qui en possède une part.
 
-==Il est l'objet du jugement.== *Yishpot teḇel be-tsedeq* (יִשְׁפֹּט תֵּבֵל בְּצֶדֶק), « il jugera le **teḇel** avec **tsedeq** » (*Psaumes* 9:9). Et c'est cohérent jusqu'au bout : ==on ne juge pas un sol==. Le **mishpat** ne se prononce que là où il y a des vivants, et c'est précisément ce que ce mot-là nomme.
+==Il est l'objet du jugement.== « *Yishpot teḇel be-tsedeq* » (יִשְׁפֹּט תֵּבֵל בְּצֶדֶק), « *il jugera le **teḇel** avec **tsedeq*** » (*Psaumes* 9:9). Et c'est cohérent jusqu'au bout : ==on ne juge pas un sol==. Le **mishpat** ne se prononce que là où il y a des vivants, et c'est précisément ce que ce mot-là nomme.
 
 ## Ce sur quoi cette fiche repose
 

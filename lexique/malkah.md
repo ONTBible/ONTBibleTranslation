@@ -14,9 +14,9 @@ Le *h* final ne se prononce pas — ==lettre-support==, comme dans *Sarah* ou *�
 
 ## Une femme arrive avec des chameaux
 
-Elle a entendu parler d'un roi, très loin au midi, et elle se met en route. Le récit dit qu'elle vient *pour l'éprouver par des énigmes*. Elle arrive avec une escorte très lourde, des chameaux portant des aromates, de l'or en quantité, des pierres précieuses. Elle pose ses questions. Il répond à tout. Elle regarde la maison qu'il a bâtie, la nourriture de sa table, la tenue de ses serviteurs, et le souffle lui manque.
+Elle a entendu parler d'un roi, très loin au midi, et elle se met en route. Le récit dit qu'elle vient « *pour l'éprouver par des énigmes* ». Elle arrive avec une escorte très lourde, des chameaux portant des aromates, de l'or en quantité, des pierres précieuses. Elle pose ses questions. Il répond à tout. Elle regarde la maison qu'il a bâtie, la nourriture de sa table, la tenue de ses serviteurs, et le souffle lui manque.
 
-Puis elle ==donne== — cent vingt talents d'or, des aromates comme on n'en reverra pas —, et il donne à son tour, *tout ce qu'elle avait désiré, ce qu'elle avait demandé*. Et elle s'en retourne dans son pays.
+Puis elle ==donne== — cent vingt talents d'or, des aromates comme on n'en reverra pas —, et il donne à son tour, « *tout ce qu'elle avait désiré, ce qu'elle avait demandé* ». Et elle s'en retourne dans son pays.
 
 Le mot qui la nomme est celui de cette fiche, et il est ==toujours en construit== : la **malkah** *de* son pays (*u-malkat Sheḇaʾ* / וּמַלְכַּת שְׁבָא). ==Huit fois dans le témoin, jamais autrement.== Elle n'est pas « une reine » ; elle est ==celle qui répond d'un lieu nommé==, exactement comme un **melekh** répond du sien. C'est pourquoi elle voyage seule, décide seule, donne seule et repart : ==il n'y a personne au-dessus d'elle dans son pays==.
 
@@ -26,7 +26,7 @@ Ouvre maintenant un rouleau de la cour perse, et le même mot fait tout autre ch
 
 Il y paraît vingt-cinq fois, et ==vingt-trois d'entre elles sont la même forme== : *ha-**malkah***, avec l'article, seule, sans complément. Elle n'est la **malkah** de rien. Elle est ==la **malkah**==, et le mot qui l'accompagne presque à chaque ligne est *ha-**melekh***, le roi.
 
-Regarde une scène. Le roi donne un festin de sept jours dans la cour du jardin ; *et aussi la **malkah** fit un festin de femmes, dans la maison du roi*. ==Deux banquets, deux salles, un seul palais.== Au septième jour, il envoie sept eunuques la chercher pour la montrer aux peuples, avec le diadème de la **malkhut** sur la tête. Elle refuse de venir. On la démet.
+Regarde une scène. Le roi donne un festin de sept jours dans la cour du jardin ; « *et aussi la **malkah** fit un festin de femmes, dans la maison du roi* ». ==Deux banquets, deux salles, un seul palais.== Au septième jour, il envoie sept eunuques la chercher pour la montrer aux peuples, avec le diadème de la **malkhut** sur la tête. Elle refuse de venir. On la démet.
 
 Voilà la seconde position. ==Ce n'est pas un rang inférieur, c'est un rang adossé== : elle a sa maison, ses femmes, ses eunuques, et un pouvoir réel — la suite du livre le montre assez, puisque tout s'y joue sur ce qu'une **malkah** peut demander à un roi et à quel prix. Mais elle ne répond d'aucun territoire, et c'est la différence.
 
@@ -56,9 +56,9 @@ Tiens l'écart ainsi : ==la **malkah** est à côté du trône, la **geḇeret**
 
 Les trente-cinq emplois du lemme dans le témoin, relevés par programme et lus un par un, ce que leur nombre permet : huit en construit sur un nom de pays, vingt-trois sous l'article et sans complément, deux au pluriel, ==zéro suffixe possessif==, ==zéro emploi dans la Torah==.
 
-Le silence sur la femme qui a réellement régné a été ==vérifié et non supposé== : les dix-sept occurrences de son **Shem** ont été croisées avec les trente-cinq du mot, et ==les deux ensembles ne se rencontrent jamais==.
+Le silence sur la femme qui a réellement régné a été ==vérifié et non supposé== : les dix-sept occurrences de son **shem** ont été croisées avec les trente-cinq du mot, et ==les deux ensembles ne se rencontrent jamais==.
 
-Les deux voisines ont été distinguées de la même façon, sur les numéros du témoin et non à l'oreille. ==C'est la précaution qui manquait le 8 septembre==, quand deux **Shem** ont été fondus faute d'avoir regardé l'hébreu avant la translittération.
+Les deux voisines ont été distinguées de la même façon, sur les numéros du témoin et non à l'oreille. ==C'est la précaution qui manquait le 8 septembre==, quand deux **shem** ont été fondus faute d'avoir regardé l'hébreu avant la translittération.
 
 Le corpus de l'ONT n'a pas encore rencontré ce mot. Il rencontrera d'abord la **geḇeret**, qu'il a déjà traduite, et cette fiche devra être relue quand les livres de la cour seront écrits.
 

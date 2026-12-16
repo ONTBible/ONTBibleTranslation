@@ -6,7 +6,7 @@
 
 Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syllabe==, comme dans « ah ! ah ! » prononcé nettement.
 
-## Le Shem
+## Le shem
 
 *Rafa* (*rafaʾ* / רָפָא) — ==guérir== — et *ʾEl*. ==**ʾEl** guérit==.
 

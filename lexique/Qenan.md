@@ -8,7 +8,7 @@ Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
 La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » de « bon » ni le « an » de « banc ».
 
-## Le Shem
+## Le shem
 
 Le nom est bâti sur la racine de *qanah* (*qanah* / קָנָה) — obtenir, et répondre de ce qu'on tient. La même que celle de [[Qayin]].
 
@@ -18,17 +18,17 @@ C'est le fait qui demande d'être relevé, parce qu'il est facile à manquer et 
 
 Le corpus construit deux généalogies parallèles, et il y met délibérément des noms qui se répondent. [[Ḥanokh-fils-de-Qayin]] et [[Ḥanokh-qui-marche-avec-ʾElohim]]. [[Lamekh-fils-de-Metoushael]] et [[Lamekh-fils-de-Metoushelaḥ]]. [[Metoushaʾel]] et [[Metoushelaḥ]]. Et ici [[Qayin]] et ==Qenan==.
 
-Ce n'est pas une pauvreté d'invention : c'est ==une thèse sur l'humanité==. La glose du corpus le dit — *l'humanité reste une, même divisée*. Les deux lignées ne sont pas deux espèces, l'une mauvaise et l'autre bonne. Elles portent les mêmes noms, et se distinguent par ==ce qu'elles font==.
+Ce n'est pas une pauvreté d'invention : c'est ==une thèse sur l'humanité==. La glose du corpus le dit — « *l'humanité reste une, même divisée* ». Les deux lignées ne sont pas deux espèces, l'une mauvaise et l'autre bonne. Elles portent les mêmes noms, et se distinguent par ==ce qu'elles font==.
 
 Car la différence est là, et elle est nette. La ligne de [[Qayin]] bâtit, forge, chante la vengeance. Celle de [[Shet]] — celle de ==Qenan== — est celle où, au temps d'[[ʾEnosh]], ==l'on commence à invoquer le **Shem** de **YHWH**==.
 
-Le même **Shem** d'acquisition, deux fois. D'un côté un homme qui perd toute prise. De l'autre un maillon d'une ligne qui appelle.
+Le même **shem** d'acquisition, deux fois. D'un côté un homme qui perd toute prise. De l'autre un maillon d'une ligne qui appelle.
 
 ## Voir aussi
 
 Sa ligne : [[ʾEnosh]] son père, [[Mahalalʾel]] son fils, puis [[Yered]], [[Ḥanokh-qui-marche-avec-ʾElohim]], [[Metoushelaḥ]], [[Lamekh-fils-de-Metoushelaḥ]], [[Noaḥ]].
 
-Le **Shem** dont il porte la racine : [[Qayin]].
+Le **shem** dont il porte la racine : [[Qayin]].
 
 ## Source
 

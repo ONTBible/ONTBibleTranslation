@@ -1,10 +1,10 @@
-# Adah
+# ʿAdah
 
 ## Prononciation
 
 *A-DA* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 De *ʿadah* (*ʿadah* / עָדָה) — parer, orner. ==La parure== : ce qu'on ajoute à une chose non pour la rendre utile, mais pour qu'elle se voie.
 
@@ -12,7 +12,7 @@ De *ʿadah* (*ʿadah* / עָדָה) — parer, orner. ==La parure== : ce qu'on a
 
 Elle est la première des deux **ʾishshah** de [[Lamekh-fils-de-Metoushael]], et son nom demande qu'on regarde le chapitre entier.
 
-Les hommes y reçoivent des **Shem** ==de fonction ou d'acte== : l'acquisition, l'inauguration, celui qui mène, celui qui coule, celui qui aiguise. Les femmes reçoivent des **Shem** ==de qualité perçue== : la parure pour elle, l'ombre pour [[Tsillah]], la douceur pour [[Naʿamah]].
+Les hommes y reçoivent des **shem** ==de fonction ou d'acte== : l'acquisition, l'inauguration, celui qui mène, celui qui coule, celui qui aiguise. Les femmes reçoivent des **shem** ==de qualité perçue== : la parure pour elle, l'ombre pour [[Tsillah]], la douceur pour [[Naʿamah]].
 
 Le texte ne le commente pas. Il le fait, régulièrement, et la règle de l'ONT est de ne pas combler ce qu'il laisse sans explication — mais de ==le rendre visible==, parce que le lecteur français ne l'entendrait pas.
 
@@ -30,7 +30,7 @@ C'est aussi devant elle, avec [[Tsillah]], que son **ʾish** chante le premier p
 
 Sa maison : [[Lamekh-fils-de-Metoushael]] son **ʾish**, [[Tsillah]] l'autre **ʾishshah**, [[Yaḇal]] et [[Youḇal]] ses fils.
 
-Ce que son **Shem** touche : celui de [[Tsillah]] et celui de [[Naʿamah]] — les trois femmes de cette lignée, nommées par ce qu'elles sont.
+Ce que son **shem** touche : celui de [[Tsillah]] et celui de [[Naʿamah]] — les trois femmes de cette lignée, nommées par ce qu'elles sont.
 
 ## Source
 

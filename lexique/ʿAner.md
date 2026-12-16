@@ -1,10 +1,10 @@
-# Aner
+# ʿAner
 
 ## Prononciation
 
 *A-NER* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 (*ʿAner* / עָנֵר) — l'un des trois alliés d'[[ʾAḇraham]], *baʿalei ḇerit* — ==maîtres d'alliance== avec lui.
 
@@ -12,11 +12,11 @@
 
 Il est [[ʾEmori]], et c'est ce qui compte.
 
-[[ʾAḇraham]] habite aux chênes de [[Mamreʾ]] l'[[ʾEmori]], ==frère d'[[ʾEshkol]] et frère d'Aner==, et le texte précise qu'ils sont ==*baʿalei ḇerit* d'[[ʾAḇram]]==.
+[[ʾAḇraham]] habite aux chênes de [[Mamreʾ]] l'[[ʾEmori]], ==frère d'[[ʾEshkol]] et frère d'ʿAner==, et le texte précise qu'ils sont ==*baʿalei ḇerit* d'[[ʾAḇram]]==.
 
 Celui à qui la terre est promise a donc ==des alliés parmi ceux qui l'habitent==, et il monte au combat avec eux.
 
-Et quand il refuse tout butin du roi de [[Sedom]], il fait une exception : *seulement ce qu'ont mangé les jeunes gens, et ==la part des **ʾish** qui sont allés avec moi== — Aner, [[ʾEshkol]] et [[Mamreʾ]], qu'ils prennent leur part*.
+Et quand il refuse tout butin du roi de [[Sedom]], il fait une exception : « *seulement ce qu'ont mangé les jeunes gens, et ==la part des **ʾish** qui sont allés avec moi== — ʿAner, [[ʾEshkol]] et [[Mamreʾ]], qu'ils prennent leur part* ».
 
 Il refuse pour lui, ==il ne refuse pas pour eux==.
 

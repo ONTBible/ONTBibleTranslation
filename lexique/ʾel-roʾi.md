@@ -8,11 +8,11 @@ Une servante égyptienne, enceinte, en fuite. Sa maîtresse l'a maltraitée, ell
 
 C'est à elle que le **malʾakh** de **YHWH** parle, et c'est elle qui nommera **ʾEl Roʾï** (*ʾEl Roʾï* / אֵל רֳאִי). Pas à ==ʾAḇram==, qui a la promesse. Pas à ==Saraï==, qui a la maison. À ==Hagar==, dans le désert.
 
-Et c'est elle qui fait alors une chose que personne d'autre ne fait dans toute la Bible hébraïque : ==elle donne un nom à YHWH==. ==Tu es El Roï== — **ʾEl** qui me voit. Aucun patriarche n'a fait cela, aucun **naḇiʾ**, aucun roi. Le seul nom divin donné par un être humain vient d'une esclave étrangère au bord d'un puits.
+Et c'est elle qui fait alors une chose que personne d'autre ne fait dans toute la Bible hébraïque : ==elle donne un nom à YHWH==. ==Tu es **ʾEl Roʾï**== — **ʾEl** qui me voit. Aucun patriarche n'a fait cela, aucun **naḇiʾ**, aucun roi. Le seul nom divin donné par un être humain vient d'une esclave étrangère au bord d'un puits.
 
 Le nom dit exactement ce qu'il fallait dire. Non pas « le Tout-Puissant », ni « le Dieu qui sauve », ni aucun attribut de majesté : ==celui qui me voit==. Ce que réclame quelqu'un que le droit ne compte pas, ce n'est pas la puissance — c'est ==d'être vu==. Et sa phrase suivante le confirme, avec cette hésitation que le texte garde telle quelle : ==ai-je vraiment vu ici celui qui me voit ?==
 
-Le puits, ensuite, s'appelle *Beer-Lachaï-Roï* — le puits du Vivant qui me voit. Le **Shem** reste sur le lieu. Ce qui s'est passé là est inscrit dans la géographie, et des générations passeront devant en sachant pourquoi il s'appelle ainsi.
+Le puits, ensuite, s'appelle *Beer-Lachaï-Roï* — le puits du Vivant qui me voit. Le **shem** reste sur le lieu. Ce qui s'est passé là est inscrit dans la géographie, et des générations passeront devant en sachant pourquoi il s'appelle ainsi.
 
 Il faut mesurer le geste, parce que le corpus ne le commente pas. Dans un récit qui suit une lignée d'élus, la seule personne autorisée à nommer **YHWH** est celle qui n'a rien : ni terre, ni lignée, ni promesse. Rien n'indique qu'elle ait le droit de le faire. Elle le fait, et le texte l'enregistre.
 

@@ -4,7 +4,7 @@
 
 *Ur Kas-DIM* — 2 mots, chacun accentué sur sa dernière syllabe, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 Deux mots, et il faut les prendre séparément.
 
@@ -14,7 +14,7 @@ Et l'hébreu entend autre chose dans ces trois lettres, sans que ce soit l'étym
 
 (*Kasdim* / כַּשְׂדִּים) désigne le peuple. Le français dit « les Chaldéens » ; c'est la forme grecque passée par le latin, et le §4.12 l'écarte comme il écarte Sodome pour [[Sedom]]. [[Kasdim]] est le nom hébreu, et c'est celui qui vaut ici.
 
-Ensemble : ==Ur de chez les Kasdim==. Le second mot distingue cette Ur-là d'une autre — la manière ordinaire de préciser un lieu quand plusieurs portent le même **Shem**.
+Ensemble : ==Ur de chez les Kasdim==. Le second mot distingue cette Ur-là d'une autre — la manière ordinaire de préciser un lieu quand plusieurs portent le même **shem**.
 
 ## Un anachronisme, et il faut le dire
 
@@ -28,17 +28,17 @@ Ce lieu ne sert qu'à une chose dans le corpus, et elle est immense : ==c'est le
 
 [[Haran]] y meurt, du vivant de son père, dans le pays de sa naissance — la première mort d'un fils devant son père que le corpus rapporte. Puis [[Teraḥ]] prend son fils [[ʾAḇram]], sa belle-fille [[Sarai]] et son petit-fils [[Lot]], et ils sortent d'Ur pour aller au pays de [[Kenaʿan]].
 
-Et ils n'y arrivent pas. Ils s'arrêtent à [[Ḥaran]] — la ville dont le **Shem** ne tient qu'à une lettre de celui du fils mort, un het là où [[Haran]] portait un he — et ils s'y établissent. ==Le premier voyage s'arrête à mi-chemin, et c'est là que Teraḥ meurt.== Le *lekh-lekha* de *Bereshit* 12 reprendra une marche déjà commencée et interrompue.
+Et ils n'y arrivent pas. Ils s'arrêtent à [[Ḥaran]] — la ville dont le **shem** ne tient qu'à une lettre de celui du fils mort, un het là où [[Haran]] portait un he — et ils s'y établissent. ==Le premier voyage s'arrête à mi-chemin, et c'est là que Teraḥ meurt.== Le *lekh-lekha* de *Bereshit* 12 reprendra une marche déjà commencée et interrompue.
 
 ## Ce que YHWH en fait, et qui change tout
 
 Trois chapitres plus loin, la ville revient dans une phrase qui n'est pas une indication géographique.
 
-> « Je suis **YHWH** qui t'ai fait sortir d'Ur Kasdim. »
+> « *Je suis **YHWH** qui t'ai fait sortir d'ʾUr Kasdim.* »
 
 Regardez la forme. C'est ==la formule d'auto-présentation de l'alliance==, celle qui identifie **YHWH** par un acte accompli plutôt que par un attribut. Et l'acte retenu est une ==sortie==.
 
-Le lecteur qui connaît la suite du corpus reconnaît la phrase avant de savoir pourquoi : « Je suis **YHWH** ton **ʾElohim**, qui t'ai fait sortir du pays de [[Mitsrayim]] ». Même verbe, même structure, même fonction — le Nom se dit par la délivrance qu'il a opérée.
+Le lecteur qui connaît la suite du corpus reconnaît la phrase avant de savoir pourquoi : « *Je suis **YHWH** ton **ʾElohim**, qui t'ai fait sortir du pays de [[Mitsrayim]]* ». Même verbe, même structure, même fonction — le Nom se dit par la délivrance qu'il a opérée.
 
 Or celle-ci vient ==avant==. Avant la descente, avant l'esclavage, avant la mer. ==La première sortie du corpus n'est pas celle de Mitsrayim : c'est celle d'Ur.== Et elle ne sort de rien de terrible — on quitte une grande ville pour des tentes. Ce qu'on quitte n'est pas une oppression, c'est ==un monde qui fonctionnait sans **YHWH**==, la maison du dieu-lune et le pays de la naissance.
 
@@ -52,7 +52,7 @@ Elle repose sur *Bereshit* 11 et 15, les deux seules unités où le lieu paraît
 
 La maison qui en sort : [[Teraḥ]] le père, [[Haran]] le fils qui y meurt, [[ʾAḇram]], [[Sarai]], [[Lot]], [[Naḥor]] et [[Milkah]].
 
-L'étape où le voyage s'arrête : [[Ḥaran]] la ville, à une lettre du **Shem** de [[Haran]] le fils mort — le corpus laisse les deux se répondre sans expliquer.
+L'étape où le voyage s'arrête : [[Ḥaran]] la ville, à une lettre du **shem** de [[Haran]] le fils mort — le corpus laisse les deux se répondre sans expliquer.
 
 Le fleuve et le pays : [[Prat]], le grand fleuve de la promesse, et [[Shinʿar]], l'autre grande plaine du même monde, celle de [[Baḇel]].
 

@@ -35,10 +35,10 @@ Le corpus le démontre sans jamais l'expliquer, et il faut aligner les emplois
 pour le voir.
 
     ben-bayit          fils de la maison        un serviteur né là
-    ben nekhar         fils de l'étranger       un étranger
+    ben-nekhar         fils de l'étranger       un étranger
     ben-baqar          fils du gros bétail      un veau
-    ben-meah shanah    fils de cent ans         un centenaire
-    benei haʾadam      fils de l'ʾadam          l'humanité entière
+    ben-meʾah shanah    fils de cent ans         un centenaire
+    benei ha-ʾadam      fils de l'ʾadam          l'humanité entière
     benei ha-ʾelohim   fils des ʾElohim         les êtres du Conseil Divin
 
 Lisez la colonne de droite. ==Un veau n'est pas le fils du bétail.== Un
@@ -53,7 +53,7 @@ maison, une espèce, une classe d'âge, un ordre céleste. La filiation est
 ## La scène qui le prouve, et c'est une plainte
 
 [[ʾAḇram]] n'a pas d'enfant. Il le dit à **YHWH** de la façon la plus nue qui
-soit — *je m'en vais sans enfant* — et il nomme celui qui héritera à sa place :
+soit — « *je m'en vais sans enfant* » — et il nomme celui qui héritera à sa place :
 *ben-meshiq beiti*, ==l'héritier de ma maison==, qui est [[ʾEliʿezer]].
 
 Le mot qu'il emploie pour désigner ce non-fils est *ben*. Il dit ==fils de ma
@@ -97,7 +97,7 @@ d'être né. *Ben* regarde ==vers le haut et autour==, vers ce dont on relève.
 ## Ce sur quoi cette fiche repose
 
 *Bereshit* 6 pour les *benei ha-ʾelohim*, *Bereshit* 11 pour les *benei
-haʾadam*, *Bereshit* 15 pour [[ʾEliʿezer]] et le *ben-bayit*, *Bereshit* 16 et 17
+ha-ʾadam*, *Bereshit* 15 pour [[ʾEliʿezer]] et le *ben-bayit*, *Bereshit* 16 et 17
 pour l'âge dit en filiation, *Bereshit* 19 pour [[Ben-ʿAmmi]]. Les généalogies de
 *Bereshit* 5, 10 et 11 en portent la masse.
 

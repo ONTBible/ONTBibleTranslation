@@ -5,8 +5,8 @@
 
 ---
 
-Titre & **Shem** — *Ḥanokh* (חֲנוֹךְ) : de *ḥanakh* (חָנַךְ), ==inaugurer, mettre en service==. Le **Shem** dit le passage de l'achevé au servant — l'instant où une chose bâtie commence à faire ce pour quoi elle a été bâtie. La fiche de [[Ḥanokh-qui-marche-avec-ʾElohim]] en porte le détail, et une seconde lecture que le corpus tire du même mot : ==le dédicacé, l'initié== — celui qu'on a ouvert à ce qu'il ne verrait pas seul.
-*Régime d'auteur* — Restitution (récit sous le **Shem** de [[Ḥanokh-qui-marche-avec-ʾElohim]] — *voir plus bas*).
+Titre & **shem** — *Ḥanokh* (חֲנוֹךְ) : de *ḥanakh* (חָנַךְ), ==inaugurer, mettre en service==. Le **shem** dit le passage de l'achevé au servant — l'instant où une chose bâtie commence à faire ce pour quoi elle a été bâtie. La fiche de [[Ḥanokh-qui-marche-avec-ʾElohim]] en porte le détail, et une seconde lecture que le corpus tire du même mot : ==le dédicacé, l'initié== — celui qu'on a ouvert à ce qu'il ne verrait pas seul.
+*Régime d'auteur* — Restitution (récit sous le **shem** de [[Ḥanokh-qui-marche-avec-ʾElohim]] — *voir plus bas*).
 *Thème* — Que vit celui que **ʾElohim** prit, et qui ne mourut pas ?
 *Date d'émergence* — les jours d'avant le **mabbul**, à la septième génération depuis l'**ʾAdam** : ce que *Bereshit* 5 contracte en six versets.
 *Date de transmission* — courante au Second Temple, et pas marginalement : Qumrân en garde plusieurs copies, *Yovelim* la connaît, l'*Igeret Yehudah* la cite comme **daḇar**.
@@ -26,9 +26,9 @@ Titre & **Shem** — *Ḥanokh* (חֲנוֹךְ) : de *ḥanakh* (חָנַךְ),
 
 ## Régime d'auteur
 
-*Restitution* (§4.15). Le livre parle sous le **Shem** de [[Ḥanokh-qui-marche-avec-ʾElohim]], et il n'est évidemment pas de sa main — il voit des choses que sept générations n'auraient pas su écrire.
+*Restitution* (§4.15). Le livre parle sous le **shem** de [[Ḥanokh-qui-marche-avec-ʾElohim]], et il n'est évidemment pas de sa main — il voit des choses que sept générations n'auraient pas su écrire.
 
-Ce que ce régime déclare est précis : ==cette vision appartient à celui qui a traversé sans mourir==. Le §4.15 le pose — le nom marque la provenance et l'autorité d'une vérité, non le scribe physique. Et le choix n'a rien d'arbitraire : de tout le corpus hébreu, un seul homme est dit avoir cheminé avec **ʾElohim** au point que **ʾElohim** le prit, et que la formule de mort ne lui fut jamais appliquée. Écrire sous son **Shem**, c'est dire que ce qu'on transmet relève du ==savoir de celui-là==, le seul témoin de l'ère d'avant le **mabbul** à n'avoir pas eu à revenir.
+Ce que ce régime déclare est précis : ==cette vision appartient à celui qui a traversé sans mourir==. Le §4.15 le pose — le nom marque la provenance et l'autorité d'une vérité, non le scribe physique. Et le choix n'a rien d'arbitraire : de tout le corpus hébreu, un seul homme est dit avoir cheminé avec **ʾElohim** au point que **ʾElohim** le prit, et que la formule de mort ne lui fut jamais appliquée. Écrire sous son **shem**, c'est dire que ce qu'on transmet relève du ==savoir de celui-là==, le seul témoin de l'ère d'avant le **mabbul** à n'avoir pas eu à revenir.
 
 ## But
 
@@ -38,7 +38,7 @@ Ce que ce régime déclare est précis : ==cette vision appartient à celui qui 
 
 Sa réponse est architecturale : il fut mené à travers les étendues et il vit ==les structures que le regard ordinaire ne traverse pas== — le trône et ce qui l'entoure, les gardiens qui ont quitté leur garde, les luminaires et le compte des jours, les lots assignés, et le terme.
 
-## Les irin, et le mot que dix-huit siècles ont perdu
+## Les **ʿirin**, et le mot que dix-huit siècles ont perdu
 
 *C'est ce que ce livre apporte de plus lourd au corpus, et c'est aussi ce que la chaîne a le plus abîmé.*
 
@@ -52,13 +52,13 @@ L'ONT ne traduit pas : ==**ʿirin** est intraduisible==, et il l'est déjà dans
 
 - le *Sefar Gibbaraya* (n° 37) ==présuppose son récit== : les **ʿirin**, [[Shemiḥazah]], [[ʿAzaʾzel]], les **gibbarayaʾ** nés du franchissement des domaines, et [[Ḥanokh-qui-marche-avec-ʾElohim]] scribe et médiateur à qui l'on vient demander un verdict ;
 - le *Ḥazon Avraham* (n° 39) partage son mode et son vocabulaire — la montée, les étendues, le tableau de l'histoire vue depuis le haut ;
-- *Genèse* 6:1-4 (verrouillé) est ce qu'il déploie : quatre versets sur les fils des **ʾelohim**, les **Nefilim** et les **gibborim**, que la Torah pose sans expliquer.
+- *Genèse* 6:1-4 (verrouillé) est ce qu'il déploie : quatre versets sur les fils des **ʾelohim**, les **nefilim** et les **gibborim**, que la Torah pose sans expliquer.
 
 *Le geste est celui de la Kenesset* : l'amplification relève ce que le texte a contracté. Elle n'ajoute pas — elle rend audible.
 
 ## Échos dans la Berit Hadashah
 
-*Et ils sont directs, ce qui n'est pas fréquent.* L'*Igeret Yehudah* (n° 69) parle des **malʾakhim** *« qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure »* — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Quelques versets plus loin, elle ==cite nommément Ḥanokh== et sa prophétie.
+*Et ils sont directs, ce qui n'est pas fréquent.* L'*Igeret Yehudah* (n° 69) parle des **malʾakhim** « *qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure* » — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Quelques versets plus loin, elle ==cite nommément Ḥanokh== et sa prophétie.
 
 Il faut lire ce que ça produit dans le bon sens, et le vault le formule ainsi : la *Berit Hadashah* ==ne projette rien — elle corrobore==. Une lettre du corpus cite comme **daḇar** prophétique un texte de ce courant, et son auteur suppose que ses lecteurs le connaissent.
 
@@ -80,7 +80,7 @@ Et il faut donner au lecteur la date, parce qu'elle décide de ce qu'il a sous l
 
 ## Vue d'ensemble
 
-*Ce n'est pas un livre mais cinq*, réunis tard sous un seul **Shem**, et l'ONT les traitera comme cinq mouvements distincts :
+*Ce n'est pas un livre mais cinq*, réunis tard sous un seul **shem**, et l'ONT les traitera comme cinq mouvements distincts :
 
 ① Le livre des **ʿirin** *(ch. 1-36)* — la couche la plus ancienne, et celle que Qumrân couvre le mieux. La descente des **ʿirin**, le serment sur l'Hermon, les **gibbarayaʾ**, l'intercession refusée, le décret, et la première traversée des étendues.
 
@@ -104,7 +104,7 @@ Deux réserves posées d'emblée, parce qu'elles engagent la méthode :
 ## Repères
 
 - *Genèse* 5:21-24 (verrouillé) — les six versets que ce livre relève.
-- *Genèse* 6:1-4 (verrouillé) — les **Nefilim**, les **gibborim**, les fils des **ʾelohim**.
+- *Genèse* 6:1-4 (verrouillé) — les **nefilim**, les **gibborim**, les fils des **ʾelohim**.
 - *Sefar Gibbaraya* (n° 37) — le seul livre du corpus qui présuppose celui-ci.
 - *Yovelim* (n° 06) — témoin juif indépendant qui connaît la même matière.
 - *Igeret Yehudah* (n° 69) — cite Ḥanokh nommément.

@@ -4,11 +4,11 @@
 
 *Go-MER* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
 De *gamar* (*gamar* / גָּמַר) — ==achever, mener à son terme==. Le verbe ne dit pas la fin qui arrête, mais celle qui ==complète== : ce qui manquait a été apporté.
 
-Pour la géographie du Proche-Orient ancien, ce **Shem** désigne ==les Cimmériens== — les peuples des steppes, au septentrion du Caucase, cavaliers venus d'au-delà des montagnes.
+Pour la géographie du Proche-Orient ancien, ce **shem** désigne ==les Cimmériens== — les peuples des steppes, au septentrion du Caucase, cavaliers venus d'au-delà des montagnes.
 
 ## Ce que le corpus en fait
 

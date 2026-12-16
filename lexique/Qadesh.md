@@ -8,7 +8,7 @@ Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
 Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
 
-## Le Shem
+## Le shem
 
 (*Qadesh* / קָדֵשׁ) — de la racine *qadash*, ==mettre à part==. Le nom d'un lieu qui porte celle du **qodesh**.
 

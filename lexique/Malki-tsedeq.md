@@ -8,11 +8,11 @@ Le *ts* est un ==tsade== : d'un seul geste, comme dans « tsar ».
 
 Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
 
-## Le Shem
+## Le shem
 
 (*Malki-tsedeq* / מַלְכִּי-צֶדֶק). Un nom composé et transparent : *malki* — ==mon roi== ou ==roi de== — et *tsedeq*, ==l'ordre juste==. ==Roi de justice==, ou ==mon roi est **tsedeq**==.
 
-Il est roi de ==Shalem==, dont le **Shem** dit ==la plénitude, l'entier== — et qui deviendra Yeroushalayim.
+Il est roi de ==Shalem==, dont le **shem** dit ==la plénitude, l'entier== — et qui deviendra Yeroushalayim.
 
 ## Ce que le corpus en fait
 
@@ -24,7 +24,7 @@ Et [[ʾAḇraham]] lui donne ==le dixième de tout==.
 
 Ce qu'il faut relever : ==il n'appartient à aucune lignée nommée==. Le corpus ne dit ni son père, ni sa mère, ni sa mort. Dans un livre qui est fait de généalogies, ==c'est une absence assourdissante== — et la règle de l'ONT est de ne pas la combler.
 
-Et [[ʾAḇraham]] fait alors quelque chose de décisif : il identifie **ʾEl ʿElyon** à **YHWH**. Il prononce *j'ai levé la main vers **YHWH**, **ʾEl ʿElyon**, fondateur des Cieux et de la Terre*. ==Le titre du roi-**kohen** et le Nom se rejoignent dans sa bouche.==
+Et [[ʾAḇraham]] fait alors quelque chose de décisif : il identifie **ʾEl ʿElyon** à **YHWH**. Il prononce « *j'ai levé la main vers **YHWH**, **ʾEl ʿElyon**, fondateur des Cieux et de la Terre* ». ==Le titre du roi-**kohen** et le Nom se rejoignent dans sa bouche.==
 
 ## Voir aussi
 

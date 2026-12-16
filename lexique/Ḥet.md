@@ -6,7 +6,7 @@
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
 
-## Le Shem
+## Le shem
 
 (*Ḥet* / חֵת) — ==les Hittites==. Il est l'ancêtre éponymique des *beni Ḥet*, les fils de Ḥet.
 

@@ -6,11 +6,11 @@
 
 Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de « lune ».
 
-## Le Shem
+## Le shem
 
 (*Patrusim* / פַּתְרֻסִים) — ==Patros==, la Haute [[Mitsrayim]] : le pays du midi, en amont du fleuve.
 
-Avec [[Naftuḥim]], il forme l'autre moitié du duel que porte le **Shem** de son père.
+Avec [[Naftuḥim]], il forme l'autre moitié du duel que porte le **shem** de son père.
 
 ## Ce que le corpus en fait
 

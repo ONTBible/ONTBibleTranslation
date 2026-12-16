@@ -18,13 +18,13 @@ Son nom flotte lui aussi : *Joauv*, *Joav*, *Jav* selon les manuscrits.
 
 Une seule chose, et elle est belle : ==c'est le seul moment du livre où l'on regarde l'arbre==.
 
-Avant d'être un dieu, [[Barisat]] était un pin debout — *enraciné sur la terre, grand et admirable, avec la **kaḇod** de ses branches et de ses fleurs*. Il ==avait== une **kaḇod** : celle d'un arbre, qui est réelle et qui est la sienne.
+Avant d'être un dieu, [[Barisat]] était un pin debout — « *enraciné sur la terre, grand et admirable, avec la **kaḇod** de ses branches et de ses fleurs* ». Il ==avait== une **kaḇod** : celle d'un arbre, qui est réelle et qui est la sienne.
 
 Puis on l'a abattu à la hache. Et la phrase qui suit est celle qu'il faut retenir : la hache ne l'a pas élevé au rang de dieu — ==elle l'a fait descendre du rang d'arbre==.
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur le chapitre VI du *Ḥazon Avraham*, dans un passage dont l'authenticité est douteuse et déclarée telle. Aucun **Shem** hébreu n'est proposé.
+Elle repose sur le chapitre VI du *Ḥazon Avraham*, dans un passage dont l'authenticité est douteuse et déclarée telle. Aucun **shem** hébreu n'est proposé.
 
 ## Source
 

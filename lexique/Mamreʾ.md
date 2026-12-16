@@ -1,12 +1,12 @@
-# Mamre
+# Mamreʾ
 
 ## Prononciation
 
 *Mam-RE* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
 
-## Le Shem
+## Le shem
 
-(*Mamreʾ* / מַמְרֵא) — le corpus emploie la formule ==*elonei Mamre*==, les chênes ou térébinthes de Mamre.
+(*Mamreʾ* / מַמְרֵא) — le corpus emploie la formule ==*elonei Mamre*==, les chênes ou térébinthes de Mamreʾ.
 
 *Elon* désigne ==le grand arbre==, et dans les traditions proche-orientales c'est ==un lieu de présence et de révélation==.
 
@@ -18,7 +18,7 @@ Les trois **ʾish** viennent l'y trouver à l'heure la plus chaude du jour, alor
 
 Et c'est de là qu'il ==reste debout devant **YHWH**== pour discuter le **mishpat** sur [[Sedom]] — de cinquante **tsaddiqim** jusqu'à dix.
 
-==Mamre== n'est pas seulement un lieu : c'est aussi ==un homme==, allié d'[[ʾAḇraham]], qui apparaîtra en *Bereshit* 14 pour marcher avec lui.
+==Mamreʾ== n'est pas seulement un lieu : c'est aussi ==un homme==, allié d'[[ʾAḇraham]], qui apparaîtra en *Bereshit* 14 pour marcher avec lui.
 
 ## Voir aussi
 
