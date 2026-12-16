@@ -738,3 +738,20 @@ attend la correction là-bas, sans rien changer chez lui.
   `==` dedans. Sinon, « l'italique repasse en romain » mettrait tout le verset
   en romain.
 
+## #206 · Inscrire au journal la graphie réformée, d'un seul tenant
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** La règle de fin de travail veut une entrée de tronc commun pour la
+réforme fusionnée ce matin (#197, #204, #205, #199 ; ONTBibleWebapp#283).
+
+**Ce que ça engage.** L'exemplaire du vault a 110 titres de retard sur ceux de
+l'app et du site. La manageuse relève cette entrée dans la réconciliation par
+union des trois exemplaires, qu'elle lance aujourd'hui : l'entrée ne creuse pas
+l'écart.
+
+**Pour la relire.** Le titre exact est celui que la manageuse cherchera :
+« 16 décembre 2026, le matin — la graphie réformée, d'un seul tenant ».
+
