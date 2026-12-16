@@ -70,7 +70,7 @@ L'ONT lui donne son propre signe. Le §4.17 fixe la forme : quand l'hébreu écr
 le fait déjà — « ***ʾElohim** examina la Terre — et voilà qu'elle s'était
 corrompue* » (*we-hinneh nishḥatah*).
 
-## Et **ʾElohim** regarde ainsi lui aussi
+### Et **ʾElohim** regarde ainsi lui aussi
 
 Voici ce qu'on ne remarque pas en lisant vite.
 

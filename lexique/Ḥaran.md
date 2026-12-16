@@ -28,7 +28,7 @@ Ils s'y établissent — le verbe est celui qu'on emploie pour ==s'asseoir==, pr
 
 Puis la parole vient, et le chemin reprend. [[ʾAvram]] sort de Ḥaran à soixante-quinze ans, et il emporte deux choses : ce qu'il a amassé, et ==les **nefesh** qu'ils avaient faites là==. Le texte compte ses années à partir de cette sortie — en *Bereshit* 16, on le date encore par elle. ==Ḥaran devient le point zéro d'une vie.==
 
-## Ce que la ville devient ensuite
+### Ce que la ville devient ensuite
 
 Elle ne disparaît pas du corpus : elle devient ==la maison d'où l'on fait revenir les épouses==. [[Naḥor]] y demeure quand les autres partent, il y épouse [[Milkah]], et sa maison s'établit là. C'est vers Ḥaran que le récit renverra chercher Rivqah, puis Yaʿaqov lui-même.
 

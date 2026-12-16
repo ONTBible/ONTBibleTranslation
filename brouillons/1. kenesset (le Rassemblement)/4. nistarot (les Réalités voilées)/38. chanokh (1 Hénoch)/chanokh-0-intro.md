@@ -5,14 +5,33 @@
 
 ---
 
-Titre & **shem** — *Ḥanokh* (חֲנוֹךְ) : de *ḥanakh* (חָנַךְ), ==inaugurer, mettre en service==. Le **shem** dit le passage de l'achevé au servant — l'instant où une chose bâtie commence à faire ce pour quoi elle a été bâtie. La fiche de [[Ḥanokh-qui-marche-avec-ʾElohim]] en porte le détail, et une seconde lecture que le corpus tire du même mot : ==le dédicacé, l'initié== — celui qu'on a ouvert à ce qu'il ne verrait pas seul.
-*Régime d'auteur* — Restitution (récit sous le **shem** de [[Ḥanokh-qui-marche-avec-ʾElohim]] — *voir plus bas*).
-*Thème* — Que vit celui que **ʾElohim** prit, et qui ne mourut pas ?
-*Date d'émergence* — les jours d'avant le **mabbul**, à la septième génération depuis l'**ʾAdam** : ce que *Bereshit* 5 contracte en six versets.
-*Date de transmission* — courante au Second Temple, et pas marginalement : Qumrân en garde plusieurs copies, *Yovelim* la connaît, l'*Igeret Yehudah* la cite comme **davar**.
-*Date de consignation* — araméen, IIIᵉ–Iᵉʳ siècle avant l'ère, par couches — le *Livre des Veilleurs* étant la plus ancienne.
+## Titre & **shem**
 
----
+*Ḥanokh* (חֲנוֹךְ) : de *ḥanakh* (חָנַךְ), ==inaugurer, mettre en service==. Le **shem** dit le passage de l'achevé au servant — l'instant où une chose bâtie commence à faire ce pour quoi elle a été bâtie. La fiche de [[Ḥanokh-qui-marche-avec-ʾElohim]] en porte le détail, et une seconde lecture que le corpus tire du même mot : ==le dédicacé, l'initié== — celui qu'on a ouvert à ce qu'il ne verrait pas seul.
+
+## Régime d'auteur
+
+Restitution (récit sous le **shem** de [[Ḥanokh-qui-marche-avec-ʾElohim]]).
+
+*Restitution* (§4.15). Le livre parle sous le **shem** de [[Ḥanokh-qui-marche-avec-ʾElohim]], et il n'est évidemment pas de sa main — il voit des choses que sept générations n'auraient pas su écrire.
+
+Ce que ce régime déclare est précis : ==cette vision appartient à celui qui a traversé sans mourir==. Le §4.15 le pose — le nom marque la provenance et l'autorité d'une vérité, non le scribe physique. Et le choix n'a rien d'arbitraire : de tout le corpus hébreu, un seul homme est dit avoir cheminé avec **ʾElohim** au point que **ʾElohim** le prit, et que la formule de mort ne lui fut jamais appliquée. Écrire sous son **shem**, c'est dire que ce qu'on transmet relève du ==savoir de celui-là==, le seul témoin de l'ère d'avant le **mabbul** à n'avoir pas eu à revenir.
+
+## Thème
+
+Que vit celui que **ʾElohim** prit, et qui ne mourut pas ?
+
+## Date d'émergence
+
+Les jours d'avant le **mabbul**, à la septième génération depuis l'**ʾAdam** : ce que *Bereshit* 5 contracte en six versets.
+
+## Date de transmission
+
+Courante au Second Temple, et pas marginalement : Qumrân en garde plusieurs copies, *Yovelim* la connaît, l'*Igeret Yehudah* la cite comme **davar**.
+
+## Date de consignation
+
+Araméen, IIIᵉ–Iᵉʳ siècle avant l'ère, par couches — le *Livre des Veilleurs* étant la plus ancienne.
 
 ## Contexte historique
 
@@ -23,12 +42,6 @@ Titre & **shem** — *Ḥanokh* (חֲנוֹךְ) : de *ḥanakh* (חָנַךְ),
 *Et l'araméen est revenu.* En 1947, les grottes 1 et 4 de Qumrân ont rendu des fragments — publiés en 1976. Ils ne couvrent pas tout, loin de là, mais partout où ils parlent, ==c'est eux qui priment==. Ce n'est pas une préférence d'érudit : c'est le critère d'inclusion du projet. Le guèze est la traduction d'une traduction, et l'ONT n'entre dans un texte que par la langue où il pense.
 
 *C'est le modèle déclin → recouvrement du §4.14 dans sa forme la plus nette.* La réalité est antédiluvienne, la consignation est du Second Temple, et le témoin le plus proche de la source a passé dix-neuf siècles sous une pierre avant qu'on le lise. Dater ce livre « du IIᵉ siècle avant l'ère » et croire l'avoir situé, ce serait prendre la consignation pour l'origine.
-
-## Régime d'auteur
-
-*Restitution* (§4.15). Le livre parle sous le **shem** de [[Ḥanokh-qui-marche-avec-ʾElohim]], et il n'est évidemment pas de sa main — il voit des choses que sept générations n'auraient pas su écrire.
-
-Ce que ce régime déclare est précis : ==cette vision appartient à celui qui a traversé sans mourir==. Le §4.15 le pose — le nom marque la provenance et l'autorité d'une vérité, non le scribe physique. Et le choix n'a rien d'arbitraire : de tout le corpus hébreu, un seul homme est dit avoir cheminé avec **ʾElohim** au point que **ʾElohim** le prit, et que la formule de mort ne lui fut jamais appliquée. Écrire sous son **shem**, c'est dire que ce qu'on transmet relève du ==savoir de celui-là==, le seul témoin de l'ère d'avant le **mabbul** à n'avoir pas eu à revenir.
 
 ## But
 

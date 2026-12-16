@@ -16,7 +16,7 @@ C'est « si ». Une conjonction, et le corpus l'emploie près de neuf cents fois
 
 Il ne pose pas une hypothèse au sens où une démonstration en pose une. Il ==ouvre une branche== : il dit que ce qui suit n'est pas encore décidé, et que ce qui viendra après en dépendra.
 
-## Deux branches devant Qayin
+### Deux branches devant Qayin
 
 *Bereshit* 4. [[Qayin]] a vu son tribut écarté, son visage est tombé, et **YHWH** lui adresse une phrase entièrement bâtie sur ce mot :
 

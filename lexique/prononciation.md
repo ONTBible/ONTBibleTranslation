@@ -47,7 +47,7 @@ et l'œil français n'a de repère pour ni l'un ni l'autre.
 
 Deux exemples où l'on entend la différence dans un seul mot :
 
-- **ḥokhmah** — le *ch* est un het, le *kh* est un khaf. ==Si les deux sonnent
+- **ḥokhmah** — le *ḥ* est un het, le *kh* est un khaf. ==Si les deux sonnent
   pareil, l'un des deux est faux== ;
 - **malʾakh** — l'apostrophe est un alef, qui ==coupe la syllabe== ; le *kh*
   final est un khaf.
@@ -85,7 +85,7 @@ plus tard. Elles se lisent simplement.
 « banc ». Un *o* suivi d'un *n* se dit ==o-n==, détaché : **kavod** se dit
 *ka-VOD*, jamais « ka-von ».
 
-## Le shva et le patach furtif
+### Le shva et le patach furtif
 
 Deux phénomènes qui expliquent des formes qu'on croirait irrégulières.
 
@@ -97,7 +97,7 @@ consonne puisse se prononcer. C'est lui qui fait **ruaḥ** et non « rouh » �
 *a* qu'on entend ==n'est pas dans les consonnes du mot==, il est là pour rendre
 la dernière prononçable.
 
-C'est aussi la raison pour laquelle le het final s'écrit *ch* et non *h* :
+C'est aussi la raison pour laquelle le het final s'écrit *ḥ* et non *h* :
 ==une lettre qui se prononce se translittère==.
 
 ## L'accent tonique
@@ -105,12 +105,12 @@ C'est aussi la raison pour laquelle le het final s'écrit *ch* et non *h* :
 Il tombe ==presque toujours sur la dernière syllabe==. C'est le contraire du
 réflexe français, qui l'attire vers l'avant du mot.
 
-- Ḥanokh se dit *cha-NOKH*, et non *CHA-nokh*
+- Ḥanokh se dit *ḥa-NOKH*, et non *ḤA-nokh*
 - ʾAvraham se dit *av-ra-HAM*, et non *a-VRA-ham*
 - ʾElohim se dit *e-lo-HIM*, et non *é-LO-him*
 
 Quelques mots portent l'accent sur l'avant-dernière — **ḥesed** se dit
-*CHE-sed* —, et les fiches le signalent au cas par cas.
+*ḤE-sed* —, et les fiches le signalent au cas par cas.
 
 ## Ce que chaque fiche porte
 

@@ -1064,3 +1064,19 @@ clients. Closes #248.
 
 **Ce que ça engage.** Le glossaire émis passe de 163 à 171 entrées. Un lecteur
 qui touche **gever** ouvre désormais sa fiche, non celle de **gavar**.
+
+## #251 · La hiérarchie des titres des feuilles d'introduction et des fiches
+
+    ouverte le   17 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** L'auteur, qui voit très mal : *« corriger la hiérarchie des titres
+dans les fiches, les intros et les ḥuqqot ; mettre Régime d'auteur en ## serait
+beaucoup plus cohérent »*. Les feuilles d'introduction prennent un `##` par
+section, le *Régime d'auteur* fondu en une seule section (au sélecteur :
+« Fondre en une section ») ; les fiches passent en `###` ce qui est une partie de
+la section précédente. Règle au §2.7. Closes #250.
+
+**Ce que ça engage.** Aucun mot ne change, hors la note de prononciation, qui
+écrivait encore le het en *ch*. L'app rend `##` et `###` distincts.

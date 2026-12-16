@@ -44,7 +44,7 @@ lui : « *ʾal tabbit ʾaḥarekha* ». « *Ne regarde pas derrière toi.* �
 morceaux : « *ʾal tiraʾ [[ʾAvram]]* » — « *ne crains pas* ». Ce n'est pas un
 constat sur la peur : c'est une demande adressée à un homme effrayé.
 
-## Le test qui les sépare
+### Le test qui les sépare
 
 Il est simple, et il est dans le corpus.
 

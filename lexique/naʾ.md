@@ -26,7 +26,7 @@ pas du tout. Les trois sont des solutions de désespoir, et la première est
 Elle fait de *naʾ* une formule de politesse. Or il y a dans le corpus écrit ==un
 verset qui interdit cette lecture==, et il suffit à lui seul.
 
-## Le verset qui tranche
+### Le verset qui tranche
 
 **YHWH** parle, et il parle de son propre mouvement :
 

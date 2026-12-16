@@ -1399,6 +1399,17 @@ acceptable, ou juger que le pont vaut ce prix.
 
 Chaque livre s'ouvre par une **feuille d'introduction** qui porte, une fois en amont, tout le cadre (situation, question du livre, comment lire, motifs, plan) — au lieu de le répéter en gloses page après page. L'introduction est la voix du projet (dense) ; le corps garde la voix vécue et ses gloses restent légères. Sections types : **Titre & shem · Régime d'auteur · Thème · Date d'émergence · Date de consignation · Contexte historique · But · Comment lire · Vue d'ensemble · Caractéristiques particulières · Échos dans la Berit Hadashah · Plan · Repères.** Fichier `*-0-intro.md` à côté du livre. Inaugurée avec *Toledot Adam ve-Ḥawwah*.
 
+**Chaque section est un titre `##`, et la feuille s'ouvre dans l'ordre de la
+liste** — décision de l'auteur du 17 décembre 2026, qui voit très mal : un vrai
+titre est rendu plus gros, l'œil s'y pose, et VoiceOver parcourt une page titre
+par titre. Une étiquette en italique en tête de ligne n'est rien de tout cela.
+*Titre*, *Régime d'auteur*, *Thème* et les *Dates* étaient des lignes
+`*Étiquette* — texte` collées en un paragraphe ; elles sont devenues `## Titre`,
+`## Régime d'auteur`, `## Thème`… Le *Régime d'auteur* se disait deux fois — une
+phrase en tête, un développement après *Contexte historique* — : au sélecteur,
+« Fondre en une section » : la phrase ouvre la section, le développement suit, à
+la place que la liste lui donne. Une subdivision d'une section prend `###`.
+
 ### 2.8 Les use cases d'annotation
 
 Opérationnalise §2.1 : chaque terme du glossaire reçoit **un** use case — une combinaison fixe des trois niveaux, appliquée mécaniquement.

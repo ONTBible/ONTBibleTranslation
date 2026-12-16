@@ -5,13 +5,29 @@
 
 ---
 
-Titre & **shem** — *Ḥazon ==Avraham==* (חֲזוֹן אַבְרָהָם) : « la vision d'[[ʾAvraham]] ». *Ḥazon* est le terme natif du Second Temple pour la vision reçue (Daniel 7:1, 8:1 ; titres de Yeshayahu, Ovadyah, Nahum, Havaquq) — jamais *giluy*, calque rabbinique tardif du grec. Le français « Apocalypse d'Abraham » n'est qu'un pont.
-*Régime d'auteur* — Restitution (récit à la première personne sous le **shem** d'[[ʾAvraham]] — *voir plus bas*).
-*Thème* — Que vit [[ʾAvraham]] dans la grande obscurité, entre les morceaux de la **Berit** ?
-*Date d'émergence* — les jours patriarcaux, à la **Berit** des morceaux : ce que *Bereshit* 15 dit qu'[[ʾAvraham]] a traversé (la réalité).
-*Date de consignation* — après le Ḥurban de 70 de l'ère : le livre voit le Temple brûlé (ch. 27) — vraisemblablement fin du Iᵉʳ, début du IIᵉ siècle (l'écrit).
+## Titre & **shem**
 
----
+*Ḥazon ==Avraham==* (חֲזוֹן אַבְרָהָם) : « la vision d'[[ʾAvraham]] ». *Ḥazon* est le terme natif du Second Temple pour la vision reçue (Daniel 7:1, 8:1 ; titres de Yeshayahu, Ovadyah, Nahum, Havaquq) — jamais *giluy*, calque rabbinique tardif du grec. Le français « Apocalypse d'Abraham » n'est qu'un pont.
+
+## Régime d'auteur
+
+Restitution (récit à la première personne sous le **shem** d'[[ʾAvraham]]).
+
+*Restitution* (standard §A). Le livre parle à la première personne sous le **shem** d'[[ʾAvraham]], et il n'est évidemment pas de sa main : il voit le Temple brûlé, deux mille ans après lui. Le **shem** marque ici la ==provenance et l'autorité== d'une vérité, non le scribe physique — le même régime que la Torah, mosaïque par autorité et non par chaque trait de plume.
+
+Ce n'est pas une fraude, et il faut voir précisément ce que ce régime déclare. Écrire sous le **shem** d'[[ʾAvraham]], c'est dire : *cette vision appartient à celui à qui la **Berit** fut donnée*. Le livre ne s'invente pas un patron prestigieux — il rattache son contenu au seul homme dont la Torah dit qu'il fut plongé dans une obscurité épaisse et à qui il fut montré ce qui viendrait (*Genèse* 15:12-16). La revendication est exacte : il déploie ce que sa source contracte.
+
+## Thème
+
+Que vit [[ʾAvraham]] dans la grande obscurité, entre les morceaux de la **Berit** ?
+
+## Date d'émergence
+
+Les jours patriarcaux, à la **Berit** des morceaux : ce que *Bereshit* 15 dit qu'[[ʾAvraham]] a traversé (la réalité).
+
+## Date de consignation
+
+Après le Ḥurban de 70 de l'ère : le livre voit le Temple brûlé (ch. 27) — vraisemblablement fin du Iᵉʳ, début du IIᵉ siècle (l'écrit).
 
 ## Contexte historique
 
@@ -29,12 +45,6 @@ Titre & **shem** — *Ḥazon ==Avraham==* (חֲזוֹן אַבְרָהָם) : �
 - *consignation* : le témoin que nous tenons est écrit après 70 de l'ère, car il voit le sanctuaire brûlé et le peuple emmené (ch. 27).
 
 *Ce livre est donc un cas d'école de la datation à trois niveaux* — et sa place dans le corpus le montre. Il est consigné en même temps que *Ḥazon Ezra* et *Ḥazon Barukh* (n° 42 et 43), tous trois sous le coup du Ḥurban ; mais il est rangé au n° 39, avant Daniel, parce que l'ordre des Nistarot suit la ==chronologie du visionnaire== et non celle du scribe. Dater ce livre « du IIᵉ siècle » et croire l'avoir situé, ce serait prendre la consignation pour l'origine.
-
-## Régime d'auteur
-
-*Restitution* (standard §A). Le livre parle à la première personne sous le **shem** d'[[ʾAvraham]], et il n'est évidemment pas de sa main : il voit le Temple brûlé, deux mille ans après lui. Le **shem** marque ici la ==provenance et l'autorité== d'une vérité, non le scribe physique — le même régime que la Torah, mosaïque par autorité et non par chaque trait de plume.
-
-Ce n'est pas une fraude, et il faut voir précisément ce que ce régime déclare. Écrire sous le **shem** d'[[ʾAvraham]], c'est dire : *cette vision appartient à celui à qui la **Berit** fut donnée*. Le livre ne s'invente pas un patron prestigieux — il rattache son contenu au seul homme dont la Torah dit qu'il fut plongé dans une obscurité épaisse et à qui il fut montré ce qui viendrait (*Genèse* 15:12-16). La revendication est exacte : il déploie ce que sa source contracte.
 
 ## But
 
