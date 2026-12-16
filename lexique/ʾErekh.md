@@ -22,7 +22,7 @@ Le corpus ne dit rien de plus d'==ʾErekh==, et la règle de l'ONT est de ne pas
 
 ## Voir aussi
 
-Son domaine : [[Nimrod]] qui la tient, avec [[Baḇel]] et [[ʾAkkad]], dans [[Shinʿar]].
+Son domaine : [[Nimrod]] qui la tient, avec [[Bavel]] et [[ʾAkkad]], dans [[Shinʿar]].
 
 ## Source
 

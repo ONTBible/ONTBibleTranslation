@@ -46,10 +46,10 @@ remonte à une main==.
 Le même mot dit la sujétion, et il la dit trois fois dans le corpus écrit, à
 trois niveaux différents.
 
-- **ʾEl ʿElyon** a livré les ennemis d'[[ʾAḇram]] ==dans sa main== — *be-yadekha*.
+- **ʾEl ʿElyon** a livré les ennemis d'[[ʾAvram]] ==dans sa main== — *be-yadekha*.
   Une victoire se dit comme un transfert : ce qui était à l'un est maintenant
   dans la main de l'autre.
-- [[ʾAḇram]] dit à [[Sarai]] que sa **shifḥah** est ==dans sa main== — et
+- [[ʾAvram]] dit à [[Sarai]] que sa **shifḥah** est ==dans sa main== — et
   [[Sarai]] accable [[Hagar]] aussitôt. La phrase n'était pas une formule polie :
   ==elle réglait qui décidait==.
 - Le **malʾakh** renvoie [[Hagar]] ==sous les mains== de sa maîtresse — *taḥat
@@ -76,7 +76,7 @@ d'installation, un autre régime.== La différence tient dans ce mot-là.
 
 Un dernier emploi, et c'est un geste qu'on peut voir.
 
-Le roi de [[Sedom]] propose à [[ʾAḇram]] de garder les biens. [[ʾAḇram]] refuse,
+Le roi de [[Sedom]] propose à [[ʾAvram]] de garder les biens. [[ʾAvram]] refuse,
 et il ouvre sa réponse ainsi : *haraimoti yadi*, ==j'ai levé ma main== vers
 **YHWH** **ʾEl ʿElyon**.
 
@@ -88,10 +88,10 @@ fait et ce dont elle répond, elle l'engage ici d'avance.
 
 *Bereshit* 8 pour *be-yadkhem nittanu* et pour la formule *mi-yad*, *Bereshit* 14
 pour *be-yadekha* et *haraimoti yadi*, *Bereshit* 16 pour *taḥat yadeha* et
-*yado ḇa-kol*.
+*yado va-kol*.
 
 La main de **YHWH** — celle qui frappe, qui délivre, qui se pose sur un
-**naḇiʾ** — n'est pas encore dans le corpus écrit. C'est le plus grand emploi du
+**naviʾ** — n'est pas encore dans le corpus écrit. C'est le plus grand emploi du
 mot, et il manque : fiche à reprendre.
 
 ## Voir aussi
@@ -103,7 +103,7 @@ chose apte à recevoir.
 ## Formes
 
 yad · yadi · yado · yadeha · yadeinu · yadayim · be-yad · be-yadekha ·
-be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado ḇa-kol
+be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol
 
 ## Source
 

@@ -20,7 +20,7 @@ C'est un point qui vaut d'être relevé sur la méthode du chapitre : il ne rés
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père ; ses frères [[Tsidon]], [[Ḥet]], [[Yeḇousi]], [[ʾEmori]], [[Girgashi]], [[Ḥiwwi]], [[ʿArqi]], [[Sini]], [[ʾArwadi]], [[Tsemari]], [[Ḥamati]].
+Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père ; ses frères [[Tsidon]], [[Ḥet]], [[Yevousi]], [[ʾEmori]], [[Girgashi]], [[Ḥiwwi]], [[ʿArqi]], [[Sini]], [[ʾArwadi]], [[Tsemari]], [[Ḥamati]].
 
 ## Source
 

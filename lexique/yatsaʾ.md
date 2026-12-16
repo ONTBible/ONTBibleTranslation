@@ -8,7 +8,7 @@ Le *ts* se dit ==d'un seul geste==, comme dans « tsar » : ce n'est pas un *t* 
 
 ## Sortir — et le contraire exact de *bo*
 
-Ce verbe et *bo* forment une paire, et le corpus s'en sert comme d'une seule opération à deux sens : ce qui entre, ce qui sort. Le soleil ==sort== le matin (*Genèse* 19:23) et ==rentre== le soir (*Genèse* 15:17). Le corbeau de [[Noaḥ]] fait les deux à la fois — *yatsoʾ wa-shuḇ*, sortant et revenant, sans jamais se poser (*Genèse* 8:7).
+Ce verbe et *bo* forment une paire, et le corpus s'en sert comme d'une seule opération à deux sens : ce qui entre, ce qui sort. Le soleil ==sort== le matin (*Genèse* 19:23) et ==rentre== le soir (*Genèse* 15:17). Le corbeau de [[Noaḥ]] fait les deux à la fois — *yatsoʾ wa-shuv*, sortant et revenant, sans jamais se poser (*Genèse* 8:7).
 
 À la forme causative, *hotsiʾ* : ==faire sortir==. Et c'est là que le verbe devient considérable.
 
@@ -24,7 +24,7 @@ Retiens l'image : dans ce monde, ce qui vit n'est pas posé sur la terre, ==il e
 
 Et puis il y a une forme, exactement une, qui porte tout le reste.
 
-*Genèse* 15:7 : **YHWH** se présente à [[ʾAḇram]] par *ʾasher hotseʾtikha me-ʾUr Kasdim* — ==celui qui t'a fait sortir d'ʾUr Kasdim==.
+*Genèse* 15:7 : **YHWH** se présente à [[ʾAvram]] par *ʾasher hotseʾtikha me-ʾUr Kasdim* — ==celui qui t'a fait sortir d'ʾUr Kasdim==.
 
 Ouvre maintenant *Exode* 20:2, la première des Dix Paroles. ==Le mot est le même==, à la lettre, au point et à la personne : *ʾasher hotseʾtikha me-ʾerets Mitsrayim*. Le témoin écrit exactement la même forme aux deux endroits. Ce n'est pas une ressemblance de traduction : c'est ==un seul mot==, employé une fois pour un homme seul et une fois pour un peuple entier.
 
@@ -42,7 +42,7 @@ Les 34 emplois de *Genèse* 1-19 et la forme d'*Exode* 20:2 / *Deutéronome* 5:6
 
 ## Formes
 
-yatsaʾ · wa-yetseʾ · yatsoʾ wa-shuḇ · totseʾ ha-ʾaretz · wa-totseʾ ha-ʾaretz · hotseʾ min ha-maqom · wa-yotseʾ ʾoto ha-ḥutsah · ʾasher yetseʾ mi-meʿekha · ha-shemesh yatsaʾ ʿal-ha-ʾarets
+yatsaʾ · wa-yetseʾ · yatsoʾ wa-shuv · totseʾ ha-ʾaretz · wa-totseʾ ha-ʾaretz · hotseʾ min ha-maqom · wa-yotseʾ ʾoto ha-ḥutsah · ʾasher yetseʾ mi-meʿekha · ha-shemesh yatsaʾ ʿal-ha-ʾarets
 
 ## Source
 

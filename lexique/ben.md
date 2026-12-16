@@ -52,17 +52,17 @@ maison, une espèce, une classe d'âge, un ordre céleste. La filiation est
 
 ## La scène qui le prouve, et c'est une plainte
 
-[[ʾAḇram]] n'a pas d'enfant. Il le dit à **YHWH** de la façon la plus nue qui
+[[ʾAvram]] n'a pas d'enfant. Il le dit à **YHWH** de la façon la plus nue qui
 soit — « *je m'en vais sans enfant* » — et il nomme celui qui héritera à sa place :
 *ben-meshiq beiti*, ==l'héritier de ma maison==, qui est [[ʾEliʿezer]].
 
 Le mot qu'il emploie pour désigner ce non-fils est *ben*. Il dit ==fils de ma
 maison== pour parler de l'homme qui héritera ==faute de fils==.
 
-C'est là qu'on touche la chose. [[ʾAḇram]] ne fait pas un jeu de mots
+C'est là qu'on touche la chose. [[ʾAvram]] ne fait pas un jeu de mots
 malheureux : il emploie ==le mot exact==. [[ʾEliʿezer]] est bien un *ben* — il
 appartient à cette maison, il en répond, elle lui reviendra. Ce qui lui manque
-n'est pas l'appartenance, ==c'est le sang==. Et la plainte d'[[ʾAḇram]] tient
+n'est pas l'appartenance, ==c'est le sang==. Et la plainte d'[[ʾAvram]] tient
 tout entière dans cet écart que le mot ne marque pas.
 
 Le français doit choisir entre « fils » et « serviteur », et en choisissant il
@@ -107,7 +107,7 @@ ailleurs — et en particulier le jour où *ben ʾadam* deviendra un titre.
 
 ## Voir aussi
 
-*bat*, son exact pendant féminin. *ʾaḇ*, qui fait le même travail par l'autre
+*bat*, son exact pendant féminin. *ʾav*, qui fait le même travail par l'autre
 bout. *yeled*, l'enfanté. *bayit*, la maison dont on est le *ben*. *toledot*,
 la formule qui structure les listes. **shem**, qui fait exister ce que la liste nomme.
 

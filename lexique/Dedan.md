@@ -24,7 +24,7 @@ Le **shem** résonne enfin avec [[Dodanim]], dans la lignée de [[Yafet]] — ==
 
 ## Voir aussi
 
-Sa maison : [[Raʿamah]] son père, [[Koush]] son grand-père ; son frère [[Sheḇaʾ]].
+Sa maison : [[Raʿamah]] son père, [[Koush]] son grand-père ; son frère [[Shevaʾ]].
 
 Le nom qui lui fait écho : [[Dodanim]].
 

@@ -48,5 +48,5 @@ n'est encore dans le vault. ==Cette fiche sera reprise== quand ils y seront.
 ## Voir aussi
 
 **Ruaḥ**, dont il est le meilleur exemple hébraïque. **ʾEl**, qui est dans son
-nom. **naḇiʾ**, pour sa fonction. Et la ḥuqqah des quatre modes de présence, où
+nom. **naviʾ**, pour sa fonction. Et la ḥuqqah des quatre modes de présence, où
 sa **ruaḥ** sert à établir ce qu'une *ruaḥ* est.

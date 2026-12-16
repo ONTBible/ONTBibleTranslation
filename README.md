@@ -126,9 +126,9 @@ Les retours à la ligne sont ajoutés pour la lecture.
 
 ```
 ¹⁴ [[Shelaḥ]] (*Shelaḥ* / שֶׁלַח) vécut trente ans et engendra
-[[ʿEḇer]] (*ʿEḇer* / עֵבֶר) *[[[ʿEḇer]] — de *ʿaḇar* (עָבַר),
+[[ʿEver]] (*ʿEver* / עֵבֶר) *[[[ʿEver]] — de *ʿavar* (עָבַר),
 ==traverser, passer outre==. C'est de son **shem** que vient
-*ʿiḇri*, ==celui d'au-delà==, le mot par lequel [[ʾAḇram]] sera
+*ʿivri*, ==celui d'au-delà==, le mot par lequel [[ʾAvram]] sera
 désigné en *Bereshit* 14. La lignée porte le passage dans son
 nom ==avant que personne n'ait bougé==]*.
 ```
@@ -141,7 +141,7 @@ nom ==avant que personne n'ait bougé==]*.
 | on écrit | c'est | dans ce verset | dans la liseuse | nœud du corpus |
 |---|---|---|---|---|
 | texte nu | le niveau 1, le corps | « vécut trente ans et engendra » | à l'encre | `text` |
-| `*[…]*` | le niveau 2, la glose | `*[[[ʿEḇer]] — de …]*` | se replie | `gloss` |
+| `*[…]*` | le niveau 2, la glose | `*[[[ʿEver]] — de …]*` | se replie | `gloss` |
 | `(*…* / …)` | le niveau 3 | `(*Shelaḥ* / שֶׁלַח)` | s'affiche ou se masque | `translit` |
 | `**…**` | un intraduisible | `**shem**` | en or, touchable : sa fiche de lexique | `term` |
 | `[[…]]` | un nom propre | `[[Shelaḥ]]` | en terre brûlée, touchable : sa fiche de nom | `shem` |
@@ -190,13 +190,15 @@ l'auteur a réuni en une seule graphie ce qui traînait (§2.9, « La réforme d
 |---|---|---|---|
 | ח het | `ch` | `ḥ` | *ḥoshekh*, les ténèbres (v. 2) |
 | ו vav consonne | `v` | `w` | *wa-yoʾmer*, « formula » (v. 3) |
-| ב bet sans dagesh | `v` | `ḇ` | **toḇ** (v. 4), *ʿereḇ*, le soir (v. 5) |
+| ב bet sans dagesh | `v` | `v`, et `b` avec dagesh | **tov** (v. 4), *ʿerev*, le soir (v. 5) |
 | א alef, ע ayin | marqués à peu près | partout, muets compris | *be-reʾshit* (v. 1), *ʾor*, la Lumière (v. 3) |
 | préfixes inséparables | collés | trait d'union | *ha-shamayim* (v. 1), *wa-yehi* (v. 3) |
 
 Pourquoi `ḥ` : l'œil français lit `ch` comme dans « chat », et le het est un
-souffle de gorge. Pourquoi `w` et `ḇ` : `v` rendait deux lettres, le vav et le
-bet sans dagesh.
+souffle de gorge. Pourquoi `w` : `v` rendait deux lettres, le vav et le bet
+sans dagesh. Le vav a pris `w`, et `v` n'est plus que le bet sans dagesh — il
+a été écrit `ḇ` le matin du 16 décembre, puis rendu à `v` l'après-midi, sur
+décision de l'auteur.
 
 Le redoublement propre au mot s'écrit : une consonne que le manuscrit redouble
 s'écrit deux fois — *Ḥawwah*, *mabbul*, *gibbor*. Celui que produit l'article
@@ -207,8 +209,8 @@ ne s'écrit pas : *ha-shamayim*, et non *hash-shamayim*. C'est la règle du
 
 | ce qu'on écrit | graphie | exemple |
 |---|---|---|
-| le texte que le lecteur lit | `ḥ` `ḇ` `ʾ` `ʿ` | *Ḥawwah*, **toḇ** |
-| le nom d'une fiche, qui est sa clé | `ḥ` `ḇ` `ʾ` `ʿ` | `lexique/ḥesed.md` |
+| le texte que le lecteur lit | `ḥ` `ʾ` `ʿ` | *Ḥawwah*, **tov** |
+| le nom d'une fiche, qui est sa clé | `ḥ` `ʾ` `ʿ` | `lexique/ḥesed.md` |
 | dossiers, fichiers, identifiants | ASCII : `h`, `v`, `w`, sans `ʾ` ni `ʿ` | `hazon-avraham`, `be-reshit` — après la migration |
 
 Une lettre savante dans un chemin se décompose autrement sur un Mac et sous

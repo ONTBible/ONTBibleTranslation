@@ -41,7 +41,7 @@ retourne :
 Le verbe seul aurait suffi. Le pronom fait basculer le poids : après quatre
 versets où **ʾElohim** est le sujet de tout, ==l'homme est nommé==.
 
-*Bereshit* 6, même geste. Le plan de l'arche (*teḇah*) vient d'être donné en détail
+*Bereshit* 6, même geste. Le plan de l'arche (*tevah*) vient d'être donné en détail
 — dimensions, étages, poix. Et la parole se referme sur :
 
 > « *we-ʾattah qaḥ lekha mi-kol maʾakhal* » — « *==et toi==, prends-toi de toute
@@ -58,7 +58,7 @@ ne peut pas porter la suite : sa terminaison dit « tu », et l'on ne coordonne
 pas des gens à une terminaison. ==Il faut d'abord dire le « tu » à voix
 haute.==
 
-> « *u-ḇaʾta ʾel ha-teḇah, ʾattah u-ḇanekha we-ʾishtekha u-neshei ḇanekha* »
+> « *u-vaʾta ʾel ha-tevah, ʾattah u-vanekha we-ʾishtekha u-neshei vanekha* »
 
 Le corpus fait cela trois fois, aux trois moments où [[Noaḥ]] est compté avec
 les siens — pour entrer, pour être appelé, pour sortir. ==Le pronom y est la
@@ -107,7 +107,7 @@ trouvera pas.
 
 Le témoin range ==sous des entrées distinctes== le féminin *ʾatt* (אַתְּ) et le
 pluriel *ʾattem* (אַתֶּם). Le corpus écrit emploie les deux — « *ʾishshah yefat
-marʾeh ʾatt* », « *une **ʾishshah** belle de vue, toi* », dit [[ʾAḇram]] à [[Sarai]] à
+marʾeh ʾatt* », « *une **ʾishshah** belle de vue, toi* », dit [[ʾAvram]] à [[Sarai]] à
 l'entrée de [[Mitsrayim]], et c'est exactement la même construction sans verbe.
 
 Ce sont des ==mots voisins, pas des formes de celui-ci==, et ils mèneront à

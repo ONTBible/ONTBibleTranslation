@@ -14,7 +14,7 @@ Le verbe suppose ==une place vide et une main qui la remplit==. Il ne dit pas la
 
 ## Celui qui est posé à la place
 
-Le **shem** sort de la bouche de [[Ḥawwah]], qui vient de perdre ses deux fils — l'un tué, l'autre banni au pays de l'errance. Elle dit qu'**ʾElohim** lui a *posé* une autre semence ==à la place de== [[Heḇel]].
+Le **shem** sort de la bouche de [[Ḥawwah]], qui vient de perdre ses deux fils — l'un tué, l'autre banni au pays de l'errance. Elle dit qu'**ʾElohim** lui a *posé* une autre semence ==à la place de== [[Hevel]].
 
 C'est ce qui le distingue des autres noms du chapitre. [[Qayin]] dit ce que la mère a fait — j'ai obtenu. ==Shet== dit ce qu'**ʾElohim** a fait. Le premier porte une main humaine, le second une main divine, et entre les deux il y a eu un meurtre.
 
@@ -36,11 +36,11 @@ Celui dont le **shem** dit qu'il a été posé est donc celui qui ==retourne ver
 
 ## Voir aussi
 
-Sa maison : [[Ḥawwah]] qui le nomme, [[Heḇel]] à la place de qui il est posé, [[Qayin]] son frère banni.
+Sa maison : [[Ḥawwah]] qui le nomme, [[Hevel]] à la place de qui il est posé, [[Qayin]] son frère banni.
 
 Sa ligne : [[ʾEnosh]] son fils, puis [[Ḥanokh-qui-marche-avec-ʾElohim]], [[Metoushelaḥ]], [[Noaḥ]].
 
-Ce que son **shem** touche : le **tselem** invoqué contre la bête, la **kaḇod** perdue que *Toledot* cherche, et le premier appel du **Shem** de **YHWH** au temps de son fils.
+Ce que son **shem** touche : le **tselem** invoqué contre la bête, la **kavod** perdue que *Toledot* cherche, et le premier appel du **Shem** de **YHWH** au temps de son fils.
 
 ## Source
 

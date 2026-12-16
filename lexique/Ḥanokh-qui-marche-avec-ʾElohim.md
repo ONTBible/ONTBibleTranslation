@@ -32,7 +32,7 @@ Il n'écrit pas *wa-yamot*, il mourut. Il écrit ==il n'était plus== — (*we-�
 
 Le texte ne dit pas où, ni comment. La règle de l'ONT est de ne pas combler, et ici le silence n'est pas une lacune : ==c'est le constat même==. Un homme a cheminé avec **ʾElohim**, **ʾElohim** a cheminé avec lui jusqu'au bout du chemin, et l'a emporté. Il est le seul de tout le corpus hébreu à qui la formule de mort n'est pas appliquée.
 
-## Le naḇiʾ de l'ère d'avant le mabbul
+## Le naviʾ de l'ère d'avant le mabbul
 
 Six versets en *Bereshit*, et une stature immense partout ailleurs. C'est le trait le plus frappant de ce **shem** : ==le corpus en dit peu et s'appuie sur lui énormément==.
 
@@ -42,7 +42,7 @@ Et le texte prend soin de dire comment il fut appelé :
 
 > « *Il ne l'appela pas comme on appelle un devin des nations, ni comme on cherche un faiseur de prodiges.* »
 
-C'est la définition du **naḇiʾ**, écrite en creux. Le **naḇiʾ** ne prédit pas d'abord — il ==lit l'alliance dans l'histoire== et prononce le **mishpat** sur ce qu'il y voit. Ceux qui ont rompu les domaines viennent chercher, non un présage, mais ==un verdict sur ce qu'ils ont fait==.
+C'est la définition du **naviʾ**, écrite en creux. Le **naviʾ** ne prédit pas d'abord — il ==lit l'alliance dans l'histoire== et prononce le **mishpat** sur ce qu'il y voit. Ceux qui ont rompu les domaines viennent chercher, non un présage, mais ==un verdict sur ce qu'ils ont fait==.
 
 Il le rend, et il l'écrit. Le *Sefar Gibbaraya* 7 s'ouvre sur la parole qu'il ==écrivit sur la tablette==, au sujet de ==Shemiḥazah== et de ses compagnons : les liens sont préparés, le délai n'est plus attribué, et le **mabbul** (*mabbul* / מַבּוּל) montera comme dé-création temporaire, afin que l'ordre puisse de nouveau être nommé.
 
@@ -64,7 +64,7 @@ Il y a un fait que le corpus relève et qui pèse lourd : ==les **shliḥim** de
 
 *Igeret Yehudah* parle des **malʾakhim** « *qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure* » — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Et quelques versets plus loin, il ==cite nommément Ḥanokh== et sa prophétie.
 
-Ce n'est pas une allusion littéraire. Une lettre de la *Berit Hadashah* cite comme **daḇar** prophétique un texte du courant hénochien, et son auteur suppose que ses lecteurs le connaissent.
+Ce n'est pas une allusion littéraire. Une lettre de la *Berit Hadashah* cite comme **davar** prophétique un texte du courant hénochien, et son auteur suppose que ses lecteurs le connaissent.
 
 Il faut lire ce que ça produit dans le bon sens, et le vault le formule ainsi : la *Berit Hadashah* ==ne projette rien — elle corrobore==. Elle atteste que la transgression des gardiens est un réel recouvré, et que le courant hénochien portait ==une vérité, non une fable==.
 
@@ -76,7 +76,7 @@ Le même **shem**, porté par un autre : [[Ḥanokh-fils-de-Qayin]] — le fils 
 
 Sa lignée : [[Metoushelaḥ]] son fils, qui vivra plus longtemps que quiconque, puis [[Lamekh-fils-de-Metoushelaḥ]] et [[Noaḥ]].
 
-Le verbe qu'il inaugure : *halakh* reviendra pour [[Noaḥ]], qui *cheminait* aussi avec **ʾElohim**, et ʾAḇraham s'entendra dire de cheminer devant **ʾEl Shaddai**. Ils sont trois, et il est le premier.
+Le verbe qu'il inaugure : *halakh* reviendra pour [[Noaḥ]], qui *cheminait* aussi avec **ʾElohim**, et ʾAvraham s'entendra dire de cheminer devant **ʾEl Shaddai**. Ils sont trois, et il est le premier.
 
 Le monde où il exerce : les **ʿirin**, les **gibbarayaʾ**, ==Shemiḥazah==, ==Mahaway==, et le **mabbul** qu'il annonce.
 

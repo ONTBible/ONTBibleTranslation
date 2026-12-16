@@ -22,7 +22,7 @@ Même après la grotte, ==le corpus leur reconnaît une terre==.
 
 ## Voir aussi
 
-Sa maison : [[Lot]] son père et grand-père, [[Moʾaḇ]] son demi-frère.
+Sa maison : [[Lot]] son père et grand-père, [[Moʾav]] son demi-frère.
 
 Ce qui en sortira : les Ammonites, à qui *Devarim* reconnaît un pays.
 

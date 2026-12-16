@@ -35,10 +35,10 @@ Par un ==petit mot laissé à l'intérieur de la proposition==, qui reprend le
 nom. Les grammairiens l'appellent le pronom de rappel. Regardez-le travailler
 dans trois versets du corpus.
 
-    ʿets peri ʿoseh peri le-mino ʾasher zarʿo ḇo
+    ʿets peri ʿoseh peri le-mino ʾasher zarʿo vo
     un arbre à fruit portant fruit selon son *min*, ʾasher sa semence est EN LUI
 
-    ʾeretz ha-Ḥawilah ʾasher sham ha-zahaḇ
+    ʾeretz ha-Ḥawilah ʾasher sham ha-zahav
     le pays de Ḥawilah, ʾasher LÀ est l'or
 
     ha-maqom ʾasher ʾattah sham

@@ -6,13 +6,13 @@
 
 ## Le shem
 
-(*ʿAner* / עָנֵר) — l'un des trois alliés d'[[ʾAḇraham]], *baʿalei ḇerit* — ==maîtres d'alliance== avec lui.
+(*ʿAner* / עָנֵר) — l'un des trois alliés d'[[ʾAvraham]], *baʿalei verit* — ==maîtres d'alliance== avec lui.
 
 ## Ce que le corpus en fait
 
 Il est [[ʾEmori]], et c'est ce qui compte.
 
-[[ʾAḇraham]] habite aux chênes de [[Mamreʾ]] l'[[ʾEmori]], ==frère d'[[ʾEshkol]] et frère d'ʿAner==, et le texte précise qu'ils sont ==*baʿalei ḇerit* d'[[ʾAḇram]]==.
+[[ʾAvraham]] habite aux chênes de [[Mamreʾ]] l'[[ʾEmori]], ==frère d'[[ʾEshkol]] et frère d'ʿAner==, et le texte précise qu'ils sont ==*baʿalei verit* d'[[ʾAvram]]==.
 
 Celui à qui la terre est promise a donc ==des alliés parmi ceux qui l'habitent==, et il monte au combat avec eux.
 
@@ -24,7 +24,7 @@ Il refuse pour lui, ==il ne refuse pas pour eux==.
 
 Ses frères d'alliance : [[ʾEshkol]] et [[Mamreʾ]].
 
-Ce qu'ils sont : *baʿalei ḇerit* d'[[ʾAḇraham]].
+Ce qu'ils sont : *baʿalei verit* d'[[ʾAvraham]].
 
 ## Source
 

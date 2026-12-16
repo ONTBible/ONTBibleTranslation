@@ -105,7 +105,7 @@ ce que ».
 C'est par elle que le corpus embrasse une œuvre d'un seul regard. Le récit
 d'ouverture s'y achève :
 
-> « ***ʾElohim** examina* ==ʾet kol ʾasher ʿasah== *— et voilà, **toḇ meʾod**.* »
+> « ***ʾElohim** examina* ==ʾet kol ʾasher ʿasah== *— et voilà, **tov meʾod**.* »
 
 Le regard ne porte pas sur les créatures une à une. Il porte sur ==un objet
 unique== que la langue vient de constituer : le-tout-ce-qu'il-a-mis-en-place.

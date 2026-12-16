@@ -21,7 +21,7 @@ C'est cela, une **tardemah**.
 C'est ce qui décide du mot, et ça se mesure. Sept emplois, et ==six d'entre eux== emploient *nafal* (נָפַל) — ==tomber, faire tomber== :
 
     Bereshit 2:21      **YHWH** **ʾElohim** la FAIT TOMBER sur l'**ʾAdam**
-    Bereshit 15:12     elle TOMBE sur ʾAḇram au coucher du soleil
+    Bereshit 15:12     elle TOMBE sur ʾAvram au coucher du soleil
     1 Shemuel 26:12    elle est TOMBÉE sur le camp entier
     Iyov 4:13          quand elle TOMBE sur les hommes, dans les visions de la nuit
     Iyov 33:15         même formule, même heure
@@ -39,7 +39,7 @@ Regarde ce que les deux premiers emplois ont en commun, parce que c'est là que 
 
 Dans l'un, l'**ʾishshah** est édifiée ==pendant qu'il dort== : il ne la voit pas venir, il la reçoit finie.
 
-Dans l'autre, la **Berith** des morceaux se passe ==sans celui qu'elle engage==. ʾAḇram a découpé les bêtes, il a chassé les rapaces toute la journée — et au moment où l'engagement se prend, ==il n'est plus là==. Il ne marche pas entre les moitiés. ==Il regarde après coup.==
+Dans l'autre, la **Berith** des morceaux se passe ==sans celui qu'elle engage==. ʾAvram a découpé les bêtes, il a chassé les rapaces toute la journée — et au moment où l'engagement se prend, ==il n'est plus là==. Il ne marche pas entre les moitiés. ==Il regarde après coup.==
 
 Le point commun n'est pas le sommeil. C'est que ==l'acte constitutif a lieu hors de portée de celui qu'il constitue==.
 

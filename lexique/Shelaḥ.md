@@ -16,15 +16,15 @@ De *shalaḥ* (*shalaḥ* / שָׁלַח) — ==envoyer, lancer==. C'est le mêm
 
 Son **shem** est donc ==un mouvement orienté vers==, et sa place dans la lignée le confirme.
 
-Il est ==le maillon entre [[ʾArpakhshad]] et [[ʿEḇer]]== — le chaînon par lequel la ligne centrale du corpus passe pour arriver à la désignation *ʿiḇri*.
+Il est ==le maillon entre [[ʾArpakhshad]] et [[ʿEver]]== — le chaînon par lequel la ligne centrale du corpus passe pour arriver à la désignation *ʿivri*.
 
 Le texte ne dit rien de lui : ni acte, ni parole, ni durée qui frappe. Il ==transmet==, et son nom dit exactement cela.
 
-Et ce nom porte une logique qui traversera tout le corpus. De **YHWH** qui envoie ses *neḇiʾim*, jusqu'aux **shliḥim** de la *Berit Hadashah* : ==l'envoi est une structure==, et elle est déjà nommée ici, dans une généalogie où personne ne parle.
+Et ce nom porte une logique qui traversera tout le corpus. De **YHWH** qui envoie ses *neviʾim*, jusqu'aux **shliḥim** de la *Berit Hadashah* : ==l'envoi est une structure==, et elle est déjà nommée ici, dans une généalogie où personne ne parle.
 
 ## Voir aussi
 
-Sa maison : [[ʾArpakhshad]] son père, [[ʿEḇer]] son fils ; plus haut [[Shem-fils-de-Noaḥ]].
+Sa maison : [[ʾArpakhshad]] son père, [[ʿEver]] son fils ; plus haut [[Shem-fils-de-Noaḥ]].
 
 Ce que son **shem** touche : **shaliaḥ**, et le **malʾakh** — tous deux définis par l'envoi, non par la nature.
 

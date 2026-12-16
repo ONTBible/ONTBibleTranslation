@@ -72,7 +72,7 @@ pour l'un et hors de l'==**ʿolam**== pour l'autre, ==selon ce que le regardant 
 constitué pour voir==. La différence n'est pas dans la chose. Elle est dans le
 vase qui regarde.
 
-C'est ce qui décrit exactement ce qui arrive au **naḇiʾ** : dans la vision, ce
+C'est ce qui décrit exactement ce qui arrive au **naviʾ** : dans la vision, ce
 n'est pas le monde qui s'ouvre — ==c'est son seuil qui se déplace==. Ce qui était
 dans l'==**ʿolam**== devient manifeste. ==L'**ʿolam** n'a pas bougé. Le regardant, si.==
 
@@ -119,7 +119,7 @@ dérobent à la mémoire== : ceux que plus personne ne peut avoir vus.
 
 Si ==**ʿolam**== était un lieu, ses portes seraient des murs percés. S'il est un
 seuil de perception, ses portes sont ==des points de basculement== — et ce que
-le roi de **Kaḇod** franchit là n'est pas une frontière de territoire.
+le roi de **Kavod** franchit là n'est pas une frontière de territoire.
 
 ## Un être peut en recevoir un
 
@@ -176,8 +176,8 @@ redevenir ce qu'elle est : ==un engagement dont on ne verra pas le terme==, fait
 
 ## Voir aussi
 
-**malʾakh**, qui n'en a pas et en reçoit un. **naḇiʾ**, dont le seuil se déplace.
-[[Mosheh]], qui n'en voit que le dos. **kaḇod**, dont les portes s'ouvrent.
+**malʾakh**, qui n'en a pas et en reçoit un. **naviʾ**, dont le seuil se déplace.
+[[Mosheh]], qui n'en voit que le dos. **kavod**, dont les portes s'ouvrent.
 **berith**, dont la durée se mesure par ce mot. Et la ḥuqqah des quatre modes de
 présence, où les emplois travaillent tous ensemble.
 

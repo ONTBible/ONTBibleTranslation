@@ -12,7 +12,7 @@ Garde cette image : c'est avec elle qu'on peut lire la première page.
 
 Elle ne raconte pas la fabrication d'une matière. Aucune matière première n'y est jamais mentionnée — pas une fois, et personne dans le texte ne s'en étonne, parce que la question « d'où vient l'étoffe du monde » est une question grecque posée mille ans plus tard. Ce que fait ==**ʾElohim**== (*ʾElohim* / אֱלֹהִים) est autre chose : il ==sépare==, il ==délimite==, il ==nomme==, il ==assigne==. Le premier jour ne fabrique pas de la lumière : il institue l'alternance du jour et de la nuit, c'est-à-dire le temps. Le verbe dont ==**ʾElohim**== est le sujet exclusif, **baraʾ**, ne veut pas dire produire — il veut dire ==inaugurer dans l'existence fonctionnelle==, comme on ouvre un bâtiment en distribuant ses clés.
 
-Et à chaque étape, la même formule tombe : ==**ʾElohim**== examina, et **toḇ**. Ni « c'était beau » ni « c'était bien » — cela ==tient son office==. Un outil est **toḇ** quand il coupe.
+Et à chaque étape, la même formule tombe : ==**ʾElohim**== examina, et **tov**. Ni « c'était beau » ni « c'était bien » — cela ==tient son office==. Un outil est **tov** quand il coupe.
 
 Suis alors le récit jusqu'à son septième jour, et regarde ce qui s'y passe. On a délimité les domaines, installé les luminaires qui règlent les temps, peuplé chaque domaine de ce qui l'habite, placé l'image du souverain au centre — puis ==**ʾElohim**== ==cesse et prend résidence==. Dans tout le Proche-Orient ancien, un dieu qui se repose dans un temple ne se délasse pas d'un effort : il vient y siéger et gouverner. Ce n'est pas un jour de sieste, c'est un jour d'intronisation. Et le bâtiment qu'on visitait n'était pas une usine : c'était un ==Temple==, et il vient d'entrer en service.
 

@@ -26,7 +26,7 @@ Le texte emploie donc une désignation qui n'existait pas encore, pour situer un
 
 Ce lieu ne sert qu'à une chose dans le corpus, et elle est immense : ==c'est le point d'où l'on sort==.
 
-[[Haran]] y meurt, du vivant de son père, dans le pays de sa naissance — la première mort d'un fils devant son père que le corpus rapporte. Puis [[Teraḥ]] prend son fils [[ʾAḇram]], sa belle-fille [[Sarai]] et son petit-fils [[Lot]], et ils sortent d'Ur pour aller au pays de [[Kenaʿan]].
+[[Haran]] y meurt, du vivant de son père, dans le pays de sa naissance — la première mort d'un fils devant son père que le corpus rapporte. Puis [[Teraḥ]] prend son fils [[ʾAvram]], sa belle-fille [[Sarai]] et son petit-fils [[Lot]], et ils sortent d'Ur pour aller au pays de [[Kenaʿan]].
 
 Et ils n'y arrivent pas. Ils s'arrêtent à [[Ḥaran]] — la ville dont le **shem** ne tient qu'à une lettre de celui du fils mort, un het là où [[Haran]] portait un he — et ils s'y établissent. ==Le premier voyage s'arrête à mi-chemin, et c'est là que Teraḥ meurt.== Le *lekh-lekha* de *Bereshit* 12 reprendra une marche déjà commencée et interrompue.
 
@@ -42,7 +42,7 @@ Le lecteur qui connaît la suite du corpus reconnaît la phrase avant de savoir 
 
 Or celle-ci vient ==avant==. Avant la descente, avant l'esclavage, avant la mer. ==La première sortie du corpus n'est pas celle de Mitsrayim : c'est celle d'Ur.== Et elle ne sort de rien de terrible — on quitte une grande ville pour des tentes. Ce qu'on quitte n'est pas une oppression, c'est ==un monde qui fonctionnait sans **YHWH**==, la maison du dieu-lune et le pays de la naissance.
 
-C'est ce qui donne son poids au reproche implicite : au moment où [[ʾAḇram]] demande une garantie sur la terre, **YHWH** lui rappelle qu'il l'a déjà fait sortir une fois.
+C'est ce qui donne son poids au reproche implicite : au moment où [[ʾAvram]] demande une garantie sur la terre, **YHWH** lui rappelle qu'il l'a déjà fait sortir une fois.
 
 ## Ce que la fiche porte, et ce qu'elle attend
 
@@ -50,10 +50,10 @@ Elle repose sur *Bereshit* 11 et 15, les deux seules unités où le lieu paraît
 
 ## Voir aussi
 
-La maison qui en sort : [[Teraḥ]] le père, [[Haran]] le fils qui y meurt, [[ʾAḇram]], [[Sarai]], [[Lot]], [[Naḥor]] et [[Milkah]].
+La maison qui en sort : [[Teraḥ]] le père, [[Haran]] le fils qui y meurt, [[ʾAvram]], [[Sarai]], [[Lot]], [[Naḥor]] et [[Milkah]].
 
 L'étape où le voyage s'arrête : [[Ḥaran]] la ville, à une lettre du **shem** de [[Haran]] le fils mort — le corpus laisse les deux se répondre sans expliquer.
 
-Le fleuve et le pays : [[Prat]], le grand fleuve de la promesse, et [[Shinʿar]], l'autre grande plaine du même monde, celle de [[Baḇel]].
+Le fleuve et le pays : [[Prat]], le grand fleuve de la promesse, et [[Shinʿar]], l'autre grande plaine du même monde, celle de [[Bavel]].
 
 Où l'on allait : [[Kenaʿan]].

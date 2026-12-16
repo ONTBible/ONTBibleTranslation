@@ -1,6 +1,25 @@
 # La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 2. Empreinte de la section : `b9cffa5a095386a3`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 2. Empreinte de la section : `9fed12da3a853557`. Régénérer : `python3 knowledge/decouper.py`.*
+
+**2. Le vav consonne se rend `w`, et le bet sans dagesh `v`.** `v` rendait
+==deux lettres==, le bet sans dagesh et le vav : la collision exacte que ce
+tableau refuse pour `ch`/`kh` et `k`/`q`. Le vav prend donc `w` partout où il est consonne : la conjonction et le
+vav consécutif (*we-*, *wa-*), le milieu d'un mot (*Dawid*, *tiqwah*), le nom de
+la lettre (*waw*). Géminé, il s'écrit `ww` (*Ḥawwah*, *shiwwiti*). Quand il porte
+une voyelle, il reste voyelle : `o` (holam), `u` (shuruq, et la conjonction *u-*).
+Le bet sans dagesh s'écrit ==`v`==, et le bet avec dagesh garde `b`.
+C'est la décision de l'auteur du 16 décembre 2026, l'après-midi : elle revient
+sur le `ḇ` (U+1E07) décidé le 4 et appliqué le matin même. Le motif est la
+prononciation : l'hébreu tel qu'on le lit aujourd'hui dit [v], comme la
+tradition tibérienne dont viennent les points du témoin (§2.12, KB-0074). Le
+`ḇ` voulait que ==la lettre se voie== (*« je veux pouvoir le lire et le
+savoir »*, 4 décembre) ; c'est désormais l'hébreu écrit à côté qui la montre,
+et la note `lexique/prononciation.md` pour qui veut bien prononcer. ==Aucune
+confusion n'en revient== : le vav s'écrit `w`, donc un `v` de la
+translittération est toujours un bet. Les 3 314 `ḇ` du vault et les 63 fiches
+dont le nom en portait un ont été convertis le même jour, par
+`scripts/convert-bet-to-v.py`, et les anciennes clés redirigent.
 
 **3. L'alef et l'ayin se marquent partout, muets compris.** C'est la règle du
 9 septembre prise entière : à l'initiale, au milieu, en finale, et que la lettre
@@ -13,32 +32,3 @@ presque pas en tête, mais il dit quelle lettre est là.
 **4. Les préfixes inséparables prennent un trait d'union** : *be-*/*ba-*, *ke-*/*ka-*, *le-*/*la-*, *mi-*/*me-*, *we-*/*wa-*/*u-*,
 *ha-*, *she-*, devant un mot qu'on trouve seul au dictionnaire — *ha-shamayim*,
 *be-reʾshit*, *wa-yoʾmer*, *mi-pi*, *u-khe-ʿetsem*. Trois précisions :
-
-- ==une préposition qui porte un suffixe reste d'un bloc== — *lakhem*, *bo*,
-  *mimmenni* — et de même ==une préposition composée que le dictionnaire donne
-  comme une entrée== — *lifnei*, *lefanai*, *mipnei* ;
-- l'article absorbé par une préposition donne ==un seul préfixe== : *ba-*, *la-*,
-  *ka-* (*ba-shamayim*) ;
-- le redoublement que l'article produit ==ne s'écrit pas== (*ha-shamayim*, non
-  *hash-shamayim*), selon la règle du 12 septembre ; et le maqqef se rend par un
-  trait d'union, comme avant (*ʿad-ʿolam*, *ʾet-ha-ʾadamah*).
-
-**5. Les noms des livres suivent, et les identifiants avec eux — en ASCII.**
-Les titres prennent la graphie entière : *Be-reʾshit*, *Wa-yiqraʾ*,
-*Be-midbar*, *Shir ha-Shirim*, *Diḇrei ha-Yamim*, *Yeḥezqeʾl*, *Ḥazon
-ʾAḇraham*. Le pont français reste sous chaque titre.
-
-Les identifiants suivent aussi, mais ==sans lettre savante==. C'est la règle de
-l'auteur du 3 décembre 2026 — *« Quand il s'agit de documents, de noms de
-fichiers etc, mets juste h simple »* —, confirmée le 16 décembre :
-
-    le TEXTE que le lecteur lit       ḥ ḇ ʾ ʿ           Ḥazon ʾAḇraham
-    le NOM d'une fiche                ḥ ḇ ʾ ʿ           ḥesed, daḇar, roʾeh — c'est une clé
-    dossiers, fichiers, adresses,     h, v, w, trait    hazon-avraham, be-reshit,
-    identifiants de livres et clés    d'union, sans ʾ ʿ  wa-yiqra
-
-Un `ḥ` dans un chemin se décompose différemment sur APFS (NFD) et sous Linux
-(NFC), s'encode en `%E1%B8%A5` dans une adresse, et doit être échappé dans
-chaque script. ==La lettre savante sert l'œil du lecteur ; un chemin sert la
-machine.== Le nom d'une fiche fait exception parce qu'il ==est== sa clé : une
-fiche nommée `hesed` ne serait jamais trouvée par le mot d'or `ḥesed`.

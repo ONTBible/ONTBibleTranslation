@@ -14,7 +14,7 @@ La faute probable est de souffler le *h*. Il ne se souffle pas : il s'écrit.
 
 C'est le démonstratif du singulier masculin. Son pendant féminin est *zoʾt*, un autre mot ; au pluriel, les deux se rejoignent dans *ʾelleh*, qui n'a plus de genre.
 
-On le rencontre surtout accroché à l'article, ==derrière== le nom qu'il désigne : *ha-daḇar ha-zeh*, « ce **daḇar**-ci ». L'hébreu ne place pas le démonstratif devant, comme le français, mais après — et l'article se répète sur les deux mots.
+On le rencontre surtout accroché à l'article, ==derrière== le nom qu'il désigne : *ha-davar ha-zeh*, « ce **davar**-ci ». L'hébreu ne place pas le démonstratif devant, comme le français, mais après — et l'article se répète sur les deux mots.
 
 ## Le verset où il remplace ʾelleh
 

@@ -47,7 +47,7 @@ Vient aussi de cette racine *toledot* (תּוֹלְדוֹת) — les engendremen
 
 Un verbe se mesure aussi à son absence, et celle-ci commande un cycle entier.
 
-[[Sarai]], **ʾishshah** (*ʾeshet*) d'[[ʾAḇram]], ==n'avait pas enfanté pour lui== (*loʾ yaldah lo* / לֹא יָלְדָה לוֹ). La phrase est posée nue, en tête de chapitre, sans un mot de reproche ni de consolation.
+[[Sarai]], **ʾishshah** (*ʾeshet*) d'[[ʾAvram]], ==n'avait pas enfanté pour lui== (*loʾ yaldah lo* / לֹא יָלְדָה לוֹ). La phrase est posée nue, en tête de chapitre, sans un mot de reproche ni de consolation.
 
 Tiens ce qu'elle ne dit pas. Elle ne dit pas qu'elle a manqué à quelque chose. Dans un monde où exister c'est tenir une fonction, l'absence d'enfant est ==un état== — quelque chose qui n'a pas eu lieu, pas quelqu'un qui a failli. Le texte le constate comme il constate une famine ou une sécheresse.
 

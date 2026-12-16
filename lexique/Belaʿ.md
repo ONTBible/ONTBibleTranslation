@@ -21,7 +21,7 @@ Son roi n'est pas nommé, seul de tous — le corpus dit « *le roi de Bela, c'
 ## Voir aussi
 
 Les quatre rois de la coalition : [[ʾAmrafel]], [[ʾAryokh]], [[Kedorlaʿomer]], [[Tidʿal]].
-Les cinq rois révoltés : [[Beraʿ]], [[Birshaʿ]], [[Shinʾaḇ]], [[Shemʾeḇer]], et le roi de [[Belaʿ]].
+Les cinq rois révoltés : [[Beraʿ]], [[Birshaʿ]], [[Shinʾav]], [[Shemʾever]], et le roi de [[Belaʿ]].
 
 Ce qu'elle deviendra : [[Tsoʿar]], le refuge de [[Lot]].
 

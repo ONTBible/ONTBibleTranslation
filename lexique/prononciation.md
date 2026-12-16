@@ -57,11 +57,18 @@ Deux exemples où l'on entend la différence dans un seul mot :
 *b*, *d*, *g* (toujours dur, comme « gare »), *l*, *m*, *n*, *p*, *t*, *v*, *z*
 se disent comme en français.
 
-Trois précisions qui évitent des fautes :
+Cinq précisions qui évitent des fautes :
 
 - *s* est toujours ==sourd== — jamais le *z* de « rose » ;
 - *sh* est le ==« ch » de « chat »==. C'est lui qui porte ce son, jamais *ch* ;
-- *ts* se dit ==d'un seul geste==, comme dans « tsar ».
+- *ts* se dit ==d'un seul geste==, comme dans « tsar » ;
+- *b* et *v* sont ==la même lettre==, le ב. Avec son point intérieur, elle
+  ferme les lèvres : *b*. Sans lui, la lèvre du bas touche les dents : *v*,
+  comme dans « vase ». C'est ainsi que la lisait la tradition dont viennent les
+  points du texte hébreu, et que l'hébreu se lit encore aujourd'hui ;
+- un *v* est ==toujours un bet==. Le vav s'écrit *w*, et se dit comme dans
+  « oui » : *Dawid*, *Ḥawwah*. L'hébreu écrit à côté de chaque mot dit
+  laquelle des deux lettres est là.
 
 ## Les voyelles
 
@@ -75,7 +82,7 @@ plus tard. Elles se lisent simplement.
 - *ou* — comme « loup »
 
 ==Aucune voyelle n'est nasale.== Jamais le « on » de « bon » ni le « an » de
-« banc ». Un *o* suivi d'un *n* se dit ==o-n==, détaché : **kaḇod** se dit
+« banc ». Un *o* suivi d'un *n* se dit ==o-n==, détaché : **kavod** se dit
 *ka-VOD*, jamais « ka-von ».
 
 ## Le shva et le patach furtif
@@ -99,7 +106,7 @@ Il tombe ==presque toujours sur la dernière syllabe==. C'est le contraire du
 réflexe français, qui l'attire vers l'avant du mot.
 
 - Ḥanokh se dit *cha-NOKH*, et non *CHA-nokh*
-- ʾAḇraham se dit *av-ra-HAM*, et non *a-VRA-ham*
+- ʾAvraham se dit *av-ra-HAM*, et non *a-VRA-ham*
 - ʾElohim se dit *e-lo-HIM*, et non *é-LO-him*
 
 Quelques mots portent l'accent sur l'avant-dernière — **ḥesed** se dit

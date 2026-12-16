@@ -37,11 +37,11 @@ puits de bitume, et les vaincus y tombent.
 
 Neuf rois. Dans une vallée. ==Comptez ce que cela suppose.== Chacun tient une
 cité et ses champs — quelques milliers d'âmes, un mur, une porte, des greniers.
-Le vainqueur emporte les biens et les gens, et [[ʾAḇram]] reprend le tout avec
+Le vainqueur emporte les biens et les gens, et [[ʾAvram]] reprend le tout avec
 ==trois cent dix-huit hommes de sa maison==.
 
 Trois cent dix-huit hommes défont une coalition de quatre rois. Ce n'est pas que
-[[ʾAḇram]] soit prodigieux : c'est que ==le mot *melekh* ne dit pas ce que
+[[ʾAvram]] soit prodigieux : c'est que ==le mot *melekh* ne dit pas ce que
 « roi » vous a fait imaginer==.
 
 ## Sa charge est le tsedeq
@@ -57,13 +57,13 @@ donne.
 
 Et cet homme-là fait une seconde chose qu'aucun roi d'Israël ne refera : il est
 *melekh* ==et== **kohen** dans la même personne. Il apporte le pain et le vin, il
-dote [[ʾAḇram]] au nom d'**ʾEl ʿElyon**, et il disparaît. Le corpus ne dit pas
+dote [[ʾAvram]] au nom d'**ʾEl ʿElyon**, et il disparaît. Le corpus ne dit pas
 que c'est extraordinaire ; il le montre et passe.
 
 ## Un royaume se dit comme une liste de villes
 
 L'autre mot de la racine est *mamlakhah*, le domaine tenu. Sa première paraît
-avec [[Nimrod]], et le texte l'énonce ==en nommant des villes== : [[Baḇel]],
+avec [[Nimrod]], et le texte l'énonce ==en nommant des villes== : [[Bavel]],
 [[ʾErekh]], [[ʾAkkad]], puis [[Ninweh]] et [[Kelaḥ]].
 
 Retenez la forme de la phrase. ==Il n'y a pas de mot pour « empire » dans ce
@@ -75,7 +75,7 @@ et de portes==.
 
 Le dernier emploi est le plus étrange, et il vaut d'être vu.
 
-**YHWH** dit à [[ʾAḇraham]] que des *melakhim* sortiront de lui, puis redit la
+**YHWH** dit à [[ʾAvraham]] que des *melakhim* sortiront de lui, puis redit la
 même chose de [[Sarah]] dans les mêmes mots. Au moment où la phrase est
 prononcée, cet homme ==ne possède pas un pouce de la terre où il campe== et n'a
 aucun fils d'elle.
@@ -87,7 +87,7 @@ ce qui est très exactement le mode de la parole qui accomplit en s'énonçant.
 
 *Bereshit* 10 pour la *mamlakhah* de [[Nimrod]], *Bereshit* 14 pour les neuf
 rois et pour [[Malki-tsedeq]], *Bereshit* 17 pour les *melakhim* promis à
-[[ʾAḇraham]] et à [[Sarah]].
+[[ʾAvraham]] et à [[Sarah]].
 
 Le corpus n'a pas encore de roi d'Israël, et c'est là que ce mot deviendra
 brûlant — le jour où un peuple demandera un *melekh* pour être comme les

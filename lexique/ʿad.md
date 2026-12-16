@@ -58,7 +58,7 @@ voit pas le bout==, et il faut lire ce composé sur sa fiche, non ici.
 
 ## Et un usage qu'on reconnaîtra
 
-**YHWH** dit à l'**ʾAdam** qu'il mangera son pain *ʿad-shuḇekha
+**YHWH** dit à l'**ʾAdam** qu'il mangera son pain *ʿad-shuvekha
 el-ha-ʾadamah* — ==jusqu'à ton retour vers le sol concret==. La préposition n'y
 fait rien d'extraordinaire : elle pose un terme, et ce terme est la mort.
 
@@ -67,7 +67,7 @@ pas besoin d'être remarquable pour être là.==
 
 ## Ce sur quoi cette fiche repose
 
-*Bereshit* 3 pour *ʿad-shuḇekha*, *Bereshit* 8 et 9 pour les composés en
+*Bereshit* 3 pour *ʿad-shuvekha*, *Bereshit* 8 et 9 pour les composés en
 **ʿolam**, *Bereshit* 19 pour le mérisme, et le témoin hébreu pour le relevé des
 trois lemmes.
 
@@ -78,7 +78,7 @@ sens tout autre. *sham*, autre petit mot qu'un homonyme guette.
 
 ## Formes
 
-ʿad · ʿad · ʿadei · ʿad ha-yom · ʿad-shuḇekha · mi-naʿar we-ʿad-zaqen
+ʿad · ʿad · ʿadei · ʿad ha-yom · ʿad-shuvekha · mi-naʿar we-ʿad-zaqen
 
 ## Source
 

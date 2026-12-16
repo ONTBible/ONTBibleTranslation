@@ -8,7 +8,7 @@ Le verbe le plus fréquent du corpus, et celui dont la traduction décide de tou
 
 Ce n'est pas ce que le texte montre. Il n'y a pas deux moments. La parole ==est== l'événement — elle ne le précède pas et ne le décrit pas : elle l'accomplit en s'énonçant. C'est pourquoi l'ONT ne traduit jamais *wayomer* par « dit », mais par ==formula== : un mot qui garde l'idée d'une parole ==qui pose== ce qu'elle nomme.
 
-Ce que le **daḇar** disait déjà autrement : dans cette langue, la parole et la chose portent le même nom, et la coupure entre les deux, qui nous paraît évidente, n'existe pas.
+Ce que le **davar** disait déjà autrement : dans cette langue, la parole et la chose portent le même nom, et la coupure entre les deux, qui nous paraît évidente, n'existe pas.
 
 Le corpus distingue soigneusement ce verbe d'un autre, **dibber**, et l'ONT maintient l'écart en français. ==ʾAmar== est la parole ==qui institue== — cosmique, performative, sans destinataire nécessaire. **Dibber** est la parole ==adressée== : quelqu'un parle à quelqu'un. L'ONT rend le premier par *formuler* et le second par *parler*, pour qu'un lecteur français puisse voir la différence que l'hébreu fait.
 

@@ -23,7 +23,7 @@ Un homme veut dire qu'une chose est la meilleure. Il n'a pas de quoi.
 L'hébreu ne possède ==aucune machine à superlatif== — rien qui corresponde à
 notre *-issime*, à notre « le plus », à notre « très » gradué. Quand il veut
 l'extrême, il lui faut le fabriquer autrement : il ==répète le mot==, ou il
-==redouble la chose par une autre==. « Le serviteur des serviteurs » (*ʿeḇed ʿaḇadim*), *qodesh qodashim* —
+==redouble la chose par une autre==. « Le serviteur des serviteurs » (*ʿeved ʿavadim*), *qodesh qodashim* —
 c'est ainsi qu'on monte d'un cran, en revenant deux fois sur le même terme.
 
 *Meʾod* (*meʾod* / מְאֹד) est l'autre outil. On le pose après une chose, et la
@@ -47,17 +47,17 @@ il dit que cette chose est là ==en toute la quantité dont elle est capable==.
 La distinction cesse d'être une subtilité au dernier verset de *Bereshit* 1.
 
 Six fois **ʾElohim** a examiné une pièce de son ouvrage et constaté qu'elle était
-**toḇ**. La septième fois, il regarde ==l'ensemble== — et le mot change :
-**toḇ meʾod** (*toḇ meʾod* / טוֹב מְאֹד).
+**tov**. La septième fois, il regarde ==l'ensemble== — et le mot change :
+**tov meʾod** (*tov meʾod* / טוֹב מְאֹד).
 
 Traduit « très bon », ce serait ==un degré de plus sur la même échelle== : bon,
 puis très bon, comme on dirait bon puis excellent. Ce n'est pas ce qui se passe.
 Ce qui est loué n'est ==aucune des pièces== — chacune avait déjà reçu son
-**toḇ** —, c'est ==leur ajustement mutuel==. *Meʾod* ne renchérit pas sur les six
+**tov** —, c'est ==leur ajustement mutuel==. *Meʾod* ne renchérit pas sur les six
 constats : il en nomme ==la somme==, et c'est pourquoi il ne paraît qu'une fois.
 
-C'est aussi pourquoi le §2.5 tient **toḇ meʾod** pour intraduisible d'un seul
-tenant. Le couple ne se démonte pas : *meʾod* n'y modifie pas **toḇ**, il dit que
+C'est aussi pourquoi le §2.5 tient **tov meʾod** pour intraduisible d'un seul
+tenant. Le couple ne se démonte pas : *meʾod* n'y modifie pas **tov**, il dit que
 l'ordre entier a atteint sa mesure.
 
 ## Redoublé, dans les deux directions
@@ -69,22 +69,22 @@ La forme paraît deux fois dans le corpus, et ==elle sert deux fois à l'opposé
 
 Les eaux du **mabbul** dominent *meʾod meʾod* sur la Terre, et les hautes
 montagnes disparaissent. Puis, des chapitres plus loin, **ʾEl Shaddai** annonce à
-[[ʾAḇram]] qu'il le multipliera *meʾod meʾod*.
+[[ʾAvram]] qu'il le multipliera *meʾod meʾod*.
 
 Le même redoublement porte ==l'effacement total== et ==la fécondité totale==.
 C'est exactement ce qu'on attend d'un mot qui ne dit pas la valeur mais la
 ==quantité== : il mesure l'ampleur du geste, ==il ne juge pas son sens==. Le
-premier emploi défait ce que **toḇ meʾod** avait loué ; le second rebâtit une
+premier emploi défait ce que **tov meʾod** avait loué ; le second rebâtit une
 multitude. *Meʾod* ne prend parti ni pour l'un ni pour l'autre — il dit seulement
 qu'on est allé ==jusqu'au bout==.
 
 ## Le mot pèse, au sens propre
 
-Il travaille souvent avec *kaḇed*, ==lourd==, et le couple est instructif.
+Il travaille souvent avec *kaved*, ==lourd==, et le couple est instructif.
 
-[[ʾAḇram]] remonte de [[Mitsrayim]] *kaḇed meʾod*
-(*kaḇed meʾod* / כָּבֵד מְאֹד) — lourd de bétail, d'argent et d'or. *Kaḇed*
-est l'adjectif dont **kaḇod** est le nom : sa richesse n'est pas un détail d'inventaire, c'est ==du
+[[ʾAvram]] remonte de [[Mitsrayim]] *kaved meʾod*
+(*kaved meʾod* / כָּבֵד מְאֹד) — lourd de bétail, d'argent et d'or. *Kaved*
+est l'adjectif dont **kavod** est le nom : sa richesse n'est pas un détail d'inventaire, c'est ==du
 poids acquis dans l'ordre==, et *meʾod* dit que ce poids est ==à son plein==.
 
 Le même appariement revient pour le cri qui monte de [[Sedom]] : il est lourd,

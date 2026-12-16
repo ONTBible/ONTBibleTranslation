@@ -32,7 +32,7 @@ Une seule forme de ce verbe paraît ==sept cent quatre-vingt-deux fois== dans le
 
 Ce n'est pas un mot de contenu, c'est ==un mot d'articulation==. Il ouvre une scène, il marque qu'on passe d'un état de choses à un autre, il pose le pied du récit sur la marche suivante. Quand un narrateur veut dire *voici ce qui arriva alors*, il écrit ce mot-là.
 
-Deux emplois de *Bereshit* 1 valent d'être tenus ensemble. Le premier est la formule d'accomplissement, *wa-yehi-khen* (§2.4) : ce qui a été formulé ==advient et demeure==. Le second est le rythme des jours — *wa-yehi ʿereḇ wa-yehi ḇoqer*. Dans les deux cas, le même verbe dit que ==quelque chose a basculé==, jamais que quelque chose existait déjà.
+Deux emplois de *Bereshit* 1 valent d'être tenus ensemble. Le premier est la formule d'accomplissement, *wa-yehi-khen* (§2.4) : ce qui a été formulé ==advient et demeure==. Le second est le rythme des jours — *wa-yehi ʿerev wa-yehi voqer*. Dans les deux cas, le même verbe dit que ==quelque chose a basculé==, jamais que quelque chose existait déjà.
 
 Et la formule la plus courte du corpus est de la même famille : *yehi ʾor*. On la traduit « que la lumière soit », et le français y met une existence. L'hébreu y met ==un avènement== : qu'elle advienne.
 
@@ -48,7 +48,7 @@ Les 135 emplois de *Genèse* 1-19, relevés sur le témoin. Les formes et les co
 
 ## Formes
 
-wa-yehi · wa-yehi-khen · wa-yehi ʾor · yehi · we-ha-ʾaretz haytah · bi-heyotam ba-sadeh · ger yihyeh · hayo yihyeh · we-hyeh berakhah · wa-yehi boneh · we-hayah kha-tsaddiq ka-rashaʿ · wa-yehi ha-shemesh baʾah wa-ʿalatah · ʾaḥarei ḇeloti hayetah-li ʿednah · heḥel li-hyot gibbor
+wa-yehi · wa-yehi-khen · wa-yehi ʾor · yehi · we-ha-ʾaretz haytah · bi-heyotam ba-sadeh · ger yihyeh · hayo yihyeh · we-hyeh berakhah · wa-yehi boneh · we-hayah kha-tsaddiq ka-rashaʿ · wa-yehi ha-shemesh baʾah wa-ʿalatah · ʾaḥarei veloti hayetah-li ʿednah · heḥel li-hyot gibbor
 
 ## Source
 

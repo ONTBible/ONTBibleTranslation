@@ -9,16 +9,16 @@ Titre & **shem** — *Ḥanokh* (חֲנוֹךְ) : de *ḥanakh* (חָנַךְ),
 *Régime d'auteur* — Restitution (récit sous le **shem** de [[Ḥanokh-qui-marche-avec-ʾElohim]] — *voir plus bas*).
 *Thème* — Que vit celui que **ʾElohim** prit, et qui ne mourut pas ?
 *Date d'émergence* — les jours d'avant le **mabbul**, à la septième génération depuis l'**ʾAdam** : ce que *Bereshit* 5 contracte en six versets.
-*Date de transmission* — courante au Second Temple, et pas marginalement : Qumrân en garde plusieurs copies, *Yovelim* la connaît, l'*Igeret Yehudah* la cite comme **daḇar**.
+*Date de transmission* — courante au Second Temple, et pas marginalement : Qumrân en garde plusieurs copies, *Yovelim* la connaît, l'*Igeret Yehudah* la cite comme **davar**.
 *Date de consignation* — araméen, IIIᵉ–Iᵉʳ siècle avant l'ère, par couches — le *Livre des Veilleurs* étant la plus ancienne.
 
 ---
 
 ## Contexte historique
 
-*Ce livre est le deuxième des Nistarot dans l'ONT* — n° 38 du corpus, mode de la ==traversée architecturale==. Il précède le *Ḥazon Avraham* parce que l'ordre des Nistarot suit la ==chronologie du visionnaire== et non celle du scribe : [[Ḥanokh-qui-marche-avec-ʾElohim]] est de la septième génération, [[ʾAḇraham]] des jours patriarcaux.
+*Ce livre est le deuxième des Nistarot dans l'ONT* — n° 38 du corpus, mode de la ==traversée architecturale==. Il précède le *Ḥazon Avraham* parce que l'ordre des Nistarot suit la ==chronologie du visionnaire== et non celle du scribe : [[Ḥanokh-qui-marche-avec-ʾElohim]] est de la septième génération, [[ʾAvraham]] des jours patriarcaux.
 
-*Il nous arrive par deux traductions.* Composé en ==araméen==, traduit en grec, puis du grec en ==guèze== entre le IVᵉ et le VIᵉ siècle. Seul le guèze survit entier, et les manuscrits que nous tenons datent du XVᵉ au XVIIIᵉ siècle. La chaîne est donc à trois maillons et dix-huit siècles séparent le **daḇar** araméen de nos copies.
+*Il nous arrive par deux traductions.* Composé en ==araméen==, traduit en grec, puis du grec en ==guèze== entre le IVᵉ et le VIᵉ siècle. Seul le guèze survit entier, et les manuscrits que nous tenons datent du XVᵉ au XVIIIᵉ siècle. La chaîne est donc à trois maillons et dix-huit siècles séparent le **davar** araméen de nos copies.
 
 *Et l'araméen est revenu.* En 1947, les grottes 1 et 4 de Qumrân ont rendu des fragments — publiés en 1976. Ils ne couvrent pas tout, loin de là, mais partout où ils parlent, ==c'est eux qui priment==. Ce n'est pas une préférence d'érudit : c'est le critère d'inclusion du projet. Le guèze est la traduction d'une traduction, et l'ONT n'entre dans un texte que par la langue où il pense.
 
@@ -60,7 +60,7 @@ L'ONT ne traduit pas : ==**ʿirin** est intraduisible==, et il l'est déjà dans
 
 *Et ils sont directs, ce qui n'est pas fréquent.* L'*Igeret Yehudah* (n° 69) parle des **malʾakhim** « *qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure* » — c'est ==mot pour mot la sortie de garde des **ʿirin**==. Quelques versets plus loin, elle ==cite nommément Ḥanokh== et sa prophétie.
 
-Il faut lire ce que ça produit dans le bon sens, et le vault le formule ainsi : la *Berit Hadashah* ==ne projette rien — elle corrobore==. Une lettre du corpus cite comme **daḇar** prophétique un texte de ce courant, et son auteur suppose que ses lecteurs le connaissent.
+Il faut lire ce que ça produit dans le bon sens, et le vault le formule ainsi : la *Berit Hadashah* ==ne projette rien — elle corrobore==. Une lettre du corpus cite comme **davar** prophétique un texte de ce courant, et son auteur suppose que ses lecteurs le connaissent.
 
 ## Comment lire ce livre
 

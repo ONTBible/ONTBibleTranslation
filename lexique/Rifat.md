@@ -16,7 +16,7 @@ Rien de plus qu'une place, et elle suffit à dire quelque chose.
 
 Fils de [[Gomer]], il appartient à ==l'expansion septentrionale de [[Yafet]]== — la branche qui va vers les steppes et les côtes froides, là où le monde connu se disperse.
 
-Aucun *naḇiʾ* ne le reprend. Il est ==un maillon de la carte==, et la règle de l'ONT est de ne pas lui fabriquer une destinée que le corpus ne lui donne pas.
+Aucun *naviʾ* ne le reprend. Il est ==un maillon de la carte==, et la règle de l'ONT est de ne pas lui fabriquer une destinée que le corpus ne lui donne pas.
 
 ## Voir aussi
 

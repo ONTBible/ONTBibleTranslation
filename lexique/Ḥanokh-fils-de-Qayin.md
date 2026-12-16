@@ -46,4 +46,4 @@ Le même **shem**, porté par un autre : [[Ḥanokh-qui-marche-avec-ʾElohim]] �
 
 Son père et sa maison : [[Qayin]], [[Nod]], [[ʿIrad]].
 
-Ce que sa lignée donnera : [[Yaḇal]], [[Youḇal]], [[Tuḇal-Qayin]], [[Lamekh-fils-de-Metoushael]].
+Ce que sa lignée donnera : [[Yaval]], [[Youval]], [[Tuval-Qayin]], [[Lamekh-fils-de-Metoushael]].

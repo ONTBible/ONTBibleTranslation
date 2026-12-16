@@ -21,7 +21,7 @@ Tout ce que *ben* fait, *bat* (*bat* / בַּת) le fait au féminin, et par la
 même mécanique : ==il dit de quel ensemble on relève==, et la filiation n'est
 que le cas le plus fréquent.
 
-Le corpus le montre dans la scène la plus serrée qui soit. [[ʾAḇraham]] vient
+Le corpus le montre dans la scène la plus serrée qui soit. [[ʾAvraham]] vient
 d'apprendre qu'il aura un fils. Il rit en dedans, et il pose deux nombres :
 
     ben-meʾah shanah      fils de cent ans
@@ -30,7 +30,7 @@ d'apprendre qu'il aura un fils. Il rit en dedans, et il pose deux nombres :
 ==Personne n'est ici le fils ni la fille de qui que ce soit.== Les deux mots
 disent un âge. L'hébreu compte les années en filiation : on est ==le fils, ou la
 fille, d'un nombre d'ans==, comme on est le fils d'une maison ou d'un peuple.
-Et le rire d'[[ʾAḇraham]] ne porte pas sur autre chose que sur ces deux
+Et le rire d'[[ʾAvraham]] ne porte pas sur autre chose que sur ces deux
 nombres-là.
 
 ## Ce que le pluriel fait paraître
@@ -39,7 +39,7 @@ Une seule fois avant les eaux, le corpus met des *benot* au centre d'une scène,
 et la scène est celle qui précède la ruine.
 
 Les fils d'**ʾElohim** ==virent== que les filles de l'**ʾAdam**
-étaient **toḇ**. Le mot qui les nomme, *benot ha-ʾadam*, ne dit rien d'elles
+étaient **tov**. Le mot qui les nomme, *benot ha-ʾadam*, ne dit rien d'elles
 sinon ==de quel côté de la frontière elles se tiennent== : elles sont du côté du
 sol, et ceux qui regardent sont de l'autre côté. C'est le mot d'appartenance,
 employé pour marquer ==un domaine==, à l'instant précis où le domaine va être
@@ -84,7 +84,7 @@ tout un livre qui porte le nom d'une belle-fille — sont pour la plupart encore
 
 ## Voir aussi
 
-*ben*, dont elle est le pendant exact. *ʾaḇ*, l'autre bout du lien. *shanah*,
+*ben*, dont elle est le pendant exact. *ʾav*, l'autre bout du lien. *shanah*,
 l'année dont on est dit la fille. *yeled*, qui ne dit pas de qui on est.
 
 ## Formes

@@ -22,7 +22,7 @@ La géopolitique réelle d'un pays à deux terres est donc ==inscrite dans la g�
 
 ## Voir aussi
 
-Sa maison : [[Mitsrayim]] son père, [[Ḥam]] son grand-père ; ses frères [[Loudim]], [[ʿAnamim]], [[Lehaḇim]], [[Patrusim]], [[Kasluḥim]].
+Sa maison : [[Mitsrayim]] son père, [[Ḥam]] son grand-père ; ses frères [[Loudim]], [[ʿAnamim]], [[Lehavim]], [[Patrusim]], [[Kasluḥim]].
 
 Son pendant du midi : [[Patrusim]], la Haute Mitsrayim.
 

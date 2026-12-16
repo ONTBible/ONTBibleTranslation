@@ -30,13 +30,13 @@ Et voilà ce qu'il faut en retenir : ==aucun autre mot du corpus ne change de vo
 
 ## Pourquoi ce n'est pas un second Nom
 
-Les lexiques donnent `3069` à cette forme, quand le Nom porte `3068`. Deux numéros, et il serait tentant d'en conclure deux mots : c'est ce que l'ONT fait ailleurs, pour **deḇeq** contre **daḇaq**, ou pour les deux **Moreh**.
+Les lexiques donnent `3069` à cette forme, quand le Nom porte `3068`. Deux numéros, et il serait tentant d'en conclure deux mots : c'est ce que l'ONT fait ailleurs, pour **deveq** contre **davaq**, ou pour les deux **Moreh**.
 
 Ici, non. ==Les consonnes sont les mêmes, quatre sur quatre.== Ce qui diffère est un appareil ajouté mille ans après la rédaction, et qui ne prétend pas noter le Nom — il note ==ce qu'il faut dire à sa place==.
 
 Le §2.5 ter le pose déjà : le numéro dit quel mot c'est, il ne dit pas ce qu'il veut dire. Il ne dit pas non plus qu'il y en a deux.
 
-## Là où [[ʾAḇram]] l'emploie
+## Là où [[ʾAvram]] l'emploie
 
 *Bereshit* 15, deux fois — au v.2 et au v.8, la même adresse à l'ouverture et au milieu.
 

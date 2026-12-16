@@ -20,7 +20,7 @@ Et le **shem** touche à celui de [[Qayin]] par les mêmes consonnes. Le corpus 
 
 ## Ce que le texte en fait
 
-Ils ouvrent la liste des dix peuples que **YHWH** énumère à [[ʾAḇram]] après la **Berith** coupée entre les morceaux — la seule fois où le corpus les nomme jusqu'ici.
+Ils ouvrent la liste des dix peuples que **YHWH** énumère à [[ʾAvram]] après la **Berith** coupée entre les morceaux — la seule fois où le corpus les nomme jusqu'ici.
 
 La place n'est pas indifférente. Cette liste dit l'étendue de ce qui est promis, et elle commence par ==le peuple le moins territorial de tous==. Un forgeron nomade ne tient pas un pays ; il traverse ceux des autres. Le premier nom de la promesse est celui de gens qui n'ont pas de terre à céder.
 
@@ -36,9 +36,9 @@ Tout leur poids est devant. *Shemot* fera d'un Qeni le beau-père de Mosheh — 
 
 Leur pays : [[Kenaʿan]] et [[Mitsrayim]] entre lesquels ils circulent, et [[Qadesh]] dans la même région sèche.
 
-Les neuf autres de la liste : [[Qadmoni]], [[Ḥitti]], [[Perizzi]], **refaʾim**, [[ʾEmori]], [[Kenaʿani]], [[Girgashi]], [[Yeḇousi]] — et le Qenizzi, que le corpus nomme sans le gloser.
+Les neuf autres de la liste : [[Qadmoni]], [[Ḥitti]], [[Perizzi]], **refaʾim**, [[ʾEmori]], [[Kenaʿani]], [[Girgashi]], [[Yevousi]] — et le Qenizzi, que le corpus nomme sans le gloser.
 
-Le son que le **shem** partage : [[Qayin]], dont le corpus tire le nom d'un autre verbe, et dont la lignée donne au monde le bronze et le fer par [[Tuḇal-Qayin]].
+Le son que le **shem** partage : [[Qayin]], dont le corpus tire le nom d'un autre verbe, et dont la lignée donne au monde le bronze et le fer par [[Tuval-Qayin]].
 
 ## Source
 
