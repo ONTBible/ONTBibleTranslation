@@ -1,6 +1,6 @@
 # 12. FONDATIONS DE RÉFÉRENCE
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 12. FONDATIONS DE RÉFÉRENCE », partie 1. Empreinte de la section : `351b53a93a48ff92`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 12. FONDATIONS DE RÉFÉRENCE », partie 1. Empreinte de la section : `a9910f7f61b61201`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Les Fondations verrouillées sont la référence stylistique et terminologique absolue de l'ONT. Consulter ces fichiers pour vérifier la cohérence de toute nouvelle traduction.
 
@@ -38,4 +38,8 @@ mot au manifeste est `stats/unusedEntries: ḥuqqah`. ==Leur chemin d'émission
 reste à écrire==, et c'est ce que la décision du 9 septembre demande à
 `ONTBibleApp`.
 
-**Chapitres actuellement en `brouillons/`** (non encore verrouillés — pour ceux-ci, lire `brouillons/…` et non `locked/…`, malgré les chemins de la liste ci-dessous) : *Bereshit* 1, 2, 7, 13, 14 (en révision ; *Bereshit* 2 et 7 attendent le traitement §7 de la *Neshamah*) et *Bereshit* 19 (à valider).
+**Les ḥuqqot ont leur propre arbre depuis le 16 décembre 2026**, décision de
+l'auteur : *« je veux que le dossier chuqqot bientôt huqqot soit au même niveau
+que corpus, et que donc il y ait dedans in-writing, brouillons et locked. Comme
+pour le corpus, ce qui est en in-writing est accessible à ceux qui ont
+l'entitlement atelier. Et pour l'instant toutes les huqqot sont en atelier. »*
