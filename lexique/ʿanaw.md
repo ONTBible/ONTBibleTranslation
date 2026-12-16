@@ -6,7 +6,7 @@
 
 Le *ʿ* est un ==ayin== : le fond de la gorge se resserre et ==les cordes vibrent==. ==La faute du lecteur francophone est de ne rien prononcer==, et de lire « anav ».
 
-Le *w* final est un ==vav== consonne, et il s'entend nettement : les lèvres s'arrondissent, comme pour le *w* de *week-end* — ==jamais un *v*==, qui serait un bet. Au pluriel, *ʿa-na-VIM*, accent encore sur la dernière.
+Le *w* final est un ==vav== consonne, et il s'entend nettement : les lèvres s'arrondissent, comme pour le *w* de *week-end* — ==jamais un *v*==, qui serait un bet. Au pluriel, *ʿa-na-WIM*, accent encore sur la dernière.
 
 Une tente au milieu d'un camp, dans un désert. Deux personnes y parlent d'un troisième, et elles parlent assez haut pour qu'on les entende : « *est-ce seulement par lui que **YHWH** a parlé ? N'a-t-il pas parlé par nous aussi ?* » Ce sont son frère et sa sœur. L'homme visé est là. Il ne répond rien.
 

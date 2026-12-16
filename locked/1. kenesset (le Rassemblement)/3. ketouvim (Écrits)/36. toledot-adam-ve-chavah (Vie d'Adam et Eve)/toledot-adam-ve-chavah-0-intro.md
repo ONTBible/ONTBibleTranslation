@@ -55,7 +55,7 @@ Sa réponse n'est pas l'annihilation, mais l'*exil* : l'humanité survit — mai
 
 ## Vue d'ensemble
 
-Le livre suit l'arc de la fin d'**ʾAdam**. **ʾAdam**, au terme de sa mesure, tombe malade — la première mort — et rassemble ses enfants, qui ne connaissent pas encore la douleur. [[Ḥawwah]] et [[Shet]] vont supplier à la porte d'ʿEden l'onction de l'arbre de la Vie ; une bête se dresse contre [[Shet]] en chemin, et l'envoyé céleste refuse : le temps fixé n'est pas venu. De retour, *==Ḥawwah== témoigne* : elle dit comment le serpent les a fait dévier, et comment ils furent dénudés de la **kaḇod**. Puis **ʾAdam** meurt — il rend la **Neshamah**, retourne à la poussière, descend au **Sheʾol** ; les luminaires s'obscurcissent ; ses fils l'ensevelissent dans l'enceinte d'ʿEden. [[Ḥawwah]] meurt à son tour, et repose auprès de lui ; la mémoire de la gloire perdue demeure parmi leurs fils.
+Le livre suit l'arc de la fin d'**ʾAdam**. **ʾAdam**, au terme de sa mesure, tombe malade — la première mort — et rassemble ses enfants, qui ne connaissent pas encore la douleur. [[Ḥawwah]] et [[Shet]] vont supplier à la porte d'ʿEden l'onction de l'arbre de la Vie ; une bête se dresse contre [[Shet]] en chemin, et l'envoyé céleste refuse : le temps fixé n'est pas venu. De retour, *==Ḥawwah== témoigne* : elle dit comment le serpent les a fait dévier, et comment ils furent dénudés de la **kaḇod**. Puis **ʾAdam** meurt — il rend la **neshamah**, retourne à la poussière, descend au **Sheʾol** ; les luminaires s'obscurcissent ; ses fils l'ensevelissent dans l'enceinte d'ʿEden. [[Ḥawwah]] meurt à son tour, et repose auprès de lui ; la mémoire de la gloire perdue demeure parmi leurs fils.
 
 ## Caractéristiques particulières
 
@@ -92,4 +92,4 @@ Mais toute résonance n'entre pas au corps. Yohanan reconnaît *après coup* que
 - **merkaḇah** (*merkaḇah* / מֶרְכָּבָה) — *intraduisible* : le trône-char de **YHWH** **ʾElohim** vu en vision (Yehezqel, Ez 1) — déjà nommé au CLAUDE.md ; premier emploi en corps de texte ici.
 - [[Mikhaʾel]] — *premier envoyé céleste nommé de l'ONT* : nom propre (sans gras), fonctionnellement un **malʾakh** (non « ange »).
 - *Noms propres* (**ʾAdam**, [[Ḥawwah]], [[Shet]], [[Heḇel]], [[Qayin]]) — sans gras, niveau 3 + glose à la première occurrence.
-- *Fondations parallèles* : *Bereshit* 2 (Eden-Temple, *Neshamah*, *ʾish* / *ʾishshah*) et *Bereshit* 3 (le *naḥash*, *toḇ wa-raʿ*, la nudité, les **keruḇim**, l'arbre de la Vie).
+- *Fondations parallèles* : *Bereshit* 2 (Eden-Temple, *neshamah*, *ʾish* / *ʾishshah*) et *Bereshit* 3 (le *naḥash*, *toḇ wa-raʿ*, la nudité, les **keruḇim**, l'arbre de la Vie).

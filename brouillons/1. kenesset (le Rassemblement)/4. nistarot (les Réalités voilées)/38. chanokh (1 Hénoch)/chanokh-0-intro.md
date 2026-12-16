@@ -52,7 +52,7 @@ L'ONT ne traduit pas : ==**ʿirin** est intraduisible==, et il l'est déjà dans
 
 - le *Sefar Gibbaraya* (n° 37) ==présuppose son récit== : les **ʿirin**, [[Shemiḥazah]], [[ʿAzaʾzel]], les **gibbarayaʾ** nés du franchissement des domaines, et [[Ḥanokh-qui-marche-avec-ʾElohim]] scribe et médiateur à qui l'on vient demander un verdict ;
 - le *Ḥazon Avraham* (n° 39) partage son mode et son vocabulaire — la montée, les étendues, le tableau de l'histoire vue depuis le haut ;
-- *Genèse* 6:1-4 (verrouillé) est ce qu'il déploie : quatre versets sur les fils des **ʾelohim**, les **nefilim** et les **gibborim**, que la Torah pose sans expliquer.
+- *Genèse* 6:1-4 (verrouillé) est ce qu'il déploie : quatre versets sur les fils d'**ʾElohim**, les **nefilim** et les **gibborim**, que la Torah pose sans expliquer.
 
 *Le geste est celui de la Kenesset* : l'amplification relève ce que le texte a contracté. Elle n'ajoute pas — elle rend audible.
 
@@ -104,7 +104,7 @@ Deux réserves posées d'emblée, parce qu'elles engagent la méthode :
 ## Repères
 
 - *Genèse* 5:21-24 (verrouillé) — les six versets que ce livre relève.
-- *Genèse* 6:1-4 (verrouillé) — les **nefilim**, les **gibborim**, les fils des **ʾelohim**.
+- *Genèse* 6:1-4 (verrouillé) — les **nefilim**, les **gibborim**, les fils d'**ʾElohim**.
 - *Sefar Gibbaraya* (n° 37) — le seul livre du corpus qui présuppose celui-ci.
 - *Yovelim* (n° 06) — témoin juif indépendant qui connaît la même matière.
 - *Igeret Yehudah* (n° 69) — cite Ḥanokh nommément.

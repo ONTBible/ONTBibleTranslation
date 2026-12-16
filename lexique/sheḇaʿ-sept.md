@@ -11,9 +11,7 @@ Le premier *e* est un ==shva==, très bref, presque avalé : *sh'va* plutôt que
 Le ==ayin== final porte son demi-anneau `ʿ` (§2.9) et ==il se prononce== : c'est le même resserrement du fond de la gorge que le het, ==mais avec la voix== — les cordes vibrent. Un son plein, un peu étranglé, qui ferme la syllabe.
 
 La faute probable est de s'arrêter au *a* et de ne rien faire du ayin. Le mot finit alors en « chva », et la lettre disparaît.
-Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
-
-Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
+Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et c'est ==notre *v*==, celui de « vase ». Si l'ONT ne l'écrit pas simplement *v*, c'est pour que la lettre se voie : un bet, et non un vav, qui s'écrit *w*.
 
 ## Un nom voisin, à ne pas confondre
 

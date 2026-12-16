@@ -10,9 +10,7 @@ Le `ḇ` final est un ==bet sans point==, qui se prononce `v` et non `b`.
 ==La faute probable n'est pas une consonne, c'est l'accent.== Le réflexe français
 tire vers l'avant du mot et donne *YA-shav*. Il faut faire l'inverse et appuyer
 sur la fin : *ya-SHAV*.
-Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
-
-Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
+Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et c'est ==notre *v*==, celui de « vase ». Si l'ONT ne l'écrit pas simplement *v*, c'est pour que la lettre se voie : un bet, et non un vav, qui s'écrit *w*.
 
 ## Ce que le mot dit
 

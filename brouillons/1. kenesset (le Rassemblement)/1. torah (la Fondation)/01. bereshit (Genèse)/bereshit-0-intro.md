@@ -92,7 +92,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿEsav e
 
 *La rupture est une affaire de fonction.* *Bereshit* 3 raconte une ==rupture de fonction== : ce qui est atteint continue d'exister, mais ne remplit plus son office — le serpent rampe encore, l'**ʾadamah** produit encore, à travers l'épine. Le mot qu'on rend d'ordinaire par « péché » n'y paraît pas une seule fois. Il attend la **parashah** suivante, à la porte de [[Qayin]], où la **ḥattaʾt** est tapie comme une bête. **ḥataʾ**, c'est ==manquer la cible==.
 
-*Le **mabbul** défait ce que le commencement avait séparé.* Les eaux d'en haut et d'en bas se rejoignent ; le monde ne disparaît pas, il ==retourne à l'indistinct==. Puis une **Ruaḥ** repasse sur l'**ʾeretz**, comme elle planait sur les eaux au commencement, et tout est séparé de nouveau. La **Berith** qui suit est unilatérale : **ʾElohim** seul s'engage, et Noaḥ n'a rien à promettre.
+*Le **mabbul** défait ce que le commencement avait séparé.* Les eaux d'en haut et d'en bas se rejoignent ; le monde ne disparaît pas, il ==retourne à l'indistinct==. Puis une **ruaḥ** repasse sur l'**ʾeretz**, comme elle planait sur les eaux au commencement, et tout est séparé de nouveau. La **Berith** qui suit est unilatérale : **ʾElohim** seul s'engage, et Noaḥ n'a rien à promettre.
 
 *Les noms portent.* Le livre explique sans cesse les noms qu'il donne. [[Ḥawwah]], la vivante. [[Peleg]], « *car en ses jours l'**ʾeretz** fut partagée* ». [[Baḇel]], la confusion. [[Yishmaʿeʾl]], « **ʾEl** entend ». [[ʾAḇram]] devenu [[ʾAḇraham]], père d'une multitude de **goyim**. C'est pourquoi l'ONT ne les traduit pas, et pourquoi chaque **shem** a sa fiche : ==le nom est la désignation de la nature==, non une étiquette posée dessus.
 

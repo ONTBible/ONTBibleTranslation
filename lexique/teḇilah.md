@@ -15,9 +15,7 @@ Rien de magique ni de purificateur au sens où nous l'entendons. C'est un passag
 Voilà pourquoi « baptême » ne convient pas. Le mot est grec, et il désigne dans l'usage chrétien un rite d'initiation qui fait entrer dans une communauté, souvent une fois pour toutes, souvent sur un enfant. La ==teḇilah== du Second Temple est autre chose : un geste ==répété==, que l'on fait quand il faut — avant de monter au Temple, après un état qui ne permettait pas le contact, quand on revient. Des bassins taillés dans la roche, les *mikvaot*, sont partout dans les maisons de cette époque.
 
 C'est dans ce monde-là qu'il faut entendre l'immersion que ==Yohanan== pratique au ==Yarden==, et que les textes disent faite ==pour la teshuḇah==. Ce n'est pas l'invention d'un rite nouveau : c'est un geste que tout le monde connaît, appliqué à un demi-tour qu'on demande à tout un peuple.
-Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
-
-Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
+Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et c'est ==notre *v*==, celui de « vase ». Si l'ONT ne l'écrit pas simplement *v*, c'est pour que la lettre se voie : un bet, et non un vav, qui s'écrit *w*.
 
 ## Source
 

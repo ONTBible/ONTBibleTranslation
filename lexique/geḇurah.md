@@ -19,9 +19,7 @@ Le récit tranche là-dessus sans jamais commenter. Les **gibborim** de *Genèse
 Son pluriel, ==**geḇurot**==, nomme les actes où elle s'est manifestée — et ce pluriel porte déjà une décision du projet. L'ONT appelle le n° 44 *Gevurot ha-Neviʾim* : « les ==**geḇurot**== de **YHWH** accomplies ==à travers== ses ==**neḇiʾim**== ». Dire *Maʿasim ha-Shliḥim*, « les actes des envoyés », aurait fait des hommes les sujets de leurs propres exploits — la grammaire des héros. *Gevurot* remet **YHWH** en position de sujet et les hommes en position d'instrument. La phrase porte l'ontologie avant que personne n'ait rien expliqué.
 
 Dans *Ésaïe* 11:2, la ==geḇurah== est appariée à **ʿetsah** : le dessein arrêté, et le pouvoir de le tenir. C'est précisément ce qui manque à l'homme qui entre dans le village en faisant baisser les voix — et c'est pourquoi le roi qu'annonce le passage n'est pas un **gibbor** de plus.
-Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
-
-Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
+Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et c'est ==notre *v*==, celui de « vase ». Si l'ONT ne l'écrit pas simplement *v*, c'est pour que la lettre se voie : un bet, et non un vav, qui s'écrit *w*.
 
 ## Source
 

@@ -604,7 +604,7 @@ het y passait de 5/12 à 8/12 — ==dans le sens qui arrangeait la thèse==.
 
     ouverte le   16 décembre 2026, par les langues sources
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (24f68f2)
 
 **Pourquoi.** La règle écrite avec #195 donnait au bet sans dagesh une
 fricative ==bilabiale== [β], présentée comme « la valeur ancienne », et 50
@@ -630,7 +630,7 @@ générale vient d'al-Fāsī. Blau et Joüon-Muraoka n'ont pas été lus.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte — attend le retour de l'auteur
+    état         fusionnée le 16 décembre 2026 (40608c7), sur l'accord de l'auteur
 
 **Pourquoi.** L'auteur a voulu « tout d'un coup » ce qui traînait depuis le
 3 décembre : ḥ pour le het, w pour le vav consonne, ḇ pour le bet spirant, ʾ et
@@ -663,7 +663,7 @@ trois citations fausses sont sorties du contrôle (Gn 11:28, Ex 1:11-12, Ḥoḇ
 
     ouverte le   16 décembre 2026, par le vault
     vers         reprendre-la-graphie (#197), puis lambda-corpus
-    état         ouverte — empilée sur #197
+    état         fusionnée le 16 décembre 2026 (c3b0296)
 
 **Pourquoi.** Décision de l'auteur : `huqqot/` au même niveau que le corpus,
 avec `in-writing/`, `brouillons/` et `locked/`. L'`in-writing/` est servi au droit
@@ -701,7 +701,7 @@ portée par #197, avec celles des PR empilées.
 
     ouverte le   16 décembre 2026, par le vault
     vers         majuscules-d-intraduisible sur reprendre-la-graphie (#197)
-    état         ouverte — empilée sur #197
+    état         fusionnée le 16 décembre 2026 (6c3cc6b)
 
 **Pourquoi.** Décision de l'auteur : un intraduisible s'écrit en minuscule, sauf
 quand il désigne celui d'ʾElohim (§2.5). La majuscule disait jusque-là
@@ -720,7 +720,7 @@ minuscules. Le site et l'app voient seulement une casse différente.
 
     ouverte le   16 décembre 2026, par le vault
     vers         majuscules-d-intraduisible (#204), puis lambda-corpus
-    état         ouverte — empilée sur #204
+    état         fusionnée le 16 décembre 2026 (19859d9)
 
 **Pourquoi.** L'auteur veut des « » à toute citation, et l'italique dedans :
 le retrait seul ne dit pas qu'on cite (§2.13). La même passe finit la graphie
@@ -742,7 +742,7 @@ attend la correction là-bas, sans rien changer chez lui.
 
     ouverte le   16 décembre 2026, par le vault
     vers         lambda-corpus
-    état         ouverte
+    état         fusionnée le 16 décembre 2026 (2e3cdc1)
 
 **Pourquoi.** La règle de fin de travail veut une entrée de tronc commun pour la
 réforme fusionnée ce matin (#197, #204, #205, #199 ; ONTBibleWebapp#283).
@@ -754,4 +754,24 @@ l'écart.
 
 **Pour la relire.** Le titre exact est celui que la manageuse cherchera :
 « 16 décembre 2026, le matin — la graphie réformée, d'un seul tenant ».
+
+## #210 · Appliquer les décisions de l'auteur du 16 décembre
+
+    ouverte le   16 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Cinq réponses de l'auteur au sélecteur, ce matin : « Vav [w], bet
+[v] » ; la majuscule de la neshamah à Gn 2:7 seulement ; la ruaḥ de Gn 8:1 en
+minuscule ; « fils d'ʾElohim » partout ; les 144 Berith gardées. La règle de
+#195 donnait au bet une prononciation bilabiale sans source, et #203 a établi
+le [v] tibérien.
+
+**Ce que ça engage.** Aucune clé ne change. Le site et l'app voient d'autres
+prononciations dans 50 fiches et quelques casses différentes.
+
+**Pour la relire.** Le vav reste [w] **par choix** : la tradition tibérienne
+le disait [v], et le §2.12 le dit maintenant. En chemin, le témoin a démenti
+trois phrases du vault qui faisaient de Gn 8:1 une reprise « mot pour mot » de
+Gn 1:2.
 

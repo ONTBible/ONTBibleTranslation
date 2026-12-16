@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 10. Empreinte de la section : `28d1264c0488154f`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 10. Empreinte de la section : `471167d2051b1ddb`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **La majuscule d'un intraduisible — décision de l'auteur du 16 décembre 2026.**
 Elle tient en une phrase :
@@ -35,12 +35,7 @@ pour **nefesh** et **neshamah**, « même logique » ; pour **shem**, **kaḇod*
 emploi, jamais par remplacement. Et quand le verset laisse les deux ouverts —
 *Genèse* 8:1, où **ʾElohim** fait passer une **ruaḥ** sur l'**ʾeretz** —, le
 français force un choix que l'hébreu ne fait pas : le §4.11 s'applique, et la
-glose dit que la majuscule a été forcée.
+glose dit que la casse a été forcée.
 
-**Ce qu'elle remplace.** Trois règles disaient le contraire : la majuscule des
-« intraduisibles majeurs » (**Ruaḥ**, **Nefesh**, **Neshamah**), celle de
-**Shem** après les déterminants, et celle des **nefilim** « d'une catégorie
-d'êtres ». La majuscule y servait à dire ==l'importance== d'un mot. Elle ne dit
-plus maintenant ==qu'une seule chose==.
-
-**Appliquer dès la rédaction** — ne pas attendre une passe séparée.
+**Les cas tranchés par l'auteur le 16 décembre 2026**, parmi ceux que la passe
+avait laissés en attente :

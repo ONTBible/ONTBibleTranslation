@@ -11,7 +11,7 @@ Un homme se penche sur une source après une journée de marche. Ce qui le pouss
 
 Voilà pourquoi « âme » est un contresens, et pas une approximation. Notre âme est ce qui, en nous, n'a pas de corps — le principe immatériel qui survit quand le corps s'arrête, et qui peut être opposé à lui. La ==nefesh== ne s'oppose à rien : elle ==est== l'être vivant en tant qu'il vit. Le texte ne dit pas que l'homme *a* une ==nefesh== : il dit qu'après le souffle dans les narines, l'**ʾAdam** ==devint une nefesh vivante==. Pas un composé de deux pièces — un vivant, entier.
 
-Et ce n'est pas une exclusivité humaine, ce qui déroute toujours. Les poissons, les oiseaux, les bêtes des champs sont des **nefesh** vivants dans les mêmes termes, aux versets 20 et 24 du premier chapitre. Ce qui distingue l'**ʾAdam** n'est donc pas là. C'est la **Neshamah** — le souffle reçu par contact direct, bouche contre narines — et le **tselem**, la charge de représentant. Pas une substance de plus : une fonction.
+Et ce n'est pas une exclusivité humaine, ce qui déroute toujours. Les poissons, les oiseaux, les bêtes des champs sont des **nefesh** vivants dans les mêmes termes, aux versets 20 et 24 du premier chapitre. Ce qui distingue l'**ʾAdam** n'est donc pas là. C'est la **neshamah** — le souffle reçu par contact direct, bouche contre narines — et le **tselem**, la charge de représentant. Pas une substance de plus : une fonction.
 
 Le sang en découle, et l'interdit qui l'entoure. Si la ==nefesh== est la vie concrète, alors elle est dans le sang, littéralement, et l'on ne mange pas le sang : on ne consomme pas la vie d'un autre comme on consomme sa chair.
 

@@ -17,9 +17,7 @@ C'est ce qui rend la vision si lourde à l'endroit où elle survient. L'homme qu
 Le corpus range ces textes dans un mode qui leur est propre, les *Nistarot* : ce qui est structurellement voilé, l'architecture du réel derrière l'histoire visible. On n'y monte pas par curiosité. La tradition juive fera de la ==merkaḇah== le domaine le plus réservé de l'étude, et le corpus garde cette prudence.
 
 Son premier emploi en corps de texte, dans l'ONT, se trouve dans *Toledot Adam ve-Ḥawwah*. Le mot reste en hébreu partout : « char divin » ferait un objet, « trône-char » ferait une glose. L'hébreu tient les deux en un mot, et c'est ce qu'il faut garder.
-Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et ce n'est pas tout à fait notre *v* : le nôtre se fait ==lèvre du bas contre les dents==, celui-ci ==entre les deux lèvres==, comme pour un *b* qu'on ne fermerait pas. Le souffle passe au milieu.
-
-Dis « bateau », puis garde la même position de lèvres sans les fermer : c'est ce son-là. Un francophone qui dit simplement *v* sera compris — il perdra seulement que c'était un bet.
+Le *ḇ* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. Le trait souscrit, sous le *ḇ*, signale ==le son *v*== : sans lui, on lirait un *b*. Et c'est ==notre *v*==, celui de « vase ». Si l'ONT ne l'écrit pas simplement *v*, c'est pour que la lettre se voie : un bet, et non un vav, qui s'écrit *w*.
 
 ## Source
 
