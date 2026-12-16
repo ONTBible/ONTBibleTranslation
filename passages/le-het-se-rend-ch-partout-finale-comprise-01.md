@@ -1,6 +1,8 @@
 # Le het se rend `ch` partout, finale comprise
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ch` partout, finale comprise », partie 1. Empreinte de la section : `448a3509929da32f`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le het se rend `ch` partout, finale comprise », partie 1. Empreinte de la section : `45025ca2a98e6336`. Régénérer : `python3 knowledge/decouper.py`.*
+
+*==Remplacé le 16 décembre 2026== : le het se rend désormais `ḥ` (voir « La réforme du 16 décembre 2026 » en tête de cette section). Ce qui suit est l'histoire de la règle précédente.*
 
 **Écrit le 8 septembre 2026, parce que la pratique existait sans la règle.**
 
