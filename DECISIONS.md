@@ -220,10 +220,10 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **qomah** | — | — | ✓ |
 | **kalah** | kalleh | — | ✓ |
 | **kalil** | — | — | ✓ |
-| **sar** | sarim | — | · |
-| **shed** | shedim | — | · |
-| **tsiyyi** | tsiyyim | — | · |
-| **saʿir** | seʿirim | — | · |
+| **sar** | sarim | — | ✓ |
+| **shed** | shedim | — | ✓ |
+| **tsiyyi** | tsiyyim | — | ✓ |
+| **saʿir** | seʿirim | — | ✓ |
 
 ◆ — cette forme est ==aussi déclarée comme lemme par sa propre puce==.
 Le §2.5 la cite dans la prose de la puce voisine pour l'en *écarter*
@@ -683,4 +683,4 @@ se découvre pas le jour où l'ordre de lecture changera.
 
 ---
 
-*604 fichiers parcourus · 440 fiches dans `lexique/`.*
+*608 fichiers parcourus · 444 fiches dans `lexique/`.*
