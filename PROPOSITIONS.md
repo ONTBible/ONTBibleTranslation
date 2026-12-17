@@ -1108,3 +1108,15 @@ hors de tout verset. L'app la rattache au verset précédent (#766) ; la
 convention s'écrit au §2.3. Closes #254.
 
 **Ce que ça engage.** Aucun fichier du corpus ne change.
+
+## #257 · L'état du chantier des paragraphes
+
+    ouverte le   17 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** `context/chantier-de-la-graphie.md` ne disait que #245. Il dit
+maintenant tout ce qui est fait (#245, #253, #255, le privé) et ce qui reste.
+Closes #256.
+
+**Ce que ça engage.** Rien hors de ce document.
