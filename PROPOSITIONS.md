@@ -1192,3 +1192,15 @@ les groupait sur cinq lignes, et il refuse de déduire un rang. Relevé par la
 session iOS. Closes #266.
 
 **Ce que ça engage.** Onze lignes, avec les noms de `corpus-order.md`.
+
+## #269 · Les fiches de sar, shed, tsiyyi et saʿir
+
+    ouverte le   17 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Le site ne se déployait plus : les quatre intraduisibles de #263
+n'avaient pas de fiche, donc pas de définition. Closes #268.
+
+**Ce que ça engage.** Quatre fiches, relevées sur le témoin. Elles restent à
+relire par l'auteur.
