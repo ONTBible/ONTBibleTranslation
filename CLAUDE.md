@@ -193,6 +193,12 @@ paragraphes de sens==.
 - **Un livre sans témoin hébreu** n'a que des paragraphes de sens.
 - **La marque** est un paragraphe Markdown : les versets d'un même paragraphe se
   suivent sans ligne vide, et une ligne vide sépare deux paragraphes.
+- **Un paragraphe sans numéro qui suit directement un verset en est la
+  suite** : il appartient à ce verset, qu'on sélectionne et touche avec lui
+  (app #766). C'est le cas de « Il y eut un soir… » après le verset ⁸ de
+  *Bereshit* 1, que la lecture laissait hors de tout verset. Un titre entre
+  les deux rompt le lien. ==Un vrai commentaire entre deux versets se pose
+  donc sous un titre== — ou il demande une marque, à inventer avec l'app.
 
 L'auteur n'a pas voulu valider les coupures une à une (*« je verrai dans
 l'app »*). La première passe, le même soir, a retiré 446 lignes vides dans 41
