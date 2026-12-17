@@ -1095,3 +1095,16 @@ au §2.5 ter. Closes #252.
 
 **Ce que ça engage.** 425 fichiers, presque tous des fiches. Les apps affichent
 des paragraphes plus pleins et un titre au corps des fiches.
+
+## #255 · Un paragraphe sans numéro après un verset en est la suite
+
+    ouverte le   17 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** L'auteur ne pouvait ni sélectionner ni toucher la fin de
+*Bereshit* 1:8, « Il y eut un soir… », que les paragraphes de lecture posaient
+hors de tout verset. L'app la rattache au verset précédent (#766) ; la
+convention s'écrit au §2.3. Closes #254.
+
+**Ce que ça engage.** Aucun fichier du corpus ne change.
