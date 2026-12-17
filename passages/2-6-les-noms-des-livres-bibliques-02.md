@@ -1,6 +1,6 @@
 # 2.6 Les noms des livres bibliques
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 2. Empreinte de la section : `cc0f76c3cb948956`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 2. Empreinte de la section : `c6ecf83d849d125b`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Où se corrige le nom d'un livre — depuis le 16 décembre 2026.** Le titre que
 les apps et le site affichent, comme le nom court, se lit dans
