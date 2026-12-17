@@ -1136,3 +1136,16 @@ hiérarchie des titres se posent dès la rédaction (§2.3, §9). Closes #258.
 **Ce que ça engage.** Les versets 1 à 22 de la seconde moitié de *Bereshit* 7
 deviennent 25 à 46 : un surlignage posé sur l'un d'eux pointe désormais un autre
 verset.
+
+## #261 · Dire au journal qui a été prévenu pour *Bereshit* 7
+
+    ouverte le   17 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** La manageuse l'a demandé : l'entrée de #259 ne disait pas que
+Pinkha et iOS avaient été prévenus, ni ce qu'ils en avaient conclu. Sans cela,
+la prochaine session à la lire poserait la même question. Closes #260.
+
+**Ce que ça engage.** Une ligne du journal, à reporter chez l'app et le site.
+
