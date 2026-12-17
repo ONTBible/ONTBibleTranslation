@@ -1,6 +1,6 @@
 # 3.2 Noms et concepts fondamentaux
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 3.2 Noms et concepts fondamentaux », partie 1. Empreinte de la section : `bfabc74228085b39`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 3.2 Noms et concepts fondamentaux », partie 1. Empreinte de la section : `a965cf44e8aaba87`. Régénérer : `python3 knowledge/decouper.py`.*
 
 | Terme hébreu | Translittération | Traduction ONT | Ce qu'il signifie |
 |---|---|---|---|

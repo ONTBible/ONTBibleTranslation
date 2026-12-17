@@ -20,4 +20,4 @@ Sa maison : [[ʾAram]] son père, [[Shem-fils-de-Noaḥ]] son grand-père ; ses 
 
 ## Source
 
-2342 a · חוּל
+2343 · חוּל

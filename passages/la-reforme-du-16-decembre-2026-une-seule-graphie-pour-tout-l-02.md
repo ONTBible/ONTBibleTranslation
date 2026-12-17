@@ -1,6 +1,6 @@
 # La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 2. Empreinte de la section : `fc38f308eff19b00`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus », partie 2. Empreinte de la section : `1c51134b85b13aae`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **2. Le vav consonne se rend `w`, et le bet sans dagesh `v`.** `v` rendait
 ==deux lettres==, le bet sans dagesh et le vav : la collision exacte que ce
@@ -32,5 +32,5 @@ presque pas en tête, mais il dit quelle lettre est là.
 ==*Yeshuaʿ* suit la règle==, décision de l'auteur du 16 décembre 2026, le
 soir : *« Yeshuaʿ partout »*. יֵשׁוּעַ finit par un ayin, comme *Yehoshuaʿ*, dont
 il est la forme courte. Le grec, qui n'a pas de gutturale, l'a perdu
-(*Iêsous*), et le vault écrivait encore *Yeshua* : dix emplois dans le vault
+(*Iēsous*), et le vault écrivait encore *Yeshua* : dix emplois dans le vault
 public, et plus de cinq cents dans l'atelier.

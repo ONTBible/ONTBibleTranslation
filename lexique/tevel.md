@@ -38,7 +38,7 @@ Rendre **tevel** par « le monde » installe le *kosmos* grec : ==un tout ordonn
 
 Et « l'univers » ne vaut pas mieux : c'est ==un total de choses==, quand le **tevel** est ==un total de vivants==.
 
-Les traducteurs grecs, eux, ont vu juste, et il faut le noter parce que c'est rare. Sur trente rendus, plus de huit fois sur dix ils ont écrit *oikoumenê* — ==la terre habitée==, formé sur le verbe *habiter*. Ils n'ont pris ni *gê*, qui est l'**ʾeretz** et qu'ils lui réservent, ni *kosmos*, ==qu'ils n'ont pas employé une seule fois== pour ce mot. Celui qu'ils ont choisi est celui qui donnera « œcuménique », et le français en porte encore la trace : l'œcuménique, c'est ce qui s'étend à tous ceux qui habitent.
+Les traducteurs grecs, eux, ont vu juste, et il faut le noter parce que c'est rare. Sur trente rendus, plus de huit fois sur dix ils ont écrit *oikoumenē* — ==la terre habitée==, formé sur le verbe *habiter*. Ils n'ont pris ni *gē*, qui est l'**ʾeretz** et qu'ils lui réservent, ni *kosmos*, ==qu'ils n'ont pas employé une seule fois== pour ce mot. Celui qu'ils ont choisi est celui qui donnera « œcuménique », et le français en porte encore la trace : l'œcuménique, c'est ce qui s'étend à tous ceux qui habitent.
 
 *(Le pont vers la Septante est fort à l'agrégat et faible au mot : on lit ici une répartition, jamais un verset.)*
 

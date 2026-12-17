@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `fdade0358b1327c5`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `cdd2ab1a727c4063`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - `**tardemah**` — intraduisible depuis le 20 septembre 2026 : ==la torpeur qui
   tombe== (תַּרְדֵּמָה). Non « sommeil profond », qui est un sommeil qu'on a, ni
@@ -84,7 +84,7 @@
 - `**shed**` / `**shedim**` — intraduisible depuis le 17 décembre 2026,
   décision de l'auteur (שֵׁד). ==Deux emplois seulement==, *Deutéronome* 32:17
   et *Psaumes* 106:37 : ceux à qui l'on sacrifie hors de **YHWH**. Non
-  « démon », qui vient du *daimôn* grec et en importe la catégorie (§4.7).
+  « démon », qui vient du *daimōn* grec et en importe la catégorie (§4.7).
 - `**tsiyyi**` / `**tsiyyim**` — intraduisible depuis le 17 décembre 2026,
   décision de l'auteur (צִיִּי), 6 emplois : ==ceux qui habitent les lieux
   arides==. *Ésaïe* 13:21 et 34:14, *Jérémie* 50:39 les mettent dans les ruines

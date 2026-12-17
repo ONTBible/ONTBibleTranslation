@@ -1164,3 +1164,18 @@ mots hébreux en italique qui ont leur fiche. Closes #262.
 
 **Ce que ça engage.** Quatre entrées de plus au glossaire. Les fiches suivent
 dans le chantier des fiches de vocabulaire.
+
+## #265 · Le grec translittéré : η en ē, ω en ō, χ en kh
+
+    ouverte le   17 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Les Lettres écrivaient *chronos* et *khoikos* à quelques lignes
+d'écart, et rien ne fixait χ ni ω. L'auteur a tranché au sélecteur : χ en
+`kh`, et la barre pour les deux voyelles longues, ē et ō. Closes #264.
+
+**Ce que ça engage.** La table du §2.1, et 40 translittérations converties
+dans le public. Deux formes hébraïques d'avant la réforme corrigées au passage
+dans les exemples du §2.1 (*Ruaḥ ha-Qodesh*, *ḥokhmah*), et le numéro de
+Strong de Ḥoul : 2343, le fils d'ʾAram, et non 2342 a, le verbe.

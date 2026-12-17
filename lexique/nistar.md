@@ -30,13 +30,13 @@ Le corpus hébreu emploie cette racine ==quatre-vingt-une fois==, et jamais au h
 
 Et ==zéro fois au qal==. La forme simple — celle qui dirait platement « cacher », un sujet et un objet — n'existe nulle part dans le corpus hébreu. Cette racine ne connaît que des modes où ==le sujet et l'objet ne sont pas ceux qu'on croit== : ou bien on fait en sorte que la chose se dérobe, ou bien elle se dérobe seule. C'est un fait de langue, et il décide de la traduction : ==il n'y a pas de verbe « cacher » derrière **nistar**==.
 
-Le grec l'a d'ailleurs entendu ainsi, et c'est la seule fois où il faut le créditer. Sur quarante-quatre rendus de cette racine, la solution majoritaire — près de six sur dix — n'est pas le verbe « cacher » mais *apostrephô*, ==se détourner==. C'est l'idiome du visage qui se retire, non celui de la main qui dissimule. Le verbe « cacher » n'arrive qu'en second, à un quart.
+Le grec l'a d'ailleurs entendu ainsi, et c'est la seule fois où il faut le créditer. Sur quarante-quatre rendus de cette racine, la solution majoritaire — près de six sur dix — n'est pas le verbe « cacher » mais *apostrefō*, ==se détourner==. C'est l'idiome du visage qui se retire, non celui de la main qui dissimule. Le verbe « cacher » n'arrive qu'en second, à un quart.
 
 *(Le pont vers la Septante est fort à l'agrégat et faible au mot : on lit ici une répartition, jamais un verset.)*
 
 ## Ce que la traduction doit refuser
 
-==« Les mystères ».== Le mot vient des cultes hellénistiques, où un *mystêrion* est un savoir réservé, transmis à des initiés au terme d'une épreuve. ==Il change de mains== : c'est même sa raison d'être, et le prix d'entrée en fait partie. Le **nistar** ne change jamais de mains — le verset dit qu'il ==appartient== à **YHWH**, et ne dit nulle part qu'on puisse l'acquérir.
+==« Les mystères ».== Le mot vient des cultes hellénistiques, où un *mustērion* est un savoir réservé, transmis à des initiés au terme d'une épreuve. ==Il change de mains== : c'est même sa raison d'être, et le prix d'entrée en fait partie. Le **nistar** ne change jamais de mains — le verset dit qu'il ==appartient== à **YHWH**, et ne dit nulle part qu'on puisse l'acquérir.
 
 ==« Les choses secrètes ».== Meilleur, et faux quand même : cela suggère un contenu ==qu'on pourrait divulguer==, donc une rétention, donc quelqu'un qui retient. Voir la fiche de **seter** : cette racine ne dit pas ce qu'on garde, elle dit ce qui n'est pas dans le champ.
 

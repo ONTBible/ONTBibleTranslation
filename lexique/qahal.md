@@ -32,7 +32,7 @@ principe==, et devant laquelle on se tient à la place qui est la sienne.
 ## Ce que le grec en a fait, et pourquoi ça compte
 
 Quand les Écritures hébraïques ont été traduites en grec, ==qahal== a été rendu
-par *ekklesia* — le mot que le français rendra ensuite par « Église ». Suis la chaîne et tu verras ce qui s'est perdu. *Ekklesia* en grec ordinaire
+par *ekklēsia* — le mot que le français rendra ensuite par « Église ». Suis la chaîne et tu verras ce qui s'est perdu. *Ekklēsia* en grec ordinaire
 désigne l'assemblée des citoyens d'une cité : ==des gens qui délibèrent==. Le
 mot est passé de « ceux que Dieu a convoqués » à « ceux qui se réunissent », et
 plus tard à « l'institution où l'on se réunit ».

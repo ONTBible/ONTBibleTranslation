@@ -36,10 +36,10 @@ mérite.
 ## Ce que le grec a fait des trois mots
 
 La Septante commence le travail sans l'achever. Le **naviʾ** y devient presque
-toujours *prophētēs*, ==celui qui parle devant==. Mais pour le **roʾeh** elle
-garde souvent un mot de regard, *blepôn*, « celui qui voit », et pour le
-**ḥozeh** elle hésite entre *prophētēs* et *horôn*, qui voit encore.
-C'est le grec de la *Berit Hadashah* qui achève : il n'a plus que *prophētēs*
+toujours *profētēs*, ==celui qui parle devant==. Mais pour le **roʾeh** elle
+garde souvent un mot de regard, *blepōn*, « celui qui voit », et pour le
+**ḥozeh** elle hésite entre *profētēs* et *horōn*, qui voit encore.
+C'est le grec de la *Berit Hadashah* qui achève : il n'a plus que *profētēs*
 pour **ḥozeh**, **roʾeh** et **naviʾ**.
 
 *(Mesuré sur le pont Septante : 257 appariements pour le **naviʾ**, mais 10

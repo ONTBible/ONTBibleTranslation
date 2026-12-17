@@ -60,9 +60,9 @@ Et la table de la femme insensée : « *we-leḥem setarim yinʿam* » (וְל
 
 ## Ce que le grec en a fait, et ce que ça nous a coûté
 
-Les traducteurs grecs ont rendu ce mot dix-neuf fois, et leur solution la plus fréquente — près d'un tiers — fut *apokryphos*. C'est le mot qui donnera ==« apocryphe »==. Suis le glissement, parce qu'il est exactement celui que cette fiche refuse. *Apokryphos* a cessé très vite de nommer une position pour nommer ==un écrit qu'on met de côté==, puis ==un contenu qu'on soustrait au lecteur ordinaire==. Le mot a migré du lieu vers la chose, et de la chose vers le soupçon.
+Les traducteurs grecs ont rendu ce mot dix-neuf fois, et leur solution la plus fréquente — près d'un tiers — fut *apokrufos*. C'est le mot qui donnera ==« apocryphe »==. Suis le glissement, parce qu'il est exactement celui que cette fiche refuse. *Apokrufos* a cessé très vite de nommer une position pour nommer ==un écrit qu'on met de côté==, puis ==un contenu qu'on soustrait au lecteur ordinaire==. Le mot a migré du lieu vers la chose, et de la chose vers le soupçon.
 
-Le §1 rejette cette catégorie pour le corpus, et il faut voir qu'elle n'a pas d'ancêtre hébreu : ==il n'y a pas de **seter** apocryphe==, parce qu'un **seter** ne se range pas dans une bibliothèque. Le reste du partage grec va au même endroit — *kryphê*, *lathra*, deux adverbes qui disent ==« en cachette »==, c'est-à-dire une manière d'agir, et non un endroit où l'on est.
+Le §1 rejette cette catégorie pour le corpus, et il faut voir qu'elle n'a pas d'ancêtre hébreu : ==il n'y a pas de **seter** apocryphe==, parce qu'un **seter** ne se range pas dans une bibliothèque. Le reste du partage grec va au même endroit — *krufē*, *lathra*, deux adverbes qui disent ==« en cachette »==, c'est-à-dire une manière d'agir, et non un endroit où l'on est.
 
 *(Le pont vers la Septante est fort à l'agrégat et faible au mot : on lit ici une répartition, jamais un verset.)*
 

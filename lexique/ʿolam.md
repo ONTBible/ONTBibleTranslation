@@ -83,12 +83,12 @@ présentement accessible, et ce qui excède le seuil.
 
 ## Ce que le grec a cassé, et comment
 
-Les traducteurs grecs ont rendu ==**ʿolam**== par *aiôn*, un mot chargé de philosophie
+Les traducteurs grecs ont rendu ==**ʿolam**== par *aiōn*, un mot chargé de philosophie
 platonicienne où il désigne la durée éternelle de l'intelligible, par opposition
 au temps changeant du sensible.
 Trois dégâts en sont sortis, et ils sont encore dans nos Bibles :
 
-- ==on a spatialisé== — *aiôn* est devenu « monde », puis en latin tantôt
+- ==on a spatialisé== — *aiōn* est devenu « monde », puis en latin tantôt
   *saeculum*, tantôt *mundus*, et l'on s'est mis à lire ==**ʿolam**== comme un lieu ;
 - ==on a rendu le temps infini== — « éternité » au sens d'une durée sans limite
   est une catégorie grecque. L'hébreu, lui, pense ==ce qui dépasse la mémoire

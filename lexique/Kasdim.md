@@ -6,7 +6,7 @@
 
 ## Le shem
 
-(*Kasdim* / כַּשְׂדִּים) est le nom hébreu du peuple de la basse Mésopotamie, dans le pays des deux fleuves, là où l'Euphrate ralentit avant les marais. Le français dit « les Chaldéens ». C'est la forme grecque *Chaldaioi* passée par le latin, et le §4.12 l'écarte comme il écarte Sodome pour [[Sedom]] et l'Égypte pour [[Mitsrayim]] : ==un nom qui a traversé deux langues avant d'arriver n'est plus le nom==. Kasdim est ce que le texte écrit.
+(*Kasdim* / כַּשְׂדִּים) est le nom hébreu du peuple de la basse Mésopotamie, dans le pays des deux fleuves, là où l'Euphrate ralentit avant les marais. Le français dit « les Chaldéens ». C'est la forme grecque *Khaldaioi* passée par le latin, et le §4.12 l'écarte comme il écarte Sodome pour [[Sedom]] et l'Égypte pour [[Mitsrayim]] : ==un nom qui a traversé deux langues avant d'arriver n'est plus le nom==. Kasdim est ce que le texte écrit.
 
 L'étymologie ne se laisse pas fixer, et le corpus ne la commente pas. On a rapproché le **shem** de ==Kesed==, neveu d'[[ʾAvram]] par [[Naḥor]] — la table des peuples aime ce genre de rattachement —, mais rien dans le texte ne l'établit. ==L'ONT ne comble pas.==
 
