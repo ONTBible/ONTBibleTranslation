@@ -71,8 +71,8 @@ désigné, et cet index n'en est qu'une table.*
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 62 | … hébreu ancien l'aurait écrit — décision de l'auteur du 7 septembre 2026.== Le témoin y porte « … |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-3.md` | 55 | …et l'ONT ne les accorde pas== — décision de l'auteur du 1ᵉʳ septembre 2026. |
 | `context/chantier-de-la-graphie.md` | 98 | Décision de l'auteur du 16 décembre 2026 : toute citation porte ses « », le |
-| `context/chantier-de-la-graphie.md` | 206 | Décision de l'auteur du 16 décembre 2026, au sélecteur : ==les blancs du scribe, |
-| `context/chantier-de-la-graphie.md` | 234 | Décision de l'auteur du 16 décembre 2026 : *« je veux que le dossier chuqqot |
+| `context/chantier-de-la-graphie.md` | 219 | Décision de l'auteur du 16 décembre 2026, au sélecteur : ==les blancs du scribe, |
+| `context/chantier-de-la-graphie.md` | 247 | Décision de l'auteur du 16 décembre 2026 : *« je veux que le dossier chuqqot |
 | `context/malakh-en-attente.md` | 103 | qu'il est. Décision de l'auteur du 12 septembre 2026. |
 | `lexique/Moreh.md` | 195 | deux fiches le déferaient. Décision de l'auteur du 17 septembre 2026. |
 | `lexique/Tsevoyim.md` | 15 | … ; elles n'en font plus qu'une, décision de l'auteur du 16 décembre 2026. |

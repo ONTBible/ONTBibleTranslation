@@ -195,9 +195,22 @@ Tradition of Biblical Hebrew* I (OBP 2020, CC BY 4.0) : §I.1.2, p. 150-154 ;
 
 ## Les paragraphes de lecture — après les majuscules
 
-**Fait le 16 décembre 2026, la nuit** (#245) : 41 unités, 446 lignes vides
-retirées ; la règle est au §2.3. L'auteur : « lance sans me demander, avance
-sans que je ne vérifie, je verrai dans l'app ».
+**Où en est le chantier, au 17 décembre 2026 : fait partout où l'on lit.**
+
+| quoi | comment | où |
+|---|---|---|
+| les versets de *Bereshit*, *Toledot*, *Sefar Gibbaraya*, *Ḥazon Avraham* | les blancs du scribe, puis des coupures de sens ; 41 unités, 446 lignes vides retirées | #245 |
+| la prose des fiches, des ḥuqqot et des feuilles d'introduction | deux paragraphes qui suivent la même idée sont réunis, 2 à 5 phrases et 120 mots au plus ; 1 335 réunions, seuls les blancs changent | #253, et le privé |
+| le corps des fiches | un titre `## Ce que le mot dit` là où il suivait la prononciation sans titre ; 111 fiches | #253 |
+| les textes de l'atelier | regroupés dans le dépôt privé, selon les paragraphes de leur source d'origine | privé |
+| un paragraphe sans numéro après un verset | il est la suite du verset (app #766) | #255, §2.3 |
+
+L'auteur : « lance sans me demander, avance sans que je ne vérifie, je verrai
+dans l'app ». **Ce qui reste** : sa relecture dans l'app ; les sections
+« L'énoncé » des ḥuqqot et les feuilles d'introduction écrites en points,
+laissées telles quelles et à trancher par lui ; le style des titres des
+introductions, qui ne distingue pas encore `##` de `###` dans les apps
+(chantier d'iOS, puis d'Android).
 
 Demande de l'auteur à la session iOS : la lecture n'a pas de paragraphes, *« c'est
 un peu indigeste »*. La liseuse fond tous les versets d'une section en un bloc,
