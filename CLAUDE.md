@@ -168,7 +168,16 @@ dit comment la Septante rend chaque mot hébreu — *lev* donne καρδία à 
 
 Exposants : ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ ¹⁰ ¹¹ ¹² ¹³ ¹⁴ ¹⁵ ¹⁶ ¹⁷ ¹⁸ ¹⁹ ²⁰ ²¹ ²² ²³ ²⁴ ²⁵ ²⁶ ²⁷ ²⁸ ²⁹ ³⁰ ³¹ ³² ³³ ³⁴
 
-**Règle absolue — numérotation interne :** Chaque **parashah** (Bereshit N, Shemot N, etc.) repart toujours de ¹, quel que soit le numéro de verset biblique auquel elle commence. Si une **parashah** couvre Genèse 9:18-29, ses versets sont numérotés ¹ à ¹² — jamais ¹⁸ à ²⁹. De même, si un nouveau chapitre biblique commence au milieu d'une **parashah**, sa numérotation repart de ¹ à ce moment-là. Les numéros de versets bibliques ne sont jamais transposés dans l'ONT — ils figurent uniquement dans le sous-titre de référence *(Genèse / בְּרֵאשִׁית X:X-X)*.
+**Règle absolue — numérotation interne :** Chaque **parashah** (Bereshit N, Shemot N, etc.) repart toujours de ¹, quel que soit le numéro de verset biblique auquel elle commence. Si une **parashah** couvre Genèse 9:18-29, ses versets sont numérotés ¹ à ¹² — jamais ¹⁸ à ²⁹. Et elle se numérote **d'un seul tenant**, même quand elle couvre deux chapitres bibliques. Les numéros de versets bibliques ne sont jamais transposés dans l'ONT — ils figurent uniquement dans le sous-titre de référence *(Genèse / בְּרֵאשִׁית X:X-X)*.
+
+**D'un seul tenant — décision de l'auteur du 17 décembre 2026**, au sélecteur :
+« Un seul tenant ». La règle disait qu'un chapitre biblique commencé au milieu
+d'une **parashah** repartait à ¹. *Bereshit* 7, qui couvre *Genèse* 7 et 8, allait
+donc de ¹ à ²⁴ puis de ¹ à ²² : deux versets ⁵ dans une même unité, que l'app ne
+pouvait distinguer — ni à la sélection, ni au partage, ni au surlignage — et un
+renvoi « *Bereshit* 7:5 » qui ne désignait plus un verset (§2.6). *Bereshit* 1, lui,
+ne repartait pas à ¹ pour *Genèse* 2:1-3. *Bereshit* 7 va désormais de ¹ à ⁴⁶ ; le
+sous-titre garde le renvoi biblique.
 
 ### 2.3 Structure des chapitres
 
@@ -199,6 +208,15 @@ paragraphes de sens==.
   *Bereshit* 1, que la lecture laissait hors de tout verset. Un titre entre
   les deux rompt le lien. ==Un vrai commentaire entre deux versets se pose
   donc sous un titre== — ou il demande une marque, à inventer avec l'app.
+
+**Les paragraphes s'écrivent dès la rédaction — décision de l'auteur du
+17 décembre 2026** : *« tous les textes doivent prendre en compte les paragraphes
+maintenant, je veux plus jamais avoir à faire ce genre de passe post-écriture »*.
+Tout texte qu'un lecteur lit — unité, fiche, ḥuqqah, feuille d'introduction —
+naît en paragraphes de sens (ci-dessus pour les versets, §2.5 ter pour la
+prose), avec sa hiérarchie de titres (§2.7, §2.5 ter) et sans pont français entre
+parenthèses. Une consigne donnée à un agent qui écrit le rappelle. ==Une passe de
+mise en forme après coup est le signe que la règle a été oubliée à l'écriture.==
 
 L'auteur n'a pas voulu valider les coupures une à une (*« je verrai dans
 l'app »*). La première passe, le même soir, a retiré 446 lignes vides dans 41
@@ -3856,6 +3874,7 @@ Repérer dans le texte hébreu :
 - Corps du texte : fidèle à l'hébreu, sobre, sans interpolation
 - Gloses : explicitation de l'implicite hébreu — jamais d'invention
 - Termes hébreux : (translittération / הָעִבְרִית)
+- Forme : les versets regroupés en paragraphes de sens dès l'écriture, aux blancs du scribe puis au sens (§2.3) — jamais une passe après coup
 
 ### Étape 4 — Vérifier la cohérence
 - La traduction est-elle cohérente avec le glossaire ?

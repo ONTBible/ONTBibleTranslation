@@ -9,10 +9,10 @@ désigné, et cet index n'en est qu'une table.*
 
 | Où | Ligne | Ce qui est en attente |
 |---|---:|---|
-| `CLAUDE.md` | 857 | pas : c'est un arbitrage verset par verset, réservé à l'auteur. |
-| `CLAUDE.md` | 2099 | À trancher par l'auteur ; |
-| `CLAUDE.md` | 2302 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
-| `CLAUDE.md` | 2396 | À trancher par l'auteur : ce document ne dit rien du het final, et c'est |
+| `CLAUDE.md` | 875 | pas : c'est un arbitrage verset par verset, réservé à l'auteur. |
+| `CLAUDE.md` | 2117 | À trancher par l'auteur ; |
+| `CLAUDE.md` | 2320 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
+| `CLAUDE.md` | 2414 | À trancher par l'auteur : ce document ne dit rien du het final, et c'est |
 | `SYNCHRONISATION.md` | 3294 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
 | `SYNCHRONISATION.md` | 4963 | À trancher par l'auteur, et par lui seul : le §2.10 le dit, un homographe est |
 | `SYNCHRONISATION.md` | 8486 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
@@ -33,36 +33,37 @@ désigné, et cet index n'en est qu'une table.*
 | Où | Ligne | La décision |
 |---|---:|---|
 | `CLAUDE.md` | 125 | Une seconde langue au niveau 3 : le grec — décision de l'auteur du 15 décembre 2026. |
-| `CLAUDE.md` | 179 | …ses offrent les deux registres. Décision de l'auteur du 25 août 2026 : quand une parashah ne rec… |
-| `CLAUDE.md` | 183 | Les paragraphes de lecture — décision de l'auteur du 16 décembre 2026. La |
-| `CLAUDE.md` | 232 | …, sauf le **Shem** de **YHWH**, décision de l'auteur du 16 décembre 2026 (voir « La majuscule d'… |
-| `CLAUDE.md` | 283 | `YHWH ʾElohim`. Décision de l'auteur du 16 septembre 2026. Le témoin y écrit |
-| `CLAUDE.md` | 324 | Le construit ne s'absorbe pas — décision de l'auteur du 26 septembre 2026. |
-| `CLAUDE.md` | 346 | …ne. Premier emploi Genèse 3:24. Décision de l'auteur du 16 décembre 2026 : un intraduisible, non… |
-| `CLAUDE.md` | 348 | …`parashiyyot` (פָּרָשִׁיּוֹת) — décision de l'auteur du 16 décembre 2026 : le yod porte un dages… |
-| `CLAUDE.md` | 464 | …r. Le profil de Haran et Ḥaran. Décision de l'auteur du 16 décembre 2026 : deux intraduisibles, … |
-| `CLAUDE.md` | 482 | … plus que ce qui est d'ʾElohim (décision de l'auteur du 16 décembre 2026, après cette liste). C'… |
-| `CLAUDE.md` | 483 | …3). Premier emploi Genèse 14:5. Décision de l'auteur du 16 décembre 2026 : un intraduisible, non… |
-| `CLAUDE.md` | 498 | intraduisibles, décision de l'auteur du 20 août 2026, et se balisent partout où |
-| `CLAUDE.md` | 707 | La majuscule d'un intraduisible — décision de l'auteur du 16 décembre 2026. |
-| `CLAUDE.md` | 1389 | décision de l'auteur du 16 décembre 2026.** Dans une trentaine de chapitres, |
-| `CLAUDE.md` | 1420 | liste** — décision de l'auteur du 17 décembre 2026, qui voit très mal : un vrai |
-| `CLAUDE.md` | 1495 | C'est la décision de l'auteur du 16 décembre 2026, l'après-midi : elle revient |
-| `CLAUDE.md` | 1515 | Yeshuaʿ* suit la règle, décision de l'auteur du 16 décembre 2026, le |
-| `CLAUDE.md` | 1703 | Décision de l'auteur du 8 septembre 2026. Le ה final se translittère `h` : |
-| `CLAUDE.md` | 1917 | C'est le `v` français. Décision de l'auteur du 16 décembre 2026 : *« Vav |
-| `CLAUDE.md` | 2030 | Décision de l'auteur du 4 décembre 2026, et elle tranche un cas que la |
-| `CLAUDE.md` | 2185 | Décision de l'auteur du 12 septembre 2026, prise sur la mesure. Le corpus |
-| `CLAUDE.md` | 2218 | Décision de l'auteur du 12 septembre 2026. Le corpus écrivait ==la même |
-| `CLAUDE.md` | 2401 | Décision de l'auteur du 29 août 2026. Les noms propres reçoivent leur propre |
-| `CLAUDE.md` | 2690 | Décision de l'auteur du 8 septembre 2026. Une ḥuqqah qui en cite une autre |
-| `CLAUDE.md` | 2845 | Décision de l'auteur du 8 septembre 2026. La translittération donne ==les |
-| `CLAUDE.md` | 2868 | …chement avec le bet ; KB-0075). Décision de l'auteur du 16 décembre 2026 : « Vav [w], bet [v] ». |
-| `CLAUDE.md` | 2989 | Décision de l'auteur du 16 décembre 2026 : *« toutes les quotes je les veux |
-| `CLAUDE.md` | 3046 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
-| `CLAUDE.md` | 3197 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
-| `CLAUDE.md` | 3489 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
-| `CLAUDE.md` | 3555 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
+| `CLAUDE.md` | 173 | D'un seul tenant — décision de l'auteur du 17 décembre 2026, au sélecteur : |
+| `CLAUDE.md` | 188 | …ses offrent les deux registres. Décision de l'auteur du 25 août 2026 : quand une parashah ne rec… |
+| `CLAUDE.md` | 192 | Les paragraphes de lecture — décision de l'auteur du 16 décembre 2026. La |
+| `CLAUDE.md` | 250 | …, sauf le **Shem** de **YHWH**, décision de l'auteur du 16 décembre 2026 (voir « La majuscule d'… |
+| `CLAUDE.md` | 301 | `YHWH ʾElohim`. Décision de l'auteur du 16 septembre 2026. Le témoin y écrit |
+| `CLAUDE.md` | 342 | Le construit ne s'absorbe pas — décision de l'auteur du 26 septembre 2026. |
+| `CLAUDE.md` | 364 | …ne. Premier emploi Genèse 3:24. Décision de l'auteur du 16 décembre 2026 : un intraduisible, non… |
+| `CLAUDE.md` | 366 | …`parashiyyot` (פָּרָשִׁיּוֹת) — décision de l'auteur du 16 décembre 2026 : le yod porte un dages… |
+| `CLAUDE.md` | 482 | …r. Le profil de Haran et Ḥaran. Décision de l'auteur du 16 décembre 2026 : deux intraduisibles, … |
+| `CLAUDE.md` | 500 | … plus que ce qui est d'ʾElohim (décision de l'auteur du 16 décembre 2026, après cette liste). C'… |
+| `CLAUDE.md` | 501 | …3). Premier emploi Genèse 14:5. Décision de l'auteur du 16 décembre 2026 : un intraduisible, non… |
+| `CLAUDE.md` | 516 | intraduisibles, décision de l'auteur du 20 août 2026, et se balisent partout où |
+| `CLAUDE.md` | 725 | La majuscule d'un intraduisible — décision de l'auteur du 16 décembre 2026. |
+| `CLAUDE.md` | 1407 | décision de l'auteur du 16 décembre 2026.** Dans une trentaine de chapitres, |
+| `CLAUDE.md` | 1438 | liste** — décision de l'auteur du 17 décembre 2026, qui voit très mal : un vrai |
+| `CLAUDE.md` | 1513 | C'est la décision de l'auteur du 16 décembre 2026, l'après-midi : elle revient |
+| `CLAUDE.md` | 1533 | Yeshuaʿ* suit la règle, décision de l'auteur du 16 décembre 2026, le |
+| `CLAUDE.md` | 1721 | Décision de l'auteur du 8 septembre 2026. Le ה final se translittère `h` : |
+| `CLAUDE.md` | 1935 | C'est le `v` français. Décision de l'auteur du 16 décembre 2026 : *« Vav |
+| `CLAUDE.md` | 2048 | Décision de l'auteur du 4 décembre 2026, et elle tranche un cas que la |
+| `CLAUDE.md` | 2203 | Décision de l'auteur du 12 septembre 2026, prise sur la mesure. Le corpus |
+| `CLAUDE.md` | 2236 | Décision de l'auteur du 12 septembre 2026. Le corpus écrivait ==la même |
+| `CLAUDE.md` | 2419 | Décision de l'auteur du 29 août 2026. Les noms propres reçoivent leur propre |
+| `CLAUDE.md` | 2708 | Décision de l'auteur du 8 septembre 2026. Une ḥuqqah qui en cite une autre |
+| `CLAUDE.md` | 2863 | Décision de l'auteur du 8 septembre 2026. La translittération donne ==les |
+| `CLAUDE.md` | 2886 | …chement avec le bet ; KB-0075). Décision de l'auteur du 16 décembre 2026 : « Vav [w], bet [v] ». |
+| `CLAUDE.md` | 3007 | Décision de l'auteur du 16 décembre 2026 : *« toutes les quotes je les veux |
+| `CLAUDE.md` | 3064 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
+| `CLAUDE.md` | 3215 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
+| `CLAUDE.md` | 3507 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
+| `CLAUDE.md` | 3573 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
 | `PROPOSITIONS.md` | 3 | Décision de l'auteur du 21 septembre 2026. Toute PR s'inscrit ici, **par |
 | `PROPOSITIONS.md` | 136 | décision de l'auteur du 16 septembre 2026. |
 | `PROPOSITIONS.md` | 896 | Pourquoi. Décision de l'auteur du 16 décembre 2026, l'après-midi, prise |

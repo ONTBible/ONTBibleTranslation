@@ -1120,3 +1120,19 @@ maintenant tout ce qui est fait (#245, #253, #255, le privé) et ce qui reste.
 Closes #256.
 
 **Ce que ça engage.** Rien hors de ce document.
+
+## #259 · Bereshit 7 d'un seul tenant, et la forme posée dès l'écriture
+
+    ouverte le   17 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Deux décisions de l'auteur. Au sélecteur, « Un seul tenant » :
+*Bereshit* 7 repartait à ¹ au début de *Genèse* 8, et l'app confondait les deux
+versets ⁵ ; il va de ¹ à ⁴⁶, et la clause du §2.2 est retirée. Et *« je veux plus
+jamais avoir à faire ce genre de passe post-écriture »* : les paragraphes et la
+hiérarchie des titres se posent dès la rédaction (§2.3, §9). Closes #258.
+
+**Ce que ça engage.** Les versets 1 à 22 de la seconde moitié de *Bereshit* 7
+deviennent 25 à 46 : un surlignage posé sur l'un d'eux pointe désormais un autre
+verset.
