@@ -215,8 +215,13 @@ maintenant, je veux plus jamais avoir à faire ce genre de passe post-écriture 
 Tout texte qu'un lecteur lit — unité, fiche, ḥuqqah, feuille d'introduction —
 naît en paragraphes de sens (ci-dessus pour les versets, §2.5 ter pour la
 prose), avec sa hiérarchie de titres (§2.7, §2.5 ter) et sans pont français entre
-parenthèses. Une consigne donnée à un agent qui écrit le rappelle. ==Une passe de
-mise en forme après coup est le signe que la règle a été oubliée à l'écriture.==
+parenthèses. Le balisage aussi se pose en écrivant : un nom qui a sa fiche
+entre `[[…]]`, un intraduisible en `**…**`, un renvoi biblique avec le nom du
+livre en entier (« 1 Rois 19:19 », jamais « 1 R »), et un mot hébreu en
+italique qui a sa fiche — l'app le rend touchable quand une fiche le déclare,
+comme lemme ou dans ses Formes. Une consigne donnée à un agent qui écrit le
+rappelle. ==Une passe de mise en forme après coup est le signe que la règle a
+été oubliée à l'écriture.==
 
 L'auteur n'a pas voulu valider les coupures une à une (*« je verrai dans
 l'app »*). La première passe, le même soir, a retiré 446 lignes vides dans 41
@@ -721,6 +726,27 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   totalité. ==Même racine que **kli**== — ce qui contient et ce qui mène à
   complétion sont un seul geste, et c'est ce que la puce de **kli** posait déjà.
 - `**kalil**` — intraduisible : ==ce qui est entier== (כָּלִיל), 15 emplois — le mot de l'**ʿolah** consumée en totalité. Sa famille est déclarée sous **kalah** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **kalah**.
+- `**sar**` / `**sarim**` — intraduisible depuis le 17 décembre 2026, décision
+  de l'auteur : ==celui qui tient une charge sur d'autres== (שַׂר), 421 emplois.
+  Le chef d'une troupe, d'une ville, d'une corvée — et, dans *Daniel* 10, la
+  puissance qui préside à un peuple : *sar Paras*, *sar Yawan*, et
+  [[Mikhaʾel]], « l'un des premiers **sarim** ». Non « prince », qui fait
+  entendre une naissance là où l'hébreu dit ==une charge==. Premier emploi
+  *Genèse* 12:15.
+- `**shed**` / `**shedim**` — intraduisible depuis le 17 décembre 2026,
+  décision de l'auteur (שֵׁד). ==Deux emplois seulement==, *Deutéronome* 32:17
+  et *Psaumes* 106:37 : ceux à qui l'on sacrifie hors de **YHWH**. Non
+  « démon », qui vient du *daimôn* grec et en importe la catégorie (§4.7).
+- `**tsiyyi**` / `**tsiyyim**` — intraduisible depuis le 17 décembre 2026,
+  décision de l'auteur (צִיִּי), 6 emplois : ==ceux qui habitent les lieux
+  arides==. *Ésaïe* 13:21 et 34:14, *Jérémie* 50:39 les mettent dans les ruines
+  d'une ville jugée ; *Psaumes* 72:9 les fait plier le genou devant le roi.
+- `**saʿir**` / `**seʿirim**` — intraduisible depuis le 17 décembre 2026,
+  décision de l'auteur (שָׂעִיר) : ==le velu==. ==Le témoin sépare trois
+  emplois== : l'homme velu (8163 a, *Genèse* 27), le bouc (8163 b,
+  53 emplois), et ceux à qui Israël sacrifiait (8163 c, 4 emplois :
+  *Lévitique* 17:7, *2 Chroniques* 11:15, *Ésaïe* 13:21 et 34:14). C'est ce
+  dernier emploi que le mot désigne quand il reste en hébreu.
 
 **La majuscule d'un intraduisible — décision de l'auteur du 16 décembre 2026.**
 Elle tient en une phrase :

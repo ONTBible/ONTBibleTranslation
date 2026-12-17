@@ -1149,3 +1149,18 @@ la prochaine session à la lire poserait la même question. Closes #260.
 
 **Ce que ça engage.** Une ligne du journal, à reporter chez l'app et le site.
 
+
+## #263 · Quatre intraduisibles de plus, et le balisage posé dès l'écriture
+
+    ouverte le   17 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** L'auteur fait de **sar**, **shed**, **tsiyyi** et **saʿir** des
+intraduisibles, avec leurs pluriels. Au sélecteur pour les deux premiers,
+par message pour les deux autres. Et la règle « la forme dès l'écriture »
+(§2.3) gagne le balisage : noms, intraduisibles, renvois en toutes lettres,
+mots hébreux en italique qui ont leur fiche. Closes #262.
+
+**Ce que ça engage.** Quatre entrées de plus au glossaire. Les fiches suivent
+dans le chantier des fiches de vocabulaire.

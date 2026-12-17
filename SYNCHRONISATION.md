@@ -13660,3 +13660,22 @@ de sens et la hiérarchie des titres se posent dès la rédaction (§2.3, §9).
   (`HL#bereshit-7#00005`), si bien qu'un surlignage stocké ne dit pas de quelle
   moitié il venait. Il continue de désigner *Genèse* 7:5, ce que l'adressage
   résolvait déjà. Le corpus public est concerné, pas seulement l'atelier.
+
+## 17 décembre 2026 — quatre intraduisibles de plus, et le balisage posé dès l'écriture
+
+**Ce qui traverse** : l'auteur fait de **sar** / **sarim**, **shed** / **shedim**,
+**tsiyyi** / **tsiyyim** et **saʿir** / **seʿirim** des intraduisibles (§2.5). Les
+deux premiers au sélecteur, les deux autres par message. Et la règle « la forme
+dès l'écriture » (§2.3) dit désormais aussi le balisage : un nom qui a sa fiche
+entre `[[…]]`, un intraduisible en `**…**`, un renvoi biblique avec le nom du
+livre en entier, un mot hébreu en italique qui a sa fiche.
+
+Le motif : l'auteur lisait des textes où ni les noms, ni les renvois, ni les
+mots hébreux ne s'ouvraient — *« passe tout au peigne fin »*. La réparation se
+fait dans le dépôt privé ; la règle empêche qu'elle soit à refaire.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | quatre puces au §2.5, la règle du §2.3 |
+| `ONTBibleApp` | un mot en italique devient touchable quand une fiche le déclare exactement (lemme ou Formes) — chantier des fiches de vocabulaire, après la montée vers beta-test |
+| `ONTBibleWebapp` | la même règle, quand le pipeline l'émettra |
