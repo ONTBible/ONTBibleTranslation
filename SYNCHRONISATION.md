@@ -13679,3 +13679,20 @@ fait dans le dépôt privé ; la règle empêche qu'elle soit à refaire.
 | `ONTBibleTranslation` | quatre puces au §2.5, la règle du §2.3 |
 | `ONTBibleApp` | un mot en italique devient touchable quand une fiche le déclare exactement (lemme ou Formes) — chantier des fiches de vocabulaire, après la montée vers beta-test |
 | `ONTBibleWebapp` | la même règle, quand le pipeline l'émettra |
+
+## 17 décembre 2026 — le grec translittéré : η en ē, ω en ō, χ en kh
+
+**Ce qui traverse** : l'auteur fixe les trois lettres grecques qui restaient
+ouvertes, au sélecteur, en préparant les fiches des mots grecs des Lettres :
+χ s'écrit `kh`, et *« ō et ē, la barre partout »* — ω s'écrit `ō`, et η passe
+de `ê` à `ē`. La table du §2.1 les porte. Les translittérations déjà écrites
+sont converties par liste blanche, chaque mot déduit lettre par lettre de son
+grec : 40 remplacements dans le public (CLAUDE.md, lexique, une glose du
+*Ḥazon ʾAvraham*), 231 dans le privé. Les journaux gardent les formes de leur
+temps.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | la table du §2.1 ; *ekklēsia*, *profētēs*, *mustērion*, *aiōn* partout où le lecteur lit |
+| `ONTBibleApp` | rien de structurel : les fiches voyagent par le corpus. Un texte propre à l'app qui translittère du grec suit la même table |
+| `ONTBibleWebapp` | même chose pour la prose du site, si elle cite un mot grec |

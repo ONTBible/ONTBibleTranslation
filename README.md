@@ -165,7 +165,7 @@ Depuis le 15 décembre 2026, le niveau 3 de la *Berit Hadashah* porte aussi le
 grec, après une barre verticale (§2.1). L'exemple que donne `CLAUDE.md` :
 
 ```
-(*qahal* / קָהָל | *ekklêsia* / ἐκκλησία)
+(*qahal* / קָהָל | *ekklēsia* / ἐκκλησία)
 ```
 
 L'hébreu vient d'abord, et il reste obligatoire. Au 16 décembre 2026, le

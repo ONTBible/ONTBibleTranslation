@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 6. Empreinte de la section : `fdade0358b1327c5`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 6. Empreinte de la section : `cdd2ab1a727c4063`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - `**naviʾ**` / `**neviʾim**` / `**Neviʾim**` — intraduisible : celui que **YHWH** envoie porter son **davar** dans le temps visible (נָבִיא). Jamais « prophète » au sens courant — devin, annonceur d'avenir : le **naviʾ** ne prédit pas d'abord, il ==lit l'alliance dans l'histoire== et prononce le **mishpat** sur ce qu'il y voit. Sa fonction est celle du **shaliaḥ** (§2.6, note terminologique) : une seule réalité, que le grec a décomposée. Pluriel **neviʾim** ; forme construite dans *Gevurot ha-Neviʾim*, nom ONT du n° 44.
 - `**qodesh**` — intraduisible : l'état d'être mis à part pour un office (קֹדֶשׁ). Jamais « sainteté » — l'hébreu ne nomme pas une perfection morale mais une ==assignation==. Forme adjectivale déjà fixée au §3 : **qadosh**.
@@ -18,7 +18,7 @@ intraduisibles, décision de l'auteur du 20 août 2026, et se balisent partout o
 elles paraissent — y compris hors de *Yeshayahu*.
 
 **Six, et non sept.** Le compte de sept vient de la Septante, qui a dédoublé
-*yirat YHWH* en *eusebeia* et *phobos* — la piété et la crainte —, et la Vulgate
+*yirat YHWH* en *eusebeia* et *fobos* — la piété et la crainte —, et la Vulgate
 a suivi. L'hébreu n'a pas ce septième. L'ONT s'en tient à ce que le texte porte.
 
 **Ne pas rendre le couple par une paire de synonymes français.** « Sagesse et

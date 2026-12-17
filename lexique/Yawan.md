@@ -8,7 +8,7 @@ La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » 
 
 ## Le shem
 
-(*Yawan* / יָוָן) est le nom hébreu de ==la Grèce== — plus exactement des Ioniens, les Grecs d'Asie Mineure que le Proche-Orient rencontrait le premier. Le mot et *Iônia* sont le même nom. Il est fils de [[Yafet]], dans la table des nations.
+(*Yawan* / יָוָן) est le nom hébreu de ==la Grèce== — plus exactement des Ioniens, les Grecs d'Asie Mineure que le Proche-Orient rencontrait le premier. Le mot et *Iōnia* sont le même nom. Il est fils de [[Yafet]], dans la table des nations.
 
 ## Ce que ce nom fait dans l'ONT
 
