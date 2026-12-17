@@ -50,7 +50,7 @@ Le sixième emploi est le plus obscur. Il parle du pays des [[Kasdim]] : « [[�
 
 Six emplois, et le texte ne dit jamais ce que sont les **tsiyyim**. Ils couchent parmi des bêtes, en *Ésaïe* 13:21. Ils plient le genou comme des peuples, en *Psaumes* 72:9. Ils se rencontrent avec le **saʿir** et voisinent avec Lilit, en *Ésaïe* 34:14.
 
-Le pont vers la Septante — un alignement provisoire, qui se trompe parfois au mot — apparie ==trois mots grecs différents== aux trois emplois qu'il aligne. Il donne θηρία, *thêria*, « bêtes sauvages », en *Ésaïe* 13:21 ; δαιμόνια, *daimonia*, en *Ésaïe* 34:14 ; et Αἰθίοπες, *Aithiopes*, « les Éthiopiens », en *Psaumes* 72:9.
+Le pont vers la Septante — un alignement provisoire, qui se trompe parfois au mot — apparie ==trois mots grecs différents== aux trois emplois qu'il aligne. Il donne θηρία, *thēria*, « bêtes sauvages », en *Ésaïe* 13:21 ; δαιμόνια, *daimonia*, en *Ésaïe* 34:14 ; et Αἰθίοπες, *Aithiopes*, « les Éthiopiens », en *Psaumes* 72:9.
 
 Le grec a donc choisi à chaque verset, et il a choisi trois fois autre chose. L'hébreu, lui, a écrit le même mot six fois. C'est pourquoi l'ONT le garde : ==il dit une condition, non une espèce==. Il dit ceux qui habitent la terre sèche, et il laisse au récit le soin de dire qui ils sont.
 

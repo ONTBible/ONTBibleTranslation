@@ -14,13 +14,13 @@ Ils traversent tout le corpus, d'[[ʾAvraham]] à Yehoshuaʿ, et le texte les ti
 
 En *Genèse* 14:13, ils sont ==les alliés d'[[ʾAvraham]]== : ce sont eux qui marchent avec lui pour délivrer Lot. Et en *Genèse* 15:16, ils sont l'objet d'une des phrases les plus lourdes du corpus : « *==ki loʾ shalem ʿawon ha-ʾemori==* » — « *la torsion des ʾEmori n'est pas encore complète* ».
 
-Il faut mesurer ce que ça pose. L'*avon* ==a une mesure==, et elle n'est pas atteinte. La descendance d'[[ʾAvraham]] devra donc attendre quatre générations, ==non parce qu'elle n'est pas prête, mais parce qu'eux ne le sont pas==. Le corpus refuse ainsi de faire de la dépossession un droit du sang. ==Elle est suspendue à un compte==, et le compte concerne ceux qui habitent le pays.
+Il faut mesurer ce que ça pose. L'*ʿawon* ==a une mesure==, et elle n'est pas atteinte. La descendance d'[[ʾAvraham]] devra donc attendre quatre générations, ==non parce qu'elle n'est pas prête, mais parce qu'eux ne le sont pas==. Le corpus refuse ainsi de faire de la dépossession un droit du sang. ==Elle est suspendue à un compte==, et le compte concerne ceux qui habitent le pays.
 
 ## Voir aussi
 
 Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père. Ses frères kenaʿani : [[Tsidon]], [[Ḥet]], [[Yevousi]], [[ʾEmori]], [[Girgashi]], [[Ḥiwwi]], [[ʿArqi]], [[Sini]], [[ʾArwadi]], [[Tsemari]], [[Ḥamati]].
 
-Où le corpus les reprend : *Bereshit* 14 comme alliés, *Bereshit* 15 pour la mesure de leur *avon*.
+Où le corpus les reprend : *Bereshit* 14 comme alliés, *Bereshit* 15 pour la mesure de leur *ʿawon*.
 
 ## Source
 

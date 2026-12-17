@@ -8,9 +8,9 @@ Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il 
 
 ## Ce que le mot dit
 
-Un homme s'approche du sanctuaire. Avant d'entrer, il faut savoir s'il peut — et la question n'est pas de savoir s'il est propre ni s'il a bien agi. La question est : ==son état permet-il ce contact ?== S'il le permet, il est ==tahor== (*tahor* / טָהוֹר). Sinon il est *tamé*, et il attendra.
+Un homme s'approche du sanctuaire. Avant d'entrer, il faut savoir s'il peut — et la question n'est pas de savoir s'il est propre ni s'il a bien agi. La question est : ==son état permet-il ce contact ?== S'il le permet, il est ==tahor== (*tahor* / טָהוֹר). Sinon il est *tameʾ*, et il attendra.
 
-Retiens que rien ici ne relève de la morale ni de l'hygiène. Un homme qui vient d'enterrer son père est *tamé* — et il a fait exactement ce qu'il devait faire. Une femme qui vient d'accoucher l'est aussi. Toucher un mort, donner la vie, guérir d'une maladie : ces états ne sont ni des fautes ni des saletés. Ce sont ==des situations qui rendent le contact impossible pour un temps==.
+Retiens que rien ici ne relève de la morale ni de l'hygiène. Un homme qui vient d'enterrer son père est *tameʾ* — et il a fait exactement ce qu'il devait faire. Une femme qui vient d'accoucher l'est aussi. Toucher un mort, donner la vie, guérir d'une maladie : ces états ne sont ni des fautes ni des saletés. Ce sont ==des situations qui rendent le contact impossible pour un temps==.
 
 C'est une notion de ==compatibilité==, et l'image juste est électrique plutôt que morale : certains états peuvent entrer en contact avec le domaine mis à part sans le perturber, d'autres non. On ne juge personne. On règle un passage.
 

@@ -1204,3 +1204,14 @@ n'avaient pas de fiche, donc pas de définition. Closes #268.
 
 **Ce que ça engage.** Quatre fiches, relevées sur le témoin. Elles restent à
 relire par l'auteur.
+
+## #271 · Des faits du témoin corrigés dans le corpus
+
+    ouverte le   17 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Trois niveaux 3 ne suivaient pas le témoin, le §1 citait un verset
+araméen pour *ḥazon*, et des graphies d'avant la réforme restaient. Un fait
+trouvé faux dans `locked/` se corrige : l'arbitrage reste à l'auteur, pas la
+correction d'un fait. Closes #270.
