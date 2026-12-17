@@ -13696,3 +13696,19 @@ temps.
 | `ONTBibleTranslation` | la table du §2.1 ; *ekklēsia*, *profētēs*, *mustērion*, *aiōn* partout où le lecteur lit |
 | `ONTBibleApp` | rien de structurel : les fiches voyagent par le corpus. Un texte propre à l'app qui translittère du grec suit la même table |
 | `ONTBibleWebapp` | même chose pour la prose du site, si elle cite un mot grec |
+
+## 17 décembre 2026 — une ligne par livre pour les épîtres doubles et triples
+
+**Ce qui traverse** : la table des *Igerot* du §2.6 groupait *1-2 Corinthiens*,
+*1-2 Thessaloniciens*, *1-2 Timothée*, *1-2 Pierre* et *1-3 Jean* sur une ligne.
+Le pipeline lit cette table pour reconnaître un renvoi et refuse de déduire
+« 2 Corinthiens » de « 1-2 Corinthiens » (`reference.rs`, une déduction sur une
+forme que le vault n'écrit pas). Aucun renvoi vers ces onze livres n'était donc
+touchable. Chaque livre a maintenant sa ligne, avec le rang de `corpus-order.md`.
+Relevé par la session iOS sur une fiche que Gloire montrait.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | onze lignes au lieu de cinq dans la table des *Igerot* |
+| `ONTBibleApp` | rien à coder : la liste blanche se relit à la prochaine construction, et « 2 Corinthiens 12:1 » devient touchable |
+| `ONTBibleWebapp` | même chose pour les renvois que le site rend |

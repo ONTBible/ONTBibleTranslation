@@ -1179,3 +1179,16 @@ d'écart, et rien ne fixait χ ni ω. L'auteur a tranché au sélecteur : χ en
 dans le public. Deux formes hébraïques d'avant la réforme corrigées au passage
 dans les exemples du §2.1 (*Ruaḥ ha-Qodesh*, *ḥokhmah*), et le numéro de
 Strong de Ḥoul : 2343, le fils d'ʾAram, et non 2342 a, le verbe.
+
+## #267 · Une ligne par livre pour les épîtres doubles et triples
+
+    ouverte le   17 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Le pipeline ne reconnaissait aucun renvoi vers 1-2 Corinthiens,
+1-2 Thessaloniciens, 1-2 Timothée, 1-2 Pierre et 1-3 Jean : la table du §2.6
+les groupait sur cinq lignes, et il refuse de déduire un rang. Relevé par la
+session iOS. Closes #266.
+
+**Ce que ça engage.** Onze lignes, avec les noms de `corpus-order.md`.
