@@ -26,15 +26,15 @@ Et *arur* ne signifie pas la suppression. C'est ==la dotation qui demeure mais d
 
 ## Le pays qui portera le nom
 
-Le **shem** devient ensuite ==celui d'un pays==, et c'est là que le corpus l'emploie le plus. Le pays de ==Kenaʿan== est la terre promise à ʾAvraham, celle qu'il traverse sans la posséder, celle où il achète une seule caverne pour y enterrer sa **ʾishshah**. Ses peuples figureront dans la liste de ceux qu'il faudra déposséder — sept peuples ==dont l'*avon* était complet au temps de la conquête==, précise le corpus.
+Le **shem** devient ensuite ==celui d'un pays==, et c'est là que le corpus l'emploie le plus. Le pays de ==Kenaʿan== est la terre promise à ʾAvraham, celle qu'il traverse sans la posséder, celle où il achète une seule caverne pour y enterrer sa **ʾishshah**. Ses peuples figureront dans la liste de ceux qu'il faudra déposséder — sept peuples ==dont l'*ʿawon* était complet au temps de la conquête==, précise le corpus.
 
-Ce dernier point est décisif pour ne pas mal lire : ==ce n'est pas le *arur* d'un ancêtre qui justifie la dépossession==, c'est un *avon* accompli. Le corpus tient les deux séparés.
+Ce dernier point est décisif pour ne pas mal lire : ==ce n'est pas le *arur* d'un ancêtre qui justifie la dépossession==, c'est un *ʿawon* accompli. Le corpus tient les deux séparés.
 
 ## Voir aussi
 
 Sa maison : [[Ḥam]] son père, [[Noaḥ]] son grand-père, [[Shem-fils-de-Noaḥ]] et [[Yafet]] ses grands-oncles.
 
-Ce que son **shem** touche : le *arur* prononcé sur lui, l'*avon* de ses peuples, et la terre promise qu'il nomme.
+Ce que son **shem** touche : le *arur* prononcé sur lui, l'*ʿawon* de ses peuples, et la terre promise qu'il nomme.
 
 Ce qui reste à écrire : le pays traverse tout *Bereshit* 12 à 50 ; cette fiche s'enrichira à mesure que la couche y sera portée.
 
