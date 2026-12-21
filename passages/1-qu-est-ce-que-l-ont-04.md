@@ -1,6 +1,6 @@
 # 1. QU'EST-CE QUE L'ONT ?
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 1. QU'EST-CE QUE L'ONT ? », partie 4. Empreinte de la section : `a040d3bef8911e81`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 1. QU'EST-CE QUE L'ONT ? », partie 4. Empreinte de la section : `e66ce956463bf25e`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Terminologie ONT pour les textes de vision :** *ḥazon* (חָזוֹן — vision prophétique reçue, terme natif du Second Temple : Daniel 8:1 ; titres de Yeshayahu, Ovadyah, Nahum, Havaquq) pour tous les textes de vision SAUF le *Maḥazeh Yohanan* qui garde *maḥazeh* (מַחֲזֵה) — décision délibérée pour créer l'écho avec *Genèse* 15:1 (*bamaḥazeh*) : la vision inaugurale de la *berit* et la vision finale du cosmos racheté dans la même modalité. Ne pas utiliser *giluy* (hébreu rabbinique tardif, calque du grec *apokalupsis*) — le terme natif est *ḥazon*.
 

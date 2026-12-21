@@ -58,7 +58,7 @@
 
 ## 1. QU'EST-CE QUE L'ONT ?
 
-L'ONT est une traduction et reconstruction françaises du **corpus hébreu et araméen antique** fondées sur **l'ontologie hébraïque antique fonctionnelle**. Elle a été fondée et est dirigée par son auteur — **Shaʾeliel** (שָׁאַל + אֵל : celui qui interroge Elohim jusqu'à ce que le réel rende ce qu'il cache) — en collaboration avec Claude comme co-traducteur. Voir `context/auteur.md`.
+L'ONT est une traduction et reconstruction françaises du **corpus hébreu et araméen antique** fondées sur **l'ontologie hébraïque antique fonctionnelle**. Elle a été fondée et est dirigée par son auteur — **Shāʾèlyèʾl** (שָׁאֵלְיֵאל : celui qui ne refuse rien à Dieu) — en collaboration avec Claude comme co-traducteur. Voir `context/auteur.md`.
 
 **Le principe fondamental :** Dans le monde hébreu antique, une chose n'existe pas parce qu'elle a une substance matérielle, mais parce qu'elle a une **fonction assignée, un nom, un rôle dans un système ordonné**. Créer ne signifie pas fabriquer de la matière — cela signifie ordonner, nommer, attribuer un rôle, inaugurer un espace fonctionnel. Le cosmos hébreu n'est pas une usine, c'est un Temple.
 
