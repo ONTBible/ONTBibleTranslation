@@ -1215,3 +1215,14 @@ relire par l'auteur.
 araméen pour *ḥazon*, et des graphies d'avant la réforme restaient. Un fait
 trouvé faux dans `locked/` se corrige : l'arbitrage reste à l'auteur, pas la
 correction d'un fait. Closes #270.
+
+## #273 · La translittération du 21 décembre : la règle et le générateur
+
+    ouverte le   21 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** Décisions de l'auteur du 21 décembre. Closes #272.
+
+**Ce que ça engage.** Une section du §2.9 et `scripts/translitterer.py`. Aucun
+texte du corpus ne change encore.
