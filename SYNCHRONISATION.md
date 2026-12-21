@@ -13731,3 +13731,20 @@ noms qui n'ont pas encore de fiche publique y restent en texte simple.
 **Ce que ça apprend** : déclarer un intraduisible et écrire sa fiche vont dans la
 même PR. Le pipeline du vault ne rougit pas sur une entrée sans définition ; le
 site, si.
+
+## 17 décembre 2026 — des faits du témoin corrigés dans le corpus
+
+**Ce qui traverse** : en écrivant les fiches de vocabulaire, les agents ont relu
+chaque verset sur le témoin, et trois niveaux 3 du corpus ne le suivaient pas :
+*Be-reʾshit* 8 (*Genèse* 9:11) porte יִכָּרֵת *yikkaret*, et non *tikkareit* ;
+*Be-reʾshit* 18 (*Genèse* 18:19) porte וְשָׁמְרוּ *we-shameru*, et non *li-shemor* ;
+*Be-reʾshit* 13 (*Genèse* 13:14) porte *wa-qedmah wa-yammah*. Le §1 citait
+*Daniel* 7:1 pour *ḥazon*, qui est en araméen : le premier *ḥazon* de *Daniel*
+est en 8:1. Et des graphies d'avant la réforme restaient : *avon* (16 fois),
+*ot* et *otot*, *wayekhaleq*, *tamé*, *thêria*.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | trois niveaux 3, une phrase du §1, des graphies |
+| `ONTBibleApp` | rien à coder : le corpus voyage |
+| `ONTBibleWebapp` | rien à coder |
