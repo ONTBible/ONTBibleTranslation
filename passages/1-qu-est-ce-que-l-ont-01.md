@@ -1,8 +1,8 @@
 # 1. QU'EST-CE QUE L'ONT ?
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 1. QU'EST-CE QUE L'ONT ? », partie 1. Empreinte de la section : `d75b733f76847b61`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 1. QU'EST-CE QUE L'ONT ? », partie 1. Empreinte de la section : `04563ff35b68a37d`. Régénérer : `python3 knowledge/decouper.py`.*
 
-L'ONT est une traduction et reconstruction françaises du **corpus hébreu et araméen antique** fondées sur **l'ontologie hébraïque antique fonctionnelle**. Elle a été fondée et est dirigée par son auteur — **Shāʾèlyèʾl** (שָׁאֶלְיֶאל : celui qui ne refuse rien à Dieu) — en collaboration avec Claude comme co-traducteur. Voir `context/auteur.md`.
+L'ONT est une traduction et reconstruction françaises du **corpus hébreu et araméen antique** fondées sur **l'ontologie hébraïque antique fonctionnelle**. Elle a été fondée et est dirigée par son auteur — **Shāʾélyéʾl** (שָׁאֵלְיֵאל : celui qui ne refuse rien à Dieu) — en collaboration avec Claude comme co-traducteur. Voir `context/auteur.md`.
 
 **Le principe fondamental :** Dans le monde hébreu antique, une chose n'existe pas parce qu'elle a une substance matérielle, mais parce qu'elle a une **fonction assignée, un nom, un rôle dans un système ordonné**. Créer ne signifie pas fabriquer de la matière — cela signifie ordonner, nommer, attribuer un rôle, inaugurer un espace fonctionnel. Le cosmos hébreu n'est pas une usine, c'est un Temple.
 

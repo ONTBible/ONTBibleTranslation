@@ -1238,3 +1238,15 @@ sélecteur, il garde ce nom dans le vault public. Closes #274.
 
 **Ce que ça engage.** Le §1, `context/auteur.md`, une ligne du tableau commun, et
 la place de l'alef muet au §2.9 (*Dāniyyéʾl*).
+
+## #277 · Le nom de l'auteur : la vocalisation définitive
+
+    ouverte le   21 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** L'auteur corrige la vocalisation de son nom : שָׁאֵלְיֵאל,
+*Shāʾélyéʾl*. #275 portait deux segol. Closes #276.
+
+**Ce que ça engage.** Le §1, `context/auteur.md`, la ligne du tableau commun, et
+une précision au §2.9 sur le shva muet après une voyelle longue.
