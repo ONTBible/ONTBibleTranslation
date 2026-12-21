@@ -13748,3 +13748,18 @@ est en 8:1. Et des graphies d'avant la réforme restaient : *avon* (16 fois),
 | `ONTBibleTranslation` | trois niveaux 3, une phrase du §1, des graphies |
 | `ONTBibleApp` | rien à coder : le corpus voyage |
 | `ONTBibleWebapp` | rien à coder |
+
+## 21 décembre 2026 — la translittération suit les points : voyelles, resh roulé, tav th
+
+**Ce qui traverse** : l'auteur, qui apprend à lire l'hébreu depuis le 18 décembre,
+décide une seconde réforme de la graphie. Voyelles longues marquées (ā é ī ō ū),
+brèves nues, ă ĕ ŏ, è pour le segol, ə pour le shva prononcé ; ř pour le resh ;
+th pour le tav sans dagesh. Partout, mots d'or et noms compris. La règle est au
+§2.9, et `scripts/translitterer.py` la produit depuis les points du texte.
+Cette entrée ne change encore aucun texte.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | la règle, le générateur ; l'application au corpus suivra |
+| `ONTBibleApp` | les clés des fiches changeront (table ancien → nouveau) ; la recherche replie ř et les marques ; la ligne sous chaque mot hébreu peut venir du générateur |
+| `ONTBibleWebapp` | même table, même repli de recherche ; Pinkha aussi, avant fusion de l'application |

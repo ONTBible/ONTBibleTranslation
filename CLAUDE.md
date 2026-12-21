@@ -1529,6 +1529,46 @@ elle-même*. Une pratique non écrite ne se compare à rien ; elle ne peut donc 
 diverger visiblement. Ce qui suit ne change aucune ligne du corpus — c'est le
 relevé de ce qu'il fait déjà, rendu opposable.
 
+#### La réforme du 21 décembre 2026 — les voyelles, le resh et le tav
+
+**Décisions de l'auteur du 21 décembre 2026**, d'abord dans une note
+(« Update 1 »), puis au sélecteur. Il apprend à lire l'hébreu depuis le
+18 décembre, et il a vu que la translittération ne disait pas ce que les points
+écrivent. Ces règles ==remplacent== celles du 16 décembre sur les mêmes points ;
+le reste de la réforme du 16 tient.
+
+| | rendu | exemples |
+|---|---|---|
+| **ר** *resh* | ==`ř`==, le *r* roulé, qui n'est pas le *r* français | *řūaḥ*, *bāřāʾ* |
+| **תּ** *tav* avec dagesh | `t` | *tōřāh* |
+| **ת** *tav* sans dagesh | ==`th`== | *bə-řéʾshīth*, *bəřīth* |
+| **ָ** *qamets* | `ā` ; qamets bref : `o` | *shāmayim*, *ḥokhmāh* |
+| **ַ** *patah*, **ִ** *hiriq*, **ֻ** *qibbuts* | `a`, `i`, `u` nus | *mayim*, *yiqqāwū* |
+| **ִי** hiriq + yod, **וּ** shuruq, **וֹ** holam + vav | `ī`, `ū`, `ō` | *ʾĔlohīm*, *tōv* |
+| **ֹ** *holam* sans vav | `o` nu — la barre suit ce qui est écrit | *ʾĔlohīm*, *ḥoshèkh* |
+| **ֵ** *tsere*, **ֶ** *segol* | `é`, `è` | *pəné*, *ʿèřèv* |
+| **ֲ ֱ ֳ** *hatef* | `ă`, `ĕ`, `ŏ` | *ʾĔlohīm* |
+| **ְ** *shva* | `ə` quand il se prononce, rien quand il est muet | *bə-*, *wa-yəhī*, *malʾākh* |
+
+**Les mots d'or et les noms suivent**, et leurs fiches sont renommées ; les
+anciennes clés redirigent, et la recherche replie `ř` sur `r` et ôte les
+marques : taper *ruah* trouve *Řūaḥ*.
+
+**La translittération suit ce que le verset porte.** תֹהוּ en *Genèse* 1:2 s'écrit
+*thohū* : le ת y a perdu son point, parce que le mot d'avant finit par une
+voyelle. Le même mot s'écrit *tōhū* là où le point est écrit.
+
+**Elle se produit depuis les points, elle ne se recopie pas.**
+`scripts/translitterer.py` lit chaque mot hébreu avec ses points, et le témoin
+accentué (`sources/he-wlc`) pour l'accent, le qamets bref, le shva prononcé et
+les préfixes. Il a d'abord été éprouvé sur *Be-reʾshit* 1 (201 mots). Le holam
+derrière `HOLAM_SELON_ECRIT` : une ligne suffit pour passer à la règle des
+grammaires (*ō* même sans vav), si l'auteur la choisit plus tard.
+
+**Ce qui reste à faire** : appliquer à tout le corpus (niveau 3 d'abord, puis
+les mots d'or, les noms et les fiches), et donner à l'app, au site et à Pinkha
+la table ancien → nouveau.
+
 #### La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus
 
 **Décisions de l'auteur, réunies le 16 décembre 2026** pour régler d'un seul
