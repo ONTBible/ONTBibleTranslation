@@ -1250,3 +1250,15 @@ la place de l'alef muet au §2.9 (*Dāniyyéʾl*).
 
 **Ce que ça engage.** Le §1, `context/auteur.md`, la ligne du tableau commun, et
 une précision au §2.9 sur le shva muet après une voyelle longue.
+
+## #279 · Yāhūah, une hypothèse dans la fiche YHWH
+
+    ouverte le   21 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** L'auteur retient *Yāhūah* (יָהוּהַּ) comme hypothèse de
+prononciation du Nom, et décide au sélecteur qu'elle ne paraît que dans la fiche.
+Closes #278.
+
+**Ce que ça engage.** La fiche **YHWH** et la puce du §2.5. Le texte ne change pas.

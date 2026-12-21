@@ -7,7 +7,7 @@ Quatre lettres, et ==aucun accord sur la façon de les dire==. Ce que la fiche p
     י   yod    le y de « yeux »
     ה   he     un vrai souffle
     ו   vav    ici, une voyelle
-    ה   he     muet
+    ה   he     muet, dans la lecture la plus courante
 
 Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==. C'est la première faute, et la plus coûteuse : un francophone qui lit « Yahvé » ne fait sonner ni l'un ni l'autre des deux *h*.
 
@@ -77,6 +77,43 @@ Quant à « Jéhovah », il n'est pas une reconstruction ratée : c'est ==l'appa
 Reste ce que l'ONT refuse de faire : rendre ==YHWH== par « le Seigneur ». Le procédé est ancien et respectable, et il a un coût que le lecteur ne peut pas voir — il ==efface la différence entre un nom propre et un titre==, et rend illisibles les pages qui jouent précisément sur cet écart, où le texte dit **ʾElohim** à un verset et ==YHWH== au suivant parce que la relation vient de changer de registre.
 
 Le nom se combine, et chaque combinaison ouvre une dimension : ==YHWH== **ʾEl ʿElyon**, quand ==ʾAvram== reconnaît dans le dieu très-haut de ==Malki-tsedeq== son propre **ʾElohim** ; **ʾEl Shaddai**, aux moments où l'impossible humain est accompli ; **ʾAdonai** ==YHWH==, quand la maîtrise souveraine est en cause ; **ʾEl Roʾi**, « **ʾEl** qui me voit » — le seul nom divin de toute la Bible donné par une femme, ==Hagar==, esclave égyptienne sans droits, seule dans un désert.
+
+## Comment il se disait peut-être
+
+Tout ce qui précède s'arrête où le témoin s'arrête. Cette section va un pas plus loin, et ce pas est ==une hypothèse==.
+
+« *Yāhūah — proposition de reconstruction phonologique retenue par l'ONT. La prononciation originelle du tétragramme demeure incertaine.* »
+
+C'est pourquoi le texte garde partout les quatre lettres, ==YHWH==. *Yāhūah* ne paraît que dans cette fiche.
+
+### La proposition
+
+Les quatre lettres se vocaliseraient יָהוּהַּ, *Yāhūah* : « ya-hou-ah », avec un souffle à la fin.
+
+    יָ    yā    le yod et son a long
+    הוּ   hū    le he, puis le waw qui porte le « ou »
+    הַּ   ah    un he qui sonne, et le petit a qui le précède
+
+Le point dans le dernier he est un ==mappiq== : il dit que la lettre s'entend. Le petit *a* est un ==patah furtif== : après un « ou », la gorge en a besoin pour atteindre une consonne du fond. On l'entend dans *rūaḥ* (רוּחַ), et devant un he dans *ʾĕlōah* (אֱלוֹהַּ).
+
+### Ce qui la soutient
+
+- ==*Yāhū* est dans les **shemot**.== Si le dernier he tombe, le petit *a* n'a plus de raison d'être : *Yāhūah* donne *Yāhū*, la forme même que portent *Yirmeyahu* et *Yeshayahu*.
+- ==Cette finale existe.== Le témoin porte 68 mots qui se ferment sur un he sonore et son petit *a*.
+- ==Un **shem** connu paraît avoir fait ce chemin.== À côté de *Yéshūaʿ* (יֵשׁוּעַ), on trouve *Yéshū* (ישו), sans l'ayin ni son petit *a*. Un ossuaire d'avant l'an 70 porte les deux formes pour le même homme. Eran Shuali y voit un indice que l'ayin final ne se disait plus, non une preuve, et une autre explication fait de *Yéshū* une forme polémique (*Revue des études juives* 179, 2020, p. 168-171). Le rapprochement avec le Nom est de l'ONT, non de lui.
+
+### Ce qui lui résiste
+
+- ==*ʾÈhyèh*.== En *Exode* 3:14, le Nom est donné avec le verbe être, et le he final d'אֶהְיֶה est muet : il n'a pas de mappiq. Si le Nom sort de ce verbe, son dernier he devrait être muet aussi, et le petit *a* disparaît. C'est l'objection la plus forte.
+- ==*Yāhū* a une autre origine possible.== L'hébreu raccourcit *yishtaḥăwèh* (יִשְׁתַּחֲוֶה, *2 Samuel* 15:32) en *yishtaḥū* (יִשְׁתַּחוּ, *Genèse* 18:2). De la même façon, *Yāhū* peut venir de *Yahwèh*.
+- ==La finale exacte manque.== Aucun mot du témoin ne se ferme sur וּהַּ.
+- ==Les dates s'écartent.== Les indices sur *Yéshū* sont du tournant de notre ère, et *Yāhū* est bien plus ancien.
+
+### Les autres propositions
+
+==Yahweh== est la reconstruction que la plupart des chercheurs retiennent. ==Yahwah== en est une autre, étudiée par Josef Tropper (*Vetus Testamentum* 51, 2001, p. 81-106). Aucune des trois ne se lit dans le témoin.
+
+Tout tient à une seule lettre : ==le dernier he sonnait-il, ou se taisait-il ?== Personne ne peut aujourd'hui le démontrer.
 
 ## Formes
 
