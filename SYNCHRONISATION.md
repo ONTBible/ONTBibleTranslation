@@ -13778,3 +13778,17 @@ fichier suit la graphie.
 | `ONTBibleTranslation` | le §1 et `context/auteur.md` |
 | `ONTBibleApp` | la ligne du tableau commun, rien d'autre |
 | `ONTBibleWebapp` | la ligne du tableau commun, rien d'autre |
+
+## 21 décembre 2026 — Yāhūah, une hypothèse dans la fiche YHWH
+
+**Ce qui traverse** : décision de l'auteur, au sélecteur. La fiche **YHWH** gagne
+une section, « Comment il se disait peut-être », qui présente *Yāhūah* (יָהוּהַּ)
+comme une hypothèse de l'ONT, avec ce qui la soutient, ce qui lui résiste, et
+Yahweh et Yahwah à côté. ==Le texte garde **YHWH** partout==, et aucun **shem**
+théophore ne change.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | `lexique/YHWH.md`, la puce du §2.5 |
+| `ONTBibleApp` | rien à coder ; ne pas écrire *Yāhūah* ailleurs que dans la fiche |
+| `ONTBibleWebapp` | rien à coder, la même règle |

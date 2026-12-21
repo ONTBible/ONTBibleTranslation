@@ -258,7 +258,11 @@ unités, sans changer une lettre : *Bereshit* passe de 483 blocs de versets à
 
 **Liste complète des termes à baliser :**
 - `**ʾElohim**` / `**ʾelohim**`
-- `**YHWH**`
+- `**YHWH**` — quatre lettres, et rien d'autre dans le texte. ==La prononciation
+  *Yāhūah* (יָהוּהַּ) est une hypothèse de l'ONT, et elle ne paraît que dans la
+  fiche `lexique/YHWH.md`==, avec les objections et les autres reconstructions.
+  Décision de l'auteur du 21 décembre 2026. Ni les versets ni les **shemot**
+  théophores ne changent.
 - `**Ruaḥ**` / `**ruaḥ**`
 - `**Nefesh**` / `**nefesh**`
 - `**Neshamah**` / `**neshamah**`
