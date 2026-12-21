@@ -58,7 +58,7 @@
 
 ## 1. QU'EST-CE QUE L'ONT ?
 
-L'ONT est une traduction et reconstruction françaises du **corpus hébreu et araméen antique** fondées sur **l'ontologie hébraïque antique fonctionnelle**. Elle a été fondée et est dirigée par son auteur — **Shāʾélyéʾl** (שָׁאֵלְיֵאל : celui qui ne refuse rien à Dieu) — en collaboration avec Claude comme co-traducteur. Voir `context/auteur.md`.
+L'ONT est une traduction et reconstruction françaises du **corpus hébreu et araméen antique** fondées sur **l'ontologie hébraïque antique fonctionnelle**. Elle a été fondée et est dirigée par son auteur — **Shāʾèlyèʾl** (שָׁאֶלְיֶאל : celui qui ne refuse rien à Dieu) — en collaboration avec Claude comme co-traducteur. Voir `context/auteur.md`.
 
 **Le principe fondamental :** Dans le monde hébreu antique, une chose n'existe pas parce qu'elle a une substance matérielle, mais parce qu'elle a une **fonction assignée, un nom, un rôle dans un système ordonné**. Créer ne signifie pas fabriquer de la matière — cela signifie ordonner, nommer, attribuer un rôle, inaugurer un espace fonctionnel. Le cosmos hébreu n'est pas une usine, c'est un Temple.
 
@@ -1555,7 +1555,7 @@ anciennes clés redirigent, et la recherche replie `ř` sur `r` et ôte les
 marques : taper *ruah* trouve *Řūaḥ*.
 
 **L'alef muet s'écrit, à sa place : après la voyelle qui le précède.** Rappelé par
-l'auteur le 21 décembre 2026, sur son propre nom : שָׁאֵלְיֵאל s'écrit *Shāʾélyéʾl*,
+l'auteur le 21 décembre 2026, sur son propre nom : שָׁאֶלְיֶאל s'écrit *Shāʾèlyèʾl*,
 דָּנִיֵּאל *Dāniyyéʾl*, בְּרֵאשִׁית *bə-řéʾshīth*, רֹאשׁ *řoʾsh*, בָּרָא *bāřāʾ*. Quand
 l'alef porte lui-même une voyelle, il s'écrit avant elle, et il s'entend : מִיכָאֵל
 *Mīkhāʾél*, שְׁאַלְתִּיאֵל *Shəʾaltīʾél*. ==La place du demi-anneau dit donc si l'alef
