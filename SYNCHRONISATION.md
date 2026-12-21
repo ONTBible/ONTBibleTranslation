@@ -65,7 +65,7 @@ aval, jamais l'inverse.
 | la palette | `Webapp/style/main.css` — `--color-nuit`, `--color-or`, `--color-accentuation` | `App/…/ONTDesignSystem/Tokens/ONTColors.swift`, qui les réécrit à la main |
 | le wordmark et la montagne | `Webapp/public/images/*.svg` | `App/app/Marque/wordmark.svg`, **copie versée** ; l'icône de l'app |
 | les captures de l'app | `App/app/Captures/` | le site, pour `public/images/app-lecture.webp` |
-| le nom public de l'auteur | partout | **Gloire Bikouta.** Jamais « Shāʾèlyèʾl », qui est interne au vault |
+| le nom public de l'auteur | partout | **Gloire Bikouta.** Jamais « Shāʾélyéʾl », qui est interne au vault |
 | les domaines | partout | `ontbible.com` porte le projet, `labibleont.com` redirige, le bundle reste `com.labibleont.ONT` |
 
 ---
@@ -13766,9 +13766,10 @@ Cette entrée ne change encore aucun texte.
 
 ## 21 décembre 2026 — le nom de l'auteur dans sa nouvelle graphie
 
-**Ce qui traverse** : l'auteur écrit son nom *Shāʾèlyèʾl* (שָׁאֵלְיֵאל), et en fixe
+**Ce qui traverse** : l'auteur écrit son nom *Shāʾélyéʾl* (שָׁאֵלְיֵאל), et en fixe
 le sens : « celui qui ne refuse rien à Dieu ». Le vault le porte au §1 et dans
-`context/auteur.md`. La règle ne change pas ailleurs : ==partout où un lecteur
+`context/auteur.md`. Le §2.9 dit désormais où se place l'alef muet : après la
+voyelle qui le précède (*Dāniyyéʾl*). La règle du nom public ne change pas ailleurs : ==partout où un lecteur
 lit, le nom public est Gloire Bikouta==. La ligne du tableau en tête de ce
 fichier suit la graphie.
 

@@ -1233,7 +1233,8 @@ texte du corpus ne change encore.
     vers         lambda-corpus
     état         ouverte
 
-**Pourquoi.** L'auteur écrit son nom *Shāʾèlyèʾl* et en fixe le sens. Au
+**Pourquoi.** L'auteur écrit son nom *Shāʾélyéʾl* et en fixe le sens. Au
 sélecteur, il garde ce nom dans le vault public. Closes #274.
 
-**Ce que ça engage.** Le §1, `context/auteur.md` et une ligne du tableau commun.
+**Ce que ça engage.** Le §1, `context/auteur.md`, une ligne du tableau commun, et
+la place de l'alef muet au §2.9 (*Dāniyyéʾl*).

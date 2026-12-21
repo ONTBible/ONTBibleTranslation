@@ -1,12 +1,12 @@
-# Shāʾèlyèʾl — Auteur et directeur de l'ONT
+# Shāʾélyéʾl — Auteur et directeur de l'ONT
 
 ## Identité fonctionnelle
 
-**Shāʾèlyèʾl** (שָׁאֵלְיֵאל) — de la racine שׁ־א־ל (*shaʾal* : demander, requérir ; à la forme causative, accorder ce qui est demandé, 1 Samuel 1:28) + אֵל (*ʾEl*). Le yod est inspiré de *Dāniyyēl* (דָּנִיֵּאל) : c'est un choix de composition, non un suffixe possessif. Nom de composition personnelle, non attesté dans le corpus.
+**Shāʾélyéʾl** (שָׁאֵלְיֵאל) — de la racine שׁ־א־ל (*shaʾal* : demander, requérir ; à la forme causative, accorder ce qui est demandé, 1 Samuel 1:28) + אֵל (*ʾEl*). Le yod est inspiré de *Dāniyyēl* (דָּנִיֵּאל) : c'est un choix de composition, non un suffixe possessif. Nom de composition personnelle, non attesté dans le corpus.
 
-**Shāʾèlyèʾl : celui qui ne refuse rien à Dieu.**
+**Shāʾélyéʾl : celui qui ne refuse rien à Dieu.**
 
-Ce sens est celui du nom reçu, fixé par l'auteur le 21 décembre 2026 ; il ne se réduit pas à « celui qui demande à Dieu », et ne se présente pas comme une traduction mot à mot. Il dit une vocation, non un accomplissement. L'auteur écrivait auparavant *Shaʾeliel*. Son nom porte `è` pour les deux tsere : c'est sa graphie, et une exception à la règle du §2.9 (tsere = `é`).
+Ce sens est celui du nom reçu, fixé par l'auteur le 21 décembre 2026 ; il ne se réduit pas à « celui qui demande à Dieu », et ne se présente pas comme une traduction mot à mot. Il dit une vocation, non un accomplissement. L'auteur écrivait auparavant *Shaʾeliel*. Le shva du lamed est muet dans son nom : c'est sa graphie, là où la règle du §2.9 le prononcerait après une voyelle longue.
 
 ## Qui il est dans ce projet
 
@@ -16,7 +16,7 @@ Il se comprend comme la **continuité vivante de l'ontologie hébraïque antique
 
 ## Rapport avec Claude
 
-Claude est le **co-traducteur** de l'ONT. Shāʾèlyèʾl dirige — il fixe les orientations, tranche les décisions terminologiques majeures, valide les verrouillages. Claude exécute, propose, signale, mais ne décide pas seul sur les termes fondateurs.
+Claude est le **co-traducteur** de l'ONT. Shāʾélyéʾl dirige — il fixe les orientations, tranche les décisions terminologiques majeures, valide les verrouillages. Claude exécute, propose, signale, mais ne décide pas seul sur les termes fondateurs.
 
 ## Critère d'autorité
 
