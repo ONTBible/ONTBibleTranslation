@@ -1226,3 +1226,15 @@ correction d'un fait. Closes #270.
 
 **Ce que ça engage.** Une section du §2.9 et `scripts/translitterer.py`. Aucun
 texte du corpus ne change encore.
+
+## #275 · Le nom de l'auteur dans sa nouvelle graphie
+
+    ouverte le   21 décembre 2026, par le vault
+    vers         lambda-corpus
+    état         ouverte
+
+**Pourquoi.** L'auteur écrit son nom *Shāʾèlyèʾl* et en fixe le sens. Au
+sélecteur, il garde ce nom dans le vault public. Closes #274.
+
+**Ce que ça engage.** Le §1, `context/auteur.md`, une ligne du tableau commun, et
+la place de l'alef muet au §2.9 (*Dāniyyéʾl*).

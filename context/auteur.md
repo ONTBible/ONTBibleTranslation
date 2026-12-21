@@ -1,10 +1,12 @@
-# Shaʾeliel — Auteur et directeur de l'ONT
+# Shāʾèlyèʾl — Auteur et directeur de l'ONT
 
 ## Identité fonctionnelle
 
-**Shaʾeliel** — de שָׁאַל (*shaʾal* : interroger, sonder, demander jusqu'au fond) + אֵל (*El* : Elohim).
+**Shāʾèlyèʾl** (שָׁאֶלְיֶאל) — de la racine שׁ־א־ל (*shaʾal* : demander, requérir ; à la forme causative, accorder ce qui est demandé, 1 Samuel 1:28) + אֵל (*ʾEl*). Le yod est inspiré de *Dāniyyēl* (דָּנִיֵּאל) : c'est un choix de composition, non un suffixe possessif. Nom de composition personnelle, non attesté dans le corpus.
 
-**Shaʾeliel : celui qui interroge Elohim jusqu'à ce que le réel rende ce qu'il cache.**
+**Shāʾèlyèʾl : celui qui ne refuse rien à Dieu.**
+
+Ce sens est celui du nom reçu, fixé par l'auteur le 21 décembre 2026 ; il ne se réduit pas à « celui qui demande à Dieu », et ne se présente pas comme une traduction mot à mot. Il dit une vocation, non un accomplissement. L'auteur écrivait auparavant *Shaʾeliel*. Les deux voyelles sont des segol, et le shva du lamed est muet : la graphie suit la règle du §2.9 sans exception.
 
 ## Qui il est dans ce projet
 
@@ -14,7 +16,7 @@ Il se comprend comme la **continuité vivante de l'ontologie hébraïque antique
 
 ## Rapport avec Claude
 
-Claude est le **co-traducteur** de l'ONT. Shaʾeliel dirige — il fixe les orientations, tranche les décisions terminologiques majeures, valide les verrouillages. Claude exécute, propose, signale, mais ne décide pas seul sur les termes fondateurs.
+Claude est le **co-traducteur** de l'ONT. Shāʾèlyèʾl dirige — il fixe les orientations, tranche les décisions terminologiques majeures, valide les verrouillages. Claude exécute, propose, signale, mais ne décide pas seul sur les termes fondateurs.
 
 ## Critère d'autorité
 

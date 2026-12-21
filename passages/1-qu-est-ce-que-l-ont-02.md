@@ -1,6 +1,6 @@
 # 1. QU'EST-CE QUE L'ONT ?
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 1. QU'EST-CE QUE L'ONT ? », partie 2. Empreinte de la section : `a040d3bef8911e81`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 1. QU'EST-CE QUE L'ONT ? », partie 2. Empreinte de la section : `d75b733f76847b61`. Régénérer : `python3 knowledge/decouper.py`.*
 
 | Catégorie | Mode ontologique | Fonction |
 |---|---|---|
