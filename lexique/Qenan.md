@@ -1,32 +1,31 @@
-# Qenan
+# Qénān
 
 ## Prononciation
 
-*Qe-NAN* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*qé-NAN* — on appuie sur *NAN*.
 
-Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
+- *q* : un *k* fait tout au fond de la bouche, contre la luette.
+- *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » de « bon » ni le « an » de « banc ».
+## Le shém
 
-## Le shem
-
-Le nom est bâti sur la racine de *qanah* (*qanah* / קָנָה) — obtenir, et répondre de ce qu'on tient. La même que celle de [[Qayin]]. C'est le fait qui demande d'être relevé, parce qu'il est facile à manquer et qu'il porte tout : ==un homme de la lignée de [[Shet]] porte le nom du premier meurtrier==, à une lettre près.
+Le nom est bâti sur la racine de *qānāh* (*qānāh* / קָנָה) — obtenir, et répondre de ce qu'on tient. La même que celle de [[Qayin]]. C'est le fait qui demande d'être relevé, parce qu'il est facile à manquer et qu'il porte tout : ==un homme de la lignée de [[Shet|Shéth]] porte le nom du premier meurtrier==, à une lettre près.
 
 ## Ce que la répétition dit
 
-Le corpus construit deux généalogies parallèles, et il y met délibérément des noms qui se répondent. [[Ḥanokh-fils-de-Qayin]] et [[Ḥanokh-qui-marche-avec-ʾElohim]]. [[Lamekh-fils-de-Metoushael]] et [[Lamekh-fils-de-Metoushelaḥ]]. [[Metoushaʾel]] et [[Metoushelaḥ]]. Et ici [[Qayin]] et ==Qenan==.
+Le corpus construit deux généalogies parallèles, et il y met délibérément des noms qui se répondent. [[Ḥanokh-fils-de-Qayin]] et [[Ḥanokh-qui-marche-avec-ʾElohim]]. [[Lamekh-fils-de-Metoushael]] et [[Lamekh-fils-de-Metoushelaḥ]]. [[Metoushaʾel|Məthūshāʾél]] et [[Metoushelaḥ|Məthūshèlaḥ]]. Et ici [[Qayin]] et ==Qénān==.
 
 Ce n'est pas une pauvreté d'invention : c'est ==une thèse sur l'humanité==. La glose du corpus le dit — « *l'humanité reste une, même divisée* ». Les deux lignées ne sont pas deux espèces, l'une mauvaise et l'autre bonne. Elles portent les mêmes noms, et se distinguent par ==ce qu'elles font==.
 
-Car la différence est là, et elle est nette. La ligne de [[Qayin]] bâtit, forge, chante la vengeance. Celle de [[Shet]] — celle de ==Qenan== — est celle où, au temps d'[[ʾEnosh]], ==l'on commence à invoquer le **Shem** de **YHWH**==.
+Car la différence est là, et elle est nette. La ligne de [[Qayin]] bâtit, forge, chante la vengeance. Celle de [[Shet|Shéth]] — celle de ==Qénān== — est celle où, au temps d'[[ʾĔnōsh]], ==l'on commence à invoquer le **Shém** de **YHWH**==.
 
-Le même **shem** d'acquisition, deux fois. D'un côté un homme qui perd toute prise. De l'autre un maillon d'une ligne qui appelle.
+Le même **shém** d'acquisition, deux fois. D'un côté un homme qui perd toute prise. De l'autre un maillon d'une ligne qui appelle.
 
 ## Voir aussi
 
-Sa ligne : [[ʾEnosh]] son père, [[Mahalalʾel]] son fils, puis [[Yered]], [[Ḥanokh-qui-marche-avec-ʾElohim]], [[Metoushelaḥ]], [[Lamekh-fils-de-Metoushelaḥ]], [[Noaḥ]].
+Sa ligne : [[ʾĔnōsh]] son père, [[Mahălalʾél]] son fils, puis [[Yèřèd]], [[Ḥanokh-qui-marche-avec-ʾElohim]], [[Metoushelaḥ|Məthūshèlaḥ]], [[Lamekh-fils-de-Metoushelaḥ]], [[Noaḥ]].
 
-Le **shem** dont il porte la racine : [[Qayin]].
+Le **shém** dont il porte la racine : [[Qayin]].
 
 ## Source
 

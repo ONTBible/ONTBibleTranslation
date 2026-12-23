@@ -1,6 +1,6 @@
 # 2.6 Les noms des livres bibliques
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 2. Empreinte de la section : `c6ecf83d849d125b`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 2. Empreinte de la section : `59b82d49be42e901`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Où se corrige le nom d'un livre — depuis le 16 décembre 2026.** Le titre que
 les apps et le site affichent, comme le nom court, se lit dans
@@ -15,32 +15,32 @@ change rien à l'écran.
 **Répertoire des noms hébraïques — Torah :**
 | Nom français | Nom hébreu | Translittération | Hébreu |
 |---|---|---|---|
-| Genèse | *Bereshit* | Bereshit | בְּרֵאשִׁית |
-| Exode | *Shemot* | Shemot | שְׁמוֹת |
-| Lévitique | *Vayiqra* | Vayiqra | וַיִּקְרָא |
-| Nombres | *Bemidbar* | Bemidbar | בְּמִדְבַּר |
-| Deutéronome | *Devarim* | Devarim | דְּבָרִים |
+| Genèse | *Bə-řéʾshīth* | Bə-řéʾshīth | בְּרֵאשִׁית |
+| Exode | *Shəmōth* | Shəmōth | שְׁמוֹת |
+| Lévitique | *Wa-yiqřāʾ* | Wa-yiqřāʾ | וַיִּקְרָא |
+| Nombres | *Bə-midbař* | Bə-midbař | בְּמִדְבַּר |
+| Deutéronome | *Dəvāřīm* | Dəvāřīm | דְּבָרִים |
 
 **Répertoire des noms hébraïques — Neviʾim (Prophètes) :**
 | Nom français | Translittération | Hébreu |
 |---|---|---|
-| Josué | *Yehoshua* | יְהוֹשֻׁעַ |
-| Juges | *Shoftim* | שֹׁפְטִים |
-| Samuel (1-2) | *Shemuel* | שְׁמוּאֵל |
-| Rois (1-2) | *Melakhim* | מְלָכִים |
-| Ésaïe | *Yeshayahu* | יְשַׁעְיָהוּ |
-| Jérémie | *Yirmeyahu* | יִרְמְיָהוּ |
-| Lamentations | *Ekha* | אֵיכָה | Décision ONT : placé en Neviʾim après *Yirmeyahu* (lien fonctionnel et historique direct), et non dans les Ketouvim — le regroupement des Megillot est rabbinique post-70 CE, pas Second Temple |
-| Ézéchiel | *Yehezqel* | יְחֶזְקֵאל |
-| Osée | *Hoshea* | הוֹשֵׁעַ |
-| Joël | *Yoel* | יוֹאֵל |
-| Amos | *Amos* | עָמוֹס |
-| Abdias | *Ovadyah* | עֹבַדְיָה |
-| Jonas | *Yonah* | יוֹנָה |
-| Michée | *Mikhah* | מִיכָה |
-| Nahoum | *Nahum* | נַחוּם |
-| Habacuc | *Havaquq* | חֲבַקּוּק |
-| Sophonie | *Tsefanyah* | צְפַנְיָה |
-| Aggée | *Haggai* | חַגַּי |
-| Zacharie | *Zekharyah* | זְכַרְיָה |
-| Malachie | *Malʾakhi* | מַלְאָכִי |
+| Josué | *Yəhōshuaʿ* | יְהוֹשֻׁעַ |
+| Juges | *Shofətīm* | שֹׁפְטִים |
+| Samuel (1-2) | *Shəmūʾél* | שְׁמוּאֵל |
+| Rois (1-2) | *Məlākhīm* | מְלָכִים |
+| Ésaïe | *Yəshaʿyāhū* | יְשַׁעְיָהוּ |
+| Jérémie | *Yiřməyāhū* | יִרְמְיָהוּ |
+| Lamentations | *ʾÉkhāh* | אֵיכָה | Décision ONT : placé en Neviʾim après *Yirmeyahu* (lien fonctionnel et historique direct), et non dans les Ketouvim — le regroupement des Megillot est rabbinique post-70 CE, pas Second Temple |
+| Ézéchiel | *Yəḥèzqéʾl* | יְחֶזְקֵאל |
+| Osée | *Hōshéaʿ* | הוֹשֵׁעַ |
+| Joël | *Yōʾél* | יוֹאֵל |
+| Amos | *ʿĀmōs* | עָמוֹס |
+| Abdias | *ʿOvadyāh* | עֹבַדְיָה |
+| Jonas | *Yōnāh* | יוֹנָה |
+| Michée | *Mīkhāh* | מִיכָה |
+| Nahoum | *Naḥūm* | נַחוּם |
+| Habacuc | *Ḥăvaqqūq* | חֲבַקּוּק |
+| Sophonie | *Tsəfanyāh* | צְפַנְיָה |
+| Aggée | *Ḥaggay* | חַגַּי |
+| Zacharie | *Zəkhařyāh* | זְכַרְיָה |
+| Malachie | *Malʾākhī* | מַלְאָכִי |

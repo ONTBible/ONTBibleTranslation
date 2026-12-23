@@ -1,26 +1,29 @@
-# Lehavim
+# Ləhāvīm
 
 ## Prononciation
 
-*Le-ha-VIM* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*le-ha-VIM* — on appuie sur *VIM*.
 
-Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==.
+- *le* : un *e* très bref, presque avalé.
+- *h* : un vrai souffle, comme dans l'anglais *house*.
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
+- *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shem
+## Le shém
 
-De *lahav* (*lahav* / לַהַב) — ==la flamme==, et aussi ==la lame== : ce qui brille et ce qui tranche, dans un seul mot. Le **shem** porte donc une double résonance de ==feu et de tranchant==.
+De *lahav* (*lahav* / לַהַב) — ==la flamme==, et aussi ==la lame== : ce qui brille et ce qui tranche, dans un seul mot. Le **shém** porte donc une double résonance de ==feu et de tranchant==.
 
 ## Ce que le corpus en fait
 
-Peut-être les Libyens de l'occident. Ce que le nom apporte à la lignée est ==sa dimension guerrière==, dans son extension vers le couchant. La maison de [[Mitsrayim]] n'est pas seulement celle des greniers et des chantiers : elle porte aussi ==ce qui coupe==.
+Peut-être les Libyens de l'occident. Ce que le nom apporte à la lignée est ==sa dimension guerrière==, dans son extension vers le couchant. La maison de [[Mitsřayim]] n'est pas seulement celle des greniers et des chantiers : elle porte aussi ==ce qui coupe==.
 
-Le corpus ne les reprend pas ailleurs. Le **shem** parle seul, et c'est tout ce qu'on peut en dire sans inventer.
+Le corpus ne les reprend pas ailleurs. Le **shém** parle seul, et c'est tout ce qu'on peut en dire sans inventer.
 
 ## Voir aussi
 
-Sa maison : [[Mitsrayim]] son père, [[Ḥam]] son grand-père ; ses frères [[Loudim]], [[ʿAnamim]], [[Naftuḥim]], [[Patrusim]], [[Kasluḥim]].
+Sa maison : [[Mitsřayim]] son père, [[Ḥām]] son grand-père ; ses frères [[Loudim|Lūdīm]], [[ʿĂnāmīm]], [[Naftuḥīm]], [[Patrusim|Pathřusīm]], [[Kasluḥīm]].
 
-La même couleur dans la lignée : [[Put]], les guerriers.
+La même couleur dans la lignée : [[Pūt]], les guerriers.
 
 ## Source
 

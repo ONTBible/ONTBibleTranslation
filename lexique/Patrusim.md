@@ -1,26 +1,30 @@
-# Patrusim
+# Pathřusīm
 
 ## Prononciation
 
-*Pat-rou-SIM* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*path-řou-SIM* — on appuie sur *SIM*.
 
-Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de « lune ».
+- *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ou* : comme dans « loup ».
+- *s* : celui de « sac », même entre deux voyelles.
+- *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shem
+## Le shém
 
-(*Patrusim* / פַּתְרֻסִים) — ==Patros==, la Haute [[Mitsrayim]] : le pays du midi, en amont du fleuve. Avec [[Naftuḥim]], il forme l'autre moitié du duel que porte le **shem** de son père.
+(*Pathřusīm* / פַּתְרֻסִים) — ==Pathřōs==, la Haute [[Mitsřayim]] : le pays du midi, en amont du fleuve. Avec [[Naftuḥīm]], il forme l'autre moitié du duel que porte le **shém** de son père.
 
 ## Ce que le corpus en fait
 
 Il revient dans un texte qui change tout à son statut.
 
-*Ésaïe* 11:11 place ==Patros== parmi ==les lieux depuis lesquels **YHWH** rassemblera les restes de son peuple==. Une région d'Égypte, rangée dans la lignée de [[Ḥam]], devient ==un point d'où l'on revient==. C'est un motif que la table des nations rend possible et qu'il faut savoir lire : ==les peuples nommés ici ne sont pas rangés pour être écartés==. Ils sont rangés, et le corpus les reprend ensuite — les uns comme instruments, les autres comme lieux de dispersion, quelques-uns comme sources de présents.
+*Ésaïe* 11:11 place ==Pathřōs== parmi ==les lieux depuis lesquels **YHWH** rassemblera les restes de son peuple==. Une région d'Égypte, rangée dans la lignée de [[Ḥām]], devient ==un point d'où l'on revient==. C'est un motif que la table des nations rend possible et qu'il faut savoir lire : ==les peuples nommés ici ne sont pas rangés pour être écartés==. Ils sont rangés, et le corpus les reprend ensuite — les uns comme instruments, les autres comme lieux de dispersion, quelques-uns comme sources de présents.
 
 ## Voir aussi
 
-Sa maison : [[Mitsrayim]] son père, [[Ḥam]] son grand-père ; son pendant du septentrion, [[Naftuḥim]].
+Sa maison : [[Mitsřayim]] son père, [[Ḥām]] son grand-père ; son pendant du septentrion, [[Naftuḥīm]].
 
-Où le corpus le reprend : *Yeshayahu* 11, le rassemblement des restes.
+Où le corpus le reprend : *Yəshaʿyāhū* 11, le rassemblement des restes.
 
 ## Source
 

@@ -1,30 +1,28 @@
-# Giḥon
+# Gīḥōn
 
 ## Prononciation
 
-*gui-ḤON* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*gi-ḤON* — on appuie sur *ḤON*.
 
-Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==.
+- *g* : toujours dur, comme dans « gare ».
+- *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
+- *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de « lune ».
+## Le shém
 
-La voyelle devant le *n* ==n'est pas nasale== : on détache, jamais le « on » de « bon » ni le « an » de « banc ».
-
-## Le shem
-
-De *giaḥ* (*giaḥ* / גִּיחַ) — ==jaillir, sourdre avec force==. Comme [[Pishon]], ==le nom dit le mouvement de l'eau== plutôt qu'un lieu.
+De *gīaḥ* (*gīaḥ* / גִּיחַ) — ==jaillir, sourdre avec force==. Comme [[Pīshōn]], ==le nom dit le mouvement de l'eau== plutôt qu'un lieu.
 
 ## Ce que le corpus en fait
 
-Second des quatre fleuves d'ʿEden. Il entoure ==le pays de [[Koush]]==. Les quatre fleuves posent une géographie qui ne se laisse pas cartographier : le [[Ḥiddeqel]] et le [[Prat]] sont réels et connus, le ==Guihon== et le [[Pishon]] ne le sont pas. ==Le corpus ne s'en explique pas.== Il donne quatre noms, deux qu'on peut suivre et deux qu'on ne peut pas, et la règle de l'ONT est de ne pas résoudre ce que le texte laisse ainsi.
+Second des quatre fleuves d'ʿÉdèn. Il entoure ==le pays de [[Koush|Kūsh]]==. Les quatre fleuves posent une géographie qui ne se laisse pas cartographier : le [[Ḥiddèqèl]] et le [[Prat|Pəřāth]] sont réels et connus, le ==Guihon== et le [[Pīshōn]] ne le sont pas. ==Le corpus ne s'en explique pas.== Il donne quatre noms, deux qu'on peut suivre et deux qu'on ne peut pas, et la règle de l'ONT est de ne pas résoudre ce que le texte laisse ainsi.
 
-Le **shem** reviendra pour ==la source de Yeroushalayim==, celle où Shelomo sera oint roi. Le corpus ne relie pas les deux.
+Le **shém** reviendra pour ==la source de Yeroushalayim==, celle où Shelomo sera oint roi. Le corpus ne relie pas les deux.
 
 ## Voir aussi
 
-Les autres fleuves : [[Pishon]], [[Ḥiddeqel]], [[Prat]].
+Les autres fleuves : [[Pīshōn]], [[Ḥiddèqèl]], [[Prat|Pəřāth]].
 
-Ce qu'il entoure : le pays de [[Koush]].
+Ce qu'il entoure : le pays de [[Koush|Kūsh]].
 
 ## Source
 

@@ -1,39 +1,41 @@
-# Ḥiwwi
+# Ḥiwwī
 
 ## Prononciation
 
-*Ḥiw-WI* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*ḥiw-WI* — on appuie sur *WI*.
 
-Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
+- *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
+- *w* : le *w* de « week-end », lèvres arrondies.
+- *ww* : on reste un instant sur la lettre.
 
-## Le shem
+## Le shém
 
-(*Ḥiwwi* / הַחִוִּי) — ==les Hivvites==, peuple kenaʿani réparti en plusieurs points du pays.
+(*Ḥiwwī* / הַחִוִּי) — ==les Hivvites==, peuple kənaʿănī réparti en plusieurs points du pays.
 
 ## Ce que le corpus en fait
 
 Le corpus leur donne un trait qui ne varie pas : ==ils survivent par la ruse==.
 
-*Yehoshua* 9 : ce sont eux, les Guiveonites, qui viennent avec des outres crevées et du pain sec en disant venir de très loin — et qui obtiennent une alliance que Yehoshuaʿ ne peut plus rompre quand il découvre le mensonge. Ils sont ==les seuls des sept peuples à n'être pas dépossédés==, et ils le doivent à une tromperie.
+*Yəhōshuaʿ* 9 : ce sont eux, les Guiveonites, qui viennent avec des outres crevées et du pain sec en disant venir de très loin — et qui obtiennent une alliance que Yəhōshuaʿ ne peut plus rompre quand il découvre le mensonge. Ils sont ==les seuls des sept peuples à n'être pas dépossédés==, et ils le doivent à une tromperie.
 
-*Bereshit* 34 : Shekhem fils de Ḥamor est un Ḥiwwi, et l'affaire tourne mal dans l'autre sens — la ruse vient alors des fils de Yaʿaqov.
+*Bə-řéʾshīth* 34 : Shəkhèm fils de Ḥămōř est un Ḥiwwī, et l'affaire tourne mal dans l'autre sens — la ruse vient alors des fils de Yaʿăqov.
 
 Le corpus ne moralise ni l'un ni l'autre. Il enregistre ==une constante== : ce peuple-là ne tient pas par la force.
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père. Ses frères kenaʿani : [[Tsidon]], [[Ḥet]], [[Yevousi]], [[ʾEmori]], [[Girgashi]], [[Ḥiwwi]], [[ʿArqi]], [[Sini]], [[ʾArwadi]], [[Tsemari]], [[Ḥamati]].
+Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père. Ses frères kənaʿănī : [[Tsīdon]], [[Ḥet|Ḥéth]], [[Yevousi|Yəvūsī]], [[ʾĔmořī]], [[Giřgāshī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Tsemari|Tsəmāřī]], [[Ḥamati|Ḥămāthī]].
 
-Où le corpus les reprend : *Yehoshua* 9, et *Bereshit* 34.
+Où le corpus les reprend : *Yəhōshuaʿ* 9, et *Bə-řéʾshīth* 34.
 
 ## Source
 
 2340 · חִוִּי
 
 ==Forme dérivée, et non attestée.== Le témoin n'écrit ce gentilé
-==qu'à l'article== — `הַחִוִּי` à *Bereshit 10:17* et partout ailleurs. La forme de
+==qu'à l'article== — `הַחִוִּי` à *Bə-řéʾshīth 10:17* et partout ailleurs. La forme de
 dictionnaire est donc ==reconstruite==, non relevée, et la fiche le déclare
-plutôt que de le taire. Le précédent est celui de **ḥuqqah**, dont aucun
+plutôt que de le taire. Le précédent est celui de **ḥuqqāh**, dont aucun
 verset ne porte la forme de base.
 
 ==Ce qui a été ôté, et selon quelle règle.== L'article hébreu redouble la

@@ -1,34 +1,33 @@
-# Mikhaʾel
+# Mīkhāʾél
 
 ## Prononciation
 
-*Mi-kha-ʾEL* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*mi-kha-ʾÉL* — on appuie sur *ʾÉL*.
 
-Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allemand *Bach*. ==Ni un *k*, ni un « ch » de « chat »==.
+- *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
+- *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syllabe==, comme dans « ah ! ah ! » prononcé nettement.
+## Le shém
 
-## Le shem
+(*Mīkhāʾél* / מִיכָאֵל). Un nom qui est ==une question==, et c'est rare : *mi* — qui — *kha* — comme — *ʾÉl*.
 
-(*Mikhaʾel* / מִיכָאֵל). Un nom qui est ==une question==, et c'est rare : *mi* — qui — *kha* — comme — *ʾEl*.
-
-==Qui est comme **ʾEl** ?==
+==Qui est comme **ʾÉl** ?==
 
 Ce n'est pas une affirmation de supériorité. C'est ==une interrogation portée en permanence==, et celui qui s'appelle ainsi la pose à chaque fois qu'on le nomme.
 
 ## Ce que le corpus en fait
 
-Il est ==le premier **malʾakh** nommé de l'ONT==, dans *Toledot Adam ve-Ḥawwah*, et le corpus le donne ==posté à la garde==. Un **malʾakh** n'est pas défini par sa nature mais ==par sa mission== — de *laʾakh*, envoyer. Qu'il porte un nom ne change pas cela : il reste ==l'envoyé-mandaté==, et son **shem** est un nom propre, non un intraduisible. C'est une distinction que le §2.5 tient : `**malʾakh**` est la fonction, ==Mikhaʾel== est celui qui l'exerce. Le corpus nomme peu d'envoyés ; quand il le fait, ==il ouvre une décision qui revient à l'auteur==.
+Il est ==le premier **malʾākh** nommé de l'ONT==, dans *Tōlədōth ʾĀdām wə-Ḥawwāh*, et le corpus le donne ==posté à la garde==. Un **malʾākh** n'est pas défini par sa nature mais ==par sa mission== — de *lākh*, envoyer. Qu'il porte un nom ne change pas cela : il reste ==l'envoyé-mandaté==, et son **shém** est un nom propre, non un intraduisible. C'est une distinction que l'ONT tient : `**malʾākh**` est la fonction, ==Mīkhāʾél== est celui qui l'exerce. Le corpus nomme peu d'envoyés ; quand il le fait, ==il ouvre une décision qui revient à l'auteur==.
 
-Dans la tradition qui suit, il sera l'un des quatre du Conseil céleste, avec [[Rafaʾel]].
+Dans la tradition qui suit, il sera l'un des quatre du Conseil céleste, avec [[Řāfāʾél]].
 
 ## Voir aussi
 
-Les autres envoyés nommés : [[Rafaʾel]], et [[Yahoʾel]] dans le *Ḥazon Avraham*.
+Les autres envoyés nommés : [[Řāfāʾél]], et [[Yahōʾél]] dans le *Ḥăzōn ʾAvřāhām*.
 
-Ce qu'il exerce : la fonction de **malʾakh**.
+Ce qu'il exerce : la fonction de **malʾākh**.
 
-Ceux qui gardent avec lui : les **keruvim**.
+Ceux qui gardent avec lui : les **kəřuvīm**.
 
 ## Source
 

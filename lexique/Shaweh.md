@@ -1,25 +1,27 @@
-# Shaweh
+# Shāwéh
 
 ## Prononciation
 
-*Sha-WEH* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*sha-WÉ* — on appuie sur *WÉ*.
 
-Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
+- *sh* : le « ch » de « chat ».
+- *w* : le *w* de « week-end », lèvres arrondies.
+- *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shem
+## Le shém
 
-(*Shaweh* / שָׁוֵה) dit ==la plaine==, l'espace égal. Le texte l'appelle ==la vallée de Shaweh==, et précise : ==c'est la vallée du roi==.
+(*Shāwéh* / שָׁוֵה) dit ==la plaine==, l'espace égal. Le texte l'appelle ==la vallée de Shāwéh==, et précise : ==c'est la vallée du roi==.
 
 ## Ce que le corpus en fait
 
 C'est ==là que tout converge==, et le chapitre y place ses deux scènes décisives.
 
-[[ʾAvraham]] revient de la poursuite. Le roi de [[Sedom]] sort à sa rencontre ==dans la vallée de Shaweh==. Et [[Malki-tsedeq]], roi de [[Shalem]], y sort aussi — avec ==du pain et du vin== —, et il le dote au nom de **ʾEl ʿElyon**.
+[[ʾAvřāhām]] revient de la poursuite. Le roi de [[Sedom|Sədom]] sort à sa rencontre ==dans la vallée de Shāwéh==. Et [[Malkī-tsèdèq]], roi de [[Shālém]], y sort aussi — avec ==du pain et du vin== —, et il le dote au nom de **ʾÉl ʿÈlyōn**.
 
-Deux rois viennent au même endroit. ==L'un apporte, l'autre propose un partage.== [[ʾAvraham]] reçoit du premier, donne le dixième de tout, et ne prend rien du second.
+Deux rois viennent au même endroit. ==L'un apporte, l'autre propose un partage.== [[ʾAvřāhām]] reçoit du premier, donne le dixième de tout, et ne prend rien du second.
 
 Le corpus met les deux rencontres dans la même vallée et ne les commente pas. ==La disposition est le commentaire.==
 
 ## Voir aussi
 
-Qui s'y rencontre : [[ʾAvraham]], [[Beraʿ]] roi de [[Sedom]], et [[Malki-tsedeq]] roi de [[Shalem]].
+Qui s'y rencontre : [[ʾAvřāhām]], [[Bèřaʿ]] roi de [[Sedom|Sədom]], et [[Malkī-tsèdèq]] roi de [[Shālém]].

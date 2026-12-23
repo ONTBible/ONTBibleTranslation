@@ -2,17 +2,16 @@
 
 ## Prononciation
 
-*Zou-che-OUS* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*zou-che-ous* — le texte ne dit pas sur quelle syllabe on appuie.
 
-Le *ch* est ==le х du slavon==, et non le het de l'hébreu : un frottement contre le voile du palais, celui du *ch* allemand de *Bach* ou de la *jota* espagnole. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
+- *ch* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais. Jamais le « ch » de « chat ».
+- *ou* : comme dans « loup ».
 
-==On prononce ici le témoin qu'on possède.== Et il faut dire pourquoi, parce que ce mot est le seul du lexique où la question se pose ainsi : ==le témoin de ce nom n'est pas hébreu==. Voir plus bas.
-
-Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de « lune ».
+==Le témoin de ce nom n'est pas hébreu, il est slavon== : on prononce ici ce qu'il porte. La suite dit pourquoi.
 
 ## Le dieu d'or, et pourquoi il gagne
 
-Il appartient à [[Haran]], le frère d'[[ʾAvraham]], et il se tient dans le temple consacré. Quand l'enfant veut montrer à son père que son propre dieu ne vaut rien, c'est celui-ci qu'il met dans l'autre plateau.
+Il appartient à [[Hāřān]], le frère d'[[ʾAvřāhām]], et il se tient dans le temple consacré. Quand l'enfant veut montrer à son père que son propre dieu ne vaut rien, c'est celui-ci qu'il met dans l'autre plateau.
 
 L'argument est d'un artisan, et il est imparable dans ses propres termes : ==Zucheus== est fait d'or, « *que les gens estiment beaucoup* », et quand il vieillira ==on le refondra==. [[Merumath]], lui, est de pierre : abîmé, il ne sera pas renouvelé.
 
@@ -20,24 +19,24 @@ Ce qui décide de la dignité d'un dieu, dans cette maison, c'est donc ==sa rép
 
 ## L'échelle qu'il sert à monter, et qui casse
 
-[[ʾAvraham]] ne conteste pas encore. ==Il se sert de l'échelle== : l'or au-dessus de l'argent, l'argent au-dessus de la pierre, la pierre au-dessus du bois. Il la mène jusqu'où elle casse — et elle casse en haut, parce que celui qui s'y trouve est seulement ==plus cher==.
+[[ʾAvřāhām]] ne conteste pas encore. ==Il se sert de l'échelle== : l'or au-dessus de l'argent, l'argent au-dessus de la pierre, la pierre au-dessus du bois. Il la mène jusqu'où elle casse — et elle casse en haut, parce que celui qui s'y trouve est seulement ==plus cher==.
 
 C'est alors qu'il en change et passe aux éléments : le feu, l'eau, la terre, les luminaires. Là non plus il ne trouvera personne, et il finira par demander que celui qu'il cherche ==se laisse voir de lui-même==.
 
 ## Ce que la fiche porte, et ce qui reste à venir
 
-Elle repose sur le chapitre VI du *Ḥazon Avraham*. Aucun **shem** hébreu n'est proposé : la forme ne nous vient que du slavon, et la chaîne ne donne rien à remonter.
+Elle repose sur le chapitre VI du *Ḥăzōn ʾAvřāhām*. Aucun **shém** hébreu n'est proposé : la forme ne nous vient que du slavon, et la chaîne ne donne rien à remonter.
 
 ## Ce que le nom ne peut plus dire
 
-Ce nom ne nous parvient ==par aucun témoin hébreu==. Le *Ḥazon Avraham* n'existe que dans une seule langue, et ce n'est pas la sienne :
+Ce nom ne nous parvient ==par aucun témoin hébreu==. Le *Ḥăzōn ʾAvřāhām* n'existe que dans une seule langue, et ce n'est pas la sienne :
 
     hébreu (perdu)  →  grec (perdu)  →  slavon (conservé)  →  ONT
        ~Iᵉʳ s.          Iᵉʳ-IXᵉ s.        XIVᵉ s. et suiv.
 
 ==Et le passage par le grec a détruit l'information qui nous intéresserait.== Le grec ==n'a aucune pharyngale== : il n'a pas de son pour le ח. Au passage, le het et le khaf tombent donc sur ==un seul signe==, le chi — quand ils ne tombent pas dans le vide :
 
-    רָחֵל   Raḥel    →   Ραχηλ      le het devient χ
+    רָחֵל   Řāḥél    →   Ραχηλ      le het devient χ
     נֹחַ    Noaḥ     →   Νωε        le het ==disparaît tout court==
 
 Puis le χ grec devient le х slavon. ==Trois pertes en série==, et la dernière seule nous est restée.
@@ -60,7 +59,7 @@ Trois lectures restent ouvertes, et ==aucune n'est attestée== :
 
 ### La règle que ce cas établit
 
-> ==On ne translittère que ce qu'un témoin porte.== Le §2.9 convertit une lettre, jamais une hypothèse.
+> ==On ne translittère que ce qu'un témoin porte.== La graphie rend une lettre, jamais une hypothèse.
 
 La passe du het du 4 décembre 2026 a donc laissé ce nom ==et toute sa famille== — [[Joavon]], [[Merumath]], [[Barisat]] — dans la graphie du slavon. Ce n'est pas un oubli : c'est que ==la distinction que `ḥ` existe pour garder a été détruite deux langues en amont==.
 
@@ -70,8 +69,8 @@ La passe du het du 4 décembre 2026 a donc laissé ce nom ==et toute sa famille=
 
 Le nom ne nous vient que du slavon d'église, par un grec perdu. ==Aucun numéro de Strong ne peut lui être attribué==, et aucune forme hébraïque absolue ne peut être donnée sans l'inventer.
 
-Même forme de déclaration que **tevilah**, dont le témoin porte la racine et non le nom : ==le tiret dit que le mot n'a pas de numéro==, et la note dit pourquoi. L'absence cesse d'être un silence.
+Même forme de déclaration que **təvīlāh**, dont le témoin porte la racine et non le nom : ==le tiret dit que le mot n'a pas de numéro==, et la note dit pourquoi. L'absence cesse d'être un silence.
 
 ## Voir aussi
 
-[[Joavon]], l'argent, qui se tient avec lui au-dessus des autres. [[Merumath]] la pierre et [[Barisat]] le bois, qu'il surpasse. [[Haran]], son propriétaire — que le témoin nomme aussi *Ora* et *Oron*. Et **kavod**, le mot que l'enfant emploie pour peser.
+[[Joavon]], l'argent, qui se tient avec lui au-dessus des autres. [[Merumath]] la pierre et [[Barisat]] le bois, qu'il surpasse. [[Hāřān]], son propriétaire — que le témoin nomme aussi *Ora* et *Oron*. Et **kāvōd**, le mot que l'enfant emploie pour peser.

@@ -2,17 +2,18 @@
 
 ## Prononciation
 
-*Tou-VAL Qa-YIN* — 2 mots, chacun accentué sur sa dernière syllabe, ==qui est la règle générale== (§2.12).
+*TOU-val QA-yin* — on appuie sur les syllabes en majuscules.
 
-Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
+- *ou* : comme dans « loup ».
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
+- *q* : un *k* fait tout au fond de la bouche, contre la luette.
+- *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
-Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
-
-## Le shem
+## Le shém
 
 Son nom porte celui de l'ancêtre : ==Qayin== y est, entier, à la fin. Sept générations plus bas, le fondateur de la lignée revient dans la bouche qu'on emploie pour appeler son descendant.
 
-Le nom s'écrit (*Tuval-Qayin* / תּוּבַל קַיִן). Sa première part, *Tuval*, reste incertaine — peut-être de la même racine que [[Yaval]] et [[Youval]], ses demi-frères, qui disent tous deux ==ce qui conduit, ce qui mène==. Les trois noms se répondent à l'oreille, et le texte les donne ensemble. Ce qui est sûr est le second élément, et il est lourd : ce descendant ==porte le nom du premier meurtrier==, et c'est lui qui donne aux hommes le métal.
+Le nom s'écrit (*Tūval Qayin* / תּוּבַל קַיִן). Sa première part, *Tūvāl*, reste incertaine — peut-être de la même racine que [[Yāvāl]] et [[Youval|Yūvāl]], ses demi-frères, qui disent tous deux ==ce qui conduit, ce qui mène==. Les trois noms se répondent à l'oreille, et le texte les donne ensemble. Ce qui est sûr est le second élément, et il est lourd : ce descendant ==porte le nom du premier meurtrier==, et c'est lui qui donne aux hommes le métal.
 
 ## Celui qui aiguise
 
@@ -30,11 +31,11 @@ Le texte ne condamne pas ces choses. Il les nomme comme des commencements, avec 
 
 ## Voir aussi
 
-Sa maison : [[Tsillah]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Naʿamah]] sa sœur, et ses demi-frères [[Yaval]] et [[Youval]].
+Sa maison : [[Tsillāh]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Naʿămāh]] sa sœur, et ses demi-frères [[Yāvāl]] et [[Youval|Yūvāl]].
 
-Son ancêtre, dont il porte le **shem** : [[Qayin]].
+Son ancêtre, dont il porte le **shém** : [[Qayin]].
 
-Ce que son métal touche : le *ḥamas* qui remplira la Terre, et les **gibborim** dont la force fera le poids avant le **mabbul**.
+Ce que son métal touche : le *ḥāmās* qui remplira la Terre, et les **gibbořīm** dont la force fera le poids avant le **mabbūl**.
 
 ## Source
 

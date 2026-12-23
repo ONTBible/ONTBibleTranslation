@@ -1,10 +1,13 @@
-# ḥozeh
+# ḥozèh
 
 ## Prononciation
 
-*ḥo-ZEH* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*ḥo-ZÈ* — on appuie sur *ZÈ*.
 
-Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ḥ » de « chat »==, qui se fait avec la langue à l'avant.
+- *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
+- *h* : à la fin du mot, il ne s'entend pas.
+
+## Ce que le mot dit
 
 Il y a voir, et il y a ==tenir son regard sur quelque chose jusqu'à ce que la
 chose s'ouvre==.
@@ -15,35 +18,33 @@ Ce n'est pas une question d'acuité — c'est ==une autre façon de regarder==.
 
 L'hébreu a deux mots là où le français n'en a qu'un.
 
-## Ce que le mot dit
-
-**Ḥozeh** (חֹזֶה) vient de *ḥazah* (*ḥazah* / חָזָה) — ==contempler,
+**Ḥozèh** (חֹזֶה) vient de *ḥāzāh* (*ḥāzāh* / חָזָה) — ==contempler,
 percevoir dans la vision==.
 Il ne dit pas qu'on aperçoit quelque chose. Il dit qu'on ==traverse== ce qui, à
 un regard ordinaire, reste fermé.
 
-## Ce qui le sépare du roʾeh
+## Ce qui le sépare du řoʾèh
 
 | | ce qu'il fait | ce qu'il atteint |
 |---|---|---|
-| **roʾeh** | il ==voit== | ce qui vient, le chemin, le danger |
-| **ḥozeh** | il ==pénètre== | ce qui reste voilé aux autres |
+| **řoʾèh** | il ==voit== | ce qui vient, le chemin, le danger |
+| **ḥozèh** | il ==pénètre== | ce qui reste voilé aux autres |
 
-Les deux sont des manières de voir du même **naviʾ**, et l'un n'est pas le rang
+Les deux sont des manières de voir du même **nāvīʾ**, et l'un n'est pas le rang
 supérieur de l'autre. C'est ==une différence de profondeur d'accès==, non de
 mérite.
 
 ## Ce que le grec a fait des trois mots
 
-La Septante commence le travail sans l'achever. Le **naviʾ** y devient presque
-toujours *profētēs*, ==celui qui parle devant==. Mais pour le **roʾeh** elle
+La Septante commence le travail sans l'achever. Le **nāvīʾ** y devient presque
+toujours *profētēs*, ==celui qui parle devant==. Mais pour le **řoʾèh** elle
 garde souvent un mot de regard, *blepōn*, « celui qui voit », et pour le
-**ḥozeh** elle hésite entre *profētēs* et *horōn*, qui voit encore.
-C'est le grec de la *Berit Hadashah* qui achève : il n'a plus que *profētēs*
-pour **ḥozeh**, **roʾeh** et **naviʾ**.
+**ḥozèh** elle hésite entre *profētēs* et *horōn*, qui voit encore.
+C'est le grec de la *Bəřīth Ḥădāshāh* qui achève : il n'a plus que *profētēs*
+pour **ḥozèh**, **řoʾèh** et **nāvīʾ**.
 
-*(Mesuré sur le pont Septante : 257 appariements pour le **naviʾ**, mais 10
-seulement pour le **roʾeh** et 6 pour le **ḥozeh** — assez pour voir que la
+*(Mesuré sur le pont Septante : 257 appariements pour le **nāvīʾ**, mais 10
+seulement pour le **řoʾèh** et 6 pour le **ḥozèh** — assez pour voir que la
 Septante n'a pas tout fondu, trop peu pour en tirer un pourcentage ferme.)*
 
 Regarde ce que ce mot unique retient : ==une fonction de porte-voix==. Quelqu'un
@@ -59,7 +60,7 @@ Les trois portent le même habit.
 ## Une note de graphie, qui n'est pas un détail
 
 On écrit parfois « hozeh ». C'est faux, et la faute est la même que « Hénoch »
-pour *Ḥanokh* : חֹזֶה commence par un ==het==, que la translittération de
+pour *Ḥănōkh* : חֹזֶה commence par un ==het==, que la translittération de
 l'ONT rend `ḥ`. Le `kh` et le `h` appartiennent à ==d'autres lettres==.
 
 ## Source

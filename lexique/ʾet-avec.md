@@ -1,14 +1,11 @@
-# ʾet, « avec »
+# ʾèth, « avec »
 
 ## Prononciation
 
-*ʾET* — une seule syllabe.
+*ʾÉTH* — une seule syllabe.
 
-L'alef initiale porte son demi-anneau `ʾ` (§2.9) et ==ne s'entend pour ainsi dire pas== : c'est le petit arrêt de gorge qu'un francophone fait entre les deux « ah » de « ah ! ah ! ». Le *t* est un ==tav==, le *t* ordinaire.
-
-La voyelle bouge selon la place du mot : ==é== comme dans « été » quand il se tient seul, ==è== comme dans « mer » quand il s'appuie sur le mot suivant.
-
-La faute probable n'est pas de mal le dire — c'est de ==le confondre avec l'autre==, qui se prononce exactement pareil. Voir ci-dessous.
+- *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
+- *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
 ## Ce mot dit « avec », et il est rare
 
@@ -18,23 +15,23 @@ Le corpus l'emploie huit cent trente-trois fois. C'est peu — et le chiffre est
 
 ## Le verset où il porte tout
 
-L'ONT l'écrit déjà, deux fois, dans des unités verrouillées — *Bereshit* 5 et *Bereshit* 6 :
+L'ONT l'écrit déjà, deux fois, dans des unités verrouillées — *Bə-řéʾshīth* 5 et *Bə-řéʾshīth* 6 :
 
-> « *wa-yithallekh Ḥanokh ==ʾet==-ha-ʾElohim* »
+> « *wa-yithhallékh Ḥănōkh ==ʾèth==-hā-ʾĔlohīm* »
 
-[[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] cheminait ==avec== **ʾElohim**. Change la particule et tu changes toute la scène : « vers **ʾElohim** » ferait de lui un homme en route pour quelque part ; « devant **ʾElohim** » en ferait un homme sous un regard. ==Avec== dit qu'ils étaient deux sur le même chemin.
+[[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] cheminait ==avec== **ʾĔlohīm**. Change la particule et tu changes toute la scène : « vers **ʾĔlohīm** » ferait de lui un homme en route pour quelque part ; « devant **ʾĔlohīm** » en ferait un homme sous un regard. ==Avec== dit qu'ils étaient deux sur le même chemin.
 
-La formule revient sur [[Noaḥ]] au chapitre suivant, dans les mêmes mots. Elle nomme ==un mode d'existence==, non un épisode : ce que ces deux hommes-là ont eu, et que le corpus ne dit d'aucun autre avant le **mabbul**.
+La formule revient sur [[Noaḥ]] au chapitre suivant, dans les mêmes mots. Elle nomme ==un mode d'existence==, non un épisode : ce que ces deux hommes-là ont eu, et que le corpus ne dit d'aucun autre avant le **mabbūl**.
 
-## L'autre ʾet, et comment le distinguer
+## L'autre ʾèth, et comment le distinguer
 
-Le second mot qui s'écrit אֵת ==ne se traduit par rien== : il plante un panneau devant l'objet du verbe. Sa fiche est *ʾet, la marque de l'objet*. Les deux ont ==les mêmes lettres, les mêmes voyelles, les mêmes déplacements de voyelle==. Aucune graphie ne les sépare, et le verset de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥanokh]] les porte tous les deux à trois mots d'écart :
+Le second mot qui s'écrit אֵת ==ne se traduit par rien== : il plante un panneau devant l'objet du verbe. Sa fiche est *ʾèth, la marque de l'objet*. Les deux ont ==les mêmes lettres, les mêmes voyelles, les mêmes déplacements de voyelle==. Aucune graphie ne les sépare, et le verset de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] les porte tous les deux à trois mots d'écart :
 
-> « *wa-yithallekh Ḥanokh ==ʾet==-ha-ʾElohim ... ʾaḥarei holido ==ʾet== Metoushelaḥ* »
+> « *wa-yithhallékh Ḥănōkh ==ʾèth==-hā-ʾĔlohīm ... ʾaḥăřé hōlīdō ==ʾèth== Məthūshèlaḥ* »
 
 Deux choses aident, et une seule est mécanique :
 
-- ==le suffixe tranche.== Celui-ci fait *ʾitto* — « avec lui » —, ==avec un i et un tav redoublé==. L'autre fait *ʾoto* — « lui », objet —, ==avec un o et un tav simple==. Là, l'œil suffit ;
+- ==le suffixe tranche.== Celui-ci fait *ʾittō* — « avec lui » —, ==avec un i et un tav redoublé==. L'autre fait *ʾothō* — « lui », objet —, ==avec un o et un tav simple==. Là, l'œil suffit ;
 - ==nu, il n'y a que la phrase.== Un verbe qui atteint quelque chose appelle l'autre ; un verbe de marche, de séjour, d'alliance appelle celui-ci.
 
 ## Un second mot pour « avec »

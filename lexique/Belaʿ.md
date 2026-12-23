@@ -1,25 +1,27 @@
-# Belaʿ
+# Bèlaʿ
 
 ## Prononciation
 
-*Be-LA* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*BÈ-laʿ* — on appuie sur *BÈ*.
 
-## Le shem
+- *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-(*Belaʿ* / בֶּלַע) — et le texte précise aussitôt : ==c'est [[Tsoʿar]]==.
+## Le shém
+
+(*Bèlaʿ* / בֶּלַע) — et le texte précise aussitôt : ==c'est [[Tsoʿař]]==.
 
 ## Ce que le corpus en fait
 
-C'est la cinquième ville de la plaine, et ==la seule dont le corpus donne les deux noms==. Le détail n'est pas gratuit. [[Tsoʿar]] est la ville que [[Lot]] obtiendra en la demandant, cinq chapitres plus loin — ==celle qui échappe au **mishpat**==. Le texte la nomme donc ici sous son nom ancien, et prend la peine de dire lequel elle portera. ==Il place le refuge sur la carte avant qu'on ait besoin de fuir.==
+C'est la cinquième ville de la plaine, et ==la seule dont le corpus donne les deux noms==. Le détail n'est pas gratuit. [[Tsoʿař]] est la ville que [[Lōt]] obtiendra en la demandant, cinq chapitres plus loin — ==celle qui échappe au **mishpāt**==. Le texte la nomme donc ici sous son nom ancien, et prend la peine de dire lequel elle portera. ==Il place le refuge sur la carte avant qu'on ait besoin de fuir.==
 
-Son roi n'est pas nommé, seul de tous — le corpus dit « *le roi de Bela, c'est-à-dire Tsoʿar* », et passe.
+Son roi n'est pas nommé, seul de tous — le corpus dit « *le roi de Bela, c'est-à-dire Tsoʿař* », et passe.
 
 ## Voir aussi
 
-Les quatre rois de la coalition : [[ʾAmrafel]], [[ʾAryokh]], [[Kedorlaʿomer]], [[Tidʿal]].
-Les cinq rois révoltés : [[Beraʿ]], [[Birshaʿ]], [[Shinʾav]], [[Shemʾever]], et le roi de [[Belaʿ]].
+Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
+Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
 
-Ce qu'elle deviendra : [[Tsoʿar]], le refuge de [[Lot]].
+Ce qu'elle deviendra : [[Tsoʿař]], le refuge de [[Lōt]].
 
 ## Source
 

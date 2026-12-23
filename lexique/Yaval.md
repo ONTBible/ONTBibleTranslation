@@ -1,14 +1,14 @@
-# Yaval
+# Yāvāl
 
 ## Prononciation
 
-*Ya-VAL* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*ya-VAL* — on appuie sur *VAL*.
 
-Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shem
+## Le shém
 
-De *yaval* (*yaval* / יָבָל) — conduire, mener. Le nom porte exactement le métier, et il se répond avec ceux de ses frères : [[Youval]] dit ce qui coule, [[Tuval-Qayin]] porte la même première syllabe. ==Trois noms bâtis sur l'idée de mener==, donnés ensemble.
+De *yāvāl* (*yāvāl* / יָבָל) — conduire, mener. Le nom porte exactement le métier, et il se répond avec ceux de ses frères : [[Youval|Yūvāl]] dit ce qui coule, [[Tūval-Qayin]] porte la même première syllabe. ==Trois noms bâtis sur l'idée de mener==, donnés ensemble.
 
 ## Le père d'une façon d'habiter
 
@@ -20,7 +20,7 @@ Le corpus s'en souviendra longtemps. Les patriarches vivront ainsi — sous la t
 
 ## Voir aussi
 
-Sa maison : [[ʿAdah]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Youval]] son frère, [[Tuval-Qayin]] et [[Naʿamah]] du second lit.
+Sa maison : [[ʿĀdāh]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Youval|Yūvāl]] son frère, [[Tūval-Qayin]] et [[Naʿămāh]] du second lit.
 
 Ce que sa fondation touche : la ville de [[Qayin]], dont elle est l'exact contraire.
 

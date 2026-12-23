@@ -1,30 +1,32 @@
-# ʾArpakhshad
+# ʾAřpakhshad
 
 ## Prononciation
 
-*Ar-pakh-SHAD* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*ʾař-pakh-SHAD* — on appuie sur *SHAD*.
 
-Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allemand *Bach*. ==Ni un *k*, ni un « ch » de « chat »==.
+- *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
+- *sh* : le « ch » de « chat ».
+- *d* : il s'entend, même à la fin du mot.
 
-Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
+## Le shém
 
-## Le shem
-
-(*ʾArpakhshad* / אַרְפַּכְשַׁד) — l'étymologie est incertaine et le corpus ne la propose pas.
+(*ʾAřpakhshad* / אַרְפַּכְשַׁד) — l'étymologie est incertaine et le corpus ne la propose pas.
 
 ## Ce que le corpus en fait
 
 Ce qui compte ici n'est pas le sens du nom, c'est ==la position==.
 
-Il est ==l'ancêtre direct de la lignée qui conduira à [[ʾAvraham]]== — la ligne généalogique centrale de tout le corpus. De lui vient [[Shelaḥ]], puis [[ʿEver]], puis [[Peleg]], et ainsi jusqu'à Teraḥ et son fils.
+Il est ==l'ancêtre direct de la lignée qui conduira à [[ʾAvřāhām]]== — la ligne généalogique centrale de tout le corpus. De lui vient [[Shèlaḥ]], puis [[ʿÉvèř]], puis [[Pèlèg]], et ainsi jusqu'à Tèřaḥ et son fils.
 
-Le texte ne le souligne pas. Il le nomme comme les autres, entre [[ʾAssur]] et [[Loud]], sans un mot pour indiquer que ==toute la suite passe par lui==. C'est la manière du chapitre, et elle demande d'être lue à l'envers : on ne sait ce qui compte qu'après. La table range ==tous les peuples avec le même soin==, et c'est seulement plus tard qu'une branche se met à porter le récit.
+Le texte ne le souligne pas. Il le nomme comme les autres, entre [[ʾAssur|ʾAshshūř]] et [[Loud|Lūd]], sans un mot pour indiquer que ==toute la suite passe par lui==. C'est la manière du chapitre, et elle demande d'être lue à l'envers : on ne sait ce qui compte qu'après. La table range ==tous les peuples avec le même soin==, et c'est seulement plus tard qu'une branche se met à porter le récit.
 
 ## Voir aussi
 
-Sa maison : [[Shem-fils-de-Noaḥ]] son père ; ses frères [[ʿElam]], [[ʾAssur]], [[Loud]], [[ʾAram]].
+Sa maison : [[Shem-fils-de-Noaḥ]] son père ; ses frères [[ʿÉlām]], [[ʾAssur|ʾAshshūř]], [[Loud|Lūd]], [[ʾĂřām]].
 
-Sa ligne : [[Shelaḥ]] son fils, puis [[ʿEver]], [[Peleg]], et jusqu'à [[ʾAvraham]].
+Sa ligne : [[Shèlaḥ]] son fils, puis [[ʿÉvèř]], [[Pèlèg]], et jusqu'à [[ʾAvřāhām]].
 
 ## Source
 

@@ -1,10 +1,10 @@
-# boʾ
+# bōʾ
 
 ## Prononciation
 
-*BO* — une seule syllabe, qui rime avec « beau ».
+*BO* — une seule syllabe.
 
-L'alef finale ==ne s'entend pas==. Elle s'écrit parce que la lettre est là, et la graphie ONT note les lettres avant les sons (§2.9). Le *b* est un ==bet== à point durcissant : un vrai *b*, non un *v*.
+- *ʾ* : s'écrit, mais ne s'entend pas ici.
 
 ## Un seul mouvement là où le français en voit deux
 
@@ -16,16 +16,16 @@ L'hébreu n'en a qu'un, et ==ce n'est pas une pauvreté de vocabulaire==. Ce ver
 
 Tiens-toi dehors, le soir, dans ce monde-là.
 
-Le matin, le soleil ==sort== : *Genèse* 19:23 écrit *ha-shemesh yatsaʾ ʿal ha-ʾarets*, le soleil sortit sur la Terre. Le soir, il ==entre== : *Genèse* 15:17 dit *ha-shemesh baʾah*, le soleil était entré. Sorti, rentré. Comme un ouvrier, comme un troupeau, comme un homme qui revient chez lui.
+Le matin, le soleil ==sort== : *Genèse* 19:23 écrit *ha-shèmèsh yātsāʾ ʿal hā-ʾāřèts*, le soleil sortit sur la Terre. Le soir, il ==entre== : *Genèse* 15:17 dit *ha-shèmèsh bāʾāh*, le soleil était entré. Sorti, rentré. Comme un ouvrier, comme un troupeau, comme un homme qui revient chez lui.
 
 Il n'y a donc ni lever ni coucher dans cette langue, ==il y a une sortie et une rentrée==. Et l'occident, ce n'est pas une direction abstraite : c'est ==l'endroit par où le soleil rentre==. Le français a deux mots de position — lever, coucher — là où l'hébreu a deux mots de mouvement. Rien ne se perd de l'information ; ==ce qui se perd, c'est que le ciel soit habité par quelqu'un qui va et vient==.
 
 ## Une frontière est un voyage, pas une ligne
 
-Cinq fois dans *Genèse* 10-19, le corpus délimite un territoire avec une forme de ce verbe : *boʾakhah* — littéralement ==« ton venir jusqu'à »==.
+Cinq fois dans *Genèse* 10-19, le corpus délimite un territoire avec une forme de ce verbe : *boʾăkhāh* — littéralement ==« ton venir jusqu'à »==.
 
-    le territoire du Kenaʿani va de Tsidon boʾakha Gerar
-    leur habitation va de Meshaʾ boʾakha Sefar
+    le territoire du Kənaʿănī va de Tsīdon bōʾăkhā Gəřāř
+    leur habitation va de Méshāʾ bōʾăkhā Sefar
 
 Regarde ce que cela suppose. La frontière n'est pas tracée par un arpenteur qui surplombe le pays : elle est donnée ==à quelqu'un qui marche==, et elle se dit du point où il arrive. Le pays se décrit ==de l'intérieur de la marche==, à la deuxième personne — *ton* venir.
 
@@ -33,11 +33,11 @@ C'est une carte faite de trajets. On ne peut pas la regarder d'en haut : ==il fa
 
 ## Faire venir
 
-À la forme causative, le verbe devient *amener* — faire que quelque chose arrive là où l'on est. C'est ce que fait **YHWH** **ʾElohim** en *Genèse* 2:19, quand il ==amène== les vivants devant l'**ʾAdam** pour qu'il les nomme ; et au verset 22, quand il ==l'amène== vers lui. C'est aussi ce que font [[Qayin]] et [[Hevel]] en *Genèse* 4:3-4 : ils ==font venir== leur tribut. Personne n'« offre » dans le texte — ==on amène quelque chose devant quelqu'un==, et le geste est le même que celui d'un vassal devant son suzerain.
+À la forme causative, le verbe devient *amener* — faire que quelque chose arrive là où l'on est. C'est ce que fait **YHWH** **ʾĔlohīm** en *Genèse* 2:19, quand il ==amène== les vivants devant l'**ʾĀdām** pour qu'il les nomme ; et au verset 22, quand il ==l'amène== vers lui. C'est aussi ce que font [[Qayin]] et [[Hèvèl]] en *Genèse* 4:3-4 : ils ==font venir== leur tribut. Personne n'« offre » dans le texte — ==on amène quelque chose devant quelqu'un==, et le geste est le même que celui d'un vassal devant son suzerain.
 
 ## Ce sur quoi cette fiche repose
 
-Les 51 emplois de *Genèse* 1-19, relevés sur le témoin ; le verbe y est le troisième plus fréquent du corpus après *hayah* et *ʾamar*.
+Les 51 emplois de *Genèse* 1-19, relevés sur le témoin ; le verbe y est le troisième plus fréquent du corpus après *hāyāh* et *ʾāmař*.
 
 ## Formes
 

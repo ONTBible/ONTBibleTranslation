@@ -1,14 +1,15 @@
-# Youval
+# Yūvāl
 
 ## Prononciation
 
-*You-VAL* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*you-VAL* — on appuie sur *VAL*.
 
-Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
+- *ou* : comme dans « loup ».
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shem
+## Le shém
 
-De *yuval* (*yuval* / יוּבָל) — ce qui coule, le courant. Frère de [[Yaval]], et les deux noms font presque le même son : ==deux façons de conduire==, l'une des bêtes, l'autre du son.
+De *yūvāl* (*yūvāl* / יוּבָל) — ce qui coule, le courant. Frère de [[Yāvāl]], et les deux noms font presque le même son : ==deux façons de conduire==, l'une des bêtes, l'autre du son.
 
 ## Le père de ceux qui jouent
 
@@ -22,9 +23,13 @@ Sa place est ce qui frappe. Il est entre l'homme qui vit sous la tente et celui 
 
 ## Voir aussi
 
-Sa maison : [[ʿAdah]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Yaval]] son frère, [[Tuval-Qayin]] et [[Naʿamah]] du second lit.
+Sa maison : [[ʿĀdāh]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Yāvāl]] son frère, [[Tūval-Qayin]] et [[Naʿămāh]] du second lit.
 
 Ce que sa fondation touche : le chant de son père, premier poème du corpus — et le premier à dire le sang.
+
+## Formes
+
+Yūvāl
 
 ## Source
 

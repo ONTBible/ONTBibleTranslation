@@ -1,25 +1,27 @@
-# ʾAryokh
+# ʾAřyōkh
 
 ## Prononciation
 
-*Ar-YOKH* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*ʾař-YOKH* — on appuie sur *YOKH*.
 
-Le *kh* est un ==khaf== : frottement contre le palais mou — le *ch* de l'allemand *Bach*. ==Ni un *k*, ni un « ch » de « chat »==.
+- *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shem
+## Le shém
 
-(*ʾAryokh* / אַרְיוֹךְ) — roi d'ʾEllasar. Le nom est hourrite ou élamite ; il n'est pas hébreu.
+(*ʾAřyōkh* / אַרְיוֹךְ) — roi d'ʾÈllāsāř. Le nom est hourrite ou élamite ; il n'est pas hébreu.
 
 ## Ce que le corpus en fait
 
 Second de la coalition, et le corpus ne dit rien de plus de lui.
 
-Sa présence sert ==la précision du récit==. Ce chapitre nomme neuf rois, deux vallées, sept peuples frappés en chemin — ==il donne des noms que rien n'oblige à donner==. C'est ce qui distingue *Bereshit* 14 du reste du cycle : là où les autres chapitres racontent des rencontres et des promesses, ==celui-ci lit comme une chronique==.
+Sa présence sert ==la précision du récit==. Ce chapitre nomme neuf rois, deux vallées, sept peuples frappés en chemin — ==il donne des noms que rien n'oblige à donner==. C'est ce qui distingue *Bə-řéʾshīth* 14 du reste du cycle : là où les autres chapitres racontent des rencontres et des promesses, ==celui-ci lit comme une chronique==.
 
 ## Voir aussi
 
-Les quatre rois de la coalition : [[ʾAmrafel]], [[ʾAryokh]], [[Kedorlaʿomer]], [[Tidʿal]].
-Les cinq rois révoltés : [[Beraʿ]], [[Birshaʿ]], [[Shinʾav]], [[Shemʾever]], et le roi de [[Belaʿ]].
+Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
+Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
 
 ## Source
 

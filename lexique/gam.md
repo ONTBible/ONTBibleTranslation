@@ -4,11 +4,7 @@
 
 *GAM* — une seule syllabe.
 
-Le *g* est un ==gimel== et il est ==toujours dur==, comme dans « gare » — ==jamais le *g* de « genou »== (§2.12).
-
-Le *m* final est un ==mem==, et ==il ne se nasalise pas==. On dit *ga-m*, les lèvres se fermant à la fin, ==jamais « gan »== comme dans « banc » : l'hébreu n'a pas de voyelle nasale.
-
-La faute probable est exactement celle-là — lire *gam* comme la première syllabe de « gambade ».
+- *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
 ## Il n'ajoute pas, il étend
 
@@ -20,15 +16,15 @@ La différence se voit dans une scène.
 
 ## Le verset où tout se joue sur ce mot
 
-*Bereshit* 3. L'**ʾishshah** prend du fruit, et mange. Puis vient la clause que le corpus écrit ainsi :
+*Bə-řéʾshīth* 3. L'**ʾishshāh** prend du fruit, et mange. Puis vient la clause que le corpus écrit ainsi :
 
-> « *wa-titten ==gam== le-ʾishah ʿimmah* »
+> « *wa-tittén ==gam== lə-ʾīshāh ʿimmāh* »
 
-Elle en donna ==aussi== à son **ʾish** avec elle.
+Elle en donna ==aussi== à son **ʾīsh** avec elle.
 
 Sans *gam*, on lirait deux actes : elle mange, puis elle donne. Avec *gam*, ==l'acte est un seul, étendu à deux==. Ce qu'elle a fait, il le fait — pas à sa suite, pas en second : ==dans le même mouvement, sous le même énoncé==.
 
-Et le mot suivant achève de le dire : *ʿimmah*, ==avec elle==. Le corpus ne le place pas là par hasard. Il était présent.
+Et le mot suivant achève de le dire : *ʿimmāh*, ==avec elle==. Le corpus ne le place pas là par hasard. Il était présent.
 
 ## Un mot qui pèse plus qu'il n'en a l'air
 

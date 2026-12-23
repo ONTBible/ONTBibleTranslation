@@ -1,20 +1,19 @@
-# Naʿamah
+# Naʿămāh
 
 ## Prononciation
 
-*Na-ʿa-MA* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*na-ʿa-MA* — on appuie sur *MA*.
 
-Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syllabe==, comme dans « ah ! ah ! » prononcé nettement.
+- *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
+- *h* : à la fin du mot, il ne s'entend pas.
 
-Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-support, qui porte la voyelle sans ajouter de son. On dit *Na-ʿa-MA*. ==Ne pas l'aspirer== — et ne pas le confondre avec le he initial de *hineni*, qui s'entend, lui.
+## Le shém
 
-## Le shem
-
-De *naʿam* (*naʿam* / נָעַם) — être agréable, doux. ==La douceur==, au sens de ce qui rend une chose bonne à vivre : un chemin qui va bien, une parole qui repose, un lieu où l'on se tient volontiers.
+De *nāʿam* (*nāʿam* / נָעַם) — être agréable, doux. ==La douceur==, au sens de ce qui rend une chose bonne à vivre : un chemin qui va bien, une parole qui repose, un lieu où l'on se tient volontiers.
 
 ## Ce que le texte ne dit pas d'elle
 
-Fille de [[Tsillah]], sœur de [[Tuval-Qayin]]. Elle est nommée, et c'est tout.
+Fille de [[Tsillāh]], sœur de [[Tūval-Qayin]]. Elle est nommée, et c'est tout.
 
 Aucune fonction ne lui est assignée. Aucun acte ne lui est attribué. Aucune descendance ne part d'elle. Le texte la pose et passe à la ligne suivante.
 
@@ -28,9 +27,9 @@ Le texte le pose et se tait. C'est sa manière, et le silence est ici l'informat
 
 ## Voir aussi
 
-Sa maison : [[Tsillah]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Tuval-Qayin]] son frère, [[Yaval]] et [[Youval]] du premier lit.
+Sa maison : [[Tsillāh]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Tūval-Qayin]] son frère, [[Yāvāl]] et [[Youval|Yūvāl]] du premier lit.
 
-Ce que son **shem** touche : celui d'[[ʿAdah]] et celui de [[Tsillah]] — les trois femmes de cette lignée, nommées par ce qu'elles sont.
+Ce que son **shém** touche : celui d'[[ʿĀdāh]] et celui de [[Tsillāh]] — les trois femmes de cette lignée, nommées par ce qu'elles sont.
 
 ## Source
 

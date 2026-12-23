@@ -380,7 +380,7 @@ unités, sans changer une lettre : *Bereshit* passe de 483 blocs de versets à
   ==Une seule occurrence== était concernée dans tout le corpus, en fichier
   verrouillé, et elle est reprise.
 - `**tov**` — intraduisible : ce qui est ==pleinement ajusté à sa destination== dans l'ordre cosmique. Non « beau » ni « moralement bien ». Opposé fonctionnel : **raʿ**. Premier emploi *Genèse* 1:4.
-- `**tov meʾod**` — le construit de *Genèse* 1:31, employé ==une seule fois== dans *Bereshit* 1 : non sur une œuvre, mais sur ==le cosmos entier dans sa totalité intégrée==. *Meʾod* n'y est pas un adverbe d'intensité mais la marque de la plénitude atteinte.
+- `**tov meʾod**` / `**tōv məʾod**` — le construit de *Genèse* 1:31, employé ==une seule fois== dans *Bereshit* 1 : non sur une œuvre, mais sur ==le cosmos entier dans sa totalité intégrée==. *Meʾod* n'y est pas un adverbe d'intensité mais la marque de la plénitude atteinte.
 - `**tov wa-raʿ**` / `**Tov wa-raʿ**` — le construit de l'arbre (*etz hadaʿat tov waraʿ*, *Genèse* 2:9) : les deux graphies, car il ouvre parfois la phrase. Ce que l'arbre propose n'est pas un contenu de plus mais ==une modalité== — juger l'ordre depuis le dehors au lieu d'y participer. Et le couple est un ==mérisme== (§4.5) : nommer les deux bouts pour dire tout ce sur quoi un verdict peut se prononcer.
   ==Ces deux construits ont leur puce, et il a fallu la leur donner.== Ils vivaient dans celle de **tov**, donc le pipeline les tenait pour des ==formes== de ce lemme — *la première citée est le lemme, les suivantes y retombent*. Leurs fiches, `lexique/tov-meʾod.md` et `lexique/tov-varaʿ.md`, ==n'atteignaient donc aucun lecteur== : toucher le mot ouvrait la fiche de **tov**. Relevé le 12 septembre 2026 par le contrôle « Fiches sans entrée de glossaire », qui les signalait sans que personne n'aille voir pourquoi. Même raison pour `**basar ʾeḥad**`, à qui sa puce a été donnée le même jour.
 - `**raʿ**` / `**raʿat**` / `**raʿim**`. Première apparition de ce lemme (7451 a) *Genèse* 6:5. ==Locus== *Genèse* 2:9 — où le mot paraît sous 7451 b, ==celui du construit== **tov wa-raʿ**, qui a sa propre fiche.
@@ -393,7 +393,7 @@ unités, sans changer une lettre : *Bereshit* passe de 483 blocs de versets à
 - `**parashah**` / `**parashiyyot**` — intraduisible : la division native du texte hébreu (פָּרָשָׁה), faite d'un ==blanc== laissé par le scribe et non d'un numéro. De *parash* (פרש) — rendre distinct. La *petuhah* ouvre sur une ligne neuve, la *setumah* laisse neuf espaces au milieu de la ligne. Attestée dans les rouleaux de la mer Morte, donc ==mille ans avant== les chapitres de Stephen Langton (XIIIᵉ s.), qui sont posés *sur* le texte quand la **parashah** est *dans* le texte. C'est le nom ONT d'une unité — elle se ferme quand une fonction s'accomplit, comme un blanc de scribe. Jamais « chapitre » : voir §2.3. Pluriel `**parashiyyot**` (פָּרָשִׁיּוֹת) — décision de l'auteur du 16 décembre 2026 : le yod porte un dagesh fort, et la réforme écrit le redoublement propre au mot. Le corpus écrivait *parashiot*.
 - `**basar**` — intraduisible : la chair en tant qu'==existence incarnée, fragile et partagée== (בָּשָׂר). Non « chair » au sens moral que le français a pris — ce n'est ni le contraire de l'esprit ni le siège du désir : c'est ==ce par quoi on est un vivant parmi les vivants==, ce qui meurt et ce qui peut ressusciter. C'est ce qu'un **malʾakh** n'a pas, et c'est pourquoi il ne peut ni mourir ni transformer ce qui meurt. Première apparition *Genèse* 2:21 — *wayisgor basar tachtenah*, où le mot ne dit encore que la chair du corps. ==Locus== *Genèse* 2:23 (*basar mibesari*) : c'est là qu'il porte, et c'est là que la traduction se décide.
 - `**basar ʾeḥad**` — intraduisible depuis le 12 septembre 2026 : le construit
-  de *Genèse* 2:24 (בָּשָׂר אֶחָד), déclaré à part comme **tov wa-raʿ** et
+  de *Genèse* 2:24 (בָּשָׂר אֶחָד), déclaré à part comme **tov wa-raʿ** et
   **tsedaqah u-mishpat** le sont, et pour la même raison — ==le couple dit ce
   qu'aucun des deux mots ne dit seul==. Non « une seule chair », qui fait du
   couple ==un objet== là où l'hébreu déclare ==une parenté== : « os de mes os et
@@ -424,7 +424,7 @@ unités, sans changer une lettre : *Bereshit* passe de 483 blocs de versets à
   conjugal et le religieux, ce que l'hébreu tient d'un seul mot. *Josué* 23
   oppose les deux emplois à quatre versets d'écart. Premier emploi *Genèse* 2:24.
 - `**deveq**` / `**devaqim**` — intraduisible depuis le 12 septembre 2026 :
-  ==l'endroit où deux choses sont tenues ensemble== (דֶּבֶק). Le nom sort de
+  ==l'endroit où deux choses sont tenues ensemble== (דֶּבֶק). Le nom sort de
   **davaq**, mais ==le témoin le compte à part du verbe==, et l'ONT sépare
   partout où le témoin sépare. Non « la colle », qui est un produit qu'on
   achète au pot : un **deveq** n'existe que ==là où deux choses sont déjà l'une
@@ -467,7 +467,7 @@ unités, sans changer une lettre : *Bereshit* passe de 483 blocs de versets à
   levant les yeux==, et c'est là que le *raqiaʿ* est tendu. Le §6.3 en tire une
   conséquence de traduction : ==on ne compte pas les Cieux== — le chiffre est une
   spatialisation, et l'ONT rend ce que la zone fait, non le rang qu'elle occupe.
-- `**ʾeretz**` — intraduisible depuis le 12 septembre 2026 : ==le domaine où
+- `**ʾeretz**` / `**ʾèřèts**` — intraduisible depuis le 12 septembre 2026 : ==le domaine où
   l'on tient== (אֶרֶץ). Non « la Terre » au sens de la planète, qui est moderne
   et qu'aucun hébreu ancien n'a pensée. ==Le même mot dit le pays d'un peuple et
   l'étendue sous les Cieux==, et le français doit choisir à chaque verset :
@@ -1196,22 +1196,33 @@ suivant, avant la scène, avant tout le reste== — parce que c'est la première
 chose qu'un lecteur veut savoir d'un mot qu'il ne sait pas dire, et parce que la
 translittération ne la lui donne pas (§2.12).
 
-La section porte quatre choses, et pas davantage :
+**La rubrique s'écrit depuis le témoin, jamais depuis une règle** — décision de
+l'auteur du 23 décembre 2026. `scripts/prononciations.py --ecrire` lit les points
+et les accents du mot et produit trois choses :
 
-- ==le mot découpé en syllabes, accent marqué== — `ḥa-NOKH`, la majuscule
-  portant l'accent tonique ;
-- ==chaque lettre que le français ne fait pas==, expliquée par ==le geste qui la
-  produit== et non par son seul symbole. « Serre le fond de la gorge et souffle »
-  vaut mieux que « pharyngal sourd », qui ne dit à personne quoi faire de sa
-  bouche ;
-- ==la faute probable==, quand elle existe. Un francophone lit `ḥ` comme le *h*
-  muet de « l'heure » et `q` comme « que » : le dire épargne des années de
-  prononciation fausse, et l'auteur en est le témoin ;
-- ==rien d'autre==. Ni histoire de la langue, ni variantes régionales : la fiche
-  a le reste de sa place pour cela.
+- ==le mot en syllabes, dit à la française==, celle où l'on appuie en majuscules
+  — *ŘOU-aḥ*, *TSÈ-dèq* ;
+- ==une ligne par son que le français ne fait pas==, dite par ==le geste de la
+  bouche== : « souffler comme pour faire de la buée sur une vitre » vaut mieux que
+  « pharyngal sourd » ;
+- ==rien d'autre==, sauf une ligne de `NOTES` quand deux mots se confondent.
+
+==Aucune rubrique n'énonce de règle générale.== Les fiches disaient toutes
+« accent sur la dernière, qui est la règle générale » : une session l'avait écrit
+le 8 septembre sans le mesurer, et **tsèdèq** y était faux. Mesuré sur tout le
+témoin : la dernière syllabe porte l'accent dans 75 % des mots, l'avant-dernière
+dans 25 %.
 
 ==Une fiche de **Shem** la porte aussi==, et pour la même raison — un nom qu'on
 ne sait pas dire est un nom qu'on ne dit pas.
+
+**Aucun lecteur ne voit nos règles** — décision de l'auteur du 23 décembre 2026 :
+*« ça n'a aucun sens que les users puissent voir (§2.12) »*. Un numéro de section,
+le nom de ce fichier, « la règle générale » : rien de cela ne s'écrit dans un
+texte lu — unité, glose, note, feuille d'introduction, fiche, ḥuqqah. On écrit ce
+que la règle ==dit==, au présent, comme un fait du texte ou un choix de l'ONT :
+« l'ONT ne tranche pas », et non « le §4.11 demande de ne pas trancher ».
+`scripts/verifier-les-textes-lus.py` le refuse, et la CI le lance.
 
 **Le corps de la fiche a son titre, et ses paragraphes sont de vrais
 paragraphes** — décisions de l'auteur du 17 décembre 2026, qui lit tout dans
@@ -1310,95 +1321,95 @@ change rien à l'écran.
 **Répertoire des noms hébraïques — Torah :**
 | Nom français | Nom hébreu | Translittération | Hébreu |
 |---|---|---|---|
-| Genèse | *Bereshit* | Bereshit | בְּרֵאשִׁית |
-| Exode | *Shemot* | Shemot | שְׁמוֹת |
-| Lévitique | *Vayiqra* | Vayiqra | וַיִּקְרָא |
-| Nombres | *Bemidbar* | Bemidbar | בְּמִדְבַּר |
-| Deutéronome | *Devarim* | Devarim | דְּבָרִים |
+| Genèse | *Bə-řéʾshīth* | Bə-řéʾshīth | בְּרֵאשִׁית |
+| Exode | *Shəmōth* | Shəmōth | שְׁמוֹת |
+| Lévitique | *Wa-yiqřāʾ* | Wa-yiqřāʾ | וַיִּקְרָא |
+| Nombres | *Bə-midbař* | Bə-midbař | בְּמִדְבַּר |
+| Deutéronome | *Dəvāřīm* | Dəvāřīm | דְּבָרִים |
 
 **Répertoire des noms hébraïques — Neviʾim (Prophètes) :**
 | Nom français | Translittération | Hébreu |
 |---|---|---|
-| Josué | *Yehoshua* | יְהוֹשֻׁעַ |
-| Juges | *Shoftim* | שֹׁפְטִים |
-| Samuel (1-2) | *Shemuel* | שְׁמוּאֵל |
-| Rois (1-2) | *Melakhim* | מְלָכִים |
-| Ésaïe | *Yeshayahu* | יְשַׁעְיָהוּ |
-| Jérémie | *Yirmeyahu* | יִרְמְיָהוּ |
-| Lamentations | *Ekha* | אֵיכָה | Décision ONT : placé en Neviʾim après *Yirmeyahu* (lien fonctionnel et historique direct), et non dans les Ketouvim — le regroupement des Megillot est rabbinique post-70 CE, pas Second Temple |
-| Ézéchiel | *Yehezqel* | יְחֶזְקֵאל |
-| Osée | *Hoshea* | הוֹשֵׁעַ |
-| Joël | *Yoel* | יוֹאֵל |
-| Amos | *Amos* | עָמוֹס |
-| Abdias | *Ovadyah* | עֹבַדְיָה |
-| Jonas | *Yonah* | יוֹנָה |
-| Michée | *Mikhah* | מִיכָה |
-| Nahoum | *Nahum* | נַחוּם |
-| Habacuc | *Havaquq* | חֲבַקּוּק |
-| Sophonie | *Tsefanyah* | צְפַנְיָה |
-| Aggée | *Haggai* | חַגַּי |
-| Zacharie | *Zekharyah* | זְכַרְיָה |
-| Malachie | *Malʾakhi* | מַלְאָכִי |
+| Josué | *Yəhōshuaʿ* | יְהוֹשֻׁעַ |
+| Juges | *Shofətīm* | שֹׁפְטִים |
+| Samuel (1-2) | *Shəmūʾél* | שְׁמוּאֵל |
+| Rois (1-2) | *Məlākhīm* | מְלָכִים |
+| Ésaïe | *Yəshaʿyāhū* | יְשַׁעְיָהוּ |
+| Jérémie | *Yiřməyāhū* | יִרְמְיָהוּ |
+| Lamentations | *ʾÉkhāh* | אֵיכָה | Décision ONT : placé en Neviʾim après *Yirmeyahu* (lien fonctionnel et historique direct), et non dans les Ketouvim — le regroupement des Megillot est rabbinique post-70 CE, pas Second Temple |
+| Ézéchiel | *Yəḥèzqéʾl* | יְחֶזְקֵאל |
+| Osée | *Hōshéaʿ* | הוֹשֵׁעַ |
+| Joël | *Yōʾél* | יוֹאֵל |
+| Amos | *ʿĀmōs* | עָמוֹס |
+| Abdias | *ʿOvadyāh* | עֹבַדְיָה |
+| Jonas | *Yōnāh* | יוֹנָה |
+| Michée | *Mīkhāh* | מִיכָה |
+| Nahoum | *Naḥūm* | נַחוּם |
+| Habacuc | *Ḥăvaqqūq* | חֲבַקּוּק |
+| Sophonie | *Tsəfanyāh* | צְפַנְיָה |
+| Aggée | *Ḥaggay* | חַגַּי |
+| Zacharie | *Zəkhařyāh* | זְכַרְיָה |
+| Malachie | *Malʾākhī* | מַלְאָכִי |
 
 **Répertoire des noms hébraïques — Ketouvim (Écrits) :**
 | Nom français | Translittération | Hébreu |
 |---|---|---|
-| Psaumes | *Tehilim* | תְּהִלִּים |
-| Proverbes | *Mishlei* | מִשְׁלֵי |
-| Job | *Iyov* | אִיּוֹב |
-| Cantique | *Shir Hashirim* | שִׁיר הַשִּׁירִים |
-| Ruth | *Ruth* | רוּת |
-| Ecclésiaste | *Qohelet* | קֹהֶלֶת |
-| Esther | *Esther* | אֶסְתֵּר |
-| Daniel | *Daniel* | דָּנִיֵּאל |
-| Esdras | *Ezra* | עֶזְרָא |
-| Néhémie | *Nehemyah* | נְחֶמְיָה |
-| Chroniques (1-2) | *Divrei Hayamim* | דִּבְרֵי הַיָּמִים |
-| Esdras-Néhémie | *Ezra-Nehemyah* | עֶזְרָא נְחֶמְיָה |
-| Jubilés | *Yovelim* | יוֹבְלִים |
-| Hénoch | *Ḥanokh* | חֲנוֹךְ |
-| Testament de Lévi | *Tsavaʾat Levi* | צַוָּאַת לֵוִי |
-| 2 Ezra | *Ḥazon Ezra* | חֲזוֹן עֶזְרָא |
-| Apocalypse de Baruch | *Ḥazon Barukh* | חֲזוֹן בָּרוּךְ |
+| Psaumes | *Təhillīm* | תְּהִלִּים |
+| Proverbes | *Mishlé* | מִשְׁלֵי |
+| Job | *ʾIyyōv* | אִיּוֹב |
+| Cantique | *Shīř ha-Shīřīm* | שִׁיר הַשִּׁירִים |
+| Ruth | *Řūth* | רוּת |
+| Ecclésiaste | *Qohèlèth* | קֹהֶלֶת |
+| Esther | *ʾÈstéř* | אֶסְתֵּר |
+| Daniel | *Dāniyyéʾl* | דָּנִיֵּאל |
+| Esdras | *ʿÈzřāʾ* | עֶזְרָא |
+| Néhémie | *Nəḥèmyāh* | נְחֶמְיָה |
+| Chroniques (1-2) | *Divřé ha-Yāmīm* | דִּבְרֵי הַיָּמִים |
+| Esdras-Néhémie | *ʿÈzřāʾ-Nəḥèmyāh* | עֶזְרָא נְחֶמְיָה |
+| Jubilés | *Yōvəlīm* | יוֹבְלִים |
+| Hénoch | *Ḥănōkh* | חֲנוֹךְ |
+| Testament de Lévi | *Tsawwāʾath Léwī* | צַוָּאַת לֵוִי |
+| 2 Ezra | *Ḥăzōn ʿÈzřāʾ* | חֲזוֹן עֶזְרָא |
+| Apocalypse de Baruch | *Ḥăzōn Bāřūkh* | חֲזוֹן בָּרוּךְ |
 
 **Répertoire des noms — Besorot (Évangiles) :**
 | Nom français | Translittération ONT | Hébreu | Notes |
 |---|---|---|---|
-| Marc | *Marqus* | מַרְקוּס | Première *besorah* rédigée — dans les *Eduyot*. Nom complet : *Yohanan Marqus* (יוֹחָנָן מַרְקוּס — *Gevurot* 12:12) |
-| Matthieu | *Matityahu* | מַתִּתְיָהוּ | "don de YHWH" — dans les *Eduyot* |
-| Luc | *Luqas* | לוּקָס | Nom grec translittéré — dans les *Eduyot* |
-| Jean | *Bereshit ha-Yohanan* | בְּרֵאשִׁית הַיּוֹחָנָן | *Bereshit* de Yohanan — *besorah* cosmique-inaugurale, écho de *Genèse* 1:1, séparée des *Eduyot* |
+| Marc | *Mařqūs* | מַרְקוּס | Première *besorah* rédigée — dans les *Eduyot*. Nom complet : *Yohanan Marqus* (יוֹחָנָן מַרְקוּס — *Gevurot* 12:12) |
+| Matthieu | *Mattithyāhū* | מַתִּתְיָהוּ | "don de YHWH" — dans les *Eduyot* |
+| Luc | *Lūqās* | לוּקָס | Nom grec translittéré — dans les *Eduyot* |
+| Jean | *Bə-řéʾshīth ha-Yōḥānān* | בְּרֵאשִׁית הַיּוֹחָנָן | *Bereshit* de Yohanan — *besorah* cosmique-inaugurale, écho de *Genèse* 1:1, séparée des *Eduyot* |
 
 **Répertoire des noms — Gevurot ha-Neviʾim et Maḥazeh :**
 | Nom français | Translittération ONT | Hébreu | Notes |
 |---|---|---|---|
-| Actes des apôtres | *Gevurot ha-Neviʾim* | גְּבוּרוֹת הַנְּבִיאִים | "les *gevurot* (actes de puissance) de **YHWH** à travers ses *neviʾim*" — de *gavar* (גָּבַר) : être puissant, l'emporter. **YHWH** sujet grammatical, *neviʾim* instrument. Jamais *Maʿasim HaShlichim* (importait la catégorie grecque *apostolos* comme agent autonome). |
-| Apocalypse | *Maḥazeh Yohanan* | מַחֲזֵה יוֹחָנָן | *maḥazeh* = vision intérieure — même terme qu'en *Genèse* 15:1 |
+| Actes des apôtres | *Gəvūřōth ha-Nəvīʾīm* | גְּבוּרוֹת הַנְּבִיאִים | "les *gevurot* (actes de puissance) de **YHWH** à travers ses *neviʾim*" — de *gavar* (גָּבַר) : être puissant, l'emporter. **YHWH** sujet grammatical, *neviʾim* instrument. Jamais *Maʿasim HaShlichim* (importait la catégorie grecque *apostolos* comme agent autonome). |
+| Apocalypse | *Maḥăzéh Yōḥānān* | מַחֲזֵה יוֹחָנָן | *maḥazeh* = vision intérieure — même terme qu'en *Genèse* 15:1 |
 
 **Répertoire des noms — Igerot (Lettres) :**
 | Nom français | Translittération ONT | Hébreu | Notes |
 |---|---|---|---|
-| Romains | *El ha-Romiyim* | אֶל הָרוֹמִיִּים | Igerot de Shaul |
-| 1 Corinthiens | *ʾEl ha-Qorintiyyim Alef* | אֶל הַקּוֹרִינְתִּיִּים א׳ | Igerot de Shaul |
-| 2 Corinthiens | *ʾEl ha-Qorintiyyim Bet* | אֶל הַקּוֹרִינְתִּיִּים ב׳ | Igerot de Shaul |
-| Galates | *El ha-Galatiyim* | אֶל הַגָּלָטִיִּים | Igerot de Shaul |
-| Éphésiens | *El ha-Efesiyim* | אֶל הָאֶפֶסִיִּים | Igerot de Shaul |
-| Philippiens | *El ha-Filipiyim* | אֶל הַפִּילִיפִּיִּים | Igerot de Shaul |
-| Colossiens | *El ha-Qolossiyim* | אֶל הַקּוֹלוֹסִּיִּים | Igerot de Shaul |
-| 1 Thessaloniciens | *ʾEl ha-Tessaloniqiyyim Alef* | אֶל הַתֶּסָּלוֹנִיקִיִּים א׳ | Igerot de Shaul |
-| 2 Thessaloniciens | *ʾEl ha-Tessaloniqiyyim Bet* | אֶל הַתֶּסָּלוֹנִיקִיִּים ב׳ | Igerot de Shaul |
-| 1 Timothée | *ʾEl Timotiyyos Alef* | אֶל טִימוֹתִיּוֹס א׳ | Igerot de Shaul |
-| 2 Timothée | *ʾEl Timotiyyos Bet* | אֶל טִימוֹתִיּוֹס ב׳ | Igerot de Shaul |
-| Tite | *El Titos* | אֶל טִיטוֹס | Igerot de Shaul |
-| Philémon | *El Filemon* | אֶל פִּילֵמוֹן | Igerot de Shaul |
-| Hébreux | *Igeret ha-Ivrim* | אִגֶּרֶת הָעִבְרִים | Anonyme — ancrée dans *Vayiqra* |
-| Jacques | *Igeret Yaʿaqov* | אִגֶּרֶת יַעֲקֹב | *Yaʿaqov* (יַעֲקֹב) — "talon / il supplante" |
-| 1 Pierre | *ʾIggeret Kefaʾ Alef* | אִגֶּרֶת כֵּיפָא א׳ | *Kefaʾ* (כֵּיפָא) — araméen : "roc" |
-| 2 Pierre | *ʾIggeret Kefaʾ Bet* | אִגֶּרֶת כֵּיפָא ב׳ | |
-| 1 Jean | *ʾIggeret Yoḥanan Alef* | אִגֶּרֶת יוֹחָנָן א׳ | *Yoḥanan* (יוֹחָנָן) |
-| 2 Jean | *ʾIggeret Yoḥanan Bet* | אִגֶּרֶת יוֹחָנָן ב׳ | |
-| 3 Jean | *ʾIggeret Yoḥanan Gimel* | אִגֶּרֶת יוֹחָנָן ג׳ | |
-| Jude | *Igeret Yehudah* | אִגֶּרֶת יְהוּדָה | *Yehudah* (יְהוּדָה) — "celui qui est loué" |
+| Romains | *ʾÈl hā-Řōmiyyīm* | אֶל הָרוֹמִיִּים | Igerot de Shaul |
+| 1 Corinthiens | *ʾÈl ha-Qōřīntiyyīm ʾĀlèf* | אֶל הַקּוֹרִינְתִּיִּים א׳ | Igerot de Shaul |
+| 2 Corinthiens | *ʾÈl ha-Qōřīntiyyīm Béth* | אֶל הַקּוֹרִינְתִּיִּים ב׳ | Igerot de Shaul |
+| Galates | *ʾÈl ha-Gālātiyyīm* | אֶל הַגָּלָטִיִּים | Igerot de Shaul |
+| Éphésiens | *ʾÈl hā-ʾÈfèsiyyīm* | אֶל הָאֶפֶסִיִּים | Igerot de Shaul |
+| Philippiens | *ʾÈl ha-Fīlīppiyyīm* | אֶל הַפִּילִיפִּיִּים | Igerot de Shaul |
+| Colossiens | *ʾÈl ha-Qōlōssiyyīm* | אֶל הַקּוֹלוֹסִּיִּים | Igerot de Shaul |
+| 1 Thessaloniciens | *ʾÈl ha-Tèssālōnīqiyyīm ʾĀlèf* | אֶל הַתֶּסָּלוֹנִיקִיִּים א׳ | Igerot de Shaul |
+| 2 Thessaloniciens | *ʾÈl ha-Tèssālōnīqiyyīm Béth* | אֶל הַתֶּסָּלוֹנִיקִיִּים ב׳ | Igerot de Shaul |
+| 1 Timothée | *ʾÈl Tīmōthiyyōs ʾĀlèf* | אֶל טִימוֹתִיּוֹס א׳ | Igerot de Shaul |
+| 2 Timothée | *ʾÈl Tīmōthiyyōs Béth* | אֶל טִימוֹתִיּוֹס ב׳ | Igerot de Shaul |
+| Tite | *ʾÈl Tītōs* | אֶל טִיטוֹס | Igerot de Shaul |
+| Philémon | *ʾÈl Fīlémōn* | אֶל פִּילֵמוֹן | Igerot de Shaul |
+| Hébreux | *ʾIggèřèth hā-ʿIvřīm* | אִגֶּרֶת הָעִבְרִים | Anonyme — ancrée dans *Vayiqra* |
+| Jacques | *ʾIggèřèth Yaʿăqov* | אִגֶּרֶת יַעֲקֹב | *Yaʿaqov* (יַעֲקֹב) — "talon / il supplante" |
+| 1 Pierre | *ʾIggèřèth Kéfāʾ ʾĀlèf* | אִגֶּרֶת כֵּיפָא א׳ | *Kefaʾ* (כֵּיפָא) — araméen : "roc" |
+| 2 Pierre | *ʾIggèřèth Kéfāʾ Béth* | אִגֶּרֶת כֵּיפָא ב׳ | |
+| 1 Jean | *ʾIggèřèth Yōḥānān ʾĀlèf* | אִגֶּרֶת יוֹחָנָן א׳ | *Yoḥanan* (יוֹחָנָן) |
+| 2 Jean | *ʾIggèřèth Yōḥānān Béth* | אִגֶּרֶת יוֹחָנָן ב׳ | |
+| 3 Jean | *ʾIggèřèth Yōḥānān Gīmèl* | אִגֶּרֶת יוֹחָנָן ג׳ | |
+| Jude | *ʾIggèřèth Yəhūdāh* | אִגֶּרֶת יְהוּדָה | *Yehudah* (יְהוּדָה) — "celui qui est loué" |
 
 **Une ligne par livre, même quand ils portent le même nom — 17 décembre 2026.**
 Les cinq livres doubles ou triples (*Corinthiens*, *Thessaloniciens*, *Timothée*,
@@ -1590,9 +1601,21 @@ les préfixes. Il a d'abord été éprouvé sur *Be-reʾshit* 1 (201 mots). Le h
 derrière `HOLAM_SELON_ECRIT` : une ligne suffit pour passer à la règle des
 grammaires (*ō* même sans vav), si l'auteur la choisit plus tard.
 
-**Ce qui reste à faire** : appliquer à tout le corpus (niveau 3 d'abord, puis
-les mots d'or, les noms et les fiches), et donner à l'app, au site et à Pinkha
-la table ancien → nouveau.
+**Appliquée à tout le corpus le 23 décembre 2026**, sur une demande de l'auteur
+(« fais tout ») : niveaux 3, gloses, mots d'or, noms, titres des livres, fiches.
+
+**Les clés ne changent pas.** Le nom d'un fichier de `lexique/`, un dossier et les
+entrées du §2.5 et du §3 de ce document gardent leur graphie d'avant : `berit`,
+`ruaḥ`, `Avraham`. Ce sont des clés, et les surlignages des lecteurs y tiennent. Le
+pipeline les rejoint seul : il lit `**bəřīth**` et ouvre `berit`. ==Dans un texte
+qu'on écrit, on emploie donc la graphie nouvelle== — celle du titre `# …` de la
+fiche —, et `[[Clé|Nom]]` pour un nom dont les lettres ont bougé :
+`[[Koush|Kūsh]]`. Une forme que le pipeline ne rejoint pas se déclare dans les
+`## Formes` de la fiche.
+
+**Restent dans leur graphie** : les noms sans témoin hébreu pointé (*Mahaway*,
+*Shemiḥazah*, *gibbarayaʾ*, les idoles du *Ḥăzōn ʾAvřāhām*), les récits datés de
+ce document et les journaux, qui citent les formes de leur temps.
 
 #### La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus
 
@@ -2355,7 +2378,7 @@ soit pas envoyé ailleurs. C'est le cas ci-dessous, et il reste tranché.
 **Décision de l'auteur du 12 septembre 2026.** Le corpus écrivait ==la même
 graphie pour deux mots différents==, et il le faisait ==dans la même parashah== :
 
-    (*yamim* / יַמִּים)   les Mers    *Bereshit* 1, v.10
+    (*yamim* / יַמִּים)   les Mers    *Bereshit* 1, v.10
     (*yamim* / יָמִים)    les jours   *Bereshit* 1, v.14
 
 Treize lignes d'écart dans un même fichier. C'est le cas de `Haran` / `Ḥaran`
@@ -2367,7 +2390,7 @@ voyelles ne sont pas fixées ici== et ajoute *« rien n'a encore divergé »*.
 Quelque chose venait de diverger. Mais ==la voyelle n'est pas ce qui sépare ces
 deux mots== :
 
-    יַמִּים   mem ==à dagesh fort== — la lettre compte double
+    יַמִּים   mem ==à dagesh fort== — la lettre compte double
     יָמִים    mem ==simple==
 
 Le premier est le pluriel de יָם, la mer, ==dont la racine est géminée== :
@@ -2379,11 +2402,11 @@ consonnes.
 **La règle.** ==La gémination qui appartient au mot s'écrit, en doublant la
 lettre latine.==
 
-    יַמִּים     yammim      les mers
+    יַמִּים     yammim      les mers
     יָמִים      yamim       les jours
 
 **Ce n'est pas une graphie forgée pour l'occasion : le corpus écrit déjà
-celle-là, et il l'écrit pour ce mot-ci.** *Bereshit* 13 rend וָיָמָּה, *vers
+celle-là, et il l'écrit pour ce mot-ci.** *Bereshit* 13 rend וָיָמָּה, *vers
 la mer*, par `veyammah` — ==la même mem géminée du même mot, déjà doublée==. Le
 vault portait donc les deux graphies de la même racine, l'une au directionnel et
 l'autre au pluriel, ==sans que rien ne les rende comparables==. C'est la forme
@@ -2404,15 +2427,15 @@ autre. La règle ci-dessus ne fait que dire de quoi cette passe était un cas.
 qui appartient au mot ; on n'écrit pas celle qu'un article ou une préposition
 attachée produit.==
 
-L'article hébreu se colle au mot et ==redouble sa première consonne==. הַיָּמִים
+L'article hébreu se colle au mot et ==redouble sa première consonne==. הַיָּמִים
 n'est pas un autre mot que יָמִים : c'est le même, avec son article. Doubler
 ce redoublement-là ferait de *Divrei Hayamim* un *Divrei Hayyamim*, et de
 `hamayim` un `hammayim`. ==Le corpus ne le fait pas==, et il a raison : ce n'est
 pas le mot qui a changé, c'est ce qu'on lui a mis devant.
 
     יָמִים       yamim        le mot
-    הַיָּמִים     hayamim      le même, avec son article
-    יַמִּים      yammim       un autre mot
+    הַיָּמִים     hayamim      le même, avec son article
+    יַמִּים      yammim       un autre mot
 
 **Ce que la décision coûte, mesuré.** ==Une occurrence==, dans un brouillon :
 *Bereshit* 1, v.10. Les quatre autres `yamim` du corpus sont tous des jours —
@@ -2979,147 +3002,29 @@ quand l'émission saura les lire.
 
 ### 2.12 Comment se prononce ce qui est écrit
 
-**Décision de l'auteur du 8 septembre 2026.** La translittération donne ==les
-lettres==, jamais les sons — et rien dans le vault ne disait comment passer des
-unes aux autres. Cette section le dit, et chaque fiche de `lexique/` en porte
-l'application à son mot.
+La translittération donne ==les lettres==, et l'auteur a demandé le 8 septembre
+2026 que chaque fiche dise aussi ==les gestes==. La feuille que le lecteur reçoit
+est `lexique/prononciation.md` ; ce qui suit dit d'où viennent ses choix.
 
-**Le besoin est réel et il vient de l'auteur lui-même** : il prononçait
-`Chanokh` ==« cha-no-q »==, c'est-à-dire le `ch` de « chat » et le `kh` d'un
-`q`. Les deux consonnes sont fausses, et ==rien dans la graphie ne l'en
-avertissait==. C'est le défaut normal d'une translittération sans diacritiques :
-elle est faite pour ==remonter à la lettre==, pas pour guider la bouche.
+**Refaite le 23 décembre 2026**, sur une demande de l'auteur : l'explication qu'il
+avait reçue ailleurs de **řūaḥ** — la buée sur la vitre, le *a* que la bouche
+laisse passer en s'ouvrant — se comprenait mieux que la nôtre, et la règle
+d'accent des fiches était fausse.
 
-#### Les consonnes que le français n'a pas
+| son | valeur retenue | d'où elle vient |
+|---|---|---|
+| `ř` | roulé du bout de la langue | la lecture yéménite et séfarade. Tibériade avait deux resh, l'un roulé, l'autre uvulaire (Khan, 1995) : le nôtre est un choix |
+| `ḥ` | souffle pharyngal, [ħ], ==sans raclement== | le ح arabe ; la lecture yéménite. Nos fiches disaient « souffle raclé », et c'était faux |
+| `ʿ` | le même endroit, avec la voix | le ع arabe |
+| `th` | [θ], celui de *think* | le tav sans dagesh de Tibériade |
+| `w` | [w] | la valeur ancienne, attestée par le grec et le latin (KB-0075). Tibériade disait [v] |
+| `v` | [v] | le bet sans dagesh de Tibériade (KB-0074) |
 
-Cinq sons demandent un geste que le français ne fait jamais. Ce sont eux qui
-décident, et les autres suivent.
-
-| lettre | ONT | où ça se produit | comment le faire |
-|---|---|---|---|
-| **ח** het | `ḥ` | ==le pharynx== | Serre le fond de la gorge comme pour souffler sur une vitre, et souffle. C'est ==un souffle raclé==, sans vibration. Le ح arabe. ==Jamais le « ch » de « chat »== — celui-là se fait avec la langue et les lèvres, à l'avant. |
-| **כ ךְ** khaf | `kh` | ==le voile du palais== | Bien plus en avant que le het. C'est le *ch* de l'allemand *Bach*, la *jota* espagnole. La langue frotte contre le palais mou. |
-| **ק** qof | `q` | ==la luette== | Un `k` produit ==tout au fond==, contre la luette. Ferme puis relâche là où le `k` français ne va pas. |
-| **ע** ayin | `ʿ` | ==le pharynx, avec la voix== | Le même resserrement que le het, ==mais sonore== : les cordes vibrent. Un son plein, un peu étranglé. Il s'écrit `ʿ` partout, à l'initiale comprise, depuis le 9 septembre 2026. |
-| **א** alef | `ʾ` | ==la glotte== | Le petit arrêt entre deux voyelles quand on dit « ah ! ah ! » en français. Muet en finale et souvent au milieu, ==il s'écrit quand même== `ʾ` (§2.9, réforme du 16 décembre 2026). |
-| **ו** vav | `w` | ==les lèvres arrondies== | Le *w* de *week-end*, jamais celui de *wagon*. Les lèvres s'arrondissent et le souffle passe — c'est une ==semi-voyelle==, proche du *ou*. ==Ne jamais le dire `v`== : c'est un choix, celui de la valeur ancienne [w], que les transcriptions grecques (ου) et latines (*u*) attestent. La tradition tibérienne de Palestine le disait [v], comme le bet sans dagesh (Khan, vol. I, §I.1.6, p. 171-173 pour al-Fāsī et 188-189 pour le grec et le latin ; §I.1.2, p. 152-153 pour le rapprochement avec le bet ; KB-0075). Décision de l'auteur du 16 décembre 2026 : *« Vav [w], bet [v] »*. |
-
-==Le het et le khaf sont le nœud==, parce que la graphie les sépare — `ḥ` et
-`kh` — et que l'œil français n'a de repère pour ni l'un ni l'autre. **La règle à
-retenir : le `ḥ` n'est pas le *h* muet du français**, celui de « l'heure » ou de
-« l'homme ». Il fait toujours un souffle de gorge, et c'est très exactement ce
-que le point sous la lettre existe pour dire.
-
-#### Les consonnes qui ne surprennent pas
-
-`b`, `d`, `g` (toujours dur, comme « gare »), `l`, `m`, `n`, `p`, `t`, `v`, `z`
-se disent comme en français. `s` est toujours sourd — jamais le `z` de « rose ».
-`sh` est le « ch » de « chat » : ==c'est lui qui porte ce son, et lui seul==.
-
-Le `v` ==ne rend plus qu'une lettre== depuis le 4 décembre 2026 : le ב sans
-dagesh. ==Et c'est bien notre `v`== — voir juste en dessous.
-`ts` se dit d'un seul geste, comme dans « tsar ». `r` roule ou racle selon les
-traditions ; ==aucune n'est fautive==.
-
-#### Les voyelles
-
-L'hébreu ancien n'écrivait pas ses voyelles ; les points ont été ajoutés bien
-plus tard. Elles se lisent simplement, et ==aucune n'est nasale== — jamais le
-« on » de « bon » ni le « an » de « banc ». Un `o` suivi d'un `n` se dit ==o-n==,
-détaché.
-
-    a   comme « patte »           i   comme « lit »
-    e   comme « été » ou « mer »  o   comme « pot », jamais « bon »
-    ou  comme « loup »            é/è  selon le signe, sans conséquence de sens
-
-Deux points de plus, qui expliquent des formes du corpus :
-
-- ==le shva== est une voyelle très brève, presque avalée, notée `e` dans l'ONT :
-  *bereshit* se dit à peu près ==« be-ré-chit »==, avec un premier `e` fugitif ;
-- ==le patach furtif== glisse un `a` avant un het ou un ayin final, pour qu'il
-  puisse se prononcer. C'est lui qui fait **ruaḥ** et non « rouh », et c'est la
-  raison pour laquelle le het final s'écrit `ḥ` (§2.9).
-
-#### Le `v` est un bet — et le `b` aussi
-
-**Décisions de l'auteur du 16 décembre 2026** : *« Vav [w], bet [v] »*, puis,
-l'après-midi, le bet sans dagesh écrit `v` (§2.9, réforme, règle 2).
-
-Le `b` et le `v` de l'ONT sont ==la même lettre hébraïque==, le **ב**. Ce qui
-les sépare est un point à l'intérieur :
-
-    ב  avec le point     `b`     on FERME les lèvres, puis on ouvre
-    ב  sans le point     `v`     la lèvre du bas contre les dents :
-                                 le v de « vase »
-    ו  le vav            `w`     le w de « oui »
-
-Le son est ==notre `v`==, labio-dental : *davar* se dit « da-VAR », *kavod*
-« ka-VOD ». Et ==un `v` est toujours un bet== : le vav s'écrit `w`, il n'y a
-rien à démêler. Qui veut savoir quelle lettre est là regarde l'hébreu écrit à
-côté, ou la note `lexique/prononciation.md`.
-
-C'est la valeur de la tradition tibérienne, celle dont viennent les points du
-témoin (Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*, vol. I,
-OBP 2020, CC BY 4.0, §I.1.2, p. 150-153 ; KB-0074).
-
-*Cette section enseignait un [β] bilabial — « les deux lèvres, sans fermer » —
-comme la valeur ancienne. Aucune source lue ne le soutient. Le témoin ne porte
-pas de son : il porte une lettre et un point (§2.9).*
-
-*Elle s'intitulait « Le `ḇ` est notre `v` » tant que le bet sans dagesh s'écrivait
-`ḇ`, le matin du 16 décembre 2026.*
-
-#### Une consonne doublée se tient plus longtemps
-
-Quand la graphie ONT double une lettre — `Shabbat`, `mabbul`, `Ḥawwah`,
-`wayiqqaḥ`, `ḥuqqah` —, ce n'est pas un ornement : l'hébreu y porte un
-==dagesh forte==, le point qui dit *appuie sur cette consonne*.
-
-À l'oral, la consonne ==tient plus longtemps==. Le français le fait sans y
-penser dans « il **l'a** fait » par rapport à « il **a** fait » : même lettre,
-deux durées, et le sens change.
-
-    Shabbat    on appuie sur le b
-    Ḥawwah     on appuie sur le w
-    mabbul     on appuie sur le b
-
-==Un francophone a tendance à l'ignorer==, parce que notre orthographe double
-beaucoup de consonnes qui ne s'entendent pas — « donner », « pomme ». Ici elles
-s'entendent.
-
-#### L'accent tonique
-
-Il tombe ==presque toujours sur la dernière syllabe==. C'est le contraire du
-réflexe français, qui l'attire vers l'avant du mot.
-
-    Ḥanokh       ḥa-NOKH         et non ḤA-nokh
-    ʾAvraham     ʾav-ra-HAM      et non ʾa-VRA-ham
-    ʾElohim      ʾé-lo-HIM       et non ʾé-LO-him
-
-Quelques mots portent l'accent sur l'avant-dernière, et les fiches le signalent
-au cas par cas.
-
-#### Le cas de l'auteur, déplié
-
-`Ḥanokh` — חֲנוֹךְ
-
-    ח   het        souffle de gorge, pharyngal          [ħ]
-    ֲ   patach     a bref                                [a]
-    נ   noun       n                                     [n]
-    וֹ   holam      o long                                [oː]
-    ךְ   khaf       frottement contre le palais mou       [x]
-
-Soit ==deux syllabes==, accent sur la seconde : un souffle raclé, `a`, `no`, et
-un `kh` de *Bach*. Ce qu'il disait — « cha-no-q » — remplaçait le souffle de
-gorge par un « ch » de langue, et le frottement de palais par une occlusion de
-luette. ==Deux gestes justes, aux deux mauvais endroits.==
-
-#### Ce que chaque fiche porte
-
-Toute fiche de `lexique/` ouvre par une section ==Prononciation==, placée
-==avant tout le reste== : le mot découpé en syllabes avec l'accent, chaque
-lettre non triviale expliquée par ==le geste qui la produit==, et la faute
-probable d'un lecteur francophone quand elle existe. Voir §2.5 ter.
+**L'accent se lit, il ne se déduit pas.** Mesuré sur tout le témoin
+(`sources/he-wlc`) le 23 décembre 2026 : 75,1 % des mots ont l'accent sur la
+dernière syllabe, 24,8 % sur l'avant-dernière. Quand le témoin ne porte pas la
+forme exacte, `prononciations.py` retient la dernière syllabe, sauf pour un
+ségolé — *kèlaḥ*, *gèthèř* —, et il le signale.
 
 ### 2.13 Les citations — « *…* »
 

@@ -1,28 +1,32 @@
-# ʿAshterot-Qarnayim
+# ʿAshtəřoth Qařnayim
 
 ## Prononciation
 
-*Ash-te-ROT Qar-na-YIM* — 2 mots, chacun accentué sur sa dernière syllabe, ==qui est la règle générale== (§2.12).
+*ʿash-te-ŘOTH qař-NA-yim* — on appuie sur les syllabes en majuscules.
 
-Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
+- *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
+- *sh* : le « ch » de « chat ».
+- *te* : un *e* très bref, presque avalé.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
+- *q* : un *k* fait tout au fond de la bouche, contre la luette.
+- *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
+## Le shém
 
-## Le shem
-
-(*ʿAshterot-Qarnayim* / עַשְׁתְּרֹת קַרְנַיִם). Un nom composé : ==Ashtarot== — la déesse Ashtart, qu'on retrouve partout au Levant — et *qarnayim*, ==les deux cornes==. ==Ashtart des deux cornes== : le nom d'un lieu porte celui d'une divinité et son attribut.
+(*ʿAshtəřoth qařnayim* / עַשְׁתְּרֹת קַרְנַיִם). Un nom composé : ==Ashtarot== — la déesse Ashtart, qu'on retrouve partout au Levant — et *qařnayim*, ==les deux cornes==. ==Ashtart des deux cornes== : le nom d'un lieu porte celui d'une divinité et son attribut.
 
 ## Ce que le corpus en fait
 
 C'est le premier lieu frappé par la coalition, et il est en Transjordanie.
 
-Ce que ce **shem** montre, sans que le corpus le commente, est ==l'état religieux du pays==. Les villes portent les noms des dieux qu'on y sert, et le texte les nomme ==sans polémique== — il ne les corrige pas, il ne les évite pas. C'est la même sobriété que pour [[Hadoram]] chez [[Yoqtan]] : ==le corpus enregistre le monde tel qu'il est nommé==, et réserve sa polémique aux endroits qui comptent, comme *Bab-ilim* devenu [[Bavel]].
+Ce que ce **shém** montre, sans que le corpus le commente, est ==l'état religieux du pays==. Les villes portent les noms des dieux qu'on y sert, et le texte les nomme ==sans polémique== — il ne les corrige pas, il ne les évite pas. C'est la même sobriété que pour [[Hădōřām]] chez [[Yoqtān]] : ==le corpus enregistre le monde tel qu'il est nommé==, et réserve sa polémique aux endroits qui comptent, comme *Bab-ilim* devenu [[Bāvèl]].
 
 ## Voir aussi
 
-Ce qui s'y passe : la défaite des **refaʾim**.
+Ce qui s'y passe : la défaite des **řəfāʾīm**.
 
-Les autres étapes : [[Ham]], [[Shaweh-Qiryatayim]], [[Seʿir]], [[ʾEl-Paʾran]].
+Les autres étapes : [[Hām]], [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], [[Séʿīř]], [[ʾÉl Pāʾřān]].
 
 ## Source
 

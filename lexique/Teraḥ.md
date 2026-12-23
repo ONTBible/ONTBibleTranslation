@@ -1,30 +1,31 @@
-# Teraḥ
+# Tèřaḥ
 
 ## Prononciation
 
-*Te-RAḤ* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*TÈ-řaḥ* — on appuie sur *TÈ*.
 
-Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shem
+## Le shém
 
-(*Teraḥ* / תֶּרַח) — peut-être de *yareaḥ* (*yareaḥ* / יָרֵחַ), ==la lune==.
+(*Tèřaḥ* / תֶּרַח) — peut-être de *yāřéaḥ* (*yāřéaḥ* / יָרֵחַ), ==la lune==.
 
 ## Ce que le corpus en fait
 
-Et cette étymologie, si elle tient, ==dit quelque chose de considérable==. Ur des [[Kasdim]], d'où cette famille part, était ==un centre majeur du culte de Sin, le dieu-lune==. Le **shem** du père d'[[ʾAvraham]] porterait donc ==l'horizon religieux d'où sort la **Berit**==.
+Et cette étymologie, si elle tient, ==dit quelque chose de considérable==. Ur des [[Kasdīm]], d'où cette famille part, était ==un centre majeur du culte de Sin, le dieu-lune==. Le **shém** du père d'[[ʾAvřāhām]] porterait donc ==l'horizon religieux d'où sort la **Bəřīth**==.
 
 Le corpus ne le commente pas, et l'ONT ne tranche pas l'étymologie. Mais le fait mérite d'être posé : ==celui à qui **YHWH** parlera vient d'une maison qui servait la lune==.
 
-Son mouvement est inachevé. Il prend [[ʾAvraham]], [[Sarai]] et [[Lot]], il sort d'Ur ==pour aller au pays de [[Kenaʿan]]== — le texte le dit explicitement — et il s'arrête à Ḥaran. Il y demeure, et il y meurt.
+Son mouvement est inachevé. Il prend [[ʾAvřāhām]], [[Sarai|Sāřay]] et [[Lōt]], il sort d'Ur ==pour aller au pays de [[Kenaʿan|Kənaʿan]]== — le texte le dit explicitement — et il s'arrête à Ḥāřān. Il y demeure, et il y meurt.
 
-==Le père commence le voyage que le fils achèvera.== Le *lekh-lekha* qui ouvre *Bereshit* 12 ne lance donc pas un mouvement : ==il reprend un mouvement arrêté==.
+==Le père commence le voyage que le fils achèvera.== Le *lèkh-ləkhā* qui ouvre *Bə-řéʾshīth* 12 ne lance donc pas un mouvement : ==il reprend un mouvement arrêté==.
 
 ## Voir aussi
 
-Sa maison : [[Naḥor]] son père, ses fils [[ʾAvraham]], [[Naḥor]] et [[Haran]], son petit-fils [[Lot]].
+Sa maison : [[Nāḥōř]] son père, ses fils [[ʾAvřāhām]], [[Nāḥōř]] et [[Hāřān]], son petit-fils [[Lōt]].
 
-Ce que son **shem** touche : Ur des [[Kasdim]] et le culte lunaire, et le voyage vers [[Kenaʿan]] qu'il n'achève pas.
+Ce que son **shém** touche : Ur des [[Kasdīm]] et le culte lunaire, et le voyage vers [[Kenaʿan|Kənaʿan]] qu'il n'achève pas.
 
 ## Source
 

@@ -1,11 +1,11 @@
 # La gémination s'écrit quand elle sépare — `yamim` les jours, `yammim` les mers
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La gémination s'écrit quand elle sépare — `yamim` les jours, `yammim` les mers », partie 1. Empreinte de la section : `136b42f7291d8e9e`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La gémination s'écrit quand elle sépare — `yamim` les jours, `yammim` les mers », partie 1. Empreinte de la section : `9ea580264873bad4`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Décision de l'auteur du 12 septembre 2026.** Le corpus écrivait ==la même
 graphie pour deux mots différents==, et il le faisait ==dans la même parashah== :
 
-    (*yamim* / יַמִּים)   les Mers    *Bereshit* 1, v.10
+    (*yamim* / יַמִּים)   les Mers    *Bereshit* 1, v.10
     (*yamim* / יָמִים)    les jours   *Bereshit* 1, v.14
 
 Treize lignes d'écart dans un même fichier. C'est le cas de `Haran` / `Ḥaran`
@@ -17,7 +17,7 @@ voyelles ne sont pas fixées ici== et ajoute *« rien n'a encore divergé »*.
 Quelque chose venait de diverger. Mais ==la voyelle n'est pas ce qui sépare ces
 deux mots== :
 
-    יַמִּים   mem ==à dagesh fort== — la lettre compte double
+    יַמִּים   mem ==à dagesh fort== — la lettre compte double
     יָמִים    mem ==simple==
 
 Le premier est le pluriel de יָם, la mer, ==dont la racine est géminée== :
@@ -29,11 +29,11 @@ consonnes.
 **La règle.** ==La gémination qui appartient au mot s'écrit, en doublant la
 lettre latine.==
 
-    יַמִּים     yammim      les mers
+    יַמִּים     yammim      les mers
     יָמִים      yamim       les jours
 
 **Ce n'est pas une graphie forgée pour l'occasion : le corpus écrit déjà
-celle-là, et il l'écrit pour ce mot-ci.** *Bereshit* 13 rend וָיָמָּה, *vers
+celle-là, et il l'écrit pour ce mot-ci.** *Bereshit* 13 rend וָיָמָּה, *vers
 la mer*, par `veyammah` — ==la même mem géminée du même mot, déjà doublée==. Le
 vault portait donc les deux graphies de la même racine, l'une au directionnel et
 l'autre au pluriel, ==sans que rien ne les rende comparables==. C'est la forme
