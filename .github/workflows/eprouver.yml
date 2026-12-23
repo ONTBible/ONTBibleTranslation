@@ -153,6 +153,13 @@ jobs:
           cd ONTBibleTranslation
           python3 knowledge/banc-recherche.py
 
+      # La table suit le générateur : corriger l'un sans relancer l'autre
+      # laisserait dans l'app une lecture que le vault a déjà corrigée.
+      - name: La translittération de l'hébreu est à jour
+        run: |
+          cd ONTBibleTranslation
+          python3 scripts/translitterer-les-sources.py --verifier
+
       # Un « (§2.12) » lu dans l'app ne dit rien à personne : c'est un numéro de
       # notre document de référence. Gloire, 23 décembre 2026.
       - name: Aucun lecteur ne voit nos règles internes

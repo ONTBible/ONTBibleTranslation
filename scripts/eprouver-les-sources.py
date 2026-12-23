@@ -31,7 +31,9 @@ SOURCES = RACINE / "sources"
 # Les dossiers de `sources/` qui ne sont **pas** des témoins et qu'on ne
 # déclare pas : le manifeste est le seul interrupteur, et ce qui n'y figure
 # pas n'atteint jamais le lecteur.
-OUTILS = {"pont-septante"}
+# `translitterations` : tirée de he-wlc par scripts/translitterer-les-sources.py,
+# ce n'est pas un témoin.
+OUTILS = {"pont-septante", "translitterations"}
 
 # Ce qu'un mot a le droit de porter, par source. Un champ inattendu est une
 # fuite : soit une donnée amont non déclarée, soit de la couche ONT qui
