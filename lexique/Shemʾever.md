@@ -14,7 +14,7 @@
 
 (*Shèmʾévèř* / שֶׁמְאֵבֶר), roi de [[Tsevoyim|Tsəvoyīm]]. On ne sait pas ce que ce nom veut dire.
 
-On y entend **shém**, le nom, au début, et *ʾévèř*, l'aile, à la fin. *Genèse Rabba* en a fait un homme qui prend son vol pour aller chercher la richesse. D'autres textes anciens n'écrivent même pas ce nom-là : un rouleau de Qumrân porte *Shemiabad*, où l'on peut entendre « mon nom est perdu ». ==Le nom hésitait déjà il y a deux mille ans.==
+On y entend **shém**, le nom, au début, et *ʾévèř*, l'aile, à la fin. *Bereshit Rabbah* en a fait un homme qui prend son vol pour aller chercher la richesse. D'autres textes anciens n'écrivent même pas ce nom-là : un rouleau de Qumrân porte *Shemiabad*, où l'on peut entendre « mon nom est perdu ». ==Le nom hésitait déjà il y a deux mille ans.==
 
 ## Le quatrième, et le dernier nommé
 
@@ -32,7 +32,7 @@ Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ
 
 - ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît une seule fois.
 - [*L'Apocryphe de la Genèse*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), un rouleau araméen de Qumrân, traduction anglaise de John C. Reeves, colonne 21 : la forme *Shemiabad*.
-- [*Genèse Rabba*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5), au paragraphe 5 : le jeu sur l'aile et le vol.
+- [*Bereshit Rabbah*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5), au paragraphe 5 : le jeu sur l'aile et le vol.
 - [Flavius Josèphe, *Antiquités judaïques*, I, 9](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : le même roi, appelé *Sumobor*.
 
 ## Source

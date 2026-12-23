@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Le roi ʾĀḥāz est à Damas. Il y voit un autel qui lui plaît, et il veut le même. Il envoie au **kohén** de Yəřūshālaim « *la* dəmūth *de l'autel et son plan* » (*ʾèth dəmūth ha-mizbéaḥ* / אֶת דְּמוּת הַמִּזְבֵּחַ), 2 Rois 16:10. Quand il rentre, la copie est prête.
+Le roi ʾĀḥāz est à Damas. Il y voit un autel qui lui plaît, et il veut le même. Il envoie au **kohén** de Yəřūshālayim « *la* dəmūth *de l'autel et son plan* » (*ʾèth dəmūth ha-mizbéaḥ* / אֶת דְּמוּת הַמִּזְבֵּחַ), 2 Rois 16:10. Quand il rentre, la copie est prête.
 
 ==*Dəmūth*, c'est la ressemblance.== Le mot vient de *dāmāh*, être semblable. Il peut nommer un modèle, une figure sculptée, ou simplement « quelque chose qui ressemble à ».
 

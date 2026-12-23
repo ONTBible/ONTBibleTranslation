@@ -45,7 +45,7 @@ Aux fils d'ʾAhăřon, on a confié des mots précis.
 
 C'est *Nombres* 6:24-26. Le verset suivant dit qui agit : « *et moi, je les doterai* » (6:27). Les **kohănīm** prononcent ; ==ce n'est pas eux qui donnent==.
 
-En 1979, près de Yəřūshālaim, on a trouvé dans une tombe deux petits rouleaux d'argent. Une fois déroulés, on y a lu des mots de ces phrases. Ils ont environ 2 600 ans. Quelqu'un, sans doute, les avait portés sur lui.
+En 1979, près de Yəřūshālayim, on a trouvé dans une tombe deux petits rouleaux d'argent. Une fois déroulés, on y a lu des mots de ces phrases. Ils ont environ 2 600 ans. Quelqu'un, sans doute, les avait portés sur lui.
 
 ## Et quand c'est l'homme qui bāřakh Dieu ?
 

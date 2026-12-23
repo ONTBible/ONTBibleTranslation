@@ -20,7 +20,7 @@ C'est *2 Samuel* 12:3. *Bath* (*bath* / בַּת), ==c'est la fille==. Nāthān 
 
 *Bath* est le féminin de *bén*, le fils. Comme lui, le mot dit d'abord ==de qui l'on vient==. Puis il s'élargit, et il dit ==à quoi l'on appartient==.
 
-- Les *bənōth Yəřūshālaim*, « filles de Yəřūshālaim », sont les femmes de la ville (*Cantique* 1:5).
+- Les *bənōth Yəřūshālayim*, « filles de Yəřūshālayim », sont les femmes de la ville (*Cantique* 1:5).
 - Les *bənōth* d'une ville, ce sont aussi les villages autour d'elle (*Nombres* 21:25).
 - *Bath-Tsiyyōn*, « la fille de Tsiyyōn », c'est la ville elle-même, quand on lui parle comme à quelqu'un : « *ta brisure est grande comme la mer. Qui te guérira ?* » (*Lamentations* 2:13).
 - On l'emploie même pour l'âge. [[ʾAvřāhām]] rit, le visage contre terre : « *et Sāřāh, une fille de quatre-vingt-dix ans, enfanterait ?* » (*Genèse* 17:17).

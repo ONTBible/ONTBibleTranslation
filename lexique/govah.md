@@ -15,7 +15,7 @@ Le mot est **govah** (*govah* / גֹּבַהּ) : ==la hauteur==. Il ne juge pas
 
 Le chiffre de Golyāth a d'ailleurs bougé en route. La Bible grecque et Josèphe lui donnent ==quatre coudées et un empan==, autour de deux mètres. C'est encore un homme très grand, et ce n'est plus tout à fait le même récit.
 
-## La hauteur du rocher, à Yəřūshālaim
+## La hauteur du rocher, à Yəřūshālayim
 
 Vers 700 avant notre ère, des ouvriers creusent un tunnel pour amener l'eau dans la ville. C'est sans doute l'ouvrage du roi Ḥizqiyyāhū, dont parle *2 Rois* 20:20. Deux équipes partent des deux bouts et se rejoignent. Quelqu'un grave alors le récit dans la paroi.
 

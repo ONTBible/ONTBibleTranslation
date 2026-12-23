@@ -48,7 +48,7 @@ Au pluriel, *yāmīm*, le mot dit la durée d'une vie : « *tous les jours de* 
 
 ## Formes
 
-yom · be-yom
+yom · be-yom · yamim · yāmīm
 
 ## Source
 

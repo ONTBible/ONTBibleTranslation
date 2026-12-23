@@ -48,7 +48,7 @@ Le même livre dit d'un serviteur : « *Je fais de toi la lumière des* **gōyi
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 121 fois, dont 32 dans *Job* et 27 dans *Ésaïe*, comptées une par une.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אוֹר. Ils distinguent le matin, la clarté des astres, l'éclair, la lampe, la vie, l'instruction.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée אור. L'akkadien dit *urru*, « lumière, jour » : les deux idées y tiennent aussi dans un seul mot.
-- [*Bəřéshīth Rabbah* 3:6](https://www.sefaria.org/Bereishit_Rabbah.3.6), un commentaire juif ancien de la *Genèse* : le jour et la nuit, chacun avec son domaine.
+- [*Bereshit Rabbah* 3:6](https://www.sefaria.org/Bereishit_Rabbah.3.6), un commentaire juif ancien de la *Genèse* : le jour et la nuit, chacun avec son domaine.
 
 ## Formes
 

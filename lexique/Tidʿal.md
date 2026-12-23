@@ -17,7 +17,7 @@ Son titre est étrange. Les autres sont rois d'un pays : [[Shinʿāř]], ʾÈll�
 On l'a compris de plusieurs façons, depuis longtemps :
 
 - la traduction grecque dit « *roi de nations* », sans chercher plus loin ;
-- *Genèse Rabba* raconte que des gens prirent un homme et le firent roi sur eux ;
+- *Bereshit Rabbah* raconte que des gens prirent un homme et le firent roi sur eux ;
 - un rouleau de Qumrân place son pays entre les deux fleuves ;
 - des savants modernes y voient le nom abîmé d'un pays, comme celui des Guti, ou une façon de désigner l'Anatolie.
 
@@ -34,7 +34,7 @@ Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ
 - ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît deux fois, en *Genèse* 14:1 et 14:9.
 - [James K. Hoffmeier, « Abraham's Battle with the Mesopotamian Kings », *HIPHIL Novum*, 9/2](https://tidsskrift.dk/hiphilnovum/article/download/152114/194730/335788), 2024, p. 24 : le rapprochement avec *Tudhaliya*, et les quatre rois hittites de ce nom.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 258-259 : l'hypothèse des Guti derrière *gōyim*.
-- [*Genèse Rabba*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5), au paragraphe 4 : les gens qui se donnent un roi, et ce roi s'appelle Tidʿāl.
+- [*Bereshit Rabbah*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5), au paragraphe 4 : les gens qui se donnent un roi, et ce roi s'appelle Tidʿāl.
 - [*L'Apocryphe de la Genèse*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), un rouleau araméen de Qumrân, traduction anglaise de John C. Reeves, colonne 21 : Tidʿāl, roi de Gōyim, « *entre les deux fleuves* ».
 
 ## Source

@@ -41,7 +41,7 @@ Sa maison : [[Lōt]], et [[Mōʾāv]] son demi-frère. La ville d'où ils ont fu
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour *Genèse* 19:30-38 et *Deutéronome* 2:19. Le nom n'y paraît qu'une fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées בֶּן־עַמִּי et עַם, pour le sens de parent du côté du père.
 - ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, à l'entrée עַם, pour l'arabe *ʿamm*, l'oncle paternel.
-- [Rashi sur *Genèse* 19:37](https://www.sefaria.org/Rashi_on_Genesis.19.37), et [*Bəřéshīth Rabbah* 51:11](https://www.sefaria.org/Bereishit_Rabbah.51.11), un commentaire juif ancien, pour la différence entre les deux noms et entre les deux ordres du *Deutéronome*.
+- [Rashi sur *Genèse* 19:37](https://www.sefaria.org/Rashi_on_Genesis.19.37), et [*Bereshit Rabbah* 51:11](https://www.sefaria.org/Bereishit_Rabbah.51.11), un commentaire juif ancien, pour la différence entre les deux noms et entre les deux ordres du *Deutéronome*.
 
 ## Source
 

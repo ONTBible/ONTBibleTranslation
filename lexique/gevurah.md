@@ -29,7 +29,7 @@ Un sage a vu la limite de cette force. Une petite ville, peu d'hommes dedans ; u
 
 Sur le roi promis d'*Ésaïe* 11:2 repose une **Řūaḥ** « *d'**ʿétsāh** et de **gəvūřāh*** ». Le dessein, et la force de le mener à terme : l'un sans l'autre ne fait rien.
 
-Les deux mots forment un couple connu, et c'est un couple de guerre. Un envoyé du roi d'[[ʾAssur|ʾAshshūř]] se tient sous les murs de Yəřūshālaim et se moque : « *tu as dit : une simple parole des lèvres est **ʿétsāh** et **gəvūřāh** pour la guerre* » (*2 Rois* 18:20). À ses yeux, le petit roi n'a que des mots.
+Les deux mots forment un couple connu, et c'est un couple de guerre. Un envoyé du roi d'[[ʾAssur|ʾAshshūř]] se tient sous les murs de Yəřūshālayim et se moque : « *tu as dit : une simple parole des lèvres est **ʿétsāh** et **gəvūřāh** pour la guerre* » (*2 Rois* 18:20). À ses yeux, le petit roi n'a que des mots.
 
 Lis maintenant ce que fait le roi d'*Ésaïe* 11. Il juge les pauvres avec droiture, et il frappe « *par le bâton de sa bouche* » (11:4). ==Une parole des lèvres, justement. Et chez lui elle suffit.==
 

@@ -82,7 +82,7 @@ Une *bəřīth-ʿōlām* n'est donc pas un « contrat éternel ». C'est ==un 
 - [Platon, *Timée*, 37d](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DTim.%3Asection%3D37d), où le temps est l'image mobile de l'*aiōn*. Pour le sens ancien, celui d'une vie : [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B1%E1%BC%B0%CF%8E%CE%BD), à l'entrée αἰών.
 - [Rashi](https://www.sefaria.org/Rashi_on_Ecclesiastes.3.11) et [Ibn Ezra](https://www.sefaria.org/Ibn_Ezra_on_Ecclesiastes.3.11) sur *Ecclésiaste* 3:11 : le caché pour l'un, la durée pour l'autre.
 - [Ibn Ezra sur *Genèse* 3:6](https://www.sefaria.org/Ibn_Ezra_on_Genesis.3.6) et [Ramban sur *Genèse* 3:22](https://www.sefaria.org/Ramban_on_Genesis.3.22), pour l'arbre de la Vie.
-- [*Bəřéshīth Rabbah* 21:9](https://www.sefaria.org/Bereishit_Rabbah.21.9), un commentaire juif ancien de la *Genèse*, pour les **malʾākhīm** qui changent d'aspect.
+- [*Bereshit Rabbah* 21:9](https://www.sefaria.org/Bereishit_Rabbah.21.9), un commentaire juif ancien de la *Genèse*, pour les **malʾākhīm** qui changent d'aspect.
 
 ## Formes
 

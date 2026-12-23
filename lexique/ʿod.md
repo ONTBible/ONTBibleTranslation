@@ -43,7 +43,7 @@ Un vieux commentaire juif rapporte une chose surprenante. Selon Rabbi Simon, les
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 488 emplois, dont 54 dans la *Genèse*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עוֹד. C'est d'abord un nom, « le fait de continuer », devenu un adverbe : « encore, de nouveau, en plus ».
-- [*Bəřéshīth Rabbah* 49:7](https://www.sefaria.org/Bereishit_Rabbah.49.7), pour la parole de Rabbi Simon sur *Genèse* 18:22.
+- [*Bereshit Rabbah* 49:7](https://www.sefaria.org/Bereishit_Rabbah.49.7), pour la parole de Rabbi Simon sur *Genèse* 18:22.
 
 ## Formes
 

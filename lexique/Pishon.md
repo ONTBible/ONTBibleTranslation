@@ -42,7 +42,7 @@ Le pays qu'il entoure : [[Ḥăwīlāh]].
 - [Josèphe, *Antiquités juives* 1, 38](https://lexundria.com/j_aj/1.38/wst), pour le Gange.
 - [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/SIR24.htm), *Siracide* 24:25.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 59 à 66, sur les identifications proposées.
-- [*Bəřéshīth Rabbah* 16:2](https://www.sefaria.org/Bereishit_Rabbah.16.2), un commentaire juif ancien de la *Genèse*, pour la parole de Résh Lāqīsh sur l'or.
+- [*Bereshit Rabbah* 16:2](https://www.sefaria.org/Bereishit_Rabbah.16.2), un commentaire juif ancien de la *Genèse*, pour la parole de Résh Lāqīsh sur l'or.
 
 ## Source
 
