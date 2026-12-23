@@ -257,7 +257,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - *Igeret ha-Ivrim* — Lettre aux Hébreux
 - *Maḥazeh Yohanan* — Apocalypse
 
-## Les 425 leçons du journal
+## Les 424 leçons du journal
 
 *Dans `SYNCHRONISATION.md`, et portées à l'identique dans les trois dépôts.*
 
@@ -543,7 +543,6 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Et une capture fraîche à la date, périmée au contenu
 - Le relevé a été refait, et il a fallu trois rédactions
 - 28 novembre 2026 — un veilleur qui rougit toutes les six heures, et muet
-- 2 décembre 2026 — le veilleur nomme les fichiers fantômes *(local)*
 - Ce que ça engage, et c'est nouveau
 - Et dans l'autre sens : rien
 - La règle pratique

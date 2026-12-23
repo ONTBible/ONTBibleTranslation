@@ -174,40 +174,37 @@ jobs:
       #
       # Relevé par la session du site, qui venait de tenir le même ordre sur le
       # contrat des nœuds : **le receveur d'abord, l'émetteur ensuite.**
-      # ⚠️ **Le receveur de l'app manque, et il ne faut pas l'ajouter à la
-      # légère.** Mesuré le 10 décembre 2026 : absent des quatre branches de
-      # `ONTBibleApp`. Tant qu'il manque, ce workflow s'arrête ici, avant
-      # l'étape qui écrit — et c'est ce qui le rend inoffensif. Le jour où on
-      # l'ajoute, la propagation commence : si les trois copies divergent
-      # encore, une copie refaite depuis le vault effacerait les entrées que les
-      # autres portent seules. Le receveur doit fusionner **par union**, et les
-      # troncs concorder avant le premier tir. (PRO-276)
-      - name: Le receveur existe chez chacun
+      # **Un receveur absent n'arrête plus les autres.** Décision de Gloire du
+      # 23 décembre 2026. L'app n'a pas encore le sien sur sa branche par
+      # défaut, et le site, qui l'a, ne recevait donc rien. L'étape avertit et
+      # passe ; un receveur ouvre une PR chez lui, il n'écrase rien seul.
+      - name: Quels dépôts ont un receveur
+        id: receveurs
         env:
           GH_TOKEN: ${{ secrets.DECLENCHEUR }}
         run: |
           set -euo pipefail
-          manquants=""
+          presents=""
           for depot in ONTBibleApp ONTBibleWebapp; do
-            if ! reponse=$(gh api "repos/ONTBible/$depot/actions/workflows/journal.yml" --jq '.state' 2>&1); then
-              manquants="$manquants $depot"
-              echo "  $depot : $reponse"
+            if reponse=$(gh api "repos/ONTBible/$depot/actions/workflows/journal.yml" --jq '.state' 2>&1); then
+              presents="$presents $depot"
+            else
+              echo "::warning::$depot n'a pas journal.yml sur sa branche par défaut : son journal ne sera pas rapporté. Réponse : $reponse"
             fi
           done
-          if [ -n "$manquants" ]; then
-            echo "::error::Aucun receveur sur la branche par défaut de :$manquants"
-            echo "::error::Le journal ne peut pas y être rapporté tant que journal.yml n'y est pas fusionné."
-            echo "::error::Ce n'est pas un problème de jeton — l'étape précédente l'a éprouvé."
+          if [ -z "$presents" ]; then
+            echo "::error::Aucun dépôt n'a de receveur. Ce n'est pas le jeton : l'étape précédente l'a éprouvé."
             exit 1
           fi
-          echo "Les deux receveurs sont en place."
+          echo "presents=$presents" >> "$GITHUB_OUTPUT"
 
-      - name: Prévenir les deux copies
+      - name: Prévenir ceux qui l'ont
         env:
+          PRESENTS: ${{ steps.receveurs.outputs.presents }}
           GH_TOKEN: ${{ secrets.DECLENCHEUR }}
         run: |
           set -euo pipefail
-          for depot in ONTBibleApp ONTBibleWebapp; do
+          for depot in $PRESENTS; do
             # **La branche se demande, elle ne s'écrit pas.**
             #
             # `--ref main` était faux pour ONTBibleApp, qui n'a pas de `main` :
