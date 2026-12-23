@@ -16,7 +16,6 @@ désigné, et cet index n'en est qu'une table.*
 | `SYNCHRONISATION.md` | 3294 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
 | `SYNCHRONISATION.md` | 4963 | À trancher par l'auteur, et par lui seul : le §2.10 le dit, un homographe est |
 | `SYNCHRONISATION.md` | 8486 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
-| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 60 | …m sans en promettre la fiche. ==À confirmer par l'auteur== — c'est le premier cas du corpus où u… |
 | `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 62 | …Ĕlohīm ==celui qui assigne==. ==À confirmer par l'auteur== : c'est le premier emploi de `ʾĕlohīm… |
 | `context/controle-artefact-grammaire.md` | 56 | À trancher par l'auteur. L'argument pour `ph` : il montre que la lettre est |
 | `corpus-order.md` | 212 | …e survit qu'en guèze. | fichier À confirmer par l'auteur |
@@ -69,9 +68,6 @@ désigné, et cet index n'en est qu'une table.*
 | `PROPOSITIONS.md` | 136 | décision de l'auteur du 16 septembre 2026. |
 | `PROPOSITIONS.md` | 896 | Pourquoi. Décision de l'auteur du 16 décembre 2026, l'après-midi, prise |
 | `SYNCHRONISATION.md` | 541 | Décision de l'auteur du 30 septembre 2026 : ==le durable et l'immédiat |
-| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 32 | … pas une instance supérieure. ==Décision de l'auteur du 7 septembre 2026== : on écrit ce qu'un h… |
-| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-2.md` | 62 | … hébreu ancien l'aurait écrit — décision de l'auteur du 7 septembre 2026.== Le témoin y porte « … |
-| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-3.md` | 55 | …et l'ONT ne les accorde pas== — décision de l'auteur du 1ᵉʳ septembre 2026. |
 | `context/chantier-de-la-graphie.md` | 98 | Décision de l'auteur du 16 décembre 2026 : toute citation porte ses « », le |
 | `context/chantier-de-la-graphie.md` | 219 | Décision de l'auteur du 16 décembre 2026, au sélecteur : ==les blancs du scribe, |
 | `context/chantier-de-la-graphie.md` | 247 | Décision de l'auteur du 16 décembre 2026 : *« je veux que le dossier chuqqot |
