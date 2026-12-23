@@ -8,21 +8,29 @@
 
 ## Le shém
 
-(*Dodānīm* / דֹּדָנִים) — peut-être ==les Dardaniens==, peut-être ==les Rhodiens== : des peuples insulaires de la mer Égée. L'ONT ne tranche pas ce que le corpus laisse ouvert.
+(*Dodānīm* / דֹּדָנִים), le quatrième fils de [[Yawan|Yāwān]], porte peut-être ==un nom mal recopié==.
 
-## Deux noms proches dans deux lignées
+*Genèse* 10:4 écrit *Dodānīm*. Mais *1 Chroniques* 1:7, qui recopie la même liste, écrit *Řōdānīm*. La première lettre a changé : ד, le *d*, et ר, le *ř*, se ressemblent beaucoup. La traduction grecque et le texte des Samaritains lisent le *ř* dès la *Genèse*.
 
-Ce qui vaut d'être relevé est un ==écho==, et il faut le lire sans en faire trop.
+Avec un *ř*, tout s'éclaire. ==Les Řōdānīm sont les gens de Rhodes==, une grande île grecque. Cela convient bien à un fils de [[Yawan|Yāwān]], la Grèce. C'est probablement la bonne lecture.
 
-Le **shém** résonne avec [[Dedan|Dədān]], fils de [[Raʿamah|Řaʿmāh]] dans la lignée de [[Ḥām]]. ==Deux peuples distincts, deux lignées différentes, des noms voisins.== Le corpus ne dit pas qu'ils sont parents. Il les range chacun à sa place, et laisse la ressemblance se voir. Ce que ça signale, c'est ==la complexité des contacts autour de la Méditerranée== : les peuples se croisent, empruntent, se nomment les uns les autres, et la carte garde la trace de ces échanges sans les expliquer.
+## La même faute, encore une fois
 
-C'est un bon rappel de ce qu'est la table des nations. Elle n'est pas un arbre biologique : ==elle range les peuples tels qu'on les connaissait==, avec ce que cette connaissance avait de flou.
+*Ézéchiel* 27:15 parle de marchands d'ivoire et d'ébène, et l'hébreu les nomme « fils de [[Dedan|Dədān]] », une oasis d'Arabie. Mais le traducteur grec, lui, a lu : « fils des Rhodiens ». Toujours les deux mêmes lettres.
+
+Le texte hébreu garde *Dodānīm* dans la *Genèse*, et l'ONT l'écrit comme lui. ==Mais il fallait te le dire : l'autre livre ne dit pas la même chose.==
 
 ## Voir aussi
 
-Sa maison : [[Yāwān]] son père, [[Yafet|Yèfèth]] son grand-père ; ses frères [[ʾĔlīshāh]], [[Tařshīsh]], [[Kittīm]].
+Sa maison : [[Yawan|Yāwān]] son père, [[Yafet|Yèfèth]] son grand-père ; ses frères [[ʾElishah|ʾĔlīshāh]], [[Tarshish|Tařshīsh]] et [[Kittim|Kittīm]].
 
-Le nom qui lui fait écho dans l'autre lignée : [[Dedan|Dədān]].
+Un autre nom où les deux mêmes lettres se sont mêlées : [[Rifat|Řīfath]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Il écrit *Dodānīm* en *Genèse* 10:4 et *Řōdānīm* en *1 Chroniques* 1:7.
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/D/dodanim.html), éd. James Orr, 1939, à l'article « Dodanim » : *Rodanim* est probablement la vraie lecture, avec la traduction grecque et le texte samaritain.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée דְּדָן : la lecture « fils des Rhodiens » en *Ézéchiel* 27:15.
 
 ## Source
 

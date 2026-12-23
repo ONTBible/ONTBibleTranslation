@@ -1,6 +1,6 @@
 # Le nom porte la numérotation — 10 septembre 2026
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le nom porte la numérotation — 10 septembre 2026 », partie 1. Empreinte de la section : `4522b78ae0d380f4`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le nom porte la numérotation — 10 septembre 2026 », partie 1. Empreinte de la section : `2871ca413db611e6`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Décision de l'auteur.** Deux systèmes de numérotation coexistent dans l'ONT, et
 ==c'est le nom du livre qui dit lequel on emploie== :

@@ -9,19 +9,31 @@
 
 ## Le shém
 
-De *shālaḥ* (*shālaḥ* / שָׁלַח) — ==envoyer, lancer==. C'est le même *shālaḥ* qui donne **shālīaḥ**, l'envoyé-mandaté.
+(*Shèlaḥ* / שֶׁלַח). On y entend *shālaḥ* (שָׁלַח), ==envoyer==. C'est le verbe de **shālīaḥ**, celui qu'on envoie avec une charge.
 
-## Ce que le corpus en fait
+L'hébreu a aussi un mot *shèlaḥ*, écrit avec les mêmes lettres : ==une arme==, le trait qu'on lance. *Néhémie* 4:11 (4:17) en fait une scène. Les bâtisseurs de la muraille travaillent d'une main, « *et l'autre tenait le shèlaḥ* ».
 
-Son **shém** est donc ==un mouvement orienté vers==, et sa place dans la lignée le confirme. Il est ==le maillon entre [[ʾAřpakhshad]] et [[ʿÉvèř]]== — le chaînon par lequel la ligne centrale du corpus passe pour arriver à la désignation *ʿivřī*. Le texte ne dit rien de lui : ni acte, ni parole, ni durée qui frappe. Il ==transmet==, et son nom dit exactement cela.
+Lequel des deux le nom dit-il ? ==Le texte ne l'explique pas.== On rapproche aussi ce nom de la fin de [[Metoushelaḥ|Məthūshèlaḥ]], l'homme qui vécut le plus longtemps. Certains y ont vu le nom d'un ancien dieu. Rien n'est sûr.
 
-Et ce nom porte une logique qui traversera tout le corpus. De **YHWH** qui envoie ses *nəvīʾīm*, jusqu'aux **shəlīḥīm** de la *Bəřīth Ḥădāshāh* : ==l'envoi est une structure==, et elle est déjà nommée ici, dans une généalogie où personne ne parle.
+## Ce que le texte en fait
+
+Il est fils d'[[ʾAřpakhshad]], et père d'[[ʿÉvèř]] (*Genèse* 10:24). Le texte ne lui prête ni parole ni geste. Il compte ses années : trente avant la naissance d'[[ʿÉvèř]], puis quatre cent trois (*Genèse* 11:14-15). ==Quatre cent trente-trois ans, et pas une scène.==
+
+C'est par lui que la ligne passe pour arriver à [[ʾAvřām]]. L'ancienne traduction grecque ajoute même un homme avant lui, nommé Kaïnan. Le texte hébreu ne le connaît pas.
+
+L'ONT aime entendre *envoyer* dans son nom. Le verbe reviendra partout ensuite : **YHWH** enverra Moshèh, puis les **nəvīʾīm**. C'est une lecture, et elle ne prouve rien sur l'origine du nom.
 
 ## Voir aussi
 
-Sa maison : [[ʾAřpakhshad]] son père, [[ʿÉvèř]] son fils ; plus haut [[Shem-fils-de-Noaḥ|Shém]].
+Sa maison : [[ʾAřpakhshad]] son père, [[ʿÉvèř]] son fils, [[Shem-fils-de-Noaḥ|Shém]] plus haut.
 
-Ce que son **shém** touche : **shālīaḥ**, et le **malʾākh** — tous deux définis par l'envoi, non par la nature.
+Le verbe qu'on y entend : **shālīaḥ**.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît neuf fois, et l'on y compte ses années.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées שָׁלַח et שֶׁלַח : envoyer, et l'arme qu'on lance.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 232 : le lien avec la fin de [[Metoushelaḥ|Məthūshèlaḥ]], l'hypothèse d'un nom de dieu, et l'homme ajouté par la traduction grecque.
 
 ## Source
 

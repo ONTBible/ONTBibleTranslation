@@ -1,9 +1,11 @@
 # 3.2 Noms et concepts fondamentaux
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 3.2 Noms et concepts fondamentaux », partie 10. Empreinte de la section : `87b75c30bb7bd92b`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 3.2 Noms et concepts fondamentaux », partie 10. Empreinte de la section : `2633613ea47c001e`. Régénérer : `python3 knowledge/decouper.py`.*
 
 | Terme hébreu | Translittération | Traduction ONT | Ce qu'il signifie |
 |---|---|---|---|
+| עֹלָה | *ʿolah* | **ʿolāh** | Intraduisible. De *alah* (עָלָה) — monter, s'élever. L'offrande qui monte vers Elohim dans la fumée. Jamais "holocauste" (terme grec chargé d'histoire moderne) ni "burnt offering" (catégorie rituelle chrétienne). Premier emploi en *Genèse* 8:20 — acte inaugural après la re-création. Laissé en hébreu dans le corps du texte, expliqué dans les gloses. |
+| מִזְבֵּחַ | *mizbeaḥ* | autel | De *zavaḥ* — égorger, sacrifier. Littéralement "le lieu d'égorgement". Traduit "autel" avec niveau 3 obligatoire à chaque première occurrence dans une Fondation : ==autel== (*mizbeaḥ* / מִזְבֵּחַ). |
 | כֹּהֵן | *kohen* | **Kohén** | Intraduisible. Non pas "prêtre" (catégorie romaine/catholique anachronique qui réduit le terme à la fonction sacrificielle). Le **kohen** hébreu est l'intermédiaire fonctionnel qui maintient l'interface entre le domaine humain et le domaine divin — il tient les deux côtés ouverts l'un à l'autre. Pluriel : **kohanim**. Forme construite : *kohen* de/de l'alliance. Premier emploi en *Genèse* 14:18 — Malki-tsedeq, **kohen** de **ʾEl ʿElyon**. Central dans tout Vayiqra. Laissé en hébreu. |
 | צֶדֶק | *tsedeq* | **tsèdèq** | Intraduisible. L'ordre juste cosmique, la conformité structurelle au bon fonctionnement de la réalité. Non pas "justice" au sens moral grec (*dikaiosunē*). Trois formes intraduisibles issues de cette racine : **tsedeq** (le concept), **tsaddiq** (l'adjectif : celui qui est dans l'ordre juste — premier emploi Genèse 6:9), **tsedaqah** (la forme nominale : l'état ou l'acte de juste-ordre — premier emploi Genèse 15:6). |
 | רָשָׁע | *rashaʿ* | **řāshāʿ** | Intraduisible. L'opposé fonctionnel de **tsaddiq** : celui dont l'existence est structurellement déviée de l'ordre cosmique. Non pas "méchant" au sens moral subjectif — celui qui est de travers dans l'ordre fonctionnel. La paire **tsaddiq**/**rashaʿ** est constitutive du droit divin hébraïque et de tout le corpus des Neviʾim. Pluriel : **reshaʿim**. Premier emploi en *Genèse* 18:23. |

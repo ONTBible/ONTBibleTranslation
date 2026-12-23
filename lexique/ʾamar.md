@@ -7,17 +7,41 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Ce que le mot dit
+## Le verbe le plus fréquent de la Bible
 
-Le verbe le plus fréquent du corpus, et celui dont la traduction décide de tout le reste. **ʾĔlohīm** ==ʾāmař== (*ʾāmař* / אָמַר) : que la lumière soit. Nous écrivons *dit*, et le mot français fait aussitôt de la parole un ==compte rendu== — quelqu'un énonce quelque chose, et la chose se produit ensuite, ailleurs, par un autre moyen.
+*ʾĀmař* veut dire « dire ». La Bible hébraïque l'emploie plus de cinq mille fois. ==Aucun autre verbe ne revient autant.== On ne raconte pas ce monde sans quelqu'un qui parle.
 
-Ce n'est pas ce que le texte montre. Il n'y a pas deux moments. La parole ==est== l'événement — elle ne le précède pas et ne le décrit pas : elle l'accomplit en s'énonçant. C'est pourquoi l'ONT ne traduit jamais *wa-yoʾmèř* par « dit », mais par ==formula== : un mot qui garde l'idée d'une parole ==qui pose== ce qu'elle nomme. Ce que le **dāvāř** disait déjà autrement : dans cette langue, la parole et la chose portent le même nom, et la coupure entre les deux, qui nous paraît évidente, n'existe pas.
+## Une parole, puis la chose
 
-Le corpus distingue soigneusement ce verbe d'un autre, **dibbèř**, et l'ONT maintient l'écart en français. ==ʾĀmař== est la parole ==qui institue== — cosmique, performative, sans destinataire nécessaire. **Dibbèř** est la parole ==adressée== : quelqu'un parle à quelqu'un. L'ONT rend le premier par *formuler* et le second par *parler*, pour qu'un lecteur français puisse voir la différence que l'hébreu fait.
+« Wa-yoʾmèř **ʾĔlohīm** : *que soit la lumière. Et la lumière fut* » (Genèse 1:3). *Wa-yoʾmèř*, c'est notre verbe : « et il dit ». Entre la parole et la lumière, le texte ne met rien : pas d'outil, pas de geste, pas de délai.
 
-Regarde alors ce que devient le premier chapitre. Ce n'est pas un dieu qui commande à une matière obéissante : c'est ==une parole qui assigne==, et à chaque fois une chose entre dans l'ordre. « Que la lumière soit » n'est pas un ordre donné à la lumière — la lumière n'est pas là pour l'entendre. C'est ==l'institution de la lumière==, dans le seul acte qui la fasse être.
+Un psaume le résume : « *Car lui, il a dit, et cela fut ; il a ordonné, et cela se tint debout* » (Psaume 33:9).
 
-Et cela vaut aussi quand un homme ==ʾāmař==. La parole donnée engage réellement ; la bénédiction transmise ne se reprend pas ; le nom prononcé fait entrer dans l'ordre. On ne récupère pas ce qui a été formulé.
+C'est pourquoi l'ONT traduit par ==formuler==. « Dire » fait penser à un avis, à un récit. « Formuler » garde l'idée d'une parole qui pose la chose. Le mot hébreu, lui, est le verbe de tous les jours : le serpent le dit aussi (3:1), et [[Qayin]] (4:9). C'est la bouche qui change, et ce qui arrive ensuite.
+
+## Dix fois au premier chapitre
+
+« *Et* **ʾĔlohīm** *formula* » : au chapitre 1 de la *Genèse*, la phrase ouvre chaque étape. Compte-la dans les versets 3, 6, 9, 11, 14, 20, 24, 26, 28 et 29. Dix fois.
+
+Les premières paroles ne s'adressent à personne. Au verset 22, **ʾĔlohīm** parle aux poissons pour les doter. Puis, au verset 28, un petit mot s'ajoute : « *et* **ʾĔlohīm** *leur formula* ». ==Il y a maintenant quelqu'un pour entendre.==
+
+## Et dibbèř ?
+
+L'hébreu a un autre verbe pour la parole, *dibbèř*, de la même racine que **dāvāř**. On l'emploie souvent quand quelqu'un parle à un autre. L'ONT le rend par ==parler==, pour qu'on voie quel verbe le texte a choisi.
+
+La première fois qu'il paraît dans la Bible, les eaux viennent de se retirer : « *Et* **ʾĔlohīm** *parla à* [[Noaḥ]], *en formulant* » (Genèse 8:15). Les deux verbes y sont, côte à côte. Il ne faut donc pas les opposer trop fort : dans un récit, l'un amène souvent l'autre.
+
+## Ce qui est dit ne se reprend pas
+
+[[Yitsḥāq]] a béni le mauvais fils. Il l'apprend, et il tremble. Pourtant il ne retire rien : « *Je l'ai béni ; et béni il sera* » (Genèse 27:33). ʿÉsāw crie, supplie, pleure. ==La parole est partie.==
+
+Un oracle dit la même chose de Dieu : « *Lui,* ʾāmař, *et il ne le ferait pas ?* » (Nombres 23:19).
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y paraît 5 308 fois, comptées une par une. Le suivant, *hāyāh*, « être », en a 3 560.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אָמַר : dire, promettre, ordonner, et « dire dans son cœur », c'est-à-dire penser.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée אמר. Le mot existe en moabite, en phénicien et en araméen ; en arabe, *ʾamara* veut dire « ordonner ».
 
 ## Formes
 

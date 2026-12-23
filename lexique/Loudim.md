@@ -9,17 +9,27 @@
 
 ## Le shém
 
-(*Lūdīm* / לוּדִים) — un ==peuple d'Afrique du Nord==, dans la sphère de [[Mitsřayim]]. À ne pas confondre avec [[Loud|Lūd]], fils de [[Shem-fils-de-Noaḥ|Shém]] : ==deux peuples distincts portant un **shém** proche dans deux lignées différentes==. Le corpus les range séparément et ne les relie pas.
+(*Lūdīm* / לוּדִים) est le premier fils de [[Mitsrayim|Mitsřayim]]. Comme ses frères, il porte un nom au pluriel : ==ce n'est pas un homme, c'est un peuple==. Il vivait en Afrique, près de l'Égypte. On ne sait pas exactement où.
 
-## Ce que le corpus en fait
+La table des peuples connaît aussi [[Loud|Lūd]], au singulier, un fils de [[Shem-fils-de-Noaḥ|Shém]]. Celui-là fait penser aux Lydiens d'Anatolie. Le texte range les deux dans deux familles, et ne les relie pas.
 
-Peut-être les Libyens de l'Antiquité dans leur dimension orientale, proches de [[Mitsřayim]]. Le corpus ne les reprend pas ailleurs sous cette forme. Ce qu'ils tiennent dans la table est ==une place dans la sphère d'influence de [[Mitsřayim]]== : la puissance du Nil ne s'arrête pas à ses frontières, et la liste le montre en la peuplant de fils.
+## Ceux qui tendent l'arc
+
+On les revoit une fois, et ils sont armés. *Jérémie* 46:9 décrit l'armée d'Égypte qui se met en marche. Voici [[Koush|Kūsh]] et [[Put|Pūt]], « *qui tiennent le bouclier* ». Et voici « *les Lūdīm, qui manient et tendent l'arc* ».
+
+Chacun a son arme. ==Le **nāvīʾ** les a regardés passer comme on regarde un défilé.== Mais la bataille est déjà perdue : l'Égypte sera battue près de l'Euphrate.
 
 ## Voir aussi
 
-Sa maison : [[Mitsřayim]] son père, [[Ḥām]] son grand-père ; ses frères [[ʿĂnāmīm]], [[Lehavim|Ləhāvīm]], [[Naftuḥīm]], [[Patrusim|Pathřusīm]], [[Kasluḥīm]].
+Sa maison : [[Mitsrayim|Mitsřayim]] son père, [[Ḥam|Ḥām]] son grand-père ; ses frères [[ʿAnamim|ʿĂnāmīm]], [[Lehavim|Ləhāvīm]], [[Naftuḥim|Naftuḥīm]], [[Patrusim|Pathřusīm]], [[Kasluḥim|Kasluḥīm]] et [[Kaftorim|Kaftořīm]].
 
-Le **shém** voisin, dans l'autre lignée : [[Loud|Lūd]].
+Le nom voisin, dans une autre maison : [[Loud|Lūd]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît trois fois : *Genèse* 10:13, *1 Chroniques* 1:11 et *Jérémie* 46:9.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לוּד : un peuple d'Afrique du nord-orient, distinct de la Lydie.
+- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : il avoue ne rien savoir d'eux, « *que leurs noms* ».
 
 ## Formes
 

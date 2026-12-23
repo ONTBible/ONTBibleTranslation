@@ -9,8 +9,8 @@
 ## Ce que le mot dit
 
 *Yèlèd* (יֶלֶד) est ==celui qui a été enfanté==. Le mot sort tout droit du
-verbe *yālad* (יָלַד) — enfanter —, et il en garde le sens accompli : non pas
-celui qui naît, mais celui qui ==est né==.
+verbe *yālad* (יָלַד) — enfanter. D'autres langues de la même famille ont le même mot :
+l'akkadien *walādu* et l'arabe *walada* disent aussi « enfanter ».
 
 ## Ce que « enfant » ne dit pas
 
@@ -21,27 +21,31 @@ Prends les deux mots par leur racine : c'est là que l'écart se voit.
 qui lui manque== : la parole, donc la place dans le monde des grands. Il le
 mesure à ce qu'il n'est pas.
 
-*Yèlèd* ne le regarde pas de là. Il ne dit rien de ce qu'il sait faire ni de
-son âge. Il dit ==d'où il sort== : quelqu'un l'a enfanté, il vient de quelque
-part.
+*Yèlèd* ne le regarde pas de là. Il ne dit rien de ce qu'il sait faire. Il dit ==d'où il
+sort== : quelqu'un l'a enfanté, il vient de quelque part.
+
+Il ne dit même pas vraiment son âge. Le roi Řəḥavʿām, qui a quarante et un ans, écoute les
+*yəlādīm* ==qui ont grandi avec lui== plutôt que les anciens (*1 Rois* 12:8 et 14:21). Ce ne
+sont plus des petits. En face des anciens, le mot les range encore du côté de ceux
+qu'on vient de mettre au monde.
 
 Deux façons de désigner le même petit corps. L'une le tient debout devant
 l'adulte qu'il n'est pas encore ; l'autre le rattache à celle dont il est
 venu.
 
-## Il n'est pas « un fils », et le témoin le montre
+## Il n'est pas « un fils », et un chapitre le montre
 
-L'hébreu a trois mots là où le français en a un, et il les emploie dans un même
-chapitre, coup sur coup, sur ==le même enfant==.
+L'hébreu a trois mots que nos traductions mêlent souvent sous « l'enfant ». Il les emploie
+dans un même chapitre, *Genèse* 21, coup sur coup, sur ==le même enfant==.
 
-    ben     (בֶּן)       le fils — de qui il est
-    yèlèd   (יֶלֶד)     l'enfanté — qu'il est venu au monde
-    naʿař   (נַעַר)      le garçon — qu'il a devant lui de quoi grandir
+- *bèn* (בֶּן), le fils : le mot dit ==de qui il est==.
+- *yèlèd* (יֶלֶד), l'enfanté : il dit ==qu'il est venu au monde==.
+- *naʿař* (נַעַר), le garçon : il dit ==qu'il a de quoi grandir==.
 
 Voici ce qui se passe. Sous la tente, une querelle éclate pour savoir de qui il
-est. Six fois en cinq versets on dit ==le fils de== : le fils de la Mitsřīth, le
-fils de la servante, mon fils, ton fils. ==Le mot dit chaque fois à qui il
-appartient==, et c'est exactement ce qui se dispute.
+est. Six fois en cinq versets revient le mot *ben* : le fils de Hāgāř la Mitsřīth, le fils
+de la servante, son fils, et une fois « mon fils », que Sāřāh garde pour Yitsḥāq. ==Le mot
+dit chaque fois de qui l'on est==, et c'est exactement ce qui se dispute.
 
 Une seule voix emploie un autre mot au milieu de cette querelle, et c'est celle
 d'**ʾĔlohīm** : il dit *ha-naʿař*. Le texte ne s'en explique pas.
@@ -59,11 +63,12 @@ Puis **ʾĔlohīm** entend une voix. Et de ce moment jusqu'à la fin du chapitre
 il est *ha-naʿař* — et le texte dit qu'il ==grandit==.
 
 Trois mots, un enfant, trois moments. ==Le texte ne commente pas ce changement
-de vocabulaire : il change de mot.== Le français écrit « l'enfant » aux trois
-endroits, et les trois moments n'en font plus qu'un.
+de vocabulaire : il change de mot.== Quand le français écrit « l'enfant » aux trois
+endroits, les trois moments n'en font plus qu'un.
 
-Un dernier appui, qui se vérifie en tournant les pages : les généalogies ne
-comptent jamais des *yəlādīm*. Elles comptent des *bəné*, des fils de. ==On
+Un dernier appui, qui se vérifie en tournant les pages. *Nombres* et *1 Chroniques* sont
+les deux livres des grandes listes de familles, et le mot *yèlèd* n'y paraît ==pas une
+fois==. Ces listes comptent des *bəné*, des fils de. ==On
 n'entre pas dans une lignée par le fait d'être né, mais par celui dont on est
 dit le fils.==
 
@@ -73,18 +78,22 @@ Le corpus prononce ce mot pour la première fois dans la bouche d'un homme qui
 se vante.
 
 [[Lamekh-fils-de-Metoushael|Lèmèkh]] convoque ses deux **ʾishshāh** — [[ʿĀdāh]]
-et [[Tsillāh]] — et leur demande d'écouter. C'est le premier poème de l'ONT, et
-il est bâti comme les poèmes hébreux : deux fois la même phrase, la seconde
-==montant d'un cran== sur la première.
+et [[Tsillāh]] — et leur demande d'écouter (*Genèse* 4:23). Son chant est bâti comme les
+poèmes hébreux : deux fois la même phrase, la seconde ==montant d'un cran== sur la
+première.
 
-    j'ai tué un ʾīsh    pour ma blessure
-    et un yèlèd         pour ma meurtrissure
+> « *J'ai tué un* **ʾīsh** *pour ma blessure,*
+> *et un* yèlèd *pour ma meurtrissure.* »
 
 La seconde ligne doit renchérir, et le mot par lequel elle renchérit est
-celui-ci. La seconde atteinte est ==moindre== — une meurtrissure, non une
+celui-ci. La seconde atteinte paraît ==moindre== — une meurtrissure, non une
 blessure —, et celui qu'il a tué pour elle est ==plus jeune==. ==La
 disproportion est dans le vocabulaire avant d'être dans le récit==, et c'est
-lui qui l'y met, pour être admiré de ses **ʾishshāh**.
+lui qui l'y met.
+
+Les deux mots reviendront ensemble dans la *Tōřāh*, et cette fois pour arrêter la vengeance :
+« *blessure pour blessure, meurtrissure pour meurtrissure* » (*Exode* 21:25). Lèmèkh, lui, a
+rendu une mort pour chacune.
 
 ## Et l'autre bout du même mot
 
@@ -92,23 +101,22 @@ Ailleurs, ce mot fait ralentir une caravane entière.
 
 Un homme revient vers un frère qu'il n'a pas vu depuis vingt ans et dont il a
 peur. On lui propose de faire route ensemble. Il refuse, et il dit pourquoi :
-==les *yəlādīm* sont tendres== (רַכִּים), et les bêtes allaitent. Il avancera
+==les *yəlādīm* sont tendres== (רַכִּים), et les bêtes allaitent (*Genèse* 33:13-14). Il avancera
 donc ==au pas des *yəlādīm*==, doucement, jusqu'à ce qu'il arrive.
 
-Dans cette phrase il ne les appelle pas ses fils. Il les appelle ==ce qui vient
-de naître et qui n'est pas dur encore==, et il règle sur eux l'allure de tout
-un peuple en marche.
+Dans cette phrase il ne les appelle pas ses fils. Il les appelle ==les enfantés, encore
+tendres==, et il règle sur eux l'allure de tout un peuple en marche.
 
-## Ce sur quoi cette fiche repose
+## Voir aussi
 
-Le chant de [[Lamekh-fils-de-Metoushael|Lèmèkh]] en *Bə-řéʾshīth* 4, verrouillé :
-==le seul emploi écrit du mot à ce jour==. Les dix-huit autres emplois de la *Genèse* sont lus dans le témoin hébreu —
-l'enfant d'[[Hāgāř]] au désert, les enfants de la caravane, le dernier-né qu'un
-frère plaide devant un gouverneur. ==Ces chapitres ne sont pas encore écrits==,
-et cette fiche devra être reprise quand ils le seront.
+*Yālad*, le verbe dont ce mot sort. Les *tōlədoth*, qui viennent de la même racine.
 
-Le verbe dont ce mot sort a sa propre fiche : *yālad*. Les *tōlədoth*, qui
-viennent de la même racine, aussi.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y est compté 89 fois, dont 19 dans la *Genèse*, et aucune dans *Nombres* ni dans *1 Chroniques*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יֶלֶד. Ils rendent le mot par enfant, fils, garçon et jeune homme, et rangent sous ce dernier sens *Genèse* 4:23 et les conseillers de *1 Rois* 12.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée ילד, pour l'akkadien et l'arabe.
+- [Centre national de ressources textuelles et lexicales, article « enfant »](https://www.cnrtl.fr/etymologie/enfant), pour le latin *infans*, « qui ne parle pas ».
 
 ## Formes
 

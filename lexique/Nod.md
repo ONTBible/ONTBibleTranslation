@@ -8,23 +8,40 @@
 
 ## Le shém
 
-De la racine de *nād* (*nād* / נָד) — le vagabond, celui qui va sans se poser. ==Ce n'est pas un pays : c'est une condition à laquelle on a donné un nom de pays.==
+*Nōd* (*Nōd* / נוֹד) fait entendre ==l'errance==. Le même mot est un nom commun dans un psaume : « *tu as compté mes errances* » (*Psaumes* 56:9 (56:8)).
 
-## Le pays de l'errance
+## S'établir dans l'errance
 
-La sentence prononcée sur [[Qayin]] est qu'il sera (*nāʿ wā-nād* / נָע וָנָד) — mouvant et errant, sans prise sur le sol qui ne lui rendra plus sa force. Puis le texte dit qu'il ==s'établit== au pays de ==Nōd==. Lisez la phrase entière et le paradoxe se voit : le verbe dit qu'on se pose, le lieu dit qu'on ne se pose pas. L'hébreu met les deux dans la même ligne ==sans les concilier==, et la règle de l'ONT est de ne pas trancher ce que le texte laisse ouvert.
+**YHWH** a dit à [[Qayin]] qu'il serait (*nāʿ wā-nād* / נָע וָנָד), mouvant et errant. *Nād* et *Nōd* sont de la même racine. Lis alors ce qui suit :
 
-Ce n'est pas une géographie qu'on chercherait sur une carte. Aucun autre texte du corpus n'y renvoie, aucune route n'y mène, aucun peuple n'en sort. Le seul repère donné est relatif, et il est terrible : ==à l'orient d'ʿÉdèn== — plus loin encore de la porte gardée.
+> « [[Qayin]] *sortit de devant **YHWH** et s'établit au pays de Nōd, à l'orient d'[[ʿÉdèn]].* » (*Genèse* 4:16)
 
-## Ce qu'on y bâtit
+« S'établir », c'est se poser quelque part. « Nōd », c'est ne se poser nulle part. ==Il s'établit au pays où l'on ne s'établit pas.== Le texte met les deux mots dans la même phrase, sans s'expliquer.
 
-Et c'est là, dans ce lieu qui n'en est pas un, que [[Qayin]] bâtit ==la première ville du monde== et lui donne le **shém** de son fils [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] : Inauguration. L'errance devient un pays, puis le pays reçoit des murs. C'est la seule chose que le corpus dit de ==Nōd==, et elle suffit : ==un homme sans prise y pose ce qui ne bouge pas==.
+## Peut-on le trouver ?
+
+Aucun autre passage ne nomme ce pays, et personne n'a pu le placer sur une carte. Peut-être le nom a-t-il été formé exprès, d'après le mot « errant ». Peut-être est-ce un vieux nom dont le souvenir s'est perdu.
+
+Les anciens traducteurs ont hésité aussi. La Septante garde un nom de lieu, *Naid*. La Bible latine, elle, ne voit pas de lieu du tout : elle traduit que [[Qayin]] habita « *fugitif sur la terre* ».
+
+Le texte ne donne qu'un repère : ==l'orient d'[[ʿÉdèn]]==. C'est aussi à l'orient du jardin que se tiennent les gardiens de la porte (*Genèse* 3:24).
+
+## Une ville, tout de suite après
+
+Le verset suivant raconte que [[Qayin]] bâtit une ville et lui donne le **shém** de son fils, [[Ḥanokh-fils-de-Qayin|Ḥănōkh]]. Est-elle au pays de Nōd ? On le pense d'habitude, mais le texte ne le précise pas. L'homme condamné à errer pose des murs.
 
 ## Voir aussi
 
-Qui s'y établit : [[Qayin]], et [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] dont le **shém** nomme la ville qu'on y bâtit.
+Celui qui s'y établit : [[Qayin]], et son fils [[Ḥanokh-fils-de-Qayin|Ḥănōkh]].
 
-Ce que son **shém** touche : la sentence *nāʾ wā-nād*, et l'orient d'ʿÉdèn — la direction de l'éloignement dans tout *Bə-řéʾshīth*.
+Le repère : [[ʿÉdèn]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom du pays n'y paraît qu'une fois, *Genèse* 4:16.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נוֹד, pour l'errance et pour la traduction latine, *profugus in terra*.
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN04.htm), *Genèse* 4:16 : « dans la terre de Naid ».
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, page 111, qui juge le lieu impossible à situer.
 
 ## Source
 

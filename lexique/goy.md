@@ -6,65 +6,45 @@
 
 Au pluriel : *go-YIM*.
 
-## Un peuple précis, pas une catégorie
+## Un peuple, avec sa langue et son sol
 
-Un **gōy** (*gōy* / גּוֹי) est ==un peuple précis== : celui-ci, avec sa langue,
-son sol, ses rois. Pas « un païen », pas « un étranger ». La table du chapitre dix les compte un par un, soixante-dix, rangés par lignée :
-les fils de [[Yafet|Yèfèth]], ceux de [[Ḥām]], ceux de Shém, chacun ==selon sa langue,
-selon sa famille, dans son territoire==. Ce ne sont ni des tribus flottantes ni
-des catégories d'esprit. Ce sont des peuples avec ==une langue, un sol et une
-organisation== — et c'est cela, des **gōyim**.
+Un **gōy** (*gōy* / גּוֹי) est ==un peuple== : celui-ci, avec ses familles, sa langue, sa terre. Le chapitre dix de la Genèse les range un par un : les fils de [[Yafet|Yèfèth]], ceux de [[Ḥām]], ceux de Shém. Et il répète le même refrain, « *selon leurs familles, selon leurs langues, dans leurs terres, dans leurs* **gōyim** » (Genèse 10:20).
 
-Le mot est concret de bout en bout. Rien d'abstrait, rien de religieux.
+Le texte ne donne pas de total. La tradition juive en compte soixante-dix, et la Mishna parle de même de « soixante-dix langues ».
 
-## Les deux traductions courantes trahissent, chacune à sa façon
+D'où vient le mot, on ne le sait pas. Certains l'ont rapproché de *géw*, le corps : un peuple serait « un corps ». D'autres n'y croient pas.
 
-« Les nations » fait ==une abstraction== : un collectif vague, l'humanité en
-dehors de Yisřāʾél, une masse sans contour. Le texte, lui, nomme des peuples qu'on
-peut compter.
+## Yisřāʾél aussi est un gōy
 
-« Les gentils » est pire. Le mot vient du latin par la traduction chrétienne, et
-il porte une catégorie ==religieuse tardive== — forgée pour dire les non-juifs,
-puis les non-chrétiens. Il projette une ==frontière de croyance== là où le texte
-trace des frontières de langue et de sol.
+La promesse dit à [[ʾAvřām]] : « *je ferai de toi un grand* **gōy** » (Genèse 12:2). Au Sinaï, elle dit à tout un peuple : « *vous serez pour moi un royaume de* **kohănīm** *et un* **gōy** *mis à part* » (Exode 19:6). ==Être un **gōy**, c'est la façon ordinaire d'exister à plusieurs==, avec une descendance, une terre et un nom.
 
-Et cette projection rend illisible ce qui suit.
+[[ʾAvřāhām]] doit devenir « *père d'une multitude de* **gōyim** » (Genèse 17:4). La suite précise : des rois sortiront de lui. Il s'agit de peuples entiers.
 
-## Yisřāʾél est un gōy, et le corpus ne s'en cache pas
+## Mais le mot vise surtout les autres
 
-La promesse dit à [[ʾAvřām]] : « *je ferai de toi un grand **gōy*** ». Ce n'est pas un accident de vocabulaire. ==Être un **gōy**, c'est la forme
-normale de l'existence collective==, et la promesse porte exactement là-dessus :
-une descendance, une terre, une organisation, un nom qui compte parmi les
-autres.
+Il ne faut pas en conclure que le mot serait neutre partout. ==Le plus souvent, les **gōyim** sont les peuples d'autour.== Yisřāʾél se dit plutôt *ʿam*, le peuple de **YHWH**.
 
-Ce qui déplace ce qu'on croit lire ensuite. Quand [[ʾAvřāhām]] reçoit d'être le
-père d'une *multitude de* **gōyim**, il ne s'agit pas d'un rayonnement
-spirituel : il s'agit de ==peuples entiers==, avec leurs rois et leurs langues,
-rattachés à lui.
+Ces peuples sont parfois des ennemis, et parfois ceux dont il ne faut pas suivre les usages : « *ne vous souillez par rien de tout cela, car c'est par tout cela que se sont souillés les* **gōyim** » (Lévitique 18:24). La frontière qu'on y trace est celle de ce qu'on fait et de qui l'on sert.
 
-==La table des soixante-dix n'est pas le catalogue de ceux qui sont dehors.==
-C'est la liste de ceux que la promesse vise.
+Le mot peut même se retourner. Quand Yisřāʾél s'égare, *Yəshaʿyāhū* l'appelle « *malheur,* **gōy** *qui manque sa cible* » (Ésaïe 1:4).
 
-## Ce que les gōyim élèvent, et ce que le texte en fait
+## Pourquoi l'ONT garde le mot
 
-C'est ce qui donne son poids à la scène du *Sefar Gibbaraya*, où [[Gilgamesh]]
-est rangé parmi les **gibbarayaʾ** jugés : ==ce que les **gōyim** chantent en
-héros, le texte le classe parmi la démesure==.
+« Les nations » fait une foule sans visage. « Les gentils » vient du latin *gentiles*, « ceux des nations », que les chrétiens ont employé pour les païens. Aucun des deux ne laisse voir que [[ʾAvřām]] et ceux d'en face ==portent le même mot==.
 
-La critique ne porte pas sur les peuples. Elle porte sur ==ce qu'ils élèvent==.
+Plus tard, dans l'hébreu des rabbins, **gōy** désignera un seul homme : un non-juif. Cet emploi vient après le corpus. Dans la Torah, un **gōy** est d'ordinaire un groupe.
 
-## Le mot prendra plus tard une couleur qu'il n'a pas ici
+## Ce que les gōyim élèvent
 
-Dans l'usage postérieur, **gōy** finira par dire l'altérité — celui qui n'est
-pas des nôtres. ==Cette couleur n'est pas dans le corpus==, et l'ONT ne l'y met
-pas.
+Dans le *Sefar Gibbaraya*, [[Gilgamesh]] est rangé parmi les **gibbarayaʾ** jugés. ==Ce que des **gōyim** ont chanté en héros, le livre le classe dans la démesure.== Il ne juge pas les peuples. Il juge ce qu'ils élèvent.
 
-## Ce sur quoi cette fiche repose
+## D'où nous le savons
 
-Sur la table de *Bə-řéʾshīth* 10, sur la promesse de *Bə-řéʾshīth* 12 et 17, et sur la
-scène du *Sefar Gibbaraya*. Le singulier et le pluriel ==vivaient sur deux
-fiches== jusqu'au 16 septembre 2026 ; elles disaient la même chose et se
-partageaient un lemme. Décision de l'auteur : une seule.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 561 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גּוֹי. Ils relèvent qu'il vise d'ordinaire des peuples non hébreux, souvent idolâtres ou hostiles, et assez rarement Yisřāʾél.
+- ==Klein==, dictionnaire étymologique de l'hébreu, et ==Ben-Yehuda==, *Thesaurus*, à la même entrée. Le premier admet le lien avec *géw*, le corps ; le second en doute.
+- [Mishna, *Sota* 7:5](https://www.sefaria.org/Mishnah_Sotah.7.5), pour les soixante-dix langues. ==Jastrow==, dans son dictionnaire de l'hébreu des rabbins, donne **gōy** au sens de « non-juif ».
+- [CNRTL, étymologie de *gentil*](https://www.cnrtl.fr/etymologie/gentils), pour l'histoire du mot français.
 
 ## Formes
 

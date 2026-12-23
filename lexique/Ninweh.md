@@ -10,33 +10,39 @@
 
 ## Le shém
 
-(*Nīnəwéh* / נִינְוֵה) — la grande ville d'ʾAshshūř, sur le Tigre. Le corpus la fait fonder par [[Nimřod]], qui ==sort de [[Shinʿāř]] vers ʾAshshūř== pour la bâtir.
+(*Nīnəwéh* / נִינְוֵה) est la grande ville d'[[ʾAssur|ʾAshshūř]], sur le Tigre. Ses ruines sont en face de Mossoul, en Irak. L'une des deux collines qui les couvrent s'appelle encore *Nebi Yunus*, « le **nāvīʾ** Jonas ».
 
-## La ville qu'on ne veut pas sauver
+La ville est très ancienne. Le roi Sennachérib en a fait la capitale de l'Assyrie, vers l'an 700. En 612, les Mèdes et les Babyloniens l'ont prise et détruite.
 
-C'est par elle que le corpus dit une chose qu'il ne dit nulle part ailleurs avec autant de force.
+*Genèse* 10:11 raconte sa fondation, et la phrase se lit de deux façons. Ou bien [[Nimrod|Nimřod]] sort vers [[ʾAssur|ʾAshshūř]] et bâtit la ville. Ou bien c'est [[ʾAssur|ʾAshshūř]] lui-même qui la bâtit.
 
-Yōnāh reçoit l'ordre d'y aller porter un **dāvāř**. Il refuse, prend la mer vers [[Tařshīsh]] — le point le plus éloigné de la carte — et il faut un poisson pour le ramener.
+## La ville qui se retourne
 
-Et quand il finit par parler, ==la ville se retourne==. Le roi descend de son trône, la cendre est prise, et **YHWH** est **nāḥam** du mal qu'il avait dit de leur faire.
+**YHWH** envoie Yōnāh à Nīnəwéh. Il s'enfuit vers [[Tarshish|Tařshīsh]], à l'autre bout du monde. Un grand poisson le ramène.
 
-Yōnāh en est ==furieux==. Il dit qu'il le savait, que c'est pour cela qu'il avait fui : parce qu'il connaissait **YHWH** comme lent à la colère et grand en **Ḥèsèd**.
+Il finit par y aller, et il annonce la ruine. Alors le roi descend de son trône, quitte son manteau et s'assoit dans la cendre (*Jonas* 3:6). ==Tout le monde change de chemin, et **YHWH** fait **nāḥam**== : le mal annoncé, il ne le fait pas (3:10).
 
-Le livre se termine sur une question sans réponse — ==et moi, je n'aurais pas pitié de Nīnəwéh, cette grande ville ?==
+Yōnāh est furieux. Il savait que cela finirait ainsi : « *tu es un **ʾÉl** qui fait grâce et qui a compassion, lent à la colère et grand en* **ḥèsèd** » (4:2). C'était pour cela qu'il avait fui.
 
-## Ce que ça fait à la table des nations
+Le livre se ferme sur une question que **YHWH** lui pose, sans réponse : « *et moi, je n'aurais pas pitié de Nīnəwéh, la grande ville ?* » Il y a là plus de cent vingt mille **ʾādām** « *qui ne savent pas distinguer leur droite de leur gauche, et des bêtes en grand nombre* » (4:11).
 
-Il faut relever ce que le corpus construit ici. ==Nīnəwéh== est fondée par [[Nimřod]], le **gibbōř**, dans le chapitre qui range les peuples. Elle deviendra ==la capitale de l'empire qui déporte le royaume du septentrion==.
+## La ville qui tombe
 
-Et c'est cette ville-là que **YHWH** envoie un **nāvīʾ** avertir, et c'est elle qu'il épargne.
+L'autre livre est celui de Naḥūm, et il n'est pas tendre : « *malheur, ville de sangs !* » (*Nahoum* 3:1). Yəhūdāh avait des raisons de trembler. C'est à Nīnəwéh que Sennachérib rentre après avoir menacé Yəřūshālayim (*2 Rois* 19:36).
+
+« *Nīnəwéh est dévastée, qui la plaindra ?* » demande Naḥūm (3:7). ==La même ville a reçu les deux paroles.== Celle qui l'épargne, et celle qui dit sa fin.
 
 ## Voir aussi
 
-Qui la fonde : [[Nimřod]], sorti de [[Shinʿāř]] vers ʾAshshūř.
+Les villes nommées avec elle : [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[Kelaḥ|Kèlaḥ]] et [[Resen|Řèsèn]].
 
-Sa sœur en fondation : [[Bāvèl]] — les deux capitales qui broieront Yisřāʾél.
+Celui qui l'a peut-être bâtie : [[Nimrod|Nimřod]]. Là où Yōnāh s'enfuyait : [[Tarshish|Tařshīsh]].
 
-Où le corpus la reprend : le livre de Yōnāh, et les oracles de Naḥūm.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix-sept fois.
+- [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/nineveh), 2e éd., 2007, à l'article « Nineveh » : l'emplacement en face de Mossoul, la colline de Nebi Yunus, la capitale depuis Sennachérib, la chute en 612.
+- [W. H. Bennett, « Nimrod », *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nimrod), 1911, volume 19, page 703 : les deux lectures de *Genèse* 10:11.
 
 ## Formes
 

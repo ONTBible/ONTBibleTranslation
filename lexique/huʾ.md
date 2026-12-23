@@ -8,108 +8,60 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## L'hébreu n'a pas de verbe « être » au présent
+## Lui, elle
 
-Voici ce dont tout dépend, et c'est le genre de fait qu'on croit connaître et
-qu'on n'a jamais vraiment regardé.
+*Hūʾ* (הוּא) veut dire « lui », *hīʾ* (הִיא) « elle ». Ce sont des mots minuscules, et ils reviennent plus de 1800 fois. Avec l'article, ils montrent : *ba-laylāh ha-hūʾ*, « cette nuit-là ».
 
-Là où le français pose *est*, l'hébreu ne pose ==rien==. Il met deux choses
-côte à côte, et l'affirmation naît de leur juxtaposition. Ou bien il met
-*hūʾ* entre les deux — et c'est alors ==le pronom qui fait le travail du
-verbe==.
+Leur emploi le plus étonnant tient à ce que l'hébreu ne dit pas.
 
-    be-sha-gam hūʾ vāsāř         car lui, **bāsāř**
-    taʾăwāh hūʾ lā-ʿénayim      désirable, lui, pour les yeux
-    wə-hūʾ khohén lə-ʾÉl ʿÈlyōn  et lui, **kohén** d'**ʾÉl ʿÈlyōn**
+## Une phrase sans « est »
 
-Le français ne peut écrire ces phrases sans ajouter un verbe. Il faut savoir
-qu'on l'ajoute. ==Dans l'hébreu, l'identité ne se prédique pas : elle se
-pose.== Cela vaut aussi pour le **Dāvāř** le plus lourd de *Bə-řéʾshīth* 6 : quand
-**YHWH** limite les jours de l'humain, la raison tient en trois mots —
-*bə-sha-gam hūʾ vāsāř*. Pas de verbe, pas de nuance : deux termes appariés par
-un pronom.
+Pour dire « il est sage », l'hébreu n'a besoin d'aucun verbe. Il pose les deux mots l'un à côté de l'autre, et la phrase est complète. « *Tu es poussière* » se dit en deux mots : *ʿāfāř ʾattāh* (עָפָר אַתָּה), « poussière, toi » (Genèse 3:19).
 
-## Le hūʾ qui identifie — l'apparat du corpus
+*Hūʾ* vient souvent se placer dans ces phrases. Il reprend celui dont on parle et le met en lumière.
 
-C'est l'emploi le plus frappant, et il est concentré dans *Bə-řéʾshīth* 14.
+Au mont Kařmèl, le feu tombe du ciel, et tout le peuple crie deux fois : « **YHWH**, *lui, est* **ʾĔlohīm** ! » (*YHWH hūʾ hā-ʾĔlohīm* / יְהוָה הוּא הָאֱלֹהִים), 1 Rois 18:39. Ôtez *hūʾ* : la phrase reste juste, mais elle ne tranche plus. ==Avec lui, on entend : c'est lui, et pas un autre.==
 
-Le récit de la guerre des rois est plein de noms de lieux anciens, que son
-lecteur ne reconnaît plus. Alors le narrateur s'arrête et pose un pronom :
+## Les vieux noms d'une vallée
 
-    ʿÉmèq ha-Siddīm — hūʾ Yām ha-Mèlaḥ
-    ʿEn Mishpāt — hīʾ [[Qādésh]]
-    ʿÉmèq Shāwéh — hūʾ ʿÉmèq ha-Melekh
-    Bèlaʿ — hīʾ [[Tsoʿař]]
+Genèse 14 raconte une guerre entre des rois, dans des lieux que les lecteurs ne reconnaissaient déjà plus. Le texte s'arrête donc et les aide, chaque fois avec ce petit mot.
 
-Un mot, et l'ancien nom est raccordé à celui qu'on connaît. ==Ce n'est pas une
-glose ajoutée par un éditeur : c'est dans le texte==, et cela ne coûte qu'une
-syllabe.
+- Bèlaʿ : *hīʾ* Tsoʿař (Genèse 14:2 et 14:8).
+- La vallée des Siddīm : *hūʾ* la mer de Sel (14:3).
+- ʿÉn Mishpāt : *hīʾ* Qādésh (14:7).
+- La vallée de Shāwéh : *hūʾ* la vallée du Roi (14:17).
 
-Arrêtez-vous là, parce que c'est exactement l'office que l'ONT s'est donné.
-Le nom français y est ==le pont de navigation vers la Bible
-que le lecteur connaît==, et c'est pourquoi une unité porte un sous-titre :
-*(Genèse / בְּרֵאשִׁית 14:1-24)*. Le corpus faisait déjà cela, ==avec un
-pronom==, il y a trois mille ans.
+« Bèlaʿ, c'est Tsoʿař. » Le vieux nom est gardé, et le lecteur sait où il se trouve. Des commentateurs pensent que ces précisions ont été ajoutées plus tard à un récit ancien, pour des gens qui avaient perdu les noms.
 
-## Le hūʾ qui fonde
+## « C'est lui qui… »
 
-Deuxième emploi, et il est décisif pour les généalogies.
+Le mot sert aussi à désigner quelqu'un par qui une chose a commencé.
 
-« *hūʾ hāyāh ʾăvī* » — « *c'est lui qui fut le père de* ». La formule ne dit pas la
-naissance : elle dit ==l'inauguration d'une chose durable==.
+[[Yaval|Yāvāl]], « *c'est lui qui fut le père de ceux qui habitent la tente avec un troupeau* » (*hūʾ hāyāh ʾăvī* / הוּא הָיָה אֲבִי), Genèse 4:20. Au verset suivant, son frère [[Youval|Yūvāl]] est le père de ceux qui jouent de la lyre et de la flûte.
 
-- Yāvāl — « *hūʾ hāyāh ʾăvī yoshév ʾohèl ū-miqnèh* » : « *le père de ceux qui habitent
-  sous la tente avec du bétail* ».
-- Yūvāl — « *hūʾ hāyāh ʾăvī kol tofés kinnōř wə-ʿūgāv* » : « *le père de tous ceux qui
-  manient la lyre et la flûte* ».
-- [[Nimřod]] — « *hūʾ héḥél li-hyōth **gibbōř** bā-ʾāřèts* » : « *c'est lui qui
-  ==inaugura== d'être **gibbōř** sur la Terre* ».
+[[Nimrod|Nimřod]], « *c'est lui qui commença d'être* **gibbōř** *sur l'**ʾèřèts*** » (*hūʾ héḥél* / הוּא הֵחֵל), Genèse 10:8.
 
-Sans le pronom, ces phrases diraient qu'un homme a eu des descendants. Avec
-lui, elles disent que ==quelque chose a commencé à cet endroit== et n'a plus
-cessé. C'est le pronom qui isole la personne et lui épingle le commencement. Et la fin de *Bə-řéʾshīth* 19 emploie la même formule, deux fois, pour [[Mōʾāv]] et
-Bèn-ʿAmmī : *hūʾ ʾăvī* — jusqu'à ce jour.
+À la fin de l'histoire de [[Lot|Lōt]], l'enfant né dans la grotte est [[Moʾav|Mōʾāv]] : « *c'est lui le père de* [[Moʾav|Mōʾāv]], *jusqu'à ce jour* » (Genèse 19:37). Un peuple entier tient dans ce *hūʾ*.
 
-## Ce que le scribe écrivait, et ce qu'il faut savoir
+## Un seul dessin pour lui et pour elle
 
-Voici un fait du témoin, et il vaut d'être vu parce qu'il ne se devine pas.
+Voici une curiosité que l'on ne voit qu'en ouvrant le texte hébreu. Dans la Torah, « elle » est presque toujours écrit avec les lettres de « lui » : הוא. Le codex de Leningrad l'écrit ainsi 191 fois, et seulement 18 fois avec la lettre attendue, היא. Partout ailleurs dans la Bible hébraïque, c'est l'inverse : 275 fois היא, et une seule fois הוא.
 
-Dans le corpus écrit, le pronom ==féminin== est noté ==quinze fois== הִוא —
-he, ==vav==, alef — et ==deux fois seulement== הִיא, avec le yod qu'on
-attendrait. Regardez ce que cela veut dire. ==Le rouleau écrit les mêmes trois lettres pour
-« lui » et pour « elle ».== Le point-voyelle qui les distingue — un shuruq pour
-le masculin, un hiriq pour le féminin — a été ajouté ==bien plus tard==. Celui
-qui lisait le rouleau n'avait que le contexte.
+Les savants qui ont ajouté les voyelles, des siècles plus tard, ont noté qu'il fallait lire *hīʾ*. Dans Genèse 14, la même phrase, « Bèlaʿ, c'est Tsoʿař », est écrite d'une façon au verset 2 et de l'autre au verset 8.
 
-Et le corpus donne la démonstration à six versets d'écart, ==sur la même
-ville et dans la même phrase== :
-
-    Genèse 14:2   Bèlaʿ  הִיא  Tsoʿař     avec le yod
-    Genèse 14:8   Bèlaʿ  הִוא  Tsoʿař     avec le vav
-
-Deux graphies, une seule phrase, un seul référent. La main du scribe hésite là
-où la langue, elle, n'hésite pas.
-
-==Conséquence pour qui vérifie== : la translittération de l'ONT distingue
-*hūʾ* de *hīʾ*, parce qu'elle suit la vocalisation. La ligne hébraïque, souvent,
-==ne les distingue pas==. Ce n'est pas une divergence, c'est une couche
-d'information qui n'était pas écrite.
+Pourquoi ? On ne le sait pas vraiment. On suppose qu'on écrivait d'abord הא pour les deux, comme sur les inscriptions des voisins phéniciens et moabites, et qu'un copiste a complété ce mot partout de la même façon.
 
 ## Voir aussi
 
-*ʾattāh*, qui fait la même chose à la deuxième personne — et qui porte, comme
-celui-ci, des phrases entières sans verbe. *ʾăshèř*, l'autre mot invariable qui
-soutient la syntaxe du corpus.
+*ʾAttāh*, « toi », qui fait lui aussi des phrases sans verbe.
 
-## Ce sur quoi cette fiche repose
+## D'où nous le savons
 
-Les cinquante-cinq occurrences du corpus écrit, relevées au témoin :
-trente-huit au masculin, quinze en הִוא et deux en הִיא. Les quatre
-identifications de *Bə-řéʾshīth* 14, les formules de fondation de *Bə-řéʾshīth* 4,
-*Bə-řéʾshīth* 9, *Bə-řéʾshīth* 10 et *Bə-řéʾshīth* 19, les clauses sans verbe de
-*Bə-řéʾshīth* 3, *Bə-řéʾshīth* 6 et *Bə-řéʾshīth* 14. Les quatre fleuves de
-*Bə-řéʾshīth* 2 emploient la même construction identifiante — « *hūʾ ha-sōvév* »,
-« *c'est lui qui entoure* ».
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les deux orthographes du féminin y sont comptées une par une, dans la Torah et au-dehors. Le compte change un peu d'un manuscrit et d'une édition à l'autre : la grammaire de Gesenius ne donne que onze היא dans la Torah.
+- [*Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/32), éditée par Kautzsch et traduite par Cowley, paragraphe 32, lettre *l*, pour l'écriture הוא et l'explication par un ancien הא ; l'idée d'une forme très ancienne commune aux deux genres y est rejetée.
+- [*Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/141), éditée par Kautzsch et traduite par Cowley, paragraphe 141, lettres *f* à *h*, pour la phrase sans verbe et pour le pronom qui reprend le sujet et le renforce.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée הוּא, pour les inscriptions phéniciennes et la stèle de Mésha.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic01skin), 1910, page 256, sur les précisions géographiques de Genèse 14.
 
 ## Formes
 

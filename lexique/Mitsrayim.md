@@ -10,27 +10,37 @@
 
 ## Le shém
 
-La forme du mot est ==un duel== — (*Mitsřayim* / מִצְרַיִם), la terminaison *-ayim* de ce qui va par deux, comme les mains ou les yeux. On y a lu ==les deux pays== : la Haute et la Basse vallée, réunies sous une couronne. Le corpus ne s'attarde pas sur cette étymologie. Ce qu'il en fait, c'est ==une puissance==, et il la range dès la table des nations.
+(*Mitsřayim* / מִצְרַיִם) finit en *-ayim*, comme les mots qui vont par deux, les mains ou les yeux. On y a donc souvent lu ==les deux pays==, la Haute et la Basse vallée du fleuve. Les Égyptiens eux-mêmes disaient « les Deux Terres ».
+
+Mais ce n'est pas sûr. D'autres savants n'y voient ==qu'une terminaison de nom de lieu==. Les voisins, eux, disaient le mot sans cette finale : *Muṣur* ou *Miṣir* en Assyrie, et *Miṣr* aujourd'hui encore en arabe. Ce que veut dire la racine, on ne le sait pas.
+
+Les Égyptiens, eux, appelaient leur pays *Kemet*, ==la terre noire==, celle que le Nil dépose en se retirant.
 
 ## Le fils de Ḥām
 
-Il est fils de [[Ḥām]], et le corpus tire un fil que le lecteur français ne verrait pas.
-
-Le nom de [[Ḥām]] évoque ==l'ardeur, la chaleur vitale== — non comme une description du climat, mais comme ==une modalité ontologique== : la force qui fait fructifier l'*ʾădāmāh*. Et les *Təhillīm* appellent ==Mitsřayim== du nom d'*ʾÈřèts Ḥām*, la terre de Ḥām. Sa lignée porte donc ==les grandes puissances de civilisation matérielle== — ==Mitsřayim==, [[Koush|Kūsh]] — celles qui bâtissent, organisent et fécondent le monde physique. Le corpus le dit sans mépris : c'est une fonction dans l'ordre, pas un défaut.
+La table des nations fait de Mitsřayim un fils de [[Ḥām]], avec [[Koush|Kūsh]] et [[Kenaʿan|Kənaʿan]] pour frères (Genèse 10:6). Les psaumes s'en souviennent. Pour dire que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] vint s'y établir, l'un d'eux chante qu'il séjourna « *au pays de* Ḥām » (Psaumes 105:23).
 
 ## Le pays où l'on descend
 
-Dans la suite du corpus, il devient ==un mouvement== avant d'être un lieu. On *descend* en ==Mitsřayim== — quand la famine presse, quand la terre promise ne nourrit plus.
+On ne va pas en Mitsřayim, on y ==descend==. C'est le verbe *yāřad*, le même que pour quitter une montagne. On y descend quand la pluie manque : au pays de Mitsřayim, c'est le fleuve qui arrose, et le grain y pousse quand il ne pousse plus en [[Kenaʿan|Kənaʿan]].
 
-ʾAvřām y descend et en revient avec des richesses et des servantes, dont [[Hāgāř]] la Mitsřīth. Le corpus relève que ==ce séjour laisse une trace== : elle porte dans son origine la mémoire de cette fissure. Et c'est là que le peuple sera un jour ==affligé== — le même verbe, *ʿānāh*, que celui de l'affliction infligée à [[Hāgāř]]. Le corpus construit l'écho longtemps à l'avance.
+[[ʾAvřām]] y descend dès Genèse 12:10, et il en revient plus riche, avec des serviteurs et des servantes. Quand le récit présente [[Hāgāř]], il précise qu'elle est Mitsřīth (Genèse 16:1). Le texte ne dit pas qu'elle vient de ce voyage ; ==il laisse le lecteur y penser==.
+
+## Le même verbe, des deux côtés
+
+[[Sarai|Sāřay]] ==maltraite== Hāgāř la Mitsřīth, et celle-ci s'enfuit (Genèse 16:6). Le verbe est **ʿānāh**, courber quelqu'un.
+
+Un chapitre plus tôt, il est annoncé que les descendants d'[[ʾAvřām]] seront étrangers dans un pays qui n'est pas à eux, et qu'on les y ==courbera== quatre cents ans (Genèse 15:13). Quand l'Exode raconte la corvée en Mitsřayim, c'est encore ce verbe (Exode 1:11). ==Ce qui fut fait à la Mitsřīth sera fait par Mitsřayim.==
 
 ## Voir aussi
 
-Sa maison : [[Ḥām]] son père, [[Koush|Kūsh]] son frère, [[Kenaʿan|Kənaʿan]] son frère.
+Sa maison : [[Ḥām]] son père, [[Koush|Kūsh]] et [[Kenaʿan|Kənaʿan]] ses frères. Le pays du midi, en amont : [[Patrusim|Pathřusīm]].
 
-Ce que son **shém** touche : [[Hāgāř]] la Mitsřīth, la descente d'ʾAvřām, et l'affliction qui répond à l'affliction.
+## D'où nous le savons
 
-Ce qui reste à écrire : le pays traverse *Bə-řéʾshīth* 12, 16, 37-50 et tout *Shəmōth* ; cette fiche s'enrichira à mesure.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour tous les versets cités.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מִצְרַיִם. Ils donnent les noms assyriens et arabe, et les deux explications de la finale : le duel, ou une terminaison de lieu.
+- [Salima Ikram, *Ancient Egypt*](https://assets.cambridge.org/97805218/59073/excerpt/9780521859073_excerpt.pdf), Cambridge University Press, chapitre 1, encadré « Egypt's Name », pour *Kemet* et « les Deux Terres ».
 
 ## Source
 

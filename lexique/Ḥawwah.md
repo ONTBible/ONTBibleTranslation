@@ -11,37 +11,51 @@
 
 ## Le shém
 
-Le nom vient de *ḥayyāh* (*ḥāyāh* / חָיָה) — vivre, faire vivre. ==La vivante==, ou plus exactement ==celle par qui l'on vit==.
+*Ḥawwāh* (*Ḥawwāh* / חַוָּה) est le nom que l'**ʾĀdām** donne à sa **ʾishshāh**. Le texte l'explique lui-même :
 
-Ce n'est ni un compliment ni une tendresse. Dans ce monde, un **shém** dit ==la fonction qu'on tient dans l'ordre des choses== : le nommer, c'est l'assigner. Et celui-ci est posé au moment le plus sombre du récit — juste après la rupture, quand tout vient d'être réorganisé en douleur et en labeur, et que la mort vient d'entrer.
+> « *L'**ʾādām** appela sa **ʾishshāh** du **shém** de Ḥawwāh, car c'est elle qui fut la mère de tout vivant.* » (*Genèse* 3:20)
 
-C'est ce qui rend le geste saisissant. L'**ʾīsh** nomme sa **ʾishshāh** ==la vivante== au seuil de ce qui va mourir. Nommer, ici, c'est ==déclarer que la suite existera== alors que rien ne l'assure encore. Le premier acte après la perte est un acte d'ordre.
+L'oreille rapproche *Ḥawwāh* de *ḥay*, « vivant ». ==La vivante, celle par qui l'on vit.== La Septante a choisi de traduire le nom à cet endroit : elle écrit *Zōē*, « Vie ».
 
-## Celle qui nomme
+Regarde quand ce nom arrive. **YHWH** **ʾĔlohīm** vient de dire à l'homme qu'il retournera au sol. La mort est entrée dans l'histoire, et la phrase qui suit donne à cette femme ==un nom de vie==.
 
-Elle est la première à nommer un être humain, et elle le fait deux fois.
+## Une origine discutée
 
-Elle enfante et dit (*qānīthī ʾīsh ʾèth-YHWH* / קָנִיתִי אִישׁ אֶת־יְהוָה) — j'ai obtenu un **ʾīsh** avec **YHWH**. Le **shém** qu'elle pose, [[Qayin]], sort du verbe même de sa phrase : ==la nomination et son explication tombent dans le même souffle==, ce qui n'arrive presque jamais dans le corpus.
+La forme *Ḥawwāh* n'est pas la forme ordinaire de « vivante » en hébreu. C'est peut-être un mot très ancien. Une autre piste existe : en araméen, un mot proche veut dire « serpent », et des chercheurs y ont vu l'origine du nom.
 
-Puis elle perd ses deux fils le même jour — l'un tué, l'autre banni au pays de l'errance. Et elle enfante encore, et nomme [[Shet|Shéth]] en disant qu'**ʾĔlohīm** lui a ==posé== une autre semence à la place de [[Hèvèl]].
+Les sages juifs connaissaient déjà cette ressemblance, et ils en ont joué. Dans *Bereshit Rabbah*, l'un d'eux fait dire à l'homme : le serpent a été ton serpent, et toi, tu as été le mien. ==Le texte biblique, lui, ne donne qu'une explication : la vie.==
 
-Regardez ce que les deux noms disent l'un après l'autre. Le premier porte ce qu'==elle== a fait — j'ai obtenu. Le second porte ce qu'**ʾĔlohīm** a fait — il a posé. Entre les deux il y a eu un meurtre, et sa façon de nommer a changé.
+## Elle parle, elle nomme
+
+Quand son premier fils naît, elle dit : « *j'ai obtenu un **ʾīsh** avec* **YHWH** » (*qānīthī ʾīsh ʾèth-YHWH* / קָנִיתִי אִישׁ אֶת־יְהוָה). Dans *qānīthī*, on entend le nom de l'enfant, [[Qayin]].
+
+Puis [[Qayin]] tue son frère [[Hèvèl]] et s'en va. Elle a perdu l'un, et l'autre est parti. Elle enfante encore, et le texte dit cette fois que c'est elle qui donne le nom :
+
+> « *Elle l'appela [[Shet|Shéth]], car **ʾĔlohīm** m'a posé une autre semence à la place de [[Hèvèl]].* » (*Genèse* 4:25)
+
+Compare les deux phrases. À la première naissance, elle dit ce qu'==elle== a fait : j'ai obtenu. À la dernière, elle dit ce qu'==**ʾĔlohīm**== a fait : il a posé. Entre les deux, il y a eu un meurtre.
 
 ## Son propre livre
 
-Un livre entier du corpus porte son **shém** : *Tōlədōth ʾĀdām wə-Ḥawwāh* (*Tōlədōth ʾĀdām wə-Ḥawwāh* / תּוֹלְדוֹת אָדָם וְחַוָּה), les engendrements d'**ʾĀdām** et de ==Ḥawwāh==. Il relève la seule question que *Bə-řéʾshīth* 3 laisse ouverte en refermant la porte d'ʿÉdèn : ==qu'est devenue l'humanité après la rupture avec la présence ?== Et sa réponse n'est pas l'anéantissement, mais ==l'exil== — l'humanité survit, dépouillée de la **kāvōd**, chassée, mortelle, et pourtant demeurée orientée vers une présence devenue inaccessible.
+L'ONT traduit aussi un livre qui porte son **shém** : *Tōlədōth ʾĀdām wə-Ḥawwāh*, la Vie d'Adam et Ève. C'est un récit ancien, gardé en grec et en latin. Il raconte ce qui arrive ==après la porte== : la faim, la maladie, la première mort.
 
-Elle n'y est pas un personnage secondaire. Elle part avec [[Shet|Shéth]] vers l'orient, jusqu'à la porte du Jardin, chercher le remède. Une **ḥayyāh** se jette sur son fils et le mord, et c'est elle qui crie contre la bête : ==comment ta bouche s'est-elle ouverte contre celui qu'**ʾĔlohīm** a fait pour le représenter ?== — elle invoque le **tsèlèm**, le mandat de représentant, contre l'animal qui l'attaque.
+Elle y tient une grande place. L'**ʾĀdām** est mourant. Elle part avec [[Shet|Shéth]] vers le jardin, pour demander de quoi le soulager. En chemin, une bête se jette sur son fils. Elle crie : ne crains-tu pas de combattre l'image d'**ʾĔlohīm** ? Comment ta bouche s'est-elle ouverte ?
 
-Et c'est elle qui ==témoigne==. Elle dit comment le *nāḥāsh* les a fait sortir de leur trajectoire, comment ils furent dénudés de la **kāvōd**. Dans un livre qui restitue, la parole qui porte est la sienne.
+Et c'est elle qui ==raconte== aux enfants ce qui s'est passé au jardin. Elle dit qu'à l'instant où elle a mangé, elle s'est vue dépouillée de la gloire dont elle était vêtue.
 
 ## Voir aussi
 
-Ses fils : [[Qayin]] qu'elle obtient, [[Hèvèl]] qu'elle perd, [[Shet|Shéth]] qui lui est posé.
+Ses fils : [[Qayin]], [[Hèvèl]], [[Shet|Shéth]].
 
-Son livre : *Tōlədōth ʾĀdām wə-Ḥawwāh*, où elle témoigne et où elle marche vers ʿÉdèn.
+Ce que son histoire touche : la **kāvōd** et le *tsèlèm*.
 
-Ce que son **shém** touche : la **kāvōd** dont l'humanité est dénudée, le **tsèlèm** qu'elle invoque contre la bête, et la **təshūvāh** que le livre cherche.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Son nom n'y paraît que deux fois, *Genèse* 3:20 et 4:1. Ailleurs le texte dit « la **ʾishshāh** ».
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN03.htm), *Genèse* 3:20 : *Zōē*, « Vie ». En 4:1, elle garde le nom : *Eua*, d'où vient notre « Ève ».
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 85 à 87, pour la forme ancienne du nom et la piste du serpent, qu'il présente comme discutée.
+- [*Bereshit Rabbah*, 20, 11](https://www.sefaria.org/Bereshit_Rabbah.20.11), pour le jeu entre *Ḥawwāh* et *ḥiwyā*, « serpent » en araméen.
+- [*La Vie d'Adam et Ève*, version grecque](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html), chapitres 9 à 13 pour le chemin et la bête, 15 à 30 pour son récit.
 
 ## Source
 

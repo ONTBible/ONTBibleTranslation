@@ -11,95 +11,55 @@ Au pluriel : *sha-NIM*.
 
 ## Le mot qui fait les généalogies
 
-Ouvrez *Bə-řéʾshīth* 5. Ce chapitre est fait ==presque uniquement de ce mot-là==,
-répété selon une formule que rien ne varie : un homme vécut tant de *shānīm*, il
-engendra, il vécut encore tant de *shānīm*, il engendra des fils et des filles,
-et le total de ses jours fut de tant. Puis il mourut. Cent fois dans dix-neuf unités de l'ONT. ==Aucun autre mot du corpus écrit ne
-revient à ce rythme-là==, et c'est un mot que personne ne remarque.
+Ouvre *Genèse* 5. Un homme vécut tant de *shānīm* (שָׁנִים), il engendra un fils. Il vécut encore tant de *shānīm*, il engendra des fils et des filles. Tous ses jours firent tant de *shānāh*, et il mourut. Puis le suivant. Le mot *shānāh* (שָׁנָה), ==année==, revient ==quarante-huit fois== dans ce seul chapitre, et on ne le remarque même plus.
 
-Il faut le prendre pour ce qu'il est : une généalogie ne donne ==que== des
-nombres, c'est sa forme entière, et elle est ==faite pour être comptée==. Le
-corpus ne fait jamais la somme lui-même — mais les sommes sont là, à l'unité,
-pour qui les pose. [[Metoushelaḥ|Məthūshèlaḥ]] vit neuf cent soixante-neuf *shānīm*,
-et ce total tombe ==l'année même des eaux==.
+Pourtant ces nombres se comptent. Fais l'addition pour [[Metoushelaḥ|Məthūshèlaḥ]] :
+
+- il a 187 ans quand naît [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] (*Genèse* 5:25) ;
+- Lèmèkh a 182 ans quand naît [[Noaḥ]] (*Genèse* 5:28) ;
+- [[Noaḥ]] a 600 ans quand viennent les eaux (*Genèse* 7:6).
+
+Cela fait 969. Et 969, c'est exactement l'âge de Məthūshèlaḥ à sa mort (*Genèse* 5:27). ==Il meurt l'année du **mabbūl**.== Le texte ne le dit pas. Il donne les nombres, et la somme est là pour qui compte.
+
+La vieille traduction grecque, elle, a d'autres nombres : 167 et 188. Avec ceux-là, Məthūshèlaḥ devrait vivre quatorze ans après les eaux.
 
 ## L'âge se dit en filiation
 
-Voici ce que le français ne peut pas rendre sans le dire.
+L'hébreu ne dit pas « avoir cent ans ». Il dit qu'on est ==le fils, ou la fille, d'un nombre d'années==.
 
-L'hébreu n'a pas de tournure pour « avoir cent ans ». Il dit qu'on ==est le fils
-d'un nombre d'années== :
+- *bèn méʾāh shānāh*, « fils de cent ans » (*Genèse* 17:17) ;
+- *bath tishʿīm shānāh*, « fille de quatre-vingt-dix ans » (même verset) ;
+- *bèn shəmonīm shānāh wə-shésh shānīm*, « fils de quatre-vingts ans et six ans » (*Genèse* 16:16).
 
-    bèn-méʾāh shānāh                   fils de cent ans
-    bath-tishʿīm shānāh                fille de quatre-vingt-dix ans
-    bèn-shəmonīm shānāh wə-shésh shānīm  fils de quatre-vingts ans et six ans
+*Bén* sert souvent à dire de quoi l'on relève : d'une maison, d'un peuple, d'un âge. Et c'est sur ces deux chiffres que tombe le rire d'[[ʾAvraham|ʾAvřāhām]]. « *À un fils de cent ans, il naîtrait un enfant ? Et Sāřāh, fille de quatre-vingt-dix ans, enfanterait ?* »
 
-Ce n'est pas une curiosité pittoresque. C'est ==la même construction que
-*bèn-bayith*, *bèn-nékhāř* ou *bəné hā-ʾĕlohīm*== : *bén* pose une appartenance,
-et le contexte dit à quoi. On appartient à une maison, à un peuple, à un ordre
-céleste — et ==à une classe d'âge==.
+## Quatre cents ans et quatre générations
 
-Un homme n'a donc pas ses années comme on a un bien. ==Il en relève.== Il est de
-ceux qui en ont cent, comme on est de telle maison, et c'est sur ce chiffre-là
-que le rire d'[[ʾAvřāhām]] vient buter.
+**YHWH** annonce à [[ʾAvram|ʾAvřām]] que ses descendants seront opprimés « *quatre cents* shānāh » (*Genèse* 15:13). Trois versets plus loin, il dit qu'ils reviendront « *à la quatrième génération* » (*Genèse* 15:16). Comment les deux tiennent-ils ensemble ? Le texte ne l'explique pas, et l'ONT laisse la question ouverte.
 
-## Le nombre dit une durée, pas toujours un compte
+## Un mot qui a un sosie
 
-Il faut s'y attendre, parce que le corpus le fait sans prévenir.
+L'hébreu a un autre mot, *shənayim*, qui veut dire ==deux==. Dans une phrase, il prend souvent la forme *shəné* (שְׁנֵי), « les deux de ». Et « les années de » s'écrit aussi *shəné* (שְׁנֵי). ==Mêmes lettres, mêmes points, même son.==
 
-**YHWH** annonce à [[ʾAvřām]] que sa descendance sera opprimée ==quatre cents
-*shānāh*== — puis, quelques versets plus loin, qu'ils reviendront ==à la
-quatrième génération==. ==Les deux indications ne se réconcilient pas
-arithmétiquement==, et le corpus ne les réconcilie pas.
+- *shəné ha-malʾākhīm*, « les deux **malʾākhīm** » (*Genèse* 19:1) ;
+- *shəné ḥayyé Sāřāh*, « les années de la vie de [[Sarah|Sāřāh]] » (*Genèse* 23:1).
 
-Certains nombres, dans cette langue, sont ==des unités fonctionnelles== : ils
-disent une longue oppression, une transformation accomplie, une plénitude — non
-un décompte d'almanach. Le lecteur qui voudra à tout prix faire tomber
-les comptes justes se trompera de question sur certains versets, et se privera
-des sommes exactes sur d'autres. ==Il n'y a pas de règle qui tranche d'avance :
-c'est le passage qui le dit.==
+Sans la phrase, personne ne peut choisir. La forme veut dire « deux » 265 fois, et « années » 26 fois.
 
-## Le mot qu'on prendra pour lui
+## D'où vient le mot
 
-Voici le piège de cette fiche, et il est bien pire qu'une affaire de voyelles.
-
-L'hébreu a un autre mot, *shənayim*, qui veut dire ==deux==. Son construit
-s'écrit שְׁנֵי — et le construit dual de *shānāh*, ==les années de==,
-s'écrit שְׁנֵי aussi. ==La même chaîne. Les mêmes points-voyelles. La même étiquette grammaticale.==
-Le témoin la porte cent soixante-quatre fois et l'attribue tantôt à l'un des
-deux mots, tantôt à l'autre — cent quarante-quatre fois « deux de », vingt fois
-« les années de ».
-
-    shəné vānāw       ses deux fils
-    shəné ḥayyé      les années de la vie de
-
-Le corpus de l'ONT en porte déjà un : quand *Bə-řéʾshīth* 19 écrit *shəné
-ha-malʾākhīm*, ce sont ==les deux **malʾākhīm**== qui arrivent à [[Sedom|Sədom]] — et
-un lecteur qui aurait appris ce mot ici y lirait des années.
-
-Il n'y a ==aucune règle de graphie== qui les sépare, et il n'y en aura jamais :
-ce ne sont pas deux orthographes, ce sont deux mots que l'écriture confond. Seul
-le contexte tranche — et, pour une machine qui doit décider où mène un mot que
-le lecteur touche, ==seul le numéro qui ferme cette fiche==.
-
-Il ne dit pas ce que le mot veut dire. ==Il dit quel mot c'est.==
-
-*(On lit aussi parfois que ce mot serait apparenté au verbe « répéter », par où
-l'année serait ce qui revient. ==Cette fiche ne repose pas là-dessus== : le
-rapprochement est traditionnel, et le témoin employé ici ne le porte pas.)*
-
-## Ce sur quoi cette fiche repose
-
-Les généalogies de *Bə-řéʾshīth* 5 et 11 pour la masse des emplois, *Bə-řéʾshīth* 15
-pour les quatre cents *shānāh*, *Bə-řéʾshīth* 16 et 17 pour l'âge dit en filiation. Le calendrier, les fêtes, l'année sabbatique et le jubilé — tout ce qui fera de
-ce mot ==une structure et non un compte== — sont encore devant. Fiche à
-reprendre.
+On n'en est pas sûr. Les dictionnaires le rapprochent d'un verbe *shānāh*, « changer » : l'année serait le tour des saisons qui changent. Ce qui est certain, c'est que le mot est très ancien. L'akkadien disait *shattu*, et l'arabe dit encore *sana*.
 
 ## Voir aussi
 
-*bén* et *bath*, dont on est dit le fils et la fille. *yōm*, l'autre unité du
-temps. *shənayim*, le mot qui lui vole sa graphie. *tōlədoth*, la formule qui organise les listes. **ʿōlām**, la durée qu'on
-ne compte pas.
+*bén* et *bath*, le fils et la fille. *yōm*, le jour. *shənayim*, le sosie. *tōlədoth*, la formule qui organise les listes. **ʿōlām**, la durée dont on ne voit pas le bout.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 877 fois, dont 161 dans la *Genèse*. Les deux *shəné* y ont été comptés séparément.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée שָׁנָה : les mots parents, et le lien avec « changer ».
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שָׁנָה : la forme *shəné* est le pluriel, « les années de ».
+- [==La Septante==, *Genèse* 5](https://ebible.org/grcbrent/GEN05.htm), dans l'édition de Brenton, versets 25 et 28, pour les nombres du grec.
 
 ## Formes
 

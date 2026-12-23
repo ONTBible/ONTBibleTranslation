@@ -9,27 +9,51 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Ce que le mot dit
+## Le quatrième jour, sans leurs noms
 
-*Məʾořoth* (מְאֹרֹת) est formé sur אוֹר, ==la lumière==, avec le préfixe qui fabrique un ==instrument==. Ce ne sont pas des sources de lumière : ce sont ==des porte-lumière==. Des lampes.
+« *Et* **ʾĔlohīm** *fit les deux grands* məʾořoth *: le grand* māʾōř *pour gouverner le jour, et le petit* māʾōř *pour gouverner la nuit, et les étoiles* » (Genèse 1:16).
 
-Et il faut entendre ce que ça retire. Une lampe ==ne produit pas== ce qu'elle porte : on l'allume, on la place, on la suspend. Elle est ==un objet dans la main de quelqu'un==.
+Cherche le mot « soleil » dans ce verset, puis le mot « lune ». Ils n'y sont pas. L'hébreu les connaît pourtant, *shèmèsh* et *yāřéaḥ*, et les emploie ailleurs. Ici, il dit deux fois : *māʾōř* (מָאוֹר).
 
-## Ce que le corpus refuse de dire
+Le mot vient de *ʾōř*, la lumière. On peut traduire ==« ce qui éclaire »==.
 
-Voici le fait le plus parlant du récit d'ouverture, et il est fait d'un silence.
+## La lampe de la tente
 
-Chez les peuples voisins, le soleil et la lune ==sont des dieux==, avec des noms, des temples, des prêtres. Ce sont eux qui décident du temps, des saisons, des destins. Le récit hébreu les mentionne — ==et ne les nomme pas==. Il dit « le grand porte-lumière » et « le petit porte-lumière ». Les mots hébreux pour soleil et lune existent pourtant, et il ne les emploie pas ici.
+Entre maintenant dans la tente du désert. Il fait sombre, et une chose brille. L'huile qu'on y brûle est l'huile du *māʾōř*, « *de l'huile d'olive pure, pilée* » (Exode 27:20), et le chandelier s'appelle *mənořath ha-māʾōř* (Nombres 4:9).
 
-Ce n'est pas de la pudeur. ==Refuser un nom, c'est refuser une existence fonctionnelle== : nommer, c'est faire entrer dans l'ordre. Ne pas nommer les deux plus grands dieux du voisinage, c'est dire qu'ils ==n'ont pas de place à ce rang==.
+Dix des dix-neuf emplois du mot sont là, dans la tente. Cinq sont dans le récit du quatrième jour. ==Ce qui éclaire le ciel et ce qui éclaire le sanctuaire portent le même nom.==
 
-## Et ce que le mot leur donne à la place
+Le *Midrash Tanḥuma*, un commentaire juif ancien, met les deux face à face : au quatrième jour les *məʾořoth*, dans la tente le chandelier d'or. Et un psaume dit que **YHWH** étend les **shāmayim** « *comme une toile* » (Psaumes 104:2). C'est *yəřīʿāh*, le mot des toiles de la tente (Exode 26:7). ==Le monde y est décrit comme une demeure.==
 
-Une fonction, précise et subalterne : ==ils gouvernent le temps==. Ils marquent les temps fixés, les jours, les années. Ce sont des instruments de mesure suspendus dans la Voûte. Le récit va plus loin encore : il les mentionne ==après== la lumière, qui existait dès le premier jour. Ils ne sont donc même pas l'origine de ce qu'ils portent.
+Et les deux ont un service à faire. Ceux du ciel séparent le jour de la nuit, marquent les temps fixés, les jours et les années, et éclairent l'**ʾèřèts** (Genèse 1:14-17).
 
-## Ce sur quoi cette fiche repose
+## Pourquoi taire leurs noms ?
 
-*Genèse* 1:14-18, la démythologisation, et le contraste avec les cosmologies voisines où les luminaires sont nommés et divinisés.
+Chez les voisins, le soleil et la lune étaient des dieux. En Babylonie, Shamash, le soleil, avait ses temples à Sippar et à Larsa ; Sîn, la lune, avait les siens surtout à [[ʾUr Kasdim|ʾŪř]] et à [[Ḥaran|Ḥāřān]], les deux villes d'où vient la famille d'[[ʾAvram|ʾAvřām]].
+
+Yisřāʾél connaissait la tentation. La loi prévient : « *de peur que tu lèves les yeux vers les* **shāmayim**, *que tu voies le soleil, la lune et les étoiles, […] et que tu te prosternes devant eux* » (Deutéronome 4:19). Et sous les derniers rois de Yəhūdāh, on brûlait bel et bien des parfums pour eux (2 Rois 23:5).
+
+Beaucoup de lecteurs pensent donc que le silence de Genèse 1 est voulu : pas de noms qui soient aussi des noms de dieux, seulement une tâche. Le texte, lui, ne l'explique pas. Et il ne faut pas forcer cette lecture : « lampe » n'est pas une moquerie. En Égypte, on appelait le dieu-soleil « la lampe vivante », et un chant de Dāwid dit à **YHWH** : « *c'est toi ma lampe* » (2 Samuel 22:29).
+
+## La lumière était là avant
+
+Encore une chose. La lumière paraît le premier jour (Genèse 1:3), et ces porteurs de lumière le quatrième. Ils n'en sont pas la source. Ils la reçoivent en charge.
+
+## La lumière des yeux
+
+Le mot passe aussi sur les visages. « *La lumière des yeux réjouit le* **lév** » (Proverbes 15:30) : c'est le regard de quelqu'un qui arrive avec une bonne nouvelle.
+
+## Voir aussi
+
+*ʾōř*, la lumière du premier jour. *řāqīaʿ*, la voûte où ils sont placés. *mōʿéd*, le temps fixé qu'ils servent à marquer.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 19 fois : cinq dans Genèse 1, dix pour la lumière de la tente (Exode, Lévitique, Nombres), et une fois en Ézéchiel 32:8, Psaumes 74:16 et 90:8, Proverbes 15:30.
+- [Raymond de Hoop et Cornelis Houtman, « *māʾōr* – light (source) »](https://sahd-online.com/words/ma2or/), *Semantics of Ancient Hebrew Database* : le mot dit la lumière plutôt qu'un objet ; les noms tus parce qu'ils sont des noms de dieux ; l'objection tirée de l'Égypte, et « la lampe vivante ».
+- [« Shamash »](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Shamash) et [« Sin (moon-god) »](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sin_%28moon-god%29), *Encyclopædia Britannica*, 1911 : leurs villes et leurs temples.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מָאוֹר : « lumière, ce qui porte la lumière, lampe », de la racine אור.
+- [*Midrash Tanḥuma*, *Pəqūdé* 2](https://www.sefaria.org/Midrash_Tanchuma,_Pekudei.2), pour les *məʾořoth* du quatrième jour mis en face du chandelier d'or.
 
 ## Formes
 

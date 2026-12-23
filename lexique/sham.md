@@ -9,67 +9,47 @@
 
 ## Ce que le mot dit
 
-*Shām* (*shām* / שָׁם) veut dire ==là==. Un adverbe de lieu, et rien de plus. Cette fiche ne prétendra pas qu'il cache une profondeur. ==Il n'en cache pas.==
-Elle existe pour deux autres raisons, et toutes deux sont mécaniques.
+*Shām* (*shām* / שָׁם) veut dire ==là==. C'est un petit mot de lieu, et il ne cache pas de profondeur. Il mérite deux minutes pour deux raisons : ce à quoi il ressemble, et ce qu'il fait dans une phrase.
 
-### Il s'écrit comme le mot le plus lourd du corpus
+### Il s'écrit comme un des mots les plus lourds de l'hébreu
 
-Regardez ces deux mots :
+Regarde ces deux mots.
 
-    שָׁם      là           huit cent trente-quatre fois
-    שֵׁם      le shém      huit cent soixante-quatre fois
+- שָׁם, *shām*, « là » : 834 emplois.
+- שֵׁם, **shém**, le nom : 864 emplois.
 
-==Ce sont les mêmes consonnes.== Trois lettres, shin-mem, et seule la voyelle les
-sépare — un *a* d'un côté, un *é* de l'autre. Ôtez les points, comme le faisait
-l'écriture ancienne, et ==les deux mots sont une seule chaîne==, employée près de
-dix-sept cents fois dans le témoin. L'un est un adverbe qui dit « là ». L'autre est **shém** — l'acte d'existence
-fonctionnelle, l'un des mots qui portent toute l'ontologie de l'ONT.
+Ce sont ==les deux mêmes lettres==, shin et mem. Seule la voyelle les sépare, un *a* d'un côté, un *é* de l'autre. Or l'écriture ancienne ne notait pas ces voyelles : les points sont venus des siècles plus tard. Dans un vieux rouleau, « là » et « nom » ont exactement le même visage.
 
-Aucune règle ne les sépare à l'œil. C'est le meilleur exemple du corpus de ce à
-quoi sert le numéro qui ferme cette fiche : ==il ne dit pas ce que le mot
-signifie, il dit quel mot c'est==. Sans lui, un lecteur qui touche le mot dans un
-verset hébreu arriverait ==une fois sur deux sur la mauvaise fiche==, et rien ne
-le lui dirait.
+Et ils se croisent parfois dans un même verset. « *C'est pourquoi on appela son **shém** [[Bavel|Bāvèl]], car là,* shām, *la langue de tout l'**ʾèřèts** fut mêlée par **YHWH*** » (*Genèse* 11:9). ==C'est la phrase qui te dit lequel tu lis.==
 
-### Il rattrape ce que l'hébreu ne peut pas dire autrement
+### Il termine ce que le mot « que » a commencé
 
-Voici la seconde raison, et c'est un fait de langue qu'on ne remarque qu'en le
-cherchant.
+[[ʾAvraham|ʾAvřāhām]] se lève tôt et va « *vers le lieu où il s'était tenu* » (*Genèse* 19:27). L'hébreu dit cela autrement :
 
-Le corpus écrit, en *Bə-řéʾshīth* 19 : [[ʾAvřāhām]] retourne ==vers le lieu où il
-s'était tenu devant la face de **YHWH**==. L'hébreu de cette phrase dit,
-littéralement :
+- *ʾèl ha-māqōm ʾăshèř ʿāmad shām*
+- mot à mot : « vers le lieu ==que== il s'était tenu ==là== »
 
-    ʾèl-ha-māqōm ʾăshèř-ʿāmad shām
-    vers le lieu que il s'était tenu là
+Le « là » n'est pas une lourdeur. Le mot *ʾăshèř*, « que », ne change jamais de forme : il ne sait pas dire « où », ni « dont », ni « auquel ». Il ouvre la phrase, et un second mot vient préciser le lien. Pour un lieu, c'est *shām*. L'hébreu peut s'en passer quand tout est clair, mais il l'emploie souvent.
 
-==Le « là » n'est pas une lourdeur.== Il est nécessaire. Le relatif hébreu
-*ʾăshèř* est ==invariable== : il ne se décline pas, il ne dit ni « où », ni
-« dont », ni « auquel ». Il ouvre seulement une relative, et c'est ensuite ==un
-mot de reprise== qui dit à quelle place le lieu se rattache. Ici, *shām*.
+Le français fait tout avec un seul mot, « où ». ==Ce sont deux machines différentes, pas une langue riche et une pauvre.==
 
-Le français fait tout cela avec un seul mot, « où ». L'hébreu le fait en deux
-temps. ==Ni l'un ni l'autre n'a tort== — ce sont deux machines différentes, et le
-lecteur qui rencontrera *shām* au milieu d'une relative doit savoir que ce n'est
-pas une insistance du texte.
+Le plus beau de ces « là » est au [[Sinai|Sīnay]]. Le peuple reste loin, et Moshèh s'approche de la nuée sombre « *où est l'**ʾĔlohīm*** » : en hébreu, *ʾăshèř shām hā-ʾĔlohīm* (*Exode* 20:21).
 
 ## Et quand on va vers là
 
-Le mot prend un ==he directionnel== et devient *shāmmāh* — ==vers là==. C'est la
-même terminaison qui fait *Mitsřāymāh*, « vers Mitsřayim » : une lettre qui
-n'appartient pas au mot et qui marque un mouvement. Le corpus l'emploie une fois, et la scène est sèche. Les rois vaincus de
-[[Sedom|Sədom]] et d'ʿĂmořāh s'enfuient — *wa-yippəlū shāmmāh*, ==ils y tombèrent==, dans
-les puits de bitume de leur propre vallée.
+On ajoute une terminaison et le mot devient *shāmmāh*, ==vers là==. C'est la même qui fait *Mitsřaymāh*, « vers [[Mitsrayim|Mitsřayim]] ». Elle marque un mouvement.
 
-## Ce sur quoi cette fiche repose
-
-*Bə-řéʾshīth* 14 pour *shāmmāh*, *Bə-řéʾshīth* 19 pour *ʿāmad shām*, et le témoin
-hébreu pour le reste.
+Dans la vallée de [[Siddim|Siddīm]], pleine de puits de bitume, les rois de [[Sedom|Sədom]] et de [[ʿAmorah|ʿĂmořāh]] s'enfuient, « *et ils y tombèrent* » (*wa-yippəlū shāmmāh*, *Genèse* 14:10). Le mouvement peut aussi s'user : *Genèse* 49:31 emploie *shāmmāh* pour dire simplement « là », à propos d'une tombe.
 
 ## Voir aussi
 
-**shém**, dont il porte les consonnes sans porter le sens. **māqōm**, le lieu que
-la relative désigne. *ʿad*, autre petit mot qu'un homonyme guette.
+**shém**, qui a les mêmes lettres. **māqōm**, le lieu.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les deux mots y ont été comptés un par un.
+- [Wilhelm Gesenius et Emil Kautzsch, *Gesenius' Hebrew Grammar*, chapitre 138](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/138), paragraphe c : le mot *ʾăshèř* complété par *shām*, *shāmmāh* ou *mi-shām*, et les cas où ce second mot manque.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שָׁם : « là, vers là ».
 
 ## Formes
 

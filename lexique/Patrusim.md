@@ -12,19 +12,27 @@
 
 ## Le shém
 
-(*Pathřusīm* / פַּתְרֻסִים) — ==Pathřōs==, la Haute [[Mitsřayim]] : le pays du midi, en amont du fleuve. Avec [[Naftuḥīm]], il forme l'autre moitié du duel que porte le **shém** de son père.
+(*Pathřusīm* / פַּתְרֻסִים) nomme ==les gens de Pathřōs==. Le nom est égyptien : il veut dire ==« le pays du midi »==. C'est la Haute [[Mitsřayim]], en amont du fleuve.
 
-## Ce que le corpus en fait
+Les voisins l'appelaient de même. Le roi d'Assyrie Asarhaddon, qui conquit l'Égypte au septième siècle avant notre ère, se dit « *roi des rois de* Muṣur, *de* Paturisi *et de* Kūsi » : la Basse-Égypte, la Haute-Égypte et [[Koush|Kūsh]].
 
-Il revient dans un texte qui change tout à son statut.
+## D'où l'on revient
 
-*Ésaïe* 11:11 place ==Pathřōs== parmi ==les lieux depuis lesquels **YHWH** rassemblera les restes de son peuple==. Une région d'Égypte, rangée dans la lignée de [[Ḥām]], devient ==un point d'où l'on revient==. C'est un motif que la table des nations rend possible et qu'il faut savoir lire : ==les peuples nommés ici ne sont pas rangés pour être écartés==. Ils sont rangés, et le corpus les reprend ensuite — les uns comme instruments, les autres comme lieux de dispersion, quelques-uns comme sources de présents.
+La table des nations range Pathřusīm parmi les fils de [[Mitsřayim]] (Genèse 10:14). Puis les prophètes reprennent le nom.
+
+Ézéchiel appelle Pathřōs ==le pays d'origine== des Mitsřīm (Ézéchiel 29:14). Jérémie, lui, y trouve les siens. Après la ruine de Yəřūshālim, des Judéens sont allés vivre là, et il leur parle en « *pays de* Pathřōs » (Jérémie 44:1 et 44:15).
+
+Ésaïe voit plus loin. Un jour, **YHWH** étendra la main une seconde fois pour racheter le reste de son peuple, « *d'*[[ʾAssur|ʾAshshūř]] *et de* Mitsřayim, *de* Pathřōs *et de* Kūsh » (Ésaïe 11:11). Ce sont ==les trois mêmes noms, dans le même ordre==, que dans le titre du roi d'Assyrie. Ce que l'empire énumère pour dire ce qu'il possède, le prophète l'énumère pour dire ==d'où l'on reviendra==.
 
 ## Voir aussi
 
-Sa maison : [[Mitsřayim]] son père, [[Ḥām]] son grand-père ; son pendant du septentrion, [[Naftuḥīm]].
+Sa maison : [[Mitsřayim]] son père, [[Ḥām]] son grand-père. [[Naftuḥīm]], son frère, que certains placent en Basse-Égypte.
 
-Où le corpus le reprend : *Yəshaʿyāhū* 11, le rassemblement des restes.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : Pathřōs y paraît cinq fois, toujours chez les prophètes.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée פַּתְרוֹס, pour le mot égyptien, « pays du midi », et l'assyrien *Paturisi*.
+- [Jamie Novotny, « I Did Not Alter the Site Where That Temple Stood »](https://epub.ub.uni-muenchen.de/31832/1/Jamie_Novotny_I_Did_Not_Alter_the_Site_Where_That_Temple_Stood.pdf), page 93, pour le titre d'Asarhaddon. Il est aussi chez [Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient_records_assyria2), 1927, volume II, n° 575.
 
 ## Source
 

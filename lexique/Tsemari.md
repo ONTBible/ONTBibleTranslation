@@ -10,17 +10,25 @@
 
 ## Le shém
 
-(*Tsəmāřī* / הַצְּמָרִי) — peut-être ==Sumur==, la Simyra des textes égyptiens : un des ports phéniciens du septentrion, sur la côte syrienne.
+(*Tsəmāřī* / צְמָרִי) nomme ==les gens d'une ville==. On pense à celle que les Assyriens appellent *Ṣimirra* et que les tablettes d'Amarna, plus anciennes, appellent *Ṣumura* : une ville de la côte, au septentrion du Liban. On la situe à Tell Kazel, en Syrie.
+
+Au quatorzième siècle avant notre ère, elle était le principal siège du pouvoir égyptien dans la région. Les rois voisins se la disputaient.
 
 ## Ce que le corpus en fait
 
-Le corpus ne le reprend pas. Comme [[ʿAřqī]] et [[Sīnī]], il fait partie de ==l'énumération du littoral==. Ces trois noms, mis bout à bout, donnent la côte phénicienne telle que le monde antique la connaissait — ==une suite de ports, chacun nommé==.
+Il ne paraît que dans la liste des fils de [[Kenaʿan|Kənaʿan]] (Genèse 10:18), que les *Chroniques* recopient (1 Chroniques 1:16). Rien d'autre n'est dit de lui.
 
-C'est un point qui vaut d'être relevé sur la méthode du chapitre : il ne résume pas. Là où il aurait pu dire *les Phéniciens*, ==il nomme chaque ville==.
+Regarde pourtant où la liste le met : entre [[ʾAřwādī]], les gens d'une ville bâtie en mer, et [[Ḥamati|Ḥămāthī]], ceux d'une ville de l'intérieur. ==Le chapitre ne dit pas « les gens du septentrion ». Il nomme chaque ville.==
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père ; ses frères [[Tsīdon]], [[Ḥet|Ḥéth]], [[Yevousi|Yəvūsī]], [[ʾĔmořī]], [[Giřgāshī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Tsemari|Tsəmāřī]], [[Ḥamati|Ḥămāthī]].
+Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père ; ses frères [[Tsīdon]], [[Ḥet|Ḥéth]], [[Yevousi|Yəvūsī]], [[ʾĔmořī]], [[Giřgāshī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Ḥamati|Ḥămāthī]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît deux fois, toujours avec l'article.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צְמָרִי : les habitants de la ville que l'assyrien nomme *Ṣimirra*.
+- [Luigi Turri, *The Rediscovery of Amioun, Ancient Ammiya*, *Rivista di Studi Fenici*](https://open.rstfen.cnr.it/index.php/rsf/article/view/97) 49, 2021, pages 33 à 52. Il identifie Ṣumura à Tell Kazel et décrit son rôle au temps des lettres d'Amarna.
 
 ## Source
 

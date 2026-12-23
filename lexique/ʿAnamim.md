@@ -9,17 +9,26 @@
 
 ## Le shém
 
-(*ʿĂnāmīm* / עֲנָמִים) — localisation incertaine. Peut-être une région du ==Delta du Nil==, peut-être la côte cyrénéenne.
+(*ʿĂnāmīm* / עֲנָמִים) est un peuple que la table range parmi les fils de [[Mitsrayim|Mitsřayim]]. Il vivait donc en Égypte, ou tout près. ==C'est tout ce que l'on sait.==
 
-## Ce que le corpus en fait
+On a proposé une grande oasis du désert, ou la côte de Libye. Aucune preuve ne soutient l'une ou l'autre. Même la forme du nom est incertaine.
 
-Le **shém** est ==peu attesté hors de cette liste==, et l'ONT ne lui fabriquera pas d'histoire. Ce qu'il fait ici est de ==maintenir l'exhaustivité de la cartographie== des peuples issus de [[Mitsřayim]]. La table ne garde pas seulement ce qui servira plus tard : elle nomme tout ce qu'elle connaît.
+## Un oubli très ancien
 
-Dans un corpus où nommer c'est faire entrer dans l'ordre, ==être nommé une fois suffit à exister==.
+Ne crois pas que c'est notre faute. Au premier siècle, Flavius Josèphe cherchait déjà à reconnaître tous les peuples de cette liste. Arrivé à ceux-ci, il renonce : « *nous ne savons rien d'eux que leurs noms* ».
+
+Il accuse une guerre d'avoir détruit leurs villes. ==Deux mille ans nous séparent de lui, et il en savait aussi peu que nous.==
 
 ## Voir aussi
 
-Sa maison : [[Mitsřayim]] son père, [[Ḥām]] son grand-père ; ses frères [[Loudim|Lūdīm]], [[Lehavim|Ləhāvīm]], [[Naftuḥīm]], [[Patrusim|Pathřusīm]], [[Kasluḥīm]].
+Sa maison : [[Mitsrayim|Mitsřayim]] son père, [[Ḥam|Ḥām]] son grand-père ; ses frères [[Loudim|Lūdīm]], [[Lehavim|Ləhāvīm]], [[Naftuḥim|Naftuḥīm]], [[Patrusim|Pathřusīm]], [[Kasluḥim|Kasluḥīm]] et [[Kaftorim|Kaftořīm]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois : *Genèse* 10:13 et *1 Chroniques* 1:11.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֲנָמִים : forme douteuse, lieu inconnu.
+- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : l'aveu d'ignorance, et la guerre d'Éthiopie.
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Anamim), éditions Zondervan, à l'article « Anamim » : les deux lieux proposés.
 
 ## Source
 

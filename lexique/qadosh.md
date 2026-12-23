@@ -7,19 +7,45 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *sh* : le « ch » de « chat ».
 
-## Ce que le mot dit
+## Une chambre sur le toit
 
-La forme adjectivale de ce que le **qodèsh** nomme : ce qui ==a été mis à part pour un office==. Un ustensile, un jour, un lieu, un homme — le mot dit toujours la même chose, et jamais une qualité intrinsèque.
+Une femme de Shūném a remarqué un homme qui passe souvent devant chez elle. C'est ʾĔlīshāʿ, et elle dit à son mari : « *Je sais que c'est un homme d'**ʾĔlohīm**,* qādōsh » (*2 Rois* 4:9).
 
-Il faut y insister parce que le mot français rend l'inverse. « Saint » désigne chez nous quelqu'un de moralement supérieur : on est saint par ce qu'on est devenu, par vertu accumulée, et l'Église en dresse des listes. Rien de tel ici. Est ==qādōsh== (*qādōsh* / קָדוֹשׁ) ce qui a été ==retiré de l'usage ordinaire== — ni meilleur, ni plus pur : ==assigné ailleurs==.
+Que fait-elle de cette découverte ? Elle ne lui fait pas de compliments. Elle fait bâtir une petite chambre sur le toit, avec un lit, une table, un siège et une lampe (4:10). ==Pour un homme qui n'est pas comme les autres, il faut un lieu à part.==
 
-Ce qui explique que le corpus applique le mot à des choses qui n'ont pas de vertu du tout. Des pinces, des bassines, de l'huile, un morceau de terrain, un jour de la semaine. Une pince ==qādōsh== n'est pas une pince exemplaire : c'est une pince qui ne sert plus à autre chose.
+Voilà ce que dit le mot *qādōsh* (קָדוֹשׁ) : ==mis à part, réservé==. C'est l'explication la plus courante, et les textes la montrent bien. L'origine lointaine de la racine, elle, n'est pas certaine.
 
-Et cela éclaire l'exigence adressée à un peuple : « *soyez ==qādōsh==, car je suis ==qādōsh==* ». On la lit comme un appel à la perfection morale, ce qui la rend écrasante et un peu vaine. Elle dit autre chose, de plus concret : ==tenez-vous à part, comme moi je le suis== — ne soyez pas disponibles à tout, ne fonctionnez pas comme fonctionnent les nations autour. L'exigence porte sur une ==appartenance et un usage==, pas sur un degré de mérite.
+## Qui est qādōsh ?
 
-Le mot est aussi l'un des rares que le corpus applique à **YHWH** lui-même. Il ne dit pas alors qu'il serait très vertueux — il dit qu'il est ==d'un autre ordre==, non disponible, non manipulable, séparé de tout ce à quoi on voudrait le rabattre.
+Le mot s'emploie pour des gens, des lieux, des jours. Un peuple entier (*Exode* 19:6). Un jour de fête où l'on ne doit pas pleurer (*Néhémie* 8:9). De l'eau, dans un vase d'argile (*Nombres* 5:17).
 
-Le verbe **qādash** est l'opération, le **qodèsh** est l'état, ==qādōsh== est ce qui le qualifie. Trois formes d'un seul geste : mettre à part.
+L'eau n'a pas de vertu. ==Elle est réservée.== Notre mot « saint » fait penser à une personne admirable. Le mot hébreu commence plus simplement : ceci n'est plus pour l'usage ordinaire.
+
+## Qādōsh, trois fois
+
+Mais le mot va plus haut, et c'est là qu'il est le plus fréquent. Dans le temple, Yəshaʿyāhū entend des *səřāfīm* crier l'un à l'autre : « Qādōsh, qādōsh, qādōsh, **YHWH** *des armées* » (*Ésaïe* 6:3).
+
+Lui, personne ne l'a mis à part. ==Il est autre, de lui-même.== Un verset d'*Osée* le dit en peu de mots : « *Je suis Dieu et non un homme, au milieu de toi je suis* qādōsh » (*Osée* 11:9). Le livre d'Ésaïe en a fait un nom, « *le* qādōsh *de Yisřāʾél* », qu'il répète vingt-cinq fois.
+
+Que ressent Yəshaʿyāhū devant lui ? « *Malheur à moi ! Je suis un homme aux lèvres impures* » (*Ésaïe* 6:5).
+
+## « Soyez qədoshīm »
+
+« *Soyez* qədoshīm, *car je suis* qādōsh, *moi, **YHWH** votre* **ʾĔlohīm** » (*Lévitique* 19:2).
+
+On attend des prières. Ce qui suit parle du voisin : laisser au pauvre le bord du champ, payer l'ouvrier avant le matin, ne pas insulter un sourd, avoir des balances justes. ==Être à part se voit dans la manière de traiter les autres.==
+
+Un chapitre plus loin, le texte s'explique lui-même : « *Je vous ai séparés des peuples pour que vous soyez à moi* » (*Lévitique* 20:26). Séparés, et à quelqu'un : ==le mot tient les deux==.
+
+## Voir aussi
+
+**qodèsh**, ce qui est réservé. *qādash*, le verbe : mettre à part. **tāhōř**, l'état qui permet de s'approcher. **Řūaḥ ha-Qodèsh**.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 118 fois, dont 38 dans *Ésaïe*, où « *le* qādōsh *de Yisřāʾél* » revient 25 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קָדוֹשׁ : sacré, saint ; Dieu, comme séparé et élevé ; puis les lieux, les personnes, les jours. À la racine : peut-être, à l'origine, l'idée de séparer.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la racine קדשׁ : le premier sens est « probablement » séparer.
 
 ## Source
 

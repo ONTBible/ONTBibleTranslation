@@ -8,131 +8,68 @@
 
 ## Quelqu'un se parle, et personne n'entend
 
-Voici la scène. Tiens-toi dedans avant de chercher une définition.
+[[ʾAvraham|ʾAvřāhām]] vient d'apprendre qu'il aura un fils. Il tombe la face contre terre, et il rit. Puis il dit quelque chose, et rien ne sort de sa bouche : *wa-yoʾmèř bə-libbō*, « *il dit dans son* **lév** : *à un homme de cent ans, un enfant naîtrait-il ?* » (Genèse 17:17).
 
-[[ʾAvřāhām]] vient d'apprendre qu'il aura un fils à cent ans. Il tombe la face
-contre terre, et il rit. Puis, couché là, il ==dit quelque chose== — mais rien ne
-sort de sa bouche. Le corpus écrit *wa-yoʾmèř bə-libbō* (בְּלִבּוֹ) : il formula
-==dans son lév==.
+C'est une phrase entière, avec une objection. Il raisonne. Et l'hébreu dit où : dans son **lév** (לֵב).
 
-Pèse cette phrase. Il n'a pas ==ressenti== quelque chose. Il a ==prononcé un
-énoncé== que personne n'a entendu, et cet énoncé a un sujet, un verbe, une
-objection : « *Un homme de cent ans engendrerait-il ?* » C'est un raisonnement. Il
-se tient quelque part, et l'hébreu dit où.
+La même tournure revient pour **YHWH**, au sortir du **mabbūl** : il dit « *à son* **lév** » qu'il ne frappera plus tout vivant (Genèse 8:21). Une décision vient de se prendre.
 
-Neuf unités plus tôt, la même formule, mais le sujet est **YHWH** : au sortir du
-**mabbūl**, il dit *libbō* (לִבּוֹ) qu'il ne frappera plus le vivant. Là
-non plus personne n'écoute. Là non plus il ne s'agit pas d'une émotion qui monte
-— il s'agit ==d'une décision qui s'arrête==.
+## Le cœur qui pense
 
-Le ==lév== est cet endroit-là : la salle où l'on délibère, et où la délibération
-s'achève par une phrase.
+Nous traduisons par « cœur », et nous entendons surtout les sentiments. Le **lév** en a, bien sûr. Il se réjouit (Proverbes 15:30), il tremble (Deutéronome 28:65), et celui de **YHWH** lui-même est affligé (Genèse 6:6).
 
-## Où va le sentiment, puisqu'il ne va pas là
+Mais il fait aussi ce que nous confions à la tête :
 
-Tu vas demander : alors, quand un homme de ce monde-là est bouleversé, qu'est-ce
-qui bouge en lui ?
+- il ==comprend== : « **YHWH** *ne vous a pas donné un* **lév** *pour connaître* » (Deutéronome 29:3 (29:4)) ;
+- il ==projette== : « *le* **lév** *de l'homme calcule sa route* » (Proverbes 16:9) ;
+- il ==décide== : [[Mosheh|Moshèh]] affirme que ses actes ne viennent « *pas de mon* **lév** », pas de sa propre idée (Nombres 16:28).
 
-Regarde Yōséf. Ses frères sont devant lui, et il ne les a pas revus depuis des
-années. Le corpus ne dit pas que son ==lév== se serre. Il dit que ses *řaḥămāw*
-(רַחֲמָיו) ==se sont échauffés== — et *řaḥămīm*, ce sont ==les entrailles==,
-le même mot que la matrice. Puis il quitte la salle, cherche une chambre, et
-pleure dedans.
+Quand le jeune roi Shəlomoh peut tout demander, il demande un **lév** *shoméaʿ*, « *un* **lév** *qui écoute* », pour juger et pour discerner (1 Rois 3:9). Nous aurions dit : de l'intelligence.
 
-Le sentiment est ==en bas==, dans le ventre. Il chauffe, il monte, il déborde en
-larmes. C'est là qu'on est pris.
+Et la pitié ? Elle a souvent un autre siège. Quand Yōséf revoit son frère, ce sont ses *řaḥămīm* qui s'échauffent, et il court pleurer dans une chambre (Genèse 43:30). *Řaḥămīm*, la compassion, est un mot de la famille de *řèḥèm*, le ventre de la mère.
 
-Le ==lév== n'est pas là. Il est ==au-dessus==, et il travaille : il pèse, il
-compare, il tranche. Notre mot « cœur » a fini par tenir les deux offices à la
-fois, et c'est exactement pour cela qu'il ne peut plus rendre celui-ci. Ce n'est pas que le ==lév== ignore la joie — le corpus dit d'un homme qu'il en
-verra un autre et ==se réjouira dans son lév==. Mais ce que le ==lév== fait de la
-joie, c'est encore ==la peser==.
+## Pařʿoh, ou le lév qui ne bouge plus
 
-## Le lév de Pharaon ne devient pas cruel — il devient lourd
+On lit partout que « le cœur de Pharaon s'endurcit », et l'on comprend : il devient cruel. Regarde les verbes. Le récit de l'Exode en emploie trois, des chapitres 4 à 14.
 
-C'est ici que le mot se joue, et l'écart avec le français y est le plus grand.
+| le verbe | ce qu'il fait au lév | combien de fois |
+|---|---|---|
+| *ḥāzaq* | il le raidit, le rend ferme | douze |
+| *kāvéd* | il l'alourdit, le rend pesant | six |
+| *qāshāh* | il le durcit | une |
 
-Un lecteur français lit « son cœur s'endurcit » et comprend : il devient méchant,
-il cesse d'avoir pitié. ==Ce n'est pas ce qui est écrit.== Le récit de *Shəmōth* 4 à 14 emploie ==trois verbes== sur ce ==lév==, et aucun des
-trois ne parle de cruauté :
+Aucun ne dit la cruauté. Un **lév** sert à peser ce qui arrive et à changer d'avis s'il le faut. Celui de [[Parʿoh|Pařʿoh]] est raide et lourd : les plaies se suivent, et rien ne le déplace. « *Il ne posa pas son* **lév** *même à cela* » (Exode 7:23), il n'y fit pas attention.
 
-| le verbe | ce qu'il fait au lév |
-|---|---|
-| *yèḥĕzaq* (וַיֶּחֱזַק) | ==le raidit== — il devient ferme, il ne plie plus |
-| *ʾaqshèh* (אַקְשֶׁה) | ==le durcit== — dur comme une chose dure |
-| *kāvéd* (כָּבֵד) | ==l'alourdit== |
+Qui l'alourdit ainsi ? Le texte donne plusieurs réponses. Tantôt c'est Pařʿoh lui-même (Exode 8:11 (8:15)), tantôt c'est **YHWH** (Exode 9:12), tantôt le **lév** se raidit sans qu'on dise par qui (Exode 7:13). Le récit garde les trois.
 
-Arrête-toi sur le troisième, parce qu'il décide de tout. *Kāvéd*, c'est ==la
-racine de la **kāvōd**== : être lourd, peser. Dans ce monde, le poids est ce qui
-donne à une chose sa réalité.
+Le troisième mot du tableau est de la famille de la **kāvōd**, le poids qui donne à quelqu'un son importance. L'ONT en tire un rapprochement : le même poids, qui honore ailleurs, ici immobilise.
 
-Et voilà le retournement. Le ==lév== de Pharaon gagne du poids ==au mauvais
-endroit==. Un ==lév== est fait pour bouger : recevoir un fait nouveau, le peser,
-changer d'avis s'il le faut. ==Un lév lourd ne bouge plus.==
+## Lév ou lévāv
 
-Ce que le récit raconte n'est donc pas un homme qui devient méchant. C'est un
-homme qui ==cesse de pouvoir changer d'avis==. Le fait nouveau arrive dix fois —
-le sang, les grenouilles, la grêle, les premiers-nés —, et dix fois il ne passe
-pas la porte. À la fin, Pharaon lance ses chars derrière une mer qui s'est
-ouverte devant lui : ==il a toute l'information, et plus aucun moyen de s'en
-servir==.
+Le mot a deux formes, une courte, **lév**, et une longue, **lévāv** (לֵבָב). Elles alternent sans changer de sens, parfois dans la même page :
 
-Notre récit parle de dureté de sentiment. Celui-ci parle ==d'irrévocabilité==. Ce
-ne sont pas deux nuances du même : ce sont deux histoires.
+- Exode 14:4, « *je raidirai le* **lév** *de Pařʿoh* » ;
+- Exode 14:5, « *le* **lévāv** *de Pařʿoh se retourna* » ;
+- Exode 14:8, « **YHWH** *raidit le* **lév** *de Pařʿoh* ».
 
-## Deux mots, et l'hébreu ne choisit pas
+C'est la forme longue que l'on récite dans le *Shəmaʿ* : aimer **YHWH** « *de tout ton* **lévāv** » (Deutéronome 6:5). Et c'est elle quand **YHWH** écarte un grand gaillard que Shəmūʾél prenait pour le futur roi : « *l'homme regarde aux yeux, et* **YHWH** *regarde au* **lévāv** » (1 Samuel 16:7).
 
-Le corpus écrit tantôt `lev` (לֵב), tantôt `levav` (לֵבָב). Ce ne sont pas
-deux mots : c'est ==un mot à deux tailles==, et la langue prend l'une ou l'autre
-sans qu'aucun sens change. On peut le voir se faire, à quatre versets d'écart, dans le même récit et sur
-==le même homme== :
+## Deux faux amis
 
-    Shəmōth 14:4   je raidirai le lév de Pharaon
-    Shəmōth 14:5   et le lévāv de Pharaon fut retourné
-    Shəmōth 14:8   YHWH raidit le lév de Pharaon
+- *lə-vaddō*, לְבַדּוֹ, « lui seul », vient de *bad*, la part séparée ; le *lə-* du début est la préposition « à ».
+- *ləvénāh*, לְבֵנָה, « la brique », celle des bâtisseurs de [[Bavel|Bāvèl]] (Genèse 11:3), appartient à une autre racine.
 
-Le témoin porte deux entrées différentes pour ces trois lignes. ==La langue, elle,
-n'a rien distingué.==
-
-C'est la forme longue que retient le *Shəmaʿ* — « *de tout ton **lévāv**
-(לְבָבְךָ), de tout ton **nèfèsh**, de toute ta force* ». Et c'est elle encore
-quand **YHWH** dit à Shəmūʾél que l'homme regarde aux yeux ==et que lui regarde au
-**lévāv**== (לַלֵּבָב). Lis bien l'opposition : elle ne met pas l'apparence en face
-du sentiment. Elle met ==ce qui se voit== en face de ==l'endroit où l'on
-décide==.
-
-## Deux mots qui se ressemblent chez nous, et pas chez eux
-
-Ceci n'est pas une curiosité de philologue. C'est un piège que ==notre alphabet
-fabrique==, et dont l'hébreu est innocent.
-
-    lə-vaddō    לְבַדּוֹ    « lui seul »   de *bad*
-    ləvénāh   לְבֵנִים   « brique »     de *lāvan*
-
-Ni l'un ni l'autre ne vient du ==lév==. Leur *lamed* initial n'est pas la
-première lettre du mot : c'est ==la préposition « à, pour »== collée devant autre
-chose. Et le hasard veut que le second soit sous nos yeux depuis *Bə-řéʾshīth* 11 : les
-bâtisseurs de [[Bāvèl]] se disent ==faisons des ləvénīm==. Il n'y a pas un seul
-==lév== dans toute la tour — vérifié au témoin —, malgré ce que la page laisse
-croire à l'œil français.
-
-==La ressemblance est dans notre translittération, pas dans la racine.==
+La ressemblance n'est que pour l'œil.
 
 ## Voir aussi
 
-**kāvōd**, pour le poids qui rend réel — et qui, mal placé, immobilise. **bīnāh**,
-qui sépare entre : c'est l'opération même que le ==lév== accomplit. **daʿath**,
-pour le connaître qui engage. **Nèfèsh** et **bāsāř**, les deux autres façons de
-dire l'être entier — le ==lév== n'est pas un quatrième morceau de l'homme, c'est
-==l'homme en tant qu'il délibère==.
+**bīnāh**, le discernement que ce mot abrite. **daʿath**, connaître du dedans. **nèfèsh** et **bāsāř**, deux autres façons de dire quelqu'un tout entier. **kāvōd**, le poids.
 
-## Ce sur quoi cette fiche repose
+## D'où nous le savons
 
-Six occurrences dans le corpus écrit — *Genèse* 6:5, 6:6, 8:21 (deux fois), 17:17
-et 18:5 —, toutes sous la forme courte. ==Le locus n'est pas encore écrit== : il est en *Shəmōth* 4-14 et à *Dəvāřīm* 6:5, et cette fiche devra être reprise
-quand ils le seront. Le témoin a fourni le reste — *Genèse* 43:30 pour les
-*řaḥămīm*, *Shəmōth* 14:4-8 pour l'alternance des deux formes, *1 Samuel* 16:7
-pour le regard qui va au ==**lévāv**==.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. La forme courte y paraît 594 fois et la longue 252. Les trois verbes ont été comptés dans Exode 4 à 14, chaque fois qu'ils portent sur le **lév** ; le compte du premier comprend celui des soldats (Exode 14:17), et celui du deuxième l'adjectif « lourd » (Exode 7:14).
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées לֵב et לֵבָב : « l'homme intérieur, la pensée, la volonté, le cœur », avec le savoir, la décision, la conscience, les émotions et le courage ; à l'entrée רחם, la compassion et le ventre maternel.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée לֵב : le même mot en ougaritique, en akkadien (*libbu*) et en arabe (*lubb*).
 
 ## Formes
 

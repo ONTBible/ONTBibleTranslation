@@ -11,18 +11,37 @@
 
 ## Le shém
 
-(*Shəkhèm* / שְׁכֶם) — ==l'épaule==, et par extension ==la nuque== : la partie du corps qui porte la charge. Le lieu est un col entre deux montagnes, ce qui explique le nom — ==le passage sur l'épaule de la terre==.
+(*Shəkhèm* / שְׁכֶם) — ==l'épaule==. L'endroit du corps où l'on pose ce qui est lourd. Quand Shém et [[Yafet|Yèfèth]] portent le manteau de leur père, ils le mettent « *sur l'épaule de tous les deux* », et c'est ce mot-là (*Genèse* 9:23).
 
-## Ce que le corpus en fait
+La ville est ==dans un passage entre deux montagnes==, le Gəřizīm et le ʿÉvāl. De loin, on peut y voir une épaule. C'est sans doute de là que vient le nom.
 
-C'est ==le premier lieu de [[Kenaʿan|Kənaʿan]] où [[ʾAvřāhām]] s'arrête==, et le premier où **YHWH** lui apparaît dans le pays. La scène est sobre et lourde. Il arrive jusqu'au chêne de **Mōřèh**, et le texte précise : ==le Kənaʿănī était alors dans le pays==. C'est là que **YHWH** se laisse voir et dit : « *à ta semence je donnerai cette terre* ».
+## La première halte
 
-La promesse est donc prononcée ==sur une terre occupée==, et le corpus le note dans la même phrase. Il ne cache pas la difficulté ; il l'inscrit.
+[[ʾAvřāhām]] a tout quitté pour un pays qu'on ne lui a pas nommé. Il le traverse, et ==c'est ici la première halte que le texte nomme==, « *jusqu'au chêne de Mōřèh* » (*Genèse* 12:6).
 
-[[ʾAvřāhām]] y bâtit un **mizbéaḥ** ==à **YHWH** qui s'était laissé voir==.
+Et la phrase d'après serre le cœur : « *le Kənaʿănī était alors dans le pays* ». La terre est occupée.
+
+C'est là, pourtant, que **YHWH** se laisse voir de lui et dit : « *à ta semence je donnerai cette terre* » (12:7). [[ʾAvřāhām]] ne discute pas. ==Il bâtit un autel, le premier de sa route.==
+
+## Le lieu où l'on revient
+
+Toute l'histoire du peuple repasse par cette épaule.
+
+- [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] y achète le champ où il a planté sa tente (*Genèse* 33:19). Plus tard, il enterre sous un arbre ==les dieux étrangers== de sa maison (35:4).
+- Yəhōshuaʿ, devenu vieux, y rassemble toutes les tribus (*Josué* 24:1).
+- On y dépose les os de Yōséf, rapportés de [[Mitsřayim]] (24:32).
+- Et c'est là que le royaume de Dāwid se coupera en deux (*1 Rois* 12:1-19).
+
+Le vieux [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] avait joué avec le nom. À Yōséf, il donne « *une épaule de plus qu'à tes frères* » (*Genèse* 48:22) : une part, et une ville. ==L'hébreu dit les deux d'un seul mot.==
+
+La ville s'appelle aujourd'hui Naplouse, du grec *Neapolis*, « ville neuve ».
 
 ## Voir aussi
 
-Ce qui s'y trouve : le chêne de **Mōřèh**.
+Qui s'y arrête : [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. La halte d'après : [[Bet-ʾEl|Béth-ʾÉl]]. Le pays : [[Kenaʿan|Kənaʿan]].
 
-Ce qui s'y passe : la première apparition de **YHWH** dans le pays, et le premier **mizbéaḥ** d'[[ʾAvřāhām]].
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le nom de la ville y paraît soixante-trois fois, avec celui de quelques hommes.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux deux entrées שְׁכֶם, pour l'épaule, pour l'épaule de la montagne, et pour Naplouse.
+- [*International Standard Bible Encyclopedia*, article « Shechem »](https://www.internationalstandardbible.com/S/shechem.html), 1915, pour le passage entre les deux montagnes.

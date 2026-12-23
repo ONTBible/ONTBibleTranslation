@@ -10,21 +10,30 @@
 
 ## Le shém
 
-(*Ḥōvāh* / חוֹבָה) — localisation incertaine, au septentrion de [[Dammeseq|Dammāsèq]].
+(*Ḥōvāh* / חוֹבָה). On ne sait ni ce que le nom veut dire, ni où était le lieu.
 
-## Ce que le corpus en fait
+Le texte donne un seul indice : Ḥōvāh est « *à gauche de [[Dammeseq|Dammāsèq]]* » (*Genèse* 14:15). À gauche ? Pour s'orienter, l'hébreu se met ==face au levant==. La gauche, c'est donc le septentrion.
 
-Il marque ==le terme d'une poursuite==.
+On a proposé plusieurs endroits. Au quatrième siècle, Eusèbe connaît un village de ce nom près de Damas. Un rouleau de Qumrân remplace le nom par *Helbon*, une ville de la même région. D'autres pensent au pays d'*Ube*, nommé dans des tablettes égyptiennes. ==Aucune de ces réponses n'est sûre.==
 
-[[ʾAvřāhām]] apprend que [[Lōt]] a été emmené. Il arme trois cent dix-huit hommes nés dans sa maison, poursuit les rois jusqu'à [[Dān]], les frappe de nuit, ==et les poursuit jusqu'à Ḥōvāh==. Le corpus donne ce nom pour dire ==l'extrémité== : le point le plus lointain qu'un homme du pays atteint dans ce récit. Il ne le reprend jamais.
+## Jusqu'où il est allé
 
-Et ce qu'[[ʾAvřāhām]] fait ensuite compte davantage que la victoire : il refuse ==tout ce que le roi de [[Sedom|Sədom]] lui offre==, jusqu'à un fil et une courroie de sandale, ==pour que nul ne puisse dire l'avoir enrichi==.
+[[ʾAvřām]] apprend que [[Lōt]] est prisonnier. Il part avec trois cent dix-huit hommes. À [[Dān]], il partage sa troupe et frappe de nuit. Les rois s'enfuient, « *et il les poursuivit jusqu'à Ḥōvāh* ».
+
+Regarde la distance. Il habitait près de [[Ḥèvřōn]], dans le midi du pays. Le voilà ==au-delà de [[Dammeseq|Dammāsèq]]==. Le lieu n'est nommé que là, et il suffit à dire jusqu'où un homme est allé chercher le fils de son frère.
 
 ## Voir aussi
 
-Ce qu'il termine : la poursuite d'[[ʾAvřāhām]] pour délivrer [[Lōt]].
+La poursuite : [[Dān]], puis Ḥōvāh. Celui qu'on délivre : [[Lōt]].
 
-Où il se trouve : au septentrion de [[Dammeseq|Dammāsèq]].
+La grande ville voisine : [[Dammeseq|Dammāsèq]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît une seule fois.
+- [Eusèbe de Césarée et Jérôme, *Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm), quatrième siècle, traduction anglaise, au nom *Choba* : un village près de Damas.
+- [*L'Apocryphe de la Genèse*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), un rouleau araméen de Qumrân, traduction anglaise de John C. Reeves, colonne 22 : *Helbon*, au nord de Damas.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 267 : le village de Hoba, et le pays d'*Ube* des tablettes d'Amarna.
 
 ## Source
 

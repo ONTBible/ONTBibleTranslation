@@ -1,10 +1,10 @@
 # 3.1 Verbes fondamentaux
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 3.1 Verbes fondamentaux », partie 1. Empreinte de la section : `5bb225448e6ee2cd`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 3.1 Verbes fondamentaux », partie 1. Empreinte de la section : `fc0c2d4c06611768`. Régénérer : `python3 knowledge/decouper.py`.*
 
 | Terme hébreu | Translittération | Traduction ONT | Ce qu'il signifie |
 |---|---|---|---|
-| בָּרָא | *baraʾ* | orchestrer | Inaugurer dans l'existence fonctionnelle. Sujet exclusif : Elohim. Jamais de matière première mentionnée. |
+| בָּרָא | *baraʾ* | orchestrer | Inaugurer dans l'existence fonctionnelle. À cette forme (le qal), le sujet est toujours Elohim, et aucune matière première n'est mentionnée. « Inaugurer dans la fonction » est la lecture de John Walton, que l'ONT suit et que d'autres contestent. |
 | עָשָׂה | *ʿasah* | mettre en place / accomplir | Réaliser concrètement. Dimension structurelle de la parole divine. |
 | יָצַר | *yatsar* | façonner | Verbe du potier. Acte matériel et artisanal. Toujours suivi d'une matière première. |
 | אָמַר | *ʾamar/wa-yoʾmer* | formuler | Parole performative — qui en s'énonçant accomplit ce qu'elle énonce. |

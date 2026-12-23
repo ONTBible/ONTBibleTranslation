@@ -8,122 +8,77 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *tt* : on reste un instant sur la lettre.
 
-## Le pronom est toujours de trop — et c'est pour cela qu'il compte
+## « Toi, tu es cet homme »
 
-Voici ce qu'il faut savoir avant d'ouvrir un verset.
+Un roi écoute une histoire. Un riche a pris la seule brebis d'un pauvre. Le roi s'enflamme : cet homme mérite la mort !
 
-En hébreu, ==le verbe porte déjà la personne==. *Tishmoř* veut dire « tu
-garderas » — le `t` initial le dit, et il n'y a rien à ajouter. Donc, chaque fois que *ʾattāh* paraît devant un verbe conjugué, ==il est
-grammaticalement inutile==. Il n'apporte aucune information que la forme verbale
-ne portait pas.
+Nāthān répond : *ʾattāh hā-ʾīsh*.
 
-Un mot inutile qui paraît seize fois dans le corpus écrit ==fait quelque
-chose==. Il reste à voir quoi.
+> « *Toi, tu es cet homme.* »
 
-### Il isole
+C'est *2 Samuel* 12:7. En hébreu, deux mots suffisent. Le premier est *ʾattāh* (*ʾattāh* / אַתָּה), ==« toi », quand on parle à un homme==. Et tout bascule.
 
-Premier office. Le pronom ==détache quelqu'un== de ce qui l'entoure et lui met
-la chose sur les épaules.
+## Un petit mot dont on pourrait se passer
 
-*Bə-řéʾshīth* 17. **ʾĔlohīm** vient de parler longuement de la **Bəřīth** — la
-sienne, qu'il fait tenir debout, à lui de bout en bout. Puis la phrase se
-retourne :
+En hébreu, le verbe dit déjà à qui l'on parle. *Tishmoř* veut dire « tu garderas » : le *t* du début, c'est « tu ». L'espagnol fait de même, avec *hablas*, « tu parles ».
 
-> « *wə-ʾattāh ʾèth bəřīthī tishmoř* » — « *==et toi==, tu garderas ma **Bəřīth**.* »
+Alors, quand *ʾattāh* s'ajoute à un verbe, ==ce n'est pas pour la grammaire. C'est pour regarder quelqu'un.==
 
-Le verbe seul aurait suffi. Le pronom fait basculer le poids : après quatre
-versets où **ʾĔlohīm** est le sujet de tout, ==l'homme est nommé==.
+*Genèse* 17 le montre bien. **ʾĔlohīm** parle à [[ʾAvřāhām]]. Il commence par lui-même : « *moi, voici ma **bəřīth** avec toi* » (17:4). Il dit ce qu'il fera. Puis il se tourne : « *et toi, tu garderas ma **bəřīth**, toi et ta semence après toi* » (17:9). Moi. Et toi.
 
-*Bə-řéʾshīth* 6, même geste. Le plan de l'arche (*tévāh*) vient d'être donné en détail
-— dimensions, étages, poix. Et la parole se referme sur :
+## Ouvrir une liste
 
-> « *wə-ʾattāh qaḥ ləkhā mi-kol maʾăkhāl* » — « *==et toi==, prends-toi de toute
-> nourriture.* »
+Parfois, le mot est là pour une raison plus simple. On veut dire à quelqu'un d'entrer avec les siens. Le verbe ne dit que « tu ». Il faut donc redire « toi », pour y accrocher les autres.
 
-L'ouvrage était décrit ; le pronom le remet dans des mains.
+> « *Tu entreras dans l'arche, toi, et tes fils, et ton **ʾishshāh**, et les **nəshé** de tes fils avec toi.* »
 
-### Il accroche une liste au verbe
+C'est *Genèse* 6:18. Il en va de même à l'appel (7:1) et à la sortie (8:16). [[Noaḥ]] est le premier de la file.
 
-Deuxième office, et celui-là est ==une nécessité mécanique== de la langue.
+## Quand il n'y a pas de verbe
 
-Quand il faut dire « *tu entreras, toi et tes fils et ta **ʾishshāh*** », le verbe
-ne peut pas porter la suite : sa terminaison dit « tu », et l'on ne coordonne
-pas des gens à une terminaison. ==Il faut d'abord dire le « tu » à voix
-haute.==
+L'hébreu n'a pas besoin du verbe « être » au présent. Il pose deux mots côte à côte, et la phrase est faite.
 
-> « *ū-vāʾthā ʾèl ha-tévāh, ʾattāh ū-vānèkhā wə-ʾishtəkhā ū-nəshé vānèkhā* »
+- *ʿāfāř ʾattāh*, « tu es poussière », à l'**ʾādām** (*Genèse* 3:19).
+- *ʾāřūř ʾattāh*, « tu es frappé », au *nāḥāsh* (3:14) ; puis à [[Qayin]] (4:11).
+- *bənī ʾattāh*, « tu es mon fils » (*Psaumes* 2:7).
+- *lī ʾāttāh*, « tu es à moi » (*Ésaïe* 43:1).
 
-Le corpus fait cela trois fois, aux trois moments où [[Noaḥ]] est compté avec
-les siens — pour entrer, pour être appelé, pour sortir. ==Le pronom y est la
-tête d'une liste==, rien de plus, et c'est bon à savoir : toutes les occurrences
-ne sont pas emphatiques.
+==Les mots les plus durs et les plus doux tiennent dans le même moule.==
 
-### Il tient lieu de verbe
+## Ce qu'une servante a dit
 
-Troisième office, et c'est le plus étranger pour un francophone.
+[[Hāgāř]] s'est enfuie. Elle est enceinte, seule, près d'une source, sur la route du désert. Quelqu'un l'a trouvée et l'a appelée par son nom.
 
-L'hébreu n'a pas de verbe « être » au présent. Dans une phrase sans verbe,
-==le pronom porte seul toute l'affirmation==.
+Alors elle lui donne un nom, à lui.
 
-    ki ʿāfāř ʾattāh          car poussière, toi
-    ʾāřūř ʾattāh             frappé de dysfonctionnement, toi
-    ki ʿéřom ʾattāh         car nu, toi
+> « *ʾattāh **ʾÉl Řŏʾī*** » : « *tu es l'**ʾÉl** qui me voit* ».
 
-Ces trois phrases sont dans *Bə-řéʾshīth* 3 et *Bə-řéʾshīth* 4. Ce sont ==les trois
-énoncés qui réorganisent l'existence== du *nāḥāsh*, de l'**ʾĀdām** et de [[Qayin]] — et aucun des trois n'a de verbe. Deux mots, posés l'un
-contre l'autre. Voir la fiche de *hūʾ*, qui fait la même chose à la troisième
-personne.
+C'est *Genèse* 16:13. Elle ne parle pas *de* lui. ==Elle lui dit « toi ».==
 
-## Deux mots, et une nomination au désert
+## Quand « il » devient « toi »
 
-Le plus court des emplois est aussi le plus grand.
+Écoute un psaume que beaucoup savent par cœur. Au début, le berger est loin, on parle de lui : *il* me fait coucher dans l'herbe, *il* me mène près des eaux, *il* ramène ma **nèfèsh**. Puis le chemin descend dans la vallée sombre.
 
-[[Hāgāř]] est seule près d'une source, sur le chemin de Shūř. Elle vient de
-parler avec un **malʾakh** **YHWH**. Et elle fait alors une chose que personne
-d'autre ne fait dans le corpus écrit — elle ==nomme== celui qui lui a parlé :
+> « *Je ne crains aucun **řaʿ**, car toi, tu es avec moi.* »
 
-> « *ʾattāh ʾÉl Řŏʾī* » — « *==toi, **ʾÉl Řŏʾī**==* »
+C'est *Psaumes* 23:4, *kī ʾattāh ʿimmādī*. ==Dans le noir, on ne dit plus « il ».==
 
-Deux mots. Pas de verbe, pas de formule, pas de préambule. ==Un pronom tendu
-vers quelqu'un, et un nom posé dessus.==
+## À une femme, à plusieurs
 
-C'est la construction sans verbe décrite ci-dessus, employée pour l'acte le
-plus souverain du corpus — *qāřāʾ*, nommer, « faire entrer dans l'existence
-fonctionnelle ». Et c'est ==une **shifḥāh** de [[Mitsřayim]] en fuite==
-qui l'accomplit.
+À une femme, on dit *ʾatt* (אַתְּ). Ainsi [[ʾAvřām]] à [[Sarai|Sāřay]] : « *tu es une **ʾishshāh** belle à voir* » (*Genèse* 12:11). À plusieurs, on dit *ʾattèm* (אַתֶּם). Le français dit « toi » à tout le monde ; l'hébreu fait la différence.
 
-## Le féminin et le pluriel sont ailleurs
-
-Il faut le dire, parce qu'un lecteur qui cherchera ces formes ici ne les
-trouvera pas.
-
-Le témoin range ==sous des entrées distinctes== le féminin *ʾatt* (אַתְּ) et le
-pluriel *ʾattèm* (אַתֶּם). Le corpus écrit emploie les deux — « *ʾishshāh yəfath
-mařʾèh ʾatt* », « *une **ʾishshāh** belle de vue, toi* », dit [[ʾAvřām]] à [[Sarai|Sāřay]] à
-l'entrée de [[Mitsřayim]], et c'est exactement la même construction sans verbe. Ce sont des ==mots voisins, pas des formes de celui-ci==, et ils mèneront à
-leurs propres fiches.
-
-## Une nuance de graphie
-
-Deux fois sur seize, le corpus écrit אָתָּה au lieu d'אַתָּה — un qamats à la
-place du pathaḥ. C'est une ==forme de pause== : la voyelle s'allonge quand le
-mot tombe sur un accent majeur, en fin de proposition. ==Rien du sens ne
-change==, et la translittération de l'ONT ne les distingue pas.
+On rencontre aussi *ʾāttāh*, avec un *a* long. C'est le même mot, quand la voix s'arrête sur lui.
 
 ## Voir aussi
 
-*hūʾ*, le même office à la troisième personne — et la même question de la
-phrase sans verbe. **bəřīth**, dont *Bə-řéʾshīth* 17 fait porter la garde par ce
-pronom.
+*Hūʾ*, « lui », et ses phrases sans verbe. *nātan*, donner. **bəřīth**. **ʾÉl Řŏʾī**.
 
-## Ce sur quoi cette fiche repose
+## D'où nous le savons
 
-Les seize occurrences du corpus écrit, relevées au témoin : quatorze *ʾattāh* et
-deux formes de pause. Les clauses sans verbe sont dans *Bə-řéʾshīth* 3 et
-*Bə-řéʾshīth* 4 ; les listes dans *Bə-řéʾshīth* 6 et *Bə-řéʾshīth* 7 ; l'isolement dans
-*Bə-řéʾshīth* 6 et *Bə-řéʾshīth* 17 ; la nomination de [[Hāgāř]] dans *Bə-řéʾshīth* 16.
-==Le locus n'est pas écrit== : c'est *Shəmōth* qui fera de ce pronom le mot d'un
-appel, et cette fiche devra alors être reprise.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *ʾattāh* y paraît 740 fois, dont 54 avec le *a* long.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אַתָּה : le mot ajouté à un verbe pour appuyer ; ses deux prononciations.
+- [Gesenius, Kautzsch et Cowley, *Hebrew Grammar*, 1909](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/135._The_Personal_Pronoun) : le pronom séparé sert, en règle générale, à mettre le sujet en relief ; [un autre chapitre](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/141._The_Noun-clause) décrit la phrase sans verbe ; [un troisième](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/32._The_Personal_Pronoun._The_Separate_Pronoun) donne la forme longue, à la pause.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée אַתָּה : le même mot en araméen, en arabe (*ʾanta*), en éthiopien et en akkadien (*atta*).
 
 ## Formes
 

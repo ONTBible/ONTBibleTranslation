@@ -9,21 +9,37 @@
 
 ## Le shém
 
-(*ʾĔmořī* / הָאֱמֹרִי) — ==les ʾĔmořī==, peuple majeur présent à la fois en [[Kenaʿan|Kənaʿan]] et en [[Shinʿāř]]. L'un des plus étendus de la région.
+(*ʾĔmořī* / הָאֱמֹרִי) est ==un nom venu de l'orient==. En Babylonie, *Amurru* voulait dire « l'occident », le pays où le soleil se couche. On appelait ainsi les peuples de Syrie. Le mot existait déjà plus de deux mille ans avant notre ère.
 
-## Ce que le corpus en fait
+Dans le texte hébreu, il a changé d'emploi. « Le ʾĔmořī » y désigne tantôt un peuple parmi ceux de [[Kenaʿan|Kənaʿan]], tantôt tous les habitants du pays à la fois. On les trouve dans les montagnes, et aussi de l'autre côté du Yařdén, où règnent Sīḥon et ʿŌg.
 
-Ils traversent tout le corpus, d'[[ʾAvřāhām]] à Yəhōshuaʿ, et le texte les tient dans deux positions successives.
+*Amos* 2:9 s'en souvient comme de géants : hauts comme des cèdres, forts comme des chênes.
 
-En *Genèse* 14:13, ils sont ==les alliés d'[[ʾAvřāhām]]== : ce sont eux qui marchent avec lui pour délivrer Lōt. Et en *Genèse* 15:16, ils sont l'objet d'une des phrases les plus lourdes du corpus : « *==kī loʾ shālém ʿāwon hā-ʾĕmořī==* » — « *la torsion des ʾĔmořī n'est pas encore complète* ».
+## D'abord des amis
 
-Il faut mesurer ce que ça pose. L'*ʿāwon* ==a une mesure==, et elle n'est pas atteinte. La descendance d'[[ʾAvřāhām]] devra donc attendre quatre générations, ==non parce qu'elle n'est pas prête, mais parce qu'eux ne le sont pas==. Le corpus refuse ainsi de faire de la dépossession un droit du sang. ==Elle est suspendue à un compte==, et le compte concerne ceux qui habitent le pays.
+[[ʾAvraham|ʾAvřāhām]] vit sous les chênes de [[Mamreʾ|Mamřéʾ]], un ʾĔmořī. Lui et ses deux frères sont « *maîtres d'une **bəřīth** avec ʾAvřām* » (*Genèse* 14:13). Quand [[Lot|Lōt]] est capturé, ils partent avec lui. Au retour, il veille à ce qu'ils aient leur part (14:24).
+
+==Les premiers ʾĔmořī qu'on rencontre sont donc des alliés.==
+
+## Une mesure qui n'est pas pleine
+
+Au chapitre suivant, **YHWH** promet le pays à la descendance d'[[ʾAvraham|ʾAvřāhām]]. Mais elle devra attendre. La raison tient en une phrase : « *car la torsion du ʾĔmořī n'est pas encore complète* » (*kī loʾ shālém ʿăwon hā-ʾĕmořī ʿad hénnāh*, *Genèse* 15:16).
+
+La « torsion », en hébreu *ʿāwon*, c'est ce qui est tordu dans une vie. Et *shālém* dit qu'un compte est plein. Le mot est de la même famille que **shālōm**.
+
+La promesse est faite, et pourtant elle attend. ==Ceux qui habitent le pays ne seront pas chassés tant que leur compte n'est pas plein.== Même un peuple que l'on va juger a droit au temps.
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père. Ses frères kənaʿănī : [[Tsīdon]], [[Ḥet|Ḥéth]], [[Yevousi|Yəvūsī]], [[ʾĔmořī]], [[Giřgāshī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Tsemari|Tsəmāřī]], [[Ḥamati|Ḥămāthī]].
+Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥam|Ḥām]] son grand-père ; ses frères [[Tsidon|Tsīdon]], [[Ḥet|Ḥéth]], [[Yevousi|Yəvūsī]], [[Girgashi|Giřgāshī]], [[Ḥiwwi|Ḥiwwī]], [[ʿArqi|ʿAřqī]], [[Sini|Sīnī]], [[ʾArwadi|ʾAřwādī]], [[Tsemari|Tsəmāřī]] et [[Ḥamati|Ḥămāthī]].
 
-Où le corpus les reprend : *Bə-řéʾshīth* 14 comme alliés, *Bə-řéʾshīth* 15 pour la mesure de leur *ʿāwon*.
+L'allié d'[[ʾAvraham|ʾAvřāhām]] : [[Mamreʾ|Mamřéʾ]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quatre-vingt-sept fois.
+- [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/amorites), 2e éd., 2007, à l'article « Amorites » : *Amurru*, « l'occident », dans les textes de Babylonie, et les divers emplois du mot dans la Bible.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֱמֹרִי : le sens « habitants des montagnes », parfois proposé, qu'il juge très douteux.
 
 ## Source
 

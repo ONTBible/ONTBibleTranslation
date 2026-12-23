@@ -11,31 +11,37 @@
 
 ## Le shém
 
-Son nom porte celui de l'ancêtre : ==Qayin== y est, entier, à la fin. Sept générations plus bas, le fondateur de la lignée revient dans la bouche qu'on emploie pour appeler son descendant.
+Le nom a deux parties. La seconde est claire : *Qayin* (*Qayin* / קַיִן) est ==le nom de l'ancêtre==, celui qui a tué son frère. C'est aussi un mot qui, en arabe et en araméen, veut dire « forgeron ». Pour l'homme qui travaille le métal, le nom convient deux fois.
 
-Le nom s'écrit (*Tūval Qayin* / תּוּבַל קַיִן). Sa première part, *Tūvāl*, reste incertaine — peut-être de la même racine que [[Yāvāl]] et [[Youval|Yūvāl]], ses demi-frères, qui disent tous deux ==ce qui conduit, ce qui mène==. Les trois noms se répondent à l'oreille, et le texte les donne ensemble. Ce qui est sûr est le second élément, et il est lourd : ce descendant ==porte le nom du premier meurtrier==, et c'est lui qui donne aux hommes le métal.
+La première partie, *Tūval*, est moins sûre. Elle rime avec les noms de ses demi-frères, [[Yāvāl]] et [[Youval|Yūvāl]]. Elle est aussi ==le nom d'un peuple==, [[Tūval]], qui vendait des objets de bronze (*Ézéchiel* 27:13). Beaucoup ont rapproché les deux. Le lien n'est pas prouvé.
 
-## Celui qui aiguise
+## Celui qui forge
 
-Il est dit ==aiguiseur de tout instrument de bronze et de fer==. C'est le premier travail du métal dans le corpus, et il est nommé au même rang que la tente et la musique — trois façons d'habiter le monde, posées dans une seule phrase.
+> « [[Tsillāh]]*, elle aussi, enfanta : Tūval-Qayin, qui forge tout outil de bronze et de fer.* » (*Genèse* 4:22)
 
-Mais le métal n'est pas neutre ici, et le texte le sait. On en fait des socs et des outils. On en fait aussi des lames. Une lignée qui s'ouvre sur un meurtre ==à mains nues== se ferme sur l'homme qui met le tranchant à la portée de tous — et son demi-frère [[Lamekh-fils-de-Metoushael|Lèmèkh]] chante, ==immédiatement après==, qu'il a tué pour une blessure.
+Le verbe est *lātash* (*lātash* / לָטַשׁ), marteler ou aiguiser. On l'emploie pour le paysan qui fait aiguiser son soc et sa hache (*1 Samuel* 13:20), et aussi pour l'épée. ==Le même geste sert au champ et à la guerre.==
 
-Le corpus ne dit pas que l'un cause l'autre. Il les pose côte à côte, et se tait. C'est sa manière, et elle est plus dure qu'une accusation.
+Le texte ne dit pas ce qu'il fabriquait. Des sages juifs ont pensé aux armes : [[Qayin]] avait tué sans outil fait pour cela, disent-ils, et son descendant en donne un. C'est leur lecture. Le verset, lui, parle seulement de métal.
 
-## Ce que sa maison donne au monde
+## Juste avant le chant
 
-Regardez l'ensemble, parce que c'est là que le chapitre devient grand. La ligne du banni — celui que le sol a rejeté, qui n'a plus de prise sur rien — est celle qui donne à l'humanité ==ce qu'on emporte, ce qu'on joue, et ce qui tranche==. La tente, la lyre, le fer.
+Le verset d'après, son père [[Lamekh-fils-de-Metoushael|Lèmèkh]] prend la parole : « *j'ai tué un **ʾīsh** pour ma blessure* » (*Genèse* 4:23). Le texte pose la forge et le chant côte à côte. Il ne dit pas que l'une explique l'autre.
 
-Le texte ne condamne pas ces choses. Il les nomme comme des commencements, avec le vocabulaire de la paternité : « *père de tous ceux qui* ». La culture humaine vient de la maison de [[Qayin]], et le corpus le dit sans détour.
+==La tente, la musique, le métal== : ces trois commencements viennent de la maison de [[Qayin]]. Le texte ne les condamne pas. Il les raconte, et il raconte aussi le sang.
 
 ## Voir aussi
 
-Sa maison : [[Tsillāh]] sa mère, [[Lamekh-fils-de-Metoushael|Lèmèkh]] son père, [[Naʿămāh]] sa sœur, et ses demi-frères [[Yāvāl]] et [[Youval|Yūvāl]].
+Sa maison : [[Lamekh-fils-de-Metoushael|Lèmèkh]] et [[Tsillāh]] ses parents, [[Naʿămāh]] sa sœur, [[Yāvāl]] et [[Youval|Yūvāl]] ses demi-frères.
 
-Son ancêtre, dont il porte le **shém** : [[Qayin]].
+L'ancêtre dont il porte le nom : [[Qayin]]. Le peuple au nom voisin : [[Tūval]].
 
-Ce que son métal touche : le *ḥāmās* qui remplira la Terre, et les **gibbořīm** dont la force fera le poids avant le **mabbūl**.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois, dans le seul verset *Genèse* 4:22.
+- [*Encyclopaedia Judaica*, « Tubal-Cain »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/tubal-cain), pour le mot arabe et araméen « forgeron ». L'article propose aussi que *Tūval* ait eu le même sens.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 119 à 120, pour le peuple de Tūval, un rapprochement qu'il juge douteux, et pour la phrase, difficile en hébreu.
+- [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), pour la lecture sur les armes.
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN04.htm), *Genèse* 4:22, où il s'appelle seulement *Thobel*.
 
 ## Source
 

@@ -10,21 +10,41 @@
 
 ## Le shém
 
-De *ʿāvař* (*ʿāvař* / עָבַר) — ==traverser, passer de l'autre côté==. C'est le verbe du fleuve qu'on franchit, de la frontière qu'on passe, du seuil qu'on quitte pour de bon.
+(*ʿÉvèř* / עֵבֶר) est aussi un mot de tous les jours : ==l'autre côté==. L'autre rive d'un fleuve, l'autre bord d'un ravin. Il vient de *ʿāvař* (עָבַר), ==traverser, passer==.
 
-## Ce que le corpus en fait
+Un homme qui s'appelle « l'autre côté ». Le texte ne dit pas pourquoi. Il explique le nom de son fils, pas le sien.
 
-Il est ==le point de convergence de toute la table des nations==.
+## L'homme où la route se partage
 
-De son **shém** vient *ʿivřī* — ==l'hébreu==, celui qui a traversé. [[ʾAvřāhām]] sera appelé ainsi le premier : *hā-ʿivřī*, celui qui vient de l'autre côté du fleuve. Le corpus maintient d'ailleurs la double étymologie — descendant d'ʿÉvèř, ou celui qui a passé — et ne tranche pas.
+Il est l'arrière-petit-fils de [[Shem-fils-de-Noaḥ|Shém]], par [[ʾAřpakhshad]] et [[Shelaḥ|Shèlaḥ]]. Et la table fait pour lui une chose rare : elle le nomme en avance. Avant même de donner la liste de ses fils, elle appelle Shém « *le père de tous les fils de ʿÉvèř* » (*Genèse* 10:21). ==On sait déjà que c'est vers lui qu'on va.==
 
-Et il se tient à ==une bifurcation==. Ses deux fils partent dans deux directions : [[Pèlèg]], par qui la ligne continue vers Tèřaḥ et [[ʾAvřāhām]] ; et [[Yoqtān]], dont sortent treize peuples de la péninsule arabique. La maison qui portera la **Bəřīth** et celle qui peuplera l'Arabie ==partent du même homme==. Le corpus le pose sans commentaire — mais c'est là que la table des nations cesse d'être une carte et devient ==un récit==.
+Il a deux fils, et le récit se sépare là. [[Peleg|Pèlèg]] d'abord : « *car dans ses jours la terre fut partagée* » (*Genèse* 10:25). Par lui on arrive à [[Teraḥ|Tèřaḥ]], puis à [[ʾAvřāhām]] (*Genèse* 11:16-26). [[Yoqtān]] ensuite, qui a treize fils. L'un d'eux, [[Ḥatsarmawet|Ḥătsařmāwèth]], porte le nom d'un pays du sud de l'Arabie, le Hadramaout d'aujourd'hui.
+
+La famille qui portera la **bəřīth** et des peuples d'Arabie ==sortent du même homme==. Le texte le pose, et continue.
+
+## Et le mot « hébreu » ?
+
+*ʿIvřī* (עִבְרִי), l'Hébreu, s'écrit avec les mêmes lettres. [[ʾAvřāhām]] est le premier à être appelé ainsi : « *ʾAvřām hā-ʿivřī* », *Genèse* 14:13. Deux explications circulent depuis longtemps.
+
+La première part de la famille : ==l'Hébreu est un descendant de ʿÉvèř==. C'est ce que dit Josèphe, au premier siècle.
+
+La seconde part du mot : ==l'Hébreu est celui qui vient de l'autre côté==. La Bible grecque traduit ainsi, dans ce verset : *peratēs*, l'homme d'au-delà. Et *Josué* 24:2 rappelle que les pères habitaient « *de l'autre côté du fleuve* » (*bə-ʿévèř ha-nāhāř* / בְּעֵבֶר הַנָּהָר), avec Tèřaḥ. Le fleuve, c'est l'Euphrate.
+
+==Aucun verset ne choisit==, et l'ONT ne choisit pas à leur place.
+
+On a aussi rapproché *ʿivřī* des *Ḫabiru*, dont parlent plus de deux cent cinquante textes du Proche-Orient. Ce sont des gens déplacés, qui dépendent d'un maître, et que l'on retrouve dans plusieurs pays : une condition, pas un peuple. Le lien avec les Hébreux est discuté depuis plus d'un siècle, et l'on ne peut pas simplement dire que ce sont les mêmes.
 
 ## Voir aussi
 
-Sa maison : [[Shèlaḥ]] son père, [[ʾAřpakhshad]] son grand-père ; ses fils [[Pèlèg]] et [[Yoqtān]].
+Sa maison : [[Shelaḥ|Shèlaḥ]] son père, [[ʾAřpakhshad]] son grand-père ; ses fils [[Peleg|Pèlèg]] et [[Yoqtān]].
 
-Ce que son **shém** donne : *ʿivřī*, et le nom qu'[[ʾAvřāhām]] portera.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y désigne plusieurs hommes ; celui-ci est dans *Genèse* 10 et 11, et dans *1 Chroniques* 1.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées עֵבֶר et עִבְרִי : « l'autre côté » ; l'Hébreu comme « celui qui vient d'au-delà », de l'Euphrate selon la tradition hébraïque. À l'entrée חֲצַרְמָוֶת, le Hadramaout.
+- [==La Bible grecque des Septante==, *Genèse* 14](https://www.ellopos.net/elpenor/physis/septuagint-genesis/14.asp?pg=2), verset 13 : Ἄβραμ τῷ περάτῃ.
+- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : c'est de Héber que l'on a d'abord appelé les Juifs « Hébreux ».
+- [« Ḫabiru », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/habiru) : Moshe Greenberg y décrit ces gens, puis l'article résume le débat sur les Hébreux.
 
 ## Source
 

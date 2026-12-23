@@ -7,91 +7,43 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Ce qu'on voit quand on dit le mot
+## Un oncle appelle son neveu « frère »
 
-Une tente, et autour d'elle des bêtes. Sous la tente, un feu, une jarre, des
-nattes. Ceux qui mangent de cette jarre sont peu nombreux et ils se connaissent
-par leur nom. Quand l'un d'eux part avec le troupeau, ce qu'il rapporte revient
-à la jarre ; quand l'un d'eux tombe malade, c'est la jarre qui le nourrit.
+[[ʾAvřām]] et [[Lōt]] ont trop de bêtes pour le même pays. Leurs bergers se disputent. [[ʾAvřām]] va trouver [[Lōt]] et lui dit : « *Qu'il n'y ait pas de querelle entre moi et toi. Nous sommes des hommes frères* » (Genèse 13:8).
 
-==ʾāḥ== (*ʾāḥ* / אָח) nomme celui-là. Non pas d'abord « celui qui est né des
-mêmes parents » — cela, le mot le couvre aussi —, mais ==celui dont la vie et la
-mienne tirent du même fond==.
+[[Lōt]] n'est pas son frère. Il est le fils de son frère, et le texte sait très bien le dire : *bèn ʾăḥī ʾAvřām*, « le fils du frère d'ʾAvřām » (14:12). Mais quand [[ʾAvřām]] apprend sa capture, le récit écrit : « *Son* ʾāḥ *avait été emmené captif* » (14:14). Et il part avec trois cent dix-huit hommes.
 
-## Le mot ne dit pas la naissance
+==*ʾĀḥ*, c'est donc le fils des mêmes parents, et plus largement celui de la même parenté.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se dit aussi « frère » du père de Řāḥél, qui est son oncle (29:12).
 
-Le corpus le démontre par une scène, et il la pose sans commentaire.
+## Frère par alliance
 
-[[ʾAvřām]] et [[Lōt]] ont trop de bêtes pour un seul pâturage. Leurs bergers se
-querellent aux points d'eau. [[ʾAvřām]] va voir son neveu et lui dit qu'il n'y
-aura pas de contention entre eux, ==car nous sommes des **ʾīsh** frères==
-(*ʾanshé ʾaḥīm* / אַנְשֵׁי אַחִים).
+Le mot dépasse la famille. Le roi de Tsoř appelle Shəlomoh « *mon* ʾāḥ » (1 Rois 9:13). Un roi vaincu fait demander la vie ; le vainqueur répond : « *Il vit encore ? C'est mon* ʾāḥ » (1 Rois 20:32). Les messagers saisissent le mot au vol : ==il vaut une promesse==.
 
-Un oncle et le fils de son frère mort. La langue a de quoi le dire autrement :
-elle sait nommer un fils, un père, un fils de frère. Elle ne le fait pas.
-==Elle dit *ʾaḥīm*==, et l'affaire est réglée.
+Les rois de l'Orient ancien s'écrivaient ainsi. On a leurs lettres sur argile. Un roi de [[Bavel|Bāvèl]] écrit au « *roi de* [[Mitsřayim]], *mon frère* ». Et quand Tsoř livre des captifs, ʿĀmōs l'accuse d'avoir oublié « *la* **bəřīth** *des frères* » (Amos 1:9).
 
-Un chapitre plus loin, la même désignation revient quand [[Lōt]] est emmené
-captif : [[ʾAvřām]] apprend que ==son frère== (*ʾāḥīw* / אָחִיו) a été pris, et
-il arme sa maisonnée dans l'heure. Le mot n'a pas changé de sens en route. Il
-disait déjà, au moment de la querelle, ce qu'il fait maintenant lever trois cent
-dix-huit hommes.
+## Ce qu'on doit à son ʾāḥ
 
-## Ce qu'un ʾāḥ peut exiger
+La loi emploie ce mot pour tout homme du peuple, surtout quand il tombe. « *Si ton* ʾāḥ *devient pauvre…* » : la phrase ouvre plusieurs lois du même chapitre.
 
-Voilà le point que le français rate, et il le rate parce qu'il a fait de
-« frère » un ==état civil==.
+- S'il a vendu sa terre, son proche vient la racheter (Lévitique 25:25).
+- S'il s'est vendu lui-même, l'un de ses frères le rachète (25:48).
+- Et dans un autre livre : s'il meurt sans fils, son frère donne un fils à son nom (Deutéronome 25:5-6).
 
-Être le *ʾāḥ* de quelqu'un, dans ce monde, ==c'est être tenu==. Sa captivité
-est à vous de défaire, et [[ʾAvřām]] le montre sans qu'on ait besoin de le lui
-dire : il apprend, il arme, il part. Le droit de cette maisonnée pose autour du
-mot d'autres charges encore — la dette qu'on relève, le mort qu'on ensevelit, la
-terre qu'on rachète pour qu'elle ne sorte pas de la famille —, et le corpus les
-fera paraître à leur place.
-
-Ce qui compte ici est la forme de la chose. Le lien n'est pas un sentiment qu'on
-éprouve — ==c'est une charge qu'on porte==, et le mot la nomme en même temps
-qu'il nomme la personne. D'où le fait qu'on puisse être appelé *ʾāḥ* par quelqu'un qui n'est pas de
-votre sang : ==on ne constate pas un fait, on énonce une obligation==. Quand
-[[ʾAvřām]] dit *ʾanshé ʾaḥīm*, il ne renseigne pas [[Lōt]] sur leur généalogie.
-Il lui rappelle ce qu'ils se doivent.
+==Dire « ton frère », c'est déjà dire ce que tu lui dois.==
 
 ## La question de Qayin
 
-Le sol vient de boire le sang. **YHWH** demande à [[Qayin]] où est [[Hèvèl]]
-==ton frère== — et [[Qayin]] répond en reprenant le mot :
+« *Où est* [[Hevel|Hèvèl]] *ton* ʾāḥ ? » demande **YHWH**. [[Qayin]] répond : « *Je ne sais pas. Suis-je, moi, le gardien de mon* ʾāḥ ? » (Genèse 4:9).
 
-> « *Je ne sais pas. Suis-je le gardien de mon frère* (*ʾăḥī* / אֲחִי) ? »
+En seize versets, de la naissance à l'exil, le récit écrit sept fois *frère* pour ces deux-là. Il ne laisse pas oublier le lien. [[Qayin]] pose sa question avec le mot qui y répond.
 
-Le mot paraît ==deux fois dans le même verset==, une fois dans la question et
-une fois dans la réponse, et c'est là tout le procès. Entendue en français, la phrase sonne comme une insolence. En hébreu, elle est
-==une question de droit==, et elle est mal posée à dessein. [[Qayin]] feint
-d'ignorer que ==le mot qu'il vient d'employer contient déjà la réponse== : dire
-*ʾăḥī*, c'est dire qu'on en répond. Il demande si la charge existe en se servant
-du terme qui l'institue.
+Après les eaux, la réponse devient une règle pour tous : la vie de l'**ʾĀdām** sera réclamée « *de la main de l'homme, son* ʾāḥ » (9:5). La tournure veut dire « les uns des autres ». Mais elle garde le mot, et l'on entend : ==tout meurtre touche un frère==.
 
-Et le corpus ne laisse pas la question ouverte. Après le **mabbūl**, quand la
-parole pose l'ordre du monde nouveau, elle réclame le **nèfèsh** de l'humain
-==de la main de l'**ʾīsh** son frère== : ce que le récit de [[Qayin]] avait
-laissé sans clause devient ==la position de tout **ʾīsh** devant tout autre==.
+## D'où nous le savons
 
-## Ce que « frère » perd
-
-Trois choses, et elles tiennent ensemble.
-
-==La portée.== Le français a un mot pour le fils des mêmes parents et d'autres
-mots pour le reste — cousin, neveu, parent. L'hébreu laisse *ʾāḥ* couvrir la
-maisonnée entière, et l'étroitesse française fait croire à une imprécision
-ancienne là où il y a ==un autre découpage du réel==.
-
-==La charge.== « Frère » énonce un fait de naissance ; *ʾāḥ* énonce une
-obligation. On peut être frère de quelqu'un sans rien lui devoir. On ne peut pas
-être son *ʾāḥ*.
-
-==Le pluriel qui n'est pas une addition.== *ʾaḥīm* ne dit pas « plusieurs
-frères » comme on dit plusieurs pierres. Il dit ==des gens pris dans un même
-lien==, ce qui est pourquoi [[ʾAvřām]] peut employer le mot pour un groupe de
-deux dont l'un est l'oncle de l'autre.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 630 fois, dont 178 dans la *Genèse*, comptées une par une.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אָח : le frère, le parent, l'homme du même peuple, l'allié, l'ami.
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume A/1, pages 195 à 201, à l'entrée *aḫu*. Le mot akkadien est le même. Les pages 200 et 201 citent les lettres où des rois s'appellent « mon frère ».
 
 ## Formes
 

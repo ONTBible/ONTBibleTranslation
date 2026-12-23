@@ -6,19 +6,46 @@
 
 - *sh* : le « ch » de « chat ».
 
-## Ce que le mot dit
+## Deux lampes au travail
 
-Au quatrième jour, les luminaires sont installés — et le texte dit pourquoi : pour ==māshal== (*māshal* / מָשַׁל) sur le jour et sur la nuit, et pour séparer la lumière de l'obscurité. Le verbe désigne ==une gouvernance exercée sur un domaine==.
+Au quatrième jour, **ʾĔlohīm** installe les luminaires, et le texte dit pourquoi : « *pour gouverner le jour et la nuit, et pour séparer la lumière et la ténèbre* » (*li-mshol ba-yōm ū-va-laylāh* / לִמְשֹׁל בַּיּוֹם וּבַלַּיְלָה, *Genèse* 1:18). ==*Māshal*, c'est gouverner== : avoir la main sur un domaine.
 
-Il faut mesurer ce que cette phrase fait, dans le monde où elle est écrite. Le soleil et la lune sont des dieux majeurs, partout autour — on leur bâtit des temples, on date les règnes par eux, on les consulte. Le texte hébreu ne les nomme même pas : il dit *le grand luminaire* et *le petit luminaire*, comme on dirait la grande lampe et la petite. Et il leur assigne un travail — ==des horloges==, chargées de marquer les *mōʿădīm*, les rendez-vous.
+Mesure ce que cette phrase fait, dans le monde où elle est écrite. Les peuples voisins se prosternent devant le soleil et la lune, et la Torah met en garde contre cela (*Deutéronome* 4:19). Ici, le texte ne les nomme même pas. Il dit *le grand luminaire* et *le petit luminaire*, comme on dirait la grande lampe et la petite.
 
-Ce sont donc des fonctionnaires. Ils ==māshal== parce qu'on leur a délégué un domaine, exactement comme l'homme **řādāh** sur le vivant : une autorité ==reçue==, bornée, et qui rend compte.
+Et il leur donne un travail : éclairer, séparer, marquer les *mōʿădīm*, les temps fixés. ==Ils gouvernent, mais sur un domaine qu'on leur a remis.== L'homme aussi reçoit le sien, avec un autre verbe, *řādāh* (*Genèse* 1:28).
 
-Le même verbe reparaît alors dans une phrase beaucoup plus sombre, et c'est le même sens qui la porte. **YHWH** dit à ==Qayin== que la **ḥattāʾth** est tapie à sa porte, qu'elle le désire — et que lui doit la ==māshal==. Non pas résister à une tentation, non pas être vertueux : ==gouverner son domaine==. Ce qui est couché à l'entrée relève de sa charge, comme la nuit relève de la lune.
+## Le serviteur, le vice-roi
 
-C'est aussi ce verbe qu'entend ==Ḥawwāh== dans ce qui lui est dit après la fracture : l'**ʾīsh** ==māshal== sur elle. Le mot est le même que pour les luminaires et pour ==Qayin== — une gouvernance. Le texte constate ce qui vient de se défaire dans le vis-à-vis : ce qui était *kə-nègdō*, en face, devient un rapport de domaine.
+Le verbe sert ensuite aux hommes. Le vieux serviteur d'[[ʾAvřāhām]] est « *celui qui gouverne sur tout ce qui est à lui* » (*Genèse* 24:2). Il ne possède rien, et tout passe par lui. Yōséf dit à ses frères qu'**ʾĔlohīm** l'a fait « *gouverneur de tout le pays de [[Mitsřayim]]* » (45:8), alors que Pařʿoh est toujours sur son trône.
 
-Un mot voisin, *māshal* avec une autre vocalisation, donne le proverbe — la parole qui gouverne une situation en la nommant juste. La langue n'y voit pas deux racines distinctes par hasard.
+Quand on offre à Gidʿōn de fonder une dynastie, il refuse avec ce verbe, trois fois dans une seule phrase : « *moi, je ne gouvernerai pas sur vous, et mon fils ne gouvernera pas sur vous : **YHWH** gouvernera sur vous* » (*Juges* 8:23).
+
+## Ce qui est couché à la porte
+
+Le même verbe entre dans deux phrases sombres. **YHWH** dit à [[Qayin]] que la **ḥattāʾth** est couchée à l'entrée, comme une bête, et qu'elle le désire : « *et toi, tu gouverneras sur elle* » (*wə-ʾattāh timshol bō* / וְאַתָּה תִּמְשָׁל־בּוֹ, *Genèse* 4:7). Non pas l'ignorer, ni la fuir : ==avoir la main sur elle==.
+
+Un chapitre plus tôt, **YHWH** **ʾĔlohīm** dit à la **ʾishshāh** : « *vers ton **ʾīsh** ira ton désir, et lui gouvernera sur toi* » (3:16). Les deux phrases sont bâties avec les mêmes mots, le désir puis le gouvernement. Ce verset vient après la fracture. Avant elle, la **ʾishshāh** était *kə-nègdō*, face à lui ; ==maintenant l'un est au-dessus de l'autre==.
+
+## Gouverner son souffle
+
+Un maître de sagesse retourne le verbe vers l'intérieur : « *mieux vaut qui est lent à la colère qu'un **gibbōř**, et qui gouverne sa **řūaḥ** que celui qui prend une ville* » (*Proverbes* 16:32).
+
+==Prendre une ville demande une armée.== Tenir son propre souffle quand la colère monte demande autre chose, et le proverbe le met plus haut.
+
+## Un jumeau : le proverbe
+
+*Māshāl* veut dire aussi « proverbe », et le verbe « dire un proverbe » s'écrit comme celui-ci. On aimerait les unir : le proverbe serait la parole qui gouverne. Les dictionnaires ne le permettent pas. Le proverbe vient d'une autre racine, « ==être semblable== », que l'arabe garde dans *mathal* : un proverbe est une comparaison. Ce sont deux mots qui se ressemblent.
+
+## Voir aussi
+
+*řādāh*, l'autre verbe pour gouverner. **mèlèkh** et **malkhūth**, le roi et sa charge. **ḥattāʾth**, ce qui est couché à la porte.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 81 emplois de ce verbe. Le premier est *Genèse* 1:18.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées מָשַׁל. Ils séparent trois mots : « être semblable », « dire un proverbe », « gouverner ».
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux entrées משל. Il sépare lui aussi les deux racines, et compare le phénicien *mšl*, « celui qui gouverne ».
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *arkhō* et *arkhōn*, « gouverner » et « chef », 23 fois sur 38. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
 
 ## Source
 

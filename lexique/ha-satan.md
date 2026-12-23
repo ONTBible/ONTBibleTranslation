@@ -8,19 +8,53 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Ce que le mot dit
+## Une séance du conseil
 
-Une assemblée. Ceux qui servent se présentent devant celui qui gouverne, et parmi eux il y en a un dont la charge est de ==relever ce qui ne va pas==. Il examine, il objecte, il met en cause. Rien dans la scène n'indique qu'il soit un ennemi : il est à sa place, dans le Conseil, et il fait ce pour quoi il est là.
+« *Il y eut un jour où les fils d'**ʾĔlohīm** vinrent se présenter devant **YHWH**, et* ha-sātān *vint aussi au milieu d'eux* » (*Job* 1:6). Personne ne le chasse. **YHWH** lui demande d'où il vient. « *De parcourir l'**ʾèřèts*** », répond-il, et d'y circuler.
 
-Le mot pour cela est ==sātān== — de la racine qui veut dire accuser, s'opposer, se dresser en travers. Et le corpus l'écrit presque toujours avec l'article : ==ha==-==sātān== (*ha-sātān* / הַשָּׂטָן), ==l'==accusateur. Cet article change tout, et il est facile à ne pas voir.
+Puis il pose sa question. On lui parle d'un homme droit, qu'on dit sans pareil, et il objecte : « *Est-ce pour rien que ʾIyyōv craint **ʾĔlohīm** ?* » (*Job* 1:9). Autrement dit : il y gagne, enlève-lui ce qu'il a, et tu verras.
 
-Un article défini ne se met pas devant un nom propre. On ne dit pas « le Pierre ». S'il est là, c'est que le mot désigne ==une fonction==, pas quelqu'un : l'accusateur, celui qui tient ce rôle-là — comme on dirait le procureur, le greffier, le veilleur.
+Voilà ce que fait *ha-sātān* (הַשָּׂטָן). ==Il met en cause.== Et dans tout ce récit il ne fait rien sans qu'on le lui accorde.
 
-Ce qui écarte d'un coup deux lectures que l'histoire a superposées au texte. Ce n'est pas le Satan du dualisme — un dieu rival, un principe du mal, une puissance qui disputerait le monde à **YHWH** : le corpus hébreu ne connaît aucune symétrie de ce genre, et un fonctionnaire du Conseil n'est le rival de personne. Et ce n'est pas non plus le serpent du Jardin : le texte ne les identifie jamais, et l'assimilation est très postérieure.
+## Un mot commun avant d'être un nom
 
-Le mot peut d'ailleurs se dire d'un homme, ou même d'un envoyé de **YHWH** qui se dresse en travers d'un chemin pour arrêter quelqu'un. Être un ==sātān==, c'est ==occuper une position== — se tenir en obstacle —, pas appartenir à une espèce.
+*Sātān* veut dire ==adversaire==, celui qui se dresse en face. Le mot peut se dire de n'importe qui :
 
-Son locus véritable est *ʾIyyōv*, où toute la scène d'ouverture est une séance du Conseil, et le traitement définitif y est réservé. Ce qu'il faut tenir d'ici là : quand le corpus le nomme, il ne montre pas un adversaire cosmique. Il montre ==une charge dans une assemblée==, et il garde l'article pour le dire.
+- les chefs des Philistins ont peur que Dāwid devienne leur *sātān* au milieu du combat (*1 Samuel* 29:4) ;
+- **YHWH** suscite à Shəlomoh un *sātān*, un homme d'ʾĔdōm nommé Hădad (*1 Rois* 11:14) ;
+- et le **malʾākh** de **YHWH** lui-même se poste sur le chemin de Bilʿām « *comme un* sātān », pour lui barrer la route (*Nombres* 22:22).
+
+Dans ce dernier cas, l'adversaire est ==envoyé par **YHWH**==. Être un *sātān*, c'est donc d'abord ==occuper une position== : se tenir en travers.
+
+## Ce que l'article change
+
+Sur 27 emplois, 17 portent l'article : *ha-*, « le ». Ils sont tous dans deux textes, *Job* 1 et 2, et *Zacharie* 3.
+
+En hébreu comme en français, un nom propre ne prend pas d'article. *Ha-sātān*, c'est « ==l'==adversaire », comme on dirait le procureur ou le greffier. L'article prend un mot commun et le resserre sur quelqu'un de précis : celui qui tient ce rôle-là.
+
+*Zacharie* montre le rôle à l'œuvre. Le **kohén** Yəhōshuaʿ se tient devant le **malʾākh** de **YHWH**, et *ha-sātān* se tient à sa droite « *pour l'accuser* » (*lə-sitnō*, *Zacharie* 3:1). Un psaume place un *sātān* au même endroit, à la droite d'un homme (*Psaumes* 109:6). ==C'est la scène d'un jugement.==
+
+## Quand le mot devient un nom
+
+Une fois, l'article disparaît. « *Sātān se dressa contre Yisřāʾél, et il poussa Dāwid à dénombrer Yisřāʾél* » (*1 Chroniques* 21:1). Les grammairiens y voient le moment où le titre est devenu un nom.
+
+Compare avec le récit plus ancien de la même affaire. Là, c'est « *la colère de **YHWH*** » qui pousse Dāwid à compter le peuple (*2 Samuel* 24:1). ==Les deux textes racontent le même acte, et ne mettent pas la même figure derrière.==
+
+## Ce que le texte hébreu ne dit pas
+
+Il ne raconte nulle part un dieu du mal qui disputerait le monde à **YHWH**. *Ha-sātān* de *Job* parle dans le conseil, et il a besoin d'une permission.
+
+Il ne dit pas non plus que le serpent du Jardin, c'était lui. *Genèse* 3 ne connaît que le *nāḥāsh*, le serpent. Le rapprochement se lit bien plus tard, en grec, dans l'*Apocalypse* 12:9 : « *le serpent ancien, celui qu'on appelle* Diabolos *et* ho Satanas ». Remarque que le grec garde l'article : ==*ho* Satanas==.
+
+*Diabolos*, « celui qui accuse », est le mot que la Septante avait choisi pour traduire *ha-sātān*. Il a donné « diable » en français. D'où l'image qui nous vient tout de suite, et qu'il faut mettre de côté pour entendre *Job*.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 27 fois, dont 17 avec l'article, et le verbe *sātan* six fois.
+- [Wilhelm Gesenius et Emil Kautzsch, *Gesenius' Hebrew Grammar*, chapitre 126](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/126), paragraphe e : l'article qui resserre un mot commun sur un seul individu, avec *ha-sātān* pour exemple.
+- [Wilhelm Gesenius et Emil Kautzsch, *Gesenius' Hebrew Grammar*, chapitre 125](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/125), paragraphe f : sans article, en *1 Chroniques* 21:1, le mot est devenu un nom propre.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שָׂטָן : « adversaire », et le classement des emplois.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *diabolos* chaque fois que l'alignement donne un mot, treize fois. Il est automatique ; on s'y fie pour un compte d'ensemble.
 
 ## Source
 

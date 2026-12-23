@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 10. Empreinte de la section : `a23db1d3e59e91c1`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 10. Empreinte de la section : `121a7d2650b638c4`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **La majuscule d'un intraduisible — décision de l'auteur du 16 décembre 2026.**
 Elle tient en une phrase :

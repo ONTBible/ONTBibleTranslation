@@ -5,24 +5,33 @@
 *ʾè-li-SHA* — on appuie sur *SHA*.
 
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
-- *sh* : le « ch » de « chat ».
+- *sh* : le « ch » de « chat ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
 ## Le shém
 
-(*ʾĔlīshāh* / אֱלִישָׁה) — peut-être ==la Sicile==, peut-être ==Chypre== : un rivage accessible par la mer depuis la côte levantine. L'identification n'est pas assurée, et l'ONT ne tranche pas.
+(*ʾĔlīshāh* / אֱלִישָׁה) est probablement ==l'île de Chypre==, ou une partie de l'île. Les royaumes voisins connaissaient un pays nommé *Alashiya*. Il figure dans des lettres trouvées en Égypte et dans les archives de la ville d'Ougarit. On y achetait du cuivre.
 
-## Ce que le corpus en fait
+Ce n'est pas l'avis de tous. Flavius Josèphe pensait aux Éoliens, des Grecs. D'autres ont pensé à la Sicile, ou à Carthage.
 
-*Ézéchiel* 27:7 le nomme dans l'inventaire des splendeurs de Tyr : ==les îles d'Elisha== fournissent ==la pourpre violette et l'écarlate== qui font le dais du navire. Le détail vaut d'être gardé. Ces teintures étaient ==les plus chères du monde antique== — il fallait des milliers de coquillages pour un vêtement, et leur usage marquait la royauté. Un peuple de la table des nations porte donc, dans le corpus prophétique, ==ce qui donne sa couleur au pouvoir==.
+## La couleur du bateau
 
-C'est la dimension maritime et marchande de la maison de [[Yafet|Yèfèth]] : elle ne fournit pas seulement des navires et des rameurs, ==elle fournit le luxe==.
+*Yəḥèzqéʾl* chante la ville de Tsoř comme un navire magnifique, juste avant de la faire couler. Chaque peuple a fourni une pièce. La voile est en lin d'Égypte. Et le tissu tendu au-dessus du pont ? « *Le violet et la pourpre des îles d'ʾĔlīshāh te couvraient* » (*Ézéchiel* 27:7).
+
+Les deux mots sont *təkhélèth*, un bleu violet, et *ʾařgāmān*, un rouge pourpre. ==Yisřāʾél emploie les deux mêmes teintes pour la demeure qu'il bâtit au désert== (*Exode* 26:1). Elles habillaient donc un sanctuaire, et ici un bateau de marchands.
 
 ## Voir aussi
 
-Sa maison : [[Yāwān]] son père, [[Yafet|Yèfèth]] son grand-père ; ses frères [[Tařshīsh]], [[Kittīm]], [[Dodānīm]].
+Sa maison : [[Yawan|Yāwān]] son père, [[Yafet|Yèfèth]] son grand-père ; ses frères [[Tarshish|Tařshīsh]], [[Kittim|Kittīm]] et [[Dodanim|Dodānīm]].
 
-Où le corpus le reprend : *Yəḥèzqéʾl* 27, l'inventaire de Tyr — avec [[ʾAřwādī]] aux rames et [[Togařmāh]] aux chevaux.
+Dans le même chant sur Tsoř : [[ʾArwadi|ʾAřwādī]] aux rames, [[Togarmah|Togařmāh]] avec ses chevaux.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît trois fois : *Genèse* 10:4, *1 Chroniques* 1:7 et *Ézéchiel* 27:7.
+- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/elishah), 2e éd., 2007, à l'article « Elishah » : l'identification habituelle avec Alashiya, Chypre ou une partie de l'île, et les textes anciens qui la nomment.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֱלִישָׁה : les autres propositions.
+- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : les Éliséens « *sont maintenant les Éoliens* ».
 
 ## Source
 

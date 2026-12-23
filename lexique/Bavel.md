@@ -8,25 +8,23 @@
 
 ## Le shém, et la querelle qu'il porte
 
-Les Babyloniens lisaient leur ville *Bab-ilim* — ==la porte des dieux==. C'était une revendication : ici passe ce qui vient d'en haut.
+Les gens de la ville lisaient son nom *Bāb-ili*, ==la porte du dieu==. C'était une revendication : ici passe ce qui vient d'en haut. Le nom est peut-être plus vieux que cette lecture, et l'on ne sait pas alors ce qu'il voulait dire au départ.
 
-L'hébreu la lit autrement. Il y entend *bālal* (*bālal* / בָּלַל) — ==confondre, mêler jusqu'à ce que rien ne se distingue==. Ce n'est pas une étymologie savante : c'est ==une polémique==, et elle est délibérée. Là où la ville dit *porte des dieux*, le corpus dit ==brouillard==.
+L'hébreu l'entend autrement. Il y fait sonner *bālal* (*bālal* / בָּלַל), ==mêler, brouiller== : « *c'est pourquoi on appela son* **shém** *Bāvèl, car là* **YHWH** *brouilla la langue de toute la terre* » (Genèse 11:9). Ce n'est pas l'origine du mot, c'est une réplique. ==Là où la ville dit « porte du dieu », la Torah répond « brouillage ».==
 
 ## Deux apparitions, et l'écart entre elles
 
-Le corpus la nomme deux fois, et il faut mesurer la distance.
+La Genèse la nomme deux fois, et les deux fois se suivent de près.
 
-Dans la table des nations, elle est ==la première ville du premier royaume humain==, fondée par [[Nimřod]] dans [[Shinʿāř]]. Le texte la nomme ==sans polémique== : un lieu, une fondation, un fait.
+Dans la table des nations, elle vient en tête du royaume de [[Nimřod]], dans [[Shinʿāř]] (10:10). Le texte la nomme ==sans polémique== : un lieu, un commencement de règne, un fait.
 
-En *Bə-řéʾshīth* 11, elle devient le lieu où l'on bâtit une tour pour ==se faire un **shém**== — et où les langues se confondent. C'est là que le *bālal* est prononcé.
-
-==La charge s'accumule à travers le corpus==, elle n'est pas donnée d'emblée. C'est une des manières du texte : il nomme d'abord neutre, puis il revient.
+Au chapitre suivant, on y bâtit une ville et une tour pour ==se faire un **shém**== (11:4), et les langues se brouillent. Le texte a d'abord posé le nom, puis il revient lui donner son poids.
 
 ## Ce qu'elle devient
 
-Elle finit par être ==le nom de l'empire qui déporte==. Les *Nəvīʾīm* la jugent, [[Madai|Māday]] est excité contre elle, et *Yiřməyāhū* 51 convoque [[ʾAshkenaz|ʾAshkənaz]] et [[ʾĂřāřāt]] pour monter contre ses murs.
+Elle devient ==le nom de l'empire qui déporte==. Son roi emmène Yəhūdāh loin de sa terre (2 Rois 25:21), et le livre de Jérémie la nomme à lui seul 169 fois.
 
-Le mouvement est complet : la ville qui voulait ==une porte vers les Cieux== devient celle qu'on juge depuis les Cieux, et par des peuples venus du septentrion.
+Les **nəvīʾīm** annoncent alors ce qui monte contre elle : [[Madai|Māday]] (Ésaïe 13:17), puis [[ʾĂřāřāt]] et [[ʾAshkenaz|ʾAshkənaz]] (Jérémie 51:27). Et Jérémie retrouve la vieille image de la tour : « *même si Bāvèl montait au* **shāmayim** […], *de chez moi lui viendraient des dévastateurs* » (51:53).
 
 ## Voir aussi
 
@@ -35,6 +33,13 @@ Qui la fonde : [[Nimřod]], dans [[Shinʿāř]] — avec [[ʾÈřèkh]] et [[ʾA
 Ce qui monte contre elle : [[Madai|Māday]], [[ʾAshkenaz|ʾAshkənaz]], [[ʾĂřāřāt]].
 
 Ce que son **shém** touche : le *bālal* et le **shém** que les hommes se font en *Bə-řéʾshīth* 11.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad : 262 emplois, dont deux dans la Genèse et 169 dans Jérémie.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées *Bāvèl* et *bālal*, « mêler, confondre ».
+- [*Babel*, dans l'*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Babel), 11e édition, 1911, volume 3, page 91 : « porte du dieu » au singulier, et le jeu avec *bālal*.
+- [*Babylon, City of*, dans la *New Catholic Encyclopedia*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/babylon-city). L'article explique que *Bāb-ili* est sans doute déjà une relecture d'un nom plus ancien.
 
 ## Source
 

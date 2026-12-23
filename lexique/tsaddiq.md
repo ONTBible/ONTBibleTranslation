@@ -10,15 +10,37 @@
 
 ## Ce que le mot dit
 
-Un mur peut être droit ou de travers. Une balance peut être juste ou fausse. Un chemin peut mener où il annonce, ou pas. L'hébreu a une famille de mots pour cet état de conformité — la racine *tsèdèq* — et le ==tsaddīq== (*tsaddīq* / צַדִּיק) est celui dont l'existence, prise dans son entier, ==tient droit==.
+Au marché, on pose une pierre sur un plateau, et l'on espère qu'elle pèse ce qu'elle annonce. La loi le demande : « *des balances de **tsèdèq**, des pierres de **tsèdèq*** » (*moʾzəné tsèdèq, ʾavné tsèdèq* / מֹאזְנֵי צֶדֶק אַבְנֵי צֶדֶק), *Lévitique* 19:36. Une pierre de **tsèdèq** n'est pas une pierre vertueuse. ==Elle est exacte.== Elle est ce qu'elle dit être.
 
-Non pas celui qui ne commet pas de fautes. Notre « juste » a glissé vers la perfection morale : l'homme irréprochable, celui qui n'a rien à se reprocher, et l'on mesure sa valeur à un compte de manquements. Le ==tsaddīq== ne se mesure pas ainsi. Il est ==structurellement aligné== — en juste rapport avec **YHWH**, avec les autres, avec lui-même et avec la place qu'il occupe. C'est un aplomb, pas un casier.
+Un **nāvīʾ** prend une autre image, celle du bâtisseur : « *je mettrai le **mishpāt** pour cordeau, et la **tsədāqāh** pour niveau* », *Ésaïe* 28:17. Un mur tient parce qu'il est droit.
 
-La différence saute aux yeux dans les portraits que le corpus en donne. ==Noaḥ== est dit ==tsaddīq== dans sa génération, et le récit qui suit le montre ivre et découvert sous sa tente. ==ʾAvřāhām== l'est, et il fait passer sa **ʾishshāh** pour sa sœur, deux fois, par peur. Aucun des deux n'est irréprochable, et le texte ne s'en cache pas une seconde. Ce qu'ils sont, c'est ==ajustés== : leur existence est orientée du bon côté, elle tient l'axe.
+Le **tsaddīq** (*tsaddīq* / צַדִּיק) est de cette famille. C'est ==quelqu'un qui est d'aplomb==.
 
-C'est ce qui rend lisible la scène la plus étrange du corpus sur ce point. ==ʾAvřām== ne fait rien, ne promet rien, n'accomplit aucun exploit : il fait confiance. Et le texte dit que **YHWH** ==le lui compta== — le verbe est celui du comptable qui inscrit une somme dans une colonne. L'acte d'**ʾĕmūnāh** est porté au registre de la **tsədāqāh**. Ni un mérite qu'on aurait gagné, ni un cadeau sans rapport avec ce qu'on fait : ==une inscription==, dans les comptes de quelqu'un d'autre.
+### Celui à qui l'on donne raison
 
-La forme abstraite, **tsədāqāh**, désigne l'ordre juste lui-même ; le **mishpāt** est la décision qui le rétablit quand il a été rompu. Le ==tsaddīq== est l'homme chez qui cet ordre tient sans qu'on ait à le rétablir.
+Le mot sert d'abord au tribunal. Deux hommes ont une querelle, ils vont devant les juges, « *et l'on déclarera **tsaddīq** le **tsaddīq**, et **řāshāʿ** le **řāshāʿ*** », *Deutéronome* 25:1. Le **tsaddīq** est donc ==celui qui a raison dans l'affaire==. En face, le **řāshāʿ** est celui qui a tort.
+
+C'est ainsi que parle Pařʿoh, vaincu par la grêle : « **YHWH** *est le **tsaddīq**, et moi et mon peuple, les **řəshāʿīm*** », *Exode* 9:27. Il ne récite pas une prière. Il reconnaît qu'il a perdu son procès.
+
+Et c'est ainsi que parle Yəhūdāh, quand Tāmāř lui montre son sceau et son bâton : « *elle a raison contre moi* » (*tsādəqāh mimmènnī* / צָדְקָה מִמֶּנִּי), *Genèse* 38:26. Elle avait trompé son monde. Mais elle réclamait ce qu'on lui devait, et lui ne l'avait pas donné.
+
+### Pas un homme sans tache
+
+Notre « juste » fait penser à quelqu'un d'irréprochable. L'hébreu ne va pas jusque-là. [[Noaḥ]] est le premier que le texte appelle **tsaddīq**, *Genèse* 6:9. Trois chapitres plus loin, on le trouve ivre et découvert sous sa tente, *Genèse* 9:21, et le texte ne retire rien.
+
+Un proverbe le dit à sa façon : « *sept fois le **tsaddīq** tombe, et il se relève* », *Proverbes* 24:16. Et un sage ajoute qu'il n'y a pas sur l'**ʾèřèts** de **tsaddīq** « *qui fasse le **tōv** et ne manque jamais* », *Ecclésiaste* 7:20. ==On peut tomber et rester **tsaddīq**.== Ce qui compte est le côté où l'on se tient.
+
+### Et ʾAvřām ?
+
+Le texte n'appelle jamais [[ʾAvřāhām]] **tsaddīq**. Il dit autre chose. [[ʾAvřām]] s'appuie sur une parole de **YHWH**, « *et il le lui compta comme **tsədāqāh*** » (*wa-yaḥshəvèhā lō tsədāqāh* / וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה), *Genèse* 15:6. Le verbe est celui de l'estimation : on évalue une chose, on la tient pour telle.
+
+Plus tard, c'est lui qui plaide avec ce mot, devant [[Sedom|Sədom]] : « *vas-tu emporter le **tsaddīq** avec le **řāshāʿ** ?* », *Genèse* 18:23. Le mot revient sept fois dans la négociation. Tout tient à ceux-là : ==dix personnes d'aplomb, et la ville restait debout==.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 206 fois. Les versets cités ici y ont été relus un par un.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées צַדִּיק et צֶדֶק. Il part des poids et des mesures justes, puis passe au juge, à la loi, et à celui qui a raison dans sa cause.
+- ==La Bible grecque des Septante==, par l'alignement hébreu-grec du projet MACULA : sur 195 emplois, 182 donnent δίκαιος, *dikaios*, « juste ». L'alignement est automatique : il vaut pour un compte d'ensemble, pas pour un verset seul.
 
 ## Source
 

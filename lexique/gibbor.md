@@ -10,17 +10,41 @@
 
 ## Ce que le mot dit
 
-On l'entend arriver avant de le voir. Les voix baissent, les enfants rentrent, quelqu'un calcule déjà ce qu'il faudra donner pour qu'il passe son chemin. Il ne prendra peut-être rien — la question n'est pas là. Le fait est qu'il ==pèse==, et que le village s'organise autour de ce poids.
+On l'entend arriver avant de le voir. Les voix baissent, quelqu'un calcule déjà ce qu'il faudra donner pour qu'il passe son chemin. Il ne prendra peut-être rien. Mais il ==pèse==, et le village s'organise autour de ce poids.
 
-Voilà le ==gibbōř== (*gibboř* / גִּבֹּר). La racine est *gāvař* : l'emporter, prévaloir. Non pas la force du bras, qui n'est qu'un moyen : ==la capacité de faire plier une situation==.
+Voilà le **gibbōř** (*gibbōř* / גִּבּוֹר). La racine est *gāvař* : ==l'emporter==. Le mot paraît cent cinquante-neuf fois, souvent à la guerre. C'est le nom des combattants d'élite, ceux de Dāwid par exemple (2 Samuel 23:8).
 
-Ce que le français appelle « héros » manque cela de deux façons. Le héros grec est un homme d'excellence, tendu vers une grandeur qu'on chante ; le vaillant français est un homme de vertu. Le ==gibbōř==, lui, n'est ni l'un ni l'autre — il est ==ce qui compte dans le rapport de force==, sans qu'aucune qualité morale entre en ligne. Le texte le constate comme on constate le temps qu'il fait.
+« Héros » promet un homme admirable, et « vaillant » un homme de vertu. Le **gibbōř** est d'abord ==celui qui a le dessus==. Le mot dit la force. Il ne dit pas ce qu'on en fait.
 
-Et il le constate avec méfiance. Les ==gibbořīm== de *Genèse* 6:4 sont nommés *ʾanshé ha-shém*, « les hommes du **shém** » : leur nom porte loin, et c'est tout ce qu'on peut en dire. Aucun ouvrage, aucun dessein, aucune destination. Trois chapitres après les eaux, ==Nimřod== recommence — « *il fut l'inauguration du ==gibbōř== sur la Terre* », et l'on voit naître avec lui les premières villes et le premier empire. Le *Sefar Gibbaraya*, dont le titre porte l'équivalent araméen **gibbarayaʾ**, déroule une assemblée entière de cette pesanteur : des êtres énormes, une faim, des songes, et rien qui aboutisse.
+## Les puissants d'avant les eaux
 
-Tiens maintenant le ==gibbōř== à côté de la **gəvūřāh**, qui vient de la même racine, et la distinction porte tout : ==le gibbōř est celui qui pèse, la gəvūřāh est ce qui fait aboutir.== Le premier fait baisser les voix, la seconde laisse un puits où l'on vient boire trente ans plus tard. C'est pourquoi *Ésaïe* 11:2 place la **gəvūřāh** parmi les six capacités de la **Řūaḥ ha-Qodèsh**, appariée à **ʿétsāh** — le dessein et le pouvoir de le tenir : le roi qu'annonce le passage n'est pas un ==gibbōř== de plus.
+C'est pourquoi le mot peut inquiéter. Les **gibbořīm** de Genèse 6:4 sont appelés *ʾanshé ha-shém*, « les hommes du **shém** ». Leur nom porte loin, et le texte ne leur attribue aucune œuvre.
 
-L'orthographe varie dans le corpus — *gibbōř*, *gibbōř*, pluriel *gibbořīm*. Une seule entrée les couvre.
+Après les eaux, [[Nimřod]] « *commença à être un* **gibbōř** *sur la terre* » (Genèse 10:8), et avec lui viennent les premières villes et le premier royaume. Le *Sefar Gibbaraya*, dont le titre porte le même mot en araméen, met en scène toute une assemblée de ces puissants, qui rêvent de leur propre fin.
+
+## Mais aussi le roi promis, et YHWH lui-même
+
+Il ne faut pas en conclure que le mot est mauvais. Boʿaz, l'homme droit qui relèvera Ruth, est un « *ʾīsh **gibbōř** ḥayil* », un homme de poids dans sa ville (Ruth 2:1).
+
+L'enfant promis d'Ésaïe reçoit parmi ses noms ==*ʾÉl gibbōř*==, « **ʾÉl** puissant » (Ésaïe 9:5 (9:6)). Et **YHWH** est appelé « *le grand, le* **gibbōř** *et le redoutable, qui ne fait pas de faveur et ne prend pas de cadeau* » (Deutéronome 10:17). ==Sa force à lui sert à juger droit.== Le verset suivant nomme l'orphelin, la veuve et l'étranger.
+
+Les Proverbes tirent la leçon pour tous les autres :
+
+> « *Mieux vaut un homme lent à la colère qu'un* **gibbōř**, *et qui domine son souffle, que celui qui prend une ville.* »
+
+C'est Proverbes 16:32. ==Le plus fort est celui qui se tient.==
+
+## À côté de la gəvūřāh
+
+La **gəvūřāh** vient de la même racine. Le **gibbōř** est ==l'homme== qui l'emporte ; la **gəvūřāh** est ==la force elle-même==, celle qui mène une chose au bout. Ésaïe 11:2 la donne au roi promis, avec l'**ʿétsāh** : le dessein, et la force de le tenir.
+
+L'hébreu écrit le mot avec ou sans la lettre *waw*, גבור ou גבר. C'est toujours le même mot.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 159 emplois y sont comptés.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גִּבּוֹר : « fort, puissant ». Ils rapprochent l'arabe *jabbār*, celui qui se conduit avec orgueil, le tyran.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 89 emplois. Elle dit *dunatos*, « puissant », 58 fois, et *iskhuros*, « fort », 23 fois. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
 
 ## Source
 

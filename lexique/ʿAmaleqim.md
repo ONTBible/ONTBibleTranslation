@@ -10,41 +10,44 @@
 
 ## Le shém
 
-L'étymologie ne se laisse pas prendre, et il vaut mieux le dire que de choisir. (*ʿĂmāléq* / עֲמָלֵק) n'a pas de racine hébraïque assurée. On a proposé *ʿam* (עַם), le peuple, suivi d'un second élément qu'on n'arrive pas à fixer ; on a proposé une racine ==lécher, lapper==, ce qui donnerait un peuple nommé d'après le geste de boire au creux de la main dans un pays sans puits. Aucune ne s'impose, et le corpus ne dit rien.
+On ne sait pas ce que veut dire (*ʿĂmāléq* / עֲמָלֵק). Le mot n'a pas de racine hébraïque assurée, et la Bible n'explique pas ce nom.
 
-Ce silence est plus instructif qu'une étymologie forcée. Les *shémōth* que le texte veut expliquer, il les explique — [[Pèlèg]] pour le partage, [[Bāvèl]] pour la confusion, [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] pour l'inauguration. Quand il se tait, ==c'est qu'il transmet un nom reçu==, sans le retravailler. ==ʿĂmāléq== est de ceux-là.
+Philon d'Alexandrie, au premier siècle, l'entendait comme « le peuple qui lèche ». Il coupait donc le nom en deux, avec *ʿam*, le peuple, au début. C'est ==une lecture ancienne, non une étymologie sûre==.
 
-Ce qu'on sait tient au pays. Les ʿĂmāléqīm sont le peuple du désert méridional, entre [[Kenaʿan|Kənaʿan]] et [[Mitsřayim]] — la bande sèche du Négev et au-delà. Non des sédentaires : ==des nomades du sec==, qui se déplacent avec leurs troupeaux entre des points d'eau qu'ils sont seuls à connaître, et qui vivent en partie de ce qu'ils prennent aux caravanes obligées de traverser chez eux.
+## Le peuple du sec
 
-## Un nom qui vient trop tôt, et le texte le sait
+Ce qu'on sait tient au pays. Les éclaireurs envoyés par [[Mosheh]] le disent en Nombres 13:29 : « *ʿĂmāléq habite au pays du midi* ». C'est ==le Négev et le désert qui le suit==, entre [[Kenaʿan|Kənaʿan]] et [[Mitsřayim]].
 
-Voici ce que cette entrée a de plus remarquable, et il faut le poser franchement : ==à l'heure du récit, ce peuple ne peut pas s'appeler ainsi==.
+Ce sont surtout des gens de troupeaux et de coups de main. Ils montent avec leurs chameaux et leurs tentes quand les récoltes de Yisřāʾél sont mûres, et ne laissent rien derrière eux (Juges 6:3-5). Mais ils ont aussi une ville, que le roi Shāʾūl vient attaquer (1 Samuel 15:5).
 
-==ʿĂmāléq== est le petit-fils d'==ʿÉsāw==, qui n'est pas né. Son grand-père n'est pas né. [[ʾAvřām]] n'a pas encore de fils. Quand [[Kedorlaʿomer|Kədořlāʿomèř]] frappe « *tout le champ des ʿĂmāléqīm* », il frappe un territoire dont le nom sera formé plusieurs générations plus tard.
+## Un nom qui vient trop tôt
 
-Ce n'est pas une erreur, c'est ==une manière de parler au lecteur==. Le narrateur situe un lieu par la désignation que son auditoire connaît, comme on dirait aujourd'hui « il traversa la Bourgogne » d'un voyageur du IVᵉ siècle. [[ʾŪř Kasdīm]] fonctionne exactement pareil : les [[Kasdīm]] sont une puissance tardive de mille ans.
+En Genèse 14:7, [[Kedorlaʿomer|Kədořlāʿomèř]] frappe « *tout le champ des ʿĂmāléqīm* ». Or ==à l'heure du récit, ce peuple n'existe pas encore==.
 
-L'ONT ne résout pas ce que le texte laisse ouvert, et il n'y a rien à résoudre ici — mais il y a quelque chose à ==ne pas effacer==. Un lecteur qui prend la mention pour une donnée chronologique se trompera de mille ans ; un lecteur qui y voit la voix du narrateur entend juste.
+ʿĂmāléq est le petit-fils de ʿÉsāw (Genèse 36:12), qui est lui-même le petit-fils d'[[ʾAvřām]]. Et ce jour-là, [[ʾAvřām]] n'a pas de fils.
+
+Les anciens lecteurs l'avaient vu. Rashi, au onzième siècle, l'écrit en une ligne : ʿĂmāléq n'était pas encore né, ==on le nomme d'après ce qui viendra==. Le narrateur parle à ses lecteurs avec les noms qu'ils connaissent, comme on dirait d'un voyageur romain qu'il « traversa la Bourgogne ».
 
 ## Ce qu'ils deviendront
 
-Leur poids dans le corpus est ailleurs, et il est lourd. Ici ils ne sont qu'une étape d'itinéraire — les quatre rois descendent, frappent, remontent.
+Dans la Genèse, ils ne sont qu'une étape. Mais ils habitent ==sur la route par où l'on sortira de Mitsřayim==.
 
-Mais le **shém** est posé, et c'est la fonction de cette mention. Le peuple du sec entre [[Kenaʿan|Kənaʿan]] et [[Mitsřayim]] est ==exactement sur la route par où l'on sortira de Mitsřayim==, et c'est là qu'il attendra. *Shəmōth* 17 fera d'eux les premiers à attaquer un peuple qui vient de traverser la mer, épuisé et sans ordre de bataille ; *Dəvāřīm* 25 précisera qu'ils ont frappé ==par la queue==, sur les traînards.
-
-Rien de tout cela n'est dans *Bə-řéʾshīth* 14. Mais le corpus a l'habitude de poser un nom longtemps avant de s'en servir, et de le poser ==dans un pays plutôt que dans un récit==. Quand la sortie viendra, le lecteur saura déjà où ils vivent.
-
-## Ce que la fiche porte, et ce qu'elle attend
-
-Elle repose sur une seule mention, *Genèse* 14:7, et sur ce que la géographie permet d'en dire sans inventer. Tout ce qui fait le poids de ce **shém** est dans *Shəmōth* et *Dəvāřīm*, qui ne sont pas écrits. La fiche sera reprise alors — le peuple n'aura pas changé, mais ce que le corpus en dit, oui.
+Quand Yisřāʾél vient de traverser la mer, ils sont les premiers à l'attaquer, à Řəfīdīm (Exode 17:8). Le Deutéronome dit comment : ils ont coupé ==la queue de la colonne==, les traînards, « *alors que tu étais épuisé et à bout* » (Deutéronome 25:18). Le verbe est tiré du mot « queue ».
 
 ## Voir aussi
 
-Leur pays et ses bornes : [[Kenaʿan|Kənaʿan]] au septentrion, [[Mitsřayim]] à l'occident, et [[Qādésh]] — appelée [[ʿÉn Mishpāt]] dans ce même verset — au cœur de leur territoire.
+Leur pays et ses bornes : [[Kenaʿan|Kənaʿan]] au septentrion, [[Mitsřayim]] à l'occident, et [[Qādésh]], appelée [[ʿÉn Mishpāt]] dans ce même verset.
 
-L'autre nom donné trop tôt : [[ʾŪř Kasdīm]], où le narrateur emploie de la même façon une désignation postérieure de mille ans.
+Un autre nom donné trop tôt : [[ʾŪř Kasdīm]]. Les [[Kasdīm]] ne paraissent dans les textes assyriens qu'au neuvième siècle avant notre ère.
 
-Ceux qui les frappent : [[Kedorlaʿomer|Kədořlāʿomèř]], [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Tidʿāl]], et les peuples anciens balayés dans la même descente — **řəfāʾīm**, [[Zouzim|Zūzīm]], [[ʾÉmīm]], [[Ḥořīm]].
+Ceux qui les frappent : [[Kedorlaʿomer|Kədořlāʿomèř]], [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Tidʿāl]]. Les peuples balayés dans la même descente : **řəfāʾīm**, [[Zouzim|Zūzīm]], [[ʾÉmīm]], [[Ḥořīm]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour tous les versets cités.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֲמָלֵק. Ils y voient des Bédouins belliqueux du désert, et ne donnent pas de sens au nom.
+- [Philon d'Alexandrie, *Allégories des lois*, livre III](https://www.earlychristianwritings.com/yonge/book4.html), paragraphe 186, dans la traduction de Yonge, pour « le peuple qui lèche ».
+- [Rashi sur Genèse 14:7](https://www.sefaria.org/Rashi_on_Genesis.14.7), onzième siècle, pour le nom donné d'avance.
 
 ## Source
 

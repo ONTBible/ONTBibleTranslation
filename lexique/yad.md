@@ -10,85 +10,54 @@ Les deux mains : *ya-DA-yim*.
 
 ## Ce que la main tient
 
-*Yād* (*yād* / יָד) nomme la main, l'organe, celui qui saisit et qui
-frappe. Le français a le mot. Ce qu'il n'a pas, ou plus, c'est ==l'usage== : dans cette langue, la main est le
-lieu où l'on situe ==le pouvoir, l'acte et le compte à rendre==. Ce n'est pas une
-figure de style qu'on décoderait. C'est ==où la chose se passe==, et le corpus
-parle ainsi partout, y compris dans ses formulations les plus techniques.
+*Yād* (יָד) est la main. Le mot est simple, et la Bible l'emploie plus de 1 600 fois. Mais elle lui confie bien plus que nous. ==La main est l'endroit où se trouvent le pouvoir, l'acte et la responsabilité.==
 
-## La formule du droit : depuis la main
+## « De la main de »
 
-Après les eaux, quand la parole pose l'ordre du monde nouveau, elle énonce la
-clause qui protège le **nèfèsh** humain. Et elle l'énonce ==trois fois avec le
-même mot== :
+Après les eaux, **ʾĔlohīm** protège la vie humaine. Il dit qu'il en demandera compte, et il répète trois fois le même mot (Genèse 9:5) :
 
-    mi-yad kol ḥayyāh        depuis la main de toute bête sauvage
-    mi-yad hā-ʾādām            depuis la main de l'ʾādām
-    mi-yad ʾīsh ʾāḥīw         depuis la main de l'ʾīsh son frère
+- *mi-yad kol ḥayyāh*, « de la main de toute bête » ;
+- *mi-yad hā-ʾādām*, « de la main de l'**ʾādām** » ;
+- *mi-yad ʾīsh ʾāḥīw*, « de la main de chacun, son frère ».
 
-Le français du droit dirait « auprès de », ou « à ». ==L'hébreu nomme la main qui
-a fait==, et c'est d'elle que le compte se prend.
+Nous dirions « à la bête », « à l'homme ». L'hébreu remonte à ==la main qui a fait==. Même la bête a une main, ici, parce qu'elle a des comptes à rendre.
 
-Regardez ce que cela produit. La formule est ==identique pour la bête et pour
-l'homme== : une même main, un même compte. Et elle est ==identique quel que soit
-le coupable==, ce qui est précisément ce que la question de [[Qayin]] avait
-laissé sans réponse. Le droit ne se prononce pas sur des intentions : ==il
-remonte à une main==.
+Et « son frère » réveille un souvenir. La terre avait ouvert la bouche pour recevoir le sang d'[[Hevel|Hèvèl]] « *de ta main* » (Genèse 4:11).
 
 ## Être dans la main de quelqu'un
 
-Le même mot dit la sujétion, et il la dit trois fois dans le corpus écrit, à
-trois niveaux différents.
+C'est être en son pouvoir. Le français le dit encore : « entre de bonnes mains ».
 
-- **ʾÉl ʿÈlyōn** a livré les ennemis d'[[ʾAvřām]] ==dans sa main== — *bə-yādèkhā*.
-  Une victoire se dit comme un transfert : ce qui était à l'un est maintenant
-  dans la main de l'autre.
-- [[ʾAvřām]] dit à [[Sarai|Sāřay]] que sa **shifḥāh** est ==dans sa main== — et
-  [[Sarai|Sāřay]] accable [[Hāgāř]] aussitôt. La phrase n'était pas une formule polie :
-  ==elle réglait qui décidait==.
-- Le **malʾākh** renvoie [[Hāgāř]] ==sous les mains== de sa maîtresse — *taḥath
-  yādèhā*. Sous. Pas auprès.
-
-Le français garde le tour — « entre les mains de » —, et c'est une chance : le
-lecteur n'a pas à apprendre l'idée, ==seulement à la prendre au sérieux==.
-
-## Et le monde entier y passe
-
-Le renversement le plus large du corpus emploie ce mot sans hausser le ton.
-
-Après les eaux, le vivant animé est nommé domaine par domaine — la bête de la
-Terre, l'ailé des *shāmayim*, ce qui rampe sur l'*ʾădāmāh*, le poisson de la mer —
-puis la clause tombe : *bə-yèdkhèm nittānū*, ==entre vos mains ils ont été
-installés==.
-
-Comparez avec le commencement. Là, l'humain ==nommait== les vivants et les
-gouvernait comme un représentant nomme et gouverne. Ici, ils sont ==remis entre
-ses mains==, et le verset d'avant dit que la crainte les prend. ==Le même verbe
-d'installation, un autre régime.== La différence tient dans ce mot-là.
+- Les ennemis d'[[ʾAvram|ʾAvřām]] ont été livrés « *dans ta main* » (Genèse 14:20).
+- « *Ta **shifḥāh** est dans ta main* », dit [[ʾAvram|ʾAvřām]] à [[Sarai|Sāřay]] (Genèse 16:6). La suite est immédiate : [[Sarai|Sāřay]] maltraite [[Hagar|Hāgāř]], qui s'enfuit. ==La phrase décidait de son sort.==
+- Le **malʾākh** renvoie [[Hagar|Hāgāř]] « *sous ses mains* » (Genèse 16:9). Sous, et non auprès.
+- Après les eaux, bêtes, oiseaux et poissons ont peur de l'homme : « *dans votre main ils sont donnés* » (Genèse 9:2).
 
 ## Lever la main
 
-Un dernier emploi, et c'est un geste qu'on peut voir.
+Le roi de [[Sedom|Sədom]] propose à [[ʾAvram|ʾAvřām]] de garder le butin. Il refuse, et commence ainsi : « *j'ai levé ma main vers **YHWH*** » (Genèse 14:22). C'est ==un serment==. Aujourd'hui encore, dans bien des tribunaux, on lève la main pour jurer.
 
-Le roi de [[Sedom|Sədom]] propose à [[ʾAvřām]] de garder les biens. [[ʾAvřām]] refuse,
-et il ouvre sa réponse ainsi : *hăřīmothī yādī*, ==j'ai levé ma main== vers
-**YHWH** **ʾÉl ʿÈlyōn**. C'est la formule du serment. On ne jure pas par des mots seulement : ==on met sa
-main dans la scène==, du côté de celui qu'on prend à témoin. Ce que la main a
-fait et ce dont elle répond, elle l'engage ici d'avance.
+**YHWH** lui-même parle de cette façon : « *je lève ma main vers les **shāmayim** et je dis : moi, je suis vivant pour toujours* » (Deutéronome 32:40).
 
-## Ce sur quoi cette fiche repose
+## La main de YHWH
 
-*Bə-řéʾshīth* 8 pour *bə-yèdkhèm nittānū* et pour la formule *mi-yad*, *Bə-řéʾshīth* 14
-pour *bə-yādèkhā* et *hăřīmothī yādī*, *Bə-řéʾshīth* 16 pour *taḥath yādèhā* et
-*yādō va-kol*. La main de **YHWH** — celle qui frappe, qui délivre, qui se pose sur un
-**nāvīʾ** — n'est pas encore dans le corpus écrit. C'est le plus grand emploi du
-mot, et il manque : fiche à reprendre.
+Elle frappe : « *la main de **YHWH** pesa sur les gens d'Ashdōd* » (1 Samuel 5:6). Et elle saisit celui qui doit porter une parole : « *la main de **YHWH** fut sur moi* », dit Yəḥèzqéʾl, avant d'être déposé dans la vallée des os (Ézéchiel 37:1). ==Dans les deux cas, on ne lui échappe pas.==
+
+## Une main de pierre
+
+ʾAvshālōm n'avait pas de fils pour garder son **shém**. Il se dressa une stèle, et on l'appela « *la main d'ʾAvshālōm* » (2 Samuel 18:18). Le mot désigne aussi un monument, une chose dressée qui fait signe.
+
+**YHWH** promet mieux à ceux qui n'auront pas d'enfants : dans sa maison, « *une main et un **shém*** », *yād wā-shém* (Ésaïe 56:5). C'est de ce verset que vient le nom du mémorial Yad Vashem, à Jérusalem.
 
 ## Voir aussi
 
-**Nèfèsh**, dont le compte se prend depuis une main. **mishpāt**, l'acte de
-jugement que cette formule ouvre. *nāthān*, le verbe qui installe. **kəlī**, l'autre
-chose apte à recevoir.
+**Nèfèsh**, dont le compte est demandé à une main. **mishpāt**, l'acte de juger. *Nāthān*, le verbe qui donne et qui installe.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 1 617 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יָד. Ils rangent la main levée du serment, la main comme force et pouvoir, et la main comme monument.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée יָד : le même mot existe en araméen, en ougaritique, en arabe et en éthiopien.
 
 ## Formes
 

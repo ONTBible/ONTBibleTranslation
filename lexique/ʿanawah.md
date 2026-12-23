@@ -8,41 +8,47 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Ce que le mot dit
+## Ce qui marche devant
 
-Un atelier, ou une cour de maison, quelque part où l'on apprend un métier. Un homme âgé transmet à un plus jeune ce qu'il a mis sa vie à comprendre, et il le lui dit sous une forme qu'on retient : « *la **yiřʾath YHWH** est la discipline de la **ḥokhmāh**, ==et devant la **kāvōd**, la **ʿănāwāh**==.* »
+Un maître de sagesse donne à son élève une phrase courte, facile à garder : « *la **yiřʾath YHWH** est une discipline de **ḥokhmāh**, et devant la **kāvōd**, la **ʿănāwāh*** » (*wə-lifné khāvōd ʿănāwāh* / וְלִפְנֵי כָבוֹד עֲנָוָה, *Proverbes* 15:33).
 
-Il faut entendre la construction, parce que tout est dedans. Ce n'est pas une opposition — ni « sois humble ==plutôt que== glorieux », ni « l'humilité ==vaut mieux que== l'honneur ». C'est ==un ordre de marche== : *lifné kāvōd* — ==devant la **kāvōd**, en avant d'elle, à sa tête==. La **ʿănāwāh** n'est pas ce qui remplace le poids ; ==c'est ce qui passe en premier et lui ouvre le chemin==.
+Regarde le petit mot *lifné*, « devant ». La phrase ne dit pas que l'une vaut mieux que l'autre. Elle donne ==un ordre de marche== : la **ʿănāwāh** passe la première, la **kāvōd** vient après.
 
-Or la **kāvōd** est la ==pesanteur== d'une chose, sa densité dans l'ordre. Et la **ʿănāwāh** est ==l'état de celui qui est courbé== — la forme nominale de **ʿānāh**, courber. Le proverbe met donc bout à bout deux positions de dos : ==on ploie d'abord, on pèse ensuite==. Le français qui traduit « l'humilité précède la gloire » fait de la phrase un conseil de bonne conduite ; l'hébreu décrit ==une séquence physique==.
+Or la **kāvōd** est le poids d'une personne, ce qui fait qu'elle compte. Et la **ʿănāwāh** (עֲנָוָה) vient de **ʿānāh**, courber : ==c'est se tenir courbé==. On traduit « l'humilité précède la gloire ». L'hébreu laisse voir deux positions du corps. On ploie d'abord ; on pèse ensuite.
 
-Le corpus le redit ailleurs en mettant à côté ce qui va dans l'autre sens, et la symétrie est nette : « *devant la brisure, le **lév** d'un **ʾīsh** ==s'élève== ; et devant la **kāvōd**, la **ʿănāwāh**.* » Le verbe de la première moitié est **gāvah** — monter, se dresser. Deux mouvements, deux suites : ==ce qui se dresse va vers la brisure, ce qui ploie va vers le poids==. Rien n'y est un jugement moral : c'est dit comme on dirait qu'une chose penchée finit par tomber.
+## Deux chemins
 
-Une troisième fois, le même corpus reprend et ajoute ce qui vient au bout : « *la conséquence de la **ʿănāwāh**, la **yiřʾath YHWH**, c'est richesse, ==**kāvōd**== et vie.* » ==Trois emplois sur quatre l'apparient à la **kāvōd**==, et deux à la **yiřʾath YHWH**. Le mot ne vit donc jamais seul dans le témoin : il est toujours ==l'amont de quelque chose==.
+Le même recueil reprend la phrase, et cette fois il met en face le chemin inverse : « *devant la brisure, le **lév** d'un **ʾīsh** s'élève ; et devant la **kāvōd**, la **ʿănāwāh*** » (*Proverbes* 18:12).
 
-Voilà ce que « l'humilité » perd. Le mot français nomme une disposition morale, une estime modeste de soi, quelque chose qu'on cultive et qu'on peut afficher — et dès lors la promesse devient une récompense, ce que l'hébreu ne dit pas. La **ʿănāwāh** ne nomme pas une disposition : elle nomme ==une position==, la même que celle du **ʿānāw** et du **ʿānī**, et le corpus se borne à dire ==ce qui vient après elle==.
+Le verbe « s'élever » est **gāvah**, être haut. ==Ce qui se dresse va vers la brisure ; ce qui ploie va vers le poids.== Celui qui a vu tomber une branche trop haute comprend sans explication.
 
-## Quatre fois, une seule graphie, aucune dans la Torah
+Et une troisième fois : « *la suite de la **ʿănāwāh**, de la **yiřʾath YHWH**, c'est richesse, et **kāvōd**, et vie* » (*Proverbes* 22:4). Trois fois la **kāvōd** vient au bout.
 
-Le mot est rare, et sa rareté est elle-même un renseignement. Il paraît ==quatre fois== dans tout le témoin hébreu, ==toujours écrit exactement pareil==, et ==pas une seule fois dans la Torah==.
+## Cherchez-la
 
-Cela se lit bien. La Torah a le verbe **ʿānāh** en abondance — quatre-vingts emplois, dont la sentence des quatre cents ans et toute la corvée de [[Mitsřayim]]. Elle a le **ʿānī**, qu'elle protège par ses lois. Elle a même le **ʿānāw**, une fois, pour un seul homme. ==Ce qu'elle n'a pas, c'est le nom abstrait== : le mot qui désigne l'état séparément de celui qui le tient.
+Le quatrième et dernier emploi est un appel. Avant le jour de la colère, Tsəfanyāh parle à ceux qui sont déjà courbés : « *cherchez **YHWH**, vous tous, les **ʿănāwīm** de la terre… cherchez le **tsèdèq**, cherchez la **ʿănāwāh** ; peut-être serez-vous cachés* » (*Sophonie* 2:3).
 
-C'est l'ordre normal d'une langue. ==On courbe des dos bien avant d'avoir un mot pour la courbure en général==, et ce mot-là, quand il vient, vient chez ceux qui enseignent. Trois des quatre emplois sont dans un recueil de sagesse ; le quatrième est un appel d'un **nāvīʾ**.
+==Même les courbés doivent chercher à l'être.== La **ʿănāwāh** n'est donc pas un sort qu'on subit. C'est une place où l'on choisit de se tenir.
 
-==Le mot abstrait est donc tardif, et la chose est ancienne.== Une fiche qui partirait de « l'humilité » comme d'une notion prendrait le corpus par son dernier mot ; il faut le prendre par le premier, ==qui est un dos sous une charge==.
+## Un mot rare
 
-## Un mot voisin, qu'il ne faut pas compter avec celui-ci
+Quatre emplois, et pas un dans la Torah. Le verbe **ʿānāh** y est pourtant courant, et l'on y trouve aussi **ʿānī** et **ʿānāw**. La Torah parle ==de gens courbés, et de ceux qui les courbent==. Le nom de la chose, lui, se lit chez un maître de sagesse et chez un **nāvīʾ**.
 
-Un chant royal remercie **YHWH** de trois choses, et la dernière est celle-ci : *wə-ʿanwāthəkhā tařbénī* — ==et ta *ʿanwah* me fait grandir==. C'est le verset qu'on cite toujours pour établir que le mot peut être dit de **YHWH** lui-même, ce qui interdit d'y lire une petitesse : si le mot nommait un manque, il ne pourrait pas être dit de celui à qui rien ne manque.
+## Quand le mot est dit à **YHWH**
 
-Le fait est juste, et ==le mot n'est pourtant pas celui-ci==. Le témoin lui donne son propre numéro, voisin mais distinct : *ʿanwah*, et non **ʿănāwāh**. Les deux sortent de **ʿānāh** et disent la même chose ; ce sont deux formations, ==et le témoin les sépare==. La fiche le note pour que personne ne les fonde, et pour qu'on ne cherche pas ici une cinquième occurrence qui n'y est pas.
+Un chant de Dāwid remercie : « *tu m'as donné le bouclier de ton salut, ta droite me soutient, et ta ʿanwāh me fait grandir* » (*Psaumes* 18:36 (18:35)). *ʿAnwāh* est une forme sœur, un peu différente. Si elle veut dire la même chose, alors ==**YHWH** aussi se penche==, et c'est ce qui relève quelqu'un.
 
-Ce qui vaut d'être vu au passage : le même chant nous est parvenu ==deux fois==, et le second témoin écrit au même endroit du même vers non plus le nom, mais ==le verbe **ʿānāh** lui-même==, à l'infinitif avec le suffixe. Une main a écrit l'état, l'autre le geste. Ni l'une ni l'autre ne dit une petitesse : ==les deux disent quelque chose que **YHWH** fait==, et qui fait grandir celui qui le reçoit.
+Le conditionnel est nécessaire. Le même chant est copié dans le livre de *Samuel*, et le mot y est écrit autrement : *ʿănothəkhā*, qu'on peut comprendre « ta réponse » (*2 Samuel* 22:36). ==Les savants ne sont pas sûrs du mot d'origine.==
 
-## Ce qu'il reste à reprendre
+## Voir aussi
 
-Les quatre emplois du mot appartiennent à des livres que l'ONT n'a pas encore écrits. Cette fiche repose donc sur le témoin seul, et non sur une **pāřāshāh** verrouillée. ==Il faudra y revenir== quand *Mishlé* et *Tsəfanyāh* seront traduits — le mot ne bougera pas, mais ce que le corpus en montre, oui.
+**ʿānāh**, le verbe : courber. **ʿānāw** et **ʿānī**, ceux qui sont courbés. **ʿŏnī**, la charge qui courbe. **kāvōd**, le poids. **gāvah**, s'élever.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 4 emplois, *Proverbes* 15:33, 18:12, 22:4 et *Sophonie* 2:3. La forme *ʿanwāh* en a 2, *Psaumes* 18:36 (18:35) et 45:5.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֲנָוָה. Ils signalent le doute sur *Psaumes* 18:36 (18:35).
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée עֲנָוָה : le nom est formé sur le verbe « être courbé ».
 
 ## Formes
 

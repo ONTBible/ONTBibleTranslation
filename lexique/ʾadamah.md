@@ -7,17 +7,42 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Ce que le mot dit
+## La terre qu'on travaille
 
-Ce n'est ni la planète, ni le territoire, ni le paysage. L'==**ʾădāmāh**== (*ʾădāmāh* / אֲדָמָה) est ==la terre qu'on retourne== — la glaise sous l'ongle, celle qui colle aux mains, celle dont on tire du pain à condition d'y passer ses journées. L'hébreu a d'autres mots pour le reste. *ʾÈřèts* dit le pays, le territoire, ce qu'un peuple habite et ce qu'un roi gouverne. L'==**ʾădāmāh**== est plus petite et plus concrète : c'est le sol, à portée de bêche.
+Après les eaux, [[Noaḥ]] plante. Le texte l'appelle alors *ʾīsh hā-ʾădāmāh*, l'homme de l'**ʾădāmāh** : il fait une vigne (Genèse 9:20). Bien avant lui, [[Qayin]] la cultivait, et il en apportait des fruits (4:2-3).
 
-Or c'est de ce mot-là qu'est tiré celui qui désigne l'être humain — *adam*. Une lettre d'écart, et personne dans cette langue ne peut prononcer l'un sans entendre l'autre. C'est pourquoi l'ONT écrit ==l'**ʾĀdām**== plutôt que « l'homme » : le français a deux mots sans rapport, et la parenté disparaît.
+C'est ==le sol qu'on ouvre et qui nourrit==. On peut le posséder, le semer, le perdre. Pendant la famine, les gens de [[Mitsřayim]] vendent leur **ʾădāmāh** à [[Parʿoh|Pařʿoh]] contre du pain, et ils demandent de la semence « *pour que* l'**ʾădāmāh** *ne soit pas dévastée* » (47:19).
 
-Suis alors ce que le récit fait de cette parenté, parce qu'elle porte presque tout. Il est tiré d'elle. Il est mis à la ==ʿāvad==, à la servir. Quand il rompt, ce n'est pas lui qui est frappé — c'est ==elle== : le sol est allégé de sa **kāvōd**, il produira ronces et pain mêlés. Et à la fin, il y retourne : poussière, tu retourneras à la poussière.
+## Ce dont on est fait
 
-Le lien va donc dans les deux sens, et c'est ce qui étonne le plus. Quand ==Qayin== tue son frère, c'est l'==**ʾădāmāh**== qui ==ouvre la bouche== pour recevoir le sang, et c'est depuis elle que le cri monte. Le sol n'est pas un décor sur lequel des hommes agissent : il est ==partie prenante==. Il reçoit, il crie, il refuse ensuite de donner sa force à celui qui l'a versé.
+L'**ʾĀdām** en est tiré (Genèse 2:7). Il est chassé du Jardin pour la travailler (3:23). Il y retourne à la fin (3:19).
 
-C'est aussi ce qui rend la promesse d'une terre autre chose qu'une affaire de propriété. Rendre un homme à une ==**ʾădāmāh**==, c'est le remettre au rapport dont il a été tiré.
+Un psaume le dit d'un souffle : « *Sa* **řūaḥ** *sort, il retourne à son* **ʾădāmāh** » (Psaume 146:4). *Son* sol : comme on dit sa maison.
+
+L'hébreu fait entendre cette parenté, *ʾādām* et *ʾădāmāh*. L'origine du mot, elle, n'est pas certaine. On pense souvent à la couleur : *ʾādom*, rouge, comme la terre labourée.
+
+## Le sol qui ouvre la bouche
+
+[[Qayin]] a tué son frère. **YHWH** lui dit : « *La voix des sangs de ton frère crie vers moi depuis* l'**ʾădāmāh** » (Genèse 4:10). Puis : elle « *a ouvert sa bouche pour prendre les sangs de ton frère de ta main* » (4:11).
+
+Et elle répond. « *Quand tu serviras* l'**ʾădāmāh**, *elle ne te donnera plus sa force* » (4:12). ==Le sol n'est pas un décor.== Il boit, il laisse monter le cri, puis il se refuse.
+
+Après les eaux, **YHWH** se tourne vers elle : « *Je ne recommencerai plus à* qallél l'**ʾădāmāh** *à cause de* l'**ʾĀdām** » (8:21). *Qallél*, c'est alléger, retirer du poids. Elle retrouve un peu de paix.
+
+## Elle et l'ʾèřèts
+
+L'autre mot pour la terre est **ʾèřèts**, le pays, la terre sous le ciel. Les deux ne disent pas la même chose, mais ==ils se touchent souvent==.
+
+Dans les *Nombres*, Moshèh annonce que l'**ʾădāmāh** ouvrira sa bouche (16:30). Deux versets plus loin, c'est l'**ʾèřèts** qui l'ouvre (16:32). « *Toutes les familles de* l'**ʾădāmāh** » (Genèse 12:3) deviennent « *tous les* **gōyim** *de* l'**ʾèřèts** » (18:18). Et Yəḥèzqéʾl dit dix-sept fois *ʾadmath Yisřāʾél*, pour le pays entier.
+
+Les traducteurs grecs, eux, ont presque toujours écrit le même mot pour les deux : *gē*, la terre. L'ONT garde les deux mots hébreux, pour que tu voies lequel le texte a choisi.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 225 fois, dont 43 dans la *Genèse*, comptées une par une.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֲדָמָה. Le premier sens est le sol labouré ; viennent ensuite la parcelle, le pays, la terre habitée.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée אֲדָמָה. Il juge probable le lien avec le rouge.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *gē* pour 197 des 207 emplois alignés d'*ʾădāmāh*, et pour 2 135 des 2 269 d'*ʾèřèts*. Il est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Formes
 

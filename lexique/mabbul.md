@@ -7,17 +7,51 @@
 - *ou* : comme dans « loup ».
 - *bb* : on reste un instant sur la lettre.
 
-## Ce que le mot dit
+## Les eaux qu'on avait séparées
 
-Le mot n'apparaît nulle part ailleurs dans toute la Bible hébraïque. Il est réservé à un seul événement, celui des jours de ==Noaḥ==, et cette exclusivité est déjà une information : ce qui arrive là n'est comparable à rien d'autre. Ce n'est donc pas une inondation. L'hébreu a des mots pour l'eau qui monte — *nāhāř* pour le fleuve, *mayim* pour les eaux — et il ne les emploie pas ici. Le ==mabbūl== (*mabbūl* / מַבּוּל) est autre chose, et pour le voir il faut se souvenir de comment le monde a été monté.
+Souviens-toi du début. Tout était eau. Puis **ʾĔlohīm** a mis une voûte, *řāqīaʿ*, entre les eaux du dessus et les eaux du dessous, et il a rassemblé celles du dessous pour que le sol sec paraisse (Genèse 1:6-9). On habite l'espace qu'il a dégagé.
 
-Au commencement, tout est eau : le *təhōm*, l'abîme sans forme, où rien n'a de place parce que rien n'a de bord. Puis **ʾĔlohīm** sépare. Il met une voûte au milieu des eaux et repousse les unes en haut, les autres en bas ; il rassemble celles d'en bas pour que le sec paraisse. Le monde habitable n'est pas fabriqué : il est ==dégagé==, comme on assèche un terrain. Ce qui le tient n'est pas un mur, c'est ==une séparation maintenue==.
+Maintenant, regarde ce qui arrive aux jours de [[Noaḥ]] :
 
-Le ==mabbūl== est cette séparation qui lâche. Le texte le dit très exactement : les sources du grand abîme se fendent, et les écluses des cieux s'ouvrent. Les eaux d'en haut et les eaux d'en bas se rejoignent. Ce n'est pas une pluie qui dure — c'est ==le monde qui se referme== sur ce qu'il avait été avant qu'on l'ouvre. Une décréation, et le récit la raconte à l'envers de la première page, geste pour geste.
+> « *Ce jour-là se fendirent toutes les sources du grand* təhōm, *et les ouvertures des* **shāmayim** *s'ouvrirent.* » (Genèse 7:11)
 
-D'où ce qui suit, et qui n'a rien d'un simple assèchement. Une **řūaḥ** passe sur l'**ʾèřèts** — **řūaḥ** et **ʾĔlohīm**, les deux mots du deuxième verset du corpus, de nouveau ensemble. Les eaux baissent, le sec reparaît, les vivants sortent par espèces, et une bénédiction reprend : *croissez et multipliez*. Ce n'est pas la fin d'une catastrophe. C'est ==une seconde inauguration==, écrite avec le vocabulaire de la première.
+L'eau vient d'en bas. L'eau vient d'en haut. Ce n'est pas seulement une grosse pluie : ce qui était séparé se rejoint. L'hébreu a pour cela un mot à part, **mabbūl** (מַבּוּל).
 
-Et c'est pourquoi la **Bəřīth** qui vient ensuite porte tout le poids qu'elle porte : elle est la promesse que la séparation ne lâchera plus.
+## Un mot réservé
+
+Il paraît treize fois dans la Bible hébraïque. Douze sont dans l'histoire de Noaḥ et de ses fils. Les autres crues, les fleuves qui débordent, ont d'autres noms.
+
+La treizième est dans un psaume d'orage : « **YHWH** *siégeait au* **mabbūl**, *et* **YHWH** *siège,* **mèlèkh**, **lə-ʿōlām** » (Psaume 29:10). Les eaux grondent, et lui est assis.
+
+Quant à l'origine du mot, ==on ne la connaît pas==. On l'a rapproché d'un verbe hébreu qui veut dire « couler », d'un verbe akkadien qui veut dire « détruire », et d'un mot babylonien pour la crue, *bubbulu*. Rien n'est prouvé.
+
+## Le monde à l'envers, puis à l'endroit
+
+Relis ces chapitres avec la première page sous les yeux. ==La création s'y défait, puis elle est refaite==, et ce sont les mêmes mots.
+
+- Le *təhōm* du deuxième verset de la Genèse revient (7:11).
+- **ʾĔlohīm** fait passer une **řūaḥ** sur l'**ʾèřèts**, et les eaux baissent (8:1). Les deux mots étaient déjà ensemble au-dessus des premières eaux (1:2).
+- Les sources et les ouvertures se referment (8:2), et le sol sèche (8:14).
+- La parole du début est redite : « *fructifiez, devenez nombreux* », et remplissez l'**ʾèřèts** (9:1 ; comparer 1:28).
+
+Radaq, un commentateur du Moyen Âge, le disait déjà : couverte par les eaux, la terre était redevenue *thohū wā-vohū*, et après elles « *le monde a été renouvelé* ».
+
+## La promesse
+
+Alors vient la **bəřīth** : « *il n'y aura plus de* **mabbūl** » pour détruire l'**ʾèřèts** (Genèse 9:11). Bien plus tard, à un peuple qui se croit abandonné, **YHWH** rappelle ce serment : « *comme j'ai juré que les eaux de Noaḥ ne passeraient plus* […] » (Ésaïe 54:9).
+
+## Voir aussi
+
+*təhōm*, l'abîme dont les sources se fendent. *mayim*, les eaux. *tévāh*, l'arche. **bəřīth**, la promesse qui suit.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 13 fois : douze dans la Genèse, de 6:17 à 11:10, et une dans le Psaume 29:10.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מַבּוּל : « déluge », origine douteuse, avec les rapprochements proposés.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מַבּוּל : origine incertaine.
+- [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume B, à l'entrée *bubbulu* : « crue », le mot qu'emploie le code de Hammourabi quand l'eau emporte un champ.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : le grec rend **mabbūl** par *kataklusmos*, « ce qui submerge ». Notre « cataclysme » vient de là.
+- [Radaq sur *Genèse* 9:1](https://www.sefaria.org/Radak_on_Genesis.9.1), pour le monde renouvelé après les eaux.
 
 ## Source
 

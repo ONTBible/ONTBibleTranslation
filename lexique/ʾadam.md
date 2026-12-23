@@ -7,21 +7,49 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Ce que le mot dit
+## Tiré du sol
 
-Le mot pour « sol » est *ʾădāmāh* — la terre travaillée, celle qu'on retourne, pas le territoire ni la planète. Le mot pour l'être humain est ==**ʾĀdām**== (*ʾādām* / אָדָם). Une lettre d'écart, et personne dans cette langue ne peut prononcer l'un sans entendre l'autre.
+**YHWH** **ʾĔlohīm** façonne l'**ʾādām**, poussière prise de l'**ʾădāmāh** (Genèse 2:7). En hébreu, les deux mots se suivent presque : *hā-ʾādām*, *hā-ʾădāmāh*. ==L'être humain porte le nom de son sol.==
 
-C'est pourquoi l'ONT n'écrit pas « l'homme », qui n'entend rien, mais l'**ʾĀdām** — le mot hébreu lui-même, qui rend visible ce que le français efface : quand le texte dit que **YHWH** **ʾĔlohīm** le façonna de la poussière du sol concret, il ne donne pas une origine matérielle, il donne ==une parenté==. L'**ʾĀdām** et l'**ʾădāmāh** sont faits l'un pour l'autre. Il est le jardinier de ce dont il est tiré.
+Le français ne l'entend pas. Pourtant notre mot « homme » a le même secret : il vient du latin *homo*, parent de *humus*, la terre. Nous l'avons oublié. L'hébreu, lui, l'entend à chaque phrase. C'est pourquoi l'ONT garde le mot : l'**ʾĀdām**.
 
-Le verbe employé n'est pas non plus celui du premier chapitre. Là, **ʾĔlohīm** formulait et cela était. Ici, il ==façonne== — *yātsař*, le verbe du potier. Il prend en main, il pétrit, il approche son visage et souffle dans des narines. C'est le même **ʾĔlohīm**, dans une tout autre proximité.
+Est-ce la vraie origine du mot, ou un rapprochement fait à l'oreille ? Les savants en discutent. Le mot existe aussi en phénicien et en ougaritique, au sens d'« être humain ». Ce qui est sûr, c'est que le récit, lui, tient les deux ensemble.
 
-Une chose déroute et il faut la tenir : ==**ʾĀdām**== n'est pas un nom propre dans ces chapitres, et ce n'est pas non plus « un homme » par opposition à une femme. C'est ==l'être tiré du sol==, la catégorie. Il n'y a pas d'**ʾīsh** tant que personne ne se tient en face — le mot n'apparaît qu'à ce moment-là, et il apparaît en même temps que **ʾishshāh**.
+## Quelqu'un, et tout le monde
 
-Ce que la charge implique se lit dans le mandat : servir le Jardin et le garder, *ʿāvad* et *shāmař*. Ces deux verbes-là ne sont pas des mots d'agriculture. Ce sont ceux du service du sanctuaire — les mêmes qui décriront le travail des **kohănīm** dans le Tabernacle. L'==**ʾĀdām**== n'est pas un exploitant, il est un desservant.
+Le mot n'a pas de pluriel. Sur 552 emplois, tous sont au singulier. Il dit un humain, ou les humains, et c'est la phrase qui décide.
 
-Et lorsque cela se défait, la sanction porte sur la parenté elle-même : c'est l'*ʾădāmāh* qui est allégée de sa **kāvōd**, et le travail devient peine. On n'a pas puni un homme en lui retirant un privilège — on a distendu le lien entre un être et ce dont il est tiré.
+Il ne veut pas dire « un mâle ». « *Mâle et femelle il les orchestra ; il les dota, et il appela leur* **shém** : **ʾĀdām** » (Genèse 5:2). Deux êtres, un seul nom.
 
-D'un bout à l'autre du corpus, c'est le même mot. Dans les contextes légaux de *Bə-řéʾshīth* 9, *hā-ʾādām* désigne l'humanité entière, et c'est l'article, que l'hébreu écrit lui-même, qui le dit : l'ONT l'écrit **hā-ʾĀdām**.
+Le verset d'après, c'est quelqu'un : « **ʾĀdām** *vécut cent trente ans* » (5:3). L'hébreu n'a pas de majuscule pour nous prévenir. Son seul signe est l'article : *hā-ʾādām*, « l'**ʾādām** », ne peut pas être un prénom. Et même sans article, on hésite parfois : ainsi en 2:20 ou en 3:21.
+
+## Servir et garder
+
+**YHWH** **ʾĔlohīm** le place dans le Jardin « *pour le servir et pour le garder* » (Genèse 2:15) : *ʿāvad* et *shāmař*.
+
+Le premier verbe se dit très bien du travail des champs. [[Qayin]] « sert » l'**ʾădāmāh**, c'est-à-dire qu'il la cultive (4:2). Mais ==les deux verbes ensemble== reviennent ailleurs, dans les *Nombres*. Ils disent la charge des Lévites autour de la Tente (3:7-8), puis celle des **kohănīm** (18:7).
+
+Le Jardin ressemble alors à ==un lieu saint==, et l'**ʾĀdām** à celui qui y fait le service. Un autre détail va dans ce sens : après lui, ce sont des **kəřuvīm** qui gardent (3:24), et il y en a aussi sur les tentures de la Demeure (Exode 26:1). Les rabbins l'ont lu ainsi : « *pour le servir et pour le garder* », ce sont ==les offrandes==. Mais ils donnent d'abord une autre réponse : le repos du septième jour. Le verset, lui, ne tranche pas.
+
+## Quand le lien se tend
+
+Après le fruit, écoute bien à qui la phrase s'adresse. ==Ce n'est pas l'**ʾĀdām** qui est dit *ʾāřūř*. C'est l'**ʾădāmāh**, « *à cause de toi* »== (Genèse 3:17).
+
+Il mangera d'elle avec peine. Puis il y retournera, « *car c'est d'elle que tu as été pris* » (3:19). Du début à la fin, l'histoire se joue entre lui et son sol.
+
+## Fils d'ʾādām
+
+Pour dire « un humain », l'hébreu dit aussi *bèn ʾādām*, « fils d'**ʾādām** ». C'est ainsi que **YHWH** appelle Yəḥèzqéʾl, quatre-vingt-treize fois.
+
+Un psaume s'en étonne : « *Qu'est-ce que le fils* d'**ʾādām**, *que tu prennes soin de lui ?* » (Psaume 8:5). Le mot rappelle d'où l'on vient. Le psaume s'émerveille qu'on ne soit pas oublié pour autant.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 552 fois, comptées une par une.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée אָדָם. Il explique le mot par *ʾădāmāh*, cite le phénicien et l'ougaritique, et fait la comparaison avec le latin *homo* et *humus*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אָדָם, pour les deux sens : un être humain, l'humanité.
+- ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée אָדָם. Il rapporte que des savants voient dans le lien avec le sol une explication populaire.
+- [*Bəřéʾshīth Rabbāh*, 16:5](https://www.sefaria.org/Bereishit_Rabbah.16.5), un recueil rabbinique ancien, sur Genèse 2:15 : le septième jour, puis les offrandes.
 
 ## Formes
 

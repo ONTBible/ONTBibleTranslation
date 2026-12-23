@@ -10,19 +10,43 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Ce que le mot dit
+## Un demi-tour
 
-Un homme marche sur une route. Il s'arrête, il fait demi-tour, il repart dans l'autre sens. Voilà l'image entière, et le mot ne dit rien de plus : la racine *shūv* veut dire ==revenir==, et la ==təshūvāh== (*təshūvāh* / תְּשׁוּבָה) est le retour. Rien d'intérieur là-dedans. C'est un mouvement, et il se voit — on peut le constater de l'extérieur, comme on constate qu'un homme qui allait vers le nord va maintenant vers le sud.
+Un homme marche sur une route. Il s'arrête, il se retourne, il repart dans l'autre sens. Voilà l'image. Le mot vient du verbe *shūv*, ==revenir==, et la ==təshūvāh== (*təshūvāh* / תְּשׁוּבָה) est ==le retour==.
 
-D'où l'écart avec les mots que nous mettons dessus. « Repentance » désigne un sentiment : la culpabilité, le remords, quelque chose qui se passe au-dedans et que personne ne peut vérifier. « Pénitence » est pire encore, qui ajoute l'idée de ==payer== — un mérite, une satisfaction offerte pour compenser. Le corpus ne demande ni l'un ni l'autre. Il demande qu'on ==revienne==.
+Dans la Bible hébraïque, le nom ne dit presque que cela, et il le dit simplement. Il n'a que huit emplois.
 
-Ce qui suppose qu'on soit parti de quelque part, et c'est le point. La ==təshūvāh== n'est pas un progrès moral, une amélioration de soi : c'est ==le retour vers une présence quittée==. Il y avait une relation, un lieu où l'on se tenait ; on s'en est éloigné ; on y revient. Le mot présuppose la **bəřīth** — on ne revient qu'à ce dont on relevait.
+- Shəmūʾél fait sa tournée de juge, puis vient « *son retour à Řāmāh, car là était sa maison* » (*1 Samuel* 7:17).
+- Cinq fois, c'est « *le retour de l'année* », la saison où les rois repartent en guerre (*2 Samuel* 11:1 ; *1 Rois* 20:22).
+- Deux fois, dans *Job*, c'est ==une réponse== : la parole qui revient (*Job* 21:34 et 34:36).
 
-Elle appartient à la même famille que l'**ʾĕmūnāh** et la **yiřʾāh**, et les trois se tiennent : l'**ʾĕmūnāh** est l'appui qui ne cède pas, la **yiřʾāh** est la place occupée, la ==təshūvāh== est le retour à cette place quand on l'a quittée. Aucune n'est un état d'âme. Toutes sont ==des manières de se tenir==, vérifiables.
+## « Revenez »
 
-C'est pourquoi la **təvīlāh** peut en être le geste : passer par les eaux, c'est faire avec le corps le demi-tour que le mot décrit. Le mouvement rendu visible.
+Le retour vers **YHWH** est bien dans ces livres. Mais c'est ==le verbe== qui le porte, et souvent à l'impératif.
 
-Et c'est pourquoi les **nəvīʾīm** ne demandent presque jamais aux hommes de se sentir coupables. Ils leur disent : *revenez*. Le verbe est à l'impératif, et il s'adresse aux pieds.
+- « *Reviens, Yisřāʾél, jusqu'à **YHWH** ton **ʾĔlohīm*** » (*Osée* 14:2 (14:1)).
+- « *Revenez vers moi, et je reviendrai vers vous* » (*Zacharie* 1:3 ; *Malachie* 3:7).
+
+Écoute la seconde phrase. ==Le même verbe va dans les deux sens.== L'un revient, l'autre revient aussi. Ce n'est pas un coupable qui s'explique, ce sont deux présences qui se retrouvent.
+
+Plus tard, chez les rabbins, le nom **təshūvāh** prendra tout ce sens-là : le retour vers **ʾĔlohīm**. C'est le sens dans lequel l'ONT l'emploie. Il est plus jeune que la Bible hébraïque, et il pousse sur un verbe qu'elle répète partout.
+
+## Ce que nos mots y ajoutent
+
+« Repentance » fait penser à un sentiment : le regret, la culpabilité. « Pénitence » ajoute une peine à payer. Le verbe hébreu, lui, parle de ==direction==. On s'était éloigné, on revient.
+
+Il suppose donc un lieu d'où l'on est parti. On ne revient que vers quelqu'un qu'on a connu. Le *Deutéronome* met les deux dans la même phrase : « *tu reviendras jusqu'à* **YHWH** *ton* **ʾĔlohīm** », car « *il n'oubliera pas la* **bəřīth** *de tes pères* » (4:30-31). ==On peut revenir parce que le lien tient encore.==
+
+L'**ʾĕmūnāh** est de la même sorte. On la prend pour un sentiment, et l'hébreu la dit d'abord d'un corps : les mains de Mosheh, qu'on soutient, restent **ʾĕmūnāh**, fermes, jusqu'au coucher du soleil (*Exode* 17:12). ==Se retourner, tenir ferme : des gestes, avant d'être des états d'âme.==
+
+La **təvīlāh**, le passage par les eaux, peut en être le geste : le corps entre dans l'eau, et il en ressort tourné vers celui qu'il cherche.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît huit fois, lu en entier. Le verbe *shūv* y paraît 1 056 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée תְּשׁוּבָה, sous la racine שׁוב : « retour, réponse ».
+- Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, à l'entrée תְּשׁוּבָה : chez les rabbins, le retour vers **ʾĔlohīm**, par exemple dans *Avot* 4:11.
+- Eliezer Ben-Yehuda, *Thesaurus* de la langue hébraïque, à l'entrée תשובה, qui lit autrement les deux versets de *Job*.
 
 ## Formes
 
@@ -31,9 +55,3 @@ təshūvāh
 ## Source
 
 8666 · תְּשׁוּבָה
-
-Huit emplois du témoin, tous au construit ou préfixés — *li-thshūvath*,
-*utshuvato*. ==La forme absolue n'est pas attestée==, ce qui n'ôte rien au
-lemme : le corpus y dit le retour d'une année ou d'une armée, l'ONT le
-retour vers la présence. ==Le numéro dit quel mot c'est, non ce qu'il
-veut dire==.

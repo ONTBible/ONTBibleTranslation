@@ -9,19 +9,42 @@
 
 ## Le shém
 
-(*Sədom* / סְדֹם) — l'une des villes de la plaine du Yařdén.
+(*Sədom* / סְדֹם) est l'une des villes de la plaine du [[Yarden|Yařdén]]. On ne sait pas ce que veut dire son nom. ==On ne sait pas non plus où elle était.==
 
-## Ce que le corpus en fait
+La plupart des chercheurs regardent vers le midi de la mer Morte. Une colline de sel y porte un nom qui ressemble, *Jebel Usdum*. Mais ce n'est qu'une crête de sel, où aucune ville n'a pu tenir. Peut-être garde-t-elle seulement un souvenir.
 
-Sa présence ici est ==un pur repère de frontière== : la liste des limites du territoire kənaʿănī la nomme au passage, sans un mot de plus. Et c'est ce qui rend sa mention frappante quand on connaît la suite. ==Elle sera détruite en *Bə-řéʾshīth* 18-19==, avec [[ʿĂmořāh]], après le *zaʿăqāh* qui monte d'elle et l'intercession d'[[ʾAvřāhām]] — cinquante **tsaddīqīm**, puis quarante-cinq, jusqu'à dix.
+## Avant
 
-Le corpus la nomme ici ==sans charge==. Comme pour [[Bāvèl]], ==la charge s'accumule à travers le corpus== : le texte pose un nom neutre, et revient bien plus tard le remplir. C'est une manière de faire qu'il faut connaître pour lire ce chapitre : ==ne pas projeter sur la carte ce que les récits y mettront==.
+La première fois qu'on la voit de loin, elle est belle. [[Lot|Lōt]] lève les yeux sur la plaine, arrosée « *comme le jardin de* **YHWH** » (*Genèse* 13:10). Il choisit d'y aller, et plante sa tente jusqu'à Sədom. Le texte ajoute tout de suite que ses habitants sont « **řāʿīm** *et* **ḥattāʾīm** *envers* **YHWH**, *énormément* » (13:13).
+
+Puis il y a la guerre, et la ville est pillée. [[ʾAvraham|ʾAvřāhām]] la délivre, et ne veut rien garder pour lui, « *pas un fil, pas une courroie de sandale* » (14:23).
+
+## Le cri
+
+Un cri monte de la ville (*Genèse* 18:20). **YHWH** descend voir.
+
+[[ʾAvraham|ʾAvřāhām]] se tient devant lui et compte. S'il y a cinquante **tsaddīqīm** ? Quarante-cinq ? Quarante ? Il descend jusqu'à dix, et à chaque fois la réponse est la même : pour eux, je ne détruirai pas (18:32). ==Il ne s'en trouve pas dix.==
+
+Au matin, [[ʾAvraham|ʾAvřāhām]] regarde de loin. La fumée monte de la terre comme d'un four (19:28).
+
+## De quoi était faite sa faute
+
+*Genèse* 19 montre la violence contre des voyageurs. *Ézéchiel* 16:49 remonte plus haut : « *voici quelle fut la torsion de Sədom : orgueil, pain à satiété, tranquillité insouciante ; et elle ne soutenait pas la main du pauvre* ».
+
+==Elle avait tout, et elle n'a rien tendu.==
 
 ## Voir aussi
 
-Sa jumelle : [[ʿĂmořāh]], et avec elles [[ʾAdmāh]] et [[Tsevoyim|Tsəvoyīm]].
+Les villes de la plaine : [[ʿAmorah|ʿĂmořāh]], [[ʾAdmah|ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]] et [[Belaʿ|Bèlaʿ]].
 
-Où le corpus la reprend : *Bə-řéʾshīth* 13 quand Lōt y descend, *Bə-řéʾshīth* 14 pour la guerre des rois, *Bə-řéʾshīth* 18-19 pour le **mishpāt**.
+Celui qui s'y installe : [[Lot|Lōt]]. Celui qui plaide : [[ʾAvraham|ʾAvřāhām]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît trente-neuf fois.
+- [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sodom_and_Gomorrah), 1911, volume 25, pages 342 et 343, à l'article « Sodom and Gomorrah » : l'emplacement inconnu, et ce que vaut le nom de Jebel Usdum.
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sodom), éditions Zondervan, à l'article « Sodom » : le sens incertain du nom.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée סְדֹם : l'emplacement probable au midi de la mer Morte, et la liste des passages.
 
 ## Source
 

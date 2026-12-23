@@ -11,19 +11,25 @@
 
 ## Le shém
 
-(*Savtəkhāʾ* / סַבְתְּכָא) est ==peu attesté hors de cette liste== — probablement une communauté tribale de la péninsule arabique méridionale.
+(*Savtəkhāʾ* / סַבְתְּכָא) est le cinquième et dernier fils de [[Koush|Kūsh]]. ==Où vivait-il ? Personne ne le sait.==
 
-## Ce que le corpus en fait
+On a proposé des lieux d'Arabie. On a même proposé un port de Perse, de l'autre côté du golfe, à cause d'un nom un peu semblable. Un savant qui a fait le tour de la question conclut que nous n'avons pas de quoi décider. D'autres se demandent si ce nom n'est pas [[Savtaʾ|Savtāʾ]] écrit une deuxième fois par erreur.
 
-Il faut dire ce qu'il est, et ne pas dire plus.
+## Un nom gardé quand même
 
-Le corpus le nomme une fois, dans la liste des fils de [[Koush|Kūsh]], et ne le reprend jamais. Aucun *nāvīʾ* ne s'y réfère, aucun récit ne l'emploie. Sa mention ==maintient l'exhaustivité de la table== : aucun fils de [[Koush|Kūsh]] n'est laissé sans **shém**. Et c'est en soi une information sur ce que fait ce chapitre — ==il ne garde pas seulement ce qui servira==. Nommer tout le monde est le geste, même quand rien n'en découle.
+Le texte l'écrit deux fois, dans la *Genèse* et dans la copie des *Chroniques*. Il ne raconte rien sur lui.
 
-Dans un corpus où nommer c'est faire entrer dans l'ordre, ==un peuple nommé une seule fois est un peuple qui existe==.
+Pourtant quelqu'un a pris la peine de le recopier, siècle après siècle, une lettre après l'autre. ==Un **shém** dont on ne savait plus rien n'a pas été effacé.== Nous le lisons encore.
 
 ## Voir aussi
 
-Sa maison : [[Koush|Kūsh]] son père, [[Ḥām]] son grand-père ; ses frères [[Sevaʾ|Səvāʾ]], [[Ḥăwīlāh]], [[Savtāʾ]], [[Raʿamah|Řaʿmāh]].
+Sa maison : [[Koush|Kūsh]] son père, [[Ḥam|Ḥām]] son grand-père ; ses frères [[Sevaʾ|Səvāʾ]], [[Ḥawilah|Ḥăwīlāh]], [[Savtaʾ|Savtāʾ]] et [[Raʿamah|Řaʿmāh]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois : *Genèse* 10:7 et *1 Chroniques* 1:9.
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/sabteca.html), éd. James Orr, 1939, à l'article « Sabteca » : les propositions, dont celle du port de Perse, et pourquoi on ne peut pas trancher.
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sabteca), éditions Zondervan, à l'article « Sabteca » : l'idée d'une erreur de copie.
 
 ## Source
 

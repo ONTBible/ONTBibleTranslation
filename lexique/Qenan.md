@@ -9,23 +9,43 @@
 
 ## Le shém
 
-Le nom est bâti sur la racine de *qānāh* (*qānāh* / קָנָה) — obtenir, et répondre de ce qu'on tient. La même que celle de [[Qayin]]. C'est le fait qui demande d'être relevé, parce qu'il est facile à manquer et qu'il porte tout : ==un homme de la lignée de [[Shet|Shéth]] porte le nom du premier meurtrier==, à une lettre près.
+*Qénān* (*Qénān* / קֵינָן) ressemble beaucoup à [[Qayin]] : ==c'est presque le même nom, un peu allongé==. S'ils ont la même origine, il voudrait peut-être dire lui aussi « forgeron ». On n'en est pas sûr. En Arabie du sud, le même nom est celui d'une divinité.
 
-## Ce que la répétition dit
+## Deux listes qui se répondent
 
-Le corpus construit deux généalogies parallèles, et il y met délibérément des noms qui se répondent. [[Ḥanokh-fils-de-Qayin|Ḥănōkh, fils de Qayin]] et [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh, qui cheminait avec ʾĔlohīm]]. [[Lamekh-fils-de-Metoushael|Lèmèkh, fils de Məthūshāʾél]] et [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh, fils de Məthūshèlaḥ]]. [[Metoushaʾel|Məthūshāʾél]] et [[Metoushelaḥ|Məthūshèlaḥ]]. Et ici [[Qayin]] et ==Qénān==.
+La *Genèse* donne deux lignées, celle de [[Qayin]] au chapitre 4 et celle de [[Shet|Shéth]] au chapitre 5. Lis les noms à la suite, et tu entends un écho :
 
-Ce n'est pas une pauvreté d'invention : c'est ==une thèse sur l'humanité==. La glose du corpus le dit — « *l'humanité reste une, même divisée* ». Les deux lignées ne sont pas deux espèces, l'une mauvaise et l'autre bonne. Elles portent les mêmes noms, et se distinguent par ==ce qu'elles font==.
+- [[Qayin]] et Qénān ;
+- [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] et [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] ;
+- [[ʿĪřād]] et [[Yèřèd]] ;
+- [[Meḥouyaʾel|Məḥūyāʾél]] et [[Mahălalʾél]] ;
+- [[Metoushaʾel|Məthūshāʾél]] et [[Metoushelaḥ|Məthūshèlaḥ]] ;
+- [[Lamekh-fils-de-Metoushael|Lèmèkh]] et [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]].
 
-Car la différence est là, et elle est nette. La ligne de [[Qayin]] bâtit, forge, chante la vengeance. Celle de [[Shet|Shéth]] — celle de ==Qénān== — est celle où, au temps d'[[ʾĔnōsh]], ==l'on commence à invoquer le **Shém** de **YHWH**==.
+Pourquoi ? Beaucoup de chercheurs pensent qu'une même liste ancienne a circulé sous deux formes, et que la *Genèse* a gardé les deux. C'est possible. Le texte, lui, ne s'explique pas.
 
-Le même **shém** d'acquisition, deux fois. D'un côté un homme qui perd toute prise. De l'autre un maillon d'une ligne qui appelle.
+Pour le lecteur, l'effet est là. ==Les deux familles portent presque les mêmes noms, et ne racontent pas la même histoire.== L'une finit sur un chant de vengeance. L'autre mène à [[Noaḥ]].
+
+Elles viennent pourtant du même homme (*Genèse* 4:1 et 4:25), et un maître ancien les a vues se rejoindre. Rabbi Abba bar Kahana dit que [[Naʿamah|Naʿămāh]], la fille de [[Lamekh-fils-de-Metoushael|Lèmèkh]] le vengeur, devint l'**ʾishshāh** de [[Noaḥ]], le fils de l'autre. D'autres maîtres n'étaient pas d'accord. ==Pour Rabbi Abba, les deux familles sont montées dans la même arche.==
+
+## Ce que l'on sait de lui
+
+> « *Qénān vécut soixante-dix ans, et il engendra [[Mahălalʾél]].* » (*Genèse* 5:12)
+
+Il meurt à neuf cent dix ans. Aucune parole, aucun geste. Il est un maillon, et sans lui la chaîne se rompt.
 
 ## Voir aussi
 
-Sa ligne : [[ʾĔnōsh]] son père, [[Mahălalʾél]] son fils, puis [[Yèřèd]], [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], [[Metoushelaḥ|Məthūshèlaḥ]], [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], [[Noaḥ]].
+Sa ligne : [[ʾĔnōsh]] son père, [[Mahălalʾél]] son fils.
 
-Le **shém** dont il porte la racine : [[Qayin]].
+Le nom voisin : [[Qayin]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît six fois : cinq dans *Genèse* 5, une dans *1 Chroniques* 1:2.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 131 à 138, pour le lien avec Qayin et pour la comparaison des deux listes.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קֵינָן, pour la divinité d'Arabie du sud.
+- [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), le grand recueil des anciens maîtres sur la Genèse : Naʿămāh, femme de Noaḥ selon l'un, une autre Naʿămāh selon ses collègues.
 
 ## Source
 

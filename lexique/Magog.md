@@ -6,21 +6,30 @@
 
 ## Le shém
 
-(*Māgōg* / מָגוֹג) désigne ==un territoire au-delà du Caucase== — le lointain septentrion, la limite de ce que le monde connu pouvait nommer. Dans la table des nations, il n'est rien de plus : ==un **gōy** parmi d'autres==, rangé dans le registre des peuples. Le corpus ne lui donne ni gloire ni menace.
+(*Māgōg* / מָגוֹג) est un peuple du septentrion. ==Lequel ? On ne le sait pas.==
 
-## Ce que le corpus en fait
+Au premier siècle, Flavius Josèphe y voyait les Scythes, des cavaliers des steppes. Beaucoup de savants regardent plutôt vers la Lydie, à l'occident de l'Anatolie. Un de ses rois s'appelait Gygès, *Gugu* en assyrien, et ce nom ressemble à celui de Gog. *Māgōg* serait alors « le pays de Gog ». Aucune des deux idées n'est prouvée.
 
-C'est ailleurs que le **shém** prend son poids, et il vaut la peine de mesurer l'écart.
+## Un fils, puis une armée
 
-*Yəḥèzqéʾl* 38-39 fait de ==Gog de Māgōg== le nom de ==la coalition des peuples du lointain septentrion== dans l'assemblée eschatologique — la puissance qui monte de l'extrémité du monde contre la terre rassemblée. Un peuple de la carte devient donc ==une destinée qui dépasse sa géographie==. C'est ce que la table des nations rend possible : elle nomme d'abord, et les *Nəvīʾīm* reprennent ce qui a été nommé.
+Dans la table des peuples, Māgōg est ==un nom dans une liste==. Il est le deuxième fils de [[Yafet|Yèfèth]] (*Genèse* 10:2), et rien d'autre n'est dit de lui, ni en bien ni en mal.
 
-Il faut résister à la tentation de lire *Bə-řéʾshīth* 10 à travers *Yəḥèzqéʾl* 38. Ici, ==Māgōg== est un fils de [[Yafet|Yèfèth]], et rien d'autre. Ce qu'il deviendra ne rétroagit pas sur ce qu'il est.
+Le nom revient chez *Yəḥèzqéʾl*, et tout change : « *tourne ta face vers Gog, la terre du Māgōg* » (*Ézéchiel* 38:2). Gog est un chef. Il monte du fond du septentrion contre un pays qui vit tranquille, avec [[Gomer|Gomèř]] et [[Togarmah|Togařmāh]] dans ses troupes. Puis le feu tombe sur Māgōg lui-même (*Ézéchiel* 39:6).
+
+==Ne lis pas la liste à travers la vision.== Quand la table des peuples nomme Māgōg, elle ne parle pas encore de guerre. Elle présente une famille.
 
 ## Voir aussi
 
-Sa maison : [[Yafet|Yèfèth]] son père ; ses frères [[Gomèř]], [[Madai|Māday]], [[Yāwān]], [[Tūvāl]], [[Mèshèkh]], [[Tīřās]].
+Sa maison : [[Yafet|Yèfèth]] son père ; ses frères [[Gomer|Gomèř]], [[Madai|Māday]], [[Yawan|Yāwān]], [[Tuval|Tūvāl]], [[Meshekh|Mèshèkh]] et [[Tiras|Tīřās]].
 
-Où le corpus le reprend : *Yəḥèzqéʾl* 38-39, avec [[Gomèř]] et [[Togařmāh]].
+Avec lui chez *Yəḥèzqéʾl* : [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Gomer|Gomèř]] et [[Togarmah|Togařmāh]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quatre fois : *Genèse* 10:2, *1 Chroniques* 1:5, *Ézéchiel* 38:2 et 39:6.
+- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : ceux que Magog a fondés, les Grecs les appellent Scythes.
+- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/gog-and-magog), 2e éd., 2007, à l'article « Gog and Magog » : le rapprochement avec Gygès, roi de Lydie.
+- [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gog), 1911, volume 12, page 190, à l'article « Gog » : les autres noms proposés, et la prudence qu'ils demandent.
 
 ## Source
 

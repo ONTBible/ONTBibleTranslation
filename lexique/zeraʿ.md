@@ -9,25 +9,39 @@
 
 ## Ce que le mot dit
 
-*Zèřaʿ* (זֶרַע) vient de זָרַע — ==semer==. C'est ==la semence==, ce qu'on jette en terre. Et le mot ne quitte jamais cette image. Là où le français dit « descendance » — une abstraction, une lignée sur un papier —, l'hébreu dit ==ce qui a été semé et qui lèvera==.
+*Zèřaʿ* (זֶרַע), c'est ==la semence==. Le mot vient de *zāřaʿ*, semer, et il nomme d'abord ce qu'on jette dans la terre. « *Voici pour vous de la semence, et vous sèmerez le sol* » (*hé lākhèm zèřaʿ* / הֵא לָכֶם זֶרַע), dit Yōséf aux gens affamés de [[Mitsrayim|Mitsřayim]] (Genèse 47:23).
 
-## Ce que « descendance » perd
+À partir de là, il s'élargit. Il peut dire :
 
-Trois choses, et chacune compte.
+- le temps des semailles, en face de la moisson (Genèse 8:22) ;
+- la semence de l'homme (Genèse 38:9) ;
+- ceux qui naissent de quelqu'un, ses enfants et les enfants de ses enfants.
 
-==Le geste.== Une semence est jetée par quelqu'un, dans une terre qui n'est pas elle. Elle suppose un semeur et un sol. « Descendance » ne suppose rien : elle est un fait d'état civil.
+L'akkadien *zēru* a presque tous ces sens lui aussi : la graine, le champ, la semence, les descendants. L'image était commune à toute la région.
 
-==Le délai.== Ce qu'on sème ne se voit pas. Il y a un temps où il n'y a ==rien à montrer==, et où la promesse tient pourtant. C'est exactement la situation d'Avraham, à qui un *zèřaʿ* est promis pendant des décennies sans qu'un enfant paraisse.
+## Une plante qui porte déjà la suivante
 
-==L'ambiguïté de nombre.== *Zèřaʿ* est un ==collectif== : il désigne aussi bien un grain que toute la récolte. Le mot ne tranche pas entre l'unique et la multitude, et le corpus joue de cela.
+Le mot paraît dès le troisième jour. La terre produit « *de l'herbe qui porte semence, des arbres à fruit qui ont leur semence en eux* » (*ʾăshèř zařʿō vō* / אֲשֶׁר זַרְעוֹ בוֹ), Genèse 1:11. ==Chaque plante arrive avec de quoi recommencer.==
 
-## Pourquoi c'est un mot de promesse
+## Une promesse difficile à croire
 
-Regarde ce que la promesse dit vraiment : elle ne dit pas « tu auras des enfants ». Elle dit ==quelque chose est semé==, et le reste appartient au temps. Dans un monde où exister c'est tenir une fonction, un *zèřaʿ* est ==une fonction déposée qui n'a pas encore paru==. Ce qui n'est pas encore visible n'est pas pour autant absent — c'est le mot qui porte cette différence.
+[[ʾAvram|ʾAvřām]] a soixante-quinze ans, pas d'enfant, et une **ʾishshāh** stérile. **YHWH** lui dit : « *À ton* zèřaʿ *je donnerai ce pays* » (*lə-zařʿăkhā* / לְזַרְעֲךָ), Genèse 12:7.
 
-## Ce sur quoi cette fiche repose
+Les années passent. Il finit par se plaindre : « *Tu ne m'as pas donné de* zèřaʿ » (Genèse 15:3). **YHWH** le fait sortir de sa tente, la nuit : « *Compte les étoiles, si tu peux les compter. Ainsi sera ton* zèřaʿ » (Genèse 15:5).
 
-Les promesses de *Bə-řéʾshīth* 12, 15, 17 et 22, et l'emploi agricole du même mot en *Bə-řéʾshīth* 1, où les plantes portent leur *zèřaʿ* en elles-mêmes.
+[[Yitsḥaq|Yitsḥāq]] naît quand son père a cent ans (Genèse 21:5). Il aura attendu vingt-cinq ans. ==Celui qui a semé connaît cette attente : il a mis quelque chose en terre, et il n'y a encore rien à voir.== Le mot ne le dit pas de lui-même. Mais il va bien à cette histoire.
+
+## Un seul, ou une foule
+
+*Zèřaʿ* ne se met presque jamais au pluriel. On dit « la semence » pour un grain ou pour tout un sac, et de même pour les enfants.
+
+Il peut donc désigner ==un seul fils==. À la naissance de [[Shet|Shéth]], sa mère dit : « **ʾĔlohīm** *m'a accordé un autre* zèřaʿ *à la place de Hèvèl* » (Genèse 4:25). Il peut aussi désigner ==un peuple aussi nombreux que la poussière== (Genèse 13:16). Pour savoir, il faut lire la phrase.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 229 emplois y sont comptés un par un, dont 59 dans la Genèse.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée זֶרַע : semailles, graine, semence, descendance. Le seul pluriel qu'elle relève est en 1 Samuel 8:15, pour les champs ensemencés.
+- [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary) de l'université de Chicago, volume Z, 1961, à partir de la page 89, à l'entrée *zēru* : graine, terre cultivée, semence, descendants.
 
 ## Formes
 

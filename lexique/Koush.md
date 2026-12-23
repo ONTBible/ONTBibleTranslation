@@ -9,25 +9,42 @@
 
 ## Le shém
 
-(*Kūsh* / כּוּשׁ) désigne ==les terres au midi de Mitsřayim== — la Nubie, le haut Nil, ce que les anciens appelaient l'Éthiopie sans que ce soit le pays qui porte ce nom aujourd'hui. L'étymologie n'est pas donnée par le corpus, et l'ONT ne la fabrique pas.
+Remonte le Nil au-delà de [[Mitsřayim]], passe Səwénéh, la dernière ville : là commence Kūsh (*Kūsh* / כּוּשׁ). C'est ==la Nubie==, aujourd'hui le nord du Soudan. Les Grecs l'appelaient Éthiopie ; ce n'est pas le pays qui porte ce nom maintenant.
 
-## Le frère de Mitsřayim
+Le corpus n'explique pas le nom. Il était en usage chez les voisins aussi : les Égyptiens et les Assyriens disaient Kush.
 
-Fils de [[Ḥām]], avec [[Mitsřayim]] et [[Kenaʿan|Kənaʿan]]. Le corpus le range dans ce qu'il appelle ==les grandes puissances de civilisation matérielle== — celles qui bâtissent, organisent et fécondent le monde physique. Ce n'est pas un jugement : c'est ==une assignation de fonction== dans la table des nations, et le corpus la donne sans hiérarchie.
+## Un pays que l'on envie
 
-## Le père de Nimřod
+C'est ==un bout du monde== : l'empire de Perse va « *de l'Inde jusqu'à Kūsh* » (*Esther* 1:1). On en rapporte une pierre précieuse si belle que ʾIyyōv s'en sert pour dire ce que vaut la sagesse (*Job* 28:19). Yəshaʿyāhū parle de ses barques de papyrus, et de gens élancés, à la peau lisse, « *un peuple redouté au près et au loin* » (*Ésaïe* 18:2).
 
-C'est par lui que le corpus introduit un homme qui pèsera longtemps. De ==Kūsh== sort ==Nimřod==, dont *Bə-řéʾshīth* 10 dit qu'il ==commença d'être un **gibbōř** sur la Terre== — et le texte emploie là le mot des démesurés d'avant le **mabbūl**. Il fonde ==Bāvèl== et ==Nīnəwéh==, c'est-à-dire ==les deux capitales qui broieront Yisřāʾél==.
+Et ce n'est pas seulement un pays lointain. Au septième siècle avant notre ère, un roi de Kūsh règne aussi sur [[Mitsřayim]]. Le corpus le nomme : quand les Assyriens assiègent le royaume de Yəhūdāh, le bruit court que « *Tiřhāqāh, roi de Kūsh, est sorti pour te combattre* » (*2 Rois* 19:9). C'est le pharaon Taharqa. ==On a retrouvé sa pyramide.==
 
-Le corpus construit donc, par cette filiation, ==le pont entre la démesure d'avant le **mabbūl** et les empires de l'histoire==. Ce qui pesait par la force avant les eaux repèse après elles, et cette fois il a des villes.
+La femme de [[Moshèh]] est dite *kūshīth* (*Nombres* 12:1). Miřyām en parle mal, et c'est elle que **YHWH** reprend.
+
+## Dans la table des nations
+
+Il est le premier fils de [[Ḥām]], avant [[Mitsřayim]], [[Put|Pūt]] et [[Kenaʿan|Kənaʿan]] (*Genèse* 10:6).
+
+Puis vient une surprise. « *Kūsh engendra [[Nimrod|Nimřod]] ; celui-ci commença d'être un **gibbōř** sur la terre* » (*Genèse* 10:8). Or le royaume de [[Nimrod|Nimřod]] n'est pas au bord du Nil. Il commence à [[Bāvèl]], entre les deux fleuves de l'est, et de là sortent les villes de l'Assyrie (*Genèse* 10:10-11).
+
+Des savants pensent qu'il y a là ==deux Kūsh== : celui du Nil, et les Kassites, un peuple de Babylonie dont le nom sonnait presque pareil. Le texte, lui, n'en écrit qu'un. ==L'ONT garde le nom et la question.==
+
+## Ce que les prophètes en disent
+
+Le corpus ne parle pas de Kūsh comme d'un ennemi perdu. « *Kūsh tendra vite ses mains vers* **ʾĔlohīm** » (*Psaumes* 68:32 (68:31)). Et *Amos* rabat l'orgueil des siens avec lui : « *n'êtes-vous pas pour moi comme les fils des Kūshiyyīm, fils de Yisřāʾél ?* » (*Amos* 9:7).
 
 ## Voir aussi
 
 Sa maison : [[Ḥām]] son père, [[Mitsřayim]] et [[Kenaʿan|Kənaʿan]] ses frères.
 
-Ce qui sort de lui : ==Nimřod==, les **gibbořīm**, ==Bāvèl== et ==Nīnəwéh==.
+Ce qui sort de lui : [[Nimrod|Nimřod]], et avec lui [[Bāvèl]] et [[Ninweh|Nīnəwéh]].
 
-Ce qui reste à écrire : la table des nations de *Bə-řéʾshīth* 10 est écrite ; cette fiche s'enrichira quand la couche y sera portée.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 29 fois, comptées une par une.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כּוּשׁ : la vallée du Nil au sud de Syène, que les Grecs appellent Éthiopie. Il donne aussi, pour *Genèse* 10:8, l'hypothèse des Kassites (*Kaššu*).
+- [Timothy Kendall, *Jebel Barkal and Ancient Napata: An Historical Overview*](https://sites.lsa.umich.edu/jbap/wp-content/uploads/sites/934/2021/08/1-Jebel-Barkal-and-Ancient-Napata.pdf), sur le royaume de Kush au Soudan, le roi Taharqa et sa pyramide de Nuri.
+- [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, II](https://archive.org/details/LuckenbillAncientRecordsAssyria02), 1927, où les rois d'Assyrie nomment Taharqa « roi d'Égypte et de Kush ».
 
 ## Formes
 

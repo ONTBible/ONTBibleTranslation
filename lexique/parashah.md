@@ -8,29 +8,56 @@
 - *sh* : le « ch » de « chat ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Ce que le mot dit
+## Le geste du scribe
 
-Un scribe est assis devant un rouleau. Il vient d'écrire la fin d'une chose — un récit s'est accompli, une instruction a été donnée jusqu'au bout. Il ne trace pas de numéro. Il ne dessine pas de trait. Il ==laisse le reste de la ligne blanc==, et recommence à la ligne suivante.
+Un scribe est assis devant un rouleau. Il vient d'écrire la fin d'une chose : un récit s'est accompli, une instruction a été donnée jusqu'au bout. Il ne trace pas de numéro. Il ==laisse un blanc==, et reprend plus loin.
 
 Ce vide est la division. Rien d'autre.
 
-C'est ce qu'on appelle une ==pāřāshāh pəthūḥāh==, une ==pāřāshāh ouverte== : le blanc court jusqu'au bord et la suite ==s'ouvre== sur une ligne neuve. Quand la coupure est moins forte, le scribe ne descend pas — il laisse ==neuf espaces== au milieu de la ligne et continue là. C'est la ==pāřāshāh səthūmāh==, la fermée. Deux respirations, deux poids, et pas un mot pour les dire : le texte se divise ==par ce qu'il ne contient pas==.
+Quand le blanc court jusqu'au bord et que la suite part d'une ligne neuve, la **pāřāshāh** est ==ouverte==, *pəthūḥāh*. Quand la coupure est moins forte, le scribe laisse la place de neuf lettres au milieu de la ligne et continue là. Elle est ==fermée==, *səthūmāh*.
 
-Retenez le geste, parce que tout est là. La division n'est pas ==posée sur== le texte. Elle est ==dans== le texte, faite de sa matière même — l'encre absente. On ne peut pas la retirer sans réécrire le rouleau.
+La division n'est pas ==posée sur== le texte. Elle est ==dans== le texte, faite de sa matière même : l'encre absente.
 
-Le mot vient de ==פרש==, ==pāřash== : ==rendre distinct==, séparer une chose d'une autre pour qu'on la voie. Le même verbe sert quand on ==expose== clairement une affaire, quand on ==tranche== un cas obscur. Une ==pāřāshāh== n'est donc pas un segment : c'est ==ce qui a été rendu distinct== parce que ça formait un tout.
+## Un blanc par vie
 
-Et c'est pourquoi elle tombe où elle tombe. Le scribe n'a pas compté de lignes ni cherché un rythme régulier. Il a attendu ==qu'une chose soit accomplie==. Certaines ==pāřāshiyyōth== font quelques versets, d'autres plusieurs colonnes. L'irrégularité n'est pas un défaut de méthode — elle ==est== la méthode. Une division qui tomberait tous les trente versets ne dirait plus rien de ce qu'elle divise.
+Ouvre le chapitre 5 de la Genèse, la liste des pères d'avant les eaux. Après chaque « *et il mourut* », le manuscrit laisse un blanc. Après [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], qui ne meurt pas, il en laisse un aussi. ==Une vie, un blanc.==
 
-Ces blancs sont vieux. On les trouve dans les rouleaux de la mer Morte, recopiés siècle après siècle avec le même soin que les lettres. Un copiste qui déplaçait un blanc ==modifiait le texte==, et il le savait.
+Le scribe ne cherche donc pas un rythme régulier. La sentence de [[Ḥawwah|Ḥawwāh]] tient en un seul verset, entre deux blancs (Genèse 3:16). À l'autre bout, le séjour de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] chez Lāvān court de Genèse 28:10 à 32:3 sans une seule coupure. ==On ferme quand une chose est finie==, non quand la page est pleine.
 
-Il faut mesurer ce que cela veut dire pour ce que nous lisons aujourd'hui. Les ==chapitres== que porte n'importe quelle Bible ne viennent pas de là. Ils ont été ==numérotés au XIIIᵉ siècle== par un ecclésiastique de Paris, ==Stephen Langton==, pour qu'on puisse citer un passage dans une dispute d'école — un outil d'index, utile et tardif. Les versets sont plus récents encore, ajoutés au XVIᵉ par un imprimeur.
+## Ce que le mot dit
 
-Ces découpes-là sont ==posées sur== le texte, ==par-dessus== les blancs anciens qu'elles ignorent. Elles coupent parfois au milieu d'une chose en train de se faire. Et comme elles sont imprimées en gras dans la marge, elles finissent par commander la lecture : on lit « le chapitre 2 », donc on croit qu'une nouvelle affaire commence — alors que le scribe, lui, n'avait rien ouvert du tout.
+*Pāřāshāh* (*pāřāshāh* / פָּרָשָׁה) vient du verbe *pāřash*, ==rendre distinct==. C'est le mot qu'on emploie quand un cas obscur attend d'être tranché : l'homme est gardé « *jusqu'à ce que leur soit exposé* » ce que veut **YHWH** (Lévitique 24:12).
 
-L'ONT écrit ses unités selon le premier principe et non le second. Une unité se ferme quand une fonction s'accomplit, exactement comme un blanc de scribe. C'est pourquoi la septième de *Bə-řéʾshīth* recouvre ce que Langton appelle les chapitres 7 et 8 : entre les deux, rien ne s'était achevé.
+Dans la Bible, le nom ne paraît que deux fois, dans Esther, et il y désigne ==l'exposé exact== d'une affaire. C'est la tradition des scribes qui l'a donné au morceau de texte. Ben-Yehuda y voit même deux mots distincts, nés de deux racines qui se ressemblent.
 
-Le renvoi classique reste affiché à côté, parce qu'il faut bien retrouver « Genèse 9 » quand on le cherche. Mais il est là comme une ==béquille==, pas comme une charpente.
+## De vieux blancs
+
+Ces blancs sont anciens. Le grand rouleau d'Isaïe retrouvé à Qumrân, plus de mille ans avant nos manuscrits complets, marque déjà ses paragraphes ainsi.
+
+Les rabbins en ont fait une règle stricte. Un scribe ne doit pas fermer une **pāřāshāh** ouverte, ni ouvrir une fermée. ==Un rouleau où il s'est trompé ne sert plus à la lecture.== Pourtant les copies ne s'accordaient pas toutes : Maïmonide, au douzième siècle, dit avoir vu une grande confusion entre les rouleaux.
+
+## Les chapitres sont venus après
+
+Les ==chapitres== de nos Bibles ne viennent pas de là. Ils sont du treizième siècle, et on les doit à ==Stephen Langton==, un maître anglais qui enseignait à Paris. Il fallait pouvoir citer un passage et le retrouver.
+
+Les ==versets==, eux, sont anciens : la Mishnah les compte déjà. C'est leur ==numéro== qui est récent. Il se répand avec les Bibles imprimées par Robert Estienne, au seizième siècle.
+
+Ces repères sont utiles, mais ils sont posés par-dessus les blancs, et ils coupent parfois au milieu d'une chose. Le chapitre 8 de la Genèse commence quand **ʾĔlohīm** se souvient de [[Noaḥ]] : ==le manuscrit n'a aucun blanc à cet endroit==. Les eaux montent, puis baissent, et c'est un seul récit.
+
+## Ce que l'ONT en fait
+
+L'ONT compte ses unités à la manière du scribe. Une **pāřāshāh** se ferme quand une chose s'accomplit. C'est pourquoi la septième de la Genèse réunit les chapitres 7 et 8.
+
+Le renvoi habituel reste affiché à côté, pour que tu retrouves « Genèse 9 » quand tu le cherches.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Ses blancs y sont relevés un par un : 1 181 ouverts et 1 981 fermés.
+- [Maïmonide, *Mishneh Torah*, lois du rouleau de la Tōřāh, chapitre 8](https://www.sefaria.org/Mishneh_Torah%2C_Tefillin%2C_Mezuzah_and_the_Torah_Scroll.8), pour la place de neuf lettres, le rouleau à écarter et la confusion des copies. La règle est déjà dans le [Talmud, *Shabbat* 103b](https://www.sefaria.org/Shabbat.103b).
+- [*Encyclopaedia Judaica*, « Masorah »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/masorah), pour l'ancienneté de cette division et les écarts entre les traditions.
+- [F. P. Miller, *The Great Isaiah Scroll*](http://www.documentacatholicaomnia.eu/03d/sine-data,_Miller._Fred,_Great_Isaiah_Scroll_%28Photos_And_Translations%29,_EN.pdf), pour les fins de paragraphe laissées en blanc à Qumrân.
+- [*Mishnah*, *Megillah* 4:4](https://www.sefaria.org/Mishnah_Megillah.4.4), pour les versets déjà comptés. Pour Langton, la [*Catholic Encyclopedia*, 1913](https://en.wikisource.org/wiki/Catholic_Encyclopedia_%281913%29/Stephen_Langton) ; pour Estienne et son Nouveau Testament de 1551, l'[*Encyclopædia Britannica*, 1911](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Estienne).
+- ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée פָּרָשָׁה, pour les deux mots distincts. ==Klein==, *Etymological Dictionary*, rapproche au contraire les deux racines.
 
 ## Formes
 

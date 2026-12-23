@@ -11,25 +11,50 @@
 
 ## Ce que le mot dit
 
-(*kəřuvīm* / הַכְּרֻבִים) — pluriel de *kəřūv*. L'étymologie est débattue ; on la rapproche d'une racine akkadienne qui dit ==celui qui intercède== ou ==qui bénit==.
+Oublie les enfants joufflus et leurs petites ailes. Quand l'**ʾādām** est chassé du Jardin, **YHWH** **ʾĔlohīm** installe à l'orient ==les kəřuvīm== (*ha-kəřuvīm* / הַכְּרֻבִים), avec « *la flamme de l'épée qui tournoie, pour garder le chemin de l'arbre de la vie* » (Genèse 3:24).
 
-## Ce que le corpus en fait
+==Ce sont des gardes.== Un ==kəřūv== (*kəřūv* / כְּרוּב) se tient là où l'on n'entre plus.
 
-Le corpus les donne comme ==gardiens du seuil== entre le domaine divin et le domaine humain. C'est leur fonction, et elle est constante. Ils sont placés à l'orient du Jardin avec ==la flamme de l'épée tournoyante==, pour garder le chemin de l'arbre de la Vie. Ils seront brodés sur le voile du Mishkān, et sculptés au-dessus de l'arche.
+## Où on les rencontre
 
-==Ils marquent toujours une limite qu'on ne franchit pas.==
+Suis-les dans le texte : ils sont presque toujours ==à la limite== entre le lieu de **YHWH** et le nôtre.
 
-Et il faut se garder de l'imagerie qui s'y est attachée. Ce ne sont ni des enfants ailés ni des figures douces : ==ce sont des gardes==, et *Yəḥèzqéʾl* les décrira comme des êtres à quatre faces sous le trône.
+- Ils sont figurés sur le voile du Mishkān, celui qu'on ne passe pas (Exode 26:31).
+- Deux ==kəřuvīm== d'or se font face au-dessus de l'arche. Leurs ailes la couvrent. C'est « *d'entre les deux* kəřuvīm » que **YHWH** parle à Moshèh (Exode 25:20-22).
+- Dans la maison bâtie par Shəlomoh, deux autres, hauts de dix coudées, touchent les murs de leurs ailes (1 Rois 6:23-27). On en a sculpté aussi tout autour, entre des palmiers et des fleurs (1 Rois 6:29).
+
+## Un siège, et un char
+
+Ils ne font pas que garder. On dit de **YHWH** qu'il « *siège sur les* kəřuvīm » (1 Samuel 4:4). Et quand il descend au secours de Dāwid, « *il monta sur un* kəřūv *et vola* » (Psaumes 18:11 (18:10)).
+
+Garder le seuil, porter celui qui est derrière : c'est toujours ==se tenir au plus près de lui==.
+
+## À quoi ressemblent-ils ?
+
+Le texte ne donne pas partout la même figure. Ils ont des ailes. Sur les murs de la maison que voit Yəḥèzqéʾl, ils ont ==deux visages== (Ézéchiel 41:18). Dans sa grande vision, ils en ont ==quatre== (Ézéchiel 10:14), et il lui faut du temps pour comprendre ce qu'il regarde : « *et je sus que c'étaient des* kəřuvīm » (Ézéchiel 10:20).
+
+Les peuples voisins connaissaient des êtres semblables, faits de plusieurs vivants à la fois, et les postaient aux portes de leurs temples.
+
+## D'où vient le mot
+
+On ne le sait pas avec certitude. Le rapprochement le plus suivi est avec l'assyrien *kurību* : une statue de gardien au corps composite. Le roi Assarhaddon raconte qu'il en a placé à l'entrée du sanctuaire d'Assur, face à face.
+
+*Kurību* vient d'un verbe qui veut dire prier, bénir. On a donc parfois traduit ==kəřūv== par « celui qui intercède ». Le texte hébreu ne montre pourtant jamais un ==kəřūv== qui prie pour quelqu'un.
 
 ## Voir aussi
 
-Ce qu'ils gardent : le chemin de l'arbre de la Vie, à l'orient du Jardin.
+[[ʿEden|ʿÉdèn]] et [[gan|le Jardin]], dont ils gardent le chemin. **Malʾākh**, une autre catégorie d'êtres, qui se définit par l'envoi et non par la garde.
 
-Ceux qui gardent avec eux : [[Mīkhāʾél]], posté à la garde.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît 91 fois, dont 31 chez Yəḥèzqéʾl.
+- [Alice Wood, « כְּרוּב »](https://sahd-online.com/words/krub/), *Semantics of Ancient Hebrew Database*, 2014, revu en 2026. Elle tient l'origine pour incertaine, le lien avec *kurību* pour possible, et la garde de l'espace consacré pour leur fonction première.
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume K, page 559, à l'entrée *kurību* : « figure d'un génie protecteur, aux traits non humains ». Les inscriptions d'Assarhaddon y sont citées.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כְּרוּב, pour le classement des emplois.
 
 ## Formes
 
-keruvim · kəřuvīm
+keruvim · kəřuvīm · kəřūv
 
 ## Source
 

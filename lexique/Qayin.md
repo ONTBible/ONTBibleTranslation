@@ -9,49 +9,61 @@
 
 ## Le shém
 
-Un troupeau change de main. L'homme qui le reçoit ne l'a pas fabriqué, il ne l'a pas trouvé — il l'a ==obtenu==, et désormais il en répond. C'est le geste que dit *qānāh* (*qānāh* / קָנָה) : ==passer de ne pas avoir à avoir==, et se trouver lié à ce qu'on tient.
+Sa mère vient de l'enfanter, et elle dit :
 
-Le verbe ne dit ni l'achat ni la propriété au sens où nous l'entendons. Le français « acquérir » évoque une transaction, un bien qui entre dans un patrimoine ; l'hébreu pense plus large et plus engageant. *Qānāh* sert pour le bétail qu'on obtient, pour le champ qu'on reprend, ==et pour ce que **YHWH** fait quand il se constitue un peuple==. Le même verbe dit la main qui se referme sur une chose et la souveraineté qui s'établit sur elle.
+> « *J'ai obtenu un **ʾīsh** avec **YHWH**.* » (*Genèse* 4:1)
 
-C'est pourquoi le corpus l'emploie du haut vers le bas sans changer de mot. **ʾÉl ʿÈlyōn** est nommé (*qonéh shāmayim wā-ʾāřèts* / קֹנֵה שָׁמַיִם וָאָרֶץ) — celui qui a *qānāh* les Cieux et la Terre. Non « le propriétaire du ciel », ce qui n'aurait aucun sens dans ce monde : ==celui qui les a fondés et qui en répond==. Fonder et maîtriser sont une seule opération, et l'hébreu n'a pas besoin de deux mots là où le français en exige deux.
+En hébreu, « j'ai obtenu » se dit *qānīthī* (*qānīthī* / קָנִיתִי). *Qayin* (*Qayin* / קַיִן) fait entendre ce verbe. ==C'est l'enfant obtenu.==
 
-Voilà ce qu'un **shém** bâti sur cette racine met sur les épaules de qui le porte. Il ne dit pas « le possesseur ». Il dit ==celui qui a été obtenu==, ou ==celui par qui l'on obtient== — l'hébreu laisse les deux ouverts, et le texte ne tranche pas.
+Le verbe *qānāh* (*qānāh* / קָנָה) est large. Il sert pour un champ qu'on achète (*Genèse* 33:19). Il sert aussi pour **YHWH**, qui « s'est acquis » un peuple (*Exode* 15:16), et pour **ʾÉl ʿÈlyōn**, *qonéh* du **shāmayim** et de l'**ʾèřèts** (*Genèse* 14:19). Là, il veut dire à la fois « celui qui a fondé » et « celui à qui cela appartient ».
 
-## Le premier fils
+La fin de la phrase est difficile. « Avec **YHWH** » se comprend d'ordinaire « avec l'aide de **YHWH** », mais la tournure n'a guère de parallèle. La Septante écrit : « par **ʾĔlohīm** ».
 
-Une femme vient d'enfanter, la première fois que cela arrive. Elle sort du Jardin depuis peu, elle a entendu ce qui a été dit de la douleur, et elle tient un enfant vivant dans les bras. Ce qu'elle fait alors est un acte, pas une émotion : ==elle nomme==. Elle dit (*qānīthī ʾīsh ʾèth-YHWH* / קָנִיתִי אִישׁ אֶת־יְהוָה) — j'ai obtenu un **ʾīsh** avec **YHWH** — et le **shém** qu'elle pose sort du verbe même de sa phrase.
+## Le nom d'un forgeron ?
 
-C'est presque unique dans le corpus. Ailleurs un **shém** est donné et le texte laisse le lecteur en chercher le sens ; ici ==la nomination et son explication tombent dans le même souffle==. La mère dit ce qu'elle a fait, et l'enfant s'appellera de ce qu'elle a dit.
+Le jeu avec *qānīthī* est un jeu de sons. L'origine du mot est sans doute ailleurs. En arabe et en araméen, un mot de la même forme veut dire ==« forgeron »==. L'un des descendants de Qayin s'appelle justement [[Tūval-Qayin]], et il travaille le bronze et le fer.
 
-Il faut entendre ce que la phrase ose. Hors du Jardin, après la rupture, elle déclare avoir obtenu ==avec YHWH== — la préposition est difficile et l'hébreu la laisse trouble, mais dans toutes ses lectures elle affirme que ==l'ordre continue de produire==. Le premier acte humain après la sentence est une acquisition, et elle est nommée devant **YHWH**.
+En hébreu, *qayin* est aussi un nom commun, une seule fois : c'est la lance d'un guerrier (*2 Samuel* 21:16). Et c'est le nom d'un peuple du désert, les [[Qeni|Qénites]] : dans *Nombres* 24:21-22, Bilʿām s'adresse à eux et les appelle *Qāyin*.
 
-## Ce que le récit fait de son shém
+## Les deux tributs
 
-Et le texte le retourne, méthodiquement.
+Qayin travaille le sol, [[Hèvèl]] garde le petit bétail. Chacun apporte une *minḥāh* (*minḥāh* / מִנְחָה), le présent qu'on fait à plus grand que soi. **YHWH** regarde celle de [[Hèvèl]] et ne regarde pas la sienne. Le visage de Qayin tombe.
 
-Il apporte une *minḥāh* (*minḥāh* / מִנְחָה) — un tribut de vassal — prise du fruit du sol qu'il travaille. Elle n'est pas regardée. Son visage tombe, et **YHWH** lui parle avant qu'il ait rien fait, pour lui dire que la **ḥattāʾth** est tapie à sa porte, qu'elle le désire, ==et que lui doit la gouverner==. Le verbe est (*māshal* / מָשַׁל) : régner sur un domaine. On ne lui demande pas de résister à une tentation ; on lui rappelle une charge.
+Alors **YHWH** lui parle, ==avant qu'il ait rien fait==. La **ḥattāʾth** est couchée à ta porte, lui dit-il ; son désir se porte vers toi, « *et toi, tu la gouverneras* » (*Genèse* 4:7). Le verbe est *māshal* (*māshal* / מָשַׁל), celui d'un chef sur un domaine.
 
-Il ne la tient pas. Et la sentence qui suit défait son **shém** pièce par pièce : le sol qu'il travaillait ne lui rendra plus sa force, il sera (*nāʿ wā-nād* / נָע וָנָד) — mouvant et errant. ==Celui dont le nom dit « j'ai obtenu » perd toute prise sur ce qu'il tenait.==
+Il ne la gouverne pas. Il se lève contre son frère, dans le champ, et le tue.
 
-Le texte ne moralise nulle part. Il laisse le nom et le destin se contredire, et c'est là tout le commentaire.
+## Ce que veut dire le signe
 
-## Ce qu'il fonde quand même
+La sentence touche ce qu'il était : le sol qu'il travaillait ne lui donnera plus sa force. Il sera (*nāʿ wā-nād* / נָע וָנָד), mouvant et errant. ==Celui dont le nom dit « j'ai obtenu » n'a plus rien qui tienne.==
 
-La suite est ce que le récit a de plus étrange, et il faut la lire sans l'adoucir.
+Il a peur d'être tué à son tour. C'est là qu'arrive le fameux signe, et on le comprend souvent à l'envers :
 
-Cet homme sans prise ==bâtit une ville== — la première du monde — et lui donne le **shém** de son fils [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], qui veut dire *inauguration*. Celui qui ne peut plus tenir la terre pose ==ce qui ne bouge pas== et l'appelle du nom de la mise en service.
+> « **YHWH** *mit un signe à Qayin, pour que quiconque le trouverait ne le frappe pas.* » (*Genèse* 4:15)
 
-Et sa lignée donne au monde trois choses que le corpus nomme ensemble : la tente et les troupeaux par [[Yāvāl]], la lyre et la flûte par [[Youval|Yūvāl]], le bronze et le fer par [[Tūval-Qayin]] — dont le **shém** porte encore le sien, sept générations plus bas. Elle s'achève sur [[Lamekh-fils-de-Metoushael|Lèmèkh]], qui chante avoir tué pour une blessure et se promet soixante-dix-sept fois la protection que **YHWH** avait posée sur son ancêtre.
+==Le signe n'est pas une marque de honte : il protège.== Le texte ne dit pas à quoi il ressemblait.
 
-Le premier obtenu n'a rien gardé, et tout ce que les hommes tiennent vient de sa maison.
+## Ce qu'il fonde
+
+Qayin s'établit au pays de [[Nōd]]. Puis il bâtit une ville, ==la première que le texte nomme==, et lui donne le **shém** de son fils [[Ḥanokh-fils-de-Qayin|Ḥănōkh]].
+
+À la septième génération, en comptant la sienne, sa famille donne trois commencements : la tente et les troupeaux avec [[Yāvāl]], la lyre et la flûte avec [[Youval|Yūvāl]], le bronze et le fer avec [[Tūval-Qayin]]. Leur père [[Lamekh-fils-de-Metoushael|Lèmèkh]] chante qu'il a tué pour une blessure : « *Qayin sera vengé sept fois, et [[Lamekh-fils-de-Metoushael|Lèmèkh]] soixante-dix-sept* » (*Genèse* 4:24).
 
 ## Voir aussi
 
-Sa maison : [[Ḥawwāh]] qui le nomme, [[Hèvèl]] son frère, [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] son fils, et [[Nōd]] où il s'établit.
+Sa maison : [[Ḥawwāh]] sa mère, [[Hèvèl]] et [[Shet|Shéth]] ses frères, [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] son fils.
 
-Ce que sa lignée donne au monde : [[Yāvāl]] et la tente, [[Youval|Yūvāl]] et la lyre, [[Tūval-Qayin]] et le fer — dont le **shém** porte encore le sien sept générations plus bas. Elle s'achève sur [[Lamekh-fils-de-Metoushael|Lèmèkh]].
+Là où il va : [[Nōd]], à l'orient d'[[ʿÉdèn]].
 
-Ce que son **shém** touche ailleurs : *qānāh* revient pour **ʾÉl ʿÈlyōn**, *qonéh shāmayim wā-ʾāřèts*, en *Bə-řéʾshīth* 14 — le même verbe, du haut vers le bas.
+Le peuple qui porte le même nom : les [[Qeni|Qénites]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Son nom y paraît seize fois, toutes dans *Genèse* 4.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קַיִן, pour la lance, pour le peuple et pour le lien avec le métier de forgeron ; à l'entrée קָנָה, pour les emplois du verbe.
+- [*Encyclopaedia Judaica*, « Cain »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cain), qui traduit le nom par « forgeron » et rappelle que le signe protège.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 102 à 113, sur la phrase difficile de *Genèse* 4:1, sur le signe et sur les Qénites.
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN04.htm), *Genèse* 4:1.
 
 ## Source
 

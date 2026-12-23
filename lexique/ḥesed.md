@@ -10,17 +10,42 @@
 
 ## Ce que le mot dit
 
-Deux hommes ont conclu une **bəřīth**. Des années passent. L'un tombe, l'autre pouvait ne rien faire — personne ne le lui aurait reproché, l'affaire était vieille. Il vient quand même, il paie, il tient. Ce qu'il a fait là s'appelle ==ḥèsèd== (*ḥèsèd* / חֶסֶד).
+Dāwid est devenu roi. Son ami Yəhōnāthān est mort depuis des années, et la famille de cet ami est celle de son ancien ennemi. Personne ne lui demande rien. Pourtant il pose la question : « *reste-t-il encore quelqu'un de la maison de Shāʾūl, que je fasse avec lui du ḥèsèd, à cause de Yəhōnāthān ?* » (2 Samuel 9:1).
 
-Le mot ne dit ni la gentillesse ni la générosité. Il dit ==la fidélité à l'intérieur d'un lien== — tenir parole et agir pour le bien de l'autre, dans la durée, parce qu'on est lié à lui.
+On trouve un fils, infirme des deux pieds. Dāwid lui rend les terres de sa famille et le fait manger à sa table tous les jours. Il y avait une promesse : autrefois, Yəhōnāthān lui avait demandé de ne jamais retirer son ḥèsèd à sa maison (1 Samuel 20:15).
 
-Ce dernier point est la clé, et c'est lui qui écarte nos trois traductions. « Bonté » est trop faible : elle décrit un caractère aimable, elle ne suppose aucun engagement. « Miséricorde » suppose au contraire un supérieur qui s'abaisse par pitié — or le ==ḥèsèd== est ==dû==, à l'intérieur du lien, il n'est pas une faveur. Et « grâce » est le contresens le plus lourd : c'est une catégorie théologique tardive, la faveur ==imméritée==, qui pose exactement l'inverse — que rien n'était dû.
+Voilà le ==ḥèsèd== (*ḥèsèd* / חֶסֶד) : ==faire du bien à quelqu'un à qui l'on tient, et ne pas cesser==.
 
-Le ==ḥèsèd== ne se comprend donc jamais tout seul. Hors d'une **bəřīth**, il ne veut rien dire. C'est ce qui le lie à l'**ʾĕmūnāh**, l'appui qui tient, et à la **tsədāqāh**, l'ordre juste : trois mots pour trois façons de se tenir dans une structure qu'un autre a dressée.
+## Cela se fait, et cela se fait à deux
 
-Et il se dit dans les deux sens, ce qui surprend toujours. **YHWH** a du ==Ḥèsèd== envers les siens — c'est même sa qualité la plus répétée dans les *Təhillīm*, où le refrain revient que son ==Ḥèsèd== dure *lə-ʿōlām*, plus loin que le regard ne porte. Mais ==Řūth== en a envers ==Noʿŏmī==, une belle-mère sans ressources qu'elle n'était plus tenue de suivre. La même loyauté, du haut vers le bas et de l'homme vers l'homme.
+En hébreu, on ne dit pas surtout qu'on ressent du ḥèsèd. On dit qu'on le ==fait==, et qu'on le fait ==avec== quelqu'un. Il suppose un lien : la famille, l'amitié, l'hospitalité, un serment, une **bəřīth**.
 
-Son premier emploi dans le corpus tient en une phrase de fuyard. ==Lōt== sort de ==Sədom== et dit que le ==ḥèsèd== qu'on lui a fait a ==gardé sa nèfèsh== — sa vie même, au sens concret. Ce n'est pas une politesse : quelqu'un a tenu, et il est vivant.
+Celui qui en a reçu est censé en rendre. Řāḥāv a caché les deux envoyés sur son toit, et elle leur demande aussitôt de jurer : « *j'ai fait avec vous du ḥèsèd ; vous aussi, faites-en avec la maison de mon père* » (Josué 2:12).
+
+## Pourquoi nos mots manquent
+
+- ==« Bonté »== est proche, mais on peut être bon avec un passant. Le ḥèsèd ==tient dans la durée==.
+- ==« Miséricorde »== vient du latin. Elle fait penser à un puissant qui a pitié. Or le ḥèsèd va aussi d'une pauvre à une pauvre.
+- ==« Grâce »== fait penser à un cadeau que rien n'appelait. Le ḥèsèd, lui, ==répond à un lien==.
+
+## Du haut vers le bas, et d'égal à égal
+
+Le mot est le même pour **YHWH** et pour les hommes.
+
+« *Car son **Ḥèsèd** est **lə-ʿōlām*** » : ce refrain revient 42 fois dans la Bible, et le psaume 136 le répète à chacun de ses versets. Plus loin que l'œil ne porte, il tient encore.
+
+Et Noʿŏmī, veuve, sans fils, dit à ses deux belles-filles : « *que **YHWH** fasse avec vous du ḥèsèd, comme vous en avez fait avec les morts et avec moi* » (Ruth 1:8). ==Elle demande à **YHWH** de faire ce que deux jeunes veuves ont déjà fait.==
+
+## La première fois
+
+Le mot paraît d'abord dans la bouche d'un homme qui fuit. [[Lot|Lōt]] sort de [[Sedom|Sədom]] et dit : « *tu as fait grand le ḥèsèd que tu as fait avec moi, en gardant en vie ma **nèfèsh*** » (Genèse 19:19). Quelqu'un l'a pris par la main, et il est vivant.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 245 fois, dont 127 dans les Psaumes.
+- [Jakub M. Pogonowski, « חֶסֶד ḥèsed »](https://pthu.github.io/sahd/words/chesed/), dans *Semantics of Ancient Hebrew Database*, 2025. Il compte aussi 245 emplois. Il montre que le mot suppose une relation, qu'on y attend un retour, et qu'il désigne d'abord des actes. L'origine du mot est inconnue.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֶסֶד : « bonté, bienveillance », entre les hommes et de Dieu envers les hommes.
+- ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet MACULA. Sur 158 emplois comparés, elle écrit *eleos*, « pitié », 142 fois ; c'est par là que « miséricorde » est arrivé jusqu'à nous. L'alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Formes
 

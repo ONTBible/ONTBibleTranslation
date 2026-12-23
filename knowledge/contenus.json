@@ -502,7 +502,7 @@
       "sources": [
         {
           "fichier": "lexique/qahal.md",
-          "ancre": "Le verbe s'écrit comme le nom, et c'est le mot lui-même qui l'explique",
+          "ancre": "Le verbe s'écrit avec les mêmes lettres",
           "empreinte": "98f66db2d92b3848",
           "empreinte_le": "2026-09-18",
           "commit": "68c78491f357"
@@ -930,7 +930,7 @@
     {
       "id": "KB-0028",
       "domaine": "decisions",
-      "titre": "Geveret et gevirah : arbitrage documenté",
+      "titre": "Geveret et gevirah : deux mots voisins",
       "aliases": [
         "geveret",
         "gevirah",
@@ -944,7 +944,7 @@
       "sources": [
         {
           "fichier": "lexique/geveret.md",
-          "ancre": "Ce que cette fiche doit déclarer, et qui reste à trancher",
+          "ancre": "Deux mots voisins",
           "empreinte": "447f9958eb2fb834",
           "empreinte_le": "2026-09-18",
           "commit": "68c78491f357"

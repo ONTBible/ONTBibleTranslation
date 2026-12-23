@@ -11,17 +11,30 @@
 
 ## Le shém
 
-(*ʾÉl Pāʾřān* / אֵיל פָּארָן). *ʾÉl* peut être ici ==le grand arbre== — comme dans *ʾélōn* — ou le nom divin. ==Pāʾřān== est le désert au midi. ==Le térébinthe de Pāʾřān==, ou ==**ʾÉl** de Pāʾřān== : le corpus ne tranche pas.
+(*ʾÉl Pāʾřān* / אֵיל פָּארָן). Le second mot est le désert de [[Pāʾřān]]. Le premier est ==un grand arbre== : la vieille traduction grecque dit « *le térébinthe de Faran* ».
 
-## Ce que le corpus en fait
+À l'oreille, on pourrait croire entendre le nom divin **ʾÉl**. L'œil corrige : ici le mot s'écrit אֵיל, avec un yod au milieu, et non אֵל. Imagine donc un arbre assez grand, dans un pays assez vide, pour qu'==un lieu s'appelle par son arbre==.
 
-C'est ==le point le plus méridional== atteint par la coalition, et le texte précise qu'il est ==près du désert==. L'itinéraire de cette campagne décrit donc ==un grand arc== : de [[Shinʿāř]] au septentrion-orient, jusqu'au désert du midi, puis remontée vers [[ʿÉn Mishpāt]] et la vallée de [[Siddīm]]. Ce tracé n'est pas une fioriture. Il montre que la coalition ==nettoie la route== avant de frapper les cinq villes révoltées — c'est une opération, pas un raid.
+## Là où l'armée fait demi-tour
+
+« *… jusqu'à ʾÉl Pāʾřān, qui est au bord du désert* » (*Genèse* 14:6). Le verset suivant commence par « *ils revinrent* ». ==C'est le point le plus au midi de toute la campagne.==
+
+Suis l'itinéraire. Les rois descendent à l'orient du [[Yařdén]], par [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], [[Hām]], [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]] et [[Séʿīř]]. Ils touchent ʾÉl Pāʾřān. Puis ils remontent par [[ʿÉn Mishpāt]] et [[Ḥatsatson-Tamar|Ḥatsətson Tāmāř]], jusqu'à la vallée de [[Siddīm]].
+
+Quel détour ! Les villes révoltées étaient bien plus près. Le texte ne dit pas pourquoi l'armée passe si loin. On a pensé qu'elle voulait tenir la route des caravanes, vers la mer Rouge. ==C'est une hypothèse.==
 
 ## Voir aussi
 
-Ce qu'il borne : l'expédition, à son point le plus méridional.
-
 Le désert dont il porte le nom : [[Pāʾřān]].
+
+Les étapes voisines : [[Séʿīř]] avant, [[ʿÉn Mishpāt]] après.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît une seule fois.
+- [La Septante, *Genèse*](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82), la vieille traduction grecque, au verset 14:6 : « *le térébinthe de Faran* ».
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֵיל פָּארָן : le même arbre, et un port au fond du golfe d'Élath.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 261-262 : le détour de l'armée, l'hypothèse des caravanes, et l'identification avec Élath, dont les preuves sont minces.
 
 ## Source
 

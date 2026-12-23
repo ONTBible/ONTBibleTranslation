@@ -10,42 +10,44 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Un scribe devant deux fois le même mot
+## Deux fois le même mot ?
 
-Tibériade, vers l'an neuf cent. Un homme ajoute les points-voyelles sous un texte qu'on lit depuis mille ans sans eux. Son geste est devenu machinal : arrivé aux quatre lettres, il pose dessous les voyelles d'**ʾĂdonāy**, parce que c'est ce qu'on prononce à cette place depuis le Second Temple.
+Quand on lit la Bible à voix haute, on ne dit pas le Nom. À la place de **YHWH**, on dit **ʾĂdonāy**. Au Moyen Âge, à Tibériade, les gardiens du texte ajoutent les voyelles. Sous les quatre lettres du Nom, ils mettent celles du mot qu'il faut dire.
 
-Il arrive à אֲדֹנָי יְהוה — et il s'arrête. ==**ʾĂdonāy** est déjà écrit==, juste devant, en toutes lettres. Poser sa consigne habituelle donnerait *« **ʾĂdonāy** **ʾĂdonāy** »*, que personne ne dit. Il change alors d'instruction et pose les voyelles d'**ʾĔlohīm**. Celui qui lira verra יְהוִה, reconnaîtra le pointage, et dira *« **ʾĂdonāy** **ʾĔlohīm** »*.
+Mais ici, **ʾĂdonāy** est déjà écrit juste à côté : אדני יהוה. Il faudrait lire « **ʾĂdonāy** **ʾĂdonāy** ». ==Alors ils changent les voyelles.== Sous le Nom, ils mettent celles d'**ʾĔlohīm** : יְהוִה. Et on lit « **ʾĂdonāy** **ʾĔlohīm** ».
 
-## Ce que le témoin prouve, et sans une exception
+## Trois cent six fois
 
-    306 emplois sur 306 ont ʾĂdonāy adjacent
+Le Nom porte ces voyelles-là 306 fois. Chaque fois, **ʾĂdonāy** est son voisin :
 
-    301 fois   devant     אֲדֹנָי יְהוִה
-      5 fois   derrière   יְהוִה אֲדֹנָי    Təhillīm 68, 109, 140, 141 · Ḥăvaqqūq 3
+- 301 fois devant : אֲדֹנָי יְהוִה ;
+- 5 fois derrière : יְהוִה אֲדֹנָי (Habacuc 3:19 ; Psaumes 68:21 (68:20) ; 109:21 ; 140:8 ; 141:8).
 
-==Ce n'est donc pas la précédence qui déclenche le changement, c'est le voisinage.== Devant ou derrière, le scribe voit venir la répétition et l'évite.
+Il y a des versets où les deux mots se touchent sans former un seul nom. Là, rien ne change. « **YHWH** *m'a abandonnée*, dit Tsiyyōn, *et* **ʾĂdonāy** *m'a oubliée* » (Ésaïe 49:14) : le Nom garde ses voyelles habituelles.
 
-Et voilà ce qu'il faut en retenir : ==aucun autre mot du corpus ne change de voyelles selon ce qu'il a à côté de lui==. Un nom ne fait pas cela. Une consigne adressée au lecteur, si. Le pointage qu'on lit ici n'appartient pas au Nom — il appartient à la lecture du Nom.
+## Ce n'est pas un second Nom
 
-## Pourquoi ce n'est pas un second Nom
+Les consonnes sont les mêmes, quatre sur quatre. Ce qui change est ==une consigne pour celui qui lit==. Ces voyelles ne disent pas comment le Nom se prononçait. Elles disent quel mot mettre à sa place.
 
-Les lexiques donnent `3069` à cette forme, quand le Nom porte `3068`. Deux numéros, et il serait tentant d'en conclure deux mots : c'est ce que l'ONT fait ailleurs, pour **dèvèq** contre **dāvaq**, ou pour les deux **Mōřèh**.
+## Dans la bouche d'ʾAvřām
 
-Ici, non. ==Les consonnes sont les mêmes, quatre sur quatre.== Ce qui diffère est un appareil ajouté mille ans après la rédaction, et qui ne prétend pas noter le Nom — il note ==ce qu'il faut dire à sa place==. Le numéro dit quel mot c'est, il ne dit pas ce qu'il veut dire. Il ne dit pas non plus qu'il y en a deux.
+La première fois, c'est la nuit d'une promesse. [[ʾAvřām]] n'a pas d'enfant. Il répond : « **ʾĂdonāy** **YHWH**, *que me donneras-tu ? Je m'en vais sans enfant* » (Genèse 15:2). Puis, quand la terre lui est promise : « **ʾĂdonāy** **YHWH**, *à quoi saurai-je que j'en hériterai ?* » (15:8).
 
-## Là où [[ʾAvřām]] l'emploie
+*ʾĂdonāy* vient du mot du serviteur, *ʾādōn*, le maître. C'est à son maître qu'on peut demander : que me donneras-tu ? Il questionne, et il ne part pas.
 
-*Bə-řéʾshīth* 15, deux fois — au v.2 et au v.8, la même adresse à l'ouverture et au milieu. La scène est celle d'un homme sans enfant à qui l'on promet une descendance, et qui demande une garantie. Le titre qu'il choisit n'est pas celui de la puissance ni celui de l'ordre : c'est celui du ==maître de maison==, **ʾĂdonāy**, celui dont on dépend et devant qui l'on peut réclamer son dû. ==Il ne conteste pas, il demande des comptes==, et c'est ce que le titre lui permet.
+## La voix de Yəḥèzqéʾl
 
-Que le Nom porte là un pointage d'emprunt ne le gêne pas. Il parle ; c'est nous qui lisons.
-
-## Ce sur quoi cette fiche repose
-
-Le texte du témoin — 306 emplois relevés dans `sources/he-wlc/` — et les deux versets de *Bə-řéʾshīth* 15, seule **pāřāshāh** écrite à ce jour qui porte la forme. Elle sera reprise : *Yəḥèzqéʾl* l'emploie plus de deux cents fois à lui seul, et il n'est pas écrit.
+Plus des deux tiers des emplois sont dans un seul livre : 217 fois dans *Ézéchiel*. Le plus souvent, le prophète ouvre ainsi : *koh ʾāmař **ʾĂdonāy** **YHWH***, « ainsi parle **ʾĂdonāy** **YHWH** ». La formule y revient 122 fois.
 
 ## Voir aussi
 
-**ʾĂdonāy**, le titre et ce qu'il vient du mot de tous les jours. **YHWH**, dont la fiche porte la mesure des vocalisations et des **shémōth** théophores. **YHWH ʾĔlohīm**, l'autre composé du corpus, et le précédent dont celui-ci suit la forme.
+**ʾĂdonāy**, le titre seul. **YHWH**, le Nom. **YHWH ʾĔlohīm**, l'autre nom double.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 306 emplois ont été comptés et leurs voisins relevés un par un.
+- [Geoffrey Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*](https://doi.org/10.11647/OBP.0163), 2020, volume I, pages 340 et 341 : le Nom porte les voyelles du mot qu'on lit, *ʾĂdonāy* ou *ʾĔlohīm*. La page 15 présente les gardiens du texte, dont la famille Ben Asher.
+- [*Gesenius' Hebrew Grammar*, chapitre 17](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/17), 1910 : après *ʾĂdonāy*, le Nom se lit *ʾĔlohīm*.
 
 ## Formes
 

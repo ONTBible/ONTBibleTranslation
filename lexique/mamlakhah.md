@@ -10,65 +10,51 @@
 
 ## Soixante villes
 
-Un peuple raconte ce qu'il a pris à un roi de l'autre rive. Il ne dit pas qu'il a conquis un grand pays. Il dit : toute une région de l'autre rive, ==soixante villes==, « *la **mamlākhāh** de ce roi-là* » (*mamlèkhèth ʿŌg ba-Bāshān* / מַמְלֶכֶת עוֹג בַּבָּשָׁן).
+Un peuple raconte ce qu'il a pris à un roi, de l'autre côté du Yařdén. Il ne dit pas que le pays était grand. Il compte : « *soixante villes, tout le district d'ʾAřgov, la **mamlākhāh** de ʿŌg, dans le Bāshān* » (*mamlèkhèth ʿŌg ba-Bāshān* / מַמְלֶכֶת עוֹג בַּבָּשָׁן, *Deutéronome* 3:4).
 
-Reste sur ce chiffre un instant. ==On a compté les villes.== C'est ainsi qu'on sait la taille d'une **mamlākhāh** : on énumère ce qu'elle contient, et le nombre est la mesure. Un peu plus loin le même récit reprend l'expression et dit « *les villes de la **mamlākhāh*** » — comme on dirait les pièces d'une maison.
+Reste sur ce chiffre. ==On a compté les villes==, et le nombre donne la mesure. Un peu plus loin, le même récit parle des « *villes de la **mamlākhāh*** » (3:10), comme on dirait les pièces d'une maison.
 
-C'est la forme que prend ce mot chaque fois qu'il devient concret. Le corpus de l'ONT l'a déjà rencontré une fois ainsi, en énumérant les villes de [[Nimřod]] : [[Bāvèl]], puis les autres, puis [[Ninweh|Nīnəwéh]] et [[Kèlaḥ]]. ==Une **mamlākhāh** se dit en nommant des lieux==, parce qu'elle ==est== des lieux.
+La *Genèse* fait de même avec [[Nimřod]] : « *le commencement de sa **mamlākhāh** fut [[Bāvèl]], et [[ʾErekh|ʾÈřèkh]], et [[ʾAkkad]]* », et la liste continue (*Genèse* 10:10). Quand le mot est concret, ==une **mamlākhāh** se dit en nommant des villes==.
 
-## Le mot se met au pluriel, et c'est ce qui le sépare de ses voisins
+## Un mot qui se met au pluriel
 
-Compte maintenant les cent dix-sept emplois du témoin. ==Quarante-neuf sont au pluriel== — près de deux sur cinq.
+Sur cent dix-sept emplois, ==quarante-neuf sont au pluriel==, plus de deux sur cinq. Son voisin **malkhūth**, la charge d'un roi, ne se met au pluriel qu'une fois sur quatre-vingt-onze.
 
-Ce seul chiffre tranche la question. Une charge ne se pluralise pas : on n'a pas plusieurs royautés, on a une fonction et on la tient. ==Mais des territoires se comptent==, et le corpus les compte sans arrêt : « *toutes les **mamlākhāh** de la Terre* » (*kol mamləkhōth hā-ʾāřèts* / כָּל מַמְלְכוֹת הָאָרֶץ). L'expression revient jusqu'à l'usure, et le mot qui l'ouvre est *kol*, « tout » — ==vingt-sept fois== dans le témoin. On ne dit *kol* que de ce qui fait nombre.
+C'est que les royaumes se comptent. Le texte dit souvent « *toutes les **mamlākhāh** de la Terre* » (*kol mamləkhōth hā-ʾāřèts* / כָּל מַמְלְכוֹת הָאָרֶץ), et il pense alors aux pays des autres, vus de loin, l'un à côté de l'autre.
 
-Regarde aussi ce que le mot régit quand il est en construit : ==dix-neuf fois, c'est *ʾèřèts*==, le domaine terrestre. Pas un homme — ==une terre==. Et l'inverse est vrai : ==onze pour cent seulement portent un suffixe possessif==. Une **mamlākhāh** n'a pas besoin d'appartenir à quelqu'un pour exister. Elle est là, sur la carte, et les rois passent dessus.
+## Elle va avec le **gōy**
 
-## Elle va toujours avec le **gōy**
+Vingt-deux versets mettent la **mamlākhāh** à côté du **gōy**, le peuple constitué. Yiřməyāhū est établi « *sur les **gōyim** et sur les **mamlākhāh**, pour arracher et pour démolir, pour bâtir et pour planter* » (*Jérémie* 1:10). Un chant dit : « *les **gōyim** ont grondé, les **mamlākhāh** ont chancelé* » (*Psaumes* 46:7 (46:6)).
 
-Il y a un mot que la **mamlākhāh** ne quitte pas, et il est déjà connu du corpus.
+Les deux mots regardent la même réalité par deux côtés. Le **gōy**, ce sont les gens ; la **mamlākhāh**, c'est ce que leur roi tient. ==Ensemble, ils dessinent la carte du monde==, celle où les pays se lèvent et tombent.
 
-Un **nāvīʾ** est établi « *sur les **gōyim** et sur les **mamlākhāh**, pour arracher et pour démolir, pour bâtir et pour planter* ». Un autre annonce ce qui arrivera « *au **gōy** et à la **mamlākhāh** qui ne serviront pas* » (*ha-gōy wə-ha-mamlākhāh* / הַגּוֹי וְהַמַּמְלָכָה). Un chant dit que « *les **gōyim** ont grondé, les **mamlākhāh** ont chancelé* ».
+## Elle dit aussi le règne qu'on arrache
 
-==Les deux mots forment une paire==, et elle nous apprend ce qu'ils sont tous deux. Le **gōy** est un peuple pris dans sa réalité constituée, avec sa terre et son roi. La **mamlākhāh** est cette même réalité prise par son côté territorial. ==Ce sont les deux mots de la carte==, et c'est pourquoi on peut les énumérer, les compter, et les voir tomber l'un après l'autre.
+N'en fais pourtant pas une simple surface. Le mot dit aussi la royauté elle-même, surtout dans les livres de *Samuel* et des *Rois*. Shəmūʾél annonce à Shāʾūl : « *ta **mamlākhāh** ne tiendra pas* » (*1 Samuel* 13:14). Le territoire ne bouge pas ; c'est le règne qui s'en va.
 
-Et remarque le verbe de l'arrachage et de la plantation. On ne plante pas une charge. ==On plante ce qui tient à un sol.==
+Et **YHWH** dit à Shəlomoh : « *arracher, j'arracherai la **mamlākhāh** de sur toi, et je la donnerai à ton serviteur* » (*1 Rois* 11:11). ==On n'arrache pas un pays des épaules d'un homme== : on lui arrache le pouvoir. L'hébreu tient les deux dans un mot, comme le français dit « perdre son royaume ».
 
-## Une faute peut entrer dans un territoire
+## Ce qui atteint le roi atteint le royaume
 
-Voici l'emploi qui va le plus loin, et il est presque dans le corpus écrit.
+ʾĂvīmèlèkh, le roi de Gəřāř, découvre que la femme qu'il a prise est celle d'[[ʾAvřāhām]]. Il se plaint à lui : « *tu as fait venir sur moi et sur ma **mamlākhāh** une grande **ḥătāʾāh*** » (*wə-ʿal mamlakhtī ḥătāʾāh gədolāh* / וְעַל מַמְלַכְתִּי חֲטָאָה גְדֹלָה, *Genèse* 20:9).
 
-Un roi découvre qu'on lui a caché quelque chose, et il s'en plaint en des termes qui surprennent : « *tu as fait venir sur moi et sur ma **mamlākhāh** une grande **ḥattāʾāh*** » (*wə-ʿal mamlakhtī ḥătāʾāh gədolāh* / וְעַל מַמְלַכְתִּי חֲטָאָה גְדֹלָה).
+Le manquement ne tombe pas sur un homme seul. Il vient ==sur lui et sur son royaume==, du même mouvement, et le roi le sait assez pour le dire en une phrase.
 
-Arrête-toi sur la construction. Le manquement n'est pas tombé sur un homme ==et puis== sur son pays : il est tombé ==sur les deux d'un seul mouvement==, et le roi les nomme d'un même souffle. ==Un territoire attrape ce qui entre dedans.==
+## Une **mamlākhāh** de **kohănīm**
 
-Cela ne se comprend que si la **mamlākhāh** est bien un dedans — une étendue avec des bords, où ce qui advient advient à tout ce qui s'y trouve. C'est la même logique qui fait qu'on compte ses villes : ==ce qui a des bords contient, et ce qui contient peut être atteint en entier==.
+Au pied du [[Sinai|Sīnay]], une phrase prend le mot et lui fait dire ce qu'il ne dit nulle part ailleurs : « *vous serez pour moi une **mamlākhāh** de **kohănīm** et un **gōy** consacré* » (*mamlèkhèth kohănīm* / מַמְלֶכֶת כֹּהֲנִים, *Exode* 19:6).
 
-## Un territoire entier tenant un office
-
-Au pied de la montagne, une phrase prend le mot et lui fait dire quelque chose qu'il ne dit nulle part ailleurs.
-
-« *Vous serez pour moi une **mamlākhāh** de **kohănīm** et un **gōy** consacré* » (*mamlèkhèth kohănīm* / מַמְלֶכֶת כֹּהֲנִים).
-
-Pèse la construction. Un **kohén** est celui qui tient ouverte l'interface entre le domaine humain et le domaine divin ; c'est ==une fonction, tenue par quelques-uns==. Et voilà qu'on la prédique d'un territoire entier. ==Non pas une **mamlākhāh** qui possède des **kohănīm**== — toutes en possèdent — ==mais une **mamlākhāh** faite de cela==, comme ce royaume de l'autre rive était fait de soixante villes.
-
-Et regarde le second membre : *et un **gōy** consacré*. La paire est là, une fois encore, et elle porte la même chose deux fois — par le territoire, puis par le peuple.
-
-## Ce qui la sépare de ses deux voisines
-
-La **malkhūth** est ==la charge tenue==, et elle porte presque toujours le nom de celui qui la tient. La **məlūkhāh** est ==la fonction en tant qu'elle passe d'une main à l'autre==, et elle n'appartient jamais à personne. La **mamlākhāh** est ==l'étendue==.
-
-L'image tient en une ligne : ==on compte une **mamlākhāh** en villes, une **malkhūth** en années, et on ne compte pas une **məlūkhāh** du tout==.
-
-## Ce sur quoi cette fiche repose
-
-Les cent dix-sept emplois du lemme dans le témoin, relevés par programme avec leur morphologie : quarante-neuf pluriels, treize suffixes possessifs seulement, dix-neuf régimes sur *ʾèřèts*, vingt-sept emplois précédés de *kol*. Les douze emplois de la Torah ont été lus un par un. ==Ils disent tous un territoire== : deux royaumes transjordaniens donnés en héritage et comptés en villes, la **mamlākhāh** de [[Nimřod]] énumérée en cités, celle d'un roi de la plaine atteinte par une **ḥattāʾāh**, et la **mamlākhāh** de **kohănīm** du [[Sinai|Sīnay]].
-
-La distinction d'avec la **malkhūth** a été éprouvée sur les Chroniques, ==qui emploient les deux dans le même livre== : la **mamlākhāh** y garde vingt-sept pour cent de pluriels et aucun suffixe, la **malkhūth** zéro pluriel et cinquante-sept pour cent de suffixes. ==La différence n'est donc pas un effet d'époque.==
+Un **kohén** tient ouvert le passage entre les hommes et **YHWH**. D'ordinaire, quelques-uns le font pour tous. Ici, l'office est dit d'un peuple entier. Le royaume de ʿŌg était fait de soixante villes ; ==celui-ci sera fait de **kohănīm**==.
 
 ## Voir aussi
 
-**mèlèkh**, celui qui tient. **malkhūth**, la charge. **məlūkhāh**, la fonction qui se transmet. **gōy**, le peuple constitué, qui va par paire avec ce mot. **kohén**, l'office dont le [[Sinai|Sīnay]] fait un territoire entier. **ḥattāʾāh**, ce qui peut entrer dans un dedans.
+**mèlèkh**, celui qui règne. **malkhūth**, la charge tenue, qui prend la place de ce mot dans les livres tardifs. **məlūkhāh**, la royauté qui passe d'une main à l'autre. **gōy**, le peuple constitué. **kohén**, l'office dont le [[Sinai|Sīnay]] fait un peuple.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 117 emplois, 49 au pluriel, 13 avec un possessif. Le même épisode dit *mamlākhāh* en *2 Samuel* 7:12 et *malkhūth* en *1 Chroniques* 17:11.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מַמְלָכָה. Ils donnent deux sens : le royaume, surtout celui des autres peuples, et la souveraineté, le règne.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *basileia*, 76 fois sur 90, le même mot que pour **malkhūth**. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
 
 ## Formes
 

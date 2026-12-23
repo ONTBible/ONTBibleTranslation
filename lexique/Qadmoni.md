@@ -8,42 +8,34 @@
 
 ## Le shém
 
-Tournez-vous pour vous orienter. Dans ce monde, on ne se tourne pas vers le septentrion — ==on fait face au levant==. C'est tout le sens de (*qèdèm* / קֶדֶם), la racine du **shém**. Le mot dit ==ce qui est devant==, et de là deux choses que le français sépare et que l'hébreu tient ensemble :
+(*Qadmonī* / קַדְמֹנִי), de *qèdèm* (קֶדֶם). Pour comprendre ce mot, lève-toi et tourne-toi vers le soleil levant. Nous cherchons le nord pour nous repérer. ==L'hébreu, lui, fait face au levant.==
 
-- ==l'orient==, parce que c'est la direction qu'on a en face quand on s'oriente ;
-- ==l'ancien==, ==ce qui vient avant==, l'origine, les temps d'autrefois.
+*Qèdèm*, c'est ce que tu as alors devant toi. De là viennent deux sens que nous séparons :
 
-Un seul mot pour la direction et pour le passé, et ce n'est pas une coïncidence de vocabulaire : c'est ==une manière de se situer==. Ce qui est déjà arrivé se tient devant vous, sous vos yeux, parce que vous le voyez ; ce qui n'est pas encore advenu est derrière votre dos, invisible. Nous disons « aller de l'avant » pour parler du futur ; l'hébreu regarde dans l'autre sens.
+- ==l'orient==, le côté qu'on a en face ;
+- ==l'autrefois==, ce qui est venu avant nous.
 
-Qadmonī dit donc ==celui de devant== — l'Oriental, et par la même syllabe l'Ancien. Le corpus ne choisit pas entre les deux, et l'ONT ne tranche pas ce qu'il laisse ouvert.
+Le même mot *qadmonī* sert pour les deux. *Ézéchiel* 47:18 appelle ainsi la mer de l'orient. Et Dāwid cite « *le dicton de l'ancien* », *ha-qadmonī* (*1 Samuel* 24:14 (24:13)).
 
-## Ce que la racine porte ailleurs
+On en tire une belle idée : le passé serait devant nous, puisqu'on le voit, et l'avenir derrière, puisqu'on l'ignore. Le mot permet de le penser. Aucun verset ne l'explique ainsi.
 
-Elle traverse le corpus, et à chaque fois elle emporte les deux sens avec elle.
+## Une seule ligne
 
-Le Jardin est planté (*mi-qèdèm* / מִקֶּדֶם) — à l'orient, ou depuis l'origine ; les deux lectures tiennent, et l'ONT ne les sépare pas. Les **kəřuvīm** sont postés à l'orient du Jardin, du côté d'où l'on regarde. Et quand [[Lōt]] choisit le bassin du [[Yařdén]], le texte dit qu'il part *mi-qèdèm* — un déplacement vers l'orient qui est, dans ce récit, ==un éloignement fonctionnel==.
+Les Qadmonī sont le troisième des dix peuples nommés à [[ʾAvřām]] (*Genèse* 15:19). ==On ne les revoit nulle part.== Ni ville, ni roi, ni bataille.
 
-C'est pourquoi un peuple nommé « ceux de devant » n'est pas seulement situé sur une carte. Le **shém** le place ==du côté de l'origine==, dans la direction d'où l'on vient.
-
-## Ce que le texte en dit, et pas davantage
-
-Une ligne. Ils sont le troisième nom de la liste des dix peuples que **YHWH** énumère à [[ʾAvřām]] après la **Bəřīth** coupée entre les morceaux, entre le Qənizzī et le [[Ḥittī]].
-
-Aucune ville ne leur est donnée, aucun territoire précisé, aucun acte. ==Ils n'apparaissent nulle part ailleurs dans tout le corpus== — ni dans la table des nations, ni dans les récits de conquête, ni chez les **nəvīʾīm**. C'est le seul peuple de cette liste dont on ne saura jamais rien de plus.
-
-Le silence est ici l'information, et il faut le laisser tel quel. Un nom qui ne dit que « ceux de l'orient » et qui ne revient jamais tient peut-être une population que le narrateur ne savait plus nommer autrement — ==un peuple d'avant, désigné par le fait même qu'il était là avant==. Le texte ne le dit pas ; il se contente de l'inscrire dans ce que la promesse recouvre.
-
-## Ce que la fiche porte
-
-Elle repose sur *Genèse* 15:19, unique mention, et sur la racine *qèdèm* telle que le corpus l'emploie déjà ailleurs. Contrairement aux autres *shémōth* de cette liste, ==il n'y a rien à attendre== : aucun livre à venir ne les reprendra. La fiche est complète parce que le corpus l'est.
+Qui étaient-ils ? Le nom dit seulement « *ceux de l'orient* ». On pense aux *bəné qèdèm*, les fils de l'orient, ces gens du désert chez qui Yaʿăqov ira chercher refuge (*Genèse* 29:1). C'est aussi vers le pays de *qèdèm* qu'[[ʾAvřāhām]] enverra les fils de ses concubines (25:6). ==C'est probable, et rien ne permet d'aller plus loin.==
 
 ## Voir aussi
 
-La racine ailleurs : le Jardin planté *mi-qèdèm*, les **kəřuvīm** postés à l'orient, et [[Lōt]] qui s'en va *mi-qèdèm* vers le bassin du [[Yařdén]].
+Le mot *qèdèm* ailleurs : le Jardin planté *mi-qèdèm* (*Genèse* 2:8), les **kəřuvīm** postés de ce côté (3:24), et [[Lōt]] qui part *mi-qèdèm* (13:11).
 
-Les neuf autres de la liste : [[Qénī]], [[Ḥittī]], [[Perizzi|Pəřizzī]], **řəfāʾīm**, [[ʾĔmořī]], [[Kenaʿani|Kənaʿănī]], [[Giřgāshī]], [[Yevousi|Yəvūsī]], et le Qənizzī.
+Les autres peuples de la liste : [[Qénī]], le Qənizzī, [[Ḥittī]], [[Perizzi|Pəřizzī]], les **řəfāʾīm**, [[ʾĔmořī]], [[Kenaʿani|Kənaʿănī]], [[Giřgāshī]], [[Yevousi|Yəvūsī]].
 
-Les autres peuples que le corpus nomme sans les raconter : [[Ḥořīm]], [[Zouzim|Zūzīm]], [[ʾÉmīm]] — tous des peuples d'avant.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, compté : le peuple y paraît une seule fois. Le mot *qadmonī*, « de l'orient » ou « d'autrefois », dix fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées קֶדֶם et קַדְמֹנִי : devant, l'orient, l'autrefois ; et « *les Orientaux* » pour le peuple.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 284 : le rapprochement avec les fils de l'orient, donné comme possible.
 
 ## Source
 

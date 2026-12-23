@@ -7,88 +7,51 @@
 - *sh* : le « ch » de « chat ».
 - *m* : il s'entend : on dit *o*, puis *m*, sans parler du nez.
 
-## La question qu'on pose à quelqu'un qui revient
+## La question qu'on pose à quelqu'un qui arrive
 
-Un enfant vient de mourir. Sa mère a fermé la porte de la chambre sur lui, sellé
-une ânesse, et traversé la plaine jusqu'au Kařmèl. Le **nāvīʾ** la voit venir de loin. Il envoie son serviteur au-devant, avec trois
-questions :
+Un enfant vient de mourir. Sa mère l'a couché sur le lit du **nāvīʾ**, elle a fermé la porte et fait seller une ânesse. L'homme la voit venir de loin, et il envoie son serviteur au-devant d'elle avec trois questions :
 
-    הֲשָׁלוֹם לָךְ · הֲשָׁלוֹם לְאִישֵׁךְ · הֲשָׁלוֹם לַיָּלֶד
+« *Est-ce **shālōm** pour toi ? Est-ce **shālōm** pour ton **ʾīsh** ? Est-ce **shālōm** pour l'enfant ?* » Elle répond un seul mot : « ***shālōm*** » (*2 Rois* 4:26).
 
-« *Est-ce **shālōm** pour toi ? Est-ce **shālōm** pour ton **ʾīsh** ? Est-ce
-**shālōm** pour l'enfant ?* » Et elle répond un seul mot : ==**shālōm**==
-(*2 Məlākhīm* 4:26).
+Son fils est mort, et elle dit **shālōm**. Elle passe devant le serviteur, monte jusqu'au **nāvīʾ** et lui saisit les pieds. Le texte n'explique pas sa réponse. L'ONT l'entend ainsi : elle ne déclare pas à un serviteur le manque qu'elle vient ==faire combler==.
 
-Arrête-toi sur ce qui vient de se passer. ==Ce n'est pas une politesse.== C'est
-la question qu'on pose à qui revient d'un voyage, d'une bataille, d'une absence
-— et c'est ==une question d'inventaire== : *est-ce que tout y est ? manque-t-il
-quelque chose ?*
+La question elle-même est courante. On la pose à qui arrive, à qui l'on croise (*Genèse* 29:6 ; *2 Rois* 9:18). Yōséf la pose à ses frères sur leur père : « *est-ce **shālōm** pour votre père, le vieillard dont vous parliez ? Vit-il encore ?* » (*Genèse* 43:27). C'est à la fois une salutation et une vraie demande : ==est-ce que tout est entier ?==
 
-Yōséf la pose de même à ses frères, qu'il n'a pas vus depuis vingt ans
-(*Bə-řéʾshīth* 43:27) : « *il leur demanda leur **shālōm*** », puis « *est-ce **shālōm**
-pour votre père, le vieillard ?* » Il ne demande pas s'ils vont bien. ==Il demande
-si le compte est complet.==
+## Le **shālōm** de la guerre
 
-Alors mesure la réponse de la mère. Son fils est mort, et elle dit *« **shālōm** »*.
-Elle ne ment pas et ne se console pas : ==elle refuse de déclarer un manque
-qu'elle vient précisément faire combler==. Elle passe devant le serviteur, monte
-jusqu'au **nāvīʾ**, et saisit ses pieds.
+Voici le verset qui montre le mieux que « paix » ne suffit pas. ʾŪřiyyāh revient du front. Dāwid lui demande « *le **shālōm** de Yōʾāv, le **shālōm** du peuple et le **shālōm** de la guerre* » (*2 Samuel* 11:7).
 
-## Ce que la racine porte, et que « paix » ne porte pas
+« La paix de la guerre » n'aurait aucun sens. Il demande ==où en est la guerre==, si tout s'y tient comme il faut. Le mot parle de l'état d'une chose, et il peut se dire même d'un combat.
 
-ש־ל־ם ne veut pas dire d'abord l'absence de guerre. Elle veut dire ==être entier,
-sans manque==. Et c'est la même racine qui donne, au piel, le verbe du droit : *shillém*,
-==restituer==, ==103 emplois==. Un feu part et emporte le grain d'un voisin —
-*shālém yəshallém*, ==restituer, il restituera== (*Shəmōth* 22:5). Une bête broute
-le champ d'autrui, on rend du meilleur de son propre champ.
+## Entier, sans manque
 
-Tiens les deux mots ensemble, car ils ne font qu'un. ==Le **shālōm** est l'état
-d'une chose à qui l'on a rendu ce qui lui manquait.== Le mot porte la réparation
-==dans sa racine==, avant tout contexte — et c'est pourquoi le souhaiter à
-quelqu'un n'est pas lui souhaiter le calme.
+La racine ש־ל־ם dit ==être complet==. On la voit nue quand Néhémie achève la muraille de Yəřūshālayim : au bout de cinquante-deux jours, « *la muraille fut complète* » (*wa-tishlam*, *Néhémie* 6:15).
 
-C'est ce que le français perd des deux côtés. « Paix » dit ==ce qui ne se passe
-pas== : pas de guerre, pas de bruit, pas de trouble. Le **shālōm** dit ==ce qui
-est là== : le compte est complet, rien ne manque, tout est à sa place. On peut
-avoir la paix dans une maison vide. ==On ne peut pas y avoir le **shālōm**.==
+La même racine donne le verbe du remboursement, *shillém*. Un feu part et brûle le grain d'un voisin. Celui qui l'a allumé doit rendre : « *rembourser, il remboursera* » (*shallém yəshallém*, *Exode* 22:5 (22:6)). Rembourser, c'est ==combler ce qui manque==.
 
-Et le mot ne suppose pas que rien ne se soit passé — il suppose ==que ce qui
-s'est passé a été réparé==. Un **shālōm** est plus souvent un ==après== qu'un
-avant.
+D'où la manière dont l'ONT tient le mot : ==le **shālōm** est l'état de ce à quoi rien ne manque==. « Paix » dit surtout ce qui ne se passe pas : pas de guerre, pas de bruit. Le **shālōm** dit ce qui est là. Il peut aussi être la paix entre deux peuples, et l'hébreu l'emploie ainsi. Mais c'est l'un de ses emplois, et non toute sa taille.
 
-## Où le corpus l'emploie le plus
+## Ceux qui crient **shālōm** trop tôt
 
-    Yiřməyāhū   31      Yəshaʿyāhū   29      Təhillīm   27
-    2 Məlākhīm  20      1 Shəmūʾél   18      2 Shəmūʾél 16
+*Jérémie* est le livre qui emploie le plus ce mot, trente et une fois. On y lit ce reproche, fait aux **nəvīʾīm** et aux **kohănīm** : « *ils soignent la blessure de mon peuple à la légère, en disant : **shālōm**, **shālōm**, et il n'y a pas de **shālōm*** » (*Jérémie* 6:14).
 
-==Yiřməyāhū est en tête, et ce n'est pas un hasard== : c'est le livre où des
-**nəvīʾīm** crient *« **shālōm**, **shālōm** »* quand il n'y en a pas, et où la
-question devient de savoir ==qui a le droit de déclarer le compte complet==.
+L'image est celle d'une plaie mal soignée. ==Dire que tout est entier ne rend rien entier.==
 
-## Ce que les formes portent
+## Un nom à ne pas confondre
 
-La forme la plus fréquente est ==nue== — 122 emplois sur 237. Le reste porte une
-préposition attachée : *bə-* « dans », *le-* « vers, pour », ou l'article *ha-*
-de la question, celle qu'on pose à qui revient.
+*ʾAvshālōm* (אַבְשָׁלוֹם), le fils de Dāwid, porte le mot dans son nom, à côté de *ʾāv*, « père ». C'est un **shém**, celui d'un homme, et non un emploi du mot **shālōm**.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 237 fois, dans 209 versets. Le verbe *shillém*, rembourser, y revient 89 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שָׁלוֹם : « complétude, bon état, bien-être, paix ». La paix opposée à la guerre n'y est qu'un des sens.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux entrées שׁלם et שָׁלוֹם : les mêmes racines en akkadien (*shalāmu*, être entier), en arabe et en ougaritique.
+- Eliezer Ben-Yehuda, *Thesaurus* de la langue hébraïque, à l'entrée שלום : le sens premier est l'état bon et sûr.
 
 ## Formes
 
 shalom · be-shalom · le-shalom · ha-shalom · we-shalom · shelomi
 
-## Ne pas confondre
-
-==ʾAvshālōm== (אַבְשָׁלוֹם) ==n'est pas une forme de ce mot== dans le corpus : c'est
-un **shém**, celui du fils de Dāwid — *« mon père est **shālōm** »*. Le mot y est
-bien, et il y est ==comme composant d'un nom propre==, non comme le terme. Il
-relève de la couche des **shémōth**, non de cette fiche.
-
-*(Le piège n'est pas théorique : une conversion en masse du mot vers sa forme
-balisée l'aurait emporté. La distinction est notée ici pour que la prochaine
-passe la trouve écrite.)*
-
 ## Source
 
 7965 · שָׁלוֹם
-
-*Sans lettre augmentée : le témoin ne compte qu'un lemme sous ce numéro, 237
-emplois. La racine du verbe est distincte —* shillem *, 7999 a, 103 emplois.*

@@ -7,24 +7,33 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le dieu de fer, et ce qu'on trouve à ses pieds
+## Le dieu de fer
 
-Il ne parle pas, il n'agit pas, et le récit ne dit rien de lui — sauf une chose, qui suffit : ==c'est à ses pieds qu'on trouve [[Merumath]] tombé==.
+Le livre commence par une chute. Un jeune homme, [[ʾAvřāhām]], entre dans le temple où son père garde ses dieux. Il y en a en bois, en pierre, en or, en argent, en cuivre et en fer.
 
-Un dieu de pierre gisant face contre terre devant un dieu de fer. La position est exactement celle que l'homme prend devant **YHWH**, et que prendra [[ʾAvřāhām]] lui-même en *Genèse* 17:3. Personne ne l'y a mis. La scène est là quand l'enfant entre, et c'est par elle que le livre commence.
+Et il trouve [[Merumath]], le dieu de pierre, ==tombé aux pieds du dieu de fer==. Le dieu de fer s'appelle Nahon.
 
-## Trois manuscrits, trois noms
+C'est tout ce qu'on saura de lui. Il était debout, l'autre était par terre, et il n'a rien fait. ==Un dieu qui voit tomber son voisin et ne le relève pas== : le jeune homme n'a pas encore ouvert la bouche, et la question est déjà posée.
 
-Le témoin le plus ancien l'appelle *Naviison*, un deuxième ==Nahon==, un troisième *Nahin*. L'ONT garde la forme de l'édition retenue et signale l'écart plutôt que de choisir en silence. Cette divergence dit quelque chose du livre : il ne nous parvient qu'en slavon, par six manuscrits, et ==aucun nom d'idole n'y est stable==. Ceux dont l'hébreu se laisse remonter — [[Merumath]], [[Barisat]] — le sont parce que leur sens les tient ; celui-ci n'a que sa graphie, et sa graphie flotte.
+## Un autre dieu par terre
 
-## Pourquoi il n'a pas de **shém** hébreu
+La Bible raconte une chute semblable. Les [[Pelishtim|Pəlishtīm]] ont posé le coffre de **YHWH** à côté de Dāgōn, leur dieu. Au matin, « *voici, Dāgōn était tombé sur sa face, à terre* » (*1 Samuel* 5:3). On le relève. Le lendemain il est retombé, et ==sa tête est coupée== (5:4).
 
-Aucun n'est proposé, et c'est délibéré. Le livre n'existe dans aucune langue qui soit la sienne : toute translittération y est une ==restitution raisonnée==, jamais une lecture de manuscrit. On restitue quand la chaîne donne quelque chose — et ici elle ne donne rien.
+Ici aussi, le dieu de pierre est par terre, on le relève, et ==sa tête se détache==. Le livre ne cite pas ce vieux récit. Mais il y a une différence : Dāgōn est tombé devant **YHWH**. Merumath, lui, n'est tombé que devant ==un morceau de fer==.
 
-## Ce que la fiche porte, et ce qui reste à venir
+## Un nom qui change de copie en copie
 
-Elle repose sur le chapitre I du *Ḥăzōn ʾAvřāhām* et sur l'apparat critique de son édition allemande. Si la lecture automatique du slavon aboutit, le nom sera à revoir en premier : c'est celui sur lequel les témoins s'accordent le moins.
+Ce livre n'existe plus qu'en slavon, la vieille langue d'église des Slaves. Les copistes n'écrivent pas tous le même nom : *Naviison*, *Nahon* ou *Nahin*.
+
+Le manuscrit qui écrit *Naviison* s'est sans doute trompé, et sa forme voudrait dire « nommé ». ==Ce que le nom voulait dire au départ, on ne le sait pas.== C'est pourquoi nous ne lui donnons pas de lettres hébraïques.
 
 ## Voir aussi
 
-[[Merumath]], qu'on trouve à ses pieds. [[Barisat]], [[Zucheus]], [[Joavon]] — les autres dieux de l'atelier, rangés par ce que vaut leur matière.
+[[Merumath]], qu'on trouve à ses pieds. [[Barisat]], [[Zucheus]] et [[Joavon]], les autres dieux de la maison. [[Tèřaḥ]], qui les sert.
+
+## D'où nous le savons
+
+- [*Apocalypse d'Abraham*, traduction d'Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapitre 1. Il écrit le nom *Nakhon*.
+- [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page 36, note, pour les trois formes du nom.
+- ==Ryszard Rubinkiewicz==, *Apocalypse of Abraham*, dans J. H. Charlesworth, *The Old Testament Pseudepigrapha*, volume 1, 1983, note au chapitre 1. Il explique la forme du plus ancien manuscrit comme une erreur pour le mot slavon « nommé ».
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour la chute de Dāgōn, *1 Samuel* 5:3-4.

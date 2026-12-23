@@ -10,13 +10,25 @@
 
 ## Le shém
 
-(*ʾĂřām* / אֲרָם) — ==les Araméens==, peuples des steppes et des cités de Syrie et de haute Mésopotamie.
+(*ʾĂřām* / אֲרָם) nomme ==les Araméens==, un peuple de Syrie et de haute Mésopotamie. On ne sait pas ce que veut dire le nom. On y a lu « le haut pays », mais cette lecture n'est pas sûre.
 
-## Ce que le corpus en fait
+## Un peuple toujours en marche
 
-Sa portée dépasse de loin celle d'un peuple, et c'est par ==la langue==. À partir de l'époque assyrienne, ==l'araméen deviendra la langue véhiculaire de tout le Proche-Orient== — celle des chancelleries, du commerce, puis de la vie quotidienne. Des livres entiers du corpus sont écrits dans cette langue, et le *Sefar Gibbaraya* en est. Un fils de [[Shem-fils-de-Noaḥ|Shém]] donne donc ==la langue dans laquelle une partie de la Kənèsèth sera consignée==. Ce n'est pas rien : la table des nations range ici, sans le dire, ==l'instrument de sa propre transmission==.
+Les Araméens entrent dans les archives à la fin du deuxième millénaire avant notre ère. Un roi d'Assyrie, Téglath-Phalasar Iᵉʳ, écrit qu'il a passé l'Euphrate ==pour la vingt-huitième fois== en les poursuivant. Il ne les a donc pas arrêtés.
 
-Et la famille d'[[ʾAvřāhām]] viendra de là. Paddan-ʾĂřām est le pays d'où l'on rappelle les épouses, et le corpus dira de Yisřāʾél qu'il descend d'==un Araméen errant==.
+La Bible se souvient d'eux comme de parents. ʾĂřām est un fils de [[Shem-fils-de-Noaḥ|Shém]] (Genèse 10:22). C'est à Paddan-ʾĂřām que [[Yitsḥaq|Yitsḥāq]] prend femme, puis [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (Genèse 25:20 et 28:2).
+
+Et l'homme de Yisřāʾél qui apporte au Temple ses premiers fruits doit dire : « *mon père était* ==un Araméen errant== » (Deutéronome 26:5). Le mot hébreu *ʾovéd* veut dire aussi « qui se perd », « près de périr », et les lecteurs hésitent. Le propriétaire d'un champ se rappelle devant **YHWH** qu'il vient de gens sans champ.
+
+## La langue qui passe les murs
+
+Leur plus grand héritage est leur langue. Une scène le montre, en 2 Rois 18:26. L'armée assyrienne est devant Yəřūshālim, et son envoyé crie ses menaces au pied du mur. Les hommes du roi le supplient :
+
+> « *Parle donc à tes serviteurs* en araméen, *car nous l'entendons. Ne nous parle pas en judéen, aux oreilles du peuple qui est sur la muraille.* »
+
+==L'araméen est alors la langue des envoyés==, et le peuple ne la comprend pas. Quelques siècles plus tard, elle sera la langue officielle des Perses, et celle dont on se sert dans tout le Proche-Orient.
+
+Elle entre dans la Bible elle-même : une partie de Daniel (2:4 à 7:28), des passages d'Esdras, un verset de Jérémie (10:11), et deux mots de Lāvān dans la Genèse (31:47). Le *Sefar Gibbaraya* est écrit dans cette langue.
 
 ## Voir aussi
 
@@ -24,7 +36,12 @@ Sa maison : [[Shem-fils-de-Noaḥ|Shém]] son père ; ses frères [[ʿÉlām]], 
 
 Ses fils : [[ʿOuts|ʿŪts]], [[Ḥoul|Ḥūl]], [[Geter|Gèthèř]], [[Mash]].
 
-Ce que sa langue porte : le *Sefar Gibbaraya*, et des parties de *Daniel* et d'*Ezra*.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour tous les versets cités.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֲרָם, pour le peuple et son nom assyrien, *Aramu*. ==Klein==, *Etymological Dictionary*, donne la lecture « haut pays », que Brown, Driver et Briggs citent avec réserve.
+- [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient-records-of-assyria-and-babylonia-vol-1), 1926, volume I, n° 287, pour les vingt-huit passages de l'Euphrate.
+- [*Encyclopaedia Judaica*, « Aramaic »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/aramaic), pour la langue officielle des Perses et la liste des passages araméens de la Bible.
 
 ## Source
 

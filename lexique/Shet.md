@@ -9,33 +9,45 @@
 
 ## Le shém
 
-De *shāth* (*shāth* / שָׁת) — poser, placer, établir. Pas « donner » : ==poser==, comme on pose une pierre à un endroit choisi et qu'elle y reste. Le verbe suppose ==une place vide et une main qui la remplit==. Il ne dit pas la générosité du geste ni l'affection qui l'accompagne : il dit qu'un manque a été comblé délibérément, à cet endroit-là.
+*Shéth* (*Shéth* / שֵׁת) fait entendre le verbe *shīth* (*shīth* / שִׁית), ==poser==. On pose une pierre dans un mur, à l'endroit où il en manque une. C'est ainsi que sa mère explique son nom :
 
-## Celui qui est posé à la place
+> « *Elle l'appela Shéth, car **ʾĔlohīm** m'a posé une autre semence à la place de [[Hèvèl]], puisque [[Qayin]] l'a tué.* » (*Genèse* 4:25)
 
-Le **shém** sort de la bouche de [[Ḥawwāh]], qui vient de perdre ses deux fils — l'un tué, l'autre banni au pays de l'errance. Elle dit qu'**ʾĔlohīm** lui a *posé* une autre semence ==à la place de== [[Hèvèl]].
+Il y avait un vide, et ==quelqu'un y est posé==. Shéth ne remplace pas son frère, dont le nom est dit dans la même phrase. Il vient à la place laissée.
 
-C'est ce qui le distingue des autres noms du chapitre. [[Qayin]] dit ce que la mère a fait — j'ai obtenu. ==Shéth== dit ce qu'**ʾĔlohīm** a fait. Le premier porte une main humaine, le second une main divine, et entre les deux il y a eu un meurtre.
+L'explication joue sur les sons, comme souvent pour ces noms anciens. La véritable origine du nom est inconnue.
 
-## La ligne qui traverse
+## Nommé deux fois
 
-De lui part la lignée que le corpus suit, et c'est un fait de structure plus que de généalogie. La ligne de [[Qayin]] s'arrête dans son chapitre, achevée sur un chant de vengeance. Celle de ==Shéth== traverse tout le reste : [[ʾĔnōsh]], puis les générations de *Bə-řéʾshīth* 5 jusqu'à [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], [[Metoushelaḥ|Məthūshèlaḥ]], et [[Noaḥ]] — par qui le monde recommence après le **mabbūl**.
+Le chapitre suivant raconte sa naissance une seconde fois, et autrement :
 
-Et c'est du temps de son fils, précise le texte, ==qu'on commença d'invoquer le **Shém** de **YHWH**==. Ce qui a été posé se met à appeler.
+> « *L'**ʾĀdām** vécut cent trente ans. Il engendra à sa ressemblance, selon son* tsèlèm*, et il l'appela Shéth.* » (*Genèse* 5:3)
 
-## Celui qui marche vers ʿÉdèn
+Au chapitre 4, c'est la mère qui nomme. Au chapitre 5, c'est le père, et ni [[Qayin]] ni [[Hèvèl]] ne sont rappelés. ==Le texte garde les deux récits, sans choisir.== L'un regarde le deuil, l'autre la ressemblance qui passe du père au fils.
 
-*Tōlədōth ʾĀdām wə-Ḥawwāh* lui donne un rôle que *Bə-řéʾshīth* ne laisse pas deviner. Il part avec sa mère vers l'orient, jusqu'à la porte du Jardin, chercher le remède pour son père mourant. En chemin une **ḥayyāh** (*ḥayyāh* / חַיָּה) se jette sur lui et le mord — et c'est [[Ḥawwāh]] qui crie contre la bête, invoquant le **tsèlèm**, le mandat de représentant qu'**ʾĔlohīm** a posé sur l'**ʾĀdām**.
+## La lignée qui traverse les eaux
 
-Celui dont le **shém** dit qu'il a été posé est donc celui qui ==retourne vers la porte fermée==. Il n'obtient pas le remède ; le livre ne le lui accorde pas. Mais c'est lui qui fait le chemin.
+La lignée de [[Qayin]] s'arrête à la fin du chapitre 4. Celle de Shéth continue : [[ʾĔnōsh]] son fils, puis [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], [[Metoushelaḥ|Məthūshèlaḥ]], et [[Noaḥ]]. C'est par elle que l'on passe de l'autre côté du **mabbūl**.
+
+Shéth vit neuf cent douze ans (*Genèse* 5:8). Et quand naît son fils, dit le texte, « *on commença d'appeler le **Shém** de* **YHWH** » (*Genèse* 4:26).
+
+## Celui qui garde la mémoire
+
+Des récits plus tardifs lui ont donné un rôle. Dans la Vie d'Adam et Ève, que l'ONT traduit sous le nom de *Tōlədōth ʾĀdām wə-Ḥawwāh*, son père est mourant. Shéth part avec [[Ḥawwāh]] jusqu'au jardin, demander l'huile qui le soulagerait. Une bête l'attaque et le blesse. ==Il revient sans l'huile, mais il a fait le chemin.==
+
+Josèphe raconte autre chose. Les enfants de Shéth auraient gravé leur savoir sur deux colonnes, une de brique et une de pierre, pour que ni l'eau ni le feu ne l'effacent.
 
 ## Voir aussi
 
-Sa maison : [[Ḥawwāh]] qui le nomme, [[Hèvèl]] à la place de qui il est posé, [[Qayin]] son frère banni.
+Sa maison : [[Ḥawwāh]] sa mère, [[Qayin]] et [[Hèvèl]] ses frères, [[ʾĔnōsh]] son fils.
 
-Sa ligne : [[ʾĔnōsh]] son fils, puis [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], [[Metoushelaḥ|Məthūshèlaḥ]], [[Noaḥ]].
+## D'où nous le savons
 
-Ce que son **shém** touche : le **tsèlèm** invoqué contre la bête, la **kāvōd** perdue que *Tōlədōth* cherche, et le premier appel du **Shém** de **YHWH** au temps de son fils.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Genèse* 4:25-26 et 5:3-8.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 125 à 126, pour l'explication par les sons et l'origine inconnue du nom.
+- [*Encyclopaedia Judaica*, « Seth »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/seth), qui distingue les deux traditions, celle du chapitre 4 et celle du chapitre 5.
+- [*La Vie d'Adam et Ève*, version grecque](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html), chapitres 9 à 14.
+- [Josèphe, *Antiquités juives* 1, 70](https://lexundria.com/j_aj/1.70/wst), pour les deux colonnes.
 
 ## Source
 

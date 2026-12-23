@@ -7,30 +7,43 @@
 - *sh* : le « ch » de « chat ».
 - *m* : il s'entend : on dit *é*, puis *m*, sans parler du nez.
 
-## Le shém, et la difficulté qu'il pose
+## Un homme qui s'appelle Nom
 
-Son nom ==est== le mot **shém** (*shém* / שֵׁם) — l'intraduisible que le corpus emploie partout ailleurs pour dire ==l'acte d'existence fonctionnelle==, ce par quoi une chose entre dans l'ordre en étant nommée. C'est le seul cas du corpus où un homme porte pour nom ==le mot même de la nomination==. Et ça crée une difficulté qui n'est pas résolue mécaniquement : dans le texte hébreu, rien ne distingue le fils de [[Noaḥ]] du concept. La casse ne les sépare pas, le contexte seul le fait — et c'est pourquoi le marquage de ce mot dans le corps du texte reste ==un arbitrage verset par verset, réservé à l'auteur==.
+(*Shém* / שֵׁם) — et *shém*, en hébreu, c'est le mot **shém** : ==le nom==. Un père appelle son fils « Nom ».
 
-Pour le nom d'un homme, on peut au moins dire ceci : le porter, c'est porter ==le fait d'être nommé==. Dans une généalogie qui n'existe que par les noms transmis, le fils aîné de celui qui recommence le monde s'appelle *Nom*.
+Dans le texte hébreu, rien ne sépare les deux. Il n'y a pas de majuscule. ==Seule la phrase te dit si l'on parle de l'homme ou du mot.==
 
-## Celui qui couvre sans regarder
+Pour l'hébreu, le **shém** n'est pas une étiquette : c'est ce par quoi une chose existe et tient sa place. Or les pages qui suivent sont de longues listes de noms, transmis de père en fils. L'ONT aime que l'homme placé en tête s'appelle ==Nom==.
 
-Son acte tient dans la scène de la vigne, et le texte le décrit avec un soin qui vaut jugement.
+## Est-il l'aîné ?
 
-Après le **mabbūl**, [[Noaḥ]] boit et se découvre au milieu de sa tente. [[Ḥām]] ==voit== et ==dit==. ==Shém== et [[Yafet|Yèfèth]] prennent un manteau, le posent sur leurs deux épaules, et ==marchent à reculons== pour couvrir sans voir. Le détail du dos tourné n'est pas un ornement narratif. Dans une scène dont tout l'enjeu est ==ce qu'on voit et ce qu'on en fait==, il dit un refus délibéré de regarder.
+On le nomme toujours le premier : « *Shém,* [[Ḥām]] *et* [[Yafet|Yèfèth]] » (*Genèse* 5:32). Mais ce n'est pas une preuve.
 
-## La dotation, et ce qui en sort
+Une autre phrase parle de l'aîné, et elle peut se lire de deux façons : Shém, « *le frère aîné de* [[Yafet|Yèfèth]] », ou bien Shém, « *le frère de* [[Yafet|Yèfèth]] *l'aîné* » (10:21). ==L'hébreu laisse les deux ouvertes.==
 
-[[Noaḥ]] formule ensuite sur lui une parole d'une forme unique : il ne le dote pas lui, il ==dote **YHWH**== — « *béni soit **YHWH**, **ʾĔlohīm** de ==Shém==* ». C'est ce que le corpus met sur ce nom-là. La ligne qui portera la **Bəřīth** n'est pas déclarée supérieure : elle est déclarée ==celle dont **YHWH** est l'**ʾĔlohīm**==. La dotation passe par la relation, pas par le rang.
+## Il marche à reculons
 
-De lui vient ==ʿÉvèř==, dont le nom donne *ʿivřī* — l'hébreu, ==celui qui passe de l'autre côté== —, puis Tèřaḥ, puis ʾAvřāhām. Toute la suite du corpus descend de ce fils-là.
+[[Noaḥ]] a planté une vigne, il a bu, et il est nu au milieu de sa tente. [[Ḥām]] le voit, sort, et le raconte dehors.
+
+Shém et [[Yafet|Yèfèth]] prennent le manteau. Ils le posent sur leurs épaules, ils entrent ==à reculons==, et ils couvrent leur père. « *Leurs visages étaient tournés en arrière, et la nudité de leur père, ils ne la virent pas* » (*Genèse* 9:23).
+
+Le texte dit deux fois qu'ils avaient le dos tourné. ==Ne pas regarder était leur façon de l'honorer.==
+
+## Ce que son père dit de lui
+
+À son réveil, [[Noaḥ]] parle. On attend une parole pour Shém, et il dit : « *Béni soit **YHWH**, l'**ʾĔlohīm** de Shém* » (*Genèse* 9:26).
+
+==Il se tourne vers **YHWH**, et c'est là que le nom de son fils apparaît.== Il ne dit pas que Shém est plus grand. Il dit à qui il est.
+
+De lui descendra [[ʿÉvèř]], et plus loin [[Tèřaḥ]], puis [[ʾAvřāhām]] (*Genèse* 11:10-26).
 
 ## Voir aussi
 
-Le mot dont il porte le nom : **shém** — l'acte d'existence fonctionnelle, à ne pas confondre avec lui.
+Le mot qu'il porte : **shém**.
 
-Sa maison : [[Noaḥ]] son père, [[Ḥām]] et [[Yafet|Yèfèth]] ses frères.
+Sa maison : [[Noaḥ]] son père, [[Ḥām]] et [[Yafet|Yèfèth]] ses frères. Sa lignée : [[ʿÉvèř]], [[Tèřaḥ]], [[ʾAvřāhām]].
 
-Ce que sa ligne touche : ==ʿÉvèř== et le nom *ʿivřī*, la table des nations de *Bə-řéʾshīth* 10, et la **Bəřīth** d'Avraham.
+## D'où nous le savons
 
-Ce qui reste à écrire : sa descendance se déploie en *Bə-řéʾshīth* 10 et 11, déjà écrits ; cette fiche s'enrichira quand la couche des shémōth y sera portée.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. L'homme y est nommé dix-sept fois : quatorze dans la *Genèse*, trois dans *1 Chroniques*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux deux entrées שֵׁם, le mot et l'homme.

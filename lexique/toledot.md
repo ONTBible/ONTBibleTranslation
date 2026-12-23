@@ -7,23 +7,39 @@
 - *le* : un *e* très bref, presque avalé.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Ce que le mot dit
+## Ce qui est sorti de
 
-*Tōlədōth* (תּוֹלְדוֹת) vient de יָלַד — ==enfanter, mettre au monde==. La forme est causative : ce ne sont pas les naissances, ce sont ==les engendrements==. Ce que le mot désigne, ce n'est donc pas une liste de gens. C'est ==ce qui est sorti de==. Ce qu'une chose a produit.
+*Tōlədōth* (תּוֹלְדוֹת) vient de *yālad*, ==enfanter==. Le mot désigne ce qui a été enfanté, et tout ce qui en découle. En français, on le rend souvent par « généalogie ». C'est parfois juste, et souvent trop étroit.
 
-## Pourquoi ce n'est pas une généalogie
+## Les **shāmayim** n'ont pas de grand-père
 
-Nous lisons « généalogie » et nous pensons : un arbre, des dates, des ancêtres. Une pièce d'archive.
+La première fois que le mot paraît, il n'y a aucun ancêtre dans la phrase : « *Voici les* tōlədoth *des **shāmayim** et de l'**ʾèřèts*** » (*Genèse* 2:4). On ne dresse pas l'arbre généalogique du ciel. Le verset parle de ce qui en est ==sorti==, de ce qui leur est arrivé ensuite : un jardin, un **ʾādām**, une histoire.
 
-Regarde alors ce qui gêne : le corpus emploie *tōlədoth* pour ==les Cieux et la Terre== — *ʾéllèh tōlədoth ha-shāmāyim wə-hā-ʾāřèts*. Or les Cieux n'ont pas de descendance. La formule ne dit pas « voici les ancêtres ». Elle dit ==voici ce qui est sorti de ceci==. Une généalogie n'en est qu'un cas particulier, celui où la chose qui produit est un homme.
+Va maintenant à *Genèse* 37:2 : « *Voici les* tōlədoth *de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Yōséf avait dix-sept ans…* » Tu attends une liste, et c'est un récit qui démarre. Les *tōlədoth* de Yaʿăqov, ce sont ==ses fils, et ce qui va leur arriver==.
 
-## Ce que le mot fait dans le récit
+## La charpente du livre
 
-C'est un ==mot d'articulation==. Il ne raconte pas, il ==découpe== : chaque fois qu'il paraît, il ferme ce qui précède et ouvre ce qui suit. Sa fonction est donc architecturale plus que narrative. Il dit que l'histoire ==procède==, que rien n'apparaît sans venir de quelque chose. Dans un monde où exister c'est tenir une place, *tōlədoth* dit ==d'où la place a été reçue==.
+La formule « voici les *tōlədoth* de » revient tout au long de la *Genèse*, comme une série de portes.
 
-## Ce sur quoi cette fiche repose
+- Les **shāmayim** et l'**ʾèřèts** (2:4).
+- **ʾĀdām**, dans une variante : « *Voici le livre des* tōlədoth *d'**ʾĀdām*** » (5:1).
+- [[Noaḥ]] (6:9), puis ses fils (10:1).
+- [[Shem-fils-de-Noaḥ|Shém]] (11:10), puis [[Teraḥ|Tèřaḥ]] (11:27).
+- [[Yishmaʿeʾl|Yishmāʿéʾl]] (25:12), puis [[Yitsḥaq|Yitsḥāq]] (25:19).
+- ʿÉsāw (36:1 et 36:9), puis [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (37:2).
 
-Les emplois de *Bə-řéʾshīth*, dont celui des Cieux et de la Terre en 2:4 — le plus révélateur, parce qu'il résiste à la lecture généalogique.
+Regarde sur qui la porte s'ouvre. Celle de [[Teraḥ|Tèřaḥ]] mène à l'histoire d'[[ʾAvraham|ʾAvřāhām]]. Celle de [[Yitsḥaq|Yitsḥāq]] mène à celle de ses jumeaux. ==On nomme le père, et l'on raconte les enfants.==
+
+## Et quand c'est bien une liste
+
+Cela arrive. *Genèse* 5 et *Genèse* 10 déroulent des noms. Et le livre des *Nombres* emploie treize fois le mot, surtout pour recenser les clans. Une liste de descendants est bien une façon de dire ce qui est sorti d'un homme. ==Ce n'est pas la seule.==
+
+La dernière du genre est courte. « *Voici les* tōlədoth *de Pèřèts* », dit la fin du livre de *Ruth* (4:18) : dix noms, et le dernier est Dāwid.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 39 fois : 13 dans la *Genèse*, 13 dans les *Nombres*, 9 dans *1 Chroniques*, 3 dans l'*Exode*, une dans *Ruth*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée תּוֹלְדוֹת, sous la racine ילד. En *Genèse* 2:4, il comprend : « le récit des cieux et de la terre, et de ce qui en est sorti ».
 
 ## Formes
 

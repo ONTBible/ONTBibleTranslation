@@ -6,94 +6,49 @@
 
 - *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
-## Ce que le mot dit
+## Ce que sait celui qui sème
 
-*Mīn* (מִין) désigne l'espèce. La formule qui le porte dans le corpus est
-toujours la même : ==*lə-mīnō*, « selon son *min* »==.
+Tu sèmes du blé. Tu sais qu'il sortira du blé. Le figuier donnera des figues, la brebis fera un agneau. Personne ne te l'a promis par écrit, mais tu comptes dessus chaque année, et c'est pour cela que tu oses jeter du bon grain dans la terre.
 
-Il faut résister à la première impression. Ce n'est ==pas un mot de biologie==.
-Il n'y a ici ni classification, ni arbre du vivant, ni question sur ce qui
-descend de quoi. C'est ==un mot d'ordonnancement== : il dit ==la limite que le vivant ne franchit
-pas==.
+L'hébreu a un mot pour cela, *mīn* (מִין), ==la sorte, l'espèce==. Et il ne l'emploie que d'une seule manière : *lə-mīnō*, « *selon sa sorte* ».
 
-## La scène : ce qu'on voit dans un champ
+## Le refrain de Genèse 1
 
-Vous cultivez. Vous savez, sans avoir jamais eu à le formuler, que le blé donne
-du blé. Que le figuier donne des figues et jamais des olives. Que la brebis met
-bas un agneau, et qu'aucune brebis, jamais, n'a mis bas un chevreau.
+Le mot revient dix fois dans le premier chapitre. L'herbe et les arbres le troisième jour, ce qui grouille et ce qui vole le cinquième, les bêtes de la terre le sixième : chacun paraît « *selon sa sorte* ».
 
-==Rien ne vous garantit cela== — sinon que cela n'a jamais manqué. Vous vivez
-dans un monde où chaque vivant ==revient à ce qu'il est==, génération après
-génération, et où cette fidélité est ==la condition de tout ce que vous pouvez
-prévoir==. Vous semez en comptant dessus.
+Ainsi pour l'**ʾèřèts**, à qui il est demandé de « *faire sortir du vivant selon sa sorte* » (Genèse 1:24).
 
-C'est cette expérience-là que le mot nomme. Le *min* n'est pas une étiquette
-posée sur des bêtes : c'est ==le fait qu'on puisse semer==.
+Ce n'est pas un mot de savant. Le texte ne classe pas, il ne se demande pas qui descend de qui. Il dit que le vivant arrive en ordre, chacun reconnaissable.
 
-## Pourquoi ce n'est pas « l'espèce » des modernes
+On pense aux jours d'avant, quand **ʾĔlohīm** sépare la lumière de l'obscurité et les eaux des eaux. Le verbe *bādal*, séparer, n'est pas dans ces versets-là. Mais la Torah le joint plus tard au même refrain. Après une longue liste d'animaux « *selon leur sorte* », elle conclut que cette loi est faite « *pour séparer* » (*lə-havdīl*) ce qui est **tāhōř** de ce qui ne l'est pas (Lévitique 11:46-47).
 
-La différence est nette, et elle porte.
+## Dans l'arche aussi
 
-L'espèce moderne est ==constatée== : on observe, on compare, on découvre après
-coup quelles populations se reproduisent entre elles. C'est ==une conclusion==.
+Les eaux vont tout recouvrir. Or, dans les consignes données à [[Noaḥ]], le refrain revient trois fois en un seul verset : les oiseaux, les bêtes, les rampants, *selon leur sorte* (Genèse 6:20). Il revient quatre fois au moment où ils entrent (Genèse 7:14).
 
-Le *min* est ==assigné==. Il appartient à la famille des gestes de séparation qui
-tiennent tout le récit d'ouverture : **ʾĔlohīm** *bādal* — il sépare — la Lumière
-d'avec les Ténèbres, les eaux d'avec les eaux. La **bīnāh**, le discernement, est
-très précisément ==la capacité de tracer entre==. Le *min* est ==une de ces
-frontières==, posée, non trouvée.
+Tout va se mélanger, l'eau d'en haut et l'eau d'en bas. Les vivants, eux, embarquent sans se confondre.
 
-D'où sa place dans la phrase, qu'il faut voir. La formule ne s'attache pas à la
-créature : elle s'attache à ==l'acte de la faire paraître== — « *que la Terre fasse
-sortir le vivant lə-mīnāh* ». ==Ce qui est assigné, c'est le sortir==, et pas
-seulement l'animal.
+## À table, et dans les champs
 
-## Ce que le coffre emporte
+Les listes d'animaux permis et défendus reprennent le mot pour les oiseaux et les criquets : tel faucon « *et sa sorte* », telle sauterelle « *et sa sorte* » (Lévitique 11:14 et 11:22). Yəḥèzqéʾl s'en sert pour les poissons d'une mer Morte guérie, aussi variés que ceux de la Grande Mer (Ézéchiel 47:10).
 
-La formule reparaît au moment le plus improbable du corpus. Dans les consignes du
-coffre, en *Bə-řéʾshīth* 6, elle est répétée ==trois fois dans un seul verset== :
-les créatures ailées *lə-mīnō*, les grands quadrupèdes *lə-mīnō*, les rampants
-*lə-mīnō*. Voyez ce que cela veut dire. Les eaux vont recouvrir ce que la séparation avait
-dégagé ; tout ce qui a été distingué va être ==remêlé==. Et ce que le coffre
-emporte avec les bêtes, c'est ==la formule intacte==.
+Une loi voisine demande de ne pas croiser deux espèces de bétail, ni de semer deux graines dans le même champ (Lévitique 19:19). Elle emploie un autre mot, *kilʾayim*, « deux ensemble ». Ramban, au treizième siècle, l'explique par notre refrain : chaque vivant a été fait *selon sa sorte*, et celui qui les croise change l'œuvre du commencement.
 
-Le **mabbūl** lève des limites — celle d'en haut, celle d'en bas. ==Il ne lève
-pas celle-ci.== Ce qui a été séparé le reste, et rien ne se remêle de ce côté-là ;
-c'est à cette condition qu'un monde peut être reposé après.
+## Deux mots à ne pas confondre
 
-## Quand une limite est franchie
+- *mīn*, מִין, avec un *yōd* : la sorte.
+- *min*, מִן, sans *yōd* : la préposition « de, hors de », bien plus fréquente.
 
-Il faut dire ce qui arrive alors, et il faut le dire avec précaution.
+## Voir aussi
 
-*Bə-řéʾshīth* 6 raconte un franchissement : des fils d'**ʾĔlohīm** prennent des
-filles de l'**ʾĀdām**, et de ce croisement paraît quelque chose. ==Le corpus n'emploie pas le mot *min* dans ce passage==, et c'est justement ce
-qu'il faut remarquer. Ce qui en sort n'est ==pas nommé « selon son espèce »==,
-parce qu'il n'y a aucune espèce à laquelle le rapporter. Le texte doit forger
-d'autres noms — **nəfīlīm**, **gibbořīm** —, des noms d'êtres ==que rien ne
-range==.
+*bādal*, séparer. **bīnāh**, le discernement. *zèřaʿ*, la semence.
 
-C'est le seul commentaire que le texte autorise, et la fiche s'y tient : ==là où
-la frontière n'a pas tenu, le vocabulaire du vivant ne fonctionne plus==.
+## D'où nous le savons
 
-## Un homographe à ne pas confondre
-
-Deux mots hébreux différents s'écrivent tous deux `min` dans la translittération
-de l'ONT, et ==il n'y a aucun rapport entre eux==.
-
-- מִין — *mem, yod, noun* : l'espèce, celui de cette fiche.
-- מִן — *mem, noun*, ==sans le yod== : la préposition « depuis, hors de »,
-  celle qui dit *min-hā-ʾădāmāh*, « hors du sol ».
-
-L'hébreu ne les a jamais confondus — ==c'est notre alphabet qui les rapproche==.
-Quand le mot paraît seul, ==c'est presque toujours la préposition== ; le *min* de
-l'espèce vient, lui, avec ce qui le rattache à quelqu'un : *lə-mīnō*, *lə-mīnāh*,
-*lə-mīnéhèm*.
-
-## Ce sur quoi cette fiche repose
-
-*Bə-řéʾshīth* 1, où la formule scande le troisième et le cinquième jour, et
-*Bə-řéʾshīth* 6, où elle entre dans le coffre. *Wa-yiqřāʾ* reprendra le mot pour les bêtes **tāhōř** et
-**loʾ tāhōř** : la fiche devra alors être reprise.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 31 fois : dix-sept dans la Genèse, neuf dans le Lévitique, quatre dans le Deutéronome, une chez Ézéchiel. Toujours avec *lə-*, « selon », et un possessif.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מִין : « sorte, espèce ».
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מִין : origine seulement probable, une racine de même forme ; en hébreu plus tardif, un mot de même forme désigne l'hérétique.
+- [Ramban sur *Lévitique* 19:19](https://www.sefaria.org/Ramban_on_Leviticus.19.19), qui relie cette loi au « *selon sa sorte* » de Genèse 1.
 
 ## Formes
 

@@ -11,27 +11,43 @@
 
 ## L'arbre
 
-Un jardin clos, et un arbre au milieu. Le corpus ne dit ni son espèce ni son fruit : il le nomme par ==ce qu'on obtient en y touchant== — l'arbre de la **daʿath** de ce qui est **tōv** et de ce qui est **řaʿ** (*ʿéts ha-daʿath tōv wā-řāʿ* / עֵץ הַדַּעַת טוֹב וָרָע).
+Un jardin, et un arbre au milieu. Le texte ne dit pas quel fruit il porte. Il le nomme par ce qu'on y gagne : l'arbre de la **daʿath** ==tōv wā-řāʿ== (*ʿéts ha-daʿath tōv wā-řāʿ* / עֵץ הַדַּעַת טוֹב וָרָע), « la connaissance de ce qui est **tōv** et de ce qui est **řaʿ** » (Genèse 2:9).
 
-Tiens d'abord les deux mots séparément, sinon la suite ne se voit pas. **tōv** est un verdict d'atelier : la lame coupe, la chose fait ce pour quoi elle est. **řaʿ** est le même verdict en creux : la lame ne coupe plus. Ni l'un ni l'autre ne parle de conduite. Ce sont ==deux constats d'ajustement==, comme on dit d'un mur qu'il est d'aplomb ou de travers.
+**tōv** dit ce qui est comme il faut, ce qui fait vivre. **řaʿ** dit le contraire : ce qui est mauvais, ce qui abîme. Mais que gagne-t-on à connaître les deux ? Le récit ne l'explique pas. ==Il faut écouter comment la Bible emploie ces mots ailleurs.==
 
-Les accoler n'en fait pas une liste de deux choses à apprendre. L'hébreu dit souvent une totalité ==en nommant ses deux bouts== — « les Cieux et la Terre » ne compte pas deux régions, il dit le cosmos entier. Le couple fonctionne ainsi : il ne désigne pas deux catégories, il désigne ==tout l'écart== entre ce qui est ajusté et ce qui ne l'est pas, c'est-à-dire tout ce sur quoi un verdict peut se prononcer.
+## Les deux bouts d'un même fil
 
-L'arbre n'offre donc pas un contenu de plus. Il offre ==une place==.
+L'hébreu aime dire une totalité en nommant ses deux extrémités. « Les cieux et la terre », c'est le monde entier. De même, **ʾĔlohīm** avertit Lāvān de ne rien dire à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] « *du tōv jusqu'au řaʿ* » (Genèse 31:24) : ==rien du tout==.
 
-Et c'est la **daʿath** qui le dit, pour qui l'entend. Connaître, en hébreu, c'est connaître ==du dedans== : le même verbe dit l'union conjugale. Or l'**ʾĀdām** avait déjà cette **daʿath** — c'est depuis elle qu'il nommait les vivants, debout à l'intérieur d'un ordre dont il tenait sa part. Ce que l'arbre propose n'est pas d'en savoir davantage : c'est ==de connaître le même monde depuis au-dessus de lui==. Prononcer le verdict au lieu de le recevoir. Non pas devenir capable de faute — ==devenir juge==.
+*Tōv wā-řāʿ* peut donc vouloir dire : tout, d'un bout à l'autre.
 
-## Ce que le témoin avait déjà séparé
+## Qui sait faire la différence
 
-La graphie ne montre rien : le mot s'écrit pareil des deux côtés, et ==le manuscrit non plus ne les sépare pas==. La coupure vient des lexicographes, qui ont rangé ces emplois sous deux entrées — et l'étiquetage du témoin la porte. C'est un partage de lecture, non une distinction du texte ; il vaut ce que vaut sa raison, et sa raison tombe exactement là où on l'attend.
+- ==Les petits enfants ne le savent pas encore.== [[Mosheh|Moshèh]] parle de « *vos fils, qui ne connaissent aujourd'hui ni tōv ni řaʿ* » (Deutéronome 1:39).
+- ==Un vieillard ne le sait plus.== Bařzillay a quatre-vingts ans. Il ne goûte plus ce qu'il mange, il n'entend plus les chanteurs. « *Puis-je encore distinguer le tōv du řaʿ ?* » (2 Samuel 19:36 (19:35)).
+- ==Un roi le demande.== Shəlomoh voudrait un cœur qui écoute, « *pour discerner entre le tōv et le řaʿ* », parce qu'il doit juger un peuple (1 Rois 3:9).
 
-D'un côté, les sept **tōv** du premier chapitre. **ʾĔlohīm** examine, et ==prononce== : le mot y est ce qu'on ==dit== d'une chose, et la série s'achève par le **tōv məʾod** posé sur l'ensemble.
+La connaissance de l'arbre ressemble donc à ==ce qu'a un adulte, et surtout un juge== : le pouvoir de dire lui-même ce qui est tōv et ce qui est řaʿ.
 
-De l'autre — et c'est cette entrée-là que porte l'arbre — le **tōv** qu'on ==cherche==, qu'on ==fait==, qu'on ==choisit==, qu'on ==discerne d'avec le řaʿ==. Un roi demandera un cœur qui écoute pour discerner entre les deux ; un **nāvīʾ** criera de chercher le **tōv** et de haïr le **řaʿ** ; un autre dénoncera ceux qui ==disent au řaʿ : tōv==. Le mot y est devenu une chose qu'on peut viser, tenir, manquer.
+## La place du juge
 
-L'arbre est de ce second côté. ==Avant même qu'on ait touché au fruit==, le **tōv** y a cessé d'être un verdict pour devenir un objet — et c'est très exactement ce que le fruit promet : non pas voir davantage, mais ==avoir de quoi juger==.
+Jusque-là, dans le récit, c'est **ʾĔlohīm** qui regarde et qui juge. Sept fois, au premier chapitre, il voit que c'est **tōv**. Puis l'**ʾishshāh** regarde l'arbre, et la tournure est la même : elle « *vit que l'arbre était **tōv*** » (*wa-téřèʾ … kī tōv*, Genèse 3:6). ==Pour la première fois, un autre que lui regarde et juge.==
 
-La sortie du Jardin ne dément rien. **YHWH** **ʾĔlohīm** ne dit pas que le serpent avait menti : il constate que l'**ʾĀdām** est devenu comme l'un de nous, ==pour connaître tōv wā-řāʿ== — et c'est l'arbre de la Vie qu'il met hors d'atteinte. La place a bel et bien été prise. Ce qui est refusé, c'est ==de la tenir sans fin==.
+Le serpent avait promis cette place : « *vous serez comme **ʾĔlohīm**, connaissant tōv wā-řāʿ* » (Genèse 3:5). Et à la fin, **YHWH** **ʾĔlohīm** reprend presque ses mots : « *voici, l'**ʾĀdām** est devenu comme l'un de nous, pour connaître tōv wā-řāʿ* » (Genèse 3:22). La vieille traduction araméenne, Onqelos, comprend : connaître « *de lui-même* ». Alors le chemin de l'arbre de la Vie est fermé.
+
+D'autres lectures existent. Ramban, au treizième siècle, y voit la volonté : le pouvoir de choisir une chose ou son contraire. On y a vu aussi la conscience morale, le savoir qui bâtit les villes et les métiers, ou simplement le passage de l'enfance à l'âge adulte. ==Le verset n'en désigne aucune.==
+
+## Quand le mot est retourné
+
+Yəshaʿyāhū dénonce plus tard « *ceux qui disent au řaʿ : tōv, et au tōv : řaʿ, qui font du* ḥoshèkh *une* ʾōř » (Ésaïe 5:20). Quand chacun tient la place du juge, les deux mots peuvent changer de côté.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour tous les versets cités.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 95 et 96. Il relève les mêmes versets sur l'enfant, le vieillard et le juge, puis pèse les explications proposées. Il ne tranche pas entre les deux dernières.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées טוֹב et רַע.
+- [Onqelos sur *Genèse* 3:22](https://www.sefaria.org/Onkelos_Genesis.3.22), traduction araméenne ancienne : « *il est unique dans le monde, de lui-même, pour connaître* ».
+- [Ramban sur *Genèse* 2:9](https://www.sefaria.org/Ramban_on_Genesis.2.9) : le mot **daʿath** y dit la volonté, et le fruit donne le choix.
 
 ## Formes
 

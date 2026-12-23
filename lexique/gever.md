@@ -8,59 +8,57 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## L'homme qu'on compte
+## Ceux qu'on laisse partir
 
-Une colonne sort d'un pays et le texte la chiffre : « *environ six cent mille à pied* » — et le mot dont il se sert pour ces hommes-là est celui de cette fiche, au pluriel — « *sans compter les petits enfants* » (*řaglī ha-gəvāřīm lə-vad mi-tāf* / רַגְלִי הַגְּבָרִים לְבַד מִטָּף), *Exode* 12:37.
+Moshèh demande à [[Parʿoh|Pařʿoh]] de laisser sortir le peuple entier : les jeunes et les vieux, les fils et les filles, les troupeaux. [[Parʿoh|Pařʿoh]] a compris. S'il garde les enfants, les autres reviendront. Il répond donc : « *Non ! Allez, vous, les* gəvāřīm, *et servez* **YHWH** » (*ləkhū nāʾ ha-gəvāřīm* / לְכוּ נָא הַגְּבָרִים), Exode 10:11.
 
-Voilà le premier office du mot. ==Il compte.== Il ne dit pas « les êtres humains » — cela, c'est **ʾĀdām**, l'espèce. Il ne dit pas « les maris », « les compagnons », « ceux d'en face » — cela, c'est **ʾīsh**, qui dit toujours une relation. Il dit ==les hommes qui pèsent dans un compte==, ceux dont la présence change ce qu'un camp peut faire.
+Le mot trace une ligne au milieu d'un peuple. D'un côté, ceux qui portent et qui se battent. De l'autre, ceux qu'ils ont à protéger. ==Le **gèvèř** est l'homme fait, dans sa force.==
 
-Le corpus le montre encore mieux quand il cherche un coupable. On approche par tribus, puis par clans, puis par maisons, et enfin — dernière division, celle où il n'y a plus rien à subdiviser — *homme par homme*, et c'est encore ce mot (*la-gəvāřīm* / לַגְּבָרִים), *Josué* 7:14. ==Le **gèvèř** est l'unité qui ne se partage plus.==
+Deux chapitres plus loin, le peuple sort quand même, et le texte garde la même ligne pour le compter : « *environ six cent mille à pied, les* gəvāřīm, *sans les petits enfants* » (*ha-gəvāřīm lə-vad mi-tāf* / הַגְּבָרִים לְבַד מִטָּף), Exode 12:37. Cette fois, les enfants sont là.
 
-## Le troisième mot pour l'homme
+## Trois mots pour l'homme
 
-L'hébreu en a donc trois, et ils ne se remplacent pas.
+L'hébreu dit l'homme de plusieurs façons. Trois mots reviennent souvent.
 
-**ʾĀdām** dit ==l'espèce==, et il vient de l'**ʾădāmāh**, le sol dont elle est tirée. **ʾīsh** dit ==la relation== : il y a toujours quelqu'un en face, une **ʾishshāh**, un frère, un compagnon. **gèvèř** dit ==celui qui prévaut== — c'est la racine de **gāvař**, l'emporter, et donc celle de **gibbōř** et de **gəvūřāh**.
+- **ʾādām** dit l'espèce, et il ressemble à **ʾădāmāh**, le sol dont elle est tirée.
+- **ʾīsh** dit le plus souvent un homme en face de quelqu'un : une **ʾishshāh**, un frère, un voisin.
+- **gèvèř** vient de **gāvař**, l'emporter. Il est de la famille de **gibbōř** et de **gəvūřāh**.
 
-Un mot n'existe que s'il y a une distinction à tenir, et celle-ci se touche du doigt : on ne dénombre pas une espèce, et on ne dénombre pas une relation. ==On dénombre des forces.==
+Les frontières ne sont pas des murs. **Gèvèř** peut aussi vouloir dire simplement « chacun » : on approche les familles « *par* gəvāřīm », homme par homme, en Josué 7:14, et Joël 2:8 le dit même d'une armée de sauterelles. Mais quand un poète choisit ce mot plutôt qu'un autre, ==la force n'est jamais loin==.
 
-## Et le corpus s'en sert pour dire exactement le contraire
+## Le fort dans sa faiblesse
 
-Voici ce qu'aucun dictionnaire ne dira, et c'est tout le mot.
+Les poètes s'en sont servis pour montrer l'inverse. Un peuple voit venir sa ruine, et le **nāvīʾ** demande : « *Un mâle enfante-t-il ? Pourquoi ai-je vu tout* **gèvèř** *les mains sur les reins, comme une femme qui accouche ?* » (*khol gèvèř yādāw ʿal ḥălātsāw ka-yōlédāh* / כָל גֶּבֶר יָדָיו עַל חֲלָצָיו כַּיּוֹלֵדָה), Jérémie 30:6. L'image frappe parce que le mot dit la force, et que la force a disparu.
 
-Un peuple entier voit venir sa ruine, et le **nāvīʾ** demande : « *un mâle enfante-t-il ? Pourquoi donc ai-je vu tout **gèvèř** les mains sur ses reins, comme une femme qui accouche ?* » (*khol gèvèř yādāw ʿal ḥălātsāw ka-yōlédāh* / כָל גֶּבֶר יָדָיו עַל חֲלָצָיו כַּיּוֹלֵדָה), *Jérémie* 30:6.
+Le livre de Job est celui qui l'emploie le plus : 15 fois sur 65. Il y entre dès la première plainte. Job maudit la nuit où l'on a dit : « *un* **gèvèř** *est conçu* » (*hořāh gāvèř* / הֹרָה גָבֶר), Job 3:3. Plus tard il demande : « *Si un* **gèvèř** *meurt, revivra-t-il ?* » (*ʾim yāmūth gèvèř hă-yiḥyèh* / אִם יָמוּת גֶּבֶר הֲיִחְיֶה), Job 14:14.
 
-L'image ne fonctionne ==que parce que le mot veut dire ce qu'il veut dire==. Mets « homme » à la place, et il ne reste qu'un tableau bizarre. Mets *celui qui prévaut*, et la phrase mord : ceux dont on compte la force sont dans la posture de celle qui n'en a plus.
+Puis **YHWH** lui répond du milieu de la tempête, et reprend le mot : « *Ceins donc tes reins comme un* **gèvèř** : *je t'interrogerai, et tu m'instruiras* » (Job 38:3). L'homme assis dans la cendre est appelé à se tenir debout pour répondre.
 
-Le corpus fait ce retournement ==tout le temps==, et c'est pourquoi le mot vit surtout là où il est démenti. Il paraît ==65 fois==, et ==quinze de ces fois sont dans *ʾIyyōv*== — plus que dans aucun autre livre. Un homme assis dans la cendre, qui a tout perdu, s'y appelle **gèvèř** à chaque tour de parole : « *si un **gèvèř** meurt, revivra-t-il ?* » (*ʾim yāmūth gèvèř hă-yiḥyèh* / אִם יָמוּת גֶּבֶר הֲיִחְיֶה), *ʾIyyōv* 14:14.
+## La force ne dit pas la valeur
 
-Et quand la voix du tourbillon lui répond, elle emploie ce mot-là : « *ceins donc tes reins comme un **gèvèř*** » (*ʾĕzoř nāʾ khə-gèvèř ḥălātsèkhā* / אֱזָר נָא כְגֶבֶר חֲלָצֶיךָ), *ʾIyyōv* 38:3. ==Elle ne lui dit pas d'être fort.== Elle lui dit de se tenir à la place de celui qui est compté, et de répondre.
+Deux phrases de Jérémie sont bâties sur le même modèle, à deux versets d'écart.
 
-## Le mot ne juge rien
+« *Maudit le* **gèvèř** *qui met sa confiance en l'**ʾādām*** » (*ʾāřūř ha-gèvèř* / אָרוּר הַגֶּבֶר), Jérémie 17:5.
 
-Deux versets voisins le prouvent, écrits par la même main et bâtis pareil.
+« *Doté le* **gèvèř** *qui met sa confiance en* **YHWH** » (*bāřūkh ha-gèvèř* / בָּרוּךְ הַגֶּבֶר), Jérémie 17:7.
 
-« *Maudit le **gèvèř** qui se confie en l'**ʾĀdām*** » (*ʾāřūř ha-gèvèř* / אָרוּר הַגֶּבֶר), *Jérémie* 17:5. Cinq lignes plus bas : « *doté le **gèvèř** qui se confie en **YHWH*** » (*bāřūkh ha-gèvèř* / בָּרוּךְ הַגֶּבֶר), *Jérémie* 17:7. Même mot, deux issues opposées. ==La force de celui qu'on nomme n'est pas en cause== ; ce qui décide est l'objet de son appui. Le mot dit ce que l'homme pèse, jamais ce qu'il vaut.
+L'homme est aussi fort dans les deux phrases. ==Ce qui change est l'endroit où il s'appuie.==
 
-## Le **gèvèř** qui a vu la courbure
+## « Moi, le gèvèř »
 
-Reste la ligne où les deux familles du corpus se rencontrent, et il faut la citer telle quelle.
+Au milieu des Lamentations, un homme prend la parole : « *Moi, le* **gèvèř** *qui a vu le* **ʿŏnī** » (*ʾănī ha-gèvèř řāʾāh ʿŏnī* / אֲנִי הַגֶּבֶר רָאָה עֳנִי), Lamentations 3:1. **ʿŎnī** est la courbure, le poids sous lequel on ploie.
 
-« *Moi, le **gèvèř** qui a vu le **ʿŏnī*** » (*ʾănī ha-gèvèř řāʾāh ʿŏnī* / אֲנִי הַגֶּבֶר רָאָה עֳנִי), *Lamentations* 3:1.
+Le fort et la courbure tiennent dans la même phrase. Le poème qu'ils ouvrent compte soixante-six versets, trois fois plus que chacun des quatre autres du livre.
 
-Le mot de celui qui prévaut, et le mot de la courbure sous laquelle on ploie, dans la même bouche et dans la même proposition. ==Il ne dit pas qu'il a cessé d'être un **gèvèř**.== Il dit qu'un **gèvèř** est celui à qui cela est arrivé — et c'est la phrase qui ouvre le chapitre le plus long du livre.
+## Un nom de port qui se dit pareil
 
-## Un homographe, et il est dangereux
+Au bord du golfe d'Aqaba se trouvait *ʿÈtsyōn Gèvèř* (עֶצְיוֹן גֶּבֶר), une étape du désert (Nombres 33:35) et plus tard un port de Shəlomoh (1 Rois 9:26). Le second mot a les mêmes lettres et les mêmes voyelles que le nôtre. C'est un nom de lieu, et le texte hébreu l'écrit sept fois. Un des intendants de Shəlomoh s'appelle aussi Gèvèř (1 Rois 4:19).
 
-Attention à un mot qui s'écrit exactement pareil et qui n'est pas celui-ci.
+## D'où nous le savons
 
-Au bord d'une mer méridionale, en territoire d'Edom, il y a un port d'où partent les flottes : *ʿÈtsyōn Gèvèř* (*bə-ʿÈtsyōn Gāvèř* / בְּעֶצְיוֹן גָּבֶר), *Nombres* 33:35. Le second élément de ce **shém** a ==les mêmes lettres et les mêmes voyelles== que le mot de cette fiche, et ce n'est pas lui : le témoin lui donne un autre numéro et le marque comme nom propre. Il paraît sept fois, dont ==deux dans la Torah==, aux étapes du désert et sur la route qui longe ʾĔdōm.
-
-Un lecteur qui toucherait ce mot-là ne doit pas arriver ici. ==Rien dans la graphie ne les sépare ; seul le témoin les sépare==, et c'est la raison d'être du numéro porté en bas de cette fiche.
-
-## Ce sur quoi cette fiche repose
-
-Les 65 emplois du lemme dans le témoin, relevés par programme, et leur répartition par livre : quinze dans *ʾIyyōv*, neuf dans *Yiřməyāhū*, neuf dans les *Təhillīm*, huit dans *Mishlé*, six dans la Torah. La vérification de l'homographe, faite sur le témoin avant l'écriture : sept occurrences de la même chaîne sous un autre lemme, toutes dans un **shém** de lieu.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 65 emplois y sont comptés un par un, dont 15 dans Job et 6 dans la Torah ; le port est compté à part.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גֶּבֶר : l'homme en tant que fort, distinct des femmes, des enfants et de ceux qu'il doit défendre, surtout en poésie. L'entrée donne aussi le sens « chacun » et le pluriel *gbrn*, « hommes », sur la stèle du roi Mésha de Moab.
+- ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée גֶּבֶר, pour Exode 10:11 et 12:37, où le mot exclut les femmes et les enfants.
 
 ## Formes
 

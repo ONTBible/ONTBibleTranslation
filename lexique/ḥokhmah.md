@@ -10,19 +10,37 @@
 
 ## Ce que le mot dit
 
-Un campement au pied d'une montagne, dans un désert. Il faut bâtir la demeure portative où **YHWH** viendra résider au milieu du camp : une charpente d'acacia, des tentures de lin retors, des chérubins d'or battu, une lampe d'une seule pièce avec ses calices en fleur d'amandier. L'ouvrage est le plus chargé de tout le récit, et **ʾĔlohīm** désigne l'homme qui le mènera.
+Un camp dans un désert. Il faut bâtir la demeure où **YHWH** viendra au milieu du peuple : des planches d'acacia, des tentures de lin, des **kəřūvīm** d'or, une lampe aux calices en fleur d'amandier. L'homme choisi pour mener l'ouvrage s'appelle Bətsalʾél. C'est un artisan.
 
-Ce n'est pas un ancien. Ce n'est pas un homme reconnu pour son jugement. C'est ==Bətsalʾél==, un artisan — et ce dont il est rempli, dit le texte, c'est de **Řūaḥ** d'**ʾĔlohīm** ==en ḥokhmāh==, en **bīnāh** et en **daʿath**, « *pour travailler l'or, l'argent et le bronze, tailler la pierre, sculpter le bois* ».
+**YHWH** dit de lui à [[Mosheh|Moshèh]] : « *je l'ai rempli de **Řūaḥ** d'**ʾĔlohīm**, en ḥokhmāh, en təvūnāh et en **daʿath*** ». Et il nomme les travaux : l'or, l'argent et le bronze, la pierre à tailler, le bois à sculpter (Exode 31:3-5).
 
-Arrête-toi sur ce que tu viens de lire. Le mot que les traductions rendent par « sagesse » désigne ici la main qui sait à quelle température le bronze se laisse couler, combien de fois retordre un fil avant qu'il tienne, où poser le ciseau sur une pierre pour qu'elle s'ouvre au lieu d'éclater. Le tisserand a de la ==ḥokhmāh== (*ḥokhmāh* / חָכְמָה). Le marin qui tient sa route dans le gros temps en a. La femme qui file en a.
+Le mot que l'on traduit d'ordinaire par « sagesse » nomme donc ici ==une main qui sait faire==. C'est cela d'abord, la ==ḥokhmāh== (*ḥokhmāh* / חָכְמָה) : ==le savoir qui fait aboutir==.
 
-Pour l'homme qui écrit cela, il n'y a pas là deux mots. Nous en avons deux — « sagesse » et « habileté » —, et nous les rangeons dans des mondes séparés : l'un pour l'esprit, l'autre pour les mains. Lui n'aperçoit pas la coupure. Bien mener sa maison, bien tailler une pierre, bien tenir sa langue relèvent du même savoir : celui qui ==fait aboutir==, qui ajuste une chose à ce pour quoi elle est.
+## Qui en a
 
-C'est ce qui lie la ==ḥokhmāh== à **tōv**. Quand **ʾĔlohīm** examine son ouvrage et constate qu'il est **tōv**, il ne dit pas qu'il le trouve beau : il constate que cela tient son office. La ==ḥokhmāh== est l'opération, **tōv** le verdict. L'une est le geste, l'autre ce qu'on voit quand le geste a porté. D'où une chose qui déroute : la ==ḥokhmāh== ne se démontre pas. Elle se vérifie comme un mur d'aplomb.
+- ==Les femmes qui filent.== Pour cette même demeure, elles filent « *en ḥokhmāh* » le poil de chèvre (Exode 35:26).
+- ==Le fondeur de bronze.== Ḥīřām, fils d'une veuve, vient de Tsoř travailler pour Shəlomoh. Il est rempli de ḥokhmāh, de *təvūnāh* et de **daʿath** (1 Rois 7:14) : les trois mots de Bətsalʾél, dans le même ordre.
+- ==Les marins.== Dans la tempête, ils tournent et titubent comme un homme ivre, « *et toute leur ḥokhmāh est engloutie* » (Psaumes 107:27). Leur métier ne leur sert plus à rien.
+- ==Une femme dans une ville assiégée.== Elle parle à tous « *avec sa ḥokhmāh* », et l'armée lève le siège (2 Samuel 20:22).
 
-Relis *Mishlé* avec ça en tête, et le livre change de nature. Ce n'est pas un recueil de conseils moraux. C'est un manuel d'ajustement : comment tenir sa parole, ses comptes, sa maison, sa colère, de façon que cela ==fonctionne==. Non pas être vertueux — être ajusté.
+Nous avons deux mots, « sagesse » et « habileté », et nous les rangeons dans deux mondes : l'esprit d'un côté, les mains de l'autre. ==L'hébreu n'en a qu'un pour les deux.==
 
-Dans *Ésaïe* 11:2, la ==ḥokhmāh== ouvre les six capacités que porte la **Řūaḥ** de **YHWH**. Elle y va avec **bīnāh**, et le couple n'est pas une élégance de style : réussir et discerner ne sont pas la même opération, et il faut les deux.
+## Mishlé, ou l'art de conduire sa vie
+
+C'est dans *Mishlé*, les Proverbes, que le mot revient le plus : 39 fois sur 149. Le livre parle de justice et de droiture, et il parle aussi de comptes, de travail, de colère, de langue qu'on retient. Lu avec Bətsalʾél en tête, il change de couleur : ==conduire sa vie y devient un métier==, qu'on apprend et où l'on progresse.
+
+On peut alors rapprocher la ḥokhmāh de **tōv**. L'une est le geste, l'autre est ce qu'on constate quand le geste a porté. Le texte ne fait pas lui-même ce lien ; c'est l'ONT qui le propose.
+
+## La première des six
+
+Sur le roi promis repose la **Řūaḥ** de **YHWH**, et elle porte six capacités (Ésaïe 11:2). La ==ḥokhmāh== ouvre la liste, et **bīnāh** l'accompagne : ==réussir et discerner==, deux choses différentes, et il faut les deux.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 149 fois : 39 dans les Proverbes, 28 dans l'Ecclésiaste, 18 dans Job.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חָכְמָה. Ils commencent par l'habileté des artisans et des marins, puis viennent l'administration, la prudence et la sagesse religieuse.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la racine חכם : le mot se retrouve en ougaritique, en araméen et en arabe.
+- ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet MACULA. Sur 124 emplois comparés, elle écrit *sofia* 116 fois. L'alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Source
 

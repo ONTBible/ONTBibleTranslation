@@ -12,47 +12,48 @@
 
 ## Le shém
 
-(*ʾAvřāhām* / אַבְרָהָם) — le nom d'[[ʾAvřām]] avec, inscrit dedans, *hămōn* (הֲמוֹן) : ==la multitude==. Père d'une multitude de **gōyim**. Écoutez ce qui se déplace. *ʾAvřām* disait ==ce qu'il est== : un père élevé, un homme de rang. *ʾAvřāhām* dit ==ce dont il est l'origine==. Le nom cesse de le décrire pour désigner ce qui sortira de lui.
+Il a quatre-vingt-dix-neuf ans quand on lui change son nom. « *On ne t'appellera plus [[ʾAvřām]] ; ton **shém** sera ʾAvřāhām, car je te fais père d'une multitude de* **gōyim** » (*Genèse* 17:5).
 
-Et il est donné à un homme de quatre-vingt-dix-neuf ans ==qui n'a qu'un fils, d'une **shifḥāh**==. On l'appellera « père d'une multitude » pendant les années où il n'a personne. Chaque fois que quelqu'un le nomme, ==le nom dit ce qui n'est pas encore là==. C'est le régime des **shémōth** dans ce corpus : un nom n'enregistre pas un état, il ==assigne une place== dans un ordre — et l'ordre tient même quand le visible le contredit.
+Le verset explique lui-même le nom (*ʾAvřāhām* / אַבְרָהָם) en jouant sur les sons : *ʾav*, le père, et *hămōn*, ==la multitude==. *ʾAvřām* parlait d'un père élevé. Le nouveau nom parle de ceux qui viendront. Les savants discutent l'origine exacte du mot ; ==le sens que le récit lui donne, lui, est clair==.
 
-Le même geste est fait au même moment sur sa **ʾishshāh** : [[Sarai|Sāřay]] devient [[Sāřāh]].
+Imagine-le le lendemain. On l'appelle depuis l'autre bout du camp : « Père d'une multitude ! » Et il n'a qu'un fils, [[Yishmaʿeʾl|Yishmāʿéʾl]], né de [[Hāgāř]], la **shifḥāh**. ==Chaque fois qu'on le nomme, on dit ce qui n'est pas encore là.== [[Yitsḥaq|Yitsḥāq]] naîtra un an plus tard (*Genèse* 21:5).
+
+Le même jour, [[Sarai|Sāřay]] sa **ʾishshāh** devient [[Sāřāh]].
 
 ## Le signe entré dans la chair
 
-Avec le nom vient la **mīlāh**. Le signe de la **Bəřīth** n'est pas gravé sur une stèle ni consigné dans un contrat : ==il est incisé dans le corps==, et à l'endroit par lequel une descendance passe.
+Avec le nom vient la **mīlāh**. Le signe de la **Bəřīth** n'est pas gravé sur une pierre. ==Il est marqué dans le corps==, à l'endroit d'où viendra la descendance promise.
 
-Tenez-vous là un instant. Ce qui est promis est une lignée ; le signe est posé ==sur l'organe même de la lignée==. Il ne se montre pas, il ne se retire pas, et il voyage avec celui qui le porte. Tous les hommes de sa maison le reçoivent le jour même, ==les esclaves compris==, achetés d'un étranger : la **Bəřīth** ne suit pas le sang, elle suit la maison.
+Il le fait ce jour-là, et pas seul. Tous les hommes de sa maison le reçoivent avec lui, « *celui qui est né dans la maison et celui qu'on a acheté à un étranger* » (*Genèse* 17:27). La **Bəřīth** passe par la maison entière, ==jusqu'à l'esclave venu d'ailleurs==.
 
-## Celui qui discute le mishpāt
+## Celui qui parle au juge
 
-En *Bə-řéʾshīth* 18, il fait quelque chose que personne n'avait fait.
+**YHWH** va regarder [[Sedom|Sədom]] de près, et il ne veut pas le lui cacher (*Genèse* 18:17). ʾAvřāhām s'approche. S'il y a cinquante **tsaddīqīm** dans la ville, vas-tu l'emporter quand même, « *et ne pas épargner le lieu à cause des cinquante ?* » (*Genèse* 18:24).
 
-**YHWH** descend voir [[Sedom|Sədom]]. ʾAvřāhām se tient devant lui et ==négocie== : et s'il y a cinquante **tsaddīqīm** ? quarante-cinq ? dix ? On lit souvent cela comme un marchandage pour sauver la ville. ==Ce n'est pas ce qu'il demande.== Sa phrase est celle-ci : « *le **shofét** de toute la Terre ne fera-t-il pas **mishpāt** ?* » Il ne demande pas qu'on suspende le jugement — il demande qu'il soit ==juste==, c'est-à-dire qu'il ne balaie pas le **tsaddīq** avec le **řāshāʿ**.
+Et il dit la phrase qu'on n'oublie pas : « *le **shofét** de toute la terre ne fera-t-il pas le **mishpāt** ?* » (*Genèse* 18:25).
 
-Un homme se lève devant celui qui juge tout, et lui rappelle sa propre règle. Le corpus l'enregistre sans le blâmer.
+Puis il descend, marche après marche. Quarante-cinq. Quarante. Trente. Vingt. Dix. Chaque fois il s'excuse, et chaque fois il recommence. ==Il demande deux choses à la fois== : que le **tsaddīq** ne meure pas avec le **řāshāʿ**, et que quelques-uns suffisent à sauver tous les autres. **YHWH** dit oui jusqu'à dix, et personne ne le blâme d'avoir parlé.
 
-## Ce qu'il n'est pas
+## Un homme, pas une statue
 
-Il faut l'écrire, parce que le français le trahit deux fois.
+Deux fois, il fait passer sa **ʾishshāh** pour sa sœur, parce qu'il a peur qu'on le tue pour la lui prendre (*Genèse* 12:12-13 ; 20:2, 11). Le corpus le raconte sans l'excuser.
 
-Il n'est pas ==un croyant== au sens où nous l'entendons, quelqu'un qui tient une proposition pour vraie. L'**ʾĕmūnāh** n'est pas une opinion : c'est ==la posture du poids qui se pose sur ce qui porte==.
-
-Il n'est pas ==un juste== au sens moral. La **tsədāqāh** qui lui est comptée est ==un ajustement à l'ordre==, non une note de conduite — et le même corpus raconte qu'il a fait passer sa **ʾishshāh** pour sa sœur, deux fois, par peur.
-
-## Ce sur quoi cette fiche repose
-
-*Bə-řéʾshīth* 17 à 25. Avant le changement de **shém**, voir [[ʾAvřām]]. Ce qui reste à venir : son cycle n'est pas entièrement écrit, et les *ʾIggəřōth* de Shāʾūl le relisent de bout en bout — cette fiche sera reprise quand elles le seront.
+C'est pourtant de lui qu'il est écrit qu'il s'est appuyé sur **YHWH**, et que cela lui fut compté comme **tsədāqāh** (*Genèse* 15:6). Il portait encore son premier nom. L'**ʾĕmūnāh** n'est pas une bonne note donnée à un homme sans défaut. ==C'est le poids d'un homme posé sur celui qui le porte.==
 
 ## Voir aussi
 
 Ce qu'il était : [[ʾAvřām]].
 
-Sa maison : [[Sāřāh]] sa **ʾishshāh**, [[Hāgāř]] la **shifḥāh**, ==Yishmāʿéʾl== et ==Yitsḥāq==.
+Sa maison : [[Sāřāh]] sa **ʾishshāh**, [[Hāgāř]] la **shifḥāh**, [[Yishmaʿeʾl|Yishmāʿéʾl]] et [[Yitsḥaq|Yitsḥāq]].
 
-Sa ligne : il descend de [[Shem-fils-de-Noaḥ|Shém]] par ==ʿÉvèř==, dont le nom donne *ʿivřī*.
+Sa ligne : il descend de [[Shem-fils-de-Noaḥ|Shém]] par [[ʿEver|ʿÉvèř]].
 
-Ce que son **shém** touche : la **Bəřīth**, la **mīlāh**, **ʾÉl Shadday**, le **mishpāt** qu'il discute, l'**ʾĕmūnāh** et la **tsədāqāh** qui lui sont comptées.
+Ce que son **shém** touche : la **Bəřīth**, la **mīlāh**, **ʾÉl Shadday**, le **mishpāt**, l'**ʾĕmūnāh** et la **tsədāqāh**.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom ʾAvřāhām y paraît 175 fois, dont 133 dans la *Genèse*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אַבְרָם. ʾAvřām y est rendu par « père élevé ». Pour ʾAvřāhām, il voit dans *Genèse* 17:5 un jeu de mots avec *hămōn*, et rapporte plusieurs explications sans en retenir une comme sûre.
 
 ## Source
 

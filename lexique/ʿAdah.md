@@ -9,27 +9,42 @@
 
 ## Le shém
 
-De *ʿādāh* (*ʿādāh* / עָדָה) — parer, orner. ==La parure== : ce qu'on ajoute à une chose non pour la rendre utile, mais pour qu'elle se voie.
+*ʿĀdāh* (*ʿĀdāh* / עָדָה) fait entendre le verbe « se parer ». C'est celui de la fiancée qui « *se pare de ses bijoux* » (*Ésaïe* 61:10). ==La parure== : voilà ce qu'on entend en hébreu.
 
-## Ce que les femmes de cette lignée reçoivent
+Une autre lecture part de l'arabe, où un mot proche veut dire « le matin ». Comme l'autre femme de la maison s'appelle [[Tsillāh]], « l'ombre », certains y ont vu un couple : ==l'aurore et l'ombre==. C'est joli, mais on n'en est pas sûr.
 
-Elle est la première des deux **ʾishshāh** de [[Lamekh-fils-de-Metoushael|Lèmèkh]], et son nom demande qu'on regarde le chapitre entier. Les hommes y reçoivent des **shém** ==de fonction ou d'acte== : l'acquisition, l'inauguration, celui qui mène, celui qui coule, celui qui aiguise. Les femmes reçoivent des **shém** ==de qualité perçue== : la parure pour elle, l'ombre pour [[Tsillāh]], la douceur pour [[Naʿămāh]].
+## Deux ʾishshāh dans une maison
 
-Le texte ne le commente pas. Il le fait, régulièrement, et la règle de l'ONT est de ne pas combler ce qu'il laisse sans explication — mais de ==le rendre visible==, parce que le lecteur français ne l'entendrait pas.
+> « [[Lamekh-fils-de-Metoushael|Lèmèkh]] *prit pour lui deux **nāshīm**. Le **shém** de la première était ʿĀdāh, et le **shém** de la seconde [[Tsillāh]].* » (*Genèse* 4:19)
 
-## Ce que la parure enfante
+C'est la première fois que le texte parle d'un homme qui a deux **nāshīm**. Il le dit sans blâmer et sans louer.
 
-Et c'est là que le chapitre devient intéressant.
+Remarque aussi ceci : depuis [[Ḥawwāh]], aucune femme n'avait reçu de nom dans le récit. L'**ʾishshāh** de [[Qayin]] n'en a pas. ==ʿĀdāh, [[Tsillāh]] et [[Naʿămāh]] sont nommées toutes les trois==, à quelques lignes d'écart : la parure, l'ombre, la douceur.
 
-Elle est mère de [[Yāvāl]], père de ceux qui habitent sous la tente avec les troupeaux, et de [[Youval|Yūvāl]], père de tous ceux qui manient la lyre et la flûte. La parure enfante ==l'habitation nomade et la musique== — deux façons de rendre le monde tenable, dont l'une est justement ce qu'on ajoute pour que la vie se voie. Le corpus ne tire pas ce fil ; il le pose.
+## La tente et la musique
 
-C'est aussi devant elle, avec [[Tsillāh]], que son **ʾīsh** chante le premier poème du corpus — celui de la vengeance soixante-dix-sept fois.
+ʿĀdāh met au monde deux fils. [[Yāvāl]] est le père de ceux qui vivent sous la tente avec les troupeaux. [[Youval|Yūvāl]] est le père de tous ceux qui jouent de la lyre et de la flûte.
+
+Elle est donc la mère de deux façons de vivre. Puis on l'appelle une dernière fois, et ce n'est pas pour une fête. Son mari se tourne vers elle :
+
+> « *ʿĀdāh et [[Tsillāh]], écoutez ma voix.* » (*Genèse* 4:23)
+
+Il leur chante qu'il a tué un homme pour une blessure. Le texte ne dit pas ce qu'elles ont répondu.
+
+## Une autre ʿĀdāh
+
+Longtemps après, ʿĒsāw, le frère de Yaʿăqov, épouse une femme du même nom, la fille d'un homme de [[Ḥet|Ḥéth]] (*Genèse* 36:2). C'est une autre personne.
 
 ## Voir aussi
 
-Sa maison : [[Lamekh-fils-de-Metoushael|Lèmèkh]] son **ʾīsh**, [[Tsillāh]] l'autre **ʾishshāh**, [[Yāvāl]] et [[Youval|Yūvāl]] ses fils.
+Sa maison : [[Lamekh-fils-de-Metoushael|Lèmèkh]], [[Tsillāh]], et ses fils [[Yāvāl]] et [[Youval|Yūvāl]].
 
-Ce que son **shém** touche : celui de [[Tsillāh]] et celui de [[Naʿămāh]] — les trois femmes de cette lignée, nommées par ce qu'elles sont.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît huit fois : trois pour l'**ʾishshāh** de Lèmèkh, cinq pour celle de ʿĒsāw.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עָדָה, pour les deux sens, « parure » ou « matin ».
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, page 118, pour le couple de l'aurore et de l'ombre.
+- [*Encyclopaedia Judaica*, « Adah »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/adah), pour les deux femmes qui portent ce nom.
 
 ## Source
 

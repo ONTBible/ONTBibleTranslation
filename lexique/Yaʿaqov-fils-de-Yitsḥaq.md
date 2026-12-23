@@ -10,66 +10,55 @@
 
 ## Le shém
 
-Une femme accouche sous la tente, et il y a deux enfants. Le premier sort. Puis le second, et sa main est fermée sur ==le talon== de celui qui vient de passer devant lui, ==ʿÉsāw==.
+Une femme accouche de jumeaux. Le premier sort. Puis vient le second, et ==sa main tient le talon de son frère== (*Genèse* 25:26).
 
-Ce qu'on crie alors, c'est ce qu'on voit.
+Le talon se dit *ʿāqév* (*ʿāqév* / עָקֵב). On l'appelle donc *Yaʿăqov* (*Yaʿăqov* / יַעֲקֹב). Son nom raconte sa naissance : ==celui du talon==.
 
-(*ʿāqév* / עָקֵב) — le talon. Le dernier point du corps à quitter un lieu, le seul qu'on puisse attraper de quelqu'un qui s'en va devant.
+La même racine donne un verbe, *ʿāqav* : venir par derrière, prendre la place de quelqu'un. Et un jour, son frère ʿÉsāw le lui jettera au visage : « *est-ce parce qu'on l'a appelé Yaʿăqov qu'il m'a supplanté deux fois ?* » (27:36).
 
-Et la racine עקב ne s'arrête pas là. Elle porte aussi un verbe, (*ʿāqav* / עָקַב) : ==marcher au talon de quelqu'un==, venir par-derrière, ==prendre sa place==. Un même trilitère pour la partie du corps et pour le geste de celui qui la suit de trop près.
+Beaucoup de savants pensent que le nom avait d'abord un autre sens. Des noms très proches existaient à Babylone, bien avant : *Yaʿqub-ʾÉl*, sans doute ==« que **ʾÉl** protège »==. La *Genèse* ne parle pas de ce sens-là. Elle entend le talon.
 
-==L'hébreu ne tranche pas entre les deux==, et l'ONT ne tranche pas non plus : l'ONT donne le **shém** en deux morceaux séparés d'une barre — *talon / il supplante*. Les deux lectures sont dans le mot, et le texte ne choisit pas.
+## La rosée prise à son frère
 
-Il faut voir ce que cela fait à un nom. La première lecture est ==un constat== : voilà comment il est né, et rien de plus. La seconde est ==une annonce== : voilà ce qu'il fera. Le même mot dit les deux, et personne, en l'entendant, ne peut savoir lequel des deux on est en train de dire.
+[[Yitsḥāq]] est vieux et ne voit plus. Yaʿăqov se couvre de peaux de chevreau pour qu'on le prenne pour son frère, l'homme velu. Et il reçoit ce qui était pour l'autre : « *que l'**ʾĔlohīm** te donne de la rosée du ciel* » (*Genèse* 27:28).
 
-## Ce qu'un tel shém pose sur les épaules
+Dans ce pays, il ne pleut presque pas d'avril à octobre. ==C'est la rosée de la nuit qui garde les plantes en vie.== Recevoir la rosée, c'est recevoir de quoi tenir tout l'été.
 
-Dans ce monde, un **shém** n'est pas une étiquette qu'on porte : c'est ==l'acte d'existence fonctionnelle== lui-même. Nommer, c'est faire entrer une chose dans l'ordre à une place donnée.
+## La pierre et l'échelle
 
-Alors mesure ce que celui-ci fait. Cet homme sera appelé vingt fois par jour, par sa mère, par ses bergers, par ses fils. Et chaque fois qu'on l'appellera, ==on redira qu'il est arrivé second== et qu'il tenait le pied de l'autre. Le nom ne raconte pas un souvenir de famille : il ==maintient== une position. Un **shém** fait de la place qu'on n'a pas eue est chose rare, et celui-ci en est un.
+Il doit fuir. En route, la nuit tombe, et il dort dehors, la tête sur une pierre. Il voit une échelle posée sur la terre, dont le sommet touche le ciel. Des **malʾākhīm** ==y montent et y descendent== (*Genèse* 28:12).
 
-Et un nom qui porte une annonce peut se retourner. Celui qui aura été devancé pourra un jour prendre ce nom et le lancer comme un chef d'accusation — « *n'est-ce pas pour cela qu'on l'a appelé ainsi ?* » ==Cette scène-là n'est pas écrite== ; elle est en *Bə-řéʾshīth* 27, et elle attend. Mais elle est déjà tout entière dans le mot, et c'est pourquoi elle est nommée ici.
+Il se réveille : « ***YHWH** est dans ce lieu, et moi, je ne le savais pas* » (28:16). Il dresse la pierre, et il appelle l'endroit [[Bet-ʾEl|Béth-ʾÉl]].
 
-## Ce que le corpus écrit en fait : la rosée
+Il restera vingt ans loin de chez lui (31:41).
 
-Il ne paraît ==qu'une fois== dans tout ce qui est rédigé, et ce n'est même pas dans son livre. C'est une glose du *Sefar Gibbaraya*, qui a besoin de lui pour expliquer autre chose.
+## La nuit où il change de nom
 
-Le songeur y voit des eaux se lever, et la glose oppose deux régimes de la même substance. Pour dire ce qu'est une eau ==qui dote==, elle va chercher *Genèse* 27:28 : ==la rosée des Cieux==, donnée à Yaʿăqov comme part.
+Au retour, il est seul au bord d'un gué. Un homme lutte avec lui jusqu'à l'aube, et le frappe à la hanche. Yaʿăqov ne lâche pas : je ne te laisserai pas partir si tu ne me bénis pas.
 
-Tiens-toi dans ce pays un instant pour comprendre le poids de cette part. La pluie y vient à sa saison, on la voit arriver de loin, et certaines années elle ne vient pas. La rosée, elle, ==vient toutes les nuits==, sans nuage, sans bruit, sans qu'on la voie venir. On sort au matin et la pierre est mouillée. Ce n'est pas beaucoup d'eau — c'est ==de l'eau qu'on ne demande pas et qui est là==.
+Quel est ton nom ? demande l'autre. Il doit le dire : *Yaʿăqov*. ==Celui qui supplante.==
 
-Recevoir la rosée en part, ce n'est donc pas recevoir une réserve : c'est recevoir ==ce qui revient==. Et le verset la nomme *rosée des Cieux* — elle ne monte pas du sol, ==elle descend==, et c'est de là qu'elle tient d'être une part et non un rendement. La glose s'en sert par contraste : la même eau, venue en masse, ne dépose plus rien, ==elle couvre==.
+« *On ne dira plus ton nom Yaʿăqov, mais* ==Yisřāʾél==*, car tu as lutté avec **ʾĔlohīm** et avec des hommes, et tu as tenu* » (*Genèse* 32:29 (32:28)).
 
-Voilà l'unique endroit où le corpus rédigé le laisse paraître : ==comme celui à qui la rosée est donnée==. Comment elle lui vient, et ce qu'il en fait, appartient à des **pāřāshiyyōth** qui ne sont pas écrites.
+Il demande à l'autre le sien, et n'obtient qu'une question : « *pourquoi demandes-tu mon nom ?* » Un **malʾākh** de **YHWH** répondra la même chose, mot pour mot, au père de Shimshōn (*Juges* 13:18). Qui était-ce ? La *Genèse* dit « un homme ». *Osée* dira un **malʾākh** (12:5 (12:4)).
 
-## Un shém qui doit changer
+Au lever du soleil, ==il boite==.
 
-Il faut le dire ici, parce que c'est ce que ce nom a de plus rare dans tout le corpus : ==il ne restera pas==. Un jour, celui qui le porte recevra un autre **shém** — ==Israel==. Ici, ==un **shém** change parce qu'un porteur a changé==.
+## Les deux noms restent
 
-Mets-le en face de [[Gavřīʾél]], de [[Mīkhāʾél]], de [[Řāfāʾél]]. Quand on demande son nom à un **malʾākh**, il refuse : il est *pèlīʾ* (*pèlīʾ* / פֶּלִאי), insondable. Ce n'est pas une dérobade — ==il n'a pas de nom d'identité à donner==, parce qu'il n'y a personne derrière la fonction. Son nom nomme une charge, et une charge ne se transforme pas.
+Quand ʾAvřām devient [[ʾAvřāhām]], la *Genèse* ne l'appelle plus jamais autrement. Pour Yaʿăqov, non. Bien plus tard, la nuit, **ʾĔlohīm** l'appelle encore « *Yaʿăqov, Yaʿăqov* » (*Genèse* 46:2).
 
-Yaʿăqov est l'exact contraire. Son nom nomme ==un homme==, c'est-à-dire quelque chose qui a un **bāsāř** qui vieillit, une nuit dont on sort autrement qu'on y est entré, et donc quelque chose ==qui peut devenir==. Un nom qui change est la preuve qu'il y avait quelqu'un à changer.
-
-==Rien de cela n'est raconté dans l'ONT à ce jour.== C'est écrit ici parce que le **shém** le porte, non parce que le corpus l'a dit.
-
-## Ce sur quoi cette fiche repose, et ce qui manque
-
-Elle repose sur trois choses, et il faut être franc sur leur minceur.
-
-==Une seule occurrence rédigée==, et de seconde main : une glose du *Sefar Gibbaraya*, qui cite *Genèse* 27:28 pour éclairer un songe qui n'est pas le sien.
-
-==La décomposition du **shém**==, qui est sûre : la racine עקב, le talon et le verbe, et le rendu fixé pour l'*ʾIggèřèth Yaʿăqov*.
-
-==Ce que les fiches voisines portent déjà de lui==, et qui est chaque fois annoncé comme à venir : [[Bet-ʾEl|Béth-ʾÉl]] où il dormira la tête sur une pierre et verra l'échelle avec les **malʾākhīm** ; [[Ḥāřān]] et [[Nāḥōř]], la maison d'où l'on revient prendre femme, et où il ira ; [[Séʿīř]], dont le corpus jouera pendant tout son cycle ; et la fiche de *bāřakh*, qui tient déjà ==qu'une dotation partie ne se reprend pas==, et le dit sur son cas.
-
-==Tout le cycle est à écrire== — *Bə-řéʾshīth* 25 à 50 : la naissance et le nom, la dotation prise, l'échelle, les vingt ans de service, la lutte au gué, le changement de **shém**, les douze fils, et la descente en [[Mitsřayim]] d'un vieil homme qui dira attendre le **Shəʾōl**. Rien de tout cela n'existe encore dans l'ONT.
-
-Cette fiche sera donc reprise, et largement. ==Le personnage ne changera pas — ce que le corpus en dit, oui.==
+==Yisřāʾél est devenu un peuple. Et l'homme du talon est resté dessous.==
 
 ## Voir aussi
 
-Sa maison, pour ce qu'on en a : [[Yitsḥāq]] son père, [[ʾAvřāhām]] son grand-père. Sa mère, son frère et ses **nāshīm** n'ont pas encore de fiche.
+Sa maison : [[Yitsḥāq]] son père, [[ʾAvřāhām]] son grand-père. La montagne de son frère : [[Séʿīř]].
 
-Ce que son **shém** touche : [[Bet-ʾEl|Béth-ʾÉl]], [[Ḥāřān]], [[Nāḥōř]], [[Séʿīř]].
+Ses haltes : [[Bet-ʾEl|Béth-ʾÉl]], [[Ḥāřān]], [[Shekhem|Shəkhèm]].
 
-Ce à quoi il s'oppose : [[Gavřīʾél]] et [[Mīkhāʾél]], dont les noms nomment un office et ne changent pas.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Son nom y paraît trois cent quarante-neuf fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées עָקֵב et עָקַב, pour le talon et pour le verbe. Pour le sens « supplanter » : ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987.
+- [« Jacob », *Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/jacob), pour l'autre sens du nom, « Dieu protège », et pour les noms babyloniens semblables.
+- [*International Standard Bible Encyclopedia*, article « Dew »](https://www.internationalstandardbible.com/D/dew.html), 1915, pour la rosée d'été.

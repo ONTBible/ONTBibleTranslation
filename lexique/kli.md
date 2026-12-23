@@ -6,76 +6,64 @@
 
 - *ke* : un *e* très bref, presque avalé.
 
-## Ce que le mot dit
+## Le potier et l'objet manqué
 
-Entre dans l'atelier où l'on prépare le Mishkān.
+Entre chez un potier. Yiřməyāhū y est descendu, et il regarde les deux pierres tourner.
 
-Il y a là du bois d'acacia, de l'or, du bronze. Et il y a un homme qui creuse
-une coupe. Regarde ce qu'il fait, parce que tout est dans son geste : il ne
-donne pas une forme à l'or. ==Il donne à l'or une capacité de contenir.==
+> « *Et le* **kəlī** *qu'il faisait avec l'argile fut gâté dans la main du potier. Et il recommença, et il en fit un autre* **kəlī**, *comme il était droit aux yeux du potier de le faire.* » (Jérémie 18:4)
 
-Quand la coupe est finie, la question qu'on lui pose n'est pas « de quoi
-est-elle faite ». C'est : ==qu'est-ce qu'elle peut recevoir ?==
+C'est la même argile, dans les mêmes mains. La motte écrasée n'était plus un **kəlī** ; l'objet qui sort du tour en est un. Un **kəlī** (*kəlī* / כְּלִי), c'est ==une chose faite pour servir==.
 
-**Kəlī** (*kəlī* / כְּלִי) vient de la racine כלה — contenir, et mener à complétion. Les
-deux sens tiennent ensemble, et c'est là tout le mot : ==un **kəlī** est achevé
-quand il est apte==, pas quand il est joli.
+## Bien plus qu'un vase
 
-Nous disons « vase », ou « récipient », et nous manquons la chose. Un récipient
-français est passif : un creux qu'on remplit, et qui attend. Le **kəlī**, lui,
-est ==constitué pour==. Son aptitude n'est pas un état, c'est ==une destination
-inscrite dans sa fabrication==.
+On traduit souvent par « vase » ou « ustensile ». Le mot va beaucoup plus loin. Regarde tout ce qu'il nomme.
 
-Prends l'exemple qui tranche. Les ustensiles du Mishkān s'appellent
-*kəlé ha-qodèsh* — les **kélīm** du **qodèsh**. Ce qui les met à part n'est ni
-leur or ni leur beauté : c'est ==ce à quoi ils sont destinés==. Le même or,
-fondu et refait en autre chose, cesse d'être **qodèsh**. ==La matière n'a rien
-décidé.==
+| ce que le texte appelle kəlī | où |
+|---|---|
+| les armes d'un chasseur, son carquois et son arc | Genèse 27:3 |
+| des bijoux d'argent et d'or, offerts à une fiancée | Genèse 24:53 |
+| les sacs qu'on remplit de blé | Genèse 42:25 |
+| un habit d'homme | Deutéronome 22:5 |
+| la cargaison d'un bateau dans la tempête | Jonas 1:5 |
 
-## Pourquoi ce mot commande tout le reste
+Un arc ne contient rien. Un collier non plus. Le mot ne demande donc pas toujours « qu'est-ce que cela contient ? », il demande « ==à quoi cela sert ?== ». Deux spécialistes qui ont relu tous les emplois proposent, pour le français familier, le mot « truc ».
 
-Voici ce qui rend le **kəlī** central, bien au-delà de l'atelier.
+## Un kəlī mis à part
 
-La **Řūaḥ** de **YHWH** ==ne se pose jamais sans **kəlī**==. Le corpus ne la
-montre pas une seule fois flottant à l'état libre. Elle cherche toujours quelque
-chose sur quoi reposer — un **nāvīʾ**, une tente, un sol, une montagne, un
-**qāhāl**.
+Dans la tente du désert, les objets du service s'appellent *kəlé ha-qodèsh*, les **kélīm** du **qodèsh** (Nombres 3:31). Le verset explique aussitôt pourquoi : ce sont ceux « *avec lesquels on sert* ». Ils ne sont pas à part parce qu'ils brillent. Ils le sont par leur emploi.
 
-Ce n'est pas une faiblesse. C'est ==la condition même de la perceptibilité==.
-Pour qu'une chose entre dans le regard de quelqu'un, il faut qu'elle ait quelque
-chose de perceptible ; et le **kəlī**, c'est exactement ça. D'où la conséquence, qui touche l'**ʿōlām** :
+La matière compte pourtant, et la loi s'en occupe. Un **kəlī** de terre devenu impur se casse ; un **kəlī** de bois se rince à l'eau (Lévitique 15:12). Et un **kəlī** resté ouvert, sans couvercle attaché, dans la tente où quelqu'un est mort, devient impur (Nombres 19:15) : ce qui est ouvert reçoit, même ce qu'on ne voulait pas.
 
-> ==Ce qui change le régime de perceptibilité n'est pas la chose regardée. C'est
-> le **kəlī** qui regarde.==
+## Quand le kəlī est quelqu'un
 
-Une chose peut être dans l'**ʿōlām** pour toi et pas pour moi, ==sans avoir
-bougé==. Ce qui diffère est notre constitution. Le **nāvīʾ** ne voit pas parce
-qu'on lui a montré davantage : il voit parce que ==son **kəlī** est constitué
-autrement==. La fiche `lexique/olam.md` déplie ce point ; le mot qui le porte est
-celui-ci.
+Le mot sert aussi à parler des hommes, et c'est toujours une image. Un roi rejeté est « *un* **kəlī** *dont personne ne veut* » (Jérémie 22:28). Un homme oublié de tous dit : « *je suis comme un* **kəlī** *perdu* » (Psaume 31:13 (31:12)).
 
-## Ce que le mot refuse
+La *Bəřīth Ḥădāshāh* reprend l'image en grec, avec le mot *skeuos*. Shāʾūl de Tarsos y est « *un* skeuos *de choix* », pour porter un nom devant les peuples (Actes 9:15). Et lui-même écrit : « *nous avons ce trésor dans des* skeuos *d'argile* » (2 Corinthiens 4:7).
 
-Il refuse ==la matière comme critère==. Un **kəlī** n'est jamais qualifié par ce
-dont il est fait, toujours par ce qu'il peut tenir.
+## Un kəlī pour entendre, un kəlī pour voir
 
-Et il refuse ==le contenant neutre==. Nous imaginons volontiers un récipient
-indifférent à son contenu, un seau qui porterait aussi bien l'eau que le sable.
-L'hébreu ne connaît pas ce seau-là. Un **kəlī** ==appelle== ce qu'il est fait pour
-recevoir, et ce qu'il ne peut pas recevoir le brise.
+Les maîtres du Talmud ont pris l'image pour l'écoute. Chez les hommes, dit Rabbi Zeira, « *un* **kəlī** *vide reçoit, un* **kəlī** *plein ne reçoit pas* ». Avec Dieu, c'est l'inverse : « *le plein reçoit, le vide ne reçoit pas* » (*Berakhot* 40a). Il le tire du verbe doublé de l'*Exode*, *ʾim shāmōaʿ tishmaʿ*, « *si écouter, tu écoutes* » (15:26). ==Celui qui a déjà écouté peut écouter encore.==
 
-C'est pourquoi le corpus s'inquiète tant de la préparation des **kélīm** avant
-qu'on y verse quoi que ce soit. On ne prépare pas un contenant : ==on prépare une
-aptitude==.
+Un récit montre quelque chose de proche pour les yeux. Le serviteur d'ʾĔlīshāʿ sort au matin et ne voit que l'armée qui encercle la ville. ʾĔlīshāʿ prie : « *ouvre ses yeux, et qu'il voie* ». Et la montagne est pleine de chevaux et de chars de feu (2 Rois 6:15-17). Le récit ne dit pas qu'ils viennent d'arriver. ==Ce qui a changé, ce sont les yeux qui regardent.== Le mot **kəlī** n'est pas dans ce récit, mais l'image y est : on reçoit selon ce qu'on est. Elle aide à comprendre l'**ʿōlām**, ce qui échappe au regard.
 
-## Ce sur quoi cette fiche repose
+Aucun verset n'emploie le mot **kəlī** pour dire où la **Řūaḥ** de **YHWH** se pose. L'image vient des hommes comparés à des **kélīm**, et du Talmud.
 
-*Shəmōth* 25-31 et 35-40, où les **kélīm** du Mishkān sont commandés puis faits ;
-le vocabulaire des *kəlé ha-qodèsh* ; et la question de l'**ʿōlām** telle que
-l'auteur l'a formulée — l'**ʿōlām** est fonction du regard, jamais objet du
-regard, donc ==du **kəlī**==. Le locus définitif est *Shəmōth*, qui n'est pas écrit. La fiche sera reprise quand
-il le sera : le mot y reçoit son traitement complet, avec la **ḥokhmāh** de
-Bətsalʾél, qui est la compétence de faire un **kəlī** qui aboutisse.
+## D'où vient le mot ?
+
+==On ne le sait pas.== Une vieille explication le tire de **kālāh**, « mener à son terme » : le **kəlī** serait l'objet fini. Une autre le tire d'un verbe qui veut dire « contenir, mesurer ». Aucune n'a convaincu tout le monde. Les deux mots se ressemblent ; dire qu'ils sont parents, c'est aller plus loin que ce qu'on sait.
+
+## Voir aussi
+
+**kālāh**, dont on l'a souvent rapproché. **qodèsh**, l'état de ce qui est mis à part. **ʿōlām**, ce qui échappe au regard. **ḥokhmāh**, le savoir-faire de l'artisan.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 325 fois. Le seul verset où il voisine avec le mot **řūaḥ** est Osée 13:15, et il y est question du vent d'orient.
+- [Bob Becking et Paul Sanders, « *kelī* – vessel, tool, etc. »](https://sahd-online.com/words/kli/), *Semantics of Ancient Hebrew Database*, 2024 : la racine reste incertaine, aucune proposition ne fait l'accord ; en conclusion, les équivalents « *thing* », « *Zeug* » et « *truc* ».
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כְּלִי : « objet, ustensile, récipient », avec les armes, les bijoux, les bagages ; le mot y est rangé sous **kālāh**.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée כְּלִי : il préfère le verbe כול, « contenir, mesurer », et cite l'autre explication.
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, édition de la Society of Biblical Literature : *skeuos* en Actes 9:15 et 2 Corinthiens 4:7. ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *skeuos* rend **kəlī** 211 fois sur 236.
+- [Talmud de Babylone, *Berakhot* 40a](https://www.sefaria.org/Berakhot.40a) : le **kəlī** vide et le **kəlī** plein. Le Talmud hésite sur l'auteur du mot, Rabbi Zeira ou Rabbi Ḥinnena bar Pappa.
 
 ## Formes
 

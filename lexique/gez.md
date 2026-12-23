@@ -6,35 +6,36 @@
 
 - *g* : toujours dur, comme dans « gare ».
 
-## La scène
+## Ce que le mot dit
 
-Le tondeur a lâché la bête et elle est partie. Il reste par terre ==la chose== : une masse de laine d'un seul tenant, lourde, encore chaude, qui garde en creux la forme du dos qu'elle couvrait.
+Le tondeur a lâché la bête, et elle est partie. Il reste par terre un gros paquet de laine.
 
-Voilà **géz** (*géz* / גֵּז). Pas l'acte — l'acte est **gāzaz**. ==Ce qui reste à terre quand l'acte est fini.==
+Voilà **géz** (גֵּז). L'acte de tondre se dit **gāzaz**. ==Le **géz** est ce qu'on a tondu : la laine coupée, ou l'herbe fauchée.== Le mot paraît quatre fois, deux fois pour la laine et deux fois pour l'herbe.
 
-## Le même mot pour la laine et pour l'herbe
+## La laine : une part et un manteau
 
-Quatre emplois dans tout le corpus, et ils se partagent en deux — ce qui surprend d'abord, puis explique le mot.
+La première laine revient au **kohén**, comme le premier grain : « *les prémices de ton grain, de ton vin nouveau et de ton huile, et les prémices du* **géz** *de ton petit bétail, tu les lui donneras* » (*wə-řéʾshīth géz tsoʾnəkhā* / וְרֵאשִׁית גֵּז צֹאנְךָ), Deutéronome 18:4. Le **kohén** n'a pas reçu de terre en héritage (Deutéronome 18:1). Il vit de ce que les autres ont fait pousser.
 
-Deux parlent de laine. *Dəvāřīm* 18 : les prémices de ton grain, de ton vin, de ton huile, et ==les prémices du **géz** de ton menu bétail==, tu les donneras au **kohén**. ʾIyyōv, plaidant sa cause, dit que les reins du pauvre l'ont béni, ==réchauffés du **géz** de mes agneaux==.
+La seconde laine est un souvenir de Job. Il se défend : a-t-il laissé un pauvre sans vêtement ? Non, dit-il, les reins de cet homme l'ont béni, « *réchauffé par le* **géz** *de mes agneaux* » (*ū-mi-géz kəvāsay yithḥammām* / וּמִגֵּז כְּבָשַׂי יִתְחַמָּם), Job 31:20. ==Le corps du pauvre dit merci parce qu'il a chaud.==
 
-Deux parlent d'herbe coupée. Le *Təhillīm* 72 souhaite au roi de descendre ==comme la pluie sur le **géz**== — sur le pré qu'on vient de faucher. Amos voit les sauterelles se former au moment où le regain monte, ==après les **géz** du roi==.
+## L'herbe : la pluie et les sauterelles
 
-Ce n'est pas une extension par image. C'est ==la même opération vue deux fois== : dans les deux cas, quelque chose de vivant a fait pousser une masse, on l'a retranchée d'un coup, et ==la masse retranchée est là==. La brebis repousse sa laine, le pré repousse son herbe. Le mot ne s'intéresse pas à ce dont c'est fait — il nomme ==ce qui a été séparé d'un vivant qui continue==.
+Un psaume souhaite au roi de « *descendre comme la pluie sur le* **géz** » (*yéřéd kə-mātāř ʿal géz* / יֵרֵד כְּמָטָר עַל גֵּז), Psaumes 72:6. On comprend le plus souvent le pré qu'on vient de faucher. L'herbe est rase, la terre à nu, et la pluie arrive au bon moment. Un bon roi serait cela pour les pauvres dont parle tout le psaume.
 
-## Ce que la pluie sur le pré fauché veut dire
+Le mot reste discuté ici. Certains y entendent la tonte, comme dans les deux versets sur la laine.
 
-Garde un instant le *Təhillīm* 72, parce que le souhait y est plus précis qu'il n'en a l'air.
+ʿĀmōs, lui, voit des sauterelles se former au moment où l'herbe repousse, « *après les fauches du roi* » (*ʾaḥař gizzé ha-mèlèkh* / אַחַר גִּזֵּי הַמֶּלֶךְ), Amos 7:1. Il semble que le roi prélevait la première coupe, peut-être pour nourrir ses chevaux. Le peuple attendait la seconde. Si les sauterelles la mangent, il ne lui reste rien, et ʿĀmōs supplie : « *pardonne donc !* » (Amos 7:2).
 
-Un pré qu'on vient de faucher est un champ blessé. Les tiges sont à vif, la terre est nue, et sous le soleil du Levant elle peut griller avant que rien ne reparte. ==C'est le moment le plus vulnérable de l'année pour ce pré.== La pluie qui tombe alors ne fait pas pousser de l'herbe nouvelle : elle fait que ==le retranchement n'a pas été le dernier mot==. Ce qu'on demande au roi, c'est cela — arriver ==à l'endroit où l'on vient de prendre==.
+## Un seul mot pour deux récoltes
 
-Et les **géz** du roi, chez Amos, disent l'autre côté de la même réalité : le souverain fauche le premier, et le peuple attend le regain. ==Celui qui coupe et celui qui fait revenir la pluie est le même.== Le corpus pose les deux images sans les rapprocher lui-même.
+La laine et l'herbe ont ceci de commun qu'on les coupe et qu'elles repoussent. L'hébreu les range sous le même mot. Une même famille de mots se retrouve en akkadien, la langue de la Mésopotamie : *gizzu* y est la tonte des moutons, et la laine qu'on en tire.
 
-## Le premier de la tonte
+## D'où nous le savons
 
-*Dəvāřīm* 18 range le **géz** parmi ==les prémices==, à côté du grain, du vin et de l'huile. Ce classement dit quelque chose. Les prémices ne sont pas un impôt calculé sur un total ; c'est ==la première part, prélevée avant qu'on sache combien il y en aura==. On donne en premier, donc on donne sans compter.
-
-Et le **kohén** n'a pas de terre. Il ne sème pas, il ne tond pas. Ce qui lui arrive, ==c'est ce qu'un autre a fait pousser== — ce qui est précisément la définition du **géz**.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour les quatre emplois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גֵּז : la laine tondue, la fauche, et en Psaumes 72:6 le pré à faucher ; l'entrée signale aussi l'avis contraire de Hoffmann, qui lit « tonte » dans les deux versets sur l'herbe.
+- [W. Robertson Smith, *Lectures on the Religion of the Semites*](https://archive.org/details/b2488635x), 1889, page 228, en note : il voit dans les « fauches du roi » un impôt sur l'herbe de printemps, pour les chevaux du roi, et le compare à une taxe romaine en Syrie.
+- [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary) de l'université de Chicago, volume G, 1956, pages 116 et 117, à l'entrée *gizzu*.
 
 ## Formes
 

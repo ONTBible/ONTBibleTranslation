@@ -10,25 +10,38 @@
 
 ## Le shém
 
-(*Tsoʿař* / צֹעַר). De *tsāʿař* — ==être petit==. ==La petite==, et le nom vient d'une phrase.
+(*Tsoʿař* / צֹעַר), ==la petite==. On y entend *tsāʿař*, être peu de chose, et le texte joue sur le mot. « *Elle est petite* », dit [[Lōt]] en la montrant : *mitsʿāř*, de la même racine. « *C'est pourquoi on appela la ville Tsōʿař* » (*Genèse* 19:22).
 
-Le corpus l'écrit de deux façons, et ==les deux sont justes== : צֹעַר et צוֹעַר. Ce n'est pas une hésitation — c'est l'hébreu qui écrit ses voyelles longues tantôt avec leur lettre-support, tantôt sans, et les deux formes sont attestées au même titre dans le texte reçu. ==La seconde est celle du verset qui donne le nom== ; la première est celle qu'on trouve partout ailleurs. Le lecteur qui touche l'une ou l'autre arrive ici : ==c'est la translittération qui mène à une fiche, non l'écriture==, et elle est la même des deux côtés.
+L'hébreu l'écrit de deux façons, צֹעַר et צוֹעַר, avec ou sans la lettre qui soutient la voyelle *o*. C'est le même nom. Avant cela, la ville s'appelait [[Bèlaʿ]] (*Genèse* 14:2).
 
-## Ce que le corpus en fait
+## Une ville obtenue en discutant
 
-C'est [[Lōt]] qui le donne, et la scène est étrange. Les **malʾākhīm** le pressent de fuir vers la montagne. Il refuse — il a peur que le mal ne l'atteigne et qu'il ne meure. Et il négocie : « *voici, cette ville est proche pour y fuir, et ==elle est petite== ; que je m'y sauve, n'est-elle pas petite ?* »
+C'est l'aube, et le temps presse. On vient de tirer [[Lōt]] hors de [[Sedom|Sədom]]. Un ordre : « *sauve-toi vers la montagne !* » (*Genèse* 19:17).
 
-La ville reçoit son **shém** de ==l'argument par lequel il l'obtient==.
+[[Lōt]] discute. La montagne est trop loin, dit-il, le malheur m'attrapera. Mais cette ville, là, est toute proche. Et il insiste : « *n'est-elle pas petite ?* » (*Genèse* 19:20). ==Il plaide pour une ville en disant qu'elle est presque rien.==
 
-Et il y monte, puis il en sort quand même, parce qu'il a peur d'y habiter — et il finit dans une grotte de la montagne, celle-là même qu'il avait refusée.
+On la lui accorde. La ville ne sera pas renversée. On lui dit même : dépêche-toi, je ne peux rien faire tant que tu n'es pas arrivé (*Genèse* 19:22). Le soleil se lève quand il y entre.
 
-Le corpus ne commente pas. Il enregistre qu'un homme a négocié un refuge, l'a obtenu, ==et n'y est pas resté==.
+Et puis il n'y reste pas. « *Il eut peur d'habiter à Tsōʿař* ». Il monte dans la montagne avec ses filles et s'installe dans une grotte (*Genèse* 19:30). ==Il finit là où on lui avait dit d'aller.==
+
+## Une borne pour ceux qui regardent
+
+La petite ville a duré. Du haut du mont Nəvō, Moshèh regarde le pays où il n'entrera pas, et sa vue s'arrête à elle : « *jusqu'à Tsoʿař* » (*Deutéronome* 34:3). Les réfugiés de [[Moʾav|Mōʾāv]] y courent (*Ésaïe* 15:5).
+
+Au premier siècle, Flavius Josèphe dit qu'elle porte encore ce nom, « *car c'est ainsi que les Hébreux disent une petite chose* ». Au Moyen Âge, les géographes arabes appelaient la mer Morte ==la mer de Zugar==. On la place d'ordinaire au midi-orient de cette mer, à Ghor es-Safi, en Jordanie.
 
 ## Voir aussi
 
-Qui la nomme : [[Lōt]], en la demandant.
+Celui qui la demande : [[Lōt]]. Son ancien nom : [[Bèlaʿ]].
 
-Ce qu'elle échappe : le **mishpāt** sur [[Sedom|Sədom]] et [[ʿĂmořāh]].
+Les villes qui n'ont pas été épargnées : [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix fois, dans ses deux graphies.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צֹעַר : une ville au midi-orient de la mer Morte.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 308-309 : la ville au temps des Croisades et chez les géographes arabes, et son emplacement à Ghor es-Safi.
+- [Flavius Josèphe, *Antiquités judaïques*, I, 11](https://www.gutenberg.org/ebooks/2848), dans la traduction anglaise de William Whiston : le nom encore en usage, et son explication.
 
 ## Source
 

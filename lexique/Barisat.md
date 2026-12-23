@@ -9,23 +9,37 @@
 
 ## Fils du feu
 
-Un enfant ramasse les copeaux de l'atelier de son père pour allumer le feu de midi. Sous les éclats, il trouve un petit dieu de pin couché à sa gauche, et sur le front on a écrit son nom — parce que sans cette inscription, rien ne le distinguerait d'un morceau de bois.
+[[Tèřaḥ]] taille des dieux dans le bois, et il a faim. Il envoie son fils ramasser les éclats de l'atelier pour cuire le repas. Sous les copeaux, à sa gauche, [[ʾAvřāhām]] trouve un petit dieu couché. Son nom est écrit sur son front.
 
-Le nom se lit en araméen : *bař ʾishtāʾ* (בַּר אִשְׁתָּא), ==fils du feu==. Retenez-le, parce que le récit ne vous le rappellera pas. On va poser ce dieu devant les flammes pour qu'il les garde. Et le feu va le manger.
+Le nom vient d'une langue que le livre a perdue en route. On y reconnaît l'araméen *bař ʾèshshāthāʾ* (בר אשתא), ==fils du feu==. Retiens-le, parce que le récit ne te le rappellera pas. On va poser ce dieu devant les flammes pour qu'il les garde. Et le feu va le manger.
 
-## L'obéissance qui démontre
+## L'ordre donné au dieu
 
-Ce que fait l'enfant n'est pas une farce. Il applique ==à la lettre== ce que l'atelier prétend : si c'est un **ʾĕlohīm**, on lui adresse la parole et on lui confie une charge. Il lui parle, il lui donne un ordre, et il lui dit même quoi faire s'il échoue — « *s'il vient à s'éteindre, souffle dessus, qu'il reprenne* ». C'est une consigne complète, praticable, telle qu'on la donnerait à un apprenti. Et ce qui la rend démonstrative est qu'elle ==ne demande rien d'extraordinaire== : souffler sur des braises est à la portée d'un enfant.
+[[ʾAvřāhām]] prend l'atelier au mot. Si c'est un **ʾĕlohīm**, on peut lui parler et lui confier un travail. Il lui dit donc : « *Barisat, veille à ce que le feu ne s'éteigne pas avant mon retour. S'il s'éteint, souffle dessus pour qu'il reprenne.* »
 
-Il revient. ==Barisat== est tombé à la renverse, les pieds dans le feu, affreusement brûlé. Puis il devient cendre pendant que l'enfant parle.
+L'ordre n'a rien d'impossible. ==Souffler sur des braises, n'importe quel apprenti sait le faire.==
 
-## Ce que le père en fait, et qui le condamne
+Il revient. Barisat est tombé à la renverse, les pieds dans le feu, affreusement brûlé. [[ʾAvřāhām]] rit : décidément, tu sais allumer un feu et cuire un repas ! Et pendant qu'il rit, le dieu devient cendre.
 
-[[Tèřaḥ]] ne se trouble pas. Il conclut : « *grande est la puissance de Barisat ! J'en ferai un autre aujourd'hui, et demain il préparera ma nourriture.* » Un dieu remplaçable à la journée, dont l'office est de chauffer un repas. Il vient de dire, ==pour le défendre==, exactement ce que son fils cherchait à lui faire dire.
+## Ce que le père répond
 
-## Ce que la fiche porte, et ce qui reste à venir
+Le repas est prêt, [[Tèřaḥ]] mange et bénit un autre de ses dieux. Son fils lui souffle qu'il devrait plutôt bénir Barisat, qui par amour pour lui s'est jeté au feu. Et [[Tèřaḥ]], sans se troubler : « *Grande est la puissance de Barisat ! J'en ferai un autre aujourd'hui, et demain il préparera ma nourriture.* »
 
-Elle repose sur le chapitre V du *Ḥăzōn ʾAvřāhām* et sur la rétroversion araméenne de son éditeur. *Ésaïe* 44:15 — l'homme qui prend du bois, s'en chauffe, en cuit son pain, et du reste se fait un dieu — porte le même raisonnement dans le corpus même ; la fiche sera reprise quand ce chapitre sera écrit.
+Un dieu qu'on remplace dans la journée, et dont la charge est de chauffer un repas. ==Le père vient de dire, pour le défendre, ce que le fils voulait lui faire entendre.==
+
+## Le même bois
+
+Yəshaʿyāhū avait raconté la même scène, sans donner de nom au dieu. Un homme coupe un arbre : « *il en prend et se chauffe, il en allume et cuit du pain ; il en fait aussi un **ʾÉl** et se prosterne* » (*Ésaïe* 44:15). Même arbre, même après-midi. ==La moitié chauffe la soupe, l'autre moitié reçoit la prière.==
+
+## Voir aussi
+
+[[Merumath]], la pierre dont le nom dit aussi ce qu'elle est. [[Zucheus]] et [[Joavon]], l'or et l'argent contre lesquels on le pèse. [[Tèřaḥ]] qui le taille, [[ʾAvřāhām]] qui le pose devant le feu.
+
+## D'où nous le savons
+
+- [*Apocalypse d'Abraham*, chapitre 5, traduction d'Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html). Le livre ne survit qu'en slavon ; le nom y est écrit *Varisat*, et Kulik le rétablit en *Bar-Eshath(a)*.
+- [Louis Ginzberg, « Abraham, Apocalypse of », *Jewish Encyclopedia*](https://www.jewishencyclopedia.com/articles/361-abraham-apocalypse-of), 1901. Il est le premier à avoir lu « fils du feu ».
+- [Andrei Orlov, « The Gods of My Father Terah », *Journal for the Study of the Pseudepigrapha*, 18](https://www.marquette.edu/maqom/terah123.pdf), 2008, p. 41-42, qui retrace cette lecture et l'accepte.
 
 ## Source
 
@@ -34,7 +48,3 @@ Elle repose sur le chapitre V du *Ḥăzōn ʾAvřāhām* et sur la rétroversio
 Le nom ne nous vient que du slavon d'église, par un grec perdu. ==Aucun numéro de Strong ne peut lui être attribué==, et aucune forme hébraïque absolue ne peut être donnée sans l'inventer.
 
 Et le passage par le grec a effacé ce qu'on voudrait savoir : cette langue ==n'a aucune pharyngale==, donc le het et le khaf y tombent sur un seul signe quand ils ne disparaissent pas. [[Zucheus]] porte le dépliage complet de cette chaîne.
-
-## Voir aussi
-
-[[Merumath]], la pierre dont le nom dit aussi ce qu'elle est. [[Zucheus]] et [[Joavon]], l'or et l'argent contre lesquels on le pèse. [[Tèřaḥ]] qui le taille, [[ʾAvřāhām]] qui le pose devant le feu.

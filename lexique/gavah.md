@@ -9,51 +9,55 @@
 
 ## Trois choses qui montent, et personne ne les accuse
 
-Un roi rebâtit la muraille extérieure de sa ville. Elle passe par la vallée, contourne l'épaulement de la colline, et le texte ajoute deux mots : « *il la fit monter beaucoup* » (*wa-yagbīhèhā məʾod* / וַיַּגְבִּיהֶהָ מְאֹד), *2 Chroniques* 33:14. C'est ce verbe-là.
+Un roi rebâtit la muraille de sa ville. Elle passe par la vallée, contourne la colline, et le texte ajoute : « *il la fit monter beaucoup* » (*wa-yagbīhèhā məʾod* / וַיַּגְבִּיהֶהָ מְאֹד), *2 Chroniques* 33:14. C'est ce verbe-là, **gāvah** (*gāvah* / גָּבַהּ) : ==être haut, monter==.
 
-Un aigle dresse son nid dans la roche, et **YHWH** demande à un homme si c'est sur son ordre que *l'aigle monte* (*yagbīah nāshèř* / יַגְבִּיהַּ נָשֶׁר), *ʾIyyōv* 39:27. Encore ce verbe, et il est dit ==en éloge== : c'est **YHWH** qui vante la bête.
+**YHWH** interroge ʾIyyōv : est-ce sur ton ordre que « *l'aigle monte* » (*yagbīah nāshèř* / יַגְבִּיהַּ נָשֶׁר), *Job* 39:27 ? Encore ce verbe, et il est dit avec admiration.
 
-« *Les **shāmayim** sont hauts au-dessus de l'**ʾèřèts*** » (*gāvəhū shāmayim mé-ʾāřèts* / גָבְהוּ שָׁמַיִם מֵאָרֶץ), *Ésaïe* 55:9 — « *ainsi mes chemins sont hauts au-dessus de vos chemins* ». Le même verbe deux fois dans une ligne, pour l'écart entre **YHWH** et nous.
+« *Autant les **shāmayim** sont hauts au-dessus de l'**ʾèřèts**, autant mes chemins sont hauts au-dessus de vos chemins* » (*Ésaïe* 55:9). Deux fois le même verbe, pour dire l'écart entre **YHWH** et nous.
 
 Un mur, un aigle, les **shāmayim**. ==Rien de tout cela n'est coupable d'être haut.==
 
-## Ce que le français ajoute, et que l'hébreu ne dit pas
+## Haut, et hautain
 
-Nous avons deux mots là où l'hébreu n'en a qu'un. *Haut* décrit ; *orgueilleux* juge. Quand l'hébreu veut dire ce que nous appelons l'orgueil, ==il ne change pas de mot== : il dit de quoi il parle.
+Le français a gardé la trace de la même pente : de *haut*, il a fait *hautain*. L'hébreu, lui, garde un seul verbe pour les deux.
 
-Cela se compte, et le compte est le meilleur argument de cette fiche. Le verbe paraît ==34 fois== dans le témoin. ==Dix fois seulement il y a un **lév** dans le verset==, et ces dix-là portent presque tous l'acte d'accusation qu'on croyait lire partout. Un roi entre au sanctuaire brûler l'encens qui ne lui revient pas, et le texte l'explique ainsi : « *son **lév** monta jusqu'à détruire* » (*gāvah libbō* / גָּבַהּ לִבּוֹ), *2 Chroniques* 26:16. Le prince d'une ville marchande s'entend dire : « *ton **lév** est monté, et tu as dit : je suis **ʾÉl*** » (*gāvah libbəkhā wa-toʾmèř ʾÉl ʾānī* / גָּבַהּ לִבְּךָ וַתֹּאמֶר אֵל אָנִי), *Ézéchiel* 28:2.
+Le plus souvent, il précise ce qui monte : ==le **lév**==, le lieu où l'on décide. Un roi puissant entre au sanctuaire brûler l'encens qui ne lui revient pas : « *son **lév** monta jusqu'à détruire* » (*gāvah libbō* / גָּבַהּ לִבּוֹ), *2 Chroniques* 26:16. Le prince de Tsoř s'entend dire : « *ton **lév** est monté, et tu as dit : je suis **ʾÉl*** » (*Ézéchiel* 28:2).
 
-Les ==vingt-quatre autres== ne parlent de rien de tel. Ce sont des murs, des arbres, des aigles, des étincelles qui montent, les **shāmayim** — et **YHWH** lui-même.
+Quelquefois le verbe suffit tout seul. « *Les filles de Tsiyyōn sont hautes* », dit *Ésaïe* 3:16, « *elles marchent le cou tendu* ». Personne ne pense à leur taille.
 
-D'où la règle, et elle tient en une ligne : ==le mot ne juge pas. Il attend qu'on dise ce qui s'élève.==
+Le verbe paraît 34 fois. Dans une douzaine d'emplois, il parle de cet orgueil. Dans les autres, ce sont des arbres, un nid, une porte, une muraille, le ciel, un homme de grande taille.
 
-## Le verset qui interdit de conclure trop vite
+## Un lév peut monter et bien faire
 
-On se rabattrait volontiers sur la formule : ce ne serait pas la hauteur qui condamne, ce serait ==le **lév** qui monte==. Le témoin dit non, et il le dit une seule fois, ce qui suffit. Un roi de Yəhūdāh ôte les hauts lieux de son pays, et le texte écrit, pour le louer : « *son **lév** monta dans les chemins de **YHWH*** » (*wa-yigbah libbō bə-dařkhé YHWH* / וַיִּגְבַּהּ לִבּוֹ בְּדַרְכֵי יְהוָה), *2 Chroniques* 17:6.
+On voudrait alors une règle simple : un **lév** qui monte est toujours en faute. Un verset l'empêche. Le roi Yəhōshāfāt ôte les hauts lieux de son pays, et le texte dit, pour le louer : « *son **lév** monta dans les chemins de **YHWH*** » (*wa-yigbah libbō bə-dařkhé YHWH* / וַיִּגְבַּהּ לִבּוֹ בְּדַרְכֵי יְהוָה), *2 Chroniques* 17:6.
 
-Même verbe, même sujet, ==et c'est un éloge==. Ce qui a changé n'est pas la hauteur du **lév** : c'est ce ==dans quoi== il est monté. Le **lév** est le lieu où l'on arrête un dessein ; un **lév** qui monte dans les chemins de **YHWH** a grandi dans ce pour quoi il était fait, et l'autre a grandi dans sa propre force jusqu'à franchir un seuil qui n'était pas le sien.
+Le même verbe, le même **lév**, et c'est un éloge. Son **lév** a pris de la hauteur ==sur un chemin qui n'était pas le sien==, mais celui de **YHWH**.
 
-==Une seule occurrence contraire défait une règle que vingt-trois occurrences semblaient bâtir.== C'est pourquoi on les a comptées.
+## YHWH monte, et son serviteur aussi
 
-## Et **YHWH** monte
+« ***YHWH** Tsəvāʾōth monta par le **mishpāt*** » (*wa-yigbah YHWH tsəvāʾōth ba-mishpāt* / וַיִּגְבַּה יְהוָה צְבָאוֹת בַּמִּשְׁפָּט), *Ésaïe* 5:16. Sa hauteur à lui se voit à ceci : ==il juge droit==. Juste avant, au verset 15, ce sont les yeux des hautains qui s'abaissent.
 
-Voici ce qui ferme la question.
+Le verbe est dit aussi de son serviteur : « *il s'élèvera, il sera porté, il sera très haut* » (*Ésaïe* 52:13). Et la suite du chant montre cet homme méprisé, devant qui l'on cache son visage (*Ésaïe* 53:3).
 
-« *Et **YHWH** Tsəvāʾōth monta dans le **mishpāt**, et l'**ʾÉl** consacré fut consacré dans la **tsədāqāh*** » (*wa-yigbah YHWH tsəvāʾōth ba-mishpāt* / וַיִּגְבַּה יְהוָה צְבָאוֹת בַּמִּשְׁפָּט), *Ésaïe* 5:16.
+## Celui qui ne monte pas
 
-Un mot qui nommerait un défaut de caractère ne pourrait pas être employé de lui. Il l'est, ==et dans le même souffle que le **mishpāt** et la **tsədāqāh**== — c'est-à-dire au moment même où l'ordre est rendu droit. Le verbe est dit aussi de celui qu'il envoie : « *il sera exalté, élevé, et très haut* » (*yāřūm wə-nissāʾ wə-gāvah məʾod* / יָרוּם וְנִשָּׂא וְגָבַהּ מְאֹד), *Ésaïe* 52:13.
+Un chant très court répond à tout cela. « ***YHWH**, mon **lév** n'est pas monté, et mes yeux ne se sont pas élevés* » (*Psaumes* 131:1). Le verset suivant compare celui qui parle à un enfant sevré, tranquille contre sa mère. Il ne réclame plus rien, et il reste là.
 
-## L'autre bout : ce que refuse celui qui se tient bas
+C'est là que ce verbe rencontre le **ʿānāw**, celui qui est courbé. Un proverbe met les deux face à face :
 
-Alors on entend la prière autrement. « *YHWH, mon **lév** n'est pas monté, mes yeux ne se sont pas élevés* » (*YHWH loʾ gāvah libbī wə-loʾ řāmū ʿénay* / יְהוָה לֹא גָבַהּ לִבִּי וְלֹא רָמוּ עֵינַי), *Psaumes* 131:1. Il ne renonce à aucune taille. Le verset suivant le compare à un enfant sevré contre sa mère, qui n'a rien perdu de la sienne. Ce qu'il refuse est ==d'être lui-même la chose qui monte==.
+> « *Avant la brisure, le **lév** d'un homme monte ; avant la **kāvōd**, il y a la **ʿănāwāh**.* »
 
-C'est là que ce mot touche le **ʿānāw**, celui qui est courbé. Entre les deux, il n'y a ==aucune quantité== à répartir : il y a deux orientations. Et le témoin le montre par ses couples — l'hébreu n'oppose pas **gāvah** à la faiblesse, il l'oppose à *shāfél*, ce qui est bas : « *j'ai abaissé l'arbre haut, j'ai fait monter l'arbre bas* » (*Ézéchiel* 17:24). ==Ce n'est pas une échelle où l'on occupe un rang. C'est une paire que **YHWH** retourne.==
+C'est *Proverbes* 18:12. L'ordre surprend, et il est voulu. ==Celui qui monte de lui-même va vers la brisure ; celui qui se tient bas va vers le poids véritable.== « *J'ai abaissé l'arbre haut, j'ai fait monter l'arbre bas* », dit **YHWH** (*Ézéchiel* 17:24).
 
-## Ce sur quoi cette fiche repose
+## Voir aussi
 
-Les 34 emplois du lemme dans le témoin hébreu, relevés par programme, et leur partage : dix versets portent un **lév** ou un *lévāv*, vingt-quatre non. Le contre-exemple de *2 Chroniques* 17:6 est le seul de son espèce.
+**gāvoah**, ce qui est haut. **govah**, la hauteur qu'on mesure. **qōmāh**, la taille de ce qui se tient debout. **ʿānāw**, celui qui est courbé.
 
-Un fait de répartition, qui se voit dès qu'on la regarde : ==le verbe n'a aucune occurrence dans la Torah==. Il vit chez les **nəvīʾīm** et dans les Kəthūvīm, et c'est *Yəḥèzqéʾl* qui en porte le plus — dix. Le nom **govah** est dans le même cas, ==aucune occurrence dans la Torah== ; seul l'adjectif **gāvoah** y entre, trois fois. Les fiches voisines portent le reste.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 34 emplois du verbe y sont lus un par un. Aucun n'est dans la Torah, et dix sont dans *Ézéchiel*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גָּבַהּ. Ils séparent la hauteur des arbres et du ciel, l'honneur, puis l'orgueil, avec ou sans le mot **lév**. Ils rangent *2 Chroniques* 17:6 à part, « en bonne part ».
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 17 emplois. Elle dit *hupsoō*, « élever », 14 fois : le grec aussi garde un seul mot pour la muraille et pour l'orgueil. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
 
 ## Formes
 

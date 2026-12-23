@@ -10,19 +10,40 @@
 
 ## Le shém
 
-(*ʿAzzāh* / עַזָּה) — ==Gaza==, sur la côte, au point où la route d'[[Mitsřayim]] entre en [[Kenaʿan|Kənaʿan]].
+(*ʿAzzāh* / עַזָּה), c'est ==Gaza==. La ville porte encore son nom.
 
-## Ce que le corpus en fait
+On l'explique souvent par *ʿaz*, « fort ». C'est possible, mais pas sûr. Les Arabes disent *Ghazza*, et les Grecs ont écrit *Gaza* : leur première lettre fait entendre un autre son, que l'écriture hébraïque ne distingue pas.
 
-C'est ==un carrefour==, et cette position lui vaut d'être dans toutes les histoires de la région. Elle marque ici la frontière du territoire kənaʿănī vers le midi-occident. Plus tard, elle sera l'une des villes des [[Pelishtim|Pəlishtīm]] — et c'est là que Shimshōn finira, aveugle, entre les colonnes.
+## La porte du midi
 
-Le corpus la nomme d'abord comme ==un repère de carte==. Ce qu'elle deviendra est ailleurs.
+La route entre l'Égypte et la Syrie passe par là. Qui tient Gaza tient le passage. Au quinzième siècle avant notre ère, le pharaon Thoutmosis III en a fait sa base. La table des peuples y met la limite du pays du [[Kenaʿani|Kənaʿănī]] (*Genèse* 10:19).
+
+Ensuite, les [[Pelishtim|Pəlishtīm]] s'y installent. C'est la plus au midi de leurs cinq villes.
+
+## Shimshōn
+
+Une nuit, la ville croit le tenir. On l'attend à la porte jusqu'au matin. Lui se lève à minuit, arrache les battants avec les poteaux, les met sur ses épaules et les monte au sommet de la montagne qui regarde Ḥèvřōn (*Juges* 16:1-3).
+
+Il y reviendra enchaîné, les yeux crevés, pour tourner la meule de la prison (16:21). Puis on le place entre les colonnes de la maison où l'on fait la fête. Il s'appuie sur elles, et tout s'écroule (16:29-30). ==La ville dont il avait emporté la porte est celle où il meurt.==
+
+## Ce que disent les *Nəvīʾīm*
+
+*Amos* 1:6 lui reproche une chose précise : avoir déporté une population entière pour la livrer à ʾĔdōm.
+
+*Sophonie* 2:4 joue sur son nom : *ʿAzzāh ʿăzūvāh thihyèh*, « *ʿAzzāh sera abandonnée* ». À l'oreille, les deux mots se touchent. ==Si le nom faisait penser à la force, le **nāvīʾ** y fait entendre l'abandon.==
 
 ## Voir aussi
 
-Sa position : la borne du midi-occident, avec [[Gerar|Gəřāř]].
+Sa voisine : [[Gerar|Gəřāř]].
 
-Ceux qui l'occuperont : [[Pelishtim|Pəlishtīm]].
+Ceux qui l'ont habitée : le [[Kenaʿani|Kənaʿănī]], puis les [[Pelishtim|Pəlishtīm]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît vingt fois.
+- [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/gaza), 2e éd., 2007, à l'article « Gaza » : la base égyptienne depuis Thoutmosis III, puis la ville philistine.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עַזָּה : les formes grecque, arabe et assyrienne, et la plus méridionale des cinq villes.
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Gaza), éditions Zondervan, à l'article « Gaza » : le sens « forte », et la route des caravanes et des armées.
 
 ## Source
 

@@ -9,46 +9,48 @@
 
 ## La scène
 
-Un homme tend un objet à un autre et dit trois mots : ==*hakkèř nāʾ*==, « reconnais donc ». Ça arrive ==trois fois dans *Bə-řéʾshīth*==, et jamais ailleurs dans le témoin. Les trois fois, quelque chose se referme.
+On tend un objet à quelqu'un et on lui dit : ==*hakkèř*==, « reconnais ». Cet ordre ne se lit que ==trois fois==, et les trois sont dans la Genèse. À chaque fois, quelque chose se referme.
 
-Yəhūdāh a laissé un sceau, un cordon et un bâton en gage à une femme qu'il a prise au bord de la route. Trois mois plus tard, on lui annonce que sa belle-fille est enceinte ; il ordonne qu'on la brûle. Elle fait porter les trois objets et dit : « *reconnais donc à qui sont ce sceau, ce cordon, ce bâton* ». ==Il reconnaît.== Et ce qu'il dit ensuite n'est pas une information reçue : c'est un homme rattrapé.
+La première, c'est [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] qui parle. Lāvān le poursuit et réclame ses dieux volés. Yaʿăqov répond que celui chez qui on les trouvera ne vivra pas, puis il dit : « *reconnais ce qui est à toi chez moi, et prends-le* » (Genèse 31:32). Il ignore que Řāḥél les a pris. Elle est assise dessus.
 
-Les frères de Yōséf trempent la tunique dans le sang d'un bouc et la portent à leur père. « *Reconnais donc si c'est la tunique de ton fils.* » ==Il reconnaît==, et il déchire ses vêtements.
+La deuxième, c'est à lui qu'on le dit. Les frères de Yōséf ont trempé la tunique dans le sang d'un bouc. Ils la font porter à leur père : « *reconnais donc si c'est la tunique de ton fils, ou non* » (Genèse 37:32). ==Il la reconnaît==, et il déchire ses vêtements.
 
-Et la troisième est la plus terrible, parce que ==celui qui tend l'objet ne sait pas ce qu'il tend==. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] fouillé par Lāvān lui dit : « *reconnais pour toi ce qui est à toi chez moi, et prends-le* » — puis ajoute que celui chez qui l'on trouvera les dieux ==ne vivra pas==. Il ignore que Řāḥél les a pris, et qu'elle est assise dessus.
+La troisième, c'est Yəhūdāh, l'un de ces frères. On lui annonce que sa belle-fille est enceinte, et il ordonne qu'on la brûle. Elle lui fait porter un sceau, un cordon et un bâton : « *reconnais donc à qui ils sont* » (Genèse 38:25). Ce sont les siens. ==Il les reconnaît==, et il dit : « *elle est plus juste que moi* ».
 
 ## Ce que le mot fait vraiment
 
-Regarde la scène de *Bə-řéʾshīth* 42, où le mot paraît ==deux fois dans un seul verset==, et dans les deux sens :
+Yōséf, devenu puissant en [[Mitsřayim]], voit arriver ses frères. Lis le verset : le mot y est ==deux fois==, et dans les deux sens (Genèse 42:7).
 
-    וַיַּרְא יוֹסֵף אֶת אֶחָיו וַיַּכִּרֵם וַיִּתְנַכֵּר אֲלֵיהֶם
+> וַיַּרְא יוֹסֵף אֶת אֶחָיו וַיַּכִּרֵם וַיִּתְנַכֵּר אֲלֵיהֶם
 
-Yōséf voit ses frères. Il les *hikkīř* — ==il les reconnaît==. Et dans le même souffle il se *wa-yithnakkéř* : ==la même racine retournée sur soi==, « *il se rendit étranger à eux* ». Un mot, deux directions. ==Ranger quelqu'un du dedans, ou se ranger soi-même du dehors.==
+*Wa-yakkiřém* : ==il les reconnut==. *Wa-yithnakkéř* : ==il fit l'étranger avec eux==. Les mêmes trois lettres, נ־כ־ר, dans deux directions.
 
-C'est pourquoi la racine donne aussi ==l'étranger==. Le témoin écrit *nokhřī* ==45 fois== et *nékhāř* ==36 fois== : celui qui n'est pas des nôtres. ==Le français coupe ici en deux ce que l'hébreu tient d'un seul geste== — reconnaître quelqu'un pour sien, et le tenir pour autre, sont la même opération conduite dans deux sens.
+Ces lettres donnent aussi le nom de ==l'étranger==. Le texte hébreu écrit *nokhřī* 45 fois et *nékhāř* 36 fois. Řūth s'en sert devant Boʿaz : « *pourquoi me* reconnaître, *moi, une* étrangère *?* » (Ruth 2:10). En hébreu, les deux mots se répondent : *lə-hakkīřénī*, *nokhřiyyāh*.
 
-« Reconnaître » ne dit que la moitié. Il ne dit pas qu'==on peut faire l'inverse avec le même verbe==.
+Est-ce un seul verbe, ou deux qui se ressemblent ? Les dictionnaires les séparent volontiers : d'un côté reconnaître, de l'autre traiter en étranger. ==Le récit, lui, les met côte à côte== et joue de leur ressemblance.
 
-## Ce n'est pas comprendre
+## Reconnaître n'est pas comprendre
 
-Et il faut voir ==d'où part le mouvement==, parce que c'est là que **nākhař** se sépare de la **bīnāh**.
+« *Yōséf reconnut ses frères, et eux ne le reconnurent pas* » (Genèse 42:8). Ils ont pourtant devant eux un visage, une voix, un homme de leur sang. Rien ne leur est caché. Ils ne trouvent pas en eux ce qui répondrait à ce visage.
 
-Les frères de Yōséf ont tout ce qu'il faut : un visage, une voix, un âge, un homme de leur âge en [[Mitsřayim]]. ==Aucune donnée ne leur manque.== Ce qui leur manque est ==ce qu'il faudrait porter au-dedans pour que la chose du dehors y réponde==.
+C'est ici que **nākhař** se sépare de la **bīnāh**.
 
-    comprendre    va du dehors vers le dedans    « je saisis maintenant »
-    **nākhař**     va du dedans vers le dehors    « c'est cela »
+- Comprendre : on distingue une chose d'une autre.
+- **nākhař** : on dit « c'est lui, c'est cela ».
 
-Et le témoin le confirme par la grammaire : sur les ==49 emplois== du verbe, ==38 sont au hiphil==, la forme causative. ==On ne reconnaît pas passivement — on fait la reconnaissance.== Ce n'est pas quelque chose qui vous arrive ; c'est quelque chose que vous produisez, à partir de ce que vous portiez déjà.
+==On ne reconnaît que ce qu'on portait déjà.== Yaʿăqov connaît la tunique, Yəhūdāh connaît son sceau. L'objet n'apprend rien à personne ; il oblige à dire ce qu'on savait.
 
-## Ce que ça coûte de ne pas reconnaître
+Le verbe va parfois plus loin que les yeux. On y reconnaît un fils premier-né devant tous (Deutéronome 21:17), et un juge ne doit pas « reconnaître les visages », c'est-à-dire favoriser quelqu'un (Deutéronome 1:17).
 
-Un dernier trait, et il est dans le même *Bə-řéʾshīth* 42. Le verset qui suit dit :
+## Voir aussi
 
-« *Et il les reconnut, et eux ne le reconnurent pas.* »
+La **bīnāh**, qui cartographie du dehors et ne peut pas faire ce que celui-ci fait. La **daʿath**, qui est ce qu'on porte au-dedans et dont **nākhař** est la sortie. Yōséf, Yəhūdāh et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], les trois hommes de ces scènes.
 
-Les deux propositions emploient le même verbe. ==La différence n'est pas dans l'information disponible== — elle est identique des deux côtés. Elle est dans ce que chacun porte.
+## D'où nous le savons
 
-Celui qui ne reconnaît pas n'a rien manqué qu'on pourrait lui montrer.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 49 emplois du verbe y sont comptés un par un, avec les trois *hakkèř* de la Genèse.
+- ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, aux deux entrées נָכַר. Il range *hikkīř*, reconnaître, d'un côté, et *hithnakkéř*, se montrer étranger, de l'autre.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées נכר et נָכְרִי. Ils séparent aussi deux verbes.
 
 ## Formes
 
@@ -59,7 +61,3 @@ nakhar · hikkir · hakker · hakker naʾ · wa-yakkirem · wa-yitnakker · nokh
 5234 a + 5234 b · נָכַר
 
 ==Deux numéros pour un mot==, et la lettre augmentée compte : le témoin écrit `5234 a` quarante-deux fois et `5234 b` sept fois, jamais `5234` nu. Une fiche qui déclarerait le numéro sans lettre ==ne joindrait rien==.
-
-## Voir aussi
-
-La **bīnāh**, qui cartographie du dehors et ne peut pas faire ce que celui-ci fait. La **daʿath**, qui est ce qu'on porte au-dedans et dont **nākhař** est la sortie. Yōséf, Yəhūdāh et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], les trois hommes du *hakkèř nāʾ*.

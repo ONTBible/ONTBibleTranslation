@@ -11,17 +11,29 @@
 
 Un homme est assis à l'entrée de sa tente, à l'heure chaude. Trois voyageurs paraissent. Il court, se prosterne, fait cuire un veau, se tient debout pendant qu'ils mangent — et à aucun moment le texte ne dit qu'ils sont autre chose que des hommes. Puis, insensiblement, l'un d'eux parle comme **YHWH**, et le récit ne le signale pas non plus.
 
-Cette confusion n'est pas un défaut du texte. C'est ce que le mot veut dire.
+Le texte les appelle des **ʾănāshīm** (*Genèse* 18:2). Le mot ==malʾākh== n'arrive qu'au soir, quand deux d'entre eux entrent à [[Sedom|Sədom]] (*Genèse* 19:1).
 
-==Malʾākh== vient d'une racine qui veut dire envoyer, déléguer. Il ne désigne ==aucune espèce d'être==. Il désigne une ==fonction== : celui que **YHWH** mandate pour accomplir un acte dans le monde des hommes. Un ==malʾākh== (*malʾakh* / מַלְאַךְ) n'est pas défini par ce qu'il est, mais par ce pour quoi il a été envoyé — et cela suffit à le nommer, parce que dans cette langue une chose est ce qu'elle fait.
+Ce flou n'est pas un défaut du texte. Il tient à ce que le mot veut dire.
 
-Voilà pourquoi « ange » est un contresens si complet qu'il empêche de lire. Notre ange est une créature : il a une nature — spirituelle, immatérielle —, un rang dans une hiérarchie, des ailes dans les tableaux. Toute cette architecture est grecque, puis médiévale, et elle recouvre exactement ce que l'hébreu ne dit pas. Un ==malʾākh== peut être un homme, un envoyé quelconque : le même mot sert pour le messager qu'un roi expédie à un autre roi.
+==Malʾākh== vient d'une racine qui veut dire envoyer, déléguer. Il ne désigne ==aucune espèce d'être==. Il désigne une ==fonction== : celui qu'on envoie accomplir un acte ou porter une parole. Un ==malʾākh== (*malʾakh* / מַלְאַךְ) n'est pas défini par ce qu'il est, mais par ce pour quoi il a été envoyé — et cela suffit à le nommer, parce que dans cette langue une chose est ce qu'elle fait.
+
+Le même mot sert pour les deux mondes, et *Genèse* 32 le montre en trois versets. Yaʿăqov est en route, et des ==malʾākhīm== d'**ʾĔlohīm** viennent à sa rencontre (32:2 (32:1)). Aussitôt après, il envoie lui-même des ==malʾākhīm== devant lui, vers son frère (32:4 (32:3)). ==L'hébreu ne change pas de mot.== Un **nāvīʾ** peut porter ce titre (*Aggée* 1:13), et un **kohén** aussi (*Malachie* 2:7).
+
+Voilà ce que le mot « ange » ne laisse plus voir. En grec, *angelos* voulait encore dire « messager », et la Septante l'emploie presque partout, pour l'envoyé du ciel comme pour celui d'un roi. C'est le latin qui a séparé. Ceux que Yaʿăqov rencontre y sont des *angeli*, et ceux qu'il envoie, des *nuntii*. Le français a hérité de cette coupure. Notre ange est devenu une créature, avec une nature, un rang et des ailes. L'hébreu ne dit rien de tout cela.
 
 Et l'ambiguïté est ==délibérée==. Le ==malʾākh== de **YHWH** parle tantôt en son nom propre, tantôt comme **YHWH** lui-même, et le texte ne tranche jamais. Ce n'est pas une négligence de rédaction : un envoyé porte l'autorité de qui l'envoie, au point qu'on ne sait plus qui parle — et c'est précisément le point.
 
-Le corpus tient une règle serrée là-dessus. Quand un envoyé céleste reçoit un ==shém== propre — ==Mīkhāʾél==, ==Řāfāʾél== —, ce nom est un nom propre et non un titre : il ne cesse pas d'être un ==malʾākh== pour autant. La fonction reste, le nom s'ajoute.
+Le plus souvent, l'envoyé n'a pas de nom. L'un d'eux refuse même de dire le sien : « *pourquoi demandes-tu mon **shém** ? Il est au-delà de toi* » (*Juges* 13:18). Dans le corpus hébreu, les seuls qui en reçoivent un sont dans *Daniel* : Gavřīʾél (8:16) et [[Mikhaʾel|Mīkhāʾél]] (10:13). Un maître du Talmud, Shimʿōn ben Lāqīsh, disait que ces noms étaient remontés de Bāvèl avec les déportés. Et quand un envoyé porte un nom, il ne cesse pas d'être un ==malʾākh==. La fonction reste, le nom s'ajoute.
 
-C'est aussi ce qui donne son poids à la scène la plus dénuée du corpus. Une esclave égyptienne, sans droits, enceinte, en fuite dans un désert. Le ==malʾākh== de **YHWH** la trouve près d'une source — et c'est elle, ==Hāgāř==, qui donnera à **YHWH** un nom que personne d'autre ne lui donne dans toute la Bible : **ʾÉl Řŏʾī**, l'**ʾÉl** qui me voit.
+C'est aussi ce qui donne son poids à la scène la plus dénuée du corpus. Une servante de Mitsřayim, sans droits, enceinte, en fuite dans un désert (*Genèse* 16). Le ==malʾākh== de **YHWH** la trouve près d'une source — et c'est elle, ==Hāgāř==, qui donnera à **YHWH** un nom que personne d'autre ne lui donne dans toute la Bible : **ʾÉl Řŏʾī**, l'**ʾÉl** qui me voit.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y est compté 213 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מַלְאָךְ. Ils commencent par le messager humain, puis le prophète et le prêtre, et finissent par l'envoyé du ciel.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מַלְאָךְ, pour la racine qui veut dire « envoyer » et le même mot en phénicien et en ougaritique.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *angelos* pour 191 des 197 emplois alignés. Il est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul. Pour le latin, la [Vulgate de *Genèse* 32](https://biblehub.com/vul/genesis/32.htm).
+- [Talmud de Jérusalem, *Rosh Hashanah* 1:2](https://www.sefaria.org/Jerusalem_Talmud_Rosh_Hashanah.1.2), pour les noms venus de Babylonie.
 
 ## Source
 

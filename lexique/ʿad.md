@@ -7,69 +7,47 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *d* : il s'entend, même à la fin du mot.
 
-## Ce que le mot dit
+## Jusqu'à
 
-*ʿAd* (*ʿad* / עַד) est une préposition : ==jusqu'à==. Elle marque ==le
-terme d'une étendue==, dans l'espace comme dans le temps.
-C'est tout, et cette fiche ne prétendra pas le contraire. ==Le français dit
-exactement la même chose avec « jusqu'à ».== Il n'y a ici ni champ sémantique
-perdu, ni catégorie que la traduction écraserait.
+*ʿAd* (*ʿad* / עַד) veut dire ==jusqu'à==. Le français dit exactement la même chose, et il n'y a rien à perdre en traduisant. Mais ce petit mot pose des bornes, et les bornes d'un récit valent d'être regardées.
 
-Elle existe pour deux raisons, et toutes deux sont pratiques.
+[[Teraḥ|Tèřaḥ]] quitte [[ʾUr Kasdim|ʾŪř Kasdīm]] avec les siens « *pour aller vers le pays de Kənaʿan, et ils vinrent ʿad [[Ḥaran|Ḥārān]], et ils s'installèrent là* » (*Genèse* 11:31). La phrase dit où l'on voulait aller, puis ==jusqu'où l'on est allé==. Tout est dans l'écart. Quelques versets plus loin, [[ʾAvřām]] repart et traverse le pays « *ʿad le lieu de Shəkhèm* » (12:6).
 
-## Trois mots, une seule graphie — et les points n'y suffisent pas
+## « Jusqu'à ton retour »
 
-Le témoin porte trois lemmes distincts sous ces deux lettres :
+**YHWH** **ʾĔlohīm** dit à l'**ʾĀdām** après la fracture : « *à la sueur de ton visage tu mangeras du pain, ʿad ton retour vers l'**ʾădāmāh*** » (*ʿad shūvəkhā ʾèl hā-ʾădāmāh* / עַד שׁוּבְךָ אֶל־הָאֲדָמָה, *Genèse* 3:19).
 
-    עַד     jusqu'à            préposition      1262 fois
-    עַד     la perpétuité      nom              51 fois
-    עֵד     le témoin          nom              70 fois
+C'est la première fois que le mot paraît dans la *Genèse*. ==Il pose une borne à une vie, et cette borne est la mort.==
 
-Regardez les deux premiers. ==Ils sont identiques, points-voyelles compris.==
-Rien, absolument rien dans l'écriture ne les sépare — ce sont deux mots que le
-contexte seul distingue. Le troisième diffère d'une voyelle, ce qui ne suffit
-pas davantage quand l'écriture ancienne ne les notait pas.
+## « Du jeune au vieux »
 
-C'est à cela que sert le numéro qui ferme cette fiche. ==Il ne dit pas ce que le
-mot signifie — il dit quel mot c'est==, et sans lui un lecteur qui touche ces
-deux lettres dans un verset arriverait au hasard.
+Avec *min*, « depuis », il dit ==tout== en nommant les deux bouts. Les hommes de [[Sedom|Sədom]] entourent la maison de [[Lōt]] « *du jeune au vieux* » (*mi-naʿař wə-ʿad zāqén* / מִנַּעַר וְעַד־זָקֵן, *Genèse* 19:4). La phrase ne décrit pas une foule d'âges variés. Elle dit que ==personne n'est resté chez soi==, et le verset l'ajoute : « *tout le peuple, sans exception* ».
 
-## Là où il travaille pour le texte
+De même, avant les eaux, **YHWH** effacera « *de l'**ʾādām** ʿad la bête, ʿad le rampant, et ʿad l'oiseau des **shāmayim*** » (6:7). Chaque *ʿad* élargit le cercle.
 
-Deux emplois valent d'être signalés, non parce que le mot y change de sens, mais
-parce que ==le lecteur doit savoir ce qu'il regarde==.
+## Jusqu'où l'on ne voit plus
 
-==Le mérisme.== Apparié à *min* — « depuis » —, il dit ==la totalité en nommant
-les deux bouts==. Quand les **ʾănāshīm** de [[Sedom|Sədom]] entourent la maison
-*mi-naʿař wə-ʿad-zāqén*, ==du jeune au vieillard==, la phrase ne décrit pas une
-foule d'âges variés : elle ferme le compte. ==Personne n'est resté dehors.== Le
-français fait le même geste avec « de… à… », et le lecteur doit seulement
-reconnaître qu'il s'agit d'une figure, non d'une observation.
+**YHWH** montre le pays à [[ʾAvřām]] : « *je te le donnerai, à toi et à ta semence, **ʿad-ʿōlām*** » (*Genèse* 13:15). Le mot qui pose les bornes s'attache ici à **ʿōlām**, ==l'horizon qui se dérobe==. « Jusqu'à » ce dont on ne voit pas le bout.
 
-==Le terme qu'on n'atteint pas.== Composé avec **ʿōlām**, il donne
-**ʿad-ʿōlām** — que l'ONT translittère en entier, et qui est un intraduisible
-déclaré. Le mot qui borne une étendue s'attache alors à ==ce dont le regard ne
-voit pas le bout==, et il faut lire ce composé sur sa fiche, non ici.
+## Trois mots sous deux lettres
 
-## Et un usage qu'on reconnaîtra
+L'hébreu a d'autres mots qui s'écrivent ע־ד :
 
-**YHWH** dit à l'**ʾĀdām** qu'il mangera son pain *ʿad-shūvəkhā
-ʾèl-hā-ʾădāmāh* — ==jusqu'à ton retour vers le sol concret==. La préposition n'y
-fait rien d'extraordinaire : elle pose un terme, et ce terme est la mort.
+- *ʿad*, « jusqu'à » : 1 262 emplois ;
+- *ʿad*, « toujours, la durée sans fin » : 51 emplois, comme dans *lā-ʿad*, « à jamais » ;
+- *ʿéd*, « le témoin » : 70 emplois. « *Vous êtes ʿédīm aujourd'hui* », dit Boʿaz aux anciens de la porte (*Ruth* 4:9).
 
-C'est le mot ordinaire d'une langue, employé à l'endroit le plus grave. ==Il n'a
-pas besoin d'être remarquable pour être là.==
-
-## Ce sur quoi cette fiche repose
-
-*Bə-řéʾshīth* 3 pour *ʿad-shūvèkhā*, *Bə-řéʾshīth* 8 et 9 pour les composés en
-**ʿōlām**, *Bə-řéʾshīth* 19 pour le mérisme, et le témoin hébreu pour le relevé des
-trois lemmes.
+==Les deux premiers se prononcent pareil.== Seule la phrase les distingue. Les dictionnaires pensent d'ailleurs qu'ils sont parents : tous deux viendraient d'un verbe qui veut dire « avancer ».
 
 ## Voir aussi
 
-**ʿōlām**, avec qui il forme **ʿad-ʿōlām**. *ʿōd*, son voisin d'une lettre et de
-sens tout autre. *shām*, autre petit mot qu'un homonyme guette.
+**ʿōlām**, l'horizon du temps. *ʿōd*, « encore », son voisin d'une lettre.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour les comptes des trois mots.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées עַד. Ils notent qu'avec *ʿad*, la borne est comprise dans le compte.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux entrées עַד : la parenté probable des deux premiers mots, et les formes sœurs en araméen, en ougaritique et en akkadien.
 
 ## Formes
 

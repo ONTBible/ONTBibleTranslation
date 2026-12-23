@@ -6,14 +6,18 @@
 
 Il sonne comme le français « qui », et ne veut jamais dire « qui ».
 
-## Un mot, trois offices, et le texte ne dit pas lequel
+## Un mot, trois grands emplois, et le texte ne dit pas lequel
 
 Voici ce qu'il faut avoir compris.
 
 *Kī* n'est ni vague ni polyvalent au sens où un mot français peut l'être. Il
 fait ==une seule chose== : il ==rattache ce qui suit à ce qui précède==. Ce
 qu'il ne fait pas, c'est dire ==de quelle façon==. Le français, lui, doit choisir entre *que*, *car* et *quand* — trois mots, trois
-rapports incompatibles. Voici les trois, tous dans le corpus.
+rapports incompatibles. Voici ces trois-là, les plus courants. Il y en a d'autres : *si*,
+*bien que*, ou un simple signe qui ouvre une parole rapportée.
+
+C'est l'un des mots les plus fréquents de la langue : ==4 329 emplois==. Il ressemble à un petit
+mot qui montre, « ainsi », et l'akkadien a presque le même, *kī*.
 
 ### Le contenu — ce qui a été constaté
 
@@ -36,10 +40,10 @@ pourquoi l'ONT rend le verset par deux verbes et non par un.
 
 C'est aussi la forme par laquelle le corpus ==attache un **shém** à son sens==,
 et cela vaut d'être isolé. Le **malʾakh** **YHWH** dit à [[Hāgāř]] : tu
-l'appelleras [[Yishmāʿéʾl]], « *kī shāmaʿ **YHWH** ʾèl ʿonyékh* » — « *==car **ʾÉl**
-a entendu== ton affliction* ». Et l'**ʾĀdām** nomme son **ʾishshāh**
+l'appelleras [[Yishmāʿéʾl]], « *kī shāmaʿ **YHWH** ʾèl ʿonyékh* » — « *==car **YHWH**
+a entendu== ton affliction* » (*Genèse* 16:11). Et l'**ʾĀdām** nomme son **ʾishshāh**
 [[Ḥawwāh]], « *kī hīʾ hāyəthāh ʾém kol ḥāy* » — « *car elle a été la mère de tout
-vivant* ».
+vivant* » (*Genèse* 3:20).
 
 Dans ces versets, *kī* n'est pas un connecteur logique : c'est ==la couture
 entre un nom et ce qu'il porte==. Un **shém** *porte* ; *kī*
@@ -50,10 +54,18 @@ est le mot par lequel le texte dit quoi.
 > « *wa-yəhī kī héḥél hā-ʾādām lā-řov* » — « *et il advint, quand l'humanité commença
 > à se multiplier* ».
 >
-> « *kī taʿăvod ʾèth hā-ʾădāmāh* » — « *quand tu travailleras le sol* », dit **YHWH**
+> « *kī thaʿăvod ʾèth hā-ʾădāmāh* » — « *quand tu travailleras le sol* », dit **YHWH**
 > à [[Qayin]].
 
 Même mot, même graphie, et ==rien dans l'hébreu ne signale le changement==.
+
+### Quand deux lectures tiennent
+
+Après les eaux, **YHWH** promet de ne plus s'en prendre à l'**ʾădāmāh** à cause de l'**ʾādām**,
+« *kī ce que forme le **lév** de l'**ʾādām** est **řaʿ** depuis sa jeunesse* » (*Genèse* 8:21). Est-ce
+==parce que== l'homme est ainsi, et que recommencer ne servirait à rien ? Est-ce ==bien qu'==il
+soit ainsi ? Les traductions se partagent : les unes disent « car », les autres « bien que ». Le
+petit mot, lui, ne choisit pas.
 
 ## Ce que cela demande au lecteur
 
@@ -89,15 +101,12 @@ basculer la promesse d'un serviteur vers un fils.
 qu'à un nom. *loʾ*, que *kī ʾim* suit. *hinnéh*, qui ouvre une parole quand
 *kī* la rattache.
 
-## Ce sur quoi cette fiche repose
+## D'où nous le savons
 
-Les soixante-dix-sept occurrences du corpus écrit, relevées au témoin :
-soixante-seize *kī* et un *kī* sans dagesh. Le constat est dans *Bə-řéʾshīth* 1
-et *Bə-řéʾshīth* 6 ; les étymologies de **shém** dans *Bə-řéʾshīth* 3 et
-*Bə-řéʾshīth* 16 ; la cause dans *Bə-řéʾshīth* 3 ; le temps dans *Bə-řéʾshīth* 4 et
-*Bə-řéʾshīth* 6 ; *kī ʾim* dans *Bə-řéʾshīth* 15. ==Cette formule n'a pas encore
-été suivie hors de *Bə-řéʾshīth*== : cette fiche gagnera à être reprise quand
-*Shəmōth* sera écrit.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y est compté 4 329 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כִּי. Ils y distinguent *que*, *car*, *quand*, *si* et *bien que*, le signe qui ouvre une parole rapportée, et la paire *kī ʾim*.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée כִּי, pour l'ancien sens « ainsi » et pour l'akkadien *kī*.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA. Le grec le rend le plus souvent par *hoti*, « que » ou « parce que », mais aussi par « si », « quand » ou « mais ». Il est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Formes
 

@@ -9,21 +9,35 @@
 
 ## Le shém
 
-(*Shālém* / שָׁלֵם). De **shālōm** — ==l'entier, ce à quoi rien ne manque==. Non « la paix », qui nomme une absence quand l'hébreu nomme une complétude.
+(*Shālém* / שָׁלֵם). Les lettres sont celles de **shālōm**. L'adjectif *shālém* dit ==ce qui est entier, à quoi rien ne manque==. On y entend donc la ville entière, la ville où tout y est. Savoir si le nom vient vraiment de là, c'est une autre question, et on ne peut pas l'assurer.
 
-## Ce que le corpus en fait
+## Est-ce Yəřūshālayim ?
 
-C'est la ville de [[Malkī-tsèdèq]], le roi-**kohén** de **ʾÉl ʿÈlyōn**. Les traditions ultérieures l'identifient à Yəřūshālayim — *Psaumes* 76:3 le fait explicitement. ==Mais le texte lui-même ne fait pas cette identification==, et le corpus le note : ==l'ambiguïté est maintenue==.
+C'est la ville de [[Malkī-tsèdèq]], qui vient avec du pain et du vin au-devant d'[[ʾAvřām]] (*Genèse* 14:18). Le verset ne dit pas où elle se trouve.
 
-L'ONT ne tranche donc pas. Ce qu'on peut dire est ce que le nom porte : ==le roi de la plénitude, dont le **shém** dit l'ordre juste, sort à la rencontre d'[[ʾAvřāhām]] avec du pain et du vin==.
+Beaucoup de lecteurs répondent : à Yəřūshālayim. Ils ont une bonne raison, un verset de psaume : « *sa hutte est à Shālém, et sa demeure à Tsiyyōn* » (*Psaumes* 76:3 (76:2)). Les deux moitiés disent la même chose, et Tsiyyōn, c'est Yəřūshālayim. Josèphe le comprenait ainsi, et un rouleau de Qumrân l'écrit en toutes lettres.
 
-Et si l'identification est bonne, alors la première fois que Yəřūshālayim paraît dans le corpus, ==elle est déjà tenue par un **kohén** de **ʾÉl ʿÈlyōn**== — avant toute conquête, avant tout Temple.
+D'autres ont regardé plus au septentrion. En *Genèse* 33:18, Yaʿăqov arrive *shālém* à la ville de [[Shekhem|Shəkhèm]]. On traduit en général « sain et sauf ». La vieille traduction grecque, elle, a lu un nom de lieu : « *à Salem, ville de Sichem* ».
+
+==La première réponse est la plus suivie. Le récit de la *Genèse* ne l'écrit pas, et l'ONT le laisse dans son silence.==
+
+## Si c'est elle
+
+Alors la scène prend une couleur particulière. Bien avant Dāwid, bien avant le Temple, il y avait là un roi, et ce roi était **kohén** de **ʾÉl ʿÈlyōn**. ==La ville avait déjà son service avant que le peuple n'existe.==
 
 ## Voir aussi
 
 Son roi : [[Malkī-tsèdèq]].
 
 Où la rencontre a lieu : la vallée de [[Shāwéh]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît deux fois, en *Genèse* 14:18 et en *Psaumes* 76:3 (76:2).
+- [*L'Apocryphe de la Genèse*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), un rouleau araméen de Qumrân, traduction anglaise de John C. Reeves, colonne 22 : « *Salem, c'est-à-dire Jérusalem* ».
+- [Flavius Josèphe, *Antiquités judaïques*, I, 10](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : « *plus tard, on appela Salem Jérusalem* ».
+- [La Septante, *Genèse*](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82), la vieille traduction grecque, au verset 33:18 : « *à Salem, ville de Sichem* ».
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 268 : *Uru-salim*, le nom de Jérusalem dans les tablettes d'Amarna, et la forme courte, qu'on n'y trouve pas.
 
 ## Source
 

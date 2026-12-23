@@ -8,17 +8,27 @@
 
 ## Le shém
 
-De *shālaf* (*shālaf* / שָׁלַף) — ==tirer, extraire==, comme on tire une épée de son fourreau.
+(*Shālèf* / שָׁלֶף). On y entend *shālaf* (שָׁלַף), ==tirer dehors==. C'est le plus souvent le geste de l'épée. En *Juges* 8:20, un tout jeune homme « *ne tira pas son épée, car il avait peur* ».
 
-## Ce que le corpus en fait
+Le même verbe a un emploi très paisible. En *Ruth* 4:8, un homme cède son droit de rachat, et pour le montrer « *il retira sa sandale* ».
 
-Probablement une région de l'Arabie du Sud. La résonance du **shém** est ==guerrière==, et c'est à peu près tout ce que le corpus en laisse voir. Il ne le reprend nulle part.
+==Le texte n'explique pas le nom.== Entendre l'épée ou la sandale dans Shālèf, c'est écouter la ressemblance, rien de plus.
 
-Dans une liste où les noms disent la mesure, la lune, le palmier et la splendeur, ==celui-ci dit le fer qu'on dégaine==. Les treize fils de [[Yoqtān]] forment ainsi ==un portrait de l'Arabie== en treize mots.
+## Une tribu du Yémen
+
+Shālèf est le deuxième des treize fils de [[Yoqtān]] (*Genèse* 10:26). Il ne revient que dans la liste de *1 Chroniques* 1:20.
+
+Mais ailleurs, on l'a retrouvé. ==Une tribu ou un district du Yémen porte ce nom== dans des inscriptions de Saba, gravées dans la pierre, et chez les géographes arabes. C'est l'un des rares noms de cette liste qu'on place avec assurance.
 
 ## Voir aussi
 
-Sa maison : [[Yoqtān]] son père, [[ʿÉvèř]] son grand-père ; ses douze frères peuplent la péninsule arabique.
+Sa maison : [[Yoqtān]] son père, [[ʿÉvèř]] son grand-père. Parmi ses frères : [[ʾAlmōdād]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Shevaʾ|Shəvāʾ]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois ; le verbe, vingt-cinq fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שׁלף : tirer l'épée, ôter la sandale.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 221 : la tribu du Yémen, dans les inscriptions de Saba et chez les géographes arabes.
 
 ## Formes
 

@@ -9,41 +9,42 @@
 
 ## Le shém
 
-(*Sāřāh* / שָׂרָה) — le même mot que [[Sarai|Sāřay]], ==sans le possessif== : la princesse, la souveraine. Sans complément, sans propriétaire, sans maison qui la borne.
+(*Sāřāh* / שָׂרָה), ==la princesse, celle qui a rang de chef==. C'est le féminin de **sař**.
 
-Une seule lettre a changé, et il faut voir ce qu'elle emportait. *Sāřay* disait ==ma== souveraine — souveraine de quelqu'un, dans un lieu. *Sāřāh* dit ==la== souveraine. Le rang reste, la clôture tombe.
+Avant, elle s'appelait [[Sarai|Sāřay]]. **ʾĔlohīm** change son nom en même temps que celui de son **ʾīsh** : « *tu ne l'appelleras plus [[Sarai|Sāřay]], car Sāřāh est son nom* » (*Genèse* 17:15).
 
-Et le corpus lui donne aussitôt la portée : « *elle deviendra des **gōyim**, des rois de peuples sortiront d'elle* ». La dignité qui tenait dans une tente ==passe à l'échelle des nations==.
-
-C'est le même mouvement, à la même heure, dans la même phrase, que celui qui fait de [[ʾAvřām]] un [[ʾAvřāhām]]. ==Les deux noms sont ouverts ensemble==, et c'est ce qui fait de la scène de *Bə-řéʾshīth* 17 une reformulation de couple et non deux décisions séparées.
+Que change une lettre ? On a souvent entendu dans *Sāřay* « *ma* princesse », celle de quelqu'un ; et dans *Sāřāh* « *la* princesse », tout court. D'autres pensent que *-ay* est une vieille fin de mot féminine, et que les deux noms disaient la même chose. Le texte ne l'explique pas. Il dit ce qui en sort : « *elle deviendra des **gōyim**, des rois de peuples viendront d'elle* » (17:16).
 
 ## Celle qui rit
 
-La promesse lui est enfin adressée à elle. Trois **ʾīsh** sont assis sous les térébinthes, on demande où elle est, et l'un d'eux annonce qu'elle aura un fils.
+Il fait chaud. Trois **ʾănāshīm** sont arrivés aux chênes de [[Mamřéʾ]], et ils mangent sous l'arbre. L'un demande : « *où est Sāřāh, ta **ʾishshāh** ?* » Elle est là, à l'entrée de la tente, derrière lui. ==Elle écoute.==
 
-Elle est ==derrière l'entrée de la tente==, hors de vue, et elle rit ==en elle-même==. Le corpus prend soin de noter les deux : le lieu, et l'intériorité. Personne ne pouvait la voir ; personne ne pouvait l'entendre.
+Il annonce un fils. Alors elle rit, mais au-dedans, sans bruit : « *après que je me suis usée, j'aurais encore du plaisir ? Et mon maître est vieux* » (*Genèse* 18:12). Ce n'est pas une moquerie. C'est une femme qui connaît son corps.
 
-Sa phrase, si l'on écoute bien, n'est pas de l'incrédulité pure — c'est ==l'inventaire d'un corps== : « *après que je suis usée, aurais-je encore cette jouissance ? et mon **ʾīsh** est vieux* ». Elle compte ce qu'elle a.
+La voix demande pourquoi elle a ri. Elle a peur, elle nie : « *je n'ai pas ri* ». Et on lui répond seulement : « *si, tu as ri* » (18:15). ==Pas de punition. Le rire est gardé.==
 
-Puis on lui dit qu'elle a ri. Elle le nie — ==elle eut peur==, précise le texte. Et la réponse ne la condamne pas : *non, tu as ri*.
+Quand l'enfant naît, on l'appelle [[Yitsḥāq]], *il rit*. Et elle rit encore, cette fois tout haut : « **ʾĔlohīm** *m'a fait un rire ; quiconque l'apprendra rira avec moi* » (21:6).
 
-Le corpus ne moralise pas. ==Il garde.== Et le nom du fils gardera le rire avec lui : ==Yitsḥāq==, *il rit* — de sorte que le doute de sa mère est ==inscrit dans le **shém** de l'héritier==, et prononcé chaque fois qu'on l'appelle.
+## Une tombe à elle
 
-## Sa mort, et le premier morceau de terre
+Elle meurt à cent vingt-sept ans, à [[Ḥèvřōn]] (*Genèse* 23:1-2). [[ʾAvřāhām]] la pleure. Puis il se lève, et il négocie.
 
-Elle meurt à [[Ḥèvřōn]], et [[ʾAvřāhām]] achète pour l'ensevelir la grotte de Makhpélāh — comptant l'argent devant témoins, refusant qu'on la lui donne. C'est ==le seul terrain== que celui à qui toute la terre est promise possédera jamais de son vivant. Un tombeau. La promesse tient sur une **Bəřīth** ; ce qu'il tient dans la main est ==l'endroit où il pose sa **ʾishshāh**==.
+Il est étranger, il n'a pas un coin de terre. On lui offre une grotte pour rien. Il refuse, il pèse quatre cents sicles d'argent devant tout le monde, et le champ de Makhpélāh est à lui. ==Le premier morceau du pays promis qu'il achète, c'est pour l'y coucher, elle.==
 
-## Ce sur quoi cette fiche repose
-
-*Genèse* 17:15 à 23:20. Avant le changement de **shém**, voir [[Sarai|Sāřay]].
+Longtemps après, un prophète dira aux découragés : « *regardez vers [[ʾAvřāhām]] votre père, et vers Sāřāh qui vous a enfantés* » (*Ésaïe* 51:2).
 
 ## Voir aussi
 
 Ce qu'elle était : [[Sarai|Sāřay]].
 
-Sa maison : [[ʾAvřāhām]] son **ʾīsh**, ==Yitsḥāq== son fils, [[Hāgāř]] et ==Yishmāʿéʾl== qu'elle renvoie.
+Sa maison : [[ʾAvřāhām]] son **ʾīsh**, [[Yitsḥāq]] son fils, [[Hāgāř]] et [[Yishmāʿéʾl]] qu'elle fait renvoyer.
 
-Ce que son **shém** touche : la reformulation simultanée de celui d'[[ʾAvřāhām]], et la **Bəřīth** de *Bə-řéʾshīth* 17.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît trente-huit fois. Hors de la *Genèse*, on ne le lit qu'en *Ésaïe* 51:2.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שָׂרָה : « *princesse* ».
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 295 : *Sāřay* et *Sāřāh*, et la vieille fin de mot féminine.
+- [*Encyclopaedia Judaica*, « Sarah »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sarah) : les sens proposés pour le nom, et l'achat de la tombe dans les formes.
 
 ## Source
 

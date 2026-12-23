@@ -9,46 +9,57 @@
 
 ## Ce qui tombe
 
-Regarde l'homme du Jardin. Il est debout, entier, et il vient de nommer toutes les bêtes sans trouver personne qui lui fasse face. Puis quelque chose ==lui tombe dessus==, et pendant qu'il n'est plus là, ==on lui retire une côte et l'on édifie l'**ʾishshāh**==. Il ne dort pas d'avoir sommeil. Il ne s'est pas couché. ==Une chose est tombée sur lui==, et l'acte qui va décider de toute sa vie a lieu ==pendant qu'il ne peut pas intervenir==.
+Regarde l'homme du Jardin. Il vient de nommer toutes les bêtes, et il n'a trouvé personne qui lui fasse face. Alors quelque chose ==lui tombe dessus==. « ***YHWH** **ʾĔlohīm** fit tomber une **tařdémāh** sur l'**ʾādām**, et il s'endormit* » (*Genèse* 2:21).
 
-C'est cela, une **tařdémāh**.
+Il dort donc, et le texte le dit. Mais ce n'est pas le sommeil de quelqu'un qui est fatigué. Pendant ce temps, on prend un de ses côtés, et l'on édifie l'**ʾishshāh**. ==Ce qui va changer sa vie se fait sans lui.==
 
-## Le témoin ne la met jamais avec un verbe de faire
+## Un mot qui va avec « tomber »
 
-C'est ce qui décide du mot, et ça se mesure. Sept emplois, et ==six d'entre eux== emploient *nāfal* (נָפַל) — ==tomber, faire tomber== :
+La **tařdémāh** paraît sept fois. Six fois, elle est avec le verbe *nāfal*, ==tomber==, ou faire tomber.
 
-    Bə-řéʾshīth 2:21      **YHWH** **ʾĔlohīm** la FAIT TOMBER sur l'**ʾĀdām**
-    Bə-řéʾshīth 15:12     elle TOMBE sur ʾAvřām au coucher du soleil
-    1 Shəmūʾél 26:12    elle est TOMBÉE sur le camp entier
-    ʾIyyōv 4:13          quand elle TOMBE sur les hommes, dans les visions de la nuit
-    ʾIyyōv 33:15         même formule, même heure
-    Mishlé 19:15      la paresse FAIT TOMBER une **tařdémāh**
+- **YHWH** **ʾĔlohīm** la fait tomber sur l'**ʾādām** (*Genèse* 2:21).
+- Elle tombe sur [[ʾAvram|ʾAvřām]] au coucher du soleil (*Genèse* 15:12).
+- Elle est tombée sur le camp de Shāʾūl (*1 Samuel* 26:12).
+- Elle tombe sur les hommes, la nuit, à l'heure des visions (*Job* 4:13 et 33:15).
+- La paresse la fait tomber (*Proverbes* 19:15).
 
-Le septième, *Yəshaʿyāhū* 29:10, change de verbe et garde la structure : **YHWH** ==verse== sur eux une **řūaḥ** de **tařdémāh**.
+La septième fois, le verbe change et l'image reste. **YHWH** ==verse== sur des gens « *une **řūaḥ** de **tařdémāh*** » (*Ésaïe* 29:10).
 
-==Personne, dans aucun de ces versets, n'entre dans une **tařdémāh**.== Elle tombe, ou on la verse. Le sujet est toujours ==celui sur qui==, jamais celui qui.
+==Personne n'y entre de soi-même.== Un sommeil profond, on l'a. Une **tařdémāh**, on la reçoit. Et « torpeur » dit bien qu'on est engourdi, mais pas que cela vient d'ailleurs.
 
-C'est ce que « sommeil profond » rate entièrement. Un sommeil profond est un sommeil qu'on a ; une **tařdémāh** est ==un état dans lequel on est mis==. Et « torpeur » dit bien l'engourdissement, mais il ne dit pas ==d'où il vient==.
+## Au milieu d'un camp endormi
 
-## Ce qui se passe pendant
+L'histoire la plus vivante est celle de Dāwid. Shāʾūl le poursuit pour le tuer. La nuit, Dāwid descend dans son camp, avance entre les soldats et prend la lance et la gourde posées près de la tête du **mèlèkh**.
 
-Regarde ce que les deux premiers emplois ont en commun, parce que c'est là que le mot pèse le plus lourd.
+« *Personne ne vit, personne ne sut, personne ne se réveilla. Tous dormaient, car une **tařdémāh** de **YHWH** était tombée sur eux* » (*1 Samuel* 26:12). ==Trois mille hommes, et pas un bruit.==
 
-Dans l'un, l'**ʾishshāh** est édifiée ==pendant qu'il dort== : il ne la voit pas venir, il la reçoit finie. Dans l'autre, la **Bəřīth** des morceaux se passe ==sans celui qu'elle engage==. ʾAvřām a découpé les bêtes, il a chassé les rapaces toute la journée — et au moment où l'engagement se prend, ==il n'est plus là==. Il ne marche pas entre les moitiés. ==Il regarde après coup.==
+## Pendant que [[ʾAvram|ʾAvřām]] n'y peut rien
 
-Le point commun n'est pas le sommeil. C'est que ==l'acte constitutif a lieu hors de portée de celui qu'il constitue==.
+[[ʾAvram|ʾAvřām]] a partagé les bêtes en deux et chassé les rapaces qui descendaient dessus. Il a fait ce qu'il pouvait. Le soleil se couche, la **tařdémāh** tombe sur lui, avec une grande frayeur.
 
-## Et elle n'est pas toujours une faveur
+Puis un four qui fume et une torche de feu passent entre les morceaux. Ce jour-là, **YHWH** tranche une **bəřīth** avec lui (*Genèse* 15:17-18). ==[[ʾAvram|ʾAvřām]], lui, ne passe pas.== Il ne marche pas entre les moitiés.
 
-Il faut le dire, sinon la fiche ment par sélection.
+L'ONT rapproche les deux scènes. Dans le Jardin comme ici, l'acte qui fonde tout se fait ==hors de portée de celui qu'il concerne==.
 
-En *Yəshaʿyāhū* 29, la **tařdémāh** est ==un jugement== : elle est versée sur des gens qui ne verront plus. En *Mishlé* 19, c'est ==la paresse== qui la fait tomber, et ce qui suit est la faim.
+## Ce n'est pas toujours une faveur
 
-Le mot ne dit donc pas ==une bonne chose==. Il dit ==une chose subie==, et le récit décide de ce qu'elle vaut. C'est la même neutralité que le **séthèř** : *le mot ne juge pas ce qui s'y tient*.
+En *Ésaïe* 29, la **tařdémāh** est ==un jugement== : elle ferme les yeux de ceux qui devaient voir. En *Proverbes* 19, c'est la paresse qui l'amène, et la faim suit.
 
-## Ce n'est pas *řādam*, et le témoin les sépare
+Le mot dit ==une chose subie==. C'est le récit qui dit ce qu'elle vaut. Le **séthèř**, le couvert, fonctionne de la même manière : on s'y abrite, on s'y embusque, et le mot ne juge pas.
 
-Le verbe de la même racine, *řādam* (רָדַם), a ==ses sept emplois à lui== — et aucun ne recoupe les sept de la **tařdémāh** : *Shofətīm* 4:21, *Yōnāh* 1:5 et 1:6, *Təhillīm* 76:7, *Mishlé* 10:5, *Daniel* 8:18 et 10:9. C'est *Daniel* 8:18 que l'on cite souvent comme une **tařdémāh** — Daniel tombe étourdi devant celui qui lui parle. ==Le nom n'y est pas== : c'est le verbe, et le témoin ne les confond jamais.
+## Un verbe à côté
+
+La même racine donne un verbe, *řādam*, ==dormir profondément==. Il a sept emplois à lui. C'est le sommeil de Yōnāh au fond du bateau pendant la tempête (*Jonas* 1:5), et celui de Daniel, le visage contre terre, quand on lui parle (*Daniel* 8:18). On cite souvent ce dernier verset comme une **tařdémāh**. Le nom n'y est pas, c'est le verbe.
+
+## Voir aussi
+
+L'**ʾishshāh**, édifiée pendant la première. La **bəřīth**, conclue pendant la deuxième. Le **séthèř**, qui ne juge pas non plus ce qui s'y tient.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît sept fois, le verbe *řādam* sept fois, et aucun verset n'a les deux.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée תַּרְדֵּמָה : un sommeil profond, le plus souvent envoyé d'en haut.
+- ==La Septante== traduit par *ekstasis*, « sortie de soi », en *Genèse* 2:21 et 15:12, et par *thambos*, « stupeur », en *1 Samuel* 26:12.
 
 ## Formes
 
@@ -57,9 +68,3 @@ tardemah · tardemat · we-tardemah
 ## Source
 
 8639 · תַּרְדֵּמָה
-
-Racine : 7290 · *řādam*, ==déclaré à part par le témoin== et non repris ici.
-
-## Voir aussi
-
-L'**ʾishshāh** édifiée pendant la première, la **Bəřīth** conclue pendant la seconde. Le **séthèř**, qui ne juge pas non plus ce qui s'y tient. Et **lāqaḥ**, la saisie qui ne se négocie pas — l'autre mot du corpus pour ce qui vous arrive sans votre accord.

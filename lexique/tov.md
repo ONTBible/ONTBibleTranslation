@@ -8,19 +8,37 @@
 
 ## Ce que le mot dit
 
-Un homme prend une lame et l'essaie sur une branche. Elle coupe net. Il dit : ==tōv== (*tōv* / טוֹב). Il ne dit pas qu'elle est belle, ni qu'elle est bonne au sens où l'on parle d'un homme bon. Il dit qu'==elle fait ce pour quoi elle est==.
+Un homme essaie une lame sur une branche. Elle coupe net. Il hoche la tête. S'il parlait hébreu, il pourrait dire : ==tōv== (*tōv* / טוֹב). ==Elle est comme il faut.==
 
-Garde ce geste, parce que c'est lui qui revient sept fois dans la première page.
+C'est un mot de tous les jours, un des plus courants de la Bible. Il dit qu'une chose convient, qu'elle fait plaisir ou qu'elle fait du bien. Selon ce qu'on regarde, le français le traduit de dix façons :
 
-À chaque étape, **ʾĔlohīm** ==examine== — le verbe est celui du regard qui vérifie, pas de l'admiration — et constate : ==tōv==. Ce n'est pas un compliment adressé à son propre ouvrage. C'est le ==contrôle d'un ajustement== : la séparation tient, le domaine est peuplé de ce qui lui convient, la chose occupe la place qui est la sienne. On dirait, dans un atelier : *ça marche*.
+- ==l'or== d'un pays est **tōv** : il est de bonne qualité (Genèse 2:12) ;
+- ==un arbre== est **tōv** à manger : il nourrit (Genèse 2:9) ;
+- ==un nouveau-né== est **tōv** : sa mère le voit beau et bien portant, et elle le cache (Exode 2:2) ;
+- ==une jeune femme== est **tōv** à voir : elle est belle (Genèse 24:16).
 
-D'où l'étrangeté de la seule fois où le mot manque. Après le sixième jour, tout a été déclaré ==tōv==, et voici que **YHWH** **ʾĔlohīm** dit ==loʾ tōv== — pas ajusté — que l'**ʾĀdām** soit seul. Rien n'est cassé, rien n'a mal tourné : il manque quelque chose pour que cela fonctionne. Le premier défaut du monde n'est pas une faute, c'est une ==incomplétude==.
+## La première page
 
-Voilà pourquoi « bon » ne convient pas, et pourquoi « bien » est pire encore. Ces mots-là traînent avec eux une morale — le bien opposé au mal, une échelle de valeurs, un jugement porté sur une conduite. Le ==tōv== ne juge personne : il ==constate un fonctionnement==. Un or est ==tōv== quand il est pur ; un arbre est ==tōv== pour la nourriture quand il nourrit ; une terre est ==tōv== quand elle porte.
+**ʾĔlohīm** fait la *ʾōř*, puis il ==regarde== : « *et **ʾĔlohīm** examina la* ʾōř *— et constata qu'elle était tōv* » (Genèse 1:4). La formule revient tout au long du chapitre, sept fois en tout.
 
-Ce qui change entièrement la lecture de l'arbre. Il n'est pas l'arbre du Bien et du Mal, deux majuscules et une morale : c'est celui de la **daʿath** du ==tōv== et du **řaʿ** — la capacité de décider soi-même ==ce qui est ajusté et ce qui ne l'est pas==, au lieu de le recevoir. Non pas devenir capable de faute : devenir juge de l'ordre.
+C'est le regard de celui qui vérifie son ouvrage. L'Exode le montre avec les mêmes mots, quand la Demeure est finie : Moshèh « *vit tout l'ouvrage, et voici, ils l'avaient fait comme* **YHWH** *l'avait ordonné* » (Exode 39:43 ; compare Genèse 1:31). Ici, la terre porte des plantes, les luminaires éclairent, les bêtes peuplent leur domaine : ==chaque chose est ajustée à ce pour quoi elle est==. Ce n'est pas un compliment, c'est un constat.
 
-Son contraire, **řaʿ**, suit la même logique en creux : ce qui rate sa destination, ce qui s'écarte de l'ordre. Ni l'un ni l'autre ne parle de morale. Les deux parlent d'ajustement.
+Puis vient la première note discordante : « *il n'est pas tōv que l'**ʾĀdām** soit seul* » (Genèse 2:18). Personne n'a commis de faute. Il manque quelqu'un. ==Le premier « pas tōv » de la Bible est une solitude.==
+
+## Et la morale ?
+
+En français, « le bien » fait aussitôt penser à la morale. En hébreu, le mot part de plus bas : le goût, la qualité, la santé, l'usage. Mais il monte jusque-là. ʿĀmōs crie : « *cherchez le tōv et non le **řaʿ**, afin que vous viviez* » (Amos 5:14), et il parle de juges et de pauvres.
+
+==Le même mot va donc du fruit mûr à la conduite droite.== Un acte peut être tōv comme un fruit est tōv : il est ce qu'il doit être, et il fait vivre.
+
+Son contraire est **řaʿ**, qui suit le même chemin : de la figue immangeable jusqu'au crime.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. L'adjectif et le nom y paraissent environ 500 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée טוֹב. Ils commencent par « agréable aux sens », puis viennent la qualité, l'utilité, la beauté et enfin le bien moral.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la racine טוב : l'arabe *ṭāba*, « être bon, agréable », et l'akkadien *ṭābu*, « bon », sont de la même famille.
+- ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet MACULA. Sur 433 emplois comparés, elle écrit *agathos*, « bon », 258 fois et *kalos*, « beau, bon », 82 fois : elle aussi a dû choisir. L'alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Source
 

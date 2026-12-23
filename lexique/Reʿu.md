@@ -11,19 +11,35 @@
 
 ## Le shém
 
-(*Řəʿū* / רְעוּ) — de *řéaʿ*, ==l'ami, le compagnon== — celui avec qui l'on est.
+(*Řəʿū* / רְעוּ). On y entend *řéaʿ* (רֵעַ), ==le compagnon==, celui qui marche à côté. Ce serait peut-être la moitié d'un nom plus long, Řəʿūʾél, « compagnon d'**ʾÉl** ».
 
-## Ce que le corpus en fait
+Ce n'est qu'une possibilité. D'autres ont pensé à un nom de dieu, ou à un peuple araméen, les *Ruʾua*, installés le long de l'Euphrate et du Tigre. ==Le texte ne l'explique pas.==
 
-Un maillon de la ligne qui descend de [[Pèlèg]] vers [[Tèřaḥ]] et [[ʾAvřāhām]]. Le corpus ne dit rien de lui : il vit, il engendre [[Serug|Səřūg]], il vit encore. C'est tout.
+## Ce que le texte en fait
 
-Ce que la généalogie de *Bə-řéʾshīth* 11 fait, en revanche, mérite d'être vu : ==les durées de vie s'effondrent==. Après le **mabbūl**, on ne vit plus neuf cents ans mais deux cents, puis moins. Le chapitre descend, ligne après ligne, jusqu'aux âges des patriarches.
+Il est fils de [[Pèlèg]] et père de [[Serug|Səřūg]]. Le texte lui donne trente-deux ans, puis deux cent sept (*Genèse* 11:20-21). Il vit, il a des fils et des filles, et la ligne continue vers [[ʾAvřām]].
 
-==Řəʿū== est l'un des degrés de cette descente.
+## L'escalier des années
+
+Mets les âges bout à bout, et tu vois la vie raccourcir. ==Elle descend par marches== :
+
+- [[Shem-fils-de-Noaḥ|Shém]] vit 600 ans ;
+- [[ʾAřpakhshad]], [[Shelaḥ|Shèlaḥ]] et [[ʿÉvèř]], entre 433 et 464 ans ;
+- [[Pèlèg]] et Řəʿū, 239 ans chacun ;
+- [[Serug|Səřūg]], 230 ans ;
+- [[Naḥor-fils-de-Serug|Nāḥōř]], 148 ans.
+
+La marche la plus haute est juste avant lui, entre [[ʿÉvèř]] et [[Pèlèg]]. D'un coup, la vie perd la moitié de sa longueur. Le texte donne les nombres et ne dit pas pourquoi.
 
 ## Voir aussi
 
-Sa ligne : [[Pèlèg]] plus haut, [[Serug|Səřūg]] son fils, puis [[Nāḥōř]], [[Tèřaḥ]] et [[ʾAvřāhām]].
+Sa ligne : [[Pèlèg]] son père, [[Serug|Səřūg]] son fils, puis [[Naḥor-fils-de-Serug|Nāḥōř]], [[Tèřaḥ]] et [[ʾAvřām]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît cinq fois. Les totaux sont des additions faites sur *Genèse* 11:10-25.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 232 : le nom abrégé, le nom de dieu et le peuple des *Ruʾua*, trois hypothèses.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée רְעוּ : un nom propre, peut-être celui d'un dieu.
 
 ## Source
 

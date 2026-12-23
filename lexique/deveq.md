@@ -7,85 +7,44 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## La chose, avant le mot
-
-==Entre dans l'atelier d'un armurier.==
-
-Sur l'établi il y a des feuilles de bronze, du cuir tanné, une alêne et du fil.
-La commande est pour un homme qui devra bander un arc, se retourner sur son char
-et lever le bras au-dessus de sa tête. Il pourrait la faire d'une seule pièce. ==Un homme dans une seule pièce de bronze
-ne se retourne pas.==
-
-Alors il découpe des centaines de petites plaques et les coud sur le cuir en les
-faisant se recouvrir, comme les écailles d'un poisson. À chaque recouvrement il
-décide ==de combien la plaque du dessus mord sur celle du dessous==. Trop :
-l'armure durcit, et l'homme sera épuisé avant le soir. Trop peu : la plaque se
-soulève dès que le bras monte.
-
-Toute sa journée est dans cette décision-là. Et la chose qu'il décide porte un
-nom.
-
-> Un **dèvèq** n'est pas un défaut de l'armure. ==C'est ce qui en fait une
-> armure.== Une plaque pleine protège parfaitement un homme qui ne bouge pas.
-
 ## Ce que le mot dit
 
-**dèvèq** (דֶּבֶק) : ==l'endroit où deux choses sont tenues ensemble==. Le nom sort du verbe **dāvaq**, tenir contre. Et il faut garder la différence,
-parce que le français n'a pas deux mots pour la porter : ==le verbe dit que ça
-tient, le nom dit où==.
+**Dèvèq** (דֶּבֶק) est tiré du verbe **dāvaq**, coller, tenir contre. Le verbe dit que deux choses tiennent. ==Le nom dit l'endroit où elles tiennent : la jointure.==
 
-## Trois occurrences, deux ateliers
+La Bible hébraïque ne l'emploie que trois fois, et deux fois pour raconter la même scène.
 
-Le témoin ne donne ce nom que ==trois fois==, et deux d'entre elles sont ==le même
-verset raconté deux fois== — la mort d'un roi, reprise plus tard par un autre
-livre (*1 Rois* 22:34 ; *2 Chroniques* 18:33). Il reste donc, en tout et pour
-tout, ==deux emplois==.
+## La flèche
 
-L'un est ==au pluriel== : les *dəvāqīm* d'une cuirasse, là où une flèche tirée
-sans viser trouve le roi d'Israel.
+Un roi de Yisřāʾél part à la guerre. On lui a annoncé qu'il n'en reviendrait pas, alors il se déguise en simple soldat. « *Un homme tira de l'arc sans viser, et il frappa le roi de Yisřāʾél entre les* dəvāqīm *et la cuirasse* » (*bén ha-dəvāqīm ū-vén ha-shiřyān* / בֵּין הַדְּבָקִים וּבֵין הַשִּׁרְיָן), 1 Rois 22:34. Le même récit revient en 2 Chroniques 18:33.
 
-> בֵּין הַדְּבָקִים וּבֵין הַשִּׁרְיָן
+Que sont ces *dəvāqīm* ? On ne le sait pas exactement. Ce sont sans doute les endroits où les pièces de l'armure se rejoignent, ou une pièce qui s'y attache.
 
-L'autre est ==au singulier== : la soudure d'un fondeur, qu'il regarde et qu'il
-déclare **tōv** (*la-dèvèq* / לַדֶּבֶק, *Ésaïe* 41:7).
+L'archéologie aide à se représenter la chose. Au Proche-Orient, quelques siècles plus tôt, les guerriers sur char portaient une armure d'écailles : de petites plaques de bronze ou de cuir, lacées en rangées et fixées sur un vêtement. L'homme peut bouger, et c'est le but. Mais une flèche venue de biais peut se glisser sous une plaque, et la jonction de la manche est fragile.
 
-==Et le nombre n'est pas un accident.== Une cuirasse a des centaines de jonctions
-pour une seule fonction ; une pièce coulée en a une. Le mot suit la chose.
+==Le roi était caché, protégé, et la flèche n'était pour personne.== Elle a trouvé la jointure.
 
-## Ce que la soudure oblige à préciser
+## L'atelier
 
-Le fondeur, lui, a mis quelque chose entre les deux morceaux : de l'étain. Sa
-jonction est ==une matière==, quand celle de l'armurier n'est ==qu'un
-recouvrement==.
+L'autre emploi est dans Ésaïe. Des artisans travaillent ensemble et s'encouragent. On y voit d'ordinaire la fabrication de la statue d'un dieu. L'un lisse au marteau, l'autre frappe l'enclume. L'un d'eux « *dit du* **dèvèq** : *il est* **tōv** » (*ʾoméř la-dèvèq tōv hūʾ* / אֹמֵר לַדֶּבֶק טוֹב הוּא), Ésaïe 41:7.
 
-L'hébreu emploie pourtant le même mot pour les deux. Il faut donc dire avec
-précision ce que ce mot nomme, ==et ce qu'il ne nomme pas==. Il ne nomme pas
-l'étain. Il nomme ==la jonction==, que l'étain se trouve la faire ou non :
-l'étain est ce ==par quoi== ça tient, le **dèvèq** est ==le fait que ça tienne, à
-un endroit==.
+On traduit d'ordinaire par « la soudure ». L'artisan regarde la jointure et la trouve bonne.
 
-C'est pourquoi « la colle » manquerait le mot de part en part. La colle est un
-produit : elle existe dans son pot, avant qu'on s'en serve, et on peut la montrer
-du doigt. ==On ne peut pas montrer du doigt un **dèvèq** qu'on aurait mis de
-côté== — il n'y en a que là où deux choses sont déjà l'une contre l'autre.
+Puis il ajoute des clous, « *pour qu'il ne branle pas* ». Si c'est bien d'une statue qu'il s'agit, la phrase est moqueuse : voilà un dieu qu'il faut clouer pour qu'il tienne debout.
 
-## On ne le nomme que lorsqu'on l'éprouve
+## Plus tard, la colle
 
-Pose les deux emplois côte à côte, et regarde ce que quelqu'un y fait.
-
-Dans le premier, une flèche ==trouve== le joint : un homme apprend où était la
-jonction en la traversant. Dans le second, un artisan ==juge== la sienne, et la
-déclare bonne avant de clouer la pièce pour qu'elle ne branle plus.
-
-Ni l'un ni l'autre n'est une description tranquille. ==Un joint qui fait son
-travail ne se voit pas== : on voit l'armure, on voit la statue. Le mot ne paraît
-dans le corpus qu'aux deux endroits où quelqu'un met une jonction à l'épreuve.
+Dans l'hébreu des rabbins, le mot a glissé de l'endroit vers le produit : **dèvèq** y désigne aussi la colle, celle qu'on met par exemple sur un piège à oiseaux. La Bible hébraïque n'a pas ce sens.
 
 ## Voir aussi
 
-**dāvaq**, le verbe dont il sort, et où l'on voit ce que « tenir contre » veut
-dire quand il n'y a plus de bronze en jeu. La ḥuqqāh des deux **kélīm** et du
-seuil, qui part de ces deux mêmes ateliers pour en tirer autre chose.
+**Dāvaq**, le verbe dont il sort : une langue collée au palais, un couple, un peuple et **YHWH**.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour les trois emplois.
+- ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée דֶּבֶק : la soudure en Ésaïe 41:7 ; pour 1 Rois 22:34, il écrit que le sens précis n'est pas établi, et pense à l'endroit où les parties de la cuirasse se joignent.
+- ==Jastrow==, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, à l'entrée דֶּבֶק, pour le sens de colle (Mishna, Shabbat 8:4).
+- [Thomas Hulit, *Late Bronze Age scale armour in the Near East*](https://etheses.durham.ac.uk/id/eprint/1006/), thèse de l'université de Durham, 2002 : la construction des armures d'écailles (résumé et pages 8 et 9), celles de Nuzi, vers 1475-1450 avant notre ère, et le verset de 1 Rois 22:34 (page 59 : la jonction des manches, les coups de biais).
 
 ## Formes
 

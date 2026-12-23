@@ -10,23 +10,35 @@
 
 ## Le shém
 
-De *tsél* (*tsél* / צֵל) — l'ombre. Et l'ombre, dans ce monde-là, n'est pas la part sombre de quelque chose. Sous ce climat, l'ombre est ==ce qui protège==. Elle est la condition pour tenir la journée, ce qu'on cherche à midi, ce qui rend un lieu habitable. Se tenir *à l'ombre de quelqu'un*, dans cette langue, veut dire ==être sous sa garde== — et le corpus emploiera l'image pour **YHWH** lui-même.
+*Tsillāh* (*Tsillāh* / צִלָּה) fait entendre *tsél* (*tsél* / צֵל), ==l'ombre==.
 
-Le français fait de l'ombre un manque de lumière. L'hébreu en fait ==un abri==.
+Pense à midi, en plein été, sans un arbre. L'ombre, dans ce pays, ce n'est pas la tristesse. ==C'est l'abri.== Quand [[Lōt]] défend ses hôtes, il dit qu'ils sont venus « *à l'ombre de mon toit* » (*Genèse* 19:8). Et un psaume dit au voyageur : « **YHWH** *est ton ombre* » (*Psaumes* 121:5).
 
-## L'ombre qui enfante le tranchant
+## La seconde ʾishshāh
 
-Seconde des deux **ʾishshāh** de [[Lamekh-fils-de-Metoushael|Lèmèkh]], nommée après [[ʿĀdāh]]. Comme elle, son **shém** dit une qualité perçue et non une fonction. Elle enfante [[Tūval-Qayin]], celui qui aiguise tout instrument de bronze et de fer, et [[Naʿămāh]], dont on ne dit rien.
+[[Lamekh-fils-de-Metoushael|Lèmèkh]] a deux **nāshīm**, [[ʿĀdāh]] et Tsillāh. La première est la mère de ceux qui vivent sous la tente et de ceux qui font de la musique. Voici les enfants de la seconde :
 
-Posez les deux faits l'un contre l'autre : ==celle dont le nom dit l'abri met au monde celui qui donne aux hommes les lames==. Le texte n'établit aucun lien, et il serait imprudent d'en fabriquer un — mais il a mis ces mots-là dans cette phrase-là, et le lecteur hébreu les entendait tous les deux.
+> « *Tsillāh, elle aussi, enfanta : [[Tūval-Qayin]], qui forge tout outil de bronze et de fer. Et la sœur de [[Tūval-Qayin]] était [[Naʿămāh]].* » (*Genèse* 4:22)
 
-C'est devant elle et devant [[ʿĀdāh]] que son **ʾīsh** chante avoir tué pour une blessure. Les deux femmes dont les noms disent ==la parure et la protection== écoutent le premier poème de sang du corpus.
+==Celle dont le nom dit l'abri est la mère du premier forgeron.== C'est l'ONT qui rapproche les deux. Le texte ne le fait pas, mais les deux mots sont là, dans la même phrase.
+
+## Ce qu'elle entend
+
+Le verset suivant, leur mari prend la parole, et il s'adresse à elles :
+
+> « [[ʿĀdāh]] *et Tsillāh, écoutez ma voix.* » (*Genèse* 4:23)
+
+Il a tué un homme pour une blessure, un jeune pour une meurtrissure. C'est à deux femmes qu'il le dit, celle dont le nom évoque la parure et celle dont le nom évoque l'abri. On ne sait rien d'elles après ce chant.
 
 ## Voir aussi
 
-Sa maison : [[Lamekh-fils-de-Metoushael|Lèmèkh]] son **ʾīsh**, [[ʿĀdāh]] l'autre **ʾishshāh**, [[Tūval-Qayin]] et [[Naʿămāh]] ses enfants.
+Sa maison : [[Lamekh-fils-de-Metoushael|Lèmèkh]], [[ʿĀdāh]], et ses enfants [[Tūval-Qayin]] et [[Naʿămāh]].
 
-Ce que son **shém** touche : celui d'[[ʿĀdāh]] et celui de [[Naʿămāh]] — les trois femmes de cette lignée, nommées par ce qu'elles sont.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît trois fois, *Genèse* 4:19, 4:22 et 4:23.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, page 118, qui rattache le nom à *tsél*, l'ombre, et le met en face de celui d'ʿĀdāh.
+- [*Bereshit Rabbah*, 23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2), où un sage l'explique déjà par l'ombre : elle se tenait à l'ombre de son mari.
 
 ## Source
 

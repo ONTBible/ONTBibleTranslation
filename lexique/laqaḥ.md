@@ -7,58 +7,49 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Ce que le mot dit
+## Derrière le troupeau
 
-Un homme est derrière ses bêtes, ou sous un arbre, ou dans un pressoir. Il ne
-demandait rien.
+ʿĀmōs parle trop fort, et le **kohén** de [[Bet-ʾEl|Béth-ʾÉl]] lui ordonne de rentrer chez lui. Il répond :
 
-Ce qui suit ne lui est pas ==proposé==.
+> « *Je ne suis pas* **nāvīʾ**, *je ne suis pas fils de* **nāvīʾ**. *Je suis bouvier et je soigne des sycomores. Et* **YHWH** *m'a* **lāqaḥ** *de derrière le troupeau, et* **YHWH** *m'a dit : va, parle en* **nāvīʾ** *à mon peuple Yisřāʾél.* » (Amos 7:14-15)
 
-**Lāqaḥ** (לָקַח) veut dire ==prendre, saisir, emmener==. C'est un mot ordinaire. On l'emploie pour prendre du bois, prendre une femme,
-prendre une ville. Rien d'exalté : ==quelqu'un tend la main et prend==.
+**Lāqaḥ** (לָקַח), c'est ==prendre==. Tendre la main, saisir, emmener.
 
-Et c'est précisément parce qu'il est ordinaire qu'il porte ce qu'il porte.
-L'hébreu ne réserve pas un vocabulaire spécial à la constitution d'un **nāvīʾ**.
-Il emploie ==le verbe de tous les jours==, et cela dit ce qu'il faut : ==il n'y
-a pas eu de négociation==.
+## Un verbe de tous les jours
 
-## Ce que le mot refuse
+Le mot n'a rien de solennel. On **lāqaḥ** de l'eau, du bois, une ville. Un homme **lāqaḥ** une **ʾishshāh** : il se marie. L'hébreu l'emploie près de mille fois.
 
-Nous avons plusieurs façons d'adoucir cela, et le français les propose toutes.
+Et c'est ce verbe-là, sans rien d'exalté, qui sert quand **YHWH** met la main sur quelqu'un.
 
-==« Appeler ».== Un appel se décline. Il suppose quelqu'un qui écoute et qui
-répond, donc une part d'initiative laissée au second.
+- L'**ʾādām**, pris et posé dans le jardin (Genèse 2:15).
+- [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] : « *et il ne fut plus, car* **ʾĔlohīm** *l'avait* **lāqaḥ** » (Genèse 5:24).
+- Dāwid, « *pris au pâturage, de derrière le troupeau* », presque les mots de ʿĀmōs (2 Samuel 7:8).
+- Les fils de Léwī, pris du milieu de leurs frères pour le service de la tente (Nombres 18:6).
+- Tout un peuple : « *je vous* **lāqaḥ** *pour moi comme peuple* » (Exode 6:7).
 
-==« Choisir ».== Un choix suppose des candidats, une comparaison, un mérite —
-==tout un ordre de raisons== auquel l'hébreu ne fait aucune place.
+## Appelé, choisi, pris
 
-==« Susciter ».== Trop doux : on suscite une vocation, on ne saisit pas quelqu'un.
+L'hébreu a aussi un mot pour appeler, *qāřāʾ*, et un mot pour choisir, *bāḥař*. Il les emploie, et parfois à côté du nôtre : « *il choisit Dāwid son serviteur, et il le* **lāqaḥ** *des enclos du troupeau* » (Psaume 78:70).
 
-Le **lāqaḥ** ne fait rien de tout cela. ==Il prend.==
+Les trois ne disent pas la même chose. On répond à un appel. On choisit entre plusieurs. **Lāqaḥ** montre le geste : une main, et quelqu'un qui n'est plus là où il était.
 
-## Ce que ça décide du nāvīʾ
+## Et si l'on ne veut pas ?
 
-De là suit ce qui distingue un **nāvīʾ** de ce que nous appelons un métier.
+Être pris n'empêche pas de parler. [[Mosheh|Moshèh]] discute longtemps, jusqu'à dire : « *envoie donc qui tu voudras* » (Exode 4:13). Yiřməyāhū proteste qu'il est trop jeune (Jérémie 1:6). Yəshaʿyāhū, au contraire, lève la main : « *me voici, envoie-moi* » (Ésaïe 6:8). Yōnāh prend un bateau dans l'autre sens (Jonas 1:3).
 
-Son identité ne vient pas de ce qu'il fait, ni de ce qu'il sait, ni d'une
-formation reçue. ==Elle vient d'avoir été saisi==, et elle ne dépend donc de rien
-qu'il puisse acquérir ou perdre.
+Mais aucun ne s'est nommé lui-même. L'ONT en tire une lecture : ==le **nāvīʾ** est saisi avant de faire quoi que ce soit==. Ce qu'il est ne vient ni d'une école ni d'une famille ; ʿĀmōs le dit de lui en toutes lettres.
 
-> ==Le **nāvīʾ** est avant de faire.==
+Sa parole, elle, peut se tromper. Un soir, Nāthān encourage Dāwid à bâtir une maison pour **YHWH** ; la nuit même, il est repris, et il doit revenir dire le contraire (2 Samuel 7:3-5). Il reste **nāvīʾ**.
 
-C'est aussi ce qui explique une chose qui déconcerte : il peut ==se tromper sur
-une parole particulière== sans cesser d'être **nāvīʾ**. Son identité tient à la
-saisie, ses paroles restent vérifiables. ==L'être est invariant, les actes sont
-contrôlables.==
+## Voir aussi
 
-Et cela le met en tension avec toute institution. Un homme qui ne tient sa place
-de personne ==ne se range pas dans une hiérarchie== — il n'est redevable à aucune
-structure de ce qu'il est.
+**nāvīʾ**, celui qui est pris pour porter une parole. **shālīaḥ**, l'envoyé. *qāřāʾ*, appeler et nommer. *nāthan*, donner, le geste inverse.
 
-## Une note de graphie
+## D'où nous le savons
 
-On écrit parfois « lakach ». C'est deux fautes en un mot : le ==qof== (ק) se rend
-`q`, et la finale est un ==het== (ח), donc `ḥ`. La forme juste est **lāqaḥ**.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y paraît 966 fois. Les scènes citées ici y ont été relues, chacune à son verset.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לָקַח : « prendre », dans la main, avec soi, pour épouse, de force ; et le sens « enlever », pour Ḥănōkh et ʾÉliyyāhū.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée לקח : le même verbe en phénicien, en ougaritique (*lqḥ*) et en akkadien (*leqû*).
 
 ## Formes
 

@@ -8,32 +8,42 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Ce que le mot dit
+## L'heure du puits
 
-Regarde la lumière baisser. Ce n'est pas qu'il y ait moins à voir — c'est que les choses ==cessent de se découper==. L'arbre et la colline deviennent une même masse ; le chemin et le champ se rejoignent.
+Le soleil descend. Hors de la ville, près du puits, un voyageur fait agenouiller ses chameaux. « *C'était l'heure du soir, l'heure où sortent celles qui puisent* » (*Genèse* 24:11). La chaleur tombe, et les femmes viennent chercher l'eau.
 
-C'est exactement ce que la racine dit. *ʿÈřèv* (עֶרֶב) vient de עָרַב — ==mêler, brouiller, se confondre==. La même racine donne le mot de ce qui est mélangé, et celui du ==ramassis== d'hommes de toutes origines qui sort de Mitsřayim.
+Ce moment s'appelle *ʿèřèv* (עֶרֶב). ==Le mot dit le coucher du soleil.== L'akkadien, la langue de Babylone, a le même verbe : *erēbu*, entrer. Le soir, le soleil « entre », et l'expression *ereb šamši*, l'entrée du soleil, veut dire à la fois le couchant et l'ouest. En arabe, *gharb* est l'occident.
 
-Le soir hébreu n'est donc pas « la fin du jour ». C'est ==le moment où les limites se dissolvent==.
+On lit parfois que *ʿèřèv* veut dire « mélange », parce que tout se confond quand la nuit vient. L'image est belle. Il existe bien un mot écrit pareil qui veut dire un mélange : la foule de toutes origines qui sort de [[Mitsrayim|Mitsřayim]] (*Exode* 12:38). Mais les dictionnaires y voient ==une autre racine==.
 
-## Et son opposé exact
+## Le jour commence le soir
 
-Cherche maintenant ce que fait *boqèř*, le matin : sa racine veut dire ==fendre==. Le matin ne ramène pas la lumière — il ==redécoupe==.
+« *Il y eut un soir, il y eut un matin* » (*Genèse* 1:5). La phrase revient six fois dans le premier chapitre, et ==le soir y est toujours nommé d'abord==.
 
-- *ʿèřèv* (עֶרֶב) — mêler, brouiller : les contours se perdent
-- *boqèř* (בֹּקֶר) — fendre, discerner : les contours reviennent
+Le calendrier des fêtes compte de la même façon. Pour le jour des Kippourim, il est écrit : « *D'un soir à l'autre soir, vous observerez votre* shabbāth » (*Lévitique* 23:32). Et quand Néhémie veut protéger le *shabbāth*, il fait fermer les portes de la ville la veille, dès que l'ombre y descend (*Néhémie* 13:19).
 
-C'est un couple, et il n'est pas décoratif. Dans un monde où exister c'est ==avoir une place distincte==, le soir et le matin ne sont pas deux heures : ce sont ==deux états de la distinction== elle-même.
+Le premier chapitre va aussi de l'obscurité à la lumière. L'ONT aime y voir le mouvement du récit entier. Mais le texte ne l'explique pas : il compte les jours, simplement.
 
-## Pourquoi le corpus les nomme dans cet ordre
+## Ce que le soir termine
 
-La formule du récit d'ouverture dit ==le soir, puis le matin==. On y a vu une bizarrerie de calendrier, et c'est plus profond. L'ordre suit ce que fait la journée : on part du ==mêlé== et l'on va vers le ==distinct==. Chaque jour du récit refait, en petit, le geste qui fonde le récit entier — quelque chose passe de l'indistinct à l'ordonné.
+Le soir ferme des choses. Celui qui a touché certaines bêtes mortes est *tāméʾ* « *jusqu'au soir* » (*Lévitique* 11:24) : il ne peut pas approcher de ce qui est **qodèsh**. Le soleil se couche, et l'interdit tombe.
 
-Le mot du commencement, *tohū wā-vohū*, dit d'ailleurs la même chose : ==sans ordre ni fonction ni habitant==. Le soir en est l'écho quotidien.
+Il règle aussi le travail. Un psaume décrit la journée du monde : la nuit, les bêtes de la forêt remuent ; au matin, elles rentrent ; alors l'homme sort « *à son ouvrage, jusqu'au soir* » (*Psaumes* 104:20-23). ==Les bêtes et l'homme se partagent la terre à tour de rôle.==
 
-## Ce sur quoi cette fiche repose
+## Entre les deux soirs
 
-*Bə-řéʾshīth* 1, où la formule revient six fois, toujours la même. La racine עָרַב est attestée pour le mélange bien au-delà du soir.
+L'agneau de la Pâque est égorgé *bén hā-ʿařbāyim*, « *entre les deux soirs* » (*Exode* 12:6). Le mot y porte la terminaison des choses qui vont par deux, comme les yeux ou les mains. On pense d'ordinaire au temps qui sépare le coucher du soleil et la nuit. ==Mais le verset ne l'explique pas==, et les avis ont été nombreux.
+
+## Voir aussi
+
+*boqèř*, le matin, son vis-à-vis. *yōm*, le jour que les deux font ensemble.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 134 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֶרֶב : le soir, à l'origine le coucher du soleil. Le mot du mélange y a une autre entrée. « Entre les deux soirs » : sans doute entre le coucher du soleil et la nuit.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la racine ערב I, se coucher : l'akkadien *erēbu*, entrer, et l'arabe *gharb*, l'occident.
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume E, 1958, pages 258-259, aux entrées *erbu* et *erēbu* : le coucher du soleil, l'ouest ; entrer.
 
 ## Formes
 

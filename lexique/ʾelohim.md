@@ -10,21 +10,50 @@
 
 ## Ce que le mot dit
 
-Imagine qu'on te fasse visiter un bâtiment vide. Les murs sont montés, les salles distribuées, tout est propre — et rien ne fonctionne : aucune porte n'a de clé, personne n'a de bureau, on ne sait pas ce qui se décide où. Pour un homme du Proche-Orient ancien, ce bâtiment ==n'existe pas encore==. Il est là, il n'est rien. Il commencera d'exister le jour où chaque pièce aura un office et chaque office quelqu'un pour le tenir.
+Imagine qu'on te fasse visiter un bâtiment vide. Les murs sont montés, les salles distribuées, tout est propre — et rien ne fonctionne : aucune porte n'a de clé, personne n'a de bureau, on ne sait pas ce qui se décide où. Il est là, et il ne sert encore à rien. Il commencera d'exister pour de bon le jour où chaque pièce aura un office, et chaque office quelqu'un pour le tenir.
 
-Garde cette image : c'est avec elle qu'on peut lire la première page.
+Garde cette image. C'est ainsi que l'ONT lit la première page, à la suite de John Walton : pour les peuples du Proche-Orient ancien, une chose existe quand elle a sa place et son rôle dans un ensemble ordonné.
 
-Elle ne raconte pas la fabrication d'une matière. Aucune matière première n'y est jamais mentionnée — pas une fois, et personne dans le texte ne s'en étonne, parce que la question « d'où vient l'étoffe du monde » est une question grecque posée mille ans plus tard. Ce que fait ==**ʾĔlohīm**== (*ʾĔlohīm* / אֱלֹהִים) est autre chose : il ==sépare==, il ==délimite==, il ==nomme==, il ==assigne==. Le premier jour ne fabrique pas de la lumière : il institue l'alternance du jour et de la nuit, c'est-à-dire le temps. Le verbe dont ==**ʾĔlohīm**== est le sujet exclusif, **bāřāʾ**, ne veut pas dire produire — il veut dire ==inaugurer dans l'existence fonctionnelle==, comme on ouvre un bâtiment en distribuant ses clés.
+## Ce que fait ʾĔlohīm
 
-Et à chaque étape, la même formule tombe : ==**ʾĔlohīm**== examina, et **tōv**. Ni « c'était beau » ni « c'était bien » — cela ==tient son office==. Un outil est **tōv** quand il coupe.
+La première page ne dit pas de quoi le monde est fait. Elle dit ce que fait ==**ʾĔlohīm**== (*ʾĔlohīm* / אֱלֹהִים) : il ==sépare==, il ==nomme==, il ==installe==, il ==assigne==. Le premier jour, il sépare la lumière de la ténèbre, puis il les nomme « jour » et « nuit » (Genèse 1:4-5). Ce qui commence là, c'est ==le temps==.
 
-Suis alors le récit jusqu'à son septième jour, et regarde ce qui s'y passe. On a délimité les domaines, installé les luminaires qui règlent les temps, peuplé chaque domaine de ce qui l'habite, placé l'image du souverain au centre — puis ==**ʾĔlohīm**== ==cesse et prend résidence==. Dans tout le Proche-Orient ancien, un dieu qui se repose dans un temple ne se délasse pas d'un effort : il vient y siéger et gouverner. Ce n'est pas un jour de sieste, c'est un jour d'intronisation. Et le bâtiment qu'on visitait n'était pas une usine : c'était un ==Temple==, et il vient d'entrer en service.
+Un verbe lui est réservé, *bāřāʾ*. Dans tout le texte hébreu, sous sa forme simple, aucun homme n'en est jamais le sujet, et le verset ne dit jamais avec quoi. L'ONT le rend par « orchestrer » : ==faire entrer une chose dans son office==, comme on ouvre un bâtiment en distribuant ses clés.
 
-Reste la forme du mot, qui déroute. ==**ʾĔlohīm**== est un ==pluriel== — la terminaison *-im* est celle de *mayim*, les eaux, de *shāmayim*, les cieux. Pourtant les verbes qu'il gouverne sont au singulier : *ʾĔlohīm bāřāʾ*, « il orchestra », jamais « ils orchestrèrent ». L'hébreu ne s'en explique nulle part et ne s'en trouble jamais : la langue dispose d'un pluriel qui dit la plénitude et non le nombre, la totalité d'une puissance tenue par un seul. Y lire un reste de polythéisme mal effacé, ou une trinité annoncée, c'est poser sur le texte deux questions qu'il n'a pas.
+Et la même formule revient sept fois : ==**ʾĔlohīm**== examina, et c'était **tōv**. Elle ne dit pas « c'était beau ». Elle dit : cela ==tient son office==. Le deuxième jour, elle manque ; le texte ne dit pas pourquoi.
 
-Au chapitre suivant, un second nom paraît, accolé au premier : **YHWH** ==**ʾĔlohīm**==. L'architecte qui ordonnait le cosmos entier se met à pétrir le sol de ses mains, à souffler dans des narines, à planter un jardin et à s'y promener à la brise du jour. Un seul et même ==**ʾĔlohīm**==, dans ses deux dimensions — l'universel et le proche.
+## Le septième jour
 
-Une dernière chose, et elle te concerne. Dans ce Temple, l'être humain est déclaré **tsèlèm** d'==**ʾĔlohīm**== : la statue qu'un roi antique dressait dans une province lointaine pour y signifier sa présence et son autorité. Ce qui te sépare de l'animal n'est donc pas une âme — cette catégorie n'existe pas ici — mais ==une charge==. Tu es le représentant en poste, dans le sanctuaire dont tu as la garde.
+Les domaines sont délimités, les luminaires règlent les temps, chaque domaine a ses habitants. Alors ==**ʾĔlohīm**== ==cesse== (Genèse 2:2).
+
+Chez les voisins, un dieu ne se repose pas n'importe où : il se repose ==dans son temple==. Dans le grand poème de [[Bāvèl]], les dieux remercient leur roi en lui bâtissant un sanctuaire, et ils disent : « *nous y trouverons le repos* ». L'hébreu parle de même. **YHWH** dit de Tsiyyōn : « *c'est ici mon lieu de repos pour toujours, ici je siégerai* » (Psaumes 132:14).
+
+Se reposer, pour un roi, c'est donc ==prendre place et gouverner==. Beaucoup de lecteurs voient ainsi dans la première page l'entrée en service d'un ==Temple==, qui est le monde entier. *Genèse* 1 n'emploie pas le mot. Mais Ésaïe le dit presque : « *les **shāmayim** sont mon trône, et l'**ʾèřèts** mon marchepied ; quelle est la maison que vous me bâtiriez, et quel est le lieu de mon repos ?* » (Ésaïe 66:1). L'ONT suit cette lecture.
+
+## Un pluriel qui agit seul
+
+La forme du mot déroute. ==**ʾĔlohīm**== porte la terminaison du pluriel, *-īm*, celle de *məlākhīm*, « des rois ». Pourtant le verbe est au singulier : *bāřāʾ ʾĔlohīm*, « il orchestra », et non « ils orchestrèrent ».
+
+Les grammairiens parlent d'un pluriel ==de plénitude== : il ne compte pas, il rassemble en un seul toute la puissance que le mot désigne. Quelques versets mettent tout de même le verbe au pluriel, ainsi à Béth-ʾÉl : « *là s'étaient découverts à lui les* ʾĔlohīm » (Genèse 35:7). On en discute encore.
+
+Le même mot sert d'ailleurs pour d'autres que lui. Ce sont « *d'autres* ʾĕlohīm » que la première Parole interdit (Exode 20:3). Et quand la femme de ʿÉn-Dōř voit monter Shəmūʾél de chez les morts, elle dit : « *je vois des* ʾĕlohīm *qui montent de la terre* » (1 Samuel 28:13). Le mot nomme le plus souvent ==ce qui dépasse la condition des humains== ; le verbe et le récit disent de qui l'on parle.
+
+## Le lointain et le proche
+
+Au chapitre suivant, un second nom vient devant le premier : **YHWH** ==**ʾĔlohīm**==. Celui qui ordonnait le cosmos entier se met à façonner l'**ʾĀdām** avec la poussière du sol, à souffler dans ses narines (Genèse 2:7), à planter un jardin et à s'y promener à la brise du jour (Genèse 3:8). C'est un seul et même ==**ʾĔlohīm**==.
+
+Une dernière chose, et elle te concerne. L'être humain est fait *tsèlèm* d'==**ʾĔlohīm**== (Genèse 1:27). Un *tsèlèm*, c'est d'abord ==une statue==. Des rois d'Assyrie en laissaient une chez les peuples qu'ils soumettaient : l'un d'eux raconte qu'il a dressé « *une grande statue de ma royauté* » dans la capitale du vaincu.
+
+La statue disait, là où le roi n'était pas : ==ici, c'est lui qui règne==. Tu portes donc une charge. Tu es son représentant, en poste dans le lieu dont tu as la garde.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît environ 2 600 fois. Tous les emplois de *bāřāʾ* y ont été regardés un par un.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֱלֹהִים. Ils y rangent les dieux des nations, les êtres célestes, l'ombre de Shəmūʾél, puis le Dieu de Yisřāʾél.
+- [Gesenius, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/124._The_Various_Uses_of_the_Plural-form), paragraphe 124, sur ce pluriel. Il juge très improbable qu'il soit un reste de polythéisme. Le paragraphe 145 traite des quelques verbes au pluriel.
+- John H. Walton, « Creation in Genesis 1:1–2:3 and the Ancient Near East », *Calvin Theological Journal* 43, 2008, pages 48 à 63. Exister, c'est avoir une fonction : pages 56-57. Le repos des dieux dans leur temple : pages 60-61.
+- [*Enūma eliš*, le poème babylonien de la création](https://www.ebl.lmu.de/corpus/L/1/2/SB/VI), tablette VI, vers 51 à 54, dans l'édition de l'Electronic Babylonian Library.
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Ṣ, page 80, à l'entrée *ṣalmu*, « statue ». Brown, Driver et Briggs y reconnaissent le *tsèlèm* hébreu. La phrase citée est de Salmanasar III.
 
 ## Source
 

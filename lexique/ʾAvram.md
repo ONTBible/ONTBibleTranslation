@@ -11,51 +11,59 @@
 
 ## Le shém
 
-(*ʾAvřām* / אַבְרָם) — de *ʾāv* (אָב), le père, et d'une racine qui dit ==la hauteur==. Soit ==père élevé==, ou *père de hauteur*. C'est un nom de dignité, et il faut voir vers où il pointe : ==vers celui qui le porte==. Il dit son rang, sa position, ce qu'il est. Un homme s'appelle ainsi et l'on sait ce qu'il vaut dans sa maison.
+(*ʾAvřām* / אַבְרָם). Deux morceaux : *ʾāv* (אָב), le père, et *řām* (רָם), ==élevé==.
 
-Retenez cela, parce que c'est exactement ce qui va lui être retiré.
+On peut les lire de deux façons. « Père élevé », et le nom parle de l'homme. Ou « le Père est élevé », et il parle d'un dieu qu'on appelait Père. ==Les deux lectures se défendent.== Le texte n'explique pas ce nom-là. Il expliquera celui qui le remplace.
 
 ## Celui à qui il est dit de partir
 
-Le corpus l'introduit par deux mots dont il ne lève pas l'ambiguïté : *lèkh-ləkhā* — va pour toi, va vers toi, va-t'en. Ce qu'on lui demande de quitter est énuméré dans l'ordre du resserrement : son pays, sa parenté, la maison de son père. On va du plus large au plus intime, et le dernier terme est le vrai : ==la maison du père==, c'est-à-dire tout ce qui donnait son nom un sens.
+La parole tombe sans préparation : *lèkh-ləkhā*, « *va vers toi-même* » (*Genèse* 12:1). *Lèkh*, « va », aurait suffi. Le verset ajoute *ləkhā*, « à toi ». Le Zohar y entend : « *pour te connaître toi-même, et te redresser* ».
 
-Il part sans qu'on lui dise où. Le texte ne dit pas qu'il croit — il dit qu'il ==va==.
+Ce qu'il doit quitter se resserre à chaque mot : sa terre, sa parenté, ==la maison de son père==. On commence par le plus large, on finit par la porte de chez soi.
 
-## Ce qu'il fait, et qui n'est pas édifiant
+On ne lui dit pas où il va. Le texte ne dit pas non plus ce qu'il ressent. Il dit : « *et ʾAvřām alla* ». Il avait soixante-quinze ans (*Genèse* 12:4).
 
-Tenez-vous dans le récit plutôt que devant le personnage.
+## Ce qu'il fait, et qui n'est pas toujours beau
 
-Une famine arrive, il descend vers [[Mitsřayim]], et il fait passer sa **ʾishshāh** pour sa sœur ==parce qu'il a peur d'être tué==. Le texte l'enregistre sans commentaire. Il le fera une seconde fois.
+Une famine vient, il descend en [[Mitsřayim]]. Et là, il a peur d'être tué à cause de [[Sarai|Sāřay]], qui est belle. Alors il lui demande de se dire sa sœur (*Genèse* 12:11-13). Le texte ne l'excuse pas. ==Il recommencera==, en *Genèse* 20, sous son nouveau nom.
 
-Il laisse [[Lōt]] choisir le premier, et [[Lōt]] prend le meilleur. Il lève trois cent dix-huit hommes de sa maison pour aller reprendre ce même [[Lōt]] à quatre rois, et il gagne. Puis il refuse le butin, ==pour que nul ne puisse dire qu'un homme l'a enrichi==.
+Puis on le voit autrement. Il laisse [[Lōt]] choisir sa terre le premier (*Genèse* 13:9). Quand [[Lōt]] est fait prisonnier, il prend trois cent dix-huit hommes de sa maison, poursuit quatre rois, et ramène tout le monde (*Genèse* 14:14-16). Le roi de [[Sedom|Sədom]] lui offre le butin. Il refuse tout, « *du fil à la courroie de sandale* », ==pour que personne ne puisse dire : c'est moi qui ai enrichi ʾAvřām== (*Genèse* 14:23).
 
-Le corpus ne fait pas de lui un modèle. Il fait de lui ==quelqu'un à qui il arrive quelque chose==.
+La peur et la grandeur sont dans le même homme, à deux chapitres d'écart.
 
-## La Bəřīth, tant qu'il est encore ʾAvřām
+## La nuit de la Bəřīth
 
-C'est en *Bə-řéʾshīth* 15, et c'est capital : ==tout est déjà donné avant que son **shém** ne change==.
+En *Genèse* 15, il s'appelle encore ʾAvřām. Il est mené dehors, sous les étoiles : compte-les, si tu peux. Et il **ʾĕmūnā** en **YHWH**, il pose son poids sur lui. Cela lui est compté comme **tsədāqāh** (*Genèse* 15:5-6).
 
-Il est mené dehors et invité à compter les étoiles. Il ==**ʾĕmūnā**== en **YHWH** — il s'appuie, il pose son poids — et cela lui est compté à **tsədāqāh**.
+Ensuite viennent les bêtes fendues en deux. *Jérémie* 34:18 montre ce que faisaient les hommes en pareil cas : ==ils passaient entre les morceaux==, et celui qui rompait la **bəřīth** risquait le sort de la bête.
 
-Puis vient la **Bəřīth** entre les morceaux. Les bêtes sont fendues, la nuit tombe, une torpeur le prend — la même que celle de *Bə-řéʾshīth* 2 —, et ==**YHWH** seul passe entre les pièces==. ʾAvřām dort. Rien ne lui est demandé.
-
-Une **bəřīth** de ce monde se scelle en marchant ==tous les deux== entre les morceaux : *que je devienne comme ces bêtes si je romps*. Ici l'un des deux dort, et l'autre passe seul. ==L'engagement ne dépend pas de lui==, et c'est pourquoi il tiendra.
+Mais ici, une **tařdémāh** tombe sur lui. La nuit est là. Et ce qui passe entre les morceaux, c'est « *un four fumant et une torche de feu* » (*Genèse* 15:17). ==ʾAvřām n'y passe pas.== Ramban, au treizième siècle, le dit ainsi : c'est la présence de **YHWH** qui a passé entre les morceaux. Et la phrase suivante ne demande rien à ʾAvřām : « *à ta descendance j'ai donné cette terre* » (15:18). ==Un seul s'est engagé.==
 
 ## Où ce nom s'arrête
 
-En *Bə-řéʾshīth* 17, **ʾÉl Shadday** lui apparaît et reformule son **shém**. *ʾAvřām* cesse d'exister — le corpus ne l'emploie plus jamais après ce verset. Ce n'est pas un surnom qu'on ajoute. C'est ==le père élevé qui disparaît== pour que paraisse le père d'une multitude : le possessif particulier tombe, l'universel s'ouvre. Le même geste est fait au même moment sur [[Sarai|Sāřay]].
+En *Genèse* 17:5, il reçoit un autre **shém** : [[ʾAvřāhām]], « *car père d'une multitude de **gōyim** je te donne d'être* ». Désormais, le récit ne dit plus ʾAvřām.
 
-## Ce sur quoi cette fiche repose
+Le nom revient deux fois, bien plus tard, chez ceux qui se souviennent. *1 Chroniques* 1:27 : « *ʾAvřām, c'est [[ʾAvřāhām]]* ». Et *Néhémie* 9:7, dans une prière : « *tu as choisi ʾAvřām, tu l'as fait sortir d'[[ʾŪř Kasdīm]], et tu as mis son **shém** [[ʾAvřāhām]]* ».
 
-*Genèse* 11:26 à 17:4, où le nom cesse. La suite est chez [[ʾAvřāhām]].
+## Un nom gravé en Égypte
+
+À Karnak, le pharaon Shéshonq a fait graver la liste des lieux de sa campagne. C'était au temps du roi Řəḥavʿām, le fils de Shəlomoh. L'un d'eux, au midi du pays, se lit peut-être ==« le champ d'Abram »==. On ne sait pas s'il s'agit de lui. Mais le nom était connu dans la région.
 
 ## Voir aussi
 
 Ce qu'il devient : [[ʾAvřāhām]].
 
-Sa maison : [[Tèřaḥ]] son père, [[Sarai|Sāřay]] sa **ʾishshāh**, [[Lōt]] son neveu, [[Hāgāř]] la Mitsřīth.
+Sa maison : [[Tèřaḥ]] son père, [[Sarai|Sāřay]] son **ʾishshāh**, [[Lōt]] son neveu, [[Hāgāř]] la Mitsřīth.
 
-Ce que son histoire touche : la **Bəřīth**, l'**ʾĕmūnāh**, la **tsədāqāh**, **ʾÉl ʿÈlyōn** et le **kohén** [[Malkī-tsèdèq]].
+Ce que son histoire touche : la **bəřīth**, l'**ʾĕmūnāh**, la **tsədāqāh**, la **tařdémāh**, et le **kohén** [[Malkī-tsèdèq]].
+
+## D'où nous le savons
+
+- Zohar, [*Lèkh Ləkhā* 5:8](https://www.sefaria.org/Zohar%2C_Lech_Lecha.5.8) : *ləkhā* y est compris « *pour te connaître, et pour te redresser* ». Le livre paraît en Espagne au XIIIᵉ siècle.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît soixante et une fois : cinquante-neuf dans la *Genèse*, une dans les *Chroniques*, une dans *Néhémie*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אַבְרָם : « père élevé », ou « le Père est élevé ».
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 244 : la liste de Karnak, et la lecture « champ d'Abram », proposée par James Breasted.
+- [Ramban sur *Genèse* 15:17](https://www.sefaria.org/Ramban_on_Genesis.15.17) : la présence de **YHWH**, passée entre les morceaux.
 
 ## Source
 

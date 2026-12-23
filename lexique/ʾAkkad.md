@@ -10,21 +10,32 @@
 
 ## Le shém
 
-(*ʾAkkad* / אַכַּד) est la ville qui donnera son nom à ==l'empire akkadien de Sargon== — le premier grand empire sémitique de l'histoire.
+(*ʾAkkad* / אַכַּד) est une ville de [[Shinʿāř]]. La Bible ne la nomme qu'==une fois==, en Genèse 10:10, parmi les premières villes de [[Nimřod]]. On ne sait pas ce que veut dire son nom.
 
-## Un paradoxe que le corpus n'aplanit pas
+## La ville perdue
 
-Et c'est là que ce nom devient intéressant, parce qu'il crée ==une tension que le texte laisse debout==.
+Elle a pourtant donné le sien à tout un pays et à une langue, ==l'akkadien==. Au vingt-quatrième siècle avant notre ère, un roi nommé Sargon y règne. Depuis cette ville, sa dynastie tient un territoire si vaste qu'on y voit souvent le premier empire du monde.
 
-La ville fondatrice de la première grande puissance ==sémitique== est ici placée ==dans le domaine de [[Nimřod]]==, fils de [[Koush|Kūsh]], de la lignée de [[Ḥām]]. La table des nations ne cherche pas à harmoniser cela. ==Elle l'inscrit.==
+La ville est tombée, mais son nom a duré. Plus de quinze siècles plus tard, le roi d'Assyrie Asarhaddon se dit encore « *roi de Sumer et d'Akkad* ».
 
-C'est une des raisons pour lesquelles il faut se garder de lire ce chapitre comme une généalogie du sang. Il range les peuples ==tels qu'on les connaissait== — par langue, par territoire, par affinité politique — et il accepte les recouvrements que le réel produit. Un empire sémitique peut naître dans une ville rangée chez [[Ḥām]] : le corpus le note et continue.
+Et aujourd'hui, ==personne ne sait où elle était==. On la cherche le long du Tigre, entre Bagdad et Samarra. Le fleuve a changé de lit et l'a peut-être emportée.
+
+## Rangée chez Ḥām
+
+Les rois d'Akkad parlaient une langue sœur de l'hébreu, de celles qu'on appelle « sémitiques », d'après [[Shem-fils-de-Noaḥ|Shém]]. Or la Genèse place la ville ==chez [[Nimřod]]==, fils de [[Koush|Kūsh]], fils de [[Ḥām]].
+
+Le chapitre ne range donc pas les peuples comme nos savants rangent les langues. Il dit lui-même comment il procède : selon leurs familles, leurs langues, leurs pays et leurs **gōyim** (Genèse 10:20). Une ville y est placée ==avec celui qui l'a tenue==.
 
 ## Voir aussi
 
-Son domaine : [[Nimřod]] qui la tient, avec [[Bāvèl]] et [[ʾÈřèkh]], dans [[Shinʿāř]].
+[[Nimřod]] qui la tient, avec [[Bāvèl]] et [[ʾÈřèkh]], dans [[Shinʿāř]].
 
-La lignée qui la range : [[Koush|Kūsh]], [[Ḥām]] — et celle que son empire portera : [[Shem-fils-de-Noaḥ|Shém]].
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : un seul emploi.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אַכַּד : nom de ville et de pays, lieu incertain.
+- [*Archaeology*, « Capital of the World's First Empire »](https://archaeology.org/issues/may-june-2024/collection/capital-of-the-worlds-first-empire/lost-cities/), mai-juin 2024, pour les dates de Sargon (vers 2340-2285) et la recherche de la ville.
+- [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient_records_assyria2), 1927, volume II, n° 575, pour le titre d'Asarhaddon.
 
 ## Source
 

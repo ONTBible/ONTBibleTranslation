@@ -11,21 +11,43 @@
 
 ## Le shém
 
-(*Shəvāʾ* / שְׁבָא) est ==le pays de Saba== — les Sabéens de l'Arabie du Sud, maîtres des routes de l'encens. À distinguer de [[Sevaʾ|Səvāʾ]], son voisin dans la même lignée : ==deux **shém** proches, deux peuples distincts==.
+(*Shəvāʾ* / שְׁבָא), c'est ==Saba==, un royaume du midi de l'Arabie, dans le Yémen d'aujourd'hui. Il s'est enrichi par le commerce de l'encens et des parfums. Deux rois assyriens disent en avoir reçu de l'or, de l'encens et des chameaux, en 733 et en 715 avant notre ère.
 
-## Ce que le corpus en fait
+Ne le confonds pas avec [[Sevaʾ|Səvāʾ]], qui s'écrit avec un *s*.
 
-C'est de là que vient ==la Reine==, et le corpus en fait l'une de ses grandes images. *Məlākhīm ʾālèf* 10 : elle vient trouver Shəlomoh, portant ==de l'or, des épices et des pierres précieuses==, et elle vient pour l'éprouver par des énigmes. Ce qu'elle emporte en repartant, le texte le dit : elle a vu, et ==le souffle lui a manqué==. Ce voyage est ==la reconnaissance de la **Kāvōd** de **YHWH** par une puissance étrangère== — non par conquête, non par contrainte : par une souveraine qui vient voir et qui repart convaincue.
+## Trois fois dans les familles
 
-Et *Psaumes* 72:10 le reprend dans la vision : les rois de ==Shəvāʾ== et de [[Sevaʾ|Səvāʾ]] apporteront leurs présents. La fécondité de la lignée de [[Ḥām]] ==monte vers Yəřūshālayim avec ce qu'elle a==.
+Cherche-le dans la *Genèse*. Tu le trouves trois fois, avec trois pères différents :
+
+- fils de [[Raʿamah|Řaʿmāh]], dans la maison de [[Ḥam|Ḥām]] (10:7) ;
+- fils de [[Yoqtan|Yoqtān]], dans la maison de [[Shem-fils-de-Noaḥ|Shém]] (10:28) ;
+- petit-fils d'[[ʾAvraham|ʾAvřāhām]] (25:3).
+
+Est-ce un seul peuple, ou plusieurs ? Le texte ne le dit pas. Une explication est possible : des marchands s'installent partout, en Afrique, au septentrion de l'Arabie, et chaque région les compte parmi les siens.
+
+## La reine
+
+Un jour, la reine de Shəvāʾ entend parler de Shəlomoh. Elle vient avec ses chameaux, de l'or, des aromates et des pierres précieuses. Elle n'est pas venue vendre. ==Elle est venue lui poser des énigmes== (*1 Rois* 10:1-2).
+
+Il répond à tout. Elle regarde la maison, la table, les serviteurs, et « *il n'y eut plus en elle de* **řūaḥ** » (10:5). Elle en a le souffle coupé, dirait-on en français. L'hébreu dit presque la même chose.
+
+Puis elle parle, et c'est **YHWH** qu'elle bénit : il a fait de Shəlomoh un roi « *pour accomplir* **mishpāt** *et* **tsədāqāh** » (10:9). ==L'étrangère dit au roi à quoi sert un roi.==
+
+## L'encens ne suffit pas
+
+*Ésaïe* 60:6 voit revenir les chameaux de Shəvāʾ, avec l'or et l'encens. Mais *Jérémie* 6:20 pose une question plus dure, de la part de **YHWH** : « *à quoi bon l'encens qui vient de Shəvāʾ ?* » Le verset d'avant dit pourquoi : le peuple a rejeté sa *tōřāh*. ==Le plus bel encens ne couvre pas cela.==
 
 ## Voir aussi
 
-Sa maison : [[Raʿamah|Řaʿmāh]] son père, [[Koush|Kūsh]] son grand-père, [[Ḥām]] son arrière-grand-père ; son frère [[Dedan|Dədān]].
+Sa maison : [[Raʿamah|Řaʿmāh]] son père, [[Koush|Kūsh]] son grand-père ; son frère [[Dedan|Dədān]].
 
-Le **shém** voisin : [[Sevaʾ|Səvāʾ]].
+Le nom qui lui ressemble : [[Sevaʾ|Səvāʾ]].
 
-Où le corpus le reprend : la Reine devant Shəlomoh, et les *Təhillīm* 72.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît vingt-trois fois, et le peuple, *Shəvāʾīm*, une fois, en *Joël* 4:8 (3:8).
+- [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sabaeans), 1911, volume 23, page 955, à l'article « Sabaeans » : le royaume, les tributs reçus par les rois d'Assyrie, et l'explication des généalogies par les colonies de marchands.
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sheba), éditions Zondervan, à l'article « Sheba » : le Yémen, les caravanes, et la question d'un ou de plusieurs peuples.
 
 ## Source
 

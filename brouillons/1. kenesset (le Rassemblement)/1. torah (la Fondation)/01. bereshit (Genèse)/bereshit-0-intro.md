@@ -7,7 +7,7 @@
 
 ## Titre & **shém**
 
-*Bə-řéʾshīth* (בְּרֵאשִׁית) : le premier mot du livre, devenu son nom. *Bə-*, « dans », et *řéʾshīth*, de la racine ראשׁ — ==la tête==, ce qui vient en tête. Le mot ==ne porte pas d'article== : l'hébreu ne dit pas « au commencement », il dit ==un commencer==, et la première **pāřāshāh** s'ouvre donc sur « Quand ». Le nom français, *Genèse*, vient du grec *genesis*, par lequel la Septante rend les *tōlədoth*, les engendrements. Le nom grec retient ==la formule qui structure le livre== ; le nom hébreu, ==le geste qui l'ouvre==.
+*Bə-řéʾshīth* (בְּרֵאשִׁית) : le premier mot du livre, devenu son nom. *Bə-*, « dans », et *řéʾshīth*, de la racine ראשׁ — ==la tête==, ce qui vient en tête. Le mot ==ne porte pas d'article==, et ses quatre autres emplois attendent tous un complément : « *au commencement du règne de…* » (*Jérémie* 26:1 ; 27:1 ; 28:1 ; 49:34). Rashi en conclut qu'il faut lire ici « au commencement de… », et la première **pāřāshāh** s'ouvre donc sur « Quand ». Le nom français, *Genèse*, vient du grec *genesis*, par lequel la Septante rend les *tōlədoth*, les engendrements. Le nom grec retient ==la formule qui structure le livre== ; le nom hébreu, ==le geste qui l'ouvre==.
 
 ## Régime d'auteur
 
@@ -33,17 +33,17 @@ Ce qui se récitait avant de s'écrire : des généalogies, des noms qu'on expli
 
 ## Date de consignation
 
-Pas d'une seule main, et la Torah le laisse voir (*voir plus bas*). Le plus ancien témoin complet est le codex de Leningrad, du début du XIᵉ siècle ; les plus anciens fragments viennent de Qumrân, plus de mille ans avant lui.
+Pas d'une seule main, et la Torah le laisse voir (*voir plus bas*). Le plus ancien texte hébreu complet est le codex de Leningrad, du début du XIᵉ siècle ; les plus anciens fragments viennent de Qumrân, plus de mille ans avant lui.
 
 ## Contexte historique
 
 *Ce livre est le premier de la Torah et de tout le corpus* — n° 01, mode de l'==Institution==. La Torah ne raconte pas d'abord : elle ==constitue==. Le cosmos y passe du *tohū wā-vohū* — là matériellement, inexistant fonctionnellement — à un ordre où chaque chose a ses bords, son nom et son office. *Bə-řéʾshīth* en est la fondation : ce que les autres livres supposent y est posé une première fois.
 
-*Il parle à un monde qui avait déjà ses récits d'origine.* À Babylone, un dieu fend le corps d'un monstre des eaux pour en faire le ciel et la terre, et les hommes sont façonnés pour porter la corvée des dieux. *Bə-řéʾshīth* reprend les mêmes pièces et leur ôte leur divinité. Les eaux primordiales — *təhōm*, parent par la langue du nom que Babylone donnait à sa déesse des eaux — ne sont plus personne. Les grands dragons des eaux deviennent des vivants parmi d'autres. Et les deux grands luminaires ne sont pas nommés : chez les voisins, leurs noms étaient des noms de dieux.
+*Il parle à un monde qui avait déjà ses récits d'origine.* À Babylone, un dieu fend en deux la déesse des eaux et fait d'une moitié la voûte du ciel, et les hommes sont façonnés pour porter la corvée des dieux. *Bə-řéʾshīth* reprend les mêmes pièces et leur ôte leur divinité. Les eaux primordiales — *təhōm*, parent par la langue du nom que Babylone donnait à sa déesse des eaux — ne sont plus personne. Les grands dragons des eaux deviennent des vivants parmi d'autres. Et les deux grands luminaires ne sont pas nommés : chez les voisins, leurs noms étaient des noms de dieux.
 
-*La même opération court tout le livre.* [[Bāvèl]], que ses bâtisseurs disaient « porte des dieux », reçoit en *Bə-řéʾshīth* 11 une autre étymologie : *bālal*, la confusion. Le récit ne réfute pas la ville ; il ==lui retire son nom==, et lui en donne un qui dit ce qu'elle a produit.
+*La même opération court tout le livre.* [[Bāvèl]], que ses bâtisseurs disaient « porte du dieu », reçoit en *Bə-řéʾshīth* 11 une autre étymologie : *bālal*, la confusion. Le récit ne réfute pas la ville ; il ==lui retire son nom==, et lui en donne un qui dit ce qu'elle a produit.
 
-*Le Temple avant le Temple.* Chez ces mêmes voisins, une demeure divine s'achevait en sept jours, et le dieu, l'ouvrage fini, ==y prenait place== : le repos d'un dieu n'était pas sa fatigue, c'était son installation. *Bə-řéʾshīth* 1 a cette forme, et l'ONT la rend : au septième jour, **ʾĔlohīm** ==marque une cessation==, il ne se repose pas. Le cosmos n'est pas une usine dont on sort un produit ; c'est un Temple qu'on inaugure. Le Jardin en sera le lieu le plus intérieur, et *Yōvəlīm* l'appellera en toutes lettres le Saint des Saints.
+*Le Temple avant le Temple.* Chez ces mêmes voisins, un dieu ==prenait place== dans la demeure qu'on venait de lui bâtir : son repos n'était pas sa fatigue, c'était son installation. Un psaume le dit aussi de **YHWH** à Tsiyyōn (*Psaumes* 132:13-14). Et la Torah raconte la fin du Tabernacle avec les mots du septième jour : l'ouvrage achevé, examiné, et ceux qui l'ont fait dotés (*Exode* 39:32, 43 ; 40:33). John H. Walton lit ainsi les sept jours de *Bə-řéʾshīth* 1, et l'ONT le suit ; d'autres savants [contestent cette lecture](https://www.asa3.org/ASA/PSCF/2024/PSCF12-24Huggins.pdf). Au septième jour, **ʾĔlohīm** ==marque une cessation== : le verbe dit cesser, non reprendre des forces. Et quand *Exode* 20:11 parle de repos, il emploie le verbe de l'arche qui ==se pose== sur la montagne (*Genèse* 8:4). Le cosmos n'est pas une usine dont on sort un produit ; c'est un Temple qu'on inaugure. Le Jardin en sera le lieu le plus intérieur, et *Yōvəlīm* l'appellera en toutes lettres le Saint des Saints.
 
 ## But
 
@@ -73,7 +73,7 @@ Le dernier resserrement est une famille, et le livre se ferme hors du pays : Yō
 
 *Ce que l'ONT laisse ouvert.* Quand l'hébreu porte deux lectures, la glose les donne toutes deux sans trancher. Et quand le texte se tait — le corbeau, puis la colombe, sans un mot du narrateur —, les gloses se taisent avec lui.
 
-*Les noms gardent leur forme.* Un nom hébreu porte un sens que sa forme latine efface : [[Noaḥ]] porte le **nāḥam** que son père attend de lui. [[Mitsřayim]], [[Kenaʿan|Kənaʿan]] et [[Bāvèl]] gardent de même leur nom hébreu, et l'orient, l'occident, le septentrion et le midi remplacent les points cardinaux d'aujourd'hui.
+*Les noms gardent leur forme.* Un nom hébreu porte un sens que sa forme latine efface : dans [[Noaḥ]], son père fait entendre le **nāḥam** qu'il en attend. [[Mitsřayim]], [[Kenaʿan|Kənaʿan]] et [[Bāvèl]] gardent de même leur nom hébreu, et l'orient, l'occident, le septentrion et le midi remplacent les points cardinaux d'aujourd'hui.
 
 ## Vue d'ensemble
 
@@ -99,7 +99,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿÉsāw
 
 ## Caractéristiques particulières
 
-*Orchestrer n'est pas fabriquer.* Le verbe du premier verset, *bāřāʾ*, a toujours **ʾĔlohīm** pour sujet et ne nomme jamais de matière première. L'ONT le rend par ==orchestrer== : faire entrer dans l'existence fonctionnelle — délimiter, nommer, assigner. Rien n'est ajouté aux matériaux ; c'est de l'ordre qui est ajouté, et l'ordre suffit.
+*Orchestrer n'est pas fabriquer.* Le verbe du premier verset, *bāřāʾ*, n'a jamais, à cette forme, un homme pour sujet, et ne nomme jamais de matière première. L'ONT le rend par ==orchestrer==, parce que c'est ce que le chapitre montre : délimiter, nommer, assigner. *Ésaïe* 45:18 oppose ce verbe au désordre du commencement : « *ce n'est pas* tohū *qu'il l'a orchestrée, c'est pour être habitée qu'il l'a façonnée* ». Beaucoup y ont lu une création à partir de rien ; Ibn Ezra le rapproche plutôt de couper, ==poser une limite==.
 
 *Deux récits, deux manières de nommer.* La première **pāřāshāh** nomme **ʾĔlohīm** trente-cinq fois et ne dit jamais **YHWH**. La deuxième ouvre la formule **YHWH ʾĔlohīm**, qui revient vingt fois en *Bə-řéʾshīth* 2 et 3 — et une seule fois dans tout le reste de la Torah. Celui qui a ordonné le cosmos est celui qui parle à cet homme-là, dans ce jardin-là. Ce que dit le Nom lui-même attend son lieu, *Exode* 3, et l'ONT ne l'anticipe pas.
 
@@ -107,7 +107,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿÉsāw
 
 *Le **mabbūl** défait ce que le commencement avait séparé.* Les eaux d'en haut et d'en bas se rejoignent ; le monde ne disparaît pas, il ==retourne à l'indistinct==. Puis une **řūaḥ** repasse sur l'**ʾèřèts**, comme elle planait sur les eaux au commencement, et tout est séparé de nouveau. La **Bəřīth** qui suit est unilatérale : **ʾĔlohīm** seul s'engage, et Noaḥ n'a rien à promettre.
 
-*Les noms portent.* Le livre explique sans cesse les noms qu'il donne. [[Ḥawwāh]], la vivante. [[Pèlèg]], « *car en ses jours l'**ʾèřèts** fut partagée* ». [[Bāvèl]], la confusion. [[Yishmāʿéʾl]], « **ʾÉl** entend ». [[ʾAvřām]] devenu [[ʾAvřāhām]], père d'une multitude de **gōyim**. C'est pourquoi l'ONT ne les traduit pas, et pourquoi chaque **shém** a sa fiche : ==le nom est la désignation de la nature==, non une étiquette posée dessus.
+*Les noms portent.* Le livre explique sans cesse les noms qu'il donne. [[Ḥawwāh]], la vivante. [[Pèlèg]], « *car en ses jours l'**ʾèřèts** fut partagée* ». [[Bāvèl]], la confusion. [[Yishmāʿéʾl]], « **ʾÉl** entend ». [[ʾAvřām]] devenu [[ʾAvřāhām]], père d'une multitude de **gōyim**. « *Comme son nom, ainsi est-il* », dit ʾĂvīgayil de Nāvāl (*1 Samuel* 25:25) : ==le nom désigne la nature==, il n'est pas une étiquette posée dessus. C'est pourquoi l'ONT ne les traduit pas, et pourquoi chaque **shém** a sa fiche.
 
 *Les nombres se comptent.* Une généalogie ne donne que des nombres, et ils sont faits pour être additionnés. Qui fait la somme voit [[Metoushelaḥ|Məthūshèlaḥ]] mourir l'année même des eaux. Le texte ne fait jamais l'addition lui-même ; les gloses la posent, sans en tirer de sens.
 
@@ -134,7 +134,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿÉsāw
 
 ## Plan
 
-*Dix-neuf **pāřāshiyyōth** sont écrites au 10 décembre 2026.*
+*Dix-neuf **pāřāshiyyōth** sont écrites.*
 
 - *Bə-řéʾshīth* 1 · *Genèse* 1:1 – 2:3 — l'orchestration en sept jours.
 - *Bə-řéʾshīth* 2 · *Genèse* 2:4-25 — le Jardin ; **YHWH ʾĔlohīm** ; l'**ʾĀdām** façonné, l'**ʾishshāh** édifiée.
@@ -161,12 +161,12 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿÉsāw
 ## Repères
 
 - *Ce que le livre pose pour tout le corpus.* Un grand nombre d'intraduisibles de l'ONT y paraissent pour la première fois : **ʾĔlohīm**, **shāmayim**, **ʾèřèts**, **tōv**, **řūaḥ**, **nèfèsh**, **ʾĀdām**, **ʾădāmāh**, **YHWH ʾĔlohīm**, **ʾīsh** et **ʾishshāh**, **ḥattāʾth**, **mabbūl**, **nəfīlīm**, **bəřīth**, **kohén**, **ʾÉl ʿÈlyōn**, **ʾĕmūnāh**, **tsədāqāh**, **malʾākh**, **ʾÉl Řŏʾī**, **ʾÉl Shadday**, **mīlāh**, **mishpāt**.
-- *Le témoin.* Le *Westminster Leningrad Codex*, transcription du codex de Leningrad, avec la morphologie de l'*OSHB*.
+- *Le texte hébreu.* Le *Westminster Leningrad Codex*, transcription du codex de Leningrad, avec la morphologie de l'*OSHB*.
 - *Une convergence.* John H. Walton, *The Lost World of Genesis One* : le cosmos comme Temple, et la création comme assignation de fonctions.
 - *Les livres qui le relèvent.* *Yōvəlīm* (n° 06), *Tōlədōth ʾĀdām wə-Ḥawwāh* (n° 36), *Sefar Gibbaraya* (n° 37), *Ḥănōkh* (n° 38), *Ḥăzōn ʾAvřāhām* (n° 39).
 
 ---
 
-Cette feuille a été écrite le 10 décembre 2026, sur les dix-neuf premières **pāřāshiyyōth**. Elle sera reprise à mesure que le livre s'écrira.
+Cette feuille porte sur les dix-neuf premières **pāřāshiyyōth**. Elle sera reprise à mesure que le livre s'écrira.
 
 *Bə-řéʾshīth — feuille d'introduction, à valider.*

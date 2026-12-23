@@ -9,23 +9,31 @@
 
 ## Le shém
 
-(*ʿĀnéř* / עָנֵר) — l'un des trois alliés d'[[ʾAvřāhām]], *baʿălé vəřīth* — ==maîtres d'alliance== avec lui.
+(*ʿĀnéř* / עָנֵר), l'un des trois alliés d'[[ʾAvřām]]. On ne sait pas ce que son nom veut dire, et les textes anciens ne l'écrivent pas tous pareil : un rouleau de Qumrân l'appelle *Arnem*.
 
-## Ce que le corpus en fait
+## Des alliés dans le pays
 
-Il est [[ʾĔmořī]], et c'est ce qui compte.
+Il est frère de [[Mamřéʾ]] l'[[ʾĔmořī]] et d'[[ʾÈshkol]]. Le texte les appelle *baʿălé vəřīth ʾAvřām* : ==ceux qui sont liés à [[ʾAvřām]] par une **bəřīth**== (*Genèse* 14:13).
 
-[[ʾAvřāhām]] habite aux chênes de [[Mamřéʾ]] l'[[ʾĔmořī]], ==frère d'[[ʾÈshkol]] et frère d'ʿĀnéř==, et le texte précise qu'ils sont ==*baʿălé vəřīth* d'[[ʾAvřām]]==. Celui à qui la terre est promise a donc ==des alliés parmi ceux qui l'habitent==, et il monte au combat avec eux.
+Arrête-toi une seconde là-dessus. [[ʾAvřām]] a reçu la promesse d'un pays, et ce pays est habité. Il n'y vit pourtant pas en ennemi. Il a des voisins, il s'est engagé avec eux, et quand il part de nuit délivrer [[Lōt]], ==ces voisins marchent avec lui==.
 
-Et quand il refuse tout butin du roi de [[Sedom|Sədom]], il fait une exception : « *seulement ce qu'ont mangé les jeunes gens, et ==la part des **ʾīsh** qui sont allés avec moi== — ʿĀnéř, [[ʾÈshkol]] et [[Mamřéʾ]], qu'ils prennent leur part* ».
+## Leur part
 
-Il refuse pour lui, ==il ne refuse pas pour eux==.
+Au retour, le roi de [[Sedom|Sədom]] lui offre tout le butin. Il refuse, jusqu'au fil et à la courroie de sandale. Puis il ajoute : « *rien pour moi, seulement ce qu'ont mangé les jeunes gens, et la part des **ʾănāshīm** qui sont allés avec moi : [[ʿĀnéř]], [[ʾÈshkol]] et [[Mamřéʾ]], qu'ils prennent leur part* » (*Genèse* 14:24).
+
+==Il refuse pour lui. Il ne refuse pas à leur place.==
 
 ## Voir aussi
 
-Ses frères d'alliance : [[ʾÈshkol]] et [[Mamřéʾ]].
+Ses frères : [[ʾÈshkol]] et [[Mamřéʾ]].
 
-Ce qu'ils sont : *baʿălé vəřīth* d'[[ʾAvřāhām]].
+Celui avec qui ils sont liés : [[ʾAvřāhām]], qui s'appelle encore [[ʾAvřām]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît trois fois, deux pour l'homme, et une pour une ville, en *1 Chroniques* 6:55 (6:70).
+- [*L'Apocryphe de la Genèse*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), un rouleau araméen de Qumrân, traduction anglaise de John C. Reeves, colonnes 21 et 22 : *Arnem*, l'un des trois frères amorites.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 265 : l'idée que ces trois noms seraient d'abord des noms de lieux.
 
 ## Source
 

@@ -12,48 +12,54 @@
 
 ## Ce que le mot dit
 
-Il fait nuit sur la steppe. Les bêtes dorment serrées dans un enclos de pierres sèches, et l'homme s'est couché en travers de l'ouverture : ==rien n'entre sans passer sur lui==. Il ne dort qu'à moitié. Un bruit dans la combe, et il est debout.
+Écoute un berger parler de son métier. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] garde depuis vingt ans les bêtes de Lāvān, et il lui dit enfin ce que c'est : « *la bête déchirée, je ne te l'ai pas rapportée ; c'est moi qui en portais la perte* ». Puis : « *le jour, la chaleur me dévorait, et la glace la nuit, et le sommeil fuyait mes yeux* » (*Genèse* 31:39-40).
 
-Le jour, il marche devant. Il sait où l'herbe sera encore dans trois jours, par où l'eau se rejoint, quelle combe cache un fauve. Le troupeau, lui, ne voit que le mètre devant ses pattes. Quand l'homme se lève et que les bêtes le suivent, ==la conduite a déjà eu lieu== : elle s'est faite dans son regard.
+Un autre raconte ce qui se passe quand le lion ou l'ours emporte une bête : « *je sortais après lui, je le frappais, et je la sauvais de sa gueule* » (*1 Samuel* 17:35). C'est Dāwid, avant d'être roi. Un vieux texte de Mésopotamie dit la même veille : le berger reste éveillé, il ne peut pas dormir.
+
+Voilà le **řoʿèh** : celui qui veille pour que d'autres dorment, et qui répond de chaque tête. Il sait aussi où sont l'herbe et l'eau. Le troupeau, lui, ne voit que ce qui est devant ses pattes. Quand les bêtes suivent, ==la conduite a déjà eu lieu== : elle s'est faite dans le regard de l'homme.
 
 ## Le premier berger du corpus
 
-C'est un frère cadet. ==[[Hèvèl]] fut **řoʿèh** de petit bétail== (*řoʿéh tsoʾn* / רֹעֵה צֹאן), et son aîné travaillait l'**ʾădāmāh** (*Bə-řéʾshīth* 4:2). Le texte nomme deux métiers avant de raconter un meurtre, et c'est le berger qui tombe. Plus loin, ce sont les **řoʿīm** d'[[ʾAvřām]] et ceux de [[Lōt]] qui se disputent les pâturages (*Bə-řéʾshīth* 13:7), et la dispute sépare deux maisons.
+C'est un frère cadet. ==[[Hèvèl]] fut **řoʿèh** de petit bétail== (*řoʿéh tsoʾn* / רֹעֵה צֹאן), et son aîné travaillait l'**ʾădāmāh** (*Genèse* 4:2). Le texte nomme deux métiers avant de raconter un meurtre, et c'est le berger qui tombe. Plus loin, ce sont les **řoʿīm** d'[[ʾAvřām]] et ceux de [[Lōt]] qui se querellent, parce que le pays ne les porte plus ensemble (*Genèse* 13:6-7), et la querelle sépare deux maisons.
 
 ## Un titre de roi
 
-Le mot ne reste pas dans les champs. Au Proche-Orient ancien, ==un roi se disait le berger de son peuple== — Hammurabi s'en pare dans le prologue de son code —, et le corpus reprend le titre. Le **řoʿèh** de Yisřāʾél, c'est celui qui le conduit : un **mèlèkh**, un chef.
+Le mot ne reste pas dans les champs. Au Proche-Orient ancien, ==un roi se disait le berger de son peuple== — « *je suis Hammurabi, le berger* », dit le roi de Babylone au début de ses lois —, et le corpus emploie le même titre. **YHWH** le donne même à un roi étranger : il dit de Kōřèsh, le roi de Perse, « *mon berger* » (*Ésaïe* 44:28).
 
-Et **YHWH** le prend pour lui. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], au soir de sa vie, nomme ==**ʾĔlohīm** qui a été mon berger depuis que j'existe== (*hā-ʾĔlohīm hā-řoʿèh ʾothī* / הָאֱלֹהִים הָרֹעֶה אֹתִי) — *Bə-řéʾshīth* 48:15. Et le psaume le dit en trois mots : *YHWH řoʾī*, ==**YHWH** est mon berger== (*Təhillīm* 23:1).
+Et **YHWH** le prend pour lui. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], au soir de sa vie, nomme ==**ʾĔlohīm** qui a été mon berger depuis que j'existe== (*hā-ʾĔlohīm hā-řoʿèh ʾothī* / הָאֱלֹהִים הָרֹעֶה אֹתִי) — *Genèse* 48:15. Et le psaume le dit en deux mots : **YHWH** *řoʿī* (יְהוָה רֹעִי), ==**YHWH** est mon berger== (*Psaumes* 23:1).
 
 ## Le chapitre des mauvais bergers
 
-La racine paraît ==trente et une fois== dans un seul chapitre, *Yəḥèzqéʾl* 34. **YHWH** y parle contre les **řoʿīm** de Yisřāʾél, ==qui se paissent eux-mêmes== : ils mangent la graisse, ils s'habillent de la laine, et ils ne paissent pas le troupeau. Puis il dit : ==je chercherai moi-même mes brebis==.
+Le verbe et son participe paraissent ==trente et une fois== dans un seul chapitre, *Ézéchiel* 34. **YHWH** y parle contre les **řoʿīm** de Yisřāʾél, ==qui se paissent eux-mêmes== : ils mangent la graisse, ils s'habillent de la laine, et ils ne paissent pas le troupeau (34:2-3). Puis il dit : « *me voici, moi, et je chercherai mes brebis* » (34:11).
 
 C'est la mesure du mot. Un **řoʿèh** se juge à ==ce que devient le troupeau==, non à ce que le troupeau lui rapporte.
 
-## Voir pour conduire — une lecture
+## Voir pour conduire
 
 Le **řoʿèh** ressemble à l'oreille au **řoʾèh**, le voyant. ==Ce n'est pas le même mot== :
 
-    רֹעֶה   ayin   řoʿèh   celui qui conduit    de řāʿāh, paître    7462 b
-    רֹאֶה   alef   řoʾèh   celui qui voit       de řāʾāh, voir      7203 a
+- רֹעֶה, avec un *ʿayin* : **řoʿèh**, celui qui conduit, de *řāʿāh*, paître.
+- רֹאֶה, avec un *ʾālèf* : **řoʾèh**, celui qui voit, de *řāʾāh*, voir.
 
-Une lettre les sépare, et deux racines. Mais la ressemblance dit quelque chose de vrai, et l'ONT la garde ==comme une lecture, non comme un fait de l'hébreu== : on ne conduit pas sans voir. Le berger ==voit le chemin avant que le troupeau n'y marche==.
+Une lettre les sépare, et deux racines : la ressemblance ne prouve rien. C'est Ésaïe qui rapproche les deux offices. Il parle des guetteurs de son peuple : « *ils sont tous aveugles* ». Et il ajoute : « *ce sont des* **řoʿīm**, *et ils ne savent pas discerner* » (*Ésaïe* 56:10-11). Un **řoʿèh** aveugle, voilà le scandale. ==On ne conduit pas sans voir.==
 
 D'où ce que « pasteur » a laissé tomber. Le mot français garde le soin, la proximité, la conduite. Un « pasteur » qui ne voit rien — qui administre, organise, réconforte, sans jamais voir où mène le chemin — n'est pas un **řoʿèh** diminué. ==C'est un gestionnaire.==
 
 ## Sa place parmi les cinq
 
-Le **řoʿèh** est une des ==cinq dimensions du **nāvīʾ**==, avec le **shālīaḥ**, le **ḥozèh**, le **məvasséř** et le **mōřèh**. Le **nāvīʾ** ne fait pas que recevoir et dire : ==il porte ceux qu'on lui confie==. L'Occident a fait de cette dimension un métier à part, et l'a nommé « pasteur ».
+L'ONT compte dans le **nāvīʾ** cinq dimensions : le **řoʿèh**, le **shālīaḥ**, le **ḥozèh**, le **məvasséř** et le **mōřèh**. Aucun verset n'en donne la liste. Mais les récits les réunissent.
 
-## Ce que cette fiche a remplacé
+- [[Mosheh|Moshèh]] garde un troupeau (*Exode* 3:1), il est envoyé (3:10), il enseigne (*Deutéronome* 4:5), et on l'appelle **nāvīʾ** (34:10).
+- Gād est « *le* **nāvīʾ**, *le* **ḥozèh** *de Dāwid* » (*2 Samuel* 24:11).
+- Chez Ésaïe, celui qui annonce est aussi envoyé (*Ésaïe* 61:1).
 
-Jusqu'au 16 décembre 2026, une seule fiche, *řoʿèh*, tenait le berger et le voyant, au motif que l'hébreu écrirait pareil *voir* et *paître*. ==C'était faux== : la fiche du **řoʾèh** dit comment l'erreur est née. Décision de l'auteur : deux mots, deux fiches.
+Hōshéaʿ, lui, passe du berger au **nāvīʾ** avec un seul verbe. Yaʿăqov, pour une **ʾishshāh**, « *garda* » les troupeaux de Lāvān ; et Yisřāʾél, « *par un* **nāvīʾ**, *fut gardé* » (*Osée* 12:13-14 (12:12-13)). ==Le **nāvīʾ** porte ceux qu'on lui confie.== L'Occident a fait de cette dimension un métier à part, et l'a nommé « pasteur ».
 
-## Ce sur quoi cette fiche repose
+## D'où nous le savons
 
-*Bə-řéʾshīth* 4 et 13, traduits, et le relevé du témoin. *Bə-řéʾshīth* 48, *Təhillīm* 23 et *Yəḥèzqéʾl* 34 ne le sont pas encore : elle se reprendra quand ils le seront.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Sous le verbe « paître », 91 emplois disent le berger et 65 l'action.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée רָעָה. Il range le berger sous le verbe, et le titre donné aux chefs et à **ʾĔlohīm**.
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume R, pages 303 à 310, à l'entrée *rēʾû*, « berger ». On y lit le titre royal, avec la phrase de Hammurabi, et le texte sur le berger qui ne dort pas.
 
 ## Formes
 

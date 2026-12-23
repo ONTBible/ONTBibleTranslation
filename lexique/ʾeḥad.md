@@ -8,58 +8,45 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *d* : il s'entend, même à la fin du mot.
 
-## Deux mots pour « un », et l'hébreu choisit toujours le même
+## Un
 
-L'hébreu a deux façons de dire « un », et elles ne veulent pas dire la même
-chose.
+C'est le nombre un. L'hébreu l'emploie 970 fois, et le plus souvent sans mystère : un jour, un homme, une ville. La loi demande deux ou trois témoins, et non « *la bouche d'un* ʾèḥād *témoin* » (Deutéronome 17:6). Un pauvre n'a « *qu'une* ʾaḥath *petite brebis* » (2 Samuel 12:3 ; *ʾaḥath* est le féminin).
 
-==Yāḥīd== (יָחִיד) dit ==l'unique==, le seul de son espèce, celui qui n'a
-personne avec lui. C'est le mot pour un fils unique.
+Le mot peut donc dire « un seul ». Mais il a aussi un emploi plus étonnant, et c'est pour lui que l'ONT le garde en hébreu.
 
-==**ʾÈḥād**== (*ʾèḥād* / אֶחָד) dit ==l'unité qui se compose==. Ce qui fait un, à
-partir de plusieurs, sans que les plusieurs cessent d'être.
+## Quand plusieurs deviennent un
 
-Retiens la différence sur un exemple que le corpus donne lui-même : un homme et
-une femme deviennent ==un seul **bāsāř**==, *bāsāř ==ʾèḥād==* (*Genèse* 2:24).
-Ils ne fusionnent pas en une troisième personne. Ils ne cessent pas d'être deux.
-Et pourtant ce qu'ils font n'est plus divisible. ==C'est ça, **ʾèḥād**.==
+Au désert, on tisse dix tentures. On les attache avec cinquante crochets d'or. « *Et la Demeure sera* **ʾèḥād** » (Exode 26:6). ==Aucune tenture n'a disparu. Et il n'y a plus qu'une tente.==
 
-Un soir et un matin font ==yōm ʾèḥād== (*Genèse* 1:5), le Jour Un. Deux
-choses, un jour.
+Yəḥèzqéʾl prend deux bois, un pour Yəhūdāh, un pour Yōséf, et il les rapproche. **YHWH** dit : « *Ils seront* **ʾèḥād** *dans ma main* » (Ézéchiel 37:16-19).
 
-## Là où ce mot décide de tout
+Un homme et une femme deviennent « *un* **bāsāř ʾèḥād** » (Genèse 2:24). Ils restent deux. Pourtant, ils sont désormais de la même chair, de la même maison. Et au commencement, un soir et un matin font *yōm ʾèḥād* (1:5) : « jour un ».
 
-Le corpus a une phrase que tout le monde connaît, et le mot qu'elle emploie est
-celui-là :
+Regarde ce que les trois premières phrases ont en commun. Elles comptent d'abord : dix tentures, deux bois, un homme et une femme. Puis vient le verbe *hāyāh*, être, devenir : la Demeure *sera* une, ils *seront* un. ==Ici, « un » arrive à la fin, quand plusieurs ont été réunis.== Le mot, à lui seul, dit simplement « un » ; c'est la phrase qui montre s'il y a eu plusieurs.
 
-> « *Écoute — **YHWH** notre **ʾĔlohīm**, **YHWH** est ==ʾèḥād==.* »
+## Un autre mot : yāḥīd
 
-Elle ne dit pas *yāḥīd*. ==Elle ne l'a jamais dit.==
+L'hébreu a aussi *yāḥīd*, bien plus rare : douze fois. Il dit l'unique qu'on ne pourrait pas remplacer. « *Prends ton fils, ton* yāḥīd, *celui que tu aimes* » (Genèse 22:2). Il dit aussi celui qui est tout seul : « *Je suis* yāḥīd *et courbé* » (Psaume 25:16).
 
-C'est un fait de vocabulaire, vérifiable, et il ne prouve rien à lui seul — mais
-il interdit quelque chose. Il interdit de faire dire à cette phrase qu'elle
-affirme une unité ==qui exclut==. Ce n'est pas le mot qu'elle emploie.
+La Bible ne dit jamais *yāḥīd* de **YHWH**. Elle dit **ʾèḥād**.
 
-Ce qu'elle affirme est qu'il n'y en a pas plusieurs. Ce qu'elle n'affirme pas
-est la façon dont celui-là est un.
+## Écoute, Yisřāʾél
 
-## Une image, pour tenir les deux bouts
+« *Écoute, Yisřāʾél :* **YHWH** *notre* **ʾĔlohīm**, **YHWH** **ʾèḥād** » (Deutéronome 6:4).
 
-Prends un fleuve dont les eaux se partagent en plusieurs canaux.
-Les canaux ne font pas plusieurs fleuves. Ils ne sont pas non plus des morceaux
-détachés du fleuve, qu'on pourrait compter à part. Ils sont ==le mouvement du
-fleuve, arrivé quelque part==.
+La phrase n'a pas de verbe. On peut lire « **YHWH** est un », ou « **YHWH** seul ». Les deux tiennent. La phrase suivante dit ce qu'on en fait : aimer **YHWH** de tout son **lév**, de toute sa **nèfèsh**.
 
-Compter les canaux pour compter les fleuves, c'est l'erreur qu'*yāḥīd*
-empêcherait de commettre — et c'est celle qu'==**ʾèḥād**== n'interdit pas de
-commettre, mais qu'il rend inutile.
+Le choix du mot ne prouve rien à lui seul, puisque **ʾèḥād** est le « un » ordinaire. Le verset dit qu'il n'y en a pas un autre. Il n'explique pas ==comment== il est un. Et Zəkhařyāh voit un jour où toute la terre le dira : « *Ce jour-là,* **YHWH** *sera* **ʾèḥād**, *et son* **shém** **ʾèḥād** » (14:9).
 
 ## Voir aussi
 
-**bāsāř**, dont deux font un. **ʾĔlohīm**, pluriel de forme et singulier
-d'accord — l'hébreu fait ailleurs le même geste grammatical. Et la ḥuqqāh des
-quatre modes de présence, où ce mot porte la réponse à la question « plusieurs
-**ʾĔlohīm** ? ».
+**bāsāř ʾèḥād**, la chair une.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. **ʾÈḥād** y paraît 970 fois et *yāḥīd* 12 fois, comptées une par une.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֶחָד : un, chacun, un certain, un seul, le premier. Le dictionnaire n'a pas de sens à part pour « l'unité de plusieurs » : elle vient des versets.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée אֶחָד. L'arabe dit *ʾaḥad*. En ougaritique, le mot parent veut dire « ensemble ».
 
 ## Source
 

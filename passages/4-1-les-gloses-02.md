@@ -1,6 +1,29 @@
 # 4.1 Les gloses
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 4.1 Les gloses », partie 2. Empreinte de la section : `8c9303029b469585`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 4.1 Les gloses », partie 2. Empreinte de la section : `09aaa764c2a19cbd`. Régénérer : `python3 knowledge/decouper.py`.*
+
+**Elle double la déclaration de la fiche, et c'est voulu.** Elles ne servent pas
+le même lecteur : la fiche sert ==celui qui touche== — et le pipeline qui
+résout ; la glose sert ==celui qui lit== et veut savoir sur place, sans quitter
+la page.
+
+**Le sens du transport — décision de l'auteur du 30 août 2026.** *La restitution
+ramène le monde antique vers le lecteur, jamais l'inverse.* Que le lecteur se
+trouve porté à l'intérieur de l'époque est ==l'effet recherché==, et il est
+glorieux quand il advient ; mais ce n'est pas le point de départ, et on ne peut
+pas l'exiger de lui pour qu'il comprenne la page.
+
+**Ce que cette règle décide en pratique : la densité de glose.** Elle se mesure
+sur le lecteur qui arrive ==sans rien==, non sur celui qui sait déjà — et c'est
+tout le piège, car ==celui qui écrit a fini par savoir==. À force de fréquenter
+ce monde, l'implicite cesse de se voir : on le lit sans le remarquer, donc on ne
+le glose pas, et l'on croit avoir été sobre quand on a été muet.
+
+**D'où la contre-mesure, et elle est arithmétique.** La référence est *Bereshit*
+4, verrouillé : ==2,69 gloses par verset== dans le corps. Une **parashah** qui
+tombe très en dessous n'est pas plus sobre — elle a laissé l'implicite implicite.
+Compter avant de clore coûte une commande, et c'est le seul contrôle qui ne
+dépende pas de ce que le traducteur a fini par trouver évident.
 
 **Et pour un livre dont le témoin est second, ce n'est pas la bonne mesure.**
 Relevé du 9 septembre 2026, par la session du pipeline. La densité par verset
@@ -19,33 +42,3 @@ Lisez la dernière colonne. Le *Ḥazon Avraham* a ==le plancher de niveau 3 le
 plus bas du corpus== — 0,25, structurel, il ne nous parvient dans aucune langue
 qui soit la sienne — et il glose ==quatre fois== son niveau 3. Il a ==découplé
 les deux==, ce que ce paragraphe demande.
-
-Le *Sefar Gibbaraya* et *Toledot* glosent à 0,78 et 0,69 — ==le rapport de
-*Bereshit*==. Ils se comportent comme un livre normal, c'est-à-dire qu'ils
-glosent ==à proportion de l'hébreu disponible==, et l'hébreu disponible y est
-presque nul.
-
-==Ce n'est donc pas un manque d'effort, c'est un couplage.== Le réflexe est
-juste — une glose autour d'un niveau 3 — et il ne peut rien produire dans un
-texte qui n'a pas de niveau 3 à porter.
-
-**La cible se dérive d'un pair, non de *Bereshit*.** 2,69 est la mesure d'un
-récit dense en hébreu jouable, et rien ne dit qu'elle vaille pour un texte de
-vision araméen. ==Le chiffre à viser est le `gl/n3` du *Ḥazon Avraham*, 4,21==,
-parce qu'il vient d'un texte ==du même régime== et qu'il est ==déjà atteint dans
-ce corpus==. Ce n'est pas une exigence théorique : c'est un seuil que le vault a
-tenu une fois.
-
-**L'arithmétique interne est une explicitation, non un apport.** Décision du
-9 septembre 2026, prise sur les généalogies de *Bereshit* 5.
-
-Additionner des nombres que le corpus donne ==n'importe rien du dehors== : cela
-révèle ce que le texte contient déjà. Et une généalogie ne donne ==que== des
-nombres — c'est sa forme entière. Un lecteur ancien qui recevait une liste
-d'âges recevait quelque chose ==fait pour être compté==.
-
-Trois exemples, tous vérifiés à l'unité :
-
-    Metoushelaḥ   187 + 182 + 600 = 969   il meurt ==l'année même des eaux==
-    Lamekh         777 − 182 = 595         il meurt ==cinq ans avant==
-    le mabbul      du 17/2 au 17/7 = 150 j des mois de ==trente jours==

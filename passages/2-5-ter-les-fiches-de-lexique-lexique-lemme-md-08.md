@@ -1,6 +1,22 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 8. Empreinte de la section : `d8d5e17356963f05`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 8. Empreinte de la section : `f97379d59ef22960`. Régénérer : `python3 knowledge/decouper.py`.*
+
+| | ce que la fiche doit faire |
+|---|---|
+| **ḥokhmah** | **aboutir**. Elle est opératoire : de l'érudition qui ne produit pas de compréhension a raté son office. |
+| **binah** | **séparer entre**. Trancher ce que le mot français confond — « sagesse » d'avec habileté, « crainte » d'avec posture. |
+| **ʿetsah** | tenir un **dessein arrêté**. Une fiche va quelque part ; ce n'est pas un commentaire qui vagabonde. |
+| **gevurah** | **mener jusqu'au bout**. Pas de demi-explication laissée au lecteur. |
+| **daʿat** | **faire connaître du dedans** — la centrale. |
+| **yirah** | **se tenir à son rang**. Ne pas inventer, ne pas dépasser ce que le texte porte. |
+
+**La daʿat commande tout le reste.** Elle est le connaître par participation,
+qui suppose d'être *à l'intérieur* de ce que l'on connaît — et c'est exactement
+ce qu'une fiche doit produire : faire **voyager le lecteur à l'intérieur de
+l'époque**, non lui décrire l'époque du dehors. Une fiche qui explique depuis
+notre monde — « l'hébreu ne dit pas X mais Y » — le laisse spectateur : elle
+donne de l'information, pas de la connaissance.
 
 En pratique : **écrire la scène plutôt que la proposition.** Mettre le lecteur
 là où l'on se tenait — l'atelier du Mishkan, la porte de la ville, le poids

@@ -12,55 +12,44 @@
 
 ## Ce que le mot dit
 
-Un homme est accroupi devant une dalle, un ciseau dans une main, un maillet dans
-l'autre. Il ne trace pas — ==il enlève de la matière==. Chaque coup retire un
-éclat qui ne reviendra pas.
+Un homme est accroupi devant une paroi, un ciseau dans une main, un maillet dans l'autre. Il ne trace pas : ==il enlève de la matière==. Chaque coup retire un éclat qui ne reviendra pas.
 
-Voilà pourquoi ce mot ne se traduit pas par « loi ».
+**Ḥuqqāh** (חֻקָּה) vient de *ḥāqaq* (*ḥāqaq* / חָקַק), ==graver, inciser==. Le verbe sert pour la tombe qu'un homme riche se fait tailler dans le roc (Ésaïe 22:16), pour le plan d'une ville tracé sur une brique d'argile (Ézéchiel 4:1), pour un écrit qui doit durer (Ésaïe 30:8).
 
-**Ḥuqqāh** (חֻקָּה) vient de *ḥāqaq* (*ḥāqaq* / חָקַק) — ==graver, inciser
-dans la pierre==.
-Regarde ce que ça engage. Une parole se rétracte, une tablette de cire se
-lisse, un rouleau se corrige. ==Une pierre gravée, non.== Ce qui est incisé
-tient de soi-même, et le reste s'appuie dessus.
+Regarde ce que cela engage. Une parole se rétracte, un rouleau se corrige. ==Une entaille dans le roc, non.== Ce qui est incisé tient de soi-même, et le reste s'appuie dessus.
 
-Alors la **ḥuqqāh** n'est pas un ordre qu'on donne — c'est ==un état de choses
-qu'on établit==. Non pas « fais ceci », mais « voici comment cela se tient
-désormais ».
+Voilà pourquoi l'ONT ne traduit pas ce mot par « loi ». Une **ḥuqqāh** ne dit pas seulement « fais ceci ». Elle dit : ==voici comment cela se tient, désormais==.
 
-## Ce qui la sépare de sa jumelle
+## Ce que le texte appelle ainsi
 
-L'hébreu a un second mot de la même racine, et il les apparie souvent, ce qui
-prouve qu'ils ne disent pas la même chose.
+Le plus souvent, ce sont les règles du service : la Pèsaḥ, le jour de l'expiation, les lampes du sanctuaire. Vingt-trois fois, le texte ajoute **ʿōlām** : *ḥuqqath ʿōlām*, une ordonnance dont on ne voit pas la fin (Exode 12:14, Lévitique 16:34).
 
-| | ce que c'est |
+Mais le ciel aussi a les siennes. **YHWH** demande à ʾIyyōv : « *connais-tu les* ḥuqqōth *du ciel ?* » (Job 38:33). Chez Yiřməyāhū, ce sont celles de la lune et des étoiles (Jérémie 31:35). Le même mot règle la course des astres et les gestes du sanctuaire.
+
+Et les autres peuples ont leurs *ḥuqqōth* à eux, que Yisřāʾél ne doit pas suivre (Lévitique 18:3). Le mot ne juge donc pas ce qui est gravé. Il dit seulement que ==c'est établi==.
+
+## Son jumeau, ḥoq
+
+L'hébreu a un second mot de la même racine, au masculin : *ḥoq* (*ḥoq* / חֹק). Les dictionnaires donnent aux deux le même sens de départ : ==ce qui est prescrit==. Chacun a pourtant ses emplois.
+
+| | là où on le rencontre surtout |
 |---|---|
-| *ḥoq* (חֹק) — masculin | ==la prescription ponctuelle==. Un décret, précis, qui vise un cas |
-| **ḥuqqāh** (חֻקָּה) — féminin | ==l'ordonnance qui demeure==. Le statut, la disposition permanente |
+| *ḥoq* (חֹק) | la part qui revient à quelqu'un, la tâche fixée, la limite qu'on ne passe pas — la mer a la sienne (Jérémie 5:22) |
+| **ḥuqqāh** (חֻקָּה) | la règle d'un rite, l'ordonnance qui demeure |
 
-Un *ḥoq* règle une situation. Une **ḥuqqāh** ==définit un régime==.
-Quand un texte les nomme ensemble, il ne se répète pas : il dit ==le détail et
-le cadre==, la règle et ce qui la fonde.
+Ne force pas la différence. Ce que Yiřməyāhū appelle *ḥuqqōth* dans un verset, il l'appelle *ḥuqqīm* dans le suivant (Jérémie 31:35-36). Et la règle de la Pèsaḥ porte les deux noms dans le même chapitre (Exode 12:14 et 12:24).
 
-## Pourquoi ce mot pour les énoncés de l'ONT
+## Pourquoi l'ONT appelle ainsi ses textes
 
-Ce que porte une **ḥuqqāh** du corpus n'est pas une opinion à défendre, ni un
-commentaire qui accompagne un texte. C'est ==ce que l'ontologie hébraïque
-antique tient pour établi==, écrit une fois, opposable partout.
+L'ONT donne ce nom aux textes où elle pose, une fois, ce qu'elle tient pour établi. Comme l'entaille, chacun ==se tient seul== : on peut n'en lire qu'un.
 
-Et comme la dalle, elle a une propriété qu'un article n'a pas : ==elle se tient
-seule==. On peut n'en lire qu'une. Elle redit le peu qu'il faut savoir des
-autres, parce qu'un énoncé qui exigerait d'avoir lu les cinq précédents ne
-serait pas gravé — ce serait ==un chapitre==.
+Le graveur, lui, ne peut rien ==ajouter==. S'il se trompe, il creuse davantage, ou il recommence ailleurs. C'est pourquoi chaque **ḥuqqāh** de l'ONT finit en disant ==où elle cesse de tenir toute seule==.
 
-## Ce qui reste vrai du geste
+## D'où nous le savons
 
-Une chose encore, qui n'est pas une image. Le graveur ne peut pas ==ajouter==.
-S'il se trompe, il enlève davantage, ou il recommence sur une autre pierre.
-C'est pourquoi chaque **ḥuqqāh** du corpus se termine en disant ==où elle cesse
-de tenir toute seule==. Ce n'est pas une précaution de style : c'est la seule
-façon honnête de graver quelque chose qu'on ne pourra pas retoucher sans que ça
-se voie.
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. **Ḥuqqāh** y paraît une centaine de fois, *ḥoq* environ 130. Les emplois ont été comptés, et le verbe *ḥāqaq* regardé verset par verset.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées חָקַק, חֹק et חֻקָּה. Ils y comparent les deux noms : *ḥoq* ʿōlām est le plus souvent une part due, *ḥuqqath* ʿōlām le plus souvent une ordonnance.
+- [Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary%2C_%D7%97%D7%A7%D7%A7), 1987, à l'entrée חקק. Le verbe existe aussi en araméen, « graver » ; en arabe, la même racine donne *ḥaqq*, ce qui est juste et dû.
 
 ## Source
 

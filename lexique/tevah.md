@@ -7,26 +7,47 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Ce que le mot dit
+## Un caisson, pas un bateau
 
-*Tévāh* (תֵּבָה) désigne un ==caisson==. Pas un navire. C'est le premier point à tenir : le corpus a des mots pour « bateau » et ==il n'en emploie aucun ici==. La *tévāh* de Noaḥ n'a ni proue, ni gouvernail, ni rame, ni voile. On ne la pilote pas. ==Elle flotte, et c'est tout ce qu'on lui demande.==
+*Tévāh* (תֵּבָה) désigne ==un caisson==. Lis les consignes données à [[Noaḥ]], et cherche le navire (*Genèse* 6:14-16). Il y a du bois, des compartiments, de la poix dedans et dehors, une porte sur le côté. Trois cents coudées de long, cinquante de large, trente de haut : une longue boîte.
 
-## Le fait qui décide de tout
+Il n'y a ==ni gouvernail, ni rame, ni voile==. L'hébreu a pourtant des mots pour « navire » : *ʾŏniyyāh*, par exemple, celui que prend Yōnāh pour s'enfuir. Le récit n'en emploie aucun. Cette chose ne se conduit pas. Elle flotte.
 
-Ce mot ne paraît que ==dans deux récits de tout le corpus==.
+Et quand tout le monde est dedans, celui qui est à l'intérieur ne ferme même pas la porte : « *et **YHWH** ferma derrière lui* » (*Genèse* 7:16).
 
-- la *tévāh* de Noaḥ, portée sur les eaux du **mabbūl** ;
-- la *tévāh* de [[Moshèh]], posée sur les eaux du fleuve.
+## Deux récits, et aucun autre
 
-Deux enfants d'un même geste : quelqu'un est enfermé dans un caisson enduit de poix, confié à l'eau, ==sans aucun moyen de se diriger==, et il en ressort pour recommencer un monde. Un vocabulaire aussi resserré n'est jamais un hasard dans ce corpus. ==Le mot lui-même fait le lien== entre les deux récits, et il le fait sans qu'aucune phrase ait à le dire.
+Le mot paraît 28 fois dans toute la Bible hébraïque. Vingt-six fois pour le caisson de [[Noaḥ]]. Les deux autres sont dans l'*Exode*.
 
-## Ce que la forme dit de la fonction
+Pařʿoh a ordonné de jeter les garçons des Hébreux dans le fleuve. Une mère a caché le sien trois mois, et ne peut plus. Elle prend une *tévāh* de papyrus, elle l'enduit de bitume et de poix, elle y met l'enfant, et elle la pose « *dans les roseaux, au bord du fleuve* » (*Exode* 2:3). La fille de Pařʿoh l'aperçoit et l'envoie chercher (*Exode* 2:5). L'enfant sera [[Mosheh|Moshèh]].
 
-Une *tévāh* n'est pas un moyen de transport, ==c'est un moyen de survivre à un passage==. Elle ne va nulle part : elle ==tient== pendant que le monde autour se défait. C'est pourquoi son absence de gouvernail n'est pas un manque. Celui qui est dedans ==n'a rien à décider==, et c'est le sens même de la scène : ce qui le porte n'est pas ce qu'il fait.
+Mets les deux scènes côte à côte. ==Une boîte enduite, des eaux qui tuent, et une vie gardée à l'intérieur.== Le texte n'explique pas ce rapprochement. Il est dans le mot : il n'y a que ces deux *tévāh*. Et la mère a regardé son fils, et vu « *qu'il était **tōv*** » (*Exode* 2:2), comme **ʾĔlohīm** regardait ses œuvres (*Genèse* 1).
 
-## Ce sur quoi cette fiche repose
+Rashi, au onzième siècle, comparait déjà les deux caissons. Celui de [[Noaḥ]] est enduit de poix dedans et dehors, parce que les eaux sont violentes. Celui de l'enfant n'a la poix qu'au-dehors : l'eau du fleuve est calme, et le petit n'en sentira pas l'odeur.
 
-*Bə-řéʾshīth* 6-8 et le récit de l'enfance de Moshèh. Le relevé des mots de navigation du corpus, qui ne sont employés ni dans l'un ni dans l'autre.
+## Ce que la forme laisse voir
+
+Une *tévāh* ne sert pas à aller quelque part. Elle sert à ==tenir pendant que le reste se défait==. Ni [[Noaḥ]] ni l'enfant ne choisissent où ils vont. L'un attend que les eaux baissent, l'autre qu'une main ouvre.
+
+## Pourquoi nous disons « arche »
+
+En hébreu, le caisson de [[Noaḥ]] et le coffre de la **bəřīth** que l'on porte dans le désert ont ==deux noms différents== : *tévāh* pour l'un, *ʾărōn* pour l'autre.
+
+La Septante a traduit les deux par le même mot, *kibōtos*, « coffre ». Le français a fait pareil, et nous disons « l'arche de Noé » et « l'arche d'alliance ». D'où l'idée, assez répandue, que l'hébreu les relie. ==Ce lien-là vient de la traduction.==
+
+Et le lien que l'hébreu fait, le grec l'a perdu. Pour l'enfant du fleuve, il emploie un autre mot encore, *thibis*.
+
+## D'où vient le mot
+
+Probablement de la langue de [[Mitsrayim|Mitsřayim]], où un mot voisin veut dire « coffre », et aussi « cercueil ». C'est l'avis le plus courant. Tous ne le tiennent pas pour sûr.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 28 fois : 26 dans *Genèse* 6 à 9, deux dans *Exode* 2. Les mots de navire y ont été comptés à part.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *kibōtos* 24 fois sur 24 dans la *Genèse*, et 172 fois sur 176 pour *ʾărōn*. Le mot *thibis* se lit dans [*Exode* 2](https://ebible.org/grcbrent/EXO02.htm), édition de Brenton.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée תֵּבָה : l'emprunt à l'égyptien.
+- Eliezer Ben-Yehuda, *Thesaurus* de la langue hébraïque, à l'entrée תבה, qui en doute.
+- [Rashi sur *Genèse* 6:14](https://www.sefaria.org/Rashi_on_Genesis.6.14) et [sur *Exode* 2:3](https://www.sefaria.org/Rashi_on_Exodus.2.3), pour la comparaison des deux caissons.
 
 ## Formes
 

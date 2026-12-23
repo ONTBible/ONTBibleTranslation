@@ -10,21 +10,29 @@
 
 ## Le shém
 
-(*Dammāsèq* / דַּמָּשֶׂק) — ==Damas==, la grande cité de Syrie, l'une des plus anciennement habitées du monde.
+(*Dammèsèq* / דַּמֶּשֶׂק), ==Damas==. Quand le mot tombe à un arrêt de la phrase, sa voyelle s'allonge et l'on dit *Dammāsèq*. D'où vient le nom ? On l'ignore : il est plus vieux que les textes qui le portent.
 
-## Ce que le corpus en fait
+La ville est bâtie dans une oasis, au bord du désert. Deux rivières la font vivre, et un général araméen en est si fier qu'il les préfère à toutes les eaux de Yisřāʾél (*2 Rois* 5:12). Un roi d'Égypte, Thoutmosis III, la nomme déjà au quinzième siècle avant notre ère.
 
-Elle paraît deux fois dans le cycle, et toujours ==à la marge==.
+## Deux fois dans la Genèse
 
-C'est de là que vient [[ʾĔlīʿèzèř]], l'intendant qui devrait hériter faute de fils. Et c'est jusqu'à ==Ḥōvāh, au septentrion de Dammāsèq==, qu'[[ʾAvřāhām]] poursuit les rois de la coalition pour délivrer [[Lōt]]. Le corpus s'en sert pour dire ==jusqu'où il est allé== : très loin, bien au-delà de ce qu'un homme aux trois cent dix-huit serviteurs devrait pouvoir.
+Elle ne paraît que deux fois dans ce livre, et toujours de loin.
 
-Elle deviendra, dans les *Nəvīʾīm*, la capitale d'ʾĂřām et l'adversaire constant du royaume du septentrion. Ici, elle n'est encore que ==la ville d'où vient un serviteur fidèle==.
+La première, c'est une distance : [[ʾAvřām]] poursuit les rois jusqu'à [[Ḥōvāh]], au septentrion de Dammāsèq (*Genèse* 14:15). La seconde, c'est un nom dans une plainte : celui qui pourrait hériter de lui est « *Dammèsèq [[ʾĔlīʿèzèř]]* » (15:2).
+
+Plus tard, elle devient la tête d'un royaume. « *La tête d'[[ʾĂřām]], c'est Dammèsèq* » (*Ésaïe* 7:8). Ses rois font la guerre à Yisřāʾél, puis des traités avec lui, et l'on voit même un marché de Yisřāʾél dans ses rues (*1 Rois* 20:34).
 
 ## Voir aussi
 
-Qui en vient : [[ʾĔlīʿèzèř]].
+Le nom qu'on lui attache : [[ʾĔlīʿèzèř]].
 
 Jusqu'où l'on va : [[Ḥōvāh]], à son septentrion.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît quarante-cinq fois, dont deux dans la *Genèse*.
+- [*Encyclopaedia Judaica*, « Damascus »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/damascus) : l'origine obscure du nom, l'oasis, et la liste de Thoutmosis III.
+- [UNESCO, « Ancienne ville de Damas »](https://web.archive.org/web/2022/https://whc.unesco.org/en/list/20/) : une ville fondée au troisième millénaire avant notre ère, l'une des plus vieilles du Moyen-Orient.
 
 ## Formes
 

@@ -9,67 +9,44 @@
 
 ## Ce que le mot dit
 
-*Yāshav* (יָשַׁב) se traduit souvent par « s'asseoir », et ce n'est pas faux —
-mais ==le français fait entendre une posture quand l'hébreu dit une
-installation==. Le mot ne regarde pas le corps. Il regarde ==le fait de rester==.
+Des vieillards sont assis sur une place, un bâton à la main. Autour d'eux, des enfants jouent. C'est ainsi que Zəkhařyāh imagine Yəřūshālayim en paix : « *des vieux et des vieilles s'assiéront encore sur ses places* » (Zacharie 8:4).
 
-## La scène : la tente qu'on ne replie plus
+Le verbe est *yāshav* (יָשַׁב). Il veut dire ==s'asseoir==, et il veut dire aussi ==rester, habiter==. Pour nous ce sont trois verbes. ==En hébreu, habiter un pays, c'est s'y asseoir.==
 
-Vous vivez sous la tente. Chaque matin, la même chose : on arrache les piquets,
-on roule les peaux, on charge. Rien de ce que vous possédez ne pèse plus que ce
-qu'une bête peut porter, ==parce que tout doit pouvoir repartir==.
+## Rester quelque part
 
-Un jour vous ne repliez pas. Le lendemain non plus. Vous creusez une fosse pour
-le grain, vous montez un mur bas, vous plantez quelque chose qui met trois ans à
-donner.
+Quand on vit sous la tente, on replie tout, on charge les bêtes, on repart. Puis un jour, on ne replie pas.
 
-==C'est cela, *yāshav*.== Pas le geste de s'asseoir : ==le moment où ce qui
-pouvait repartir ne repart plus==.
+Un seul verset emploie le verbe deux fois, pour deux hommes : « [[ʾAvram|ʾAvřām]] *s'installa au pays de* [[Kenaʿan|Kənaʿan]], *et* [[Lot|Lōt]] *s'installa dans les villes de la plaine* » (Genèse 13:12). L'un choisit un pays, l'autre des villes, et il plante ses tentes jusqu'à [[Sedom|Sədom]].
 
-## Ce que la racine produit
+Suis [[Lot|Lōt]] à la trace, et le verbe raconte tout seul :
 
-Deux mots du corpus le montrent mieux que n'importe quelle définition, et tous
-deux viennent de là.
+- d'abord il s'installe ==près== de [[Sedom|Sədom]] (Genèse 13:12) ;
+- au chapitre suivant, « *il habitait à* [[Sedom|Sədom]] » (Genèse 14:12) : c'est pourquoi la guerre l'emporte ;
+- à la fin, il est « *assis à la porte de* [[Sedom|Sədom]] » (Genèse 19:1), l'endroit où les anciens d'une ville se réunissent.
 
-- *shèvèth* — ==le séjour établi==. *Bə-řéʾshīth* 16 compte dix ans de *shèvèth*
-  d'[[ʾAvřām]] au pays de [[Kenaʿan|Kənaʿan]] : non pas dix ans de passage, ==dix ans
-  d'être resté==, et c'est cette durée-là qui rend la suite du chapitre
-  intelligible.
-- *mōshāv* — ==l'établissement==, le lieu où l'on s'est mis. La table des peuples
-  s'en sert pour dire où chaque lignée ==a fini par tenir==.
+==Il s'est assis un peu plus loin à chaque fois.==
 
-La racine ne fabrique donc pas des noms de sièges. Elle fabrique ==des noms
-d'ancrage==.
+## Qayin au pays de l'errance
 
-## Deux hommes s'assoient, et pas au même endroit
+[[Qayin]] est condamné à être « *errant et vagabond* » (Genèse 4:12). Puis le texte écrit : « *et il s'installa au pays de Nōd* » (Genèse 4:16). Or *Nōd* ressemble au mot « vagabond », *nād*. ==Il s'est assis au pays de l'Errance.== Au verset suivant, il bâtit une ville.
 
-Un seul verset porte le verbe deux fois, et c'est le cœur de ce que le mot sait
-dire.
+Le texte ne dit pas s'il a trouvé le repos. Il laisse les deux mots se heurter.
 
-*Bə-řéʾshīth* 13 : [[ʾAvřām]] *yāshav* ==dans le pays== de [[Kenaʿan|Kənaʿan]] — une
-étendue entière, sans mur. [[Lōt]] *yāshav* ==dans les villes== de la plaine, et
-dresse ses tentes jusqu'à [[Sedom|Sədom]]. Le même verbe, et ==deux choses très différentes==. L'un s'est fixé à un pays et
-continue de dresser des tentes ; l'autre s'est fixé à des villes.
+## S'asseoir pour régner
 
-Un chapitre plus loin, le mot revient sous sa forme de participe — *yoshév* — et
-il tombe en fin de verset comme la réponse à une question qu'on n'avait pas
-posée. Si [[Lōt]] a été emmené par les rois, c'est ==qu'il était là==. La tente
-est entrée dans la ville, et ==le corpus ne raconte pas ce déplacement : il le
-constate en un seul mot==.
+Celui qui s'assied peut aussi être celui qui juge ou qui règne. « *Celui qui siège dans les **shāmayim** rit* » (Psaumes 2:4). Les rois s'agitent, et lui reste assis.
 
-## Ce que le mot dit en creux
+## Les mots de la famille
 
-Il y a dans le corpus un homme à qui *yāshav* est refusé. [[Qayin]] est renvoyé
-==errant==, et l'errance est très exactement ==l'impossibilité de *yāshav*==. Ce qu'il fait alors mérite d'être vu : il bâtit une ville. ==Celui qui ne peut
-pas s'asseoir se construit un dedans==, et c'est le premier mur de tout le
-corpus. Le verbe manquant produit l'enceinte.
+- *Shèvèth*, ==le fait de rester==. [[Sarai|Sāřay]] donne [[Hagar|Hāgāř]] à [[ʾAvram|ʾAvřām]] « *au bout de dix ans qu'il restait au pays de* [[Kenaʿan|Kənaʿan]] » (Genèse 16:3).
+- *Mōshāv*, ==l'endroit où l'on habite==. Le mot sert dans la liste des peuples pour dire où vit chacun (Genèse 10:30).
 
-## Ce sur quoi cette fiche repose
+## D'où nous le savons
 
-*Bə-řéʾshīth* 4 pour [[Qayin]], *Bə-řéʾshīth* 10 pour *mōshāv*, *Bə-řéʾshīth* 11, 13 et
-14 pour [[ʾAvřām]] et [[Lōt]], *Bə-řéʾshīth* 16 pour *shèvèth*. Le verbe traversera
-tout le corpus — on s'assied à une porte, sur un trône, dans un pays — et cette
-fiche devra être reprise à mesure.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y paraît 1 082 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יָשַׁב : s'asseoir, siéger comme roi ou comme juge, rester, habiter. L'araméen, le phénicien et l'akkadien ont le même verbe.
+- [*The Assyrian Dictionary* de l'université de Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume A/2, pages 386 et suivantes : *ašābu* veut dire s'asseoir, siéger, puis résider quelque part.
 
 ## Formes
 

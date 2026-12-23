@@ -8,41 +8,48 @@
 - *ou* : comme dans « loup ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Faire demi-tour
+## La colombe rentre
 
-Avant tout le reste, et c'est le point de cette fiche : ce verbe est ==entièrement ordinaire==. Il dit qu'on refait en sens inverse le chemin qu'on a fait. Rentrer chez soi. Revenir sur ses pas. Se retourner.
+[[Noaḥ]] ouvre la fenêtre et lâche un corbeau. L'oiseau part, *yātsōʾ wā-shōv*, « *sortant et revenant* » (*Genèse* 8:7). Puis il lâche une colombe. Elle ne trouve pas où poser la patte. « *Elle revint vers lui, dans l'arche, car il y avait de l'eau partout. Il tendit la main, la prit et la fit rentrer* » (8:9).
 
-Regarde-le travailler dans la scène la plus concrète du corpus.
+*Shūv* (שׁוּב), c'est cela : ==faire demi-tour, revenir==. C'est un verbe de tous les jours, et l'un des plus fréquents de la Bible.
 
-[[Noaḥ]] ouvre la fenêtre de l'arche et lâche le corbeau, qui part *yātsōʾ wā-shōv* — ==sortant et revenant==, sans se poser nulle part. Puis la colombe. Elle ne trouve pas où poser la plante de son pied, alors *wa-tāshov ʾélāw ʾèl ha-tévāh* — ==elle revint vers lui, à l'arche==. Il tend la main, il la reprend, il la ramène auprès de lui. Sept jours plus tard, il recommence.
+## Deux retours difficiles
 
-Voilà tout le verbe : ==un oiseau qui rentre parce qu'il n'y a nulle part ailleurs où tenir==.
+Le même mot porte parfois beaucoup plus lourd.
 
-## Deux retours qui coûtent
+À l'**ʾādām**, dans le Jardin : tu mangeras ton pain « *jusqu'à ce que tu retournes à l'* **ʾădāmāh**, *car c'est d'elle que tu as été pris* » (*Genèse* 3:19). ==Mourir, c'est refaire le chemin à l'envers.==
 
-Le mot ne sert pas qu'aux oiseaux, et il ne s'adoucit pas quand il porte davantage.
+À [[Hagar|Hāgāř]], enceinte, qui s'est enfuie de chez sa maîtresse : « *Retourne* » (16:9). Un seul mot, le mot de la colombe. Il demande à une femme de rentrer là où elle a souffert.
 
-*Genèse* 3:19 — *ʿad shūvèkhā ʾèl hā-ʾădāmāh* : ==jusqu'à ton retour vers le sol==. L'**ʾĀdām** en vient, il y retourne. Ce n'est pas une image de la mort, c'est ==le verbe du trajet==, employé à l'endroit qu'il faut : on est allé quelque part, on revient d'où l'on vient.
+## La route de Béth Lèḥèm
 
-*Genèse* 16:9 — le **malʾakh** **YHWH** trouve [[Hāgāř]] près d'une source, en fuite, enceinte. Son premier mot est *shūvī* : ==retourne==. Refais le chemin à l'envers. Rentre chez celle que tu as quittée. Le verbe est le même que celui de la colombe, et il demande ici quelque chose d'énorme — mais ==le mot, lui, ne dit rien de plus que le demi-tour==.
+Dans le premier chapitre de *Ruth*, le verbe revient ==douze fois==.
 
-## Et c'est de là que vient **təshūvāh**
+Noʿŏmī a tout perdu en pays de [[Moʾav|Mōʾāv]], son mari et ses deux fils. Elle rentre. Sur la route, elle dit à ses belles-filles : « *Allez, retournez chacune chez votre mère* » (*Ruth* 1:8). L'une obéit. Řūth refuse : « *Ne me presse pas de te quitter, de m'en retourner* » (1:16).
 
-Maintenant, le mot lourd.
+Et à la fin, le texte dit de Řūth qu'elle « *revint* » de [[Moʾav|Mōʾāv]] (1:22). Pourtant elle n'a jamais vécu à Béth Lèḥèm. ==Elle revient dans un pays où elle n'était pas encore allée.==
 
-Le mot **təshūvāh** est un nom bâti sur ce verbe-ci. Rien d'autre. Le français le rend « repentance » ou « pénitence », et l'ONT refuse les deux — parce que ces mots-là parlent de ce qu'on ==ressent== ou de ce qu'on ==paie==, et que l'hébreu, lui, parle de ==la direction dans laquelle on marche==.
+## Revenir vers quelqu'un
 
-Une fois que tu as vu la colombe rentrer à l'arche, tu sais ce que le mot veut dire. ==On était parti. On refait le chemin dans l'autre sens. On rentre.== Ce n'est ni un sentiment ni une dette : c'est une ==volte-face== physique, décrite par le verbe le plus banal qui soit.
+Les **nəvīʾīm** ont pris ce verbe de la route pour parler à un peuple entier. « *Reviens, Yisřāʾél, jusqu'à **YHWH** ton* **ʾĔlohīm** » (*Osée* 14:2 (14:1)). Dans *Amos* 4, un reproche tombe cinq fois, comme un refrain : « *Et vous n'êtes pas revenus jusqu'à moi.* »
 
-C'est pour cela que la fiche du verbe doit être lue avant celle du nom. ==Le mot lourd est fait du mot léger==, et il n'ajoute rien que le verbe n'ait déjà.
+Le retour va dans les deux sens : « *Revenez vers moi, et je reviendrai vers vous* » (*Malachie* 3:7).
 
-## Un redoublement, en passant
+De ce verbe vient le nom **təshūvāh**, le retour. On le traduit souvent par « repentance », et l'on pense à un regret. L'hébreu pense d'abord à des pieds. ==On était parti, on rentre.==
 
-*Genèse* 18:10 porte *shōv ʾāshūv* : l'==infinitif absolu== posé devant son propre verbe conjugué. Le visiteur ne dit pas qu'il a l'intention de revenir — la construction pose ==la certitude==, et la glose du chapitre le relève.
+## « Revenir, je reviendrai »
 
-## Ce sur quoi cette fiche repose
+Un visiteur annonce un fils à [[ʾAvraham|ʾAvřāhām]] : *shōv ʾāshūv*, « *revenir, je reviendrai vers toi* » (*Genèse* 18:10). L'hébreu double le verbe pour appuyer. ==C'est une promesse ferme.==
 
-Les 17 emplois de *Genèse* 1-19, relevés sur le témoin. La fiche de **təshūvāh** porte ce que le nom fait ; celle-ci ne porte que le verbe.
+## Voir aussi
+
+**təshūvāh**, le nom tiré de ce verbe. *bōʾ*, venir. *yātsāʾ*, sortir. **nāḥam**, l'autre verbe du changement.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le verbe y paraît 1 056 fois, dont 111 dans *Jérémie* et 12 dans le premier chapitre de *Ruth*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שׁוּב : se retourner, revenir ; l'arabe *thāba* et l'araméen *tūb*, revenir.
 
 ## Formes
 

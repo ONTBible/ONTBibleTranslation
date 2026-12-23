@@ -7,17 +7,48 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *ll* : on reste un instant sur la lettre.
 
-## Ce que le mot dit
+## Des pierres et des mots
 
-La racine dit ==léger==. ==Qillél== (*Qallél* / קַלֵּל), c'est ==alléger== — retirer du poids à quelque chose, non pas le supprimer. Il faut donc l'entendre avec la **kāvōd**, qui est la pesanteur fonctionnelle d'une réalité : son poids dans l'ordre, ce qu'elle fait basculer dans la balance. ==Qillél== est l'opération inverse : on ==retire de ce poids==. Ce qui est allégé compte moins, porte moins, pèse moins — et continue d'exister.
+Le roi Dāwid quitte sa ville, vaincu. Sur la colline d'en face, un homme le suit. Il s'appelle Shimʿī, et il hurle : « *Va-t'en, va-t'en, homme de sang !* » Il jette des pierres, il jette de la poussière. Le texte résume : il *qillél* (*2 Samuel* 16:5-13).
 
-C'est ce qui rend « maudire » si trompeur. Notre malédiction est un sort jeté, une force hostile lancée contre quelqu'un ; elle vient d'un imaginaire magique. ==Qillél== ne lance rien. Il ==retire==, et ce qui reste fonctionne encore, en dessous de ce qu'il pouvait.
+On traduit par « maudire » ou « insulter ». C'est juste. Mais ==la racine dit autre chose : être léger==.
 
-Regarde l'*ʾădāmāh*. Après le Jardin, elle est allégée — et le texte le montre : elle produira ronces et chardons, ==et== du pain. Elle porte moins, elle porte encore. Ce n'est pas une terre frappée de stérilité, c'est une terre dont la capacité a été réduite.
+Sous cette racine, on trouve la légèreté toute simple. La colombe sort de l'arche pour voir « *si les eaux ont* qallū », si elles se sont allégées, si elles ont baissé (*Genèse* 8:8). Et *qillél* (קִלֵּל), la forme intensive, c'est ==traiter quelqu'un comme une chose sans poids==.
 
-Et regarde ce que **YHWH** promet après les eaux, qui n'a de sens qu'avec ce mot : *je ne ==qillél== plus l'*ʾădāmāh*à cause de l'ʾādām*. Non pas « je ne maudirai plus » — ==je n'en retirerai plus davantage==. La promesse porte sur un ==seuil== : ce qui a été allégé le reste, cela n'ira pas plus loin.
+## Lourd et léger
 
-Son opposé exact est **bāřakh**, doter d'une capacité active — alourdir de pouvoir. Et son cousin **ʾāřūř** dit encore autre chose : non pas alléger mais ==dévier==, faire fonctionner de travers. Trois opérations distinctes que le français rend par deux mots, bénir et maudire, en écrasant tout.
+Le contraire est *kāvéd*, être lourd. C'est la racine de la **kāvōd**, le poids d'une personne, son honneur.
+
+Un verset met les deux sur la même balance. **YHWH** parle : « *Ceux qui me donnent du poids, je leur donnerai du poids ; ceux qui me méprisent seront légers* » (*1 Samuel* 2:30).
+
+Deux lois se répondent aussi. « *Donne du poids à ton père et à ta mère* » (*Exode* 20:12). Et à l'inverse, celui qui *qillél* son père ou sa mère est puni de mort (*Exode* 21:17). ==Honorer, c'est donner du poids. Maudire, c'est en ôter.==
+
+## Le sourd n'entend pas
+
+« *Tu ne* qallél *pas un sourd* » (*Lévitique* 19:14).
+
+Pourquoi cette loi ? Il n'entendra rien. Il ne sera même pas blessé. Mais ==on l'aura traité comme rien==, et quelqu'un d'autre a entendu : « *Tu craindras ton* **ʾĔlohīm** », ajoute le verset.
+
+## Après les eaux
+
+[[Noaḥ]] est sorti de l'arche. **YHWH** respire l'odeur de l'offrande et se dit : « *Je ne recommencerai plus à* qallél *l'**ʾădāmāh** à cause de l'* **ʾādām** » (*Genèse* 8:21).
+
+Au Jardin, le sol avait été frappé, mais avec un autre mot : il était *ʾāřūř* (*Genèse* 3:17). Le texte ne dit donc pas que l'**ʾădāmāh** ait été « allégée » ce jour-là. On ne sait pas s'il regarde vers le Jardin ou vers les eaux qui viennent de tout couvrir. La fin du verset parle des eaux : « *je ne frapperai plus tout vivant* ».
+
+Écoute pourtant la racine. Un peu plus haut, elle a servi deux fois pour les eaux : elles *qallū*, elles se sont faites légères (8:8 et 8:11). Elle revient ici à la forme intensive, celle de Shimʿī et de ses pierres. ==Les eaux ont perdu leur poids, et **YHWH** dit qu'il ne traitera plus le sol comme une chose qui n'en a pas.==
+
+## Deux mots pour maudire
+
+*Qillél* et *ʾāřūř* ne sont pas le même geste. *Genèse* 12:3 les met ensemble : celui qui *qillél* [[ʾAvram|ʾAvřām]], **YHWH** le rendra *ʾāřūř*. L'homme méprise. **YHWH** répond avec un autre mot, celui qui a frappé le serpent et le sol (*Genèse* 3:14, 17).
+
+## Voir aussi
+
+**kāvōd**, le poids. *ʾāřūř*, l'autre mot. *bāřakh*, bénir. **ʾădāmāh**, le sol.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. La racine y paraît 82 fois. *Genèse* 8:21 est le seul verset où ce verbe a l'**ʾădāmāh** pour objet.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קָלַל : être léger, rapide, de peu de prix ; à la forme intensive, maudire, proprement « rendre méprisable ».
 
 ## Formes
 

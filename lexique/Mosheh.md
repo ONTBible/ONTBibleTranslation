@@ -7,57 +7,48 @@
 - *sh* : le « ch » de « chat ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le nom que sa mère n'a pas donné
+## Un nom tiré de l'eau
 
-Un enfant est posé sur le fleuve dans une caisse enduite de poix, parce qu'un roi
-a ordonné qu'on jette les garçons. Une fille de ce roi le trouve, le garde, et
-c'est ==elle== qui le nomme : ==Moshèh== (*Moshèh* / מֹשֶׁה).
+Le roi de [[Mitsřayim]] a ordonné de jeter au fleuve tous les garçons qui naissent. Une mère cache le sien trois mois. Puis elle prend une caisse de papyrus, elle la bouche avec du bitume et de la poix, elle y couche l'enfant, et elle la pose dans les roseaux (*Exode* 2:3).
 
-Le texte donne la raison qu'elle en donne : « *parce que je l'ai tiré des eaux* ».
-En hébreu, *māshāh* (מָשָׁה) veut dire ==tirer hors de l'eau==. Et la forme du
-nom est active : non pas « celui qui a été tiré », mais ==celui qui tire==.
+La fille du roi le trouve. Quand il a grandi, il devient son fils, et ==c'est elle qui le nomme== : (*Moshèh* / מֹשֶׁה), « *parce que je l'ai tiré des eaux* » (2:10).
 
-C'est la première chose à voir, et elle décide de tout le reste. On l'a nommé
-d'après ce qu'on lui a fait, et le nom dit ce ==qu'il fera== : il tirera un
-peuple hors des eaux. Il ne le sait pas encore. Personne ne le sait. Le **shém**
-est posé quatre-vingts ans avant que la chose arrive.
+*Māshāh*, en hébreu, c'est ==tirer hors de l'eau==. Mais regarde la forme du nom : elle ne dit pas « celui qu'on a tiré ». Elle dit ==« celui qui tire »==. Un jour, il fera sortir de l'eau tout un peuple. *Ésaïe* se souviendra de « *celui qui les fit monter de la mer* » (63:11).
 
-## Ce qu'il est dans le corpus, et ce qu'il n'est pas
+## Et en égyptien ?
 
-Il n'est pas un fondateur de religion. Il est ==celui par qui une parole passe==,
-et le corpus insiste beaucoup sur ce qu'il lui en coûte : il bégaie, il refuse,
-il demande qu'on envoie quelqu'un d'autre, il se met en colère, il frappe un
-rocher qu'il devait seulement nommer. On lui refusera d'entrer dans le pays vers
-lequel il a marché quarante ans.
+Celle qui parle est une princesse de [[Mitsřayim]]. Beaucoup de savants pensent que le nom est égyptien, de *mes*, ==« enfant », « fils »==.
 
-Ce n'est pas un accident du récit. C'est ce que le corpus tient pour vrai d'un
-**nāvīʾ** : il ne porte pas le **dāvāř** ==malgré== sa vie, il le porte ==par==
-elle. Un envoyé qui n'aurait rien à traverser transmettrait une annonce ; celui
-qui traverse transmet une profondeur.
+Les deux peuvent tenir ensemble : un nom de là-bas, ==que l'hébreu a entendu à sa façon==.
 
-## La face, le dos, et ce que ça nous apprend
+## Il ne voulait pas y aller
 
-C'est à lui qu'il est dit : « *tu ne peux pas voir ma face et vivre* ». On le place
-dans le creux d'un rocher, une main le couvre, et il ne voit qu'==un dos==.
+Devant le buisson qui brûle, **YHWH** l'appelle, et il cherche des excuses. Je ne suis pas un homme de paroles, dit-il, « *j'ai la bouche lourde et la langue lourde* » (*Exode* 4:10). Et pour finir : envoie qui tu voudras (4:13).
 
-La scène passe souvent pour un refus. Elle n'en est pas un — elle décrit ==une
-contrainte de structure==. Ce qui est vu là est un mode de présence emprunté, et
-d'un mode emprunté on ne peut voir que le mode. Le corpus le dit ailleurs sans
-détour : ce dos est ==celui d'un **malʾākh**==, et c'est pourquoi il n'y a jamais
-contradiction entre « ***YHWH** lui apparut* » et « *le **malʾākh** de **YHWH**
-lui apparut* ». C'est le même événement, dit une fois par sa source, une fois par
-son vêtement.
+==Il a quatre-vingts ans quand il parle à Pařʿoh== (7:7).
 
-## Ce que la fiche porte, et ce qui reste à venir
+*Nombres* dira qu'il était le plus **ʿānāw**, le plus courbé de tous les hommes (12:3). Et il a payé cher. Un jour, au désert, **YHWH** lui dit de ==parler== au rocher pour qu'il donne de l'eau. Il le ==frappe==, deux fois. L'eau sort, mais il n'entrera pas dans le pays (*Nombres* 20:8-12).
 
-Elle repose sur ce que le corpus dit de lui hors de *Shəmōth*, qui n'est pas
-encore écrit. Le buisson, le Nom, les Dix Paroles et la mort sur la montagne
-attendent tous leur propre page. ==Cette fiche
-sera reprise en entier== quand ces textes existeront ; ce qu'elle porte
-aujourd'hui n'est que ce qui a déjà servi ailleurs.
+## La face et le dos
+
+Il demande : « *fais-moi voir ta **kāvōd*** ». La réponse est que personne ne peut voir la face de **YHWH** et vivre. Mais il y a une place près de lui, sur le rocher. **YHWH** l'y mettra, le couvrira de sa main, et passera. « *Tu me verras de dos* » (*Exode* 33:18-23).
+
+Ce n'est pas un refus. ==C'est une main qui protège.==
+
+Le même livre dit pourtant que **YHWH** lui parlait « *face à face, comme un homme parle à son ami* » (33:11). ==Les deux phrases sont dans la même page==, et le texte les laisse là.
+
+## Personne ne sait où il est
+
+Il meurt au pays de [[Mōʾāv]], à cent vingt ans, l'œil encore clair. Il a vu le pays de loin. Il est enterré dans une vallée, et « *personne n'a connu son tombeau, jusqu'à ce jour* » (*Deutéronome* 34:6-7).
+
+« *Il ne s'est plus levé en Yisřāʾél de **nāvīʾ** comme Moshèh, que **YHWH** a connu face à face* » (34:10).
 
 ## Voir aussi
 
-**nāvīʾ**, pour ce qu'il est. **malʾākh** et **ʿōlām**, pour ce qu'il a vu de dos.
-**dāvāř**, pour ce qu'il porte. Et [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], l'autre
-homme du corpus dont la fin échappe au récit ordinaire.
+**nāvīʾ**, ce qu'il est. **kāvōd**, ce qu'il demande à voir. **ʿānāw**, ce que l'on dit de lui. Le [[Sinai|Sīnay]], où il monte. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], qui fera entrer le peuple à sa place.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Son nom y paraît sept cent soixante-six fois, et le verbe *māshāh* trois fois seulement.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מֹשֶׁה, pour l'origine égyptienne, qu'ils disent probable.
+- ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, à l'entrée משׁה, pour « tirer hors de l'eau ».

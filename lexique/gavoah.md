@@ -8,43 +8,53 @@
 - *h* : à la fin du mot, il s'entend : un souffle léger.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le seul emploi de tout *Bə-řéʾshīth*, et c'est une montagne
+## Jusqu'au-dessus des montagnes
 
-Les eaux du **mabbūl** montent. Elles portent la caisse, elles couvrent le sol, elles montent encore. Et le texte, pour dire jusqu'où, nomme ce qu'il y a de plus haut sous le ciel : *toutes les montagnes hautes* (*hè-hāřīm ha-gəvohīm* / הֶהָרִים הַגְּבֹהִים), *Genèse* 7:19.
+Les eaux du **mabbūl** montent. Elles portent l'arche, elles couvrent le sol, elles montent encore. Pour dire jusqu'où, le texte nomme ce qu'il y a de plus haut : « *toutes les montagnes hautes qui sont sous tous les **shāmayim*** » (*Genèse* 7:19).
 
-Voilà tout ce que ce mot fait ici. ==Il mesure.== Les montagnes ne sont pas accusées d'être hautes ; elles sont hautes, et c'est ce qui rend le chiffre effrayant.
+*Hè-hāřīm ha-gəvohīm* (הֶהָרִים הַגְּבֹהִים), les montagnes hautes. **Gāvoah** (*gāvoah* / גָּבֹהַּ), c'est ==haut==. Le mot ne revient pas ailleurs dans la Genèse. Il est là pour que tu lèves les yeux, et que tu comprennes que l'eau est passée par-dessus.
 
-Retiens la place de ce verset, parce qu'elle décide de la fiche. Toute la famille de la hauteur — le verbe **gāvah**, le nom **govah**, cet adjectif — ==ne paraît qu'une seule fois dans tout *Bə-řéʾshīth*==, et c'est ici. Le premier mot de hauteur du corpus qualifie ==de la roche==.
+## Ce qui est haut
 
-## Ce que l'adjectif qualifie, quand on le laisse parler
+Regarde ce que le mot accompagne d'ordinaire. Des murailles, celles des villes du Bāshān (*Deutéronome* 3:5). Des portes, des tours, des collines. Un poteau de cinquante coudées dressé pour pendre un homme (*Esther* 5:14). L'autel de bois vu par Yəḥèzqéʾl, « *trois coudées de haut* » (*Ézéchiel* 41:22).
 
-Regarde ce qu'il accompagne ailleurs, et ce sont presque toujours des choses qu'on pourrait mesurer au coude.
+Et ce verset, dans un chant qui fait le tour du monde et donne à chacun sa place :
 
-Un arbre dressé pour une potence : « *un bois haut de cinquante coudées* » (*ʿéts gāvoah ḥămishshīm ʾammāh* / עֵץ גָּבֹהַּ חֲמִשִּׁים אַמָּה), *Esther* 5:14. Un meuble du sanctuaire vu en vision : « *l'autel de bois, trois coudées de haut* » (*ha-mizbéaḥ ʿéts shālōsh ʾammōth gāvoah* / הַמִּזְבֵּחַ עֵץ שָׁלוֹשׁ אַמּוֹת גָּבֹהַּ), *Ézéchiel* 41:22. Et le verset qui dit à qui appartient quoi dans le monde : « *les montagnes hautes sont pour les bouquetins* » (*hāřīm ha-gəvohīm la-yəʿélīm* / הָרִים הַגְּבֹהִים לַיְּעֵלִים), *Psaumes* 104:18 — les hauteurs ne sont pas un trône, ce sont ==le domaine d'un animal qui grimpe==.
+> « *Les montagnes hautes sont pour les bouquetins, les rochers sont l'abri des damans.* »
 
-Une potence, un autel, un rocher à bouquetins. ==Le mot ne porte aucun verdict. Il donne une dimension.==
+C'est *Psaumes* 104:18. La hauteur n'y est pas un trône. ==C'est la maison d'une bête qui grimpe.==
 
-## Le compte, et l'unique exception
+## Ceux qui se tiennent haut
 
-L'adjectif paraît ==37 fois==. ==Dans un seul de ces versets il y a un **lév**.== Un sur trente-sept. Et ce verset-là est précisément celui qui sépare les deux choses.
+Le mot sert aussi pour les gens, et là il change de ton. « *Ne multipliez pas les paroles hautes, hautes* », chante Ḥannāh, qu'on a longtemps humiliée (*1 Samuel* 2:3). Elle redouble le mot, comme on imite quelqu'un qui parle de haut.
 
-Un **nāvīʾ** est envoyé oindre un roi. Il voit l'aîné, grand, bien fait, et il pense avoir trouvé. Alors **YHWH** l'arrête : « *ne regarde pas son apparence ni la hauteur de sa **qōmāh*** » (*wə-ʾèl gəvoah qōmāthō* / וְאֶל גְּבֹהַּ קוֹמָתוֹ) « *… car l'**ʾĀdām** regarde aux yeux, et **YHWH** regarde au **lévāv*** » (*wa-YHWH yiřʾèh la-lévāv* / וַיהוָה יִרְאֶה לַלֵּבָב), *1 Samuel* 16:7.
+*Ecclésiaste* 5:7 (5:8) regarde un pauvre qu'on écrase dans une province, et explique comment cela tient : « *au-dessus d'un haut veille un plus haut, et de plus hauts encore au-dessus d'eux* ». Nous disons « les hauts fonctionnaires ».
 
-Vois ce qui se passe. La seule fois où cet adjectif croise un **lév** dans tout le témoin, ==c'est pour être écarté par lui==. Le mot de la hauteur et le mot du lieu où l'on décide se rencontrent une fois, et la rencontre sert à dire que ==l'un ne renseigne pas sur l'autre==.
+Quand l'orgueil est au-dedans, l'hébreu ajoute l'endroit : « *haut de **lév*** » (*gəvah lév* / גְּבַהּ לֵב), *Proverbes* 16:5. Ou les yeux, ou la **řūaḥ** : « *mieux vaut une **řūaḥ** patiente qu'une **řūaḥ** haute* » (*Ecclésiaste* 7:8).
 
-Et le texte a préparé son piège. Le roi qu'on va déposer avait été présenté à son entrée par ce même adjectif : « *plus haut que tout le peuple, des épaules et au-dessus* » (*1 Samuel* 9:2). La taille ne mentait pas. ==Elle ne disait simplement rien de ce qu'on lui avait fait dire.==
+## L'erreur de Shəmūʾél
 
-## Pourquoi il faut un adjectif à part
+Shəmūʾél vient chez Yishay désigner un roi. Il voit entrer le fils aîné, grand, solide, et il se dit que c'est lui. **YHWH** l'arrête :
 
-L'hébreu aurait pu se contenter du verbe. Il a trois mots, et les trois font trois choses.
+> « *Ne regarde pas son apparence, ni sa haute **qōmāh**, car je l'ai écarté. L'**ʾādām** voit ce qui est devant les yeux, et **YHWH** voit le **lévāv**.* »
 
-Le verbe **gāvah** dit ==le mouvement== : quelque chose monte, à un moment, et il y avait un avant. Le nom **govah** dit ==la mesure== : tant de coudées, qu'on écrit. Cet adjectif-ci dit ==l'état== : la chose est haute, et elle l'était avant qu'on la regarde.
+C'est *1 Samuel* 16:7. Le lecteur sait pourquoi l'avertissement tombe là. Le roi qu'il faut remplacer, Shāʾūl, était entré dans le récit par ce même mot : « *plus haut que tout le peuple, depuis l'épaule* » (*1 Samuel* 9:2).
 
-C'est pourquoi il sert aux montagnes, aux murailles, aux portes, aux collines sous lesquelles on dresse des ʾăshéřīm. ==Rien de tout cela n'est monté : tout cela est haut.== Une chose qui monte a un auteur ; une chose qui est haute n'en a pas — et c'est exactement ce qui rend le mot inoffensif.
+On avait choisi une fois à la taille. ==La hauteur disait vrai : Shāʾūl était grand. Elle ne disait rien de son lév.==
 
-## Ce sur quoi cette fiche repose
+## Vu de plus haut
 
-Les 37 emplois du lemme dans le témoin, relevés par programme, et le décompte des versets qui portent un **lév** ou un *lévāv* : ==un seul==, *1 Samuel* 16:7. Le partage de la famille entre la Torah et le reste : trois occurrences de cet adjectif dans la Torah — *Genèse* 7:19, *Deutéronome* 3:5 et 28:52 —, et ==aucune, ni pour le verbe ni pour le nom==.
+Un dernier verset retourne le regard. « *Oui, **YHWH** est élevé, et il voit celui qui est bas ; et le haut, il le connaît de loin* » (*Psaumes* 138:6). On croit qu'en montant on se rapproche de lui. ==C'est l'homme d'en bas qu'il voit de près.==
+
+## Voir aussi
+
+**gāvah**, le verbe : monter. **govah**, la hauteur qu'on mesure. **qōmāh**, la taille de ce qui se tient debout.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 37 fois, dont trois dans la Torah : *Genèse* 7:19, *Deutéronome* 3:5 et 28:52. Il faut y ajouter quatre emplois de la forme courte *gəvah*, que l'on compte à part ; trois disent l'orgueil, celui du **lév**, de la **řūaḥ** ou des yeux, et le quatrième un cèdre.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גָּבֹהַּ : haut, haut placé, hautain.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *hupsēlos*, « élevé », 25 fois sur 27. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
 
 ## Formes
 

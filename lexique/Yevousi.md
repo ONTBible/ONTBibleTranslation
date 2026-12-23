@@ -11,23 +11,38 @@
 
 ## Le shém
 
-(*Yəvūsī* / הַיְבוּסִי) — celui de ==Yəvūs== (*Yəvūs* / יְבוּס). Le **shém** du peuple est celui de sa ville, et l'hébreu le forme au singulier gentilice : ==un seul mot pour tout un peuple==, comme il dit [[ʾĔmořī]], [[Kenaʿani|Kənaʿănī]], [[Giřgāshī]].
+(*Yəvūsī* / הַיְבוּסִי) veut dire « celui de Yəvūs ». L'hébreu dit « le Yəvūsī » au singulier pour parler de tout le peuple. Et *Yəvūs*, c'est ==Yəřūshālayim==, comme l'expliquent *Juges* 19:10 et *1 Chroniques* 11:4.
 
-Le nom de la ville se rattache le plus probablement à *bus* (*būs* / בּוּס) — ==fouler, piétiner==. Le lieu foulé : l'aire qu'on bat du pied, le sol tassé par le passage. Le corpus ne l'explique nulle part, et l'ONT ne comble pas — mais la racine est là, et elle donne au nom une couleur de ==seuil== plutôt que de forteresse.
+Pourtant, la ville portait déjà son grand nom. Des lettres sur argile, écrites par un de ses chefs au quatorzième siècle avant notre ère, l'appellent *Urusalim*. *Yəvūs* est donc plutôt un second nom, tiré de celui de ses habitants.
 
-## Ce que le corpus en fait
+Un dictionnaire classe ce nom sous *būs* (*būs* / בּוּס), ==« piétiner »==. Le texte ne l'explique jamais.
 
-Et cette ville est ==Yəřūshālayim==, avant qu'elle porte ce nom. Dāwid s'en emparera dans *Shəmūʾél béth* 5. Mais elle est ==déjà inscrite ici==, dans la table des nations, comme ==une cité kənaʿănī== — parmi celles que la parole de [[Noaḥ]] a frappées de dysfonctionnement.
+## Ceux qu'on n'a pas chassés
 
-Regardez ce que le corpus construit. La ville qui portera le Bayith, le lieu où le **Shém** de **YHWH** habitera, ==commence dans cette liste, du côté de [[Ḥām]]==.
+Yəhōshuaʿ passe, et les Yəvūsī restent. Les fils de Yəhūdāh ne peuvent pas les chasser (*Josué* 15:63). Ceux de Binyāmin non plus (*Juges* 1:21). Le texte ajoute les deux fois : ils habitent là « *jusqu'à ce jour* ».
 
-Ce que [[Noaḥ]] a prononcé sur [[Kenaʿan|Kənaʿan]], Dāwid l'accomplit — non en détruisant, mais ==en transformant la cité kənaʿănī en ville de **YHWH**==. Le *ʾāřūř* n'a pas le dernier mot sur le lieu.
+Un soir, un voyageur arrive devant leurs murs. La nuit tombe, son serviteur veut s'arrêter. Lui refuse : c'est « *une ville d'étrangers* » (*Juges* 19:12).
+
+Puis Dāwid vient, et prend la ville. Ses habitants l'avaient nargué : même des aveugles et des boiteux suffiraient à te repousser (*2 Samuel* 5:6-7).
+
+## L'aire de battage
+
+La plus belle scène vient après. Le malheur frappe le pays, et le **malʾākh** de **YHWH** s'arrête près d'une aire où l'on bat le grain. Elle appartient à ʾĂřawnāh, un Yəvūsī (*2 Samuel* 24:16).
+
+Dāwid veut y bâtir un autel. ʾĂřawnāh lui offre tout, l'aire, les bœufs, le bois. Dāwid refuse : il n'offrira pas à **YHWH** « *des **ʿolōth** qui ne coûtent rien* » (24:24). Il paie.
+
+C'est sur cette aire que Shəlomoh bâtira la maison de **YHWH** (*2 Chroniques* 3:1). ==Le lieu du Bayith n'a pas été arraché à un Yəvūsī. Il lui a été acheté.==
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père. Ses frères kənaʿănī : [[Tsīdon]], [[Ḥet|Ḥéth]], [[ʾĔmořī]], [[Giřgāshī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Tsemari|Tsəmāřī]], [[Ḥamati|Ḥămāthī]].
+Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥam|Ḥām]] son grand-père ; ses frères [[Tsidon|Tsīdon]], [[Ḥet|Ḥéth]], [[ʾEmori|ʾĔmořī]], [[Girgashi|Giřgāshī]], [[Ḥiwwi|Ḥiwwī]], [[ʿArqi|ʿAřqī]], [[Sini|Sīnī]], [[ʾArwadi|ʾAřwādī]], [[Tsemari|Tsəmāřī]] et [[Ḥamati|Ḥămāthī]].
 
-Ce que sa ville devient : Yəřūshālayim, prise par Dāwid.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quarante et une fois, et *Yəvūs*, quatre fois.
+- [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jerusalem), 1911, volume 15, page 331, à l'article « Jerusalem » : *Urusalim* dans les lettres d'Amarna.
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/J/jebus.html), éd. James Orr, 1939, à l'article « Jebus » : *Yəvūs*, un nom formé sur celui du peuple.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בּוּס : le verbe « piétiner », sous lequel il range le nom de la ville.
 
 ## Formes
 

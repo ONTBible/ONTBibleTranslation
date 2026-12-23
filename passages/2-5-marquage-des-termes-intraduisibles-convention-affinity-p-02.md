@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 2. Empreinte de la section : `a23db1d3e59e91c1`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 2. Empreinte de la section : `121a7d2650b638c4`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Liste complète des termes à baliser :**
 - `**ʾElohim**` / `**ʾelohim**`
@@ -16,7 +16,9 @@
   *məřaḥèfèth*, un féminin : « la **Ruaḥ** ». Là où aucun verset n'est en
   cause, ou quand il ne montre pas l'accord, on écrit « la », le genre
   ordinaire du mot.
-- `**Nefesh**` / `**nefesh**`
+- `**Nefesh**` / `**nefesh**` — ==au féminin==, comme en hébreu : « la
+  **nèfèsh** », « une **nèfèsh** vivante ». Décision de l'auteur du 23 décembre
+  2026.
 - `**Neshamah**` / `**neshamah**`
 - `**ʾishshah**` / `**ʾIshshah**` et formes dérivées : `**ʾishto**`, `**ʾeshet**`, `**neshei**` (pluriel construit), `**nashim**` (pluriel absolu)
 - `**ʾish**` / `**ʾIsh**` et formes dérivées : `**ʾanashim**` (pluriel absolu), `**ʾanshei**` (pluriel construit) — **RÈGLE DE DÉDUCTION : toute forme dérivée d'un terme intraduisible est elle-même intraduisible. Ne jamais rendre *anashim* par "hommes".**

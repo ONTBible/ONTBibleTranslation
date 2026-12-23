@@ -9,33 +9,45 @@
 
 ## Le shém
 
-Il y a plusieurs façons de dire « humain » dans cette langue, et elles ne disent pas la même chose. C'est une richesse que le français n'a pas, et qu'il faut tenir.
+*ʾĔnōsh* (*ʾĔnōsh* / אֱנוֹשׁ) est un nom propre, et c'est aussi un mot ordinaire : ==l'humain==. Il ressemble en cela à **ʾādām**, qui est les deux à la fois.
 
-L'**ʾĀdām** — *hā-ʾādām* (*hā-ʾādām* / הָאָדָם) — nomme l'humain par ==son origine et son office== : tiré de l'*ʾădāmāh*, chargé de gouverner. C'est un mot de mandat.
+Les deux mots n'ont pas la même couleur. **ʾĀdām** fait penser à l'**ʾădāmāh**, le sol. *ʾĔnōsh* est surtout ==un mot de poète==. Il revient dix-huit fois dans *Job* et treize fois dans les *Psaumes*, et il y parle souvent de l'homme petit et qui passe :
 
-*ʾĔnōsh* (*ʾĕnōsh* / אֱנוֹשׁ) le nomme par sa ==fragilité==. C'est l'être qui casse, qui use, qui meurt — la racine évoque la faiblesse et l'atteinte. Le mot ne décrit pas un rang dans l'ordre cosmique, il décrit ==une condition subie==.
+> « *L'ʾĕnōsh, ses jours sont comme l'herbe ; il fleurit comme la fleur des champs.* » (*Psaumes* 103:15)
 
-Les deux sont vrais du même être. L'un dit ce qu'il a reçu à tenir, l'autre ce qu'il est quand il se regarde.
+D'où vient le mot ? On en discute. Pour certains, il vient d'une racine qui veut dire « être faible ». Pour d'autres, c'est une erreur : il viendrait d'une racine qui dit la compagnie, le fait de vivre avec d'autres. ==La fragilité est donc dans l'usage du mot, pas forcément dans son origine.==
 
-## L'homme au temps de qui l'on commence à appeler
+## Quand on commença d'appeler
 
-Regardez où le texte le place, parce que tout est là.
+> « *À [[Shet|Shéth]], à lui aussi, naquit un fils, et il l'appela ʾĔnōsh. Alors on commença d'appeler le **Shém** de **YHWH**.* » (*Genèse* 4:26)
 
-Le fils de [[Shet|Shéth]] s'appelle ==ʾĔnōsh==, et c'est ==en son temps== qu'on commença d'invoquer le **Shém** de **YHWH**. L'invocation n'apparaît pas au moment du mandat royal, ni au moment de la puissance. Elle apparaît ==au moment où l'humain se nomme lui-même *le fragile*==.
+La phrase arrive sans prévenir. Le chapitre a raconté un meurtre, une ville, des troupeaux, de la musique, du métal, un chant de vengeance. Un enfant naît, et ==on se met à appeler **YHWH** par son **Shém**==.
 
-Ce n'est pas une coïncidence de vocabulaire, c'est la structure du passage : ==on appelle quand on a cessé de se croire suffisant==. Le nom dit l'état d'où monte la prière — et le corpus, en le posant là, dit d'où vient le culte.
+Qui, « on » ? L'hébreu ne le dit pas. Les anciens ont compris de plusieurs façons :
 
-## Ce que le texte ne dit pas
+- la Septante parle d'ʾĔnōsh lui-même : « *celui-ci espéra appeler le nom* » ;
+- le livre des *Jubilés* aussi : c'est lui qui commença ;
+- des sages juifs lisent presque le contraire : en son temps, on se mit à appeler ainsi des idoles.
 
-Rien d'autre. Il engendre, il vit, il meurt selon le refrain de *Bə-řéʾshīth* 5. Aucune parole ne lui est prêtée, aucun acte. Il est ==un nom et un moment==, et c'est le moment qui compte : celui où la lignée de [[Shet|Shéth]] se met à appeler pendant que celle de [[Qayin]] bâtit, forge et chante.
+L'ONT garde la phrase ouverte, comme en hébreu. Elle remarque seulement que cet appel est raconté à la naissance d'un homme qui s'appelle ==l'humain==. « *Qu'est-ce que l'ʾĕnōsh, que tu te souviennes de lui ?* » demande un psaume (*Psaumes* 8:5 (8:4)).
+
+## Ce que l'on sait de lui
+
+Très peu. À quatre-vingt-dix ans, il engendre [[Qénān]], puis des fils et des filles. Il vit neuf cent cinq ans (*Genèse* 5:9-11).
 
 ## Voir aussi
 
-Sa maison : [[Shet|Shéth]] son père, [[Ḥawwāh]] sa grand-mère.
+Sa maison : [[Shet|Shéth]] son père, [[Qénān]] son fils.
 
-Sa ligne : elle mène à [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], [[Metoushelaḥ|Məthūshèlaḥ]] et [[Noaḥ]].
+Le mot voisin : **ʾĀdām**.
 
-Ce que son **shém** touche : l'**ʾĀdām**, dont il est l'autre face — le mandat d'un côté, la fragilité de l'autre.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. L'homme y est nommé sept fois ; le mot « humain » y paraît 42 fois.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée אֱנוֹשׁ, qui rattache le mot, avec prudence, à « être faible ». ==Ben-Yehuda==, dans son *Thesaurus*, refuse cette origine et part de l'arabe.
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN04.htm), *Genèse* 4:26.
+- [*Livre des Jubilés*, traduction de R. H. Charles](https://www.pseudepigrapha.com/jubilees/4.htm), chapitre 4, verset 12.
+- [*Bereshit Rabbah*, 23, 6](https://www.sefaria.org/Bereshit_Rabbah.23.6), pour l'autre lecture du verset, avec [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 126 à 127, qui la juge contraire à la grammaire.
 
 ## Source
 

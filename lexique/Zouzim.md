@@ -7,21 +7,32 @@
 - *ou* : comme dans « loup ».
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Un peuple qu'on frappe en passant
 
-(*Zūzīm* / זוּזִים) — peuple ancien de la Transjordanie, frappé par la coalition à [[Hām]]. L'étymologie est incertaine ; certains y entendent une racine du mouvement.
+(*ha-zūzīm* / הַזּוּזִים). Des rois venus de l'est descendent vers le midi, à l'orient du Yařdén, et frappent tout ce qui se trouve sur leur route. Le texte compte les coups : les **řəfāʾīm** à [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==les Zūzīm à [[Ham|Hām]]==, les [[ʾEmim|ʾÉmīm]] à [[Shaweh-Qiryatayim|Shāwéh Qiřyāthāyim]], puis les [[Ḥorim|Ḥořīm]] dans la montagne (Genèse 14:5-6).
 
-## Ce que le corpus en fait
+Ces quatre noms ont un point commun. Ce sont, dans le souvenir de Yisřāʾél, ==les habitants d'avant== : ceux qui tenaient ces terres quand ʿAmmōn, Moʾāv et ʾÈdōm n'y étaient pas encore. La guerre des rois traverse un monde plus vieux que celui des lecteurs.
 
-Il appartient à la série que le corpus énumère en descendant : ==**řəfāʾīm**, Zūzīm, [[ʾÉmīm]], Horiens== — quatre peuples anciens balayés en chemin. Cette énumération n'est pas décorative. Elle dit que ==la coalition traverse un monde plus vieux qu'elle==, et le corpus prend soin de nommer ce qui disparaît.
+## Un seul verset, et peut-être un autre nom
 
-On ne le retrouvera pas. ==C'est un nom qui ne sert qu'une fois==, et qui atteste que quelqu'un habitait là.
+On ne lit ==Zūzīm== nulle part ailleurs. Mais un autre livre parle d'un peuple au nom presque semblable, au même endroit : les ==Zamzummīm==. C'est ainsi, dit-il, que les ʿAmmonīm appelaient les **řəfāʾīm** qui habitaient là avant eux, « *un peuple grand, nombreux, de haute taille* » (Deutéronome 2:20-21).
+
+Est-ce le même peuple ? On le pense depuis longtemps. Un rouleau trouvé à Qumrān, qui raconte la même guerre en araméen, écrit déjà « les Zumzamim, qui étaient en ʿAmmōn », là où *Genèse* 14 a ==Zūzīm==. Mais c'est peut-être une explication, et non un souvenir.
+
+## Ce que le nom veut dire
+
+==On ne le sait pas.== Les traducteurs grecs ne l'ont pas pris pour un nom : ils ont écrit « des peuples forts ».
 
 ## Voir aussi
 
-Ceux qu'on frappe avec lui : **řəfāʾīm**, [[ʾÉmīm]], Horiens.
+**Řəfāʾīm** et [[ʾEmim|ʾÉmīm]], qu'on frappe avec eux ; [[Ham|Hām]], où cela se passe ; [[Kedorlaʿomer|Kədořlāʿomèř]], qui mène la guerre.
 
-Où : à [[Hām]].
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le nom y paraît une fois, *Genèse* 14:5, avec l'article.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées זוּזִים et זַמְזֻמִּים : « un ancien peuple d'au-delà du Yařdén, inconnu par ailleurs », qu'on tient d'ordinaire pour les Zamzummīm.
+- [L'*Apocryphe de la Genèse* de Qumrān](https://web.archive.org/web/20250114195302/http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), colonne 21, dans la traduction anglaise de John C. Reeves.
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN14.htm), *Genèse* 14:5 : *ethnē ischura*.
 
 ## Formes
 

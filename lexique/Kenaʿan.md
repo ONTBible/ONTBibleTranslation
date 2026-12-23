@@ -10,33 +10,46 @@
 
 ## Le shém
 
-De *kānaʿ* (*kānaʿ* / כָּנַע) — ==s'agenouiller, être soumis, plier==. Le nom porte donc dans sa racine ce qui lui arrivera, et le corpus le relève : il est prononcé ==avant que l'incident n'ait lieu==. Le narrateur nomme le fils de [[Ḥām]] au moment où il introduit la scène de la vigne, et le lecteur hébreu entend déjà l'agenouillement dans le nom.
+*Kənaʿan* (*Kənaʿan* / כְּנַעַן) est le nom d'un homme, puis celui de tout un pays. ==Son origine n'est pas connue avec certitude.== On a proposé « le bas pays », ou la couleur pourpre, que l'on fabriquait sur cette côte.
 
-==La généalogie n'est pas neutre== — elle prépare ce qui va être prononcé.
+Une oreille hébraïque entend autre chose : le verbe *kānaʿ* (*kānaʿ* / כָּנַע), ==plier, être soumis==. *Juges* 4:23 fait se suivre les deux mots : **ʾĔlohīm** « *fit plier Yāvīn, le roi de Kənaʿan* ». C'est un écho, pas l'origine du nom.
 
-## Celui sur qui tombe le ʾāřūř
+Le nom est ancien. On le lit dans des lettres envoyées au roi d'Égypte plus de mille trois cents ans avant notre ère, sous la forme *Kinaḫḫi*.
 
-C'est le point difficile du chapitre, et l'ONT ne l'adoucit pas.
+## Celui qui porte la parole
 
-[[Ḥām]] voit la nudité de son père et le dit dehors. Mais le *ʾāřūř* que [[Noaḥ]] prononce au réveil ne tombe pas sur [[Ḥām]] : ==il tombe sur ==Kənaʿan==, son fils==, qui n'était pas dans la scène.
+[[Ḥām]] a vu son père nu, et il l'a dit dehors. [[Noaḥ]] se réveille. Et voici sur qui tombe sa parole :
 
-Le texte ne l'explique pas. Il ne dit pas pourquoi le fils porte ce que le père a fait, et la règle de l'ONT est de ne pas combler ce silence. On note ce que le texte fait — il déplace la parole d'une génération — et on ne fabrique pas la raison.
+> « *ʾāřūř Kənaʿan ! Il sera serviteur des serviteurs pour ses frères.* » (*Genèse* 9:25)
 
-Et *ʾāřūř* ne signifie pas la suppression. C'est ==la dotation qui demeure mais devient dysfonctionnelle== : celui qui est frappé continue d'exister, mais ce qu'il tient ne porte plus.
+==Ce n'est pas [[Ḥām]] qui est frappé, c'est son fils.== Kənaʿan n'apparaît pourtant pas dans la scène. Le texte avait seulement prévenu, deux fois, que [[Ḥām]] était « *le père de Kənaʿan* » (*Genèse* 9:18 et 9:22).
 
-## Le pays qui portera le nom
+Pourquoi lui ? Les lecteurs se posent la question depuis toujours, et le texte n'y répond pas. Mieux vaut le dire que d'inventer une raison.
 
-Le **shém** devient ensuite ==celui d'un pays==, et c'est là que le corpus l'emploie le plus. Le pays de ==Kənaʿan== est la terre promise à ʾAvřāhām, celle qu'il traverse sans la posséder, celle où il achète une seule caverne pour y enterrer sa **ʾishshāh**. Ses peuples figureront dans la liste de ceux qu'il faudra déposséder — sept peuples ==dont l'*ʿāwon* était complet au temps de la conquête==, précise le corpus.
+## Le pays promis
 
-Ce dernier point est décisif pour ne pas mal lire : ==ce n'est pas le *ʾāřūř* d'un ancêtre qui justifie la dépossession==, c'est un *ʿāwon* accompli. Le corpus tient les deux séparés.
+C'est ensuite le nom du pays, et c'est ainsi qu'on le rencontre le plus. [[ʾAvraham|ʾAvřāhām]] y arrive, y plante sa tente, et reçoit cette promesse : « *tout le pays de Kənaʿan* » sera à sa descendance (*Genèse* 17:8).
+
+Lui-même n'y achète qu'un champ, avec les arbres et la caverne, pour y enterrer [[Sarah|Sāřāh]] (*Genèse* 23:17-19). ==Une tombe, dans le pays promis.==
+
+Pourquoi attendre ? **YHWH** le lui dit : « *l'ʿāwon de l'[[ʾEmori|ʾĔmořī]] n'est pas encore complet* » (*Genèse* 15:16). Il parle d'un des peuples du pays. La raison donnée est donc ce que ce peuple fait, et non la parole de [[Noaḥ]] sur son petit-fils.
+
+## Un peuple de marchands
+
+Les gens de la côte étaient de grands commerçants. Le nom a fini par vouloir dire ==« marchand »==. Quand *Sophonie* 1:11 écrit « *tout le peuple de Kənaʿan est anéanti* », il parle des marchands de Yəřūshālayim.
 
 ## Voir aussi
 
-Sa maison : [[Ḥām]] son père, [[Noaḥ]] son grand-père, [[Shem-fils-de-Noaḥ|Shém]] et [[Yafet|Yèfèth]] ses grands-oncles.
+Sa maison : [[Ḥām]] son père, [[Noaḥ]] son grand-père, [[Shem-fils-de-Noaḥ|Shém]] et [[Yafet|Yèfèth]] ses oncles.
 
-Ce que son **shém** touche : le *ʾāřūř* prononcé sur lui, l'*ʿāwon* de ses peuples, et la terre promise qu'il nomme.
+Un des peuples du pays : l'[[ʾEmori|ʾĔmořī]].
 
-Ce qui reste à écrire : le pays traverse tout *Bə-řéʾshīth* 12 à 50 ; cette fiche s'enrichira à mesure que la couche y sera portée.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. L'homme et le pays y sont nommés 90 fois ; quatre autres emplois visent les marchands.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כְּנַעַן, pour l'origine douteuse du nom et pour les formes *Kinaḫna* et *Kinaḫḫi*.
+- [*Encyclopaedia Judaica*, « Canaan, Land of »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/canaan-land), pour les lettres d'el-Amarna, la pourpre et le sens « marchand ».
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 184 à 201, pour la parole de *Genèse* 9:25 et pour « le bas pays ».
 
 ## Source
 

@@ -6,21 +6,32 @@
 
 ## Le shém
 
-(*Māday* / מָדַי) — ==les Mèdes==, peuple iranien du plateau, qui formera avec les Perses l'empire médoperse. C'est l'un des rares noms de cette liste dont l'histoire écrite ailleurs confirme le poids : les Mèdes sont un empire, pas une tribu.
+(*Māday* / מָדַי), ce sont ==les Mèdes==. Ils vivaient à l'occident de l'Iran d'aujourd'hui, dans les monts Zagros et autour de la ville de Hamadan. Les rois assyriens parlent d'eux dès le neuvième siècle avant notre ère.
 
-## L'instrument du mishpāt
+À cette époque, ce sont des clans, chacun avec ses chefs. Plus tard ils ont un roi. En 612, avec les Babyloniens, ils prennent [[Ninweh|Nīnəwéh]]. Vers 550, Cyrus le Perse devient leur maître, et les deux peuples n'en font presque plus qu'un dans les récits.
 
-Ce que le corpus en fait est frappant, et c'est une structure qu'il répète.
+## Ce que le texte en fait
 
-Les *Nəvīʾīm* les désignent comme ==l'instrument du **Mishpāt** de **YHWH** sur [[Bāvèl]]==. *Ésaïe* 13:17 : « *j'excite contre eux les* ==Māday== ». *Jérémie* 51:11 le reprend.
+Il est le troisième fils de [[Yafet|Yèfèth]] (*Genèse* 10:2). Ensuite, on le retrouve à deux moments graves.
 
-Regardez ce que ça produit dans la table. ==Māday== est fils de [[Yafet|Yèfèth]] ; ==Bāvèl== relève de la lignée de [[Ḥām]] par [[Koush|Kūsh]] et [[Nimřod]]. ==Une lignée exécute donc le jugement prononcé sur une autre==, et le jugement, lui, vient de la lignée de [[Shem-fils-de-Noaḥ|Shém]] par les *nəvīʾīm*. Les trois maisons de [[Noaḥ]] tiennent chacune un rôle dans le même événement. Ce n'est pas une hiérarchie de valeur : c'est ==une répartition de fonctions==, et c'est ainsi que la table des nations doit se lire.
+Le premier est un exil. Quand le roi d'[[ʾAssur|ʾAshshūř]] prend Shoməřōn, il emmène les gens de Yisřāʾél et les installe, entre autres, « *dans les villes de Māday* » (*2 Rois* 17:6). ==La table des peuples nomme donc un pays où les enfants de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] iront vivre de force.==
+
+Le second est une chute, celle de [[Bavel|Bāvèl]]. *Ésaïe* 13:17 l'annonce : « *voici que j'excite contre eux Māday, eux qui ne comptent pas l'argent et ne prennent pas plaisir à l'or* ». On ne pourra donc pas les acheter. *Jérémie* 51:11 dit la même chose autrement : **YHWH** « *a éveillé la **řūaḥ** des rois de Māday* ».
+
+Le **mishpāt** sur [[Bavel|Bāvèl]] passe ainsi par un peuple qui n'en sait peut-être rien. Le jour venu, *Daniel* 5:28 le dit en une phrase : le royaume est « *donné à Māday et à Pāřas* ».
 
 ## Voir aussi
 
-Sa maison : [[Yafet|Yèfèth]] son père ; ses frères [[Gomèř]], [[Māgōg]], [[Yāwān]], [[Tūvāl]], [[Mèshèkh]], [[Tīřās]].
+Sa maison : [[Yafet|Yèfèth]] son père ; ses frères [[Gomer|Gomèř]], [[Magog|Māgōg]], [[Yawan|Yāwān]], [[Tuval|Tūvāl]], [[Meshekh|Mèshèkh]] et [[Tiras|Tīřās]].
 
-Ce sur quoi il agit : [[Bāvèl]], et le **mishpāt** que les *nəvīʾīm* prononcent.
+Les villes qu'il touche : [[Bavel|Bāvèl]] et [[Ninweh|Nīnəwéh]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom du peuple y paraît seize fois, et « le Mède » une fois, en *Daniel* 11:1.
+- [Jona Lendering, « Medes », *Livius*](https://www.livius.org/articles/people/medes/) : le pays, les clans, la première mention sous Salmanasar III (858-824), la défaite devant Cyrus en 550 ou 549. Il prévient que les sources sur leur royaume sont peu sûres.
+- [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/nineveh), 2e éd., 2007, à l'article « Nineveh » : la prise de la ville en 612.
+- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : de Madai viennent ceux que les Grecs appellent Mèdes.
 
 ## Formes
 

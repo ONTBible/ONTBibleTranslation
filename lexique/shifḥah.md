@@ -10,19 +10,40 @@
 
 ## Ce que le mot dit
 
-Une maison de tentes, quelque part entre ==Kənaʿan== et le désert. Il y a la maîtresse, il y a son **ʾīsh**, il y a les bêtes, et il y a une femme dont tout le monde sait à qui elle tient. Pas *pour qui elle travaille* — ==à qui elle est attachée==. Si on demandait à quelqu'un de cette maison ce qu'elle fait, la question tomberait à côté ; on répondrait de quelle sphère elle relève. Cette femme est une ==shifḥāh== (*shifḥāh* / שִׁפְחָה).
+Une maison de tentes, quelque part entre [[Kenaʿan|Kənaʿan]] et le désert. Il y a la maîtresse, il y a son **ʾīsh**, il y a les bêtes, et il y a une femme dont tout le monde sait à qui elle tient. Cette femme est une **shifḥāh** (*shifḥāh* / שִׁפְחָה).
 
-Le mot ne nomme donc pas un emploi. Il nomme ==une position dans une maison== : la **shifḥāh** appartient à la sphère de sa maîtresse, comme une chose appartient à un domaine plutôt qu'à un propriétaire.
+Elle n'a pas pris un emploi. On ne lui demande pas ce qu'elle veut faire, ni si elle veut rester. ==On la compte parmi ce qui appartient à la maison.== Quand Pařʿoh comble [[ʾAvřām]], la liste dit : du petit et du gros bétail, des ânes, des serviteurs, des **shəfāḥōth**, des ânesses et des chameaux, *Genèse* 12:16.
 
-C'est pourquoi l'hébreu a deux mots là où le français n'en a qu'un. L'*ʾammāh* est attachée à un **ʾīsh** ; la ==shifḥāh== est attachée à une **ʾishshāh**. Les deux ne se distinguent ni par le rang, ni par la tâche, ni par la peine — elles se distinguent par ==à qui l'on tient==. Traduire les deux par « servante » revient à effacer la seule chose que les deux mots disaient.
+« Servante » est le mot français le plus proche. Il laisse croire qu'on peut donner son congé.
 
-Et cette appartenance ouvre une possibilité qu'aucun contrat de travail ne prévoirait. Parce que la ==shifḥāh== relève de la sphère de sa maîtresse, elle peut être ==donnée== : donnée en **ʾishshāh** seconde, pour porter un enfant qui comptera dans la ligne de la maîtresse et non dans la sienne. Le droit familial du Proche-Orient l'écrit noir sur blanc — les contrats retrouvés à Nuzi prévoient le cas, avec ses clauses. Ce n'est pas un arrangement improvisé par désespoir : c'est une institution, et tout le monde en connaissait les termes.
+### L'autre mot, *ʾāmāh*
 
-Voilà ce qui se joue quand ==Sāřay== donne ==Hāgāř== à ==ʾAvřām==. ==Hāgāř== ne change pas de travail — elle change de ==sphère==. Elle passe de celle de la maîtresse à celle de l'**ʾīsh**, et l'enfant qu'elle portera doit remonter, par-dessus elle, jusqu'à la maîtresse. Toute la mécanique tient dans ce mot-là, et une traduction qui dit « servante » laisse le lecteur français devant un geste incompréhensible.
+L'hébreu a un second mot pour la même femme : *ʾāmāh* (אָמָה). On a cherché ce qui les sépare, et ==le texte passe de l'un à l'autre sans prévenir==. Řāḥél dit à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] : « *voici mon* ʾāmāh, *Bilhāh* ». Au verset suivant, elle lui donne « *Bilhāh, sa **shifḥāh*** », *Genèse* 30:3-4. [[Hāgāř]] elle-même est **shifḥāh** au chapitre 16, et *ʾāmāh* au chapitre 21.
 
-Ce qui se brise ensuite se lit dans le même vocabulaire. ==Hāgāř== conçoit, et la maîtresse ==devient légère== à ses yeux : elle perd de la **kāvōd**, de ce poids qui fait qu'une place tient. La sphère avait un ordre ; le ventre de la ==shifḥāh== vient de le retourner. ==Sāřay== n'accuse pas ==Hāgāř== d'insolence, elle accuse ==ʾAvřām== de n'avoir pas maintenu la hiérarchie — c'est une plainte de structure, pas de sentiment.
+Un verset laisse pourtant sentir une nuance. ʾĂvīgayil se jette à terre devant les hommes de Dāwid : « *voici ton* ʾāmāh *comme **shifḥāh**, pour laver les pieds des serviteurs de mon seigneur* », *1 Samuel* 25:41. Là, **shifḥāh** paraît ==plus bas==. Et souvent, mais pas toujours, la **shifḥāh** est celle d'une femme de la maison.
 
-Reste que le texte ne s'arrête pas à la structure. La ==shifḥāh== affligée s'enfuit vers le désert, et c'est là, sans statut, sans protection, sans sphère, qu'un **malʾākh** la trouve et l'appelle par ce mot même : ==shifḥāh== de ==Sāřay==. Il ne lui rend pas une position. Il lui dit qu'elle est vue — et c'est elle, la femme sans droits, qui donnera un **Shém** à **YHWH**.
+### Celle qu'on peut donner
+
+Parce qu'elle appartient, elle peut être ==donnée==. Lāvān donne la sienne à sa fille le jour où il la marie, *Genèse* 29:24. Et une maîtresse sans enfant peut donner la sienne à son **ʾīsh**, pour avoir un enfant par elle.
+
+C'est ce que fait [[Sarai|Sāřay]] : elle donne [[Hāgāř]] à [[ʾAvřām]] « *pour **ʾishshāh*** », *Genèse* 16:3. Řāḥél et Léʾāh feront de même. Le geste n'était pas une invention de ces femmes. Une tablette de Nuzi, au nord de la Mésopotamie, le met dans un contrat de mariage. Les lois de Hammourabi, à [[Bāvèl]], en parlent comme d'une chose courante.
+
+Ces lois disent aussi le revers. Si la servante a enfanté et se met au rang de sa maîtresse, on ne peut plus la vendre, mais on peut la remettre au nombre des servantes.
+
+### Hāgāř
+
+C'est l'histoire même de *Genèse* 16. [[Hāgāř]] conçoit, et sa maîtresse « *devint légère à ses yeux* » (*wa-téqal gəviřtāh bə-ʿénèhā* / וַתֵּקַל גְּבִרְתָּהּ בְּעֵינֶיהָ). Léger, en hébreu, est le contraire de ce qui a de la **kāvōd**, du poids. ==Le ventre de la **shifḥāh** vient de renverser l'ordre de la maison.== On le lui fait payer, et elle s'enfuit au désert.
+
+Là, un **malʾākh** de **YHWH** la trouve, et l'appelle par son **shém**, puis par son rang : « [[Hāgāř]], **shifḥāh** *de [[Sarai|Sāřay]], d'où viens-tu, et où vas-tu ?* », *Genèse* 16:8. Dans tout le chapitre, ni [[Sarai|Sāřay]] ni [[ʾAvřām]] ne l'avaient nommée : ils disaient « ma **shifḥāh** », « ta **shifḥāh** ».
+
+Il la renvoie chez sa maîtresse. Mais il lui fait aussi une promesse, et ==c'est elle, la **shifḥāh** en fuite, qui donne un **shém** à celui qui lui parle== : « *tu es **ʾÉl Řŏʾī*** », *Genèse* 16:13.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. **shifḥāh** y paraît 63 fois, *ʾāmāh* 56 fois. Les deux mots désignent la même femme en *Genèse* 30:3-4, et [[Hāgāř]] en *Genèse* 16 et 21:10.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שִׁפְחָה. Il y voit un synonyme d'*ʾāmāh*, note qu'elle appartient souvent à une maîtresse, et qu'elle est parfois au rang le plus bas.
+- [*Lexham Bible Dictionary*, « Adoption »](https://biblia.com/books/lbd/offset/450431), 2016, qui cite la tablette de Nuzi dans la traduction de Speiser : si l'épouse n'enfante pas, elle prendra une autre femme pour son mari. La page avertit que la tablette est abîmée et sa lecture en partie incertaine.
+- [*The Code of Hammurabi*, traduction de Robert Francis Harper](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29), 1904, lois 144 à 147.
 
 ## Formes
 

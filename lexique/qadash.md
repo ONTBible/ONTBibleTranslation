@@ -7,17 +7,46 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *sh* : le « ch » de « chat ».
 
-## Ce que le mot dit
+## Un jour retiré des autres
 
-Un potier a deux jarres identiques sur son étagère. Il en prend une, il la met de côté et il dit : celle-ci ne servira plus à l'eau. Rien n'a changé dans l'argile. Ce qui a changé, c'est ==ce à quoi elle est disponible==.
+Tout est fait. Le ciel, la terre, les bêtes, l'homme. Il reste un jour, et **ʾĔlohīm** n'y fabrique rien. « *Il bénit le septième jour et il le* qādash » (*Genèse* 2:3).
 
-C'est tout le verbe. ==Qādash== (*Qādash* / קָדַשׁ) veut dire ==mettre à part pour un office== — retirer de l'usage ordinaire, réserver. La racine dit la séparation, et le geste est le même que celui de *bādal* au premier chapitre, appliqué non plus au cosmos mais à ce qu'on assigne au domaine d'en haut.
+C'est la première fois que la Bible emploie ce verbe, et ==la seule fois dans toute la *Genèse*==. La première chose mise à part n'est pas un temple, ni un objet, ni un homme. ==C'est un jour.==
 
-D'où le contresens de « sanctifier », qui suggère une amélioration morale : rendre pur, rendre saint, améliorer la qualité intérieure d'une chose ou d'un homme. Rien n'est amélioré. Rien n'est purifié. ==Rien n'est qodèsh par nature== — tout l'est par assignation, et la même jarre, sortie de sa réserve, redevient une jarre.
+*Qādash* (קָדַשׁ) veut dire ==être ou devenir **qodèsh**==, réservé. À la forme intensive, celle de ce verset, le verbe veut dire ==rendre tel== : mettre à part.
 
-Ce qui rend saisissant le premier emploi du corpus. Ce qui est mis à part avant tout autre chose n'est ni un objet, ni un lieu, ni un homme : c'est ==un jour==. **ʾĔlohīm** *bāřakh* le septième et le ==qādash==. On retire du temps de la circulation ordinaire — ce qui est infiniment plus difficile que de retirer un ustensile, puisque le temps ne se range pas sur une étagère.
+## Comment met-on à part ?
 
-Suit tout un vocabulaire qui devient lisible d'un coup. Le **qodèsh** est l'état de ce qui a été mis à part ; **qādōsh** le qualifie ; le **kohén** tient l'interface entre ce domaine et l'usage ordinaire ; le **tāhōř** est l'état qui permet le contact. Une seule opération, déclinée du septième jour jusqu'au seuil du sanctuaire. Et c'est la même racine qui donne la **Řūaḥ ha-Qodèsh** — la **Řūaḥ** en tant qu'elle met à part.
+Le verbe est fréquent, et chaque fois il y a quelque chose à faire.
+
+- Le peuple s'approche du [[Sinai|Sīnāy]]. Il faut laver ses vêtements (*Exode* 19:10). Et la montagne reçoit une limite, que l'on ne passe pas (19:12, 23).
+- On dresse la Demeure dans le désert. On verse sur elle l'huile d'onction, sur elle et sur ses ustensiles, et tout devient **qodèsh** (*Exode* 40:9).
+- On choisit des villes où le meurtrier involontaire pourra se réfugier. Le texte dit qu'on les *qādash* (*Josué* 20:7).
+- Avant qu'un enfant naisse, **YHWH** le met à part : « *Avant que tu sortes du ventre, je t'ai mis à part, je t'ai donné comme **nāvīʾ** aux **gōyim*** » (*Jérémie* 1:5).
+
+De l'eau, une limite, de l'huile, une parole. ==Ce qui change, c'est à qui la chose appartient désormais.==
+
+## Laver, réserver
+
+L'akkadien a le même verbe. Il y veut dire ==nettoyer, purifier pour un rite==, et aussi ==consacrer à un dieu==. Les Babyloniens purifiaient ainsi un temple, une hache d'or, et même l'argile du potier.
+
+L'hébreu garde un peu des deux : au [[Sinai|Sīnāy]], on lave et on se tient à distance. Quel était le tout premier sens, être propre ou être séparé ? Les dictionnaires disent « séparer », avec un « peut-être ».
+
+## Observer un jour
+
+Dans les dix paroles, le verbe revient, et cette fois il est pour l'homme : « *Souviens-toi du jour du* shabbāth, *pour le* qaddésh » (*Exode* 20:8).
+
+**ʾĔlohīm** avait mis ce jour à part au commencement. ==À l'homme, il demande de ne pas le remettre avec les autres.==
+
+## Voir aussi
+
+**qodèsh**, ce qui est mis à part. *qādōsh*, le mot qui le qualifie. *bādal*, séparer. **kohén**, celui qui s'en occupe.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le verbe y paraît 173 fois. Dans la *Genèse*, une seule fois, en 2:3.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à la racine קדשׁ : peut-être, à l'origine, l'idée de séparer ; puis le verbe : être mis à part, consacrer.
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Q, 1982, page 46, à l'entrée *qadāšu* : nettoyer, purifier pour un rite, consacrer.
 
 ## Source
 
