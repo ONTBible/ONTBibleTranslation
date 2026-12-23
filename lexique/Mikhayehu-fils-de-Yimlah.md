@@ -46,7 +46,7 @@ Sa dernière parole : « *si tu reviens en* **shālōm**, **YHWH** *n'a pas par
 
 ### La flèche
 
-À la bataille, ʾAḥʾāv se déguise. Mais ==un homme tire à l'arc, au hasard== — *lə-thummō*, dans sa simplicité —, et la flèche entre ==entre les **dəvāqīm** et la cuirasse==, là où deux pièces se joignent (*1 Rois* 22:34). Le roi meurt le soir. Le texte ne dit plus rien de Mīkhāyhū.
+À la bataille, ʾAḥʾāv se déguise. Mais ==un homme tire à l'arc, au hasard== — *lə-thummō*, dans sa simplicité —, et la flèche entre ==entre les *dəvāqīm* et la cuirasse==, là où deux pièces se joignent (*1 Rois* 22:34). Le roi meurt le soir. Le texte ne dit plus rien de Mīkhāyhū.
 
 ## Voir aussi
 

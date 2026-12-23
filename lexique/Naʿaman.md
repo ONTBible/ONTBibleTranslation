@@ -27,7 +27,7 @@ Il descend et plonge sept fois — le verbe est *tāval*, celui dont vient la **
 
 Il revient se tenir devant le **nāvīʾ** : « Je sais maintenant qu'il n'y a pas d'**ʾĔlohīm** sur toute l'**ʾèřèts**, sinon en Yisřāʾél. » Le présent est refusé. Il demande alors ==deux charges de mulets d'**ʾădāmāh**== — de la terre de ce pays, pour offrir l'**ʿolāh** à **YHWH** seul, chez lui. Et il demande d'avance qu'on lui pardonne une chose : quand son maître entrera se prosterner dans la maison de Rimmon, appuyé sur son bras, il devra s'incliner avec lui.
 
-ʾĔlīshāʿ répond deux mots : « Va **lə-shālōm**. » Il ne tranche rien de plus.
+ʾĔlīshāʿ répond deux mots : « Va *lə-***shālōm**. » Il ne tranche rien de plus.
 
 Dans les *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le nomme à [[Natsrat|Nātsəřath]] : au temps d'ʾĔlīshāʿ, bien des hommes de Yisřāʾél avaient la *tsāřaʿath*, ==et aucun ne fut rendu **tāhōř**, sinon Naʿămān l'Araméen== (*Luc* 4:27).
 
