@@ -9,21 +9,35 @@
 
 ## Le shém
 
-(*Ḥéth* / חֵת) — ==les Hittites==. Il est l'ancêtre éponymique des *bənī Ḥéth*, les fils de Ḥéth.
+(*Ḥéth* / חֵת) est l'ancêtre des ==fils de Ḥéth==, *bəné Ḥéth*, qu'on appelle aussi *Ḥittī*. On traduit « Hittites ». Ce que son nom veut dire, on ne le sait pas.
 
-## Ce que le corpus en fait
+« Hittites » fait penser au grand empire d'Anatolie, dans la Turquie d'aujourd'hui, et à ses chars. ==Ce ne sont sans doute pas les mêmes gens.== Cet empire n'est jamais descendu jusqu'à [[Ḥevron|Ḥèvřōn]]. Les fils de Ḥéth de la *Genèse* sont des habitants du pays de [[Kenaʿan|Kənaʿan]], et la table des nations dit bien cela : Ḥéth est son fils (*Genèse* 10:15).
 
-Sa scène est l'une des plus importantes du cycle d'[[ʾAvřāhām]], et elle est commerciale.
+## Quatre cents sicles pour un tombeau
 
-*Bə-řéʾshīth* 23 : [[Sarai|Sāřay]] meurt, et [[ʾAvřāhām]] ==négocie avec les fils de Ḥéth== la caverne où l'enterrer. Il pèse l'argent, il fait le compte devant témoins, il achète. C'est ==le premier et le seul acte de propriété d'[[ʾAvřāhām]] dans la terre promise==, et il l'obtient ==auprès des fils de [[Kenaʿan|Kənaʿan]]==.
+[[Sarah|Sāřāh]] meurt à [[Ḥevron|Ḥèvřōn]]. [[ʾAvřāhām]] vient la pleurer, puis il se lève et va parler aux fils de Ḥéth. « *Je suis chez vous un étranger, un résident. Donnez-moi chez vous un tombeau qui soit à moi, que j'enterre ma morte* » (*géř wə-thōshāv ʾānokhī ʿimmākhèm* / גֵּר וְתוֹשָׁב אָנֹכִי עִמָּכֶם), *Genèse* 23:4.
 
-La tension est entière et le corpus la laisse entière : ==la terre promise à la lignée de [[Shem-fils-de-Noaḥ|Shém]] est habitée, et il faut l'acheter==. Celui à qui tout le pays est donné n'y possède qu'un tombeau, payé au prix fort.
+La scène se passe à la porte de la ville, devant tout le monde. On lui répond avec des égards : prends le meilleur de nos tombeaux. ʿÈfřōn va jusqu'à dire qu'il donne le champ. ==ʾAvřāhām refuse le cadeau.== Il veut payer.
+
+ʿÈfřōn laisse alors tomber un prix, comme si ce n'était rien : quatre cents sicles d'argent. ʾAvřāhām ne discute pas. Il pèse l'argent sous les yeux des fils de Ḥéth. Pour comparer, *Jérémie* 32:9 paiera un champ dix-sept sicles, et Dāwid cinquante pour une aire et des bœufs (*2 Samuel* 24:24). On ne connaît pas la taille de ces terrains, mais l'écart parle.
+
+Ainsi, ==celui à qui tout le pays est promis n'y achète qu'un tombeau==. C'est la seule terre que le récit le montre acheter. Il y sera enterré, puis [[Yitsḥāq]], Řivqāh, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et Léʾāh (*Genèse* 49:29-31).
+
+## Les filles de Ḥéth
+
+ʿÉsāw, lui, se marie chez eux (*Genèse* 26:34). Sa mère n'en peut plus : « *je suis dégoûtée de vivre, à cause des filles de Ḥéth* » (*Genèse* 27:46). Le chapitre suivant les appelle « *filles de Kənaʿan* » (*Genèse* 28:1). Pour le récit, c'est tout un.
+
+On retrouvera des *Ḥittī* jusque dans l'armée de Dāwid : ʾŪřiyyāh, le mari de Bath-shèvaʿ, en est un (*2 Samuel* 11:3).
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père. Ses frères kənaʿănī : [[Tsīdon]], [[Ḥet|Ḥéth]], [[Yevousi|Yəvūsī]], [[ʾĔmořī]], [[Giřgāshī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Tsemari|Tsəmāřī]], [[Ḥamati|Ḥămāthī]].
+Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père, [[Tsidon|Tsīdon]] son frère aîné. Les autres peuples sortis de Kənaʿan : [[Yevousi|Yəvūsī]], [[ʾĔmořī]], [[Giřgāshī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Tsemari|Tsəmāřī]], [[Ḥamati|Ḥămāthī]].
 
-Où le corpus le reprend : *Bə-řéʾshīth* 23, l'achat de la sépulture.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quatorze fois, presque toujours dans « les fils de Ḥéth » ou « les filles de Ḥéth » ; *Ḥittī*, quarante-huit fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֵת : ancêtre des Hittites, « *origine et sens inconnus* ».
+- [Hans G. Güterbock et S. David Sperling, « Hittites », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hittites) : l'empire d'Anatolie n'a jamais compris le pays de Kənaʿan et n'a pas laissé de trace dans la Bible hébraïque ; le mot y désigne d'anciens habitants du pays, et parfois des rois de Syrie (*1 Rois* 10:29).
 
 ## Source
 

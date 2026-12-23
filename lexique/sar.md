@@ -32,6 +32,10 @@ Le dernier verset dit aussi ce qui qualifie pour la charge : la valeur, la **yi�
 
 C'est la menace d'*Ésaïe* 3:4 : « *je leur donnerai des garçons pour **sāřīm*** » (*wə-nāthattī nəʿāřīm sāřéhèm* / וְנָתַתִּי נְעָרִים שָׂרֵיהֶם). Et la plainte d'*Osée* 8:4, avec le verbe de la même racine : « *ils ont fait des **sāřīm**, et je ne l'ai pas su* » (*hésīřū wə-loʾ yādāʿtī* / הֵשִׂירוּ וְלֹא יָדָעְתִּי). Un **sař** se fait, et il peut se faire sans que **YHWH** le sache.
 
+### Un mot plus vieux que l'hébreu
+
+En akkadien, la langue de Babylone et de l'Assyrie, *šarru* est ==le mot ordinaire pour « roi »==. Les dictionnaires rapprochent les deux mots. En hébreu, la place du roi est tenue par **mèlèkh**, et **sař** nomme celui qui tient sa charge en dessous de lui, ou à côté.
+
 ### Sař de quoi
 
 Le mot appelle presque toujours ce sur quoi il porte. Sur ses 421 emplois, ==323 sont à l'état construit ou portent un suffixe== : **sař** de quelque chose, **sař** de quelqu'un. On ne demande pas qui est **sař** ; on demande ==de quoi==.
@@ -43,6 +47,8 @@ Le mot ne dit donc pas une hauteur. Il dit ==un domaine, et quelqu'un qui en ré
 ### Non « prince »
 
 Le français hésite entre « chef », « grand » ou « officier », et quand le passage devient solennel, il écrit « prince ». Ce mot vient du latin *princeps*, celui qui occupe la première place, et il dit aujourd'hui ==le fils d'un roi== : on naît prince. L'hébreu, lui, emploie **sař** pour le chef des panetiers.
+
+Le livre de *Sophonie* sépare d'ailleurs les deux : « *je visiterai les **sāřīm** et les fils du roi* » (*ʿal ha-sāřīm wə-ʿal bəné ha-mèlèkh* / עַל הַשָּׂרִים וְעַל בְּנֵי הַמֶּלֶךְ), *Sophonie* 1:8. Les fils du roi ont leur propre nom, et ce n'est pas **sař**.
 
 Traduire « prince » fait entendre une naissance là où le texte dit ==une charge==. Et la différence n'est pas de nuance : une naissance ne se retire pas, une charge si. Le panetier de *Genèse* 40 perd la sienne, et la vie avec elle.
 
@@ -66,11 +72,18 @@ Deux lectures restent ouvertes. Les **sāřīm** peuvent être ceux de l'histoir
 
 ### Le dernier nom
 
-« *Un enfant nous est né, un fils nous a été donné, et la* misřāh *a été sur son épaule* » (*wa-təhī ha-misřāh ʿal shikhmō* / וַתְּהִי הַמִּשְׂרָה עַל שִׁכְמוֹ), *Ésaïe* 9:5. La *misřāh* sort de la même racine que **sař**, et le témoin ne l'écrit que ==deux fois, dans ces deux versets== : la charge elle-même, portée comme un poids sur l'épaule.
+« *Un enfant nous est né, un fils nous a été donné, et la* misřāh *a été sur son épaule* » (*wa-təhī ha-misřāh ʿal shikhmō* / וַתְּהִי הַמִּשְׂרָה עַל שִׁכְמוֹ), *Ésaïe* 9:5. La *misřāh* est de la même famille que **sař**, et le texte hébreu ne l'écrit que ==deux fois, dans ce verset et le suivant== : la charge elle-même, portée comme un poids sur l'épaule.
 
 Le même verset donne ensuite des noms, et le dernier est *sař shālōm* (*sař shālōm* / שַׂר שָׁלוֹם). Le suivant ajoute : « *pour l'accroissement de la* misřāh *et du **shālōm**, point de fin* », *Ésaïe* 9:6.
 
 Le français dit « Prince de la paix », et chaque mot y déplace quelque chose. « Prince » fait une naissance, « paix » fait une absence. L'hébreu dit ==celui qui répond d'un domaine==, et ce domaine est le **shālōm** : l'état où plus rien ne manque. Le verset commence par une naissance et finit par une charge. L'enfant naît, mais la *misřāh*, on la lui pose sur l'épaule.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 421 emplois y sont comptés un par un : 266 sont construits, 57 portent un suffixe.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שַׂר. Il rapproche l'assyrien *šarru*, « roi », et remarque que les fils du roi ne sont jamais appelés **sāřīm**, en citant *Sophonie* 1:8.
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Š/2, page 76, à l'entrée *šarru*, « roi ». Pour un étranger, le mot peut désigner un petit roi ou un chef de tribu.
+- [*Trésor de la langue française*](https://www.cnrtl.fr/definition/prince), à l'entrée « prince », pour le latin *princeps*, « qui occupe la première place », et pour le sens de membre d'une famille souveraine.
 
 ## Formes
 
@@ -79,11 +92,3 @@ sar · sarim · sarei · ha-sar · ha-sarim · sareihem · sarkhem · sarei Far�
 ## Source
 
 8269 · שַׂר
-
-## Ce sur quoi cette fiche repose
-
-Les 421 emplois du lemme dans le témoin, relevés par programme, et chaque verset cité relu dans le témoin. Le mot est partout : 56 emplois dans *Jérémie*, 51 et 47 dans les deux livres des *Chroniques*, 25 dans *Genèse*, 18 dans *Daniel*. Le décompte des formes construites ou suffixées, 323 sur 421, vient du même relevé. La *misřāh* porte le numéro 4951, le verbe *sāřař* le 8323.
-
-Parmi les **pāřāshiyyōth** déjà traduites, le mot ne paraît qu'en *Bə-řéʾshīth* 12, où *sāřé Fařʿoh* est rendu « ministres » avec son niveau 3. ==Cette décision précède la déclaration du 17 décembre 2026==, et le verset demandera la même reprise que **shifḥāh** a demandée le 25 août. Les fiches [[Sarai|Sāřay]], [[Pařʿoh]] et Pāřas emploient déjà le mot.
-
-Restent à venir les passages où il porte le plus : *Genèse* 21 à 47, *Exode* 1, 2 et 18, *Josué* 5, *Psaumes* 82, *Ésaïe* 3 et 9, *Daniel* 1 et 10 à 12. Chacun devra être relu contre cette fiche quand il sera traduit.

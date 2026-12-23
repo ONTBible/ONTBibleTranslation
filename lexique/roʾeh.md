@@ -12,48 +12,56 @@
 
 ## Ce que le mot dit
 
-Un jeune homme cherche depuis trois jours les ânesses de son père, et ne les trouve pas. Il veut rentrer. Son serviteur le retient : il y a dans cette ville un **ʾīsh** d'**ʾĔlohīm**, et ce qu'il dit arrive. ==Allons chez le **řoʾèh**.==
+Un jeune homme, Shāʾūl, cherche depuis trois jours les ânesses de son père, et ne les trouve pas. Il veut rentrer. Son serviteur le retient : il y a dans cette ville un **ʾīsh** d'**ʾĔlohīm**, et ce qu'il dit arrive. ==Allons chez le **řoʾèh**.==
 
-En montant vers la ville, ils croisent des jeunes filles qui sortent puiser l'eau, et ils leur demandent : « *le **řoʾèh** est-il ici ?* » Puis, au milieu de la porte, le jeune homme aborde un inconnu : « *dis-moi où est la maison du **řoʾèh*** ». L'inconnu répond : « *==c'est moi, le **řoʾèh**==* » (*ʾānokhī hā-řoʾèh* / אָנֹכִי הָרֹאֶה).
+En montant vers la ville, ils croisent des jeunes filles qui sortent puiser l'eau, et ils leur demandent : « *le **řoʾèh** est-il ici ?* » Puis, au milieu de la porte, le jeune homme aborde un inconnu : « *dis-moi où est la maison du **řoʾèh*** ». L'inconnu répond : « *==c'est moi, le **řoʾèh**==* » (*ʾānokhī hā-řoʾèh* / אָנֹכִי הָרֹאֶה), *1 Samuel* 9:19.
 
 ## Un titre qu'on va trouver chez lui
 
 Le **řoʾèh** a une maison. On sait dans quelle ville il habite, les filles du puits le connaissent, et l'on va le trouver comme on va trouver un juge. ==C'est une charge, non un don qu'on aurait par hasard== — et il la porte sous son titre : *hā-řoʾèh*, avec l'article, celui qu'on connaît comme tel.
 
-Et ce qu'il voit n'est pas de la voyance. La veille, **YHWH** lui a dit à l'oreille qu'un homme viendrait (*1 Shəmūʾél* 9:15-16). Le **řoʾèh** ne devine pas : ==il voit ce qu'on lui montre==.
+Et ce qu'il voit n'est pas de la voyance. La veille, **YHWH** lui a dit à l'oreille qu'un homme viendrait (*1 Samuel* 9:15-16). Le **řoʾèh** ne devine pas : ==il voit ce qu'on lui montre==.
 
 ## Le mot que le narrateur a dû expliquer
 
 Au milieu de la scène, le narrateur s'interrompt :
 
-> « *Autrefois en Yisřāʾél, quand on allait consulter **ʾĔlohīm**, on disait : allons chez le **řoʾèh**. Car celui qu'on appelle aujourd'hui **nāvīʾ**, on l'appelait autrefois **řoʾèh**.* » (*1 Shəmūʾél* 9:9)
+> « *Autrefois en Yisřāʾél, quand on allait consulter **ʾĔlohīm**, on disait : allons chez le **řoʾèh**. Car celui qu'on appelle aujourd'hui **nāvīʾ**, on l'appelait autrefois **řoʾèh**.* » (*1 Samuel* 9:9)
 
-Il écrit pour des lecteurs qui ne connaissent plus le mot. ==Le titre est sorti de l'usage==, et le **nāvīʾ** a pris sa place. Ce n'est pas dire que les deux sont un : c'est dire que ==l'usage a bougé==. Le **nāvīʾ** nomme celui sur qui la main s'est posée ; le **řoʾèh** nommait ce qu'il fait — il voit.
+Il écrit pour des lecteurs à qui le mot ne dit plus grand-chose. ==Le titre est sorti de l'usage==, et le **nāvīʾ** a pris sa place. Ce n'est pas dire que les deux sont un : c'est dire que ==l'usage a bougé==. Le **nāvīʾ** nomme celui sur qui la main s'est posée ; le **řoʾèh** nommait ce qu'il fait — il voit.
 
 ## Un participe, pas un nom
 
-Ce que le français appelle « le voyant » n'a pas de mot à lui en hébreu. Il a ==un participe==, *celui qui voit*, et le témoin l'étiquette ainsi : `Vqrmsa`, qal participe masculin singulier, ==pourvu d'un article==. Le titre est un verbe en train de se faire, qu'on a fini par nommer.
+Un participe, c'est un verbe en train de se faire : « voyant », de voir. L'hébreu n'a pas forgé de nom pour cette charge. Il dit ==« celui qui voit »==, avec l'article devant : *hā-řoʾèh*. ==Le geste est devenu le titre.==
 
 ## Le voisin du dedans : le ḥozèh
 
-Le **ḥozèh** contemple ce qui reste voilé — il ==pénètre==. Le **řoʾèh** voit ==ce qui vient== : l'ânesse perdue, l'homme annoncé la veille. Ce n'est pas une différence de dignité : c'est ==une différence de profondeur d'accès==. Les deux se tiennent du côté de la vision.
+Un verset aligne trois hommes et trois titres : « *Shəmūʾél le **řoʾèh**, Nāthān le **nāvīʾ**, Gād le **ḥozèh*** » (*1 Chroniques* 29:29). La langue tenait donc les trois mots à part.
+
+Elle ne dit nulle part ce qui les sépare, et un vers les met face à face : on dit « *aux* řoʾīm *: ne voyez pas ! et aux* ḥozīm *: ne contemplez pas !* » (*Ésaïe* 30:10). L'ONT y lit une nuance, et la donne pour ce qu'elle est, une lecture : le **řoʾèh** voit ==ce qui vient==, l'ânesse perdue, l'homme annoncé la veille ; le **ḥozèh** ==pénètre== ce qui reste voilé.
 
 ## Le voisin du dehors : le řoʿèh
 
-Le berger, **řoʿèh** (רֹעֶה), ressemble à l'oreille au voyant. ==Ce n'est qu'une ressemblance==, et il faut le dire, parce que cette fiche a longtemps affirmé l'inverse :
+Le berger, **řoʿèh** (רֹעֶה), ressemble à l'oreille au voyant. ==Ce n'est qu'une ressemblance== :
 
-    רֹאֶה   alef   řoʾèh   celui qui voit       de řāʾāh, voir      7203 a
-    רֹעֶה   ayin   řoʿèh   celui qui conduit    de řāʿāh, paître    7462 b
+    רֹאֶה   alef   řoʾèh   celui qui voit       de řāʾāh, voir
+    רֹעֶה   ayin   řoʿèh   celui qui conduit    de řāʿāh, paître
 
-Deux lettres, deux racines, deux numéros. La parenté entre voir et conduire est vraie, et la fiche du **řoʿèh** la dit ==comme une lecture, non comme un fait de l'hébreu==.
+Deux lettres, deux racines. La parenté entre voir et conduire est vraie, et la fiche du **řoʿèh** la dit ==comme une lecture, non comme un fait de l'hébreu==.
 
 ## Ce que le grec en a fait
 
-Quand la Septante traduit *1 Shəmūʾél* 9, elle n'écrit pas *profētēs* : elle écrit ==*blepōn*, « celui qui voit »==. Elle a gardé le regard. Mesuré sur le pont Septante : 6 des 10 appariements du **řoʾèh**, assez pour le voir, trop peu pour un pourcentage ferme. C'est le grec de la *Bəřīth Ḥădāshāh* qui n'a plus que *profētēs* — un seul mot là où l'hébreu en avait trois : le **nāvīʾ**, le **řoʾèh** et le **ḥozèh**.
+Quand la Septante traduit *1 Samuel* 9, elle n'écrit pas *profētēs* : elle écrit ==*blepōn*, « celui qui voit »==. Elle a gardé le regard.
 
-## Ce que cette fiche a dit de faux
+Dans les *Chroniques*, elle hésite. Shəmūʾél y reste *blepōn* en 29:29 du premier livre ; mais Ḥănānī, que l'hébreu nomme **řoʾèh**, y devient *profētēs* (*2 Chroniques* 16:7). La fonte des titres avait commencé.
 
-Jusqu'au 16 décembre 2026, elle s'appelait *řoʿèh* — avec l'ayin du berger — et affirmait que *voir* et *paître* ==s'écrivent avec les mêmes lettres==. Elle citait pourtant les deux verbes en hébreu, et ==on y voyait l'alef et l'ayin== côte à côte. La phrase venait d'une réponse transcrite, non des notes de l'auteur, qui séparaient déjà le berger du voyant. Et la passe des demi-anneaux du 8 septembre 2026 avait donné au voyant l'ayin du berger. ==Un relevé qui cite son propre contre-exemple sans le lire.==
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le titre y paraît cinq fois en *1 Samuel* 9, et cinq fois dans les *Chroniques* : trois pour Shəmūʾél (*1 Chroniques* 9:22, 26:28, 29:29), deux pour Ḥănānī (*2 Chroniques* 16:7 et 16:10).
+- ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée רֹאֶה. Il range ces dix emplois et *Ésaïe* 30:10 sous un même titre, et tient le mot pour un équivalent de **ḥozèh**.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֹזֶה. Eux aussi donnent **řoʾèh** et **nāvīʾ** pour ses synonymes : la nuance de l'ONT n'est pas la leur.
+- [T. Jonathan Stökl, « רֹאֶה »](https://sahd-online.com/words/ro2eh/), *Semantics of Ancient Hebrew Database*, 2010, revu en 2024. Il ne voit pas de différence de sens entre les deux titres. Il en propose une autre : le **ḥozèh** servirait la cour du roi, le **řoʾèh** répondrait à tout le monde.
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/1SA09.htm), lue à *1 Samuel* 9:9, 9:11, 9:18, *1 Chroniques* 29:29 et *2 Chroniques* 16:7.
 
 ## Formes
 
@@ -75,7 +83,3 @@ Sous `7203`, le mot est ==une charge== : on se déplace pour trouver le Voyant, 
 ==Ce que cette Source n'atteint pas, et il faut le dire.== Cinq emplois portent le mot comme titre — *Hanani le **řoʾèh***, *Shəmūʾél le **řoʾèh*** — et le témoin les range sous `7200` en les étiquetant ==noms== (`1 Divrei Hayamim` 9:22, 26:28, 29:29 ; `2 Divrei Hayamim` 16:7, 16:10). ==L'étiquette morphologique y dit l'inverse du numéro.== Ils sont inatteignables aujourd'hui et le restent : les départager demanderait une règle morphologique que l'ONT s'interdit.
 
 Et `1 Divrei Hayamim` 2:52 porte la même graphie sous `7204` — ==Haroeh, un **shém**==, et ne doit jamais ouvrir cette fiche.
-
-## Ce sur quoi cette fiche repose
-
-Le relevé du témoin et du pont Septante. *1 Shəmūʾél* 9 n'est pas encore traduit : elle se reprendra quand il le sera.

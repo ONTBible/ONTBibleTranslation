@@ -9,23 +9,39 @@
 
 ## Ce que le mot dit
 
-Il y a, dans un village, des places pour tout le monde. Le forgeron a la sienne, le berger la sienne, l'ancien assis à la porte la sienne. Un homme qui arrive sans métier ni parenté n'est pas mal vu : il est ==sans place==, et c'est bien pire. On ne sait ni quoi lui demander, ni quoi attendre de lui, ni où l'asseoir.
+Il y a, dans un village, une place pour chacun. Le forgeron a la sienne, le berger la sienne, l'ancien assis à la porte la sienne. Un homme arrive, sans métier ni parenté. On ne sait ni quoi lui demander, ni où l'asseoir.
 
-Élargis maintenant cela à la taille du monde. En haut, un domaine avec ses habitants et leurs charges ; en bas, un autre, avec les siennes ; et entre les deux, une frontière qui n'est pas un décor mais ce qui rend le tout habitable. Tout le premier chapitre n'a fait que ça : séparer, délimiter, assigner.
+Élargis cela à la taille du monde. En haut, un domaine avec ses habitants ; en bas, un autre ; entre les deux, une frontière. Tout le premier chapitre de la *Genèse* n'a fait que cela : séparer, donner à chacun son lieu.
 
-C'est cette frontière que quatre versets, au seuil du **mabbūl**, racontent franchie. Des fils d'**ʾĔlohīm** prennent des filles humaines ; de cette union naissent les ==nəfīlīm== (*nəfīlīm* / נְפִילִים). Puis le texte passe à autre chose — quatre versets pour dire pourquoi le monde va être défait, et pas un mot de plus.
+Quatre versets, juste avant le **mabbūl**, racontent cette frontière franchie. Des fils d'**ʾĔlohīm** prennent des filles humaines et en ont des enfants. Et le texte dit : « *les ==**nəfīlīm**== étaient sur l'**ʾèřèts** en ces jours-là, et aussi après* » (*Genèse* 6:4). ==Il ne dit pas clairement s'ils sont ces enfants, ou s'ils étaient déjà là.== Puis il passe à autre chose.
 
-Ce que sont ces êtres, tu le sais déjà depuis le village : ==ni gardiens des Cieux ni serviteurs de la Terre==. Un poids déplacé entre les domaines. Aucun office ne les attend nulle part. Leur monstruosité n'a rien de physique — elle est là, dans ce qu'ils n'ont pas : ==aucune place où être==.
+## Tomber
 
-Le mot vient de *nāfal*, tomber. Trois lectures s'en tirent, et l'hébreu ne choisit pas : ==ceux qui sont tombés==, les êtres d'en haut qui ont quitté leur domaine ; ==ceux qui font tomber==, dont la présence entraîne les autres à la ruine ; ==les êtres de la chute==, ceux qui sont issus d'un franchissement. L'ONT maintient les trois, parce que trancher donnerait au lecteur français une clarté que le lecteur hébreu n'a jamais eue.
+Le mot (*nəfīlīm* / נְפִילִים) ressemble au verbe *nāfal*, tomber. On en tire plusieurs lectures : ==ceux qui sont tombés== de leur domaine ; ==ceux qui font tomber== les autres ; ==ceux qui sont nés d'une chute==.
 
-Ce qu'ils ne sont pas, en revanche : des ==géants==. En traduisant en grec, au troisième siècle avant notre ère, la Septante a rendu *nəfīlīm* par *gigantes* — et vingt-deux siècles d'imagerie ont suivi, jusqu'aux colosses des bibles illustrées. Le mot hébreu ne dit rien d'une taille. Il dit une chute.
+Rien n'est sûr. Les dictionnaires disent l'origine douteuse, et citent aussi un mot araméen, *nəfīlāʾ*, qui est le nom d'une constellation, Orion. L'ONT garde le mot hébreu pour ne pas choisir à ta place.
 
-Le même verset les appelle aussi **gibbořīm**, les puissants, et ajoute *ʾanshé ha-shém* — « les hommes du **shém** », ceux dont le nom porte loin. Le renom est bien là ; c'est un renom de démesure et non d'ordre. Le *Sefar Gibbaraya* prend la remarque au sérieux jusqu'au bout : il place ==Gilgamesh== lui-même, le héros que les **gōyim** chantent, dans l'assemblée des **gibbarayaʾ** soumis au jugement. Ce que les nations élèvent, la Torah l'avait déjà classé.
+## Pourquoi on les a crus géants
 
-Leur ombre ne s'arrête pas là. *Genèse* 10:8 dit de ==Nimřod== qu'il fut « l'inauguration du **gibbōř** » — la démesure d'avant les eaux, revenue en habit politique. *Bə-řéʾshīth* 14 croise les **řəfāʾīm**, vestige des peuples d'avant l'ordre actuel des nations.
+Le mot ne dit pas la taille. Mais le corpus, lui, en parle, et il faut le lire.
 
-Et le texte ne dit jamais qu'ils ont été détruits. Il dit qu'ils étaient là en ces jours-là — ==et aussi après==. La brèche ne se referme pas avec les eaux.
+Des siècles plus tard, douze hommes reviennent d'explorer le pays de [[Kenaʿan|Kənaʿan]]. Dix d'entre eux ont peur. Ils disent n'avoir vu là-bas que des hommes de haute taille, et ils ajoutent : « *nous y avons vu les ==**nəfīlīm**==, des fils de ʿĂnāq ; nous étions à nos yeux comme des sauterelles, et nous l'étions à leurs yeux* » (*Nombres* 13:33).
+
+==Voilà où l'on a pu voir des géants.== Les traducteurs grecs ont écrit *gigantes*, et l'image n'est plus repartie. Remarque seulement qui parle : des hommes effrayés, dont le récit appelle le rapport une calomnie du pays (*Nombres* 13:32).
+
+## Le renom et la démesure
+
+Le verset de la *Genèse* finit par les **gibbořīm**, les puissants, « *ceux d'autrefois, les hommes du* **shém** », ceux dont on répète le nom. Là encore, l'hébreu laisse ouvert si ces puissants sont les ==**nəfīlīm**== eux-mêmes ou les enfants nés de l'union.
+
+Un livre araméen retrouvé à Qoumrân, le *Sefar Gibbaraya*, a pris la remarque au sérieux. Parmi les **gibbarayaʾ** qui attendent le jugement, il place ==Gilgamesh==, le héros que Babylone chantait.
+
+Et leur ombre continue. *Genèse* 10:8 dit de [[Nimřod]] qu'il « *commença d'être un* **gibbōř** ». *Genèse* 14:5 nomme les **řəfāʾīm**, un peuple d'avant. La brèche ne s'est pas refermée avec les eaux : ==« et aussi après »==, disait le texte.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot n'y paraît que trois fois, en deux versets : *Genèse* 6:4 et, deux fois, *Nombres* 13:33.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נְפִלִים. Il rend le mot par « géants » d'après la Septante, *gigantes*, et dit son étymologie douteuse, en citant l'araméen « Orion ».
+- [A. L. A. Hogeterp, « The End of the World of Giants », *ARYS*, 10](https://e-revistas.uc3m.es/index.php/ARYS/article/download/4849/3332), 2012, p. 147-162. Il donne les fragments du *Livre des Géants* où Gilgamesh est nommé, dans les rouleaux 4Q530 et 4Q531.
 
 ## Formes
 

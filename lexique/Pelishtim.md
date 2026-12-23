@@ -10,21 +10,39 @@
 
 ## Le shém
 
-(*Pəlishtīm* / פְּלִשְׁתִּים) — ==les Philistins==, peuple de la plaine côtière de [[Kenaʿan|Kənaʿan]]. Leur origine dans la lignée de [[Mitsřayim]] les inscrit dans ==la sphère d'influence égyptienne==, et non parmi les peuples de la terre qu'ils occupent.
+(*Pəlishtīm* / פְּלִשְׁתִּים) : ce sont ==les Philistins==, le peuple de la plaine côtière, au sud-ouest de [[Kenaʿan|Kənaʿan]]. Le texte n'explique pas leur nom.
 
-## Ce que le corpus en fait
+Ils ont cinq villes, chacune avec son chef, un *séřèn* : ʿAzzāh, ʾAshdōd, ʾAshqəlōn, Gath et ʿÈqřōn (Josué 13:3).
 
-Ils traverseront tout le récit de Yisřāʾél — les Juges, Shimshōn, Shāʾūl, Dāwid. Ce sont ==les voisins avec qui l'on ne s'accorde jamais==.
+## D'où ils viennent
 
-Mais le corpus dit sur eux une chose qu'on manque presque toujours, et elle est considérable.
+La table des nations les rattache à la maison de [[Mitsřayim]] : elle nomme les [[Kasluḥim|Kasluḥīm]], « *d'où sont sortis les Pəlishtīm* », puis les [[Kaftorim|Kaftořīm]] (Genèse 10:14). D'autres versets les disent venus de Kaftōř, une île ou une côte (Amos 9:7 ; Jérémie 47:4). On la cherche souvent du côté de la Crète.
 
-*Amos* 9:7 : **YHWH** revendique lui-même la direction de leur migration — ==les Pəlishtīm, ne les ai-je pas fait monter de Kaftor ?== Dans la même phrase, il rappelle qu'il a fait monter Yisřāʾél de [[Mitsřayim]]. Le *nāvīʾ* met donc ==les deux exodes sur le même plan==. Celui qui conduit Yisřāʾél conduit aussi ses ennemis, et il le dit pour désarmer toute prétention. La table des nations les range chez [[Ḥām]] ; *Amos* rappelle qui les a menés.
+L'Égypte aussi se souvient d'eux. Sur les murs du temple de Médinet Habou, Ramsès III raconte, en l'an 8 de son règne, une alliance de peuples venus des îles : les ==Peleset== y sont nommés les premiers. La plupart des savants y reconnaissent les Pəlishtīm.
+
+## Des voisins qu'on n'évite pas
+
+Ils traversent tout le récit, de Shimshōn à Shāʾūl et à Dāwid. Plus de la moitié de leurs mentions sont dans le premier livre de Samuel, au temps où Yisřāʾél se cherche un roi.
+
+On les croit toujours ennemis, et ce n'est pas exact. Leur roi ʾĂvīmèlèkh conclut une **bəřīth** avec ʾAvřāhām, puis avec Yitsḥāq (Genèse 21:32 ; 26:28). Et quand Dāwid fuit Shāʾūl, c'est chez ʾĀkhīsh, roi de Gath, qu'il trouve refuge avec ses six cents hommes (1 Samuel 27:2).
+
+## La phrase d'Amos
+
+« *N'ai-je pas fait monter Yisřāʾél de la terre de [[Mitsřayim]], et les Pəlishtīm de Kaftōř, et ʾĂřām de Qīř ?* » (Amos 9:7).
+
+**YHWH** parle de lui-même, et il met ==trois sorties sur la même ligne==. Celui qui a conduit Yisřāʾél a conduit aussi ses adversaires. Le verset s'adresse à Yisřāʾél, et il commence par une autre comparaison : « *N'êtes-vous pas pour moi comme les fils de [[Koush|Kūsh]] ?* »
 
 ## Voir aussi
 
 Sa maison : [[Kasluḥīm]] dont ils sortent, [[Mitsřayim]] et [[Ḥām]] plus haut ; leurs parents de la mer, [[Kaftořīm]].
 
 Où le corpus les reprend : *Amos* 9, et tout le cycle des Juges et des rois.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad : 288 emplois, dont 152 dans le premier livre de Samuel.
+- [William F. Edgerton et John A. Wilson, *Historical Records of Ramses III*](https://archive.org/details/saoc-12.-historical-records-of-ramses-iii.-the-texts-in-medinet-habu-volumes-1-a), 1936, page 53. C'est la traduction de l'inscription de l'an 8, avec les Peleset.
+- [*Philistines*, dans l'*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Philistines), 11e édition, 1911, volume 21, à partir de la page 401. L'article relie le peuple des monuments égyptiens aux Philistins, et discute le lien avec la Crète.
 
 ## Source
 

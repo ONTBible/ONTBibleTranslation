@@ -8,25 +8,31 @@
 
 ## Ce que le mot dit
 
-*Gan* (גַּן) vient de גָּנַן — ==protéger, entourer, couvrir==. Un *gan* est d'abord ==un espace clos==, délimité, gardé. Ce n'est donc pas « la nature ». C'est ==le contraire d'un espace ouvert== : quelque chose a été enclos, séparé du reste, et confié à quelqu'un.
+*Gan* (*gan* / גַּן) vient de *gānan*, ==couvrir, entourer, protéger==. Ésaïe emploie ce verbe pour **YHWH** au-dessus de Yəřūshālim : il la couvrira « *comme des oiseaux qui volent* » (Ésaïe 31:5).
 
-## Ce que l'enclos implique
+Un *gan* n'est donc pas « la nature ». C'est ==un morceau de terre enclos et gardé==. Il y en a de toutes tailles : un potager qu'on arrose au pied (Deutéronome 11:10), le jardin du roi près du rempart (2 Rois 25:4). Le Cantique le dit d'un mot : la bien-aimée est « *un* gan *fermé* » (Cantique 4:12).
 
-Trois choses, et chacune se voit dans le récit.
+## Le Jardin de ʿÉdèn
 
-==Il a une limite.== Un *gan* a des bords, donc un dedans et un dehors. On peut en être chassé, ce qui n'aurait aucun sens pour une étendue sans bornes.
+Trois choses s'y voient.
 
-==Il est planté.== Le corpus dit que **YHWH** **ʾĔlohīm** *plante* un *gan*. Ce n'est pas un lieu trouvé, c'est ==un lieu disposé==, avec une intention sur chaque chose qui s'y trouve.
+==Il est planté.== **YHWH** **ʾĔlohīm** « *planta un* gan *en* ʿÉdèn, *du côté de l'orient* » (Genèse 2:8). Ce n'est pas un lieu trouvé, c'est un lieu disposé.
 
-==Il est confié.== L'**ʾĀdām** y est placé pour le *servir* et le *garder* — deux verbes qui reviendront pour le service du sanctuaire. Il n'y est pas locataire : il y ==tient un office==.
+==Il est confié.== L'**ʾĀdām** y est placé pour le *servir* et le *garder* (Genèse 2:15). Ces deux verbes, *ʿāvad* et *shāmař*, reviendront ensemble pour les lévites autour du sanctuaire (Nombres 3:7-8). L'homme n'y est pas en vacances : ==il y tient un office==.
 
-## Pourquoi ce n'est pas un décor
+==Il a une limite.== On peut en être chassé. Après la faute, des **kəřuvīm** sont postés à l'orient du *gan* pour ==garder== le chemin de l'arbre de vie (Genèse 3:24). C'est le même verbe : ce que l'homme n'a pas gardé, d'autres le gardent.
 
-Le mot que les traducteurs grecs ont employé, *paradeisos*, vient d'un terme perse pour le parc clos d'un roi. Il a fini par désigner ==un ailleurs heureux==, un séjour après la mort. Le *gan* hébreu n'est rien de cela. C'est ==un lieu de ce monde==, avec des fleuves qu'on peut nommer, un sol qu'on travaille, et une porte par laquelle on sort. Sa perte n'est pas la perte d'un bonheur : c'est ==la perte d'un poste==.
+## Pourquoi « paradis » trompe
 
-## Ce sur quoi cette fiche repose
+Pour ce Jardin, les traducteurs grecs ont dit *paradeisos*. C'est un mot venu de Perse : ==le parc clos des rois et des nobles==, plein d'arbres et de bêtes à chasser. Ce n'était pas un mauvais choix, car l'enclos y est.
 
-*Genèse* 2:8-15 et 3:23-24 ; les verbes *ʿāvad* et *shāmař*, dont l'emploi conjoint est celui du service sacerdotal.
+Mais le mot a voyagé. Dans la *Bəřīth Ḥădāshāh* il nomme déjà ==le séjour des bienheureux==, et c'est ce que « paradis » nous fait entendre. Le *gan* de la Genèse est ==un lieu de ce monde==, avec des fleuves qui ont un nom et un sol qu'on travaille.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 42 emplois, dont 14 dans la Genèse et 8 dans le Cantique.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées גַּן, « enclos, jardin », et גנן, « couvrir, entourer, défendre ».
+- [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CF%80%CE%B1%CF%81%CE%AC%CE%B4%CE%B5%CE%B9%CF%83%CE%BF%CF%82), à l'entrée παράδεισος : mot perse, employé d'abord par Xénophon pour les parcs des rois, puis par la Septante en Genèse 2:8, puis pour le séjour des bienheureux.
 
 ## Formes
 

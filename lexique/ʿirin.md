@@ -10,15 +10,36 @@
 
 ## Ce que le mot dit
 
-Le mot est araméen, et il vient d'une racine qui veut dire ==veiller==. Les ==**ʿīřīn**== (*ʿīřīn* / עִירִין) sont ceux qui ne dorment pas — les éveillés, ceux qui tiennent le quart pendant que le monde dort.
+Le mot est araméen. Un *ʿīř* (*ʿīřīn* au pluriel / עִירִין) est ==celui qui est éveillé==. Il ne dort pas quand le monde dort.
 
-Ce n'est pas une image. Dans les textes où ils paraissent, ce sont des postes de garde : des envoyés célestes assignés à ==surveiller== ce qui se passe en bas et à en rendre compte. Leur nom ne dit ni leur nature ni leur rang — il dit ==ce qu'ils font==, comme celui du **malʾākh** dit qu'il est envoyé. Une fonction, encore, jamais une essence.
+On les appelle d'ordinaire « les Veilleurs ». Le mot dit ==un état avant de dire un métier== : les yeux ouverts. L'homme, lui, s'endort ; eux, non.
 
-Et c'est ce qui rend leur chute si grave, dans la logique du corpus. Un veilleur qui descend n'a pas seulement commis une faute : il a ==quitté son poste==. Le domaine d'en haut n'est plus tenu. Les quatre versets de *Bə-řéʾshīth* 6 ne disent presque rien de tout cela — ils mentionnent des fils d'**ʾĔlohīm** et passent aux **nəfīlīm**. C'est le *Sefar Gibbaraya* qui déploie la scène, dans la langue même où le mot se dit, et sur des fragments retrouvés à ==Qumrân==.
+## Celui qui descend du ciel
 
-On les traduit d'ordinaire par « les Veilleurs », avec une majuscule qui en fait une catégorie d'êtres — presque une espèce, à ranger quelque part entre les anges et les démons. C'est l'exact contresens que le corpus refuse partout ailleurs : l'hébreu et l'araméen ne classent pas les êtres célestes par nature, ils les nomment par leur office. Un ==ʿīř== est celui qui veille tant qu'il veille.
+Dans la Bible hébraïque, on ne les rencontre qu'au chapitre 4 de Daniel, trois fois. Le roi de [[Bāvèl]] raconte son rêve :
 
-Le lien avec ce qui suit est alors direct. De leur franchissement naissent les **gibbarayaʾ**, ces êtres sans place assignée nulle part — ni gardiens des Cieux, ni serviteurs de la Terre. Le poste abandonné en haut produit en bas de la pesanteur sans emploi.
+> « *Et voici, un éveillé, un saint, descendait des cieux.* »
+
+C'est Daniel 4:10 (4:13 dans les Bibles françaises). L'éveillé crie qu'on abatte le grand arbre. Et la sentence est dite « *par décret des* **ʿīřīn** » (Daniel 4:14, ou 4:17). ==Ils ne regardent pas seulement : ils portent une décision.==
+
+Le texte ne dit pas de quoi ils sont faits. Il les nomme par ce qu'ils sont devant le roi : éveillés, et mis à part.
+
+## Ceux qui ont quitté leur place
+
+Le livre d'Hénoch raconte ce que Genèse 6 dit en quatre versets. Des **ʿīřīn** du ciel ont vu les filles des hommes et sont descendus les prendre. Ḥănōkh est envoyé leur porter la sentence : « *vous avez quitté le haut ciel, le lieu saint et éternel* ».
+
+Leur nom rend la faute plus lourde. ==Ceux qui ne devaient jamais fermer les yeux se sont couchés.==
+
+D'eux naissent les **gibbarayaʾ**, dont parle le *Sefar Gibbaraya*. Un vieux texte hébreu, l'Écrit de Damas, résume l'affaire en une ligne : parce qu'ils marchaient dans l'obstination de leur cœur, les éveillés du ciel tombèrent.
+
+Tous n'ont pas failli. Le même livre d'Hénoch nomme sept saints **malʾākhīm** qui veillent, dont [[Rafaʾel|Řāfāʾél]] et [[Mikhaʾel|Mīkhāʾél]].
+
+## D'où nous le savons
+
+- ==Le texte araméen== de Daniel 4 dans le codex de Leningrad, l'an 1008 environ : trois emplois, les seuls de la Bible.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, partie araméenne, à l'entrée עִיר : « éveillé, c'est-à-dire ange ». Deux anciens traducteurs grecs, Aquila et Symmaque, disaient déjà *egrēgoros*, celui qui est éveillé.
+- [R. H. Charles, *The Book of Enoch*](https://www.gutenberg.org/ebooks/77935), 1917 : la faute des gardiens est en 12:4 et 15:3, les sept qui veillent au chapitre 20.
+- [L'Écrit de Damas, traduction de S. Schechter](https://ccat.sas.upenn.edu/rak/courses/225/CD1910.html), 1910, colonne 2, pour la chute des éveillés du ciel.
 
 ## Source
 

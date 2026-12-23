@@ -95,12 +95,6 @@ où la langue, elle, n'hésite pas.
 ==ne les distingue pas==. Ce n'est pas une divergence, c'est une couche
 d'information qui n'était pas écrite.
 
-## Voir aussi
-
-*ʾattāh*, qui fait la même chose à la deuxième personne — et qui porte, comme
-celui-ci, des phrases entières sans verbe. *ʾăshèř*, l'autre mot invariable qui
-soutient la syntaxe du corpus.
-
 ## Ce sur quoi cette fiche repose
 
 Les cinquante-cinq occurrences du corpus écrit, relevées au témoin :
@@ -110,6 +104,12 @@ identifications de *Bə-řéʾshīth* 14, les formules de fondation de *Bə-řé
 *Bə-řéʾshīth* 3, *Bə-řéʾshīth* 6 et *Bə-řéʾshīth* 14. Les quatre fleuves de
 *Bə-řéʾshīth* 2 emploient la même construction identifiante — « *hūʾ ha-sōvév* »,
 « *c'est lui qui entoure* ».
+
+## Voir aussi
+
+*ʾattāh*, qui fait la même chose à la deuxième personne — et qui porte, comme
+celui-ci, des phrases entières sans verbe. *ʾăshèř*, l'autre mot invariable qui
+soutient la syntaxe du corpus.
 
 ## Formes
 

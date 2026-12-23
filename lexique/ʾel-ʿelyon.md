@@ -10,17 +10,30 @@
 
 ## Ce que le mot dit
 
-Un roi revient d'une bataille avec du butin et des prisonniers délivrés. Sur son chemin sort à sa rencontre un autre roi, celui de Shālém, qui apporte du pain et du vin. Cet homme n'appartient à aucune lignée connue ; il est ==kohén==, et il bénit ==ʾAvřām== au nom d'==**ʾÉl ʿÈlyōn**== (*ʾÉl ʿÈlyōn* / אֵל עֶלְיוֹן), ==celui qui possède les Cieux et la Terre==.
+[[ʾAvraham|ʾAvřām]] revient d'une bataille avec du butin et des prisonniers délivrés. Un roi vient à sa rencontre, celui de [[Shalem|Shālém]], avec du pain et du vin. Il s'appelle [[Malki-tsedeq|Malkī-Tsèdèq]]. Le texte ne dit rien de sa famille. Il dit qu'il est **kohén** d'==**ʾÉl ʿÈlyōn**== (*ʾÉl ʿÈlyōn* / אֵל עֶלְיוֹן), et c'est par ce nom qu'il bénit ʾAvřām : « *béni soit ʾAvřām par* **ʾÉl ʿÈlyōn**, *fondateur et maître des Cieux et de la Terre* » (Genèse 14:19).
 
-Ce qu'il faut voir, c'est qu'==ʾAvřām== n'est pas surpris. Le nom qu'il entend est celui du ==dieu très-haut== — le sommet de la hiérarchie divine, dans les cosmologies de tout le Proche-Orient. Un Cananéen, un Phénicien, un Amorite savent qui est *El*, et ce que veut dire *ʿÈlyōn* : de *ʿālāh*, monter — ==celui qui est au-dessus==.
+Le nom est fait de deux mots simples. **ʾÉl** veut dire « dieu », et c'est aussi le nom du père des dieux à Ougarit, sur la côte de Syrie. *ʿÈlyōn* vient de *ʿālāh*, monter : ==ce qui est au-dessus==. L'hébreu le dit aussi d'un panier posé sur deux autres (Genèse 40:17), d'une porte ou d'un étang.
 
-Puis ==ʾAvřām== répond, et sa phrase est l'une des plus chargées du corpus. Il jure par ==YHWH== **ʾÉl ʿÈlyōn**, celui qui possède les Cieux et la Terre. Il reprend mot pour mot la formule du ==kohén== et pose un nom devant : le sien. Il ne dit pas que ==Malkī-Tsèdèq== se trompe de dieu. Il dit que ==celui qu'il nomme ainsi, lui l'appelle YHWH==.
+*Fondateur et maître* rend un seul mot, *qonéh*. Il dit celui qui acquiert et possède, et parfois celui qui fait être. La formule n'est pas propre à la Bible : à Karatepe, au huitième siècle avant notre ère, une inscription phénicienne invoque « *ʾÉl, créateur de la terre* » avec le même verbe.
 
-C'est un geste qu'aucun de nos deux réflexes ne sait décrire. Ce n'est pas de la tolérance — ==ʾAvřām== ne concède rien. Ce n'est pas de la polémique non plus. C'est une ==identification== : le très-haut dont parlent les nations et **YHWH** sont le même, et il s'appelle ==YHWH==. Le titre reste, le nom propre le qualifie.
+## Un nom devant un nom
 
-Le corpus procède ainsi partout où il croise le vocabulaire des voisins : il ne l'écarte pas, il le ==reclasse==. Ce que les autres tiennent pour un dieu parmi d'autres au sommet d'une assemblée devient le nom d'un seul, et l'assemblée devient son Conseil.
+[[ʾAvraham|ʾAvřām]] n'est pas surpris. Il répond, et il jure à son tour : « *j'ai levé la main vers* **YHWH**, **ʾÉl ʿÈlyōn**, *fondateur et maître des Cieux et de la Terre* » (Genèse 14:22). C'est la formule du **kohén**, mot pour mot, avec ==un nom devant== : le sien.
 
-Le titre reparaît ensuite dans le corpus chaque fois que la souveraineté d'en haut est en cause — face aux empires, face aux puissances qui se croient au sommet. Il ne se traduit pas : « le Très-Haut » fait un superlatif français là où l'hébreu porte un nom de dieu que tout le monde, autour, savait prononcer.
+Il ne dit pas que Malkī-Tsèdèq se trompe de dieu. Il dit que ==celui que l'autre appelle ainsi, lui l'appelle **YHWH**==. Le titre reste, et le nom propre dit de qui l'on parle.
+
+## Où il revient
+
+Les deux mots ensemble ne paraissent que cinq fois : quatre fois dans cette scène, une fois dans un psaume (Psaumes 78:35). *ʿÈlyōn* seul est plus fréquent. Il aime la poésie et les endroits d'où l'on regarde de haut. C'est *ʿÈlyōn* qui donne leur part aux **gōyim** (Deutéronome 32:8). Et c'est à *ʿÈlyōn* que le roi de Bāvèl rêve de ressembler, avant sa chute (Ésaïe 14:14).
+
+L'ONT garde le nom en hébreu. « Le Très-Haut » en fait un compliment. Dans la scène, c'est ==un nom que deux hommes de deux pays reconnaissent==.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *ʿÈlyōn* y est compté 53 fois, dont 23 où il est un simple adjectif.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées עֶלְיוֹן et קָנָה.
+- [Neal H. Walls, *El*, *Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/el), 2005. Pour **ʾÉl** à Ougarit, et pour le rapprochement entre Karatepe et la bénédiction de Malkī-Tsèdèq.
+- [L'inscription de Karatepe, texte et traduction](https://deaps.osu.edu/text_objects/11466), dans la base de textes phéniciens de l'université d'État de l'Ohio.
 
 ## Source
 

@@ -48,7 +48,7 @@ fois, et c'est exactement pour cela qu'il ne peut plus rendre celui-ci. Ce n'est
 verra un autre et ==se réjouira dans son lév==. Mais ce que le ==lév== fait de la
 joie, c'est encore ==la peser==.
 
-## Le lév de Pharaon ne devient pas cruel — il devient lourd
+## Le lév de Pařʿoh ne devient pas cruel — il devient lourd
 
 C'est ici que le mot se joue, et l'écart avec le français y est le plus grand.
 
@@ -66,14 +66,14 @@ Arrête-toi sur le troisième, parce qu'il décide de tout. *Kāvéd*, c'est ==l
 racine de la **kāvōd**== : être lourd, peser. Dans ce monde, le poids est ce qui
 donne à une chose sa réalité.
 
-Et voilà le retournement. Le ==lév== de Pharaon gagne du poids ==au mauvais
+Et voilà le retournement. Le ==lév== de Pařʿoh gagne du poids ==au mauvais
 endroit==. Un ==lév== est fait pour bouger : recevoir un fait nouveau, le peser,
 changer d'avis s'il le faut. ==Un lév lourd ne bouge plus.==
 
 Ce que le récit raconte n'est donc pas un homme qui devient méchant. C'est un
 homme qui ==cesse de pouvoir changer d'avis==. Le fait nouveau arrive dix fois —
 le sang, les grenouilles, la grêle, les premiers-nés —, et dix fois il ne passe
-pas la porte. À la fin, Pharaon lance ses chars derrière une mer qui s'est
+pas la porte. À la fin, Pařʿoh lance ses chars derrière une mer qui s'est
 ouverte devant lui : ==il a toute l'information, et plus aucun moyen de s'en
 servir==.
 
@@ -87,9 +87,9 @@ deux mots : c'est ==un mot à deux tailles==, et la langue prend l'une ou l'autr
 sans qu'aucun sens change. On peut le voir se faire, à quatre versets d'écart, dans le même récit et sur
 ==le même homme== :
 
-    Shəmōth 14:4   je raidirai le lév de Pharaon
-    Shəmōth 14:5   et le lévāv de Pharaon fut retourné
-    Shəmōth 14:8   YHWH raidit le lév de Pharaon
+    Shəmōth 14:4   je raidirai le lév de Pařʿoh
+    Shəmōth 14:5   et le lévāv de Pařʿoh fut retourné
+    Shəmōth 14:8   YHWH raidit le lév de Pařʿoh
 
 Le témoin porte deux entrées différentes pour ces trois lignes. ==La langue, elle,
 n'a rien distingué.==
@@ -118,14 +118,6 @@ croire à l'œil français.
 
 ==La ressemblance est dans notre translittération, pas dans la racine.==
 
-## Voir aussi
-
-**kāvōd**, pour le poids qui rend réel — et qui, mal placé, immobilise. **bīnāh**,
-qui sépare entre : c'est l'opération même que le ==lév== accomplit. **daʿath**,
-pour le connaître qui engage. **Nèfèsh** et **bāsāř**, les deux autres façons de
-dire l'être entier — le ==lév== n'est pas un quatrième morceau de l'homme, c'est
-==l'homme en tant qu'il délibère==.
-
 ## Ce sur quoi cette fiche repose
 
 Six occurrences dans le corpus écrit — *Genèse* 6:5, 6:6, 8:21 (deux fois), 17:17
@@ -133,6 +125,14 @@ et 18:5 —, toutes sous la forme courte. ==Le locus n'est pas encore écrit== :
 quand ils le seront. Le témoin a fourni le reste — *Genèse* 43:30 pour les
 *řaḥămīm*, *Shəmōth* 14:4-8 pour l'alternance des deux formes, *1 Samuel* 16:7
 pour le regard qui va au ==**lévāv**==.
+
+## Voir aussi
+
+**kāvōd**, pour le poids qui rend réel — et qui, mal placé, immobilise. **bīnāh**,
+qui sépare entre : c'est l'opération même que le ==lév== accomplit. **daʿath**,
+pour le connaître qui engage. **Nèfèsh** et **bāsāř**, les deux autres façons de
+dire l'être entier — le ==lév== n'est pas un quatrième morceau de l'homme, c'est
+==l'homme en tant qu'il délibère==.
 
 ## Formes
 

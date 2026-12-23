@@ -13,129 +13,51 @@
 
 ## Le shém
 
-Un homme est acculé. Une troupe devant lui, une muraille derrière, et l'espace
-entre les deux se referme un peu plus à chaque instant. L'hébreu appelle cela une
-==étroitesse== (*tsāřāh* / צָרָה) : dans cette langue, la détresse n'est pas
-d'abord un état intérieur, c'est ==un manque de place==. On est serré.
+Un homme est acculé. Une troupe devant lui, une muraille derrière, et l'espace entre les deux se referme. L'hébreu appelle cela *tsāřāh* (צָרָה), la détresse, un mot de la même famille que *tsař* (צַר), ==l'étroit==. On est serré.
 
-Maintenant la troupe s'écarte. Le terrain s'ouvre, l'homme peut respirer, se
-retourner, marcher. Le verbe de ce qui vient d'arriver est ==yāshaʿ== (*yāshaʿ* /
-יָשַׁע), et sa racine ne dit ni pardon ni rachat : elle dit ==qu'on a fait de la
-place à quelqu'un qui n'en avait plus==. Élargir, dégager, rendre le mouvement
-possible.
+Maintenant la troupe s'écarte, et l'homme peut marcher. Un psaume dit ce moment-là : « *dans l'étroit, tu m'as fait du large* » (*ba-tsāř hiřḥavtā lī* / בַּצָּר הִרְחַבְתָּ לִּי), *Psaumes* 4:2. Quand quelqu'un tire un autre de là, l'hébreu a un verbe : *hōshīaʿ* (הוֹשִׁיעַ), ==tirer d'affaire, délivrer==. Et c'est de lui que ce **shém** est fait.
 
-Il faut s'y arrêter, parce que le français a chargé « sauver » d'une cargaison
-que l'hébreu ne porte pas : une âme arrachée à une perdition. Ici, rien de tel.
-Ce qui est rendu, c'est ==de l'espace==, et l'espace est ce sans quoi une
-fonction ne peut plus s'exercer. Un homme au mur ne peut plus rien faire — c'est
-cela, dans l'ordre hébreu, que d'être perdu.
+Beaucoup de savants ont pensé que le verbe voulait dire, au départ, « donner du large », à cause d'un mot arabe qui dit « être vaste ». L'image est belle. Mais des noms propres très anciens, chez les peuples voisins, montrent une autre racine, et le lien avec le mot arabe est aujourd'hui contesté. ==On ne sait donc pas quelle image dormait dans le verbe.== Ce qu'il fait, lui, est sûr : il délivre.
 
-Le nom se découpe alors sans effort : *Yeho-*, la forme brève du Nom qui ouvre
-tant de **shémōth**, et *shūaʿ*, de cette racine-là. Soit une phrase entière
-(*Yəhōshuaʿ* / יְהוֹשֻׁעַ) : ==**YHWH** fait de la place==. « **YHWH** délivre »,
-si l'on va vite.
+Le nom se découpe en deux. *Yəhō-* est le début du Nom, comme dans tant de **shémōth**. La suite, *-shuaʿ*, vient de ce verbe, ou d'un mot voisin qui dit la richesse : les dictionnaires donnent les deux. Mais les anciens l'ont entendu d'une seule façon : ==**YHWH** délivre==.
 
-Et regarde qui est le sujet de la phrase. Ce n'est pas celui qui porte le nom.
-Un homme s'appelle donc, toute sa vie, ==d'un acte qui n'est pas le sien== — et
-c'est déjà la grammaire de *Gəvūřōth ha-Nəvīʾīm*, où **YHWH** agit et l'envoyé
-est l'instrument.
+Regardez qui est le sujet de la phrase. Ce n'est pas celui qui porte le nom. Un homme s'appelle toute sa vie ==d'un acte qui n'est pas le sien==.
+
+## Un nom qu'on lui a changé
+
+Il n'est pas né avec. Il s'appelait *Hōshéaʿ* (הוֹשֵׁעַ), « il a délivré » ou « délivre », sans dire qui. Au moment d'envoyer douze hommes voir le pays, [[Moshèh]] ajoute le début du Nom : « [[Moshèh]] *nomma Hōshéaʿ, fils de Nūn, Yəhōshuaʿ* », *Nombres* 13:16. ==Le verbe reçoit son sujet.==
+
+En hébreu, tout tient dans une seule petite lettre, un *yōd*, posé au début du nom. Les anciens maîtres ont raconté d'où elle venait : c'est la lettre retirée à [[Sarai|Sāřay]] quand elle devint [[Sarah|Sāřāh]]. Elle se plaignait devant **ʾĔlohīm** d'avoir été ôtée d'un si grand nom, et il lui trouva une place dans celui-ci. C'est un récit, bien plus tardif que le texte. Il dit combien ils lisaient ces noms de près.
 
 ## Celui qui fait entrer
 
-[[Moshèh]] porte lui aussi un nom actif : ==celui qui tire==. Il tire un peuple
-hors des eaux, hors de [[Mitsřayim]]. Il fait ==sortir== — et il ne fait pas
-entrer : il meurt dehors, sur une montagne, en vue d'un pays où il ne mettra pas
-le pied.
+[[Moshèh]] fait ==sortir== un peuple de [[Mitsřayim]]. Il ne le fait pas entrer. Il voit le pays d'en face, et il s'entend dire : « *là-bas, tu n'entreras pas* », *Deutéronome* 32:52.
 
-Yəhōshuaʿ est l'autre moitié du geste, et c'est là toute sa fonction.
+Yəhōshuaʿ est l'autre moitié du geste. On le rencontre d'abord au combat, contre [[ʿAmaleqim|ʿĂmāléq]], *Exode* 17:9. Il est ensuite l'homme jeune qui ne quitte pas la tente où **YHWH** parle avec [[Moshèh]], *Exode* 33:11. Puis vient la charge, et sa raison : il est « *un **ʾīsh** en qui il y a une **řūaḥ*** », *Nombres* 27:18. Et sa tâche tient en une phrase : « *c'est lui qui passera devant ce peuple, et c'est lui qui le fera hériter de l'**ʾèřèts** que tu verras* », *Deutéronome* 3:28.
 
-Il n'est pas un **nāvīʾ** : le corpus ne lui confie pas un **dāvāř** à porter
-devant un peuple, ni un **mishpāt** à prononcer sur ce qu'il voit. Il n'est pas
-un roi non plus — il n'y a pas encore de roi. Il est ==celui qui fait entrer== :
-celui sous lequel une promesse cesse d'être une parole et devient ==du sol sous
-des pieds==.
+Le texte ne l'appelle jamais **nāvīʾ**. Il porte pourtant le **dāvāř**. Il parle au peuple avec la formule des **nəvīʾīm**, « *ainsi a formulé **YHWH*** », *Josué* 24:2. Et des siècles plus tard, quand un homme rebâtit [[Yeriḥo|Yəřīḥō]] et y perd ses fils, le livre des Rois dit que cela arriva « *selon le **dāvāř** de **YHWH**, qu'il avait dit par la main de Yəhōshuaʿ, fils de Nūn* », *1 Rois* 16:34.
 
-Vois ce que cela demande. La **Bəřīth** de *Bə-řéʾshīth* 15 est unilatérale —
-**YHWH** seul passe entre les morceaux, et [[ʾAvřām]] dort. Elle nomme un
-domaine, du fleuve de [[Mitsřayim]] au [[Prat|Pəřāth]]. Mais une **bəřīth** qui reste
-une parole n'a encore rien fait tenir debout : il faut un jour que quelqu'un
-franchisse une eau, compte des collines et trace des limites. Le corpus l'a
-inscrit lui-même dans son apparat : quand il veut dire ==où passe exactement==
-la frontière du midi promise à [[ʾAvřāhām]], il renvoie au livre qui porte ce
-nom-là.
+## L'eau, la ville, la ruse
 
-Le [[Yařdén]] est le seuil, et on le passe à pied sec — ==le corpus refait à
-l'entrée le geste qu'il avait fait à la sortie==. Puis [[Yeriḥo|Yəřīḥō]]. Puis [[ʿAi|ʿAy]],
-dont le **shém** disait « le monceau de ruines » des siècles avant qu'elle en
-devienne un, et que Yəhōshuaʿ réduit en monceau après avoir d'abord échoué devant
-elle. Il se fait aussi tromper : les [[Ḥiwwī]] arrivent avec des outres crevées
-et du pain sec en jurant venir de loin, et l'engagement qu'il leur donne, il ne
-peut plus le reprendre quand il découvre le mensonge. ==Le corpus ne le peint
-pas infaillible==, et il tient l'engagement quand même.
+Le [[Yařdén]] est le seuil. On le passe ==à pied sec==, *Josué* 3:17, comme on avait passé la mer en sortant, *Exode* 14:22. Le texte fait se répondre l'entrée et la sortie.
 
-Une dernière chose, et elle décide de son heure. *Genèse* 15:16 dit que
-l'*ʿāwon* des [[ʾĔmořī]] ==n'est pas encore complet==. L'entrée n'est donc pas une
-occasion militaire qu'on saisit quand elle passe : c'est un **mishpāt** dont la
-mesure doit être pleine. Yəhōshuaʿ n'ouvre pas la porte — il arrive quand elle
-s'ouvre.
+Puis [[Yeriḥo|Yəřīḥō]]. Puis [[ʿAi|ʿAy]], devant laquelle il échoue d'abord, *Josué* 7:5, avant d'en faire « *un monceau pour l'**ʿōlām*** », *Josué* 8:28. [[ʾAvřām]] avait campé tout près de là, au temps où il ne possédait rien dans ce pays, *Genèse* 12:8.
 
-## Un nom d'avenir dans le passé d'un autre
-
-Voilà où le corpus écrit son nom pour la première fois, et l'endroit surprend.
-*Bə-řéʾshīth* 12. [[ʾAvřām]] défait son campement et le retend sur la montagne,
-[[Bet-ʾEl|Béth-ʾÉl]] à l'occident et [[ʿAi|ʿAy]] à l'orient. Il ne se passe rien d'autre : un
-homme plante une tente entre deux points. Et c'est là, pour dire ce que ce
-deuxième point deviendra, que le nom paraît — ==c'est elle que Yəhōshuaʿ réduira
-en monceau après [[Yeriḥo|Yəřīḥō]]==.
-
-Le porteur n'est pas né. Il ne naîtra pas avant des siècles. Il n'existe dans le
-vault, à cette page, que comme ==une ombre projetée en arrière== sur une colline
-où un autre homme campe.
-
-C'est le mouvement inverse de celui d'[[ʿAi|ʿAy]], et les deux se répondent. Le
-**Shém** d'[[ʿAi|ʿAy]] annonce ce que la ville sera, comme celui de [[Pèlèg]]
-annonçait la division : ==le nom précède l'événement==. Le **shém** de Yəhōshuaʿ,
-lui, ==revient depuis l'événement== pour se poser sur une page où il n'a encore
-personne à désigner.
-
-Un nom qui dit « **YHWH** fait de la place » se lit ainsi au-dessus de la tente
-d'un homme à qui une terre a été promise et n'a pas été donnée, et qui n'y
-possède rien qu'un emplacement de campement. ==La place est nommée avant d'être
-faite.==
-
-## Le livre qui porte son nom
-
-Il y en a un. *Yəhōshuaʿ* (יְהוֹשֻׁעַ) ouvre les **Nəvīʾīm** au répertoire de
-l'ONT, juste après la Torah, et il n'est pas écrit.
-Rien de ce que cette fiche vient de dire n'en vient donc directement : tout a été
-lu ==dans l'apparat des autres livres==, là où les gloses de *Bə-řéʾshīth* renvoient
-vers lui pour situer une frontière, un peuple, une ville. Le livre existe comme
-==une adresse que le corpus utilise déjà== et à laquelle il n'y a encore rien.
-
-## Ce que la fiche porte, et ce qui reste à venir
-
-Elle repose sur peu, et il faut le dire nettement.
-Sur la glose de [[ʿAi|ʿAy]] en *Bə-řéʾshīth* 12, qui est ==la seule occurrence du nom
-dans le corps du corpus==. Sur les renvois d'apparat de *Bə-řéʾshīth* 10 et 15 —
-les frontières, les sept peuples, les [[Ḥiwwī]] et les [[ʾĔmořī]]. Sur la
-traversée du [[Yařdén]]. Et sur la racine, qui ne dépend d'aucun livre.
-
-Tout le reste manque. *Shəmōth*, *Bə-midbař* et *Dəvāřīm* ne sont pas écrits :
-comment il paraît la première fois, ce qu'il fait auprès de [[Moshèh]], le
-==changement de son propre **shém**==, la charge qui lui est remise — rien de
-cela n'est encore dans le vault. Son livre ne l'est pas davantage : le partage
-du domaine, les villes de refuge, le **qāhāl** de la fin. ==Cette fiche sera
-reprise en entier== le jour où ces textes existeront, et ce qu'elle porte
-aujourd'hui n'est que ce qui a déjà servi ailleurs.
+Il se fait aussi tromper. Des [[Ḥiwwī]] arrivent avec des outres crevées et du pain sec, et jurent venir de loin, *Josué* 9. On leur prête serment. Quand le mensonge éclate, le serment tient : « *nous leur avons juré par **YHWH** ; maintenant nous ne pouvons pas les toucher* », *Josué* 9:19. ==Le texte ne peint pas un homme infaillible.== Il peint une parole qu'on ne reprend pas.
 
 ## Voir aussi
 
-[[Moshèh]], dont il est l'autre moitié — l'un fait sortir, l'autre fait entrer.
+[[Moshèh]], dont il est l'autre moitié : l'un fait sortir, l'autre fait entrer.
 
 Ce qu'il traverse et ce qu'il prend : [[Yařdén]], [[Yeriḥo|Yəřīḥō]], [[ʿAi|ʿAy]].
 
-Ceux qu'il rencontre : [[Ḥiwwī]], [[ʾĔmořī]], [[Giřgāshī]] — les peuples de
-[[Kenaʿan|Kənaʿan]] dont l'*ʿāwon* devait être plein.
+Ceux qu'il rencontre : [[Ḥiwwī]], [[ʾĔmořī]], [[Giřgāshī]].
 
-**bəřīth**, pour ce qu'il fait toucher terre. **nāvīʾ**, pour la fonction qui
-n'est pas la sienne. **Shém**, pour ce qu'un nom fait.
+**bəřīth**, pour ce qu'il fait toucher terre. **Shém**, pour ce qu'un nom fait.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y est écrit 218 fois, tous porteurs réunis. Il porte la lettre *waw* en plus en *Deutéronome* 3:21 et *Juges* 2:7. Le changement de nom est en *Nombres* 13:16.
+- [James K. Aitken et Graham I. Davies, « ישׁע, to save, help », *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/y-sh-3/), 2016, mis à jour en 2023. Ils racontent l'histoire de l'explication par « être vaste », disent pourquoi elle est contestée, et présentent l'autre racine, celle des noms propres anciens.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, page 221. Il donne deux sens possibles, « **YHWH** est délivrance » ou « **YHWH** est richesse », et ajoute que le nom fut de toute façon entendu du verbe « délivrer ».
+- [*Bereshit Rabbah*, 47, 1](https://www.sefaria.org/Bereshit_Rabbah.47.1), le grand recueil de commentaires des anciens maîtres sur la Genèse. C'est là qu'est le récit de la lettre retirée à [[Sarai|Sāřay]].

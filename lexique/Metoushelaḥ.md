@@ -12,19 +12,21 @@
 
 ## Le shém
 
-Le nom s'écrit (*Məthūshèlaḥ* / מְתוּשֶׁלַח), et son étymologie est débattue — les deux lectures disponibles sont très différentes. *Méthū* est l'homme, au sens ancien qu'on ne retrouve que dans les noms composés. La seconde part se lit soit *shèlaḥ* — ==l'arme, le trait qu'on lance== —, soit comme une forme de *shālaḥ*, envoyer : d'où ==quand il mourra, cela viendra==.
+Le nom s'écrit (*Məthūshèlaḥ* / מְתוּשֶׁלַח), et son étymologie est débattue. L'explication la plus répandue y entend ==l'homme au trait==. *Méthū* serait un vieux mot pour « homme », dont la Bible garde le pluriel, *məthīm*. *Shèlaḥ* est l'arme qu'on lance ou qu'on tient : ceux qui rebâtissent le mur de Yəřūshālaim travaillent d'une main, et de l'autre tiennent le *shèlaḥ* (*Néhémie* 4:11 ; 4:17 dans d'autres Bibles).
 
-L'ONT ne tranche pas ce que l'hébreu laisse ouvert. Mais il faut relever ce que la seconde lecture ferait de ce nom : ==une horloge==. Un **shém** qui ne dit pas qui l'on est, mais ==ce que sa mort déclenchera==.
+D'autres pensent que *Shèlaḥ* est ici un nom divin, ou que tout le nom vient de Babylone. Rien de cela n'est établi.
+
+On propose aussi : ==quand il mourra, cela viendra==, en entendant *mūth*, mourir, et *shālaḥ*, envoyer. Les dictionnaires et le commentaire cités plus bas ne donnent pas cette lecture. Elle tient surtout à ce que disent les nombres, et il faut les regarder.
 
 ## L'homme le plus vieux du corpus
 
-Neuf cent soixante-neuf ans. Personne, dans tout le corpus hébreu, ne vit plus longtemps.
+Neuf cent soixante-neuf ans (*Genèse* 5:27). Aucun des âges que donne la Bible hébraïque n'est plus grand.
 
-Et cette durée n'est pas une curiosité : elle est ==une place dans un compte==. Il naît de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], le seul homme que la mort n'atteint pas — et il devient celui qui la subit le plus tard. Le père traverse sans mourir, le fils meurt après tout le monde.
+Et cette durée n'est pas une curiosité : elle est ==une place dans un compte==. Il naît de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], dont le texte ne dit pas « *et il mourut* » : « *il ne fut plus, car **ʾĔlohīm** l'avait pris* » (*Genèse* 5:24). Seul ʾÉliyyāhū, bien plus tard, partira comme lui, emporté vivant (*2 Rois* 2:11). Le père est pris sans mourir ; le fils est celui qui vit le plus longtemps avant de mourir.
 
-Il engendre [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], qui engendre [[Noaḥ]]. L'arithmétique du chapitre, si on la suit, place sa mort ==l'année même du **mabbūl**==. Le texte ne le souligne pas ; il donne les nombres et laisse compter.
+Il engendre [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], qui engendre [[Noaḥ]]. Compte les années : 187 ans jusqu'à [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], 182 de plus jusqu'à [[Noaḥ]], 600 de plus jusqu'aux eaux (*Genèse* 5:25, 5:28 et 7:6). Cela fait 969. Il meurt ==l'année même du **mabbūl**==. Le texte ne le souligne pas ; il donne les nombres et laisse compter.
 
-Si la lecture *quand il mourra, cela viendra* est la bonne, le **shém** aurait donc dit l'échéance dès la naissance. Le corpus ne l'affirme pas, et cette fiche ne l'affirmera pas non plus.
+Les autres textes anciens comptent autrement. Le Pentateuque samaritain lui donne 720 ans, et il meurt encore l'année des eaux. D'anciens manuscrits de la Septante le font engendrer à 167 ans, et alors il aurait vécu ==quatorze ans après le **mabbūl**==, sans être monté dans l'arche. D'autres manuscrits portent 187, comme l'hébreu : c'est sans doute la correction d'un copiste qui avait compté.
 
 ## Voir aussi
 
@@ -33,6 +35,12 @@ Sa maison : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] son père, [[Lamekh
 Le **shém** voisin qu'il ne faut pas confondre : [[Metoushaʾel|Məthūshāʾél]], de la ligne de [[Qayin]] — un nom proche, une autre lignée.
 
 Ce que son **shém** touche : le **mabbūl** dont le chapitre laisse calculer la date, et la mort à laquelle son père a échappé.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les nombres sont ceux de *Genèse* 5:25-28 et 7:6, additionnés ici.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 132 à 134. Il donne « homme du trait » comme l'explication commune, propose d'y voir un nom divin, et compare les nombres de l'hébreu, du samaritain et de la Septante.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מְתוּשֶׁלַח. Il met un point d'interrogation à « homme du trait » et juge plus probable une origine babylonienne ; et à l'entrée שֶׁלַח, « trait, arme ».
 
 ## Formes
 

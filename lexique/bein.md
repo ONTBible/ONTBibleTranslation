@@ -124,12 +124,6 @@ toi. ==L'entre-deux devient alors le lieu du **mishpāt**.==
 Un entre-deux est un espace ouvert. Ce qu'on y place — un signe, une haine, un
 jugement — est l'affaire du récit, jamais celle du mot.
 
-## Voir aussi
-
-**bīnāh**, qui est ce mot devenu une capacité. *bādal*, le verbe qui
-ouvre l'entre-deux. **bəřīth**, ce qu'on y installe. **mishpāt**, ce qui s'y
-rend.
-
 ## Ce sur quoi cette fiche repose
 
 Les cinquante occurrences du corpus écrit, relevées au témoin et comptées par
@@ -142,15 +136,21 @@ demandé, et ==dix dans *Bə-řéʾshīth* 17==.
 et cette fiche devra être reprise quand il le sera : c'est là que la
 préposition devient une capacité.
 
-## Formes
-
-bein · bein · beini · beinkha · u-veinekha · u-veineikhem · u-veineikha ·
-bein ha-gezarim
-
 ## Le bet qui perd son dagesh
 
 *(Le bet perd son dagesh après un mot qui finit par une voyelle : le corpus
 écrit alors* vén *— vingt et une fois sur cinquante. C'est la même lettre.)*
+
+## Voir aussi
+
+**bīnāh**, qui est ce mot devenu une capacité. *bādal*, le verbe qui
+ouvre l'entre-deux. **bəřīth**, ce qu'on y installe. **mishpāt**, ce qui s'y
+rend.
+
+## Formes
+
+bein · bein · beini · beinkha · u-veinekha · u-veineikhem · u-veineikha ·
+bein ha-gezarim
 
 ## Source
 

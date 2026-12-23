@@ -10,19 +10,29 @@
 
 ## Le shém
 
-L'étymologie n'est pas assurée. On y entend peut-être *ʿīř* (*ʿīř* / עִיר) — la ville — et une racine de descente, ce qui donnerait quelque chose comme ==celui qui descend de la ville==, ou ==la ville descend==.
+(*ʿĪřād* / עִירָד). ==On ne sait pas ce que ce nom veut dire.== Les dictionnaires n'en donnent aucune étymologie.
 
-Si la lecture tient, le nom prolongerait le geste du grand-père. [[Qayin]] bâtit la première ville et la nomme du **shém** de son fils ; le fils de ce fils porterait la ville dans son propre nom. ==Trois générations à s'appeler par ce qu'on a fondé.==
-
-Mais le texte ne le dit pas, et l'ONT ne tranche pas ce que l'hébreu laisse ouvert.
+L'oreille, elle, entend quelque chose. Le nom commence comme *ʿīř* (*ʿīř* / עִיר), « la ville ». Or le verset d'avant vient de parler d'une ville : on la bâtit, et on lui donne le nom de [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], le père de ==ʿĪřād== (Genèse 4:17). Le rapprochement est tentant. Le texte ne le fait pas.
 
 ## Ce qu'on sait
 
-Fils de [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], troisième dans la ligne de [[Qayin]]. Il engendre [[Meḥouyaʾel|Məḥūyāʾél]], et la généalogie continue. C'est tout. Il est ==un maillon==, et le corpus le donne pour tel : sans parole, sans acte, sans fin racontée. La lignée passe par lui pour arriver à [[Lamekh-fils-de-Metoushael|Lèmèkh]], où elle s'arrête.
+Fils de [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], petit-fils de [[Qayin]], père de [[Meḥouyaʾel|Məḥūyāʾél]] : tout tient en un verset (Genèse 4:18). Il ne parle pas, il n'agit pas, on ne raconte pas sa mort.
+
+Il est ==un maillon==. La lignée passe par lui pour arriver à [[Lamekh-fils-de-Metoushael|Lèmèkh]], dont les enfants seront les derniers nommés (Genèse 4:19-22).
+
+## Un nom qui a bougé
+
+Les traducteurs grecs écrivent *Gaïdad*. Le *g* du début rend l'*ʿayin*, comme dans « Gaza », que l'hébreu écrit *ʿAzzāh*. Le milieu, *-dad* au lieu de *-řād*, vient sans doute d'un ř lu comme un d : en hébreu, ר et ד se ressemblent beaucoup.
 
 ## Voir aussi
 
 Sa ligne : [[Qayin]], [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] son père, [[Meḥouyaʾel|Məḥūyāʾél]] son fils, puis [[Metoushaʾel|Məthūshāʾél]] et [[Lamekh-fils-de-Metoushael|Lèmèkh]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le nom y paraît deux fois, dans le seul verset de *Genèse* 4:18.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עִירָד : « un descendant de Qayin », sans étymologie.
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN04.htm), *Genèse* 4:18. L'explication de la graphie grecque par la ressemblance des deux lettres est la nôtre.
 
 ## Source
 

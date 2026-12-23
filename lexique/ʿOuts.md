@@ -10,23 +10,31 @@
 
 ## Le shém
 
-(*ʿŪts* / עוּץ) — ==le pays d'ʿŪts==, quelque part dans la sphère araméenne, à l'orient ou au midi-orient de [[Kenaʿan|Kənaʿan]].
+(*ʿŪts* / עוּץ) — ==le pays d'ʿŪts==, quelque part à l'orient de [[Kenaʿan|Kənaʿan]]. Le sens du nom n'est pas connu.
+
+Le corpus donne des indices, et ils ne vont pas tous au même endroit. Trois hommes portent ce nom. L'un est fils d'[[ʾĂřām]] (*Genèse* 10:23), l'autre est l'aîné de Nāḥōř, le frère d'ʾAvřāhām (*Genèse* 22:21) : cela mène ==au septentrion, chez les Araméens==. Le troisième est de Séʿīř, en ʾĔdōm (*Genèse* 36:28), et les *Lamentations* parlent de la « *fille d'ʾĔdōm qui habite au pays d'ʿŪts* » (4:21) : cela mène ==au midi==. La question reste ouverte.
 
 ## Ce que le corpus en fait
 
 C'est là qu'habite ==ʾIyyōv==.
 
-Le livre qui porte son **shém** s'ouvre ainsi : *ʾīsh hāyāh və-ʾèřèts-ʿŪts* — ==un **ʾīsh** était dans le pays d'ʿŪts==. Sept mots, et tout le livre tient dedans.
+Le livre qui porte son **shém** s'ouvre ainsi : *ʾīsh hāyāh və-ʾèřèts-ʿŪts* — ==un **ʾīsh** était dans le pays d'ʿŪts== (*Job* 1:1). Quatre mots en hébreu, et le livre est ouvert.
 
-Ce détail géographique n'en est pas un. La question la plus dure du corpus — celle de l'**ʾīsh** **tsaddīq** qui souffre sans raison, et qui demande des comptes — ==n'est pas posée depuis Yisřāʾél==. Elle est posée ==depuis l'intérieur du monde sémitique==, depuis un territoire qui tient sa généalogie de [[Shem-fils-de-Noaḥ|Shém]] par [[ʾĂřām]].
+Ce détail géographique n'en est pas un. La question la plus dure du corpus — celle de l'**ʾīsh** **tsaddīq** qui souffre sans raison, et qui demande des comptes — ==n'est pas posée depuis Yisřāʾél==. Elle est posée ==depuis l'intérieur du monde sémitique==, chez un homme que le livre dit « *plus grand que tous les fils de l'orient* » (*Job* 1:3).
 
-Ce n'est pas un hasard, et le corpus le permet en rangeant ce pays ici, longtemps avant. ==La souffrance du juste est une question de la maison de Shém, pas seulement de Yisřāʾél.==
+La table des peuples avait rangé un ʿŪts chez [[Shem-fils-de-Noaḥ|Shém]], longtemps avant. L'ONT rapproche les deux : ==la souffrance du **tsaddīq** est une question plus large que Yisřāʾél.==
 
 ## Voir aussi
 
 Sa maison : [[ʾĂřām]] son père, [[Shem-fils-de-Noaḥ|Shém]] son grand-père ; ses frères [[Ḥoul|Ḥūl]], [[Geter|Gèthèř]], [[Mash]].
 
 Ce qui s'y passe : le livre d'*ʾIyyōv*, et le Conseil Divin où **ha-sātān** prend la parole.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît huit fois, pour des hommes et pour un pays.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עוּץ. Ils y voient un nom vague pour un pays de l'orient, et rapportent l'avis de Friedrich Delitzsch, qui le plaçait dans le Ḥauran, en le disant douteux.
+- ==La Septante== de *Job* 42:17, lue dans la [traduction anglaise de Brenton](https://biblehub.com/sep/job/42.htm). Elle ajoute une note qui n'est pas dans l'hébreu, et place le pays « aux confins de l'Idumée et de l'Arabie », donc du côté d'ʾĔdōm.
 
 ## Formes
 

@@ -8,77 +8,52 @@
 
 ## Ce que le mot fait
 
-*Mèlèkh* (*mèlèkh* / מֶלֶךְ) nomme celui qui tient un lieu — sa décision y
-fait loi, sa protection l'abrite, son ordre le fait fonctionner. Il faut savoir ce que le mot ==ne== dit pas, parce que le français le dit à sa
-place. « Roi » arrive chargé de mille ans d'Europe : une dynastie, une couronne,
-un sacre, une pyramide de vassaux, un territoire vaste. ==Rien de tout cela
-n'est dans le mot hébreu==, et si vous l'y mettez vous ne comprendrez plus la
-première scène où il paraît.
+*Mèlèkh* (*mèlèkh* / מֶלֶךְ) nomme celui qui tient un lieu : sa décision y fait loi, sa protection l'abrite. C'est l'un des mots les plus fréquents de la Bible hébraïque, avec plus de deux mille cinq cents emplois.
+
+On le traduit « roi », et le mot français arrive chargé de mille ans d'Europe : une dynastie, une couronne, un sacre, un grand territoire. ==Rien de tout cela n'est nécessaire au mot hébreu.== Sa première scène le montre.
 
 ## Neuf rois dans une vallée
 
-Voici cette scène. Quatre rois marchent contre cinq. On les nomme tous : roi
-d'ʿÉlām, roi d'ʾÈllāsāř, roi d'Adma, roi de [[Sedom|Sədom]], roi d'ʿĂmořāh, et les
-autres. Ils rangent leurs hommes en ordre de bataille dans une vallée criblée de
-puits de bitume, et les vaincus y tombent.
+Genèse 14. Quatre rois marchent contre cinq, et le texte les nomme tous : le roi de ʿÉlām, le roi de [[Sedom|Sədom]], le roi de ʿĂmořāh, et les autres. Ils se battent dans une vallée criblée de puits de bitume, et les vaincus y tombent.
 
-Neuf rois. Dans une vallée. ==Comptez ce que cela suppose.== Chacun tient une
-cité et ses champs — quelques milliers d'âmes, un mur, une porte, des greniers.
-Le vainqueur emporte les biens et les gens, et [[ʾAvřām]] reprend le tout avec
-==trois cent dix-huit hommes de sa maison==.
+Neuf rois dans une seule vallée. ==Comptez ce que cela suppose.== Beaucoup ne tiennent qu'une ville et les champs qui l'entourent. Le livre de Josué, plus tard, comptera trente et un *məlākhīm* battus dans le seul pays de [[Kenaʿan|Kənaʿan]] (Josué 12:24).
 
-Trois cent dix-huit hommes défont une coalition de quatre rois. Ce n'est pas que
-[[ʾAvřām]] soit prodigieux : c'est que ==le mot *mèlèkh* ne dit pas ce que
-« roi » vous a fait imaginer==.
+Les vainqueurs emportent les biens et les gens. [[ʾAvřām]] les poursuit avec ==trois cent dix-huit hommes de sa maison== et quelques alliés, et il reprend tout. Un *mèlèkh* de ce temps-là peut perdre une guerre contre un chef de troupeaux.
 
-## Sa charge est le tsèdèq
+## Ce que l'on attend de lui
 
-Dans tout ce monde-là, la fonction du *mèlèkh* est ==de tenir l'ordre juste du
-lieu== : que les récoltes rentrent, que le jugement se rende à la porte, que
-l'étranger ne pille pas. Il n'est pas propriétaire de son pays — il en ==répond==. Le corpus le pose dans un **shém**, sans le commenter. Le roi de [[Shālém]]
-s'appelle [[Malkī-tsèdèq]] : ==mon roi est le **tsèdèq**==. Le nom d'un homme
-énonce la définition de sa charge, et c'est la seule définition que le corpus en
-donne.
+Le *mèlèkh* n'est pas là pour lui-même. Quand le peuple en réclame un, il dit pourquoi : pour nous juger, sortir devant nous et mener nos guerres (1 Samuel 8:20). Et de Dāwid, le texte dit en une phrase qu'il régnait et qu'il faisait « **mishpāt** *et* **tsədāqāh** *pour tout son peuple* » (2 Samuel 8:15).
 
-Et cet homme-là fait une seconde chose qu'aucun roi de Yisřāʾél ne refera : il est
-*mèlèkh* ==et== **kohén** dans la même personne. Il apporte le pain et le vin, il
-dote [[ʾAvřām]] au nom d'**ʾÉl ʿÈlyōn**, et il disparaît. Le corpus ne dit pas
-que c'est extraordinaire ; il le montre et passe.
+Les voisins disaient la même attente. Un texte de Cyrus raconte que le dieu de Babylone chercha dans tous les pays « *un roi droit* ». L'akkadien emploie là *malku*, le même mot.
+
+Un nom porte cette charge. Le roi de [[Shālém]] s'appelle [[Malkī-tsèdèq]] : « mon roi est **tsèdèq** ». Il est *mèlèkh* ==et== **kohén** dans la même personne. Plus tard, quand le roi ʿUzziyyāhū entre au Temple pour brûler l'encens, les prêtres le font sortir : ce n'est pas son office (2 Chroniques 26:18). Un psaume dira pourtant au roi : « *tu es* **kohén**, *à la manière de* Malkī-tsèdèq » (Psaumes 110:4).
 
 ## Un royaume se dit comme une liste de villes
 
-L'autre mot de la racine est *mamlākhāh*, le domaine tenu. Sa première paraît
-avec [[Nimřod]], et le texte l'énonce ==en nommant des villes== : [[Bāvèl]],
-[[ʾÈřèkh]], [[ʾAkkad]], puis [[Ninweh|Nīnəwéh]] et [[Kèlaḥ]]. Retenez la forme de la phrase. ==Il n'y a pas de mot pour « empire » dans ce
-corpus== : il y a une énumération de lieux tenus par le même homme. Le pouvoir
-politique n'est pas une abstraction qu'on nomme — c'est ==une addition de murs
-et de portes==.
+Le domaine du *mèlèkh* est sa **mamlākhāh**. La première de la Bible est celle de [[Nimřod]], et le texte l'énonce ==en nommant des villes== : [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] (Genèse 10:10). Puis viennent [[Ninweh|Nīnəwéh]] et [[Kèlaḥ]]. Le pouvoir n'y est pas une idée : c'est ==une addition de murs et de portes==.
 
 ## Ce qu'on promet à un homme qui ne possède rien
 
-Le dernier emploi est le plus étrange, et il vaut d'être vu.
+**YHWH** dit à [[ʾAvřāhām]] que des *məlākhīm* sortiront de lui, puis redit la même chose de [[Sāřāh]] (Genèse 17:6 et 17:16). Au moment où la phrase est prononcée, cet homme ==ne possède pas la terre où il campe==, et il n'a aucun fils d'elle.
 
-**YHWH** dit à [[ʾAvřāhām]] que des *məlākhīm* sortiront de lui, puis redit la
-même chose de [[Sāřāh]] dans les mêmes mots. Au moment où la phrase est
-prononcée, cet homme ==ne possède pas un pouce de la terre où il campe== et n'a
-aucun fils d'elle.
+La promesse ne décrit donc pas ce qui est. ==Elle institue ce qui sera.==
 
-La promesse ne décrit donc pas ce qui est. ==Elle institue ce qui tiendra== —
-ce qui est très exactement le mode de la parole qui accomplit en s'énonçant.
+## Le jour où le peuple en veut un
 
-## Ce sur quoi cette fiche repose
+Les anciens viennent trouver Shəmūʾél : « *Établis-nous un roi pour nous juger, comme tous les* **gōyim** » (1 Samuel 8:5). Il les prévient de ce que cela coûtera : leurs fils pour ses chars, leurs filles pour ses cuisines, la dîme de leurs grains.
 
-*Bə-řéʾshīth* 10 pour la *mamlākhāh* de [[Nimřod]], *Bə-řéʾshīth* 14 pour les neuf
-rois et pour [[Malkī-tsèdèq]], *Bə-řéʾshīth* 17 pour les *məlākhīm* promis à
-[[ʾAvřāhām]] et à [[Sāřāh]]. Le corpus n'a pas encore de roi de Yisřāʾél, et c'est là que ce mot deviendra
-brûlant — le jour où un peuple demandera un *mèlèkh* pour être comme les
-**gōyim**. Cette fiche sera reprise à ce moment-là, et elle devra l'être.
+Le Deutéronome avait posé la limite d'avance. Le *mèlèkh* sera ==un frère parmi ses frères==, sans trop de chevaux, de femmes ni d'argent, et il lira la *Tōřāh* tous les jours de sa vie (Deutéronome 17:14-20).
 
 ## Voir aussi
 
-**tsèdèq**, sa charge. **kohén**, l'autre fonction, que [[Malkī-tsèdèq]] cumule
-avec celle-ci. *māshal* et *řādāh*, les deux verbes de la gouvernance déléguée.
-**Shém**, qui dit la fonction de celui qui le porte.
+**tsèdèq**, l'ordre juste. **kohén**, l'autre office, que [[Malkī-tsèdèq]] tient avec celui-ci. *māshal* et *řādāh*, les deux verbes qui disent « gouverner ».
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 2 522 emplois, araméen de Daniel et d'Esdras compris.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées מֶלֶךְ et מַלְכִּי־צֶדֶק. Ils traduisent le nom « mon roi est Tsèdèq ».
+- [*The Assyrian Dictionary* de Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume M, 1re partie, page 166, à l'entrée *malku* : « roi, souverain (étranger) ». La phrase de Cyrus y est citée.
+- [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient-records-of-assyria-and-babylonia-vol-1), 1926, volume I, n° 611. Au neuvième siècle, le roi d'Assyrie compte « douze rois » contre lui, et l'un d'eux n'amène que deux cents soldats.
 
 ## Formes
 

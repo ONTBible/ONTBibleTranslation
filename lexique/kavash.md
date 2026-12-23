@@ -9,17 +9,34 @@
 
 ## Ce que le mot dit
 
-Le verbe vient juste après **řādāh**, dans la même phrase : *remplissez la Terre et ==kāvash== (*kāvash* / כָּבַשׁ)-la*. On le traduit « soumettez-la », et le mot a fait beaucoup de dégâts — il a servi d'autorisation, pendant des siècles, à prendre sans compter.
+*Kāvash* (*kāvash* / כָּבַשׁ) dit d'abord ==mettre le pied dessus==. De la même racine vient *kèvèsh*, le marchepied d'or du trône de Shəlomoh (2 Chroniques 9:18). En akkadien, *kabāsu* veut dire marcher sur quelque chose, l'écraser, et de là vaincre un ennemi.
 
-Regarde ce que le verbe désigne quand le corpus l'emploie ailleurs. Il dit ==prendre possession d'un territoire pour s'y établir== : entrer dans un pays, l'occuper, y installer un peuple qui n'avait pas de sol. C'est un mot de ==prise en charge==, pas de saccage — il suppose qu'on va y vivre, donc qu'on va devoir que cela dure.
+==C'est un mot fort, et il ne faut pas l'adoucir.== Il paraît quatorze fois. On *kāvash* un pays qu'on prend, et des peuples qu'on a battus (2 Samuel 8:11).
 
-Un homme qui ==kāvash== une terre en fait sa terre. Il en devient responsable. Ce n'est pas le geste de celui qui pille et repart : c'est celui de celui qui s'installe, défriche, borne, et devra manger de ce sol l'année suivante.
+On *kāvash* aussi des gens dont on fait des esclaves, et les prophètes le reprochent durement (Jérémie 34:16). Le roi de Perse emploie ce verbe pour accuser Hāmān de forcer la reine (Esther 7:8).
 
-Et la phrase où le verbe apparaît fixe le cadre avant de le donner. L'homme vient d'être déclaré **tsèlèm** — la statue du roi dressée dans une province lointaine. Un vice-roi qui ruinerait sa province ne serait pas un mauvais propriétaire : il n'est pas propriétaire du tout. Il serait ==un représentant infidèle==, ce qui est autrement plus grave, et le corpus juge les intendants là-dessus sans indulgence.
+## Dans la phrase de Genèse 1:28
 
-Le second chapitre dit la même charge dans un autre vocabulaire, et c'est ce qui lève l'ambiguïté pour de bon. L'homme y est placé pour *ʿāvad* et *shāmař* le Jardin — servir et garder, la paire exacte qui décrira le travail des lévites dans le Tabernacle. Le domaine à prendre en charge est ==un sanctuaire==, et son occupant en est le desservant.
+> « *Fructifiez, devenez nombreux, remplissez l'**ʾèřèts**, et* kāvash*-la.* »
 
-Deux vocabulaires, celui du palais et celui du temple, pour une seule fonction. Rien dans ni l'un ni l'autre n'autorise à épuiser ce qu'on a reçu à tenir.
+Le même verbe, donc, est donné à l'homme pour l'**ʾèřèts**. On l'a parfois lu comme une permission de prendre sans compter. ==Le verbe seul ne l'interdit pas ; c'est tout ce qui l'entoure qui le fait.==
+
+Le parallèle le plus proche est l'entrée au pays promis. Quand le pays « *est* kāvash *devant* **YHWH** », les tribus peuvent enfin s'y établir (Nombres 32:22 ; Josué 18:1). On prend un pays pour ==y vivre==, y semer, et le laisser à ses enfants.
+
+## Ce qui le borne
+
+L'homme vient d'être fait **tsèlèm** d'**ʾĔlohīm**, son image dressée sur la terre (Genèse 1:27). Il commande au nom d'un autre. Un intendant qui ruine le domaine ==trahit celui qui l'a envoyé==.
+
+Et la phrase suivante parle de nourriture : les plantes et les fruits pour l'homme, l'herbe pour les bêtes (Genèse 1:29-30). Chacun a sa part sur cette terre, et aucune n'est prise à l'autre.
+
+Le second récit dit la charge avec deux autres verbes. L'homme est placé dans le Jardin pour le ==servir== et le ==garder==, *ʿāvad* et *shāmař* (Genèse 2:15). Ce sont les deux verbes du service des lévites autour du sanctuaire (Nombres 3:7-8). ==La main posée sur la terre est celle qui la garde.==
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Sur 14 emplois, cinq ont pour objet un pays, un des peuples vaincus, et cinq des hommes ou des femmes réduits en esclavage.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כָּבַשׁ : « soumettre, mettre en servitude ».
+- [*The Assyrian Dictionary* de Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume K, à partir de la page 5, à l'entrée *kabāsu* : marcher sur, piétiner, écraser, vaincre un ennemi.
+- ==Klein==, *Etymological Dictionary*, à l'entrée כבשׁ, rapproche le mot hébreu de cet akkadien *kabāsu*.
 
 ## Source
 

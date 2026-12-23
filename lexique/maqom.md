@@ -9,61 +9,48 @@
 
 ## Ce que le mot dit
 
-Pose une pierre sur une table. Elle tient.
+Pose une pierre sur une table. Elle tient. Maintenant demande-toi ==ce qui la fait tenir==. Pas « où elle est » : ça, tu le vois.
 
-Maintenant demande-toi ==ce qui la fait tenir==. Pas « où elle est » — ça, tu le
-vois. Mais ce qui fait qu'elle ne s'effondre pas, ne dérive pas, occupe cette
-place-là et pas une autre.
+**Māqōm** (*māqōm* / מָקוֹם) vient de *qūm* (*qūm* / קוּם), ==se lever, se tenir debout==. C'est le verbe de celui qui se relève après être tombé. Le mot veut donc dire, à la lettre, ==l'endroit où l'on se tient debout==.
 
-L'hébreu a un mot pour cette question, et le français ne l'a pas.
+La plupart du temps, c'est un mot de tous les jours : un endroit, une ville, une place à table. Mais la racine s'y entend encore, et certains versets la font sonner.
 
-**Māqōm** (מָקוֹם) vient de *qūm* (*qūm* / קוּם) — ==se lever, se tenir debout,
-prendre position==. C'est la racine du ==relèvement== : celle qu'on emploie pour ce qui est remis
-debout après être tombé.
+## Un piquet dans un mur
 
-Un **māqōm**, ce n'est donc pas un emplacement. C'est ==le lieu où une chose
-tient debout== — et le mot porte la tenue, pas la coordonnée.
+**YHWH** parle d'un intendant qu'il va établir : « *je le planterai comme un piquet dans un **māqōm** solide* » (*Ésaïe* 22:23). Tout le poids de la maison viendra pendre à ce piquet. S'il est bien planté, il tient, et ce qu'on y accroche tient avec lui.
 
-## Ce que le grec en a fait, et pourquoi ça compte
+L'inverse existe aussi. De celui qui descend au **Shəʾōl**, ʾIyyōv dit : « *il ne revient plus à sa maison, et son **māqōm** ne le reconnaît plus* » (*Job* 7:10). La place est toujours là. Il n'y a plus personne pour s'y tenir debout. ==Un **māqōm** connaît celui qu'il porte.==
 
-Le mot grec est *topos*, et il désigne autre chose : ==un espace-contenant==.
-Une boîte, qui existerait tout aussi bien vide, et qui est ==indifférente à ce
-qu'elle contient==.
+## « Il y a un māqōm près de moi »
 
-| | ce que c'est | son rapport au contenu |
-|---|---|---|
-| *topos* | un contenant | ==aucun== — la boîte ne fait rien à ce qu'elle range |
-| **māqōm** | une tenue | ==actif== — sans lui, la chose ne se tiendrait pas |
+[[Moshèh]] demande à voir la **kāvōd** de **YHWH**. La réponse commence par une place : « *voici un **māqōm** près de moi, tu te tiendras sur le rocher* » (*Exode* 33:21).
 
-De cette différence sort tout le reste. Chez les Grecs, si quelque chose est
-==dans== autre chose, le contenant est plus grand — donc supérieur. Un dieu logé
-dans le monde serait ==inférieur au monde==, ce qui oblige à le placer hors de
-tout.
+Avant de voir quoi que ce soit, il lui faut un endroit où tenir debout. Et cet endroit, ==il ne le trouve pas lui-même : on le lui donne==.
 
-L'hébreu ne pose jamais cette question. Il ne demande pas ==qui contient qui==.
-Il demande ==qui tient qui debout==. Et cette relation-là ne se renverse pas :
-ce qui tient n'a besoin de rien pour être tenu.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] fait l'expérience autrement. Il s'endort sur une pierre, au hasard de la route, et se réveille en disant : « *vraiment, **YHWH** est dans ce **māqōm**, et moi, je ne le savais pas* » (*Genèse* 28:16).
 
-## Le composé, et le renversement qu'il porte
+## Le Lieu, un nom venu plus tard
 
-De là un titre : **ha-Māqōm** — ==le Lieu==.
+Bien après la Bible hébraïque, les rabbins ont fait du mot un titre de **YHWH** : *ha-Māqōm*, ==le Lieu==. Ils sont partis du verset du rocher, et l'un d'eux en a tiré cette phrase :
 
-> **YHWH** est le **māqōm** du monde. Le monde n'est pas son **māqōm**.
+> « *Il est le lieu de son monde, et son monde n'est pas son lieu.* »
 
-Ce n'est pas une manière élégante de dire qu'il est partout. C'est dire que
-==les catégories de « près » et de « loin » ne s'appliquent pas à lui==, parce
-qu'elles supposent un espace où il serait situé — et il est ce dans quoi tout
-espace se tient. Un **nāvīʾ** le formule presque comme une définition : « *suis-je un **ʾĔlohīm** de
-près, et non un **ʾĔlohīm** de loin ?* »
+La Bible, elle, ne l'appelle jamais ainsi. Elle dit même le contraire en apparence : « *voici, **YHWH** sort de son* **māqōm** » (*Ésaïe* 26:21). Le titre est donc ==une lecture==, faite par des hommes qui avaient longuement écouté le mot.
 
-## Ce que ça change pour qui cherche
+Mais elle s'appuie sur quelque chose de vrai. Par la bouche de Yiřməyāhū, **YHWH** demande : « *suis-je un **ʾĔlohīm** de près, et non un **ʾĔlohīm** de loin ?* » (*Jérémie* 23:23). Et il répond au verset suivant : les **shāmayim** et l'**ʾèřèts**, ==il les remplit==.
 
-Chercher, pour nous, c'est ==franchir une distance==. Aller là où l'autre se
-trouve, et ne pas l'avoir tant qu'on n'y est pas. Mais s'il n'y a pas de dehors, ==il n'y a pas de trajet==. Ce qui change n'est
-jamais sa position : c'est ==la nôtre==, et surtout ce que nous sommes devenus
-capables de recevoir.
+## Le mot grec
 
-Le mot pour cela est **kəlī**.
+Le grec dit *topos*. On raconte parfois que c'est une boîte vide, indifférente à ce qu'on y range. Ce n'est pas ce qu'écrit Aristote : pour lui aussi, le lieu exerce une certaine force, puisque le feu monte et que la pierre descend.
+
+La différence est dans l'image de départ. Aristote compare le lieu à un vase, ==ce qui entoure==. L'hébreu part d'un homme sur ses pieds : ==ce qui porte==.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 401 fois, comptées une par une. Aucune n'est un titre de **YHWH**.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מָקוֹם : « l'endroit où l'on se tient, le lieu », de *qūm*.
+- [*Bereshit Rabbah*, 68, 9](https://www.sefaria.org/Bereshit_Rabbah.68.9), recueil rabbinique. C'est là que Rav Huna, au nom de Rabbi Ammi, explique le titre « le Lieu » à partir d'*Exode* 33:21.
+- [Aristote, *Physique*, livre IV](http://classics.mit.edu/Aristotle/physics.4.iv.html), sur le lieu : la force qu'il exerce, et la comparaison avec le vase.
 
 ## Source
 

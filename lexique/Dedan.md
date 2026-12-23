@@ -15,7 +15,7 @@
 
 Le corpus le montre à l'œuvre, puis en fuite, et les deux images comptent.
 
-*Ézéchiel* 27:15 et 20 le fait commercer avec Tyr ==en ivoire et en ébène==, puis ==en couvertures de selle== — le détail est de ceux qui rendent une économie vivante. Puis *Jérémie* 49:8, dans un oracle contre ʾĔdōm, dit aux habitants de ==Dədān== de fuir et de ==s'établir dans les profondeurs== — de se retirer au désert quand le **mishpāt** passe. *Ésaïe* 21:13 les montre campant dans les broussailles.
+*Ézéchiel* 27:15 et 20 le fait commercer avec Tsoř ==en ivoire et en ébène==, puis ==en couvertures de selle== — le détail est de ceux qui rendent une économie vivante. Puis *Jérémie* 49:8, dans un oracle contre ʾĔdōm, dit aux habitants de ==Dədān== de fuir et de ==s'établir dans les profondeurs== — de se retirer au désert quand le **mishpāt** passe. *Ésaïe* 21:13 les montre campant dans les broussailles.
 
 Un peuple de caravanes est donc aussi ==un peuple qui sait disparaître==. C'est sa force et sa parade.
 

@@ -101,11 +101,6 @@ C'est un ==dagesh de conjonction== : la consonne se redouble quand le mot
 précédent finit sur une voyelle accentuée, et rien du sens ne change. Quatre
 occurrences sur vingt-cinq.
 
-## Voir aussi
-
-*hinnéh*, son compagnon le plus fréquent. *loʾ*, et la négation *ʾal* qui, elle,
-reçoit *nāʾ*.
-
 ## Ce sur quoi cette fiche repose
 
 Les vingt-cinq occurrences du corpus écrit, relevées au témoin, et toutes dans
@@ -115,6 +110,11 @@ unités : *Bə-řéʾshīth* 12, 13, 15, 16, 18 et 19. Le cohortatif de **YHWH**
 dans *Bə-řéʾshīth* 18, l'intercession aussi. ==Le mot n'a pas de locus assigné== :
 il traversera tout le corpus, et *Shəmōth* en particulier le fera paraître dans
 la bouche de [[Moshèh]] — cette fiche devra alors être reprise.
+
+## Voir aussi
+
+*hinnéh*, son compagnon le plus fréquent. *loʾ*, et la négation *ʾal* qui, elle,
+reçoit *nāʾ*.
 
 ## Formes
 

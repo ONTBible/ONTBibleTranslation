@@ -8,43 +8,49 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém, et le blanc qu'il nomme
+## La montagne blanche
 
-(*Ləvānōn* / לְבָנוֹן) — ==le Liban==. Bâti sur *lāvān* (*lāvān* / לָבָן), ==le blanc==. Le nom ne décrit ni une forme ni une hauteur : il décrit ==une couleur aperçue de loin==. Deux blancs se disputent ce **shém** :
+Ləvānōn (*Ləvānōn* / לְבָנוֹן), c'est ==le Liban==. On y entend *lāvān*, ==blanc==, et c'est sans doute le sens du nom. Blanc de quoi ? Le corpus ne le dit pas.
 
-- ==la neige==, qui tient sur les crêtes quand la plaine brûle. C'est le seul blanc du paysage en plein été, et on le voit d'en bas ;
-- ==la pierre==, un calcaire pâle que le soleil rend éclatant.
+Peut-être de ses falaises claires. Peut-être de sa neige : « *la neige du Ləvānōn quitte-t-elle le rocher ?* », demande Yiřməyāhū (*Jérémie* 18:14). Dans les deux cas, ==on l'a nommée d'en bas==, en la regardant de loin.
 
-Le corpus n'explique nulle part ce **shém**, et rien ne permet de choisir entre les deux : l'ONT ne tranche donc pas. Ce qui est sûr est ce que les deux lectures ont en commun : ==cette montagne est nommée par ce qu'on en aperçoit depuis ailleurs==. Personne ne l'a appelée d'après ce qu'on y trouve en y montant.
+[[Moshèh]] aussi la regarde de loin. À la fin de sa vie, il supplie qu'on le laisse passer pour voir « *cette bonne montagne et le Ləvānōn* » (*Deutéronome* 3:25). Il ne passera pas.
 
-## Le bois qu'il faut faire venir de loin
+## Des arbres qui montent droit
 
-Regarde ce qui pousse dans le pays. L'olivier, le figuier, le sycomore, le tamaris : des arbres courts, tordus, noueux. On en tire du fruit, de l'ombre, du charbon — on n'en tire pas ==une poutre==. Pour un linteau droit de quelques coudées, il faut déjà chercher. Puis, au septentrion, au-dessus de la côte, une montagne couverte d'arbres qui montent ==tout droit== : des dizaines de coudées sans une branche, un bois qui ne pourrit pas, que la vermine ne creuse pas, et qui sent.
+L'olivier et le figuier donnent de l'huile, des fruits, de l'ombre. Pour une longue poutre, il faut un autre arbre. Sur les pentes du Ləvānōn, les cèdres peuvent monter à quarante mètres. Leur bois est solide et il sent bon : l'aimé du *Cantique* dit que les vêtements de sa fiancée ont « *l'odeur du Ləvānōn* » (*Cantique* 4:11).
 
-Ce bois-là, on ne l'achète pas — ==on va le chercher==. On abat sur la pente, on traîne le tronc jusqu'à la mer à force d'hommes et de bêtes, on lie les troncs en radeaux qu'on fait longer la côte, on les débarque, et on les remonte à l'intérieur des terres. Des mois. Et avant tout cela, ==un accord avec des rois qui ne sont pas les siens== : les artisans et le bois viennent du même endroit, la côte de [[Tsīdon]].
+Tout l'Orient en voulait. Des bateaux en portaient en Égypte. Des rois d'Assyrie racontent qu'ils sont montés eux-mêmes en couper pour leurs temples.
 
-Alors une poutre de cèdre dans une maison n'est pas un matériau, c'est ==un récit==. Celui qui en couvre son toit dit deux choses d'un seul geste : ==je touche jusque-là==, et ==je bâtis pour après moi==.
+Shəlomoh, lui, envoie un message au roi de Tsōř : « *personne chez nous ne sait couper les arbres comme les gens de [[Tsīdon]]* » (*1 Rois* 5:20 (5:6)). La réponse décrit la route. On descend les troncs jusqu'à la mer, on en fait des radeaux, on les défait à l'arrivée, et tu me paieras en vivres (*1 Rois* 5:23 (5:9)). Puis les murs de la maison de **YHWH** se couvrent de cèdre, du sol au plafond (*1 Rois* 6:15).
 
-## Ce que le corpus fait de sa hauteur
+==Une poutre de cèdre, dans une maison, raconte donc tout un voyage.== Au retour de l'exil, on refera le même chemin pour rebâtir (*Esdras* 3:7).
 
-Le **shém** entre dans le corpus ==comme une image, non comme un lieu==.
+## Le plus haut, abattu
 
-Dans tout le Levant, l'arbre haut est la figure reçue d'un règne qui dure, et le cèdre du Ləvānōn en est le plus haut exemplaire disponible. *Yəḥèzqéʾl* 31 prendra l'image à son compte : il déploiera [[ʾAssur|ʾAshshūř]] en cèdre du Ləvānōn, plus haut que tous les arbres du jardin, ses branches abritant les bêtes et les oiseaux — ==puis il le montrera abattu==.
+Quand on voulait dire « grand », on disait cèdre du Ləvānōn. Yəḥèzqéʾl prend l'image et la pousse jusqu'au bout. [[ʾAssur|ʾAshshūř]] était un cèdre du Ləvānōn, plus haut que tous les arbres. Les oiseaux nichaient dans ses branches, les bêtes mettaient bas dessous, et des peuples entiers vivaient à son ombre (*Ézéchiel* 31:3-6).
 
-Le retournement est le point. Le corpus ne conteste pas que le cèdre soit haut ; il conteste que la hauteur ==dise== la durée. Rien ne tient ici par sa propre masse : la voûte tient parce qu'elle a été posée, les luminaires parce qu'ils ont été installés. Ce qui monte sans avoir été posté n'a rien qui le retienne — et ==ce qui a mis des siècles à monter tombe en une saison==.
+« *Son **lév** s'est élevé avec sa hauteur* » (*Ézéchiel* 31:10). Alors on le coupe. Ses branches tombent dans les vallées, et ==ceux qui vivaient à son ombre s'en vont== (31:12).
 
-C'est ce que le songeur du *Sefar Gibbaraya* comprend en s'éveillant, le souffle resserré : la hauteur des pousses n'était pas promesse de durée. Il découvre ce que le cèdre laissait croire, et ce que le corpus en fait.
+Le Psaume ne garde pas la même leçon. Le **tsaddīq**, dit-il, « *grandira comme un cèdre du Ləvānōn* » (*Psaumes* 92:13 (92:12)), et il ajoute où il est planté : dans la maison de **YHWH**. ==La hauteur n'est pas la faute. Tout dépend du sol où l'on tient.==
 
-## Ce que la fiche porte, et ce qui reste à venir
+## Dans le Livre des Géants
 
-Elle repose sur ==une seule glose== — celle du songe de l'arbre, au *Sefar Gibbaraya*, où le Ləvānōn ne paraît que pour éclairer une image reçue. ==Le lieu lui-même n'est raconté nulle part== dans ce qui est écrit à ce jour. Deux ensembles le reprendront, et la fiche devra l'être avec eux : *Yəḥèzqéʾl* 31, qui déploie le cèdre en entier et l'abat ; et *Məlākhīm*, où le bois cesse d'être une image pour devenir ==une charpente==, celle de la maison bâtie pour **YHWH**. Ce qu'elle porte aujourd'hui n'est que ce qui a déjà servi à comprendre autre chose.
+Au *Sefar Gibbaraya*, un des **gibbarayaʾ** rêve d'arbres qui montent, et se réveille le souffle court. Celui qui a lu Yəḥèzqéʾl comprend sa peur : ==il sait comment finissent les arbres trop hauts==.
 
 ## Voir aussi
 
-[[ʾAssur|ʾAshshūř]], que *Yəḥèzqéʾl* déploiera en cèdre du Ləvānōn avant de le montrer à terre.
+[[ʾAssur|ʾAshshūř]], le cèdre que l'on abat.
 
 [[Tsīdon]], la côte par qui le bois et les artisans passent.
 
 [[Hahyah]] et [[Ahyah]], à qui le songe de l'arbre est donné.
 
-**kāvōd** — pour ce qui pèse réellement, qui n'est jamais ce qui monte le plus haut.
+**kāvōd**, pour ce qui pèse vraiment, et qui n'est pas toujours le plus haut.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 71 fois, en 64 versets.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לְבָנוֹן : le nom vient « probablement » de la blancheur des falaises.
+- [« Lebanon cedar », *Livius*](https://www.livius.org/articles/misc/cedar/), sur l'arbre, sa taille, son parfum, et les temples et palais couverts de son bois ; et [« Cedrus libani », *Trees of Stanford*](https://trees.stanford.edu/ENCYC/CEDli.htm), sur les cargaisons parties de Byblos vers l'Égypte.
+- [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, I](https://archive.org/details/ancient-records-of-assyria-and-babylonia-volume-1), 1926, paragraphes 302 et 538 : Téglath-Phalasar I et Assurnasirpal II coupent des cèdres au Liban pour leurs temples.

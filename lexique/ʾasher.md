@@ -92,12 +92,6 @@ le sens qui doit retrouver l'antécédent==, jamais l'accord. Là où l'hébreu 
 restitue toutes deux plutôt que de les fermer par un accord français que
 l'hébreu n'a pas fait.
 
-## Voir aussi
-
-*kol*, son partenaire le plus fréquent. *hūʾ* et *ʾattāh*, les autres mots
-invariables qui soutiennent la syntaxe. *kī*, qui ouvre lui aussi des
-propositions et qu'on confond parfois avec lui.
-
 ## Ce sur quoi cette fiche repose
 
 Les cent trois occurrences du corpus écrit, relevées au témoin : cent deux
@@ -105,6 +99,12 @@ Les cent trois occurrences du corpus écrit, relevées au témoin : cent deux
 huit *ka-ʾăshèř* relèvent d'une entrée voisine et ne sont pas comptés ici. Les exemples de pronom de rappel sont pris à *Bə-řéʾshīth* 1,
 *Bə-řéʾshīth* 2 et *Bə-řéʾshīth* 13 ; la proposition de contenu à *Bə-řéʾshīth* 6 ; la
 conjonction à *Bə-řéʾshīth* 12.
+
+## Voir aussi
+
+*kol*, son partenaire le plus fréquent. *hūʾ* et *ʾattāh*, les autres mots
+invariables qui soutiennent la syntaxe. *kī*, qui ouvre lui aussi des
+propositions et qu'on confond parfois avec lui.
 
 ## Formes
 

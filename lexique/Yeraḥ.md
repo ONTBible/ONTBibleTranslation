@@ -23,4 +23,4 @@ Sa maison : [[Yoqtān]] son père, [[ʿÉvèř]] son grand-père ; ses douze fr�
 
 ## Source
 
-3391 · יֶרַח
+3392 · יֶרַח

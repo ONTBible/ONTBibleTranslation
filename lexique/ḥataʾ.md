@@ -7,19 +7,41 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Ce que le mot dit
+## Le frondeur
 
-Un homme lance une pierre à la fronde et manque la cible. Le verbe qu'on emploie pour dire qu'il a manqué est ==**ḥātāʾ**== (*ḥātāʾ* / חָטָא). Le corpus l'utilise en ce sens matériel — des frondeurs qui ne ratent pas d'un cheveu — et c'est de là qu'il faut partir.
+Sept cents hommes de Binyāmīn, tous gauchers. Chacun d'eux, dit le récit, « *lance la pierre sur un cheveu, et ne manque pas* » (Juges 20:16). Le verbe employé pour « manquer » est ==**ḥātāʾ**== (*ḥātāʾ* / חָטָא).
 
-Car c'est le même mot qui dit ce que nous appelons pécher. Non pas parce que la faute serait une maladresse, mais parce que l'hébreu la pense comme ==un écart par rapport à une destination==. Une flèche qui n'atteint pas la marque, un acte qui rate ce à quoi il était destiné.
+C'est de là qu'il faut partir. Ailleurs, « *celui qui presse le pas* » ==**ḥātāʾ**== : il manque le chemin (Proverbes 19:2). Et l'homme en paix qui fait le tour de son troupeau ne ==**ḥātāʾ**== pas : il ne lui manque rien (Job 5:24).
 
-Ce qui change ce qu'on croit lire. Notre « péché » est une transgression : une règle a été posée, quelqu'un l'a enfreinte, il y a offense et il faudra réparer. Le cadre est juridique, et il vient en grande partie du latin. ==**Ḥātāʾ**== ne suppose pas d'abord un interdit — il suppose ==une trajectoire== : une chose était orientée vers son office, elle en a dévié.
+## Le même mot pour la faute
 
-C'est pourquoi le mot appartient à la même famille que **tōv** et **řaʿ**. Le **tōv** constate qu'une chose est ajustée à sa destination ; le **řaʿ** constate qu'elle s'en écarte ; ==**ḥātāʾ**== nomme ==l'acte== par lequel l'écart se produit. Trois mots pour un seul système, et aucun n'est moral.
+Car c'est ce mot-là que nos Bibles traduisent par « pécher ». L'ONT le garde en hébreu pour qu'on entende encore la pierre qui passe à côté : ==un acte qui n'atteint pas ce à quoi il était destiné==.
 
-La forme nominale, **ḥattāʾth**, désigne cet acte lui-même — et le corpus lui donne un visage inquiétant dès sa première apparition. **YHWH** avertit ==Qayin== que la **ḥattāʾth** est ==tapie à la porte==, qu'elle le désire, et qu'il doit la gouverner. Le mot est celui d'un fauve couché à l'entrée. Ce n'est pas une abstraction morale qu'on transgresse : c'est ==quelque chose qui attend et qu'il faut tenir==.
+Ne va pas en faire une maladresse sans gravité. Yōséf, pressé par la femme de son maître, répond : « *comment ferais-je ce grand* **řaʿ**, *et manquerais-je envers* **ʾĔlohīm** *?* » (Genèse 39:9). On ==**ḥātāʾ**== le plus souvent envers quelqu'un : un homme, un roi, **YHWH**. C'est ==à lui== qu'on a manqué.
 
-Et le remède qu'annonce le corpus n'est pas un paiement mais un demi-tour : la **təshūvāh**, revenir sur la trajectoire quittée. Ce qui a dévié se redresse.
+Il y a donc bien des commandements qu'on enfreint, et le mot sert aussi pour cela (Lévitique 4:2). Mais il regarde moins la règle brisée que ==le but manqué==.
+
+## Trois mots qui se tiennent
+
+L'ONT lit ce verbe avec deux autres mots. Le **tōv** dit qu'une chose est ajustée à sa destination. Le **řaʿ** dit qu'elle s'en écarte. ==**Ḥātāʾ**== nomme ==l'acte== par lequel l'écart se produit.
+
+## La bête à la porte
+
+Le nom, **ḥattāʾth**, paraît avant le verbe, et avec un visage inquiétant. **YHWH** avertit [[Qayin]] : la **ḥattāʾth** est « *couchée à la porte* », elle se tend vers lui, et c'est à lui de la gouverner (Genèse 4:7). Le verbe, *řāvats*, est celui de la bête qui se couche.
+
+Ce n'est pas une tache sur une page. C'est ==quelque chose qui attend, et qu'il faut tenir==.
+
+## Le verbe qui défait
+
+L'hébreu fait ici une chose que le français ne sait pas faire. Mets ce verbe à une autre forme, et il dit l'inverse : *ḥittéʾ*, ==ôter la **ḥattāʾth**==, rendre net. On le dit d'une maison qu'on purifie (Lévitique 14:49). On le dit dans un chant : « *ôte-la de moi avec l'hysope, et je serai net* » (Psaumes 51:9).
+
+Le même mot dit donc l'écart et ce qui le répare. Et celui qui s'est écarté peut revenir : c'est la **təshūvāh**.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le verbe y paraît 238 fois. L'emploi matériel est rare : on le lit surtout en *Juges* 20:16, *Proverbes* 19:2 et *Job* 5:24.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חָטָא. Ils posent d'abord « manquer un but ou un chemin », puis la faute. L'arabe et l'éthiopien connaissent les deux sens.
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Ḫ, pages 156 à 158, à l'entrée *ḫaṭû* : « se tromper, manquer », puis être en faute. Une lettre de Babylonie l'emploie pour des bœufs qui ont ==manqué== le temps du labour.
 
 ## Source
 

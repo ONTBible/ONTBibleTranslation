@@ -8,22 +8,24 @@
 
 ## Le shém
 
-Le nom s'écrit (*Lèmèkh* / לֶמֶךְ), et son étymologie se dérobe — c'est déjà un fait. Les racines proposées — quelque chose comme *le vigoureux* — restent des conjectures, et le texte ne l'explique pas. Dans un chapitre où presque tous les **shém** s'ouvrent — l'acquisition, la buée, l'inauguration, la parure, l'ombre —, ==celui-là reste fermé==. La règle de l'ONT est de ne pas combler : on dira donc qu'on ne sait pas, et on lira l'homme par ses actes, puisque c'est tout ce qu'on a.
+Le nom s'écrit (*Lèmèkh* / לֶמֶךְ), et son étymologie se dérobe — c'est déjà un fait. Les racines proposées — quelque chose comme *le vigoureux* — restent des conjectures, les dictionnaires le disent, et le texte ne l'explique pas. Dans un chapitre où presque tous les **shém** s'ouvrent — l'acquisition, la buée, l'inauguration, la parure, l'ombre —, ==celui-là reste fermé==. On ne sait pas ce qu'il veut dire. On lira donc l'homme par ses actes.
 
 ## Le premier à rompre la mesure
 
-Il est le premier à prendre ==deux **ʾishshāh**== — [[ʿĀdāh]] et [[Tsillāh]] — là où tout le récit tenait le lien à deux, *ʾīsh* et *ʾishshāh*, os de mes os. Le texte le rapporte sans un mot de jugement. C'est sa manière quand il tient quelque chose de lourd : il pose, et il attend que la suite parle.
+Il est le premier dont le texte dise qu'il prend ==deux **ʾishshāh**== (*Genèse* 4:19) — [[ʿĀdāh]] et [[Tsillāh]] — là où tout le récit tenait le lien à deux, *ʾīsh* et *ʾishshāh*, os de mes os. Le texte le rapporte sans un mot de jugement. C'est sa manière quand il tient quelque chose de lourd : il pose, et il attend que la suite parle.
 
-## Le premier poème du corpus est un chant de sang
+## Un chant de sang
 
-Et la suite parle. Il s'adresse à ses deux **ʾishshāh** — le premier morceau versifié du corpus s'ouvre sur ce nom-là — et voici ce qu'il chante :
+Et la suite parle. Le premier chant du corpus, l'**ʾĀdām** l'avait dit devant son **ʾishshāh** : os de mes os (*Genèse* 2:23). Celui-ci aussi s'adresse à des **ʾishshāh**, et voici ce qu'il chante (*Genèse* 4:23-24) :
 
 > « *J'ai tué un **ʾīsh** pour ma blessure, un enfant pour ma meurtrissure.
 > Si [[Qayin]] est vengé sept fois, ==Lèmèkh== le sera soixante-dix-sept fois.* »
 
-Il faut mesurer ce qu'il fait là. **YHWH** avait posé un signe sur son ancêtre — une ==protection==, pour que celui qui le trouverait ne le frappe pas, et la vengeance septuple en était la garantie. C'était un acte de **YHWH**, reçu par un banni qui n'avait rien demandé.
+Il faut mesurer ce qu'il fait là. **YHWH** avait posé un signe sur son ancêtre — une ==protection==, pour que celui qui le trouverait ne le frappe pas, et la vengeance septuple en était la garantie (*Genèse* 4:15). C'était un acte de **YHWH**, reçu par un banni qui n'avait rien demandé.
 
-==Lèmèkh== s'attribue le même signe, sans qu'il lui ait été donné, et le multiplie par onze. La protection devient une menace. Ce qui protégeait de la violence devient ==le titre qui l'autorise==. Et il ne tue pas pour survivre : il tue pour une blessure, pour une meurtrissure. La disproportion est le sujet du poème.
+==Lèmèkh== s'attribue la même garantie, sans que personne la lui ait donnée, et il la multiplie par onze. Il ne parle pas du signe. Il ne nomme pas **YHWH** non plus. La protection devient une menace. Ce qui protégeait de la violence devient ==le titre qui l'autorise==. Et il ne tue pas pour survivre : il tue pour une blessure, pour une meurtrissure. La disproportion est le sujet du poème.
+
+La *Tōřāh* reprendra plus tard ces deux mots, dans le même ordre : « *blessure pour blessure, meurtrissure pour meurtrissure* » (*Exode* 21:25). On y entend souvent une loi dure. Mise à côté de ce chant, ==elle est une borne== : pas une mort pour une meurtrissure, pas soixante-dix-sept pour un.
 
 ## Ce sur quoi la lignée s'achève
 
@@ -35,8 +37,14 @@ Le corpus ne dit pas que l'un cause l'autre. Il les pose côte à côte, et se t
 
 ## Voir aussi
 
-Le même **shém**, porté par un autre : le [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] de la ligne de [[Shet|Shéth]], père de [[Noaḥ]] — celui qui nomme son fils en disant qu'il les **nāḥam**era. Le corpus relève lui-même la coïncidence, et en tire que « *l'humanité reste une, même divisée* ».
+Le même **shém**, porté par un autre : le [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] de la ligne de [[Shet|Shéth]], père de [[Noaḥ]] — celui qui nomme son fils en disant qu'il les **nāḥam**era. Le texte hébreu ne dit rien de la rencontre des deux noms. L'ONT y lit que l'humanité reste une, même divisée.
 
 Sa maison : [[Metoushaʾel|Məthūshāʾél]] son père, [[ʿĀdāh]] et [[Tsillāh]] ses **ʾishshāh**, et leurs quatre enfants.
 
 Ce que son chant touche : le signe posé sur [[Qayin]], et le *ḥāmās* qui remplira la Terre avant le **mabbūl**.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît onze fois, pour les deux hommes réunis.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לֶמֶךְ. Ils disent que le sens du nom n'est que conjecture.
+- [*International Standard Bible Encyclopedia*, article « Lamech »](https://www.internationalstandardbible.com/L/lamech.html), 1915. Il propose « un jeune homme fort », avec un point d'interrogation, et note que c'est le premier homme à deux femmes dont on ait le récit.

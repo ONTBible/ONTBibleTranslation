@@ -100,11 +100,6 @@ appelle un complément. *ʾaḥăřāw* (ses arrières, donc derrière lui),
 *ʾaḥăřèkhā*, *ʾaḥăřékhèm*. Le corpus emploie même *mé-ʾaḥăřāw* — ==« de
 derrière lui »== — avec la préposition du départ (voir la fiche de *min*).
 
-## Voir aussi
-
-*min*, la préposition du point de départ, qui se combine avec celle-ci.
-**bəřīth**, dont la formule porte ce mot. **mabbūl**, ce qu'on a derrière soi.
-
 ## Ce sur quoi cette fiche repose
 
 Les quarante-deux occurrences du corpus écrit, relevées au témoin :
@@ -113,6 +108,11 @@ vingt-trois *ʾaḥăřé*, sept *ʾaḥař*, six *ʾaḥăřèkhā*, quatre *ʾ
 *Bə-řéʾshīth* 11, la datation par le **mabbūl** dans *Bə-řéʾshīth* 8, *Bə-řéʾshīth* 10
 et *Bə-řéʾshīth* 11, la formule de la **Bəřīth** dans *Bə-řéʾshīth* 8 et
 *Bə-řéʾshīth* 17, la défense faite à [[Lōt]] dans *Bə-řéʾshīth* 19.
+
+## Voir aussi
+
+*min*, la préposition du point de départ, qui se combine avec celle-ci.
+**bəřīth**, dont la formule porte ce mot. **mabbūl**, ce qu'on a derrière soi.
 
 ## Formes
 

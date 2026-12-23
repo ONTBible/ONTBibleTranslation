@@ -8,14 +8,25 @@
 
 ## Le shém
 
-(*Ahyah* / ההיה) — ==l'autre vocalisation possible== du **shém** de [[Hahyah]]. Les fragments araméens ne portent pas les voyelles, et ==les manuscrits laissent le choix ouvert==. La règle de l'ONT est de ne pas trancher ce que le texte ne tranche pas : les deux formes coexistent dans le corpus.
+(*Ahyah* / ההיה) — ==l'autre forme== du **shém** de [[Hahyah]].
+
+Les fragments araméens de Qumrân écrivent le nom avec un *h* au début. Ils ne portent pas les voyelles, et *Hahyah* est la lecture la plus proche des lettres. ==*Ahyah*, sans le premier *h*, vient d'ailleurs== : c'est la forme que gardaient les manichéens d'Asie centrale, qui lisaient encore le livre des siècles plus tard.
+
+Le Talmud a presque la même. Il nomme Sīḥōn et ʿŌg, deux rois que Mosheh a vaincus, « *fils d'ʾĂḥiyyāh, fils de Shamḥazaʾy* ». On y reconnaît Shemiḥazah, le père de nos deux frères. ==Le nom avait donc survécu dans deux mondes qui ne se lisaient pas.== L'ONT garde les deux formes.
 
 ## Ce que le corpus en fait
 
-Ce qu'on en dit vaut pour [[Hahyah]] — c'est le même *gibbāř*, frère d'[[ʾOhyah]]. Cette fiche existe pour que le lecteur qui rencontre l'une des deux graphies ==trouve l'autre== et comprenne pourquoi il y en a deux. ==L'incertitude est l'information==, et elle mérite d'être atteignable.
+Ce qu'on en dit vaut pour [[Hahyah]] — c'est le même *gibbāř*, frère d'[[ʾOhyah]]. Cette fiche existe pour que le lecteur qui rencontre l'une des deux formes ==trouve l'autre== et comprenne pourquoi il y en a deux.
 
 ## Voir aussi
 
 L'autre forme : [[Hahyah]].
 
 Son frère : [[ʾOhyah]].
+
+## D'où nous le savons
+
+- [James R. Davila, introduction au *Livre des Géants*, dans *Old Testament Pseudepigrapha: More Noncanonical Scriptures*, volume 2](https://web.archive.org/web/20250713024034/https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/2025-04/Davila-BauckhamExcerptGiants_0.pdf), 2025. Il écrit le nom des deux façons, et rapproche le passage du Talmud.
+- [Werner Sundermann, « Giants, The Book of », *Encyclopædia Iranica*](https://web.archive.org/web/20250118065741/https://www.iranicaonline.org/articles/giants-the-book-of), volume X, 2001, p. 592-594. Il rapporte que la version sogdienne donne la forme sans *h*.
+- [W. B. Henning, « The Book of the Giants », *BSOAS*, 11](https://neonvagabond.xyz/mirrors/sacred-texts/chr/giants/giants.htm), 1943. Il publie les fragments manichéens où les deux frères s'appellent « Ohya et Ahya ».
+- [Talmud de Babylone, *Niddah* 61a](https://www.sefaria.org/Niddah.61a), pour Sīḥōn et ʿŌg.

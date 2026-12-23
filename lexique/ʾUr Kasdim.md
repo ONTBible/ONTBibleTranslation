@@ -11,50 +11,52 @@
 
 ## Le shém
 
-Deux mots, et il faut les prendre séparément.
+*ʾŪř* (*ʾŪř* / אוּר) est une ville, et les [[Kasdīm]] (*Kasdīm* / כַּשְׂדִּים) sont un peuple. Ensemble : ==l'ʾŪř des Kasdīm==. Le français dit « les Chaldéens », d'après le grec.
 
-(*ʾŪř* / אוּר) est une grande cité du bas Euphrate, sumérienne, vieille de plus de mille ans quand [[Tèřaḥ]] y vit. Des quais, des entrepôts, des tablettes par milliers, et au centre une ziggurat à degrés dédiée au dieu-lune — *Sin* chez les Akkadiens, *Nanna* chez les Sumériens. Ce n'est pas un village d'où l'on part faute de mieux : c'est ==l'un des lieux les plus civilisés du monde d'alors==.
+La plupart des savants la placent à *Tell el-Muqayyar*, dans le sud de l'Irak. On y a lu le nom de la ville, *Uri*, sur plusieurs bâtiments. Il y avait là des maisons serrées, des marchands, un port sur un canal, des tablettes en grand nombre. Au-dessus des toits montait ==une tour à étages, la maison du dieu-lune==.
 
-Et l'hébreu entend autre chose dans ces trois lettres, sans que ce soit l'étymologie de la ville : אוּר, c'est ==la flamme, le feu, la lumière==. Le mot de la fournaise. L'oreille hébraïque ne pouvait pas ne pas l'entendre, et une longue tradition de lecture s'est engouffrée là. Le texte, lui, ne dit rien de tel — il nomme une ville. ==L'ONT restitue et ne tranche pas== : l'homonymie est dans la langue, elle n'est pas dans le récit.
+D'autres la cherchent bien plus au nord, près de [[Ḥaran|Ḥāřān]], parce que [[ʾAvřāhām]] appelle ce nord « *le pays de ma naissance* » (*Genèse* 24:7). Le texte ne donne pas la route. ==La question n'est pas close.==
 
-(*Kasdīm* / כַּשְׂדִּים) désigne le peuple. Le français dit « les Chaldéens » ; c'est la forme grecque passée par le latin, et l'ONT l'écarte comme elle écarte Sodome pour [[Sedom|Sədom]]. [[Kasdīm]] est le nom hébreu, et c'est celui qui vaut ici.
+## Le mot qu'on entend dedans
 
-Ensemble : ==Ur de chez les Kasdīm==. Le second mot distingue cette Ur-là d'une autre — la manière ordinaire de préciser un lieu quand plusieurs portent le même **shém**.
+En hébreu, *ʾūř* veut aussi dire ==le feu==, celui d'un foyer (*Ésaïe* 31:9). Rien ne dit que la ville tire son nom de là. Mais les rabbins l'ont entendu, et ils en ont fait une histoire : le jeune [[ʾAvřāhām]] brise les idoles de son père, on le jette dans une fournaise, et il en sort vivant.
 
-## Un anachronisme, et il faut le dire
+C'est une belle histoire. ==La Torah ne la raconte pas== ; elle ne parle que d'une ville.
 
-Les [[Kasdīm]] comme puissance historique sont ==tardifs==. Ils dominent la Babylonie au premier millénaire, mille ans après l'époque où le récit place [[Tèřaḥ]] et sa maison. Le texte emploie donc une désignation qui n'existait pas encore, pour situer un lieu à l'usage de qui l'écoute. C'est exactement ce qu'il fait ailleurs avec les [[ʿĂmāléqīm]], nommés d'après un ancêtre qui n'est pas né. ==Le narrateur nomme les lieux dans la langue de son auditeur, pas dans celle de ses personnages== — et le signaler n'affaiblit pas le texte, cela montre comment il travaille.
+## Un nom plus jeune que l'histoire
 
-## Le premier départ
+Les [[Kasdīm]] paraissent dans les textes assyriens au neuvième siècle avant notre ère. Leur grand moment vient plus tard encore, avec Nebuchadnetstsar. C'est bien après le temps où le récit place [[Tèřaḥ]].
 
-Ce lieu ne sert qu'à une chose dans le corpus, et elle est immense : ==c'est le point d'où l'on sort==.
+Celui qui raconte nomme donc la ville ==comme ses auditeurs la nommaient==, pour qu'on sache de quelle ʾŪř il parle. La *Genèse* le fait ailleurs : elle parle du pays des [[ʿĂmāléqīm]] (*Genèse* 14:7) alors que ʿĂmāléq n'est pas encore né.
 
-[[Hāřān]] y meurt, du vivant de son père, dans le pays de sa naissance — la première mort d'un fils devant son père que le corpus rapporte. Puis [[Tèřaḥ]] prend son fils [[ʾAvřām]], sa belle-fille [[Sarai|Sāřay]] et son petit-fils [[Lōt]], et ils sortent d'Ur pour aller au pays de [[Kenaʿan|Kənaʿan]].
+## Une maison en deuil
 
-Et ils n'y arrivent pas. Ils s'arrêtent à [[Ḥāřān]] — la ville dont le **shém** ne tient qu'à une lettre de celui du fils mort, un het là où [[Hāřān]] portait un he — et ils s'y établissent. ==Le premier voyage s'arrête à mi-chemin, et c'est là que Tèřaḥ meurt.== Le *lèkh-ləkhā* de *Bə-řéʾshīth* 12 reprendra une marche déjà commencée et interrompue.
+[[Haran|Hāřān]] y meurt « *sous les yeux de [[Tèřaḥ]], son père, dans le pays de sa naissance* » (*Genèse* 11:28). Il laisse un garçon, [[Lōt]].
 
-## Ce que YHWH en fait, et qui change tout
+Alors [[Tèřaḥ]] rassemble ce qui reste : son fils [[ʾAvřām]], sa belle-fille [[Sarai|Sāřay]], qui n'a pas d'enfant, et le petit-fils orphelin. Ils sortent pour aller au pays de [[Kenaʿan|Kənaʿan]]. ==Et ils n'y arrivent pas.== Ils s'arrêtent à [[Ḥaran|Ḥāřān]], une ville dont le nom ressemble à celui du fils mort, à une lettre près. C'est là que [[Tèřaḥ]] finit ses jours.
 
-Trois chapitres plus loin, la ville revient dans une phrase qui n'est pas une indication géographique.
+## La première sortie
 
-> « *Je suis **YHWH** qui t'ai fait sortir d'ʾŪř Kasdīm.* »
+Des années après, [[ʾAvřām]] demande une assurance. **YHWH** lui répond : « *je suis **YHWH**, qui t'ai fait sortir d'ʾŪř Kasdīm pour te donner cette terre* » (*Genèse* 15:7).
 
-Regardez la forme. C'est ==la formule d'auto-présentation de l'alliance==, celle qui identifie **YHWH** par un acte accompli plutôt que par un attribut. Et l'acte retenu est une ==sortie==. Le lecteur qui connaît la suite du corpus reconnaît la phrase avant de savoir pourquoi : « *Je suis **YHWH** ton **ʾĔlohīm**, qui t'ai fait sortir du pays de [[Mitsřayim]]* ». Même verbe, même structure, même fonction — le Nom se dit par la délivrance qu'il a opérée.
+Tu connais cette phrase. Elle reviendra au Sīnay, presque mot pour mot : « *je suis **YHWH** ton **ʾĔlohīm**, qui t'ai fait sortir du pays de [[Mitsřayim]]* » (*Exode* 20:2). Même verbe, même manière de se présenter. ==Avant la sortie de [[Mitsřayim]], il y a eu celle-ci.==
 
-Or celle-ci vient ==avant==. Avant la descente, avant l'esclavage, avant la mer. ==La première sortie du corpus n'est pas celle de Mitsřayim : c'est celle d'Ur.== Et elle ne sort de rien de terrible — on quitte une grande ville pour des tentes. Ce qu'on quitte n'est pas une oppression, c'est ==un monde qui fonctionnait sans **YHWH**==, la maison du dieu-lune et le pays de la naissance.
-
-C'est ce qui donne son poids au reproche implicite : au moment où [[ʾAvřām]] demande une garantie sur la terre, **YHWH** lui rappelle qu'il l'a déjà fait sortir une fois.
-
-## Ce que la fiche porte, et ce qu'elle attend
-
-Elle repose sur *Bə-řéʾshīth* 11 et 15, les deux seules unités où le lieu paraît. Elle sera reprise si le corpus y revient — *Néhémie* 9:7 reprend la formule, et le livre n'est pas écrit.
+Et de quoi sortait-on ? Ni du fouet, ni des briques. Yəhōshuaʿ le dira au peuple : au-delà du Fleuve, vos pères, et [[Tèřaḥ]] lui-même, « *servaient d'autres* **ʾĕlohīm** » (*Josué* 24:2).
 
 ## Voir aussi
 
-La maison qui en sort : [[Tèřaḥ]] le père, [[Hāřān]] le fils qui y meurt, [[ʾAvřām]], [[Sarai|Sāřay]], [[Lōt]], [[Nāḥōř]] et [[Milkāh]].
+La maison qui en sort : [[Tèřaḥ]] le père, [[Haran|Hāřān]] le fils qui y meurt, [[ʾAvřām]], [[Sarai|Sāřay]], [[Lōt]], [[Nāḥōř]] et [[Milkāh]].
 
-L'étape où le voyage s'arrête : [[Ḥāřān]] la ville, à une lettre du **shém** de [[Hāřān]] le fils mort — le corpus laisse les deux se répondre sans expliquer.
+L'étape où le voyage s'arrête : [[Ḥaran|Ḥāřān]] la ville.
 
-Le fleuve et le pays : [[Prat|Pəřāth]], le grand fleuve de la promesse, et [[Shinʿāř]], l'autre grande plaine du même monde, celle de [[Bāvèl]].
+Le fleuve et le pays : [[Prat|Pəřāth]], et [[Shinʿāř]], la plaine de [[Bāvèl]].
 
 Où l'on allait : [[Kenaʿan|Kənaʿan]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quatre fois : *Genèse* 11:28, 11:31 et 15:7, *Néhémie* 9:7.
+- [« Ur of the Chaldees », *Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Ur-Chaldees). Elle décrit les fouilles (la tour, les maisons, le port), et expose les deux emplacements proposés, au sud et au nord.
+- [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, I](https://archive.org/details/ancient-records-of-assyria-and-babylonia-volume-1), 1926, p. 161 : le roi Assurnasirpal II, au neuvième siècle, nomme le pays de *Kaldu*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אוּר : le feu, et la ville, siège du culte de la lune.
+- [*Bereshit Rabbah*, 38, 13](https://www.sefaria.org/Bereshit_Rabbah.38.13), pour l'histoire de la fournaise.

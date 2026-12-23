@@ -14,43 +14,49 @@ Ce n'est pas un nom. C'est un bâtiment.
 
 Tenez-vous dans la vallée du Nil, et demandez qui gouverne. On ne vous répondra pas par un nom d'homme — on vous montrera une adresse : (*Pařʿoh* / פַּרְעֹה), de l'égyptien *pr-ʿ3*, ==la grande maison==. Le palais, les murs, les cours, les greniers. On désigne le roi par l'édifice où il se tient.
 
-L'usage est ancien et il a glissé, comme glissent les mots qui servent trop : d'abord la maison, puis celui qui l'habite, puis le titre lui-même. L'hébreu l'a reçu à ce dernier stade et l'a pris ==tel quel==, sans le traduire — פַּרְעֹה, quatre lettres qui ne veulent rien dire en hébreu et que personne n'a essayé d'expliquer.
+L'usage a glissé, et les textes égyptiens permettent de le suivre. Aux temps des pyramides, *pr-ʿ3* ne désigne que le palais et sa cour. Le premier exemple sûr où il désigne ==le roi lui-même== est une lettre adressée à Akhenaton, au quatorzième siècle avant notre ère. Au siècle suivant, on écrit couramment « Pharaon sortit ».
+
+L'hébreu a reçu le mot à ce dernier stade et l'a pris ==tel quel==, sans le traduire : פַּרְעֹה, quatre lettres qui ne veulent rien dire en hébreu et que le texte n'explique pas.
 
 Et il faut mesurer ce que cela produit dans une langue où nommer est un acte. *Qāřāʾ*, nommer, c'est faire entrer dans l'existence fonctionnelle. Un **shém** dit ce qu'une chose est et ce qu'elle fait. Or celui-ci ne dit rien d'un homme — il dit ==une institution==. On peut mourir ; une maison continue.
 
-## Ce que le corpus refuse de faire
+## Celui dont on ne dit pas le nom
 
-Regardez qui reçoit un nom dans ces chapitres, et vous verrez que le silence est choisi.
+Regardez qui reçoit un nom dans ces chapitres, et le silence devient audible.
 
-[[Malkī-tsèdèq]] est nommé, et son **shém** est expliqué. [[Kedorlaʿomer|Kədořlāʿomèř]] est nommé, et [[ʾAmřāfèl]], et [[ʾAřyōkh]], et [[Tidʿāl]] — quatre rois de l'orient dont le récit n'avait aucun besoin de retenir les noms, et qui les portent. [[Bèřaʿ]] et [[Biřshaʿ]] sont nommés, et leurs *shémōth* sont si transparents que le texte joue avec.
+[[Malkī-tsèdèq]] est nommé, et son **shém** se laisse lire : **mèlèkh** et **tsèdèq**. [[Kedorlaʿomer|Kədořlāʿomèř]] est nommé, et [[ʾAmřāfèl]], et [[ʾAřyōkh]], et [[Tidʿāl]] — quatre rois de l'orient dont le récit n'avait aucun besoin de retenir les noms, et qui les portent. [[Bèřaʿ]] et [[Biřshaʿ]] sont nommés, et dans leurs *shémōth* on a entendu **řaʿ** et **řāshāʿ**, sans que le texte le dise.
 
-==Le roi de Mitsřayim, jamais.== Ni ici, ni au chapitre suivant, ni dans tout le récit qui viendra. De *Bə-řéʾshīth* 12 jusqu'à la sortie de *Shəmōth*, ==aucun Pařʿoh du corpus ne porte de nom==.
+Le roi de [[Mitsřayim]], non. Dans *Genèse* et dans *Exode*, ==aucun Pařʿoh ne porte de nom==. Ni celui qui prend [[Sarai|Sāřay]], ni celui qui élève Yōséf, ni le « *roi nouveau* » d'*Exode* 1:8, ni celui à qui [[Moshèh]] parle.
 
-Ce n'est pas une lacune documentaire : le texte connaît des noms bien plus obscurs que celui d'un souverain de Mitsřayim. C'est un refus. Nommer, c'est donner une existence fonctionnelle propre — et le corpus ne l'accorde pas. Il laisse le roi être ==sa maison==, et rien de plus.
+Plus tard, deux en auront un : Pařʿoh Nəkhoh, qui monte vers l'Euphrate (*2 Rois* 23:29), et Pařʿoh Ḥofřaʿ (*Jérémie* 44:30).
 
-D'où l'effet, quand la confrontation viendra : ce n'est pas un homme qui fait face à **YHWH**, c'est une institution. Un homme peut se raviser. Une maison, non — elle se tient jusqu'à ce qu'on l'abatte.
+Le silence des premiers livres peut n'être que ==l'usage égyptien==. En Égypte aussi, on a longtemps dit « Pharaon » tout court : le nom propre ne s'ajoute au titre qu'à partir du dixième siècle environ. Les deux rois nommés viennent après. Le texte, lui, ne dit pas pourquoi il se tait.
+
+Mais ce silence a un effet, et on peut le lire. Celui qui demande « *qui est **YHWH**, pour que j'écoute sa voix ?* » (*Exode* 5:2) n'a pas de nom lui-même. Il est ==sa maison==. Et le nom qu'il dit ne pas connaître, lui, est écrit.
 
 ## Sa première entrée dans l'ONT
 
 Elle est brève et elle donne le ton.
 
-[[ʾAvřām]] descend en [[Mitsřayim]] parce que la famine pèse sur le pays. Il dit de [[Sarai|Sāřay]] qu'elle est sa sœur. Et le texte fait alors une chose précise : ce ne sont pas des passants qui la remarquent, ce sont les (*sāřé Fařʿoh* / שָׂרֵי פַרְעֹה) — ==les *sāřīm* de la grande maison==, ses ministres, ses chefs.
+[[ʾAvřām]] descend en [[Mitsřayim]] parce que la famine pèse sur le pays. Il dit de [[Sarai|Sāřay]] qu'elle est sa sœur. Et le texte fait alors une chose précise : ce ne sont pas des passants qui la remarquent, ce sont les (*sāřé Fařʿoh* / שָׂרֵי פַרְעֹה) — ==les **sāřīm** de la grande maison==, ceux qui y tiennent une charge.
 
-L'écho est dans les consonnes, et il ne survit à aucune traduction. *Sař* (*sař* / שַׂר) est ==la racine même du **shém** de [[Sarai|Sāřay]]== : « ma souveraine ». Les souverains de Pharaon voient la souveraine, la louent devant lui, et elle est prise dans la maison.
+L'écho est dans les consonnes, et il ne survit à aucune traduction. שָׂרֵי, « les **sāřīm** de », et שָׂרַי, le **shém** de [[Sarai|Sāřay]], s'écrivent ==avec les trois mêmes lettres==. Le lien de son **shém** avec *sař* est l'explication la plus répandue, non une certitude. L'écho, lui, est sur la page.
 
-Puis la maison est frappée. Les (*nəgāʿīm* / נְגָעִים) tombent sur elle et sur elle seule — et l'hébreu emploie ici le mot qui reviendra pour les coups portés à ce même pays, des générations plus bas. ==Le premier Pařʿoh du corpus subit déjà, en petit, ce que le dernier subira en grand.==
-
-## Ce que la fiche porte, et ce qu'elle attend
-
-Elle repose sur *Bə-řéʾshīth* 12, seule unité écrite où le titre paraît, et sur ce que le corpus fait ailleurs des noms de rois. Tout le reste est devant : *Bə-řéʾshīth* 40-41 avec ==Yōséf== devant la maison, puis *Shəmōth*, où ce **shém** cesse d'être un décor et devient l'adversaire. La fiche sera reprise quand ces unités seront écrites — le titre n'aura pas changé, mais ce que le corpus en dit, oui.
+Puis la maison est frappée : « **YHWH** *frappa Pařʿoh de grands* nəgāʿīm*, et sa maison* » (*Genèse* 12:17). Le mot (*nègaʿ* / נֶגַע) reviendra au singulier pour ==le dernier coup== porté à ce même pays, des générations plus bas : « *encore un* nègaʿ*, je le ferai venir sur Pařʿoh et sur [[Mitsřayim]]* » (*Exode* 11:1). ==Le premier Pařʿoh du corpus subit déjà, en petit, ce que le dernier subira en grand.==
 
 ## Voir aussi
 
-Le pays et sa maison : [[Mitsřayim]], dont le **shém** est un duel — les deux terres, la haute et la basse.
+Le pays et sa maison : [[Mitsřayim]], dont le **shém** a la forme d'un duel. On y lit souvent les deux terres, la haute et la basse ; d'autres y voient une simple finale de nom de lieu.
 
-La scène : [[ʾAvřām]] qui descend, [[Sarai|Sāřay]] qui est prise, et la racine *sař* qui les relie sans que le français l'entende.
+La scène : [[ʾAvřām]] qui descend, [[Sarai|Sāřay]] qui est prise, et les trois lettres de **sař** qui les relient sans que le français l'entende.
 
 Les rois qui, eux, sont nommés : [[Malkī-tsèdèq]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[ʾAmřāfèl]], [[Bèřaʿ]] — la comparaison est ce qui rend le silence lisible.
+
+## D'où nous le savons
+
+- [Alan Gardiner, *Egyptian Grammar*](https://archive.org/details/egyptiangrammar_202001), troisième édition, 1957, page 75. Il suit *pr-ʿ3* du palais au roi : la lettre à Akhenaton, puis l'emploi courant sous la XIXe dynastie, puis le nom propre ajouté au titre sous la XXIIe.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le titre y est écrit 268 fois. Les deux rois nommés sont en *2 Rois* 23:29 et *Jérémie* 44:30.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées פַּרְעֹה, מִצְרַיִם et שָׂרַי. Il donne l'origine égyptienne, et les avis opposés sur la finale de [[Mitsřayim]] et sur le **shém** de [[Sarai|Sāřay]].
 
 ## Source
 

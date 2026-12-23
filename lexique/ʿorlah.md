@@ -8,19 +8,39 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Ce que le mot dit
+## Le jeune arbre
 
-Un fruit qu'on ne cueille pas encore. Un arbre planté depuis trois ans dont on laisse le fruit sur la branche : le corpus l'appelle ==**ʿořlāh**== (*ʿořlāh* / עָרְלָה), et le mot ne parle pas de saleté. Il parle de ce qui est ==encore couvert, pas encore ouvert== — la racine dit exactement cela.
+Tu plantes un figuier. La première année il donne peu, la deuxième un peu plus. Et tu n'y touches pas. La loi est donnée avant même l'entrée dans le pays : « *trois ans, ses fruits seront pour vous **ʿăřélīm** ; on n'en mangera pas* » (*Lévitique* 19:23). La quatrième année, toute la récolte est mise à part pour **YHWH**. La cinquième, enfin, tu manges.
 
-Le geste porte d'abord sur la chair. Le signe de la **Bəřīth** avec ==ʾAvřāhām== est inscrit là, dans le corps, à l'endroit par où la descendance passe — et c'est précisément le point : l'alliance ne se signe pas sur une tablette qu'on peut ranger, elle se marque sur ce qui va transmettre. Celui qui n'a pas reçu le signe est **ʿāřél** — encore couvert.
+Le fruit de ces trois ans s'appelle son ==**ʿořlāh**== (*ʿořlāh* / עָרְלָה). Il n'est pas gâté. ==Son heure n'est pas venue.==
 
-Mais le mot ne reste pas dans la chair, et c'est ce qui le rend intraduisible. Le corpus parle d'une ==**ʿořlāh**== ==du cœur== : un cœur encore couvert, qui n'a pas été ouvert. D'une ==**ʿořlāh**== ==des lèvres== — ==Moshèh== s'en réclame pour dire qu'il ne parlera pas bien, que sa parole reste prise. Et de l'==**ʿořlāh**== ==d'un fruit==, ces trois années où l'arbre porte sans qu'on récolte.
+## D'abord la chair
 
-Regarde ce que ces quatre emplois ont en commun, parce que c'est tout le mot : ==quelque chose est là, entier, et n'est pas encore ouvert à son usage==. Ni impur, ni mauvais, ni manquant. En attente d'être découvert.
+Au sens propre, le mot désigne le prépuce. C'est là que le signe de la **Bəřīth** est inscrit : « *vous serez circoncis dans la chair de votre ==**ʿořlāh**==, et ce sera un signe de **Bəřīth** entre moi et vous* » (*Genèse* 17:11). L'engagement donné à [[ʾAvřāhām]] ne se range pas sur une étagère. ==Il est marqué à l'endroit d'où viendront les enfants.==
 
-Et regarde ce que le français en fait. « Prépuce » ne retient que la chair et rend absurde le cœur ; « incirconcis » importe une catégorie d'appartenance religieuse et fait du mot une frontière entre les peuples. Le corpus, lui, l'emploie ==contre== ceux qui portent le signe dans la chair sans l'avoir dans le cœur — l'inverse exact d'une frontière ethnique.
+Celui qui n'a pas reçu le signe est dit **ʿāřél**.
 
-Le retrait de l'==**ʿořlāh**== est donc une ==ouverture==, jamais une amputation symbolique. Ce qui était couvert devient disponible : la chair pour la descendance, le cœur pour l'écoute, les lèvres pour la parole, le fruit pour la table.
+## Puis le cœur, les lèvres, l'oreille
+
+Le mot ne reste pas dans la chair, et c'est pourquoi l'ONT le garde en hébreu.
+
+- [[Moshèh]] refuse d'aller parler à Pařʿoh : « *je suis **ʿāřél** des lèvres* » (*Exode* 6:12). Sa parole ne sort pas.
+- « *Leur oreille est **ʿāřél**, ils ne peuvent pas écouter* » (*Jérémie* 6:10). On leur parle, et rien n'entre.
+- « *Circoncisez l'==**ʿořlāh**== de votre **lév**, et ne raidissez plus votre nuque* » (*Deutéronome* 10:16).
+
+Une bouche, une oreille, un **lév** : chaque fois, ==quelque chose est là, entier, et ne remplit pas encore son office==. L'ONT y entend l'image d'une chose encore couverte. C'est une lecture qui éclaire les versets ; la racine du mot, elle, ne prouve pas ce sens.
+
+## Une honte, et un retournement
+
+Le mot peut blesser. Les fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] disent que donner leur sœur à un homme qui a son ==**ʿořlāh**== serait pour eux « *une honte* » (*Genèse* 34:14). Et quand Dāwīd parle de Golyāth, il dit : « *ce Philistin, cet* **ʿāřél** » (*1 Samuel* 17:26). ==C'est bien une frontière entre des peuples.==
+
+Mais Yiřməyāhū retourne l'insulte contre les siens. Il nomme [[Mitsřayim]], Yəhūdāh, ʾĔdōm, ʿAmmōn et Mōʾāv, tous dans la même phrase, et conclut : « *toute la maison de Yisřāʾél est **ʿāřél** de* **lév** » (*Jérémie* 9:25 (9:26)). Porter le signe sur la chair ne suffit pas. ==La marque attend encore plus loin, là où l'on décide.==
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom **ʿořlāh** y paraît 16 fois, l'adjectif **ʿāřél** 35 fois. Pour les lèvres et l'oreille, c'est l'adjectif qui est écrit.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à la racine ערל. Le sens premier est « prépuce » ; le fruit et le cœur sont des images. Le sens de la racine y est dit douteux.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée עָרְלָה : le mot arabe parent, *ghurla*, veut dire « prépuce », et non « couvert ».
 
 ## Source
 

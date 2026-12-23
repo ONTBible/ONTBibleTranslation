@@ -110,12 +110,6 @@ place du pathaḥ. C'est une ==forme de pause== : la voyelle s'allonge quand le
 mot tombe sur un accent majeur, en fin de proposition. ==Rien du sens ne
 change==, et la translittération de l'ONT ne les distingue pas.
 
-## Voir aussi
-
-*hūʾ*, le même office à la troisième personne — et la même question de la
-phrase sans verbe. **bəřīth**, dont *Bə-řéʾshīth* 17 fait porter la garde par ce
-pronom.
-
 ## Ce sur quoi cette fiche repose
 
 Les seize occurrences du corpus écrit, relevées au témoin : quatorze *ʾattāh* et
@@ -124,6 +118,12 @@ deux formes de pause. Les clauses sans verbe sont dans *Bə-řéʾshīth* 3 et
 *Bə-řéʾshīth* 6 et *Bə-řéʾshīth* 17 ; la nomination de [[Hāgāř]] dans *Bə-řéʾshīth* 16.
 ==Le locus n'est pas écrit== : c'est *Shəmōth* qui fera de ce pronom le mot d'un
 appel, et cette fiche devra alors être reprise.
+
+## Voir aussi
+
+*hūʾ*, le même office à la troisième personne — et la même question de la
+phrase sans verbe. **bəřīth**, dont *Bə-řéʾshīth* 17 fait porter la garde par ce
+pronom.
 
 ## Formes
 

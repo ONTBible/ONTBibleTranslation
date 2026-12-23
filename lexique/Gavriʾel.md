@@ -8,72 +8,43 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Avant le nom
+## Au bord du ʾŪlāy
 
-Ce nom ne désigne personne.
+Dāniyyéʾl vient de voir une vision, et il ne la comprend pas. Il se tient au bord du ʾŪlāy, un cours d'eau du pays de ʿÉlām. Devant lui se dresse quelqu'un qui a *comme l'aspect d'un homme fort* (*kə-mařʾéh gāvèř* / כְּמַרְאֵה גָבֶר). Puis une voix monte entre les rives : « ==Gavřīʾél==, *fais comprendre à celui-ci la vision* » (Daniel 8:15-16).
 
-Il faut commencer par là, parce que c'est déroutant et que c'est la clef. Quand
-tu lis ==ʾAvřāhām==, il y a un homme derrière le nom : un homme qui a eu peur,
-qui a ri, qui a vieilli. Quand tu lis ==Gavřīʾél==, ==il n'y a pas de « lui »== —
-il y a une charge, et le nom la nomme.
+C'est la première fois que ce nom paraît. Et le texte joue déjà avec lui : il a dit *gāvèř* juste avant de dire *Gavřīʾél*.
 
 ## Ce que le nom dit
 
-Gavřīʾél (*Gavřīʾél* / גַּבְרִיאֵל) se compose de *gèvèř* (גֶּבֶר) et de **ʾÉl**. *Gèvèř* vient de *gāvař* (גָּבַר) — l'emporter, prévaloir. C'est la racine de la
-**gəvūřāh**, la capacité d'accomplir, et celle du **gibbōř**, celui qui pèse. Le
-nom dit donc : ==la **Gəvūřāh** de **ʾÉl**==.
+Gavřīʾél (*Gavřīʾél* / גַּבְרִיאֵל) assemble deux mots. Le premier est de la famille de *gāvař* (גָּבַר), l'emporter, prévaloir : celle de la **gəvūřāh**, du **gibbōř** et du **gèvèř**, l'homme en tant qu'il est fort. Le second est **ʾÉl**.
 
-Et remarque où il pointe. Il ne dit pas ce que Gavřīʾél est ; il dit ==ce que
-**ʾÉl** fait==. Comme [[Mīkhāʾél]] — « qui est comme **ʾÉl** ? » — et comme
-[[Řāfāʾél]] — « **ʾÉl** guérit ». ==Les trois noms se terminent sur **ʾÉl**, et
-aucun ne parle de son porteur.==
+Le lien entre les deux n'est pas écrit, et les savants le comprennent de deux façons. Les uns lisent *l'homme de* **ʾÉl** : c'est le sens que le jeu de mots de Daniel fait entendre. Les autres lisent *la force de* **ʾÉl**. Le texte ne tranche pas.
 
-On écrit parfois « Gabriel ». Cette forme est passée par le grec : le *bet* sans
-dagesh se dit `v`, comme le *het* de חֲנוֹךְ se dit `Ch` et non `Kh`. La
-translittération de l'ONT rend ce que l'hébreu porte.
+Dans les deux lectures, le nom regarde ailleurs que vers son porteur. C'est aussi le cas de ses deux compagnons : [[Mikhaʾel|Mīkhāʾél]], « qui est comme **ʾÉl** ? », et [[Rafaʾel|Řāfāʾél]], « **ʾÉl** guérit ». ==Les trois noms finissent sur **ʾÉl**.==
 
-## Pourquoi c'est un nom d'office, et non de personne
+« Gabriel » est la forme passée par le grec, *Gabriēl* : le grec y garde un *b*, là où l'hébreu écrit un *bet* sans son point, qui se lit *v*.
 
-Un **malʾākh** est ==l'être-de-mission==. Il n'existe pleinement qu'envoyé, et
-n'a pas d'**ʿōlām** à lui : il en prend un pour la mission, et il le rend.
+## Ce qu'il vient faire
 
-Compare-le à un **nāvīʾ**, qui fait pourtant le même geste — recevoir un
-**dāvāř**, le porter aux hommes. La différence est ==le surplus==. Le **nāvīʾ**
-==excède== sa mission : entre deux **dəvāřīm**, il a une vie, un **bāsāř** qui
-vieillit, une souffrance qui authentifie ce qu'il porte. Le **malʾākh**, lui,
-==est== sa mission. ==Hors d'elle, il n'y a personne qui reste.==
+Dans Daniel, il a une seule tâche, et elle revient avec le même verbe : ==faire comprendre==. La voix lui dit *hāvén*, « fais comprendre » (8:16). Il le dit à son tour à Dāniyyéʾl : « *comprends, fils d'homme* » (8:17). Et quand il revient : « *je suis sorti maintenant pour te donner l'intelligence de la* **bīnāh** » (9:22).
 
-Le corpus le montre sans détour ailleurs : quand on demande son nom à un
-**malʾākh**, il refuse — il est *pèlīʾ* (*pèlīʾ* / פֶּלִאי), insondable. Ce n'est pas
-une dérobade. ==Il n'a pas de nom d'identité à donner.==
+Ce qu'il explique est chaque fois un temps qui s'achève : le *temps de la fin* au chapitre 8, les soixante-dix semaines au chapitre 9. Dāniyyéʾl ne l'appelle pas **malʾākh**. Il dit « *l'homme Gavřīʾél* » (9:21).
 
-Alors que veut dire, dans ce cas, ==porter un nom== ? Ceci : la fonction est
-==permanente==. Elle revient, siècle après siècle, toujours la même, sans que
-rien ne s'accumule entre-temps. Un homme, sur cette durée, aurait été transformé
-par ce qu'il a traversé. Ici, ==il n'y a personne à transformer==, et c'est
-pourquoi la fonction ne dérive pas.
+Luc le nomme deux fois. Dans le Temple, il se présente lui-même à Zəkhařyāh : « *Je suis Gavřīʾél, celui qui se tient devant* **ʾĔlohīm** » (Luc 1:19). Puis il est envoyé à Nazareth, chez Miřyām (Luc 1:26). Là encore, il vient dire à quelqu'un qu'un temps s'ouvre.
 
-Le nom, c'est ==la fonction devenue nommable parce qu'elle dure==.
+Hors de ces livres, 1 Hénoch le compte parmi les veilleurs saints. Il y a la charge du jardin et des **kəřuvīm**, et il est envoyé contre les enfants des **ʿīřīn** (20:7 ; 10:9).
 
-## La fonction qu'il tient
+## Une charge plus qu'une personne
 
-Gavřīʾél est celui par qui passe ==l'annonce des ruptures d'époque== : le moment
-où un ordre s'achève et où un autre commence, dit à quelqu'un qui ne l'avait pas
-demandé. Ce n'est pas « le messager » en général — tout **malʾākh** porte un **dāvāř**.
-C'est ==cette annonce-là==, celle qui ouvre un temps. Et c'est le seul contenu
-que le nom porte : ==pas de caractère, pas d'histoire, pas de préférence==.
+Quand tu lis [[ʾAvraham|ʾAvřāhām]], il y a un homme derrière le nom : il a eu peur, il a ri, il a vieilli. De Gavřīʾél, aucun de ces textes ne raconte rien de tel. Il est là quand il est envoyé, il parle, et le récit ne le suit pas après.
 
-## Ce sur quoi cette fiche repose, et ce qui manque
+L'ONT lit donc ce **shém** comme ==le nom d'une charge==. Un **nāvīʾ** porte lui aussi un **dāvāř**, mais il a une vie entre deux paroles, et son **bāsāř** vieillit. Du **malʾākh**, le texte ne montre que la mission.
 
-==Elle ne repose sur aucun texte écrit de l'ONT.== C'est à dire franchement, et
-c'est rare : Gavřīʾél n'apparaît dans aucune **pāřāshāh** rédigée à ce jour. Elle repose sur trois choses seulement — la décomposition de son **shém**, qui
-est sûre ; la structure du **malʾākh** telle que le corpus la donne partout
-ailleurs ; et le fait que ses deux compagnons de fonction, [[Mīkhāʾél]] et
-[[Řāfāʾél]], ont leur fiche et paraissent, eux, dans des livres écrits.
+Un autre récit va dans ce sens. Mānōaḥ demande son nom au **malʾākh** de **YHWH**, et il s'entend répondre : « *Pourquoi demandes-tu mon* **shém** ? *Il est* pèlīʾ », hors de ce qu'on peut saisir (Juges 13:17-18). Celui-là garde son nom. Gavřīʾél dit le sien, et ==ce nom parle d'**ʾÉl**==.
 
-Elle sera donc reprise, et il faut s'y attendre. *Daniel* le fait paraître deux
-fois, et les *Bəsōřōth* une fois encore ; aucun des deux n'est écrit. ==Le
-personnage ne changera pas — ce que le corpus en dit, oui.==
+## D'où nous le savons
 
-C'est aussi ==la première fiche d'un **shém** de fonction== depuis que l'ONT distingue un office d'un porteur. Elle se garde donc de la biographie : il n'y en
-a pas à écrire.
+- ==Le texte hébreu== du codex de Leningrad. Le nom y paraît deux fois, en Daniel 8:16 et 9:21. Dans le grec de la *Bəřīth Ḥădāshāh* (édition SBL), il paraît deux fois aussi, en Luc 1:19 et 1:26.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée *Gavřīʾél*. C'est de là que vient « l'homme de **ʾÉl** ».
+- Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, à la même entrée. C'est de là que vient « force divine ».
+- [R. H. Charles, *The Book of Enoch*, chapitre 20](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_20) et [chapitre 10](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10). C'est la traduction lue ici pour la charge de Gavřīʾél dans 1 Hénoch.

@@ -13,7 +13,7 @@
 
 ## Le bloc géopolitique
 
-Il ne paraît presque jamais seul. ==Tūvāl== et [[Mèshèkh]] forment ==un bloc récurrent== dans le corpus prophétique — *Ésaïe* 66:19, *Ézéchiel* 27:13, 32:26, 38:2-3. Et ce que *Yəḥèzqéʾl* 27 en dit est précis : ils commercent avec Tyr ==en esclaves et en objets de bronze==. C'est le visage économique de l'expansion de [[Yafet|Yèfèth]] vers l'orient — le négoce lointain, avec ce qu'il charrie de plus dur.
+Il ne paraît presque jamais seul. ==Tūvāl== et [[Mèshèkh]] forment ==un bloc récurrent== dans le corpus prophétique — *Ésaïe* 66:19, *Ézéchiel* 27:13, 32:26, 38:2-3. Et ce que *Yəḥèzqéʾl* 27 en dit est précis : ils commercent avec Tsoř ==en esclaves et en objets de bronze==. C'est le visage économique de l'expansion de [[Yafet|Yèfèth]] vers l'orient — le négoce lointain, avec ce qu'il charrie de plus dur.
 
 En 38:2-3, ils sont dans l'assemblée de Gog. Le même peuple porte donc les deux fonctions : ==celui avec qui l'on commerce, et celui qui monte==.
 

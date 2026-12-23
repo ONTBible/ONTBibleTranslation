@@ -110,6 +110,16 @@ une fois sur quatre==. Aucune règle ne dispense donc de regarder.
 Chaque fiche du lexique écrit ==en majuscules== la syllabe où l'on appuie, telle
 que le texte la porte.
 
+## Là où Tibériade disait autrement
+
+Pour deux lettres, l'ONT garde un son plus ancien que celui de Tibériade.
+
+- *w* : à Tibériade, on disait déjà *v*. Les noms écrits en grec et en latin avant
+  elle supposent un *w*, et les Juifs d'Irak et du Yémen l'ont gardé (Khan, pages
+  188 à 190).
+- *ř* : à Tibériade, on le disait souvent dans la gorge (Khan, page 223). Il était
+  roulé avant.
+
 ## D'où nous le savons
 
 Personne n'a enregistré la voix d'un ancien Hébreu. On la retrouve par quatre
@@ -127,13 +137,3 @@ traités des grammairiens du Moyen Âge, et les lectures juives restées vivante
   Gumpertz pensait que le *r* de gorge était le premier.
 - ==Le texte hébreu== du codex de Leningrad, vers 1008. Les accents y sont comptés
   mot par mot : 75 % sur la dernière syllabe, 25 % sur l'avant-dernière.
-
-## Là où Tibériade disait autrement
-
-Pour deux lettres, l'ONT garde un son plus ancien que celui de Tibériade.
-
-- *w* : à Tibériade, on disait déjà *v*. Les noms écrits en grec et en latin avant
-  elle supposent un *w*, et les Juifs d'Irak et du Yémen l'ont gardé (Khan, pages
-  188 à 190).
-- *ř* : à Tibériade, on le disait souvent dans la gorge (Khan, page 223). Il était
-  roulé avant.

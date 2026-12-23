@@ -6,95 +6,102 @@
 
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *h* : un vrai souffle, comme dans l'anglais *house*.
+
 ## On n'y va pas, on y est appelé
 
 Un mot français traduit presque toujours ==qāhāl== (*qāhāl* / קָהָל) :
-« assemblée ». Ce n'est pas faux, et ça manque tout. Une assemblée, chez nous, c'est un groupe de gens réunis — et l'on suppose sans
-y penser qu'ils ont décidé de venir. Une assemblée générale, une assemblée de
-quartier : on s'y rend.
+« assemblée ». Ce n'est pas faux, et il manque quelque chose. Chez nous, une
+assemblée est un groupe de gens réunis, et l'on suppose qu'ils ont décidé de
+venir.
 
-Le ==qāhāl== est l'inverse. La racine dit ==convoquer==. C'est un rassemblement
-==que quelqu'un a ordonné==, et l'autorité qui convoque fait partie du mot. On
-n'assiste pas à un ==qāhāl== : ==on y est appelé==.
+Le ==qāhāl== est d'abord un rassemblement ==que quelqu'un a convoqué==. Le verbe
+qui l'accompagne dit cet appel. On rapproche d'ailleurs la racine de *qōl*, ==la
+voix== : un ==qāhāl==, ce seraient des gens qu'une voix a fait venir. C'est
+probable, ce n'est pas prouvé.
 
-## Le jour où le mot a été posé
+## Le jour du qāhāl
 
-Le corpus a une expression pour un jour précis : *yōm ha-==qāhāl==*, ==le jour
-du qāhāl== (*Deutéronome* 9:10). C'est le jour où un peuple sorti d'esclavage se tient devant une montagne dans
-le désert, parce qu'il a été convoqué là. Personne n'a proposé la réunion.
-Personne n'aurait pu la refuser. Une limite est tracée au pied du [[Sinai|Sīnay]] et
-il est dit que la franchir tue.
+Le Deutéronome a une expression pour un jour précis : *yōm ha-qāhāl*, « *le jour
+du ==qāhāl==* » (Deutéronome 9:10). C'est le jour où un peuple sorti d'esclavage
+se tient devant une montagne, dans le désert.
 
-Voilà ce que le mot porte : ==une convocation dont on ne discute pas le
-principe==, et devant laquelle on se tient à la place qui est la sienne.
+Et voici comment ce jour a commencé. **YHWH** dit à [[Mosheh|Moshèh]] : « *haqhèl
+lī ʾèth hā-ʿām* » (הַקְהֶל לִי אֶת הָעָם), « *==convoque-moi== le peuple, et je leur
+ferai entendre mes paroles* » (Deutéronome 4:10). Personne n'a proposé la
+réunion. Une limite est tracée au pied du [[Sinai|Sīnay]], et la franchir, c'est
+mourir (Exode 19:12).
 
-## Ce que le grec en a fait, et pourquoi ça compte
+## Le verbe s'écrit avec les mêmes lettres
 
-Quand les Écritures hébraïques ont été traduites en grec, ==qāhāl== a été rendu
-par *ekklēsia* — le mot que le français rendra ensuite par « Église ». Suis la chaîne et tu verras ce qui s'est perdu. *Ekklēsia* en grec ordinaire
-désigne l'assemblée des citoyens d'une cité : ==des gens qui délibèrent==. Le
-mot est passé de « ceux que Dieu a convoqués » à « ceux qui se réunissent », et
-plus tard à « l'institution où l'on se réunit ».
+Le texte hébreu emploie le nom cent vingt-trois fois, et le verbe trente-huit
+fois. Sans leurs points, rien ne les distingue : ==l'appel et ceux qui viennent
+portent les mêmes lettres==.
 
-Le corpus, lui, n'a jamais eu qu'un seul sens : ==les convoqués==.
+Le verbe a deux formes, presque à égalité. Le hiphil, *wa-yaqhél*, « et il
+convoqua », a pour sujet ==celui qui appelle== : Moshèh, ou les rois Dāwid et
+Shəlomoh. Le niphal, *wa-yiqqāhălū*, « et ils s'assemblèrent », a pour sujet
+==ceux qui viennent==.
 
-## Le renversement, qui est tout le poids du mot
+Il arrive que personne n'ait appelé. Au pied même du Sīnay, le peuple s'assemble
+contre ʾAhăřon et lui réclame des dieux qui marchent devant lui (Exode 32:1).
+Plus tard, on s'assemble contre Moshèh et ʾAhăřon ensemble (Nombres 16:3 et
+20:2). ==Le verbe est le même ; ce qui manque, c'est la voix qui convoque.==
 
-Voici pourquoi ce mot mérite d'être gardé en hébreu plutôt que traduit.
+## Il ne dit pas si l'on s'assemble pour le bien
 
-Au [[Sinai|Sīnay]], la présence descend ==sur la montagne== et le ==qāhāl== se tient
-==au pied==. Il y a la montagne, et il y a le peuple, et une limite entre les
-deux. Le corpus emploie ensuite ==le même mot== pour le rassemblement d'après — et
-cette fois la présence n'est plus au-dessus, elle est ==dedans==. Elle habite le
-==qāhāl== lui-même.
+Le mot est plus large que le culte. C'est aussi une foule qui avance :
+« *maintenant ce ==qāhāl== va brouter tout ce qui nous entoure, comme le bœuf
+broute l'herbe du champ* », dit [[Moʾav|Mōʾāv]] en voyant arriver Yisřāʾél
+(Nombres 22:4). C'est le « *==qāhāl== des malfaisants* » (Psaumes 26:5), et même
+celui des **řəfāʾīm**, les morts (Proverbes 21:16).
 
-C'est ==le même mot== qui rend la mesure possible. Traduis-le par « assemblée »
-d'un côté et par « Église » de l'autre, et le renversement devient invisible :
-on croit lire deux choses différentes. Garde le mot, et tu vois ce qui a bougé.
+==Ce qui fait la valeur du rassemblement, c'est celui à qui il est.== D'où
+l'expression *qəhal YHWH*, le ==qāhāl== de **YHWH** (Nombres 16:3).
 
-==Le peuple est devenu la montagne.==
+## Ce que le grec en a fait
 
-## Le verbe s'écrit comme le nom, et c'est le mot lui-même qui l'explique
+Les traducteurs grecs ont pris surtout deux mots. Sur cent cinq emplois que nous
+avons comparés, ils ont écrit *ekklēsia* soixante-huit fois et *sunagōgē* trente
+et une fois. Le premier donnera « église », le second « synagogue ».
 
-Le témoin compte ==deux entrées sous les mêmes lettres== :
+*Ekklēsia* n'était pas un mauvais choix. Dans une cité grecque, c'est
+l'assemblée des citoyens ==dûment convoquée== : le mot vient de *ekklētos*,
+« appelé ». La perte est venue après, quand « église » s'est mis à nommer une
+institution, puis un bâtiment. ==L'appel ne s'y entend plus.==
 
-    6951   qāhāl    le nom      123 emplois    l'assemblée convoquée
-    6950   qāhāl    le verbe     38 emplois    convoquer, se rassembler
+## Le même mot, d'une montagne à l'autre
 
-==Ce n'est pas une coïncidence de graphie== — c'est ce que la fiche dit
-depuis le début, rendu visible dans la grammaire. Le **qāhāl** n'existe
-pas avant qu'on l'ait convoqué : il n'y a pas d'assemblée qui attendrait
-quelque part qu'on la réunisse. ==L'acte et la chose portent le même
-mot parce qu'ils arrivent ensemble.==
+Au Sīnay, la présence descend ==sur la montagne==, et le ==qāhāl== se tient
+==au pied==. Une limite passe entre les deux.
 
-Regarde les formes que le verbe prend. Le hiphil — *wa-yaqhél*, « et il
-fit s'assembler » — a presque toujours pour sujet ==celui qui a
-autorité== : Moshèh, un roi, **YHWH**. Le niphal — *wa-yiqqāhălū*, « et
-ils s'assemblèrent » — a pour sujet ==le peuple==. La langue distingue
-donc ce que le français fond : ==on convoque, ou l'on est convoqué==,
-et ce n'est jamais le même qui fait les deux.
+Les Actes nomment ce peuple-là « *l'*ekklēsia *dans le désert* » (Actes 7:38). Et
+Shāʾūl écrit à l'*ekklēsia* de Corinthe que le souffle de
+Dieu ==habite en elle== (1 Corinthiens 1:2 et 3:16). La présence n'est plus
+au-dessus de ceux qu'elle appelle : elle est ==dedans==.
 
-Une seule fois le niphal tourne mal, et il vaut d'être noté : quand le
-peuple s'assemble ==de lui-même contre== Moshèh et Aharon. Le mot est le
-même ; ce qui manque est ==celui qui appelle==. Un **qāhāl** sans
-convocateur, c'est une foule.
+Traduis par « assemblée » d'un côté et par « église » de l'autre, et tu crois
+lire deux choses. Garde le mot, et tu vois ce qui a bougé. ==Le peuple est devenu
+la montagne.==
 
-==Le verbe n'a pas de fiche à lui==, et cette fois ce n'est pas une
-contrainte d'outil mais un fait de la langue : il s'écrit exactement
-comme le nom, sans une lettre de différence. Les deux vivent ici.
+## Un mot voisin, presque pas employé
 
-## Un mot de plus, et il n'est presque pas employé
-
-`qehillah` (קְהִלָּה) — ==deux occurrences dans tout le témoin==, et
-c'est tout ce qu'on peut en dire honnêtement. Il sort de la même racine
-et nomme lui aussi une assemblée. ==On ne bâtit pas une distinction sur
-deux emplois== : la fiche le signale, elle ne l'explique pas.
+*Qəhillāh* (קְהִלָּה) ne paraît que ==deux fois== (Deutéronome 33:4 ; Néhémie 5:7).
+Il sort de la même racine et nomme lui aussi une assemblée. On ne bâtit pas une
+distinction sur deux emplois : la fiche le signale, elle ne l'explique pas.
 
 ## Voir aussi
 
 [[Sinai|Sīnay]], où le mot est posé. **kāvōd** et **Řūaḥ ha-Qodèsh**, pour ce qui
 descend et pour ce qui demeure. **ʿōlām**, pour ce que la nuée cache. Et la
 ḥuqqāh des quatre modes de présence, dont ce mot porte la quatrième strate.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad : 123 emplois du nom et 38 du verbe (20 au hiphil, 18 au niphal), comptés un par un.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קָהָל : le conseil, l'armée, les exilés qui rentrent, l'assemblée du culte, la foule des morts.
+- ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, à l'entrée קהל : le lien avec *qōl*, « la voix », donné comme probable. Il signale un autre avis, qui part d'un verbe arabe, « réprimander ».
+- [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%90%CE%BA%CE%BA%CE%BB%CE%B7%CF%83%CE%AF%CE%B1), à l'entrée ἐκκλησία : l'assemblée dûment convoquée, puis l'Église, puis le bâtiment.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 105 des 123 emplois. Il est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Formes
 

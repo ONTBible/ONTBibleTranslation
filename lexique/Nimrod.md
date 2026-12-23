@@ -5,32 +5,34 @@
 *nim-ŘOD* — on appuie sur *ŘOD*.
 
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *d* : il s'entend, même à la fin du mot.
 
 ## Le shém
 
-L'étymologie est incertaine, et le corpus ne la propose pas. On y entend peut-être *māřad* (*māřad* / מָרַד) — ==se rebeller, résister== — mais rien dans le texte ne le confirme. Et c'est un fait à relever plutôt qu'à combler : ==le texte ne commente pas ce **shém**==, alors qu'il commente presque tous les autres de ce chapitre. Il laisse ==le récit établir l'homme==.
+D'où vient ce **shém**, ==personne ne le sait==. L'oreille hébraïque y entend *māřad* (*māřad* / מָרַד), ==se rebeller==, et le Talmud l'explique ainsi : il aurait fait se rebeller le monde entier. Les savants, eux, cherchent plutôt un nom de Babylonie, celui d'un dieu ou d'un roi. Aucune proposition ne s'est imposée.
 
-Ce qu'il dit, en revanche, est sa provenance : il sort de [[Koush|Kūsh]], fils de [[Ḥām]]. Or la lignée de [[Ḥām]] porte ==la chaleur vitale, la fécondité, la force qui bâtit==. ==Nimřod== en est cette puissance ==portée à son expression politique et militaire maximale==.
+Le texte, en tout cas, n'explique rien. Il dit seulement d'où sort l'homme : de [[Koush|Kūsh]], fils de [[Ḥām]].
 
 ## Celui qui commence
 
-Le verbe employé pour lui est ==celui d'un commencement==, et il revient deux fois.
+Deux mots de commencement se suivent dans son histoire.
 
-Il ==commença d'être un **gibbōř** sur la Terre== — et le mot est celui des démesurés d'avant le **mabbūl**, ceux dont la force faisait le poids. Le corpus rebranche donc, par ce seul mot, ==la démesure d'avant les eaux sur l'histoire d'après==.
+Il ==commença d'être un **gibbōř** sur la terre== (Genèse 10:8). Le mot est celui des puissants nés avant le **mabbūl** (Genèse 6:4). Par ce seul mot, l'histoire d'après les eaux rejoint celle d'avant.
 
-Puis vient l'autre commencement : *le *řéʾshīth* de son domaine royal fut ==Bāvèl==*. Le mot est celui qui ouvre tout le corpus — *bə-řéʾshīth*. Ce qui commence ici, c'est ==le règne humain organisé en entité politique==, le *mamlākhāh*, dont c'est le premier emploi dans l'ONT.
+Puis vient la ville : « *et le* řéʾshīth *de son royaume fut* [[Bāvèl]] » (Genèse 10:10). *Řéʾshīth*, c'est le mot qui ouvre toute la Bible, *bə-řéʾshīth*. Et le royaume, *mamlākhāh*, est nommé ici pour la première fois. ==Ce qui commence avec lui, c'est qu'un homme règne.==
 
-Un homme est donc le point où ==la force brute devient un État==.
+## Le chasseur
+
+Entre les deux, le texte cite un dicton : « *comme* Nimřod, **gibbōř** *de chasse devant* **YHWH** » (Genèse 10:9). On le répétait donc. Son nom servait à dire : un chasseur comme il n'y en a pas deux.
+
+« Devant **YHWH** » peut s'entendre de plusieurs façons. Un chasseur si grand que **YHWH** lui-même le remarque ? Un chasseur qui l'est grâce à lui, ou contre lui ? Le texte ne le dit pas.
 
 ## Les villes
 
-Elles ne sont pas choisies au hasard, et le corpus les nomme avec soin.
+Il règne d'abord en [[Shinʿāř]], sur [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] et [[Kalneh|Kalnéh]]. Ensuite, la phrase a deux lectures. « *De cette terre sortit* ʾAshshūř » : est-ce ʾAshshūř qui en sort, ou est-ce Nimřod qui sort vers ʾAshshūř ? La plupart des lecteurs entendent la seconde. C'est alors lui qui bâtit [[Ninweh|Nīnəwéh]] et [[Kelaḥ|Kèlaḥ]].
 
-De [[Shinʿāř]] : [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] — les plus vieilles cités du monde. Puis il sort vers ʾAshshūř et bâtit [[Ninweh|Nīnəwéh]]. ==Ce sont les deux capitales qui broieront Yisřāʾél==. Le lecteur du corpus prophétique les connaît comme les puissances de la déportation, et la table des nations les inscrit ici, à leur fondation, ==sans une once de polémique==.
-
-C'est la manière du texte : il pose, et il attend. La charge s'accumulera ailleurs.
+==Bāvèl et ʾAshshūř sont les deux puissances qui briseront un jour Yisřāʾél et Yəhūdāh.== La table des peuples les nomme ici, à leur fondation, sans un mot contre elles. Un **nāvīʾ** s'en souviendra : *Mīkhāh* appelle ʾAshshūř « *la terre de* Nimřod » (Michée 5:5 (5:6)).
 
 ## Voir aussi
 
@@ -38,7 +40,14 @@ Sa maison : [[Koush|Kūsh]] son père, [[Ḥām]] son grand-père, [[Noaḥ]] so
 
 Ce qu'il fonde : [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]], [[Ninweh|Nīnəwéh]].
 
-Ce que son **shém** touche : les **gibbořīm** et les **nəfīlīm** d'avant le **mabbūl**, et le *mamlākhāh* dont il est le premier.
+Ce que son **shém** touche : les **gibbořīm** et les **nəfīlīm** d'avant le **mabbūl**, et la *mamlākhāh*, nommée pour la première fois avec lui.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quatre fois : Genèse 10:8 et 10:9, 1 Chroniques 1:10, Michée 5:5 (5:6). *Mamlākhāh* y est compté de même.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נִמְרֹד : étymologie « entièrement inconnue », avec la liste des rapprochements babyloniens.
+- [W. H. Bennett, *Nimrod*, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nimrod), 1911, volume 19, page 703. Pour les lectures de « devant **YHWH** » et de « sortit ʾAshshūř ». Il note que le nom n'a été trouvé dans aucun écrit ancien hors de la Bible.
+- [Talmud de Babylone, *Eruvin* 53a](https://www.sefaria.org/Eruvin.53a), pour l'explication par la rébellion.
 
 ## Source
 

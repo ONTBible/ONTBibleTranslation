@@ -9,19 +9,35 @@
 
 ## Le shém
 
-(*Hām* / הָם) — un lieu de Transjordanie, à ne pas confondre avec [[Ḥām]], le fils de [[Noaḥ]] : ==deux mots distincts en hébreu==, proches en français.
+(*Hām* / הָם) est ==un lieu à l'orient du Yařdén==. Le texte ne le nomme qu'une fois, et il n'explique pas son nom.
+
+Ne le confonds pas avec [[Ḥām]], le fils de [[Noaḥ]]. ==L'hébreu les écrit avec deux lettres différentes== : ici un *h* de souffle, là un *ḥ* venu du fond de la gorge.
 
 ## Ce que le corpus en fait
 
-C'est là que la coalition frappe les [[Zouzim|Zūzīm]]. Le corpus ne le reprend pas. Il fait partie de ==l'itinéraire== que ce chapitre trace avec une précision inhabituelle : ʿAshtəřoth Qařnayim, Hām, Shaweh-Qiryatayim, Séʿīř, ʾÉl Pāʾřān, puis le retour par ʿÉn Mishpāt.
+C'est là que Kədořlāʿomèř et ses alliés frappent les [[Zouzim|Zūzīm]] (Genèse 14:5). Le nom entre dans ==un itinéraire==, que ce chapitre trace étape par étape.
 
-==Six lieux nommés pour une campagne militaire==, dans un livre qui passe des siècles en un verset. C'est la mesure de l'attention que *Bə-řéʾshīth* 14 porte à ce qui s'est réellement passé.
+L'armée descend vers le midi : ʿAshtəřoth Qařnayim, Hām, Shāwéh Qiřyāthayim, la montagne de Séʿīř, jusqu'à ʾÉl Pāʾřān, au bord du désert. Puis elle revient par ʿÉn Mishpāt, et elle frappe encore à Ḥatsətson Tāmāř (14:5-7).
+
+==Huit noms de lieux en trois versets==, dans un livre qui traverse parfois des siècles en une ligne. Le récit tient à ce qu'on puisse suivre la route.
+
+## Où c'était
+
+On ne le sait pas avec certitude. Dans le nord de la Jordanie, une butte ancienne porte le nom de Tell Hām, et beaucoup d'atlas y placent la ville. C'est une proposition, fondée surtout sur le nom.
+
+Les traducteurs grecs, eux, n'ont pas lu un lieu. Le mot *bə-Hām* a les mêmes consonnes que « avec eux », et c'est ce qu'ils ont compris.
 
 ## Voir aussi
 
 Ce qui s'y passe : la défaite des [[Zouzim|Zūzīm]].
 
 À ne pas confondre avec : [[Ḥām]], fils de [[Noaḥ]].
+
+## D'où nous le savons
+
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée *Hām* : un nom de lieu, seulement en Genèse 14:5, inconnu par ailleurs.
+- [W. Ewing, *Ham (2)*, dans l'*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/H/ham-%282%29.html), édition de James Orr, 1939, pour la lecture des traducteurs grecs. L'article ne connaît pas encore de lieu portant ce nom.
+- [*Ham 1*, sur OpenBible.info](https://www.openbible.info/geo/ancient/a7a5f29/ham-1). La page réunit les atlas et dictionnaires qui proposent Tell Hām, et note que l'emplacement reste incertain.
 
 ## Source
 

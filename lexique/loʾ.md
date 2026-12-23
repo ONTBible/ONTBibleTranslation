@@ -101,11 +101,6 @@ la nomination des vivants :
 Le `lo` de ce verset est le second, sans demi-anneau : « comment il le
 nommerait ». Aucune négation là-dedans.
 
-## Voir aussi
-
-*kol*, que *loʾ* nie pour dire « aucun ». *nāʾ*, que *loʾ* ne reçoit jamais.
-*ʾăshèř*, l'autre grand mot-outil du corpus.
-
 ## Ce sur quoi cette fiche repose
 
 Les soixante-deux occurrences du corpus écrit, relevées au témoin, et le
@@ -114,6 +109,11 @@ de *loʾ nāʾ* sont mesurés sur le même corpus. L'interdit est dans *Bə-řé
 la contre-parole dans *Bə-řéʾshīth* 3, la promesse noachide dans *Bə-řéʾshīth* 8.
 ==La négation *ʾal* n'a pas encore sa fiche== : quand elle en aura une, la
 comparaison faite ici devra y répondre.
+
+## Voir aussi
+
+*kol*, que *loʾ* nie pour dire « aucun ». *nāʾ*, que *loʾ* ne reçoit jamais.
+*ʾăshèř*, l'autre grand mot-outil du corpus.
 
 ## Formes
 

@@ -9,31 +9,35 @@
 
 ## Le shém
 
-L'étymologie est débattue, et le corpus maintient les deux lectures plutôt que d'en choisir une.
+Le texte n'explique pas ce nom, alors qu'il explique celui de son fils. On ne sait pas avec certitude ce qu'il veut dire.
 
-La résonance hébraïque la plus forte est celle de *géř* (*géř* / גֵּר) — ==l'étranger résident==, celui qui habite un pays sans y avoir de droits. Le mot vient d'être posé quelques versets plus haut, quand **YHWH** annonce à ʾAvřām que sa descendance sera *géř* dans un pays qui n'est pas le sien.
+On le rapproche souvent d'un verbe arabe, *hajara*, ==partir, quitter un lieu pour un autre==. Hāgāř serait alors ==celle qui s'en va==. L'idée est belle, parce que le récit la montre deux fois sur la route du désert. Mais ce n'est qu'un rapprochement : la Bible n'emploie jamais ce verbe.
 
-L'autre lecture vient de ==Mitsřayim== : *hāgāř*, ==la fugitive==. Les deux disent la même chose sous deux angles, et c'est peut-être pourquoi le texte ne tranche pas : ==celle qui n'est de nulle part==, et qui s'enfuit.
+Un lecteur de l'hébreu entend aussi *géř* (גֵּר), ==l'étranger qui réside== dans un pays sans y avoir de terre. Le mot vient d'être posé juste avant, quand **YHWH** annonce à ʾAvřām que sa descendance sera *géř* « *dans une terre qui n'est pas à eux* » (Genèse 15:13). C'est un écho pour l'oreille, non une étymologie.
 
 ## Ce qu'elle est dans la maison
 
-Elle est **shifḥāh** — attachée à la sphère de [[Sarai|Sāřay]], et c'est cette appartenance qui la rend disponible pour ce qui va se passer. Elle ne change pas de travail quand on la donne à ʾAvřām : elle ==change de sphère==. L'enfant qu'elle portera doit remonter, par-dessus elle, jusqu'à la maîtresse. Le droit familial du Proche-Orient prévoit le cas, avec ses clauses.
+Elle est **shifḥāh** — attachée à la sphère de [[Sarai|Sāřay]], et c'est cette appartenance qui la rend disponible pour ce qui va se passer. Elle ne change pas de travail quand on la donne à ʾAvřām : elle ==change de sphère==. L'enfant qu'elle portera doit compter pour la maîtresse : « *peut-être serai-je bâtie par elle* », dit Sāřay (Genèse 16:2).
 
-Puis elle conçoit, et la hiérarchie se retourne : sa maîtresse ==devient légère== à ses yeux — elle perd de la **kāvōd**. [[Sarai|Sāřay]] l'accable, du verbe *ʿānāh*, ==celui-là même qui décrira l'affliction de Yisřāʾél en [[Mitsřayim]]==. Le corpus construit l'écho à l'envers : la Mitsřīth est affligée par la maison de la promesse avant que la maison de la promesse ne le soit par ==Mitsřayim==.
+Le droit de Babylone connaît ce cas, et même ce qui suit. Une loi de Hammurabi prévoit qu'une épouse donne sa servante à son mari, que celle-ci ait des enfants, puis ==se mette au rang de sa maîtresse==. La maîtresse ne pourra pas la vendre, mais elle pourra la remettre parmi les servantes.
+
+C'est ce qui arrive ici. Elle conçoit, et la hiérarchie se retourne : sa maîtresse ==devient légère== à ses yeux (16:4), elle perd de la **kāvōd**. [[Sarai|Sāřay]] la courbe (16:6), et le verbe est **ʿānāh**, ==celui-là même qui dira l'oppression de Yisřāʾél en [[Mitsřayim]]== (15:13 ; Exode 1:11-12). L'écho est construit à l'envers : la Mitsřīth est affligée par la maison de la promesse avant que la maison de la promesse ne le soit par ==Mitsřayim==.
 
 Et elle s'enfuit.
 
 ## Celle qui nomme YHWH
 
-C'est là que le corpus fait quelque chose qu'il ne refait jamais.
+Le **malʾākh** de **YHWH** la trouve près d'une source, sur la route de Shūř (16:7). C'est la première fois que la Torah montre un **malʾākh**. Il ne vient pas auprès d'ʾAvřām, qui a la promesse, ni auprès de [[Sarai|Sāřay]], qui a la maison. ==Il vient auprès d'elle, qui n'a rien==.
 
-Le **malʾākh** de **YHWH** la trouve près d'une source du désert — première occurrence d'un **malʾākh** dans tout l'ONT. Pas auprès d'ʾAvřām, qui a la promesse. Pas auprès de [[Sarai|Sāřay]], qui a la maison. ==Auprès d'elle, qui n'a rien==.
+Il l'appelle par son nom et par son statut, **shifḥāh** de [[Sarai|Sāřay]], et lui demande d'où elle vient et où elle va. Elle répond qu'elle fuit.
 
-Il l'appelle par son statut — **shifḥāh** de [[Sarai|Sāřay]] — et lui demande d'où elle vient et où elle va. Elle répond qu'elle fuit.
+Puis elle fait ce que personne n'a fait avant elle dans ce récit : ==elle donne un nom à **YHWH**==. « *Et elle appela le* **Shém** *de* **YHWH** *qui lui parlait : Tu es* **ʾÉl Řŏʾī** », l'**ʾÉl** qui me voit (16:13).
 
-Puis elle fait ce qu'aucun patriarche ne fait : elle ==donne un **Shém** à **YHWH**==. Elle l'appelle **ʾÉl Řŏʾī**, ==l'**ʾÉl** qui me voit==. C'est le seul nom divin de tout le corpus donné par un être humain, et il est donné par ==une servante étrangère, sans droits, dans un désert==.
+D'autres nommeront un lieu ou un autel d'après ce que **YHWH** a fait pour eux : ʾAvřāhām sur la montagne (Genèse 22:14), Moshèh après la bataille (Exode 17:15), Gidʿōn (Juges 6:24). Elle, ==c'est lui qu'elle nomme==. Et le texte l'écrit sans commenter : une servante étrangère, au bord d'une source, a dit son nom à celui qui la voyait.
 
-Le texte l'enregistre sans commenter. La règle de l'ONT est de ne pas ajouter ce qu'il tait — mais on peut relever ce qu'il fait : ==il place l'acte de nomination le plus audacieux du corpus dans la bouche de la plus dépourvue==.
+## La seconde route
+
+Le récit la remet au désert quelques chapitres plus loin, avec son fils et une outre vide (Genèse 21). L'eau est finie. Du **shāmayim**, le **malʾākh** de **ʾĔlohīm** l'appelle encore, et cette fois il ne dit que son nom : « *Qu'as-tu, Hāgāř ? Ne crains pas* » (21:17). Le statut n'est plus dans l'appel.
 
 ## Voir aussi
 
@@ -41,7 +45,12 @@ Sa maison : [[Sarai|Sāřay]] dont elle est la **shifḥāh**, [[ʾAvřāhām]],
 
 Ce que son **shém** touche : **ʾÉl Řŏʾī** qu'elle nomme, le **malʾākh** qui la trouve, le *géř* dont elle porte la condition, et ==Bəʾéř laḥay řoʾī==, le puits du Vivant qui me voit.
 
-Ce qui reste à écrire : son récit est en *Bə-řéʾshīth* 16 et 21 ; la couche des shémōth n'y est pas encore portée, et cette fiche sera reprise.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad. Le nom paraît douze fois, toutes dans la Genèse, aux chapitres 16, 21 et 25.
+- [Robert Francis Harper, *The Code of Hammurabi, King of Babylon*](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29), 1904, lois 144 à 146. C'est la loi 146 qui parle de la servante montée au rang de sa maîtresse.
+- Eliezer Ben-Yehuda, *Dictionnaire de la langue hébraïque ancienne et moderne*, à l'entrée *hgr*. Il rapproche le verbe arabe et tient le lien avec le nom pour probable.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée *Hāgāř*. Le lexique ne donne aucun sens pour ce nom.
 
 ## Source
 

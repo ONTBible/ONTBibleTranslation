@@ -8,35 +8,35 @@
 
 ## La phrase qui referme
 
-Fin de la Torah. Un vieil homme parle devant tout le peuple rassemblé. Il vient d'étendre devant eux, sans rien épargner, ce qui attend celui qui tient et celui qui lâche — le fer du ciel, la semelle qui s'use, les noms effacés de dessous les **shāmayim**.
+Fin de la Torah. [[Mosheh|Moshèh]] a cent vingt ans et parle devant tout le peuple rassemblé. Il vient d'étendre devant eux, sans rien épargner, ce qui attend celui qui lâche : le ciel de bronze, la terre de fer, le nom effacé de dessous les **shāmayim**.
 
-Puis il s'arrête, et dit une phrase qui ==referme ce qu'il vient d'ouvrir== : *ha-nistāřoth la-YHWH ʾĔlohénū* (הַנִּסְתָּרֹת לַיהוָה אֱלֹהֵינוּ) — ce qui est voilé est à **YHWH** notre **ʾĔlohīm** — *wə-ha-nigloth lānū ū-lə-vānénū* (וְהַנִּגְלֹת לָׄנׄוּׄ וּׄלְׄבָׄנֵׄיׄנׄוּׄ) — et ce qui est découvert est à nous et à nos fils.
+Puis il s'arrête, et dit une phrase qui ==referme ce qu'il vient d'ouvrir== : *ha-nistāřoth la-YHWH ʾĔlohénū* (הַנִּסְתָּרֹת לַיהוָה אֱלֹהֵינוּ), « *ce qui est voilé est à **YHWH** notre **ʾĔlohīm*** » ; *wə-ha-nigloth lānū ū-lə-vānénū* (וְהַנִּגְלֹת לָׄנׄוּׄ וּׄלְׄבָׄנֵׄיׄנׄוּׄ), « *et ce qui est découvert est à nous et à nos fils* » (Deutéronome 29:28 (29:29)).
 
-Maintenant regarde ce que les scribes ont fait de ce verset-là, et d'aucun autre alentour. Au-dessus de « *lānū ū-lə-vānénū* », « *à nous et à nos fils* », ils ont posé ==dix points==, un par lettre. Le témoin les porte encore ; ils sont dans la ligne ci-dessus, au-dessus des lettres. Personne, dans toute la tradition, n'a jamais su dire avec certitude ce qu'ils signalent.
+Regarde maintenant ce que les scribes ont fait de cette ligne. Au-dessus de « *à nous et à nos fils* », ils ont posé ==dix points==, un par lettre. Ils sont dans l'hébreu ci-dessus. La Bible hébraïque ne porte de tels points qu'en quinze endroits.
 
-==Le verset qui nomme le voilé porte sur lui-même une marque que personne ne sait lire.==
+Personne ne sait avec certitude ce qu'ils disent. Les rabbins en donnaient déjà plusieurs lectures, et ne comptaient pas tous les mêmes lettres. Des savants modernes y voient la marque d'un copiste qui doutait de ces mots.
+
+==Le verset qui nomme le voilé porte sur lui-même une marque dont on a perdu la clé.==
 
 ## Ce que le mot dit
 
-**Nistāř** (*nistāř* / נִסְתָּר) est le ==niphal== de la racine ס־ת־ר (*sāthař*) — la même que **séthèř**, le couvert. Le niphal est la voix moyenne de l'hébreu : ni tout à fait passive, ni tout à fait réfléchie. Et c'est là que tout se joue.
+**Nistāř** (*nistāř* / נִסְתָּר) vient de la racine ס־ת־ר (*sāthař*), la même que **séthèř**, le couvert. Le verbe y est au ==niphal==, une forme de l'hébreu qui dit d'abord ce qu'on fait sur soi-même : *se* cacher, *se* garder. Le passif, « être caché », est venu ensuite.
 
-Un passif français appelle ==quelqu'un qui agit==. Dire d'une chose qu'elle est « cachée », c'est demander aussitôt : cachée par qui, et pourquoi nous la soustrait-on ? ==Le niphal n'appelle personne.== Il dit que la chose ==se dérobe d'elle-même==, sans que nul ne l'ait ôtée du champ.
+La différence compte. En français, « caché » fait aussitôt demander : par qui ? ==Le niphal ne pose pas la question.== Il dit que la chose est hors de vue, et il peut s'arrêter là.
 
-Le témoin le montre ailleurs avec la même forme, et le cas est décisif parce qu'il est banal : « *ha-nishʾāřīm wə-ha-nistāřīm* » (הַנִּשְׁאָרִים וְהַנִּסְתָּרִים), « *ceux qui restent et ceux qui ==se tiennent hors de vue==* » (*Deutéronome* 7:20). Il s'agit d'hommes qui fuient devant une armée. ==Personne ne les a cachés ; ils se sont mis à couvert eux-mêmes.==
+Le Deutéronome emploie la même forme pour des hommes : « *ha-nishʾāřīm wə-ha-nistāřīm mippānèkhā* » (הַנִּשְׁאָרִים וְהַנִּסְתָּרִים מִפָּנֶיךָ), « *ceux qui restent et ceux qui se tiennent hors de ta vue* » (Deutéronome 7:20). Ils fuient devant un peuple qui avance. ==Personne ne les a cachés ; ils se sont mis à couvert eux-mêmes.==
 
-## Une mesure, qui dit la même chose
+## Ce que montre le compte
 
-Le corpus hébreu emploie cette racine ==quatre-vingt-une fois==, et jamais au hasard des formes. Quarante-quatre fois au ==hiphil== — faire se dérober, soustraire une chose au regard. Trente fois au ==niphal== — se dérober. Cinq fois au ==hitpael==, se tenir à couvert. Une fois au piel, une au pual.
+Le texte hébreu emploie cette racine ==quatre-vingt-une fois==. Quarante-quatre fois au ==hiphil==, la forme qui fait agir : soustraire quelque chose au regard. Trente fois au ==niphal== : se dérober, être hors de vue. Les sept autres emplois se partagent entre trois formes rares.
 
-Et ==zéro fois au qal==. La forme simple — celle qui dirait platement « cacher », un sujet et un objet — n'existe nulle part dans le corpus hébreu. Cette racine ne connaît que des modes où ==le sujet et l'objet ne sont pas ceux qu'on croit== : ou bien on fait en sorte que la chose se dérobe, ou bien elle se dérobe seule. C'est un fait de langue, et il décide de la traduction : ==il n'y a pas de verbe « cacher » derrière **nistāř**==.
+La forme simple du verbe ne paraît jamais. Pour dire qu'on cache une chose, l'hébreu passe par le hiphil, et le plus souvent il parle ==d'un visage==. « *Jusques à quand me cacheras-tu ta face ?* » demande un homme qui prie (Psaumes 13:2).
 
-Le grec l'a d'ailleurs entendu ainsi, et c'est la seule fois où il faut le créditer. Sur quarante-quatre rendus de cette racine, la solution majoritaire — près de six sur dix — n'est pas le verbe « cacher » mais *apostrefō*, ==se détourner==. C'est l'idiome du visage qui se retire, non celui de la main qui dissimule. Le verbe « cacher » n'arrive qu'en second, à un quart.
-
-*(Le pont vers la Septante est fort à l'agrégat et faible au mot : on lit ici une répartition, jamais un verset.)*
+Les traducteurs grecs l'ont entendu ainsi. Sur quarante-quatre emplois que nous avons comparés, ils ont écrit vingt-cinq fois *apostrefō*, ==détourner==, et onze fois *kruptō*, « cacher ». Ils voyaient un visage qui se tourne, plus qu'une main qui enfouit.
 
 ## Ce que la traduction doit refuser
 
-==« Les mystères ».== Le mot vient des cultes hellénistiques, où un *mustērion* est un savoir réservé, transmis à des initiés au terme d'une épreuve. ==Il change de mains== : c'est même sa raison d'être, et le prix d'entrée en fait partie. Le **nistāř** ne change jamais de mains — le verset dit qu'il ==appartient== à **YHWH**, et ne dit nulle part qu'on puisse l'acquérir.
+==« Les mystères ».== En grec, *mustēria* est d'abord le nom des rites secrets, comme ceux d'Éleusis : on y est initié, et l'initié reçoit ce que les autres ignorent. ==Le savoir y change de mains.== Le **nistāř**, lui, ne change pas de mains : le verset dit qu'il ==appartient== à **YHWH**, et ne dit nulle part qu'on puisse l'acquérir.
 
 ==« Les choses secrètes ».== Meilleur, et faux quand même : cela suggère un contenu ==qu'on pourrait divulguer==, donc une rétention, donc quelqu'un qui retient. Voir la fiche de **séthèř** : cette racine ne dit pas ce qu'on garde, elle dit ce qui n'est pas dans le champ.
 
@@ -44,23 +44,27 @@ Le grec l'a d'ailleurs entendu ainsi, et c'est la seule fois où il faut le cré
 
 Les **Nistāřōth** sont l'un des quatre modes de la Kənèsèth — celui de la traversée architecturale : le conseil divin, les hiérarchies célestes, les puissances derrière les empires. On croirait donc que ce mode ==lève== le voile, et que son nom désigne ce qui a cessé d'être voilé. ==C'est l'inverse.==
 
-Le verset ne dit pas que le voilé le restera. Il dit ==à qui il appartient==, et cela ==reste vrai après qu'on l'a vu==. Un **ḥozèh** traverse et revient : ce qu'il a vu ne lui est pas ==remis==. Il en garde la charge, non la propriété — et c'est pourquoi le corpus montre les siens sans force, alités, incapables de rendre compte de ce qui vient de passer devant eux.
+Le verset ne dit pas que le voilé le restera. Il dit ==à qui il appartient==, et cela ==reste vrai après qu'on l'a vu==. Celui qui voit traverse et revient : ce qu'il a vu ne lui est pas ==remis==. Il en garde la charge, non la propriété. Dāniyyéʾl le dit après une vision : « *je fus malade des jours entiers* […] *et personne ne comprenait* » (Daniel 8:27).
 
-C'est aussi pourquoi le mode porte ce nom et non *gillūy*. *Gillūy* est un dévoilement, donc ==un état qui a changé==. **Nistāřōth** nomme ce qui ==ne change pas d'état quand on le regarde==.
+C'est aussi pourquoi le mode porte ce nom, et non « apocalypse », qui vient du grec et veut dire ==dévoilement== : un état qui a changé. **Nistāřōth** nomme ce qui ==ne change pas d'état quand on le regarde==.
 
 ## Et il y a un nistāř en dedans
 
-Le mot ne vise pas seulement ce qui est au-dessus. Un homme prie : « *mi-nistāřōth naqqénī* » (מִנִּסְתָּרוֹת נַקֵּנִי), « *==de ce qui m'est voilé==, purifie-moi* » (*Psaumes* 19:13). Il vient de demander, juste avant : les égarements, qui les discerne ?
+Le mot ne vise pas seulement ce qui est au-dessus. Un homme prie : « *mi-nistāřōth naqqénī* » (מִנִּסְתָּרוֹת נַקֵּנִי), « *==de ce qui m'est voilé==, purifie-moi* » (*Psaumes* 19:13). Il vient de demander, juste avant : « *les égarements, qui les discerne ?* »
 
-Il ne parle pas de fautes qu'il dissimulerait — de celles-là il aurait la **daʿath**, et il pourrait les rapporter. Il parle de ==ce qui se dérobe à son propre regard sur lui-même==. Même racine, même structure, même absence d'agent : ==ce n'est pas dissimulé, c'est hors du champ==.
+Il ne parle pas de fautes qu'il dissimulerait — celles-là, il les connaîtrait. Il parle de ==ce qui se dérobe à son propre regard sur lui-même==. Même racine, même structure, même absence d'agent : ==ce n'est pas dissimulé, c'est hors du champ==.
 
 Et six versets plus haut, dans le même chant, le mot paraît une seconde fois : « *wə-ʾén nistāř mé-ḥammāthō* » (וְאֵין נִסְתָּר מֵחַמָּתוֹ), « *et rien ne se dérobe à sa chaleur* », dit du soleil qui sort d'un bout des **shāmayim** et court jusqu'à l'autre. ==Rien ne peut prendre cette position-là devant lui.==
 
-Un chant, deux emplois : ce qui échappe au regard d'un homme sur lui-même, et ce qui n'échappe pas au parcours de la lumière. ==Le **nistāř** est toujours relatif à un regard==, et c'est le regard qui change, jamais la chose. C'est ce que dit déjà le **kəlī** : ce qui décide du régime de perceptibilité n'est pas la chose regardée.
+Un chant, deux emplois : ce qui échappe au regard d'un homme sur lui-même, et ce qui n'échappe pas au parcours de la lumière. ==Le **nistāř** est toujours relatif à un regard.== La chose, elle, n'a pas bougé.
 
-## Ce sur quoi cette fiche repose
+## D'où nous le savons
 
-Les quatre-vingt-une occurrences de la racine dans le témoin hébreu, dont trois seulement donnent le participe substantivé qui fait ce mot : *Deutéronome* 29:28 (29:29), *Deutéronome* 7:20 et *Psaumes* 19:13. Aucun livre du mode des **Nistāřōth** n'est encore écrit dans l'ONT. La fiche devra être reprise quand ils le seront — le mot ne changera pas, mais ce que le corpus en montre, oui.
+- ==Le texte hébreu== du codex de Leningrad : les 81 emplois de la racine, comptés forme par forme. Trois seulement donnent le mot de cette fiche comme un nom : Deutéronome 7:20 et 29:28 (29:29), Psaumes 19:13. Le manuscrit porte les dix points, sur les mots « à nous et à nos fils ».
+- [Gesenius, Kautzsch et Cowley, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/51), 1910. Le niphal est d'abord réfléchi, puis passif (paragraphe 51) ; *nistař*, « se cacher », y sert d'exemple. Les quinze endroits à points sont [au paragraphe 5](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/5), avec l'avis des savants qui y lisent un doute de copiste.
+- [Talmud de Babylone, *Sanhédrin* 43b](https://www.sefaria.org/Sanhedrin.43b). Deux maîtres y expliquent les points de deux façons. Ils comptent aussi une lettre de plus que notre manuscrit.
+- [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%BC%CF%85%CF%83%CF%84%CE%AE%CF%81%CE%B9%CE%BF%CE%BD), à l'entrée μυστήριον : le rite secret, puis le secret en général.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 44 des 81 emplois. Il est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Formes
 

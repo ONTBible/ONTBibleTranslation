@@ -9,19 +9,39 @@
 
 ## Ce que le mot dit
 
-Le grand poème babylonien de la création s'ouvre ainsi : « *lorsque, en haut, le ciel n'était pas encore nommé, et qu'en bas la terre ferme ne portait pas de nom* ». Un lecteur d'aujourd'hui y voit une formule poétique pour dire « au commencement ». Le scribe qui l'écrivait disait autre chose, et très exactement : ==rien n'existait, parce que rien n'était nommé==.
+*Enūma eliš*, le grand poème babylonien de la création, s'ouvre ainsi : « *Quand, en haut, les cieux n'étaient pas encore nommés, et qu'en bas la terre n'avait pas reçu de nom…* ». Un lecteur d'aujourd'hui y voit une jolie façon de dire « au commencement ». Pour le scribe, la phrase dit davantage : ==ce qui n'a pas encore de nom n'est pas encore là==.
 
-C'est le monde dans lequel le corpus hébreu est écrit, et il faut y entrer pour lire ce mot. Un ==shém== (*shém* / שֵׁם) n'est pas une étiquette collée sur une chose déjà là. C'est ce qui fait qu'elle est là — sa place assignée, son office, son entrée dans l'ordre.
+La Bible hébraïque est née dans ce monde, et il faut y entrer pour lire ce mot. Un ==shém== (*shém* / שֵׁם) est d'abord un nom, tout simplement, celui d'un homme, d'une ville, d'un fleuve. Mais ce nom n'est pas une étiquette posée sur une chose déjà prête. Il dit sa place, son office, son entrée dans l'ordre.
 
-Regarde alors la première page autrement. **ʾĔlohīm** sépare la lumière de l'obscurité, puis il ==appelle== la lumière jour et l'obscurité nuit. Ce second geste n'est pas une commodité de vocabulaire : c'est l'achèvement du premier. Séparer trace la frontière ; nommer installe ce qu'elle délimite dans son emploi.
+On ne sait pas d'où vient le mot. Il est ancien : l'akkadien dit *šumu*, l'arabe *ism*, et les savants n'en connaissent pas la racine.
 
-Et regarde ce qu'on donne à faire à l'homme, aussitôt façonné. **YHWH** **ʾĔlohīm** fait défiler devant lui les **nèfèsh** vivants ==pour voir comment il les appellerait, et tout ce que l'**ʾĀdām** appela, c'est son shém==. Ce n'est pas un jeu de vocabulaire confié à un enfant. C'est le premier acte de gouvernement du **tsèlèm** : assigner à chaque être sa place dans le monde dont il a la charge.
+## Séparer, puis nommer
 
-De là, tout le corpus devient lisible. Changer le ==shém== de quelqu'un, ce n'est pas lui trouver un surnom : ==ʾAvřām== devient ==ʾAvřāhām== au moment où sa fonction change, et il n'y a rien de plus à dire — le nom ==est== la fonction. Un homme sans ==shém== n'est pas un anonyme, c'est quelqu'un que l'ordre ne porte pas. Et quand les bâtisseurs de la tour disent ==faisons-nous un shém==, ils n'annoncent pas qu'ils veulent la gloire : ils annoncent qu'ils vont s'assigner eux-mêmes leur place, sans la recevoir. C'est toute leur faute, et elle tient en trois mots.
+Regarde la première page autrement. **ʾĔlohīm** sépare la lumière de l'obscurité, puis il ==appelle== la lumière jour et l'obscurité nuit (Genèse 1:4-5). Le second geste achève le premier. Séparer trace la frontière, nommer installe ce qu'elle délimite.
 
-Le mot désigne aussi, par extension, ce que le renom porte au loin. Les **gibbořīm** d'avant les eaux sont *ʾanshé ha-shém*, « les hommes du ==shém== » : leur nom court, et rien derrière — un ==shém== de démesure, non d'ordre. La distinction est fine et le corpus la tient partout.
+Et regarde ce qu'on donne à faire à l'homme. **YHWH** **ʾĔlohīm** amène devant lui les vivants, « *pour voir comment il les appellerait* ; *et tout ce que l'* **ʾĀdām** *appellerait, chaque* **nèfèsh** *vivant, c'est son* **shém** » (Genèse 2:19). Ce n'est pas un jeu. C'est une part du gouvernement qu'on lui confie.
 
-Un dernier point, qui explique une bizarrerie de la traduction. Le même mot sert de nom propre à l'un des fils de ==Noaḥ==. La casse ne les sépare pas en hébreu, et le corpus ONT mêle les deux sens sur 213 occurrences : c'est pourquoi le balisage de ce mot-là reste un arbitrage verset par verset, réservé à l'auteur, au lieu d'être posé en masse par une machine.
+## Recevoir un shém, ou s'en faire un
+
+De là, d'autres pages s'éclairent. [[ʾAvraham|ʾAvřām]] devient [[ʾAvraham|ʾAvřāhām]], et **YHWH** en donne aussitôt la raison : « *car je te fais père d'une multitude de* **gōyim** » (Genèse 17:5). Son nom change parce que sa charge change.
+
+À l'inverse, Job parle de gens qu'on chasse du pays et les appelle *bəné vəlī shém*, « *des fils sans* **shém** » (Job 30:8). Ce ne sont pas des inconnus. Ce sont des gens à qui personne ne reconnaît une place.
+
+Les bâtisseurs de [[Bāvèl]] disent : « *faisons-nous un* **shém** » (Genèse 11:4). Quelques versets plus loin, **YHWH** dit à ʾAvřām : « *je rendrai grand ton* **shém** » (12:2). ==Les uns se le fabriquent, l'autre le reçoit==, et le récit met les deux phrases presque côte à côte.
+
+## Le renom
+
+Le mot dit aussi ce qui court au loin, la réputation. Les **gibbořīm** d'avant les eaux sont *ʾanshé ha-shém*, « *les hommes du* **shém** » (Genèse 6:4). Leur nom est connu partout, et le texte ne dit pas à quelle place il répond. L'ONT y lit un **shém** de démesure.
+
+## Le même mot pour un homme
+
+==Shém== est aussi le nom propre d'un des fils de [[Noaḥ]]. L'hébreu écrit les deux exactement pareil. L'ONT les distingue pour toi : le nom propre ouvre la fiche de cet homme, [[Shem-fils-de-Noaḥ|Shém]], et le mot d'or ouvre celle-ci.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad : 864 emplois du mot, sans compter le fils de Noaḥ.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée *shém*. La racine y est donnée comme inconnue, avec les mots parents, et le sens de réputation y est classé avec Genèse 11:4 et 12:2.
+- [*The Assyrian Dictionary of the Oriental Institute of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume N, première partie, page 34. Les deux premiers vers d'*Enūma eliš* y sont cités et traduits, au verbe *nabû*, « nommer ».
 
 ## Formes
 

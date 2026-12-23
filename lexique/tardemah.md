@@ -50,6 +50,10 @@ Le mot ne dit donc pas ==une bonne chose==. Il dit ==une chose subie==, et le r�
 
 Le verbe de la même racine, *řādam* (רָדַם), a ==ses sept emplois à lui== — et aucun ne recoupe les sept de la **tařdémāh** : *Shofətīm* 4:21, *Yōnāh* 1:5 et 1:6, *Təhillīm* 76:7, *Mishlé* 10:5, *Daniel* 8:18 et 10:9. C'est *Daniel* 8:18 que l'on cite souvent comme une **tařdémāh** — Daniel tombe étourdi devant celui qui lui parle. ==Le nom n'y est pas== : c'est le verbe, et le témoin ne les confond jamais.
 
+## Voir aussi
+
+L'**ʾishshāh** édifiée pendant la première, la **Bəřīth** conclue pendant la seconde. Le **séthèř**, qui ne juge pas non plus ce qui s'y tient. Et **lāqaḥ**, la saisie qui ne se négocie pas — l'autre mot du corpus pour ce qui vous arrive sans votre accord.
+
 ## Formes
 
 tardemah · tardemat · we-tardemah
@@ -59,7 +63,3 @@ tardemah · tardemat · we-tardemah
 8639 · תַּרְדֵּמָה
 
 Racine : 7290 · *řādam*, ==déclaré à part par le témoin== et non repris ici.
-
-## Voir aussi
-
-L'**ʾishshāh** édifiée pendant la première, la **Bəřīth** conclue pendant la seconde. Le **séthèř**, qui ne juge pas non plus ce qui s'y tient. Et **lāqaḥ**, la saisie qui ne se négocie pas — l'autre mot du corpus pour ce qui vous arrive sans votre accord.

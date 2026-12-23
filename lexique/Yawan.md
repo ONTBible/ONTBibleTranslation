@@ -9,25 +9,37 @@
 
 ## Le shém
 
-(*Yāwān* / יָוָן) est le nom hébreu de ==la Grèce== — plus exactement des Ioniens, les Grecs d'Asie Mineure que le Proche-Orient rencontrait le premier. Le mot et *Iōnia* sont le même nom. Il est fils de [[Yafet|Yèfèth]], dans la table des nations.
+(*Yāwān* / יָוָן), c'est ==la Grèce==. Plus exactement les Ioniens, des Grecs qui vivaient sur la côte de l'Asie Mineure. En grec ancien, leur nom se disait *Iaones*, avec un *w* au milieu, tombé plus tard : *Iāwones*. On y entend *Yāwān*.
 
-## Ce que ce nom fait dans l'ONT
+Les voisins de l'est ont fait pareil. Les Perses disaient *Yaunā* pour tous les Grecs, et les scribes assyriens notaient déjà *Yauna* sous leur roi Tiglath-Piléser III, entre 744 et 727 avant notre ère. ==Un seul peuple de la côte a donné son nom à tous les autres.== D'où vient ce nom au départ, on en discute encore.
 
-Il faut le dire franchement, parce que ce **shém** touche ==la raison d'être du projet==. [[Noaḥ]] formule sur [[Yafet|Yèfèth]] une dotation qui joue de son nom : ==qu'**ʾĔlohīm** l'élargisse==, *yaft*. Le texte dote — et le corpus relève ce que l'histoire en a fait.
+## Ce que le texte en fait
 
-L'élargissement de [[Yafet|Yèfèth]], accompli dans la lignée de ==Yāwān==, ==deviendra le filtre hellénistique qui absorbe l'ontologie hébraïque au lieu de l'habiter==. Ce qui devait s'étendre pour servir la structure de [[Shem-fils-de-Noaḥ|Shém]] est venu ==la recouvrir==.
+Dans la table des nations, Yāwān est fils de [[Yafet|Yèfèth]] (*Genèse* 10:2). Il a quatre fils : [[ʾElishah|ʾĔlīshāh]], [[Tarshish|Tařshīsh]], [[Kittīm]] et [[Dodanim|Dodānīm]] (*Genèse* 10:4). C'est d'eux que sortent « *les îles des **gōyim*** », au verset suivant : des gens de la mer.
 
-## Le recouvrement que l'ONT existe pour défaire
+Ensuite, on le croise au loin. *Ézéchiel* 27:13 le montre au marché de Tsoř, où il échange des objets de bronze et des êtres humains. En *Joël* 4:6 (3:6), un reproche est fait aux gens de Tsoř et de Tsīdon : ils ont vendu les enfants de Yəhūdāh aux *Yəwānīm*, pour les éloigner de leur pays. *Ésaïe* 66:19 le range parmi les îles lointaines qui n'ont pas entendu parler de **YHWH**.
 
-C'est exactement le critère de l'ONT : un texte entre dans le corpus s'il pense en hébreu, il en sort s'il a absorbé ==des catégories helléniques==, fût-il d'auteur juif. Le nom de ==Yāwān== est donc, dans ce corpus, ==le nom de ce qu'il faut découvrir==. Non pas un ennemi : un ==recouvrement==. La différence compte — l'ONT n'écarte pas la Grèce par hostilité, il écarte une grille de lecture qui empêche de voir ce que le texte hébreu dit.
+Puis il se rapproche. *Zacharie* 9:13 dresse les fils de Tsiyyōn contre les fils de Yāwān. Et *Daniel* 8:21 en fait un royaume : le bouc velu de la vision, « *c'est le **mèlèkh** de Yāwān* ».
 
-Et le corpus tient les deux faits ensemble sans les concilier : ==la dotation était bonne, et l'histoire l'a retournée==. Il ne dit pas que [[Noaḥ]] s'est trompé.
+## Ce que ce nom touche dans l'ONT
+
+[[Noaḥ]] a dit de [[Yafet|Yèfèth]] : « *qu'**ʾĔlohīm** élargisse [[Yafet|Yèfèth]], et qu'il demeure dans les tentes de [[Shem-fils-de-Noaḥ|Shém]]* » (*yaft ʾĔlohīm lə-Yèfèth* / יַפְתְּ אֱלֹהִים לְיֶפֶת), *Genèse* 9:27. Le texte s'arrête là. ==Il ne dit rien de ce que l'histoire en a fait.==
+
+L'ONT, lui, regarde cette histoire. Le grec est devenu la langue des lettrés, puis celle dans laquelle on a lu l'hébreu. Avec la langue sont venues ses manières de penser. Des mots comme « âme » ou « justice » sont arrivés jusqu'à nous chargés de sens grecs, et ==ils se sont posés sur les mots hébreux comme une couche de peinture==.
+
+C'est cette couche que l'ONT cherche à enlever. Voilà pourquoi il choisit ses livres en demandant s'ils pensent en hébreu. Ce choix est le sien, pas celui de la table des nations. Et ce n'est pas un procès de la Grèce : dans la table, Yāwān est un fils parmi les autres, et la parole dite sur son père est une bonne parole.
 
 ## Voir aussi
 
-Sa maison : [[Yafet|Yèfèth]] son père, [[Noaḥ]] son grand-père.
+Sa maison : [[Yafet|Yèfèth]] son père, [[Noaḥ]] son grand-père. Ses fils : [[ʾElishah|ʾĔlīshāh]], [[Tarshish|Tařshīsh]], [[Kittīm]], [[Dodanim|Dodānīm]].
 
-Ce que son **shém** touche : la dotation de [[Yafet|Yèfèth]], les tentes de [[Shem-fils-de-Noaḥ|Shém]], et le critère qui décide de ce qui entre dans le corpus.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît onze fois, de la *Genèse* à *Daniel*, et le peuple, *Yəwānīm*, une fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יָוָן : les Ioniens, la Grèce, avec l'ancienne forme grecque et les formes perse, assyrienne et égyptienne.
+- [Karen Radner et Alexander Vacek, « The Settlement of Yauna », *Journal of Hellenic Studies*, 142](https://doi.org/10.1017/S007542692200012X), 2022, p. 65-99 : les deux lettres assyriennes du règne de Tiglath-Piléser III (744-727), et le débat sur l'origine du nom.
+- [Jona Lendering, « Yaunâ », *Livius*](https://www.livius.org/articles/people/yauna/) : le nom perse des Grecs, dès l'inscription de Behistun, vers 520 avant notre ère.
+- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : « *de Javan viennent l'Ionie et tous les Grecs* ». On le lisait donc déjà ainsi au premier siècle.
 
 ## Source
 

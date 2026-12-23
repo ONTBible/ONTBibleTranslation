@@ -30,10 +30,12 @@ pour le voir.
     bèn-méʾāh shānāh    fils de cent ans         un centenaire
     bəné hā-ʾādām      fils de l'ʾādām          l'humanité entière
     bəné hā-ʾĕlohīm   fils d'ʾĔlohīm           les êtres du Conseil Divin
+    bin laylāh        fils d'une nuit          une plante poussée en une nuit
 
-Lisez la colonne de droite. ==Un veau n'est pas le fils du bétail.== Un
-centenaire n'est le fils de rien du tout. Et les êtres du Conseil Divin ne sont
-pas nés.
+Lisez la colonne de droite. ==Un veau n'est pas le fils d'un troupeau.== Un
+centenaire n'est pas le fils de ses années. La plante qui donne de l'ombre à
+Yōnāh n'a pas de père : « *fils d'une nuit elle fut, fils d'une nuit elle périt* »
+(*Jonas* 4:10).
 
 La construction dit chaque fois la même chose : ==celui-ci relève de cet
 ensemble-là==. *Bén* pose une appartenance, et le contexte dit laquelle — une
@@ -44,9 +46,13 @@ maison, une espèce, une classe d'âge, un ordre céleste. La filiation est
 
 [[ʾAvřām]] n'a pas d'enfant. Il le dit à **YHWH** de la façon la plus nue qui
 soit — « *je m'en vais sans enfant* » — et il nomme celui qui héritera à sa place :
-*bèn-mèshèq béthī*, ==l'héritier de ma maison==, qui est [[ʾĔlīʿèzèř]].
-Le mot qu'il emploie pour désigner ce non-fils est *bén*. Il dit ==fils de ma
-maison== pour parler de l'homme qui héritera ==faute de fils==.
+*bèn-mèshèq béthī* (*Genèse* 15:2), qui est [[ʾĔlīʿèzèř]]. Le mot *mèshèq* ne paraît
+qu'ici, et son sens se devine : on comprend « l'héritier de ma maison ».
+
+Le verset suivant le redit sans énigme : « *et voici, un fils de ma maison hérite
+de moi* » (*vèn béthī yōřésh ʾothī* / בֶּן בֵּיתִי יוֹרֵשׁ אֹתִי). Le mot qu'il
+emploie pour ce non-fils est *bén*. Il dit ==fils de ma maison== pour parler de
+l'homme qui héritera ==faute de fils==.
 
 C'est là qu'on touche la chose. [[ʾAvřām]] ne fait pas un jeu de mots
 malheureux : il emploie ==le mot exact==. [[ʾĔlīʿèzèř]] est bien un *bén* — il
@@ -83,21 +89,28 @@ plus. Sa fiche est voisine, et elle montre la scène où les deux se relaient.
 Tenez les deux ensemble : *yèlèd* regarde ==vers l'arrière==, vers le fait
 d'être né. *Bén* regarde ==vers le haut et autour==, vers ce dont on relève.
 
-## Ce sur quoi cette fiche repose
+## Un des plus vieux mots de la maison
 
-*Bə-řéʾshīth* 6 pour les *bəné hā-ʾĕlohīm*, *Bə-řéʾshīth* 11 pour les *bəné
-hā-ʾādām*, *Bə-řéʾshīth* 15 pour [[ʾĔlīʿèzèř]] et le *ben-bayit*, *Bə-řéʾshīth* 16 et 17
-pour l'âge dit en filiation, *Bə-řéʾshīth* 19 pour [[Bèn-ʿAmmī]]. Les généalogies de
-*Bə-řéʾshīth* 5, 10 et 11 en portent la masse.
-Ce mot traverse tout le corpus et il en est l'un des plus fréquents : cette
-fiche devra être reprise chaque fois qu'un livre nouveau le fera travailler
-ailleurs — et en particulier le jour où *bén ʾādām* deviendra un titre.
+Les langues voisines l'ont presque toutes : *bn* en phénicien et à Ougarit,
+*binu* en akkadien, *ibn* en arabe. L'araméen dit *bař*, avec un *ř* que personne
+n'explique tout à fait.
+
+On l'a rapproché du verbe *bānāh*, bâtir : le fils serait ce qui bâtit la maison.
+L'idée est belle, et la langue ne la prouve pas. Les deux mots peuvent être nés
+chacun de leur côté.
 
 ## Voir aussi
 
 *bath*, son exact pendant féminin. *ʾāv*, qui fait le même travail par l'autre
 bout. *yèlèd*, l'enfanté. *bayith*, la maison dont on est le *bén*. *tōlədoth*,
 la formule qui structure les listes. **shém**, qui fait exister ce que la liste nomme.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît près de 5 000 fois. Pour les emplois du tableau : *Ecclésiaste* 2:7 et *Genèse* 15:3, 17:12, 18:7, 17:17, 11:5, 6:2, puis *Jonas* 4:10.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בֵּן. Ils y classent la filiation, puis le membre d'un peuple, d'un groupe, d'une espèce, puis l'âge. Le lien avec « bâtir » y est dit possible, sans trace en hébreu. À l'entrée מֶשֶׁק, ils disent que le sens est conjecturé.
+- Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, à l'entrée בֵּן, pour les langues voisines. Il juge le lien avec « bâtir » probable, et le *ř* araméen difficile à expliquer.
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume B, page 242, à l'entrée *binu*, « fils ». On l'y trouve surtout dans des listes de mots, des poèmes et des noms ; le mot courant est *māru* (volume M/1).
 
 ## Formes
 

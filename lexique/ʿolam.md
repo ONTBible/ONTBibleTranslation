@@ -6,175 +6,78 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
-## Ce qu'on t'a appris, et qui est faux
 
-Ouvre n'importe quelle Bible française. Là où l'hébreu écrit ==**ʿōlām**==
-(*ʿōlām* / עוֹלָם), tu liras « éternel », « éternité », « à jamais », « les
-siècles ». Parfois « le monde ».
+## Le bout qu'on ne voit pas
 
-Aucune de ces traductions n'est proche. Et ce n'est pas une nuance de
-vocabulaire : ==c'est le mot qui commande la façon dont tout le corpus pense le
-réel==, et le traduire ainsi rend une bonne partie du reste illisible.
+Ouvre une Bible française. Là où l'hébreu écrit ==**ʿōlām**== (*ʿōlām* / עוֹלָם), tu liras « éternel », « à jamais », « les siècles ». Ces mots parlent d'un temps sans fin. L'hébreu parle souvent d'un temps plus proche de nous : ==un temps dont on ne voit pas le bout==.
 
-Alors reprenons depuis la racine.
+Regarde ce que le mot mesure. Un esclave refuse de partir libre ; son maître lui perce l'oreille contre la porte, et « *il le servira* lə-ʿōlām » (*Exode* 21:6). Cela dure une vie d'homme. Ḥannāh promet son petit garçon à la maison de **YHWH** : « *il restera là* ʿad ʿōlām » (*1 Samuel* 1:22). Une vie encore. Puis le regard s'élargit : « *une génération s'en va, une génération vient, et l'**ʾèřèts** tient* lə-ʿōlām » (*Ecclésiaste* 1:4).
 
-## La racine ne parle pas du temps
+L'esclave, l'enfant et la terre ne durent pas le même temps. Mais pour celui qui parle, ==la fin est hors de vue== dans les trois cas.
 
-Elle est *ʿālam* (עָלַם), et elle veut dire : ==être caché, être dissimulé,
-être voilé à la perception==.
-Pas « être loin ». Pas « durer ». ==Être soustrait au regard.==
+## Un mot qui regarde aussi en arrière
 
-Regarde ce que la même racine donne ailleurs, tu verras qu'elle est constante :
+Le même mot sert pour ce qui est derrière nous. « *Souviens-toi des jours d'*ʿōlām » (*Deutéronome* 32:7), dit [[Moshèh]] au peuple, et il ajoute aussitôt : interroge ton père, interroge tes anciens. Ce ne sont pas des jours éternels. Ce sont ==les jours que plus personne ici n'a vus==.
 
-- *ʿèlèm* (עֶלֶם) — un jeune homme. Pourquoi ? Parce que c'est l'âge où l'on
-  est ==encore caché==, où ce qu'on va devenir n'est pas encore manifeste.
-- *ʿalmāh* (עַלְמָה) — une jeune femme, ==celle qui n'a pas encore rendu
-  visible== ce qu'elle porte. C'est le mot d'*Ésaïe* 7:14, et tout le débat
-  autour de ce verset vient de là : il ne dit pas la virginité, qui se dit
-  *bəthūlāh* (בְּתוּלָה). Il dit ==le non-encore-manifesté==.
-- *nèʿĕlām* (נֶעֱלָם) — ce qui se dérobe, ce qu'on ne parvient pas à saisir.
+« *Portes, levez vos têtes ; levez-vous, ouvertures de* ʿōlām » (*Psaumes* 24:7). Les portes sont si anciennes que nul ne se rappelle quand on les a posées. Et le roi de **kāvōd** entre par là.
 
-Trois mots, un seul geste : ==ce qui n'est pas donné au regard==.
+## D'où vient le mot : on en discute
 
-## Le renversement : ce n'est pas un lieu, c'est un rapport
+L'hébreu a un verbe écrit avec les mêmes lettres, ==être caché==. Une chose « *est cachée aux yeux* » de l'assemblée (*Lévitique* 4:13). La sagesse « *est cachée aux yeux de tout vivant* » (*Job* 28:21).
 
-Voilà le pas difficile, et si tu le franchis tu as le mot entier.
+Des savants en tirent le nom : **ʿōlām**, ce serait le temps caché. D'autres le rapprochent d'un mot akkadien, *ullu*, qui dit ce qui est éloigné. ==Personne n'a tranché.== L'ONT lit le mot avec la première image, parce qu'elle s'accorde avec les versets, et elle le dit comme une lecture.
 
-Nous entendons spontanément « **ʿōlām** » comme ==une chose== : un domaine, un
-au-delà, un temps immense. Quelque chose qui serait là, quelque part, et qu'on
-pourrait pointer du doigt.
+On ajoute souvent à cette famille *ʿalmāh* (עַלְמָה), la jeune femme d'*Ésaïe* 7:14, et *ʿèlèm* (עֶלֶם), le jeune homme. Les dictionnaires les rangent ailleurs : une autre racine, ==être dans la force de l'âge==, que l'arabe garde dans *ghulām*, le garçon. Les lettres se ressemblent, l'histoire des mots n'est pas la même.
 
-Ce n'est pas ça. ==**ʿŌlām** n'est pas ce qu'on regarde. C'est le fait qu'on regarde
-et que quelque chose se dérobe.==
+## La colline
 
-Prends l'image la plus simple. Tu es sur une colline, tu regardes au loin, et il
-y a un point où ta vue s'arrête. Ce point n'existe pas « là-bas » : il n'y a rien
-à cet endroit précis, aucune ligne tracée dans le paysage. Ce point n'existe que
-==dans la relation entre ton œil et le paysage==. Change d'œil, monte plus haut,
-et il se déplace.
+Tu es sur une colline et tu regardes au loin. Il y a un endroit où ta vue s'arrête. Aucune ligne n'est tracée là-bas dans le paysage : ==cette limite n'existe que pour ton œil==. Monte plus haut, elle recule.
 
-C'est exactement ça. L'invariant tient en une phrase, et il vaut la peine d'être
-appris par cœur :
+C'est ainsi que l'ONT entend **ʿōlām** :
 
-> ==**ʿŌlām** est toujours fonction du regard, jamais objet du regard.==
+> ==Il dépend toujours de celui qui regarde.==
 
-## Trois conséquences, et elles surprennent
+On comprend alors un verset difficile. « *Il a mis l'*ʿōlām *dans leur cœur, sans que l'**ʾādām** puisse trouver l'œuvre que l'**ʾĔlohīm** a faite, du commencement à la fin* » (*Ecclésiaste* 3:11). L'homme porte en lui un temps dont il ne tient aucun des deux bouts. ==Il sait qu'il y a plus loin, et il n'y voit pas.==
 
-==Il faut être deux.== Un ==**ʿōlām**== n'existe que dans une relation : quelqu'un qui
-perçoit, quelque chose qui se dérobe. Retire celui qui regarde et le mot n'a plus
-d'objet — non que la chose cesse d'exister, mais elle cesse d'être ==nommable
-comme **ʿōlām**==.
+On comprend aussi ce qui arrive au **nāvīʾ**. Quand il voit ce que les autres ne voient pas, le monde n'a pas changé. C'est la limite de son regard qui a reculé.
 
-==Il n'est pas le même pour tous.== Une même réalité peut être dans l'==**ʿōlām**==
-pour l'un et hors de l'==**ʿōlām**== pour l'autre, ==selon ce que le regardant est
-constitué pour voir==. La différence n'est pas dans la chose. Elle est dans le
-vase qui regarde.
+## Ce que le grec en a fait
 
-C'est ce qui décrit exactement ce qui arrive au **nāvīʾ** : dans la vision, ce
-n'est pas le monde qui s'ouvre — ==c'est son seuil qui se déplace==. Ce qui était
-dans l'==**ʿōlām**== devient manifeste. ==L'**ʿōlām** n'a pas bougé. Le regardant, si.==
+Les traducteurs grecs ont rendu le mot par *aiōn*, trois fois sur quatre. Chez Homère, *aiōn* est la durée d'une vie : c'est ce qui quitte le guerrier quand il meurt. Le choix était bon.
 
-==Et les « deux **ʿōlām** » ne sont pas deux mondes.== La tradition tardive parlera de
-l'*ʿōlām ha-zèh* et de l'*ʿōlām ha-bāʾ*, ce monde-ci et le monde à venir, et cette
-opposition a fini par ressembler à deux étages superposés — ici-bas, l'au-delà.
-Ce ne sont pas deux lieux. Ce sont ==deux régimes de visibilité== : ce qui est
-présentement accessible, et ce qui excède le seuil.
+Mais avant ces traducteurs, Platon avait pris le même mot pour autre chose : ==ce qui ne change jamais==, dont le temps n'est que l'image mobile. Celui qui lit la Bible grecque avec Platon en tête y voit deux mondes, le temps d'un côté, l'éternité de l'autre. L'hébreu n'avait qu'un horizon.
 
-## Ce que le grec a cassé, et comment
-
-Les traducteurs grecs ont rendu ==**ʿōlām**== par *aiōn*, un mot chargé de philosophie
-platonicienne où il désigne la durée éternelle de l'intelligible, par opposition
-au temps changeant du sensible.
-Trois dégâts en sont sortis, et ils sont encore dans nos Bibles :
-
-- ==on a spatialisé== — *aiōn* est devenu « monde », puis en latin tantôt
-  *saeculum*, tantôt *mundus*, et l'on s'est mis à lire ==**ʿōlām**== comme un lieu ;
-- ==on a rendu le temps infini== — « éternité » au sens d'une durée sans limite
-  est une catégorie grecque. L'hébreu, lui, pense ==ce qui dépasse la mémoire
-  vive==, pas l'infini ;
-- ==on a fabriqué un dualisme== — visible contre invisible, temps contre
-  éternité, ici-bas contre au-delà. Deux substances séparées, là où l'hébreu
-  n'avait que ==deux états d'un même rapport==.
-
-## Trois versets où ça se vérifie
-
-*Ecclésiaste* 3:11 — « *il a mis l'==ʿōlām== dans leur cœur* ».
-
-Si ==**ʿōlām**== voulait dire « le monde », la phrase est banale. S'il voulait dire
-« l'éternité », c'est une jolie abstraction. Mais s'il désigne ==la structure du
-dérobement==, alors la phrase devient précise et un peu terrible : ce qui est
-déposé dans le cœur de l'homme, c'est ==la conscience que quelque chose lui
-échappe toujours==. Il est constitué pour savoir qu'il y a un ==**ʿōlām**==, et
-constitué pour ne pas en atteindre les bouts.
-
-*Deutéronome* 32:7 — « *souviens-toi des jours d'==ʿōlām==* ».
-
-Non pas « des jours éternels », ce qui ne veut rien dire. ==Les jours qui se
-dérobent à la mémoire== : ceux que plus personne ne peut avoir vus.
-
-*Psaumes* 24:7 — « *ouvrez-vous, portes de l'==ʿōlām==* ».
-
-Si ==**ʿōlām**== était un lieu, ses portes seraient des murs percés. S'il est un
-seuil de perception, ses portes sont ==des points de basculement== — et ce que
-le roi de **Kāvōd** franchit là n'est pas une frontière de territoire.
+Plus tard, l'hébreu des rabbins a fait dire à **ʿōlām** ==« le monde »==. Ils parlent de *ʿōlām ha-zèh*, ce monde-ci, et de *ʿōlām ha-bāʾ*, le monde qui vient. Dans la Bible hébraïque, ce sens ne se trouve pas de façon sûre.
 
 ## Un être peut en recevoir un
 
-Voici l'emploi qui déroute le plus, et qui découle pourtant directement de tout
-ce qui précède.
+Voici un emploi propre à l'ONT. ==Aucun verset ne le dit avec ce mot== ; c'est une lecture, et il faut la prendre pour telle.
 
-On dit d'un être qu'il a un ==**ʿōlām**==, ou qu'il n'en a pas. Le ==**ʿōlām**== d'un être,
-c'est ==la forme sous laquelle il devient perceptible== — son espace d'apparaître,
-la manière dont il s'inscrit dans ce qui se voit.
+L'**ʿōlām** d'un être, c'est la forme sous laquelle il se laisse voir. Un **malʾākh** paraît comme un homme, comme un feu, comme un vent : « *il fait de ses **malʾākhīm** des vents, de ses serviteurs un feu qui flambe* » (*Psaumes* 104:4). Aucune de ces formes n'est à lui. Il la reçoit avec sa mission, et il la rend après.
 
-Et le corpus dit qu'un **malʾākh** ==n'a pas d'**ʿōlām** à lui==. Il paraît tantôt
-comme un feu, tantôt comme un vent, tantôt comme un homme — non parce qu'il
-change de forme, mais parce qu'==aucune forme ne lui appartient==. Elle lui est
-assignée avec la mission : « *il fait de ses **malʾākhīm** des vents, de ses
-serviteurs une flamme de feu* » (*Psaumes* 104:4). Le verbe est *ʿāsāh*, faire — et
-c'est **YHWH** qui fait, à l'envoi.
+## Son premier emploi
 
-Ça se tient parfaitement avec l'invariant. Si ==**ʿōlām**== est ce qui règle la
-visibilité, alors ==n'avoir pas d'**ʿōlām** propre==, c'est n'avoir rien qui soit
-perceptible de soi-même : il faut qu'on t'en donne un pour que tu paraisses, et
-tu le rends après.
-C'est aussi pourquoi [[Moshèh]] ne voit qu'un dos. On ne peut voir d'un ==**ʿōlām**==
-emprunté que le ==**ʿōlām**== — jamais celui qui s'en est vêtu.
+L'homme est chassé du Jardin pour qu'il n'étende pas la main vers l'arbre de la Vie, « *qu'il n'en mange et ne vive* lə-ʿōlām » (*Genèse* 3:22).
 
-Et c'est ce qui rend mesurable ce que fait la troisième strate des modes de
-présence : ==celui-là ne rend pas le sien==.
+Les Bibles écrivent « éternellement », et l'on croit à un cadeau qu'on lui retire. Lis la phrase avec l'horizon : vivre ==dans l'état où il vient de se mettre==, sans en voir le bout. La porte qui se ferme peut aussi être une protection.
 
-## Son premier emploi, et il est terrible
+## Comment l'ONT l'écrit
 
-Chassé du Jardin, l'homme l'est pour qu'il n'étende pas la main vers l'arbre de
-la Vie et ne vive *le-==ʿōlām==* (*Genèse* 3:22).
-Presque toutes les Bibles écrivent « éternellement », et l'on comprend alors une
-faveur qu'on lui retire. Lis le mot pour ce qu'il dit, et la phrase se retourne :
-vivre ==au-delà de ce que le regard peut atteindre==, ==dans l'état où il vient
-de se mettre==, sans terme visible et sans sortie.
+Quand **ʿōlām** est lié à un autre mot, l'ONT garde le groupe entier en hébreu : *bəřīth-ʿōlām*, *lə-dořoth-ʿōlām*, *ʿad-ʿōlām*, *mé-ʿōlām*.
 
-La porte qu'on ferme n'est pas une punition qui reprend un cadeau. C'est ce qui
-empêche un état d'être ==sans horizon==.
-
-## La règle d'écriture, et pourquoi elle est stricte
-
-Quand ==**ʿōlām**== entre dans un construit, le vault translittère ==le groupe
-entier== plutôt que d'en traduire la moitié :
-
-    bəřīth-ʿōlām · ʾăḥuzzath-ʿōlām · lə-dořoth-ʿōlām · ʿad-ʿōlām · lə-ʿolām · mé-ʿōlām
-
-Couper le construit reviendrait à rendre en français le mot qui porte justement
-ce que le français ne sait pas dire. Et une *bəřīth-==ʿōlām==* cesse alors d'être
-un « contrat éternel » — une affirmation sur la structure du temps — pour
-redevenir ce qu'elle est : ==un engagement dont on ne verra pas le terme==, fait
-à des gens qui savent qu'ils vont mourir.
+Une *bəřīth-ʿōlām* n'est donc pas un « contrat éternel ». C'est ==un engagement dont on ne verra pas le terme==, donné à des gens qui savent qu'ils vont mourir.
 
 ## Voir aussi
 
-**malʾākh**, qui n'en a pas et en reçoit un. **nāvīʾ**, dont le seuil se déplace.
-[[Moshèh]], qui n'en voit que le dos. **kāvōd**, dont les portes s'ouvrent.
-**bəřīth**, dont la durée se mesure par ce mot. Et la ḥuqqāh des quatre modes de
-présence, où les emplois travaillent tous ensemble.
+**malʾākh**, qui reçoit sa forme avec sa mission. **nāvīʾ**, dont la limite recule. **kāvōd**, pour qui les vieilles portes se lèvent. **bəřīth**, dont la durée se dit par ce mot.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 438 fois, comptées une par une, dont 143 dans les *Psaumes*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à la racine עלם. Ils séparent trois racines : être caché ; la jeunesse ; la longue durée, passée ou à venir.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux entrées עוֹלָם et עֶלֶם. Il donne les deux origines proposées, « caché » et l'akkadien *ullu*, met la jeunesse à part, et note que le mot n'a jamais le sens de « monde » dans la Bible, sauf peut-être en *Ecclésiaste* 3:11.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *aiōn* 308 fois sur 414, *aiōnios* 101 fois. Il est automatique ; on s'y fie pour un compte d'ensemble.
+- [Platon, *Timée*, 37d](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DTim.%3Asection%3D37d), où le temps est l'image mobile de l'*aiōn*. Pour le sens ancien, celui d'une vie : [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B1%E1%BC%B0%CF%8E%CE%BD), à l'entrée αἰών.
 
 ## Formes
 

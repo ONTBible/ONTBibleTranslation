@@ -71,10 +71,6 @@ La forme la plus fréquente est ==nue== — 122 emplois sur 237. Le reste porte 
 préposition attachée : *bə-* « dans », *le-* « vers, pour », ou l'article *ha-*
 de la question, celle qu'on pose à qui revient.
 
-## Formes
-
-shalom · be-shalom · le-shalom · ha-shalom · we-shalom · shelomi
-
 ## Ne pas confondre
 
 ==ʾAvshālōm== (אַבְשָׁלוֹם) ==n'est pas une forme de ce mot== dans le corpus : c'est
@@ -85,6 +81,10 @@ relève de la couche des **shémōth**, non de cette fiche.
 *(Le piège n'est pas théorique : une conversion en masse du mot vers sa forme
 balisée l'aurait emporté. La distinction est notée ici pour que la prochaine
 passe la trouve écrite.)*
+
+## Formes
+
+shalom · be-shalom · le-shalom · ha-shalom · we-shalom · shelomi
 
 ## Source
 
