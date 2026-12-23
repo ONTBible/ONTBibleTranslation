@@ -14,9 +14,9 @@ Les fragments araméens de Qumrân écrivent le nom avec un *h* au début. Ils n
 
 Le Talmud a presque la même. Il nomme Sīḥōn et ʿŌg, deux rois que Mosheh a vaincus, « *fils d'ʾĂḥiyyāh, fils de Shamḥazaʾy* ». On y reconnaît Shemiḥazah, le père de nos deux frères. ==Le nom avait donc survécu dans deux mondes qui ne se lisaient pas.== L'ONT garde les deux formes.
 
-## Ce que le corpus en fait
+## Deux façons de lire, un seul personnage
 
-Ce qu'on en dit vaut pour [[Hahyah]] — c'est le même *gibbāř*, frère d'[[ʾOhyah]]. Cette fiche existe pour que le lecteur qui rencontre l'une des deux formes ==trouve l'autre== et comprenne pourquoi il y en a deux.
+C'est le même *gibbāř*, le frère d'[[ʾOhyah]] : celui qui rêve d'un jardin, et que son rêve réveille. Son histoire se lit sous l'autre forme de son nom, [[Hahyah]]. ==Quatre lettres sans voyelles se prononcent de deux façons, et aucune ne peut être écartée.==
 
 ## Voir aussi
 
