@@ -62,7 +62,7 @@ QAMETS_QATAN_LEMMAS = {"3605", "3606"}
 # Exceptions lexicales au calcul syllabique, sur le PREMIER qamets du radical :
 #   bāttīm (בַּיִת) garde un qamets long devant le dagesh ;
 #   les pluriels des ségolés en o gardent le o en syllabe ouverte (shorāshīm).
-FIRST_QAMETS_EXCEPTIONS = {"1004 b": "ā", "8328": "o", "6944": "o", "2320": "o", "168": "o"}
+FIRST_QAMETS_EXCEPTIONS = {"1004 b": "ā", "8328": "o", "6944": "o", "2320": "o", "168": "o", "3379": "ā"}
 # Une lecture minoritaire (moins de 3 % des occurrences) n'est pas un doute.
 MINOR_SHARE = 0.03
 # (lemme du préfixe, lemme du radical) : prépositions composées du dictionnaire.
