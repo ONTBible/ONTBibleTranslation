@@ -25,7 +25,9 @@ Le même mot sert pour ce qui est derrière nous. « *Souviens-toi des jours d'
 
 L'hébreu a un verbe écrit avec les mêmes lettres, ==être caché==. Une chose « *est cachée aux yeux* » de l'assemblée (*Lévitique* 4:13). La sagesse « *est cachée aux yeux de tout vivant* » (*Job* 28:21).
 
-Des savants en tirent le nom : **ʿōlām**, ce serait le temps caché. D'autres le rapprochent d'un mot akkadien, *ullu*, qui dit ce qui est éloigné. ==Personne n'a tranché.== L'ONT lit le mot avec la première image, parce qu'elle s'accorde avec les versets, et elle le dit comme une lecture.
+Des savants en tirent le nom : **ʿōlām**, ce serait le temps caché. D'autres le rapprochent d'un mot akkadien, *ullu*, qui dit ce qui est éloigné. ==Personne n'a tranché.==
+
+La première image s'accorde bien avec les versets qu'on vient de lire. Rashi, au onzième siècle, l'entendait dans l'*Ecclésiaste* (3:11), où le mot est écrit sans vav : ce qui est caché, dit-il, parce que l'homme ne connaît pas le jour de sa mort. Ibn Ezra, un peu plus tard, n'est pas de cet avis. Pour lui, le mot ne dit jamais que le temps et la durée.
 
 On ajoute souvent à cette famille *ʿalmāh* (עַלְמָה), la jeune femme d'*Ésaïe* 7:14, et *ʿèlèm* (עֶלֶם), le jeune homme. Les dictionnaires les rangent ailleurs : une autre racine, ==être dans la force de l'âge==, que l'arabe garde dans *ghulām*, le garçon. Les lettres se ressemblent, l'histoire des mots n'est pas la même.
 
@@ -33,13 +35,13 @@ On ajoute souvent à cette famille *ʿalmāh* (עַלְמָה), la jeune femme d
 
 Tu es sur une colline et tu regardes au loin. Il y a un endroit où ta vue s'arrête. Aucune ligne n'est tracée là-bas dans le paysage : ==cette limite n'existe que pour ton œil==. Monte plus haut, elle recule.
 
-C'est ainsi que l'ONT entend **ʿōlām** :
+Les premiers versets le montraient. L'**ʿōlām** de l'esclave s'arrête avec sa vie, et celui de l'**ʾèřèts** va bien plus loin. Le mot n'a pas de longueur à lui :
 
 > ==Il dépend toujours de celui qui regarde.==
 
 On comprend alors un verset difficile. « *Il a mis l'*ʿōlām *dans leur cœur, sans que l'**ʾādām** puisse trouver l'œuvre que l'**ʾĔlohīm** a faite, du commencement à la fin* » (*Ecclésiaste* 3:11). L'homme porte en lui un temps dont il ne tient aucun des deux bouts. ==Il sait qu'il y a plus loin, et il n'y voit pas.==
 
-On comprend aussi ce qui arrive au **nāvīʾ**. Quand il voit ce que les autres ne voient pas, le monde n'a pas changé. C'est la limite de son regard qui a reculé.
+Un récit montre cette limite qui bouge. Une ville est encerclée, et un garçon a peur. ʾĔlīshāʿ, le **nāvīʾ**, lui dit : ceux qui sont avec nous sont plus nombreux. Puis il prie : « ***YHWH**, ouvre ses yeux, et qu'il voie* ». Et le garçon voit la montagne pleine de chevaux et de chars de feu (*2 Rois* 6:16-17). Le mot **ʿōlām** n'est pas dans ce récit. Mais rien n'a changé dans le paysage : ==c'est la limite de son regard qui a reculé==.
 
 ## Ce que le grec en a fait
 
@@ -49,17 +51,17 @@ Mais avant ces traducteurs, Platon avait pris le même mot pour autre chose : ==
 
 Plus tard, l'hébreu des rabbins a fait dire à **ʿōlām** ==« le monde »==. Ils parlent de *ʿōlām ha-zèh*, ce monde-ci, et de *ʿōlām ha-bāʾ*, le monde qui vient. Dans la Bible hébraïque, ce sens ne se trouve pas de façon sûre.
 
-## Un être peut en recevoir un
+## Ce qui se tient devant nous sans qu'on le voie
 
-Voici un emploi propre à l'ONT. ==Aucun verset ne le dit avec ce mot== ; c'est une lecture, et il faut la prendre pour telle.
+Un **malʾākh** aussi peut être là sans qu'on sache qui il est. Mānōaḥ parle avec l'un d'eux et l'invite à manger, car « *il ne savait pas que c'était le **malʾākh** de **YHWH*** » (*Juges* 13:16). Il le comprend plus tard, quand l'autre monte dans la flamme (13:20-21).
 
-L'**ʿōlām** d'un être, c'est la forme sous laquelle il se laisse voir. Un **malʾākh** paraît comme un homme, comme un feu, comme un vent : « *il fait de ses **malʾākhīm** des vents, de ses serviteurs un feu qui flambe* » (*Psaumes* 104:4). Aucune de ces formes n'est à lui. Il la reçoit avec sa mission, et il la rend après.
+Un psaume dit : « *il fait de ses **malʾākhīm** des vents, de ses serviteurs un feu qui flambe* » (*Psaumes* 104:4). Un commentaire juif ancien en tire qu'ils changent sans cesse d'aspect : « *parfois des hommes, parfois des femmes, parfois des vents* ». Ici non plus, le mot **ʿōlām** n'est pas écrit. Mais c'est la même limite, ==celle de l'œil qui regarde==.
 
 ## Son premier emploi
 
 L'homme est chassé du Jardin pour qu'il n'étende pas la main vers l'arbre de la Vie, « *qu'il n'en mange et ne vive* lə-ʿōlām » (*Genèse* 3:22).
 
-Les Bibles écrivent « éternellement », et l'on croit à un cadeau qu'on lui retire. Lis la phrase avec l'horizon : vivre ==dans l'état où il vient de se mettre==, sans en voir le bout. La porte qui se ferme peut aussi être une protection.
+Les Bibles écrivent « éternellement », et l'on croit à un cadeau qu'on lui retire. Ibn Ezra prévient pourtant, à propos de cet arbre : **lə-ʿōlām** ne veut pas dire « pour toujours », et il cite l'esclave et le petit garçon de Ḥannāh. L'homme aurait vécu très longtemps, sans qu'on en voie le bout. Ramban, lui, comprend une vie sans fin : si l'homme mangeait de l'arbre, la parole « *tu mourras* » (2:17) ne tiendrait plus. ==Le verset ne choisit pas entre les deux.==
 
 ## Comment l'ONT l'écrit
 
@@ -69,7 +71,7 @@ Une *bəřīth-ʿōlām* n'est donc pas un « contrat éternel ». C'est ==un 
 
 ## Voir aussi
 
-**malʾākh**, qui reçoit sa forme avec sa mission. **nāvīʾ**, dont la limite recule. **kāvōd**, pour qui les vieilles portes se lèvent. **bəřīth**, dont la durée se dit par ce mot.
+**malʾākh**, qu'on ne reconnaît pas toujours. **nāvīʾ**, qui voit plus loin que les autres. **kāvōd**, pour qui les vieilles portes se lèvent. **bəřīth**, dont la durée se dit par ce mot.
 
 ## D'où nous le savons
 
@@ -78,6 +80,9 @@ Une *bəřīth-ʿōlām* n'est donc pas un « contrat éternel ». C'est ==un 
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux entrées עוֹלָם et עֶלֶם. Il donne les deux origines proposées, « caché » et l'akkadien *ullu*, met la jeunesse à part, et note que le mot n'a jamais le sens de « monde » dans la Bible, sauf peut-être en *Ecclésiaste* 3:11.
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *aiōn* 308 fois sur 414, *aiōnios* 101 fois. Il est automatique ; on s'y fie pour un compte d'ensemble.
 - [Platon, *Timée*, 37d](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DTim.%3Asection%3D37d), où le temps est l'image mobile de l'*aiōn*. Pour le sens ancien, celui d'une vie : [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B1%E1%BC%B0%CF%8E%CE%BD), à l'entrée αἰών.
+- [Rashi](https://www.sefaria.org/Rashi_on_Ecclesiastes.3.11) et [Ibn Ezra](https://www.sefaria.org/Ibn_Ezra_on_Ecclesiastes.3.11) sur *Ecclésiaste* 3:11 : le caché pour l'un, la durée pour l'autre.
+- [Ibn Ezra sur *Genèse* 3:6](https://www.sefaria.org/Ibn_Ezra_on_Genesis.3.6) et [Ramban sur *Genèse* 3:22](https://www.sefaria.org/Ramban_on_Genesis.3.22), pour l'arbre de la Vie.
+- [*Bəřéshīth Rabbah* 21:9](https://www.sefaria.org/Bereishit_Rabbah.21.9), un commentaire juif ancien de la *Genèse*, pour les **malʾākhīm** qui changent d'aspect.
 
 ## Formes
 

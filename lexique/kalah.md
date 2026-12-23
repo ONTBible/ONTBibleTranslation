@@ -21,7 +21,9 @@ Longtemps après, un autre ouvrage arrive à son terme : la tente que les fils d
 - Genèse 2:2 : *wa-yəkhal ʾĔlohīm … məlaʾkhtō*, « *et* **ʾĔlohīm** **kālāh** *… son ouvrage* ».
 - Exode 40:33 : *wa-yəkhal Moshèh ʾèth ha-məlāʾkhāh*, « *et* [[Mosheh|Moshèh]] **kālāh** *l'ouvrage* ».
 
-C'est le même verbe et le même nom. Et dès le verset suivant, la **kāvōd** de **YHWH** remplit la demeure. L'ONT y entend un écho voulu : la tente est achevée avec les mots du monde.
+C'est le même verbe et le même nom. Et dès le verset suivant, la **kāvōd** de **YHWH** remplit la demeure.
+
+Un peu plus haut, [[Mosheh|Moshèh]] a vu tout l'ouvrage, « *et voici* », et il a béni ceux qui l'ont fait (Exode 39:43). Voir, puis bénir : c'est ce que fait **ʾĔlohīm** à la fin de la première page (Genèse 1:31 et 2:3). Un commentaire juif ancien, le *Midrash Tanḥuma*, mettait déjà ces versets côte à côte. Pour lui, la tente vaut la création du monde. ==Elle est achevée avec les mots du monde.==
 
 ## L'autre versant du mot
 
@@ -43,9 +45,10 @@ Un mot de la même famille, *killāyōn*, dit l'usure et la ruine : les yeux qui
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y paraît 204 fois et le nom 21 fois. Les deux versets mis côte à côte sont Genèse 2:2 et Exode 40:33.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y paraît 204 fois et le nom 21 fois. Les versets mis côte à côte sont Genèse 1:31 à 2:3, Exode 39:43 et 40:33.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כָּלָה : pour le verbe, « être complet, à sa fin, fini, accompli, dépensé », puis, à la forme intensive, « achever » et « détruire » ; pour le nom, « achèvement, destruction complète ».
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée כלה : la même famille en ougaritique (« finir ») et en akkadien (*kalû*, « cesser »).
+- [*Midrash Tanḥuma*, *Pəqūdé* 2](https://www.sefaria.org/Midrash_Tanchuma,_Pekudei.2) : la tente y est comparée à la création, jour après jour, verset contre verset.
 
 ## Source
 

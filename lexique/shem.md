@@ -31,7 +31,7 @@ Les bâtisseurs de [[Bāvèl]] disent : « *faisons-nous un* **shém** » (Genè
 
 ## Le renom
 
-Le mot dit aussi ce qui court au loin, la réputation. Les **gibbořīm** d'avant les eaux sont *ʾanshé ha-shém*, « *les hommes du* **shém** » (Genèse 6:4). Leur nom est connu partout, et le texte ne dit pas à quelle place il répond. L'ONT y lit un **shém** de démesure.
+Le mot dit aussi ce qui court au loin, la réputation. Les **gibbořīm** d'avant les eaux sont *ʾanshé ha-shém*, « *les hommes du* **shém** » (Genèse 6:4). Leur nom est connu partout, et le texte ne dit pas à quelle place il répond. Un maître ancien, Rabbi Aḥa, s'en étonnait, le verset de Job à la main : ce sont des gens « *sans* **shém** », et tu les appelles « *les hommes du* **shém** » ? Il répond par un jeu sur les lettres, *shém*, le nom, et *shāmam*, dévaster : ce sont « *ceux qui ont dévasté le monde* ». ==Un grand nom, et le vide derrière lui.==
 
 ## Le même mot pour un homme
 
@@ -42,6 +42,7 @@ Le mot dit aussi ce qui court au loin, la réputation. Les **gibbořīm** d'avan
 - ==Le texte hébreu== du codex de Leningrad : 864 emplois du mot, sans compter le fils de Noaḥ.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée *shém*. La racine y est donnée comme inconnue, avec les mots parents, et le sens de réputation y est classé avec Genèse 11:4 et 12:2.
 - [*The Assyrian Dictionary of the Oriental Institute of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume N, première partie, page 34. Les deux premiers vers d'*Enūma eliš* y sont cités et traduits, au verbe *nabû*, « nommer ».
+- [*Bereshit Rabbah*, 26, 7](https://www.sefaria.org/Bereshit_Rabbah.26.7), le grand recueil des anciens maîtres sur la Genèse, pour la parole de Rabbi Aḥa. [Rashi](https://www.sefaria.org/Rashi_on_Genesis.6.4) la reprend au onzième siècle.
 
 ## Formes
 

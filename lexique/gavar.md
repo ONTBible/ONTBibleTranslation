@@ -13,7 +13,9 @@
 
 C'est ainsi que **gāvař** (*gāvař* / גָּבַר) entre dans la Bible. ==L'emporter, avoir le dessus.== Quatre fois en sept versets, comme des vagues.
 
-C'est aussi la racine du **gibbōř**, le puissant. Or les **gibbořīm** viennent de paraître, au chapitre d'avant (*Genèse* 6:4). L'ONT entend un écho entre les deux : ==les eaux font maintenant ce que faisaient ces hommes==. Le texte ne le dit pas ; il donne seulement les deux mots, l'un après l'autre.
+C'est aussi la racine du **gibbōř**, le puissant. Or les **gibbořīm** viennent de paraître, au chapitre d'avant (*Genèse* 6:4). Jusque-là, la racine n'a servi que pour eux. ==Le mot de leur force devient celui des eaux.==
+
+Le texte ne le souligne pas. Mais les rabbins du Talmud l'écoutaient de cette oreille. Le **řaʿ** des hommes était « grand », *řabbāh* (6:5) ; et c'est le « grand » *təhōm*, *təhōm řabbāh*, qui s'ouvre (7:11). « *Par le grand ils ont gâté, par le grand ils furent jugés.* »
 
 ## Une balance
 
@@ -52,6 +54,7 @@ Relis alors la page du **mabbūl**. Les eaux passaient par-dessus les plus haute
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 25 emplois du verbe y sont lus un par un. Cinq sont dans la *Genèse*, dont quatre dans le récit des eaux.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גָּבַר : être fort, prévaloir, dit des ennemis, des eaux, des bénédictions et du **ḥèsèd**. Ils rapprochent l'arabe *jabara*, contraindre.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée גבר. La racine est aussi araméenne, arabe et éthiopienne ; l'akkadien *gapāru* veut dire « l'emporter ».
+- [Talmud de Babylone, *Sanhédrin* 108a](https://www.sefaria.org/Sanhedrin.108a.10), pour le mot « grand » dit des hommes, puis des eaux.
 
 ## Formes
 

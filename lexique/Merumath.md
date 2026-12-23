@@ -19,7 +19,9 @@ Le jeune homme voudrait le remettre à sa place, mais il est trop lourd. Il va c
 
 Regarde ce qui est debout maintenant. La tête vient d'une pierre, le corps d'une autre. ==Et on l'appelle toujours Merumath.==
 
-Un **shém**, dans le monde hébreu, dit ce qu'une chose est et la place qu'elle tient. Celui-ci se déplace avec un ciseau, en une matinée. L'ONT y lit la moquerie du livre : ==c'est l'ouvrier qui décide où est le dieu==.
+Un **shém**, dans le monde hébreu, dit ce qu'une chose est et la place qu'elle tient. Celui-ci se déplace avec un ciseau, en une matinée.
+
+Le livre s'en moque lui-même. En chemin, [[ʾAvřāhām]] pense à son père : n'est-il pas plutôt « *un dieu pour ses dieux* », puisque ce sont ses outils qui les font exister (3:3) ? Rentré à la maison, il le lui dit en face : les dieux sont bénis par toi, « *puisque tu es un dieu pour eux, puisque tu les as faits* » (4:3). ==C'est l'ouvrier qui décide où est le dieu.==
 
 ## Ce que le nom cache peut-être
 
@@ -33,7 +35,7 @@ Deux savants, en 1918, ont proposé d'y retrouver l'hébreu *ʾèvèn məřūmā
 
 ## D'où nous le savons
 
-- [*Apocalypse d'Abraham*, traduction d'Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapitre 1, pour tout le récit. Le slavon écrit *Marumafa* ; Kulik rétablit *Mar-Umath(a)*.
+- [*Apocalypse d'Abraham*, traduction d'Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapitre 1, pour tout le récit, et chapitres 3 et 4 pour ce qu'en dit ʾAvřāhām. Le slavon écrit *Marumafa* ; Kulik rétablit *Mar-Umath(a)*.
 - [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page 36, note, pour la lecture « pierre de tromperie ».
 - [Andrei Orlov, « The Gods of My Father Terah », *Journal for the Study of the Pseudepigrapha*, 18](https://www.marquette.edu/maqom/terah123.pdf), 2008, p. 48-50. Il montre que le livre appelle ces statues des « corps », et que Tèřaḥ y joue le rôle d'un créateur.
 

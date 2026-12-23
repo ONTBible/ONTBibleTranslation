@@ -61,11 +61,17 @@ verbe.
 
 Les savants en discutent. Les uns voient un seul verbe derrière la flèche, la pluie
 et l'enseignement ; d'autres comptent trois racines qui se sont mises à sonner
-pareil. L'ONT suit les premiers, et ce qui suit est sa lecture.
+pareil.
 
-> ==Ce qui tombe du ciel et ce qui montre la direction sont le même mot, parce
-> que c'est le même mouvement : quelque chose part de là-haut et arrive
-> précisément ici.==
+Le rapprochement, en tout cas, est ancien. Le Talmud explique le nom de la pluie par
+celui de l'enseignement : *yōřèh*, parce qu'elle *mōřèh*, parce qu'elle apprend aux
+gens à réparer leurs toits et à rentrer leurs récoltes. Et *Hōshéaʿ* emploie le verbe
+au milieu d'un vers de semailles et de moisson : **YHWH** viendra, « *et il* yořèh
+*la **tsèdèq** pour vous* » (*Osée* 10:12). La fera-t-il pleuvoir ? L'enseignera-t-il ?
+Le verset laisse entendre les deux.
+
+> ==Quelque chose part de là-haut et arrive précisément ici. La pluie fait cela,
+> et celui qui montre la direction aussi.==
 
 ### Et la première moitié du verset ne se tranche pas
 
@@ -119,10 +125,15 @@ un chemin qu'on montre.
 
 Le mot français dit quelqu'un qui ==possède un savoir== et le transmet. On
 mesure sa compétence à ce qu'il sait, et l'on peut savoir beaucoup sans avoir
-rien vécu. L'ONT comprend le **mōřèh** depuis la **daʿath** — le connaître ==par participation==,
-celui qui suppose d'avoir été à l'intérieur de ce qu'on connaît.
+rien vécu.
 
-D'où l'invariant :
+L'hébreu met le **mōřèh** à côté de la **daʿath**. « *À qui enseignera-t-il* (yōřèh) *la* déʿāh *?* »,
+demande *Yəshaʿyāhū* (*Ésaïe* 28:9), avec un mot de la même famille. Et les lèvres du
+**kohén** « *gardent la **daʿath*** » quand on cherche la *tōřāh* à sa bouche
+(*Malachie* 2:7). Or ce connaître-là se dit aussi de l'**ʾādām** et de Ḥawwāh, son
+**ʾishshāh** (*Genèse* 4:1). C'est connaître ==pour s'être approché==, non pour avoir lu.
+
+Autrement dit :
 
 > ==Un **mōřèh** qui ne voit pas donne la carte d'un territoire qu'il n'a pas
 > visité.==
@@ -187,8 +198,12 @@ ce qu'il faut affronter.
 
 ## Sa place parmi les cinq
 
-L'ONT lit cinq dimensions dans le **nāvīʾ**, et celle-ci est ==celle qui reste après
-lui==. Le **məvasséř** porte au dehors, le **ḥozèh** pénètre ce qui est voilé, le
+Shəmūʾél, au moment de céder la conduite du peuple à un roi, lui promet encore une chose :
+« *je vous enseignerai le chemin qui est **tōv** et droit* » (*1 Samuel* 12:23). C'est
+le verbe du **mōřèh**, dans la bouche d'un **nāvīʾ**.
+
+L'ONT range donc l'enseignement parmi les cinq tâches qu'elle compte au **nāvīʾ**, et
+celle-ci est ==celle qui reste après lui==. Le **məvasséř** porte au dehors, le **ḥozèh** pénètre ce qui est voilé, le
 **řoʿèh** conduit. Le **mōřèh** ==construit ce qui durera== : des gens capables
 de recevoir, et donc de transmettre à leur tour.
 
@@ -198,6 +213,7 @@ de recevoir, et donc de transmettre à leur tour.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées ירה, מוֹרֶה, אֵלוֹן et תּוֹרָה. Ils donnent au verbe les sens de jeter, puis de montrer, et rendent le nom de l'arbre par « le térébinthe du maître ». Ils rapportent l'avis de Frants Buhl, qui séparait trois racines, et jugent ses preuves insuffisantes.
 - [John C. Reeves, « The Meaning of *Moreh Ṣedeq* in the Light of 11QTorah », *Revue de Qumrân*](https://web.archive.org/web/20260122104000/http://pages.charlotte.edu/john-reeves/wp-content/uploads/sites/521/2013/04/reeves-rq-1988.pdf), 1988, p. 287-290. Il réunit les avis sur l'origine du titre, et cite la Vulgate d'*Osée* 10:12 et de *Joël* 2:23.
 - ==La Septante== de *Genèse* 12:6, lue dans la [traduction anglaise de Brenton](https://biblehub.com/sep/genesis/12.htm) : « the high oak ».
+- [Talmud de Babylone, *Taʿanit* 6a](https://www.sefaria.org/Taanit.6a.2), pour le nom de la pluie expliqué par l'enseignement.
 
 ## Source
 

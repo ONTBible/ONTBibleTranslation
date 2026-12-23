@@ -17,7 +17,11 @@ Tout est là. ==Le *boqèř* (בֹּקֶר), c'est l'heure où les visages se di
 
 Le mot paraît dès la première page : « *et il y eut un soir, et il y eut un matin* » (*Genèse* 1:5). La formule revient six fois, toujours dans cet ordre.
 
-L'ordre surprend. Nous commençons la journée au réveil. Le texte la fait passer par la nuit d'abord. Chaque jour va ==de ce qu'on ne voit plus vers ce qu'on voit de nouveau==. L'ONT y entend un petit rappel du récit entier, qui va des Ténèbres à la Lumière.
+L'ordre surprend. Nous commençons la journée au réveil. Le texte la fait passer par la nuit d'abord. Chaque jour va ==de ce qu'on ne voit plus vers ce qu'on voit de nouveau==.
+
+Ibn Ezra, au douzième siècle, l'entendait dans les deux noms. *ʿÈřèv*, le soir : les formes s'y *mêlent*. *Boqèř*, c'est l'inverse : on peut alors *distinguer* une forme d'une autre.
+
+C'est aussi l'ordre de la page entière : le *ḥoshèkh* au deuxième verset, la lumière au troisième. On demanda un jour à un sage du Talmud pourquoi, dans un troupeau, les chèvres marchent devant et les brebis derrière. Les chèvres du pays sont noires, les brebis sont blanches. Il répondit : « *comme à la création du monde : d'abord l'obscurité, ensuite la lumière* ».
 
 ## L'heure où quelque chose arrive
 
@@ -52,6 +56,8 @@ Reste ce que chacun peut vérifier. On n'examine pas un troupeau la nuit.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Boqèř* y paraît 214 fois, dont 19 dans la *Genèse*. Les sept emplois de *biqqéř* sont lus un par un.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בקר : le matin, « du sens de fendre, percer, comme l'aube perce la nuit ». Ils précisent que le mot vise le moment où le matin vient, plutôt que la matinée qui dure.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée בקר : l'arabe *baqara*, « fendre ». Klein écrit « probablement » pour le passage de là à l'aube et à l'examen.
+- [Ibn Ezra sur *Genèse* 1:5](https://www.sefaria.org/Ibn_Ezra_on_Genesis.1.5), pour le soir où les formes se mêlent et le matin où on les distingue.
+- [Talmud de Babylone, *Shabbat* 77b](https://www.sefaria.org/Shabbat.77b.8), pour les chèvres et les brebis. La couleur des bêtes vient des commentateurs du passage.
 
 ## Formes
 

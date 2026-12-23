@@ -24,7 +24,9 @@ La *Genèse* donne deux lignées, celle de [[Qayin]] au chapitre 4 et celle de [
 
 Pourquoi ? Beaucoup de chercheurs pensent qu'une même liste ancienne a circulé sous deux formes, et que la *Genèse* a gardé les deux. C'est possible. Le texte, lui, ne s'explique pas.
 
-Pour le lecteur, l'effet est là. ==Les deux familles portent presque les mêmes noms, et ne racontent pas la même histoire.== L'une finit sur un chant de vengeance. L'autre mène à [[Noaḥ]]. L'ONT y voit une façon de dire que l'humanité reste une.
+Pour le lecteur, l'effet est là. ==Les deux familles portent presque les mêmes noms, et ne racontent pas la même histoire.== L'une finit sur un chant de vengeance. L'autre mène à [[Noaḥ]].
+
+Elles viennent pourtant du même homme (*Genèse* 4:1 et 4:25), et un maître ancien les a vues se rejoindre. Rabbi Abba bar Kahana dit que [[Naʿamah|Naʿămāh]], la fille de [[Lamekh-fils-de-Metoushael|Lèmèkh]] le vengeur, devint l'**ʾishshāh** de [[Noaḥ]], le fils de l'autre. D'autres maîtres n'étaient pas d'accord. ==Pour Rabbi Abba, les deux familles sont montées dans la même arche.==
 
 ## Ce que l'on sait de lui
 
@@ -43,6 +45,7 @@ Le nom voisin : [[Qayin]].
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît six fois : cinq dans *Genèse* 5, une dans *1 Chroniques* 1:2.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 131 à 138, pour le lien avec Qayin et pour la comparaison des deux listes.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קֵינָן, pour la divinité d'Arabie du sud.
+- [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), le grand recueil des anciens maîtres sur la Genèse : Naʿămāh, femme de Noaḥ selon l'un, une autre Naʿămāh selon ses collègues.
 
 ## Source
 

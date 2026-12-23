@@ -23,7 +23,7 @@ Un autre verset le dit de nous : **YHWH** « *se souvint qu'ils étaient* bās�
 
 Nous pensons volontiers l'homme en morceaux : un corps, et quelque chose dedans. Lis plutôt ce chant : « *ma* **nèfèsh** *a soif de toi, mon* bāsāř *languit après toi* » (Psaumes 63:2). Les deux ont soif de la même chose, en même temps.
 
-Le ==bāsāř==, c'est ==toi, en tant que tu es palpable et mortel==. La **nèfèsh**, c'est toi en tant que tu es vivant, et les bêtes en sont une aussi. L'ONT lit donc deux façons de dire l'être entier, et non deux étages.
+Le ==bāsāř==, c'est ==toi, en tant que tu es palpable et mortel==. La **nèfèsh**, c'est toi en tant que tu es vivant, et les bêtes en sont une aussi. Un autre chant fait pareil : « *ma* **nèfèsh** *languit après les parvis de* **YHWH**, *mon* **lév** *et mon* bāsāř *crient vers* **ʾÉl** *vivant* » (Psaumes 84:3). ==Le chanteur change de mot, et c'est toujours lui, tout entier.==
 
 ## Mon os et mon bāsāř
 
@@ -41,7 +41,7 @@ Le texte ne dit jamais d'un **malʾākh** qu'il est ==bāsāř==. Celui qui parl
 
 La frontière n'est pourtant pas dessinée partout au même trait : les deux **malʾākhīm** reçus chez [[Lot|Lōt]] mangent son pain (Genèse 19:3). Le texte ne l'explique pas.
 
-L'ONT en tire une lecture, et elle vaut comme lecture. Ce qui n'a pas de ==bāsāř== ne meurt pas ; il ne peut donc pas non plus traverser la mort. ==Il faut un bāsāř pour changer quelque chose à la condition de ce qui meurt.==
+La *Bəřīth Ḥădāshāh* en tire la suite. Ceux qui se relèvent d'entre les morts « *ne peuvent plus mourir, car ils sont égaux aux* **malʾākhīm** » (Luc 20:36) : un **malʾākh** ne meurt donc pas. Et de Yéshūaʿ il est écrit : « *puisque les enfants ont en commun le sang et la chair, lui aussi y a pris part, de la même façon, afin que par la mort il rende impuissant celui qui tient le pouvoir de la mort* » (Hébreux 2:14). ==Il fallait un bāsāř pour entrer dans la mort, et pour y changer quelque chose.==
 
 ## Voir aussi
 
@@ -52,6 +52,7 @@ L'ONT en tire une lecture, et elle vaut comme lecture. Ce qui n'a pas de ==bās�
 - ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît 270 fois. Quatre versets le portent à côté de **malʾākh** : aucun ne le dit de lui.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בָּשָׂר. Ils rangent les emplois ainsi : la viande, le corps, la parenté, l'homme fragile devant Dieu, tout ce qui vit.
 - [Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary%2C_%D7%91%D6%B8%D6%BC%D7%A9%D6%B8%D7%82%D7%A8), 1987. Le même mot se retrouve en araméen et en ougaritique ; en arabe, *bashar* désigne la peau, puis l'être humain.
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, édition de la Society of Biblical Literature : Luc 20:36 et Hébreux 2:14.
 
 ## Formes
 

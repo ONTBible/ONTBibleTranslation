@@ -28,7 +28,7 @@ Les domaines sont délimités, les luminaires règlent les temps, chaque domaine
 
 Chez les voisins, un dieu ne se repose pas n'importe où : il se repose ==dans son temple==. Dans le grand poème de [[Bāvèl]], les dieux remercient leur roi en lui bâtissant un sanctuaire, et ils disent : « *nous y trouverons le repos* ». L'hébreu parle de même. **YHWH** dit de Tsiyyōn : « *c'est ici mon lieu de repos pour toujours, ici je siégerai* » (Psaumes 132:14).
 
-Se reposer, pour un roi, c'est donc ==prendre place et gouverner==. Beaucoup de lecteurs voient ainsi dans la première page l'entrée en service d'un ==Temple==, qui est le monde entier. *Genèse* 1 n'emploie pas le mot : c'est une lecture, et l'ONT la suit.
+Se reposer, pour un roi, c'est donc ==prendre place et gouverner==. Beaucoup de lecteurs voient ainsi dans la première page l'entrée en service d'un ==Temple==, qui est le monde entier. *Genèse* 1 n'emploie pas le mot. Mais Ésaïe le dit presque : « *les **shāmayim** sont mon trône, et l'**ʾèřèts** mon marchepied ; quelle est la maison que vous me bâtiriez, et quel est le lieu de mon repos ?* » (Ésaïe 66:1). L'ONT suit cette lecture.
 
 ## Un pluriel qui agit seul
 

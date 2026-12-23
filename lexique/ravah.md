@@ -30,7 +30,7 @@ Deux fois au commencement, trois fois après le **mabbūl**. ==Le monde recommen
 
 Entre les deux, il y a les grandes eaux. Et le texte écrit : *wa-yiřbū ha-mayim*, « *les eaux devinrent nombreuses* », deux fois de suite (*Genèse* 7:17-18).
 
-C'est le même verbe. ==Ce n'est plus la vie qui remplit la terre, c'est l'eau.== Le texte ne fait pas de remarque. L'ONT y entend un retournement : le mot qui avait peuplé le monde sert maintenant à le vider.
+C'est le même verbe. ==Ce n'est plus la vie qui remplit la terre, c'est l'eau.== Le texte ne fait pas de remarque, mais suis le verbe. Entre la peine de [[Ḥawwah|Ḥawwāh]] (3:16) et la sortie de l'arche (8:17), il ne sert qu'aux eaux. Ensuite il est rendu aux bêtes, puis à [[Noaḥ]]. ==Le mot qui avait peuplé le monde a servi à le vider, puis à le repeupler.==
 
 ## « Multiplier, je multiplierai »
 

@@ -17,7 +17,10 @@ Au sixième jour, l'**ʾèřèts** fait sortir trois sortes de vivants (*Genèse
 - Le *řèmès*, ce qui se meut au ras du sol.
 - La *ḥayyāh* de l'**ʾèřèts**, les bêtes du dehors.
 
-Nous rangerions les bêtes par ressemblance. Ici, on dirait qu'on les range ==selon la façon de vivre== : tout près de nous, sous nos pieds, au loin. L'ONT le lit ainsi, parce que la *bəhémāh* est ensuite, dans tant de versets, celle qu'on possède et qu'on mène.
+Comment sont-elles rangées ? Le verset ne le dit pas, et on l'explique de deux façons.
+
+- ==Selon la place== : tout près de nous, sous nos pieds, au loin. Car la *bəhémāh* est ensuite, dans tant de versets, celle qu'on possède et qu'on mène : « *ta* bəhémāh ».
+- ==Selon la nourriture==. C'est la réponse de Ramban, au treizième siècle : la *bəhémāh* mange l'herbe, la *ḥayyāh* mange de la chair. Et il est vrai que la *Tōřāh* compte aussi le cerf et la gazelle parmi la *bəhémāh* (*Deutéronome* 14:4-5).
 
 Le mot peut s'élargir. Quand la bête sauvage n'est pas nommée à côté, il la comprend aussi : le lion est « *un **gibbōř** parmi la* bəhémāh » (*Proverbes* 30:30).
 
@@ -70,6 +73,7 @@ Ce sont les derniers mots (*ū-vəhémāh řabbāh* / וּבְהֵמָה רַב�
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 190 fois, dont 31 dans le *Lévitique* et 21 dans la *Genèse*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בהמה : tous les vivants autres que l'homme, ou les grands animaux face aux oiseaux et aux rampants ; et surtout le bétail, « possédé et employé par l'homme ». Rarement les bêtes sauvages. Leur liste donne les versets.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux entrées בהמה et בהמות : l'ougaritique *bhmt*, « bétail » ; et *bəhémōth* comme pluriel du même mot. [Ben-Yehuda](https://www.sefaria.org/Ben_Yehuda_Dictionary) le conteste et rapporte l'explication par l'égyptien.
+- [Ramban, *Commentaire de la Genèse*, 1:24](https://www.sefaria.org/Ramban_on_Genesis.1.24), treizième siècle, pour les bêtes rangées selon ce qu'elles mangent.
 
 ## Formes
 

@@ -27,12 +27,14 @@ Quant à l'origine du mot, ==on ne la connaît pas==. On l'a rapproché d'un ver
 
 ## Le monde à l'envers, puis à l'endroit
 
-L'ONT lit ce récit comme une création défaite, puis refaite. Le vocabulaire y invite.
+Relis ces chapitres avec la première page sous les yeux. ==La création s'y défait, puis elle est refaite==, et ce sont les mêmes mots.
 
 - Le *təhōm* du deuxième verset de la Genèse revient (7:11).
 - **ʾĔlohīm** fait passer une **řūaḥ** sur l'**ʾèřèts**, et les eaux baissent (8:1). Les deux mots étaient déjà ensemble au-dessus des premières eaux (1:2).
 - Les sources et les ouvertures se referment (8:2), et le sol sèche (8:14).
 - La parole du début est redite : « *fructifiez, devenez nombreux* », et remplissez l'**ʾèřèts** (9:1 ; comparer 1:28).
+
+Radaq, un commentateur du Moyen Âge, le disait déjà : couverte par les eaux, la terre était redevenue *thohū wā-vohū*, et après elles « *le monde a été renouvelé* ».
 
 ## La promesse
 
@@ -49,6 +51,7 @@ Alors vient la **bəřīth** : « *il n'y aura plus de* **mabbūl** » pour d�
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מַבּוּל : origine incertaine.
 - [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume B, à l'entrée *bubbulu* : « crue », le mot qu'emploie le code de Hammourabi quand l'eau emporte un champ.
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA : le grec rend **mabbūl** par *kataklusmos*, « ce qui submerge ». Notre « cataclysme » vient de là.
+- [Radaq sur *Genèse* 9:1](https://www.sefaria.org/Radak_on_Genesis.9.1), pour le monde renouvelé après les eaux.
 
 ## Source
 

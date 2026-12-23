@@ -16,7 +16,6 @@ désigné, et cet index n'en est qu'une table.*
 | `SYNCHRONISATION.md` | 3294 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
 | `SYNCHRONISATION.md` | 4963 | À trancher par l'auteur, et par lui seul : le §2.10 le dit, un homographe est |
 | `SYNCHRONISATION.md` | 8486 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
-| `brouillons/1. kenesset (le Rassemblement)/4. nistarot (les Réalités voilées)/39. chazon-avraham (Apocalypse d'Abraham)/chazon-avraham-1.md` | 62 | …Ĕlohīm ==celui qui assigne==. ==À confirmer par l'auteur== : c'est le premier emploi de `ʾĕlohīm… |
 | `context/controle-artefact-grammaire.md` | 56 | À trancher par l'auteur. L'argument pour `ph` : il montre que la lettre est |
 | `corpus-order.md` | 212 | …e survit qu'en guèze. | fichier À confirmer par l'auteur |
 | `corpus-order.md` | 217 | … son hébreu est perdu. | témoin À confirmer par l'auteur |
@@ -72,8 +71,8 @@ désigné, et cet index n'en est qu'une table.*
 | `context/chantier-de-la-graphie.md` | 219 | Décision de l'auteur du 16 décembre 2026, au sélecteur : ==les blancs du scribe, |
 | `context/chantier-de-la-graphie.md` | 247 | Décision de l'auteur du 16 décembre 2026 : *« je veux que le dossier chuqqot |
 | `context/malakh-en-attente.md` | 103 | qu'il est. Décision de l'auteur du 12 septembre 2026. |
-| `lexique/Moreh.md` | 215 | deux fiches le déferaient. Décision de l'auteur du 17 septembre 2026. |
-| `lexique/roʾeh.md` | 74 | …oyant, non celui du verbe voir. Décision de l'auteur du 18 septembre 2026. La fiche déclarait d'… |
+| `lexique/Moreh.md` | 231 | deux fiches le déferaient. Décision de l'auteur du 17 septembre 2026. |
+| `lexique/roʾeh.md` | 77 | …oyant, non celui du verbe voir. Décision de l'auteur du 18 septembre 2026. La fiche déclarait d'… |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-02.md` | 10 | Décision de l'auteur du 21 décembre 2026. Ni les versets ni les shemot |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-02.md` | 13 | décision de l'auteur du 23 décembre 2026. L'hébreu accorde ce mot le plus |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-02.md` | 25 | …, sauf le **Shem** de **YHWH**, décision de l'auteur du 16 décembre 2026 (voir « La majuscule d'… |

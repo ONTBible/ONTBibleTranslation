@@ -41,8 +41,6 @@ Le nom lui-même bouge d'une copie à l'autre : *zukhe*, *zukhej*, *zukhij*. La 
 
 Personne ne le sait. Un éditeur du texte, Ryszard Rubinkiewicz, y voit sans doute le nom de *Kōřesh*, Cyrus, le roi des Perses. D'autres noms d'idoles, dans ce livre, ont l'air de cacher un pays ou une moquerie.
 
-On peut aussi penser à la racine ז־כ־ה, *être clair, être pur* : un nom qui irait bien à une idole d'or. C'est une simple idée de l'ONT, et rien ne la prouve.
-
 C'est pourquoi le nom garde ici la forme que donnent les traductions du slavon. Lui rendre des lettres hébraïques serait les inventer.
 
 ## Voir aussi

@@ -30,7 +30,7 @@ La borne est immense. *Deutéronome* 11:24 et *Josué* 1:4 la répètent. Et il 
 
 Bien plus tard, Yiřməyāhū écrit sur un rouleau tout le malheur qui viendra sur [[Bāvèl]]. Celui qui l'emporte doit le lire là-bas à voix haute. Puis il y attachera une pierre, et ==il le jettera au milieu de Pəřāth== (*Jérémie* 51:63). Ainsi coulera la ville.
 
-==Le fleuve du commencement est aussi celui où l'on noie une parole de fin.== Ce rapprochement est une lecture de l'ONT.
+C'est le même nom, Pəřāth, qu'au jardin (*Genèse* 2:14). ==Le fleuve du commencement est aussi celui où l'on noie une parole de fin.== Yiřməyāhū ne le souligne pas. Mais il connaît la première page : ailleurs, pour dire un pays ruiné, il en reprend les mots, *thohū wā-vohū* (*Jérémie* 4:23).
 
 ## Voir aussi
 

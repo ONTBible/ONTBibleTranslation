@@ -29,13 +29,13 @@ L'hébreu aime dire une totalité en nommant ses deux extrémités. « Les cieu
 
 La connaissance de l'arbre ressemble donc à ==ce qu'a un adulte, et surtout un juge== : le pouvoir de dire lui-même ce qui est tōv et ce qui est řaʿ.
 
-## La lecture de l'ONT
+## La place du juge
 
-Jusque-là, dans le récit, c'est **ʾĔlohīm** qui regarde et qui dit **tōv**. L'**ʾĀdām** vit dans un monde dont il n'a pas à prononcer le verdict. L'ONT comprend que l'arbre lui offre ==une place== : celle du juge.
+Jusque-là, dans le récit, c'est **ʾĔlohīm** qui regarde et qui juge. Sept fois, au premier chapitre, il voit que c'est **tōv**. Puis l'**ʾishshāh** regarde l'arbre, et la tournure est la même : elle « *vit que l'arbre était **tōv*** » (*wa-téřèʾ … kī tōv*, Genèse 3:6). ==Pour la première fois, un autre que lui regarde et juge.==
 
-Le texte va dans ce sens. Le serpent promet : « *vous serez comme **ʾĔlohīm**, connaissant tōv wā-řāʿ* » (Genèse 3:5). Et à la fin, **YHWH** **ʾĔlohīm** reprend presque ses mots : « *voici, l'**ʾĀdām** est devenu comme l'un de nous, pour connaître tōv wā-řāʿ* » (Genèse 3:22). Alors il ferme le chemin de l'arbre de la Vie.
+Le serpent avait promis cette place : « *vous serez comme **ʾĔlohīm**, connaissant tōv wā-řāʿ* » (Genèse 3:5). Et à la fin, **YHWH** **ʾĔlohīm** reprend presque ses mots : « *voici, l'**ʾĀdām** est devenu comme l'un de nous, pour connaître tōv wā-řāʿ* » (Genèse 3:22). La vieille traduction araméenne, Onqelos, comprend : connaître « *de lui-même* ». Alors le chemin de l'arbre de la Vie est fermé.
 
-D'autres lectures existent. On y a vu la conscience morale, le savoir qui bâtit les villes et les métiers, ou simplement le passage de l'enfance à l'âge adulte. ==Le verset n'en désigne aucune.==
+D'autres lectures existent. Ramban, au treizième siècle, y voit la volonté : le pouvoir de choisir une chose ou son contraire. On y a vu aussi la conscience morale, le savoir qui bâtit les villes et les métiers, ou simplement le passage de l'enfance à l'âge adulte. ==Le verset n'en désigne aucune.==
 
 ## Quand le mot est retourné
 
@@ -46,6 +46,8 @@ Yəshaʿyāhū dénonce plus tard « *ceux qui disent au řaʿ : tōv, et au t�
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour tous les versets cités.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 95 et 96. Il relève les mêmes versets sur l'enfant, le vieillard et le juge, puis pèse les explications proposées. Il ne tranche pas entre les deux dernières.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées טוֹב et רַע.
+- [Onqelos sur *Genèse* 3:22](https://www.sefaria.org/Onkelos_Genesis.3.22), traduction araméenne ancienne : « *il est unique dans le monde, de lui-même, pour connaître* ».
+- [Ramban sur *Genèse* 2:9](https://www.sefaria.org/Ramban_on_Genesis.2.9) : le mot **daʿath** y dit la volonté, et le fruit donne le choix.
 
 ## Formes
 

@@ -75,7 +75,7 @@ La même préposition sépare, choisit dans un groupe et compare. Elle laisse pa
 - Choisir : frappé, ==parmi== toutes les bêtes.
 - Comparer : frappé, ==plus que== toutes les bêtes.
 
-L'ONT lit « parmi ». Il est bon de savoir ==que c'est un choix== : la préposition, elle, ne tranche pas.
+L'ONT traduit par « parmi », et ==c'est un choix==. La grammaire de Gesenius range ce verset du même côté : pris d'entre les autres. Et le récit ne dit nulle part que les autres bêtes soient frappées, elles aussi ; or « plus que » le laisse entendre. Rashi lit pourtant « plus que », et il en tire tout un raisonnement. La préposition, elle, ne tranche pas.
 
 ## Voir aussi
 
@@ -85,8 +85,9 @@ L'ONT lit « parmi ». Il est bon de savoir ==que c'est un choix== : la prépo
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour les versets cités et pour les comptes : 621 fois seul sur la ligne, 6 291 fois fondu dans le mot suivant.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מִן. Ils partent de la séparation, puis en tirent le départ, la part prise dans un tout, la comparaison et l'empêchement.
-- [*Gesenius' Hebrew Grammar*, chapitre 119](https://en.wikisource.org/wiki/Gesenius'_Hebrew_Grammar/119), 1910 : *min* dit d'abord la séparation, et de là « retenir de ». Genèse 16:2 y est cité.
+- [*Gesenius' Hebrew Grammar*, chapitre 119](https://en.wikisource.org/wiki/Gesenius'_Hebrew_Grammar/119), 1910 : *min* dit d'abord la séparation, et de là « retenir de ». Genèse 16:2 y est cité, et Genèse 3:14 y est rangé avec « pris d'entre ».
 - [*Gesenius' Hebrew Grammar*, chapitre 133](https://en.wikisource.org/wiki/Gesenius'_Hebrew_Grammar/133), 1910 : l'hébreu n'a pas de forme pour le comparatif et se sert de *min*. L'exemple de 1 Samuel 9:2 en vient.
+- [Rashi sur *Genèse* 3:14](https://www.sefaria.org/Rashi_on_Genesis.3.14), onzième siècle, pour « plus que ».
 
 ## Formes
 

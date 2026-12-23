@@ -34,20 +34,26 @@ Le verbe et son participe paraissent ==trente et une fois== dans un seul chapitr
 
 C'est la mesure du mot. Un **řoʿèh** se juge à ==ce que devient le troupeau==, non à ce que le troupeau lui rapporte.
 
-## Voir pour conduire — une lecture
+## Voir pour conduire
 
 Le **řoʿèh** ressemble à l'oreille au **řoʾèh**, le voyant. ==Ce n'est pas le même mot== :
 
 - רֹעֶה, avec un *ʿayin* : **řoʿèh**, celui qui conduit, de *řāʿāh*, paître.
 - רֹאֶה, avec un *ʾālèf* : **řoʾèh**, celui qui voit, de *řāʾāh*, voir.
 
-Une lettre les sépare, et deux racines. Mais la ressemblance dit quelque chose de vrai, et l'ONT la garde ==comme une lecture, non comme un fait de l'hébreu== : on ne conduit pas sans voir. Le berger ==voit le chemin avant que le troupeau n'y marche==.
+Une lettre les sépare, et deux racines : la ressemblance ne prouve rien. C'est Ésaïe qui rapproche les deux offices. Il parle des guetteurs de son peuple : « *ils sont tous aveugles* ». Et il ajoute : « *ce sont des* **řoʿīm**, *et ils ne savent pas discerner* » (*Ésaïe* 56:10-11). Un **řoʿèh** aveugle, voilà le scandale. ==On ne conduit pas sans voir.==
 
 D'où ce que « pasteur » a laissé tomber. Le mot français garde le soin, la proximité, la conduite. Un « pasteur » qui ne voit rien — qui administre, organise, réconforte, sans jamais voir où mène le chemin — n'est pas un **řoʿèh** diminué. ==C'est un gestionnaire.==
 
 ## Sa place parmi les cinq
 
-L'ONT lit dans le **nāvīʾ** cinq dimensions, et le **řoʿèh** est ==l'une d'elles==, avec le **shālīaḥ**, le **ḥozèh**, le **məvasséř** et le **mōřèh**. Le **nāvīʾ** ne fait pas que recevoir et dire : ==il porte ceux qu'on lui confie==. L'Occident a fait de cette dimension un métier à part, et l'a nommé « pasteur ».
+L'ONT compte dans le **nāvīʾ** cinq dimensions : le **řoʿèh**, le **shālīaḥ**, le **ḥozèh**, le **məvasséř** et le **mōřèh**. Aucun verset n'en donne la liste. Mais les récits les réunissent.
+
+- [[Mosheh|Moshèh]] garde un troupeau (*Exode* 3:1), il est envoyé (3:10), il enseigne (*Deutéronome* 4:5), et on l'appelle **nāvīʾ** (34:10).
+- Gād est « *le* **nāvīʾ**, *le* **ḥozèh** *de Dāwid* » (*2 Samuel* 24:11).
+- Chez Ésaïe, celui qui annonce est aussi envoyé (*Ésaïe* 61:1).
+
+Hōshéaʿ, lui, passe du berger au **nāvīʾ** avec un seul verbe. Yaʿăqov, pour une **ʾishshāh**, « *garda* » les troupeaux de Lāvān ; et Yisřāʾél, « *par un* **nāvīʾ**, *fut gardé* » (*Osée* 12:13-14 (12:12-13)). ==Le **nāvīʾ** porte ceux qu'on lui confie.== L'Occident a fait de cette dimension un métier à part, et l'a nommé « pasteur ».
 
 ## D'où nous le savons
 

@@ -15,11 +15,11 @@ Et il trouve [[Merumath]], le dieu de pierre, ==tombé aux pieds du dieu de fer=
 
 C'est tout ce qu'on saura de lui. Il était debout, l'autre était par terre, et il n'a rien fait. ==Un dieu qui voit tomber son voisin et ne le relève pas== : le jeune homme n'a pas encore ouvert la bouche, et la question est déjà posée.
 
-## Comme un homme devant plus grand que lui
+## Un autre dieu par terre
 
-Dans la *Genèse*, le même [[ʾAvřāhām]] tombe un jour sur sa face. **YHWH** vient de lui apparaître, et alors **ʾĔlohīm** lui parle (*Genèse* 17:3).
+La Bible raconte une chute semblable. Les [[Pelishtim|Pəlishtīm]] ont posé le coffre de **YHWH** à côté de Dāgōn, leur dieu. Au matin, « *voici, Dāgōn était tombé sur sa face, à terre* » (*1 Samuel* 5:3). On le relève. Le lendemain il est retombé, et ==sa tête est coupée== (5:4).
 
-Ici, un dieu de pierre est tombé devant un dieu de fer, et personne ne parle. L'ONT lit les deux scènes l'une à côté de l'autre. Le livre, lui, ne fait pas le rapprochement.
+Ici aussi, le dieu de pierre est par terre, on le relève, et ==sa tête se détache==. Le livre ne cite pas ce vieux récit. Mais il y a une différence : Dāgōn est tombé devant **YHWH**. Merumath, lui, n'est tombé que devant ==un morceau de fer==.
 
 ## Un nom qui change de copie en copie
 
@@ -36,3 +36,4 @@ Le manuscrit qui écrit *Naviison* s'est sans doute trompé, et sa forme voudrai
 - [*Apocalypse d'Abraham*, traduction d'Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapitre 1. Il écrit le nom *Nakhon*.
 - [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page 36, note, pour les trois formes du nom.
 - ==Ryszard Rubinkiewicz==, *Apocalypse of Abraham*, dans J. H. Charlesworth, *The Old Testament Pseudepigrapha*, volume 1, 1983, note au chapitre 1. Il explique la forme du plus ancien manuscrit comme une erreur pour le mot slavon « nommé ».
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour la chute de Dāgōn, *1 Samuel* 5:3-4.

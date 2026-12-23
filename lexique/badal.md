@@ -49,7 +49,7 @@ Le Shabbat finit. On allume une lampe, on sent des épices, et l'on dit une bén
 
 La formule nomme Dieu par ce verbe : ==« *celui qui sépare* »== (*ha-mavdīl*). On ne regrette pas la frontière entre le septième jour et les six autres. On remercie pour elle.
 
-L'ONT lit de la même façon le récit du **mabbūl**. En *Genèse* 7:11 s'ouvrent à la fois les sources d'en bas et les écluses d'en haut, c'est-à-dire ==les deux eaux que le deuxième jour avait séparées==. Le verbe n'y est pas. Mais c'est bien cette limite-là qui cède.
+Le récit du **mabbūl** montre ce qui arrive quand elle cède. En *Genèse* 7:11 s'ouvrent à la fois les sources d'en bas et les écluses d'en haut, c'est-à-dire ==les deux eaux que le deuxième jour avait séparées== (1:7). Le verbe n'y est pas. Mais Radaq, un commentateur du Moyen Âge, le comprenait bien ainsi : couverte par les eaux, la terre était redevenue *thohū wā-vohū*, comme avant toute séparation.
 
 ## Voir aussi
 
@@ -60,6 +60,7 @@ L'ONT lit de la même façon le récit du **mabbūl**. En *Genèse* 7:11 s'ouvre
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 42 emplois du verbe y sont lus un par un : 5 dans la *Genèse*, 8 dans le *Lévitique*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בדל : diviser, séparer, mettre à part, distinguer. L'arabe *badala*, qui a les mêmes lettres, veut dire « échanger » : la racine y a pris un autre chemin.
 - La Mishna, vers l'an 200 : [*Berakhot* 8:5](https://www.sefaria.org/Mishnah_Berakhot.8.5) pour la lampe, les épices et la *havdālāh* ; [*Ḥullin* 1:7](https://www.sefaria.org/Mishnah_Chullin.1.7) pour la formule « celui qui sépare ».
+- [Radaq sur *Genèse* 9:1](https://www.sefaria.org/Radak_on_Genesis.9.1) : après les eaux, « *le monde a été renouvelé, après avoir été* thohū wā-vohū ».
 
 ## Formes
 

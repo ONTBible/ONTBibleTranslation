@@ -13,13 +13,15 @@ Un roi d'Assyrie gouverne un pays immense. La plupart de ses sujets ne le verron
 
 En akkadien, sa langue, cette statue s'appelle *ṣalmu*. En hébreu, c'est le mot frère : *tsèlèm* (צֶלֶם). Et c'est lui que la Bible choisit pour l'être humain : « **ʾĔlohīm** bāřāʾ *l'**ʾādām** à son* tsèlèm » (*Genèse* 1:27).
 
-==Là où le roi n'est pas, sa statue dit qui règne.== L'ONT lit le verset avec cette image. La phrase qui l'annonce passe d'ailleurs aussitôt à une charge : « *et qu'ils dominent sur les poissons de la mer, sur les oiseaux…* » (*Genèse* 1:26).
+==Là où le roi n'est pas, sa statue dit qui règne.== La phrase qui annonce l'homme passe elle aussi aussitôt à une charge : « *et qu'ils dominent sur les poissons de la mer, sur les oiseaux…* » (*Genèse* 1:26).
+
+Des sages juifs ont pensé à la même image. Hillel, raconte-t-on, partait un jour se laver, et disait qu'il allait accomplir un devoir. On paie bien un homme, expliquait-il, pour laver les statues des rois dans les théâtres. À plus forte raison moi, « *qui ai été créé au* tsèlèm ».
 
 ## Le roi, image d'un dieu
 
 Les Assyriens disaient déjà d'un homme qu'il était l'image d'un dieu. On lit dans une lettre au roi : « *Le père du roi, mon seigneur, était l'image même de Bél ; et le roi, mon seigneur, est lui aussi l'image même de Bél.* »
 
-On le disait aussi du prêtre qui récitait les paroles du dieu Marduk. ==C'était l'honneur de quelques-uns.== La *Genèse* emploie le mot pour l'**ʾādām**, homme et femme. Ce rapprochement est une lecture, car la *Genèse* ne cite aucun roi. Mais il fait entendre ce que la phrase avait d'inouï.
+On le disait aussi du prêtre qui récitait les paroles du dieu Marduk. ==C'était l'honneur de quelques-uns.== La *Genèse* emploie le mot pour l'**ʾādām**, homme et femme. Elle ne cite aucun roi : le rapprochement tient au mot, qui est le même. Mais il fait entendre ce que la phrase avait d'inouï.
 
 ## Est-ce que l'image ressemble ?
 
@@ -39,7 +41,9 @@ Ce qui les borne, c'est tout ce qui les entoure. La statue tient sa place d'un a
 
 Le mot revient après les grandes eaux, et il protège : « *Qui verse le sang de l'**ʾādām**, par l'**ʾādām** son sang sera versé, car au* tsèlèm *d'**ʾĔlohīm** il a fait l'* **ʾādām** » (*Genèse* 9:6).
 
-Ailleurs, le même mot nomme les idoles, que l'on brise dans le temple de Baʿal (*2 Rois* 11:18). ==La Bible fait détruire les images de métal, et défend de toucher à l'image vivante.== Elle ne le dit pas en une phrase. L'ONT le remarque en mettant les deux emplois côte à côte.
+Ailleurs, le même mot nomme les idoles, que l'on brise dans le temple de Baʿal (*2 Rois* 11:18). ==La Bible fait détruire les images de métal, et défend de toucher à l'image vivante.== Elle ne le dit pas en une phrase.
+
+Un commentaire juif ancien de l'*Exode*, la *Mekhilta*, l'a raconté. Un roi entre dans un pays, et on lui dresse des statues. Plus tard, on les renverse et on les brise : c'est lui qu'on a diminué. De même, dit-elle, verser le sang, c'est « *diminuer la ressemblance* », et elle cite notre verset.
 
 ## Voir aussi
 
@@ -51,6 +55,8 @@ Ailleurs, le même mot nomme les idoles, que l'on brise dans le temple de Baʿal
 - [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Ṣ, 1962, à l'entrée *ṣalmu* : pages 78-81, les statues de rois, dont celle de Salmanasar III dans la capitale d'un vaincu ; page 85, le roi « image même de Bél », dans une lettre, et le prêtre « image de Marduk ».
 - [*DEAPS*, éditions numériques de textes araméens et phéniciens, université d'État de l'Ohio](https://deaps.osu.edu/text_objects/11749), texte de la statue de Tell Fekheriye, lignes 1, 12 et 15 : *dmwtʾ* et *ṣlm* y désignent la statue du roi Hadad-yisʿi.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צֶלֶם : image, statue, figure.
+- [*Wa-yiqřāʾ Rabbah* 34:3](https://www.sefaria.org/Vayikra_Rabbah.34.3), un commentaire juif ancien du *Lévitique*, pour Hillel et les statues des rois.
+- [*Mekhilta de Rabbi Yishmaʿel*, *Ba-ḥodesh* 8](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael,_Tractate_Bachodesh.8.17), pour le roi dont on brise les statues, à propos de « *tu ne tueras pas* ».
 
 ## Source
 

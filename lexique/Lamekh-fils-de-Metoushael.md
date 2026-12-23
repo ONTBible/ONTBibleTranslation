@@ -37,7 +37,7 @@ Le corpus ne dit pas que l'un cause l'autre. Il les pose côte à côte, et se t
 
 ## Voir aussi
 
-Le même **shém**, porté par un autre : le [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] de la ligne de [[Shet|Shéth]], père de [[Noaḥ]] — celui qui nomme son fils en disant qu'il les **nāḥam**era. Le texte hébreu ne dit rien de la rencontre des deux noms. L'ONT y lit que l'humanité reste une, même divisée.
+Le même **shém**, porté par un autre : le [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] de la ligne de [[Shet|Shéth]], père de [[Noaḥ]] — celui qui nomme son fils en disant qu'il les **nāḥam**era. Le texte hébreu ne dit rien de la rencontre des deux noms. Mais les nombres se répondent : l'un se veut vengé « *soixante-dix-sept fois* », l'autre vit sept cent soixante-dix-sept ans (*Genèse* 5:31). Et un maître ancien a fait se rejoindre les deux maisons. Rabbi Abba bar Kahana dit que [[Naʿamah|Naʿămāh]], la fille de celui-ci, devint l'**ʾishshāh** de [[Noaḥ]], le fils de l'autre. D'autres maîtres n'étaient pas d'accord. ==Pour Rabbi Abba, les deux lignées finissent dans la même arche.==
 
 Sa maison : [[Metoushaʾel|Məthūshāʾél]] son père, [[ʿĀdāh]] et [[Tsillāh]] ses **ʾishshāh**, et leurs quatre enfants.
 
@@ -48,3 +48,4 @@ Ce que son chant touche : le signe posé sur [[Qayin]], et le *ḥāmās* qui re
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît onze fois, pour les deux hommes réunis.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לֶמֶךְ. Ils disent que le sens du nom n'est que conjecture.
 - [*International Standard Bible Encyclopedia*, article « Lamech »](https://www.internationalstandardbible.com/L/lamech.html), 1915. Il propose « un jeune homme fort », avec un point d'interrogation, et note que c'est le premier homme à deux femmes dont on ait le récit.
+- [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), le grand recueil des anciens maîtres sur la Genèse : Naʿămāh, femme de Noaḥ selon l'un, une autre Naʿămāh selon ses collègues.

@@ -20,7 +20,9 @@ La scène se passe dans une grotte, après la fin de [[Sedom|Sədom]]. Il ne res
 
 L'aînée appelle le sien [[Mōʾāv]]. On y entend *mé-ʾāv*, ==« du père »== : elle ne cache rien.
 
-La cadette dit *Bèn-ʿAmmī*, « fils de mon parent ». C'est la même chose, ==dite de plus loin==. L'ONT entend cette différence de voix. Le texte, lui, donne les deux noms et passe à la suite.
+La cadette dit *Bèn-ʿAmmī*, « fils de mon parent ». C'est la même chose, ==dite de plus loin== : le mot « père » n'y est plus.
+
+Rashi, au onzième siècle, relevait déjà cette différence. L'aînée parle sans pudeur, écrit-il ; la cadette parle « *en langage propre* ». Il en voit la trace bien plus tard. Pour Mōʾāv, l'ordre est : ne les provoque pas « *à la guerre* » (*Deutéronome* 2:9). Pour ʿAmmōn, il est plus large : ne les provoque pas, sans rien d'autre (2:19). Le récit, lui, donne les deux noms et passe à la suite.
 
 ## Un peuple, et une terre
 
@@ -39,6 +41,7 @@ Sa maison : [[Lōt]], et [[Mōʾāv]] son demi-frère. La ville d'où ils ont fu
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour *Genèse* 19:30-38 et *Deutéronome* 2:19. Le nom n'y paraît qu'une fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées בֶּן־עַמִּי et עַם, pour le sens de parent du côté du père.
 - ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, à l'entrée עַם, pour l'arabe *ʿamm*, l'oncle paternel.
+- [Rashi sur *Genèse* 19:37](https://www.sefaria.org/Rashi_on_Genesis.19.37), et [*Bəřéshīth Rabbah* 51:11](https://www.sefaria.org/Bereishit_Rabbah.51.11), un commentaire juif ancien, pour la différence entre les deux noms et entre les deux ordres du *Deutéronome*.
 
 ## Source
 

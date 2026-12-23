@@ -22,7 +22,7 @@ Yəḥèzqéʾl prend deux bois, un pour Yəhūdāh, un pour Yōséf, et il les 
 
 Un homme et une femme deviennent « *un* **bāsāř ʾèḥād** » (Genèse 2:24). Ils restent deux. Pourtant, ils sont désormais de la même chair, de la même maison. Et au commencement, un soir et un matin font *yōm ʾèḥād* (1:5) : « jour un ».
 
-==L'ONT aime entendre ce sens : l'unité qui rassemble.== C'est une lecture. Le mot, à lui seul, dit simplement « un » ; c'est la phrase qui montre s'il y a eu plusieurs.
+Regarde ce que les trois premières phrases ont en commun. Elles comptent d'abord : dix tentures, deux bois, un homme et une femme. Puis vient le verbe *hāyāh*, être, devenir : la Demeure *sera* une, ils *seront* un. ==Ici, « un » arrive à la fin, quand plusieurs ont été réunis.== Le mot, à lui seul, dit simplement « un » ; c'est la phrase qui montre s'il y a eu plusieurs.
 
 ## Un autre mot : yāḥīd
 

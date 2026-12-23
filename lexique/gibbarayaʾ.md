@@ -14,7 +14,7 @@ Le mot n'est pas hébreu, il est ==araméen==. C'est la langue des lettres qu'on
 
 ==Gibbarayaʾ== (*gibbarayaʾ* / גבריא) est le pluriel araméen de ce que l'hébreu appelle **gibbořīm** : les puissants, ceux qui l'emportent. Le nom du livre, *Sefar Gibbarayaʾ*, vient de là.
 
-On le traduit « Livre des Géants », et ce n'est qu'un pont. Le mot vient d'une racine qui dit la force, non la taille. L'ONT y entend ==une démesure de poids== : des êtres dont la présence fait plier ce qui les entoure, sans qu'aucune fonction leur soit confiée.
+On le traduit « Livre des Géants », et ce n'est qu'un pont. Le mot vient d'une racine qui dit la force, non la taille. Le livre de *Ḥănōkh* leur donne bien une taille immense, mais il raconte surtout ==ce que leur force fait aux autres== : ils mangent tout ce que les hommes produisent, et quand les hommes n'arrivent plus à les nourrir, ils se tournent contre eux (7:2-4).
 
 ## Une énigme devenue une scène
 
@@ -26,7 +26,7 @@ Le livre araméen ouvre la porte. Il leur donne des noms : [[ʾOhyah]], [[Hahyah
 
 Deux des manuscrits de Qumrân portent un nom qu'on n'attend pas : [[Gilgamesh]], le héros de l'épopée babylonienne. Son éditeur y voyait la seule mention connue de ce nom hors des textes cunéiformes. Des rois se réclamaient de lui : une hymne sumérienne fait de Shulgi, roi d'Ur, son frère et son ami.
 
-Le livre le range parmi les **gibbarayaʾ**, avec ceux qui seront jugés. L'ONT y lit un ==reclassement== : ce que les **gōyim** élèvent en **kāvōd**, le texte le compte dans la démesure d'avant les eaux. Leur renom est bien un **shém**, mais il ne tient aucune place dans l'ordre.
+Le livre le range parmi les **gibbarayaʾ**, avec ceux qui seront jugés. ==Le héros des uns est ici l'accusé.== La *Genèse* avait déjà ce regard. Elle appelle les **gibbořīm** « *les hommes du* **shém** » (6:4), et le verset suivant ne parle que du mal qui grandit. Les anciens maîtres l'ont dit par un jeu sur les lettres, *shém*, le nom, et *shāmam*, dévaster : ces hommes de renom sont « *ceux qui ont dévasté le monde* ».
 
 ## Un livre qui a voyagé
 
@@ -38,6 +38,8 @@ Des copies de Qumrân datent du premier siècle avant notre ère. Au troisième 
 - [Werner Sundermann, *Giants, the Book of*, dans l'*Encyclopædia Iranica*](https://web.archive.org/web/2018/https://iranicaonline.org/articles/giants-the-book-of), 2001. L'article donne le livre de Mani et les langues où il survit.
 - [*Shulgi et Gilgamesh* (hymne *Shulgi O*), dans le corpus de littérature sumérienne d'Oxford](https://etcsl.orinst.ox.ac.uk/section2/tr24215.htm). Le roi y appelle Gilgamesh « son frère et ami ».
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées *gāvař* et *gibbōř* : la racine dit être fort, l'emporter.
+- [*The Book of Enoch*, traduction de R. H. Charles, chapitre 7](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_07), pour la faim des géants.
+- [*Bereshit Rabbah*, 26, 7](https://www.sefaria.org/Bereshit_Rabbah.26.7), le grand recueil des anciens maîtres sur la Genèse, pour « les hommes du **shém** ». [Rashi](https://www.sefaria.org/Rashi_on_Genesis.6.4) le reprend au onzième siècle.
 
 ## Source
 

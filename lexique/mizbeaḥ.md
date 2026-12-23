@@ -35,7 +35,7 @@ Un psaume répond pour lui, avec un peu d'humour :
 
 > « *Si j'avais faim, je ne te le dirais pas* […] *Est-ce que je mange la chair des taureaux ? Est-ce que je bois le sang des boucs ?* » (Psaume 50:12-13)
 
-La table est dressée, et personne n'a faim. L'ONT comprend alors le *mizbéaḥ* comme un point de passage. L'offrande s'appelle **ʿolāh**, « ce qui monte » : quelque chose part d'ici, en fumée, vers en haut.
+La table est dressée, et personne n'a faim. À quoi sert-elle, alors ? L'offrande s'appelle **ʿolāh**, « ce qui monte ». Et la loi de l'autel, en quelques mots, dit ce qui vient dans l'autre sens : « *je viendrai vers toi, et je te bénirai* » (Exode 20:24). Mānōaḥ l'a vu de ses yeux : la flamme monte du *mizbéaḥ* vers les **shāmayim**, et le **malʾākh** de **YHWH** monte dans la flamme (Juges 13:20). ==D'ici, quelque chose monte, et quelqu'un vient.==
 
 ## Voir aussi
 

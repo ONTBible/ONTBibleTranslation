@@ -29,7 +29,7 @@ Le mort ne monte pas, il ==descend==. Yaʿăqov le dit de lui-même en pleurant 
 
 En bas, on se tait. « *Ce ne sont pas les morts qui louent Yāh, ni ceux qui descendent au silence* » (Psaumes 115:17). « *Il n'y a ni œuvre, ni calcul, ni* **daʿath**, *ni* **ḥokhmāh** *au* **Shəʾōl** » (Ecclésiaste 9:10). Le mort n'est pas décrit comme rien. ==Il n'a plus rien à faire.==
 
-L'ONT y reconnaît sa lecture du monde hébreu : exister, c'est tenir une place et une charge. Mourir, c'est d'abord les perdre.
+Il n'a plus de place non plus. Job le dit : « *il ne reviendra plus à sa maison, et son **māqōm** ne le reconnaîtra plus* » (Job 7:10). Et l'*Ecclésiaste* : les morts n'ont plus de « *part* » à « *tout ce qui se fait sous le soleil* » (9:6). ==Mourir, dans ces versets, c'est perdre sa place et sa part.==
 
 ## D'où nous le savons
 

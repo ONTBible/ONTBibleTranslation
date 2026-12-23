@@ -57,7 +57,7 @@ Sa réponse est architecturale : il fut mené à travers les étendues et il vit
 
 Les **ʿīřīn** (עִירִין) — les éveillés, ceux qui ne dorment pas — sont les gardiens du domaine céleste. Le grec a rendu le mot par *egrēgoroi*, le latin par *vigiles*, le français par « Veilleurs », et l'anglais par *Watchers*. Chaque maillon a gardé le sens et perdu le mot. L'araméen de *Daniel* 4 l'a gardé (4:10, 14 et 20).
 
-L'ONT ne traduit pas : ==**ʿīřīn** est intraduisible==, et il l'est déjà dans le corpus verrouillé — le *Sefar Gibbaraya* l'emploie. Ce n'est pas de la rigueur pour elle-même. « Veilleur » évoque une sentinelle, une figure de garde nocturne ; **ʿīřīn** dit ==l'état de ne pas dormir==, ce qui est autre chose : un état avant d'être un métier. Et l'ONT lit le récit depuis là — des êtres qui ne dorment jamais ==ont quitté leur poste==.
+L'ONT ne traduit pas : ==**ʿīřīn** est intraduisible==, et il l'est déjà dans le corpus verrouillé — le *Sefar Gibbaraya* l'emploie. Ce n'est pas de la rigueur pour elle-même. « Veilleur » évoque une sentinelle, une figure de garde nocturne ; **ʿīřīn** dit ==l'état de ne pas dormir==, ce qui est autre chose : un état avant d'être un métier. Le livre s'en sert : devant le trône se tiennent « *ceux qui ne dorment pas* » (39:12-13), et à ceux qui sont descendus il est demandé pourquoi ils ont quitté « *le ciel haut, saint et éternel* » (15:3). Des êtres qui ne dorment jamais ==ont quitté leur poste==.
 
 ## Ce que ce livre a déjà donné au corpus
 
@@ -73,7 +73,7 @@ L'ONT ne traduit pas : ==**ʿīřīn** est intraduisible==, et il l'est déjà d
 
 *Et ils sont directs, ce qui n'est pas fréquent.* L'*ʾIggèřèth Yəhūdāh* (n° 69) parle des **malʾākhīm** « *qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure* » — les mots diffèrent, mais c'est ==le même geste, la sortie de garde des **ʿīřīn**==. Quelques versets plus loin, elle ==cite nommément Ḥănōkh== et sa prophétie.
 
-Il faut lire ce que ça produit dans le bon sens, et l'ONT le formule ainsi : la *Bəřīth Ḥădāshāh* ==ne projette rien — elle corrobore==. Une lettre du corpus cite comme **dāvāř** prophétique un texte de ce courant, et son auteur suppose que ses lecteurs le connaissent.
+Il faut lire dans le bon sens ce que ça produit. La lettre cite un texte de ce courant comme **dāvāř** prophétique, et elle ne le présente pas : son auteur suppose que ses lecteurs le connaissent. La *Bəřīth Ḥădāshāh* ==ne projette donc rien sur ce livre — elle corrobore== ce qu'on y lisait déjà.
 
 ## Comment lire ce livre
 
@@ -108,7 +108,7 @@ Il faut lire ce que ça produit dans le bon sens, et l'ONT le formule ainsi : la
 *Le filtre est intra-scène* — on tranche au motif, jamais au livre entier, et le travail de stratigraphie reste à faire, motif par motif, avant que la moindre ligne du corps soit écrite. Deux réserves posées d'emblée, parce qu'elles engagent la méthode :
 
 - ==les restitutions d'éditeur==, dites plus haut : hypothèses, jamais témoins ;
-- ==la préexistence des âmes==, catégorie grecque que l'ONT n'importe pas, qu'une lecture rapide pourrait croire trouver là où le texte parle de ==lots assignés d'avance==. Ce qui est préparé, c'est ==le lot==, non une âme en attente d'un corps. Le *Ḥăzōn ʾAvřāhām* a rencontré exactement le même piège et l'a nommé.
+- ==la préexistence des âmes==, catégorie grecque que l'ONT n'importe pas, qu'une lecture rapide pourrait croire trouver là où le texte parle de ==lots assignés d'avance==. Ce qui est préparé, c'est ==le lot==, non une âme en attente d'un corps : « *le lot de la vie éternelle m'a été donné* » (37:4), dit [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], et il parle vivant. Le *Ḥăzōn ʾAvřāhām* a rencontré exactement le même piège et l'a nommé.
 
 ## Repères
 

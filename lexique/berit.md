@@ -18,7 +18,7 @@ C'est *Genèse* 15:17-18. L'hébreu ne dit pas « conclure ». Il dit ==*kāř
 
 Que veut dire ce passage entre les moitiés ? La *Genèse* ne l'explique pas. *Jérémie* 34:18-20 aide à comprendre. Des gens ont coupé un jeune taureau en deux et sont passés entre ses morceaux, puis ils n'ont pas tenu parole. Alors ==ils seront comme le taureau==. Celui qui passe là engage sa vie.
 
-Or [[ʾAvřām]] ne passe pas. Le feu passe, et lui regarde. L'ONT y lit un engagement pris ==d'un seul côté==.
+Or [[ʾAvřām]] ne passe pas. Le feu passe, et lui regarde. Et ce feu, qui est-ce ? Rashi y reconnaît l'envoyé de la *shəkhīnāh*, la présence de **YHWH**. Ramban dit : c'est la *shəkhīnāh* elle-même qui a passé entre les morceaux. La phrase suivante n'a qu'un sujet, **YHWH**, et elle ne pose aucune condition : « *à ta descendance j'ai donné cette terre* » (15:18). ==Un seul est passé, un seul s'est engagé.==
 
 ## Des gens qui se lient
 
@@ -68,6 +68,7 @@ Les traducteurs grecs ont pris *diathēkē*. Dans le grec de tous les jours, c'e
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît environ 285 fois.
 - [Paul Sanders et Michaël van der Meer, « *Bərīt* », *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/brith/), 2025 : l'origine discutée du mot, avec chaque hypothèse et ce qu'on lui objecte ; *kāřath* 78 fois et *héqīm* 14 fois ; *diathēkē* dans plus de 95 % des cas, et son sens de testament en grec courant.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée ברית : pacte entre hommes, entre peuples, entre Dieu et les hommes ; et le renvoi à *Jérémie* 34:18 pour le geste.
+- [Rashi sur *Genèse* 15:10](https://www.sefaria.org/Rashi_on_Genesis.15.10), onzième siècle, et [Ramban sur *Genèse* 15:17](https://www.sefaria.org/Ramban_on_Genesis.15.17), treizième siècle : le feu qui passe entre les morceaux.
 
 ## Formes
 

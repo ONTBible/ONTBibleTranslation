@@ -29,7 +29,7 @@ Le verset d'après, c'est quelqu'un : « **ʾĀdām** *vécut cent trente ans*�
 
 Le premier verbe se dit très bien du travail des champs. [[Qayin]] « sert » l'**ʾădāmāh**, c'est-à-dire qu'il la cultive (4:2). Mais ==les deux verbes ensemble== reviennent ailleurs, dans les *Nombres*. Ils disent la charge des Lévites autour de la Tente (3:7-8), puis celle des **kohănīm** (18:7).
 
-L'ONT lit donc le Jardin comme un lieu saint, et l'**ʾĀdām** comme celui qui y fait le service. C'est une lecture. Le verset, lui, donne les deux verbes.
+Le Jardin ressemble alors à ==un lieu saint==, et l'**ʾĀdām** à celui qui y fait le service. Un autre détail va dans ce sens : après lui, ce sont des **kəřuvīm** qui gardent (3:24), et il y en a aussi sur les tentures de la Demeure (Exode 26:1). Les rabbins l'ont lu ainsi : « *pour le servir et pour le garder* », ce sont ==les offrandes==. Mais ils donnent d'abord une autre réponse : le repos du septième jour. Le verset, lui, ne tranche pas.
 
 ## Quand le lien se tend
 
@@ -49,6 +49,7 @@ Un psaume s'en étonne : « *Qu'est-ce que le fils* d'**ʾādām**, *que tu pre
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée אָדָם. Il explique le mot par *ʾădāmāh*, cite le phénicien et l'ougaritique, et fait la comparaison avec le latin *homo* et *humus*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אָדָם, pour les deux sens : un être humain, l'humanité.
 - ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée אָדָם. Il rapporte que des savants voient dans le lien avec le sol une explication populaire.
+- [*Bəřéʾshīth Rabbāh*, 16:5](https://www.sefaria.org/Bereishit_Rabbah.16.5), un recueil rabbinique ancien, sur Genèse 2:15 : le septième jour, puis les offrandes.
 
 ## Formes
 

@@ -36,7 +36,11 @@ Or ==à huit endroits, le texte écrit l'un et demande de lire l'autre==. Les sc
 
 Un de ces versets est très connu : « *Mieux vaut un souffle bas avec les **ʿănāwīm** que partager le butin avec les hautains* » (*Proverbes* 16:19). On le cite pour l'humilité. Ses consonnes, pourtant, écrivent ==les pauvres==.
 
-Pourquoi ce flottement ? Les deux lettres se confondent facilement, et les deux mots sont presque le même. L'ONT y lit quelque chose de plus : le français sépare une misère que l'on subit et une humilité que l'on choisit, alors que ==l'hébreu les dit toutes deux par un dos courbé==.
+Pourquoi ce flottement ? Les deux lettres se confondent facilement, et les deux mots sont presque le même.
+
+Leur verbe, surtout, est le même, et il va dans les deux sens. On courbe quelqu'un d'autre, la veuve ou l'orphelin (*Exode* 22:21 ; 22:22). Et l'on se courbe soi-même : « *courbe-toi sous sa main* », dit le **malʾākh** à [[Hagar|Hāgāř]] (*Genèse* 16:9), et Dāniyyéʾl a voulu « *se courber devant* » son **ʾĔlohīm** (*Daniel* 10:12).
+
+Le français sépare une misère que l'on subit et une humilité que l'on choisit. ==L'hébreu les dit toutes deux par un dos courbé.==
 
 ## À quoi l'on juge un royaume
 

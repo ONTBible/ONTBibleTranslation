@@ -30,7 +30,11 @@ Devant **YHWH**, la yiřʾāh se voit à ce qu'on fait :
 - Les sages-femmes la montrent en désobéissant au roi qui veut tuer les nouveau-nés (Exode 1:17).
 - « *La yiřʾāh d'**ʾĂdonāy**, c'est la **ḥokhmāh** ; s'écarter du **řaʿ**, c'est la **bīnāh*** » (Job 28:28).
 
-L'ONT y lit donc ==une posture plus qu'une émotion== : savoir devant qui l'on est, et se tenir à sa place. Elle la rapproche de l'**ʾĕmūnāh**, qui tient bon, et de la **təshūvāh**, qui fait demi-tour. « Crainte » n'est pas faux. Mais on y entend surtout la peur, et l'on perd le reste.
+Le même verbe sert pour les parents : « *chacun, sa mère et son père, vous les craindrez* » (Lévitique 19:3). Les sages du Talmud ont demandé ce que cela veut dire. Ils n'ont pas parlé d'un sentiment. Ils ont répondu : ne pas prendre la place de son père, ne pas s'asseoir sur son siège, ne pas contredire sa parole. ==Craindre, c'est savoir devant qui l'on est, et se tenir à sa place.==
+
+Elle va aussi avec l'**ʾĕmūnāh**, l'appui ferme. Au bord de la mer, le peuple « *craignit **YHWH**, et ils s'appuyèrent sur **YHWH*** » (Exode 14:31).
+
+« Crainte » n'est donc pas faux. Mais on y entend surtout la peur, et l'on perd le reste.
 
 ## La dernière des six
 
@@ -43,6 +47,7 @@ Le verset suivant commence par *wa-hăřīḥō*, « il respirera dans la yiř�
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 42 fois, et le plus souvent il est suivi de **YHWH** ou d'un autre nom de Dieu.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées יִרְאָה et יָרֵא : la peur, la terreur, puis le respect et la piété. Pour Ésaïe 11:3, à l'entrée רוּחַ, ils penchent pour une faute de copiste.
 - ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet MACULA. Sur 35 emplois comparés, elle écrit *fobos*, « peur », 31 fois. L'alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
+- [Talmud de Babylone, *Qiddushin* 31b](https://www.sefaria.org/Kiddushin.31b.14), pour ce que veut dire craindre son père.
 
 ## Formes
 

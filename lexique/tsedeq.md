@@ -29,7 +29,7 @@ Notre mot « justice » fait penser à une idée, ou à un tribunal. Le **tsè
 
 Le juge a la même obligation que le marchand : « *C'est avec **tsèdèq** que tu jugeras ton prochain* », sans favoriser ni le pauvre ni le grand (*Lévitique* 19:15). Le *Deutéronome* le répète deux fois de suite, comme on frappe du poing : « **tsèdèq**, **tsèdèq**, *tu poursuivras* » (*Deutéronome* 16:20).
 
-Le mot marche souvent avec le **mishpāt**, la décision du juge : trente versets les ont ensemble. L'ONT lit ainsi le couple : le **tsèdèq** est l'ordre droit, le **mishpāt** est ==ce qui le redresse== quand il a été tordu.
+Le mot marche souvent avec le **mishpāt**, la décision du juge : trente versets les ont ensemble. Regarde comment ils s'assemblent. On rend « *un* **mishpāt** *de* **tsèdèq** » (*Deutéronome* 16:18). Et le verset suivant prévient que le **mishpāt**, lui, peut pencher : « *tu ne feras pas pencher le* **mishpāt** » (16:19). Un psaume attend le mouvement inverse : « *jusqu'au* **tsèdèq** *reviendra le* **mishpāt** » (*Psaumes* 94:15). ==Le **tsèdèq** est la mesure, le **mishpāt** est la décision qu'on pèse avec elle.==
 
 Yəshaʿyāhū regarde Yəřūshālayim et se souvient : « *Le **tsèdèq** y passait la nuit, et maintenant des assassins !* » (*Ésaïe* 1:21) Il en parle comme d'un habitant qui aurait quitté la maison. Un jour, dit-il, on l'appellera de nouveau « *ville du* **tsèdèq** » (*Ésaïe* 1:26).
 

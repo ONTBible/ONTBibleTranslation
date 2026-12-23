@@ -21,7 +21,7 @@ C'est un mot de tous les jours, un des plus courants de la Bible. Il dit qu'une 
 
 **ʾĔlohīm** fait la *ʾōř*, puis il ==regarde== : « *et **ʾĔlohīm** examina la* ʾōř *— et constata qu'elle était tōv* » (Genèse 1:4). La formule revient tout au long du chapitre, sept fois en tout.
 
-L'ONT y entend le regard de celui qui vérifie son ouvrage. La terre porte des plantes, les luminaires éclairent, les bêtes peuplent leur domaine : ==chaque chose est ajustée à ce pour quoi elle est==. Ce n'est pas un compliment, c'est un constat.
+C'est le regard de celui qui vérifie son ouvrage. L'Exode le montre avec les mêmes mots, quand la Demeure est finie : Moshèh « *vit tout l'ouvrage, et voici, ils l'avaient fait comme* **YHWH** *l'avait ordonné* » (Exode 39:43 ; compare Genèse 1:31). Ici, la terre porte des plantes, les luminaires éclairent, les bêtes peuplent leur domaine : ==chaque chose est ajustée à ce pour quoi elle est==. Ce n'est pas un compliment, c'est un constat.
 
 Puis vient la première note discordante : « *il n'est pas tōv que l'**ʾĀdām** soit seul* » (Genèse 2:18). Personne n'a commis de faute. Il manque quelqu'un. ==Le premier « pas tōv » de la Bible est une solitude.==
 

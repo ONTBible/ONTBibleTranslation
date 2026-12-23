@@ -8,7 +8,9 @@
 
 ## Le shém
 
-Le nom s'écrit (*Lèmèkh* / לֶמֶךְ), et son étymologie se dérobe — les racines proposées restent des conjectures. C'est le même **shém** que porte [[Lamekh-fils-de-Metoushael|Lèmèkh]], dans l'autre lignée. Le texte ne commente pas la rencontre. L'ONT y lit ceci : ==la lignée de [[Shet|Shéth]] n'échappe pas aux noms de la lignée de [[Qayin]], et l'humanité reste une, même divisée.==
+Le nom s'écrit (*Lèmèkh* / לֶמֶךְ), et son étymologie se dérobe — les racines proposées restent des conjectures. C'est le même **shém** que porte [[Lamekh-fils-de-Metoushael|Lèmèkh]], dans l'autre lignée. Le texte ne commente pas la rencontre.
+
+Mais elle n'est pas la seule. Les deux listes ont aussi chacune un Ḥănōkh (*Genèse* 4:17 et 5:18). Et d'autres noms s'y ressemblent : [[Qayin]] et Qénān, ʿĪřād et Yèřèd, Məthūshāʾél et [[Metoushelaḥ|Məthūshèlaḥ]]. ==La lignée de [[Shet|Shéth]] n'a pas des noms à part : plusieurs sonnent comme ceux de l'autre.==
 
 ## Celui qui nomme le repos
 
@@ -38,6 +40,6 @@ Ce que sa parole touche : le **nāḥam**, dont c'est le premier emploi du corpu
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Genèse* 4:15-24 et 5:25-31 y ont été lus côte à côte.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Genèse* 4:15-24 et 5:6-31 y ont été lus côte à côte.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לֶמֶךְ. Ils disent que le sens du nom n'est que conjecture.
 - ==La Septante== de *Genèse* 5:29, lue dans la [traduction anglaise de Brenton](https://biblehub.com/sep/genesis/5.htm) : « This one will cause us to cease from our works ».

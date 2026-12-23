@@ -49,7 +49,9 @@ La loi change ce jour-là : quand un homme meurt sans fils, ==l'héritage passe 
 
 Avant les eaux, « *les fils d'**ʾĔlohīm** virent que les filles de l'**ʾādām** étaient **tōv*** » (*Genèse* 6:2). Ils les prennent, « *toutes celles qu'ils choisirent* ». On ne nous dit pas ce qu'elles en pensaient.
 
-Le texte ne les accuse de rien. Il dit seulement de quel côté elles sont : ==du côté de l'**ʾādām**==. L'ONT y lit une frontière, que d'autres viennent de franchir.
+Le texte ne les accuse de rien. Il dit seulement de quel côté elles sont : ==du côté de l'**ʾādām**==. La même phrase met en face *les fils d'**ʾĔlohīm*** et *les filles de l'**ʾādām***, et le verset 4 le redit.
+
+Un très vieux livre juif, *1 Hénoch*, parle là d'une frontière franchie. Il fait demander à ceux qui sont descendus : « *Pourquoi avez-vous quitté les cieux d'en haut, saints et éternels, et couché avec des femmes ?* » (*1 Hénoch* 15:3). ==Le reproche va à eux, pas à elles.==
 
 ## Un mot tout pareil
 
@@ -64,6 +66,7 @@ Il existe un autre *bath*, une mesure pour les liquides, l'huile ou le vin (*És
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 587 fois ; la mesure, 13 fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בַּת : la fille, la belle-fille, la façon affectueuse d'appeler une jeune femme, les femmes d'une ville ou d'un peuple, la ville elle-même.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux entrées בַּת : le féminin de *bén*, avec un *n* qui s'est perdu, *bint* devenu *bath* ; et la mesure, mot distinct, d'origine incertaine.
+- [*1 Hénoch* 15, traduction de R. H. Charles](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_15), pour la question posée à ceux qui ont quitté les cieux.
 
 ## Formes
 

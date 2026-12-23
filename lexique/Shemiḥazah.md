@@ -22,7 +22,9 @@ D'autres coupent ou comprennent autrement, et le livre n'explique pas ce nom. On
 
 Il est ==le chef des **ʿīřīn**== qui ont quitté leur garde. La liste des chefs le met en tête (1 Hénoch 6:7), et l'ordre donné à [[Mikhaʾel|Mīkhāʾél]] le vise le premier : lie Shemiḥazah et ses compagnons, qui se sont unis aux femmes (10:11).
 
-Son nom fait entendre *ḥāzāh*, et ce verbe a du poids. C'est celui de la vision du **nāvīʾ**, le *ḥāzōn*, et celui du **ḥozèh**. L'ONT y lit un écho : ==voir ce qui est voilé peut se recevoir ou se prendre==. Le récit, lui, ne fait pas ce rapprochement.
+Son nom fait entendre *ḥāzāh*, et ce verbe a du poids. C'est celui de la vision du **nāvīʾ**, le *ḥāzōn*, et celui du **ḥozèh**.
+
+Or 1 Hénoch oppose deux façons de voir. Ḥănōkh raconte une vision « *que les anges m'ont montrée* » (1:2). Les descendus, eux, « *virent* » les filles des hommes et les désirèrent (6:2). Puis Ḥănōkh doit leur dire : « *vous étiez au ciel, mais tous les mystères ne vous avaient pas encore été révélés* », et ce qu'ils savaient, ils l'ont livré aux femmes (16:3). ==L'un reçoit ce qu'on lui montre, les autres prennent.== Le livre ne le rattache pas au nom de leur chef ; c'est le verbe caché dans ce nom qui y fait penser.
 
 Dans le livre des **gibbarayaʾ**, il est père. Ses deux fils, [[ʾOhyah]] et [[Hahyah]], font des songes qui les réveillent, et c'est à lui qu'ils courent les raconter.
 
@@ -39,5 +41,5 @@ Qui prononce sur lui : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], par la 
 ## D'où nous le savons
 
 - [J. T. Milik, *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4*](https://archive.org/details/MILIKEnochInAramaicQumranCave4), 1976. Le nom et son sens sont dans le tableau des anges, vers la page 152 ; les songes des deux fils, page 304 ; la seconde tablette, pages 314 et 315.
-- [R. H. Charles, *The Book of Enoch*, chapitre 6](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06) et [chapitre 10](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10). C'est la traduction lue ici pour le serment et pour l'ordre de le lier.
+- [R. H. Charles, *The Book of Enoch*, chapitre 6](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06) et [chapitre 10](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10). C'est la traduction lue ici pour le serment et pour l'ordre de le lier. Pour les deux façons de voir : [chapitre 1](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_01) et [chapitre 16](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_16).
 - [Werner Sundermann, *Giants, the Book of*, dans l'*Encyclopædia Iranica*](https://web.archive.org/web/2018/https://iranicaonline.org/articles/giants-the-book-of), 2001. L'article montre que le livre de Mani garde le nom, sous la forme *Shahmīzād*.

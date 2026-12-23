@@ -20,7 +20,7 @@ Prenons les deux mots l'un après l'autre, et la formule cesse d'être un bloc.
 
 **Qodèsh** : l'état de ce qui est ==mis à part pour un office==. Une jarre qu'on retire de l'usage de la maison pour le service, un jour qu'on retire du compte des jours ordinaires.
 
-**Řūaḥ ha-Qodèsh**, c'est donc ==la **Řūaḥ** de la mise à part==. L'hébreu ne dit pas qu'elle est d'une matière plus pure. Il la nomme par ce à quoi elle appartient, et l'ONT y lit aussi ce qu'elle fait : elle met à part.
+**Řūaḥ ha-Qodèsh**, c'est donc ==la **Řūaḥ** de la mise à part==. L'hébreu ne dit pas qu'elle est d'une matière plus pure. Il la nomme par ce à quoi elle appartient. Et un récit montre ce qu'elle fait. Shəmūʾél verse l'huile sur Dāwid au milieu de ses frères, « *et la* **Řūaḥ** *de* **YHWH** *fondit sur Dāwid, à partir de ce jour* » (1 Samuel 16:13). Or verser l'huile sur quelqu'un, c'est le mettre à part : « *tu les oindras, et tu les mettras à part* », dit la loi des **kohănīm** (Exode 30:30). ==L'huile et la **Řūaḥ** arrivent ensemble, sur un homme pris parmi ses frères.==
 
 ## Trois versets, et un petit mot en plus
 
@@ -36,12 +36,12 @@ La formule française est belle, et elle arrive chargée. Elle fait penser à un
 
 ## Quand elle repose sur quelqu'un
 
-Ésaïe 11:2 montre la **Řūaḥ** de **YHWH** se poser sur le roi promis. Elle y porte six capacités, par paires : **ḥokhmāh** et **bīnāh**, **ʿétsāh** et **gəvūřāh**, **daʿath** et **yiřʾath YHWH**. L'ONT reconnaît là la même **Řūaḥ**. ==Voilà ce que « mettre à part » veut dire en acte== : quelqu'un reçoit de quoi tenir sa charge.
+Ésaïe 11:2 montre la **Řūaḥ** de **YHWH** se poser sur le roi promis. Elle y porte six capacités, par paires : **ḥokhmāh** et **bīnāh**, **ʿétsāh** et **gəvūřāh**, **daʿath** et **yiřʾath YHWH**. Est-ce la même ? Le livre d'Ésaïe passe de lui-même d'un nom à l'autre. Au chapitre 63, *řūaḥ qodshō* est mise au milieu du peuple (63:11), et trois versets plus loin c'est « *la* **Řūaḥ** *de* **YHWH** » qui lui donne le repos (63:14), avec le verbe même de 11:2, *nūaḥ*, se poser. ==Voilà ce que « mettre à part » veut dire en acte== : quelqu'un reçoit de quoi tenir sa charge.
 
 Le verset suivant ajoute *wa-hăřīḥō*, un mot où l'on entend encore *řūaḥ*. Les uns traduisent « il respirera dans la **yiřʾath YHWH** ». D'autres pensent qu'un copiste a répété la fin du verset d'avant.
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad : *řūaḥ* suivi de *qodèsh* n'y paraît que trois fois, en Psaumes 51:13 et Ésaïe 63:10-11, toujours avec « ta » ou « sa ».
+- ==Le texte hébreu== du codex de Leningrad : *řūaḥ* suivi de *qodèsh* n'y paraît que trois fois, en Psaumes 51:13 et Ésaïe 63:10-11, toujours avec « ta » ou « sa ». Le verbe *nūaḥ* est en Ésaïe 11:2 et 63:14.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées *qodèsh* (« mise à part ») et *řūaḥ*. Pour Ésaïe 11:3, le lexique penche pour la faute de copiste.
 - Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, à l'entrée *řūaḥ*. Il donne la forme *řūaḥ ha-qodèsh* chez les maîtres, avec le sens de souffle des **nəvīʾīm**.

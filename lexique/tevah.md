@@ -21,7 +21,9 @@ Le mot paraît 28 fois dans toute la Bible hébraïque. Vingt-six fois pour le c
 
 Pařʿoh a ordonné de jeter les garçons des Hébreux dans le fleuve. Une mère a caché le sien trois mois, et ne peut plus. Elle prend une *tévāh* de papyrus, elle l'enduit de bitume et de poix, elle y met l'enfant, et elle la pose « *dans les roseaux, au bord du fleuve* » (*Exode* 2:3). La fille de Pařʿoh l'aperçoit et l'envoie chercher (*Exode* 2:5). L'enfant sera [[Mosheh|Moshèh]].
 
-Mets les deux scènes côte à côte. ==Une boîte enduite, des eaux qui tuent, et une vie gardée à l'intérieur.== Le texte n'explique pas ce rapprochement. L'ONT le lit dans le choix du mot : il n'y a que ces deux *tévāh*.
+Mets les deux scènes côte à côte. ==Une boîte enduite, des eaux qui tuent, et une vie gardée à l'intérieur.== Le texte n'explique pas ce rapprochement. Il est dans le mot : il n'y a que ces deux *tévāh*. Et la mère a regardé son fils, et vu « *qu'il était **tōv*** » (*Exode* 2:2), comme **ʾĔlohīm** regardait ses œuvres (*Genèse* 1).
+
+Rashi, au onzième siècle, comparait déjà les deux caissons. Celui de [[Noaḥ]] est enduit de poix dedans et dehors, parce que les eaux sont violentes. Celui de l'enfant n'a la poix qu'au-dehors : l'eau du fleuve est calme, et le petit n'en sentira pas l'odeur.
 
 ## Ce que la forme laisse voir
 
@@ -45,6 +47,7 @@ Probablement de la langue de [[Mitsrayim|Mitsřayim]], où un mot voisin veut di
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *kibōtos* 24 fois sur 24 dans la *Genèse*, et 172 fois sur 176 pour *ʾărōn*. Le mot *thibis* se lit dans [*Exode* 2](https://ebible.org/grcbrent/EXO02.htm), édition de Brenton.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée תֵּבָה : l'emprunt à l'égyptien.
 - Eliezer Ben-Yehuda, *Thesaurus* de la langue hébraïque, à l'entrée תבה, qui en doute.
+- [Rashi sur *Genèse* 6:14](https://www.sefaria.org/Rashi_on_Genesis.6.14) et [sur *Exode* 2:3](https://www.sefaria.org/Rashi_on_Exodus.2.3), pour la comparaison des deux caissons.
 
 ## Formes
 

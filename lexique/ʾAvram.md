@@ -37,7 +37,7 @@ En *Genèse* 15, il s'appelle encore ʾAvřām. Il est mené dehors, sous les é
 
 Ensuite viennent les bêtes fendues en deux. *Jérémie* 34:18 montre ce que faisaient les hommes en pareil cas : ==ils passaient entre les morceaux==, et celui qui rompait la **bəřīth** risquait le sort de la bête.
 
-Mais ici, une **tařdémāh** tombe sur lui. La nuit est là. Et ce qui passe entre les morceaux, c'est « *un four fumant et une torche de feu* » (*Genèse* 15:17). ==ʾAvřām n'y passe pas.== L'ONT y lit que **YHWH** s'engage seul.
+Mais ici, une **tařdémāh** tombe sur lui. La nuit est là. Et ce qui passe entre les morceaux, c'est « *un four fumant et une torche de feu* » (*Genèse* 15:17). ==ʾAvřām n'y passe pas.== Ramban, au treizième siècle, le dit ainsi : c'est la présence de **YHWH** qui a passé entre les morceaux. Et la phrase suivante ne demande rien à ʾAvřām : « *à ta descendance j'ai donné cette terre* » (15:18). ==Un seul s'est engagé.==
 
 ## Où ce nom s'arrête
 
@@ -63,6 +63,7 @@ Ce que son histoire touche : la **bəřīth**, l'**ʾĕmūnāh**, la **tsədāq�
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît soixante et une fois : cinquante-neuf dans la *Genèse*, une dans les *Chroniques*, une dans *Néhémie*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אַבְרָם : « père élevé », ou « le Père est élevé ».
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 244 : la liste de Karnak, et la lecture « champ d'Abram », proposée par James Breasted.
+- [Ramban sur *Genèse* 15:17](https://www.sefaria.org/Ramban_on_Genesis.15.17) : la présence de **YHWH**, passée entre les morceaux.
 
 ## Source
 

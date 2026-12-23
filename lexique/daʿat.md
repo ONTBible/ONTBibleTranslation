@@ -27,7 +27,9 @@ L'arbre défendu est celui de la **daʿath** du **tōv** et du **řaʿ** (Genès
 
 La Bible donne deux repères. Ailleurs, « *connaître* **tōv** *et* **řaʿ** », c'est ce que les petits enfants ne savent pas encore (Deutéronome 1:39). Et quand le roi Shəlomoh demande de quoi bien juger, c'est de « *distinguer* **tōv** *de* **řaʿ** » (1 Rois 3:9). Dans le Jardin même, le serpent promet : « *vous serez comme* **ʾĔlohīm**, *connaissant* **tōv** *et* **řaʿ** » (Genèse 3:5). **YHWH** **ʾĔlohīm** le confirme : l'homme est devenu « *comme l'un de nous* » (Genèse 3:22).
 
-L'ONT le comprend ainsi. Ce que l'arbre offre n'est pas une leçon de plus : c'est ==la place du juge==. Décider soi-même de ce qui est **tōv** et de ce qui est **řaʿ**, au lieu de le recevoir. L'homme l'a prise avant qu'on la lui donne.
+Regarde maintenant le geste. Sur toute la première page, c'est **ʾĔlohīm** qui regarde, et il « *vit que c'était* **tōv** ». Devant l'arbre, le récit reprend ces mots pour quelqu'un d'autre : « *la* **ʾishshāh** *vit que l'arbre était* **tōv** », et elle prend (Genèse 3:6). ==Elle est à la place du juge.== C'est la place que Shəlomoh, lui, demande.
+
+D'autres ont lu autrement. Pour Ibn Ezra, cette **daʿath** est l'éveil du désir entre l'homme et la femme. Pour Ramban, c'est la volonté de choisir une chose ou son contraire.
 
 ## Avec la crainte
 
@@ -38,6 +40,7 @@ Dans Ésaïe 11:2, la **daʿath** vient en paire avec **yiřʾath YHWH**, la con
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 93 emplois y sont comptés, dont 40 dans les Proverbes, 11 dans Job et 10 dans Ésaïe.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée דַּעַת, pour les sens du mot, dont l'habileté de l'artisan et l'arbre du Jardin.
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 63 emplois. Elle dit *gnōsis*, la connaissance, 23 fois, et *aisthēsis*, la perception, 16 fois. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
+- [Ibn Ezra, *Commentaire de la Genèse*, 3:6](https://www.sefaria.org/Ibn_Ezra_on_Genesis.3.6), douzième siècle, et [Ramban, 2:9](https://www.sefaria.org/Ramban_on_Genesis.2.9), treizième siècle, pour les deux autres lectures de l'arbre.
 
 ## Formes
 

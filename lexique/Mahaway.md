@@ -9,7 +9,7 @@
 
 ## Le shém
 
-(*Mahaway* / מהוי) — l'étymologie n'est pas assurée dans les fragments araméens. Il est fils de [[Bařaqel]], et l'ONT le nomme ==le **malʾākh** des **gibbarayaʾ**== — leur envoyé.
+(*Mahaway* / מהוי) — l'étymologie n'est pas assurée dans les fragments araméens. Il est fils de [[Bařaqel]]. Les **gibbarayaʾ** l'appellent et l'envoient porter leur question : c'est pourquoi l'ONT le nomme ==leur **malʾākh**==, leur envoyé.
 
 ## Ce que le corpus en fait
 

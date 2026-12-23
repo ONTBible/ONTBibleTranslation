@@ -19,7 +19,7 @@ Au début du chemin, il veut dire « savoir » :
 
 « *Et l'**ʾĀdām** connut* [[Ḥawwah|Ḥawwāh]] *sa **ʾishshāh**, et elle conçut* » (Genèse 4:1).
 
-On dit souvent que c'est une façon pudique de parler. Peut-être. Mais d'autres langues de la région font la même chose, l'akkadien par exemple, avec son verbe « apprendre, connaître ». L'ONT y entend plus qu'une pudeur : ==on connaît quelqu'un en partageant sa vie==, et l'union des corps en est un des lieux.
+On dit souvent que c'est une façon pudique de parler. Peut-être. Mais d'autres langues de la région font la même chose, l'akkadien par exemple, avec son verbe « apprendre, connaître ». Et l'hébreu a d'autres façons de dire l'union des corps, « *venir vers* » (Genèse 16:4) ou « *se coucher avec* » (Genèse 34:2). Celle-ci garde quelque chose de plus. Dans *Hōshéaʿ*, **YHWH** le dit à son peuple comme à une fiancée : « *je te fiancerai à moi avec* **ʾĕmūnāh**, *et tu connaîtras* **YHWH** » (Osée 2:22 (2:20)). ==Connaître, c'est être lié à quelqu'un, et vivre de ce lien.==
 
 Le verbe n'est pas tendre par lui-même. À [[Sedom|Sədom]], les hommes qui entourent la maison veulent aussi « connaître » les visiteurs (Genèse 19:5), et c'est une violence.
 
@@ -31,7 +31,7 @@ Et avant que Yiřməyāhū soit né : « *avant de te façonner dans le ventre,
 
 ## Et l'arbre ?
 
-L'arbre du Jardin porte un nom formé sur ce verbe : la **daʿath**, la connaissance, de ce qui est **tōv** et de ce qui est **řaʿ** (Genèse 2:9). Si *yādaʿ* n'était que « savoir », l'arbre donnerait une leçon. L'ONT comprend qu'il donne davantage : ==faire soi-même l'expérience du verdict==, dire soi-même ce qui est tōv.
+L'arbre du Jardin porte un nom formé sur ce verbe : la **daʿath**, la connaissance, de ce qui est **tōv** et de ce qui est **řaʿ** (Genèse 2:9). Si *yādaʿ* n'était que « savoir », l'arbre donnerait une leçon. Mais démêler le **tōv** du **řaʿ**, c'est la tâche du juge. Shəlomoh demande un **lév** qui écoute, « *pour juger ton peuple, pour discerner entre* **tōv** *et* **řaʿ** » (1 Rois 3:9). Ramban, au treizième siècle, comprend cette **daʿath** comme un vouloir : celui qui mange du fruit peut choisir une chose ou son contraire. ==L'arbre ne donne pas une leçon, il fait asseoir l'homme à la place du juge== : dire soi-même ce qui est **tōv**.
 
 Dès que le fruit est mangé, le verbe revient : « *et ils connurent qu'ils étaient nus* » (Genèse 3:7).
 
@@ -44,6 +44,7 @@ Devant la vallée pleine d'os, **YHWH** demande à Yəḥèzqéʾl si ces os peu
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y paraît 945 fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יָדַע : apprendre, savoir, distinguer, connaître une personne, s'unir à elle, choisir.
 - [*The Assyrian Dictionary* de l'université de Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume L, pages 53 à 55 : l'akkadien *lamādu*, « apprendre, comprendre », dit aussi l'union des corps, dans les textes anciens. Volume I/J, pages 20 et suivantes : *idû*, « savoir, connaître », est le parent de *yādaʿ*.
+- [Ramban sur *Genèse* 2:9](https://www.sefaria.org/Ramban_on_Genesis.2.9), treizième siècle : la **daʿath** de l'arbre comprise comme le pouvoir de vouloir et de choisir.
 
 ## Formes
 

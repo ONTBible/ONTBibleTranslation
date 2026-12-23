@@ -37,7 +37,7 @@ Ouvre maintenant *Genèse* 6:11-13, juste avant les eaux, et regarde le mot reve
 
 Suis la grammaire, elle raconte l'histoire. L'**ʾèřèts** est abîmée, et le verset 11 ne dit pas encore par qui. Le verset 12 le dit : tout **bāsāř** a ruiné le chemin qui était le sien. Puis **ʾĔlohīm** parle, et il prend ==le même verbe pour ce qu'il va faire==.
 
-L'ONT lit là une continuité. Ce que **ʾĔlohīm** annonce porte le nom de ce qui était déjà en train de se passer : la ruine était commencée, il la mène jusqu'au bout.
+Ce qu'il annonce porte donc le nom de ce qui se passait déjà. Et il le dit au même verset : « *la fin de tout* **bāsāř** *est venue devant moi* » (6:13). ==La ruine était commencée, il la mène jusqu'au bout.==
 
 ## Les eaux, puis une ville
 

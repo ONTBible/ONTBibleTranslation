@@ -27,7 +27,7 @@ Le livre de *Ḥănōkh* dresse la liste des chefs descendus avec [[Shemiḥazah
 
 Relis la liste des descendus : presque tous leurs noms se terminent par **ʾÉl**. Ils ont quitté leur place, et ==leur nom parle toujours de celui qu'ils ont quitté==.
 
-La *Genèse* en donne un autre exemple, sans le commenter. Dans la maison de [[Qayin]], deux hommes s'appellent [[Meḥouyaʾel|Məḥūyāʾél]] et [[Metoushaʾel|Məthūshāʾél]] (*Genèse* 4:18). L'ONT y lit une même leçon : ==porter **ʾÉl** dans son nom ne suffit pas pour se tenir à son rang==.
+La *Genèse* en donne un autre exemple, sans le commenter. Dans la maison de [[Qayin]], deux hommes s'appellent [[Meḥouyaʾel|Məḥūyāʾél]] et [[Metoushaʾel|Məthūshāʾél]] (*Genèse* 4:18). Leur lignée finit sur un chant de vengeance (4:23-24). Un maître ancien, Rabbi Yehoshua ben Lévi, a entendu dans *Məḥūyāʾél* le verbe *māḥāh*, effacer, et c'est Dieu qui parle : « *je les efface du monde* ». C'est un jeu de mots, pas une étymologie. Mais il dit ce que les deux récits montrent : ==porter **ʾÉl** dans son nom n'a protégé personne==.
 
 ## Voir aussi
 
@@ -41,3 +41,4 @@ Ce qu'il est : un des **ʿīřīn**. Et ceux qui sont nés d'eux : les **gibbara
 - [*The Book of Enoch*, traduction de R. H. Charles, chapitre 6](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06) et [chapitre 8](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_08), pour la liste des chefs et pour ce qu'ils enseignent.
 - [James R. Davila, introduction au *Livre des Géants*, dans *Old Testament Pseudepigrapha: More Noncanonical Scriptures*, volume 2](https://web.archive.org/web/20250713024034/https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/2025-04/Davila-BauckhamExcerptGiants_0.pdf), 2025. Bařaqel y est le père de Mahaway, sous son nom araméen et sous son nom perse.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בָּרָק, pour l'éclair et les mots voisins.
+- [*Bereshit Rabbah*, 23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2), le grand recueil des anciens maîtres sur la Genèse, pour le jeu de mots sur Məḥūyāʾél.

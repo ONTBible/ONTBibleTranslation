@@ -33,7 +33,9 @@ Au premier chapitre, **ʾĔlohīm** parle, et les choses sont. Au deuxième, **Y
 - il marche dans le jardin, à la brise du jour (3:8) ;
 - il fait des tuniques de peau et les en habille (3:21).
 
-==Celui qui a ordonné les cieux est celui qui habille deux êtres honteux.== L'ONT lit ainsi les deux noms réunis : c'est le même.
+Le verset qui ouvre ce récit fait le lien : « *au jour où* **YHWH ʾĔlohīm** *fit* **ʾèřèts** *et* **shāmayim** » (2:4). Deux noms, et quand il façonne l'homme, un verbe au singulier : *wa-yītsèř*, « il façonna » (2:7). ==Celui qui a fait les cieux est celui qui habille deux êtres honteux.==
+
+Les rabbins le disaient par une image. Un roi a des coupes fragiles : l'eau bouillante les ferait éclater, l'eau glacée aussi. Il mélange les deux. Ainsi **ʾĔlohīm** serait la rigueur, **YHWH** la compassion, et il fallait ==les deux ensemble== pour que le monde tienne.
 
 ## Le moment où le nom manque
 
@@ -55,6 +57,7 @@ On ne le sait pas avec certitude. On a proposé que deux récits, l'un disant **
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Nous y avons compté les vingt emplois de Genèse 2:4 à 3:23, les 35 **ʾĔlohīm** de la première page, et l'unique autre emploi de la Torah.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, sur Genèse 2:4. Il passe en revue les explications et penche pour la réunion de plusieurs textes.
+- [*Bəřéʾshīth Rabbāh*, 12:15](https://www.sefaria.org/Bereishit_Rabbah.12.15), un recueil rabbinique ancien, sur Genèse 2:4 : l'image du roi et de ses coupes.
 
 ## Source
 

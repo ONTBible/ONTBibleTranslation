@@ -20,7 +20,7 @@
 - Les noms [[ʾOhyah]], [[Hahyah]], [[Mahaway]], [[Gilgamesh]] et [[Ḥobabish]] sont tous attestés dans les fragments de Qumrân : 4Q203 pour les deux frères, [[Mahaway]] et [[Ḥobabish]], 4Q530 et 4Q531 pour [[Gilgamesh]].
 - Les graphies araméennes sont données comme repères de niveau 3 ; les manuscrits étant fragmentaires, l'appareil critique complet exigerait une édition diplomatique. Les fragments écrivent ההיה ; l'ONT garde à côté *Ahyah*, la forme des textes manichéens.
 - L'assemblée des **gibbarayaʾ** est attestée en 4Q530, où le mot s'écrit כנשת, « l'assemblée de » ; la forme donnée ici, כנישתא, est celle de l'araméen courant.
-- [[Gilgamesh]] et [[Ḥobabish]] ne sont pas des importations héroïques célébrées ; l'ONT les lit dans un cadre juif de jugement. [[Ḥobabish]] est souvent rapproché de Humbaba dans la recherche moderne.
+- [[Gilgamesh]] et [[Ḥobabish]] ne sont pas ici des héros célébrés : les fragments placent leurs noms parmi les **gibbarayaʾ** que le jugement attend, et Baruch 3:26-28 dit de même des géants « *renommés* » qu'ils ont péri. [[Ḥobabish]] est souvent rapproché de Humbaba dans la recherche moderne.
 
 ### Notes ontologiques
 

@@ -14,7 +14,7 @@ Le choix de l'endroit n'est pas une pudeur du texte : c'est tout le sens. Ce qui
 
 Voilà pourquoi « circoncision » ne suffit pas. Le mot latin décrit une opération — *circum-cidere*, couper autour — et un lecteur français y entend une pratique, éventuellement médicale, éventuellement ethnique. Toute la dimension d'alliance disparaît. Il reste un geste sur un corps, sans ce qui le rend nécessaire.
 
-Le corpus, lui, ne s'arrête pas à la chair. Ce qui est retiré s'appelle l'**ʿořlāh**, ce qui est encore couvert — et le mot vaut aussi bien pour un cœur, des lèvres ou un fruit. L'ONT lit donc dans la ==mīlāh== ==une ouverture== autant qu'une coupe : ce qui était fermé devient disponible à son usage.
+Le corpus, lui, ne s'arrête pas à la chair. Ce qui est retiré s'appelle l'**ʿořlāh**, ce qui est encore couvert — et le mot vaut aussi bien pour un cœur, des lèvres ou un fruit. Une oreille *ʿăřélāh*, dit Yiřməyāhū, ne peut pas écouter (*Jérémie* 6:10). Rashi, au onzième siècle, en tire le sens du mot partout : ==ce qui est bouché==. La ==mīlāh== est donc une ouverture autant qu'une coupe.
 
 Le texte y mène lui-même. Mosheh demande au peuple de circoncire l'**ʿořlāh** de son **lév** (*Deutéronome* 10:16). Des siècles plus tard, *Yiřməyāhū* le demande encore aux hommes de Yəhūdāh, qui portent pourtant déjà le signe dans leur chair (*Jérémie* 4:4). Puis la *Tōřāh* dit que **YHWH** le fera de sa main (*Deutéronome* 30:6).
 
@@ -34,6 +34,7 @@ Un détail qu'on ne remarque plus : ==ʾAvřāhām== l'accomplit sur lui-même, 
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מול, pour le sens du verbe.
 - [Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*](https://www.sefaria.org/Jastrow), 1903, à l'entrée מִילָה. C'est là qu'on trouve le nom, dans l'hébreu des rabbins.
 - [Hérodote, *Histoires*, II, 104](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D2%3Achapter%3D104), dans la traduction anglaise de Godley.
+- [Rashi, *Commentaire de l'Exode*, 6:12](https://www.sefaria.org/Rashi_on_Exodus.6.12), onzième siècle : les lèvres, l'oreille, le **lév**, la chair et le fruit, chaque fois « bouchés ».
 
 ## Source
 

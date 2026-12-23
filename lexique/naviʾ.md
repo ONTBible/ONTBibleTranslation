@@ -41,7 +41,11 @@ Le titre ne garantit rien. Baʿal a ses **nəvīʾīm**, quatre cent cinquante c
 
 ## Un seul office
 
-L'ONT tient le ==nāvīʾ== pour la même réalité que le **shālīaḥ**, l'envoyé. Les lettres écrites en grec énumèrent des offices distincts : envoyés, prophètes, annonceurs, bergers, enseignants (Éphésiens 4:11). L'ONT y lit ==une seule fonction==, vue sous plusieurs angles.
+Qu'est-ce qui fait un **nāvīʾ** ? Il est ==envoyé==. « *Va, je t'envoie vers Pařʿoh* » (Exode 3:10). « *Partout où je t'enverrai, tu iras* » (Jérémie 1:7). Et voici le reproche fait aux faux : « *je n'ai pas envoyé les* **nəvīʾīm**, *et eux, ils ont couru* » (Jérémie 23:21).
+
+C'est pourquoi l'ONT tient le **nāvīʾ** pour la même réalité que le **shālīaḥ**, l'envoyé : le mot vient de ce verbe. Rashi disait déjà que les **nəvīʾīm** sont appelés **malʾākhīm**, un autre mot pour les envoyés.
+
+La lettre aux Éphésiens, écrite en grec, distribue les offices : les uns envoyés, d'autres prophètes, annonceurs, bergers, enseignants (Éphésiens 4:11). Mais regarde [[Mosheh|Moshèh]]. Il garde un troupeau (Exode 3:1), il est envoyé (3:10), il enseigne (Deutéronome 4:5), et on l'appelle **nāvīʾ** (34:10). ==Tout tient dans un seul homme.==
 
 C'est aussi pourquoi elle appelle *Gəvūřōth ha-Nəvīʾīm* le livre qu'on nomme d'ordinaire « Actes des apôtres ». Les **gəvūřōth** sont celles de **YHWH**, accomplies ==à travers== ses envoyés.
 
@@ -51,6 +55,7 @@ C'est aussi pourquoi elle appelle *Gəvūřōth ha-Nəvīʾīm* le livre qu'on n
 - [T. Jonathan Stökl, « נָבִיא/נְבִיאָה »](https://sahd-online.com/words/nabi2/), *Semantics of Ancient Hebrew Database*, 2010, revu en 2024. Il expose le débat entre « celui qui appelle » (Fleming) et « celui qu'on appelle » (Huehnergard). Il ajoute que le mot n'a pas gardé un sens unique d'un livre à l'autre.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נָבִיא. Ils traduisent d'abord par ==porte-parole==.
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume N/1, pages 31 et 32, aux entrées *nabû* : appeler, nommer à une charge, proclamer. L'inscription de Ḥammurapi y est citée.
+- [Rashi, *Commentaire des Nombres*, 20:16](https://www.sefaria.org/Rashi_on_Numbers.20.16), onzième siècle, pour les **nəvīʾīm** appelés **malʾākhīm**. Il le tire de ce verset et de 2 Chroniques 36:16.
 
 ## Formes
 

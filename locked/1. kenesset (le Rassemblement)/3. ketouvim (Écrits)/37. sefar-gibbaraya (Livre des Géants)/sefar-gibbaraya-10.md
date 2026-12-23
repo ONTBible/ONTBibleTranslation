@@ -19,7 +19,7 @@
 
 - Le Livre des Géants anticipe le **mabbūl** par visions et interprétations ; le récit détaillé appartient à *Bə-řéʾshīth* 7-8.
 - 6Q8 porte les trois racines, sans nommer personne. Y reconnaître [[Noaḥ]] et ses trois fils s'appuie sur un récit juif du Moyen Âge, qui le dit en toutes lettres.
-- La lecture du **mabbūl** comme dé-création temporaire est une synthèse ONT.
+- La lecture du **mabbūl** comme dé-création temporaire n'est pas dans les fragments. Elle vient de la Torah : *Genèse* 7:11 rejoint les eaux que 1:6-9 avait séparées, et 8:1-14 les referme et fait reparaître le sec.
 
 ### Notes ontologiques
 

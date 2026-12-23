@@ -28,7 +28,7 @@ La première fois, **ʾĔlohīm** dit : « *Faisons l'**ʾādām** en notre* ts
 
 *Tsèlèm* est la statue, l'image dressée. À quoi sert alors le second mot ? Une vraie statue donne un indice. Au IXᵉ siècle avant notre ère environ, un roi nommé Hadad-yisʿi fait graver un texte araméen sur la sienne, à Tell Fekheriye, en Syrie. L'inscription la désigne avec deux mots : *dmwtʾ* et *ṣlm*. ==Ce sont les deux mots de la Genèse, pour une seule statue.== On pouvait donc les employer l'un pour l'autre.
 
-Le verset, lui, les met ensemble, et l'ONT entend la nuance ainsi. *Tsèlèm* dit la charge : représenter. *Dəmūth* dit la manière : ressembler à celui qu'on représente. Un gouverneur qui agirait à l'opposé de son roi serait encore à son poste, et il ne lui ressemblerait plus. C'est une lecture. Le verset ne détaille pas en quoi consiste la ressemblance.
+Le verset, lui, les met ensemble, et les commentateurs ont cherché la nuance. Pour Ramban, *tsèlèm* est l'allure, ce que l'on voit d'un visage ; *dəmūth* est la ressemblance « *dans la forme et dans l'acte* ». Rashi va dans le même sens : *dəmūth*, c'est « *comprendre et discerner* ». Aussitôt après, le verset donne une charge : « *et qu'ils gouvernent* ». ==Un gouverneur qui agirait à l'opposé de son roi en porterait encore l'image ; il ne lui ressemblerait plus.== Le verset ne détaille pas en quoi consiste la ressemblance, et tous n'admettent pas cette nuance.
 
 ## Du père au fils
 
@@ -46,6 +46,7 @@ Les deux mots ont échangé leur place. ==Ce qui a été donné au premier passe
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée דְּמוּת : la ressemblance, surtout d'aspect extérieur, surtout chez Ézéchiel ; le modèle d'un autel ; des figures de bœufs (2 Chroniques 4:3).
 - [L'inscription de Tell Fekheriye](https://deaps.osu.edu/text_objects/11749), texte araméen et traduction de James D. Moore, université d'État de l'Ohio. *Dmwtʾ* paraît aux lignes 1 et 15, *ṣlm* aux lignes 12 et 16. La statue est datée le plus souvent du IXᵉ siècle avant notre ère ; une date plus haute a été proposée.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic01skin), 1910, page 32 : l'hébreu ne permet pas de bâtir une doctrine sur la différence des deux mots, et Genèse 5:1 et 5:3 le montrent.
+- [Rashi](https://www.sefaria.org/Rashi_on_Genesis.1.26), onzième siècle, et [Ramban](https://www.sefaria.org/Ramban_on_Genesis.1.26), treizième siècle, sur *Genèse* 1:26 : la nuance entre les deux mots.
 
 ## Formes
 

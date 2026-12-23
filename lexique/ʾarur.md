@@ -20,7 +20,9 @@ Le serpent avance encore, mais sur le ventre. Le sol donne encore, mais avec des
 
 [[Qayin]] perd davantage. Le sol « *ne te donnera plus sa force* », et il devient errant (4:12). Il vit pourtant, et **YHWH** le protège d'un signe (4:15). Il bâtit une ville (4:17). Ses descendants jouent de la cithare et travaillent le métal (4:21-22).
 
-L'ONT lit ainsi le mot : ce qui est *ʾāřūř* ne disparaît pas. ==Il fonctionne, mais de travers.== C'est une lecture de ces récits. Les dictionnaires, eux, disent simplement « maudire ».
+Dans ces récits, ce qui est *ʾāřūř* ne disparaît donc pas. ==Il fonctionne, mais de travers.== Le *Deutéronome* le montre aussi : *ʾāřūř* ta corbeille et ton pétrin, dit-il (28:17), et il explique comment. Tu porteras au champ beaucoup de semence, et tu récolteras peu ; tu planteras des vignes, et tu n'en boiras pas le vin (28:38-39).
+
+Ramban, au treizième siècle, comprend de même la parole dite à [[Qayin]] : « *tu sèmeras beaucoup et tu rapporteras peu* ». Les dictionnaires, eux, disent simplement « maudire ».
 
 ## Une parole prononcée devant témoins
 
@@ -39,6 +41,7 @@ La promesse faite à [[ʾAvřām]] le disait déjà : « *Je bénirai ceux qui 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe *ʾāřař* y paraît 63 fois, dont 40 sous la forme *ʾāřūř*, comptées une par une.
 - [James K. Aitken, *ʾārar – to curse*, dans la *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/2-r-r/), 2024. Le mot déclare quelqu'un dans un état mauvais, ou sert à interdire et à menacer. Il est surtout fréquent là où il est question d'alliance.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée ארר, pour l'akkadien *arāru*, « maudire ».
+- [Ramban sur *Genèse* 4:11](https://www.sefaria.org/Ramban_on_Genesis.4.11), qui explique la malédiction de Qayin par un sol qui rend peu.
 
 ## Source
 

@@ -9,7 +9,7 @@
 
 ## Le shém
 
-On lit ʾOhyah (*ʾOhyah* / אוהיה) sur des morceaux de cuir araméens, sans voyelles. ==Comment on le prononçait, personne ne le sait==, et l'ONT ne le cache pas.
+On lit ʾOhyah (*ʾOhyah* / אוהיה) sur des morceaux de cuir araméens, sans voyelles. ==Comment on le prononçait, personne ne le sait.==
 
 Son origine n'est pas assurée non plus. Józef Milik, qui a publié ces fragments, y entendait le verbe *être*, celui qu'on entend aussi dans le nom de **YHWH**. Un autre savant, George Nickelsburg, y voyait un jeu sur ce Nom, et une insolence : des fils de rebelles qui le portent comme un trophée. Ce sont des propositions, rien de plus.
 

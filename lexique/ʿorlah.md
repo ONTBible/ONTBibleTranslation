@@ -28,7 +28,7 @@ Le mot ne reste pas dans la chair, et c'est pourquoi l'ONT le garde en hébreu.
 - « *Leur oreille est **ʿāřél**, ils ne peuvent pas écouter* » (*Jérémie* 6:10). On leur parle, et rien n'entre.
 - « *Circoncisez l'==**ʿořlāh**== de votre **lév**, et ne raidissez plus votre nuque* » (*Deutéronome* 10:16).
 
-Une bouche, une oreille, un **lév** : chaque fois, ==quelque chose est là, entier, et ne remplit pas encore son office==. L'ONT y entend l'image d'une chose encore couverte. C'est une lecture qui éclaire les versets ; la racine du mot, elle, ne prouve pas ce sens.
+Une bouche, une oreille, un **lév** : chaque fois, ==quelque chose est là, entier, et ne remplit pas encore son office==. Rashi, au onzième siècle, rassemble des versets comme ceux-là et dit que le mot veut dire partout ==« bouché »== : l'oreille ne peut pas entendre, le cœur ne peut pas comprendre. Les versets lui donnent raison ; la racine du mot, elle, ne prouve pas ce sens.
 
 ## Une honte, et un retournement
 
@@ -41,6 +41,7 @@ Mais Yiřməyāhū retourne l'insulte contre les siens. Il nomme [[Mitsřayim]],
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom **ʿořlāh** y paraît 16 fois, l'adjectif **ʿāřél** 35 fois. Pour les lèvres et l'oreille, c'est l'adjectif qui est écrit.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à la racine ערל. Le sens premier est « prépuce » ; le fruit et le cœur sont des images. Le sens de la racine y est dit douteux.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée עָרְלָה : le mot arabe parent, *ghurla*, veut dire « prépuce », et non « couvert ».
+- [Rashi, *Commentaire de l'Exode*, 6:12](https://www.sefaria.org/Rashi_on_Exodus.6.12), onzième siècle, pour le sens « bouché », des lèvres jusqu'au fruit.
 
 ## Source
 

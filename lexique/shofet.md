@@ -17,7 +17,9 @@ Celui qui fait cela s'appelle un ==shofét== (*shofét* / שֹׁפֵט). Le mot 
 
 Notre « juge » est un métier à part. Le verbe hébreu est plus large. Quand les anciens réclament un roi, ils disent : « *donne-nous un **mèlèkh** pour nous juger, comme tous les **gōyim*** » (*1 Samuel* 8:5). Et quand Shəlomoh devient roi, il demande un cœur qui écoute, « *pour juger ton peuple* » (*1 Rois* 3:9).
 
-==Un seul verbe pour trancher un litige et pour conduire un peuple.== L'ONT y voit un même geste : remettre les choses à leur place.
+==Un seul verbe pour trancher un litige et pour conduire un peuple.==
+
+Le mot **mishpāt**, de la même racine, aide à voir ce que les deux ont en commun. La tente du désert doit être dressée « *selon son **mishpāt*** » (*Exode* 26:30) : telle qu'elle doit être. Et *Yəshaʿyāhū* demande : « *jugez l'orphelin* » (*Ésaïe* 1:17), c'est-à-dire rendez-lui ce qui lui est dû. ==Juger, c'est remettre les choses comme elles doivent être.==
 
 Les voisins le parlaient aussi. À Carthage, ville fondée par des Phéniciens, les grands magistrats portaient ce titre. Les Romains l'écrivaient *sufes*, et Tite-Live les compare à leurs consuls.
 

@@ -38,9 +38,9 @@ Hors de ces livres, 1 Hénoch le compte parmi les veilleurs saints. Il y a la ch
 
 Quand tu lis [[ʾAvraham|ʾAvřāhām]], il y a un homme derrière le nom : il a eu peur, il a ri, il a vieilli. De Gavřīʾél, aucun de ces textes ne raconte rien de tel. Il est là quand il est envoyé, il parle, et le récit ne le suit pas après.
 
-L'ONT lit donc ce **shém** comme ==le nom d'une charge==. Un **nāvīʾ** porte lui aussi un **dāvāř**, mais il a une vie entre deux paroles, et son **bāsāř** vieillit. Du **malʾākh**, le texte ne montre que la mission.
+Les anciens lecteurs juifs l'ont dit des **malʾākhīm** : « *nous n'avons pas de nom fixe ; nos noms changent, tout suit le service pour lequel on nous envoie* ». C'est Rashi qui fait parler ainsi celui que Yaʿăqov interroge (Genèse 32:30). Leur **shém** serait donc ==le nom d'une charge==. Un **nāvīʾ** porte lui aussi un **dāvāř**, mais il a une vie entre deux paroles, et son **bāsāř** vieillit. Du **malʾākh**, le texte ne montre que la mission.
 
-Un autre récit va dans ce sens. Mānōaḥ demande son nom au **malʾākh** de **YHWH**, et il s'entend répondre : « *Pourquoi demandes-tu mon* **shém** ? *Il est* pèlīʾ », hors de ce qu'on peut saisir (Juges 13:17-18). Celui-là garde son nom. Gavřīʾél dit le sien, et ==ce nom parle d'**ʾÉl**==.
+Un autre récit va dans ce sens. Mānōaḥ demande son nom au **malʾākh** de **YHWH**, et il s'entend répondre : « *Pourquoi demandes-tu mon* **shém** ? *Il est* pèlīʾ », hors de ce qu'on peut saisir (Juges 13:17-18). Celui-là garde son nom. Gavřīʾél, lui, porte le même dans Daniel et dans Luc ; il dit le sien, et ==ce nom parle d'**ʾÉl**==.
 
 ## D'où nous le savons
 
@@ -48,3 +48,4 @@ Un autre récit va dans ce sens. Mānōaḥ demande son nom au **malʾākh** de 
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée *Gavřīʾél*. C'est de là que vient « l'homme de **ʾÉl** ».
 - Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, à la même entrée. C'est de là que vient « force divine ».
 - [R. H. Charles, *The Book of Enoch*, chapitre 20](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_20) et [chapitre 10](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10). C'est la traduction lue ici pour la charge de Gavřīʾél dans 1 Hénoch.
+- [Rashi, *Commentaire de la Genèse*, 32:30](https://www.sefaria.org/Rashi_on_Genesis.32.30), onzième siècle, pour les noms qui changent avec le service. [*Bəřéʾshīth Rabbāh*, 78:4](https://www.sefaria.org/Bereishit_Rabbah.78.4), un recueil rabbinique plus ancien, le disait déjà, en citant Juges 13:18.

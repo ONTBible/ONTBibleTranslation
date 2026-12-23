@@ -38,7 +38,9 @@ Un participe, c'est un verbe en train de se faire : « voyant », de voir. L'h
 
 Un verset aligne trois hommes et trois titres : « *Shəmūʾél le **řoʾèh**, Nāthān le **nāvīʾ**, Gād le **ḥozèh*** » (*1 Chroniques* 29:29). La langue tenait donc les trois mots à part.
 
-Elle ne dit nulle part ce qui les sépare, et un vers les met face à face : on dit « *aux* řoʾīm *: ne voyez pas ! et aux* ḥozīm *: ne contemplez pas !* » (*Ésaïe* 30:10). L'ONT y lit une nuance, et la donne pour ce qu'elle est, une lecture : le **řoʾèh** voit ==ce qui vient==, l'ânesse perdue, l'homme annoncé la veille ; le **ḥozèh** ==pénètre== ce qui reste voilé.
+Elle ne dit nulle part ce qui les sépare, et un vers les met face à face : on dit « *aux* řoʾīm *: ne voyez pas ! et aux* ḥozīm *: ne contemplez pas !* » (*Ésaïe* 30:10).
+
+Alors on en discute. Pour beaucoup, les deux titres se valent. Malbim, un commentateur du dix-neuvième siècle, les sépare par leurs verbes. *Řāʾāh* est le mot ordinaire pour voir : le **řoʾèh** regarde les affaires des gens, et Shəmūʾél, qui était leur juge, portait ce titre. *Ḥāzāh* se dit de ce qu'on voit au-dedans : le **ḥozèh** ==contemple ce qui vient de **YHWH**==.
 
 ## Le voisin du dehors : le řoʿèh
 
@@ -47,7 +49,7 @@ Le berger, **řoʿèh** (רֹעֶה), ressemble à l'oreille au voyant. ==Ce n'e
 - רֹאֶה, avec un *ʾālèf* : **řoʾèh**, celui qui voit, de *řāʾāh*, voir.
 - רֹעֶה, avec un *ʿayin* : **řoʿèh**, celui qui conduit, de *řāʿāh*, paître.
 
-Deux lettres, deux racines. La parenté entre voir et conduire est vraie, et l'ONT la dit ==comme une lecture, non comme un fait de l'hébreu==.
+Deux lettres, deux racines. Il arrive pourtant que les textes rapprochent les deux tâches. *Yəshaʿyāhū* se plaint des guetteurs du peuple, « *tous aveugles* », et au verset suivant il les appelle des bergers, **řoʿīm**, « *qui ne savent pas comprendre* » (*Ésaïe* 56:10-11). ==Celui qui conduit devrait voir.== Mais c'est *Yəshaʿyāhū* qui le dit, pas la langue.
 
 ## Ce que le grec en a fait
 
@@ -59,9 +61,10 @@ Dans les *Chroniques*, elle hésite. Shəmūʾél y reste *blepōn* en 29:29 du 
 
 - ==Le texte hébreu== du codex de Leningrad, vers 1008. Le titre y paraît cinq fois en *1 Samuel* 9, et cinq fois dans les *Chroniques* : trois pour Shəmūʾél (*1 Chroniques* 9:22, 26:28, 29:29), deux pour Ḥănānī (*2 Chroniques* 16:7 et 16:10).
 - ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée רֹאֶה. Il range ces dix emplois et *Ésaïe* 30:10 sous un même titre, et tient le mot pour un équivalent de **ḥozèh**.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֹזֶה. Eux aussi donnent **řoʾèh** et **nāvīʾ** pour ses synonymes : la nuance de l'ONT n'est pas la leur.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֹזֶה. Eux aussi donnent **řoʾèh** et **nāvīʾ** pour ses synonymes : ils ne séparent pas les deux titres comme le fait Malbim.
 - [T. Jonathan Stökl, « רֹאֶה »](https://sahd-online.com/words/ro2eh/), *Semantics of Ancient Hebrew Database*, 2010, revu en 2024. Il ne voit pas de différence de sens entre les deux titres. Il en propose une autre : le **ḥozèh** servirait la cour du roi, le **řoʾèh** répondrait à tout le monde.
 - [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/1SA09.htm), lue à *1 Samuel* 9:9, 9:11, 9:18, *1 Chroniques* 29:29 et *2 Chroniques* 16:7.
+- [Malbim, *Béʾūř ha-Millōth* sur *Ésaïe* 30:10](https://www.sefaria.org/Malbim_Beur_Hamilot_on_Isaiah.30.10), pour la différence entre *řāʾāh* et *ḥāzāh*. Il cite *1 Samuel* 9.
 
 ## Formes
 

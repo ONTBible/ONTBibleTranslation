@@ -25,7 +25,7 @@ Dans le livre de Hōshéaʿ, **YHWH** parle de Yisřāʾél comme d'un enfant à
 
 Regarde le verbe. « Se retourne », c'est *nèhpakh*. Et pour les villes, « bouleversa », c'est *hāfakh*. ==C'est le même.==
 
-La ville a été retournée. Cette fois, c'est le **lév** de **YHWH** qui se retourne, et le pays est épargné. ==Il prend sur lui le mot qui devait tomber sur eux.== C'est la lecture de l'ONT, mais le verbe, lui, est bien là deux fois.
+La ville a été retournée. Cette fois, c'est le **lév** de **YHWH** qui se retourne, et le pays est épargné. ==Il prend sur lui le mot qui devait tomber sur eux.== David Qimḥi, un savant du Moyen Âge, l'avait entendu : tu méritais que je retourne ton pays comme ces villes, dit-il, mais c'est mon cœur qui s'est retourné.
 
 ## Voir aussi
 
@@ -37,6 +37,7 @@ Son roi : [[Shinʾav|Shinʾāv]]. Le mot qu'on entend dans son nom : **ʾădām�
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît cinq fois, toujours avec Tsəvoyīm. Le verbe *hāfakh* s'y lit en *Deutéronome* 29:22 et en *Osée* 11:8.
 - [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/admah.html), éd. James Orr, 1939, à l'article « Admah » : la racine « rouge », et un emplacement proposé sans preuve.
+- [David Qimḥi, *Commentaire d'Osée*, 11:8](https://www.sefaria.org/Radak_on_Hosea.11.8), vers 1200, pour les villes retournées et le cœur retourné.
 
 ## Source
 

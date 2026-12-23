@@ -40,11 +40,13 @@ Le mot sert aussi à parler des hommes, et c'est toujours une image. Un roi reje
 
 La *Bəřīth Ḥădāshāh* reprend l'image en grec, avec le mot *skeuos*. Shāʾūl de Tarsos y est « *un* skeuos *de choix* », pour porter un nom devant les peuples (Actes 9:15). Et lui-même écrit : « *nous avons ce trésor dans des* skeuos *d'argile* » (2 Corinthiens 4:7).
 
-## Une lecture de l'ONT
+## Un kəlī pour entendre, un kəlī pour voir
 
-De là, l'ONT tire une idée qu'il faut donner pour ce qu'elle est : une lecture, et non une phrase du texte. ==Ce que quelqu'un perçoit dépend de ce qu'il est fait pour recevoir.== Un **nāvīʾ** voit ce que son voisin ne voit pas, et rien n'a changé dans le paysage. L'ONT dit alors que c'est le **kəlī** qui diffère, et elle éclaire ainsi l'**ʿōlām**, ce qui échappe au regard.
+Les maîtres du Talmud ont pris l'image pour l'écoute. Chez les hommes, dit Rabbi Zeira, « *un* **kəlī** *vide reçoit, un* **kəlī** *plein ne reçoit pas* ». Avec Dieu, c'est l'inverse : « *le plein reçoit, le vide ne reçoit pas* » (*Berakhot* 40a). Il le tire du verbe doublé de l'*Exode*, *ʾim shāmōaʿ tishmaʿ*, « *si écouter, tu écoutes* » (15:26). ==Celui qui a déjà écouté peut écouter encore.==
 
-Aucun verset n'emploie le mot **kəlī** pour dire où la **Řūaḥ** de **YHWH** se pose. L'image vient du potier, des objets de la tente et des hommes comparés à des **kélīm**.
+Un récit montre quelque chose de proche pour les yeux. Le serviteur d'ʾĔlīshāʿ sort au matin et ne voit que l'armée qui encercle la ville. ʾĔlīshāʿ prie : « *ouvre ses yeux, et qu'il voie* ». Et la montagne est pleine de chevaux et de chars de feu (2 Rois 6:15-17). Le récit ne dit pas qu'ils viennent d'arriver. ==Ce qui a changé, ce sont les yeux qui regardent.== Le mot **kəlī** n'est pas dans ce récit, mais l'image y est : on reçoit selon ce qu'on est. Elle aide à comprendre l'**ʿōlām**, ce qui échappe au regard.
+
+Aucun verset n'emploie le mot **kəlī** pour dire où la **Řūaḥ** de **YHWH** se pose. L'image vient des hommes comparés à des **kélīm**, et du Talmud.
 
 ## D'où vient le mot ?
 
@@ -61,6 +63,7 @@ Aucun verset n'emploie le mot **kəlī** pour dire où la **Řūaḥ** de **YHWH
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כְּלִי : « objet, ustensile, récipient », avec les armes, les bijoux, les bagages ; le mot y est rangé sous **kālāh**.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée כְּלִי : il préfère le verbe כול, « contenir, mesurer », et cite l'autre explication.
 - ==Le texte grec== de la *Bəřīth Ḥădāshāh*, édition de la Society of Biblical Literature : *skeuos* en Actes 9:15 et 2 Corinthiens 4:7. ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *skeuos* rend **kəlī** 211 fois sur 236.
+- [Talmud de Babylone, *Berakhot* 40a](https://www.sefaria.org/Berakhot.40a) : le **kəlī** vide et le **kəlī** plein. Le Talmud hésite sur l'auteur du mot, Rabbi Zeira ou Rabbi Ḥinnena bar Pappa.
 
 ## Formes
 

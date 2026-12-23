@@ -23,7 +23,9 @@ Il y a donc bien des commandements qu'on enfreint, et le mot sert aussi pour cel
 
 ## Trois mots qui se tiennent
 
-L'ONT lit ce verbe avec deux autres mots. Le **tōv** dit qu'une chose est ajustée à sa destination. Le **řaʿ** dit qu'elle s'en écarte. ==**Ḥātāʾ**== nomme ==l'acte== par lequel l'écart se produit.
+Les textes mettent ce verbe avec deux autres mots. Qohèlèth l'oppose au **tōv** : « *il n'y a pas sur l'**ʾèřèts** d'homme **tsaddīq** qui fasse le **tōv** et ne **ḥātāʾ** pas* » (Ecclésiaste 7:20). Et Yōséf, tu viens de le lire, le joint au **řaʿ**.
+
+Chacun a sa part. Le **tōv** dit qu'une chose est ajustée à sa destination. Le **řaʿ** dit qu'elle s'en écarte. ==**Ḥātāʾ**== nomme ==l'acte== par lequel l'écart se produit.
 
 ## La bête à la porte
 

@@ -17,7 +17,7 @@ Le mot couvre tout ce qui va mal : ce qui est mauvais au goût, ce qui fait souf
 
 ## L'envers de tōv
 
-C'est l'exact envers de **tōv**, et il faut les tenir ensemble. **Tōv** constate qu'une chose est ajustée à ce pour quoi elle est faite. ==**Řaʿ**== constate qu'elle ne l'est pas. L'ONT lit donc d'abord dans ce couple ==un verdict sur un ajustement==, comme on dit d'un mur qu'il est d'aplomb ou de travers.
+C'est l'exact envers de **tōv**, et il faut les tenir ensemble. **Tōv** constate qu'une chose est ajustée à ce pour quoi elle est faite. ==**Řaʿ**== constate qu'elle ne l'est pas. Les gens de [[Yeriḥo|Yəřīḥō]] emploient les deux dans la même phrase : l'endroit est **tōv**, les eaux sont *řāʿīm*. Personne n'est en faute. C'est ==un verdict sur un ajustement==, comme on dit d'un mur qu'il est d'aplomb ou de travers.
 
 « Le Mal », avec sa majuscule, fait penser à une puissance qui existerait par elle-même, en face de Dieu. Le mot hébreu ne dit rien de tel. Il qualifie une eau, un fruit, une parole, un acte.
 
@@ -29,7 +29,9 @@ La suite est de la même veine. La terre est ruinée (6:12), et les eaux qui ava
 
 ## L'arbre
 
-L'arbre du jardin est celui de la **daʿath** du **tōv** et du **řaʿ** (Genèse 2:9). Il ne propose pas une leçon de morale. L'ONT y lit la prétention de ==dire soi-même ce qui est ajusté et ce qui ne l'est pas==. En Genèse 1, ce verdict-là, c'est **ʾĔlohīm** qui le rend.
+L'arbre du jardin est celui de la **daʿath** du **tōv** et du **řaʿ** (Genèse 2:9). Qui rend ce verdict ? En Genèse 1, c'est **ʾĔlohīm** : il regarde, et il « *vit que c'était* **tōv** ». Devant l'arbre, les mêmes mots changent de bouche : « *la* **ʾishshāh** *vit que l'arbre était* **tōv** » (Genèse 3:6). ==Elle dit elle-même ce qui est ajusté==, et elle prend.
+
+Plus tard, le roi Shəlomoh demandera à **YHWH** de savoir « *distinguer* **tōv** *de* **řaʿ** », pour juger son peuple (1 Rois 3:9). Lui, il le demande.
 
 ## D'où nous le savons
 

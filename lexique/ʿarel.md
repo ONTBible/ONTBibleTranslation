@@ -29,7 +29,7 @@ Mais la Bible ne s'arrête pas à la chair. Elle emploie le mot pour ==tout ce q
 
 - Les lèvres. [[Mosheh|Moshèh]] doit parler à [[Parʿoh|Pařʿoh]]. Il objecte qu'il est « **ʿāřél** *des lèvres* » (*Exode* 6:12). Sa parole ne sort pas.
 - L'oreille. « *Leur oreille est* ʿăřélāh, *ils ne peuvent pas écouter* » (*Jérémie* 6:10).
-- Le cœur. *Lévitique* 26:41 parle d'un **lév** **ʿāřél** qui finit par se courber.
+- Le cœur. *Lévitique* 26:41 parle d'un **lévāv** **ʿāřél** qui finit par se courber.
 
 Et c'est là que le mot se retourne. Jérémie fait la liste des peuples voisins, et il y glisse le sien. Puis il conclut : tous les **gōyim** sont *ʿăřélīm*, et « *toute la maison de Yisřāʾél est **ʿāřél** de cœur* » (*Jérémie* 9:25 ; 9:26). ==Ceux qui portaient le signe se croyaient dedans.==
 
@@ -37,7 +37,7 @@ Et c'est là que le mot se retourne. Jérémie fait la liste des peuples voisins
 
 Que faire d'un cœur fermé ? Le *Deutéronome* reprend le geste de la **mīlāh** : « *Vous circoncirez la **ʿořlāh** de votre **lév*** » (*Deutéronome* 10:16). Plus loin, c'est **YHWH** lui-même qui le fera (*Deutéronome* 30:6).
 
-L'ONT lit donc ce mot comme l'image d'==une chose encore couverte==. L'enlever, c'est rendre la chair à la **bəřīth**, l'oreille à l'écoute, les lèvres à la parole.
+Rashi, au onzième siècle, a rassemblé des versets comme ceux-là et leur donne un seul sens : ==ce qui est bouché==. Des lèvres bouchées, une oreille bouchée, un cœur bouché. Enlever ce qui bouche, c'est rendre la chair à la **bəřīth**, l'oreille à l'écoute, les lèvres à la parole.
 
 ## Voir aussi
 
@@ -48,6 +48,7 @@ L'ONT lit donc ce mot comme l'image d'==une chose encore couverte==. L'enlever, 
 - ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 35 fois, dont 16 dans *Ézéchiel*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עָרֵל : non circoncis ; puis, au figuré, les lèvres, l'oreille, le cœur, et l'arbre fruitier.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée ערל : l'arabe *ʾaghral*, qui veut dire aussi non circoncis.
+- [Rashi, *Commentaire de l'Exode*, 6:12](https://www.sefaria.org/Rashi_on_Exodus.6.12), onzième siècle, pour le sens « bouché » et la liste des versets.
 
 ## Source
 

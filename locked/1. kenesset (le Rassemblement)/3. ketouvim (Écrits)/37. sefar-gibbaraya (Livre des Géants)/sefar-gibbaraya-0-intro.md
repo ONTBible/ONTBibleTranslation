@@ -55,7 +55,7 @@ Sa réponse est structurelle, non morale d'abord : quand les **ʿīřīn** franc
 *Le filtre.* Le critère n'est pas la canonicité mais la *fidélité au réel* : un motif va au corps s'il est attesté par les fragments ou corroboré par un témoin juif indépendant (*==Ḥănōkh==*, *Bə-řéʾshīth*) ; il va aux notes s'il est une trace incertaine ; il est *écarté* ou *reclassé* s'il porte une catégorie étrangère. Ainsi :
 - *admis au corps* : la descente des **ʿīřīn**, la transmission des *řāzīn* hors mandat, l'union à travers les domaines, la naissance des **gibbarayaʾ**, la Terre alourdie, les songes (le jardin, la tablette lavée), la mission de [[Mahaway]] vers [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], la lettre du scribe (4Q203 fr. 8), le décret, le **mabbūl** comme dé-création temporaire ;
 - *tenu aux notes* (trace possible, distribution incertaine) : la répartition exacte des songes entre les rêveurs, la forme continue de la lettre de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] ;
-- *reclassé, non célébré* : [[Gilgamesh]] et [[Ḥobabish]] — noms venus de l'épopée des nations — sont rangés parmi les **gibbarayaʾ** que le jugement attend ; l'ONT y lit la mémoire héroïque retournée en mémoire de démesure. Des savants en discutent.
+- *reclassé, non célébré* : [[Gilgamesh]] et [[Ḥobabish]] — noms venus de l'épopée des nations — sont rangés parmi les **gibbarayaʾ** que le jugement attend. Un autre livre du Second Temple traite ainsi les géants « *renommés* » : ils n'ont pas été choisis, et ils ont péri (Baruch 3:26-28). Que ce livre-ci vise l'épopée elle-même, des savants en discutent.
 
 *Les trois niveaux et la division du travail.* Niveau 1 (corps, leur voix) : un savoir direct, vécu, simplement dit. Niveau 2 (gloses, notre voix) : là se déploient les termes recouvrés. Niveau 3 : (translittération / araméen ou hébreu) — pour les fragments lacunaires, les graphies sont des *repères critiques*, non une restitution diplomatique complète. *Cette introduction portant le cadre, les gloses du corps restent légères ; l'apparat philologique détaillé, fragment par fragment, vit en notes de bas de section à la fin de chaque chapitre (il voyage donc avec le livre — rien dans `context/`).*
 
@@ -74,7 +74,7 @@ Le livre suit l'arc de la démesure antédiluvienne et de sa fin. Des **ʿīřī
 | *Les deux songes* | jardin défait (feu/eaux, racine gardée) ; tablette lavée (noms effacés, un reste) | jardin : 4Q530, 6Q8 ; tablette : 2Q26 ; *Daniel* 4 |
 | [[Mahaway]], **malʾākh** inversé | envoyé *d'en bas* vers Ḥănōkh — l'inverse du **malʾakh** **YHWH** mandaté d'en haut | 4Q530 ; 4Q203 ; versions manichéennes |
 | *La lettre de ==Ḥănōkh==* | le jugement inscrit là où la tablette montrait l'effacement ; [[Řāfāʾél]] y est nommé, et *==Ḥănōkh==* le charge de lier | 4Q203 fr. 8 ; *==Ḥănōkh==* 10 |
-| Le **mabbūl**, dé-création temporaire | il défait pour rétablir : recouvre la confusion, remet la Terre sous distinction | *Bə-řéʾshīth* 6-8 (synthèse ONT) |
+| Le **mabbūl**, dé-création temporaire | il défait pour rétablir : recouvre la confusion, remet la Terre sous distinction | *Genèse* 7:11, où les eaux séparées en 1:6-9 se rejoignent ; 8:1-14, où elles se referment et où le sec reparaît |
 
 Le fait décisif : *ce livre est attesté en araméen à Qumrân*. La reconstruction s'appuie sur des fragments réels — elle ne projette pas un mythe tardif sur un texte perdu.
 
@@ -108,7 +108,7 @@ Le livre contextualise son propre récit par les songes, l'écriture de [[Ḥano
 - *Bə-řéʾshīth amplifié.* Le livre ne commente pas *Bə-řéʾshīth* 6 du dehors : il déploie l'énigme laissée brève — fils d'**ʾĔlohīm**, filles de l'**ʾĀdām**, **nəfīlīm**, **gibbořīm** — en scène : noms, faim, violence, songes, tablette, décret.
 - *Songes et tablette.* Le jardin, le feu, les eaux, la tablette et les noms effacés donnent au récit ses clés internes. Les **gibbarayaʾ** voient leur fin avant de pouvoir la comprendre ; leur puissance ne produit pas l'interprétation.
 - *==Ḥănōkh== lecteur du décret.* [[Mahaway]] envoyé vers [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] montre que le sens n'appartient pas aux puissants. [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] ne devine ni ne fait de prodige : il reçoit, distingue, écrit, transmet. Sa lettre replace la violence des fils sous la faute des pères.
-- *==Gilgamesh== reclassé.* En plaçant [[Gilgamesh]] et [[Ḥobabish]] parmi les **gibbarayaʾ** soumis au jugement, le texte, tel que l'ONT le lit, retourne la mémoire héroïque des nations : ce que les nations élèvent en **kāvōd** guerrière devient mémoire de démesure antédiluvienne. La Torah parlait déjà de tels hommes : *Genèse* 6:4 nomme les **gibbořīm** « *les puissants d'autrefois, les hommes du **shém*** » (*ʾanshé ha-shém*), et l'ONT y entend les héros que les **gōyim** chantent. Ce n'est pas une étiologie historique moderne, mais un reclassement apocalyptique : le **shém** que les nations exaltent est un **shém** de démesure, non d'ordre.
+- *==Gilgamesh== reclassé.* En plaçant [[Gilgamesh]] et [[Ḥobabish]] parmi les **gibbarayaʾ** soumis au jugement, le texte retourne la mémoire héroïque des nations : dans les fragments, le puissant qui vante la force de son bras avoue que ses adversaires sont plus forts que lui (4Q531, fr. 22). La Torah parlait déjà de tels hommes : *Genèse* 6:4 nomme les **gibbořīm** « *les puissants d'autrefois, les hommes du **shém*** » (*ʾanshé ha-shém*). Et Baruch 3:26-28 dit leur fin : ces géants « *renommés* » d'autrefois, **ʾĔlohīm** ne les a pas choisis, et ils ont péri faute de sagesse. Ce n'est pas une étiologie historique moderne, mais un reclassement apocalyptique : le **shém** que les nations exaltent est un **shém** de démesure, non d'ordre.
 - *Portée ontologique.* La grandeur sans mandat n'est pas une vraie grandeur ; le **shém** sans fonction devient charge contre celui qui le porte ; le savoir coupé de la garde défait les limites ; et quand les limites sont défaites, les eaux reviennent.
 - *Prudence.* Le terme « Esséniens » doit rester prudent : le texte est retrouvé à Qumrân et probablement valorisé dans ce milieu, mais son lieu exact de composition n'est pas assuré.
 
@@ -124,7 +124,7 @@ Le corps distingue en permanence l'attesté du reconstruit. Récapitulatif au ni
 - Lettre de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] (ch. 7) : attestée en 4Q203 fr. 8, reconstruite ici de façon continue.
 - Décret détaillé contre [[ʿĂzāʾzél]], [[Shemiḥazah]] et les **gibbarayaʾ** (ch. 9) : surtout *==Ḥănōkh==* 10.
 - Esprits errants issus des **gibbarayaʾ** (ch. 8-9) : surtout *==Ḥănōkh==* 15-16, signalés comme expansion.
-- Lecture du **mabbūl** comme dé-création temporaire (ch. 10) : interprétation ONT à partir de *Bə-řéʾshīth* 6-8.
+- Lecture du **mabbūl** comme dé-création temporaire (ch. 10) : ce n'est pas dans les fragments. L'interprétation s'appuie sur la Torah : en *Genèse* 7:11 les sources du *təhōm* se fendent et les écluses des **shāmayim** s'ouvrent, ce qui défait 1:6-9 ; en 8:1-14 une **řūaḥ** passe, les eaux se referment et le sec reparaît, comme en 1:2-9.
 
 ## Sources consultées
 

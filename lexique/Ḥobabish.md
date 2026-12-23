@@ -25,7 +25,7 @@ Les deux ennemis de l'épopée se retrouvent ==dans le même camp==. Ils sont to
 
 Il ne reste que des morceaux. Sur l'un, Ḥobabish est au milieu d'une conversation, et l'on y parle peut-être de tuer. Sur un autre, il est jugé. ==Du combat dans la forêt, aucun morceau ne dit rien.==
 
-L'ONT y voit un geste que le corpus fait ailleurs. En *Genèse* 1:21, les *tannīnim*, les grands monstres des eaux, ne sont pas des dieux : ==**ʾĔlohīm** les orchestre==, et ils prennent leur place parmi les vivants. Ici aussi, un nom célèbre chez les voisins entre dans le récit, et ==c'est le récit qui lui donne sa place==.
+La première page de la Bible fait quelque chose de semblable. Les *tannīnim*, les grands monstres des eaux, y sont nommés, et la phrase dit seulement que ==**ʾĔlohīm** les orchestre== (*Genèse* 1:21). Ils viennent dans la même liste que les poissons et les oiseaux. Ici, le gardien de la forêt est rangé parmi les géants, et jugé avec eux. ==Le nom vient des voisins ; la place, c'est le récit qui la donne.==
 
 ## Voir aussi
 

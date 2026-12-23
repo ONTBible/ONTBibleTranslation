@@ -31,7 +31,7 @@ Dans tous les cas, c'est ==la manière dont une chose doit être faite==.
 
 La première fois que le mot paraît, il n'est pas seul. **YHWH** dit d'[[ʾAvřāhām]] qu'il commandera à ses fils de garder la voie de **YHWH**, « *pour faire **tsədāqāh** et **mishpāt*** » (*Genèse* 18:19). Le couple revient dans quarante-six versets. Un autre mot de la même famille, **tsèdèq**, l'accompagne dans trente.
 
-L'ONT entend ainsi la paire : la **tsədāqāh** est l'ordre juste, et le **mishpāt** est l'acte qui le rétablit. ʿĀmōs les met dans une seule image : « *que le **mishpāt** roule comme les eaux, et la **tsədāqāh** comme un torrent qui ne tarit pas* » (*Amos* 5:24).
+Que fait chacun des deux ? Les juges, dit la *Tōřāh*, doivent rendre « *un **mishpāt** de **tsèdèq*** » (*Deutéronome* 16:18) : le premier est l'acte, le second est la mesure. Et Ésaïe en fait deux outils de maçon : « *je ferai du **mishpāt** le cordeau, et de la **tsədāqāh** le niveau* » (*Ésaïe* 28:17). ==La **tsədāqāh** est ce qui est droit ; le **mishpāt** est l'acte qui y remet les choses.== ʿĀmōs les met dans une seule image : « *que le **mishpāt** roule comme les eaux, et la **tsədāqāh** comme un torrent qui ne tarit pas* » (*Amos* 5:24).
 
 ## La question d'ʾAvřāhām
 

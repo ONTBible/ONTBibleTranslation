@@ -38,7 +38,7 @@ Le mot des morts, lui, était partagé. Un roi de Tsīdōn, en Phénicie, a fait
 
 ## Ce qui reste d'avant
 
-Un peuple dont il ne subsiste qu'un lit. L'ONT le range près des **nəfīlīm** de *Genèse* 6, parce que ces textes montrent tous ==un monde plus ancien, plus grand, et disparu==. Mais la Bible ne dit pas que les uns descendent des autres.
+Un peuple dont il ne subsiste qu'un lit. La Bible le rapproche des **nəfīlīm** de *Genèse* 6 par un troisième nom, celui de ʿĂnāq. Les explorateurs disent avoir vu « *les* **nəfīlīm**, *fils de ʿĂnāq* » (*Nombres* 13:33). Et les **řəfāʾīm** « *étaient comptés, eux aussi, comme des ʿănāqīm* » (*Deutéronome* 2:11). Les anciens maîtres en ont fait un seul peuple à sept noms, et ces trois-là y sont. ==C'est chaque fois un monde plus ancien, plus grand, et disparu.== Mais la Bible ne dit pas que les uns descendent des autres.
 
 *Ésaïe* 26 parle deux fois des morts. Des maîtres d'hier, il dit : « *Les **řəfāʾīm** ne se lèveront pas* » (26:14). Et cinq versets plus loin, à d'autres : « *Réveillez-vous, criez de joie, habitants de la poussière* » (26:19).
 
@@ -52,6 +52,7 @@ Un peuple dont il ne subsiste qu'un lit. L'ONT le range près des **nəfīlīm**
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée רְפָאִים : les ombres, rattachées par la plupart au verbe רָפָה, faiblir ; et le peuple ancien, dont le nom est « peut-être » le même mot.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux deux entrées רפאים : le phénicien et l'ougaritique *rpʾm*, *rpm*, les morts ; pour le peuple, « étymologie incertaine ».
 - [*DEAPS*, éditions numériques de textes araméens et phéniciens, université d'État de l'Ohio](https://deaps.osu.edu/text_objects/11454), cercueil du roi Eshmunazar de Tsīdōn, ligne 8 : *mškb ʾt rpʾm*, un lieu de repos avec les morts.
+- [*Bereshit Rabbah*, 26, 7](https://www.sefaria.org/Bereshit_Rabbah.26.7), le grand recueil des anciens maîtres sur la Genèse, pour les sept noms.
 
 ## Formes
 

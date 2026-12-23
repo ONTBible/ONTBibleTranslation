@@ -23,7 +23,7 @@ Un voisin de Yisřāʾél l'a fait graver dans la pierre. Vers 840 avant notre �
 
 Un seul chapitre après l'annonce du sommeil, le verbe revient, et ce n'est pas [[Mitsřayim]] qui agit. [[Hāgāř]], la **shifḥāh** égyptienne de [[Sarai|Sāřay]], est enceinte d'[[ʾAvřām]]. Il laisse sa femme libre d'en faire ce qu'elle veut, « *et [[Sarai|Sāřay]] la courba* », et [[Hāgāř]] s'enfuit (*Genèse* 16:6).
 
-Mets les deux phrases côte à côte. ==Des gens de [[Mitsřayim]] courberont les enfants d'[[ʾAvřām]] ; et d'abord, la maison d'[[ʾAvřām]] courbe une femme de [[Mitsřayim]].== Le texte ne le fait pas remarquer. L'ONT le relève, parce que le verbe est le même.
+Mets les deux phrases côte à côte. ==Des gens de [[Mitsřayim]] courberont les enfants d'[[ʾAvřām]] ; et d'abord, la maison d'[[ʾAvřām]] courbe une femme de [[Mitsřayim]].== Le texte ne le fait pas remarquer, mais le verbe est le même, et Ramban, au treizième siècle, ne l'a pas laissé passer : « *notre mère a fauté en la courbant ainsi, et ʾAvřāhām aussi, en laissant faire* ». Il ajoute que le fils de [[Hāgāř]] courbera à son tour leurs enfants.
 
 Puis un **malʾākh** trouve la fugitive et lui dit : « *retourne vers ta maîtresse, et courbe-toi sous ses mains* » (16:9). Le verbe a changé de forme. ==Elle ne sera plus courbée, elle se courbera.==
 
@@ -57,6 +57,7 @@ Et le désert lui-même est dit avec ce mot. **YHWH** a mené son peuple quarant
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à la troisième entrée עָנָה : « être courbé, affligé ». Ils séparent quatre verbes écrits de la même façon, et citent la stèle de Méshaʿ.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la quatrième entrée ענה. Il compare l'arabe *ʿanā*, « être abaissé, soumis ».
 - [La stèle de Méshaʿ](https://en.wikipedia.org/wiki/Mesha_Stele), lignes 5 et 6, conservée au Louvre : texte moabite et traduction.
+- [Ramban sur *Genèse* 16:6](https://www.sefaria.org/Ramban_on_Genesis.16.6), treizième siècle : la faute de Sāřay et d'ʾAvřāhām envers Hāgāř.
 
 ## Formes
 

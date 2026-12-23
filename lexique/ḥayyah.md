@@ -22,7 +22,7 @@ Le sixième jour, la terre fait sortir les vivants, et le texte les range en tro
 - le *řèmès*, ce qui remue au ras du sol ;
 - la ==ḥayyāh de la terre==, les bêtes du dehors.
 
-Nous aurions trié par forme : mammifères, reptiles, insectes. Ici, le rang semble suivre ==la distance à l'homme== : la bête qu'il mène, celle qui file sous ses pieds, celle qui vit hors de sa portée. Le verset ne donne pas lui-même cette raison ; c'est ainsi que l'ONT le lit.
+Nous aurions trié par forme : mammifères, reptiles, insectes. Ici, ce qui sépare la *bəhémāh* de la ==ḥayyāh==, c'est plutôt ==le lien avec l'homme==. La loi du repos de la terre le montre : ce qui pousse tout seul nourrira « *ta* bəhémāh, *et la* ḥayyāh *qui est dans ton pays* » (Lévitique 25:7). L'une est à toi, l'autre est seulement là. Ibn Ezra explique ainsi les mots de la Genèse : la première vit « *avec les hommes* », pour les porter et les nourrir ; la seconde vit dans les champs, « *là où il n'y a pas d'habitation* ». Ramban préfère trier par la nourriture : l'une mange l'herbe, l'autre la chair.
 
 La frontière n'est pas étanche. Ailleurs, le mot s'élargit à tous les animaux : « *voici la ḥayyāh que vous mangerez, parmi toute la* bəhémāh *qui est sur la terre* » (Lévitique 11:2). Il peut aussi se durcir : quand [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] voit la tunique pleine de sang, il crie « *une mauvaise ḥayyāh l'a dévoré* » (Genèse 37:33).
 
@@ -41,6 +41,7 @@ Au bord d'un fleuve étranger, Yəḥèzqéʾl voit quatre formes à quatre face
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour tous les versets cités.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חַיָּה. Ils traduisent « être vivant, animal », et pensent que les bêtes sauvages ont reçu ce nom à cause de leur vigueur et de leur énergie.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée חַיָּה : le mot vient du verbe vivre, et l'araméen, le syriaque et l'arabe *ḥayawān*, « animal », sont formés de la même façon.
+- [Ibn Ezra](https://www.sefaria.org/Ibn_Ezra_on_Genesis.1.24), douzième siècle, et [Ramban](https://www.sefaria.org/Ramban_on_Genesis.1.24), treizième siècle, sur *Genèse* 1:24 : ce qui distingue la *bəhémāh* de la *ḥayyāh*.
 
 ## Formes
 

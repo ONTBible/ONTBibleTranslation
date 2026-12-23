@@ -35,7 +35,7 @@ Dans la *Genèse*, il y a des eaux en haut et une séparation. ==Il n'y a ni com
 
 Plus tard viennent les grandes eaux. « *Toutes les sources du grand* təhōm *se fendirent, et les lucarnes des **shāmayim** s'ouvrirent* » (*Genèse* 7:11). L'eau arrive d'en bas et d'en haut.
 
-Le mot *řāqīaʿ* n'est pas dans ce verset. Mais on reconnaît les deux réserves du deuxième jour. L'ONT lit donc le **mabbūl** comme ==une séparation qui se défait==.
+Le mot *řāqīaʿ* n'est pas dans ce verset. Mais on reconnaît les deux réserves du deuxième jour, celle d'en bas et celle d'en haut (1:7). Ce qui avait été séparé se rejoint : ==la séparation se défait==. Et quand tout s'arrête, le texte referme les deux mêmes portes, dans le même ordre : les sources du *təhōm*, puis les lucarnes des **shāmayim** (8:2).
 
 ## Au-dessus
 

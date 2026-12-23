@@ -57,7 +57,7 @@ Le Deutéronome avait posé la limite d'avance. Le *mèlèkh* sera ==un frère p
 
 ## Formes
 
-melekh · melakhim · malkhei · melakhim ʿammim · malakh · wa-yimlokh · yimlokh
+melekh · melakhim · məlākhīm · malkhei · melakhim ʿammim · malakh · wa-yimlokh · yimlokh
 
 ## Source
 

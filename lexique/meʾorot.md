@@ -21,7 +21,9 @@ Le mot vient de *ʾōř*, la lumière. On peut traduire ==« ce qui éclaire �
 
 Entre maintenant dans la tente du désert. Il fait sombre, et une chose brille. L'huile qu'on y brûle est l'huile du *māʾōř*, « *de l'huile d'olive pure, pilée* » (Exode 27:20), et le chandelier s'appelle *mənořath ha-māʾōř* (Nombres 4:9).
 
-Dix des dix-neuf emplois du mot sont là, dans la tente. Cinq sont dans le récit du quatrième jour. ==Ce qui éclaire le ciel et ce qui éclaire le sanctuaire portent le même nom.== L'ONT y voit un signe de plus que le monde est décrit comme une demeure.
+Dix des dix-neuf emplois du mot sont là, dans la tente. Cinq sont dans le récit du quatrième jour. ==Ce qui éclaire le ciel et ce qui éclaire le sanctuaire portent le même nom.==
+
+Le *Midrash Tanḥuma*, un commentaire juif ancien, met les deux face à face : au quatrième jour les *məʾořoth*, dans la tente le chandelier d'or. Et un psaume dit que **YHWH** étend les **shāmayim** « *comme une toile* » (Psaumes 104:2). C'est *yəřīʿāh*, le mot des toiles de la tente (Exode 26:7). ==Le monde y est décrit comme une demeure.==
 
 Et les deux ont un service à faire. Ceux du ciel séparent le jour de la nuit, marquent les temps fixés, les jours et les années, et éclairent l'**ʾèřèts** (Genèse 1:14-17).
 
@@ -31,7 +33,7 @@ Chez les voisins, le soleil et la lune étaient des dieux. En Babylonie, Shamash
 
 Yisřāʾél connaissait la tentation. La loi prévient : « *de peur que tu lèves les yeux vers les* **shāmayim**, *que tu voies le soleil, la lune et les étoiles, […] et que tu te prosternes devant eux* » (Deutéronome 4:19). Et sous les derniers rois de Yəhūdāh, on brûlait bel et bien des parfums pour eux (2 Rois 23:5).
 
-Beaucoup de lecteurs pensent donc que le silence de Genèse 1 est voulu : pas de noms qui soient aussi des noms de dieux, seulement une tâche. C'est la lecture de l'ONT. Le texte, lui, ne l'explique pas. Et il ne faut pas la forcer : « lampe » n'est pas une moquerie. En Égypte, on appelait le dieu-soleil « la lampe vivante », et un chant de Dāwid dit à **YHWH** : « *c'est toi ma lampe* » (2 Samuel 22:29).
+Beaucoup de lecteurs pensent donc que le silence de Genèse 1 est voulu : pas de noms qui soient aussi des noms de dieux, seulement une tâche. Le texte, lui, ne l'explique pas. Et il ne faut pas forcer cette lecture : « lampe » n'est pas une moquerie. En Égypte, on appelait le dieu-soleil « la lampe vivante », et un chant de Dāwid dit à **YHWH** : « *c'est toi ma lampe* » (2 Samuel 22:29).
 
 ## La lumière était là avant
 
@@ -51,6 +53,7 @@ Le mot passe aussi sur les visages. « *La lumière des yeux réjouit le* **lé
 - [Raymond de Hoop et Cornelis Houtman, « *māʾōr* – light (source) »](https://sahd-online.com/words/ma2or/), *Semantics of Ancient Hebrew Database* : le mot dit la lumière plutôt qu'un objet ; les noms tus parce qu'ils sont des noms de dieux ; l'objection tirée de l'Égypte, et « la lampe vivante ».
 - [« Shamash »](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Shamash) et [« Sin (moon-god) »](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sin_%28moon-god%29), *Encyclopædia Britannica*, 1911 : leurs villes et leurs temples.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מָאוֹר : « lumière, ce qui porte la lumière, lampe », de la racine אור.
+- [*Midrash Tanḥuma*, *Pəqūdé* 2](https://www.sefaria.org/Midrash_Tanchuma,_Pekudei.2), pour les *məʾořoth* du quatrième jour mis en face du chandelier d'or.
 
 ## Formes
 

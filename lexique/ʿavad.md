@@ -22,7 +22,9 @@ De ce verbe vient *ʿèvèd*, « le serviteur, l'esclave ». Le même mot nomm
 
 Mais les deux verbes se retrouvent côte à côte ailleurs, et c'est au désert, autour de la Demeure. Les Lévites « *garderont* » sa charge « *pour ==servir== le service de la Demeure* » (*Nombres* 3:7-8, et encore 8:26 et 18:7). Dans ces versets, garder vient d'abord et servir ensuite.
 
-Plusieurs lecteurs en ont conclu que ==l'**ʾĀdām** tient au Jardin la place d'un desservant==. L'idée est ancienne : un commentaire juif de la *Genèse* entendait déjà dans ces deux verbes les offrandes. L'ONT lit ainsi : le Jardin est un sanctuaire, et l'homme y a un office. Il faut savoir que c'est une lecture. Les deux verbes vont aussi ensemble pour un berger qui garde des troupeaux (*Osée* 12:13).
+Plusieurs lecteurs en ont conclu que ==l'**ʾĀdām** tient au Jardin la place d'un desservant==. L'idée est ancienne : un commentaire juif de la *Genèse* entendait déjà dans ces deux verbes les offrandes. Le livre des *Jubilés*, plus vieux encore, dit du jardin d'ʿÉdèn qu'il est « *le saint des saints, et la demeure du Seigneur* » (*Jubilés* 8:19).
+
+Le verset, lui, ne nomme ni autel ni offrande. Et les deux verbes vont aussi ensemble pour Yaʿăqov, qui sert et garde pour une **ʾishshāh** (*Osée* 12:13).
 
 ## Après la fracture
 
@@ -43,6 +45,7 @@ Au bord de la mer, le peuple a peur et le dit crûment : « *laisse-nous, que n
 - [*Bəřéshīth Rabbah* 16:5](https://www.sefaria.org/Bereishit_Rabbah.16.5), un commentaire juif ancien de la *Genèse* : « *pour le servir et pour le garder : ce sont les offrandes* ».
 - [G. K. Beale, « Garden Temple »](https://reformedperspectives.org/articles/gk_beale/gre_beale.GardenTemplept1.html), qui défend aujourd'hui la lecture du Jardin comme sanctuaire et de l'homme comme desservant.
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 162 emplois : *douleuō*, « servir un maître », 74 fois ; *latreuō*, « servir un dieu », 32 fois ; *ergazomai*, « travailler », 17 fois. Le grec sépare ce que l'hébreu tient ensemble. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
+- [*Livre des Jubilés* 8:19](https://www.sefaria.org/Book_of_Jubilees.8.30), écrit au deuxième siècle avant notre ère environ, pour le jardin d'ʿÉdèn comme saint des saints.
 
 ## Source
 

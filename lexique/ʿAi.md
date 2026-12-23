@@ -10,7 +10,7 @@
 
 Le texte écrit presque toujours le nom avec l'article : *hā-ʿAy* (הָעַי), ==« la ʿAy »==, comme on dirait « la Butte ». Il ressemble à *ʿī* (עִי), ==le tas de ruines== : Mikhāh emploie ce mot pour une capitale qu'il voit réduite à un tas de pierres dans un champ (*Michée* 1:6).
 
-Beaucoup entendent donc « la Ruine ». Aucun verset ne le dit, et l'ONT le donne comme ==une lecture probable==.
+Beaucoup entendent donc « la Ruine ». L'article va dans ce sens : l'hébreu n'en met pas devant un nom propre, sauf quand on y entend encore un mot de tous les jours. Aucun verset ne l'explique pourtant : ==c'est probable, ce n'est pas certain==.
 
 ## Une tente entre deux villes
 
@@ -41,6 +41,7 @@ Où le corpus la reprend : la campagne de Yəhōshuaʿ, avec [[Yeriḥo|Yəřī�
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 39 fois, dont 32 dans *Josué*.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée עִי : « ruine, tas de ruines ».
 - [Joseph A. Callaway, le fouilleur du site de 1964 à 1972](https://deadseaquake.info/EarthquakeCatalogOfTheDeadSea/Sites/Archaeo/EtTell.html), article de la *New Encyclopedia of Archaeological Excavations in the Holy Land*, 1993, vol. 1, cité sur cette page. Une ville de 3310 à 2400 environ, un abandon, puis un village vers 1220.
+- [Gesenius, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/125._Determination_of_Nouns_in_general._Determination_of_Proper_Names), paragraphe 125, sur l'article devant les noms de lieux. *Hā-ʿAy* est un de ses exemples : « *le tas* ».
 
 ## Formes
 

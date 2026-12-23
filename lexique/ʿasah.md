@@ -20,7 +20,11 @@ Le verbe rare est *bāřāʾ*. Dans sa forme simple, la Bible ne lui donne jamai
 
 *ʿĀsāh* fait le reste. **ʾĔlohīm** ==fait== la voûte (1:7), les luminaires (1:16), les bêtes de la terre (1:25).
 
-Les deux se croisent pour l'homme. « *Faisons un* **ʾādām** », dit **ʾĔlohīm** en 1:26, avec *ʿāsāh*. Et au verset suivant, le texte dit trois fois *bāřāʾ*. Est-ce la même action, vue de deux côtés ? L'ONT le lit ainsi : *ʿāsāh* dit ==la mise en place==, *bāřāʾ* dit ==l'entrée dans un ordre==. Le texte, lui, ne donne pas de définition.
+Les deux se croisent pour l'homme. « *Faisons un* **ʾādām** », dit **ʾĔlohīm** en 1:26, avec *ʿāsāh*. Et au verset suivant, le texte dit trois fois *bāřāʾ*. Est-ce la même action, vue de deux côtés ? Ésaïe les aligne pour un même être : « *je l'ai* bāřāʾ, *je l'ai façonné, oui, je l'ai* ʿāsāh » (*Ésaïe* 43:7).
+
+Que montre alors chacun ? *ʿĀsāh* est le verbe des choses qu'on fabrique, la tunique ou l'arche. *Bāřāʾ* vient plusieurs fois avec un nom qu'on donne : « *mâle et femelle il les* bāřāʾ […] *et il appela leur* **shém** **ʾādām** » (*Genèse* 5:2). Ou devant les étoiles : « *qui a* bāřāʾ *cela ? Celui qui fait sortir leur armée par le nombre, et les appelle toutes par un* **shém** » (*Ésaïe* 40:26). ==D'un côté, fabriquer ; de l'autre, compter, nommer, donner sa place.==
+
+Ramban comprend autrement : *bāřāʾ*, c'est tirer du néant, et *ʿāsāh*, travailler ce qui est déjà là. Le texte, lui, ne donne pas de définition.
 
 ## Le septième jour
 
@@ -42,6 +46,7 @@ On le retrouve dans le désert, quand il faut bâtir la Demeure. Un homme est re
 
 - ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. *ʿĀsāh* y paraît 2 626 fois. *Bāřāʾ*, à la forme simple et à sa forme passive, n'y a jamais d'autre sujet que Dieu.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עָשָׂה : faire, fabriquer, accomplir. À l'entrée בָּרָא : former, créer, toujours une activité de Dieu à la forme simple.
+- [Ramban sur *Genèse* 1:1](https://www.sefaria.org/Ramban_on_Genesis.1.1), treizième siècle : *bāřāʾ*, tirer du néant.
 
 ## Formes
 

@@ -34,7 +34,7 @@ La septième fois, la formule s'agrandit. Le regard porte cette fois sur « *to
 
 ## Ce que l'ensemble a de plus
 
-Les luminaires marquent les temps. La terre porte ce qui nourrit. Chaque domaine a ses habitants. L'ONT lit ce ==tōv məʾod== comme cela : ==les pièces tiennent ensemble==. Prises une à une, elles étaient justes ; réunies, elles font un monde.
+Les luminaires marquent les temps. La terre porte ce qui nourrit. Chaque domaine a ses habitants. Prises une à une, les pièces étaient déjà **tōv**. Qu'est-ce que *məʾod* ajoute ? Sforno, au seizième siècle, répond : le but de l'ensemble est « **tōv** *məʾod*, *plus que les buts particuliers* ». Ramban le disait avant lui, et il ajoutait une chose plus grave : dans l'ensemble il y a aussi du **řaʿ**, et le tout est pourtant **tōv məʾod**. ==Les pièces tiennent ensemble, même celles qu'on n'aurait pas choisies.==
 
 ## Ailleurs dans la Bible
 
@@ -48,6 +48,7 @@ L'expression n'est pas réservée à ce verset. Les deux envoyés qui reviennent
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 8 et 9 : la formule manque au deuxième jour en hébreu, et la traduction grecque l'y met.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מְאֹד : un nom, « abondance, force », devenu le mot ordinaire pour dire « très ».
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מְאֹד : l'akkadien *maʾādu*, « être nombreux », est de la même famille.
+- [Ramban](https://www.sefaria.org/Ramban_on_Genesis.1.31), treizième siècle, et [Sforno](https://www.sefaria.org/Sforno_on_Genesis.1.31), seizième siècle, sur *Genèse* 1:31 : ce que l'ensemble a de plus.
 
 ## Formes
 

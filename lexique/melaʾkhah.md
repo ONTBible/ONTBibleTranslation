@@ -13,13 +13,18 @@
 
 « *Et* **ʾĔlohīm** **kālāh**, *au septième jour, sa* məlāʾkhāh *qu'il avait faite* » (Genèse 2:2). Le mot revient trois fois en deux versets. On le traduit par « œuvre », « ouvrage ».
 
-*Məlāʾkhāh* (מְלָאכָה), c'est ==l'ouvrage qu'on a à faire==. Il est de la même racine que *malʾākh*, l'envoyé. L'ONT entend les deux ensemble : une tâche confiée, qu'on mène au bout.
+*Məlāʾkhāh* (מְלָאכָה), c'est ==l'ouvrage qu'on a à faire==. Il est de la même racine que *malʾākh*, l'envoyé. La racine veut dire « envoyer », et le mot aurait d'abord voulu dire « mission » : ==une tâche confiée==. Le verset ajoute qu'on la mène au bout.
 
 ## Le chantier de la tente
 
 Le mot revient en foule dans l'Exode, quand on fabrique la tente du désert. L'artisan principal, Bətsalʾél, est rempli de **ḥokhmāh**, de *təvūnāh*, de **daʿath** « *et de toute* məlāʾkhāh » (Exode 31:3). Il taille, il coule l'or, et l'on tisse des **kəřuvīm** dans les tentures (Exode 36:8).
 
-Et à la fin, la phrase de la Genèse est redite : « *et* [[Mosheh|Moshèh]] **kālāh** *la* məlāʾkhāh » (Exode 40:33). Le monde et la tente s'achèvent avec les mêmes mots. L'ONT lit donc le septième jour comme celui d'un bâtisseur dont la demeure est prête.
+Et à la fin, la phrase de la Genèse est redite : « *et* [[Mosheh|Moshèh]] **kālāh** *la* məlāʾkhāh » (Exode 40:33). Et ce n'est pas le seul mot qui revient.
+
+- **ʾĔlohīm** « *vit tout ce qu'il avait fait, et voici* » (Genèse 1:31). Moshèh « *vit tout l'ouvrage, et voici* » (Exode 39:43).
+- **ʾĔlohīm** dote le septième jour (Genèse 2:3). Moshèh dote les ouvriers (Exode 39:43).
+
+Les rabbins ont posé les deux récits côte à côte, jour par jour, et ils disaient que la Demeure ==pèse autant que les cieux et la terre==. Le septième jour ressemble alors à celui d'un bâtisseur dont la maison est prête. Dans l'Exode, dès que l'ouvrage est fini, la **Kāvōd** de **YHWH** la remplit (40:34).
 
 ## Le métier de tout le monde
 
@@ -44,6 +49,7 @@ Que faut-il poser, au juste ? La loi ne donne pas de liste complète. Yiřməyā
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 167 fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מְלָאכָה : « occupation, travail, ouvrage », et aussi « biens » ; le mot est rangé sous la racine לאך, avec *malʾākh*.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מְלָאכָה : pour *malʾākhāh*, au sens premier de « mission », de la racine « envoyer ».
+- [*Midrash Tanḥūmāʾ*, Pəqūdé 2](https://www.sefaria.org/Midrash_Tanchuma%2C_Pekudei.2), un recueil rabbinique, pour la comparaison du monde et de la Demeure.
 
 ## Formes
 

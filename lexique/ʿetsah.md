@@ -37,7 +37,7 @@ C'est exactement ce qui arrive à ʾĂḥīthofèl. Son plan était bon, et le t
 
 *Ésaïe* 11:2 décrit un roi à venir. La **řūaḥ** de **YHWH** repose sur lui, et elle lui donne ses capacités deux par deux. La **ʿétsāh** y est jointe à la **gəvūřāh**, la force d'accomplir.
 
-L'ONT lit ce couple ainsi : ==savoir quoi faire, et pouvoir le faire==. Un plan sans force reste un souhait. Une force sans plan frappe au hasard.
+Les deux mots se retrouvent ensemble dans quatre autres versets. Un général assyrien se moque d'une ville assiégée : « *parole des lèvres, que tout cela !* **ʿétsāh** *et* **gəvūřāh** *pour la guerre !* » (*2 Rois* 18:20, repris en *Ésaïe* 36:5). La **ḥokhmāh** les réclame pour elle (*Proverbes* 8:14), et *Job* les donne à Dieu (12:13). Pour faire la guerre, il faut les deux : ==savoir quoi faire, et pouvoir le faire==. Un plan sans force reste un souhait. Une force sans plan frappe au hasard.
 
 ## Voir aussi
 
@@ -45,7 +45,7 @@ L'ONT lit ce couple ainsi : ==savoir quoi faire, et pouvoir le faire==. Un plan 
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 89 fois, dont 19 dans *Ésaïe*.
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 89 fois, dont 19 dans *Ésaïe*. Cinq versets l'ont avec **gəvūřāh**.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֵצָה : conseil, avis ; et aussi dessein, projet, plan. À la racine יָעַץ : conseiller ; se consulter.
 
 ## Source

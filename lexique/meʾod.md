@@ -32,7 +32,7 @@ On ne peut pas dire « de tout ton très ». Ici, *məʾod* est un nom : ==l'a
 
 Dans Genèse 1, **ʾĔlohīm** regarde six fois une partie de son ouvrage, et constate que c'est **tōv**. La septième fois, il regarde « *tout ce qu'il avait fait, et voici :* **tōv məʾod** » (Genèse 1:31).
 
-On peut y voir un degré de plus : bon, puis très bon. L'ONT y lit autre chose : ce qui est regardé a changé. Ce n'est plus une pièce, c'est l'ensemble, et chaque chose y tient avec les autres. Dans ce récit, l'expression ne sert que cette fois-là.
+On peut y voir un degré de plus : bon, puis très bon. Mais regarde ce qui a changé aussi dans la phrase : ce qui est regardé. Les autres fois, c'était la lumière, la terre, les bêtes ; ici, c'est « *tout* ». Ramban, au treizième siècle, l'explique par là : *məʾod* est ajouté ce jour-là « *parce qu'il parle de l'ensemble* ». Sforno dit que l'ensemble est **tōv** plus que chacune de ses parties. Dans ce récit, l'expression ne sert que cette fois-là.
 
 ## Məʾod məʾod
 
@@ -59,6 +59,7 @@ Quelques chapitres plus loin, le même couple parle de [[Sedom|Sədom]] : leur *
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 300 fois, dont deux comme nom, et douze fois redoublé.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מְאֹד : « abondance, force », puis « très » ; les mots akkadiens de la même famille.
 - [Gesenius, Kautzsch et Cowley, *Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/133), 1910, paragraphe 133 : ni comparatif ni superlatif en hébreu, et les tours qui les remplacent, avec 1 Samuel 16:11, Genèse 9:25 et Ésaïe 6:3.
+- [Ramban](https://www.sefaria.org/Ramban_on_Genesis.1.31), treizième siècle, et [Sforno](https://www.sefaria.org/Sforno_on_Genesis.1.31), seizième siècle, sur *Genèse* 1:31.
 
 ## Formes
 
