@@ -311,7 +311,7 @@
     },
     {
       "from": "nachor",
-      "to": "naḥor"
+      "to": "naḥor-fils-de-teraḥ"
     },
     {
       "from": "naftuchim",
@@ -648,6 +648,10 @@
     {
       "from": "berith",
       "to": "berit"
+    },
+    {
+      "from": "naḥor",
+      "to": "naḥor-fils-de-teraḥ"
     }
   ]
 }
