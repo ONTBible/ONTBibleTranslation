@@ -37,7 +37,9 @@ VOWEL_POINTS = {SHVA, HATAF_SEGOL, HATAF_PATAH, HATAF_QAMATS, HIRIQ, TSERE, SEGO
                 PATAH, QAMATS, HOLAM, HOLAM_HASER_VAV, QUBUTS, QAMATS_QATAN}
 SILLUQ = "\u05AF"  # marque interne : le meteg du dernier mot du verset est un silluq
 ACCENTS = {chr(c) for c in range(0x0591, 0x05AF)} | {SILLUQ}
-PREPOSITIVE = {"\u05A0", "\u059A", "\u05AD"}  # telisha gedola, yetiv, dehi (système poétique)
+PREPOSITIVE = {"\u05A0", "\u05AD"}  # telisha gedola, dehi (système poétique)
+YETIV = "\u059A"  # ne se pose que sur un mot accentué dès sa première syllabe
+QADMA = "\u05A8"  # le témoin écrit ainsi le premier signe d'un pashta redoublé
 POSTPOSITIVE = {"֙", "֩", "֒", "֮"}  # pashta, telisha qetana, segol, zinor
 FINAL_TO_BASE = {"ך": "כ", "ם": "מ", "ן": "נ", "ף": "פ", "ץ": "צ"}
 BGDKPT = set("בגדכפת")
@@ -62,7 +64,7 @@ QAMETS_QATAN_LEMMAS = {"3605", "3606"}
 # Exceptions lexicales au calcul syllabique, sur le PREMIER qamets du radical :
 #   bāttīm (בַּיִת) garde un qamets long devant le dagesh ;
 #   les pluriels des ségolés en o gardent le o en syllabe ouverte (shorāshīm).
-FIRST_QAMETS_EXCEPTIONS = {"1004 b": "ā", "8328": "o", "6944": "o", "2320": "o", "168": "o", "3379": "ā", "402": "o"}
+FIRST_QAMETS_EXCEPTIONS = {"1004 b": "ā", "8328": "o", "6944": "o", "2320": "o", "168": "o", "3379": "ā", "402": "o", "1116": "ā", "7105 a": "ā"}
 # Une lecture minoritaire (moins de 3 % des occurrences) n'est pas un doute.
 MINOR_SHARE = 0.03
 # (lemme du préfixe, lemme du radical) : prépositions composées du dictionnaire.
@@ -228,12 +230,17 @@ def _transliterate_segmented(word: str, prefix_lens: list[int], accented: bool,
     if accented:
         true_accent = any(c.marks & ACCENTS for c in cl)
         main = [i for i, c in enumerate(cl)
-                if (c.marks & ACCENTS) - PREPOSITIVE - POSTPOSITIVE or (c.has(METEG) and true_accent)]
+                if (c.marks & ACCENTS) - PREPOSITIVE - POSTPOSITIVE - {YETIV} or (c.has(METEG) and true_accent)]
         stress_idx.update(main)
         has_positional = any(c.marks & (PREPOSITIVE | POSTPOSITIVE) for c in cl)
         pashta = [i for i, c in enumerate(cl) if "֙" in c.marks]
-        if len(pashta) >= 2:
+        doubled = len(pashta) == 1 and [i for i in nuclei[-2:-1] if QADMA in cl[i].marks and i < pashta[0]]
+        if any(YETIV in c.marks for c in cl) and nuclei:
+            stress_idx.add(nuclei[0])
+        elif len(pashta) >= 2:
             stress_idx.add(pashta[0])
+        elif doubled:
+            stress_idx.add(doubled[0])   # pashta redoublé : le premier signe dit l'accent
         elif has_positional and nuclei:
             stress_idx.add(nuclei[-1])
     for i in stress_idx:
@@ -318,6 +325,11 @@ def _transliterate_segmented(word: str, prefix_lens: list[int], accented: bool,
             return True   # dagesh après voyelle = fort
         return False
 
+    # wayyiqtol et jussif des verbes creux ou géminés : wa-yāqom, wa-yāshov, wa-tāřots.
+    hollow_short_final = conj in ("w", "j") and binyan == "q" and stem_end == n and n - stem_start == 3 \
+        and all(cl[k].point == QAMATS for k in (stem_start, stem_start + 1)) and cl[n - 1].point is None \
+        and cl[n - 1].role == "cons"
+
     for i in range(n - 1, -1, -1):   # de droite à gauche : le qamets suivant est déjà lu
         c = cl[i]
         if c.has(QAMATS_QATAN):
@@ -337,6 +349,12 @@ def _transliterate_segmented(word: str, prefix_lens: list[int], accented: bool,
             c.vowel, c.vowel_kind = v, ("qamets_gadol" if v == "ā" else "qamets_qatan")
         elif stem_lemma in QAMETS_QATAN_LEMMAS and i == first_stem_qamets:
             c.vowel, c.vowel_kind = "o", "qamets_qatan"
+        elif hollow_short_final and i >= stem_start:
+            c.vowel, c.vowel_kind = ("o", "qamets_qatan") if i == n - 2 else ("ā", "qamets_gadol")
+        elif nxt_is_hataf_qamets and cl[j].point == HATAF_QAMATS and i >= stem_start:
+            c.vowel, c.vowel_kind = "o", "qamets_qatan"   # Noʿŏmī, tsohŏřayim : le meteg n'y change rien
+        elif j + 1 < n and cl[j].point == SHVA and cl[j + 1].point == SHVA and not c.has(METEG) and not c.stressed:
+            c.vowel, c.vowel_kind = "o", "qamets_qatan"   # deux shvas de suite : le premier ferme la syllabe (yoḥnəkhā)
         elif verb_qamets_long(i, closed, nxt_is_hataf_qamets):
             # verbe : le qamets bref n'existe qu'à l'infinitif construit et à
             # l'impératif qal, au hofal, et en finale du wayyiqtol/jussif court
@@ -345,8 +363,6 @@ def _transliterate_segmented(word: str, prefix_lens: list[int], accented: bool,
                 and cl[stem_end].base == "כ" and cl[stem_end].point == QAMATS:
             # nom + suffixe -ְךָ : dəvārəkhā, səkhārəkhā — qamets long, shva prononcé
             c.vowel, c.vowel_kind = "ā", "qamets_gadol"
-        elif only_meteg and c.has(METEG) and closed and j == n - 1:
-            c.vowel, c.vowel_kind = "o", "qamets_qatan"   # gaʿya devant maqqef : כָּֽל־
         elif c.stressed or c.has(METEG):
             c.vowel, c.vowel_kind = "ā", "qamets_gadol"
         elif nxt_is_hataf_qamets or (closed and (accented or j < n - 1 or (j == n - 1 and cl[j].point == SHVA))):

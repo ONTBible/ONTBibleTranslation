@@ -1633,6 +1633,16 @@ les préfixes. Il a d'abord été éprouvé sur *Be-reʾshit* 1 (201 mots). Le h
 derrière `HOLAM_SELON_ECRIT` : une ligne suffit pour passer à la règle des
 grammaires (*ō* même sans vav), si l'auteur la choisit plus tard.
 
+**Le texte hébreu entier a la sienne, mot par mot** :
+`sources/translitterations/he-wlc/Gen.json`, écrite par
+`scripts/translitterer-les-sources.py`, une entrée par mot du témoin, dans son
+ordre. Elle sert la feuille « Verset d'origine » de l'app. ==Elle ne se corrige
+pas à la main== : on corrige le générateur, on relance, et la CI refuse une table
+périmée. Un mot que le témoin écrit sans points reste vide. Contrôlée sur la
+Genèse le 23 décembre 2026 contre la transcription de l'ETCBC, consultée et non
+redistribuée : sept lectures à nous étaient fausses (*wa-yāmāth* pour
+*wa-yāmoth*, *shommāh* pour *shāmmāh*…), corrigées dans le générateur.
+
 **Appliquée à tout le corpus le 23 décembre 2026**, sur une demande de l'auteur
 (« fais tout ») : niveaux 3, gloses, mots d'or, noms, titres des livres, fiches.
 
