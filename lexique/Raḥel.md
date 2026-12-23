@@ -21,11 +21,11 @@
 
 ==Les təřāfīm.== Pendant que [[Lāvān]] est parti tondre ses brebis, Řāḥél emporte les figures de la maison de son père (*Genèse* 31:19). Quand il fouille la tente, elle est assise dessus, dans la selle du chameau, et s'excuse de ne pas se lever : « *la voie des femmes est sur moi* » (31:35). Il ne trouve rien.
 
-==La route.== Elle meurt en enfantant le second fils, sur le chemin d'Efrat, et le nomme [[Bèn-ʾŌnī]] avant de mourir. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dresse une stèle sur sa tombe, « *qui est la stèle du tombeau de Řāḥél jusqu'à ce jour* » (*Genèse* 35:20). Elle n'est pas ensevelie avec les autres à Makhpélāh, où repose [[Léʾāh]] (*Genèse* 49:31). Et des années plus tard, le vieil homme le dit encore à Yōséf : « *Řāḥél me mourut en chemin* » (*méthāh ʿālay Řāḥél*, 48:7).
+==La route.== Elle meurt en enfantant le second fils, sur le chemin d'ʾÈfřāth, et le nomme [[Bèn-ʾŌnī]] avant de mourir. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dresse une stèle sur sa tombe, « *qui est la stèle du tombeau de Řāḥél jusqu'à ce jour* » (*Genèse* 35:20). Elle n'est pas ensevelie avec les autres à Makhpélāh, où repose [[Léʾāh]] (*Genèse* 49:31). Et des années plus tard, le vieil homme le dit encore à Yōséf : « *Řāḥél me mourut en chemin* » (*méthāh ʿālay Řāḥél*, 48:7).
 
 ### Le tombeau, situé deux fois
 
-Le texte le place sur la route d'Efrat, « *qui est [[Beit-Leḥem|Béth Lèḥèm]]* » (*Genèse* 35:19 ; 48:7). *1 Samuel* 10:2 le place « *dans le territoire de [[Binyāmīn]]* », à Tsèltsaḥ. ==Le texte donne les deux==, et chacun a son appui. Pour le midi, il y a ces deux versets de la *Genèse*, qui nomment la ville. Pour le septentrion, il y a [[Yirmeyahu|Yiřməyāhū]], qui entend Řāḥél pleurer à Řāmāh (*Jérémie* 31:15) ; or Řāmāh est une ville de Binyāmīn (*Josué* 18:25).
+Le texte le place sur la route d'ʾÈfřāth, « *qui est [[Beit-Leḥem|Béth Lèḥèm]]* » (*Genèse* 35:19 ; 48:7). *1 Samuel* 10:2 le place « *dans le territoire de [[Binyāmīn]]* », à Tsèltsaḥ. ==Le texte donne les deux==, et chacun a son appui. Pour le midi, il y a ces deux versets de la *Genèse*, qui nomment la ville. Pour le septentrion, il y a [[Yirmeyahu|Yiřməyāhū]], qui entend Řāḥél pleurer à Řāmāh (*Jérémie* 31:15) ; or Řāmāh est une ville de Binyāmīn (*Josué* 18:25).
 
 ## Celle qui pleure ses fils
 

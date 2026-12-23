@@ -25,11 +25,9 @@ Une autre personne le porte.
 
 ## D'où nous le savons
 
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/).
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît une fois.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
 
 ## Source
 
-— · כּוּשׁ
-
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : . L'hébreu donné ici est le nom qui se tient derrière.
+3568 b · כּוּשׁ

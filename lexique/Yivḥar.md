@@ -20,7 +20,7 @@ Le nom de sa mère n'est pas donné. Lui-même ne paraît nulle part ailleurs, e
 
 ## Voir aussi
 
-Ses parents : [[Dawid|Dāwid]] son père et Nāshīm sa mère.
+Sa maison : [[Dawid|Dāwid]] son père.
 
 Ses frères et sœurs : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] et [[Nefeg-fils-de-Dawid|Nèfèg]], et d'autres.
 

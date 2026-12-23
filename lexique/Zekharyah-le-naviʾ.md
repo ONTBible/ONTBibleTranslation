@@ -81,4 +81,4 @@ Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
 
 Le texte hébreu porte une seconde lettre, `2148 b`, pour les deux versets araméens d'*Esdras* qui le nomment (*Esdras* 5:1 ; 6:14).
 
-Le numéro `2148 a` vaut aussi pour les autres porteurs du nom — le **kohén** fils de Yəhōyādāʿ, le roi, les portiers, les chantres. Le numéro est donné ici parce que le **nāvīʾ** est celui que le texte hébreu nomme le plus souvent sous lui.
+Le numéro `2148 a` vaut aussi pour les autres porteurs du nom — le **kohén** fils de Yəhōyādāʿ, le roi, les portiers, les chantres. Le **nāvīʾ** est celui que le texte hébreu nomme le plus souvent sous lui.

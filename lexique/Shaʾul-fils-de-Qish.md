@@ -83,4 +83,4 @@ Quatre autres personnes le portent.
 
 Plusieurs personnes portent ce nom ; le numéro 7586 est le leur à toutes.
 
-Le numéro est celui du nom, et les trois autres porteurs le partagent. Il est donné ici parce que le fils de Qīsh tient 397 des 406 emplois.
+Le numéro est celui du nom, et les trois autres porteurs le partagent. Le fils de Qīsh tient 397 des 406 emplois.

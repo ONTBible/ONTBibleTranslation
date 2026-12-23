@@ -31,7 +31,7 @@ La réponse est une parole sur deux **gōyim**, qui finit par trois mots : *wə-
 
 Le texte met les deux parents côte à côte, et la grammaire les sépare : « [[Yitsḥāq]] *aima ʿÉsāw, car le gibier était dans sa bouche ; et Řivqāh aime Yaʿăqov* » (25:28). Lui ==au passé, et avec une raison== ; elle ==au participe, et sans raison==.
 
-Quand vient l'heure de la dotation, c'est elle qui entend, qui prépare le plat, qui revêt [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] des habits de son frère. Il a peur d'être découvert ; elle répond : « *sur moi ce qui te retirerait ton poids, mon fils* » — *ʿālay qiləlāthəkhā beni* (*Genèse* 27:13). C'est la *qəlālāh*, l'inverse de la dotation. Puis elle l'envoie chez son frère [[Lāvān]] : « *pourquoi serais-je privée de vous deux en un seul jour ?* » (27:45).
+Quand vient l'heure de la dotation, c'est elle qui entend, qui prépare le plat, qui revêt [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] des habits de son frère. Il a peur d'être découvert ; elle répond : « *sur moi ce qui te retirerait ton poids, mon fils* » — *ʿālay qiləlāthəkhā bənī* (*Genèse* 27:13). C'est la *qəlālāh*, l'inverse de la dotation. Puis elle l'envoie chez son frère [[Lāvān]] : « *pourquoi serais-je privée de vous deux en un seul jour ?* » (27:45).
 
 ==Après ce départ, elle disparaît du récit.== Sa mort n'est pas racontée. Le texte dit seulement la mort de sa nourrice, Dəvōřāh, sous un chêne près de [[Bet-ʾEl|Béth-ʾÉl]] (*Genèse* 35:8), et, par la bouche de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] mourant, qu'elle repose à Makhpélāh avec [[Yitsḥāq]] (49:31).
 

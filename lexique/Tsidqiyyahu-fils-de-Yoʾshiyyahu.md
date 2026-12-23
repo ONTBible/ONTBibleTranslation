@@ -83,4 +83,4 @@ Trois autres personnes le portent.
 
 Plusieurs personnes portent ce nom ; le numéro 6667 est le leur à toutes.
 
-Le même numéro porte la forme courte, *Tsidqiyyāh* (צִדְקִיָּה), et tous les hommes de ce nom. Le roi y paraît plus de cinquante fois : ==c'est sa fiche qui porte le numéro==, et les autres porteurs écrivent un tiret.
+Le même numéro porte la forme courte, *Tsidqiyyāh* (צִדְקִיָּה), et tous les hommes de ce nom. Le roi y paraît plus de cinquante fois.

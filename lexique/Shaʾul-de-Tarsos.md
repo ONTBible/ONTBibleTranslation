@@ -58,7 +58,7 @@ Le récit lui donne aussi des visions de nuit (*Actes des apôtres* 16:9 ; 18:9)
 
 ## L'homme qui nomme le mèlèkh
 
-C'est dans sa bouche, et nulle part ailleurs dans le grec, que l'autre Shāʾūl reparaît. Dans une synagogue d'*Antiokheia* de *Pisidia*, il raconte l'histoire d'[[Yisřāʾél]], arrive au temps où le peuple demanda un **mèlèkh**, et le nomme en entier : « *Shāʾūl, fils de Qīsh, un homme de la tribu de Binyāmīn* », quarante ans (*Actes des apôtres* 13:21).
+C'est dans sa bouche, et nulle part ailleurs dans le grec de la Bəřīth Ḥădāshāh de la Bəřīth Ḥădāshāh, que l'autre Shāʾūl reparaît. Dans une synagogue d'*Antiokheia* de *Pisidia*, il raconte l'histoire d'[[Yisřāʾél]], arrive au temps où le peuple demanda un **mèlèkh**, et le nomme en entier : « *Shāʾūl, fils de Qīsh, un homme de la tribu de Binyāmīn* », quarante ans (*Actes des apôtres* 13:21).
 
 ==L'homme qui porte le nom du **mèlèkh** nomme le **mèlèkh**.==
 

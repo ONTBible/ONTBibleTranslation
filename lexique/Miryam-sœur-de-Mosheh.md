@@ -76,4 +76,4 @@ Sept autres personnes le portent.
 
 Plusieurs personnes portent ce nom ; le numéro 4813 est le leur à toutes.
 
-Douze des treize versets où le texte hébreu écrit ce nom sont les siens ; le treizième est la Miřyām de la généalogie de Yəhūdāh (*1 Chroniques* 4:17). Le numéro est donc donné ici, et non aux autres Miřyām.
+Douze des treize versets où le texte hébreu écrit ce nom sont les siens ; le treizième est la Miřyām de la généalogie de Yəhūdāh (*1 Chroniques* 4:17). Toutes les Miřyām partagent ce numéro.

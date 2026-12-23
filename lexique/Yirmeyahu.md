@@ -11,7 +11,7 @@
 
 ## Le shém
 
-(*Yiřməyāhū* / יִרְמְיָהוּ) — un verbe, et *Yahu*. Mais ==quel verbe ? Le nom ne le dit pas==, et l'ONT ne tranche pas. On y lit *řūm* (רוּם) — ==**YHWH** élève==. On y lit aussi *řāmāh* (רָמָה), le verbe de ce qu'on lance, celui du cheval et de son cavalier jetés dans la mer : ==**YHWH** lance==, ou ==**YHWH** fonde==, comme on jette une pierre d'angle. D'autres encore comprennent ==**YHWH** délie==.
+(*Yiřməyāhū* / יִרְמְיָהוּ) — un verbe, et *Yāhū*. Mais ==quel verbe ? Le nom ne le dit pas==, et l'ONT ne tranche pas. On y lit *řūm* (רוּם) — ==**YHWH** élève==. On y lit aussi *řāmāh* (רָמָה), le verbe de ce qu'on lance, celui du cheval et de son cavalier jetés dans la mer : ==**YHWH** lance==, ou ==**YHWH** fonde==, comme on jette une pierre d'angle. D'autres encore comprennent ==**YHWH** délie==.
 
 Toutes les lectures disent un geste de **YHWH**, et ==aucune ne parle de celui qui porte le nom==.
 
@@ -72,7 +72,7 @@ Quatre autres personnes le portent.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît cent quarante-sept fois, presque toutes dans son livre ; quelques-unes désignent d'autres hommes, qui portent le même nom.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יִרְמְיָהוּ : trois lectures du nom, sans certitude ; à l'entrée שָׁקֵד : l'amandier, nommé ainsi, selon de vieux grammairiens, parce qu'il s'éveille tôt du sommeil de l'hiver.
-- [« Anathoth », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Anathoth) : la ville, à trois milles environ au nord de Jérusalem, et l'identification avec le village de ʿAnata.
+- [« Anathoth », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Anathoth) : la ville, à trois milles environ au septentrion de Yəřūshālayim, et l'identification avec le village de ʿAnata.
 - ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans l'édition de la Society of Biblical Literature (SBLGNT, 2010) : *Matthieu* 2:17-18 ; *Hébreux* 8:8-12.
 
 ## Formes

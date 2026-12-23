@@ -1,4 +1,4 @@
-# Yéshūaʿ de Natsrat, l'Oint
+# Yéshūaʿ de Nātsəřath, l'Oint
 
 ## Prononciation
 

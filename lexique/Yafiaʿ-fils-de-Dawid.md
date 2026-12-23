@@ -19,7 +19,7 @@ Le nom existait dans le pays bien avant lui. Un **mèlèkh** de Lākhīsh le por
 
 ## Voir aussi
 
-Ses parents : [[Dawid|Dāwid]] son père et Nāshīm sa mère.
+Sa maison : [[Dawid|Dāwid]] son père.
 
 Ses frères et sœurs : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] et [[ʾElishuaʿ|ʾĔlīshūaʿ]], et d'autres.
 
