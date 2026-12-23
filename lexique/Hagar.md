@@ -21,7 +21,7 @@ Elle est **shifḥāh** — attachée à la sphère de [[Sarai|Sāřay]], et c'e
 
 Le droit de Babylone connaît ce cas, et même ce qui suit. Une loi de Hammurabi prévoit qu'une épouse donne sa servante à son mari, que celle-ci ait des enfants, puis ==se mette au rang de sa maîtresse==. La maîtresse ne pourra pas la vendre, mais elle pourra la remettre parmi les servantes.
 
-C'est ce qui arrive ici. Elle conçoit, et la hiérarchie se retourne : sa maîtresse ==devient légère== à ses yeux (16:4), elle perd de la **kāvōd**. [[Sarai|Sāřay]] la courbe (16:6), et le verbe est **ʿānāh**, ==celui-là même qui dira l'oppression de Yisřāʾél en [[Mitsřayim]]== (15:13 ; Exode 1:11-12). L'écho est construit à l'envers : la Mitsřīth est affligée par la maison de la promesse avant que la maison de la promesse ne le soit par ==Mitsřayim==.
+C'est ce qui arrive ici. Elle conçoit, et la hiérarchie se retourne : sa maîtresse ==devient légère== à ses yeux (16:4), elle perd de la **kāvōd**. [[Sarai|Sāřay]] la courbe (16:6), et le verbe est **ʿānāh**, ==celui-là même qui dira l'oppression de Yisřāʾél en [[Mitsřayim]]== (15:13 ; Exode 1:11-12). L'écho est construit à l'envers : la Mitsřīth est affligée par la maison de la promesse avant que la maison de la promesse ne le soit par [[Mitsrayim|Mitsřayim]].
 
 Et elle s'enfuit.
 
@@ -41,9 +41,9 @@ Le récit la remet au désert quelques chapitres plus loin, avec son fils et une
 
 ## Voir aussi
 
-Sa maison : [[Sarai|Sāřay]] dont elle est la **shifḥāh**, [[ʾAvřāhām]], et ==Yishmāʿéʾl== son fils dont le **shém** dit *ʾÉl entend*.
+Sa maison : [[Sarai|Sāřay]] dont elle est la **shifḥāh**, [[ʾAvřāhām]], et [[Yishmaʿeʾl|Yishmāʿéʾl]] son fils dont le **shém** dit *ʾÉl entend*.
 
-Ce que son **shém** touche : **ʾÉl Řŏʾī** qu'elle nomme, le **malʾākh** qui la trouve, le *géř* dont elle porte la condition, et ==Bəʾéř laḥay řoʾī==, le puits du Vivant qui me voit.
+Ce que son **shém** touche : **ʾÉl Řŏʾī** qu'elle nomme, le **malʾākh** qui la trouve, le *géř* dont elle porte la condition, et [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay řoʾī]], le puits du Vivant qui me voit.
 
 ## D'où nous le savons
 
