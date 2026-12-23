@@ -20,7 +20,7 @@ Chez les *Nəvīʾīm*, on ne voit Pūt qu'à la guerre.
 - Il sert dans l'armée de Tsoř, avec Pāřas et [[Loud|Lūd]] : « *ils suspendaient chez toi le bouclier et le casque* » (*Ézéchiel* 27:10).
 - Il combat pour l'Égypte, avec [[Koush|Kūsh]] : « *ceux qui tiennent le bouclier* » (*Jérémie* 46:9).
 - Il vient au secours de la grande ville de Thèbes, *Noʾ ʾĀmōn*, qui tombe quand même (*Nahoum* 3:8-10).
-- Il est dans l'armée de Gog, avec Pāřas et [[Koush|Kūsh]] (*Ézéchiel* 38:5).
+- Il est dans l'armée de Gōg, avec Pāřas et [[Koush|Kūsh]] (*Ézéchiel* 38:5).
 
 Relis la liste : ==il se bat toujours pour quelqu'un d'autre.==
 

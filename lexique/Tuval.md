@@ -17,7 +17,7 @@ Plus tard, l'historien grec Hérodote connaît des *Tibarènes*, qui paient l'im
 
 Tūvāl et [[Meshekh|Mèshèkh]] vont presque toujours par deux : dans la table des peuples (*Genèse* 10:2), puis chez *Yəḥèzqéʾl*. Et Hérodote, qui était grec, nomme lui aussi les Mosques et les Tibarènes côte à côte. ==Le texte hébreu et l'historien grec ont vu les mêmes voisins.==
 
-*Ézéchiel* 27:13 les montre au marché de Tsoř, avec [[Yawan|Yāwān]]. Ils y échangent des objets de bronze, et des êtres humains : le texte dit *nèfèsh ʾādām*, « une **nèfèsh** d'**ʾādām** ». En 32:26, ils sont couchés parmi les morts, eux qui faisaient trembler les vivants. En 38:2, ils marchent derrière Gog.
+*Ézéchiel* 27:13 les montre au marché de Tsoř, avec [[Yawan|Yāwān]]. Ils y échangent des objets de bronze, et des êtres humains : le texte dit *nèfèsh ʾādām*, « une **nèfèsh** d'**ʾādām** ». En 32:26, ils sont couchés parmi les morts, eux qui faisaient trembler les vivants. En 38:2, ils marchent derrière Gōg.
 
 Une fois, Tūvāl paraît sans son compagnon : *Ésaïe* 66:19 le nomme avec [[Yawan|Yāwān]], parmi les lointains à qui l'on annoncera la **kāvōd** de **YHWH**.
 
