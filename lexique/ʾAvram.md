@@ -55,7 +55,7 @@ Ce qu'il devient : [[ʾAvřāhām]].
 
 Sa maison : [[Tèřaḥ]] son père, [[Sarai|Sāřay]] son **ʾishshāh**, [[Lōt]] son neveu, [[Hāgāř]] la Mitsřīth.
 
-Ce que son histoire touche : la **bəřīth**, l'**ʾĕmūnāh**, la **tsədāqāh**, la **tařdémāh**, et le **kohén** [[Malkī-tsèdèq]].
+Ce que son histoire touche : la **bəřīth**, l'**ʾĕmūnāh**, la **tsədāqāh**, la **tařdémāh**, et le **kohén** [[Malkī-Tsèdèq]].
 
 ## D'où nous le savons
 

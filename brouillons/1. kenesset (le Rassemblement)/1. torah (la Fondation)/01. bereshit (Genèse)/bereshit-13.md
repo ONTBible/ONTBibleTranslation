@@ -52,4 +52,4 @@
 - *Hithhallékh bā-ʾāřèts — "parcours l'**ʾèřèts**" : même verbe que le cheminement de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] et [[Noaḥ]] avec YHWH — ici appliqué à la Terre promise*
 - *ʾÉloné [[Mamřéʾ]] — "chênes/térébinthes de [[Mamřéʾ]]" : de grands arbres qui servent de repère*
 - *[[Ḥèvřōn]] — "[[Ḥèvřōn]]" : on y entend ḥāvéř (le compagnon) — premier ancrage durable d'[[ʾAvřāhām]] dans le pays*
-- *Bə-řéʾshīth 14 : Genèse 14:1-24 — la guerre des rois et [[Malkī-tsèdèq]]. [[Malkī-tsèdèq]] ("mon roi est tsèdèq" ou "roi de tsèdèq") est **kohén** de **ʾÉl ʿÈlyōn** — premier emploi de ce nom divin dans l'ONT*
+- *Bə-řéʾshīth 14 : Genèse 14:1-24 — la guerre des rois et [[Malkī-Tsèdèq]]. [[Malkī-Tsèdèq]] ("mon roi est tsèdèq" ou "roi de tsèdèq") est **kohén** de **ʾÉl ʿÈlyōn** — premier emploi de ce nom divin dans l'ONT*

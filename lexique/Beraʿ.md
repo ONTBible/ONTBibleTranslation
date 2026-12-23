@@ -17,7 +17,7 @@ Il mène les cinq révoltés, il est battu, et dans la fuite ==on tombe dans les
 
 Puis le roi de Sədom reparaît. Le texte ne redit pas son nom. Après la victoire d'[[ʾAvřāhām]], ==il sort à sa rencontre== et lui offre un marché : « *donne-moi les **nèfèsh**, et prends les biens pour toi* » (*Genèse* 14:21). Et [[ʾAvřāhām]] refuse tout — ==jusqu'à un fil et une courroie de sandale== — « *afin que tu ne dises pas : c'est moi qui ai enrichi [[ʾAvřāhām]]* » (*Genèse* 14:23).
 
-La scène est tissée avec celle de [[Malkī-tsèdèq]]. Le roi de Sədom sort à la rencontre (14:17), l'autre roi arrive avec du pain (14:18), puis le roi de Sədom parle (14:21). Le contraste est le sujet. ==Un roi apporte du pain et du vin et dote au nom de **ʾÉl ʿÈlyōn** ; l'autre propose un partage.== [[ʾAvřāhām]] reçoit du premier et ne prend rien du second.
+La scène est tissée avec celle de [[Malkī-Tsèdèq]]. Le roi de Sədom sort à la rencontre (14:17), l'autre roi arrive avec du pain (14:18), puis le roi de Sədom parle (14:21). Le contraste est le sujet. ==Un roi apporte du pain et du vin et dote au nom de **ʾÉl ʿÈlyōn** ; l'autre propose un partage.== [[ʾAvřāhām]] reçoit du premier et ne prend rien du second.
 
 ## Voir aussi
 

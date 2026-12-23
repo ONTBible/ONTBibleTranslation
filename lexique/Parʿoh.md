@@ -24,7 +24,7 @@ Et il faut mesurer ce que cela produit dans une langue où nommer est un acte. *
 
 Regardez qui reçoit un nom dans ces chapitres, et le silence devient audible.
 
-[[Malkī-tsèdèq]] est nommé, et son **shém** se laisse lire : **mèlèkh** et **tsèdèq**. [[Kedorlaʿomer|Kədořlāʿomèř]] est nommé, et [[ʾAmřāfèl]], et [[ʾAřyōkh]], et [[Tidʿāl]] — quatre rois de l'orient dont le récit n'avait aucun besoin de retenir les noms, et qui les portent. [[Bèřaʿ]] et [[Biřshaʿ]] sont nommés, et dans leurs *shémōth* on a entendu **řaʿ** et **řāshāʿ**, sans que le texte le dise.
+[[Malkī-Tsèdèq]] est nommé, et son **shém** se laisse lire : **mèlèkh** et **tsèdèq**. [[Kedorlaʿomer|Kədořlāʿomèř]] est nommé, et [[ʾAmřāfèl]], et [[ʾAřyōkh]], et [[Tidʿāl]] — quatre rois de l'orient dont le récit n'avait aucun besoin de retenir les noms, et qui les portent. [[Bèřaʿ]] et [[Biřshaʿ]] sont nommés, et dans leurs *shémōth* on a entendu **řaʿ** et **řāshāʿ**, sans que le texte le dise.
 
 Le roi de [[Mitsřayim]], non. Dans *Genèse* et dans *Exode*, ==aucun Pařʿoh ne porte de nom==. Ni celui qui prend [[Sarai|Sāřay]], ni celui qui élève Yōséf, ni le « *roi nouveau* » d'*Exode* 1:8, ni celui à qui [[Moshèh]] parle.
 
@@ -50,7 +50,7 @@ Le pays et sa maison : [[Mitsřayim]], dont le **shém** a la forme d'un duel. O
 
 La scène : [[ʾAvřām]] qui descend, [[Sarai|Sāřay]] qui est prise, et les trois lettres de **sař** qui les relient sans que le français l'entende.
 
-Les rois qui, eux, sont nommés : [[Malkī-tsèdèq]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[ʾAmřāfèl]], [[Bèřaʿ]] — la comparaison est ce qui rend le silence lisible.
+Les rois qui, eux, sont nommés : [[Malkī-Tsèdèq]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[ʾAmřāfèl]], [[Bèřaʿ]] — la comparaison est ce qui rend le silence lisible.
 
 ## D'où nous le savons
 
