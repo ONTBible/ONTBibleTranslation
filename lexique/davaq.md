@@ -79,7 +79,7 @@ ou un peuple et **YHWH**.
 Deux rois, dans le même livre, reçoivent le verdict du narrateur ==dans la même
 formule==. Il vaut la peine de les mettre l'un sous l'autre.
 
-> « *il **dāvaq** à la **ḥattāʾth** de Yořovʿām — ==il ne s'en écarta pas==* » —
+> « *il **dāvaq** à la **ḥattāʾth** de Yāřovʿām — ==il ne s'en écarta pas==* » —
 > (*2 Rois* 3:3)
 >
 > דָּבֵק לֹא סָר מִמֶּנָּה
