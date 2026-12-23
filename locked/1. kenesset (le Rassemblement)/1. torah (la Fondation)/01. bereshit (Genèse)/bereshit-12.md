@@ -47,4 +47,4 @@
 - *Řāʿāv — "famine" (rupture fonctionnelle de l'alimentation)*
 - *Nəgāʿīm — "plaies" (premier emploi — le mot revient au singulier en Exode 11:1)*
 - *Wā-lékh ([[Pařʿoh]]) vs lèkh-ləkhā (YHWH) : même racine, sens opposés — renvoi vs vocation*
-- *Bə-řéʾshīth 13 : Genèse 13:1-18 — retour de [[Kenaʿan|Kənaʿan]], séparation d'[[ʾAvřāhām]] et [[Lōt]], renouvellement de la promesse. Traitable en autonomie*
+- *Bə-řéʾshīth 13 : Genèse 13:1-18 — retour de [[Kenaʿan|Kənaʿan]], séparation d'[[ʾAvřāhām]] et [[Lōt]], renouvellement de la promesse*

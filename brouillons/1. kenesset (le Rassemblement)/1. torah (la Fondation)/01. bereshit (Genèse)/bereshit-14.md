@@ -56,4 +56,4 @@
 - *Maʿăséř (מַעֲשֵׂר) — "dîme" : le dixième comme reconnaissance d'une autorité. Ambiguïté du sujet au v.20 maintenue*
 - *Miggén (מִגֵּן) — "a livré" : l'oreille y entend *māgén*, le bouclier*
 - *[[Dān]] (דָּן) — anachronisme signalé : nom futur projeté sur le lieu présent (s'appelait Layish)*
-- *Bə-řéʾshīth 15 : Genèse 15:1-21 — l'alliance entre les morceaux (*bəřīth bén ha-bəthāřīm*). PRUDENCE : *ʾĕmūnāh* (Gn 15:6 — "[[ʾAvřām]] crut"), *tsədāqāh* (forme nominale de *tsèdèq* — premier emploi), *gūř* (séjourner comme étranger). Décisions à traiter avec l'auteur*
+- *Bə-řéʾshīth 15 : Genèse 15:1-21 — l'alliance entre les morceaux (*bəřīth bén ha-bəthāřīm*). [[ʾAvřām]] s'y appuie sur **YHWH** (**ʾĕmūnāh**), et cela lui est compté comme **tsədāqāh***

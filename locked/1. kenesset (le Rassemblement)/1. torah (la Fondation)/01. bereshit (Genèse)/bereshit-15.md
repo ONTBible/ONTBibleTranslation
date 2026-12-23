@@ -53,4 +53,4 @@
 - *Tannūř ʿāshān / lappīd ʾésh — four fumant et torche de feu : théophanie de feu et de fumée, anticipe le Sīnay*
 - *Bəřīth unilatérale confirmée : seul **YHWH** passe entre les morceaux — même logique que Bə-řéʾshīth 8*
 - *==ʾĂdonāy== (אֲדֹנָי) — intraduisible. De *ʾādōn* : le maître, le seigneur. Titre de maîtrise souveraine adressé à **YHWH** — distinct d'**ʾĔlohīm** et de **YHWH**. Combiné : **ʾĂdonāy** **YHWH** (v.2 et v.8). Premier emploi dans l'ONT*
-- *Bə-řéʾshīth 16 : Genèse 16:1-16 — [[Hāgāř]] et [[Yishmāʿéʾl]]. Traitable en autonomie : *shifḥāh* (servante), *malʾākh YHWH* (premier emploi — à signaler), *ʾÉl Řŏʾī* (nouveau nom divin — PRUDENCE : décision à traiter avec l'auteur)*
+- *Bə-řéʾshīth 16 : Genèse 16:1-16 — [[Hāgāř]] et [[Yishmāʿéʾl]]. Le **malʾākh** **YHWH** y paraît pour la première fois, et [[Hāgāř]] y donne un nom divin que personne d'autre n'emploie, **ʾÉl Řŏʾī***
