@@ -13792,3 +13792,28 @@ théophore ne change.
 | `ONTBibleTranslation` | `lexique/YHWH.md`, la puce du §2.5 |
 | `ONTBibleApp` | rien à coder ; ne pas écrire *Yāhūah* ailleurs que dans la fiche |
 | `ONTBibleWebapp` | rien à coder, la même règle |
+
+## 23 décembre 2026 — la graphie du 21 décembre dans tout le corpus
+
+**Ce qui traverse** : l'auteur demande de tout convertir sans attendre sa
+relecture. Le niveau 3, les gloses, les mots d'or, les noms, les titres et noms
+courts des livres et les fiches suivent les points du témoin (#281, #283, #285).
+==Les clés ne changent pas== : `lexique/ruaḥ.md` s'ouvre toujours par `ruaḥ`, et
+les dossiers, adresses et identifiants de livres et d'unités sont les mêmes. Le
+pipeline fait le pont entre la clé ancienne et la graphie neuve (app #794).
+
+Les rubriques « Prononciation » sont refaites depuis les accents du témoin
+(`scripts/prononciations.py`). L'ancienne « règle générale » de l'accent final
+était fausse une fois sur quatre.
+
+==Aucun lecteur ne voit nos règles internes== : plus de « (§…) » dans un texte
+lu, et `scripts/verifier-les-textes-lus.py` le garde en CI. La fiche d'un mot
+affichait aussi une « Règle de balisage », retirée des applis et du corpus émis
+(app #802).
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | la conversion, deux scripts, un contrôle |
+| `ONTBibleApp` | #794 et #802 dans `device`. ==La promotion vers `webapp` (#800) passe avant la fusion du vault (#285)== : l'ancien pipeline perdrait presque tous les renvois cliquables, 86 au lieu de 1587 |
+| `ONTBibleWebapp` | rien à coder pour lire. La comparaison d'un titre et de son pont (`register.rs`, `fold`) ne retire pas les marques : *Řūth* et « Ruth » paraîtraient tous les deux |
+| Pinkha | les identifiants et `?v=` ne changent pas ; les textes insérés changent de graphie |
