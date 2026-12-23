@@ -13,7 +13,7 @@
 
 ## Le shém
 
-(*Řəḥovoth ʿīř* / רְחֹבֹת עִיר) veut dire, mot à mot, ==« les places de la ville »==. Une *řəḥōv* est un grand espace ouvert, souvent près de la porte. On s'y réunit, on y discute, les enfants y jouent (*Zacharie* 8:5).
+(*Řəḥovoth ʿĪř* / רְחֹבֹת עִיר) veut dire, mot à mot, ==« les places de la ville »==. Une *řəḥōv* est un grand espace ouvert, souvent près de la porte. On s'y réunit, on y discute, les enfants y jouent (*Zacharie* 8:5).
 
 Est-ce vraiment le nom d'une ville ? On en discute. Aucun texte assyrien ne connaît une ville qui s'appelle ainsi. Mais les Assyriens avaient le même mot, *rebītu*, « la place, la grande rue ». Et ils parlent de la *rebīt Ninua*, « les places de Ninive ».
 

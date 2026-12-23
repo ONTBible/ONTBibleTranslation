@@ -13,7 +13,7 @@
 
 ## Est-ce Yəřūshālayim ?
 
-C'est la ville de [[Malkī-tsèdèq]], qui vient avec du pain et du vin au-devant d'[[ʾAvřām]] (*Genèse* 14:18). Le verset ne dit pas où elle se trouve.
+C'est la ville de [[Malkī-Tsèdèq]], qui vient avec du pain et du vin au-devant d'[[ʾAvřām]] (*Genèse* 14:18). Le verset ne dit pas où elle se trouve.
 
 Beaucoup de lecteurs répondent : à Yəřūshālayim. Ils ont une bonne raison, un verset de psaume : « *sa hutte est à Shālém, et sa demeure à Tsiyyōn* » (*Psaumes* 76:3 (76:2)). Les deux moitiés disent la même chose, et Tsiyyōn, c'est Yəřūshālayim. Josèphe le comprenait ainsi, et un rouleau de Qumrân l'écrit en toutes lettres.
 
@@ -27,7 +27,7 @@ Alors la scène prend une couleur particulière. Bien avant Dāwid, bien avant l
 
 ## Voir aussi
 
-Son roi : [[Malkī-tsèdèq]].
+Son roi : [[Malkī-Tsèdèq]].
 
 Où la rencontre a lieu : la vallée de [[Shāwéh]].
 

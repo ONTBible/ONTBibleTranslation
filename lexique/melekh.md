@@ -26,7 +26,7 @@ Le *mèlèkh* n'est pas là pour lui-même. Quand le peuple en réclame un, il d
 
 Les voisins disaient la même attente. Un texte de Cyrus raconte que le dieu de Babylone chercha dans tous les pays « *un roi droit* ». L'akkadien emploie là *malku*, le même mot.
 
-Un nom porte cette charge. Le roi de [[Shālém]] s'appelle [[Malkī-tsèdèq]] : « mon roi est **tsèdèq** ». Il est *mèlèkh* ==et== **kohén** dans la même personne. Plus tard, quand le roi ʿUzziyyāhū entre au Temple pour brûler l'encens, les prêtres le font sortir : ce n'est pas son office (2 Chroniques 26:18). Un psaume dira pourtant au roi : « *tu es* **kohén**, *à la manière de* Malkī-tsèdèq » (Psaumes 110:4).
+Un nom porte cette charge. Le roi de [[Shālém]] s'appelle [[Malkī-Tsèdèq]] : « mon roi est **tsèdèq** ». Il est *mèlèkh* ==et== **kohén** dans la même personne. Plus tard, quand le roi ʿUzziyyāhū entre au Temple pour brûler l'encens, les prêtres le font sortir : ce n'est pas son office (2 Chroniques 26:18). Un psaume dira pourtant au roi : « *tu es* **kohén**, *à la manière de* Malkī-Tsèdèq » (Psaumes 110:4).
 
 ## Un royaume se dit comme une liste de villes
 
@@ -46,7 +46,7 @@ Le Deutéronome avait posé la limite d'avance. Le *mèlèkh* sera ==un frère p
 
 ## Voir aussi
 
-**tsèdèq**, l'ordre juste. **kohén**, l'autre office, que [[Malkī-tsèdèq]] tient avec celui-ci. *māshal* et *řādāh*, les deux verbes qui disent « gouverner ».
+**tsèdèq**, l'ordre juste. **kohén**, l'autre office, que [[Malkī-Tsèdèq]] tient avec celui-ci. *māshal* et *řādāh*, les deux verbes qui disent « gouverner ».
 
 ## D'où nous le savons
 

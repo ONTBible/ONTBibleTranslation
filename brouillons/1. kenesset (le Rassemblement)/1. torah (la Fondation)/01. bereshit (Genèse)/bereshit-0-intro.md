@@ -128,7 +128,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿÉsāw
 - *Bə-řéʾshīth ha-Yōḥānān* (n° 47) porte son nom ONT pour une raison : la *bəsōřāh* de Yōḥānān s'ouvre sur le premier mot de ce livre. Comment y lire ce qui suit — le *Logos* comme le **Dāvāř** de *Bə-řéʾshīth* 1 — est une décision réservée, qui se prendra à son lieu.
 - *Mattithyāhū* (n° 45) s'ouvre sur « *le livre des engendrements de Yéshūaʿ* » : la formule de *Genèse* 5:1, telle que la Septante l'avait mise en grec. *Lūqās* (n° 46) fait remonter la sienne jusqu'à l'**ʾĀdām**, « fils d'**ʾĔlohīm** ».
 - *ʾÈl hā-Řōmiyyīm* (n° 49), *ʾÈl ha-Gālātiyyīm* (n° 52) et *ʾIggèřèth Yaʿăqov* (n° 59) citent *Genèse* 15:6 : l'**ʾĕmūnāh** d'ʾAvřām comptée en **tsədāqāh**. Et Shāʾūl lit l'**ʾĀdām** comme la figure de celui qui devait venir (*ʾÈl hā-Řōmiyyīm* 5) : c'est la lecture rétrospective par excellence, et c'est pourquoi elle reste ici.
-- *ʾIggèřèth hā-ʿIvřīm* (n° 61) bâtit un chapitre sur [[Malkī-tsèdèq]], et en fait défiler un autre de témoins de l'**ʾĕmūnāh** : Hèvèl, Ḥănōkh, Noaḥ, ʾAvřāhām, Sāřāh, Yitsḥāq, Yaʿăqov, Yōséf.
+- *ʾIggèřèth hā-ʿIvřīm* (n° 61) bâtit un chapitre sur [[Malkī-Tsèdèq]], et en fait défiler un autre de témoins de l'**ʾĕmūnāh** : Hèvèl, Ḥănōkh, Noaḥ, ʾAvřāhām, Sāřāh, Yitsḥāq, Yaʿăqov, Yōséf.
 - *ʾIggèřèth Kéfāʾ* (n° 60 et 68) et *ʾIggèřèth Yəhūdāh* (n° 69) rappellent Noaḥ, [[Sedom|Sədom]] et [[ʿĂmořāh]] ; Yəhūdāh cite Ḥănōkh nommément.
 - *Maḥăzéh Yōḥānān* (n° 70) se ferme où *Bə-řéʾshīth* s'ouvre : l'arbre de la vie, et le fleuve.
 
@@ -149,7 +149,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿÉsāw
 - *Bə-řéʾshīth* 11 · *Genèse* 11 — [[Bāvèl]] ; de Shém à [[Tèřaḥ]].
 - *Bə-řéʾshīth* 12 · *Genèse* 12 — l'appel d'[[ʾAvřām]] ; la descente en [[Mitsřayim]].
 - *Bə-řéʾshīth* 13 · *Genèse* 13 — ʾAvřām et [[Lōt]] se séparent.
-- *Bə-řéʾshīth* 14 · *Genèse* 14 — la guerre des rois ; [[Malkī-tsèdèq]], **kohén** d'**ʾÉl ʿÈlyōn**.
+- *Bə-řéʾshīth* 14 · *Genèse* 14 — la guerre des rois ; [[Malkī-Tsèdèq]], **kohén** d'**ʾÉl ʿÈlyōn**.
 - *Bə-řéʾshīth* 15 · *Genèse* 15 — la **Bəřīth** entre les morceaux ; l'**ʾĕmūnāh** comptée en **tsədāqāh**.
 - *Bə-řéʾshīth* 16 · *Genèse* 16 — [[Hāgāř]] ; le **malʾakh** **YHWH** ; **ʾÉl Řŏʾī**.
 - *Bə-řéʾshīth* 17 · *Genèse* 17 — **ʾÉl Shadday** ; la **mīlāh** ; [[ʾAvřāhām]] et [[Sāřāh]].

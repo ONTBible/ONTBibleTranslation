@@ -20,7 +20,7 @@ D'où vient le mot lui-même, personne ne le sait. On a proposé « être fort�
 
 On s'attendrait à ce qu'un texte qui refuse les dieux des nations refuse aussi leur vocabulaire. Il fait l'inverse : il ==garde le mot== et lui dispute son occupant.
 
-Regardez *Bə-řéʾshīth* 14. [[Malki-tsedeq|Malkī-tsèdèq]], roi de [[Shālém]], sort à la rencontre d'[[ʾAvřām]] et le bénit par **ʾÉl ʿÈlyōn**, « *fondateur des Cieux et de la Terre* ». C'est un roi du pays qui parle, et il est **kohén** de ce dieu-là. Et [[ʾAvřām]] répond en levant la main : « *j'ai levé la main vers* **YHWH**, **ʾÉl ʿÈlyōn**, *fondateur des Cieux et de la Terre* » (Genèse 14:22).
+Regardez *Bə-řéʾshīth* 14. [[Malki-tsedeq|Malkī-Tsèdèq]], roi de [[Shālém]], sort à la rencontre d'[[ʾAvřām]] et le bénit par **ʾÉl ʿÈlyōn**, « *fondateur des Cieux et de la Terre* ». C'est un roi du pays qui parle, et il est **kohén** de ce dieu-là. Et [[ʾAvřām]] répond en levant la main : « *j'ai levé la main vers* **YHWH**, **ʾÉl ʿÈlyōn**, *fondateur des Cieux et de la Terre* » (Genèse 14:22).
 
 Il ne corrige pas le vocabulaire du roi. ==Il ajoute un nom devant.== L'échange n'a de sens que parce que ==les deux hommes emploient le même mot== — l'un le nomme d'en haut, l'autre dit qui il est.
 
@@ -50,7 +50,7 @@ Un mot lui ressemble, *ʾĕlīlīm*, les faux dieux, « les riens ». *Yəsha�
 
 ## Voir aussi
 
-Les composés, qui ont chacun leur entrée : **ʾÉl ʿÈlyōn** — celui d'en haut, que [[Malki-tsedeq|Malkī-tsèdèq]] prononce ; **ʾÉl Řŏʾī** — *l'**ʾÉl** qui me voit*, donné une seule fois, par [[Hāgāř]] (Genèse 16:13) ; **ʾÉl Shadday**, qui accompagne l'impossible.
+Les composés, qui ont chacun leur entrée : **ʾÉl ʿÈlyōn** — celui d'en haut, que [[Malki-tsedeq|Malkī-Tsèdèq]] prononce ; **ʾÉl Řŏʾī** — *l'**ʾÉl** qui me voit*, donné une seule fois, par [[Hāgāř]] (Genèse 16:13) ; **ʾÉl Shadday**, qui accompagne l'impossible.
 
 Le pluriel : **ʾĔlohīm**, et l'écart qui les sépare.
 

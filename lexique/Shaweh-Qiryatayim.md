@@ -26,7 +26,7 @@ Elle est sur le plateau, à l'orient de la mer du Sel. Les fils de Řəʾūvén 
 
 *Deutéronome* 2:10 raconte la même chose par l'autre bout : les [[ʾÉmīm]] habitaient là avant [[Mōʾāv]]. ==Les deux textes se rejoignent sur la carte.==
 
-Attention à ne pas confondre avec la vallée de [[Shāwéh]], où [[ʾAvřām]] rencontrera [[Malkī-tsèdèq]] (14:17). Même mot, autre lieu.
+Attention à ne pas confondre avec la vallée de [[Shāwéh]], où [[ʾAvřām]] rencontrera [[Malkī-Tsèdèq]] (14:17). Même mot, autre lieu.
 
 ## Voir aussi
 

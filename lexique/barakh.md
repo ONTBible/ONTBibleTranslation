@@ -63,7 +63,7 @@ L'image est belle, et l'on a souvent expliqué l'un par l'autre. L'étude la plu
 
 ## Voir aussi
 
-**ʾÉl ʿÈlyōn**, par qui Malkī-tsèdèq dote [[ʾAvřām]]. **shālōm**, qui vient avec. **ḥèsèd**, la fidélité.
+**ʾÉl ʿÈlyōn**, par qui Malkī-Tsèdèq dote [[ʾAvřām]]. **shālōm**, qui vient avec. **ḥèsèd**, la fidélité.
 
 ## D'où nous le savons
 
