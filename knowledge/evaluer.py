@@ -57,6 +57,7 @@ CAS = [
     ("Une forme nue majoritaire est-elle forcément la forme de citation ?", ["KB-0073"], ["conventions lexicographiques", "trois questions distinctes"]),
     ("Le bet sans dagesh se prononce-t-il [β] bilabial ou [v] labio-dental ?", ["KB-0074"], ["labio-dental", "trait secondaire"]),
     ("Le vav consonne se disait-il w ou v chez les Tibériens ?", ["KB-0075"], ["Palestine", "babylonienne"]),
+    ("Le resh ancien était-il roulé ou uvulaire ?", ["KB-0076"], ["vibrante alvéolaire", "uvulaire avancé"]),
     ("Merci, peux-tu vérifier si le piel veut toujours dire intensif ?", ["KB-0006"], ["causatif", "Gesenius"]),
     ("Les tests passent. La session du vault demande si la forme nue majoritaire est forcément la forme de citation.", ["KB-0073"], ["trois questions distinctes"]),
 ]

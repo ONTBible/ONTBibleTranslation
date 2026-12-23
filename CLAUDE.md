@@ -3013,7 +3013,7 @@ d'accent des fiches était fausse.
 
 | son | valeur retenue | d'où elle vient |
 |---|---|---|
-| `ř` | roulé du bout de la langue | la lecture yéménite et séfarade. Tibériade avait deux resh, l'un roulé, l'autre uvulaire (Khan, 1995) : le nôtre est un choix |
+| `ř` | roulé du bout de la langue | ==la valeur ancienne, non un choix de l'ONT== : la comparaison des langues sémitiques la donne, et la Septante redouble encore le resh (*Sarra*, *Gomorra*). Le resh uvulaire est plus tardif ; Tibériade avait les deux (KB-0076) |
 | `ḥ` | souffle pharyngal, [ħ], ==sans raclement== | le ح arabe ; la lecture yéménite. Nos fiches disaient « souffle raclé », et c'était faux |
 | `ʿ` | le même endroit, avec la voix | le ع arabe |
 | `th` | [θ], celui de *think* | le tav sans dagesh de Tibériade |
