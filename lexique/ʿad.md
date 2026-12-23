@@ -4,12 +4,8 @@
 
 *ʿAD* — une seule syllabe.
 
-Le mot ==commence par un ayin==. Resserrez le fond de la gorge comme pour
-souffler sur une vitre, puis ==laissez la voix passer à travers== : un son plein,
-un peu étranglé, produit bien plus bas que tout ce que le français fabrique.
-
-Le *d* final est un ==dalet== et il se prononce, comme le *d* de « salade ».
-==La faute probable est d'escamoter l'ayin== et d'attaquer sur la voyelle.
+- *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
+- *d* : il s'entend, même à la fin du mot.
 
 ## Ce que le mot dit
 
@@ -44,20 +40,20 @@ Deux emplois valent d'être signalés, non parce que le mot y change de sens, ma
 parce que ==le lecteur doit savoir ce qu'il regarde==.
 
 ==Le mérisme.== Apparié à *min* — « depuis » —, il dit ==la totalité en nommant
-les deux bouts== (§4.5). Quand les **ʾanashim** de [[Sedom]] entourent la maison
-*mi-naʿar we-ʿad-zaqen*, ==du jeune au vieillard==, la phrase ne décrit pas une
+les deux bouts==. Quand les **ʾănāshīm** de [[Sedom|Sədom]] entourent la maison
+*mi-naʿař wə-ʿad-zāqén*, ==du jeune au vieillard==, la phrase ne décrit pas une
 foule d'âges variés : elle ferme le compte. ==Personne n'est resté dehors.== Le
 français fait le même geste avec « de… à… », et le lecteur doit seulement
 reconnaître qu'il s'agit d'une figure, non d'une observation.
 
-==Le terme qu'on n'atteint pas.== Composé avec **ʿolam**, il donne
-**ʿad-ʿolam** — que l'ONT translittère en entier, et qui est un intraduisible
+==Le terme qu'on n'atteint pas.== Composé avec **ʿōlām**, il donne
+**ʿad-ʿōlām** — que l'ONT translittère en entier, et qui est un intraduisible
 déclaré. Le mot qui borne une étendue s'attache alors à ==ce dont le regard ne
 voit pas le bout==, et il faut lire ce composé sur sa fiche, non ici.
 
 ## Et un usage qu'on reconnaîtra
 
-**YHWH** dit à l'**ʾAdam** qu'il mangera son pain *ʿad-shuvekha
+**YHWH** dit à l'**ʾĀdām** qu'il mangera son pain *ʿad-shuvekha
 el-ha-ʾadamah* — ==jusqu'à ton retour vers le sol concret==. La préposition n'y
 fait rien d'extraordinaire : elle pose un terme, et ce terme est la mort.
 
@@ -66,14 +62,14 @@ pas besoin d'être remarquable pour être là.==
 
 ## Ce sur quoi cette fiche repose
 
-*Bereshit* 3 pour *ʿad-shuvekha*, *Bereshit* 8 et 9 pour les composés en
-**ʿolam**, *Bereshit* 19 pour le mérisme, et le témoin hébreu pour le relevé des
+*Bə-řéʾshīth* 3 pour *ʿad-shūvèkhā*, *Bə-řéʾshīth* 8 et 9 pour les composés en
+**ʿōlām**, *Bə-řéʾshīth* 19 pour le mérisme, et le témoin hébreu pour le relevé des
 trois lemmes.
 
 ## Voir aussi
 
-**ʿolam**, avec qui il forme **ʿad-ʿolam**. *ʿod*, son voisin d'une lettre et de
-sens tout autre. *sham*, autre petit mot qu'un homonyme guette.
+**ʿōlām**, avec qui il forme **ʿad-ʿōlām**. *ʿōd*, son voisin d'une lettre et de
+sens tout autre. *shām*, autre petit mot qu'un homonyme guette.
 
 ## Formes
 

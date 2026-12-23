@@ -1,25 +1,26 @@
-# Négev
+# Nègèv
 
 ## Prononciation
 
-*Né-GEV* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*NÈ-gèv* — on appuie sur *NÈ*.
 
-Le *v* est un ==bet sans dagesh== — ==la même lettre que le *b*==, le **ב**, avec ou sans un point à l'intérieur. C'est ==notre *v*==, celui de « vase ». Et c'est toujours un bet : le vav, lui, s'écrit *w*.
+- *g* : toujours dur, comme dans « gare ».
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shem
+## Le shém
 
-(*Negev* / נֶגֶב) — ==le midi==, et par extension ==la terre sèche==. Le mot dit à la fois une direction et une condition : dans ce pays, aller au midi c'est aller vers l'aride.
+(*Nègèv* / נֶגֶב) — ==le midi==, et par extension ==la terre sèche==. Le mot dit à la fois une direction et une condition : dans ce pays, aller au midi c'est aller vers l'aride.
 
 ## Ce que le corpus en fait
 
 C'est ==une zone de passage== plus qu'un lieu où l'on demeure.
 
-[[ʾAvraham]] y va en arrivant, ==de campement en campement==. Puis la famine presse, et il descend en [[Mitsrayim]]. Au retour, il remonte ==du Négev vers [[Bet-ʾEl]]==, jusqu'au lieu où sa tente était au commencement. Le corpus s'en sert pour dire ==l'oscillation== : on descend quand la terre ne nourrit plus, on remonte quand elle le peut. C'est la condition de qui habite un pays sans le posséder.
+[[ʾAvřāhām]] y va en arrivant, ==de campement en campement==. Puis la famine presse, et il descend en [[Mitsřayim]]. Au retour, il remonte ==du Négev vers [[Bet-ʾEl|Béth-ʾÉl]]==, jusqu'au lieu où sa tente était au commencement. Le corpus s'en sert pour dire ==l'oscillation== : on descend quand la terre ne nourrit plus, on remonte quand elle le peut. C'est la condition de qui habite un pays sans le posséder.
 
-Et il faut lire le mot dans le registre de l'ONT : le §4.13 impose ==le midi== là où le français moderne dirait le sud.
+Et il faut lire le mot dans le registre de l'ONT : on y dit ==le midi== là où le français moderne dirait le sud.
 
 ## Voir aussi
 
-Ce qu'il borde : [[Mitsrayim]] au midi-occident, [[Bet-ʾEl]] au septentrion.
+Ce qu'il borde : [[Mitsřayim]] au midi-occident, [[Bet-ʾEl|Béth-ʾÉl]] au septentrion.
 
-Qui le traverse : [[ʾAvraham]] et [[Lot]], en descendant et en remontant.
+Qui le traverse : [[ʾAvřāhām]] et [[Lōt]], en descendant et en remontant.

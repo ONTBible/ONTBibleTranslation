@@ -1,12 +1,12 @@
-# Sini
+# Sīnī
 
 ## Prononciation
 
-*Si-NI* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*si-NI* — on appuie sur *NI*.
 
-## Le shem
+## Le shém
 
-(*Sini* / הַסִּינִי) — probablement un peuple de la ==côte libanaise==, peut-être le site de Sin, entre Arqa et Tripoli.
+(*Sīnī* / הַסִּינִי) — probablement un peuple de la ==côte libanaise==, peut-être le site de Sin, entre Arqa et Tripoli.
 
 ## Ce que le corpus en fait
 
@@ -16,16 +16,16 @@ La règle de l'ONT est de ne pas fabriquer une histoire à qui n'en a pas. ==Il 
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan]] son père, [[Ḥam]] son grand-père ; ses frères [[Tsidon]], [[Ḥet]], [[Yevousi]], [[ʾEmori]], [[Girgashi]], [[Ḥiwwi]], [[ʿArqi]], [[Sini]], [[ʾArwadi]], [[Tsemari]], [[Ḥamati]].
+Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père ; ses frères [[Tsīdon]], [[Ḥet|Ḥéth]], [[Yevousi|Yəvūsī]], [[ʾĔmořī]], [[Giřgāshī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Tsemari|Tsəmāřī]], [[Ḥamati|Ḥămāthī]].
 
 ## Source
 
 5513 · סִינִי
 
 ==Forme dérivée, et non attestée.== Le témoin n'écrit ce gentilé
-==qu'à l'article== — `הַסִּינִי` à *Bereshit 10:17* et partout ailleurs. La forme de
+==qu'à l'article== — `הַסִּינִי` à *Bə-řéʾshīth 10:17* et partout ailleurs. La forme de
 dictionnaire est donc ==reconstruite==, non relevée, et la fiche le déclare
-plutôt que de le taire. Le précédent est celui de **ḥuqqah**, dont aucun
+plutôt que de le taire. Le précédent est celui de **ḥuqqāh**, dont aucun
 verset ne porte la forme de base.
 
 ==Ce qui a été ôté, et selon quelle règle.== L'article hébreu redouble la

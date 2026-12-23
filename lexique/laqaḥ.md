@@ -1,25 +1,24 @@
-# laqaḥ
+# lāqaḥ
 
 ## Prononciation
 
-*la-QAḤ* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*la-QAḤ* — on appuie sur *QAḤ*.
 
-Le *q* est un ==qof== : un *k* produit ==tout au fond, contre la luette==.
+- *q* : un *k* fait tout au fond de la bouche, contre la luette.
+- *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
+## Ce que le mot dit
 
 Un homme est derrière ses bêtes, ou sous un arbre, ou dans un pressoir. Il ne
 demandait rien.
 
 Ce qui suit ne lui est pas ==proposé==.
 
-## Ce que le mot dit
-
-**Laqaḥ** (לָקַח) veut dire ==prendre, saisir, emmener==. C'est un mot ordinaire. On l'emploie pour prendre du bois, prendre une femme,
+**Lāqaḥ** (לָקַח) veut dire ==prendre, saisir, emmener==. C'est un mot ordinaire. On l'emploie pour prendre du bois, prendre une femme,
 prendre une ville. Rien d'exalté : ==quelqu'un tend la main et prend==.
 
 Et c'est précisément parce qu'il est ordinaire qu'il porte ce qu'il porte.
-L'hébreu ne réserve pas un vocabulaire spécial à la constitution d'un **naviʾ**.
+L'hébreu ne réserve pas un vocabulaire spécial à la constitution d'un **nāvīʾ**.
 Il emploie ==le verbe de tous les jours==, et cela dit ce qu'il faut : ==il n'y
 a pas eu de négociation==.
 
@@ -35,20 +34,20 @@ répond, donc une part d'initiative laissée au second.
 
 ==« Susciter ».== Trop doux : on suscite une vocation, on ne saisit pas quelqu'un.
 
-Le **laqaḥ** ne fait rien de tout cela. ==Il prend.==
+Le **lāqaḥ** ne fait rien de tout cela. ==Il prend.==
 
-## Ce que ça décide du naviʾ
+## Ce que ça décide du nāvīʾ
 
-De là suit ce qui distingue un **naviʾ** de ce que nous appelons un métier.
+De là suit ce qui distingue un **nāvīʾ** de ce que nous appelons un métier.
 
 Son identité ne vient pas de ce qu'il fait, ni de ce qu'il sait, ni d'une
 formation reçue. ==Elle vient d'avoir été saisi==, et elle ne dépend donc de rien
 qu'il puisse acquérir ou perdre.
 
-> ==Le **naviʾ** est avant de faire.==
+> ==Le **nāvīʾ** est avant de faire.==
 
 C'est aussi ce qui explique une chose qui déconcerte : il peut ==se tromper sur
-une parole particulière== sans cesser d'être **naviʾ**. Son identité tient à la
+une parole particulière== sans cesser d'être **nāvīʾ**. Son identité tient à la
 saisie, ses paroles restent vérifiables. ==L'être est invariant, les actes sont
 contrôlables.==
 
@@ -59,11 +58,11 @@ structure de ce qu'il est.
 ## Une note de graphie
 
 On écrit parfois « lakach ». C'est deux fautes en un mot : le ==qof== (ק) se rend
-`q`, et la finale est un ==het== (ח), donc `ḥ`. La forme juste est **laqaḥ**.
+`q`, et la finale est un ==het== (ח), donc `ḥ`. La forme juste est **lāqaḥ**.
 
 ## Formes
 
-wa-yiqqaḥ · wa-yiqqaḥ · laqaḥ · wa-tiqqaḥ · wa-tiqqaḥ · yoqqaḥ-naʾ meʿat-mayim
+wa-yiqqaḥ · wa-yiqqaḥ · laqaḥ · wa-tiqqaḥ · wa-tiqqaḥ · yoqqaḥ-naʾ meʿat-mayim · yuqqaḥ-nāʾ məʿat-mayim
 
 ## Source
 

@@ -1,28 +1,29 @@
-# Reʿu
+# Řəʿū
 
 ## Prononciation
 
-*Re-ʿOU* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*ře-ʿOU* — on appuie sur *ʿOU*.
 
-Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syllabe==, comme dans « ah ! ah ! » prononcé nettement.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ře* : un *e* très bref, presque avalé.
+- *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
+- *ou* : comme dans « loup ».
 
-Le *u* se dit ==« ou »==, comme dans « loup » — jamais le *u* français de « lune ».
+## Le shém
 
-## Le shem
-
-(*Reʿu* / רְעוּ) — de *reʿa*, ==l'ami, le compagnon== — celui avec qui l'on est.
+(*Řəʿū* / רְעוּ) — de *řéaʿ*, ==l'ami, le compagnon== — celui avec qui l'on est.
 
 ## Ce que le corpus en fait
 
-Un maillon de la ligne qui descend de [[Peleg]] vers [[Teraḥ]] et [[ʾAvraham]]. Le corpus ne dit rien de lui : il vit, il engendre [[Serug]], il vit encore. C'est tout.
+Un maillon de la ligne qui descend de [[Pèlèg]] vers [[Tèřaḥ]] et [[ʾAvřāhām]]. Le corpus ne dit rien de lui : il vit, il engendre [[Serug|Səřūg]], il vit encore. C'est tout.
 
-Ce que la généalogie de *Bereshit* 11 fait, en revanche, mérite d'être vu : ==les durées de vie s'effondrent==. Après le **mabbul**, on ne vit plus neuf cents ans mais deux cents, puis moins. Le chapitre descend, ligne après ligne, jusqu'aux âges des patriarches.
+Ce que la généalogie de *Bə-řéʾshīth* 11 fait, en revanche, mérite d'être vu : ==les durées de vie s'effondrent==. Après le **mabbūl**, on ne vit plus neuf cents ans mais deux cents, puis moins. Le chapitre descend, ligne après ligne, jusqu'aux âges des patriarches.
 
-==Reʿu== est l'un des degrés de cette descente.
+==Řəʿū== est l'un des degrés de cette descente.
 
 ## Voir aussi
 
-Sa ligne : [[Peleg]] plus haut, [[Serug]] son fils, puis [[Naḥor]], [[Teraḥ]] et [[ʾAvraham]].
+Sa ligne : [[Pèlèg]] plus haut, [[Serug|Səřūg]] son fils, puis [[Nāḥōř]], [[Tèřaḥ]] et [[ʾAvřāhām]].
 
 ## Source
 

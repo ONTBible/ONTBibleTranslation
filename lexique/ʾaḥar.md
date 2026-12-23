@@ -1,54 +1,49 @@
-# ʾaḥar
+# ʾaḥař
 
 ## Prononciation
 
-*ʾa-ḤAR* — deux syllabes, accent sur la seconde.
+*ʾa-ḤAŘ* — on appuie sur *ḤAŘ*.
 
-- Le demi-anneau initial marque un ==alef== : l'arrêt de glotte, presque
-  inaudible. Il note la lettre, non le son (§2.9).
-- Le `ḥ` est un ==het==. Serre le fond de la gorge comme pour souffler sur une
-  vitre, et souffle : ==un souffle raclé, sans vibration==. ==Jamais le « ch »
-  de « chat »==, qui se fabrique avec la langue à l'avant de la bouche (§2.12).
-- Le `r` est un resh ; il roule ou racle selon les traditions.
-
-La forme longue compte trois syllabes, accent au bout : *ʾa-cha-RÉY*.
+- *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
+- *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
 ## Un seul mot pour « après » et pour « derrière »
 
 L'hébreu n'en a pas deux. Et le corpus met les deux emplois ==à quelques pages
 l'un de l'autre==, avec le même mot et le même suffixe.
 
-*Bereshit* 19. La ville brûle, et le **malʾakh** presse [[Lot]] :
+*Bə-řéʾshīth* 19. La ville brûle, et le **malʾākh** presse [[Lōt]] :
 
-> « *ʾal naʾ tabbit ʾaḥarekha* » — « *ne regarde pas ==derrière toi==* ».
+> « *ʾal nāʾ tabbīt ʾaḥăřèkhā* » — « *ne regarde pas ==derrière toi==* ».
 
-*Bereshit* 17. La **Berit** est posée, et **ʾElohim** la porte plus loin que
+*Bə-řéʾshīth* 17. La **Bəřīth** est posée, et **ʾĔlohīm** la porte plus loin que
 l'homme qui la reçoit :
 
-> « *u-le-zarʿakha ʾaḥarekha* » — « *et à ta semence ==après toi==* ».
+> « *ū-lə-zařʿăkhā ʾaḥăřèkhā* » — « *et à ta semence ==après toi==* ».
 
-Même forme, *ʾaḥarekha*. Le français est obligé d'écrire deux mots
+Même forme, *ʾaḥăřèkhā*. Le français est obligé d'écrire deux mots
 différents ; l'hébreu n'en a écrit qu'un.
 
-## Ce que la formule de la Berit dit exactement
+## Ce que la formule de la Bəřīth dit exactement
 
-Arrêtez-vous sur *zarʿakha ʾaḥarekha*, parce que c'est là que le mot travaille
+Arrêtez-vous sur *zařʿăkhā ʾaḥăřèkhā*, parce que c'est là que le mot travaille
 le plus.
 
 Le français « ta semence après toi » se lit comme ==une date== : plus tard, une
 fois que tu n'y seras plus. On y entend une succession dans le temps, et rien
 d'autre.
 Ce que le texte écrit est ==le mot de la position== — celui-là même qui, deux
-unités plus loin, dit à [[Lot]] de ne pas tourner la tête. ==La descendance est
+unités plus loin, dit à [[Lōt]] de ne pas tourner la tête. ==La descendance est
 dite *derrière*.==
 
-Et la formule revient : *ʾaḥareikhem* avec [[Noaḥ]], *ʾaḥarekha* trois fois
-avec [[ʾAvraham]]. Ce n'est pas une image isolée, c'est ==la façon dont le
+Et la formule revient : *ʾaḥareikhem* avec [[Noaḥ]], *ʾaḥăřèkhā* trois fois
+avec [[ʾAvřāhām]]. Ce n'est pas une image isolée, c'est ==la façon dont le
 corpus range les générations==.
 
 On s'en tiendra là. Ce que cette position ==signifie== — si ceux qui viennent
 sont derrière parce qu'on ne les voit pas, ou pour une autre raison — le texte
-ne le dit pas, et le §4.9 demande de laisser muet ce qui l'est. ==Le fait, lui,
+ne le dit pas, et la fiche laisse muet ce qui l'est. ==Le fait, lui,
 est ferme== : le mot est spatial, et la langue n'en change pas pour parler du
 temps.
 
@@ -57,16 +52,16 @@ temps.
 Vingt-trois des quarante-deux occurrences du corpus écrit sont ==une seule
 formule==, et elle porte deux généalogies entières :
 
-> *wa-yeḥi* [N] *ʾaḥarei holido ʾet* [M] — et [N] vécut, ==après== avoir
+> *wa-yəḥī* [N] *ʾaḥăřé hōlīdō ʾèth* [M] — et [N] vécut, ==après== avoir
 > engendré [M], tant d'années.
 
-Elle scande *Bereshit* 5, de la première notice jusqu'à [[Noaḥ]], puis
-*Bereshit* 11, de [[Shem-fils-de-Noaḥ|Shem]] à [[Teraḥ]]. À chaque notice, le mot est ==la charnière== : il sépare
+Elle scande *Bə-řéʾshīth* 5, de la première notice jusqu'à [[Noaḥ]], puis
+*Bə-řéʾshīth* 11, de [[Shem-fils-de-Noaḥ|Shém]] à [[Tèřaḥ]]. À chaque notice, le mot est ==la charnière== : il sépare
 la vie d'avant le fils de la vie d'après, et c'est cette seconde durée que le
 texte chiffre.
 
-Ce détail a une conséquence, et le §4.1 la nomme : une généalogie ne donne que
-des nombres, et elle est ==faite pour être comptée==. C'est *ʾaḥarei* qui rend
+Ce détail a une conséquence, la voici : une généalogie ne donne que
+des nombres, et elle est ==faite pour être comptée==. C'est *ʾaḥăřé* qui rend
 le compte possible, parce que c'est lui qui découpe les vies en deux tranches
 additionnables.
 
@@ -75,11 +70,11 @@ additionnables.
 Quatre fois, le corpus date par ==ce qu'on a derrière soi== plutôt que par un
 chiffre :
 
-> « *ʾaḥar ha-mabbul* » — « *après le **mabbul*** ».
+> « *ʾaḥař ha-mabbūl* » — « *après le **mabbūl*** ».
 
-[[Noaḥ]] vit trois cent cinquante ans *ʾaḥar ha-mabbul*. Des fils naissent aux
-fils de [[Noaḥ]] *ʾaḥar ha-mabbul*. Les **goyim** se séparent sur la Terre
-*ʾaḥar ha-mabbul*. [[Shem-fils-de-Noaḥ|Shem]] engendre deux ans *ʾaḥar ha-mabbul*.
+[[Noaḥ]] vit trois cent cinquante ans *ʾaḥař ha-mabbūl*. Des fils naissent aux
+fils de [[Noaḥ]] *ʾaḥař ha-mabbūl*. Les **gōyim** se séparent sur la Terre
+*ʾaḥař ha-mabbūl*. [[Shem-fils-de-Noaḥ|Shém]] engendre deux ans *ʾaḥař ha-mabbūl*.
 
 ==Il n'y a pas d'ère, pas de comput, pas d'an premier.== Il y a un événement,
 et tout ce qui suit est situé par rapport à son dos.
@@ -89,40 +84,40 @@ et tout ce qui suit est situé par rapport à son dos.
 Une dernière formule, et c'est celle qui ouvre l'une des grandes unités du
 corpus :
 
-> « *ʾaḥar ha-devarim ha-ʾelleh* » — « *après ces **devarim*** ».
+> « *ʾaḥař ha-dəvāřīm hā-ʾéllèh* » — « *après ces **dəvāřīm*** ».
 
-C'est la première ligne de *Bereshit* 15, celle qui précède le *maḥazeh* et la
-**berit** des morceaux. La formule ne dit rien du contenu : elle dit seulement
+C'est la première ligne de *Bə-řéʾshīth* 15, celle qui précède le *maḥazeh* et la
+**bəřīth** des morceaux. La formule ne dit rien du contenu : elle dit seulement
 que ==ce qui vient se tient derrière ce qui précède==, et elle suffit à coudre
 deux récits.
 
 ## Deux formes, et pourquoi la seconde prend des suffixes si bien
 
-*ʾaḥar* est la forme simple — sept occurrences. *ʾaḥarei* est ==un pluriel à
+*ʾaḥař* est la forme simple — sept occurrences. *ʾaḥăřé* est ==un pluriel à
 l'état construit==, littéralement « les arrières de » — vingt-trois.
 C'est cette forme-là qui reçoit les suffixes, et c'est normal : un construit
-appelle un complément. *ʾaḥaraw* (ses arrières, donc derrière lui),
-*ʾaḥarekha*, *ʾaḥareikhem*. Le corpus emploie même *meʾaḥaraw* — ==« de
+appelle un complément. *ʾaḥăřāw* (ses arrières, donc derrière lui),
+*ʾaḥăřèkhā*, *ʾaḥareikhem*. Le corpus emploie même *mé-ʾaḥăřāw* — ==« de
 derrière lui »== — avec la préposition du départ (voir la fiche de *min*).
 
 ## Voir aussi
 
 *min*, la préposition du point de départ, qui se combine avec celle-ci.
-**berit**, dont la formule porte ce mot. **mabbul**, ce qu'on a derrière soi.
+**bəřīth**, dont la formule porte ce mot. **mabbūl**, ce qu'on a derrière soi.
 
 ## Ce sur quoi cette fiche repose
 
 Les quarante-deux occurrences du corpus écrit, relevées au témoin :
-vingt-trois *ʾaḥarei*, sept *ʾaḥar*, six *ʾaḥarekha*, quatre *ʾaḥaraw*, un
-*ʾaḥareikhem*, un *meʾaḥaraw*. Les généalogies sont dans *Bereshit* 5 et
-*Bereshit* 11, la datation par le **mabbul** dans *Bereshit* 8, *Bereshit* 10
-et *Bereshit* 11, la formule de la **Berit** dans *Bereshit* 8 et
-*Bereshit* 17, la défense faite à [[Lot]] dans *Bereshit* 19.
+vingt-trois *ʾaḥăřé*, sept *ʾaḥař*, six *ʾaḥăřèkhā*, quatre *ʾaḥăřāw*, un
+*ʾaḥareikhem*, un *mé-ʾaḥăřāw*. Les généalogies sont dans *Bə-řéʾshīth* 5 et
+*Bə-řéʾshīth* 11, la datation par le **mabbūl** dans *Bə-řéʾshīth* 8, *Bə-řéʾshīth* 10
+et *Bə-řéʾshīth* 11, la formule de la **Bəřīth** dans *Bə-řéʾshīth* 8 et
+*Bə-řéʾshīth* 17, la défense faite à [[Lōt]] dans *Bə-řéʾshīth* 19.
 
 ## Formes
 
 ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw ·
-ʾaḥarei khen · ʾaḥar ha-devarim ha-ʾelleh
+ʾaḥarei khen · ʾaḥar ha-devarim ha-ʾelleh · mé-ʾaḥăřāw · ʾaḥăřé
 
 ## Source
 

@@ -1,23 +1,15 @@
-# ʿir
+# ʿīř
 
 ## Prononciation
 
-*ʿIR* — une seule syllabe, et ==tout se joue avant elle==.
+*ʿIŘ* — une seule syllabe.
 
-Le mot ==commence par un ayin==. Resserrez le fond de la gorge comme pour
-souffler sur une vitre, puis ==laissez la voix passer à travers ce
-resserrement== : un son plein, un peu étranglé, qui se produit bien plus bas que
-tout ce que le français fabrique.
-
-Le `i` est celui de « lit ». Le `r` roule ou racle, comme on veut.
-
-==La faute probable, c'est de l'escamoter.== Un francophone lit `ʿir` et dit
-« ir », en attaquant directement sur la voyelle. Le demi-anneau n'est pas un
-ornement : ==il note une lettre==, et cette lettre a un geste.
+- *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
 ## Ce que le mot dit
 
-*ʿIr* (עִיר) nomme la ville. Le corpus ne donne pas l'origine du mot, et cette
+*ʿĪř* (עִיר) nomme la ville. Le corpus ne donne pas l'origine du mot, et cette
 fiche ne la devine pas.
 En revanche il dit très précisément ==ce qu'une ville a==, et c'est là qu'il faut
 regarder.
@@ -30,12 +22,12 @@ n'est plus ce qui est dehors.
 
 Puis ==une porte==, la seule ouverture, et sous elle des hommes assis. Ce n'est
 pas un hasard s'ils sont assis là. La porte est ==l'endroit où l'on tranche== :
-on y voit qui entre, on y règle les affaires, on y rend le jugement. [[Lot]] est
-assis à la porte de [[Sedom]] quand les envoyés arrivent.
+on y voit qui entre, on y règle les affaires, on y rend le jugement. [[Lōt]] est
+assis à la porte de [[Sedom|Sədom]] quand les envoyés arrivent.
 
-Une *ʿir* de ce monde-là, ce n'est donc pas une population : c'est ==une
-enceinte, une porte, et un **shem**==. Beaucoup n'étaient guère plus qu'un gros
-village ceint d'un mur — et cela suffisait à en faire une *ʿir*, parce que ==ce
+Une *ʿīř* de ce monde-là, ce n'est donc pas une population : c'est ==une
+enceinte, une porte, et un **shém**==. Beaucoup n'étaient guère plus qu'un gros
+village ceint d'un mur — et cela suffisait à en faire une *ʿīř*, parce que ==ce
 qui fait la ville est la limite, pas le nombre==.
 
 ## Qui bâtit la première
@@ -44,11 +36,11 @@ Le corpus la place à un endroit qu'on ne peut pas ne pas voir.
 
 [[Qayin]] vient d'être renvoyé de la face de **YHWH**. Il est ==errant==, sans
 sol qui lui réponde. Et c'est lui — ==l'homme qui ne peut plus se poser== — qui
-édifie la première *ʿir*, et lui donne le **shem** de son fils
-[[Ḥanokh-fils-de-Qayin|Ḥanokh]].
+édifie la première *ʿīř*, et lui donne le **shém** de son fils
+[[Ḥanokh-fils-de-Qayin|Ḥănōkh]].
 
-Le verbe employé est *banah*, celui de l'architecte, le même qui a servi à
-édifier l'**ʾishshah**. Et la forme hébraïque n'est pas celle d'un acte achevé d'un
+Le verbe employé est *bānāh*, celui de l'architecte, le même qui a servi à
+édifier l'**ʾishshāh**. Et la forme hébraïque n'est pas celle d'un acte achevé d'un
 coup : ==« et il fut bâtissant »==, une occupation qui dure.
 
 Retenez la scène telle qu'elle est, sans la juger : ==celui qui ne peut pas
@@ -58,19 +50,19 @@ soi-même pour tenir==.
 
 ## Ce que les hommes y mettent
 
-Le corpus ne dit jamais qu'une *ʿir* est mauvaise. ==Il dit qui a bâti laquelle,
+Le corpus ne dit jamais qu'une *ʿīř* est mauvaise. ==Il dit qui a bâti laquelle,
 et ce qui s'y est fait.== C'est une différence de méthode qu'il faut tenir.
 
-- [[Nimrod]] fonde une suite de villes — [[Bavel]], [[ʾErekh]], [[ʾAkkad]] au
-  pays de [[Shinʿar]], puis [[Ninweh]] et [[Kelaḥ]]. ==Un empire, dans ce
+- [[Nimřod]] fonde une suite de villes — [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] au
+  pays de [[Shinʿāř]], puis [[Ninweh|Nīnəwéh]] et [[Kèlaḥ]]. ==Un empire, dans ce
   corpus, se dit comme une liste de villes== : il n'y a pas d'autre mot pour le
   dire.
-- À [[Bavel]], le projet est énoncé en toutes lettres : ==bâtissons-nous une
-  ville et une tour, et faisons-nous un **shem**==. La *ʿir* y est un moyen, et
+- À [[Bāvèl]], le projet est énoncé en toutes lettres : ==bâtissons-nous une
+  ville et une tour, et faisons-nous un **shém**==. La *ʿīř* y est un moyen, et
   ce qu'elle sert à obtenir est un nom que personne n'a donné.
-- À [[Sedom]], elle devient ==une unité de jugement==. **YHWH** ne pèse pas des
-  individus : il pèse ==la ville==, et la question d'[[ʾAvraham]] porte sur le
-  nombre de **tsaddiqim** qu'il y faudrait pour qu'elle tienne. Une *ʿir* peut
+- À [[Sedom|Sədom]], elle devient ==une unité de jugement==. **YHWH** ne pèse pas des
+  individus : il pèse ==la ville==, et la question d'[[ʾAvřāhām]] porte sur le
+  nombre de **tsaddīqīm** qu'il y faudrait pour qu'elle tienne. Une *ʿīř* peut
   donc être épargnée ou renversée ==d'un seul tenant==, parce qu'elle est ==une
   chose== et non une addition de gens.
 
@@ -79,9 +71,9 @@ et ce qui s'y est fait.== C'est une différence de méthode qu'il faut tenir.
 Il faut voir ce à quoi la ville s'oppose dans le corpus, et ce n'est pas le
 désert : c'est ==la tente==.
 
-[[ʾAvram]] traverse tout le pays de [[Kenaʿan]] et ==ne bâtit aucune *ʿir*==. Il
-dresse des tentes et édifie des autels. [[Lot]], lui, plante d'abord ses tentes
-==jusqu'à== [[Sedom]] — aux abords —, puis un chapitre plus loin il y est assis,
+[[ʾAvřām]] traverse tout le pays de [[Kenaʿan|Kənaʿan]] et ==ne bâtit aucune *ʿīř*==. Il
+dresse des tentes et édifie des autels. [[Lōt]], lui, plante d'abord ses tentes
+==jusqu'à== [[Sedom|Sədom]] — aux abords —, puis un chapitre plus loin il y est assis,
 dedans. ==Le corpus ne raconte pas ce déplacement, il le constate.==
 
 Deux façons d'être quelque part, donc. L'une se replie chaque matin ; l'autre a
@@ -89,10 +81,10 @@ un mur.
 
 ## Ce sur quoi cette fiche repose
 
-*Bereshit* 4 pour la première ville, *Bereshit* 10 pour les villes de
-[[Nimrod]], *Bereshit* 11 pour [[Bavel]], *Bereshit* 13, 14 et 18-19 pour
-[[Lot]] et [[Sedom]]. Les villes des livres suivants, et la porte comme lieu du
-**mishpat**, demanderont que cette fiche soit reprise.
+*Bə-řéʾshīth* 4 pour la première ville, *Bə-řéʾshīth* 10 pour les villes de
+[[Nimřod]], *Bə-řéʾshīth* 11 pour [[Bāvèl]], *Bə-řéʾshīth* 13, 14 et 18-19 pour
+[[Lōt]] et [[Sedom|Sədom]]. Les villes des livres suivants, et la porte comme lieu du
+**mishpāt**, demanderont que cette fiche soit reprise.
 
 ## Formes
 

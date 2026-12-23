@@ -1,14 +1,16 @@
-# Birshaʿ
+# Biřshaʿ
 
 ## Prononciation
 
-*Bir-SHA* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*biř-SHAʿ* — on appuie sur *SHAʿ*.
 
-Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *sh* : le « ch » de « chat ».
+- *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shem
+## Le shém
 
-(*Birshaʿ* / בִּרְשַׁע) — roi d'[[ʿAmorah]].
+(*Biřshaʿ* / בִּרְשַׁע) — roi d'[[ʿĂmořāh]].
 
 ## Ce que le corpus en fait
 
@@ -18,8 +20,8 @@ Sa mention appartient à ==la précision de chronique== qui caractérise ce chap
 
 ## Voir aussi
 
-Les quatre rois de la coalition : [[ʾAmrafel]], [[ʾAryokh]], [[Kedorlaʿomer]], [[Tidʿal]].
-Les cinq rois révoltés : [[Beraʿ]], [[Birshaʿ]], [[Shinʾav]], [[Shemʾever]], et le roi de [[Belaʿ]].
+Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
+Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
 
 ## Source
 

@@ -1,29 +1,28 @@
-# Yahoʾel
+# Yahōʾél
 
 ## Prononciation
 
-*Ya-ho-ʾEL* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*ya-ho-ʾÉL* — on appuie sur *ʾÉL*.
 
-Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syllabe==, comme dans « ah ! ah ! » prononcé nettement.
+- *h* : un vrai souffle, comme dans l'anglais *house*.
+- *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==.
+## Le shém
 
-## Le shem
-
-(*Yahoʾel* / יַהוֹאֵל). Un nom composé de deux noms divins : ==Yaho==, forme brève de **YHWH**, et ==**ʾEl**==. C'est ce qui le distingue de tous les autres envoyés nommés : ==il porte le Nom lui-même==.
+(*Yahōʾél* / יַהוֹאֵל). Un nom composé de deux noms divins : ==Yaho==, forme brève de **YHWH**, et ==**ʾÉl**==. C'est ce qui le distingue de tous les autres envoyés nommés : ==il porte le Nom lui-même==.
 
 ## Ce que le corpus en fait
 
-Il paraît dans le *Ḥazon Avraham*, où il est ==le médiateur angélique== qui accompagne [[ʾAvraham]] dans la traversée. Et le corpus place là ==une difficulté qu'il ne résout pas==. Un envoyé qui porte le Nom dans son **shem** se tient à la limite exacte de ce que le §3 dit du **malʾakh** : « *l'ambiguïté délibérée du texte — le **malʾakh** parle parfois en son propre nom, parfois comme **YHWH** lui-même* ».
+Il paraît dans le *Ḥăzōn ʾAvřāhām*, où il est ==le médiateur angélique== qui accompagne [[ʾAvřāhām]] dans la traversée. Et le corpus place là ==une difficulté qu'il ne résout pas==. Un envoyé qui porte le Nom dans son **shém** se tient à la limite exacte de ce que l'ONT dit du **malʾākh** : « *l'ambiguïté délibérée du texte — le **malʾākh** parle parfois en son propre nom, parfois comme **YHWH** lui-même* ».
 
 Ici l'ambiguïté est ==dans le nom==, avant même la parole.
 
-L'ONT ne tranche pas. Et le §3 pose la règle pour tout nouvel être céleste nommé : ==il se décide avec l'auteur==, parce que ces noms sont chargés.
+L'ONT ne tranche pas. Ces noms sont chargés, et chacun se décide à part.
 
 ## Voir aussi
 
-Les autres envoyés nommés : [[Mikhaʾel]], [[Rafaʾel]].
+Les autres envoyés nommés : [[Mīkhāʾél]], [[Řāfāʾél]].
 
-Où il paraît : le *Ḥazon Avraham*.
+Où il paraît : le *Ḥăzōn ʾAvřāhām*.
 
-Ce qu'il exerce : la fonction de **malʾakh**.
+Ce qu'il exerce : la fonction de **malʾākh**.

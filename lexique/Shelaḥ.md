@@ -1,28 +1,27 @@
-# Shelaḥ
+# Shèlaḥ
 
 ## Prononciation
 
-*She-LAḤ* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*SHÈ-laḥ* — on appuie sur *SHÈ*.
 
-Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
+- *sh* : le « ch » de « chat ».
+- *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
+## Le shém
 
-## Le shem
-
-De *shalaḥ* (*shalaḥ* / שָׁלַח) — ==envoyer, lancer==. C'est le même *shalaḥ* qui donne **shaliaḥ**, l'envoyé-mandaté.
+De *shālaḥ* (*shālaḥ* / שָׁלַח) — ==envoyer, lancer==. C'est le même *shālaḥ* qui donne **shālīaḥ**, l'envoyé-mandaté.
 
 ## Ce que le corpus en fait
 
-Son **shem** est donc ==un mouvement orienté vers==, et sa place dans la lignée le confirme. Il est ==le maillon entre [[ʾArpakhshad]] et [[ʿEver]]== — le chaînon par lequel la ligne centrale du corpus passe pour arriver à la désignation *ʿivri*. Le texte ne dit rien de lui : ni acte, ni parole, ni durée qui frappe. Il ==transmet==, et son nom dit exactement cela.
+Son **shém** est donc ==un mouvement orienté vers==, et sa place dans la lignée le confirme. Il est ==le maillon entre [[ʾAřpakhshad]] et [[ʿÉvèř]]== — le chaînon par lequel la ligne centrale du corpus passe pour arriver à la désignation *ʿivřī*. Le texte ne dit rien de lui : ni acte, ni parole, ni durée qui frappe. Il ==transmet==, et son nom dit exactement cela.
 
-Et ce nom porte une logique qui traversera tout le corpus. De **YHWH** qui envoie ses *neviʾim*, jusqu'aux **shliḥim** de la *Berit Hadashah* : ==l'envoi est une structure==, et elle est déjà nommée ici, dans une généalogie où personne ne parle.
+Et ce nom porte une logique qui traversera tout le corpus. De **YHWH** qui envoie ses *nəvīʾīm*, jusqu'aux **shəlīḥīm** de la *Bəřīth Ḥădāshāh* : ==l'envoi est une structure==, et elle est déjà nommée ici, dans une généalogie où personne ne parle.
 
 ## Voir aussi
 
-Sa maison : [[ʾArpakhshad]] son père, [[ʿEver]] son fils ; plus haut [[Shem-fils-de-Noaḥ]].
+Sa maison : [[ʾAřpakhshad]] son père, [[ʿÉvèř]] son fils ; plus haut [[Shem-fils-de-Noaḥ|Shém]].
 
-Ce que son **shem** touche : **shaliaḥ**, et le **malʾakh** — tous deux définis par l'envoi, non par la nature.
+Ce que son **shém** touche : **shālīaḥ**, et le **malʾākh** — tous deux définis par l'envoi, non par la nature.
 
 ## Source
 

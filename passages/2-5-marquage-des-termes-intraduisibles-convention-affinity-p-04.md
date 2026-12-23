@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 4. Empreinte de la section : `14c4bd8b05269bec`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 4. Empreinte de la section : `a23db1d3e59e91c1`. Régénérer : `python3 knowledge/decouper.py`.*
 
 ==Passe du 12 septembre 2026== : 45 en forme nue, 29 avec l'article français,
   15 avec le `ha-`. Le personnage de *Toledot Adam ve-Ḥawwah* s'écrivait jusque-là
@@ -69,7 +69,7 @@
   ==Une seule occurrence== était concernée dans tout le corpus, en fichier
   verrouillé, et elle est reprise.
 - `**tov**` — intraduisible : ce qui est ==pleinement ajusté à sa destination== dans l'ordre cosmique. Non « beau » ni « moralement bien ». Opposé fonctionnel : **raʿ**. Premier emploi *Genèse* 1:4.
-- `**tov meʾod**` — le construit de *Genèse* 1:31, employé ==une seule fois== dans *Bereshit* 1 : non sur une œuvre, mais sur ==le cosmos entier dans sa totalité intégrée==. *Meʾod* n'y est pas un adverbe d'intensité mais la marque de la plénitude atteinte.
+- `**tov meʾod**` / `**tōv məʾod**` — le construit de *Genèse* 1:31, employé ==une seule fois== dans *Bereshit* 1 : non sur une œuvre, mais sur ==le cosmos entier dans sa totalité intégrée==. *Meʾod* n'y est pas un adverbe d'intensité mais la marque de la plénitude atteinte.
 - `**tov wa-raʿ**` / `**Tov wa-raʿ**` — le construit de l'arbre (*etz hadaʿat tov waraʿ*, *Genèse* 2:9) : les deux graphies, car il ouvre parfois la phrase. Ce que l'arbre propose n'est pas un contenu de plus mais ==une modalité== — juger l'ordre depuis le dehors au lieu d'y participer. Et le couple est un ==mérisme== (§4.5) : nommer les deux bouts pour dire tout ce sur quoi un verdict peut se prononcer.
   ==Ces deux construits ont leur puce, et il a fallu la leur donner.== Ils vivaient dans celle de **tov**, donc le pipeline les tenait pour des ==formes== de ce lemme — *la première citée est le lemme, les suivantes y retombent*. Leurs fiches, `lexique/tov-meʾod.md` et `lexique/tov-varaʿ.md`, ==n'atteignaient donc aucun lecteur== : toucher le mot ouvrait la fiche de **tov**. Relevé le 12 septembre 2026 par le contrôle « Fiches sans entrée de glossaire », qui les signalait sans que personne n'aille voir pourquoi. Même raison pour `**basar ʾeḥad**`, à qui sa puce a été donnée le même jour.
 - `**raʿ**` / `**raʿat**` / `**raʿim**`. Première apparition de ce lemme (7451 a) *Genèse* 6:5. ==Locus== *Genèse* 2:9 — où le mot paraît sous 7451 b, ==celui du construit== **tov wa-raʿ**, qui a sa propre fiche.
@@ -82,7 +82,7 @@
 - `**parashah**` / `**parashiyyot**` — intraduisible : la division native du texte hébreu (פָּרָשָׁה), faite d'un ==blanc== laissé par le scribe et non d'un numéro. De *parash* (פרש) — rendre distinct. La *petuhah* ouvre sur une ligne neuve, la *setumah* laisse neuf espaces au milieu de la ligne. Attestée dans les rouleaux de la mer Morte, donc ==mille ans avant== les chapitres de Stephen Langton (XIIIᵉ s.), qui sont posés *sur* le texte quand la **parashah** est *dans* le texte. C'est le nom ONT d'une unité — elle se ferme quand une fonction s'accomplit, comme un blanc de scribe. Jamais « chapitre » : voir §2.3. Pluriel `**parashiyyot**` (פָּרָשִׁיּוֹת) — décision de l'auteur du 16 décembre 2026 : le yod porte un dagesh fort, et la réforme écrit le redoublement propre au mot. Le corpus écrivait *parashiot*.
 - `**basar**` — intraduisible : la chair en tant qu'==existence incarnée, fragile et partagée== (בָּשָׂר). Non « chair » au sens moral que le français a pris — ce n'est ni le contraire de l'esprit ni le siège du désir : c'est ==ce par quoi on est un vivant parmi les vivants==, ce qui meurt et ce qui peut ressusciter. C'est ce qu'un **malʾakh** n'a pas, et c'est pourquoi il ne peut ni mourir ni transformer ce qui meurt. Première apparition *Genèse* 2:21 — *wayisgor basar tachtenah*, où le mot ne dit encore que la chair du corps. ==Locus== *Genèse* 2:23 (*basar mibesari*) : c'est là qu'il porte, et c'est là que la traduction se décide.
 - `**basar ʾeḥad**` — intraduisible depuis le 12 septembre 2026 : le construit
-  de *Genèse* 2:24 (בָּשָׂר אֶחָד), déclaré à part comme **tov wa-raʿ** et
+  de *Genèse* 2:24 (בָּשָׂר אֶחָד), déclaré à part comme **tov wa-raʿ** et
   **tsedaqah u-mishpat** le sont, et pour la même raison — ==le couple dit ce
   qu'aucun des deux mots ne dit seul==. Non « une seule chair », qui fait du
   couple ==un objet== là où l'hébreu déclare ==une parenté== : « os de mes os et
@@ -113,7 +113,7 @@
   conjugal et le religieux, ce que l'hébreu tient d'un seul mot. *Josué* 23
   oppose les deux emplois à quatre versets d'écart. Premier emploi *Genèse* 2:24.
 - `**deveq**` / `**devaqim**` — intraduisible depuis le 12 septembre 2026 :
-  ==l'endroit où deux choses sont tenues ensemble== (דֶּבֶק). Le nom sort de
+  ==l'endroit où deux choses sont tenues ensemble== (דֶּבֶק). Le nom sort de
   **davaq**, mais ==le témoin le compte à part du verbe==, et l'ONT sépare
   partout où le témoin sépare. Non « la colle », qui est un produit qu'on
   achète au pot : un **deveq** n'existe que ==là où deux choses sont déjà l'une
@@ -156,7 +156,7 @@
   levant les yeux==, et c'est là que le *raqiaʿ* est tendu. Le §6.3 en tire une
   conséquence de traduction : ==on ne compte pas les Cieux== — le chiffre est une
   spatialisation, et l'ONT rend ce que la zone fait, non le rang qu'elle occupe.
-- `**ʾeretz**` — intraduisible depuis le 12 septembre 2026 : ==le domaine où
+- `**ʾeretz**` / `**ʾèřèts**` — intraduisible depuis le 12 septembre 2026 : ==le domaine où
   l'on tient== (אֶרֶץ). Non « la Terre » au sens de la planète, qui est moderne
   et qu'aucun hébreu ancien n'a pensée. ==Le même mot dit le pays d'un peuple et
   l'étendue sous les Cieux==, et le français doit choisir à chaque verset :

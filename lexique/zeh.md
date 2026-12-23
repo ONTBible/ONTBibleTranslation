@@ -1,30 +1,26 @@
-# zeh
+# zèh
 
 ## Prononciation
 
-*ZEH* — une seule syllabe.
+*ZÈ* — une seule syllabe.
 
-Le *z* est un ==zayin==, le *z* français de « zone » — jamais le *s* de « rose », qui est une autre lettre.
-
-Le *h* final est un ==he== qui ==ne se prononce pas== : une lettre-support, qui porte la voyelle sans ajouter de son (§2.9). On dit *zè*.
-
-La faute probable est de souffler le *h*. Il ne se souffle pas : il s'écrit.
+- *h* : à la fin du mot, il ne s'entend pas.
 
 ## Celui-ci, au masculin
 
-C'est le démonstratif du singulier masculin. Son pendant féminin est *zoʾt*, un autre mot ; au pluriel, les deux se rejoignent dans *ʾelleh*, qui n'a plus de genre.
+C'est le démonstratif du singulier masculin. Son pendant féminin est *zoʾth*, un autre mot ; au pluriel, les deux se rejoignent dans *ʾéllèh*, qui n'a plus de genre.
 
-On le rencontre surtout accroché à l'article, ==derrière== le nom qu'il désigne : *ha-davar ha-zeh*, « ce **davar**-ci ». L'hébreu ne place pas le démonstratif devant, comme le français, mais après — et l'article se répète sur les deux mots.
+On le rencontre surtout accroché à l'article, ==derrière== le nom qu'il désigne : *ha-dāvāř ha-zèh*, « ce **dāvāř**-ci ». L'hébreu ne place pas le démonstratif devant, comme le français, mais après — et l'article se répète sur les deux mots.
 
-## Le verset où il remplace ʾelleh
+## Le verset où il remplace ʾéllèh
 
-*Bereshit* porte onze en-têtes en *toledot*, les engendrements, et ==dix ouvrent par *ʾelleh*==. Un seul ouvre autrement, et c'est celui-ci :
+*Bə-řéʾshīth* porte onze en-têtes en *tōlədoth*, les engendrements, et ==dix ouvrent par *ʾéllèh*==. Un seul ouvre autrement, et c'est celui-ci :
 
-> « *==zeh== sefer toledot ʾadam* »
+> « *==zèh== séfèř tōlədoth ʾādām* »
 
-Ce n'est ni une variante de style ni une inadvertance. Regarde ce qui suit le mot : ==*sefer*==. Ailleurs, la formule annonce ==des engendrements== ; ici, elle annonce ==un écrit qui les contient==. Le démonstratif change parce que ce qu'il désigne a changé de nature. *ʾelleh toledot* dit *voici ceux qui sont sortis de*. *Zeh sefer* dit ==*voici l'objet que tu as sous les yeux*== — une chose au singulier, qu'on peut tenir.
+Ce n'est ni une variante de style ni une inadvertance. Regarde ce qui suit le mot : ==*séfèř*==. Ailleurs, la formule annonce ==des engendrements== ; ici, elle annonce ==un écrit qui les contient==. Le démonstratif change parce que ce qu'il désigne a changé de nature. *ʾéllèh tōlədoth* dit *voici ceux qui sont sortis de*. *Zèh séfèř* dit ==*voici l'objet que tu as sous les yeux*== — une chose au singulier, qu'on peut tenir.
 
-C'est le seul endroit de *Bereshit* où le corpus ==nomme un livre à l'intérieur du livre==, et c'est un démonstratif qui le signale.
+C'est le seul endroit de *Bə-řéʾshīth* où le corpus ==nomme un livre à l'intérieur du livre==, et c'est un démonstratif qui le signale.
 
 ## Formes
 

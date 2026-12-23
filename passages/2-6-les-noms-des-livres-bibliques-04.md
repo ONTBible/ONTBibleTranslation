@@ -1,31 +1,31 @@
 # 2.6 Les noms des livres bibliques
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 4. Empreinte de la section : `c6ecf83d849d125b`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 4. Empreinte de la section : `59b82d49be42e901`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Répertoire des noms — Igerot (Lettres) :**
 | Nom français | Translittération ONT | Hébreu | Notes |
 |---|---|---|---|
-| Romains | *El ha-Romiyim* | אֶל הָרוֹמִיִּים | Igerot de Shaul |
-| 1 Corinthiens | *ʾEl ha-Qorintiyyim Alef* | אֶל הַקּוֹרִינְתִּיִּים א׳ | Igerot de Shaul |
-| 2 Corinthiens | *ʾEl ha-Qorintiyyim Bet* | אֶל הַקּוֹרִינְתִּיִּים ב׳ | Igerot de Shaul |
-| Galates | *El ha-Galatiyim* | אֶל הַגָּלָטִיִּים | Igerot de Shaul |
-| Éphésiens | *El ha-Efesiyim* | אֶל הָאֶפֶסִיִּים | Igerot de Shaul |
-| Philippiens | *El ha-Filipiyim* | אֶל הַפִּילִיפִּיִּים | Igerot de Shaul |
-| Colossiens | *El ha-Qolossiyim* | אֶל הַקּוֹלוֹסִּיִּים | Igerot de Shaul |
-| 1 Thessaloniciens | *ʾEl ha-Tessaloniqiyyim Alef* | אֶל הַתֶּסָּלוֹנִיקִיִּים א׳ | Igerot de Shaul |
-| 2 Thessaloniciens | *ʾEl ha-Tessaloniqiyyim Bet* | אֶל הַתֶּסָּלוֹנִיקִיִּים ב׳ | Igerot de Shaul |
-| 1 Timothée | *ʾEl Timotiyyos Alef* | אֶל טִימוֹתִיּוֹס א׳ | Igerot de Shaul |
-| 2 Timothée | *ʾEl Timotiyyos Bet* | אֶל טִימוֹתִיּוֹס ב׳ | Igerot de Shaul |
-| Tite | *El Titos* | אֶל טִיטוֹס | Igerot de Shaul |
-| Philémon | *El Filemon* | אֶל פִּילֵמוֹן | Igerot de Shaul |
-| Hébreux | *Igeret ha-Ivrim* | אִגֶּרֶת הָעִבְרִים | Anonyme — ancrée dans *Vayiqra* |
-| Jacques | *Igeret Yaʿaqov* | אִגֶּרֶת יַעֲקֹב | *Yaʿaqov* (יַעֲקֹב) — "talon / il supplante" |
-| 1 Pierre | *ʾIggeret Kefaʾ Alef* | אִגֶּרֶת כֵּיפָא א׳ | *Kefaʾ* (כֵּיפָא) — araméen : "roc" |
-| 2 Pierre | *ʾIggeret Kefaʾ Bet* | אִגֶּרֶת כֵּיפָא ב׳ | |
-| 1 Jean | *ʾIggeret Yoḥanan Alef* | אִגֶּרֶת יוֹחָנָן א׳ | *Yoḥanan* (יוֹחָנָן) |
-| 2 Jean | *ʾIggeret Yoḥanan Bet* | אִגֶּרֶת יוֹחָנָן ב׳ | |
-| 3 Jean | *ʾIggeret Yoḥanan Gimel* | אִגֶּרֶת יוֹחָנָן ג׳ | |
-| Jude | *Igeret Yehudah* | אִגֶּרֶת יְהוּדָה | *Yehudah* (יְהוּדָה) — "celui qui est loué" |
+| Romains | *ʾÈl hā-Řōmiyyīm* | אֶל הָרוֹמִיִּים | Igerot de Shaul |
+| 1 Corinthiens | *ʾÈl ha-Qōřīntiyyīm ʾĀlèf* | אֶל הַקּוֹרִינְתִּיִּים א׳ | Igerot de Shaul |
+| 2 Corinthiens | *ʾÈl ha-Qōřīntiyyīm Béth* | אֶל הַקּוֹרִינְתִּיִּים ב׳ | Igerot de Shaul |
+| Galates | *ʾÈl ha-Gālātiyyīm* | אֶל הַגָּלָטִיִּים | Igerot de Shaul |
+| Éphésiens | *ʾÈl hā-ʾÈfèsiyyīm* | אֶל הָאֶפֶסִיִּים | Igerot de Shaul |
+| Philippiens | *ʾÈl ha-Fīlīppiyyīm* | אֶל הַפִּילִיפִּיִּים | Igerot de Shaul |
+| Colossiens | *ʾÈl ha-Qōlōssiyyīm* | אֶל הַקּוֹלוֹסִּיִּים | Igerot de Shaul |
+| 1 Thessaloniciens | *ʾÈl ha-Tèssālōnīqiyyīm ʾĀlèf* | אֶל הַתֶּסָּלוֹנִיקִיִּים א׳ | Igerot de Shaul |
+| 2 Thessaloniciens | *ʾÈl ha-Tèssālōnīqiyyīm Béth* | אֶל הַתֶּסָּלוֹנִיקִיִּים ב׳ | Igerot de Shaul |
+| 1 Timothée | *ʾÈl Tīmōthiyyōs ʾĀlèf* | אֶל טִימוֹתִיּוֹס א׳ | Igerot de Shaul |
+| 2 Timothée | *ʾÈl Tīmōthiyyōs Béth* | אֶל טִימוֹתִיּוֹס ב׳ | Igerot de Shaul |
+| Tite | *ʾÈl Tītōs* | אֶל טִיטוֹס | Igerot de Shaul |
+| Philémon | *ʾÈl Fīlémōn* | אֶל פִּילֵמוֹן | Igerot de Shaul |
+| Hébreux | *ʾIggèřèth hā-ʿIvřīm* | אִגֶּרֶת הָעִבְרִים | Anonyme — ancrée dans *Vayiqra* |
+| Jacques | *ʾIggèřèth Yaʿăqov* | אִגֶּרֶת יַעֲקֹב | *Yaʿaqov* (יַעֲקֹב) — "talon / il supplante" |
+| 1 Pierre | *ʾIggèřèth Kéfāʾ ʾĀlèf* | אִגֶּרֶת כֵּיפָא א׳ | *Kefaʾ* (כֵּיפָא) — araméen : "roc" |
+| 2 Pierre | *ʾIggèřèth Kéfāʾ Béth* | אִגֶּרֶת כֵּיפָא ב׳ | |
+| 1 Jean | *ʾIggèřèth Yōḥānān ʾĀlèf* | אִגֶּרֶת יוֹחָנָן א׳ | *Yoḥanan* (יוֹחָנָן) |
+| 2 Jean | *ʾIggèřèth Yōḥānān Béth* | אִגֶּרֶת יוֹחָנָן ב׳ | |
+| 3 Jean | *ʾIggèřèth Yōḥānān Gīmèl* | אִגֶּרֶת יוֹחָנָן ג׳ | |
+| Jude | *ʾIggèřèth Yəhūdāh* | אִגֶּרֶת יְהוּדָה | *Yehudah* (יְהוּדָה) — "celui qui est loué" |
 
 **Une ligne par livre, même quand ils portent le même nom — 17 décembre 2026.**
 Les cinq livres doubles ou triples (*Corinthiens*, *Thessaloniciens*, *Timothée*,

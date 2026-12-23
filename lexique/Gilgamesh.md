@@ -2,11 +2,12 @@
 
 ## Prononciation
 
-*Gil-ga-MESH* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*gil-ga-mesh* — le texte ne dit pas sur quelle syllabe on appuie.
 
-Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
+- *g* : toujours dur, comme dans « gare ».
+- *sh* : le « ch » de « chat ».
 
-## Le shem
+## Le shém
 
 (*Gilgamesh* / גלגמיש) — le nom du héros de l'épopée mésopotamienne, ==celui qui cherche la vie sans fin et ne la trouve pas==.
 
@@ -16,7 +17,7 @@ Le corpus le place ici ==sous décret==, et c'est un geste considérable.
 
 Ce nom appartient à la mémoire de Sumer et d'ʾAkkad. Le mettre parmi les **gibbarayaʾ** revient à dire : ==celui que les nations chantent comme un héros est de ceux-là==.
 
-Et c'est exactement ce que le §3.3 fait du mot **gibbor**. Ce n'est pas ==le héros== au sens grec — l'excellence — ni le vaillant au sens de la vertu : ==le **gibbor** pèse par sa capacité de contrainte==, et rien d'autre. *Genèse* 6:4 appelle ces êtres ==*anshei ha-shem*==, les hommes du **shem** : leur renom est un **shem** de démesure, non d'ordre.
+Et c'est exactement ce que l'ONT fait du mot **gibbōř**. Ce n'est pas ==le héros== au sens grec — l'excellence — ni le vaillant au sens de la vertu : ==le **gibbōř** pèse par sa capacité de contrainte==, et rien d'autre. *Genèse* 6:4 appelle ces êtres ==*anshei ha-shem*==, les hommes du **shém** : leur renom est un **shém** de démesure, non d'ordre.
 
 En plaçant ==Gilgamesh== parmi eux, ==le corpus retourne une gloire==. Il ne nie pas que ces hommes aient existé ni qu'on les ait chantés ; il dit ==ce qu'ils pesaient==.
 
@@ -24,4 +25,4 @@ En plaçant ==Gilgamesh== parmi eux, ==le corpus retourne une gloire==. Il ne ni
 
 Ceux avec qui il est rangé : [[ʾOhyah]], [[Hahyah]], [[Ḥobabish]], les **gibbarayaʾ**.
 
-Ce que son **shem** touche : les **gibborim** et les **nefilim** de *Bereshit* 6, et les *anshei ha-shem*.
+Ce que son **shém** touche : les **gibbořīm** et les **nəfīlīm** de *Bə-řéʾshīth* 6, et les *anshei ha-shem*.

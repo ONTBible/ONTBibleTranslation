@@ -1,26 +1,29 @@
-# Bet-ʾEl
+# Béth-ʾÉl
 
 ## Prononciation
 
-*Bet El* — 2 mots, chacun accentué sur sa dernière syllabe, ==qui est la règle générale== (§2.12).
+*BÉTH ʾÉL* — on appuie sur les syllabes en majuscules.
 
-## Le shem
+- *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
+- *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 
-(*Bet-ʾEl* / בֵּית-אֵל) — littéralement ==la maison d'**ʾElohim**==.
+## Le shém
+
+(*Béth-ʾÉl* / בֵּית-אֵל) — littéralement ==la maison d'**ʾĔlohīm**==.
 
 ## Ce que le corpus en fait
 
-[[ʾAvraham]] y dresse un **mizbeaḥ** et y ==invoque le **Shem** de **YHWH**==, entre Bet-ʾEl et [[ʿAi]]. Il y reviendra au retour de [[Mitsrayim]], ==au lieu où sa tente était au commencement==, et il y invoquera de nouveau.
+[[ʾAvřāhām]] y dresse un **mizbéaḥ** et y ==invoque le **Shém** de **YHWH**==, entre Béth-ʾÉl et [[ʿAi|ʿAy]]. Il y reviendra au retour de [[Mitsřayim]], ==au lieu où sa tente était au commencement==, et il y invoquera de nouveau.
 
-Mais le lieu prendra tout son poids une génération plus loin. C'est là que Yaʿaqov, fuyant, dormira la tête sur une pierre et verra ==l'échelle dressée avec les **malʾakhim** qui montent et descendent==. À son réveil il dira : « *combien ce lieu est redoutable — ce n'est autre que la maison d'**ʾElohim**, et c'est la porte des Cieux* ».
+Mais le lieu prendra tout son poids une génération plus loin. C'est là que Yaʿăqov, fuyant, dormira la tête sur une pierre et verra ==l'échelle dressée avec les **malʾākhīm** qui montent et descendent==. À son réveil il dira : « *combien ce lieu est redoutable — ce n'est autre que la maison d'**ʾĔlohīm**, et c'est la porte des Cieux* ».
 
-Le **shem** est donc ==donné avant d'être mérité==. [[ʾAvraham]] passe dans un lieu qui s'appelle déjà la maison d'**ʾElohim** ; son petit-fils découvrira pourquoi.
+Le **shém** est donc ==donné avant d'être mérité==. [[ʾAvřāhām]] passe dans un lieu qui s'appelle déjà la maison d'**ʾĔlohīm** ; son petit-fils découvrira pourquoi.
 
 ## Voir aussi
 
-Qui y campe : [[ʾAvraham]], entre Bet-ʾEl et [[ʿAi]] ; puis Yaʿaqov.
+Qui y campe : [[ʾAvřāhām]], entre Béth-ʾÉl et [[ʿAi|ʿAy]] ; puis Yaʿăqov.
 
-Ce que son **shem** touche : la porte des Cieux, et les **malʾakhim** de l'échelle.
+Ce que son **shém** touche : la porte des Cieux, et les **malʾākhīm** de l'échelle.
 
 ## Source
 
@@ -28,7 +31,7 @@ Ce que son **shem** touche : la porte des Cieux, et les **malʾakhim** de l'éch
 
 ==Un seul numéro, pour un nom que le témoin écrit en plusieurs mots.== Il
 marque le premier segment d'un `+` et donne le numéro au dernier —
-*Bereshit 12:8* :
+*Bə-řéʾshīth 12:8* :
 
     לְבֵית[1008+] אֵל[1008]
 

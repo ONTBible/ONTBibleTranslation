@@ -1,23 +1,31 @@
-# Prat
+# Pəřāth
 
 ## Prononciation
 
-*PRAT* — une syllabe.
+*pe-ŘATH* — on appuie sur *ŘATH*.
 
-## Le shem
+- *pe* : un *e* très bref, presque avalé.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-(*Prat* / פְּרָת) — ==l'Euphrate==, le grand fleuve occidental de Mésopotamie.
+## Le shém
+
+(*Pəřāth* / פְּרָת) — ==l'Euphrate==, le grand fleuve occidental de Mésopotamie.
 
 ## Ce que le corpus en fait
 
 Il sert ici de ==borne==, et c'est la plus vaste que le corpus donne.
 
-Dans la **Berit** entre les morceaux, **YHWH** dit : « *à ta semence j'ai donné cette terre, ==depuis le fleuve de [[Mitsrayim]] jusqu'au grand fleuve, le fleuve Prat==* ». Deux fleuves, et entre eux tout le Croissant. C'est ==l'étendue maximale== jamais nommée pour la promesse, et elle est prononcée à un homme qui ne possède rien et n'a pas d'enfant.
+Dans la **Bəřīth** entre les morceaux, **YHWH** dit : « *à ta semence j'ai donné cette terre, ==depuis le fleuve de [[Mitsřayim]] jusqu'au grand fleuve, le fleuve Pəřāth==* ». Deux fleuves, et entre eux tout le Croissant. C'est ==l'étendue maximale== jamais nommée pour la promesse, et elle est prononcée à un homme qui ne possède rien et n'a pas d'enfant.
 
-Le ==Prat== paraît aussi en *Bereshit* 2, parmi ==les quatre fleuves qui sortent d'ʿEden==. Le corpus emploie donc le même nom pour ==la limite du Jardin et la limite de la promesse==, sans jamais le souligner.
+Le ==Pəřāth== paraît aussi en *Bə-řéʾshīth* 2, parmi ==les quatre fleuves qui sortent d'ʿÉdèn==. Le corpus emploie donc le même nom pour ==la limite du Jardin et la limite de la promesse==, sans jamais le souligner.
 
 ## Voir aussi
 
-Où il paraît : *Bereshit* 2 avec le [[Ḥiddeqel]], et la **Berit** de *Bereshit* 15.
+Où il paraît : *Bə-řéʾshīth* 2 avec le [[Ḥiddèqèl]], et la **Bəřīth** de *Bə-řéʾshīth* 15.
 
-L'autre borne : le fleuve de [[Mitsrayim]].
+L'autre borne : le fleuve de [[Mitsřayim]].
+
+## Formes
+
+Pəřāth
