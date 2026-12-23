@@ -63,7 +63,7 @@ Quelques chapitres plus loin, le même couple parle de [[Sedom|Sədom]] : leur *
 
 ## Formes
 
-meʾod · meʾod · meʾod meʾod · meʾod meʾod
+meʾod · meʾod meʾod
 
 ## Source
 

@@ -55,7 +55,7 @@ Yəḥèzqéʾl a vu un *řāqīaʿ* de près. Il était tendu au-dessus de quat
 
 ## Formes
 
-raqiaʿ · raqiaʿ · raqiaʿ ha-shamayim · řəqīaʿ ha-shāmayim · řəqīaʿ ha-shāmāyim
+raqiaʿ · raqiaʿ ha-shamayim · řəqīaʿ ha-shāmayim · řəqīaʿ ha-shāmāyim
 
 ## Source
 

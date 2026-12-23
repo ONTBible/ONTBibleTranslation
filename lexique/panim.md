@@ -49,7 +49,7 @@ Le même chapitre dit donc les deux choses. ==Le texte ne les accorde pas.== Peu
 
 ## Formes
 
-panim · panaw · pnei · penei · ʿal-pnei · mippnei · mippnei · lifnei · pəné · ʿal-pəné · lifné · mippəné
+panim · panaw · pnei · penei · ʿal-pnei · mippnei · lifnei · pəné · ʿal-pəné · lifné · mippəné
 
 ## Source
 

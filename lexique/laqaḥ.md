@@ -37,7 +37,7 @@ Les trois ne disent pas la même chose. On répond à un appel. On choisit entre
 
 Être pris n'empêche pas de parler. [[Mosheh|Moshèh]] discute longtemps, jusqu'à dire : « *envoie donc qui tu voudras* » (Exode 4:13). Yiřməyāhū proteste qu'il est trop jeune (Jérémie 1:6). Yəshaʿyāhū, au contraire, lève la main : « *me voici, envoie-moi* » (Ésaïe 6:8). Yōnāh prend un bateau dans l'autre sens (Jonas 1:3).
 
-Mais aucun ne s'est nommé lui-même. L'ONT en tire une lecture : ==le **nāvīʾ** est saisi avant de faire quoi que ce soit==. Ce qu'il est ne vient ni d'une école ni d'une famille ; ʿĀmōs le dit de lui en toutes lettres.
+Mais aucun ne s'est nommé lui-même. Dans chacune de ces scènes, ==le **nāvīʾ** est saisi avant de faire quoi que ce soit==. Ce qu'il est ne vient ni d'une école ni d'une famille ; ʿĀmōs le dit de lui en toutes lettres.
 
 Sa parole, elle, peut se tromper. Un soir, Nāthān encourage Dāwid à bâtir une maison pour **YHWH** ; la nuit même, il est repris, et il doit revenir dire le contraire (2 Samuel 7:3-5). Il reste **nāvīʾ**.
 
@@ -53,7 +53,7 @@ Sa parole, elle, peut se tromper. Un soir, Nāthān encourage Dāwid à bâtir u
 
 ## Formes
 
-wa-yiqqaḥ · wa-yiqqaḥ · laqaḥ · wa-tiqqaḥ · wa-tiqqaḥ · yoqqaḥ-naʾ meʿat-mayim · yuqqaḥ-nāʾ məʿat-mayim
+wa-yiqqaḥ · laqaḥ · wa-tiqqaḥ · yoqqaḥ-naʾ meʿat-mayim · yuqqaḥ-nāʾ məʿat-mayim
 
 ## Source
 

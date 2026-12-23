@@ -62,7 +62,7 @@ L'entre-deux ne choisit pas ce qu'on y dépose.
 
 ## Formes
 
-bein · bein · beini · beinkha · u-veinekha · u-veineikhem · u-veineikha ·
+bein · beini · beinkha · u-veinekha · u-veineikhem · u-veineikha ·
 bein ha-gezarim
 
 ## Source

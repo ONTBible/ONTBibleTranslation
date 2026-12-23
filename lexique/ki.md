@@ -110,7 +110,7 @@ qu'à un nom. *loʾ*, que *kī ʾim* suit. *hinnéh*, qui ouvre une parole quand
 
 ## Formes
 
-ki · ki · ki ʾim · ki ʿal ken
+ki · ki ʾim · ki ʿal ken
 
 ## Source
 

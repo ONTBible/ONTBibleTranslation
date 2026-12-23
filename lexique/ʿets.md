@@ -51,7 +51,7 @@ Ce dernier verset ajoute une phrase curieuse, que l'on peut lire comme une quest
 
 ## Formes
 
-ʿets · ʿetz · ʿets · ʿetz · ʿetsim · ʿatsei · ʿets gofer · ʿets ha-ḥayyim ·
+ʿets · ʿetz · ʿetsim · ʿatsei · ʿets gofer · ʿets ha-ḥayyim ·
 ʿets ha-daʿat
 
 ## Source

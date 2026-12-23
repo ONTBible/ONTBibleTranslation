@@ -67,7 +67,7 @@ Regarde le verset : le verbe est au pluriel, « *ils deviennent* » (*wə-hāy
 
 ## Formes
 
-basar ʾeḥad · basar ʾeḥad · le-vasar ʾeḥad · le-vasar ʾeḥad
+basar ʾeḥad · le-vasar ʾeḥad
 
 ## Source
 

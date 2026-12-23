@@ -46,7 +46,7 @@ Les traducteurs grecs, eux, ont presque toujours écrit le même mot pour les de
 
 ## Formes
 
-ʾadamah · ha-ʾadamah · ha-ʾadamah · pnei ha-ʾadamah · ʾish ha-ʾadamah · mi-pri ha-ʾadamah · tsemaḥ ha-ʾadamah · kol mishpeḥot ha-ʾadamah · mi-pəřī hā-ʾădāmāh · pəné hā-ʾădāmāh
+ʾadamah · ha-ʾadamah · pnei ha-ʾadamah · ʾish ha-ʾadamah · mi-pri ha-ʾadamah · tsemaḥ ha-ʾadamah · kol mishpeḥot ha-ʾadamah · mi-pəřī hā-ʾădāmāh · pəné hā-ʾădāmāh
 
 ## Source
 

@@ -51,7 +51,7 @@ L'hébreu a d'autres mots qui s'écrivent ע־ד :
 
 ## Formes
 
-ʿad · ʿad · ʿadei · ʿad ha-yom · ʿad-shuvekha · mi-naʿar we-ʿad-zaqen
+ʿad · ʿadei · ʿad ha-yom · ʿad-shuvekha · mi-naʿar we-ʿad-zaqen
 
 ## Source
 
