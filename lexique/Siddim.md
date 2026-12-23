@@ -36,3 +36,7 @@ Ceux qui s'y battent : [[Kedorlaʿomer|Kədořlāʿomèř]] et ses alliés, cont
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour *Genèse* 14:3, 8 et 10. Le nom n'y paraît que ces trois fois.
 - [Flavius Josèphe, *La Guerre des Juifs*](https://www.gutenberg.org/ebooks/2850), traduction de William Whiston, livre IV, chapitre 8, paragraphe 4, pour le bitume de la mer du Sel et son usage.
 - [Flavius Josèphe, *Antiquités judaïques*](https://www.gutenberg.org/ebooks/2848), livre I, chapitre 9, pour la vallée devenue lac.
+
+## Source
+
+7708 · שִׂדִּים

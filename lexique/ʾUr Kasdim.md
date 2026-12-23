@@ -60,3 +60,7 @@ Où l'on allait : [[Kenaʿan|Kənaʿan]].
 - [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, I](https://archive.org/details/ancient-records-of-assyria-and-babylonia-volume-1), 1926, p. 161 : le roi Assurnasirpal II, au neuvième siècle, nomme le pays de *Kaldu*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אוּר : le feu, et la ville, siège du culte de la lune.
 - [*Bereshit Rabbah*, 38, 13](https://www.sefaria.org/Bereshit_Rabbah.38.13), pour l'histoire de la fournaise.
+
+## Source
+
+218 b + 3778 · אוּר כַּשְׂדִּים

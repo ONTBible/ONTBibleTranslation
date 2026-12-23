@@ -43,3 +43,11 @@ Bien plus tard, le nom retombe sur un Pařʿoh. **YHWH** lui parle : « *me voi
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée תַּנִּין : « serpent, dragon, monstre marin ».
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée תַּנִּין : le mot parent d'Ougarit, *tnn*.
 - [Leonard King, *The Seven Tablets of Creation*](https://archive.org/details/the-seven-tablets-of-creation.-vol.-1), 1902, volume I, tablette IV, ligne 137 et suivantes : Tiamat fendue en deux.
+
+## Formes
+
+tannin · tannīn · tannīnīm · tannīnim
+
+## Source
+
+8577 b · תַּנִּין

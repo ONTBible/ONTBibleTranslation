@@ -47,3 +47,7 @@ Sa maison : [[Noaḥ]] son père, [[Ḥām]] et [[Yafet|Yèfèth]] ses frères. 
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. L'homme y est nommé dix-sept fois : quatorze dans la *Genèse*, trois dans *1 Chroniques*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux deux entrées שֵׁם, le mot et l'homme.
+
+## Source
+
+8035 · שֵׁם

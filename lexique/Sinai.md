@@ -53,3 +53,7 @@ Une montagne, puis une tente. Le but, lui, avait été dit : « *je demeurerai 
 ## Formes
 
 Sīnay
+
+## Source
+
+5514 · סִינַי

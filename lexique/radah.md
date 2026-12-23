@@ -49,3 +49,7 @@ Et au chapitre suivant, la charge change de mots. Il est placé dans le Jardin p
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées רדה, « avoir autorité, régner, dominer », et כבשׁ, « soumettre, réduire en servitude ».
 - [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Ṣ, 1962, à l'entrée *ṣalmu*, p. 78-81 : les statues de rois, dont celle de Salmanasar III dans la capitale d'un vaincu.
 - [Rashi sur *Genèse* 1:26](https://www.sefaria.org/Rashi_on_Genesis.1.26), et avant lui [*Bereshit Rabbah* 8:12](https://www.sefaria.org/Bereishit_Rabbah.8.12), un commentaire juif ancien : dominer, ou descendre.
+
+## Source
+
+7287 a · רָדָה

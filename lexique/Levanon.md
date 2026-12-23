@@ -54,3 +54,7 @@ Au *Sefar Gibbaraya*, un des **gibbarayaʾ** rêve d'arbres qui montent, et se r
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לְבָנוֹן : le nom vient « probablement » de la blancheur des falaises.
 - [« Lebanon cedar », *Livius*](https://www.livius.org/articles/misc/cedar/), sur l'arbre, sa taille, son parfum, et les temples et palais couverts de son bois ; et [« Cedrus libani », *Trees of Stanford*](https://trees.stanford.edu/ENCYC/CEDli.htm), sur les cargaisons parties de Byblos vers l'Égypte.
 - [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, I](https://archive.org/details/ancient-records-of-assyria-and-babylonia-volume-1), 1926, paragraphes 302 et 538 : Téglath-Phalasar I et Assurnasirpal II coupent des cèdres au Liban pour leurs temples.
+
+## Source
+
+3844 · לְבָנוֹן

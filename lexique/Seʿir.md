@@ -39,3 +39,7 @@ Ceux qui l'habitaient : les [[Ḥořīm]]. Celui dont le frère y habite : [[Ya�
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le nom y paraît trente-six fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שֵׂעִיר. Ils proposent « bouc » ou « velu, boisé », avec un point d'interrogation.
+
+## Source
+
+8165 a · שֵׂעִיר

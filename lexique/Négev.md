@@ -36,3 +36,7 @@ Qui y campe : [[ʾAvřāhām]], [[Lōt]], [[Yitsḥāq]].
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît cent onze fois, pour le pays ou pour la direction.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נֶגֶב, pour les limites du pays et le passage du pays à la direction.
 - ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, aux entrées נגב et נֶגֶב, « *la terre sèche* ».
+
+## Source
+
+5045 · נֶגֶב

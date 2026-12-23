@@ -46,3 +46,7 @@ Ce qui se tranche ce jour-là : la **Bəřīth**.
 ## Formes
 
 Pəřāth
+
+## Source
+
+6578 · פְּרָת
