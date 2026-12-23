@@ -195,7 +195,8 @@ une forme attestée ou majoritaire ne prouve pas sa qualité de forme de citatio
 Les notices KB-0074 et KB-0075 portent la prononciation du bet sans dagesh
 et du vav consonne selon Khan (2020), avec GKC §6 pour le bet. Elles séparent
 la tradition tibérienne, dont viennent les points du témoin, des couches plus
-anciennes et de la tradition babylonienne.
+anciennes et de la tradition babylonienne. KB-0076 fait de même pour le resh,
+d’après Meloni (2021) et Khan (2020).
 
 Ajouter une notice au domaine concerné, avec un nouvel identifiant. Quand le
 fait existe déjà, déclarer son ancre. Pour un apport extérieur, rédiger une

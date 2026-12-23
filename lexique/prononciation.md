@@ -25,8 +25,13 @@ Le *r* roulé, « rrr », comme en espagnol, en italien ou en arabe. Le bout de 
 langue bat derrière les dents. ==Ce n'est jamais le *r* français==, qui se fait
 dans la gorge.
 
-Les Juifs du Yémen l'ont gardé ainsi. La tradition de Tibériade, celle des points du texte, en
-connaissait deux : roulé près de certaines lettres, plus en arrière ailleurs.
+==C'est le *r* des anciens Hébreux.== L'arabe, l'éthiopien et l'araméen ancien le
+disent aussi du bout de la langue. Les premiers traducteurs grecs, trois siècles
+avant notre ère, le font même durer : ils écrivent *Sarra*, *Gomorra*.
+
+Le *r* du fond de la gorge est venu plus tard. À Tibériade, plus de mille ans après
+ces traducteurs, on disait les deux. Les lectures juives d'Orient, dont celle du
+Yémen, le roulent toujours.
 
 ### ḥ — ח
 

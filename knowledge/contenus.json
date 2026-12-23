@@ -232,6 +232,20 @@
       "consulte_le": "2026-12-16",
       "attribution": "Grammaire, édition anglaise de 1910 ; transcription Wikisource",
       "limite": "Description historique ; la grammaire rapporte la double prononciation à l’époque où la ponctuation actuelle est apparue et n’en donne pas de transcription phonétique."
+    },
+    "meloni2021": {
+      "titre": "Meloni, The Resh Riddle: Identifying the Biblical Hebrew Rhotic, §4.1 (p. 39–41), §6.2–6.3 (p. 61–69)",
+      "url": "https://en-humanities.tau.ac.il/sites/humanities_en.tau.ac.il/files/media_server/humanities/linguistics/Dissertations%20and%20Theses/%D7%A7%D7%A8%D7%9C%D7%95%20%D7%9E%D7%9C%D7%95%D7%A0%D7%99%20%D7%A2%D7%91%D7%95%D7%93%D7%AA%20%D7%AA%D7%96%D7%94.pdf",
+      "consulte_le": "2026-12-23",
+      "attribution": "Carlo Meloni, mémoire de master, université de Tel-Aviv, janvier 2021 (dir. E. G. Cohen et H. Mutzafi)",
+      "limite": "Mémoire de master ; les grammaires qu’il résume (Joüon-Muraoka, Blau, Bauer-Leander, Gesenius-Kautzsch) n’ont pas été relues directement pour cette notice."
+    },
+    "khan2020_resh": {
+      "titre": "Khan, Remarks on Syllable Structure and Metrical Structure in Biblical Hebrew, p. 14",
+      "url": "https://doi.org/10.1163/18776930-01201005",
+      "consulte_le": "2026-12-23",
+      "attribution": "Geoffrey Khan, Brill’s Journal of Afroasiatic Languages and Linguistics 12 (2020), p. 7–30 ; CC BY 4.0",
+      "limite": "Décrit la lecture tibérienne médiévale d’après les traités ; ne porte pas sur l’hébreu de l’époque biblique."
     }
   },
   "notices": [
@@ -2345,6 +2359,48 @@
         }
       ],
       "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0074",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0076",
+      "domaine": "grammaire",
+      "titre": "Resh : roulé du bout de la langue à l’origine, uvulaire plus tard",
+      "aliases": [
+        "resh",
+        "ř",
+        "r",
+        "roulé",
+        "uvulaire",
+        "alvéolaire",
+        "rhotique",
+        "prononciation",
+        "tibérien",
+        "tibérienne",
+        "yéménite",
+        "guttural",
+        "gorge"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "Meloni (2021) compare les langues sémitiques : presque toutes les langues ouest-sémitiques ont un r du bout de la langue, et il en conclut que le r d’origine y était une vibrante alvéolaire, c’est-à-dire roulé. Le redoublement du resh l’appuie : les lettres d’Amarna (XIVe siècle avant notre ère) et la Septante (Σαρρα, Γομορρα) le notent encore, et il en tire que le roulement dure au moins jusqu’aux IIIe-IIe siècles avant notre ère. Dans les premiers siècles de notre ère, le resh ne se redouble plus : il devient un battement unique de la langue, puis une consonne d’arrière, celle que décrivent les sources médiévales. Khan (2020) décrit la lecture tibérienne : le resh y est par défaut uvulaire avancé, et du bout de la langue au contact ou dans le pied de certaines consonnes (ד ז צ ת ט ס ל נ). Avis des grammaires selon le relevé de Meloni : Bauer-Leander, Joüon-Muraoka et Blau tiennent un r du bout de la langue ; Stade, Lambert et Edzard admettent un passage vers l’arrière ; Gumpertz soutient au contraire un uvulaire d’origine. Toutes les lectures juives orientales vivantes disent un resh du bout de la langue (Meloni, d’après Khan 2013) ; Revell y voit une influence possible de l’arabe, donc elles ne prouvent pas seules la valeur ancienne. Application ONT : le ř roulé rend la valeur ancienne ; ce n’est pas un choix de l’ONT entre deux lectures équivalentes. Meloni juge que le resh ponctué par les massorètes se comporte plutôt comme un battement unique : dans les deux cas, le geste est au bout de la langue.",
+      "sources": [
+        {
+          "source": "meloni2021"
+        },
+        {
+          "source": "khan2020_resh"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0075",
+          "statut": "parcours_editorial"
+        },
         {
           "predicat": "consulter_avec",
           "objet": "KB-0074",
