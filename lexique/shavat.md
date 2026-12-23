@@ -46,3 +46,7 @@ Le mot *shabbāth* se rattache à ce verbe. Et ce qu'on y fait le suit de près 
 ## Formes
 
 shāvath
+
+## Source
+
+7673 a · שָׁבַת

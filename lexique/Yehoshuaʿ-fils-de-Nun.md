@@ -61,3 +61,7 @@ Ceux qu'il rencontre : [[Ḥiwwī]], [[ʾĔmořī]], [[Giřgāshī]].
 - [James K. Aitken et Graham I. Davies, « ישׁע, to save, help », *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/y-sh-3/), 2016, mis à jour en 2023. Ils racontent l'histoire de l'explication par « être vaste », disent pourquoi elle est contestée, et présentent l'autre racine, celle des noms propres anciens.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, page 221. Il donne deux sens possibles, « **YHWH** est délivrance » ou « **YHWH** est richesse », et ajoute que le nom fut de toute façon entendu du verbe « délivrer ».
 - [*Bereshit Rabbah*, 47, 1](https://www.sefaria.org/Bereshit_Rabbah.47.1), le grand recueil de commentaires des anciens maîtres sur la Genèse. C'est là qu'est le récit de la lettre retirée à [[Sarai|Sāřay]].
+
+## Source
+
+3091 · יְהוֹשֻׁעַ

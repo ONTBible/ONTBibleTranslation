@@ -46,3 +46,7 @@ Où le corpus la reprend : la campagne de Yəhōshuaʿ, avec [[Yeriḥo|Yəřī�
 ## Formes
 
 ʿAy
+
+## Source
+
+5857 · עַי

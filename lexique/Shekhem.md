@@ -45,3 +45,7 @@ Qui s'y arrête : [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. La
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le nom de la ville y paraît soixante-trois fois, avec celui de quelques hommes.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux deux entrées שְׁכֶם, pour l'épaule, pour l'épaule de la montagne, et pour Naplouse.
 - [*International Standard Bible Encyclopedia*, article « Shechem »](https://www.internationalstandardbible.com/S/shechem.html), 1915, pour le passage entre les deux montagnes.
+
+## Source
+
+7927 · שְׁכֶם

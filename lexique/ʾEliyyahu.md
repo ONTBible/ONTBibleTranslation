@@ -53,3 +53,7 @@ Il n'est pas mort, on l'a vu monter. Alors on l'attend. Les derniers mots des **
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités : *1 Rois* 17 à 19, *2 Rois* 2, *Malachie* 3 et *Deutéronome* 21:17.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֵלִיָּה, pour le sens du nom.
+
+## Source
+
+452 · אֵלִיָּהוּ

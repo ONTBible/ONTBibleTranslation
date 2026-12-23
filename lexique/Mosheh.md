@@ -52,3 +52,7 @@ Il meurt au pays de [[Mōʾāv]], à cent vingt ans, l'œil encore clair. Il a v
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Son nom y paraît sept cent soixante-six fois, et le verbe *māshāh* trois fois seulement.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מֹשֶׁה, pour l'origine égyptienne, qu'ils disent probable.
 - ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, à l'entrée משׁה, pour « tirer hors de l'eau ».
+
+## Source
+
+4872 · מֹשֶׁה
