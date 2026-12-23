@@ -1,0 +1,1242 @@
+@@ 0c177dfa
+⟦1⟧, hijo de ⟦2⟧
+@@ 07f189e9
+⟦1⟧, padre de ⟦2⟧
+@@ c4832fdf
+⟦1⟧, hijo de ⟦2⟧
+@@ dc0a7f30
+⟦1⟧ de la familia de ⟦2⟧
+@@ 0376c1eb
+⟦1⟧ de ⟦2⟧
+@@ 603bfb23
+⟦1⟧, el ⟦2⟧
+@@ 174caeb6
+⟦1⟧ de la segunda familia de ⟦2⟧
+@@ 6a329716
+⟦1⟧, jefe del pueblo bajo ⟦2⟧
+@@ 47e7aadb
+⟦1⟧, kohén de la familia de ⟦2⟧
+@@ 24ca7fad
+⟦1⟧ de la familia de ⟦2⟧
+@@ b3acaca6
+⟦1⟧ de la tribu de ⟦2⟧
+@@ ea88ade2
+⟦1⟧, padre de ⟦2⟧
+@@ 9b63dc69
+⟦1⟧, hermano de ⟦2⟧
+@@ 77846fc3
+⟦1⟧, enviado a ⟦2⟧
+@@ 4a0c452c
+⟦1⟧, presente en la fiesta de la muralla
+@@ d3d5ce50
+⟦1⟧, descendiente de ⟦2⟧
+@@ 759cc523
+⟦1⟧, abuelo de ⟦2⟧
+@@ 9ece3f19
+⟦1⟧, que explica la ⟦2⟧
+@@ 063ff95f
+⟦1⟧, de pie a la izquierda de ⟦2⟧
+@@ 41c1afdc
+⟦1⟧, trompetista en la fiesta
+@@ 5a596b5e
+⟦1⟧, ⟦2⟧ casado con una extranjera
+@@ c11bd4ef
+otro ⟦1⟧
+@@ dd1fd23a
+⟦1⟧, supervisor bajo ⟦2⟧
+@@ 71404163
+⟦1⟧, músico en la fiesta de la muralla
+@@ 626108e5
+⟦1⟧, kohén que sella el compromiso
+@@ a159935f
+⟦1⟧, antepasado de una familia del primer regreso
+@@ 6f18b71a
+⟦1⟧, supervisor de las obras del Templo
+@@ 692aa0f8
+⟦1⟧, hija de ⟦2⟧
+@@ 79c51416
+⟦1⟧, en tiempos de ⟦2⟧
+@@ ea65b770
+⟦1⟧, jefe bajo ⟦2⟧
+@@ e2b74274
+⟦1⟧, jefe en la tribu de ⟦2⟧
+@@ dbe86959
+⟦1⟧, ⟦2⟧ de ⟦3⟧
+@@ 4db6a7d4
+⟦1⟧, antepasado de ⟦2⟧
+@@ 44bbdaf7
+⟦1⟧, de pie a la derecha de ⟦2⟧
+@@ 6e0ffce2
+⟦1⟧, kohén con la trompeta
+@@ db6115d5
+⟦1⟧, jefe de los hijos de ⟦2⟧
+@@ 2fe52bc2
+⟦1⟧, compañero de ⟦2⟧
+@@ 50ed8f56
+⟦1⟧, antepasado de ⟦2⟧
+@@ f0368695
+⟦1⟧, kohén que volvió de ⟦2⟧
+@@ 3ae3eb45
+⟦1⟧, ⟦2⟧ en tiempos de ⟦3⟧
+@@ 6b746b04
+⟦1⟧, que volvió con ⟦2⟧
+@@ 641cef19
+⟦1⟧, antepasado de servidores del templo
+@@ 81ade3a6
+⟦1⟧, arquero de ⟦2⟧
+@@ 15ce79b2
+⟦1⟧, madre de ⟦2⟧
+@@ 16a5942b
+⟦1⟧, mèlèkh de ⟦2⟧
+@@ eba735bd
+⟦1⟧, descendiente de ⟦2⟧
+@@ db0b574f
+⟦1⟧, arpista bajo ⟦2⟧
+@@ c0aa91f9
+⟦1⟧, marido de una extranjera, entre los de ⟦2⟧
+@@ 7eadef39
+⟦1⟧, primero de ese nombre entre los de ⟦2⟧
+@@ 42192c8e
+⟦1⟧, segundo de ese nombre entre los de ⟦2⟧
+@@ 9df3bc42
+⟦1⟧, hijo o hija de ⟦2⟧
+@@ 34c46eed
+⟦1⟧, implicado en el asunto de los matrimonios
+@@ d1786d38
+⟦1⟧, jefe de los ⟦2⟧ bajo ⟦3⟧
+@@ fbaab967
+⟦1⟧, kohén jefe de familia
+@@ 64ae09c1
+⟦1⟧, repartidor en las ciudades de los ⟦2⟧
+@@ 4061118d
+⟦1⟧, llamado ⟦2⟧
+@@ f08aeab6
+⟦1⟧, jefe del Templo bajo ⟦2⟧
+@@ 9df0b3ff
+⟦1⟧, jefe de los hijos de ⟦2⟧
+@@ a5f12875
+⟦1⟧, guardián de la puerta de Oriente
+@@ 28024c0c
+⟦1⟧, el escriba de los veinticuatro turnos
+@@ 32366ce5
+⟦1⟧, portero de los almacenes
+@@ 42671624
+⟦1⟧, jefe de mil de ⟦2⟧
+@@ be705203
+⟦1⟧, kohén principal bajo ⟦2⟧
+@@ e3fad2e5
+Uno
+@@ 856c347c
+otro ⟦1⟧
+@@ 146c5b59
+⟦1⟧, mujer de ⟦2⟧
+@@ 6b90fbea
+⟦1⟧, jefe del décimo turno de los cantores
+@@ 96891f24
+⟦1⟧, guardián de las viñas de ⟦2⟧
+@@ 9a4a97f1
+⟦1⟧, escriba de ⟦2⟧
+@@ bc4c08d1
+⟦1⟧, hijo del ⟦2⟧
+@@ 8c12eb80
+⟦1⟧, en el primer cortejo de la muralla
+@@ 87c88079
+⟦1⟧ de la familia del kohén ⟦2⟧
+@@ 25378908
+⟦1⟧, hermana de ⟦2⟧
+@@ c605ea45
+⟦1⟧, portero casado con una extranjera
+@@ 0bc727df
+⟦1⟧, el kohén ⟦2⟧
+@@ 87368db8
+⟦1⟧, el perfumista
+@@ e8b18696
+⟦1⟧, ⟦2⟧ de la fortaleza
+@@ cbd6b8d3
+⟦1⟧, jefe en ⟦2⟧
+@@ f4715953
+⟦1⟧, ⟦2⟧ que sella el compromiso
+@@ fd421dca
+⟦1⟧, el mago
+@@ e2932172
+⟦1⟧, hija de ⟦2⟧
+@@ 2572198f
+⟦1⟧, el escriba
+@@ cc04dfb5
+⟦1⟧ de ⟦2⟧ en ⟦3⟧
+@@ 2712a6f3
+⟦1⟧, padre del ⟦2⟧ exiliado en ⟦3⟧
+@@ e18c14cd
+⟦1⟧, encargado de los trabajos de afuera
+@@ 9ed36e72
+⟦1⟧, ⟦2⟧ que vino a ⟦3⟧
+@@ 3f0aac77
+⟦1⟧, guardián de los tesoros con ⟦2⟧
+@@ ed01db2f
+⟦1⟧, kohén del quinto turno
+@@ 9985b513
+⟦1⟧, el orfebre
+@@ 0b5c6cb0
+⟦1⟧, padre del ⟦2⟧ enviado por ⟦3⟧
+@@ 4a38d86f
+un ⟦1⟧
+@@ c07c9a3f
+⟦1⟧, tío de ⟦2⟧
+@@ 33487ac4
+⟦1⟧, jefe del ejército de ⟦2⟧
+@@ cfe5eac1
+⟦1⟧, el pobre
+@@ 37d6760f
+ha-Molèkhèth
+@@ 3a3efe50
+⟦1⟧, ⟦2⟧ nombrado con ⟦3⟧
+@@ e43e373f
+La mujer de ⟦1⟧
+@@ edd57d8a
+⟦1⟧, mèlèkh de ⟦2⟧
+@@ 7d186eca
+⟦1⟧, el Celoso
+@@ a085e469
+⟦1⟧, el leproso
+@@ db3b2593
+⟦1⟧, el curtidor
+@@ 785e5ffe
+⟦1⟧, padre de ⟦2⟧ el ⟦3⟧
+@@ 517fb6e7
+⟦1⟧ de la calle Derecha
+@@ 663eaf4c
+⟦1⟧, el ⟦2⟧ hijo de ⟦3⟧
+@@ 083ad338
+⟦1⟧, segundo en el mando de la ciudad
+@@ 6a34cede
+⟦1⟧, apodado ⟦2⟧
+@@ 22b29462
+⟦1⟧, octavo de los jefes de ⟦2⟧
+@@ bf3edd36
+⟦1⟧, ⟦2⟧ de ⟦3⟧
+@@ 7a885315
+⟦1⟧, antepasado de la familia de ⟦2⟧
+@@ e4184e35
+⟦1⟧, segundo de ese nombre en los escalones
+@@ f5d1041b
+hijo de ⟦1⟧
+@@ d54dfb42
+⟦1⟧, concubina de ⟦2⟧
+@@ 4ba4bf70
+⟦1⟧, padre del escriba ⟦2⟧
+@@ 4cef4854
+⟦1⟧, el kohén de ⟦2⟧
+@@ 3015bf8f
+⟦1⟧, enviado por ⟦2⟧
+@@ 01293e92
+⟦1⟧, el guardián del tesoro
+@@ df01a158
+⟦1⟧, kohén de la familia de ⟦2⟧
+@@ f56c721c
+⟦1⟧, jefe de la tribu de ⟦2⟧
+@@ 29279a30
+⟦1⟧, hijo de ⟦2⟧ citado en primer lugar
+@@ a0036d4a
+⟦1⟧, hijo de ⟦2⟧ citado en cuarto lugar
+@@ d93355e1
+⟦1⟧, que construye cerca de su casa
+@@ 9311b4b8
+⟦1⟧, que vuelve con ⟦2⟧
+@@ 5d9303ed
+Otro
+@@ d4af0c74
+Otro ⟦1⟧
+@@ 4ec51854
+⟦1⟧, madre de ⟦2⟧
+@@ 88d6d29c
+⟦1⟧, padre o madre de ⟦2⟧
+@@ c1969737
+⟦1⟧, en tiempos de ⟦2⟧
+@@ d274792d
+⟦1⟧ de la salida de ⟦2⟧
+@@ 5908e5a6
+⟦1⟧, el de la copa de vino
+@@ a04ea551
+⟦1⟧, que arroja a los niños al río
+@@ e9bb3c51
+⟦1⟧, ⟦2⟧ enviado por ⟦3⟧
+@@ 0619dd66
+⟦1⟧, esposo de ⟦2⟧
+@@ cb2e690b
+⟦1⟧, suegro de ⟦2⟧
+@@ 050f9bea
+⟦1⟧, jefe nombrado después de ⟦2⟧
+@@ 697c9f38
+⟦1⟧, que firma antes que ⟦2⟧
+@@ 319b5320
+⟦1⟧, vecino de ⟦2⟧
+@@ 5f0be495
+El primero
+@@ 478b79d1
+⟦1⟧, jefe del pueblo que firma el compromiso
+@@ 058005b2
+⟦1⟧, kohén bajo ⟦2⟧
+@@ d52eebef
+⟦1⟧ del noveno grupo de ⟦2⟧
+@@ f1110579
+⟦1⟧, portero y tañedor de lira
+@@ 4a8ffe3d
+⟦1⟧, guardián de los tesoros
+@@ bbef7248
+⟦1⟧, cantor casado con una extranjera
+@@ fd0ce3ba
+⟦1⟧, kohén encargado de los almacenes
+@@ b1740b9e
+⟦1⟧, kohén del undécimo turno
+@@ 8359b7f9
+⟦1⟧, que construye la puerta de las Ovejas
+@@ 7a5f025d
+⟦1⟧, segundo de los jefes de ⟦2⟧
+@@ 0d853e7d
+el otro
+@@ 82ac740e
+⟦1⟧, antepasado de una familia de origen incierto
+@@ 0de9228d
+⟦1⟧, antepasado de servidores de ⟦2⟧
+@@ 4b84101f
+El otro
+@@ bf7894c7
+⟦1⟧, bisabuelo de ⟦2⟧
+@@ bb502d32
+⟦1⟧, que entona la alabanza
+@@ 4f3dbd8c
+⟦1⟧, mujer del padre de ⟦2⟧
+@@ 14c21095
+⟦1⟧, jefe de la ciudad de ⟦2⟧
+@@ d77885b4
+⟦1⟧, hijo o hija de la familia de ⟦2⟧
+@@ 619bef63
+⟦1⟧, madre de ⟦2⟧ y de ⟦3⟧
+@@ 88e6c73f
+un hijo de ⟦1⟧
+@@ ca2559f6
+⟦1⟧, séptimo de los jefes de ⟦2⟧
+@@ 9d0bbf2c
+⟦1⟧, portero delante del arca
+@@ f46d4738
+⟦1⟧, segundo del mèlèkh ⟦2⟧
+@@ cb226702
+⟦1⟧ hijo de ⟦2⟧
+@@ b8a4c477
+⟦1⟧, maestro de ⟦2⟧
+@@ 51d2f8d5
+⟦1⟧, nombrado con ⟦2⟧
+@@ 518ad517
+⟦1⟧, marido de ⟦2⟧
+@@ 37a00029
+La hija de ⟦1⟧
+@@ 7a19a0ff
+primer ⟦1⟧
+@@ bf6cf9bd
+⟦1⟧, el secretario de ⟦2⟧
+@@ a680a4fc
+⟦1⟧, el portero
+@@ aab91d7c
+⟦1⟧, kohén del octavo turno
+@@ a852fffc
+⟦1⟧, venido de ⟦2⟧
+@@ 66407241
+⟦1⟧, hijo de ⟦2⟧ de ⟦3⟧
+@@ f8e791f5
+el hijo de ⟦1⟧
+@@ 35166a5a
+⟦1⟧, ⟦2⟧ en los escalones
+@@ a722812c
+segundo ⟦1⟧
+@@ 042077c8
+⟦1⟧, elegido por la suerte
+@@ bfd355d4
+⟦1⟧, hijo de ⟦2⟧ el guardián del umbral
+@@ 68d7e9bb
+⟦1⟧, oficial de ⟦2⟧
+@@ ebab5ff2
+⟦1⟧, rey de ⟦2⟧
+@@ 67ba00e6
+⟦1⟧, ⟦2⟧ guardián de los almacenes
+@@ eb44cefc
+⟦1⟧, ⟦2⟧ que llama a bendecir
+@@ 4c46bb13
+⟦1⟧, antepasado de 372 hombres que volvieron
+@@ d80127cc
+⟦1⟧, el ⟦2⟧
+@@ db88bccf
+⟦1⟧, el escriba de ⟦2⟧
+@@ 961f3132
+⟦1⟧ de la primera familia de ⟦2⟧
+@@ 788f12ba
+⟦1⟧, músico delante del arca
+@@ fe9705b6
+⟦1⟧, padre del consejero ⟦2⟧
+@@ 9d1fccfc
+⟦1⟧, adversario de ⟦2⟧
+@@ 2b806485
+tercero
+@@ 5a9c30f9
+Un rey de ⟦1⟧
+@@ 6e639a90
+⟦1⟧ de la montaña de ⟦2⟧
+@@ c5a715a4
+⟦1⟧, antepasado de una familia de ⟦2⟧
+@@ 74114c4e
+⟦1⟧, hijo de ⟦2⟧ enviado por ⟦3⟧
+@@ 6337b3ba
+⟦1⟧, el kohén guardián de los almacenes
+@@ 05984186
+⟦1⟧, padre del ⟦2⟧
+@@ 799b7d09
+⟦1⟧, ⟦2⟧ hijo de ⟦3⟧
+@@ 4c4a6fd3
+⟦1⟧, décimo de los jefes de ⟦2⟧
+@@ fe7b5055
+⟦1⟧, mujer de ⟦2⟧
+@@ ed163737
+⟦1⟧, jefe de ⟦2⟧
+@@ 22d234ef
+⟦1⟧, tercero de los jefes de ⟦2⟧
+@@ ec3e7886
+⟦1⟧, segundo enviado de ese nombre
+@@ b9ac8429
+⟦1⟧, enviado por su discernimiento
+@@ c8c315c1
+⟦1⟧, primer enviado de ese nombre
+@@ d040bdbc
+⟦1⟧, el mayor de los ⟦2⟧
+@@ fc9ef729
+⟦1⟧, siervo de ⟦2⟧
+@@ 0dc4663e
+⟦1⟧, el vidente
+@@ da9fb5f1
+⟦1⟧, el herrero
+@@ 8c560a9a
+⟦1⟧, a quien la multitud de ⟦2⟧ hace callar
+@@ f671cae6
+⟦1⟧, último en firmar el compromiso
+@@ 53741b2e
+⟦1⟧, uno de los Doce
+@@ 7e651e5d
+⟦1⟧, primer marido de ⟦2⟧
+@@ 6dd8bb7c
+⟦1⟧, tetrarca de ⟦2⟧
+@@ 70bf9483
+⟦1⟧, uno de los Siete
+@@ 23c027f8
+⟦1⟧, anfitrión de ⟦2⟧
+@@ 548bbc68
+⟦1⟧, a quien escribe el anciano
+@@ 374d7949
+una mujer
+@@ 21c3c429
+uno
+@@ e33e4da3
+⟦1⟧, jefe del ejército de ⟦2⟧
+@@ d5e9d834
+⟦1⟧, madre o padre de ⟦2⟧
+@@ 2e4095b6
+⟦1⟧, que asedia ⟦2⟧
+@@ 2927161f
+⟦1⟧, kohén del decimonoveno turno
+@@ 7d20abfa
+El segundo
+@@ d3602191
+Un hijo de ⟦1⟧
+@@ 70605851
+⟦1⟧, que escribe contra ⟦2⟧
+@@ 4c9522ef
+⟦1⟧ de la casa de ⟦2⟧
+@@ 9efcce1f
+El otro ⟦1⟧
+@@ b70710e7
+⟦1⟧, último de los veintidós jefes
+@@ 8a90fd8c
+⟦1⟧, kohén del segundo turno
+@@ 5f833e1b
+⟦1⟧, que da para las coronas
+@@ a01a6065
+⟦1⟧, jefe de los cantores
+@@ a935ccc4
+⟦1⟧, consejero de ⟦2⟧
+@@ 90ad321d
+⟦1⟧, kohén antes que ⟦2⟧
+@@ 215e4223
+⟦1⟧, guardián del parque
+@@ b34f80e1
+⟦1⟧, padre del yerno de ⟦2⟧
+@@ 20c6d312
+⟦1⟧, kohén en tiempos de ⟦2⟧
+@@ 7e6c7783
+⟦1⟧, jefe de los Treinta
+@@ 35a5cb6d
+⟦1⟧, jefe de una familia de porteros
+@@ 61f739dd
+⟦1⟧, jefe de la casa de ⟦2⟧
+@@ e6b35d2b
+⟦1⟧, primero de los jefes de ⟦2⟧
+@@ e196985d
+⟦1⟧, que caminaba con ⟦2⟧
+@@ 3cb66796
+⟦1⟧, antepasado de 320 hombres que volvieron
+@@ 3989d3fd
+⟦1⟧, kohén del tercer turno
+@@ 7972d011
+⟦1⟧, que sube con ⟦2⟧
+@@ e30a2a00
+⟦1⟧, padre del intendente
+@@ 6a0a1595
+el primero
+@@ 4e02259f
+⟦1⟧, el kohén
+@@ f008f757
+hombre
+@@ fc4d7b88
+⟦1⟧, rey de Persia en tiempos de ⟦2⟧
+@@ 89e85850
+⟦1⟧, el cantor
+@@ 82fc1d95
+⟦1⟧, el tetrarca de ⟦2⟧
+@@ c633db5f
+⟦1⟧, mèlèkh cuando nace ⟦2⟧
+@@ eb15ffa4
+⟦1⟧, rey que detiene a ⟦2⟧
+@@ 6fac745d
+El tercero
+@@ d6ee9f53
+La madre de ⟦1⟧
+@@ c4cab4e2
+El rey de ⟦1⟧
+@@ 10a7788a
+⟦1⟧, kohén del ⟦2⟧
+@@ 8b4af12c
+El segundo
+@@ 26be8266
+otro
+@@ d46beefe
+⟦1⟧, kohén del sexto turno
+@@ af0858f7
+un hijo
+@@ 479471ad
+hermano
+@@ b07eb37f
+⟦1⟧, venido con ⟦2⟧
+@@ 441211e0
+una familia
+@@ 1596c25c
+El último
+@@ f6f1c8c5
+⟦1⟧, ⟦2⟧ nombrado después de ⟦3⟧
+@@ 06d413e4
+⟦1⟧, nuera de ⟦2⟧
+@@ f11b6ab7
+⟦1⟧, ⟦2⟧ de ⟦3⟧ y ⟦4⟧
+@@ 0d18c285
+⟦1⟧, venido de ⟦2⟧ con ⟦3⟧
+@@ 81f4048e
+⟦1⟧, kohén después del regreso de ⟦2⟧
+@@ b2ccbcd7
+⟦1⟧, kohén del vigesimoprimer turno
+@@ 27a70e9a
+⟦1⟧, jefe de sinagoga
+@@ 039d253d
+⟦1⟧, ⟦2⟧ de la ciudad
+@@ 4a9b6bec
+la ⟦1⟧
+@@ c02216eb
+⟦1⟧, hijo del mèlèkh
+@@ 0bf67a99
+⟦1⟧, quinto de los jefes de ⟦2⟧
+@@ a7b91a4d
+⟦1⟧, jefe de familia de ⟦2⟧
+@@ 85c925ed
+⟦1⟧, guardián del vino de ⟦2⟧
+@@ 1435fe75
+⟦1⟧, mèlèkh durante siete días
+@@ 91766397
+⟦1⟧, cuya familia es apartada
+@@ e1cb0835
+⟦1⟧, kohén del séptimo turno
+@@ e8d032e7
+⟦1⟧, dios de la gente de ⟦2⟧
+@@ 6ab8b83e
+⟦1⟧, kohén de ⟦2⟧
+@@ fd9b1eee
+⟦1⟧, antepasado de 98 hombres que volvieron
+@@ 081cc621
+⟦1⟧ de ⟦2⟧
+@@ 2647a272
+⟦1⟧, hijo de ha-Molèkhèth
+@@ 3f1a8bf5
+⟦1⟧, yerno de ⟦2⟧
+@@ f48df79e
+⟦1⟧, padre del kohén de ⟦2⟧
+@@ 522597dd
+otro
+@@ f34af6d6
+⟦1⟧, que juzga a ⟦2⟧
+@@ 54321dd0
+⟦1⟧, kohén del decimosexto turno
+@@ 7c305e16
+⟦1⟧, el de los carros en el Cantar
+@@ 681efac3
+⟦1⟧, sexto de los jefes de ⟦2⟧
+@@ ce06005d
+⟦1⟧, hijo mayor de ⟦2⟧
+@@ 1bd98f95
+⟦1⟧, tañedor de lira bajo ⟦2⟧
+@@ 094969ad
+⟦1⟧, abuelo del ⟦2⟧
+@@ bb27b89c
+⟦1⟧, intendente de ⟦2⟧
+@@ 0292b0e1
+⟦1⟧, con la gente de ⟦2⟧
+@@ 35ee4111
+⟦1⟧, sexto hijo de ⟦2⟧
+@@ cffd4163
+⟦1⟧, cuyos hijos dirigen las obras
+@@ f091d11f
+Uno de ellos
+@@ 8e2d01ec
+⟦1⟧, guardián de los olivos de ⟦2⟧
+@@ 831f96df
+⟦1⟧, salvador nombrado por ⟦2⟧
+@@ c8ccd3c5
+Un ⟦1⟧
+@@ f1e07e4a
+los hijos de ⟦1⟧
+@@ 1baa7889
+⟦1⟧, kohén del decimoquinto turno
+@@ 54644211
+⟦1⟧, exiliado en ⟦2⟧
+@@ 8080ff5f
+primero
+@@ d5b3ec23
+⟦1⟧, kohén del vigesimotercer turno
+@@ ccf2da1c
+⟦1⟧, de quien todos hablan bien
+@@ 5463aa23
+⟦1⟧, el orfebre de ⟦2⟧
+@@ b55a0123
+⟦1⟧, nodriza de ⟦2⟧
+@@ e0a77949
+Aquel
+@@ f16995d6
+aquel
+@@ e31f7e69
+⟦1⟧, jefe en la fiesta de la muralla
+@@ dcfe8b07
+⟦1⟧, llamado también ⟦2⟧
+@@ 7bb4306c
+⟦1⟧, hombre de ⟦2⟧
+@@ 4eaffb69
+La mujer de ⟦1⟧, esposa de ⟦2⟧
+@@ bb14a461
+La mujer sabia de ⟦1⟧
+@@ 9c0fde78
+la hija de ⟦1⟧
+@@ 34d54ea5
+La viuda de ⟦1⟧
+@@ 700a1681
+su hijo
+@@ b44fa980
+Su madre
+@@ 1a634676
+El hijo de la viuda de ⟦1⟧
+@@ 660331c3
+su madre
+@@ 8d406e3d
+nombre
+@@ 9f4e467a
+⟦1⟧, el ⟦2⟧ de la lira
+@@ 1baeea48
+⟦1⟧, el cobrador de peajes
+@@ 4dd09eed
+⟦1⟧, esposa de ⟦2⟧
+@@ 5877f8de
+⟦1⟧, hijo o hija de ha-Molèkhèth
+@@ 30bea69f
+⟦1⟧, criado con ⟦2⟧
+@@ 7ec344c5
+El más conocido
+@@ 83b1f138
+⟦1⟧, jefe en el ejército de ⟦2⟧
+@@ aabc2da1
+⟦1⟧, el tesorero de ⟦2⟧
+@@ 066bff06
+⟦1⟧, que escribe a ⟦2⟧
+@@ 578141fc
+⟦1⟧ el **⟦2⟧**
+@@ 42c71ce0
+⟦1⟧, el primero nombrado a la puerta
+@@ 4cbd997d
+⟦1⟧, que quiere asustar a ⟦2⟧
+@@ ee151ef0
+quenitas
+@@ 302ee663
+⟦1⟧, el antepasado de los guerreros de ⟦2⟧
+@@ 6d60fabd
+mèlèkh de ⟦1⟧
+@@ 6dc15671
+⟦1⟧, rey de ⟦2⟧
+@@ 5dd1400d
+⟦1⟧, a quien ⟦2⟧ saluda en ⟦3⟧
+@@ 17fe73bf
+⟦1⟧, nieto de ⟦2⟧
+@@ 51ae78ad
+⟦1⟧, que sigue a ⟦2⟧ desde ⟦3⟧
+@@ c535266c
+el padre
+@@ 136a9fae
+uno de sus hijos
+@@ 7bf3a9d7
+⟦1⟧, kohén del décimo turno
+@@ ab9aeddc
+segundo
+@@ ce38f422
+⟦1⟧, propietario de la montaña
+@@ 9a4fbfcd
+un **kohén**
+@@ 71b2401b
+el otro ⟦1⟧
+@@ a6469593
+⟦1⟧, jefe del ejército de ⟦2⟧
+@@ fe338fa0
+⟦1⟧, nombrado después de ⟦2⟧
+@@ 7892215e
+⟦1⟧, responsable de los ⟦2⟧
+@@ aced285d
+⟦1⟧, último de la línea de ⟦2⟧
+@@ d327d65b
+⟦1⟧, kohén del duodécimo turno
+@@ 17388bec
+⟦1⟧, hijo de ⟦2⟧ el ⟦3⟧
+@@ c898ea81
+el abuelo
+@@ 9f9aa0e0
+hijo
+@@ f024f63c
+⟦1⟧, guardián de las asnas de ⟦2⟧
+@@ c71e41ae
+⟦1⟧, kohén del vigésimo turno
+@@ c8acf871
+⟦1⟧, hermano de ⟦2⟧ el pequeño
+@@ f2ccc719
+el esposo de ⟦1⟧
+@@ 4b13025c
+⟦1⟧, guardián del aceite de ⟦2⟧
+@@ c0220d2c
+⟦1⟧ que sumerge
+@@ cd6ce38a
+⟦1⟧, el jefe de los recaudadores de impuestos
+@@ 341a68ae
+⟦1⟧, nombrado por ⟦2⟧
+@@ fd216956
+⟦1⟧, rey en tiempos de ⟦2⟧
+@@ 182620e8
+⟦1⟧, jefe de los guardias en ⟦2⟧
+@@ a0884f17
+mujer
+@@ c2145b91
+kohén
+@@ 21ae51bf
+kohén del mismo nombre
+@@ dc1b67bd
+⟦1⟧, noveno de los jefes de ⟦2⟧
+@@ 0ab301d1
+⟦1⟧, a quien habla ⟦2⟧
+@@ b6d51efd
+⟦1⟧, hija de ⟦2⟧ hijo de ⟦3⟧
+@@ 1032b283
+⟦1⟧, ⟦2⟧ venido de ⟦3⟧
+@@ c70ff092
+⟦1⟧, kohén en ⟦2⟧
+@@ bfffb015
+⟦1⟧, el que ve
+@@ 4ce680e3
+⟦1⟧, ⟦2⟧ en ⟦3⟧
+@@ 1ad832b8
+⟦1⟧, frente a los cantores
+@@ eb556d5b
+⟦1⟧, kohén del decimoséptimo turno
+@@ 1ef0436c
+⟦1⟧, el artesano del bronce
+@@ e163ff63
+antepasado
+@@ b3119179
+Su antepasado
+@@ f5a52887
+⟦1⟧, intendente de la montaña de ⟦2⟧
+@@ 3dd6108c
+siguiente
+@@ 1208556d
+combatiente de ⟦1⟧
+@@ 71b07ee9
+el artesano
+@@ 55b9b75a
+el antepasado
+@@ fd410b97
+Una familia ⟦1⟧
+@@ 4586767f
+una tribu
+@@ bbe0b8e4
+el de ⟦1⟧
+@@ 9cedde79
+Doce
+@@ 1c4104f4
+compañero de camino
+@@ 3dd01e67
+hombre de ⟦1⟧
+@@ 88900c55
+el que alojaba a ⟦1⟧
+@@ 5fec28e5
+padre de ⟦1⟧
+@@ 8382db77
+un hijo llamado así
+@@ 3f2130f9
+La primera
+@@ f403b36f
+el sabio
+@@ d00be968
+el cantor
+@@ b714ebb1
+hija
+@@ 4a964497
+Los hijos de ⟦1⟧
+@@ 1bb8011c
+segundo ⟦1⟧
+@@ c7aafd27
+Un **⟦1⟧**
+@@ 93e820b6
+el último **mèlèkh**
+@@ 1feea7af
+El otro condenado
+@@ ac35f46d
+el tercer condenado
+@@ 7bb03b5c
+El ciego de ⟦1⟧
+@@ 4e0ef68a
+El ciego de nacimiento
+@@ 4d6921e4
+El niño puesto en medio
+@@ 369b6c99
+El hombre de ⟦1⟧ venido de ⟦2⟧
+@@ 0860b3d6
+Un viejo **⟦1⟧**
+@@ 71532d6c
+El hombre de ⟦1⟧ que corre a ⟦2⟧
+@@ 67f2b649
+El hombre de las tumbas de ⟦1⟧
+@@ 44cbb813
+El hombre del campo de ⟦1⟧
+@@ 97fbdf44
+El hombre inmenso de ⟦1⟧
+@@ 822e3583
+El hombre enfermo de ⟦1⟧
+@@ 91f0c575
+El hombre que recogía leña
+@@ 57f06c72
+El hombre rico que se va triste
+@@ 843762b9
+El hombre sordo de la ⟦1⟧
+@@ 8e67a905
+El hombre de la mano seca
+@@ 8d89664e
+El tullido de ⟦1⟧
+@@ 8f6de152
+El tullido de la Puerta Hermosa
+@@ 313c46fb
+El oficial del rey, en ⟦1⟧
+@@ 25d83864
+El oficial que no creyó
+@@ 8cded0f9
+La Samaritana
+@@ a53b8b39
+La suegra de ⟦1⟧
+@@ 86d22db0
+su hija
+@@ 70357caa
+La mujer del frasco de perfume
+@@ 191e2302
+La mujer encorvada
+@@ 66f4240d
+La mujer de ⟦1⟧
+@@ 1f43c64c
+su suegra
+@@ 6a73bc81
+El niño
+@@ 78ec7a5f
+La mujer del ⟦1⟧
+@@ 3c0f3815
+Un hombre de la tribu de ⟦1⟧
+@@ 71f4e292
+un anciano
+@@ 88071eb7
+La mujer a la que querían apedrear
+@@ 2cd69c98
+La mujer que perdía sangre
+@@ 04cf0e2b
+la hija
+@@ 80329824
+La mujer sirofenicia
+@@ 40c5dbd2
+La mujer de la muela de ⟦1⟧
+@@ 26e7e657
+La hija mayor de ⟦1⟧
+@@ 6c67db7a
+su hermana
+@@ bc7f2683
+La hija menor de ⟦1⟧
+@@ 89a7a18b
+su hermana mayor
+@@ de4f0e74
+La hija de ⟦1⟧, mujer de ⟦2⟧
+@@ b19a72c8
+La hija de ⟦1⟧ que salva a ⟦2⟧
+@@ 004b577f
+un nieto
+@@ ef8afc3c
+La madre de ⟦1⟧
+@@ 53ebfc74
+una mujer de ⟦1⟧
+@@ 52bd16c9
+La madre del niño muerto
+@@ 0697efec
+la mujer
+@@ 6523466a
+La madre del niño vivo
+@@ db4a74aa
+La pequeña sirvienta de ⟦1⟧
+@@ e3218804
+La reina madre en la fiesta de ⟦1⟧
+@@ 1ed3c55d
+La sirvienta del patio
+@@ 191baf34
+La sirvienta de ⟦1⟧
+@@ dd54710d
+La sirvienta que adivina, en ⟦1⟧
+@@ a41ecb75
+La hermana de ⟦1⟧
+@@ fba0e5d6
+La viuda de las dos monedas
+@@ de904818
+La viuda de las vasijas de aceite
+@@ 0e1471fb
+El ⟦1⟧ que corre hacia ⟦2⟧
+@@ bdd25c8e
+El ⟦1⟧ de ⟦2⟧
+@@ 38cad7a8
+una mujer de segundo rango
+@@ 7052496c
+Un anciano
+@@ ec0210ad
+El capitán del barco de ⟦1⟧
+@@ 0bb912c2
+El centurión de ⟦1⟧
+@@ 0bfda0b8
+El centurión de la cruz
+@@ f34c0901
+El jefe de los coperos
+@@ 84625762
+el jefe de los panaderos
+@@ 1cd96fc5
+El jefe de los panaderos
+@@ 10901caf
+el jefe de los coperos
+@@ 03385961
+El compañero de ⟦1⟧
+@@ a9ff8df9
+El condenado que pide que se acuerden de él
+@@ d856cfbb
+El discípulo a quien ⟦1⟧ amaba
+@@ 6e8674ea
+El hijo de ⟦1⟧, que maldice el shém
+@@ dea5b6d8
+El hijo de ⟦1⟧, yerno de ⟦2⟧
+@@ 15a64629
+El hijo de la mujer de ⟦1⟧
+@@ f9478d31
+El guardián de la prisión de ⟦1⟧
+@@ 4ea0308b
+El muchacho de los cinco panes
+@@ 81fa30e6
+El muchacho que guía a ⟦1⟧
+@@ 91e1f717
+El joven ⟦1⟧ abandonado
+@@ 091a1aad
+El joven de la sábana de lino
+@@ fa6b4960
+El joven ⟦1⟧ que unge a ⟦2⟧
+@@ 4380cb5a
+El joven ⟦1⟧
+@@ 49f9815c
+El leproso de ⟦1⟧
+@@ 537fbf17
+El leproso que vuelve
+@@ 842afd47
+El dueño de la habitación alta
+@@ 7de989ee
+El ministro venido de ⟦1⟧
+@@ 89317dc3
+El ⟦1⟧ herido al borde del camino
+@@ 2678e10f
+El sobrino de ⟦1⟧
+@@ 4d990de6
+El paralítico bajado por el techo
+@@ 5bea8f04
+El padre de ⟦1⟧
+@@ 2aa80a25
+El padre del niño que cae
+@@ 0add360f
+El capitán del barco
+@@ cdc0d99b
+El siervo de ⟦1⟧
+@@ 3582ef8b
+El siervo de ⟦1⟧ que conoce al vidente
+@@ 103b77cb
+El anciano de ⟦1⟧
+@@ c7b31614
+un viajero
+@@ d9c1ca25
+El viejo ⟦1⟧ de ⟦2⟧
+@@ d7078996
+Un hombre
+@@ 47b00292
+en sexto lugar
+@@ 154d2401
+el suyo
+@@ b85240f2
+hermano de su padre
+@@ 24035ea7
+su hijo mayor
+@@ 5925a683
+obrero de la muralla
+@@ c953defb
+firma el compromiso
+@@ f1260beb
+el ser celeste
+@@ 910a9040
+ella
+@@ adb4e681
+La hermana
+@@ dbf6a0f7
+la de ⟦1⟧
+@@ f61aef9f
+Un hijo
+@@ ae89bd44
+un jefe del ejército de ⟦1⟧
+@@ 9b05ed2d
+el que dirige las obras
+@@ 7b178475
+Una familia
+@@ a5a9153b
+su padre
+@@ fdd1bbe5
+el antepasado de los gigantes
+@@ e41ec029
+⟦1⟧, enviado por el mèlèkh de ⟦2⟧
+@@ 9cbb16ff
+⟦1⟧, que destruye ⟦2⟧
+@@ 37c2915d
+los servidores de ⟦1⟧
+@@ 752f2de7
+Una
+@@ 0f553d66
+otro más
+@@ 21a1eaa3
+un músico
+@@ 0f8069db
+⟦1⟧, jefe de ⟦2⟧
+@@ e5c7c48b
+⟦1⟧, una palabra de lo dicho a ⟦2⟧
+@@ 5b0ff035
+nieto
+@@ eb8def1b
+El mendigo
+@@ 1b8f8e2c
+un grupo de **⟦1⟧**
+@@ b2f2d97b
+Un tercer ⟦1⟧
+@@ 1c668a95
+Un rey de ⟦1⟧
+@@ e7c6bfd7
+El ⟦1⟧
+@@ e5f59097
+un descendiente del rey ⟦1⟧
+@@ e4f74094
+un nieto de ⟦1⟧
+@@ 698beeba
+⟦1⟧ de ⟦2⟧, el Ungido
+@@ 6478d3b7
+familia
+@@ 48bbec6f
+El hijo mayor
+@@ 4aa9a0a5
+Otro hombre de ⟦1⟧
+@@ f7cb1f68
+padre
+@@ 1a2fabf3
+su hijo
+@@ b3d79e0a
+qué ⟦1⟧
+@@ 45c81106
+El hijo menor de ⟦1⟧
+@@ b3b59efc
+Aquel
+@@ f9eac6e6
+el hombre
+@@ f1c6b734
+el jefe del ejército
+@@ 4cb192d0
+aquel a quien acabamos de nombrar
+@@ f7e971c2
+el pequeño
+@@ 0aab2504
+un combatiente de ⟦1⟧
+@@ 0a2721db
+el **⟦1⟧**
+@@ e20dffd6
+Un primero
+@@ 7e3b8591
+un segundo
+@@ 5383ec42
+un primer ⟦1⟧
+@@ d5f2e5c7
+jefe
+@@ 73e398bc
+un combatiente
+@@ d80023b0
+Este rey
+@@ b483b668
+bath
+@@ 04865529
+bayith
+@@ 546dfc35
+bén
+@@ 73675deb
+ben
+@@ 8c091827
+dèvèq
+@@ 30af44d8
+gam
+@@ b8730be4
+gan
+@@ 646be162
+géz
+@@ 64997b62
+govah
+@@ 72733a27
+hinnéh
+@@ 470bc578
+ken
+@@ 85b968e4
+el Jardín
+@@ 81d21110
+ki
+@@ ab6845d8
+kol
+@@ 4c3abd50
+lév
+@@ 06e949da
+mayim
+@@ 50013d6c
+mèlèkh
+@@ c7025e5a
+min, la preposición
+@@ b6c935d4
+min
+@@ 3303c708
+Cómo se pronuncia lo que está escrito
+@@ 5902dc10
+qillél
+@@ a1b1b216
+qodèsh
+@@ ffb9f6ab
+⟦1⟧ ha-Qodèsh
+@@ f88710a9
+shéd
+@@ f273eaf2
+⟦1⟧, siete
+@@ 8e3d2490
+shofét
+@@ 6bf3d9ff
+tévél
+@@ 23824ae2
+tsèdèq
+@@ 1734b5fc
+tsèlèm
+@@ 1a11ee5b
+yèlèd
+@@ 8cb5778e
+zèh
+@@ ae690217
+mujer de ⟦1⟧
+@@ 60aae50d
+unos porteros
+@@ d2f8c2f6
+una hija de ⟦1⟧
+@@ 68e8fc26
+Un combatiente de ⟦1⟧
+@@ 9ea2773f
+el joven enojado
+@@ cb8126a7
+uno de ellos
+@@ 76a12f0f
+siervo de ⟦1⟧
+@@ 12c7263e
+el segundo
+@@ 5835e239
+el padre de ⟦1⟧
+@@ c274d526
+cantor
+@@ 7edd94c3
+gran kohén
+@@ 85fdbe3a
+un mensajero
+@@ 54139266
+pobre
+@@ 86467452
+⟦1⟧, el exorcista
+@@ 35d5e649
+un hermano de ⟦1⟧
+@@ 7a6ef68e
+⟦1⟧, «con»
+@@ 5a9baaab
+⟦1⟧, la marca del objeto
+@@ cc9f7338
+suegro
+@@ c55bcb8b
+La más conocida
+@@ 3675cc23
+Uno de los combatientes de ⟦1⟧
+@@ 017b5ec5
+jefe de la casa del rey
+@@ c88b4ed4
+El otro hombre
+@@ f190843a
+un hijo de ⟦1⟧
+@@ 524520b9
+un descendiente de ⟦1⟧
+@@ c15b1db4
+su **kohén**
+@@ 5e4e957e
+el ⟦1⟧
+@@ 3ff366f0
+el rey ⟦1⟧
+@@ 2308a3a2
+del **⟦1⟧** ⟦2⟧
+@@ c9b947e1
+un antepasado de ⟦1⟧
+@@ 14abb2b8
+segunda
+@@ adfe2702
+hermano llamado ⟦1⟧
+@@ 2626e1d9
+un joven de ⟦1⟧
+@@ c18f2fb9
+familia del pueblo
+@@ 5b860a7b
+Un tercero
+@@ 2ae033db
+familia de ⟦1⟧

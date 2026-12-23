@@ -1,0 +1,794 @@
+@@ b854bf90
+## Cómo lo sabemos
+@@ 488fe14d
+## Fuente
+@@ 081b4fc7
+## Pronunciación
+@@ dc21d968
+*⟦1⟧* — el acento va en *⟦2⟧*.
+@@ 78372c9a
+## El shém
+@@ 2a3f7240
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](⟦1⟧), ⟦2⟧, en la entrada ⟦3⟧.
+@@ 3db1c1a7
+## Ver también
+@@ 74d898a7
+## El mismo nombre
+@@ 93dd5f87
+- [STEPBible, *Translators Individualised Proper Names*](⟦1⟧), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+@@ bdfb9149
+Varias personas llevan este nombre; el número ⟦1⟧ es el de todas ellas.
+@@ 6d270559
+- [Strong, *The Exhaustive Concordance of the Bible*](⟦1⟧), ⟦2⟧, diccionario hebreo, número ⟦3⟧.
+@@ 4b0b77f5
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí una vez.
+@@ ac3eee91
+Su casa: ⟦1⟧, su padre.
+@@ 81942539
+- *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
+@@ febd3837
+- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+@@ 0ff770c4
+- *h*: al final de la palabra, no se oye.
+@@ bf0846db
+Su hijo: ⟦1⟧.
+@@ 1dc67ef2
+- *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
+@@ 80753f1e
+- *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
+@@ 784b63e5
+- *u*: como en «luna».
+@@ a418ba02
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí dos veces.
+@@ bc44d3ea
+- *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
+@@ 94b26e50
+Otra persona lo lleva.
+@@ 1f1fb9d3
+- *h*: un soplo de verdad, como en el inglés *house*. No es muda.
+@@ a8496616
+- *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ⟦1⟧, sin su punto.
+@@ a5df2583
+Otras dos personas lo llevan.
+@@ 9e31095e
+- *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
+@@ 95b46523
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](⟦1⟧).
+@@ 5b201f92
+## Formas
+@@ aa0780e9
+- *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
+@@ 2ad52231
+Otras tres personas lo llevan.
+@@ 8905ab19
+- [Strong, *The Exhaustive Concordance of the Bible*](⟦1⟧), ⟦2⟧, diccionario griego, número ⟦3⟧.
+@@ 53c819e5
+- *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
+@@ 744dcd23
+- *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
+@@ ebcbcf82
+- *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
+@@ 04db561d
+— · *(ningún testigo hebreo)*
+@@ ff4ec780
+- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+@@ 1ea681a7
+- *ye*: una *e* brevísima, casi comida. La *y*, suave, como la *i* de «bien».
+@@ aaeee127
+- *ʾ*: se escribe, pero aquí no se oye.
+@@ f21b7239
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí tres veces.
+@@ 06c204cd
+- *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
+@@ 30aa491d
+Otras cuatro personas lo llevan.
+@@ e3920462
+- *s*: siempre la de «sol», y se oye al final de la palabra.
+@@ 887463e8
+Sus padres: ⟦1⟧, su padre, y ⟦2⟧, su madre.
+@@ dd29caac
+- *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
+@@ 206d4c00
+- *d*: se oye, incluso al final de la palabra.
+@@ 8d0e2a3a
+- *ts*: de un solo golpe, como en «pizza».
+@@ 96a254fa
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí cuatro veces.
+@@ 53477b2c
+Su hermano: ⟦1⟧.
+@@ b7d1aaf9
+Sus hermanos: ⟦1⟧, ⟦2⟧ y ⟦3⟧.
+@@ ab5e4e7a
+— · *(el texto no da su nombre)*
+@@ 0de2c89d
+- *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
+@@ c3caae97
+Otras cinco personas lo llevan.
+@@ 4c4ec454
+- *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
+@@ 1dfa19ca
+- *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
+@@ 8e724344
+## Lo que el corpus hace con él
+@@ 644e1f61
+- *she*: una *e* brevísima, casi comida.
+@@ f3d9bfbd
+- *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ⟦1⟧, sin su punto.
+@@ da2479c6
+Otras diez personas lo llevan.
+@@ 66f6c709
+- *s*: la de «sol», también entre dos vocales.
+@@ 6b36ecfc
+## Lo que dice la palabra
+@@ 70700d7b
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí cinco veces.
+@@ 92e390a2
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧.
+@@ 7dc29ba6
+El número ⟦1⟧ sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+@@ 8372b06b
+- *u*: como en «luna».
+@@ f9bfee80
+Otras ⟦1⟧ personas lo llevan.
+@@ d9bdfde0
+Su ⟦1⟧: ⟦2⟧.
+@@ 8f12d3ed
+- *me*: una *e* brevísima, casi comida.
+@@ ecec4090
+Sus hermanos: ⟦1⟧ y ⟦2⟧.
+@@ c3feba48
+Otras seis personas lo llevan.
+@@ 8bfcb040
+- *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
+@@ 3d9cc25b
+Sus hermanos: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧ y ⟦5⟧.
+@@ 2cc2bd06
+Sus hijos: ⟦1⟧ y ⟦2⟧.
+@@ 321d67cd
+- *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
+@@ 7a47db8c
+Otras ocho personas lo llevan.
+@@ 2ad0540e
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí ⟦2⟧ veces.
+@@ 489845c2
+- *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
+@@ 0bfd4fba
+- *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
+@@ a662100f
+Otras siete personas lo llevan.
+@@ eac79aac
+- *ze*: una *e* brevísima, casi comida. La *z* zumba, como en el inglés *zoo*.
+@@ 330314cd
+- *tt*: uno se detiene un instante en la letra.
+@@ 5e84a745
+Sus hermanos: ⟦1⟧, ⟦2⟧, ⟦3⟧ y ⟦4⟧.
+@@ eceddfe4
+Sus hermanos: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧ y ⟦6⟧.
+@@ ec60ee11
+Otras once personas lo llevan.
+@@ a47341da
+## Lo que el texto hace con él
+@@ 80bc7cc0
+- *ne*: una *e* brevísima, casi comida.
+@@ 1c23e9e8
+Sus hermanos: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧ y ⟦8⟧.
+@@ b832b8d6
+- *be*: una *e* brevísima, casi comida.
+@@ d2e42731
+- *mm*: uno se detiene un instante en la letra.
+@@ 62b3e524
+Otras nueve personas lo llevan.
+@@ efa128e8
+- *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
+@@ b4ee11f5
+- *ře*: una *e* brevísima, casi comida.
+@@ 7d7497ec
+- *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
+@@ 6a26285b
+- *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
+@@ 33df1961
+Sus hermanos: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧ y ⟦11⟧.
+@@ 5cfdc866
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí seis veces.
+@@ 8956a87c
+Su ⟦1⟧: ⟦2⟧.
+@@ e78c13c7
+- *ts*: de un solo golpe, como en «pizza».
+@@ cbbf22c2
+- *pe*: una *e* brevísima, casi comida.
+@@ e59eac19
+Su hija: ⟦1⟧.
+@@ 6871d641
+- *n*: se oye: se dice *i* y luego *n*, con la punta de la lengua, como en «mano».
+@@ 847277a5
+Sus hermanos y hermanas: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧ y ⟦12⟧, y otros.
+@@ ac824127
+Sus hijos: ⟦1⟧, ⟦2⟧ y ⟦3⟧.
+@@ a5daf7b0
+Sus hermanos: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧ y ⟦10⟧.
+@@ 86e022d0
+Sus hijos: ⟦1⟧, ⟦2⟧, ⟦3⟧ y ⟦4⟧.
+@@ 6f8addf8
+- *t*: se oye, incluso al final de la palabra.
+@@ 58a87b29
+- *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
+@@ e86390a1
+Otras trece personas lo llevan.
+@@ 4759d9fd
+- *dd*: uno se detiene un instante en la letra.
+@@ faa28b17
+- *nn*: uno se detiene un instante en la letra.
+@@ af488422
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí ocho veces.
+@@ 408d8569
+Otras doce personas lo llevan.
+@@ ae7ddaab
+- *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
+@@ 9ea08a1f
+- *se*: una *e* brevísima, casi comida.
+@@ 4d7d9cfc
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí siete veces.
+@@ bb6dbbd1
+Sus hermanos: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧ y ⟦7⟧.
+@@ 96c91fc3
+Sus hermanos: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧ y ⟦9⟧.
+@@ cffe3fa3
+- *ü*: los labios dicen *u* y la lengua dice *i*, como en el francés *lune*.
+@@ 16da054d
+Derivado del testigo, no tecleado: el hebreo que el corpus le empareja,
+@@ e72f54c9
+- *n*: se oye: se dice *e* y luego *n*, con la punta de la lengua, como en «mano».
+@@ 9f49ac65
+- *ke*: una *e* brevísima, casi comida.
+@@ b8b3d0eb
+- *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
+@@ edc12ba6
+- *de*: una *e* brevísima, casi comida.
+@@ aeb1da4a
+hallado en *Bə-řéʾshīth ⟦1⟧:⟦2⟧*.
+@@ 09e98512
+Sus hermanos y hermanas: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧ y ⟦12⟧.
+@@ ab41d5e7
+- *s*: la de «sol», también entre dos vocales.
+@@ 0284bcfe
+- *tse*: una *e* brevísima, casi comida.
+@@ 61d1f3ad
+Otras quince personas lo llevan.
+@@ f92b01d2
+Sus hermanos y hermanas: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧ y ⟦8⟧.
+@@ 49f73468
+- *m*: se oye: se dice *o* y luego *m*, con los labios cerrados. No suena como una *n*.
+@@ 88abc273
+Sus hermanos: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧ y ⟦12⟧, y otros.
+@@ 897868a7
+- *shsh*: uno se detiene un instante en la letra.
+@@ d2309547
+- *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
+@@ 8f7035a5
+- *bb*: uno se detiene un instante en la letra.
+@@ 11454722
+- *gue*: una *e* brevísima, casi comida.
+@@ 45d51c00
+- *qq*: uno se detiene un instante en la letra.
+@@ 12826fed
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí diez veces.
+@@ b7e57370
+## El libro que lleva su nombre
+@@ 5f831102
+- *pp*: uno se detiene un instante en la letra.
+@@ 2b074f88
+Sus hermanos y hermanas: ⟦1⟧, ⟦2⟧ y ⟦3⟧.
+@@ a1f27e6c
+Sus hermanos y hermanas: ⟦1⟧ y ⟦2⟧.
+@@ 90d9340b
+- *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar. Se hace mucho más adelante que la *ḥ*.
+@@ 7aba9a65
+Su casa: ⟦1⟧, su madre.
+@@ 2a0f5b29
+Sus hermanos y hermanas: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧ y ⟦6⟧.
+@@ 79d2bcd1
+- *te*: una *e* brevísima, casi comida.
+@@ 80a1c7c1
+(*Məshullām* / ⟦1⟧). No se sabe exactamente qué significa este nombre. Una veintena de hombres lo llevan en la Biblia.
+@@ bcbb5cfb
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí nueve veces.
+@@ 626958ae
+- *qe*: una *e* brevísima, casi comida.
+@@ c3eba81e
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí doce veces.
+@@ 5371ddaa
+- *kk*: uno se detiene un instante en la letra.
+@@ 1f6e4378
+- *n*: se oye: se dice *e* y luego *n*, con la punta de la lengua, como en «mano».
+@@ 261329a2
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí trece veces.
+@@ b1de9459
+Sus hijos: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧ y ⟦6⟧.
+@@ d2d33ce7
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí catorce veces.
+@@ c6691a23
+Sus hijos: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧ y ⟦5⟧.
+@@ 87f8632d
+(*Shəmaʿyāh* / ⟦1⟧) significa «Yāh ha oído». Yāh es una forma corta de ⟦2⟧.
+@@ 59d1dc31
+Los cuatro reyes de la coalición: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧.
+@@ 25a154fa
+Los cinco reyes sublevados: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, y el rey de ⟦5⟧.
+@@ 4db083fd
+- *le*: una *e* brevísima, casi comida.
+@@ fd30e036
+(*Bānī* / ⟦1⟧) viene quizá del verbo *bānāh*, construir.
+@@ 172d9c8e
+- *n*: se oye: se dice *u* y luego *n*, con la punta de la lengua, como en «mano».
+@@ dac94a70
+(*Malkiyyāh* / ⟦1⟧) significa «Yāh es mi rey». Yāh es una forma corta de ⟦2⟧.
+@@ 2a133efe
+Sus hermanos y hermanas: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧ y ⟦9⟧.
+@@ b4099aba
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre aparece allí dos veces: ⟦2⟧ y ⟦3⟧.
+@@ d6b06c7c
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí once veces.
+@@ eb38e6ee
+(*Shimʿī* / ⟦1⟧). Se reconoce en él el verbo *shāmaʿ*, oír. El sentido exacto del nombre no es seguro.
+@@ 9e828a60
+(*Ḥānān* / ⟦1⟧) significa «benévolo». Viene de *ḥānan*, inclinarse hacia alguien con bondad.
+@@ 74269a3d
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí quince veces.
+@@ 0575fa7b
+(*ʿĂzařyāhū* / ⟦1⟧) significa «⟦2⟧ ha ayudado».
+@@ e3e47010
+- *ss*: uno se detiene un instante en la letra.
+@@ 1d02b4fd
+==Forma derivada, no atestiguada.== El testigo solo escribe este gentilicio
+@@ 579a0f5e
+==con el artículo== — `⟦1⟧` en *Bə-řéʾshīth ⟦2⟧:⟦3⟧* y en todos los demás lugares. La forma de
+@@ 99459fee
+diccionario está, pues, ==reconstruida==, no leída, y la ficha lo declara
+@@ cfdcb984
+en vez de callarlo. El precedente es el de ⟦1⟧: ningún
+@@ 033706cb
+versículo lleva su forma de base.
+@@ 9ac2220f
+==Lo que se ha quitado, y según qué regla.== El artículo hebreo duplica la
+@@ e1c214d7
+primera consonante de la palabra que lo lleva. Se quita, pues, ese punto — ==salvo en
+@@ 09967105
+⟦1⟧==, que lo llevarían de todos modos al principio de la palabra. Medida en
+@@ 31ca2c3c
+los ⟦1⟧ pares que el testigo escribe de las dos maneras, esta regla alcanza
+@@ 00b30b5e
+el ==⟦1⟧,⟦2⟧ %==; solo en los gentilicios, el ==⟦3⟧,⟦4⟧ %==. ==Es la peor categoría del
+@@ e8c4a3d4
+corpus==, y por eso cada forma se comprueba aquí una por una en vez de
+@@ 18b8a741
+derivarse en masa.
+@@ f95c2599
+(*Ḥănanyāh* / ⟦1⟧) significa «⟦2⟧ ha mostrado su favor».
+@@ 8cc68be6
+Su hermana: ⟦1⟧.
+@@ 205ec86f
+(*Yəḥīʾél* / ⟦1⟧) significa «que ⟦2⟧ viva». ⟦3⟧ es un nombre de Dios.
+@@ 8c99bf8c
+- [«Cubit», *International Standard Bible Encyclopedia*](⟦1⟧): la longitud del codo, el antebrazo desde el codo hasta la punta del dedo, entre cuarenta y algo más de cincuenta centímetros.
+@@ 8ca53a0a
+(*Zəkhařyāh* / ⟦1⟧) significa «Yāh se ha acordado», de *zākhař*, acordarse. *Yāh* es una forma corta de ⟦2⟧.
+@@ 408b016d
+Sus hijos: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧ y ⟦7⟧.
+@@ d6261339
+## Conocido por su hijo
+@@ 4560b53d
+(*Yéshūaʿ* / ⟦1⟧) significa «⟦2⟧ es salvación», ⟦3⟧ salva. Es una forma corta de Yəhōshuaʿ.
+@@ 2779fcc2
+Sus hermanos y hermanas: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧ y ⟦7⟧.
+@@ 08437d00
+## De dónde viene la palabra
+@@ 13231ab2
+## En las Bəsōřōth
+@@ 38ed4d11
+- [La Septuaginta, texto griego de la edición de Brenton](⟦1⟧), ⟦2⟧.
+@@ c5c7a1cc
+(*Zāvād* / ⟦1⟧) significa «él ha dado», o bien «un don».
+@@ 83c2c855
+## Lo que el texto no dice
+@@ 5d7cfd79
+(*Yōnāthān* / ⟦1⟧) significa «⟦2⟧ ha dado». *Yō* es una forma corta de ⟦3⟧.
+@@ e80fe844
+(*Zəkhařyāh* / ⟦1⟧) significa «Yāh se ha acordado», de *zākhař*, acordarse. Yāh es una forma corta de ⟦2⟧.
+@@ f45d1483
+El texto hebreo da un solo número al nombre, ⟦1⟧, y dos personas lo llevan en la misma *Bə-řéʾshīth*. Ninguna de las dos fichas lo toma: tocar el nombre de una abriría la ficha de la otra.
+@@ 1c8ffcc4
+- *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
+@@ e7efc262
+Su casa: ⟦1⟧, su padre; ⟦2⟧, su abuelo. Sus vecinos en la lista: ⟦3⟧ y ⟦4⟧.
+@@ acc3d2e9
+El Nuevo Testamento está en griego y solo escribe este nombre así: Σίμων. El hebreo que se da aquí es el nombre que está detrás.
+@@ a14211f4
+(*Maʿăséyāh* / ⟦1⟧) significa «obra de ⟦2⟧».
+@@ 6445e682
+- [«Talent», *International Standard Bible Encyclopedia*](⟦1⟧): el peso del *kikkāř*. Cambió según los lugares; esta página da unos cuarenta kilos.
+@@ 008afdb8
+## El cuarto hijo
+@@ 620194a5
+(*Maʿăkhāh* / ⟦1⟧). No se sabe qué significa este nombre. Hombres y mujeres lo llevan en la Biblia.
+@@ e40defcb
+- ==La Septuaginta==, según el alineamiento hebreo-griego del proyecto MACULA, en ⟦1⟧ de los ⟦2⟧ usos. Es automático: sirve para una cuenta de conjunto, no para un versículo solo.
+@@ 6f78beed
+(*Bənāyāh* / ⟦1⟧) significa «Yāh ha construido». Yāh es una forma corta de ⟦2⟧.
+@@ 79ea0c37
+## Una letra que cambia
+@@ 6076230f
+## Entre dos hermanos
+@@ 345f6931
+## El primero de la lista
+@@ 9ae83844
+## El mismo nombre que el nāvīʾ
+@@ c3ac1965
+(*Zəkhařyāhū* / ⟦1⟧) significa «Yāhū se ha acordado», de *zākhař*, acordarse. Yāhū es una forma corta de ⟦2⟧.
+@@ 834d984f
+Sus hermanas: ⟦1⟧, ⟦2⟧, ⟦3⟧ y ⟦4⟧.
+@@ 2197e749
+(*Shəmaʿyāh* / ⟦1⟧) significa «Yāh ha oído». *Yāh* es una forma corta de ⟦2⟧.
+@@ 9c050d27
+(*Yəhōḥānān* / ⟦1⟧) significa «⟦2⟧ ha mostrado su favor».
+@@ e7c593b7
+Su casa: ⟦1⟧, su padre; sus hermanos ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+@@ f30bff84
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧, para todos los versículos citados.
+@@ 717924e6
+Su casa: ⟦1⟧, su padre; sus hermanos ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧ y ⟦7⟧.
+@@ 18562406
+## Un nombre único
+@@ f43a38c0
+(*Mattanyāh* / ⟦1⟧) significa «don de Yāh». Yāh es una forma corta de ⟦2⟧.
+@@ 6957f4a5
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. La palabra aparece allí ⟦2⟧ veces.
+@@ c2bc14ad
+Sus maridos: ⟦1⟧ y ⟦2⟧.
+@@ 3f4341bd
+(*Yəřīmōth* / ⟦1⟧): no se sabe qué significa este nombre.
+@@ 79f54f02
+## El fuego
+@@ e4622538
+- *h*: al final de la palabra, se oye: un soplo ligero.
+@@ 4b4eaadd
+(*Yōzāvād* / ⟦1⟧) significa «⟦2⟧ ha dado». El nombre viene del verbo *zāvad*, hacer un regalo.
+@@ 06d81d4a
+Su casa: ⟦1⟧, su padre; ⟦2⟧, su abuelo; sus hermanos ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧ y ⟦8⟧.
+@@ a385485c
+El Nuevo Testamento está en griego y solo escribe este nombre así: Ἰωσήφ. El hebreo que se da aquí es el nombre que está detrás.
+@@ 4b8b40bc
+Su casa: ⟦1⟧, su padre; ⟦2⟧, su abuelo; sus hermanos ⟦3⟧, ⟦4⟧, ⟦5⟧.
+@@ b66b8cd0
+(*ʾÈlyāshīv* / ⟦1⟧) significa «Dios restablece», Dios vuelve a poner en su lugar.
+@@ b25d756b
+Sus hermanos y hermanas: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧ y ⟦5⟧.
+@@ 2433a7cf
+Sus hijos: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧ y ⟦9⟧.
+@@ a9d1bf43
+## El lugar
+@@ c6973722
+## Lo que el relato hace con él
+@@ f5b77971
+El Nuevo Testamento está en griego y solo escribe este nombre así: Ἰούδας. El hebreo que se da aquí es el nombre que está detrás.
+@@ 91d220c6
+|---|---|---|
+@@ 1c9fd180
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. Los ⟦2⟧ usos están contados allí uno por uno.
+@@ 992e7256
+- *gg*: uno se detiene un instante en la letra.
+@@ 760669f6
+Su casa: ⟦1⟧, su padre; ⟦2⟧, su abuelo; sus hermanos ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧, ⟦12⟧.
+@@ b46e73dd
+(*Mallūkh* / ⟦1⟧) viene de *mālakh*, el verbo «reinar» en hebreo.
+@@ 2ba3c6cf
+(*Yəřémōth* / ⟦1⟧): no se sabe qué significa este nombre.
+@@ df6fbc8a
+(*Shallūm* / ⟦1⟧). El nombre significa quizá «retribución», lo que se le devuelve a alguien por lo que hizo.
+@@ 12b7d044
+## El tercer hijo
+@@ 9c283acc
+(*Ḥattūsh* / ⟦1⟧). No se sabe qué significa este nombre.
+@@ 5c8ec8bc
+(*Yəʿūsh* / ⟦1⟧). El nombre significa probablemente «él viene en auxilio».
+@@ 0627f45e
+- *ww*: uno se detiene un instante en la letra.
+@@ df83713b
+(*Zikhřī* / ⟦1⟧) viene de *zākhař*, acordarse.
+@@ 85a99958
+(*Zakkūř* / ⟦1⟧). El nombre viene del verbo *zākhař*, acordarse.
+@@ 65e2eb39
+(*ʿĂsāyāh* / ⟦1⟧). El nombre significa «Yāh ha hecho». *Yāh* es una forma corta de ⟦2⟧.
+@@ 415b58d4
+## El penúltimo
+@@ afd63862
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre de esta persona aparece allí dieciséis veces.
+@@ 5372769e
+El nombre solo nos llega por el eslavo eclesiástico, a través de un griego perdido. ==No se le puede atribuir ningún número de Strong==, y no se puede dar ninguna forma hebrea absoluta sin inventarla.
+@@ 68a93564
+Su línea: ⟦1⟧, su padre; ⟦2⟧, su hijo.
+@@ b5b8a873
+Un hombre también lo lleva.
+@@ 0c31e611
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre aparece allí dos veces.
+@@ 14362a3a
+- *ve*: una *e* brevísima, casi comida.
+@@ efc959bc
+## El país
+@@ 2e963320
+## El último de los siete
+@@ 361ef310
+## El segundo hijo
+@@ 55ea8b1a
+- ==El texto hebreo== del códice de Leningrado, contado: el nombre aparece allí una sola vez.
+@@ 302903e2
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre aparece allí una sola vez, en ⟦2⟧.
+@@ b87324b8
+(*Yōʾél* / ⟦1⟧) significa «⟦2⟧ es Dios».
+@@ 45916694
+Este nombre solo nos llega por el griego del Nuevo Testamento: Φίλιππος.
+@@ af27e753
+## El que lo lleva
+@@ 74f720cb
+(*Binyāmin* / ⟦1⟧) significa «hijo de la mano derecha».
+@@ ee5fa8fb
+(*Yishshiyyāh* / ⟦1⟧) significa «Yāh prestará». Yāh es una forma corta de ⟦2⟧.
+@@ d8a2fa1f
+==Un solo número, para un nombre que el testigo escribe en varias palabras.== Este
+@@ a7265dfc
+marca el primer segmento con un `+` y da el número al último —
+@@ fe2ddea0
+*Bə-řéʾshīth ⟦1⟧:⟦2⟧*:
+@@ ed2a8d7b
+El `+` dice ==«esta palabra continúa»==, no que haya otro lema.
+@@ eca5d9e0
+## La respuesta
+@@ 87270921
+Su casa: ⟦1⟧, su padre; ⟦2⟧, su abuelo; sus hermanos ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧ y ⟦12⟧.
+@@ e795ee3e
+- ⟦1⟧ y ⟦2⟧;
+@@ b7d8ead4
+## Lo que se sabe de él
+@@ 9c7e42a7
+Este nombre solo nos llega por el griego del Nuevo Testamento: Γάϊος.
+@@ 62c49c58
+Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀλέξανδρος.
+@@ 4d37bb51
+(*Pashḥūř* / ⟦1⟧). No se sabe qué significa este nombre.
+@@ 6ee37a5e
+## Otros que lo llevan
+@@ d22fb3d9
+## El primogénito
+@@ 837e07f8
+Sus hermanas: ⟦1⟧ y ⟦2⟧.
+@@ 23fb42eb
+*QISH* — una sola sílaba.
+@@ 7d484082
+Sus hermanos: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧ y ⟦12⟧.
+@@ b789105e
+Sus hermanos y hermanas: ⟦1⟧, ⟦2⟧, ⟦3⟧ y ⟦4⟧.
+@@ 0c8e59ca
+## La escena
+@@ b637f868
+Sus mujeres: ⟦1⟧ y ⟦2⟧.
+@@ 64a4b753
+(*ʿAzmāwèth* / ⟦1⟧). No se sabe con certeza qué significa este nombre. Se reconoce en él *māwèth*, «la muerte».
+@@ 194e4039
+El nombre es arameo. Se lee en los fragmentos de Qumrán, sin vocales (⟦1⟧Q⟦2⟧, ⟦3⟧Q⟦4⟧). No aparece en ningún libro del texto hebreo: por eso no tiene número.
+@@ 87fa3253
+(*Shāfāt* / ⟦1⟧). El nombre significa «él ha juzgado».
+@@ c799798f
+(*Bāřūkh* / ⟦1⟧) significa «bendito».
+@@ c70a280b
+## Una vocal que vacila
+@@ 59b0e801
+Los otros ríos: ⟦1⟧, ⟦2⟧, ⟦3⟧.
+@@ 3dbb13e4
+Las ciudades de la llanura: ⟦1⟧, ⟦2⟧, ⟦3⟧ y ⟦4⟧.
+@@ f9fec68c
+(*Nāthān* / ⟦1⟧). El nombre significa «él ha dado».
+@@ 4506d1ba
+(*ʾĂvīnādāv* / ⟦1⟧). El nombre significa «mi padre es noble».
+@@ 59ab8b11
+(*Zikhřī* / ⟦1⟧). El nombre se relaciona con el verbo *zākhař*, acordarse.
+@@ 5ddc0e83
+(*Yəhōḥānān* / ⟦1⟧) significa «⟦2⟧ ha mostrado su favor». *Yəhō* es una forma corta de ⟦3⟧.
+@@ 82de537b
+## El quinto hijo
+@@ 8272d432
+|---|---|
+@@ cf04168b
+Su casa: ⟦1⟧, su padre; ⟦2⟧, su abuelo; sus hermanos ⟦3⟧, ⟦4⟧ y ⟦5⟧.
+@@ 026826ac
+## El sexto hijo
+@@ 41d4434c
+Este nombre solo nos llega por el griego del Nuevo Testamento: Ἡρώδης.
+@@ a4334430
+(*Yəhōnāthān* / ⟦1⟧) significa «⟦2⟧ ha dado».
+@@ 1c60692e
+Y el paso por el griego borró lo que querríamos saber: esa lengua ==no tiene ninguna faríngea==, así que la het y la khaf caen en un solo signo, cuando no desaparecen. ⟦1⟧ explica completa esta cadena.
+@@ 999c3d88
+## En medio de la lista
+@@ 8283d090
+(*ʾĔlīʾāv* / ⟦1⟧). El nombre significa «⟦2⟧ es padre».
+@@ 29006825
+(*Yōʾél* / ⟦1⟧). El nombre significa «⟦2⟧ es Dios». *Yō* es una forma corta de ⟦3⟧.
+@@ 1f7dd1bb
+(*ʾAḥyō* / ⟦1⟧). El nombre viene de la palabra *ʾāḥ*, «hermano». Significa «fraterno».
+@@ bee812c7
+(*Maʿăséyāh* / ⟦1⟧) significa «obra de ⟦2⟧». Yāh, al final, es una forma corta de ⟦3⟧.
+@@ 7be73c56
+(*Maʿăséyāh* / ⟦1⟧) significa «obra de Yāh». Yāh es una forma corta de ⟦2⟧.
+@@ b7b221e8
+## Un nombre, dos ortografías
+@@ d233cf5b
+*TSUŘ* — una sola sílaba.
+@@ 2e61d5a5
+(*Tsūř* / ⟦1⟧). El nombre significa «roca».
+@@ b037f62d
+El mismo ⟦1⟧, llevado por otras personas: ⟦2⟧, la primera; ⟦3⟧; ⟦4⟧.
+@@ aea88378
+Su casa: ⟦1⟧, su padre; ⟦2⟧, su abuelo; sus hermanos ⟦3⟧, ⟦4⟧, ⟦5⟧ y ⟦6⟧.
+@@ 9f9e427a
+## Un nombre que muchos llevan
+@@ 928e859d
+(*Bānī* / ⟦1⟧). El nombre viene quizá del verbo *bānāh*, «construir».
+@@ 6eb0656a
+(*Hōdiyyāh* / ⟦1⟧) significa «mi esplendor es Yāh». Yāh es una forma corta de ⟦2⟧.
+@@ a09a960d
+(*ʿĂdāyāh* / ⟦1⟧) significa «⟦2⟧ se ha adornado», como quien se pone una joya.
+@@ 71bbfb43
+(*Maʿăséyāhū* / ⟦1⟧) significa «obra de Yāhū». Yāhū es una forma corta de ⟦2⟧.
+@@ 00725f3b
+## ¿Un hombre o dos?
+@@ a5f99699
+(*Məshullām* / ⟦1⟧). No se sabe exactamente qué significa este nombre.
+@@ cec47ffd
+*ʿUTS* — una sola sílaba.
+@@ 3c5248cb
+## Lo que el griego hizo con él
+@@ 2cd83cdc
+## El abuelo
+@@ 553be8a5
+## El padre de un jefe
+@@ e5055718
+(*Nəthanʾél* / ⟦1⟧) significa «⟦2⟧ ha dado». ⟦3⟧ es un nombre de Dios.
+@@ f7c873fa
+*ʿEŘ* — una sola sílaba.
+@@ e949241e
+## El rey de Shoməřōn
+@@ 09d273cb
+(*ʾĔlīʿèzèř* / ⟦1⟧) significa «Dios es auxilio».
+@@ 90f7dcb5
+## Lo que pasa allí
+@@ e2f9c1c7
+## Entre dos nombres
+@@ 987c7ca9
+## Un nombre escrito de dos maneras
+@@ bbf4d7f6
+(*ʾÈlnāthān* / ⟦1⟧) significa «⟦2⟧ ha dado». ⟦3⟧ es un nombre de Dios.
+@@ 8e60cc8c
+## Fuera de la Biblia
+@@ 206ef93d
+## El jefe de Zəvūlun
+@@ c9cd666e
+## El último de la lista
+@@ 0682b3bd
+(*Ḥashshūv* / ⟦1⟧) significa «atento», el que piensa en los demás.
+@@ c8c41acf
+(*ʿAvdī* / ⟦1⟧) significa «siervo de Yāh». Yāh es una forma corta de ⟦2⟧.
+@@ 2586f53a
+(*ʿOvadyāh* / ⟦1⟧) significa «siervo de Yāh». *Yāh* es una forma corta de ⟦2⟧.
+@@ 1e77da00
+(*Yōvāv* / ⟦1⟧). No se sabe qué significa este nombre.
+@@ 5aee4e98
+## Dos hermanos con casi el mismo nombre
+@@ 75a43cb6
+## El regreso
+@@ 9c0587b7
+## Lo que su padre dice de él
+@@ 96978d9e
+*ḤUŘ* — una sola sílaba.
+@@ c616383a
+(*Yōḥānān* / ⟦1⟧) significa «⟦2⟧ ha mostrado su favor». *Yō* es una forma corta de ⟦3⟧.
+@@ 7f5757eb
+(*Yōzāvād* / ⟦1⟧) significa «⟦2⟧ ha dado». *Yō* es una forma corta de ⟦3⟧.
+@@ a6a1587a
+## El tercer hermano
+@@ 2192aac0
+(*Yaḥath* / ⟦1⟧): no se sabe qué significa este nombre.
+@@ 2e7afba1
+*BEN* — una sola sílaba.
+@@ 117af78b
+Su casa: ⟦1⟧, su padre; ⟦2⟧, su abuelo; sus hermanos ⟦3⟧ y ⟦4⟧.
+@@ 7887189a
+El Nuevo Testamento está en griego y solo escribe este nombre así: Μαρία. El hebreo que se da aquí es el nombre que está detrás.
+@@ 5702d04f
+(*Binnūy* / ⟦1⟧) significa «construido», del verbo *bānāh*, construir.
+@@ fda14c79
+(*ʿĂzařyāh* / ⟦1⟧). El nombre significa «*Yāh* ha ayudado». *Yāh* es una forma corta de ⟦2⟧.
+@@ c2883c24
+(*Yaḥăzīʾél* / ⟦1⟧) significa «⟦2⟧ ve». ⟦3⟧ es un nombre de Dios.
+@@ 6dafe041
+*BEN ha-DAD* — el acento va en las sílabas en mayúsculas.
+@@ 8d84f3b6
+## El sorteo
+@@ 44ce5ea1
+## Una letra de diferencia
+@@ 425a5ce3
+(*ʿUzzī* / ⟦1⟧) se relaciona con *ʿoz*, la fuerza.
+@@ 56907bc0
+(*Yəhūdāh* / ⟦1⟧). Cuando Léʾāh da este nombre a su hijo, lo relaciona con el verbo alabar: «*Esta vez, alabaré a ⟦2⟧*» (⟦3⟧).
+@@ 17aa55e4
+(*Řèqèm* / ⟦1⟧). El nombre viene probablemente de un verbo que significa «bordar», mezclar hilos de colores.
+@@ 45bad5db
+## Un hombre de Givʿōn
+@@ eb66ee84
+## El más antiguo de la lista
+@@ 25a812df
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. El nombre aparece allí tres veces: ⟦2⟧, ⟦3⟧ y ⟦4⟧.
+@@ af689c09
+    ⟦1⟧[⟦2⟧+] ⟦3⟧[⟦4⟧]
+@@ 49df5006
+(*Zavdī* / ⟦1⟧). El nombre viene de una palabra que significa «regalo».
+@@ 152ba23f
+(*Malkiyyāh* / ⟦1⟧) significa «Yāh es mi rey». *Yāh* es una forma corta de ⟦2⟧.
+@@ b5fbb5e1
+## Lo que hace
+@@ cf6617ce
+El hombre cuyo nombre lleva: ⟦1⟧.
+@@ ea4e9fdf
+## Un versículo difícil
+@@ d1aeacc3
+(*ʿOmřī* / ⟦1⟧). No se sabe bien qué significa este nombre.
+@@ acd483a4
+## La primera vez
+@@ 567f64c2
+(*Yōʾāḥ* / ⟦1⟧) significa «⟦2⟧ es hermano».
+@@ 03afc995
+## Ante el rey
+@@ 4c7d7b22
+El nombre solo nos llega por el eslavo eclesiástico, a través de un griego perdido. No hay ninguna forma hebrea atestiguada, y no se le puede atribuir ningún número.
+@@ 2d6c8e85
+(*ʾĂḥīmaʿats* / ⟦1⟧). El nombre significa «mi hermano es ira».
+@@ 6c006947
+(*Shəmaʿyāh* / ⟦1⟧). El nombre significa «Yāh ha oído». *Yāh* es una forma corta de ⟦2⟧.
+@@ aef11abf
+(*Nāḥāsh* / ⟦1⟧). Es la palabra hebrea para «serpiente».
+@@ dcf3e55f
+*pa-ḤATH mo-ʾAV* — el acento va en las sílabas en mayúsculas.
+@@ a1b4f04d
+(*Zəkhařyāhū* / ⟦1⟧) significa «Yāhū se ha acordado», de *zākhař*, acordarse. *Yāhū* es una forma corta de ⟦2⟧.
+@@ 70f8f977
+(*Nādāv* / ⟦1⟧). El nombre significa «generoso», «noble».
+@@ 25a6c499
+Su rey: ⟦1⟧.
+@@ 435d9a09
+(*Mattanyāh* / ⟦1⟧) significa «don de Yāh». *Yāh* es una forma corta de ⟦2⟧.
+@@ aaeba28a
+## Después de él
+@@ 44f67595
+## El último de los cuatro
+@@ 625cc893
+lleva este nombre, y la ficha lo declara en vez de callarse.
+@@ d192d655
+(*ʾĔlīʿèzèř* / ⟦1⟧) significa «⟦2⟧ es auxilio». ⟦3⟧ es un nombre de Dios.
+@@ f788fb4e
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. Los ⟦2⟧ usos se han leído allí uno por uno.
+@@ e7c23155
+(*Shəvanyāh* / ⟦1⟧). No se sabe exactamente qué significa este nombre. Termina en Yāh, una forma corta de ⟦2⟧.
+@@ d04eaa74
+(*Řəḥūm* / ⟦1⟧) significa quizá «compasión», o «dulzura».
+@@ ba38575c
+- ==El texto hebreo== del códice de Leningrado, hacia el año ⟦1⟧. La palabra aparece allí ⟦2⟧ veces, ⟦3⟧ de ellas en el *Génesis*, contadas una por una.
+@@ cced0a37
+(*Ḥăshavyāh* / ⟦1⟧) significa «Yāh ha tenido en cuenta». *Yāh* es una forma corta de ⟦2⟧.
+@@ 38cd11d4
+*ŘAM* — una sola sílaba.
+@@ a66636d7
+(*ʾÈlqānāh* / ⟦1⟧). El nombre significa «⟦2⟧ ha creado», o «⟦3⟧ ha adquirido». El verbo hebreo tiene los dos sentidos.
+@@ 19158553
+(*ʾĔlīʾél* / ⟦1⟧) significa «⟦2⟧ es Dios», o «mi Dios es Dios». La misma palabra está dos veces.
+@@ ad88eeae
+(*Shəkhanyāh* / ⟦1⟧) significa «Yāh ha establecido su morada». Yāh es una forma corta de ⟦2⟧.
+@@ 31b10d77
+(*ʿĪřāʾ* / ⟦1⟧). No se sabe con certeza qué significa este nombre.

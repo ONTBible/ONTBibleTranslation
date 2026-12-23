@@ -1,0 +1,1122 @@
+@@ 7e47244f
+# ʾAvřāhām
+@@ 7a2b482e
+Il a quatre-vingt-dix-neuf ans quand on lui change son nom. « *On ne t'appellera plus [[ʾAvřām]] ; ton **shém** sera ʾAvřāhām, car je te fais père d'une multitude de* **gōyim** » (*Genèse* 17:5).
+@@ 8b65b590
+Le verset explique lui-même le nom (*ʾAvřāhām* / אַבְרָהָם) en jouant sur les sons : *ʾav*, le père, et *hămōn*, ==la multitude==. *ʾAvřām* parlait d'un père élevé. Le nouveau nom parle de ceux qui viendront. Les savants discutent l'origine exacte du mot ; ==le sens que le récit lui donne, lui, est clair==.
+@@ 9216523f
+Imagine-le le lendemain. On l'appelle depuis l'autre bout du camp : « Père d'une multitude ! » Et il n'a qu'un fils, [[Yishmaʿeʾl|Yishmāʿéʾl]], né de [[Hāgāř]], la **shifḥāh**. ==Chaque fois qu'on le nomme, on dit ce qui n'est pas encore là.== [[Yitsḥaq|Yitsḥāq]] naîtra un an plus tard (*Genèse* 21:5).
+@@ 85fdee8c
+Le même jour, [[Sarai|Sāřay]] sa **ʾishshāh** devient [[Sāřāh]].
+@@ b365a648
+## Le signe entré dans la chair
+@@ 13443a69
+Avec le nom vient la **mīlāh**. Le signe de la **Bəřīth** n'est pas gravé sur une pierre. ==Il est marqué dans le corps==, à l'endroit d'où viendra la descendance promise.
+@@ fe7349ca
+Il le fait ce jour-là, et pas seul. Tous les hommes de sa maison le reçoivent avec lui, « *celui qui est né dans la maison et celui qu'on a acheté à un étranger* » (*Genèse* 17:27). La **Bəřīth** passe par la maison entière, ==jusqu'à l'esclave venu d'ailleurs==.
+@@ af408574
+## Celui qui parle au juge
+@@ 4187794c
+**YHWH** va regarder [[Sedom|Sədom]] de près, et il ne veut pas le lui cacher (*Genèse* 18:17). ʾAvřāhām s'approche. S'il y a cinquante **tsaddīqīm** dans la ville, vas-tu l'emporter quand même, « *et ne pas épargner le lieu à cause des cinquante ?* » (*Genèse* 18:24).
+@@ 3771281f
+Et il dit la phrase qu'on n'oublie pas : « *le **shofét** de toute la terre ne fera-t-il pas le **mishpāt** ?* » (*Genèse* 18:25).
+@@ f512becf
+Puis il descend, marche après marche. Quarante-cinq. Quarante. Trente. Vingt. Dix. Chaque fois il s'excuse, et chaque fois il recommence. ==Il demande deux choses à la fois== : que le **tsaddīq** ne meure pas avec le **řāshāʿ**, et que quelques-uns suffisent à sauver tous les autres. **YHWH** dit oui jusqu'à dix, et personne ne le blâme d'avoir parlé.
+@@ 45d230d0
+## Un homme, pas une statue
+@@ f77088ce
+Deux fois, il fait passer sa **ʾishshāh** pour sa sœur, parce qu'il a peur qu'on le tue pour la lui prendre (*Genèse* 12:12-13 ; 20:2, 11). Le corpus le raconte sans l'excuser.
+@@ 4ce74493
+C'est pourtant de lui qu'il est écrit qu'il s'est appuyé sur **YHWH**, et que cela lui fut compté comme **tsədāqāh** (*Genèse* 15:6). Il portait encore son premier nom. L'**ʾĕmūnāh** n'est pas une bonne note donnée à un homme sans défaut. ==C'est le poids d'un homme posé sur celui qui le porte.==
+@@ aa737a1d
+Ce qu'il était : [[ʾAvřām]].
+@@ 7234a2d8
+Sa maison : [[Sāřāh]] sa **ʾishshāh**, [[Hāgāř]] la **shifḥāh**, [[Yishmaʿeʾl|Yishmāʿéʾl]] et [[Yitsḥaq|Yitsḥāq]].
+@@ 630e8132
+Sa ligne : il descend de [[Shem-fils-de-Noaḥ|Shém]] par [[ʿEver|ʿÉvèř]].
+@@ a6d4f65c
+Ce que son **shém** touche : la **Bəřīth**, la **mīlāh**, **ʾÉl Shadday**, le **mishpāt**, l'**ʾĕmūnāh** et la **tsədāqāh**.
+@@ 1c09c389
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom ʾAvřāhām y paraît 175 fois, dont 133 dans la *Genèse*.
+@@ db9f0a43
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אַבְרָם. ʾAvřām y est rendu par « père élevé ». Pour ʾAvřāhām, il voit dans *Genèse* 17:5 un jeu de mots avec *hămōn*, et rapporte plusieurs explications sans en retenir une comme sûre.
+@@ a4949837
+# Sāřāh
+@@ e61b4bff
+(*Sāřāh* / שָׂרָה), ==la princesse, celle qui a rang de chef==. C'est le féminin de **sař**.
+@@ c2c65201
+Avant, elle s'appelait [[Sarai|Sāřay]]. **ʾĔlohīm** change son nom en même temps que celui de son **ʾīsh** : « *tu ne l'appelleras plus [[Sarai|Sāřay]], car Sāřāh est son nom* » (*Genèse* 17:15).
+@@ 3df02e09
+Que change une lettre ? On a souvent entendu dans *Sāřay* « *ma* princesse », celle de quelqu'un ; et dans *Sāřāh* « *la* princesse », tout court. D'autres pensent que *-ay* est une vieille fin de mot féminine, et que les deux noms disaient la même chose. Le texte ne l'explique pas. Il dit ce qui en sort : « *elle deviendra des **gōyim**, des rois de peuples viendront d'elle* » (17:16).
+@@ 41f62904
+## Celle qui rit
+@@ 12936955
+Il fait chaud. Trois **ʾănāshīm** sont arrivés aux chênes de [[Mamřéʾ]], et ils mangent sous l'arbre. L'un demande : « *où est Sāřāh, ta **ʾishshāh** ?* » Elle est là, à l'entrée de la tente, derrière lui. ==Elle écoute.==
+@@ be8f1fab
+Il annonce un fils. Alors elle rit, mais au-dedans, sans bruit : « *après que je me suis usée, j'aurais encore du plaisir ? Et mon maître est vieux* » (*Genèse* 18:12). Ce n'est pas une moquerie. C'est une femme qui connaît son corps.
+@@ ca6d2159
+La voix demande pourquoi elle a ri. Elle a peur, elle nie : « *je n'ai pas ri* ». Et on lui répond seulement : « *si, tu as ri* » (18:15). ==Pas de punition. Le rire est gardé.==
+@@ f03b1921
+Quand l'enfant naît, on l'appelle [[Yitsḥāq]], *il rit*. Et elle rit encore, cette fois tout haut : « **ʾĔlohīm** *m'a fait un rire ; quiconque l'apprendra rira avec moi* » (21:6).
+@@ b95c438a
+## Une tombe à elle
+@@ ae34ac51
+Elle meurt à cent vingt-sept ans, à [[Ḥèvřōn]] (*Genèse* 23:1-2). [[ʾAvřāhām]] la pleure. Puis il se lève, et il négocie.
+@@ d4fd38b0
+Il est étranger, il n'a pas un coin de terre. On lui offre une grotte pour rien. Il refuse, il pèse quatre cents sicles d'argent devant tout le monde, et le champ de Makhpélāh est à lui. ==Le premier morceau du pays promis qu'il achète, c'est pour l'y coucher, elle.==
+@@ 585eb818
+Longtemps après, un prophète dira aux découragés : « *regardez vers [[ʾAvřāhām]] votre père, et vers Sāřāh qui vous a enfantés* » (*Ésaïe* 51:2).
+@@ aa29a301
+Ce qu'elle était : [[Sarai|Sāřay]].
+@@ b9c1548a
+Sa maison : [[ʾAvřāhām]] son **ʾīsh**, [[Yitsḥāq]] son fils, [[Hāgāř]] et [[Yishmāʿéʾl]] qu'elle fait renvoyer.
+@@ 1403e634
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît trente-huit fois. Hors de la *Genèse*, on ne le lit qu'en *Ésaïe* 51:2.
+@@ 26eeafe4
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שָׂרָה : « *princesse* ».
+@@ 6f9f4f60
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 295 : *Sāřay* et *Sāřāh*, et la vieille fin de mot féminine.
+@@ 4b3a8e7f
+- [*Encyclopaedia Judaica*, « Sarah »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sarah) : les sens proposés pour le nom, et l'achat de la tombe dans les formes.
+@@ cee88685
+# Hāgāř
+@@ 524ff6ef
+Le texte n'explique pas ce nom, alors qu'il explique celui de son fils. On ne sait pas avec certitude ce qu'il veut dire.
+@@ 1e2d9c23
+On le rapproche souvent d'un verbe arabe, *hajara*, ==partir, quitter un lieu pour un autre==. Hāgāř serait alors ==celle qui s'en va==. L'idée est belle, parce que le récit la montre deux fois sur la route du désert. Mais ce n'est qu'un rapprochement : la Bible n'emploie jamais ce verbe.
+@@ c0cc7d56
+Un lecteur de l'hébreu entend aussi *géř* (גֵּר), ==l'étranger qui réside== dans un pays sans y avoir de terre. Le mot vient d'être posé juste avant, quand **YHWH** annonce à ʾAvřām que sa descendance sera *géř* « *dans une terre qui n'est pas à eux* » (Genèse 15:13). C'est un écho pour l'oreille, non une étymologie.
+@@ 9e6bf8e2
+## Ce qu'elle est dans la maison
+@@ 762be4b1
+Elle est **shifḥāh** — attachée à la sphère de [[Sarai|Sāřay]], et c'est cette appartenance qui la rend disponible pour ce qui va se passer. Elle ne change pas de travail quand on la donne à ʾAvřām : elle ==change de sphère==. L'enfant qu'elle portera doit compter pour la maîtresse : « *peut-être serai-je bâtie par elle* », dit Sāřay (Genèse 16:2).
+@@ cdeddc16
+Le droit de Babylone connaît ce cas, et même ce qui suit. Une loi de Hammurabi prévoit qu'une épouse donne sa servante à son mari, que celle-ci ait des enfants, puis ==se mette au rang de sa maîtresse==. La maîtresse ne pourra pas la vendre, mais elle pourra la remettre parmi les servantes.
+@@ 08f833ee
+C'est ce qui arrive ici. Elle conçoit, et la hiérarchie se retourne : sa maîtresse ==devient légère== à ses yeux (16:4), elle perd de la **kāvōd**. [[Sarai|Sāřay]] la courbe (16:6), et le verbe est **ʿānāh**, ==celui-là même qui dira l'oppression de Yisřāʾél en [[Mitsřayim]]== (15:13 ; Exode 1:11-12). L'écho est construit à l'envers : la Mitsřīth est affligée par la maison de la promesse avant que la maison de la promesse ne le soit par [[Mitsrayim|Mitsřayim]].
+@@ 9ba341a9
+Et elle s'enfuit.
+@@ 6583ef1e
+## Celle qui nomme YHWH
+@@ bc05d9e5
+Le **malʾākh** de **YHWH** la trouve près d'une source, sur la route de Shūř (16:7). C'est la première fois que la Torah montre un **malʾākh**. Il ne vient pas auprès d'ʾAvřām, qui a la promesse, ni auprès de [[Sarai|Sāřay]], qui a la maison. ==Il vient auprès d'elle, qui n'a rien==.
+@@ fd9cad75
+Il l'appelle par son nom et par son statut, **shifḥāh** de [[Sarai|Sāřay]], et lui demande d'où elle vient et où elle va. Elle répond qu'elle fuit.
+@@ c086018f
+Puis elle fait ce que personne n'a fait avant elle dans ce récit : ==elle donne un nom à **YHWH**==. « *Et elle appela le* **Shém** *de* **YHWH** *qui lui parlait : Tu es* **ʾÉl Řŏʾī** », l'**ʾÉl** qui me voit (16:13).
+@@ e403ac65
+D'autres nommeront un lieu ou un autel d'après ce que **YHWH** a fait pour eux : ʾAvřāhām sur la montagne (Genèse 22:14), Moshèh après la bataille (Exode 17:15), Gidʿōn (Juges 6:24). Elle, ==c'est lui qu'elle nomme==. Et le texte l'écrit sans commenter : une servante étrangère, au bord d'une source, a dit son nom à celui qui la voyait.
+@@ 34bb634a
+## La seconde route
+@@ b4e85e1b
+Le récit la remet au désert quelques chapitres plus loin, avec son fils et une outre vide (Genèse 21). L'eau est finie. Du **shāmayim**, le **malʾākh** de **ʾĔlohīm** l'appelle encore, et cette fois il ne dit que son nom : « *Qu'as-tu, Hāgāř ? Ne crains pas* » (21:17). Le statut n'est plus dans l'appel.
+@@ 527718aa
+Sa maison : [[Sarai|Sāřay]] dont elle est la **shifḥāh**, [[ʾAvřāhām]], et [[Yishmaʿeʾl|Yishmāʿéʾl]] son fils dont le **shém** dit *ʾÉl entend*.
+@@ 6c2ee1ed
+Ce que son **shém** touche : **ʾÉl Řŏʾī** qu'elle nomme, le **malʾākh** qui la trouve, le *géř* dont elle porte la condition, et [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay řoʾī]], le puits du Vivant qui me voit.
+@@ fd07ae83
+- ==Le texte hébreu== du codex de Leningrad. Le nom paraît douze fois, toutes dans la Genèse, aux chapitres 16, 21 et 25.
+@@ f031a0b4
+- [Robert Francis Harper, *The Code of Hammurabi, King of Babylon*](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29), 1904, lois 144 à 146. C'est la loi 146 qui parle de la servante montée au rang de sa maîtresse.
+@@ cb395790
+- Eliezer Ben-Yehuda, *Dictionnaire de la langue hébraïque ancienne et moderne*, à l'entrée *hgr*. Il rapproche le verbe arabe et tient le lien avec le nom pour probable.
+@@ 5bd67259
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée *Hāgāř*. Le lexique ne donne aucun sens pour ce nom.
+@@ 13b1aa73
+# Yitsḥāq
+@@ 7fa07ac3
+(*Yitsḥāq* / יִצְחָק), du verbe *tsāḥaq* (צָחַק), ==rire==. ==Il rit.==
+@@ d2846d83
+## Un nom fait de tous les rires
+@@ 2e7f7796
+Son nom est choisi avant sa naissance (*Genèse* 17:19), et on rit autour de lui à chaque page.
+@@ 383369e1
+- Son père rit le premier. On lui annonce un fils à cent ans, et [[ʾAvřāhām]] tombe la face contre terre, et rit (17:17).
+@@ 20c5f23f
+- Sa mère rit ensuite. [[Sāřāh]] écoute, à l'entrée de la tente. Elle rit en silence, puis elle dit que non (18:12-15).
+@@ bde8bf50
+- À sa naissance, elle rit pour de bon : « *quiconque l'apprendra rira avec moi* » (21:6).
+@@ 0b2050e5
+Doute, étonnement, joie : le texte ne trie pas. ==Il met tous ces rires dans un seul nom==, et chaque fois qu'on appelle l'enfant, on les entend.
+@@ 702ec059
+Plus tard, le mot joue encore. Un roi regarde par la fenêtre et voit [[Yitsḥāq]] *mətsaḥéq*, en train de rire et de jouer avec Řivqāh. Il comprend aussitôt qu'elle n'est pas sa sœur (26:8).
+@@ badb4f8e
+## Un homme de puits
+@@ 9265ecfb
+Sa vie est plus calme que celle de son père. Il ne quitte pas le pays. Il sème à [[Gerar|Gəřāř]] pendant une famine, et récolte cent fois ce qu'il a semé (26:12). Il rouvre les puits que son père avait creusés, et qu'on avait bouchés (26:18). ==Il redonne de l'eau à ce qu'on lui a laissé.==
+@@ 448a8953
+Et quand [[ʾAvřāhām]] meurt, il l'enterre à Makhpélāh, avec [[Yishmāʿéʾl]] (25:9). Ce jour-là, les deux frères sont ensemble.
+@@ 8d98d76d
+Sa maison : [[ʾAvřāhām]] son père, [[Sāřāh]] sa mère, [[Yishmāʿéʾl]] son frère. Son fils : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
+@@ a38a29ae
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît cent huit fois sous cette forme. Quatre autres fois, on l'écrit *Yisḥāq*, avec un autre *s*, comme en *Amos* 7:9.
+@@ 68b90f25
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יִצְחָק : « *il rit* ».
+@@ 26ecb7d8
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 295 : le nom expliqué trois fois par le rire, en *Genèse* 17, 18 et 21.
+@@ 6b3530a8
+# Moshèh
+@@ 07ab7a9d
+## Un nom tiré de l'eau
+@@ bdbdd46c
+Le roi de [[Mitsřayim]] a ordonné de jeter au fleuve tous les garçons qui naissent. Une mère cache le sien trois mois. Puis elle prend une caisse de papyrus, elle la bouche avec du bitume et de la poix, elle y couche l'enfant, et elle la pose dans les roseaux (*Exode* 2:3).
+@@ c6bfd9f1
+La fille du roi le trouve. Quand il a grandi, il devient son fils, et ==c'est elle qui le nomme== : (*Moshèh* / מֹשֶׁה), « *parce que je l'ai tiré des eaux* » (2:10).
+@@ b9cffec8
+*Māshāh*, en hébreu, c'est ==tirer hors de l'eau==. Mais regarde la forme du nom : elle ne dit pas « celui qu'on a tiré ». Elle dit ==« celui qui tire »==. Un jour, il fera sortir de l'eau tout un peuple. *Ésaïe* se souviendra de « *celui qui les fit monter de la mer* » (63:11).
+@@ c5d9ce1d
+## Et en égyptien ?
+@@ 609e0abf
+Celle qui parle est une princesse de [[Mitsřayim]]. Beaucoup de savants pensent que le nom est égyptien, de *mes*, ==« enfant », « fils »==.
+@@ 6b37f8d2
+Les deux peuvent tenir ensemble : un nom de là-bas, ==que l'hébreu a entendu à sa façon==.
+@@ a85664a2
+## Il ne voulait pas y aller
+@@ fa262471
+Devant le buisson qui brûle, **YHWH** l'appelle, et il cherche des excuses. Je ne suis pas un homme de paroles, dit-il, « *j'ai la bouche lourde et la langue lourde* » (*Exode* 4:10). Et pour finir : envoie qui tu voudras (4:13).
+@@ 1ec2e0b9
+==Il a quatre-vingts ans quand il parle à Pařʿoh== (7:7).
+@@ b908f313
+*Nombres* dira qu'il était le plus **ʿānāw**, le plus courbé de tous les hommes (12:3). Et il a payé cher. Un jour, au désert, **YHWH** lui dit de ==parler== au rocher pour qu'il donne de l'eau. Il le ==frappe==, deux fois. L'eau sort, mais il n'entrera pas dans le pays (*Nombres* 20:8-12).
+@@ d4b554ed
+## La face et le dos
+@@ 0d62cbad
+Il demande : « *fais-moi voir ta **kāvōd*** ». La réponse est que personne ne peut voir la face de **YHWH** et vivre. Mais il y a une place près de lui, sur le rocher. **YHWH** l'y mettra, le couvrira de sa main, et passera. « *Tu me verras de dos* » (*Exode* 33:18-23).
+@@ 0b66fe7a
+Ce n'est pas un refus. ==C'est une main qui protège.==
+@@ c063fa4e
+Le même livre dit pourtant que **YHWH** lui parlait « *face à face, comme un homme parle à son ami* » (33:11). ==Les deux phrases sont dans la même page==, et le texte les laisse là.
+@@ acc83b69
+## Personne ne sait où il est
+@@ 9207bf8e
+Il meurt au pays de [[Mōʾāv]], à cent vingt ans, l'œil encore clair. Il a vu le pays de loin. Il est enterré dans une vallée, et « *personne n'a connu son tombeau, jusqu'à ce jour* » (*Deutéronome* 34:6-7).
+@@ 01f9b1df
+« *Il ne s'est plus levé en Yisřāʾél de **nāvīʾ** comme Moshèh, que **YHWH** a connu face à face* » (34:10).
+@@ 2a84d006
+**nāvīʾ**, ce qu'il est. **kāvōd**, ce qu'il demande à voir. **ʿānāw**, ce que l'on dit de lui. Le [[Sinai|Sīnay]], où il monte. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], qui fera entrer le peuple à sa place.
+@@ 3274731a
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Son nom y paraît sept cent soixante-six fois, et le verbe *māshāh* trois fois seulement.
+@@ fabc30e7
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מֹשֶׁה, pour l'origine égyptienne, qu'ils disent probable.
+@@ 2b564153
+- ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, à l'entrée משׁה, pour « tirer hors de l'eau ».
+@@ f963eb48
+# Miřyām, sœur de Moshèh
+@@ f836dd61
+(*Miřyām* / מִרְיָם) — ==le texte ne l'explique pas==, et personne n'a pu établir ce qu'il veut dire. On en a proposé beaucoup de lectures :
+@@ 86121f10
+- ==l'aimée== — un nom de [[Mitsřayim]], *mery*, « aimée ». C'est possible, sans plus. Le nom de son frère [[Moshèh]] vient peut-être aussi de là ;
+@@ 5186154c
+- ==le don== — c'est l'avis de l'assyriologue Wolfram von Soden ;
+@@ c779737b
+- ==la rébellion== — *məřī* (מְרִי), se dresser contre ;
+@@ e16193e0
+- ==l'amère== — *mař* (מַר). C'est la lecture des anciens maîtres : elle porterait l'amertume de la servitude. Voir [[Māřāh]], la source amère, où le peuple arrive juste après son chant (*Exode* 15:23).
+@@ 3450a1a0
+L'ONT ne tranche pas.
+@@ cd46142c
+==C'est le même **shém**== que porteront, des siècles plus tard, la mère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et plusieurs femmes des *Bəsōřōth*. Le français en a fait deux noms (Myriam, Marie) ; l'hébreu n'en a qu'un, et la Septante l'écrivait déjà Μαριαμ, comme *Luc* le fera presque toujours.
+@@ c7d69bb0
+## La sœur de Moshèh et d'ʾAhăřon
+@@ d70e7b5b
+Un enfant est posé sur le fleuve. Sa sœur se tient à distance, « *pour savoir ce qu'on lui ferait* » (*Exode* 2:4). ==Le texte ne la nomme pas.== Josèphe et la tradition y voient Miřyām, et c'est vraisemblable — *Nombres* 26:59 ne donne à Moshèh et ʾAhăřon qu'une sœur, elle. Mais la Torah ne fait pas le lien.
+@@ 36a63c65
+Son nom paraît pour la première fois de l'autre côté de la mer. Les eaux sont retombées. « *Miřyām la nəvīʾāh, sœur d'ʾAhăřon, prit le tambourin dans sa main, et toutes les femmes sortirent derrière elle, avec des tambourins et des danses* » (*Exode* 15:20).
+@@ 71404b1a
+==C'est la première femme que le corpus appelle *nəvīʾāh*==, le féminin de **nāvīʾ**. Et elle ne chante pas seule : elle ==leur répond== (*wa-taʿan lāhèm*). Le « leur » est au masculin : il peut viser tout le peuple qui vient de chanter, et pas seulement les femmes. La réponse tient en une ligne — « *chantez à* **YHWH**, *car il s'est élevé, élevé ; le cheval et son cavalier, il les a jetés dans la mer* » (*Exode* 15:21).
+@@ d1850f80
+## La parole contre son frère
+@@ b92d9eb3
+*Nombres* 12:1 commence par un verbe ==au féminin singulier== : *wa-tədabbéř Miřyām wə-ʾAhăřon* — « Miřyām parla, et ʾAhăřon ». C'est elle qui ouvre. Le prétexte est la femme kushite de Moshèh. La vraie question vient ensuite : « *est-ce seulement par Moshèh que* **YHWH** *a parlé ? N'a-t-il pas parlé aussi par nous ?* » (*Nombres* 12:2). Et le texte place ici sa phrase sur Moshèh, **ʿānāw** plus que tout l'**ʾĀdām** sur la face de l'**ʾădāmāh** (12:3).
+@@ b727dc11
+Quand la nuée se retire de la tente, Miřyām est blanche comme la neige. Moshèh crie une prière de cinq mots : *ʾÉl nāʾ řəfāʾ nāʾ lāh* — « **ʾÉl** *— je t'en prie, guéris-la, je t'en prie* » (12:13). Elle reste sept jours hors du camp.
+@@ 05af7f95
+Et le verset qui suit dit ce qu'elle était pour ce peuple : « *et le peuple ne partit pas, jusqu'à ce que Miřyām fût réintégrée* » (12:15). ==Tout le camp attend une femme.==
+@@ a75ec1c0
+## Sa mort, et ce qui manque aussitôt
+@@ fb69f6db
+Elle meurt à [[Qādésh]] et y est enterrée (*Nombres* 20:1). Le verset suivant commence ainsi : « *et il n'y eut pas d'eau pour la ʿédāh* ». ==Le texte pose les deux phrases côte à côte et ne dit rien d'autre.== Le Talmud en a tiré un puits qui suivait le peuple au désert, à cause des mérites de Miřyām. Le texte, lui, ne fait que les mettre ensemble.
+@@ c1e72358
+Le corpus se souvient d'elle deux fois encore : « *souviens-toi de ce que* **YHWH** *ton* **ʾĔlohīm** *a fait à Miřyām en chemin* » (*Deutéronome* 24:9), et « *j'ai envoyé devant toi Moshèh, ʾAhăřon et Miřyām* » (*Michée* 6:4). Trois noms, ==sur le même rang==. Et les *Divřé ha-Yāmīm* la comptent parmi les enfants d'ʿAmřām, avec ses deux frères (*1 Chroniques* 5:29 (6:3)).
+@@ 7dcceff4
+Le même **shém**, porté par d'autres : [[Miryam-mère-de-Yeshuaʿ|Miřyām, mère de Yéshūaʿ]], [[Miryam-de-Beit-Anyah|Miřyām de Béth-ʿAnyāh]], [[Miryam-de-Migdal|Miřyām de Migdāl]]. Les *Bəsōřōth* en nomment d'autres encore — la mère de Yaʿăqov et de Yose (*Marc* 15:40), une Miřyām au pied de l'exécution (*Jean* 19:25), la mère de Yōḥānān qu'on appelle Mařqūs (*Actes des apôtres* 12:12) —, une Miřyām est saluée par [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romains* 16:6), et une autre paraît dans une généalogie de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 4:17), dans un verset trop obscur pour dire si c'est un homme ou une femme.
+@@ 75cb2ee9
+Sa maison : [[Moshèh]] et [[ʾAhăřon]], ses frères. [[Ḥur-de-Yehudah|Ḥūř]], dont *Yōséf bén Mattithyāhū* (Josèphe) fait son mari. Le lieu de sa mort : [[Qādésh]]. La source amère : [[Māřāh]].
+@@ 1b20271d
+Les autres femmes que le texte hébreu appelle *nəvīʾāh* : [[Devorah|Dəvōřāh]] (*Juges* 4:4), [[Ḥuldāh]] (*2 Rois* 22:14), la femme de Yəshaʿyāhū (*Ésaïe* 8:3) et Nōʿadyāh (*Néhémie* 6:14). **nāvīʾ**, pour ce qu'elle est appelée.
+@@ c653ac03
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dans treize versets, dont douze pour elle.
+@@ 804b6ad3
+- [« Miriam », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/miriam) : le nom peut vouloir dire « *don* » ; le verbe au féminin de *Nombres* 12:1 ; les récits de la tradition.
+@@ 457fb29e
+- [A. J. Maas, *The Name of Mary*, *Catholic Encyclopedia*](https://www.newadvent.org/cathen/15464a.htm), 1912 : les explications proposées, dont l'égyptienne, « *seulement possible* ».
+@@ 900be77e
+- [*Exode Rabbah* 26:1](https://www.sefaria.org/Shemot_Rabbah.26.1), pour l'amertume, et [le Talmud de Babylone, *Taanit* 9a](https://www.sefaria.org/Taanit.9a), pour le puits.
+@@ 3af095b9
+- [Josèphe, *Antiquités juives*](https://www.gutenberg.org/files/2848/2848-h/2848-h.htm), II, 9, 4, et III, 2, 4 : la sœur au bord du fleuve, et Ḥūř son mari.
+@@ d6d17d4b
+Douze des treize versets où le texte hébreu écrit ce nom sont les siens ; le treizième est la Miřyām de la généalogie de Yəhūdāh (*1 Chroniques* 4:17). Le numéro est donc donné ici, et non aux autres Miřyām.
+@@ 3fc53af7
+# Dāwid
+@@ 1b5857af
+(*Dāwid* / דָּוִד) — « David » dans les Bibles françaises. Ses trois consonnes sont celles de *dōd* (*dōd* / דּוֹד), ==le bien-aimé==. C'est le mot du Cantique : « *mon bien-aimé est à moi et je suis à lui, celui qui fait paître parmi les lis* » — *dōdī lī wa-ʾănī lō* (*Cantique* 2:16). Le même mot dit aussi, plus simplement, ==l'oncle== : c'est le *dōd* de [[Shaʾul-fils-de-Qish|Shāʾūl]] qui lui demande où il est allé (*1 Samuel* 10:14).
+@@ 25c7315f
+==Le texte n'explique pas ce nom.== Il raconte pourquoi on a appelé [[Moshèh]], [[Yitsḥāq]] ou [[Shelomoh|Shəlomoh]] ; de celui-ci, il ne dit rien. On le rencontre déjà nommé, le dernier des fils, avec les bêtes. Le lien avec *dōd* est vraisemblable, et il reste discuté ; le texte ne le fait pas.
+@@ a9b862b3
+Il est ==le seul à le porter==. Le texte hébreu écrit ce nom plus de mille fois, et c'est toujours le même homme. Deux orthographes, une seule personne. Les livres de *Samuel* écrivent toujours דָּוִד, et les *Rois* presque toujours ; les *Chroniques*, *Esdras*, *Néhémie* et *Zacharie* écrivent toujours דָּוִיד, avec un *yod* qui note la voyelle. Le nom ne change pas.
+@@ 1c80852f
+## Le berger
+@@ 4e82f2be
+[[Shemuʾel|Shəmūʾél]] arrive à [[Beit-Leḥem|Béth Lèḥèm]] avec une corne d'huile. [[Yishai|Yishay]] fait passer ses fils devant lui, un par un. Le premier est grand, et Shəmūʾél croit l'avoir trouvé. **YHWH** l'arrête : ne regarde ni son apparence ni la **gāvoah** de sa **qōmāh**, car **hā-ʾĀdām** voit ce qui est devant les yeux, ==et **YHWH** voit dans le **lévāv**== (*1 Samuel* 16:7).
+@@ 08843c02
+Sept fils passent, et aucun n'est le bon. « *Reste encore le petit — il est **řoʿèh** avec le petit bétail* » (16:11). On ne s'assiéra pas avant qu'il soit là.
+@@ a6de5e03
+On le fait venir des champs. Shəmūʾél verse l'huile sur lui ==au milieu de ses frères==, et la **řūaḥ** de **YHWH** fond sur lui ==à partir de ce jour== (16:13). Personne ne dit rien. Il retourne aux bêtes.
+@@ 67961daa
+Le berger reste dans ses gestes. Devant Golyāth, il choisit cinq pierres lisses dans le torrent et les met ==dans son **kəlī** de berger== (*1 Samuel* 17:40). Devant [[Shaʾul-fils-de-Qish|Shāʾūl]] tourmenté, il prend le *kinnōř* et joue, et le tourment s'en va (16:23).
+@@ 664f2c24
+## L'oint qui ne touche pas l'oint
+@@ 47249671
+Celui sur qui l'huile a été versée s'appelle *māshīaḥ* (*māshīaḥ* / מָשִׁיחַ) — ==l'oint==. Pendant des années, il y en a deux en même temps : le roi qu'on a oint et qui le poursuit, et le berger qu'on a oint et qui fuit.
+@@ 944b187a
+Dans une grotte, [[Shaʾul-fils-de-Qish|Shāʾūl]] entre, sans savoir que Dāwid y est caché au fond. Les hommes de Dāwid lui disent : c'est le jour. Il coupe seulement le pan du manteau, et ==son **lév** le frappe== aussitôt. Il dit à ses hommes qu'il n'étendra pas la main sur son seigneur, ==parce qu'il est le *māshīaḥ* de **YHWH**== (*1 Samuel* 24:7 (24:6)).
+@@ 2f214b30
+Il sera oint ==trois fois== : par Shəmūʾél à Béth Lèḥèm, par les hommes de Yəhūdāh à [[Ḥèvřōn]] (*2 Samuel* 2:4), par les anciens de Yisřāʾél à Ḥèvřōn encore (5:3). Et le mot que les tribus de [[Yisřāʾél]] lui rapportent ce jour-là reprend son premier métier : « *C'est toi qui feras paître mon peuple* » (5:2). Il a trente ans. Il prend la forteresse de [[Tsiyyōn]], qui devient ==la ville de Dāwid== (5:7), et il règne quarante ans.
+@@ dd9bdb6f
+## La maison promise
+@@ 00e5f2d8
+Il danse devant l'arche ==de toute sa force==, ceint d'un simple éphod de lin (*2 Samuel* 6:14). Puis, installé, il regarde autour de lui : « *Moi, j'habite une maison de cèdre, et l'arche de **ʾĔlohīm** habite sous une toile* » (7:2).
+@@ 6493ba51
+Il veut bâtir. La nuit même, le **dāvāř** de **YHWH** vient à [[Natan-le-naviʾ|Nāthān]] : « *Est-ce toi qui me bâtiras une maison ?* » (7:5). Et il rappelle d'où il l'a pris : ==du pâturage, de derrière les brebis== (7:8).
+@@ 4a94a6bf
+Puis il retourne la phrase. Ce n'est pas Dāwid qui fera une maison à **YHWH** : ==c'est **YHWH** qui fera une maison à Dāwid== (7:11). Le même mot, *bayith*, dit la demeure, le Temple et la lignée — et le chapitre passe de l'un à l'autre sans changer de mot.
+@@ 5c0fce11
+« *Ta maison et ta **mamlākhāh** seront tenues fermes devant toi* », et son trône établi *ʿad-ʿōlām*, jusqu'à l'**ʿōlām** (7:16). *Tenues fermes* traduit *nèʾĕmān*, de la racine de **ʾĕmūnāh** : ce qui porte quand on s'y appuie.
+@@ 7b2e65a7
+## Ce que la maison devient
+@@ b579171d
+Le berger prend l'**ʾishshāh** d'un autre, [[Bat-Shevaʿ|Bath-Shèvaʿ]], et fait tuer son mari. Nāthān vient lui raconter ==une histoire de brebis== : un pauvre n'avait qu'une agnelle, elle mangeait de son pain et dormait contre lui, et le riche l'a prise (*2 Samuel* 12:3). Dāwid s'emporte contre le riche. Nāthān lui dit : « *L'**ʾīsh**, c'est toi* » (12:7).
+@@ cec1a47a
+Il ne se défend pas : *ḥātāʾthī la-YHWH* (*ḥātāʾthī la-YHWH* / חָטָאתִי לַיהוָה) — ==j'ai manqué la cible envers **YHWH**==, le verbe **ḥātāʾ** (12:13). La suite du livre est l'histoire de sa maison qui se déchire — [[ʾAvshālōm]], puis [[ʾĂdoniyyāh]]. Il meurt vieux, et il est enseveli dans la ville de Dāwid (*1 Rois* 2:10). Son fils [[Shelomoh|Shəlomoh]] bâtira la maison qu'il n'a pas bâtie.
+@@ 47727052
+## Ce que les nəvīʾīm en font
+@@ b2543213
+Les **nəvīʾīm** écrivent après lui, et ils gardent son nom pour dire ce qui vient. « *Je relèverai la hutte de Dāwid qui est tombée* » (*Amos* 9:11). Et [[Yeḥezqeʾl|Yəḥèzqéʾl]], près de quatre siècles après sa mort : « *Je ferai se lever sur elles un seul **řoʿèh**, mon serviteur Dāwid ; c'est lui qui les fera paître* » (*Ézéchiel* 34:23). Le texte ne dit pas si c'est l'homme qui revient ou un fils de sa maison qui porte son nom. Il dit ==un berger==.
+@@ 1d29c7e4
+Soixante-treize psaumes portent *lə-Dāwid* en titre. La préposition peut vouloir dire ==de Dāwid, pour Dāwid, à la manière de Dāwid== — le titre ne tranche pas. Ses dernières paroles le nomment lui-même : le **gèvèř** qu'on a fait se lever en haut, ==le *māshīaḥ* de l'**ʾĔlohīm** de Yaʿăqov==, puis *nəʿīm zəmiřōth Yisřāʾél* (*2 Samuel* 23:1). On traduit ces derniers mots ==le doux chantre de Yisřāʾél==, ou ==celui qu'aiment les chants de Yisřāʾél== : l'hébreu porte les deux.
+@@ e562bccb
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y est appelé ==fils de Dāwid==, et la généalogie qui ouvre *Matthieu* le nomme ainsi dès son premier verset (*Matthieu* 1:1). Yōséf monte à [[Beit-Leḥem|Béth Lèḥèm]], ==la ville de Dāwid== (*Luc* 2:4). À la sortie de [[Yeriḥo|Yəřīḥō]], un aveugle assis au bord du chemin, [[Bar-Timai|Bař-Timay]], entend que c'est lui qui passe et crie : « *Yéshūaʿ, fils de Dāwid, aie pitié de moi !* » On le fait taire ; il crie plus fort (*Marc* 10:47-48).
+@@ 9667fb41
+Et Yéshūaʿ lui-même pose la question au Temple : si Dāwid appelle le *māshīaḥ* « mon seigneur » (*Psaumes* 110:1), ==comment est-il son fils ?== (*Marc* 12:35-37). La Bəsōřāh laisse la question ouverte.
+@@ 2baa8a4b
+## Son nom dans la pierre
+@@ 96621523
+En 1993, on a trouvé à Tél Dan, au septentrion du pays, les morceaux d'une stèle de basalte gravée en araméen. Un roi ennemi y raconte ses victoires, et il y nomme *byt dwd* : ==la maison de Dāwid==.
+@@ 69c4babe
+La pierre est du neuvième ou du huitième siècle avant notre ère. Quelques savants ont proposé de lire ces lettres autrement ; la plupart y reconnaissent son nom. Le mot qu'on y lit est celui de *2 Samuel* 7 : ==la maison==.
+@@ 2460d24b
+Sa maison : [[Yishai|Yishay]] son père, [[ʿŌvéd]] et [[Rut|Řūth]] avant lui, [[Mīkhal]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], [[ʾAvshālōm]], [[ʾĂdoniyyāh]], [[Shelomoh|Shəlomoh]].
+@@ 601403b3
+Autour de lui : [[Shemuʾel|Shəmūʾél]] qui l'oint, [[Shaʾul-fils-de-Qish|Shāʾūl]] qui le poursuit, [[Yonatan|Yōnāthān]] qui l'aime, [[Golyat|Golyāth]], [[Yōʾāv]], [[Natan-le-naviʾ|Nāthān]].
+@@ 730040d9
+Ses lieux : [[Beit-Leḥem|Béth Lèḥèm]], [[Ḥèvřōn]], [[Tsiyyōn]], [[Yerushalayim|Yəřūshālayim]].
+@@ 812cead2
+Ce qu'il est : **řoʿèh**, **mèlèkh**. Ceux qui chantent avec lui : [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], [[Yedutun|Yədūthūn]].
+@@ 9583b5bd
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît un peu plus de mille soixante-dix fois. Les deux orthographes ont été comptées livre par livre.
+@@ 26339fe3
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée דָּוִד : « bien-aimé », avec un point d'interrogation, et les soixante-treize titres de psaumes.
+@@ 71908665
+- [« Tel Dan stele », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Tel_Dan_stele) : la stèle, trouvée en 1993 et 1994 par l'équipe d'Avraham Biran, aujourd'hui au Musée d'Israël ; sa date, entre 870 et 750 avant notre ère ; et le débat sur la lecture de *byt dwd*. Les éditeurs du texte sont Avraham Biran et Joseph Naveh.
+@@ 4c89da88
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans l'édition de la Society of Biblical Literature (SBLGNT, 2010) : *Matthieu* 1:1, *Marc* 10:47-48 et 12:35-37, *Luc* 2:4.
+@@ 9bb5cb0b
+# Shəlomoh
+@@ 894c461c
+(*Shəlomoh* / שְׁלֹמֹה) — bâti sur la racine ש־ל־ם, celle de **shālōm** : ce qui est entier, à qui rien ne manque. Le corpus lit lui-même le nom ainsi. Avant la naissance, **YHWH** dit à [[Dāwid]] : son fils sera un **ʾīsh** de repos, ==car Shəlomoh sera son nom, et je donnerai **shālōm** et tranquillité à Yisřāʾél en ses jours== (*1 Chroniques* 22:9).
+@@ c2054546
+Une autre lecture a été proposée, à partir du verbe de la même racine, *shillém* — ==restituer, compenser==. L'enfant naît après la mort du premier fils de [[Bat-Shevaʿ|Bath-Shèvaʿ]], et son nom dirait ==ce qui compense== cette perte. Le récit de la naissance ne le dit pas.
+@@ 5ce6b921
+## Deux noms, et qui les donne
+@@ ef90da0f
+L'enfant naît d'un deuil. Le premier fils est mort ; [[Dāwid]] console [[Bat-Shevaʿ|Bath-Shèvaʿ]] — le verbe est *wa-yənaḥém*, celui de **nāḥam** —, et elle enfante (*2 Samuel* 12:24).
+@@ 10f68bbf
+==Qui le nomme ?== Le texte écrit ==il appela== (ויקרא), et la tradition de lecture fait dire ==elle appela== (וַתִּקְרָא). Le manuscrit garde les deux : les consonnes écrites disent *il*, la lecture notée en marge dit *elle*. L'ONT ne choisit pas à sa place.
+@@ 3a169902
+Puis la phrase la plus courte : ==et **YHWH** l'aima==. **YHWH** envoie [[Natan-le-naviʾ|Nāthān]], qui lui donne un second nom, *Yədīdəyāh* (*Yədīdəyāh* / יְדִידְיָהּ) — ==aimé de Yāh== (12:25). Le corpus ne l'emploiera plus jamais.
+@@ 18f5a357
+## Ce qu'il demande
+@@ 3b4894bb
+Il est jeune, et il est roi. À [[Givʿōn]], la nuit, **YHWH** lui parle en rêve : « *Demande ce que je dois te donner* » (*1 Rois* 3:5). Il ne demande ni des années, ni des richesses, ni la mort de ses ennemis. Il demande ==un **lév** qui écoute== — *lév shoméaʿ* —, pour juger le peuple et ==distinguer entre **tōv** et **řaʿ**== (3:9). Le verbe est *lə-hāvīn*, celui de **bīnāh** : séparer entre.
+@@ ff4f468c
+Deux femmes arrivent devant lui avec un enfant vivant et un enfant mort. Chacune dit : le vivant est le mien. Il demande une épée et ordonne de couper l'enfant en deux. L'une crie, parce que ==ses entrailles brûlent pour son fils== : donnez-le-lui, mais ne le tuez pas (3:26).
+@@ f84dae74
+Tout Yisřāʾél l'apprend, et voit ==que la **ḥokhmāh** d'**ʾĔlohīm** est en lui pour faire le **mishpāt**== (3:28). La **ḥokhmāh** n'y est pas un savoir : c'est ==ce qui fait aboutir un jugement==.
+@@ aed39acf
+## La maison qu'il bâtit
+@@ fc39eed7
+Il bâtit la maison que son père n'a pas bâtie, sur le mont [[Mořiyyāh]] (*2 Chroniques* 3:1), avec le cèdre du [[Levanon|Ləvānōn]]. Sept ans, et la maison ==atteint son terme== — le verbe est **kālāh** (*1 Rois* 6:38). Le jour où il la consacre, c'est lui, le bâtisseur, qui dit qu'elle ne suffit pas : ==les **shāmayim** et les **shāmayim** des **shāmayim** ne te contiennent pas, combien moins cette maison que j'ai bâtie== (8:27).
+@@ bd176467
+Un psaume porte son nom en titre, et il commence ainsi : ==si **YHWH** ne bâtit pas la maison, ceux qui la bâtissent y peinent en vain== (*Psaumes* 127:1).
+@@ 22a8d928
+La **malkāh** de [[Shevaʾ|Shəvāʾ]] entend parler de lui et vient l'éprouver par des énigmes (*1 Rois* 10:1).
+@@ 03f01ef7
+## Ce qui manque à la fin
+@@ c49242c0
+Vieux, ses **nāshīm** ==détournent son **lévāv**== vers d'autres **ʾĕlohīm**. Il bâtit un haut lieu pour [[Kemosh|Kəmōsh]], le dieu de [[Mōʾāv]], et pour [[Molèkh]], celui de [[ʿAmmōn]], sur la montagne qui fait face à [[Yerushalayim|Yəřūshālayim]] (*1 Rois* 11:7) ; il suit [[ʿAshtoret|ʿAshtořèth]] et [[Milkom]] (11:5). Le texte dit alors : ==son **lévāv** n'était pas *shālém* avec **YHWH**==, comme l'avait été celui de [[Dāwid]] (11:4). *Shālém* — entier — ==est la racine même de son nom==. Le texte ne le souligne pas ; il l'écrit.
+@@ edd9791a
+Après lui, la **mamlākhāh** se déchire. [[ʾĂḥiyyāh]] le **nāvīʾ** déchire son manteau neuf en douze morceaux et en donne dix à [[Yarovʿam|Yāřovʿām]] (11:29-31).
+@@ 56e97566
+## Ce qu'on lui attribue
+@@ 5bed3544
+*Mishlé* s'ouvre sur ==les proverbes de Shəlomoh, fils de Dāwid== (*Proverbes* 1:1), et une partie en a été recopiée par les gens d'[[Ḥizqiyyāhū]] (25:1). Le Cantique est dit ==de Shəlomoh== (*Cantique* 1:1), et deux psaumes portent son nom (*Psaumes* 72 et 127). [[Qohelet|Qohèlèth]] se dit ==fils de Dāwid, roi à Yəřūshālayim== (*Ecclésiaste* 1:1). ==Il ne dit pas son nom.== La tradition l'a lu comme Shəlomoh ; le texte ne le nomme pas.
+@@ 9e3d4498
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] montre les lis des champs : ==Shəlomoh, dans toute sa gloire, n'a pas été vêtu comme l'un d'eux== (*Matthieu* 6:29). Et il rappelle la **malkāh** du midi, venue des extrémités de la terre pour entendre la **ḥokhmāh** de Shəlomoh : ==et voici, il y a ici plus que Shəlomoh== (*Matthieu* 12:42).
+@@ 83f6bc86
+Sa maison : [[Dāwid]] son père, [[Bat-Shevaʿ|Bath-Shèvaʿ]] sa mère, [[ʾĂdoniyyāh]] le frère qui voulait régner.
+@@ 441c7862
+Qui l'oint : [[Natan-le-naviʾ|Nāthān]], à la source du [[Gīḥōn]] (*1 Rois* 1:38).
+@@ b0fb975c
+Ses lieux : [[Givʿōn]], [[Mořiyyāh]], [[Yerushalayim|Yəřūshālayim]]. Ce qu'il porte : **shālōm**, **ḥokhmāh**, **lév**.
+@@ 071e2e3a
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 293 fois, dont 158 dans *1 Rois* et 85 dans *2 Chroniques*. *Yədīdəyāh* n'y paraît qu'une fois.
+@@ 06af5b4e
+- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/solomon), 2e éd., 2007, à l'article « Solomon » : les deux noms de l'enfant, les versions qui disent « elle appela », et les noms phéniciens bâtis de même.
+@@ 9ddb1188
+- [« Solomon », *Abarim Publications*](https://abarim-publications.com/Meaning/Solomon.html), pour la lecture par *shillém* ; c'est une proposition, non une certitude.
+@@ ff947718
+# Řūth
+@@ de1684f4
+*ŘOUTH* — une seule syllabe.
+@@ 9b1009f9
+(*Řūth* / רוּת) — ==l'étymologie est débattue==, et l'ONT ne tranche pas.
+@@ 7009db87
+- On y lit souvent *řəʿūth* (*řəʿūth* / רְעוּת), ==l'amitié, la compagne==. C'est ainsi que le syriaque écrit le nom. Il faut alors que le ayin soit tombé en hébreu.
+@@ 0248e86e
+- On y lit aussi une racine *řāwāh* (*řāwāh* / רָוָה), ==être abreuvé, rassasié==. C'est la lecture d'un maître du Talmud, Rabbi Yōḥānān : de Řūth est sorti Dāwid, qui a abreuvé Dieu de ses chants.
+@@ d9458fa8
+L'une et l'autre conviennent au récit. ==C'est justement pourquoi aucune ne se démontre par lui.==
+@@ cdb59f6d
+Une **ʾishshāh** de [[Mōʾāv]], veuve d'un fils de [[ʾĔlīmèlèkh]]. Sa belle-mère [[Naʿomi|Noʿŏmī]] rentre à [[Beit-Leḥem|Béth Lèḥèm]] sans **ʾīsh** et sans fils, et renvoie ses deux belles-filles chez leur mère. ʿOřpāh l'embrasse et s'en va.
+@@ 15032628
+==Et Řūth **dāvaq** à elle== — *wə-Řūth dāvəqāh bāh* (*dāvəqāh* / דָּבְקָה), *Ruth* 1:14. C'est le verbe de l'**ʾīsh** qui **dāvaq** à sa **ʾishshāh**, et d'[[Yisřāʾél]] qui **dāvaq** à **YHWH** : l'adhérence qu'on ne défait pas sans déchirure.
+@@ 4c624aad
+Puis elle le dit, et c'est un serment : « *là où tu iras, j'irai ; là où tu passeras la nuit, je la passerai ; ton peuple sera mon peuple, et ton **ʾĔlohīm** mon **ʾĔlohīm** ; là où tu mourras, je mourrai* » (1:16-17). Elle change de maison, de peuple et d'**ʾĔlohīm** ==d'un seul geste==, et le texte continue de l'appeler ==la Mōʾăviyyāh==.
+@@ 9c160102
+### Le lieu du ḥèsèd
+@@ ecc98380
+Pourquoi ce livre a-t-il été écrit ? Un maître ancien, Rabbi Zeʿeira, se posait la question : on n'y trouve aucune loi, ni sur le pur ni sur le permis. Sa réponse : pour enseigner ce que reçoivent ceux qui font le **ḥèsèd** — la fidélité loyale envers celui à qui l'on est lié, tenue dans la durée. Le livre lui donne raison : le mot y paraît trois fois, et chaque fois ==il passe d'une main à l'autre== :
+@@ 2eb35d37
+- [[Naʿomi|Noʿŏmī]] le souhaite à ses belles-filles : « *que **YHWH** fasse avec vous du **ḥèsèd**, comme vous en avez fait avec les morts et avec moi* » (1:8) ;
+@@ e5dc9737
+- elle le reconnaît quand Řūth revient du champ de [[Boʿaz]] : « *doté soit-il par **YHWH**, lui qui n'a pas abandonné son **ḥèsèd** envers les vivants et les morts* » (2:20). ==Qui n'a pas abandonné ?== **YHWH**, ou [[Boʿaz]]. Le serviteur d'[[ʾAvřāhām]] dit les mêmes mots de **YHWH** (*Genèse* 24:27). Mais [[Dāwid]] bénit les hommes de Yāvésh avec la même tournure, et là, ce sont eux qui ont fait le **ḥèsèd** (*2 Samuel* 2:5). L'ONT ne tranche pas ;
+@@ 353d0ae3
+- [[Boʿaz]] le reconnaît à Řūth, la nuit sur l'aire : « *ton dernier **ḥèsèd** est plus **tōv** que le premier* » (3:10).
+@@ e80394ce
+Une étrangère de [[Mōʾāv]] fait, envers une maison à laquelle plus rien ne l'oblige, ==ce que la **bəřīth** demande à ceux qui y sont==.
+@@ 06585697
+### L'aile
+@@ 086eb50a
+Elle glane dans un champ, et ==son hasard tomba== — le texte insiste — sur la parcelle de [[Boʿaz]] (2:3). Il lui souhaite que **YHWH** lui rende ce qu'elle a fait, lui ==sous les ailes de qui elle est venue s'abriter== (2:12). La nuit sur l'aire, elle lui rend le mot : « *étends ton aile sur ta servante, car tu es* goʾél » (3:9) — celui qui a droit et devoir de racheter. Le *kānāf* de **YHWH**, dont [[Boʿaz]] parlait, ==elle le lui demande à lui==. Du souhait de [[Boʿaz]], elle fait une charge.
+@@ 0be48efb
+### Ce qui en sort
+@@ ff76b8ae
+[[Boʿaz]] la prend pour **ʾishshāh** à la porte de la ville, ==pour relever le **shém** du mort sur son héritage== (4:10). Elle enfante [[ʿŌvéd]], père de [[Yishai|Yishay]], père de [[Dāwid]]. Et le texte ne résout pas ce qu'il vient de faire : *Deutéronome* 23:4 (23:3) ferme l'entrée du **qāhāl** de **YHWH** au Mōʾāvī. Le livre ==ne cite pas la règle, et ne s'en excuse pas==. Il nomme la Mōʾăviyyāh dans la lignée du roi.
+@@ 688df01c
+*Matthieu* 1:5 la garde dans la lignée de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Boʿaz engendra ʿŌvéd, de Řūth* ».
+@@ b918d458
+Sa maison : [[Naʿomi|Noʿŏmī]] sa belle-mère, [[ʾĔlīmèlèkh]] dont elle relève la maison, [[Boʿaz]] son *goʾél*, [[ʿŌvéd]] son fils.
+@@ 5f1c05f5
+Son peuple d'origine : [[Mōʾāv]]. Ce qu'elle fait : **ḥèsèd**, **dāvaq**.
+@@ 5daaf58a
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Son nom y paraît douze fois, toutes dans le livre qui le porte.
+@@ 3ad82a80
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée רוּת : le nom est rapporté à *řəʿūth*, l'amitié, et à sa forme syriaque.
+@@ f8c7618a
+- [Le Talmud de Babylone, *Berakhot* 7b](https://halakhah.com/berakoth/berakoth_7.html) : la lecture de Rabbi Yōḥānān.
+@@ e99d796c
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010, et dans le texte byzantin de Robinson et Pierpont. *Matthieu* 1:5.
+@@ a6e3731d
+- [*Ruth Rabbah* 2:14](https://www.sefaria.org/Ruth_Rabbah.2.14), vieux commentaire juif du livre : la question et la réponse de Rabbi Zeʿeira.
+@@ 2b2ad508
+# ʾÈstéř
+@@ f805274f
+## Deux noms
+@@ 9098a0b3
+Le texte lui en donne deux, dans le même verset : « *il élevait Hădassāh — c'est ʾÈstéř* » (*Esther* 2:7). *Hădassāh* (הֲדַסָּה) est hébreu : ==le myrte==, l'arbuste au feuillage toujours vert. *ʾÈstéř* (*ʾÈstéř* / אֶסְתֵּר) ne l'est sans doute pas. On y entend le mot de la langue de [[Pāřas]] pour ==l'étoile==, ou le nom d'Ishtar, la déesse de Bāvèl. ==Les deux lectures se défendent==, et le texte n'en propose aucune.
+@@ d551b891
+Les maîtres du Talmud en discutaient déjà. Pour l'un, le nom vient de l'étoile du soir ; pour un autre, elle s'appelle ainsi parce qu'elle ==cachait== qui elle était. Et ils entendaient dans *ʾÈstéř* un mot de *Deutéronome* 31:18 — *ʾastīř*, « je cacherai ». C'est un jeu de sons, non une étymologie, mais il touche quelque chose de vrai du livre : ==il ne nomme jamais **YHWH**, ni **ʾĔlohīm**==.
+@@ dca11f7a
+## Celle qui se tait
+@@ 94a2dca5
+Elle est orpheline, élevée par [[Mordekhai|Mořdŏkhay]], le fils de son oncle. On la prend avec les autres jeunes femmes pour la maison du roi ʾĂḥashwéřōsh. Elle ne demande rien, sinon ce que lui conseille l'homme qui garde les femmes ; et elle ==gagne la faveur — le *ḥén* — de tous ceux qui la voient== (*Esther* 2:15). Le roi pose sur sa tête la couronne de la **malkhūth**.
+@@ a63455e7
+Et elle ne dit pas d'où elle vient. ==Mořdŏkhay le lui a ordonné== (*Esther* 2:10).
+@@ 3b85482d
+## Celle qui entre
+@@ 2f43a44e
+Quand [[Hāmān]] obtient le décret qui doit faire disparaître son peuple, Mořdŏkhay lui demande d'aller au roi. Elle répond par la loi : quiconque entre dans la cour intérieure sans être appelé meurt, sauf si le roi tend vers lui son sceptre d'or. ==Et elle n'a pas été appelée depuis trente jours== (*Esther* 4:11).
+@@ 5344d51a
+Puis elle décide. « *Va, rassemble tous les Yəhūdīm de Shūshān, et jeûnez pour moi trois jours, nuit et jour… et ainsi j'entrerai chez le roi, ce qui n'est pas selon la loi ; et si je péris, je péris* » (*Esther* 4:16).
+@@ 134468c9
+Le troisième jour, le texte dit : *wa-tilbash ʾÈstéř malkhūth* — « *ʾÈstéř revêtit la* **malkhūth** » (*Esther* 5:1). Il ne dit pas « robe » : ==elle se vêt de la charge elle-même==, et entre.
+@@ b26821da
+## Celle qui parle
+@@ 7ae60f08
+Deux banquets plus tard, celle qui avait tu son peuple parle. « *Nous avons été vendus, moi et mon peuple* », et elle nomme l'ennemi devant le roi (*Esther* 7:3-6). Elle finit par écrire. Avec toute autorité, elle confirme les jours de Pūřīm, et ==sa parole est inscrite dans le livre== (*Esther* 9:29-32). Celle qui se taisait au début du livre est celle dont la parole fait loi à la fin.
+@@ 760568bb
+Celui qui l'élève : [[Mordekhai|Mořdŏkhay]]. Celui qu'elle nomme : [[Hāmān]]. La cour où tout se passe : [[Pāřas]]. Ce qu'elle revêt : **malkhūth**.
+@@ 42447be2
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît cinquante-cinq fois, toutes dans le livre d'*Esther*. Ni **YHWH** ni **ʾĔlohīm** n'y sont écrits une seule fois.
+@@ 37e80b47
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֶסְתֵּר : le mot perse *stâra*, l'étoile.
+@@ df5e7a38
+- [*The Jewish Encyclopedia*, à l'entrée « Esther »](https://www.jewishencyclopedia.com/articles/5872-esther), 1906 : l'étoile, ou la déesse Ishtar.
+@@ 3e46948e
+- Le Talmud de Babylone, [*Megillah* 13a](https://www.halakhah.com/pdf/moed/Megilah.pdf) et [*Ḥullin* 139b](https://www.halakhah.com/pdf/kodoshim/Chullin.pdf) : les explications des rabbins.
+@@ 6e11b868
+# Shəmūʾél, fils d'ʾÈlqānāh
+@@ 655a64df
+(*Shəmūʾél* / שְׁמוּאֵל) — Samuel dans nos Bibles. Le nom finit par **ʾÉl**. Le début se lit de plusieurs façons, et l'ONT ne tranche pas :
+@@ d79e1c95
+- *shém* et **ʾÉl** : ==le **shém** d'**ʾÉl**==, ou « son **shém** est **ʾÉl** » ;
+@@ 425761e3
+- *shāmaʿ* et **ʾÉl** : ==**ʾÉl** a entendu==, comme dans le nom de [[Yishmaʿeʾl|Yishmāʿéʾl]], dont celui-ci serait une forme raccourcie ;
+@@ af68b3c9
+- l'explication que donne sa mère : « *car je l'ai demandé à **YHWH*** » — *shəʾiltīw*, du verbe *shāʾal* (שָׁאַל), demander (*1 Samuel* 1:20).
+@@ 974ec8dc
+La troisième lecture est celle du texte, et elle surprend : *shāʾal* sonne moins comme *Shəmūʾél* que comme ==[[Shaʾul-fils-de-Qish|Shāʾūl]]==, *celui qui a été demandé*. Et quand elle le laisse à Shiloh, sa mère dit le nom lui-même : l'enfant est *shāʾūl* à **YHWH** (*1 Samuel* 1:28). Le mot est exactement celui du **mèlèkh** que l'enfant oindra un jour. Le récit ne le commente pas.
+@@ 3c5181e5
+Un enfant est laissé à [[Shiloh]], dans la maison de **YHWH**, auprès du **kohén** ʿÉlī. Sa mère l'y a ==prêté== : « *il est* shāʾūl *à **YHWH*** » (*1 Samuel* 1:28). Chaque année, quand elle monte, elle lui apporte un petit manteau qu'elle a fait de ses mains — un *məʿīl* (*1 Samuel* 2:19). Ce manteau le suit toute sa vie, et le récit ne le perd pas de vue.
+@@ 32734bcf
+- [[Shaʾul-fils-de-Qish|Shāʾūl]] vient d'être rejeté. Shəmūʾél se détourne pour partir ; le **mèlèkh** saisit le pan de son *məʿīl*, qui se déchire. Shəmūʾél en fait une parole : **YHWH** a déchiré de dessus toi la royauté (*1 Samuel* 15:27-28).
+@@ b1fe5e6e
+- Après sa mort, à ʿEn-Dor, une femme fait monter quelqu'un de la terre. [[Shaʾul-fils-de-Qish|Shāʾūl]] demande à quoi il ressemble. « *Un vieillard qui monte, enveloppé d'un* məʿīl » — et Shāʾūl sait que c'est lui (*1 Samuel* 28:14).
+@@ ca7bf2ea
+Le vêtement d'enfant que sa mère cousait est devenu ==ce à quoi on le reconnaît==.
+@@ f5cc4cb0
+Sa première vision le laisse seul avec ce qu'il a entendu. Appelé dans la nuit, il a couru vers ʿÉlī ; au matin il ouvre les portes de la maison de **YHWH**, et ==il a peur de dire== ce qu'on lui a montré — un jugement sur la maison de celui qui l'élève (*1 Samuel* 3:15).
+@@ ae4d6b9d
+Ensuite il tient toutes les places à la fois. Il juge [[Yisřāʾél]] en faisant chaque année le tour de [[Bet-ʾEl|Béth-ʾÉl]], de Gilgal et de Mitspāh (*1 Samuel* 7:16). Il offre, il intercède. Le texte le reconnaît **nāvīʾ** (*1 Samuel* 3:20), et note qu'on disait autrefois **řoʾèh** (*1 Samuel* 9:9).
+@@ 99f7ca38
+C'est vers lui que le peuple vient demander un **mèlèkh** « *comme tous les **gōyim*** » (*1 Samuel* 8:5). Il oint les deux premiers : [[Shaʾul-fils-de-Qish|Shāʾūl]], puis [[Dāwid]], le plus jeune des fils de [[Yishai|Yishay]]. ==Il fait les **məlākhīm**, et il n'en est pas un.==
+@@ 4480886f
+On se souvient de lui à côté de [[Moshèh]]. **YHWH** dit à [[Yirmeyahu|Yiřməyāhū]] : « *même si Moshèh et Shəmūʾél se tenaient devant moi*… » (*Jérémie* 15:1). Et un psaume le compte parmi ceux qui appellent le **shém** de **YHWH**, et à qui il répond (*Psaumes* 99:6).
+@@ f52924fc
+Il meurt avant que [[Dāwid]] règne. Tout Yisřāʾél se rassemble pour le pleurer, et on l'enterre dans sa maison, à Řāmāh (*1 Samuel* 25:1).
+@@ 7f86252b
+Sa mère : [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]. Le lieu où il grandit : [[Shiloh]]. Ceux qu'il oint : [[Shaʾul-fils-de-Qish|Shāʾūl]], fils de [[Qīsh]], et [[Dāwid]], fils de [[Yishai|Yishay]].
+@@ def818c1
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les livres de *Samuel*, *Jérémie* 15:1 et *Psaumes* 99:6. Le nom y est écrit 140 fois, dont 129 dans *1 Samuel*.
+@@ cf79b55e
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שׁמואל. Il donne les lectures du nom : « nom d'ʾÉl », « son nom est ʾÉl », ou une forme raccourcie de *Yishmāʿéʾl*. Il note que *1 Samuel* 1:20 l'explique comme s'il venait de *shāʾal*, demander.
+@@ 5d4fde46
+- [*Siracide* 46:13-20, en grec](https://ebible.org/grcbrent/SIR46.htm), dans la Septante éditée par Brenton : l'éloge de Shəmūʾél, qui rappelle qu'il parla encore après sa mort.
+@@ 1c02962b
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010. *Actes des apôtres* 3:24 et 13:20, *Hébreux* 11:32.
+@@ f9dc98aa
+# ʾÉliyyāhū
+@@ 918ec57d
+## Un nom qui est une phrase
+@@ 8550cfaf
+(*ʾÉliyyāhū* / אֵלִיָּהוּ) — **ʾÉl**, puis *ī*, « mon », puis *Yāhū*, la forme courte de **YHWH**. ==Mon **ʾÉl**, c'est **YHWH**.==
+@@ ae7b4d7a
+Il vit dans un royaume où le roi sert le Baʿal. ==Il lui suffit de dire son nom pour dire de quel côté il est.==
+@@ a868cf2d
+## « Jusqu'à quand boiterez-vous ? »
+@@ 9e64be6d
+Il apparaît d'un coup, sans qu'on dise de qui il est le fils. Il est devant le roi ʾAḥʾāv, et il annonce : il n'y aura ni rosée ni pluie, sinon à ma parole (*1 Rois* 17:1).
+@@ a1588b84
+La troisième année, tout le peuple est sur le mont Kařmèl. Il s'avance et pose sa question : « *Jusqu'à quand boiterez-vous des deux côtés ? Si **YHWH** est l'**ʾĔlohīm**, suivez-le ; si c'est le Baʿal, suivez-le.* » (*1 Rois* 18:21). ==Et le peuple ne répond pas un mot.==
+@@ 70f75f6a
+Alors le feu tombe du ciel, et ils crient tous : « ***YHWH**, c'est lui l'**ʾĔlohīm** !* » (18:39). Écoute bien : c'est ==presque son nom== qu'ils viennent de crier.
+@@ e0ff88c8
+## Une voix de silence
+@@ 26cd863e
+Alors la reine jure de le tuer. Il fuit dans le désert, il s'assoit sous un buisson, et il demande à mourir (19:4).
+@@ 87a029a8
+Il marche jusqu'à la montagne de Ḥořév. Un grand vent déchire les rochers : **YHWH** n'est pas dans le vent. La terre tremble, et il n'est pas dans le tremblement. Un feu passe, et il n'est pas dans le feu.
+@@ b56d59de
+Après le feu, il y a *qōl dəmāmāh daqqāh*, ==« une voix de silence, fine »== (19:12). ʾÉliyyāhū se couvre le visage de son manteau.
+@@ 04f7e6ec
+## Sa řūaḥ passe à un autre
+@@ d2f5a02b
+Le jour où il doit être enlevé, il traverse le [[Yařdén]] avec ʾĔlīshāʿ, qui le sert. Que veux-tu que je fasse pour toi ? « *Qu'il y ait sur moi une double part de ta **řūaḥ*** » (*2 Rois* 2:9).
+@@ 6a1066ab
+La double part, c'est ce que la loi donne au ==fils aîné== (*Deutéronome* 21:17). ʾĔlīshāʿ demande à être l'héritier.
+@@ 332f019c
+Un char de feu et des chevaux de feu les séparent, et ʾÉliyyāhū monte dans la tempête. Le manteau est resté par terre. Quand ʾĔlīshāʿ revient, les autres disent en le voyant : « *la **řūaḥ** d'ʾÉliyyāhū s'est posée sur ʾĔlīshāʿ* » (2:15).
+@@ 2acf2510
+On apprend là quelque chose sur la **řūaḥ**. ==Elle est à quelqu'un, elle vient de lui, et elle peut pourtant se poser sur un autre.==
+@@ 82d25a61
+## Celui qu'on attend encore
+@@ 43c2f072
+Il n'est pas mort, on l'a vu monter. Alors on l'attend. Les derniers mots des **nəvīʾīm** annoncent sa venue « *avant que vienne le jour de **YHWH*** » (*Malachie* 3:23 (4:5)). Il ramènera le **lév** des pères vers leurs fils, et le **lév** des fils vers leurs pères.
+@@ a605ada0
+**řūaḥ**, ce qui passe de lui à ʾĔlīshāʿ. **ʾÉl** et **YHWH**, qui sont dans son nom. **nāvīʾ**, ce qu'il est. Le [[Yařdén]], qu'il ouvre avec son manteau. [[Yeriḥo|Yəřīḥō]], d'où on le regarde partir.
+@@ c6941846
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités : *1 Rois* 17 à 19, *2 Rois* 2, *Malachie* 3 et *Deutéronome* 21:17.
+@@ aebfeead
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֵלִיָּה, pour le sens du nom.
+@@ ee3ef540
+# ʾĔlīshāʿ
+@@ 4a326832
+(*ʾĔlīshāʿ* / אֱלִישָׁע) — le nom que les Bibles françaises écrivent Élisée. On y lit **ʾÉl** et la racine *yāshaʿ* (יָשַׁע), ==délivrer, tirer de là où l'on est pris== : ==**ʾÉl** a délivré==. Les dictionnaires s'accordent sur cette racine : « Dieu est délivrance ». Le récit lui met cette racine dans la bouche. Au roi venu pleurer sur lui, il fait tirer une flèche par la fenêtre, et il dit : « *flèche de délivrance pour* **YHWH** » (*ḥéts təshūʿāh* / חֵץ תְּשׁוּעָה), *2 Rois* 13:17.
+@@ 8efebd87
+Un homme laboure. Douze paires de bœufs avancent devant lui, et il mène la douzième. [[ʾÉliyyāhū]] passe, ==jette son manteau sur lui==, et le récit ne rapporte pas un mot (*1 Rois* 19:19).
+@@ 6ce44087
+L'ordre reçu à [[Ḥořév]] était de l'oindre « **nāvīʾ** *à ta place* » (19:16). ==Le texte ne raconte aucune onction== : il raconte un manteau. Et l'homme comprend. Il abat ses bœufs, fait cuire leur chair avec le bois de l'attelage, la donne à manger au peuple, et part derrière celui qui l'a couvert (19:21). ==On ne revient pas labourer avec une charrue qu'on a brûlée.==
+@@ cdd69368
+Au jour du départ, trois fois son maître lui dit de rester, trois fois il refuse. Au bord du [[Yařdén]], il demande *pī shənayim* (פִּי שְׁנַיִם) dans sa **řūaḥ** — ==la part double== (*2 Rois* 2:9). C'est la formule de *Deutéronome* 21:17 : ==la part que la loi donne au fils aîné==. Il ne demande pas d'être plus grand que son maître ; il demande d'être ==son héritier==.
+@@ 9a3d1741
+La condition est de voir. Un char de feu sépare les deux hommes, et ʾĔlīshāʿ crie : « *ʾāvī, ʾāvī, řèkhèv Yisřāʾél ū-fāřāshāw* » — ==mon père, mon père, char de [[Yisřāʾél]] et ses cavaliers== (2:12). Il ramasse le manteau tombé, frappe l'eau et demande : « *où est **YHWH**, l'**ʾĔlohīm** d'ʾÉliyyāhū ?* » Les eaux s'ouvrent (2:14).
+@@ 55c8f606
+Puis le corpus aligne ses actes, l'un après l'autre : l'huile de la veuve, le fils de la Shūnammīth, la marmite où était la mort (chapitre 4), les sept plongées de [[Naʿămān]] dans le [[Yařdén]] (5:14), le fer de hache qui remonte (6:6). À [[Dotan|Dothān]], une armée encercle la ville au matin ; son serviteur prend peur. ʾĔlīshāʿ demande seulement qu'on ouvre ses yeux — ==et la montagne est pleine de chevaux et de chars de feu==, comme ceux qu'il avait vus le jour où son maître fut pris (6:17).
+@@ 036d97ac
+Lui n'est pas emporté : il tombe malade ==de la maladie dont il mourra==. Le roi Yōʾāsh de Yisřāʾél descend pleurer sur son visage, et il crie ==les mots mêmes== qu'ʾĔlīshāʿ avait criés au départ d'ʾÉliyyāhū : *mon père, mon père, char de Yisřāʾél et ses cavaliers*. Le disciple reçoit à sa mort la parole qu'il avait donnée (13:14).
+@@ e01aef00
+Et le récit ajoute une chose, sans la commenter : un mort jeté en hâte dans sa tombe touche ses os, ==et se lève sur ses pieds== (13:21).
+@@ d25bf376
+Dans les *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le cite à [[Natsrat|Nātsəřath]] : il y avait bien des hommes atteints de *tsāřaʿath* en Yisřāʾél au temps du **nāvīʾ** ʾĔlīshāʿ, ==et aucun ne fut rendu **tāhōř**, sinon Naʿămān l'Araméen== (*Luc* 4:27).
+@@ 0950d06e
+Son maître : [[ʾÉliyyāhū]]. Son serviteur : [[Géḥăzī]]. Celui qu'il fait laver : [[Naʿămān]]. Celui qu'il fait oindre : [[Yéhūʾ]]. Ses lieux : [[Kařmèl]], [[Shomron|Shoməřōn]], [[Dotan|Dothān]], le [[Yařdén]].
+@@ 6e24748f
+À ne pas confondre : [[ʾĔlīshāh]], fils de [[Yāwān]] — un he en finale, là où ce nom porte un ayin.
+@@ 01f25595
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 58 fois : trois en *1 Rois*, 55 en *2 Rois*.
+@@ 758fbb13
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֱלִישָׁע : « Dieu est délivrance » ; il cite aussi un nom de même forme dans les inscriptions du sud de l'Arabie.
+@@ f673e97f
+- *Deutéronome* 21:17, pour la part du fils aîné. La même formule veut dire « deux tiers » en *Zacharie* 13:8 ; c'est la scène, un disciple qui parle à son « père », qui fait entendre ici l'héritage.
+@@ 0899707c
+# Yiřməyāhū, fils de Ḥilqiyyāhū
+@@ 396359c0
+(*Yiřməyāhū* / יִרְמְיָהוּ) — un verbe, et *Yahu*. Mais ==quel verbe ? Le nom ne le dit pas==, et l'ONT ne tranche pas. On y lit *řūm* (רוּם) — ==**YHWH** élève==. On y lit aussi *řāmāh* (רָמָה), le verbe de ce qu'on lance, celui du cheval et de son cavalier jetés dans la mer : ==**YHWH** lance==, ou ==**YHWH** fonde==, comme on jette une pierre d'angle. D'autres encore comprennent ==**YHWH** délie==.
+@@ 434e3dd3
+Toutes les lectures disent un geste de **YHWH**, et ==aucune ne parle de celui qui porte le nom==.
+@@ 188a053e
+## L'enfant qui ne sait pas parler
+@@ d6c1eac3
+Il est fils de Ḥilqiyyāhū, ==d'une famille de **kohén**== établie à [[ʿAnatot|ʿĂnāthōth]], au pays de [[Binyāmīn]], à une heure de marche environ au septentrion de [[Yerushalayim|Yəřūshālayim]] (*Jérémie* 1:1). La parole lui vient la treizième année du roi [[Yoʾshiyyāhū]].
+@@ 7fbd0e61
+Elle commence avant lui : « *avant de te façonner dans le ventre, je t'ai connu* » — *yātsař*, le geste du potier, et *yādaʿ*, le connaître de l'intérieur. « *Je t'ai installé* **nāvīʾ** *pour les* **gōyim** » (*Jérémie* 1:5).
+@@ 92436f8b
+Il répond qu'il ne sait pas parler, ==qu'il est un *naʿař*==, un garçon (*Jérémie* 1:6). On ne discute pas l'objection. On lui touche la bouche.
+@@ a1224768
+Puis une scène d'apprentissage. « *Que vois-tu ?* » — une branche d'amandier, *shāqéd* (שָׁקֵד). « *Tu as bien vu : je veille,* shoqéd (שֹׁקֵד), *sur ma parole pour l'accomplir.* » L'amandier fleurit tôt, à la sortie de l'hiver, et les vieux grammairiens disaient qu'il tient de là son nom : ==l'arbre qui s'éveille avant les autres.== Le **nāvīʾ** apprend à voir en entendant.
+@@ 3b3d2e3d
+## Ce que sa vie porte
+@@ 19f09377
+Sa charge tient en six verbes, ==quatre pour défaire et deux pour faire== : arracher, abattre, perdre, renverser — bâtir, planter (*Jérémie* 1:10). Il passera presque toute sa vie dans les quatre premiers.
+@@ 6fcfe7e3
+Il annonce la chute de la ville pendant quarante ans, sous cinq rois. On le frappe, on le met aux ceps, on le descend avec des cordes dans une citerne sans eau où ==il s'enfonce dans la boue== (*Jérémie* 38:6). Un étranger, ʿÈvèd-Mèlèkh le Kūshī, l'en tire avec de vieux chiffons.
+@@ 555e40ae
+Un jour, [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] annonce devant tout le peuple que l'exil finira dans deux ans. Yiřməyāhū répond « *ʾāmén* » : qu'il en soit ainsi, si c'est vrai (*Jérémie* 28:6). Alors Ḥănanyāh lui prend le joug de bois qu'il portait au cou, et le brise. ==Il ne répond rien, et s'en va== (28:10-11). Puis la parole lui vient, et il retourne le dire : à la place du bois, ==un joug de fer== (28:13).
+@@ 7113f4b5
+Et pendant le siège, ==il achète un champ== à [[ʿAnatot|ʿĂnāthōth]], ==dans un pays déjà perdu==. Il pèse l'argent, écrit l'acte, le scelle devant témoins, et le fait déposer par [[Bāřūkh]] dans un **kəlī** de terre, ==pour qu'il dure des jours nombreux==. Le texte dit pourquoi : « *on achètera encore des maisons, des champs et des vignes dans ce pays* » (*Jérémie* 32:15).
+@@ 62ce222a
+## La bəřīth nouvelle
+@@ b4b279bd
+C'est lui qui dit : « *voici, des jours viennent… et je trancherai avec la maison* d'[[Yisřāʾél]] *une* **bəřīth** *nouvelle* » — *bəřīth ḥădāshāh* (בְּרִית חֲדָשָׁה). La *tōřāh* sera posée au-dedans, écrite sur le **lév** (*Jérémie* 31:31-33). ==C'est de ce verset que l'ONT tire le nom de son second corpus==, la *Bəřīth Ḥădāshāh*. L'*ʾIggèřèth hā-ʿIvřīm* le cite tout entier (*Hébreux* 8:8-12).
+@@ a3b49508
+## La fin qu'on ne raconte pas
+@@ 116039e8
+Après la chute, on l'emmène de force en [[Mitsřayim]], avec [[Bāřūkh]] (*Jérémie* 43:6). Le texte s'arrête là. ==Il ne dit ni où ni comment il meurt.==
+@@ 650f6051
+Mais on ne l'oublie pas. [[Dāniyyéʾl]] lit dans les livres ==les soixante-dix ans== qu'il avait annoncés (*Daniel* 9:2). Ben Sira se souvient d'un **nāvīʾ** consacré dès le ventre de sa mère (*Siracide* 49:7). Et *Matthieu* 2:17-18 reprend sa [[Řāḥél]] qui pleure ses fils (*Jérémie* 31:15).
+@@ de39dd79
+*Yiřməyāhū*, que l'ONT range dans les **Nəvīʾīm**, ==et *ʾÉkhāh* juste après lui== : *2 Chroniques* 35:25 le montre composant des lamentations sur [[Yoʾshiyyāhū]], et l'ONT attache les Lamentations à son nom.
+@@ 7c5d04da
+Celui qui écrit pour lui : [[Bāřūkh]], fils de [[Néřiyyāhū]] (*Jérémie* 36:4, 36:32, 45:1).
+@@ a746145a
+Ceux qui le contredisent : [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], et le roi [[Yehoyaqim|Yəhōyāqīm]] qui brûle son rouleau.
+@@ 9e98a357
+Les rois de son temps : [[Yoʾshiyyāhū]], [[Yehoyaqim|Yəhōyāqīm]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] — et [[Nevukhadnettsar|Nəvūkhadnèʾttsař]], que **YHWH** appelle par sa bouche *mon serviteur* (*Jérémie* 27:6).
+@@ 10871f0e
+Celui dont le souvenir le protège, un jour où l'on veut sa mort : [[Mīkhāh]] (*Jérémie* 26:18).
+@@ 848e1fa4
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît cent quarante-sept fois, presque toutes dans son livre ; quelques-unes désignent d'autres hommes, qui portent le même nom.
+@@ bdb80e32
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יִרְמְיָהוּ : trois lectures du nom, sans certitude ; à l'entrée שָׁקֵד : l'amandier, nommé ainsi, selon de vieux grammairiens, parce qu'il s'éveille tôt du sommeil de l'hiver.
+@@ 49678623
+- [« Anathoth », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Anathoth) : la ville, à trois milles environ au nord de Jérusalem, et l'identification avec le village de ʿAnata.
+@@ 41196b69
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans l'édition de la Society of Biblical Literature (SBLGNT, 2010) : *Matthieu* 2:17-18 ; *Hébreux* 8:8-12.
+@@ 20bb7d4e
+Yirmeyah
+@@ e478b2ed
+# Gidʿōn
+@@ 14e02c7d
+De *gādaʿ* (*gādaʿ* / גָּדַע) — ==abattre, couper net==, le geste qui tranche un tronc ou brise une corne. Le texte n'explique pas ce nom. Mais c'est le verbe que *Deutéronome* 7:5 emploie pour les poteaux sacrés des peuples du pays : *leurs ʾăshéřīm, vous les abattrez*. Et la nuit même de son appel, cet homme reçoit l'ordre de couper l'*ʾăshéřāh* dressée près de l'autel de son père (*Juges* 6:25). Le verbe y est un autre, *kāřath* ; le geste est le même. ==Celui qui abat== : le nom le dit, et le récit le lui fait faire.
+@@ ec43e9c5
+On le trouve ==caché==. Il bat le blé dans le pressoir, au fond de la cuve où l'on foule le raisin, pour que Midyān ne voie pas qu'il reste du grain. C'est là que le **malʾākh** de **YHWH** s'assied sous le térébinthe d'ʿOfřāh et lui dit : « **YHWH** est avec toi, **gibbōř** de force ». L'homme qui se cache est salué du nom de ce qu'il n'est pas encore. Il objecte : son millier est le plus faible de [[Menashsheh|Mənashshèh]], et lui le plus petit de la maison de son père.
+@@ c7ad8ad8
+Il bâtit un *mizbéaḥ* et le nomme ==**YHWH** **shālōm**==.
+@@ bcffaf28
+### La première nuit
+@@ 131237fd
+Puis, la nuit même, il fait ce que son **shém** dit. Il renverse le *mizbéaḥ* de [[Baʿal]] qui appartenait à son père, et il coupe l'[[ʾĂshéřāh]] dressée à côté (*Juges* 6:25-27). Le récit dit *kāřath*, trancher, et non le verbe du **shém** — mais le geste est celui que *Dəvāřīm* nommait *gādaʿ*.
+@@ 4896dde8
+Au matin, la ville veut sa mort. Son père répond : si [[Baʿal]] est un dieu, qu'il plaide lui-même. D'où un second **shém**, *Yəřubbaʿal* (*Yəřubbaʿal* / יְרֻבַּעַל) : ==que [[Baʿal]] plaide contre lui== (*Juges* 6:32).
+@@ a8e50073
+C'est l'explication du récit. Plusieurs savants pensent que le nom voulait d'abord dire autre chose : « *que Baʿal soit grand* ». Il existait en tout cas au temps des juges : on l'a lu, écrit à l'encre, sur une petite cruche trouvée près de Lākhīsh, qui date de 1100 environ avant notre ère. ==Rien ne dit que ce soit la cruche de Gidʿōn== ; c'est le même nom, à la même époque.
+@@ 826e4643
+Quand Midyān et ses alliés passent et campent dans la vallée de Yizřəʿèʾl, *wə-řūaḥ YHWH lāvəshāh ʾèth-Gidʿōn* (*lāvəshāh* / לָבְשָׁה) — le verbe du vêtement, avec la **řūaḥ** pour sujet. Il sonne du *shōfāř*, et le clan d'ʾĂvīʿèzèř se lève derrière lui. La même tournure revient pour ʿĂmāsay (*1 Chroniques* 12:19 (12:18)) et pour Zəkhařyāh fils de Yəhōyādāʿ, le **kohén** (*2 Chroniques* 24:20), chaque fois juste avant qu'un homme parle ou agisse pour les autres.
+@@ a0a4ce9d
+### Ce qui suit
+@@ cf2e8a10
+Il demande des signes, et le corpus les lui accorde : la toison mouillée sur l'aire sèche, puis sèche sur l'aire mouillée — la **gizzāh** porte la scène.
+@@ e3e37082
+Son armée est réduite de trente-deux mille hommes à trois cents, pour que [[Yisřāʾél]] ne dise pas : *ma main m'a sauvé*. La nuit, les trois cents brisent des cruches où brûlent des torches, et le camp de Midyān se retourne contre lui-même.
+@@ 3bba610b
+Quand on lui offre de régner, lui et ses fils après lui, il refuse en trois temps : « je ne gouvernerai pas sur vous, et mon fils ne gouvernera pas sur vous : **YHWH** gouvernera sur vous » (*Juges* 8:23). Puis il se fait un éphod de l'or du butin, et ==cela devient un piège pour sa maison==. Le corpus tient les deux ensemble, sans les accorder.
+@@ 6f94db40
+Et au fils qu'il a d'une concubine de [[Shekhem|Shəkhèm]], ==il donne pour **shém** [[ʾĂvīmèlèkh]]== — mon père est **mèlèkh**. L'homme qui a refusé de régner nomme ainsi son fils, et ce fils voudra régner. Le texte pose les deux choses à huit versets d'écart, et n'en dit rien.
+@@ 02097e8a
+Le signe : **gizzāh**. Le fils au **shém** de roi : [[ʾĂvīmèlèkh]]. Ce qu'il abat : [[Baʿal]] et l'[[ʾĂshéřāh]].
+@@ e6c9ade6
+*Hébreux* 11:32 le nomme en tête d'une liste, avec [[Shimshōn]] et [[Dāwid]], parmi ceux qui ont tenu par l'**ʾĕmūnāh**.
+@@ 961b4892
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît trente-neuf fois, toutes dans *Juges* 6 à 8.
+@@ 3936c126
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גדע : « *abattre, trancher* ». L'entrée du nom ne propose pas de sens.
+@@ e67526e3
+- [Christopher Rollston, Yosef Garfinkel et d'autres, *The Jerubbaʿal Inscription from Khirbet al-Raʿi*](https://jjar.huji.ac.il/sites/default/files/jjar/files/rollston_et_al._2021_jjar_2_1-15.pdf), *Jerusalem Journal of Archaeology* 2, 2021, pages 1 à 15 : la cruche, sa date, et les deux explications du nom. Les auteurs écrivent qu'on ne peut pas y reconnaître l'homme du récit, faute du nom de son père.
+@@ 664dacb9
+# Yéshūaʿ de Natsrat, l'Oint
+@@ a51a7a9d
+Il s'agit ici de Yéshūaʿ de [[Natsrat|Nātsəřath]], ==*ha-Māshīaḥ*, l'Oint==. C'est ce que [[Kéfāʾ]] répond quand on lui demande qui il est (*Marc* 8:29).
+@@ a125189a
+(*Yéshūaʿ* / יֵשׁוּעַ) est ==le même **shém**== que celui de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], le successeur de [[Moshèh]], dans la forme que lui donne l'hébreu du Second Temple. Le texte hébreu le montre lui-même, et de deux façons.
+@@ 30916677
+Le **kohén gādōl** qui rentre d'exil avec [[Zerubbavel|Zəřubbāvèl]] s'appelle *Yəhōshuaʿ* chez les **nəvīʾīm** [[Ḥaggai|Ḥaggay]] et [[Zekharyah-le-naviʾ|Zəkhařyāh]], et *Yéshūaʿ* dans le récit d'ʿÈzřāʾ et de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] : c'est [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ fils de Yəhōtsādāq]]. ==Un seul homme, deux âges de la langue.==
+@@ 54dd50ce
+Et *Néhémie* 8:17, pour dire depuis quand la fête des huttes n'avait pas été célébrée ainsi, remonte « *aux jours de Yéshūaʿ bin Nūn* » : le fils de [[Nūn]] lui-même, appelé de la forme brève.
+@@ ec645bf1
+La racine est celle de *yāshaʿ* (יָשַׁע) : ==délivrer, tirer d'un danger==. On l'a longtemps rapprochée d'un mot arabe qui dit l'espace, « faire de la place à qui n'en a plus » ; ce rapprochement est aujourd'hui discuté.
+@@ be136a5b
+La forme longue commence par le nom de **YHWH** : ==**YHWH** délivre==. La forme brève a resserré ce début. Le sujet de la phrase reste **YHWH**, et non celui qui porte le nom.
+@@ 0b44ae48
+Le grec, lui, ne distingue plus rien. *Hébreux* 4:8 et *Actes des apôtres* 7:45, parlant du fils de Nūn, écrivent Ἰησοῦς — le mot même qui, partout ailleurs dans ces livres, nomme l'homme de [[Natsrat|Nātsəřath]]. ==« Josué » et « Jésus » sont un seul nom==, que l'histoire des traductions a coupé en deux.
+@@ defcaf88
+## Un nom de tout le monde
+@@ bd4424b7
+Il faut se représenter combien il était ordinaire. Le texte hébreu le donne à des familles revenues d'exil (*Esdras* 2:6), à des lévites (*Esdras* 2:40), à l'une des classes de **kohănīm**, la neuvième que le sort désigne (*1 Chroniques* 24:11) — et même à une bourgade du midi (*Néhémie* 11:26). Les *ʾIggəřōth* et les *Gəvūřōth ha-Nəvīʾīm* le montrent aussi courant. [[Shaʾul-de-Tarsos|Shāʾūl]] salue un compagnon de travail, « *Yéshūaʿ, qu'on appelle* Ioustos » (Justus) (*Colossiens* 4:11). À *Kupros* (Chypre), un magicien s'appelle *Bař-Yéshūaʿ*, « fils de Yéshūaʿ » (*Actes des apôtres* 13:6).
+@@ 3009f12d
+D'où la manière de le désigner. On ne dit pas seulement « Yéshūaʿ » : on dit ==« Yéshūaʿ de [[Natsrat|Nātsəřath]] »== (*Marc* 1:24 ; 10:47), comme on nomme un homme de village par son village. Le nom ne suffit pas à dire qui ; c'est le lieu qui le dit.
+@@ b8b9e4a4
+## Un nom donné, et sa raison
+@@ 123169ff
+Les *Bəsōřōth* ne laissent pas ce nom au choix de la famille. Chez *Luc*, il est annoncé avant que l'enfant soit conçu (*Luc* 1:31), et posé le huitième jour, à la **mīlāh**, tel que [[Gavřīʾél]] l'avait donné (*Luc* 2:21). Chez *Matthieu*, la raison est dite (*Matthieu* 1:21). « *Tu appelleras son* **shém** *Yéshūaʿ, car c'est lui qui délivrera son peuple de ses manquements* ». En hébreu, le verbe serait *yāshaʿ*, celui dont le nom est fait. Et le mot grec pour ces manquements, *hamartia*, est celui qui rend d'ordinaire **ḥattāʾth** dans la Septante.
+@@ ba1af71e
+Le grec garde le sens et perd le son : *Iēsous* et *sōsei*, « il délivrera », ne se ressemblent pas. En hébreu, *Yéshūaʿ* et *yōshīaʿ* ==se répondent==. La phrase n'explique le nom que pour qui sait l'hébreu.
+@@ b54fdf01
+## Un nom qu'on appelle, un nom qu'on joint
+@@ 6f2f71bc
+Comptons dans le grec. Dans les quatre *Bəsōřōth*, le nom revient environ cinq cent soixante fois, et ==cinq fois seulement== il est joint à *Khristos*. On l'appelle par son nom, comme on appelle un homme qu'on a devant soi. Dans les treize *ʾIggəřōth* qui portent le nom de [[Shaʾul-de-Tarsos|Shāʾūl]], c'est l'inverse : ==cent soixante-quatre fois sur deux cent huit==, le nom marche avec *Khristos*.
+@@ 57fd93e8
+Ce mot grec traduit *māshīaḥ* (מָשִׁיחַ) : ==l'oint==, celui sur la tête de qui on a versé l'huile. *Jean* 1:41 fait lui-même le chemin : « *nous avons trouvé le* Messias » — l'araméen *məshīḥāʾ* à peine habillé en grec —, ce qui se traduit, précise le texte, *Khristos*. Le titre a pris la même route que le nom, et il est arrivé en français tout aussi méconnaissable.
+@@ df31da4a
+Le même **shém**, porté par d'autres : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ, fils de Nūn]], la forme longue, et le premier à l'avoir porté ; [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, fils de Yəhōtsādāq]], le **kohén gādōl** du retour, que le texte hébreu appelle des deux formes.
+@@ 32e2550d
+[[Natsrat|Nātsəřath]], le lieu qui le distingue ; [[Miryam-mère-de-Yeshuaʿ|Miřyām]], sa mère ; [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], son frère ; [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], qui l'immerge dans le [[Yařdén]].
+@@ c051ab23
+**mīlāh**, pour le jour où le nom est posé. **ḥattāʾth**, pour ce que la raison du nom vise.
+@@ 28adfd29
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010. Les comptes du nom et de *Khristos* y sont faits mot par mot. *Matthieu* 1:21 ; *Marc* 1:24, 8:29 et 10:47 ; *Luc* 1:31 et 2:21 ; *Jean* 1:41 ; *Actes des apôtres* 7:45 et 13:6 ; *Colossiens* 4:11 ; *Hébreux* 4:8.
+@@ 5d80e667
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. La forme brève y est écrite vingt-neuf fois en hébreu, dans *Esdras*, *Néhémie* et les *Chroniques*, et une fois en araméen (*Esdras* 5:2).
+@@ 6c0ace41
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée ישׁוע, forme tardive de יהושׁע, et ישׁע, délivrer.
+@@ 76e40da4
+- [*Semantics of Ancient Hebrew Database*, à l'entrée ישׁע](https://sahd-online.com/words/y-sh-3/) : le sens du verbe, et la discussion sur « faire de la place ».
+@@ a6559baa
+Yéshūaʿ de Nātsəřath
+@@ 8c080f96
+Cet homme ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Ἰησοῦς. Le nom, lui, est bien dans le texte hébreu, sous le numéro 3442 : vingt-neuf fois, dont dix pour le **kohén gādōl** du retour, à qui va ce numéro. La forme longue, יְהוֹשֻׁעַ, a le numéro 3091 ; elle va au fils de Nūn.
+@@ fef2dbec
+# Miřyām, mère de Yéshūaʿ
+@@ 292e70ba
+(*Miřyām* / מִרְיָם) — le nom de la sœur de [[Moshèh]] et d'[[ʾAhăřon]], la première femme que le corpus appelle *nəvīʾāh*. Le texte ne l'explique pas. On y a lu l'aimée, la rébellion, l'amer, l'élevée ; chacune de ces lectures est donnée avec [[Miryam-sœur-de-Mosheh|Miřyām]].
+@@ 9b2bc7f3
+==C'est le même **shém**.== Le français a fait de l'une « Myriam » et de l'autre « Marie », et le lecteur ne voit plus qu'il s'agit d'un seul nom. *Luc* l'écrit presque toujours Μαριάμ, exactement comme la Septante écrivait la sœur d'ʾAhăřon ; *Matthieu* et *Marc* écrivent le plus souvent Μαρία, une forme grecque du même nom.
+@@ 9bd9fd4e
+En Judée, vers le premier siècle, c'est ==l'un des deux noms de femme les plus portés==, avec Shəlomīth et ses formes — on le sait par les textes et les inscriptions de ce temps. Les *Bəsōřōth* doivent donc dire de laquelle elles parlent, et pour celle-ci elles le font par son fils.
+@@ 71bb6869
+## L'annonce
+@@ 67b6b183
+À [[Natsrat|Nātsəřath]], en [[Gālīl]], [[Gavřīʾél]] vient vers une jeune fille promise à un homme nommé Yōséf, ==de la maison de [[Dāwid]]== (*Luc* 1:26-27). Il lui annonce un fils, et le nom qu'il portera : Yéshūaʿ. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], quelques mois plus tôt, avait demandé à quoi il connaîtrait la chose (*Luc* 1:18). Elle demande comment elle se fera (*Luc* 1:34). Puis elle se dit servante, et consent à la parole (*Luc* 1:38).
+@@ 72f407ed
+*Matthieu* raconte la même attente du côté de Yōséf, à qui un songe dit de la prendre chez lui (*Matthieu* 1:18-25).
+@@ 263521b6
+## Chez ʾĔlīshèvaʿ
+@@ dd4c6207
+Elle part en hâte vers une ville de la montagne de [[Yehudah|Yəhūdāh]], chez sa parente [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. À sa voix, l'enfant que porte ʾĔlīshèvaʿ — [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] — tressaille, et ʾĔlīshèvaʿ est remplie de **Řūaḥ ha-Qodèsh** (*Luc* 1:39-41).
+@@ dac71843
+Et Miřyām répond par un chant (*Luc* 1:46-55). Il reprend celui de [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] (*1 Samuel* 2:1-10) : les puissants renversés, ceux d'en bas relevés, les affamés rassasiés. ==La première Miřyām aussi avait chanté==, de l'autre côté de la mer, quand le cheval et son cavalier furent jetés dans les eaux (*Exode* 15:21). Deux femmes du même nom, et deux chants sur ce que **YHWH** renverse.
+@@ 74924b85
+## L'enfant
+@@ b19df4bf
+Elle met au monde son fils à [[Beit-Leḥem|Béth Lèḥèm]], et le couche dans une mangeoire (*Luc* 2:7). Elle garde ce qu'on dit de l'enfant (*Luc* 2:19, 51). Au Temple, un vieil homme, Shimʿōn, prend l'enfant dans ses bras, puis se tourne vers elle seule : « *une épée te traversera la* **nèfèsh** » (*Luc* 2:34-35).
+@@ b8204291
+## Celle que Jean ne nomme pas
+@@ a0d8d57e
+*Jean* ne l'appelle jamais par son nom. Il dit ==la mère de Yéshūaʿ==, et rien d'autre. Aux noces de [[Qanah-de-Galil|Qānāh]], c'est elle qui voit que le vin manque, et qui dit aux serviteurs : « *tout ce qu'il vous dira, faites-le* » (*Jean* 2:1-5). Et au pied de l'exécution, elle se tient là, et Yéshūaʿ la confie au disciple qu'il aimait (*Jean* 19:25-27).
+@@ 3f774af4
+Les gens de son village, eux, la nomment, quand ils s'étonnent de lui : « *n'est-il pas le charpentier, le fils de Miřyām ?* » (*Marc* 6:3). Et après la montée, elle est à [[Yerushalayim|Yəřūshālayim]], avec les disciples et avec les frères de Yéshūaʿ, dans la chambre haute où l'on prie (*Actes des apôtres* 1:14).
+@@ aae5be81
+Son fils : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Sa parente : [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], et l'enfant qui tressaille, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. Celui qui lui parle : [[Gavřīʾél]]. Le village : [[Natsrat|Nātsəřath]]. La maison de Yōséf : [[Dāwid]].
+@@ 9e5793dc
+Celle dont elle reprend le chant : [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]. Ceux que le village nomme avec elle : [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]].
+@@ 49c07b68
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans l'édition [SBLGNT](https://sblgnt.com/), 2010 : dans *Luc*, elle est Μαριάμ dix fois et Μαρία deux fois ; dans *Matthieu*, Μαρία quatre fois et Μαριάμ une fois. *Jean* ne la nomme jamais.
+@@ 2b066550
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : *Exode* 15:20-21 et *1 Samuel* 2:1-10.
+@@ d6902e42
+- Claude Cohen-Matlofsky, [*Onomastics and Statistics in Second Temple Judaism*](https://bibleinterp.arizona.edu/opeds/coh368026) : d'après le relevé de Tal Ilan, 26 femmes pour *Shəlomtsiyyōn* et ses formes, 24 pour *Miřyām* et les siennes.
+@@ 8c865646
+Les dictionnaires rangent ce nom sous le numéro 4813, celui de Miřyām, sœur de Moshèh. La mère de Yéshūaʿ ne paraît dans aucun verset hébreu : elle ne nous vient que du grec, Μαριάμ ou Μαρία. C'est le même nom.
+@@ ac401465
+# Kéfāʾ
+@@ f06e39b6
+(*Kéfāʾ* / כֵּיפָא) est un mot araméen, celui de la langue qu'on parlait en [[Gālīl]] : ==le roc, la pierre==. Le grec l'a reçu de deux façons. Il l'a transcrit — Κηφᾶς, *Kēfas* —, et il l'a traduit — Πέτρος, *Petros*, la pierre. *Jean* 1:42 fait les deux d'un coup : « *tu seras appelé Kéfāʾ — ce qui se traduit* Petros ». Le français a gardé la traduction, « Pierre », et perdu le nom.
+@@ 9769c159
+L'hébreu a un mot parent, *kéf* (כֵּף), qui ne paraît qu'au pluriel, et deux fois seulement, pour l'endroit où l'on se réfugie. Les habitants d'une ville fuient devant les cavaliers et « *grimpent dans les rochers* » (*Jérémie* 4:29) ; des hommes chassés de partout habitent « *dans les trous de la poussière et les rochers* » (*Job* 30:6).
+@@ 1a8a317e
+*Matthieu* 16:18 fait un jeu de mots que seul le grec rend visible : *Petros*, et sur cette *petra*. En araméen, ==ce serait le même mot deux fois==.
+@@ 4a046404
+## Un shém donné à un homme qui en avait un
+@@ fd96e924
+Il s'appelait Shimʿōn. Les textes lui donnent un père, et ne s'accordent pas sur son nom : « *fils de Yōḥānān* » chez *Jean* (*Jean* 1:42 ; 21:15), *Bař-Yōnāh*, « fils de Yōnāh », chez *Matthieu* (*Matthieu* 16:17). Une des éditions grecques porte *Yōnāh* chez *Jean* aussi. L'ONT ne tranche pas.
+@@ 813cba6b
+Trois *Bəsōřōth* racontent le nouveau nom, et ne le placent pas au même moment. Chez *Jean*, il est donné ==à la première rencontre== : son frère Andreas l'amène, Yéshūaʿ le regarde, et parle (*Jean* 1:42). Chez *Marc*, quand les Douze sont établis (*Marc* 3:16). Chez *Matthieu*, plus tard, dans la région de *Kaisareia* de *Filippos*, avec le jeu de la pierre (*Matthieu* 16:18).
+@@ f610ecac
+Le corpus connaît des **shémōth** qui changent : [[ʾAvřām]] devient [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] devient [[Yisřāʾél]]. Ici, rien ne s'efface. Au dernier chapitre de *Jean*, au bord du lac, Yéshūaʿ l'appelle encore trois fois « *Shimʿōn, fils de Yōḥānān* » (*Jean* 21:15-17). ==Le nouveau nom s'ajoute à l'ancien, il ne le remplace pas.==
+@@ 221d69f4
+## Le pêcheur
+@@ 762f03c1
+On le rencontre dans l'eau. Lui et son frère lancent le filet dans la mer de [[Gālīl]] (*Marc* 1:16). On lui dit de venir, et il laisse les filets (*Marc* 1:18). Il a une maison à [[Kefar-Naḥum|Kəfař-Naḥūm]] (*Marc* 1:29), et une femme, que [[Shaʾul-de-Tarsos|Shāʾūl]] mentionne en passant : elle l'accompagne sur les routes (*1 Corinthiens* 9:5).
+@@ b087fd26
+La nuit de l'arrestation, il entre dans la cour du **kohén gādōl** et se chauffe au feu avec les serviteurs. Une servante le reconnaît. Il nie, trois fois. Un coq chante, et il pleure (*Marc* 14:66-72).
+@@ 14aed4f7
+*Jean* lui rend la scène en miroir. Au bord du lac, après un repas de poissons, Yéshūaʿ lui pose trois fois la même question, et trois fois lui confie le troupeau : « *fais paître mes agneaux* », « *sois le berger de mes brebis* » (*Jean* 21:15-17). ==Le pêcheur devient **řoʿèh**== — le mot hébreu de celui qui fait paître un troupeau.
+@@ e1b19c57
+## Celui qu'on va voir
+@@ bef9f6fe
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'appelle presque toujours de son nom araméen, même quand il écrit en grec aux gens de *Korinthos* ou de *Galatia* : *Kēfas* huit fois, *Petros* deux fois. Trois ans après Dammāsèq, il monte à [[Yerushalayim|Yəřūshālayim]] pour faire sa connaissance, et reste quinze jours chez lui (*Galates* 1:18).
+@@ 3da02dee
+Il le compte parmi les trois qu'on tient pour ==des colonnes==, avec [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Galates* 2:9). Et il raconte, sans l'adoucir, le jour où il s'est opposé à lui en face, à *Antiokheia* : Kéfāʾ mangeait avec les **gōyim**, et s'est retiré de leur table quand des gens sont venus de chez Yaʿăqov (*Galates* 2:11-12). ==Le corpus raconte aussi ses reculs.==
+@@ 0db10259
+Dans l'assemblée de [[Yerushalayim|Yəřūshālayim]], Yaʿăqov l'appelle Συμεών (*Actes des apôtres* 15:14) — la forme la plus proche de l'hébreu, celle que la Septante donne au fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], et non Σίμων, le nom grec qu'on lui donne d'ordinaire. À [[Yāfō]], sur un toit, il voit une toile descendre, et c'est de là qu'on l'envoie dans la maison d'un officier romain (*Actes des apôtres* 10).
+@@ 35c38250
+Deux *ʾIggəřōth* portent son nom. L'ONT range la première avant la destruction du Temple, et la seconde après. Son nom y marquerait alors ==d'où vient l'enseignement==, plutôt que la main qui l'a écrit. La seconde s'ouvre sur Συμεὼν Πέτρος (*2 Pierre* 1:1 ; une des éditions grecques lit Σίμων) : les deux noms, côte à côte.
+@@ aae426b4
+Shimʿōn, le nom qu'il portait, et qu'il garde. [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]], le nom que *Jean* donne à son père, et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], son compagnon le plus constant ; [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]], le troisième des proches.
+@@ d965b52d
+[[Shaʾul-de-Tarsos|Shāʾūl]], qui l'appelle par son nom araméen. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], qui l'appelle Συμεών.
+@@ 70fdc2ed
+[[Gālīl]], [[Kefar-Naḥum|Kəfař-Naḥūm]], [[Yāfō]] — le lac, la maison, le toit.
+@@ a4b2f74f
+**řoʿèh**, pour ce qu'on lui confie.
+@@ 147b8a33
+- ==Le texte grec== de l'édition SBL (2010). *Kēfas* y paraît neuf fois : huit chez Shāʾūl, une chez *Jean*. L'édition signale aussi les endroits où les manuscrits se partagent, comme « *fils de Yōḥānān* » ou « *fils de Yōnāh* » en *Jean* 1:42.
+@@ a1700b7c
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée כֵּף : le mot hébreu, l'araméen *kéfāʾ* et l'akkadien *kāpu* disent tous « le rocher ».
+@@ ba2d96eb
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : *Jérémie* 4:29 et *Job* 30:6, les deux seuls emplois du mot parent.
+@@ d42d1e85
+Le nom ne nous vient que du grec des *Bəsōřōth* et des *ʾIggəřōth*, Κηφᾶς, qui transcrit l'araméen. ==Aucun numéro de Strong ne peut lui être attribué== : le texte hébreu ne porte pas ce mot araméen.
+@@ f557ec76
+Il porte en revanche son parent hébreu, *kef* (3710), au pluriel et deux fois seulement : *Jérémie* 4:29 et *Job* 30:6.
+@@ 1262c1f9
+# Shāʾūl de Tarsos
+@@ 1f5186e3
+Ce **nāvīʾ** porte le nom du premier **mèlèkh** d'[[Yisřāʾél]], [[Shaʾul-fils-de-Qish|Shāʾūl]] fils de [[Qīsh]] (*Shāʾūl* / שָׁאוּל) : le participe passif de (*shāʾal* / שָׁאַל), demander — ==le demandé==.
+@@ a13283a2
+Et c'est ==le même **shém**==, dans la même tribu. Il dit deux fois qu'il est de la tribu de [[Binyāmīn]] (*Romains* 11:1 ; *Philippiens* 3:5), et la seconde fois il ajoute : « *hébreu né d'hébreux* ». ==Il porte le nom du **mèlèkh**, dans la tribu du **mèlèkh**.==
+@@ 7d428237
+Le grec l'écrit de deux façons, et la différence parle. Le récit l'appelle *Saulos* (Σαῦλος), avec une terminaison grecque qui se décline. Mais quand une voix s'adresse à lui, le nom redevient hébreu : *Saoul* (Σαούλ), qui ne se décline pas. Quinze fois *Saulos*, huit fois *Saoul* — et un neuvième *Saoul*, qui est le **mèlèkh**.
+@@ daadab94
+Les lettres שאול, sans leurs voyelles, sont aussi celles du **Shəʾōl**. Seuls les points-voyelles séparent les deux mots.
+@@ 3c9339b4
+## L'homme de Tarsos
+@@ bf16988a
+Il naît à *Tarsos* (Tarse), en *Kilikia* (Cilicie), et grandit à [[Yerushalayim|Yəřūshālayim]], « *aux pieds de* Gamlīʾél » (*Actes des apôtres* 22:3). Arrêté dans le Temple, il dit d'où il vient : « *je suis un homme* yəhūdī, *de* Tarsos *en* Kilikia, *citoyen d'une ville qui n'est pas sans renom* » (*Actes des apôtres* 21:39).
+@@ efc1c828
+Le récit le fait entrer en silence. Des hommes lapident *Stefanos* (Étienne) hors de la ville, et les témoins déposent leurs vêtements « *aux pieds d'un jeune homme qu'on appelait* Saulos » (*Actes des apôtres* 7:58). Puis il entre dans les maisons et traîne au-dehors ceux du **qāhāl**, hommes et femmes (*Actes des apôtres* 8:3).
+@@ d5e790e8
+## Sur la route de Dammāsèq
+@@ eb94768b
+Il demande au **kohén gādōl** des lettres pour les synagogues de [[Dammeseq|Dammāsèq]], et il part (*Actes des apôtres* 9:1-2). Près de la ville, une lumière venue des **shāmayim** l'enveloppe. Il tombe à terre, et il entend une voix. Il précisera plus tard qu'elle lui parlait ==en hébreu== — c'est le mot du grec, qui peut désigner l'araméen qu'on parlait alors : « *Shāʾūl, Shāʾūl, pourquoi me poursuis-tu ?* » (*Actes des apôtres* 26:14).
+@@ 4e104e47
+Il se relève les yeux ouverts, et ne voit rien. On le conduit par la main jusqu'à la ville, où il reste trois jours sans voir, sans manger ni boire (*Actes des apôtres* 9:8-9).
+@@ 38dd489f
+Dans la ville, un homme nommé Ḥănanyāh reçoit l'ordre d'aller le trouver. Il hésite : il sait ce que cet homme est venu faire. La voix répond : « *va, car il est pour moi un **kəlī** de choix* » (*Actes des apôtres* 9:15) — (*kəlī* / כְּלִי | *skeuos* / σκεῦος), le mot par lequel la Septante rend **kəlī** neuf fois sur dix. Il est choisi pour porter ce nom devant les **gōyim**, devant des rois, et devant les fils d'Yisřāʾél.
+@@ 88227687
+Ḥănanyāh entre, pose les mains sur lui, et l'appelle lui aussi de la forme hébraïque : « *Shāʾūl, frère* » (*Actes des apôtres* 9:17). ==Les deux premières bouches qui lui parlent disent son nom en hébreu.==
+@@ 5dac0588
+## Saulos, qui est aussi Paulos
+@@ 6a07412b
+==Deux noms, et non un nom changé.== *Actes des apôtres* 13:9 écrit : « Saulos, *qui est aussi* Paulos ». Le texte ne dit pas qu'on le renomme. La phrase tombe à *Kupros* (Chypre), dans l'entourage d'un proconsul romain qui porte lui-même ce nom, *Sergios Paulos* (*Actes des apôtres* 13:7) ; le texte ne dit pas pourquoi.
+@@ 050a1717
+À partir de là, le récit l'appelle *Paulos* (Paul), et c'est ainsi qu'il signe ses lettres. Rien de commun avec [[ʾAvřām]] devenant [[ʾAvřāhām]] : rien n'est donné, rien n'est retiré. Un homme de deux mondes porte un nom pour chacun.
+@@ 0593eeb1
+## Le nāvīʾ
+@@ c84c9f6c
+==Le texte le range parmi les **nəvīʾīm**.== À *Antiokheia* (Antioche), le récit nomme ceux que le **qāhāl** compte comme *profētai kai didaskaloi* (προφῆται καὶ διδάσκαλοι) — des **nəvīʾīm**, et des hommes qui enseignent —, et la liste se clôt sur lui (*Actes des apôtres* 13:1). C'est là que la **Řūaḥ ha-Qodèsh** parle : « *mettez à part pour moi* Barnabas *et* Saulos » (*Actes des apôtres* 13:2).
+@@ a235c0cb
+Le verbe est *aforizein* (ἀφορίζειν) : séparer, mettre à part pour un office. Il l'emploie lui-même pour dire ce qu'il est — « *mis à part pour la* bəsōřāh » (*Romains* 1:1) — et pour dire quand cela a commencé : « *celui qui m'a mis à part dès le ventre de ma mère, et appelé* » (*Galates* 1:15).
+@@ e8b51cf2
+Ces mots ne sont pas neufs. *Ek koilias mētros mou*, « dès le ventre de ma mère », et le verbe *kalein*, appeler : c'est le grec de la Septante, mot pour mot, quand parle le serviteur que **YHWH** « *a appelé dès le ventre* » (*Ésaïe* 49:1). Ce serviteur est fait « *lumière des* **gōyim** » (49:6), et Shāʾūl prend ce verset pour lui et pour *Barnabas* (*Actes des apôtres* 13:47). Un autre appel lui ressemble, celui de [[Yirmeyahu|Yiřməyāhū]] : « *avant que tu sortes du sein, je t'ai consacré ;* **nāvīʾ** *pour les* **gōyim**, *je t'ai installé* » (*Jérémie* 1:5). L'appel de *Galates* va vers les mêmes : il est appelé pour porter la nouvelle ==parmi les **gōyim**== (*Galates* 1:16), et le verbe grec est celui du **məvasséř**.
+@@ b71d2a43
+Le récit raconte cet appel trois fois. À la troisième, la voix parle comme elle parlait aux **nəvīʾīm** (*Actes des apôtres* 26:16-18). « *Lève-toi, et tiens-toi sur tes pieds* » : c'est ce qu'entend [[Yeḥezqeʾl|Yəḥèzqéʾl]] (*Ézéchiel* 2:1). « *Je te délivrerai… vers eux je t'envoie* » : c'est la promesse faite à Yiřməyāhū (*Jérémie* 1:7-8). « *Pour ouvrir leurs yeux* » : c'est la tâche du serviteur (*Ésaïe* 42:7).
+@@ d017c5b9
+Et la première scène que le récit raconte de son envoi est un **mishpāt**. À *Kupros*, rempli de la **Řūaḥ ha-Qodèsh**, il se tourne vers un magicien que le texte appelle (*pseudoprofētēs* / ψευδοπροφήτης), un faux **nāvīʾ**, et lui dit : « *la main du Seigneur est sur toi* ». L'homme devient aveugle, et cherche autour de lui qui le conduise par la main (*Actes des apôtres* 13:6-11). Le grec emploie le même mot que pour lui, sur la route de Dammāsèq (*Actes des apôtres* 9:8). Le texte ne commente pas.
+@@ 060f7208
+Le récit lui donne aussi des visions de nuit (*Actes des apôtres* 16:9 ; 18:9), et dans l'une d'elles la voix lui dit ce qu'elle disait à Yiřməyāhū : « *ne crains pas… car je suis avec toi* » (*Actes des apôtres* 18:9-10 ; *Jérémie* 1:8). Il parle lui-même de « *visions et de dévoilements du Seigneur* » (*2 Corinthiens* 12:1).
+@@ 701f1772
+==Le shālīaḥ est un des visages de cette fonction, non une autre fonction.== Il se nomme en tête de ses lettres « *appelé* apostolos » (*Romains* 1:1), et l'ONT rend le mot par (*shālīaḥ* / שָׁלִיחַ | *apostolos* / ἀπόστολος). Il n'écrit jamais « apôtre » : le mot hébreu ne dit rien du rang de celui qui le porte, seulement qu'il a été envoyé, et par qui. Le grec énumère les envoyés, puis les **nəvīʾīm**, comme deux charges (*1 Corinthiens* 12:28). L'hébreu, lui, appelle les **nəvīʾīm** avec le verbe de l'envoi, *shālaḥ* : « *qui enverrai-je ?* » (*Ésaïe* 6:8). Le **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] dit de lui-même qu'il est *shālūaḥ*, « envoyé » (*1 Rois* 14:6), et un manuscrit ancien de la Septante y écrit *apostolos*. Shāʾūl est compté parmi les **nəvīʾīm**, puis envoyé, dans la même scène (*Actes des apôtres* 13:1-4). Chez cet homme, on voit plusieurs de ses faces à la fois : l'envoyé, le **ḥozèh** qui voit, le **məvasséř** qui porte la nouvelle, le **mōřèh** qui enseigne — un an entier, à *Antiokheia* (*Actes des apôtres* 11:26).
+@@ 7cc157ff
+## L'homme qui nomme le mèlèkh
+@@ 4a1e6572
+C'est dans sa bouche, et nulle part ailleurs dans le grec, que l'autre Shāʾūl reparaît. Dans une synagogue d'*Antiokheia* de *Pisidia*, il raconte l'histoire d'[[Yisřāʾél]], arrive au temps où le peuple demanda un **mèlèkh**, et le nomme en entier : « *Shāʾūl, fils de Qīsh, un homme de la tribu de Binyāmīn* », quarante ans (*Actes des apôtres* 13:21).
+@@ 328ec51f
+==L'homme qui porte le nom du **mèlèkh** nomme le **mèlèkh**.==
+@@ afdb1e1b
+## La main qui signe
+@@ 7b68a0c9
+Il dicte ses lettres. À la fin des *Romains*, celui qui tient la plume se nomme : « *moi,* Tertios, *qui ai écrit la lettre* » (*Romains* 16:22). Et il signe de sa propre main : « *la salutation est de ma main, à moi,* Paulos ; *c'est le signe dans toute lettre* » (*2 Thessaloniciens* 3:17 ; voir *Galates* 6:11). La pensée est la sienne, la plume peut être celle d'un autre, et la signature authentifie. C'est un ==auteur attesté== : l'autorité est la sienne, quelle que soit la main qui tient le calame.
+@@ 5f20702a
+L'ONT range sous son nom dix *ʾIggəřōth* écrites avant le *Ḥurban*, la destruction du Temple, de *Romains* à *Philémon* — en signalant que deux d'entre elles, *Éphésiens* et *Colossiens*, pourraient venir de ceux qui l'ont suivi. Il place après le *Ḥurban* les trois lettres à *Timotheos* et à *Titos*, comme écrites dans sa lignée plutôt que de sa main.
+@@ e668d3b4
+Le même **shém**, dans la même tribu : [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** d'[[Yisřāʾél]], de [[Binyāmīn]] comme lui — celui qu'il nomme à *Antiokheia*.
+@@ 7e3e3f2a
+[[Dammeseq|Dammāsèq]], où il est arrêté. [[Yerushalayim|Yəřūshālayim]], où il a grandi. [[Kéfāʾ]] et [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], qu'il va voir à Yəřūshālayim. [[Shimʿon-appelé-Niger|Shimʿōn]] appelé Niger et [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], avec qui il est compté à *Antiokheia*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], dont la voix l'arrête.
+@@ 768a9f7b
+**nāvīʾ**, pour ce qu'il est. **shālīaḥ**, **ḥozèh**, **məvasséř** et **mōřèh**, pour les visages de la fonction qu'on lui voit. **kəlī**, pour le mot de la voix.
+@@ 031c934b
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans l'édition SBLGNT. On y compte quinze fois *Saulos*, neuf fois *Saoul* — huit pour lui, une pour le **mèlèkh** —, toutes dans les *Actes*, et cent cinquante-huit fois *Paulos*, en comptant le proconsul.
+@@ 4c1657cc
+- [Joseph Thayer, *A Greek-English Lexicon of the New Testament*](https://lsj.gr/wiki/%E1%BC%99%CE%B2%CF%81%CE%B1%CE%90%CF%82), à l'entrée Ἑβραΐς : dans les *Actes*, la « *langue hébraïque* » est l'araméen parlé en Judée.
+@@ 633297f2
+- ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet MACULA. Elle rend **kəlī** par *skeuos* 211 fois sur 236 emplois comparés. L'alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
+@@ e371a188
+- [La Septante, *Ésaïe* 49](https://ebible.org/grcbrent/ISA49.htm), dans l'édition Brenton : *ek koilias mētros mou ekalese*, au verset 1 ; « lumière des nations », au verset 6.
+@@ 3e0ad962
+- [Joseph Thayer, *A Greek-English Lexicon of the New Testament*](https://biblehub.com/greek/652.htm), 1889, à l'entrée ἀπόστολος : l'envoyé porteur d'un ordre. Il signale le mot en *1 Rois* 14:6, dans le manuscrit grec dit Alexandrinus, pour l'hébreu *shālūaḥ*.
+@@ d6c886f5
+Le nom hébreu porte le numéro 7586, celui de Shāʾūl, fils de Qīsh. L'homme de Tarsos ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Σαῦλος et Σαούλ.
+@@ d9e93abb
+# Lōt
+@@ 5a644b3e
+*LOT* — une seule syllabe.
+@@ b1dff307
+(*Lōt* / לוֹט). On y entend un verbe rare, *lūt*, ==envelopper==. L'épée de Golyāth est « *enveloppée dans un manteau* » (*1 Samuel* 21:10 (21:9)). ʾÉliyyāhū enveloppe son visage quand il entend la voix (*1 Rois* 19:13). En *Ésaïe* 25:7, *lōt* est même un nom : ==le voile== posé sur tous les peuples.
+@@ 09bb5f30
+==Le texte ne fait jamais ce rapprochement lui-même==, et l'origine du nom reste obscure. Mais l'oreille l'entend, chez un homme qui verra si tard où il habite.
+@@ b41dad5c
+## Il lève les yeux
+@@ db3a666c
+Lōt a perdu son père, [[Hāřān]]. Il suit [[ʾAvřām]] partout. Un jour, les troupeaux sont trop nombreux, les bergers se disputent, et son oncle lui dit : choisis.
+@@ 0dc69d82
+Lōt lève les yeux. Toute la plaine du [[Yařdén]] est arrosée, « *comme le jardin de **YHWH*** » (*Genèse* 13:10). Il choisit ce qu'il voit. Le verset ajoute, à voix basse : c'était avant que **YHWH** détruise [[Sedom|Sədom]].
+@@ ea035073
+## Pas à pas
+@@ 32101888
+Suis ses adresses. ==Le texte ne le juge pas, il dit où il est== :
+@@ 2ae57af3
+- il part vers l'orient (*Genèse* 13:11) ;
+@@ 5613b851
+- il plante sa tente jusqu'à [[Sedom|Sədom]] (*Genèse* 13:12) ;
+@@ 14833288
+- il habite dans [[Sedom|Sədom]] (*Genèse* 14:12). On l'y fait prisonnier, et son oncle vient le délivrer ;
+@@ 11726e5d
+- il est assis à la porte de [[Sedom|Sədom]] (*Genèse* 19:1).
+@@ c7efbd1e
+La porte d'une ville, c'est là qu'on se retrouve, qu'on traite les affaires et qu'on juge (*Deutéronome* 21:19). Il y a sa place, ou il le croit. Le soir même, les habitants lui crient : « *il est venu en étranger, et il veut faire le juge !* » (*Genèse* 19:9).
+@@ bf089728
+## La main tendue
+@@ 36f286a7
+Ce soir-là, il ouvre sa maison à deux inconnus. Il les protège, au point d'offrir ses propres filles à la foule. Le texte le raconte et ne dit rien.
+@@ 95c91821
+À l'aube, il faut fuir. ==Et il traîne.== Alors les **malʾākhīm** le prennent par la main, lui, son **ʾishshāh** et ses deux filles, « *par la compassion de **YHWH** pour lui* » (*Genèse* 19:16). Il dira lui-même qu'un grand **ḥèsèd** a gardé en vie sa **nèfèsh** (*Genèse* 19:19).
+@@ 4ea59772
+Il finit dans une grotte, avec ses filles. Elles croient qu'il ne reste plus d'homme sur la terre, l'enivrent, et ont de lui deux fils : [[Moʾav|Mōʾāv]] et Bèn-ʿAmmī (*Genèse* 19:30-38). Deux peuples en sortiront. Et **YHWH** interdira à Yisřāʾél de toucher à leur pays, car il l'a donné « *aux fils de Lōt* » (*Deutéronome* 2:9 et 2:19).
+@@ a5304e83
+Sa maison : [[Hāřān]] son père, [[ʾAvřāhām]] son oncle, [[Milkāh]] et [[Yiskāh]] ses sœurs, [[Moʾav|Mōʾāv]] son fils.
+@@ 65dcd6de
+Les lieux : [[Sedom|Sədom]] où il s'installe, [[Tsoʿař]] où il se réfugie.
+@@ 9eb187e2
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît trente-trois fois, dont trente dans la *Genèse*. Le verbe « envelopper » y est très rare.
+@@ 82a0d3a5
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées לוט et לוֹט : envelopper, le voile, l'homme.
+@@ ad2fb29a
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 236 : un nom obscur ; p. 307 : la porte, lieu de rencontre et d'affaires.
+@@ 5c60ce2f
+- [« Lot », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/lot) : le récit suivi pas à pas, et les « fils de Lōt », [[Moʾav|Mōʾāv]] et ʿAmmōn.
+@@ 6745f07a
+# Řivqāh
+@@ 5a0a1ba6
+(*Řivqāh* / רִבְקָה) — ==le texte ne l'explique pas==. On le rapproche de *mařbéq* (מַרְבֵּק), ==l'étable où l'on tient le veau à l'attache== (*1 Samuel* 28:24) : le nom dirait alors *le lien*, *ce qui attache*. C'est une proposition, et rien ne la confirme.
+@@ 252033cf
+==À la source.== Le serviteur d'[[ʾAvřāhām]] est arrivé à la ville de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] avec dix chameaux. Il n'a pas fini de prier que la voici, « *sa cruche sur l'épaule* » (*Genèse* 24:15). Il lui demande à boire ; elle lui donne, puis dit : « *pour tes chameaux aussi je puiserai* » (24:19). Dix chameaux qui sortent du désert, une cruche, et la source en contrebas. Elle vide sa cruche dans l'abreuvoir, ==elle court== puiser encore, et elle puise pour tous (24:20). On ne lui avait demandé qu'une gorgée.
+@@ 52199119
+==Le consentement.== Sa famille veut la retenir quelques jours. On l'appelle, et on lui pose la question : « *iras-tu avec cet **ʾīsh** ?* » Elle répond d'un seul mot : *ʾélékh*, ==j'irai== (24:58). C'est le verbe du départ, celui de *lèkh-ləkhā* : elle quitte la même maison qu'[[ʾAvřāhām]] avait quittée.
+@@ 86bd8694
+==La tente.== [[Yitsḥāq]] l'amène dans la tente de [[Sāřāh]] sa mère. Elle devient sa **ʾishshāh**, il l'aime, « *et [[Yitsḥāq]] fut consolé après sa mère* » (*wa-yinnāḥèm*, 24:67) — le verbe de **nāḥam**.
+@@ bea476d7
+### Celle qui va consulter
+@@ d89d4387
+Elle est stérile vingt ans ; [[Yitsḥāq]] supplie pour elle. Puis les enfants se heurtent dans son ventre, et elle dit : « *s'il en est ainsi, pourquoi suis-je là ?* » (*lāmmāh zèh ʾānokhī*). Et le texte écrit : *wa-télèkh li-dřosh ʾèth-YHWH* — ==elle alla consulter **YHWH**== (*Genèse* 25:22). ==Personne avant elle, dans le récit, ne va consulter **YHWH**.== Le verbe *dāřash* n'avait encore servi qu'à **ʾĔlohīm** réclamant le sang versé (9:5).
+@@ 7bd8e49d
+La réponse est une parole sur deux **gōyim**, qui finit par trois mots : *wə-řav yaʿăvod tsāʿīř*, « grand », « servira », « petit » (25:23). ==L'hébreu ne marque pas qui sert qui== : *le grand servira le petit*, ou *le grand, le petit le servira*. Le texte ne tranche pas, et l'ONT non plus. *Romains* 9:10-12 cite cet oracle.
+@@ b1e07aa3
+### Celle qui aime
+@@ 2bf1824c
+Le texte met les deux parents côte à côte, et la grammaire les sépare : « [[Yitsḥāq]] *aima ʿÉsāw, car le gibier était dans sa bouche ; et Řivqāh aime Yaʿăqov* » (25:28). Lui ==au passé, et avec une raison== ; elle ==au participe, et sans raison==.
+@@ 7a15408d
+Quand vient l'heure de la dotation, c'est elle qui entend, qui prépare le plat, qui revêt [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] des habits de son frère. Il a peur d'être découvert ; elle répond : « *sur moi ce qui te retirerait ton poids, mon fils* » — *ʿālay qiləlāthəkhā beni* (*Genèse* 27:13). C'est la *qəlālāh*, l'inverse de la dotation. Puis elle l'envoie chez son frère [[Lāvān]] : « *pourquoi serais-je privée de vous deux en un seul jour ?* » (27:45).
+@@ d5c0e69d
+==Après ce départ, elle disparaît du récit.== Sa mort n'est pas racontée. Le texte dit seulement la mort de sa nourrice, Dəvōřāh, sous un chêne près de [[Bet-ʾEl|Béth-ʾÉl]] (*Genèse* 35:8), et, par la bouche de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] mourant, qu'elle repose à Makhpélāh avec [[Yitsḥāq]] (49:31).
+@@ fc0eb633
+Sa maison d'origine : [[Lāvān]] son frère, [[Naḥor-fils-de-Teraḥ|Nāḥōř]] et [[Milkāh]] ses grands-parents, [[Ḥāřān]].
+@@ c599ff84
+Sa maison : [[Yitsḥāq]] son **ʾīsh**, [[ʿÉsāw]] et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ses fils.
+@@ e319ce28
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît trente fois, toutes dans la *Genèse* : 22:23, puis de 24 à 29, 35:8 et 49:31.
+@@ 7e8e628b
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée רִבְקָה, qui ne propose aucune étymologie ; à l'entrée מַרְבֵּק, l'étable, « le lieu où l'on attache ».
+@@ c60385c6
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans l'édition de la Society of Biblical Literature (SBLGNT, 2010) : *Romains* 9:10-12, où elle est nommée une fois.
+@@ 06b4995b
+# Řāḥél
+@@ ddae4c08
+(*Řāḥél* / רָחֵל) — ==la brebis==. Ce n'est pas un nom savant : c'est le mot de tous les jours pour la femelle du troupeau. Le corpus l'emploie au même sens dans la bouche de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], quand il fait les comptes de vingt ans de service : « *tes brebis et tes chèvres n'ont pas avorté* » (*řəḥélèkhā wə-ʿizzèkhā loʾ shikkélū*), *Genèse* 31:38. Et *Ésaïe* 53:7 parle de celui qui se tait « *comme une brebis devant ceux qui la tondent* » (*ū-khə-řāḥél lifné gozəzèhā*) — le verbe est **gāzaz**.
+@@ 6fdc4d36
+==Au puits.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] arrive de loin, des bergers attendent autour d'une pierre trop lourde. Le texte dit : « *Řāḥél arrivait avec le troupeau de son père, car elle était bergère* » (*kī řoʿāh hīʾ*), *Genèse* 29:9. ==Une femme qui s'appelle Brebis, et qui garde les brebis==. Le texte ne souligne pas la rencontre. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] roule la pierre seul, abreuve le troupeau, l'embrasse, et pleure.
+@@ 7c0fdbf3
+==Les sept ans.== Elle est « *belle de forme et belle d'aspect* » (29:17). Il sert sept ans pour elle, « *et ils furent à ses yeux comme quelques jours, parce qu'il l'aimait* » (29:20). Le matin des noces, c'est [[Léʾāh]] qui est sous la tente.
+@@ 513aa6eb
+==La stérile.== **YHWH** ouvre le sein de [[Léʾāh]] ; Řāḥél n'a pas d'enfant. Elle dit à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] : « *donne-moi des fils ; sinon, je suis morte* » (*Genèse* 30:1). Il lui répond qu'il n'est pas à la place d'**ʾĔlohīm**. Elle donne sa **shifḥāh** ; puis **ʾĔlohīm** se souvient d'elle, et elle enfante Yōséf, « *qu'il ajoute* ».
+@@ 0eae408a
+==Les təřāfīm.== Pendant que [[Lāvān]] est parti tondre ses brebis, Řāḥél emporte les figures de la maison de son père (*Genèse* 31:19). Quand il fouille la tente, elle est assise dessus, dans la selle du chameau, et s'excuse de ne pas se lever : « *la voie des femmes est sur moi* » (31:35). Il ne trouve rien.
+@@ dfb0fac4
+==La route.== Elle meurt en enfantant le second fils, sur le chemin d'Efrat, et le nomme [[Bèn-ʾŌnī]] avant de mourir. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dresse une stèle sur sa tombe, « *qui est la stèle du tombeau de Řāḥél jusqu'à ce jour* » (*Genèse* 35:20). Elle n'est pas ensevelie avec les autres à Makhpélāh, où repose [[Léʾāh]] (*Genèse* 49:31). Et des années plus tard, le vieil homme le dit encore à Yōséf : « *Řāḥél me mourut en chemin* » (*méthāh ʿālay Řāḥél*, 48:7).
+@@ 200099a0
+### Le tombeau, situé deux fois
+@@ b9912c73
+Le texte le place sur la route d'Efrat, « *qui est [[Beit-Leḥem|Béth Lèḥèm]]* » (*Genèse* 35:19 ; 48:7). *1 Samuel* 10:2 le place « *dans le territoire de [[Binyāmīn]]* », à Tsèltsaḥ. ==Le texte donne les deux==, et chacun a son appui. Pour le midi, il y a ces deux versets de la *Genèse*, qui nomment la ville. Pour le septentrion, il y a [[Yirmeyahu|Yiřməyāhū]], qui entend Řāḥél pleurer à Řāmāh (*Jérémie* 31:15) ; or Řāmāh est une ville de Binyāmīn (*Josué* 18:25).
+@@ 9d19bfa3
+## Celle qui pleure ses fils
+@@ 0ae6d1ba
+Des siècles plus tard, quand les fils sont emmenés en exil, [[Yirmeyahu|Yiřməyāhū]] l'entend encore : « *une voix s'entend à Řāmāh ... Řāḥél pleure sur ses fils, elle refuse d'être consolée, car ils ne sont plus* » (*Jérémie* 31:15). *Matthieu* 2:18 reprend le verset à [[Beit-Leḥem|Béth Lèḥèm]].
+@@ f9315786
+Et quand, à la porte de [[Beit-Leḥem|Béth Lèḥèm]], les anciens forment leur vœu pour la maison de [[Boʿaz]] et de [[Rut|Řūth]], ils nomment les deux sœurs ensemble : « *comme Řāḥél et comme Léʾāh, qui toutes deux ont bâti la maison de [[Yisřāʾél]]* » (*Ruth* 4:11).
+@@ 35ca91aa
+Sa maison : [[Lāvān]] son père, [[Léʾāh]] sa sœur, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] son **ʾīsh** ; Yōséf et [[Binyamin-fils-de-Yaʿaqov|Binyāmīn]] ses fils.
+@@ c6f7a2ce
+Le nom qu'elle donne en mourant : [[Bèn-ʾŌnī]].
+@@ cd03b401
+Le verbe de ceux qui tondent les brebis : **gāzaz**.
+@@ 1298ddaf
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quarante-sept fois, dont quarante-quatre dans la *Genèse*. Le mot « brebis », écrit avec les mêmes lettres, y paraît quatre fois : *Genèse* 31:38 et 32:15, *Ésaïe* 53:7, *Cantique* 6:6.
+@@ 2f1a3741
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée רָחֵל : la brebis, et les mots parents en araméen, en arabe et en akkadien.
+@@ 7d66d696
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans [l'édition de la Society of Biblical Literature](https://sblgnt.com/) (SBLGNT, 2010) : *Matthieu* 2:18, qui cite *Jérémie* 31:15.
+@@ 80dfaddb
+# Ḥannāh, mère de Shəmūʾél
+@@ df0b4bad
+(*Ḥannāh* / חַנָּה) — Anne dans nos Bibles. De *ḥānan* (חָנַן), ==se pencher vers quelqu'un pour lui donner== : c'est la racine de *ḥén*, la faveur. Le nom dit qu'une initiative est venue d'ailleurs. Il ne dit rien de ce qui l'aurait méritée.
+@@ 95340bb0
+## À Shiloh
+@@ 91c67ff8
+Elle monte chaque année à [[Shiloh]] avec la maison d'ʾÈlqānāh, son **ʾīsh**. Elle n'a pas d'enfant. L'autre épouse, Pəninnāh, en a, et elle la provoque jusqu'à ce qu'elle pleure et ne mange plus. L'hébreu appelle cette femme *tsāřāthāh* — sa rivale (*1 Samuel* 1:6).
+@@ 1a03e60f
+Ḥannāh monte prier, et elle fait un vœu. Ses premiers mots demandent un regard : « *si, voir, tu vois le* **ʿŏnī** *de ta servante* » (*1 Samuel* 1:11). Le verbe est doublé — l'infinitif, puis la forme conjuguée : ==l'hébreu insiste==. Et le **ʿŏnī** est ==la courbure sous laquelle on ploie== : le mot même que le **malʾākh** avait dit à [[Hāgāř]] dans le désert (*Genèse* 16:11).
+@@ 82d52ef3
+Elle prie ==sur son **lév**== (*mədabbèřèth ʿal-libbāh* / מְדַבֶּרֶת עַל־לִבָּהּ) : seules ses lèvres remuent, et sa voix ne s'entend pas. Le **kohén** ʿÉlī la regarde et la croit ivre (*1 Samuel* 1:13).
+@@ 96888abe
+## L'enfant demandé
+@@ 5bc3c914
+L'enfant vient. Elle le nomme [[Shemuʾel|Shəmūʾél]], « *car c'est à* **YHWH** *que je l'ai demandé* » (*1 Samuel* 1:20). Et dès qu'il est sevré elle le ramène et le laisse : « *il est* shāʾūl *à* **YHWH** » — prêté, demandé, c'est le même mot (*1 Samuel* 1:28).
+@@ c15d2131
+Chaque année, quand elle monte avec son **ʾīsh**, elle lui apporte ==une petite robe== qu'elle lui a faite (*1 Samuel* 2:19). Et le texte dit que **YHWH** la visita : elle enfanta encore trois fils et deux filles (2:21).
+@@ b7e1cb44
+## Le chant
+@@ 0d8a9f4a
+Le jour où elle laisse l'enfant, elle chante (*1 Samuel* 2:1-10). Son chant renverse ce qu'on croyait fixé : « *la stérile a enfanté sept fois* » ; « **YHWH** *fait mourir et fait vivre, il fait descendre au* **Shəʾōl** *et il en fait monter* » (2:5-6). Il se ferme sur un **mèlèkh** et sur *məshīḥō*, son oint (2:10). Quand elle le chante, ==il n'y a pas encore de **mèlèkh** en [[Yisřāʾél]]==.
+@@ 11b6c5b6
+Mille ans plus tard, le chant de [[Miryam-mère-de-Yeshuaʿ|Miřyām]] reprend le sien (*Luc* 1:46-55). Les puissants y descendent, les humbles montent, les affamés sont rassasiés, comme chez Ḥannāh. Et [[Miryam-mère-de-Yeshuaʿ|Miřyām]] dit que Dieu « *a regardé l'humiliation de sa servante* » (*Luc* 1:48). En grec, ce sont ==les mots mêmes du vœu de Ḥannāh== dans la Septante : *tapeinōsin tēs doulēs*. Au chapitre suivant paraît une autre femme du même **shém**, au Temple : [[Ḥannah-fille-de-Penuʾel|Ḥannāh]]. Le texte ne relie pas les deux femmes. Mais l'une et l'autre prient dans la maison de **YHWH**.
+@@ 20339bda
+Son fils : [[Shemuʾel|Shəmūʾél]]. Le lieu de sa prière : [[Shiloh]]. Celle qui reçut le même mot de **ʿŏnī** : [[Hāgāř]].
+@@ 695b1fb8
+Le mot de l'enfant prêté, *shāʾūl*, est aussi un **shém** : celui du premier roi, [[Shaʾul-fils-de-Qish|Shāʾūl]], que son fils oindra.
+@@ db356bc4
+Celle qui reprend son chant : [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
+@@ f54577bf
+Le même **shém**, porté par une autre : [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], la *nəvīʾāh* du Temple.
+@@ 0a5b78d4
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *1 Samuel* 1-2, et *Genèse* 16:11 pour le mot dit à [[Hāgāř]].
+@@ fb3c1c0e
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חנן, pour la racine : se pencher avec faveur.
+@@ 37eda9e2
+- [*1 Samuel* 1 dans la Septante](https://ebible.org/grcbrent/1SA01.htm) et *Luc* 1:46-55 dans [l'édition grecque de la SBL](https://sblgnt.com/), 2010 : les mots communs au vœu et au chant.
+@@ 74beb061
+Le texte hébreu ne donne ce nom qu'à elle, treize fois, toutes en *1 Samuel* 1-2.
+@@ 9f13d0e8
+# Qayin
+@@ 32a653e4
+Sa mère vient de l'enfanter, et elle dit :
+@@ 91185194
+> « *J'ai obtenu un **ʾīsh** avec **YHWH**.* » (*Genèse* 4:1)
+@@ d1dd80fb
+En hébreu, « j'ai obtenu » se dit *qānīthī* (*qānīthī* / קָנִיתִי). *Qayin* (*Qayin* / קַיִן) fait entendre ce verbe. ==C'est l'enfant obtenu.==
+@@ da1a2d66
+Le verbe *qānāh* (*qānāh* / קָנָה) est large. Il sert pour un champ qu'on achète (*Genèse* 33:19). Il sert aussi pour **YHWH**, qui « s'est acquis » un peuple (*Exode* 15:16), et pour **ʾÉl ʿÈlyōn**, *qonéh* du **shāmayim** et de l'**ʾèřèts** (*Genèse* 14:19). Là, il veut dire à la fois « celui qui a fondé » et « celui à qui cela appartient ».
+@@ 45031621
+La fin de la phrase est difficile. « Avec **YHWH** » se comprend d'ordinaire « avec l'aide de **YHWH** », mais la tournure n'a guère de parallèle. La Septante écrit : « par **ʾĔlohīm** ».
+@@ c847bd55
+## Le nom d'un forgeron ?
+@@ a44812a5
+Le jeu avec *qānīthī* est un jeu de sons. L'origine du mot est sans doute ailleurs. En arabe et en araméen, un mot de la même forme veut dire ==« forgeron »==. L'un des descendants de Qayin s'appelle justement [[Tūval-Qayin]], et il travaille le bronze et le fer.
+@@ 88846c61
+En hébreu, *qayin* est aussi un nom commun, une seule fois : c'est la lance d'un guerrier (*2 Samuel* 21:16). Et c'est le nom d'un peuple du désert, les [[Qeni|Qénites]] : dans *Nombres* 24:21-22, Bilʿām s'adresse à eux et les appelle *Qāyin*.
+@@ e25520f0
+## Les deux tributs
+@@ 0e7b0821
+Qayin travaille le sol, [[Hèvèl]] garde le petit bétail. Chacun apporte une *minḥāh* (*minḥāh* / מִנְחָה), le présent qu'on fait à plus grand que soi. **YHWH** regarde celle de [[Hèvèl]] et ne regarde pas la sienne. Le visage de Qayin tombe.
+@@ 37ad7cbf
+Alors **YHWH** lui parle, ==avant qu'il ait rien fait==. La **ḥattāʾth** est couchée à ta porte, lui dit-il ; son désir se porte vers toi, « *et toi, tu la gouverneras* » (*Genèse* 4:7). Le verbe est *māshal* (*māshal* / מָשַׁל), celui d'un chef sur un domaine.
+@@ 7d3e5230
+Il ne la gouverne pas. Il se lève contre son frère, dans le champ, et le tue.
+@@ 04694618
+## Ce que veut dire le signe
+@@ 492f77ad
+La sentence touche ce qu'il était : le sol qu'il travaillait ne lui donnera plus sa force. Il sera (*nāʿ wā-nād* / נָע וָנָד), mouvant et errant. ==Celui dont le nom dit « j'ai obtenu » n'a plus rien qui tienne.==
+@@ 709d140a
+Il a peur d'être tué à son tour. C'est là qu'arrive le fameux signe, et on le comprend souvent à l'envers :
+@@ 45408f8a
+> « **YHWH** *mit un signe à Qayin, pour que quiconque le trouverait ne le frappe pas.* » (*Genèse* 4:15)
+@@ 0623e319
+==Le signe n'est pas une marque de honte : il protège.== Le texte ne dit pas à quoi il ressemblait.
+@@ bb3c9f0d
+## Ce qu'il fonde
+@@ 2bd1d3df
+Qayin s'établit au pays de [[Nōd]]. Puis il bâtit une ville, ==la première que le texte nomme==, et lui donne le **shém** de son fils [[Ḥanokh-fils-de-Qayin|Ḥănōkh]].
+@@ 0f10b840
+À la septième génération, en comptant la sienne, sa famille donne trois commencements : la tente et les troupeaux avec [[Yāvāl]], la lyre et la flûte avec [[Youval|Yūvāl]], le bronze et le fer avec [[Tūval-Qayin]]. Leur père [[Lamekh-fils-de-Metoushael|Lèmèkh]] chante qu'il a tué pour une blessure : « *Qayin sera vengé sept fois, et [[Lamekh-fils-de-Metoushael|Lèmèkh]] soixante-dix-sept* » (*Genèse* 4:24).
+@@ 1cd01b9d
+Sa maison : [[Ḥawwāh]] sa mère, [[Hèvèl]] et [[Shet|Shéth]] ses frères, [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] son fils.
+@@ 48ae7ee3
+Là où il va : [[Nōd]], à l'orient d'[[ʿÉdèn]].
+@@ e44ac1b6
+Le peuple qui porte le même nom : les [[Qeni|Qénites]].
+@@ 4c7e7815
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Son nom y paraît seize fois, toutes dans *Genèse* 4.
+@@ 080a4357
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קַיִן, pour la lance, pour le peuple et pour le lien avec le métier de forgeron ; à l'entrée קָנָה, pour les emplois du verbe.
+@@ 4d0189c2
+- [*Encyclopaedia Judaica*, « Cain »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cain), qui traduit le nom par « forgeron » et rappelle que le signe protège.
+@@ 964c5594
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 102 à 113, sur la phrase difficile de *Genèse* 4:1, sur le signe et sur les Qénites.

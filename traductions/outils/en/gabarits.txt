@@ -1,0 +1,794 @@
+@@ b854bf90
+## How we know this
+@@ 488fe14d
+## Source
+@@ 081b4fc7
+## Pronunciation
+@@ dc21d968
+*⟦1⟧* — the stress is on *⟦2⟧*.
+@@ 78372c9a
+## The shém
+@@ 2a3f7240
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](⟦1⟧), ⟦2⟧, under ⟦3⟧.
+@@ 3db1c1a7
+## See also
+@@ 74d898a7
+## The same name
+@@ 93dd5f87
+- [STEPBible, *Translators Individualised Proper Names*](⟦1⟧), Tyndale House, Cambridge. This list separates the people who bear the same name.
+@@ bdfb9149
+Several people bear this name; the number ⟦1⟧ belongs to all of them.
+@@ 6d270559
+- [Strong, *The Exhaustive Concordance of the Bible*](⟦1⟧), ⟦2⟧, Hebrew dictionary, number ⟦3⟧.
+@@ 4b0b77f5
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it once.
+@@ ac3eee91
+House: ⟦1⟧, the father.
+@@ 81942539
+- *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
+@@ febd3837
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
+@@ 0ff770c4
+- *h*: at the end of the word, it is silent.
+@@ bf0846db
+Son: ⟦1⟧.
+@@ 1dc67ef2
+- *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
+@@ 80753f1e
+- *sh*: as in “ship”.
+@@ 784b63e5
+- *oo*: as in “moon”.
+@@ a418ba02
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it twice.
+@@ bc44d3ea
+- *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
+@@ 94b26e50
+One other person bears it.
+@@ 1f1fb9d3
+- *h*: a real breath, as in “house”.
+@@ a8496616
+- *v*: as in “vase”. In Hebrew it is the same letter as *b*, ⟦1⟧, without its dot.
+@@ a5df2583
+Two other people bear it.
+@@ 9e31095e
+- *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
+@@ 95b46523
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](⟦1⟧).
+@@ 5b201f92
+## Forms
+@@ aa0780e9
+- *n*: clearly sounded: say *ah*, then *n*.
+@@ 2ad52231
+Three other people bear it.
+@@ 8905ab19
+- [Strong, *The Exhaustive Concordance of the Bible*](⟦1⟧), ⟦2⟧, Greek dictionary, number ⟦3⟧.
+@@ 53c819e5
+- *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
+@@ 744dcd23
+- *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
+@@ ebcbcf82
+- *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
+@@ 04db561d
+— · *(no Hebrew text has it)*
+@@ ff4ec780
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
+@@ 1ea681a7
+- *yuh*: a very short *uh*, almost swallowed.
+@@ aaeee127
+- *ʾ*: written, but not heard here.
+@@ f21b7239
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it three times.
+@@ 06c204cd
+- *m*: clearly sounded: say *ah*, then *m*.
+@@ 30aa491d
+Four other people bear it.
+@@ e3920462
+- *s*: always as in “sun”, and it is heard at the end of the word.
+@@ 887463e8
+Parents: ⟦1⟧, the father, and ⟦2⟧, the mother.
+@@ dd29caac
+- *m*: clearly sounded: say *ee*, then *m*.
+@@ 206d4c00
+- *d*: heard, even at the end of the word.
+@@ 8d0e2a3a
+- *ts*: in a single movement, as at the end of “cats”.
+@@ 96a254fa
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it four times.
+@@ 53477b2c
+Brother: ⟦1⟧.
+@@ b7d1aaf9
+Brothers: ⟦1⟧, ⟦2⟧ and ⟦3⟧.
+@@ ab5e4e7a
+— · *(the text does not give the name)*
+@@ 0de2c89d
+- *sh*: as in “ship”.
+@@ c3caae97
+Five other people bear it.
+@@ 4c4ec454
+- *n*: clearly sounded: say *oh*, then *n*.
+@@ 1dfa19ca
+- *yy*: stay on the letter for a moment.
+@@ 8e724344
+## What the corpus does with it
+@@ 644e1f61
+- *shuh*: a very short *uh*, almost swallowed.
+@@ f3d9bfbd
+- *v*: as in “vase”. In Hebrew it is the same letter as *b*, ⟦1⟧, without its dot.
+@@ da2479c6
+Ten other people bear it.
+@@ 66f6c709
+- *s*: as in “sun”, even between two vowels.
+@@ 6b36ecfc
+## What the word says
+@@ 70700d7b
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it five times.
+@@ 92e390a2
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧.
+@@ 7dc29ba6
+The number ⟦1⟧ also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+@@ 8372b06b
+- *oo*: as in “moon”.
+@@ f9bfee80
+⟦1⟧ other people bear it.
+@@ d9bdfde0
+⟦1⟧: ⟦2⟧.
+@@ 8f12d3ed
+- *muh*: a very short *uh*, almost swallowed.
+@@ ecec4090
+Brothers: ⟦1⟧ and ⟦2⟧.
+@@ c3feba48
+Six other people bear it.
+@@ 8bfcb040
+- *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
+@@ 3d9cc25b
+Brothers: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧ and ⟦5⟧.
+@@ 2cc2bd06
+Children: ⟦1⟧ and ⟦2⟧.
+@@ 321d67cd
+- *ll*: stay on the letter for a moment.
+@@ 7a47db8c
+Eight other people bear it.
+@@ 2ad0540e
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it ⟦2⟧ times.
+@@ 489845c2
+- *g*: always hard, as in “garden”.
+@@ 0bfd4fba
+- *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
+@@ a662100f
+Seven other people bear it.
+@@ eac79aac
+- *zuh*: a very short *uh*, almost swallowed.
+@@ 330314cd
+- *tt*: stay on the letter for a moment.
+@@ 5e84a745
+Brothers: ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧.
+@@ eceddfe4
+Brothers: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧ and ⟦6⟧.
+@@ ec60ee11
+Eleven other people bear it.
+@@ a47341da
+## What the text does with it
+@@ 80bc7cc0
+- *nuh*: a very short *uh*, almost swallowed.
+@@ 1c23e9e8
+Brothers: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧ and ⟦8⟧.
+@@ b832b8d6
+- *buh*: a very short *uh*, almost swallowed.
+@@ d2e42731
+- *mm*: stay on the letter for a moment.
+@@ 62b3e524
+Nine other people bear it.
+@@ efa128e8
+- *w*: as in “week”, with rounded lips.
+@@ b4ee11f5
+- *řuh*: a very short *uh*, almost swallowed.
+@@ 7d7497ec
+- *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
+@@ 6a26285b
+- *zz*: stay on the letter for a moment.
+@@ 33df1961
+Brothers: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧ and ⟦11⟧.
+@@ 5cfdc866
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it six times.
+@@ 8956a87c
+⟦1⟧: ⟦2⟧.
+@@ e78c13c7
+- *ts*: in a single movement, as at the end of “cats”.
+@@ cbbf22c2
+- *puh*: a very short *uh*, almost swallowed.
+@@ e59eac19
+Daughter: ⟦1⟧.
+@@ 6871d641
+- *n*: clearly sounded: say *ee*, then *n*.
+@@ 847277a5
+Brothers and sisters: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧ and ⟦12⟧, and others.
+@@ ac824127
+Children: ⟦1⟧, ⟦2⟧ and ⟦3⟧.
+@@ a5daf7b0
+Brothers: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧ and ⟦10⟧.
+@@ 86e022d0
+Children: ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧.
+@@ 6f8addf8
+- *t*: heard, even at the end of the word.
+@@ 58a87b29
+- *m*: clearly sounded: say *eh*, then *m*.
+@@ e86390a1
+Thirteen other people bear it.
+@@ 4759d9fd
+- *dd*: stay on the letter for a moment.
+@@ faa28b17
+- *nn*: stay on the letter for a moment.
+@@ af488422
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it eight times.
+@@ 408d8569
+Twelve other people bear it.
+@@ ae7ddaab
+- *m*: clearly sounded: say *oo*, then *m*.
+@@ 9ea08a1f
+- *suh*: a very short *uh*, almost swallowed.
+@@ 4d7d9cfc
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it seven times.
+@@ bb6dbbd1
+Brothers: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧ and ⟦7⟧.
+@@ 96c91fc3
+Brothers: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧ and ⟦9⟧.
+@@ cffe3fa3
+- *ü*: a sound English does not have: say *ee*, and round your lips as if for *oo*.
+@@ 16da054d
+Taken from the Hebrew text, not typed in: the Hebrew that the corpus pairs with it,
+@@ e72f54c9
+- *n*: clearly sounded: say *eh*, then *n*.
+@@ 9f49ac65
+- *kuh*: a very short *uh*, almost swallowed.
+@@ b8b3d0eb
+- *w*: as in “week”, with rounded lips.
+@@ edc12ba6
+- *duh*: a very short *uh*, almost swallowed.
+@@ aeb1da4a
+found at *Bə-řéʾshīth ⟦1⟧:⟦2⟧*.
+@@ 09e98512
+Brothers and sisters: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧ and ⟦12⟧.
+@@ ab41d5e7
+- *s*: as in “sun”, even between two vowels.
+@@ 0284bcfe
+- *tsuh*: a very short *uh*, almost swallowed.
+@@ 61d1f3ad
+Fifteen other people bear it.
+@@ f92b01d2
+Brothers and sisters: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧ and ⟦8⟧.
+@@ 49f73468
+- *m*: clearly sounded: say *oh*, then *m*.
+@@ 88abc273
+Brothers: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧ and ⟦12⟧, and others.
+@@ 897868a7
+- *shsh*: stay on the letter for a moment.
+@@ d2309547
+- *g*: always hard, as in “garden”.
+@@ 8f7035a5
+- *bb*: stay on the letter for a moment.
+@@ 11454722
+- *guh*: a very short *uh*, almost swallowed.
+@@ 45d51c00
+- *qq*: stay on the letter for a moment.
+@@ 12826fed
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it ten times.
+@@ b7e57370
+## The book that bears this name
+@@ 5f831102
+- *pp*: stay on the letter for a moment.
+@@ 2b074f88
+Brothers and sisters: ⟦1⟧, ⟦2⟧ and ⟦3⟧.
+@@ a1f27e6c
+Brothers and sisters: ⟦1⟧ and ⟦2⟧.
+@@ 90d9340b
+- *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate. It is made much farther forward than *ḥ*.
+@@ 7aba9a65
+House: ⟦1⟧, the mother.
+@@ 2a0f5b29
+Brothers and sisters: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧ and ⟦6⟧.
+@@ 79d2bcd1
+- *tuh*: a very short *uh*, almost swallowed.
+@@ 80a1c7c1
+(*Məshullām* / ⟦1⟧). We do not know exactly what this name means. About twenty men bear it in the Bible.
+@@ bcbb5cfb
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it nine times.
+@@ 626958ae
+- *quh*: a very short *uh*, almost swallowed.
+@@ c3eba81e
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it twelve times.
+@@ 5371ddaa
+- *kk*: stay on the letter for a moment.
+@@ 1f6e4378
+- *n*: clearly sounded: say *ay*, then *n*.
+@@ 261329a2
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it thirteen times.
+@@ b1de9459
+Children: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧ and ⟦6⟧.
+@@ d2d33ce7
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it fourteen times.
+@@ c6691a23
+Children: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧ and ⟦5⟧.
+@@ 87f8632d
+(*Shəmaʿyāh* / ⟦1⟧) means “Yāh has heard”. Yāh is a short form of ⟦2⟧.
+@@ 59d1dc31
+The four kings of the coalition: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧.
+@@ 25a154fa
+The five kings in revolt: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, and the king of ⟦5⟧.
+@@ 4db083fd
+- *luh*: a very short *uh*, almost swallowed.
+@@ fd30e036
+(*Bānī* / ⟦1⟧) may come from the verb *bānāh*, to build.
+@@ 172d9c8e
+- *n*: clearly sounded: say *oo*, then *n*.
+@@ dac94a70
+(*Malkiyyāh* / ⟦1⟧) means “Yāh is my king”. Yāh is a short form of ⟦2⟧.
+@@ 2a133efe
+Brothers and sisters: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧ and ⟦9⟧.
+@@ b4099aba
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. The name appears in it twice: ⟦2⟧ and ⟦3⟧.
+@@ d6b06c7c
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it eleven times.
+@@ eb38e6ee
+(*Shimʿī* / ⟦1⟧). You can recognize the verb *shāmaʿ*, to hear, in it. The exact meaning of the name is not certain.
+@@ 9e828a60
+(*Ḥānān* / ⟦1⟧) means “kindly”. It comes from *ḥānan*, to lean toward someone with kindness.
+@@ 74269a3d
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it fifteen times.
+@@ 0575fa7b
+(*ʿĂzařyāhū* / ⟦1⟧) means “⟦2⟧ has helped”.
+@@ e3e47010
+- *ss*: stay on the letter for a moment.
+@@ 1d02b4fd
+==A derived form, not an attested one.== The Hebrew text writes this name of a people
+@@ 579a0f5e
+==only with the article== — `⟦1⟧` at *Bə-řéʾshīth ⟦2⟧:⟦3⟧* and everywhere else. The dictionary
+@@ 99459fee
+form is therefore ==reconstructed==, not read in the text, and the entry says so
+@@ cfdcb984
+rather than keep silent about it. The precedent is that of ⟦1⟧: no
+@@ 033706cb
+verse has its base form.
+@@ 9ac2220f
+==What was taken off, and by what rule.== The Hebrew article doubles the
+@@ e1c214d7
+first consonant of the word it is attached to. So that dot is removed — ==except on
+@@ 09967105
+⟦1⟧==, which would carry it anyway at the start of a word. Measured on
+@@ 31ca2c3c
+the ⟦1⟧ pairs that the Hebrew text writes both ways, this rule reaches
+@@ 00b30b5e
+==⟦1⟧.⟦2⟧%==; on the names of peoples alone, ==⟦3⟧.⟦4⟧%==. ==It is the worst category in the
+@@ e8c4a3d4
+corpus==, and that is why each form here is checked one by one rather than
+@@ 18b8a741
+derived in bulk.
+@@ f95c2599
+(*Ḥănanyāh* / ⟦1⟧) means “⟦2⟧ has shown his favor”.
+@@ 8cc68be6
+Sister: ⟦1⟧.
+@@ 205ec86f
+(*Yəḥīʾél* / ⟦1⟧) means “may ⟦2⟧ live”. ⟦3⟧ is a name of God.
+@@ 8c99bf8c
+- [“Cubit”, *International Standard Bible Encyclopedia*](⟦1⟧): the length of the cubit, the forearm from the elbow to the fingertip, between forty and a little over fifty centimeters.
+@@ 8ca53a0a
+(*Zəkhařyāh* / ⟦1⟧) means “Yāh has remembered”, from *zākhař*, to remember. *Yāh* is a short form of ⟦2⟧.
+@@ 408b016d
+Children: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧ and ⟦7⟧.
+@@ d6261339
+## Known through a son
+@@ 4560b53d
+(*Yéshūaʿ* / ⟦1⟧) means “⟦2⟧ is salvation”, ⟦3⟧ saves. It is a short form of Yəhōshuaʿ.
+@@ 2779fcc2
+Brothers and sisters: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧ and ⟦7⟧.
+@@ 08437d00
+## Where the word comes from
+@@ 13231ab2
+## In the Bəsōřōth
+@@ 38ed4d11
+- [The Septuagint, Greek text of the Brenton edition](⟦1⟧), ⟦2⟧.
+@@ c5c7a1cc
+(*Zāvād* / ⟦1⟧) means “he has given”, or else “a gift”.
+@@ 83c2c855
+## What the text does not say
+@@ 5d7cfd79
+(*Yōnāthān* / ⟦1⟧) means “⟦2⟧ has given”. *Yō* is a short form of ⟦3⟧.
+@@ e80fe844
+(*Zəkhařyāh* / ⟦1⟧) means “Yāh has remembered”, from *zākhař*, to remember. Yāh is a short form of ⟦2⟧.
+@@ f45d1483
+The Hebrew text gives the name a single number, ⟦1⟧, and two people bear it in the same *Bə-řéʾshīth*. Neither of the two entries takes it: touching the name of one would open the entry of the other.
+@@ 1c8ffcc4
+- *m*: clearly sounded: say *ay*, then *m*.
+@@ e7efc262
+House: ⟦1⟧, the father; ⟦2⟧, the grandfather. Neighbors in the list: ⟦3⟧ and ⟦4⟧.
+@@ acc3d2e9
+The New Testament is in Greek and writes this name only this way: Σίμων. The Hebrew given here is the name that stands behind it.
+@@ a14211f4
+(*Maʿăséyāh* / ⟦1⟧) means “work of ⟦2⟧”.
+@@ 6445e682
+- [“Talent”, *International Standard Bible Encyclopedia*](⟦1⟧): the weight of the *kikkāř*. It changed from place to place; this page gives about forty kilos.
+@@ 008afdb8
+## The fourth son
+@@ 620194a5
+(*Maʿăkhāh* / ⟦1⟧). We do not know what this name means. Men and women bear it in the Bible.
+@@ e40defcb
+- ==The Septuagint==, through the Hebrew-Greek alignment of the MACULA project, on ⟦1⟧ of the ⟦2⟧ uses. It is automatic: you can trust it for an overall count, not for a single verse.
+@@ 6f78beed
+(*Bənāyāh* / ⟦1⟧) means “Yāh has built”. Yāh is a short form of ⟦2⟧.
+@@ 79ea0c37
+## A letter that changes
+@@ 6076230f
+## Between two brothers
+@@ 345f6931
+## The first on the list
+@@ 9ae83844
+## The same name as the nāvīʾ
+@@ c3ac1965
+(*Zəkhařyāhū* / ⟦1⟧) means “Yāhū has remembered”, from *zākhař*, to remember. Yāhū is a short form of ⟦2⟧.
+@@ 834d984f
+Sisters: ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧.
+@@ 2197e749
+(*Shəmaʿyāh* / ⟦1⟧) means “Yāh has heard”. *Yāh* is a short form of ⟦2⟧.
+@@ 9c050d27
+(*Yəhōḥānān* / ⟦1⟧) means “⟦2⟧ has shown his favor”.
+@@ e7c593b7
+House: ⟦1⟧, the father; the brothers ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+@@ f30bff84
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧, for all the verses quoted.
+@@ 717924e6
+House: ⟦1⟧, the father; the brothers ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧ and ⟦7⟧.
+@@ 18562406
+## A name used only once
+@@ f43a38c0
+(*Mattanyāh* / ⟦1⟧) means “gift of Yāh”. Yāh is a short form of ⟦2⟧.
+@@ 6957f4a5
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. The word appears in it ⟦2⟧ times.
+@@ c2bc14ad
+Husbands: ⟦1⟧ and ⟦2⟧.
+@@ 3f4341bd
+(*Yəřīmōth* / ⟦1⟧): we do not know what this name means.
+@@ 79f54f02
+## The fire
+@@ e4622538
+- *h*: at the end of the word, it is heard: a light breath.
+@@ 4b4eaadd
+(*Yōzāvād* / ⟦1⟧) means “⟦2⟧ has given”. The name comes from the verb *zāvad*, to give a present.
+@@ 06d81d4a
+House: ⟦1⟧, the father; ⟦2⟧, the grandfather; the brothers ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧ and ⟦8⟧.
+@@ a385485c
+The New Testament is in Greek and writes this name only this way: Ἰωσήφ. The Hebrew given here is the name that stands behind it.
+@@ 4b8b40bc
+House: ⟦1⟧, the father; ⟦2⟧, the grandfather; the brothers ⟦3⟧, ⟦4⟧, ⟦5⟧.
+@@ b66b8cd0
+(*ʾÈlyāshīv* / ⟦1⟧) means “God restores”, God puts back in place.
+@@ b25d756b
+Brothers and sisters: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧ and ⟦5⟧.
+@@ 2433a7cf
+Children: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧ and ⟦9⟧.
+@@ a9d1bf43
+## The place
+@@ c6973722
+## What the story does with it
+@@ f5b77971
+The New Testament is in Greek and writes this name only this way: Ἰούδας. The Hebrew given here is the name that stands behind it.
+@@ 91d220c6
+|---|---|---|
+@@ 1c9fd180
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. The ⟦2⟧ uses are counted in it one by one.
+@@ 992e7256
+- *gg*: stay on the letter for a moment.
+@@ 760669f6
+House: ⟦1⟧, the father; ⟦2⟧, the grandfather; the brothers ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧, ⟦12⟧.
+@@ b46e73dd
+(*Mallūkh* / ⟦1⟧) comes from *mālakh*, the verb “to reign” in Hebrew.
+@@ 2ba3c6cf
+(*Yəřémōth* / ⟦1⟧): we do not know what this name means.
+@@ df6fbc8a
+(*Shallūm* / ⟦1⟧). The name may mean “repayment”, what is given back to someone for what he has done.
+@@ 12b7d044
+## The third son
+@@ 9c283acc
+(*Ḥattūsh* / ⟦1⟧). We do not know what this name means.
+@@ 5c8ec8bc
+(*Yəʿūsh* / ⟦1⟧). The name probably means “he comes to help”.
+@@ 0627f45e
+- *ww*: stay on the letter for a moment.
+@@ df83713b
+(*Zikhřī* / ⟦1⟧) comes from *zākhař*, to remember.
+@@ 85a99958
+(*Zakkūř* / ⟦1⟧). The name comes from the verb *zākhař*, to remember.
+@@ 65e2eb39
+(*ʿĂsāyāh* / ⟦1⟧). The name means “Yāh has made”. *Yāh* is a short form of ⟦2⟧.
+@@ 415b58d4
+## Next to last
+@@ afd63862
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. This person's name appears in it sixteen times.
+@@ 5372769e
+The name comes to us only from Church Slavonic, through a lost Greek text. ==No Strong's number can be assigned to it==, and no absolute Hebrew form can be given without inventing it.
+@@ 68a93564
+Line: ⟦1⟧, the father; ⟦2⟧, the son.
+@@ b5b8a873
+A man bears it too.
+@@ 0c31e611
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. The name appears in it twice.
+@@ 14362a3a
+- *vuh*: a very short *uh*, almost swallowed.
+@@ efc959bc
+## The land
+@@ 2e963320
+## The last of the seven
+@@ 361ef310
+## The second son
+@@ 55ea8b1a
+- ==The Hebrew text== of the Leningrad Codex, counted: the name appears in it only once.
+@@ 302903e2
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. The name appears in it only once, in ⟦2⟧.
+@@ b87324b8
+(*Yōʾél* / ⟦1⟧) means “⟦2⟧ is God”.
+@@ 45916694
+This name comes to us only from the Greek of the New Testament: Φίλιππος.
+@@ af27e753
+## The one who bears it
+@@ 74f720cb
+(*Binyāmin* / ⟦1⟧) means “son of the right hand”.
+@@ ee5fa8fb
+(*Yishshiyyāh* / ⟦1⟧) means “Yāh will lend”. Yāh is a short form of ⟦2⟧.
+@@ d8a2fa1f
+==A single number, for a name that the Hebrew text writes in several words.== It
+@@ a7265dfc
+marks the first segment with a `+` and gives the number to the last —
+@@ fe2ddea0
+*Bə-řéʾshīth ⟦1⟧:⟦2⟧*:
+@@ ed2a8d7b
+The `+` says ==“this word goes on”==, not a different word.
+@@ eca5d9e0
+## The answer
+@@ 87270921
+House: ⟦1⟧, the father; ⟦2⟧, the grandfather; the brothers ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧ and ⟦12⟧.
+@@ e795ee3e
+- ⟦1⟧ and ⟦2⟧;
+@@ b7d8ead4
+## What we know about him
+@@ 9c7e42a7
+This name comes to us only from the Greek of the New Testament: Γάϊος.
+@@ 62c49c58
+This name comes to us only from the Greek of the New Testament: Ἀλέξανδρος.
+@@ 4d37bb51
+(*Pashḥūř* / ⟦1⟧). We do not know what this name means.
+@@ 6ee37a5e
+## Others who bear it
+@@ d22fb3d9
+## The firstborn
+@@ 837e07f8
+Sisters: ⟦1⟧ and ⟦2⟧.
+@@ 23fb42eb
+*QEESH* — a single syllable.
+@@ 7d484082
+Brothers: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧ and ⟦12⟧.
+@@ b789105e
+Brothers and sisters: ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧.
+@@ 0c8e59ca
+## The scene
+@@ b637f868
+Wives: ⟦1⟧ and ⟦2⟧.
+@@ 64a4b753
+(*ʿAzmāwèth* / ⟦1⟧). We do not know for certain what this name means. You can recognize *māwèth*, “death”, in it.
+@@ 194e4039
+The name is Aramaic. It can be read on the Qumran fragments, without vowels (⟦1⟧Q⟦2⟧, ⟦3⟧Q⟦4⟧). It does not appear in any book of the Hebrew text: so it has no number.
+@@ 87fa3253
+(*Shāfāt* / ⟦1⟧). The name means “he has judged”.
+@@ c799798f
+(*Bāřūkh* / ⟦1⟧) means “blessed”.
+@@ c70a280b
+## A vowel that wavers
+@@ 59b0e801
+The other rivers: ⟦1⟧, ⟦2⟧, ⟦3⟧.
+@@ 3dbb13e4
+The cities of the plain: ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧.
+@@ f9fec68c
+(*Nāthān* / ⟦1⟧). The name means “he has given”.
+@@ 4506d1ba
+(*ʾĂvīnādāv* / ⟦1⟧). The name means “my father is noble”.
+@@ 59ab8b11
+(*Zikhřī* / ⟦1⟧). The name is linked to the verb *zākhař*, to remember.
+@@ 5ddc0e83
+(*Yəhōḥānān* / ⟦1⟧) means “⟦2⟧ has shown his favor”. *Yəhō* is a short form of ⟦3⟧.
+@@ 82de537b
+## The fifth son
+@@ 8272d432
+|---|---|
+@@ cf04168b
+House: ⟦1⟧, the father; ⟦2⟧, the grandfather; the brothers ⟦3⟧, ⟦4⟧ and ⟦5⟧.
+@@ 026826ac
+## The sixth son
+@@ 41d4434c
+This name comes to us only from the Greek of the New Testament: Ἡρώδης.
+@@ a4334430
+(*Yəhōnāthān* / ⟦1⟧) means “⟦2⟧ has given”.
+@@ 1c60692e
+And passing through Greek has erased what we would like to know: that language ==has no pharyngeal sound==, none made deep in the throat, so the letters het and khaf fall together into a single sign there, when they do not disappear. ⟦1⟧ lays out this whole chain.
+@@ 999c3d88
+## In the middle of the list
+@@ 8283d090
+(*ʾĔlīʾāv* / ⟦1⟧). The name means “⟦2⟧ is father”.
+@@ 29006825
+(*Yōʾél* / ⟦1⟧). The name means “⟦2⟧ is God”. *Yō* is a short form of ⟦3⟧.
+@@ 1f7dd1bb
+(*ʾAḥyō* / ⟦1⟧). The name comes from the word *ʾāḥ*, “brother”. It means “brotherly”.
+@@ bee812c7
+(*Maʿăséyāh* / ⟦1⟧) means “work of ⟦2⟧”. Yāh, at the end, is a short form of ⟦3⟧.
+@@ 7be73c56
+(*Maʿăséyāh* / ⟦1⟧) means “work of Yāh”. Yāh is a short form of ⟦2⟧.
+@@ b7b221e8
+## One name, two spellings
+@@ d233cf5b
+*TSOOŘ* — a single syllable.
+@@ 2e61d5a5
+(*Tsūř* / ⟦1⟧). The name means “rock”.
+@@ b037f62d
+The same ⟦1⟧, borne by others: ⟦2⟧, the first; ⟦3⟧; ⟦4⟧.
+@@ aea88378
+House: ⟦1⟧, the father; ⟦2⟧, the grandfather; the brothers ⟦3⟧, ⟦4⟧, ⟦5⟧ and ⟦6⟧.
+@@ 9f9e427a
+## A very common name
+@@ 928e859d
+(*Bānī* / ⟦1⟧). The name may come from the verb *bānāh*, “to build”.
+@@ 6eb0656a
+(*Hōdiyyāh* / ⟦1⟧) means “my splendor is Yāh”. Yāh is a short form of ⟦2⟧.
+@@ a09a960d
+(*ʿĂdāyāh* / ⟦1⟧) means “⟦2⟧ has adorned himself”, as one puts on jewels.
+@@ 71bbfb43
+(*Maʿăséyāhū* / ⟦1⟧) means “work of Yāhū”. Yāhū is a short form of ⟦2⟧.
+@@ 00725f3b
+## One man or two?
+@@ a5f99699
+(*Məshullām* / ⟦1⟧). We do not know exactly what this name means.
+@@ cec47ffd
+*ʿOOTS* — a single syllable.
+@@ 3c5248cb
+## What Greek made of it
+@@ 2cd83cdc
+## The grandfather
+@@ 553be8a5
+## The father of a leader
+@@ e5055718
+(*Nəthanʾél* / ⟦1⟧) means “⟦2⟧ has given”. ⟦3⟧ is a name of God.
+@@ f7c873fa
+*ʿAYŘ* — a single syllable.
+@@ e949241e
+## The king of Shoməřōn
+@@ 09d273cb
+(*ʾĔlīʿèzèř* / ⟦1⟧) means “God is help”.
+@@ 90f7dcb5
+## What happens there
+@@ e2f9c1c7
+## Between two names
+@@ 987c7ca9
+## A name written in two ways
+@@ bbf4d7f6
+(*ʾÈlnāthān* / ⟦1⟧) means “⟦2⟧ has given”. ⟦3⟧ is a name of God.
+@@ 8e60cc8c
+## Outside the Bible
+@@ 206ef93d
+## The leader of Zəvūlun
+@@ c9cd666e
+## The last on the list
+@@ 0682b3bd
+(*Ḥashshūv* / ⟦1⟧) means “thoughtful”, one who thinks of others.
+@@ c8c41acf
+(*ʿAvdī* / ⟦1⟧) means “servant of Yāh”. Yāh is a short form of ⟦2⟧.
+@@ 2586f53a
+(*ʿOvadyāh* / ⟦1⟧) means “servant of Yāh”. *Yāh* is a short form of ⟦2⟧.
+@@ 1e77da00
+(*Yōvāv* / ⟦1⟧). We do not know what this name means.
+@@ 5aee4e98
+## Two brothers with almost the same name
+@@ 75a43cb6
+## The return
+@@ 9c0587b7
+## What his father says of him
+@@ 96978d9e
+*ḤOOŘ* — a single syllable.
+@@ c616383a
+(*Yōḥānān* / ⟦1⟧) means “⟦2⟧ has shown his favor”. *Yō* is a short form of ⟦3⟧.
+@@ 7f5757eb
+(*Yōzāvād* / ⟦1⟧) means “⟦2⟧ has given”. *Yō* is a short form of ⟦3⟧.
+@@ a6a1587a
+## The third brother
+@@ 2192aac0
+(*Yaḥath* / ⟦1⟧): we do not know what this name means.
+@@ 2e7afba1
+*BAYN* — a single syllable.
+@@ 117af78b
+House: ⟦1⟧, the father; ⟦2⟧, the grandfather; the brothers ⟦3⟧ and ⟦4⟧.
+@@ 7887189a
+The New Testament is in Greek and writes this name only this way: Μαρία. The Hebrew given here is the name that stands behind it.
+@@ 5702d04f
+(*Binnūy* / ⟦1⟧) means “built”, from the verb *bānāh*, to build.
+@@ fda14c79
+(*ʿĂzařyāh* / ⟦1⟧). The name means “*Yāh* has helped”. *Yāh* is a short form of ⟦2⟧.
+@@ c2883c24
+(*Yaḥăzīʾél* / ⟦1⟧) means “⟦2⟧ sees”. ⟦3⟧ is a name of God.
+@@ 6dafe041
+*BEHN hah-DAHD* — the stress is on the syllables in capitals.
+@@ 8d84f3b6
+## The casting of lots
+@@ 44ce5ea1
+## One letter's difference
+@@ 425a5ce3
+(*ʿUzzī* / ⟦1⟧) is linked to *ʿoz*, strength.
+@@ 56907bc0
+(*Yəhūdāh* / ⟦1⟧). When Léʾāh gives her son this name, she links it to the verb “to praise”: “*This time, I will praise ⟦2⟧*” (⟦3⟧).
+@@ 17aa55e4
+(*Řèqèm* / ⟦1⟧). The name probably comes from a verb that means “to embroider”, to mix colored threads.
+@@ 45bad5db
+## A man of Givʿōn
+@@ eb66ee84
+## The oldest on the list
+@@ 25a812df
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. The name appears in it three times: ⟦2⟧, ⟦3⟧ and ⟦4⟧.
+@@ af689c09
+    ⟦1⟧[⟦2⟧+] ⟦3⟧[⟦4⟧]
+@@ 49df5006
+(*Zavdī* / ⟦1⟧). The name comes from a word that means “present”.
+@@ 152ba23f
+(*Malkiyyāh* / ⟦1⟧) means “Yāh is my king”. *Yāh* is a short form of ⟦2⟧.
+@@ b5fbb5e1
+## What he does
+@@ cf6617ce
+The man whose name it bears: ⟦1⟧.
+@@ ea4e9fdf
+## A difficult verse
+@@ d1aeacc3
+(*ʿOmřī* / ⟦1⟧). We do not really know what this name means.
+@@ acd483a4
+## The first time
+@@ 567f64c2
+(*Yōʾāḥ* / ⟦1⟧) means “⟦2⟧ is brother”.
+@@ 03afc995
+## Before the king
+@@ 4c7d7b22
+The name comes to us only from Church Slavonic, through a lost Greek text. No Hebrew form is attested, and no number can be assigned to it.
+@@ 2d6c8e85
+(*ʾĂḥīmaʿats* / ⟦1⟧). The name means “my brother is anger”.
+@@ 6c006947
+(*Shəmaʿyāh* / ⟦1⟧). The name means “Yāh has heard”. *Yāh* is a short form of ⟦2⟧.
+@@ aef11abf
+(*Nāḥāsh* / ⟦1⟧). It is the Hebrew word for “snake”.
+@@ dcf3e55f
+*pah-ḤAHTH moh-ʾAHV* — the stress is on the syllables in capitals.
+@@ a1b4f04d
+(*Zəkhařyāhū* / ⟦1⟧) means “Yāhū has remembered”, from *zākhař*, to remember. *Yāhū* is a short form of ⟦2⟧.
+@@ 70f8f977
+(*Nādāv* / ⟦1⟧). The name means “generous”, “noble”.
+@@ 25a6c499
+King: ⟦1⟧.
+@@ 435d9a09
+(*Mattanyāh* / ⟦1⟧) means “gift of Yāh”. *Yāh* is a short form of ⟦2⟧.
+@@ aaeba28a
+## After him
+@@ 44f67595
+## The last of the four
+@@ 625cc893
+have this name, and the entry says so rather than keep silent.
+@@ d192d655
+(*ʾĔlīʿèzèř* / ⟦1⟧) means “⟦2⟧ is help”. ⟦3⟧ is a name of God.
+@@ f788fb4e
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. The ⟦2⟧ uses are read in it one by one.
+@@ e7c23155
+(*Shəvanyāh* / ⟦1⟧). We do not know exactly what this name means. It ends with Yāh, a short form of ⟦2⟧.
+@@ d04eaa74
+(*Řəḥūm* / ⟦1⟧) may mean “compassion”, or “gentleness”.
+@@ ba38575c
+- ==The Hebrew text== of the Leningrad Codex, about the year ⟦1⟧. The word appears in it ⟦2⟧ times, ⟦3⟧ of them in *Genesis*, counted one by one.
+@@ cced0a37
+(*Ḥăshavyāh* / ⟦1⟧) means “Yāh has taken account”. *Yāh* is a short form of ⟦2⟧.
+@@ 38cd11d4
+*ŘAHM* — a single syllable.
+@@ a66636d7
+(*ʾÈlqānāh* / ⟦1⟧). The name means “⟦2⟧ has created”, or “⟦3⟧ has acquired”. The Hebrew verb has both meanings.
+@@ 19158553
+(*ʾĔlīʾél* / ⟦1⟧) means “⟦2⟧ is God”, or “my God is God”. The same word is in it twice.
+@@ ad88eeae
+(*Shəkhanyāh* / ⟦1⟧) means “Yāh has made his dwelling”. Yāh is a short form of ⟦2⟧.
+@@ 31b10d77
+(*ʿĪřāʾ* / ⟦1⟧). We do not know for certain what this name means.
