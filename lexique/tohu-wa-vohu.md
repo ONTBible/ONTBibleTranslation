@@ -28,7 +28,7 @@ Un endroit sans repère, une chose sans usage. ==Le mot parle de ce qui n'est bo
 
 ## « Pas *tohū* : pour être habitée »
 
-Un verset d'*Ésaïe* donne presque la définition. Il parle de celui qui a façonné l'**ʾèřèts** : « *ce n'est pas* tohū *qu'il l'a **bāřāʾ** : pour être habitée il l'a façonnée* » (*loʾ thohū vəřāʾāh, lā-shèvèth yətsāřāh*, *Ésaïe* 45:18).
+Un verset d'*Ésaïe* donne presque la définition. Il parle de celui qui a façonné l'**ʾèřèts** : « *ce n'est pas* tohū *qu'il l'a* bāřāʾ *: pour être habitée il l'a façonnée* » (*loʾ thohū vəřāʾāh, lā-shèvèth yətsāřāh*, *Ésaïe* 45:18).
 
 ==Le contraire de *tohū*, c'est habité.==
 

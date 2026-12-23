@@ -47,7 +47,7 @@ Et c'est elle qui ==raconte== aux enfants ce qui s'est passé au jardin. Elle di
 
 Ses fils : [[Qayin]], [[Hèvèl]], [[Shet|Shéth]].
 
-Ce que son histoire touche : la **kāvōd** et le **tsèlèm**.
+Ce que son histoire touche : la **kāvōd** et le *tsèlèm*.
 
 ## D'où nous le savons
 

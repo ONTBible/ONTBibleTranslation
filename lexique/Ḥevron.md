@@ -17,7 +17,7 @@ L'ancien nom était *Qiřyath ʾAřbaʿ*, et le texte le rappelle plusieurs fois
 
 ## La tente, puis la tombe
 
-[[Lōt]] est parti vers la plaine. [[ʾAvřām]] reçoit l'ordre de parcourir le pays, en long et en large. Il déplace sa tente, et il s'arrête « *aux chênes de [[Mamřéʾ]], qui sont à Ḥèvřōn* ». Il y bâtit un **mizbéaḥ** (*Genèse* 13:18).
+[[Lōt]] est parti vers la plaine. [[ʾAvřām]] reçoit l'ordre de parcourir le pays, en long et en large. Il déplace sa tente, et il s'arrête « *aux chênes de [[Mamřéʾ]], qui sont à Ḥèvřōn* ». Il y bâtit un *mizbéaḥ* (*Genèse* 13:18).
 
 C'est là qu'il se lie avec ses voisins, là qu'on vient lui dire que [[Lōt]] est prisonnier. ==Le nom de la ville va bien avec ce qui s'y passe==, même si le texte ne fait pas le rapprochement.
 

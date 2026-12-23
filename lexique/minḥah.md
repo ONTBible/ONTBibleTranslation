@@ -18,7 +18,7 @@ Ne pas l'apporter parle aussi. Des hommes méprisent Shāʾūl, le nouveau roi :
 
 ## La première fois
 
-Le mot paraît d'abord dans un champ. Il n'y a encore ni sanctuaire, ni **kohén**, ni prescription. Deux frères apportent chacun une **minḥāh** à **YHWH** : [[Qayin]], des fruits du sol ; [[Hevel|Hèvèl]], des premiers-nés de son troupeau (Genèse 4:3-4).
+Le mot paraît d'abord dans un champ. Il n'y a encore ni sanctuaire, ni **kohén**, ni prescription. Deux frères apportent chacun une *minḥāh* à **YHWH** : [[Qayin]], des fruits du sol ; [[Hevel|Hèvèl]], des premiers-nés de son troupeau (Genèse 4:3-4).
 
 « *Et* **YHWH** *tourna son regard vers* [[Hevel|Hèvèl]] *et vers sa* minḥāh ; *et vers* [[Qayin]] *et vers sa* minḥāh, *il ne tourna pas son regard* » (Genèse 4:4-5). Le verbe est *shāʿāh*, ==regarder avec attention==. Chaque fois, l'homme est nommé d'abord, et ce qu'il apporte ensuite.
 

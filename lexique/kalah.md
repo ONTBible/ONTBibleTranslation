@@ -12,7 +12,7 @@ Le septième jour s'ouvre sur ce verbe : les **shāmayim** et l'**ʾèřèts** f
 
 Pense à un chantier. On peut l'arrêter parce que la nuit tombe ; on peut aussi l'arrêter parce que la maison est finie. Ici, c'est la maison qui est finie. Les domaines ont leurs habitants, et *toute leur armée* dit une troupe rangée, chacun à sa place.
 
-Le verset suivant reprend le verbe pour **ʾĔlohīm** : il **kālāh** son ouvrage, puis il cesse, **shāvath** (Genèse 2:2). Le texte ne parle pas de fatigue.
+Le verset suivant reprend le verbe pour **ʾĔlohīm** : il **kālāh** son ouvrage, puis il cesse, *shāvath* (Genèse 2:2). Le texte ne parle pas de fatigue.
 
 ## Le même mot dans la tente du désert
 
@@ -39,7 +39,7 @@ Un mot de la même famille, *killāyōn*, dit l'usure et la ruine : les yeux qui
 
 ## Voir aussi
 
-**shāvath**, le verbe qui suit au septième jour. *məlāʾkhāh*, l'ouvrage mené à son terme. **kəlī** et **kālīl**, deux mots qui lui ressemblent, et dont la parenté se discute.
+*shāvath*, le verbe qui suit au septième jour. *məlāʾkhāh*, l'ouvrage mené à son terme. **kəlī** et **kālīl**, deux mots qui lui ressemblent, et dont la parenté se discute.
 
 ## D'où nous le savons
 

@@ -16,7 +16,7 @@ L'hébreu biblique n'a pas de forme spéciale pour « plus » ni pour « le p
 
 - il met l'article : *le petit*, c'est-à-dire le plus petit ;
 - il redouble le nom : *ʿèvèd ʿăvādīm*, « *serviteur de serviteurs* », le dernier des serviteurs (Genèse 9:25) ;
-- il répète le mot : **qādōsh**, **qādōsh**, **qādōsh** (Ésaïe 6:3).
+- il répète le mot : *qādōsh*, *qādōsh*, *qādōsh* (Ésaïe 6:3).
 
 Et il a *məʾod* (מְאֹד), qu'on pose après une chose pour dire qu'elle est là en grande quantité.
 

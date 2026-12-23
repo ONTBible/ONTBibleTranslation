@@ -21,7 +21,7 @@ Un artisan termine. Pendant six jours, il a regardé chaque pièce à mesure qu'
 
 Compte avec le chapitre. Le simple **tōv** revient six fois :
 
-1. pour la **ʾōř** (verset 4) ;
+1. pour la *ʾōř* (verset 4) ;
 2. pour la terre sèche et les mers (verset 10) ;
 3. pour les plantes (verset 12) ;
 4. pour les luminaires (verset 18) ;

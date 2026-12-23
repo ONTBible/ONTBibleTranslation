@@ -57,7 +57,7 @@ Réécoute ʾĂdoniyyāhū : « *elle était à moi* », « *elle est devenue
 
 ## Voir aussi
 
-**mèlèkh**, celui qui la reçoit. **malkhūth**, la royauté comme règne de quelqu'un. **mamlākhāh**, le royaume. **zèřaʿ**, la semence.
+**mèlèkh**, celui qui la reçoit. **malkhūth**, la royauté comme règne de quelqu'un. **mamlākhāh**, le royaume. *zèřaʿ*, la semence.
 
 ## D'où nous le savons
 

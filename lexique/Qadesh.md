@@ -9,7 +9,7 @@
 
 ## Le shém
 
-(*Qādésh* / קָדֵשׁ), de la même racine que **qādōsh** et **qodèsh** : ==ce qui est mis à part==. Un lieu qu'on ne traitait pas comme les autres. Le texte ne dit pas pourquoi.
+(*Qādésh* / קָדֵשׁ), de la même racine que *qādōsh* et **qodèsh** : ==ce qui est mis à part==. Un lieu qu'on ne traitait pas comme les autres. Le texte ne dit pas pourquoi.
 
 ## Une oasis au bord du pays
 

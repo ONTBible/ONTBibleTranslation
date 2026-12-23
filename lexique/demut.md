@@ -10,13 +10,13 @@
 
 ## Ce que le mot dit
 
-Le roi ʾĀḥāz est à Damas. Il y voit un autel qui lui plaît, et il veut le même. Il envoie au **kohén** de Yəřūshālaim « *la* **dəmūth** *de l'autel et son plan* » (*ʾèth dəmūth ha-mizbéaḥ* / אֶת דְּמוּת הַמִּזְבֵּחַ), 2 Rois 16:10. Quand il rentre, la copie est prête.
+Le roi ʾĀḥāz est à Damas. Il y voit un autel qui lui plaît, et il veut le même. Il envoie au **kohén** de Yəřūshālaim « *la* dəmūth *de l'autel et son plan* » (*ʾèth dəmūth ha-mizbéaḥ* / אֶת דְּמוּת הַמִּזְבֵּחַ), 2 Rois 16:10. Quand il rentre, la copie est prête.
 
-==**Dəmūth**, c'est la ressemblance.== Le mot vient de *dāmāh*, être semblable. Il peut nommer un modèle, une figure sculptée, ou simplement « quelque chose qui ressemble à ».
+==*Dəmūth*, c'est la ressemblance.== Le mot vient de *dāmāh*, être semblable. Il peut nommer un modèle, une figure sculptée, ou simplement « quelque chose qui ressemble à ».
 
 ## Le mot d'Ézéchiel
 
-Sur vingt-cinq emplois, seize sont dans Ézéchiel. Le **nāvīʾ** voit ce que personne n'a de mots pour dire, et **dəmūth** l'aide à rester prudent. Il voit « *la* **dəmūth** *de quatre vivants* » (Ézéchiel 1:5). Puis, au-dessus de la voûte, « *la* **dəmūth** *d'un trône, et sur la* **dəmūth** *du trône, une* **dəmūth** *comme l'aspect d'un homme* » (Ézéchiel 1:26).
+Sur vingt-cinq emplois, seize sont dans Ézéchiel. Le **nāvīʾ** voit ce que personne n'a de mots pour dire, et *dəmūth* l'aide à rester prudent. Il voit « *la* dəmūth *de quatre vivants* » (Ézéchiel 1:5). Puis, au-dessus de la voûte, « *la* dəmūth *d'un trône, et sur la* dəmūth *du trône, une* dəmūth *comme l'aspect d'un homme* » (Ézéchiel 1:26).
 
 Il ne dit pas : j'ai vu un trône. Il dit : cela ressemblait à un trône.
 
@@ -24,21 +24,21 @@ Il ne dit pas : j'ai vu un trône. Il dit : cela ressemblait à un trône.
 
 Le mot paraît trois fois dans la Genèse, et toujours pour l'**ʾādām**.
 
-La première fois, **ʾĔlohīm** dit : « *Faisons l'**ʾādām** en notre* **tsèlèm**, *selon notre* **dəmūth** » (*bə-tsalménū ki-dmūthénū* / בְּצַלְמֵנוּ כִּדְמוּתֵנוּ), Genèse 1:26.
+La première fois, **ʾĔlohīm** dit : « *Faisons l'**ʾādām** en notre* tsèlèm, *selon notre* dəmūth » (*bə-tsalménū ki-dmūthénū* / בְּצַלְמֵנוּ כִּדְמוּתֵנוּ), Genèse 1:26.
 
-**Tsèlèm** est la statue, l'image dressée. À quoi sert alors le second mot ? Une vraie statue donne un indice. Au IXᵉ siècle avant notre ère environ, un roi nommé Hadad-yisʿi fait graver un texte araméen sur la sienne, à Tell Fekheriye, en Syrie. L'inscription la désigne avec deux mots : *dmwtʾ* et *ṣlm*. ==Ce sont les deux mots de la Genèse, pour une seule statue.== On pouvait donc les employer l'un pour l'autre.
+*Tsèlèm* est la statue, l'image dressée. À quoi sert alors le second mot ? Une vraie statue donne un indice. Au IXᵉ siècle avant notre ère environ, un roi nommé Hadad-yisʿi fait graver un texte araméen sur la sienne, à Tell Fekheriye, en Syrie. L'inscription la désigne avec deux mots : *dmwtʾ* et *ṣlm*. ==Ce sont les deux mots de la Genèse, pour une seule statue.== On pouvait donc les employer l'un pour l'autre.
 
-Le verset, lui, les met ensemble, et l'ONT entend la nuance ainsi. **Tsèlèm** dit la charge : représenter. **Dəmūth** dit la manière : ressembler à celui qu'on représente. Un gouverneur qui agirait à l'opposé de son roi serait encore à son poste, et il ne lui ressemblerait plus. C'est une lecture. Le verset ne détaille pas en quoi consiste la ressemblance.
+Le verset, lui, les met ensemble, et l'ONT entend la nuance ainsi. *Tsèlèm* dit la charge : représenter. *Dəmūth* dit la manière : ressembler à celui qu'on représente. Un gouverneur qui agirait à l'opposé de son roi serait encore à son poste, et il ne lui ressemblerait plus. C'est une lecture. Le verset ne détaille pas en quoi consiste la ressemblance.
 
 ## Du père au fils
 
-Quelques pages plus loin, le mot revient deux fois de suite. **ʾĔlohīm** fait l'**ʾādām** « *en* **dəmūth** *d'**ʾĔlohīm*** » (Genèse 5:1). Puis l'**ʾādām** a un fils, « *en sa* **dəmūth**, *selon son* **tsèlèm** » (*bi-dmūthō kə-tsalmō* / בִּדְמוּתוֹ כְּצַלְמוֹ), Genèse 5:3.
+Quelques pages plus loin, le mot revient deux fois de suite. **ʾĔlohīm** fait l'**ʾādām** « *en* dəmūth *d'**ʾĔlohīm*** » (Genèse 5:1). Puis l'**ʾādām** a un fils, « *en sa* dəmūth, *selon son* tsèlèm » (*bi-dmūthō kə-tsalmō* / בִּדְמוּתוֹ כְּצַלְמוֹ), Genèse 5:3.
 
 Les deux mots ont échangé leur place. ==Ce qui a été donné au premier passe au suivant==, et l'on comprend tout de suite de quelle ressemblance il s'agit : celle d'un enfant et de son père.
 
 ## Une question sans réponse
 
-Ésaïe pose la question dans l'autre sens : « *À qui comparerez-vous* **ʾÉl**, *et quelle* **dəmūth** *mettrez-vous à côté de lui ?* » (Ésaïe 40:18). Il n'attend pas de réponse.
+Ésaïe pose la question dans l'autre sens : « *À qui comparerez-vous* **ʾÉl**, *et quelle* dəmūth *mettrez-vous à côté de lui ?* » (Ésaïe 40:18). Il n'attend pas de réponse.
 
 ## D'où nous le savons
 

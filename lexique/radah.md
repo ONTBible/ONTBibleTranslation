@@ -9,7 +9,7 @@
 
 ## Le verset, et ce qu'on en a fait
 
-L'homme est fait **tsèlèm**, et le verset continue aussitôt : « *qu'ils* ==řādāh== » sur les poissons, les oiseaux, les bêtes et toute l'**ʾèřèts** (*Genèse* 1:26). On traduit « qu'ils dominent ». Avec ce mot, beaucoup se sont crus autorisés à tout prendre.
+L'homme est fait *tsèlèm*, et le verset continue aussitôt : « *qu'ils* ==řādāh== » sur les poissons, les oiseaux, les bêtes et toute l'**ʾèřèts** (*Genèse* 1:26). On traduit « qu'ils dominent ». Avec ce mot, beaucoup se sont crus autorisés à tout prendre.
 
 Le meilleur moyen de savoir ce que dit ==řādāh== (*řādāh* / רָדָה), c'est de regarder ==qui le fait, dans le reste de la Bible, et sur qui==.
 
@@ -29,7 +29,7 @@ Le Psaume 72 montre l'autre visage. Il souhaite au roi de *řādāh* « *d'une 
 
 ## La statue dans la province
 
-Salmanasar III, roi d'Assyrie, prend la capitale d'un ennemi. Il raconte ce qu'il fait ensuite : une grande statue de lui-même en roi, qu'il installe dans le temple de la ville. Le mot qu'il emploie, *ṣalmu*, est le frère de l'hébreu **tsèlèm**. ==Là où le roi n'est pas, sa statue dit qui règne.==
+Salmanasar III, roi d'Assyrie, prend la capitale d'un ennemi. Il raconte ce qu'il fait ensuite : une grande statue de lui-même en roi, qu'il installe dans le temple de la ville. Le mot qu'il emploie, *ṣalmu*, est le frère de l'hébreu *tsèlèm*. ==Là où le roi n'est pas, sa statue dit qui règne.==
 
 L'ONT lit *Genèse* 1 avec cette image. L'homme est la statue vivante, posée dans le domaine d'un autre. Il gouverne, mais ==il ne gouverne pas pour lui==. S'il saccage, il ne manque pas seulement de douceur : il trahit celui qu'il représente.
 

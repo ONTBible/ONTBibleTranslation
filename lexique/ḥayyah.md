@@ -18,19 +18,19 @@ La bête de ce monde-là s'appelle ==ḥayyāh== (*ḥayyāh* / חַיָּה). L
 
 Le sixième jour, la terre fait sortir les vivants, et le texte les range en trois groupes (Genèse 1:24-25) :
 
-- la **bəhémāh**, le gros bétail et les bêtes à quatre pattes ;
-- le **řèmès**, ce qui remue au ras du sol ;
+- la *bəhémāh*, le gros bétail et les bêtes à quatre pattes ;
+- le *řèmès*, ce qui remue au ras du sol ;
 - la ==ḥayyāh de la terre==, les bêtes du dehors.
 
 Nous aurions trié par forme : mammifères, reptiles, insectes. Ici, le rang semble suivre ==la distance à l'homme== : la bête qu'il mène, celle qui file sous ses pieds, celle qui vit hors de sa portée. Le verset ne donne pas lui-même cette raison ; c'est ainsi que l'ONT le lit.
 
-La frontière n'est pas étanche. Ailleurs, le mot s'élargit à tous les animaux : « *voici la ḥayyāh que vous mangerez, parmi toute la **bəhémāh** qui est sur la terre* » (Lévitique 11:2). Il peut aussi se durcir : quand [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] voit la tunique pleine de sang, il crie « *une mauvaise ḥayyāh l'a dévoré* » (Genèse 37:33).
+La frontière n'est pas étanche. Ailleurs, le mot s'élargit à tous les animaux : « *voici la ḥayyāh que vous mangerez, parmi toute la* bəhémāh *qui est sur la terre* » (Lévitique 11:2). Il peut aussi se durcir : quand [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] voit la tunique pleine de sang, il crie « *une mauvaise ḥayyāh l'a dévoré* » (Genèse 37:33).
 
 ## La même racine pour la bête et pour l'homme
 
 Quand l'**ʾĀdām** reçoit le souffle, il devient **nèfèsh** *ḥayyāh*, un être vivant (Genèse 2:7). Or ces deux mots avaient déjà servi pour les bêtes des eaux et de la terre (Genèse 1:20 et 1:24). ==Rien, dans cette expression, ne sépare l'homme de l'animal.== Ce qui le distingue est dit ailleurs, et autrement.
 
-Après les eaux, on retrouve les mêmes mots. La **Bəřīth** n'est pas dressée avec [[Noaḥ]] seul. Elle l'est aussi avec « *toute **nèfèsh** vivante qui est avec vous : l'oiseau, la **bəhémāh** et toute ḥayyāh de la terre* » (Genèse 9:10). La bête que personne ne mène est comprise dans l'engagement.
+Après les eaux, on retrouve les mêmes mots. La **Bəřīth** n'est pas dressée avec [[Noaḥ]] seul. Elle l'est aussi avec « *toute **nèfèsh** vivante qui est avec vous : l'oiseau, la* bəhémāh *et toute ḥayyāh de la terre* » (Genèse 9:10). La bête que personne ne mène est comprise dans l'engagement.
 
 ## Les vivants du fleuve
 

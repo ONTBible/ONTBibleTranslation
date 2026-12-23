@@ -20,7 +20,7 @@ Le mot paraît 842 fois. On le traduit par « voici » ou « voilà ».
 Les conteurs en tirent un effet très simple et très beau. Quelqu'un lève les yeux, et au lieu de dire ce qu'il voit, le récit nous le montre : *wə-hinnéh* (וְהִנֵּה), « et voici ».
 
 - La colombe revient le soir vers [[Noaḥ]], « *et voici, une feuille d'olivier arrachée dans son bec* » (Genèse 8:11).
-- [[Noaḥ]] ôte la couverture de la **tévāh** et regarde, « *et voici, la face du sol avait séché* » (Genèse 8:13).
+- [[Noaḥ]] ôte la couverture de la *tévāh* et regarde, « *et voici, la face du sol avait séché* » (Genèse 8:13).
 - [[ʾAvraham|ʾAvřāhām]] lève les yeux, « *et voici, trois hommes debout près de lui* » (Genèse 18:2).
 - Un matin, il regarde vers [[Sedom|Sədom]], « *et voici, la fumée du pays montait comme la fumée d'une fournaise* » (Genèse 19:28).
 

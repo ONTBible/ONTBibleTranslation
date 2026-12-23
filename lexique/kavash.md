@@ -25,7 +25,7 @@ Le parallèle le plus proche est l'entrée au pays promis. Quand le pays « *es
 
 ## Ce qui le borne
 
-L'homme vient d'être fait **tsèlèm** d'**ʾĔlohīm**, son image dressée sur la terre (Genèse 1:27). Il commande au nom d'un autre. Un intendant qui ruine le domaine ==trahit celui qui l'a envoyé==.
+L'homme vient d'être fait *tsèlèm* d'**ʾĔlohīm**, son image dressée sur la terre (Genèse 1:27). Il commande au nom d'un autre. Un intendant qui ruine le domaine ==trahit celui qui l'a envoyé==.
 
 Et la phrase suivante parle de nourriture : les plantes et les fruits pour l'homme, l'herbe pour les bêtes (Genèse 1:29-30). Chacun a sa part sur cette terre, et aucune n'est prise à l'autre.
 

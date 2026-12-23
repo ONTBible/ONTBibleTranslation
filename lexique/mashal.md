@@ -12,7 +12,7 @@ Au quatrième jour, **ʾĔlohīm** installe les luminaires, et le texte dit pour
 
 Mesure ce que cette phrase fait, dans le monde où elle est écrite. Les peuples voisins se prosternent devant le soleil et la lune, et la Torah met en garde contre cela (*Deutéronome* 4:19). Ici, le texte ne les nomme même pas. Il dit *le grand luminaire* et *le petit luminaire*, comme on dirait la grande lampe et la petite.
 
-Et il leur donne un travail : éclairer, séparer, marquer les *mōʿădīm*, les temps fixés. ==Ils gouvernent, mais sur un domaine qu'on leur a remis.== L'homme aussi reçoit le sien, avec un autre verbe, **řādāh** (*Genèse* 1:28).
+Et il leur donne un travail : éclairer, séparer, marquer les *mōʿădīm*, les temps fixés. ==Ils gouvernent, mais sur un domaine qu'on leur a remis.== L'homme aussi reçoit le sien, avec un autre verbe, *řādāh* (*Genèse* 1:28).
 
 ## Le serviteur, le vice-roi
 
@@ -38,7 +38,7 @@ Un maître de sagesse retourne le verbe vers l'intérieur : « *mieux vaut qui 
 
 ## Voir aussi
 
-**řādāh**, l'autre verbe pour gouverner. **mèlèkh** et **malkhūth**, le roi et sa charge. **ḥattāʾth**, ce qui est couché à la porte.
+*řādāh*, l'autre verbe pour gouverner. **mèlèkh** et **malkhūth**, le roi et sa charge. **ḥattāʾth**, ce qui est couché à la porte.
 
 ## D'où nous le savons
 

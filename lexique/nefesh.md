@@ -18,7 +18,7 @@ La gorge est l'endroit où passent l'air, l'eau et le pain. De là, on comprend 
 
 Quand **YHWH** **ʾĔlohīm** souffle dans les narines de l'**ʾĀdām**, le texte ne dit pas qu'il *reçoit* une **nèfèsh**. Il dit qu'il en devient une : « *et l'**ʾĀdām** devint une **nèfèsh** vivante* » (*wa-yəhī hā-ʾādām lə-nèfèsh ḥayyāh* / וַיְהִי הָאָדָם לְנֶפֶשׁ חַיָּה, *Genèse* 2:7).
 
-==Et il n'est pas le premier.== Les vivants des eaux, puis les bêtes de la Terre, sont déjà des **nèfèsh** vivantes au chapitre d'avant, dans les mêmes mots (1:20, 21, 24, 30). Ce qui distingue l'**ʾādām** est ailleurs : lui seul est fait dans le **tsèlèm** d'**ʾĔlohīm** (1:27).
+==Et il n'est pas le premier.== Les vivants des eaux, puis les bêtes de la Terre, sont déjà des **nèfèsh** vivantes au chapitre d'avant, dans les mêmes mots (1:20, 21, 24, 30). Ce qui distingue l'**ʾādām** est ailleurs : lui seul est fait dans le *tsèlèm* d'**ʾĔlohīm** (1:27).
 
 Voilà pourquoi l'hébreu compte les gens en **nèfèsh**. [[ʾAvřām]] part de [[Ḥaran|Ḥārān]] avec « *la **nèfèsh** qu'ils avaient faite* », les gens de sa maison (12:5). Et la **nèfèsh** de quelqu'un, c'est souvent simplement lui : « *que ma **nèfèsh** te bénisse* », dit Yitsḥāq (27:4), c'est-à-dire « moi, avec tout ce que je suis ».
 
@@ -42,7 +42,7 @@ Ce n'est pas un élan de la part la plus haute de soi. ==C'est tout ce qui, en t
 
 ## Voir aussi
 
-**nəshāmāh**, le souffle reçu dans les narines. **řūaḥ**, le vent et le souffle. **tsèlèm**, ce qui distingue l'**ʾādām**. **bāsāř**, la chair.
+**nəshāmāh**, le souffle reçu dans les narines. **řūaḥ**, le vent et le souffle. *tsèlèm*, ce qui distingue l'**ʾādām**. **bāsāř**, la chair.
 
 ## D'où nous le savons
 

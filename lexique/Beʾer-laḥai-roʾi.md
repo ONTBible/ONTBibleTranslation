@@ -17,11 +17,11 @@
 
 ## Ce que le corpus en fait
 
-Il faut mesurer ce qui se passe là. Une **shifḥāh** venue de [[Mitsřayim]], enceinte, en fuite, ==donne un **Shém** à **YHWH**== : « *elle appela le **Shém** de **YHWH** qui lui parlait : tu es **ʾÉl Řŏʾī*** » (*Genèse* 16:13). Ailleurs, les patriarches nomment d'après lui un lieu (*Genèse* 22:14) ou un **mizbéaḥ** (*Genèse* 33:20). Elle, c'est lui qu'elle nomme.
+Il faut mesurer ce qui se passe là. Une **shifḥāh** venue de [[Mitsřayim]], enceinte, en fuite, ==donne un **Shém** à **YHWH**== : « *elle appela le **Shém** de **YHWH** qui lui parlait : tu es **ʾÉl Řŏʾī*** » (*Genèse* 16:13). Ailleurs, les patriarches nomment d'après lui un lieu (*Genèse* 22:14) ou un *mizbéaḥ* (*Genèse* 33:20). Elle, c'est lui qu'elle nomme.
 
 Le lieu reçoit son nom ensuite : « *c'est pourquoi on appela le puits Bəʾéř Laḥay Řoʾī* » (*Genèse* 16:14). ==On== : le texte ne dit pas que ce soit elle. Ce qu'elle a dit seule, d'autres l'ont répété.
 
-Le puits garde donc ==la trace d'une rencontre== que personne n'a vue. Le récit n'y montre aucun **mizbéaḥ**. Seul le nom demeure.
+Le puits garde donc ==la trace d'une rencontre== que personne n'a vue. Le récit n'y montre aucun *mizbéaḥ*. Seul le nom demeure.
 
 Et le corpus y revient deux fois. [[Yitsḥāq]] en arrive quand il voit venir Řivqāh (*Genèse* 24:62), et il s'y installe après la mort de son père (*Genèse* 25:11). ==Le fils de la promesse habite là où la servante en fuite avait été vue.==
 

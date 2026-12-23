@@ -25,7 +25,7 @@ On a retrouvé de ces portes. À Lākhīsh, dans le pays de Yəhūdāh, celle du
 
 Une *ʿīř* n'est pas forcément grande. Beaucoup n'étaient guère plus qu'un gros village.
 
-Le mur compte, et la loi en tient compte : une maison vendue dans « *une **ʿīř** de muraille* » ne se rachète que pendant un an, *Lévitique* 25:29. Celle d'un village « *sans muraille autour* » suit le sort du champ, *Lévitique* 25:31.
+Le mur compte, et la loi en tient compte : une maison vendue dans « *une* ʿīř *de muraille* » ne se rachète que pendant un an, *Lévitique* 25:29. Celle d'un village « *sans muraille autour* » suit le sort du champ, *Lévitique* 25:31.
 
 Mais le mur n'est pas obligatoire. *Deutéronome* 3:5 parle de villes « *fortifiées, avec haute muraille, portes et barre* », et d'autres à côté, des villes ouvertes, sans mur. ==Le mot couvre donc tout==, de la place forte au bourg sans défense.
 

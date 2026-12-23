@@ -9,7 +9,7 @@
 
 ## Celle qui monte
 
-Une bête est posée sur le **mizbéaḥ**, coupée en morceaux. Le **kohén** y met le feu, et l'ordre est clair : il fait fumer « *le tout* » (*Lévitique* 1:9). Il ne reste rien pour la table. Celui qui l'a amenée rentre chez lui sans une part. Seule la peau, retirée avant, revient au **kohén** (*Lévitique* 7:8).
+Une bête est posée sur le *mizbéaḥ*, coupée en morceaux. Le **kohén** y met le feu, et l'ordre est clair : il fait fumer « *le tout* » (*Lévitique* 1:9). Il ne reste rien pour la table. Celui qui l'a amenée rentre chez lui sans une part. Seule la peau, retirée avant, revient au **kohén** (*Lévitique* 7:8).
 
 Alors on lève les yeux, parce qu'une seule chose bouge encore : ==la fumée==.
 
@@ -25,7 +25,7 @@ Le feu, d'ailleurs, ne s'arrête pas avec le jour. L'**ʿolāh** reste sur le fo
 
 ## La première
 
-[[Noaḥ]] sort de l'arche. La terre est nue. Il pourrait bâtir, semer, compter ce qui reste. Il construit un **mizbéaḥ** et fait monter des ==**ʿoloth**== (*Genèse* 8:20). ==C'est le premier geste d'un monde qui recommence==, et la **Bəřīth** vient aussitôt après.
+[[Noaḥ]] sort de l'arche. La terre est nue. Il pourrait bâtir, semer, compter ce qui reste. Il construit un *mizbéaḥ* et fait monter des ==**ʿolōth**== (*Genèse* 8:20). ==C'est le premier geste d'un monde qui recommence==, et la **Bəřīth** vient aussitôt après.
 
 Alors **YHWH** « *respira l'odeur apaisante* » (*Genèse* 8:21). Écoute l'hébreu : *wa-yāřaḥ… řéaḥ ha-nīḥoaḥ*. Respirer, odeur, apaiser : trois fois le même souffle dans la gorge. Les deux premiers mots viennent de la racine de **řūaḥ**. ==Ce qui monte de la terre est reçu par un souffle.==
 

@@ -18,7 +18,7 @@ Garde cette image. C'est ainsi que l'ONT lit la première page, à la suite de J
 
 La première page ne dit pas de quoi le monde est fait. Elle dit ce que fait ==**ʾĔlohīm**== (*ʾĔlohīm* / אֱלֹהִים) : il ==sépare==, il ==nomme==, il ==installe==, il ==assigne==. Le premier jour, il sépare la lumière de la ténèbre, puis il les nomme « jour » et « nuit » (Genèse 1:4-5). Ce qui commence là, c'est ==le temps==.
 
-Un verbe lui est réservé, **bāřāʾ**. Dans tout le texte hébreu, sous sa forme simple, aucun homme n'en est jamais le sujet, et le verset ne dit jamais avec quoi. L'ONT le rend par « orchestrer » : ==faire entrer une chose dans son office==, comme on ouvre un bâtiment en distribuant ses clés.
+Un verbe lui est réservé, *bāřāʾ*. Dans tout le texte hébreu, sous sa forme simple, aucun homme n'en est jamais le sujet, et le verset ne dit jamais avec quoi. L'ONT le rend par « orchestrer » : ==faire entrer une chose dans son office==, comme on ouvre un bâtiment en distribuant ses clés.
 
 Et la même formule revient sept fois : ==**ʾĔlohīm**== examina, et c'était **tōv**. Elle ne dit pas « c'était beau ». Elle dit : cela ==tient son office==. Le deuxième jour, elle manque ; le texte ne dit pas pourquoi.
 
@@ -42,18 +42,18 @@ Le même mot sert d'ailleurs pour d'autres que lui. Ce sont « *d'autres* ʾĕl
 
 Au chapitre suivant, un second nom vient devant le premier : **YHWH** ==**ʾĔlohīm**==. Celui qui ordonnait le cosmos entier se met à façonner l'**ʾĀdām** avec la poussière du sol, à souffler dans ses narines (Genèse 2:7), à planter un jardin et à s'y promener à la brise du jour (Genèse 3:8). C'est un seul et même ==**ʾĔlohīm**==.
 
-Une dernière chose, et elle te concerne. L'être humain est fait **tsèlèm** d'==**ʾĔlohīm**== (Genèse 1:27). Un **tsèlèm**, c'est d'abord ==une statue==. Des rois d'Assyrie en laissaient une chez les peuples qu'ils soumettaient : l'un d'eux raconte qu'il a dressé « *une grande statue de ma royauté* » dans la capitale du vaincu.
+Une dernière chose, et elle te concerne. L'être humain est fait *tsèlèm* d'==**ʾĔlohīm**== (Genèse 1:27). Un *tsèlèm*, c'est d'abord ==une statue==. Des rois d'Assyrie en laissaient une chez les peuples qu'ils soumettaient : l'un d'eux raconte qu'il a dressé « *une grande statue de ma royauté* » dans la capitale du vaincu.
 
 La statue disait, là où le roi n'était pas : ==ici, c'est lui qui règne==. Tu portes donc une charge. Tu es son représentant, en poste dans le lieu dont tu as la garde.
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît environ 2 600 fois. Tous les emplois de **bāřāʾ** y ont été regardés un par un.
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît environ 2 600 fois. Tous les emplois de *bāřāʾ* y ont été regardés un par un.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֱלֹהִים. Ils y rangent les dieux des nations, les êtres célestes, l'ombre de Shəmūʾél, puis le Dieu de Yisřāʾél.
 - [Gesenius, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/124._The_Various_Uses_of_the_Plural-form), paragraphe 124, sur ce pluriel. Il juge très improbable qu'il soit un reste de polythéisme. Le paragraphe 145 traite des quelques verbes au pluriel.
 - John H. Walton, « Creation in Genesis 1:1–2:3 and the Ancient Near East », *Calvin Theological Journal* 43, 2008, pages 48 à 63. Exister, c'est avoir une fonction : pages 56-57. Le repos des dieux dans leur temple : pages 60-61.
 - [*Enūma eliš*, le poème babylonien de la création](https://www.ebl.lmu.de/corpus/L/1/2/SB/VI), tablette VI, vers 51 à 54, dans l'édition de l'Electronic Babylonian Library.
-- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Ṣ, page 80, à l'entrée *ṣalmu*, « statue ». Brown, Driver et Briggs y reconnaissent le **tsèlèm** hébreu. La phrase citée est de Salmanasar III.
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Ṣ, page 80, à l'entrée *ṣalmu*, « statue ». Brown, Driver et Briggs y reconnaissent le *tsèlèm* hébreu. La phrase citée est de Salmanasar III.
 
 ## Source
 

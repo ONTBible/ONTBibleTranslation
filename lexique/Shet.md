@@ -21,7 +21,7 @@ L'explication joue sur les sons, comme souvent pour ces noms anciens. La vérita
 
 Le chapitre suivant raconte sa naissance une seconde fois, et autrement :
 
-> « *L'**ʾĀdām** vécut cent trente ans. Il engendra à sa ressemblance, selon son **tsèlèm**, et il l'appela Shéth.* » (*Genèse* 5:3)
+> « *L'**ʾĀdām** vécut cent trente ans. Il engendra à sa ressemblance, selon son* tsèlèm*, et il l'appela Shéth.* » (*Genèse* 5:3)
 
 Au chapitre 4, c'est la mère qui nomme. Au chapitre 5, c'est le père, et ni [[Qayin]] ni [[Hèvèl]] ne sont rappelés. ==Le texte garde les deux récits, sans choisir.== L'un regarde le deuil, l'autre la ressemblance qui passe du père au fils.
 

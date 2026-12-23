@@ -15,7 +15,7 @@
 
 Cherche le mot « soleil » dans ce verset, puis le mot « lune ». Ils n'y sont pas. L'hébreu les connaît pourtant, *shèmèsh* et *yāřéaḥ*, et les emploie ailleurs. Ici, il dit deux fois : *māʾōř* (מָאוֹר).
 
-Le mot vient de **ʾōř**, la lumière. On peut traduire ==« ce qui éclaire »==.
+Le mot vient de *ʾōř*, la lumière. On peut traduire ==« ce qui éclaire »==.
 
 ## La lampe de la tente
 
@@ -43,7 +43,7 @@ Le mot passe aussi sur les visages. « *La lumière des yeux réjouit le* **lé
 
 ## Voir aussi
 
-**ʾōř**, la lumière du premier jour. *řāqīaʿ*, la voûte où ils sont placés. *mōʿéd*, le temps fixé qu'ils servent à marquer.
+*ʾōř*, la lumière du premier jour. *řāqīaʿ*, la voûte où ils sont placés. *mōʿéd*, le temps fixé qu'ils servent à marquer.
 
 ## D'où nous le savons
 

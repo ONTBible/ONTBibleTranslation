@@ -9,19 +9,19 @@
 
 ## Ce que le mot dit
 
-Voici un verbe que les humains n'ont pas. On *fait*, on *façonne*, on *bâtit*, et **ʾĔlohīm** aussi. Mais quand le texte écrit **bāřāʾ** (*bāřāʾ* / בָּרָא) dans ce sens, ==c'est toujours lui qui agit==. Jamais un roi, jamais un artisan.
+Voici un verbe que les humains n'ont pas. On *fait*, on *façonne*, on *bâtit*, et **ʾĔlohīm** aussi. Mais quand le texte écrit *bāřāʾ* (*bāřāʾ* / בָּרָא) dans ce sens, ==c'est toujours lui qui agit==. Jamais un roi, jamais un artisan.
 
-Seconde surprise : le texte ne dit jamais ==avec quoi==. Le potier a son argile, le bâtisseur ses pierres. Avec **bāřāʾ**, aucune matière n'est nommée, ni au premier verset, ni ailleurs. Le verbe ne dit pas pour autant « à partir de rien ». Il n'en parle pas.
+Seconde surprise : le texte ne dit jamais ==avec quoi==. Le potier a son argile, le bâtisseur ses pierres. Avec *bāřāʾ*, aucune matière n'est nommée, ni au premier verset, ni ailleurs. Le verbe ne dit pas pour autant « à partir de rien ». Il n'en parle pas.
 
 ### Ce qu'il fait venir
 
-Regardez ce qu'on lui donne pour objet. Les **shāmayim** et l'**ʾèřèts**, *Genèse* 1:1. L'obscurité, *Ésaïe* 45:7. Un peuple, *Ésaïe* 43:1. Un événement que personne n'a jamais vu : le sol qui s'ouvre sous des hommes, *Nombres* 16:30. Ou ceci, demandé par quelqu'un qui a tout gâché : « **bāřāʾ** *pour moi un **lév** **tāhōř**, **ʾĔlohīm*** », *Psaumes* 51:12.
+Regardez ce qu'on lui donne pour objet. Les **shāmayim** et l'**ʾèřèts**, *Genèse* 1:1. L'obscurité, *Ésaïe* 45:7. Un peuple, *Ésaïe* 43:1. Un événement que personne n'a jamais vu : le sol qui s'ouvre sous des hommes, *Nombres* 16:30. Ou ceci, demandé par quelqu'un qui a tout gâché : « bāřāʾ *pour moi un **lév** **tāhōř**, **ʾĔlohīm*** », *Psaumes* 51:12.
 
 Ce ne sont pas des objets qu'on fabrique. ==C'est, chaque fois, quelque chose de neuf qui se met à être.== *Ésaïe* 65:17 le dit avec le mot même : « *voici que je* bōřéʾ *des **shāmayim** nouveaux et une **ʾèřèts** nouvelle* ».
 
 ### Pourquoi « orchestrer »
 
-L'ONT rend **bāřāʾ** par ==orchestrer==. C'est un choix, et il suit une lecture précise. John Walton, spécialiste du Proche-Orient ancien, propose que ce premier chapitre raconte moins la fabrication des choses que leur entrée en fonction : ce qui reçoit une place, un nom, un rôle, se met à exister. Un chef d'orchestre ne fabrique aucun son. Il donne à chacun son rang et son moment, et quelque chose commence.
+L'ONT rend *bāřāʾ* par ==orchestrer==. C'est un choix, et il suit une lecture précise. John Walton, spécialiste du Proche-Orient ancien, propose que ce premier chapitre raconte moins la fabrication des choses que leur entrée en fonction : ce qui reçoit une place, un nom, un rôle, se met à exister. Un chef d'orchestre ne fabrique aucun son. Il donne à chacun son rang et son moment, et quelque chose commence.
 
 Tous les savants ne le suivent pas. On lui répond que les grands animaux des eaux, au verset 21, ne reçoivent aucun rôle, et que le verbe peut très bien y vouloir dire « faire exister ». Les deux idées ne s'excluent pas forcément. ==Le verset, lui, dit qui agit et ce qui paraît, et il s'arrête là.==
 
@@ -29,9 +29,9 @@ Tous les savants ne le suivent pas. On lui répond que les grands animaux des ea
 
 Le verbe marque trois seuils. Les **shāmayim** et l'**ʾèřèts**, *Genèse* 1:1. Les premiers vivants, ceux des eaux et des airs, *Genèse* 1:21. L'**ʾādām**, *Genèse* 1:27, où il est écrit trois fois dans la même phrase.
 
-Entre ces moments, le texte préfère ʿāsāh, « faire », et d'autres verbes. Puis **bāřāʾ** revient pour fermer la page, au septième jour, *Genèse* 2:3.
+Entre ces moments, le texte préfère ʿāsāh, « faire », et d'autres verbes. Puis *bāřāʾ* revient pour fermer la page, au septième jour, *Genèse* 2:3.
 
-Il paraît une dernière fois dans la Genèse au seuil des eaux, et c'est pour défaire : « *j'effacerai l'**ʾādām** que j'ai **bāřāʾ** de dessus la face de l'**ʾădāmāh*** », *Genèse* 6:7. Après le **mabbūl**, quand tout recommence, on l'attend. ==Le livre ne l'écrit plus.==
+Il paraît une dernière fois dans la Genèse au seuil des eaux, et c'est pour défaire : « *j'effacerai l'**ʾādām** que j'ai* bāřāʾ *de dessus la face de l'**ʾădāmāh*** », *Genèse* 6:7. Après le **mabbūl**, quand tout recommence, on l'attend. ==Le livre ne l'écrit plus.==
 
 ### Le même son, un autre geste
 

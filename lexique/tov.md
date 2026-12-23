@@ -19,7 +19,7 @@ C'est un mot de tous les jours, un des plus courants de la Bible. Il dit qu'une 
 
 ## La première page
 
-**ʾĔlohīm** fait la **ʾōř**, puis il ==regarde== : « *et **ʾĔlohīm** examina la **ʾōř** — et constata qu'elle était tōv* » (Genèse 1:4). La formule revient tout au long du chapitre, sept fois en tout.
+**ʾĔlohīm** fait la *ʾōř*, puis il ==regarde== : « *et **ʾĔlohīm** examina la* ʾōř *— et constata qu'elle était tōv* » (Genèse 1:4). La formule revient tout au long du chapitre, sept fois en tout.
 
 L'ONT y entend le regard de celui qui vérifie son ouvrage. La terre porte des plantes, les luminaires éclairent, les bêtes peuplent leur domaine : ==chaque chose est ajustée à ce pour quoi elle est==. Ce n'est pas un compliment, c'est un constat.
 

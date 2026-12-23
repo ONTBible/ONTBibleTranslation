@@ -14,11 +14,11 @@ Penche-toi sur une mare en été. Tu ne vois plus des bêtes, tu vois ==un mouve
 
 Le mot arrive au cinquième jour, avec son verbe, *shāřats*, et les deux sonnent ensemble : *yishřətsū ha-mayim shèřèts*, « *que les eaux grouillent d'un grouillement de **nèfèsh** vivants* » (*Genèse* 1:20). Le *shèřèts* n'est pas une espèce. C'est ==une façon d'occuper un lieu==, par le nombre plutôt que par la taille.
 
-Le verset suivant met tout près de lui son contraire : les grands **tannīnim**. ==L'innombrable et l'immense, dans les mêmes eaux.==
+Le verset suivant met tout près de lui son contraire : les grands *tannīnim*. ==L'innombrable et l'immense, dans les mêmes eaux.==
 
 ## La première parole de croissance
 
-Ce qui grouille reçoit quelque chose que personne n'a encore reçu. **ʾĔlohīm** **bāřakh** les vivants des eaux et les oiseaux, et il leur dit : « *fructifiez, devenez nombreux, remplissez les eaux* » (*Genèse* 1:22). C'est la première fois que ce verbe paraît.
+Ce qui grouille reçoit quelque chose que personne n'a encore reçu. **ʾĔlohīm** *bāřakh* les vivants des eaux et les oiseaux, et il leur dit : « *fructifiez, devenez nombreux, remplissez les eaux* » (*Genèse* 1:22). C'est la première fois que ce verbe paraît.
 
 Le foisonnement n'est donc pas un désordre qu'on tolère. ==C'est une capacité donnée.==
 

@@ -14,7 +14,7 @@ Beaucoup entendent donc « la Ruine ». Aucun verset ne le dit, et l'ONT le do
 
 ## Une tente entre deux villes
 
-[[ʾAvřāhām]] vient d'arriver dans le pays. Il monte dans la montagne et plante sa tente, « *[[Bet-ʾEl|Béth-ʾÉl]] à l'occident et ʿAy à l'orient* ». Là, il bâtit un **mizbéaḥ** et appelle le **shém** de **YHWH** (*Genèse* 12:8). Plus tard, revenu du sud, il retourne au même endroit (*Genèse* 13:3).
+[[ʾAvřāhām]] vient d'arriver dans le pays. Il monte dans la montagne et plante sa tente, « *[[Bet-ʾEl|Béth-ʾÉl]] à l'occident et ʿAy à l'orient* ». Là, il bâtit un *mizbéaḥ* et appelle le **shém** de **YHWH** (*Genèse* 12:8). Plus tard, revenu du sud, il retourne au même endroit (*Genèse* 13:3).
 
 Que voyait-il du côté du matin ? Les archéologues ont fouillé, tout près de là, une butte que les Arabes nomment *et-Tell*, ==le tertre==. C'est là que la plupart d'entre eux placent ʿAy. Une grande ville s'y était élevée, puis avait été détruite vers 2400 avant notre ère, et personne ne l'avait rebâtie. Si c'est bien le lieu, ==le campement de [[ʾAvřāhām]] regardait déjà des murs écroulés==.
 

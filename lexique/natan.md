@@ -13,7 +13,7 @@ C'est l'un des verbes les plus courants de l'hébreu : plus de deux mille emploi
 
 ## Poser
 
-Au quatrième jour, **ʾĔlohīm** fait les luminaires, « *et il les ==posa== dans le **řāqīaʿ** des **shāmayim*** » (*wa-yittén ʾothām* / וַיִּתֵּן אֹתָם, *Genèse* 1:17). Il ne les donne à personne. ==Il les met à leur place==, pour qu'ils éclairent.
+Au quatrième jour, **ʾĔlohīm** fait les luminaires, « *et il les ==posa== dans le* řāqīaʿ *des **shāmayim*** » (*wa-yittén ʾothām* / וַיִּתֵּן אֹתָם, *Genèse* 1:17). Il ne les donne à personne. ==Il les met à leur place==, pour qu'ils éclairent.
 
 Douze versets plus loin, le même verbe sert pour la nourriture : « *voici, je vous ==donne== toute herbe qui porte semence… elle sera votre nourriture* » (1:29). Cette fois, quelqu'un reçoit. Mais écoute les deux ensemble. Chaque chose est mise ==là où elle doit être, et pour ce qu'elle doit faire== : la lumière au ciel, le grain dans la main.
 

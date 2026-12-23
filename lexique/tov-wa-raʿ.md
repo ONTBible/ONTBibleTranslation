@@ -39,7 +39,7 @@ D'autres lectures existent. On y a vu la conscience morale, le savoir qui bâtit
 
 ## Quand le mot est retourné
 
-Yəshaʿyāhū dénonce plus tard « *ceux qui disent au řaʿ : tōv, et au tōv : řaʿ, qui font du **ḥoshèkh** une **ʾōř*** » (Ésaïe 5:20). Quand chacun tient la place du juge, les deux mots peuvent changer de côté.
+Yəshaʿyāhū dénonce plus tard « *ceux qui disent au řaʿ : tōv, et au tōv : řaʿ, qui font du* ḥoshèkh *une* ʾōř » (Ésaïe 5:20). Quand chacun tient la place du juge, les deux mots peuvent changer de côté.
 
 ## D'où nous le savons
 

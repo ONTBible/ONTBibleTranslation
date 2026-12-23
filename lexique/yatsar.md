@@ -23,11 +23,11 @@ Le verbe est celui du potier, et la matière est nommée. Au premier chapitre, *
 
 ## Trois verbes pour faire
 
-- **bāřāʾ**, ==créer== : le texte ne dit pas avec quoi. Son sujet est toujours **ʾĔlohīm**.
+- *bāřāʾ*, ==créer== : le texte ne dit pas avec quoi. Son sujet est toujours **ʾĔlohīm**.
 - *yātsař*, ==façonner== : le geste du potier, qui donne une forme.
-- **bānāh**, ==bâtir== : le geste du maçon. C'est lui que le texte choisit pour la **ʾishshāh** (Genèse 2:22).
+- *bānāh*, ==bâtir== : le geste du maçon. C'est lui que le texte choisit pour la **ʾishshāh** (Genèse 2:22).
 
-Il ne faut pas en faire des cases fermées. Un même verset met les deux premiers côte à côte : « *je façonne la **ʾōř** et je crée le **ḥoshèkh*** » (Ésaïe 45:7). La lumière n'est pas une argile, et pourtant elle est « façonnée ». L'été et l'hiver le sont aussi (Psaumes 74:17).
+Il ne faut pas en faire des cases fermées. Un même verset met les deux premiers côte à côte : « *je façonne la* ʾōř *et je crée le* ḥoshèkh » (Ésaïe 45:7). La lumière n'est pas une argile, et pourtant elle est « façonnée ». L'été et l'hiver le sont aussi (Psaumes 74:17).
 
 ## Façonner un projet
 

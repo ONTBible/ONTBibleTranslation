@@ -12,12 +12,12 @@
 
 Un seul verset montre les deux (Genèse 1:5) :
 
-- « ***ʾĔlohīm** nomma la **ʾōř** : yōm* ». C'est le jour contre la nuit.
+- « ***ʾĔlohīm** nomma la* ʾōř *: yōm* ». C'est le jour contre la nuit.
 - « *Il y eut un soir, puis un matin : yōm **ʾèḥād*** ». C'est le jour complet.
 
 ## Trois jours sans soleil
 
-Compte avec le récit. La **ʾōř** vient le premier jour. Le soleil et la lune n'arrivent que ==le quatrième==. Il y a donc trois soirs et trois matins avant qu'il existe un soleil.
+Compte avec le récit. La *ʾōř* vient le premier jour. Le soleil et la lune n'arrivent que ==le quatrième==. Il y a donc trois soirs et trois matins avant qu'il existe un soleil.
 
 Le texte ne s'en étonne pas. Le premier *yōm* ne commence pas avec un astre. ==Il commence quand la lumière et l'obscurité sont séparées==, et qu'elles peuvent alterner. Les luminaires viendront ensuite pour ==compter== : « *pour les signes, les temps fixés, les jours et les années* » (Genèse 1:14).
 

@@ -9,9 +9,9 @@
 
 ## Les plus grands du cinquième jour
 
-Les eaux grouillent, les oiseaux volent. Et au milieu de cette foule, le texte s'arrête pour en nommer certains : « *Et **ʾĔlohīm** **bāřāʾ** les grands* tannīnim » (*ha-tannīnim ha-gədolīm* / הַתַּנִּינִם הַגְּדֹלִים), *Genèse* 1:21.
+Les eaux grouillent, les oiseaux volent. Et au milieu de cette foule, le texte s'arrête pour en nommer certains : « *Et **ʾĔlohīm*** bāřāʾ *les grands* tannīnim » (*ha-tannīnim ha-gədolīm* / הַתַּנִּינִם הַגְּדֹלִים), *Genèse* 1:21.
 
-Le verbe **bāřāʾ** est rare dans ce chapitre. Il ouvre le récit au premier verset, il reviendra pour l'**ʾādām**, et entre les deux il ne sert qu'ici. ==De tous les animaux, ce sont les seuls que le texte nomme juste après lui.== Pourquoi eux ?
+Le verbe *bāřāʾ* est rare dans ce chapitre. Il ouvre le récit au premier verset, il reviendra pour l'**ʾādām**, et entre les deux il ne sert qu'ici. ==De tous les animaux, ce sont les seuls que le texte nomme juste après lui.== Pourquoi eux ?
 
 ## Ce qu'un *tannīn* évoquait
 

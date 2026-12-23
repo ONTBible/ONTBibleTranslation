@@ -13,7 +13,7 @@ Souviens-toi du début. Tout était eau. Puis **ʾĔlohīm** a mis une voûte, *
 
 Maintenant, regarde ce qui arrive aux jours de [[Noaḥ]] :
 
-> « *Ce jour-là se fendirent toutes les sources du grand* **təhōm**, *et les ouvertures des* **shāmayim** *s'ouvrirent.* » (Genèse 7:11)
+> « *Ce jour-là se fendirent toutes les sources du grand* təhōm, *et les ouvertures des* **shāmayim** *s'ouvrirent.* » (Genèse 7:11)
 
 L'eau vient d'en bas. L'eau vient d'en haut. Ce n'est pas seulement une grosse pluie : ce qui était séparé se rejoint. L'hébreu a pour cela un mot à part, **mabbūl** (מַבּוּל).
 

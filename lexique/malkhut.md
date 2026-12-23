@@ -48,7 +48,7 @@ Mais il y a aussi une affaire d'époque. ==Près de neuf emplois de **malkhūth*
 
 ## Voir aussi
 
-**mèlèkh**, celui qui tient la charge. **mamlākhāh**, le royaume et ses villes. **məlūkhāh**, la royauté qui se transmet. **māshal**, gouverner. **ʿōlām**, l'horizon où le compte des années s'arrête.
+**mèlèkh**, celui qui tient la charge. **mamlākhāh**, le royaume et ses villes. **məlūkhāh**, la royauté qui se transmet. *māshal*, gouverner. **ʿōlām**, l'horizon où le compte des années s'arrête.
 
 ## D'où nous le savons
 
