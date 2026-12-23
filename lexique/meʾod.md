@@ -8,83 +8,57 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *d* : il s'entend, même à la fin du mot.
 
-## Une langue qui ne peut pas dire « le plus »
+## Comment dire « le plus »
 
-Un homme veut dire qu'une chose est la meilleure. Il n'a pas de quoi. L'hébreu ne possède ==aucune machine à superlatif== — rien qui corresponde à
-notre *-issime*, à notre « le plus », à notre « très » gradué. Quand il veut
-l'extrême, il lui faut le fabriquer autrement : il ==répète le mot==, ou il
-==redouble la chose par une autre==. « Le serviteur des serviteurs » (*ʿèvèd ʿăvādīm*), *qodèsh qŏdāshīm* —
-c'est ainsi qu'on monte d'un cran, en revenant deux fois sur le même terme.
+Shəmūʾél cherche un roi parmi huit frères. Il en manque un : « *il reste* ha-qātān », dit le père, « *le petit* » (1 Samuel 16:11). Nous dirions : le plus jeune.
 
-*Məʾod* (*məʾod* / מְאֹד) est l'autre outil. On le pose après une chose, et la
-chose est ==portée à sa pleine mesure==.
+L'hébreu biblique n'a pas de forme spéciale pour « plus » ni pour « le plus ». Il s'en sort autrement :
 
-## Le mot était d'abord une chose
+- il met l'article : *le petit*, c'est-à-dire le plus petit ;
+- il redouble le nom : *ʿèvèd ʿăvādīm*, « *serviteur de serviteurs* », le dernier des serviteurs (Genèse 9:25) ;
+- il répète le mot : **qādōsh**, **qādōsh**, **qādōsh** (Ésaïe 6:3).
 
-Ce n'est pas un adverbe d'origine, et une seule forme suffit à le prouver.
+Et il a *məʾod* (מְאֹד), qu'on pose après une chose pour dire qu'elle est là en grande quantité.
 
-Le *Shəmaʿ* demande d'aimer **YHWH** *bə-khol məʾodèkhā* — ==avec tout ton
-məʾod==. Le mot y porte ==un possessif==, et un possessif ne s'accroche pas à un
-« très » : personne n'a de « très » à soi. Ce qui se possède est ==une
-quantité==, ==une force==, ==ce dont on dispose==.
+## « De tout ton məʾod »
 
-D'où la façon dont il faut l'entendre partout ailleurs : *məʾod* n'ajoute pas de
-l'insistance à un mot, il ==apporte une masse==. Quand il vient après une chose,
-il dit que cette chose est là ==en toute la quantité dont elle est capable==.
+*Məʾod* se traduit presque toujours par « très ». Mais deux versets montrent ce qu'il était au départ.
 
-## Une seule fois, pour le tout
+Le *Shəmaʿ* demande d'aimer **YHWH** de tout son **lévāv**, de tout son **nèfèsh**, et *bə-khol məʾodèkhā*, « *de tout ton* məʾod » (Deutéronome 6:5). Et l'on dira d'un seul roi, Yoʾshiyyāhū, qu'il l'a fait, avec les mêmes trois mots (2 Rois 23:25).
 
-La distinction cesse d'être une subtilité au dernier verset de *Bə-řéʾshīth* 1.
+On ne peut pas dire « de tout ton très ». Ici, *məʾod* est un nom : ==l'abondance, la force==, ce dont quelqu'un dispose. Les langues voisines ont gardé ce sens : en akkadien, *maʾādu* veut dire « être nombreux ».
 
-Six fois **ʾĔlohīm** a examiné une pièce de son ouvrage et constaté qu'elle était
-**tōv**. La septième fois, il regarde ==l'ensemble== — et le mot change :
-**tōv məʾod** (*tōv məʾod* / טוֹב מְאֹד).
+## La septième fois
 
-Traduit « très bon », ce serait ==un degré de plus sur la même échelle== : bon,
-puis très bon, comme on dirait bon puis excellent. Ce n'est pas ce qui se passe.
-Ce qui est loué n'est ==aucune des pièces== — chacune avait déjà reçu son
-**tōv** —, c'est ==leur ajustement mutuel==. *Məʾod* ne renchérit pas sur les six
-constats : il en nomme ==la somme==, et c'est pourquoi il ne paraît qu'une fois.
+Dans Genèse 1, **ʾĔlohīm** regarde six fois une partie de son ouvrage, et constate que c'est **tōv**. La septième fois, il regarde « *tout ce qu'il avait fait, et voici :* **tōv məʾod** » (Genèse 1:31).
 
-C'est aussi pourquoi l'ONT tient **tōv məʾod** pour intraduisible d'un seul
-tenant. Le couple ne se démonte pas : *məʾod* n'y modifie pas **tōv**, il dit que
-l'ordre entier a atteint sa mesure.
+On peut y voir un degré de plus : bon, puis très bon. L'ONT y lit autre chose : ce qui est regardé a changé. Ce n'est plus une pièce, c'est l'ensemble, et chaque chose y tient avec les autres. Dans ce récit, l'expression ne sert que cette fois-là.
 
-## Redoublé, dans les deux directions
+## Məʾod məʾod
 
-Quand *məʾod* lui-même ne suffit plus, l'hébreu fait ce qu'il fait toujours : il
-le répète. *Məʾod məʾod* (*məʾod məʾod* / מְאֹד מְאֹד). La forme paraît deux fois dans le corpus, et ==elle sert deux fois à l'opposé==. Les eaux du **mabbūl** dominent *məʾod məʾod* sur la Terre, et les hautes
-montagnes disparaissent. Puis, des chapitres plus loin, **ʾÉl Shadday** annonce à
-[[ʾAvřām]] qu'il le multipliera *məʾod məʾod*.
+Quand *məʾod* ne suffit pas, on le dit deux fois. Cela arrive douze fois dans la Bible hébraïque, dont cinq dans la Genèse.
 
-Le même redoublement porte ==l'effacement total== et ==la fécondité totale==.
-C'est exactement ce qu'on attend d'un mot qui ne dit pas la valeur mais la
-==quantité== : il mesure l'ampleur du geste, ==il ne juge pas son sens==. Le
-premier emploi défait ce que **tōv məʾod** avait loué ; le second rebâtit une
-multitude. *Məʾod* ne prend parti ni pour l'un ni pour l'autre — il dit seulement
-qu'on est allé ==jusqu'au bout==.
+- Les eaux du **mabbūl** montent *məʾod məʾod*, et les hautes montagnes disparaissent (Genèse 7:19).
+- **ʾÉl Shadday** promet à [[ʾAvram|ʾAvřām]] de le multiplier *bi-mʾod məʾod* (Genèse 17:2).
+- En Égypte, les fils de Yisřāʾél deviennent si nombreux que le pays en est rempli (Exode 1:7).
 
-## Le mot pèse, au sens propre
+Le mot n'est donc ni bon ni mauvais. Il mesure.
 
-Il travaille souvent avec *kāvéd*, ==lourd==, et le couple est instructif.
+## Quand cela pèse
 
-[[ʾAvřām]] remonte de [[Mitsřayim]] *kāvéd məʾod*
-(*kāvéd məʾod* / כָּבֵד מְאֹד) — lourd de bétail, d'argent et d'or. *Kāvéd*
-est l'adjectif dont **kāvōd** est le nom : sa richesse n'est pas un détail d'inventaire, c'est ==du
-poids acquis dans l'ordre==, et *məʾod* dit que ce poids est ==à son plein==.
+*Məʾod* va souvent avec *kāvéd*, « lourd ». ʾAvřām remonte de [[Mitsrayim|Mitsřayim]] « kāvéd məʾod, *en troupeaux, en argent et en or* » (Genèse 13:2). Il est riche ; l'hébreu dit qu'il est lourd.
 
-Le même appariement revient pour le cri qui monte de [[Sedom|Sədom]] : il est lourd,
-*məʾod*. ==Un cri qui pèse== — la langue emploie pour une plainte le vocabulaire
-qu'elle emploie pour un troupeau, parce que dans les deux cas il s'agit de ==ce
-qui compte assez pour faire bouger quelqu'un==.
+Quelques chapitres plus loin, le même couple parle de [[Sedom|Sədom]] : leur **ḥattāʾth** est « *lourd,* məʾod » (Genèse 18:20). Les biens d'un homme et le tort d'une ville se pèsent avec les mêmes mots.
 
-## Ce que « très » perd
+## Voir aussi
 
-« Très » est un ==curseur== : il place une chose plus haut sur une échelle dont
-les crans sont donnés d'avance. On peut toujours être plus que très. *Məʾod* n'est pas un curseur, c'est ==un plein==. Il ne dit pas qu'on a monté
-d'un degré ; il dit qu'il n'y a plus de marge — que la chose est là ==autant
-qu'elle peut être==. C'est pour cela qu'on peut le redoubler sans que ce soit
-absurde : on ne redouble pas un degré, on ==insiste sur un comble==.
+**tōv məʾod**, l'expression du sixième jour. **kāvōd**, le poids. **lév** et **nèfèsh**, ses deux compagnons dans le *Shəmaʿ*.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 300 fois, dont deux comme nom, et douze fois redoublé.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מְאֹד : « abondance, force », puis « très » ; les mots akkadiens de la même famille.
+- [Gesenius, Kautzsch et Cowley, *Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/133), 1910, paragraphe 133 : ni comparatif ni superlatif en hébreu, et les tours qui les remplacent, avec 1 Samuel 16:11, Genèse 9:25 et Ésaïe 6:3.
 
 ## Formes
 

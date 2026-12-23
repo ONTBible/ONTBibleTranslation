@@ -7,19 +7,50 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *d* : il s'entend, même à la fin du mot.
 
-## Ce que le mot dit
+## Le rendez-vous dans le champ
 
-Deux personnes conviennent de se retrouver à un endroit, un jour donné. Le mot pour ce point fixé dans le temps est ==mōʿéd== (*mōʿéd* / מוֹעֵד) — de *yāʿad*, fixer un rendez-vous, convenir d'une rencontre.
+Deux amis se sont mis d'accord en secret. Yəhōnāthān sortira un matin tirer à l'arc, et Dāwid, caché, saura par les flèches s'il doit s'enfuir.
 
-C'est pour cela que les luminaires sont installés. Le texte le dit au quatrième jour : ils sont là pour marquer les ==mōʿădīm==, les jours et les années. Non pas pour éclairer — pour ==tenir le calendrier des rencontres==. Le soleil et la lune sont des horloges au service de rendez-vous.
+> « *Et au matin, Yəhōnāthān sortit dans le champ, au* mōʿéd *de Dāwid.* » (1 Samuel 20:35)
 
-Ce qui déplace ce qu'on croit lire dans les fêtes du corpus. Nous appelons cela des « fêtes » ou des « saisons », et le mot suggère une commémoration : on se souvient ensemble d'un événement passé. Le ==mōʿéd== ne commémore pas d'abord. C'est ==un rendez-vous fixé== — un moment où l'on se présente, parce qu'on est attendu.
+Au rendez-vous. *Mōʿéd* (מוֹעֵד) vient d'un verbe, *yāʿad*, « fixer, convenir ». C'est ==le moment ou le lieu dont on est convenu==.
 
-La tente elle-même en porte le nom : *ʾohèl ==mōʿéd==*, la tente du rendez-vous, ce qu'on traduit « tente de la rencontre ». Ce n'est pas un lieu de culte au sens général — c'est ==l'endroit où l'on se retrouve à l'heure dite==, exactement comme deux personnes se retrouvent à un puits.
+## La tente du rendez-vous
 
-D'où le lien avec le septième jour, le premier temps mis à part du corpus. **ʾĔlohīm** l'a *bāřakh* et **qādash** — retiré du compte des jours utiles. Un ==mōʿéd== est du temps qui a été ==assigné==, comme un ustensile mis de côté cesse d'être disponible pour l'eau : il n'appartient plus à l'usage ordinaire.
+Dans le désert, une tente porte ce nom : *ʾohèl mōʿéd*. C'est presque toujours là qu'on rencontre le mot, 146 fois sur 223.
 
-Et cela explique pourquoi le calendrier compte tant dans ce monde-là. Manquer un ==mōʿéd==, ce n'est pas manquer une célébration — c'est ==n'être pas là quand on était attendu==.
+Le texte dit lui-même pourquoi elle s'appelle ainsi, en reprenant le verbe : « *là où je vous donnerai rendez-vous, pour te parler là* » (Exode 29:42). Il ne s'agit donc pas d'abord d'une assemblée de gens. ==C'est l'endroit où **YHWH** a promis de venir.==
+
+## Les rendez-vous de l'année
+
+« *Les* mōʿădīm *de* **YHWH**, *que vous appellerez convocations de* **qodèsh** » (Lévitique 23:2). Suit la liste : le septième jour d'abord, puis la Pèsaḥ, les pains sans levain, les jours du septième mois.
+
+Nous disons « fêtes ». On s'y réjouit, et l'on s'y souvient aussi, de la sortie d'Égypte par exemple (Exode 13:3). Mais le mot regarde autre chose : la date est prise, et quelqu'un attend.
+
+## Qui tient le calendrier ?
+
+Les luminaires. Au quatrième jour, ils sont placés pour éclairer l'**ʾèřèts**, et pour servir « *de signes, et pour les* mōʿădīm, *et pour les jours et les années* » (Genèse 1:14-15). Un psaume le dit de la lune seule : « *il a fait la lune pour les* mōʿădīm » (Psaume 104:19). C'est elle, en effet, qui ouvre les mois.
+
+Et les bêtes ont les leurs.
+
+> « *Même la cigogne, dans les* **shāmayim**, *connaît ses* mōʿădīm […] *et mon peuple ne connaît pas le* **mishpāt** *de* **YHWH**. » (Jérémie 8:7)
+
+L'oiseau migrateur est à l'heure. Le peuple a oublié la sienne.
+
+## « Au rendez-vous, je reviendrai »
+
+[[Sarah|Sāřāh]] a ri derrière la toile de la tente. La réponse tient en une phrase : « *Y a-t-il une chose trop étonnante pour* **YHWH** *? Au* mōʿéd, *je reviendrai vers toi, au temps de la vie, et Sāřāh aura un fils* » (Genèse 18:14). Et l'enfant naît « *au* mōʿéd *dont* **ʾĔlohīm** *lui avait parlé* » (Genèse 21:2).
+
+## Voir aussi
+
+*məʾořoth*, les luminaires qui marquent les temps. **qodèsh**, l'état de ce qui est mis à part. *shāvath*, cesser, le geste du septième jour. **kohén**, celui qui sert dans la tente.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 223 fois, dont 146 dans le nom de la tente.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מוֹעֵד : « temps fixé, lieu fixé, rencontre », du verbe יעד ; la tente expliquée par Exode 25:22 et 29:42-43.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מוֹעֵד : le même verbe, « fixer ».
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : le grec prend plusieurs mots, *kairos*, « le moment juste », ou *heortē*, « la fête ».
 
 ## Source
 

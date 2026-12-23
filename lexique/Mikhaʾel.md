@@ -9,25 +9,45 @@
 
 ## Le shém
 
-(*Mīkhāʾél* / מִיכָאֵל). Un nom qui est ==une question==, et c'est rare : *mi* — qui — *kha* — comme — *ʾÉl*.
+(*Mīkhāʾél* / מִיכָאֵל). Trois petits morceaux : *mī*, « qui » ; *khā*, « comme » ; *ʾÉl*. ==Qui est comme **ʾÉl** ?==
 
-==Qui est comme **ʾÉl** ?==
+Ce nom est ==une question==. Il ne dit pas de celui qui le porte qu'il est grand. Il fait regarder ailleurs, et chaque fois qu'on l'appelle, on la pose encore.
 
-Ce n'est pas une affirmation de supériorité. C'est ==une interrogation portée en permanence==, et celui qui s'appelle ainsi la pose à chaque fois qu'on le nomme.
+En Assyrie, des gens portaient des noms bâtis de la même façon : « qui est comme le grand dieu ? » C'était donc une manière connue de nommer un enfant.
 
-## Ce que le corpus en fait
+## D'abord un nom d'homme
 
-Il est ==le premier **malʾākh** nommé de l'ONT==, dans *Tōlədōth ʾĀdām wə-Ḥawwāh*, et le corpus le donne ==posté à la garde==. Un **malʾākh** n'est pas défini par sa nature mais ==par sa mission== — de *lāʾakh*, envoyer. Qu'il porte un nom ne change pas cela : il reste ==l'envoyé-mandaté==, et son **shém** est un nom propre, non un intraduisible. C'est une distinction que l'ONT tient : `**malʾākh**` est la fonction, ==Mīkhāʾél== est celui qui l'exerce. Le corpus nomme peu d'envoyés ; quand il le fait, ==il ouvre une décision qui revient à l'auteur==.
+Dans le texte hébreu, le nom paraît treize fois. ==Dix fois, c'est un homme ordinaire.== Le premier est le père d'un des douze envoyés voir le pays (*Nombres* 13:13).
 
-Dans la tradition qui suit, il sera l'un des quatre du Conseil céleste, avec [[Řāfāʾél]].
+Les trois autres sont dans *Daniel*, et là, tout change.
+
+## Celui qui se tient pour un peuple
+
+*Daniel* a une vision. Un messager lui explique son retard : il a été arrêté par le **sař** du royaume de Pāřās, la Perse. Et quelqu'un est venu l'aider, « [[Mīkhāʾél]]*, l'un des premiers* **sāřīm** » (*Daniel* 10:13).
+
+Un peu plus loin, il est « *votre* **sař** » (10:21). Puis vient la dernière scène, au temps de la grande détresse : « *en ce temps-là se tiendra* [[Mīkhāʾél]]*, le grand* **sař***, celui qui se tient sur les fils de ton peuple* » (12:1).
+
+==Il se tient.== C'est son geste. Le texte ne dit pas qu'il règne sur ce peuple. Il dit qu'il est debout.
+
+## Dans les autres livres
+
+Le livre de *Ḥănōkh* le met parmi les quatre qui regardent la terre d'en haut et voient le sang versé, avec ʾŪřīʾél, [[Řāfāʾél]] et [[Gavřīʾél]] (9:1).
+
+Et dans *Tōlədōth ʾĀdām wə-Ḥawwāh*, il est ==le premier **malʾākh** que l'ONT appelle par son nom==. Il vient chercher **ʾĀdām** pour l'élever dans une vision, et il se tient près de son corps quand il meurt.
+
+Un **malʾākh** est un envoyé : le mot dit sa mission, non ce dont il est fait. Mīkhāʾél est son nom. ==L'un dit la charge, l'autre dit qui on appelle.==
 
 ## Voir aussi
 
-Les autres envoyés nommés : [[Řāfāʾél]], et [[Yahōʾél]] dans le *Ḥăzōn ʾAvřāhām*.
+Les autres envoyés nommés : [[Řāfāʾél]], [[Gavřīʾél]], et [[Yahōʾél]] dans le *Ḥăzōn ʾAvřāhām*.
 
-Ce qu'il exerce : la fonction de **malʾākh**.
+Ce qu'il est : un **malʾākh**, et, dans *Daniel*, un **sař**.
 
-Ceux qui gardent avec lui : les **kəřuvīm**.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y a été compté : treize emplois, dont trois dans *Daniel*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מִיכָאֵל, pour le sens et pour les noms assyriens semblables.
+- [*The Book of Enoch*, traduction de R. H. Charles, chapitre 9](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_09), pour les quatre qui regardent la terre.
 
 ## Source
 

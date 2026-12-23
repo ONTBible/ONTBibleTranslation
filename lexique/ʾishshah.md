@@ -9,17 +9,43 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *shsh* : on reste un instant sur la lettre.
 
-## Ce que le mot dit
+## Os de mes os
 
-Un homme dort. Quand il se réveille, quelqu'un se tient devant lui, et ce qu'il dit n'est pas « voici une femme » — c'est ==os de mes os, chair de ma chair==. Puis il la nomme : celle-ci sera appelée ==ʾishshāh== (*ʾishshāh* / אִשָּׁה), parce qu'elle a été prise de l'==**ʾĪsh**==.
+L'**ʾādām** dort. À son réveil, quelqu'un est devant lui. Il dit : « *Cette fois, c'est l'os de mes os et le* **bāsāř** *de mon* **bāsāř**. *Celle-ci sera appelée* **ʾishshāh**, *car c'est d'un* **ʾīsh** *qu'elle a été prise* » (Genèse 2:23).
 
-Retiens le verbe que le texte emploie pour ce qui vient de se passer. Elle n'a pas été façonnée comme l'**ʾĀdām** l'avait été, du sol pétri entre des mains : elle a été ==édifiée== — *bānāh*, le verbe qu'on emploie pour un mur, une maison, une ville. On ne bâtit pas au hasard : on bâtit ==pour==. Ce qui a été édifié là l'a été pour ==faire face==.
+« Cette fois » : les bêtes avaient défilé devant lui, et aucune ne lui faisait face. ==Ce sont les premières paroles que la Bible met dans la bouche d'un humain.==
 
-C'est ce que le texte appelle *ʿézèř kə-nègdō*, et il faut y regarder de près parce que les traductions l'ont abîmé des deux côtés. *ʿÉzèř* n'est pas une assistance subalterne : ailleurs dans le corpus, c'est **YHWH** lui-même qui est l'*ʿézèř* de Yisřāʾél — un appui sans lequel on ne tient pas. Et *kə-nègdō* dit « en face de lui », littéralement : ni au-dessus, ni au-dessous, ni derrière. ==En vis-à-vis.== Deux qui se répondent.
+## Elle est bâtie
 
-D'où l'intraduisible. « Femme » et « homme » sont chez nous des catégories sociales — des rôles, des statuts, des places dans une organisation. ==ʾIshshāh== et **ʾīsh** ne sont pas des rôles : ce sont ==deux termes qui se définissent l'un par l'autre==, comme les deux moitiés d'une même parole. Le jeu de sons hébreu le fait entendre et le français ne peut pas le rendre : *ish* et *ʾīshāh*, une seule syllabe d'écart. Traduire, c'est couper le lien qui les tient.
+L'**ʾādām** a été *façonné*, comme un pot. Pour elle, le verbe change : **YHWH** **ʾĔlohīm** « *bâtit le côté qu'il avait pris* » (2:22). *Bānāh*, c'est le verbe des villes, des tours, des autels. Dans la *Genèse*, Dieu ne « bâtit » aucun autre être vivant.
 
-Une règle d'écriture en découle, et elle n'est pas une coquetterie : on écrit toujours ==sa ʾishshāh==, ==ta ʾishshāh==, jamais « son ʾishshāh », même devant la voyelle. Le hiatus est voulu. Il oblige la langue française à laisser voir un féminin qu'elle voudrait masculiniser par euphonie — et ce qui se joue là est exactement ce que le mot porte.
+Deux femmes le reprendront. [[Sarai|Sāřay]] n'a pas d'enfant et dit : « *Peut-être serai-je bâtie par elle* » (16:2). Řāḥél dira de même (30:3). Avoir un fils, c'est être bâtie, comme une maison.
+
+## Un secours, en face
+
+Avant elle, **YHWH** **ʾĔlohīm** avait dit : « *Je lui ferai un* ʿézèř kə-nègdō » (2:18).
+
+*ʿÉzèř*, c'est le secours. Le mot n'a rien d'un second rôle. Dans la Bible, ==c'est le plus souvent Dieu lui-même== : « *Notre secours et notre bouclier, c'est lui* » (Psaume 33:20). Un secours est quelqu'un sans qui l'on ne tient pas.
+
+*Kə-nègdō* veut dire « comme en face de lui ». Ni derrière, ni au-dessous. L'expression ne se trouve que dans ce récit, deux fois (2:18 et 2:20).
+
+## ʾÎsh, ʾishshāh
+
+Le verset joue avec deux sons qui se ressemblent. On croirait que l'un est le féminin de l'autre. ==Les savants disent que non== : les deux mots n'ont pas la même origine. *ʾIshshāh* a pour cousins *aššatu* en akkadien, *ʾittətā* en araméen, *ʾunthā* en arabe.
+
+Le jeu est donc voulu. Le texte rapproche deux mots étrangers l'un à l'autre, comme il rapproche deux êtres. Le français ne peut pas le rendre ; l'ONT garde les mots hébreux.
+
+## Femme, épouse, chacune
+
+**ʾIshshāh** dit la femme, et l'épouse : *ʾishtō*, « son **ʾishshāh** ». Au pluriel, le mot change : *nāshīm*. Il sert aussi à dire « chacune » : au désert, on attache les tentures « **ʾishshāh** *à sa sœur* », l'une à l'autre (Exode 26:6).
+
+En français, l'ONT écrit « *sa* **ʾishshāh** », « *ma* **ʾishshāh** », jamais « son » ni « mon », même devant la voyelle. L'oreille accroche un peu. Mais on n'oublie pas qui est là.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 781 fois, dont 152 dans la *Genèse*. Les 21 emplois d'*ʿézèř* et les 16 emplois de *bānāh* dans la *Genèse* ont été lus un par un.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée אִשָּׁה. Il cite les mots parents et précise qu'ils ne sont pas apparentés à *ʾīsh*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אִשָּׁה : la femme, l'épouse, la femelle, chacune.
 
 ## Formes
 

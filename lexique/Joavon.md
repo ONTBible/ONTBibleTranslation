@@ -7,25 +7,38 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## L'argent, et le passage que le plus ancien témoin n'a pas
+## Le dieu d'argent
 
-Il vient avec [[Zucheus]] dans la pesée des dieux : l'or et l'argent au-dessus de la pierre et du bois.
+[[ʾAvřāhām]] est un jeune homme, et son père fabrique des dieux. Pour lui faire voir que ces dieux ne valent rien, il les compare entre eux, comme on compare des marchandises.
 
-Mais il faut le dire au lecteur : ==le passage où il paraît manque au manuscrit le plus ancien==. Deux autres le portent, et l'éditeur y voit une addition tardive — il le juge d'ailleurs obscur jusque dans son texte. L'ONT le restitue et le signale, comme partout : ==on rend le témoin, on ne reconstruit pas un original==. Son nom flotte lui aussi : *Joauv*, *Joav*, *Jav* selon les manuscrits.
+En haut, il y a [[Zucheus]], qui est en or. Juste à côté se tient ==Joavon, qui est en argent==. Il vaut plus que [[Barisat]], dit le jeune homme, parce que Barisat n'est que du bois.
 
-## Ce que le passage ajoute, et qui vaut d'être lu
+On ne sait rien d'autre de lui. Il ne parle pas, il ne fait rien, et son nom ne revient plus.
 
-Une seule chose, et elle est belle : ==c'est le seul moment du livre où l'on regarde l'arbre==.
+## Un passage que tous les manuscrits n'ont pas
 
-Avant d'être un dieu, [[Barisat]] était un pin debout — « *enraciné sur la terre, grand et admirable, avec la **kāvōd** de ses branches et de ses fleurs* ». Il ==avait== une **kāvōd** : celle d'un arbre, qui est réelle et qui est la sienne. Puis on l'a abattu à la hache. Et la phrase qui suit est celle qu'il faut retenir : la hache ne l'a pas élevé au rang de dieu — ==elle l'a fait descendre du rang d'arbre==.
+Ce livre n'existe plus qu'en slavon, la vieille langue d'église des Slaves. Le manuscrit le plus ancien nomme bien Joavon, puis il saute les lignes qui parlent de l'argent et du bois. ==D'autres manuscrits les ont.==
 
-## Ce que la fiche porte, et ce qui reste à venir
+Deux savants qui ont traduit le livre en 1918 pensent que ces lignes ont été ajoutées plus tard, et ils les trouvent très obscures. D'autres traducteurs les gardent. L'ONT les garde aussi, et te prévient.
 
-Elle repose sur le chapitre VI du *Ḥăzōn ʾAvřāhām*, dans un passage dont l'authenticité est douteuse et déclarée telle. Aucun **shém** hébreu n'est proposé.
+Le nom aussi change d'une copie à l'autre : *Joavon*, *Joauv*, *Joav*, *Jav*. ==Personne ne sait ce qu'il voulait dire.==
+
+## L'arbre d'avant le dieu
+
+Dans ces lignes, le jeune homme regarde Barisat, et il se souvient de l'arbre. Avant d'être un dieu, il avait des racines dans la terre. Il était grand, il était admirable, avec ses branches et ses fleurs.
+
+Puis on l'a coupé à la hache. « *Il est tombé de la hauteur jusqu'au sol, il est passé de la grandeur à la petitesse.* » Sa sève est partie, et il a séché.
+
+==Le père croyait élever un morceau de bois au rang de dieu. Le fils voit un arbre qu'on a fait descendre.==
 
 ## Voir aussi
 
-[[Zucheus]], l'or, avec qui il se tient. [[Barisat]], le pin qu'on abat. **kāvōd** — la seule fiche qui explique pourquoi un arbre en a une et pas une idole.
+[[Zucheus]], le dieu d'or qui se tient à côté de lui. [[Barisat]], l'arbre devenu dieu. [[Merumath]], la pierre. [[Tèřaḥ]], le père qui les fabrique.
+
+## D'où nous le savons
+
+- [*Apocalypse d'Abraham*, traduction d'Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapitre 6. Il écrit le nom *Yoavon*, dit que ce dieu est forgé d'argent, et garde le passage sur l'arbre.
+- [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page 41 et ses notes. Pour les quatre formes du nom, pour le passage absent du manuscrit le plus ancien, et pour l'avis des deux traducteurs.
 
 ## Source
 

@@ -7,33 +7,42 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Sortir — et le contraire exact de *bō*
+## Ce que le mot dit
 
-Ce verbe et *bō* forment une paire, et le corpus s'en sert comme d'une seule opération à deux sens : ce qui entre, ce qui sort. Le soleil ==sort== le matin (*Genèse* 19:23) et ==rentre== le soir (*Genèse* 15:17). Le corbeau de [[Noaḥ]] fait les deux à la fois — *yātsōʾ wā-shōv*, sortant et revenant, sans jamais se poser (*Genèse* 8:7).
+*Yātsāʾ* (יָצָא) veut dire ==sortir==. Son contraire est *bōʾ*, entrer, venir. Les deux vont ensemble, et le ciel lui-même les emploie : le matin, le soleil ==sort== (Genèse 19:23) ; le soir, il ==entre== (Genèse 15:17).
 
-À la forme causative, *hōtsīʾ* : ==faire sortir==. Et c'est là que le verbe devient considérable.
+Quand [[Noaḥ]] lâche le corbeau, l'oiseau ne trouve pas où se poser. Il fait « *sortir et revenir* », *yātsōʾ wā-shōv*, jusqu'à ce que les eaux sèchent (Genèse 8:7).
 
-## La Terre fait sortir
+## La terre fait sortir
 
-Avant tout emploi humain, le verbe appartient au sol.
+Le verbe a une seconde forme, *hōtsīʾ*, ==faire sortir==. La première à l'employer pour de bon, c'est la terre : « *et la terre fit sortir de la verdure* » (Genèse 1:12). Puis elle reçoit l'ordre de faire sortir les bêtes (Genèse 1:24).
 
-En *Genèse* 1:12 et 1:24, la Terre ==fait sortir== l'herbe, les arbres, les vivants. Elle n'est pas un atelier qui fabrique : elle est ==ce dont les choses sortent==. Le fleuve d'ʿÉdèn de même — *nāhāř yōtséʾ mé-ʿÉdèn*, un fleuve ==qui sort== d'ʿÉdèn (*Genèse* 2:10). Retiens l'image : dans ce monde, ce qui vit n'est pas posé sur la terre, ==il en est sorti==. La différence n'est pas poétique, elle est fonctionnelle — un sol qui produit est un sol qui a une charge, et un sol frappé de dysfonctionnement (*ʾāřūř*) est un sol qui cesse de faire sortir.
+Dans le Jardin, « *un fleuve sort d'ʿÉdèn* » (Genèse 2:10). ==L'herbe, les bêtes et l'eau sortent de quelque part.== Rien n'est simplement posé là.
 
-## Le mot par lequel on est arraché
+## La nuit de Sədom
 
-Et puis il y a une forme, exactement une, qui porte tout le reste.
+Le verbe revient ==neuf fois== dans le seul chapitre 19 de la Genèse. La foule crie à [[Lot|Lōt]] de faire sortir ses hôtes. [[Lot|Lōt]] sort pour leur parler. Puis tout se retourne : c'est lui qui doit partir. « *Sortez de ce lieu* », dit-il à ses gendres, qui croient à une plaisanterie (Genèse 19:14). Lui-même traîne. Alors les envoyés lui prennent la main, « *et ils le firent sortir et le déposèrent hors de la ville* » (Genèse 19:16).
 
-*Genèse* 15:7 : **YHWH** se présente à [[ʾAvřām]] par *ʾăshèř hōtséʾthīkhā mé-ʾŪř Kasdīm* — ==celui qui t'a fait sortir d'ʾŪř Kasdīm==. Ouvre maintenant *Exode* 20:2, la première des Dix Paroles. ==Le mot est le même==, à la lettre, au point et à la personne : *ʾăshèř hōtséʾthīkhā mé-ʾèřèts Mitsřayim*. Le témoin écrit exactement la même forme aux deux endroits. Ce n'est pas une ressemblance de traduction : c'est ==un seul mot==, employé une fois pour un homme seul et une fois pour un peuple entier.
+==Être sauvé, ce matin-là, c'est être tiré dehors.==
 
-Ce que cela installe est d'ordre fonctionnel, et il ne faut rien y ajouter : ==être fait sortir est la manière dont ce **ʾĔlohīm** constitue les siens==. On ne commence pas par une adhésion, on commence par une extraction.
+## Celui qui t'a fait sortir
 
-## Sortir de [[Sedom|Sədom]]
+Une forme du verbe mérite qu'on s'y arrête : *hōtséʾthīkhā* (הוֹצֵאתִיךָ), « ==je t'ai fait sortir== ». Elle ne paraît que trois fois dans toute la Bible, et chaque fois **YHWH** se présente :
 
-Le même verbe sature *Genèse* 19 : il y paraît ==neuf fois dans le seul chapitre==, sous toutes ses formes — sors, fais-les sortir, qu'on les fasse sortir, et enfin, quand [[Lōt]] s'attarde, ==on le fit sortir== de force, la main saisie. Rien n'y est dit d'un salut. Ce qui est dit, littéralement, c'est ==qu'on l'a tiré dehors==. La délivrance, dans cette langue, a la forme d'une sortie.
+- à [[ʾAvram|ʾAvřām]] : « *je suis **YHWH**, qui t'ai fait sortir d'ʾŪř des Kasdīm* » (Genèse 15:7) ;
+- à Yisřāʾél, au Sinaï : « *je suis **YHWH** ton **ʾĔlohīm**, qui t'ai fait sortir du pays de* [[Mitsrayim|Mitsřayim]] » (Exode 20:2) ;
+- dans le rappel de [[Mosheh|Moshèh]], avec les mêmes mots (Deutéronome 5:6).
 
-## Ce sur quoi cette fiche repose
+==Un homme seul, puis un peuple entier, et le même mot.== Avant de demander quoi que ce soit, **YHWH** rappelle ce qu'il a fait. Il s'est fait connaître en ouvrant une porte.
 
-Les 34 emplois de *Genèse* 1-19 et la forme d'*Exode* 20:2 / *Deutéronome* 5:6, relevés sur le témoin.
+## Sortir libre
+
+La Torah donne au plus petit sa part de cette sortie. L'esclave hébreu sert six ans, « *et la septième année, il sortira libre, sans rien payer* » (Exode 21:2). C'est le verbe du départ de [[Mitsrayim|Mitsřayim]] : « *toutes les troupes de **YHWH** sortirent* » (Exode 12:41).
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y paraît 1 068 fois. Les neuf emplois de Genèse 19 et les trois *hōtséʾthīkhā* y ont été cherchés un par un, avec leurs voyelles.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יָצָא. Ils relèvent le lever du soleil, l'eau et les plantes qui sortent, le départ libre de l'esclave, et la sortie d'Égypte. L'akkadien et l'éthiopien ont le même verbe.
 
 ## Formes
 

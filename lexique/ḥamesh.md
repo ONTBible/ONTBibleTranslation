@@ -7,31 +7,41 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *sh* : le « ch » de « chat ».
 
-## Cinq a deux formes, et il choisit à l'envers
+## Cinq a deux formes
 
-C'est ici que l'hébreu fait quelque chose qu'aucune langue européenne ne fait, et qu'un lecteur français ne devinera jamais seul. Le nombre a deux formes :
+En français, « cinq » ne change jamais. En hébreu, il a un masculin et un féminin :
 
-    ḥāmésh      חָמֵשׁ       la forme nue
-    ḥămishshāh    חֲמִשָּׁה     la forme en -ah
+- *ḥāmésh* (חָמֵשׁ), la forme nue ;
+- *ḥămishshāh* (חֲמִשָּׁה), la forme qui finit en *-āh*.
 
-En hébreu, une finale ==-ah== est la marque ordinaire du féminin. On attendrait donc que *ḥămishshāh* compte des choses féminines et *ḥāmésh* des choses masculines. ==C'est exactement l'inverse.== *Bə-řéʾshīth* donne les deux, à quelques pages l'une de l'autre :
+En hébreu, la finale *-āh* est la marque ordinaire du féminin. On attend donc *ḥămishshāh* devant un nom féminin. ==C'est l'inverse.==
 
-- *==ḥāmésh== shānīm* — cinq ans. *Shānāh*, l'année, est ==un nom féminin==, et le nombre est ==nu== ;
-- *==ḥămishshāh== ʾănāshīm* — cinq **ʾănāshīm**. Le nom est ==masculin==, et le nombre porte ==le -ah==.
-
-Croisé, dans les deux sens.
+- *ḥāmésh shānīm*, « cinq ans » (Genèse 5:6). *Shānāh*, l'année, est un nom ==féminin==, et le nombre est nu.
+- *ḥămishshāh ʾănāshīm*, « cinq hommes » (Genèse 47:2). Le nom est ==masculin==, et le nombre porte le *-āh*.
 
 ## Jusqu'où va ce croisement
 
-Relevé sur tout le corpus, forme par forme : ==il vaut de trois à dix==, et là seulement. Un et deux s'accordent ==normalement== — *ʾèḥād* avec un masculin, *ʾaḥath* avec un féminin ; *shənayim* avec un masculin, *shətayim* avec un féminin. Cent n'a ==pas de genre du tout== et va avec n'importe quoi. Il y a donc une fenêtre, de trois à dix, où la langue inverse — et de part et d'autre, elle se tient droite.
+Il vaut ==de trois à dix==. Un et deux s'accordent comme on s'y attend : *ʾèḥād* au masculin, *ʾaḥath* au féminin.
 
-## Ce qu'on ne sait pas
+La règle est solide. Dans le texte hébreu, « cinq » est suivi 144 fois d'une chose comptée dont le genre est clair. ==Les 144 la suivent==, moitié d'un côté, moitié de l'autre. Quand tu vois un nombre en *-āh* devant un nom masculin, ce n'est donc pas une faute du scribe : c'est la langue.
 
-==Pourquoi ce croisement existe n'est pas établi.== On l'observe partout, dans toutes les langues sémitiques ; on n'a pas d'explication qui tienne, et cette fiche n'en inventera pas. Ce qui est certain, et ce qui sert : ==une forme en -ah devant un nom masculin n'est pas une faute du scribe==. C'est la langue qui fonctionne. Un lecteur qui la corrige mentalement corrige l'hébreu.
+## Pourquoi ?
 
-## L'état construit
+On ne le sait pas avec certitude. Les autres langues sémitiques font la même chose, ce qui veut dire que l'habitude est très ancienne. Les grammairiens ont proposé deux chemins.
 
-*ḥăméshèth* — « les cinq de ». C'est la forme que prend *ḥămishshāh* quand le nombre s'accroche directement à ce qu'il compte.
+- ==Le premier.== Le nombre était au départ un nom féminin, « une cinquaine d'hommes », comme nous disons « une dizaine ». La forme courte serait venue plus tard, pour les noms féminins.
+- ==Le second.== La forme courte serait la première, et elle servait pour tout. La forme longue se serait ajoutée ensuite devant les noms masculins.
+
+Aucun des deux n'est prouvé.
+
+## « Cinq de »
+
+Quand le nombre s'accroche à ce qu'il compte, *ḥămishshāh* devient *ḥăméshèth*, « cinq de ». C'est ==l'état construit==, la forme que prend un nom hébreu quand il s'appuie sur le suivant.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 344 fois. Nous avons regardé tous les cas où la chose comptée vient juste après et où son genre est clair.
+- [Wilhelm Gesenius et Emil Kautzsch, *Hebrew Grammar*, traduction d'Arthur Cowley, 1909](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/97._Numerals._%28a%29_Cardinal_Numbers), chapitre 97. Il donne la règle, les formes et les deux explications ; la seconde est celle de Hermann Reckendorf, en 1898, et il la préfère.
 
 ## Formes
 

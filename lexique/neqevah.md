@@ -9,25 +9,43 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Ce que le mot dit
+## Un mot du corps
 
-*Nəqévāh* (נְקֵבָה) désigne ==la femelle==, chez l'animal comme chez l'humain. Comme **zākhāř**, c'est un terme ==biologique et fonctionnel==, non social. Sa racine est נָקַב — ==percer, trouer, marquer d'un creux==. Le mot décrit donc une ==conformation==, pas un rôle : il dit ce que le corps est, non ce qu'il doit faire.
+*Nəqévāh* (נְקֵבָה) veut dire ==la femelle==, chez la bête comme chez l'humain. Le mot vient de *nāqav*, « percer ». Quand un **kohén** veut un tronc pour l'argent de la Maison, il prend un coffre et « *il perça un trou dans son couvercle* » (*2 Rois* 12:10) : c'est ce verbe-là.
 
-## Ce qu'il ne dit pas
+À Jérusalem, au huitième siècle avant notre ère, des ouvriers ont creusé un tunnel dans le roc pour amener l'eau. Ils ont gravé sur la paroi comment ils s'étaient rejoints. Le percement s'y appelle *nqbh*, ==avec les lettres mêmes de notre mot==. L'hébreu nomme donc la *nəqévāh* par la forme de son corps, et par rien d'autre.
 
-Et c'est ce qui importe le plus, parce que le français nous fait entendre autre chose.
+## Pour qui on l'emploie
 
-Il ne dit ==aucune subordination==. Il ne dit ==aucune fonction domestique==. Il ne dit ==aucun caractère==. C'est un mot de zoologie autant que d'anthropologie, et le corpus l'emploie sans distinction pour les bêtes de la **tévāh** et pour l'**ʾĀdām**.
+Le mot est rare : ==vingt-deux emplois==, presque tous dans la Torah.
 
-Les mots qui portent un rôle social existent par ailleurs — **ʾishshāh** en est un, et c'est un autre registre. ==Confondre les deux est une erreur de couche.==
+- Dans la **tévāh**, les bêtes montent par couples : « *un **zākhāř** et une nəqévāh* » (*Genèse* 6:19).
+- Pour une offrande, on précise : « *qu'elle soit **zākhāř** ou nəqévāh, sans défaut* » (*Lévitique* 3:1).
+- À la naissance d'un enfant, c'est le mot de la loi, et une fille se dit *nəqévāh* (*Lévitique* 12:5).
 
-## Le couple, et ce qu'il porte
+La même langue sert pour une chèvre et pour une fille. Ce n'est pas du mépris : c'est ==un mot qui ne regarde que le corps==. Quand le texte veut dire la compagne, la personne liée à quelqu'un, il prend un autre mot, **ʾishshāh**.
 
-Le récit d'ouverture dit que l'**ʾĀdām** est fait **zākhāř** et *nəqévāh*, et que ==c'est ainsi== qu'il porte le **tsèlèm**. Le texte ne répartit pas : il n'attribue pas l'image à l'un et l'accompagnement à l'autre. Il dit que ==la dualité elle-même== est le lieu de la ressemblance. Et il le dit avec deux mots qui ne parlent que de corps.
+## Dans la phrase du **tsèlèm**
 
-## Ce sur quoi cette fiche repose
+C'est pourtant ce mot de naissance et d'étable que le premier chapitre choisit : « *dans le **tsèlèm** d'**ʾĔlohīm** il l'orchestra, **zākhāř** et nəqévāh il les orchestra* » (*zākhāř ū-nəqévāh bāřāʾ ʾothām* / זָכָר וּנְקֵבָה בָּרָא אֹתָם, *Genèse* 1:27).
 
-*Genèse* 1:27 et 5:2, les listes du **mabbūl**, et la racine נָקַב attestée pour le percement au-delà de cet emploi.
+Regarde les deux petits mots de la fin. La phrase dit d'abord « *l'* », puis « *les* ». L'**ʾĀdām** est un, et il est deux. ==Le **tsèlèm** n'est pas donné à l'un des deux seulement== : la phrase le dit des deux ensemble, et le verset suivant leur confie la Terre à tous les deux.
+
+## Une phrase étrange de Yiřməyāhū
+
+Hors de la Torah, le mot ne paraît qu'une fois, et personne n'est sûr de bien le comprendre. Yiřməyāhū annonce au peuple son retour, et il ajoute : « **YHWH** *a orchestré du nouveau sur l'**ʾèřèts** : une nəqévāh entourera un **gèvèř*** » (*Jérémie* 31:22).
+
+Le verbe est *bāřāʾ*, celui du premier chapitre. En face d'elle, le texte ne met pas **zākhāř**, le mâle, mais **gèvèř**, l'homme fort. ==C'est elle qui entoure, et lui qui est entouré.== Le texte n'en dit pas plus.
+
+## Voir aussi
+
+**zākhāř**, le mâle. **ʾishshāh** et **ʾīsh**, les mots de la relation. **tsèlèm**, le représentant.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 22 emplois, dont 21 dans la Torah.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées נְקֵבָה et נָקַב. Ils tiennent le mot pour « la percée », et citent le percement du tunnel de Siloé, *hnqbh*.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée נְקֵבָה : la même origine, et le même mot en araméen et en syriaque.
 
 ## Formes
 

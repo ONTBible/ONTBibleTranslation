@@ -8,18 +8,31 @@
 
 ## Le shém
 
-(*Gōyim* / גּוֹיִם) — le mot même que le corpus emploie pour ==les peuples-nations==, ici employé comme ==un nom de lieu ou de peuple==.
+(*Gōyim* / גּוֹיִם) est le mot de tous les jours pour dire ==« des peuples »==, le pluriel de **gōy**. Mais ici, c'est le nom d'un pays, ou de gens précis : [[Tidʿal|Tidʿāl]] est « *roi de Gōyim* » (*Genèse* 14:1).
 
-## Ce que le corpus en fait
+Roi de quels peuples ? ==On ne le sait pas.== Il y a plusieurs idées :
 
-C'est le domaine de [[Tidʿāl]] : *roi de Gōyim*. L'expression est ==opaque==, et le corpus ne l'éclaire pas. Elle pourrait désigner une confédération sans territoire propre, un ensemble de peuples du septentrion, ou porter un sens que nous avons perdu.
+- un nom étranger mal compris, celui des *Gutî*, un peuple établi au-delà de la Babylonie, vers le nord-orient ;
+- un pays du septentrion, du côté de la Syrie ou de l'Anatolie, car [[Tidʿal|Tidʿāl]] ressemble à un nom de rois hittites, *Tudhaliya* ;
+- un mot venu de l'akkadien *gayum*, « tribu ».
 
-La règle de l'ONT est de ne pas trancher. On note que ==le texte emploie un mot commun comme nom propre==, et on laisse la difficulté visible plutôt que de la lisser.
+## Ce que le texte en fait
+
+Le nom paraît deux fois, au début et au milieu de la même guerre (*Genèse* 14:1 et 14:9). Quatre rois descendent contre cinq. Trois viennent de pays que le texte appelle par leur nom. Le quatrième règne sur « des peuples ».
+
+On retrouve l'expression bien plus tard : *Josué* 12:23 compte, parmi les rois vaincus, un « *roi de gōyim, à Gilgāl* ». Est-ce le même sens ? Là non plus, le texte ne l'explique pas.
 
 ## Voir aussi
 
-Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
-Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
+Les quatre rois : [[ʾAmrafel|ʾAmřāfèl]], [[ʾAryokh|ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]] et [[Tidʿal|Tidʿāl]].
+
+Les cinq qui se sont révoltés : [[Beraʿ|Bèřaʿ]], [[Birshaʿ|Biřshaʿ]], [[Shinʾav|Shinʾāv]], [[Shemʾever|Shèmʾévèř]], et le roi de [[Belaʿ|Bèlaʿ]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois comme nom propre, en *Genèse* 14:1 et 14:9.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גּוֹיִם : probablement un nom babylonien ou élamite déformé ; la proposition des *Gutî*.
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Goiim), éditions Zondervan, à l'article « Goiim » : contre les *Gutî*, et pour la Syrie, à cause du nom de Tidʿal. L'article pense aussi au mot akkadien.
 
 ## Source
 

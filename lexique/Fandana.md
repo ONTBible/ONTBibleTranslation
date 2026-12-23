@@ -8,20 +8,32 @@
 
 ## D'où viennent les marchands
 
-Un enfant conduit un âne chargé de cinq dieux vers l'auberge, pour les vendre. Sur la route, il croise des marchands venus de ==Fandana== en [[ʾĂřām]], avec des chameaux, qui descendent vers [[Mitsřayim]] pour commercer. Ce sont eux qui achèteront les débris.
+Un fils conduit un âne chargé de cinq dieux. Son père les a taillés, et il doit les vendre sur la grande route.
 
-## Probablement Paddan-ʾĂřām, et pourquoi on ne le remplace pas
+Il croise des marchands qui arrivent de ==Fandana==, en [[ʾĂřām]], avec leurs chameaux. Ils descendent en [[Mitsřayim]]. On se salue, on commence à parler.
 
-L'éditeur du livre le note : ==Fandana== recouvre selon toute vraisemblance *Paddan-ʾĂřām* — la « plaine d'ʾĂřām » de *Genèse* 25:20 —, le pays de la parenté d'[[ʾAvřāhām]], celui d'où viendra l'épouse de [[Yitsḥāq]], et où son petit-fils servira quatorze ans. L'ONT garde pourtant la forme du témoin. La raison est de méthode : ==signaler une identification n'est pas l'imposer==. Remplacer le nom donnerait au lecteur une certitude que la chaîne ne porte pas — six manuscrits slavons, deux traductions savantes, et un éditeur qui écrit « probablement ».
+Un chameau crie. L'âne prend peur, il s'emballe, et les dieux tombent. ==Trois sont en morceaux, deux sont entiers.== Pourquoi ne pas nous avoir dit que tu vendais des dieux, demandent les marchands ? Nous les aurions achetés avant ! Ils prennent les deux qui restent, et ils paient aussi pour les trois autres.
 
-## Ce que la route dit du récit
+## Sans doute Paddan-ʾĂřām
 
-Elle n'est pas décorative. C'est ==la route des caravanes==, celle que descendront les marchands d'épices auxquels un homme sera vendu par ses propres frères (*Genèse* 37:25). Le livre ne place donc pas sa scène dans un ailleurs mythique : il la met sur une route qui existe, à l'heure où des bêtes chargées la remontent. Et c'est un chameau de cette caravane qui, en criant, fera fuir l'âne et briser trois dieux.
+Aucun autre livre ne connaît un pays nommé Fandana. Les traducteurs du livre pensent à *Paddan-ʾĂřām*, dont le nom aurait été abîmé en passant d'une langue à l'autre. ==C'est probable, ce n'est pas prouvé.==
 
-## Ce que la fiche porte, et ce qui reste à venir
+*Paddan-ʾĂřām* est dans la *Genèse*, et la famille d'[[ʾAvřāhām]] y tient de près. C'est de là que vient Rivqāh, la femme de [[Yitsḥāq]] (*Genèse* 25:20). C'est là que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ira chercher une épouse, et il y servira vingt ans (*Genèse* 28:2 et 31:41).
 
-Elle repose sur le chapitre II du *Ḥăzōn ʾAvřāhām* et sur la note de son éditeur. Le jour où *Bə-řéʾshīth* 25 sera écrit, l'identification à *Paddan-ʾĂřām* pourra être reprise depuis le corpus lui-même.
+L'ONT garde pourtant *Fandana*, parce que c'est ce que les manuscrits écrivent.
+
+## Une route que la *Genèse* connaît
+
+Des chameaux chargés qui descendent en [[Mitsřayim]] : la *Genèse* en montre aussi. Ce sont des Yishməʿéʾlīm qui viennent de Gilʿād, avec des gommes et des baumes, et c'est à eux que des frères vendront leur frère (*Genèse* 37:25-28).
+
+Le livre place donc son histoire ==sur une route ordinaire, au milieu des affaires==. Et ce qui fait tomber les dieux, ce n'est ni un combat ni un miracle. C'est un chameau qui crie.
 
 ## Voir aussi
 
-[[ʾĂřām]], le pays. [[Mitsřayim]], où va la caravane. [[Gūř]], le fleuve où finissent les débris.
+[[ʾĂřām]], le pays. [[Mitsřayim]], où vont les marchands. [[Gūř]], le fleuve où finissent les débris. [[Tèřaḥ]], qui a taillé les cinq dieux.
+
+## D'où nous le savons
+
+- [*Apocalypse d'Abraham*, traduction d'Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapitre 2, pour tout le récit. Kulik écrit directement *Paddan Aram*.
+- [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page 37, note : Fandana est « *probablement* » *Paddan-ʾĂřām*.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour *Genèse* 25:20, 28:2, 31:41 et 37:25-28.

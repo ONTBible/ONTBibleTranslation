@@ -8,21 +8,38 @@
 
 ## Le shém
 
-De *yāvāl* (*yāvāl* / יָבָל) — conduire, mener. Le nom porte exactement le métier, et il se répond avec ceux de ses frères : [[Youval|Yūvāl]] dit ce qui coule, [[Tūval-Qayin]] porte la même première syllabe. ==Trois noms bâtis sur l'idée de mener==, donnés ensemble.
+*Yāvāl* (*Yāvāl* / יָבָל) fait entendre un verbe qui veut dire ==conduire, mener==. Un psaume demande : « *qui me conduira à la ville forte ?* » (*Psaumes* 60:11). Un berger conduit ses bêtes, et le nom va bien au métier.
 
-## Le père d'une façon d'habiter
+La même racine donne un nom commun, *yāvāl*, « le cours d'eau » (*Ésaïe* 30:25). D'autres pensent plutôt à *yōvél*, « le bélier ». Le texte ne choisit pas : il n'explique pas le nom.
 
-Il est dit ==père de ceux qui habitent sous la tente et parmi les troupeaux==. Pas le premier berger : ==le père d'un mode de vie==. La formule du corpus est celle de la paternité fondatrice — « *père de tous ceux qui* » — et elle nomme un commencement, pas une invention.
+Écoute aussi ceux de ses frères : ==Yāvāl, [[Youval|Yūvāl]], [[Tūval-Qayin|Tūval]]==. Trois noms qui riment presque. Cela aide à les retenir, comme dans une comptine.
 
-Ce mode-là répond à celui de son ancêtre. [[Qayin]] avait bâti une ville, ==ce qui ne bouge pas==, parce que le sol lui refusait sa force. Son descendant fonde l'inverse : ==la maison qu'on plie et qu'on emporte==, qui suit les bêtes et n'appartient à aucun lieu.
+## Le père de ceux qui vivent sous la tente
 
-Le corpus s'en souviendra longtemps. Les patriarches vivront ainsi — sous la tente, avec les troupeaux, sans posséder la terre qu'ils traversent. Ce que la ligne du banni invente, la ligne de la promesse l'habitera.
+> « [[ʿĀdāh]] *enfanta Yāvāl : c'est lui qui fut le père de celui qui habite la tente avec le troupeau.* » (*Genèse* 4:20)
+
+« Père » veut dire ici : ==celui par qui cela commence==. Il n'est pas le premier berger, puisque [[Hèvèl]] gardait déjà le petit bétail. Ce qui commence avec lui, c'est une façon d'habiter. La maison se plie, se charge, et suit les bêtes.
+
+Imagine le soir où l'on arrive. On plante les piquets, on tend la toile, le troupeau se couche autour. Demain ou dans un mois, on repartira.
+
+## La ville et la tente
+
+Son ancêtre [[Qayin]] avait bâti une ville. Lui fonde l'inverse : une maison sans murs. Le même chapitre raconte les deux.
+
+Plus tard, [[ʾAvraham|ʾAvřāhām]] vivra de cette façon. Il plante sa tente près de Béth-ʾÉl (*Genèse* 12:8), et il est assis à l'entrée de sa tente quand **YHWH** se laisse voir à lui (*Genèse* 18:1). ==Ce qui commence dans la maison de [[Qayin]], la maison de la promesse le vivra aussi.==
 
 ## Voir aussi
 
-Sa maison : [[ʿĀdāh]] sa mère, [[Lamekh-fils-de-Metoushael|Lèmèkh]] son père, [[Youval|Yūvāl]] son frère, [[Tūval-Qayin]] et [[Naʿămāh]] du second lit.
+Sa maison : [[Lamekh-fils-de-Metoushael|Lèmèkh]] et [[ʿĀdāh]] ses parents, [[Youval|Yūvāl]] son frère.
 
-Ce que sa fondation touche : la ville de [[Qayin]], dont elle est l'exact contraire.
+Leurs demi-frère et demi-sœur : [[Tūval-Qayin]] et [[Naʿămāh]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom n'y paraît qu'une fois, *Genèse* 4:20.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יָבָל, pour le cours d'eau et pour le verbe « conduire », de la même racine.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 118 à 120, pour le lien proposé avec *yōvél*, le bélier, et pour les trois noms qui se répondent.
+- [*Encyclopaedia Judaica*, « Jabal »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jabal), qui donne les deux explications sans trancher.
 
 ## Source
 

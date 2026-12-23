@@ -6,73 +6,50 @@
 
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Ce que le mot dit
+## Lever les yeux, puis creuser
 
-*Mayim* (מַיִם) nomme l'eau — et il le fait ==sans singulier==. On ne dit pas
-« une eau » : la forme est toujours celle d'un pluriel, comme si la langue ne
-savait pas nommer une eau seule mais seulement ==une étendue==. Ce n'est pas une curiosité de grammaire. Dans ce monde, l'eau n'est jamais un
-objet qu'on tient : c'est ==une masse qui a des bords, ou qui n'en a pas==. Toute
-la question du cosmos hébreu tient dans cette alternative.
+Mets-toi à la place de quelqu'un qui n'a que ses yeux. Il lève la tête : c'est bleu, et il en tombe de l'eau. Il creuse un puits : il en trouve aussi. ==Il y a donc de l'eau au-dessus, et de l'eau en dessous.==
 
-## La scène : lever les yeux, puis creuser
+C'est le monde que décrit Genèse 1. Entre les deux, **ʾĔlohīm** pose une surface, le *řāqīaʿ*, « *et qu'elle sépare les eaux des eaux* » (Genèse 1:6). Un psaume salue encore « *les eaux qui sont au-dessus des* **shāmayim** » (Psaume 148:4).
 
-Mettez-vous à la place de celui qui regarde, sans rien savoir d'autre que ce
-qu'il voit.
+## Un mot toujours au pluriel
 
-Il lève la tête : une étendue bleue au-dessus de lui, et il en tombe de l'eau.
-Il creuse un puits : il en trouve. ==Conclure qu'il y a de l'eau des deux côtés
-n'est donc pas une croyance — c'est ce que l'œil donne==, et tout l'édifice du
-monde est bâti là-dessus.
+*Mayim* (מַיִם), l'eau, n'a pas de singulier. On ne peut pas dire « une eau ». Le mot désigne aussi bien la gorgée qu'on boit que l'océan.
 
-Entre les deux, une surface : la Voûte (*řāqīaʿ*). Non pas une image du ciel,
-mais ==ce qui tient l'eau d'en haut==. Regardez-la comme on regarde un plafond
-dont on sait qu'il y a une citerne au-dessus.
+## Une place, et une limite
 
-## Les deux eaux ne sont pas la même chose
+Au troisième jour, aucune terre n'est fabriquée. Les eaux du dessous reçoivent un ordre : « *qu'elles se rassemblent vers un seul* **māqōm**, *et que paraisse le sol sec* » (Genèse 1:9). Il était dessous. On le voit, parce que l'eau a pris sa place.
 
-==Celle d'en bas, on la traverse.== On y jette un filet, on y fait flotter un
-coffre, on la boit. Le récit du **mabbūl** la fait remonter, et un coffre y
-flotte cent cinquante jours.
+Et cette place a un bord. Trois livres y reviennent :
 
-==Celle d'en haut, personne ne la traverse.== Nul ne va voir ce qu'il y a
-au-dessus. Elle n'est pas loin, elle est ==retenue== — et c'est une tout autre
-manière d'être inaccessible. Ce qui vous sépare d'elle n'est pas une distance,
-c'est ==une limite posée==, qui tient parce que quelqu'un la tient.
+- « *tu as posé une limite, qu'elles ne passeront pas* » (Psaume 104:9) ;
+- « *jusqu'ici tu viendras, et pas plus loin* » (Job 38:11) ;
+- « *j'ai mis le sable pour limite à la mer* » (Jérémie 5:22).
 
-## Pourquoi les écluses ne sont pas une image
+## Quand les ouvertures s'ouvrent
 
-Quand *Bə-řéʾshīth* 7 dit que ==les écluses des Cieux s'ouvrirent==, il ne cherche
-pas une belle façon de dire qu'il a beaucoup plu. Voyez la chose comme on la voyait : ==une vanne dans un canal d'irrigation==. Un
-homme la lève, l'eau passe ; il la rabat, l'eau s'arrête. L'eau ne s'est pas
-fabriquée et elle n'a forcé aucune paroi — ==elle était là, tenue, et on a levé
-ce qui la tenait==.
+Aux jours de [[Noaḥ]], la limite est levée. Les sources du *təhōm* se fendent, et « *les* ʾăřubbōth *des* **shāmayim** *s'ouvrirent* » (Genèse 7:11). Après cent cinquante jours, elles se referment (Genèse 7:24 et 8:2).
 
-Cela décide de tout le récit. La Voûte n'est pas ==percée du dehors== : elle est
-==ouverte par qui l'a posée==. Et en dessous, au même instant, les sources du
-*təhōm* se fendent. L'eau vient ==des deux côtés de la Voûte à la fois==, et
-c'est ce qui sépare le **mabbūl** d'une crue, si grande soit-elle.
+Une *ʾăřubbāh* est une ouverture. Le mot se dit du trou par où sort la fumée (Osée 13:3) et de l'entrée d'un pigeonnier (Ésaïe 60:8). On traduit souvent « écluses », parce que l'eau passe par là. Le mot évoque plutôt des lucarnes, dans un plafond qui retient de l'eau.
 
-D'où la formule qui tient le récit entier : ==le **mabbūl** ne réveille pas un
-ennemi, il lève une limite==. Chez les voisins, l'océan primordial est une
-divinité qu'un dieu affronte et fend en deux. Ici il n'y a aucun combat. Il y a
-une assignation, et elle peut cesser.
+Elles ne servent pas qu'au malheur. **YHWH** promet de les ouvrir encore, pour verser la bénédiction (Malachie 3:10).
 
-## Ce que la Terre doit à l'eau
+## Et chez les voisins ?
 
-Au troisième jour, rien n'est fabriqué. Les *mayim* qui sont sous les Cieux sont
-==convoqués en un seul **māqōm**==, et le sol sec apparaît. Il était déjà là. ==Il n'est pas créé, il est dégagé== — donc visible, donc
-discernable, donc nommable, donc habitable. La Terre n'existe pas parce qu'on
-l'aurait faite : elle existe parce que ==l'eau a reçu une place, et que cette
-place n'est pas partout==.
+À Babylone, un long poème raconte aussi des eaux coupées en deux. Le dieu Marduk affronte Tiāmat, la mer, la tue et fend son corps « *comme un poisson plat* ». D'une moitié, il couvre le ciel ; puis il pose un verrou et un gardien, pour que les eaux ne sortent pas.
 
-C'est pourquoi la faire revenir suffit à défaire le monde, ==sans qu'aucune chose
-ait besoin d'être brisée==.
+Le verrou se ressemble. La scène, non. Dans Genèse 1, il n'y a pas de combat, et l'eau n'est l'ennemie de personne. **ʾĔlohīm** parle, et elle prend sa place.
 
-## Ce sur quoi cette fiche repose
+## Voir aussi
 
-*Bə-řéʾshīth* 1 (les eaux d'en haut et d'en bas, le rassemblement du troisième
-jour), *Bə-řéʾshīth* 7 (les écluses, les sources du *təhōm*), *Bə-řéʾshīth* 8 (le
-mouvement inverse : les sources se referment, la pluie est retenue), et la structure du cosmos hébreu, qui le pose comme un édifice à degrés de proximité.
+*təhōm*, l'abîme d'en bas. *řāqīaʿ*, la voûte qui sépare. **mabbūl**, le jour où la limite est levée. **māqōm**, la place reçue.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 579 fois, toujours au pluriel.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מַיִם : un nom sans singulier ; à l'entrée אֲרֻבָּה : « treillis, fenêtre, vanne ».
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée אֲרֻבָּה : l'ouverture, la cheminée, le pigeonnier, et le mot ougaritique pour « fenêtre ».
+- [L. W. King, *The Seven Tablets of Creation*](https://archive.org/details/the-seven-tablets-of-creation.-vol.-1), 1902, tablette IV, lignes 137 à 140 : le corps fendu, le verrou et le gardien.
 
 ## Formes
 

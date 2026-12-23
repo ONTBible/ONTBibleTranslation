@@ -7,31 +7,35 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Il ouvre une condition
+## Si
 
-C'est « si ». Une conjonction, et le corpus l'emploie près de neuf cents fois. Il ne pose pas une hypothèse au sens où une démonstration en pose une. Il ==ouvre une branche== : il dit que ce qui suit n'est pas encore décidé, et que ce qui viendra après en dépendra.
+*ʾIm* ouvre une condition. Ce qui suit n'est pas encore décidé, et le reste en dépend.
 
-### Deux branches devant Qayin
+## Deux chemins devant Qayin
 
-*Bə-řéʾshīth* 4. [[Qayin]] a vu son tribut écarté, son visage est tombé, et **YHWH** lui adresse une phrase entièrement bâtie sur ce mot :
+Le tribut de [[Qayin]] n'a pas été regardé. Son visage est tombé. **YHWH** lui parle, et sa phrase tient sur deux *ʾim* : « *==Si== tu fais bien, ne relèveras-tu pas la tête ? Et ==si== tu ne fais pas bien, à la porte la* **ḥattāʾth** *est couchée* » (Genèse 4:7).
 
-> « *hă-loʾ ==ʾim== tétīv səʾéth we-==ʾim== loʾ tétīv la-pèthaḥ ==ḥattāʾth== řovéts* »
+Regarde où se trouve la **ḥattāʾth**. Elle est dans la deuxième phrase, derrière le second « si ». ==Elle attend à la porte d'un chemin qu'il n'a pas encore pris.== Au moment où **YHWH** parle, [[Qayin]] peut encore choisir l'autre.
 
-Deux *ʾim*, face à face. ==Si tu fais bien==… et ==si tu ne fais pas bien==… Regarde où le corpus place la **ḥattāʾth** : ==dans la seconde branche, et à la porte==. Elle n'est pas dans [[Qayin]], elle n'est pas encore advenue — elle est tapie ==à l'entrée de la voie qu'il n'a pas encore prise==.
+## Le « si » qui veut dire non
 
-C'est la particule qui construit cette scène. Sans elle, il n'y a qu'un avertissement. Avec elle, il y a ==deux chemins et un homme devant==, et le texte ne dit pas encore lequel il prendra.
+Voici un emploi qui étonne. [[ʾAvřām]] lève la main vers **YHWH** et jure devant le roi de [[Sedom|Sədom]] : « *==Si== d'un fil à une lanière de sandale, ==si== je prends rien de ce qui est à toi…* » (Genèse 14:22-23).
 
-## Il sert aussi à jurer, et alors il veut dire non
+La phrase s'arrête là. Pourtant tout le monde comprend : ==« je ne prendrai rien »==. Dans un serment, *ʾim* veut dire « certainement pas ».
 
-Voici l'emploi qu'aucune traduction ne rend mot à mot, et qu'il faut connaître pour ne pas buter dessus.
+Pourquoi ? On l'explique souvent ainsi : la suite est passée sous silence. *Si je fais cela… que le malheur vienne sur moi.* On la voit parfois à moitié. ʿÉlī dit au jeune Shəmūʾél : « *Qu'ainsi te fasse* **ʾĔlohīm**, *et plus encore, ==si== tu me caches un mot* » (1 Samuel 3:17). Les grammairiens préviennent toutefois que l'explication n'est pas sûre.
 
-Dans un serment, l'hébreu ouvre une condition ==et n'en écrit jamais la suite==. *Bə-řéʾshīth* 14 le donne : [[ʾAvřām]] jure devant le roi de [[Sedom|Sədom]] —
+**YHWH** jure de la même manière : « *==Si== ils entrent dans mon repos…* » (Psaume 95:11). Autrement dit : ils n'y entreront pas.
 
-> « *==ʾim== mi-ḥūt wə-ʿad səřōkh naʿal we-==ʾim== ʾèqqaḥ mi-kol ʾăshèř lākh* »
+## Et le « si non » qui veut dire oui
 
-Littéralement : « *==si== d'un fil jusqu'à une lanière de sandale, et ==si== je prends quoi que ce soit de ce qui est à toi…* ». Et rien ne suit. Ce qui manque est la malédiction que le jureur appelle sur lui-même s'il ment — ==trop grave pour être prononcée==, donc laissée en blanc. La phrase reste ouverte, et l'ouverture ==est== le serment.
+Ajoute *loʾ*, « ne pas », et le serment se retourne. *ʾIm loʾ* veut dire « oui, à coup sûr ». Le serviteur d'[[ʾAvřāhām]] rapporte l'ordre qu'on lui a fait jurer : « ʾim loʾ *vers la maison de mon père tu iras* » (Genèse 24:38). ==Tu iras, sans faute.==
 
-Résultat : le *ʾim* d'un serment se traduit par ==une négation absolue==. [[ʾAvřām]] ne dit pas « si je prends » — il dit ==« je ne prendrai rien »==, et il le dit plus fortement qu'aucune négation ne le permettrait.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 922 fois, comptées une par une. *Kī ʾim*, « sauf, mais », qui en vient, n'est pas dans ce compte : il s'y ajoute 148 fois.
+- [*Gesenius' Hebrew Grammar*, chapitre 149](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/149), 1910, sur les serments. On y lit que *ʾim* veut dire « certainement pas » et *ʾim loʾ* « certainement », et qu'aucune explication n'est tout à fait sûre.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אִם.
 
 ## Formes
 

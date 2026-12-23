@@ -7,19 +7,45 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Ce que le mot dit
+## La première parole
 
-Le premier mot que **ʾĔlohīm** prononce fait paraître la ==or== (*ʾōř* / אוֹר). Et le lecteur moderne bute aussitôt sur une objection : les luminaires — soleil, lune, étoiles — ne sont installés qu'au quatrième jour. D'où viendrait donc cette lumière-là ?
+Il n'y a encore que l'eau et le *ḥoshèkh*. **ʾĔlohīm** formule deux mots : *yəhī ʾōř*, « que soit la lumière ». Le texte répond avec les deux mêmes mots : *wa-yəhī ʾōř*, « et la lumière fut » (Genèse 1:3). ==C'est la première parole de la Bible.==
 
-L'objection tombe dès qu'on cesse de chercher un phénomène physique. Ce qui est institué au premier jour n'est pas un rayonnement : c'est ==ce qui rend toute distinction possible==. Là où il n'y a que du *ḥoshèkh*, on ne peut rien séparer de rien — non parce qu'il fait sombre, mais parce qu'aucun bord n'apparaît. La ==or== est ce par quoi il y a des bords.
+Le lecteur d'aujourd'hui s'étonne. Le soleil, la lune et les étoiles n'arrivent qu'au quatrième jour (1:14-16). D'où vient cette lumière ?
 
-C'est pourquoi le geste qui suit immédiatement est *bādal* : **ʾĔlohīm** sépare la ==or== d'avec le *ḥoshèkh*, puis nomme l'une jour et l'autre nuit. La lumière n'est pas versée dans un espace vide — elle ==inaugure la possibilité de la limite==, et l'alternance qui en découle est le temps.
+## Son nom est « jour »
 
-Le quatrième jour ne contredit donc rien : il installe des ==fonctionnaires== dans un ordre déjà posé. Les luminaires ne créent pas la lumière, ils la ==gouvernent== — le texte le dit en toutes lettres, ils sont là pour régner sur le jour et sur la nuit, et pour marquer les *mōʿădīm*, les rendez-vous. Ce sont des horloges dans une maison qui a déjà ses murs.
+Regarde ce que le texte en fait. **ʾĔlohīm** ==sépare== la lumière et le *ḥoshèkh*. Puis il lui donne un nom, et ce nom n'est pas celui d'un éclat : « *Il appela la lumière* jour » (Genèse 1:5).
 
-Ce qui explique aussi que le corpus puisse dire ailleurs des choses qui, autrement, sembleraient des métaphores : marcher dans la ==or==, être une ==or== pour les **gōyim**. Il ne s'agit pas d'éclat. Il s'agit de ==ce qui permet de distinguer== — et un peuple qui montre où passent les limites fait pour les nations ce que le premier jour a fait pour le monde.
+L'ONT lit ainsi ce premier jour : *ʾōř* est d'abord ==ce qui permet de distinguer==. Avec elle, il y a un jour et une nuit, un soir et un matin. Le temps peut commencer. Un autre livre parle de même d'un bord tracé sur les eaux, « *jusqu'à la limite de la lumière et du* ḥoshèkh » (Job 26:10).
 
-L'ONT écrit la ==or== avec la majuscule là où c'est l'Ordre lui-même qui est en cause, et non l'éclairage d'une scène.
+C'est une lecture de la scène. Le mot lui-même est tout simple.
+
+## La lumière de tous les jours
+
+En hébreu, *ʾōř* est la lumière qu'on voit. C'est :
+
+- le petit matin : une femme reste couchée au seuil « *jusqu'à la lumière* » (Juges 19:26) ;
+- la clarté de la lune et celle du soleil (Ésaïe 30:26), et une fois le soleil lui-même (Job 31:26) ;
+- l'éclair, que Dieu tient dans ses mains (Job 36:32).
+
+Et **YHWH** demande à Job : « *Où est le chemin vers la maison de la lumière ?* » (Job 38:19). Personne ne sait répondre.
+
+## Ceux qui la portent
+
+Au quatrième jour, les lampes du ciel s'appellent *məʾořoth*. On entend *ʾōř* dedans. Elles reçoivent un travail : gouverner le jour et la nuit, et « *séparer la lumière et le* ḥoshèkh » (Genèse 1:18). C'est le geste du premier jour, confié à d'autres.
+
+## Marcher dans la lumière
+
+« *Venez, marchons dans la lumière de* **YHWH** » (Ésaïe 2:5). Celui qui marche dans la lumière voit où il pose le pied.
+
+Le même livre dit d'un serviteur : « *Je fais de toi la lumière des* **gōyim** » (49:6). Et les *Proverbes* le disent de l'enseignement : « *La* tōřāh *est une lumière* » (6:23).
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 121 fois, dont 32 dans *Job* et 27 dans *Ésaïe*, comptées une par une.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אוֹר. Ils distinguent le matin, la clarté des astres, l'éclair, la lampe, la vie, l'instruction.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée אור. L'akkadien dit *urru*, « lumière, jour » : les deux idées y tiennent aussi dans un seul mot.
 
 ## Formes
 

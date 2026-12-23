@@ -5,36 +5,53 @@
 *QOUM* — une seule syllabe.
 
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
-- *ou* : comme dans « loup ».
+- *ou* : comme dans « loup ».
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 
-## Ce que fait un corps
+## Se mettre debout
 
-Tu étais assis, ou couché. Maintenant tu es debout. ==C'est tout le verbe==, et il faut le tenir dans cette platitude avant de le voir servir à autre chose. [[Lōt]] est assis à la porte de [[Sedom|Sədom]] quand les deux arrivent le soir ; *wa-yāqom li-qřāʾthām* — ==il se leva== à leur rencontre (*Genèse* 19:1). Un homme qui se met debout pour accueillir : rien de plus.
+Tu étais assis. Maintenant tu es debout. ==C'est tout le verbe.==
 
-## Se lever contre
+[[Lot|Lōt]] est assis à la porte de [[Sedom|Sədom]] quand deux voyageurs arrivent, le soir. Il les voit, *wa-yāqom*, « *et il se lève* » pour les accueillir (*Genèse* 19:1). *Qūm* (קוּם), ce n'est rien de plus. Et la Bible va en faire l'un de ses verbes les plus employés.
 
-Mais un corps qui se lève ==prend une position==, et une position peut être hostile. *Genèse* 4:8, dans les champs : « *wa-yāqom Qayin ʾèl Hèvèl ʾāḥīw* » — « *==[[Qayin]] se dressa== contre son frère* ». Le même mot que pour [[Lōt]] à la porte. Le texte ne change pas de verbe pour dire que le geste a changé de sens ; ==il laisse le lecteur voir que se mettre debout, c'est déjà se placer quelque part==.
+## Se lever pour, se lever contre
 
-Et c'est aussi le mot qui lance une vie entière : *qūm hithhallékh bā-ʾāřèts* — ==lève-toi==, parcours le pays (*Genèse* 13:17). Tout commence par là. On ne va nulle part assis.
+Un homme qui se lève va faire quelque chose. Le verbe ne dit pas quoi, et la phrase suivante le révèle.
 
-## Ce qu'on fait tenir debout
+- [[Lot|Lōt]] se lève pour ouvrir sa maison.
+- [[Qayin]] se lève dans un champ : « *Il se leva contre* [[Hevel|Hèvèl]] *son frère, et il le tua* » (*Genèse* 4:8).
+- [[ʾAvram|ʾAvřām]] reçoit un ordre : « *Lève-toi, parcours l'**ʾèřèts*** » (*Genèse* 13:17).
 
-À la forme causative — *héqīm* — le verbe cesse de parler du corps qui se lève et parle de ==ce qu'on met debout==. Et ici, un fait de comptage qui décide de la fiche : sur les seize emplois de *Genèse* 1-19, ==sept sont la forme causative appliquée à la **bəřīth**==, et à rien d'autre. *Genèse* 6:18, 9:9, 9:11, 9:17, 17:7, 17:19, 17:21. Presque la moitié du verbe, pour un seul objet.
+==L'accueil, le meurtre, le départ commencent par le même geste.==
 
-Le compte le confirme : la **bəřīth** n'est pas ==coupée== (*kāřath*, le verbe ordinaire des traités), elle est ==faite tenir debout==. La différence est fonctionnelle et non stylistique. Un traité qu'on coupe est un acte entre deux parties qui s'obligent ; ==une chose qu'on met debout tient par celui qui l'a dressée==, et elle continue de tenir même si l'autre s'effondre.
+## Mettre debout
 
-C'est exactement pourquoi la **Bəřīth** de *Genèse* 15 est unilatérale. ==On ne dresse pas une pierre à deux==.
+Une forme du verbe veut dire ==faire se lever==. On met debout la Demeure, avec ses planches et ses colonnes (*Exode* 40:18). On dresse douze pierres dans le [[Yarden|Yařdén]] (*Josué* 4:9). Et **YHWH** met debout une parole : il l'accomplit (*Jérémie* 29:10).
 
-## D'où vient **māqōm**
+Dans la *Genèse*, c'est surtout la **bəřīth** que l'on met debout. Des seize emplois du verbe dans les dix-neuf premiers chapitres, ==sept ont **ʾĔlohīm** pour sujet et la **bəřīth** pour objet== : quatre fois avec [[Noaḥ]], trois fois dans le chapitre où [[ʾAvraham|ʾAvřāhām]] reçoit son nom.
 
-Le mot **māqōm** est bâti sur ce verbe. Ne le lis pas comme un emplacement, un point sur une carte, un contenant indifférent à ce qu'il contient. Une fois que tu as vu *qūm* faire son travail — un corps qui se met debout, une **bəřīth** qu'on dresse —, le nom devient évident : un **māqōm** est ==l'endroit où une chose se tient debout==, et qui l'y tient.
+## Couper, dresser
 
-C'est la même racine, et c'est le même geste, une fois pour ce qui se lève et une fois pour le lieu qui le porte.
+D'ordinaire, pourtant, une **bəřīth** se ==coupe==. L'hébreu dit *kāřath bəřīth*, et c'est de loin la tournure la plus fréquente. *Genèse* 15:18 l'emploie : ce jour-là, **YHWH** « *coupa une* **bəřīth** » avec [[ʾAvram|ʾAvřām]], après le passage du feu entre les bêtes partagées.
 
-## Ce sur quoi cette fiche repose
+Deux chapitres plus loin, le verbe change : « *Je ferai tenir debout ma* **bəřīth** » (*Genèse* 17:7). Certains lisent : je l'établirai. D'autres : je la tiendrai, puisqu'elle existe déjà. Le texte n'explique pas la différence.
 
-Les 16 emplois de *Genèse* 1-19, relevés sur le témoin, et leur répartition entre le qal et la forme causative.
+L'ONT garde l'image. ==Une chose dressée tient par celui qui l'a dressée.==
+
+## Le lieu, et ceux qui ne se lèvent plus
+
+De ce verbe vient **māqōm**, le lieu : ==l'endroit où l'on se tient==.
+
+Et quand on tombe ? « *Je suis tombée, je me suis relevée* » (*Michée* 7:8). Le verbe dit cela aussi. Mais *Amos* pleure celle qui « *est tombée et ne se relèvera plus* » (*Amos* 5:2), et *Ésaïe* 26:19 répond un jour pour les morts : « *Ils se lèveront.* »
+
+## Voir aussi
+
+**māqōm**, le lieu. **bəřīth**, ce que l'on dresse. **qōmāh**, la hauteur de ce qui est debout.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le verbe y paraît 628 fois. La forme « faire se lever » a la **bəřīth** pour objet en *Genèse* 6:18, 9:9, 9:11, 9:17, 17:7, 17:19 et 17:21.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קוּם : se lever, être debout, tenir ; et à la forme causative, dresser, établir, accomplir. Le mot מָקוֹם y est rangé sous cette racine : le lieu où l'on se tient.
 
 ## Formes
 

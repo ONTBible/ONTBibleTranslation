@@ -7,28 +7,51 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Ce que le mot dit
+## Quand on reconnaît un visage
 
-*Boqèř* (בֹּקֶר) vient de בָּקַר — ==fendre, ouvrir en deux, examiner==. C'est un verbe de ==séparation active==. La même racine donne le verbe qu'on emploie pour ==inspecter un troupeau== : passer les bêtes une à une, les distinguer, voir laquelle boite.
+Řūth a dormi sur l'aire, aux pieds de Boʿaz, « *jusqu'au matin* » (*ʿad ha-boqèř*). Puis elle se lève, « *avant qu'un homme puisse reconnaître son compagnon* » (*Ruth* 3:14).
 
-Donc le matin ne se contente pas d'éclairer. ==Il fend.== Il rend les choses de nouveau distinctes les unes des autres.
+Tout est là. ==Le *boqèř* (בֹּקֶר), c'est l'heure où les visages se distinguent.== Il commence dans le noir, tout au bout de la nuit, et il va jusqu'au plein soleil. « *Le matin, lumière* », dit la *Genèse* en deux mots (*ha-boqèř ʾōř*, 44:3), et les ânes sont déjà en route.
 
-## Le couple qu'il forme
+## Un soir, un matin
 
-- *ʿèřèv* (עֶרֶב) — mêler : les contours se perdent
-- *boqèř* (בֹּקֶר) — fendre : les contours reviennent
+Le mot paraît dès la première page : « *et il y eut un soir, et il y eut un matin* » (*Genèse* 1:5). La formule revient six fois, toujours dans cet ordre.
 
-Les deux mots ne sont pas « fin » et « début » : ce sont ==deux opérations inverses sur la distinction==. Et c'est pourquoi la formule du récit d'ouverture les met dans cet ordre — du mêlé vers le distinct, chaque jour refaisant le geste qui fonde le récit.
+L'ordre surprend. Nous commençons la journée au réveil. Le texte la fait passer par la nuit d'abord. Chaque jour va ==de ce qu'on ne voit plus vers ce qu'on voit de nouveau==. L'ONT y entend un petit rappel du récit entier, qui va des Ténèbres à la Lumière.
 
-## Ce que cela dit du regard
+## L'heure où quelque chose arrive
 
-Un détail vaut d'être vu. *Bāqař* — fendre, inspecter — est aussi ce que fait ==celui qui évalue==. Le matin n'est pas un état du ciel : c'est ==l'heure où l'on peut de nouveau juger==, distinguer le sain du malade, le bon du gâté.
+Dans la Bible, le matin est souvent l'heure des réponses.
 
-Un monde où exister c'est occuper une place distincte a besoin d'un moment où les places redeviennent lisibles. ==C'est ce moment-là que le mot nomme.==
+- La mer revient à sa place « *au tournant du matin* », et l'armée de Mitsřayim ne passe pas (*Exode* 14:27).
+- La nourriture du désert se ramasse au matin, et « *au matin vous verrez la **kāvōd** de **YHWH*** » (*Exode* 16:7).
+- Une mère regarde un enfant mort « *au matin* », et voit que ce n'est pas le sien (*1 Rois* 3:21).
 
-## Ce sur quoi cette fiche repose
+Alors ceux qui souffrent se mettent à l'attendre. « *Le soir, les pleurs viennent loger ; et au matin, un cri de joie* » (*Psaumes* 30:6, 30:5 dans les Bibles françaises).
 
-*Bə-řéʾshīth* 1. La racine בָּקַר est attestée pour l'inspection du bétail et pour l'examen attentif en général.
+Dans la ville détruite, un homme qui a tout perdu dit que les **ḥèsèd** de **YHWH** ne sont pas finis : « *ils sont neufs chaque matin* » (*ḥădāshīm la-bəqāřīm*, *Lamentations* 3:23). ==Rien n'est réparé encore. Mais le jour s'est levé, une fois de plus.==
+
+## Un berger compte ses bêtes
+
+Les mêmes lettres font un verbe, *biqqéř*, ==regarder de près==. Il est rare : sept emplois. Le **kohén** l'emploie pour un poil sur une peau malade (*Lévitique* 13:36). Le berger l'emploie pour son troupeau :
+
+> « *Comme un berger passe en revue son troupeau […], ainsi je passerai en revue mes brebis.* »
+
+C'est *Ézéchiel* 34:12, et c'est **ʾĂdonāy YHWH** qui parle. Il va les chercher une à une, là où un jour de nuages les a dispersées.
+
+Le matin et ce verbe ont-ils la même origine ? On le pense souvent. Les dictionnaires partent d'un verbe arabe qui veut dire « fendre » : le matin fendrait la nuit, et l'œil qui examine ouvrirait ce qu'il regarde. ==C'est une explication, non une chose prouvée== : en hébreu, aucun verset n'emploie ce verbe pour « fendre ».
+
+Reste ce que chacun peut vérifier. On n'examine pas un troupeau la nuit.
+
+## Voir aussi
+
+*ʿèřèv*, le soir. *ʾōř*, la Lumière. **bīnāh**, voir la différence.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Boqèř* y paraît 214 fois, dont 19 dans la *Genèse*. Les sept emplois de *biqqéř* sont lus un par un.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בקר : le matin, « du sens de fendre, percer, comme l'aube perce la nuit ». Ils précisent que le mot vise le moment où le matin vient, plutôt que la matinée qui dure.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée בקר : l'arabe *baqara*, « fendre ». Klein écrit « probablement » pour le passage de là à l'aube et à l'examen.
 
 ## Formes
 

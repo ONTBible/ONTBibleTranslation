@@ -9,19 +9,40 @@
 
 ## Le shém
 
-De *yāřad* (*yāřad* / יָרַד) — descendre. ==Un nom de mouvement vers le bas==, vers la terre. Le verbe est ordinaire et il est partout dans le corpus : on *descend* en ==Mitsřayim==, **YHWH** *descend* pour voir la ville et la tour, le **mabbūl** *descend*. Il ne porte en lui-même aucun jugement — ==il dit une direction==.
+*Yèřèd* (*Yèřèd* / יֶרֶד) fait entendre un verbe très courant, *yāřad* (*yāřad* / יָרַד), ==descendre==. **YHWH** descend pour voir la ville et la tour (*Genèse* 11:5). [[ʾAvraham|ʾAvřām]] descend en [[Mitsřayim]] quand la faim est dans le pays (*Genèse* 12:10). Le verbe ne dit rien de bon ni de mauvais. Il dit seulement le sens de la marche.
 
-## Le père de celui qui monte
+Le texte n'explique pas pourquoi cet homme s'appelle ainsi.
 
-Ce qui rend ce **shém** frappant est ce qui vient après lui. Il engendre [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] — l'homme que le texte refuse de faire mourir, celui dont il écrit ==il n'était plus, car **ʾĔlohīm** l'avait pris==. Le père s'appelle ==la descente==, et le fils est le seul du corpus hébreu à ne pas descendre au **Shəʾōl**. Le corpus ne commente pas ce voisinage. Il place les deux noms l'un après l'autre, et passe à la génération suivante.
+## Qui descendait en ce temps-là ?
 
-C'est sa manière, et la règle de l'ONT est de ne pas la remplir. On relève le fait, on ne l'interprète pas.
+D'anciens livres ont donné une réponse. D'après les *Jubilés*, on l'appela Yèřèd parce qu'==en ses jours, les envoyés de **YHWH** descendirent sur la terre==. Le livre d'Hénoch raconte la même chose en plus sombre : ils étaient deux cents, et ils descendirent « *aux jours de Yèřèd* » sur le mont Ḥeřmōn, pour prendre des femmes parmi les filles des hommes.
+
+Ces récits relisent *Genèse* 6:1-4. La *Genèse*, elle, ne place pas cette histoire au temps de Yèřèd.
+
+## Le père de celui qui fut pris
+
+> « *Yèřèd vécut cent soixante-deux ans, et il engendra [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]].* » (*Genèse* 5:18)
+
+De ce fils, le texte dit une chose étrange : « *il ne fut plus, car **ʾĔlohīm** l'avait pris* » (*Genèse* 5:24). ==Le père a pour nom la descente. Le fils ne descend pas au **Shəʾōl** : il est pris.== Le texte ne fait pas remarquer ce contraste. Il saute à l'oreille quand on connaît le verbe.
+
+Dans la Bible hébraïque, un autre homme part ainsi : [[ʾEliyyahu|ʾÉliyyāhū]], qui monte dans la tempête (*2 Rois* 2:11).
+
+## Ce que l'on sait de lui
+
+Il vit neuf cent soixante-deux ans (*Genèse* 5:20). Dans la liste, un seul homme vit plus longtemps : son petit-fils [[Metoushelaḥ|Məthūshèlaḥ]].
 
 ## Voir aussi
 
-Sa ligne : [[Mahălalʾél]] son père, [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] son fils, puis [[Metoushelaḥ|Məthūshèlaḥ]] et [[Noaḥ]].
+Sa ligne : [[Mahălalʾél]] son père, [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] son fils.
 
-Ce que son **shém** touche : le **Shəʾōl**, où l'on descend — et dont son fils est dispensé.
+Où l'on descend : le **Shəʾōl**.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît sept fois : cinq dans *Genèse* 5, puis *1 Chroniques* 1:2, et 4:18 pour un autre homme.
+- [*Livre des Jubilés*, traduction de R. H. Charles](https://www.pseudepigrapha.com/jubilees/4.htm), chapitre 4, verset 15.
+- [R. H. Charles, *The Book of Enoch*, chapitre 6](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06), verset 6.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, page 131, qui rapproche le nom de « descendre » et cite ces deux livres.
 
 ## Source
 

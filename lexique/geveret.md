@@ -4,61 +4,50 @@
 
 *ge-VÈ-řèth* — on appuie sur *VÈ*.
 
-- *g* : toujours dur, comme dans « gare ».
+- *g* : toujours dur, comme dans « gare ».
 - *ge* : un *e* très bref, presque avalé.
-- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Ce que le mot tient
+## Ce que le mot dit
 
-Une maison de tentes, quelque part entre [[Kenaʿan|Kənaʿan]] et le désert. Il y a une femme à qui la maison appartient, et il y a une **shifḥāh** qui relève de sa sphère. Un jour la **shifḥāh** conçoit, et le texte écrit une seule ligne pour dire ce qui vient de se briser : « *sa maîtresse devint légère à ses yeux* » (*gəviřtāh* / גְּבִרְתָּהּ), *Genèse* 16:4.
+Dans la maison d'[[ʾAvram|ʾAvřām]], une femme commande et une autre sert. [[Sarai|Sāřay]] est la maîtresse, [[Hāgāř]] est sa **shifḥāh**. Puis [[Hāgāř]] attend un enfant, et [[Sarai|Sāřay]] n'en a pas. Le texte écrit alors une seule ligne : « *sa* **gəvèřèth** *devint légère à ses yeux* » (*wa-téqal gəviřtāh bə-ʿénèhā* / וַתֵּקַל גְּבִרְתָּהּ בְּעֵינֶיהָ), Genèse 16:4.
 
-Le mot de cette fiche est celui-là. ==Il est bâti sur **gāvař**, l'emporter== — la même racine que **gibbōř** et que **gəvūřāh** —, et il le dit au féminin : ==celle qui l'emporte chez elle==.
+==La **gəvèřèth** est la maîtresse de maison.== Le mot vient de **gāvař**, l'emporter, comme **gibbōř** et **gəvūřāh**. Il dit au féminin celle qui a le dessus chez elle.
 
-Ce n'est donc pas un titre qu'on porte. C'est ==une position qui tient ou qui ne tient pas==, et le verbe que le récit lui oppose le montre sans commentaire : elle *devient légère*, elle perd du poids, elle perd de la **kāvōd**. Une **gəvèřèth** qui n'a plus de poids dans le regard de sa maison a cessé d'être une **gəvèřèth**, et il n'y a eu ni décision, ni destitution, ni un mot prononcé.
+Le verbe qui l'atteint est bien choisi. *Qālal*, c'est être léger, et l'hébreu dit l'honneur par le poids : la **kāvōd** est ce qui pèse. Personne n'a destitué [[Sarai|Sāřay]]. Elle ne pèse plus dans un regard, et toute la maison en est changée.
 
-## Deux mots pour une seule relation
+## Le mot qui répond à servante
 
-Ce mot ne va jamais seul. Il est ==l'autre bout de **shifḥāh**==, et le corpus les emploie presque toujours par paire, ce qui est la meilleure preuve qu'ils ne nomment pas deux personnes mais ==une relation, prise par ses deux extrémités==.
+Sur neuf emplois, six mettent la **gəvèřèth** en face de sa **shifḥāh**. Trois sont dans l'histoire de [[Hāgāř]]. Les trois autres montrent combien le couple était familier.
 
-Le **nāvīʾ** annonce un jour où tout sera mis au même niveau, et il énumère les paires qu'il faudra défaire : « *comme la **shifḥāh**, ainsi sa maîtresse* » (*ka-shifḥāh ka-gəviřtāh* / כַּשִּׁפְחָה כַּגְּבִרְתָּהּ), *Ésaïe* 24:2 — à côté du peuple et du **kohén**, du serviteur et de son maître, de l'acheteur et du vendeur. ==On ne cite pas une femme dans cette liste : on cite un rapport.==
+Un **nāvīʾ** annonce un jour où plus aucun rang ne protégera personne. Il en donne des exemples par paires : le peuple et le **kohén**, le serviteur et son maître, l'acheteur et le vendeur, et « *la* **shifḥāh** *comme sa* **gəvèřèth** » (*ka-shifḥāh ka-gəviřtāh* / כַּשִּׁפְחָה כַּגְּבִרְתָּהּ), Ésaïe 24:2.
 
-Un proverbe compte quatre choses sous lesquelles l'**ʾèřèts** tremble, et l'une est celle-ci : « *une **shifḥāh** qui hérite de sa maîtresse* » (*wə-shifḥāh kī thīřash gəviřtāh* / וְשִׁפְחָה כִּי תִירַשׁ גְּבִרְתָּהּ), *Proverbes* 30:23. Le scandale n'est pas qu'une femme monte ; il est que ==les deux bouts du rapport échangent leur place==, ce qui laisse le rapport sans forme.
+Un proverbe énumère ce qui fait trembler l'**ʾèřèts**. À la fin de la liste vient « *une* **shifḥāh** *qui hérite de sa* **gəvèřèth** » (*wə-shifḥāh kī thīřash gəviřtāh* / וְשִׁפְחָה כִּי תִירַשׁ גְּבִרְתָּהּ), Proverbes 30:23.
 
-Et un chant de montée s'empare de cette même paire pour dire la prière : « *comme les yeux d'une **shifḥāh** vers la main de sa maîtresse, ainsi nos yeux vers **YHWH*** » (*kə-ʿéné shifḥāh ʾèl yad gəviřtāh* / כְּעֵינֵי שִׁפְחָה אֶל יַד גְּבִרְתָּהּ), *Psaumes* 123:2. ==L'image ne serait rien si le mot nommait un rang.== Elle tient parce qu'il nomme ==une attention tournée vers une main==, et qu'on attend de cette main qu'elle fasse quelque chose.
+Et un psaume en fait une prière : « *Comme les yeux d'une* **shifḥāh** *vers la main de sa* **gəvèřèth**, *ainsi nos yeux vers* **YHWH** » (*kə-ʿéné shifḥāh ʾèl yad gəviřtāh* / כְּעֵינֵי שִׁפְחָה אֶל יַד גְּבִרְתָּהּ), Psaumes 123:2. Celle qui sert guette un geste de la main. C'est cette attention que le psaume demande.
 
-## Quand une ville se donne ce nom
+Le septième emploi est plus tendre. Une fillette enlevée en Yisřāʾél sert la femme de Naʿămān, un général malade. Elle dit à sa **gəvèřèth** : ah, si mon maître allait voir le **nāvīʾ** de Shoməřōn ! (2 Rois 5:3). Le plus petit personnage de la maison ouvre le chemin de la guérison.
 
-Le mot sort une fois de la maison, et c'est pour montrer de quoi il est fait.
+## Quand une ville porte ce nom
 
-Une ville qui règne sur des royaumes s'entend dire qu'on ne l'appellera plus « *maîtresse de royaumes* » (*gəvèřèth mamlākhōth* / גְּבֶרֶת מַמְלָכוֹת), *Ésaïe* 47:5. Puis le texte lui fait répéter ce qu'elle se disait : « *tu as dit : **lə-ʿolām** je serai maîtresse* » (*wa-toʾməřī lə-ʿōlām ʾèhyèh gəvāřèth* / וַתֹּאמְרִי לְעוֹלָם אֶהְיֶה גְבָרֶת), verset 7.
+Les deux derniers emplois quittent la maison. [[Bavel|Bāvèl]] règne sur d'autres peuples, et le **nāvīʾ** lui parle comme à une femme : « *on ne t'appellera plus* **gəvèřèth** *des royaumes* » (*gəvèřèth mamlākhōth* / גְּבֶרֶת מַמְלָכוֹת), Ésaïe 47:5.
 
-Regarde le mot qu'elle emploie pour sa propre durée : **lə-ʿolām**, l'horizon qui se dérobe au regard. ==Elle n'a pas dit qu'elle serait forte ; elle a dit qu'elle ne verrait pas la fin.== Et le verset lui reproche exactement cela, et rien d'autre : « *tu n'as pas mis ces choses sur ton **lév**, tu ne t'es pas souvenue de ce qui vient après* ». Une **gəvèřèth** est celle qui l'emporte ==maintenant==, et le mot ne promet rien au-delà.
+Il cite ensuite ce qu'elle se disait : « **Lə-ʿōlām** *je serai* **gəvèřèth** » (*lə-ʿōlām ʾèhyèh gəvāřèth* / לְעוֹלָם אֶהְיֶה גְבָרֶת), et il ajoute qu'elle n'a pas pensé à ce qui vient après (Ésaïe 47:7). ==Avoir le dessus aujourd'hui ne promet rien pour demain.==
 
-## La même racine au masculin, et elle est dans *Bə-řéʾshīth*
+## Deux mots voisins
 
-Il faut le savoir, parce que le mot y paraît avant toute maîtresse de maison.
+L'hébreu a deux autres mots tout proches, et il vaut mieux ne pas les confondre.
 
-Un père aveugle prononce sa dotation sur le fils qui est devant lui : « *sois* gāvīř *pour tes frères* » (*hĕwéh gəvīř lə-ʾaḥèkhā* / הֱוֵה גְבִיר לְאַחֶיךָ), *Genèse* 27:29. Et quand l'autre fils arrive trop tard, la réponse reprend le mot : « *voici, je l'ai posé* gāvīř *sur toi* » (*gəvīř* / גְּבִיר), verset 37.
+- *Gəvīř* (גְּבִיר), le masculin, ne paraît que deux fois, dans la même scène. [[Yitsḥaq|Yitsḥāq]] dit à celui qu'il croit être son aîné : « *sois* gəvīř *pour tes frères* » (Genèse 27:29). Quand le véritable aîné arrive, il est trop tard : « *je l'ai établi* gəvīř *sur toi* » (Genèse 27:37).
+- *Gəvīřāh* (גְּבִירָה) est une dame de la cour. Il paraît six fois. En Égypte, c'est l'épouse de Pařʿoh (1 Rois 11:19). En Yəhūdāh, c'est d'ordinaire la mère du roi, et c'est un rang qu'on peut perdre : le roi ʾĀsāʾ le retire à Maʿăkhāh (1 Rois 15:13).
 
-==Deux occurrences dans tout le témoin, les deux dans le même chapitre== (*Genèse* 27), et elles montrent en clair de quoi le mot est fait : ==une place au-dessus, posée par une parole==, et que celui qui la subit ne peut plus défaire. Le frère venu trop tard le demande, et la réponse est qu'il n'y a rien à reprendre. C'est très exactement ce que [[Hāgāř]] rencontre dans la tente, et ce que la maîtresse perd sans qu'on ait rien prononcé.
+## D'où nous le savons
 
-## Ce que cette fiche doit déclarer, et qui reste à trancher
-
-Le témoin porte ==trois mots== sur cette racine, très proches et pourtant distincts, et le lecteur doit le savoir avant de s'en servir.
-
-Sous le numéro porté en bas de cette fiche, il écrit ==*gəvèřèth*== (*gəvèřèth* / גְּבֶרֶת) : ==neuf emplois==, dont trois dans *Bə-řéʾshīth* 16 — l'unité qui couvre *Genèse* 16 —, et c'est celui de la maison — celui qui s'apparie à **shifḥāh**, et que toute la fiche vient de décrire.
-
-Sous un numéro voisin, il écrit ==*gəvīřāh*== (*ha-gəvīřāh* / הַגְּבִירָה) : ==six emplois==, aucun dans la Torah, et ce n'est plus une maison mais ==une cour==. C'est la mère du roi, celle qu'on démet de sa charge, celle qu'on déporte avec le roi et les fonctionnaires. Une fonction d'État, non une position domestique.
-
-Sous un troisième numéro, le masculin ==*gāvīř*== — ==non déclaré à ce jour== —, les deux occurrences de *Genèse* 27 citées plus haut.
-
-L'ONT avait d'abord déclaré le mot sous la graphie ==*gəvīřāh*== en lui donnant ==neuf emplois==. ==La graphie est celle du deuxième, le compte est celui du premier.== Les deux mots sont réels, le corpus les emploie tous deux, et cette fiche porte le premier — celui de *Bə-řéʾshīth* 16, qui est le seul que le corpus de l'ONT ait déjà rencontré. ==À trancher par l'auteur== : ou bien une fiche pour chacun, ou bien un seul mot déclaré pour les deux, et lequel.
-
-## Ce sur quoi cette fiche repose
-
-Les neuf emplois du lemme dans le témoin, relevés par programme, et la vérification des deux lemmes voisins, faite avant d'écrire. Le rendu de *Genèse* 16:4 et 16:8 dans le corpus de l'ONT, qui traduisait le mot par « maîtresse » avec son niveau 3 — ==décision antérieure à la déclaration du 12 septembre 2026==, et qui demandera la même reprise que **shifḥāh** a demandée le 25 août.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 9 emplois de *gəvèřèth*, les 6 de *gəvīřāh* et les 2 de *gəvīř* y sont comptés un par un.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גְּבֶרֶת : la maîtresse de serviteurs, puis la dame ou la reine. L'entrée signale *gbrt*, « femmes », sur la stèle du roi Mésha de Moab.
+- ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, aux entrées גְּבֶרֶת et גְּבִירָה.
 
 ## Formes
 

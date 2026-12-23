@@ -10,45 +10,51 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Deux noms qu'on ne trouve pas ensemble
+## Deux noms côte à côte
 
-(*YHWH ʾĔlohīm* / יְהוָה אֱלֹהִים) — vingt fois de suite en *Bə-řéʾshīth* 2 et 3, puis presque plus jamais dans toute la Torah. Il faut sentir l'étrangeté avant d'en chercher la raison. Le corpus vient de passer un récit entier — *Bə-řéʾshīth* 1 — à dire **ʾĔlohīm**, et seulement **ʾĔlohīm** : trente-cinq fois, sans une exception. Puis, au verset 4, ==les deux noms se collent==, et ils ne se décolleront plus jusqu'à la sortie du Jardin.
+Pendant toute la première page de la Bible, un seul nom : **ʾĔlohīm**. Il paraît 35 fois, et jamais un autre. Puis, au milieu d'une phrase, ==un second nom vient se placer devant== : « *au jour où **YHWH ʾĔlohīm** fit la terre et les cieux* » (Genèse 2:4).
 
-## Ce que chacun apporte
+De là jusqu'à la sortie du Jardin, les deux noms sont ensemble (*YHWH ʾĔlohīm* / יְהוָה אֱלֹהִים) ==vingt fois==. Ensuite, presque plus. Dans tout le reste de la Torah, on ne les retrouve ainsi qu'une seule fois, quand [[Mosheh|Moshèh]] parle à [[Parʿoh|Pařʿoh]] (Exode 9:30).
 
-Tenez-vous devant le récit qui précède. **ʾĔlohīm** est celui qui ==ordonne le cosmos==. Il sépare, il nomme, il assigne. Il ne s'adresse à personne : il formule, et la chose advient. C'est le nom d'une fonction souveraine, et il ne suppose ==aucun vis-à-vis==.
+## Ce que chaque nom apporte
 
-**YHWH**, lui, est ==un nom propre==. On ne l'a pas encore reçu — il ne sera expliqué qu'à [[Moshèh]] devant le buisson, et cette explication attend son lieu. Mais on peut déjà voir ce qu'il fait dans une phrase : c'est le nom par lequel ==quelqu'un peut être appelé==.
+**ʾĔlohīm** dit ==ce qu'il est== : Dieu, celui qui fait et qui ordonne. D'autres peuvent porter ce mot ; les nations aussi ont leurs **ʾĕlohīm**.
 
-## Ce que la juxtaposition produit
+**YHWH** dit ==qui il est==. C'est un nom propre, un nom par lequel on peut l'appeler. Le récit le dit plus loin : c'est au temps d'ʾĔnōsh qu'on commença « *à invoquer le **Shém** de **YHWH*** » (Genèse 4:26).
 
-Regardez ce qui change entre les deux récits, sans rien ajouter au texte. En *Bə-řéʾshīth* 1, **ʾĔlohīm** parle et cela est. En *Bə-řéʾshīth* 2, **YHWH ʾĔlohīm** ==façonne de la poussière avec ses mains==, ==souffle dans des narines==, ==plante un jardin==, ==fait passer les bêtes devant l'homme pour voir comment il les appellera==, ==marche dans le jardin à la brise du jour==, ==coud des tuniques de peau==.
+## Ce qui change dans le récit
 
-Ce n'est pas un autre dieu. C'est ==le même, à portée de voix==.
+Au premier chapitre, **ʾĔlohīm** parle, et les choses sont. Au deuxième, **YHWH ʾĔlohīm** s'approche :
 
-Et la formule dit exactement cela : ==celui qui a ordonné le cosmos est celui qui parle à cet homme-là==. Un lecteur ancien connaissait des dieux d'empire, si hauts qu'ils n'avaient pas de nom pour un particulier, et des dieux domestiques, assez proches pour qu'on leur parle mais trop petits pour tenir le ciel. La juxtaposition ==refuse ce partage==.
+- il façonne l'**ʾĀdām** avec la poussière de l'**ʾădāmāh** (Genèse 2:7) ;
+- il souffle dans ses narines (2:7) ;
+- il plante un jardin (2:8) ;
+- il amène les bêtes « *pour voir comment il les appellerait* » (2:19) ;
+- il marche dans le jardin, à la brise du jour (3:8) ;
+- il fait des tuniques de peau et les en habille (3:21).
 
-## Pourquoi elle s'arrête
+==Celui qui a ordonné les cieux est celui qui habille deux êtres honteux.== L'ONT lit ainsi les deux noms réunis : c'est le même.
 
-Elle cesse quand ils sortent du Jardin. Après quoi le corpus emploie l'un ou l'autre, selon ce qu'il raconte — et la répartition n'est ni un hasard ni la trace de deux mains, comme on l'a longtemps dit : c'est ==une différence de registre==.
+## Le moment où le nom manque
 
-Le seul endroit où les deux redeviennent inséparables est celui où la proximité et la souveraineté ==doivent être tenues ensemble== : l'espace où **ʾĔlohīm** et l'homme habitent le même lieu.
+Écoute maintenant le serpent. Il demande : « ***ʾĔlohīm** a-t-il vraiment dit… ?* » (Genèse 3:1). ==Il a laissé tomber **YHWH**.== La **ʾishshāh** lui répond de la même façon : « ***ʾĔlohīm** a dit…* » (3:3). Tant que dure leur conversation, jusqu'au verset 5, le nom propre a disparu.
 
-## Ce que cette fiche ne fait pas
+Puis on entend un pas dans le jardin, et le récit reprend les deux noms.
 
-Elle ne traite pas **YHWH**. *Exode* 3:1-15 — *ʾèhyèh ʾăshèř ʾèhyèh* — est la page où ce nom sera reçu, et la manière de le rendre dans tout l'ONT s'y décidera. ==On ne l'anticipe pas ici.==
+Le texte ne commente pas cette absence. Mais elle est écrite, et on peut la remarquer : ==ils parlent de Dieu, et ils ne disent plus son Nom==.
 
-## Ce sur quoi cette fiche repose
+## Pourquoi deux noms ensemble ?
 
-*Genèse* 2:4 à 3:24, où la formule paraît vingt fois. Elle sera reprise quand *Shəmōth* 3 sera écrit.
+On ne le sait pas avec certitude. On a proposé que deux récits, l'un disant **ʾĔlohīm** et l'autre **YHWH**, aient été réunis, et que celui qui les a joints ait écrit les deux noms pour adoucir le passage. D'autres pensent que ce récit-ci employait déjà les deux. Dans tous les cas, le texte que nous lisons dit une chose claire : ==**YHWH** est **ʾĔlohīm**==.
 
 ## Voir aussi
 
-Le nom propre : **YHWH**, dont le traitement définitif attend *Shəmōth* 3.
+**YHWH**, le nom propre. **ʾĔlohīm**, le mot qui dit Dieu. **ʾĂdonāy**, « mon Seigneur », que l'on prononce à la place des quatre lettres ; [[ʾAvram|ʾAvřām]] est le premier à l'employer pour lui, et c'est ==pour lui dire sa peine== de n'avoir pas d'enfant (Genèse 15:2).
 
-Le titre de maîtrise : **ʾĂdonāy** — *mon seigneur*, de *ʾādōn*. C'est lui qu'on prononce à la place des quatre lettres, et il paraît pour la première fois dans la bouche d'[[ʾAvřām]], en *Genèse* 15:2, quand il demande à quoi bon tout cela s'il reste sans descendance. Le premier homme qui appelle **YHWH** *ʾĂdonāy* le fait ==pour se plaindre==.
+## D'où nous le savons
 
-Le nom d'ordonnance : **ʾĔlohīm**, et le pluriel à accord singulier qu'il porte.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Nous y avons compté les vingt emplois de Genèse 2:4 à 3:23, les 35 **ʾĔlohīm** de la première page, et l'unique autre emploi de la Torah.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, sur Genèse 2:4. Il passe en revue les explications et penche pour la réunion de plusieurs textes.
 
 ## Source
 

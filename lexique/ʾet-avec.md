@@ -7,38 +7,44 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Ce mot dit « avec », et il est rare
+## Avec
 
-Il pose deux êtres ==côte à côte==. Non pas l'un au moyen de l'autre, non pas l'un pour l'autre : l'un ==en compagnie== de l'autre.
+*ʾÈth* met deux êtres côte à côte. Il dit : ensemble.
 
-Le corpus l'emploie huit cent trente-trois fois. C'est peu — et le chiffre est ce qu'il faut retenir, parce que l'autre mot qui s'écrit pareil paraît ==treize fois plus souvent==. Quand tu rencontres אֵת dans un verset, les probabilités disent : ce n'est pas celui-ci. ==Il faut donc le remarquer, et rien dans la page ne t'y aidera.==
+Quand on sort de l'arche, le texte compte ainsi la famille : « [[Noaḥ]] *sortit, et ses fils, et son* **ʾishshāh**, *et les femmes de ses fils ==avec lui==* » (Genèse 8:18). *ʾIttō*, avec lui.
 
-## Le verset où il porte tout
+## Marcher avec ʾĔlohīm
 
-L'ONT l'écrit déjà, deux fois, dans des unités verrouillées — *Bə-řéʾshīth* 5 et *Bə-řéʾshīth* 6 :
+Voici le verset où ce petit mot porte tout : « [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] *marcha ==avec==* l' **ʾĔlohīm** » (Genèse 5:22, puis 5:24).
 
-> « *wa-yithhallékh Ḥănōkh ==ʾèth==-hā-ʾĔlohīm* »
+Le texte aurait pu dire « devant ». Il le dit pour [[ʾAvřām]] : « *Marche ==devant== moi* » (17:1). Il aurait pu dire « derrière », comme on suit un maître. ==Avec== : deux qui vont du même pas.
 
-[[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] cheminait ==avec== **ʾĔlohīm**. Change la particule et tu changes toute la scène : « vers **ʾĔlohīm** » ferait de lui un homme en route pour quelque part ; « devant **ʾĔlohīm** » en ferait un homme sous un regard. ==Avec== dit qu'ils étaient deux sur le même chemin.
+La Bible n'emploie cette tournure que pour [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] et pour [[Noaḥ]] (6:9). Bien plus tard, **YHWH** dira presque la même chose de Léwī : « *Il allait avec moi, en* **shālōm** » (Malachie 2:6).
 
-La formule revient sur [[Noaḥ]] au chapitre suivant, dans les mêmes mots. Elle nomme ==un mode d'existence==, non un épisode : ce que ces deux hommes-là ont eu, et que le corpus ne dit d'aucun autre avant le **mabbūl**.
+## Quand quelqu'un est avec toi
 
-## L'autre ʾèth, et comment le distinguer
+C'est aussi le mot d'une promesse. **YHWH** dit à [[Yitsḥāq]], de nuit : « *N'aie pas peur, car je suis ==avec toi==* » (Genèse 26:24). Le récit le dit d'un enfant chassé au désert : « **ʾĔlohīm** *fut ==avec== le garçon, et il grandit* » (21:20). Et de Yōséf, vendu comme esclave : « **YHWH** *fut ==avec== Yōséf* » (39:2).
 
-Le second mot qui s'écrit אֵת ==ne se traduit par rien== : il plante un panneau devant l'objet du verbe. Sa fiche est *ʾèth, la marque de l'objet*. Les deux ont ==les mêmes lettres, les mêmes voyelles, les mêmes déplacements de voyelle==. Aucune graphie ne les sépare, et le verset de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] les porte tous les deux à trois mots d'écart :
+Il sert enfin pour la **bəřīth** : « *Je ferai tenir debout ma* **bəřīth** *==avec toi==* » (6:18).
 
-> « *wa-yithhallékh Ḥănōkh ==ʾèth==-hā-ʾĔlohīm ... ʾaḥăřé hōlīdō ==ʾèth== Məthūshèlaḥ* »
+## Son jumeau
 
-Deux choses aident, et une seule est mécanique :
+Un autre mot s'écrit exactement pareil. Il ne se traduit pas : il annonce ce que le verbe atteint. Il est environ ==douze fois plus fréquent==. Devant אֵת, il faut donc lire la phrase entière.
 
-- ==le suffixe tranche.== Celui-ci fait *ʾittō* — « avec lui » —, ==avec un i et un tav redoublé==. L'autre fait *ʾothō* — « lui », objet —, ==avec un o et un tav simple==. Là, l'œil suffit ;
-- ==nu, il n'y a que la phrase.== Un verbe qui atteint quelque chose appelle l'autre ; un verbe de marche, de séjour, d'alliance appelle celui-ci.
+Un verset montre combien c'est délicat. À la naissance de [[Qayin]], [[Ḥawwāh]] s'écrie : « *J'ai acquis un* **ʾīsh** ʾèth **YHWH** » (Genèse 4:1). On comprend d'ordinaire « avec **YHWH** », avec son aide. La phrase est si courte que les lecteurs en discutent encore.
 
-## Un second mot pour « avec »
+Quand une personne s'attache au mot, on entend la différence : *ʾittō*, « avec lui » ; *ʾothō*, « lui ». Encore n'est-ce pas toujours vrai. À partir de *Josué*, et souvent dans les *Rois*, *Jérémie* et *Ézéchiel*, on trouve *ʾothō* pour « avec lui ».
 
-L'hébreu en a un autre, *ʿim* (*ʿim* / עִם), et les deux se recouvrent très largement. Le corpus les emploie parfois dans des tournures voisines sans qu'on puisse dire ce qui a décidé du choix.
+## Et ʿim ?
 
-==L'ONT ne tranche pas== ce que cette fiche ne peut pas montrer. Ce qui est sûr et vérifiable est qu'il y en a deux, et qu'une traduction qui écrit « avec » dans les deux cas ==efface une distinction que la langue tenait==, sans qu'on sache encore laquelle.
+L'hébreu a un second mot pour « avec » : *ʿim*. Les deux se remplacent souvent. Un grand dictionnaire propose une nuance : ==*ʾèth* dirait une compagnie plus proche==. Il la voit surtout dans *mé-ʾèth*, « d'auprès de », « de la main même de ».
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 888 fois, contre 10 978 pour son jumeau et 1 049 pour *ʿim*, comptées une par une.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à la seconde entrée אֵת. C'est ce dictionnaire qui trouve *ʾèth* plus proche que *ʿim*.
+- [*Gesenius' Hebrew Grammar*, chapitre 103](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/103), 1910, sur *ʾittō* et *ʾothō*, et sur les livres qui les mêlent.
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume I/J, page 302, à l'entrée *itti*, « avec » : c'est le mot parent.
 
 ## Formes
 

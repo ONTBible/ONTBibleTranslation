@@ -6,21 +6,57 @@
 
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Ce que le mot dit
+## Le verbe des maçons, au Jardin
 
-Deux verbes, deux façons de faire un être humain, et le texte prend soin de ne pas employer le même.
+L'**ʾĀdām** dort. **YHWH** **ʾĔlohīm** a pris de lui un côté, et il a refermé la chair. Puis vient un verbe qu'on n'attendait pas.
 
-Pour l'**ʾĀdām** : *yātsař*, le verbe du potier. On pétrit, on modèle, on donne forme à une matière molle avec les mains. Le mot est celui de l'artisan penché sur son tour.
+> « *Et **YHWH** **ʾĔlohīm** bâtit le côté qu'il avait pris de l'**ʾĀdām** en une **ʾishshāh**.* »
 
-Pour celle qui vient ensuite : ==bānāh== (*bānāh* / בָּנָה). Et ==bānāh==, c'est ==le verbe de l'architecte== — on bâtit une maison, un mur, une ville, un temple. On ne modèle pas : on ==édifie==, avec un plan, en assemblant, pour que cela tienne debout et serve.
+*Wa-yivèn* (וַיִּבֶן), *Genèse* 2:22. C'est *bānāh* (בָּנָה) : ==bâtir==. On l'emploie pour une ville, un mur, une maison.
 
-La différence n'est pas un ornement de style. On pétrit une matière ; on ==bâtit une structure==. Ce que le texte dit en changeant de verbe, c'est que ce qui est fait là n'est pas une seconde fournée de la même pâte : c'est une construction, avec une destination.
+Pour l'**ʾĀdām**, le verbe était *yātsař*, façonner, celui du potier (2:7). Et c'est encore *yātsař* pour les bêtes (2:19). ==Elle est la seule, au Jardin, que le texte dise bâtie.==
 
-Laquelle ? Le texte l'a dit juste avant : *ʿézèř kə-nègdō* — un appui qui fait face. On bâtit ==pour==. Une maison est bâtie pour qu'on y habite, un mur pour qu'il porte ; la **ʾishshāh** est ==bānāh== pour tenir en vis-à-vis de l'**ʾīsh**, ce qu'il ne pouvait pas faire seul et qui manquait au monde — le seul ==loʾ tōv== de toute la page.
+Les langues voisines parlaient un peu ainsi. À Babylone, *banû*, le même verbe, veut dire bâtir une maison, et aussi, pour un dieu, créer les hommes. Mais en hébreu, cet emploi est rare, et l'oreille s'arrête.
 
-Et le matériau dit le reste. Elle n'est pas bâtie de la terre, comme lui, mais ==de lui== : os de ses os, chair de sa chair. Ce n'est pas une origine subordonnée, c'est une ==parenté de substance== — la même que celle qui liait l'**ʾĀdām** à l'*ʾădāmāh*, transposée d'un cran. Chacun est tiré de ce à quoi il est destiné.
+## Bâtie en face
 
-Le corpus emploie ailleurs le même verbe pour ce qu'on dresse afin qu'il dure : les villes de ==Nimřod==, la tour de ==Bāvèl==, le **mizbéaḥ** qu'on relève après les eaux.
+On bâtit toujours pour quelque chose. Le texte vient de dire quoi : « *il n'est pas **tōv** que l'**ʾĀdām** soit seul* » (2:18). Il lui faut « *un appui comme en face de lui* » (*ʿézèř kə-nègdō*).
+
+Elle est tirée de lui, et elle se tient devant lui. Il parle alors pour la première fois : « *celle-ci, cette fois, os de mes os* » (2:23). ==Il a reconnu quelqu'un.==
+
+## Une ville, une tour, un autel
+
+Ce qu'on bâtit ensuite, dans la *Genèse*, raconte presque à soi seul l'histoire.
+
+- [[Qayin]] bâtit une ville, et lui donne le nom de son fils (4:17).
+- [[Noaḥ]], à peine sorti de l'arche, bâtit un autel (8:20).
+- Dans la plaine, des hommes disent : « *allons, bâtissons-nous une ville, et une tour* » (11:4). Ils s'arrêtent de bâtir au verset 8.
+- [[ʾAvřām]] arrive au pays. Il ne bâtit pas de maison. Il bâtit un autel, puis un autre, puis un autre (12:7, 12:8, 13:18).
+
+Regarde les deux derniers côte à côte. Les uns bâtissent pour se faire un nom et rester. L'autre dresse quelques pierres, et repart sous sa tente. Il en bâtira encore un, le jour où il monte avec son fils (22:9).
+
+## « Peut-être serai-je bâtie »
+
+[[Sarai|Sāřay]] n'a pas d'enfant. Elle dit à [[ʾAvřām]] d'aller vers sa **shifḥāh** : « *peut-être serai-je bâtie par elle* » (*ʾūlay ʾibbānèh mimmènnāh*, *Genèse* 16:2). Řāḥél dira le même mot, plus tard (30:3).
+
+Les traductions écrivent « avoir des enfants ». Mais le mot est là : ==être bâtie==, comme un mur auquel il manque ses pierres.
+
+L'hébreu y entend peut-être autre chose encore. *Bānāh*, bâtir ; *bén*, le fils ; *bath*, la fille ; *bayith*, la maison : les mots sonnent ensemble. Les savants ne sont pas sûrs qu'ils soient parents. Les gens de Bethléem, eux, jouaient avec. À la porte de la ville, ils bénissent la femme qui arrive :
+
+> « *Que **YHWH** donne à la femme qui entre dans ta maison d'être comme Řāḥél et comme Léʾāh, qui à elles deux ont bâti la maison de Yisřāʾél.* »
+
+C'est *Ruth* 4:11. ==Deux femmes, deux sœurs rivales. Et on dit d'elles ce qu'on dit des grands bâtisseurs.==
+
+## Voir aussi
+
+*bayith*, la maison. *bath*, la fille. **ʾishshāh**. *mizbéaḥ*, l'autel. *yātsař*, façonner.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Environ 375 emplois, dont 16 dans la *Genèse*, lus un par un.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées בנה et בן : bâtir une ville, un autel, une maison ; et, au passif, « être bâtie » pour une femme qui obtient des enfants. Le lien entre *bén*, fils, et *bānāh*, bâtir, y est donné comme incertain ; [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987 le juge probable.
+- [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), Chicago, volume B, p. 83-90, au mot *banû* : bâtir une maison, engendrer, créer, dit d'un dieu qui fait les hommes.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 283 emplois : *oikodomeō*, « bâtir une maison », 259 fois. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
 
 ## Formes
 

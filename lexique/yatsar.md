@@ -9,17 +9,42 @@
 
 ## Ce que le mot dit
 
-Un potier à son tour. Il prend la motte, il la centre, il l'ouvre avec les pouces, il monte les parois. Ses mains sont dans la matière du début à la fin, et ce qu'il obtient dépend de ce qu'il a senti sous ses doigts. Le verbe pour ce travail est ==yātsař== (*yātsař* / יָצַר).
+Yiřməyāhū descend à la maison du potier. L'homme travaille à son tour. Le vase qu'il fait se gâte dans sa main. Il ne jette pas l'argile : « *il en refit un autre vase, comme il lui semblait bon* » (Jérémie 18:3-4).
 
-Le corpus l'emploie pour l'artisan, et il l'emploie pour ce que **YHWH** **ʾĔlohīm** fait de l'**ʾĀdām**. Ce n'est pas une image pieuse : c'est ==le même mot==, avec la même matière nommée — la poussière du sol.
+L'artisan de cette scène s'appelle *yōtsér*, le potier, et ce nom vient de notre verbe : *yātsař* (יָצַר), ==façonner==, donner une forme avec ses mains.
 
-Ce qui fait toute la distance avec le chapitre précédent. Là, **ʾĔlohīm** **ʾāmař** et cela est ; il ordonne un monde depuis une souveraineté sans visage, sans jamais toucher quoi que ce soit. Ici, il ==se met à genoux dans la terre==. Il pétrit. Il approche son visage. Il souffle dans des narines. Le même, dans une tout autre proximité — et le texte accole alors les deux noms, **YHWH** **ʾĔlohīm**, pour qu'on ne croie pas à deux dieux.
+## L'homme façonné
 
-Le verbe suppose toujours ==une matière première==, et c'est ce qui l'oppose exactement à **bāřāʾ**, dont le corpus ne dit jamais avec quoi. On ==yātsař== *de* quelque chose. On **bāřāʾ** sans que la question se pose.
+« *Et **YHWH** **ʾĔlohīm** façonna l'**ʾĀdām**, poussière prise de l'**ʾădāmāh**, et il souffla dans ses narines un souffle de vie* » (Genèse 2:7).
 
-Il faut aussi le tenir à distance de **bānāh**, le verbe de l'architecte, employé pour la **ʾishshāh**. On ne pétrit pas une structure : on l'édifie. Trois verbes, trois gestes, et le texte choisit à chaque fois — l'**ʾĀdām** est modelé, la **ʾishshāh** est bâtie, et les deux sont **bāřāʾ** en tant qu'ils entrent dans l'ordre.
+Le verbe est celui du potier, et la matière est nommée. Au premier chapitre, **ʾĔlohīm** parlait, et les choses étaient. Ici, il s'approche assez pour souffler dans un visage. Les bêtes sont façonnées elles aussi, de la même **ʾădāmāh** (Genèse 2:19).
 
-Le mot reviendra chez les **nəvīʾīm** avec toute sa charge : un peuple entre les mains de celui qui l'a ==yātsař==, comme l'argile dans la main du potier — qui peut reprendre ce qui rate et remonter la pièce. L'image n'est pas une menace. Elle dit que rien n'est fini tant que la main est là.
+==Façonné de terre, l'homme n'est pas fait d'autre chose que le monde qui l'entoure.==
+
+## Trois verbes pour faire
+
+- **bāřāʾ**, ==créer== : le texte ne dit pas avec quoi. Son sujet est toujours **ʾĔlohīm**.
+- *yātsař*, ==façonner== : le geste du potier, qui donne une forme.
+- **bānāh**, ==bâtir== : le geste du maçon. C'est lui que le texte choisit pour la **ʾishshāh** (Genèse 2:22).
+
+Il ne faut pas en faire des cases fermées. Un même verset met les deux premiers côte à côte : « *je façonne la **ʾōř** et je crée le **ḥoshèkh*** » (Ésaïe 45:7). La lumière n'est pas une argile, et pourtant elle est « façonnée ». L'été et l'hiver le sont aussi (Psaumes 74:17).
+
+## Façonner un projet
+
+On façonne aussi en pensée. Le nom *yétsèř*, de la même racine, désigne ce que le **lév** de l'homme fabrique au-dedans : « *tout le yétsèř des pensées de son **lév** n'était que **řaʿ**, tout le jour* » (Genèse 6:5). ==Le cœur aussi est un atelier.==
+
+## Dans la main du potier
+
+« *Comme l'argile dans la main du potier, ainsi vous êtes dans ma main, maison de Yisřāʾél* » (Jérémie 18:6). La parole avertit : le potier peut défaire. Elle laisse aussi une porte ouverte, puisque le vase raté a été ==repris==, et non jeté.
+
+Yəshaʿyāhū en rit : l'argile va-t-elle dire à celui qui la façonne « *que fais-tu ?* » (Ésaïe 45:9). Et plus loin, il en fait une prière : « *nous sommes l'argile, et toi, tu es notre potier* » (Ésaïe 64:7 (64:8)).
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y paraît 62 fois, et 36 fois sous la forme *yōtsér*, celui qui façonne.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יָצַר : le potier d'abord, puis Dieu qui façonne, et enfin les projets qu'on forme.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la racine יצר : en phénicien le mot veut dire « potier », et l'akkadien *eṣēru*, « dessiner », est de la même famille.
+- [*The Assyrian Dictionary* de l'université de Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume E, page 346 : *eṣēru*, « tracer, dessiner ».
 
 ## Formes
 

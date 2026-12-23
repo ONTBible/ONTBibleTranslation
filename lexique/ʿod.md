@@ -7,60 +7,43 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *d* : il s'entend, même à la fin du mot.
 
-## Ce que le mot dit
+## Cela continue
 
-*ʿŌd* (*ʿōd* / עוֹד) dit ==que ça continue==. Selon la phrase : encore, toujours,
-de nouveau, en plus.
-C'est un petit mot ordinaire, et cette fiche ne lui prêtera pas de mystère.
-==Le français le rend sans perte== avec « encore ». Ce qu'il faut savoir tient en
-un point, et c'est ce qui arrive quand on le nie.
+« *Je suis Yōséf. Mon père est-il ʿōd vivant ?* » (*Genèse* 45:3). Voilà le mot. *ʿŌd* (*ʿōd* / עוֹד) dit ==que cela continue== : encore, toujours, de nouveau. Le français le rend bien.
 
-### Nié, il ferme
+Ce qu'il faut voir, c'est ce qui se passe quand on lui met une négation.
 
-Voici le point. Sous la négation — *loʾ ʿōd* —, le mot ne dit pas « pas encore ».
-Il dit ==plus jamais==. La continuation qu'il portait devient ==une porte
-close==.
+## Avec *loʾ*, une porte se ferme
 
-Et le corpus s'en sert pour poser l'engagement le plus large qu'il ait énoncé
-jusque-là. Après les eaux, **ʾĔlohīm** établit sa **Bəřīth** avec [[Noaḥ]] et
-avec tout ce qui vit, et la clause est celle-ci :
+*Loʾ… ʿōd* ne veut pas dire « pas encore ». Il veut dire « ==ne… plus== ». Moshèh, à cent vingt ans, dit : « *je ne peux plus sortir et entrer* » (*Deutéronome* 31:2).
 
-> « *wə-loʾ ʿōd* » — « *et ==jamais plus== toute chair ne sera tranchée par les eaux du
-> **mabbūl*** ».
+Les grandes promesses se bâtissent avec ces deux petits mots. Après les eaux, **ʾĔlohīm** dit à [[Noaḥ]] : « *toute chair ne sera plus retranchée par les eaux du **mabbūl**, et il n'y aura plus de **mabbūl** pour détruire l'**ʾèřèts*** » (*wə-loʾ yihyèh ʿōd mabbūl* / וְלֹא יִהְיֶה עוֹד מַבּוּל, *Genèse* 9:11). ==Deux fois *loʾ… ʿōd* dans un seul verset==, et une troisième quatre versets plus loin.
 
-Tout tient dans ce petit mot. ==Ce n'est pas une promesse d'améliorer les
-choses== : c'est la déclaration qu'une chose ==n'aura plus lieu==. Le mot de la
-continuation, retourné, devient le mot de l'irrévocable.
+Le même tour change un nom : « *on n'appellera plus ton **shém** [[ʾAvřām]], ton **shém** sera [[ʾAvřāhām]]* » (17:5). Et Yəshaʿyāhū s'en sert pour les armes : « *un **gōy** ne lèvera plus l'épée contre un **gōy**, et ils n'apprendront plus la guerre* » (*Ésaïe* 2:4).
 
-Retenez-le, parce que le corpus y reviendra : quand un texte hébreu veut fermer
-définitivement quelque chose, c'est souvent ce mot-là qu'il emploie.
+## Sans négation, ce qui dure
 
-### Affirmé, il tient une position
+Juste avant la promesse à [[Noaḥ]], **YHWH** se parle à lui-même. Il dit deux fois *loʾ… ʿōd* : je ne frapperai plus (8:21). Puis il retourne le mot :
 
-L'autre emploi est aussi discret et vaut d'être vu.
+> « *ʿOd tous les jours de l'**ʾèřèts**, semailles et moisson, froid et chaleur, été et hiver, jour et nuit ne cesseront pas* » (*Genèse* 8:22).
 
-Les **ʾīsh** se détournent et vont vers [[Sedom|Sədom]]. Et le texte note :
-« *wə-ʾAvřāhām ʿōdènnū ʿoméd lifné YHWH* » — « *==et [[ʾAvřāhām]] était encore debout
-devant **YHWH**==* ».
+==Tant que dure la Terre.== D'un verset à l'autre, le petit mot a fermé la porte aux eaux et l'a ouverte aux saisons.
 
-Le mot ne fait rien d'autre que dire ==qu'il n'a pas bougé==. Mais c'est
-exactement ce que le verset a à dire : les autres partent, lui reste. Toute
-l'intercession qui suit — cinquante, quarante-cinq, quarante, jusqu'à dix —
-tient sur cette immobilité, et le narrateur la marque d'un mot de trois lettres.
+## Celui qui est encore là
 
-Le même mot scande d'ailleurs les reprises : [[ʾAvřāhām]] *ajouta encore* de
-parler, et *encore*, et *encore*. ==La persistance est dans le vocabulaire avant
-d'être dans le récit.==
+Trois visiteurs quittent [[ʾAvřāhām]] et prennent la route de [[Sedom|Sədom]]. Le texte note : « *et [[ʾAvřāhām]] était ʿōd debout devant **YHWH*** » (*wə-ʾAvřāhām ʿōdènnū ʿoméd lifné YHWH* / וְאַבְרָהָם עוֹדֶנּוּ עֹמֵד לִפְנֵי יְהוָה, *Genèse* 18:22). ==Il n'a pas bougé.== Toute la discussion qui suit, de cinquante jusqu'à dix, tient sur cet homme resté là.
 
-## Ce sur quoi cette fiche repose
-
-*Bə-řéʾshīth* 8 pour *wə-loʾ ʿōd* dans la **Bəřīth** noachide, *Bə-řéʾshīth* 18 pour
-[[ʾAvřāhām]] debout et pour les reprises de l'intercession.
+Un vieux commentaire juif rapporte une chose surprenante. Selon Rabbi Simon, les scribes ont corrigé ce verset : à l'origine, c'est **YHWH** qui était encore debout devant [[ʾAvřāhām]] et qui l'attendait. Nos manuscrits n'ont que la phrase qu'on vient de lire. Mais ==quelqu'un, il y a très longtemps, trouvait déjà ce « encore » plein de sens==.
 
 ## Voir aussi
 
-**bəřīth**, que ce mot vient fermer. *ʿad*, son voisin d'une lettre. **ʿōlām**, la
-durée que la **bəřīth** traverse.
+**bəřīth**, l'engagement que *loʾ… ʿōd* scelle après les eaux. *ʿad*, « jusqu'à », son voisin d'une lettre. *loʾ*, la négation.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 488 emplois, dont 54 dans la *Genèse*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עוֹד. C'est d'abord un nom, « le fait de continuer », devenu un adverbe : « encore, de nouveau, en plus ».
+- [*Bəřéshīth Rabbah* 49:7](https://www.sefaria.org/Bereishit_Rabbah.49.7), pour la parole de Rabbi Simon sur *Genèse* 18:22.
 
 ## Formes
 

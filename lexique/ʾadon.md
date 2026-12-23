@@ -7,53 +7,59 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le mot qu'on a dans la bouche tous les jours
+## Le mot du serviteur
 
-Un serviteur part vers un pays lointain avec dix chameaux qui ne sont pas à lui. Arrivé au puits, il ne prononce pas le nom de celui qui l'envoie. Il dit ==*ʾădonī*== — mon maître — et il le redira ==vingt-quatre fois dans le même chapitre== (*Genèse* 24). Personne ne lui demande de préciser. Le mot suffit, parce qu'==un homme n'a qu'un *ʾādōn*== : celui sous la décision de qui il se tient.
+Un serviteur part au loin avec dix chameaux de son maître. Au puits, il prie, il parle, il raconte. Et un mot revient sans cesse dans sa bouche : ==*ʾădonī*, mon maître== (Genèse 24). Il le dit dix-neuf fois dans le chapitre.
 
-C'est là ce que le mot dit, et il ne dit rien de plus. Non pas un rang dans une échelle, non pas une dignité : ==celui dont la parole décide==, et de quoi. Ses bêtes, sa tente, son grain, sa maison. On est *son* serviteur, *sa* **ʾishshāh**, *son* fils — et le possessif n'est pas une politesse, ==c'est l'information même==.
+Le mot dit ==de qui l'on dépend==. Celui qui décide, pour des bêtes, une maison, un voyage. C'est pourquoi il va presque toujours avec un possessif : *mon* maître, *son* maître, *ton* maître.
 
-Le corpus le met dans toutes les bouches, et jamais dans la même situation.
+## Dans toutes les bouches
 
-[[Sāřāh]] rit en elle-même derrière la tente et formule : « *et mon maître est vieux* » (*Genèse* 18:12). Elle parle d'[[ʾAvřāhām]], son **ʾīsh**, et elle l'appelle *ʾădonī* — dans la phrase la plus intime du chapitre.
+[[Sāřāh]] rit en elle-même : « *Et mon* ʾādōn *est vieux* » (Genèse 18:12). Elle parle de son mari.
 
-Les fils de [[Ḥet|Ḥéth]], à la porte de la ville, disent *ʾădonī* à [[ʾAvřāhām]] pour lui vendre un tombeau (*Genèse* 23:6). Ils négocient : le mot ouvre la négociation, il ne la clôt pas.
+Les fils de [[Ḥet|Ḥéth]] disent *ʾădonī* à [[ʾAvřāhām]], qui leur demande un tombeau (Genèse 23:6). Ils ne lui obéissent pas. C'est ainsi qu'on parle à quelqu'un qu'on respecte.
 
-Et en [[Mitsřayim]], un homme vendu par ses frères a un *ʾādōn* qui l'achète. Jeté en prison, il n'en change pas pour autant : c'est ==son *ʾādōn*== qui l'y a mis (*Genèse* 39:20), et les murs ne rompent pas le rapport. L'hébreu écrit là *ʾădoné* — ==un pluriel pour un seul homme== : la forme de déférence ==ne se réserve donc pas au divin==, et il faut le savoir avant de lire la section suivante. Bien plus tard, ces mêmes frères se tiendront devant l'homme qui tient le grain et ne sauront dire que *ʾădonī*, treize fois en un chapitre (*Genèse* 44), ==sans savoir à qui ils le disent==.
+Bien plus tard, Yəhūdāh plaide devant l'homme qui tient le blé de [[Mitsřayim]]. Il dit *ʾădonī* neuf fois (Genèse 44:16-34). ==Il ne sait pas qu'il parle à son frère.==
 
-## Le mot nu, et où il paraît
+## Un pluriel pour un seul homme
 
-Presque toujours il porte un possessif. La forme ==nue== — *ʾādōn*, sans « mon », sans « son » — ne paraît que deux fois dans *Bə-řéʾshīth*, et les deux fois dans la même bouche, à deux versets d'écart (*Genèse* 45:8-9) : *lə-ʾādōn lə-khol béthō*, ==*ʾādōn* pour toute sa maison==. C'est cohérent. ==On ne devient pas « maître » en général==, on l'est de quelque chose et pour quelqu'un. Le mot ne se détache du possessif qu'au moment précis où un homme est ==installé== sur une maison entière.
+Yōséf est jeté en prison par *ʾădoné Yōséf* (Genèse 39:20). Le mot est au pluriel : « les maîtres de Yōséf ». Or il n'en a qu'un.
 
-## Trois voyelles sous le même noun
+L'hébreu met volontiers ce mot au pluriel pour marquer le rang. Ésaïe annonce de même « *la main de maîtres dur* » (19:4) : le nom est au pluriel, l'adjectif au singulier. ==Le pluriel d'honneur n'est donc pas réservé à Dieu.== Un homme puissant y a droit aussi.
 
-Le texte consonantique écrit quatre lettres : אדני. Il en fait ==trois mots différents==, et rien dans les consonnes ne les sépare — seule la voyelle sous le noun :
+## Le mot tout nu
 
-- ==hireq== — אֲדֹנִי, *ʾădonī* : mon maître, ==un seul==. C'est le mot de tous les jours.
-- ==pathaḥ== — אֲדֹנַי, *ʾădonāy* : mes maîtres, ==plusieurs==. [[Lōt]] le dit aux deux **malʾākhīm** debout devant sa porte (*Genèse* 19:2).
-- ==qamets== — אֲדֹנָי, **ʾĂdonāy** : ==le titre, et il ne se dit à personne d'autre==.
+Presque toujours, le mot est tenu par un autre. Seul, il est rare : quinze fois dans la Bible.
 
-Voilà ce que cette fiche existe pour montrer. **ʾĂdonāy** n'est pas un nom tombé des *shāmayim* : c'est ==ce mot-ci==, le mot du maître de maison, porté à une forme qu'on réserve. Le possessif y est toujours — *mon* maître — et il n'a pas disparu en montant. Ce qui a changé, c'est ==à qui il s'adresse==.
+Dans la *Genèse*, il n'est seul que dans la bouche de Yōséf, deux versets de suite : « *un* ʾādōn *pour toute sa maison* », « *un* ʾādōn *pour tout* [[Mitsřayim]] » (45:8-9). Ailleurs, des orgueilleux demandent : « *Qui est maître sur nous ?* » (Psaume 12:5).
 
-Une prudence, parce qu'elle est due : ==les points-voyelles sont tardifs==. Ils notent une lecture reçue, non le squelette consonantique lui-même. Ce que la distinction donne est donc ==la façon dont on lisait==, et c'est déjà beaucoup — mais ce n'est pas la lettre.
+Et avec l'article, *hā-ʾādōn*, « le Maître », c'est **YHWH** (Exode 23:17 ; Malachie 3:1). Josué l'appelle « l'ʾādōn *de toute* l'**ʾèřèts** » (3:11).
 
-## Là où le texte ne tranche pas
+## Mêmes lettres, trois lectures
 
-Il y a un endroit où les trois se touchent, et c'est le chapitre que l'ONT a déjà refusé de résoudre.
+Les consonnes אדני se lisent de trois façons. Seule change la voyelle sous le *n* :
 
-En *Genèse* 18:3, [[ʾAvřāhām]] voit trois **ʾīsh** debout près de lui et s'adresse à eux — ou à l'un d'eux, ou à **YHWH** dont la présence vient d'être signalée. Il dit אֲדֹנָי, ==avec les voyelles du titre==. Et le témoin hébreu, lui, range le mot sous ==l'entrée ordinaire==, non sous le titre : il lit « mon maître », adressé à un hôte.
+- אֲדֹנִי, *ʾădonī* : mon maître, un seul. C'est le mot de tous les jours ;
+- אֲדֹנַי, *ʾădonay* : mes maîtres, plusieurs. [[Lōt]] le dit à ses deux visiteurs (Genèse 19:2) ;
+- אֲדֹנָי, **ʾĂdonāy** : le titre qu'on garde pour **YHWH**.
 
-Un chapitre plus loin, [[Lōt]] dit les mêmes consonnes à deux **malʾākhīm**, cette fois ==avec le pathaḥ== : mes maîtres, au pluriel, et le témoin range aussi sous l'ordinaire. Puis, plus loin dans le même chapitre, il les redit ==avec le qamets== — et le témoin range cette fois sous le titre.
+==**ʾĂdonāy** vient donc du mot du serviteur.== Les points des voyelles ont été ajoutés bien après les consonnes, par les gardiens de la lecture. Ils ont noté ainsi quand le maître est un homme, et quand c'est Dieu.
 
-==Le même mot, les mêmes voyelles, deux entrées différentes.== En 18:3 le qamets est rangé sous l'ordinaire ; en 19:18 le même qamets est rangé sous le titre. ==Ce n'est donc pas la graphie qui décide== — c'est ce qu'on a jugé de la scène.
+## Là où l'on hésite
 
-La glose verrouillée de *Bə-řéʾshīth* 18 le disait déjà : « *le texte ne résout pas* ». Le témoin ne le résout pas davantage — ==il hésite exactement là où l'ONT hésite==.
+Trois hommes se tiennent devant [[ʾAvřāhām]]. Il court vers eux et dit אֲדֹנָי, avec les voyelles du titre (Genèse 18:3). Parle-t-il à **YHWH**, qui vient de se montrer au premier verset ? Ou à un voyageur, par politesse ?
+
+[[Lōt]] pose la même question au chapitre suivant : « mes maîtres » en 19:2, et les voyelles du titre en 19:18. Les dictionnaires eux-mêmes disent leur doute sur ces trois versets. ==L'ONT ne tranche pas.==
 
 ## Voir aussi
 
-Ce que ce mot devient : **ʾĂdonāy**, le titre — et sa fiche porte ce qui arrivera à la lecture du Nom au Second Temple.
+**ʾĂdonāy**, ce que ce mot est devenu.
 
-Les autres façons de nommer, qui ne disent pas la même chose : **ʾÉl** est la place au sommet de l'ordre, **ʾĔlohīm** la puissance qui ordonne, **YHWH** le nom propre de la **Bəřīth**. *ʾĀdōn* n'est aucune des trois : ==il dit un rapport==, et un rapport peut lier deux hommes.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 328 fois, dont 72 dans la *Genèse*, comptées une par une.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אָדוֹן. Pour eux, les trois pointages servent à distinguer Dieu des hommes. Ils disent leur doute sur Genèse 18:3, 19:2 et 19:18.
+- [*Gesenius' Hebrew Grammar*, chapitre 124](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/124), 1910, pour le pluriel d'honneur, avec Ésaïe 19:4 et Genèse 42:30.
 
 ## Formes
 

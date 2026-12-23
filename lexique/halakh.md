@@ -9,21 +9,34 @@
 
 ## Ce que le mot dit
 
-*Hālakh* (הָלַךְ) veut dire ==marcher, aller==. C'est le verbe du déplacement ordinaire, et l'un des plus fréquents du corpus.
+*Hālakh* (הָלַךְ), c'est ==marcher, aller==. Le verbe revient plus de 1500 fois. On y trouve les bergers, les armées, les fuyards, et le départ d'[[ʾAvram|ʾAvřām]] : « *Va-t'en de ton pays* » (*lèkh-ləkhā mé-ʾařtsəkhā* / לֶךְ־לְךָ מֵאַרְצְךָ), Genèse 12:1.
 
-## La forme qui change tout
+## Se promener, aller et venir
 
-L'hébreu peut fléchir ce verbe en ==hitpael==, la forme réflexive-intensive. Il donne alors *hithhallékh* — et le sens se déplace de façon décisive. Ce n'est plus « aller quelque part ». C'est ==marcher de façon continue, habituelle, sans destination==. Une marche qui est un ==état== et non un trajet.
+L'hébreu peut plier ce verbe d'une autre façon : *hithhallékh* (הִתְהַלֵּךְ). Le sens change un peu. On ne va plus d'un point à un autre, ==on va et vient, on se promène, on vit là==. Cette forme paraît 64 fois.
 
-## Ce que le corpus en fait
+- **YHWH** **ʾĔlohīm** se promène dans le Jardin, au souffle du jour (*mithhallékh ba-gān* / מִתְהַלֵּךְ בַּגָּן), Genèse 3:8.
+- [[ʾAvram|ʾAvřām]] reçoit l'ordre de parcourir le pays en long et en large, parce qu'il sera à lui (Genèse 13:17).
+- **Ha-sātān** revient « *de rôder sur l'***ʾèřèts** *et de s'y promener* » (Job 1:7).
+- **YHWH** va et vient au milieu du camp, et c'est pourquoi le camp doit rester propre (Deutéronome 23:15 (23:14)).
 
-Deux hommes seulement sont dits *hithhallékh* avec **ʾĔlohīm** : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] et [[Noaḥ]]. Et il faut voir ce que la forme dit d'eux. Elle ne dit pas qu'ils ==sont allés vers== **ʾĔlohīm**, comme on va vers un lieu. Elle dit qu'ils ==marchaient avec==, de façon durable — que leur vie entière était ce compagnonnage, non un épisode.
+## Marcher avec ʾĔlohīm
 
-Pour l'un des deux, la phrase se termine autrement que pour tous les autres hommes de sa généalogie : là où chacun ==*wa-yāmoth*==, il n'est simplement plus là. Le corpus ne dit pas ce qui s'est passé, et la fiche ne le dit pas non plus.
+Deux hommes seulement sont dits *hithhallékh* avec **ʾĔlohīm** : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] (Genèse 5:22 et 5:24) et [[Noaḥ]] (Genèse 6:9).
 
-## Ce sur quoi cette fiche repose
+La phrase ne dit pas qu'ils sont allés le trouver. Elle dit qu'ils ont vécu à ses côtés, un jour après l'autre, comme on marche avec un ami. Pour Ḥănōkh, le texte compte trois cents ans.
 
-*Genèse* 5:22-24 et 6:9 .
+Sa vie se termine autrement que celle des autres. Dans cette liste, chaque notice finit par le même mot, *wa-yāmoth*, « et il mourut ». Pour lui on lit : « *et il ne fut plus là, car* **ʾĔlohīm** *l'avait pris* » (*wə-ʾénènnū kī lāqaḥ ʾothō ʾĔlohīm* / וְאֵינֶנּוּ כִּי לָקַח אֹתוֹ אֱלֹהִים), Genèse 5:24. ==Le texte n'explique pas ce qui s'est passé.==
+
+## Marcher devant
+
+[[ʾAvram|ʾAvřām]], lui, entend une phrase voisine : « *Marche devant moi, et sois entier* » (*hithhallékh ləfānay wè-hyéh thāmīm* / הִתְהַלֵּךְ לְפָנַי וֶהְיֵה תָמִים), Genèse 17:1. C'est la même marche de tous les jours, et cette fois sous le regard de **YHWH**.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les emplois du verbe et les 64 *hithhallékh* y sont comptés un par un.
+- [*Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/54), éditée par Kautzsch et traduite par Cowley, paragraphe 54, lettre *f* : *hithhallékh* veut dire se promener, aller et venir pour soi (en latin *ambulare*).
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée הָלַךְ.
 
 ## Formes
 

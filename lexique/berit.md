@@ -8,19 +8,66 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Ce que le mot dit
+## Une nuit, entre les morceaux
 
-Deux hommes s'engagent l'un envers l'autre. On amène des bêtes, on les fend en deux dans la longueur, on dispose les moitiés face à face, et l'on passe entre les morceaux. Le geste ne demande pas d'explication : celui qui passe là dit, sans un mot, *que je devienne comme ces bêtes si je ne tiens pas*. C'est ainsi qu'on ==coupe== une ==bəřīth== (*bəřīth* / בְּרִית) — le verbe hébreu est *kāřath*, couper, et il n'a jamais été remplacé.
+[[ʾAvřām]] demande : comment saurai-je ? On lui répond d'aller chercher des bêtes. Il les fend par le milieu, et pose chaque moitié en face de l'autre. Les rapaces descendent ; il les chasse. Puis le soir vient, et une **tařdémāh** tombe sur lui.
 
-Retiens la scène, parce qu'elle éclaire ce que le corpus en fait.
+> « *Et voici : une fournaise fumante et une torche de feu, qui passa entre ces morceaux. Ce jour-là, **YHWH** conclut avec ʾAvřām une **bəřīth**.* »
 
-==ʾAvřām== prépare les bêtes, les fend, écarte les rapaces jusqu'au soir. Puis un sommeil profond tombe sur lui, et ce qui passe entre les morceaux dans l'obscurité — un four fumant, une torche de feu — n'est pas lui. Il ne passe pas. ==Il regarde.== L'engagement est pris ==d'un seul côté==, et c'est ce que le récit voulait montrer : la ==bəřīth== n'est pas un contrat entre deux parties qui se doivent réciproquement quelque chose.
+C'est *Genèse* 15:17-18. L'hébreu ne dit pas « conclure ». Il dit ==*kāřath*, couper==. On coupe une **bəřīth** (*bəřīth* / בְּרִית), et cette nuit-là on voit pourquoi.
 
-Le mot que nous mettons dessus, « alliance », traîne l'idée d'un accord négocié entre puissances. Rien de tel ici. Avec ==Noaḥ==, après les eaux, **ʾĔlohīm** seul s'engage — et ==Noaḥ== n'est même pas invité à promettre quoi que ce soit. Le texte emploie d'ailleurs un autre verbe à cet endroit : non plus *kāřath*, couper, mais *méqīm*, de *qūm* — ==faire se tenir debout==. L'alliance ne se conclut pas, elle ==est dressée==, comme on dresse un mât. Elle tient par la parole de celui qui la pose, et par elle seule.
+Que veut dire ce passage entre les moitiés ? La *Genèse* ne l'explique pas. *Jérémie* 34:18-20 aide à comprendre. Des gens ont coupé un jeune taureau en deux et sont passés entre ses morceaux, puis ils n'ont pas tenu parole. Alors ==ils seront comme le taureau==. Celui qui passe là engage sa vie.
 
-Ce que ça change pour lire la suite : une ==bəřīth== n'est pas une condition. Ce n'est pas « si tu fais ceci, j'accorde cela ». C'est ==une structure==, posée, à l'intérieur de laquelle on se met à vivre — et qui ne dépend pas de la performance de celui qui l'habite. Le signe qui l'accompagne le confirme : l'arc dans la nuée n'est pas un rappel destiné aux hommes. Le texte dit que **YHWH** le verra et se souviendra. Le signe est pour lui.
+Or [[ʾAvřām]] ne passe pas. Le feu passe, et lui regarde. L'ONT y lit un engagement pris ==d'un seul côté==.
 
-De là vient tout le reste du vocabulaire de fidélité — le **ḥèsèd**, la loyauté qu'on doit à l'intérieur d'un lien ; l'**ʾĕmūnāh**, la fidélité qui tient dans la durée. Aucun de ces mots n'a de sens hors d'une ==bəřīth==. Ils décrivent comment on se tient dans une structure qu'un autre a dressée.
+## Des gens qui se lient
+
+La **bəřīth** n'est pourtant pas réservée à Dieu. Les hommes en coupent entre eux.
+
+- [[ʾAvřāhām]] et le roi ʾĂvīmèlèkh, pour un puits (*Genèse* 21:27-32).
+- [[Yitsḥaq|Yitsḥāq]] et le même royaume, et l'on mange et l'on boit ensemble (26:28-30).
+- Yəhōnāthān, fils de roi, et Dāwid, le berger : « *parce qu'il l'aimait comme son propre **nèfèsh*** » (*1 Samuel* 18:3). Il ôte son manteau et le lui donne, avec son épée et son arc.
+- Un homme et la femme de sa jeunesse, « *ta compagne, la femme de ta **bəřīth*** » (*Malachie* 2:14).
+
+==C'est une parole donnée qui change ce qu'on est l'un pour l'autre.== Après, on peut trahir. On ne peut plus être des étrangers.
+
+Notre mot « alliance » n'est pas mauvais, si l'on pense à l'anneau. Il égare si l'on pense à deux puissances qui négocient.
+
+## Celle qui tient debout
+
+Pour [[Noaḥ]], le verbe change. **ʾĔlohīm** ne dit pas « couper ». Il dit : « *je ferai tenir debout ma **bəřīth*** » (*hăqimothī*, de **qūm**, *Genèse* 6:18, 9:11). Puis il la donne, à lui, à ses fils, et à toutes les bêtes sorties de l'arche (9:9-10).
+
+On ne demande à [[Noaḥ]] aucune promesse en retour. Et le signe n'est pas pour lui.
+
+> « *L'arc sera dans le nuage, et je le verrai, pour me souvenir de la **bəřīth** de **ʿōlām**.* »
+
+C'est *Genèse* 9:16, et c'est **ʾĔlohīm** qui parle. Quand il pleut, nous levons les yeux vers l'arc. ==Le texte dit que quelqu'un d'autre le regarde.==
+
+## Donnée, et gardée
+
+Est-elle toujours sans condition ? Non. Avec [[ʾAvřāhām]], l'incirconcis « *a rompu ma **bəřīth*** » (*Genèse* 17:14). Au Sinaï, il y a un « si » : « *si vous écoutez ma voix et si vous gardez ma **bəřīth*** » (*Exode* 19:5). Le peuple répond qu'il fera tout, et l'on jette sur lui le sang (24:7-8).
+
+L'une est donnée, l'autre demande d'être gardée. ==Mais dans les deux cas, c'est **YHWH** qui commence.==
+
+Et quand elle est rompue, il ne s'en va pas. Il en annonce une autre : « *des jours viennent […] où je couperai avec la maison de Yisřāʾél et avec la maison de Yəhūdāh une **bəřīth** neuve* ». Où sera-t-elle écrite ? « *Sur leur **lév*** » (*Jérémie* 31:31, 33).
+
+Un autre l'a dit avec des montagnes : « *les montagnes peuvent s'écarter, […] ma **bəřīth** de **shālōm** ne chancellera pas* » (*Ésaïe* 54:10).
+
+## D'où vient le mot ?
+
+On ne le sait pas. Certains le rattachent à un mot akkadien pour le lien, d'autres à la préposition « entre », d'autres à un verbe « manger », à cause du repas. Aucune explication ne s'est imposée.
+
+Les traducteurs grecs ont pris *diathēkē*. Dans le grec de tous les jours, c'est un testament : ==ce qu'un seul décide, et que les autres reçoivent==. Nos Bibles en gardent la trace, quand elles disent « Nouveau Testament ».
+
+## Voir aussi
+
+**qūm**, se tenir debout. **ḥèsèd**, la fidélité de ceux qui sont liés. **ʾĕmūnāh**, ce sur quoi on s'appuie. **mīlāh**, un de ses signes. *bén*, « entre », le mot qui l'accompagne.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît environ 285 fois.
+- [Paul Sanders et Michaël van der Meer, « *Bərīt* », *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/brith/), 2025 : l'origine discutée du mot, avec chaque hypothèse et ce qu'on lui objecte ; *kāřath* 78 fois et *héqīm* 14 fois ; *diathēkē* dans plus de 95 % des cas, et son sens de testament en grec courant.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée ברית : pacte entre hommes, entre peuples, entre Dieu et les hommes ; et le renvoi à *Jérémie* 34:18 pour le geste.
 
 ## Formes
 

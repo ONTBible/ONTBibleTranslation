@@ -9,16 +9,30 @@
 
 ## Le shém
 
-(*Səfāř* / סְפָר) — probablement un ==port de l'Arabie du Sud==, l'actuel Zafar ou Dhofar, à Oman.
+(*Səfāř* / סְפָר) — un lieu d'Arabie du Sud. ==On ne sait pas ce que son nom voulait dire==, et l'on ne sait pas non plus où il était exactement.
 
 ## Ce que le corpus en fait
 
-Il ne désigne pas un peuple mais ==une borne==.
+Il n'est nommé qu'une seule fois, et c'est pour dire jusqu'où va une famille.
 
-Le texte dit que l'habitation des fils de [[Yoqtān]] allait ==depuis Méshāʾ jusqu'à Sefar, la montagne de l'orient==. C'est la formule de la limite : ==aussi loin que va cette maison==. Comme [[Leshaʿ|Lāshaʿ]] ferme la frontière kənaʿănī et [[Tīřās]] l'expansion de [[Yafet|Yèfèth]], ==Sefar== ferme ici la péninsule. Le chapitre borne chaque maison, et il le fait toujours de la même manière : ==par un nom qu'on ne reverra pas==.
+[[Yoqtān]] a treize fils, et le texte donne la limite de leur pays : « *leur habitation allait de Méshāʾ, en allant vers Səfāř, la montagne de l'orient* » (*Genèse* 10:30). ==D'un nom à l'autre, tout ce qui est entre les deux est à eux.==
+
+Quelques lignes plus haut, le même chapitre a fait pareil pour [[Kenaʿan|Kənaʿan]]. Son pays va de Tsīdon jusqu'à ʿAzzāh, et de [[Sedom|Sədom]] jusqu'à [[Leshaʿ|Lāshaʿ]] (*Genèse* 10:19). C'est ainsi qu'on dessinait un pays sans carte : ==on nommait ses bouts==.
+
+## Où le chercher
+
+Plusieurs fils de [[Yoqtān]] portent des noms que l'on retrouve en Arabie du Sud. C'est donc là qu'on cherche Səfāř.
+
+Deux villes du nom de *Ẓafār* se le disputent. L'une est au Yémen, dans les montagnes, au midi de Ṣanʿāʾ ; des rois y ont habité. L'autre est sur la côte, plus à l'orient, au bord de l'océan.
+
+==Aucune n'est prouvée.== Le premier son des deux noms n'est même pas tout à fait le même.
 
 ## Voir aussi
 
-Ce qu'il borne : l'habitation des fils de [[Yoqtān]].
+Ceux dont il marque le pays : les fils de [[Yoqtān]]. L'autre bout : [[Meshaʾ|Méshāʾ]]. Une autre limite du même chapitre : [[Leshaʿ|Lāshaʿ]].
 
-Les autres bornes du chapitre : [[Leshaʿ|Lāshaʿ]] pour [[Kenaʿan|Kənaʿan]], [[Tīřās]] pour [[Yafet|Yèfèth]].
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom n'y paraît qu'une fois.
+- [*International Standard Bible Encyclopedia*, article « Sephar »](https://www.internationalstandardbible.com/S/sephar.html), 1915. Pour les deux villes, et pour la difficulté du premier son. L'auteur préfère celle de la côte.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée סְפָר : un lieu « *en Arabie du Sud* », sans plus.

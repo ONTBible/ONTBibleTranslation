@@ -8,53 +8,57 @@
 
 ## Une femme arrive avec des chameaux
 
-Elle a entendu parler d'un roi, très loin au midi, et elle se met en route. Le récit dit qu'elle vient « *pour l'éprouver par des énigmes* ». Elle arrive avec une escorte très lourde, des chameaux portant des aromates, de l'or en quantité, des pierres précieuses. Elle pose ses questions. Il répond à tout. Elle regarde la maison qu'il a bâtie, la nourriture de sa table, la tenue de ses serviteurs, et le souffle lui manque.
+Elle a entendu parler de Shəlomoh, et elle ne croit pas tout ce qu'on raconte. Alors elle vient voir. Elle arrive à Yəřūshālayim avec des chameaux chargés d'aromates, d'or et de pierres, « *pour l'éprouver par des énigmes* » (1 Rois 10:1-2).
 
-Puis elle ==donne== — cent vingt talents d'or, des aromates comme on n'en reverra pas —, et il donne à son tour, « *tout ce qu'elle avait désiré, ce qu'elle avait demandé* ». Et elle s'en retourne dans son pays.
+Il répond à tout. Elle regarde la maison, la table, les serviteurs, « *et il n'y eut plus en elle de* **řūaḥ** » (1 Rois 10:5). Nous dirions : elle en eut le souffle coupé. Puis elle offre cent vingt talents d'or, reçoit ce qu'elle désire, et rentre chez elle.
 
-Le mot qui la nomme est celui de cette fiche, et il est ==toujours en construit== : la **malkāh** *de* son pays (*ū-malkath Shəvāʾ* / וּמַלְכַּת שְׁבָא). ==Huit fois dans le témoin, jamais autrement.== Elle n'est pas « une reine » ; elle est ==celle qui répond d'un lieu nommé==, exactement comme un **mèlèkh** répond du sien. C'est pourquoi elle voyage seule, décide seule, donne seule et repart : ==il n'y a personne au-dessus d'elle dans son pays==.
+Le texte ne donne pas son nom. Il l'appelle *malkath Shəvāʾ*, la **malkāh** de [[Shevaʾ|Shəvāʾ]].
 
-## L'autre position : celle qui se tient à côté
+## Celle d'un pays
 
-Ouvre maintenant un rouleau de la cour perse, et le même mot fait tout autre chose.
+**Malkāh** (מַלְכָּה) est ==le féminin de **mèlèkh**==, et l'on traduit par « reine ». Mais regarde de quoi l'on est reine.
 
-Il y paraît vingt-cinq fois, et ==vingt-trois d'entre elles sont la même forme== : *ha-**malkāh***, avec l'article, seule, sans complément. Elle n'est la **malkāh** de rien. Elle est ==la **malkāh**==, et le mot qui l'accompagne presque à chaque ligne est *ha-**mèlèkh***, le roi.
+La visiteuse l'est d'un pays. Les huit fois où elle paraît, le nom du pays suit. Personne ne parle d'un mari, ni d'un roi au-dessus d'elle. Elle voyage, questionne, donne, repart.
 
-Regarde une scène. Le roi donne un festin de sept jours dans la cour du jardin ; « *et aussi la **malkāh** fit un festin de femmes, dans la maison du roi* ». ==Deux banquets, deux salles, un seul palais.== Au septième jour, il envoie sept eunuques la chercher pour la montrer aux peuples, avec le diadème de la **malkhūth** sur la tête. Elle refuse de venir. On la démet.
+## Celle d'un palais
 
-Voilà la seconde position. ==Ce n'est pas un rang inférieur, c'est un rang adossé== : elle a sa maison, ses femmes, ses eunuques, et un pouvoir réel — la suite du livre le montre assez, puisque tout s'y joue sur ce qu'une **malkāh** peut demander à un roi et à quel prix. Mais elle ne répond d'aucun territoire, et c'est la différence.
+Ouvre maintenant le livre d'Esther, à la cour de Perse. Le mot y revient vingt-cinq fois, et toujours avec l'article : « *la* **malkāh** ». Aucun pays ne le suit. C'est la femme du roi.
 
-Un chant de noces le confirme d'un seul trait en mettant le mot au pluriel, à côté des concubines et des jeunes filles : *soixante sont des **malkāh***, *quatre-vingts des concubines* (*məlākhōth ū-fīlagshīm* / מְלָכוֹת וּפִילַגְשִׁים). ==On ne compte pas ainsi des souveraines.== On compte ainsi ==des positions dans une maison==.
+Un jour de fête, le roi boit avec les hommes, et Washtī, « *la* **malkāh** », reçoit les femmes dans la maison royale. Il l'envoie chercher, « *avec la couronne royale, pour montrer sa beauté aux peuples* ». Elle refuse de venir (Esther 1:9-12). Elle perd sa place, et ʾÈstéř la reçoit.
 
-## Ce que le mot ne fait jamais
+Cette place a du pouvoir, et le livre entier le montre. Mais ce pouvoir passe par le roi.
 
-Il y a une femme, dans tout le corpus, qui a réellement tenu le trône. Elle a régné six ans sur le pays, elle a fait exécuter la descendance royale, et les récits la nomment dix-sept fois. ==Pas une seule de ces dix-sept fois ne l'appelle **malkāh**.== Le corpus emploie pour elle le verbe — elle *régna* —, et jamais le nom.
+Le Cantique, lui, met le mot au pluriel : « *soixante sont les* **məlākhōth**, *et quatre-vingts les concubines* » (Cantique 6:8). On compte là les femmes d'une cour.
 
-Ne saute pas par-dessus ce silence. Il dit que ce mot n'est pas simplement le féminin de **mèlèkh** : ==une femme qui exerce la charge n'en reçoit pas pour autant le titre==, et une femme qui porte le titre à la cour perse n'exerce pas la charge. ==Le mot suit la position, pas le pouvoir.== C'est d'ailleurs pourquoi il peut nommer aussi bien celle qui vient du midi que celle qui donne un banquet de femmes : dans les deux cas, il nomme ==la place occupée==, et c'est le complément — un pays, ou rien — qui dit laquelle.
+## Celle qui a régné sans le mot
 
-## Trois femmes que le français confond
+Une femme a tenu seule le trône de Yəhūdāh. Elle s'appelle ʿĂthalyāhū. Son fils est mort ; elle fait tuer la famille royale, et pendant six ans elle est « molèkhèth, *régnante, sur le pays* » (2 Rois 11:1-3).
 
-Le français n'a qu'un mot, « reine », et il écrase trois positions que l'hébreu tient soigneusement écartées. ==C'est la distinction que tu cherchais en arrivant ici.==
+Les récits la nomment quinze fois. ==Pas une fois ils ne l'appellent **malkāh**.== Le verbe, oui ; le nom, non. Le texte ne dit pas pourquoi. Peut-être ne la tenait-il pas pour légitime.
 
-La **malkāh** est ==celle qui règne, ou celle qui se tient auprès de celui qui règne== — trente-cinq emplois. Elle est de la cour et de la carte : ou bien un pays la suit, ou bien un roi.
+## Trois femmes, un seul mot français
 
-La **gəvèřèth** est ==celle qui l'emporte dans sa maison== — neuf emplois, dont trois dans *Bə-řéʾshīth* 16. Elle ne va jamais avec un roi : elle va avec une **shifḥāh**, et les deux mots nomment ==les deux bouts d'un même rapport==. Sa fiche raconte comment elle perd sa place sans qu'on ait rien prononcé, le jour où une servante conçoit.
+« Reine » recouvre trois mots hébreux.
 
-La *gəvīřāh* est ==la mère du roi== — six emplois, ==aucun dans la Torah==. C'est une charge de cour qu'on occupe, dont on peut être démise, et qu'on déporte avec le roi et les fonctionnaires quand la ville tombe.
+| le mot | qui c'est | emplois |
+|---|---|---|
+| malkāh | la reine d'un pays, ou l'épouse du roi à la cour | 35 |
+| gəvèřèth | la maîtresse d'une maison, face à sa servante | 9 |
+| gəvīřāh | la grande dame du palais, le plus souvent la mère du roi | 6 |
 
-Tiens l'écart ainsi : ==la **malkāh** est à côté du trône, la **gəvèřèth** est dans la maison, la *gəvīřāh* est devant le trône et l'a mis au monde==. Aucune des trois n'est le féminin de **mèlèkh**, et c'est le mot français qui a inventé qu'elles étaient la même.
+La **gəvèřèth**, c'est [[Sarai|Sāřay]] en face de [[Hagar|Hāgāř]] (Genèse 16:4). Une seule fois, le mot monte plus haut : Babylone se croyait « **gəvèřèth** *de royaumes* » (Ésaïe 47:5).
 
-## Ce sur quoi cette fiche repose
-
-Les trente-cinq emplois du lemme dans le témoin, relevés par programme et lus un par un, ce que leur nombre permet : huit en construit sur un nom de pays, vingt-trois sous l'article et sans complément, deux au pluriel, ==zéro suffixe possessif==, ==zéro emploi dans la Torah==.
-
-Le silence sur la femme qui a réellement régné a été ==vérifié et non supposé== : les dix-sept occurrences de son **shém** ont été croisées avec les trente-cinq du mot, et ==les deux ensembles ne se rencontrent jamais==. Les deux voisines ont été distinguées de la même façon, sur les numéros du témoin et non à l'oreille. ==C'est la précaution qui manquait le 8 septembre==, quand deux **shém** ont été fondus faute d'avoir regardé l'hébreu avant la translittération.
-
-Le corpus de l'ONT n'a pas encore rencontré ce mot. Il rencontrera d'abord la **gəvèřèth**, qu'il a déjà traduite, et cette fiche devra être relue quand les livres de la cour seront écrits.
+La *gəvīřāh* a un vrai rang. Le roi ʾĀsāʾ le retire à Maʿăkhāh à cause d'une idole (1 Rois 15:13), et l'on emmène une *gəvīřāh* en exil avec le roi (Jérémie 29:2). Une fois, c'est l'épouse de [[Parʿoh|Pařʿoh]] qui porte ce titre (1 Rois 11:19).
 
 ## Voir aussi
 
-**mèlèkh**, dont ce mot n'est pas le féminin. **gəvèřèth**, celle de la maison. **shifḥāh**, l'autre bout de ce rapport-là. **malkhūth**, la charge dont on lui pose le diadème sur la tête. **mamlākhāh**, le territoire dont elle répond quand un pays la suit.
+**mèlèkh**, dont ce mot est le féminin. **gəvèřèth**, celle qui commande dans une maison. **malkhūth**, la royauté. **shifḥāh**, la servante.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 35 fois : huit pour Shəvāʾ, vingt-cinq dans Esther, deux dans le Cantique, aucune dans la *Tōřāh*. Le nom de ʿĂthalyāhū a été suivi dans 2 Rois et 2 Chroniques.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées מַלְכָּה, גְּבֶרֶת et גְּבִירָה : la reine régnante et l'épouse royale ; la maîtresse ; la grande dame et la mère du roi.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מַלְכָּה : le féminin de *mèlèkh*.
 
 ## Formes
 

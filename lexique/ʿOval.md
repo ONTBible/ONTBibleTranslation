@@ -9,15 +9,27 @@
 
 ## Le shém
 
-(*ʿOvāl* / עֹבָל) — variante possible d'*ʿÉvāl*. Peu attesté hors de cette liste.
+(*ʿŌvāl* / עוֹבָל). Le texte n'explique pas ce nom, et ==les copistes eux-mêmes hésitaient== sur sa forme. *Genèse* 10:28 écrit ʿŌvāl ; *1 Chroniques* 1:22 écrit ʿÉvāl. Une seule lettre change, un *wāw* devient un *yōd*, et les deux lettres se ressemblent beaucoup à l'œil.
 
-## Ce que le corpus en fait
+## Celui qui manque à l'appel
 
-Le corpus ne le reprend pas, et son identification reste ouverte. Sa mention ==maintient l'exhaustivité de la cartographie== des fils de [[Yoqtān]] dans la péninsule arabique. C'est le geste constant de ce chapitre : ==ne laisser aucun nom de côté==, y compris ceux dont on ne saura jamais rien.
+C'est le huitième des fils de [[Yoqtān]]. ==Beaucoup de manuscrits de l'ancienne traduction grecque l'ont sauté.== On n'y compte alors que douze fils au lieu de treize.
+
+Lequel des deux comptes est le premier ? Certains pensent que la liste avait douze noms à l'origine. Le texte hébreu, lui, le garde, et la liste en a treize.
+
+On a rapproché ʿŌvāl d'un nom de lieu courant au Yémen, *ʿAbīl*. C'est une supposition.
+
+Il y a, dans le même livre, un autre ʿÉvāl : un petit-fils de Séʿīř (*Genèse* 36:23). Et une montagne porte aussi ce nom, en face de Gərizzīm (*Deutéronome* 11:29). Rien ne les relie à lui.
 
 ## Voir aussi
 
-Sa maison : [[Yoqtān]] son père, [[ʿÉvèř]] son grand-père ; ses douze frères peuplent la péninsule arabique.
+Sa maison : [[Yoqtān]] son père, [[ʿÉvèř]] son grand-père. Ses voisins dans la liste : [[Diqlāh]] et [[ʾĂvīmāʾél]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Un emploi de chaque forme.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עוֹבָל : un peuple d'Arabie, le même que l'ʿÉvāl des *Chroniques*.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 221 : l'absence du nom dans beaucoup de manuscrits grecs, le compte de douze, et le nom yéménite *ʿAbīl*.
 
 ## Source
 

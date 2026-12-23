@@ -6,29 +6,38 @@
 
 - *n* : il s'entend : on dit *é*, puis *n*, sans parler du nez.
 
-## Ainsi, de cette façon
+## Dis « shibbolèth »
 
-Ce n'est pas « oui », et ce n'est pas « alors ». *Kén* dit ==la manière== : de cette façon-là, conformément à cela. Il regarde ==en arrière==, vers ce qui vient d'être dit, et déclare que la chose s'est faite ==selon ce modèle==.
+Des hommes gardent un gué du [[Yarden|Yařdén]]. À chaque fuyard, ils demandent un seul mot : « *Dis donc* shibbolèth. » L'autre répond *sibbolèth*, « *et il n'arrivait pas à parler* kén » (Juges 12:6). Ainsi. De cette façon-là. Cela lui coûte la vie.
 
-## La formule d'accomplissement
+*Kén* (כֵּן) dit ==la manière==. Il montre une chose déjà posée, une parole, un geste, un modèle, et il dit : comme cela.
 
-*Bə-řéʾshīth* 1 le place ==six fois==, toujours au même endroit : après que **ʾĔlohīm** a formulé, et avant que le jour se compte.
+## Les six fois du premier récit
 
-> « *wa-yəhī ==khén==* »
+Genèse 1 le place six fois, dans une phrase de deux mots : *wa-yəhī khén*, « *et il en fut ainsi* » (versets 7, 9, 11, 15, 24 et 30). **ʾĔlohīm** vient de formuler. Et la chose est là, conforme à ce qui a été dit.
 
-Le corpus l'écrit ici *khén*, sans dagesh, parce que le mot précédent finit par une voyelle et que le kaf s'amollit à son contact. ==C'est le même mot que *kén*== — la graphie change, pas le vocabulaire.
+L'ONT rend ces deux mots par une phrase entière : « *et il advint, et demeura conformément à ce qui avait été formulé* ». « Il advint » vient du verbe. « Conformément » vient de *kén*. « Demeura » est ajouté par l'ONT, pour faire entendre que la chose tient.
 
-Ce que la formule dit : « *et il advint, et demeura conformément à ce qui avait été formulé* ». Trois choses y tiennent ensemble, et la troisième est portée par ce mot seul :
+Enlève *kén*, et il reste « et il en fut » : quelque chose a eu lieu. Remets-le, et la parole et le fait se recouvrent.
 
-- ==il advint== — la chose a eu lieu ;
-- ==et demeura== — elle n'a pas eu lieu puis cessé ;
-- ==conformément== — elle a eu lieu ==dans la forme que la parole avait posée==, et pas dans une autre.
+Il s'écrit ici *khén*, avec un son plus doux, parce que le mot d'avant finit par une voyelle. C'est le même mot.
 
-Retire *kén* et il ne reste qu'un constat. Garde-le et tu as ==une vérification== : ce qui a été formulé et ce qui est advenu ==se recouvrent==. C'est le mot qui ferme la boucle entre le **dāvāř** et le fait.
+## Les phrases qu'il aide à construire
 
-## Un usage voisin
+- *ʿal kén*, « à cause de cela » : « *c'est pourquoi un* **ʾīsh** *quitte son père et sa mère* » (Genèse 2:24).
+- *lā-khén*, « c'est pourquoi » : les **nəvīʾīm** l'emploient souvent pour passer du reproche à la sentence.
+- *ʾaḥăřé khén*, « après cela » (Genèse 15:14).
 
-*ʾaḥăřé-khén* — « après cela », littéralement ==après cette façon-là==. Le mot y sert de repère dans le temps plutôt que dans la manière, et le corpus l'emploie pour enchaîner deux scènes.
+## Presque « oui »
+
+L'hébreu biblique n'a pas de mot courant pour « oui ». *Kén* s'en approche une fois : on demande à une femme de [[Yeriḥo|Yəřīḥō]] où sont les hommes, et elle répond « kén, *ces hommes sont venus chez moi* » (Josué 2:4). Les dictionnaires y voient un autre mot de même forme, *kén*, « juste, droit, exact », celui des frères qui se défendent : « *nous sommes* kénīm, *des gens droits* » (Genèse 42:11). Plus tard, en hébreu, *kén* est devenu le « oui » de tous les jours.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. « Ainsi » y paraît plus de sept cents fois, en comptant *ʿal kén*, *lā-khén* et *ʾaḥăřé khén*. La phrase *wa-yəhī khén* est comptée dans Genèse 1.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées כֵּן : deux mots distincts, l'adjectif « droit, juste, vrai », avec Josué 2:4, et l'adverbe « ainsi ».
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée כֵּן : l'adverbe, son origine discutée, et le sens de « oui » en hébreu plus tardif.
+- [Gesenius, Kautzsch et Cowley, *Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/21), 1910, paragraphe 21 : la consonne qui s'adoucit après une voyelle.
 
 ## Formes
 

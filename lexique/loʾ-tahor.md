@@ -6,16 +6,39 @@
 
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *h* : un vrai souffle, comme dans l'anglais *house*.
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Ce que le mot dit
+## Un détour
 
-Deux mots, pas un : ==loʾ==, la négation, et **tāhōř**, l'état qui permet le contact avec le domaine mis à part. Le corpus dit donc littéralement ==pas tāhōř== — et cette formulation négative n'est pas un hasard de style. Elle dit que ==l'état de référence est le tāhōř==, et que le reste se définit par rapport à lui. On n'a pas deux catégories opposées et symétriques : on a un état qui permet, et sa négation.
+« *Des bêtes qui ne sont pas **tāhōř*** », dit **YHWH** à [[Noaḥ]] (*ʾăshèř loʾ təhořāh hīʾ*, *Genèse* 7:2). La phrase est curieuse, parce que l'hébreu a un mot pour cela, un seul, et très courant : *tāméʾ*. Il paraît 88 fois. Ici, le texte prend le chemin long : ==**loʾ tāhōř**== (לֹא טָהוֹר), ==pas **tāhōř**==.
 
-Ce qu'il faut d'abord retirer, c'est la morale. Un homme qui vient d'enterrer son père est ==loʾ tāhōř== (*loʾ tāhōř* / לֹא טָהוֹר), et il a fait exactement ce qu'il devait. Une femme qui vient d'accoucher l'est aussi. Toucher un mort, donner la vie, guérir : ce ne sont ni des fautes ni des saletés. Ce sont ==des situations qui rendent le contact impossible pour un temps==.
+Les rabbins l'ont remarqué il y a longtemps. Le Talmud compte les lettres : en *Genèse* 7:8, le verset en écrit huit de plus qu'il n'en fallait. Et il en tire une leçon de politesse : ==ne laisse jamais sortir de ta bouche un mot laid==, si tu peux l'éviter.
 
-Et le temps compte. On ne reste pas ==loʾ tāhōř== : on attend, on passe par l'eau — la **təvīlāh** —, et l'on redevient disponible. C'est un ==état transitoire==, pas une condition. La vie ordinaire fait passer sans cesse d'un côté à l'autre, et personne ne s'en émeut.
+Le détour est rare. On le retrouve pour un homme à qui il est arrivé quelque chose pendant la nuit (*Deutéronome* 23:11 (23:10)). Shāʾūl le dit de Dāwid, dont la place est restée vide à table : « *il lui est arrivé quelque chose, il n'est pas **tāhōř*** » (*1 Samuel* 20:26). Et dans les *Chroniques*, il désigne ceux qui sont venus à la fête sans être prêts (*2 Chroniques* 30:17).
 
-Ce qui rend la catégorie plus ancienne que toute loi. Au moment d'entrer dans l'arche, ==Noaḥ== prend sept paires des bêtes **tāhōř** et une paire des autres — et rien n'a encore été prescrit à personne. Le texte suppose la distinction connue, comme le jour et la nuit.
+## Ni une faute, ni une saleté
 
-Traduire par « impur » installe une souillure là où il y a une ==incompatibilité==, et fait croire à un monde obsédé par la saleté. Il l'était par le passage : qui peut approcher, quand, et à quelles conditions. Celui dont c'est la charge est le **kohén**, et son travail le plus constant est d'==enseigner la distinction==.
+Retire d'abord la morale. Celui qui touche un mort est *tāméʾ* sept jours (*Nombres* 19:11). Or il faut bien enterrer les morts, et même un **kohén** le fait pour son père ou sa mère (*Lévitique* 21:1-2). La femme qui vient d'accoucher l'est aussi (*Lévitique* 12:2). ==Personne n'a rien fait de mal.==
+
+Il s'agit de ce qu'on peut approcher, et quand. Dans cet état, on n'entre pas en contact avec ce qui est mis à part. « Impur » nous fait penser à une souillure. L'ONT préfère penser à ==une incompatibilité==.
+
+Le *Lévitique* connaît aussi des fautes graves qui rendent *tāméʾ* (*Lévitique* 18:24-25). C'est une autre histoire : aucun bain ne les efface.
+
+## Pour les gens, cela passe
+
+On attend le temps fixé, on se lave, et le dernier soir on est de nouveau **tāhōř** (*Nombres* 19:19). Pour un cas simple, il suffit d'attendre le soir même (*Lévitique* 15:16). Celui qui a une plaie sur la peau attend plus longtemps : tant qu'il l'a (*Lévitique* 13:46).
+
+C'est donc ==un état, et non une identité==. La vie ordinaire fait passer d'un côté à l'autre. Pour les animaux, c'est différent : le chameau est *tāméʾ*, et il le reste (*Lévitique* 11:4).
+
+## Avant toute loi
+
+[[Noaḥ]] doit prendre les bêtes **tāhōř** « *sept et sept* », et les autres par deux (*Genèse* 7:2). Sept bêtes, ou sept couples ? Les lecteurs en discutent, le texte ne tranche pas.
+
+Remarque surtout le moment. Moshèh n'est pas né, le *Lévitique* est loin, et personne n'a expliqué à [[Noaḥ]] comment trier. ==Le récit suppose qu'il le sait déjà.==
+
+Plus tard, ce sera la charge du **kohén** : séparer, « *entre le* tāméʾ *et le **tāhōř*** », et l'enseigner au peuple (*Lévitique* 10:10-11).
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Tāhōř* y paraît 93 fois, *tāméʾ* 88. Le détour y a été cherché verset par verset : cinq versets.
+- [Talmud de Babylone, *Pesaḥim* 3a](https://www.sefaria.org/Pesachim.3a) : les huit lettres de *Genèse* 7:8, et la remarque sur *Deutéronome* 23:11 et *1 Samuel* 20:26.

@@ -9,27 +9,35 @@
 
 ## Le shém
 
-Un nom composé, et transparent : (*Mahălalʾél* / מַהֲלַלְאֵל) — *hallél*, la louange, et ==**ʾÉl**==. ==La louange d'**ʾĔlohīm**==. C'est la même racine que le mot qu'on emploie encore aujourd'hui pour ouvrir un chant — *haləlū-Yāh*, louez *Yāh*. Le **shém** ne décrit donc ni un trait de caractère ni un acte : il ==inscrit une orientation== dans le nom même de l'homme.
+*Mahălalʾél* (*Mahălalʾél* / מַהֲלַלְאֵל) réunit deux mots : *mahălāl*, la louange, et **ʾÉl**. ==« La louange d'**ʾÉl** »==. On peut aussi comprendre, avec la Septante : « celui qui loue **ʾÉl** ».
 
-## Où le corpus le place
+Tu connais déjà la racine, *hālal*. C'est celle de *haləlū-Yāh*, « louez *Yāh* », le cri qui ouvre plusieurs psaumes (*Psaumes* 113:1). Le mot *mahălāl* lui-même est rare : on ne le lit qu'une fois, dans un proverbe où l'homme est éprouvé « *par la louange qu'il reçoit* » (*Proverbes* 27:21).
 
-Il faut regarder la lignée voisine pour voir ce que ce nom fait.
+## Deux générations après l'appel
 
-Dans la ligne de [[Qayin]], deux noms portent ==**ʾÉl**== — [[Meḥouyaʾel|Məḥūyāʾél]] et [[Metoushaʾel|Məthūshāʾél]] — et le divin y entre sans que rien n'en sorte : cette maison bâtit, forge et chante la vengeance, ==mais elle n'invoque pas==. Dans la ligne de [[Shet|Shéth]], le divin entre autrement. Au temps d'[[ʾĔnōsh]] on commence à ==appeler== le **Shém** de **YHWH**, et trois générations plus bas naît un homme qui s'appelle ==la louange d'**ʾĔlohīm**==.
+Au temps d'[[ʾĔnōsh]], « *on commença d'appeler le **Shém** de* **YHWH** » (*Genèse* 4:26). [[ʾĔnōsh]] engendre [[Qénān]], et [[Qénān]] engendre Mahălalʾél. ==Deux générations après l'appel naît un homme dont le nom est une louange.==
 
-Porter ==**ʾÉl**== dans son nom et se tourner vers lui sont deux choses différentes, et le chapitre les distingue par les actes des deux maisons, pas par les noms.
+Le texte ne relie pas les deux choses. C'est l'ONT qui les met côte à côte, parce que la même lignée les porte.
 
-## Ce que le texte ne dit pas
+L'autre lignée connaît aussi des noms en **ʾÉl** : [[Meḥouyaʾel|Məḥūyāʾél]] et [[Metoushaʾel|Məthūshāʾél]]. Un nom ne suffit donc pas à dire de quel côté l'on est.
 
-Rien d'autre. Il engendre [[Yèřèd]], vit, et meurt selon le refrain.
+## Ce que l'on sait de lui
 
-Il est ==un nom et une orientation==, dans une lignée qui va de l'appel jusqu'à celui qui chemine.
+Il engendre [[Yèřèd]] à soixante-cinq ans, et meurt à huit cent quatre-vingt-quinze ans (*Genèse* 5:15-17). Le texte n'ajoute rien.
+
+Son nom a continué de vivre. Bien plus tard, au temps de Nəḥèmyāh, un homme de Yəhūdāh a un ancêtre qui s'appelle lui aussi Mahălalʾél (*Néhémie* 11:4).
 
 ## Voir aussi
 
-Sa ligne : [[Qénān]] son père, [[Yèřèd]] son fils, puis [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] et [[Noaḥ]].
+Sa ligne : [[Qénān]] son père, [[Yèřèd]] son fils.
 
-Les noms en ==**ʾÉl**== de l'autre maison : [[Meḥouyaʾel|Məḥūyāʾél]] et [[Metoushaʾel|Məthūshāʾél]].
+Celui au temps de qui l'on commença d'appeler : [[ʾĔnōsh]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît sept fois : cinq dans *Genèse* 5, puis *1 Chroniques* 1:2 et *Néhémie* 11:4.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מַהֲלַלְאֵל : « louange de Dieu ».
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, page 131, pour l'autre lecture, « celui qui loue », celle de la Septante.
 
 ## Source
 

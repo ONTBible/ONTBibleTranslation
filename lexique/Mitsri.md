@@ -9,45 +9,49 @@
 
 ## Le shém
 
-Ce n'est pas un nom : c'est ==un nom tiré d'un nom==. L'hébreu prend [[Mitsřayim]], le pays, et lui ajoute ==la finale *-i*== : מִצְרִי, celui qui en est. Le procédé est régulier — il donne [[Kenaʿani|Kənaʿănī]] à partir de [[Kenaʿan|Kənaʿan]], et toute la liste des peuples de *Bə-řéʾshīth* 10 est bâtie ainsi.
+Ce mot est ==un nom tiré d'un nom==. L'hébreu prend un pays, [[Mitsřayim]], et lui ajoute un petit *-ī* : מִצְרִי, celui qui en vient. Le français fait pareil avec « Paris » et « Parisien ». Le même *-ī* donne [[Kenaʿani|Kənaʿănī]], l'habitant de [[Kenaʿan|Kənaʿan]].
 
-Une chose se perd au passage, et elle se voit à l'œil. [[Mitsřayim]] est ==un duel== — la terminaison *-ayim* de ce qui va par deux, comme les mains ou les yeux, et l'on y a lu les deux vallées réunies sous une couronne. L'ethnonyme, lui, ==laisse tomber le duel== : מִצְרַיִם donne מִצְרִי, et non *mitsřayimī*. ==Le peuple ne porte pas les deux couronnes==, il porte seulement le pays d'où il vient.
+[[Mitsřayim]] se termine en *-ayim*, comme ce qui va par deux : les yeux, les mains. On y entend souvent les deux moitiés du pays, la haute et la basse. D'autres n'y voient qu'une vieille terminaison de lieu. ==Dans le nom de l'habitant, cette fin disparaît== : on dit *Mitsřī*.
 
-Trois formes, et le corpus les emploie toutes trois dès *Bə-řéʾshīth* :
+Trois formes se rencontrent dès la *Genèse* :
 
-- ==Mitsřī== (מִצְרִי), un homme — *Genèse* 39:1, où celui qui achète un esclave descendu de [[Kenaʿan|Kənaʿan]] est nommé *ʾīsh mitsřī* : un **ʾīsh**, et de là-bas.
-- ==Mitsřīth== (מִצְרִית), une femme — *Genèse* 16:1, et c'est [[Hāgāř]].
-- ==Mitsrim== (הַמִּצְרִים), le peuple — *Genèse* 12:12, quand [[ʾAvřām]] descend et redoute ce qu'ils feront en voyant [[Sarai|Sāřay]].
+- ==Mitsřī== (מִצְרִי), un homme. L'officier qui achète Yōséf est « *un **ʾīsh** mitsřī* » (*Genèse* 39:1) ;
+- ==Mitsřīth== (מִצְרִית), une femme. C'est [[Hāgāř]] (*Genèse* 16:1) ;
+- ==Mitsřīm== (מִצְרִים), le peuple. [[ʾAvřām]] redoute ce qu'ils feront en voyant [[Sarai|Sāřay]] (*Genèse* 12:12).
 
 ## La shifḥāh dans la tente
 
-Il y a une **shifḥāh** dans la tente de [[Sarai|Sāřay]], et le texte ne dit d'elle que deux choses : elle est *mitsřīth*, et son **shém** est [[Hāgāř]] (*Genèse* 16:1). Ce n'est pas un état civil. Ce mot-là dit ==d'où elle vient et par quel chemin elle est arrivée là== : [[ʾAvřām]] est descendu en [[Mitsřayim]] quand la famine pressait, il en est remonté avec des troupeaux et des serviteurs, et elle est ce qu'il en a rapporté. Un seul mot, posé avant même son **shém**, et la descente du chapitre 12 se tient à nouveau dans la tente au chapitre 16.
+[[Sarai|Sāřay]] a une **shifḥāh**. Le texte dit deux choses d'elle avant tout le reste : ==elle est mitsřīth, et elle s'appelle [[Hāgāř]]== (*Genèse* 16:1).
 
-Le corpus construit longtemps à l'avance. [[Hāgāř]] la Mitsřīth sera affligée — *ʿānāh* — par sa maîtresse ; et c'est du même verbe que la descendance d'[[ʾAvřāhām]] sera un jour affligée ==en [[Mitsřayim]]==. Le mot qui la désigne porte déjà ==le nom du lieu où ce verbe-là reviendra==.
+D'où vient-elle ? Quatre chapitres plus tôt, [[Pařʿoh]] avait comblé [[ʾAvřām]] de bêtes, de serviteurs et de **shəfāḥōth** (*Genèse* 12:16). Elle était peut-être du nombre. Le texte ne le dit pas, il laisse le lecteur s'en souvenir.
 
-## Quand le pays veut dire le peuple
+Écoute aussi le verbe. [[Sarai|Sāřay]] la courbe, **ʿānāh** (*Genèse* 16:6). Un chapitre plus haut, le même verbe annonçait ce que la descendance d'[[ʾAvřām]] subirait dans un pays étranger (*Genèse* 15:13). Et il reviendra quand [[Mitsřayim]] courbera Yisřāʾél (*Exode* 1:11-12). ==La première courbée est une Mitsřīth, dans la tente d'[[ʾAvřām]].==
 
-Le témoin hébreu range parfois מִצְרַיִם lui-même — le nom du pays — sous l'entrée du ==peuple==, et il a raison de le faire : l'hébreu laisse le nom d'une terre tenir lieu de ceux qui l'habitent. *Genèse* 41:55 le fait ==deux fois dans le même verset==, avec le même mot. D'abord *le pays de Mitsřayim* a faim — c'est la terre, les champs, le grain qui manque. Puis [[Pařʿoh]] parle *à tout Mitsřayim* — et là ce sont ==des gens affamés debout devant lui==, pas une géographie.
+## Quand le pays veut dire les gens
 
-Le verset le plus net est ailleurs, et c'est un repas. On sert à ==trois tables== : une pour l'homme qui reçoit, une pour ses hôtes descendus de [[Kenaʿan|Kənaʿan]], une pour les Mitsrim qui mangent avec lui — ==et les trois ne se mêlent pas== (*Genèse* 43:32). Le verset emploie trois fois la même racine, tantôt avec l'ethnonyme, tantôt avec le nom du pays. ==Le repas sépare ce que la langue ne sépare pas.==
+L'hébreu dit souvent le pays pour ses habitants. *Genèse* 41:55 le fait dans un seul verset. « *Tout le pays de [[Mitsřayim]] eut faim* » : ce sont les champs. Puis [[Pařʿoh]] parle « *à tout [[Mitsřayim]]* » : ce sont des gens qui réclament du pain.
 
-## Comment l'ONT l'écrit
+Et voici un repas, en *Genèse* 43:32. ==On sert à part trois fois== : Yōséf seul, ses frères entre eux, les Mitsřīm entre eux. Car les Mitsřīm « *ne peuvent pas manger le pain avec les ʿivřīm* ». Yōséf regarde ses frères depuis sa table. Eux le prennent pour l'un des autres.
 
-L'ONT a tranché, et cette fiche ne le rediscute pas — elle le donne au lecteur.
+## Un étranger qu'on ne méprise pas
 
-On écrit ==Mitsřī==, ==Mitsřīth==, ==Mitsrim==. Jamais le gentilé français, qui dit ==une nationalité== — on est d'un État, on en a les papiers — là où l'hébreu dit seulement ==d'où l'on est et à quelle maison on tient==. Pour l'emploi adjectival — une langue, une architecture, un titre royal —, on écrit ==de [[Mitsřayim]]== : *des fortifications de [[Mitsřayim]]*, *un titre royal de [[Mitsřayim]]*. Le nom du pays sert d'adjectif, et l'ethnonyme reste aux personnes.
+Après l'esclavage, on attendrait une loi de vengeance. *Deutéronome* 23:8 (23:7) dit le contraire : ==« *tu n'auras pas en horreur le Mitsřī, car tu as été étranger dans son pays* »==.
 
-Et ==la translittération ne porte pas l'article==. L'hébreu écrit presque toujours הַמִּצְרִים, avec son *ha-* : c'est que ==le verset le porte==. Le français, lui, fournit déjà le sien — on écrit *les Mitsrim*, jamais *les ha-Mitsrim*, qui ferait deux articles pour un seul peuple. Le *ha-* de *Řūaḥ ha-Qodèsh* est autre chose : les noms que l'ONT ==forge== elle-même.
+## Pourquoi l'ONT garde ce mot
+
+« Égyptien » fait penser à un passeport. Le mot hébreu dit seulement ==d'où l'on vient==. L'ONT écrit donc Mitsřī, Mitsřīth, Mitsřīm. Pour une chose, une langue ou un titre, il dit « de [[Mitsřayim]] ».
 
 ## Voir aussi
 
-Le pays dont il est tiré : [[Mitsřayim]], et sa maison — [[Ḥām]] son père, [[Koush|Kūsh]] et [[Kenaʿan|Kənaʿan]] ses frères.
+Le pays : [[Mitsřayim]]. Celle qui porte ce mot la première : [[Hāgāř]].
 
-Qui le porte dans le corpus écrit : [[Hāgāř]] la Mitsřīth, la **shifḥāh** de [[Sarai|Sāřay]] ; et les Mitsrim qui voient [[Sarai|Sāřay]] en *Bə-řéʾshīth* 12.
+Le même procédé : [[Kenaʿani|Kənaʿănī]].
 
-Le même procédé sur un autre pays : [[Kenaʿani|Kənaʿănī]], l'habitant de [[Kenaʿan|Kənaʿan]].
+## D'où nous le savons
 
-Ce qui reste à écrire : l'ethnonyme traverse *Bə-řéʾshīth* 37-50 et tout *Shəmōth*, où il cesse d'être une provenance pour devenir ==une position dans un rapport de force==. Cette fiche s'enrichira quand ces livres seront là.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. L'habitant y est nommé trente fois : dix-neuf fois un homme, quatre fois une femme, sept fois plusieurs.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées מִצְרִי et מִצְרַיִם : toutes les formes, et la discussion sur la fin en *-ayim*.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, au mot מִצְרִי : le nom du pays, et le *-ī* de l'origine.
 
 ## Formes
 

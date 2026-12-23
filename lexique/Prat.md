@@ -10,21 +10,38 @@
 
 ## Le shém
 
-(*Pəřāth* / פְּרָת) — ==l'Euphrate==, le grand fleuve occidental de Mésopotamie.
+(*Pəřāth* / פְּרָת) — ==l'Euphrate==. L'hébreu n'a pas inventé ce nom : en Mésopotamie, on disait ==*Purattu*==, et chaque peuple a gardé le nom à sa façon.
 
-## Ce que le corpus en fait
+Souvent, le corpus ne le nomme même pas. Il dit « *le grand fleuve* », ou seulement « *le Fleuve* », et tout le monde comprend.
 
-Il sert ici de ==borne==, et c'est la plus vaste que le corpus donne.
+## Le quatrième bras
 
-Dans la **Bəřīth** entre les morceaux, **YHWH** dit : « *à ta semence j'ai donné cette terre, ==depuis le fleuve de [[Mitsřayim]] jusqu'au grand fleuve, le fleuve Pəřāth==* ». Deux fleuves, et entre eux tout le Croissant. C'est ==l'étendue maximale== jamais nommée pour la promesse, et elle est prononcée à un homme qui ne possède rien et n'a pas d'enfant.
+Un fleuve sort d'ʿÉdèn pour arroser le jardin, et de là il se partage en quatre. Le texte prend le temps de présenter les trois premiers : le pays qu'ils longent, l'or qu'on y trouve. Puis il arrive au dernier : « *et le quatrième fleuve, c'est Pəřāth* » (*Genèse* 2:14).
 
-Le ==Pəřāth== paraît aussi en *Bə-řéʾshīth* 2, parmi ==les quatre fleuves qui sortent d'ʿÉdèn==. Le corpus emploie donc le même nom pour ==la limite du Jardin et la limite de la promesse==, sans jamais le souligner.
+==Rien de plus.== Il n'explique pas, sans doute parce que chacun savait où il coulait.
+
+## La borne de la promesse
+
+[[ʾAvřāhām]] n'a pas un champ à lui, et il n'a pas d'enfant. Ce jour-là, **YHWH** tranche avec lui une **Bəřīth** et lui dit : « *à ta semence j'ai donné cette terre, depuis le fleuve de* [[Mitsřayim]] *jusqu'au grand fleuve, le fleuve Pəřāth* » (*Genèse* 15:18).
+
+La borne est immense. *Deutéronome* 11:24 et *Josué* 1:4 la répètent. Et il est écrit de Shəlomoh qu'il dominait sur tous les royaumes, ==depuis le Fleuve== jusqu'à la frontière de [[Mitsřayim]] (*1 Rois* 5:1, ou 4:21 dans d'autres Bibles).
+
+## Une pierre au milieu de l'eau
+
+Bien plus tard, Yiřməyāhū écrit sur un rouleau tout le malheur qui viendra sur [[Bāvèl]]. Celui qui l'emporte doit le lire là-bas à voix haute. Puis il y attachera une pierre, et ==il le jettera au milieu de Pəřāth== (*Jérémie* 51:63). Ainsi coulera la ville.
+
+==Le fleuve du commencement est aussi celui où l'on noie une parole de fin.== Ce rapprochement est une lecture de l'ONT.
 
 ## Voir aussi
 
-Où il paraît : *Bə-řéʾshīth* 2 avec le [[Ḥiddèqèl]], et la **Bəřīth** de *Bə-řéʾshīth* 15.
+Son voisin : le [[Ḥiddèqèl]]. L'autre borne : le fleuve de [[Mitsřayim]]. La ville sur ses rives : [[Bāvèl]].
 
-L'autre borne : le fleuve de [[Mitsřayim]].
+Ce qui se tranche ce jour-là : la **Bəřīth**.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le nom y paraît dix-huit fois, dont huit dans *Jérémie*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée פְּרָת, pour le nom assyrien *Purattu* et les autres façons de nommer le fleuve.
 
 ## Formes
 

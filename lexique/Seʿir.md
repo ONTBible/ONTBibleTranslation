@@ -9,16 +9,33 @@
 
 ## Le shém
 
-(*Séʿīř* / שֵׂעִיר) — d'une racine qui dit ==le poilu, le velu==, et aussi le bouc. C'est le massif montagneux au midi-orient de la mer du Sel.
+(*Séʿīř* / שֵׂעִיר) — un pays de montagnes, au midi de la mer du Sel.
 
-## Ce que le corpus en fait
+Son nom ressemble beaucoup à *sāʿīř*, le bouc, ==« le velu »==. Peut-être une montagne couverte de broussailles, comme une bête de son poil. ==Les savants n'en sont pas sûrs.==
 
-La coalition y frappe ==les Horiens==, ses habitants d'avant. Et ce **shém** portera loin. Séʿīř deviendra ==le pays d'Edom==, celui d'Esav — dont le corpus dira qu'il était ==velu== à sa naissance, du même mot.
+## Des montagnes déjà habitées
 
-Le nom du pays et celui de l'homme se rejoignent donc, et le corpus jouera de cette coïncidence pendant tout le cycle de Yaʿăqov. Ici, il n'est encore que ==la montagne des Horiens==.
+Quand le corpus y entre pour la première fois, des gens y vivent : les [[Ḥořīm]]. Quatre rois traversent leur pays et les frappent, « *dans leur montagne de Séʿīř* » (*Genèse* 14:6).
+
+Plus loin, le nom du pays devient celui d'un homme. Le texte donne la liste des « *fils de Séʿīř le Ḥořī, les habitants du pays* » (*Genèse* 36:20).
+
+## Le pays d'un homme velu
+
+Puis naît ʿÉsāw, le frère de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Il sort le premier, « *tout entier comme un manteau de poil* » (*Genèse* 25:25). Le poil se dit *séʿāř*. Et le jour où son frère a peur d'être reconnu, il dit de lui : c'est un homme *sāʿiř*, un homme velu (27:11).
+
+Où ira-t-il habiter ? « *ʿÉsāw habita dans la montagne de Séʿīř* » (36:8). *Séʿāř*, *sāʿiř*, *Séʿīř* : ==l'homme et sa montagne sonnent pareil==. Le texte ne le souligne pas. Il suffit de l'entendre à voix haute.
+
+Le pays s'appellera aussi ʾĔdōm. *Deutéronome* raconte que les fils de ʿÉsāw en ont chassé les Ḥořīm et s'y sont installés à leur place (2:12). Et il interdit à Yisřāʾél d'y toucher : ==c'est à ʿÉsāw qu'il a été donné== (2:5).
+
+## La montagne d'où l'on voit venir
+
+Dans les vieux chants, le nom revient autrement. « *YHWH, quand tu sortis de Séʿīř* », chante Dəvōřāh, et la terre tremble (*Juges* 5:4). ==C'est de ce côté-là qu'on le voit arriver.==
 
 ## Voir aussi
 
-Ce qui s'y passe : la défaite des Horiens.
+Ceux qui l'habitaient : les [[Ḥořīm]]. Celui dont le frère y habite : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. L'autre montagne des chants : [[Sīnay]].
 
-Ce qu'il deviendra : le pays d'Edom.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le nom y paraît trente-six fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שֵׂעִיר. Ils proposent « bouc » ou « velu, boisé », avec un point d'interrogation.

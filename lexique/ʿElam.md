@@ -9,21 +9,38 @@
 
 ## Le shém
 
-(*ʿÉlām* / עֵילָם) — ==l'Élam==, empire antique à l'orient de [[Shinʿāř]], dans l'actuel Iran du midi-occident.
+(*ʿÉlām* / עֵילָם), c'est ==l'Élam==, un pays à l'orient de [[Shinʿāř]]. Il occupait la plaine de Suse et les hauteurs voisines, dans le midi-occident de l'Iran d'aujourd'hui.
 
-## Ce que le corpus en fait
+Ses habitants l'appelaient *Haltamti*. Les gens de Mésopotamie disaient *Elamtu*, et ils y entendaient ==« les hauteurs »== : vu de leur plaine, c'était le pays d'en haut. L'hébreu a pris ce nom-là.
 
-Sa place ==en tête de la liste de [[Shem-fils-de-Noaḥ|Shém]]== n'est pas anodine : elle souligne ==l'étendue orientale du monde sémitique==, bien au-delà de ce qu'on lui prête d'ordinaire.
+## L'aîné de la liste
 
-Et le corpus prophétique lui donne ==une destinée double==, ce qui est rare. Instrument de guerre : *Ésaïe* 21:2 — ==monte, Élam==. Et objet d'une promesse. *Jérémie* 49:34-39 contient l'oracle le plus complet sur lui : dispersion aux quatre vents, puis ==rassemblement aux jours derniers==, et **YHWH** qui ==rétablit leur sort==.
+*Genèse* 10:22 le nomme en tête des fils de [[Shem-fils-de-Noaḥ|Shém]]. Voilà de quoi surprendre : ==la langue de l'Élam n'est parente d'aucune autre langue connue==. Elle ne ressemble ni à l'hébreu, ni à l'araméen, ni à la langue d'[[ʾAssur|ʾAshshūř]].
 
-Un peuple de la table des nations reçoit donc, comme Yisřāʾél, ==une dispersion et un retour==. C'est un des endroits où le corpus montre le plus clairement que ==ranger les peuples n'est pas les écarter==.
+La table ne range donc pas les peuples par langues, comme nous le ferions. Sans doute regarde-t-elle la carte : l'Élam touche la Mésopotamie, il a commercé et guerroyé avec elle pendant plus de deux mille ans.
+
+## L'arc et le retour
+
+Dès *Genèse* 14:1, un roi d'Élam, [[Kedorlaʿomer|Kədořlāʿomèř]], conduit une armée jusque dans la plaine de la mer Morte. *Ésaïe* 22:6 montre ses soldats portant le carquois. *Ésaïe* 21:2 les lance contre Babylone : « *monte, Élam !* ».
+
+Puis vient l'oracle de *Jérémie* 49:34-39. **YHWH** y brise « *l'arc d'Élam, le meilleur de leur **gəvūřāh*** ». Il disperse le peuple aux quatre vents. Et le dernier verset retourne tout : « *dans la suite des jours, je ferai revenir les captifs d'Élam* ».
+
+==La même promesse est faite à [[Moʾav|Mōʾāv]] et aux fils de ʿAmmōn== (*Jérémie* 48:47 et 49:6). Être dispersé, puis ramené : dans ce livre, ce n'est pas réservé à Yisřāʾél.
+
+La dernière image est calme. Dāniyyéʾl se voit à Shūshan, « *la citadelle qui est dans le pays d'Élam* », au bord d'une rivière (*Daniel* 8:2). Shūshan, c'est Suse.
 
 ## Voir aussi
 
 Sa maison : [[Shem-fils-de-Noaḥ|Shém]] son père ; ses frères [[ʾAssur|ʾAshshūř]], [[ʾAřpakhshad]], [[Loud|Lūd]], [[ʾĂřām]].
 
-Où le corpus le reprend : *Yəshaʿyāhū* 21, et l'oracle de *Yiřməyāhū* 49.
+Son roi : [[Kedorlaʿomer|Kədořlāʿomèř]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le pays y est nommé dix-sept fois. Des hommes portent aussi ce nom, dans *Esdras*, *Néhémie* et les *Chroniques*.
+- [« Elam », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/elam) : le nom élamite et le nom mésopotamien, Suse, l'histoire du pays, et sa langue qui n'entre dans aucune famille connue.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֵילָם : l'assyrien *Elamtu*, et les emplois du nom.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 204-205 : un peuple d'une autre langue, rangé chez [[Shem-fils-de-Noaḥ|Shém]] pour une raison de géographie ou de politique.
 
 ## Source
 

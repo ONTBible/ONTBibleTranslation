@@ -11,63 +11,59 @@
 
 ## Une chose qui tourne
 
-Un homme vient de perdre. Son demi-frère s'est assis sur le trône à sa place, et il va voir la mère du vainqueur pour lui demander une faveur. Il commence par un constat, et le constat est le verset qui explique ce mot mieux que tout le reste.
+ʾĂdoniyyāhū vient de perdre. Son jeune frère Shəlomoh est sur le trône, et il va voir la mère du vainqueur pour demander une faveur. Il commence ainsi :
 
-« *Tu sais que la **məlūkhāh** était à moi*, dit-il, *et c'est sur moi que tout le peuple avait tourné sa face pour que je règne.* » Puis vient la phrase : « *et la **məlūkhāh** a tourné, et elle est devenue à mon frère* » (*wa-tissov ha-məlūkhāh wa-təhī lə-ʾāḥī* / וַתִּסֹּב הַמְּלוּכָה וַתְּהִי לְאָחִי).
+> « *Tu sais que la* **məlūkhāh** *était à moi* […] *et la* **məlūkhāh** *a tourné, et elle est devenue à mon frère.* » (1 Rois 2:15)
 
-==Le verbe est celui d'une roue.== Il ne dit pas qu'on la lui a prise, ni qu'il l'a perdue par sa faute — il dit qu'elle ==s'est tournée==, comme une chose qui pivote et se retrouve face à quelqu'un d'autre. Et le mot qui suit est encore plus net : elle est ==devenue à== son frère. Elle n'a pas été transférée à un propriétaire ; elle est allée se poser ailleurs.
+Il ne dit pas qu'on la lui a volée. Elle a ==tourné==, comme une chose qui change de face et se retrouve devant quelqu'un d'autre. **Məlūkhāh** (מְלוּכָה), c'est ==la royauté qui passe de l'un à l'autre==.
 
-## Le mot n'appartient jamais à personne
+## Personne ne dit « ma məlūkhāh »
 
-Voilà maintenant le fait le plus étrange du témoin, et c'est celui qui décide.
+L'hébreu a trois mots pour la royauté, et la grammaire les sépare.
 
-Ce mot paraît vingt-quatre fois. ==Il n'est jamais au pluriel. Il ne porte jamais de suffixe possessif. Il n'est jamais en tête d'un construit.== Aucune des vingt-quatre occurrences ne dit *sa* **məlūkhāh**, ni *ta* **məlūkhāh**, ni la **məlūkhāh** de quelqu'un.
+| le mot | se met au pluriel | porte « ma, ta, sa » |
+|---|---|---|
+| malkhūth | rarement | presque une fois sur deux |
+| mamlākhāh | plus de deux fois sur cinq | parfois |
+| məlūkhāh | jamais | jamais |
 
-Compare : la **malkhūth** porte un suffixe possessif presque une fois sur deux, et régit vingt-cinq fois un nom propre. La **mamlākhāh** se met au pluriel deux fois sur cinq. ==Ce mot-ci ne fait rien de tout cela.== Il est toujours *la* **məlūkhāh**, avec l'article, seul, invariable — vingt fois sur vingt-quatre exactement sous cette forme.
-
-Un mot qui ne peut grammaticalement appartenir à personne est un mot qui nomme ==une chose toujours en transit==. C'est ce que la langue dit de lui avant qu'aucun verset ne le dise.
+La **məlūkhāh** paraît vingt-quatre fois. Vingt fois, c'est « *la* **məlūkhāh** », avec l'article. Aucun roi ne l'appelle sienne. L'ONT en tire une image : c'est la chose elle-même, vue au moment où elle change de main.
 
 ## Ce qu'on lui fait
 
-Alors regarde les verbes, puisque c'est tout ce qu'il reste. ==La moitié des emplois en portent un==, et ce sont tous des verbes de déplacement.
+Suis-la de verset en verset, dans l'histoire des rois.
 
-On la ==tourne== vers un homme : « *il tourna la **məlūkhāh** vers* » le berger devenu roi (*wa-yassév ʾèth ha-məlūkhāh lə-Dāwīd* / וַיַּסֵּב אֶת הַמְּלוּכָה לְדָוִיד). On la ==prend de la main== d'un autre : « *je prendrai la **məlūkhāh** de la main de son fils* » (*wə-lāqaḥtī ha-məlūkhāh mi-yad bənō* / וְלָקַחְתִּי הַמְּלוּכָה מִיַּד בְּנוֹ). On la ==donne dans la main== d'un usurpateur. On veut la ==ramener== à un héritier. On la ==saisit==. On la ==demande== pour quelqu'un. Et une fois, dans un lieu d'assemblée, on la ==renouvelle== — comme on remet en état une chose qui a servi.
+- Shāʾūl la « *conquiert* » (1 Samuel 14:47).
+- À sa mort, **YHWH** la « *fait tourner* » vers Dāwid (1 Chroniques 10:14).
+- Pendant la révolte, on crie à Dāwid qu'elle est « *donnée dans la main* » de son fils ʾAvshālōm (2 Samuel 16:8).
+- Elle est « *prise de la main* » du fils de Shəlomoh, et donnée à Yāřovʿām (1 Rois 11:35).
+- Řəḥavʿām lève une armée pour la « *faire revenir* », et doit y renoncer (1 Rois 12:21).
 
-Prends du recul sur cette liste. ==Ce sont les verbes qu'on emploie pour un objet qu'on se passe.== Aucun n'est un verbe d'exercice : rien ici ne dit gouverner, juger, protéger. Ce mot ne regarde pas ce qu'un roi fait — il regarde ==le moment où la fonction change de mains==.
+Prendre, donner, tourner, ramener. Une fois pourtant, quelqu'un la « fait », au sens de l'exercer. C'est ʾĪzèvèl, qui se moque de son mari : « *c'est toi, maintenant, qui fais la* **məlūkhāh** *sur Yisřāʾél ?* » (1 Rois 21:7). Et c'est elle qui va agir à sa place.
 
-## La semence de la **məlūkhāh**
+## La semence de la məlūkhāh
 
-Il y a une expression que le corpus emploie quatre fois, toujours dans des récits de catastrophe, et elle est la preuve écrite de tout ce qui précède.
+Quatre fois, on parle de « *la semence de la* **məlūkhāh** », *zèřaʿ ha-məlūkhāh* : les gens de sang royal. Et les quatre fois, le royaume s'est écroulé.
 
-Quand on emmène des jeunes gens d'un palais vaincu pour les former à la cour du vainqueur, on les prend « *de la semence de la **məlūkhāh*** » (*mi-zèřaʿ ha-məlūkhāh* / מִזֶּרַע הַמְּלוּכָה). Quand un homme assassine le gouverneur laissé sur place, le récit prend soin de dire qu'il était, lui aussi, « *de la semence de la **məlūkhāh*** ». Un **nāvīʾ** raconte enfin qu'un empereur a pris quelqu'un « *de la semence de la **məlūkhāh*** » et a coupé une **bəřīth** avec lui.
+Le roi de Babylone en prend un, et coupe une **bəřīth** avec lui (Ézéchiel 17:13). On en choisit d'autres pour servir à la cour du vainqueur (Daniel 1:3). Un homme de cette semence assassine le gouverneur laissé dans le pays (2 Rois 25:25 ; Jérémie 41:1).
 
-*Zèřaʿ* est la semence : ==ce qui contient de quoi se continuer==, et qui dit d'un seul mot la graine et la descendance. Alors la formule se lit d'elle-même. ==La **məlūkhāh** a une lignée== — un canal par lequel elle passe —, et ce canal est ce qu'un vainqueur surveille en premier. On ne prend pas ces jeunes gens parce qu'ils sont nobles : on les prend parce qu'ils sont ==la voie par où la chose pourrait revenir==.
+*Zèřaʿ* dit la graine et la descendance. Tant qu'il reste une graine, la chose peut repousser, et le vainqueur le sait.
 
-## Ce qui reste quand il n'y a plus de roi
+## Où elle s'arrête
 
-Le mot finit par sortir de la cour, et il le fait sans changer de sens.
+Le petit livre de ʿOvadyāh finit sur trois mots hébreux : « *et la* **məlūkhāh** *sera à* **YHWH** » (Abdias 21). Un psaume commencé dans la détresse le dit au présent : « *car à* **YHWH** *est la* **məlūkhāh** » (Psaume 22:29 (22:28)).
 
-Un **nāvīʾ** annonce le jour où des sauveurs monteront juger la montagne de l'adversaire, et il clôt son livre sur sept mots : « *et la **məlūkhāh** sera à **YHWH*** » (*wə-hāyəthāh la-YHWH ha-məlūkhāh* / וְהָיְתָה לַיהוָה הַמְּלוּכָה). Un chant de détresse, arrivé au bout de sa plainte, dit la même chose au présent : « *car à **YHWH** est la **məlūkhāh*** », et il gouverne parmi les **gōyim** (*kī la-YHWH ha-məlūkhāh* / כִּי לַיהוָה הַמְּלוּכָה).
-
-Regarde la forme de ces deux phrases. ==C'est exactement celle de l'homme qui avait perdu== : « *la **məlūkhāh** était à moi* », puis « *elle est devenue à mon frère* ». La même construction, le même petit *l* d'attribution — et au bout de la course, ==un dernier tour de la roue== qui la pose là où elle ne tournera plus.
-
-Ce n'est pas une image pieuse ajoutée après coup. C'est le mot qui fait son travail jusqu'au bout : ==une chose qui change de mains ne peut s'arrêter que dans une main qui ne meurt pas.==
-
-## Ce qui la sépare de ses deux voisines
-
-La **malkhūth** est ==la charge tenue==, et elle porte le nom de celui qui la tient. La **mamlākhāh** est ==le territoire==, et elle se compte en villes. La **məlūkhāh** est ==la fonction en tant qu'elle se transmet==, et c'est pourquoi elle n'a ni pluriel, ni possesseur, ni descendance grammaticale — ==rien de ce qui fixe un mot à quelqu'un==.
-
-L'image tient en une ligne : ==on compte une **mamlākhāh** en villes, une **malkhūth** en années, et on ne compte pas une **məlūkhāh** du tout.==
-
-## Ce sur quoi cette fiche repose
-
-Les vingt-quatre emplois du lemme, ==relevés et lus un par un==, ce que leur petit nombre permet. La morphologie de chacun : zéro pluriel, zéro suffixe possessif, zéro construit en tête, vingt articles définis sur vingt-quatre. Les verbes ont été comptés dans une fenêtre de quatre mots : ==douze emplois sur vingt-quatre portent un verbe de déplacement==, contre un quart pour chacun des deux autres mots de la racine. Ce rapport du simple au double est la mesure qui fonde cette fiche.
-
-Le mot ==ne paraît pas dans la Torah==, et le corpus de l'ONT ne l'a donc pas encore rencontré. Il deviendra brûlant le jour où un peuple demandera un roi : l'un des tout premiers emplois est « *le **mishpāt** de la **məlūkhāh*** », écrit dans un livre et déposé ce jour-là. Cette fiche sera reprise alors.
+Réécoute ʾĂdoniyyāhū : « *elle était à moi* », « *elle est devenue à mon frère* ». C'est la même tournure, *la-* et un nom. Elle a beaucoup tourné. Ici, elle a trouvé où se poser.
 
 ## Voir aussi
 
-**mèlèkh**, celui qui reçoit la chose. **malkhūth**, la charge une fois tenue. **mamlākhāh**, le territoire. **bəřīth**, la structure d'engagement qu'un vainqueur coupe avec la semence qu'il a prise. **nāvīʾ**, celui qui annonce le dernier tour.
+**mèlèkh**, celui qui la reçoit. **malkhūth**, la royauté comme règne de quelqu'un. **mamlākhāh**, le royaume. **zèřaʿ**, la semence.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les vingt-quatre emplois ont été relus un par un : aucun pluriel, aucun possessif, aucun dans la *Tōřāh*. Pour comparer : *malkhūth*, 91 emplois ; *mamlākhāh*, 117.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מְלוּכָה : « royauté, fonction royale », avec le sens d'exercer la royauté en 1 Rois 21:7.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מְלוּכָה : le mot est formé sur *mālakh*, « régner ».
 
 ## Formes
 

@@ -9,17 +9,41 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Ce que le mot dit
+## Ce dont ʾĔlohīm s'arrête
 
-Le mot qui désigne ce dont **ʾĔlohīm** cesse au septième jour : toute sa ==məlāʾkhāh== (*məlaʾkhāh* / מְלַאכָה), l'ouvrage qu'il avait fait. Et c'est un mot précis, qu'il ne faut pas traduire par « travail » tout court. ==Məlāʾkhāh== est ==le travail qualifié== — celui du métier, de la conception, de l'exécution réfléchie. Pas la peine, pas l'effort brut, pas ce qu'on fait à la sueur de son front. Un artisan a une ==məlāʾkhāh== ; un homme qui porte des pierres n'en a pas.
+« *Et* **ʾĔlohīm** **kālāh**, *au septième jour, sa* məlāʾkhāh *qu'il avait faite* » (Genèse 2:2). Le mot revient trois fois en deux versets. On le traduit par « œuvre », « ouvrage ».
 
-Or c'est ==le même mot== qui reviendra pour la construction du Tabernacle. Toute la ==məlāʾkhāh== du sanctuaire — les tentures, l'or battu, les chérubins, la lampe d'une seule pièce — et ceux qui l'accomplissent sont remplis de **ḥokhmāh**, de **bīnāh** et de **daʿath** pour cela.
+*Məlāʾkhāh* (מְלָאכָה), c'est ==l'ouvrage qu'on a à faire==. Il est de la même racine que *malʾākh*, l'envoyé. L'ONT entend les deux ensemble : une tâche confiée, qu'on mène au bout.
 
-Rapproche les deux emplois et le récit se lit d'un coup. Ce dont **ʾĔlohīm** cesse au septième jour, c'est ==l'ouvrage d'un architecte qui vient d'achever un sanctuaire==. Non pas une production, non pas un labeur : une œuvre de métier, menée à son terme, dans laquelle on va maintenant résider. Le cosmos et le Tabernacle sont décrits avec le même vocabulaire, et le corpus ne prend jamais la peine de le souligner — il compte sur le lecteur pour l'entendre.
+## Le chantier de la tente
 
-Ce qui donne aussi son sens à ce dont on cesse chaque septième jour. L'interdiction ne porte pas sur la fatigue ni sur l'utile : elle porte sur la ==məlāʾkhāh==. On ne s'abstient pas de se dépenser — ==on s'abstient de faire œuvre==. Ce qui est infiniment plus exigeant, et infiniment plus clair.
+Le mot revient en foule dans l'Exode, quand on fabrique la tente du désert. L'artisan principal, Bətsalʾél, est rempli de **ḥokhmāh**, de *təvūnāh*, de **daʿath** « *et de toute* məlāʾkhāh » (Exode 31:3). Il taille, il coule l'or, il brode des **kəřuvīm** sur les tentures.
 
-La racine est celle de *malʾākh*, l'envoyé — ce qui est confié, la mission. Une ==məlāʾkhāh== est un ouvrage ==qu'on a reçu à faire==.
+Et à la fin, la phrase de la Genèse est redite : « *et* [[Mosheh|Moshèh]] **kālāh** *la* məlāʾkhāh » (Exode 40:33). Le monde et la tente s'achèvent avec les mêmes mots. L'ONT lit donc le septième jour comme celui d'un bâtisseur dont la demeure est prête.
+
+## Le métier de tout le monde
+
+Ne crois pas pour autant que le mot soit réservé aux artistes. Il couvre toute occupation.
+
+- Dans la tempête, les marins demandent à Yōnāh : « *quelle est ta* məlāʾkhāh ? » Quel est ton métier (Jonas 1:8) ?
+- Sur le chantier des murs de Yəřūshālayim, les porteurs font la *məlāʾkhāh* d'une main et tiennent une arme de l'autre (Néhémie 4:11 (4:17)).
+- Le mot désigne même les biens de quelqu'un : la *məlāʾkhāh* de Yaʿăqov, ce sont ses troupeaux (Genèse 33:14).
+
+## Ce qu'on pose le septième jour
+
+« *Six jours tu serviras, et tu feras toute ta* məlāʾkhāh. *Et le septième jour est* shabbāth *pour* **YHWH** : *tu ne feras aucune* məlāʾkhāh » (Exode 20:9-10). C'est le mot du septième jour du monde, et le texte le rappelle aussitôt.
+
+Que faut-il poser, au juste ? La loi ne donne pas de liste complète. Yiřməyāhū en donne un exemple : porter un fardeau par les portes de la ville (Jérémie 17:22). Il s'agit moins de ne pas se fatiguer que de laisser l'ouvrage en repos, pour soi, ses enfants, ses serviteurs, ses bêtes et l'étranger de passage.
+
+## Voir aussi
+
+**kālāh**, mener à son terme. *shāvath*, cesser. **malʾākh**, l'envoyé, de la même racine. **ḥokhmāh**, le savoir-faire de l'artisan. *ʿāvad*, servir.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 167 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מְלָאכָה : « occupation, travail, ouvrage », et aussi « biens » ; le mot est rangé sous la racine לאך, avec *malʾākh*.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מְלָאכָה : pour *malʾākhāh*, au sens premier de « mission », de la racine « envoyer ».
 
 ## Formes
 

@@ -4,20 +4,49 @@
 
 *TSÈ-dèq* — on appuie sur *TSÈ*.
 
-- *ts* : d'un seul geste, comme dans « tsar ».
+- *ts* : d'un seul geste, comme dans « tsar ».
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Ce que le mot dit
+## La balance du marché
 
-Un fil à plomb pendu le long d'un mur. Le mur est droit ou il ne l'est pas, et cela ne se discute pas : le fil le dit. L'hébreu appelle ==tsèdèq== (*tsèdèq* / צֶדֶק) cet état de conformité — non pas une opinion sur ce qui devrait être, mais ==l'aplomb effectif== d'une chose par rapport à ce qu'elle doit être.
+Un marchand a deux pierres dans son sac. La grosse, pour acheter. La petite, pour vendre. Le client ne voit rien.
 
-C'est la racine dont sortent trois mots que le corpus ne confond jamais. Le ==tsèdèq== est ==l'ordre juste== lui-même. La **tsədāqāh** en est la forme agissante — le fait de tenir cet ordre autour de soi. Le **tsaddīq** est l'homme chez qui il tient. Et son envers, le **řāshāʿ**, est celui dont l'existence a dévié.
+La loi connaît la ruse : « *Tu n'auras pas dans ton sac pierre et pierre, une grande et une petite* » (*Deutéronome* 25:13). Il faut « *des balances de **tsèdèq**, des pierres de **tsèdèq*** » (*Lévitique* 19:36).
 
-Le français a fondu tout cela dans « justice », et le mot a pris une couleur qu'il n'a pas en hébreu. Notre justice est morale et abstraite : une idée qu'on peut discuter en soi, une vertu qu'on possède, une institution. Le ==tsèdèq== ne se discute pas plus qu'un aplomb : ==il se vérifie==. Des poids exacts dans un sac, une frontière de champ respectée, un salaire versé le soir même, une veuve qui n'est pas dépouillée — voilà où il se constate.
+Voilà le mot dans sa forme la plus simple. *Tsèdèq* (צֶדֶק), ==c'est ce qui est juste comme une balance est juste== : la chose est conforme à ce qu'elle doit être, et ==cela se vérifie==.
 
-Le nom d'un homme le porte, et cet homme paraît une seule fois dans tout le corpus. ==Malkī-Tsèdèq== — *malkī* : mon roi ; *tsèdèq* : l'ordre juste. Il sort à la rencontre d'==ʾAvřām== avec du pain et du vin, il est **kohén** d'**ʾÉl ʿÈlyōn**, il bénit, il reçoit le dixième, et il disparaît. Ni lignée, ni sanctuaire, ni loi : la fonction avant l'institution, et le nom dit ce qu'il tient.
+## Trois mots d'une même famille
 
-Le **mishpāt**, enfin, est ce qui rétablit le ==tsèdèq== quand il s'est rompu. L'un est l'état, l'autre l'acte — et le corpus les nomme presque toujours ensemble, parce qu'un ordre sans décision qui le redresse ne tient pas une génération.
+- Le **tsèdèq** est la mesure juste, l'ordre droit.
+- La **tsədāqāh** est de la même racine ; elle dit souvent l'acte ou l'état de celui qui s'y tient.
+- Le **tsaddīq** est l'homme qui est dans cet ordre.
+
+Les deux premiers sont si proches que la Bible les emploie parfois l'un pour l'autre. En face d'eux se tient le **řāshāʿ**, celui à qui le juge donne tort.
+
+Notre mot « justice » fait penser à une idée, ou à un tribunal. Le **tsèdèq** peut être dans une pierre, au fond d'un sac.
+
+## Dans la ville
+
+Le juge a la même obligation que le marchand : « *C'est avec **tsèdèq** que tu jugeras ton prochain* », sans favoriser ni le pauvre ni le grand (*Lévitique* 19:15). Le *Deutéronome* le répète deux fois de suite, comme on frappe du poing : « **tsèdèq**, **tsèdèq**, *tu poursuivras* » (*Deutéronome* 16:20).
+
+Le mot marche souvent avec le **mishpāt**, la décision du juge : trente versets les ont ensemble. L'ONT lit ainsi le couple : le **tsèdèq** est l'ordre droit, le **mishpāt** est ==ce qui le redresse== quand il a été tordu.
+
+Yəshaʿyāhū regarde Yəřūshālayim et se souvient : « *Le **tsèdèq** y passait la nuit, et maintenant des assassins !* » (*Ésaïe* 1:21) Il en parle comme d'un habitant qui aurait quitté la maison. Un jour, dit-il, on l'appellera de nouveau « *ville du* **tsèdèq** » (*Ésaïe* 1:26).
+
+## Un roi qui porte ce nom
+
+[[Malki-tsedeq|Malkī-Tsèdèq]] : *malkī*, mon roi, et **tsèdèq**. Il sort à la rencontre d'[[ʾAvram|ʾAvřām]] avec du pain et du vin (*Genèse* 14:18). Il est roi, il est **kohén**, il bénit. Puis il disparaît.
+
+Son nom ne revient qu'une fois dans la Bible hébraïque, dans un psaume adressé à un roi : « *Tu es **kohén** pour **ʿōlām**, à la manière de* [[Malki-tsedeq|Malkī-Tsèdèq]] » (*Psaumes* 110:4).
+
+## Voir aussi
+
+**tsədāqāh**, **tsaddīq**, les deux mots de sa famille. **mishpāt**, son compagnon. **řāshāʿ**, l'envers. [[Malki-tsedeq|Malkī-Tsèdèq]], qui le porte dans son nom.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 119 fois, dont 49 dans les *Psaumes* et 25 dans *Ésaïe*. Trente versets l'ont avec **mishpāt**.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צֶדֶק : ce qui est droit, juste, conforme ; les balances et les poids justes y sont les premiers exemples.
 
 ## Source
 

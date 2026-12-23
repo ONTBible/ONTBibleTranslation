@@ -9,27 +9,35 @@
 
 ## Le shém
 
-De *nāʿam* (*nāʿam* / נָעַם) — être agréable, doux. ==La douceur==, au sens de ce qui rend une chose bonne à vivre : un chemin qui va bien, une parole qui repose, un lieu où l'on se tient volontiers.
+*Naʿămāh* (*Naʿămāh* / נַעֲמָה) veut dire ==l'agréable, la douce==. Le verbe se dit d'une terre où il fait bon vivre (*Genèse* 49:15). Il se dit d'un ami : Dāwid pleure Yəhōnāthān et lui dit « *tu m'étais si doux* » (*2 Samuel* 1:26).
 
-## Ce que le texte ne dit pas d'elle
+## Une phrase, et rien d'autre
 
-Fille de [[Tsillāh]], sœur de [[Tūval-Qayin]]. Elle est nommée, et c'est tout.
+> « *Et la sœur de [[Tūval-Qayin]] était Naʿămāh.* » (*Genèse* 4:22)
 
-Aucune fonction ne lui est assignée. Aucun acte ne lui est attribué. Aucune descendance ne part d'elle. Le texte la pose et passe à la ligne suivante.
+C'est tout. Son père est [[Lamekh-fils-de-Metoushael|Lèmèkh]], sa mère [[Tsillāh]]. Ses trois frères ont chacun leur œuvre : la tente, la musique, le métal. Elle, on ne dit pas ce qu'elle fait, ni si elle a eu des enfants.
 
-Ce silence n'est pas ordinaire ici, et c'est ce qui le rend lisible. ==Tous les autres de ce chapitre sont dits par ce qu'ils font== — l'acquisition, l'inauguration, la tente, la lyre, le bronze. Les femmes elles-mêmes sont au moins mères. Elle est dite par ==ce qu'elle est==, et rien de plus.
+Pourtant ==on a gardé son nom==. Au chapitre suivant, aucune fille n'a de nom. Le texte dit seulement, d'ancêtre en ancêtre : « *il engendra des fils et des filles* ». Quelqu'un a donc voulu qu'on se souvienne d'elle.
 
-## Pourquoi on ne comblera pas
+## Ceux qui ont voulu en savoir plus
 
-La règle de l'ONT est de ne pas remplir ce que le texte laisse vide, et c'est ici qu'elle coûte le plus, parce que la tentation est forte : on voudrait lui donner un rôle. On ne sait pas pourquoi elle est là. Ce qu'on peut dire sans inventer tient en une observation de place : ==au terme d'une lignée qui s'achève sur un chant de vengeance et sur les premières lames, le dernier nom prononcé est celui de la douceur==.
+Un tel silence donne envie de le remplir. Dans *Bereshit Rabbah*, un sage affirme qu'elle fut l'**ʾishshāh** de [[Noaḥ]], et que son nom vient de ses actes, qui étaient doux. D'autres sages lui répondent aussitôt : ==non, c'était une autre femme==.
 
-Le texte le pose et se tait. C'est sa manière, et le silence est ici l'information.
+Le texte biblique ne dit rien de cela. L'ONT s'arrête où il s'arrête. Le dernier nom de la lignée de [[Qayin]] est celui d'une femme, et ce nom dit la douceur. Le verset suivant est le chant du sang.
+
+## D'autres Naʿămāh
+
+Une femme de ʿAmmōn porte le même nom : c'est la mère du roi Řəḥavʿām, le fils de Shəlomoh (*1 Rois* 14:21). Et une petite ville de Yəhūdāh s'appelle aussi Naʿămāh (*Josué* 15:41).
 
 ## Voir aussi
 
-Sa maison : [[Tsillāh]] sa mère, [[Lamekh-fils-de-Metoushael|Lèmèkh]] son père, [[Tūval-Qayin]] son frère, [[Yāvāl]] et [[Youval|Yūvāl]] du premier lit.
+Sa maison : [[Lamekh-fils-de-Metoushael|Lèmèkh]] et [[Tsillāh]] ses parents, [[Tūval-Qayin]] son frère, [[Yāvāl]] et [[Youval|Yūvāl]] ses demi-frères.
 
-Ce que son **shém** touche : celui d'[[ʿĀdāh]] et celui de [[Tsillāh]] — les trois femmes de cette lignée, nommées par ce qu'elles sont.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. La fille de Lèmèkh n'y est nommée qu'une fois, *Genèse* 4:22.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נַעֲמָה, pour les deux femmes et la ville ; à l'entrée נָעֵם pour le verbe.
+- [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), pour la discussion des sages sur elle et Noaḥ.
 
 ## Source
 

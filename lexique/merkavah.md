@@ -8,19 +8,40 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Ce que le mot dit
+## Un char qu'on attelle
 
-Un homme au bord d'un fleuve, dans un pays qui n'est pas le sien, parmi des déportés. Le ciel s'ouvre, et ce qu'il voit, il met un chapitre entier à essayer de le dire : des vivants à quatre faces, des roues dans des roues pleines d'yeux, une étendue comme du cristal, et au-dessus une forme d'homme sur quelque chose qui ressemble à un trône. Il n'affirme presque rien — il écrit *comme*, *une sorte de*, *l'aspect de*.
+En [[Mitsřayim]], Pařʿoh fait monter Yōséf « *sur sa seconde **mèřkāvāh*** », et l'on crie devant lui (*Genèse* 41:43). Plus tard, le chant de la mer dit : « *les **mèřkāvāh** de Pařʿoh et son armée, il les a jetées à la mer* » (*Exode* 15:4).
 
-Ce qu'il a vu porte un nom : ==mèřkāvāh== (*mèřkāvāh* / מֶרְכָּבָה). La racine *řākhav* veut dire monter, chevaucher, prendre place sur un attelage.
+Voilà ce que le mot nomme : ==un char==, attelé à des chevaux, celui du roi et celui de la guerre. Il vient de *řākhav*, « monter, chevaucher ». Sur quarante-quatre emplois, presque tous sont des chars qu'on pourrait toucher.
 
-Il ne faut pourtant pas y voir un chariot. Notre mot dit un véhicule, quelque chose qu'on utilise pour se déplacer, un objet. La ==mèřkāvāh== est ==le trône qui se meut== — le siège du gouvernement du monde, et le fait qu'il se déplace est l'information principale. Un trône qui bouge est un trône qui n'est pas attaché à un lieu.
+## Les chars de **YHWH**
 
-C'est ce qui rend la vision si lourde à l'endroit où elle survient. L'homme qui la reçoit est en exil ; le Temple est loin, et il sera détruit. Voir la ==mèřkāvāh== au bord d'un fleuve étranger, c'est voir que ==le gouvernement n'est pas resté là-bas== — qu'il n'est pas prisonnier d'un bâtiment.
+Les **nəvīʾīm** lui en donnent aussi. « *Voici, **YHWH** vient dans le feu, et ses **mèřkāvāh** sont comme l'ouragan* » (*Ésaïe* 66:15). Zəkhařyāh voit quatre **mèřkāvāh** sortir d'entre deux montagnes, avec leurs chevaux de quatre couleurs (*Zacharie* 6:1-3).
 
-Le corpus range ces textes dans un mode qui leur est propre, les *Nistāřōth* : ce qui est structurellement voilé, l'architecture du réel derrière l'histoire visible. On n'y monte pas par curiosité. La tradition juive fera de la ==mèřkāvāh== le domaine le plus réservé de l'étude, et le corpus garde cette prudence.
+Et il y en a une dans la Maison de **YHWH**. Quand Dāwid remet à Shəlomoh les plans de la Maison, il y a l'or « *pour le modèle de la **mèřkāvāh**, les **kəřuvīm*** » qui étendent leurs ailes sur l'arche (*1 Chroniques* 28:18). ==Les **kəřuvīm** d'or sont un char== : ce qui porte **YHWH**.
 
-Son premier emploi en corps de texte, dans l'ONT, se trouve dans *Tōlədōth ʾĀdām wə-Ḥawwāh*. Le mot reste en hébreu partout : « char divin » ferait un objet, « trône-char » ferait une glose. L'hébreu tient les deux en un mot, et c'est ce qu'il faut garder.
+## Ce que Yəḥèzqéʾl a vu
+
+Un homme se tient au bord d'un fleuve, le Kəvāř, parmi les déportés de Babylone. Les **shāmayim** s'ouvrent. Il voit des vivants, puis des roues, « *comme si la roue était au milieu de la roue* », et leurs jantes pleines d'yeux. Au-dessus, une étendue brillante comme la glace. Au-dessus encore, « *la ressemblance d'un trône* », et sur le trône « *une ressemblance, comme l'aspect d'un **ʾādām*** » (*Ézéchiel* 1).
+
+Il n'affirme presque rien. Il écrit *comme*, *la ressemblance de*, *l'aspect de*. Et surtout, ==il n'écrit jamais le mot *mèřkāvāh*==. Il dit seulement à la fin ce que c'était : « *l'aspect de la ressemblance de la **kāvōd** de **YHWH*** » (1:28).
+
+Ce que la vision lui apprend tient dans les roues. ==Ce trône se déplace.== Le livre le suivra : la **kāvōd** quitte la Maison (10:18), quitte la ville (11:23), et revient un jour par l'orient (43:2-4). Un déporté pouvait croire **YHWH** resté là-bas, dans sa Maison. Il le voit au bord d'un fleuve étranger.
+
+## Comment la vision a reçu ce nom
+
+Le nom est venu après, et l'on peut le suivre. Au début du deuxième siècle avant notre ère, Ben Sira fait la liste des grands hommes de son peuple. Il écrit : « *Yəḥèzqéʾl vit une vision, et il raconta les sortes de **mèřkāvāh*** » (*Siracide* 49:8). Un mot du char de guerre est devenu ==le nom d'une vision==.
+
+Trois ou quatre siècles plus tard, les maîtres d'Israël la protègent. La Mishnah défend d'expliquer « *la **mèřkāvāh*** » même à un seul élève, « *à moins qu'il ne soit sage et qu'il ne comprenne de lui-même* » (*Ḥagigah* 2:1). On ne s'en approche pas par curiosité.
+
+C'est ce sens-là que l'ONT garde dans *Tōlədōth ʾĀdām wə-Ḥawwāh*, où la **mèřkāvāh** vient chercher **ʾĀdām**. Elle range ces textes parmi les *Nistāřōth*, les choses voilées. « Char » serait trop petit ; ==« trône qui se déplace » serait une explication, non un mot==.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 44 emplois, et aucun dans le livre d'*Ézéchiel*.
+- [Ben Sira 49:8](https://www.sefaria.org/Ben_Sira.49.8), dans son texte hébreu : *zené mèřkāvāh*, « les sortes de char ».
+- [Mishnah, *Ḥagigah* 2:1](https://www.sefaria.org/Mishnah_Chagigah.2.1), vers l'an 200 : la liste de ce qu'on n'enseigne pas en public.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מֶרְכָּבָה. Il rapproche l'ougaritique *mrkbt* et l'akkadien *narkabtu*, « char » : le mot est commun à toute la région.
 
 ## Source
 

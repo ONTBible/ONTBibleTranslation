@@ -6,115 +6,58 @@
 
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le français n'a rien, et les relais habituels sont faux
+## Un petit mot qu'on ne traduit pas bien
 
-Les traductions rendent *nāʾ* par « je te prie », « de grâce », ou ne le rendent
-pas du tout. Les trois sont des solutions de désespoir, et la première est
-==franchement fausse==. Elle fait de *nāʾ* une formule de politesse. Or il y a dans le corpus écrit ==un
-verset qui interdit cette lecture==, et il suffit à lui seul.
+*Nāʾ* n'a que deux lettres, et il revient quatre cent trois fois. Il se pose toujours ==juste après== un autre mot, le plus souvent un verbe : *lèkh nāʾ*, va donc ; *řəʾéh nāʾ*, regarde donc.
 
-### Le verset qui tranche
+Les traductions disent « je te prie », ou rien du tout. « Je te prie » est souvent juste. [[ʾAvřām]] dit à [[Lōt]] : « *qu'il n'y ait pas, je te prie, de querelle entre moi et toi* » (*ʾal nāʾ thəhī məřīvāh* / אַל־נָא תְהִי מְרִיבָה, *Genèse* 13:8). Un maître du Talmud le dit même en règle : « *nāʾ n'est qu'un mot de demande* ». Mais certains versets ne se laissent pas prier.
 
-**YHWH** parle, et il parle de son propre mouvement :
+## Quand il n'y a personne à prier
 
-> « *ʾéřədāh nāʾ wə-ʾèřʾèh* » — « *que je descende donc, et que je voie* ».
+**YHWH** parle de [[Sedom|Sədom]], dont le cri est monté jusqu'à lui : « *que je descende donc, et que je voie* » (*ʾéřədāh nāʾ wə-ʾèřʾèh* / אֵרֲדָה־נָּא וְאֶרְאֶה, *Genèse* 18:21). ==Il ne demande la permission de personne.== Il parle de ce qu'il va faire, lui.
 
-Il s'agit de la descente sur [[Sedom|Sədom]], après que la *zaʿăqāh* est montée
-jusqu'à lui. ==Personne n'est prié de rien.== Aucun interlocuteur n'a à
-consentir. **YHWH** emploie la particule ==sur sa propre action==, dans une
-phrase où il est seul sujet et seul agent.
-
-Si *nāʾ* était « s'il te plaît », cette phrase n'aurait pas de sens. Elle en a
-un, donc *nāʾ* est autre chose.
+[[Mosheh|Moshèh]] est seul au désert, devant un buisson qui brûle sans se consumer. Il se dit : « *que je me détourne donc, et que je voie cette grande vision* » (*ʾāsuřāh nāʾ wə-ʾèřʾèh* / אָסֻרָה־נָּא וְאֶרְאֶה, *Exode* 3:3). C'est la même tournure, presque les mêmes mots. ==Ni l'un ni l'autre ne prie quelqu'un== : chacun se décide.
 
 ## Ce qu'il fait
 
-Voici ce qu'on peut en dire sans rien ajouter.
+Les grammaires disent que *nāʾ* ==donne du poids== à ce qu'on vient de dire : une demande, un avertissement, une supplication, une résolution. Il ne change pas le contenu de la phrase. Il fait entendre ==que celui qui parle y tient==, ici et maintenant.
 
-*Nāʾ* ==attache l'énoncé à celui qui le prononce, et au moment où il le
-prononce==. Il ne modifie pas le contenu de la demande : il modifie ==la
-position du locuteur par rapport à elle==. Avec *nāʾ*, celui qui parle n'énonce
-pas une règle qui vaudrait toujours — il ==s'engage, ici, dans ce cas-ci==.
+C'est pourquoi il suit presque toujours une volonté : un ordre, un souhait, un « que je fasse ». Pour défendre, l'hébreu a deux négations. *Nāʾ* va avec *ʾal*, « que cela n'arrive pas » ; ==il ne suit jamais *loʾ*==, qui dit simplement que cela n'est pas. On presse une demande ; on ne presse pas un fait.
 
-C'est pourquoi il paraît presque toujours sur des formes qui sont déjà des
-mouvements de la volonté : l'impératif, le cohortatif — la forme par laquelle
-on dit « que je fasse » —, et la défense en *ʾal*. ==Il ne se pose jamais sur
-un constat.==
+## ʾAvřāhām devant YHWH
 
-Et c'est pourquoi, aussi, la négation qui le reçoit est toujours *ʾal* et
-jamais *loʾ*. Dans le corpus écrit, ==six *ʾal nāʾ*, zéro *loʾ nāʾ*==. Le partage
-est net : on peut presser une demande, on ne presse pas un fait. Voir la fiche
-de *loʾ*.
+C'est là qu'on l'entend le mieux. [[ʾAvřāhām]] plaide pour la ville, et le nombre descend : cinquante, quarante-cinq, quarante, trente, vingt, dix. Aux premières marches, il parle simplement. ==Quand le nombre devient petit, le petit mot arrive==, et il ne le lâche plus :
 
-## L'intercession, ou le mot regardé à la loupe
+- à trente : « *que **ʾĂdonāy**, je te prie, ne s'enflamme pas, et que je parle* » (*ʾal nāʾ yiḥař* / אַל־נָא יִחַר, *Genèse* 18:30) ;
+- à vingt : « *voici donc, j'ai osé parler à **ʾĂdonāy*** » (*hinnéh nāʾ hōʾaltī* / הִנֵּה־נָא הוֹאַלְתִּי, 18:31) ;
+- à dix : « *que **ʾĂdonāy**, je te prie, ne s'enflamme pas* », encore une fois (18:32).
 
-*Bə-řéʾshīth* 18 est l'endroit où la particule travaille le plus, et où l'on voit
-le mieux ce qu'elle fait. [[ʾAvřāhām]] se tient devant **YHWH** et fait descendre le compte — cinquante,
-quarante-cinq, quarante, trente, vingt, dix. ==À chaque marche, le mot
-revient.==
+Il l'avait déjà dit une fois, au moment de se nommer lui-même « *poussière et cendre* » (18:27). Sans ces *nāʾ*, on lirait un marchandage. Avec eux, on entend ==un homme qui sait à qui il parle, et qui continue==.
 
-> « *hinnéh nāʾ hōʾaltī lə-dabbéř ʾèl **ʾĂdonāy*** » — « *voici, j'ai osé parler à
-> **ʾĂdonāy*** », et je ne suis que poussière et cendre.
->
-> « *ʾal nāʾ yiḥař la-ʾDonāy* » — « *que **ʾĂdonāy** ne s'enflamme pas* ».
+## Deux compagnons
 
-Ôtez les *nāʾ* et il reste une négociation : un homme qui obtient un rabais par
-étapes. Gardez-les, et vous avez autre chose — ==un homme qui remet son propre
-poids dans la balance à chaque question==. Il ne gagne pas du terrain : il
-==se replace== six fois de suite.
+==*Hinnéh nāʾ*==, « voici donc » : on montre, et l'on tient à être suivi. [[Sarai|Sāřay]] dit à [[ʾAvřām]] : « *voici donc, **YHWH** m'a retenue d'enfanter ; va donc vers ma **shifḥāh*** » (*Genèse* 16:2). Deux *nāʾ* dans un seul verset : l'un pour montrer, l'autre pour demander.
 
-C'est cela que la particule dit et que le français ne sait pas porter. Non
-« s'il vous plaît », mais ==*et c'est moi qui le demande*==.
+==*ʾAl nāʾ*==, « que cela n'arrive pas, je te prie ». [[Lōt]] le dit à la foule qui assiège sa porte (19:7). Et au verset suivant, il emploie deux fois le petit mot pour offrir ses propres filles : « *voici donc, j'ai deux filles… que je les fasse donc sortir vers vous* » (*ʾōtsīʾāh nāʾ ʾèthhèn ʾălékhèm* / אוֹצִיאָה־נָּא אֶתְהֶן אֲלֵיכֶם, 19:8). La politesse du mot est toujours là. ==Elle ne rend pas la phrase meilleure.==
 
-## Les deux attelages du corpus
+## Le cri le plus court
 
-Deux combinaisons reviennent, et elles couvrent presque tous les emplois.
+La peau de Miřyām est devenue blanche comme la neige. Son frère crie vers **YHWH**, cinq mots seulement, et deux sont *nāʾ* : « ==*ʾÉl nāʾ řəfāʾ nāʾ lāh*== » (אֵל נָא רְפָא נָא לָהּ, *Nombres* 12:13). « **ʾÉl**, *de grâce, guéris-la, de grâce.* »
 
-==*hinnéh nāʾ*== — huit fois. Le doigt qui montre (voir la fiche de *hinnéh*),
-puis l'engagement de celui qui le tend. [[Sarai|Sāřay]] à [[ʾAvřām]] :
-« *hinnéh nāʾ ʿătsāřanī **YHWH** mi-lèdèth* » — « *voici, **YHWH** m'a retenue
-d'enfanter* ». ==Elle ne rapporte pas un fait==, elle se met dedans, et la
-phrase qui suit est celle qui la fera donner sa **shifḥāh**.
+## Une nuance d'écriture
 
-==*ʾal nāʾ*== — six fois. La défense pressée. [[ʾAvřām]] à [[Lōt]], aux points
-d'eau : « *ʾal nāʾ təhī məřīvāh bénī ū-vénèkhā* » — « *qu'il n'y ait pas, je te
-prie, de contention entre moi et entre toi* ». Suit la raison :
-« *kī ʾănāshīm ʾaḥīm ʾănaḥnū* ».
-
-## Une preuve qu'on aurait préféré ne pas avoir
-
-Il faut la donner quand même, parce qu'elle ferme la question de la politesse.
-
-À la porte de sa maison assiégée, [[Lōt]] emploie la particule ==deux fois dans
-un seul verset== pour offrir ses deux filles à la foule : « *hinnéh nāʾ li shəté
-vānōth* », puis « *ʾōtsīʾāh nāʾ ʾèttén ʾălékhèm* ».
-
-Rien, dans ce que cet homme fait là, n'est de l'ordre de la courtoisie. La
-particule y est pourtant, avec sa force entière. ==Ce n'est donc pas un
-adoucissant== : c'est la marque de quelqu'un qui se met lui-même dans ce qu'il
-propose — et l'on mesure, à cet endroit précis, ce que cela peut coûter.
-
-## Une nuance de graphie
-
-Le corpus écrit tantôt *nāʾ*, tantôt *nnaʾ* — נָּא, avec un point dans le noun.
-C'est un ==dagesh de conjonction== : la consonne se redouble quand le mot
-précédent finit sur une voyelle accentuée, et rien du sens ne change. Quatre
-occurrences sur vingt-cinq.
-
-## Ce sur quoi cette fiche repose
-
-Les vingt-cinq occurrences du corpus écrit, relevées au témoin, et toutes dans
-la bouche d'un personnage ou de **YHWH** — ==jamais dans celle du narrateur==,
-ce qui est cohérent avec ce que la fiche avance. Elles se répartissent en six
-unités : *Bə-řéʾshīth* 12, 13, 15, 16, 18 et 19. Le cohortatif de **YHWH** est
-dans *Bə-řéʾshīth* 18, l'intercession aussi. ==Le mot n'a pas de locus assigné== :
-il traversera tout le corpus, et *Shəmōth* en particulier le fera paraître dans
-la bouche de [[Moshèh]] — cette fiche devra alors être reprise.
+Tu verras tantôt *nāʾ*, tantôt *nnāʾ*, avec un point dans le noun : נָּא. La lettre se redouble quand le mot d'avant s'y prête. ==Le sens ne change pas.==
 
 ## Voir aussi
 
-*hinnéh*, son compagnon le plus fréquent. *loʾ*, et la négation *ʾal* qui, elle,
-reçoit *nāʾ*.
+*hinnéh*, son compagnon fréquent. *loʾ*, la négation qui ne le reçoit jamais.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 403 emplois, et pas une fois juste après *loʾ*.
+- [Gesenius, Kautzsch et Cowley, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/105._Interjections), 1909, paragraphe 105 b : *nāʾ* « sert à appuyer une demande, un avertissement ou une supplication ». Le [paragraphe 108 b](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/108._Use_of_the_Cohortative) range *Genèse* 18:21 et *Exode* 3:3 parmi les paroles qu'on se dit à soi-même.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נָא : une particule de demande ou d'exhortation.
+- [Talmud de Babylone, *Berakhot* 9a](https://www.sefaria.org/Berakhot.9a), pour la phrase « *nāʾ n'est qu'un mot de demande* ».
 
 ## Formes
 

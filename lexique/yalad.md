@@ -8,43 +8,39 @@
 
 ## Ce que le mot dit
 
-*Yālad* (יָלַד) est le verbe de ==l'enfantement==. Mettre au monde, faire sortir de soi un vivant qui n'y était pas.
+[[Sarah|Sāřāh]] a passé l'âge. Quand elle a entendu la promesse, elle a ri. Un an plus tard, elle rit encore, mais autrement : « *qui aurait dit à* [[ʾAvraham|ʾAvřāhām]] *que* [[Sarah|Sāřāh]] *allaiterait des fils ? Car j'ai enfanté un fils pour sa vieillesse* » (Genèse 21:7).
 
-Écoute une liste lue à voix haute, comme on la lisait. Trente versets, et toujours la même charpente : un homme vécut tant d'années, ==et il engendra==, puis il vécut tant d'années encore, puis il mourut. Trois nombres, un **shém**, et ce verbe qui revient comme un battement.
+*Yālad* (יָלַד) est ce verbe-là : ==mettre au monde==. Sous sa forme simple, il se dit surtout d'une mère. Il se dit aussi d'un père : « [[Koush|Kūsh]] *engendra* [[Nimrod|Nimřod]] » (Genèse 10:8).
 
-Ce qui frappe à l'oreille, ce n'est pas la monotonie — c'est que rien d'autre ne soit retenu. Ces hommes ont labouré, bâti, aimé, souffert. Le registre n'en dit pas un mot. Il ne garde que ==ce qui a passé==, et le verbe qui l'a fait passer.
+## Le battement de la liste
 
-## Deux façons d'engendrer, et le français n'en a qu'une
+Au chapitre 5 de la Genèse, le verbe change de forme. Il devient *wa-yōlèd* (וַיּוֹלֶד), « il fit naître ». C'est ==la forme qui fait faire== : non plus « il enfanta », mais « il fit qu'un enfant naisse ». Elle se dit ici du père.
 
-C'est ici que le mot se dédouble, et l'ONT le rend visible parce que le corpus s'en sert.
+Lis la liste à voix haute. Un homme vécut tant d'années, ==et il fit naître== ; il vécut encore tant d'années, ==et il fit naître== des fils et des filles ; et il mourut. En 32 versets, le verbe revient 28 fois, toujours sous cette forme. ==Aucune mère n'est nommée.==
 
-Le verbe simple dit ==l'enfantement== : celle qui porte et met au monde. C'est ce qu'on lit quand [[Koush|Kūsh]] engendre [[Nimřod]], d'un seul trait, comme on constate un fait.
+La liste ne raconte pas des naissances. Elle suit un fil, de père en fils, depuis l'**ʾĀdām** jusqu'à [[Noaḥ]].
 
-La forme employée dans le registre (*wa-yōlèd* / וַיּוֹלֶד) est un ==Hiphil==, le causatif — *hōlīd*, ==faire advenir==. Elle ne dit pas « il a enfanté » : elle dit ==il a fait qu'un autre advienne==. Et ce registre-là, trente versets durant, ==ne nomme aucune mère==.
+## Ce qui naît du verbe
 
-Ne va pas trop vite : ce n'est pas que la mère soit tenue pour rien. C'est que ce texte ne compte pas des naissances — il compte ==une transmission==. Ce qui l'intéresse est qu'une place ait été passée d'un porteur au suivant, sans rupture, depuis le premier jusqu'à [[Noaḥ]]. Le causatif est le mot de cette passation.
+- *Yèlèd* (יֶלֶד), ==l'enfant==, celui qui est né. Son premier emploi est terrible : [[Lamekh-fils-de-Metoushael|Lèmèkh]] se vante d'avoir tué « *un **ʾīsh** pour ma blessure, et un yèlèd pour ma meurtrissure* » (Genèse 4:23).
+- *Məyallèdèth*, ==la sage-femme==, celle qui aide à naître. Deux d'entre elles, en [[Mitsrayim|Mitsřayim]], désobéissent à un roi et laissent vivre les garçons (Exode 1:15-17).
+- *Tōlədōth* (תּוֹלְדוֹת), ==les engendrements==, le mot qui ouvre les grandes sections de la Genèse. Même les cieux et la terre ont les leurs (Genèse 2:4).
 
-Le français écrit « engendra » dans les deux cas, et l'écart disparaît. L'ONT le garde ouvert en gardant les deux verbes distincts dans les gloses.
+## Quand il n'a pas lieu
 
-## Ce qui naît porte le nom du verbe
+« *Et* [[Sarai|Sāřay]], **ʾishshāh** *d'*[[ʾAvram|ʾAvřām]], *n'avait pas enfanté pour lui* » (Genèse 16:1). La phrase est nue. Elle n'accuse pas, elle ne console pas.
 
-De *yālad* vient *yèlèd* (יֶלֶד) — ==celui qui a été enfanté==. Un enfant, un jeune. Le mot ne paraît pas d'abord dans une scène tendre. [[Lamekh-fils-de-Metoushael|Lèmèkh]] chante qu'il a tué un **ʾīsh** pour une blessure, et un *yèlèd* pour une meurtrissure. Le choix du mot est ==la moitié de l'accusation== : ce n'était pas un adversaire, c'était un plus jeune. La disproportion est dans le vocabulaire avant d'être dans le récit.
+Et toute l'histoire part de là : [[Hagar|Hāgāř]], la promesse répétée, les années qui passent. ==Le récit attend un seul verbe.== Quand il arrive enfin, c'est la phrase de [[Sarah|Sāřāh]] par laquelle nous avons commencé.
 
-Vient aussi de cette racine *tōlədōth* (תּוֹלְדוֹת) — les engendrements, la formule qui découpe tout *Bə-řéʾshīth*. Elle a sa propre fiche : ce n'est pas une liste de gens, c'est ==ce qui est sorti de==.
+## Un roi naît le jour où il règne
 
-## Et quand il n'a pas lieu
+Un psaume fait parler **YHWH** au roi : « *tu es mon fils ; moi, aujourd'hui, je t'ai enfanté* » (Psaumes 2:7). Le roi est déjà adulte. Le verbe dit le jour où il reçoit sa place.
 
-Un verbe se mesure aussi à son absence, et celle-ci commande un cycle entier.
+## D'où nous le savons
 
-[[Sarai|Sāřay]], **ʾishshāh** (*ʾéshèth*) d'[[ʾAvřām]], ==n'avait pas enfanté pour lui== (*loʾ yālədāh lō* / לֹא יָלְדָה לוֹ). La phrase est posée nue, en tête de chapitre, sans un mot de reproche ni de consolation.
-
-Tiens ce qu'elle ne dit pas. Elle ne dit pas qu'elle a manqué à quelque chose. Dans un monde où exister c'est tenir une fonction, l'absence d'enfant est ==un état== — quelque chose qui n'a pas eu lieu, pas quelqu'un qui a failli. Le texte le constate comme il constate une famine ou une sécheresse.
-
-Et c'est ce constat sec qui met tout en mouvement : le détour par [[Hāgāř]], la promesse répétée, l'attente de décennies. Tout le cycle tient sur ==un yālad qui ne vient pas==.
-
-## Ce sur quoi cette fiche repose
-
-Le registre de *Bə-řéʾshīth* 5, où la forme causative revient trente versets de suite ; l'engendrement simple de *Bə-řéʾshīth* 10 ; le chant de [[Lamekh-fils-de-Metoushael|Lèmèkh]] en *Bə-řéʾshīth* 4, seul emploi de *yèlèd* jusqu'ici ; et l'ouverture de *Bə-řéʾshīth* 16. Les *tōlədoth* relèvent de leur propre fiche et ne sont pas repris ici.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y paraît 497 fois, dont 170 dans la Genèse. Les 28 emplois de Genèse 5 y sont comptés un par un.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יָלַד. Ils relèvent une vingtaine d'emplois de la forme simple pour un père, et lisent le psaume 2 comme l'installation du roi.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la racine ילד : le même verbe existe en araméen, en ougaritique, en arabe, en éthiopien et en akkadien.
 
 ## Formes
 

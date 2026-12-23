@@ -7,163 +7,57 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *nn* : on reste un instant sur la lettre.
 
-## Ce n'est pas un mot, c'est un doigt
+## Ce que le mot dit
 
-Voici la scène la plus dépouillée du corpus, et il faut commencer par elle.
+Trois hommes sont assis sous un arbre, devant une tente. Ils ont mangé. Ils demandent : « *Où est* [[Sarah|Sāřāh]], *ta* **ʾishshāh** ? »
 
-Trois **ʾīsh** sont assis sous le térébinthe. Ils ont mangé. L'un d'eux
-demande : « *Où est [[Sāřāh]] ta **ʾishshāh** ?* »
+[[ʾAvřāhām]] répond en deux mots : *hinnéh vā-ʾohèl* (הִנֵּה בָאֹהֶל), Genèse 18:9. « Voici, dans la tente. » Il n'y a ni verbe ni sujet. ==*Hinnéh* est un doigt tendu.== Et derrière la toile, [[Sarah|Sāřāh]] écoute.
 
-[[ʾAvřāhām]] répond ==deux mots== : *hinnéh vā-ʾohèl*.
+Le mot paraît 842 fois. On le traduit par « voici » ou « voilà ».
 
-Traduire « elle est dans la tente » est exact et ==rate tout==. Il n'y a pas de
-verbe dans la réponse hébraïque, et il n'y a pas de sujet. Il y a ==une
-direction==. [[ʾAvřāhām]] ne renseigne pas : il ==montre==. Et ce qu'il montre
-se trouve à quelques pas de là, derrière une toile, en train d'écouter — de
-sorte que toute l'annonce qui suit traverse cette distance-là.
+## Voir par les yeux d'un autre
 
-C'est ce que *hinnéh* fait, partout. ==Il pointe.== Le français « voici » est
-le meilleur relais dont on dispose, mais c'est devenu chez nous un connecteur
-de livre, qui introduit et n'indique rien. *Hinnéh* n'introduit pas : il
-==tend le bras==.
+Les conteurs en tirent un effet très simple et très beau. Quelqu'un lève les yeux, et au lieu de dire ce qu'il voit, le récit nous le montre : *wə-hinnéh* (וְהִנֵּה), « et voici ».
 
-## Le wə-hinnéh : ce que quelqu'un découvre
+- La colombe revient le soir vers [[Noaḥ]], « *et voici, une feuille d'olivier arrachée dans son bec* » (Genèse 8:11).
+- [[Noaḥ]] ôte la couverture de la **tévāh** et regarde, « *et voici, la face du sol avait séché* » (Genèse 8:13).
+- [[ʾAvřāhām]] lève les yeux, « *et voici, trois hommes debout près de lui* » (Genèse 18:2).
+- Un matin, il regarde vers [[Sedom|Sədom]], « *et voici, la fumée du pays montait comme la fumée d'une fournaise* » (Genèse 19:28).
 
-Le mot a deux offices, et le premier est le plus beau.
+==Nous découvrons la chose au même instant que lui.==
 
-Précédé du *waw*, il vient ==après un verbe de vision== et fait basculer le
-récit ==dans les yeux de celui qui voit==. Regardez la mécanique dans quatre scènes du corpus.
+La première page de la Bible hébraïque se ferme de cette façon. « **ʾĔlohīm** *vit tout ce qu'il avait fait, et voici : c'était* **tōv məʾod** » (*wə-hinnéh tōv məʾod* / וְהִנֵּה טוֹב מְאֹד), Genèse 1:31. Le lecteur est invité à regarder avec lui.
 
-[[Noaḥ]] ôte le couvercle de l'arche (*tévāh*), *wa-yařʾ wə-hinnéh* — il examine, et
-voilà, la face du sol est sèche. Quelques versets plus tôt, la colombe revient
-au soir, *wə-hinnéh* — et voilà, une feuille d'olivier arrachée dans son bec. [[ʾAvřāhām]] lève les yeux à l'entrée de la tente, *wa-yařʾ wə-hinnéh* — et
-voilà, trois **ʾīsh** debout près de lui. Et [[ʾAvřāhām]] encore, au matin, regarde vers [[Sedom|Sədom]] et [[ʿĂmořāh]],
-*wa-yařʾ wə-hinnéh* — et voilà, la fumée du pays monte comme la fumée d'une
-fournaise.
+## Annoncer ce qu'on va faire
 
-Dans les quatre, ==le lecteur apprend la chose en même temps que le
-personnage==. Le narrateur aurait pu dire « il vit que le sol était sec ». Il
-dit autre chose : il ==cède le regard==. *Wə-hinnéh* est la marque de ce qui
-n'était pas attendu.
+Celui qui parle peut aussi tendre le doigt vers ce qu'il fait. « *Voici, je vous donne toute herbe qui porte semence* » (Genèse 1:29).
 
-L'ONT lui donne son propre signe. Quand l'hébreu écrit
-*řāʾāh* + *ʾèth* + *wə-hinnéh*, on rend ==par un tiret==, et le corpus verrouillé
-le fait déjà — « ***ʾĔlohīm** examina la Terre — et voilà qu'elle s'était
-corrompue* » (*wə-hinnéh nishḥāthāh*).
+Suivi d'un verbe au participe, *hinnéh* annonce ce qui est sur le point d'arriver. « *Et moi, me voici : je fais venir le* **mabbūl** » (*wa-ʾănī hinənī mévīʾ ʾèth ha-mabbūl* / וַאֲנִי הִנְנִי מֵבִיא אֶת הַמַּבּוּל), Genèse 6:17. L'événement n'est pas encore là, et il est déjà certain.
 
-### Et **ʾĔlohīm** regarde ainsi lui aussi
+Au bord d'une source du désert, le **malʾakh** montre à [[Hagar|Hāgāř]] ce qu'elle porte : « *Te voici enceinte, et tu enfanteras un fils* » (*hinnākh hāřāh* / הִנָּךְ הָרָה), Genèse 16:11.
 
-Voici ce qu'on ne remarque pas en lisant vite.
+## Me voici
 
-La toute dernière inspection du récit d'ouverture — celle qui couvre le cosmos
-entier — passe par cette particule :
+*Hinnénī* (הִנֵּנִי), « me voici », est la réponse de celui qu'on appelle par son nom. Il ne donne pas sa position. Il dit : je t'écoute.
 
-> « ***ʾĔlohīm** examina tout ce qu'il avait mis en place — et voilà,
-> **tōv məʾod**.* »
+- [[ʾAvřāhām]] le dit trois fois le jour de la ligature : à **ʾĔlohīm**, à son fils, puis au **malʾakh** (Genèse 22:1, 22:7 et 22:11).
+- Moshèh le dit devant le buisson qui brûle (Exode 3:4).
+- Le petit Shəmūʾél le dit dans la nuit, et court vers la mauvaise personne (1 Samuel 3:4-5).
+- Yəshaʿyāhū le dit quand on cherche un envoyé : « *Me voici, envoie-moi* » (Ésaïe 6:8).
 
-*Wə-hinnéh tōv məʾod*. ==Le regard qui évalue emploie le mot de la découverte.==
-Ce n'est pas une négligence de style : c'est le même verbe *řāʾāh*, le même
-mouvement d'inspection, et la particule qui met le lecteur ==dans
-l'œil du maître d'œuvre== plutôt que devant son verdict.
+Et un jour, la réponse vient de l'autre côté. « *Tu appelleras, et* **YHWH** *répondra. Tu crieras, et il dira : me voici* » (Ésaïe 58:9). ==Le mot de l'homme qui écoute devient celui de **YHWH**.==
 
-## L'autre office : montrer ce qu'on va faire
+## Avec *nāʾ*
 
-Seul, en tête d'une parole, *hinnéh* fait autre chose. Le locuteur ==pointe
-vers son propre acte==, et le donne comme déjà tenu.
+*Hinnéh* est suivi 26 fois de la petite particule *nāʾ*, qui adoucit et qui prie. C'est ainsi qu'[[ʾAvřāhām]] ose discuter : « *Voici donc, j'ai osé parler à* **ʾĂdonāy**, *moi qui suis poussière et cendre* » (*hinnéh nāʾ hōʾaltī* / הִנֵּה נָא הוֹאַלְתִּי), Genèse 18:27.
 
-- « *hinnéh nāthattī lākhèm* » — « *voici, je vous ai donné* » toute herbe portant
-  semence. Le verbe est ==accompli== : la dotation est présentée comme faite.
-- « *hinənī mévīʾ ʾèth ha-mabbūl* » — « *me voici amenant le **mabbūl*** ». Le verbe est
-  ==un participe== : l'acte est en cours, sous le doigt.
-- « *ʾănī hinnéh vəřīthī ʾittākh* » — « *moi, voici ma **Bəřīth** avec toi* ». ==Aucun
-  verbe du tout== : rien qu'un pronom, la particule, et la chose.
+L'hébreu possède un second mot pour « voici », plus court et plus rare : *hén* (הֵן). [[ʾAvram|ʾAvřām]] emploie les deux dans la même plainte (Genèse 15:3).
 
-Dans les trois, *hinnéh* ne prépare pas une information. Il ==produit une
-garantie== : ce que je montre, je le tiens.
+## D'où nous le savons
 
-## Hinənī — se montrer soi-même
-
-La forme suffixée retourne le doigt vers celui qui parle. Le français dit « me voici », et ce n'est pas mal — à condition d'entendre que
-ce n'est ==pas un renseignement de position==. Celui qui dit *hinənī* ne dit
-pas où il est. Il se ==met dans la main de l'autre== : disponible, sans
-condition posée d'avance.
-
-Et le corpus fait quelque chose d'inattendu avec cette forme. ==Dans le corpus
-écrit, une seule voix la dit, et c'est celle de **YHWH**== :
-« *wa-ʾănī hinənī mévīʾ ʾèth ha-mabbūl mayim ʿal hā-ʾāřèts* ». Pesez cela. La forme par laquelle un homme se rendra disponible est ici celle
-par laquelle **YHWH** ==se désigne lui-même comme l'auteur de ce qui vient==.
-Il ne prédit pas le **mabbūl** : il montre du doigt celui qui l'amène, et c'est
-lui.
-
-## Un voisin très proche, et le témoin les sépare
-
-Il faut le dire, parce qu'un lecteur qui vérifie la ligne hébraïque va buter
-dessus.
-
-L'hébreu a ==deux particules de désignation==, et elles se ressemblent :
-*hinnéh* (הִנֵּה), celle de cette fiche, et *hén* (הֵן), plus courte. Le
-corpus emploie les deux, et ==le témoin leur donne deux entrées distinctes==. *Bə-řéʾshīth* 15 les met dans ==le même verset==. [[ʾAvřām]] proteste :
-
-> « hen *— à moi tu n'as pas donné de semence,* wə-hinnéh *le fils de ma maison
-> m'hérite.* »
-
-Deux fois le même geste, deux mots différents, et rien dans le récit ne les
-oppose.
-
-Il faut surtout savoir ceci, qui ne se devine pas : ==les *hinənī* de
-*Bə-řéʾshīth* 6 et *Bə-řéʾshīth* 8 — « *me voici détruisant* », « *me voici faisant
-tenir ma **Bəřīth*** » — sont rangés par le témoin sous *hen*, non sous
-*hinnéh*==. Ils ne mènent donc pas ici. C'est une décision de lexicographe,
-pas un fait du récit, et elle est signalée plutôt que corrigée.
-
-## Hinnəkhā — pointer l'état de quelqu'un
-
-Un dernier emploi, et c'est le plus tendre du corpus.
-
-[[Hāgāř]] est en fuite, seule, près d'une source du chemin de Shūř. Un
-**malʾakh** **YHWH** la trouve et lui dit : « *hinnākh hāřāh wə-yoladt bén* ».
-
-« *Te voici enceinte, et tu enfanteras un fils.* »
-
-Notez ce qu'il ne fait pas. Il ==n'annonce pas une grossesse à venir== : il
-pointe ==ce qui est déjà là==, dans le corps d'une **shifḥāh** en fuite que
-personne n'accompagne. Le futur ne vient qu'après, dans le second verbe. Le
-premier mot de l'annonce est un doigt posé sur le présent.
-
-## Ce que « voici » perd
-
-Trois choses.
-
-==La direction.== « Voici » est un mot de texte ; *hinnéh* est un geste du
-corps. Le premier relie deux phrases, le second désigne quelque chose qui est
-là.
-
-==La surprise.== Le français n'a rien pour *wə-hinnéh*. On écrit « et voici »,
-et le lecteur y voit une transition. L'hébreu y voit ==le moment où l'œil bute
-sur ce qu'il n'attendait pas==.
-
-==L'engagement.== Quand *hinnéh* ouvre une parole, il ne signale pas un contenu :
-il met celui qui parle ==derrière ce qu'il montre==.
-
-## Le compagnon constant : nāʾ
-
-Huit fois sur vingt-neuf, dans le corpus écrit, *hinnéh* est immédiatement
-suivi de la particule *nāʾ* — *hinnéh nāʾ*. Le doigt, puis l'engagement de celui
-qui le tend. Voir la fiche de *nāʾ*.
-
-## Ce sur quoi cette fiche repose
-
-Les vingt-neuf occurrences du corpus écrit. Le *wə-hinnéh* de vision :
-*Bə-řéʾshīth* 1 pour l'inspection finale, *Bə-řéʾshīth* 6 pour la Terre corrompue,
-*Bə-řéʾshīth* 7 pour la colombe et le sol sec, *Bə-řéʾshīth* 15 pour l'effroi et la
-torche, *Bə-řéʾshīth* 18 pour les trois **ʾīsh**, *Bə-řéʾshīth* 19 pour la fumée. Le
-*hinnéh* de déclaration : *Bə-řéʾshīth* 1, *Bə-řéʾshīth* 6, *Bə-řéʾshīth* 8,
-*Bə-řéʾshīth* 17. La réponse de [[ʾAvřāhām]] sur la tente et l'annonce à [[Hāgāř]]
-sont dans *Bə-řéʾshīth* 18 et *Bə-řéʾshīth* 16. L'unique *hinənī* de ce lemme est
-dans *Bə-řéʾshīth* 6 ; les deux autres du corpus relèvent de *hén*, comme dit
-plus haut. ==Le mot n'a pas de locus assigné== :
-il traversera tout le corpus, et cette fiche gagnera à être reprise quand les
-**nəvīʾīm** seront écrits — c'est là que *hinənī* devient une réponse d'homme.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 842 emplois et les 26 *hinnéh nāʾ* y sont comptés un par un.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée הִנֵּה : le mot montre une personne ou une chose, vérité nouvelle ou nouvellement reconnue ; *hinnénī* répond à un appel et dit qu'on est prêt à écouter ou à obéir. L'entrée le compare à l'arabe *ʾinna*.
+- [*Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/116), éditée par Kautzsch et traduite par Cowley, paragraphe 116, lettre *p* : *hinnéh* suivi d'un participe annonce un fait tout proche et certain, avec Genèse 6:17 parmi les exemples.
 
 ## Formes
 

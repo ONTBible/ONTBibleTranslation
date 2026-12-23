@@ -9,25 +9,42 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *tt* : on reste un instant sur la lettre.
 
-## Ce que le mot dit
+## Tapie à la porte
 
-Un fauve couché à l'entrée d'une maison. Il ne bondit pas encore. Il attend, et l'on sait qu'il attend, et l'on sait aussi qu'entrer ou sortir demandera de compter avec lui.
+[[Qayin|Qāyin]] est en colère. Son offrande n'a pas été regardée, celle de son frère l'a été. Son visage est tombé. **YHWH** lui parle avant qu'il ait rien fait : « *Si tu n'agis pas bien, à la porte la* **ḥattāʾth** *est tapie. Vers toi se porte son désir, et toi, tu la gouverneras* » (*la-pèthaḥ ḥattāʾth řovéts* / לַפֶּתַח חַטָּאת רֹבֵץ), Genèse 4:7.
 
-C'est l'image que le corpus emploie la première fois qu'il nomme la ==ḥattāʾth== (*ḥattāʾth* / חַטָּאת). ==Qayin== a le visage tombé, son offrande n'a pas été regardée, et **YHWH** lui parle avant qu'il ait rien fait : ==la ḥattāʾth est tapie à la porte ; vers toi est son désir, et toi tu dois la gouverner==.
+C'est la première fois que le mot paraît. *Řāvats*, être tapi, se dit d'un animal couché. ==La **ḥattāʾth** est là comme une bête à l'entrée d'une maison. Elle n'a pas encore bondi.==
 
-Retiens que rien n'est encore arrivé. Personne n'a été frappé, aucune règle n'a été enfreinte. Ce que le texte décrit, c'est ==un état de la situation== : quelque chose est là, disponible, orienté vers lui — et il a la charge de le tenir.
+L'avertissement laisse une issue. Le verbe est *māshal*, gouverner : ce qui guette [[Qayin|Qāyin]] peut être tenu.
 
-La ==ḥattāʾth== est la forme nominale de **ḥātāʾ**, manquer sa cible : elle est ==le manquement lui-même==, pris comme une chose. Non pas la culpabilité qui suit, non pas la dette qu'il faudra payer — l'écart, posé là.
+Le verset est difficile, et l'on en discute depuis l'Antiquité. En hébreu, **ḥattāʾth** est féminin et « tapi » est masculin. On l'explique souvent ainsi : la **ḥattāʾth** *est* une bête couchée.
 
-L'image est celle du tir. On vise, et la flèche passe à côté : voilà **ḥātāʾ**. Rien n'est dit du tireur, de ses intentions ni de sa valeur — seulement que le geste n'a pas atteint ce à quoi il était destiné. Le français n'a pas ce mot, et c'est pourquoi l'ONT ne traduit ni le verbe ni le nom.
+## Manquer
 
-C'est ce que « le péché » ne peut plus dire. Le mot français traîne une architecture entière : une faute morale, une souillure de l'âme, une comptabilité, une réparation. Il fait de la ==ḥattāʾth== une ==catégorie morale== là où l'hébreu nomme un ==écart de trajectoire==, et il déplace toute la scène de ==Qayin== vers la culpabilité alors qu'elle porte sur le gouvernement.
+**Ḥattāʾth** (חַטָּאת) vient du verbe **ḥātāʾ**. Au sens le plus concret, ce verbe veut dire ==manquer, ne pas atteindre==.
 
-Le verbe employé pour ce que ==Qayin== doit faire est d'ailleurs celui du gouvernement — *māshal*, régner sur un domaine. Il ne lui est pas demandé de résister à une tentation ni d'être vertueux : il lui est demandé de ==tenir sa charge==, comme un **tsèlèm** doit tenir la sienne. Ce qui est tapi à la porte relève de son domaine.
+Une armée comptait sept cents gauchers d'élite, qui lançaient une pierre à la fronde « *sur un cheveu, sans* **ḥātāʾ** » (*ʾèl ha-saʿăřāh wə-loʾ yaḥătiʾ* / אֶל הַשַּׂעֲרָה וְלֹא יַחֲטִא), Juges 20:16. Ils ne rataient pas leur cible. Un proverbe dit de même que celui qui se précipite **ḥātāʾ** : il manque la route (Proverbes 19:2).
 
-Le mot désignera plus tard, dans les textes du service, l'offrande qui traite cet écart — et l'on emploiera le même mot pour le manquement et pour ce qui le répare, parce que c'est la même chose qu'on manipule.
+La **ḥattāʾth** est ce manquement, devenu une chose qu'on peut nommer, porter, reconnaître. On peut manquer à **YHWH**, ou à un homme. Yaʿăqov, poursuivi par son beau-père, lui demande : « *Quelle est ma* **ḥattāʾth**, *que tu me pourchasses ?* » (Genèse 31:36).
 
-Un mot voisin se lit presque pareil et n'est pas le même. Celui-ci finit par un ==tav== — חַטָּאת, ==ḥattāʾth== —, et c'est lui que **YHWH** emploie devant ==Qayin==. L'autre finit par un ==he== — חַטָּאָה, **ḥattāʾāh** — et c'est celui de ==Sədom== : *leur* ==ḥattāʾāh== est très lourde. Même racine, même sens, deux mots que l'hébreu distingue par une lettre et que le français ne peut pas séparer.
+On traduit d'ordinaire par « péché ». Le mot français est chargé de siècles de sermons, et il fait penser d'abord à une tache sur l'âme. L'hébreu fait penser à ==un geste qui n'est pas allé où il devait==.
+
+## La faute et ce qui la répare
+
+Le même mot nomme aussi une offrande. Quand un **kohén** a commis une faute, il amène un taureau « *pour la* **ḥattāʾth** *qu'il a commise […], en* **ḥattāʾth** » (*ʿal ḥattāʾthō… lə-ḥattāʾth* / עַל חַטָּאתוֹ… לְחַטָּאת), Lévitique 4:3. Dans la même phrase, le mot dit la faute, puis l'offrande qui s'en charge.
+
+## Une petite variante
+
+Deux fois, le texte écrit le mot avec une autre finale : *ḥattāʾāh* (חַטָּאָה), en Exode 34:7 et en Ésaïe 5:18. Le sens est le même.
+
+La faute de [[Sedom|Sədom]] et de ʿĂmořāh, elle, est bien une **ḥattāʾth** : « *leur* **ḥattāʾth** *est très lourde* » (*ḥattāʾthām kī khāvədāh məʾod* / חַטָּאתָם כִּי כָבְדָה מְאֹד), Genèse 18:20. L'hébreu la pèse, comme on pèse un fardeau.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 294 emplois y sont comptés un par un, dont 292 en *ḥattāʾth* et 2 en *ḥattāʾāh*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées חָטָא (manquer un but ou un chemin, faire une faute ; l'arabe *khaṭiʾa* dit aussi manquer la cible) et חַטָּאת (la faute, puis l'offrande ; en Genèse 4:7, *řovéts* est la bête couchée).
+- [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary) de l'université de Chicago, volume Ḫ, 1956, pages 156 et 157, à l'entrée *ḫaṭû* : se tromper, manquer (un chasseur y prie de ne pas « manquer » sa proie), puis commettre une faute. C'est le même verbe, en akkadien.
+- ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée חַטָּאת, sur les difficultés de Genèse 4:7 et les explications anciennes.
 
 ## Formes
 

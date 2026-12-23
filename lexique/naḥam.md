@@ -7,19 +7,52 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Ce que le mot dit
+## Se retourner au-dedans
 
-Un homme apprend une nouvelle et le coup le prend au ventre. Ce n'est pas une pensée qui change, c'est quelque chose qui se retourne au-dedans — et c'est de là, de cet endroit remué, qu'il va voir les choses autrement. L'hébreu tient les deux moments dans un seul mot, et c'est ==nāḥam== (*nāḥam* / נָחַם).
+Yitsḥāq a perdu sa mère. On lui amène Řivqāh, il la prend, il l'aime, « *et Yitsḥāq se **nāḥam**a après sa mère* » (*Genèse* 24:67). Le deuil ne s'efface pas. Mais quelque chose bouge en lui, et la vie repart.
 
-Deux dimensions, inséparables : ==être saisi aux entrailles==, et ==reconsidérer depuis là==. Ni un chagrin qui reste un chagrin, ni un changement d'avis qui serait affaire de raisonnement. Les deux, dans cet ordre, l'un causant l'autre.
+*Nāḥam* (נָחַם) dit ce mouvement : ==au-dedans de quelqu'un, quelque chose change de côté==. De la peine vers l'apaisement, et l'on traduit « consoler ». D'un projet vers un autre, et l'on traduit « regretter » ou « revenir sur ». Le français a besoin de plusieurs verbes. L'hébreu n'en a qu'un.
 
-C'est ce qui rend une phrase du corpus si difficile pour les traducteurs. Avant le **mabbūl**, le texte dit que **YHWH** ==nāḥam== d'avoir fait l'**ʾĀdām** sur la Terre, et que cela lui fit mal au cœur. Les traductions écrivent « se repentit », et l'on se demande aussitôt comment celui qui ordonne le monde pourrait regretter. La question est mal posée : elle vient du mot français. Le texte ne dit pas qu'il a fait une erreur de calcul. Il dit qu'il est ==saisi==, et que depuis cette place il reconsidère.
+## Consoler quelqu'un
 
-Le mot travaille aussi dans l'autre sens, et c'est le même mouvement. Quand ==Lèmèkh== nomme son fils ==Noaḥ==, il dit : ==celui-ci nous **nāḥam**era de notre travail et de la peine de nos mains==. Non pas « il nous consolera » au sens d'un réconfort verbal — quelque chose va se retourner, et ce qui pesait cessera de peser de la même façon. Le nom du fils porte la promesse d'un retournement.
+Quand on le fait à un autre, le verbe veut toujours dire consoler. Les frères de Yōséf tremblent devant lui après la mort de leur père. Il leur promet de les nourrir, « *et il les **nāḥam**a, et il parla sur leur cœur* » (*Genèse* 50:21).
 
-Et c'est encore lui qui reviendra chez les **nəvīʾīm**, dans ces passages qu'on lit comme des consolations : *naḥămū, naḥămū ami* — non pas « prenez courage », mais ==quelque chose va se retourner pour vous==.
+Mais on ne console pas quelqu'un de force. Devant la tunique tachée de sang, tous les fils et toutes les filles de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se lèvent pour le **nāḥam**er, « *et il refusa de se laisser **nāḥam**er* » (37:35). ==Le mouvement ne se fait pas.==
 
-Un même mot pour ce qui remue le ventre de **YHWH** avant les eaux et pour ce qui relèvera un peuple : la langue ne sépare pas ces deux mouvements, parce que c'est le même.
+## Le nom de Noaḥ, et son contraire
+
+Quand [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] nomme son fils [[Noaḥ]], il espère : « *celui-ci nous **nāḥam**era de notre ouvrage et de la peine de nos mains, venue de l'**ʾădāmāh** que **YHWH** a frappée* » (*Genèse* 5:29).
+
+Neuf versets plus loin, avant les eaux, le texte dit de **YHWH** : « *et **YHWH** se **nāḥam**a d'avoir fait l'**ʾĀdām** sur l'**ʾèřèts**, et il fut en peine jusque dans son **Lév*** » (6:6).
+
+Lis les deux phrases l'une après l'autre. ==Les trois mêmes racines y reviennent, dans le même ordre== :
+
+- *nāḥam* : *yənaḥăménū*, puis *wa-yinnāḥèm* ;
+- *ʿāsāh*, faire : *maʿăsénū*, notre ouvrage, puis *ʿāsāh*, il a fait ;
+- *ʿātsav*, peiner : *ʿitstsəvōn*, la peine, puis *wa-yithʿatstsév*, il fut en peine.
+
+Un homme attendait d'être relevé de sa peine. ==La peine est maintenant chez **YHWH**.== Et le verset d'après revient au fils : « *mais [[Noaḥ]] trouva faveur* » (6:8).
+
+## YHWH peut-il se **nāḥam**er ?
+
+Les traductions écrivent ici « se repentit », et le lecteur s'étonne. Le mot français parle de faute. L'hébreu parle d'==un mouvement==, et le texte le dit de **YHWH** sans l'adoucir.
+
+Un seul chapitre pose la question en face. **YHWH** dit : « *je me **nāḥam**e d'avoir fait régner Shāʾūl* » (*1 Samuel* 15:11). Shəmūʾél déclare alors au roi : la Gloire d'Yisřāʾél « *ne se **nāḥam**e pas, car il n'est pas un **ʾādām** pour se **nāḥam**er* » (15:29). Et le chapitre finit : « *et **YHWH** se **nāḥam**a d'avoir fait régner Shāʾūl* » (15:35). ==Le texte pose les deux, et ne tranche pas.==
+
+D'autres récits montrent à quoi le mot sert. À Nīnəwéh, les gens reviennent de leur mauvaise voie, « *et l'**ʾĔlohīm** se **nāḥam**a du **řaʿ** qu'il avait dit qu'il leur ferait, et il ne le fit pas* » (*Jonas* 3:10). ==Quand ils se tournent, il se tourne.==
+
+## Naḥămū, naḥămū
+
+Des siècles après [[Noaḥ]], une parole s'ouvre sur ce verbe, deux fois : « ==*naḥămū, naḥămū ʿammī*== », « *consolez, consolez mon peuple, dit votre **ʾĔlohīm*** » (*Ésaïe* 40:1). C'est un ordre, et il est donné à plusieurs.
+
+Le peuple est en exil. On ne lui demande pas d'être moins triste. ==On lui annonce que sa situation se retourne== : la suite dit que son service est accompli et que la route du retour va s'aplanir.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 108 emplois.
+- [Benjamin M. Bogerd, « נחם – to comfort, to change one's action, feeling or mind »](https://sahd-online.com/words/n-ch-m/), *Semantics of Ancient Hebrew Database*, 2025, article en cours. Il montre que la forme piel veut toujours dire « consoler », et que la forme niphal dit un changement d'action, de sentiment ou de pensée.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נחם. Ils citent un verbe arabe voisin, qui dit le souffle court d'un cheval : le mot hébreu est peut-être parti d'un soupir.
+- ==La Septante== n'écrit pas « se repentit » en *Genèse* 6:6, mais « il réfléchit ». L'article de Bogerd le relève : la phrase gênait déjà les traducteurs grecs.
 
 ## Source
 

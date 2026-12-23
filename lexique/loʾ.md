@@ -6,114 +6,61 @@
 
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Ce que le mot fait, et rien de plus
+## Dire non à ce qui est
 
-*Loʾ* nie ==un fait==. Il dit : cela n'est pas, cela n'a pas eu lieu, cela
-n'aura pas lieu. C'est tout, et il n'y a pas lieu d'en tirer davantage. Ce qui mérite d'être su
-n'est pas dans ce mot-ci — c'est dans ==le voisin que le français confond avec
-lui==.
+*Loʾ* (לֹא) nie ==un fait==. Cela n'est pas. Cela n'a pas eu lieu. Cela n'aura pas lieu. Le mot est bref, et l'hébreu s'en sert plus de cinq mille fois.
 
-## L'hébreu a deux négations, le français une seule
+L'intéressant commence quand on le pose à côté de son voisin.
 
-Voici le point.
+## Deux façons de dire « ne… pas »
 
-À côté de *loʾ*, l'hébreu pose אַל (*ʾal*). Les traductions rendent les deux par
-« ne… pas », et ==une distinction réelle disparaît==.
+L'hébreu a plusieurs négations. Deux se placent devant un verbe, et le français les rend de la même manière : *loʾ* et *ʾal* (אַל).
 
-    loʾ    nie ce qui est      un état de fait, une règle qui tient
-    ʾal   nie ce qu'on veut   une demande, un ordre, ici et maintenant
+| le mot | ce qu'il nie | comment on l'entend |
+|---|---|---|
+| *loʾ* | ce qui est | un fait, une règle qui tient |
+| *ʾal* | ce qu'on ne veut pas | une demande, un ordre du moment |
 
-Les deux sont dans les mêmes chapitres, et l'écart s'entend.
+Écoute le premier dans le jardin : « loʾ thoʾkhal, *tu n'en mangeras pas* » (Genèse 2:17). C'est une règle, posée avant que personne n'ait tendu la main. Les Dix Paroles parlent de la même façon : loʾ tiřtsāḥ, « *tu ne tueras pas* » (Exode 20:13).
 
-*Loʾ* — la défense du Jardin, posée une fois pour toutes :
-*loʾ toʾkhal mimmènnū*. Ce n'est pas « ne mange pas » comme on le dirait à
-quelqu'un qui tend la main ; c'est ==la chose ne se fera pas==, énoncée comme
-on énonce un régime du monde.
+Écoute maintenant le second. Une ville va brûler, et l'on fait courir [[Lot|Lōt]] : « ʾal tabbīt, *ne regarde pas derrière toi* » (Genèse 19:17). Cela se dit à un homme, à cette minute. Et à [[ʾAvram|ʾAvřām]] effrayé : « ʾal tīřāʾ, *ne crains pas* » (Genèse 15:1).
 
-*ʾal* — le **malʾākh** qui presse [[Lōt]] pendant que la ville brûle derrière
-lui : « *ʾal tabbīt ʾaḥăřèkhā* ». « *Ne regarde pas derrière toi.* » Cela se dit
-==en courant==, à un homme, à cette minute.
+## Un petit test
 
-*ʾal* encore, le premier mot du **Dāvāř** qui ouvre la **Bəřīth** des
-morceaux : « *ʾal tīřāʾ [[ʾAvřām]]* » — « *ne crains pas* ». Ce n'est pas un
-constat sur la peur : c'est une demande adressée à un homme effrayé.
+Il existe un mot qui rend une demande plus pressante, *nāʾ*, « je t'en prie ». Il se place volontiers après *ʾal* : « ʾal nāʾ, *je t'en prie, qu'il n'y ait pas de querelle entre moi et toi* » (Genèse 13:8). On trouve *ʾal nāʾ* vingt fois dans la Bible hébraïque.
 
-### Le test qui les sépare
+Après *loʾ*, on ne le trouve ==pas une fois==. On peut presser quelqu'un ; on ne presse pas un fait.
 
-Il est simple, et il est dans le corpus.
+## La réponse du serpent
 
-==*ʾal* reçoit la particule *nāʾ*. *Loʾ* jamais.== Dans le corpus écrit : six
-*ʾal nāʾ*, ==zéro *loʾ nāʾ*==. La raison se voit d'elle-même. *Nāʾ* engage celui qui parle dans ce qu'il
-demande (voir sa fiche). ==On peut presser une demande ; on ne presse pas un
-fait.== La langue tient cette frontière sans jamais avoir eu à l'écrire.
+Dans le jardin, la parole était montée d'un cran, en doublant le verbe : *mōth tāmūth*, « *mourir, tu mourras* » (Genèse 2:17). Un chapitre plus loin, le *nāḥāsh* répond :
 
-## Le loʾ le plus lourd du corpus
+> « loʾ mōth təmuthūn, *mourir, vous ne mourrez pas* » (Genèse 3:4)
 
-*Bə-řéʾshīth* 2 pose l'interdit avec l'infinitif doublé :
-*mot tāmūth* — « mourir, tu mourras ». L'infinitif nu devant le verbe conjugué,
-et la certitude qui en résulte. *Bə-řéʾshīth* 3, le *nāḥāsh* répond :
+Il ne discute pas. Il reprend la même forme, le verbe deux fois, et il pose *loʾ* devant. Tout son démenti tient dans ce premier mot.
 
-> « *loʾ mōth təmuthūn* »
+## Comment on dit « aucun »
 
-Regardez ce qu'il fait. Il ne conteste pas le contenu, il ==reprend la
-forme== — le même doublement, la même machine — et il pose *loʾ* devant. C'est une contre-parole ==de puissance formelle égale==. Ce qui portait
-l'irréversibilité de la mort porte désormais celle de la survie. Et le mot qui
-fait tout le travail est celui-ci, en tête, ==seul et bref==.
+Pour dire « aucun », l'hébreu nie le tout. Après le **mabbūl** : « *et ne sera plus retranchée* kol bāsāř » (Genèse 9:11), mot à mot « *toute chair ne sera plus retranchée* ». Le français dit : aucune chair ne sera plus retranchée.
 
-Rendre l'une par un doublement et l'autre par un adverbe
-effacerait l'affrontement.
+## Deux mots qui sonnent pareil
 
-## Kol et loʾ : la façon de dire « aucun »
+- *loʾ*, לֹא, avec un *ʾālèf* à la fin : la négation.
+- *lō*, לוֹ, avec un *wāw* : « à lui, pour lui ».
 
-L'hébreu n'a pas de mot pour « aucun ». Il nie *kol*, la totalité. *Bə-řéʾshīth* 8 : « *wə-loʾ yikkāřéth kol bāsāř ʿōd* » — « *et ne sera pas retranchée la
-totalité de la chair encore* ». Le français écrit « aucune chair ne sera plus
-retranchée », et il ==déplace la négation== du bloc vers les individus. Voir la fiche de *kol*.
+À l'oreille, c'est la même syllabe. Le second est dans la scène où l'**ʾādām** reçoit les vivants, « *pour voir comment il l'appellerait* », *mah yiqřāʾ lō* (Genèse 2:19) : aucune négation là-dedans.
 
-## Un homographe — que l'ONT a cessé d'avoir
-
-Deux mots hébreux ==sans aucun rapport== se ressemblent beaucoup sur la page.
-
-- לֹא — *lamed, alef* : la négation, celle de cette fiche. ==Soixante-deux
-  fois== dans le corpus écrit.
-- לוֹ — *lamed, vav* : « à lui, pour lui ». La préposition *le* avec son suffixe
-  de troisième personne — ==un autre mot, une autre entrée==. ==Dix-huit fois==.
-
-Les traductions les rendent toutes deux par `lo`, et le lecteur perd la
-distinction. ==L'ONT ne la perd pas==, et c'est un effet direct de la décision
-du 9 septembre 2026 : l'alef se marque ==partout, finale comprise==.
-
-    loʾ    לֹא    lamed + alef    la négation
-    lo     לוֹ    lamed + vav     « à lui »
-
-==Le demi-anneau fait tout le travail.== Il ne note pas un son — l'alef finale
-est quiescente, elle ne s'entend pas — mais il note ==une lettre==, et cette
-lettre-là sépare deux mots que rien d'autre ne séparait. C'est l'argument même de la décision, vérifié sur un cas : *on ne prend pas la
-moitié d'un système*. Une convention qui n'aurait noté que ce qui s'entend
-aurait laissé les deux mots se confondre.
-
-Et le corpus les met à quelques mots l'un de l'autre. *Bə-řéʾshīth* 2, la scène de
-la nomination des vivants :
-
-> « ***YHWH** **ʾĔlohīm** les amena vers l'**ʾĀdām** pour voir
-> comment il les nommerait —* mah-yiqřāʾ-lō *—, et tout ce qu'il nommerait,*
-> nèfèsh ḥayyāh*, ==c'est là son **shém**==.* »
-
-Le `lo` de ce verset est le second, sans demi-anneau : « comment il le
-nommerait ». Aucune négation là-dedans.
-
-## Ce sur quoi cette fiche repose
-
-Les soixante-deux occurrences du corpus écrit, relevées au témoin, et le
-comptage des dix-huit לוֹ qui leur ressemblent. Les six *ʾal nāʾ* et l'absence
-de *loʾ nāʾ* sont mesurés sur le même corpus. L'interdit est dans *Bə-řéʾshīth* 2,
-la contre-parole dans *Bə-řéʾshīth* 3, la promesse noachide dans *Bə-řéʾshīth* 8.
-==La négation *ʾal* n'a pas encore sa fiche== : quand elle en aura une, la
-comparaison faite ici devra y répondre.
+Les copistes s'y sont pris eux-mêmes. Leur tradition compte quinze endroits où le texte écrit « ne… pas » et où il faut lire « à lui ». Le plus connu est dans un psaume : « *c'est lui qui nous a faits, et non pas nous* », dit la lettre ; « *et nous sommes à lui* », dit la lecture (Psaume 100:3). Une seule lettre fait la différence.
 
 ## Voir aussi
 
-*kol*, que *loʾ* nie pour dire « aucun ». *nāʾ*, que *loʾ* ne reçoit jamais.
-*ʾăshèř*, l'autre grand mot-outil du corpus.
+*nāʾ*, qui presse la demande. *kol*, le tout, que *loʾ* nie pour dire « aucun ».
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Loʾ* y paraît 5 186 fois et *ʾal* 724 fois. *ʾal nāʾ* : vingt fois ; *loʾ nāʾ* : zéro.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées לֹא et אַל : la première négation constate, la seconde exprime ce qu'on veut écarter ; la comparaison avec les deux négations du grec, *ou* et *mē*.
+- [Gesenius, Kautzsch et Cowley, *Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/103), 1910, paragraphe 103 : les quinze *loʾ* que la tradition des copistes lit *lō*, avec Psaume 100:3 et Ésaïe 9:2 (9:3), et les cas inverses.
 
 ## Formes
 

@@ -10,17 +10,38 @@
 
 ## Le shém
 
-(*Ḥiddèqèl* / חִדֶּקֶל) — ==le Tigre==, l'un des deux grands fleuves de Mésopotamie.
+*Ḥiddèqèl* (*Ḥiddèqèl* / חִדֶּקֶל) est ==le Tigre==, l'un des deux grands fleuves de Mésopotamie. Il coule sur près de 1 850 kilomètres.
 
-## Ce que le corpus en fait
+Le nom n'est pas hébreu au départ. Il est très vieux, et chaque peuple l'a dit à sa façon. Les Sumériens disaient *Idigna*, les Assyriens *Idiqlat*. Les Perses en ont fait *Tigrā*, d'où vient notre « Tigre ».
 
-Il paraît deux fois dans le corpus, et l'écart entre les deux dit quelque chose. En *Bə-řéʾshīth* 2, il est ==l'un des quatre fleuves qui sortent d'ʿÉdèn== — nommé avec le Pīshōn, le Guihon et le Pəřāth, dans la description du Jardin. En *Bə-řéʾshīth* 10, il est ==le fleuve sur lequel [[Nimřod]] bâtit [[Ninweh|Nīnəwéh]]==.
+Des sages juifs ont entendu dans le nom deux mots hébreux, *ḥad* et *qal*, « vif et rapide ». C'est un jeu sur les sons, pas l'origine du mot. Mais il va bien à ce fleuve.
 
-Le même cours d'eau porte donc ==le souvenir du Jardin et l'assise du premier empire==. Le corpus ne relie pas explicitement les deux mentions, et la règle de l'ONT est de ne pas fabriquer ce lien — mais un lecteur du corpus entier les entend ensemble.
+## Le troisième fleuve
+
+> « *Le nom du troisième fleuve est Ḥiddèqèl : c'est lui qui va à l'orient d'ʾAshshūř.* » (*Genèse* 2:14)
+
+C'est ici que le récit touche une terre que ses lecteurs connaissaient. Le premier fleuve entoure un pays lointain ; celui-ci longe ʾAshshūř, l'Assyrie. ==Le jardin se raconte avec des noms du monde réel==. L'hébreu peut aussi se lire « en face d'ʾAshshūř », et la Septante l'a compris ainsi.
+
+## La vision au bord de l'eau
+
+Le nom ne revient qu'==une seule fois==, bien plus tard. Dāniyyéʾl est loin de son pays, dans l'empire des Perses. Il jeûne depuis trois semaines.
+
+> « *J'étais au bord du grand fleuve, c'est le Ḥiddèqèl. Je levai les yeux et je vis : un **ʾīsh** vêtu de lin.* » (*Daniel* 10:4-5)
+
+Au bord du premier Ḥiddèqèl, il y avait un jardin. Au bord du second, il y a un homme en deuil, et c'est à lui que la vision vient. Le texte ne fait pas le lien entre les deux scènes ; il leur donne seulement le même fleuve.
 
 ## Voir aussi
 
-Où il paraît : *Bə-řéʾshīth* 2, les fleuves d'ʿÉdèn ; *Bə-řéʾshīth* 10, la fondation de [[Ninweh|Nīnəwéh]].
+Les autres fleuves : [[Pīshōn]], [[Gīḥōn]], [[Prat|Pəřāth]].
+
+Le pays d'où ils sortent : [[ʿÉdèn]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois : *Genèse* 2:14 et *Daniel* 10:4.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חִדֶּקֶל, pour les noms sumérien, assyrien et perse.
+- [*Encyclopaedia Judaica*, « Tigris »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/tigris), pour la longueur du fleuve et l'explication « vif et rapide » du Talmud.
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN02.htm), *Genèse* 2:14, « en face des Assyriens ».
 
 ## Source
 

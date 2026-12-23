@@ -9,36 +9,38 @@
 
 ## Le shém
 
-Une maison est finie. Les murs tiennent, le toit est posé, et pourtant on n'y habite pas encore — il manque le jour où l'on y entre pour la première fois, où elle cesse d'être un chantier pour devenir un lieu où l'on vit. Ce jour-là s'appelle *ḥānakh* (*ḥānakh* / חָנַךְ).
+Une maison est finie. Les murs tiennent, le toit est posé, mais personne n'y habite encore. Puis vient le jour où l'on y entre. Ce jour-là, l'hébreu a un verbe pour le dire : *ḥānakh* (*ḥānakh* / חָנַךְ), ==commencer à s'en servir==.
 
-Le verbe ne dit ni la construction ni la consécration au sens religieux. Il dit ==le passage de l'achevé au servant== : l'instant où une chose bâtie commence à faire ce pour quoi elle a été bâtie. On *ḥānakh* une maison qu'on habite, un autel dont on fait le premier usage, un chemin qu'on ouvre.
+Le verbe est rare, cinq emplois en tout. Un homme qui a bâti une maison et ne l'a pas encore *ḥānakh* doit rentrer chez lui avant la bataille, de peur qu'un autre ne le fasse à sa place (*Deutéronome* 20:5). Shəlomoh *ḥānakh* le **Bayith** (*1 Rois* 8:63). Et un proverbe l'emploie pour ==un enfant== : mets-le en route sur son chemin, et même vieux, il ne s'en écartera pas (*Proverbes* 22:6).
 
-C'est la différence avec (*qādash* / קָדַשׁ), qui met à part pour un office. *Qādash* retire du monde ordinaire ; *ḥānakh* ==met en service==. L'un sépare, l'autre inaugure — et le français les confond sous « consacrer », ce qui fait perdre la moitié de chaque.
+Le nom *Ḥănōkh* (חֲנוֹךְ) a les mêmes lettres. ==On y entend un commencement.==
 
-La fête de *Ḥănukkāh* porte cette racine, et c'est le même geste exactement : un Temple profané qu'on ne rebâtit pas, qu'on ==remet en service==. Ce qui compte n'est pas la pierre, c'est la reprise de la fonction.
+## Le mot d'une fête
 
-Un **shém** bâti là-dessus dit donc de son porteur qu'il est ==un commencement qui fonctionne==. Pas une promesse : une mise en marche.
+La fête de *Ḥănukkāh* vient de ce verbe. Au temps de Yəhūdāh Maccabée, des étrangers avaient souillé l'autel. On l'a démonté, on en a bâti un autre avec des pierres non taillées, et ==on a recommencé à s'en servir==, dans la joie, pendant huit jours.
 
-## Le fils du banni
+## Le fils de celui qui erre
 
-Regardez où le texte le pose.
+[[Qayin]] a tué son frère. La terre ne lui donnera plus sa force, et il sera « *mouvant et errant* ». Il s'établit au pays de [[Nōd]], ==le pays de l'errance==.
 
-Son père vient d'être chassé de la face de **YHWH**. Le sol lui refuse sa force, il est (*nāʿ wā-nād* / נָע וָנָד), mouvant et errant, et il s'établit — le mot est déjà un paradoxe — au pays de [[Nōd]], l'errance faite pays. Et là, cet homme sans prise ==bâtit une ville==. La première du monde. Puis il lui donne le **shém** de son fils (*Ḥănōkh* / חֲנוֹךְ) : ==Inauguration==.
+Et là, il a un fils. Alors il fait la chose la plus inattendue : ==il bâtit une ville==, et « *il appela la ville du nom de son fils, Ḥănōkh* » (*Genèse* 4:17).
 
-Ce que fait [[Qayin]] est plus fort qu'une consolation. Il ne peut plus tenir la terre, alors il pose ==ce qui ne bouge pas== et l'appelle du nom de la mise en service. Le banni fonde, et il nomme sa fondation d'après un enfant. La ville portera le nom du fils, et le fils portera le sens de la ville, sans qu'on puisse dire lequel a nommé l'autre.
+C'est la première ville que la *Genèse* nomme. ==Un homme qui n'a plus de place en fonde une, et l'appelle Commencement.== Le texte ne dit pas si c'est de la révolte ou de l'espoir.
 
-Le texte ne juge pas ce geste. Il le rapporte, et passe à la génération suivante.
+## Ce qu'on ne sait pas de lui
 
-## Ce que le corpus ne dit pas de lui
-
-Presque tout. Il engendre [[ʿĪřād]], et la généalogie continue. Aucune parole ne lui est prêtée, aucun acte, aucune fin. Il est ==un nom et une ville==, et c'est la règle de l'ONT de ne pas combler ce que le texte laisse vide.
-
-Ce qu'on peut dire sans inventer : il est le premier être humain dont le **shém** serve à nommer un lieu. Après lui, la lignée donnera au monde la tente, la musique et le fer — et finira sur un chant de vengeance.
+Presque tout. Il a un fils, [[ʿĪřād]], et la liste continue. On ne lui prête ni parole, ni acte, ni mort.
 
 ## Voir aussi
 
-Le même **shém**, porté par un autre : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] — sept générations après l'**ʾĀdām** dans l'autre lignée, celui qui ne meurt pas. Le corpus le note lui-même : deux ==Ḥănōkh== dans les deux lignées, et « *l'humanité reste une, même divisée* ».
+Le même nom, porté par un autre : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], dans l'autre lignée.
 
 Son père et sa maison : [[Qayin]], [[Nōd]], [[ʿĪřād]].
 
 Ce que sa lignée donnera : [[Yāvāl]], [[Youval|Yūvāl]], [[Tūval-Qayin]], [[Lamekh-fils-de-Metoushael|Lèmèkh]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le verbe *ḥānakh* y a été compté : cinq emplois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חָנַךְ, pour les deux sens, inaugurer et former. Ils le rapprochent d'un geste arabe : frotter le palais du nouveau-né avec une datte mâchée, avant sa première tétée.
+- [*1 Maccabées* 4:36-59](https://www.biblegateway.com/passage/?search=1%20Maccabees%204%3A36-59&version=NRSVUE), dans la traduction anglaise NRSVue, pour l'autel démonté, rebâti et fêté.

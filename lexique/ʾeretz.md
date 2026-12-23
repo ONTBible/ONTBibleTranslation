@@ -8,19 +8,40 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ts* : d'un seul geste, comme dans « tsar ».
 
-## Ce que le mot dit
+## Le pays et toute la terre
 
-Deux mots pour ce que le français appelle la terre, et le corpus ne les confond jamais. L'**ʾădāmāh** est le sol qu'on retourne, la glaise sous l'ongle, ce dont l'homme est tiré. L'==**ʾèřèts**== (*ʾèřèts* / אֶרֶץ) est autre chose : ==le domaine terrestre habitable== — l'espace dégagé où l'on vit, par opposition aux eaux et aux Cieux.
+Un seul mot, et deux tailles. *ʾÈřèts*, c'est la terre entière, sous le ciel. Et *ʾèřèts*, c'est aussi un pays : celui de [[Kenaʿan|Kənaʿan]], celui de [[Mitsřayim]].
 
-Le mot apparaît au premier verset, apparié aux *shāmayim* : les Cieux et l'==**ʾÈřèts**==, c'est-à-dire ==les deux domaines==, en haut et en bas. Rien à voir avec un globe : c'est une répartition de l'espace en zones dont chacune a ses habitants et ses fonctionnaires. Les oiseaux volent sur la face du **řāqīaʿ**, les poissons remplissent les eaux, les bêtes et l'homme tiennent l'==**ʾèřèts**==.
+Le texte passe de l'un à l'autre sans prévenir. **YHWH** dit à [[ʾAvřām]] : « *Va-t'en de ton* **ʾèřèts**… *vers* l' **ʾèřèts** *que je te ferai voir* » (Genèse 12:1). Deux pays. Mais au premier verset de la Bible, c'est le monde.
 
-Ce qui explique le troisième jour. L'==**ʾèřèts**== n'est pas créée comme une masse : elle ==paraît== quand les eaux d'en bas sont rassemblées en un lieu. Elle est ce qui reste quand l'eau se retire — un espace dégagé, et donc habitable. Le mot ne dit pas une substance, il dit ==un domaine libéré==.
+## En bas, face aux shāmayim
 
-Le corpus lui donne alors une majuscule, dans l'ONT, une fois qu'elle est nommée. Avant de recevoir son **shém**, elle n'était pas encore quelque chose ; nommée, elle entre dans l'ordre et devient l'==**ʾÈřèts**==.
+« *Au commencement,* **ʾĔlohīm** *orchestra les* **shāmayim** *et* l' **ʾèřèts** » (Genèse 1:1). Le haut et le bas : à eux deux, ils disent tout.
 
-Le mot glisse ensuite vers le pays — le territoire d'un peuple, l'*ʾèřèts* de ==Kənaʿan==, l'*ʾèřèts* de ==Mitsřayim==. Le glissement est naturel : un domaine habitable est toujours le domaine ==de quelqu'un==. C'est le même mot pour le sol du monde et pour la terre promise, et le corpus ne prévient pas quand il passe de l'un à l'autre — parce qu'il n'y a pas de saut à faire.
+Ne pense pas à une planète. Pense à ce qu'on a sous les pieds, avec le ciel au-dessus. Un psaume partage les deux : « *Les* **shāmayim** *sont à* **YHWH**, *et* l' **ʾèřèts**, *il l'a donnée aux fils* d' **ʾādām** » (Psaume 115:16).
 
-Ce qui donne son poids au **mabbūl** : ce ne sont pas des champs qui sont noyés, c'est ==le domaine dégagé au troisième jour== qui se referme.
+## Quand l'eau se retire
+
+Au troisième jour, il n'y a que de l'eau en bas. « *Que les eaux se rassemblent, et que paraisse le sec* » (Genèse 1:9). Puis : « **ʾĔlohīm** *appela le sec* **ʾèřèts** » (1:10).
+
+==L'**ʾèřèts** n'est pas fabriquée ce jour-là. Elle apparaît.== Elle était dessous. C'est la place que l'eau laisse, et l'on peut enfin s'y tenir debout.
+
+Cela aide à comprendre le **mabbūl**. Les sources d'en bas s'ouvrent, et les fenêtres d'en haut (7:11). L'eau reprend la place. La colombe revient, « *car il y avait des eaux sur la face de toute* l' **ʾèřèts** » (8:9).
+
+## Sa voisine, l'ʾădāmāh
+
+L'**ʾădāmāh** est le sol qu'on travaille. L'**ʾèřèts** est plus large : le pays, l'étendue. Mais ==la frontière n'est pas un mur==. Quand la terre s'ouvre sous les hommes de Qořaḥ, le récit dit d'abord **ʾădāmāh**, puis **ʾèřèts** (Nombres 16:30-32). Et le mot peut dire aussi le sol, simplement : on se prosterne *ʾařtsāh*, « à terre » (Genèse 18:2).
+
+## Une terre qui descend loin
+
+En akkadien, le même mot est *erṣetu*. Il dit la terre, le pays, le sol. Il dit aussi le monde d'en bas, celui des morts. L'hébreu garde quelques traces de ce sens. Mais pour ce lieu-là, il a surtout son propre nom, **Shəʾōl**.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 2 504 fois, comptées une par une.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֶרֶץ : la terre face au ciel, un pays, le sol, et parfois le **Shəʾōl**.
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume E, page 308, à l'entrée *erṣetu* : la terre, le monde d'en bas, le pays, le sol.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : elle dit *gē*, la terre, 2 135 fois sur 2 269. L'alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Formes
 

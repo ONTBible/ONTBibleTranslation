@@ -12,17 +12,26 @@
 
 ## Le shém
 
-(*Ḥătsařmāwèth* / חֲצַרְמָוֶת). Littéralement ==la cour de la mort== — *ḥătsař*, l'enclos ou la cour, et *māwèth*, la mort. Le **shém** est ==saisissant==, et le corpus ne l'explique pas.
+(*Ḥătsařmāwèth* / חֲצַרְמָוֶת), c'est ==le Hadramaout==, sur la côte du midi de l'Arabie, dans le Yémen d'aujourd'hui. Le pays n'a jamais changé de nom. Dans les inscriptions de l'Arabie ancienne, on lit *ḥḍrmwt* ; en arabe, *Ḥaḍramawt*.
 
-## Ce que le corpus en fait
+L'hébreu écrit ce nom étranger comme s'il en comprenait les morceaux : *ḥătsař*, « la cour de », et *māwèth*, « la mort ». ==La cour de la mort== : voilà ce qu'une oreille hébraïque entendait. C'est probablement une oreille qui arrange un nom venu d'ailleurs. Ce que le nom voulait dire là-bas, on ne le sait pas avec certitude.
 
-Il désigne un territoire réel de la péninsule arabique : le ==Hadramaout==, sur la côte méridionale, dont le nom moderne est le même mot. Ce qu'il faut se garder de faire, c'est d'en tirer un sens dramatique que le texte ne donne pas. Un nom de lieu peut porter une image dure sans que le récit s'en serve — ==la géographie a ses propres mots==.
+## Le pays de l'encens
 
-On relèvera seulement ceci : dans une liste de treize noms qui disent la mesure, la lune, l'or et le palmier, ==il y en a un qui dit la mort==, et le corpus le pose sans commentaire.
+Le nom fait peur, et le pays faisait rêver. Les géographes grecs connaissaient ces gens, les *Khatramōtitai*, et parlaient d'eux à propos du ==pays de l'encens==. Les vallées gardent encore les ruines de leurs villes.
+
+Le texte, lui, ne raconte rien. Ḥătsařmāwèth est le troisième des fils de [[Yoqtān]] (*Genèse* 10:26 ; *1 Chroniques* 1:20). Son nom passe entre deux autres, sans un mot sur la mort qu'on y entend.
 
 ## Voir aussi
 
-Sa maison : [[Yoqtān]] son père, [[ʿÉvèř]] son grand-père ; ses douze frères peuplent la péninsule arabique.
+Sa maison : [[Yoqtān]] son père, [[ʿÉvèř]] son grand-père. Le frère le plus connu : [[Shevaʾ|Shəvāʾ]], le pays de Saba.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֲצַרְמָוֶת : le nom arabe, celui des inscriptions, et celui que donne le Grec Strabon.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 220-221 : des manuscrits hébreux écrivent le nom en deux mots, « cour » et « mort » ; Strabon et Pline.
+- [« Hadramut », *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hadramut), 11e édition, 1911 : un nom gardé depuis les temps les plus anciens, les ruines, le pays de l'encens.
 
 ## Source
 

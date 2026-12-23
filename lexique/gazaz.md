@@ -6,41 +6,51 @@
 
 ## La scène
 
-C'est le printemps, et le troupeau porte sur le dos ce qu'il a fabriqué tout l'hiver. L'homme prend une brebis, la renverse, la cale entre ses genoux. Les lames se ferment au ras de la peau et remontent. La toison vient ==d'une seule pièce==, épaisse, grasse de suint, encore tiède. Il la pose de côté.
+L'homme prend une brebis, la couche, la tient entre ses genoux. Les lames passent au ras de la peau, et la laine d'une année se détache. Puis il lâche la bête. Elle se relève, maigre et nue, et rejoint les autres.
 
-Puis il lâche la bête.
+**Gāzaz** (גָּזַז), c'est ==tondre==. Le verbe paraît quinze fois. La plupart du temps il s'agit de moutons.
 
-Regarde bien ce moment, parce que tout le mot est là : ==elle se relève et elle s'en va==. Maigre, nue, un peu ridicule — et vivante. On lui a pris ce qu'elle avait produit, et le compte du troupeau n'a pas bougé d'une unité.
+## Les cheveux, et les armées
 
-## Ce que le mot dit
+On tond aussi une tête, en signe de deuil. Quand Job a tout perdu, il « *se leva, déchira son manteau et* **gāzaz** *sa tête* » (*wa-yāgoz ʾèth řoʾshō* / וַיָּגָז אֶת רֹאשׁוֹ), Job 1:20. Mīkhāh le demande à une ville dont les enfants partent en exil : « *Rase-toi,* **gāzaz**, *pour les fils que tu chérissais* » (Michée 1:16).
 
-**Gāzaz** (*gāzaz* / גָּזַז) n'est pas le nom d'un métier. C'est ==l'acte de séparer d'un vivant ce qu'il a fait pousser==.
+Et une fois, ce sont des ennemis nombreux qui seront « *tondus* » : fauchés d'un coup, et disparus (Nahoum 1:12).
 
-Dis-le dans l'autre sens et la chose apparaît. Pour avoir la viande, il faut tuer. Pour avoir la laine, ==il ne faut pas==. C'est la seule récolte du monde ancien qui se prend sur un être qui continue ensuite à marcher, à paître, et à en refaire l'année suivante.
+## La tonte est une fête
 
-D'où la portée du mot bien au-delà de la bergerie. Il sert pour l'herbe qu'on fauche, qui repousse ; il sert pour les cheveux qu'on coupe. ʾIyyōv, quand tout lui est enlevé, se lève, déchire son manteau et ==**gāzaz** sa propre tête== — il s'applique à lui-même le geste qu'on fait aux bêtes. Mīkhāh ordonne la même chose à une ville en deuil : tonds-toi pour tes enfants.
+Les récits parlent de la tonte comme on parlerait d'une moisson. On vient de loin, on mange, on boit. Nāvāl a trois mille moutons, et le soir de la tonte il y a chez lui « *un festin comme le festin du roi* » (1 Samuel 25:36). ʾAvshālōm profite de la sienne pour inviter tous les fils du roi (2 Samuel 13:23).
 
-Et le mot revient là où l'on ne l'attend pas : *Yəshaʿyāhū* 53 montre une brebis ==muette devant ceux qui la tondent==. Le silence a un poids exact, ici. La bête ne se débat pas, parce que ce qu'on lui prend n'est pas sa vie.
+La Bible hébraïque raconte quatre tontes, et chaque fois quelqu'un en profite.
 
-## Pourquoi la tonte est une fête
+- Lāvān est parti tondre : Řāḥél vole les *təřāfīm* de son père, et toute la famille s'enfuit (Genèse 31:19-20).
+- Yəhūdāh monte vers ses tondeurs : Tāmāř l'attend au bord de la route (Genèse 38:12-14).
+- Nāvāl fête sa tonte et renvoie les hommes de Dāwid les mains vides. Il en mourra (1 Samuel 25).
+- ʾAvshālōm fait tuer son frère ʾAmnōn au milieu du festin (2 Samuel 13:28).
 
-Le corpus ne raconte jamais une tonte comme un travail. Il la raconte comme ==un rassemblement==.
-
-On y monte de loin. Yəhūdāh quitte sa maison et monte vers ses tondeurs avec son ami d'Adoullam. Lāvān s'en va tondre son troupeau, et l'absence dure. Nāvāl fait tondre ses trois mille brebis au Kařmèl, et le soir il y a chez lui ==un festin comme un festin de roi==. ʾAvshālōm réunit ses tondeurs à Baʿal-Ḥātsōř et fait inviter ==tous les fils du roi==.
-
-La raison est simple, et elle tient à ce qu'on vient de voir. La tonte est le jour où ==le troupeau rend sans qu'on ait à le tuer==. C'est du gain pur : la richesse arrive, et le capital reste debout dans l'enclos. On mange, on boit, on est riche d'un coup et sans perte.
-
-Il faut pourtant noter ce que le corpus place à chaque fois dans ces journées-là, car il ne s'en cache pas. Pendant que Lāvān tond, Řāḥél emporte les təřāfīm de son père. Tāmāř guette Yəhūdāh sur la route de la tonte. Les hommes de Dāwid sont éconduits à la tonte de Nāvāl, et Nāvāl meurt. ʾAmnōn est tué au festin de la tonte d'Avshalom.
-
-Quatre tontes racontées, ==quatre fois quelqu'un prend quelque chose==. Le jour où l'on a la garde baissée et le vin haut est le jour où l'on se fait prendre. Le corpus le montre sans le commenter, et la fiche le laisse ainsi.
+==Le jour où tout le monde est occupé et où le vin coule est aussi le jour où l'on ne surveille plus rien.== Les récits ne le disent pas, mais ils y reviennent quatre fois.
 
 ## La bête qu'on ne tond pas
 
-Une seule exception, et elle éclaire tout le reste. *Dəvāřīm* 15 : le premier-né mâle du gros et du menu bétail est **qodèsh** pour **YHWH** — et alors ==tu ne laboureras pas avec lui, et tu ne le **gāzaz** pas==.
+Le premier-né mâle du troupeau est mis à part pour **YHWH**. La règle est concrète : « *Tu ne feras pas travailler le premier-né de ton bœuf, et tu ne* **gāzaz** *pas le premier-né de ton petit bétail* » (*wə-loʾ thāgoz* / וְלֹא תָגֹז), Deutéronome 15:19.
 
-L'interdit ne porte pas sur sa mort. Il porte sur ==son rendement==. Ce qui est mis à part n'est plus disponible pour ce qu'on attend normalement d'une bête : ni sa force, ni sa laine. Sa laine pousse et ==personne ne la prend==.
+On ne prend ni sa force ni sa laine. ==Ce qui est **qodèsh** ne sert plus à celui qui le possédait.==
 
-C'est exactement ce que dit le **qodèsh** ailleurs : rien n'est mis à part par sa matière, tout l'est par son assignation. Cette brebis-là a la même laine que les autres. Elle n'a plus le même office.
+## Devant ceux qui la tondent
+
+Ésaïe 53 décrit un homme maltraité qui n'ouvre pas la bouche. Le verset met deux images côte à côte : « *comme l'agneau qu'on mène à l'abattage, et comme une brebis muette devant ceux qui la tondent* » (*ū-khə-řāḥél lifné gozəzèhā nèʾĕlāmāh* / וּכְרָחֵל לִפְנֵי גֹזְזֶיהָ נֶאֱלָמָה), Ésaïe 53:7.
+
+La tonte laisse vivre, l'abattage non. Le verset ne choisit pas entre les deux. Ce qu'elles ont de commun est le silence.
+
+## Le même mot chez les voisins
+
+L'akkadien dit *gazāzu*, et l'arabe *jazza*. Les tablettes de Babylonie montrent une vraie saison de travail : on y achète de l'huile et du fer pour la tonte, on compte les ciseaux, et l'on part « à la tonte des moutons du roi ».
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour les quinze emplois et les quatre récits.
+- [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary) de l'université de Chicago, volume G, 1956, pages 59 et 60 (*gazāzu*, tondre moutons et chèvres) et 116-117 (*gizzu*, la tonte, avec les textes babyloniens sur l'huile, le fer et les moutons du roi).
+- ==Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, à l'entrée גזז, pour l'arabe *jazza* et l'araméen.
+- [H. B. Tristram, *The Natural History of the Bible*](https://archive.org/details/naturalhistoryof00trisuoft), à propos du mouton : la tonte était au berger ce que la moisson était au cultivateur, avec la même fête.
 
 ## Formes
 

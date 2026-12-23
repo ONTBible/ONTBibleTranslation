@@ -10,47 +10,53 @@
 
 ## Le shém
 
-(*Hāřān* / הָרָן) — et le corpus ==ne l'explique pas==. Il faut mesurer ce silence. Dans les cinq versets où Hāřān paraît, presque tous les autres noms sont ouverts : [[Lōt]] vient de *lūt*, s'envelopper ; [[Milkāh]] de *mèlèkh*, la reine ; [[Yiskāh]] de *sākhāh*, regarder ; [[Sarai|Sāřay]] de *sař*, la souveraine ; et le **shém** de [[Tèřaḥ]] lui-même se rattache peut-être à *yāřéaḥ*, la lune du pays qu'ils quittent. Autour de lui, ==toute la maison porte un sens qu'on peut dire==.
+(*Hāřān* / הָרָן). Le texte ne l'explique pas. On y entend *hař* (הַר), ==la montagne==, et l'on a proposé « le montagnard ». Ce n'est pas sûr.
 
-Lui, non. Le fils qui meurt le premier est aussi ==celui dont le nom ne dit rien==. Le texte ne le commente pas ; il ne comble pas ce vide, et l'ONT ne le comble pas non plus.
+==Attention à la ville.== [[Ḥāřān]], où la famille s'arrêtera, commence par un *ḥét* (ח), et lui par un *hé* (ה). En hébreu, ce sont deux noms différents.
 
-## Ce que le corpus en fait
+## Devant son père
 
-Il meurt ==avant son père==, à [[ʾŪř Kasdīm]], dans le pays de sa naissance. Il faut se tenir là pour comprendre ce que la phrase pèse. Dans ce monde, un **ʾīsh** ne se continue pas par sa mémoire : il se continue par sa maison. Un fils enterre son père, reprend son nom, ses bêtes, son sol, et la lignée avance d'un cran. Depuis *Bə-řéʾshīth* 5, la généalogie ne fait pas autre chose : X vécut, engendra, mourut — ==toujours dans cet ordre==, et jamais une fois autrement, pendant vingt générations.
+Il tient en cinq versets, et l'un d'eux est sa mort : « *Hāřān mourut devant Tèřaḥ son père, au pays de sa naissance, à [[ʾŪř Kasdīm]]* » (*Genèse* 11:28).
 
-Hāřān est ==le premier du corpus à casser cet ordre==. *ʿal-pəné Tèřaḥ ʾāvīw* : en présence de son père, ou devant lui — l'hébreu laisse les deux lectures, et les deux disent la même chose. Le vieil homme est là, debout, et c'est lui qui reste.
+*ʿAl-pəné*, dit l'hébreu : « sur la face de ». Son père est là. ==Il le voit.==
 
-Le récit ne dit pas de quoi il meurt. Il dit ==où== : *bə-ʾèřèts mōladtō*, dans le pays de sa naissance. Et c'est le mot même que **YHWH** emploiera au premier verset de *Bə-řéʾshīth* 12 pour ordonner à son frère d'en sortir — *mi-mōladtəkhā*, « de ta terre natale ». ==Ce dont [[ʾAvřāhām]] devra sortir est ce dans quoi son frère est mort.==
+D'habitude, un fils enterre son père. Il prend sa place, garde ses bêtes et son sol, et la maison avance. Ici, la vie va dans le mauvais sens. Hèvèl aussi était mort avant ses parents, mais tué par son frère (*Genèse* 4:8). Pour Hāřān, le texte ne donne aucune cause. Il ne dit que le lieu, et le regard du père.
 
-### Ce qu'il laisse
+Un mot de ce verset va revenir. *Bə-ʾèřèts mōladtō*, « au pays de sa naissance ». Cinq versets plus loin, **YHWH** dit à [[ʾAvřām]] : va-t'en « *mi-mōladtəkhā* », de ta naissance (*Genèse* 12:1). ==Le frère meurt là d'où l'autre devra partir.==
 
-Trois enfants, et pas de ligne à lui.
+## Ce qu'il laisse
 
-[[Lōt]], que [[Tèřaḥ]] emporte dans le départ — et le verset qui l'emporte ==refait le chemin en passant par le mort== : *bén Hāřān bén bənō*, fils de Hāřān, fils de son fils. Il ne dit pas « son petit-fils ». Il nomme celui qui n'est plus, à chaque pas.
+Trois enfants (*Genèse* 11:27-29) :
 
-[[Milkāh]], qui épouse [[Nāḥōř]] son oncle — la fille du frère mort entre dans la maison du frère vivant, et c'est de cette maison-là que viendront plus tard les épouses de la promesse.
+- [[Lōt]], que [[Tèřaḥ]] emmène avec lui ;
+- [[Milkāh]], que [[Nāḥōř]] son oncle prend pour **ʾishshāh** ;
+- [[Yiskāh]], nommée une fois, et plus jamais.
 
-[[Yiskāh]], nommée une seule fois et jamais reprise.
+Regarde comment le texte parle de [[Lōt]] au moment du départ : « *fils de Hāřān, fils de son fils* » (*Genèse* 11:31). Il aurait pu dire « son petit-fils ». ==Il fait passer la phrase par le nom du mort.==
 
-Hāřān ne subsiste donc pas par un nom, mais ==par ce que ses enfants deviennent==. C'est la seule forme de continuation que le corpus lui accorde.
+## Ce qu'on a raconté pour combler le silence
 
-## Ailleurs dans le corpus
+De quoi est-il mort ? La question a travaillé les lecteurs.
 
-Le *Ḥăzōn ʾAvřāhām* le fait paraître vivant, dans l'atelier de [[Tèřaḥ]] : c'est ==son frère==, celui dont l'**ʾĕlohīm** d'or, [[Zucheus]], a plus de **kāvōd** que celui de l'enfant. Le témoin slavon le nomme *Ora* et *Oron*, deux formes du même **shém**, et l'ONT les rend telles quelles en les glosant.
+Le livre des *Jubilés* (12:12-14) raconte un incendie : [[ʾAvřām]] brûle la maison des idoles, Hāřān se jette dedans pour les sauver, et le feu le prend. Au premier siècle, Flavius Josèphe écrit qu'on montrait encore son tombeau, à Ur.
 
-Trois manuscrits tardifs de ce même livre ajoutent qu'il périt dans l'incendie du temple d'idoles. ==Le témoin le plus ancien ne le dit pas==, et l'ONT ne le retient pas : c'est une couche de copiste, venue combler le silence de *Genèse* 11:28. Le motif existe ailleurs — *Jubilés* 12:12-14 le porte, indépendamment —, mais le livre n'est pas encore écrit.
+Dans le *Ḥăzōn ʾAvřāhām*, un livre gardé seulement en vieux-slave, on le croise vivant. Il s'y appelle *Oron*. Son **ʾĕlohīm** à lui est [[Zucheus]], une statue d'or. Plusieurs manuscrits de ce livre ajoutent aussi l'incendie ; ==le plus ancien ne l'a pas==.
 
-## Sur quoi cette fiche repose
-
-*Genèse* 11:26-31, verrouillé — cinq versets, et tout ce que la Torah dit de lui. Le *Ḥăzōn ʾAvřāhām*, en brouillon, pour la scène de l'atelier et pour *Ora* / *Oron*. Ce qui reste à venir : *Yōvəlīm* (n° 06), qui raconte le feu. Le jour où ce livre sera écrit, cette fiche devra être reprise — le personnage n'aura pas changé, mais ce que le corpus en dit, oui.
+La *Genèse*, elle, se tait.
 
 ## Voir aussi
 
 Sa maison : [[Tèřaḥ]] son père, [[ʾAvřāhām]] et [[Nāḥōř]] ses frères, [[Lōt]], [[Milkāh]] et [[Yiskāh]] ses enfants.
 
-Le lieu de sa mort : [[ʾŪř Kasdīm]], la ville d'où la maison sort et où lui reste.
+Le lieu de sa mort : [[ʾŪř Kasdīm]]. À ne pas confondre avec lui : la ville de [[Ḥāřān]].
 
-À ne pas confondre : [[Ḥāřān]], la ville où le voyage s'arrête. ==Un het là où lui porte un he== — deux **shém** que l'hébreu n'a jamais confondus, et que l'ONT distingue depuis le 10 septembre 2026.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît sept fois : six pour lui, et une pour un Léwī en *1 Chroniques* 23:9.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée הָרָן : « montagnard », avec un point d'interrogation.
+- [*Livre des Jubilés*, chapitre 12](https://www.pseudepigrapha.com/jubilees/12.htm), traduction anglaise de R. H. Charles : l'incendie.
+- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), premier siècle, dans la traduction anglaise de William Whiston : le tombeau montré à Ur.
+- [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918 : *Oron*, sa statue d'or, et l'incendie ajouté dans certains manuscrits.
 
 ## Source
 

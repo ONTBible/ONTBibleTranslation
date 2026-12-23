@@ -8,30 +8,42 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *ll* : on reste un instant sur la lettre.
 
-## Le mot qui découpe Bə-řéʾshīth
+## « Voici »
 
-Traduire *ʾéllèh* par « ceux-ci » n'est pas faux, et c'est pourtant passer à côté de ce qu'il fait dans le corpus.
+*ʾÉllèh* veut dire « ceux-ci », « celles-ci ». Il montre plusieurs choses à la fois. Mais dans la *Genèse*, il fait un travail de plus : ==il ouvre les portes du livre==.
 
-Relève les ==treize== endroits où *Bə-řéʾshīth* écrit *tōlədoth*, les engendrements. Deux sont pris dans une liste et ne titrent rien ; ==les onze autres sont des en-têtes de section, et dix commencent par ce mot== :
+## La phrase qui tourne la page
 
-    ʾéllèh tōlədoth ha-shāmayim   les Cieux et la Terre
-    ʾéllèh tōlədoth Noaḥ        Noaḥ
-    wə-ʾéllèh tōlədoth bəné Noaḥ  les fils de Noaḥ
-    ʾéllèh tōlədoth Shém         Shém
-    wə-ʾéllèh tōlədoth Tèřaḥ     Tèřaḥ
-    ...                          Yishmāʿéʾl, Yitsḥāq, ʿÉsāw, Yaʿăqov
+*ʾÉllèh tōlədoth*… « Voici les engendrements de… » Cette phrase revient d'un bout à l'autre de la *Genèse*, et chaque fois une partie commence :
 
-Ce n'est pas un démonstratif qui montre en arrière. ==C'est une charnière qui ouvre.== Il annonce : *ce qui vient est ce qui est sorti de*. Le livre ne se divise pas en chapitres — il se divise ==à chaque fois que ce mot paraît==.
+- les **shāmayim** et l'**ʾèřèts** (2:4) ;
+- [[Noaḥ]] (6:9), puis ses fils (10:1) ;
+- [[Shem-fils-de-Noaḥ|Shém]] (11:10), puis [[Tèřaḥ]] (11:27) ;
+- Yishmāʿéʾl (25:12), puis [[Yitsḥāq]] (25:19) ;
+- ʿÉsāw, deux fois (36:1 et 36:9) ;
+- [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (37:2).
 
-Et le premier de tous ne porte sur personne : *ʾéllèh tōlədoth ha-shāmāyim wə-hā-ʾāřèts*. Les engendrements ==des Cieux et de la Terre==. Le mot ouvre une section dont le sujet n'est pas un homme — ce qui interdit d'y lire une simple généalogie.
+Cela fait dix en-têtes. ==Le premier n'est pas celui d'un homme== : ce sont les cieux et la terre qui ont des « engendrements ». Le livre raconte leur histoire comme celle d'une famille.
 
-## Au pluriel, l'hébreu cesse de distinguer les genres
+## Le onzième
 
-Au singulier, la langue a deux démonstratifs : *zèh* pour le masculin, *zoʾth* pour le féminin. Au pluriel, ==elle n'en a plus qu'un==. *ʾéllèh* sert pour les deux, et le témoin le classe comme ==sans genre==. Une chose que le français, qui garde « ceux-ci » et « celles-ci », rend plus divisée qu'elle n'est.
+Un en-tête ne commence pas par ce mot. Au chapitre 5, le texte dit : *zèh séfèř tōlədoth ʾādām*, « voici ==l'écrit== des engendrements d'**ʾĀdām** » (5:1). Il montre un seul objet, un écrit. Il lui faut donc le singulier, *zèh*.
 
-## Une exception, et c'est la plus intéressante
+## Devant ou derrière
 
-Sur les onze en-têtes, ==un seul n'emploie pas ce mot==, et il en change pour une raison qui se voit. Voir la fiche de *zèh*.
+*ʾÉllèh* peut annoncer ce qui vient, comme dans ces en-têtes. Il peut aussi refermer ce qui précède : « *Voici les fils de* [[Ḥam|Ḥām]], *selon leurs familles* », dit le texte ==après== les avoir nommés (Genèse 10:20). C'est la phrase qui te dit de quel côté regarder.
+
+De même dans la formule *ʾaḥař ha-dəvāřīm hā-ʾéllèh*, « après ces **dəvāřīm** » (15:1) : *hā-ʾéllèh* renvoie à ce qu'on vient de lire.
+
+## Un seul mot pour les deux genres
+
+Au singulier, l'hébreu distingue *zèh*, celui-ci, et *zoʾth*, celle-ci. Au pluriel, il ne distingue plus. *ʾÉllèh* vaut pour des fils, des filles, des montagnes ou des paroles.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 746 fois, dont 90 dans la *Genèse*. Les treize emplois de *tōlədoth* dans la *Genèse* ont été lus un par un : onze sont des en-têtes, deux sont à l'intérieur d'une liste (10:32 et 25:13).
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֵלֶּה : le mot sert aux deux genres, et il annonce ou il rappelle.
+- [*Gesenius' Hebrew Grammar*, chapitre 136](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/136), 1910, sur les démonstratifs *zèh*, *zoʾth*, *ʾéllèh*.
 
 ## Source
 

@@ -6,146 +6,59 @@
 
 - *n* : il s'entend : on dit *é*, puis *n*, sans parler du nez.
 
-## Le mot ne dit pas une distance — il dit un lieu
+## Une ville entre deux villes
 
-Commencez par une scène qui n'a rien de grand. Dans le pays d'[[ʾAssur|ʾAshshūř]], deux
-villes se font face — [[Ninweh|Nīnəwéh]] et [[Kèlaḥ]] —, et entre elles il y a Řèsèn.
-Le corpus ne dit pas que Řèsèn est « à mi-chemin » : il dit qu'elle est
-*bén Nīnəwéh ū-vén Kèlaḥ*.
+Au pays d'[[ʾAssur|ʾAshshūř]], on bâtit. Il y a [[Ninweh|Nīnəwéh]], il y a [[Kèlaḥ|Kālaḥ]], et il y a Řèsèn, « *entre Nīnəwéh et entre Kālaḥ* » (*bén Nīnəwéh ū-vén Kālaḥ* / בֵּין נִינְוֵה וּבֵין כָּלַח), *Genèse* 10:12.
 
-Voyez ce que cela suppose. ==L'entre-deux est un endroit où l'on peut se
-tenir.== Ce n'est pas un vide entre deux choses réelles, ni un intervalle
-mesuré : c'est un lieu, qui a une ville dedans.
+Regarde ce que cela suppose. Entre deux villes, il n'y a pas rien. Il y a une ville, avec des maisons et des gens. ==L'entre-deux est un endroit où l'on peut se tenir.==
 
-Gardez cette image. Tout le reste en découle.
+*Bén* (בֵּין), « entre », a d'abord été un nom : l'intervalle, l'espace qui sépare. L'hébreu s'en souvient encore quand deux armées se font face, chacune sur sa colline. Un homme sort des rangs et descend dans la vallée. On l'appelle « ==l'homme de l'entre-deux== » (*ʾīsh ha-bénayim*). C'est Golyāth (*1 Samuel* 17:4).
 
-## Le geste qui ouvre le cosmos
+## Deux piquets plutôt qu'un
 
-Le premier *bén* du corpus est au quatrième verset, et il est au cœur de
-l'opération qui fait le monde.
+Le français dit « entre A et B ». L'hébreu répète le mot devant chacun : ==entre A et entre B==, comme on planterait deux piquets.
 
-> « ***ʾĔlohīm** examina la Lumière — et constata qu'elle était **tōv**. Et
-> **ʾĔlohīm** distingua* bén *la Lumière et* bén *les Ténèbres.* »
+Et s'il y a trois parties, il peut en planter trois. Après les eaux, **ʾĔlohīm** montre l'arc dans le nuage.
 
-Le verbe qui sépare est *bādal*. ==*Bén* n'est pas le verbe== : il est
-ce que le verbe ouvre. **ʾĔlohīm** ne pousse pas deux choses l'une loin de
-l'autre — il ==fait paraître l'entre-deux== qui n'existait pas, et qui rend les
-deux discernables.
+> « *Voici le signe de la **bəřīth** que je donne entre moi, et entre vous, et entre tout **nèfèsh** vivant qui est avec vous.* »
 
-Le mot revient à chaque séparation du récit d'ouverture : les eaux d'avec les
-eaux au sixième verset, les eaux d'en haut d'avec celles d'en bas au septième,
-le jour d'avec la nuit au quatorzième, la Lumière d'avec les Ténèbres au
-dix-huitième. ==Cinq fois, et c'est le squelette de la fondation.==
+C'est *Genèse* 9:12 : *bénī ū-vénékhèm ū-vén kol nèfèsh ḥayyāh*. Les bêtes ont leur piquet, elles aussi.
 
-## L'hébreu le dit deux fois, le français une seule
+## Ce qui s'ouvre au premier jour
 
-Relisez la citation ci-dessus. Le mot y paraît ==aux deux bords== :
-*bén* la Lumière et *bén* les Ténèbres. Le français ne sait pas faire cela —
-il dit « entre A et B », une fois, et l'entre-deux devient une simple charnière
-entre deux termes.
+Le premier *bén* de la Bible est à son quatrième verset : « *et **ʾĔlohīm** sépara* bén *la Lumière et* bén *les Ténèbres* ». Le verbe est *bādal*, séparer. *Bén* dit ce que la séparation ouvre.
 
-L'hébreu le ==pose de chaque côté==, comme on planterait deux piquets. Et quand
-il y a trois parties, il le pose trois fois. Voyez *Bə-řéʾshīth* 8, le signe de
-l'arc :
+Il accompagne ainsi les cinq séparations de la page. Les eaux et les eaux, le jour et la nuit : chaque fois, un entre-deux paraît, ==et l'on peut enfin dire « ceci » et « cela »==.
 
-> « *Voici le signe de la **Bəřīth** que je donne* bénī *— et* ū-vénékhèm *— et*
-> ū-vén *tout **nèfèsh** vivant qui est avec vous.* »
+Une capacité porte la trace de ce mot. La **bīnāh**, le discernement, vient de la même racine. Avoir de la **bīnāh**, c'est voir l'intervalle entre deux choses qui se ressemblent.
 
-==Trois *bén* dans un verset.== Chaque partie reçoit le sien. Ce n'est pas une
-lourdeur de style : c'est la façon dont la langue ==distribue l'espace== entre
-ceux qu'il concerne.
+## Ce qui sépare est aussi ce qui relie
 
-## D'où vient la bīnāh
+Le mot change alors d'emploi, sans changer de sens. Quand **ʾĔlohīm** s'engage envers [[ʾAvřāhām]], il dit : « *je ferai tenir debout ma **bəřīth** entre moi et entre toi* » (*Genèse* 17:7).
 
-Voici ce que cette fiche existe pour montrer.
-La **bīnāh** — le discernement, la deuxième des six ==řūḥōth== de *Ésaïe* 11:2
-— est bâtie sur ce mot-ci. Elle vient de *bīn*, apparenté à *bén*, « entre ».
+Il faut être deux pour qu'il y ait un entre. La **bəřīth** ne fond pas l'un dans l'autre : ==elle met quelque chose au milieu==, et chacun reste de son côté pour le tenir.
 
-Pesez ce que cela range. La capacité que le français appelle « intelligence »
-ou « compréhension » ne porte, en hébreu, ==aucune idée de contenu saisi==.
-Elle porte le nom de la préposition de l'intervalle.
+Un soir, on voit cet entre-deux de ses yeux. Des bêtes ont été fendues, les moitiés posées face à face. La nuit est tombée. « *Et voici : une fournaise fumante et une torche de feu, qui passa entre ces morceaux* » (*Genèse* 15:17). [[ʾAvřām]], lui, ne passe pas. Le verset suivant dit ce qui vient d'avoir lieu : ce jour-là, **YHWH** a conclu une **bəřīth**.
 
-==Discerner, ce n'est pas en savoir plus. C'est habiter l'entre-deux.==
+## On y met ce qu'on veut
 
-Et l'on voit alors que *Bə-řéʾshīth* 1 n'est pas seulement un récit : c'est la
-**bīnāh** à l'œuvre, montrée avant d'être nommée. **ʾĔlohīm** ouvre des
-entre-deux, et de ces entre-deux le cosmos devient lisible. Celui qui reçoit
-plus tard la **bīnāh** reçoit ==de faire le même geste== : tracer où passe la
-frontière.
+L'entre-deux ne choisit pas ce qu'on y dépose.
 
-## Le même mot fait tenir la bəřīth
+- Une inimitié : « *entre toi et entre l'**ʾishshāh*** » (*Genèse* 3:15).
+- Une querelle : celle des bergers d'[[ʾAvřām]] et des bergers de [[Lōt]] (13:7).
+- Un jugement : « *que **YHWH** juge entre moi et entre toi* », dit [[Sarai|Sāřay]] (16:5).
 
-Puis le mot change de camp, et c'est le retournement à voir.
-Après le **mabbūl**, la **Bəřīth** est posée *bénī ū-vénékhèm* — entre moi
-et entre vous. Avec [[ʾAvřāhām]], la formule scande tout *Bə-řéʾshīth* 17 :
-*bénī ū-vénəkhā*, et la **mīlāh** y est donnée comme ==signe de la
-**bəřīth** *bénī ū-vénékhèm*==. ==Dix occurrences dans cette seule
-unité== — c'est l'unité la plus dense du corpus écrit.
-
-Le mot qui ==séparait== la Lumière des Ténèbres est celui qui ==lie== **YHWH**
-à un homme.
-
-Il n'y a là aucune contradiction, et c'est tout l'intérêt. ==Un entre-deux
-n'écarte pas et ne joint pas : il fait les deux à la fois==, parce qu'il faut
-être deux pour qu'il y ait un entre. La **Bəřīth** ne fond pas **YHWH** et
-[[ʾAvřāhām]] l'un dans l'autre ; elle ==ouvre entre eux un lieu== et y installe
-un signe. C'est exactement le geste de *Bə-řéʾshīth* 1, retourné vers la relation.
-
-## On peut traverser l'entre-deux
-
-Et *Bə-řéʾshīth* 15 le prend au mot.
-Les bêtes sont fendues, les moitiés disposées face à face, et le jour tombe.
-Une fournaise fumante et une torche de feu passent — *bén ha-gəzāřīm
-hā-ʾéllèh*, ==entre ces morceaux==.
-
-Personne d'autre ne passe. [[ʾAvřām]] dort. La **Bəřīth** est unilatérale, et elle ne se conclut pas, elle ==se fait tenir debout==.
-
-Regardez où cela se joue. ==Le lieu de l'acte est l'entre-deux lui-même.== Ce
-n'est pas une image : c'est le mot ordinaire de Řèsèn entre deux villes, et
-**YHWH** y marche.
-
-## Ce qu'on met dans l'entre-deux ne dépend pas de lui
-
-Une dernière chose, et elle protège d'un contresens.
-L'entre-deux ==ne juge pas ce qu'on y dépose==. Le corpus y met une **bəřīth** ;
-il y met aussi une inimitié — « *wə-ʾévāh ʾāshīth bénəkhā ū-vén hā-ʾishshāh* »
-(*Genèse* 3:15) — et une querelle de bergers autour des points d'eau, « *řīv bén
-řoʿé miqnèh [[ʾAvřām]] ū-vén řoʿé miqnèh [[Lōt]]* ».
-
-Et c'est [[ʾAvřām]] lui-même qui demande à ce que l'entre-deux reste vide :
-« *ʾal nāʾ təhī məřīvāh bénī ū-vénèkhā* » — « *qu'il n'y ait pas, je te prie, de
-contention entre moi et entre toi* ». La suite du verset donne sa raison :
-« *kī ʾănāshīm ʾaḥīm ʾănaḥnū* ».
-
-Trois unités plus loin, [[Sarai|Sāřay]] emploie la même forme pour le contraire :
-*yishpot* **YHWH** *bénī ū-vénəkhā* — que **YHWH** juge entre moi et entre
-toi. ==L'entre-deux devient alors le lieu du **mishpāt**.==
-
-Un entre-deux est un espace ouvert. Ce qu'on y place — un signe, une haine, un
-jugement — est l'affaire du récit, jamais celle du mot.
-
-## Ce sur quoi cette fiche repose
-
-Les cinquante occurrences du corpus écrit, relevées au témoin et comptées par
-unité : neuf dans *Bə-řéʾshīth* 1, quatre dans *Bə-řéʾshīth* 3, ==douze dans
-*Bə-řéʾshīth* 8== pour la **Bəřīth** noachide, deux dans *Bə-řéʾshīth* 10 pour Řèsèn,
-huit dans *Bə-řéʾshīth* 13 pour la querelle et son apaisement, une dans
-*Bə-řéʾshīth* 15 pour les morceaux, quatre dans *Bə-řéʾshīth* 16 pour le jugement
-demandé, et ==dix dans *Bə-řéʾshīth* 17==.
-==Le locus de la **bīnāh** n'est pas écrit== — il est en *Ésaïe* 11:2 —
-et cette fiche devra être reprise quand il le sera : c'est là que la
-préposition devient une capacité.
-
-## Le bet qui perd son dagesh
-
-*(Le bet perd son dagesh après un mot qui finit par une voyelle : le corpus
-écrit alors* vén *— vingt et une fois sur cinquante. C'est la même lettre.)*
+[[ʾAvřām]], devant la querelle, demande qu'on n'y mette rien : « *qu'il n'y ait pas, je te prie, de dispute entre moi et entre toi, car nous sommes des frères* » (13:8). Puis il laisse l'autre choisir sa terre. ==Entre deux frères, il a préféré laisser de la place.==
 
 ## Voir aussi
 
-**bīnāh**, qui est ce mot devenu une capacité. *bādal*, le verbe qui
-ouvre l'entre-deux. **bəřīth**, ce qu'on y installe. **mishpāt**, ce qui s'y
-rend.
+*bādal*, le verbe qui ouvre l'entre-deux. **bīnāh**, qui sait le voir. **bəřīth**, ce qu'on y pose. **mishpāt**, le jugement qui s'y rend.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Bén* y paraît 408 fois, dont 76 dans la *Genèse*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בין : d'abord un nom, « intervalle, espace entre », devenu préposition ; et *ʾīsh ha-bénayim*, « l'homme de l'espace entre deux armées ». Le verbe « discerner » y est rangé sous la même racine, à côté d'un verbe arabe qui veut dire « être séparé, être distinct ».
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux entrées בין : la même préposition existe en araméen, en arabe, en ougaritique et en sudarabique.
 
 ## Formes
 

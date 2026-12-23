@@ -10,17 +10,37 @@
 
 ## Ce que le mot dit
 
-Le mot vient de la racine qui dit ==vivre==. Une ==ḥayyāh== (*ḥayyāh* / חַיָּה) est littéralement *une vivante* — et le corpus en fait la catégorie des ==bêtes sauvages==, celles de l'espace ouvert, non domestiquées.
+Au bord de la nuit, les bêtes de la forêt se mettent en marche. Les lionceaux rugissent après leur proie. Puis le soleil se lève, elles rentrent dans leurs tanières, et c'est l'homme qui sort pour son travail (Psaumes 104:20-23). Deux mondes se partagent le même pays, et ils se croisent à peine.
 
-Il faut voir comment le sixième jour range le vivant terrestre, parce que le classement n'est pas le nôtre. Nous trierions par forme : les mammifères, les reptiles, les oiseaux. Le texte trie ==par rapport à l'espace humain== : la **bəhémāh**, les grands quadrupètres de l'espace proche, ceux qu'on peut mener ; le **řèmès**, ce qui se meut au ras du sol ; et la ==ḥayyāh== de l'**ʾèřèts**, la vitalité brute du dehors, celle qu'on ne mène pas.
+La bête de ce monde-là s'appelle ==ḥayyāh== (*ḥayyāh* / חַיָּה). Le mot vient de la racine qui dit ==vivre== : c'est, à la lettre, *une vivante*.
 
-Aucune de ces catégories n'est une espèce. Ce sont ==des rapports au monde habité== — trois façons d'occuper le domaine terrestre, selon qu'on est avec l'homme, sous ses pieds, ou hors de sa portée.
+## Trois façons d'habiter la terre
 
-Le mot n'a rien de péjoratif pour autant. La racine est celle de la vie, et le corpus emploie la même pour dire d'un être qu'il est un **nèfèsh** ==ḥayyāh==, un vivant qui respire — homme et bête ensemble. La ==ḥayyāh== n'est pas la bête inférieure : c'est ==la vie qui n'est pas tenue==.
+Le sixième jour, la terre fait sortir les vivants, et le texte les range en trois groupes (Genèse 1:24-25) :
 
-Ce qui donne son poids à ce qui suit l'arche. Quand la **Bəřīth** est dressée après les eaux, elle n'est pas conclue avec ==Noaḥ== seul : le texte la pose avec ==toute nèfèsh ḥayyāh== qui est sortie — les oiseaux, la **bəhémāh**, toute ==ḥayyāh== de l'**ʾèřèts**. Une alliance avec le vivant, y compris celui que personne ne mène.
+- la **bəhémāh**, le gros bétail et les bêtes à quatre pattes ;
+- le **řèmès**, ce qui remue au ras du sol ;
+- la ==ḥayyāh de la terre==, les bêtes du dehors.
 
-Le mot sert enfin, au pluriel, à nommer ce que voit un **nāvīʾ** au bord d'un fleuve étranger : les *ḥayyōth* de la **mèřkāvāh**, ces vivants à quatre faces. Là encore, la langue ne dit ni leur nature ni leur rang — elle dit qu'ils ==vivent==.
+Nous aurions trié par forme : mammifères, reptiles, insectes. Ici, le rang semble suivre ==la distance à l'homme== : la bête qu'il mène, celle qui file sous ses pieds, celle qui vit hors de sa portée. Le verset ne donne pas lui-même cette raison ; c'est ainsi que l'ONT le lit.
+
+La frontière n'est pas étanche. Ailleurs, le mot s'élargit à tous les animaux : « *voici la ḥayyāh que vous mangerez, parmi toute la **bəhémāh** qui est sur la terre* » (Lévitique 11:2). Il peut aussi se durcir : quand [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] voit la tunique pleine de sang, il crie « *une mauvaise ḥayyāh l'a dévoré* » (Genèse 37:33).
+
+## La même racine pour la bête et pour l'homme
+
+Quand l'**ʾĀdām** reçoit le souffle, il devient **nèfèsh** *ḥayyāh*, un être vivant (Genèse 2:7). Or ces deux mots avaient déjà servi pour les bêtes des eaux et de la terre (Genèse 1:20 et 1:24). ==Rien, dans cette expression, ne sépare l'homme de l'animal.== Ce qui le distingue est dit ailleurs, et autrement.
+
+Après les eaux, on retrouve les mêmes mots. La **Bəřīth** n'est pas dressée avec [[Noaḥ]] seul. Elle l'est aussi avec « *toute **nèfèsh** vivante qui est avec vous : l'oiseau, la **bəhémāh** et toute ḥayyāh de la terre* » (Genèse 9:10). La bête que personne ne mène est comprise dans l'engagement.
+
+## Les vivants du fleuve
+
+Au bord d'un fleuve étranger, Yəḥèzqéʾl voit quatre formes à quatre faces. Il ne sait pas comment les nommer, et il écrit seulement : quatre *ḥayyōth*, quatre ==vivants== (Ézéchiel 1:5). Le nom viendra plus tard, devant le Temple : « *et je sus que c'étaient des **kəřūvīm*** » (Ézéchiel 10:20). D'abord il a vu qu'ils vivaient. Ensuite il a compris ce qu'ils étaient.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour tous les versets cités.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חַיָּה. Ils traduisent « être vivant, animal », et pensent que les bêtes sauvages ont reçu ce nom à cause de leur vigueur et de leur énergie.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée חַיָּה : le mot vient du verbe vivre, et l'araméen, le syriaque et l'arabe *ḥayawān*, « animal », sont formés de la même façon.
 
 ## Formes
 

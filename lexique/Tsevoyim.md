@@ -11,25 +11,42 @@
 
 ## Le shém
 
-(*Tsəvoyīm* / צְבֹיִים) — l'une des cinq villes de la plaine, dont le roi est [[Shèmʾévèř]].
+(*Tsəvoyīm* / צְבֹיִים), c'est l'une des cinq villes de la plaine. Son roi s'appelle [[Shèmʾévèř]] (*Genèse* 14:2). Personne n'a retrouvé la ville, et le texte n'explique pas son nom.
 
-Le témoin écrit ce nom de plusieurs façons : וּצְבֹיִם en *Genèse* 10:19, צביים en consonnes seules en *Genèse* 14:2 et 14:8 et en *Deutéronome* 29:22 (29:23), et כִּצְבֹאיִם, avec un alef, en *Osée* 11:8. ==C'est une seule ville==, et le yod y est partout une consonne qui porte la voyelle *i* : la graphie ONT est donc une, *Tsəvoyīm*. Le vault écrivait *Tsəvoʿīm* en *Bə-řéʾshīth* 10, en omettant ce yod, et deux fiches existaient pour une ville ; elles n'en font plus qu'une, décision de l'auteur du 16 décembre 2026.
+Les scribes l'écrivent de trois façons. ==C'est pourtant une seule ville== :
 
-## Ce que le corpus en fait
+- וּצְבֹיִם, en *Genèse* 10:19 ;
+- צביים, en *Genèse* 14:2 et 14:8, et en *Deutéronome* 29:22 (29:23) ;
+- כִּצְבֹאיִם, avec un *ʾālèf* de plus, en *Osée* 11:8.
 
-Elle appartient aux cinq villes soumises à [[Kedorlaʿomer|Kədořlāʿomèř]] et révoltées après douze ans. Et elle sera anéantie avec [[Sedom|Sədom]] — mais ==pour une autre raison et bien plus tard==. Le corpus ne confond pas les deux événements, et l'ONT non plus : ==la guerre des rois n'est pas le **mishpāt**==.
+Il existe aussi une vallée de Tsəvoʿīm, qui regarde vers le désert (*1 Samuel* 13:18). Elle s'écrit avec un *ʿayin*. ==C'est un autre lieu.==
 
-Le corpus la nomme presque toujours ==avec [[ʾAdmāh]]==. *Deutéronome* 29:22 (29:23) les range dans la même phrase, et *Osée* 11:8 les met toutes deux dans la bouche de **YHWH** — « *comment te rendrais-je semblable à [[ʾAdmāh]], te traiterais-je comme Tsəvoyīm ?* » — pour dire ==ce qu'il ne veut pas faire== à son propre peuple.
+## Une guerre, puis une ruine
 
-Ce couple-là sert donc ==au refus== là où le couple [[Sedom|Sədom]]-[[ʿĂmořāh]] sert ==au verdict==. Les quatre villes sont détruites ensemble, mais le corpus ne les emploie pas pour la même chose.
+La ville paraît d'abord sur une frontière. *Genèse* 10:19 dit jusqu'où vont les Kənaʿănīm, et elle sert de repère.
 
-Dans la table des nations (*Bə-řéʾshīth* 10:19), elle est ==une borne== de la frontière kənaʿănī, et rien d'autre.
+Puis elle entre en guerre. Les cinq rois de la plaine ont servi [[Kedorlaʿomer|Kədořlāʿomèř]] douze ans, et la treizième année ils se révoltent (*Genèse* 14:4). Ils perdent la bataille.
+
+Sa destruction est une autre histoire. En *Genèse* 19, le récit ne nomme que [[Sedom|Sədom]] et [[ʿĂmořāh]] sous le feu. C'est *Deutéronome* 29:22 (29:23) qui aligne les quatre villes : [[Sedom|Sədom]] et [[ʿĂmořāh]], [[ʾAdmāh]] et Tsəvoyīm.
+
+## Celle qu'on n'abandonne pas
+
+Le nom vient cinq fois dans le texte hébreu. ==Les cinq fois, [[ʾAdmāh]] est à côté.== Les deux villes vont ensemble, comme deux sœurs dont on ne dit jamais l'une sans l'autre.
+
+La dernière fois, c'est **YHWH** qui parle à son peuple : « *comment te rendrais-je semblable à [[ʾAdmāh]], te traiterais-je comme Tsəvoyīm ? Mon **lév** se retourne en moi* » (*Osée* 11:8).
+
+Il prononce le nom de la ville détruite pour dire ==ce qu'il refuse de faire==. Une ruine devient ainsi le mot d'une tendresse.
 
 ## Voir aussi
 
-Son roi : [[Shèmʾévèř]] ; ses jumelles [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]], [[Bèlaʿ]].
+Son roi : [[Shèmʾévèř]]. Les autres villes : [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]], [[Bèlaʿ]].
 
-Où le corpus la reprend : *Deutéronome* 29 et *Osée* 11.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les cinq emplois du nom, ses trois graphies, et [[ʾAdmāh]] chaque fois à côté.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צְבֹיִים : une ville proche de [[Sedom|Sədom]], et les différentes manières de l'écrire et de la lire.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 257-258 : *Genèse* 19 ne nomme que deux villes détruites, et *Osée* nomme les deux autres seules.
+- [« Zeboiim », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/Z/zeboiim.html), sous la direction de James Orr : le lieu n'est pas retrouvé, et il ne faut pas le confondre avec la vallée de *1 Samuel* 13:18.
 
 ## Formes
 

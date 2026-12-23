@@ -4,21 +4,47 @@
 
 *SHÈ-řèts* — on appuie sur *SHÈ*.
 
-- *sh* : le « ch » de « chat ».
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
-- *ts* : d'un seul geste, comme dans « tsar ».
+- *sh* : le « ch » de « chat ».
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ts* : d'un seul geste, comme dans « tsar ».
 
 ## Ce que le mot dit
 
-Le cinquième jour, les eaux ==shèřèts== (*shèřèts* / שֶׁרֶץ) — et le verbe ne dit pas qu'elles se remplissent : il dit qu'elles ==fourmillent==. Une eau vue de près, en été, où l'on ne distingue plus les individus mais un mouvement continu. Le ==shèřèts== est cette catégorie-là : ==le grouillement dense et foisonnant==, propre au milieu aquatique. Ce n'est pas une espèce, pas même un groupe d'espèces — c'est ==une façon d'occuper un domaine==, par le nombre plutôt que par la taille.
+Penche-toi sur une mare en été. Tu ne vois plus des bêtes, tu vois ==un mouvement==. C'est cela, le ==shèřèts== (*shèřèts* / שֶׁרֶץ) : ==ce qui grouille==.
 
-Ce qui montre comment le premier chapitre peuple ses domaines. Il n'énumère pas des animaux, il installe des ==manières d'habiter==. Dans les eaux, le ==shèřèts== et les grands **tannīnim** — l'infiniment nombreux et l'immense. Sur la terre, la **bəhémāh** qu'on mène, le **řèmès** qui circule en dessous, la **ḥayyāh** du dehors. Chaque domaine reçoit ce qui le remplit, et le texte vérifie à chaque fois que c'est **tōv**.
+Le mot arrive au cinquième jour, avec son verbe, *shāřats*, et les deux sonnent ensemble : *yishřətsū ha-mayim shèřèts*, « *que les eaux grouillent d'un grouillement de **nèfèsh** vivants* » (*Genèse* 1:20). Le *shèřèts* n'est pas une espèce. C'est ==une façon d'occuper un lieu==, par le nombre plutôt que par la taille.
 
-Le mot est d'ailleurs employé avec la bénédiction qui va avec : les vivants des eaux sont **bāřakh** et reçoivent de croître et de se multiplier. Le foisonnement n'est pas un désordre toléré — c'est ==une capacité donnée==, et le premier être vivant du corpus à recevoir cette dotation est ce qui grouille.
+Le verset suivant met tout près de lui son contraire : les grands **tannīnim**. ==L'innombrable et l'immense, dans les mêmes eaux.==
 
-Le corpus emploiera plus tard le même mot pour des bêtes rampantes de la terre, dans les listes du service, et l'usage se resserrera. Mais l'idée reste : ce qui se compte par masses, non par têtes.
+## La première parole de croissance
 
-Traduire par « reptiles » ou « petits animaux » manque tout. Ce sont des mots de zoologie, et le ==shèřèts== n'est pas une classe d'êtres : c'est ==une densité==.
+Ce qui grouille reçoit quelque chose que personne n'a encore reçu. **ʾĔlohīm** **bāřakh** les vivants des eaux et les oiseaux, et il leur dit : « *fructifiez, devenez nombreux, remplissez les eaux* » (*Genèse* 1:22). C'est la première fois que ce verbe paraît.
+
+Le foisonnement n'est donc pas un désordre qu'on tolère. ==C'est une capacité donnée.==
+
+## Pas seulement dans l'eau
+
+Dès le récit du **mabbūl**, on trouve « *le* shèřèts *qui grouille sur l'**ʾèřèts*** » (*Genèse* 7:21). Et c'est surtout le *Lévitique* qui emploie le mot, douze fois sur quinze, quand il trie ce qu'on peut manger. Il y range de petites bêtes de la terre, dont la souris (*Lévitique* 11:29), et aussi des insectes, « *le* shèřèts *ailé* » (*Lévitique* 11:20).
+
+Une souris, un criquet, des bêtes d'eau : en zoologie, rien ne les réunit. Pour l'œil, si : ==on les voit en masse, on ne les compte pas une par une==.
+
+« Reptiles », qu'on lit parfois, vient du grec. La Septante a choisi *herpeton*, « ce qui rampe ». Le mot hébreu ne parle pas de ramper, il parle de fourmiller.
+
+## Des grenouilles, et des enfants
+
+Suis le verbe, il va loin.
+
+- Le fleuve de [[Mitsrayim|Mitsřayim]] « *grouillera de grenouilles* », jusque dans le lit de Pařʿoh (*Exode* 7:28 (8:3)).
+- Après les eaux, **ʾĔlohīm** le dit à des hommes, à [[Noaḥ]] et à ses fils : « *grouillez sur l'**ʾèřèts*** » (*Genèse* 9:7).
+- Et l'*Exode* s'ouvre avec lui. Les fils de Yisřāʾél « *fructifièrent, grouillèrent, devinrent nombreux* », au point que « *l'**ʾèřèts** en fut remplie* » (*Exode* 1:7).
+
+Fructifier, devenir nombreux, remplir : ce sont les mots du cinquième jour. ==Un peuple se met à croître comme les eaux du commencement.==
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 15 fois, dont 12 dans le *Lévitique*, et le verbe 14 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שׁרץ : « grouiller, pulluler », et « ce qui grouille ».
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *herpeton* six fois sur sept. Il est automatique ; on s'y fie pour un compte d'ensemble.
 
 ## Formes
 

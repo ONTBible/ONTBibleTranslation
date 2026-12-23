@@ -5,22 +5,43 @@
 *ʿa-SA* — on appuie sur *SA*.
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
-- *s* : celui de « sac », même entre deux voyelles.
+- *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Ce que le mot dit
+## Le verbe de tous les jours
 
-Trois verbes se partagent le premier chapitre, et le texte ne les confond jamais. **bāřāʾ** inaugure une existence fonctionnelle, et **ʾĔlohīm** en est le sujet exclusif. *Yātsař* façonne, comme un potier, avec une matière qu'on nomme. ==ʿĀsāh== (*ʿĀsāh* / עָשָׂה) ==réalise concrètement== — c'est le verbe de l'exécution, celui qui met en place ce qui a été décidé.
+Sāřāh fait des galettes pour trois voyageurs (*Genèse* 18:6). [[Noaḥ]] fait une arche. Un père fait une belle tunique à son fils préféré (*Genèse* 37:3). En hébreu, tout cela se dit avec un seul verbe : *ʿāsāh* (עָשָׂה), ==faire==.
 
-Compte-les, et la structure apparaît. **bāřāʾ** revient trois fois seulement : au commencement, pour les vivants des eaux et du ciel, pour l'**ʾĀdām**. Trois seuils, trois entrées d'un type d'être nouveau. Tout le reste du travail se fait par ==ʿāsāh== et par *bādal* — réaliser et séparer.
+C'est l'un des mots les plus fréquents de la Bible : il y paraît plus de deux mille six cents fois. Et ce verbe ordinaire se trouve au premier chapitre, à côté d'un verbe rare.
 
-Ce n'est donc pas un synonyme affaibli. Le corpus emploie ==ʿāsāh== pour ce qu'un artisan fabrique, pour ce qu'un roi accomplit, pour ce qu'un homme fait de ses journées. Il dit ==le passage à l'exécution== : la chose est mise en place, elle tient, elle fonctionne.
+## Deux verbes dans un même chapitre
 
-Les deux verbes se répondent d'ailleurs dans la même phrase, au moment de l'**ʾĀdām** : *faisons l'ʾādām* — ==ʿāsāh== — puis **ʾĔlohīm** **bāřāʾ** l'**ʾĀdām**. Ni contradiction ni redondance : l'un dit qu'il est ==réalisé concrètement==, l'autre qu'il ==entre dans un ordre== avec une charge. Il est fabriqué et il est institué.
+Le verbe rare est *bāřāʾ*. Dans sa forme simple, la Bible ne lui donne jamais qu'un sujet : ==Dieu==. Au premier chapitre, il revient à trois moments : au commencement (1:1), pour les grands animaux des eaux et tout ce qui vole (1:21), pour l'**ʾādām** (1:27).
 
-Et c'est ==ʿāsāh== qui revient au septième jour, pour dire ce dont **ʾĔlohīm** cesse : ==toute son œuvre qu'il avait ʿāsāh==. Ce n'est pas de la fatigue — c'est ==l'exécution qui est achevée==, et l'on cesse parce qu'il n'y a plus rien à mettre en place.
+*ʿĀsāh* fait le reste. **ʾĔlohīm** ==fait== la voûte (1:7), les luminaires (1:16), les bêtes de la terre (1:25).
 
-Le mot voisin **məlāʾkhāh** désigne ce travail-là comme métier : le travail qualifié de l'architecte, celui-là même qu'on emploiera pour la construction du Tabernacle. Le monde est monté comme on monte un sanctuaire, et le vocabulaire ne change pas.
+Les deux se croisent pour l'homme. « *Faisons un* **ʾādām** », dit **ʾĔlohīm** en 1:26, avec *ʿāsāh*. Et au verset suivant, le texte dit trois fois *bāřāʾ*. Est-ce la même action, vue de deux côtés ? L'ONT le lit ainsi : *ʿāsāh* dit ==la mise en place==, *bāřāʾ* dit ==l'entrée dans un ordre==. Le texte, lui, ne donne pas de définition.
+
+## Le septième jour
+
+À la fin, les deux verbes sont dans la même phrase. **ʾĔlohīm** cesse son ouvrage, « *qu'il avait* bāřāʾ *pour faire* » (*Genèse* 2:3). L'hébreu est aussi étrange que le français : *bāřāʾ*… *la-ʿăsōth*. ==Le premier récit se ferme sur ce petit verbe : faire.==
+
+Un troisième verbe attend plus loin. *Yātsař*, façonner comme le potier, n'est pas dans ce chapitre. Il arrive en *Genèse* 2:7, quand **YHWH** **ʾĔlohīm** prend de la poussière du sol.
+
+## Le même chantier
+
+L'ouvrage que **ʾĔlohīm** achève s'appelle *məlāʾkhāh* (*Genèse* 2:2). C'est un mot d'artisan.
+
+On le retrouve dans le désert, quand il faut bâtir la Demeure. Un homme est rempli de la **řūaḥ** d'**ʾĔlohīm**, de **ḥokhmāh** et de **daʿath**, « *pour faire toute* məlāʾkhāh » : tailler la pierre, le bois, le métal (*Exode* 31:3-5). ==Le monde et le sanctuaire se font avec les mêmes mots.==
+
+## Voir aussi
+
+*bāřāʾ*, le verbe réservé à Dieu. *yātsař*, le verbe du potier. *məlāʾkhāh*, l'ouvrage. *bānāh*, bâtir.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. *ʿĀsāh* y paraît 2 626 fois. *Bāřāʾ*, à la forme simple et à sa forme passive, n'y a jamais d'autre sujet que Dieu.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עָשָׂה : faire, fabriquer, accomplir. À l'entrée בָּרָא : former, créer, toujours une activité de Dieu à la forme simple.
 
 ## Formes
 

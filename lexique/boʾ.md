@@ -6,38 +6,64 @@
 
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Un seul mouvement là où le français en voit deux
+## Venir ou entrer ?
 
-Le français sépare *venir* et *entrer*. Il faut choisir : on vient vers quelqu'un, on entre dans quelque chose. Ce sont deux verbes, et deux images.
+« *Viens, toi et toute ta maison, vers l'arche* » (*Genèse* 7:1). Ou bien : entre dans l'arche ?
 
-L'hébreu n'en a qu'un, et ==ce n'est pas une pauvreté de vocabulaire==. Ce verbe décrit un mouvement pris ==du point d'arrivée== : quelque chose qui était dehors est maintenant dedans, quelqu'un qui était loin est maintenant là. Que l'arrivée se fasse dans une tente, dans un pays ou devant une personne ne change rien à l'opération. ==Le mot regarde depuis le seuil.==
+Le français oblige à choisir. L'hébreu, non. *Bōʾ* (בּוֹא) dit ==qu'on était ailleurs et qu'on est maintenant là==. Que ce *là* soit une tente, un pays ou une personne, c'est le même verbe.
 
-## Le soleil ne se couche pas — il rentre
+Les Grecs ont eu le même embarras que nous. Pour traduire ce mot, ils ont tantôt « venir », tantôt « entrer ».
 
-Tiens-toi dehors, le soir, dans ce monde-là.
+C'est un des verbes les plus fréquents de la Bible : plus de 2 500 emplois. Et souvent il ouvre une scène. ==Quelqu'un arrive, et tout commence.==
 
-Le matin, le soleil ==sort== : *Genèse* 19:23 écrit *ha-shèmèsh yātsāʾ ʿal hā-ʾāřèts*, le soleil sortit sur la Terre. Le soir, il ==entre== : *Genèse* 15:17 dit *ha-shèmèsh bāʾāh*, le soleil était entré. Sorti, rentré. Comme un ouvrier, comme un troupeau, comme un homme qui revient chez lui.
+## Le soleil rentre
 
-Il n'y a donc ni lever ni coucher dans cette langue, ==il y a une sortie et une rentrée==. Et l'occident, ce n'est pas une direction abstraite : c'est ==l'endroit par où le soleil rentre==. Le français a deux mots de position — lever, coucher — là où l'hébreu a deux mots de mouvement. Rien ne se perd de l'information ; ==ce qui se perd, c'est que le ciel soit habité par quelqu'un qui va et vient==.
+[[ʾAvřām]] attend devant les bêtes fendues. « *Le soleil était sur le point d'entrer* », dit le verset (*Genèse* 15:12). Un peu plus loin : « *le soleil était entré* » (*ha-shèmèsh bāʾāh*, 15:17).
 
-## Une frontière est un voyage, pas une ligne
+Entré où ? Le texte ne le dit pas. Nous disons que le soleil « se couche ». En hébreu, il rentre. Et le matin, il sort : « *le soleil sortit sur l'**ʾèřèts**, et [[Lot|Lōt]] arriva à [[Tsoʿar]]* » (19:23). Dans ce verset, le même verbe fait arriver [[Lot|Lōt]] : ==l'un sort, l'autre entre==.
 
-Cinq fois dans *Genèse* 10-19, le corpus délimite un territoire avec une forme de ce verbe : *boʾăkhāh* — littéralement ==« ton venir jusqu'à »==.
+Les gens de Babylone parlaient de même. Ils disaient « l'entrée du soleil » pour le soir, et aussi pour l'occident. L'hébreu a tiré du même verbe un mot pareil, *māvōʾ* : « *du lever du soleil jusqu'à son entrée* » (*Malachie* 1:11).
 
-    le territoire du Kənaʿănī va de Tsīdon bōʾăkhā Gəřāř
-    leur habitation va de Méshāʾ bōʾăkhā Sefar
+Un psaume dit d'où il sort : comme un jeune marié, de sa chambre (*Psaumes* 19:6, 19:5 dans les Bibles françaises).
 
-Regarde ce que cela suppose. La frontière n'est pas tracée par un arpenteur qui surplombe le pays : elle est donnée ==à quelqu'un qui marche==, et elle se dit du point où il arrive. Le pays se décrit ==de l'intérieur de la marche==, à la deuxième personne — *ton* venir.
+## Une carte à hauteur de marcheur
 
-C'est une carte faite de trajets. On ne peut pas la regarder d'en haut : ==il faut y aller==.
+Où s'arrête le pays du Kənaʿănī ? Le texte ne montre pas une ligne. Il dit : depuis Tsīdōn, *boʾăkhāh Gəřāřāh*, « ==à ton arrivée à Gəřāř== » (*Genèse* 10:19).
+
+*Ton* arrivée. La frontière est donnée à quelqu'un qui marche, comme lorsqu'on explique un chemin : tu vas jusqu'au puits, et là, c'est chez eux. La tournure revient en *Genèse* 10:30, 13:10 et 25:18.
+
+C'est une tournure toute faite, et l'on finit par ne plus l'entendre. Elle garde pourtant quelqu'un sur la route.
 
 ## Faire venir
 
-À la forme causative, le verbe devient *amener* — faire que quelque chose arrive là où l'on est. C'est ce que fait **YHWH** **ʾĔlohīm** en *Genèse* 2:19, quand il ==amène== les vivants devant l'**ʾĀdām** pour qu'il les nomme ; et au verset 22, quand il ==l'amène== vers lui. C'est aussi ce que font [[Qayin]] et [[Hèvèl]] en *Genèse* 4:3-4 : ils ==font venir== leur tribut. Personne n'« offre » dans le texte — ==on amène quelque chose devant quelqu'un==, et le geste est le même que celui d'un vassal devant son suzerain.
+À une autre forme, *hévīʾ*, le verbe devient ==amener==.
 
-## Ce sur quoi cette fiche repose
+**YHWH** **ʾĔlohīm** façonne les vivants, puis il les amène à l'**ʾĀdām**, « *pour voir comment il les nommerait* » (*Genèse* 2:19). Au verset 22, il amène quelqu'un d'autre : l'**ʾishshāh**. Cette fois, l'**ʾĀdām** se met à parler.
 
-Les 51 emplois de *Genèse* 1-19, relevés sur le témoin ; le verbe y est le troisième plus fréquent du corpus après *hāyāh* et *ʾāmař*.
+C'est aussi le verbe de [[Qayin]] et de [[Hevel|Hèvèl]] (4:3-4). Nous disons qu'ils « offrent ». Le texte dit plus simplement ==qu'ils apportent== : l'un des fruits du sol, l'autre des premiers-nés de son troupeau. On les voit marcher, les bras chargés.
+
+## Entrer dans ses jours
+
+Quand [[ʾAvřāhām]] est vieux, l'hébreu a une façon à lui de le dire : il est « *entré dans les jours* » (*bāʾ ba-yāmīm*, *Genèse* 24:1). On n'y perd pas des années. ==On est allé loin dedans.==
+
+Et le jour où il doit mourir lui est annoncé avec le même verbe : « *toi, tu viendras vers tes pères, en **shālōm*** » (15:15). Il y a quelqu'un au bout.
+
+Un psaume prend toute une vie entre ces deux verbes, sortir et entrer :
+
+> « ***YHWH** gardera ta sortie et ton entrée, dès maintenant et jusqu'à **ʿōlām**.* »
+
+C'est *Psaumes* 121:8.
+
+## Voir aussi
+
+*yātsāʾ*, sortir, qui va avec lui. *ʿèřèv*, le soir. *bayith*, la maison où l'on entre.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Environ 2 570 emplois, dont 216 dans la *Genèse*. Seuls *dire*, *être* et *faire* y sont plus fréquents.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בוא : venir et entrer ; le soleil qui « entre », avec la liste des versets ; « entré dans les jours », pour l'âge.
+- [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), Chicago, volume E, p. 258-259 : *erēbu*, « entrer », et *ereb šamši*, « entrée du soleil », pour le couchant et pour l'occident.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 2 064 emplois : *erkhomai*, venir, 664 fois ; *eiserkhomai*, entrer, 504 fois. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
 
 ## Formes
 

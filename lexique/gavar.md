@@ -7,43 +7,51 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Quatre fois en un chapitre, et ce sont des eaux
+## Le verbe des eaux
 
-Le verbe entre dans le corpus au moment du **mabbūl**, et il y entre en rafale. *Et les eaux l'emportèrent* (*wa-yigbəřū ha-mayim* / וַיִּגְבְּרוּ הַמַּיִם), *Genèse* 7:18. Puis : « *et les eaux l'emportèrent extrêmement* » (*wə-ha-mayim gāvəřū* / וְהַמַּיִם גָּבְרוּ), verset 19. Puis au verset 20, puis au verset 24, cent cinquante jours durant.
+« *Et les eaux l'emportèrent* » (*wa-yigbəřū ha-mayim* / וַיִּגְבְּרוּ הַמַּיִם), *Genèse* 7:18. Puis « *elles l'emportèrent beaucoup, beaucoup* », au verset 19. Encore au verset 20, quand elles passent quinze coudées au-dessus des montagnes. Encore au verset 24, pendant cent cinquante jours.
 
-Sur les vingt-cinq emplois du témoin, ==cinq sont dans *Bə-řéʾshīth*, et quatre d'entre eux dans ce seul chapitre==. Aucun mot de la famille n'est aussi concentré. Et le corpus a déjà dit ce que cela veut dire. C'est la racine de **gibbōř**, le puissant, et de **gəvūřāh**, la capacité d'accomplir : ==les eaux font ici ce que faisaient les **gibbořīm** du chapitre précédent==. Elles pèsent, elles dominent, elles l'emportent — et le texte emploie leur mot.
+C'est ainsi que **gāvař** (*gāvař* / גָּבַר) entre dans la Bible. ==L'emporter, avoir le dessus.== Quatre fois en sept versets, comme des vagues.
 
-Ce qu'il faut entendre dans ce verbe est donc très concret, et ce n'est pas « être fort ». C'est ==être au-dessus de l'autre à ce moment-ci==. Deux poids sur une balance, et l'un des deux descend.
+C'est aussi la racine du **gibbōř**, le puissant. Or les **gibbořīm** viennent de paraître, au chapitre d'avant (*Genèse* 6:4). L'ONT entend un écho entre les deux : ==les eaux font maintenant ce que faisaient ces hommes==. Le texte ne le dit pas ; il donne seulement les deux mots, l'un après l'autre.
 
-## La balance, montrée en un verset
+## Une balance
 
-Va voir la scène où le mot montre entièrement sa mécanique, parce qu'elle le fait paraître ==deux fois, pour les deux camps==.
+Une bataille dans le désert. [[Moshèh]] est sur la colline, le bâton à la main.
 
-Une bataille dans le désert. [[Moshèh]] est sur la colline, les mains levées. Et le texte : « *quand [[Moshèh]] levait sa main, Israel l'emportait* » (*wə-gāvař Yisřāʾél* / וְגָבַר יִשְׂרָאֵל) ; « *et quand il reposait sa main, ʿĂmāléq l'emportait* » (*wə-gāvař ʿĂmāléq* / וְגָבַר עֲמָלֵק), *Exode* 17:11.
+> « *Quand [[Moshèh]] levait sa main, Yisřāʾél l'emportait ; et quand il reposait sa main, ʿĂmāléq l'emportait.* »
 
-Le même verbe pour les deux. ==Il ne désigne pas un camp, il désigne une position dans un rapport== — et cette position se renverse à chaque fois qu'un bras retombe. Un mot qui nommerait une qualité ne pourrait pas basculer d'un côté à l'autre dans une seule phrase.
+C'est *Exode* 17:11, et le verbe est le même pour les deux camps (*wə-gāvař Yisřāʾél … wə-gāvař ʿĂmāléq*). ==Il dit qui a le dessus à cet instant==, comme on regarde un plateau descendre et l'autre monter.
 
-## Ce que le verbe refuse
+Alors les mains de [[Moshèh]] deviennent lourdes. On glisse une pierre sous lui, deux hommes lui soutiennent les bras, un de chaque côté, jusqu'au coucher du soleil. Ce jour-là, l'emporter a tenu à des bras fatigués que d'autres ont portés.
 
-Et voici la ligne qui empêche d'en faire un éloge de la force. Un chant dit : « *car ce n'est pas par la vigueur qu'un **ʾīsh** l'emporte* » (*kī loʾ və-khoaḥ yigbař ʾīsh* / כִּי לֹא בְכֹחַ יִגְבַּר אִישׁ), *1 Samuel* 2:9.
+## Pas par la vigueur
 
-Le verbe est là, ==et la vigueur lui est retirée==. On peut donc l'emporter sans vigueur, et avoir de la vigueur sans l'emporter : ce sont deux choses, et l'hébreu les tient séparées. Ce que la phrase dit vraiment est plus simple encore — ==l'emportement est une place, et les places se donnent==.
+Ḥannāh a reçu l'enfant qu'on ne lui croyait plus possible, et elle chante : « *ce n'est pas par la vigueur qu'un **ʾīsh** l'emporte* » (*kī loʾ və-khoaḥ yigbař ʾīsh* / כִּי לֹא בְכֹחַ יִגְבַּר אִישׁ), *1 Samuel* 2:9.
 
-C'est la même distinction que le corpus tient entre le **gibbōř** et la **gəvūřāh** : l'un pèse, l'autre mène à terme. ==Ce verbe-ci ne fait ni l'un ni l'autre : il constate qui est au-dessus.==
+Elle sait de quoi elle parle : elle n'avait pas de vigueur à opposer à personne. ==On peut être fort et perdre, être faible et l'emporter.== Son chant l'a déjà montré plus haut : l'arc des **gibbořīm** est brisé, et ceux qui trébuchaient ont une ceinture de force (2:4).
 
-## Et ce qui l'emporte pour de bon
+Le verbe ne dit d'ailleurs pas si le vainqueur est bon. Dans la ville détruite, une femme pleure : « *mes fils sont anéantis, car l'ennemi l'a emporté* » (*Lamentations* 1:16). Et un homme avoue : « *les fautes l'emportent sur moi* » (*Psaumes* 65:4, 65:3 dans les Bibles françaises).
 
-Le mot sert enfin à dire ce qui gagne à la fin, et là il change de sujet sans changer de sens.
+## Ce qui l'emporte pour de bon
 
-« *Car autant les **shāmayim** sont hauts au-dessus de l'**ʾèřèts*** » (*kī khi-gvoah shāmayim* / כִּי כִגְבֹהַּ שָׁמַיִם), « *autant son **Ḥèsèd** l'emporte sur ceux qui le craignent* » (*gāvař ḥasdō* / גָּבַר חַסְדּוֹ), *Psaumes* 103:11.
+Le même verbe sert à dire ce qui gagne à la fin.
 
-Regarde ce verset deux fois, parce qu'il porte ==les deux racines de cette famille de fiches dans une seule ligne== : la hauteur qui mesure l'écart, et l'emportement qui décide de l'issue. Ce qui est au-dessus n'est pas une armée : c'est une fidélité tenue. Et le verbe des eaux du **mabbūl** est celui-là même qui dit ce qui a, cette fois, ==recouvert== le reste.
+> « *Autant les **shāmayim** sont hauts au-dessus de l'**ʾèřèts**, autant son **ḥèsèd** l'emporte sur ceux qui le craignent.* »
 
-L'autre lieu où il désigne un aîné fonctionne pareil : « *car Yəhūdāh l'emporta sur ses frères* » (*kī Yəhūdāh gāvař bə-ʾèḥāw* / כִּי יְהוּדָה גָּבַר בְּאֶחָיו), *1 Chroniques* 5:2 — non parce qu'il était le plus fort, mais parce que le rang est passé par lui.
+C'est *Psaumes* 103:11 (*gāvař ḥasdō* / גָּבַר חַסְדּוֹ). Le plus court des psaumes n'a que deux versets, et il le redit : « *son **ḥèsèd** l'a emporté sur nous* » (*Psaumes* 117:2).
 
-## Ce sur quoi cette fiche repose
+Relis alors la page du **mabbūl**. Les eaux passaient par-dessus les plus hautes montagnes. Ici, c'est une fidélité qui monte plus haut que tout, et qui recouvre. ==Le verbe n'a pas changé. Ce qui a le dessus a changé.==
 
-Les 25 emplois du lemme dans le témoin, relevés par programme : sept dans la Torah, dont cinq dans *Bə-řéʾshīth* et quatre dans le seul chapitre des eaux. Le rendu de *Genèse* 7:18 dans le corpus de l'ONT, qui glose déjà la racine et le lien aux **gibbořīm**. La fiche ne refait pas la distinction entre **gibbōř** et **gəvūřāh** : elle s'appuie dessus, et leurs fiches la portent.
+## Voir aussi
+
+**gibbōř**, celui qui l'emporte. **gəvūřāh**, la force elle-même. **gèvèř**, l'homme. **gāvah**, être haut : une autre racine, qui paraît à côté de celle-ci dans *Psaumes* 103:11.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 25 emplois du verbe y sont lus un par un. Cinq sont dans la *Genèse*, dont quatre dans le récit des eaux.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גָּבַר : être fort, prévaloir, dit des ennemis, des eaux, des bénédictions et du **ḥèsèd**. Ils rapprochent l'arabe *jabara*, contraindre.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée גבר. La racine est aussi araméenne, arabe et éthiopienne ; l'akkadien *gapāru* veut dire « l'emporter ».
 
 ## Formes
 

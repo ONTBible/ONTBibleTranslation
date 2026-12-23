@@ -9,17 +9,46 @@
 
 ## Ce que le mot dit
 
-Deux domaines, et entre eux une frontière qui ne se franchit pas comme on veut. En haut, ce qui est mis à part ; en bas, l'usage ordinaire des jours. Il faut pourtant que les deux communiquent — qu'on puisse porter quelque chose de là-bas vers ici, et d'ici vers là-bas. Celui qui tient ce passage ouvert s'appelle un ==kohén== (*kohén* / כֹּהֵן).
+Un fléau se répand dans le camp. Les gens tombent. [[Mosheh|Moshèh]] dit à son frère ʾAhăřon de prendre du feu sur l'autel et de l'encens. ʾAhăřon ==court== au milieu du peuple. « *Et il se tint entre les morts et les vivants, et le fléau s'arrêta* » (Nombres 17:11-13 (16:46-48)).
 
-Voilà sa fonction, et elle est ==positionnelle== avant d'être rituelle : il se tient à l'interface. Ce qu'il fait des mains — offrir, brûler, asperger, bénir — découle de l'endroit où il se tient, et non l'inverse.
+ʾAhăřon est ==kohén== (*kohén* / כֹּהֵן), et cette image dit bien ce que c'est : ==quelqu'un qui se tient entre==. Entre le peuple et **YHWH**, entre la vie de tous les jours et ce qui est mis à part.
 
-C'est ce que « prêtre » manque. Le mot français arrive chargé d'une institution romaine puis catholique, où le prêtre est d'abord ==celui qui sacrifie==, et où le sacrifice est l'essentiel. Le sacrifice n'est qu'une part du travail du ==kohén==, et pas la première. Il enseigne la distinction entre ce qui est mis à part et ce qui ne l'est pas — c'est même sa charge la plus constante. Il ==discerne==, et ce geste-là est celui de la **bīnāh**.
+## Ce qu'il fait
 
-Le corpus place son premier au moment le moins attendu. ==ʾAvřām== revient d'une bataille ; sort à sa rencontre un roi de Shālém, ==Malkī-Tsèdèq==, qui est ==kohén== d'**ʾÉl ʿÈlyōn**. Il n'appartient à aucune lignée, aucun sanctuaire n'existe encore, aucune loi n'a été donnée. Il apporte du pain et du vin, il bénit, il reçoit le dixième — et il disparaît du récit. La fonction précède l'institution qui l'organisera.
+Nous disons « prêtre », et nous voyons un homme devant un autel. L'autel est bien là. Mais regarde l'ordre des mots, quand Moshèh bénit la tribu de Léwī :
 
-Et elle avait été donnée avant lui, sans le mot. Dans le Jardin, l'**ʾĀdām** reçoit deux verbes : *ʿāvad* et *shāmař*, servir et garder. Ce sont exactement les deux qui décriront le travail des **kohănīm** dans le Tabernacle. Le Jardin était un sanctuaire, et son gardien y tenait déjà l'interface.
+« *Ils enseignent tes jugements à Yaʿăqov et ta Tōřāh à Yisřāʾél ; ils mettent l'encens devant toi et l'offrande entière sur ton autel* » (Deutéronome 33:10).
 
-Pluriel **kohănīm** ; **kohén gādōl** pour celui qui a la charge principale.
+==Enseigner vient d'abord.== Un **nāvīʾ** le redit : « *les lèvres du kohén gardent la **daʿath**, et c'est de sa bouche qu'on cherche la Tōřāh* » (Malachie 2:7). Il apprend au peuple à séparer ce qui est mis à part et ce qui est ordinaire (Lévitique 10:10-11). C'est un travail de **bīnāh**.
+
+## Le premier
+
+Le premier kohén de la Bible n'est pas de Yisřāʾél. [[ʾAvram|ʾAvřām]] revient d'une bataille. Un roi vient à sa rencontre avec du pain et du vin : [[Malki-tsedeq|Malkī-Tsèdèq]], roi de Shālém, « *kohén d'**ʾÉl ʿÈlyōn*** » (Genèse 14:18). Il le bénit, et il sort du récit.
+
+Il n'y a encore ni Temple, ni loi, ni tribu de Léwī. ==La fonction est là avant l'institution.== D'autres peuples ont aussi leurs kohănīm : Yōséf épouse la fille de celui de la ville d'ʾŌn (Genèse 41:45), et le beau-père de Moshèh est kohén de Midyān (Exode 3:1).
+
+## Garder et servir
+
+Les kohănīm doivent ==garder== leur charge et ==servir== (Nombres 18:7) ; les Lévites aussi, autour de la Demeure (Nombres 3:7-8). Or ces deux verbes, *shāmař* et *ʿāvad*, sont ceux que reçoit l'**ʾĀdām** dans le Jardin : « *pour le servir et pour le garder* » (Genèse 2:15).
+
+Le récit ne dit pas que l'**ʾĀdām** était kohén. L'ONT remarque les deux verbes et lit le Jardin comme ==un premier sanctuaire==.
+
+Et au Sinaï, la charge s'élargit à tous : « *vous serez pour moi un royaume de kohănīm* » (Exode 19:6).
+
+## D'où vient le mot
+
+On n'en est pas sûr. On l'a rapproché d'un verbe qui veut dire « ==se tenir debout== » : le kohén serait celui qui se tient en service. En arabe, le mot parent, *kāhin*, désigne un devin.
+
+Le français « prêtre », lui, vient d'un mot grec qui veut dire « ancien », *presbuteros*. Il ne dit rien de ce que fait un kohén.
+
+Au pluriel, on dit **kohănīm**. Le *kohén gādōl*, « grand kohén », est celui qui a la charge principale.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 750 fois.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée כֹּהֵן, pour le verbe « se tenir debout », qu'il juge probable, et pour l'arabe *kāhin*.
+- ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet MACULA. Sur 685 emplois comparés, elle écrit *hiereus*, « celui qui s'occupe du sacré », 668 fois. L'alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
+- [*Trésor de la langue française*, à l'entrée « prêtre »](https://www.cnrtl.fr/etymologie/pr%C3%AAtre), pour l'origine du mot français.
 
 ## Source
 

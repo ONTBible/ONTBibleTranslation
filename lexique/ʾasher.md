@@ -8,103 +8,40 @@
 - *sh* : le « ch » de « chat ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Cent trois occurrences, une seule forme
+## Un mot qui ne bouge jamais
 
-Voici le fait à voir avant tout, et il se mesure.
+En français, pour attacher une phrase à un nom, il faut choisir : *qui*, *que*, *dont*, *où*, *lequel*, *à laquelle*. L'hébreu dit *ʾăshèř*, et c'est tout. ==Masculin, féminin, un seul ou plusieurs, le mot reste le même.== Il est écrit près de cinq mille fois.
 
-Dans le corpus écrit, *ʾăshèř* paraît ==cent trois fois==, et le témoin ne
-donne ==qu'une seule graphie== : אֲשֶׁר, toujours la même, sans exception. Mettez cela en face du français. Pour relier une proposition à ce qui la
-précède, il nous faut : *qui*, *que*, *dont*, *où*, *lequel*, *auquel*,
-*duquel*, *à laquelle*. Huit mots au moins, qui s'accordent en genre, en
-nombre, et qui changent selon la fonction.
+L'hébreu a aussi une forme très courte, *shè-*, collée au mot suivant. On la trouve surtout dans l'*Ecclésiaste*, le *Cantique* et quelques *Psaumes*.
 
-==L'hébreu en a un, et il ne bouge jamais.==
+## Il attache, puis la phrase précise
 
-## Alors comment se dit le rapport ?
+Comment savoir alors s'il faut comprendre « dont » ou « où » ? L'hébreu met souvent, un peu plus loin, ==un petit mot qui rappelle le nom==. Regarde ces trois phrases :
 
-Par un ==petit mot laissé à l'intérieur de la proposition==, qui reprend le
-nom. Les grammairiens l'appellent le pronom de rappel. Regardez-le travailler
-dans trois versets du corpus.
+- « *un arbre à fruit* ʾăshèř *sa semence est ==en lui==* » (Genèse 1:11). Nous disons : *dont* la semence est en lui ;
+- « *le pays de* [[Ḥawilah|Ḥăwīlāh]], ʾăshèř *==là== est l'or* » (2:11). Nous disons : *où* est l'or ;
+- « *le* **māqōm** ʾăshèř *tu es ==là==* » (13:14). Nous disons : le lieu *où* tu es.
 
-    ʿéts peri ʿosèh peri le-mino ʾăshèř zařʿō vo
-    un arbre à fruit portant fruit selon son *min*, ʾăshèř sa semence est EN LUI
+L'hébreu attache d'abord, et il explique après. Le français doit choisir tout de suite. Quand tu lis « dont » ou « où » dans l'ONT, c'est donc le traducteur qui a choisi, en regardant la suite.
 
-    ʾèřèts ha-Ḥăwīlāh ʾăshèř shām ha-zahav
-    le pays de Ḥăwīlāh, ʾăshèř LÀ est l'or
+## « Tout ce que »
 
-    ha-māqōm ʾăshèř ʾattāh shām
-    le **māqōm**, ʾăshèř tu es LÀ
+Avec *kol*, « tout », il forme *kol ʾăshèř*, « tout ce que ». Il y en a plus de quatre cents dans la Bible. Le plus beau est peut-être celui-ci : « **ʾĔlohīm** *examina tout ce qu'il avait accompli, et voici : très* **tōv** » (Genèse 1:31). Deux mots suffisent pour rassembler le monde.
 
-En français : *dont* la semence est en lui, *où* est l'or, *où* tu te tiens.
+## Avec une petite lettre devant
 
-==Voyez le partage du travail.== *ʾăshèř* ne dit rien d'autre que : *ce qui
-suit concerne le mot d'avant*. La nature précise du lien — possession, lieu,
-destination — ==se dit plus loin==, par un mot qu'un lecteur pressé prendrait
-pour une redondance.
+*ʾĂshèř* se soude à ce qui le précède. Avec *kə-*, « comme », il donne *ka-ʾăshèř*, « comme » ou « lorsque » : « *lorsqu'il approcha de* [[Mitsřayim]] » (Genèse 12:11). C'est lui aussi, au buisson, qui tient ensemble les deux moitiés d'une phrase que personne n'épuise : *ʾèhyèh ʾăshèř ʾèhyèh* (Exode 3:14). « Je suis qui je suis », « je serai ce que je serai » : le mot ne choisit pas pour nous.
 
-## Ce que cela coûte au traducteur, et il faut le savoir
+## D'où vient-il ?
 
-Le français ==doit trancher tout de suite==. Au moment d'écrire le relatif, il
-faut déjà avoir décidé si c'est *dont*, *où* ou *auquel*.
+On n'est pas d'accord. Pour beaucoup, c'était d'abord un nom, « la trace, le lieu », comme l'araméen *ʾatřā* et l'akkadien *ašru*. Pour d'autres, il s'est formé autour du petit *sh-*. Le premier avis a l'avantage d'une image : ==suivre la trace d'un mot==. Mais une belle image n'est pas une preuve.
 
-L'hébreu ==diffère==. Il pose le lien, puis il le qualifie.
+## D'où nous le savons
 
-D'où une règle de lecture qui vaut pour tout le corpus : ==quand vous lisez
-« dont », « où », « auquel » dans l'ONT, ce mot-là n'est pas dans l'hébreu==.
-Il y a *ʾăshèř*, et un pronom de rappel plus loin. Le choix français est
-presque toujours forcé par la phrase — mais c'est un choix, et il est du
-traducteur.
-
-## Ce n'est pas seulement un relatif
-
-Le même mot fait deux autres offices, avec la même graphie.
-
-==Il introduit un contenu.== *Bə-řéʾshīth* 6, à propos des **nəfīlīm** :
-« *ʾăshèř yāvoʾū bəné ha-**ʾĔlohīm** ʾèl bənōth hā-ʾādām* » — « *quand / que les fils
-d'**ʾĔlohīm** venaient vers les filles de l'humain* ». Ici *ʾăshèř* ne relie pas
-à un nom : il ouvre une proposition entière.
-
-==Et le témoin sépare ce que la langue avait soudé.== L'hébreu forme des
-conjonctions en collant une préposition devant : *ka-ʾăshèř* (כַּאֲשֶׁר),
-« comme, lorsque », que le corpus emploie huit fois — « *wa-yəhī ka-ʾăshèř hiqřīv
-lā-vōʾ Mitsřāymāh* », « *et il advint, lorsqu'il approcha d'entrer vers
-[[Mitsřayim]]* ». Or le témoin range *ka-ʾăshèř* sous ==une autre entrée== que *ʾăshèř* nu. Ce
-n'est pas un fait du récit, c'est une décision de lexicographe — et elle a une
-conséquence concrète : ==ces huit occurrences-là ne mènent pas ici==. Le
-signaler vaut mieux que de les revendiquer.
-
-## Le partenaire de kol
-
-Une soudure revient constamment : *kol ʾăshèř*, « la totalité de ce que ». C'est par elle que le corpus embrasse une œuvre entière d'un seul regard —
-*wa-yařʾ* **ʾĔlohīm** *ʾèth kol ʾăshèř ʿāsāh*. Sans *ʾăshèř*, il n'y aurait pas
-d'objet à inspecter ; sans *kol*, il n'y aurait pas de totalité. ==À eux deux,
-ces deux mots-outils fabriquent le cosmos comme chose unique.== Voir la fiche
-de *kol*.
-
-## Ce que l'invariabilité produit
-
-Une dernière remarque, et elle est plus large que ce mot.
-
-Un relatif français ==porte de l'information== : « laquelle » vous dit que
-l'antécédent est féminin singulier. *ʾăshèř* n'en porte aucune. Il ne
-désambiguïse rien. Cela veut dire que, dans les phrases longues du corpus — et il y en a —, ==c'est
-le sens qui doit retrouver l'antécédent==, jamais l'accord. Là où l'hébreu laisse deux lectures ouvertes, on les
-restitue toutes deux plutôt que de les fermer par un accord français que
-l'hébreu n'a pas fait.
-
-## Ce sur quoi cette fiche repose
-
-Les cent trois occurrences du corpus écrit, relevées au témoin : cent deux
-*ʾăshèř* nus et un *wa-ʾăshèř*, ==et pas une seule variante de graphie==. Les
-huit *ka-ʾăshèř* relèvent d'une entrée voisine et ne sont pas comptés ici. Les exemples de pronom de rappel sont pris à *Bə-řéʾshīth* 1,
-*Bə-řéʾshīth* 2 et *Bə-řéʾshīth* 13 ; la proposition de contenu à *Bə-řéʾshīth* 6 ; la
-conjonction à *Bə-řéʾshīth* 12.
-
-## Voir aussi
-
-*kol*, son partenaire le plus fréquent. *hūʾ* et *ʾattāh*, les autres mots
-invariables qui soutiennent la syntaxe. *kī*, qui ouvre lui aussi des
-propositions et qu'on confond parfois avec lui.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 4 954 fois seul, et 512 fois dans *ka-ʾăshèř*, comptées une par une. *Shè-* y paraît 127 fois, dont 60 dans l'*Ecclésiaste*, 32 dans le *Cantique* et 21 dans les *Psaumes*.
+- [*Gesenius' Hebrew Grammar*, chapitre 138](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/138), 1910, sur ce mot invariable et sur le petit mot de rappel.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֲשֶׁר. Ils exposent les deux origines proposées, et ce qui manque à chacune.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée אֲשֶׁר. Il suit la première : « trace, lieu ».
 
 ## Formes
 

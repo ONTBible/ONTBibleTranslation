@@ -9,44 +9,41 @@
 
 ## Manger
 
-Le rendu est fixé : *manger*. Il n'y a aucun champ sémantique caché, aucune perte à la traduction. ==Le mot dit ce qu'il dit.==
+Le mot n'a rien de caché. Il veut dire manger, et la Bible l'emploie plus de huit cents fois.
 
-Ce qui mérite d'être vu est ailleurs : ==dans la façon dont le corpus le distribue==.
+Il vaut pour l'homme et pour la bête. On le dit aussi du feu et de l'épée, qui dévorent, et même d'un pays qui « *mange ses habitants* » (Nombres 13:32). Mais il y a une page où ==ce petit verbe porte toute l'histoire==.
 
-## Vingt et un emplois sur vingt-six, dans le Jardin
+## Le Jardin, raconté avec un seul verbe
 
-Compte-les. Sur les vingt-six emplois de ce verbe dans *Genèse* 1-19, ==vingt et un sont dans les deux seuls chapitres du Jardin== — quatre en *Genèse* 2, dix-sept en *Genèse* 3. Et regarde ce que ces dix-sept portent. ==Tout ce qui se passe dans le Jardin se dit avec ce verbe, et avec lui seul :==
+Lis les chapitres 2 et 3 de la *Genèse* en ne suivant que lui. Il revient vingt et une fois.
 
-    la permission        ʾākhol toʾkhél — manger, tu mangeras
-    l'interdit           tu n'en mangeras pas
-    la question          est-ce que vous ne mangerez de rien ?
-    la réponse           nous mangeons du fruit des arbres
-    l'acte               elle en mangea, et il en mangea
-    l'interrogatoire     en as-tu mangé ?
-    la réponse d'excuse  elle m'en a donné, et j'ai mangé
-    la conséquence       tu mangeras la poussière · tu mangeras ton pain
+- La permission : « *De tout arbre du Jardin, manger, tu mangeras* » (2:16).
+- La limite : « *Tu n'en mangeras pas* » (2:17).
+- La question du serpent : « *Vous ne mangerez d'aucun arbre ?* » (3:1).
+- La réponse : « *Du fruit des arbres du Jardin, nous mangeons* » (3:2).
+- Le geste : « *Elle en mangea. Elle en donna aussi à son* **ʾīsh**, *et il mangea* » (3:6).
+- L'enquête : « *As-tu mangé de l'arbre ?* » (3:11).
+- Les deux aveux : « *et j'ai mangé* », dit-il ; « *et j'ai mangé* », dit-elle (3:12-13).
+- Ce qui suit : le serpent mangera la poussière ; l'**ʾādām** mangera son pain à la sueur de son visage (3:14, 19).
 
-Il n'y a pas d'autre vocabulaire. Pas de mot pour « transgression », pas de mot pour « faute », pas de mot pour « chute ». ==Il y a une bouche, un fruit, et un verbe répété dix-sept fois.== C'est de l'ordre de ce qu'on voit sans le remarquer, et c'est pourtant ce que le texte a choisi. La rupture n'est pas décrite par une catégorie morale — ==elle est décrite par un geste que tout le monde a fait ce matin==.
+Le récit n'emploie ni **ḥattāʾth**, ni aucun autre mot pour dire la faute. ==Il montre une bouche et un fruit.== Et à la fin, la main est arrêtée avant l'autre arbre, « *de peur qu'il n'en prenne, qu'il n'en mange et qu'il ne vive pour* **ʿōlām** » (3:22).
 
-Et le dernier emploi du Jardin est celui qui est ==empêché== : « *pèn yishlaḥ yādō wə-lāqaḥ gam mé-ʿéts ha-ḥayyīm wə-ʾākhal wā-ḥay lə-ʿolām* » (*Genèse* 3:22). Le verbe reste, et c'est la main qui est arrêtée.
+## Un monde qui recommence à table
 
-## Puis il disparaît presque
+Avant les eaux, [[Noaḥ]] reçoit cet ordre : « *Prends de tout ce qui se mange* » (Genèse 6:21). Il faut nourrir tout le monde dans l'arche.
 
-Après *Genèse* 3, le verbe s'éteint : cinq emplois en seize chapitres. Le premier retour vaut d'être noté. *Genèse* 9:4 — la première chose interdite au monde d'après les eaux est encore ==une manière de manger== : « *ʾakh bāsāř bə-nafshō dāmō loʾ toʾkhəlū* ». Le monde recommence, et il recommence avec une règle de table.
+Après les eaux, l'homme reçoit la viande, avec une limite : « *Mais la chair avec sa* **nèfèsh**, *son sang, vous ne la mangerez pas* » (9:4). Au Jardin comme ici, ==un monde s'ouvre par un don et par une limite==, et les deux touchent à ce qu'on mange.
 
-## Et il finit par un repas
+## Manger ensemble
 
-Les deux derniers emplois de cette étendue sont ==des repas partagés==, à deux chapitres d'intervalle.
+[[ʾAvřāhām]] sert du beurre, du lait et un veau. Il reste debout sous l'arbre près de ses trois visiteurs, « *et ils mangèrent* » (Genèse 18:8). Au chapitre suivant, [[Lōt]] cuit du pain sans levain pour les siens, « *et ils mangèrent* » (19:3). Le verbe a la même forme, dans deux maisons qui accueillent.
 
-*Genèse* 18:8 : [[ʾAvřāhām]] dresse le beurre, le lait et le veau devant les trois, se tient debout près d'eux sous l'arbre, et *wa-yoʾkhəlū* — ==ils mangèrent==.
+Manger scelle aussi une paix. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et Lāvān se quittent sur un repas (31:54). Et sur la montagne, les anciens de Yisřāʾél virent **ʾĔlohīm**, « *et ils mangèrent et burent* » (Exode 24:11).
 
-*Genèse* 19:3 : [[Lōt]] presse les deux, leur fait un festin, cuit des pains sans levain, et *wa-yoʾkhəlū* — ==ils mangèrent==.
+## D'où nous le savons
 
-La même forme, deux fois, dans les deux maisons qui accueillent. Le corpus ne dit rien de ce rapprochement et ==il n'y a rien à en conclure de plus que ce qui est là== : le verbe qui avait ouvert la brèche est aussi celui qu'on emploie quand on reçoit quelqu'un chez soi.
-
-## Ce sur quoi cette fiche repose
-
-Les 26 emplois de *Genèse* 1-19, relevés sur le témoin et comptés par chapitre.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y paraît 812 fois, dont 65 dans la *Genèse* et 21 dans ses chapitres 2 et 3, comptées une par une.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אָכַל : manger, et au figuré dévorer, pour le feu et pour l'épée.
 
 ## Formes
 

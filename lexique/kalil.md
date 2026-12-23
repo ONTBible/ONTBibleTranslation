@@ -4,49 +4,57 @@
 
 *ka-LIL* — on appuie sur *LIL*.
 
-## La scène
+## L'offrande dont personne ne mange
 
-Tu es au **mizbéaḥ**, et l'on apporte une offrande de grain. Ce qui se passe d'ordinaire, tu l'as déjà vu : le **kohén** en prélève une poignée, la fait fumer, ==et le reste est mangé==. Les **kohănīm** en vivent. C'est leur pain, puisqu'ils n'ont pas de champ.
+Tu es près du *mizbéaḥ*, l'autel, et l'on apporte une offrande de farine. D'ordinaire, le **kohén** en brûle une poignée, et le reste se mange. C'est de cela que vivent les **kohănīm**.
 
-Mais aujourd'hui c'est ==l'offrande d'un **kohén** pour lui-même==, et la règle change d'un mot. *Wa-yiqřāʾ* 6 : elle sera ==**kālīl** portée en fumée==. Et le verset suivant ferme la porte : toute offrande de **kohén** sera **kālīl** — ==elle ne sera pas mangée==.
+Aujourd'hui, c'est un **kohén** qui offre pour lui-même, et la règle change : « *elle sera brûlée* **kālīl** ». Le verset suivant ferme la porte : « *toute offrande de* **kohén** *sera* **kālīl** *; elle ne sera pas mangée* » (Lévitique 6:15-16 (6:22-23)).
 
-Regarde ce que cela veut dire dans la main de celui qui l'apporte. Il n'y a pas de reste. ==Rien ne revient, rien ne se partage, rien ne nourrit personne.== Le grain monte entier et il ne redescend pas.
+Il n'y a pas de reste. Rien ne revient à celui qui a donné. La farine monte entière, et elle ne redescend pas.
 
-## Ce que le mot dit
+## Entier, sans reste
 
-**Kālīl** (*kālīl* / כָּלִיל) vient de **kālāh** — mener à son terme. Il ne dit pas « beaucoup » ni « en grande partie » : il dit ==entier, sans reste, sans part retenue==.
+Voilà le mot. **Kālīl** (*kālīl* / כָּלִיל) ne dit pas « beaucoup » ; il dit ==tout==.
 
-C'est le mot de l'**ʿolāh** consumée en totalité. Shəmūʾél prend un agneau de lait et le fait monter en **ʿolāh** **kālīl** pour **YHWH**. La bénédiction de Levi, en *Dəvāřīm* 33, lui donne de placer l'encens et ==le **kālīl** sur ton autel==. Le *Təhillīm* 51 attend le jour où **YHWH** voudra de nouveau les sacrifices de **tsèdèq**, ==**ʿolāh** et **kālīl**==.
+Il accompagne l'**ʿolāh**, l'offrande qui monte. Shəmūʾél prend un agneau de lait et le fait monter en **ʿolāh** **kālīl** pour **YHWH** (1 Samuel 7:9). La bénédiction de Léwī le nomme à côté de l'encens (Deutéronome 33:10), et un psaume met les deux mots côte à côte, « **ʿolāh** *et* **kālīl** » (Psaume 51:21 (51:19)).
 
-Et le mot sert aussi pour ce qui est ==d'une seule étoffe==. Le manteau de l'ephod est ==**kālīl** de pourpre violette== : entièrement de cette couleur, ==aucune autre n'y entre==. Le drap qui couvre l'arche pour le voyage, de même. Ce n'est pas une indication de luxe — c'est la même idée exactement : ==rien d'autre n'a été mêlé==.
+Il sert aussi pour les étoffes. Le manteau du grand **kohén** est **kālīl** de bleu violet (Exode 28:31) : aucune autre couleur n'y entre. Le drap qui couvre l'arche en voyage aussi (Nombres 4:6).
 
-## Ce qui est entier monte en entier
+## La beauté entière
 
-Voici le point où le mot devient inquiétant, et il faut le suivre sans l'adoucir.
+Trois textes parlent d'une beauté **kālīl**, et les trois finissent mal.
 
-Le corpus emploie **kālīl** pour ==la beauté achevée==. *Yəḥèzqéʾl* 16 dit de Yəřūshālayim que son **shém** est sorti parmi les **gōyim** à cause de sa beauté, ==car elle était **kālīl**== par la parure posée sur elle. Tsoř dit d'elle-même : ==je suis achevée de beauté==. Et la complainte sur le roi de Tsoř reprend le même mot.
+- Yəřūshālayim a eu un **shém** parmi les **gōyim** pour sa beauté, « *car elle était* **kālīl** » (Ézéchiel 16:14). La suite du chapitre raconte sa chute.
+- Tsoř, le grand port, se vante d'être d'une beauté sans défaut (Ézéchiel 27:3), et l'on chante une complainte sur son roi avec le même mot (Ézéchiel 28:12).
+- Puis Yəřūshālayim est en ruine. Les passants sifflent et demandent : « *est-ce là la ville qu'on disait* **kālīl** *de beauté ?* » (Lamentations 2:15).
 
-Puis *ʾÉkhāh* 2 le retourne. Les passants sifflent devant la ville et demandent : ==est-ce là la ville qu'on appelait achevée de beauté==, joie de toute la terre ?
+## La ville qui monte en fumée
 
-Et le mot lui-même bascule avec elle. *Dəvāřīm* 13 ordonne, pour la ville qui s'est détournée, de brûler la ville et tout son butin ==**kālīl** pour **YHWH**== — ==le vocabulaire de l'offrande, appliqué à une ville==. *Shofətīm* 20 le montre accompli : Binyāmīn se retourne, et voici que ==la ville entière montait vers les **shāmayim**==.
+Le mot peut faire peur. Pour une ville passée à d'autres dieux, la loi ordonne de la brûler avec tout son butin, « **kālīl** *pour* **YHWH** » (Deutéronome 13:17 (13:16)). C'est le mot de l'offrande, appliqué à une ville.
 
-C'est le même geste que sur le **mizbéaḥ**. Monter tout entier. ==Et rien ne dit, dans le mot, si ce qui monte est reçu ou détruit.==
+Le livre des Juges montre la chose : les hommes de Binyāmin se retournent, « *et voici, montait le* **kālīl** *de la ville vers les* **shāmayim** » (Juges 20:40). On comprend d'ordinaire : la ville entière partait en fumée.
 
-## La racine, et pourquoi elle tient ensemble
+Le mot ne dit donc pas si l'on offre ou si l'on détruit. Il dit seulement qu'il ne reste rien.
 
-**Kālīl** partage sa racine avec **kālāh** et avec **kəlī**, et les trois ne font qu'un seul geste vu sous trois angles.
+## Sa famille
 
-**Kālāh** est ==le mouvement== : mener à son terme. Le français doit y choisir entre *achever* et *anéantir*, et ==l'hébreu ne choisit pas== — c'est pourquoi il est intraduisible. Le même verbe dit les Cieux et la Terre menés à leur terme, et un peuple mené au sien.
+**Kālīl** vient d'une racine qui veut dire « être complet », celle de *kol*, « tout ». Elle ressemble beaucoup à celle de **kālāh**, mener à son terme, et les dictionnaires les disent proches ; mais ce sont deux racines.
 
-**Kəlī** est ==ce qui contient== : ce qui est constitué pour recevoir, et qui est achevé quand il est apte.
-
-**Kālīl** est ==l'état atteint== : entier, complet, sans reste.
-
-Contenir, mener à complétion, être entier — un seul geste. Et la même ambiguïté traverse les trois : ==ce qui est mené jusqu'au bout est mené jusqu'au bout==, et la langue ne dit pas si c'est vers la plénitude ou vers l'épuisement. Le grain qui monte en fumée est **kālīl** ; la ville qui monte en fumée l'est aussi.
+Les voisins du nord avaient le même mot. À Marseille et à Carthage, des tarifs gravés dans la pierre fixent le prix des sacrifices en phénicien, et l'un de ces sacrifices s'appelle *kll*.
 
 ## Ce qu'il ne faut pas y lire
 
-Le mot ne dit ==rien de la pureté morale== de ce qui est offert, ni du mérite de celui qui offre. Il dit ==une quantité : tout==, et un mode : ==sans reste==. Et il ne dit pas non plus que ce qui est **kālīl** serait meilleur. L'offrande dont on mange une part n'est pas incomplète : elle a une autre destination, et cette destination est ==de nourrir le **kohén**==. Ce qui est **kālīl** n'est pas supérieur — il est ==sans retour==.
+**Kālīl** ne dit rien de la bonté de celui qui offre. Une offrande dont on mange n'est pas moins bonne ; elle a un autre but, nourrir les **kohănīm**. Celle qui est **kālīl** est seulement sans retour.
+
+## Voir aussi
+
+**ʿolāh**, l'offrande qui monte. **kohén**, celui qui la présente. **kālāh**, la racine voisine. *kol*, « tout », de la même famille.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 15 fois, et les lieux cités ici en couvrent la plus grande part.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כָּלִיל : « entier, complet ; offrande entière », sous la racine כלל, avec les tarifs phéniciens de Marseille et de Carthage.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée כָּלִיל : la racine כלל, « compléter » ; il la dit apparentée à celle de **kālāh**.
 
 ## Formes
 

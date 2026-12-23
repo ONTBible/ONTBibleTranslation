@@ -7,17 +7,45 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Ce que le mot dit
+## Le premier geste en sortant de l'arche
 
-Le mot vient de *zāvaḥ* — ==égorger==. Littéralement : le lieu où l'on égorge. On traduit par « autel », et le mot français a pris avec le temps quelque chose de paisible : une table, des fleurs, un lieu de recueillement.
+[[Noaḥ]] descend sur une terre vide. Il pourrait bâtir une maison ou semer. Il ramasse de quoi faire autre chose :
 
-Il faut effacer cette image. Un ==mizbéaḥ== (*mizbéaḥ* / מִזְבֵּחַ) est une construction de pierres brutes, en plein air, avec du sang qui coule le long des faces et un feu qui brûle. On y tue des bêtes. L'odeur, la chaleur, le bruit — tout ce que la traduction a lissé était là. C'est pourquoi l'ONT rend le mot par « autel », mais impose son niveau 3 à chaque première occurrence : le lecteur doit voir le mot hébreu et savoir d'où il vient, sinon il lit une table.
+> « *Et Noaḥ bâtit un* mizbéaḥ *pour* **YHWH** […] *et il fit monter des* **ʿolōth** *sur le* mizbéaḥ. » (Genèse 8:20)
 
-Le premier de tout le corpus est dressé par ==Noaḥ==. Il sort de l'arche sur une terre où plus rien n'a été fait de mémoire d'homme ; son premier geste n'est ni de bâtir une maison, ni de semer, ni de compter ce qui reste. Il monte un ==mizbéaḥ== et y fait monter des **ʿolāh**. Le monde recommence par là, et la **Bəřīth** vient juste après.
+C'est le premier du récit biblique. La **bəřīth** vient juste après.
 
-Le corpus tiendra plus tard une règle sur ces pierres : ni taillées, ni travaillées au fer. Un ==mizbéaḥ== n'est pas un ouvrage d'art. Il n'est pas non plus, comme ailleurs dans la région, la table où l'on nourrit un dieu qui aurait faim — le corpus écarte cette idée partout où elle affleure. C'est ==un point de passage== : l'endroit où quelque chose de la Terre monte vers le domaine d'en haut.
+## Le lieu de l'égorgement
 
-D'où le lien avec le **kohén**, dont la charge est de tenir ce passage ouvert. Le ==mizbéaḥ== est le lieu, le **kohén** est celui qui s'y tient, l'**ʿolāh** est ce qui monte.
+On traduit par « autel », et l'on voit une table calme, avec une nappe. *Mizbéaḥ* (מִזְבֵּחַ) vient de *zāvaḥ*, ==égorger une bête pour un sacrifice==. Le mot dit « le lieu où l'on fait cela ».
+
+Regarde comment cela se passe à la tente du désert. L'homme égorge la bête devant **YHWH**, à côté du *mizbéaḥ*. Les **kohănīm** jettent le sang sur ses quatre côtés. Puis ils posent les morceaux dessus, et le feu fait le reste (Lévitique 1:5-11). Il y a du sang, de la fumée, une forte odeur de graisse.
+
+## De quoi est-il fait ?
+
+La règle donnée au [[Sinai|Sīnay]] étonne par sa simplicité : de la terre. Ou alors des pierres, mais brutes, « *car si tu as levé ton ciseau dessus, tu l'as profanée* » (Exode 20:24-25).
+
+La tente, qui voyage, a le sien : un coffre de bois d'acacia recouvert de bronze, avec une corne à chaque coin (Exode 27:1-2). Ces cornes ont sauvé des vies, au moins pour un temps. Quand ʾĂdoniyyāhū a peur de son frère Shəlomoh, il court les saisir (1 Rois 1:50).
+
+## Est-ce qu'on y nourrit un dieu ?
+
+La question se posait déjà. Le vocabulaire y prête : ce qui brûle est appelé « *le pain* » de **YHWH** (Lévitique 3:11), et le livre de Malʾākhī parle de l'autel comme de « *la table de* **YHWH** » (Malachie 1:7).
+
+Un psaume répond pour lui, avec un peu d'humour :
+
+> « *Si j'avais faim, je ne te le dirais pas* […] *Est-ce que je mange la chair des taureaux ? Est-ce que je bois le sang des boucs ?* » (Psaume 50:12-13)
+
+La table est dressée, et personne n'a faim. L'ONT comprend alors le *mizbéaḥ* comme un point de passage. L'offrande s'appelle **ʿolāh**, « ce qui monte » : quelque chose part d'ici, en fumée, vers en haut.
+
+## Voir aussi
+
+**ʿolāh**, l'offrande qui monte. **kohén**, celui qui sert à l'autel. **kālīl**, ce qui brûle en entier. **bəřīth**, qui suit le premier autel.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 401 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מִזְבֵּחַ, sous זבח, « égorger pour le sacrifice » : l'autel, ses matériaux, ses cornes ; et le mot arabe parent, *maḏbaḥ*, « lieu où l'on égorge ».
+- [Gesenius, Kautzsch et Cowley, *Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/85), 1910, paragraphe 85 : le *m* du début, qui sert souvent à former un nom de lieu ; l'autel est dans ses exemples.
 
 ## Source
 

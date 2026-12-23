@@ -6,41 +6,43 @@
 
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 
-## L'hébreu n'a pas besoin de verbe pour dire « est »
+## Ce que le mot dit
 
-Voilà ce qu'il faut savoir avant tout le reste, et le français n'a rien qui y ressemble.
+**ʾĔlohīm** prend de la poussière du sol, en façonne l'**ʾādām**, et souffle dans ses narines. « *Et l'***ʾādām** *devint un* **nèfèsh** *vivant* » (*wa-yəhī hā-ʾādām lə-nèfèsh ḥayyāh* / וַיְהִי הָאָדָם לְנֶפֶשׁ חַיָּה), Genèse 2:7.
 
-Pour dire *le chemin est long*, cette langue pose les deux mots côte à côte et s'arrête. *Long, le chemin.* Pas de verbe. Pour dire *Noaḥ est **tsaddīq***, elle écrit *tsaddīq Noaḥ*, et c'est fini. La copule — ce petit *est* que le français glisse partout pour relier un sujet à ce qu'il est — ==n'existe pas==.
+Le verbe est *hāyāh* (הָיָה). On le traduit souvent par « être ». ==Il dit d'abord arriver, advenir, devenir.== C'est l'un des verbes les plus fréquents de la Bible hébraïque : 3560 emplois. Seul « dire » revient plus souvent.
 
-Alors demande-toi ce que fait le verbe *hāyāh* quand il paraît quand même.
+## Pourquoi « être » ne suffit pas
 
-Il ne dit pas qu'une chose *est*. Il dit qu'elle ==le devient==, ou qu'elle ==l'advient==, ou qu'elle ==le fut à un moment et pas avant==. Il ne décrit pas un état : ==il inscrit un passage dans le temps==. C'est un verbe d'événement déguisé, pour un lecteur français, en verbe d'existence.
+L'hébreu n'a pas besoin de verbe pour dire « est ». Il pose les mots côte à côte : *ʿāfāř ʾattāh* (עָפָר אַתָּה), « poussière, toi » (Genèse 3:19).
 
-## Devenir, et non être
+Quand *hāyāh* paraît, il apporte donc autre chose. Souvent, c'est ==un changement==. Suivi de la petite préposition *lə-*, il veut dire « devenir ». Au Jardin, l'**ʾīsh** et l'**ʾishshāh** « *deviennent un* **bāsār** **ʾèḥād** » (*wə-hāyū lə-vāsāř ʾèḥād* / וְהָיוּ לְבָשָׂר אֶחָד), Genèse 2:24.
 
-La construction la plus fréquente le montre sans discussion : *hāyāh* suivi de la particule *le-*.
+Parfois, c'est seulement ==un moment du passé==. « *L'***ʾèřèts** *était* thohū wā-vohū » (*hāyəthāh* / הָיְתָה), Genèse 1:2 : le verbe dit seulement comment étaient les choses. De même pour le serpent, qui « *était* » plus rusé que les autres bêtes (Genèse 3:1). Ici, « être » est une bonne traduction.
 
-En *Genèse* 2:7, quand le souffle entre dans les narines, le texte ne dit pas que l'**ʾĀdām** ==est== un **nèfèsh** vivant. Il dit *wa-yəhī lə-nèfèsh ḥayyāh* — ==il le devint==. Il y a un avant et un après, et le verbe est la charnière entre les deux. Même chose en *Genèse* 2:24 : deux ne ==sont== pas un seul **bāsāř**, ils *hāyāh le* — ils ==le deviennent==. L'unité n'est pas un fait constaté, c'est ==quelque chose qui arrive==.
+## « Et il advint »
 
-Garde cette construction en tête : partout où tu la rencontres, le français dira « être » et l'hébreu aura dit « passer à ».
+Une forme de ce verbe revient 782 fois : *wa-yəhī* (וַיְהִי), « et il advint ». Un conteur l'emploie pour ouvrir une scène ou faire avancer le temps. « Et il advint, après ces choses… » On tourne la page.
 
-## Wa-yəhī — la charnière du récit
+Le premier récit de la Bible hébraïque avance à son rythme.
 
-Une seule forme de ce verbe paraît ==sept cent quatre-vingt-deux fois== dans le corpus hébreu : *wa-yəhī*, « et il advint ». Ce n'est pas un mot de contenu, c'est ==un mot d'articulation==. Il ouvre une scène, il marque qu'on passe d'un état de choses à un autre, il pose le pied du récit sur la marche suivante. Quand un narrateur veut dire *voici ce qui arriva alors*, il écrit ce mot-là.
+- « *Que la lumière advienne !* » (*yəhī ʾōř* / יְהִי אוֹר), et la lumière advint (Genèse 1:3).
+- « *Et il en fut ainsi* » (*wa-yəhī khén* / וַיְהִי כֵן), Genèse 1:7.
+- « *Il y eut un soir, il y eut un matin* » (*wa-yəhī ʿèřèv wa-yəhī voqèř* / וַיְהִי עֶרֶב וַיְהִי בֹקֶר), Genèse 1:5.
 
-Deux emplois de *Bə-řéʾshīth* 1 valent d'être tenus ensemble. Le premier est la formule d'accomplissement, *wa-yəhī-khén* : ce qui a été formulé ==advient et demeure==. Le second est le rythme des jours — *wa-yəhī ʿèřèv wa-yəhī voqèř*. Dans les deux cas, le même verbe dit que ==quelque chose a basculé==, jamais que quelque chose existait déjà.
+Chaque fois, quelque chose n'était pas là, et le voici.
 
-Et la formule la plus courte du corpus est de la même famille : *yəhī ʾōř*. On la traduit « que la lumière soit », et le français y met une existence. L'hébreu y met ==un avènement== : qu'elle advienne.
+## Au buisson
 
-## Le verbe dont le Nom est fait
+Moshèh demande quel nom donner à celui qui l'envoie. La réponse est faite de ce verbe, à la première personne : « *ʾÈhyèh ʾăshèř ʾèhyèh* » (אֶהְיֶה אֲשֶׁר אֶהְיֶה), Exode 3:14. On peut traduire « je suis qui je suis », ou « je serai qui je serai ». L'hébreu permet les deux.
 
-Il faut le dire, parce que c'est vrai et qu'un lecteur qui l'ignore passe à côté : ==le Nom divin est bâti sur ce verbe==. En *Exode* 3:14, ce qui est prononcé — *ʾèhyèh* — est ce verbe-ci, à la première personne.
+Au verset suivant vient le Nom, **YHWH**, dont le son rappelle le verbe. ==Le texte lui-même rapproche les deux.== Sur l'origine du Nom, les savants discutent encore.
 
-L'ONT ==ne tranche pas ici== ce que cela engage : *Exode* 3:1-15 et le rendu du Nom auront leur propre traitement, et c'est la décision la plus lourde du projet. Ce que cette fiche peut dire, et rien de plus : le mot que tu viens de toucher est ==celui-là même==, et ce n'est pas un verbe d'existence.
+## D'où nous le savons
 
-## Ce sur quoi cette fiche repose
-
-Les 135 emplois de *Genèse* 1-19, relevés sur le témoin. Les formes et les comptes viennent du texte, non d'un dictionnaire.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 3560 emplois et les 782 *wa-yəhī* y sont comptés un par un.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée הָיָה : arriver, se produire, devenir, être.
+- [*Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/141), éditée par Kautzsch et traduite par Cowley, paragraphe 141, lettres *g* et *i* : *hāyāh* garde souvent toute sa force, devenir, advenir, mais en Genèse 1:2 et 3:1 il ne fait que situer un état dans le passé, et il approche parfois du simple « être ».
 
 ## Formes
 

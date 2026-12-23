@@ -8,25 +8,45 @@
 
 ## Le shém
 
-De *pāthāh* (*pāthāh* / פָּתָה) — étendre, élargir, faire de la place. Le **shém** porte donc ==une dotation avant qu'elle ne soit prononcée==, et le corpus le souligne : le nom contient déjà ce que [[Noaḥ]] lui formulera plus tard — *qu'**ʾĔlohīm** élargisse ==Yèfèth==*. C'est un cas de figure que l'ONT relève quand il se présente : ==le nom précède la parole qui l'accomplit==. On l'a vu pour [[Hèvèl]], dont le nom disait la brièveté avant le récit ; ici il dit l'élargissement avant la dotation.
+[[Noaḥ]] joue sur ce nom quand il bénit son fils :
 
-## Le frère qui couvre
+> « *Qu'**ʾĔlohīm** mette au large Yèfèth.* » (*Genèse* 9:27)
 
-Il est ==le troisième des fils de [[Noaḥ]]==, avec [[Shem-fils-de-Noaḥ|Shém]] et [[Ḥām]].
+En hébreu, on entend deux fois presque le même son : *yaft ʾĔlohīm lə-Yèfèth* (*yaft ʾĔlohīm lə-Yèfèth* / יַפְתְּ אֱלֹהִים לְיֶפֶת). Le verbe, *pāthāh*, veut dire ici ==élargir, donner de l'espace==. C'est le seul endroit où l'hébreu l'emploie de cette façon.
 
-Son acte est un geste, et le texte le décrit avec soin. Quand [[Ḥām]] voit la nudité de leur père et le dit, ==Yèfèth== et [[Shem-fils-de-Noaḥ|Shém]] prennent un manteau, le posent sur leurs deux épaules, et ==marchent à reculons== pour couvrir sans voir.
+Ce jeu de mots n'est pas forcément l'origine du nom. Elle reste inconnue. On a pensé à *Iapetos*, un Titan des récits grecs, ou au nom que les Égyptiens donnaient aux Crétois.
 
-Le détail du dos tourné n'est pas un ornement. Il dit ==un refus délibéré de regarder==, dans une scène dont tout l'enjeu est ce qu'on voit et ce qu'on en fait.
+## Marcher à reculons
 
-## La dotation
+Son père est ivre, découvert dans sa tente. [[Ḥām]] l'a vu et l'a raconté dehors. Voici ce que font les deux autres :
 
-[[Noaḥ]] formule ensuite sur lui une parole qui joue de son **shém** : qu'**ʾĔlohīm** ==l'élargisse==, et qu'il demeure dans les tentes de [[Shem-fils-de-Noaḥ|Shém]]. L'hébreu de cette dernière phrase est ambigu — on ne sait pas avec certitude qui demeure dans les tentes de qui —, et l'ONT maintient l'ambiguïté plutôt que de la résoudre.
+> « [[Shem-fils-de-Noaḥ|Shém]] *et Yèfèth prirent le manteau, le mirent sur leurs deux épaules et marchèrent à reculons. Ils couvrirent la nudité de leur père, le visage tourné, et la nudité de leur père, ils ne la virent pas.* » (*Genèse* 9:23)
+
+Le texte ralentit. Il montre les épaules, les pas en arrière, le visage tourné. ==Ils ont tout fait pour ne pas voir.== Ils n'ont rien dit non plus.
+
+## Dans les tentes de Shém
+
+La bénédiction continue : « *et qu'il demeure dans les tentes de [[Shem-fils-de-Noaḥ|Shém]]* ». Qui, « il » ? L'hébreu ne le précise pas. Beaucoup lisent Yèfèth, qui serait accueilli chez son frère. D'autres lisent **ʾĔlohīm** : c'est ainsi que l'ont compris le livre des *Jubilés* et plusieurs sages juifs. ==L'ONT laisse les deux lectures ouvertes.==
+
+## L'aîné ou le dernier ?
+
+Dans les listes, il est toujours nommé le troisième. Mais *Genèse* 10:21 peut se lire de deux façons : [[Shem-fils-de-Noaḥ|Shém]], « le frère aîné de Yèfèth », ou « le frère de Yèfèth, l'aîné ». Les sages du *Bereshit Rabbah* en ont discuté, et ils ont conclu que Yèfèth était l'aîné.
+
+Ses sept fils ouvrent la table des nations. On y trouve [[Gomèř]], [[Māgōg]], [[Yāwān]] et [[Tūval]] (*Genèse* 10:2).
 
 ## Voir aussi
 
 Sa maison : [[Noaḥ]] son père, [[Shem-fils-de-Noaḥ|Shém]] et [[Ḥām]] ses frères.
 
-Ce que son **shém** touche : la dotation que son père lui formule, et la table des nations de *Bə-řéʾshīth* 10 où sa descendance s'étend.
+Ses fils : [[Gomèř]], [[Māgōg]], [[Yāwān]], [[Tūval]], [[Mèshèkh]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Son nom y paraît onze fois : neuf dans la *Genèse*, deux dans *1 Chroniques* 1.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée פָּתָה, pour le verbe de *Genèse* 9:27.
+- [*Encyclopaedia Judaica*, « Japheth »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/japheth), pour l'origine inconnue du nom et les rapprochements proposés.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 184 à 185, pour les deux lectures de « qu'il demeure ».
+- [*Bereshit Rabbah*, 37, 7](https://www.sefaria.org/Bereshit_Rabbah.37.7), pour la question de l'aîné.
 
 ## Formes
 

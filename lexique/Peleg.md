@@ -6,21 +6,41 @@
 
 ## Le shém
 
-De *pālag* (*pālag* / פָּלַג) — ==fendre en deux, diviser==, et aussi creuser un canal : séparer les eaux pour les conduire.
+(*Pèlèg* / פֶּלֶג). Le texte explique ce nom sur-le-champ : « *car en ses jours la terre fut partagée* » (*Genèse* 10:25). En hébreu, on entend le jeu : *Pèlèg*, et *nifləgāh*, « fut partagée ».
 
-## Ce que le corpus en fait
+Le même mot, *pèlèg*, désigne aussi ==un canal==, l'eau qu'on conduit d'un champ à l'autre. L'homme heureux du premier psaume est « *comme un arbre planté près des palgé māyim* », les canaux d'eau (*Psaume* 1:3). L'akkadien, la langue de [[Bāvèl]], disait *palgu*.
 
-Son **shém** ==anticipe l'événement==, et le texte le dit dans la même phrase : « *car en ses jours la Terre fut divisée* » — *nifləgāh hā-ʾāřèts*, la même racine.
+Partager la terre, conduire l'eau : ==c'est le même geste==. On ouvre une ligne dans le sol, et il y a désormais deux côtés.
 
-C'est un procédé que le corpus emploie plusieurs fois et qu'il faut savoir reconnaître : ==il nomme avant de raconter==. La division de *Bə-řéʾshīth* 11 — les langues confondues à [[Bāvèl]], les hommes dispersés — ==est déjà inscrite dans ce **shém**==, deux chapitres avant qu'elle arrive. Comme pour [[Hèvèl]] dont le nom disait la brièveté, comme pour [[Yafet|Yèfèth]] dont le nom portait la dotation à venir : ==le **shém** précède l'événement qui l'accomplit==.
+## Quel partage ?
 
-Et c'est par lui que passe la ligne. La branche qui mène à [[ʾAvřāhām]] est celle qui porte le nom de ==la division==.
+Le texte ne le dit pas. Trois lectures sont anciennes ou sérieuses :
+
+- ==la dispersion de [[Bāvèl]]==, racontée au chapitre suivant. Flavius Josèphe le comprenait ainsi : Pèlèg serait né quand les hommes se séparaient ;
+- ==un partage des terres== entre les fils de [[Noaḥ]]. C'est ce que raconte le livre des *Jubilés*, au chapitre 8 ;
+- ==la séparation des deux frères==. [[Yoqtān]] part vers l'Arabie, et la maison de Pèlèg reste au septentrion.
+
+On a même pensé qu'il s'agissait d'une région : un pays de canaux, dont le nom serait devenu celui d'un ancêtre.
+
+## Ce que le texte en fait
+
+Pèlèg vit deux cent trente-neuf ans, à peu près la moitié de son père [[ʿÉvèř]] (*Genèse* 11:16-19). Et la ligne passe par lui : [[Reʿu|Řəʿū]], [[Serug|Səřūg]], [[Nāḥōř]], [[Tèřaḥ]], puis [[ʾAvřām]].
+
+==La maison qui recevra la promesse descend de l'homme qui s'appelle « partage ».==
 
 ## Voir aussi
 
-Sa maison : [[ʿÉvèř]] son père, [[Yoqtān]] son frère ; sa ligne mène à [[ʾAvřāhām]].
+Sa maison : [[ʿÉvèř]] son père, [[Yoqtān]] son frère, [[Reʿu|Řəʿū]] son fils.
 
-Ce que son **shém** annonce : la dispersion de [[Bāvèl]] en *Bə-řéʾshīth* 11.
+La dispersion : [[Bāvèl]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. L'explication du nom, les années de l'homme, et le mot « canal » employé dix fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée פלג : partager, creuser un canal.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 220 : l'akkadien *palgu*, les différentes lectures du partage, et l'idée d'un pays de canaux.
+- [*Livre des Jubilés*, chapitre 8](https://www.pseudepigrapha.com/jubilees/8.htm), traduction anglaise de R. H. Charles : Pèlèg naît quand les fils de [[Noaḥ]] se partagent la terre.
+- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), premier siècle, dans la traduction anglaise de William Whiston : « *il naquit lors de la dispersion des nations* ».
 
 ## Source
 

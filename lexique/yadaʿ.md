@@ -8,23 +8,42 @@
 
 ## Ce que le mot dit
 
-*Yādaʿ* (יָדַע) est le verbe du ==connaître par participation==. Il donne la **daʿath**, et il en porte toute la charge. Le français a un seul verbe pour deux gestes que l'hébreu sépare. ==Savoir qu'une chose est== — un regard posé du dehors, une information reçue. Et ==être à l'intérieur de ce qu'on connaît==. *Yādaʿ* ne dit jamais le premier.
+*Yādaʿ* (יָדַע) est le verbe ==connaître==. Le français a deux verbes, *savoir* et *connaître*. On *sait* une date, on *connaît* quelqu'un. ==L'hébreu n'en a qu'un, et il lui fait faire tout le chemin== : de la simple information jusqu'à la vie partagée.
 
-## Le verset qui met tout le monde mal à l'aise
+Au début du chemin, il veut dire « savoir » :
 
-*Genèse* 4:1 : l'**ʾĀdām** ==yādaʿ== sa **ʾishshāh**, et elle conçut. Les traducteurs y ont vu une pudeur — un euphémisme pour ne pas dire l'acte. ==C'est l'inverse.== Le mot n'adoucit rien : il dit exactement ce qu'il veut dire.
+- « *Je sais que tu es belle à voir* », dit [[ʾAvram|ʾAvřām]] à [[Sarai|Sāřay]] (Genèse 12:11).
+- « *Je ne sais pas* », répond [[Qayin]] quand on lui demande où est son frère (Genèse 4:9).
 
-Ce qui se passe là est un connaître, et c'en est même ==le cas exemplaire== : deux êtres qui ne s'observent pas mais qui entrent l'un dans la réalité de l'autre. Si le français y entend une gêne, c'est parce que sa notion de connaissance a été vidée de toute participation.
+## Au bout du chemin
 
-## Ce que ça change à l'arbre
+« *Et l'**ʾĀdām** connut* [[Ḥawwah|Ḥawwāh]] *sa **ʾishshāh**, et elle conçut* » (Genèse 4:1).
 
-*ʿÉts ha-daʿath tōv wā-řāʿ* — l'arbre du connaître **tōv** et **řaʿ**. Si *yādaʿ* était « savoir », l'arbre offrirait une information : apprendre ce qui est bon et ce qui est mauvais. Mais alors la faute serait de s'instruire, ce qui n'a aucun sens dans ce corpus.
+On dit souvent que c'est une façon pudique de parler. Peut-être. Mais d'autres langues de la région font la même chose, l'akkadien par exemple, avec son verbe « apprendre, connaître ». L'ONT y entend plus qu'une pudeur : ==on connaît quelqu'un en partageant sa vie==, et l'union des corps en est un des lieux.
 
-Il offre autre chose. ==Une modalité==, pas un contenu : décider soi-même de l'ajustement des choses, depuis le dehors, au lieu d'y participer. Ce n'est pas la connaissance qui est en jeu — c'est ==la place d'où l'on connaît==.
+Le verbe n'est pas tendre par lui-même. À [[Sedom|Sədom]], les hommes qui entourent la maison veulent aussi « connaître » les visiteurs (Genèse 19:5), et c'est une violence.
 
-## Ce sur quoi cette fiche repose
+## Connaître, c'est aussi choisir
 
-*Genèse* 4:1 et 2:9 ; la fiche **daʿath**, qui donne le nom formé sur cette racine.
+**YHWH** dit d'[[ʾAvraham|ʾAvřāhām]] : « *je l'ai connu, afin qu'il ordonne à ses fils… de garder le chemin de **YHWH*** » (Genèse 18:19). Il dit à Yisřāʾél : « *vous seuls, je vous ai connus, parmi toutes les familles de l'**ʾădāmāh*** » (Amos 3:2). Il ne découvre pas leur existence. ==Il s'est lié à eux.==
+
+Et avant que Yiřməyāhū soit né : « *avant de te façonner dans le ventre, je t'ai connu* » (Jérémie 1:5).
+
+## Et l'arbre ?
+
+L'arbre du Jardin porte un nom formé sur ce verbe : la **daʿath**, la connaissance, de ce qui est **tōv** et de ce qui est **řaʿ** (Genèse 2:9). Si *yādaʿ* n'était que « savoir », l'arbre donnerait une leçon. L'ONT comprend qu'il donne davantage : ==faire soi-même l'expérience du verdict==, dire soi-même ce qui est tōv.
+
+Dès que le fruit est mangé, le verbe revient : « *et ils connurent qu'ils étaient nus* » (Genèse 3:7).
+
+## La plus belle réponse
+
+Devant la vallée pleine d'os, **YHWH** demande à Yəḥèzqéʾl si ces os peuvent revivre. Il ne dit ni oui ni non. Il dit : « ***ʾĂdonāy YHWH**, toi, tu connais* » (Ézéchiel 37:3).
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y paraît 945 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יָדַע : apprendre, savoir, distinguer, connaître une personne, s'unir à elle, choisir.
+- [*The Assyrian Dictionary* de l'université de Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume L, pages 53 à 55 : l'akkadien *lamādu*, « apprendre, comprendre », dit aussi l'union des corps, dans les textes anciens. Volume I/J, pages 20 et suivantes : *idû*, « savoir, connaître », est le parent de *yādaʿ*.
 
 ## Formes
 

@@ -10,18 +10,34 @@
 
 ## Le shém
 
-(*Shāwéh* / שָׁוֵה) dit ==la plaine==, l'espace égal. Le texte l'appelle ==la vallée de Shāwéh==, et précise : ==c'est la vallée du roi==.
+(*Shāwéh* / שָׁוֵה) — sans doute ==la plaine, le terrain égal==. Le mot vient d'une racine qui dit ce qui est plat, ce qui est au même niveau.
 
-## Ce que le corpus en fait
+Le texte ajoute son autre nom : « *la vallée de Shāwéh, c'est la vallée du roi* » (*Genèse* 14:17).
 
-C'est ==là que tout converge==, et le chapitre y place ses deux scènes décisives.
+## Deux rois viennent à sa rencontre
 
-[[ʾAvřāhām]] revient de la poursuite. Le roi de [[Sedom|Sədom]] sort à sa rencontre ==dans la vallée de Shāwéh==. Et [[Malkī-tsèdèq]], roi de [[Shālém]], y sort aussi — avec ==du pain et du vin== —, et il le dote au nom de **ʾÉl ʿÈlyōn**.
+[[ʾAvřāhām]] revient de loin. Il a poursuivi quatre rois, il a repris [[Lōt]] et tous les captifs. Le roi de [[Sedom|Sədom]] sort à sa rencontre dans cette vallée.
 
-Deux rois viennent au même endroit. ==L'un apporte, l'autre propose un partage.== [[ʾAvřāhām]] reçoit du premier, donne le dixième de tout, et ne prend rien du second.
+Et un autre roi arrive : [[Malkī-tsèdèq]], roi de [[Shālém]]. Il apporte ==du pain et du vin==. Il est **kohén** de **ʾÉl ʿÈlyōn**, et il dote [[ʾAvřāhām]] en son nom.
 
-Le corpus met les deux rencontres dans la même vallée et ne les commente pas. ==La disposition est le commentaire.==
+Puis le roi de [[Sedom|Sədom]] parle : donne-moi les gens, garde les biens. [[ʾAvřāhām]] refuse. Pas un fil, dit-il, pas une lanière de sandale (14:21-23).
+
+==D'un roi il accepte un repas, de l'autre il ne prend rien.== Entre les deux, il a donné le dixième de tout. Le texte place les deux scènes côte à côte et ne dit pas ce qu'il faut en penser. L'ONT lit : ==une plaine égale, et deux rois qui n'y pèsent pas le même poids==.
+
+## Où était-elle ?
+
+Près de la ville que l'on appelle aujourd'hui Jérusalem, sans doute. ʾAvshālōm, le fils de Dāwid, dressera un jour une pierre à son nom « *dans la vallée du roi* » (*2 Samuel* 18:18). Et Josèphe, un historien juif du premier siècle, place cette vallée à deux stades de la ville : moins d'un demi-kilomètre.
+
+Ne la confonds pas avec [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], un autre lieu, que le même chapitre nomme plus haut (14:5).
 
 ## Voir aussi
 
-Qui s'y rencontre : [[ʾAvřāhām]], [[Bèřaʿ]] roi de [[Sedom|Sədom]], et [[Malkī-tsèdèq]] roi de [[Shālém]].
+Qui s'y rencontre : [[ʾAvřāhām]], [[Bèřaʿ]] roi de [[Sedom|Sədom]], [[Malkī-tsèdèq]] roi de [[Shālém]].
+
+Ce que l'un d'eux y nomme : **ʾÉl ʿÈlyōn**. Ce qu'il est : un **kohén**.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour *Genèse* 14 et *2 Samuel* 18:18.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שָׁוֵה : « *plaine, terrain plat* ».
+- [Flavius Josèphe, *Antiquités judaïques*](https://www.gutenberg.org/ebooks/2848), traduction de William Whiston, livre I, chapitre 10, pour la rencontre dans la « vallée du roi », et livre VII, chapitre 10, pour la distance.

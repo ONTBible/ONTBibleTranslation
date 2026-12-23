@@ -5,21 +5,49 @@
 *ʿa-ŘÉL* — on appuie sur *ŘÉL*.
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Ce que le mot dit
+## Un arbre de trois ans
 
-Celui dont l'**ʿořlāh** n'a pas été retirée. Le mot ne décrit pas un défaut ni une souillure : il décrit un état — ==encore couvert, pas encore ouvert==.
+Tu entres dans le pays. Tu plantes un figuier, une vigne. L'année suivante, il y a des fruits, et tu n'as pas le droit d'y toucher.
 
-Il faut y résister à notre première lecture, qui en ferait aussitôt une frontière entre les peuples : d'un côté ceux qui portent le signe, de l'autre les étrangers. Le corpus fait précisément l'inverse, et c'est ce qui rend le mot intéressant.
+« *Trois ans, ils seront pour vous* ʿăřélīm, *on n'en mangera pas* » (*Lévitique* 19:23). La quatrième année, les fruits sont **qodèsh**, ils vont à **YHWH**. La cinquième, tu manges.
 
-Car il l'emploie ==contre les siens==. Les **nəvīʾīm** parlent d'hommes ==**ʿāřél**== (*ʿāřél* / עָרֵל) du cœur : des gens qui portent le signe dans la chair, qui sont de la lignée, qui font ce qu'il faut faire — et dont le cœur est resté fermé. Le reproche ne vise pas les nations, il vise ceux qui se croyaient couverts par leur appartenance.
+Un arbre **ʿāřél** ! Voilà qui surprend, car le mot désigne d'ordinaire un homme : ==celui qui n'est pas circoncis==, celui qui a encore sa **ʿořlāh**, son prépuce. L'arbre aide à comprendre. Il n'est pas mauvais. Il est là, il porte, et ==il n'est pas encore à prendre==.
 
-==Moshèh== s'en sert même pour lui-même. Envoyé parler devant Pařʿoh, il objecte qu'il est ==**ʿāřél**== des lèvres : sa parole ne s'ouvre pas, elle reste prise. Ce n'est pas un aveu de faute, c'est un constat d'empêchement.
+## Celui du dehors
 
-Ce qui montre la vraie logique du mot. Ce qui est ==**ʿāřél**== n'est ni mauvais ni impur : c'est ==entier et indisponible==, comme un fruit qui est là sur la branche et qu'on ne peut pas encore cueillir. Le retrait de l'**ʿořlāh** est donc une ==ouverture== — ce qui était fermé devient utilisable pour ce à quoi il est destiné : la chair pour la descendance, le cœur pour l'écoute, les lèvres pour la parole.
+Le plus souvent, le mot trace une frontière. Le descendant d'[[ʾAvraham|ʾAvřāhām]] qui reste **ʿāřél** est retranché de son peuple : il a rompu la **bəřīth** (*Genèse* 17:14). L'homme **ʿāřél** ne mange pas la Pâque (*Exode* 12:48).
 
-Et cela explique pourquoi la **mīlāh** du cœur peut être demandée à des hommes déjà marqués dans la chair. Si le geste n'était qu'une coupe identitaire, la demande serait absurde. Comme c'est une ouverture, elle a un sens partout.
+C'est aussi un mot que l'on jette à la figure de l'ennemi. Dāwid regarde le géant qui défie l'armée : « *Qui est ce **ʿāřél** de [[Pelishtim|Pəlishtī]], pour avoir insulté les lignes de l'**ʾĔlohīm** vivant ?* » (*1 Samuel* 17:26)
+
+Ésaïe met le mot à côté de l'impur : dans la ville **qodèsh** n'entreront plus « *ni **ʿāřél**, ni* tāméʾ » (*Ésaïe* 52:1).
+
+## Des lèvres, une oreille, un cœur
+
+Mais la Bible ne s'arrête pas à la chair. Elle emploie le mot pour ==tout ce qui est fermé==.
+
+- Les lèvres. [[Mosheh|Moshèh]] doit parler à [[Parʿoh|Pařʿoh]]. Il objecte qu'il est « **ʿāřél** *des lèvres* » (*Exode* 6:12). Sa parole ne sort pas.
+- L'oreille. « *Leur oreille est* ʿăřélāh, *ils ne peuvent pas écouter* » (*Jérémie* 6:10).
+- Le cœur. *Lévitique* 26:41 parle d'un **lév** **ʿāřél** qui finit par se courber.
+
+Et c'est là que le mot se retourne. Jérémie fait la liste des peuples voisins, et il y glisse le sien. Puis il conclut : tous les **gōyim** sont *ʿăřélīm*, et « *toute la maison de Yisřāʾél est **ʿāřél** de cœur* » (*Jérémie* 9:25 ; 9:26). ==Ceux qui portaient le signe se croyaient dedans.==
+
+## Ouvrir
+
+Que faire d'un cœur fermé ? Le *Deutéronome* reprend le geste de la **mīlāh** : « *Vous circoncirez la **ʿořlāh** de votre **lév*** » (*Deutéronome* 10:16). Plus loin, c'est **YHWH** lui-même qui le fera (*Deutéronome* 30:6).
+
+L'ONT lit donc ce mot comme l'image d'==une chose encore couverte==. L'enlever, c'est rendre la chair à la **bəřīth**, l'oreille à l'écoute, les lèvres à la parole.
+
+## Voir aussi
+
+**ʿořlāh**, ce qui couvre. **mīlāh**, le geste qui l'enlève. **bəřīth**, dont il est le signe.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 35 fois, dont 16 dans *Ézéchiel*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עָרֵל : non circoncis ; puis, au figuré, les lèvres, l'oreille, le cœur, et l'arbre fruitier.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée ערל : l'arabe *ʾaghral*, qui veut dire aussi non circoncis.
 
 ## Source
 

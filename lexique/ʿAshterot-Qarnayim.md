@@ -14,19 +14,33 @@
 
 ## Le shém
 
-(*ʿAshtəřoth qařnayim* / עַשְׁתְּרֹת קַרְנַיִם). Un nom composé : ==ʿAshtāřōth== — la déesse Ashtart, qu'on retrouve partout au Levant — et *qařnayim*, ==les deux cornes==. ==Ashtart des deux cornes== : le nom d'un lieu porte celui d'une divinité et son attribut.
+(*ʿAshtəřoth Qařnayim* / עַשְׁתְּרֹת קַרְנַיִם). Le premier mot est le nom d'une déesse du pays, ʿAshtart, au pluriel. Le second est un duel, la forme que l'hébreu emploie pour ce qui va par deux : ==les deux cornes==.
 
-## Ce que le corpus en fait
+Une déesse à cornes ? Un auteur phénicien, Philon de Byblos, raconte justement qu'elle posa sur sa tête ==une tête de taureau, comme signe de sa royauté==. L'image va bien avec le nom. Le verset, lui, n'explique rien.
 
-C'est le premier lieu frappé par la coalition, et il est en Transjordanie.
+On peut aussi comprendre le nom autrement : ʿAshtəřoth *près de* Qařnayim, deux villes voisines. La vieille traduction grecque sépare les deux, « *à Astaroth et à Karnaïn* », et *Amos* 6:13 semble connaître une ville nommée Qařnayim tout court. ==On ne sait pas trancher.==
 
-Ce que ce **shém** montre, sans que le corpus le commente, est ==l'état religieux du pays==. Les villes portent les noms des dieux qu'on y sert, et le texte les nomme ==sans polémique== — il ne les corrige pas, il ne les évite pas. C'est la même sobriété que pour [[Hădōřām]] chez [[Yoqtān]] : ==le corpus enregistre le monde tel qu'il est nommé==, et réserve sa polémique aux endroits qui comptent, comme *Bab-ilim* devenu [[Bāvèl]].
+## Le premier coup
+
+C'est ici que la guerre des rois commence, à l'orient du lac de Galilée. La coalition frappe les **řəfāʾīm**, un peuple dont on se souvenait comme de géants (*Genèse* 14:5).
+
+Le lieu reviendra. Dans *Deutéronome* 1:4, une ville nommée ʿAshtāřōth est celle où habite ʿŌg, roi du Bāshān. Et ʿŌg est, dit *Deutéronome* 3:11, « *le seul resté du reste des **řəfāʾīm*** ». ==Le même peuple, et presque le même nom de lieu, d'un livre à l'autre.==
+
+Ici, le texte écrit le nom de la déesse sans un mot de reproche : c'est une adresse, il la donne. Ailleurs, il parle autrement. « *Ôtez les ʿAshtāřōth du milieu de vous* », dit Shəmūʾél au peuple (*1 Samuel* 7:3).
 
 ## Voir aussi
 
-Ce qui s'y passe : la défaite des **řəfāʾīm**.
+Ceux qui y sont frappés : les **řəfāʾīm**.
 
-Les autres étapes : [[Hām]], [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], [[Séʿīř]], [[ʾÉl Pāʾřān]].
+Les étapes suivantes : [[Hām]], [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], [[Séʿīř]], [[ʾÉl Pāʾřān]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom double y paraît une seule fois, en *Genèse* 14:5.
+- [Eusèbe de Césarée, *Préparation évangélique*, I, 10](https://www.tertullian.org/fathers/eusebius_pe_01_book1.htm), traduction anglaise : l'extrait de Philon de Byblos sur Astarté et la tête de taureau.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 261-262 : une ville ou deux, et les sites proposés à l'orient du lac.
+- [Eusèbe de Césarée et Jérôme, *Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm), quatrième siècle, traduction anglaise, aux noms *Astaroth* et *Karnaïm* : deux lieux distincts.
+- [La Septante, *Genèse*](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82), la vieille traduction grecque, au verset 14:5.
 
 ## Source
 

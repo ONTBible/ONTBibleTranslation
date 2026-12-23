@@ -5,24 +5,34 @@
 *se-VA* — on appuie sur *VA*.
 
 - *se* : un *e* très bref, presque avalé.
-- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
 ## Le shém
 
-(*Səvāʾ* / סְבָא) désigne des ==peuples de l'Arabie du Sud ou de l'Afrique orientale== — les deux rives de la mer Rouge, que le monde antique ne séparait pas nettement. À ne pas confondre avec [[Shevaʾ|Shəvāʾ]], son voisin dans la même lignée et dans la même région : ==deux **shém** proches, deux peuples distincts==, et le corpus les tient séparés.
+(*Səvāʾ* / סְבָא) est le premier fils de [[Koush|Kūsh]]. C'est un peuple du midi, sans doute sur ==la rive africaine de la mer Rouge==. Le géographe grec Strabon y connaît un port appelé *Saba*. Flavius Josèphe, lui, pensait à Méroé, plus haut sur le Nil.
 
-## Ce que le corpus en fait
+Ne le confonds pas avec [[Shevaʾ|Shəvāʾ]]. En hébreu, la première lettre change : ס, un *s*, pour l'un ; שׁ, un *sh*, pour l'autre. Un même verset les nomme tous les deux.
 
-Il revient dans un texte qui change son statut. *Psaumes* 72:10 : ==les rois de [[Shevaʾ|Shəvāʾ]] et de Səvāʾ apporteront leurs présents== — au roi de la vision, celui dont le règne va d'une mer à l'autre. Un peuple de la table des nations se retrouve donc ==nommé dans la restauration royale universelle==. Non pas soumis, non pas jugé : ==apportant==. La lignée de [[Koush|Kūsh]], que le chapitre range du côté de la fécondité et du commerce, est présente dans l'eschatologie davidique avec ce qu'elle a — ses richesses.
+## Des gens de haute taille
 
-C'est une chose que la table des nations rend possible et qu'on manque souvent : ==elle nomme les peuples pour qu'ils puissent revenir==.
+Ce verset est *Psaumes* 72:10. Il parle d'un roi juste, qui sauve le pauvre : « *les rois de* [[Shevaʾ|Shəvāʾ]] *et de Səvāʾ présenteront un don* ». Ils viennent les mains pleines.
+
+*Ésaïe* les nomme deux fois. En 43:3, **YHWH** dit à Yisřāʾél : « *j'ai donné Mitsřayim pour ta rançon, Kūsh et Səvāʾ à ta place* ». En 45:14, on les voit enfin : « *les Səvāʾīm, hommes de haute taille* ».
+
+==Chez *Ésaïe*, les deux fois, l'Égypte et [[Koush|Kūsh]] sont nommés avec lui.== C'est une bonne raison de chercher ce peuple en Afrique.
 
 ## Voir aussi
 
-Sa maison : [[Koush|Kūsh]] son père, [[Ḥām]] son grand-père ; ses frères [[Ḥăwīlāh]], [[Savtāʾ]], [[Raʿamah|Řaʿmāh]], [[Savtekhaʾ|Savtəkhāʾ]].
+Sa maison : [[Koush|Kūsh]] son père, [[Ḥam|Ḥām]] son grand-père ; ses frères [[Ḥawilah|Ḥăwīlāh]], [[Savtaʾ|Savtāʾ]], [[Raʿamah|Řaʿmāh]] et [[Savtekhaʾ|Savtəkhāʾ]].
 
-Le **shém** voisin : [[Shevaʾ|Shəvāʾ]], avec qui il paraît dans les *Təhillīm*.
+Le nom qui lui ressemble : [[Shevaʾ|Shəvāʾ]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quatre fois, et les *Səvāʾīm* une fois, en *Ésaïe* 45:14.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée סְבָא : probablement le port de Saba, sur la côte africaine de la mer Rouge, d'après Strabon XVI, 4 ; et l'avis de Josèphe pour Méroé.
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seba.html), éd. James Orr, 1939, à l'article « Seba » : les mêmes indices.
 
 ## Source
 

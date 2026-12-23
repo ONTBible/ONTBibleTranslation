@@ -4,21 +4,50 @@
 
 *řa-ʾA* — on appuie sur *ʾA*.
 
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
-- *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Ce que le mot dit
+## Le regard qui vérifie
 
-Sept fois dans le premier chapitre, **ʾĔlohīm** ==řāʾāh== (*řāʾāh* / רָאָה). On traduit « il vit », et le lecteur imagine un regard admiratif posé sur un beau paysage. Le verbe travaille autrement. C'est ==le regard du maître d'œuvre== — celui qui parcourt le chantier à la fin de la journée, qui vérifie un aplomb, qui met la main sur un joint. On ne contemple pas : ==on inspecte==.
+Un artisan pose son outil. Il recule d'un pas et il regarde ce qu'il vient de faire. Est-ce que cela tient ?
 
-D'où ce qui suit invariablement : **ʾĔlohīm** ==řāʾāh== que c'était **tōv** — c'est-à-dire *ajusté à sa destination*. Ce n'est pas un compliment adressé à son propre ouvrage, c'est un ==constat de conformité==. L'ONT rend le verbe par ==examiner== pour cette raison : le mot garde le geste de vérification que « voir » a perdu.
+Sept fois, dans le premier chapitre, **ʾĔlohīm** fait ce geste : *wa-yařʾ*, « *et **ʾĔlohīm** vit que c'était* **tōv** » (*Genèse* 1:10). Le verbe est *řāʾāh* (רָאָה), ==voir==. C'est le verbe le plus simple pour les yeux, et il paraît plus de mille trois cents fois.
 
-C'est aussi ce qui donne son poids à l'endroit où le verbe manque. Après le sixième jour, tout a été examiné et déclaré **tōv** — puis **YHWH** **ʾĔlohīm** dit ==loʾ tōv== que l'**ʾĀdām** soit seul. Rien n'a été mal fait : l'inspection relève ==une incomplétude==, et le chapitre suivant y répond.
+L'ONT le rend ici par ==examiner==. Le verbe hébreu ne l'impose pas. Mais la phrase le demande, car ==ce regard finit chaque fois par un jugement==.
 
-Le verbe porte encore autre chose, que le corpus exploite. ==Řāʾāh== veut aussi dire ==regarder vers==, se tourner vers quelqu'un — et c'est ce verbe qui décrit ce que **YHWH** fait envers ==Hèvèl== et sa **minḥāh**, et ne fait pas envers ==Qayin==. Non pas qu'il ait *vu* l'un et pas l'autre : il s'est ==tourné vers==, et c'est une affaire d'orientation, comme pour les **pānīm**.
+Puis vient une phrase inattendue. « Loʾ **tōv** *que l'**ʾādām** soit seul* » (*Genèse* 2:18). Après sept « bon », le premier « pas bon ».
 
-Enfin, c'est de cette racine que vient le nom que donne ==Hāgāř== — **ʾÉl Řŏʾī**, l'**ʾÉl** qui me voit. Une esclave sans droits, seule dans un désert, nomme celui qui ==s'est tourné vers elle==. Le verbe de l'inspection du chantier et celui du regard qui trouve quelqu'un sont le même.
+## Celle que personne ne voyait
+
+[[Hagar|Hāgāř]] est servante, étrangère, enceinte. Elle a fui dans le désert. Quelqu'un la trouve près d'une source et l'appelle par son nom.
+
+Alors elle donne un nom à **YHWH** : « *Tu es* **ʾÉl Řŏʾī** » (*Genèse* 16:13). On peut comprendre : le Dieu qui me voit. ==Avant elle, aucun récit de la Bible ne montre quelqu'un donner un nom à Dieu.== Et elle le nomme d'après un regard.
+
+## Voir, et s'en occuper
+
+En hébreu, celui qui voit agit souvent. [[ʾAvraham|ʾAvřāhām]] monte avec son fils et le bois. « *Où est l'agneau ?* » Il répond : « **ʾĔlohīm** *verra pour lui l'agneau, mon fils* » (*Genèse* 22:8). Il y pourvoira. Et le lieu en garde le nom : « **YHWH** *verra* » (22:14).
+
+Au buisson, [[Mosheh|Moshèh]] entend la même chose : « *Voir, j'ai vu la **ʿŏnī** de mon peuple* » (*Exode* 3:7). La phrase suivante est : je descends.
+
+## Se laisser voir
+
+Le verbe a une forme qui veut dire ==être vu, se montrer==. C'est elle qui dit comment **YHWH** vient à [[ʾAvram|ʾAvřām]] : « **YHWH** *se laissa voir à* [[ʾAvram|ʾAvřām]] » (*Genèse* 12:7).
+
+==L'homme n'a pas percé un secret. On s'est montré à lui.==
+
+## Ce que voit l'homme
+
+Shəmūʾél cherche un roi. Il voit un garçon grand et beau, et il croit l'avoir trouvé. « *Ce n'est pas ce que voit l'**ʾādām**. L'**ʾādām** voit ce qui est devant les yeux, et **YHWH** voit le* **lévāv** » (*1 Samuel* 16:7).
+
+## Voir aussi
+
+**tōv**, ce que le regard constate. **ʾÉl Řŏʾī**, le nom donné par [[Hagar|Hāgāř]]. **řoʾèh**, le voyant, qui tient son titre de ce verbe. **ḥozèh**, l'autre mot de la vision.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le verbe y paraît 1 305 fois. Les sept examens sont en *Genèse* 1:4, 10, 12, 18, 21, 25 et 31.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée רָאָה : voir, regarder, examiner ; pourvoir, en *Genèse* 22:8 ; et à la forme passive, paraître, se montrer.
 
 ## Formes
 

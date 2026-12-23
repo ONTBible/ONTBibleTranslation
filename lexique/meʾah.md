@@ -7,31 +7,37 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Cent, et rien d'autre
+## Le compte d'une vie
 
-C'est un nombre. Il ne cache pas de concept, il ne porte pas de charge — il compte. Ce qu'il faut en savoir tient en un fait : ==il n'a pas de genre==. Le témoin le classe comme commun, et il va aussi bien avec un nom masculin qu'avec un nom féminin, sans changer de forme. C'est une exception dans le système — cinq et sept, ses voisins, ont deux formes et doivent choisir.
+[[Sarah|Sāřāh]] vient de mourir. Le français écrit : elle vécut cent vingt-sept ans. L'hébreu, lui, déplie les pièces une par une :
 
-## Le pluriel et le duel
+> « *Cent ans, et vingt ans, et sept ans* » (Genèse 23:1)
 
-*méʾōth* est le pluriel : des centaines. Le corpus l'emploie à chaque page des généalogies de *Bə-řéʾshīth* 5 — *neuf cents ans*, *huit cents ans*.
+Le mot « an » revient trois fois, et le total n'est écrit nulle part. *Méʾāh* (מֵאָה), c'est ==cent==.
 
-*māʾthayim* est ==le duel== : deux cents. L'hébreu a une forme grammaticale réservée aux paires, et cent la prend pour dire son double. Le mot ne ressemble plus du tout à *méʾāh* ; ==c'est pourtant lui==. Un lecteur qui ne le sait pas passe à côté sans rien voir.
+## Un mot qui ne s'accorde pas
 
-## L'hébreu ne fait pas l'addition
+En hébreu, les petits nombres changent d'habit selon que le nom compté est masculin ou féminin. Cinq et sept ont deux formes, et il faut choisir. *Méʾāh* n'en a qu'une. Elle va avec tous les noms.
 
-*Bə-řéʾshīth* 23 ouvre sur la vie de [[Sāřāh]]. Le français dit : cent vingt-sept ans. L'hébreu dit :
+En revanche, elle change selon la quantité :
 
-> « *==méʾāh== shānāh w-==ʿèsřīm== shānāh w-==shèvaʿ== shānīm* »
+- *méʾāh*, cent ;
+- *māʾthayim*, deux cents, avec la terminaison que l'hébreu réserve aux paires ;
+- *méʾōth*, des centaines.
 
-Cent ans, et vingt ans, et sept ans. ==Le mot « ans » revient trois fois==, une fois par nombre, et le total n'est écrit nulle part. Le corpus donne ==les pièces==, et laisse la somme à qui compte — ce qui est la règle des généalogies de *Bə-řéʾshīth*.
+On rencontre surtout la dernière dans la liste des pères d'avant les eaux : « *huit cents ans* », « *neuf cents ans* » (Genèse 5:4-5).
 
-## Ce que cent pèse dans un récit
+## Cent, quand on n'y croit pas
 
-Il n'est pas toujours une quantité. [[ʾAvřāhām]] tombe sur sa face et rit, et ce qu'il se formule est ceci :
+Un nombre peut aussi dire l'étonnement. [[ʾAvraham|ʾAvřāhām]] rit, et pense : « *à un homme de cent ans, un enfant naîtrait-il ?* » (Genèse 17:17). Cent est ici le chiffre de l'impossible. Quatre chapitres plus loin, l'enfant est né, et le texte répète le nombre : son père avait bien cent ans (Genèse 21:5).
 
-> « *à un fils de ==méʾāh== shānāh, un enfant naîtra-t-il ?* »
+Il peut dire enfin la récolte inespérée. [[Yitsḥaq|Yitsḥāq]] sème une année de famine, et il trouve « méʾāh shəʿāřīm », cent mesures pour une (Genèse 26:12).
 
-Le nombre n'est pas là pour mesurer un âge — il est là pour ==mesurer une impossibilité==. C'est l'argument entier de sa phrase, et il tient dans un chiffre.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nombre y paraît 578 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מֵאָה : un nom féminin, employé sous la même forme devant les noms des deux genres ; le duel et le pluriel ; le mot se lit déjà sur la stèle de Mésha, roi de [[Moʾav|Mōʾāv]], et dans l'inscription du tunnel de Siloé, à Yəřūshālayim.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מֵאָה : le même nombre en phénicien, en ougaritique, en arabe et en akkadien.
 
 ## Formes
 

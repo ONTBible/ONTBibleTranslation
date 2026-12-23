@@ -6,106 +6,49 @@
 
 Le texte l'écrit souvent כָּל, avec le signe qui note d'ordinaire un *a* : ici ce signe se dit *o*.
 
-## Ce n'est pas un adjectif
+## Un petit mot qui est un nom
 
-Voici la première chose à défaire, et tout le reste en dépend.
+En français, « tout » se glisse devant un nom et personne n'y fait attention. En hébreu, *kol* (כֹּל) est ==un vrai nom==. Il veut dire *la totalité*, et il s'appuie sur le mot qui suit, comme dans « le troupeau de » ou « la maison de » :
 
-Le français « tout » est un ==déterminant== : il se range devant un nom, il
-s'accorde avec lui, et il ne pèse rien — on le dit sans y penser. *Kol* est ==un nom==. Un nom qui signifie *la totalité*, et qui se place devant
-un autre nom ==en état construit==, comme on dirait « le troupeau de » ou « la
-maison de ».
+- *kol hā-ʾāřèts*, la totalité de la terre ;
+- *kol bāsāř*, la totalité de la **bāsāř** ;
+- *kol yəmé ḥayyèkhā*, la totalité des jours de ta vie.
 
-    kol hā-ʾāřèts     la totalité de la Terre
-    kol-basar         la totalité de la chair
-    kol yəmé ḥayyèkhā  la totalité des jours de ta vie
+C'est un des mots les plus fréquents de la Bible : plus de 5 400 emplois. ==Chaque fois, il rassemble.==
 
-Ce n'est pas une subtilité de grammairien. Cela veut dire que, chaque fois que
-le corpus écrit *kol*, ==il pose une chose== — un ensemble considéré comme un
-bloc — et non une simple insistance.
+## Tout, ou chaque
 
-## « Tout » et « chaque » sont le même mot
+Le même mot dit « tout » et « chaque ». En général, on les reconnaît à ce qui suit :
 
-Et l'hébreu ne choisit pas entre les deux.
+- si le nom est précis, *kol* veut dire ==tout== : *kol hā-ʾāřèts*, « toute la terre » ;
+- s'il ne l'est pas, *kol* veut dire ==chaque== ou ==n'importe quel==.
 
-*Kol-bāsāř* est ==toute chair== — l'ensemble du vivant pris comme un seul
-corps — et ==chaque chair== — chaque bête, chaque **ʾīsh**, un par un. La
-langue ne dispose pas de deux mots, donc elle ne tranche pas ; et l'ONT ne
-tranche pas à sa place. Le corpus verrouillé le dit déjà, dans sa glose de *Bə-řéʾshīth* 6 :
+Il reste des cas où les deux se touchent. *Kol bāsāř*, « toute **bāsāř** », veut dire tous les vivants, et aussi chaque vivant. L'expression revient ==treize fois== entre les chapitres 6 et 9 de la Genèse. Toute **bāsāř** s'est corrompue ; toute **bāsāř** va périr ; la **Bəřīth** est dressée avec toute **bāsāř**. ==Hommes et bêtes sont pris dans le même mot, du début à la fin.==
 
-> « kol-basar *— ==toute chair==, et l'expression ==ne trie pas== : elle met
-> l'humanité et les bêtes dans le même mot.* »
+## Tout seul, à la fin d'une phrase
 
-Retenez la conséquence. Quand la corruption est déclarée sur *kol-bāsāř*, puis
-la destruction annoncée sur *kol-bāsāř*, puis la **Bəřīth** posée avec *kol
-bāsāř*, ==ce n'est pas une figure de style qui revient== : c'est le même
-substantif, et il désigne à chaque fois le même bloc — sans qu'on puisse
-décider s'il faut le lire comme un ensemble ou comme une distribution.
+Le plus souvent, *kol* s'appuie sur un autre mot. Parfois, il se tient seul. Après les eaux, **ʾĔlohīm** donne à l'homme de quoi manger, et la phrase s'achève ainsi : « *comme l'herbe verte, je vous donne tout* » (Genèse 9:3).
 
-## Deux formes, et elles ne disent pas la même chose
+Et le livre de Qohèlèth s'ouvre sur ce mot, avec l'article : *ha-kol hāvèl*, « *le tout est buée* » (Ecclésiaste 1:2).
 
-Le corpus écrit tantôt כָּל, tantôt כֹּל. Ce ne sont pas deux orthographes :
-ce sont ==l'état construit et l'état absolu== d'un même nom, comme pour
-n'importe quel nom hébreu.
+## Dire « aucun »
 
-    כָּל   construit, devant un autre nom     131 fois
-    כֹּל   absolu, debout tout seul             37 fois
+L'hébreu dit souvent « aucun » en niant *kol*. **ʾĔlohīm** promet : *loʾ yikkāřéth kol bāsāř*, mot à mot « *ne sera pas retranchée toute **bāsāř*** », c'est-à-dire « *plus aucune **bāsāř** ne sera retranchée par les eaux du **mabbūl*** » (Genèse 9:11).
 
-L'absolu se traduit alors par « le tout », « l'ensemble », et il a du poids
-parce qu'il n'a rien devant lui. Regardez comment *Bə-řéʾshīth* 8 clôt la
-concession alimentaire faite après le **mabbūl** :
+Le serpent joue sur ce tour. Il demande : « ***ʾĔlohīm** a-t-il vraiment dit : vous ne mangerez pas de kol arbre du jardin ?* » (Genèse 3:1). D'ordinaire, la phrase veut dire « d'aucun arbre ». Mais on peut l'entendre aussi comme « pas de tous », et là, ce serait presque vrai. ==La question est tordue dès le départ.== C'est ainsi que l'ONT l'entend.
 
-> « *comme la verdure des herbes, je vous ai donné* ==ʾèth kol==. »
+## Tout ce qu'il avait fait
 
-Le verset se ferme sur ce mot nu. Pas « toutes choses » : ==le tout==. La
-forme absolue tombe comme un poing.
+*Kol ʾăshèř*, « tout ce que », rassemble une œuvre entière sous un seul regard. La première page de la Bible finit là : « *et **ʾĔlohīm** examina tout ce qu'il avait fait, et voilà : **tōv məʾod*** » (Genèse 1:31).
 
-## Kol et la négation : la façon hébraïque de dire « aucun »
+Jusque-là, il regardait une chose après l'autre. ==Il fallait ce petit mot pour qu'elles deviennent un monde.==
 
-L'hébreu n'a pas de mot pour « aucun ». Il prend *kol* et il le nie. *Bə-řéʾshīth* 8, la **Bəřīth** noachide :
+## D'où nous le savons
 
-> « *wə-loʾ yikkāřéth kol bāsāř ʿōd mī-mé ha-mabbūl* »
-
-Mot à mot : « *et ne sera pas retranchée ==la totalité de la chair== encore, par
-les eaux du **mabbūl*** ». Le français doit écrire « aucune chair ne sera plus
-retranchée », et ==il déplace la négation== : chez lui, elle distribue, elle
-tombe sur chaque chair prise à part ; en hébreu, ==elle porte sur le bloc
-entier==. C'est une différence réelle et elle se sent : la promesse hébraïque ne dit pas
-qu'aucun individu ne périra — elle dit que ==la totalité ne sera plus
-retranchée==. Voir la fiche de *loʾ*.
-
-## Kol ʾăshèř — la façon de totaliser un acte
-
-Le dernier emploi à connaître est une soudure : *kol ʾăshèř*, « la totalité de
-ce que ». C'est par elle que le corpus embrasse une œuvre d'un seul regard. Le récit
-d'ouverture s'y achève :
-
-> « ***ʾĔlohīm** examina* ==ʾèth kol ʾăshèř ʿāsāh== *— et voilà, **tōv məʾod**.* »
-
-Le regard ne porte pas sur les créatures une à une. Il porte sur ==un objet
-unique== que la langue vient de constituer : le-tout-ce-qu'il-a-mis-en-place.
-Sans *kol*, il n'y aurait pas de cosmos à inspecter — seulement une suite de
-choses. Voir la fiche de *ʾăshèř*.
-
-## Ce que « tout » perd
-
-==Le corps.== « Tout » est un petit mot qu'on glisse ; *kol* est un nom qui
-occupe la place d'un nom.
-
-==L'indécision.== Le français force à choisir entre « tout » et « chaque ».
-L'hébreu ne l'a jamais fait.
-
-==La totalisation.== *Kol* ne renforce pas ce qui suit : il en ==fabrique un
-ensemble==, et c'est cet ensemble-là qui devient sujet, objet, ou partie d'une
-**bəřīth**.
-
-## Ce sur quoi cette fiche repose
-
-Les cent soixante-dix occurrences du corpus écrit, relevées au témoin : cent
-trente et une à l'état construit, trente-sept à l'état absolu, et deux formes
-suffixées — *kullāh*, *lə-khullām*. Les treize *kol-bāsāř* de *Bə-řéʾshīth* 6 à
-*Bə-řéʾshīth* 8, la clôture de *Bə-řéʾshīth* 8 sur *ʾèth kol*, la négation totalisante
-de la **Bəřīth** noachide, et le *kol ʾăshèř ʿāsāh* de *Bə-řéʾshīth* 1. La glose
-citée est celle de *Bə-řéʾshīth* 6, verrouillée.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 5 412 fois. Les treize *kol bāsāř* du récit des eaux y ont été comptés.
+- [Wilhelm Gesenius et Emil Kautzsch, *Hebrew Grammar*, traduction d'Arthur Cowley, 1909](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/127._The_Noun_determined_by_a_following_Determinate_Genitive), chapitre 127 : *kol* est un nom, « l'ensemble » ; il explique quand il veut dire « tout » et quand il veut dire « chaque ».
+- [La même grammaire, chapitre 152](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/152._Negative_Sentences) : avec une négation, il veut dire « aucun », et Genèse 3:1 est son exemple.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כֹּל.
 
 ## Formes
 

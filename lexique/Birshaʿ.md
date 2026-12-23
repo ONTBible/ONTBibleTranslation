@@ -10,18 +10,28 @@
 
 ## Le shém
 
-(*Biřshaʿ* / בִּרְשַׁע) — roi d'[[ʿĂmořāh]].
+(*Biřshaʿ* / בִּרְשַׁע), roi d'[[ʿĂmořāh]]. Le sens et la racine sont inconnus.
 
-## Ce que le corpus en fait
+L'oreille hébraïque, elle, entend quelque chose. Dans *Biřshaʿ*, il y a les trois lettres de **řāshāʿ**, celui qui est de travers. Son voisin de [[Sedom|Sədom]] s'appelle [[Bèřaʿ]], et l'on y entend **řaʿ**. Les anciens maîtres en ont fait un jeu : le premier était « *fils du mal* », le second « *fils du méchant* ». ==C'est une lecture, pas une étymologie== : le texte donne les deux noms, et n'en tire rien.
 
-Il est nommé, il se révolte, il est battu. Le corpus ne dit rien de plus de lui.
+## Le roi dans le puits
 
-Sa mention appartient à ==la précision de chronique== qui caractérise ce chapitre : les cinq rois de la plaine sont nommés un par un, alors que quatre d'entre eux ne feront plus rien. C'est un choix d'écriture. ==Nommer les vaincus== donne à la guerre son épaisseur — et rappelle que ces villes existaient, avec des rois, avant d'être ce que la suite en fera.
+Il se révolte avec quatre autres rois, et il perd. Le récit garde de lui une seule image. La vallée de [[Siddīm]] est trouée de puits de bitume, une matière noire et collante. « *Le roi de [[Sedom|Sədom]] et celui d'[[ʿĂmořāh]] s'enfuirent, et ils y tombèrent. Ceux qui restaient s'enfuirent vers la montagne* » (*Genèse* 14:10).
+
+Le roi de [[Sedom|Sədom]] reparaît sept versets plus loin, debout, à la rencontre d'[[ʾAvřām]]. ==De Biřshaʿ, on n'entend plus parler.== Sa ville, si. Au chapitre 19, elle disparaît avec [[Sedom|Sədom]] sous le soufre et le feu.
 
 ## Voir aussi
 
 Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
+
 Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît une seule fois, en *Genèse* 14:2. Au verset 10, le roi est désigné par sa ville.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בִּרְשַׁע : racine et sens inconnus.
+- [*Genèse Rabba*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5), au paragraphe 5 : le jeu sur les deux noms.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 259 : le même jeu, et l'idée que ces rois de la plaine seraient des noms composés exprès.
 
 ## Source
 

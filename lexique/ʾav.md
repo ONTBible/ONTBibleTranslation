@@ -9,72 +9,50 @@
 
 ## Celui à partir de qui quelque chose commence
 
-Il y a dans le corpus un verset où le mot se laisse prendre sur le fait.
+Deux frères, au quatrième chapitre de la *Genèse*. [[Yāvāl]] est *ʾăvī* de ceux qui habitent la tente et ont des troupeaux (4:20). [[Youval|Yūvāl]] est *ʾăvī* de tous ceux qui jouent de la cithare et de la flûte (4:21).
 
-[[ʿĀdāh]] enfante [[Yāvāl]], et le texte dit qu'il fut *ʾăvī* de ceux qui
-habitent les tentes et gardent le bétail. Son frère [[Youval|Yūvāl]] est *ʾăvī* de
-ceux qui jouent de la cithare et de la flûte. Ces hommes n'ont engendré personne. ==Ils ont commencé quelque chose.== Ce que
-le mot pose ici n'est pas une descendance mais ==une origine== : à partir d'eux,
-une façon d'être au monde existe, et tous ceux qui la vivront relèveront d'eux.
+*ʾĂvī* veut dire « père de ». Mais on ne naît pas joueur de cithare. ==Ces deux hommes ont commencé quelque chose==, et tous ceux qui le font après eux remontent à eux. Les dictionnaires rangent ici un sens à part : *ʾāv*, celui de qui part un métier ou un art.
 
-La glose verrouillée du corpus le dit en toutes lettres — « *non pas géniteur mais
-fondateur d'un mode d'existence* ». Retenez la formule, elle vaut pour tout le
-reste.
+## Le père, et tous ceux qu'on appelle ainsi
 
-## D'où le nom qui porte la Bəřīth
+Le sens de tous les jours est celui qu'on attend : l'homme de qui l'on naît. Il remonte aussi loin qu'on veut, jusqu'au grand-père et à l'ancêtre. Le mot est très vieux, et les langues voisines l'ont presque pareil : *abu* en akkadien, *ab* en arabe, *ʾabbā* en araméen.
 
-Quand **YHWH** change le **shém** d'[[ʾAvřām]], la formule qu'il emploie est
-*ʾāv hāmōn gōyim* — ==père d'une multitude de **gōyim**==. Lisez-la avec ce qui précède. [[ʾAvřāhām]] n'engendrera pas ces peuples : la
-plupart ne sortiront pas de lui, et au moment où la phrase est prononcée il n'a
-==aucun== fils de [[Sāřāh]]. Le mot ne décrit donc pas un fait de reproduction.
-Il pose ==une origine== — celle à partir de laquelle une multitude tiendra.
+On le donne aussi à des hommes qui n'ont engendré personne de la maison :
 
-C'est le même geste que pour [[Yāvāl]], à l'échelle des nations. Et c'est
-pourquoi le nouveau **shém** ==est== la **Bəřīth** : on ne lui donne pas un titre,
-on l'installe à une place, et la place est celle d'un commencement.
+- celui qui protège : « *J'étais un* ʾāv *pour les pauvres* » (Job 29:16) ;
+- celui qu'on consulte : un homme engage un jeune Lévite et lui dit : « *Sois pour moi un* ʾāv *et un* **kohén** » (Juges 17:10). Le verset suivant ajoute que ce « père » était traité comme un fils de la maison ;
+- celui qui conduit : Yōséf dit à ses frères que Dieu a fait de lui « *un* ʾāv *pour* [[Parʿoh|Pařʿoh]] » (Genèse 45:8).
 
-Le corpus le refait une fois de plus, plus bas et sans éclat : [[Lōt]] a un
-petit-fils, et ce nourrisson est *ʾăvī* des *bəné* Ammon. ==Un peuple sort d'un
-berceau par la seule vertu de ce mot.==
+## Père d'une multitude
 
-## Et les pères sont un lieu où l'on va
+**YHWH** change le **shém** d'[[ʾAvřām]] et donne la raison : « *Je fais de toi le père d'une multitude de* **gōyim** » (Genèse 17:5). En hébreu, *ʾav hămōn gōyim*. L'oreille entend *ʾav-hăm* dans [[ʾAvřāhām]].
 
-Voici l'emploi que le français rend mot pour mot et comprend de travers.
+À ce moment-là, l'homme a quatre-vingt-dix-neuf ans et un seul fils, celui de [[Hagar|Hāgāř]]. Des **gōyim** et des rois sortiront de lui, dit le verset suivant. Le mot parle donc bien de descendance. Mais il fait plus : ==il donne une place avant que personne ne soit né==.
 
-**YHWH** dit à [[ʾAvřām]] qu'il vivra vieux, et qu'ensuite — *tāvōʾ
-ʾèl-ʾăvothèkhā*. ==Tu viendras vers tes pères.== Ce n'est pas une image pour dire qu'on meurt. C'est ==une direction==. Les
-*ʾāvōth* forment quelque chose qui est là, en bas, et qui attend : on les rejoint
-comme on rejoint une maisonnée. Mourir, dans cette langue, c'est ==changer de
-place dans une chaîne dont on ne sort pas==.
+Deux chapitres plus loin, un nouveau-né reçoit la même place. La fille cadette de [[Lōt]] nomme son fils [[Ben-ʿAmmi|Bèn-ʿAmmī]], et le récit ajoute : « *C'est lui le père des fils de ʿAmmōn, jusqu'à ce jour* » (Genèse 19:38).
 
-Le français dispose du même mot et n'en fait rien, parce qu'il a rangé ses
-ancêtres au passé. ==L'hébreu les met au bout du chemin.==
+## Aller vers ses pères
 
-## Trois mots qui font le même travail
+**YHWH** dit à [[ʾAvřām]] : « *Toi, tu viendras vers tes pères en* **shālōm** ; *tu seras enterré après une belle vieillesse* » (Genèse 15:15).
 
-Tenez-les ensemble, ils s'éclairent l'un l'autre :
+Chez nous, les pères sont derrière, dans le passé. Ici, ==on va vers eux==. La Bible a d'autres tours pour le dire : [[ʾAvřāhām]] est « *recueilli vers les siens* » (Genèse 25:8), et toute une génération est « *recueillie vers ses pères* » (Juges 2:10). Le texte ne décrit pas l'endroit. Il dit seulement avec qui l'on est.
 
-    ben     de qui je relève, vers le haut
-    bat     la même chose, au féminin
-    ʾāv     celui dont on relève, vers le bas
+## Quand YHWH est appelé père
 
-Aucun des trois ne parle d'abord d'engendrement. ==Les trois disent une position
-dans un ordre== — et c'est pourquoi l'hébreu peut les employer pour des métiers,
-des peuples, des âges et des ordres célestes sans jamais changer de mot.
+C'est rare, et chaque fois le mot porte plusieurs choses ensemble.
 
-## Ce sur quoi cette fiche repose
-
-*Bə-řéʾshīth* 4 pour [[Yāvāl]] et [[Youval|Yūvāl]], *Bə-řéʾshīth* 15 pour *tāvōʾ
-ʾèl-ʾăvothèkhā*, *Bə-řéʾshīth* 17 pour *ʾāv hamon gōyim*, *Bə-řéʾshīth* 19 pour les
-*bəné* Ammon. Ce que le corpus fera de ce mot quand **YHWH** sera nommé *ʾāv* — ce qui n'a
-pas encore lieu ici — est une autre affaire, et cette fiche devra être reprise
-à ce moment-là.
+L'origine : « *N'est-ce pas lui, ton père ? C'est lui qui t'a fait* » (Deutéronome 32:6). Le recours : « *C'est toi,* **YHWH**, *notre père* » (Ésaïe 63:16). Et ce qu'on doit à un père : « *Si je suis père, où est ma* **kāvōd** ? » (Malachie 1:6).
 
 ## Voir aussi
 
-*bén* et *bath*, l'autre bout du lien. *tōlədoth*, la formule des engendrements.
-**bəřīth**, que ce mot porte. **Shém**, qui change quand la place change.
-**Shəʾōl**, où les *ʾāvōth* attendent.
+*bén* et *bath*, le fils et la fille, l'autre bout du lien. *tōlədoth*, les engendrements.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 1 213 fois, dont 208 dans la *Genèse*, comptées une par une.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אָב. On y trouve le père, l'ancêtre, le protecteur, le titre d'honneur, et « celui qui est à l'origine d'un métier ou d'un art ».
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume A/1, page 67, à l'entrée *abu*. L'akkadien appelle « père » un ancêtre, un chef de clan ou un patron.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, pour les mots de l'arabe et de l'araméen.
 
 ## Formes
 

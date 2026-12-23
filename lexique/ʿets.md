@@ -5,69 +5,49 @@
 *ʿÉTS* — une seule syllabe.
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
-- *ts* : d'un seul geste, comme dans « tsar ».
+- *ts* : d'un seul geste, comme dans « tsar ».
 
 ## Un seul mot pour l'arbre et pour le bois
 
-Voilà ce que le français ne peut pas faire.
+Un figuier chargé de fruits. Une poutre dans un toit. En français, ce sont deux mots : l'arbre et le bois. En hébreu, c'est le même : *ʿéts* (עֵץ).
 
-*ʿÉts* (*ʿéts* / עֵץ) nomme ==l'arbre debout qui porte des fruits== et
-==la pièce de bois qu'on a coupée pour bâtir==. Le même mot, sans nuance
-d'emploi, sans dérivé qui les sépare. Le français a « arbre » et « bois », et il
-doit choisir à chaque phrase.
+La langue voisine faisait pareil. En akkadien, la langue de Babylone, *iṣu* veut dire l'arbre, puis le bois de construction, puis l'objet en bois.
 
-Ce n'est pas une pauvreté de vocabulaire. C'est ==un autre découpage== : pour qui
-parle cette langue, la chose est ==la même matière vivante==, qu'elle soit encore
-dans le sol ou déjà dans un mur.
+Le traducteur doit donc choisir à chaque phrase. ==Et le lecteur ne voit plus que c'était un seul mot.==
 
-## Ce que cela fait au corpus, sans qu'il le dise
+## Du Jardin à l'arche
 
-Deux emplois du mot se répondent dans les premiers chapitres, et le corpus ==ne
-les rapproche jamais==.
+Dans le Jardin, le texte parle d'arbres. **YHWH** **ʾĔlohīm** fait pousser « *tout* ʿéts *désirable à voir et **tōv** à manger* » (*Genèse* 2:9). Au milieu se dressent *ʿéts ha-ḥayyīm*, l'arbre de la Vie, et l'arbre de la **daʿath** du **tōv** et du **řaʿ**.
 
-D'un côté, au milieu du Jardin, les deux arbres : *ʿéts ha-ḥayyīm*, l'arbre de la
-Vie, et l'arbre de la **daʿath** du **tōv** et du **řaʿ**. Ce sont des arbres
-qu'on regarde, dont on mange, et dont l'un sera fermé par les **kəřuvīm**.
+Quatre chapitres plus loin, [[Noaḥ]] reçoit un ordre : « *Fais-toi une arche de* ʿătsé gofèř » (*Genèse* 6:14). Cette fois ce sont des planches. Personne ne sait quel bois est le *gofèř* : ==le mot ne se trouve nulle part ailleurs dans la Bible==.
 
-De l'autre, la consigne à [[Noaḥ]] : fais-toi une arche de *ʿătsé gofèř* —
-==du bois de gofèř==. Le corpus précise qu'on ignore ce qu'était ce bois, et il
-ajoute que cela n'importe pas : ce qui compte est la structure et sa fonction.
+L'arbre dont il ne fallait pas manger et le bois de la caisse qui sauve la vie portent le même nom. Le texte ne le fait pas remarquer. L'ONT le signale seulement parce que le français le cache.
 
-Le même mot nomme donc ==l'arbre dont on n'a pas eu le droit de manger== et
-==les planches de la caisse qui porte la vie à travers les eaux==. Le texte ne
-fait aucun rapprochement, et cette fiche n'en fera pas davantage : ==le silence
-du texte est une information==. Il fallait seulement que le lecteur sache
-que c'est un seul mot, parce que sa traduction le lui cache.
+## Désirable à voir
 
-## Un arbre n'est pas un décor
+*Genèse* 2:9 dit deux choses des arbres du Jardin : ils sont beaux, et ils nourrissent. Un chapitre plus loin, la **ʾishshāh** regarde l'arbre interdit. Elle voit qu'il est « **tōv** *à manger* » et « *désirable* » (*Genèse* 3:6).
 
-Un dernier point, qu'il faut tenir pour lire le Jardin.
+Ces deux mots étaient déjà dans le premier verset, et ils parlaient de tous les arbres. À l'œil, celui-ci n'a rien de repoussant. ==Seule une parole l'avait mis à part.==
 
-Quand **YHWH** **ʾĔlohīm** fait pousser depuis le sol ==tout *ʿéts* désirable à
-voir et **tōv** pour la nourriture==, les deux qualités sont énoncées ensemble.
-L'arbre est beau ==et== il nourrit — et **tōv** ne dit pas ici une saveur
-agréable mais ==l'ajustement à sa destination== : cet arbre fait ce pour quoi il
-est là.
+## Le bois que l'on porte, l'arbre que l'on épargne
 
-C'est le même mot **tōv** que l'**ʾishshāh** emploiera au moment de tendre la main.
-Le corpus le pose d'abord sur les arbres du Jardin ; il le reprendra à un seul
-d'entre eux.
+Le mot revient dans des scènes très différentes.
 
-## Ce sur quoi cette fiche repose
+- [[ʾAvraham|ʾAvřāhām]] prend « *le bois de la* **ʿolāh** » et le charge sur [[Yitsḥaq|Yitsḥāq]], son fils (*Genèse* 22:6).
+- Le panetier de [[Parʿoh|Pařʿoh]] sera pendu à un *ʿéts* (*Genèse* 40:19). Ici, on ne sait pas si c'est un arbre ou un poteau.
+- Une armée assiège une ville. La loi lui défend d'abattre les arbres fruitiers : tu en mangeras, tu ne les couperas pas (*Deutéronome* 20:19).
 
-*Bə-řéʾshīth* 2 pour les arbres du Jardin, *Bə-řéʾshīth* 3 pour *ʿéts ha-ḥayyīm*,
-*Bə-řéʾshīth* 6 pour *ʿătsé gofèř*. Le *Tōlədōth ʾĀdām wə-Ḥawwāh* revient à l'arbre
-de la Vie et à l'onction qu'on en demande.
-
-Les grands emplois sont encore devant : le bois de l'**ʿolāh** qu'un fils porte
-sur son dos, les arbres sous lesquels on plante, ceux qu'on ne coupe pas en temps
-de siège. Fiche à reprendre.
+Ce dernier verset ajoute une phrase curieuse, que l'on peut lire comme une question : l'arbre des champs est-il un homme, pour que tu l'assièges ? ==On fait la guerre à une ville, pas à ses arbres.==
 
 ## Voir aussi
 
-**daʿath**, dont un arbre porte le nom. **tōv** et **řaʿ**, les deux termes de ce
-nom. *gan*, l'espace où ces arbres sont plantés. *tévāh*, faite de ce bois.
-**kəřuvīm**, qui en ferment un.
+**daʿath**, dont un arbre porte le nom. **tōv** et **řaʿ**, les deux termes de ce nom. **kəřuvīm**, qui ferment le chemin de l'arbre de la Vie. **ʿolāh**, l'offrande que ce bois fait monter.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 329 fois ; *gofèř* une seule fois, en *Genèse* 6:14.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֵץ : l'arbre debout, environ 150 fois, et le bois, environ 175 fois.
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume I-J, 1960, page 214, à l'entrée *iṣu* : arbre ; bois de construction, bois, objet en bois.
 
 ## Formes
 

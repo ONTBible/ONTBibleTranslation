@@ -9,43 +9,47 @@
 - *ou* : comme dans « loup ».
 - *yy* : on reste un instant sur la lettre.
 
-## Un nom qui est une phrase, et qui est le combat de sa vie
+## Un nom qui est une phrase
 
-==ʾÉliyyāhū== (*ʾÉliyyāhū* / אֵלִיָּהוּ) se découpe : **ʾÉl** — *Yahu*. ==Mon **ʾÉl**,
-c'est YHWH.== Ce n'est pas une pieuse formule. C'est exactement la question sur laquelle il
-passera sa vie, dans un royaume qui sert le Baal, et il la posera un jour au
-peuple entier dans ces termes : « *jusqu'à quand boiterez-vous des deux côtés ?* » Il
-porte dans son nom la phrase qu'il passera sa vie à faire dire aux autres.
+(*ʾÉliyyāhū* / אֵלִיָּהוּ) — **ʾÉl**, puis *ī*, « mon », puis *Yāhū*, la forme courte de **YHWH**. ==Mon **ʾÉl**, c'est **YHWH**.==
 
-## Ce qu'il apporte au corpus, et pourquoi il paraît ici
+Il vit dans un royaume où le roi sert le Baʿal. ==Il lui suffit de dire son nom pour dire de quel côté il est.==
 
-Une chose précise, qui n'a l'air de rien et qui tient un raisonnement entier :
-==sa **řūaḥ** se transmet==.
+## « Jusqu'à quand boiterez-vous ? »
 
-Au moment de le quitter, son serviteur ne demande ni son manteau ni sa charge. Il
-demande ==une double part de sa **řūaḥ**==. Et la demande a un sens, elle est
-entendue, elle est accordée.
+Il apparaît d'un coup, sans qu'on dise de qui il est le fils. Il est devant le roi ʾAḥʾāv, et il annonce : il n'y aura ni rosée ni pluie, sinon à ma parole (*1 Rois* 17:1).
 
-Retiens ce que ça implique. La **řūaḥ** de quelqu'un n'est pas un être à côté de
-lui : c'est ==ce qui rayonne de lui==, sa puissance propre, l'atmosphère qu'il
-crée autour de lui. On peut en parler comme on parlerait de son poids. Elle n'est
-jamais autonome, jamais séparable de sa source — et pourtant elle peut passer.
+La troisième année, tout le peuple est sur le mont Kařmèl. Il s'avance et pose sa question : « *Jusqu'à quand boiterez-vous des deux côtés ? Si **YHWH** est l'**ʾĔlohīm**, suivez-le ; si c'est le Baʿal, suivez-le.* » (*1 Rois* 18:21). ==Et le peuple ne répond pas un mot.==
 
-C'est pourquoi le corpus dit sans difficulté *la **řūaḥ** d'ʾÉliyyāhū*, comme il
-dit *la **řūaḥ** d'un roi* qui se répand sur sa maison. Le tour est ordinaire en
-hébreu. Il devient décisif dès qu'on l'applique à **YHWH** : ==la **Řūaḥ** de
-**YHWH**== ne nomme pas quelqu'un d'autre que lui — elle nomme ==sa puissance en
-sortie==.
+Alors le feu tombe du ciel, et ils crient tous : « ***YHWH**, c'est lui l'**ʾĔlohīm** !* » (18:39). Écoute bien : c'est ==presque son nom== qu'ils viennent de crier.
 
-## Ce que la fiche porte, et ce qui reste à venir
+## Une voix de silence
 
-Elle repose sur ce que le corpus emploie de lui ailleurs, principalement ce
-transfert de **řūaḥ**. Les *Məlākhīm* ne sont pas écrits ; le Kařmèl, la
-famine, le murmure fin après le vent et le feu, l'enlèvement — rien de tout cela
-n'est encore dans le vault. ==Cette fiche sera reprise== quand ils y seront.
+Alors la reine jure de le tuer. Il fuit dans le désert, il s'assoit sous un buisson, et il demande à mourir (19:4).
+
+Il marche jusqu'à la montagne de Ḥořév. Un grand vent déchire les rochers : **YHWH** n'est pas dans le vent. La terre tremble, et il n'est pas dans le tremblement. Un feu passe, et il n'est pas dans le feu.
+
+Après le feu, il y a *qōl dəmāmāh daqqāh*, ==« une voix de silence, fine »== (19:12). ʾÉliyyāhū se couvre le visage de son manteau.
+
+## Sa řūaḥ passe à un autre
+
+Le jour où il doit être enlevé, il traverse le [[Yařdén]] avec ʾĔlīshāʿ, qui le sert. Que veux-tu que je fasse pour toi ? « *Qu'il y ait sur moi une double part de ta **řūaḥ*** » (*2 Rois* 2:9).
+
+La double part, c'est ce que la loi donne au ==fils aîné== (*Deutéronome* 21:17). ʾĔlīshāʿ demande à être l'héritier.
+
+Un char de feu et des chevaux de feu les séparent, et ʾÉliyyāhū monte dans la tempête. Le manteau est resté par terre. Quand ʾĔlīshāʿ revient, les autres disent en le voyant : « *la **řūaḥ** d'ʾÉliyyāhū s'est posée sur ʾĔlīshāʿ* » (2:15).
+
+On apprend là quelque chose sur la **řūaḥ**. ==Elle est à quelqu'un, elle vient de lui, et elle peut pourtant se poser sur un autre.==
+
+## Celui qu'on attend encore
+
+Il n'est pas mort, on l'a vu monter. Alors on l'attend. Les derniers mots des **nəvīʾīm** annoncent sa venue « *avant que vienne le jour de **YHWH*** » (*Malachie* 3:23, ou 4:5 dans d'autres Bibles). Il ramènera le **lév** des pères vers leurs fils, et le **lév** des fils vers leurs pères.
 
 ## Voir aussi
 
-**Řūaḥ**, dont il est le meilleur exemple hébraïque. **ʾÉl**, qui est dans son
-nom. **nāvīʾ**, pour sa fonction. Et la ḥuqqāh des quatre modes de présence, où
-sa **řūaḥ** sert à établir ce qu'une *řūaḥ* est.
+**řūaḥ**, ce qui passe de lui à ʾĔlīshāʿ. **ʾÉl** et **YHWH**, qui sont dans son nom. **nāvīʾ**, ce qu'il est. Le [[Yařdén]], qu'il ouvre avec son manteau. [[Yəřīḥō]], d'où on le regarde partir.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités : *1 Rois* 17 à 19, *2 Rois* 2, *Malachie* 3 et *Deutéronome* 21:17.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֵלִיָּה, pour le sens du nom.

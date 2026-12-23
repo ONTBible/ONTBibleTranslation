@@ -7,19 +7,54 @@
 - *sh* : le « ch » de « chat ».
 - *t* : il s'entend, même à la fin du mot.
 
-## Ce que le mot dit
+## Dix hommes à la porte
 
-La porte d'une ville, le matin. C'est là que les anciens s'assoient, sur les bancs de pierre, dans le passage où tout le monde entre et sort. Deux hommes se présentent avec une affaire de champ, de bête perdue, de dette. On écoute, on regarde, on tranche — devant tout le monde, sur place, dans le cas précis qui est posé. Ce qui sort de là s'appelle un ==mishpāt== (*mishpāt* / מִשְׁפָּט).
+Le matin, dans la ville de Béth-Lèḥèm. Boʿaz monte à la porte et s'assoit. Un parent passe : « *détourne-toi, assieds-toi ici* ». Puis il prend dix hommes parmi les anciens : « *asseyez-vous ici* » (*Ruth* 4:1-2). Il s'agit d'un champ et d'une veuve. ==L'affaire se règle là, devant tout le monde==, dans le passage par où l'on entre et sort.
 
-Il n'y a ni tribunal, ni code, ni robe. Il y a une porte, des anciens et une situation concrète. Garde-le en tête : c'est ce qui sépare le mot de tout ce que nous mettons dessous.
+C'est à la porte que se rend le **mishpāt** (*mishpāt* / מִשְׁפָּט) : la décision qui tranche une affaire et remet chacun à sa place. La Torah veut des **shofətīm** « *dans toutes tes portes* » (*Deutéronome* 16:18). Et ʿĀmōs crie : « *établissez le **mishpāt** à la porte* » (*Amos* 5:15).
 
-Notre justice est une ==abstraction== — une idée qu'on peut discuter en soi, une balance suspendue hors du monde, une norme dont les cas particuliers seraient des applications. Le ==mishpāt== ne s'abstrait pas. Il est ==toujours rendu==, toujours dans une affaire, toujours par quelqu'un qui a regardé. C'est la décision qui ==discerne et remet les parties dans l'ordre== : celui qui a pris rend, celui qui a perdu retrouve, et ce qui était de travers se tient droit.
+## Une décision, non une idée
 
-Le mot va donc rarement seul. Il forme un couple avec **tsədāqāh**, et le corpus les tient presque toujours ensemble : la **tsədāqāh** est l'ordre juste, le ==mishpāt== est le jugement qui le rétablit. L'un est l'état, l'autre l'acte. Séparés, chacun devient une abstraction — exactement ce qui est arrivé en français, où « justice » a fini par recouvrir les deux et n'en dire plus aucun.
+Notre mot « justice » est une idée qu'on discute. Le **mishpāt**, lui, ==se rend==, dans une affaire précise, par quelqu'un qui a regardé.
 
-De là, le titre le plus lourd du corpus. Quand ==ʾAvřāhām== plaide pour ==Sədom== et lance ==le shofét de toute la Terre ne rendrait-il pas le mishpāt ?==, il ne demande pas si **YHWH** est un être juste dans l'absolu. Il demande s'il ==rendra la décision==, dans cette affaire-là, sur cette ville-là. La question porte sur un acte, pas sur une qualité — et c'est ce qui la rend possible.
+Deux femmes se disputent un enfant devant le roi Shəlomoh. Il écoute, il éprouve, il dit : « *donnez-lui l'enfant vivant, c'est elle sa mère* ». Et le récit conclut : « *tout Yisřāʾél entendit le **mishpāt** que le roi avait rendu* » (*1 Rois* 3:27-28). Le **mishpāt**, c'est cette phrase-là.
 
-C'est aussi la fonction du **nāvīʾ**, qu'on prend d'ordinaire pour un annonceur d'avenir : il regarde ce qui est, il lit où l'alliance est tenue ou trahie, et il ==prononce le mishpāt== sur ce qu'il voit. Le pluriel **mishpātīm** désigne, lui, les décisions déjà rendues et devenues règles — une jurisprudence avant la loi.
+De là, le mot s'étend, et il faut le savoir en lisant :
+
+- ==la règle== : « *voici les **mishpātīm** que tu placeras devant eux* » (*Exode* 21:1), une suite de cas, le bœuf qui frappe, le puits laissé ouvert ;
+- ==la coutume== : Pařʿoh reprendra sa coupe de la main de son échanson « *selon le premier **mishpāt*** », comme avant (*Genèse* 40:13) ;
+- ==le plan== : la Demeure se dresse « *selon son **mishpāt*** », celui qui fut montré sur la montagne (*Exode* 26:30).
+
+Dans tous les cas, c'est ==la manière dont une chose doit être faite==.
+
+## Avec la **tsədāqāh**
+
+La première fois que le mot paraît, il n'est pas seul. **YHWH** dit d'[[ʾAvřāhām]] qu'il commandera à ses fils de garder la voie de **YHWH**, « *pour faire **tsədāqāh** et **mishpāt*** » (*Genèse* 18:19). Le couple revient dans quarante-six versets. Un autre mot de la même famille, **tsèdèq**, l'accompagne dans trente.
+
+L'ONT entend ainsi la paire : la **tsədāqāh** est l'ordre juste, et le **mishpāt** est l'acte qui le rétablit. ʿĀmōs les met dans une seule image : « *que le **mishpāt** roule comme les eaux, et la **tsədāqāh** comme un torrent qui ne tarit pas* » (*Amos* 5:24).
+
+## La question d'ʾAvřāhām
+
+Six versets plus loin, le mot revient, et c'est [[ʾAvřāhām]] qui parle. **YHWH** va regarder [[Sedom|Sədom]]. L'homme s'approche : « *le **shofét** de toute la Terre ne rendra-t-il pas le **mishpāt** ?* » (*hă-shofét kol hā-ʾāřèts loʾ yaʿăsèh mishpāt* / הֲשֹׁפֵט כָּל־הָאָרֶץ לֹא יַעֲשֶׂה מִשְׁפָּט, *Genèse* 18:25).
+
+==Shofét et mishpāt viennent de la même racine==, *shāfat*, juger. La phrase dit donc : celui qui juge ne jugera-t-il pas ? [[ʾAvřāhām]] ne discute pas de ce que **YHWH** est. Il demande ==ce qu'il va décider==, pour cette ville-là, où un **tsaddīq** pourrait mourir avec un **řāshāʿ**.
+
+## Celui qui le dit tout haut
+
+Quand la porte ne rend plus le **mishpāt**, quelqu'un doit le dire. C'est l'œuvre du **nāvīʾ**. Mīkhāh dit de lui-même qu'il est plein « *de force, avec la **řūaḥ** de **YHWH**, et de **mishpāt** et de **gəvūřāh**, pour annoncer à Yaʿăqov sa faute* » (*Michée* 3:8).
+
+Et c'est lui qui dit ce que **YHWH** cherche, en une ligne : « *faire le **mishpāt**, aimer le **ḥèsèd**, et marcher humblement avec ton **ʾĔlohīm*** » (6:8). ==Le premier verbe est « faire ».==
+
+## Voir aussi
+
+**shofét**, celui qui rend le **mishpāt**. **tsədāqāh** et **tsèdèq**, l'ordre juste. **řāshāʿ**, celui qui est de travers. **nāvīʾ**, celui qui rappelle le **mishpāt**.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 421 emplois. Le mot est avec **tsədāqāh** dans 46 versets, avec **tsèdèq** dans 30.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מִשְׁפָּט : l'acte de juger, la sentence, l'ordonnance, le droit, la coutume, le plan.
+- [*The Assyrian Dictionary* de Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Š, 1re partie, page 450, à l'entrée *šapāṭu* : « donner des ordres, exercer l'autorité ». C'est le verbe parent, et il dit gouverner autant que juger.
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 333 emplois : *krima* 138 fois et *krisis* 131 fois, « décision » et « jugement ». L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
 
 ## Source
 

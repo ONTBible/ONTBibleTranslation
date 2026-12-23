@@ -10,41 +10,47 @@
 
 ## Le shém
 
-(*Ḥāřān* / חָרָן) — une ville, non une personne. Elle se tient ==au haut de la Mésopotamie==, sur la route qui remonte l'Euphrate avant de redescendre vers le pays de [[Kenaʿan|Kənaʿan]]. C'est un carrefour de caravanes : on y arrive du midi, on en repart vers l'occident. ==C'est une étape, pas une destination== — et c'est exactement ce que le récit en fait.
+(*Ḥāřān* / חָרָן), c'est ==une ville==, au haut de la Mésopotamie, près de la frontière entre la Turquie et la Syrie d'aujourd'hui.
 
-Une chose la rattache à ce que la maison quitte, et il faut dire d'où elle vient. Ce n'est pas le texte qui la donne : c'est ==ce que l'on sait du monde de ce temps-là==. [[ʾŪř Kasdīm]] est un grand centre du culte de Sin, le dieu-lune ; Ḥāřān en est l'autre. La maison de [[Tèřaḥ]] — dont le **shém** se rattache peut-être à *yāřéaḥ*, la lune — quitte ainsi une ville de la lune et s'arrête dans une autre. ==Le texte ne le remarque pas==, et l'ONT ne le remarque pas à sa place.
+Son nom dit ce qu'elle est. En akkadien, *ḫarrānu* veut dire ==la route==, et aussi la caravane qui marche dessus. Regarde une carte : ici, le chemin de Damas rejoint la grande route qui va de Ninive à Karkémish. La ville est posée sur le carrefour.
 
-## Ce que le corpus en fait
+==Attention au frère.== [[Hāřān]], le frère d'[[ʾAvřām]], commence par un *hé* (ה), et la ville par un *ḥét* (ח). Ce sont deux noms.
 
-C'est ==le lieu où un voyage s'arrête sans avoir abouti==.
+## Une ville de la lune
 
-Le verset dit la destination sans ambiguïté : [[Tèřaḥ]] prend son fils, son petit-fils et sa belle-fille, et ils sortent d'Ur ==pour aller au pays de [[Kenaʿan|Kənaʿan]]==. Puis la phrase se casse : « *ils arrivèrent jusqu'à Ḥāřān, et ils s'y établirent* ». On ne saura jamais pourquoi. Le texte n'invoque ni obstacle, ni fatigue, ni changement d'avis.
+Le dieu de la ville était Sin, ==la lune==. Il y avait un grand temple, que les rois ont relevé pendant des siècles. Son autre grande ville était Ur.
 
-Ils s'y établissent — le verbe est celui qu'on emploie pour ==s'asseoir==, prendre racine. Et [[Tèřaḥ]] y meurt, à deux cent cinq ans, ==à mi-chemin==. C'est la seule mort du corpus qui tombe au milieu d'une route.
+[[Tèřaḥ]] quitte donc une ville de la lune et s'arrête dans une autre. *Josué* 24:2 dit que les pères, là-bas, servaient d'autres **ʾĕlohīm**. La *Genèse*, elle, ne relève pas le rapprochement.
 
-Puis la parole vient, et le chemin reprend. [[ʾAvřām]] sort de Ḥāřān à soixante-quinze ans, et il emporte deux choses : ce qu'il a amassé, et ==les **nèfèsh** qu'ils avaient faites là==. Le texte compte ses années à partir de cette sortie — en *Bə-řéʾshīth* 16, on le date encore par elle. ==Ḥāřān devient le point zéro d'une vie.==
+## Le voyage qui s'arrête
 
-### Ce que la ville devient ensuite
+Ils étaient partis « *pour aller au pays de [[Kenaʿan|Kənaʿan]]* ». Et la phrase tourne court : « *ils vinrent jusqu'à Ḥāřān, et ils s'y établirent* » (*Genèse* 11:31). Pourquoi ? Le texte ne le dit pas. [[Tèřaḥ]] y meurt, à deux cent cinq ans, sans avoir vu le pays où il allait.
 
-Elle ne disparaît pas du corpus : elle devient ==la maison d'où l'on fait revenir les épouses==. [[Nāḥōř]] y demeure quand les autres partent, il y épouse [[Milkāh]], et sa maison s'établit là. C'est vers Ḥāřān que le récit renverra chercher Řivqāh, puis Yaʿăqov lui-même.
+Puis la parole vient, et la route reprend. [[ʾAvřām]] a soixante-quinze ans quand il sort de Ḥāřān. Il emmène [[Sarai|Sāřay]], [[Lōt]], leurs biens, et « *les **nèfèsh** qu'ils avaient faites à Ḥāřān* » (*Genèse* 12:4-5) : les gens de leur maison.
 
-Les livres qui le racontent ne sont pas encore écrits. Cette fiche devra être reprise quand ils le seront.
+==Pour le père, la ville était la fin du chemin. Pour le fils, elle en est le début.==
 
-## Sur quoi cette fiche repose
+## Deux générations plus tard
 
-*Genèse* 11:31-32 et 12:4-5, verrouillés — l'arrêt, la mort de [[Tèřaḥ]], le départ d'[[ʾAvřām]]. *Bə-řéʾshīth* 15 et 16, verrouillés, qui datent par elle. Le *Ḥăzōn ʾAvřāhām*, en brouillon, qui note que la Torah prononcera *lèkh-ləkhā* ici.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a volé la bénédiction de son frère, et il doit fuir. Sa mère lui dit : va « *chez Lāvān mon frère, à Ḥāřān* » (*Genèse* 27:43). Il refait à l'envers la route de son grand-père.
 
-Ce qui reste à venir : *Bə-řéʾshīth* 27, 28 et 29, où Ḥāřān devient la maison des épouses.
+Près d'un puits, il demande à des bergers d'où ils sont. « *De Ḥāřān, nous* » (*Genèse* 29:4). Et Řāḥél arrive avec le troupeau.
+
+La ville reparaît ensuite chez les prophètes et dans les *Rois*. Un roi d'[[ʾAssur|ʾAshshūř]] se vante que ses pères l'ont détruite (*2 Rois* 19:12). Et ses marchands vendent à Tsoř (*Ézéchiel* 27:23) : le carrefour travaille toujours.
 
 ## Voir aussi
 
-À ne pas confondre : [[Hāřān]], le frère d'[[ʾAvřāhām]], mort à [[ʾŪř Kasdīm]] avant le départ. ==Un he là où la ville porte un het== — deux **shém** que l'hébreu n'a jamais confondus, et que l'ONT distingue depuis le 10 septembre 2026.
+Ceux qui s'y arrêtent : [[Tèřaḥ]] qui y meurt, [[ʾAvřām]], [[Sarai|Sāřay]] et [[Lōt]] qui en repartent.
 
-Le départ : [[ʾŪř Kasdīm]], la ville d'où la maison sort.
+D'où ils venaient : [[ʾŪř Kasdīm]]. Où ils allaient : [[Kenaʿan|Kənaʿan]]. À ne pas confondre avec elle : [[Hāřān]].
 
-Ceux qui s'y arrêtent : [[Tèřaḥ]] qui y meurt, [[ʾAvřām]] et [[Sarai|Sāřay]] qui en repartent, [[Lōt]] qui les suit, [[Nāḥōř]] et [[Milkāh]] qui y restent.
+## D'où nous le savons
 
-La destination jamais atteinte par [[Tèřaḥ]] : [[Kenaʿan|Kənaʿan]].
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. La ville y paraît dix fois. Deux autres emplois sont le nom d'un homme (*1 Chroniques* 2:46).
+- [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary) de l'université de Chicago, volume Ḫ, 1956, à partir de la page 106, au mot *ḫarrānu* : route, voyage, caravane.
+- [« Haran », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haran) : le carrefour, le temple de Sin dès l'époque de Mari, et les deux noms qui s'écrivent autrement en hébreu.
+- [« Harran », *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Harran), 11e édition, 1911 : la jonction des routes, et le temple rebâti par plusieurs rois.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 238 : Ḥāřān et Ur, les deux grandes villes de Sin.
 
 ## Source
 

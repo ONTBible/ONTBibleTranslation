@@ -4,22 +4,30 @@
 
 *ři-FATH* — on appuie sur *FATH*.
 
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
 ## Le shém
 
-(*Řīfath* / רִיפַת) — probablement ==les Paphlagons==, peuple côtier de l'Anatolie septentrionale, sur la mer Noire. Le corpus le donne une seconde fois sous une forme différente : *Divřé ha-Yāmīm ʾālèf* 1:6 écrit ==Difath==. Un *resh* et un *dalet* se ressemblent à s'y méprendre dans l'écriture hébraïque, et l'ONT ne tranche pas laquelle est première — ==les deux formes sont attestées, et la variation est le fait==.
+(*Řīfath* / רִיפַת) est le deuxième fils de [[Gomer|Gomèř]]. Flavius Josèphe y voyait les Paphlagons, un peuple du bord de la mer Noire, au septentrion de la Turquie d'aujourd'hui. D'autres ont pensé à une rivière du même bord de mer, ou à des montagnes lointaines. ==Rien n'est sûr.==
 
-## Ce que le texte lui donne
+## Une lettre qui glisse
 
-Rien de plus qu'une place, et elle suffit à dire quelque chose.
+Ouvre maintenant *1 Chroniques* 1:6. La même famille, le même ordre, mais le deuxième frère s'appelle *Dīfath*.
 
-Fils de [[Gomèř]], il appartient à ==l'expansion septentrionale de [[Yafet|Yèfèth]]== — la branche qui va vers les steppes et les côtes froides, là où le monde connu se disperse. Aucun *nāvīʾ* ne le reprend. Il est ==un maillon de la carte==, et la règle de l'ONT est de ne pas lui fabriquer une destinée que le corpus ne lui donne pas.
+Regarde les deux premières lettres : ר et ד. La première, *řésh*, est arrondie. La seconde, *dālèt*, a un petit coin. ==Un trait de plume les sépare.== À force de recopier, une main a pris l'une pour l'autre.
+
+Une trentaine de manuscrits hébreux et la traduction grecque lisent *Řīfath* dans les deux livres. C'est donc sans doute la bonne lecture. La même confusion est arrivée à un autre nom de cette liste, [[Dodanim|Dodānīm]].
 
 ## Voir aussi
 
-Sa maison : [[Gomèř]] son père, [[Yafet|Yèfèth]] son grand-père ; ses frères [[ʾAshkenaz|ʾAshkənaz]] et [[Togařmāh]].
+Sa maison : [[Gomer|Gomèř]] son père, [[Yafet|Yèfèth]] son grand-père ; ses frères [[ʾAshkenaz|ʾAshkənaz]] et [[Togarmah|Togařmāh]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Il écrit *Řīfath* en *Genèse* 10:3 et *Dīfath* en *1 Chroniques* 1:6.
+- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : les descendants de Riphath « *sont maintenant appelés Paphlagoniens* ».
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Riphath), éditions Zondervan, à l'article « Riphath » : la trentaine de manuscrits qui portent *Řīfath* dans les *Chroniques*, et les autres identifications proposées.
 
 ## Source
 

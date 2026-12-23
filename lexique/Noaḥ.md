@@ -9,45 +9,62 @@
 
 ## Le shém
 
-De *nūaḥ* (*nūaḥ* / נוּחַ) — se poser, trouver sa demeure, ==cesser d'errer==. Le mot ne dit pas le sommeil ni l'inaction. Il dit ==l'arrêt de celui qui cherchait où se mettre== : l'oiseau qui se pose, la nuée qui s'immobilise sur un lieu, l'homme qui cesse de se déplacer parce qu'il est arrivé.
+*Noaḥ* (*Noaḥ* / נֹחַ) fait entendre le verbe *nūaḥ* (*nūaḥ* / נוּחַ), ==se poser, trouver le repos==. C'est ce que fait l'oiseau qui a assez volé, ou celui qui arrive enfin.
 
-C'est la même famille que *shāvath* — la cessation souveraine de *Bə-řéʾshīth* 1, celle d'**ʾĔlohīm** au septième jour. On n'y cesse pas de fatigue : ==on cesse parce que l'œuvre tient==.
+Pourtant son père l'explique par un autre verbe :
 
-Et le **shém** est posé sur un enfant né dans une génération qui ne tient rien. Son père le nomme en disant : *celui-ci nous== **nāḥam**==era* — nous soulagera de notre ouvrage et de la peine de nos mains, à cause de l'*ʾădāmāh* que **YHWH** a frappée de dysfonctionnement. Le nom est donc ==une attente formulée à voix haute==, dans un monde où le sol résiste depuis [[Qayin]].
+> « *Celui-ci nous consolera de notre ouvrage et de la peine de nos mains, venue de l'**ʾădāmāh** que **YHWH** a frappée.* » (*Genèse* 5:29)
 
-## Celui qui trouve grâce
+« Il nous consolera » se dit *yənaḥăménū*, du verbe **nāḥam**. *Noaḥ* et **nāḥam** se ressemblent à l'oreille, mais ==ce sont deux racines différentes==. Les anciens l'avaient vu. Des sages juifs disent que le nom et l'explication ne vont pas ensemble. La Septante, elle, écrit : « il nous donnera du repos ».
 
-Le corpus le présente au moment le plus noir. La Terre est remplie de *ḥāmās*, toute chair a corrompu sa voie, et **YHWH** est **nāḥam** d'avoir fait l'**ʾĀdām** — saisi aux entrailles, et reconsidérant depuis cet endroit.
+Garde les deux. ==Le repos est dans le nom, la consolation est dans la bouche du père.==
 
-Puis vient une phrase qui retourne tout : ==mais ==Noaḥ== trouva grâce aux yeux de **YHWH**==.
+## Celui qui trouva faveur
 
-Le texte ne dit pas qu'il l'a méritée. Il dit qu'il l'a ==trouvée==, et l'ordre des mots compte : la grâce précède ce qu'on apprend ensuite de lui — qu'il était **tsaddīq**, intègre dans ses générations, et qu'il ==cheminait avec **ʾĔlohīm**==. Ce dernier trait le relie à un seul autre homme avant lui. [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] *cheminait* — même verbe, même forme. Ils sont deux dans l'ère d'avant le **mabbūl**, et le second est celui par qui elle finit.
+L'**ʾèřèts** s'est remplie de violence. **YHWH** est **nāḥam** d'avoir fait l'**ʾādām**, « *et il eut mal jusque dans son* **lév** » (*Genèse* 6:6). C'est le verbe même que son père avait employé. Puis vient une phrase très courte :
 
-## L'homme par qui le monde recommence
+> « *Mais Noaḥ trouva faveur aux yeux de **YHWH**.* » (*Genèse* 6:8)
 
-Sa fonction est structurelle plus que morale, et c'est ce que le français rate quand il en fait un « juste » au sens moral.
+« Faveur » se dit *ḥén* (*ḥén* / חֵן). Regarde les lettres : ce sont celles de *Noaḥ*, נח, écrites à l'envers. Le verset suivant ajoute qu'il était **tsaddīq**, et qu'il ==marchait avec **ʾĔlohīm**==. Un seul autre homme a reçu ces mots dans la *Genèse* : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], son arrière-grand-père.
 
-Il bâtit la *tévāh*, il traverse le **mabbūl** — la dé-création temporaire —, et il ressort sur une Terre où les eaux se retirent comme au premier jour. **ʾĔlohīm** fait passer une **řūaḥ** sur l'**ʾèřèts** : les deux mots de *Genèse* 1:2, **řūaḥ** et **ʾĔlohīm**, reviennent ensemble, et ==le corpus signale par son vocabulaire qu'il s'agit d'une re-création==.
+## Tout se pose
 
-C'est lui qui bâtit le premier **mizbéaḥ** et fait monter l'**ʿolāh**. C'est à lui qu'est posée la première **Bəřīth** unilatérale — où **ʾĔlohīm** seul s'engage, et où il n'est rien demandé en retour. Et c'est de lui que repart l'humanité entière : [[Shem-fils-de-Noaḥ|Shém]], [[Ḥām]] et [[Yafet|Yèfèth]], dont *Bə-řéʾshīth* 10 fera toutes les nations.
+Il bâtit la *tévāh*, il y entre avec les siens et avec les bêtes, et le **mabbūl** couvre tout. Alors **ʾĔlohīm** fait passer une **řūaḥ** sur l'**ʾèřèts**. Ces deux mots étaient déjà ensemble au tout début, quand la **Řūaḥ** d'**ʾĔlohīm** planait sur les eaux (*Genèse* 1:2). ==Le monde recommence.==
 
-## Ce que son shém finit par dire
+Écoute maintenant comme son nom revient :
 
-L'attente de son père s'accomplit, mais pas comme elle était formulée.
+- la *tévāh* ==se pose==, *wa-tānaḥ*, sur les montagnes d'[[ʾĂřāřāt]] (*Genèse* 8:4) ;
+- la colombe ne trouve pas où se poser, *mānōaḥ* (*Genèse* 8:9) ;
+- quand il fait monter l'**ʿolāh**, **YHWH** respire l'odeur qui apaise, *nīḥoaḥ* (*Genèse* 8:21).
 
-Le sol n'a pas cessé de résister. Ce que **YHWH** promet après l'**ʿolāh**, c'est de ==ne plus retirer de **kāvōd** à l'*ʾădāmāh*== — non de lui rendre celle qu'elle a perdue. Le repos n'est pas la restauration : c'est ==une limite posée au dysfonctionnement==.
+Sur la terre sèche, il bâtit un autel, ==le premier dont parle la *Genèse*==. **YHWH** se promet alors de ne plus frapper tout ce qui vit. Puis il fait tenir debout sa **Bəřīth**, avec Noaḥ, avec ses fils et avec toute bête (*Genèse* 9:9-10). C'est **ʾĔlohīm** seul qui parle et qui s'engage. Le texte ne rapporte aucune réponse de Noaḥ.
 
-Et l'homme du repos finira ivre sous sa tente, découvert, et prononcera sur son propre petit-fils la seule parole de *ʾāřūř* que le corpus mette dans une bouche humaine. Le corpus ne l'excuse pas et ne le condamne pas. Il pose les deux — l'homme par qui tout recommence, et l'homme qui ne tient pas — et il continue.
+## La vigne
+
+L'histoire ne s'arrête pas sur cette belle image. Noaḥ plante une vigne, il boit, il s'enivre, et il se découvre dans sa tente. À son réveil, il prononce une parole dure sur son petit-fils : « *ʾāřūř [[Kənaʿan]]* » (*Genèse* 9:25).
+
+Certains pensent que le vin est justement la consolation annoncée par son père, celle qui vient du sol. C'est possible. ==Le texte pose l'homme du repos et l'homme ivre l'un à côté de l'autre, et ne le juge pas.==
+
+Il meurt à neuf cent cinquante ans. De ses trois fils, [[Shem-fils-de-Noaḥ|Shém]], [[Ḥām]] et [[Yafet|Yèfèth]], le chapitre 10 fait sortir tous les peuples.
+
+## On se souvient de lui
+
+*Ézéchiel* 14:14 le nomme avec deux autres hommes connus pour leur **tsədāqāh**. Et dans *Ésaïe* 54:9, **YHWH** rappelle son serment : il a juré que « *les eaux de Noaḥ* » ne passeraient plus sur l'**ʾèřèts**.
 
 ## Voir aussi
 
-Sa maison : [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] son père qui le nomme, [[Metoushelaḥ|Məthūshèlaḥ]] son grand-père, et ses fils [[Shem-fils-de-Noaḥ|Shém]], [[Ḥām]], [[Yafet|Yèfèth]].
+Sa maison : [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] son père, [[Shem-fils-de-Noaḥ|Shém]], [[Ḥām]] et [[Yafet|Yèfèth]] ses fils.
 
-Celui qui chemine avant lui : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], seul autre homme de l'ère d'avant le **mabbūl** dont le texte dise qu'il *cheminait*.
+Ce qu'il traverse et ce qu'il reçoit : le **mabbūl**, la **Bəřīth**.
 
-Ce que son **shém** touche : *shāvath* et la cessation du septième jour, le **nāḥam** de son père et celui de **YHWH**, la **Bəřīth**, l'**ʿolāh**, et la **kāvōd** que l'*ʾădāmāh* ne perdra plus.
+Où la *tévāh* se pose : [[ʾĂřāřāt]].
 
-Ce qui reste à écrire : le récit de sa traversée est en *Bə-řéʾshīth* 6 à 9, déjà écrits ; cette fiche s'enrichira si les *Nistāřōth* ou les *Bəsōřōth* le reprennent.
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Son nom y paraît 46 fois, presque toutes dans *Genèse* 5 à 10.
+- [*Bereshit Rabbah*, 25, 2](https://www.sefaria.org/Bereshit_Rabbah.25.2) : « l'explication ne correspond pas au nom ».
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN05.htm), *Genèse* 5:29.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 133 à 134, pour l'origine incertaine du nom et pour le lien proposé avec la vigne.
 
 ## Source
 

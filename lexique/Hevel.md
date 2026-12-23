@@ -9,31 +9,47 @@
 
 ## Le shém
 
-Prononcez-le : une expiration, presque rien. *Hèvèl* (*Hèvèl* / הֶבֶל) — c'est le mot de la buée sur une vitre froide, du souffle qu'on voit dans l'air d'hiver et qui n'est déjà plus là. Le texte ne l'explique pas, et il n'a pas à le faire : quiconque parle la langue l'entend. ==Le nom porte le destin avant que le récit ne l'atteigne.== Un lecteur hébreu sait, à la seconde où l'enfant est nommé, qu'il ne durera pas.
+Dis-le à voix basse : *Hèvèl* (*Hèvèl* / הֶבֶל). C'est à peine plus qu'un souffle. En hébreu, le même mot veut dire ==la buée, l'haleine== : ce qu'on voit un instant dans l'air froid, et qui n'est déjà plus là.
 
-Le même mot ouvre *Qohèlèth* — *hāvèl hăvālīm*, buée de buées — et y désigne tout ce qui échappe à la prise : le travail, la richesse, la mémoire des hommes. Ce n'est pas « vanité » au sens de futilité méprisable ; c'est ==ce qui ne se retient pas==.
+Le texte n'explique pas ce nom. Il a expliqué celui de [[Qayin]], son frère, mais ici il se tait. Celui qui parle hébreu entend pourtant le mot « buée », et il comprend vite : cet enfant ne restera pas longtemps.
 
-## Le frère
+Le nom avait peut-être un autre sens à l'origine. On l'a rapproché d'un mot de Babylonie, *ablu*, « le fils ». On ne sait pas.
 
-Mettez les deux noms côte à côte et le récit est déjà écrit. [[Qayin]] : *j'ai obtenu*, ce qui se tient. ==Hèvèl== : ce qui s'évapore.
+## La buée de *Qohèlèth*
 
-Il est berger de petit bétail, son frère sert le sol concret. Chacun apporte une *minḥāh* (*minḥāh* / מִנְחָה) — un tribut de vassal vers son suzerain. Celle de la buée est regardée ; celle de l'acquisition ne l'est pas, et le texte ne dit jamais pourquoi.
+Le mot revient souvent dans un autre livre, qui commence presque par lui :
 
-C'est un silence délibéré, et la règle de l'ONT est de ne pas le combler. On ne saura pas ce qui distinguait les deux tributs. Ce que le texte tient à dire, il le dit ensuite : **YHWH** parle à [[Qayin]] ==avant== qu'il ait rien fait, pour l'avertir que la **ḥattāʾth** est tapie à sa porte et qu'il doit la gouverner.
+> « *Buée des buées, dit Qohèlèth, buée des buées, tout est buée.* » (*Ecclésiaste* 1:2)
 
-## Le sang qui ne se tait pas
+Nos Bibles traduisent souvent « vanité ». Le mot hébreu est plus simple et plus concret : ==ce qu'on ne peut pas retenir dans sa main==. Sur 73 emplois dans la Bible hébraïque, 38 sont dans ce petit livre.
 
-Puis il est tué, et le récit fait une chose que rien ne préparait.
+## Deux frères, deux tributs
 
-Son sang ==crie== depuis l'*ʾădāmāh* (*ʾădāmāh* / אֲדָמָה). Le sol qui l'a bu devient témoin, et le cri monte. Celui dont le **shém** dit ce qui ne se retient pas est le seul de ce chapitre dont la voix ne s'éteint pas.
+Mets les deux noms côte à côte. [[Qayin]], c'est « obtenu », ce qu'on tient. ==Hèvèl==, c'est la buée, ce qui s'en va.
 
-Le corpus s'en souviendra longtemps. *Tōlədōth ʾĀdām wə-Ḥawwāh* reprend la scène — le sang versé hors de sa place, le sol concret devenu témoin — et en tire que le **ḥātāʾ** entré au Jardin ==atteignit les fils==. La rupture ne reste pas où elle a commencé.
+Hèvèl garde le petit bétail, son frère travaille l'**ʾădāmāh**. Chacun apporte une *minḥāh* (*minḥāh* / מִנְחָה), le présent qu'on fait à plus grand que soi. [[Qayin]] apporte « *du fruit du sol* ». Hèvèl apporte « *des premiers-nés de son petit bétail, et de leur graisse* » (*Genèse* 4:3-4). **YHWH** regarde l'un et ne regarde pas l'autre.
+
+Pourquoi ? ==Le texte ne le dit pas.== Beaucoup de lecteurs ont remarqué que Hèvèl donne le meilleur, alors que rien de tel n'est dit pour son frère. C'est un indice, ce n'est pas une réponse.
+
+## La voix du sang
+
+Hèvèl ne prononce pas une seule parole dans tout le récit. Son frère se lève contre lui dans le champ et le tue. Et c'est alors qu'on l'entend :
+
+> « *La voix du sang de ton frère crie vers moi depuis l'**ʾădāmāh**.* » (*Genèse* 4:10)
+
+==La buée s'est dissipée, mais la voix demeure.== Quand [[Shet|Shéth]] naîtra, sa mère dira encore son nom : une autre semence « *à la place de Hèvèl* » (*Genèse* 4:25).
 
 ## Voir aussi
 
-Sa maison : [[Ḥawwāh]] qui l'enfante, [[Qayin]] son frère, [[Shet|Shéth]] qui lui est ==posé à sa place==.
+Sa maison : [[Ḥawwāh]] sa mère, [[Qayin]] son frère, [[Shet|Shéth]] né après lui.
 
-Ce que son **shém** touche : la *minḥāh* qu'il apporte, la **ḥattāʾth** tapie à la porte de son frère, et le **ḥātāʾ** dont *Tōlədōth* dit qu'il atteignit les fils.
+Ce qui guette à la porte de son frère : la **ḥattāʾth**.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Son nom y paraît huit fois, toutes dans *Genèse* 4.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée הֶבֶל, pour le sens « buée, haleine » (*Ésaïe* 57:13, *Proverbes* 21:6) et pour le rapprochement avec *ablu*, « fils », donné comme possible.
+- [*Encyclopaedia Judaica*, « Abel »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/abel) : l'origine du nom n'est pas claire, et le texte ne l'explique pas. L'article compare aussi les deux offrandes.
 
 ## Source
 

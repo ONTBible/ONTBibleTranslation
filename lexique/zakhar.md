@@ -5,27 +5,44 @@
 *za-KHAŘ* — on appuie sur *KHAŘ*.
 
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
 ## Ce que le mot dit
 
-*Zākhāř* (זָכָר) désigne ==le mâle==, chez l'animal comme chez l'humain. Le corpus l'emploie pour les bêtes qui entrent dans la **tévāh** aussi bien que pour l'**ʾĀdām**. C'est un terme ==biologique et fonctionnel==, non social. Il ne dit rien d'un rôle, d'un rang ou d'un métier : il dit une place dans la reproduction du vivant.
+*Zākhāř* (זָכָר), c'est ==le mâle==. Le mot vaut pour les bêtes comme pour les gens. Il paraît 82 fois, et presque toujours là où l'on a besoin d'être précis : à une naissance, dans un recensement, devant l'autel.
 
-## Une parenté qui intrigue, et qu'il ne faut pas forcer
+- À la naissance d'un garçon, on compte sept jours d'impureté pour la mère (Lévitique 12:2).
+- Au désert, on recense « *tout* zākhāř, *tête par tête* » (Nombres 1:2).
+- Pour une **ʿolāh** de gros bétail, il faut « *un* zākhāř *sans défaut* » (Lévitique 1:3).
 
-Les mêmes consonnes — ז־כ־ר — donnent le verbe ==se souvenir==, *zākhāř*. Et beaucoup de commentateurs ont bâti là-dessus : le mâle serait « celui dont on se souvient », celui qui porte le nom.
+Ce n'est pas le mot du mari ni du compagnon. Pour cela, l'hébreu a **ʾīsh**.
 
-==Il faut résister à cette lecture, ou du moins savoir qu'on la fait.== L'hébreu compte plusieurs racines homographes, et la parenté de forme n'établit pas la parenté de sens. Une autre piste, tout aussi défendable, rattache le mot à l'idée de ==ce qui est pointu, perçant==, ce qui ferait de *zākhāř* et de **nəqévāh** un couple morphologique et non un couple d'honneur.
+## Avec la femelle
 
-Le corpus ne tranche pas, et l'ONT non plus.
+*Zākhāř* va souvent avec **nəqévāh**, la femelle. C'est ainsi que les animaux entrent deux par deux dans la **tévāh** (Genèse 7:9).
 
-## Ce que le couple fait dans le récit
+Et c'est avec ces deux mots que le premier récit parle des humains : « **ʾĔlohīm** *créa l'***ʾādām** *en son* **tsèlèm** ; *en* **tsèlèm** *d'***ʾĔlohīm** *il le créa ;* zākhāř *et* **nəqévāh** *il les créa* » (*zākhāř ū-nəqévāh bāřāʾ ʾothām* / זָכָר וּנְקֵבָה בָּרָא אֹתָם), Genèse 1:27.
 
-Ce qu'il faut retenir tient en une phrase du récit d'ouverture : l'**ʾĀdām** est fait ==*zākhāř* et **nəqévāh**==, et c'est ==dans cette dualité== qu'il porte le **tsèlèm**. Le texte ne dit pas que l'un porte l'image et que l'autre l'accompagne. Il dit que ==les deux ensemble== la portent. C'est une affirmation forte, et elle est faite avec deux mots de biologie, non de hiérarchie.
+Le verset passe de « il le créa » à « il les créa ». ==Le **tsèlèm** est donné à l'**ʾādām**, et l'**ʾādām** est les deux.== Genèse 5:2 le redit : il les créa *zākhāř* et **nəqévāh**, et il leur donna un seul nom, **ʾādām**.
 
-## Ce sur quoi cette fiche repose
+La frontière entre les mots n'est pourtant pas étanche. Dans l'histoire du **mabbūl**, le texte dit une fois des bêtes « *un* **ʾīsh** *et son* **ʾishshāh** » (Genèse 7:2), et juste après, des oiseaux, *zākhāř* et **nəqévāh** (Genèse 7:3).
 
-*Genèse* 1:27 et 5:2 ; les listes du **mabbūl**, où le couple sert à compter les bêtes.
+## « Un mâle enfante-t-il ? »
+
+Yiřməyāhū en fait une question absurde, pour dire la panique d'un jour terrible : « *Demandez donc, et voyez : un* zākhāř *enfante-t-il ?* » (*ʾim yoléd zākhāř* / אִם יֹלֵד זָכָר), Jérémie 30:6. Il voit pourtant tous les hommes les mains sur les reins, pâles comme au moment d'un accouchement.
+
+## Un air de famille avec la mémoire
+
+« Se souvenir » se dit *zākhař* (זָכַר), avec les mêmes lettres. On a donc imaginé que le mâle était celui dont on garde le nom. ==Personne ne sait si c'est vrai.==
+
+D'autres explications existent : le mot viendrait d'une racine qui veut dire « être pointu », et l'arabe *dhakar* désigne d'ailleurs aussi le sexe masculin. Ce qui est sûr est que le mot est très ancien, car ses voisins l'ont tous : *zikaru* en akkadien, *dikhrā* en araméen, *dhakar* en arabe.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 82 emplois y sont comptés un par un.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée זָכָר : le lien avec « se souvenir » est obscur ; l'entrée donne trois explications anciennes et ne choisit pas. Elle cite l'akkadien, l'arabe et l'araméen.
+- ==Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, à l'entrée זכר, qui penche pour le sens de « percer ».
+- [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary) de l'université de Chicago, volume Z, 1961, page 110, à l'entrée *zikaru* : mâle, pour les humains et les animaux, puis homme.
 
 ## Formes
 

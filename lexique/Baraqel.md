@@ -8,18 +8,35 @@
 
 ## Le shém
 
-*Bāřāq* (*bāřāq* / בָּרָק) — ==l'éclair== — et *ʾèl*. ==Éclair d'**ʾÉl**==.
+Dans ce nom, on entend deux mots. *Bāřāq* (*bāřāq* / בָּרָק), c'est ==l'éclair== ; l'arabe et l'akkadien le disent presque pareil. Et *ʾèl*, c'est **ʾÉl**. ==Éclair d'**ʾÉl**.==
 
-## Ce que le corpus en fait
+## Le père de Mahaway
 
-Il est l'un des **ʿīřīn**, et ==le père de [[Mahaway]]==.
+À Qumrân, près de la mer du Sel, on a retrouvé les morceaux d'un livre araméen sur les géants d'avant les eaux. Sur l'un d'eux, l'un des **gibbarayaʾ** raconte ce qu'il a vécu, et il dit : « *Bařaqel, mon père, était avec moi.* » Celui qui parle est [[Mahaway]].
 
-Ce **shém** dit quelque chose de leur condition. Ces êtres portent ==des noms qui contiennent **ʾÉl**== — l'éclair d'**ʾÉl**, mon **shém** a vu — et ce sont eux qui franchissent le domaine. On a déjà vu le motif dans la lignée de [[Qayin]], où [[Meḥouyaʾel|Məḥūyāʾél]] et [[Metoushaʾel|Məthūshāʾél]] portent ==**ʾÉl**== sans que la maison invoque. ==Porter le divin dans son nom et se tenir à son rang sont deux choses différentes.==
+Bařaqel est donc l'un des **ʿīřīn**, les éveillés, ceux qui sont descendus et qui ont eu des enfants avec des femmes. ==Son fils est à moitié du ciel, à moitié de la terre.==
 
-Le corpus le pose ici sans le commenter, et c'est plus dur ainsi.
+Des siècles plus tard, les disciples de Mani racontaient encore cette histoire en langue perse. Ils donnaient au père de Mahaway un nom de leur langue, *Wirōgdād*.
+
+## Ce qu'il a enseigné
+
+Le livre de *Ḥănōkh* dresse la liste des chefs descendus avec [[Shemiḥazah]], et l'on y trouve *Barâqîjâl*. Il dit aussi ce que chacun a appris aux hommes : les épées, les fards, les charmes. ==Lui leur a montré à lire les astres== (*Ḥănōkh* 6:7 et 8:3).
+
+## Un nom qui dit encore d'où il vient
+
+Relis la liste des descendus : presque tous leurs noms se terminent par **ʾÉl**. Ils ont quitté leur place, et ==leur nom parle toujours de celui qu'ils ont quitté==.
+
+La *Genèse* en donne un autre exemple, sans le commenter. Dans la maison de [[Qayin]], deux hommes s'appellent [[Meḥouyaʾel|Məḥūyāʾél]] et [[Metoushaʾel|Məthūshāʾél]] (*Genèse* 4:18). L'ONT y lit une même leçon : ==porter **ʾÉl** dans son nom ne suffit pas pour se tenir à son rang==.
 
 ## Voir aussi
 
-Ses compagnons : [[Shemiḥazah]], [[ʿĂzāʾzél]], et les **ʿīřīn**.
+Son fils : [[Mahaway]]. Son chef : [[Shemiḥazah]]. Un autre des descendus : [[ʿĂzāʾzél]].
 
-Son fils : [[Mahaway]].
+Ce qu'il est : un des **ʿīřīn**. Et ceux qui sont nés d'eux : les **gibbarayaʾ**.
+
+## D'où nous le savons
+
+- [« The Book of Giants », traduction de Michael Wise, Martin Abegg et Edward Cook, *The Dead Sea Scrolls: A New Translation*](https://web.archive.org/web/20250327073316/https://www.gnosis.org/library/dss/dss_book_of_giants.htm), 1996, p. 246-250. La phrase « mon père était avec moi » est dans le fragment 6Q8.
+- [*The Book of Enoch*, traduction de R. H. Charles, chapitre 6](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06) et [chapitre 8](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_08), pour la liste des chefs et pour ce qu'ils enseignent.
+- [James R. Davila, introduction au *Livre des Géants*, dans *Old Testament Pseudepigrapha: More Noncanonical Scriptures*, volume 2](https://web.archive.org/web/20250713024034/https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/2025-04/Davila-BauckhamExcerptGiants_0.pdf), 2025. Bařaqel y est le père de Mahaway, sous son nom araméen et sous son nom perse.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בָּרָק, pour l'éclair et les mots voisins.

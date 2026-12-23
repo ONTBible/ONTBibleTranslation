@@ -8,51 +8,46 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém, et les deux racines qu'on y entend
+## Le shém
 
-(*Yəřīḥō* / יְרִיחוֹ). Le nom se rattache à deux racines, et le fait remarquable est qu'elles sont faites ==des mêmes trois lettres, dans un autre ordre== :
+(*Yəřīḥō* / יְרִיחוֹ) — ==on ne sait pas d'où vient le nom==. Deux pistes se partagent les savants.
 
-- ==ירח== — yod, resh, het : *yāřéaḥ* (*yāřéaḥ* / יָרֵחַ), ==la lune== ;
-- ==ריח== — resh, yod, het : *řéaḥ* (*řéaḥ* / רֵיחַ), ==le parfum==.
+- *Yāřéaḥ*, ==la lune==. La ville aurait porté le nom d'un dieu-lune.
+- *Řéaḥ*, ==le parfum==. Au premier siècle, on y cultivait le baumier, dont la sève valait très cher.
 
-L'une comme l'autre a de quoi tenir. Une lune : la ville a pu porter le **shém** d'un culte lunaire, et ce ne serait pas la seule du pays. Un parfum : autour de sa source poussent le palmier et le baumier, et l'air y est chargé quand tout alentour ne sent que le sel.
-
-==Le corpus ne tranche pas, et l'ONT non plus==. Ce qui demeure est déjà beaucoup : deux lectures se disputent ==les mêmes lettres==, et le **shém** les garde toutes les deux.
+Les deux mots ont les mêmes lettres, dans un autre ordre. À l'oreille, le nom garde les deux.
 
 ## Le vert au milieu du sel
 
-Tu viens de l'orient. Derrière toi, des jours de pierre et de poussière. Devant toi le [[Yařdén]], qui porte dans son **shém** la descente et qui ne fait que cela — descendre, jusqu'à la mer la plus basse du monde. Tu descends avec lui, et l'air s'épaissit à mesure.
+Imagine la descente. Tout est pierre et poussière, il fait de plus en plus chaud, et tu approches de la mer du Sel. Puis, au fond, ==une tache verte==.
 
-Puis, au fond, ==une tache verte==. Une source sort du sol, et autour d'elle des palmiers, assez nombreux pour qu'on les voie de loin dans un pays où le sel a mangé le reste.
+Une source sort de terre. Le corpus appelle l'endroit *ʿīř ha-təmāřīm*, ==« la ville des palmiers »== (*Deutéronome* 34:3). Josèphe, au premier siècle, en parle comme d'un lieu divin : des palmiers de toutes sortes, du miel, du baume, et un air si doux qu'on y porte du lin quand il neige dans le reste du pays.
 
-Le corpus lui donne un second nom pour cela : ==la ville des palmiers== (*ʿīř ha-təmāřīm* / עִיר הַתְּמָרִים). Le palmier est de ceux qui rendent tout — le fruit qu'on sèche et qu'on emporte, l'ombre, la fibre pour les cordes. Autour de cette source, ==on peut habiter== ; à deux heures de marche, non.
+Là où il y a une source, des hommes viennent vivre. Au tell es-Sultan, la butte de l'ancienne ville, ==on trouve des traces de village vieilles d'au moins dix mille ans==.
 
-Une ville n'est donc pas ici un choix, c'est ==une conséquence==. Il y a de l'eau, donc il y a Yəřīḥō. Et parce qu'il n'y en a pas ailleurs, ==celui qui tient la source tient la route==.
+## La première ville
 
-## La première porte du pays
+Le peuple arrive de l'orient, et le [[Yařdén]] se traverse à des gués. En face, il y a Yəřīḥō, ses murs et sa porte, que l'on ferme le soir.
 
-La seconde chose tient à la première, et c'est elle qui fera de ce **shém** un enjeu. Le [[Yařdén]] se traverse — pas partout, à des gués. Et le gué qui compte débouche là. Qui vient de l'orient — du désert, de [[Mōʾāv]], de tout ce qui est au-delà du fleuve — passe par Yəřīḥō ou ne passe pas.
+Yəhōshuaʿ y envoie deux hommes en secret (*Josué* 2:1). Ensuite, pendant sept jours, on ne se bat pas : ==on tourne autour de la ville==. Au son du cor, le peuple crie, et la muraille tombe (6:20).
 
-Elle est donc ==la première ville du pays== au sens strict : la première qu'on rencontre en entrant, et la porte qu'il faut ouvrir avant toutes les autres. Une ville de plaine, basse, gardée par des murs, assise sur son eau.
+Personne ne doit rien garder. L'argent et l'or vont au trésor de **YHWH**, le reste est brûlé (6:24). Un homme prend quand même quelque chose et le cache. ==C'est devant la ville suivante, [[ʿAi|ʿĀy]], que tout le peuple le paiera== (7:1-5).
 
-## Ce que le corpus en fait
+## Une eau qu'on guérit
 
-Le corpus ne la nomme encore ==qu'une fois==, et de biais : dans une glose sur [[ʿAi|ʿAy]], ==pour dater==. ʿAy sera réduite en monceau ==après Yəřīḥō==. Ce « après » porte tout. Yəřīḥō est prise la première, et ce qui y est pris n'est pas mis à profit : la ville d'entrée ==revient entière== à **YHWH**, comme les prémices d'une moisson reviennent avant que la moisson soit à qui la coupe. Puis quelqu'un en garde une part — et c'est devant ʿAy, la ville suivante, petite et sans importance, que l'affaire se paie.
+Yəhōshuaʿ avait maudit celui qui la rebâtirait. Des siècles plus tard, un homme la rebâtit, et cela lui coûte deux fils (*Josué* 6:26 ; *1 Rois* 16:34).
 
-L'ordre des deux villes est donc un **mishpāt** avant d'être une chronologie. La première porte dit ==à qui appartient ce qu'il y a derrière== ; celui qui en retient quelque chose n'a pas volé un objet, ==il a contredit une réponse déjà donnée==.
+Puis ʾĔlīshāʿ y passe. L'endroit est bon, lui disent les habitants, mais l'eau est mauvaise. Il jette du sel à la source, et il dit au nom de **YHWH** : « *j'ai guéri ces eaux* » (*2 Rois* 2:19-22).
 
-## Ce que la fiche porte, et ce qui reste à venir
-
-Elle repose sur ==une glose qui ne parle même pas d'elle== : celle de [[ʿAi|ʿAy]] en *Bə-řéʾshīth* 12, où Yəřīḥō ne sert qu'à dire *quand*. Tout le reste vient de ce que le corpus dit de ce lieu ==depuis ailleurs== — la plaine du [[Yařdén]], la ville des palmiers, le gué.
-
-Yəhōshuaʿ n'est pas écrit. Le jour où il le sera, cette fiche devra être reprise entièrement : ==la ville qu'on lit ici de loin y sera racontée de près==, et ce que le récit fera de son **shém** n'est pas encore connu. Elle déclare son assise ; elle ne prétend pas être complète.
+==La première ville tombée finit avec une source guérie.==
 
 ## Voir aussi
 
-[[ʿAi|ʿAy]], la ville d'après — et la seule glose du corpus qui nomme Yəřīḥō.
+Le [[Yařdén]], qu'on traverse pour l'atteindre. [[ʿAi|ʿĀy]], la ville d'après. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], qui la prend. [[ʾÉliyyāhū]], qui passe par elle le jour de son départ.
 
-[[Yařdén]], qu'on traverse pour l'atteindre, et dont le **shém** dit la descente.
+## D'où nous le savons
 
-[[Lōt]], qui lève les yeux sur cette même plaine bien arrosée et la choisit.
-
-**mishpāt** — pour ce que l'ordre des deux villes décide.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le nom y paraît cinquante-sept fois.
+- [« Jericho », *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jericho), 1911, volume 15, pour les deux sens proposés, « parfumée » et « ville de la lune ».
+- [Flavius Josèphe, *La Guerre des Juifs*](https://www.gutenberg.org/ebooks/2850), traduction de William Whiston, livre IV, chapitre 8, paragraphe 3, pour la source, les palmiers et le baume.
+- [PBS NewsHour, « UNESCO adds ruins near ancient Jericho to list of World Heritage Sites »](https://www.pbs.org/newshour/world/unesco-adds-ruins-near-ancient-jericho-to-list-of-world-heritage-sites-in-palestine), 2023, pour l'âge du tell es-Sultan : des restes du neuvième millénaire avant notre ère.

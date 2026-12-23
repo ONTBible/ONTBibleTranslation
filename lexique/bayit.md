@@ -8,73 +8,59 @@
 
 Devant un autre mot, il se resserre en une seule syllabe : *béth*.
 
-## Ce qu'on voit
+## Quatre murs, et ceux qui sont dedans
 
-Quatre murs, un toit de branches et de terre battue, une cour où l'on cuit le
-pain. Voilà le bâtiment, et le mot le dit.
-Mais entrez, et comptez qui vit là : un homme, ses femmes, ses fils, les femmes
-de ses fils, les enfants, les serviteurs nés sous ce toit, ceux qu'on a
-achetés, les bergers, et les bêtes. Trente personnes, parfois cent.
+Des montants de porte et un linteau (*Exode* 12:7). Un toit plat, où l'on met du lin à sécher (*Josué* 2:6), et un rebord pour que personne ne tombe (*Deutéronome* 22:8). C'est une *bayith* (בַּיִת), une maison.
 
-*Bayith* (*bayith* / בַּיִת) nomme ==cet ensemble-là aussi==, et du même mot.
-Non par métaphore : pour qui parle cette langue, ==la maison est le groupe autant
-que le bâtiment==, parce que c'est une seule chose — ceux qui relèvent du même
-toit relèvent du même homme, mangent de la même jarre et répondent ensemble.
+Mais écoute **YHWH** parler à [[Noaḥ]] : « *entre, toi et toute ta* bayith, *dans l'arche* » (*Genèse* 7:1). On ne fait pas entrer des murs dans un bateau. ==La *bayith*, c'est aussi ceux qui vivent dedans.==
 
-## Une unité de gouvernance, pas une famille
+Le mot est le même. Il y a plus de deux mille emplois, et l'hébreu ne sent pas le besoin d'en avoir deux.
 
-Le corpus le pose au moment le plus grave qui soit.
-**YHWH** dit à [[Noaḥ]] d'entrer dans l'arche (*tévāh*), « *toi et toute ta maisonnée* » —
-*kol-béthəkhā*. Ce qui monte à bord n'est pas une famille au sens où nous
-l'entendons, avec ses affections et ses souvenirs. C'est ==la totalité de ceux
-qui vivent sous son autorité et dont il répond==. La glose verrouillée du corpus
-le dit exactement ainsi : ==une unité de gouvernance==.
+## Qui est de la maison ?
 
-Voilà pourquoi le mot peut servir à sauver le monde. On ne sauve pas des
-sentiments — ==on sauve une structure==, et *bayith* est le nom de la plus petite
-structure qui tienne debout toute seule.
+Pas seulement les enfants. Quand [[ʾAvřāhām]] reçoit la **mīlāh**, « *tous les **ʾanshé** de sa maison* » la reçoivent avec lui : ceux qui y sont nés, et ceux qu'on a acquis à prix d'argent chez l'étranger (*Genèse* 17:27).
 
-## La maison qui n'a pas de fils
+Un jour où il faut poursuivre des ravisseurs, il compte les hommes nés dans sa maison et formés par lui : trois cent dix-huit (14:14).
 
-Reprenez la plainte d'[[ʾAvřām]]. Il n'a pas d'enfant, et celui qui héritera est
-*bèn-mèshèq béthī* — l'intendant ==de ma maison==. Deux versets plus loin, il le
-nomme autrement encore : *bèn-bayith*, ==un fils de maison==.
+==Être d'une maison, c'est être sous la même protection et porter les mêmes conséquences.== Quand Pařʿoh prend [[Sarai|Sāřay]], les coups tombent « *sur lui et sur sa maison* » (12:17). Et quand Yəhōshuaʿ doit choisir, il ne choisit pas seul : « *moi et ma maison, nous servirons **YHWH*** » (*Josué* 24:15).
 
-L'expression est exacte et elle est cruelle. [[ʾĔlīʿèzèř]] appartient pleinement à
-cette maison : il en est, il en répond, elle lui reviendra. ==Ce qui manque n'est
-pas l'appartenance, c'est le sang.== Et le mot *bayith*, qui sait parfaitement
-dire l'appartenance, ==ne sait pas dire cette différence-là==.
+## Une maison pleine, et vide
 
-Le français doit trancher entre « maison » et « maisonnée », et la plainte
-disparaît dans le choix.
+La nuit, [[ʾAvřām]] dit ce qui le tourmente. Il n'a pas d'enfant. « *Et voici : un fils de ma maison héritera de moi* » (*Genèse* 15:3).
 
-## Ce que la maison devient quand elle dure
+*Vèn béthī*, « fils de ma maison » : quelqu'un qui n'est pas son fils. Celui-là mange à sa table, le sert, et recevra tout. Rien ne lui manque, sauf une chose.
 
-Une maison qui tient dans le temps cesse d'être un lieu : elle devient ==une
-lignée==. C'est le sens qui portera plus tard *béth Dāwid* — non un palais, mais
-une suite d'hommes qui répondent du même engagement. Le corpus écrit ici ne l'a
-pas encore, mais la mécanique y est déjà : on est *bèn-bayith*, on appartient à
-une maison, et la maison se continue.
+La réponse vient au verset suivant : « *celui qui sortira de tes entrailles, c'est lui qui héritera de toi* ». ==On peut avoir trois cents personnes chez soi et attendre quelqu'un.==
 
-Et le même mot servira pour ==la demeure de **YHWH**== — le *béth* qu'on bâtira,
-et qui n'est pas un temple au sens d'un sanctuaire parmi d'autres mais ==la
-maison de quelqu'un==. Ces deux emplois ne sont pas encore dans le corpus écrit ;
-ils sont dans le mot, et cette fiche sera reprise quand ils paraîtront.
+## Qui bâtit une maison à qui ?
 
-## Ce sur quoi cette fiche repose
+Bien plus tard, un roi regarde autour de lui. Il habite une maison de cèdre, et l'arche est sous une tente. Dāwid veut bâtir une maison à **YHWH**. La réponse arrive la nuit même.
 
-*Bə-řéʾshīth* 7 pour *kol-béthəkhā*, *Bə-řéʾshīth* 15 pour *bèn-bayith* et *béthī*.
-[[Bet-ʾEl|Béth-ʾÉl]] et les autres lieux en *béth-* portent la forme construite dans
-*Bə-řéʾshīth* 12, 13 et 28.
-==Le gros du mot est encore devant.== La maison comme lignée, la maison comme
-demeure divine, et les lois qui régissent qui en est : rien de cela n'est écrit
-ici. Fiche à reprendre.
+> « *Est-ce toi qui me bâtirais une maison pour que j'y habite ?* »
+
+Et plus loin : « ***YHWH** t'annonce que c'est **YHWH** qui te fera une maison* » (*2 Samuel* 7:5, 11).
+
+Le mot a glissé d'une phrase à l'autre. Dāwid pensait à du cèdre et à des pierres. **YHWH** parle ==de fils, et des fils de ces fils==. Le fils, ensuite, bâtira la maison de pierre (7:13).
+
+« Maison de Dāwid » est resté le nom de cette lignée. On le lit aussi hors de la Bible. Sur une pierre gravée par un roi araméen, au 9ᵉ siècle avant notre ère, et retrouvée à Dān, un vainqueur se vante d'avoir battu un roi de Yisřāʾél et un roi de *byt dwd*. ==Pour ses ennemis aussi, c'était une maison.==
+
+## La maison de quelqu'un
+
+Le temple n'a pas de nom compliqué. On dit *béth **YHWH***, la maison de **YHWH**.
+
+Avant cela, il y eut une pierre. Un homme en fuite dort dehors, la tête posée dessus. Il se réveille et dit : « *ce n'est rien d'autre qu'une maison d'**ʾĔlohīm*** » (*Genèse* 28:17). Il n'y a ni mur ni toit. Le lieu en garde le nom, [[Bet-ʾEl|Béth-ʾÉl]].
+
+Et un psaume a vu quelqu'un d'autre s'y installer, sous le toit de la grande maison, près des autels : « *même l'oiseau a trouvé une maison* » (*Psaumes* 84:4, 84:3 dans les Bibles françaises).
 
 ## Voir aussi
 
-*bén*, dont on est le *bèn-bayith*. *ʿīř*, l'autre unité, celle qui a un mur.
-*gan*, l'espace clos d'un autre genre. *māqōm*, le lieu qui tient debout ce qui
-s'y trouve. **ʾīsh**, qui quitte son père et sa mère.
+*bānāh*, bâtir. *bath*, la fille de la maison. *ʿīř*, la ville. **māqōm**, le lieu où l'on tient debout.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Plus de 2 000 emplois, dont 109 dans la *Genèse*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בית : la maison, la tente parfois, la maisonnée, la lignée, le temple. Ils disent que l'origine du mot est incertaine. Il est commun à presque toutes les langues voisines.
+- [La stèle de Tel Dan](https://cojs.org/tel_dan_stele-_c-_840_bce/), présentée par le Center for Online Judaic Studies : texte, traduction, et *byt dwd* à la ligne 9. C'est la plus ancienne mention connue de Dāwid hors de la Bible.
 
 ## Formes
 
