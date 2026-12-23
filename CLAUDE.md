@@ -3072,6 +3072,21 @@ d'accent des fiches était fausse.
 | `th` | [θ], celui de *think* | le tav sans dagesh de Tibériade |
 | `w` | [w] | la valeur ancienne, attestée par le grec et le latin (KB-0075). Tibériade disait [v] |
 | `v` | [v] | le bet sans dagesh de Tibériade (KB-0074) |
+| `ā` | [a] | le qamets des transcriptions grecques (Khan, p. 253). Tibériade disait [ɔ], un *o* ouvert (p. 244) |
+| `ə` | un *e* très bref | les transcriptions grecques et latines (Khan, p. 306-307). Tibériade disait [a] (p. 305) |
+| `ts` | [ts] | la lecture d'aujourd'hui. Tibériade disait un *s* épais, le ص de l'arabe (Khan, p. 220) |
+
+**La feuille part de zéro et vise la voix haute** — demande de l'auteur du
+23 décembre 2026, au soir : après l'avoir lue, n'importe qui doit pouvoir prononcer
+l'hébreu, et sa longueur n'est pas un problème. Chaque son y a son geste, un exercice
+et un mot ; neuf mots et trois versets y sont décomposés. Un titre `### signe — lettre`
+devient une tuile dans l'app : garder cette forme, un seul mot hébreu après le tiret.
+
+**Quatre règles pour le lecteur trouvent la syllabe appuyée 88 fois sur 100**, mesuré
+sur 212 841 mots d'au moins deux syllabes : *-ayim* ; *è-è*, *é-è*, *o-è* suivis d'une
+consonne ; *-èkhā*, *-èhā*, *-énū*, *-āhū* ; sinon la dernière. Les trois premières ne se
+trompent presque jamais ; la quatrième tient à 91 % après une consonne et à 78 % après
+une voyelle.
 
 **L'accent se lit, il ne se déduit pas.** Mesuré sur tout le témoin
 (`sources/he-wlc`) le 23 décembre 2026 : 75,1 % des mots ont l'accent sur la
