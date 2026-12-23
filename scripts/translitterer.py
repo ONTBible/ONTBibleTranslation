@@ -37,7 +37,7 @@ VOWEL_POINTS = {SHVA, HATAF_SEGOL, HATAF_PATAH, HATAF_QAMATS, HIRIQ, TSERE, SEGO
                 PATAH, QAMATS, HOLAM, HOLAM_HASER_VAV, QUBUTS, QAMATS_QATAN}
 SILLUQ = "\u05AF"  # marque interne : le meteg du dernier mot du verset est un silluq
 ACCENTS = {chr(c) for c in range(0x0591, 0x05AF)} | {SILLUQ}
-PREPOSITIVE = {"\u05A0", "\u05AD"}  # telisha gedola, dehi (système poétique)
+PREPOSITIVE = {"\u05A0", "\u05AD", "\u059D", "\u05AB"}  # telisha gedola ; dehi, geresh muqdam, ole (système poétique)
 YETIV = "\u059A"  # ne se pose que sur un mot accentué dès sa première syllabe
 QADMA = "\u05A8"  # le témoin écrit ainsi le premier signe d'un pashta redoublé
 POSTPOSITIVE = {"֙", "֩", "֒", "֮"}  # pashta, telisha qetana, segol, zinor
@@ -57,14 +57,36 @@ SHORT_VOWELS = {"a", "è", "i", "u", "o"}
 
 # Lemmes OSHB des noms divins.
 DIVINE_LEMMAS = {"430": "ʾelohim", "410": "ʾel", "136": "ʾadonai", "7706": "shaddai",
-                 "5945 b": "ʿelyon", "426": "ʾelah"}
+                 "5945 b": "ʿelyon", "426": "ʾelah", "433": "ʾeloah"}
 TETRAGRAM_LEMMAS = {"3068", "3069"}
 # Lemmes dont le qamets est toujours bref, accent ou non (כֹּל / כָּל־).
-QAMETS_QATAN_LEMMAS = {"3605", "3606"}
+QAMETS_QATAN_LEMMAS = {"3605", "3606", "3626"}
+JERUSALEM_LEMMA = "3389"
+ISSACHAR_LEMMA = "3485"
+# Noms en o dont la voyelle s'abrège devant un maqqef : ḥoq-, ʿoz-, gədol-…
+SHORTENED_BEFORE_MAQQEF_LEMMAS = {"2706", "5797", "8537", "7230", "4753", "1419 a", "2889 a", "2889", "1419", "7230 a", "7076", "5794", "7227 a", "7227"}
 # Exceptions lexicales au calcul syllabique, sur le PREMIER qamets du radical :
 #   bāttīm (בַּיִת) garde un qamets long devant le dagesh ;
 #   les pluriels des ségolés en o gardent le o en syllabe ouverte (shorāshīm).
-FIRST_QAMETS_EXCEPTIONS = {"1004 b": "ā", "8328": "o", "6944": "o", "2320": "o", "168": "o", "3379": "ā", "402": "o", "1116": "ā", "7105 a": "ā"}
+FIRST_QAMETS_EXCEPTIONS = {
+    "1004 b": "ā", "3379": "ā", "1116": "ā", "7105 a": "ā",
+    "8328": "o", "6944": "o", "2320": "o", "168": "o", "402": "o", "2706": "o",
+    "3540": "o",                                      # Kədořlāʿomèř, écrit une fois sans son shva
+    "8033": "ā", "3220": "ā", "577": "ā",             # shāmmāh, yāmmāh, ʾānnāʾ
+    "6886": "ā", "6891": "ā",                         # Tsāřəfath, Tsāřəthān
+    # araméen : ʿāləmāʾ, sāfəřāʾ, bāvəlāyéʾ, sāřəkhayyāʾ, gədāvəřayyāʾ, dəthāvəřayyāʾ, shəlāmkhōn
+    "5957": "ā", "5613": "ā", "896": "ā", "5632": "ā", "1411": "ā", "1884": "ā", "8001": "ā",
+    "1315": "ā", "1705": "ā", "3471": "ā",            # Bāsəmath, Dāvəřath, yāshəféh : un accent ou un meteg le dit ailleurs
+    "1005": "ā", "1907": "ā", "8115": "ā",
+    "1867": "ā", "1868": "ā",                         # Dāřəyāwèsh : le perse dit Dāraya-
+}
+# Tous les qamets de ces lemmes ont la même longueur.
+EVERY_QAMETS = {"148": "ā", "870": "ā", "4779": "ā",  # araméen : ʾădařgāzəřayyāʾ, bāthəřākh, māřādtāʾ
+                "6995": "o", "6904": "o"}              # qotonnī, qovollō
+# Le pluriel ha-qədāshīm n'a pas le o de qodāshīm : l'exception ne vaut que sous le ק.
+FIRST_LETTER_ONLY_LEMMAS = {"6944"}
+# Pluriels qui, sans article, garderaient un autre début : bā-ʾŏhālīm porte donc l'article.
+ARTICLE_IMPLIED_LEMMAS = {"168", "590", "591"}
 # Une lecture minoritaire (moins de 3 % des occurrences) n'est pas un doute.
 MINOR_SHARE = 0.03
 # (lemme du préfixe, lemme du radical) : prépositions composées du dictionnaire.
@@ -134,6 +156,19 @@ def clusters_of(word: str) -> list[Cluster]:
     return out
 
 
+def _restore_unwritten_yod(cl: list[Cluster]) -> list[Cluster]:
+    """יְרוּשָׁלִַם : le ל porte deux voyelles, la seconde est celle d'un yod qu'on
+    lit sans qu'il soit écrit (Yəřūshālayim ; Yəřūshālaymāh avec le ה locatif)."""
+    out: list[Cluster] = []
+    for c in cl:
+        out.append(c)
+        second = c.marks & {HIRIQ, SHVA}
+        if second and c.marks & {PATAH, QAMATS}:
+            c.marks = c.marks - second
+            out.append(Cluster("י", set(second)))
+    return out
+
+
 # --- Le moteur -----------------------------------------------------------
 
 @dataclass
@@ -145,11 +180,18 @@ class Analysis:
 
 def _transliterate_segmented(word: str, prefix_lens: list[int], accented: bool,
                              proper: bool, stem_lemma: str | None,
-                             stem_morph: str = "", suffix_len: int = 0) -> Analysis:
+                             stem_morph: str = "", suffix_len: int = 0,
+                             bare_preposition: bool = False) -> Analysis:
     """`word` : un seul mot graphique pointé (avec ou sans accents).
     `prefix_lens` : nombre de lettres de chaque préfixe, dans l'ordre.
     `accented` : True si la forme vient du témoin (accents fiables)."""
+    if prefix_lens and letters_only(word) == "כל":
+        prefix_lens, stem_lemma = [], "3605"          # כָּל־קֳבֵל, כָּל־עֻמַּת : lu kol
     cl = clusters_of(word)
+    if stem_lemma == JERUSALEM_LEMMA:
+        cl = _restore_unwritten_yod(cl)
+    if stem_lemma == ISSACHAR_LEMMA:                  # le second ש ne se lit pas : Yissākhāř
+        cl = [c for c in cl if c.base != "ש" or c.marks & {SHIN_DOT, SIN_DOT}]
     doubts: list[str] = []
     n = len(cl)
     if n == 0:
@@ -227,6 +269,7 @@ def _transliterate_segmented(word: str, prefix_lens: list[int], accented: bool,
     # 2. Accent tonique.
     nuclei = [i for i, c in enumerate(cl) if c.role != "mater" and (c.point not in (None, SHVA) or c.vowel)]
     stress_idx: set[int] = set()
+    doubled_pashta = False
     if accented:
         true_accent = any(c.marks & ACCENTS for c in cl)
         main = [i for i, c in enumerate(cl)
@@ -240,9 +283,14 @@ def _transliterate_segmented(word: str, prefix_lens: list[int], accented: bool,
         elif len(pashta) >= 2:
             stress_idx.add(pashta[0])
         elif doubled:
+            doubled_pashta = True
             stress_idx.add(doubled[0])   # pashta redoublé : le premier signe dit l'accent
         elif has_positional and nuclei:
             stress_idx.add(nuclei[-1])
+    # Metigah : un qadma devant l'accent du même mot n'est pas tonique (ʿořpəkhèm).
+    if stress_idx and len(stress_idx) > 1 and not doubled_pashta:
+        stress_idx = {i for i in stress_idx
+                      if i == max(stress_idx) or (cl[i].marks & (ACCENTS | {METEG})) != {QADMA}}
     for i in stress_idx:
         cl[i].stressed = True
     # accent principal = le dernier ; les autres sont secondaires (comme le meteg)
@@ -274,7 +322,7 @@ def _transliterate_segmented(word: str, prefix_lens: list[int], accented: bool,
         else:
             is_forte = True
         if is_forte:
-            if i == stem_start and i in prefix_ends:
+            if i in prefix_ends:
                 prefix_forte[i] = True   # dagesh de l'article, du wa-, de mi- : non écrit
             else:
                 forte[i] = True
@@ -294,8 +342,12 @@ def _transliterate_segmented(word: str, prefix_lens: list[int], accented: bool,
             return False
         if unstressed_word and closed and i + 1 == n - 1:
             return False                       # devant maqqef : timshol-bō
+        if i + 1 < n and forte[i + 1] and not cl[i].stressed and not cl[i].has(METEG):
+            return False                       # pual, suffixes : məʾoddām, ḥonnénī
         if binyan == "H":
             return False                       # hofal : hoqṭal
+        if binyan == "j" or (binyan == "q" and conj == "i" and i == stem_start + 1 and cl[stem_start].point == SHVA):
+            return False                       # yofyāfīthā ; təʾokhləhū
         if binyan == "q" and conj in ("c", "v"):
             return False                       # qoṭlō, qoṭlī
         if conj in ("w", "j") and closed and i + 1 >= stem_end - 1:
@@ -341,10 +393,24 @@ def _transliterate_segmented(word: str, prefix_lens: list[int], accented: bool,
                                          (cl[j].base in GUTTURALS and cl[j].vowel_kind == "qamets_qatan"))
         closed = closes_syllable(j)
         only_meteg = accented and not any(q.marks & ACCENTS for q in cl)
-        if i < stem_start:
+        if i < stem_start and ((bare_preposition and nxt_is_hataf_qamets
+                                    and (stem_lemma not in ARTICLE_IMPLIED_LEMMAS or stem_morph.endswith("c")))
+                               or (unstressed_word and closed and i == n - 2)):
+            c.vowel, c.vowel_kind = "o", "qamets_qatan"   # sans article : bo-ḥŏřī ; ko-l
+        elif i < stem_start:
             # qamets d'un préfixe (hā-, wā-, lā-) : allongement, toujours long
             c.vowel, c.vowel_kind = "ā", "qamets_gadol"
-        elif stem_lemma in FIRST_QAMETS_EXCEPTIONS and i == first_stem_qamets:
+        elif stem_lemma in EVERY_QAMETS:
+            v = EVERY_QAMETS[stem_lemma]
+            c.vowel, c.vowel_kind = v, ("qamets_gadol" if v == "ā" else "qamets_qatan")
+        elif nxt_is_hataf_qamets and binyan == "H" or (
+                binyan == "q" and conj == "c" and suffix_len and j < n - 1 and cl[j].vowel_kind == "qamets_qatan"):
+            c.vowel, c.vowel_kind = "o", "qamets_qatan"   # thoʿovdém ; moʾoskhèm, qořovkhèm
+        elif binyan == "q" and conj in ("c", "v") and j < stem_end and cl[j].point == SHVA \
+                and (i == stem_start or (conj == "c" and cl[j].base != "ת")):
+            c.vowel, c.vowel_kind = "o", "qamets_qatan"   # shomřénī ; ʾăkholkhā : la voyelle de shəmoř, ʾăkhol
+        elif stem_lemma in FIRST_QAMETS_EXCEPTIONS and i == first_stem_qamets \
+                and (i == stem_start or stem_lemma not in FIRST_LETTER_ONLY_LEMMAS):
             v = FIRST_QAMETS_EXCEPTIONS[stem_lemma]
             c.vowel, c.vowel_kind = v, ("qamets_gadol" if v == "ā" else "qamets_qatan")
         elif stem_lemma in QAMETS_QATAN_LEMMAS and i == first_stem_qamets:
@@ -360,11 +426,18 @@ def _transliterate_segmented(word: str, prefix_lens: list[int], accented: bool,
             # l'impératif qal, au hofal, et en finale du wayyiqtol/jussif court
             c.vowel, c.vowel_kind = "ā", "qamets_gadol"
         elif j == stem_end - 1 and j < n and cl[j].point == SHVA and stem_end < n \
-                and cl[stem_end].base == "כ" and cl[stem_end].point == QAMATS:
+                and cl[stem_end].base == "כ" and cl[stem_end].point == QAMATS and not forte[j]:
             # nom + suffixe -ְךָ : dəvārəkhā, səkhārəkhā — qamets long, shva prononcé
             c.vowel, c.vowel_kind = "ā", "qamets_gadol"
+        elif not binyan and j == stem_end - 1 < n - 1 and cl[j].base == "ת" and stem_lemma != "6596":
+            c.vowel, c.vowel_kind = "ā", "qamets_gadol"   # -āth- devant un suffixe : minḥāthhōn (mais pothhén)
+        elif not binyan and j < n and cl[j].base == "י" and cl[j].point == SHVA:
+            c.vowel, c.vowel_kind = "ā", "qamets_gadol"   # qadmāythāʾ
         elif c.stressed or c.has(METEG):
             c.vowel, c.vowel_kind = "ā", "qamets_gadol"
+        elif closed and accented and j == n - 1 and cl[j].point is None and not (
+                (binyan == "q" and conj in ("c", "v", "i", "j", "w", "h")) or stem_lemma in SHORTENED_BEFORE_MAQQEF_LEMMAS):
+            c.vowel, c.vowel_kind = "ā", "qamets_gadol"   # hā-ʿām- , ʾādām- : le maqqef n'abrège pas ces noms
         elif nxt_is_hataf_qamets or (closed and (accented or j < n - 1 or (j == n - 1 and cl[j].point == SHVA))):
             c.vowel, c.vowel_kind = "o", "qamets_qatan"
             if not accented:
@@ -577,7 +650,9 @@ def _segments(seg: str, morph: str, lem: str):
         pos = mparts[0] if mparts else ""
         return [], pos.startswith("Np"), (lparts[-1] if lparts else ""), pos, 0
     # radical = dernière partie qui n'est pas un suffixe
-    stem = max((k for k, m in enumerate(mparts) if not m.startswith("S")), default=0)
+    # (S : pronom ou ה locatif ; Td final : l'article araméen, qui se pose après le nom)
+    stem = max((k for k, m in enumerate(mparts)
+                if not m.startswith("S") and not (k and k == len(mparts) - 1 and m == "Td")), default=0)
     if len(parts) != len(mparts):
         stem = 0
     prefix_lens = [len(letters_only(p)) for p in parts[:stem]]
@@ -590,6 +665,11 @@ def _segments(seg: str, morph: str, lem: str):
             and (pos.startswith("R") or pos.endswith("c")):   # état construit seulement : bəthōkh, pas bat-tāwèkh
         prefix_lens = prefix_lens[:-1]
     return prefix_lens, pos.startswith("Np"), lemma, pos, suffix_len
+
+
+def _ends_with_bare_preposition(morph: str, prefix_lens: list[int]) -> bool:
+    """Le préfixe collé au radical est-il une préposition sans article ?"""
+    return bool(prefix_lens) and morph[1:].split("/")[len(prefix_lens) - 1] == "R"
 
 
 def _cut_after_letters(t: str, k: int) -> str:
@@ -729,7 +809,8 @@ def analyser_mot(word: str, nom_propre: bool | None = None, prefer_refs: set | N
             prefix = a.text.rsplit("-", 1)[0] + "-" if plens else ""
             a = Analysis(prefix + "YHWH", ["tétragramme : YHWH, voyelles du qeré ignorées"], [("YHWH", "cons")])
         else:
-            a = _transliterate_segmented(t, plens, True, proper or divine, lemma, spos, slen)
+            a = _transliterate_segmented(t, plens, True, proper or divine, lemma, spos, slen,
+                                         bare_preposition=_ends_with_bare_preposition(morph, plens))
             if divine:
                 a.doubts.append(f"casse selon le sens : nom divin ({DIVINE_LEMMAS[lemma]}), majuscule seulement s'il désigne Dieu")
         if from_stem:

@@ -11,7 +11,7 @@
 
 (*Béth-ʾÉl* / בֵּית־אֵל). Deux mots que l'hébreu garde séparés : *béth*, la maison de, et **ʾÉl**. ==La maison d'**ʾÉl**.==
 
-C'était une ville des hauteurs, à une bonne quinzaine de kilomètres au septentrion de Yəřūshālim. On la reconnaît d'ordinaire dans le village de Beitin.
+C'était une ville des hauteurs, à une bonne quinzaine de kilomètres au septentrion de Yəřūshālayim. On la reconnaît d'ordinaire dans le village de Beitin.
 
 ## Une tente et un autel
 
@@ -44,7 +44,7 @@ Ceux qui y passent : [[ʾAvřām]], puis [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. La ville y est nommée plus de soixante-dix fois, et *sullām* une seule.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בֵּית־אֵל : l'ancien nom, Lūz, et le lieu de culte.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, au mot סֻלָּם : un mot employé une seule fois, tiré du verbe « élever ».
-- [« Bethel », *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bethel), 11e édition, 1911 : le site, sa distance de Yəřūshālim, et les rochers étranges qui l'entourent.
+- [« Bethel », *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bethel), 11e édition, 1911 : le site, sa distance de Yəřūshālayim, et les rochers étranges qui l'entourent.
 
 ## Source
 

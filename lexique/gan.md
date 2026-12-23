@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-*Gan* (*gan* / גַּן) vient de *gānan*, ==couvrir, entourer, protéger==. Ésaïe emploie ce verbe pour **YHWH** au-dessus de Yəřūshālim : il la couvrira « *comme des oiseaux qui volent* » (Ésaïe 31:5).
+*Gan* (*gan* / גַּן) vient de *gānan*, ==couvrir, entourer, protéger==. Ésaïe emploie ce verbe pour **YHWH** au-dessus de Yəřūshālayim : il la couvrira « *comme des oiseaux qui volent* » (Ésaïe 31:5).
 
 Un *gan* n'est donc pas « la nature ». C'est ==un morceau de terre enclos et gardé==. Il y en a de toutes tailles : un potager qu'on arrose au pied (Deutéronome 11:10), le jardin du roi près du rempart (2 Rois 25:4). Le Cantique le dit d'un mot : la bien-aimée est « *un* gan *fermé* » (Cantique 4:12).
 
