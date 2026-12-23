@@ -8845,24 +8845,6 @@ encombrerait ce journal sans rien y ajouter.
 > ==Une divergence déclarée et datée n'est pas une divergence== — ce qui se perd
 > est ce que personne n'a inscrit comme absent.
 
-### 2 décembre 2026 — le veilleur nomme les fichiers fantômes *(local)*
-
-`scripts/veiller-sur-l-espace.py` interroge désormais `lsof +L1` sous l'alerte
-et à chaque `--dire`, et nomme le processus qui retient plus de 2 Go de
-fichiers supprimés. Cause : `CoreSimulatorService` retenait **30 Go** de
-runtimes simulateur supprimés, invisibles à `du` comme à CleanMyMac.
-
-**Ce que `lsof` mesure et que `du` ne peut pas.** `du` parcourt des dossiers ;
-un fichier supprimé n'est plus dans aucun dossier, donc `du` ne le compte pas,
-`rm` ne le rend pas, et seul le processus qui le tient ouvert peut le libérer.
-Le 2 décembre, `df` disait 412 Go occupés et `sudo du` en comptait 315. Un
-veilleur qui ne mesure que l'espace apparent est aveugle à cette espèce **par
-construction** : ne pas « simplifier » le script en retirant l'appel à `lsof`.
-
-Rien à porter dans les autres dépôts : le script ne vit qu'ici. Ce que les
-sessions doivent savoir est écrit dans le `CLAUDE.md` de la racine, section
-« Le disque se remplit tout seul » — la troisième fuite.
-
 ## 8 décembre 2026 — le site publie désormais l'état d'accessibilité de l'app
 
 `ontbible.com/fr/accessibilite` ouvre, et son adresse va dans le champ
@@ -13565,6 +13547,28 @@ vault).
 | `ONTBibleTranslation` | huit puces au §2.5 |
 | `ONTBibleApp` | émettre les fiches de vocabulaire et les joindre par Strong ; iOS et Android les ouvrent depuis le mot hébreu |
 | `ONTBibleWebapp` | la même ouverture sur le site, une fois le pipeline prêt |
+
+## 16 décembre 2026 — les références à espace insécable, et les renvois des ḥuqqot
+
+Issue #740. Une référence écrite avec une insécable entre le nom et le
+chiffre (« Ésaïe 6:16 », U+00A0 ou U+202F) sortait en texte nu : la classe
+`[  ]` du motif `REFERENCE` (`pipeline/src/inline.rs`) ne contenait que deux
+espaces ordinaires. Elle accepte maintenant les deux insécables, et le nom du
+livre est normalisé avant la liste blanche. Les renvois des ḥuqqot passent
+aussi par `resoudre_les_references` et reçoivent leur `usfm`.
+
+Mesuré sur l'atelier d'essai : 497 références de plus ; 206 des 281 renvois
+des ḥuqqot portent un `usfm` (aucun avant). Corpus public : 845 références,
+inchangé.
+
+### Ce que ça change pour les voisins
+
+- **Le vault** : rien. L'insécable reste la bonne typographie.
+- **iOS** : rien à coder. `AlerteDuLivreIndisponible` ouvre déjà la Bible
+  externe ; ces références y arrivent maintenant. Il faut un nouveau paquet
+  de l'atelier pour le voir sur l'iPhone.
+- **Android** : rien. Il lit les mêmes nœuds `reference`.
+- **Le site** : rien. `dist/` public est identique.
 
 ## 17 décembre 2026 — une vraie hiérarchie de titres, pour des yeux qui en ont besoin
 

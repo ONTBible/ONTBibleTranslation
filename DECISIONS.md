@@ -543,7 +543,6 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Et une capture fraîche à la date, périmée au contenu
 - Le relevé a été refait, et il a fallu trois rédactions
 - 28 novembre 2026 — un veilleur qui rougit toutes les six heures, et muet
-- 2 décembre 2026 — le veilleur nomme les fichiers fantômes *(local)*
 - Ce que ça engage, et c'est nouveau
 - Et dans l'autre sens : rien
 - La règle pratique
@@ -683,6 +682,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Android, parité de #608, lot D : le focus d'arrivée
 - Android, parité de #608, lot C : Récents, le texte par onglet, le nom court
 - Android : le fond des écrans d'onglet s'assombrit
+- Ce que ça change pour les voisins
 - Ce que ça change pour les voisins
 - Ce que ça change pour les voisins
 - Ce que ça change pour les voisins
