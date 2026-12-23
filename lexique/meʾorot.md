@@ -28,7 +28,7 @@ Une fonction, précise et subalterne : ==ils gouvernent le temps==. Ils marquent
 
 ## Formes
 
-meʾorot · maʾor · ha-meʾorot · li-mʾorot
+meʾorot · maʾor · ha-meʾorot · li-mʾorot · məʾořoth · məʾōřoth
 
 ## Source
 

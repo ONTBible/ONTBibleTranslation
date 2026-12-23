@@ -18,6 +18,10 @@ Les deux mots reviennent ensemble beaucoup plus tard, chez un **naviʾ**, pour d
 
 Le **mabbul** raconte la même chose en action : quand la séparation des eaux lâche, le monde ne disparaît pas, il ==retourne à l'indistinct==. C'est pourquoi le récit du retrait des eaux reprend, geste pour geste, le vocabulaire du premier chapitre. Il faut refaire ce qui avait été fait : non pas produire, mais séparer et assigner de nouveau.
 
+## Formes
+
+thohū wā-vohū
+
 ## Source
 
 8414 + 922 · תֹהוּ וָבֹהוּ

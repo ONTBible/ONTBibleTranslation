@@ -20,6 +20,10 @@ Et elle porte la première distinction **tahor** du corpus, avant qu'aucune loi 
 
 Le mot voisin *behemot*, au pluriel amplifié, servira ailleurs à nommer une bête énorme et insaisissable — la ==behemah== poussée au-delà de ce qu'un homme peut mener. La langue joue sur le contraste : ce qui devrait être à portée, et qui ne l'est pas.
 
+## Formes
+
+bəhémāh
+
 ## Source
 
 929 · בְּהֵמָה

@@ -18,6 +18,10 @@ C'est ainsi que le corpus traite systématiquement les puissances des cosmologie
 
 Ce qui donne au **mabbul** sa véritable ampleur. Les sources du grand ==tehom== se fendent : ce n'est pas la pluie qui tombe, c'est ==l'eau d'avant qui revient==. La séparation lâche, et le monde retourne à l'état où rien n'a de bord.
 
+## Formes
+
+thəhōm
+
 ## Source
 
 8415 · תְּהוֹם
