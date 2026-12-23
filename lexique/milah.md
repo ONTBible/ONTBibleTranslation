@@ -16,7 +16,7 @@ Voilà pourquoi « circoncision » ne suffit pas. Le mot latin décrit une opér
 
 Le corpus, lui, ne s'arrête pas à la chair. Ce qui est retiré s'appelle l'**ʿořlāh**, ce qui est encore couvert — et le mot vaut aussi bien pour un cœur, des lèvres ou un fruit. Une oreille *ʿăřélāh*, dit Yiřməyāhū, ne peut pas écouter (*Jérémie* 6:10). Rashi, au onzième siècle, en tire le sens du mot partout : ==ce qui est bouché==. La ==mīlāh== est donc une ouverture autant qu'une coupe.
 
-Le texte y mène lui-même. Mosheh demande au peuple de circoncire l'**ʿořlāh** de son **lév** (*Deutéronome* 10:16). Des siècles plus tard, *Yiřməyāhū* le demande encore aux hommes de Yəhūdāh, qui portent pourtant déjà le signe dans leur chair (*Jérémie* 4:4). Puis la *Tōřāh* dit que **YHWH** le fera de sa main (*Deutéronome* 30:6).
+Le texte y mène lui-même. Moshèh demande au peuple de circoncire l'**ʿořlāh** de son **lév** (*Deutéronome* 10:16). Des siècles plus tard, *Yiřməyāhū* le demande encore aux hommes de Yəhūdāh, qui portent pourtant déjà le signe dans leur chair (*Jérémie* 4:4). Puis la *Tōřāh* dit que **YHWH** le fera de sa main (*Deutéronome* 30:6).
 
 ## Yisřāʾél n'était pas seul
 

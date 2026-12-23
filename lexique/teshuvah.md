@@ -37,7 +37,7 @@ Plus tard, chez les rabbins, le nom **təshūvāh** prendra tout ce sens-là : l
 
 Il suppose donc un lieu d'où l'on est parti. On ne revient que vers quelqu'un qu'on a connu. Le *Deutéronome* met les deux dans la même phrase : « *tu reviendras jusqu'à* **YHWH** *ton* **ʾĔlohīm** », car « *il n'oubliera pas la* **bəřīth** *de tes pères* » (4:30-31). ==On peut revenir parce que le lien tient encore.==
 
-L'**ʾĕmūnāh** est de la même sorte. On la prend pour un sentiment, et l'hébreu la dit d'abord d'un corps : les mains de Mosheh, qu'on soutient, restent **ʾĕmūnāh**, fermes, jusqu'au coucher du soleil (*Exode* 17:12). ==Se retourner, tenir ferme : des gestes, avant d'être des états d'âme.==
+L'**ʾĕmūnāh** est de la même sorte. On la prend pour un sentiment, et l'hébreu la dit d'abord d'un corps : les mains de Moshèh, qu'on soutient, restent **ʾĕmūnāh**, fermes, jusqu'au coucher du soleil (*Exode* 17:12). ==Se retourner, tenir ferme : des gestes, avant d'être des états d'âme.==
 
 La **təvīlāh**, le passage par les eaux, peut en être le geste : le corps entre dans l'eau, et il en ressort tourné vers celui qu'il cherche.
 

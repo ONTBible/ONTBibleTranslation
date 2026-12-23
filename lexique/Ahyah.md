@@ -12,7 +12,7 @@
 
 Les fragments araméens de Qumrân écrivent le nom avec un *h* au début. Ils ne portent pas les voyelles, et *Hahyah* est la lecture la plus proche des lettres. ==*Ahyah*, sans le premier *h*, vient d'ailleurs== : c'est la forme que gardaient les manichéens d'Asie centrale, qui lisaient encore le livre des siècles plus tard.
 
-Le Talmud a presque la même. Il nomme Sīḥōn et ʿŌg, deux rois que Mosheh a vaincus, « *fils d'ʾĂḥiyyāh, fils de Shamḥazaʾy* ». On y reconnaît Shemiḥazah, le père de nos deux frères. ==Le nom avait donc survécu dans deux mondes qui ne se lisaient pas.== L'ONT garde les deux formes.
+Le Talmud a presque la même. Il nomme Sīḥōn et ʿŌg, deux rois que Moshèh a vaincus, « *fils d'ʾĂḥiyyāh, fils de Shamḥazaʾy* ». On y reconnaît Shemiḥazah, le père de nos deux frères. ==Le nom avait donc survécu dans deux mondes qui ne se lisaient pas.== L'ONT garde les deux formes.
 
 ## Deux façons de lire, un seul personnage
 

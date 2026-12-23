@@ -12,7 +12,7 @@
 
 Deux hommes sont aux deux bouts d'un champ, et l'un ==appelle== l'autre. Voilà le geste de départ : ==qāřāʾ== (*qāřāʾ* / קָרָא), c'est faire porter sa voix jusqu'à quelqu'un.
 
-De là viennent des sens que le français sépare. On crie, on appelle, on convoque. On proclame devant une ville. On nomme. Et ==on lit==, parce que lire, dans ce monde, se fait à voix haute : Mosheh prend le livre de la **bəřīth** et il *qāřāʾ* « *aux oreilles du peuple* » (Exode 24:7).
+De là viennent des sens que le français sépare. On crie, on appelle, on convoque. On proclame devant une ville. On nomme. Et ==on lit==, parce que lire, dans ce monde, se fait à voix haute : Moshèh prend le livre de la **bəřīth** et il *qāřāʾ* « *aux oreilles du peuple* » (Exode 24:7).
 
 ## Nommer, c'est installer
 

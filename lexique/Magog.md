@@ -8,13 +8,13 @@
 
 (*Māgōg* / מָגוֹג) est un peuple du septentrion. ==Lequel ? On ne le sait pas.==
 
-Au premier siècle, Flavius Josèphe y voyait les Scythes, des cavaliers des steppes. Beaucoup de savants regardent plutôt vers la Lydie, à l'occident de l'Anatolie. Un de ses rois s'appelait Gygès, *Gugu* en assyrien, et ce nom ressemble à celui de Gog. *Māgōg* serait alors « le pays de Gog ». Aucune des deux idées n'est prouvée.
+Au premier siècle, Flavius Josèphe y voyait les Scythes, des cavaliers des steppes. Beaucoup de savants regardent plutôt vers la Lydie, à l'occident de l'Anatolie. Un de ses rois s'appelait Gygès, *Gugu* en assyrien, et ce nom ressemble à celui de Gōg. *Māgōg* serait alors « le pays de Gōg ». Aucune des deux idées n'est prouvée.
 
 ## Un fils, puis une armée
 
 Dans la table des peuples, Māgōg est ==un nom dans une liste==. Il est le deuxième fils de [[Yafet|Yèfèth]] (*Genèse* 10:2), et rien d'autre n'est dit de lui, ni en bien ni en mal.
 
-Le nom revient chez *Yəḥèzqéʾl*, et tout change : « *tourne ta face vers Gog, la terre du Māgōg* » (*Ézéchiel* 38:2). Gog est un chef. Il monte du fond du septentrion contre un pays qui vit tranquille, avec [[Gomer|Gomèř]] et [[Togarmah|Togařmāh]] dans ses troupes. Puis le feu tombe sur Māgōg lui-même (*Ézéchiel* 39:6).
+Le nom revient chez *Yəḥèzqéʾl*, et tout change : « *tourne ta face vers Gōg, la terre du Māgōg* » (*Ézéchiel* 38:2). Gōg est un chef. Il monte du fond du septentrion contre un pays qui vit tranquille, avec [[Gomer|Gomèř]] et [[Togarmah|Togařmāh]] dans ses troupes. Puis le feu tombe sur Māgōg lui-même (*Ézéchiel* 39:6).
 
 ==Ne lis pas la liste à travers la vision.== Quand la table des peuples nomme Māgōg, elle ne parle pas encore de guerre. Elle présente une famille.
 
