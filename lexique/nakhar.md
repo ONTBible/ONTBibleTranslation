@@ -15,7 +15,7 @@ Yəhūdāh a laissé un sceau, un cordon et un bâton en gage à une femme qu'il
 
 Les frères de Yōséf trempent la tunique dans le sang d'un bouc et la portent à leur père. « *Reconnais donc si c'est la tunique de ton fils.* » ==Il reconnaît==, et il déchire ses vêtements.
 
-Et la troisième est la plus terrible, parce que ==celui qui tend l'objet ne sait pas ce qu'il tend==. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] fouillé par Lāvān lui dit : « *reconnais pour toi ce qui est à toi chez moi, et prends-le* » — puis ajoute que celui chez qui l'on trouvera les dieux ==ne vivra pas==. Il ignore que Rachel les a pris, et qu'elle est assise dessus.
+Et la troisième est la plus terrible, parce que ==celui qui tend l'objet ne sait pas ce qu'il tend==. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] fouillé par Lāvān lui dit : « *reconnais pour toi ce qui est à toi chez moi, et prends-le* » — puis ajoute que celui chez qui l'on trouvera les dieux ==ne vivra pas==. Il ignore que Řāḥél les a pris, et qu'elle est assise dessus.
 
 ## Ce que le mot fait vraiment
 

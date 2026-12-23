@@ -19,7 +19,7 @@ L'autre lecture vient de ==Mitsřayim== : *hāgāř*, ==la fugitive==. Les deux 
 
 Elle est **shifḥāh** — attachée à la sphère de [[Sarai|Sāřay]], et c'est cette appartenance qui la rend disponible pour ce qui va se passer. Elle ne change pas de travail quand on la donne à ʾAvřām : elle ==change de sphère==. L'enfant qu'elle portera doit remonter, par-dessus elle, jusqu'à la maîtresse. Le droit familial du Proche-Orient prévoit le cas, avec ses clauses.
 
-Puis elle conçoit, et la hiérarchie se retourne : sa maîtresse ==devient légère== à ses yeux — elle perd de la **kāvōd**. [[Sarai|Sāřay]] l'accable, du verbe *anah*, ==celui-là même qui décrira l'affliction de Yisřāʾél en [[Mitsřayim]]==. Le corpus construit l'écho à l'envers : la Mitsřīth est affligée par la maison de la promesse avant que la maison de la promesse ne le soit par ==Mitsřayim==.
+Puis elle conçoit, et la hiérarchie se retourne : sa maîtresse ==devient légère== à ses yeux — elle perd de la **kāvōd**. [[Sarai|Sāřay]] l'accable, du verbe *ʿānāh*, ==celui-là même qui décrira l'affliction de Yisřāʾél en [[Mitsřayim]]==. Le corpus construit l'écho à l'envers : la Mitsřīth est affligée par la maison de la promesse avant que la maison de la promesse ne le soit par ==Mitsřayim==.
 
 Et elle s'enfuit.
 
@@ -37,7 +37,7 @@ Le texte l'enregistre sans commenter. La règle de l'ONT est de ne pas ajouter c
 
 ## Voir aussi
 
-Sa maison : [[Sarai|Sāřay]] dont elle est la **shifḥāh**, [[ʾAvřāhām]], et ==Ishmaʿel== son fils dont le **shém** dit *ʾÉl entend*.
+Sa maison : [[Sarai|Sāřay]] dont elle est la **shifḥāh**, [[ʾAvřāhām]], et ==Yishmāʿéʾl== son fils dont le **shém** dit *ʾÉl entend*.
 
 Ce que son **shém** touche : **ʾÉl Řŏʾī** qu'elle nomme, le **malʾākh** qui la trouve, le *géř* dont elle porte la condition, et ==Bəʾéř laḥay řoʾī==, le puits du Vivant qui me voit.
 

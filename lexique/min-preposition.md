@@ -59,8 +59,8 @@ suffixe — *mimmènnū*, *mimmènnāh*, *mimməkhā*. Mais ==ce n'est pas là q
 ==s'assimile dans le mot suivant== : le noun disparaît et redouble la première
 consonne du mot d'après.
 
-    min + kol      →  mikol       hors de tout
-    min + mei      →  mimei       hors des eaux de
+    min + kol      →  mi-kol       hors de tout
+    min + mei      →  mi-mé       hors des eaux de
     min + nəsoʾ    →  mi-nəsoʾ     hors de [le] porter
 
 Un lecteur qui cherche מן sur la ligne ne le trouvera pas dans ces cas-là : il
@@ -132,7 +132,7 @@ min · mimmennu · mimmennah · mimmekha
 
 ## Ce qui n'est pas déclaré ici, et pourquoi
 
-*(Les formes assimilées —* mikol*,* mimei*,* miledet *— ne sont pas déclarées
+*(Les formes assimilées —* mi-kol*,* mi-mé*,* mi-lèdèth *— ne sont pas déclarées
 ici : le* m *y appartient autant au mot qui suit, et une déclaration ferait
 mener vers cette fiche un mot dont ce n'est pas le lemme.)*
 

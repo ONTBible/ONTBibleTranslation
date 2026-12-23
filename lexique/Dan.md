@@ -1,4 +1,4 @@
-# Dan
+# Dān
 
 ## Prononciation
 

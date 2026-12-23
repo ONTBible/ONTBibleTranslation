@@ -12,7 +12,7 @@ Fin de la Torah. Un vieil homme parle devant tout le peuple rassemblé. Il vient
 
 Puis il s'arrête, et dit une phrase qui ==referme ce qu'il vient d'ouvrir== : *ha-nistāřoth la-YHWH ʾĔlohénū* (הַנִּסְתָּרֹת לַיהוָה אֱלֹהֵינוּ) — ce qui est voilé est à **YHWH** notre **ʾĔlohīm** — *wə-ha-nigloth lānū ū-lə-vānénū* (וְהַנִּגְלֹת לָׄנׄוּׄ וּׄלְׄבָׄנֵׄיׄנׄוּׄ) — et ce qui est découvert est à nous et à nos fils.
 
-Maintenant regarde ce que les scribes ont fait de ce verset-là, et d'aucun autre alentour. Au-dessus de « *lānū ulevaneinu* », « *à nous et à nos fils* », ils ont posé ==dix points==, un par lettre. Le témoin les porte encore ; ils sont dans la ligne ci-dessus, au-dessus des lettres. Personne, dans toute la tradition, n'a jamais su dire avec certitude ce qu'ils signalent.
+Maintenant regarde ce que les scribes ont fait de ce verset-là, et d'aucun autre alentour. Au-dessus de « *lānū ū-lə-vānénū* », « *à nous et à nos fils* », ils ont posé ==dix points==, un par lettre. Le témoin les porte encore ; ils sont dans la ligne ci-dessus, au-dessus des lettres. Personne, dans toute la tradition, n'a jamais su dire avec certitude ce qu'ils signalent.
 
 ==Le verset qui nomme le voilé porte sur lui-même une marque que personne ne sait lire.==
 
@@ -46,7 +46,7 @@ Les **Nistāřōth** sont l'un des quatre modes de la Kənèsèth — celui de l
 
 Le verset ne dit pas que le voilé le restera. Il dit ==à qui il appartient==, et cela ==reste vrai après qu'on l'a vu==. Un **ḥozèh** traverse et revient : ce qu'il a vu ne lui est pas ==remis==. Il en garde la charge, non la propriété — et c'est pourquoi le corpus montre les siens sans force, alités, incapables de rendre compte de ce qui vient de passer devant eux.
 
-C'est aussi pourquoi le mode porte ce nom et non *giluy*. *Giluy* est un dévoilement, donc ==un état qui a changé==. **Nistāřōth** nomme ce qui ==ne change pas d'état quand on le regarde==.
+C'est aussi pourquoi le mode porte ce nom et non *gillūy*. *Gillūy* est un dévoilement, donc ==un état qui a changé==. **Nistāřōth** nomme ce qui ==ne change pas d'état quand on le regarde==.
 
 ## Et il y a un nistāř en dedans
 

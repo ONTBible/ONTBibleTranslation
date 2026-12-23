@@ -19,7 +19,7 @@ Autrement dit, il n'y a pas d'==état== de ruine dans ce mot. Il y a toujours qu
 Ouvre *Genèse* 6:11-13 et regarde le mot revenir.
 
     v.11    wa-tishshāḥéth hā-ʾāřèts          la Terre se ruina
-    v.12    we-hinneh nishḥāthāh             et voilà qu'elle s'était ruinée
+    v.12    wə-hinnéh nishḥāthāh             et voilà qu'elle s'était ruinée
     v.12    ki hishḥīth kol-basar           car tout bāsāř avait ruiné sa voie
     v.13    hinənī mashḥīthām               me voici les ruinant
 

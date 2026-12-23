@@ -14,13 +14,13 @@ Un scribe est assis devant un rouleau. Il vient d'écrire la fin d'une chose —
 
 Ce vide est la division. Rien d'autre.
 
-C'est ce qu'on appelle une ==pāřāshāh petuhah==, une ==pāřāshāh ouverte== : le blanc court jusqu'au bord et la suite ==s'ouvre== sur une ligne neuve. Quand la coupure est moins forte, le scribe ne descend pas — il laisse ==neuf espaces== au milieu de la ligne et continue là. C'est la ==pāřāshāh setumah==, la fermée. Deux respirations, deux poids, et pas un mot pour les dire : le texte se divise ==par ce qu'il ne contient pas==.
+C'est ce qu'on appelle une ==pāřāshāh pəthūḥāh==, une ==pāřāshāh ouverte== : le blanc court jusqu'au bord et la suite ==s'ouvre== sur une ligne neuve. Quand la coupure est moins forte, le scribe ne descend pas — il laisse ==neuf espaces== au milieu de la ligne et continue là. C'est la ==pāřāshāh səthūmāh==, la fermée. Deux respirations, deux poids, et pas un mot pour les dire : le texte se divise ==par ce qu'il ne contient pas==.
 
 Retenez le geste, parce que tout est là. La division n'est pas ==posée sur== le texte. Elle est ==dans== le texte, faite de sa matière même — l'encre absente. On ne peut pas la retirer sans réécrire le rouleau.
 
-Le mot vient de ==פרש==, ==parash== : ==rendre distinct==, séparer une chose d'une autre pour qu'on la voie. Le même verbe sert quand on ==expose== clairement une affaire, quand on ==tranche== un cas obscur. Une ==pāřāshāh== n'est donc pas un segment : c'est ==ce qui a été rendu distinct== parce que ça formait un tout.
+Le mot vient de ==פרש==, ==pāřash== : ==rendre distinct==, séparer une chose d'une autre pour qu'on la voie. Le même verbe sert quand on ==expose== clairement une affaire, quand on ==tranche== un cas obscur. Une ==pāřāshāh== n'est donc pas un segment : c'est ==ce qui a été rendu distinct== parce que ça formait un tout.
 
-Et c'est pourquoi elle tombe où elle tombe. Le scribe n'a pas compté de lignes ni cherché un rythme régulier. Il a attendu ==qu'une chose soit accomplie==. Certaines ==parashiyyot== font quelques versets, d'autres plusieurs colonnes. L'irrégularité n'est pas un défaut de méthode — elle ==est== la méthode. Une division qui tomberait tous les trente versets ne dirait plus rien de ce qu'elle divise.
+Et c'est pourquoi elle tombe où elle tombe. Le scribe n'a pas compté de lignes ni cherché un rythme régulier. Il a attendu ==qu'une chose soit accomplie==. Certaines ==pāřāshiyyōth== font quelques versets, d'autres plusieurs colonnes. L'irrégularité n'est pas un défaut de méthode — elle ==est== la méthode. Une division qui tomberait tous les trente versets ne dirait plus rien de ce qu'elle divise.
 
 Ces blancs sont vieux. On les trouve dans les rouleaux de la mer Morte, recopiés siècle après siècle avec le même soin que les lettres. Un copiste qui déplaçait un blanc ==modifiait le texte==, et il le savait.
 

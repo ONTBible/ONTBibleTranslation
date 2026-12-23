@@ -30,7 +30,7 @@ Leur fonction dans le corpus est celle d'un ==peuple d'avant==, et ils la partag
 
 Le monde de *Bə-řéʾshīth* 14 n'est pas vide. Il est plein de peuples anciens, de stature redoutable ou de mémoire longue, que le récit nomme au passage sans les raconter. Ils ne sont pas les acteurs de l'alliance — ils sont ==le sol sur lequel elle sera posée==, et le texte tient à ce qu'on sache qu'il y avait quelqu'un.
 
-Et ils seront déplacés. *Deutéronome* 2:12 le dira sans détour : les fils d'==Esav== ont pris la montagne de [[Séʿīř]] aux Ḥořīm, comme ==Israel== fera pour le pays de son héritage. Le rapprochement est du texte, non de nous — le corpus regarde sa propre installation à travers celle des autres, ==et ne se donne pas un régime à part==.
+Et ils seront déplacés. *Deutéronome* 2:12 le dira sans détour : les fils d'==ʿÉsāw== ont pris la montagne de [[Séʿīř]] aux Ḥořīm, comme ==Israel== fera pour le pays de son héritage. Le rapprochement est du texte, non de nous — le corpus regarde sa propre installation à travers celle des autres, ==et ne se donne pas un régime à part==.
 
 ## Ce que la fiche porte, et ce qu'elle attend
 

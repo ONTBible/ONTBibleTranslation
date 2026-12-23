@@ -26,7 +26,7 @@ pour le voir.
 
     ben-bayit          fils de la maison        un serviteur né là
     ben-nekhar         fils de l'étranger       un étranger
-    ben-baqar          fils du gros bétail      un veau
+    bèn-bāqāř          fils du gros bétail      un veau
     bèn-méʾāh shānāh    fils de cent ans         un centenaire
     bəné hā-ʾādām      fils de l'ʾādām          l'humanité entière
     bəné hā-ʾĕlohīm   fils d'ʾĔlohīm           les êtres du Conseil Divin

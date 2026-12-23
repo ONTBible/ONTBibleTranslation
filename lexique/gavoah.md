@@ -40,7 +40,7 @@ L'hébreu aurait pu se contenter du verbe. Il a trois mots, et les trois font tr
 
 Le verbe **gāvah** dit ==le mouvement== : quelque chose monte, à un moment, et il y avait un avant. Le nom **govah** dit ==la mesure== : tant de coudées, qu'on écrit. Cet adjectif-ci dit ==l'état== : la chose est haute, et elle l'était avant qu'on la regarde.
 
-C'est pourquoi il sert aux montagnes, aux murailles, aux portes, aux collines sous lesquelles on dresse des ashérim. ==Rien de tout cela n'est monté : tout cela est haut.== Une chose qui monte a un auteur ; une chose qui est haute n'en a pas — et c'est exactement ce qui rend le mot inoffensif.
+C'est pourquoi il sert aux montagnes, aux murailles, aux portes, aux collines sous lesquelles on dresse des ʾăshéřīm. ==Rien de tout cela n'est monté : tout cela est haut.== Une chose qui monte a un auteur ; une chose qui est haute n'en a pas — et c'est exactement ce qui rend le mot inoffensif.
 
 ## Ce sur quoi cette fiche repose
 

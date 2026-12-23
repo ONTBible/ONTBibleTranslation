@@ -13,7 +13,7 @@ Le troupeau qui rentre le soir, les bêtes de somme sous le bât, l'âne au piqu
 
 Le sixième jour range le vivant terrestre en trois, et le classement n'est pas celui d'un naturaliste. Nous trierions par forme ; le texte trie ==par rapport à l'espace habité== : la ==bəhémāh==, qu'on mène ; le **řèmès**, qui se meut au ras du sol ; la **ḥayyāh** de l'**ʾèřèts**, la vie du dehors qu'on ne mène pas. Trois rapports, pas trois espèces.
 
-Ce qui explique que la ==bəhémāh== revienne partout où il est question de ce que l'homme a en charge. Elle entre dans l'arche avec lui, elle se repose avec lui le septième jour — le texte le précise, et c'est frappant : la cessation vaut pour le fils, la fille, le serviteur, l'étranger ==et la ==bəhémāh====. On ne fait pas travailler son âne un jour où l'on ne fait pas œuvre soi-même.
+Ce qui explique que la ==bəhémāh== revienne partout où il est question de ce que l'homme a en charge. Elle entre dans l'arche avec lui, elle se repose avec lui le septième jour — le texte le précise, et c'est frappant : la cessation vaut pour le fils, la fille, le serviteur, l'étranger ==et la bəhémāh==. On ne fait pas travailler son âne un jour où l'on ne fait pas œuvre soi-même.
 
 Elle entre aussi dans la **Bəřīth** d'après les eaux, qui n'est pas conclue avec ==Noaḥ== seul mais avec tout **nèfèsh** vivant sorti de l'arche.
 

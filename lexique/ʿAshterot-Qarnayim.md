@@ -14,7 +14,7 @@
 
 ## Le shém
 
-(*ʿAshtəřoth qařnayim* / עַשְׁתְּרֹת קַרְנַיִם). Un nom composé : ==Ashtarot== — la déesse Ashtart, qu'on retrouve partout au Levant — et *qařnayim*, ==les deux cornes==. ==Ashtart des deux cornes== : le nom d'un lieu porte celui d'une divinité et son attribut.
+(*ʿAshtəřoth qařnayim* / עַשְׁתְּרֹת קַרְנַיִם). Un nom composé : ==ʿAshtāřōth== — la déesse Ashtart, qu'on retrouve partout au Levant — et *qařnayim*, ==les deux cornes==. ==Ashtart des deux cornes== : le nom d'un lieu porte celui d'une divinité et son attribut.
 
 ## Ce que le corpus en fait
 

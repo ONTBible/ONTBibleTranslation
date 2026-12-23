@@ -34,7 +34,7 @@ devenu une prise.
 
 **dāvaq** (דָּבַק) veut dire ==coller, adhérer, tenir contre==. C'est un mot de surfaces et de mains. L'hébreu l'emploie pour des mottes de terre
 que la pluie soude en un seul bloc (*řəgāvīm yədubbāqū* / וּרְגָבִים יְדֻבָּקוּ, *Job*
-38:38), pour une tache qui est restée dans une paume (*u-ve-khappai dāvaq muʾūm* /
+38:38), pour une tache qui est restée dans une paume (*ū-və-khappay dāvaq muʾūm* /
 וּבְכַפַּי דָּבַק מֻאוּם, *Job* 31:7), pour un **nèfèsh** qui **dāvaq** à la poussière et n'arrive
 plus à se relever (*dāvəqāh lè-ʿāfāř nafshī* / דָּבְקָה לֶעָפָר נַפְשִׁי, *Psaumes* 119:25).
 
@@ -79,7 +79,7 @@ ou un peuple et **YHWH**.
 Deux rois, dans le même livre, reçoivent le verdict du narrateur ==dans la même
 formule==. Il vaut la peine de les mettre l'un sous l'autre.
 
-> « *il **dāvaq** à la **ḥattāʾth** de Yaravʿam — ==il ne s'en écarta pas==* » —
+> « *il **dāvaq** à la **ḥattāʾth** de Yořovʿām — ==il ne s'en écarta pas==* » —
 > (*2 Rois* 3:3)
 >
 > דָּבֵק לֹא סָר מִמֶּנָּה
@@ -90,7 +90,7 @@ formule==. Il vaut la peine de les mettre l'un sous l'autre.
 > וַיִּדְבַּק בַּיהוָה לֹא סָר מֵאַחֲרָיו
 
 Même verbe, même second membre — « *loʾ sař* », « *il ne s'écarta pas* ». Yəhōřām et
-Chizqiyahu ne sont pas jugés sur ce qu'ils ont ressenti, ni sur ce qu'ils ont
+Ḥizqiyyāhū ne sont pas jugés sur ce qu'ils ont ressenti, ni sur ce qu'ils ont
 déclaré. ==Ils sont jugés sur ce dont ils ne se sont pas décollés.==
 
 > Ce qui se mesure n'est pas l'intensité de l'attache. ==C'est le non-écart.==
@@ -110,7 +110,7 @@ une petite ville, et voici son argument :
 Il ne choisit rien. Il redoute ==ce qui va le rejoindre par-derrière==. Un
 **nāvīʾ** le dira de la même façon à ceux qui croient se sauver en descendant à
 [[Mitsřayim]] : la famine qu'ils fuient ==**dāvaq** derrière eux== (*shām yidbaq
-ʾaḥareikhem* / שָׁם יִדְבַּק אַחֲרֵיכֶם, *Jérémie* 42:16).
+ʾaḥăřékhèm* / שָׁם יִדְבַּק אַחֲרֵיכֶם, *Jérémie* 42:16).
 
 ==De là vient l'autre sens du verbe==, celui qui déconcerte quand on le
 rencontre : au causatif, **dāvaq** signifie ==rattraper==. Celui qui poursuit

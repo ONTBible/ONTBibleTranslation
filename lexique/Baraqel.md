@@ -1,4 +1,4 @@
-# Baraqel
+# Bařaqel
 
 ## Prononciation
 

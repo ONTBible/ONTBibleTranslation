@@ -6,7 +6,7 @@
 
 ## Le shém
 
-(*Sīnī* / הַסִּינִי) — probablement un peuple de la ==côte libanaise==, peut-être le site de Sin, entre Arqa et Tripoli.
+(*Sīnī* / הַסִּינִי) — probablement un peuple de la ==côte libanaise==, peut-être le site de Sin, entre ʿAřqāʾ et Tripoli.
 
 ## Ce que le corpus en fait
 

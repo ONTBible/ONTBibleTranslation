@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Mamřéʾ* / מַמְרֵא) — le corpus emploie la formule ==*elonei Mamre*==, les chênes ou térébinthes de Mamřéʾ. *ʾÉlōn* désigne ==le grand arbre==, et dans les traditions proche-orientales c'est ==un lieu de présence et de révélation==.
+(*Mamřéʾ* / מַמְרֵא) — le corpus emploie la formule ==*ʾéloné Mamřéʾ*==, les chênes ou térébinthes de Mamřéʾ. *ʾÉlōn* désigne ==le grand arbre==, et dans les traditions proche-orientales c'est ==un lieu de présence et de révélation==.
 
 ## Ce que le corpus en fait
 

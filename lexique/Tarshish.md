@@ -13,7 +13,7 @@
 
 ## La flotte, et la distance
 
-Le corpus en fait ==une mesure== plus qu'un lieu. *La flotte de Tařshīsh* devient l'expression du ==commerce maritime à longue distance== — *Psaumes* 48:8 et 72:10, *Ésaïe* 60:9, *Jérémie* 10:9, et les flottes de Shelomo dans *Məlākhīm*.
+Le corpus en fait ==une mesure== plus qu'un lieu. *La flotte de Tařshīsh* devient l'expression du ==commerce maritime à longue distance== — *Psaumes* 48:8 et 72:10, *Ésaïe* 60:9, *Jérémie* 10:9, et les flottes de Shəlomoh dans *Məlākhīm*.
 
 Quand un texte dit *Tařshīsh*, il dit ==aussi loin qu'un navire puisse aller==.
 
@@ -29,7 +29,7 @@ Un peuple de la table des nations finit ainsi par nommer ==un mouvement de l'âm
 
 Sa maison : [[Yāwān]] son père, [[Yafet|Yèfèth]] son grand-père ; ses frères [[ʾĔlīshāh]], [[Kittīm]], [[Dodānīm]].
 
-Où le corpus le reprend : Yōnāh qui s'y embarque, les flottes de Shelomo, et les navires des *Təhillīm*.
+Où le corpus le reprend : Yōnāh qui s'y embarque, les flottes de Shəlomoh, et les navires des *Təhillīm*.
 
 ## Source
 

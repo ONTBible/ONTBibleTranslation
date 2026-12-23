@@ -17,13 +17,13 @@ C'est la fille aînée de [[Lōt]] qui le nomme, dans la grotte, après [[Tsoʿa
 
 Le texte raconte ==sans une ligne de jugement==, et c'est ce qui rend le passage si dur à lire. Il ne dit pas que c'est bien, il ne dit pas que c'est mal. ==Il dit ce qui a été fait, et il nomme les enfants.== Et le nom que l'aînée donne ==énonce ce qu'elle a fait== : *du père*. Elle ne le cache pas.
 
-Le peuple de ==Mōʾāv== sera l'adversaire constant de Yisřāʾél. Et pourtant : c'est de ==Mōʾāv== que vient Ruth, ==et de Ruth que vient David==. Le corpus ne referme jamais complètement.
+Le peuple de ==Mōʾāv== sera l'adversaire constant de Yisřāʾél. Et pourtant : c'est de ==Mōʾāv== que vient Řūth, ==et de Řūth que vient Dāwid==. Le corpus ne referme jamais complètement.
 
 ## Voir aussi
 
 Sa maison : [[Lōt]] son père et grand-père, [[Bèn-ʿAmmī]] son demi-frère.
 
-Ce qui en sortira : Ruth la Moabite, et par elle David.
+Ce qui en sortira : Řūth la Moabite, et par elle Dāwid.
 
 ## Source
 

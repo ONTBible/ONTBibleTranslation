@@ -27,7 +27,7 @@ le meilleur relais dont on dispose, mais c'est devenu chez nous un connecteur
 de livre, qui introduit et n'indique rien. *Hinnéh* n'introduit pas : il
 ==tend le bras==.
 
-## Le we-hinneh : ce que quelqu'un découvre
+## Le wə-hinnéh : ce que quelqu'un découvre
 
 Le mot a deux offices, et le premier est le plus beau.
 
@@ -49,7 +49,7 @@ n'était pas attendu.
 L'ONT lui donne son propre signe. Quand l'hébreu écrit
 *řāʾāh* + *ʾèth* + *wə-hinnéh*, on rend ==par un tiret==, et le corpus verrouillé
 le fait déjà — « ***ʾĔlohīm** examina la Terre — et voilà qu'elle s'était
-corrompue* » (*we-hinneh nishḥāthāh*).
+corrompue* » (*wə-hinnéh nishḥāthāh*).
 
 ### Et **ʾĔlohīm** regarde ainsi lui aussi
 
@@ -104,7 +104,7 @@ L'hébreu a ==deux particules de désignation==, et elles se ressemblent :
 *hinnéh* (הִנֵּה), celle de cette fiche, et *hén* (הֵן), plus courte. Le
 corpus emploie les deux, et ==le témoin leur donne deux entrées distinctes==. *Bə-řéʾshīth* 15 les met dans ==le même verset==. [[ʾAvřām]] proteste :
 
-> « hen *— à moi tu n'as pas donné de semence,* we-hinneh *le fils de ma maison
+> « hen *— à moi tu n'as pas donné de semence,* wə-hinnéh *le fils de ma maison
 > m'hérite.* »
 
 Deux fois le même geste, deux mots différents, et rien dans le récit ne les
@@ -116,7 +116,7 @@ tenir ma **Bəřīth*** » — sont rangés par le témoin sous *hen*, non sous
 *hinnéh*==. Ils ne mènent donc pas ici. C'est une décision de lexicographe,
 pas un fait du récit, et elle est signalée plutôt que corrigée.
 
-## Hinnakh — pointer l'état de quelqu'un
+## Hinnəkhā — pointer l'état de quelqu'un
 
 Un dernier emploi, et c'est le plus tendre du corpus.
 

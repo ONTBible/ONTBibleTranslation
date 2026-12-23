@@ -15,7 +15,7 @@ Voilà sa fonction, et elle est ==positionnelle== avant d'être rituelle : il se
 
 C'est ce que « prêtre » manque. Le mot français arrive chargé d'une institution romaine puis catholique, où le prêtre est d'abord ==celui qui sacrifie==, et où le sacrifice est l'essentiel. Le sacrifice n'est qu'une part du travail du ==kohén==, et pas la première. Il enseigne la distinction entre ce qui est mis à part et ce qui ne l'est pas — c'est même sa charge la plus constante. Il ==discerne==, et ce geste-là est celui de la **bīnāh**.
 
-Le corpus place son premier au moment le moins attendu. ==ʾAvřām== revient d'une bataille ; sort à sa rencontre un roi de Shālém, ==Malki-tsedeq==, qui est ==kohén== d'**ʾÉl ʿÈlyōn**. Il n'appartient à aucune lignée, aucun sanctuaire n'existe encore, aucune loi n'a été donnée. Il apporte du pain et du vin, il bénit, il reçoit le dixième — et il disparaît du récit. La fonction précède l'institution qui l'organisera.
+Le corpus place son premier au moment le moins attendu. ==ʾAvřām== revient d'une bataille ; sort à sa rencontre un roi de Shālém, ==Malkī-Tsèdèq==, qui est ==kohén== d'**ʾÉl ʿÈlyōn**. Il n'appartient à aucune lignée, aucun sanctuaire n'existe encore, aucune loi n'a été donnée. Il apporte du pain et du vin, il bénit, il reçoit le dixième — et il disparaît du récit. La fonction précède l'institution qui l'organisera.
 
 Et elle avait été donnée avant lui, sans le mot. Dans le Jardin, l'**ʾĀdām** reçoit deux verbes : *ʿāvad* et *shāmař*, servir et garder. Ce sont exactement les deux qui décriront le travail des **kohănīm** dans le Tabernacle. Le Jardin était un sanctuaire, et son gardien y tenait déjà l'interface.
 

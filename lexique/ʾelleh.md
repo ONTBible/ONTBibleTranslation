@@ -14,7 +14,7 @@ Traduire *ʾéllèh* par « ceux-ci » n'est pas faux, et c'est pourtant passer 
 
 Relève les ==treize== endroits où *Bə-řéʾshīth* écrit *tōlədoth*, les engendrements. Deux sont pris dans une liste et ne titrent rien ; ==les onze autres sont des en-têtes de section, et dix commencent par ce mot== :
 
-    ʾéllèh tōlədoth ha-shamayim   les Cieux et la Terre
+    ʾéllèh tōlədoth ha-shāmayim   les Cieux et la Terre
     ʾéllèh tōlədoth Noaḥ        Noaḥ
     wə-ʾéllèh tōlədoth bəné Noaḥ  les fils de Noaḥ
     ʾéllèh tōlədoth Shém         Shém

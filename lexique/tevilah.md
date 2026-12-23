@@ -16,9 +16,9 @@ Car la **təshūvāh** est un demi-tour : on allait dans un sens, on revient. El
 
 Rien de magique ni de purificateur au sens où nous l'entendons. C'est un passage, et le corpus en est plein : les eaux du **mabbūl** dont un monde ressort, la mer qu'un peuple traverse à pied sec, le ==Yařdén== qu'il faut franchir pour entrer dans la terre. Chaque fois, on entre dans l'eau d'un côté et l'on en sort autre — non parce que l'eau a lavé quelque chose, mais parce qu'==on a traversé==.
 
-Voilà pourquoi « baptême » ne convient pas. Le mot est grec, et il désigne dans l'usage chrétien un rite d'initiation qui fait entrer dans une communauté, souvent une fois pour toutes, souvent sur un enfant. La ==təvīlāh== du Second Temple est autre chose : un geste ==répété==, que l'on fait quand il faut — avant de monter au Temple, après un état qui ne permettait pas le contact, quand on revient. Des bassins taillés dans la roche, les *mikvaot*, sont partout dans les maisons de cette époque.
+Voilà pourquoi « baptême » ne convient pas. Le mot est grec, et il désigne dans l'usage chrétien un rite d'initiation qui fait entrer dans une communauté, souvent une fois pour toutes, souvent sur un enfant. La ==təvīlāh== du Second Temple est autre chose : un geste ==répété==, que l'on fait quand il faut — avant de monter au Temple, après un état qui ne permettait pas le contact, quand on revient. Des bassins taillés dans la roche, les *miqwāʾōth*, sont partout dans les maisons de cette époque.
 
-C'est dans ce monde-là qu'il faut entendre l'immersion que ==Yohanan== pratique au ==Yařdén==, et que les textes disent faite ==pour la təshūvāh==. Ce n'est pas l'invention d'un rite nouveau : c'est un geste que tout le monde connaît, appliqué à un demi-tour qu'on demande à tout un peuple.
+C'est dans ce monde-là qu'il faut entendre l'immersion que ==Yōḥānān== pratique au ==Yařdén==, et que les textes disent faite ==pour la təshūvāh==. Ce n'est pas l'invention d'un rite nouveau : c'est un geste que tout le monde connaît, appliqué à un demi-tour qu'on demande à tout un peuple.
 
 ## Formes
 

@@ -37,7 +37,7 @@ jusqu'au **nāvīʾ**, et saisit ses pieds.
 ## Ce que la racine porte, et que « paix » ne porte pas
 
 ש־ל־ם ne veut pas dire d'abord l'absence de guerre. Elle veut dire ==être entier,
-sans manque==. Et c'est la même racine qui donne, au piel, le verbe du droit : *shillem*,
+sans manque==. Et c'est la même racine qui donne, au piel, le verbe du droit : *shillém*,
 ==restituer==, ==103 emplois==. Un feu part et emporte le grain d'un voisin —
 *shālém yəshallém*, ==restituer, il restituera== (*Shəmōth* 22:5). Une bête broute
 le champ d'autrui, on rend du meilleur de son propre champ.
@@ -77,8 +77,8 @@ shalom · be-shalom · le-shalom · ha-shalom · we-shalom · shelomi
 
 ## Ne pas confondre
 
-==Avshalom== (אַבְשָׁלוֹם) ==n'est pas une forme de ce mot== dans le corpus : c'est
-un **shém**, celui du fils de David — *« mon père est **shālōm** »*. Le mot y est
+==ʾAvshālōm== (אַבְשָׁלוֹם) ==n'est pas une forme de ce mot== dans le corpus : c'est
+un **shém**, celui du fils de Dāwid — *« mon père est **shālōm** »*. Le mot y est
 bien, et il y est ==comme composant d'un nom propre==, non comme le terme. Il
 relève de la couche des **shémōth**, non de cette fiche.
 

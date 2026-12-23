@@ -14,4 +14,4 @@
 
 ---
 
-*Tōlədōth Adam ve-Chavah — Version 1.0 — verrouillée.*
+*Tōlədōth ʾĀdām wə-Ḥawwāh — Version 1.0 — verrouillée.*

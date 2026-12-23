@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Entre dans l'atelier où l'on prépare le Mishkan.
+Entre dans l'atelier où l'on prépare le Mishkān.
 
 Il y a là du bois d'acacia, de l'or, du bronze. Et il y a un homme qui creuse
 une coupe. Regarde ce qu'il fait, parce que tout est dans son geste : il ne
@@ -27,7 +27,7 @@ est ==constitué pour==. Son aptitude n'est pas un état, c'est ==une destinatio
 inscrite dans sa fabrication==.
 
 Prends l'exemple qui tranche. Les ustensiles du Mishkān s'appellent
-*klei ha-qodesh* — les **kélīm** du **qodèsh**. Ce qui les met à part n'est ni
+*kəlé ha-qodèsh* — les **kélīm** du **qodèsh**. Ce qui les met à part n'est ni
 leur or ni leur beauté : c'est ==ce à quoi ils sont destinés==. Le même or,
 fondu et refait en autre chose, cesse d'être **qodèsh**. ==La matière n'a rien
 décidé.==
@@ -71,11 +71,11 @@ aptitude==.
 ## Ce sur quoi cette fiche repose
 
 *Shəmōth* 25-31 et 35-40, où les **kélīm** du Mishkān sont commandés puis faits ;
-le vocabulaire des *klei ha-qodesh* ; et la question de l'**ʿōlām** telle que
+le vocabulaire des *kəlé ha-qodèsh* ; et la question de l'**ʿōlām** telle que
 l'auteur l'a formulée — l'**ʿōlām** est fonction du regard, jamais objet du
 regard, donc ==du **kəlī**==. Le locus définitif est *Shəmōth*, qui n'est pas écrit. La fiche sera reprise quand
 il le sera : le mot y reçoit son traitement complet, avec la **ḥokhmāh** de
-Betsalel, qui est la compétence de faire un **kəlī** qui aboutisse.
+Bətsalʾél, qui est la compétence de faire un **kəlī** qui aboutisse.
 
 ## Formes
 

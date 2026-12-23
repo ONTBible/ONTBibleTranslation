@@ -41,7 +41,7 @@ Elle meurt à [[Ḥèvřōn]], et [[ʾAvřāhām]] achète pour l'ensevelir la g
 
 Ce qu'elle était : [[Sarai|Sāřay]].
 
-Sa maison : [[ʾAvřāhām]] son **ʾīsh**, ==Yitsḥāq== son fils, [[Hāgāř]] et ==Ishmaʿel== qu'elle renvoie.
+Sa maison : [[ʾAvřāhām]] son **ʾīsh**, ==Yitsḥāq== son fils, [[Hāgāř]] et ==Yishmāʿéʾl== qu'elle renvoie.
 
 Ce que son **shém** touche : la reformulation simultanée de celui d'[[ʾAvřāhām]], et la **Bəřīth** de *Bə-řéʾshīth* 17.
 

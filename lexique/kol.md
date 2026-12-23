@@ -17,7 +17,7 @@ maison de ».
 
     kol hā-ʾāřèts     la totalité de la Terre
     kol-basar         la totalité de la chair
-    kol yəmé chayekha  la totalité des jours de ta vie
+    kol yəmé ḥayyèkhā  la totalité des jours de ta vie
 
 Ce n'est pas une subtilité de grammairien. Cela veut dire que, chaque fois que
 le corpus écrit *kol*, ==il pose une chose== — un ensemble considéré comme un

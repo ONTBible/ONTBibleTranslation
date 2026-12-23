@@ -17,7 +17,7 @@
 
 Ce nom est ==saisissant== là où il est placé.
 
-La coalition, en remontant, y frappe le pays des Amaleqites et des [[ʾĔmořī]]. Le lieu s'appelle ==la source du **mishpāt**==, et ce qui s'y passe est une campagne militaire.
+La coalition, en remontant, y frappe le pays des ʿĂmāléqīm et des [[ʾĔmořī]]. Le lieu s'appelle ==la source du **mishpāt**==, et ce qui s'y passe est une campagne militaire.
 
 Le corpus ne commente pas. Mais il donne les deux noms du lieu — ==ʿÉn Mishpāt, c'est [[Qādésh]]== — et un lecteur du corpus entier sait ce que Qādésh deviendra : ==l'endroit où une génération entière sera jugée== et ne passera pas.
 
@@ -27,7 +27,7 @@ Un lieu qui porte le **mishpāt** dans son nom, et où le **mishpāt** tombera. 
 
 Son autre nom : [[Qādésh]].
 
-Ce qui s'y passe : la remontée de la coalition, contre les Amaleqites.
+Ce qui s'y passe : la remontée de la coalition, contre les ʿĂmāléqīm.
 
 ## Source
 

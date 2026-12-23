@@ -37,7 +37,7 @@ Ce que le texte écrit est ==le mot de la position== — celui-là même qui, de
 unités plus loin, dit à [[Lōt]] de ne pas tourner la tête. ==La descendance est
 dite *derrière*.==
 
-Et la formule revient : *ʾaḥareikhem* avec [[Noaḥ]], *ʾaḥăřèkhā* trois fois
+Et la formule revient : *ʾaḥăřékhèm* avec [[Noaḥ]], *ʾaḥăřèkhā* trois fois
 avec [[ʾAvřāhām]]. Ce n'est pas une image isolée, c'est ==la façon dont le
 corpus range les générations==.
 
@@ -86,7 +86,7 @@ corpus :
 
 > « *ʾaḥař ha-dəvāřīm hā-ʾéllèh* » — « *après ces **dəvāřīm*** ».
 
-C'est la première ligne de *Bə-řéʾshīth* 15, celle qui précède le *maḥazeh* et la
+C'est la première ligne de *Bə-řéʾshīth* 15, celle qui précède le *maḥăzèh* et la
 **bəřīth** des morceaux. La formule ne dit rien du contenu : elle dit seulement
 que ==ce qui vient se tient derrière ce qui précède==, et elle suffit à coudre
 deux récits.
@@ -97,7 +97,7 @@ deux récits.
 l'état construit==, littéralement « les arrières de » — vingt-trois.
 C'est cette forme-là qui reçoit les suffixes, et c'est normal : un construit
 appelle un complément. *ʾaḥăřāw* (ses arrières, donc derrière lui),
-*ʾaḥăřèkhā*, *ʾaḥareikhem*. Le corpus emploie même *mé-ʾaḥăřāw* — ==« de
+*ʾaḥăřèkhā*, *ʾaḥăřékhèm*. Le corpus emploie même *mé-ʾaḥăřāw* — ==« de
 derrière lui »== — avec la préposition du départ (voir la fiche de *min*).
 
 ## Voir aussi
@@ -109,7 +109,7 @@ derrière lui »== — avec la préposition du départ (voir la fiche de *min*).
 
 Les quarante-deux occurrences du corpus écrit, relevées au témoin :
 vingt-trois *ʾaḥăřé*, sept *ʾaḥař*, six *ʾaḥăřèkhā*, quatre *ʾaḥăřāw*, un
-*ʾaḥareikhem*, un *mé-ʾaḥăřāw*. Les généalogies sont dans *Bə-řéʾshīth* 5 et
+*ʾaḥăřékhèm*, un *mé-ʾaḥăřāw*. Les généalogies sont dans *Bə-řéʾshīth* 5 et
 *Bə-řéʾshīth* 11, la datation par le **mabbūl** dans *Bə-řéʾshīth* 8, *Bə-řéʾshīth* 10
 et *Bə-řéʾshīth* 11, la formule de la **Bəřīth** dans *Bə-řéʾshīth* 8 et
 *Bə-řéʾshīth* 17, la défense faite à [[Lōt]] dans *Bə-řéʾshīth* 19.

@@ -22,7 +22,7 @@ Le nom de [[Ḥām]] évoque ==l'ardeur, la chaleur vitale== — non comme une d
 
 Dans la suite du corpus, il devient ==un mouvement== avant d'être un lieu. On *descend* en ==Mitsřayim== — quand la famine presse, quand la terre promise ne nourrit plus.
 
-ʾAvřām y descend et en revient avec des richesses et des servantes, dont [[Hāgāř]] la Mitsřīth. Le corpus relève que ==ce séjour laisse une trace== : elle porte dans son origine la mémoire de cette fissure. Et c'est là que le peuple sera un jour ==affligé== — le même verbe, *anah*, que celui de l'affliction infligée à [[Hāgāř]]. Le corpus construit l'écho longtemps à l'avance.
+ʾAvřām y descend et en revient avec des richesses et des servantes, dont [[Hāgāř]] la Mitsřīth. Le corpus relève que ==ce séjour laisse une trace== : elle porte dans son origine la mémoire de cette fissure. Et c'est là que le peuple sera un jour ==affligé== — le même verbe, *ʿānāh*, que celui de l'affliction infligée à [[Hāgāř]]. Le corpus construit l'écho longtemps à l'avance.
 
 ## Voir aussi
 

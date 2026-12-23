@@ -1,4 +1,4 @@
-# or
+# ʾōř
 
 ## Prononciation
 

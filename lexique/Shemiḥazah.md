@@ -16,7 +16,7 @@ Un nom composé et transparent : *shəmī* (*shəmī* / שְׁמִי) — ==mon 
 
 ## Ce que le corpus en fait
 
-Il est ==le chef des **ʿīřīn**==, ceux qui ont quitté leur garde. Et son **shém** ==porte la mémoire de la transgression collective==. C'est là ce qu'il faut voir : dans un corpus où *ḥāzāh* est le verbe de la vision prophétique — celui du *maḥazeh*, celui du *ḥāzōn* —, ==le chef de ceux qui ont franchi le domaine s'appelle *ce que mon nom a vu*==.
+Il est ==le chef des **ʿīřīn**==, ceux qui ont quitté leur garde. Et son **shém** ==porte la mémoire de la transgression collective==. C'est là ce qu'il faut voir : dans un corpus où *ḥāzāh* est le verbe de la vision prophétique — celui du *maḥăzèh*, celui du *ḥāzōn* —, ==le chef de ceux qui ont franchi le domaine s'appelle *ce que mon nom a vu*==.
 
 La faculté est la même. ==Voir ce qui est voilé== peut se recevoir ou se prendre, et la différence n'est pas dans l'acte mais dans le mandat.
 

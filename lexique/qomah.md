@@ -13,7 +13,7 @@ Entre dans l'atelier du Mishkān, au moment où l'on prend les mesures.
 
 L'artisan a devant lui une caisse d'acacia. On lui dicte trois nombres, et toujours dans le même ordre : deux coudées et demie ==sa longueur==, une coudée et demie ==sa largeur==, une coudée et demie ==sa **qōmāh**==. Le sol, le sol, ==puis la verticale==. Deux mesures pour l'emprise au sol, une pour ce que la chose atteint ==en se dressant==.
 
-C'est ainsi qu'on mesure l'arche, la table, l'autel de l'**ʿolāh**, l'autel de l'encens, la cour, la tenture. Puis, des siècles plus tard, le Bayith de Shlomo, ses colonnes, ses bases, la mer de bronze. ==Trente-deux des quarante-cinq emplois du mot== sont ce troisième nombre-là, dicté après les deux autres. Et avant tout cela, ==une caisse qui flotte== : trois cents coudées la longueur de la *tévāh*, cinquante coudées sa largeur, ==trente coudées sa **qōmāh**==. [[Noaḥ]] reçoit ses dimensions dans l'ordre exact où Betsalel recevra les siennes.
+C'est ainsi qu'on mesure l'arche, la table, l'autel de l'**ʿolāh**, l'autel de l'encens, la cour, la tenture. Puis, des siècles plus tard, le Bayith de Shəlomoh, ses colonnes, ses bases, la mer de bronze. ==Trente-deux des quarante-cinq emplois du mot== sont ce troisième nombre-là, dicté après les deux autres. Et avant tout cela, ==une caisse qui flotte== : trois cents coudées la longueur de la *tévāh*, cinquante coudées sa largeur, ==trente coudées sa **qōmāh**==. [[Noaḥ]] reçoit ses dimensions dans l'ordre exact où Bətsalʾél recevra les siennes.
 
 ## Ce que le mot dit
 
@@ -27,7 +27,7 @@ Le mot sert aussi pour les vivants, et là il devient tranchant.
 
 Shəmūʾél arrive chez Yishay pour désigner un roi. Le fils aîné entre — grand, bâti, évident. Shəmūʾél le regarde et pense : c'est lui. Et **YHWH** l'arrête : ==ne regarde pas son apparence, ni la hauteur de sa **qōmāh**==, car je l'ai rejeté. L'homme voit aux yeux, **YHWH** voit au **lév**.
 
-Le livre emploie ce mot une seconde fois, et c'est sur Shaul. À Eyn-Dor, la nuit, quand tout est fini pour lui : il se hâte, et il ==tombe de toute la plénitude de sa **qōmāh** vers la terre==. L'hébreu dit ==le plein de sa **qōmāh**== — toute cette hauteur-là, d'un coup, à plat.
+Le livre emploie ce mot une seconde fois, et c'est sur Shāʾūl. À ʿÉn-Dōř, la nuit, quand tout est fini pour lui : il se hâte, et il ==tombe de toute la plénitude de sa **qōmāh** vers la terre==. L'hébreu dit ==le plein de sa **qōmāh**== — toute cette hauteur-là, d'un coup, à plat.
 
 Le livre de Shəmūʾél ne dit donc ce mot que deux fois : ==une fois pour refuser un homme à cause d'elle, une fois pour l'étendre par terre==. Le corpus ne commente ni l'une ni l'autre.
 
@@ -41,7 +41,7 @@ Golyāth est un homme, et le texte écrit ==son **govah**== : six coudées et un
 
 Pis encore pour le partage : en *Shəmūʾél* 16:7, ==l'un qualifie l'autre==. Le texte dit *gəvoah* ==de sa **qōmāh**== — l'adjectif de la première famille portant sur le nom de la seconde. Si un homme ne pouvait pas avoir de **govah**, la phrase serait impossible.
 
-==Les deux mots se recouvrent donc presque entièrement sur tout ce qui se mesure.== Là où ils se séparent est ailleurs, et c'est net : **Govah** passe au **lév**. Le corpus écrit ==le **govah** du **lév**== de Chizqiyahu, ==le **govah** de la **řūaḥ**== avant la chute, ==le **govah** du nez== de celui qui ne cherche pas, et il empile chez Mōʾāv le **govah**, l'orgueil et l'élévation du **lév**.
+==Les deux mots se recouvrent donc presque entièrement sur tout ce qui se mesure.== Là où ils se séparent est ailleurs, et c'est net : **Govah** passe au **lév**. Le corpus écrit ==le **govah** du **lév**== de Ḥizqiyyāhū, ==le **govah** de la **řūaḥ**== avant la chute, ==le **govah** du nez== de celui qui ne cherche pas, et il empile chez Mōʾāv le **govah**, l'orgueil et l'élévation du **lév**.
 
 **Qōmāh** ne le fait ==jamais==. Quarante-cinq emplois, ==aucun== où elle soit un défaut. Quand le cèdre d'*Yəḥèzqéʾl* est repris, ce n'est pas sa **qōmāh** qui est coupable : le texte dit *tu t'es élevé* — le verbe de l'autre famille — ==dans== ta **qōmāh**. La **qōmāh** est ==la mesure où l'élévation a lieu==, elle n'est pas l'élévation.
 

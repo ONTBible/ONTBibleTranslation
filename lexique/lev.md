@@ -107,7 +107,7 @@ Ceci n'est pas une curiosité de philologue. C'est un piège que ==notre alphabe
 fabrique==, et dont l'hébreu est innocent.
 
     lə-vaddō    לְבַדּוֹ    « lui seul »   de *bad*
-    ləvénāh   לְבֵנִים   « brique »     de *laban*
+    ləvénāh   לְבֵנִים   « brique »     de *lāvan*
 
 Ni l'un ni l'autre ne vient du ==lév==. Leur *lamed* initial n'est pas la
 première lettre du mot : c'est ==la préposition « à, pour »== collée devant autre

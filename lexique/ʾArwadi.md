@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*ʾAřwādī* / הָאַרְוָדִי) — ==Arvad==, île-cité phénicienne au large de la côte syrienne.
+(*ʾAřwādī* / הָאַרְוָדִי) — ==ʾAřwad==, île-cité phénicienne au large de la côte syrienne.
 
 ## Ce que le corpus en fait
 

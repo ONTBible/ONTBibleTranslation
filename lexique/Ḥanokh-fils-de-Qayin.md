@@ -15,7 +15,7 @@ Le verbe ne dit ni la construction ni la consécration au sens religieux. Il dit
 
 C'est la différence avec (*qādash* / קָדַשׁ), qui met à part pour un office. *Qādash* retire du monde ordinaire ; *ḥānakh* ==met en service==. L'un sépare, l'autre inaugure — et le français les confond sous « consacrer », ce qui fait perdre la moitié de chaque.
 
-La fête de *Hanoukah* porte cette racine, et c'est le même geste exactement : un Temple profané qu'on ne rebâtit pas, qu'on ==remet en service==. Ce qui compte n'est pas la pierre, c'est la reprise de la fonction.
+La fête de *Ḥănukkāh* porte cette racine, et c'est le même geste exactement : un Temple profané qu'on ne rebâtit pas, qu'on ==remet en service==. Ce qui compte n'est pas la pierre, c'est la reprise de la fonction.
 
 Un **shém** bâti là-dessus dit donc de son porteur qu'il est ==un commencement qui fonctionne==. Pas une promesse : une mise en marche.
 

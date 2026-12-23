@@ -67,7 +67,7 @@ L'hébreu n'a pas de verbe « être » au présent. Dans une phrase sans verbe,
 
     ki ʿāfāř ʾattāh          car poussière, toi
     ʾāřūř ʾattāh             frappé de dysfonctionnement, toi
-    ki ʿeirom ʾattāh         car nu, toi
+    ki ʿéřom ʾattāh         car nu, toi
 
 Ces trois phrases sont dans *Bə-řéʾshīth* 3 et *Bə-řéʾshīth* 4. Ce sont ==les trois
 énoncés qui réorganisent l'existence== du *nāḥāsh*, de l'**ʾĀdām** et de [[Qayin]] — et aucun des trois n'a de verbe. Deux mots, posés l'un
@@ -106,7 +106,7 @@ leurs propres fiches.
 ## Une nuance de graphie
 
 Deux fois sur seize, le corpus écrit אָתָּה au lieu d'אַתָּה — un qamats à la
-place du patach. C'est une ==forme de pause== : la voyelle s'allonge quand le
+place du pathaḥ. C'est une ==forme de pause== : la voyelle s'allonge quand le
 mot tombe sur un accent majeur, en fin de proposition. ==Rien du sens ne
 change==, et la translittération de l'ONT ne les distingue pas.
 

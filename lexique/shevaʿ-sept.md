@@ -27,7 +27,7 @@ C'est une ==unité de plénitude et d'accomplissement== : quand l'hébreu écrit
 Comme tous les nombres de trois à dix, il a deux formes et les emploie ==croisées== :
 
     shèvaʿ      שֶׁבַע       forme nue      →  devant un nom féminin
-    shivah      שִׁבְעָה      forme en -ah   →  devant un nom masculin
+    shivʿāh      שִׁבְעָה      forme en -ah   →  devant un nom masculin
 
 *shèvaʿ shānīm* — *shānāh* est féminin, le nombre est nu. La règle complète et ce qu'on en sait sont sur la fiche de *ḥāmésh*.
 

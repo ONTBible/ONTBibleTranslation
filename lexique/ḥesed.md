@@ -18,7 +18,7 @@ Ce dernier point est la clé, et c'est lui qui écarte nos trois traductions. «
 
 Le ==ḥèsèd== ne se comprend donc jamais tout seul. Hors d'une **bəřīth**, il ne veut rien dire. C'est ce qui le lie à l'**ʾĕmūnāh**, l'appui qui tient, et à la **tsədāqāh**, l'ordre juste : trois mots pour trois façons de se tenir dans une structure qu'un autre a dressée.
 
-Et il se dit dans les deux sens, ce qui surprend toujours. **YHWH** a du ==Ḥèsèd== envers les siens — c'est même sa qualité la plus répétée dans les *Təhillīm*, où le refrain revient que son ==Ḥèsèd== dure *lə-ʿōlām*, plus loin que le regard ne porte. Mais ==Ruth== en a envers ==Naomi==, une belle-mère sans ressources qu'elle n'était plus tenue de suivre. La même loyauté, du haut vers le bas et de l'homme vers l'homme.
+Et il se dit dans les deux sens, ce qui surprend toujours. **YHWH** a du ==Ḥèsèd== envers les siens — c'est même sa qualité la plus répétée dans les *Təhillīm*, où le refrain revient que son ==Ḥèsèd== dure *lə-ʿōlām*, plus loin que le regard ne porte. Mais ==Řūth== en a envers ==Noʿŏmī==, une belle-mère sans ressources qu'elle n'était plus tenue de suivre. La même loyauté, du haut vers le bas et de l'homme vers l'homme.
 
 Son premier emploi dans le corpus tient en une phrase de fuyard. ==Lōt== sort de ==Sədom== et dit que le ==ḥèsèd== qu'on lui a fait a ==gardé sa nèfèsh== — sa vie même, au sens concret. Ce n'est pas une politesse : quelqu'un a tenu, et il est vivant.
 

@@ -38,7 +38,7 @@
 
 - *==Ce qui descend, et pourquoi c'est la charnière du livre.== Les deux **pāřāshiyyōth** précédentes montent : l'enfant porte, éprouve, remonte une échelle d'échelon en échelon — et échoue. Celle-ci ne contient que des mouvements descendants : la voix vient, le feu descend. ==La structure du corpus est là tout entière== — **YHWH** descend et prend, on ne gravit pas jusqu'à lui. Le livre paraît raconter une ascension ; il raconte en réalité un homme qui est porté, et cette **pāřāshāh** est l'endroit où ça se décide.*
 
-- *==Ce que la voix ne fait pas== (v.6). Elle répond « me voici » et ne donne aucun **Shém**. Le rendu s'y tient strictement : aucune formule d'auto-présentation, aucun jeu sur *ehyeh*. La question du Nom relève de *Shəmōth* 3, qui est ==la décision la plus importante du projet après **ʾĔlohīm**==, et un livre des Nistāřōth n'a pas à la trancher par la bande.*
+- *==Ce que la voix ne fait pas== (v.6). Elle répond « me voici » et ne donne aucun **Shém**. Le rendu s'y tient strictement : aucune formule d'auto-présentation, aucun jeu sur *ʾèhyèh*. La question du Nom relève de *Shəmōth* 3, qui est ==la décision la plus importante du projet après **ʾĔlohīm**==, et un livre des Nistāřōth n'a pas à la trancher par la bande.*
 
 - *==ʾĀsāf== (v.9) — « afin que tu ne sois pas emporté ». Le verbe dit *recueillir, ramasser avec*, et c'est ce qui écarte la lecture morale : ==il n'y a pas de sentence contre [[ʾAvřāhām]]==, il y a un lot dont il sortirait ou non. Rester, c'est partager le sort de ce à quoi l'on tient. La culpabilité subjective n'est pas une catégorie du texte : il ne la connaît pas.*
 

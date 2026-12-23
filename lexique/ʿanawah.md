@@ -34,7 +34,7 @@ C'est l'ordre normal d'une langue. ==On courbe des dos bien avant d'avoir un mot
 
 ## Un mot voisin, qu'il ne faut pas compter avec celui-ci
 
-Un chant royal remercie **YHWH** de trois choses, et la dernière est celle-ci : *we-ʿanwatekha tařbénī* — ==et ta *ʿanwah* me fait grandir==. C'est le verset qu'on cite toujours pour établir que le mot peut être dit de **YHWH** lui-même, ce qui interdit d'y lire une petitesse : si le mot nommait un manque, il ne pourrait pas être dit de celui à qui rien ne manque.
+Un chant royal remercie **YHWH** de trois choses, et la dernière est celle-ci : *wə-ʿanwāthəkhā tařbénī* — ==et ta *ʿanwah* me fait grandir==. C'est le verset qu'on cite toujours pour établir que le mot peut être dit de **YHWH** lui-même, ce qui interdit d'y lire une petitesse : si le mot nommait un manque, il ne pourrait pas être dit de celui à qui rien ne manque.
 
 Le fait est juste, et ==le mot n'est pourtant pas celui-ci==. Le témoin lui donne son propre numéro, voisin mais distinct : *ʿanwah*, et non **ʿănāwāh**. Les deux sortent de **ʿānāh** et disent la même chose ; ce sont deux formations, ==et le témoin les sépare==. La fiche le note pour que personne ne les fonde, et pour qu'on ne cherche pas ici une cinquième occurrence qui n'y est pas.
 

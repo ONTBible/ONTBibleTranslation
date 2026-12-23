@@ -19,7 +19,7 @@ Et regarde ce qu'on donne à faire à l'homme, aussitôt façonné. **YHWH** **�
 
 De là, tout le corpus devient lisible. Changer le ==shém== de quelqu'un, ce n'est pas lui trouver un surnom : ==ʾAvřām== devient ==ʾAvřāhām== au moment où sa fonction change, et il n'y a rien de plus à dire — le nom ==est== la fonction. Un homme sans ==shém== n'est pas un anonyme, c'est quelqu'un que l'ordre ne porte pas. Et quand les bâtisseurs de la tour disent ==faisons-nous un shém==, ils n'annoncent pas qu'ils veulent la gloire : ils annoncent qu'ils vont s'assigner eux-mêmes leur place, sans la recevoir. C'est toute leur faute, et elle tient en trois mots.
 
-Le mot désigne aussi, par extension, ce que le renom porte au loin. Les **gibbořīm** d'avant les eaux sont *anshei ha-shem*, « les hommes du ==shém== » : leur nom court, et rien derrière — un ==shém== de démesure, non d'ordre. La distinction est fine et le corpus la tient partout.
+Le mot désigne aussi, par extension, ce que le renom porte au loin. Les **gibbořīm** d'avant les eaux sont *ʾanshé ha-shém*, « les hommes du ==shém== » : leur nom court, et rien derrière — un ==shém== de démesure, non d'ordre. La distinction est fine et le corpus la tient partout.
 
 Un dernier point, qui explique une bizarrerie de la traduction. Le même mot sert de nom propre à l'un des fils de ==Noaḥ==. La casse ne les sépare pas en hébreu, et le corpus ONT mêle les deux sens sur 213 occurrences : c'est pourquoi le balisage de ce mot-là reste un arbitrage verset par verset, réservé à l'auteur, au lieu d'être posé en masse par une machine.
 

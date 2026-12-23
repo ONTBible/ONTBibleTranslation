@@ -1,4 +1,4 @@
-# of
+# ʿōf
 
 ## Prononciation
 

@@ -41,8 +41,8 @@ berceau par la seule vertu de ce mot.==
 
 Voici l'emploi que le français rend mot pour mot et comprend de travers.
 
-**YHWH** dit à [[ʾAvřām]] qu'il vivra vieux, et qu'ensuite — *tavo
-el-ʾavotekha*. ==Tu viendras vers tes pères.== Ce n'est pas une image pour dire qu'on meurt. C'est ==une direction==. Les
+**YHWH** dit à [[ʾAvřām]] qu'il vivra vieux, et qu'ensuite — *tāvōʾ
+ʾèl-ʾăvothèkhā*. ==Tu viendras vers tes pères.== Ce n'est pas une image pour dire qu'on meurt. C'est ==une direction==. Les
 *ʾāvōth* forment quelque chose qui est là, en bas, et qui attend : on les rejoint
 comme on rejoint une maisonnée. Mourir, dans cette langue, c'est ==changer de
 place dans une chaîne dont on ne sort pas==.
@@ -64,8 +64,8 @@ des peuples, des âges et des ordres célestes sans jamais changer de mot.
 
 ## Ce sur quoi cette fiche repose
 
-*Bə-řéʾshīth* 4 pour [[Yāvāl]] et [[Youval|Yūvāl]], *Bə-řéʾshīth* 15 pour *tavo
-el-ʾavotekha*, *Bə-řéʾshīth* 17 pour *ʾāv hamon gōyim*, *Bə-řéʾshīth* 19 pour les
+*Bə-řéʾshīth* 4 pour [[Yāvāl]] et [[Youval|Yūvāl]], *Bə-řéʾshīth* 15 pour *tāvōʾ
+ʾèl-ʾăvothèkhā*, *Bə-řéʾshīth* 17 pour *ʾāv hamon gōyim*, *Bə-řéʾshīth* 19 pour les
 *bəné* Ammon. Ce que le corpus fera de ce mot quand **YHWH** sera nommé *ʾāv* — ce qui n'a
 pas encore lieu ici — est une autre affaire, et cette fiche devra être reprise
 à ce moment-là.

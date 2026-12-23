@@ -51,7 +51,7 @@ disparaît dans le choix.
 ## Ce que la maison devient quand elle dure
 
 Une maison qui tient dans le temps cesse d'être un lieu : elle devient ==une
-lignée==. C'est le sens qui portera plus tard *beit David* — non un palais, mais
+lignée==. C'est le sens qui portera plus tard *béth Dāwid* — non un palais, mais
 une suite d'hommes qui répondent du même engagement. Le corpus écrit ici ne l'a
 pas encore, mais la mécanique y est déjà : on est *bèn-bayith*, on appartient à
 une maison, et la maison se continue.

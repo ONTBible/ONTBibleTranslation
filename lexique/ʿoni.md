@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Une source dans le désert, sur la route de Shour. Une femme y est assise, enceinte, en fuite. Elle n'a plus de maison : elle appartenait à la sphère d'une maîtresse, on l'a donnée à l'**ʾīsh**, elle a conçu, et le poids de la maison s'est retourné contre elle. Elle est sortie, et il n'y a rien devant. Un **malʾākh** la trouve là et lui dit trois choses : tu es enceinte, tu enfanteras un fils, tu appelleras son **shém** [[Yishmāʿéʾl]] — ==parce que **YHWH** a entendu ton **ʿŏnī**==.
+Une source dans le désert, sur la route de Shūř. Une femme y est assise, enceinte, en fuite. Elle n'a plus de maison : elle appartenait à la sphère d'une maîtresse, on l'a donnée à l'**ʾīsh**, elle a conçu, et le poids de la maison s'est retourné contre elle. Elle est sortie, et il n'y a rien devant. Un **malʾākh** la trouve là et lui dit trois choses : tu es enceinte, tu enfanteras un fils, tu appelleras son **shém** [[Yishmāʿéʾl]] — ==parce que **YHWH** a entendu ton **ʿŏnī**==.
 
 Arrête-toi sur le verbe. ==On n'entend pas une charge.== On entend un cri, une plainte, une voix. Le texte écrit pourtant *shāmaʿ* : **YHWH** a ==entendu== la courbure elle-même. La chose sous laquelle [[Hāgāř]] ploie a une voix, ==sans qu'elle ait eu besoin de crier==, et cette voix a porté.
 

@@ -15,7 +15,7 @@ C'est ce qui rend « maudire » si trompeur. Notre malédiction est un sort jet�
 
 Regarde l'*ʾădāmāh*. Après le Jardin, elle est allégée — et le texte le montre : elle produira ronces et chardons, ==et== du pain. Elle porte moins, elle porte encore. Ce n'est pas une terre frappée de stérilité, c'est une terre dont la capacité a été réduite.
 
-Et regarde ce que **YHWH** promet après les eaux, qui n'a de sens qu'avec ce mot : *je ne ==qillél== plus l'*adamah*à cause de l'adam*. Non pas « je ne maudirai plus » — ==je n'en retirerai plus davantage==. La promesse porte sur un ==seuil== : ce qui a été allégé le reste, cela n'ira pas plus loin.
+Et regarde ce que **YHWH** promet après les eaux, qui n'a de sens qu'avec ce mot : *je ne ==qillél== plus l'*ʾădāmāh*à cause de l'ʾādām*. Non pas « je ne maudirai plus » — ==je n'en retirerai plus davantage==. La promesse porte sur un ==seuil== : ce qui a été allégé le reste, cela n'ira pas plus loin.
 
 Son opposé exact est **bāřakh**, doter d'une capacité active — alourdir de pouvoir. Et son cousin **ʾāřūř** dit encore autre chose : non pas alléger mais ==dévier==, faire fonctionner de travers. Trois opérations distinctes que le français rend par deux mots, bénir et maudire, en écrasant tout.
 

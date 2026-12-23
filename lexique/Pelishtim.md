@@ -14,7 +14,7 @@
 
 ## Ce que le corpus en fait
 
-Ils traverseront tout le récit de Yisřāʾél — les Juges, Shimshōn, Shaul, David. Ce sont ==les voisins avec qui l'on ne s'accorde jamais==.
+Ils traverseront tout le récit de Yisřāʾél — les Juges, Shimshōn, Shāʾūl, Dāwid. Ce sont ==les voisins avec qui l'on ne s'accorde jamais==.
 
 Mais le corpus dit sur eux une chose qu'on manque presque toujours, et elle est considérable.
 

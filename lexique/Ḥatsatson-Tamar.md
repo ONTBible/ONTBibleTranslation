@@ -16,7 +16,7 @@
 
 ## Ce que le corpus en fait
 
-Dernière étape avant la vallée de [[Siddīm]], et le corpus précise qu'==il s'agit des [[ʾĔmořī]]== qui y habitent. Le lieu sera identifié plus tard à Ein-Gedi, l'oasis de la mer du Sel — ==une source d'eau douce au bord de l'eau la plus salée du monde==.
+Dernière étape avant la vallée de [[Siddīm]], et le corpus précise qu'==il s'agit des [[ʾĔmořī]]== qui y habitent. Le lieu sera identifié plus tard à ʿÉn-Gèdī, l'oasis de la mer du Sel — ==une source d'eau douce au bord de l'eau la plus salée du monde==.
 
 Ici, il ferme l'itinéraire. Après lui, les deux coalitions se rangent en bataille.
 

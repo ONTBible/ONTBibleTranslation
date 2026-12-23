@@ -16,7 +16,7 @@ De *gīaḥ* (*gīaḥ* / גִּיחַ) — ==jaillir, sourdre avec force==. Com
 
 Second des quatre fleuves d'ʿÉdèn. Il entoure ==le pays de [[Koush|Kūsh]]==. Les quatre fleuves posent une géographie qui ne se laisse pas cartographier : le [[Ḥiddèqèl]] et le [[Prat|Pəřāth]] sont réels et connus, le ==Guihon== et le [[Pīshōn]] ne le sont pas. ==Le corpus ne s'en explique pas.== Il donne quatre noms, deux qu'on peut suivre et deux qu'on ne peut pas, et la règle de l'ONT est de ne pas résoudre ce que le texte laisse ainsi.
 
-Le **shém** reviendra pour ==la source de Yeroushalayim==, celle où Shelomo sera oint roi. Le corpus ne relie pas les deux.
+Le **shém** reviendra pour ==la source de Yəřūshālayim==, celle où Shəlomoh sera oint roi. Le corpus ne relie pas les deux.
 
 ## Voir aussi
 
