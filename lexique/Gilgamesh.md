@@ -4,8 +4,8 @@
 
 *gil-ga-mesh* — le texte ne dit pas sur quelle syllabe on appuie.
 
-- *g* : toujours dur, comme dans « gare ».
-- *sh* : le « ch » de « chat ».
+- *g* : toujours dur, comme dans « gare ».
+- *sh* : le « ch » de « chat ».
 
 ## Le shém
 

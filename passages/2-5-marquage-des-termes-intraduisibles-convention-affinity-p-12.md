@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 12. Empreinte de la section : `a23db1d3e59e91c1`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 12. Empreinte de la section : `036d07a134297284`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Une exception, et elle est le vrai périmètre.** Ce qui compte n'est pas le
 fichier, c'est ==ce qui fabrique un lemme==. Les entrées de glossaire de ce

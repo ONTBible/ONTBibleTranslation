@@ -4,7 +4,7 @@
 
 *tař-dé-MA* — on appuie sur *MA*.
 
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
 ## Ce qui tombe

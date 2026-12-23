@@ -17,7 +17,7 @@ L'hébreu peut plier ce verbe d'une autre façon : *hithhallékh* (הִתְהַ�
 
 - **YHWH** **ʾĔlohīm** se promène dans le Jardin, au souffle du jour (*mithhallékh ba-gān* / מִתְהַלֵּךְ בַּגָּן), Genèse 3:8.
 - [[ʾAvram|ʾAvřām]] reçoit l'ordre de parcourir le pays en long et en large, parce qu'il sera à lui (Genèse 13:17).
-- **Ha-sātān** revient « *de rôder sur l'***ʾèřèts** *et de s'y promener* » (Job 1:7).
+- **Ha-sātān** revient « *de rôder sur l'**ʾèřèts** et de s'y promener* » (Job 1:7).
 - **YHWH** va et vient au milieu du camp, et c'est pourquoi le camp doit rester propre (Deutéronome 23:15 (23:14)).
 
 ## Marcher avec ʾĔlohīm

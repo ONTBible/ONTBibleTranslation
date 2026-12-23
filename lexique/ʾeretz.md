@@ -12,13 +12,13 @@
 
 Un seul mot, et deux tailles. *ʾÈřèts*, c'est la terre entière, sous le ciel. Et *ʾèřèts*, c'est aussi un pays : celui de [[Kenaʿan|Kənaʿan]], celui de [[Mitsřayim]].
 
-Le texte passe de l'un à l'autre sans prévenir. **YHWH** dit à [[ʾAvřām]] : « *Va-t'en de ton* **ʾèřèts**… *vers* l' **ʾèřèts** *que je te ferai voir* » (Genèse 12:1). Deux pays. Mais au premier verset de la Bible, c'est le monde.
+Le texte passe de l'un à l'autre sans prévenir. **YHWH** dit à [[ʾAvřām]] : « *Va-t'en de ton* **ʾèřèts**… *vers* l'**ʾèřèts** *que je te ferai voir* » (Genèse 12:1). Deux pays. Mais au premier verset de la Bible, c'est le monde.
 
 ## En bas, face aux shāmayim
 
-« *Au commencement,* **ʾĔlohīm** *orchestra les* **shāmayim** *et* l' **ʾèřèts** » (Genèse 1:1). Le haut et le bas : à eux deux, ils disent tout.
+« *Au commencement,* **ʾĔlohīm** *orchestra les* **shāmayim** *et* l'**ʾèřèts** » (Genèse 1:1). Le haut et le bas : à eux deux, ils disent tout.
 
-Ne pense pas à une planète. Pense à ce qu'on a sous les pieds, avec le ciel au-dessus. Un psaume partage les deux : « *Les* **shāmayim** *sont à* **YHWH**, *et* l' **ʾèřèts**, *il l'a donnée aux fils* d' **ʾādām** » (Psaume 115:16).
+Ne pense pas à une planète. Pense à ce qu'on a sous les pieds, avec le ciel au-dessus. Un psaume partage les deux : « *Les* **shāmayim** *sont à* **YHWH**, *et* l'**ʾèřèts**, *il l'a donnée aux fils* d'**ʾādām** » (Psaume 115:16).
 
 ## Quand l'eau se retire
 
@@ -26,7 +26,7 @@ Au troisième jour, il n'y a que de l'eau en bas. « *Que les eaux se rassemble
 
 ==L'**ʾèřèts** n'est pas fabriquée ce jour-là. Elle apparaît.== Elle était dessous. C'est la place que l'eau laisse, et l'on peut enfin s'y tenir debout.
 
-Cela aide à comprendre le **mabbūl**. Les sources d'en bas s'ouvrent, et les fenêtres d'en haut (7:11). L'eau reprend la place. La colombe revient, « *car il y avait des eaux sur la face de toute* l' **ʾèřèts** » (8:9).
+Cela aide à comprendre le **mabbūl**. Les sources d'en bas s'ouvrent, et les fenêtres d'en haut (7:11). L'eau reprend la place. La colombe revient, « *car il y avait des eaux sur la face de toute* l'**ʾèřèts** » (8:9).
 
 ## Sa voisine, l'ʾădāmāh
 

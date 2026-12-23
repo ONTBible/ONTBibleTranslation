@@ -45,6 +45,7 @@ Le verbe est *bāřāʾ*, celui du premier chapitre. En face d'elle, le texte ne
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 22 emplois, dont 21 dans la Torah.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées נְקֵבָה et נָקַב. Ils tiennent le mot pour « la percée », et citent le percement du tunnel de Siloé, *hnqbh*.
+- [L'inscription de Siloé](https://en.wikipedia.org/wiki/Siloam_inscription), trouvée dans le tunnel et datée du huitième siècle avant notre ère d'après la forme des lettres.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée נְקֵבָה : la même origine, et le même mot en araméen et en syriaque.
 
 ## Formes

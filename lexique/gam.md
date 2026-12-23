@@ -8,7 +8,7 @@
 
 ## Un petit mot qui élargit
 
-**Gam** veut dire « aussi », « même ». Il paraît 769 fois, et il se place juste devant ce qu'il ajoute. ==C'est lui qui dit : celui-là aussi est concerné.==
+*Gam* veut dire « aussi », « même ». Il paraît 769 fois, et il se place juste devant ce qu'il ajoute. ==C'est lui qui dit : celui-là aussi est concerné.==
 
 ## Au Jardin
 

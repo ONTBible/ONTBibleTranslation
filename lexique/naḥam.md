@@ -31,13 +31,13 @@ Lis les deux phrases l'une après l'autre. ==Les trois mêmes racines y revienne
 - *ʿāsāh*, faire : *maʿăsénū*, notre ouvrage, puis *ʿāsāh*, il a fait ;
 - *ʿātsav*, peiner : *ʿitstsəvōn*, la peine, puis *wa-yithʿatstsév*, il fut en peine.
 
-Un homme attendait d'être relevé de sa peine. ==La peine est maintenant chez **YHWH**.== Et le verset d'après revient au fils : « *mais [[Noaḥ]] trouva faveur* » (6:8).
+Un homme attendait d'être relevé de sa peine. ==La peine est maintenant chez **YHWH**.== Deux versets plus loin, le texte revient au fils : « *mais [[Noaḥ]] trouva faveur* » (6:8).
 
 ## YHWH peut-il se **nāḥam**er ?
 
 Les traductions écrivent ici « se repentit », et le lecteur s'étonne. Le mot français parle de faute. L'hébreu parle d'==un mouvement==, et le texte le dit de **YHWH** sans l'adoucir.
 
-Un seul chapitre pose la question en face. **YHWH** dit : « *je me **nāḥam**e d'avoir fait régner Shāʾūl* » (*1 Samuel* 15:11). Shəmūʾél déclare alors au roi : la Gloire d'Yisřāʾél « *ne se **nāḥam**e pas, car il n'est pas un **ʾādām** pour se **nāḥam**er* » (15:29). Et le chapitre finit : « *et **YHWH** se **nāḥam**a d'avoir fait régner Shāʾūl* » (15:35). ==Le texte pose les deux, et ne tranche pas.==
+Un seul chapitre pose la question en face. **YHWH** dit : « *je me **nāḥam**e d'avoir fait régner Shāʾūl* » (*1 Samuel* 15:11). Shəmūʾél déclare alors au roi : la Gloire de Yisřāʾél « *ne se **nāḥam**e pas, car il n'est pas un **ʾādām** pour se **nāḥam**er* » (15:29). Et le chapitre finit : « *et **YHWH** se **nāḥam**a d'avoir fait régner Shāʾūl* » (15:35). ==Le texte pose les deux, et ne tranche pas.==
 
 D'autres récits montrent à quoi le mot sert. À Nīnəwéh, les gens reviennent de leur mauvaise voie, « *et l'**ʾĔlohīm** se **nāḥam**a du **řaʿ** qu'il avait dit qu'il leur ferait, et il ne le fit pas* » (*Jonas* 3:10). ==Quand ils se tournent, il se tourne.==
 
@@ -52,7 +52,7 @@ Le peuple est en exil. On ne lui demande pas d'être moins triste. ==On lui anno
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 108 emplois.
 - [Benjamin M. Bogerd, « נחם – to comfort, to change one's action, feeling or mind »](https://sahd-online.com/words/n-ch-m/), *Semantics of Ancient Hebrew Database*, 2025, article en cours. Il montre que la forme piel veut toujours dire « consoler », et que la forme niphal dit un changement d'action, de sentiment ou de pensée.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נחם. Ils citent un verbe arabe voisin, qui dit le souffle court d'un cheval : le mot hébreu est peut-être parti d'un soupir.
-- ==La Septante== n'écrit pas « se repentit » en *Genèse* 6:6, mais « il réfléchit ». L'article de Bogerd le relève : la phrase gênait déjà les traducteurs grecs.
+- ==La Septante== n'écrit pas « se repentit » en *Genèse* 6:6, mais un verbe qui veut dire « prendre à cœur ». L'article de Bogerd le relève : la phrase gênait déjà les traducteurs grecs.
 
 ## Source
 

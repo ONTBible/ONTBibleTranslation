@@ -4,12 +4,12 @@
 
 *ZÈ-řaʿ* — on appuie sur *ZÈ*.
 
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
 ## Ce que le mot dit
 
-*Zèřaʿ* (זֶרַע), c'est ==la semence==. Le mot vient de *zāřaʿ*, semer, et il nomme d'abord ce qu'on jette dans la terre. « *Voici pour vous de la semence, et vous sèmerez le sol* » (*hé lākhèm zèřaʿ* / הֵא לָכֶם זֶרַע), dit Yōséf aux Égyptiens affamés (Genèse 47:23).
+*Zèřaʿ* (זֶרַע), c'est ==la semence==. Le mot vient de *zāřaʿ*, semer, et il nomme d'abord ce qu'on jette dans la terre. « *Voici pour vous de la semence, et vous sèmerez le sol* » (*hé lākhèm zèřaʿ* / הֵא לָכֶם זֶרַע), dit Yōséf aux gens affamés de [[Mitsrayim|Mitsřayim]] (Genèse 47:23).
 
 À partir de là, il s'élargit. Il peut dire :
 

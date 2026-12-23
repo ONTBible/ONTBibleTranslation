@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*YA-tsař* — on appuie sur *YA*.
+*ya-TSAŘ* — on appuie sur *TSAŘ*.
 
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.

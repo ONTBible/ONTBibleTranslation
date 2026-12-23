@@ -5,6 +5,7 @@
 *gib-ba-ra-ya* — le texte ne dit pas sur quelle syllabe on appuie.
 
 - *g* : toujours dur, comme dans « gare ».
+- *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *bb* : on reste un instant sur la lettre.
 
 ## Ce que le mot dit

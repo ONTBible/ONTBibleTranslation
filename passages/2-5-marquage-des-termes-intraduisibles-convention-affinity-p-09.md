@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `a23db1d3e59e91c1`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `036d07a134297284`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - `**tardemah**` — intraduisible depuis le 20 septembre 2026 : ==la torpeur qui
   tombe== (תַּרְדֵּמָה). Non « sommeil profond », qui est un sommeil qu'on a, ni
@@ -35,8 +35,8 @@
   dehors vers le dedans, lui ==du dedans vers le dehors==.
 - `**gazaz**` — intraduisible : ==tondre, retrancher
   ce qui a poussé== (גָּזַז). Non « tondre » au sens du métier : le mot dit
-  ==l'acte de séparer d'un vivant ce qu'il a produit==, et il sert pour la laine
-  comme pour l'herbe fauchée. *Gez* (4 emplois) est ==la tonte== — la chose
+  ==l'acte de séparer d'un vivant ce qu'il a produit==. Le verbe se dit des bêtes
+  et des cheveux ; c'est le nom *gez* qui sert aussi pour l'herbe fauchée. *Gez* (4 emplois) est ==la tonte== — la chose
   retranchée ; *gizzah* (7) est ==la toison==, celle que Gidʿon étend sur l'aire.
   La tonte est une fête dans le corpus, et c'est le moment où un troupeau rend
   ce qu'il a fait pousser ==sans qu'on ait à le tuer==.
@@ -71,8 +71,9 @@
   verbe dit les Cieux et la Terre menés à leur terme (*Genèse* 2:1) et un peuple
   mené au sien. *Kalah* le nom (21 emplois) est ==le terme atteint== ; *kalil*
   (15) est ==ce qui est entier==, et c'est le mot de l'**ʿolah** consumée en
-  totalité. ==Même racine que **kli**== — ce qui contient et ce qui mène à
-  complétion sont un seul geste, et c'est ce que la puce de **kli** posait déjà.
+  totalité. ==La parenté avec **kli** n'est pas établie==, et *kalil* vient d'une
+  racine voisine, כלל, celle de *kol* : cette puce affirmait les deux, corrigé le
+  23 décembre 2026 sur les dictionnaires.
 - `**kalil**` — intraduisible : ==ce qui est entier== (כָּלִיל), 15 emplois — le mot de l'**ʿolah** consumée en totalité. Sa famille est déclarée sous **kalah** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **kalah**.
 - `**sar**` / `**sarim**` — intraduisible depuis le 17 décembre 2026, décision
   de l'auteur : ==celui qui tient une charge sur d'autres== (שַׂר), 421 emplois.

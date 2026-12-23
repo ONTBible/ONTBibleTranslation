@@ -4,7 +4,7 @@
 
 *té-VA* — on appuie sur *VA*.
 
-- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
 ## Un caisson, pas un bateau

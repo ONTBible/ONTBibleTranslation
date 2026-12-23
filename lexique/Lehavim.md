@@ -11,19 +11,32 @@
 
 ## Le shém
 
-De *lahav* (*lahav* / לַהַב) — ==la flamme==, et aussi ==la lame== : ce qui brille et ce qui tranche, dans un seul mot. Le **shém** porte donc une double résonance de ==feu et de tranchant==.
+(*Ləhāvīm* / לְהָבִים) est très probablement ==un nom des Libyens==. L'hébreu les appelle d'habitude *Lūvīm*. Entre les deux, une seule lettre change au milieu du mot : un *h* d'un côté, un *w* de l'autre. L'un des deux est peut-être une déformation de l'autre.
 
-## Ce que le corpus en fait
+Les Libyens vivaient à l'occident de l'Égypte. Il est donc naturel que la table les range parmi les fils de [[Mitsrayim|Mitsřayim]].
 
-Peut-être les Libyens de l'occident. Ce que le nom apporte à la lignée est ==sa dimension guerrière==, dans son extension vers le couchant. La maison de [[Mitsřayim]] n'est pas seulement celle des greniers et des chantiers : elle porte aussi ==ce qui coupe==.
+## Des flammes ?
 
-Le corpus ne les reprend pas ailleurs. Le **shém** parle seul, et c'est tout ce qu'on peut en dire sans inventer.
+Le mot *ləhāvīm* existe aussi en hébreu, et il veut dire ==« des flammes »==. C'est le pluriel de *lahav*, qui dit la flamme et la lame qui brille. *Ésaïe* 13:8 l'emploie pour des gens saisis d'épouvante : « *leurs visages sont des visages de flammes* ».
+
+Un lecteur hébreu pouvait donc voir le feu dans ce nom. Mais c'est une rencontre de lettres. ==Rien n'indique que ce peuple se soit appelé « les Flammes ».==
+
+## Ce qu'ils deviennent
+
+Sous le nom de Ləhāvīm, on ne les revoit plus. Sous celui de *Lūvīm*, oui. *Nahoum* 3:9 les montre avec [[Put|Pūt]], venus au secours de Thèbes, la grande ville d'Égypte.
 
 ## Voir aussi
 
-Sa maison : [[Mitsřayim]] son père, [[Ḥām]] son grand-père ; ses frères [[Loudim|Lūdīm]], [[ʿĂnāmīm]], [[Naftuḥīm]], [[Patrusim|Pathřusīm]], [[Kasluḥīm]].
+Sa maison : [[Mitsrayim|Mitsřayim]] son père, [[Ḥam|Ḥām]] son grand-père ; ses frères [[Loudim|Lūdīm]], [[ʿAnamim|ʿĂnāmīm]], [[Naftuḥim|Naftuḥīm]], [[Patrusim|Pathřusīm]], [[Kasluḥim|Kasluḥīm]] et [[Kaftorim|Kaftořīm]].
 
-La même couleur dans la lignée : [[Pūt]], les guerriers.
+Leurs compagnons de guerre : [[Put|Pūt]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois : *Genèse* 10:13 et *1 Chroniques* 1:11.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לְהָבִים : probablement les *Lūvīm*. À l'entrée לַהַב, les deux sens, flamme et lame.
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/L/lehabim.html), éd. James Orr, 1939, à l'article « Lehabim » : la même identification.
+- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : Labim, qui habita la Libye.
 
 ## Source
 

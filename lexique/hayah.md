@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-**ʾĔlohīm** prend de la poussière du sol, en façonne l'**ʾādām**, et souffle dans ses narines. « *Et l'***ʾādām** *devint un* **nèfèsh** *vivant* » (*wa-yəhī hā-ʾādām lə-nèfèsh ḥayyāh* / וַיְהִי הָאָדָם לְנֶפֶשׁ חַיָּה), Genèse 2:7.
+**ʾĔlohīm** prend de la poussière du sol, en façonne l'**ʾādām**, et souffle dans ses narines. « *Et l'**ʾādām** devint un* **nèfèsh** *vivant* » (*wa-yəhī hā-ʾādām lə-nèfèsh ḥayyāh* / וַיְהִי הָאָדָם לְנֶפֶשׁ חַיָּה), Genèse 2:7.
 
 Le verbe est *hāyāh* (הָיָה). On le traduit souvent par « être ». ==Il dit d'abord arriver, advenir, devenir.== C'est l'un des verbes les plus fréquents de la Bible hébraïque : 3560 emplois. Seul « dire » revient plus souvent.
 
@@ -18,7 +18,7 @@ L'hébreu n'a pas besoin de verbe pour dire « est ». Il pose les mots côte 
 
 Quand *hāyāh* paraît, il apporte donc autre chose. Souvent, c'est ==un changement==. Suivi de la petite préposition *lə-*, il veut dire « devenir ». Au Jardin, l'**ʾīsh** et l'**ʾishshāh** « *deviennent un* **bāsār** **ʾèḥād** » (*wə-hāyū lə-vāsāř ʾèḥād* / וְהָיוּ לְבָשָׂר אֶחָד), Genèse 2:24.
 
-Parfois, c'est seulement ==un moment du passé==. « *L'***ʾèřèts** *était* thohū wā-vohū » (*hāyəthāh* / הָיְתָה), Genèse 1:2 : le verbe dit seulement comment étaient les choses. De même pour le serpent, qui « *était* » plus rusé que les autres bêtes (Genèse 3:1). Ici, « être » est une bonne traduction.
+Parfois, c'est seulement ==un moment du passé==. « *L'**ʾèřèts** était* thohū wā-vohū » (*hāyəthāh* / הָיְתָה), Genèse 1:2 : le verbe dit seulement comment étaient les choses. De même pour le serpent, qui « *était* » plus rusé que les autres bêtes (Genèse 3:1). Ici, « être » est une bonne traduction.
 
 ## « Et il advint »
 

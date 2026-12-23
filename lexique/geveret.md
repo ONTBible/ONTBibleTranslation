@@ -4,15 +4,15 @@
 
 *ge-VÈ-řèth* — on appuie sur *VÈ*.
 
-- *g* : toujours dur, comme dans « gare ».
+- *g* : toujours dur, comme dans « gare ».
 - *ge* : un *e* très bref, presque avalé.
-- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
 ## Ce que le mot dit
 
-Dans la maison d'[[ʾAvram|ʾAvřām]], une femme commande et une autre sert. [[Sarai|Sāřay]] est la maîtresse, [[Hāgāř]] est sa **shifḥāh**. Puis [[Hāgāř]] attend un enfant, et [[Sarai|Sāřay]] n'en a pas. Le texte écrit alors une seule ligne : « *sa* **gəvèřèth** *devint légère à ses yeux* » (*wa-téqal gəviřtāh bə-ʿénèhā* / וַתֵּקַל גְּבִרְתָּהּ בְּעֵינֶיהָ), Genèse 16:4.
+Dans la maison d'[[ʾAvram|ʾAvřām]], une femme commande et une autre sert. [[Sarai|Sāřay]] est la maîtresse, [[Hagar|Hāgāř]] est sa **shifḥāh**. Puis [[Hagar|Hāgāř]] attend un enfant, et [[Sarai|Sāřay]] n'en a pas. Le texte écrit alors une seule ligne : « *sa* **gəvèřèth** *devint légère à ses yeux* » (*wa-téqal gəviřtāh bə-ʿénèhā* / וַתֵּקַל גְּבִרְתָּהּ בְּעֵינֶיהָ), Genèse 16:4.
 
 ==La **gəvèřèth** est la maîtresse de maison.== Le mot vient de **gāvař**, l'emporter, comme **gibbōř** et **gəvūřāh**. Il dit au féminin celle qui a le dessus chez elle.
 
@@ -20,7 +20,7 @@ Le verbe qui l'atteint est bien choisi. *Qālal*, c'est être léger, et l'hébr
 
 ## Le mot qui répond à servante
 
-Sur neuf emplois, six mettent la **gəvèřèth** en face de sa **shifḥāh**. Trois sont dans l'histoire de [[Hāgāř]]. Les trois autres montrent combien le couple était familier.
+Sur neuf emplois, six mettent la **gəvèřèth** en face de sa **shifḥāh**. Trois sont dans l'histoire de [[Hagar|Hāgāř]]. Les trois autres montrent combien le couple était familier.
 
 Un **nāvīʾ** annonce un jour où plus aucun rang ne protégera personne. Il en donne des exemples par paires : le peuple et le **kohén**, le serviteur et son maître, l'acheteur et le vendeur, et « *la* **shifḥāh** *comme sa* **gəvèřèth** » (*ka-shifḥāh ka-gəviřtāh* / כַּשִּׁפְחָה כַּגְּבִרְתָּהּ), Ésaïe 24:2.
 
@@ -41,7 +41,7 @@ Il cite ensuite ce qu'elle se disait : « **Lə-ʿōlām** *je serai* **gəvè�
 L'hébreu a deux autres mots tout proches, et il vaut mieux ne pas les confondre.
 
 - *Gəvīř* (גְּבִיר), le masculin, ne paraît que deux fois, dans la même scène. [[Yitsḥaq|Yitsḥāq]] dit à celui qu'il croit être son aîné : « *sois* gəvīř *pour tes frères* » (Genèse 27:29). Quand le véritable aîné arrive, il est trop tard : « *je l'ai établi* gəvīř *sur toi* » (Genèse 27:37).
-- *Gəvīřāh* (גְּבִירָה) est une dame de la cour. Il paraît six fois. En Égypte, c'est l'épouse de Pařʿoh (1 Rois 11:19). En Yəhūdāh, c'est d'ordinaire la mère du roi, et c'est un rang qu'on peut perdre : le roi ʾĀsāʾ le retire à Maʿăkhāh (1 Rois 15:13).
+- *Gəvīřāh* (גְּבִירָה) est une dame de la cour. Il paraît six fois. À [[Mitsrayim|Mitsřayim]], c'est l'épouse de Pařʿoh (1 Rois 11:19). En Yəhūdāh, c'est d'ordinaire la mère du roi, et c'est un rang qu'on peut perdre : le roi ʾĀsāʾ le retire à Maʿăkhāh (1 Rois 15:13).
 
 ## D'où nous le savons
 

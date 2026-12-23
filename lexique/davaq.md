@@ -4,7 +4,7 @@
 
 *da-VAQ* — on appuie sur *VAQ*.
 
-- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
 ## Ce que le mot dit
@@ -46,7 +46,7 @@ On peut coller au meilleur comme au pire. ==Le mot dit la prise, et le reste de 
 
 [[Lot|Lōt]] doit fuir vers la montagne, et il a peur de ne pas y arriver : « *de peur que le* **řaʿ** *ne me* **dāvaq** *et que je meure* » (*pèn tidbāqanī hā-řāʿāh* / פֶּן תִּדְבָּקַנִי הָרָעָה), Genèse 19:19. Le malheur court derrière lui.
 
-Yiřməyāhū emploie la même image pour ceux qui veulent se réfugier en [[Mitsřayim]] : la famine « **dāvaq** *derrière vous* », jusque là-bas (Jérémie 42:16).
+Yiřməyāhū emploie la même image pour ceux qui veulent se réfugier en [[Mitsrayim|Mitsřayim]] : la famine « **dāvaq** *derrière vous* », jusque là-bas (Jérémie 42:16).
 
 De là vient un autre sens. À une forme du verbe qui veut dire « faire coller », **dāvaq** devient ==rattraper==. Lāvān poursuit Yaʿăqov sept jours, et il le rattrape à la montagne de Gilʿād (*wa-yadbéq ʾothō* / וַיַּדְבֵּק אֹתוֹ), Genèse 31:23.
 

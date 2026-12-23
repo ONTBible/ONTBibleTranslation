@@ -9,25 +9,46 @@
 
 ## Le shém
 
-(*Malkī-tsèdèq* / מַלְכִּי-צֶדֶק). Un nom composé et transparent : *malkī* — ==mon roi== ou ==roi de== — et *tsèdèq*, ==l'ordre juste==. ==Roi de justice==, ou ==mon roi est **tsèdèq**==. Il est roi de ==Shālém==, dont le **shém** dit ==la plénitude, l'entier== — et qui deviendra Yəřūshālayim.
+(*Malkī-Tsèdèq* / מַלְכִּי־צֶדֶק). Deux mots : *mèlèkh*, le roi, et **tsèdèq**, l'ordre juste. Comment les attacher ? Il y a deux façons.
 
-## Ce que le corpus en fait
+- ==Mon roi est **tsèdèq**.== C'est ainsi que se construisent beaucoup de noms anciens, et *Tsèdèq* pourrait même y être un nom divin de la ville.
+- ==Roi de **tsèdèq**.== Josèphe l'entendait ainsi au premier siècle : « *le roi juste* ».
 
-Il apparaît en trois versets et disparaît, et c'est l'une des figures les plus étranges du corpus.
+Un autre roi porte un nom bâti pareil : *ʾĂdonī-Tsèdèq*, roi de Yəřūshālayim (*Josué* 10:1).
 
-Il est ==**kohén** de **ʾÉl ʿÈlyōn**== — premier emploi des deux termes dans l'ONT. Il sort à la rencontre d'[[ʾAvřāhām]] qui revient de la guerre des rois, ==apporte du pain et du vin==, et le dote au nom de **ʾÉl ʿÈlyōn**, ==fondateur et maître des Cieux et de la Terre==. Et [[ʾAvřāhām]] lui donne ==le dixième de tout==.
+## Du pain et du vin
 
-Ce qu'il faut relever : ==il n'appartient à aucune lignée nommée==. Le corpus ne dit ni son père, ni sa mère, ni sa mort. Dans un livre qui est fait de généalogies, ==c'est une absence assourdissante== — et la règle de l'ONT est de ne pas la combler.
+[[ʾAvřām]] revient de la bataille. Le roi de [[Sedom|Sədom]] sort à sa rencontre. Et voilà qu'un autre roi arrive, qu'on n'avait pas vu dans la guerre.
 
-Et [[ʾAvřāhām]] fait alors quelque chose de décisif : il identifie **ʾÉl ʿÈlyōn** à **YHWH**. Il prononce « *j'ai levé la main vers **YHWH**, **ʾÉl ʿÈlyōn**, fondateur des Cieux et de la Terre* ». ==Le titre du roi-**kohén** et le Nom se rejoignent dans sa bouche.==
+« *Malkī-Tsèdèq, **mèlèkh** de [[Shālém]], fit sortir du pain et du vin. Il était **kohén** de **ʾÉl ʿÈlyōn*** » (*Genèse* 14:18). ==C'est le premier homme que la Bible appelle **kohén**==, et il n'est pas de la famille d'[[ʾAvřām]].
+
+Le roi dote [[ʾAvřām]] au nom de **ʾÉl ʿÈlyōn**, « *fondateur des **shāmayim** et de la **ʾèřèts*** » (14:19). Puis vient une phrase courte : « *et il lui donna le dixième de tout* » (14:20). Qui donne à qui ? ==L'hébreu ne nomme personne.== La traduction grecque ajoute le nom d'[[ʾAvřām]], et presque tout le monde l'a suivie.
+
+## Un nom contre un autre
+
+Deux versets plus loin, [[ʾAvřām]] répond au roi de [[Sedom|Sədom]] : « *j'ai levé ma main vers **YHWH**, **ʾÉl ʿÈlyōn**, fondateur des **shāmayim** et de la **ʾèřèts*** » (14:22). ==Il reprend les mots du roi-**kohén**, et il met devant le Nom qu'il connaît.==
+
+## L'homme sans parents
+
+La *Genèse* aime dire de qui l'on est le fils. De lui, rien : ni père, ni descendance, ni mort. Il ne revient qu'une fois dans toute la Bible hébraïque, dans un psaume : « *tu es **kohén** pour toujours, à la manière de Malkī-Tsèdèq* » (*Psaumes* 110:4).
+
+Ce vide a fait rêver. Des Targums disent que c'était [[Shem-fils-de-Noaḥ|Shém]], le fils de [[Noaḥ]]. La lettre aux Hébreux (7:3) s'arrête sur ce silence. ==L'ONT laisse le vide ouvert.==
 
 ## Voir aussi
 
-Ce qu'il porte : **ʾÉl ʿÈlyōn**, **kohén**, *tsèdèq* — trois premiers emplois.
+Ce qu'il porte : **ʾÉl ʿÈlyōn**, **kohén**, **tsèdèq**.
 
-Qui le rencontre : [[ʾAvřāhām]], au retour de la guerre des rois.
+Qui le rencontre : [[ʾAvřāhām]], dans la vallée de [[Shāwéh]].
 
-Sa ville : Shālém, qui deviendra Yəřūshālayim.
+Sa ville : [[Shālém]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, compté : son nom y paraît deux fois. Le mot **kohén** y paraît pour la première fois en *Genèse* 14:18.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 267-270 : les deux sens du nom, et la question du dixième.
+- [La Septante, *Genèse*](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82), la vieille traduction grecque, au verset 14:20 : « *Abram lui donna le dixième* ». [*L'Apocryphe de la Genèse*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), un rouleau araméen de Qumrân, traduction anglaise de John C. Reeves, colonne 22, dit de même.
+- [Flavius Josèphe, *Antiquités judaïques*, I, 10](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : « *le roi juste* ».
+- [*Encyclopaedia Judaica*, « Melchizedek »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/melchizedek) : la dispute sur le dixième, et les traditions sur son origine.
 
 ## Source
 

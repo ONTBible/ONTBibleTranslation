@@ -4,7 +4,7 @@
 
 *SHA-ḥath* — on appuie sur *SHA*.
 
-- *sh* : le « ch » de « chat ».
+- *sh* : le « ch » de « chat ».
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 

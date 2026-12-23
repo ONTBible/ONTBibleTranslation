@@ -45,7 +45,7 @@ C'est *Genèse* 9:16, et c'est **ʾĔlohīm** qui parle. Quand il pleut, nous le
 
 ## Donnée, et gardée
 
-Est-elle toujours sans condition ? Non. Avec [[ʾAvřāhām]], l'incirconcis « *a rompu ma **bəřīth*** » (*Genèse* 17:14). Au Sinaï, il y a un « si » : « *si vous écoutez ma voix et si vous gardez ma **bəřīth*** » (*Exode* 19:5). Le peuple répond qu'il fera tout, et l'on jette sur lui le sang (24:7-8).
+Est-elle toujours sans condition ? Non. Avec [[ʾAvřāhām]], l'incirconcis « *a rompu ma **bəřīth*** » (*Genèse* 17:14). Au [[Sinai|Sīnay]], il y a un « si » : « *si vous écoutez ma voix et si vous gardez ma **bəřīth*** » (*Exode* 19:5). Le peuple répond qu'il fera tout, et l'on jette sur lui le sang (24:7-8).
 
 L'une est donnée, l'autre demande d'être gardée. ==Mais dans les deux cas, c'est **YHWH** qui commence.==
 

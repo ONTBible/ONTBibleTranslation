@@ -39,7 +39,7 @@ Chez nous, les pères sont derrière, dans le passé. Ici, ==on va vers eux==. L
 
 ## Quand YHWH est appelé père
 
-C'est rare, et chaque fois le mot porte plusieurs choses ensemble.
+Quelques versets le font. Le mot y porte plusieurs choses ensemble.
 
 L'origine : « *N'est-ce pas lui, ton père ? C'est lui qui t'a fait* » (Deutéronome 32:6). Le recours : « *C'est toi,* **YHWH**, *notre père* » (Ésaïe 63:16). Et ce qu'on doit à un père : « *Si je suis père, où est ma* **kāvōd** ? » (Malachie 1:6).
 

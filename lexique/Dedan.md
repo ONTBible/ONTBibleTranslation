@@ -9,23 +9,33 @@
 
 ## Le shém
 
-(*Dədān* / דְּדָן) est une ==tribu d'Arabie centrale==, et un ==nœud du commerce caravanier== antique — l'un des points où les routes du désert se croisent.
+(*Dədān* / דְּדָן) est ==une oasis d'Arabie==. Elle se trouve près d'al-ʿUla, au nord-occident de l'Arabie saoudite d'aujourd'hui. On y a retrouvé la ville ancienne, avec ses inscriptions et ses tombes taillées dans la roche.
 
-## Ce que le corpus en fait
+La route de l'encens y passait. Les caravanes montaient du pays de [[Shevaʾ|Shəvāʾ]], faisaient halte sous les palmiers, puis repartaient vers Petra. Dədān a eu ses propres rois. Vers 549 avant notre ère, celui de Babylone, Nabonide, est venu l'attaquer.
 
-Le corpus le montre à l'œuvre, puis en fuite, et les deux images comptent.
+## Les marchands
 
-*Ézéchiel* 27:15 et 20 le fait commercer avec Tsoř ==en ivoire et en ébène==, puis ==en couvertures de selle== — le détail est de ceux qui rendent une économie vivante. Puis *Jérémie* 49:8, dans un oracle contre ʾĔdōm, dit aux habitants de ==Dədān== de fuir et de ==s'établir dans les profondeurs== — de se retirer au désert quand le **mishpāt** passe. *Ésaïe* 21:13 les montre campant dans les broussailles.
+Le texte donne au nom deux familles. Il est fils de [[Raʿamah|Řaʿmāh]] (*Genèse* 10:7), et aussi petit-fils d'[[ʾAvraham|ʾAvřāhām]] (25:3). Les deux fois, son frère est [[Shevaʾ|Shəvāʾ]]. ==Le pays de l'encens et sa grande halte sont donc nommés ensemble, à chaque fois.==
 
-Un peuple de caravanes est donc aussi ==un peuple qui sait disparaître==. C'est sa force et sa parade.
+*Ézéchiel* 27:20 le montre à Tsoř, où il vend des étoffes de selle pour monter à cheval. Au verset 15, on lit aussi que les fils de Dədān apportent de l'ivoire et de l'ébène. Mais la traduction grecque a lu là un autre nom, celui des gens de Rhodes.
 
-Le **shém** résonne enfin avec [[Dodānīm]], dans la lignée de [[Yafet|Yèfèth]] — ==deux noms voisins dans deux maisons différentes==, et le corpus ne les relie pas.
+## Les fugitifs
+
+Puis la guerre arrive. *Ésaïe* 21:13 voit les caravanes de Dədān passer la nuit dans les broussailles, loin de la route. Au verset suivant, on leur porte de l'eau et du pain.
+
+*Jérémie* 49:8 leur crie de partir : « *fuyez, tournez le dos, descendez profond pour habiter, gens de Dədān* ». Le malheur est pour ʾĔdōm, leur voisin. ==Qui vit de la route sait aussi quand il faut la quitter.==
 
 ## Voir aussi
 
 Sa maison : [[Raʿamah|Řaʿmāh]] son père, [[Koush|Kūsh]] son grand-père ; son frère [[Shevaʾ|Shəvāʾ]].
 
-Le nom qui lui fait écho : [[Dodānīm]].
+Un nom que l'on confond avec le sien : [[Dodanim|Dodānīm]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît onze fois, et le peuple, *Dədānīm*, une fois, en *Ésaïe* 21:13.
+- [Jona Lendering, « Dedan », *Livius*](https://www.livius.org/articles/place/dedan/) : l'oasis d'al-ʿUla, la route de l'encens, les rois de Dedan et l'attaque de Nabonide.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée דְּדָן : la lecture grecque « fils des Rhodiens » en *Ézéchiel* 27:15.
 
 ## Source
 

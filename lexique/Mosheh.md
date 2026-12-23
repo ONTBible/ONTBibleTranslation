@@ -45,7 +45,7 @@ Il meurt au pays de [[Mōʾāv]], à cent vingt ans, l'œil encore clair. Il a v
 
 ## Voir aussi
 
-**nāvīʾ**, ce qu'il est. **kāvōd**, ce qu'il demande à voir. **ʿānāw**, ce que l'on dit de lui. Le [[Sīnay]], où il monte. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], qui fera entrer le peuple à sa place.
+**nāvīʾ**, ce qu'il est. **kāvōd**, ce qu'il demande à voir. **ʿānāw**, ce que l'on dit de lui. Le [[Sinai|Sīnay]], où il monte. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], qui fera entrer le peuple à sa place.
 
 ## D'où nous le savons
 

@@ -9,21 +9,39 @@
 
 ## Le shém
 
-(*Mōʾāv* / מוֹאָב) — le corpus l'entend comme *méʾāv* (*méʾāv* / מֵאָב) : ==du père==. ==Le **shém** inscrit l'origine dans le nom==, et cette origine est celle que le récit vient de raconter.
+(*Mōʾāv* / מוֹאָב). L'oreille y entend *mé-ʾāv*, ==qui vient du père==. L'hébreu laisse le lecteur l'entendre tout seul. La traduction grecque, elle, l'écrit : « *elle l'appela Moab, disant : de mon père* » (*Genèse* 19:37). C'est l'explication du récit. ==La vraie origine du nom, on ne la connaît pas.==
 
-## Ce que le corpus en fait
+## Dans la grotte
 
-C'est la fille aînée de [[Lōt]] qui le nomme, dans la grotte, après [[Tsoʿař]]. Les deux filles ont vu brûler la plaine. Elles disent : « *notre père est vieux, et il n'y a pas d'**ʾīsh** dans le pays pour venir vers nous selon la manière de toute la Terre* ». Elles le font boire, et elles conçoivent de lui.
+La plaine a brûlé. [[Lōt]] se cache dans une grotte avec ses deux filles. Leur mère est morte en route, leurs fiancés sont restés dans la ville. L'aînée dit à la plus jeune : « *notre père est vieux, et il n'y a pas d'**ʾīsh** dans le pays pour venir vers nous* » (19:31). Elles le font boire, deux nuits de suite. Elles auront chacune un fils.
 
-Le texte raconte ==sans une ligne de jugement==, et c'est ce qui rend le passage si dur à lire. Il ne dit pas que c'est bien, il ne dit pas que c'est mal. ==Il dit ce qui a été fait, et il nomme les enfants.== Et le nom que l'aînée donne ==énonce ce qu'elle a fait== : *du père*. Elle ne le cache pas.
+Le narrateur ne condamne pas, il n'excuse pas. ==Il raconte, et il donne les noms.== Celui que choisit l'aînée ne cache rien.
 
-Le peuple de ==Mōʾāv== sera l'adversaire constant de Yisřāʾél. Et pourtant : c'est de ==Mōʾāv== que vient Řūth, ==et de Řūth que vient Dāwid==. Le corpus ne referme jamais complètement.
+## Le voisin d'en face
+
+L'enfant devient un peuple, installé à l'orient de la mer du Sel. Avec Yisřāʾél, l'histoire est mêlée :
+
+- **YHWH** défend de l'attaquer, car il a donné ce pays « *aux fils de [[Lōt]]* » (*Deutéronome* 2:9) ;
+- un roi de Mōʾāv domine Yisřāʾél dix-huit ans (*Juges* 3:14) ;
+- Dāwid en fuite confie son père et sa mère au roi de Mōʾāv (*1 Samuel* 22:3).
+
+Mōʾāv a parlé aussi, avec sa propre voix. ==Une grande pierre gravée par son roi Méshaʿ== raconte comment il a repris ses villes à Yisřāʾél, au neuvième siècle avant notre ère. Elle est au Louvre. Sa langue est une proche parente de l'hébreu.
+
+Et puis il y a Řūth. Elle est de Mōʾāv, elle suit sa belle-mère jusqu'à Béth Lèḥèm, et son fils sera ==le grand-père de Dāwid== (*Ruth* 4:17).
 
 ## Voir aussi
 
-Sa maison : [[Lōt]] son père et grand-père, [[Bèn-ʿAmmī]] son demi-frère.
+Sa maison : [[Lōt]], et [[Bèn-ʿAmmī]], né de la plus jeune.
 
-Ce qui en sortira : Řūth la Moabite, et par elle Dāwid.
+Ceux qui habitaient là avant lui : les [[ʾÉmīm]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît cent quatre-vingt-une fois.
+- [La Septante, *Genèse*](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82), la vieille traduction grecque, au verset 19:37 : l'explication ajoutée, « *de mon père* ».
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 313-314 : l'explication du nom, et son origine incertaine.
+- [Musée du Louvre, *Stèle de Mésha*](https://collections.louvre.fr/en/ark:/53355/cl010120339), AO 5066 : trente-quatre lignes en moabite, neuvième siècle avant notre ère.
+- [*Encyclopaedia Judaica*, « Moab »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/moab) : le pays, le peuple, et sa langue proche de l'hébreu.
 
 ## Source
 

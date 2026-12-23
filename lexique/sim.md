@@ -6,23 +6,49 @@
 
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Ce que le mot dit
+## Une pierre sous la tête
 
-*Sīm* (שִׂים) veut dire ==poser, placer, établir==. Un geste de la main : prendre une chose et la mettre quelque part. Il faut le distinguer de son voisin *nāthān*, qu'on traduit aussi par « placer ». *Nāthān* ==donne== — il y a un destinataire, quelque chose passe d'une main à une autre. *Sām* ==dispose== : il n'y a pas de bénéficiaire, seulement une place qui reçoit.
+Le soleil est couché. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] est seul, loin de chez lui. Il ramasse une pierre, la ==met== sous sa tête, et il s'endort (*Genèse* 28:11). Le matin, il reprend la même pierre et la ==met== debout, et il verse de l'huile dessus (28:18).
 
-## Pourquoi c'est un verbe d'ordonnancement
+La nuit, c'était un oreiller. Le matin, c'est un monument. ==Seul l'endroit où il l'a mise a changé.==
 
-Dans un monde où exister c'est ==occuper une place assignée==, un verbe qui dit « poser à un endroit précis » n'est pas un verbe ordinaire. *Sām* est celui du geste qui ==met chaque chose où elle doit être==. On le trouve pour disposer les pierres, établir des frontières, placer un homme à un poste. Il ne crée rien : ==il ordonne ce qui existe déjà==.
+Les deux fois, l'hébreu dit *sīm* (שִׂים) : ==poser, mettre à une place==.
 
-C'est la différence avec *bāřāʾ*, qui inaugure une existence fonctionnelle, et avec *ʿāsāh*, qui met en place concrètement. *Sām* vient après : ==il range==.
+## Une mère, un roi, une plage
 
-## Un emploi qui va plus loin
+C'est un geste de la main. La mère de [[Mosheh|Moshèh]] ==met== l'enfant dans une caisse, et elle ==met== la caisse dans les roseaux (*Exode* 2:3).
 
-Le corpus l'emploie aussi pour ==poser un **shém**== — *sām shém*. Et là, le geste ordinaire devient autre chose. Poser un nom sur quelqu'un, dans cette langue, c'est le faire entrer dans l'ordre. Le verbe du rangement devient donc le verbe de ==l'assignation== : on ne pose pas une étiquette, ==on met un être à sa place==.
+C'est aussi ==établir==, fixer une chose pour qu'elle tienne. « *J'ai mis le sable pour limite à la mer* », dit **YHWH** (*Jérémie* 5:22). Les vagues s'agitent, et elles ne passent pas.
 
-## Ce sur quoi cette fiche repose
+C'est encore ==nommer à une charge==. Les anciens viennent trouver Shəmūʾél : « *Mets-nous un roi* » (*1 Samuel* 8:5). Le même verbe va du berceau jusqu'au trône.
 
-Les emplois de *Bə-řéʾshīth*, et le contraste avec *nāthān*, dont la fiche est voisine.
+## Au Jardin
+
+**YHWH** **ʾĔlohīm** plante un jardin, « *et il y mit l'* **ʾādām** *qu'il avait façonné* » (*Genèse* 2:8). L'homme n'a pas poussé là. ==On l'y a mis.==
+
+Au chapitre 4, [[Qayin]] a tué et il a peur. **YHWH** « *mit à* [[Qayin]] *un signe* », pour que personne ne le frappe (4:15). La même main, le même verbe.
+
+L'hébreu a un verbe proche, *nāthān*, donner. Il sert parfois lui aussi à placer : c'est avec *nāthān* que les luminaires sont mis dans le *řāqīaʿ* (1:17). Les deux se touchent. *Nāthān* fait penser à celui qui reçoit, *sīm* à la place.
+
+## Mettre un nom
+
+L'hébreu dit aussi « mettre un **shém** ». On le trouve quand un nom en remplace un autre, ou quand un maître donne le sien.
+
+- **YHWH** met à [[ʾAvram|ʾAvřām]] le **shém** d'[[ʾAvraham|ʾAvřāhām]] (*Néhémie* 9:7).
+- À Babylone, un officier met de nouveaux noms à Dāniyyéʾl et à ses compagnons (*Daniel* 1:7).
+- Les **kohănīm** bénissent le peuple, et **YHWH** dit : « *Ils mettront mon **shém** sur les fils de Yisřāʾél, et moi je les bénirai* » (*Nombres* 6:27).
+
+Dans une langue voisine, l'akkadien, le verbe parent *šâmu* veut dire ==fixer un destin== : les dieux « décrètent » ce que chacun sera. L'hébreu n'en dit pas autant. Mais là aussi, ==mettre un nom sur quelqu'un, c'est lui donner sa place==.
+
+## Voir aussi
+
+*nāthān*, donner, placer. **shém**, ce que l'on met sur quelqu'un. **māqōm**, le lieu.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le verbe y paraît 582 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שׂוּם : mettre, placer, établir, nommer à une charge ; rapproché de l'akkadien *šâmu*, fixer, déterminer.
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Š, première partie, 1989, page 358, à l'entrée *šâmu* B : attribuer un pouvoir, un rôle, un sort ; décréter un destin.
 
 ## Formes
 

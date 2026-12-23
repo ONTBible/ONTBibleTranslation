@@ -16,9 +16,9 @@ Le mot peut donc dire « un seul ». Mais il a aussi un emploi plus étonnant,
 
 ## Quand plusieurs deviennent un
 
-Au désert, on coud cinquante tentures. On les attache avec des crochets d'or. « *Et la Demeure sera* **ʾèḥād** » (Exode 26:6). ==Aucune tenture n'a disparu. Et il n'y a plus qu'une tente.==
+Au désert, on tisse dix tentures. On les attache avec cinquante crochets d'or. « *Et la Demeure sera* **ʾèḥād** » (Exode 26:6). ==Aucune tenture n'a disparu. Et il n'y a plus qu'une tente.==
 
-Yəḥèzqéʾl prend deux bois, un pour Yəhūdāh, un pour Yōséf. Il les rapproche, « *et ils seront* **ʾèḥād** *dans ta main* » (Ézéchiel 37:17-19).
+Yəḥèzqéʾl prend deux bois, un pour Yəhūdāh, un pour Yōséf, et il les rapproche. **YHWH** dit : « *Ils seront* **ʾèḥād** *dans ma main* » (Ézéchiel 37:16-19).
 
 Un homme et une femme deviennent « *un* **bāsāř ʾèḥād** » (Genèse 2:24). Ils restent deux. Pourtant, ils sont désormais de la même chair, de la même maison. Et au commencement, un soir et un matin font *yōm ʾèḥād* (1:5) : « jour un ».
 

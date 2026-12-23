@@ -4,7 +4,7 @@
 
 *sha-LOM* — on appuie sur *LOM*.
 
-- *sh* : le « ch » de « chat ».
+- *sh* : le « ch » de « chat ».
 - *m* : il s'entend : on dit *o*, puis *m*, sans parler du nez.
 
 ## La question qu'on pose à quelqu'un qui arrive

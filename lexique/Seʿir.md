@@ -33,7 +33,7 @@ Dans les vieux chants, le nom revient autrement. « *YHWH, quand tu sortis de S
 
 ## Voir aussi
 
-Ceux qui l'habitaient : les [[Ḥořīm]]. Celui dont le frère y habite : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. L'autre montagne des chants : [[Sīnay]].
+Ceux qui l'habitaient : les [[Ḥořīm]]. Celui dont le frère y habite : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. L'autre montagne des chants : [[Sinai|Sīnay]].
 
 ## D'où nous le savons
 

@@ -5,7 +5,7 @@
 *HOU* — une seule syllabe.
 
 - *h* : un vrai souffle, comme dans l'anglais *house*.
-- *ou* : comme dans « loup ».
+- *ou* : comme dans « loup ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
 ## Lui, elle
@@ -37,9 +37,9 @@ Genèse 14 raconte une guerre entre des rois, dans des lieux que les lecteurs ne
 
 Le mot sert aussi à désigner quelqu'un par qui une chose a commencé.
 
-[[Yāvāl]], « *c'est lui qui fut le père de ceux qui habitent la tente avec un troupeau* » (*hūʾ hāyāh ʾăvī* / הוּא הָיָה אֲבִי), Genèse 4:20. Au verset suivant, son frère [[Youval|Yūvāl]] est le père de ceux qui jouent de la lyre et de la flûte.
+[[Yaval|Yāvāl]], « *c'est lui qui fut le père de ceux qui habitent la tente avec un troupeau* » (*hūʾ hāyāh ʾăvī* / הוּא הָיָה אֲבִי), Genèse 4:20. Au verset suivant, son frère [[Youval|Yūvāl]] est le père de ceux qui jouent de la lyre et de la flûte.
 
-[[Nimrod|Nimřod]], « *c'est lui qui commença d'être* **gibbōř** *sur l'***ʾèřèts** » (*hūʾ héḥél* / הוּא הֵחֵל), Genèse 10:8.
+[[Nimrod|Nimřod]], « *c'est lui qui commença d'être* **gibbōř** *sur l'**ʾèřèts*** » (*hūʾ héḥél* / הוּא הֵחֵל), Genèse 10:8.
 
 À la fin de l'histoire de [[Lot|Lōt]], l'enfant né dans la grotte est [[Moʾav|Mōʾāv]] : « *c'est lui le père de* [[Moʾav|Mōʾāv]], *jusqu'à ce jour* » (Genèse 19:37). Un peuple entier tient dans ce *hūʾ*.
 

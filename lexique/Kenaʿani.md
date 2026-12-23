@@ -9,21 +9,36 @@
 
 ## Le shém
 
-(*Kənaʿănī* / הַכְּנַעֲנִי) — ==le Kənaʿănī==, l'habitant de [[Kenaʿan|Kənaʿan]] : l'ethnonyme tiré du **shém** du pays.
+(*Kənaʿănī* / הַכְּנַעֲנִי), c'est ==l'habitant de [[Kenaʿan|Kənaʿan]]==. Comme pour les autres peuples, l'hébreu dit « le Kənaʿănī », au singulier, pour les nommer tous.
 
-## Ce que le corpus en fait
+Parfois, c'est tout le monde dans le pays. Parfois, c'est seulement ceux du bord de la mer et du Yařdén, tandis que d'autres vivent dans la montagne (*Nombres* 13:29).
 
-Le texte l'emploie pour dire ==un mouvement==, et le verbe est précis. Après l'énumération des onze peuples, il écrit que ==les clans des Kənaʿănī se dispersèrent== — *wa-yāfutsū*, de *puts* : s'éparpiller, essaimer.
+## Ils se dispersent
 
-C'est le même verbe qui décrira la dispersion depuis [[Bāvèl]] au chapitre suivant. Mais ici il n'a ==aucune charge de jugement== : c'est simplement ==l'essaimage d'un peuple sur son territoire==, la façon dont des clans occupent une terre.
+Le chapitre vient de nommer onze fils. Il ajoute : « *et après, les clans du Kənaʿănī se dispersèrent* » (*Genèse* 10:18). Le verbe est *nāfotsū* (*nāfotsū* / נָפֹצוּ).
 
-Et dans la suite du corpus, ==le Kənaʿănī== devient une formule fixe : « *le Kənaʿănī était alors dans le pays* ». Le texte la répète pour rappeler, chaque fois qu'[[ʾAvřāhām]] traverse, que ==la terre promise est habitée==.
+Tu le retrouves une page plus loin, à [[Bavel|Bāvèl]] : **YHWH** *disperse* les bâtisseurs (*Genèse* 11:8). Là-bas, on leur défait leur projet. Ici, personne ne les chasse. ==Des familles grandissent, et vont habiter plus loin.==
+
+## Il était là
+
+[[ʾAvraham|ʾAvřāhām]] arrive dans le pays que **YHWH** va lui promettre. Le texte glisse une petite phrase : « *et le Kənaʿănī était alors dans le pays* » (*Genèse* 12:6). Il la redit au chapitre suivant (13:7).
+
+==Le pays promis n'était pas vide.== Le texte tient à ce qu'on le sache, au moment même de la promesse.
+
+## Le marchand
+
+Le mot a fini par vouloir dire autre chose : ==un marchand==. La femme de *Proverbes* 31:24 tisse des ceintures et les vend « *au kənaʿănī* ». Les gens de la côte faisaient tant de commerce que leur nom était devenu un métier.
 
 ## Voir aussi
 
-Le pays dont il est l'habitant : [[Kenaʿan|Kənaʿan]], et les onze peuples de sa liste.
+Le pays : [[Kenaʿan|Kənaʿan]], et ses onze fils, de [[Tsidon|Tsīdon]] à [[Ḥamati|Ḥămāthī]].
 
-Où le corpus le reprend : la formule « *le Kənaʿănī était alors dans le pays* », tout au long du cycle d'[[ʾAvřāhām]].
+Le verbe de la dispersion : [[Bavel|Bāvèl]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît soixante-treize fois, le marchand compris.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כְּנַעֲנִי : les deux sens, l'habitant et le marchand, avec leurs passages.
 
 ## Source
 

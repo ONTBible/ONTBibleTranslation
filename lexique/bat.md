@@ -6,73 +6,64 @@
 
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le pendant exact de ben
+## « Elle était pour lui comme une bath »
 
-Tout ce que *bén* fait, *bath* (*bath* / בַּת) le fait au féminin, et par la
-même mécanique : ==il dit de quel ensemble on relève==, et la filiation n'est
-que le cas le plus fréquent.
+Un pauvre n'a qu'une petite brebis. Il l'a achetée, il la nourrit. Elle grandit avec ses enfants. Elle mange de son pain, elle boit à sa coupe, elle dort contre lui.
 
-Le corpus le montre dans la scène la plus serrée qui soit. [[ʾAvřāhām]] vient
-d'apprendre qu'il aura un fils. Il rit en dedans, et il pose deux nombres :
+> « *Et elle était pour lui comme une* bath. »
 
-    bèn-méʾāh shānāh      fils de cent ans
-    bath-tishʿīm shānāh   fille de quatre-vingt-dix ans
+C'est *2 Samuel* 12:3. *Bath* (*bath* / בַּת), ==c'est la fille==. Nāthān raconte cette histoire à un roi, pour lui faire voir ce qu'il a volé. Il n'a pas trouvé d'image plus tendre.
 
-==Personne n'est ici le fils ni la fille de qui que ce soit.== Les deux mots
-disent un âge. L'hébreu compte les années en filiation : on est ==le fils, ou la
-fille, d'un nombre d'ans==, comme on est le fils d'une maison ou d'un peuple.
-Et le rire d'[[ʾAvřāhām]] ne porte pas sur autre chose que sur ces deux
-nombres-là.
+## Fille de qui ?
 
-## Ce que le pluriel fait paraître
+« *Fille de qui es-tu ?* » C'est ce que le serviteur demande à Rivqāh, au bord du puits (*Genèse* 24:23). Elle répond par son père, puis par la mère de son père.
 
-Une seule fois avant les eaux, le corpus met des *bənōth* au centre d'une scène,
-et la scène est celle qui précède la ruine.
-Les fils d'**ʾĔlohīm** ==virent== que les filles de l'**ʾĀdām**
-étaient **tōv**. Le mot qui les nomme, *bənōth hā-ʾādām*, ne dit rien d'elles
-sinon ==de quel côté de la frontière elles se tiennent== : elles sont du côté du
-sol, et ceux qui regardent sont de l'autre côté. C'est le mot d'appartenance,
-employé pour marquer ==un domaine==, à l'instant précis où le domaine va être
-franchi.
+*Bath* est le féminin de *bén*, le fils. Comme lui, le mot dit d'abord ==de qui l'on vient==. Puis il s'élargit, et il dit ==à quoi l'on appartient==.
 
-Le français « les filles des hommes » laisse entendre une beauté et une jeunesse.
-==L'hébreu, lui, dit une provenance.==
+- Les *bənōth Yəřūshālaim*, « filles de Yəřūshālaim », sont les femmes de la ville (*Cantique* 1:5).
+- Les *bənōth* d'une ville, ce sont aussi les villages autour d'elle (*Nombres* 21:25).
+- *Bath-Tsiyyōn*, « la fille de Tsiyyōn », c'est la ville elle-même, quand on lui parle comme à quelqu'un : « *ta brisure est grande comme la mer. Qui te guérira ?* » (*Lamentations* 2:13).
+- On l'emploie même pour l'âge. [[ʾAvřāhām]] rit, le visage contre terre : « *et Sāřāh, une fille de quatre-vingt-dix ans, enfanterait ?* » (*Genèse* 17:17).
 
-## Ce que les listes en font, et ce qu'elles n'en font pas
+Et il y a l'usage le plus simple. Boʿaz est plus âgé que Rūth, elle est étrangère, elle n'a plus de père ici. Il lui dit : « *ne crains pas,* bittī », ma fille (*Ruth* 3:11).
 
-Il faut le dire sans le commenter, parce que c'est ce que le corpus fait.
-Les généalogies portent chacune la même clause : ==et il engendra des fils et
-des filles==. Les *bānōth* y sont donc, à chaque génération, dans le compte. Mais
-la liste ne retient un **shém** que pour ceux qui continuent la chaîne, et les
-*bānōth* n'y figurent ==que collectivement==, sans nom.
+## Sans nom, dans la liste
 
-Quand l'une d'elles est nommée, c'est qu'elle va faire quelque chose. [[ʿĀdāh]]
-et [[Tsillāh]] sont nommées parce que d'elles sortent les fondateurs des métiers.
-[[Naʿămāh]] est nommée sans qu'on dise pourquoi, et le corpus ne le dit pas.
+Les générations de la *Genèse* reviennent sur une même phrase : « *et il engendra des fils et des filles* ». On la lit neuf fois au chapitre 5, huit fois au chapitre 11. ==Les filles sont comptées. Aucune n'y est nommée.==
 
-## Les deux mots que l'hébreu écrit pareil
+Un nom passe parfois. La dernière de la maison de Lèmèkh s'appelle [[Naʿămāh]], « *la sœur de* [[Tuval-Qayin|Tūval-Qayin]] » (4:22). Le texte ne dit rien d'autre d'elle.
 
-Sans les points-voyelles, בַּת nu s'écrit comme un autre mot entièrement :
-une ==mesure de capacité==, le *bath*, dont on remplit les jarres. Treize fois
-dans le témoin.
-Il n'y a aucun rapport entre les deux, et c'est justement le point : ==la
-graphie ne le dit pas==. C'est à cela que sert le numéro qui ferme cette fiche.
-Il ne dit pas ce que le mot signifie — ==il dit quel mot c'est==.
+Une autre n'a pas de nom, et l'on n'oublie pas ce qui lui arrive. Yiftāḥ a fait un vœu trop vite. Elle sort de la maison à sa rencontre, avec des tambourins. « *Il n'avait qu'elle, ni fils ni* bath » (*Juges* 11:34). Chaque année, les filles de Yisřāʾél iront pleurer sur elle quatre jours (11:40).
 
-## Ce sur quoi cette fiche repose
+## Cinq sœurs
 
-*Bə-řéʾshīth* 6 pour les *bənōth hā-ʾādām*, *Bə-řéʾshīth* 17 pour *bath-tishʿīm shānāh*,
-et les généalogies de *Bə-řéʾshīth* 4, 5 et 11 pour la clause des fils et des
-filles. Le *Sefar Gibbaraya* reprend les *bənōth hā-ʾādām* dans la même scène.
-Cette fiche est ==maigre par la faute du corpus écrit==, non du mot : les récits
-où une *bath* agit — [[Sāřāh]] devant un roi, les filles de [[Lōt]], et plus tard
-tout un livre qui porte le nom d'une belle-fille — sont pour la plupart encore
-à venir. Elle sera reprise.
+Maḥlāh, Noʿāh, Ḥoglāh, Milkāh et Thiřtsāh. Le texte donne leurs cinq noms.
+
+Leur père est mort au désert, sans fils. Elles se présentent devant Moshèh, devant le **kohén**, devant les chefs, devant tout le monde. « *Pourquoi le **shém** de notre père disparaîtrait-il ? […] Donne-nous un domaine* » (*Nombres* 27:4).
+
+Moshèh ne sait pas répondre. Il va demander à **YHWH**. Et la réponse commence ainsi : « *elles parlent juste, les* bənōth *de Tsəlofḥād* » (27:7).
+
+La loi change ce jour-là : quand un homme meurt sans fils, ==l'héritage passe à sa fille== (27:8).
+
+## Filles de l'ʾādām
+
+Avant les eaux, « *les fils d'**ʾĔlohīm** virent que les filles de l'**ʾādām** étaient **tōv*** » (*Genèse* 6:2). Ils les prennent, « *toutes celles qu'ils choisirent* ». On ne nous dit pas ce qu'elles en pensaient.
+
+Le texte ne les accuse de rien. Il dit seulement de quel côté elles sont : ==du côté de l'**ʾādām**==. L'ONT y lit une frontière, que d'autres viennent de franchir.
+
+## Un mot tout pareil
+
+Il existe un autre *bath*, une mesure pour les liquides, l'huile ou le vin (*Ésaïe* 5:10). Même écriture, même son. Rien à voir avec la fille : c'est un hasard de la langue.
 
 ## Voir aussi
 
-*bén*, dont elle est le pendant exact. *ʾāv*, l'autre bout du lien. *shānāh*,
-l'année dont on est dit la fille. *yèlèd*, qui ne dit pas de qui on est.
+*Bén*, le fils. *ʾāv*, le père. *shānāh*, l'année. *yèlèd*, l'enfant. **ʾishshāh**. *naḥălāh*, l'héritage.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 587 fois ; la mesure, 13 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בַּת : la fille, la belle-fille, la façon affectueuse d'appeler une jeune femme, les femmes d'une ville ou d'un peuple, la ville elle-même.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux entrées בַּת : le féminin de *bén*, avec un *n* qui s'est perdu, *bint* devenu *bath* ; et la mesure, mot distinct, d'origine incertaine.
 
 ## Formes
 

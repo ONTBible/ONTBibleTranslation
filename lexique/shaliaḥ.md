@@ -4,7 +4,7 @@
 
 *sha-LI-aḥ* — on appuie sur *LI*.
 
-- *sh* : le « ch » de « chat ».
+- *sh* : le « ch » de « chat ».
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 

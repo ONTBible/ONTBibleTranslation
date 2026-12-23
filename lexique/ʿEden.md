@@ -47,7 +47,7 @@ Ceux qui vivent après la porte : [[Ḥawwāh]], [[Qayin]] au pays de [[Nōd]].
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 14 fois : six dans la *Genèse*, six dans *Ézéchiel*, une dans *Ésaïe*, une dans *Joël*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֵדֶן, pour le délice et pour le nom du pays, que les Hébreux rapprochaient sans doute l'un de l'autre.
-- [*Encyclopaedia Judaica*, « Garden of Eden »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/garden-eden), qui juge le mot *edinu* trop rare et préfère le lien avec le délice. Le [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume E, ne donne en effet *edinu* que dans des listes de mots.
+- [*Encyclopaedia Judaica*, « Garden of Eden »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/garden-eden), qui juge le mot *edinu* trop rare et préfère le lien avec le délice. Le [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume E, page 33, ne donne en effet *edinu* que dans des listes de mots.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 57 à 66. Il montre qu'aucun lieu réel ne correspond aux quatre fleuves.
 - [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN02.htm), *Genèse* 2:8 et 2:15 : le premier verset garde le nom, *Edem* ; le second le traduit, « le jardin du délice ».
 

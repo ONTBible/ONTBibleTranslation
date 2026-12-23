@@ -5,7 +5,7 @@
 *qa-DASH* — on appuie sur *DASH*.
 
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
-- *sh* : le « ch » de « chat ».
+- *sh* : le « ch » de « chat ».
 
 ## Un jour retiré des autres
 

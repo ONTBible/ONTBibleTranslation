@@ -134,7 +134,7 @@ def skeleton(word):
     )
 
 
-def syllables_after_stress(token):
+def syllables_after_stress(token, ends_verse=True):
     if MISPLACED.search(token):
         return None
     letters = clusters(token)
@@ -143,7 +143,9 @@ def syllables_after_stress(token):
         for i, (_, marks) in enumerate(letters)
         if marks & (T.ACCENTS - T.PREPOSITIVE - T.POSTPOSITIVE)
     ]
-    if not stressed and "ֽ" in token:
+    # Le même trait est l'accent en fin de verset, et ailleurs un simple appui :
+    # *yā́tsar* (1 Rois 8:37) ferait lire *YA-tsař* pour *yātsař*, « il façonna ».
+    if not stressed and ends_verse and "ֽ" in token:
         stressed = [i for i, (_, marks) in enumerate(letters) if "ֽ" in marks]
     if not stressed:
         return None
@@ -164,19 +166,27 @@ def read_stresses():
     for path in glob.glob(str(ROOT / "sources/he-wlc/*.jsonl")):
         with open(path, encoding="utf-8") as lines:
             for line in lines:
-                for w in json.loads(line).get("w", []):
+                words = json.loads(line).get("w", [])
+                for at, w in enumerate(words):
                     parts = w["t"].split("/")
                     for token in {w["t"].replace("/", ""), parts[-1]}:
                         token = token.split("־")[-1]
-                        after = syllables_after_stress(token)
+                        after = syllables_after_stress(token, at == len(words) - 1)
                         if after is not None:
                             stresses[skeleton(token)][after] += 1
     return stresses
 
 
+# *Tūval-Qayin* : le témoin dit *TOU-val* devant Qayin (Genèse 4:22), et une forme
+# verbale aux mêmes lettres brouille le compte.
+SETTLED = {"תּוּבַל": 1}
+
+
 def stress_of(word, stresses):
     """Où tombe l'accent, et le témoin le porte-t-il pour cette forme."""
     form = skeleton(word)
+    if form in {skeleton(settled) for settled in SETTLED}:
+        return next(after for w, after in SETTLED.items() if skeleton(w) == form), True
     softened = form.replace(DAGESH, "", 1) if DAGESH in form[:3] else form
     counted = stresses.get(form) or stresses.get(softened)
     if counted:

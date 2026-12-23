@@ -1,13 +1,13 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 7. Empreinte de la section : `a23db1d3e59e91c1`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 7. Empreinte de la section : `036d07a134297284`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - `**ḥokhmah**` — intraduisible : la compétence qui fait aboutir (חָכְמָה). Non « sagesse » (contemplation, catégorie grecque) : la **ḥokhmah** est ==opératoire==. C'est elle dont Betsalel est rempli pour bâtir le Mishkan, elle qu'ont le tisserand, le marin, le forgeron. Elle ajuste une chose à sa destination — l'opération dont **tov** est le résultat. Locus définitif *Ésaïe* 11:2.
 - `**binah**` — intraduisible : le discernement qui ==sépare entre== (בִּינָה). De *bin*, apparenté à *bein* (בֵּין) — « entre ». Non « intelligence » ni « compréhension » : la **binah** ne saisit pas un contenu, elle trace une frontière — le geste même par lequel **ʾElohim** sépare en *Bereshit* 1. Elle est à la **ḥokhmah** ce que distinguer est à réussir. Locus définitif *Ésaïe* 11:2.
 - `**ʿetsah**` — intraduisible : le dessein arrêté (עֵצָה). De *yaʿats* (יָעַץ) — délibérer, résoudre. Non « conseil » au sens d'un avis qu'on donne et qu'on peut ne pas suivre : l'**ʿetsah** est le plan qu'on a ==résolu== de tenir. C'est le terme du Conseil Divin. Locus définitif *Ésaïe* 11:2.
 - `**gevurah**` / `**gevurot**` — intraduisible : la capacité d'accomplir (גְּבוּרָה). De *gabar* (גָּבַר) — l'emporter, prévaloir ; même racine que **gibbor**, et c'est la distinction à tenir : le **gibbor** est celui qui pèse, la **gevurah** est le pouvoir de faire aboutir. Non « force » (physique) ni « puissance » (domination). Pluriel `**gevurot**` : les actes où elle se manifeste — d'où *Gevurot ha-Neviʾim*, le nom ONT du n° 44. Locus définitif *Ésaïe* 11:2.
 - `**daʿat**` — intraduisible : le connaître par participation (דַּעַת). De *yada* (יָדַע). Non « connaissance » (un regard extérieur posé sur un objet) : la **daʿat** suppose d'être ==à l'intérieur== de ce que l'on connaît — d'où son emploi pour l'union conjugale en *Genèse* 4:1. C'est la **daʿat** de l'arbre de *Genèse* 2:9 (*etz hadaʿat tov vara*). Locus définitif *Ésaïe* 11:2.
-- `**yirʾah**` / `**yirʾat YHWH**` — intraduisible : la reconnaissance de sa place devant ce qui dépasse (יִרְאָה). De *yare* (יָרֵא). Non « crainte » ni « peur » — ce n'est pas un affect, c'est une ==posture== : se tenir au rang qui est le sien devant **YHWH**. Même logique fonctionnelle qu'**ʾemunah** et **teshuvah**. *Ésaïe* 11:3 la scelle par un jeu de racines que la traduction perd : *vahariḥo* (וַהֲרִיחוֹ) — « il respirera » — vient de רו״ח, les consonnes mêmes de **ruaḥ**. Les six capacités se referment sur le souffle qui les portait. Locus définitif *Ésaïe* 11:3.
+- `**yirʾah**` / `**yirʾat YHWH**` — intraduisible : la reconnaissance de sa place devant ce qui dépasse (יִרְאָה). De *yare* (יָרֵא). Le mot part de la peur (*Psaumes* 55:6, *Jonas* 1:10) et l'ONT y lit surtout une ==posture== : se tenir au rang qui est le sien devant **YHWH**. Même logique fonctionnelle qu'**ʾemunah** et **teshuvah**. *Ésaïe* 11:3 la scelle par un jeu de racines que la traduction perd : *vahariḥo* (וַהֲרִיחוֹ) — « il respirera » — vient de רו״ח, les consonnes mêmes de **ruaḥ**. Les six capacités se referment sur le souffle qui les portait. Locus définitif *Ésaïe* 11:3.
 - `**ʿanaw**` / `**ʿanawim**` — intraduisible depuis le 12 septembre 2026 :
   ==celui qui est courbé== (עָנָו). Non « humble » : le français en a fait une
   vertu qu'on cultive et une modestie qu'on affiche, quand l'hébreu dit
@@ -70,7 +70,8 @@
   deux bouts du rapport.
   ==Cette puce disait `gevirah`, et c'était deux mots fondus en un.== Le témoin en
   porte trois que rien ne distingue à l'oreille : `1404` *geveret*, la maîtresse
-  de maison, celle du corpus ; `1377` *gevirah*, ==la mère du roi== — une charge
+  de maison, celle du corpus ; `1377` *gevirah*, ==la dame de la cour==, le plus souvent la mère du roi, une fois
+  l'épouse de Pharaon (*1 Rois* 11:19) — une charge
   de cour qu'on démet et qu'on déporte, et qui n'est ==nulle part dans la Torah== ;
   `1376` *gevir*, le masculin, ==deux fois et toutes deux en *Genèse* 27==, *sois
   gevir pour tes frères*. J'avais pris ==la graphie de 1377 et le compte de

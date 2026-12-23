@@ -10,7 +10,7 @@
 
 « *De l'eau fraîche sur une **nèfèsh** épuisée, et une bonne nouvelle d'un pays lointain* » (*Proverbes* 25:25). Tu as marché toute la journée, tu bois, et quelque chose en toi revient. C'est la **nèfèsh** (*nèfèsh* / נֶפֶשׁ).
 
-Le mot touche même le corps. Un homme se noie et crie : « *les eaux sont venues jusqu'à la **nèfèsh*** » (*Psaumes* 69:2). Elles lui arrivent ==à la gorge==. Le **Sheʾōl**, lui, « *a élargi sa **nèfèsh**, et ouvert sa bouche sans mesure* » (*Ésaïe* 5:14) : un gosier qui avale. En akkadien, la langue de Babylone, *napištu* est le même mot, et il veut dire « vie » et aussi « gorge ».
+Le mot touche même le corps. Un homme se noie et crie : « *les eaux sont venues jusqu'à la **nèfèsh*** » (*Psaumes* 69:2). Elles lui arrivent ==à la gorge==. Le **Sheʾōl**, lui, « *a élargi sa **nèfèsh**, et ouvert sa bouche sans mesure* » (*Ésaïe* 5:14) : un gosier qui avale. En akkadien, la langue de Babylone, *napištu* est le mot frère, et il veut dire « vie » et aussi « gorge ».
 
 La gorge est l'endroit où passent l'air, l'eau et le pain. De là, on comprend le reste : ce qui respire, ce qui a faim, ce qui désire. ==La vie, sous sa forme qui a besoin.==
 

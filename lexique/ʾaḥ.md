@@ -19,7 +19,7 @@
 
 Le mot dépasse la famille. Le roi de Tsoř appelle Shəlomoh « *mon* ʾāḥ » (1 Rois 9:13). Un roi vaincu fait demander la vie ; le vainqueur répond : « *Il vit encore ? C'est mon* ʾāḥ » (1 Rois 20:32). Les messagers saisissent le mot au vol : ==il vaut une promesse==.
 
-Les rois de l'Orient ancien s'écrivaient ainsi. On a leurs lettres sur argile : « *à mon frère, le roi de* [[Mitsřayim]] ». Et quand Tsoř livre des captifs, ʿĀmōs l'accuse d'avoir oublié « *la* **bəřīth** *des frères* » (Amos 1:9).
+Les rois de l'Orient ancien s'écrivaient ainsi. On a leurs lettres sur argile. Un roi de [[Bavel|Bāvèl]] écrit au « *roi de* [[Mitsřayim]], *mon frère* ». Et quand Tsoř livre des captifs, ʿĀmōs l'accuse d'avoir oublié « *la* **bəřīth** *des frères* » (Amos 1:9).
 
 ## Ce qu'on doit à son ʾāḥ
 
@@ -27,7 +27,7 @@ La loi emploie ce mot pour tout homme du peuple, surtout quand il tombe. « *Si
 
 - S'il a vendu sa terre, son proche vient la racheter (Lévitique 25:25).
 - S'il s'est vendu lui-même, l'un de ses frères le rachète (25:48).
-- S'il meurt sans fils, son frère donne un fils à son nom (Deutéronome 25:5-6).
+- Et dans un autre livre : s'il meurt sans fils, son frère donne un fils à son nom (Deutéronome 25:5-6).
 
 ==Dire « ton frère », c'est déjà dire ce que tu lui dois.==
 
@@ -37,7 +37,7 @@ La loi emploie ce mot pour tout homme du peuple, surtout quand il tombe. « *Si
 
 En seize versets, de la naissance à l'exil, le récit écrit sept fois *frère* pour ces deux-là. Il ne laisse pas oublier le lien. [[Qayin]] pose sa question avec le mot qui y répond.
 
-Après les eaux, la réponse devient une règle pour tous : la vie de l'**ʾĀdām** sera réclamée « *de la main de l'homme, son* ʾāḥ » (9:5). ==Tout meurtre touche un frère.==
+Après les eaux, la réponse devient une règle pour tous : la vie de l'**ʾĀdām** sera réclamée « *de la main de l'homme, son* ʾāḥ » (9:5). La tournure veut dire « les uns des autres ». Mais elle garde le mot, et l'on entend : ==tout meurtre touche un frère==.
 
 ## D'où nous le savons
 

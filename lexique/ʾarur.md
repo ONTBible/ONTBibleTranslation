@@ -10,7 +10,7 @@
 
 ## Trois fois au début de la Genèse
 
-« ʾĀřūř *sois-tu entre toutes les bêtes* », dit **YHWH** **ʾĔlohīm** au serpent (Genèse 3:14). « ʾĂřūřāh *soit* l' **ʾădāmāh** *à cause de toi* », dit-il à l'**ʾādām** (3:17). « ʾĀřūř *es-tu, depuis* l' **ʾădāmāh** », dit-il à [[Qayin]] (4:11).
+« ʾĀřūř *sois-tu entre toutes les bêtes* », dit **YHWH** **ʾĔlohīm** au serpent (Genèse 3:14). « ʾĂřūřāh *soit* l'**ʾădāmāh** *à cause de toi* », dit-il à l'**ʾādām** (3:17). « ʾĀřūř *es-tu, depuis* l'**ʾădāmāh** », dit-il à [[Qayin]] (4:11).
 
 Les traductions disent « maudit », et c'est bien le sens du mot. C'est ==le contraire de *bāřūkh*==, « béni » (Deutéronome 28:3 et 28:16). Mais « maudit » nous fait penser à un sort jeté dans l'ombre. Regarde plutôt ce qui arrive ensuite.
 

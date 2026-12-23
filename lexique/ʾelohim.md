@@ -49,7 +49,7 @@ La statue disait, là où le roi n'était pas : ==ici, c'est lui qui règne==. T
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît environ 2 600 fois. Tous les emplois de **bāřāʾ** y ont été regardés un par un.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֱלֹהִים. Ils y rangent les dieux des nations, les êtres célestes, l'ombre de Shəmūʾél, puis le Dieu d'Yisřāʾél.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֱלֹהִים. Ils y rangent les dieux des nations, les êtres célestes, l'ombre de Shəmūʾél, puis le Dieu de Yisřāʾél.
 - [Gesenius, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/124._The_Various_Uses_of_the_Plural-form), paragraphe 124, sur ce pluriel. Il juge très improbable qu'il soit un reste de polythéisme. Le paragraphe 145 traite des quelques verbes au pluriel.
 - John H. Walton, « Creation in Genesis 1:1–2:3 and the Ancient Near East », *Calvin Theological Journal* 43, 2008, pages 48 à 63. Exister, c'est avoir une fonction : pages 56-57. Le repos des dieux dans leur temple : pages 60-61.
 - [*Enūma eliš*, le poème babylonien de la création](https://www.ebl.lmu.de/corpus/L/1/2/SB/VI), tablette VI, vers 51 à 54, dans l'édition de l'Electronic Babylonian Library.

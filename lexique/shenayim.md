@@ -4,7 +4,7 @@
 
 *she-NA-yim* — on appuie sur *NA*.
 
-- *sh* : le « ch » de « chat ».
+- *sh* : le « ch » de « chat ».
 - *she* : un *e* très bref, presque avalé.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 

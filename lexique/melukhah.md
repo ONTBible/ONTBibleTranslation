@@ -23,7 +23,7 @@ L'hébreu a trois mots pour la royauté, et la grammaire les sépare.
 
 | le mot | se met au pluriel | porte « ma, ta, sa » |
 |---|---|---|
-| malkhūth | rarement | presque une fois sur deux |
+| malkhūth | une seule fois | presque une fois sur deux |
 | mamlākhāh | plus de deux fois sur cinq | parfois |
 | məlūkhāh | jamais | jamais |
 

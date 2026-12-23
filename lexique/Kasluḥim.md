@@ -10,21 +10,31 @@
 
 ## Le shém
 
-(*Kasluḥīm* / כַּסְלֻחִים) — un peuple de la ==côte méditerranéenne orientale==. Sa localisation exacte est débattue, et l'ONT ne tranche pas.
+(*Kasluḥīm* / כַּסְלֻחִים) est un peuple que la table range parmi les fils de [[Mitsrayim|Mitsřayim]]. ==On ne l'a jamais identifié.== Il a disparu sans que l'on sache où il vivait.
 
-## Ce que le corpus en fait
+## Ce qui en est sorti
 
-Son importance ne tient pas à lui-même mais à ==ce qui en sort==.
+Il aurait pu passer inaperçu, mais la liste s'arrête sur lui le temps d'une phrase : « *de là sont sortis les* [[Pelishtim|Pəlishtīm]] » (*Genèse* 10:14). Les Philistins, les adversaires de Shimshōn et de Dāwid, viendraient donc d'un peuple oublié.
 
-Le texte précise que de là sortirent les [[Pelishtim|Pəlishtīm]] — et c'est de loin ==sa descendance la plus significative dans le corpus==. Les Philistins traverseront tout le récit de Yisřāʾél, des Juges jusqu'aux rois.
+## Une phrase déplacée ?
 
-Un nom qu'on ne reverra jamais porte donc ==le peuple qu'on rencontrera le plus==. C'est une des façons dont la table des nations travaille : elle place des maillons dont on ne saura rien, et qui portent tout ce qui suit.
+Voici le problème. Partout ailleurs, les [[Pelishtim|Pəlishtīm]] viennent d'un autre endroit, *Kaftōř*. *Amos* 9:7 le dit clairement : **YHWH** a fait monter « *les* [[Pelishtim|Pəlishtīm]] *de Kaftōř* ». *Jérémie* 47:4 aussi.
+
+Or, dans la liste, les [[Kaftorim|Kaftořīm]] sont le nom suivant. Des savants pensent que la phrase était d'abord écrite après eux, et qu'un copiste l'a glissée un mot trop tôt.
+
+C'est possible. Mais *1 Chroniques* 1:12 la donne à la même place. ==L'ONT la laisse où le texte la met, et te dit où est la question.==
 
 ## Voir aussi
 
-Sa maison : [[Mitsřayim]] son père, [[Ḥām]] son grand-père ; ses frères [[Loudim|Lūdīm]], [[ʿĂnāmīm]], [[Lehavim|Ləhāvīm]], [[Naftuḥīm]], [[Patrusim|Pathřusīm]].
+Sa maison : [[Mitsrayim|Mitsřayim]] son père, [[Ḥam|Ḥām]] son grand-père ; ses frères [[Loudim|Lūdīm]], [[ʿAnamim|ʿĂnāmīm]], [[Lehavim|Ləhāvīm]], [[Naftuḥim|Naftuḥīm]], [[Patrusim|Pathřusīm]] et [[Kaftorim|Kaftořīm]].
 
-Ce qui sort de lui : [[Pelishtim|Pəlishtīm]].
+Ceux qui en sortent, d'après ce verset : [[Pelishtim|Pəlishtīm]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois : *Genèse* 10:14 et *1 Chroniques* 1:12.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כַּסְלֻחִים : « non identifié ».
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/C/casluhim.html), éd. James Orr, 1939, à l'article « Casluhim » : la phrase devrait probablement suivre les Kaftōřīm.
 
 ## Source
 

@@ -47,7 +47,7 @@ Une loi voisine demande de ne pas croiser deux espèces de bétail, ni de semer 
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 31 fois : dix-sept dans la Genèse, neuf dans le Lévitique, quatre dans le Deutéronome, une chez Ézéchiel. Toujours avec *lə-*, « selon », et un possessif.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מִין : « sorte, espèce ».
-- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מִין : origine incertaine ; en hébreu plus tardif, le mot a aussi désigné l'hérétique.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מִין : origine seulement probable, une racine de même forme ; en hébreu plus tardif, un mot de même forme désigne l'hérétique.
 
 ## Formes
 

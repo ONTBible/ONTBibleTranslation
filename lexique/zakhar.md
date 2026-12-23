@@ -5,7 +5,7 @@
 *za-KHAŘ* — on appuie sur *KHAŘ*.
 
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
 ## Ce que le mot dit
 
@@ -21,7 +21,7 @@ Ce n'est pas le mot du mari ni du compagnon. Pour cela, l'hébreu a **ʾīsh**.
 
 *Zākhāř* va souvent avec **nəqévāh**, la femelle. C'est ainsi que les animaux entrent deux par deux dans la **tévāh** (Genèse 7:9).
 
-Et c'est avec ces deux mots que le premier récit parle des humains : « **ʾĔlohīm** *créa l'***ʾādām** *en son* **tsèlèm** ; *en* **tsèlèm** *d'***ʾĔlohīm** *il le créa ;* zākhāř *et* **nəqévāh** *il les créa* » (*zākhāř ū-nəqévāh bāřāʾ ʾothām* / זָכָר וּנְקֵבָה בָּרָא אֹתָם), Genèse 1:27.
+Et c'est avec ces deux mots que le premier récit parle des humains : « **ʾĔlohīm** *créa l'**ʾādām** en son* **tsèlèm** ; *en* **tsèlèm** *d'**ʾĔlohīm** il le créa ;* zākhāř *et* **nəqévāh** *il les créa* » (*zākhāř ū-nəqévāh bāřāʾ ʾothām* / זָכָר וּנְקֵבָה בָּרָא אֹתָם), Genèse 1:27.
 
 Le verset passe de « il le créa » à « il les créa ». ==Le **tsèlèm** est donné à l'**ʾādām**, et l'**ʾādām** est les deux.== Genèse 5:2 le redit : il les créa *zākhāř* et **nəqévāh**, et il leur donna un seul nom, **ʾādām**.
 

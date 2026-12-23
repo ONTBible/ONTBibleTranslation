@@ -4,7 +4,7 @@
 
 *sha-NA* — on appuie sur *NA*.
 
-- *sh* : le « ch » de « chat ».
+- *sh* : le « ch » de « chat ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
 Au pluriel : *sha-NIM*.

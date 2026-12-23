@@ -4,7 +4,7 @@
 
 *giz-ZA* — on appuie sur *ZA*.
 
-- *g* : toujours dur, comme dans « gare ».
+- *g* : toujours dur, comme dans « gare ».
 - *h* : à la fin du mot, il ne s'entend pas.
 - *zz* : on reste un instant sur la lettre.
 

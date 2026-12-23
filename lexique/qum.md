@@ -5,7 +5,7 @@
 *QOUM* — une seule syllabe.
 
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
-- *ou* : comme dans « loup ».
+- *ou* : comme dans « loup ».
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 
 ## Se mettre debout

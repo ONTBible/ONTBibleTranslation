@@ -18,13 +18,13 @@ Le français dit « ce lieu ». L'hébreu met le petit mot après, et répète
 
 Yaʿăqov le dit en se réveillant d'un rêve, au milieu de nulle part : « *Qu'il est redoutable, ce lieu !* » (*mah nōřāʾ ha-māqōm ha-zèh* / מַה נּוֹרָא הַמָּקוֹם הַזֶּה), Genèse 28:17.
 
-Il continue, et cette fois *zèh* est seul : « *Ceci n'est rien d'autre que la maison d'***ʾĔlohīm**, *et ceci est la porte des* **shāmayim** » (*wə-zèh shaʿař ha-shāmāyim* / וְזֶה שַׁעַר הַשָּׁמָיִם). On le voit presque montrer du doigt.
+Il continue, et cette fois *zèh* est seul : « *Ceci n'est rien d'autre que la maison d'**ʾĔlohīm***, *et ceci est la porte des* **shāmayim** » (*wə-zèh shaʿař ha-shāmāyim* / וְזֶה שַׁעַר הַשָּׁמָיִם). On le voit presque montrer du doigt.
 
 ## « Voici l'écrit »
 
 La Genèse est rythmée par une formule : « voici les engendrements de… ». Elle revient onze fois. Dix fois, elle commence par *ʾéllèh*, « voici ceux-ci ».
 
-Une seule fois, elle commence par *zèh* : « *Voici l'écrit des engendrements de l'***ʾādām** » (*zèh séfèř tōlədoth ʾādām* / זֶה סֵפֶר תּוֹלְדֹת אָדָם), Genèse 5:1.
+Une seule fois, elle commence par *zèh* : « *Voici l'écrit des engendrements de l'**ʾādām*** » (*zèh séfèř tōlədoth ʾādām* / זֶה סֵפֶר תּוֹלְדֹת אָדָם), Genèse 5:1.
 
 La raison est dans la grammaire. *Séfèř*, l'écrit, est au singulier, et le démonstratif s'accorde avec lui. Mais ce mot est rare : ==c'est la seule fois que la Genèse le prononce.== Celui qui lit apprend qu'il a sous les yeux une liste déjà mise par écrit.
 

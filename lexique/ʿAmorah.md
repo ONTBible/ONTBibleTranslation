@@ -10,19 +10,33 @@
 
 ## Le shém
 
-(*ʿĂmořāh* / עֲמֹרָה) — ==la deuxième grande ville de la plaine du Yařdén==.
+(*ʿĂmořāh* / עֲמֹרָה), on la connaît en français par sa forme grecque : Gomorrhe. Pourquoi un *g* ? L'hébreu ancien avait deux sons pour une seule lettre, ע. L'un des deux, plus rauque, sonnait aux oreilles grecques comme un *g*. C'est la même chose pour [[ʿAzzah|ʿAzzāh]], devenue Gaza.
 
-## Ce que le corpus en fait
+On ne connaît ni le sens du nom, ni l'emplacement de la ville.
 
-Elle ne paraît presque jamais seule. ==Le couple [[Sedom|Sədom]]-ʿĂmořāh== devient dans tout le corpus ==la formule de la dysfonction totale== — les *Nəvīʾīm* l'emploient comme on emploie une mesure. *Ésaïe* 1:9-10 s'adresse à Yəřūshālayim en l'appelant « *chefs de Sədom, peuple d'Amorah* ». *Amos* 4:11, *Jérémie* 49:18 la reprennent. Le nom cesse alors de désigner un lieu : il désigne ==un état où une ville peut tomber==, et le *nāvīʾ* s'en sert pour dire à son propre peuple ce qu'il est devenu.
+## Jamais seule
 
-Ici, dans la table, elle n'est encore qu'==une borne sur une carte==.
+Le texte la nomme dix-neuf fois. ==Dix-neuf fois, [[Sedom|Sədom]] est dans le même verset.== Aucune scène ne se passe chez elle. On sait qu'elle a un roi, [[Birshaʿ|Biřshaʿ]] (*Genèse* 14:2), et qu'elle a brûlé avec l'autre.
+
+## Un nom pour se regarder
+
+Alors elle devient un mot, celui de la catastrophe complète. *Ésaïe* 13:19 l'emploie pour [[Bavel|Bāvèl]], *Jérémie* 49:18 pour ʾĔdōm.
+
+Mais le plus dur n'est pas dit aux étrangers. *Ésaïe* parle à Yəřūshālayim, et lui donne ces noms-là : « *écoutez la parole de **YHWH**, chefs de* [[Sedom|Sədom]] *; prêtez l'oreille, peuple de ʿĂmořāh* » (1:10). *Jérémie* 23:14 fait de même.
+
+Le verset d'avant avait pourtant laissé une ouverture. Si **YHWH** ne nous avait gardé un petit reste, « *nous aurions été comme* [[Sedom|Sədom]] » (1:9). ==Ce qui sépare les deux villes, ce n'est pas qu'on soit meilleur. C'est qu'un reste a été gardé.==
 
 ## Voir aussi
 
-Sa jumelle : [[Sedom|Sədom]] ; avec elles [[ʾAdmāh]] et [[Tsevoyim|Tsəvoyīm]].
+Les villes de la plaine : [[Sedom|Sədom]], [[ʾAdmah|ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]] et [[Belaʿ|Bèlaʿ]].
 
-Où le corpus la reprend : la formule des *Nəvīʾīm*, de *Yəshaʿyāhū* à *Yiřməyāhū*.
+Son roi : [[Birshaʿ|Biřshaʿ]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix-neuf fois, toujours avec Sədom.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֲמֹרָה : la forme grecque, et le son qu'elle laisse entendre au début du mot.
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Gomorrah), éditions Zondervan, à l'article « Gomorrah » : le sens et l'emplacement inconnus.
 
 ## Source
 

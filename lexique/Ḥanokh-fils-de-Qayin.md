@@ -11,7 +11,7 @@
 
 Une maison est finie. Les murs tiennent, le toit est posé, mais personne n'y habite encore. Puis vient le jour où l'on y entre. Ce jour-là, l'hébreu a un verbe pour le dire : *ḥānakh* (*ḥānakh* / חָנַךְ), ==commencer à s'en servir==.
 
-Le verbe est rare, cinq emplois en tout. Un homme qui a bâti une maison et ne l'a pas encore *ḥānakh* doit rentrer chez lui avant la bataille, de peur qu'un autre ne le fasse à sa place (*Deutéronome* 20:5). Shəlomoh *ḥānakh* le **Bayith** (*1 Rois* 8:63). Et un proverbe l'emploie pour ==un enfant== : mets-le en route sur son chemin, et même vieux, il ne s'en écartera pas (*Proverbes* 22:6).
+Le verbe est rare, cinq emplois en tout. Un homme qui a bâti une maison et ne l'a pas encore *ḥānakh* doit rentrer chez lui avant la bataille, de peur qu'un autre ne le fasse à sa place (*Deutéronome* 20:5). Shəlomoh *ḥānakh* le *Bayith* (*1 Rois* 8:63). Et un proverbe l'emploie pour ==un enfant== : mets-le en route sur son chemin, et même vieux, il ne s'en écartera pas (*Proverbes* 22:6).
 
 Le nom *Ḥănōkh* (חֲנוֹךְ) a les mêmes lettres. ==On y entend un commencement.==
 

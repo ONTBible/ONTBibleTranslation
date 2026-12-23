@@ -4,8 +4,8 @@
 
 *řa-ʾA* — on appuie sur *ʾA*.
 
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
-- *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
 ## Le regard qui vérifie

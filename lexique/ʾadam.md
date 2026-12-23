@@ -27,7 +27,7 @@ Le verset d'après, c'est quelqu'un : « **ʾĀdām** *vécut cent trente ans*�
 
 **YHWH** **ʾĔlohīm** le place dans le Jardin « *pour le servir et pour le garder* » (Genèse 2:15) : *ʿāvad* et *shāmař*.
 
-Le premier verbe se dit très bien du travail des champs. [[Qayin]] « sert » l'**ʾădāmāh**, c'est-à-dire qu'il la cultive (4:2). Mais ==les deux verbes ensemble== reviennent ailleurs, dans les *Nombres*. Ils disent la charge des Lévites autour de la Tente (3:7-8 ; 8:26), puis celle des **kohănīm** (18:7).
+Le premier verbe se dit très bien du travail des champs. [[Qayin]] « sert » l'**ʾădāmāh**, c'est-à-dire qu'il la cultive (4:2). Mais ==les deux verbes ensemble== reviennent ailleurs, dans les *Nombres*. Ils disent la charge des Lévites autour de la Tente (3:7-8), puis celle des **kohănīm** (18:7).
 
 L'ONT lit donc le Jardin comme un lieu saint, et l'**ʾĀdām** comme celui qui y fait le service. C'est une lecture. Le verset, lui, donne les deux verbes.
 

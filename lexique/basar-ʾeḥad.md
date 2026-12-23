@@ -10,119 +10,59 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *d* : il s'entend, même à la fin du mot.
 
-## La chose, avant le mot
+## Sortir de la maison de son père
 
-==Un homme sort de la maison de son père.==
+Un homme s'en va de chez son père. Dans ce monde-là, ce n'est pas changer de logement.
 
-Il faut se représenter ce qu'il quitte, parce que ce n'est pas ce que nous
-quittons. Il ne quitte pas un logement. Dans ce monde-là, un homme ==n'a pas une
-famille : il est d'une maison==. Son nom est celui de son père. Le champ qu'il
-travaille est le champ de la maison, et il ne peut pas le vendre à qui il veut.
-Si on le tue, ce sont les hommes de cette maison qui iront réclamer son sang.
+La maison porte son nom : il est « fils d'un tel ». La terre qu'il travaille vient de ses pères, et l'on ne s'en défait pas. « *Que **YHWH** me garde de te donner l'héritage de mes pères* », répond Nāvōth à un roi qui veut acheter sa vigne (*1 Rois* 21:3). Si on le tue, c'est à un proche de poursuivre le meurtrier (*Nombres* 35:19).
 
-Pour dire qui il est, il ne dit pas son métier ni son âge. ==Il dit de qui il est
-le **bāsāř**.==
+Et voilà ce que dit *Genèse* 2:24 :
 
-Et pour ce départ, le verset emploie un verbe dur (*yaʿăzov* / יַעֲזָב), celui
-qu'on emploie pour abandonner. Il ne s'éloigne pas : ==il laisse==.
+> « *C'est pourquoi un **ʾīsh** laisse son père et sa mère, il **dāvaq** à son **ʾishshāh**, et ils deviennent un **bāsāř ʾèḥād**.* »
 
-## Le mot que l'hébreu emploie pour dire la parenté
+Le premier verbe est fort : *ʿāzav*, laisser, abandonner. ==Il s'en va vraiment.== C'est aussi le mot de Boʿaz devant Rūth, l'étrangère : « *tu as laissé ton père et ta mère et la terre où tu es née* » (*Ruth* 2:11).
 
-Voici ce qu'il faut avoir en tête avant de relire *Genèse* 2:24, et ce n'est pas
-une subtilité : c'est l'usage ordinaire de la langue, partout ailleurs.
+## « Tu es mon os et mon bāsāř »
 
-Lāvān reconnaît [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], arrivé chez lui après un mois :
+Pour comprendre la fin du verset, écoute comment les gens parlent ailleurs.
 
-> « *==tu es mon os et mon **bāsāř**==* »
->
-> אַךְ עַצְמִי וּבְשָׂרִי אָתָּה
+- Lāvān accueille le fils de sa sœur, qui arrive à pied, sans rien : « *oui, tu es mon os et mon **bāsāř*** » (*Genèse* 29:14).
+- Yəhūdāh retient ses frères au bord de la citerne : ne le tuons pas, « *c'est notre frère, notre **bāsāř*** » (37:27).
+- Les tribus viennent à [[Ḥevron|Ḥèvřōn]] chercher Dāwid pour en faire leur roi : « *nous sommes ton os et ton **bāsāř*** » (*2 Samuel* 5:1).
 
-Yəhūdāh plaide pour qu'on ne tue pas Yōséf :
+Personne ici ne décrit un corps. Chacun dit : ==nous sommes de la même famille. Tu peux compter sur moi.==
 
-> « *==c'est notre frère, notre **bāsāř**==* »
->
-> אָחִינוּ בְשָׂרֵנוּ הוּא
+La loi parle ainsi, elle aussi. Pour dire « un proche parent », elle dit *shəʾéř bəsāřō*, la chair de son **bāsāř** (*Lévitique* 18:6). C'est lui qui peut racheter celui des siens qui s'est vendu par misère (25:49).
 
-Les tribus viennent à [[Ḥèvřōn]] proclamer Dāwid roi :
+## La phrase du Jardin
 
-> « *==nous voici : nous sommes ton os et ton **bāsāř**==* »
->
-> הִנְנוּ עַצְמְךָ וּבְשָׂרְךָ אֲנָחְנוּ
+Maintenant, reviens à l'**ʾādām**. Il a dormi. Il ouvre les yeux, et elle est là.
 
-Regarde ce dont il est question dans ces trois phrases. ==Il n'y est jamais
-question d'un corps.== Personne n'y décrit une peau, une ressemblance, une
-étreinte. Chaque fois, la phrase veut dire une seule et même chose : ==nous
-sommes de la même maison==.
+> « *Cette fois, celle-ci est os de mes os et **bāsāř** de mon **bāsāř** !* »
 
-Et le droit le confirme, là où la langue est la plus surveillée. Les prescriptions
-qui disent de qui l'on ne peut pas s'approcher ne parlent pas de « parents » :
-elles disent le proche de son **bāsāř** (*shəʾéř bəsāřō* / שְׁאֵר בְּשָׂרוֹ).
+C'est *Genèse* 2:23, et ==ce sont les premières paroles d'un être humain que la Bible rapporte==. Ce sont les mots de la famille. Il n'avait personne. Il reconnaît quelqu'un.
 
-> Dans cette langue, ==la parenté s'écrit avec ce mot-là==.
+Le verset suivant en tire la suite, « c'est pourquoi ». On quitte une maison, et il s'en fonde une autre. Deux personnes qui n'étaient rien l'une pour l'autre deviennent ==aussi proches que des gens du même sang==. L'ONT lit là le cœur de la formule.
 
-## Ce que le verset dit, une fois qu'on le sait
+Le corps n'en est pas absent pour autant. Le verset d'après dit qu'ils étaient nus et n'avaient pas honte (2:25). Beaucoup y ont entendu l'union des corps, et le texte ne l'interdit pas.
 
-Reprends alors la scène du Jardin. L'**ʾīsh** reconnaît l'**ʾishshāh** qui vient
-d'être édifiée, et la phrase qu'il prononce ==est exactement la formule de
-parenté== :
+## « Une seule chair » ?
 
-> « *==os de mes os et **bāsāř** de mon **bāsāř**==* »
->
-> עֶצֶם מֵעֲצָמַי וּבָשָׂר מִבְּשָׂרִי
+C'est la traduction habituelle. Elle est juste mot à mot. Mais en français, « chair » ne fait plus penser à la famille, et l'on n'entend que la moitié.
 
-Ce n'est pas un compliment, et ce n'est pas une observation anatomique. C'est la
-phrase de Lāvān, la phrase de Yəhūdāh, la phrase des tribus — ==dite avant qu'il
-existe la moindre maison à laquelle se rattacher==.
+**ʾèḥād** est le nombre un, tout simplement. Il se dit aussi de plusieurs choses qu'on a jointes : cinquante tentures attachées ensemble, et « *la Demeure sera **ʾèḥād*** » (*Exode* 26:6). Aucune n'a fondu dans les autres.
 
-Le verset suivant en tire la conséquence, et le narrateur le signale : *ʿal-kén*,
-« c'est pourquoi ». Un **ʾīsh** quitte son père et sa mère, il **dāvaq** à son
-**ʾishshāh**, et ils deviennent **bāsāř** **ʾèḥād**
-(*lə-vāsāř ʾèḥād* / לְבָשָׂר אֶחָד).
-
-> **bāsāř ʾèḥād** ne décrit pas ce qui se passe entre deux corps.
-> ==C'est une déclaration de parenté.==
-
-Et l'ordre des trois verbes est celui du mécanisme, non celui de la morale :
-==on quitte d'abord==. Le verset ne dit pas qu'un homme ajoute une maison à la
-sienne. Il dit qu'il en sort pour en faire une — ==on ne peut pas entrer dans une
-parenté sans laisser celle où l'on était==.
-
-## Ce que « une seule chair » fait perdre
-
-Le rendu français est celui de toutes les traductions, et il coûte trois choses.
-
-==Il fabrique un objet.== « Une seule chair » se lit comme un corps unique, une
-matière commune. Or le **bāsāř** n'est pas une part de toi ni une substance qu'on
-mettrait en commun : c'est ==toi en tant que tu es palpable et mortel==, et la
-fiche de **bāsāř** dit pourquoi ce n'est pas un étage de l'être.
-
-==Il efface la maison.== C'est le plus grave, parce que c'est la seule chose que
-la formule dit partout ailleurs. Un lecteur français entend une union ; le
-lecteur hébreu entendait ==une entrée dans une parenté==.
-
-==Il fait de l'unité un compte.== « Une seule » suggère qu'on est passé de deux à
-un. Ce n'est pas le mot que l'hébreu emploie.
-
-## L'unité est **ʾèḥād**, jamais *yāḥīd*
-
-L'hébreu a deux mots pour « un ». *Yāḥīd* dit l'unité qui ==exclut== — le seul
-de son espèce, celui qui n'a personne avec lui. **ʾèḥād** dit l'unité qui
-==compose== : ce qui fait un à partir de plusieurs, ==sans que les plusieurs
-cessent d'être==.
-
-Le verset emploie **ʾèḥād**. Il ne dit donc pas que le nombre est tombé à un. La
-fiche d'**ʾèḥād** porte cette démonstration, et la ḥuqqāh des deux **kélīm** en
-tire ce qu'elle engage.
-
-Cela s'accorde d'ailleurs avec ce que la parenté est déjà : deux frères sont du
-même **bāsāř**, ==et personne n'a jamais pensé qu'ils étaient une seule
-personne==.
+C'est ainsi que l'ONT le lit ici. ==Ils sont un, et ils sont toujours deux.== D'ailleurs, dès la page suivante, chacun répond pour soi.
 
 ## Voir aussi
 
-**bāsāř**, pour ce que le mot dit tout seul. **ʾèḥād**, pour l'unité qui compose.
-**dāvaq**, le verbe qui tient entre les deux dans le verset. Et la ḥuqqāh des
-deux **kélīm** et du seuil, qui part de ce construit.
+**bāsāř**, pour ce que le mot dit seul. **ʾèḥād**. **dāvaq**, le verbe du même verset. **ʾishshāh** et **ʾīsh**. *ʾāv*, le père qu'on laisse.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les versets cités y sont lus un par un.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בָּשָׂר : la parenté est un de ses sens, avec l'os ou sans lui ; et à l'entrée שְׁאֵר, le proche par le sang, *Lévitique* 18:6 et 25:49.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée בָּשָׂר : le mot parent en akkadien, *bishru*, désigne un parent par le sang.
 
 ## Formes
 

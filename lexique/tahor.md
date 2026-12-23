@@ -25,7 +25,7 @@ Ce n'est pas non plus une affaire d'hygiène : bien des choses sales ne rendent 
 
 ## Le mot peut aussi parler du cœur
 
-Il ne faut pas en conclure que le mot ignore la conduite. Le premier emploi est concret : l'or du sanctuaire est de « *l'or tāhōř* », sans mélange (Exode 25:11). À partir de là, le mot monte jusqu'au dedans de l'homme : « *un cœur tāhōř, crée-le pour moi, **ʾĔlohīm*** » (Psaumes 51:12 (51:10)). Certaines fautes graves, de leur côté, rendent *tāméʾ* autrement, et aucun bain ne les efface (Lévitique 18:24-25).
+Il ne faut pas en conclure que le mot ignore la conduite. Il a aussi un emploi tout concret : l'or du sanctuaire est de « *l'or tāhōř* », sans mélange (Exode 25:11). À partir de là, le mot monte jusqu'au dedans de l'homme : « *un cœur tāhōř, crée-le pour moi, **ʾĔlohīm*** » (Psaumes 51:12 (51:10)). Certaines fautes graves, de leur côté, rendent *tāméʾ* autrement, et aucun bain ne les efface (Lévitique 18:24-25).
 
 ==Il y a donc deux choses qu'il ne faut pas confondre== : l'état d'un jour, qui n'accuse personne, et la faute, qui abîme pour de bon. Nos mots « pur » et « impur » les mélangent.
 
@@ -42,6 +42,10 @@ Les **kohănīm** ont pour charge de « *séparer entre… le tāméʾ et le t�
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. L'adjectif *tāhōř* y paraît 93 fois, et *tāméʾ* 88 fois. « L'or *tāhōř* » revient 27 fois.
 - [« Purity and Impurity, Ritual », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/purity-and-impurity-ritual). L'article sépare l'impureté rituelle, qui n'est pas une faute, et l'impureté morale. Il note que le système ne vise pas l'hygiène.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées טָהוֹר et טָמֵא : pur au sens du rite, sans mélange pour l'or, et pur de cœur.
+
+## Formes
+
+tahor · tehorah · təhōřāh · təhořāh · tehorim · təhōřīm
 
 ## Source
 

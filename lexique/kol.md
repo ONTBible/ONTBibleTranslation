@@ -46,7 +46,7 @@ Jusque-là, il regardait une chose après l'autre. ==Il fallait ce petit mot pou
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 5 412 fois. Les treize *kol bāsāř* du récit des eaux y ont été comptés.
-- [Wilhelm Gesenius et Emil Kautzsch, *Hebrew Grammar*, traduction d'Arthur Cowley, 1909](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/127._The_Noun_determined_by_a_following_Determinate_Genitive), chapitre 127 : *kol* est un nom, « l'ensemble » ; il explique quand il veut dire « tout » et quand il veut dire « chaque ».
+- [Wilhelm Gesenius et Emil Kautzsch, *Hebrew Grammar*, traduction d'Arthur Cowley, 1910](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/127._The_Noun_determined_by_a_following_Determinate_Genitive), chapitre 127 : *kol* est un nom, « l'ensemble » ; il explique quand il veut dire « tout » et quand il veut dire « chaque ».
 - [La même grammaire, chapitre 152](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/152._Negative_Sentences) : avec une négation, il veut dire « aucun », et Genèse 3:1 est son exemple.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כֹּל.
 

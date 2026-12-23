@@ -5,9 +5,9 @@
 *te-shou-VA* — on appuie sur *VA*.
 
 - *te* : un *e* très bref, presque avalé.
-- *sh* : le « ch » de « chat ».
-- *ou* : comme dans « loup ».
-- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
+- *sh* : le « ch » de « chat ».
+- *ou* : comme dans « loup ».
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
 ## Un demi-tour

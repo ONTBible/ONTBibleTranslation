@@ -40,7 +40,7 @@ Il peut porter une personne à sa fin. Alors on le traduit :
 
 ## Son jumeau
 
-Un autre mot s'écrit exactement pareil, et veut dire « avec ». Dans la notice de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], ils sont presque côte à côte : il marcha « ==ʾèth== l' **ʾĔlohīm**, *après avoir engendré* ==ʾèth== [[Metoushelaḥ|Məthūshèlaḥ]] » (Genèse 5:22). Le premier est « avec ». Le second est notre panneau.
+Un autre mot s'écrit exactement pareil, et veut dire « avec ». Dans la notice de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], ils sont presque côte à côte : il marcha « ==ʾèth== l'**ʾĔlohīm**, *après avoir engendré* ==ʾèth== [[Metoushelaḥ|Məthūshèlaḥ]] » (Genèse 5:22). Le premier est « avec ». Le second est notre panneau.
 
 Avec une fin, on les reconnaît d'ordinaire à l'oreille : *ʾothō*, « lui », et *ʾittō*, « avec lui ».
 

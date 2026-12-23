@@ -55,7 +55,7 @@ Tu verras tantôt *nāʾ*, tantôt *nnāʾ*, avec un point dans le noun : נָּ
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 403 emplois, et pas une fois juste après *loʾ*.
-- [Gesenius, Kautzsch et Cowley, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/105._Interjections), 1909, paragraphe 105 b : *nāʾ* « sert à appuyer une demande, un avertissement ou une supplication ». Le [paragraphe 108 b](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/108._Use_of_the_Cohortative) range *Genèse* 18:21 et *Exode* 3:3 parmi les paroles qu'on se dit à soi-même.
+- [Gesenius, Kautzsch et Cowley, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/105._Interjections), 1910, paragraphe 105 b : *nāʾ* « sert à appuyer une demande, un avertissement ou une supplication ». Le [paragraphe 108 b](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/108._Use_of_the_Cohortative) range *Genèse* 18:21 et *Exode* 3:3 parmi les paroles qu'on se dit à soi-même.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נָא : une particule de demande ou d'exhortation.
 - [Talmud de Babylone, *Berakhot* 9a](https://www.sefaria.org/Berakhot.9a), pour la phrase « *nāʾ n'est qu'un mot de demande* ».
 

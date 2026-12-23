@@ -10,19 +10,36 @@
 
 ## Le shém
 
-(*Gəřāř* / גְּרָר) — une ville au ==midi de [[Kenaʿan|Kənaʿan]]==, sur la route qui descend vers [[Mitsřayim]].
+(*Gəřāř* / גְּרָר) est une ville du midi de [[Kenaʿan|Kənaʿan]], près de [[ʿAzzah|ʿAzzāh]], sur le chemin de l'Égypte. Autour d'elle, il y a une vallée, des troupeaux, et des puits que l'on se dispute.
 
-## Ce que le corpus en fait
+On n'est pas certain de son emplacement. Un archéologue a proposé la plus grande colline de ruines de la région, Tell Haror, au nord-occident de Beer-Sheva.
 
-C'est ==une frontière==, et le texte l'emploie comme telle : la limite méridionale du territoire kənaʿănī.
+La table des peuples s'en sert pour dire où finit le pays du [[Kenaʿani|Kənaʿănī]] (*Genèse* 10:19).
 
-[[ʾAvřāhām]] y séjournera, et [[Sarai|Sāřay]] y sera de nouveau donnée pour sa sœur — la même peur, le même arrangement qu'en [[Mitsřayim]]. Le corpus répète la scène sans la commenter, et c'est la répétition qui parle. On y trouve aussi des puits creusés et rebouchés, des accords conclus et refaits. ==Gəřāř== est le lieu où l'on négocie l'eau et le passage — la vie ordinaire d'un étranger résident.
+## La même peur, deux fois
+
+[[ʾAvraham|ʾAvřāhām]] vient y vivre en étranger. *Genèse* 20:1 le dit en jouant sur les sons : *wa-yāgoř bi-Gřāř*, « *il séjourna à Gəřāř* ». Il a peur qu'on le tue pour lui prendre sa **ʾishshāh**. Alors il dit de [[Sarah|Sāřāh]] : c'est ma sœur. Il l'avait déjà fait en Égypte.
+
+Une génération plus tard, son fils [[Yitsḥaq|Yitsḥāq]] s'installe au même endroit. Il a la même peur, et il dit la même chose de Řivqāh (26:7). ==Le fils refait le geste du père, mot pour mot.== Le texte ne le lui reproche pas. Il raconte les deux scènes, et nous laisse voir.
+
+## Les puits
+
+Puis vient l'histoire de l'eau (*Genèse* 26:15-22). Les [[Pelishtim|Pəlishtīm]] avaient bouché avec de la terre les puits d'[[ʾAvraham|ʾAvřāhām]]. Yitsḥāq les rouvre, et leur rend les noms que son père leur avait donnés.
+
+Il en creuse d'autres. Au premier, on se dispute. Au deuxième aussi. Au troisième, plus personne ne dit rien. Il l'appelle *Řəḥovōth*, « les larges espaces ».
+
+Ensuite le roi de Gəřāř vient le voir. Ils mangent ensemble, ils font un serment, et se quittent « *en* **shālōm** » (26:31). ==Il n'a pas gagné la bataille des puits. Il a creusé plus loin, jusqu'à ce qu'elle s'arrête.==
 
 ## Voir aussi
 
-Sa position : la borne du midi, avec [[ʿAzzāh]] ; au septentrion, [[Tsīdon]] et [[Ḥamati|Ḥămāthī]].
+Sa voisine : [[ʿAzzah|ʿAzzāh]].
 
-Où le corpus la reprend : le séjour d'[[ʾAvřāhām]], et celui de son fils.
+Ceux qui y séjournent : [[ʾAvraham|ʾAvřāhām]], [[Sarah|Sāřāh]] et [[Yitsḥaq|Yitsḥāq]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix fois : huit dans la *Genèse*, deux en *2 Chroniques* 14:12-13 (14:13-14).
+- [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/gerar), 2e éd., 2007, à l'article « Gerar » : la région, les emplacements proposés, dont Tell Haror (Tell Abu Hurayra).
 
 ## Source
 

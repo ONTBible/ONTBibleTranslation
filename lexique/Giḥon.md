@@ -22,7 +22,7 @@ Cette lecture pose un problème. Le Nil ne sort pas du même endroit que le Tigr
 
 ## La source de Yəřūshālayim
 
-Un autre Gīḥōn, tout petit, compte beaucoup dans l'histoire d'Israël. C'est ==une source tout près de Yəřūshālayim==, dans la vallée.
+Un autre Gīḥōn, tout petit, compte beaucoup dans l'histoire de Yisřāʾél. C'est ==une source tout près de Yəřūshālayim==, dans la vallée.
 
 Le roi Dāwid est vieux. Il fait monter son fils Shəlomoh sur sa propre mule et dit : « *faites-le descendre à Gīḥōn* » (*1 Rois* 1:33). C'est là que Tsādōq le **kohén** l'oint comme roi, et que le peuple crie sa joie. Plus tard, le roi Yəḥizqiyyāhū bouche la sortie des eaux du Gīḥōn et les conduit vers la ville (*2 Chroniques* 32:30).
 

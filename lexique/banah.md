@@ -41,7 +41,7 @@ Regarde les deux derniers côte à côte. Les uns bâtissent pour se faire un no
 
 Les traductions écrivent « avoir des enfants ». Mais le mot est là : ==être bâtie==, comme un mur auquel il manque ses pierres.
 
-L'hébreu y entend peut-être autre chose encore. *Bānāh*, bâtir ; *bén*, le fils ; *bath*, la fille ; *bayith*, la maison : les mots sonnent ensemble. Les savants ne sont pas sûrs qu'ils soient parents. Les gens de Bethléem, eux, jouaient avec. À la porte de la ville, ils bénissent la femme qui arrive :
+L'hébreu y entend peut-être autre chose encore. *Bānāh*, bâtir ; *bén*, le fils ; *bath*, la fille ; *bayith*, la maison : les mots sonnent ensemble. Les savants ne sont pas sûrs qu'ils soient parents. Les gens de Béth-Lèḥèm, eux, jouaient avec. À la porte de la ville, ils bénissent la femme qui arrive :
 
 > « *Que **YHWH** donne à la femme qui entre dans ta maison d'être comme Řāḥél et comme Léʾāh, qui à elles deux ont bâti la maison de Yisřāʾél.* »
 

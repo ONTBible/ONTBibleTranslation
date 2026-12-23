@@ -33,7 +33,7 @@ Il leur chante qu'il a tué un homme pour une blessure. Le texte ne dit pas ce q
 
 ## Une autre ʿĀdāh
 
-Longtemps après, ʿĒsāw, le frère de Yaʿăqov, épouse une femme du même nom, la fille d'un homme de [[Ḥéth]] (*Genèse* 36:2). C'est une autre personne.
+Longtemps après, ʿĒsāw, le frère de Yaʿăqov, épouse une femme du même nom, la fille d'un homme de [[Ḥet|Ḥéth]] (*Genèse* 36:2). C'est une autre personne.
 
 ## Voir aussi
 

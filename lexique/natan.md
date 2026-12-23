@@ -37,7 +37,7 @@ Après le fruit, **YHWH** **ʾĔlohīm** interroge l'**ʾĀdām**. Il répond : 
 
 À [[ʾAvřām]], arrivé dans un pays déjà habité, **YHWH** dit : « *à ta semence, je ==donnerai== cette terre-ci* » (*Genèse* 12:7). La phrase reviendra tout au long de la Torah.
 
-Et la **bəřīth** elle-même se « donne ». D'ordinaire, l'hébreu dit qu'on la *coupe*. Mais **YHWH** dit : « *je ==donnerai== ma **bəřīth** entre moi et toi* » (17:2). Et après les eaux : « *mon arc, je l'ai ==posé== dans la nuée* » (9:13), le verbe même des luminaires. ==L'arc est posé là-haut comme une lampe==, et il sert de signe.
+Et la **bəřīth** elle-même se « donne ». D'ordinaire, l'hébreu dit qu'on la *coupe*. Mais **YHWH** dit : « *je ==donnerai== ma **bəřīth** entre moi et toi* » (17:2). Et après les eaux : « *mon arc, je l'ai ==posé== dans la nuée* » (9:13), le même verbe que pour les luminaires. ==L'arc est posé là-haut, à sa place, et il a un emploi== : il sert de signe.
 
 ## Des noms qui remercient
 

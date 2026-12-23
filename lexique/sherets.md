@@ -4,9 +4,9 @@
 
 *SHÈ-řèts* — on appuie sur *SHÈ*.
 
-- *sh* : le « ch » de « chat ».
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
-- *ts* : d'un seul geste, comme dans « tsar ».
+- *sh* : le « ch » de « chat ».
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ts* : d'un seul geste, comme dans « tsar ».
 
 ## Ce que le mot dit
 

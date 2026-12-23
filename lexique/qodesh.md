@@ -5,7 +5,7 @@
 *QO-dèsh* — on appuie sur *QO*.
 
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
-- *sh* : le « ch » de « chat ».
+- *sh* : le « ch » de « chat ».
 
 ## Le pain que l'on ne mange pas
 

@@ -4,7 +4,7 @@
 
 *dib-BÈŘ* — on appuie sur *BÈŘ*.
 
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *bb* : on reste un instant sur la lettre.
 
 ## Ce que le mot dit

@@ -26,7 +26,7 @@ L'hébreu attache d'abord, et il explique après. Le français doit choisir tout
 
 ## « Tout ce que »
 
-Avec *kol*, « tout », il forme *kol ʾăshèř*, « tout ce que ». Il y en a plus de quatre cents dans la Bible. Le plus beau est peut-être celui-ci : « **ʾĔlohīm** *examina tout ce qu'il avait accompli, et voici : très* **tōv** » (Genèse 1:31). Deux mots suffisent pour rassembler le monde.
+Avec *kol*, « tout », il forme *kol ʾăshèř*, « tout ce que ». Il y en a plus de quatre cents dans la Bible. Le plus beau est peut-être celui-ci : « **ʾĔlohīm** *examina tout ce qu'il avait accompli, et voilà que c'était* **tōv məʾod** » (Genèse 1:31). Deux mots suffisent pour rassembler le monde.
 
 ## Avec une petite lettre devant
 

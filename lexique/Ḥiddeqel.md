@@ -24,7 +24,7 @@ C'est ici que le récit touche une terre que ses lecteurs connaissaient. Le prem
 
 ## La vision au bord de l'eau
 
-Le nom ne revient qu'==une seule fois==, bien plus tard. Dāniyyéʾl est loin de son pays, dans l'empire des Perses. Il jeûne depuis trois semaines.
+Le nom ne revient qu'==une seule fois==, bien plus tard. Dāniyyéʾl est loin de son pays, dans l'empire des Perses. Il est en deuil depuis trois semaines, sans viande et sans vin.
 
 > « *J'étais au bord du grand fleuve, c'est le Ḥiddèqèl. Je levai les yeux et je vis : un **ʾīsh** vêtu de lin.* » (*Daniel* 10:4-5)
 

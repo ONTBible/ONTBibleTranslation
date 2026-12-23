@@ -9,17 +9,30 @@
 
 ## Le shém
 
-(*Ḥămāthī* / הַחֲמָתִי) — ==Ḥămāth==, ville sur l'Oronte, en Syrie.
+(*Ḥămāthī* / הַחֲמָתִי), ce sont ==les gens de Ḥămāth==. La ville existe toujours. Elle s'appelle Ḥama, en Syrie, sur le fleuve Oronte. Elle est connue pour ses roues géantes, qui montent l'eau de la rivière jusqu'aux jardins.
 
-## Ce que le corpus en fait
+*Amos* 6:2 l'appelle « *Ḥămath la grande* ». Elle avait son roi. L'un d'eux, Toʿī, envoie saluer Dāwid après une victoire sur leur ennemi commun (*2 Samuel* 8:9-10).
 
-Elle sert de ==repère géographique== dans tout le corpus, sous une formule fixe : *Ləvōʾ Ḥămāth*, ==l'entrée de Ḥămāth==. C'est ainsi qu'on dit ==la limite septentrionale== du territoire — dans les descriptions des frontières, dans les récits de conquête, dans les visions de restauration. Une ville devient ==une borne==.
+## Le bout du pays
 
-Elle ferme donc, au septentrion, la portion de liste que [[Tsīdon]] ouvrait au midi. Toute la côte est nommée entre les deux.
+Dans le texte, Ḥămāth sert surtout de repère. *Ləvōʾ Ḥămāth*, « l'entrée de Ḥămāth », c'est ==la limite du septentrion==. Les hommes envoyés explorer le pays vont jusque-là (*Nombres* 13:21). La frontière y passe (*Nombres* 34:8). Et quand Shəlomoh fait la fête, on vient « *depuis Ləvōʾ Ḥămāth jusqu'au torrent de Mitsřayim* » (*1 Rois* 8:65).
+
+## Le va-et-vient des exilés
+
+Plus tard, l'Assyrie déplace les peuples. Des gens de Ḥămāth sont installés à Shoməřōn, à la place des enfants de Yisřāʾél (*2 Rois* 17:24). Et *Ésaïe* 11:11 parle de ceux que **YHWH** ira rechercher, à Ḥămāth justement.
+
+==La borne du pays est devenue un lieu d'exil.== Et un lieu d'où l'on revient.
 
 ## Voir aussi
 
-Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père ; ses frères [[Tsīdon]], [[Ḥet|Ḥéth]], [[Yevousi|Yəvūsī]], [[ʾĔmořī]], [[Giřgāshī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Tsemari|Tsəmāřī]], [[Ḥamati|Ḥămāthī]].
+Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥam|Ḥām]] son grand-père ; ses frères [[Tsidon|Tsīdon]], [[Ḥet|Ḥéth]], [[Yevousi|Yəvūsī]], [[ʾEmori|ʾĔmořī]], [[Girgashi|Giřgāshī]], [[Ḥiwwi|Ḥiwwī]], [[ʿArqi|ʿAřqī]], [[Sini|Sīnī]], [[ʾArwadi|ʾAřwādī]] et [[Tsemari|Tsəmāřī]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom du peuple y paraît deux fois, en *Genèse* 10:18 et *1 Chroniques* 1:16. La ville y est nommée plus de trente fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֲמָת : Ḥama, sur l'Oronte, et les passages qui la nomment.
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/H/hamath.html), éd. James Orr, 1939, à l'article « Hamath » : l'histoire de la ville, ses grandes roues, et la recherche de « l'entrée de Ḥămāth ».
+- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : les habitants l'appellent encore Amathe, les Macédoniens l'avaient nommée Épiphanie.
 
 ## Source
 

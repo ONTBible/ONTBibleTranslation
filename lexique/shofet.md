@@ -4,7 +4,7 @@
 
 *sho-FÉT* — on appuie sur *FÉT*.
 
-- *sh* : le « ch » de « chat ».
+- *sh* : le « ch » de « chat ».
 - *t* : il s'entend, même à la fin du mot.
 
 ## Sous un palmier

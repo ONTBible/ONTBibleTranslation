@@ -5,9 +5,9 @@
 *TO-hou wa-VO-hou* — on appuie sur les syllabes en majuscules.
 
 - *h* : un vrai souffle, comme dans l'anglais *house*.
-- *ou* : comme dans « loup ».
-- *w* : le *w* de « week-end », lèvres arrondies.
-- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
+- *ou* : comme dans « loup ».
+- *w* : le *w* de « week-end », lèvres arrondies.
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
 ## Un chantier qui n'a pas commencé
 

@@ -2,8 +2,9 @@
 
 ## Prononciation
 
-*ba-ra-qel* — le texte ne dit pas sur quelle syllabe on appuie.
+*ba-řa-qel* — le texte ne dit pas sur quelle syllabe on appuie.
 
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
 ## Le shém

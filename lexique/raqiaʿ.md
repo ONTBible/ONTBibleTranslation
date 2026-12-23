@@ -9,17 +9,49 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Ce que le mot dit
+## L'or que l'on bat
 
-Lève les yeux par temps clair. Le bleu paraît solide, tendu, comme une surface — et ce n'est pas une naïveté d'ancien : c'est ce qu'on voit. L'hébreu appelle ==řāqīaʿ== (*řāqīaʿ* / רָקִיעַ) cette surface, et le verbe dont le mot vient, *řāqaʿ*, désigne ==le métal qu'on martèle pour l'étendre en feuille==.
+Un artisan pose un morceau d'or sur la pierre. Il frappe. L'or s'étale, devient feuille, si mince qu'on peut la couper en fils et les tisser dans un vêtement (*Exode* 39:3).
 
-Ce que le texte décrit n'est donc pas l'atmosphère. C'est ==une surface délimitante==, martelée entre les eaux d'en haut et les eaux d'en bas. Sa fonction est dans sa définition même : « *séparer les eaux d'avec les eaux* ». Elle ne produit rien, elle ==tient== — c'est un mur porteur.
+Ce geste se dit *řāqaʿ* : ==battre un métal pour l'étendre==. Et de ce verbe vient *řāqīaʿ* (רָקִיעַ), ==ce qui est étendu au-dessus de nous==.
 
-On s'est beaucoup moqué de ce ciel-là, en y voyant l'erreur scientifique d'un peuple ancien qui aurait cru le firmament solide. Le reproche manque son objet. Le texte ne fait pas de l'astronomie : il décrit ==la structure fonctionnelle du monde habitable== — un espace dégagé entre deux masses d'eau, et ce qui empêche celles-ci de le refermer. À ce compte, la description est exacte : il y a bien de l'eau au-dessus, et il y a bien quelque chose qui fait qu'elle ne tombe pas toute à la fois.
+Lève les yeux. Le bleu paraît lisse et tendu d'un bord à l'autre. Le livre de *Job* garde l'image de l'atelier : as-tu étendu avec lui les nuées, « *solides comme un miroir de métal fondu* » ? (*Job* 37:18)
 
-Ce qui donne au **mabbūl** sa mécanique précise. Les écluses du ==řāqīaʿ== s'ouvrent, les sources du *təhōm* se fendent — les deux réserves que la surface tenait séparées se rejoignent. Le déluge n'est pas une pluie exceptionnelle : c'est ==la structure porteuse qui cède==. Et c'est pourquoi la **Bəřīth** qui suit porte tout son poids, avec un signe placé exactement là : l'arc, dans la nuée. Un signe posé sur la surface même dont la rupture avait défait le monde.
+## Un mur entre deux eaux
 
-Le corpus place les luminaires *dans* le ==řāqīaʿ==, comme des lampes fixées à un plafond — et là encore, ce n'est pas de l'astronomie : c'est de l'assignation. Chacun reçoit sa place et son office.
+Au deuxième jour, il n'y a que de l'eau. **ʾĔlohīm** dit : « *Qu'il y ait un* řāqīaʿ *au milieu des eaux, et qu'il sépare les eaux des eaux* » (*Genèse* 1:6).
+
+Voilà son travail. Il tient une partie des eaux en haut, une autre en bas, et ==il laisse au milieu un espace où l'on peut vivre==. **ʾĔlohīm** l'appelle **shāmayim** (1:8). Deux jours plus tard, il y place les luminaires, comme des lampes à un plafond (1:14-17).
+
+Les Anciens se représentaient-ils une vraie voûte, dure ? Probablement. Les traducteurs l'ont compris ainsi : le grec dit *stereōma*, le latin *firmamentum*, quelque chose de ferme. Mais le texte ne s'arrête pas à la matière. ==Il dit à quoi elle sert.==
+
+## Une histoire de Babylone
+
+Les Babyloniens racontaient aussi des eaux coupées en deux. Dans leur poème, le dieu Marduk tue Tiamat, la mer. Il la fend « *comme un coquillage* ». D'une moitié il fait un toit pour le ciel, il pose un verrou et des gardes, et il leur ordonne ==de ne pas laisser sortir ses eaux==.
+
+Dans la *Genèse*, il y a des eaux en haut et une séparation. ==Il n'y a ni combat, ni cadavre, ni gardes.== Une parole suffit.
+
+## Le jour où tout se rouvre
+
+Plus tard viennent les grandes eaux. « *Toutes les sources du grand* təhōm *se fendirent, et les lucarnes des **shāmayim** s'ouvrirent* » (*Genèse* 7:11). L'eau arrive d'en bas et d'en haut.
+
+Le mot *řāqīaʿ* n'est pas dans ce verset. Mais on reconnaît les deux réserves du deuxième jour. L'ONT lit donc le **mabbūl** comme ==une séparation qui se défait==.
+
+## Au-dessus
+
+Yəḥèzqéʾl a vu un *řāqīaʿ* de près. Il était tendu au-dessus de quatre vivants, « *comme l'éclat d'une glace redoutable* » (*Ézéchiel* 1:22). Et sur cette glace, il y avait un trône (1:26).
+
+==Ce qui est un plafond pour nous est un sol pour un autre.==
+
+## Voir aussi
+
+**shāmayim**, le nom que reçoit le *řāqīaʿ*. *təhōm*, les eaux d'en bas. *bādal*, séparer. **mabbūl**, les grandes eaux.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 17 fois : neuf dans *Genèse* 1, cinq dans *Ézéchiel*, deux dans les *Psaumes*, une dans *Daniel*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée רָקִיעַ : une étendue solide, comme battue au marteau, qui porte les eaux d'en haut ; le grec *stereōma*, le latin *firmamentum*. À l'entrée רָקַע : battre, étendre.
+- [*Enūma eliš*, le poème babylonien de la création](https://crivoice.org/enumaelish.html), tablette IV, vers 137 à 140, dans une traduction anglaise fondée sur celle d'E. A. Speiser (1969) : Marduk fend Tiamat et retient ses eaux.
 
 ## Formes
 

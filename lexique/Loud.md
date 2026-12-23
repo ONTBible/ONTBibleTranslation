@@ -19,11 +19,11 @@ Personne n'a jamais bien expliqué pourquoi. Certains ont donc cherché un autre
 
 ## L'homme à l'arc
 
-Ailleurs, Lūd fait toujours la même chose : ==il se bat==.
+Ailleurs, Lūd a toujours ==une arme à la main==.
 
 - *Ézéchiel* 27:10 : il sert dans l'armée de Tsoř, avec Pāřas et [[Pūt]]. Ces hommes « *suspendaient chez toi le bouclier et le casque* » : la ville portait leurs armes comme une parure.
 - *Ézéchiel* 30:5 : il tombe par l'épée, avec ceux qui soutenaient [[Mitsřayim]].
-- *Ésaïe* 66:19 : il fait partie des peuples lointains à qui l'on ira raconter la **kāvōd** de **YHWH**.
+- *Ésaïe* 66:19 : il est « *tireur d'arc* », parmi les peuples lointains à qui l'on ira raconter la **kāvōd** de **YHWH**.
 
 Un autre peuple a presque le même nom : les [[Loudim|Lūdīm]], fils de [[Mitsřayim]] (*Genèse* 10:13). La table les range dans une autre maison. ==Ce sont deux peuples.== On ne sait pas toujours duquel les prophètes parlent.
 

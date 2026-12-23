@@ -4,7 +4,7 @@
 
 *SHATH* — une seule syllabe.
 
-- *sh* : le « ch » de « chat ».
+- *sh* : le « ch » de « chat ».
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
 ## Ce que le mot dit

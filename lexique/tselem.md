@@ -4,26 +4,26 @@
 
 *TSÈ-lèm* — on appuie sur *TSÈ*.
 
-- *ts* : d'un seul geste, comme dans « tsar ».
+- *ts* : d'un seul geste, comme dans « tsar ».
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 
 ## Une statue qui règne
 
 Un roi d'Assyrie gouverne un pays immense. La plupart de ses sujets ne le verront jamais. Il fait donc dresser des statues de lui-même, dans des temples, jusque dans la capitale d'un ennemi vaincu.
 
-En akkadien, sa langue, cette statue s'appelle *ṣalmu*. En hébreu, c'est le même mot : **tsèlèm** (צֶלֶם). Et c'est lui que la Bible choisit pour l'être humain : « **ʾĔlohīm** bāřāʾ *l'**ʾādām** à son **tsèlèm*** » (*Genèse* 1:27).
+En akkadien, sa langue, cette statue s'appelle *ṣalmu*. En hébreu, c'est le mot frère : *tsèlèm* (צֶלֶם). Et c'est lui que la Bible choisit pour l'être humain : « **ʾĔlohīm** bāřāʾ *l'**ʾādām** à son* tsèlèm » (*Genèse* 1:27).
 
 ==Là où le roi n'est pas, sa statue dit qui règne.== L'ONT lit le verset avec cette image. La phrase qui l'annonce passe d'ailleurs aussitôt à une charge : « *et qu'ils dominent sur les poissons de la mer, sur les oiseaux…* » (*Genèse* 1:26).
 
 ## Le roi, image d'un dieu
 
-Les Assyriens disaient déjà d'un homme qu'il était l'image d'un dieu. Un savant de la cour écrit au roi : « *Le père du roi, mon seigneur, était l'image même de Bél ; et le roi, mon seigneur, est lui aussi l'image même de Bél.* »
+Les Assyriens disaient déjà d'un homme qu'il était l'image d'un dieu. On lit dans une lettre au roi : « *Le père du roi, mon seigneur, était l'image même de Bél ; et le roi, mon seigneur, est lui aussi l'image même de Bél.* »
 
-==Là-bas, c'était un compliment pour un seul homme : le roi.== La *Genèse* emploie le mot pour l'**ʾādām**, homme et femme. Ce rapprochement est une lecture, car la *Genèse* ne cite aucun roi. Mais il fait entendre ce que la phrase avait d'inouï.
+On le disait aussi du prêtre qui récitait les paroles du dieu Marduk. ==C'était l'honneur de quelques-uns.== La *Genèse* emploie le mot pour l'**ʾādām**, homme et femme. Ce rapprochement est une lecture, car la *Genèse* ne cite aucun roi. Mais il fait entendre ce que la phrase avait d'inouï.
 
 ## Est-ce que l'image ressemble ?
 
-Oui, le mot peut dire une ressemblance. L'**ʾādām** engendre un fils « *à sa* dəmūth, *comme son **tsèlèm*** » (*Genèse* 5:3) : le fils ressemble à son père. Ailleurs, ce sont des souris d'or, façonnées en forme de souris (*1 Samuel* 6:5), ou des soldats peints en rouge sur un mur (*Ézéchiel* 23:14).
+Oui, le mot peut dire une ressemblance. L'**ʾādām** engendre un fils « *à sa* dəmūth, *comme son* tsèlèm » (*Genèse* 5:3) : le fils ressemble à son père. Ailleurs, ce sont des souris d'or, façonnées en forme de souris (*1 Samuel* 6:5), ou des soldats peints en rouge sur un mur (*Ézéchiel* 23:14).
 
 Une statue trouvée en Syrie porte les deux mots de la *Genèse*. Son texte araméen, du neuvième siècle avant notre ère environ, l'appelle *dmwtʾ*, puis *ṣlm*. ==Pour une même statue, un roi employait les deux.==
 
@@ -37,7 +37,7 @@ Ce qui les borne, c'est tout ce qui les entoure. La statue tient sa place d'un a
 
 ## Le sang et le métal
 
-Le mot revient après les grandes eaux, et il protège : « *Qui verse le sang de l'**ʾādām**, par l'**ʾādām** son sang sera versé, car au **tsèlèm** d'**ʾĔlohīm** il a fait l'* **ʾādām** » (*Genèse* 9:6).
+Le mot revient après les grandes eaux, et il protège : « *Qui verse le sang de l'**ʾādām**, par l'**ʾādām** son sang sera versé, car au* tsèlèm *d'**ʾĔlohīm** il a fait l'* **ʾādām** » (*Genèse* 9:6).
 
 Ailleurs, le même mot nomme les idoles, que l'on brise dans le temple de Baʿal (*2 Rois* 11:18). ==La Bible fait détruire les images de métal, et défend de toucher à l'image vivante.== Elle ne le dit pas en une phrase. L'ONT le remarque en mettant les deux emplois côte à côte.
 
@@ -48,7 +48,7 @@ Ailleurs, le même mot nomme les idoles, que l'on brise dans le temple de Baʿal
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 17 fois, dont cinq dans la *Genèse*.
-- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Ṣ, 1962, à l'entrée *ṣalmu* : pages 78-81, les statues de rois, dont celle de Salmanasar III dans la capitale d'un vaincu ; page 85, la lettre qui appelle le roi « l'image même de Bél ».
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Ṣ, 1962, à l'entrée *ṣalmu* : pages 78-81, les statues de rois, dont celle de Salmanasar III dans la capitale d'un vaincu ; page 85, le roi « image même de Bél », dans une lettre, et le prêtre « image de Marduk ».
 - [*DEAPS*, éditions numériques de textes araméens et phéniciens, université d'État de l'Ohio](https://deaps.osu.edu/text_objects/11749), texte de la statue de Tell Fekheriye, lignes 1, 12 et 15 : *dmwtʾ* et *ṣlm* y désignent la statue du roi Hadad-yisʿi.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צֶלֶם : image, statue, figure.
 

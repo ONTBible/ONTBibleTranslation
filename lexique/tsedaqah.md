@@ -4,7 +4,7 @@
 
 *tse-da-QA* — on appuie sur *QA*.
 
-- *ts* : d'un seul geste, comme dans « tsar ».
+- *ts* : d'un seul geste, comme dans « tsar ».
 - *tse* : un *e* très bref, presque avalé.
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *h* : à la fin du mot, il ne s'entend pas.

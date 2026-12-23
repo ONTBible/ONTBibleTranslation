@@ -17,7 +17,7 @@ En hébreu, « j'ai obtenu » se dit *qānīthī* (*qānīthī* / קָנִית
 
 Le verbe *qānāh* (*qānāh* / קָנָה) est large. Il sert pour un champ qu'on achète (*Genèse* 33:19). Il sert aussi pour **YHWH**, qui « s'est acquis » un peuple (*Exode* 15:16), et pour **ʾÉl ʿÈlyōn**, *qonéh* du **shāmayim** et de l'**ʾèřèts** (*Genèse* 14:19). Là, il veut dire à la fois « celui qui a fondé » et « celui à qui cela appartient ».
 
-La fin de la phrase est difficile. « Avec **YHWH** » se comprend d'ordinaire « avec l'aide de **YHWH** », mais la tournure est unique. La Septante écrit : « par **ʾĔlohīm** ».
+La fin de la phrase est difficile. « Avec **YHWH** » se comprend d'ordinaire « avec l'aide de **YHWH** », mais la tournure n'a guère de parallèle. La Septante écrit : « par **ʾĔlohīm** ».
 
 ## Le nom d'un forgeron ?
 

@@ -28,7 +28,7 @@ Imagine le silence qui suit. Cinq mois sur l'eau, puis un choc sourd sous la coq
 
 ## Le pays, plus tard
 
-Le nom revient trois fois. Les fils du roi d'Assyrie Sennachérib tuent leur père, puis « *ils s'enfuirent au pays d'ʾĂřāřāt* » (*2 Rois* 19:37 ; *Ésaïe* 37:38). Se réfugier chez le vieux rival, c'était bien choisi. Et *Jérémie* 51:27 appelle ce royaume, avec d'autres, à marcher contre [[Bāvèl]].
+Le nom revient trois fois. Les fils du roi d'Assyrie Sanḥéřīv tuent leur père, puis « *ils s'enfuirent au pays d'ʾĂřāřāt* » (*2 Rois* 19:37 ; *Ésaïe* 37:38). Se réfugier chez le vieux rival, c'était bien choisi. Et *Jérémie* 51:27 appelle ce royaume, avec d'autres, à marcher contre [[Bāvèl]].
 
 ## Voir aussi
 

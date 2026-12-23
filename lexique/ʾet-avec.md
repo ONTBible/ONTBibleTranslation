@@ -15,7 +15,7 @@ Quand on sort de l'arche, le texte compte ainsi la famille : « [[Noaḥ]] *sor
 
 ## Marcher avec ʾĔlohīm
 
-Voici le verset où ce petit mot porte tout : « [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] *marcha ==avec==* l' **ʾĔlohīm** » (Genèse 5:22, puis 5:24).
+Voici le verset où ce petit mot porte tout : « [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] *marcha ==avec==* l'**ʾĔlohīm** » (Genèse 5:22, puis 5:24).
 
 Le texte aurait pu dire « devant ». Il le dit pour [[ʾAvřām]] : « *Marche ==devant== moi* » (17:1). Il aurait pu dire « derrière », comme on suit un maître. ==Avec== : deux qui vont du même pas.
 

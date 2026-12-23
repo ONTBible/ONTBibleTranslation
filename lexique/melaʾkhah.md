@@ -17,7 +17,7 @@
 
 ## Le chantier de la tente
 
-Le mot revient en foule dans l'Exode, quand on fabrique la tente du désert. L'artisan principal, Bətsalʾél, est rempli de **ḥokhmāh**, de *təvūnāh*, de **daʿath** « *et de toute* məlāʾkhāh » (Exode 31:3). Il taille, il coule l'or, il brode des **kəřuvīm** sur les tentures.
+Le mot revient en foule dans l'Exode, quand on fabrique la tente du désert. L'artisan principal, Bətsalʾél, est rempli de **ḥokhmāh**, de *təvūnāh*, de **daʿath** « *et de toute* məlāʾkhāh » (Exode 31:3). Il taille, il coule l'or, et l'on tisse des **kəřuvīm** dans les tentures (Exode 36:8).
 
 Et à la fin, la phrase de la Genèse est redite : « *et* [[Mosheh|Moshèh]] **kālāh** *la* məlāʾkhāh » (Exode 40:33). Le monde et la tente s'achèvent avec les mêmes mots. L'ONT lit donc le septième jour comme celui d'un bâtisseur dont la demeure est prête.
 

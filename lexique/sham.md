@@ -4,7 +4,7 @@
 
 *SHAM* — une seule syllabe.
 
-- *sh* : le « ch » de « chat ».
+- *sh* : le « ch » de « chat ».
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
 ## Ce que le mot dit

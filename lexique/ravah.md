@@ -8,46 +8,55 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Devenir nombreux
+## Le mot des familles nombreuses
 
-À la forme simple, le verbe dit qu'une chose ==devient nombreuse== ; à la forme causative, qu'on ==la rend nombreuse==. C'est une affaire de quantité, et il n'y a rien de caché dessous.
+« *Portez du fruit et devenez nombreux !* » (*Genèse* 1:22) C'est la première parole de la Bible adressée à des vivants. Elle s'adresse aux bêtes de la mer.
 
-Ce qui vaut la peine est ce que le corpus en fait.
+*Řāvāh* (רָבָה) veut dire ==devenir nombreux, devenir grand==. Une autre forme du verbe veut dire ==rendre nombreux==. Il n'y a rien de caché dessous : c'est une affaire de nombre.
 
-## La dotation
+## Avant et après les eaux
 
-Cinq fois dans *Genèse* 1-19, ce verbe paraît dans la formule qui dote un vivant de sa capacité : *pəřū ū-řəvū* — ==soyez féconds, multipliez-vous==.
+La formule *pəřū ū-řəvū*, « *portez du fruit, devenez nombreux* », revient cinq fois au début de la *Genèse*.
 
-    Genèse 1:22    aux grouillements des eaux et aux créatures ailées
-    Genèse 1:28    à l'humain
-    Genèse 8:17    à tout ce qui sort de l'arche
-    Genèse 9:1     à Noaḥ et à ses fils
-    Genèse 9:7     deux fois dans le même verset
+- *Genèse* 1:22 : aux bêtes des eaux et aux oiseaux.
+- *Genèse* 1:28 : aux humains.
+- *Genèse* 8:17 : aux bêtes qui sortent de l'arche.
+- *Genèse* 9:1 : à [[Noaḥ]] et à ses fils.
+- *Genèse* 9:7 : à eux encore.
 
-Un espace ordonné n'est pas achevé tant qu'il est vide. Le verbe est ==l'instrument du remplissage== : ce qui est doté ne reçoit pas un bien, il reçoit ==la capacité de faire nombre==. Et note où les cinq tombent : deux au premier jour du monde, trois ==juste après les eaux==. La même parole, dite deux fois, de part et d'autre du **mabbūl**.
+Deux fois au commencement, trois fois après le **mabbūl**. ==Le monde recommence avec les mots du premier jour où il y eut des vivants.==
 
-## Le même verbe, retourné
+## Quand ce sont les eaux qui deviennent nombreuses
 
-Entre les deux, il y a *Genèse* 7:17-18, et c'est le cœur de cette fiche.
+Entre les deux, il y a les grandes eaux. Et le texte écrit : *wa-yiřbū ha-mayim*, « *les eaux devinrent nombreuses* », deux fois de suite (*Genèse* 7:17-18).
 
-Les eaux montent, et le texte écrit *wa-yiřbū ha-mayim* — ==les eaux se multiplièrent==. Le verbe est ==celui de la dotation==, mot pour mot, forme pour forme.
+C'est le même verbe. ==Ce n'est plus la vie qui remplit la terre, c'est l'eau.== Le texte ne fait pas de remarque. L'ONT y entend un retournement : le mot qui avait peuplé le monde sert maintenant à le vider.
 
-Arrête-toi là-dessus. Le corpus avait à sa disposition tout un vocabulaire de violence — la brutalité, l'écrasement, la ruine. Il n'en emploie aucun pour dire ce que font les eaux. Il emploie ==le verbe de la bénédiction==.
+## « Multiplier, je multiplierai »
 
-Ce qui détruit le monde n'est pas une force étrangère venue du dehors : ==c'est le monde qui fait, sans mesure et sans habitant à remplir, exactement ce qui lui avait été dit de faire==. La dé-création n'invente rien ; elle reprend les mots de la création et les laisse tourner à vide.
+L'hébreu peut doubler un verbe pour appuyer : *hařbāh ʾařbèh*, « multiplier, je multiplierai ». Cette tournure se trouve trois fois dans la *Genèse*, et c'est chaque fois une parole venue d'en haut.
 
-## Multiplier, je multiplierai
+- À [[Ḥawwah|Ḥawwāh]] : sa peine et ses grossesses (3:16).
+- À [[Hagar|Hāgāř]], dans le désert : « *Je multiplierai ta descendance, on ne pourra pas la compter* » (16:10).
+- À [[ʾAvraham|ʾAvřāhām]], sur la montagne : ses descendants seront « *comme les étoiles des* **shāmayim** » (22:17).
 
-Deux fois, la forme causative est redoublée par son propre infinitif nu — *hařbāh ʾařbèh*, l'==infinitif absolu== — et les deux fois, ==c'est dit à une femme, au sujet de ce qui sortira de son corps== :
+La première annonce une peine, les deux autres une promesse. ==La servante chassée reçoit les mêmes mots que le père du peuple.==
 
-    Genèse 3:16    à Ḥawwāh : ce sera son ʿittsāvōn qui sera multiplié
-    Genèse 16:10   à Hāgāř : ce sera son zèřaʿ
+## Un roi a peur
 
-Même construction, même verbe, même personne qui parle à la première personne. Le texte ne commente pas le rapprochement ; ==il se contente de réemployer la formule==, et c'est au lecteur de voir qu'elle a servi deux fois.
+Au début de l'*Exode*, la formule est accomplie : les fils de Yisřāʾél « *portèrent du fruit, foisonnèrent, devinrent nombreux* » (*Exode* 1:7). [[Parʿoh|Pařʿoh]] les regarde et s'inquiète : il faut les arrêter, « *de peur qu'ils ne deviennent nombreux* » (1:10). Il les écrase de travail.
 
-## Ce sur quoi cette fiche repose
+« *Plus on les courbait, plus ils devenaient nombreux* » (1:12). ==Le roi se bat contre un verbe.==
 
-Les 16 emplois de *Genèse* 1-19, relevés sur le témoin, et leur répartition entre la dotation, les eaux et la promesse.
+## Voir aussi
+
+*bāřakh*, bénir, le verbe qui précède la formule. **mabbūl**, les grandes eaux. *zèřaʿ*, la descendance.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le verbe y paraît 229 fois. *Hařbāh ʾařbèh* y est en *Genèse* 3:16, 16:10 et 22:17.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée רָבָה : être ou devenir nombreux, grand ; à la forme causative, rendre nombreux.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la racine רבה : l'akkadien *rabû* et l'arabe *rabā*, grandir, être grand.
 
 ## Formes
 

@@ -13,7 +13,7 @@
 
 ## Une parole, puis la chose
 
-« *Et* **ʾĔlohīm** ʾāmař : *que soit la lumière. Et la lumière fut* » (Genèse 1:3). Entre la parole et la lumière, le texte ne met rien : pas d'outil, pas de geste, pas de délai.
+« Wa-yoʾmèř **ʾĔlohīm** : *que soit la lumière. Et la lumière fut* » (Genèse 1:3). *Wa-yoʾmèř*, c'est notre verbe : « et il dit ». Entre la parole et la lumière, le texte ne met rien : pas d'outil, pas de geste, pas de délai.
 
 Un psaume le résume : « *Car lui, il a dit, et cela fut ; il a ordonné, et cela se tint debout* » (Psaume 33:9).
 

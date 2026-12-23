@@ -5,7 +5,7 @@
 *de-MOUTH* — on appuie sur *MOUTH*.
 
 - *de* : un *e* très bref, presque avalé.
-- *ou* : comme dans « loup ».
+- *ou* : comme dans « loup ».
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
 ## Ce que le mot dit
@@ -24,7 +24,7 @@ Il ne dit pas : j'ai vu un trône. Il dit : cela ressemblait à un trône.
 
 Le mot paraît trois fois dans la Genèse, et toujours pour l'**ʾādām**.
 
-La première fois, **ʾĔlohīm** dit : « *Faisons l'***ʾādām** *en notre* **tsèlèm**, *selon notre* **dəmūth** » (*bə-tsalménū ki-dmūthénū* / בְּצַלְמֵנוּ כִּדְמוּתֵנוּ), Genèse 1:26.
+La première fois, **ʾĔlohīm** dit : « *Faisons l'**ʾādām** en notre* **tsèlèm**, *selon notre* **dəmūth** » (*bə-tsalménū ki-dmūthénū* / בְּצַלְמֵנוּ כִּדְמוּתֵנוּ), Genèse 1:26.
 
 **Tsèlèm** est la statue, l'image dressée. À quoi sert alors le second mot ? Une vraie statue donne un indice. Au IXᵉ siècle avant notre ère environ, un roi nommé Hadad-yisʿi fait graver un texte araméen sur la sienne, à Tell Fekheriye, en Syrie. L'inscription la désigne avec deux mots : *dmwtʾ* et *ṣlm*. ==Ce sont les deux mots de la Genèse, pour une seule statue.== On pouvait donc les employer l'un pour l'autre.
 
@@ -32,7 +32,7 @@ Le verset, lui, les met ensemble, et l'ONT entend la nuance ainsi. **Tsèlèm** 
 
 ## Du père au fils
 
-Quelques pages plus loin, le mot revient deux fois de suite. **ʾĔlohīm** fait l'**ʾādām** « *en* **dəmūth** *d'***ʾĔlohīm** » (Genèse 5:1). Puis l'**ʾādām** a un fils, « *en sa* **dəmūth**, *selon son* **tsèlèm** » (*bi-dmūthō kə-tsalmō* / בִּדְמוּתוֹ כְּצַלְמוֹ), Genèse 5:3.
+Quelques pages plus loin, le mot revient deux fois de suite. **ʾĔlohīm** fait l'**ʾādām** « *en* **dəmūth** *d'**ʾĔlohīm*** » (Genèse 5:1). Puis l'**ʾādām** a un fils, « *en sa* **dəmūth**, *selon son* **tsèlèm** » (*bi-dmūthō kə-tsalmō* / בִּדְמוּתוֹ כְּצַלְמוֹ), Genèse 5:3.
 
 Les deux mots ont échangé leur place. ==Ce qui a été donné au premier passe au suivant==, et l'on comprend tout de suite de quelle ressemblance il s'agit : celle d'un enfant et de son père.
 

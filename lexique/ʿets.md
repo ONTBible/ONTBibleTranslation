@@ -5,7 +5,7 @@
 *ʿÉTS* — une seule syllabe.
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
-- *ts* : d'un seul geste, comme dans « tsar ».
+- *ts* : d'un seul geste, comme dans « tsar ».
 
 ## Un seul mot pour l'arbre et pour le bois
 

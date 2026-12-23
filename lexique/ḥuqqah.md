@@ -26,7 +26,7 @@ Le plus souvent, ce sont les règles du service : la Pèsaḥ, le jour de l'expi
 
 Mais le ciel aussi a les siennes. **YHWH** demande à ʾIyyōv : « *connais-tu les* ḥuqqōth *du ciel ?* » (Job 38:33). Chez Yiřməyāhū, ce sont celles de la lune et des étoiles (Jérémie 31:35). Le même mot règle la course des astres et les gestes du sanctuaire.
 
-Et les autres peuples ont leurs *ḥuqqōth* à eux, qu'Yisřāʾél ne doit pas suivre (Lévitique 18:3). Le mot ne juge donc pas ce qui est gravé. Il dit seulement que ==c'est établi==.
+Et les autres peuples ont leurs *ḥuqqōth* à eux, que Yisřāʾél ne doit pas suivre (Lévitique 18:3). Le mot ne juge donc pas ce qui est gravé. Il dit seulement que ==c'est établi==.
 
 ## Son jumeau, ḥoq
 

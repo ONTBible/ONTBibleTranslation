@@ -10,19 +10,30 @@
 
 ## Le shém
 
-(*Shūř* / שׁוּר) — d'une racine qui dit ==le mur==, la muraille : peut-être la ligne de fortifications qui fermait la frontière orientale de [[Mitsřayim]].
+(*Shūř* / שׁוּר). Un nom commun *shūř* veut dire ==le mur==. On a donc pensé à une ligne de forts qui fermait l'Égypte du côté du désert.
 
-## Ce que le corpus en fait
+Une telle ligne a existé. Dans un vieux conte égyptien, Sinouhé s'enfuit et arrive aux « *Murs du Prince* », bâtis pour arrêter les gens du désert. Il se cache dans un buisson, de peur que le garde ne le voie. ==Était-ce Shūř ?== Peut-être. Rien ne le prouve.
 
-C'est ==la route du retour==, et c'est ce qui rend la scène poignante. Quand [[Hāgāř]] s'enfuit, le **malʾākh** la trouve ==près d'une source, sur le chemin de Shūř== — c'est-à-dire ==sur la route de [[Mitsřayim]]==, le pays dont elle vient. Elle ne fuit donc pas au hasard : elle rentre chez elle. Et quand le **malʾākh** lui demande d'où elle vient et où elle va, ==elle ne répond qu'à la première question== : « *je fuis devant [[Sarai|Sāřay]] ma maîtresse* ».
+## La route du retour
 
-Le corpus ne commente pas ce silence. Il enregistre qu'une femme sait ce qu'elle quitte et ne sait pas ce qui l'attend.
+[[Hāgāř]] est de [[Mitsřayim]]. Maltraitée par [[Sarai|Sāřay]], elle s'enfuit, enceinte. Le **malʾākh** de **YHWH** la trouve près d'une source, « *sur le chemin de Shūř* » (*Genèse* 16:7). Regarde la carte : ==c'est la route de chez elle.==
+
+Il lui pose deux questions : « *d'où viens-tu, et où vas-tu ?* » Elle ne répond qu'à la première : « *je fuis devant [[Sarai|Sāřay]] ma maîtresse* » (16:8). ==Elle sait ce qu'elle quitte. Elle ne dit pas où elle va.==
+
+Plus tard, [[ʾAvřāhām]] campera « *entre [[Qādésh]] et Shūř* » (20:1), et les fils de [[Yishmāʿéʾl]] s'étendront jusque-là (25:18). Quand le peuple sortira de [[Mitsřayim]], c'est dans ce désert qu'il entrera d'abord : ==trois jours de marche, sans trouver d'eau== (*Exode* 15:22).
 
 ## Voir aussi
 
-Qui y passe : [[Hāgāř]], sur le chemin de [[Mitsřayim]].
+Qui passe par là : [[Hāgāř]].
 
-Ce qui s'y trouve : le puits de [[Beʾer-laḥai-roʾi|Bəʾéř laḥay řoʾī]].
+Le puits de cette route : [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay řoʾī]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, compté : le lieu y paraît six fois. En *Genèse* 25:18, il est « *en face de Mitsřayim* ».
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שׁוּר : le mur, et le lieu.
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 287 : la ligne de forts, une hypothèse donnée avec un doute.
+- [*Le conte de Sinouhé*](https://web.archive.org/web/2020/https://www.ucl.ac.uk/museums-static/digitalegypt/literature/sanehat/text.html), University College de Londres, traduction anglaise : les Murs du Prince et leur garde.
 
 ## Source
 

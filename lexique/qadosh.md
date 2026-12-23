@@ -5,7 +5,7 @@
 *qa-DOSH* — on appuie sur *DOSH*.
 
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
-- *sh* : le « ch » de « chat ».
+- *sh* : le « ch » de « chat ».
 
 ## Une chambre sur le toit
 

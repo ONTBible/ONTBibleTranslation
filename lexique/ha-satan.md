@@ -5,7 +5,7 @@
 *ha-sa-TAN* — on appuie sur *TAN*.
 
 - *h* : un vrai souffle, comme dans l'anglais *house*.
-- *s* : celui de « sac », même entre deux voyelles.
+- *s* : celui de « sac », même entre deux voyelles.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
 ## Une séance du conseil

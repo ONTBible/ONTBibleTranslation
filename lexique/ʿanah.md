@@ -7,31 +7,56 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Ce que le mot dit
+## Courber quelqu'un
 
-Un homme dort. Le soleil vient de se coucher, un sommeil lourd est tombé sur lui, et avec le sommeil une obscurité qui pèse. C'est dans ce noir-là qu'une phrase lui est donnée, et elle ne parle pas de lui : elle parle de ceux qui viendront après lui. Ils seront étrangers dans un pays qui n'est pas le leur, ils serviront, et ==on les **ʿānāh**era== — quatre cents ans. [[ʾAvřām]] n'a pas encore d'enfant. Il dort, et on lui annonce le dos de sa descendance.
+Le soleil se couche, et un sommeil lourd tombe sur [[ʾAvřām]]. Dans le noir, une parole lui annonce ce qui attend ses enfants. Ils seront étrangers dans un pays qui n'est pas à eux, ils serviront, « *et on les courbera, quatre cents ans* » (*wə-ʿinnū ʾothām* / וְעִנּוּ אֹתָם, *Genèse* 15:13).
 
-Voilà le premier emploi du mot dans le corpus, et il faut entendre ce qu'il dit exactement. Pas « ils souffriront ». Pas « ils seront malheureux ». ==**ʿānāh** veut dire courber, faire ployer== — c'est un geste qu'on fait subir à quelqu'un, et qui se voit de dos.
+C'est la première fois que le verbe paraît. **ʿĀnāh** (עָנָה) veut dire ==courber, faire ployer==. On le traduit « opprimer », « humilier », « affliger ». L'hébreu garde l'image d'un dos.
 
-La grammaire le confirme si nettement qu'on peut la compter. Sur les quatre-vingts emplois du témoin, ==cinquante-huit sont au piel==, la forme intensive active : quelqu'un courbe quelqu'un. Six seulement sont au hitpael, la forme où l'on s'applique à soi-même ce que le verbe fait. ==Le mot n'est donc pas d'abord un état, c'est un acte==, et il a presque toujours un auteur et une victime.
+Et ce dos a été plié par quelqu'un. ==Cinquante-huit emplois sur quatre-vingts== sont à une forme du verbe qui dit une action faite à un autre. On ne « souffre » pas, dans ce mot. On fait souffrir.
 
-Ce qui suit dans le récit est ce qu'on attendrait le moins. Un seul chapitre plus loin, le verbe reparaît — et ce n'est pas [[Mitsřayim]] qui l'accomplit. C'est la maison de celui qui dormait. Une **shifḥāh** est enceinte, sa maîtresse se trouve allégée à ses yeux, et l'**ʾīsh** répond : « *elle est dans ta main, fais-lui ce qui est **tōv** à tes yeux* ». Alors le texte écrit le mot : *wa-təʿannèhā* — ==et [[Sarai|Sāřay]] la courba==, et [[Hāgāř]] s'enfuit devant sa face.
+## Un mot de roi
 
-Mets les deux phrases côte à côte. Le verbe annoncé contre la semence de [[ʾAvřām]] ==par des gens de [[Mitsřayim]]== est accompli par la maison de [[ʾAvřām]] ==sur une femme de [[Mitsřayim]]==, avant qu'un seul de ses descendants ait posé le pied là-bas. Le texte ne commente pas le rapprochement ; il se contente de poser les deux verbes à un chapitre d'écart et de laisser le lecteur les reconnaître.
+Un voisin de Yisřāʾél l'a fait graver dans la pierre. Vers 840 avant notre ère, Méshaʿ, roi de Moab, dresse une stèle de basalte. Il y raconte que ʿOmrī, roi de Yisřāʾél, avait « *courbé Moab pendant de longs jours* ». ==C'est notre verbe==, dans une langue sœur de l'hébreu. Cette fois, c'est Yisřāʾél qui courbe.
 
-Et le mot revient une troisième fois dans la même scène, retourné. Le **malʾākh** trouve la fugitive près d'une source et lui dit de rentrer — *wə-hithʿannī taḥath yādèhā*, ==courbe-toi sous ses mains==. Cette fois la forme est le hitpael : elle n'est plus courbée, ==elle se courbe==. C'est le même geste, et ce n'est plus le même verbe, parce que ce n'est plus le même sujet qui l'accomplit. La langue tient les deux dans un seul mot ; le français en aurait fabriqué deux.
+## La maison du dormeur
 
-Puis la phrase du dormeur arrive à échéance. Des chefs de corvée sont établis sur un peuple, *ləmaʿan ʿannothō bə-sivlothām* — ==afin de le courber sous leurs charges== —, et il bâtit des villes-magasins pour [[Pařʿoh]]. Le verset suivant ajoute ce qui est peut-être la chose la plus étrange du corpus sur ce mot : ==plus on le courbait, plus il se multipliait et se répandait==. La charge qui devait réduire produit le contraire de ce qu'elle vise.
+Un seul chapitre après l'annonce du sommeil, le verbe revient, et ce n'est pas [[Mitsřayim]] qui agit. [[Hāgāř]], la **shifḥāh** égyptienne de [[Sarai|Sāřay]], est enceinte d'[[ʾAvřām]]. Il laisse sa femme libre d'en faire ce qu'elle veut, « *et [[Sarai|Sāřay]] la courba* », et [[Hāgāř]] s'enfuit (*Genèse* 16:6).
 
-Et le verbe finit par entrer dans le droit. Au [[Sinai|Sīnay]], il est interdit — « *kol ʾalmānāh wə-yāthōm lō təʿannūn* », « *==vous ne courberez aucune veuve ni aucun orphelin==* » —, et l'interdit s'assortit d'une garantie qui reprend mot pour mot ce qui avait été fait pour la **shifḥāh** : « *si tu le courbes, et qu'il crie vers moi, ==entendre, j'entendrai son cri==* ». Ce qui s'était produit une fois pour une femme seule près d'une source devient une clause opposable, valable pour n'importe qui. Le peuple qu'on avait courbé reçoit la loi de ne pas courber.
+Mets les deux phrases côte à côte. ==Des gens de [[Mitsřayim]] courberont les enfants d'[[ʾAvřām]] ; et d'abord, la maison d'[[ʾAvřām]] courbe une femme de [[Mitsřayim]].== Le texte ne le fait pas remarquer. L'ONT le relève, parce que le verbe est le même.
 
-## Un second verbe s'écrit exactement pareil
+Puis un **malʾākh** trouve la fugitive et lui dit : « *retourne vers ta maîtresse, et courbe-toi sous ses mains* » (16:9). Le verbe a changé de forme. ==Elle ne sera plus courbée, elle se courbera.==
 
-Il existe un autre *ʿānāh* dans le corpus, et il veut dire ==répondre, témoigner==. C'est lui qu'on lit quand tout le peuple répond d'une seule voix au pied de la montagne, et c'est de loin le plus fréquent des deux — trois cent quatorze emplois contre quatre-vingts.
+## Plus on le courbait
 
-==Rien ne les distingue à la lettre.== Mêmes consonnes, même apparence, et pourtant ==ce sont deux racines==, que le témoin sépare par son numéro et non par sa graphie. La ressemblance est belle et elle ne prouve rien : une racine partagée n'est pas une intention, et une racine qui n'est même pas partagée encore moins.
+L'annonce arrive à son heure. En [[Mitsřayim]], on met sur le peuple des chefs de corvée « *pour le courber sous leurs charges* » (*Exode* 1:11). Et le verset suivant dit l'inattendu : « *et plus ils le courbaient, plus il se multipliait, et plus il débordait* » (1:12).
 
-C'est écrit ici pour qu'aucune lecture future ne les fonde. Celui qui rencontre ce mot dans le corpus doit d'abord demander ==qui fait quoi à qui== : si quelqu'un est courbé, c'est ce verbe-ci ; si quelqu'un prend la parole après un autre, c'est l'autre.
+## Le mot des violences
+
+Il faut le savoir en lisant : ce verbe dit aussi le viol. Shəkhèm prend Dīnāh, il couche avec elle, « *et il la courba* » (*Genèse* 34:2). ʾAmnōn est plus fort que sa sœur Tāmāř, « *et il la courba* » (*2 Samuel* 13:14). ==Le texte ne nomme pas un désir : il nomme ce qui est fait à quelqu'un.==
+
+## La loi et le jeûne
+
+Le peuple qu'on avait courbé reçoit une défense : « *toute veuve et tout orphelin, vous ne les courberez pas* » (*Exode* 22:21 (22:22)). La suite est une promesse et un avertissement : « *si tu le courbes et qu'il crie vers moi, entendre, j'entendrai son cri* » (22:22 (22:23)).
+
+Au jour des Expiations, le verbe se retourne vers soi. Chacun doit « *courber sa **nèfèsh*** » (*Lévitique* 16:29), et l'on comprend d'ordinaire : jeûner. ==La faim que d'autres imposent, on se l'impose un jour par an.==
+
+Et le désert lui-même est dit avec ce mot. **YHWH** a mené son peuple quarante ans « *pour te courber, pour t'éprouver, pour connaître ce qui était dans ton **lévāv*** » (*Deutéronome* 8:2).
+
+## Un autre verbe s'écrit pareil
+
+*ʿĀnāh* veut dire aussi « répondre », et celui-là est quatre fois plus fréquent. Les lettres sont les mêmes. ==Ce sont pourtant deux mots différents==, et les dictionnaires les séparent. Pour savoir lequel tu lis, demande qui fait quoi : si l'un parle après l'autre, il répond ; si l'un pèse sur l'autre, il courbe.
+
+## Voir aussi
+
+**ʿānī**, celui que l'on a courbé. **ʿŏnī**, la charge qui courbe. **ʿānāw**, celui qui se tient courbé. **ʿănāwāh**, cette manière de se tenir.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 80 emplois, dont 27 dans la Torah. « Répondre » en compte 314.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à la troisième entrée עָנָה : « être courbé, affligé ». Ils séparent quatre verbes écrits de la même façon, et citent la stèle de Méshaʿ.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la quatrième entrée ענה. Il compare l'arabe *ʿanā*, « être abaissé, soumis ».
+- [La stèle de Méshaʿ](https://en.wikipedia.org/wiki/Mesha_Stele), lignes 5 et 6, conservée au Louvre : texte moabite et traduction.
 
 ## Formes
 

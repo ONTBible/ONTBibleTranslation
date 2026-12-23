@@ -29,7 +29,7 @@ On connaît surtout Tařshīsh par ses cargaisons. *Jérémie* 10:9 parle de l'a
 
 Yōnāh reçoit un ordre : va à [[Ninweh|Nīnəwéh]]. C'est à l'orient, par la terre. Il descend au port et prend un bateau pour Tařshīsh, à l'occident, par la mer.
 
-Le verset répète le nom trois fois, et dit deux fois la vraie raison : « *loin de devant **YHWH*** » (*Jonas* 1:3). ==Il ne va pas quelque part. Il s'en va.==
+Le verset répète le nom trois fois, et dit deux fois la vraie raison : « *loin de devant* **YHWH** » (*Jonas* 1:3). ==Il ne va pas quelque part. Il s'en va.==
 
 Plus tard, il avoue pourquoi. Il savait que **YHWH** est plein de **ḥèsèd**, et qu'il pardonnerait à la ville (*Jonas* 4:2). Le port le plus lointain du monde n'était pas assez loin.
 

@@ -41,7 +41,7 @@ Quand le nombre s'accroche à ce qu'il compte, *ḥămishshāh* devient *ḥăm�
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 344 fois. Nous avons regardé tous les cas où la chose comptée vient juste après et où son genre est clair.
-- [Wilhelm Gesenius et Emil Kautzsch, *Hebrew Grammar*, traduction d'Arthur Cowley, 1909](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/97._Numerals._%28a%29_Cardinal_Numbers), chapitre 97. Il donne la règle, les formes et les deux explications ; la seconde est celle de Hermann Reckendorf, en 1898, et il la préfère.
+- [Wilhelm Gesenius et Emil Kautzsch, *Hebrew Grammar*, traduction d'Arthur Cowley, 1910](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/97._Numerals._%28a%29_Cardinal_Numbers), chapitre 97. Il donne la règle, les formes et les deux explications ; la seconde est celle de Hermann Reckendorf, en 1898, et il la préfère.
 
 ## Formes
 

@@ -4,7 +4,7 @@
 
 *DÈ-vèq* — on appuie sur *DÈ*.
 
-- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
 ## Ce que le mot dit

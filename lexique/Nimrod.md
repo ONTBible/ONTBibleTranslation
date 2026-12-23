@@ -5,7 +5,7 @@
 *nim-ŘOD* — on appuie sur *ŘOD*.
 
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *d* : il s'entend, même à la fin du mot.
 
 ## Le shém

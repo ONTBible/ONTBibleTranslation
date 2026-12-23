@@ -6,19 +6,48 @@
 
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Ce que le mot dit
+## Le roi qui parlait des lézards
 
-Le verbe *řāmas* dit ==se mouvoir au ras du sol== — ramper, grouiller, glisser. Le ==řèmès== (*řèmès* / רֶמֶשׂ) est ce qui se déplace ainsi : non pas une espèce, mais ==une manière d'occuper l'espace==.
+Le roi Shəlomoh était célèbre pour sa **ḥokhmāh**. On venait de loin pour l'entendre. De quoi parlait-il ? Des arbres, du grand cèdre jusqu'à la petite plante qui sort d'un mur. Et « *des bêtes, des oiseaux, du* řèmès *et des poissons* » (*1 Rois* 5:13 ; 4:33).
 
-C'est ce qu'il faut tenir pour lire les listes du sixième jour sans les prendre pour de la zoologie approximative. Le texte range le vivant terrestre en trois selon son rapport à l'espace habité : la **bəhémāh** qu'on mène, la **ḥayyāh** du dehors qu'on ne mène pas, et le ==řèmès== — ce qui circule ==en dessous==, entre les pieds, dans les interstices.
+*Řèmès* (רֶמֶשׂ), c'est ==ce qui se déplace près du sol==. Le mot vient du verbe *řāmas*, ramper, remuer, se glisser. Le lézard, la souris, le scarabée. ==Ce n'est pas une espèce, c'est une façon de bouger.==
 
-Aucun mépris là-dedans. Le ==řèmès== reçoit le même traitement que les autres : il est fait selon son espèce, et **ʾĔlohīm** examine et constate que c'est **tōv**. Ajusté à sa destination, comme le reste.
+## Trois sortes de bêtes
 
-Le même verbe sert pour les eaux, avec une nuance que la traduction perd : ce qui *řāmas* dans les eaux, c'est le grouillement — et le corpus a pour cela un mot voisin, le **shèřèts**, le foisonnement dense du milieu aquatique. Deux mots pour deux façons de remplir un domaine par le nombre plutôt que par la taille.
+Le sixième jour, la terre fait sortir les bêtes, et le texte les range en trois (*Genèse* 1:24-25).
 
-Le ==řèmès== entre dans l'arche, il entre dans la **Bəřīth** d'après les eaux, il est nommé quand la nourriture est distribuée. Il n'est jamais oublié dans les énumérations, et cette insistance dit quelque chose : ==le domaine terrestre est peuplé jusqu'en bas==, et ce qui circule au ras du sol tient sa place dans l'ordre au même titre que ce qui marche debout.
+- *bəhémāh*, le bétail et les grandes bêtes ;
+- *ḥayyāh*, les bêtes sauvages ;
+- *řèmès*, ce qui remue au ras du sol.
 
-Une seule fois le mot prendra une autre couleur — quand un **nāvīʾ** verra sur les murs d'un temple des figures de ==řèmès== qu'on y adore. Ce n'est pas la bête qui est en cause, c'est le renversement : ce qui était en dessous mis au-dessus.
+Et **ʾĔlohīm** vit que c'était **tōv**. ==Le lézard passe le même examen que le lion.==
+
+## Un mot qui s'élargit
+
+Le *řèmès* n'est pas toujours petit, ni toujours au sol. Dans la mer, un psaume le voit partout : « *là, le* řèmès *sans nombre, bêtes petites et grandes* » (*Psaumes* 104:25). La nuit, ce sont les bêtes de la forêt qui *řāmas* (104:20).
+
+Après les eaux, le mot couvre tous les animaux. **ʾĔlohīm** dit à [[Noaḥ]] : « *Tout* řèmès *qui vit sera pour vous une nourriture* » (*Genèse* 9:3). Au commencement, il recevait sa nourriture avec les hommes, et c'était de l'herbe (1:30). ==Maintenant, il en est une.==
+
+## Sur un mur, dans la nuit
+
+Yəḥèzqéʾl est emmené en vision dans le temple. On lui fait percer un mur. Derrière, il fait sombre, et des anciens brûlent de l'encens. Tout autour, gravées sur la paroi, « *toutes sortes d'images de* řèmès *et de bêtes* » (*Ézéchiel* 8:10-12).
+
+Ce ne sont pas les bêtes qui font horreur. ==C'est qu'on se cache pour les adorer.==
+
+## Même les petits
+
+Un jour, dit **YHWH** chez Osée, je couperai pour eux une **bəřīth** « *avec la bête des champs, avec l'oiseau des* **shāmayim** *et le* řèmès *de l'* **ʾădāmāh** ». L'arc et l'épée seront brisés, et l'on dormira tranquille (*Osée* 2:20 ; 2:18).
+
+==Pour que la paix soit entière, il faut que même le ras du sol y entre.==
+
+## Voir aussi
+
+*bəhémāh* et *ḥayyāh*, les deux autres sortes de bêtes. *shèřèts*, ce qui grouille, dans les eaux d'abord. **tōv**, le jugement porté sur tous.
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le nom y paraît 17 fois, dont dix dans la *Genèse* ; le verbe, 17 fois aussi.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée רֶמֶשׂ : ce qui rampe, ce qui remue ; les bêtes de la mer en *Psaumes* 104:25 ; tous les animaux en *Genèse* 9:3. À l'entrée רָמַשׂ : ramper, se mouvoir légèrement.
 
 ## Source
 

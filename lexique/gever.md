@@ -4,9 +4,9 @@
 
 *GÈ-vèř* — on appuie sur *GÈ*.
 
-- *g* : toujours dur, comme dans « gare ».
-- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *g* : toujours dur, comme dans « gare ».
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
 ## Ceux qu'on laisse partir
 
@@ -38,7 +38,7 @@ Puis **YHWH** lui répond du milieu de la tempête, et reprend le mot : « *Cei
 
 Deux phrases de Jérémie sont bâties sur le même modèle, à deux versets d'écart.
 
-« *Maudit le* **gèvèř** *qui met sa confiance en l'***ʾādām** » (*ʾāřūř ha-gèvèř* / אָרוּר הַגֶּבֶר), Jérémie 17:5.
+« *Maudit le* **gèvèř** *qui met sa confiance en l'**ʾādām*** » (*ʾāřūř ha-gèvèř* / אָרוּר הַגֶּבֶר), Jérémie 17:5.
 
 « *Doté le* **gèvèř** *qui met sa confiance en* **YHWH** » (*bāřūkh ha-gèvèř* / בָּרוּךְ הַגֶּבֶר), Jérémie 17:7.
 

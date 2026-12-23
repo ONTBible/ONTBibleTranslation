@@ -4,7 +4,7 @@
 
 *TSÈ-dèq* — on appuie sur *TSÈ*.
 
-- *ts* : d'un seul geste, comme dans « tsar ».
+- *ts* : d'un seul geste, comme dans « tsar ».
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
 ## La balance du marché

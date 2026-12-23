@@ -4,7 +4,7 @@
 
 *GÉZ* — une seule syllabe.
 
-- *g* : toujours dur, comme dans « gare ».
+- *g* : toujours dur, comme dans « gare ».
 
 ## Ce que le mot dit
 

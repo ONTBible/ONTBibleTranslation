@@ -37,7 +37,7 @@ La première fois, c'est la nuit d'une promesse. [[ʾAvřām]] n'a pas d'enfant.
 
 ## La voix de Yəḥèzqéʾl
 
-Plus des deux tiers des emplois sont dans un seul livre : 217 fois dans *Ézéchiel*. Le plus souvent, le prophète ouvre ainsi : *koh ʾāmař **ʾĂdonāy** **YHWH***, « ainsi parle **ʾĂdonāy** **YHWH** ». La formule y revient 123 fois.
+Plus des deux tiers des emplois sont dans un seul livre : 217 fois dans *Ézéchiel*. Le plus souvent, le prophète ouvre ainsi : *koh ʾāmař **ʾĂdonāy** **YHWH***, « ainsi parle **ʾĂdonāy** **YHWH** ». La formule y revient 122 fois.
 
 ## Voir aussi
 

@@ -13,19 +13,32 @@
 
 ## Le shém
 
-(*Řəḥovoth ʿīř* / רְחֹבֹת עִיר). Littéralement ==les larges rues de la ville== — *řəḥovōth* étant les places, les espaces ouverts où l'on se rassemble. Ce n'est peut-être pas un nom propre au sens strict : ==peut-être un quartier ou un faubourg de [[Ninweh|Nīnəwéh]]==, désigné par ce qu'il est.
+(*Řəḥovoth ʿīř* / רְחֹבֹת עִיר) veut dire, mot à mot, ==« les places de la ville »==. Une *řəḥōv* est un grand espace ouvert, souvent près de la porte. On s'y réunit, on y discute, les enfants y jouent (*Zacharie* 8:5).
 
-## Ce que le corpus en fait
+Est-ce vraiment le nom d'une ville ? On en discute. Aucun texte assyrien ne connaît une ville qui s'appelle ainsi. Mais les Assyriens avaient le même mot, *rebītu*, « la place, la grande rue ». Et ils parlent de la *rebīt Ninua*, « les places de Ninive ».
 
-Le corpus ne le reprend pas ailleurs, et son statut reste ouvert — ville ou quartier, l'hébreu ne tranche pas et l'ONT non plus.
+## La rue du triomphe
 
-Ce qu'il apporte à la liste est ==une texture urbaine==. [[Nimřod]] ne fonde pas des noms abstraits : le texte donne ==les places== d'une ville, ce qui suppose des rues, des marchés, une foule.
+L'une de ces inscriptions fait frissonner. Le roi Assarhaddon raconte qu'il a traversé la grande rue de Ninive avec des chanteurs et des harpes. Au cou des nobles vaincus, il avait pendu les têtes de leurs rois.
 
-Le premier *mamlākhāh* du corpus a donc ==des faubourgs==. C'est un détail, et c'est ce qui le rend réel.
+Des savants pensent donc que *Genèse* 10:11 parle d'un quartier de [[Ninweh|Nīnəwéh]]. D'autres hésitent : pourquoi compter un quartier parmi les grandes fondations ? ==Le texte pose le nom entre [[Ninweh|Nīnəwéh]] et [[Kelaḥ|Kèlaḥ]], et ne dit rien de plus.==
+
+## D'autres places
+
+Le même mot nomme aussi un puits. Les bergers se disputaient chaque trou d'eau, et [[Yitsḥaq|Yitsḥāq]] en creusait un nouveau plus loin. Au troisième, plus de dispute. Il l'appelle *Řəḥovōth* : « *car maintenant **YHWH** nous a mis au large* » (*Genèse* 26:22).
 
 ## Voir aussi
 
-Ce qu'il complète : [[Ninweh|Nīnəwéh]], [[Kèlaḥ]], dans [[ʾAssur|ʾAshshūř]] — fondées par [[Nimřod]].
+Les villes nommées avec elle : [[Ninweh|Nīnəwéh]], [[Kelaḥ|Kèlaḥ]] et [[Resen|Řèsèn]], en [[ʾAssur|ʾAshshūř]].
+
+Le bâtisseur, dans l'une des deux lectures : [[Nimrod|Nimřod]].
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Ce nom double n'y paraît qu'une fois, en *Genèse* 10:11.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée רְחוֹב : la place, près de la porte, et ce qu'on y faisait.
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume R, 1999, page 320, à l'entrée *rebītu* : *rebīt Ninua* chez Sargon et chez Assarhaddon, avec le récit du défilé.
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/R/rehoboth-ir.html), éd. James Orr, 1939, à l'article « Rehoboth-Ir » : le rapprochement avec Ninive, et ses difficultés.
 
 ## Source
 

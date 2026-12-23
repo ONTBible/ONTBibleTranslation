@@ -30,7 +30,7 @@ On s'étonne parfois que poissons et oiseaux soient du même jour. Regarde le pl
 
 ## L'oiseau de Noaḥ, et le ciel vide
 
-Quand [[Noaḥ]] sort de la **tévāh**, il prend « *de toute bête **təhōřāh** et de tout ʿōf **tāhōř*** », et il fait monter des **ʿolōth** sur l'autel (*Genèse* 8:20). Le *ʿōf* a traversé les eaux avec lui, et il est de la première offrande.
+Quand [[Noaḥ]] sort de la **tévāh**, il prend « *de toute bête **təhōřāh** et de tout ʿōf **tāhōř*** », et il fait monter des **ʿolōth** sur l'autel (*Genèse* 8:20). Le *ʿōf* a traversé les eaux avec lui, et il est de la première **ʿolāh** du récit.
 
 Bien plus tard, Yiřməyāhū voit son pays dévasté comme un monde qu'on défait. La terre est redevenue *thohū wā-vohū*, les cieux n'ont plus de lumière. Et il ajoute : « *je regardai, et voici, plus d'**ʾādām**, et tout le ʿōf des **shāmayim** s'était enfui* » (*Jérémie* 4:25). ==Un ciel sans rien qui vole : le cinquième jour est effacé.==
 
