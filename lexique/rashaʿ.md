@@ -56,6 +56,10 @@ L'ONT garde cette image du chemin. ==Le **řāshāʿ** est un homme qui marche d
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée רָשָׁע : le plus souvent, celui qui est coupable d'un crime et mérite une peine ; le contraire de צַדִּיק ; et aussi le méchant, l'ennemi de Dieu.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée רשׁע : méchant ; coupable.
 
+## Formes
+
+řəshāʿīm · reshaʿim
+
 ## Source
 
 7563 · רָשָׁע

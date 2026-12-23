@@ -41,7 +41,7 @@ Sur la terre sèche, il bâtit un autel, ==le premier dont parle la *Genèse*==.
 
 ## La vigne
 
-L'histoire ne s'arrête pas sur cette belle image. Noaḥ plante une vigne, il boit, il s'enivre, et il se découvre dans sa tente. À son réveil, il prononce une parole dure sur son petit-fils : « *ʾāřūř [[Kənaʿan]]* » (*Genèse* 9:25).
+L'histoire ne s'arrête pas sur cette belle image. Noaḥ plante une vigne, il boit, il s'enivre, et il se découvre dans sa tente. À son réveil, il prononce une parole dure sur son petit-fils : « *ʾāřūř [[Kenaʿan|Kənaʿan]]* » (*Genèse* 9:25).
 
 Certains pensent que le vin est justement la consolation annoncée par son père, celle qui vient du sol. C'est possible. ==Le texte pose l'homme du repos et l'homme ivre l'un à côté de l'autre, et ne le juge pas.==
 

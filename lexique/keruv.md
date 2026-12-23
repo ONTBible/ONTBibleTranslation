@@ -54,7 +54,7 @@ On ne le sait pas avec certitude. Le rapprochement le plus suivi est avec l'assy
 
 ## Formes
 
-keruvim · kəřuvīm
+keruvim · kəřuvīm · kəřūv
 
 ## Source
 

@@ -33,7 +33,7 @@ D'autres le passeront. [[ʾÉliyyāhū]] frappe l'eau de son manteau, et elle s'
 
 La plaine que [[Lōt]] choisit : [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]].
 
-La ville qu'on trouve après l'avoir passé : [[Yəřīḥō]].
+La ville qu'on trouve après l'avoir passé : [[Yeriḥo|Yəřīḥō]].
 
 ## D'où nous le savons
 

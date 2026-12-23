@@ -47,7 +47,7 @@ Il n'est pas mort, on l'a vu monter. Alors on l'attend. Les derniers mots des **
 
 ## Voir aussi
 
-**řūaḥ**, ce qui passe de lui à ʾĔlīshāʿ. **ʾÉl** et **YHWH**, qui sont dans son nom. **nāvīʾ**, ce qu'il est. Le [[Yařdén]], qu'il ouvre avec son manteau. [[Yəřīḥō]], d'où on le regarde partir.
+**řūaḥ**, ce qui passe de lui à ʾĔlīshāʿ. **ʾÉl** et **YHWH**, qui sont dans son nom. **nāvīʾ**, ce qu'il est. Le [[Yařdén]], qu'il ouvre avec son manteau. [[Yeriḥo|Yəřīḥō]], d'où on le regarde partir.
 
 ## D'où nous le savons
 

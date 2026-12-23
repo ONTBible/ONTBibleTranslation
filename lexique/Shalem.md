@@ -17,7 +17,7 @@ C'est la ville de [[Malkī-tsèdèq]], qui vient avec du pain et du vin au-devan
 
 Beaucoup de lecteurs répondent : à Yəřūshālayim. Ils ont une bonne raison, un verset de psaume : « *sa hutte est à Shālém, et sa demeure à Tsiyyōn* » (*Psaumes* 76:3). Les deux moitiés disent la même chose, et Tsiyyōn, c'est Yəřūshālayim. Josèphe le comprenait ainsi, et un rouleau de Qumrân l'écrit en toutes lettres.
 
-D'autres ont regardé plus au septentrion. En *Genèse* 33:18, Yaʿăqov arrive *shālém* à la ville de [[Shəkhèm]]. On traduit en général « sain et sauf ». La vieille traduction grecque, elle, a lu un nom de lieu : « *à Salem, ville de Sichem* ».
+D'autres ont regardé plus au septentrion. En *Genèse* 33:18, Yaʿăqov arrive *shālém* à la ville de [[Shekhem|Shəkhèm]]. On traduit en général « sain et sauf ». La vieille traduction grecque, elle, a lu un nom de lieu : « *à Salem, ville de Sichem* ».
 
 ==La première réponse est la plus suivie. Le récit de la *Genèse* ne l'écrit pas, et l'ONT le laisse dans son silence.==
 

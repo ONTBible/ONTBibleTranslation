@@ -62,7 +62,7 @@ La *gəvīřāh* a un vrai rang. Le roi ʾĀsāʾ le retire à Maʿăkhāh à ca
 
 ## Formes
 
-malkah · ha-malkah · malkat · melakhot
+malkah · ha-malkah · malkat · melakhot · məlākhōth
 
 ## Source
 
