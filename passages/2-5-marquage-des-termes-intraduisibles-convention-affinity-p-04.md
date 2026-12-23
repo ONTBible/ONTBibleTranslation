@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 4. Empreinte de la section : `eb829f9062207de1`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 4. Empreinte de la section : `14c4bd8b05269bec`. Régénérer : `python3 knowledge/decouper.py`.*
 
 ==Passe du 12 septembre 2026== : 45 en forme nue, 29 avec l'article français,
   15 avec le `ha-`. Le personnage de *Toledot Adam ve-Ḥawwah* s'écrivait jusque-là
@@ -162,6 +162,9 @@
   l'étendue sous les Cieux==, et le français doit choisir à chaque verset :
   *eretz Kenaʿan* est un pays, *ha-shamayim veha-ʾeretz* est la totalité. 2504
   emplois — ==l'un des mots les plus fréquents du corpus==.
+  ==Le mot d'or s'écrira *ʾèřèts*==, décision de l'auteur du 23 décembre 2026 :
+  le tsade se rend `ts` ici comme partout, et le `tz` était une exception que
+  rien n'écrivait. La fiche est renommée avec les autres mots d'or.
 - `**ʾadamah**` — intraduisible depuis le 12 septembre 2026 : ==le sol qu'on
   travaille et dont on est fait== (אֲדָמָה). Non « la terre » : c'est ==la glaise
   cultivable==, celle qu'on ouvre et qui rend. ==Même racine qu'**ʾadam**==, et

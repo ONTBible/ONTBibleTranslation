@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 2. Empreinte de la section : `eb829f9062207de1`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 2. Empreinte de la section : `14c4bd8b05269bec`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Liste complète des termes à baliser :**
 - `**ʾElohim**` / `**ʾelohim**`
@@ -9,7 +9,13 @@
   fiche `lexique/YHWH.md`==, avec les objections et les autres reconstructions.
   Décision de l'auteur du 21 décembre 2026. Ni les versets ni les **shemot**
   théophores ne changent.
-- `**Ruaḥ**` / `**ruaḥ**`
+- `**Ruaḥ**` / `**ruaḥ**` — ==l'article suit l'accord que porte le verset==,
+  décision de l'auteur du 23 décembre 2026. L'hébreu accorde ce mot le plus
+  souvent au féminin, parfois au masculin : on lit le verbe ou l'adjectif du
+  verset, et l'on écrit « la » ou « le » d'après lui. *Genèse* 1:2 porte
+  *məřaḥèfèth*, un féminin : « la **Ruaḥ** ». Là où aucun verset n'est en
+  cause, ou quand il ne montre pas l'accord, on écrit « la », le genre
+  ordinaire du mot.
 - `**Nefesh**` / `**nefesh**`
 - `**Neshamah**` / `**neshamah**`
 - `**ʾishshah**` / `**ʾIshshah**` et formes dérivées : `**ʾishto**`, `**ʾeshet**`, `**neshei**` (pluriel construit), `**nashim**` (pluriel absolu)
