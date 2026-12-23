@@ -1,4 +1,4 @@
-# Malki-tsedeq
+# Malkī-Tsèdèq
 
 ## Prononciation
 
@@ -9,7 +9,7 @@
 
 ## Le shém
 
-(*Malkī-tsèdèq* / מַלְכִּי-צֶדֶק). Un nom composé et transparent : *malkī* — ==mon roi== ou ==roi de== — et *tsèdèq*, ==l'ordre juste==. ==Roi de justice==, ou ==mon roi est **tsèdèq**==. Il est roi de ==Shālém==, dont le **shém** dit ==la plénitude, l'entier== — et qui deviendra Yeroushalayim.
+(*Malkī-tsèdèq* / מַלְכִּי-צֶדֶק). Un nom composé et transparent : *malkī* — ==mon roi== ou ==roi de== — et *tsèdèq*, ==l'ordre juste==. ==Roi de justice==, ou ==mon roi est **tsèdèq**==. Il est roi de ==Shālém==, dont le **shém** dit ==la plénitude, l'entier== — et qui deviendra Yəřūshālayim.
 
 ## Ce que le corpus en fait
 
@@ -27,7 +27,7 @@ Ce qu'il porte : **ʾÉl ʿÈlyōn**, **kohén**, *tsèdèq* — trois premiers 
 
 Qui le rencontre : [[ʾAvřāhām]], au retour de la guerre des rois.
 
-Sa ville : Shālém, qui deviendra Yeroushalayim.
+Sa ville : Shālém, qui deviendra Yəřūshālayim.
 
 ## Source
 

@@ -45,7 +45,7 @@ Le mot revient au temps des rois. Yāřovʿām « *établit pour lui des **koh�
 
 Les deux derniers emplois sont chez Yəshaʿyāhū, et ce sont des scènes de ruines. Sur [[Bāvèl]] renversée : « *et des **səʿīřīm** y danseront* » (*ū-səʿīřīm yəřaqqədū shām* / וּשְׂעִירִים יְרַקְּדוּ שָׁם), *Ésaïe* 13:21. Ils y voisinent avec les **tsiyyīm** et avec des bêtes dont on ne sait plus bien les noms.
 
-Sur ʾĔdōm : « *et le **sāʿīř** appellera son compagnon* » (*wə-sāʿīř ʿal řéʿéhū yiqřāʾ* / וְשָׂעִיר עַל רֵעֵהוּ יִקְרָא), *Ésaïe* 34:14. Le même oracle avait commencé par un sacrifice : le sang des agneaux et des boucs à Botsrah, en ʾĔdōm (*Ésaïe* 34:6). Ces boucs-là portent un autre mot, *ʿattudīm*.
+Sur ʾĔdōm : « *et le **sāʿīř** appellera son compagnon* » (*wə-sāʿīř ʿal řéʿéhū yiqřāʾ* / וְשָׂעִיר עַל רֵעֵהוּ יִקְרָא), *Ésaïe* 34:14. Le même oracle avait commencé par un sacrifice : le sang des agneaux et des boucs à Botsřāh, en ʾĔdōm (*Ésaïe* 34:6). Ces boucs-là portent un autre mot, *ʿattudīm*.
 
 Or *Genèse* 36:8 établit ʿÉsāw, qui est ʾĔdōm, dans la montagne de [[Séʿīř]]. ==Le velu crie dans le pays du velu.== Les lettres sont les mêmes ; l'oracle ne le dit pas à voix haute, et la fiche ne le fera pas davantage.
 

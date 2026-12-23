@@ -154,7 +154,7 @@ montagnes de la parole donnée et de la parole retirée, du côté de Gilgal.
 
 *Shofətīm* nomme une ==colline== : *Givʿath ha-Mōřèh*
 (*Givʿath ha-Mōřèh* / גִּבְעַת הַמּוֹרֶה). Gidʿōn campe en face, à la source de
-Charod ; le camp de Midyān s'étend au septentrion, dans la vallée, ==depuis
+Ḥăřod ; le camp de Midyān s'étend au septentrion, dans la vallée, ==depuis
 cette colline-là==. Le lieu qui montre la direction est cette fois du côté de
 ce qu'il faut affronter.
 

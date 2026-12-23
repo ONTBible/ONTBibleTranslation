@@ -116,7 +116,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿÉsāw
 *Aucun livre n'est autant relevé.* *Bə-řéʾshīth* contracte : six versets pour [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], quatre pour les **nəfīlīm**, un silence sur la jeunesse d'ʾAvřām. Le corpus de l'ONT relève ces contractions, et c'est le geste même de la Kənèsèth : l'amplification n'ajoute pas, elle rend audible ce que le texte avait contracté.
 
 - *Yōvəlīm* (n° 06) le récrit d'un bout à l'autre, comme une Torah dictée au Sīnay par un **malʾākh** — et c'est lui qui nomme le Jardin le Saint des Saints.
-- *Tōlədōth Adam ve-Chavah* (n° 36) suit l'**ʾĀdām** et Chavah hors du Jardin, jusqu'à leur mort.
+- *Tōlədōth ʾĀdām wə-Ḥawwāh* (n° 36) suit l'**ʾĀdām** et Ḥawwāh hors du Jardin, jusqu'à leur mort.
 - *Sefar Gibbaraya* (n° 37) donne la parole aux **gibbarayaʾ** de *Genèse* 6:4, pris dans un drame qu'ils ne comprennent pas.
 - *Ḥănōkh* (n° 38) dit ce que vit celui que **ʾĔlohīm** prit.
 - *Ḥăzōn ʾAvřāhām* (n° 39) raconte la jeunesse d'ʾAvřām parmi les idoles, puis la vision des morceaux de *Genèse* 15.
@@ -125,9 +125,9 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿÉsāw
 
 *Ces lectures viennent après, et c'est ici qu'elles ont leur place* — non dans le corps, où *Bə-řéʾshīth* parle à ses premiers lecteurs.
 
-- *Bə-řéʾshīth ha-Yōḥānān* (n° 47) porte son nom ONT pour une raison : la *besorah* de Yohanan s'ouvre sur le premier mot de ce livre. Comment y lire ce qui suit — le *Logos* comme le **Dāvāř** de *Bə-řéʾshīth* 1 — est une décision réservée, qui se prendra à son lieu.
+- *Bə-řéʾshīth ha-Yōḥānān* (n° 47) porte son nom ONT pour une raison : la *bəsōřāh* de Yōḥānān s'ouvre sur le premier mot de ce livre. Comment y lire ce qui suit — le *Logos* comme le **Dāvāř** de *Bə-řéʾshīth* 1 — est une décision réservée, qui se prendra à son lieu.
 - *Mattithyāhū* (n° 45) s'ouvre sur « *le livre des engendrements de Yéshūaʿ* » : la formule de *Genèse* 5:1, telle que la Septante l'avait mise en grec. *Lūqās* (n° 46) fait remonter la sienne jusqu'à l'**ʾĀdām**, « fils d'**ʾĔlohīm** ».
-- *ʾÈl hā-Řōmiyyīm* (n° 49), *ʾÈl ha-Gālātiyyīm* (n° 52) et *ʾIggèřèth Yaʿăqov* (n° 59) citent *Genèse* 15:6 : l'**ʾĕmūnāh** d'ʾAvřām comptée en **tsədāqāh**. Et Shaul lit l'**ʾĀdām** comme la figure de celui qui devait venir (*ʾÈl hā-Řōmiyyīm* 5) : c'est la lecture rétrospective par excellence, et c'est pourquoi elle reste ici.
+- *ʾÈl hā-Řōmiyyīm* (n° 49), *ʾÈl ha-Gālātiyyīm* (n° 52) et *ʾIggèřèth Yaʿăqov* (n° 59) citent *Genèse* 15:6 : l'**ʾĕmūnāh** d'ʾAvřām comptée en **tsədāqāh**. Et Shāʾūl lit l'**ʾĀdām** comme la figure de celui qui devait venir (*ʾÈl hā-Řōmiyyīm* 5) : c'est la lecture rétrospective par excellence, et c'est pourquoi elle reste ici.
 - *ʾIggèřèth hā-ʿIvřīm* (n° 61) bâtit un chapitre sur [[Malkī-tsèdèq]], et en fait défiler un autre de témoins de l'**ʾĕmūnāh** : Hèvèl, Ḥănōkh, Noaḥ, ʾAvřāhām, Sāřāh, Yitsḥāq, Yaʿăqov, Yōséf.
 - *ʾIggèřèth Kéfāʾ* (n° 60 et 68) et *ʾIggèřèth Yəhūdāh* (n° 69) rappellent Noaḥ, [[Sedom|Sədom]] et [[ʿĂmořāh]] ; Yəhūdāh cite Ḥănōkh nommément.
 - *Maḥăzéh Yōḥānān* (n° 70) se ferme où *Bə-řéʾshīth* s'ouvre : l'arbre de la vie, et le fleuve.
@@ -163,7 +163,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿÉsāw
 - *Ce que le livre pose pour tout le corpus.* Un grand nombre d'intraduisibles de l'ONT y paraissent pour la première fois : **ʾĔlohīm**, **shāmayim**, **ʾèřèts**, **tōv**, **řūaḥ**, **nèfèsh**, **ʾĀdām**, **ʾădāmāh**, **YHWH ʾĔlohīm**, **ʾīsh** et **ʾishshāh**, **ḥattāʾth**, **mabbūl**, **nəfīlīm**, **bəřīth**, **kohén**, **ʾÉl ʿÈlyōn**, **ʾĕmūnāh**, **tsədāqāh**, **malʾākh**, **ʾÉl Řŏʾī**, **ʾÉl Shadday**, **mīlāh**, **mishpāt**.
 - *Le témoin.* Le *Westminster Leningrad Codex*, transcription du codex de Leningrad, avec la morphologie de l'*OSHB*.
 - *Une convergence.* John H. Walton, *The Lost World of Genesis One* : le cosmos comme Temple, et la création comme assignation de fonctions.
-- *Les livres qui le relèvent.* *Yōvəlīm* (n° 06), *Tōlədōth Adam ve-Chavah* (n° 36), *Sefar Gibbaraya* (n° 37), *Ḥănōkh* (n° 38), *Ḥăzōn ʾAvřāhām* (n° 39).
+- *Les livres qui le relèvent.* *Yōvəlīm* (n° 06), *Tōlədōth ʾĀdām wə-Ḥawwāh* (n° 36), *Sefar Gibbaraya* (n° 37), *Ḥănōkh* (n° 38), *Ḥăzōn ʾAvřāhām* (n° 39).
 
 ---
 

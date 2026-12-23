@@ -43,7 +43,7 @@ Yəhūdāh plaide pour qu'on ne tue pas Yōséf :
 >
 > אָחִינוּ בְשָׂרֵנוּ הוּא
 
-Les tribus viennent à [[Ḥèvřōn]] proclamer David roi :
+Les tribus viennent à [[Ḥèvřōn]] proclamer Dāwid roi :
 
 > « *==nous voici : nous sommes ton os et ton **bāsāř**==* »
 >

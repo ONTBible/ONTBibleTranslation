@@ -57,7 +57,7 @@ Sa réponse n'est pas l'annihilation, mais l'*exil* : l'humanité survit — mai
 *Le filtre.* Le critère n'est pas la canonicité mais la *fidélité au réel* : un motif va au corps s'il est ancré dans *Bə-řéʾshīth* ou corroboré par un témoin juif indépendant ; il va aux notes s'il est une trace incertaine ; il est *écarté* s'il décrit un non-réel. Ainsi, retirés du corps :
 - *la montée de l'âme d'Adam aux cieux* — distorsion : l'humain est un **nèfèsh** incarné, non une *psyché* grecque ; il retourne à la poussière et descend au **Shəʾōl** dans l'attente ;
 - *la pénitence méritoire dans les fleuves* et *l'« huile de miséricorde » messianique* — surcouches, retirées.
-- *la « satanologie » — testée motif par motif, non écartée en bloc* : **ha-sātān** comme *fonction* (l'accusateur qui se transfigure en lumière) est *admis* au corps, car corroboré par Shaul (2 Co 11:14) ; restent dehors le Satan-nom-propre *dualiste* et l'identification *serpent = Satan* — le serpent reste le *nāḥāsh* fonctionnel de *Bə-řéʾshīth* 3.
+- *la « satanologie » — testée motif par motif, non écartée en bloc* : **ha-sātān** comme *fonction* (l'accusateur qui se transfigure en lumière) est *admis* au corps, car corroboré par Shāʾūl (2 Co 11:14) ; restent dehors le Satan-nom-propre *dualiste* et l'identification *serpent = Satan* — le serpent reste le *nāḥāsh* fonctionnel de *Bə-řéʾshīth* 3.
 
 *Les trois niveaux et la division du travail.* Niveau 1 (corps, leur voix) : un savoir direct, vécu, simplement dit — les personnages *ne théorisent pas*. Niveau 2 (gloses, notre voix) : c'est là qu'on déploie les termes recouvrés (**kāvōd**, **Shəʾōl**, **nèfèsh**). Niveau 3 : (translittération / hébreu). *Cette introduction portant le cadre, les gloses du corps restent légères.*
 
@@ -75,17 +75,17 @@ Le livre suit l'arc de la fin d'**ʾĀdām**. **ʾĀdām**, au terme de sa mesur
 | *Rupture → mort* | la mort entrée par la **ḥattāʾth** ; retour à la poussière, non envol de l'âme | *Bə-řéʾshīth* 2-3 ; *Jubilés* 4:29-30 |
 | *Eden-sanctuaire / sépulture* | **ʾĀdām** enseveli dans l'enceinte d'où il fut tiré | *Jubilés* 8:19 ([[ʿÉdèn]] = Saint des Saints) ; 4:29 |
 | *Les vivants désalignés* | les bêtes ne reconnaissent plus l'**ʾĀdām** dé-glorifié — le négatif de *řādāh* | *Genèse* 1:26-28 |
-| *La transmission* | [[Shet|Shéth]] garde la mémoire de la gloire perdue | Josèphe, *Ant.* 1.70-71 |
+| *La transmission* | Shéth garde la mémoire de la gloire perdue | Josèphe, *Ant.* 1.70-71 |
 
 Le motif de la **kāvōd** perdue est le centre de gravité : retrouvé verbatim en hébreu à Qumrân, il prouve que la reconstruction *recouvre* un réel plutôt qu'elle ne le projette.
 
 ## Échos dans la Bəřīth Ḥădāshāh
 
-*(Voix méta — ces échos éclairent le livre du dehors ; ils n'entrent pas dans le corps de la reconstruction.)* La *Bəřīth Ḥădāshāh* réactive fortement la matière adamique : le « dernier **ʾĀdām** » et l'« homme premier » (*El HaQorintiyim* — 1 Co 15), le corps de gloire, le dépouillement et le revêtement. Ce sont des *lectures rétrospectives* : légitimes ici, dans l'introduction, comme résonances du corpus ; écartées du récit lui-même, où **ʾĀdām** et Ḥawwāh parlent depuis *leur* temps, non depuis Shaul.
+*(Voix méta — ces échos éclairent le livre du dehors ; ils n'entrent pas dans le corps de la reconstruction.)* La *Bəřīth Ḥădāshāh* réactive fortement la matière adamique : le « dernier **ʾĀdām** » et l'« homme premier » (*1 Corinthiens* 15), le corps de gloire, le dépouillement et le revêtement. Ce sont des *lectures rétrospectives* : légitimes ici, dans l'introduction, comme résonances du corpus ; écartées du récit lui-même, où **ʾĀdām** et Ḥawwāh parlent depuis *leur* temps, non depuis Shāʾūl.
 
-Une convergence, elle, est plus qu'un écho : Shaul dit que « *l'accusateur se transfigure en envoyé de lumière* » (*El HaQorintiyim* — 2 Co 11:14) — exactement la seconde approche de **ha-sātān**, et il en tire peut-être de cette tradition même. Là, la résonance ne projette rien : elle *corrobore* un réel que le livre porte — ce pourquoi ce motif, lui, entre au corps. De même, la *Bəřīth Ḥădāshāh* re-corrobore d'autres réels qu'un premier filtrage avait coupés à tort : *==Mīkhāʾél== ministre à la sépulture d'un juste* (Yəhūdāh 9 ; Lūqās 16:22), l'*immersion de retour* (Yohanan, Mařqūs 1:4), la *vision du char* (2 Co 12 ; Ez 1).
+Une convergence, elle, est plus qu'un écho : Shāʾūl dit que « *l'accusateur se transfigure en envoyé de lumière* » (*2 Corinthiens* 11:14) — exactement la seconde approche de **ha-sātān**, et il en tire peut-être de cette tradition même. Là, la résonance ne projette rien : elle *corrobore* un réel que le livre porte — ce pourquoi ce motif, lui, entre au corps. De même, la *Bəřīth Ḥădāshāh* re-corrobore d'autres réels qu'un premier filtrage avait coupés à tort : *==Mīkhāʾél== ministre à la sépulture d'un juste* (Yəhūdāh 9 ; Lūqās 16:22), l'*immersion de retour* (Yōḥānān, Mařqūs 1:4), la *vision du char* (2 Co 12 ; Ez 1).
 
-Mais toute résonance n'entre pas au corps. Yohanan reconnaît *après coup* que l'antique serpent est **ha-sātān** (*Maḥăzéh Yōḥānān* — Rev 12:9). C'est une reconnaissance *seconde* : dans le témoignage de [[Ḥawwāh]] — la vérité primordiale — le serpent reste la créature, car la **ḥattāʾth** est *humaine* ; l'identifier à un dieu rival déplacerait la faute hors de l'humain (dualisme). Cette reconnaissance demeure donc ici, aux Échos, non dans la voix primordiale.
+Mais toute résonance n'entre pas au corps. Yōḥānān reconnaît *après coup* que l'antique serpent est **ha-sātān** (*Maḥăzéh Yōḥānān* — Rev 12:9). C'est une reconnaissance *seconde* : dans le témoignage de [[Ḥawwāh]] — la vérité primordiale — le serpent reste la créature, car la **ḥattāʾth** est *humaine* ; l'identifier à un dieu rival déplacerait la faute hors de l'humain (dualisme). Cette reconnaissance demeure donc ici, aux Échos, non dans la voix primordiale.
 
 ## Plan
 
@@ -97,8 +97,8 @@ Mais toute résonance n'entre pas au corps. Yohanan reconnaît *après coup* que
 
 - **Shəʾōl** (*Shəʾōl* / שְׁאוֹל) — *intraduisible neuf*, introduit par ce livre : le domaine des morts dans l'attente, non « l'enfer ».
 - **təshūvāh** (*təshūvāh* / תְּשׁוּבָה) — *intraduisible neuf* : le retour, le réalignement vers la présence quittée — non « repentance » (culpabilité) ni « pénitence » (mérite). Parallèle à **ʾĕmūnāh**.
-- **ha-sātān** (*ha-sātān* / הַשָּׂטָן) — **intraduisible neuf (provisoire — définitif à *ʾIyyōv*)** : l'accusateur, la *fonction* d'accusation du Conseil ; l'article « ha- » marque la fonction, non un nom propre. Retrouvé sous le grec via le mapping Septante ↔ Kənèsèth.
-- **təvīlāh** (*təvīlāh* / טְבִילָה) — *intraduisible neuf* : l'immersion de retour (le mikveh ; l'immersion de Yohanan, Mařqūs 1:4) — non « baptême » ni « bain ».
+- **ha-sātān** (*ha-sātān* / הַשָּׂטָן) — ==intraduisible neuf== (provisoire — définitif à *ʾIyyōv*) : l'accusateur, la *fonction* d'accusation du Conseil ; l'article « ha- » marque la fonction, non un nom propre. Retrouvé sous le grec via le mapping Septante ↔ Kənèsèth.
+- **təvīlāh** (*təvīlāh* / טְבִילָה) — *intraduisible neuf* : l'immersion de retour (le miqwèh ; l'immersion de Yōḥānān, Mařqūs 1:4) — non « baptême » ni « bain ».
 - **mèřkāvāh** (*mèřkāvāh* / מֶרְכָּבָה) — *intraduisible* : le trône-char de **YHWH** **ʾĔlohīm** vu en vision (Yəḥèzqéʾl, Ez 1) — premier emploi en corps de texte ici.
 - [[Mīkhāʾél]] — *premier envoyé céleste nommé de l'ONT* : nom propre (sans gras), fonctionnellement un **malʾākh** (non « ange »).
 - *Noms propres* (**ʾĀdām**, [[Ḥawwāh]], [[Shet|Shéth]], [[Hèvèl]], [[Qayin]]) — sans gras, niveau 3 + glose à la première occurrence.

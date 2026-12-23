@@ -32,7 +32,7 @@ d'un nombre d'années== :
 
     bèn-méʾāh shānāh                   fils de cent ans
     bath-tishʿīm shānāh                fille de quatre-vingt-dix ans
-    ben-shemonim shānāh we-shesh shānīm  fils de quatre-vingts ans et six ans
+    bèn-shəmonīm shānāh wə-shésh shānīm  fils de quatre-vingts ans et six ans
 
 Ce n'est pas une curiosité pittoresque. C'est ==la même construction que
 *bèn-bayith*, *bèn-nékhāř* ou *bəné hā-ʾĕlohīm*== : *bén* pose une appartenance,
@@ -70,8 +70,8 @@ Le témoin la porte cent soixante-quatre fois et l'attribue tantôt à l'un des
 deux mots, tantôt à l'autre — cent quarante-quatre fois « deux de », vingt fois
 « les années de ».
 
-    shenei vanav       ses deux fils
-    shenei chayei      les années de la vie de
+    shəné vānāw       ses deux fils
+    shəné ḥayyé      les années de la vie de
 
 Le corpus de l'ONT en porte déjà un : quand *Bə-řéʾshīth* 19 écrit *shəné
 ha-malʾākhīm*, ce sont ==les deux **malʾākhīm**== qui arrivent à [[Sedom|Sədom]] — et

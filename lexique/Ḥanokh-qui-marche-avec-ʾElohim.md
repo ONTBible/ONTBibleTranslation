@@ -13,7 +13,7 @@ Une maison est finie. Les murs tiennent, le toit est posé, et pourtant on n'y h
 
 Le verbe dit ==le passage de l'achevé au servant== : l'instant où une chose bâtie commence à faire ce pour quoi elle a été bâtie. On *ḥānakh* une maison qu'on habite, un autel dont on fait le premier usage.
 
-Il se distingue de (*qādash* / קָדַשׁ), qui met à part pour un office. *Qādash* retire du monde ordinaire ; *ḥānakh* ==met en service==. Le français les confond sous « consacrer » et perd la moitié de chaque. La fête de *Hanoukah* porte cette racine, pour un Temple qu'on ne rebâtit pas mais qu'on ==remet en marche==.
+Il se distingue de (*qādash* / קָדַשׁ), qui met à part pour un office. *Qādash* retire du monde ordinaire ; *ḥānakh* ==met en service==. Le français les confond sous « consacrer » et perd la moitié de chaque. La fête de *Ḥănukkāh* porte cette racine, pour un Temple qu'on ne rebâtit pas mais qu'on ==remet en marche==.
 
 Et le corpus tire du **shém** une seconde lecture, qui vaut pour un homme et non pour une maison : ==le dédicacé, l'initié==. Celui qu'on a mis en service, et qu'on a ouvert à ce qu'il ne verrait pas seul.
 

@@ -82,7 +82,7 @@ désigné, et cet index n'en est qu'une table.*
 | `lexique/Tsevoyim.md` | 16 | … ; elles n'en font plus qu'une, décision de l'auteur du 16 décembre 2026. |
 | `lexique/YHWH.md` | 126 | …ion sépare la particule du Nom, décision de l'auteur du 16 septembre 2026, et c'est la règle de … |
 | `lexique/roʾeh.md` | 66 | …oyant, non celui du verbe voir. Décision de l'auteur du 18 septembre 2026. La fiche déclarait d'… |
-| `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-5.md` | 68 | …t écrit et verrouillé. Décision arrêtée le 20 août 2026 : intraduisible, l'ambiguïté de napal ma… |
+| `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-5.md` | 68 | …t écrit et verrouillé. Décision arrêtée le 20 août 2026 : intraduisible, l'ambiguïté de nāfal ma… |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-02.md` | 10 | Décision de l'auteur du 21 décembre 2026. Ni les versets ni les shemot |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-02.md` | 13 | décision de l'auteur du 23 décembre 2026. L'hébreu accorde ce mot le plus |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-02.md` | 23 | …, sauf le **Shem** de **YHWH**, décision de l'auteur du 16 décembre 2026 (voir « La majuscule d'… |

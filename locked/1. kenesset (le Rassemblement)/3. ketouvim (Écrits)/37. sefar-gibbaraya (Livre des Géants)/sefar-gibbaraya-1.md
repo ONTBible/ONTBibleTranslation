@@ -26,7 +26,7 @@
 ### Notes philologiques
 
 - Les éléments attestés ou fortement appuyés par le cycle hénochien sont : **ʿīřīn**, secrets, descente, union, génération des **gibbarayaʾ** et corruption de la Terre.
-- Les formes araméennes (*ʿīřīn*, *řāzīn*, *gibbaraya*, *qaddīshīn*) servent ici de niveau 3 utile ; elles ne prétendent pas restituer chaque ligne fragmentaire.
+- Les formes araméennes (*ʿīřīn*, *řāzīn*, *gibbarayaʾ*, *qaddīshīn*) servent ici de niveau 3 utile ; elles ne prétendent pas restituer chaque ligne fragmentaire.
 - Le nombre de deux cents appartient au cycle traditionnel des **ʿīřīn** ; il est laissé en note pour ne pas alourdir la voix narrative.
 - [[Shemiḥazah]], [[ʿĂzāʾzél]] et [[Bařaqel]] sont intégrés parce que le Livre des Géants présuppose le récit des **ʿīřīn**, mais leur distribution exacte dans les fragments demeure lacunaire.
 - Le lien avec les **nəfīlīm** et les **gibbořīm** de *Genèse* 6:4 est traité dans les parallèles bibliques.

@@ -48,8 +48,8 @@ L'hébreu le ==pose de chaque côté==, comme on planterait deux piquets. Et qua
 il y a trois parties, il le pose trois fois. Voyez *Bə-řéʾshīth* 8, le signe de
 l'arc :
 
-> « *Voici le signe de la **Bəřīth** que je donne* bénī *— et* u-veineikhem *— et*
-> u-vein *tout **nèfèsh** vivant qui est avec vous.* »
+> « *Voici le signe de la **Bəřīth** que je donne* bénī *— et* ū-vénékhèm *— et*
+> ū-vén *tout **nèfèsh** vivant qui est avec vous.* »
 
 ==Trois *bén* dans un verset.== Chaque partie reçoit le sien. Ce n'est pas une
 lourdeur de style : c'est la façon dont la langue ==distribue l'espace== entre
@@ -58,7 +58,7 @@ ceux qu'il concerne.
 ## D'où vient la bīnāh
 
 Voici ce que cette fiche existe pour montrer.
-La **bīnāh** — le discernement, la deuxième des six ==ruachim== de *Ésaïe* 11:2
+La **bīnāh** — le discernement, la deuxième des six ==řūḥōth== de *Ésaïe* 11:2
 — est bâtie sur ce mot-ci. Elle vient de *bīn*, apparenté à *bén*, « entre ».
 
 Pesez ce que cela range. La capacité que le français appelle « intelligence »
@@ -76,10 +76,10 @@ frontière.
 ## Le même mot fait tenir la bəřīth
 
 Puis le mot change de camp, et c'est le retournement à voir.
-Après le **mabbūl**, la **Bəřīth** est posée *bénī u-veineikhem* — entre moi
+Après le **mabbūl**, la **Bəřīth** est posée *bénī ū-vénékhèm* — entre moi
 et entre vous. Avec [[ʾAvřāhām]], la formule scande tout *Bə-řéʾshīth* 17 :
-*bénī u-veinekha*, et la **mīlāh** y est donnée comme ==signe de la
-**bəřīth** *bénī u-veineikhem*==. ==Dix occurrences dans cette seule
+*bénī ū-vénəkhā*, et la **mīlāh** y est donnée comme ==signe de la
+**bəřīth** *bénī ū-vénékhèm*==. ==Dix occurrences dans cette seule
 unité== — c'est l'unité la plus dense du corpus écrit.
 
 Le mot qui ==séparait== la Lumière des Ténèbres est celui qui ==lie== **YHWH**
@@ -95,7 +95,7 @@ un signe. C'est exactement le geste de *Bə-řéʾshīth* 1, retourné vers la r
 
 Et *Bə-řéʾshīth* 15 le prend au mot.
 Les bêtes sont fendues, les moitiés disposées face à face, et le jour tombe.
-Une fournaise fumante et une torche de feu passent — *bén ha-gezarim
+Une fournaise fumante et une torche de feu passent — *bén ha-gəzāřīm
 hā-ʾéllèh*, ==entre ces morceaux==.
 
 Personne d'autre ne passe. [[ʾAvřām]] dort. La **Bəřīth** est unilatérale, et elle ne se conclut pas, elle ==se fait tenir debout==.
@@ -110,7 +110,7 @@ Une dernière chose, et elle protège d'un contresens.
 L'entre-deux ==ne juge pas ce qu'on y dépose==. Le corpus y met une **bəřīth** ;
 il y met aussi une inimitié — « *wə-ʾévāh ʾāshīth bénəkhā ū-vén hā-ʾishshāh* »
 (*Genèse* 3:15) — et une querelle de bergers autour des points d'eau, « *řīv bén
-roʿei miqnèh [[ʾAvřām]] u-vein roʿei miqnèh [[Lōt]]* ».
+řoʿé miqnèh [[ʾAvřām]] ū-vén řoʿé miqnèh [[Lōt]]* ».
 
 Et c'est [[ʾAvřām]] lui-même qui demande à ce que l'entre-deux reste vide :
 « *ʾal nāʾ təhī məřīvāh bénī ū-vénèkhā* » — « *qu'il n'y ait pas, je te prie, de
@@ -118,7 +118,7 @@ contention entre moi et entre toi* ». La suite du verset donne sa raison :
 « *kī ʾănāshīm ʾaḥīm ʾănaḥnū* ».
 
 Trois unités plus loin, [[Sarai|Sāřay]] emploie la même forme pour le contraire :
-*yishpot* **YHWH** *bénī u-veinekha* — que **YHWH** juge entre moi et entre
+*yishpot* **YHWH** *bénī ū-vénəkhā* — que **YHWH** juge entre moi et entre
 toi. ==L'entre-deux devient alors le lieu du **mishpāt**.==
 
 Un entre-deux est un espace ouvert. Ce qu'on y place — un signe, une haine, un

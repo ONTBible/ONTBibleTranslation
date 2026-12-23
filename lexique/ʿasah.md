@@ -16,7 +16,7 @@ Compte-les, et la structure apparaît. **bāřāʾ** revient trois fois seulemen
 
 Ce n'est donc pas un synonyme affaibli. Le corpus emploie ==ʿāsāh== pour ce qu'un artisan fabrique, pour ce qu'un roi accomplit, pour ce qu'un homme fait de ses journées. Il dit ==le passage à l'exécution== : la chose est mise en place, elle tient, elle fonctionne.
 
-Les deux verbes se répondent d'ailleurs dans la même phrase, au moment de l'**ʾĀdām** : *faisons l'adam* — ==ʿāsāh== — puis **ʾĔlohīm** **bāřāʾ** l'**ʾĀdām**. Ni contradiction ni redondance : l'un dit qu'il est ==réalisé concrètement==, l'autre qu'il ==entre dans un ordre== avec une charge. Il est fabriqué et il est institué.
+Les deux verbes se répondent d'ailleurs dans la même phrase, au moment de l'**ʾĀdām** : *faisons l'ʾādām* — ==ʿāsāh== — puis **ʾĔlohīm** **bāřāʾ** l'**ʾĀdām**. Ni contradiction ni redondance : l'un dit qu'il est ==réalisé concrètement==, l'autre qu'il ==entre dans un ordre== avec une charge. Il est fabriqué et il est institué.
 
 Et c'est ==ʿāsāh== qui revient au septième jour, pour dire ce dont **ʾĔlohīm** cesse : ==toute son œuvre qu'il avait ʿāsāh==. Ce n'est pas de la fatigue — c'est ==l'exécution qui est achevée==, et l'on cesse parce qu'il n'y a plus rien à mettre en place.
 

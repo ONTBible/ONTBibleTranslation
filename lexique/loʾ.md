@@ -53,7 +53,7 @@ fait.== La langue tient cette frontière sans jamais avoir eu à l'écrire.
 *mot tāmūth* — « mourir, tu mourras ». L'infinitif nu devant le verbe conjugué,
 et la certitude qui en résulte. *Bə-řéʾshīth* 3, le *nāḥāsh* répond :
 
-> « *loʾ mot təmuthūn* »
+> « *loʾ mōth təmuthūn* »
 
 Regardez ce qu'il fait. Il ne conteste pas le contenu, il ==reprend la
 forme== — le même doublement, la même machine — et il pose *loʾ* devant. C'est une contre-parole ==de puissance formelle égale==. Ce qui portait

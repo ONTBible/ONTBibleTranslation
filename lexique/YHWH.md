@@ -53,11 +53,11 @@ Reste alors ce que le Nom a laissé ==là où personne n'a songé à le couvrir=
     en tête    Yeho-   7252 emplois    Yəhōshuaʿ · Yəhōnāthān · Yəhōshāfāt
                Yo-      524            Yōnāthān · Yōséf
     en queue   -yahu    841            Yiřməyāhū · Yəshaʿyāhū
-               -yah     816            Shemayah
+               -yah     816            Shəmaʿyāh
 
 Regarde les voyelles, et non les lettres. Le morceau de queue porte un ==a== franc — *yah*. Celui de tête porte un ==e== — *yeho*. On croirait deux Noms.
 
-C'est ici que ==l'oral tranche==, et c'est pourquoi le désaccord n'en est pas un. En hébreu, une voyelle qui se trouve loin de l'accent, dans une syllabe ouverte, ==s'affaiblit en passant dans la bouche== : c'est ce qui fait *dəvāřīm* au pluriel de **dāvāř**, et *nevi'im* au pluriel de **nāvīʾ**. Un *yahw-* placé devant un long nom devient *yeho-* ==parce qu'on parle vite==, non parce qu'une règle d'écriture l'a décidé. Le *a* de la queue est donc le même que le *e* de la tête, entendu à une autre place.
+C'est ici que ==l'oral tranche==, et c'est pourquoi le désaccord n'en est pas un. En hébreu, une voyelle qui se trouve loin de l'accent, dans une syllabe ouverte, ==s'affaiblit en passant dans la bouche== : c'est ce qui fait *dəvāřīm* au pluriel de **dāvāř**, et *nəvīʾīm* au pluriel de **nāvīʾ**. Un *yahw-* placé devant un long nom devient *yeho-* ==parce qu'on parle vite==, non parce qu'une règle d'écriture l'a décidé. Le *a* de la queue est donc le même que le *e* de la tête, entendu à une autre place.
 
 Un dernier indice, et il est minuscule. Le verbe dont le Nom paraît sortir — *hăwāh*, être, devenir — ==ne subsiste qu'à six exemplaires== dans tout le corpus hébreu, l'usage courant disant *hāyāh*. Et de ces six, ==un seul== porte la forme qu'aurait le Nom :
 
@@ -76,7 +76,7 @@ Quant à « Jéhovah », il n'est pas une reconstruction ratée : c'est ==l'appa
 
 Reste ce que l'ONT refuse de faire : rendre ==YHWH== par « le Seigneur ». Le procédé est ancien et respectable, et il a un coût que le lecteur ne peut pas voir — il ==efface la différence entre un nom propre et un titre==, et rend illisibles les pages qui jouent précisément sur cet écart, où le texte dit **ʾĔlohīm** à un verset et ==YHWH== au suivant parce que la relation vient de changer de registre.
 
-Le nom se combine, et chaque combinaison ouvre une dimension : ==YHWH== **ʾÉl ʿÈlyōn**, quand ==ʾAvřām== reconnaît dans le dieu très-haut de ==Malki-tsedeq== son propre **ʾĔlohīm** ; **ʾÉl Shadday**, aux moments où l'impossible humain est accompli ; **ʾĂdonāy** ==YHWH==, quand la maîtrise souveraine est en cause ; **ʾÉl Řŏʾī**, « **ʾÉl** qui me voit » — le seul nom divin de toute la Bible donné par une femme, ==Hāgāř==, esclave égyptienne sans droits, seule dans un désert.
+Le nom se combine, et chaque combinaison ouvre une dimension : ==YHWH== **ʾÉl ʿÈlyōn**, quand ==ʾAvřām== reconnaît dans le dieu très-haut de ==Malkī-Tsèdèq== son propre **ʾĔlohīm** ; **ʾÉl Shadday**, aux moments où l'impossible humain est accompli ; **ʾĂdonāy** ==YHWH==, quand la maîtrise souveraine est en cause ; **ʾÉl Řŏʾī**, « **ʾÉl** qui me voit » — le seul nom divin de toute la Bible donné par une femme, ==Hāgāř==, esclave égyptienne sans droits, seule dans un désert.
 
 ## Comment il se disait peut-être
 
@@ -94,7 +94,7 @@ Les quatre lettres se vocaliseraient יָהוּהַּ, *Yāhūah* : « ya-hou-a
     הוּ   hū    le he, puis le waw qui porte le « ou »
     הַּ   ah    un he qui sonne, et le petit a qui le précède
 
-Le point dans le dernier he est un ==mappiq== : il dit que la lettre s'entend. Le petit *a* est un ==pāthāh furtif== : après un « ou », la gorge en a besoin pour atteindre une consonne du fond. On l'entend dans *řūaḥ* (רוּחַ), et devant un he dans *ʾĕlōah* (אֱלוֹהַּ).
+Le point dans le dernier he est un ==mappiq== : il dit que la lettre s'entend. Le petit *a* est un ==pathaḥ furtif== : après un « ou », la gorge en a besoin pour atteindre une consonne du fond. On l'entend dans *řūaḥ* (רוּחַ), et devant un he dans *ʾĕlōah* (אֱלוֹהַּ).
 
 ### Ce qui la soutient
 

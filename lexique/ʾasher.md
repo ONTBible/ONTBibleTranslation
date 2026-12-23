@@ -32,7 +32,7 @@ dans trois versets du corpus.
     ʾèřèts ha-Ḥăwīlāh ʾăshèř shām ha-zahav
     le pays de Ḥăwīlāh, ʾăshèř LÀ est l'or
 
-    ha-maqom ʾăshèř ʾattāh shām
+    ha-māqōm ʾăshèř ʾattāh shām
     le **māqōm**, ʾăshèř tu es LÀ
 
 En français : *dont* la semence est en lui, *où* est l'or, *où* tu te tiens.
@@ -66,8 +66,8 @@ d'**ʾĔlohīm** venaient vers les filles de l'humain* ». Ici *ʾăshèř* ne 
 
 ==Et le témoin sépare ce que la langue avait soudé.== L'hébreu forme des
 conjonctions en collant une préposition devant : *ka-ʾăshèř* (כַּאֲשֶׁר),
-« comme, lorsque », que le corpus emploie huit fois — « *wa-yehi ka-ʾăshèř hiqriv
-lā-vōʾ Mitsraymah* », « *et il advint, lorsqu'il approcha d'entrer vers
+« comme, lorsque », que le corpus emploie huit fois — « *wa-yəhī ka-ʾăshèř hiqřīv
+lā-vōʾ Mitsřāymāh* », « *et il advint, lorsqu'il approcha d'entrer vers
 [[Mitsřayim]]* ». Or le témoin range *ka-ʾăshèř* sous ==une autre entrée== que *ʾăshèř* nu. Ce
 n'est pas un fait du récit, c'est une décision de lexicographe — et elle a une
 conséquence concrète : ==ces huit occurrences-là ne mènent pas ici==. Le

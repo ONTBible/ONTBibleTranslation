@@ -19,7 +19,7 @@ Le corpus le met dans toutes les bouches, et jamais dans la même situation.
 
 Les fils de [[Ḥet|Ḥéth]], à la porte de la ville, disent *ʾădonī* à [[ʾAvřāhām]] pour lui vendre un tombeau (*Genèse* 23:6). Ils négocient : le mot ouvre la négociation, il ne la clôt pas.
 
-Et en [[Mitsřayim]], un homme vendu par ses frères a un *ʾādōn* qui l'achète. Jeté en prison, il n'en change pas pour autant : c'est ==son *ʾādōn*== qui l'y a mis (*Genèse* 39:20), et les murs ne rompent pas le rapport. L'hébreu écrit là *ʾadonei* — ==un pluriel pour un seul homme== : la forme de déférence ==ne se réserve donc pas au divin==, et il faut le savoir avant de lire la section suivante. Bien plus tard, ces mêmes frères se tiendront devant l'homme qui tient le grain et ne sauront dire que *ʾădonī*, treize fois en un chapitre (*Genèse* 44), ==sans savoir à qui ils le disent==.
+Et en [[Mitsřayim]], un homme vendu par ses frères a un *ʾādōn* qui l'achète. Jeté en prison, il n'en change pas pour autant : c'est ==son *ʾādōn*== qui l'y a mis (*Genèse* 39:20), et les murs ne rompent pas le rapport. L'hébreu écrit là *ʾădoné* — ==un pluriel pour un seul homme== : la forme de déférence ==ne se réserve donc pas au divin==, et il faut le savoir avant de lire la section suivante. Bien plus tard, ces mêmes frères se tiendront devant l'homme qui tient le grain et ne sauront dire que *ʾădonī*, treize fois en un chapitre (*Genèse* 44), ==sans savoir à qui ils le disent==.
 
 ## Le mot nu, et où il paraît
 
@@ -30,7 +30,7 @@ Presque toujours il porte un possessif. La forme ==nue== — *ʾādōn*, sans «
 Le texte consonantique écrit quatre lettres : אדני. Il en fait ==trois mots différents==, et rien dans les consonnes ne les sépare — seule la voyelle sous le noun :
 
 - ==hireq== — אֲדֹנִי, *ʾădonī* : mon maître, ==un seul==. C'est le mot de tous les jours.
-- ==patach== — אֲדֹנַי, *ʾădonāy* : mes maîtres, ==plusieurs==. [[Lōt]] le dit aux deux **malʾākhīm** debout devant sa porte (*Genèse* 19:2).
+- ==pathaḥ== — אֲדֹנַי, *ʾădonāy* : mes maîtres, ==plusieurs==. [[Lōt]] le dit aux deux **malʾākhīm** debout devant sa porte (*Genèse* 19:2).
 - ==qamets== — אֲדֹנָי, **ʾĂdonāy** : ==le titre, et il ne se dit à personne d'autre==.
 
 Voilà ce que cette fiche existe pour montrer. **ʾĂdonāy** n'est pas un nom tombé des *shāmayim* : c'est ==ce mot-ci==, le mot du maître de maison, porté à une forme qu'on réserve. Le possessif y est toujours — *mon* maître — et il n'a pas disparu en montant. Ce qui a changé, c'est ==à qui il s'adresse==.
@@ -43,7 +43,7 @@ Il y a un endroit où les trois se touchent, et c'est le chapitre que l'ONT a d�
 
 En *Genèse* 18:3, [[ʾAvřāhām]] voit trois **ʾīsh** debout près de lui et s'adresse à eux — ou à l'un d'eux, ou à **YHWH** dont la présence vient d'être signalée. Il dit אֲדֹנָי, ==avec les voyelles du titre==. Et le témoin hébreu, lui, range le mot sous ==l'entrée ordinaire==, non sous le titre : il lit « mon maître », adressé à un hôte.
 
-Un chapitre plus loin, [[Lōt]] dit les mêmes consonnes à deux **malʾākhīm**, cette fois ==avec le patach== : mes maîtres, au pluriel, et le témoin range aussi sous l'ordinaire. Puis, plus loin dans le même chapitre, il les redit ==avec le qamets== — et le témoin range cette fois sous le titre.
+Un chapitre plus loin, [[Lōt]] dit les mêmes consonnes à deux **malʾākhīm**, cette fois ==avec le pathaḥ== : mes maîtres, au pluriel, et le témoin range aussi sous l'ordinaire. Puis, plus loin dans le même chapitre, il les redit ==avec le qamets== — et le témoin range cette fois sous le titre.
 
 ==Le même mot, les mêmes voyelles, deux entrées différentes.== En 18:3 le qamets est rangé sous l'ordinaire ; en 19:18 le même qamets est rangé sous le titre. ==Ce n'est donc pas la graphie qui décide== — c'est ce qu'on a jugé de la scène.
 

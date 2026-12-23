@@ -1,4 +1,4 @@
-# Tuval-Qayin
+# Tūval-Qayin
 
 ## Prononciation
 

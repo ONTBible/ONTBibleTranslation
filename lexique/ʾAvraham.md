@@ -42,13 +42,13 @@ Il n'est pas ==un juste== au sens moral. La **tsədāqāh** qui lui est comptée
 
 ## Ce sur quoi cette fiche repose
 
-*Bə-řéʾshīth* 17 à 25. Avant le changement de **shém**, voir [[ʾAvřām]]. Ce qui reste à venir : son cycle n'est pas entièrement écrit, et les *ʾIggəřōth* de Shaul le relisent de bout en bout — cette fiche sera reprise quand elles le seront.
+*Bə-řéʾshīth* 17 à 25. Avant le changement de **shém**, voir [[ʾAvřām]]. Ce qui reste à venir : son cycle n'est pas entièrement écrit, et les *ʾIggəřōth* de Shāʾūl le relisent de bout en bout — cette fiche sera reprise quand elles le seront.
 
 ## Voir aussi
 
 Ce qu'il était : [[ʾAvřām]].
 
-Sa maison : [[Sāřāh]] sa **ʾishshāh**, [[Hāgāř]] la **shifḥāh**, ==Ishmaʿel== et ==Yitsḥāq==.
+Sa maison : [[Sāřāh]] sa **ʾishshāh**, [[Hāgāř]] la **shifḥāh**, ==Yishmāʿéʾl== et ==Yitsḥāq==.
 
 Sa ligne : il descend de [[Shem-fils-de-Noaḥ|Shém]] par ==ʿÉvèř==, dont le nom donne *ʿivřī*.
 

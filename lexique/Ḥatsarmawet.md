@@ -12,7 +12,7 @@
 
 ## Le shém
 
-(*Ḥătsařmāwèth* / חֲצַרְמָוֶת). Littéralement ==la cour de la mort== — *hatser*, l'enclos ou la cour, et *māwèth*, la mort. Le **shém** est ==saisissant==, et le corpus ne l'explique pas.
+(*Ḥătsařmāwèth* / חֲצַרְמָוֶת). Littéralement ==la cour de la mort== — *ḥătsař*, l'enclos ou la cour, et *māwèth*, la mort. Le **shém** est ==saisissant==, et le corpus ne l'explique pas.
 
 ## Ce que le corpus en fait
 

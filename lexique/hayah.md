@@ -24,7 +24,7 @@ En *Genèse* 2:7, quand le souffle entre dans les narines, le texte ne dit pas q
 
 Garde cette construction en tête : partout où tu la rencontres, le français dira « être » et l'hébreu aura dit « passer à ».
 
-## Wa-yehi — la charnière du récit
+## Wa-yəhī — la charnière du récit
 
 Une seule forme de ce verbe paraît ==sept cent quatre-vingt-deux fois== dans le corpus hébreu : *wa-yəhī*, « et il advint ». Ce n'est pas un mot de contenu, c'est ==un mot d'articulation==. Il ouvre une scène, il marque qu'on passe d'un état de choses à un autre, il pose le pied du récit sur la marche suivante. Quand un narrateur veut dire *voici ce qui arriva alors*, il écrit ce mot-là.
 

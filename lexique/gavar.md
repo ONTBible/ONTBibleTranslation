@@ -19,7 +19,7 @@ Ce qu'il faut entendre dans ce verbe est donc très concret, et ce n'est pas « 
 
 Va voir la scène où le mot montre entièrement sa mécanique, parce qu'elle le fait paraître ==deux fois, pour les deux camps==.
 
-Une bataille dans le désert. [[Moshèh]] est sur la colline, les mains levées. Et le texte : « *quand [[Moshèh]] levait sa main, Israel l'emportait* » (*wə-gāvař Yisřāʾél* / וְגָבַר יִשְׂרָאֵל) ; « *et quand il reposait sa main, Amaleq l'emportait* » (*wə-gāvař ʿĂmāléq* / וְגָבַר עֲמָלֵק), *Exode* 17:11.
+Une bataille dans le désert. [[Moshèh]] est sur la colline, les mains levées. Et le texte : « *quand [[Moshèh]] levait sa main, Israel l'emportait* » (*wə-gāvař Yisřāʾél* / וְגָבַר יִשְׂרָאֵל) ; « *et quand il reposait sa main, ʿĂmāléq l'emportait* » (*wə-gāvař ʿĂmāléq* / וְגָבַר עֲמָלֵק), *Exode* 17:11.
 
 Le même verbe pour les deux. ==Il ne désigne pas un camp, il désigne une position dans un rapport== — et cette position se renverse à chaque fois qu'un bras retombe. Un mot qui nommerait une qualité ne pourrait pas basculer d'un côté à l'autre dans une seule phrase.
 

@@ -22,7 +22,7 @@
 ¹⁰ Après avoir engendré [[Qénān]], [[ʾĔnōsh]] vécut huit cent quinze ans et engendra des fils et des filles.
 ¹¹ Tous les jours d'[[ʾĔnōsh]] furent neuf cent cinq ans — et il mourut.
 
-¹² [[Qénān]] (*Qénān* / קֵינָן) vécut soixante-dix ans et engendra [[Mahălalʾél]] (*Mahălalʾél* / מַהֲלַלְאֵל) *[[[Mahălalʾél]] — de hallel (louange) et **ʾÉl** (**ʾĔlohīm**) : "la louange d'**ʾĔlohīm**". Un nom de relation fonctionnelle avec **ʾĔlohīm** inscrit dans la lignée de [[Shet|Shéth]]]* *[==c'est le premier **shém** de la ligne à porter **ʾÉl**==. [[Shet|Shéth]], [[ʾĔnōsh]], [[Qénān]] ne nommaient qu'un geste ou une condition d'homme ; à partir d'ici le nom d'un père contient ==le nom de celui devant qui il se tient==]*.
+¹² [[Qénān]] (*Qénān* / קֵינָן) vécut soixante-dix ans et engendra [[Mahălalʾél]] (*Mahălalʾél* / מַהֲלַלְאֵל) *[[[Mahălalʾél]] — de hallél (louange) et **ʾÉl** (**ʾĔlohīm**) : "la louange d'**ʾĔlohīm**". Un nom de relation fonctionnelle avec **ʾĔlohīm** inscrit dans la lignée de [[Shet|Shéth]]]* *[==c'est le premier **shém** de la ligne à porter **ʾÉl**==. [[Shet|Shéth]], [[ʾĔnōsh]], [[Qénān]] ne nommaient qu'un geste ou une condition d'homme ; à partir d'ici le nom d'un père contient ==le nom de celui devant qui il se tient==]*.
 ¹³ Après avoir engendré [[Mahălalʾél]], [[Qénān]] vécut huit cent quarante ans et engendra des fils et des filles.
 ¹⁴ Tous les jours de [[Qénān]] furent neuf cent dix ans — et il mourut.
 
@@ -65,4 +65,4 @@
 - *Wə-ʾénènnū — "il n'était plus" (refus délibéré du refrain wa-yamot pour [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] — le silence est l'information)*
 - *Prénoms hébreux : [[Qénān]], [[Mahălalʾél]], [[Yèřèd]], [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], [[Metoushelaḥ|Məthūshèlaḥ]], [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], [[Noaḥ]], Shém, [[Ḥām]], [[Yafet|Yèfèth]]*
 - *[[Noaḥ]] — de nūaḥ (repos fonctionnel) / yənaḥăménū — de nāḥam (consoler) : jeu de mots intraduisible noté en crochet*
-- *Bə-řéʾshīth 6 : commence avec *Genèse* 6:1 — le passage des **nəfīlīm** a été traité avec l'auteur, le chapitre est écrit et verrouillé. Décision arrêtée le 20 août 2026 : intraduisible, l'ambiguïté de napal maintenue, « géants » écarté*
+- *Bə-řéʾshīth 6 : commence avec *Genèse* 6:1 — le passage des **nəfīlīm** a été traité avec l'auteur, le chapitre est écrit et verrouillé. Décision arrêtée le 20 août 2026 : intraduisible, l'ambiguïté de nāfal maintenue, « géants » écarté*

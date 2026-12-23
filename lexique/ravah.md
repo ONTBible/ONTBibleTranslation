@@ -16,7 +16,7 @@ Ce qui vaut la peine est ce que le corpus en fait.
 
 ## La dotation
 
-Cinq fois dans *Genèse* 1-19, ce verbe paraît dans la formule qui dote un vivant de sa capacité : *peru u-revu* — ==soyez féconds, multipliez-vous==.
+Cinq fois dans *Genèse* 1-19, ce verbe paraît dans la formule qui dote un vivant de sa capacité : *pəřū ū-řəvū* — ==soyez féconds, multipliez-vous==.
 
     Genèse 1:22    aux grouillements des eaux et aux créatures ailées
     Genèse 1:28    à l'humain

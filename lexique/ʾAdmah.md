@@ -15,7 +15,7 @@ De *ʾădāmāh* (*ʾădāmāh* / אֲדָמָה) — ==le sol concret==, la gla
 
 Elle appartient aux ==villes de la plaine==, anéanties avec [[Sedom|Sədom]] et [[ʿĂmořāh]]. *Deutéronome* 29:22 (29:23) les nomme ensemble — ==Sədom, ʿĂmořāh, ʾAdmāh et Tsəvoyīm== — comme le souvenir de ce qui arrive à une terre : soufre, sel, embrasement, rien qui pousse.
 
-Et *Osée* 11:8 en fait autre chose. **YHWH** y dit : « *comment te livrerais-je, ʾÈfřayim ? comment te rendrais-je semblable à ==Adma== ?* » — et son **Nāḥam** s'émeut au-dedans de lui. Une ville dont le nom dit ==le sol== devient donc ==la mesure de ce qu'on ne veut pas faire subir==. Le corpus s'en sert pour dire un refus.
+Et *Osée* 11:8 en fait autre chose. **YHWH** y dit : « *comment te livrerais-je, ʾÈfřayim ? comment te rendrais-je semblable à ==ʾAdmāh== ?* » — et son **Nāḥam** s'émeut au-dedans de lui. Une ville dont le nom dit ==le sol== devient donc ==la mesure de ce qu'on ne veut pas faire subir==. Le corpus s'en sert pour dire un refus.
 
 ## Voir aussi
 

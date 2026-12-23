@@ -10,7 +10,7 @@
 
 (*Kasdīm* / כַּשְׂדִּים) est le nom hébreu du peuple de la basse Mésopotamie, dans le pays des deux fleuves, là où l'Euphrate ralentit avant les marais. Le français dit « les Chaldéens ». C'est la forme grecque *Khaldaioi* passée par le latin, et l'ONT l'écarte comme elle écarte Sodome pour [[Sedom|Sədom]] et l'Égypte pour [[Mitsřayim]] : ==un nom qui a traversé deux langues avant d'arriver n'est plus le nom==. Kasdīm est ce que le texte écrit.
 
-L'étymologie ne se laisse pas fixer, et le corpus ne la commente pas. On a rapproché le **shém** de ==Kesed==, neveu d'[[ʾAvřām]] par [[Nāḥōř]] — la table des peuples aime ce genre de rattachement —, mais rien dans le texte ne l'établit. ==L'ONT ne comble pas.==
+L'étymologie ne se laisse pas fixer, et le corpus ne la commente pas. On a rapproché le **shém** de ==Kèsèd==, neveu d'[[ʾAvřām]] par [[Nāḥōř]] — la table des peuples aime ce genre de rattachement —, mais rien dans le texte ne l'établit. ==L'ONT ne comble pas.==
 
 ## Un nom qui arrive mille ans trop tôt
 
@@ -26,7 +26,7 @@ C'est le point qui donne à ce **shém** tout son poids, et il faut le poser len
 
 [[ʾAvřām]] sort d'[[ʾŪř Kasdīm]]. C'est le premier départ du corpus, et **YHWH** s'en réclamera comme d'un acte fondateur : « *je suis **YHWH** qui t'ai fait sortir d'ʾŪř Kasdīm* ».
 
-Et mille ans plus tard, dans le même corpus, ce nom revient — mais comme ==l'empire==. Les Kasdīm sont alors la puissance néo-babylonienne : celle qui monte contre Yerushalaim, qui brûle le Bayith, et qui emmène le peuple là d'où il était parti. *Yiřməyāhū* les nomme sans cesse ; *Ḥăvaqqūq* bâtit tout son livre sur la question de savoir comment **YHWH** peut employer un tel instrument.
+Et mille ans plus tard, dans le même corpus, ce nom revient — mais comme ==l'empire==. Les Kasdīm sont alors la puissance néo-babylonienne : celle qui monte contre Yəřūshālaim, qui brûle le Bayith, et qui emmène le peuple là d'où il était parti. *Yiřməyāhū* les nomme sans cesse ; *Ḥăvaqqūq* bâtit tout son livre sur la question de savoir comment **YHWH** peut employer un tel instrument.
 
 Mettez les deux bouts côte à côte : ==la famille de la promesse sort du pays qui, mille ans plus tard, la déportera==. On part d'Ur, on reçoit une terre, on la perd, et l'on est ramené précisément d'où l'on venait.
 

@@ -27,9 +27,9 @@ Deux fois le verbe entre par sa négation, et deux fois ce qui manque n'est pas 
 
 Puis vient un tour de langue que le corpus emploie trois fois dans cette étendue, et toujours à un pivot :
 
-    Noaḥ mātsāʾ ḥén beʿeinei YHWH          Genèse 6:8
-    ʾim nāʾ mātsāʾthī ḥén beʿeineikha            Genèse 18:3
-    mātsāʾ ʿavdəkhā ḥén beʿeineikha             Genèse 19:19
+    Noaḥ mātsāʾ ḥén bə-ʿéné YHWH          Genèse 6:8
+    ʾim nāʾ mātsāʾthī ḥén bə-ʿénèkhā            Genèse 18:3
+    mātsāʾ ʿavdəkhā ḥén bə-ʿénèkhā             Genèse 19:19
 
 ==Trouver faveur aux yeux de==. [[Noaḥ]] avant les eaux, [[ʾAvřāhām]] devant ses trois visiteurs, [[Lōt]] au moment d'être tiré de [[Sedom|Sədom]] : les trois moments où quelqu'un est gardé pendant que le reste s'effondre.
 

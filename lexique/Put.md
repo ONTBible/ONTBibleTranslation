@@ -1,4 +1,4 @@
-# Put
+# Pūt
 
 ## Prononciation
 

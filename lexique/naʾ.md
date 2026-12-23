@@ -87,7 +87,7 @@ Il faut la donner quand même, parce qu'elle ferme la question de la politesse.
 
 À la porte de sa maison assiégée, [[Lōt]] emploie la particule ==deux fois dans
 un seul verset== pour offrir ses deux filles à la foule : « *hinnéh nāʾ li shəté
-vanot* », puis « *ʾōtsīʾāh nāʾ ʾèttén ʾălékhèm* ».
+vānōth* », puis « *ʾōtsīʾāh nāʾ ʾèttén ʾălékhèm* ».
 
 Rien, dans ce que cet homme fait là, n'est de l'ordre de la courtoisie. La
 particule y est pourtant, avec sa force entière. ==Ce n'est donc pas un

@@ -53,8 +53,8 @@ voit pas le bout==, et il faut lire ce composé sur sa fiche, non ici.
 
 ## Et un usage qu'on reconnaîtra
 
-**YHWH** dit à l'**ʾĀdām** qu'il mangera son pain *ʿad-shuvekha
-el-ha-ʾadamah* — ==jusqu'à ton retour vers le sol concret==. La préposition n'y
+**YHWH** dit à l'**ʾĀdām** qu'il mangera son pain *ʿad-shūvəkhā
+ʾèl-hā-ʾădāmāh* — ==jusqu'à ton retour vers le sol concret==. La préposition n'y
 fait rien d'extraordinaire : elle pose un terme, et ce terme est la mort.
 
 C'est le mot ordinaire d'une langue, employé à l'endroit le plus grave. ==Il n'a

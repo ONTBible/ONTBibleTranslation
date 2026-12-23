@@ -1,4 +1,4 @@
-# Řūaḥ ha-Qodesh
+# Řūaḥ ha-Qodèsh
 
 ## Prononciation
 

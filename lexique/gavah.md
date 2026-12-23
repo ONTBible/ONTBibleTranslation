@@ -39,7 +39,7 @@ Même verbe, même sujet, ==et c'est un éloge==. Ce qui a changé n'est pas la 
 
 Voici ce qui ferme la question.
 
-« *Et **YHWH** Tsevaot monta dans le **mishpāt**, et l'**ʾÉl** consacré fut consacré dans la **tsədāqāh*** » (*wa-yigbah YHWH tsəvāʾōth ba-mishpāt* / וַיִּגְבַּה יְהוָה צְבָאוֹת בַּמִּשְׁפָּט), *Ésaïe* 5:16.
+« *Et **YHWH** Tsəvāʾōth monta dans le **mishpāt**, et l'**ʾÉl** consacré fut consacré dans la **tsədāqāh*** » (*wa-yigbah YHWH tsəvāʾōth ba-mishpāt* / וַיִּגְבַּה יְהוָה צְבָאוֹת בַּמִּשְׁפָּט), *Ésaïe* 5:16.
 
 Un mot qui nommerait un défaut de caractère ne pourrait pas être employé de lui. Il l'est, ==et dans le même souffle que le **mishpāt** et la **tsədāqāh**== — c'est-à-dire au moment même où l'ordre est rendu droit. Le verbe est dit aussi de celui qu'il envoie : « *il sera exalté, élevé, et très haut* » (*yāřūm wə-nissāʾ wə-gāvah məʾod* / יָרוּם וְנִשָּׂא וְגָבַהּ מְאֹד), *Ésaïe* 52:13.
 

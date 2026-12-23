@@ -15,7 +15,7 @@ Il vient de la même racine que le **mishpāt**, la décision qui remet les part
 
 Notre « juge » évoque autre chose : une profession, une robe, une salle, un homme dont le métier est d'appliquer un texte à un cas. Le ==shofét== n'applique rien. Il ==discerne== dans une situation concrète où passe le droit, et il rétablit. C'est un geste de **bīnāh** avant d'être un geste d'autorité.
 
-Ce qui explique une chose qui déroute toujours dans le livre qui porte son nom. Les ==shoftim== n'y jugent presque jamais d'affaires : ils délivrent, ils rassemblent, ils mènent au combat. On croit à une bizarrerie de vocabulaire. Ce n'en est pas une — ==rétablir l'ordre fonctionnel==, c'est aussi bien trancher un litige que chasser l'oppresseur qui empêche un peuple de vivre. Un seul mot, parce qu'un seul geste.
+Ce qui explique une chose qui déroute toujours dans le livre qui porte son nom. Les ==shofətīm== n'y jugent presque jamais d'affaires : ils délivrent, ils rassemblent, ils mènent au combat. On croit à une bizarrerie de vocabulaire. Ce n'en est pas une — ==rétablir l'ordre fonctionnel==, c'est aussi bien trancher un litige que chasser l'oppresseur qui empêche un peuple de vivre. Un seul mot, parce qu'un seul geste.
 
 De là vient le titre le plus lourd que le corpus donne à **YHWH**. Quand ==ʾAvřāhām== plaide pour ==Sədom==, il l'appelle ==le ==shofét== de toute la Terre== — et sa question n'est pas de savoir si **YHWH** est bon. Il demande si ==celui dont la charge est de rétablir l'ordre== va emporter le **tsaddīq** avec le **řāshāʿ**. On ne pose cette question qu'à un ==shofét==, et on ne la pose que parce qu'on attend qu'il fasse son office.
 

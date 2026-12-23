@@ -42,7 +42,7 @@ En *Bə-řéʾshīth* 17, dans la même scène qui reformule celui de son **ʾī
 
 Ce qu'elle devient : [[Sāřāh]].
 
-Sa maison : [[ʾAvřām]] son **ʾīsh**, [[Hāgāř]] sa **shifḥāh**, ==Ishmaʿel== qu'elle n'a pas porté.
+Sa maison : [[ʾAvřām]] son **ʾīsh**, [[Hāgāř]] sa **shifḥāh**, ==Yishmāʿéʾl== qu'elle n'a pas porté.
 
 Ce que son histoire touche : la **shifḥāh** et sa sphère, et le *bānāh* de *Bə-řéʾshīth* 2.
 

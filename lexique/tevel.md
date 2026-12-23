@@ -28,7 +28,7 @@ Le **tévél** est ==l'étendue habitée==, et on n'en fait ==rien==. C'est la t
 
 ==Il ne paraît jamais en prose.== Les trente-six emplois sont ==tous dans des poèmes== — le psautier, *Yəshaʿyāhū*, *ʾIyyōv*, *Mishlé*, et les trois chants enchâssés dans les récits, dont celui de la femme qui rend son fils. ==Pas une seule fois pour situer un champ, une ville, une frontière.== On ne se rend pas au **tévél**. On le chante.
 
-==Il traîne ses habitants avec lui.== Sur les trente-six emplois, ==quatorze== portent dans le même verset un mot de ce qui l'habite : « *tévél we-yoshvei vāh* » (תֵּבֵל וְיֹשְׁבֵי בָהּ), « *le **tévél** et ceux qui y demeurent* » ; « *tévél wə-khol tsèʾĕtsāʾèhā* » (תֵּבֵל וְכָל צֶאֱצָאֶיהָ), « *le **tévél** et tout ce qui en sort* ». Le mot appelle le peuplement comme *ʿèřèv* appelle *boqèř*.
+==Il traîne ses habitants avec lui.== Sur les trente-six emplois, ==quatorze== portent dans le même verset un mot de ce qui l'habite : « *tévél wə-yoshəvé vāh* » (תֵּבֵל וְיֹשְׁבֵי בָהּ), « *le **tévél** et ceux qui y demeurent* » ; « *tévél wə-khol tsèʾĕtsāʾèhā* » (תֵּבֵל וְכָל צֶאֱצָאֶיהָ), « *le **tévél** et tout ce qui en sort* ». Le mot appelle le peuplement comme *ʿèřèv* appelle *boqèř*.
 
 ## Ce que « le monde » importe
 
@@ -46,7 +46,7 @@ Trois emplois suffisent à montrer la fonction.
 
 ==Il est posé, et il tient.== « *Tikkōn tévél bal timmōt* » (תִּכּוֹן תֵּבֵל בַּל תִּמּוֹט), « *le **tévél** est établi, il ne vacillera pas* » (*Psaumes* 96:10). La phrase suit immédiatement « **YHWH** règne » : ==la stabilité de l'étendue habitée est l'effet du règne==, non une propriété de la matière. Retire le règne, et ce n'est pas la matière qui manque — c'est la tenue, ce que dit déjà le **māqōm**.
 
-==Il n'a aucun propriétaire humain.== « *Ki li tévél u-meloʾah* » (כִּי לִי תֵבֵל וּמְלֹאָהּ), « *car à moi le **tévél** et ce qui le remplit* » (*Psaumes* 50:12). On achète un champ d'**ʾădāmāh**, on reçoit une **ʾèřèts** en héritage. ==Le **tévél**, jamais== : le corpus ne connaît personne qui en possède une part.
+==Il n'a aucun propriétaire humain.== « *kī lī thévél ū-məloʾāh* » (כִּי לִי תֵבֵל וּמְלֹאָהּ), « *car à moi le **tévél** et ce qui le remplit* » (*Psaumes* 50:12). On achète un champ d'**ʾădāmāh**, on reçoit une **ʾèřèts** en héritage. ==Le **tévél**, jamais== : le corpus ne connaît personne qui en possède une part.
 
 ==Il est l'objet du jugement.== « *Yishpot tévél bə-tsèdèq* » (יִשְׁפֹּט תֵּבֵל בְּצֶדֶק), « *il jugera le **tévél** avec **tsèdèq*** » (*Psaumes* 9:9). Et c'est cohérent jusqu'au bout : ==on ne juge pas un sol==. Le **mishpāt** ne se prononce que là où il y a des vivants, et c'est précisément ce que ce mot-là nomme.
 

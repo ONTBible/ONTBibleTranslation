@@ -54,7 +54,7 @@ Le mot de celui qui prévaut, et le mot de la courbure sous laquelle on ploie, d
 
 Attention à un mot qui s'écrit exactement pareil et qui n'est pas celui-ci.
 
-Au bord d'une mer méridionale, en territoire d'Edom, il y a un port d'où partent les flottes : *ʿÈtsyōn Gèvèř* (*bə-ʿÈtsyōn Gāvèř* / בְּעֶצְיוֹן גָּבֶר), *Nombres* 33:35. Le second élément de ce **shém** a ==les mêmes lettres et les mêmes voyelles== que le mot de cette fiche, et ce n'est pas lui : le témoin lui donne un autre numéro et le marque comme nom propre. Il paraît sept fois, dont ==deux dans la Torah==, aux étapes du désert et sur la route qui longe Edom.
+Au bord d'une mer méridionale, en territoire d'Edom, il y a un port d'où partent les flottes : *ʿÈtsyōn Gèvèř* (*bə-ʿÈtsyōn Gāvèř* / בְּעֶצְיוֹן גָּבֶר), *Nombres* 33:35. Le second élément de ce **shém** a ==les mêmes lettres et les mêmes voyelles== que le mot de cette fiche, et ce n'est pas lui : le témoin lui donne un autre numéro et le marque comme nom propre. Il paraît sept fois, dont ==deux dans la Torah==, aux étapes du désert et sur la route qui longe ʾĔdōm.
 
 Un lecteur qui toucherait ce mot-là ne doit pas arriver ici. ==Rien dans la graphie ne les sépare ; seul le témoin les sépare==, et c'est la raison d'être du numéro porté en bas de cette fiche.
 

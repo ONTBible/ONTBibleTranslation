@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Hāřān* / הָרָן) — et le corpus ==ne l'explique pas==. Il faut mesurer ce silence. Dans les cinq versets où Hāřān paraît, presque tous les autres noms sont ouverts : [[Lōt]] vient de *lūt*, s'envelopper ; [[Milkāh]] de *mèlèkh*, la reine ; [[Yiskāh]] de *sakah*, regarder ; [[Sarai|Sāřay]] de *sař*, la souveraine ; et le **shém** de [[Tèřaḥ]] lui-même se rattache peut-être à *yāřéaḥ*, la lune du pays qu'ils quittent. Autour de lui, ==toute la maison porte un sens qu'on peut dire==.
+(*Hāřān* / הָרָן) — et le corpus ==ne l'explique pas==. Il faut mesurer ce silence. Dans les cinq versets où Hāřān paraît, presque tous les autres noms sont ouverts : [[Lōt]] vient de *lūt*, s'envelopper ; [[Milkāh]] de *mèlèkh*, la reine ; [[Yiskāh]] de *sākhāh*, regarder ; [[Sarai|Sāřay]] de *sař*, la souveraine ; et le **shém** de [[Tèřaḥ]] lui-même se rattache peut-être à *yāřéaḥ*, la lune du pays qu'ils quittent. Autour de lui, ==toute la maison porte un sens qu'on peut dire==.
 
 Lui, non. Le fils qui meurt le premier est aussi ==celui dont le nom ne dit rien==. Le texte ne le commente pas ; il ne comble pas ce vide, et l'ONT ne le comble pas non plus.
 
@@ -20,7 +20,7 @@ Il meurt ==avant son père==, à [[ʾŪř Kasdīm]], dans le pays de sa naissanc
 
 Hāřān est ==le premier du corpus à casser cet ordre==. *ʿal-pəné Tèřaḥ ʾāvīw* : en présence de son père, ou devant lui — l'hébreu laisse les deux lectures, et les deux disent la même chose. Le vieil homme est là, debout, et c'est lui qui reste.
 
-Le récit ne dit pas de quoi il meurt. Il dit ==où== : *be-erets moladeto*, dans le pays de sa naissance. Et c'est le mot même que **YHWH** emploiera au premier verset de *Bə-řéʾshīth* 12 pour ordonner à son frère d'en sortir — *mi-mōladtəkhā*, « de ta terre natale ». ==Ce dont [[ʾAvřāhām]] devra sortir est ce dans quoi son frère est mort.==
+Le récit ne dit pas de quoi il meurt. Il dit ==où== : *bə-ʾèřèts mōladtō*, dans le pays de sa naissance. Et c'est le mot même que **YHWH** emploiera au premier verset de *Bə-řéʾshīth* 12 pour ordonner à son frère d'en sortir — *mi-mōladtəkhā*, « de ta terre natale ». ==Ce dont [[ʾAvřāhām]] devra sortir est ce dans quoi son frère est mort.==
 
 ### Ce qu'il laisse
 

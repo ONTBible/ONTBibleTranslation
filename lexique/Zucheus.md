@@ -49,7 +49,7 @@ Trois lectures restent ouvertes, et ==aucune n'est attestée== :
 
 | squelette | racine possible | ce qu'il donnerait |
 |---|---|---|
-| ז + כ | ז־כ־ה — ==être clair, être pur==, l'emporter dans une cause | la racine de *Zakkai* ; un khaf, donc `kh` et non `ḥ` |
+| ז + כ | ז־כ־ה — ==être clair, être pur==, l'emporter dans une cause | la racine de *Zakkay* ; un khaf, donc `kh` et non `ḥ` |
 | ז + ח | ז־ח־ל — ==ramper== ; ז־ח־ח | maigre pour un théonyme, mais la chaîne ne l'exclut pas |
 | ni l'un ni l'autre | — | ==un nom forgé ou étranger==, ce qu'un dieu chaldéen peut très bien être |
 

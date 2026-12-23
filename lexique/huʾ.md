@@ -20,7 +20,7 @@ verbe==.
 
     be-sha-gam hūʾ vāsāř         car lui, **bāsāř**
     taʾăwāh hūʾ lā-ʿénayim      désirable, lui, pour les yeux
-    wə-hūʾ khohen lə-ʾÉl ʿÈlyōn  et lui, **kohén** d'**ʾÉl ʿÈlyōn**
+    wə-hūʾ khohén lə-ʾÉl ʿÈlyōn  et lui, **kohén** d'**ʾÉl ʿÈlyōn**
 
 Le français ne peut écrire ces phrases sans ajouter un verbe. Il faut savoir
 qu'on l'ajoute. ==Dans l'hébreu, l'identité ne se prédique pas : elle se
@@ -36,7 +36,7 @@ C'est l'emploi le plus frappant, et il est concentré dans *Bə-řéʾshīth* 14
 Le récit de la guerre des rois est plein de noms de lieux anciens, que son
 lecteur ne reconnaît plus. Alors le narrateur s'arrête et pose un pronom :
 
-    ʿÉmèq ha-Siddim — hūʾ Yām ha-Mèlaḥ
+    ʿÉmèq ha-Siddīm — hūʾ Yām ha-Mèlaḥ
     ʿEn Mishpāt — hīʾ [[Qādésh]]
     ʿÉmèq Shāwéh — hūʾ ʿÉmèq ha-Melekh
     Bèlaʿ — hīʾ [[Tsoʿař]]

@@ -1,4 +1,4 @@
-# sim
+# sīm
 
 ## Prononciation
 

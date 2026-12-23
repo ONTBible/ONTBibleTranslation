@@ -7,7 +7,7 @@
 
 ## Titre & **shém**
 
-*Ḥăzōn ==ʾAvřāhām==* (חֲזוֹן אַבְרָהָם) : « la vision d'[[ʾAvřāhām]] ». *Ḥāzōn* est le terme natif du Second Temple pour la vision reçue (Daniel 7:1, 8:1 ; titres de Yəshaʿyāhū, ʿOvadyāh, Naḥūm, Ḥăvaqqūq) — jamais *giluy*, calque rabbinique tardif du grec. Le français « Apocalypse d'Abraham » n'est qu'un pont.
+*Ḥăzōn ==ʾAvřāhām==* (חֲזוֹן אַבְרָהָם) : « la vision d'[[ʾAvřāhām]] ». *Ḥāzōn* est le terme natif du Second Temple pour la vision reçue (Daniel 7:1, 8:1 ; titres de Yəshaʿyāhū, ʿOvadyāh, Naḥūm, Ḥăvaqqūq) — jamais *gillūy*, calque rabbinique tardif du grec. Le français « Apocalypse d'Abraham » n'est qu'un pont.
 
 ## Régime d'auteur
 
@@ -66,7 +66,7 @@ Sa réponse est architecturale, non morale : il fut porté au-dessus du firmamen
 
 > un original ==hébreu== perdu → une version ==grecque== perdue → ==six manuscrits slavons== (le *Codex Sylvester*, XIVᵉ s., seul où le livre se tienne à part ; deux autres du XVIᵉ-XVIIᵉ ; trois qui n'en portent que des morceaux) → ==Tikhonravov, 1863==, qui les édite le premier → ==Bonwetsch, 1897== (allemand, avec l'apparat critique et les sigles des six témoins) et ==Box et Landsman, 1918== (anglais, sur le *Sylvester*, avec les variantes en note et les rétroversions hébraïques de l'éditeur) → ==l'ONT==.
 
-*Ce que cela coûte, et ce que cela permet.* Nous sommes à ==quatre maillons== du slavon et à six de l'hébreu, et il ne faut pas le maquiller. Trois choses le rendent tenable. D'abord, les deux éditions sont ==indépendantes== : ce sur quoi elles s'accordent n'est pas un artefact de traducteur. Ensuite, elles portent toutes deux ==l'apparat critique== — on sait donc, verset par verset, quel manuscrit dit quoi, et l'ONT restitue le témoin ancien en signalant l'écart plutôt qu'en harmonisant. Enfin, l'éditeur anglais est ==hébraïsant de métier== et remonte lui-même, en note, les hébraïsmes qu'il reconnaît sous le slavon — *ʾèvèn məřūmāh*, *bar 'ishta*, *asa etsah*, *la-ʿăvod* : ce ne sont pas nos conjectures, ce sont ==les siennes, vérifiables==.
+*Ce que cela coûte, et ce que cela permet.* Nous sommes à ==quatre maillons== du slavon et à six de l'hébreu, et il ne faut pas le maquiller. Trois choses le rendent tenable. D'abord, les deux éditions sont ==indépendantes== : ce sur quoi elles s'accordent n'est pas un artefact de traducteur. Ensuite, elles portent toutes deux ==l'apparat critique== — on sait donc, verset par verset, quel manuscrit dit quoi, et l'ONT restitue le témoin ancien en signalant l'écart plutôt qu'en harmonisant. Enfin, l'éditeur anglais est ==hébraïsant de métier== et remonte lui-même, en note, les hébraïsmes qu'il reconnaît sous le slavon — *ʾèvèn məřūmāh*, *bar 'ishta*, *ʿāsāh ʿétsāh*, *la-ʿăvod* : ce ne sont pas nos conjectures, ce sont ==les siennes, vérifiables==.
 
 *La voie qui reste ouverte.* Des modèles de lecture automatique du slavon d'église existent aujourd'hui, entraînés sur des imprimés et des manuscrits des XIᵉ-XVIIᵉ siècles. Ils ne sont pas hors d'atteinte, et le jour où l'un d'eux passerait sur les planches de Tikhonravov ou de Bonwetsch, ==le maillon des traductions tomberait==. C'est un chantier réel, et il est nommé ici pour qu'il ne se perde pas.
 
@@ -113,9 +113,9 @@ Et une convergence qui mérite d'être relevée. Le livre se referme sur « *le
 
 L'écho le plus net est aussi le plus surprenant. Dans *Bə-řéʾshīth ha-Yōḥānān* 8:56, Yéshūaʿ dit : « [[ʾAvřāhām]] *votre père a tressailli de voir mon jour ; il l'a vu, et il s'est réjoui.* » La phrase suppose acquise, chez ses auditeurs, ==une tradition où il fut montré à ʾAvřāhām ce qui viendrait== — ce qui est précisément la revendication de ce livre. Elle ne la tire pas d'ici, et ce livre ne la tire pas de là : les deux témoignent d'un réel qui circulait.
 
-Shaul, de la même génération, argumente tout entier sur le chapitre que ce livre traverse : « [[ʾAvřāhām]] *fit **ʾĕmūnā** à **ʾĔlohīm**, et cela lui fut compté comme **tsədāqāh*** » (*Genèse* 15:6, repris en *El HaRomiyim* 4 et *El HaGalatiyim* 3). Deux lectures d'un même chapitre, contemporaines et indépendantes : l'une déploie ce qu'[[ʾAvřāhām]] *crut*, l'autre ce qu'il *vit*.
+Shāʾūl, de la même génération, argumente tout entier sur le chapitre que ce livre traverse : « [[ʾAvřāhām]] *fit **ʾĕmūnā** à **ʾĔlohīm**, et cela lui fut compté comme **tsədāqāh*** » (*Genèse* 15:6, repris en *Romains* 4 et *Galates* 3). Deux lectures d'un même chapitre, contemporaines et indépendantes : l'une déploie ce qu'[[ʾAvřāhām]] *crut*, l'autre ce qu'il *vit*.
 
-Shaul encore, ravi jusqu'au troisième ciel et ne sachant dire si ce fut dans le corps ou hors du corps (*El HaQorintiyim* 12:2-4) : la montée d'[[ʾAvřāhām]] est du même ordre — portée, corporelle, sans que rien se détache. C'est la cosmologie native d'un Hébreu du Second Temple, non le vol d'une âme.
+Shāʾūl encore, ravi jusqu'au troisième ciel et ne sachant dire si ce fut dans le corps ou hors du corps (*2 Corinthiens* 12:2-4) : la montée d'[[ʾAvřāhām]] est du même ordre — portée, corporelle, sans que rien se détache. C'est la cosmologie native d'un Hébreu du Second Temple, non le vol d'une âme.
 
 Enfin le *Maḥăzéh Yōḥānān* (n° 70), qui occupe dans la *Bəřīth Ḥădāshāh* le mode que ce livre ouvre dans la Kənèsèth : le trône, les vivants, les yeux, la trompette du rassemblement. Le vocabulaire est le même parce que la traversée est la même.
 

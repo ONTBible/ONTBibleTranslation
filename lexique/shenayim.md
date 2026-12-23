@@ -14,18 +14,18 @@ L'hébreu ne compte pas un, deux, trois avec la même machine. Il a ==une forme 
 
 ## Il s'accorde comme on s'y attend — et c'est remarquable
 
-*shənayim* est masculin, *shtayim* est féminin, et chacun va avec un nom de son propre genre. ==Accord direct, sans surprise.== Ce qui mérite d'être dit, c'est que ce ne sera plus vrai au nombre suivant. À partir de trois et jusqu'à dix, l'hébreu ==croise les genres== : un nombre de forme féminine compte des noms masculins. Un et deux sont les deux seuls à se comporter normalement — voir la fiche de *ḥāmésh*.
+*shənayim* est masculin, *shətayim* est féminin, et chacun va avec un nom de son propre genre. ==Accord direct, sans surprise.== Ce qui mérite d'être dit, c'est que ce ne sera plus vrai au nombre suivant. À partir de trois et jusqu'à dix, l'hébreu ==croise les genres== : un nombre de forme féminine compte des noms masculins. Un et deux sont les deux seuls à se comporter normalement — voir la fiche de *ḥāmésh*.
 
 ## L'état construit, qui est la forme qu'on rencontre
 
-Dans la phrase, on lit rarement *shənayim* nu. On lit *shəné* — « les deux de » — ou *shtey* au féminin. Le corpus l'écrit ainsi partout :
+Dans la phrase, on lit rarement *shənayim* nu. On lit *shəné* — « les deux de » — ou *shəté* au féminin. Le corpus l'écrit ainsi partout :
 
 - *shəné ha-məʾořoth*, ==les deux luminaires== de *Bə-řéʾshīth* 1, posés pour gouverner le jour et la nuit ;
-- *shənayim mikol*, ==deux de chaque== espèce vivante que [[Noaḥ]] fait entrer dans l'arche ;
+- *shənayim mi-kol*, ==deux de chaque== espèce vivante que [[Noaḥ]] fait entrer dans l'arche ;
 - *shəné ha-malʾākhīm*, ==les deux **malʾākhīm**== qui arrivent à [[Sedom|Sədom]] le soir ;
-- *shtey nāshīm*, ==les deux **nāshīm**== de [[Lamekh-fils-de-Metoushael|Lèmèkh]], la première fois que le corpus en compte deux pour un seul **ʾīsh**.
+- *shəté nāshīm*, ==les deux **nāshīm**== de [[Lamekh-fils-de-Metoushael|Lèmèkh]], la première fois que le corpus en compte deux pour un seul **ʾīsh**.
 
-Et *shneim-ʿasar*, douze, ==garde le deux visible à l'intérieur== : deux-et-dix.
+Et *shəném-ʿāsāř*, douze, ==garde le deux visible à l'intérieur== : deux-et-dix.
 
 ## Formes
 

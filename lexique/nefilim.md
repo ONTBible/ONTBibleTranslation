@@ -17,11 +17,11 @@ C'est cette frontière que quatre versets, au seuil du **mabbūl**, racontent fr
 
 Ce que sont ces êtres, tu le sais déjà depuis le village : ==ni gardiens des Cieux ni serviteurs de la Terre==. Un poids déplacé entre les domaines. Aucun office ne les attend nulle part. Leur monstruosité n'a rien de physique — elle est là, dans ce qu'ils n'ont pas : ==aucune place où être==.
 
-Le mot vient de *napal*, tomber. Trois lectures s'en tirent, et l'hébreu ne choisit pas : ==ceux qui sont tombés==, les êtres d'en haut qui ont quitté leur domaine ; ==ceux qui font tomber==, dont la présence entraîne les autres à la ruine ; ==les êtres de la chute==, ceux qui sont issus d'un franchissement. L'ONT maintient les trois, parce que trancher donnerait au lecteur français une clarté que le lecteur hébreu n'a jamais eue.
+Le mot vient de *nāfal*, tomber. Trois lectures s'en tirent, et l'hébreu ne choisit pas : ==ceux qui sont tombés==, les êtres d'en haut qui ont quitté leur domaine ; ==ceux qui font tomber==, dont la présence entraîne les autres à la ruine ; ==les êtres de la chute==, ceux qui sont issus d'un franchissement. L'ONT maintient les trois, parce que trancher donnerait au lecteur français une clarté que le lecteur hébreu n'a jamais eue.
 
 Ce qu'ils ne sont pas, en revanche : des ==géants==. En traduisant en grec, au troisième siècle avant notre ère, la Septante a rendu *nəfīlīm* par *gigantes* — et vingt-deux siècles d'imagerie ont suivi, jusqu'aux colosses des bibles illustrées. Le mot hébreu ne dit rien d'une taille. Il dit une chute.
 
-Le même verset les appelle aussi **gibbořīm**, les puissants, et ajoute *anshei ha-shem* — « les hommes du **shém** », ceux dont le nom porte loin. Le renom est bien là ; c'est un renom de démesure et non d'ordre. Le *Sefar Gibbaraya* prend la remarque au sérieux jusqu'au bout : il place ==Gilgamesh== lui-même, le héros que les **gōyim** chantent, dans l'assemblée des **gibbarayaʾ** soumis au jugement. Ce que les nations élèvent, la Torah l'avait déjà classé.
+Le même verset les appelle aussi **gibbořīm**, les puissants, et ajoute *ʾanshé ha-shém* — « les hommes du **shém** », ceux dont le nom porte loin. Le renom est bien là ; c'est un renom de démesure et non d'ordre. Le *Sefar Gibbaraya* prend la remarque au sérieux jusqu'au bout : il place ==Gilgamesh== lui-même, le héros que les **gōyim** chantent, dans l'assemblée des **gibbarayaʾ** soumis au jugement. Ce que les nations élèvent, la Torah l'avait déjà classé.
 
 Leur ombre ne s'arrête pas là. *Genèse* 10:8 dit de ==Nimřod== qu'il fut « l'inauguration du **gibbōř** » — la démesure d'avant les eaux, revenue en habit politique. *Bə-řéʾshīth* 14 croise les **řəfāʾīm**, vestige des peuples d'avant l'ordre actuel des nations.
 
