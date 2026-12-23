@@ -29,7 +29,7 @@ Qui, « on » ? L'hébreu ne le dit pas. Les anciens ont compris de plusieurs 
 - le livre des *Jubilés* aussi : c'est lui qui commença ;
 - des sages juifs lisent presque le contraire : en son temps, on se mit à appeler ainsi des idoles.
 
-L'ONT garde la phrase ouverte, comme en hébreu. Elle remarque seulement que cet appel est raconté à la naissance d'un homme qui s'appelle ==l'humain==. « *Qu'est-ce que l'ʾĕnōsh, que tu te souviennes de lui ?* » demande un psaume (*Psaumes* 8:5).
+L'ONT garde la phrase ouverte, comme en hébreu. Elle remarque seulement que cet appel est raconté à la naissance d'un homme qui s'appelle ==l'humain==. « *Qu'est-ce que l'ʾĕnōsh, que tu te souviennes de lui ?* » demande un psaume (*Psaumes* 8:5 (8:4)).
 
 ## Ce que l'on sait de lui
 

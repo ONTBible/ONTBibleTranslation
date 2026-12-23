@@ -15,7 +15,7 @@
 
 Un homme est acculé. Une troupe devant lui, une muraille derrière, et l'espace entre les deux se referme. L'hébreu appelle cela *tsāřāh* (צָרָה), la détresse, un mot de la même famille que *tsař* (צַר), ==l'étroit==. On est serré.
 
-Maintenant la troupe s'écarte, et l'homme peut marcher. Un psaume dit ce moment-là : « *dans l'étroit, tu m'as fait du large* » (*ba-tsāř hiřḥavtā lī* / בַּצָּר הִרְחַבְתָּ לִּי), *Psaumes* 4:2. Quand quelqu'un tire un autre de là, l'hébreu a un verbe : *hōshīaʿ* (הוֹשִׁיעַ), ==tirer d'affaire, délivrer==. Et c'est de lui que ce **shém** est fait.
+Maintenant la troupe s'écarte, et l'homme peut marcher. Un psaume dit ce moment-là : « *dans l'étroit, tu m'as fait du large* » (*ba-tsāř hiřḥavtā lī* / בַּצָּר הִרְחַבְתָּ לִּי), *Psaumes* 4:2 (4:1). Quand quelqu'un tire un autre de là, l'hébreu a un verbe : *hōshīaʿ* (הוֹשִׁיעַ), ==tirer d'affaire, délivrer==. Et c'est de lui que ce **shém** est fait.
 
 Beaucoup de savants ont pensé que le verbe voulait dire, au départ, « donner du large », à cause d'un mot arabe qui dit « être vaste ». L'image est belle. Mais des noms propres très anciens, chez les peuples voisins, montrent une autre racine, et le lien avec le mot arabe est aujourd'hui contesté. ==On ne sait donc pas quelle image dormait dans le verbe.== Ce qu'il fait, lui, est sûr : il délivre.
 

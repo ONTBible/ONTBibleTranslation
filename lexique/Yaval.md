@@ -8,7 +8,7 @@
 
 ## Le shém
 
-*Yāvāl* (*Yāvāl* / יָבָל) fait entendre un verbe qui veut dire ==conduire, mener==. Un psaume demande : « *qui me conduira à la ville forte ?* » (*Psaumes* 60:11). Un berger conduit ses bêtes, et le nom va bien au métier.
+*Yāvāl* (*Yāvāl* / יָבָל) fait entendre un verbe qui veut dire ==conduire, mener==. Un psaume demande : « *qui me conduira à la ville forte ?* » (*Psaumes* 60:11 (60:9)). Un berger conduit ses bêtes, et le nom va bien au métier.
 
 La même racine donne un nom commun, *yāvāl*, « le cours d'eau » (*Ésaïe* 30:25). D'autres pensent plutôt à *yōvél*, « le bélier ». Le texte ne choisit pas : il n'explique pas le nom.
 

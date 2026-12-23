@@ -11,7 +11,7 @@
 
 *Pīshōn* (*Pīshōn* / פִּישׁוֹן) est ==le premier des quatre fleuves== qui sortent d'[[ʿÉdèn]]. On rattache d'ordinaire son nom au verbe *pūsh* (*pūsh* / פּוּשׁ), mais sans certitude.
 
-Ce verbe est rare, et on ne s'accorde pas sur son sens. Certains lisent « grandir, prendre des forces », d'autres « bondir ». On l'emploie pour des veaux au pré (*Malachie* 3:20) et pour des cavaliers qui chargent (*Habacuc* 1:8). Pour un fleuve, les deux images vont bien.
+Ce verbe est rare, et on ne s'accorde pas sur son sens. Certains lisent « grandir, prendre des forces », d'autres « bondir ». On l'emploie pour des veaux au pré (*Malachie* 3:20 (4:2)) et pour des cavaliers qui chargent (*Habacuc* 1:8). Pour un fleuve, les deux images vont bien.
 
 ## Le fleuve de l'or
 

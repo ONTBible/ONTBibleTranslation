@@ -35,7 +35,7 @@ Un autre vieil homme, bien plus tard. On amène à Yaʿăqov ses deux petits-fil
 
 Yōséf veut corriger : pas ainsi, mon père. « *Je sais, mon fils, je sais* », dit le vieillard (48:19). Lui qui avait pris jadis la place de l'aîné, dans le noir, sait cette fois ce qu'il fait.
 
-Il y a eu aussi la nuit au bord de la rivière. Yaʿăqov tient un inconnu et ne lâche pas : « *je ne te laisserai pas aller que tu ne m'aies* bāřakh » (32:27, 32:26 dans les Bibles françaises). Il l'obtient. ==Au lever du soleil, il boite.==
+Il y a eu aussi la nuit au bord de la rivière. Yaʿăqov tient un inconnu et ne lâche pas : « *je ne te laisserai pas aller que tu ne m'aies* bāřakh » (32:27 (32:26)). Il l'obtient. ==Au lever du soleil, il boite.==
 
 ## Trois phrases sur de l'argent
 

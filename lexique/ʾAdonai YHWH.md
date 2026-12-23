@@ -21,7 +21,7 @@ Mais ici, **ʾĂdonāy** est déjà écrit juste à côté : אדני יהוה. 
 Le Nom porte ces voyelles-là 306 fois. Chaque fois, **ʾĂdonāy** est son voisin :
 
 - 301 fois devant : אֲדֹנָי יְהוִה ;
-- 5 fois derrière : יְהוִה אֲדֹנָי (Habacuc 3:19 ; Psaumes 68:21 ; 109:21 ; 140:8 ; 141:8).
+- 5 fois derrière : יְהוִה אֲדֹנָי (Habacuc 3:19 ; Psaumes 68:21 (68:20) ; 109:21 ; 140:8 ; 141:8).
 
 Il y a des versets où les deux mots se touchent sans former un seul nom. Là, rien ne change. « **YHWH** *m'a abandonnée*, dit Tsiyyōn, *et* **ʾĂdonāy** *m'a oubliée* » (Ésaïe 49:14) : le Nom garde ses voyelles habituelles.
 

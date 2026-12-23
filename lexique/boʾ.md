@@ -24,7 +24,7 @@ Entré où ? Le texte ne le dit pas. Nous disons que le soleil « se couche »
 
 Les gens de Babylone parlaient de même. Ils disaient « l'entrée du soleil » pour le soir, et aussi pour l'occident. L'hébreu a tiré du même verbe un mot pareil, *māvōʾ* : « *du lever du soleil jusqu'à son entrée* » (*Malachie* 1:11).
 
-Un psaume dit d'où il sort : comme un jeune marié, de sa chambre (*Psaumes* 19:6, 19:5 dans les Bibles françaises).
+Un psaume dit d'où il sort : comme un jeune marié, de sa chambre (*Psaumes* 19:6 (19:5)).
 
 ## Une carte à hauteur de marcheur
 

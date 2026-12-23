@@ -11,7 +11,7 @@
 
 ### Ceux de la terre sèche
 
-Le mot est sans doute bâti sur *tsiyyāh* (צִיָּה), ==la terre sèche==. Un psaume la décrit de l'intérieur, par la soif : « *dans une **ʾèřèts** de sécheresse, épuisée, sans eau* » (*bə-ʾèřèts tsiyyāh wə-ʿāyéf bəlī māyim* / בְּאֶרֶץ צִיָּה וְעָיֵף בְּלִי מָיִם), *Psaumes* 63:2.
+Le mot est sans doute bâti sur *tsiyyāh* (צִיָּה), ==la terre sèche==. Un psaume la décrit de l'intérieur, par la soif : « *dans une **ʾèřèts** de sécheresse, épuisée, sans eau* » (*bə-ʾèřèts tsiyyāh wə-ʿāyéf bəlī māyim* / בְּאֶרֶץ צִיָּה וְעָיֵף בְּלִי מָיִם), *Psaumes* 63:2 (63:1).
 
 La finale *-i* fait d'un lieu une appartenance, comme *Mitsřī* fait de [[Mitsřayim]] quelqu'un qui en est. Un **tsiyyī**, c'est donc ==quelqu'un de la *tsiyyāh*==.
 

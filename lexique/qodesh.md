@@ -9,9 +9,9 @@
 
 ## Le pain que l'on ne mange pas
 
-Dāwid fuit Shāʾūl. Il a faim, et il entre dans un sanctuaire : « Donne-moi cinq pains. » Le **kohén** est embarrassé. « *Je n'ai pas de pain* ḥol *sous la main, il y a seulement du pain **qodèsh*** » (*1 Samuel* 21:5 ; 21:4).
+Dāwid fuit Shāʾūl. Il a faim, et il entre dans un sanctuaire : « Donne-moi cinq pains. » Le **kohén** est embarrassé. « *Je n'ai pas de pain* ḥol *sous la main, il y a seulement du pain **qodèsh*** » (*1 Samuel* 21:5 (21:4)).
 
-Deux sortes de pain. Le premier est *ḥol*, ordinaire : on le mange. Le second a été posé devant **YHWH**, et on l'en retire le jour où l'on met du pain chaud à sa place (21:7 ; 21:6). C'est du pain, comme l'autre. ==Mais il n'est plus à tout le monde.==
+Deux sortes de pain. Le premier est *ḥol*, ordinaire : on le mange. Le second a été posé devant **YHWH**, et on l'en retire le jour où l'on met du pain chaud à sa place (21:7 (21:6)). C'est du pain, comme l'autre. ==Mais il n'est plus à tout le monde.==
 
 **Qodèsh** (קֹדֶשׁ) veut dire cela : ==ce qui est réservé à Dieu, et l'état de ce qui est réservé==. Et ce jour-là, le **kohén** a donné le pain à l'homme qui avait faim.
 
@@ -33,7 +33,7 @@ La *Genèse*, elle, n'emploie jamais ce nom. Elle a seulement le verbe, une fois
 
 Le **qodèsh** n'est pas une étiquette que l'on colle et décolle. « *Tout ce qui touche l'autel devient* **qodèsh** » (*Exode* 29:37) : ==il passe par le contact==.
 
-Un jour, deux cent cinquante hommes présentent de l'encens sans en avoir le droit, et ils meurent. Leurs brûle-parfums restent. Que faire de ces objets ? On ne peut plus s'en servir, on ne peut pas les jeter, « *car ils les ont présentés devant **YHWH**, et ils sont devenus* **qodèsh** ». On les martèle en plaques, et l'on en couvre l'autel (*Nombres* 17:2-4 ; 16:37-39).
+Un jour, deux cent cinquante hommes présentent de l'encens sans en avoir le droit, et ils meurent. Leurs brûle-parfums restent. Que faire de ces objets ? On ne peut plus s'en servir, on ne peut pas les jeter, « *car ils les ont présentés devant **YHWH**, et ils sont devenus* **qodèsh** ». On les martèle en plaques, et l'on en couvre l'autel (*Nombres* 17:2-4 (16:37-39)).
 
 ## Voir aussi
 
@@ -42,7 +42,7 @@ Un jour, deux cent cinquante hommes présentent de l'encens sans en avoir le dro
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 466 fois. La première est en *Exode* 3:5 ; aucune n'est dans la *Genèse*.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קֹדֶשׁ : ce qui est à part, sacré ; son contraire est חֹל, le commun, en *Lévitique* 10:10 et *1 Samuel* 21:5.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קֹדֶשׁ : ce qui est à part, sacré ; son contraire est חֹל, le commun, en *Lévitique* 10:10 et *1 Samuel* 21:5 (21:4).
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la racine קדשׁ : le premier sens est « probablement » séparer.
 
 ## Source

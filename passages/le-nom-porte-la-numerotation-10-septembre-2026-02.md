@@ -1,6 +1,6 @@
 # Le nom porte la numérotation — 10 septembre 2026
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le nom porte la numérotation — 10 septembre 2026 », partie 2. Empreinte de la section : `4522b78ae0d380f4`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Le nom porte la numérotation — 10 septembre 2026 », partie 2. Empreinte de la section : `2871ca413db611e6`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Vingt-six références du corpus les visent, et ==aucune n'est ambiguë
 aujourd'hui== : ces quatre livres n'ont pas d'unité ONT écrite, donc pas de
@@ -24,6 +24,8 @@ parenthèses== :
 C'est la numérotation du témoin (`sources/he-wlc/`), donc celle où le lecteur
 de l'app et du site retrouve le verset hébreu ; la parenthèse garde le pont
 vers sa Bible. Quand les deux numérotations coïncident, une seule s'écrit.
+`scripts/numerotation.py` relève les renvois qui n'écrivent qu'un numéro là où
+il en faut deux ; il ne corrige pas, car seul le verset dit lequel est écrit.
 Relevé en écrivant les fiches de noms des Lettres, où trois usages coexistaient.
 
 **Une réserve, pour ne pas la découvrir trop tard.** Certains noms français

@@ -20,7 +20,7 @@ On y entend **shém**, le nom, au début, et *ʾévèř*, l'aile, à la fin. *Ge
 
 Dans la liste des cinq révoltés, il est le quatrième, et ==le dernier dont on donne le nom== (*Genèse* 14:2). Le cinquième est seulement « *le roi de [[Bèlaʿ]]* ». Il se bat dans la vallée de [[Siddīm]], il est battu, et le récit ne revient pas à lui.
 
-Sa ville tombera plus tard. *Deutéronome* 29:22 la met avec [[Sedom|Sədom]], [[ʿĂmořāh]] et [[ʾAdmāh]] parmi les villes que **YHWH** a renversées. Il ne faut pas mélanger les deux histoires. Au chapitre 14, c'est une guerre entre rois, pour un tribut. ==Le chapitre 19 raconte autre chose.==
+Sa ville tombera plus tard. *Deutéronome* 29:22 (29:23) la met avec [[Sedom|Sədom]], [[ʿĂmořāh]] et [[ʾAdmāh]] parmi les villes que **YHWH** a renversées. Il ne faut pas mélanger les deux histoires. Au chapitre 14, c'est une guerre entre rois, pour un tribut. ==Le chapitre 19 raconte autre chose.==
 
 ## Voir aussi
 

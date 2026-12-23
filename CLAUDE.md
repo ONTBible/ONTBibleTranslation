@@ -1525,6 +1525,8 @@ parenthèses== :
 C'est la numérotation du témoin (`sources/he-wlc/`), donc celle où le lecteur
 de l'app et du site retrouve le verset hébreu ; la parenthèse garde le pont
 vers sa Bible. Quand les deux numérotations coïncident, une seule s'écrit.
+`scripts/numerotation.py` relève les renvois qui n'écrivent qu'un numéro là où
+il en faut deux ; il ne corrige pas, car seul le verset dit lequel est écrit.
 Relevé en écrivant les fiches de noms des Lettres, où trois usages coexistaient.
 
 **Une réserve, pour ne pas la découvrir trop tard.** Certains noms français

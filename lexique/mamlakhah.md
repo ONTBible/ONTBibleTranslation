@@ -24,7 +24,7 @@ C'est que les royaumes se comptent. Le texte dit souvent « *toutes les **maml�
 
 ## Elle va avec le **gōy**
 
-Vingt-deux versets mettent la **mamlākhāh** à côté du **gōy**, le peuple constitué. Yiřməyāhū est établi « *sur les **gōyim** et sur les **mamlākhāh**, pour arracher et pour démolir, pour bâtir et pour planter* » (*Jérémie* 1:10). Un chant dit : « *les **gōyim** ont grondé, les **mamlākhāh** ont chancelé* » (*Psaumes* 46:7).
+Vingt-deux versets mettent la **mamlākhāh** à côté du **gōy**, le peuple constitué. Yiřməyāhū est établi « *sur les **gōyim** et sur les **mamlākhāh**, pour arracher et pour démolir, pour bâtir et pour planter* » (*Jérémie* 1:10). Un chant dit : « *les **gōyim** ont grondé, les **mamlākhāh** ont chancelé* » (*Psaumes* 46:7 (46:6)).
 
 Les deux mots regardent la même réalité par deux côtés. Le **gōy**, ce sont les gens ; la **mamlākhāh**, c'est ce que leur roi tient. ==Ensemble, ils dessinent la carte du monde==, celle où les pays se lèvent et tombent.
 

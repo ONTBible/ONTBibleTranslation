@@ -37,7 +37,7 @@ La ville qu'on trouve après l'avoir passé : [[Yeriḥo|Yəřīḥō]].
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le nom y paraît cent quatre-vingt-deux fois, et deux fois seulement sans « le » quand il est seul (*Psaumes* 42:7 et *Job* 40:23).
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le nom y paraît cent quatre-vingt-deux fois, et deux fois seulement sans « le » quand il est seul (*Psaumes* 42:7 (42:6) et *Job* 40:23).
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יַרְדֵּן, pour « celui qui descend » et pour l'avis contraire de Bernhard Stade.
 - [*International Standard Bible Encyclopedia*, article « Jordan »](https://www.internationalstandardbible.com/J/jordan.html), 1915, pour les sources au pied du Ḥeřmōn et le cours du fleuve.
 - [Geology.com, « Land Below Sea Level »](https://geology.com/below-sea-level/), pour la mer du Sel, le rivage le plus bas du monde.

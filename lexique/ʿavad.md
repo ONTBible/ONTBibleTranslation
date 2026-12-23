@@ -24,7 +24,7 @@ Mais les deux verbes se retrouvent côte à côte ailleurs, et c'est au désert,
 
 Plusieurs lecteurs en ont conclu que ==l'**ʾĀdām** tient au Jardin la place d'un desservant==. L'idée est ancienne : un commentaire juif de la *Genèse* entendait déjà dans ces deux verbes les offrandes. Le livre des *Jubilés*, plus vieux encore, dit du jardin d'ʿÉdèn qu'il est « *le saint des saints, et la demeure du Seigneur* » (*Jubilés* 8:19).
 
-Le verset, lui, ne nomme ni autel ni offrande. Et les deux verbes vont aussi ensemble pour Yaʿăqov, qui sert et garde pour une **ʾishshāh** (*Osée* 12:13).
+Le verset, lui, ne nomme ni autel ni offrande. Et les deux verbes vont aussi ensemble pour Yaʿăqov, qui sert et garde pour une **ʾishshāh** (*Osée* 12:13 (12:12)).
 
 ## Après la fracture
 

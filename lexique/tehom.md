@@ -20,7 +20,7 @@ D'autres textes hébreux, eux, ont gardé le combat. Un psaume dit à **ʾĔloh�
 
 Il fait de même avec les autres puissances : il les ==remet à leur rang==. Les grands *tannīnim*, que le psaume montre combattus, ne sont au cinquième jour que des vivants parmi d'autres (*Genèse* 1:21). Le soleil et la lune, à qui l'on brûlait des offrandes jusque dans Yəhūdāh (*2 Rois* 23:5), ne sont même pas nommés : le texte dit « *le grand luminaire* » et « *le petit luminaire* » (*Genèse* 1:16), et leur donne un travail.
 
-Ce *təhōm* n'est donc pas un ennemi. Il est couché sous la terre et il la nourrit : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] bénit Yōséf des « *bénédictions du* təhōm *qui est couché en dessous* » (*Genèse* 49:25). Mais on peut s'y perdre. « *Le* təhōm *m'entoure* », dit Yōnāh au fond de la mer (*Jonas* 2:6).
+Ce *təhōm* n'est donc pas un ennemi. Il est couché sous la terre et il la nourrit : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] bénit Yōséf des « *bénédictions du* təhōm *qui est couché en dessous* » (*Genèse* 49:25). Mais on peut s'y perdre. « *Le* təhōm *m'entoure* », dit Yōnāh au fond de la mer (*Jonas* 2:6 (2:5)).
 
 Ce qui donne au **mabbūl** sa véritable ampleur. « *Toutes les sources du grand* təhōm *se fendirent, et les écluses des **shāmayim** s'ouvrirent* » (*Genèse* 7:11). Il pleut, bien sûr. Mais l'eau monte aussi d'en bas : c'est ==l'eau d'avant qui revient==. La séparation lâche, et le monde retourne à l'état où rien n'a de bord.
 

@@ -38,7 +38,7 @@ Hors de ces livres, 1 Hénoch le compte parmi les veilleurs saints. Il y a la ch
 
 Quand tu lis [[ʾAvraham|ʾAvřāhām]], il y a un homme derrière le nom : il a eu peur, il a ri, il a vieilli. De Gavřīʾél, aucun de ces textes ne raconte rien de tel. Il est là quand il est envoyé, il parle, et le récit ne le suit pas après.
 
-Les anciens lecteurs juifs l'ont dit des **malʾākhīm** : « *nous n'avons pas de nom fixe ; nos noms changent, tout suit le service pour lequel on nous envoie* ». C'est Rashi qui fait parler ainsi celui que Yaʿăqov interroge (Genèse 32:30). Leur **shém** serait donc ==le nom d'une charge==. Un **nāvīʾ** porte lui aussi un **dāvāř**, mais il a une vie entre deux paroles, et son **bāsāř** vieillit. Du **malʾākh**, le texte ne montre que la mission.
+Les anciens lecteurs juifs l'ont dit des **malʾākhīm** : « *nous n'avons pas de nom fixe ; nos noms changent, tout suit le service pour lequel on nous envoie* ». C'est Rashi qui fait parler ainsi celui que Yaʿăqov interroge (Genèse 32:30 (32:29)). Leur **shém** serait donc ==le nom d'une charge==. Un **nāvīʾ** porte lui aussi un **dāvāř**, mais il a une vie entre deux paroles, et son **bāsāř** vieillit. Du **malʾākh**, le texte ne montre que la mission.
 
 Un autre récit va dans ce sens. Mānōaḥ demande son nom au **malʾākh** de **YHWH**, et il s'entend répondre : « *Pourquoi demandes-tu mon* **shém** ? *Il est* pèlīʾ », hors de ce qu'on peut saisir (Juges 13:17-18). Celui-là garde son nom. Gavřīʾél, lui, porte le même dans Daniel et dans Luc ; il dit le sien, et ==ce nom parle d'**ʾÉl**==.
 

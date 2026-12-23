@@ -8,7 +8,7 @@
 
 ## Le shém
 
-(*Lōt* / לוֹט). On y entend un verbe rare, *lūt*, ==envelopper==. L'épée de Golyāth est « *enveloppée dans un manteau* » (*1 Samuel* 21:10). ʾÉliyyāhū enveloppe son visage quand il entend la voix (*1 Rois* 19:13). En *Ésaïe* 25:7, *lōt* est même un nom : ==le voile== posé sur tous les peuples.
+(*Lōt* / לוֹט). On y entend un verbe rare, *lūt*, ==envelopper==. L'épée de Golyāth est « *enveloppée dans un manteau* » (*1 Samuel* 21:10 (21:9)). ʾÉliyyāhū enveloppe son visage quand il entend la voix (*1 Rois* 19:13). En *Ésaïe* 25:7, *lōt* est même un nom : ==le voile== posé sur tous les peuples.
 
 ==Le texte ne fait jamais ce rapprochement lui-même==, et l'origine du nom reste obscure. Mais l'oreille l'entend, chez un homme qui verra si tard où il habite.
 

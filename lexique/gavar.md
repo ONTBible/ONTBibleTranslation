@@ -33,7 +33,7 @@ Alors les mains de [[Moshèh]] deviennent lourdes. On glisse une pierre sous lui
 
 Elle sait de quoi elle parle : elle n'avait pas de vigueur à opposer à personne. ==On peut être fort et perdre, être faible et l'emporter.== Son chant l'a déjà montré plus haut : l'arc des **gibbořīm** est brisé, et ceux qui trébuchaient ont une ceinture de force (2:4).
 
-Le verbe ne dit d'ailleurs pas si le vainqueur est bon. Dans la ville détruite, une femme pleure : « *mes fils sont anéantis, car l'ennemi l'a emporté* » (*Lamentations* 1:16). Et un homme avoue : « *les fautes l'emportent sur moi* » (*Psaumes* 65:4, 65:3 dans les Bibles françaises).
+Le verbe ne dit d'ailleurs pas si le vainqueur est bon. Dans la ville détruite, une femme pleure : « *mes fils sont anéantis, car l'ennemi l'a emporté* » (*Lamentations* 1:16). Et un homme avoue : « *les fautes l'emportent sur moi* » (*Psaumes* 65:4 (65:3)).
 
 ## Ce qui l'emporte pour de bon
 

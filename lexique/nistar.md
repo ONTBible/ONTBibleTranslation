@@ -30,7 +30,7 @@ Le Deutéronome emploie la même forme pour des hommes : « *ha-nishʾāřīm w�
 
 Le texte hébreu emploie cette racine ==quatre-vingt-une fois==. Quarante-quatre fois au ==hiphil==, la forme qui fait agir : soustraire quelque chose au regard. Trente fois au ==niphal== : se dérober, être hors de vue. Les sept autres emplois se partagent entre trois formes rares.
 
-La forme simple du verbe ne paraît jamais. Pour dire qu'on cache une chose, l'hébreu passe par le hiphil, et le plus souvent il parle ==d'un visage==. « *Jusques à quand me cacheras-tu ta face ?* » demande un homme qui prie (Psaumes 13:2).
+La forme simple du verbe ne paraît jamais. Pour dire qu'on cache une chose, l'hébreu passe par le hiphil, et le plus souvent il parle ==d'un visage==. « *Jusques à quand me cacheras-tu ta face ?* » demande un homme qui prie (Psaumes 13:2 (13:1)).
 
 Les traducteurs grecs l'ont entendu ainsi. Sur quarante-quatre emplois que nous avons comparés, ils ont écrit vingt-cinq fois *apostrefō*, ==détourner==, et onze fois *kruptō*, « cacher ». Ils voyaient un visage qui se tourne, plus qu'une main qui enfouit.
 
@@ -50,7 +50,7 @@ C'est aussi pourquoi le mode porte ce nom, et non « apocalypse », qui vient du
 
 ## Et il y a un nistāř en dedans
 
-Le mot ne vise pas seulement ce qui est au-dessus. Un homme prie : « *mi-nistāřōth naqqénī* » (מִנִּסְתָּרוֹת נַקֵּנִי), « *==de ce qui m'est voilé==, purifie-moi* » (*Psaumes* 19:13). Il vient de demander, juste avant : « *les égarements, qui les discerne ?* »
+Le mot ne vise pas seulement ce qui est au-dessus. Un homme prie : « *mi-nistāřōth naqqénī* » (מִנִּסְתָּרוֹת נַקֵּנִי), « *==de ce qui m'est voilé==, purifie-moi* » (*Psaumes* 19:13 (19:12)). Il vient de demander, juste avant : « *les égarements, qui les discerne ?* »
 
 Il ne parle pas de fautes qu'il dissimulerait — celles-là, il les connaîtrait. Il parle de ==ce qui se dérobe à son propre regard sur lui-même==. Même racine, même structure, même absence d'agent : ==ce n'est pas dissimulé, c'est hors du champ==.
 
@@ -60,7 +60,7 @@ Un chant, deux emplois : ce qui échappe au regard d'un homme sur lui-même, et 
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad : les 81 emplois de la racine, comptés forme par forme. Trois seulement donnent le mot comme un nom : Deutéronome 7:20 et 29:28 (29:29), Psaumes 19:13. Le manuscrit porte les dix points, sur les mots « à nous et à nos fils ».
+- ==Le texte hébreu== du codex de Leningrad : les 81 emplois de la racine, comptés forme par forme. Trois seulement donnent le mot comme un nom : Deutéronome 7:20 et 29:28 (29:29), Psaumes 19:13 (19:12). Le manuscrit porte les dix points, sur les mots « à nous et à nos fils ».
 - [Gesenius, Kautzsch et Cowley, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/51), 1910. Le niphal est d'abord réfléchi, puis passif (paragraphe 51) ; *nistař*, « se cacher », y sert d'exemple. Les quinze endroits à points sont [au paragraphe 5](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/5), avec l'avis des savants qui y lisent un doute de copiste.
 - [Talmud de Babylone, *Sanhédrin* 43b](https://www.sefaria.org/Sanhedrin.43b). Deux maîtres y expliquent les points de deux façons. Ils comptent aussi une lettre de plus que notre manuscrit.
 - [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%BC%CF%85%CF%83%CF%84%CE%AE%CF%81%CE%B9%CE%BF%CE%BD), à l'entrée μυστήριον : le rite secret, puis le secret en général.

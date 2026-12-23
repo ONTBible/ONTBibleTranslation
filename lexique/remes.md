@@ -8,7 +8,7 @@
 
 ## Le roi qui parlait des lézards
 
-Le roi Shəlomoh était célèbre pour sa **ḥokhmāh**. On venait de loin pour l'entendre. De quoi parlait-il ? Des arbres, du grand cèdre jusqu'à la petite plante qui sort d'un mur. Et « *des bêtes, des oiseaux, du* řèmès *et des poissons* » (*1 Rois* 5:13 ; 4:33).
+Le roi Shəlomoh était célèbre pour sa **ḥokhmāh**. On venait de loin pour l'entendre. De quoi parlait-il ? Des arbres, du grand cèdre jusqu'à la petite plante qui sort d'un mur. Et « *des bêtes, des oiseaux, du* řèmès *et des poissons* » (*1 Rois* 5:13 (4:33)).
 
 *Řèmès* (רֶמֶשׂ), c'est ==ce qui se déplace près du sol==. Le mot vient du verbe *řāmas*, ramper, remuer, se glisser. Le lézard, la souris, le scarabée. ==Ce n'est pas une espèce, c'est une façon de bouger.==
 
@@ -36,7 +36,7 @@ Ce ne sont pas les bêtes qui font horreur. ==C'est qu'on se cache pour les ador
 
 ## Même les petits
 
-Un jour, dit **YHWH** chez Osée, je couperai pour eux une **bəřīth** « *avec la bête des champs, avec l'oiseau des* **shāmayim** *et le* řèmès *de l'* **ʾădāmāh** ». L'arc et l'épée seront brisés, et l'on dormira tranquille (*Osée* 2:20 ; 2:18).
+Un jour, dit **YHWH** chez Osée, je couperai pour eux une **bəřīth** « *avec la bête des champs, avec l'oiseau des* **shāmayim** *et le* řèmès *de l'* **ʾădāmāh** ». L'arc et l'épée seront brisés, et l'on dormira tranquille (*Osée* 2:20 (2:18)).
 
 ==Pour que la paix soit entière, il faut que même le ras du sol y entre.==
 

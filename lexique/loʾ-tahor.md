@@ -41,4 +41,4 @@ Plus tard, ce sera la charge du **kohén** : séparer, « *entre le* tāméʾ *
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Tāhōř* y paraît 93 fois, *tāméʾ* 88. Le détour y a été cherché verset par verset : cinq versets.
-- [Talmud de Babylone, *Pesaḥim* 3a](https://www.sefaria.org/Pesachim.3a) : les huit lettres de *Genèse* 7:8, et la remarque sur *Deutéronome* 23:11 et *1 Samuel* 20:26.
+- [Talmud de Babylone, *Pesaḥim* 3a](https://www.sefaria.org/Pesachim.3a) : les huit lettres de *Genèse* 7:8, et la remarque sur *Deutéronome* 23:11 (23:10) et *1 Samuel* 20:26.

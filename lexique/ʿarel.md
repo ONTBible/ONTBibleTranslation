@@ -31,7 +31,7 @@ Mais la Bible ne s'arrête pas à la chair. Elle emploie le mot pour ==tout ce q
 - L'oreille. « *Leur oreille est* ʿăřélāh, *ils ne peuvent pas écouter* » (*Jérémie* 6:10).
 - Le cœur. *Lévitique* 26:41 parle d'un **lévāv** **ʿāřél** qui finit par se courber.
 
-Et c'est là que le mot se retourne. Jérémie fait la liste des peuples voisins, et il y glisse le sien. Puis il conclut : tous les **gōyim** sont *ʿăřélīm*, et « *toute la maison de Yisřāʾél est **ʿāřél** de cœur* » (*Jérémie* 9:25 ; 9:26). ==Ceux qui portaient le signe se croyaient dedans.==
+Et c'est là que le mot se retourne. Jérémie fait la liste des peuples voisins, et il y glisse le sien. Puis il conclut : tous les **gōyim** sont *ʿăřélīm*, et « *toute la maison de Yisřāʾél est **ʿāřél** de cœur* » (*Jérémie* 9:25 (9:26)). ==Ceux qui portaient le signe se croyaient dedans.==
 
 ## Ouvrir
 

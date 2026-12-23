@@ -32,7 +32,7 @@ Et à la fin, le texte dit de Řūth qu'elle « *revint* » de [[Moʾav|Mōʾ�
 
 ## Revenir vers quelqu'un
 
-Les **nəvīʾīm** ont pris ce verbe de la route pour parler à un peuple entier. « *Reviens, Yisřāʾél, jusqu'à **YHWH** ton* **ʾĔlohīm** » (*Osée* 14:2 ; 14:1). Dans *Amos* 4, un reproche tombe cinq fois, comme un refrain : « *Et vous n'êtes pas revenus jusqu'à moi.* »
+Les **nəvīʾīm** ont pris ce verbe de la route pour parler à un peuple entier. « *Reviens, Yisřāʾél, jusqu'à **YHWH** ton* **ʾĔlohīm** » (*Osée* 14:2 (14:1)). Dans *Amos* 4, un reproche tombe cinq fois, comme un refrain : « *Et vous n'êtes pas revenus jusqu'à moi.* »
 
 Le retour va dans les deux sens : « *Revenez vers moi, et je reviendrai vers vous* » (*Malachie* 3:7).
 

@@ -52,7 +52,7 @@ Trois emplois suffisent à montrer la fonction.
 
 ==Il n'a aucun propriétaire humain.== « *kī lī thévél ū-məloʾāh* » (כִּי לִי תֵבֵל וּמְלֹאָהּ), « *car à moi le **tévél** et ce qui le remplit* » (*Psaumes* 50:12). On achète un champ d'**ʾădāmāh**, on reçoit une **ʾèřèts** en héritage. ==Le **tévél**, jamais== : le corpus ne connaît personne qui en possède une part.
 
-==Il est l'objet du jugement.== « *Yishpot tévél bə-tsèdèq* » (יִשְׁפֹּט תֵּבֵל בְּצֶדֶק), « *il jugera le **tévél** avec **tsèdèq*** » (*Psaumes* 9:9). Et c'est cohérent jusqu'au bout : ==on ne juge pas un sol==. Le **mishpāt** ne se prononce que là où il y a des vivants, et c'est précisément ce que ce mot-là nomme.
+==Il est l'objet du jugement.== « *Yishpot tévél bə-tsèdèq* » (יִשְׁפֹּט תֵּבֵל בְּצֶדֶק), « *il jugera le **tévél** avec **tsèdèq*** » (*Psaumes* 9:9 (9:8)). Et c'est cohérent jusqu'au bout : ==on ne juge pas un sol==. Le **mishpāt** ne se prononce que là où il y a des vivants, et c'est précisément ce que ce mot-là nomme.
 
 ## D'où nous le savons
 

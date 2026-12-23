@@ -43,7 +43,7 @@ De l'autre, l'abri. *Yoshév bə-séthèř ʿÈlyōn* (יֹשֵׁב בְּסֵת
 
 Deux gestes, et ils ne se contredisent pas.
 
-Il ==prend== le **séthèř** pour sa présence : « *yāshèth ḥoshèkh sithřō* » (יָשֶׁת חֹשֶׁךְ סִתְרוֹ), « *il pose les ténèbres, son couvert* » (*Psaumes* 18:12). Ce n'est pas une dérobade. « *L'homme ne peut me voir et vivre* », dit-il à [[Mosheh|Moshèh]] (Exode 33:20). ==Le couvert est ce qui permet d'approcher sans mourir.==
+Il ==prend== le **séthèř** pour sa présence : « *yāshèth ḥoshèkh sithřō* » (יָשֶׁת חֹשֶׁךְ סִתְרוֹ), « *il pose les ténèbres, son couvert* » (*Psaumes* 18:12 (18:11)). Ce n'est pas une dérobade. « *L'homme ne peut me voir et vivre* », dit-il à [[Mosheh|Moshèh]] (Exode 33:20). ==Le couvert est ce qui permet d'approcher sans mourir.==
 
 Il ==refuse== le **séthèř** pour son **dāvāř** : « *loʾ va-séthèř dibbařtī* » (לֹא בַסֵּתֶר דִּבַּרְתִּי), « *je n'ai pas parlé à couvert* » (*Ésaïe* 45:19).
 

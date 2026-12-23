@@ -35,7 +35,7 @@ Ce n'est pas une tache sur une page. C'est ==quelque chose qui attend, et qu'il 
 
 ## Le verbe qui défait
 
-L'hébreu fait ici une chose que le français ne sait pas faire. Mets ce verbe à une autre forme, et il dit l'inverse : *ḥittéʾ*, ==ôter la **ḥattāʾth**==, rendre net. On le dit d'une maison qu'on purifie (Lévitique 14:49). On le dit dans un chant : « *ôte-la de moi avec l'hysope, et je serai net* » (Psaumes 51:9).
+L'hébreu fait ici une chose que le français ne sait pas faire. Mets ce verbe à une autre forme, et il dit l'inverse : *ḥittéʾ*, ==ôter la **ḥattāʾth**==, rendre net. On le dit d'une maison qu'on purifie (Lévitique 14:49). On le dit dans un chant : « *ôte-la de moi avec l'hysope, et je serai net* » (Psaumes 51:9 (51:7)).
 
 Le même mot dit donc l'écart et ce qui le répare. Et celui qui s'est écarté peut revenir : c'est la **təshūvāh**.
 

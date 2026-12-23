@@ -15,7 +15,7 @@
 - ==l'orient==, le côté qu'on a en face ;
 - ==l'autrefois==, ce qui est venu avant nous.
 
-Le même mot *qadmonī* sert pour les deux. *Ézéchiel* 47:18 appelle ainsi la mer de l'orient. Et Dāwid cite « *le dicton de l'ancien* », *ha-qadmonī* (*1 Samuel* 24:14).
+Le même mot *qadmonī* sert pour les deux. *Ézéchiel* 47:18 appelle ainsi la mer de l'orient. Et Dāwid cite « *le dicton de l'ancien* », *ha-qadmonī* (*1 Samuel* 24:14 (24:13)).
 
 On en tire une belle idée : le passé serait devant nous, puisqu'on le voit, et l'avenir derrière, puisqu'on l'ignore. Le mot permet de le penser. Aucun verset ne l'explique ainsi.
 

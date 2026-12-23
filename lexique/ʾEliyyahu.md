@@ -43,7 +43,7 @@ On apprend là quelque chose sur la **řūaḥ**. ==Elle est à quelqu'un, elle 
 
 ## Celui qu'on attend encore
 
-Il n'est pas mort, on l'a vu monter. Alors on l'attend. Les derniers mots des **nəvīʾīm** annoncent sa venue « *avant que vienne le jour de **YHWH*** » (*Malachie* 3:23, ou 4:5 dans d'autres Bibles). Il ramènera le **lév** des pères vers leurs fils, et le **lév** des fils vers leurs pères.
+Il n'est pas mort, on l'a vu monter. Alors on l'attend. Les derniers mots des **nəvīʾīm** annoncent sa venue « *avant que vienne le jour de **YHWH*** » (*Malachie* 3:23 (4:5)). Il ramènera le **lév** des pères vers leurs fils, et le **lév** des fils vers leurs pères.
 
 ## Voir aussi
 

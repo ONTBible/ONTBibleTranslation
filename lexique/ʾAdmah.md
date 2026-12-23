@@ -35,7 +35,7 @@ Son roi : [[Shinʾav|Shinʾāv]]. Le mot qu'on entend dans son nom : **ʾădām�
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît cinq fois, toujours avec Tsəvoyīm. Le verbe *hāfakh* s'y lit en *Deutéronome* 29:22 et en *Osée* 11:8.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît cinq fois, toujours avec Tsəvoyīm. Le verbe *hāfakh* s'y lit en *Deutéronome* 29:22 (29:23) et en *Osée* 11:8.
 - [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/admah.html), éd. James Orr, 1939, à l'article « Admah » : la racine « rouge », et un emplacement proposé sans preuve.
 - [David Qimḥi, *Commentaire d'Osée*, 11:8](https://www.sefaria.org/Radak_on_Hosea.11.8), vers 1200, pour les villes retournées et le cœur retourné.
 

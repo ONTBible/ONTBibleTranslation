@@ -72,9 +72,9 @@ Deux lectures restent ouvertes. Les **sāřīm** peuvent être ceux de l'histoir
 
 ### Le dernier nom
 
-« *Un enfant nous est né, un fils nous a été donné, et la* misřāh *a été sur son épaule* » (*wa-təhī ha-misřāh ʿal shikhmō* / וַתְּהִי הַמִּשְׂרָה עַל שִׁכְמוֹ), *Ésaïe* 9:5. La *misřāh* est de la même famille que **sař**, et le texte hébreu ne l'écrit que ==deux fois, dans ce verset et le suivant== : la charge elle-même, portée comme un poids sur l'épaule.
+« *Un enfant nous est né, un fils nous a été donné, et la* misřāh *a été sur son épaule* » (*wa-təhī ha-misřāh ʿal shikhmō* / וַתְּהִי הַמִּשְׂרָה עַל שִׁכְמוֹ), *Ésaïe* 9:5 (9:6). La *misřāh* est de la même famille que **sař**, et le texte hébreu ne l'écrit que ==deux fois, dans ce verset et le suivant== : la charge elle-même, portée comme un poids sur l'épaule.
 
-Le même verset donne ensuite des noms, et le dernier est *sař shālōm* (*sař shālōm* / שַׂר שָׁלוֹם). Le suivant ajoute : « *pour l'accroissement de la* misřāh *et du **shālōm**, point de fin* », *Ésaïe* 9:6.
+Le même verset donne ensuite des noms, et le dernier est *sař shālōm* (*sař shālōm* / שַׂר שָׁלוֹם). Le suivant ajoute : « *pour l'accroissement de la* misřāh *et du **shālōm**, point de fin* », *Ésaïe* 9:6 (9:7).
 
 Le français dit « Prince de la paix », et chaque mot y déplace quelque chose. « Prince » fait une naissance, « paix » fait une absence. L'hébreu dit ==celui qui répond d'un domaine==, et ce domaine est le **shālōm** : l'état où plus rien ne manque. Le verset commence par une naissance et finit par une charge. L'enfant naît, mais la *misřāh*, on la lui pose sur l'épaule.
 

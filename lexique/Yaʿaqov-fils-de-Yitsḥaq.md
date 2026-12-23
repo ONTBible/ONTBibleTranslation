@@ -38,9 +38,9 @@ Au retour, il est seul au bord d'un gué. Un homme lutte avec lui jusqu'à l'aub
 
 Quel est ton nom ? demande l'autre. Il doit le dire : *Yaʿăqov*. ==Celui qui supplante.==
 
-« *On ne dira plus ton nom Yaʿăqov, mais* ==Yisřāʾél==*, car tu as lutté avec **ʾĔlohīm** et avec des hommes, et tu as tenu* » (*Genèse* 32:29, le verset 28 dans les Bibles françaises).
+« *On ne dira plus ton nom Yaʿăqov, mais* ==Yisřāʾél==*, car tu as lutté avec **ʾĔlohīm** et avec des hommes, et tu as tenu* » (*Genèse* 32:29 (32:28)).
 
-Il demande à l'autre le sien, et n'obtient qu'une question : « *pourquoi demandes-tu mon nom ?* » Un **malʾākh** de **YHWH** répondra la même chose, mot pour mot, au père de Shimshōn (*Juges* 13:18). Qui était-ce ? La *Genèse* dit « un homme ». *Osée* dira un **malʾākh** (12:5, le verset 4 dans les Bibles françaises).
+Il demande à l'autre le sien, et n'obtient qu'une question : « *pourquoi demandes-tu mon nom ?* » Un **malʾākh** de **YHWH** répondra la même chose, mot pour mot, au père de Shimshōn (*Juges* 13:18). Qui était-ce ? La *Genèse* dit « un homme ». *Osée* dira un **malʾākh** (12:5 (12:4)).
 
 Au lever du soleil, ==il boite==.
 

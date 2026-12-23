@@ -8,7 +8,7 @@
 
 ## Le shém
 
-Le mot a les lettres de *gāmař* (*gāmař* / גָּמַר), un verbe rare : on ne le lit que cinq fois, toujours dans les *Psaumes*. Il dit ==la fin==, et des deux côtés. C'est la fin qui arrête : « *que finisse le mal des* **řəshāʿīm** » (Psaumes 7:10). C'est aussi l'achèvement : « **YHWH** *achèvera pour moi* » (Psaumes 138:8).
+Le mot a les lettres de *gāmař* (*gāmař* / גָּמַר), un verbe rare : on ne le lit que cinq fois, toujours dans les *Psaumes*. Il dit ==la fin==, et des deux côtés. C'est la fin qui arrête : « *que finisse le mal des* **řəshāʿīm** » (Psaumes 7:10 (7:9)). C'est aussi l'achèvement : « **YHWH** *achèvera pour moi* » (Psaumes 138:8).
 
 Le texte ne relie jamais le nom au verbe. C'est peut-être une simple ressemblance, car ce **shém** est sans doute venu d'une autre langue. On y reconnaît ==les Cimmériens==, que les textes assyriens appellent *Gimirrai* : des cavaliers nomades.
 

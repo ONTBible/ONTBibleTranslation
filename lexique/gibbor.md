@@ -26,7 +26,7 @@ Après les eaux, [[Nimřod]] « *commença à être un* **gibbōř** *sur la te
 
 Il ne faut pas en conclure que le mot est mauvais. Boʿaz, l'homme droit qui relèvera Ruth, est un « *ʾīsh **gibbōř** ḥayil* », un homme de poids dans sa ville (Ruth 2:1).
 
-L'enfant promis d'Ésaïe reçoit parmi ses noms ==*ʾÉl gibbōř*==, « **ʾÉl** puissant » (Ésaïe 9:5, 9:6 dans les Bibles françaises). Et **YHWH** est appelé « *le grand, le* **gibbōř** *et le redoutable, qui ne fait pas de faveur et ne prend pas de cadeau* » (Deutéronome 10:17). ==Sa force à lui sert à juger droit.== Le verset suivant nomme l'orphelin, la veuve et l'étranger.
+L'enfant promis d'Ésaïe reçoit parmi ses noms ==*ʾÉl gibbōř*==, « **ʾÉl** puissant » (Ésaïe 9:5 (9:6)). Et **YHWH** est appelé « *le grand, le* **gibbōř** *et le redoutable, qui ne fait pas de faveur et ne prend pas de cadeau* » (Deutéronome 10:17). ==Sa force à lui sert à juger droit.== Le verset suivant nomme l'orphelin, la veuve et l'étranger.
 
 Les Proverbes tirent la leçon pour tous les autres :
 

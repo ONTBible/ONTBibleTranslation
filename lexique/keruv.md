@@ -25,7 +25,7 @@ Suis-les dans le texte : ils sont presque toujours ==à la limite== entre le lie
 
 ## Un siège, et un char
 
-Ils ne font pas que garder. On dit de **YHWH** qu'il « *siège sur les* kəřuvīm » (1 Samuel 4:4). Et quand il descend au secours de Dāwid, « *il monta sur un* kəřūv *et vola* » (Psaumes 18:11).
+Ils ne font pas que garder. On dit de **YHWH** qu'il « *siège sur les* kəřuvīm » (1 Samuel 4:4). Et quand il descend au secours de Dāwid, « *il monta sur un* kəřūv *et vola* » (Psaumes 18:11 (18:10)).
 
 Garder le seuil, porter celui qui est derrière : c'est toujours ==se tenir au plus près de lui==.
 

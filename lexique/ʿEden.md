@@ -9,7 +9,7 @@
 
 ## Le shém
 
-*ʿÉdèn* (*ʿÉdèn* / עֵדֶן) est le nom de la région où **YHWH** **ʾĔlohīm** plante son jardin. L'oreille hébraïque y entend ==le délice==. Un mot tout proche, *ʿădānīm*, sert à dire à **YHWH** : « *tu les abreuves au torrent de tes délices* » (*Psaumes* 36:9).
+*ʿÉdèn* (*ʿÉdèn* / עֵדֶן) est le nom de la région où **YHWH** **ʾĔlohīm** plante son jardin. L'oreille hébraïque y entend ==le délice==. Un mot tout proche, *ʿădānīm*, sert à dire à **YHWH** : « *tu les abreuves au torrent de tes délices* » (*Psaumes* 36:9 (36:8)).
 
 On a aussi rapproché le nom d'un mot de Babylonie, *edinu*, « la plaine, la steppe ». Le rapprochement est fragile. Ce mot est très rare : on ne le connaît que par des listes de vocabulaire. Le lien avec le délice paraît aujourd'hui plus probable.
 

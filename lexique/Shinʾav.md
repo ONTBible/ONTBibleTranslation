@@ -21,7 +21,7 @@ Une piste vient d'ailleurs. Une inscription d'un roi assyrien, Tiglath-Piléser,
 
 Son nom est écrit une seule fois, dans la liste des révoltés (*Genèse* 14:2). Au moment de la bataille, on ne dit plus que « *le roi d'[[ʾAdmāh]]* » (14:8). Puis plus rien.
 
-Sa ville laissera une trace plus profonde que lui. *Deutéronome* 29:22 la compte parmi les villes renversées avec [[Sedom|Sədom]]. Et dans *Osée* 11:8, **YHWH** hésite devant un peuple qu'il n'arrive pas à lâcher : « *comment te traiterais-je comme [[ʾAdmāh]] ?* » ==On se souvient de la ville. Du roi, il reste un nom.==
+Sa ville laissera une trace plus profonde que lui. *Deutéronome* 29:22 (29:23) la compte parmi les villes renversées avec [[Sedom|Sədom]]. Et dans *Osée* 11:8, **YHWH** hésite devant un peuple qu'il n'arrive pas à lâcher : « *comment te traiterais-je comme [[ʾAdmāh]] ?* » ==On se souvient de la ville. Du roi, il reste un nom.==
 
 ## Voir aussi
 

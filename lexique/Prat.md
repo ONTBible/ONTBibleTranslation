@@ -24,7 +24,7 @@ Un fleuve sort d'ʿÉdèn pour arroser le jardin, et de là il se partage en qua
 
 [[ʾAvřāhām]] n'a pas un champ à lui, et il n'a pas d'enfant. Ce jour-là, **YHWH** tranche avec lui une **Bəřīth** et lui dit : « *à ta semence j'ai donné cette terre, depuis le fleuve de* [[Mitsřayim]] *jusqu'au grand fleuve, le fleuve Pəřāth* » (*Genèse* 15:18).
 
-La borne est immense. *Deutéronome* 11:24 et *Josué* 1:4 la répètent. Et il est écrit de Shəlomoh qu'il dominait sur tous les royaumes, ==depuis le Fleuve== jusqu'à la frontière de [[Mitsřayim]] (*1 Rois* 5:1, ou 4:21 dans d'autres Bibles).
+La borne est immense. *Deutéronome* 11:24 et *Josué* 1:4 la répètent. Et il est écrit de Shəlomoh qu'il dominait sur tous les royaumes, ==depuis le Fleuve== jusqu'à la frontière de [[Mitsřayim]] (*1 Rois* 5:1 (4:21)).
 
 ## Une pierre au milieu de l'eau
 

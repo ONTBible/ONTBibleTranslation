@@ -42,6 +42,6 @@ Le verset suivant ajoute *wa-hăřīḥō*, un mot où l'on entend encore *řūa
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad : *řūaḥ* suivi de *qodèsh* n'y paraît que trois fois, en Psaumes 51:13 et Ésaïe 63:10-11, toujours avec « ta » ou « sa ». Le verbe *nūaḥ* est en Ésaïe 11:2 et 63:14.
+- ==Le texte hébreu== du codex de Leningrad : *řūaḥ* suivi de *qodèsh* n'y paraît que trois fois, en Psaumes 51:13 (51:11) et Ésaïe 63:10-11, toujours avec « ta » ou « sa ». Le verbe *nūaḥ* est en Ésaïe 11:2 et 63:14.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées *qodèsh* (« mise à part ») et *řūaḥ*. Pour Ésaïe 11:3, le lexique penche pour la faute de copiste.
 - Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, à l'entrée *řūaḥ*. Il donne la forme *řūaḥ ha-qodèsh* chez les maîtres, avec le sens de souffle des **nəvīʾīm**.

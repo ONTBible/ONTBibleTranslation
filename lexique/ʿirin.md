@@ -20,7 +20,7 @@ Dans la Bible hébraïque, on ne les rencontre qu'au chapitre 4 de Daniel, trois
 
 > « *Et voici, un éveillé, un saint, descendait des cieux.* »
 
-C'est Daniel 4:10 (4:13 dans les Bibles françaises). L'éveillé crie qu'on abatte le grand arbre. Et la sentence est dite « *par décret des* **ʿīřīn** » (Daniel 4:14, ou 4:17). ==Ils ne regardent pas seulement : ils portent une décision.==
+C'est Daniel 4:10 (4:13 dans les Bibles françaises). L'éveillé crie qu'on abatte le grand arbre. Et la sentence est dite « *par décret des* **ʿīřīn** » (Daniel 4:14 (4:17)). ==Ils ne regardent pas seulement : ils portent une décision.==
 
 Le texte ne dit pas de quoi ils sont faits. Il les nomme par ce qu'ils sont devant le roi : éveillés, et mis à part.
 

@@ -11,7 +11,7 @@
 
 ## Un mot du corps
 
-*Nəqévāh* (נְקֵבָה) veut dire ==la femelle==, chez la bête comme chez l'humain. Le mot vient de *nāqav*, « percer ». Quand un **kohén** veut un tronc pour l'argent de la Maison, il prend un coffre et « *il perça un trou dans son couvercle* » (*2 Rois* 12:10) : c'est ce verbe-là.
+*Nəqévāh* (נְקֵבָה) veut dire ==la femelle==, chez la bête comme chez l'humain. Le mot vient de *nāqav*, « percer ». Quand un **kohén** veut un tronc pour l'argent de la Maison, il prend un coffre et « *il perça un trou dans son couvercle* » (*2 Rois* 12:10 (12:9)) : c'est ce verbe-là.
 
 À Jérusalem, au huitième siècle avant notre ère, des ouvriers ont creusé un tunnel dans le roc pour amener l'eau. Ils ont gravé sur la paroi comment ils s'étaient rejoints. Le percement s'y appelle *nqbh*, ==avec les lettres mêmes de notre mot==. L'hébreu nomme donc la *nəqévāh* par la forme de son corps, et par rien d'autre.
 

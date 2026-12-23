@@ -50,7 +50,7 @@ Le temple n'a pas de nom compliqué. On dit *béth **YHWH***, la maison de **YHW
 
 Avant cela, il y eut une pierre. Un homme en fuite dort dehors, la tête posée dessus. Il se réveille et dit : « *ce n'est rien d'autre qu'une maison d'**ʾĔlohīm*** » (*Genèse* 28:17). Il n'y a ni mur ni toit. Le lieu en garde le nom, [[Bet-ʾEl|Béth-ʾÉl]].
 
-Et un psaume a vu quelqu'un d'autre s'y installer, sous le toit de la grande maison, près des autels : « *même l'oiseau a trouvé une maison* » (*Psaumes* 84:4, 84:3 dans les Bibles françaises).
+Et un psaume a vu quelqu'un d'autre s'y installer, sous le toit de la grande maison, près des autels : « *même l'oiseau a trouvé une maison* » (*Psaumes* 84:4 (84:3)).
 
 ## Voir aussi
 

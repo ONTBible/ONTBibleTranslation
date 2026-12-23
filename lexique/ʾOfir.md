@@ -23,7 +23,7 @@ Shəlomoh fait construire des navires à ʿÈtsyōn-Gèvèř, sur la mer Rouge. 
 
 Et l'or, est-il allé à la Maison ? Les *Chroniques* racontent que Dāwid avait déjà donné « *trois mille talents d'or, de l'or de ʾŌfīř* », ==pour en couvrir les murs== (*1 Chroniques* 29:4).
 
-Plus tard, Yəhōshāfāt voulut refaire le voyage. Ses navires se brisèrent avant même de partir (*1 Rois* 22:49).
+Plus tard, Yəhōshāfāt voulut refaire le voyage. Ses navires se brisèrent avant même de partir (*1 Rois* 22:49 (22:48)).
 
 ## Où est ʾŌfīř ?
 

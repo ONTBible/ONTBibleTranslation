@@ -43,7 +43,7 @@ Et quand ce peuple cherche des chevaux et des alliances, **YHWH** lui répond :
 
 C'est *Ésaïe* 30:15. ==La force est là où personne n'irait la chercher : dans des gens qui ne courent plus.== La réponse vient au verset suivant : non, nous fuirons à cheval.
 
-« *Que le **gibbōř** ne se loue pas de sa **gəvūřāh*** », dit Yiřməyāhū (*Jérémie* 9:22, 9:23 dans les Bibles françaises). Qu'il se loue plutôt de connaître celui qui fait le **ḥèsèd**, le **mishpāt** et la **tsədāqāh**.
+« *Que le **gibbōř** ne se loue pas de sa **gəvūřāh*** », dit Yiřməyāhū (*Jérémie* 9:22 (9:23)). Qu'il se loue plutôt de connaître celui qui fait le **ḥèsèd**, le **mishpāt** et la **tsədāqāh**.
 
 ## Au pluriel : ce qu'elle a fait
 

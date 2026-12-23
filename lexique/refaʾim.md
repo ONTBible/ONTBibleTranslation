@@ -15,7 +15,7 @@ Le roi de Babylone meurt. Un chant l'accompagne, et c'est un chant de moquerie. 
 
 Ils se tournent vers lui, et ils disent : « *Toi aussi, te voilà sans force comme nous !* » (14:10)
 
-**Řəfāʾīm** (רְפָאִים), ==ce sont les morts==, ceux d'en bas. Des ombres. Huit versets emploient le mot ainsi. « *Les **řəfāʾīm** se lèveront-ils pour te louer ?* », demande un psaume (*Psaumes* 88:11 ; 88:10).
+**Řəfāʾīm** (רְפָאִים), ==ce sont les morts==, ceux d'en bas. Des ombres. Huit versets emploient le mot ainsi. « *Les **řəfāʾīm** se lèveront-ils pour te louer ?* », demande un psaume (*Psaumes* 88:11 (88:10)).
 
 ## Un lit de fer
 
@@ -62,4 +62,4 @@ Un peuple dont il ne subsiste qu'un lit. La Bible le rapproche des **nəfīlīm*
 
 7496 + 7497 b · רְפָאִים
 
-Deux numéros, et ==le témoin les sépare par l'emploi== : 7496 dit les ombres des morts (*Psaumes* 88:11, *Ésaïe* 14:9 et 26:14-19, *Proverbes* 2:18, 9:18 et 21:16, *Job* 26:5 — huit emplois) ; 7497 b dit le peuple ancien (*Genèse* 14:5 et 15:20, *Deutéronome* 2-3, *Josué* 12-18, *Samuel* et *Chroniques* — dix-neuf emplois). Même forme de déclaration que **qāhāl**.
+Deux numéros, et ==le témoin les sépare par l'emploi== : 7496 dit les ombres des morts (*Psaumes* 88:11 (88:10), *Ésaïe* 14:9 et 26:14-19, *Proverbes* 2:18, 9:18 et 21:16, *Job* 26:5 — huit emplois) ; 7497 b dit le peuple ancien (*Genèse* 14:5 et 15:20, *Deutéronome* 2-3, *Josué* 12-18, *Samuel* et *Chroniques* — dix-neuf emplois). Même forme de déclaration que **qāhāl**.

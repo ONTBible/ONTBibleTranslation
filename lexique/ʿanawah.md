@@ -36,7 +36,7 @@ Quatre emplois, et pas un dans la Torah. Le verbe **ʿānāh** y est pourtant co
 
 ## Quand le mot est dit à **YHWH**
 
-Un chant de Dāwid remercie : « *tu m'as donné le bouclier de ton salut, ta droite me soutient, et ta ʿanwāh me fait grandir* » (*Psaumes* 18:36). *ʿAnwāh* est une forme sœur, un peu différente. Si elle veut dire la même chose, alors ==**YHWH** aussi se penche==, et c'est ce qui relève quelqu'un.
+Un chant de Dāwid remercie : « *tu m'as donné le bouclier de ton salut, ta droite me soutient, et ta ʿanwāh me fait grandir* » (*Psaumes* 18:36 (18:35)). *ʿAnwāh* est une forme sœur, un peu différente. Si elle veut dire la même chose, alors ==**YHWH** aussi se penche==, et c'est ce qui relève quelqu'un.
 
 Le conditionnel est nécessaire. Le même chant est copié dans le livre de *Samuel*, et le mot y est écrit autrement : *ʿănothəkhā*, qu'on peut comprendre « ta réponse » (*2 Samuel* 22:36). ==Les savants ne sont pas sûrs du mot d'origine.==
 
@@ -46,8 +46,8 @@ Le conditionnel est nécessaire. Le même chant est copié dans le livre de *Sam
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 4 emplois, *Proverbes* 15:33, 18:12, 22:4 et *Sophonie* 2:3. La forme *ʿanwāh* en a 2, *Psaumes* 18:36 et 45:5.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֲנָוָה. Ils signalent le doute sur *Psaumes* 18:36.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 4 emplois, *Proverbes* 15:33, 18:12, 22:4 et *Sophonie* 2:3. La forme *ʿanwāh* en a 2, *Psaumes* 18:36 (18:35) et 45:5.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֲנָוָה. Ils signalent le doute sur *Psaumes* 18:36 (18:35).
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée עֲנָוָה : le nom est formé sur le verbe « être courbé ».
 
 ## Formes

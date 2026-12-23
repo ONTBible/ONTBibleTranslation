@@ -46,7 +46,7 @@ Le français choisit : d'un côté une misère, de l'autre une vertu. L'hébreu 
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 20 emplois, dont 11 dans les *Psaumes*. En *Nombres* 12:3, les consonnes sont ענו, et la marge demande de lire עָנָיו : la même prononciation, avec une lettre de plus.
-- Écrit et lu diffèrent en *Psaumes* 9:19, *Ésaïe* 32:7 et *Amos* 8:4 ; puis, en sens inverse, en *Psaumes* 9:13 et 10:12, *Proverbes* 3:34, 14:21 et 16:19.
+- Écrit et lu diffèrent en *Psaumes* 9:19 (9:18), *Ésaïe* 32:7 et *Amos* 8:4 ; puis, en sens inverse, en *Psaumes* 9:13 (9:12) et 10:12, *Proverbes* 3:34, 14:21 et 16:19.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée עָנָו : « humble, affligé, doux ; pauvre », tiré du verbe « être courbé ».
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 19 emplois. Elle hésite comme nous : *praus*, « doux », 6 fois ; *ptōkhos* et *penēs*, « pauvre », 8 fois ; *tapeinos*, « abaissé », 3 fois. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
 

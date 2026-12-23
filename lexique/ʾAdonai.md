@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un serviteur s'adresse au maître de la maison. Il ne l'appelle pas par son nom : il dit ==ʾădonī==, mon maître. Le mot est courant, il court dans toutes les conversations — [[Sāřāh]] le dit de son mari (*Genèse* 18:12), Dāwid le crie à Shāʾūl son roi (*1 Samuel* 24:9), le serviteur d'[[ʾAvřāhām]] le répète en priant pour son maître (*Genèse* 24:12).
+Un serviteur s'adresse au maître de la maison. Il ne l'appelle pas par son nom : il dit ==ʾădonī==, mon maître. Le mot est courant, il court dans toutes les conversations — [[Sāřāh]] le dit de son mari (*Genèse* 18:12), Dāwid le crie à Shāʾūl son roi (*1 Samuel* 24:9 (24:8)), le serviteur d'[[ʾAvřāhām]] le répète en priant pour son maître (*Genèse* 24:12).
 
 De ce mot ordinaire vient **ʾĂdonāy** (*ʾĂdonāy* / אֲדֹנָי), la forme gardée pour **YHWH**. Les consonnes sont les mêmes : אדני. C'est ==une seule voyelle==, notée par ceux qui ont mis les points sur le texte, qui sépare le maître d'une maison de celui-là. Non pas « Seigneur » comme un titre honorifique parmi d'autres, mais ==la reconnaissance de qui a la maîtrise== — et le possessif compte : *mon* maître. Ce n'est pas une position dans une hiérarchie abstraite, c'est un rapport qu'on assume.
 

@@ -26,7 +26,7 @@ Les êtres d'en haut en ont aussi, et le nombre change selon les visions.
 
 Le pan du manteau parle pour celui qui le porte. Suis ce fil dans l'histoire des premiers rois.
 
-Shāʾūl attrape la *kānāf* du manteau de Shəmūʾél, et elle se déchire. « **YHWH** *a déchiré aujourd'hui de toi la royauté de Yisřāʾél* » (1 Samuel 15:27-28). Plus tard, dans une grotte, Dāwid coupe en silence la *kānāf* du manteau de Shāʾūl, puis la lui montre de loin : j'aurais pu te tuer (1 Samuel 24:5 et 24:12 (24:4 et 24:11)).
+Shāʾūl attrape la *kānāf* du manteau de Shəmūʾél, et elle se déchire. « **YHWH** *a déchiré aujourd'hui de toi la royauté de Yisřāʾél* » (1 Samuel 15:27-28). Plus tard, dans une grotte, Dāwid coupe en silence la *kānāf* du manteau de Shāʾūl, puis la lui montre de loin : j'aurais pu te tuer (1 Samuel 24:5 (24:4) et 24:12 (24:4 et 24:11)).
 
 Et dix hommes de toutes les langues saisiront un jour la *kānāf* d'un homme de Yəhūdāh : « *nous irons avec vous* » (Zacharie 8:23).
 

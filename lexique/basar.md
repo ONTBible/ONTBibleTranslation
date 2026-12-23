@@ -21,9 +21,9 @@ Un autre verset le dit de nous : **YHWH** « *se souvint qu'ils étaient* bās�
 
 ## Ce n'est pas un étage de toi
 
-Nous pensons volontiers l'homme en morceaux : un corps, et quelque chose dedans. Lis plutôt ce chant : « *ma* **nèfèsh** *a soif de toi, mon* bāsāř *languit après toi* » (Psaumes 63:2). Les deux ont soif de la même chose, en même temps.
+Nous pensons volontiers l'homme en morceaux : un corps, et quelque chose dedans. Lis plutôt ce chant : « *ma* **nèfèsh** *a soif de toi, mon* bāsāř *languit après toi* » (Psaumes 63:2 (63:1)). Les deux ont soif de la même chose, en même temps.
 
-Le ==bāsāř==, c'est ==toi, en tant que tu es palpable et mortel==. La **nèfèsh**, c'est toi en tant que tu es vivant, et les bêtes en sont une aussi. Un autre chant fait pareil : « *ma* **nèfèsh** *languit après les parvis de* **YHWH**, *mon* **lév** *et mon* bāsāř *crient vers* **ʾÉl** *vivant* » (Psaumes 84:3). ==Le chanteur change de mot, et c'est toujours lui, tout entier.==
+Le ==bāsāř==, c'est ==toi, en tant que tu es palpable et mortel==. La **nèfèsh**, c'est toi en tant que tu es vivant, et les bêtes en sont une aussi. Un autre chant fait pareil : « *ma* **nèfèsh** *languit après les parvis de* **YHWH**, *mon* **lév** *et mon* bāsāř *crient vers* **ʾÉl** *vivant* » (Psaumes 84:3 (84:2)). ==Le chanteur change de mot, et c'est toujours lui, tout entier.==
 
 ## Mon os et mon bāsāř
 

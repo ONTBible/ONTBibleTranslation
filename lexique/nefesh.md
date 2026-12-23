@@ -10,7 +10,7 @@
 
 « *De l'eau fraîche sur une **nèfèsh** épuisée, et une bonne nouvelle d'un pays lointain* » (*Proverbes* 25:25). Tu as marché toute la journée, tu bois, et quelque chose en toi revient. C'est la **nèfèsh** (*nèfèsh* / נֶפֶשׁ).
 
-Le mot touche même le corps. Un homme se noie et crie : « *les eaux sont venues jusqu'à la **nèfèsh*** » (*Psaumes* 69:2). Elles lui arrivent ==à la gorge==. Le **Sheʾōl**, lui, « *a élargi sa **nèfèsh**, et ouvert sa bouche sans mesure* » (*Ésaïe* 5:14) : un gosier qui avale. En akkadien, la langue de Babylone, *napištu* est le mot frère, et il veut dire « vie » et aussi « gorge ».
+Le mot touche même le corps. Un homme se noie et crie : « *les eaux sont venues jusqu'à la **nèfèsh*** » (*Psaumes* 69:2 (69:1)). Elles lui arrivent ==à la gorge==. Le **Sheʾōl**, lui, « *a élargi sa **nèfèsh**, et ouvert sa bouche sans mesure* » (*Ésaïe* 5:14) : un gosier qui avale. En akkadien, la langue de Babylone, *napištu* est le mot frère, et il veut dire « vie » et aussi « gorge ».
 
 La gorge est l'endroit où passent l'air, l'eau et le pain. De là, on comprend le reste : ce qui respire, ce qui a faim, ce qui désire. ==La vie, sous sa forme qui a besoin.==
 
@@ -36,7 +36,7 @@ Mais n'en fais pas non plus un simple mot pour le corps. Quand Řāḥél meurt 
 
 ## De toute ta **nèfèsh**
 
-« *Tu aimeras **YHWH** ton **ʾĔlohīm** de tout ton **lév**, de toute ta **nèfèsh** et de toute ta force* » (*Deutéronome* 6:5). Relis-le avec la gorge et la soif. Un chant le dit exactement ainsi : « *ma **nèfèsh** a soif de toi, dans une terre sèche, épuisée, sans eau* » (*Psaumes* 63:2).
+« *Tu aimeras **YHWH** ton **ʾĔlohīm** de tout ton **lév**, de toute ta **nèfèsh** et de toute ta force* » (*Deutéronome* 6:5). Relis-le avec la gorge et la soif. Un chant le dit exactement ainsi : « *ma **nèfèsh** a soif de toi, dans une terre sèche, épuisée, sans eau* » (*Psaumes* 63:2 (63:1)).
 
 Ce n'est pas un élan de la part la plus haute de soi. ==C'est tout ce qui, en toi, a besoin pour vivre.==
 

@@ -37,7 +37,7 @@ C'est *Ésaïe* 52:7. Des pieds, ce n'est pas beau. Ils sont pleins de poussièr
 
 Les guetteurs, au verset suivant, crient de joie ensemble. Ils ont vu, « *les yeux dans les yeux* », **YHWH** revenir.
 
-Ailleurs, c'est la ville elle-même qui doit porter la nouvelle, et le mot se met au féminin, *məvassèřèth* : « *sur une haute montagne, monte* […] *dis aux villes de Yəhūdāh : voici votre **ʾĔlohīm*** » (*Ésaïe* 40:9). Et un psaume voit une foule de femmes l'annoncer : « *les* məvassəřōth *sont une grande armée* » (*Psaumes* 68:12, 68:11 dans les Bibles françaises).
+Ailleurs, c'est la ville elle-même qui doit porter la nouvelle, et le mot se met au féminin, *məvassèřèth* : « *sur une haute montagne, monte* […] *dis aux villes de Yəhūdāh : voici votre **ʾĔlohīm*** » (*Ésaïe* 40:9). Et un psaume voit une foule de femmes l'annoncer : « *les* məvassəřōth *sont une grande armée* » (*Psaumes* 68:12 (68:11)).
 
 ## Aux courbés
 

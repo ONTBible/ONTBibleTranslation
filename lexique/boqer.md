@@ -31,7 +31,7 @@ Dans la Bible, le matin est souvent l'heure des réponses.
 - La nourriture du désert se ramasse au matin, et « *au matin vous verrez la **kāvōd** de **YHWH*** » (*Exode* 16:7).
 - Une mère regarde un enfant mort « *au matin* », et voit que ce n'est pas le sien (*1 Rois* 3:21).
 
-Alors ceux qui souffrent se mettent à l'attendre. « *Le soir, les pleurs viennent loger ; et au matin, un cri de joie* » (*Psaumes* 30:6, 30:5 dans les Bibles françaises).
+Alors ceux qui souffrent se mettent à l'attendre. « *Le soir, les pleurs viennent loger ; et au matin, un cri de joie* » (*Psaumes* 30:6 (30:5)).
 
 Dans la ville détruite, un homme qui a tout perdu dit que les **ḥèsèd** de **YHWH** ne sont pas finis : « *ils sont neufs chaque matin* » (*ḥădāshīm la-bəqāřīm*, *Lamentations* 3:23). ==Rien n'est réparé encore. Mais le jour s'est levé, une fois de plus.==
 
