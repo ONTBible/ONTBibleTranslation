@@ -159,6 +159,7 @@ jobs:
         run: |
           cd ONTBibleTranslation
           python3 scripts/translitterer-les-sources.py --verifier
+          python3 scripts/eprouver-la-translitteration.py
 
       # Un « (§2.12) » lu dans l'app ne dit rien à personne : c'est un numéro de
       # notre document de référence. Gloire, 23 décembre 2026.

@@ -193,7 +193,9 @@ def lire_hebreu(chemin: Path):
         for enfant in v:
             balise = enfant.tag.replace(OSIS, "")
             if balise == "w":
-                brut = (enfant.text or "").strip()
+                # Une lettre agrandie, réduite ou suspendue par le scribe est dans
+                # une balise à elle : `enfant.text` s'arrêterait avant (le ד du Shəmaʿ).
+                brut = "".join(enfant.itertext()).strip()
                 if not brut:
                     continue
                 mot = {"t": brut.replace("/", "")}
@@ -208,7 +210,7 @@ def lire_hebreu(chemin: Path):
                 mots.append(mot)
             elif balise == "note" and enfant.get("type") == "variant":
                 # Ketiv/Qere : le <w> porte le ketiv, la note donne le qere.
-                qere = [(w.text or "").replace("/", "").strip()
+                qere = ["".join(w.itertext()).replace("/", "").strip()
                         for w in enfant.iter(f"{OSIS}w")]
                 qere = [q for q in qere if q]
                 if qere and mots:

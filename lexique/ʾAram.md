@@ -22,7 +22,7 @@ Et l'homme de Yisřāʾél qui apporte au Temple ses premiers fruits doit dire :
 
 ## La langue qui passe les murs
 
-Leur plus grand héritage est leur langue. Une scène le montre, en 2 Rois 18:26. L'armée assyrienne est devant Yəřūshālim, et son envoyé crie ses menaces au pied du mur. Les hommes du roi le supplient :
+Leur plus grand héritage est leur langue. Une scène le montre, en 2 Rois 18:26. L'armée assyrienne est devant Yəřūshālayim, et son envoyé crie ses menaces au pied du mur. Les hommes du roi le supplient :
 
 > « *Parle donc à tes serviteurs* en araméen, *car nous l'entendons. Ne nous parle pas en judéen, aux oreilles du peuple qui est sur la muraille.* »
 
