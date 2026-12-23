@@ -36,6 +36,12 @@ Les autres peuples anciens de la même campagne : les **řəfāʾīm**, les [[Zo
 
 Ceux qui les frappent : [[Kedorlaʿomer|Kədořlāʿomèř]] et ses trois alliés, [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Tidʿāl]].
 
+## Le même nom
+
+Un homme le porte aussi.
+
+- [[Ḥori-pere-de-Shafat|Ḥōřī, père de Shāfāt]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît six fois, trois en *Genèse* 36, une en 14:6, deux en *Deutéronome* 2.

@@ -1,4 +1,4 @@
-# Qénān
+# Qénān, fils d'ʾĔnōsh
 
 ## Prononciation
 
@@ -40,6 +40,12 @@ Sa ligne : [[ʾĔnōsh]] son père, [[Mahălalʾél]] son fils.
 
 Le nom voisin : [[Qayin]].
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Qenan-fils-d-ʾArpakhshad|Qénān, fils d'ʾAřpakhshad]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît six fois : cinq dans *Genèse* 5, une dans *1 Chroniques* 1:2.
@@ -49,4 +55,6 @@ Le nom voisin : [[Qayin]].
 
 ## Source
 
-7018 · קֵינָן
+— · קֵינָן
+
+Plusieurs personnes portent ce nom ; le numéro 7018 est le leur à toutes.

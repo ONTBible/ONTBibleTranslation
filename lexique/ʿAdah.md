@@ -1,4 +1,4 @@
-# ʿĀdāh
+# ʿĀdāh, femme de Lèmèkh
 
 ## Prononciation
 
@@ -39,6 +39,12 @@ Longtemps après, ʿĒsāw, le frère de Yaʿăqov, épouse une femme du même n
 
 Sa maison : [[Lamekh-fils-de-Metoushael|Lèmèkh]], [[Tsillāh]], et ses fils [[Yāvāl]] et [[Youval|Yūvāl]].
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[ʿAdah-fille-d-ʾElon|ʿĀdāh, fille d'ʾÉlon]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît huit fois : trois pour l'**ʾishshāh** de Lèmèkh, cinq pour celle de ʿĒsāw.
@@ -48,4 +54,6 @@ Sa maison : [[Lamekh-fils-de-Metoushael|Lèmèkh]], [[Tsillāh]], et ses fils [[
 
 ## Source
 
-5711 · עָדָה
+— · עָדָה
+
+Plusieurs personnes portent ce nom ; le numéro 5711 est le leur à toutes.

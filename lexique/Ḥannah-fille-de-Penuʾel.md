@@ -1,0 +1,44 @@
+# Ḥannāh, fille de Pənūʾél
+
+## Prononciation
+
+*ḥan-NA* — on appuie sur *NA*.
+
+- *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
+- *h* : à la fin du mot, il ne s'entend pas.
+- *nn* : on reste un instant sur la lettre.
+
+## Le shém
+
+(*Ḥannāh* / חַנָּה) — de *ḥānan* (חָנַן), ==se pencher vers quelqu'un pour lui donner== : c'est la racine de *ḥén*, la faveur. Le nom dit qu'une initiative est venue d'ailleurs. Il ne dit rien de ce qui l'aurait méritée. Le grec de Lūqās écrit *Hanna* (Ἅννα), et ==c'est le même **shém**== que celui de la mère de [[Shemuʾel|Shəmūʾél]], mille ans plus tôt : [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]].
+
+## Au Temple
+
+Elle paraît dans la *bəsōřāh* de Lūqās. Fille de [[Penuʾel|Pənūʾél]], de la tribu d'ʾĂshèř, elle a vécu sept ans avec son mari, puis elle est restée veuve. Le texte dit qu'elle a quatre-vingt-quatre ans — ou qu'elle est veuve depuis quatre-vingt-quatre ans : ==le grec permet les deux==, et l'ONT ne tranche pas (*Luc* 2:36-37). Il la dit ==avancée en des jours nombreux==, presque les mots que *Luc* 1:7 emploie pour [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] et [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]].
+
+Elle ne quitte plus la maison de **YHWH**, jeûnant et priant nuit et jour. Elle survient à l'heure où l'on y présente un enfant de quarante jours (*Luc* 2:22 ; *Lévitique* 12:2-4), [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Elle loue, et elle parle de lui à tous ceux qui attendent la délivrance de [[Yerushalayim|Yəřūshālayim]] (*Luc* 2:38). Lūqās lui donne le titre (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις) — le féminin de **nāvīʾ**.
+
+Les premiers chapitres de Lūqās sont écrits dans la langue de *1 Samuel* : le chant de [[Miryam-mère-de-Yeshuaʿ|Miřyām]] (*Luc* 1:46-55) reprend celui de la première Ḥannāh. C'est dans ce décor que la seconde paraît. Le texte ne relie pas les deux femmes ; il les place dans la même maison.
+
+## Voir aussi
+
+Son père : [[Penuʾel|Pənūʾél]]. L'enfant dont elle parle : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Celle dont le chant reprend la première Ḥannāh : [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
+
+Le même **shém**, porté par une autre : [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]].
+
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Ḥannah-mère-de-Shemuʾel|Ḥannāh, mère de Shəmūʾél]]
+
+## D'où nous le savons
+
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans l'édition SBLGNT. Elle ne paraît qu'en *Luc* 2:36-38. Son âge y est dit par « *veuve jusqu'à quatre-vingt-quatre ans* », qui se lit des deux façons.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חַנָּה. Le nom hébreu, et sa forme grecque *Anna*. Dans la Bible hébraïque, il n'est porté que par la mère de Shəmūʾél, treize fois, toutes dans *1 Samuel* 1-2.
+
+## Source
+
+— · חַנָּה
+
+Elle ne nous vient que du grec de Lūqās, Ἅννα. Le nom hébreu porte le numéro 2584, celui de Ḥannāh mère de Shəmūʾél, la seule que le texte hébreu nomme.

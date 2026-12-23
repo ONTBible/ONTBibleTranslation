@@ -1,0 +1,42 @@
+# Mattāth, père de Iōreim
+
+## Prononciation
+
+*mat-TATH* — on appuie sur *TATH*.
+
+- *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
+- *tt* : on reste un instant sur la lettre.
+
+## Le shém
+
+(*Mattāth* / מַתָּת | *Matthat* / Ματθάτ). Le grec reprend un mot hébreu tout simple, qui veut dire « don », « cadeau ».
+
+## Le plus ancien des deux
+
+Ce Mattāth vit au temps des rois de Yəhūdāh, onze générations après Dāwid selon la liste. Il est le fils de [[Lewi-fils-de-Shimʿon|Léwī]] et le père de [[Ioreim|Iōreim]] (*Luc* 3:29).
+
+Un [[Mattat-pere-de-ʿEli|second Mattāth]], fils lui aussi d'un Léwī, est le grand-père de Yōséf, l'époux de Miřyām. Certains se sont demandé si la liste ne répétait pas une ligne par erreur. On ne peut pas le savoir.
+
+## Voir aussi
+
+Sa maison : [[Lewi-fils-de-Shimʿon|Léwī]] son père.
+
+Son fils : [[Ioreim|Iōreim]].
+
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Mattat-pere-de-ʿEli|Mattāth, père de ʿÉlī]]
+
+## D'où nous le savons
+
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire grec, numéro 3158.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+
+## Source
+
+— · מַתָּת
+
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ματθάτ. L'hébreu donné ici est le nom qui se tient derrière.

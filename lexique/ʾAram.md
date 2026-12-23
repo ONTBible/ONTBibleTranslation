@@ -36,6 +36,13 @@ Sa maison : [[Shem-fils-de-Noaḥ|Shém]] son père ; ses frères [[ʿÉlām]], 
 
 Ses fils : [[ʿOuts|ʿŪts]], [[Ḥoul|Ḥūl]], [[Geter|Gèthèř]], [[Mash]].
 
+## Le même nom
+
+Deux autres personnes le portent.
+
+- [[ʾAram-fils-de-Qemuʾel|ʾĂřām, fils de Qəmūʾél]]
+- [[ʾAram-fils-de-Shomer|ʾĂřām, fils de Shōméř]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour tous les versets cités.

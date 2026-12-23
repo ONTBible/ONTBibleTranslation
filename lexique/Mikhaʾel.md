@@ -1,4 +1,4 @@
-# Mīkhāʾél
+# Mīkhāʾél, le malʾākh
 
 ## Prononciation
 
@@ -43,6 +43,21 @@ Les autres envoyés nommés : [[Řāfāʾél]], [[Gavřīʾél]], et [[Yahōʾé
 
 Ce qu'il est : un **malʾākh**, et, dans *Daniel*, un **sař**.
 
+## Le même nom
+
+Dix autres personnes le portent.
+
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél, chef de mille de Mənashshèh]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, fils d'ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél, fils de Baʿăséyāh]]
+- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, fils de Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, fils de Yizřaḥyāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, fils de Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, fils de Yəshīshay]]
+- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, père de Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, père de Zəvadyāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, père de ʿOmřī]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y a été compté : treize emplois, dont trois dans *Daniel*.
@@ -51,4 +66,6 @@ Ce qu'il est : un **malʾākh**, et, dans *Daniel*, un **sař**.
 
 ## Source
 
-4317 · מִיכָאֵל
+— · מִיכָאֵל
+
+Plusieurs personnes portent ce nom ; le numéro 4317 est le leur à toutes.

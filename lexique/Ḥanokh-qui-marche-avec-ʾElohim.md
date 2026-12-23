@@ -55,6 +55,14 @@ Sa lignée : [[Metoushelaḥ|Məthūshèlaḥ]] son fils, qui vivra plus longtem
 
 Le même verbe : *hālakh*, à cette même forme, est déjà celui de **YHWH** **ʾĔlohīm** dans le Jardin (Genèse 3:8). [[Noaḥ]] *cheminera* lui aussi avec **ʾĔlohīm** (Genèse 6:9), et [[ʾAvřāhām]] s'entendra dire de cheminer ==devant== lui (Genèse 17:1).
 
+## Le même nom
+
+Trois autres personnes le portent.
+
+- [[Ḥanokh-fils-de-Midyan|Ḥănokh, fils de Midyān]]
+- [[Ḥanokh-fils-de-Qayin|Ḥănōkh, fils de Qayin]]
+- [[Ḥanokh-fils-de-Reʾuven|Ḥănōkh, fils de Řəʾūvén]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les cinq emplois du verbe et les huit « il mourut » de Genèse 5 y sont comptés un par un.

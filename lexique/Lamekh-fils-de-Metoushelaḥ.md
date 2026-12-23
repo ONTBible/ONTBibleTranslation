@@ -38,6 +38,12 @@ Sa maison : [[Metoushelaḥ|Məthūshèlaḥ]] son père, [[Ḥanokh-qui-marche-
 
 Ce que sa parole touche : le **nāḥam**, dont c'est le premier emploi du corpus, et l'*ʾădāmāh* frappée depuis *Bə-řéʾshīth* 3.
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Lamekh-fils-de-Metoushael|Lèmèkh, fils de Məthūshāʾél]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Genèse* 4:15-24 et 5:6-31 y ont été lus côte à côte.

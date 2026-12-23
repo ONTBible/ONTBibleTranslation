@@ -35,6 +35,12 @@ Une ville nommée *Naḫur* a vraiment existé, dans la région de [[Ḥāřān]
 
 Sa maison : [[Tèřaḥ]] son père, [[ʾAvřāhām]] et [[Hāřān]] ses frères, [[Milkāh]] son **ʾishshāh**. Son grand-père, du même nom : [[Naḥor-fils-de-Serug|Nāḥōř]].
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Naḥor-fils-de-Serug|Nāḥōř, fils de Səřūg]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix-huit fois, pour les deux hommes.

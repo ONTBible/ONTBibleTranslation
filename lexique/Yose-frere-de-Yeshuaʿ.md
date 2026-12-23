@@ -1,0 +1,41 @@
+# Yōsé, frère de Yéshūaʿ
+
+## Prononciation
+
+*yo-SÉ* — on appuie sur *SÉ*.
+
+- *s* : celui de « sac », même entre deux voyelles.
+
+## Le shém
+
+(*Yōsé* / יוֹסֵי | *Iōsēs* / Ἰωσῆς). C'est une forme courte de Yōséf, « il ajoute ».
+
+## Un nom, deux formes
+
+Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à la synagogue de sa ville, les habitants énumèrent ses frères. *Marc* écrit Yōsé, en deuxième place : « *frère de Yaʿăqov, de Yōsé, de Yəhūdāh et de Shimʿōn* » (*Marc* 6:3). *Matthieu* donne au même frère la forme entière, Yōséf (*Matthieu* 13:55). C'était aussi le nom de l'époux de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], leur mère.
+
+Un autre [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] est cité près de la croix, comme fils d'une autre Miřyām. On s'est demandé si c'était le même. Le texte ne le dit pas.
+
+## Voir aussi
+
+Sa maison : [[Miryam-mère-de-Yeshuaʿ|Miřyām]] sa mère.
+
+Ses frères : [[Yeshuaʿ-de-Natsrat|ʿImmānūʾél]], [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], [[Shimʿon-frere-de-Yeshuaʿ|Shimʿōn]] et [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]].
+
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé, frère de Yaʿăqov le petit]]
+
+## D'où nous le savons
+
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire grec, numéro 2500.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+
+## Source
+
+— · יוֹסֵי
+
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰωσῆς. L'hébreu donné ici est le nom qui se tient derrière.

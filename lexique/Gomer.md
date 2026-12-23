@@ -28,6 +28,12 @@ Ses fils : [[ʾAshkenaz|ʾAshkənaz]], [[Rifat|Řīfath]], [[Togařmāh]].
 
 Où le corpus le reprend : l'assemblée de Gōg en *Yəḥèzqéʾl* 38.
 
+## Le même nom
+
+Un homme le porte aussi.
+
+- [[Gomer-fille-de-Divlayim|Gomèř, fille de Divlayim]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît six fois ; le verbe *gāmař*, cinq fois.

@@ -1,0 +1,52 @@
+# ʾĂvīgayil, mère d'ʿĂmāsāʾ
+
+## Prononciation
+
+*ʾa-vi-GA-yil* — on appuie sur *GA*.
+
+- *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
+
+## Le shém
+
+(*ʾĂvīgayil* / אֲבִיגַיִל). Le nom veut peut-être dire « mon père est joie ». Une fois, il est écrit plus court : *ʾĂvīgal*.
+
+## Une sœur de Dāwid
+
+Après les sept fils de [[Yishai|Yishay]], *1 Chroniques* nomme « *leurs sœurs* » : [[Tseruyah|Tsəřūyāh]] et ʾĂvīgayil (*1 Chroniques* 2:16). Elle est donc la sœur de [[Dawid|Dāwid]].
+
+*2 Samuel* 17:25 la présente autrement : « *fille de [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]], sœur de Tsəřūyāh* ». Nāḥāsh est-il un premier mari de sa mère, ou bien le nom de cette mère ? Le texte ne le dit pas.
+
+## Deux cousins face à face
+
+Son fils [[ʿAmasaʾ|ʿĂmāsāʾ]] a pour père [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]]. Un livre le dit descendant de Yishmāʿéʾl, l'autre l'appelle un homme d'Yisřāʾél.
+
+Quand [[ʾAvshalom|ʾAvshālōm]] se révolte contre son père Dāwid, il met ʿĂmāsāʾ à la tête de son armée. En face, l'armée de Dāwid obéit à [[Yoʾav|Yōʾāv]], le fils de Tsəřūyāh. ==Les fils des deux sœurs commandent donc les deux camps.== Plus tard, Yōʾāv prend ʿĂmāsāʾ par la barbe comme pour l'embrasser, et le tue (*2 Samuel* 20:9-10).
+
+## Voir aussi
+
+Ses parents : [[Yishai|Yishay]] son père et [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]] sa mère.
+
+Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]] et [[Tseruyah|Tsəřūyāh]].
+
+Son **ʾīsh** : [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]].
+
+Son fils : [[ʿAmasaʾ|ʿĂmāsāʾ]].
+
+## Le même nom
+
+Une autre personne le porte.
+
+- [[ʾAvigayil-de-Karmel|ʾĂvīgayil de Kařmèl]]
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît trois fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֲבִיגַיִל.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+
+## Source
+
+— · אֲבִיגַיִל
+
+Plusieurs personnes portent ce nom ; le numéro 26 est le leur à toutes.

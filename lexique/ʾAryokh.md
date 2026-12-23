@@ -1,4 +1,4 @@
-# ʾAřyōkh
+# ʾAřyōkh, mèlèkh d'ʾÈllāsāř
 
 ## Prononciation
 
@@ -28,6 +28,12 @@ Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿo
 
 Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[ʾAryokh-chef-des-gardes-à-Bavel|ʾAřyōkh, chef des gardes à Bāvèl]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît sept fois, deux dans la *Genèse* pour le roi, cinq dans *Daniel* pour le chef de la garde.
@@ -37,4 +43,6 @@ Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ
 
 ## Source
 
-746 a · אַרְיוֹךְ
+— · אַרְיוֹךְ
+
+Plusieurs personnes portent ce nom ; le numéro 746 est le leur à toutes.

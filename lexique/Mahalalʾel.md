@@ -1,4 +1,4 @@
-# Mahălalʾél
+# Mahălalʾél, fils de Qénān
 
 ## Prononciation
 
@@ -33,6 +33,12 @@ Sa ligne : [[Qénān]] son père, [[Yèřèd]] son fils.
 
 Celui au temps de qui l'on commença d'appeler : [[ʾĔnōsh]].
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél, père de Shəfatyāh]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît sept fois : cinq dans *Genèse* 5, puis *1 Chroniques* 1:2 et *Néhémie* 11:4.
@@ -41,4 +47,6 @@ Celui au temps de qui l'on commença d'appeler : [[ʾĔnōsh]].
 
 ## Source
 
-4111 · מַהֲלַלְאֵל
+— · מַהֲלַלְאֵל
+
+Plusieurs personnes portent ce nom ; le numéro 4111 est le leur à toutes.

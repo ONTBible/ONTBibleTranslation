@@ -1,0 +1,53 @@
+# Mīkhāh, fils de ʿUzzīʾél
+
+## Prononciation
+
+*mi-KHA* — on appuie sur *KHA*.
+
+- *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
+- *h* : à la fin du mot, il ne s'entend pas.
+
+## Le shém
+
+(*Mīkhāh* / מִיכָה) est une forme courte de Mīkhāyāh : « Qui est comme Yāh ? » Yāh est une forme courte de **YHWH**.
+
+## Des fils que l'Exode ne connaît pas
+
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] est un fils de Qəhāth et un petit-fils de Léwī. L'*Exode* lui donne trois fils : Mīshāʾél, ʾÈltsāfān et Sithřī (*Exode* 6:22). Mīkhāh n'est pas du nombre.
+
+Il paraît au temps de [[Dawid|Dāwid]], quand on compte les Ləwiyyim. Il est alors « *le chef* » des fils de ʿUzzīʾél, et [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]] est le second (*1 Chroniques* 23:20). Des siècles ont passé depuis ʿUzzīʾél. Mīkhāh est donc sans doute un descendant lointain, à la tête de la famille.
+
+## Tirés au sort
+
+Au chapitre suivant, on tire au sort l'ordre du service. Chaque maison est représentée par un nom. Pour celle de Mīkhāh, c'est [[Shamir|Shāmīř]] (*1 Chroniques* 24:24). Pour celle de son frère, c'est Zəkhařyāhū (*1 Chroniques* 24:25).
+
+Le tirage a lieu devant Dāwid, devant Tsādōq et devant les chefs de famille des **kohănīm** et des Ləwiyyim (*1 Chroniques* 24:31).
+
+## Voir aussi
+
+Sa maison : [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] son père.
+
+Ses frères : [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Sitri|Sithřī]] et [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]].
+
+Son fils : [[Shamir|Shāmīř]].
+
+## Le même nom
+
+Quatre autres personnes le portent.
+
+- [[Mikhah|Mīkhāh de Mōřèshèth]]
+- [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh de la montagne d'ʾÈfřayim]]
+- [[Mikhah-fils-de-Mefivoshet|Mīkhāh, fils de Məfīvoshèth]]
+- [[Mikhah-fils-de-Shimʿi|Mīkhāh, fils de Shimʿī]]
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît quatre fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מִיכָה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+
+## Source
+
+— · מִיכָה
+
+Plusieurs personnes portent ce nom ; le numéro 4318 est le leur à toutes.

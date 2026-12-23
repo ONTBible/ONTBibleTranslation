@@ -21,10 +21,16 @@ FICHIERS = {"CLAUDE.md": "conventions_et_historique_ONT",
             "corpus-order.md": "ordre_du_corpus",
             "sources/README.md": "documentation_des_sources"}
 
+SANS_DEMI_ANNEAUX = str.maketrans("", "", "ʾʿ")
+
 
 def normaliser(texte):
-    return "".join(c for c in unicodedata.normalize("NFD", texte.casefold())
-                   if not unicodedata.combining(c))
+    decompose = unicodedata.normalize("NFD", texte.casefold())
+    # Les marques présentes, puis une seule passe en C : la base relit tout le
+    # lexique à chaque message, et 3 500 fiches caractère par caractère la
+    # faisaient dépasser le délai de son crochet.
+    marques = {ord(c): None for c in set(decompose) if unicodedata.combining(c)}
+    return decompose.translate(marques) if marques else decompose
 
 
 def lire(vault, chemin, nature):
@@ -36,13 +42,26 @@ def lire(vault, chemin, nature):
             "lignes": brut.decode("utf-8").splitlines()}
 
 
-def documents(vault):
+def nom_propre_non_cite(chemin, mots):
+    """Une fiche de personne ou de lieu, dont le nom n'est pas dans la question."""
+    premier = chemin.stem.lstrip("ʾʿ")[:1]
+    if not premier.isupper():
+        return False
+    nom = normaliser(chemin.stem.split("-")[0]).translate(SANS_DEMI_ANNEAUX)
+    return nom not in {m.translate(SANS_DEMI_ANNEAUX) for m in mots}
+
+
+def documents(vault, noms_cites_dans=None):
+    """Tout ce qui se cherche. `noms_cites_dans` : les mots d'une question, pour
+    ne lire que les fiches de noms propres qu'elle nomme."""
     for nom, nature in FICHIERS.items():
         p = vault / nom
         if p.is_file():
             yield lire(vault, p, nature)
     for nom, nature in DOSSIERS.items():
         for p in sorted((vault / nom).rglob("*.md")):
+            if noms_cites_dans is not None and nom == "lexique" and nom_propre_non_cite(p, noms_cites_dans):
+                continue
             yield lire(vault, p, nature)
 
 
@@ -76,11 +95,11 @@ def extrait(doc, debut, fin, titre=None):
         "texte": "\n".join(doc["lignes"][debut:fin])}
 
 
-def chercher(vault, requete, limite=6, nature=None, un_des_mots=False):
+def chercher(vault, requete, limite=6, nature=None, un_des_mots=False, noms_cites_seulement=False):
     mots = re.findall(r"\w+", normaliser(requete))
     if not mots:
         raise ValueError("Donner au moins un mot à chercher.")
-    docs, morceaux = list(documents(vault)), []
+    docs, morceaux = list(documents(vault, mots if noms_cites_seulement else None)), []
     with sqlite3.connect(":memory:") as base:
         base.execute("CREATE VIRTUAL TABLE recherche USING fts5(fichier, titre, texte)")
         for doc in docs:

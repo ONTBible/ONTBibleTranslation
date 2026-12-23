@@ -43,6 +43,13 @@ Sa maison : [[Raʿamah|Řaʿmāh]] son père, [[Koush|Kūsh]] son grand-père ; 
 
 Le nom qui lui ressemble : [[Sevaʾ|Səvāʾ]].
 
+## Le même nom
+
+Deux autres personnes le portent.
+
+- [[Shevaʾ-fils-de-Yoqshan|Shəvāʾ, fils de Yoqshān]]
+- [[Shevaʾ-fils-de-Yoqtan|Shəvāʾ, fils de Yoqtān]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît vingt-trois fois, et le peuple, *Shəvāʾīm*, une fois, en *Joël* 4:8 (3:8).

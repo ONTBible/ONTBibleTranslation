@@ -39,6 +39,13 @@ Sa maison : [[Yawan|Yāwān]] son père, [[Yafet|Yèfèth]] son grand-père ; se
 
 La ville que Yōnāh fuyait : [[Ninweh|Nīnəwéh]].
 
+## Le même nom
+
+Deux autres personnes le portent.
+
+- [[Tarshish-fils-de-Bilhan|Tařshīsh, fils de Bilhān]]
+- [[Tarshish-sar-de-Paras-et-Maday|Tařshīsh, sař de Pāřas et Māday]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît vingt-huit fois, dont deux fois pour des hommes (*1 Chroniques* 7:10 et *Esther* 1:14). Une pierre précieuse porte aussi ce nom.

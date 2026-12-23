@@ -1,0 +1,45 @@
+# Yōsé, frère de Yaʿăqov le petit
+
+## Prononciation
+
+*yo-SÉ* — on appuie sur *SÉ*.
+
+- *s* : celui de « sac », même entre deux voyelles.
+
+## Le shém
+
+(*Yōsé* / יוֹסֵי | *Iōsēs* / Ἰωσῆς). Le grec transcrit un nom hébreu, sans doute une forme courte de *Yōséf*, « il ajoute ». D'ailleurs, là où *Marc* écrit Iōsēs, *Matthieu* 27:56 écrit Iōsēf.
+
+## Connu par sa mère
+
+Beaucoup de femmes suivaient Yéshūaʿ depuis le Gālīl, et plusieurs s'appelaient Miřyām. Il fallait les distinguer. L'une d'elles est « *la mère de Yaʿăqov le petit et de Yōsé* » (*Marc* 15:40).
+
+Yōsé ne sert qu'à cela : dire de [[Miryam-mere-de-Yaʿaqov-et-de-Yose|quelle Miřyām]] on parle. Quelques versets plus loin, son nom suffit : « *Miřyām, celle de Yōsé* », regarde où l'on dépose le corps (*Marc* 15:47). Lui n'est jamais montré. Le texte ne dit pas s'il était à Yəřūshālayim ce jour-là.
+
+## Un autre Yōsé
+
+Yéshūaʿ avait lui aussi un frère nommé [[Yose-frere-de-Yeshuaʿ|Yōsé]], et un autre nommé Yaʿăqov (*Marc* 6:3). La mère de ceux-là s'appelait également Miřyām. Ces trois noms étaient très courants. Le texte ne dit nulle part qu'il s'agirait de la même famille.
+
+## Voir aussi
+
+Sa maison : [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]] sa mère.
+
+Son frère : [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]].
+
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Yose-frere-de-Yeshuaʿ|Yōsé, frère de Yéshūaʿ]]
+
+## D'où nous le savons
+
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire grec, numéro 2500.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+
+## Source
+
+— · יוֹסֵי
+
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰωσῆς. L'hébreu donné ici est le nom qui se tient derrière.

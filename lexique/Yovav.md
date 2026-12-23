@@ -1,4 +1,4 @@
-# Yōvāv
+# Yōvāv, fils de Yoqtān
 
 ## Prononciation
 
@@ -32,6 +32,15 @@ En hébreu, les deux noms ne s'écrivent pas pareil : יוֹבָב et אִיּו
 
 Sa maison : [[Yoqtān]] son père, [[ʿÉvèř]] son grand-père ; ses voisins [[ʾŌfīř]] et [[Ḥăwīlāh]].
 
+## Le même nom
+
+Quatre autres personnes le portent.
+
+- [[Yovav-fils-d-ʾElpaʿal|Yōvāv, fils d'ʾÈlpaʿal]]
+- [[Yovav-fils-de-Shaḥarayim|Yōvāv, fils de Shaḥăřayim]]
+- [[Yovav-fils-de-Zeraḥ|Yōvāv, fils de Zèřaḥ]]
+- [[Yovav-melekh-de-Madon|Yōvāv, mèlèkh de Mādōn]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît neuf fois, pour cinq hommes. Le verbe, une seule fois.
@@ -41,4 +50,6 @@ Sa maison : [[Yoqtān]] son père, [[ʿÉvèř]] son grand-père ; ses voisins [
 
 ## Source
 
-3103 · יוֹבָב
+— · יוֹבָב
+
+Plusieurs personnes portent ce nom ; le numéro 3103 est le leur à toutes.

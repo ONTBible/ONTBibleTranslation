@@ -30,6 +30,13 @@ Sa maison : [[ʾĂřām]] son père, [[Shem-fils-de-Noaḥ|Shém]] son grand-pè
 
 Ce qui s'y passe : le livre d'*ʾIyyōv*, et le Conseil Divin où **ha-sātān** prend la parole.
 
+## Le même nom
+
+Deux autres personnes le portent.
+
+- [[ʿUts-fils-de-Dishan|ʿŪts, fils de Dīshān]]
+- [[ʿUts-fils-de-Naḥor|ʿŪts, fils de Nāḥōř]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît huit fois, pour des hommes et pour un pays.

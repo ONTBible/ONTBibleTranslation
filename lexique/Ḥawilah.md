@@ -34,6 +34,13 @@ Le fleuve qui l'entoure : [[Pīshōn]].
 
 Dans la table des nations : [[Koush|Kūsh]] et [[Yoqtān]].
 
+## Le même nom
+
+Deux autres personnes le portent.
+
+- [[Ḥawilah-fils-de-Kush|Ḥăwīlāh, fils de Kūsh]]
+- [[Ḥawilah-fils-de-Yoqtan|Ḥăwīlāh, fils de Yoqtān]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît sept fois : quatre dans la *Genèse* (2:11, 10:7, 10:29, 25:18), une dans *1 Samuel* 15:7, deux dans *1 Chroniques* 1 (versets 9 et 23).

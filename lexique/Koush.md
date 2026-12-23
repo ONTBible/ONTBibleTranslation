@@ -39,6 +39,12 @@ Sa maison : [[Ḥām]] son père, [[Mitsřayim]] et [[Kenaʿan|Kənaʿan]] ses f
 
 Ce qui sort de lui : [[Nimrod|Nimřod]], et avec lui [[Bāvèl]] et [[Ninweh|Nīnəwéh]].
 
+## Le même nom
+
+Un homme le porte aussi.
+
+- [[Kush-homme-de-Binyamin|Kūsh, homme de Binyāmin]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 29 fois, comptées une par une.

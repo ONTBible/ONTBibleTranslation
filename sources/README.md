@@ -28,6 +28,20 @@ l'ONT ne tranche pas entre eux et ne les aligne pas mot à mot.
 `MANIFEST.json` porte, par source : la licence, l'attribution exacte, le
 commit amont d'où l'import a été tiré, et le compte de chaque livre.
 
+## Les personnes — `personnes/he-wlc/<Livre>.json`
+
+Pour chaque verset hébreu qui nomme quelqu'un, une liste alignée sur les mots du
+témoin : la clé de la fiche de cette personne, ou `null`. Un verset sans personne
+n'est pas dans le fichier. ==Ce n'est pas un témoin==, c'est une lecture : elle
+dit lequel des vingt Shəmaʿyāh est là.
+
+Elle est tirée de *Translators Individualised Proper Names* (TIPNR) de
+[STEPBible](https://github.com/STEPBible/STEPBible-Data), Tyndale House,
+Cambridge, ==CC BY 4.0==, puis relue et corrigée par l'ONT : les noms de peuple en
+sont retirés, et les personnes que la liste réunit sans que l'hébreu le dise y
+sont séparées. Le fichier d'origine n'est pas redistribué ici.
+`scripts/verifier-les-personnes.py` contrôle chaque clé.
+
 ## L'apparat du SBLGNT — et ce qu'il n'est pas
 
 `sources/grc-sblgnt/<livre>-apparat.jsonl` — **6 934 entrées**, même licence

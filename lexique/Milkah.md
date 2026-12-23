@@ -1,4 +1,4 @@
-# Milkāh
+# Milkāh, fille de Hāřān
 
 ## Prononciation
 
@@ -30,6 +30,12 @@ Bien plus tard, cinq sœurs sans frère réclament l'héritage de leur père, et
 
 Sa maison : [[Hāřān]] son père, [[Naḥor-fils-de-Teraḥ|Nāḥōř]] son **ʾīsh**, [[Lōt]] et [[Yiskāh]] son frère et sa sœur.
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Milkah-fille-de-Tselofḥad|Milkāh, fille de Tsəlofḥād]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît onze fois : sept pour elle, quatre pour la fille de Tsəlofḥād.
@@ -38,4 +44,6 @@ Sa maison : [[Hāřān]] son père, [[Naḥor-fils-de-Teraḥ|Nāḥōř]] son *
 
 ## Source
 
-4435 · מִלְכָּה
+— · מִלְכָּה
+
+Plusieurs personnes portent ce nom ; le numéro 4435 est le leur à toutes.

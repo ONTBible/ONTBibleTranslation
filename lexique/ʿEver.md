@@ -1,4 +1,4 @@
-# ʿÉvèř
+# ʿÉvèř, fils de Shèlaḥ
 
 ## Prononciation
 
@@ -38,6 +38,15 @@ On a aussi rapproché *ʿivřī* des *Ḫabiru*, dont parlent plus de deux cent 
 
 Sa maison : [[Shelaḥ|Shèlaḥ]] son père, [[ʾAřpakhshad]] son grand-père ; ses fils [[Peleg|Pèlèg]] et [[Yoqtān]].
 
+## Le même nom
+
+Quatre autres personnes le portent.
+
+- [[ʿEver-de-la-famille-d-ʿAmoq|ʿÉvèř de la famille d'ʿĀmōq]]
+- [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř, fils d'ʾÈlpaʿal]]
+- [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř, fils d'ʾĂvīḥayil]]
+- [[ʿEver-fils-de-Shashaq|ʿÉvèř, fils de Shāshāq]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y désigne plusieurs hommes ; celui-ci est dans *Genèse* 10 et 11, et dans *1 Chroniques* 1.
@@ -48,4 +57,6 @@ Sa maison : [[Shelaḥ|Shèlaḥ]] son père, [[ʾAřpakhshad]] son grand-père 
 
 ## Source
 
-5677 · עֵבֶר
+— · עֵבֶר
+
+Plusieurs personnes portent ce nom ; le numéro 5677 est le leur à toutes.

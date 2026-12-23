@@ -1,4 +1,4 @@
-# ʾĔlīʿèzèř
+# ʾĔlīʿèzèř de Dammèsèq
 
 ## Prononciation
 
@@ -34,6 +34,21 @@ Celui qu'il sert : [[ʾAvřāhām]]. La ville attachée à son nom : [[Dammeseq|
 
 Celui qui héritera : [[Yitsḥāq]].
 
+## Le même nom
+
+Dix autres personnes le portent.
+
+- [[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř de la famille de Ḥāřim]]
+- [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř, Léwī marié à une étrangère]]
+- [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř, chef de la tribu de Řəʾūvén]]
+- [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř, envoyé vers ʾIddō]]
+- [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř, fils de Bèkhèř]]
+- [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř, fils de Dodāwāhū]]
+- [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř, fils de Iōreim]]
+- [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř, fils de Moshèh]]
+- [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř, kohén de la famille de Yéshūaʿ]]
+- [[ʾEliʿezer-kohen-à-la-trompette|ʾĔlīʿèzèř, kohén à la trompette]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît quatorze fois, pour plusieurs hommes, et une seule fois dans la *Genèse*.
@@ -43,4 +58,6 @@ Celui qui héritera : [[Yitsḥāq]].
 
 ## Source
 
-461 · אֱלִיעֶזֶר
+— · אֱלִיעֶזֶר
+
+Plusieurs personnes portent ce nom ; le numéro 461 est le leur à toutes.

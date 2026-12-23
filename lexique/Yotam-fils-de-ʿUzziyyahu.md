@@ -1,0 +1,65 @@
+# Yōthām, fils de ʿUzziyyāhū
+
+## Prononciation
+
+*yo-THAM* — on appuie sur *THAM*.
+
+- *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
+- *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
+
+## Le shém
+
+(*Yōthām* / יוֹתָם). Le nom veut dire « **YHWH** est parfait », entier, sans défaut. Un fils de Gidʿōn le portait déjà, bien avant lui (*Juges* 9:5).
+
+## Le fils qui remplace son père
+
+Le père de Yōthām, [[ʿUzziyyahu|ʿUzziyyāhū]], est un **mèlèkh** puissant. Un jour, il entre dans la maison de **YHWH** pour brûler lui-même de l'encens. Ce geste est réservé aux **kohănīm**. Une maladie de peau apparaît sur son front (*2 Chroniques* 26:19).
+
+Il doit vivre à l'écart, dans une maison séparée, jusqu'à sa mort. ==Yōthām dirige alors le palais et rend la justice à sa place== (*2 Rois* 15:5). Son père est toujours **mèlèkh**, mais c'est le fils qu'on vient trouver.
+
+## Un bâtisseur
+
+À la mort de ʿUzziyyāhū, il a vingt-cinq ans. Il règne seize ans à Yəřūshālayim. Sa mère s'appelle [[Yerushaʾ|Yəřūshāʾ]].
+
+Yōthām construit beaucoup. Il refait la porte haute de la maison de **YHWH**. Il travaille à la muraille de l'ʿOfèl, une hauteur de Yəřūshālayim. Il bâtit des villes dans la montagne de Yəhūdāh, et dans les bois des forteresses et des tours (*2 Chroniques* 27:3-4).
+
+Il gagne aussi une guerre contre les gens de ʿAmmōn. Pendant trois ans, ils lui versent chaque année cent talents d'argent, dix mille mesures de blé et autant d'orge.
+
+## Ce que le livre dit de lui
+
+Le jugement est bon. Il fait « *ce qui est droit aux yeux de **YHWH*** », comme son père (*2 Rois* 15:34). *2 Chroniques* 27:2 précise une différence : lui n'entre pas dans le temple.
+
+Le peuple, lui, ne change pas. Il continue d'offrir et de brûler de l'encens sur les hauteurs.
+
+## La menace arrive
+
+Sous son règne, deux voisins commencent à attaquer Yəhūdāh : [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** d'ʾĂřām, et [[Peqaḥ|Pèqaḥ]], **mèlèkh** de Yisřāʾél (*2 Rois* 15:37). C'est son fils [[ʾAḥaz|ʾĀḥāz]] qui devra leur faire face.
+
+Yōthām est enterré dans la ville de Dāwid. *2 Rois* 15:30 parle d'une vingtième année de Yōthām, alors que son règne en compte seize. On a peut-être ajouté les années où il remplaçait son père.
+
+Trois **nəvīʾīm** parlent de son vivant : Yəshaʿyāhū, Hōshéaʿ et Mīkhāh. Et son nom figure dans la liste des ancêtres de Yéshūaʿ (*Matthieu* 1:9).
+
+## Voir aussi
+
+Ses parents : [[ʿUzziyyahu|ʿUzziyyāhū]] son père et [[Yerushaʾ|Yəřūshāʾ]] sa mère.
+
+Son fils : [[ʾAḥaz|ʾĀḥāz]].
+
+## Le même nom
+
+Deux autres personnes le portent.
+
+- [[Yotam-fils-de-Gidʿon|Yōthām, fils de Gidʿōn]]
+- [[Yotam-fils-de-Yohday|Yōthām, fils de Yohday]]
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît 19 fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יוֹתָם.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+
+## Source
+
+— · יוֹתָם
+
+Plusieurs personnes portent ce nom ; le numéro 3147 est le leur à toutes.

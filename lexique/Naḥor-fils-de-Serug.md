@@ -25,6 +25,12 @@ Il ne fait rien d'autre dans le récit : il naît, il engendre, il vit. Mais son
 
 Sa ligne : [[Serug|Səřūg]] son père, [[Tèřaḥ]] son fils, puis [[ʾAvřām]]. Son petit-fils, du même nom : [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Naḥor-fils-de-Teraḥ|Nāḥōř, fils de Tèřaḥ]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix-huit fois, pour les deux hommes.

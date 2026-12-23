@@ -1,0 +1,52 @@
+# Yōḥānān, fils de Rēsa
+
+## Prononciation
+
+*yo-ḥa-NAN* — on appuie sur *NAN*.
+
+- *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
+- *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
+
+## Le shém
+
+(*Yōḥānān* / יוֹחָנָן | *Iōannas* / Ἰωαννᾶς). Le grec abrège un nom hébreu : « **YHWH** a montré sa faveur ». *Yō* est une forme courte de **YHWH**. C'est aussi le nom de celui qui immergeait les gens dans le Yařdén.
+
+## Le petit-fils du gouverneur
+
+Son grand-père [[Zerubbavel|Zəřubbāvèl]] avait ramené une partie du peuple de Bāvèl et rebâti le Temple. Yōḥānān est le fils de [[Resa|Rēsa]] (*Luc* 3:27).
+
+Les *Chroniques* donnent d'autres descendants à Zəřubbāvèl, et Yōḥānān n'en fait pas partie. De Rēsa jusqu'à [[ʿEli-fils-de-Mattat|ʿÉlī]], le père de Yōséf, *Luc* est seul à donner les noms.
+
+## Voir aussi
+
+Sa maison : [[Resa|Rēsa]] son père.
+
+Son fils : [[Ioda|Iōda]].
+
+## Le même nom
+
+Onze autres personnes le portent.
+
+- [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān de la famille du kohén gādōl]]
+- [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, fils de Qāřéaḥ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de Yoʾshiyyāhū]]
+- [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, fils de Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Zavdai|Yōḥānān, fils de Zavday]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de Zəkhařyāh]]
+- [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, fils de ha-Qātān]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, fils de ʾÈlyōʿénay]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, fils de ʿĂzařyāh]]
+- [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, huitième des chefs de Gād]]
+- [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, père de Kéfāʾ]]
+
+## D'où nous le savons
+
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire grec, numéro 2490.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+
+## Source
+
+— · יוֹחָנָן
+
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰωαννᾶς. L'hébreu donné ici est le nom qui se tient derrière.

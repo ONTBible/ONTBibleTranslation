@@ -39,6 +39,14 @@ Son père et sa maison : [[Qayin]], [[Nōd]], [[ʿĪřād]].
 
 Ce que sa lignée donnera : [[Yāvāl]], [[Youval|Yūvāl]], [[Tūval-Qayin]], [[Lamekh-fils-de-Metoushael|Lèmèkh]].
 
+## Le même nom
+
+Trois autres personnes le portent.
+
+- [[Ḥanokh-fils-de-Midyan|Ḥănokh, fils de Midyān]]
+- [[Ḥanokh-fils-de-Reʾuven|Ḥănōkh, fils de Řəʾūvén]]
+- [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh, qui cheminait avec ʾĔlohīm]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le verbe *ḥānakh* y a été compté : cinq emplois.

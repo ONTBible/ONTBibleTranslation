@@ -1,4 +1,4 @@
-# Yishmāʿéʾl
+# Yishmāʿéʾl, fils d'ʾAvřāhām
 
 ## Prononciation
 
@@ -32,6 +32,16 @@ Sa maison : [[Hāgāř]] sa mère, [[ʾAvřāhām]] son père, [[Sarai|Sāřay]]
 
 Où il est nommé : près du puits de [[Beʾer-laḥai-roʾi|Bəʾéř laḥay řoʾī]], dans le désert de [[Shūř]].
 
+## Le même nom
+
+Cinq autres personnes le portent.
+
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl, fils d'ʾĀtsél]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, fils de Nəthanyāh]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl, fils de Yəhōḥānān]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl, kohén de la famille de Pashḥūř]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl, père de Zəvadyāhū]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 48 fois, pour plusieurs hommes.
@@ -39,4 +49,6 @@ Où il est nommé : près du puits de [[Beʾer-laḥai-roʾi|Bəʾéř laḥay �
 
 ## Source
 
-3458 · יִשְׁמָעֵאל
+— · יִשְׁמָעֵאל
+
+Plusieurs personnes portent ce nom ; le numéro 3458 est le leur à toutes.

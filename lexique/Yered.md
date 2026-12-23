@@ -1,4 +1,4 @@
-# Yèřèd
+# Yèřèd, fils de Mahălalʾél
 
 ## Prononciation
 
@@ -37,6 +37,12 @@ Sa ligne : [[Mahălalʾél]] son père, [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥ�
 
 Où l'on descend : le **Shəʾōl**.
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Yered-pere-de-Gedor|Yèřèd, père de Gədōř]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît sept fois : cinq dans *Genèse* 5, puis *1 Chroniques* 1:2, et 4:18 pour un autre homme.
@@ -46,4 +52,6 @@ Où l'on descend : le **Shəʾōl**.
 
 ## Source
 
-3382 · יֶרֶד
+— · יֶרֶד
+
+Plusieurs personnes portent ce nom ; le numéro 3382 est le leur à toutes.

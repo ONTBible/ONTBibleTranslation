@@ -55,6 +55,13 @@ Ceux qu'il rencontre : [[Ḥiwwī]], [[ʾĔmořī]], [[Giřgāshī]].
 
 **bəřīth**, pour ce qu'il fait toucher terre. **Shém**, pour ce qu'un nom fait.
 
+## Le même nom
+
+Deux autres personnes le portent.
+
+- [[Yehoshuaʿ-de-Bet-Shemesh|Yəhōshuaʿ de Béth Shèmèsh]]
+- [[Yehoshuaʿ-sar-de-la-ville|Yəhōshuaʿ, sař de la ville]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y est écrit 218 fois, tous porteurs réunis. Il porte la lettre *waw* en plus en *Deutéronome* 3:21 et *Juges* 2:7. Le changement de nom est en *Nombres* 13:16.
@@ -64,4 +71,6 @@ Ceux qu'il rencontre : [[Ḥiwwī]], [[ʾĔmořī]], [[Giřgāshī]].
 
 ## Source
 
-3091 · יְהוֹשֻׁעַ
+— · יְהוֹשֻׁעַ
+
+Plusieurs personnes portent ce nom ; le numéro 3091 est le leur à toutes.

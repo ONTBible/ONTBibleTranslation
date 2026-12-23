@@ -31,6 +31,12 @@ Sa maison : [[Raʿamah|Řaʿmāh]] son père, [[Koush|Kūsh]] son grand-père ; 
 
 Un nom que l'on confond avec le sien : [[Dodanim|Dodānīm]].
 
+## Le même nom
+
+Un homme le porte aussi.
+
+- [[Dedan-fils-de-Yoqshan|Dədān, fils de Yoqshān]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît onze fois, et le peuple, *Dədānīm*, une fois, en *Ésaïe* 21:13.

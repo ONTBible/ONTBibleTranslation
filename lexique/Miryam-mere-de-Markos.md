@@ -1,0 +1,46 @@
+# Miřyām, mère de Markos
+
+## Prononciation
+
+*miř-YAM* — on appuie sur *YAM*.
+
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
+
+## Le shém
+
+(*Miřyām* / מִרְיָם | *Maria* / Μαρία). C'est le nom hébreu de la sœur de Mosheh, écrit à la grecque. On ne sait pas ce qu'il veut dire.
+
+## Une maison où l'on prie la nuit
+
+Miřyām habite Yəřūshālayim. Sa maison est assez grande pour recevoir beaucoup de monde. Elle a une porte sur la rue, et une servante, [[Rode|Rodē]], pour l'ouvrir.
+
+Cette nuit-là, Kéfāʾ est en prison. Le **mèlèkh** veut le présenter au peuple le lendemain. De nombreux disciples prient chez elle. Kéfāʾ, libéré par un **malʾākh**, un envoyé du Seigneur, se retrouve seul dans la rue. ==C'est vers cette maison qu'il se dirige== (*Actes* 12:12). Le texte présente Miřyām par son fils [[Markos]]. D'elle, il ne rapporte aucune parole.
+
+## Voir aussi
+
+Son fils : [[Markos]].
+
+## Le même nom
+
+Sept autres personnes le portent.
+
+- [[Miryam-de-Beit-Anyah|Miřyām de Béth-ʿAnyāh]]
+- [[Miryam-de-Migdal|Miřyām de Migdāl]]
+- [[Miryam-de-Rome|Miřyām de Rōmē]]
+- [[Miryam-enfant-de-la-famille-de-Mered|Miřyām, enfant de la famille de Mèřèd]]
+- [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām, mère de Yaʿăqov et de Yōsé]]
+- [[Miryam-mère-de-Yeshuaʿ|Miřyām, mère de Yéshūaʿ]]
+- [[Miryam-sœur-de-Mosheh|Miřyām, sœur de Moshèh]]
+
+## D'où nous le savons
+
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire grec, numéro 3137.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+
+## Source
+
+— · מִרְיָם
+
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Μαρία. L'hébreu donné ici est le nom qui se tient derrière.

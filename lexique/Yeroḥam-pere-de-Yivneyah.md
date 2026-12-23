@@ -1,0 +1,47 @@
+# Yəřoḥām, père de Yivnəyāh
+
+## Prononciation
+
+*ye-řo-ḤAM* — on appuie sur *ḤAM*.
+
+- *ye* : un *e* très bref, presque avalé.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
+- *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
+
+## Le shém
+
+(*Yəřoḥām* / יְרֹחָם). Le nom est un souhait : « qu'on ait pitié de lui ».
+
+## Connu par son fils
+
+Yəřoḥām est le père de [[Yivneyah|Yivnəyāh]], un des chefs de famille de Binyāmin qui vivent à Yəřūshālayim après le retour de Bāvèl (*1 Chroniques* 9:8). Pour les deux hommes nommés ensuite, le texte remonte plus loin dans les ancêtres. Pour Yivnəyāh, il s'arrête au père.
+
+Un chapitre plus haut, [[Yeroḥam-pere-de-Shamsheray|un autre Yəřoḥām]] de Binyāmin a six fils, dans la même ville. Aucun ne s'appelle Yivnəyāh.
+
+## Voir aussi
+
+Son fils : [[Yivneyah|Yivnəyāh]].
+
+## Le même nom
+
+Six autres personnes le portent.
+
+- [[Yeroḥam-de-Gedor|Yəřoḥām de Gədōř]]
+- [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām de la tribu de Dān]]
+- [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, fils d'ʾĔlīhūʾ]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, fils de Pəlalyāh]]
+- [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, père de Shamshəřay]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, père de ʿĂzařyāhū]]
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît une fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יְרֹחָם.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+
+## Source
+
+— · יְרֹחָם
+
+Plusieurs personnes portent ce nom ; le numéro 3395 est le leur à toutes.

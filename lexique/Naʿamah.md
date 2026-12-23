@@ -1,4 +1,4 @@
-# Naʿămāh
+# Naʿămāh, fille de Lèmèkh
 
 ## Prononciation
 
@@ -33,6 +33,12 @@ Une femme de ʿAmmōn porte le même nom : c'est la mère du roi Řəḥavʿām,
 
 Sa maison : [[Lamekh-fils-de-Metoushael|Lèmèkh]] et [[Tsillāh]] ses parents, [[Tūval-Qayin]] son frère, [[Yāvāl]] et [[Youval|Yūvāl]] ses demi-frères.
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Naʿamah-mere-de-Reḥavʿam|Naʿămāh, mère de Řəḥavʿām]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. La fille de Lèmèkh n'y est nommée qu'une fois, *Genèse* 4:22.
@@ -41,4 +47,6 @@ Sa maison : [[Lamekh-fils-de-Metoushael|Lèmèkh]] et [[Tsillāh]] ses parents, 
 
 ## Source
 
-5279 a · נַעֲמָה
+— · נַעֲמָה
+
+Plusieurs personnes portent ce nom ; le numéro 5279 est le leur à toutes.

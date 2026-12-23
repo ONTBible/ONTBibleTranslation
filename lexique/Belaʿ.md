@@ -28,6 +28,14 @@ Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ
 
 Ce qu'elle deviendra : [[Tsoʿař]], le refuge de [[Lōt]].
 
+## Le même nom
+
+Trois autres personnes le portent.
+
+- [[Belaʿ-fils-de-Binyamin|Bèlaʿ, fils de Binyāmin]]
+- [[Belaʿ-fils-de-Beʿor|Bèlaʿ, fils de Bəʿōř]]
+- [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ, fils de ʿĀzāz]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît quatorze fois, dont deux pour la ville, en *Genèse* 14:2 et 14:8. Les autres sont des hommes.

@@ -1,0 +1,51 @@
+# Mīkhāʾél, fils de Yəshīshay
+
+## Prononciation
+
+*mi-kha-ʾÉL* — on appuie sur *ʾÉL*.
+
+- *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
+- *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
+
+## Le shém
+
+(*Mīkhāʾél* / מִיכָאֵל). Le nom est une question : « Qui est comme **ʾÉl** ? » **ʾÉl** est le nom de Dieu au singulier.
+
+## Repris cinq générations plus tard
+
+Mīkhāʾél est de la tribu de Gād. Il a pour fils [[Gilʿad-fils-de-Mikhaʾel|Gilʿād]], et parmi ses descendants il y a [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chroniques* 5:14).
+
+Or le premier fils nommé d'ʾĂvīḥayil s'appelle aussi [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]] (*1 Chroniques* 5:13). Le nom a donc reparu dans la famille après cinq générations. Une dizaine d'hommes le portent dans la Bible.
+
+## Voir aussi
+
+Sa maison : [[Yeshishay|Yəshīshay]] son père.
+
+Son fils : [[Gilʿad-fils-de-Mikhaʾel|Gilʿād]].
+
+## Le même nom
+
+Dix autres personnes le portent.
+
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél, chef de mille de Mənashshèh]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, fils d'ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél, fils de Baʿăséyāh]]
+- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, fils de Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, fils de Yizřaḥyāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, fils de Yəhōshāfāt]]
+- [[Mikhaʾel|Mīkhāʾél, le malʾākh]]
+- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, père de Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, père de Zəvadyāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, père de ʿOmřī]]
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît une fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מִיכָאֵל.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+
+## Source
+
+— · מִיכָאֵל
+
+Plusieurs personnes portent ce nom ; le numéro 4317 est le leur à toutes.

@@ -1,0 +1,52 @@
+# Yaʿăqov, fils de Ḥalfay
+
+## Prononciation
+
+*ya-ʿa-QOV* — on appuie sur *QOV*.
+
+- *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
+- *q* : un *k* fait tout au fond de la bouche, contre la luette.
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
+
+## Le shém
+
+(*Yaʿăqov* / יַעֲקֹב | *Iakōbos* / Ἰάκωβος). C'est un nom hébreu, avec une terminaison grecque. Dans la *Genèse*, on le relie au talon : le premier Yaʿăqov naît en tenant le talon de son frère (*Genèse* 25:26).
+
+## Le second Yaʿăqov des Douze
+
+Deux des Douze s'appellent Yaʿăqov. [[Yaʿaqov-fils-de-Zavdai|Le premier]] est fils de Zavday, et on le voit souvent près de Yéshūaʿ. Le second est « *Yaʿăqov, celui de [[Ḥalfay]]* » (*Matthieu* 10:3).
+
+Les listes de *Matthieu*, de *Marc*, de *Luc* et des *Actes* le nomment toutes. Mais aucune ne raconte ce qu'il a fait ou dit. Après le départ de Yéshūaʿ, il est à Yəřūshālayim avec les autres, dans la chambre haute (*Actes* 1:13).
+
+## Est-ce « Yaʿăqov le petit » ?
+
+Quand Yéshūaʿ meurt, des femmes regardent de loin. L'une d'elles est [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], « *mère de Yaʿăqov le petit et de Yōsé* » (*Marc* 15:40). « Le petit » peut parler de sa taille ou de son âge. La même femme ira au tombeau avec des aromates (*Marc* 16:1).
+
+On pense souvent que ce Yaʿăqov le petit est le fils de Ḥalfay. Le texte ne le dit nulle part. Yaʿăqov était un nom très courant, et il peut s'agir d'un autre homme.
+
+## Voir aussi
+
+Ses parents : [[Ḥalfay]] son père et [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]] sa mère.
+
+Ses frères : [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] et [[Mattityahu|Mattithyāhū]].
+
+## Le même nom
+
+Quatre autres personnes le portent.
+
+- [[Yaʿaqov-fils-de-Mattan|Yaʿăqov, fils de Mattān]]
+- [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov, fils de Zavday]]
+- [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov, frère de Yéshūaʿ]]
+- [[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov, père du shālīaḥ Yəhūdāh]]
+
+## D'où nous le savons
+
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire grec, numéro 2385.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+
+## Source
+
+— · יַעֲקֹב
+
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰάκωβος. L'hébreu donné ici est le nom qui se tient derrière.

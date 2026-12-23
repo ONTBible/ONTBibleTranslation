@@ -1,4 +1,4 @@
-# Hāřān
+# Hāřān, fils de Tèřaḥ
 
 ## Prononciation
 
@@ -50,6 +50,12 @@ Sa maison : [[Tèřaḥ]] son père, [[ʾAvřāhām]] et [[Naḥor-fils-de-Tera�
 
 Le lieu de sa mort : [[ʾŪř Kasdīm]]. À ne pas confondre avec lui : la ville de [[Ḥāřān]].
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Haran-fils-de-Shimʿi|Hāřān, fils de Shimʿī]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît sept fois : six pour lui, et une pour un Léwī en *1 Chroniques* 23:9.
@@ -60,4 +66,6 @@ Le lieu de sa mort : [[ʾŪř Kasdīm]]. À ne pas confondre avec lui : la ville
 
 ## Source
 
-2039 · הָרָן
+— · הָרָן
+
+Plusieurs personnes portent ce nom ; le numéro 2039 est le leur à toutes.

@@ -35,6 +35,16 @@ Sa maison : [[Shem-fils-de-Noaḥ|Shém]] son père ; ses frères [[ʾAssur|ʾAs
 
 Son roi : [[Kedorlaʿomer|Kədořlāʿomèř]].
 
+## Le même nom
+
+Cinq autres personnes le portent.
+
+- [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, ancêtre d'une famille du premier retour]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, chef du peuple sous Nəḥèmyāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, fils de Məshèlèmyāhū]]
+- [[ʿElam-fils-de-Shashaq|ʿÉlām, fils de Shāshāq]]
+- [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, présent à la fête du mur]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le pays y est nommé dix-sept fois. Des hommes portent aussi ce nom, dans *Esdras*, *Néhémie* et les *Chroniques*.

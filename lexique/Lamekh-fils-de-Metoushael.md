@@ -43,6 +43,12 @@ Sa maison : [[Metoushaʾel|Məthūshāʾél]] son père, [[ʿĀdāh]] et [[Tsill
 
 Ce que son chant touche : le signe posé sur [[Qayin]], et le *ḥāmās* qui remplira la Terre avant le **mabbūl**.
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh, fils de Məthūshèlaḥ]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît onze fois, pour les deux hommes réunis.

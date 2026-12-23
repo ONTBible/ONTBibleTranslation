@@ -52,6 +52,20 @@ La scène : [[ʾAvřām]] qui descend, [[Sarai|Sāřay]] qui est prise, et les t
 
 Les rois qui, eux, sont nommés : [[Malkī-Tsèdèq]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[ʾAmřāfèl]], [[Bèřaʿ]] — la comparaison est ce qui rend le silence lisible.
 
+## Le même nom
+
+Neuf autres personnes le portent.
+
+- [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh de la sortie de Mitsřayim]]
+- [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, au temps d'ʾAvřām]]
+- [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, au temps de Shəlomoh]]
+- [[Parʿoh-au-temps-de-Yosef|Pařʿoh, au temps de Yōséf]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, au temps de Ḥizqiyyāhū]]
+- [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, celui de la coupe de vin]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, père de Bithyāh]]
+- [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, qui jette les garçons au fleuve]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ au temps de Tsidqiyyāhū]]
+
 ## D'où nous le savons
 
 - [Alan Gardiner, *Egyptian Grammar*](https://archive.org/details/egyptiangrammar_202001), troisième édition, 1957, page 75. Il suit *pr-ʿ3* du palais au roi : la lettre à Akhenaton, puis l'emploi courant sous la XIXe dynastie, puis le nom propre ajouté au titre sous la XXIIe.
