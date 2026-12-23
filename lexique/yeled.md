@@ -33,14 +33,14 @@ Deux façons de désigner le même petit corps. L'une le tient debout devant
 l'adulte qu'il n'est pas encore ; l'autre le rattache à celle dont il est
 venu.
 
-## Il n'est pas « un fils », et le témoin le montre
+## Il n'est pas « un fils », et un chapitre le montre
 
 L'hébreu a trois mots que nos traductions mêlent souvent sous « l'enfant ». Il les emploie
 dans un même chapitre, *Genèse* 21, coup sur coup, sur ==le même enfant==.
 
-    ben     (בֶּן)       le fils — de qui il est
-    yèlèd   (יֶלֶד)     l'enfanté — qu'il est venu au monde
-    naʿař   (נַעַר)      le garçon — qu'il a devant lui de quoi grandir
+- *bèn* (בֶּן), le fils : le mot dit ==de qui il est==.
+- *yèlèd* (יֶלֶד), l'enfanté : il dit ==qu'il est venu au monde==.
+- *naʿař* (נַעַר), le garçon : il dit ==qu'il a de quoi grandir==.
 
 Voici ce qui se passe. Sous la tente, une querelle éclate pour savoir de qui il
 est. Six fois en cinq versets revient le mot *ben* : le fils de Hāgāř la Mitsřīth, le fils
@@ -82,8 +82,8 @@ et [[Tsillāh]] — et leur demande d'écouter (*Genèse* 4:23). Son chant est b
 poèmes hébreux : deux fois la même phrase, la seconde ==montant d'un cran== sur la
 première.
 
-    j'ai tué un ʾīsh    pour ma blessure
-    et un yèlèd         pour ma meurtrissure
+> « *J'ai tué un* **ʾīsh** *pour ma blessure,*
+> *et un* yèlèd *pour ma meurtrissure.* »
 
 La seconde ligne doit renchérir, et le mot par lequel elle renchérit est
 celui-ci. La seconde atteinte paraît ==moindre== — une meurtrissure, non une
@@ -107,16 +107,9 @@ donc ==au pas des *yəlādīm*==, doucement, jusqu'à ce qu'il arrive.
 Dans cette phrase il ne les appelle pas ses fils. Il les appelle ==les enfantés, encore
 tendres==, et il règle sur eux l'allure de tout un peuple en marche.
 
-## Ce sur quoi cette fiche repose
+## Voir aussi
 
-Le chant de [[Lamekh-fils-de-Metoushael|Lèmèkh]] en *Bə-řéʾshīth* 4, verrouillé :
-==le seul emploi écrit du mot à ce jour==. Les dix-huit autres emplois de la *Genèse* sont lus dans le témoin hébreu —
-l'enfant d'[[Hāgāř]] au désert, les enfants de la caravane, le dernier-né qu'un
-frère plaide devant un gouverneur. ==Ces chapitres ne sont pas encore écrits==,
-et cette fiche devra être reprise quand ils le seront.
-
-Le verbe dont ce mot sort a sa propre fiche : *yālad*. Les *tōlədoth*, qui
-viennent de la même racine, aussi.
+*Yālad*, le verbe dont ce mot sort. Les *tōlədoth*, qui viennent de la même racine.
 
 ## D'où nous le savons
 

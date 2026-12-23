@@ -44,10 +44,10 @@ Elle ne dit nulle part ce qui les sépare, et un vers les met face à face : on 
 
 Le berger, **řoʿèh** (רֹעֶה), ressemble à l'oreille au voyant. ==Ce n'est qu'une ressemblance== :
 
-    רֹאֶה   alef   řoʾèh   celui qui voit       de řāʾāh, voir
-    רֹעֶה   ayin   řoʿèh   celui qui conduit    de řāʿāh, paître
+- רֹאֶה, avec un *ʾālèf* : **řoʾèh**, celui qui voit, de *řāʾāh*, voir.
+- רֹעֶה, avec un *ʿayin* : **řoʿèh**, celui qui conduit, de *řāʿāh*, paître.
 
-Deux lettres, deux racines. La parenté entre voir et conduire est vraie, et la fiche du **řoʿèh** la dit ==comme une lecture, non comme un fait de l'hébreu==.
+Deux lettres, deux racines. La parenté entre voir et conduire est vraie, et l'ONT la dit ==comme une lecture, non comme un fait de l'hébreu==.
 
 ## Ce que le grec en a fait
 

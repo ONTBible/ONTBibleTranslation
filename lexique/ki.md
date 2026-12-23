@@ -95,16 +95,6 @@ Après une négation, *kī ʾim* ne dit plus « car si » : il dit ==« mais au
 contraire »==. La paire fonctionne comme un bloc, et c'est elle qui fait
 basculer la promesse d'un serviteur vers un fils.
 
-## Ce sur quoi cette fiche repose
-
-Les soixante-dix-sept occurrences du corpus écrit, relevées au témoin :
-soixante-seize *kī* et un *kī* sans dagesh. Le constat est dans *Bə-řéʾshīth* 1
-et *Bə-řéʾshīth* 6 ; les étymologies de **shém** dans *Bə-řéʾshīth* 3 et
-*Bə-řéʾshīth* 16 ; la cause dans *Bə-řéʾshīth* 3 ; le temps dans *Bə-řéʾshīth* 4 et
-*Bə-řéʾshīth* 6 ; *kī ʾim* dans *Bə-řéʾshīth* 15. ==Cette formule n'a pas encore
-été suivie hors de *Bə-řéʾshīth*== : cette fiche gagnera à être reprise quand
-*Shəmōth* sera écrit.
-
 ## Voir aussi
 
 *ʾăshèř*, l'autre mot qui noue des propositions — et qui, lui, ne noue jamais

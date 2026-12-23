@@ -15,7 +15,7 @@ Le mot est sans doute bâti sur *tsiyyāh* (צִיָּה), ==la terre sèche==. 
 
 La finale *-i* fait d'un lieu une appartenance, comme *Mitsřī* fait de [[Mitsřayim]] quelqu'un qui en est. Un **tsiyyī**, c'est donc ==quelqu'un de la *tsiyyāh*==.
 
-Ce n'est pas la seule explication. D'autres y entendent un verbe qui voudrait dire « crier », et le **tsiyyī** serait ==le hurleur==. D'autres encore pensent au nom arabe du chat sauvage. Le lien avec la terre sèche est celui que la plupart retiennent, et c'est celui que cette fiche suit. Dans ce cas, le mot ne dit pas ce qu'ils sont. Il dit ==d'où ils sont==.
+Ce n'est pas la seule explication. D'autres y entendent un verbe qui voudrait dire « crier », et le **tsiyyī** serait ==le hurleur==. D'autres encore pensent au nom arabe du chat sauvage. Le lien avec la terre sèche est celui que la plupart retiennent, et c'est celui que l'ONT suit. Dans ce cas, le mot ne dit pas ce qu'ils sont. Il dit ==d'où ils sont==.
 
 ### Une ville jugée, et ceux qui l'habitent
 

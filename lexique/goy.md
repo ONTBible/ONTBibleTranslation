@@ -38,10 +38,6 @@ Plus tard, dans l'hébreu des rabbins, **gōy** désignera un seul homme : un no
 
 Dans le *Sefar Gibbaraya*, [[Gilgamesh]] est rangé parmi les **gibbarayaʾ** jugés. ==Ce que des **gōyim** ont chanté en héros, le livre le classe dans la démesure.== Il ne juge pas les peuples. Il juge ce qu'ils élèvent.
 
-## Ce sur quoi cette fiche repose
-
-Sur la table de *Bə-řéʾshīth* 10, sur la promesse de *Bə-řéʾshīth* 12 et 17, et sur la scène du *Sefar Gibbaraya*.
-
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 561 fois.

@@ -15,7 +15,7 @@ Voici ce que raconte son épopée. Il fait bâtir la grande muraille, et la vill
 
 ## Ce que le corpus en fait
 
-Dans les grottes de Qumřān, on a retrouvé un livre araméen en morceaux, le *Livre des Géants*. Deux de ces morceaux portent son nom. L'un l'écrit avec un *s* à la fin, l'autre avec un *sh*. ==Il n'y est plus roi : il est l'un des **gibbarayaʾ**.==
+Dans les grottes de Qumrân, on a retrouvé un livre araméen en morceaux, le *Livre des Géants*. Deux de ces morceaux portent son nom. L'un l'écrit avec un *s* à la fin, l'autre avec un *sh*. ==Il n'y est plus roi : il est l'un des **gibbarayaʾ**.==
 
 Il y parle avec [[ʾOhyah]], qui a fait un rêve dont il a peur. Un autre passage fait dire à un guerrier qu'il a combattu toute chair, et qu'il a trouvé plus fort que lui : ses adversaires « *habitent dans les cieux* ». C'est sans doute Gilgamesh qui parle, mais le morceau est abîmé et le nom manque.
 

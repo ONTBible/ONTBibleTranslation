@@ -87,7 +87,7 @@ la montagne.==
 
 *Qəhillāh* (קְהִלָּה) ne paraît que ==deux fois== (Deutéronome 33:4 ; Néhémie 5:7).
 Il sort de la même racine et nomme lui aussi une assemblée. On ne bâtit pas une
-distinction sur deux emplois : la fiche le signale, elle ne l'explique pas.
+distinction sur deux emplois : on le signale, on ne l'explique pas.
 
 ## Voir aussi
 

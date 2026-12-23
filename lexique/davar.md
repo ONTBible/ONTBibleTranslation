@@ -37,7 +37,7 @@ Le nom français a une autre histoire. Le livre demande au roi de se faire écri
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît plus de 1 400 fois. Les versets de la fiche y ont été relus un par un.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît plus de 1 400 fois. Les versets cités ici y ont été relus un par un.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée דָּבָר, qui range les emplois entre « parole » et « affaire, chose ».
 - ==La Bible grecque des Septante==, par l'alignement hébreu-grec du projet MACULA, sur 1 031 emplois : λόγος 668 fois, ῥῆμα 257 fois, deux mots pour la parole ; πρᾶγμα, « l'affaire », 26 fois. L'alignement est automatique : il vaut pour un compte d'ensemble, pas pour un verset seul.
 - [La Septante, *Deutéronome* 17](https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=5&page=17), où le verset 18 porte τὸ δευτερονόμιον τοῦτο.

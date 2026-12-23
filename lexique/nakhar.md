@@ -21,11 +21,11 @@ La troisième, c'est Yəhūdāh, l'un de ces frères. On lui annonce que sa bell
 
 Yōséf, devenu puissant en [[Mitsřayim]], voit arriver ses frères. Lis le verset : le mot y est ==deux fois==, et dans les deux sens (Genèse 42:7).
 
-    וַיַּרְא יוֹסֵף אֶת אֶחָיו וַיַּכִּרֵם וַיִּתְנַכֵּר אֲלֵיהֶם
+> וַיַּרְא יוֹסֵף אֶת אֶחָיו וַיַּכִּרֵם וַיִּתְנַכֵּר אֲלֵיהֶם
 
 *Wa-yakkiřém* : ==il les reconnut==. *Wa-yithnakkéř* : ==il fit l'étranger avec eux==. Les mêmes trois lettres, נ־כ־ר, dans deux directions.
 
-Ces lettres donnent aussi le nom de ==l'étranger==. Le témoin écrit *nokhřī* 45 fois et *nékhāř* 36 fois. Řūth s'en sert devant Boʿaz : « *pourquoi me* reconnaître, *moi, une* étrangère *?* » (Ruth 2:10). En hébreu, les deux mots se répondent : *lə-hakkīřénī*, *nokhřiyyāh*.
+Ces lettres donnent aussi le nom de ==l'étranger==. Le texte hébreu écrit *nokhřī* 45 fois et *nékhāř* 36 fois. Řūth s'en sert devant Boʿaz : « *pourquoi me* reconnaître, *moi, une* étrangère *?* » (Ruth 2:10). En hébreu, les deux mots se répondent : *lə-hakkīřénī*, *nokhřiyyāh*.
 
 Est-ce un seul verbe, ou deux qui se ressemblent ? Les dictionnaires les séparent volontiers : d'un côté reconnaître, de l'autre traiter en étranger. ==Le récit, lui, les met côte à côte== et joue de leur ressemblance.
 
@@ -35,8 +35,8 @@ Est-ce un seul verbe, ou deux qui se ressemblent ? Les dictionnaires les sépare
 
 C'est ici que **nākhař** se sépare de la **bīnāh**.
 
-    comprendre    on distingue une chose d'une autre
-    **nākhař**     on dit : c'est lui, c'est cela
+- Comprendre : on distingue une chose d'une autre.
+- **nākhař** : on dit « c'est lui, c'est cela ».
 
 ==On ne reconnaît que ce qu'on portait déjà.== Yaʿăqov connaît la tunique, Yəhūdāh connaît son sceau. L'objet n'apprend rien à personne ; il oblige à dire ce qu'on savait.
 

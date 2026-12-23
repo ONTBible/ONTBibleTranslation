@@ -39,7 +39,7 @@ Ailleurs, ces lettres donnent le verbe du poil qui se dresse : « *soyez stupé
 
 Mais ce pourrait être un tout autre verbe, qui n'aurait survécu que dans ce verset. L'arabe en a un qui dit « savoir, connaître », et le même verset vient d'écrire « *qu'ils ne connaissaient pas* ». La Bible grecque l'a compris ainsi : « *que vos pères ne connaissaient pas* ». D'où une seconde lecture : ==vos pères ne les avaient pas connus==.
 
-Le verset ne tranche pas. L'oreille, elle, entendait les lettres du velu, et c'est pourquoi la fiche de **sāʿīř** renvoie ici.
+Le verset ne tranche pas. L'oreille, elle, entendait les lettres du velu, et c'est pourquoi **sāʿīř** renvoie ici.
 
 ### Pourquoi pas « démon »
 

@@ -7,7 +7,7 @@
 - *ch* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais. Jamais le « ch » de « chat ».
 - *ou* : comme dans « loup ».
 
-==Le témoin de ce nom n'est pas hébreu, il est slavon== : on prononce ici ce qu'il porte. La suite dit pourquoi.
+==Ce nom ne nous vient pas de l'hébreu, mais du slavon== : on prononce ici ce qu'il porte. La suite dit pourquoi.
 
 ## Le dieu d'or, et pourquoi il gagne
 
@@ -45,13 +45,9 @@ On peut aussi penser à la racine ז־כ־ה, *être clair, être pur* : un nom 
 
 C'est pourquoi le nom garde ici la forme que donnent les traductions du slavon. Lui rendre des lettres hébraïques serait les inventer.
 
-## Ce que la fiche porte, et ce qui reste à venir
-
-Elle repose sur le chapitre 6 du *Ḥăzōn ʾAvřāhām*, le seul endroit où ce dieu paraît.
-
 ## Voir aussi
 
-[[Joavon]], l'argent, qui se tient avec lui au-dessus des autres. [[Merumath]] la pierre et [[Barisat]] le bois, qu'il surpasse. [[Hāřān]], son propriétaire — que le témoin nomme aussi *Ora* et *Oron*. Et **kāvōd**, le mot que l'enfant emploie pour peser.
+[[Joavon]], l'argent, qui se tient avec lui au-dessus des autres. [[Merumath]] la pierre et [[Barisat]] le bois, qu'il surpasse. [[Hāřān]], son propriétaire — que le livre nomme aussi *Ora* et *Oron*. Et **kāvōd**, le mot que l'enfant emploie pour peser.
 
 ## D'où nous le savons
 

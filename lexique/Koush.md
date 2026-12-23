@@ -29,7 +29,7 @@ Puis vient une surprise. « *Kūsh engendra [[Nimrod|Nimřod]] ; celui-ci comme
 
 Des savants pensent qu'il y a là ==deux Kūsh== : celui du Nil, et les Kassites, un peuple de Babylonie dont le nom sonnait presque pareil. Le texte, lui, n'en écrit qu'un. ==L'ONT garde le nom et la question.==
 
-## Ce qu'on en attend
+## Ce que les prophètes en disent
 
 Le corpus ne parle pas de Kūsh comme d'un ennemi perdu. « *Kūsh tendra vite ses mains vers* **ʾĔlohīm** » (*Psaumes* 68:32 (68:31)). Et *Amos* rabat l'orgueil des siens avec lui : « *n'êtes-vous pas pour moi comme les fils des Kūshiyyīm, fils de Yisřāʾél ?* » (*Amos* 9:7).
 

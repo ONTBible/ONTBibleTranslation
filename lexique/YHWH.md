@@ -2,12 +2,12 @@
 
 ## Prononciation
 
-Quatre lettres, et ==aucun accord sur la façon de les dire==. Ce que la fiche peut donner n'est donc pas une prononciation : c'est ==ce que fait chaque lettre==, et ce que le français fait de travers devant chacune.
+Quatre lettres, et ==aucun accord sur la façon de les dire==. On ne trouvera donc pas ici une prononciation, mais ==ce que fait chaque lettre==, et ce que le français fait de travers devant chacune.
 
-    י   yod    le y de « yeux »
-    ה   he     un vrai souffle
-    ו   vav    ici, une voyelle
-    ה   he     muet, dans la lecture la plus courante
+- י, *yōd* : le *y* de « yeux ».
+- ה, *hé* : un vrai souffle.
+- ו, *wāw* : ici, une voyelle.
+- ה, *hé* : muet, dans la lecture la plus courante.
 
 Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==. C'est la première faute, et la plus coûteuse : un francophone qui lit « Yahvé » ne fait sonner ni l'un ni l'autre des deux *h*.
 
@@ -15,8 +15,8 @@ Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il 
 
 ==Mais le waw fait ici quelque chose de plus== : dans les **shémōth** qui portent le Nom, il ne sonne pas comme une consonne du tout. Il porte ==une voyelle==.
 
-    841 fois   ו + shuruq   →  ou    Yiřməyāhū · Yəshaʿyāhū
-    586 fois   ו + holam    →  o     Yəhōshuaʿ · Yəhōnāthān
+- 841 fois, il porte le son « ou » : *Yiřməyāhū*, *Yəshaʿyāhū*.
+- 586 fois, il porte le son « o » : *Yəhōshuaʿ*, *Yəhōnāthān*.
 
 C'est cela, le *o* de *Yeho-* et le *ou* de *-yahu* : ==ce n'est pas une voyelle ajoutée aux consonnes, c'est la troisième lettre elle-même==. Ce qu'on prend pour un squelette de quatre consonnes en compte en réalité ==deux qui sonnent==, le yod et le premier he ; ==une qui est devenue voyelle==, le waw ; et ==une qui se tait==, le he final.
 
@@ -40,22 +40,22 @@ Voici maintenant pourquoi personne ne sait le prononcer, et ce n'est pas une arc
 
 Des lecteurs chrétiens ont pris ce rappel pour le mot et en ont tiré « Jéhovah », avec les consonnes de l'un et les voyelles de l'autre. On met souvent cette forme au compte du seizième siècle ; elle se lit déjà dans des manuscrits du quatorzième. « Yahvé », lui, est une reconstruction savante. Elle s'appuie sur des auteurs grecs, et aucun manuscrit hébreu ne la porte.
 
-## Ce que le témoin laisse entendre
+## Ce que le texte laisse entendre
 
 Un scribe, vers l'an mille, met les points-voyelles sous un texte qu'on a lu pendant des siècles sans eux. Il avance verset par verset. Il arrive aux quatre lettres — et il ne peut pas écrire ce qu'il ne dit pas, puisque à cette place ==il prononce **ʾĂdonāy**==. Il pose donc, sous les consonnes de ce qui est écrit, les voyelles de ce qui se dit.
 
 On peut le prendre sur le fait, et c'est le corpus lui-même qui s'en charge. Quand **ʾĂdonāy** se trouve ==déjà là==, juste devant le Nom, le scribe ne peut plus écrire « dis **ʾĂdonāy** » : cela donnerait deux fois le même mot à voix haute. Il change alors de consigne et pose les voyelles d'**ʾĔlohīm**.
 
-    יְהוִה   306 emplois   ·   301 précédés d'אֲדֹנָי
+Le Nom est écrit יְהוִה, avec ces voyelles-là, 306 fois ; 301 fois, אֲדֹנָי vient juste devant.
 
 ==Un nom ne change pas de voyelles à cause de son voisin.== Une consigne de lecture, si. La démonstration n'est pas dans un traité : elle est dans le texte, et il suffit de compter.
 
 Reste alors ce que le Nom a laissé ==là où personne n'a songé à le couvrir== : dans les **shémōth**. Un père qui appelle son fils *Yiřməyāhū* ne récite pas le Nom — il en emploie un morceau, et ce morceau a traversé les siècles à découvert, dans la bouche de tout le monde.
 
-    en tête    Yeho-    586 emplois    Yəhōshuaʿ · Yəhōnāthān · Yəhōshāfāt
-               Yo-     près de 400     Yōnāthān · Yōʾāv
-    en queue   -yahu    841            Yiřməyāhū · Yəshaʿyāhū
-               -yah    plus de 700     Shəmaʿyāh
+- En tête, *yəhō-*, 586 fois : *Yəhōshuaʿ*, *Yəhōnāthān*, *Yəhōshāfāt*.
+- En tête, *yō-*, près de 400 fois : *Yōnāthān*, *Yōʾāv*.
+- En queue, *-yāhū*, 841 fois : *Yiřməyāhū*, *Yəshaʿyāhū*.
+- En queue, *-yāh*, plus de 700 fois : *Shəmaʿyāh*.
 
 Regarde les voyelles, et non les lettres. Le morceau de queue porte un ==a== franc — *yah*. Celui de tête porte un ==e== — *yeho*. On croirait deux Noms.
 
@@ -63,16 +63,13 @@ C'est ici que ==l'oral aide==. En hébreu, une voyelle qui se trouve loin de l'a
 
 Un dernier indice, et il est minuscule. Le verbe dont le Nom paraît sortir — *hăwāh*, être, devenir — ==ne subsiste qu'à six exemplaires== dans tout le corpus hébreu, l'usage courant disant *hāyāh*. Et de ces six, ==un seul== porte la forme qu'aurait le Nom :
 
-    yehu   יְהוּא   Qohèlèth 11:3   « là il sera »
+> *yəhūʾ* (יְהוּא), « *là il sera* » (Ecclésiaste 11:3).
 
-Ce verbe est ==presque éteint en hébreu et bien vivant en araméen==, où le témoin le porte 71 fois. On en a tiré que le Nom vient d'un temps, ou d'un parler, où l'on disait encore *hăwāh*. C'est une déduction, non une date.
+Ce verbe est ==presque éteint en hébreu et bien vivant en araméen==, où la Bible elle-même l'emploie 71 fois. On en a tiré que le Nom vient d'un temps, ou d'un parler, où l'on disait encore *hăwāh*. C'est une déduction, non une date.
 
-Et voilà exactement où la mesure s'arrête :
+Et voilà exactement où la mesure s'arrête. Le texte hébreu donne *yəhō-*, *-yāhū*, *-yāh*. ==Il ne donne pas la voyelle de la fin.==
 
-    ce que le témoin donne        Yāh- · Yeho- · -yahu · -yah
-    ce qu'il ne donne pas         la voyelle de la fin
-
-Le morceau de queue s'arrête à *-yahu* — il est déjà tronqué, et il ne dira jamais ce qui venait après. Ni « Yahvé » ni aucune autre reconstruction ne se lit dans le témoin. Elles se tirent d'ailleurs, surtout d'auteurs grecs des premiers siècles. Les Juifs d'Éléphantine, en Égypte, au cinquième siècle avant notre ère, écrivaient le Nom avec trois lettres seulement, יהו : là non plus, la fin ne se voit pas.
+Le morceau de queue s'arrête à *-yahu* — il est déjà tronqué, et il ne dira jamais ce qui venait après. Ni « Yahvé » ni aucune autre reconstruction ne se lit dans le texte hébreu. Elles se tirent d'ailleurs, surtout d'auteurs grecs des premiers siècles. Les Juifs d'Éléphantine, en Égypte, au cinquième siècle avant notre ère, écrivaient le Nom avec trois lettres seulement, יהו : là non plus, la fin ne se voit pas.
 
 L'ONT ne rend pas ==YHWH== par « le Seigneur ». Le procédé est ancien : c'est celui des lecteurs qui disaient **ʾĂdonāy**. Mais il a un coût que le lecteur ne peut pas voir : il ==efface la différence entre un nom propre et un titre==, et rend illisibles les pages qui jouent précisément sur cet écart, où le texte dit **ʾĔlohīm** à un verset et ==YHWH== au suivant parce que la relation vient de changer de registre.
 
@@ -80,26 +77,26 @@ Le nom se combine, et chaque combinaison ouvre une dimension : ==YHWH== **ʾÉl 
 
 ## Comment il se disait peut-être
 
-Tout ce qui précède s'arrête où le témoin s'arrête. Cette section va un pas plus loin, et ce pas est ==une hypothèse==.
+Tout ce qui précède s'arrête où le texte s'arrête. Cette section va un pas plus loin, et ce pas est ==une hypothèse==.
 
 « *Yāhūah — proposition de reconstruction phonologique retenue par l'ONT. La prononciation originelle du tétragramme demeure incertaine.* »
 
-C'est pourquoi le texte garde partout les quatre lettres, ==YHWH==. *Yāhūah* ne paraît que dans cette fiche.
+C'est pourquoi le texte garde partout les quatre lettres, ==YHWH==. *Yāhūah* ne paraît que sur cette page.
 
 ### La proposition
 
 Les quatre lettres se vocaliseraient יָהוּהַּ, *Yāhūah* : « ya-hou-ah », avec un souffle à la fin.
 
-    יָ    yā    le yod et son a long
-    הוּ   hū    le he, puis le waw qui porte le « ou »
-    הַּ   ah    un he qui sonne, et le petit a qui le précède
+- יָ, *yā* : le *yōd* et son *a* long.
+- הוּ, *hū* : le *hé*, puis le *wāw* qui porte le « ou ».
+- הַּ, *ah* : un *hé* qui sonne, et le petit *a* qui le précède.
 
 Le point dans le dernier he est un ==mappiq== : il dit que la lettre s'entend. Le petit *a* est un ==pathaḥ furtif== : après un « ou », la gorge en a besoin pour atteindre une consonne du fond. On l'entend dans *řūaḥ* (רוּחַ), et devant un he dans *ʾĕlōah* (אֱלוֹהַּ).
 
 ### Ce qui la soutient
 
 - ==*Yāhū* est dans les **shémōth**.== Si le dernier he tombe, le petit *a* n'a plus de raison d'être : *Yāhūah* donne *Yāhū*, la forme même que portent *Yiřməyāhū* et *Yəshaʿyāhū*.
-- ==Cette finale existe.== Le témoin porte 68 mots qui se ferment sur un he sonore et son petit *a*.
+- ==Cette finale existe.== Le texte hébreu porte 68 mots qui se ferment sur un he sonore et son petit *a*.
 - ==Un **shém** connu paraît avoir fait ce chemin.== À côté de *Yéshūaʿ* (יֵשׁוּעַ), on trouve *Yéshū* (ישו), sans l'ayin ni son petit *a*. Un ossuaire de la région de Jérusalem, d'avant l'an 70, porte les deux formes côte à côte. Le rapprochement avec le Nom est une idée de l'ONT.
 - ==*Yāhū* pourrait être une forme entière.== A. Cowley, qui a publié les papyrus d'Éléphantine, tient leur יהו pour une forme plus ancienne du Nom, et non pour son abréviation.
 - ==Un des témoins grecs s'arrête là.== Des manuscrits de Clément d'Alexandrie écrivent Ἰαού, *Iaou*. D'autres ont Ἰαουέ, et c'est cette leçon que l'on tient d'ordinaire pour la bonne.
@@ -109,12 +106,12 @@ Le point dans le dernier he est un ==mappiq== : il dit que la lettre s'entend. L
 - ==*ʾÈhyèh*.== En *Exode* 3:14, le Nom est donné avec le verbe être, et le he final d'אֶהְיֶה est muet : il n'a pas de mappiq. Si le Nom sort de ce verbe, son dernier he devrait être muet aussi, et le petit *a* disparaît. C'est l'objection la plus forte.
 - ==*Yāhū* a une autre origine possible.== L'hébreu raccourcit *yishtaḥăwèh* (יִשְׁתַּחֲוֶה, *2 Samuel* 15:32) en *yishtaḥū* (יִשְׁתַּחוּ, *Genèse* 18:2). De la même façon, *Yāhū* peut venir de *Yahwèh*.
 - ==Le grec entend un *é* à la fin.== Clément donne Ἰαουέ dans la leçon la mieux reçue. Théodoret écrit que les Samaritains disaient Ἰαβέ.
-- ==La finale exacte manque.== Aucun mot du témoin ne se ferme sur וּהַּ. Le Nom lui-même porte un point dans son dernier he deux fois sur 6 827 (Zacharie 6:12 ; Habacuc 3:19) : c'est trop peu pour y voir autre chose qu'un accident de copie.
+- ==La finale exacte manque.== Aucun mot du texte hébreu ne se ferme sur וּהַּ. Le Nom lui-même porte un point dans son dernier he deux fois sur 6 827 (Zacharie 6:12 ; Habacuc 3:19) : c'est trop peu pour y voir autre chose qu'un accident de copie.
 - ==Les dates s'écartent.== Les indices sur *Yéshū* sont du tournant de notre ère, et *Yāhū* est bien plus ancien.
 
 ### Les autres propositions
 
-==Yahweh== est la reconstruction que la plupart des chercheurs retiennent. ==Yahwa== en est une autre : des prêtres samaritains, dit-on, prononçaient l'une ou l'autre. Aucune des trois ne se lit dans le témoin.
+==Yahweh== est la reconstruction que la plupart des chercheurs retiennent. ==Yahwa== en est une autre : des prêtres samaritains, dit-on, prononçaient l'une ou l'autre. Aucune des trois ne se lit dans le texte hébreu.
 
 Tout tient à une seule lettre : ==le dernier he sonnait-il, ou se taisait-il ?== Personne ne peut aujourd'hui le démontrer.
 

@@ -78,7 +78,7 @@ désigné, et cet index n'en est qu'une table.*
 | `context/chantier-de-la-graphie.md` | 219 | Décision de l'auteur du 16 décembre 2026, au sélecteur : ==les blancs du scribe, |
 | `context/chantier-de-la-graphie.md` | 247 | Décision de l'auteur du 16 décembre 2026 : *« je veux que le dossier chuqqot |
 | `context/malakh-en-attente.md` | 103 | qu'il est. Décision de l'auteur du 12 septembre 2026. |
-| `lexique/Moreh.md` | 228 | deux fiches le déferaient. Décision de l'auteur du 17 septembre 2026. |
+| `lexique/Moreh.md` | 215 | deux fiches le déferaient. Décision de l'auteur du 17 septembre 2026. |
 | `lexique/Tsevoyim.md` | 16 | … ; elles n'en font plus qu'une, décision de l'auteur du 16 décembre 2026. |
 | `lexique/roʾeh.md` | 74 | …oyant, non celui du verbe voir. Décision de l'auteur du 18 septembre 2026. La fiche déclarait d'… |
 | `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-5.md` | 68 | …t écrit et verrouillé. Décision arrêtée le 20 août 2026 : intraduisible, l'ambiguïté de nāfal ma… |

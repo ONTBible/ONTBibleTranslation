@@ -24,15 +24,15 @@ qui vous tient et dont vous répondez==.
 Le corpus le démontre sans jamais l'expliquer, et il faut aligner les emplois
 pour le voir.
 
-    ben-bayit          fils de la maison        un serviteur né là
-    ben-nekhar         fils de l'étranger       un étranger
-    bèn-bāqāř          fils du gros bétail      un veau
-    bèn-méʾāh shānāh    fils de cent ans         un centenaire
-    bəné hā-ʾādām      fils de l'ʾādām          l'humanité entière
-    bəné hā-ʾĕlohīm   fils d'ʾĔlohīm           les êtres du Conseil Divin
-    bin laylāh        fils d'une nuit          une plante poussée en une nuit
+- *bèn-bayith*, « fils de la maison » : un serviteur né là.
+- *bèn-nékhāř*, « fils de l'étranger » : un étranger.
+- *bèn-bāqāř*, « fils du gros bétail » : un veau.
+- *bèn-méʾāh shānāh*, « fils de cent ans » : un centenaire.
+- *bəné hā-ʾādām*, « fils de l'ʾādām » : l'humanité entière.
+- *bəné hā-ʾĕlohīm*, « fils d'ʾĔlohīm » : les êtres du Conseil Divin.
+- *bin-laylāh*, « fils d'une nuit » : une plante poussée en une nuit.
 
-Lisez la colonne de droite. ==Un veau n'est pas le fils d'un troupeau.== Un
+Regardez ce que chaque mot désigne. ==Un veau n'est pas le fils d'un troupeau.== Un
 centenaire n'est pas le fils de ses années. La plante qui donne de l'ombre à
 Yōnāh n'a pas de père : « *fils d'une nuit elle fut, fils d'une nuit elle périt* »
 (*Jonas* 4:10).

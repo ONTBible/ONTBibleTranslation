@@ -10,7 +10,7 @@
 
 Deux mots hébreux différents s'écrivent `min` en lettres latines.
 
-- מִן — *mem, noun* : la préposition, celle de cette fiche. ==Le point d'où l'on part.==
+- מִן — *mem, noun* : la préposition, celle dont on parle ici. ==Le point d'où l'on part.==
 - מִין — *mem, yod, noun* : l'espèce, celle de *lə-mīnō*, « selon son espèce ». Elle a sa propre fiche.
 
 L'hébreu ne les confond pas : l'un porte un *yod*, l'autre non. ==C'est notre alphabet qui les rapproche.== L'espèce ne se dit d'ailleurs jamais seule dans la Bible : elle vient avec *lə-* devant et son possesseur derrière.
@@ -39,9 +39,9 @@ Seul sur la ligne, מִן paraît plus de six cents fois dans la Bible hébraïq
 
 Mais le plus souvent ==il fond dans le mot qui suit==, plus de six mille fois. Le *noun* disparaît, et la consonne d'après est redoublée pour garder sa place.
 
-    min + kol      →  mi-kol       hors de tout
-    min + mé       →  mi-mé        hors des eaux de
-    min + nəsoʾ    →  mi-nəsoʾ     hors de porter
+- *min* et *kol* donnent *mi-kol* : hors de tout.
+- *min* et *mé* donnent *mi-mé* : hors des eaux de.
+- *min* et *nəsoʾ* donnent *mi-nəsoʾ* : hors de porter.
 
 Si tu cherches מן sur la ligne, tu ne le trouveras donc pas toujours. Il est ==à l'intérieur du mot suivant==, réduit à un `m` et à un point.
 
@@ -71,9 +71,9 @@ La même préposition sépare, choisit dans un groupe et compare. Elle laisse pa
 
 > « *ʾāřūř ʾattāh mi-kol ha-bəhémāh* »
 
-    séparer     frappé, à l'écart de toutes les bêtes
-    choisir     frappé, parmi toutes les bêtes
-    comparer    frappé, plus que toutes les bêtes
+- Séparer : frappé, ==à l'écart de== toutes les bêtes.
+- Choisir : frappé, ==parmi== toutes les bêtes.
+- Comparer : frappé, ==plus que== toutes les bêtes.
 
 L'ONT lit « parmi ». Il est bon de savoir ==que c'est un choix== : la préposition, elle, ne tranche pas.
 

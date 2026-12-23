@@ -37,8 +37,6 @@ Le repère opposé : [[ʾĂřāřāt]], la montagne où [[Noaḥ]] se pose.
 
 Ce que la plaine porte : la ville et la tour, le **shém** que les hommes se font, et le *bālal* qui les disperse.
 
-Ce qui reste à écrire : le récit est en *Bə-řéʾshīth* 11, déjà écrit ; cette fiche s'enrichira quand la couche des shémōth y sera portée.
-
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît huit fois : *Genèse* 10:10, 11:2, 14:1 et 14:9, *Josué* 7:21, *Ésaïe* 11:11, *Zacharie* 5:11, *Daniel* 1:2.

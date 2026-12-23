@@ -44,11 +44,9 @@ Ils ne vivent pas aux mêmes endroits. *ʾÉl* paraît 245 fois. Il aime la poé
 
 Chaque fois qu'on appelle quelqu'un par son nom dans ces récits, ==on énonce une phrase sur **ʾÉl** sans y penser==. Un peuple entier porte dans ses noms propres la mémoire de ce qu'il croit — et le porte assez bas dans la langue pour ne plus l'entendre, comme nous ne pensons pas à la lumière en disant Clara.
 
-## Ce que la fiche porte, et ce qui reste à venir
+## Les riens
 
-Elle repose sur *Bə-řéʾshīth* 14 et 17, et sur les **shémōth** du *Sefar Gibbaraya* et du *Tōlədōth ʾĀdām wə-Ḥawwāh*. Elle repose aussi sur le *Ḥăzōn ʾAvřāhām*, où l'enfant dit de l'eau, puis du soleil : « *je ne l'appelle pas* **ʾÉl** ». Le reste viendra avec les livres.
-
-Un mot attend surtout : *ʾĕlīlīm*, les faux dieux, « les riens ». *Yəshaʿyāhū* l'emploie dix fois. À l'oreille, il ressemble à *ʾÉl* et à **ʾĔlohīm** : « *car tous les* **ʾĕlohīm** *des peuples sont des* ʾĕlīlīm » (Psaumes 96:5). Le français perd ce jeu de sons.
+Un mot lui ressemble, *ʾĕlīlīm*, les faux dieux, « les riens ». *Yəshaʿyāhū* l'emploie dix fois. À l'oreille, il ressemble à *ʾÉl* et à **ʾĔlohīm** : « *car tous les* **ʾĕlohīm** *des peuples sont des* ʾĕlīlīm » (Psaumes 96:5). Le français perd ce jeu de sons.
 
 ## Voir aussi
 

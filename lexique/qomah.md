@@ -45,7 +45,7 @@ Pis encore pour le partage : en *1 Samuel* 16:7, ==l'un qualifie l'autre==. Le t
 
 **Qōmāh** ne le fait ==jamais==. Quarante-cinq emplois, ==aucun== où elle soit elle-même le défaut. Quand le cèdre d'*Ézéchiel* 31:10 est repris, ce n'est pas sa **qōmāh** qui est coupable : le texte dit *tu t'es élevé* — le verbe de l'autre famille — ==dans== ta **qōmāh**. La **qōmāh** est ==la mesure où l'élévation a lieu==, elle n'est pas l'élévation.
 
-Voilà le vrai partage, et il est plus utile que l'autre : ==**qōmāh** est ce qu'on mesure, **govah** est ce qui peut monter à la tête==. La fiche de **govah** tient l'autre bout de cette distinction.
+Voilà le vrai partage, et il est plus utile que l'autre : ==**qōmāh** est ce qu'on mesure, **govah** est ce qui peut monter à la tête==. 
 
 ## D'où nous le savons
 

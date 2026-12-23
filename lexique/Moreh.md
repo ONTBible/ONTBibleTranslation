@@ -169,7 +169,7 @@ Reprends alors le nom de l'arbre.
 [[ʾAvřām]] reçoit sa direction ==à l'endroit qui s'appelle « celui qui montre la
 direction »==.
 
-Le corpus pose le fait et n'en dit pas un mot de plus. La fiche non plus.
+Le corpus pose le fait et n'en dit pas un mot de plus.
 
 ## Ce que le corpus fait du lieu ailleurs
 
@@ -191,19 +191,6 @@ L'ONT lit cinq dimensions dans le **nāvīʾ**, et celle-ci est ==celle qui rest
 lui==. Le **məvasséř** porte au dehors, le **ḥozèh** pénètre ce qui est voilé, le
 **řoʿèh** conduit. Le **mōřèh** ==construit ce qui durera== : des gens capables
 de recevoir, et donc de transmettre à leur tour.
-
-## Sur quoi cette fiche repose
-
-Un seul texte de l'ONT est écrit à ce jour : *Genèse* 12:6, verrouillé, où
-[[ʾAvřām]] s'arrête sous le chêne. Tout le reste a été ==lu dans l'hébreu, non
-encore traduit== — *Deutéronome* 11:30 et *Juges* 7:1 pour le lieu, *Joël* 2:23
-pour la pluie, *Exode* 15:4, *1 Samuel* 20:36, *Proverbes* 6:13 et *Genèse* 46:28 pour le
-geste de *yāřāh*, *2 Rois* 17:28 et *Ésaïe* 30:20-21 pour celui qui enseigne.
-
-Quand ces livres seront écrits, ==cette fiche devra être reprise== : le mot ne
-changera pas, mais ce que le corpus en montre, oui. La reprise de *Yōʾél* est
-celle qui pèse le plus — c'est là que la pluie et l'enseignement se tiennent
-dans la même ligne.
 
 ## D'où nous le savons
 

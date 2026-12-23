@@ -38,7 +38,7 @@ Les traducteurs grecs l'ont entendu ainsi. Sur quarante-quatre emplois que nous 
 
 ==« Les mystères ».== En grec, *mustēria* est d'abord le nom des rites secrets, comme ceux d'Éleusis : on y est initié, et l'initié reçoit ce que les autres ignorent. ==Le savoir y change de mains.== Le **nistāř**, lui, ne change pas de mains : le verset dit qu'il ==appartient== à **YHWH**, et ne dit nulle part qu'on puisse l'acquérir.
 
-==« Les choses secrètes ».== Meilleur, et faux quand même : cela suggère un contenu ==qu'on pourrait divulguer==, donc une rétention, donc quelqu'un qui retient. Voir la fiche de **séthèř** : cette racine ne dit pas ce qu'on garde, elle dit ce qui n'est pas dans le champ.
+==« Les choses secrètes ».== Meilleur, et faux quand même : cela suggère un contenu ==qu'on pourrait divulguer==, donc une rétention, donc quelqu'un qui retient. **Séthèř** le montre : cette racine ne dit pas ce qu'on garde, elle dit ce qui n'est pas dans le champ.
 
 ## Ce que cela change pour le quatrième mode
 
@@ -60,7 +60,7 @@ Un chant, deux emplois : ce qui échappe au regard d'un homme sur lui-même, et 
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad : les 81 emplois de la racine, comptés forme par forme. Trois seulement donnent le mot de cette fiche comme un nom : Deutéronome 7:20 et 29:28 (29:29), Psaumes 19:13. Le manuscrit porte les dix points, sur les mots « à nous et à nos fils ».
+- ==Le texte hébreu== du codex de Leningrad : les 81 emplois de la racine, comptés forme par forme. Trois seulement donnent le mot comme un nom : Deutéronome 7:20 et 29:28 (29:29), Psaumes 19:13. Le manuscrit porte les dix points, sur les mots « à nous et à nos fils ».
 - [Gesenius, Kautzsch et Cowley, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/51), 1910. Le niphal est d'abord réfléchi, puis passif (paragraphe 51) ; *nistař*, « se cacher », y sert d'exemple. Les quinze endroits à points sont [au paragraphe 5](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/5), avec l'avis des savants qui y lisent un doute de copiste.
 - [Talmud de Babylone, *Sanhédrin* 43b](https://www.sefaria.org/Sanhedrin.43b). Deux maîtres y expliquent les points de deux façons. Ils comptent aussi une lettre de plus que notre manuscrit.
 - [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%BC%CF%85%CF%83%CF%84%CE%AE%CF%81%CE%B9%CE%BF%CE%BD), à l'entrée μυστήριον : le rite secret, puis le secret en général.

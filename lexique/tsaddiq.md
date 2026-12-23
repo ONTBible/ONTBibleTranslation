@@ -38,7 +38,7 @@ Plus tard, c'est lui qui plaide avec ce mot, devant [[Sedom|Sədom]] : « *vas-
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 206 fois. Les versets de la fiche y ont été relus un par un.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 206 fois. Les versets cités ici y ont été relus un par un.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées צַדִּיק et צֶדֶק. Il part des poids et des mesures justes, puis passe au juge, à la loi, et à celui qui a raison dans sa cause.
 - ==La Bible grecque des Septante==, par l'alignement hébreu-grec du projet MACULA : sur 195 emplois, 182 donnent δίκαιος, *dikaios*, « juste ». L'alignement est automatique : il vaut pour un compte d'ensemble, pas pour un verset seul.
 

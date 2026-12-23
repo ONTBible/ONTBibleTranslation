@@ -34,10 +34,6 @@ Mettez les deux bouts côte à côte : ==la famille de la promesse sort du pays 
 
 Au retour de l'exil, une prière rappelle encore que **YHWH** a fait sortir ʾAvřām d'[[ʾŪř Kasdīm]] (*Néhémie* 9:7). Elle ne dit pas que le peuple en revient lui aussi. Le corpus ne commente pas cette symétrie. Il se contente d'employer le même mot aux deux extrémités, et de laisser celui qui lit tout entendre le faire. ==C'est sa manière== : quand le texte se tait, le silence est le message.
 
-## Ce que la fiche porte, et ce qu'elle attend
-
-Elle repose sur *Bə-řéʾshīth* 11 et 15, et sur ce que le corpus fera de ce nom dans des livres qui ne sont pas écrits — *Yiřməyāhū*, *Ḥăvaqqūq*, *Məlākhīm*, *Daniel*. La boucle décrite plus haut est visible depuis les trois versets déjà là ; elle ne sera ==démontrée== que quand l'autre extrémité existera. À reprendre alors, et c'est un cas d'école : une fiche de **shém** n'est jamais finie, parce qu'un peuple gagne un rôle chaque fois qu'un nouveau livre le fait paraître.
-
 ## Voir aussi
 
 La ville et le départ : [[ʾŪř Kasdīm]], d'où sort la maison de [[Tèřaḥ]] — [[ʾAvřām]], [[Sarai|Sāřay]], [[Lōt]], et [[Hāřān]] qui y meurt avant le voyage.

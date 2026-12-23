@@ -33,7 +33,7 @@ Des siècles plus tard, douze hommes reviennent d'explorer le pays de [[Kenaʿan
 
 Le verset de la *Genèse* finit par les **gibbořīm**, les puissants, « *ceux d'autrefois, les hommes du* **shém** », ceux dont on répète le nom. Là encore, l'hébreu laisse ouvert si ces puissants sont les ==**nəfīlīm**== eux-mêmes ou les enfants nés de l'union.
 
-Un livre araméen retrouvé à Qoumrân, le *Sefar Gibbaraya*, a pris la remarque au sérieux. Parmi les **gibbarayaʾ** qui attendent le jugement, il place ==Gilgamesh==, le héros que Babylone chantait.
+Un livre araméen retrouvé à Qumrân, le *Sefar Gibbaraya*, a pris la remarque au sérieux. Parmi les **gibbarayaʾ** qui attendent le jugement, il place ==Gilgamesh==, le héros que Babylone chantait.
 
 Et leur ombre continue. *Genèse* 10:8 dit de [[Nimřod]] qu'il « *commença d'être un* **gibbōř** ». *Genèse* 14:5 nomme les **řəfāʾīm**, un peuple d'avant. La brèche ne s'est pas refermée avec les eaux : ==« et aussi après »==, disait le texte.
 

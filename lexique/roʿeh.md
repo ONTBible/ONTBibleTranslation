@@ -38,8 +38,8 @@ C'est la mesure du mot. Un **řoʿèh** se juge à ==ce que devient le troupeau=
 
 Le **řoʿèh** ressemble à l'oreille au **řoʾèh**, le voyant. ==Ce n'est pas le même mot== :
 
-    רֹעֶה   ayin   řoʿèh   celui qui conduit    de řāʿāh, paître
-    רֹאֶה   alef   řoʾèh   celui qui voit       de řāʾāh, voir
+- רֹעֶה, avec un *ʿayin* : **řoʿèh**, celui qui conduit, de *řāʿāh*, paître.
+- רֹאֶה, avec un *ʾālèf* : **řoʾèh**, celui qui voit, de *řāʾāh*, voir.
 
 Une lettre les sépare, et deux racines. Mais la ressemblance dit quelque chose de vrai, et l'ONT la garde ==comme une lecture, non comme un fait de l'hébreu== : on ne conduit pas sans voir. Le berger ==voit le chemin avant que le troupeau n'y marche==.
 

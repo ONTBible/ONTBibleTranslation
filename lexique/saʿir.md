@@ -33,9 +33,9 @@ Et il y a le jour où l'on en prend deux. ʾAhăřon tire au sort sur eux : « 
 
 Le chapitre suivant parle de ceux qui égorgent leurs bêtes « *sur la face du champ* », loin de la tente de rencontre (*Lévitique* 17:5). Il leur ordonne de les apporter désormais au **kohén**, « *et ils ne sacrifieront plus leurs sacrifices aux **səʿīřīm**, après lesquels ils se prostituent* » (*wə-loʾ yizbəḥū ʿōd ʾèth zivḥéhèm la-səʿīřim* / וְלֹא יִזְבְּחוּ עוֹד אֶת זִבְחֵיהֶם לַשְּׂעִירִם), *Lévitique* 17:7.
 
-==C'est l'emploi que cette fiche porte.== Ce qu'on égorgeait dehors allait donc à quelqu'un, et le texte appelle ces destinataires des **səʿīřīm**. Il n'en dit rien de plus : ni leur forme, ni leur nombre, ni d'où ils viennent.
+==C'est l'emploi dont on parle ici.== Ce qu'on égorgeait dehors allait donc à quelqu'un, et le texte appelle ces destinataires des **səʿīřīm**. Il n'en dit rien de plus : ni leur forme, ni leur nombre, ni d'où ils viennent.
 
-Il faut voir où la phrase est placée. Le chapitre d'avant envoyait un bouc vivant au désert ; celui-ci interdit de sacrifier aux **səʿīřīm** des champs. ==Le même mot, deux chapitres côte à côte, deux réalités.== Le texte les pose l'une contre l'autre et ne commente pas, et la fiche garde ce silence.
+Il faut voir où la phrase est placée. Le chapitre d'avant envoyait un bouc vivant au désert ; celui-ci interdit de sacrifier aux **səʿīřīm** des champs. ==Le même mot, deux chapitres côte à côte, deux réalités.== Le texte les pose l'une contre l'autre et ne commente pas, et l'on garde ici ce silence.
 
 Le mot revient au temps des rois. Yāřovʿām « *établit pour lui des **kohănīm** pour les hauts lieux, pour les **səʿīřīm** et pour les veaux qu'il avait faits* » (*wə-la-səʿīřīm wə-lā-ʿăgālīm ʾăshèř ʿāsāh* / וְלַשְּׂעִירִים וְלָעֲגָלִים אֲשֶׁר עָשָׂה), *2 Chroniques* 11:15.
 
@@ -49,7 +49,7 @@ Les deux derniers emplois sont chez Yəshaʿyāhū, et ce sont des scènes de ru
 
 Sur ʾĔdōm : « *et un **sāʿīř** appellera son compagnon* » (*wə-sāʿīř ʿal řéʿéhū yiqřāʾ* / וְשָׂעִיר עַל רֵעֵהוּ יִקְרָא), *Ésaïe* 34:14. Le même oracle avait commencé par un sacrifice : le sang des agneaux et des boucs à Botsřāh, en ʾĔdōm (*Ésaïe* 34:6). Ces boucs-là portent un autre mot, *ʿattudīm*.
 
-Or *Genèse* 36:8 établit ʿÉsāw, qui est ʾĔdōm, dans la montagne de [[Séʿīř]]. ==Le velu crie dans le pays du velu.== Les lettres sont les mêmes ; l'oracle ne le dit pas à voix haute, et la fiche ne le fera pas davantage.
+Or *Genèse* 36:8 établit ʿÉsāw, qui est ʾĔdōm, dans la montagne de [[Séʿīř]]. ==Le velu crie dans le pays du velu.== Les lettres sont les mêmes ; l'oracle ne le dit pas à voix haute, et l'ONT ne le fera pas davantage.
 
 ### Pourquoi « le velu »
 
@@ -57,7 +57,7 @@ La racine donne aussi un verbe : ==se hérisser, frissonner d'effroi==. « *Soy
 
 Le nom peut donc se lire de deux façons. Par ce qu'on voyait d'eux, ou croyait voir : le velu, la silhouette du bouc. Ou par ce qu'ils font éprouver : ==ceux devant qui le poil se dresse==. Le texte ne dit jamais pourquoi on les appelait ainsi, et les deux lectures restent ouvertes.
 
-Un autre verbe s'écrit avec les mêmes lettres, dans le verset des **shédīm** (*Deutéronome* 32:17). On le distingue d'ordinaire du frisson, et la fiche de **shéd** dit ce que cela laisse ouvert.
+Un autre verbe s'écrit avec les mêmes lettres, dans le verset des **shédīm** (*Deutéronome* 32:17). On le distingue d'ordinaire du frisson, et **shéd** dit ce que cela laisse ouvert.
 
 ### Ni « bouc », ni « démon »
 
