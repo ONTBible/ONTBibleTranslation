@@ -99,7 +99,7 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 
 | # | Livre | Court | Note |
 |---|---|---|---|
-| 36 | *Tōlədōth ʾĀdām wə-Ḥawwāh* (Vie d'Adam et Ève) | ʾAdam we-Ḥawwah | Cas limite — à réévaluer |
+| 36 | *Tōlədōth ʾĀdām wə-Ḥawwāh* (Vie d'Adam et Ève) | ʾĀdām wə-Ḥawwāh | Cas limite — à réévaluer |
 | 37 | *Sefar Gibbarayaʾ* (Livre des Géants) | Gibbarayaʾ | |
 
 ### Kənèsèth — Nistāřōth (38-43)
@@ -109,11 +109,11 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 | # | Livre | Court | Ancrage narratif | Note |
 |---|---|---|---|---|
 | 38 | *Ḥănōkh* (Hénoch) | Ḥănōkh | Antédiluvien — 7e génération d'Adam | Architecture céleste, calendrier cosmique, Fils de l'Homme |
-| 39 | *Ḥăzōn ʾAvřāhām* (Apocalypse d'Abraham) | ʾAvraham | Patriarcal (~2000 av. EC) | Ascension et vision du Conseil divin |
-| 40 | *Tsawwāʾath Léwī* (Testament de Lévi araméen de Qumrân) | Lewi | Patriarcal — fils de Yaʿaqov | **Placement provisoire** — voir note ci-dessous |
+| 39 | *Ḥăzōn ʾAvřāhām* (Apocalypse d'Abraham) | ʾAvřāhām | Patriarcal (~2000 av. EC) | Ascension et vision du Conseil divin |
+| 40 | *Tsawwāʾath Léwī* (Testament de Lévi araméen de Qumrân) | Léwī | Patriarcal — fils de Yaʿaqov | **Placement provisoire** — voir note ci-dessous |
 | 41 | *Dāniyyéʾl* (Daniel) | Dāniyyéʾl | Exil babylonien (~600-535 av. EC) | Porte narrative (ch. 1-6) puis visions (ch. 7-12) |
 | 42 | *Ḥăzōn ʿÈzřāʾ* (2 Ezra) | Ḥăzōn ʿÈzřāʾ | Post-destruction | Ch. 3-14 uniquement — lamentation et questionnement |
-| 43 | *Ḥăzōn Bāřūkh* (Apocalypse de Baruch syriaque) | Barukh | Post-destruction | Consolation et restauration eschatologique — **mot final des Nistāřōth** |
+| 43 | *Ḥăzōn Bāřūkh* (Apocalypse de Baruch syriaque) | Bāřūkh | Post-destruction | Consolation et restauration eschatologique — **mot final des Nistāřōth** |
 
 **Note *Tsawwāʾath Léwī* (40) :** placement provisoire en Nistāřōth. Le Document araméen de Lévi de Qumrân contient une vision sacerdotale et une instruction angélique (→ Nistāřōth), mais aussi une instruction patriarcale à ses fils (→ Kəthūvīm possible). Décision suspendue à la lecture du texte.
 
@@ -134,7 +134,7 @@ Conteneur : `44. eduyot` (numéro de son premier livre).
 
 | # | Livre | Court |
 |---|---|---|
-| 48 | *Gəvūřōth ha-Nəvīʾīm* — texte unique | Gevurot |
+| 48 | *Gəvūřōth ha-Nəvīʾīm* — texte unique | Gəvūřōth |
 
 ## Bəřīth Ḥădāshāh — Nəvīʾīm / ʾIggəřōth (49-69)
 
@@ -146,19 +146,19 @@ Conteneur : `49. igerot-lifnei-hahurban`
 
 | # | Livre | Court | Date approx. | Note |
 |---|---|---|---|---|
-| 49 | *ʾÈl hā-Řōmiyyīm* (Romains) | Romiyyim | ~57 EC | |
-| 50 | *ʾÈl ha-Qōřīntiyyīm ʾĀlèf* (1 Corinthiens) | Qorintiyyim Alef | ~54 EC | |
-| 51 | *ʾÈl ha-Qōřīntiyyīm Béth* (2 Corinthiens) | Qorintiyyim Bet | ~57 EC | |
-| 52 | *ʾÈl ha-Gālātiyyīm* (Galates) | Galatiyyim | ~49-55 EC | |
-| 53 | *ʾÈl hā-ʾÈfèsiyyīm* (Éphésiens) | ʾEfesiyyim | ~60-62 EC | Authent. paulinienne probable ; deutéro-paulinienne ~80-90 EC possible — flaggé |
-| 54 | *ʾÈl ha-Fīlīppiyyīm* (Philippiens) | Filippiyyim | ~60-62 EC | |
-| 55 | *ʾÈl ha-Qōlōssiyyīm* (Colossiens) | Qolossiyyim | ~60-62 EC | Même statut qu'Éphésiens — flaggé |
-| 56 | *ʾÈl ha-Tèssālōnīqiyyīm ʾĀlèf* (1 Thessaloniciens) | Tessaloniqiyyim Alef | ~50 EC | |
-| 57 | *ʾÈl ha-Tèssālōnīqiyyīm Béth* (2 Thessaloniciens) | Tessaloniqiyyim Bet | ~51 EC | |
-| 58 | *ʾÈl Fīlémōn* (Philémon) | Filemon | ~60-62 EC | |
-| 59 | *ʾIggèřèth Yaʿăqov* (Lettre de Yaʿaqov) | Yaʿaqov | ~45-62 EC | La plus hébraïque — sagesse fonctionnelle |
-| 60 | *ʾIggèřèth Kéfāʾ ʾĀlèf* (1 Kefa) | Kefaʾ Alef | ~60-64 EC | |
-| 61 | *ʾIggèřèth hā-ʿIvřīm* (Lettre aux Hébreux) | ʿIvrim | ~60-70 EC | **Dernier mot du Bayit vivant** — méditation sur le système lévitique en présent |
+| 49 | *ʾÈl hā-Řōmiyyīm* (Romains) | Řōmiyyīm | ~57 EC | |
+| 50 | *ʾÈl ha-Qōřīntiyyīm ʾĀlèf* (1 Corinthiens) | Qōřīntiyyīm ʾĀlèf | ~54 EC | |
+| 51 | *ʾÈl ha-Qōřīntiyyīm Béth* (2 Corinthiens) | Qōřīntiyyīm Béth | ~57 EC | |
+| 52 | *ʾÈl ha-Gālātiyyīm* (Galates) | Gālātiyyīm | ~49-55 EC | |
+| 53 | *ʾÈl hā-ʾÈfèsiyyīm* (Éphésiens) | ʾÈfèsiyyīm | ~60-62 EC | Authent. paulinienne probable ; deutéro-paulinienne ~80-90 EC possible — flaggé |
+| 54 | *ʾÈl ha-Fīlīppiyyīm* (Philippiens) | Fīlīppiyyīm | ~60-62 EC | |
+| 55 | *ʾÈl ha-Qōlōssiyyīm* (Colossiens) | Qōlōssiyyīm | ~60-62 EC | Même statut qu'Éphésiens — flaggé |
+| 56 | *ʾÈl ha-Tèssālōnīqiyyīm ʾĀlèf* (1 Thessaloniciens) | Tèssālōnīqiyyīm ʾĀlèf | ~50 EC | |
+| 57 | *ʾÈl ha-Tèssālōnīqiyyīm Béth* (2 Thessaloniciens) | Tèssālōnīqiyyīm Béth | ~51 EC | |
+| 58 | *ʾÈl Fīlémōn* (Philémon) | Fīlémōn | ~60-62 EC | |
+| 59 | *ʾIggèřèth Yaʿăqov* (Lettre de Yaʿaqov) | Yaʿăqov | ~45-62 EC | La plus hébraïque — sagesse fonctionnelle |
+| 60 | *ʾIggèřèth Kéfāʾ ʾĀlèf* (1 Kefa) | Kéfāʾ ʾĀlèf | ~60-64 EC | |
+| 61 | *ʾIggèřèth hā-ʿIvřīm* (Lettre aux Hébreux) | ʿIvřīm | ~60-70 EC | **Dernier mot du Bayit vivant** — méditation sur le système lévitique en présent |
 
 ### ʾIggəřōth *aḥarei ha-Ḥurban* — monde post-destruction (62-69)
 
@@ -166,20 +166,20 @@ Conteneur : `62. igerot-aharei-hahurban`
 
 | # | Livre | Court | Date approx. | Note |
 |---|---|---|---|---|
-| 62 | *ʾÈl Tīmōthiyyōs ʾĀlèf* (1 Timothée) | Timotiyyos Alef | ~90-110 EC | Pastorale — deutéro-paulinienne, reconstruction institutionnelle |
-| 63 | *ʾÈl Tīmōthiyyōs Béth* (2 Timothée) | Timotiyyos Bet | ~90-110 EC | |
-| 64 | *ʾÈl Tītōs* (Tite) | Titos | ~90-110 EC | |
-| 65 | *ʾIggèřèth Yōḥānān ʾĀlèf* (1 Yohanan) | Yoḥanan Alef | ~85-100 EC | |
-| 66 | *ʾIggèřèth Yōḥānān Béth* (2 Yohanan) | Yoḥanan Bet | ~90-100 EC | |
-| 67 | *ʾIggèřèth Yōḥānān Gīmèl* (3 Yohanan) | Yoḥanan Gimel | ~90-100 EC | |
-| 68 | *ʾIggèřèth Kéfāʾ Béth* (2 Kefa) | Kefaʾ Bet | ~80-125 EC | Paire avec Yehudah — matériau commun |
-| 69 | *ʾIggèřèth Yəhūdāh* (Lettre de Yehudah) | Yehudah | ~65-100 EC | **Mot final des ʾIggəřōth** |
+| 62 | *ʾÈl Tīmōthiyyōs ʾĀlèf* (1 Timothée) | Tīmōthiyyōs ʾĀlèf | ~90-110 EC | Pastorale — deutéro-paulinienne, reconstruction institutionnelle |
+| 63 | *ʾÈl Tīmōthiyyōs Béth* (2 Timothée) | Tīmōthiyyōs Béth | ~90-110 EC | |
+| 64 | *ʾÈl Tītōs* (Tite) | Tītōs | ~90-110 EC | |
+| 65 | *ʾIggèřèth Yōḥānān ʾĀlèf* (1 Yohanan) | Yōḥānān ʾĀlèf | ~85-100 EC | |
+| 66 | *ʾIggèřèth Yōḥānān Béth* (2 Yohanan) | Yōḥānān Béth | ~90-100 EC | |
+| 67 | *ʾIggèřèth Yōḥānān Gīmèl* (3 Yohanan) | Yōḥānān Gīmèl | ~90-100 EC | |
+| 68 | *ʾIggèřèth Kéfāʾ Béth* (2 Kefa) | Kéfāʾ Béth | ~80-125 EC | Paire avec Yehudah — matériau commun |
+| 69 | *ʾIggèřèth Yəhūdāh* (Lettre de Yehudah) | Yəhūdāh | ~65-100 EC | **Mot final des ʾIggəřōth** |
 
 ## Bəřīth Ḥădāshāh — Nistāřōth (70)
 
 | # | Livre | Court |
 |---|---|---|
-| 70 | *Maḥăzéh Yōḥānān* — texte unique | Maḥazeh |
+| 70 | *Maḥăzéh Yōḥānān* — texte unique | Maḥăzéh |
 
 ---
 
