@@ -257,7 +257,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - *Igeret ha-Ivrim* — Lettre aux Hébreux
 - *Maḥazeh Yohanan* — Apocalypse
 
-## Les 424 leçons du journal
+## Les 425 leçons du journal
 
 *Dans `SYNCHRONISATION.md`, et portées à l'identique dans les trois dépôts.*
 
@@ -682,6 +682,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Android, parité de #608, lot D : le focus d'arrivée
 - Android, parité de #608, lot C : Récents, le texte par onglet, le nom court
 - Android : le fond des écrans d'onglet s'assombrit
+- Ce que ça change pour les voisins
 - Ce que ça change pour les voisins
 - Ce que ça change pour les voisins
 - Ce que ça change pour les voisins

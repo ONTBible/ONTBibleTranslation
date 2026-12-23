@@ -13548,6 +13548,28 @@ vault).
 | `ONTBibleApp` | émettre les fiches de vocabulaire et les joindre par Strong ; iOS et Android les ouvrent depuis le mot hébreu |
 | `ONTBibleWebapp` | la même ouverture sur le site, une fois le pipeline prêt |
 
+## 16 décembre 2026 — les références à espace insécable, et les renvois des ḥuqqot
+
+Issue #740. Une référence écrite avec une insécable entre le nom et le
+chiffre (« Ésaïe 6:16 », U+00A0 ou U+202F) sortait en texte nu : la classe
+`[  ]` du motif `REFERENCE` (`pipeline/src/inline.rs`) ne contenait que deux
+espaces ordinaires. Elle accepte maintenant les deux insécables, et le nom du
+livre est normalisé avant la liste blanche. Les renvois des ḥuqqot passent
+aussi par `resoudre_les_references` et reçoivent leur `usfm`.
+
+Mesuré sur l'atelier d'essai : 497 références de plus ; 206 des 281 renvois
+des ḥuqqot portent un `usfm` (aucun avant). Corpus public : 845 références,
+inchangé.
+
+### Ce que ça change pour les voisins
+
+- **Le vault** : rien. L'insécable reste la bonne typographie.
+- **iOS** : rien à coder. `AlerteDuLivreIndisponible` ouvre déjà la Bible
+  externe ; ces références y arrivent maintenant. Il faut un nouveau paquet
+  de l'atelier pour le voir sur l'iPhone.
+- **Android** : rien. Il lit les mêmes nœuds `reference`.
+- **Le site** : rien. `dist/` public est identique.
+
 ## 17 décembre 2026 — une vraie hiérarchie de titres, pour des yeux qui en ont besoin
 
 **Ce qui traverse** : demande de l'auteur, *« tu sais toi-même que mes yeux ont
