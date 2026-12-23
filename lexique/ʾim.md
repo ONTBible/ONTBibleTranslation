@@ -27,7 +27,7 @@ Voici l'emploi qu'aucune traduction ne rend mot à mot, et qu'il faut connaître
 
 Dans un serment, l'hébreu ouvre une condition ==et n'en écrit jamais la suite==. *Bə-řéʾshīth* 14 le donne : [[ʾAvřām]] jure devant le roi de [[Sedom|Sədom]] —
 
-> « *==ʾim== mi-ḥūt wə-ʿad serokh naʿal we-==ʾim== ʾèqqaḥ mi-kol ʾăshèř lākh* »
+> « *==ʾim== mi-ḥūt wə-ʿad səřōkh naʿal we-==ʾim== ʾèqqaḥ mi-kol ʾăshèř lākh* »
 
 Littéralement : « *==si== d'un fil jusqu'à une lanière de sandale, et ==si== je prends quoi que ce soit de ce qui est à toi…* ». Et rien ne suit. Ce qui manque est la malédiction que le jureur appelle sur lui-même s'il ment — ==trop grave pour être prononcée==, donc laissée en blanc. La phrase reste ouverte, et l'ouverture ==est== le serment.
 

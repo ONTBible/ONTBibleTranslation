@@ -28,7 +28,7 @@ Compte-les. Sur les vingt-six emplois de ce verbe dans *Genèse* 1-19, ==vingt e
 
 Il n'y a pas d'autre vocabulaire. Pas de mot pour « transgression », pas de mot pour « faute », pas de mot pour « chute ». ==Il y a une bouche, un fruit, et un verbe répété dix-sept fois.== C'est de l'ordre de ce qu'on voit sans le remarquer, et c'est pourtant ce que le texte a choisi. La rupture n'est pas décrite par une catégorie morale — ==elle est décrite par un geste que tout le monde a fait ce matin==.
 
-Et le dernier emploi du Jardin est celui qui est ==empêché== : « *pen yishlaḥ yādō wə-lāqaḥ gam mé-ʿéts ha-ḥayyīm wə-ʾākhal wā-ḥay lə-ʿolām* » (*Genèse* 3:22). Le verbe reste, et c'est la main qui est arrêtée.
+Et le dernier emploi du Jardin est celui qui est ==empêché== : « *pèn yishlaḥ yādō wə-lāqaḥ gam mé-ʿéts ha-ḥayyīm wə-ʾākhal wā-ḥay lə-ʿolām* » (*Genèse* 3:22). Le verbe reste, et c'est la main qui est arrêtée.
 
 ## Puis il disparaît presque
 

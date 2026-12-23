@@ -8,7 +8,7 @@
 
 ## Ce qu'on pose sur les colonnes
 
-Une femme chante. Elle est restée longtemps sans enfant, et elle vient de rendre celui qu'elle a reçu. Son chant ne parle pas d'elle : il parle de ce qui se renverse — le pauvre relevé de la poussière, l'indigent tiré du tas de cendres et assis parmi les princes. Puis, pour finir, elle dit où tout cela se passe : « *ki la-YHWH metsuqei ʾèřèts, wa-yashet ʿăléhèm tévél* » (כִּי לַיהוָה מְצֻקֵי אֶרֶץ וַיָּשֶׁת עֲלֵיהֶם תֵּבֵל) — « *les piliers de l'**ʾèřèts** sont à **YHWH**, et il a ==posé dessus== le **tévél*** ».
+Une femme chante. Elle est restée longtemps sans enfant, et elle vient de rendre celui qu'elle a reçu. Son chant ne parle pas d'elle : il parle de ce qui se renverse — le pauvre relevé de la poussière, l'indigent tiré du tas de cendres et assis parmi les princes. Puis, pour finir, elle dit où tout cela se passe : « *kī la-YHWH mətsuqé ʾèřèts, wa-yāshèth ʿăléhèm tévél* » (כִּי לַיהוָה מְצֻקֵי אֶרֶץ וַיָּשֶׁת עֲלֵיהֶם תֵּבֵל) — « *les piliers de l'**ʾèřèts** sont à **YHWH**, et il a ==posé dessus== le **tévél*** ».
 
 Retiens l'image, parce qu'elle est le mot entier : des colonnes, et sur les colonnes, ==quelque chose qu'on pose==. Le **tévél** n'est pas le sol. ==C'est ce que le sol porte.==
 
@@ -44,7 +44,7 @@ Les traducteurs grecs, eux, ont vu juste, et il faut le noter parce que c'est ra
 
 Trois emplois suffisent à montrer la fonction.
 
-==Il est posé, et il tient.== « *Tikkōn tévél bal timmot* » (תִּכּוֹן תֵּבֵל בַּל תִּמּוֹט), « *le **tévél** est établi, il ne vacillera pas* » (*Psaumes* 96:10). La phrase suit immédiatement « **YHWH** règne » : ==la stabilité de l'étendue habitée est l'effet du règne==, non une propriété de la matière. Retire le règne, et ce n'est pas la matière qui manque — c'est la tenue, ce que dit déjà le **māqōm**.
+==Il est posé, et il tient.== « *Tikkōn tévél bal timmōt* » (תִּכּוֹן תֵּבֵל בַּל תִּמּוֹט), « *le **tévél** est établi, il ne vacillera pas* » (*Psaumes* 96:10). La phrase suit immédiatement « **YHWH** règne » : ==la stabilité de l'étendue habitée est l'effet du règne==, non une propriété de la matière. Retire le règne, et ce n'est pas la matière qui manque — c'est la tenue, ce que dit déjà le **māqōm**.
 
 ==Il n'a aucun propriétaire humain.== « *Ki li tévél u-meloʾah* » (כִּי לִי תֵבֵל וּמְלֹאָהּ), « *car à moi le **tévél** et ce qui le remplit* » (*Psaumes* 50:12). On achète un champ d'**ʾădāmāh**, on reçoit une **ʾèřèts** en héritage. ==Le **tévél**, jamais== : le corpus ne connaît personne qui en possède une part.
 

@@ -9,7 +9,7 @@
 
 ## Le shém
 
-(*Lūdīm* / לוּדִים) — un ==peuple d'Afrique du Nord==, dans la sphère de [[Mitsřayim]]. À ne pas confondre avec [[Loud|Lūd]], fils de [[Shem-fils-de-Noaḥ]] : ==deux peuples distincts portant un **shém** proche dans deux lignées différentes==. Le corpus les range séparément et ne les relie pas.
+(*Lūdīm* / לוּדִים) — un ==peuple d'Afrique du Nord==, dans la sphère de [[Mitsřayim]]. À ne pas confondre avec [[Loud|Lūd]], fils de [[Shem-fils-de-Noaḥ|Shém]] : ==deux peuples distincts portant un **shém** proche dans deux lignées différentes==. Le corpus les range séparément et ne les relie pas.
 
 ## Ce que le corpus en fait
 

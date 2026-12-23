@@ -17,7 +17,7 @@ Ce n'est pas une affirmation de supériorité. C'est ==une interrogation portée
 
 ## Ce que le corpus en fait
 
-Il est ==le premier **malʾākh** nommé de l'ONT==, dans *Tōlədōth ʾĀdām wə-Ḥawwāh*, et le corpus le donne ==posté à la garde==. Un **malʾākh** n'est pas défini par sa nature mais ==par sa mission== — de *lākh*, envoyer. Qu'il porte un nom ne change pas cela : il reste ==l'envoyé-mandaté==, et son **shém** est un nom propre, non un intraduisible. C'est une distinction que l'ONT tient : `**malʾākh**` est la fonction, ==Mīkhāʾél== est celui qui l'exerce. Le corpus nomme peu d'envoyés ; quand il le fait, ==il ouvre une décision qui revient à l'auteur==.
+Il est ==le premier **malʾākh** nommé de l'ONT==, dans *Tōlədōth ʾĀdām wə-Ḥawwāh*, et le corpus le donne ==posté à la garde==. Un **malʾākh** n'est pas défini par sa nature mais ==par sa mission== — de *lāʾakh*, envoyer. Qu'il porte un nom ne change pas cela : il reste ==l'envoyé-mandaté==, et son **shém** est un nom propre, non un intraduisible. C'est une distinction que l'ONT tient : `**malʾākh**` est la fonction, ==Mīkhāʾél== est celui qui l'exerce. Le corpus nomme peu d'envoyés ; quand il le fait, ==il ouvre une décision qui revient à l'auteur==.
 
 Dans la tradition qui suit, il sera l'un des quatre du Conseil céleste, avec [[Řāfāʾél]].
 

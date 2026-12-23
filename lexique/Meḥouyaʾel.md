@@ -23,7 +23,7 @@ Elle bâtit des villes, elle travaille le métal, elle fait de la musique, et el
 
 ## Voir aussi
 
-Sa ligne : [[ʿĪřād]] son père, [[Metoushaʾel|Məthūshāʾél]] son fils, puis [[Lamekh-fils-de-Metoushael]].
+Sa ligne : [[ʿĪřād]] son père, [[Metoushaʾel|Məthūshāʾél]] son fils, puis [[Lamekh-fils-de-Metoushael|Lèmèkh]].
 
 Ce que son **shém** touche : le **mabbūl**, qui effacera — même verbe —, et [[ʾĔnōsh]], au temps de qui l'on commence à invoquer.
 

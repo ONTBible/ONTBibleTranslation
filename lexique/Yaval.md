@@ -20,7 +20,7 @@ Le corpus s'en souviendra longtemps. Les patriarches vivront ainsi — sous la t
 
 ## Voir aussi
 
-Sa maison : [[ʿĀdāh]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Youval|Yūvāl]] son frère, [[Tūval-Qayin]] et [[Naʿămāh]] du second lit.
+Sa maison : [[ʿĀdāh]] sa mère, [[Lamekh-fils-de-Metoushael|Lèmèkh]] son père, [[Youval|Yūvāl]] son frère, [[Tūval-Qayin]] et [[Naʿămāh]] du second lit.
 
 Ce que sa fondation touche : la ville de [[Qayin]], dont elle est l'exact contraire.
 

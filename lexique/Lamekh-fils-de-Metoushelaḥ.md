@@ -8,7 +8,7 @@
 
 ## Le shém
 
-Le nom s'écrit (*Lèmèkh* / לֶמֶךְ), et son étymologie se dérobe — les racines proposées restent des conjectures. C'est le même **shém** que porte [[Lamekh-fils-de-Metoushael]], dans l'autre lignée. Le corpus le relève lui-même et en tire une conclusion qu'il ne faut pas manquer : ==la lignée de [[Shet|Shéth]] n'échappe pas aux noms de la lignée de [[Qayin]] — l'humanité reste une, même divisée.==
+Le nom s'écrit (*Lèmèkh* / לֶמֶךְ), et son étymologie se dérobe — les racines proposées restent des conjectures. C'est le même **shém** que porte [[Lamekh-fils-de-Metoushael|Lèmèkh]], dans l'autre lignée. Le corpus le relève lui-même et en tire une conclusion qu'il ne faut pas manquer : ==la lignée de [[Shet|Shéth]] n'échappe pas aux noms de la lignée de [[Qayin]] — l'humanité reste une, même divisée.==
 
 ## Celui qui nomme le repos
 
@@ -28,8 +28,8 @@ Celui de la ligne de [[Qayin]] chante : « *j'ai tué un **ʾīsh** pour ma ble
 
 ## Voir aussi
 
-Le même **shém**, porté par un autre : [[Lamekh-fils-de-Metoushael]], et son chant de vengeance.
+Le même **shém**, porté par un autre : [[Lamekh-fils-de-Metoushael|Lèmèkh]], et son chant de vengeance.
 
-Sa maison : [[Metoushelaḥ|Məthūshèlaḥ]] son père, [[Ḥanokh-qui-marche-avec-ʾElohim]] son grand-père, [[Noaḥ]] son fils.
+Sa maison : [[Metoushelaḥ|Məthūshèlaḥ]] son père, [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] son grand-père, [[Noaḥ]] son fils.
 
 Ce que sa parole touche : le **nāḥam**, dont c'est le premier emploi du corpus, et l'*ʾădāmāh* frappée depuis *Bə-řéʾshīth* 3.

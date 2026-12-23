@@ -24,7 +24,7 @@ C'est une des raisons pour lesquelles il faut se garder de lire ce chapitre comm
 
 Son domaine : [[Nimřod]] qui la tient, avec [[Bāvèl]] et [[ʾÈřèkh]], dans [[Shinʿāř]].
 
-La lignée qui la range : [[Koush|Kūsh]], [[Ḥām]] — et celle que son empire portera : [[Shem-fils-de-Noaḥ]].
+La lignée qui la range : [[Koush|Kūsh]], [[Ḥām]] — et celle que son empire portera : [[Shem-fils-de-Noaḥ|Shém]].
 
 ## Source
 

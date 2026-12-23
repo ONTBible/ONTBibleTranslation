@@ -18,7 +18,7 @@ Un mot pour qui le lit aujourd'hui : ce **shém** sera repris au Moyen Âge pour
 
 Il revient dans les *Nəvīʾīm* avec une fonction précise.
 
-*Jérémie* 51:27 le convoque ==avec [[ʾĂřāřāt]] et Mini contre [[Bāvèl]]==. Trois puissances du septentrion appelées à monter contre l'empire — et le prophète les nomme comme on nomme des instruments. C'est le même motif que pour [[Madai|Māday]] : ==une lignée de [[Yafet|Yèfèth]] exécute un **mishpāt** prononcé depuis la lignée de [[Shem-fils-de-Noaḥ]]==. Les peuples de la carte deviennent les mains d'un jugement qu'ils n'ont pas prononcé.
+*Jérémie* 51:27 le convoque ==avec [[ʾĂřāřāt]] et Mini contre [[Bāvèl]]==. Trois puissances du septentrion appelées à monter contre l'empire — et le prophète les nomme comme on nomme des instruments. C'est le même motif que pour [[Madai|Māday]] : ==une lignée de [[Yafet|Yèfèth]] exécute un **mishpāt** prononcé depuis la lignée de [[Shem-fils-de-Noaḥ|Shém]]==. Les peuples de la carte deviennent les mains d'un jugement qu'ils n'ont pas prononcé.
 
 ## Voir aussi
 

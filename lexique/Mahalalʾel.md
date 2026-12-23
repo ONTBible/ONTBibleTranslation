@@ -9,7 +9,7 @@
 
 ## Le shém
 
-Un nom composé, et transparent : (*Mahălalʾél* / מַהֲלַלְאֵל) — *ha-l-ʾÉl*, la louange, et ==**ʾÉl**==. ==La louange d'**ʾĔlohīm**==. C'est la même racine que le mot qu'on emploie encore aujourd'hui pour ouvrir un chant — *halleluyah*, louez *Yāh*. Le **shém** ne décrit donc ni un trait de caractère ni un acte : il ==inscrit une orientation== dans le nom même de l'homme.
+Un nom composé, et transparent : (*Mahălalʾél* / מַהֲלַלְאֵל) — *hallél*, la louange, et ==**ʾÉl**==. ==La louange d'**ʾĔlohīm**==. C'est la même racine que le mot qu'on emploie encore aujourd'hui pour ouvrir un chant — *halleluyah*, louez *Yāh*. Le **shém** ne décrit donc ni un trait de caractère ni un acte : il ==inscrit une orientation== dans le nom même de l'homme.
 
 ## Où le corpus le place
 
@@ -27,7 +27,7 @@ Il est ==un nom et une orientation==, dans une lignée qui va de l'appel jusqu'�
 
 ## Voir aussi
 
-Sa ligne : [[Qénān]] son père, [[Yèřèd]] son fils, puis [[Ḥanokh-qui-marche-avec-ʾElohim]] et [[Noaḥ]].
+Sa ligne : [[Qénān]] son père, [[Yèřèd]] son fils, puis [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] et [[Noaḥ]].
 
 Les noms en ==**ʾÉl**== de l'autre maison : [[Meḥouyaʾel|Məḥūyāʾél]] et [[Metoushaʾel|Məthūshāʾél]].
 

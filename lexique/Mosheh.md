@@ -59,5 +59,5 @@ aujourd'hui n'est que ce qui a déjà servi ailleurs.
 ## Voir aussi
 
 **nāvīʾ**, pour ce qu'il est. **malʾākh** et **ʿōlām**, pour ce qu'il a vu de dos.
-**dāvāř**, pour ce qu'il porte. Et [[Ḥanokh-qui-marche-avec-ʾElohim]], l'autre
+**dāvāř**, pour ce qu'il porte. Et [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], l'autre
 homme du corpus dont la fin échappe au récit ordinaire.

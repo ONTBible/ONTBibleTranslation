@@ -24,7 +24,7 @@ Le texte ne le souligne pas. Il le nomme comme les autres, entre [[ʾAssur|ʾAsh
 
 ## Voir aussi
 
-Sa maison : [[Shem-fils-de-Noaḥ]] son père ; ses frères [[ʿÉlām]], [[ʾAssur|ʾAshshūř]], [[Loud|Lūd]], [[ʾĂřām]].
+Sa maison : [[Shem-fils-de-Noaḥ|Shém]] son père ; ses frères [[ʿÉlām]], [[ʾAssur|ʾAshshūř]], [[Loud|Lūd]], [[ʾĂřām]].
 
 Sa ligne : [[Shèlaḥ]] son fils, puis [[ʿÉvèř]], [[Pèlèg]], et jusqu'à [[ʾAvřāhām]].
 

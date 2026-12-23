@@ -21,7 +21,7 @@ Le corpus le présente au moment le plus noir. La Terre est remplie de *ḥāmā
 
 Puis vient une phrase qui retourne tout : ==mais ==Noaḥ== trouva grâce aux yeux de **YHWH**==.
 
-Le texte ne dit pas qu'il l'a méritée. Il dit qu'il l'a ==trouvée==, et l'ordre des mots compte : la grâce précède ce qu'on apprend ensuite de lui — qu'il était **tsaddīq**, intègre dans ses générations, et qu'il ==cheminait avec **ʾĔlohīm**==. Ce dernier trait le relie à un seul autre homme avant lui. [[Ḥanokh-qui-marche-avec-ʾElohim]] *cheminait* — même verbe, même forme. Ils sont deux dans l'ère d'avant le **mabbūl**, et le second est celui par qui elle finit.
+Le texte ne dit pas qu'il l'a méritée. Il dit qu'il l'a ==trouvée==, et l'ordre des mots compte : la grâce précède ce qu'on apprend ensuite de lui — qu'il était **tsaddīq**, intègre dans ses générations, et qu'il ==cheminait avec **ʾĔlohīm**==. Ce dernier trait le relie à un seul autre homme avant lui. [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] *cheminait* — même verbe, même forme. Ils sont deux dans l'ère d'avant le **mabbūl**, et le second est celui par qui elle finit.
 
 ## L'homme par qui le monde recommence
 
@@ -41,9 +41,9 @@ Et l'homme du repos finira ivre sous sa tente, découvert, et prononcera sur son
 
 ## Voir aussi
 
-Sa maison : [[Lamekh-fils-de-Metoushelaḥ]] son père qui le nomme, [[Metoushelaḥ|Məthūshèlaḥ]] son grand-père, et ses fils [[Shem-fils-de-Noaḥ|Shém]], [[Ḥām]], [[Yafet|Yèfèth]].
+Sa maison : [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] son père qui le nomme, [[Metoushelaḥ|Məthūshèlaḥ]] son grand-père, et ses fils [[Shem-fils-de-Noaḥ|Shém]], [[Ḥām]], [[Yafet|Yèfèth]].
 
-Celui qui chemine avant lui : [[Ḥanokh-qui-marche-avec-ʾElohim]], seul autre homme de l'ère d'avant le **mabbūl** dont le texte dise qu'il *cheminait*.
+Celui qui chemine avant lui : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], seul autre homme de l'ère d'avant le **mabbūl** dont le texte dise qu'il *cheminait*.
 
 Ce que son **shém** touche : *shāvath* et la cessation du septième jour, le **nāḥam** de son père et celui de **YHWH**, la **Bəřīth**, l'**ʿolāh**, et la **kāvōd** que l'*ʾădāmāh* ne perdra plus.
 

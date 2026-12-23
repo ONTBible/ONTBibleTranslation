@@ -176,6 +176,10 @@ redevenir ce qu'elle est : ==un engagement dont on ne verra pas le terme==, fait
 **bəřīth**, dont la durée se mesure par ce mot. Et la ḥuqqāh des quatre modes de
 présence, où les emplois travaillent tous ensemble.
 
+## Formes
+
+le-ʿolam · ʿad-ʿolam
+
 ## Source
 
 5769 · עוֹלָם

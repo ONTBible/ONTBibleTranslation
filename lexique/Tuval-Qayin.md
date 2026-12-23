@@ -19,7 +19,7 @@ Le nom s'écrit (*Tūval Qayin* / תּוּבַל קַיִן). Sa première part,
 
 Il est dit ==aiguiseur de tout instrument de bronze et de fer==. C'est le premier travail du métal dans le corpus, et il est nommé au même rang que la tente et la musique — trois façons d'habiter le monde, posées dans une seule phrase.
 
-Mais le métal n'est pas neutre ici, et le texte le sait. On en fait des socs et des outils. On en fait aussi des lames. Une lignée qui s'ouvre sur un meurtre ==à mains nues== se ferme sur l'homme qui met le tranchant à la portée de tous — et son demi-frère [[Lamekh-fils-de-Metoushael]] chante, ==immédiatement après==, qu'il a tué pour une blessure.
+Mais le métal n'est pas neutre ici, et le texte le sait. On en fait des socs et des outils. On en fait aussi des lames. Une lignée qui s'ouvre sur un meurtre ==à mains nues== se ferme sur l'homme qui met le tranchant à la portée de tous — et son demi-frère [[Lamekh-fils-de-Metoushael|Lèmèkh]] chante, ==immédiatement après==, qu'il a tué pour une blessure.
 
 Le corpus ne dit pas que l'un cause l'autre. Il les pose côte à côte, et se tait. C'est sa manière, et elle est plus dure qu'une accusation.
 
@@ -31,7 +31,7 @@ Le texte ne condamne pas ces choses. Il les nomme comme des commencements, avec 
 
 ## Voir aussi
 
-Sa maison : [[Tsillāh]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Naʿămāh]] sa sœur, et ses demi-frères [[Yāvāl]] et [[Youval|Yūvāl]].
+Sa maison : [[Tsillāh]] sa mère, [[Lamekh-fils-de-Metoushael|Lèmèkh]] son père, [[Naʿămāh]] sa sœur, et ses demi-frères [[Yāvāl]] et [[Youval|Yūvāl]].
 
 Son ancêtre, dont il porte le **shém** : [[Qayin]].
 

@@ -19,7 +19,7 @@ D'où la suite immédiate, qui autrement paraîtrait sans rapport : *qu'ils gouv
 
 Le mot **dəmūth** vient renforcer, non ajouter : conformité à la manière d'être de celui qu'on représente. Un représentant qui gouvernerait autrement que son roi trahit sa fonction — la ressemblance est ==dans la manière==, pas dans la substance.
 
-Et cela règle une question qui a beaucoup occupé. Ce qui distingue l'homme de l'animal n'est ni une âme ni une nature : les bêtes sont **nèfèsh** vivantes comme lui. C'est ==la charge== — et le Jardin, où il reçoit *ʾāvad* et *shāmař*, est le poste où il l'exerce.
+Et cela règle une question qui a beaucoup occupé. Ce qui distingue l'homme de l'animal n'est ni une âme ni une nature : les bêtes sont **nèfèsh** vivantes comme lui. C'est ==la charge== — et le Jardin, où il reçoit *ʿāvad* et *shāmař*, est le poste où il l'exerce.
 
 ## Source
 

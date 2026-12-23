@@ -15,7 +15,7 @@
 
 C'est vers lui que Shelomo enverra ses flottes — *Məlākhīm ʾālèf* 9:28 et 10:11 — et elles en reviendront chargées. Et ce que cet or devient compte : ==c'est l'or du Bayith==. La richesse la plus pure du monde connu revient ==orner la Maison de **YHWH**==.
 
-Regardez la boucle que le corpus ferme. [[Shem-fils-de-Noaḥ]] a reçu ==la modalité de la révélation== — c'est dans sa lignée que le **Dāvāř** sera reçu. Et ce sont ==les fils de [[Yoqtān]]==, la branche qui ne porte pas la **Bəřīth**, qui ==soutiennent le Temple par leurs richesses terrestres==.
+Regardez la boucle que le corpus ferme. [[Shem-fils-de-Noaḥ|Shém]] a reçu ==la modalité de la révélation== — c'est dans sa lignée que le **Dāvāř** sera reçu. Et ce sont ==les fils de [[Yoqtān]]==, la branche qui ne porte pas la **Bəřīth**, qui ==soutiennent le Temple par leurs richesses terrestres==.
 
 Chaque maison apporte ce qu'elle a. C'est la thèse de ce chapitre, énoncée nulle part et visible partout.
 

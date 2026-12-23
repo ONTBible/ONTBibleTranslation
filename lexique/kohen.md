@@ -17,7 +17,7 @@ C'est ce que « prêtre » manque. Le mot français arrive chargé d'une institu
 
 Le corpus place son premier au moment le moins attendu. ==ʾAvřām== revient d'une bataille ; sort à sa rencontre un roi de Shālém, ==Malki-tsedeq==, qui est ==kohén== d'**ʾÉl ʿÈlyōn**. Il n'appartient à aucune lignée, aucun sanctuaire n'existe encore, aucune loi n'a été donnée. Il apporte du pain et du vin, il bénit, il reçoit le dixième — et il disparaît du récit. La fonction précède l'institution qui l'organisera.
 
-Et elle avait été donnée avant lui, sans le mot. Dans le Jardin, l'**ʾĀdām** reçoit deux verbes : *ʾāvad* et *shāmař*, servir et garder. Ce sont exactement les deux qui décriront le travail des **kohănīm** dans le Tabernacle. Le Jardin était un sanctuaire, et son gardien y tenait déjà l'interface.
+Et elle avait été donnée avant lui, sans le mot. Dans le Jardin, l'**ʾĀdām** reçoit deux verbes : *ʿāvad* et *shāmař*, servir et garder. Ce sont exactement les deux qui décriront le travail des **kohănīm** dans le Tabernacle. Le Jardin était un sanctuaire, et son gardien y tenait déjà l'interface.
 
 Pluriel **kohănīm** ; **kohén gādōl** pour celui qui a la charge principale.
 

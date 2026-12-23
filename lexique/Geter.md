@@ -18,7 +18,7 @@ Le corpus ne le reprend nulle part, et le rapprochement avec Geth reste ==une co
 
 ## Voir aussi
 
-Sa maison : [[ʾĂřām]] son père, [[Shem-fils-de-Noaḥ]] son grand-père ; ses frères [[ʿOuts|ʿŪts]], [[Ḥoul|Ḥūl]], [[Mash]].
+Sa maison : [[ʾĂřām]] son père, [[Shem-fils-de-Noaḥ|Shém]] son grand-père ; ses frères [[ʿOuts|ʿŪts]], [[Ḥoul|Ḥūl]], [[Mash]].
 
 ## Source
 

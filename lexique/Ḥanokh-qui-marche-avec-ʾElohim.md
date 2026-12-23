@@ -65,9 +65,9 @@ C'est pourquoi ce **shém** ne se lit pas comme celui d'un personnage secondaire
 
 ## Voir aussi
 
-Le même **shém**, porté par un autre : [[Ḥanokh-fils-de-Qayin]] — le fils du banni, dont le père donne le nom à la première ville du monde. Le corpus relève lui-même les deux ==Ḥănōkh== dans les deux lignées, et en tire que « *l'humanité reste une, même divisée* ».
+Le même **shém**, porté par un autre : [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] — le fils du banni, dont le père donne le nom à la première ville du monde. Le corpus relève lui-même les deux ==Ḥănōkh== dans les deux lignées, et en tire que « *l'humanité reste une, même divisée* ».
 
-Sa lignée : [[Metoushelaḥ|Məthūshèlaḥ]] son fils, qui vivra plus longtemps que quiconque, puis [[Lamekh-fils-de-Metoushelaḥ]] et [[Noaḥ]].
+Sa lignée : [[Metoushelaḥ|Məthūshèlaḥ]] son fils, qui vivra plus longtemps que quiconque, puis [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] et [[Noaḥ]].
 
 Le verbe qu'il inaugure : *hālakh* reviendra pour [[Noaḥ]], qui *cheminait* aussi avec **ʾĔlohīm**, et ʾAvřāhām s'entendra dire de cheminer devant **ʾÉl Shadday**. Ils sont trois, et il est le premier.
 

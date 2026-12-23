@@ -7,13 +7,13 @@
 
 ## Titre & **shém**
 
-*Ḥănōkh* (חֲנוֹךְ) : de *ḥānakh* (חָנַךְ), ==inaugurer, mettre en service==. Le **shém** dit le passage de l'achevé au servant — l'instant où une chose bâtie commence à faire ce pour quoi elle a été bâtie. La fiche de [[Ḥanokh-qui-marche-avec-ʾElohim]] en porte le détail, et une seconde lecture que le corpus tire du même mot : ==le dédicacé, l'initié== — celui qu'on a ouvert à ce qu'il ne verrait pas seul.
+*Ḥănōkh* (חֲנוֹךְ) : de *ḥānakh* (חָנַךְ), ==inaugurer, mettre en service==. Le **shém** dit le passage de l'achevé au servant — l'instant où une chose bâtie commence à faire ce pour quoi elle a été bâtie. La fiche de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] en porte le détail, et une seconde lecture que le corpus tire du même mot : ==le dédicacé, l'initié== — celui qu'on a ouvert à ce qu'il ne verrait pas seul.
 
 ## Régime d'auteur
 
-Restitution (récit sous le **shém** de [[Ḥanokh-qui-marche-avec-ʾElohim]]).
+Restitution (récit sous le **shém** de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]).
 
-*Restitution*. Le livre parle sous le **shém** de [[Ḥanokh-qui-marche-avec-ʾElohim]], et il n'est évidemment pas de sa main — il voit des choses que sept générations n'auraient pas su écrire.
+*Restitution*. Le livre parle sous le **shém** de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], et il n'est évidemment pas de sa main — il voit des choses que sept générations n'auraient pas su écrire.
 
 Ce que ce régime déclare est précis : ==cette vision appartient à celui qui a traversé sans mourir==. Le nom marque la provenance et l'autorité d'une vérité, non le scribe physique. Et le choix n'a rien d'arbitraire : de tout le corpus hébreu, un seul homme est dit avoir cheminé avec **ʾĔlohīm** au point que **ʾĔlohīm** le prit, et que la formule de mort ne lui fut jamais appliquée. Écrire sous son **shém**, c'est dire que ce qu'on transmet relève du ==savoir de celui-là==, le seul témoin de l'ère d'avant le **mabbūl** à n'avoir pas eu à revenir.
 
@@ -35,7 +35,7 @@ Araméen, IIIᵉ–Iᵉʳ siècle avant l'ère, par couches — le *Livre des Ve
 
 ## Contexte historique
 
-*Ce livre est le deuxième des Nistāřōth dans l'ONT* — n° 38 du corpus, mode de la ==traversée architecturale==. Il précède le *Ḥăzōn ʾAvřāhām* parce que l'ordre des Nistāřōth suit la ==chronologie du visionnaire== et non celle du scribe : [[Ḥanokh-qui-marche-avec-ʾElohim]] est de la septième génération, [[ʾAvřāhām]] des jours patriarcaux.
+*Ce livre est le deuxième des Nistāřōth dans l'ONT* — n° 38 du corpus, mode de la ==traversée architecturale==. Il précède le *Ḥăzōn ʾAvřāhām* parce que l'ordre des Nistāřōth suit la ==chronologie du visionnaire== et non celle du scribe : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] est de la septième génération, [[ʾAvřāhām]] des jours patriarcaux.
 
 *Il nous arrive par deux traductions.* Composé en ==araméen==, traduit en grec, puis du grec en ==guèze== entre le IVᵉ et le VIᵉ siècle. Seul le guèze survit entier, et les manuscrits que nous tenons datent du XVᵉ au XVIIIᵉ siècle. La chaîne est donc à trois maillons et dix-huit siècles séparent le **dāvāř** araméen de nos copies.
 
@@ -63,7 +63,7 @@ L'ONT ne traduit pas : ==**ʿīřīn** est intraduisible==, et il l'est déjà d
 
 *Il est cité avant d'être écrit, et c'est rare.* Trois livres déjà verrouillés ou en cours s'appuient sur lui :
 
-- le *Sefar Gibbaraya* (n° 37) ==présuppose son récit== : les **ʿīřīn**, [[Shemiḥazah]], [[ʿĂzāʾzél]], les **gibbarayaʾ** nés du franchissement des domaines, et [[Ḥanokh-qui-marche-avec-ʾElohim]] scribe et médiateur à qui l'on vient demander un verdict ;
+- le *Sefar Gibbaraya* (n° 37) ==présuppose son récit== : les **ʿīřīn**, [[Shemiḥazah]], [[ʿĂzāʾzél]], les **gibbarayaʾ** nés du franchissement des domaines, et [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] scribe et médiateur à qui l'on vient demander un verdict ;
 - le *Ḥăzōn ʾAvřāhām* (n° 39) partage son mode et son vocabulaire — la montée, les étendues, le tableau de l'histoire vue depuis le haut ;
 - *Genèse* 6:1-4 (verrouillé) est ce qu'il déploie : quatre versets sur les fils d'**ʾĔlohīm**, les **nəfīlīm** et les **gibbořīm**, que la Torah pose sans expliquer.
 

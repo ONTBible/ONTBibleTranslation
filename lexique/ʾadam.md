@@ -17,7 +17,7 @@ Le verbe employé n'est pas non plus celui du premier chapitre. Là, **ʾĔlohī
 
 Une chose déroute et il faut la tenir : ==**ʾĀdām**== n'est pas un nom propre dans ces chapitres, et ce n'est pas non plus « un homme » par opposition à une femme. C'est ==l'être tiré du sol==, la catégorie. Il n'y a pas d'**ʾīsh** tant que personne ne se tient en face — le mot n'apparaît qu'à ce moment-là, et il apparaît en même temps que **ʾishshāh**.
 
-Ce que la charge implique se lit dans le mandat : servir le Jardin et le garder, *ʾāvad* et *shāmař*. Ces deux verbes-là ne sont pas des mots d'agriculture. Ce sont ceux du service du sanctuaire — les mêmes qui décriront le travail des **kohănīm** dans le Tabernacle. L'==**ʾĀdām**== n'est pas un exploitant, il est un desservant.
+Ce que la charge implique se lit dans le mandat : servir le Jardin et le garder, *ʿāvad* et *shāmař*. Ces deux verbes-là ne sont pas des mots d'agriculture. Ce sont ceux du service du sanctuaire — les mêmes qui décriront le travail des **kohănīm** dans le Tabernacle. L'==**ʾĀdām**== n'est pas un exploitant, il est un desservant.
 
 Et lorsque cela se défait, la sanction porte sur la parenté elle-même : c'est l'*ʾădāmāh* qui est allégée de sa **kāvōd**, et le travail devient peine. On n'a pas puni un homme en lui retirant un privilège — on a distendu le lien entre un être et ce dont il est tiré.
 

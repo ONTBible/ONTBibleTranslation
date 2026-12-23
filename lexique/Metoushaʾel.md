@@ -18,13 +18,13 @@ La racine *shāʾal*, demander, est la même que celle du nom que l'auteur de l'
 
 ## La seconde génération qui porte **ʾÉl**
 
-Cinquième dans la ligne de [[Qayin]]. Il engendre [[Lamekh-fils-de-Metoushael]], et la lignée s'achève sur lui. Avec [[Meḥouyaʾel|Məḥūyāʾél]] son père, il forme ==le seul endroit de cette généalogie où le divin entre dans les noms==. Deux fois de suite, puis plus jamais : le fils qu'il engendre s'appelle d'un nom que personne ne sait ouvrir, et c'est lui qui chantera le sang.
+Cinquième dans la ligne de [[Qayin]]. Il engendre [[Lamekh-fils-de-Metoushael|Lèmèkh]], et la lignée s'achève sur lui. Avec [[Meḥouyaʾel|Məḥūyāʾél]] son père, il forme ==le seul endroit de cette généalogie où le divin entre dans les noms==. Deux fois de suite, puis plus jamais : le fils qu'il engendre s'appelle d'un nom que personne ne sait ouvrir, et c'est lui qui chantera le sang.
 
 Le corpus ne commente pas cette extinction. Il la laisse se voir dans la suite des noms.
 
 ## Voir aussi
 
-Sa ligne : [[Meḥouyaʾel|Məḥūyāʾél]] son père, [[Lamekh-fils-de-Metoushael]] son fils, et avant eux [[ʿĪřād]], [[Ḥanokh-fils-de-Qayin]], [[Qayin]].
+Sa ligne : [[Meḥouyaʾel|Məḥūyāʾél]] son père, [[Lamekh-fils-de-Metoushael|Lèmèkh]] son fils, et avant eux [[ʿĪřād]], [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], [[Qayin]].
 
 Le **shém** voisin qu'il ne faut pas confondre : [[Metoushelaḥ|Məthūshèlaḥ]], de l'autre lignée — celui qui vivra le plus longtemps de tous.
 

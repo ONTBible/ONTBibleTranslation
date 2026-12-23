@@ -35,7 +35,7 @@ Le corpus ne dit pas que l'un cause l'autre. Il les pose côte à côte, et se t
 
 ## Voir aussi
 
-Le même **shém**, porté par un autre : le [[Lamekh-fils-de-Metoushelaḥ]] de la ligne de [[Shet|Shéth]], père de [[Noaḥ]] — celui qui nomme son fils en disant qu'il les **nāḥam**era. Le corpus relève lui-même la coïncidence, et en tire que « *l'humanité reste une, même divisée* ».
+Le même **shém**, porté par un autre : le [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] de la ligne de [[Shet|Shéth]], père de [[Noaḥ]] — celui qui nomme son fils en disant qu'il les **nāḥam**era. Le corpus relève lui-même la coïncidence, et en tire que « *l'humanité reste une, même divisée* ».
 
 Sa maison : [[Metoushaʾel|Məthūshāʾél]] son père, [[ʿĀdāh]] et [[Tsillāh]] ses **ʾishshāh**, et leurs quatre enfants.
 

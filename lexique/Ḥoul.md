@@ -17,7 +17,7 @@ Peut-être une région montagneuse autour du Liban, peut-être ailleurs dans la 
 
 ## Voir aussi
 
-Sa maison : [[ʾĂřām]] son père, [[Shem-fils-de-Noaḥ]] son grand-père ; ses frères [[ʿOuts|ʿŪts]], [[Geter|Gèthèř]], [[Mash]].
+Sa maison : [[ʾĂřām]] son père, [[Shem-fils-de-Noaḥ|Shém]] son grand-père ; ses frères [[ʿOuts|ʿŪts]], [[Geter|Gèthèř]], [[Mash]].
 
 ## Formes
 

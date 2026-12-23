@@ -27,7 +27,7 @@ Le texte le pose et se tait. C'est sa manière, et le silence est ici l'informat
 
 ## Voir aussi
 
-Sa maison : [[Tsillāh]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Tūval-Qayin]] son frère, [[Yāvāl]] et [[Youval|Yūvāl]] du premier lit.
+Sa maison : [[Tsillāh]] sa mère, [[Lamekh-fils-de-Metoushael|Lèmèkh]] son père, [[Tūval-Qayin]] son frère, [[Yāvāl]] et [[Youval|Yūvāl]] du premier lit.
 
 Ce que son **shém** touche : celui d'[[ʿĀdāh]] et celui de [[Tsillāh]] — les trois femmes de cette lignée, nommées par ce qu'elles sont.
 

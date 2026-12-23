@@ -47,9 +47,9 @@ Le premier obtenu n'a rien gardé, et tout ce que les hommes tiennent vient de s
 
 ## Voir aussi
 
-Sa maison : [[Ḥawwāh]] qui le nomme, [[Hèvèl]] son frère, [[Ḥanokh-fils-de-Qayin]] son fils, et [[Nōd]] où il s'établit.
+Sa maison : [[Ḥawwāh]] qui le nomme, [[Hèvèl]] son frère, [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] son fils, et [[Nōd]] où il s'établit.
 
-Ce que sa lignée donne au monde : [[Yāvāl]] et la tente, [[Youval|Yūvāl]] et la lyre, [[Tūval-Qayin]] et le fer — dont le **shém** porte encore le sien sept générations plus bas. Elle s'achève sur [[Lamekh-fils-de-Metoushael]].
+Ce que sa lignée donne au monde : [[Yāvāl]] et la tente, [[Youval|Yūvāl]] et la lyre, [[Tūval-Qayin]] et le fer — dont le **shém** porte encore le sien sept générations plus bas. Elle s'achève sur [[Lamekh-fils-de-Metoushael|Lèmèkh]].
 
 Ce que son **shém** touche ailleurs : *qānāh* revient pour **ʾÉl ʿÈlyōn**, *qonéh shāmayim wā-ʾāřèts*, en *Bə-řéʾshīth* 14 — le même verbe, du haut vers le bas.
 

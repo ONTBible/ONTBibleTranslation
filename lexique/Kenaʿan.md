@@ -32,7 +32,7 @@ Ce dernier point est décisif pour ne pas mal lire : ==ce n'est pas le *ʾāřū
 
 ## Voir aussi
 
-Sa maison : [[Ḥām]] son père, [[Noaḥ]] son grand-père, [[Shem-fils-de-Noaḥ]] et [[Yafet|Yèfèth]] ses grands-oncles.
+Sa maison : [[Ḥām]] son père, [[Noaḥ]] son grand-père, [[Shem-fils-de-Noaḥ|Shém]] et [[Yafet|Yèfèth]] ses grands-oncles.
 
 Ce que son **shém** touche : le *ʾāřūř* prononcé sur lui, l'*ʿāwon* de ses peuples, et la terre promise qu'il nomme.
 

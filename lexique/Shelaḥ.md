@@ -19,7 +19,7 @@ Et ce nom porte une logique qui traversera tout le corpus. De **YHWH** qui envoi
 
 ## Voir aussi
 
-Sa maison : [[ʾAřpakhshad]] son père, [[ʿÉvèř]] son fils ; plus haut [[Shem-fils-de-Noaḥ]].
+Sa maison : [[ʾAřpakhshad]] son père, [[ʿÉvèř]] son fils ; plus haut [[Shem-fils-de-Noaḥ|Shém]].
 
 Ce que son **shém** touche : **shālīaḥ**, et le **malʾākh** — tous deux définis par l'envoi, non par la nature.
 

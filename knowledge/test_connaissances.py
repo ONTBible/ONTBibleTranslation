@@ -304,6 +304,17 @@ class BaseDeConnaissances(unittest.TestCase):
         r = kb.controles(self.vault)
         self.assertEqual(r["bloquants"], 0)
 
+    def test_la_graphie_du_21_decembre_ouvre_la_cle_ancienne(self):
+        # Le texte écrit bəřīth et řoʿèh ; les fiches gardent berit et roʿeh. Le
+        # pipeline replie, le graphe aussi — sans confondre l'ayin et l'alef.
+        self.ecrire("lexique/berit.md", "# bəřīth\n\nLa structure d'engagement.\n")
+        self.ecrire("lexique/roʿeh.md", "# řoʿèh\n\nLe berger.\n")
+        self.ecrire("lexique/roʾeh.md", "# řoʾèh\n\nLe voyant.\n")
+        self.ecrire("locked/unite.md", "# Unité\n\nLa **bəřīth**, et le **řoʿèh**.\n")
+        destinations = {r["objet"] for r in kb.graphe(self.vault, inclure_corpus=True)["relations"]
+                        if r["predicat"] == "emploie"}
+        self.assertEqual(destinations, {"lexique/berit.md", "lexique/roʿeh.md"})
+
     def test_la_lettre_savante_reste_dans_la_cle(self):
         # Le test précédent passait même quand ḥ disparaissait de la clé :
         # « aran » différait encore de « haran ». Ici, une lettre savante perdue

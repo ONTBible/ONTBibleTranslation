@@ -23,7 +23,7 @@ Sa place est ce qui frappe. Il est entre l'homme qui vit sous la tente et celui 
 
 ## Voir aussi
 
-Sa maison : [[ʿĀdāh]] sa mère, [[Lamekh-fils-de-Metoushael]] son père, [[Yāvāl]] son frère, [[Tūval-Qayin]] et [[Naʿămāh]] du second lit.
+Sa maison : [[ʿĀdāh]] sa mère, [[Lamekh-fils-de-Metoushael|Lèmèkh]] son père, [[Yāvāl]] son frère, [[Tūval-Qayin]] et [[Naʿămāh]] du second lit.
 
 Ce que sa fondation touche : le chant de son père, premier poème du corpus — et le premier à dire le sang.
 

@@ -19,7 +19,7 @@ C'est ce qui le distingue des autres noms du chapitre. [[Qayin]] dit ce que la m
 
 ## La ligne qui traverse
 
-De lui part la lignée que le corpus suit, et c'est un fait de structure plus que de généalogie. La ligne de [[Qayin]] s'arrête dans son chapitre, achevée sur un chant de vengeance. Celle de ==Shéth== traverse tout le reste : [[ʾĔnōsh]], puis les générations de *Bə-řéʾshīth* 5 jusqu'à [[Ḥanokh-qui-marche-avec-ʾElohim]], [[Metoushelaḥ|Məthūshèlaḥ]], et [[Noaḥ]] — par qui le monde recommence après le **mabbūl**.
+De lui part la lignée que le corpus suit, et c'est un fait de structure plus que de généalogie. La ligne de [[Qayin]] s'arrête dans son chapitre, achevée sur un chant de vengeance. Celle de ==Shéth== traverse tout le reste : [[ʾĔnōsh]], puis les générations de *Bə-řéʾshīth* 5 jusqu'à [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], [[Metoushelaḥ|Məthūshèlaḥ]], et [[Noaḥ]] — par qui le monde recommence après le **mabbūl**.
 
 Et c'est du temps de son fils, précise le texte, ==qu'on commença d'invoquer le **Shém** de **YHWH**==. Ce qui a été posé se met à appeler.
 
@@ -33,7 +33,7 @@ Celui dont le **shém** dit qu'il a été posé est donc celui qui ==retourne ve
 
 Sa maison : [[Ḥawwāh]] qui le nomme, [[Hèvèl]] à la place de qui il est posé, [[Qayin]] son frère banni.
 
-Sa ligne : [[ʾĔnōsh]] son fils, puis [[Ḥanokh-qui-marche-avec-ʾElohim]], [[Metoushelaḥ|Məthūshèlaḥ]], [[Noaḥ]].
+Sa ligne : [[ʾĔnōsh]] son fils, puis [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], [[Metoushelaḥ|Məthūshèlaḥ]], [[Noaḥ]].
 
 Ce que son **shém** touche : le **tsèlèm** invoqué contre la bête, la **kāvōd** perdue que *Tōlədōth* cherche, et le premier appel du **Shém** de **YHWH** au temps de son fils.
 

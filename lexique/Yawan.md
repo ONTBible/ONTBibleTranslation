@@ -15,7 +15,7 @@
 
 Il faut le dire franchement, parce que ce **shém** touche ==la raison d'être du projet==. [[Noaḥ]] formule sur [[Yafet|Yèfèth]] une dotation qui joue de son nom : ==qu'**ʾĔlohīm** l'élargisse==, *yaft*. Le texte dote — et le corpus relève ce que l'histoire en a fait.
 
-L'élargissement de [[Yafet|Yèfèth]], accompli dans la lignée de ==Yāwān==, ==deviendra le filtre hellénistique qui absorbe l'ontologie hébraïque au lieu de l'habiter==. Ce qui devait s'étendre pour servir la structure de [[Shem-fils-de-Noaḥ]] est venu ==la recouvrir==.
+L'élargissement de [[Yafet|Yèfèth]], accompli dans la lignée de ==Yāwān==, ==deviendra le filtre hellénistique qui absorbe l'ontologie hébraïque au lieu de l'habiter==. Ce qui devait s'étendre pour servir la structure de [[Shem-fils-de-Noaḥ|Shém]] est venu ==la recouvrir==.
 
 ## Le recouvrement que l'ONT existe pour défaire
 
@@ -27,7 +27,7 @@ Et le corpus tient les deux faits ensemble sans les concilier : ==la dotation é
 
 Sa maison : [[Yafet|Yèfèth]] son père, [[Noaḥ]] son grand-père.
 
-Ce que son **shém** touche : la dotation de [[Yafet|Yèfèth]], les tentes de [[Shem-fils-de-Noaḥ]], et le critère qui décide de ce qui entre dans le corpus.
+Ce que son **shém** touche : la dotation de [[Yafet|Yèfèth]], les tentes de [[Shem-fils-de-Noaḥ|Shém]], et le critère qui décide de ce qui entre dans le corpus.
 
 ## Source
 

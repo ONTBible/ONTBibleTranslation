@@ -17,7 +17,7 @@ Un homme qui ==kāvash== une terre en fait sa terre. Il en devient responsable. 
 
 Et la phrase où le verbe apparaît fixe le cadre avant de le donner. L'homme vient d'être déclaré **tsèlèm** — la statue du roi dressée dans une province lointaine. Un vice-roi qui ruinerait sa province ne serait pas un mauvais propriétaire : il n'est pas propriétaire du tout. Il serait ==un représentant infidèle==, ce qui est autrement plus grave, et le corpus juge les intendants là-dessus sans indulgence.
 
-Le second chapitre dit la même charge dans un autre vocabulaire, et c'est ce qui lève l'ambiguïté pour de bon. L'homme y est placé pour *ʾāvad* et *shāmař* le Jardin — servir et garder, la paire exacte qui décrira le travail des lévites dans le Tabernacle. Le domaine à prendre en charge est ==un sanctuaire==, et son occupant en est le desservant.
+Le second chapitre dit la même charge dans un autre vocabulaire, et c'est ce qui lève l'ambiguïté pour de bon. L'homme y est placé pour *ʿāvad* et *shāmař* le Jardin — servir et garder, la paire exacte qui décrira le travail des lévites dans le Tabernacle. Le domaine à prendre en charge est ==un sanctuaire==, et son occupant en est le desservant.
 
 Deux vocabulaires, celui du palais et celui du temple, pour une seule fonction. Rien dans ni l'un ni l'autre n'autorise à épuiser ce qu'on a reçu à tenir.
 

@@ -20,7 +20,7 @@ rapports incompatibles. Voici les trois, tous dans le corpus.
 C'est l'emploi du récit d'ouverture, et il est au cœur de la formule qui revient à chaque jour :
 
 > « ***ʾĔlohīm** examina la Lumière — et constata qu'elle était **tōv**.* »
-> « *wa-yařʾ **ʾĔlohīm** ʾèth hā-ʿōř kī tōv* »
+> « *wa-yařʾ **ʾĔlohīm** ʾèth hā-ʾōř kī tōv* »
 
 Regardez la mécanique. Le regard porte d'abord sur ==une
 chose== — la Lumière, marquée par *ʾèth* —, puis vient ==le constat==, dans une
@@ -74,7 +74,7 @@ Une combinaison à connaître, car elle inverse le sens.
 *Bə-řéʾshīth* 15, quand [[ʾAvřām]] proteste qu'un homme de sa maison va hériter,
 le **Dāvāř** de **YHWH** répond :
 
-> « *loʾ yīřāshəkhā zèh, ki ʾim ʾăshèř yétséʾ mi-méʿèkhā hūʾ yirashekha* »
+> « *loʾ yīřāshəkhā zèh, kī ʾim ʾăshèř yétséʾ mi-méʿèkhā hūʾ yīřāshèkhā* »
 >
 > « *celui-ci ne t'héritera pas — ==mais bien== celui qui sortira de tes
 > entrailles, c'est lui qui t'héritera.* »

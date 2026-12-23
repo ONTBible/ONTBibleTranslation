@@ -13,13 +13,13 @@ De *yāřad* (*yāřad* / יָרַד) — descendre. ==Un nom de mouvement vers 
 
 ## Le père de celui qui monte
 
-Ce qui rend ce **shém** frappant est ce qui vient après lui. Il engendre [[Ḥanokh-qui-marche-avec-ʾElohim]] — l'homme que le texte refuse de faire mourir, celui dont il écrit ==il n'était plus, car **ʾĔlohīm** l'avait pris==. Le père s'appelle ==la descente==, et le fils est le seul du corpus hébreu à ne pas descendre au **Shəʾōl**. Le corpus ne commente pas ce voisinage. Il place les deux noms l'un après l'autre, et passe à la génération suivante.
+Ce qui rend ce **shém** frappant est ce qui vient après lui. Il engendre [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] — l'homme que le texte refuse de faire mourir, celui dont il écrit ==il n'était plus, car **ʾĔlohīm** l'avait pris==. Le père s'appelle ==la descente==, et le fils est le seul du corpus hébreu à ne pas descendre au **Shəʾōl**. Le corpus ne commente pas ce voisinage. Il place les deux noms l'un après l'autre, et passe à la génération suivante.
 
 C'est sa manière, et la règle de l'ONT est de ne pas la remplir. On relève le fait, on ne l'interprète pas.
 
 ## Voir aussi
 
-Sa ligne : [[Mahălalʾél]] son père, [[Ḥanokh-qui-marche-avec-ʾElohim]] son fils, puis [[Metoushelaḥ|Məthūshèlaḥ]] et [[Noaḥ]].
+Sa ligne : [[Mahălalʾél]] son père, [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] son fils, puis [[Metoushelaḥ|Məthūshèlaḥ]] et [[Noaḥ]].
 
 Ce que son **shém** touche : le **Shəʾōl**, où l'on descend — et dont son fils est dispensé.
 

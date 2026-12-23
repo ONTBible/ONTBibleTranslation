@@ -34,7 +34,7 @@ devenu une prise.
 
 **dāvaq** (דָּבַק) veut dire ==coller, adhérer, tenir contre==. C'est un mot de surfaces et de mains. L'hébreu l'emploie pour des mottes de terre
 que la pluie soude en un seul bloc (*řəgāvīm yədubbāqū* / וּרְגָבִים יְדֻבָּקוּ, *Job*
-38:38), pour une tache qui est restée dans une paume (*u-ve-khappai dāvaq mūm* /
+38:38), pour une tache qui est restée dans une paume (*u-ve-khappai dāvaq muʾūm* /
 וּבְכַפַּי דָּבַק מֻאוּם, *Job* 31:7), pour un **nèfèsh** qui **dāvaq** à la poussière et n'arrive
 plus à se relever (*dāvəqāh lè-ʿāfāř nafshī* / דָּבְקָה לֶעָפָר נַפְשִׁי, *Psaumes* 119:25).
 

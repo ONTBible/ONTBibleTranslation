@@ -15,7 +15,7 @@
 
 C'est ==le seul **shém** explicitement théophore relatif à **ʾĔlohīm** dans toute la liste de [[Yoqtān]]==, et il faut s'y arrêter. Ces treize fils peuplent la péninsule arabique, à l'extrême du monde connu, loin de la ligne qui portera la **Bəřīth**. Et là, ==au plus lointain==, un homme s'appelle ==mon père est **ʾĔlohīm**==.
 
-Le corpus ne le commente pas. Mais il l'écrit, et c'est cohérent avec ce que fait tout ce chapitre : ==dans la lignée de [[Shem-fils-de-Noaḥ]], même les descendants les plus éloignés portent la trace d'une relation==.
+Le corpus ne le commente pas. Mais il l'écrit, et c'est cohérent avec ce que fait tout ce chapitre : ==dans la lignée de [[Shem-fils-de-Noaḥ|Shém]], même les descendants les plus éloignés portent la trace d'une relation==.
 
 ## Voir aussi
 

@@ -28,7 +28,7 @@ pas du soleil, parce qu'il ne mesure pas une rotation.
 Regardez les deux mots que la formule met bout à bout, et regardez d'où ils
 viennent.
 
-- *ʿèřèv*, le soir, vient de *ʿāřāw* — ==se mêler==. Le moment où les contours se
+- *ʿèřèv*, le soir, vient de *ʿāřav* — ==se mêler==. Le moment où les contours se
   confondent, où l'on ne distingue plus l'olivier du rocher.
 - *boqèř*, le matin, vient de *bāqař* — ==fendre, examiner==. La racine qu'on
   emploie pour inspecter un troupeau, bête par bête. Le moment où les choses
@@ -64,7 +64,7 @@ servir ainsi le montre mieux que tout.
 ## Ce sur quoi cette fiche repose
 
 *Bə-řéʾshīth* 1 en entier — la formule du soir et du matin, le Jour Un, les
-luminaires du quatrième jour —, *Bə-řéʾshīth* 2 pour *bə-yōm*, et les deux racines *ʿāřāw* et *bāqař*.
+luminaires du quatrième jour —, *Bə-řéʾshīth* 2 pour *bə-yōm*, et les deux racines *ʿāřav* et *bāqař*.
 
 ## Formes
 

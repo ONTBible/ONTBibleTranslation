@@ -548,7 +548,7 @@ def graphe(vault, ident=None, inclure_lexique=False, inclure_corpus=False):
         # Le §2.5 déclare les formes d'un intraduisible entre accents graves : la
         # première citée est le lemme, les suivantes y retombent. Le graphe lit donc
         # la même déclaration que le pipeline, au lieu d'ignorer un pluriel déclaré.
-        lemme_du_2_5 = {}
+        lemme_du_2_5, puces_du_2_5 = {}, []
         conventions = (vault / "CLAUDE.md").read_text(encoding="utf-8")
         if "### 2.5 Marquage" in conventions and "### 2.5 bis" in conventions:
             bloc = conventions[conventions.index("### 2.5 Marquage"):conventions.index("### 2.5 bis")]
@@ -556,6 +556,7 @@ def graphe(vault, ident=None, inclure_lexique=False, inclure_corpus=False):
                 declares = re.findall(r"`\*\*([^`*]+)\*\*`", puce)
                 for graphie in declares:
                     lemme_du_2_5.setdefault(documents.normaliser(graphie), declares[0])
+                    puces_du_2_5.append((graphie, declares[0]))
         # L'espace et le trait d'union ne distinguent rien : le slug du pipeline les
         # ramène au même séparateur. « ʾEl ʿElyon » et « ʾel-ʿelyon » sont un seul nom.
         def aplati(texte):
@@ -572,6 +573,22 @@ def graphe(vault, ident=None, inclure_lexique=False, inclure_corpus=False):
         for p in fiches:
             par_graphie.setdefault(aplati(p.stem), set()).add(p.relative_to(vault).as_posix())
 
+        # Depuis le 21 décembre 2026 le texte écrit « bəřīth » quand la clé reste
+        # « berit » : le pipeline replie ə sur e et connaît chaque graphie en th
+        # d'une clé en t (`tav_index`, inline.rs). Le graphe replie de même. Les
+        # demi-anneaux et le ḥ restent : roʾeh et roʿeh sont deux mots.
+        def repliee(texte):
+            cle = re.sub(r"['\u2019\u02bc]", "", cle_savante(texte)).replace("ə", "e")
+            return re.sub(r"[^a-z0-9\u02be\u02bfḥ]+", " ", cle).replace("th", "t").strip()
+        par_repli = [{}, {}, {}]  # fiches, formes déclarées, puces du §2.5
+        for p in fiches:
+            par_repli[0].setdefault(repliee(p.stem), set()).add(p.relative_to(vault).as_posix())
+        for forme, portees in formes_declarees.items():
+            par_repli[1].setdefault(repliee(forme), set()).update(portees)
+        for graphie, lemme in puces_du_2_5:
+            par_repli[2].setdefault(repliee(graphie), set()).update(
+                par_repli[0].get(repliee(lemme), set()))
+
         def resoudre(mot):
             exactes = [x for x in index.get(mot.casefold(), []) if x.stem == mot]
             if exactes:
@@ -585,6 +602,10 @@ def graphe(vault, ident=None, inclure_lexique=False, inclure_corpus=False):
             graphies = par_graphie.get(aplati(mot), set())
             if len(graphies) == 1:
                 return next(iter(graphies)), "graphie_normalisee"
+            for table in par_repli:
+                repliees = table.get(repliee(mot), set())
+                if len(repliees) == 1:
+                    return next(iter(repliees)), "graphie_du_21_decembre"
             lemme = lemme_du_2_5.get(documents.normaliser(mot))
             if lemme:
                 vers = par_graphie.get(aplati(lemme), set())

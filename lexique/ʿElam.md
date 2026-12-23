@@ -13,7 +13,7 @@
 
 ## Ce que le corpus en fait
 
-Sa place ==en tête de la liste de [[Shem-fils-de-Noaḥ]]== n'est pas anodine : elle souligne ==l'étendue orientale du monde sémitique==, bien au-delà de ce qu'on lui prête d'ordinaire.
+Sa place ==en tête de la liste de [[Shem-fils-de-Noaḥ|Shém]]== n'est pas anodine : elle souligne ==l'étendue orientale du monde sémitique==, bien au-delà de ce qu'on lui prête d'ordinaire.
 
 Et le corpus prophétique lui donne ==une destinée double==, ce qui est rare. Instrument de guerre : *Ésaïe* 21:2 — ==monte, Élam==. Et objet d'une promesse. *Jérémie* 49:34-39 contient l'oracle le plus complet sur lui : dispersion aux quatre vents, puis ==rassemblement aux jours derniers==, et **YHWH** qui ==rétablit leur sort==.
 
@@ -21,7 +21,7 @@ Un peuple de la table des nations reçoit donc, comme Yisřāʾél, ==une disper
 
 ## Voir aussi
 
-Sa maison : [[Shem-fils-de-Noaḥ]] son père ; ses frères [[ʾAssur|ʾAshshūř]], [[ʾAřpakhshad]], [[Loud|Lūd]], [[ʾĂřām]].
+Sa maison : [[Shem-fils-de-Noaḥ|Shém]] son père ; ses frères [[ʾAssur|ʾAshshūř]], [[ʾAřpakhshad]], [[Loud|Lūd]], [[ʾĂřām]].
 
 Où le corpus le reprend : *Yəshaʿyāhū* 21, et l'oracle de *Yiřməyāhū* 49.
 

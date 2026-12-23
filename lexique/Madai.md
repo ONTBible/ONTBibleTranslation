@@ -14,7 +14,7 @@ Ce que le corpus en fait est frappant, et c'est une structure qu'il répète.
 
 Les *Nəvīʾīm* les désignent comme ==l'instrument du **Mishpāt** de **YHWH** sur [[Bāvèl]]==. *Ésaïe* 13:17 : « *j'excite contre eux les* ==Māday== ». *Jérémie* 51:11 le reprend.
 
-Regardez ce que ça produit dans la table. ==Māday== est fils de [[Yafet|Yèfèth]] ; ==Bāvèl== relève de la lignée de [[Ḥām]] par [[Koush|Kūsh]] et [[Nimřod]]. ==Une lignée exécute donc le jugement prononcé sur une autre==, et le jugement, lui, vient de la lignée de [[Shem-fils-de-Noaḥ]] par les *nəvīʾīm*. Les trois maisons de [[Noaḥ]] tiennent chacune un rôle dans le même événement. Ce n'est pas une hiérarchie de valeur : c'est ==une répartition de fonctions==, et c'est ainsi que la table des nations doit se lire.
+Regardez ce que ça produit dans la table. ==Māday== est fils de [[Yafet|Yèfèth]] ; ==Bāvèl== relève de la lignée de [[Ḥām]] par [[Koush|Kūsh]] et [[Nimřod]]. ==Une lignée exécute donc le jugement prononcé sur une autre==, et le jugement, lui, vient de la lignée de [[Shem-fils-de-Noaḥ|Shém]] par les *nəvīʾīm*. Les trois maisons de [[Noaḥ]] tiennent chacune un rôle dans le même événement. Ce n'est pas une hiérarchie de valeur : c'est ==une répartition de fonctions==, et c'est ainsi que la table des nations doit se lire.
 
 ## Voir aussi
 

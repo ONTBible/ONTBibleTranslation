@@ -20,7 +20,7 @@ Il est ==le chef des **ʿīřīn**==, ceux qui ont quitté leur garde. Et son **
 
 La faculté est la même. ==Voir ce qui est voilé== peut se recevoir ou se prendre, et la différence n'est pas dans l'acte mais dans le mandat.
 
-C'est à lui et à ses compagnons que [[Ḥanokh-qui-marche-avec-ʾElohim]] adresse la lettre écrite sur la tablette : les liens sont préparés, ==le délai n'est plus attribué==, et le **mabbūl** montera.
+C'est à lui et à ses compagnons que [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] adresse la lettre écrite sur la tablette : les liens sont préparés, ==le délai n'est plus attribué==, et le **mabbūl** montera.
 
 ## Voir aussi
 
@@ -28,4 +28,4 @@ Ceux qu'il conduit : les **ʿīřīn**, dont [[Bařaqel]] et [[ʿĂzāʾzél]].
 
 Ce qui en naît : les **gibbarayaʾ**, dont [[ʾOhyah]], [[Hahyah]], [[Mahaway]].
 
-Qui prononce sur lui : [[Ḥanokh-qui-marche-avec-ʾElohim]], par la lettre.
+Qui prononce sur lui : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], par la lettre.

@@ -17,4 +17,4 @@ Or l'homme vient d'être déclaré ==tsèlèm==. Les deux phrases se suivent, et
 
 Le verbe voisin, *kāvash*, va dans le même sens et se traduit d'ordinaire par « soumettre ». Il dit la ==prise en charge d'un territoire== — l'occuper, s'y installer, le rendre habitable. Pas l'exploiter jusqu'à l'épuisement.
 
-Le second chapitre confirme en changeant de vocabulaire. La charge y est dite *ʾāvad* et *shāmař*, servir et garder — la paire qui décrira le travail des lévites dans le Tabernacle. Gouverner, ici, c'est ==desservir==. Les deux chapitres ne se contredisent pas : ils disent la même charge, l'un dans le vocabulaire du palais, l'autre dans celui du sanctuaire.
+Le second chapitre confirme en changeant de vocabulaire. La charge y est dite *ʿāvad* et *shāmař*, servir et garder — la paire qui décrira le travail des lévites dans le Tabernacle. Gouverner, ici, c'est ==desservir==. Les deux chapitres ne se contredisent pas : ils disent la même charge, l'un dans le vocabulaire du palais, l'autre dans celui du sanctuaire.

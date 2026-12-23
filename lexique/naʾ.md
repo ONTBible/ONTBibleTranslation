@@ -77,7 +77,7 @@ d'enfanter* ». ==Elle ne rapporte pas un fait==, elle se met dedans, et la
 phrase qui suit est celle qui la fera donner sa **shifḥāh**.
 
 ==*ʾal nāʾ*== — six fois. La défense pressée. [[ʾAvřām]] à [[Lōt]], aux points
-d'eau : « *ʾal nāʾ təhī merivah bénī u-veinekha* » — « *qu'il n'y ait pas, je te
+d'eau : « *ʾal nāʾ təhī məřīvāh bénī ū-vénèkhā* » — « *qu'il n'y ait pas, je te
 prie, de contention entre moi et entre toi* ». Suit la raison :
 « *kī ʾănāshīm ʾaḥīm ʾănaḥnū* ».
 

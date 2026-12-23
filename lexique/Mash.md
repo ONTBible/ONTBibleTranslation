@@ -16,7 +16,7 @@
 
 ## Voir aussi
 
-Sa maison : [[ʾĂřām]] son père, [[Shem-fils-de-Noaḥ]] son grand-père ; ses frères [[ʿOuts|ʿŪts]], [[Ḥoul|Ḥūl]], [[Geter|Gèthèř]].
+Sa maison : [[ʾĂřām]] son père, [[Shem-fils-de-Noaḥ|Shém]] son grand-père ; ses frères [[ʿOuts|ʿŪts]], [[Ḥoul|Ḥūl]], [[Geter|Gèthèř]].
 
 La forme voisine dans l'autre lignée : [[Mèshèkh]].
 

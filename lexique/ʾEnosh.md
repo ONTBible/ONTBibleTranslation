@@ -33,7 +33,7 @@ Rien d'autre. Il engendre, il vit, il meurt selon le refrain de *Bə-řéʾshīt
 
 Sa maison : [[Shet|Shéth]] son père, [[Ḥawwāh]] sa grand-mère.
 
-Sa ligne : elle mène à [[Ḥanokh-qui-marche-avec-ʾElohim]], [[Metoushelaḥ|Məthūshèlaḥ]] et [[Noaḥ]].
+Sa ligne : elle mène à [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], [[Metoushelaḥ|Məthūshèlaḥ]] et [[Noaḥ]].
 
 Ce que son **shém** touche : l'**ʾĀdām**, dont il est l'autre face — le mandat d'un côté, la fragilité de l'autre.
 

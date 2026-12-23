@@ -50,7 +50,7 @@ Ce qu'il était : [[ʾAvřām]].
 
 Sa maison : [[Sāřāh]] sa **ʾishshāh**, [[Hāgāř]] la **shifḥāh**, ==Ishmaʿel== et ==Yitsḥāq==.
 
-Sa ligne : il descend de [[Shem-fils-de-Noaḥ]] par ==ʿÉvèř==, dont le nom donne *ʿivřī*.
+Sa ligne : il descend de [[Shem-fils-de-Noaḥ|Shém]] par ==ʿÉvèř==, dont le nom donne *ʿivřī*.
 
 Ce que son **shém** touche : la **Bəřīth**, la **mīlāh**, **ʾÉl Shadday**, le **mishpāt** qu'il discute, l'**ʾĕmūnāh** et la **tsədāqāh** qui lui sont comptées.
 

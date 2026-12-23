@@ -108,12 +108,12 @@ n'est pas une image : c'est le mot ordinaire de Řèsèn entre deux villes, et
 
 Une dernière chose, et elle protège d'un contresens.
 L'entre-deux ==ne juge pas ce qu'on y dépose==. Le corpus y met une **bəřīth** ;
-il y met aussi une inimitié — « *wə-ʾévāh ʾāshīth beinkha u-vein hā-ʾishshāh* »
+il y met aussi une inimitié — « *wə-ʾévāh ʾāshīth bénəkhā ū-vén hā-ʾishshāh* »
 (*Genèse* 3:15) — et une querelle de bergers autour des points d'eau, « *řīv bén
 roʿei miqnèh [[ʾAvřām]] u-vein roʿei miqnèh [[Lōt]]* ».
 
 Et c'est [[ʾAvřām]] lui-même qui demande à ce que l'entre-deux reste vide :
-« *ʾal nāʾ təhī merivah bénī u-veinekha* » — « *qu'il n'y ait pas, je te prie, de
+« *ʾal nāʾ təhī məřīvāh bénī ū-vénèkhā* » — « *qu'il n'y ait pas, je te prie, de
 contention entre moi et entre toi* ». La suite du verset donne sa raison :
 « *kī ʾănāshīm ʾaḥīm ʾănaḥnū* ».
 
