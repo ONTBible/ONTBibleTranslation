@@ -1,44 +1,45 @@
-# Ḥitti
+# Ḥittī
 
 ## Prononciation
 
-*Ḥit-TI* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*ḥit-TI* — on appuie sur *TI*.
 
-Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
+- *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
+- *tt* : on reste un instant sur la lettre.
 
-## Le shem
+## Le shém
 
-(*Ḥitti* / הַחִתִּי) — ==celui de [[Ḥet]]==. Le **shem** du peuple est celui de son père : la table des nations fait de [[Ḥet]] le second fils de [[Kenaʿan]], et le corpus dit *benei Ḥet*, ==les fils de Ḥet==, là où il dira ailleurs « le Ḥitti ». Un seul mot au singulier gentilice pour toute une maison.
+(*Ḥittī* / הַחִתִּי) — ==celui de [[Ḥet|Ḥéth]]==. Le **shém** du peuple est celui de son père : la table des nations fait de [[Ḥet|Ḥéth]] le second fils de [[Kenaʿan|Kənaʿan]], et le corpus dit *bəné Ḥéth*, ==les fils de Ḥéth==, là où il dira ailleurs « le Ḥittī ». Un seul mot au singulier gentilice pour toute une maison.
 
 Le nom recouvre en réalité deux choses que le texte ne distingue pas, et il vaut mieux le savoir.
 
-Il y a les ==Hittites d'Anatolie== — une des grandes puissances de l'Âge du Bronze, avec sa capitale à Hattusa, ses archives sur tablettes, ses traités de vassalité rédigés selon une forme que les chercheurs comparent à celle de la **berit**. Un empire qui a tenu tête à [[Mitsrayim]] et signé avec lui le plus ancien traité de paix qu'on possède.
+Il y a les ==Hittites d'Anatolie== — une des grandes puissances de l'Âge du Bronze, avec sa capitale à Hattusa, ses archives sur tablettes, ses traités de vassalité rédigés selon une forme que les chercheurs comparent à celle de la **bəřīth**. Un empire qui a tenu tête à [[Mitsřayim]] et signé avec lui le plus ancien traité de paix qu'on possède.
 
-Et il y a les ==fils de Ḥet== de [[Kenaʿan]] — un groupe installé dans la montagne, autour de [[Ḥevron]], que le récit patriarcal fréquente de près.
+Et il y a les ==fils de Ḥéth== de [[Kenaʿan|Kənaʿan]] — un groupe installé dans la montagne, autour de [[Ḥèvřōn]], que le récit patriarcal fréquente de près.
 
 Le corpus emploie le même mot pour les deux, sans jamais s'expliquer. ==L'ONT restitue et ne tranche pas== : c'est une seule désignation dans le texte, ce sera une seule ici.
 
 ## Ce que le texte en fait ici
 
-Ils sont le quatrième nom de la liste des dix peuples que **YHWH** énumère à [[ʾAvram]] après la **Berit** coupée entre les morceaux — et c'est leur seule apparition dans les unités écrites à ce jour. La place vaut d'être notée. Dans cette énumération de peuples dont la plupart sont petits, sans ville ou sans mémoire — [[Qeni]] les forgerons nomades, [[Qadmoni]] dont on ne saura jamais rien —, ==celui-ci est un empire==. La promesse ne recouvre pas seulement des campements : elle nomme aussi ce qui pèse.
+Ils sont le quatrième nom de la liste des dix peuples que **YHWH** énumère à [[ʾAvřām]] après la **Bəřīth** coupée entre les morceaux — et c'est leur seule apparition dans les unités écrites à ce jour. La place vaut d'être notée. Dans cette énumération de peuples dont la plupart sont petits, sans ville ou sans mémoire — [[Qénī]] les forgerons nomades, [[Qadmonī]] dont on ne saura jamais rien —, ==celui-ci est un empire==. La promesse ne recouvre pas seulement des campements : elle nomme aussi ce qui pèse.
 
 ## Ce qui vient, et qui change tout
 
-Il faut le dire ici parce que ce **shem** est de ceux dont le rôle est presque entièrement devant.
+Il faut le dire ici parce que ce **shém** est de ceux dont le rôle est presque entièrement devant.
 
-*Bereshit* 23 fera des *benei Ḥet* les interlocuteurs de la première transaction foncière du corpus. [[Sarah]] meurt à [[Ḥevron]], et [[ʾAvraham]] — à qui la terre entière vient d'être promise — se tient devant eux et dit qu'il est ==*ger vetoshav*==, un étranger résidant, et qu'il n'a pas où enterrer sa morte. Il achète la grotte de Makhpelah à Efron le Ḥitti, au poids d'argent, devant témoins, à la porte de la ville.
+*Bə-řéʾshīth* 23 fera des *bəné Ḥéth* les interlocuteurs de la première transaction foncière du corpus. [[Sāřāh]] meurt à [[Ḥèvřōn]], et [[ʾAvřāhām]] — à qui la terre entière vient d'être promise — se tient devant eux et dit qu'il est ==*géř wə-thōshāv*==, un étranger résidant, et qu'il n'a pas où enterrer sa morte. Il achète la grotte de Makhpélāh à Efron le Ḥittī, au poids d'argent, devant témoins, à la porte de la ville.
 
 C'est un des passages les plus étranges du corpus : ==le seul morceau de la terre promise que le patriarche possède réellement est un tombeau, et il l'a payé==. La promesse porte sur tout le pays ; ce qu'il en tient de son vivant tient dans un caveau acheté à ce peuple-là.
 
-Rien de cela n'est écrit dans l'ONT. Quand *Bereshit* 23 le sera, cette fiche devra être reprise — c'est exactement le cas que le §2.10 décrit : le peuple n'aura pas changé, mais ce que le corpus en dit, oui.
+Rien de cela n'est écrit dans l'ONT. Quand *Bə-řéʾshīth* 23 le sera, cette fiche devra être reprise — c'est exactement le cas prévu : le peuple n'aura pas changé, mais ce que le corpus en dit, oui.
 
 ## Voir aussi
 
-Sa maison : [[Ḥet]] son père, [[Kenaʿan]] son grand-père, [[Ḥam]] au-dessus — et ses frères kenaʿani, [[Tsidon]], [[ʾEmori]], [[Girgashi]], [[Yevousi]], [[Ḥiwwi]].
+Sa maison : [[Ḥet|Ḥéth]] son père, [[Kenaʿan|Kənaʿan]] son grand-père, [[Ḥām]] au-dessus — et ses frères kənaʿănī, [[Tsīdon]], [[ʾĔmořī]], [[Giřgāshī]], [[Yevousi|Yəvūsī]], [[Ḥiwwī]].
 
-Les neuf autres de la liste : [[Qeni]], [[Qadmoni]], [[Perizzi]], **refaʾim**, [[ʾEmori]], [[Kenaʿani]], [[Girgashi]], [[Yevousi]], et le Qenizzi.
+Les neuf autres de la liste : [[Qénī]], [[Qadmonī]], [[Perizzi|Pəřizzī]], **řəfāʾīm**, [[ʾĔmořī]], [[Kenaʿani|Kənaʿănī]], [[Giřgāshī]], [[Yevousi|Yəvūsī]], et le Qənizzī.
 
-Le lieu où on les rencontrera : [[Ḥevron]], premier ancrage durable d'[[ʾAvraham]] dans le pays.
+Le lieu où on les rencontrera : [[Ḥèvřōn]], premier ancrage durable d'[[ʾAvřāhām]] dans le pays.
 
 ## Source
 

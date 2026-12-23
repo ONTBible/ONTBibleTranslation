@@ -167,11 +167,19 @@ def _transliterate_segmented(word: str, prefix_lens: list[int], accented: bool,
             j -= 1
         return cl[j] if j >= 0 else None
 
+    def carries_next_vowel(i):
+        """La grappe suivante est-elle un vav qui ne fait que porter sa voyelle ?
+        Alors la lettre i est une consonne : הָיוּ hāyū, צִוּוּ tsiwwū."""
+        if i + 1 >= n or cl[i + 1].base != "ו":
+            return False
+        points = cl[i + 1].marks & (VOWEL_POINTS | {DAGESH})
+        return points == {DAGESH} or points == {HOLAM}
+
     # 1. Matres lectionis, shuruq, holam male, he final, alef quiescent.
     for i, c in enumerate(cl):
         p = c.point
         if c.base == "ו":
-            if c.has(DAGESH) and p is None:
+            if c.has(DAGESH) and p is None and not carries_next_vowel(i):
                 # shuruq
                 if i > 0 and cl[i - 1].point is None and cl[i - 1].role in ("cons", "quiescent"):
                     cl[i - 1].vowel, cl[i - 1].vowel_kind = "ū", "shuruq"
@@ -192,7 +200,7 @@ def _transliterate_segmented(word: str, prefix_lens: list[int], accented: bool,
             cl[i - 1].vowel_kind = "hiriq_yod"; c.role = "mater"
             doubts.append("qeré perpétuel : הִוא lu hīʾ")
             continue
-        if c.base == "י" and p is None and not c.has(DAGESH) and i > 0:
+        if c.base == "י" and p is None and not c.has(DAGESH) and i > 0 and not carries_next_vowel(i):
             pv = cl[i - 1].point
             if pv == HIRIQ:
                 cl[i - 1].vowel_kind = "hiriq_yod"; c.role = "mater"; continue

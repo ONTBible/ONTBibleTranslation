@@ -1,10 +1,12 @@
-# shaḥat
+# shāḥath
 
 ## Prononciation
 
-*sha-ḤAT* — deux syllabes, accent sur la dernière.
+*SHA-ḥath* — on appuie sur *SHA*.
 
-Ce mot porte ==deux sons que le français écrirait tous les deux « ch »==, et c'est le piège. Le *sh* est le « ch » de « chat », fait à l'avant avec la langue. Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle (§2.12). Un mot, deux gestes, deux endroits de la bouche.
+- *sh* : le « ch » de « chat ».
+- *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
+- *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
 ## Un verbe qui n'a pas de forme simple
 
@@ -16,14 +18,14 @@ Autrement dit, il n'y a pas d'==état== de ruine dans ce mot. Il y a toujours qu
 
 Ouvre *Genèse* 6:11-13 et regarde le mot revenir.
 
-    v.11    wa-tishshaḥet ha-ʾarets          la Terre se ruina
-    v.12    we-hinneh nishḥatah             et voilà qu'elle s'était ruinée
-    v.12    ki hishḥit kol-basar           car tout basar avait ruiné sa voie
-    v.13    hineni mashḥitam               me voici les ruinant
+    v.11    wa-tishshāḥéth hā-ʾāřèts          la Terre se ruina
+    v.12    we-hinneh nishḥāthāh             et voilà qu'elle s'était ruinée
+    v.12    ki hishḥīth kol-basar           car tout bāsāř avait ruiné sa voie
+    v.13    hinənī mashḥīthām               me voici les ruinant
 
 Quatre emplois, un seul mot, et ==le passage entier tient dessus==.
 
-Suis la grammaire, elle raconte l'histoire à elle seule. La Terre subit d'abord : elle *est ruinée*, et par personne — la forme est celle d'une chose qui se défait toute seule. Puis on apprend qui : tout **basar** ==a ruiné sa voie==, c'est-à-dire a cessé de tenir le chemin qui était le sien. Enfin **ʾElohim** parle, et il emploie ==le même verbe pour ce qu'il va faire==.
+Suis la grammaire, elle raconte l'histoire à elle seule. La Terre subit d'abord : elle *est ruinée*, et par personne — la forme est celle d'une chose qui se défait toute seule. Puis on apprend qui : tout **bāsāř** ==a ruiné sa voie==, c'est-à-dire a cessé de tenir le chemin qui était le sien. Enfin **ʾĔlohīm** parle, et il emploie ==le même verbe pour ce qu'il va faire==.
 
 Il n'invente donc aucune sanction. ==Il achève un verbe déjà en cours.== Ce qui est fait à la Terre est exactement ce que la Terre se faisait — et la seule chose qui change, c'est qu'il y a désormais quelqu'un pour le mener à son terme. Il n'y a ici ni faute ni dette : ==il y a une chose qui ne tient plus sa fonction, et un terme posé sur elle==.
 
@@ -31,19 +33,19 @@ Il n'invente donc aucune sanction. ==Il achève un verbe déjà en cours.== Ce q
 
 Relève ses seize emplois de *Genèse* 1-19, et regarde où ils tombent :
 
-    Genèse 6       cinq       le mabbul
+    Genèse 6       cinq       le mabbūl
     Genèse 9       deux       la promesse de ne plus recommencer
-    Genèse 13      un         avant que YHWH ne ruine Sedom
-    Genèse 18      quatre     l'intercession de ʾAvraham
+    Genèse 13      un         avant que YHWH ne ruine Sədom
+    Genèse 18      quatre     l'intercession de ʾAvřāhām
     Genèse 19      quatre     les deux envoyés dans la ville
 
-==Deux lieux, et aucun autre.== Les eaux, et [[Sedom]]. Ce verbe n'a pas d'autre emploi dans toute cette étendue : le corpus ne s'en sert pas pour un objet cassé, pour une récolte perdue, pour une ville prise à la guerre. Il le réserve à ==ce qui cesse d'être tenable==.
+==Deux lieux, et aucun autre.== Les eaux, et [[Sedom|Sədom]]. Ce verbe n'a pas d'autre emploi dans toute cette étendue : le corpus ne s'en sert pas pour un objet cassé, pour une récolte perdue, pour une ville prise à la guerre. Il le réserve à ==ce qui cesse d'être tenable==.
 
-Et c'est par ce mot que la **Berit** de *Genèse* 9 est formulée : ce qui est promis n'est pas décrit positivement, c'est ==la non-répétition de ce verbe==. « *Loʾ yihyeh ʿod mabbul le-shaḥet ha-ʾarets* ».
+Et c'est par ce mot que la **Bəřīth** de *Genèse* 9 est formulée : ce qui est promis n'est pas décrit positivement, c'est ==la non-répétition de ce verbe==. « *Loʾ yihyèh ʿōd mabbūl lə-shaḥéth hā-ʾāřèts* ».
 
-## Ce qu'[[ʾAvraham]] demande
+## Ce qu'[[ʾAvřāhām]] demande
 
-Les quatre emplois de *Genèse* 18 sont dans sa bouche et dans celle de **YHWH** : *ha-tashḥit* — ==ruineras-tu== ? — puis, trois fois, *loʾ ʾashḥit* — ==je ne ruinerai pas==. Il faut le remarquer : [[ʾAvraham]] ==reprend le verbe de son interlocuteur== plutôt que d'en proposer un autre. Il ne plaide pas sur un autre terrain, il ne demande pas de la douceur à la place de la ruine. Il discute ==dans les termes mêmes du **mishpat**==, et sa question porte sur le compte, non sur le principe.
+Les quatre emplois de *Genèse* 18 sont dans sa bouche et dans celle de **YHWH** : *hă-thashḥīth* — ==ruineras-tu== ? — puis, trois fois, *loʾ ʾashḥīth* — ==je ne ruinerai pas==. Il faut le remarquer : [[ʾAvřāhām]] ==reprend le verbe de son interlocuteur== plutôt que d'en proposer un autre. Il ne plaide pas sur un autre terrain, il ne demande pas de la douceur à la place de la ruine. Il discute ==dans les termes mêmes du **mishpāt**==, et sa question porte sur le compte, non sur le principe.
 
 ## Ce sur quoi cette fiche repose
 
@@ -51,8 +53,8 @@ Les 16 emplois de *Genèse* 1-19, relevés sur le témoin, avec leur forme gramm
 
 ## Formes
 
-wa-tishshaḥet ha-ʾaretz · we-hinneh nishḥatah · hishḥit · mashḥitam · mashḥitim ʾanaḥnu · le-shaḥet · lifnei shaḥet YHWH · loʾ ʾashḥit · ha-tashḥit
+wa-tishshaḥet ha-ʾaretz · we-hinneh nishḥatah · hishḥit · mashḥitam · mashḥitim ʾanaḥnu · le-shaḥet · lifnei shaḥet YHWH · loʾ ʾashḥit · ha-tashḥit · lifné shaḥéth YHWH
 
 ## Source
 
-7843 · שָׁחַת
+7843 · שָׁחַת

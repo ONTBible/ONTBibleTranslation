@@ -1,35 +1,39 @@
-# Perizzi
+# Pəřizzī
 
 ## Prononciation
 
-*Pe-riz-ZI* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*pe-řiz-ZI* — on appuie sur *ZI*.
 
-## Le shem
+- *pe* : un *e* très bref, presque avalé.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *zz* : on reste un instant sur la lettre.
 
-(*Perizzi* / הַפְּרִזִּי) — d'une racine qui dit ==le hameau ouvert==, le village sans murailles. Le **shem** désigne peut-être moins un peuple qu'==un mode d'habitation== : ceux qui vivent hors des villes fortifiées.
+## Le shém
+
+(*Pəřizzī* / הַפְּרִזִּי) — d'une racine qui dit ==le hameau ouvert==, le village sans murailles. Le **shém** désigne peut-être moins un peuple qu'==un mode d'habitation== : ceux qui vivent hors des villes fortifiées.
 
 ## Ce que le corpus en fait
 
-Il paraît toujours ==avec le Kenaʿani==, dans une formule qui revient : « *le Kenaʿani et le Perizzi habitaient alors dans le pays* ». Le texte l'emploie au moment où les bergers d'[[ʾAvraham]] et ceux de [[Lot]] se disputent — et cette précision change la scène. Le *riv* entre les deux maisons se passe ==sous les yeux de ceux qui habitent déjà là==.
+Il paraît toujours ==avec le Kənaʿănī==, dans une formule qui revient : « *le Kənaʿănī et le Pəřizzī habitaient alors dans le pays* ». Le texte l'emploie au moment où les bergers d'[[ʾAvřāhām]] et ceux de [[Lōt]] se disputent — et cette précision change la scène. Le *řīv* entre les deux maisons se passe ==sous les yeux de ceux qui habitent déjà là==.
 
-C'est pour cela qu'[[ʾAvraham]] propose la séparation : « *qu'il n'y ait pas de dispute entre moi et toi, car nous sommes des **ʾish** frères* ». La présence des habitants ==rend la querelle publique==, et il y a une **kavod** à préserver.
+C'est pour cela qu'[[ʾAvřāhām]] propose la séparation : « *qu'il n'y ait pas de dispute entre moi et toi, car nous sommes des **ʾīsh** frères* ». La présence des habitants ==rend la querelle publique==, et il y a une **kāvōd** à préserver.
 
 Le corpus ne le dit pas. Il place la formule dans la phrase, et laisse le lecteur voir qui regarde.
 
 ## Voir aussi
 
-Avec qui il paraît : [[Kenaʿani]], dans la formule des habitants du pays.
+Avec qui il paraît : [[Kenaʿani|Kənaʿănī]], dans la formule des habitants du pays.
 
-Ce qu'il éclaire : le *riv* entre les bergers d'[[ʾAvraham]] et de [[Lot]].
+Ce qu'il éclaire : le *řīv* entre les bergers d'[[ʾAvřāhām]] et de [[Lōt]].
 
 ## Source
 
 6522 · פְּרִזִּי
 
 ==Forme dérivée, et non attestée.== Le témoin n'écrit ce gentilé
-==qu'à l'article== — `הַפְּרִזִּי` à *Bereshit 13:7* et partout ailleurs. La forme de
+==qu'à l'article== — `הַפְּרִזִּי` à *Bə-řéʾshīth 13:7* et partout ailleurs. La forme de
 dictionnaire est donc ==reconstruite==, non relevée, et la fiche le déclare
-plutôt que de le taire. Le précédent est celui de **ḥuqqah**, dont aucun
+plutôt que de le taire. Le précédent est celui de **ḥuqqāh**, dont aucun
 verset ne porte la forme de base.
 
 ==Ce qui a été ôté, et selon quelle règle.== L'article hébreu redouble la

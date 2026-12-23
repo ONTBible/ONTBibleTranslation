@@ -1,20 +1,20 @@
 # La gémination s'écrit quand elle sépare — `yamim` les jours, `yammim` les mers
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La gémination s'écrit quand elle sépare — `yamim` les jours, `yammim` les mers », partie 2. Empreinte de la section : `136b42f7291d8e9e`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La gémination s'écrit quand elle sépare — `yamim` les jours, `yammim` les mers », partie 2. Empreinte de la section : `9ea580264873bad4`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Le garde-fou, et il décide de presque tout le reste.** ==On écrit la gémination
 qui appartient au mot ; on n'écrit pas celle qu'un article ou une préposition
 attachée produit.==
 
-L'article hébreu se colle au mot et ==redouble sa première consonne==. הַיָּמִים
+L'article hébreu se colle au mot et ==redouble sa première consonne==. הַיָּמִים
 n'est pas un autre mot que יָמִים : c'est le même, avec son article. Doubler
 ce redoublement-là ferait de *Divrei Hayamim* un *Divrei Hayyamim*, et de
 `hamayim` un `hammayim`. ==Le corpus ne le fait pas==, et il a raison : ce n'est
 pas le mot qui a changé, c'est ce qu'on lui a mis devant.
 
     יָמִים       yamim        le mot
-    הַיָּמִים     hayamim      le même, avec son article
-    יַמִּים      yammim       un autre mot
+    הַיָּמִים     hayamim      le même, avec son article
+    יַמִּים      yammim       un autre mot
 
 **Ce que la décision coûte, mesuré.** ==Une occurrence==, dans un brouillon :
 *Bereshit* 1, v.10. Les quatre autres `yamim` du corpus sont tous des jours —

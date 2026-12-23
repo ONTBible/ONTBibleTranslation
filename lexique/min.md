@@ -4,17 +4,12 @@
 
 *MIN* — une seule syllabe.
 
-Aucune lettre difficile : `m`, `i` de « lit », `n`.
-
-==Et pourtant c'est là que le francophone se trompe le plus sûrement.== En
-français, `in` note la voyelle nasale de « lin », et le mot devient « main ».
-==Il n'y a aucune nasale en hébreu.== On dit *mi* — un `i` net, comme dans
-« mime » — puis ==un `n` détaché==, langue contre les dents. Deux gestes, pas un.
+- *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
 ## Ce que le mot dit
 
-*Min* (מִין) désigne l'espèce. La formule qui le porte dans le corpus est
-toujours la même : ==*le-mino*, « selon son *min* »==.
+*Mīn* (מִין) désigne l'espèce. La formule qui le porte dans le corpus est
+toujours la même : ==*lə-mīnō*, « selon son *min* »==.
 
 Il faut résister à la première impression. Ce n'est ==pas un mot de biologie==.
 Il n'y a ici ni classification, ni arbre du vivant, ni question sur ce qui
@@ -43,8 +38,8 @@ L'espèce moderne est ==constatée== : on observe, on compare, on découvre apr�
 coup quelles populations se reproduisent entre elles. C'est ==une conclusion==.
 
 Le *min* est ==assigné==. Il appartient à la famille des gestes de séparation qui
-tiennent tout le récit d'ouverture : **ʾElohim** *badal* — il sépare — la Lumière
-d'avec les Ténèbres, les eaux d'avec les eaux. La **binah**, le discernement, est
+tiennent tout le récit d'ouverture : **ʾĔlohīm** *bādal* — il sépare — la Lumière
+d'avec les Ténèbres, les eaux d'avec les eaux. La **bīnāh**, le discernement, est
 très précisément ==la capacité de tracer entre==. Le *min* est ==une de ces
 frontières==, posée, non trouvée.
 
@@ -56,13 +51,13 @@ seulement l'animal.
 ## Ce que le coffre emporte
 
 La formule reparaît au moment le plus improbable du corpus. Dans les consignes du
-coffre, en *Bereshit* 6, elle est répétée ==trois fois dans un seul verset== :
-les créatures ailées *le-mino*, les grands quadrupèdes *le-mino*, les rampants
-*le-mino*. Voyez ce que cela veut dire. Les eaux vont recouvrir ce que la séparation avait
+coffre, en *Bə-řéʾshīth* 6, elle est répétée ==trois fois dans un seul verset== :
+les créatures ailées *lə-mīnō*, les grands quadrupèdes *lə-mīnō*, les rampants
+*lə-mīnō*. Voyez ce que cela veut dire. Les eaux vont recouvrir ce que la séparation avait
 dégagé ; tout ce qui a été distingué va être ==remêlé==. Et ce que le coffre
 emporte avec les bêtes, c'est ==la formule intacte==.
 
-Le **mabbul** lève des limites — celle d'en haut, celle d'en bas. ==Il ne lève
+Le **mabbūl** lève des limites — celle d'en haut, celle d'en bas. ==Il ne lève
 pas celle-ci.== Ce qui a été séparé le reste, et rien ne se remêle de ce côté-là ;
 c'est à cette condition qu'un monde peut être reposé après.
 
@@ -70,11 +65,11 @@ c'est à cette condition qu'un monde peut être reposé après.
 
 Il faut dire ce qui arrive alors, et il faut le dire avec précaution.
 
-*Bereshit* 6 raconte un franchissement : des fils d'**ʾElohim** prennent des
-filles de l'**ʾAdam**, et de ce croisement paraît quelque chose. ==Le corpus n'emploie pas le mot *min* dans ce passage==, et c'est justement ce
+*Bə-řéʾshīth* 6 raconte un franchissement : des fils d'**ʾĔlohīm** prennent des
+filles de l'**ʾĀdām**, et de ce croisement paraît quelque chose. ==Le corpus n'emploie pas le mot *min* dans ce passage==, et c'est justement ce
 qu'il faut remarquer. Ce qui en sort n'est ==pas nommé « selon son espèce »==,
 parce qu'il n'y a aucune espèce à laquelle le rapporter. Le texte doit forger
-d'autres noms — **nefilim**, **gibborim** —, des noms d'êtres ==que rien ne
+d'autres noms — **nəfīlīm**, **gibbořīm** —, des noms d'êtres ==que rien ne
 range==.
 
 C'est le seul commentaire que le texte autorise, et la fiche s'y tient : ==là où
@@ -87,23 +82,22 @@ de l'ONT, et ==il n'y a aucun rapport entre eux==.
 
 - מִין — *mem, yod, noun* : l'espèce, celui de cette fiche.
 - מִן — *mem, noun*, ==sans le yod== : la préposition « depuis, hors de »,
-  celle qui dit *min-ha-ʾadamah*, « hors du sol ».
+  celle qui dit *min-hā-ʾădāmāh*, « hors du sol ».
 
 L'hébreu ne les a jamais confondus — ==c'est notre alphabet qui les rapproche==.
 Quand le mot paraît seul, ==c'est presque toujours la préposition== ; le *min* de
-l'espèce vient, lui, avec ce qui le rattache à quelqu'un : *le-mino*, *le-minah*,
-*le-minehem*.
+l'espèce vient, lui, avec ce qui le rattache à quelqu'un : *lə-mīnō*, *lə-mīnāh*,
+*lə-mīnéhèm*.
 
 ## Ce sur quoi cette fiche repose
 
-*Bereshit* 1, où la formule scande le troisième et le cinquième jour, et
-*Bereshit* 6, où elle entre dans le coffre. Le §3.3 de la référence pour les
-catégories du vivant. *Vayiqra* reprendra le mot pour les bêtes **tahor** et
-**loʾ tahor** : la fiche devra alors être reprise.
+*Bə-řéʾshīth* 1, où la formule scande le troisième et le cinquième jour, et
+*Bə-řéʾshīth* 6, où elle entre dans le coffre. *Wa-yiqřāʾ* reprendra le mot pour les bêtes **tāhōř** et
+**loʾ tāhōř** : la fiche devra alors être reprise.
 
 ## Formes
 
-le-mino · le-minah · le-minehem · le-minehu
+le-mino · le-minah · le-minehem · le-minehu · le-mi-Noʾ
 
 ## Source
 

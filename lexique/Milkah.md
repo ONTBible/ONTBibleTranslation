@@ -1,24 +1,24 @@
-# Milkah
+# Milkāh
 
 ## Prononciation
 
-*Mil-KA* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*mil-KA* — on appuie sur *KA*.
 
-Le *h* final est un ==he==, et il ==ne se prononce pas== : c'est une lettre-support, qui porte la voyelle sans ajouter de son. On dit *Mil-KA*. ==Ne pas l'aspirer== — et ne pas le confondre avec le he initial de *hineni*, qui s'entend, lui.
+- *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shem
+## Le shém
 
-(*Milkah* / מִלְכָּה) — de *melekh*, le roi : ==la reine==.
+(*Milkāh* / מִלְכָּה) — de *mèlèkh*, le roi : ==la reine==.
 
 ## Ce que le corpus en fait
 
-Fille de [[Haran]], elle épouse [[Naḥor]] son oncle — et le corpus le note sans commentaire, comme il note les mariages de cette époque. Elle reste en Mésopotamie quand [[Teraḥ]] part, et c'est d'elle que descendra Rivqah. ==La branche qui demeure porte une reine dans son nom==, et c'est chez elle qu'on reviendra chercher une **ʾishshah** pour le fils de la promesse.
+Fille de [[Hāřān]], elle épouse [[Nāḥōř]] son oncle — et le corpus le note sans commentaire, comme il note les mariages de cette époque. Elle reste en Mésopotamie quand [[Tèřaḥ]] part, et c'est d'elle que descendra Řivqāh. ==La branche qui demeure porte une reine dans son nom==, et c'est chez elle qu'on reviendra chercher une **ʾishshāh** pour le fils de la promesse.
 
 Le texte ne lui prête aucune parole. Elle est nommée, mariée, et sa descendance compte — ce qui, dans une généalogie, est déjà beaucoup.
 
 ## Voir aussi
 
-Sa maison : [[Haran]] son père, [[Naḥor]] son **ʾish**, [[Lot]] et [[Yiskah]] ses frère et sœur.
+Sa maison : [[Hāřān]] son père, [[Nāḥōř]] son **ʾīsh**, [[Lōt]] et [[Yiskāh]] ses frère et sœur.
 
 ## Source
 

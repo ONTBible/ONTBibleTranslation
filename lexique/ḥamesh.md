@@ -1,32 +1,29 @@
-# ḥamesh
+# ḥāmésh
 
 ## Prononciation
 
-*ḥa-MESH* — deux syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*ḥa-MÉSH* — on appuie sur *MÉSH*.
 
-Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
-
-Le *sh* final, lui, ==est== le « ch » de « chat » — c'est un ==shin==. Le mot porte donc les deux gestes, et il faut les tenir séparés : gorge au début, langue à la fin.
-
-La faute probable est de dire les deux à l'avant, comme dans « chamèche ».
+- *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
+- *sh* : le « ch » de « chat ».
 
 ## Cinq a deux formes, et il choisit à l'envers
 
 C'est ici que l'hébreu fait quelque chose qu'aucune langue européenne ne fait, et qu'un lecteur français ne devinera jamais seul. Le nombre a deux formes :
 
-    ḥamesh      חָמֵשׁ       la forme nue
+    ḥāmésh      חָמֵשׁ       la forme nue
     ḥamishah    חֲמִשָּׁה     la forme en -ah
 
-En hébreu, une finale ==-ah== est la marque ordinaire du féminin. On attendrait donc que *ḥamishshah* compte des choses féminines et *ḥamesh* des choses masculines. ==C'est exactement l'inverse.== *Bereshit* donne les deux, à quelques pages l'une de l'autre :
+En hébreu, une finale ==-ah== est la marque ordinaire du féminin. On attendrait donc que *ḥămishshāh* compte des choses féminines et *ḥāmésh* des choses masculines. ==C'est exactement l'inverse.== *Bə-řéʾshīth* donne les deux, à quelques pages l'une de l'autre :
 
-- *==ḥamesh== shanim* — cinq ans. *Shanah*, l'année, est ==un nom féminin==, et le nombre est ==nu== ;
-- *==ḥamishah== ʾanashim* — cinq **ʾanashim**. Le nom est ==masculin==, et le nombre porte ==le -ah==.
+- *==ḥāmésh== shānīm* — cinq ans. *Shānāh*, l'année, est ==un nom féminin==, et le nombre est ==nu== ;
+- *==ḥamishah== ʾănāshīm* — cinq **ʾănāshīm**. Le nom est ==masculin==, et le nombre porte ==le -ah==.
 
 Croisé, dans les deux sens.
 
 ## Jusqu'où va ce croisement
 
-Relevé sur tout le corpus, forme par forme : ==il vaut de trois à dix==, et là seulement. Un et deux s'accordent ==normalement== — *ʾeḥad* avec un masculin, *ʾaḥat* avec un féminin ; *shenayim* avec un masculin, *shtayim* avec un féminin. Cent n'a ==pas de genre du tout== et va avec n'importe quoi. Il y a donc une fenêtre, de trois à dix, où la langue inverse — et de part et d'autre, elle se tient droite.
+Relevé sur tout le corpus, forme par forme : ==il vaut de trois à dix==, et là seulement. Un et deux s'accordent ==normalement== — *ʾèḥād* avec un masculin, *ʾaḥath* avec un féminin ; *shənayim* avec un masculin, *shtayim* avec un féminin. Cent n'a ==pas de genre du tout== et va avec n'importe quoi. Il y a donc une fenêtre, de trois à dix, où la langue inverse — et de part et d'autre, elle se tient droite.
 
 ## Ce qu'on ne sait pas
 
@@ -34,7 +31,7 @@ Relevé sur tout le corpus, forme par forme : ==il vaut de trois à dix==, et l�
 
 ## L'état construit
 
-*ḥameshet* — « les cinq de ». C'est la forme que prend *ḥamishshah* quand le nombre s'accroche directement à ce qu'il compte.
+*ḥăméshèth* — « les cinq de ». C'est la forme que prend *ḥămishshāh* quand le nombre s'accroche directement à ce qu'il compte.
 
 ## Formes
 

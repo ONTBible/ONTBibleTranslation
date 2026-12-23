@@ -1,16 +1,18 @@
-# Ḥatsarmawet
+# Ḥătsařmāwèth
 
 ## Prononciation
 
-*Ḥa-tsar-ma-WET* — quatre syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*ḥa-tsař-MA-wèth* — on appuie sur *MA*.
 
-Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, qui se fait avec la langue à l'avant.
+- *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
+- *ts* : d'un seul geste, comme dans « tsar ».
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *w* : le *w* de « week-end », lèvres arrondies.
+- *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-Le *ts* est un ==tsade== : d'un seul geste, comme dans « tsar ».
+## Le shém
 
-## Le shem
-
-(*Ḥatsarmawet* / חֲצַרְמָוֶת). Littéralement ==la cour de la mort== — *hatser*, l'enclos ou la cour, et *mavet*, la mort. Le **shem** est ==saisissant==, et le corpus ne l'explique pas.
+(*Ḥătsařmāwèth* / חֲצַרְמָוֶת). Littéralement ==la cour de la mort== — *hatser*, l'enclos ou la cour, et *māwèth*, la mort. Le **shém** est ==saisissant==, et le corpus ne l'explique pas.
 
 ## Ce que le corpus en fait
 
@@ -20,7 +22,7 @@ On relèvera seulement ceci : dans une liste de treize noms qui disent la mesure
 
 ## Voir aussi
 
-Sa maison : [[Yoqtan]] son père, [[ʿEver]] son grand-père ; ses douze frères peuplent la péninsule arabique.
+Sa maison : [[Yoqtān]] son père, [[ʿÉvèř]] son grand-père ; ses douze frères peuplent la péninsule arabique.
 
 ## Source
 

@@ -1,32 +1,32 @@
-# Yishmaʿeʾl
+# Yishmāʿéʾl
 
 ## Prononciation
 
-*Yish-ma-ʿEʾL* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*yish-ma-ʿÉL* — on appuie sur *ʿÉL*.
 
-Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
+- *sh* : le « ch » de « chat ».
+- *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
+- *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syllabe==, comme dans « ah ! ah ! » prononcé nettement.
+## Le shém
 
-## Le shem
-
-De *shamaʿ* (*shamaʿ* / שָׁמַע) — ==entendre== — et d'==**ʾEl**==. ==**ʾEl** entend==, ou ==**ʾEl** a entendu==. C'est un **shem** théophore, et il est donné avant la naissance : ==l'existence même de cet enfant dira un acte de **YHWH**==.
+De *shāmaʿ* (*shāmaʿ* / שָׁמַע) — ==entendre== — et d'==**ʾÉl**==. ==**ʾÉl** entend==, ou ==**ʾÉl** a entendu==. C'est un **shém** théophore, et il est donné avant la naissance : ==l'existence même de cet enfant dira un acte de **YHWH**==.
 
 ## Ce que le corpus en fait
 
-Le nom est prononcé par le **malʾakh**, dans le désert, à une [[Hagar]] en fuite : « *tu appelleras son **shem** ==Yishmaʿeʾl==, car **YHWH** a entendu ton affliction* ». Regardez ce que ça pose. Ce n'est pas la mère qui nomme, comme [[Ḥawwah]] le fit pour [[Qayin]]. C'est ==l'envoyé==, et il explique le nom par ==ce que **YHWH** a déjà fait==.
+Le nom est prononcé par le **malʾākh**, dans le désert, à une [[Hāgāř]] en fuite : « *tu appelleras son **shém** ==Yishmāʿéʾl==, car **YHWH** a entendu ton affliction* ». Regardez ce que ça pose. Ce n'est pas la mère qui nomme, comme [[Ḥawwāh]] le fit pour [[Qayin]]. C'est ==l'envoyé==, et il explique le nom par ==ce que **YHWH** a déjà fait==.
 
-Et ce qu'il a entendu, c'est ==l'affliction d'une **shifḥah** égyptienne sans droits==. Le **shem** garde donc, pour toujours, ==le cri de celle qui n'avait personne==.
+Et ce qu'il a entendu, c'est ==l'affliction d'une **shifḥāh** égyptienne sans droits==. Le **shém** garde donc, pour toujours, ==le cri de celle qui n'avait personne==.
 
-Le **malʾakh** annonce aussi ce qu'il sera : ==un onagre d'homme==, sa main contre tous et la main de tous contre lui, et il demeurera ==en face de tous ses frères==. Le corpus ne le condamne pas — il décrit une liberté rétive, et il la place en face, non à l'écart.
+Le **malʾākh** annonce aussi ce qu'il sera : ==un onagre d'homme==, sa main contre tous et la main de tous contre lui, et il demeurera ==en face de tous ses frères==. Le corpus ne le condamne pas — il décrit une liberté rétive, et il la place en face, non à l'écart.
 
-[[ʾAvraham]] le circoncira à treize ans, dans la même journée que lui-même.
+[[ʾAvřāhām]] le circoncira à treize ans, dans la même journée que lui-même.
 
 ## Voir aussi
 
-Sa maison : [[Hagar]] sa mère, [[ʾAvraham]] son père, [[Sarai]] la maîtresse de sa mère, [[Yitsḥaq]] son frère.
+Sa maison : [[Hāgāř]] sa mère, [[ʾAvřāhām]] son père, [[Sarai|Sāřay]] la maîtresse de sa mère, [[Yitsḥāq]] son frère.
 
-Où il est nommé : près du puits de [[Beʾer-laḥai-roʾi]], dans le désert de [[Shur]].
+Où il est nommé : près du puits de [[Beʾer-laḥai-roʾi|Bəʾéř laḥay řoʾī]], dans le désert de [[Shūř]].
 
 ## Source
 

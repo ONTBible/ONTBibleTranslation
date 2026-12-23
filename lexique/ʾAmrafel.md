@@ -1,21 +1,25 @@
-# ʾAmrafel
+# ʾAmřāfèl
 
 ## Prononciation
 
-*Am-ra-FEL* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*ʾam-řa-FÈL* — on appuie sur *FÈL*.
 
-## Le shem
+- *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
+- *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-(*ʾAmrafel* / אַמְרָפֶל) — roi de [[Shinʿar]]. L'étymologie n'est pas assurée et le corpus ne la propose pas.
+## Le shém
+
+(*ʾAmřāfèl* / אַמְרָפֶל) — roi de [[Shinʿāř]]. L'étymologie n'est pas assurée et le corpus ne la propose pas.
 
 ## Ce que le corpus en fait
 
-Il ouvre la liste des quatre rois, ==et il vient de la plaine== — celle de [[Bavel]], celle où le premier *mamlakhah* avait commencé avec [[Nimrod]]. Le corpus ne fait pas le lien explicitement. Mais un lecteur qui vient de *Bereshit* 10 et 11 entend ce que le nom du pays porte : ==la coalition qui descend sur la plaine du [[Yarden]] part de là où l'on avait voulu bâtir une tour==.
+Il ouvre la liste des quatre rois, ==et il vient de la plaine== — celle de [[Bāvèl]], celle où le premier *mamlākhāh* avait commencé avec [[Nimřod]]. Le corpus ne fait pas le lien explicitement. Mais un lecteur qui vient de *Bə-řéʾshīth* 10 et 11 entend ce que le nom du pays porte : ==la coalition qui descend sur la plaine du [[Yařdén]] part de là où l'on avait voulu bâtir une tour==.
 
 ## Voir aussi
 
-Les quatre rois de la coalition : [[ʾAmrafel]], [[ʾAryokh]], [[Kedorlaʿomer]], [[Tidʿal]].
-Les cinq rois révoltés : [[Beraʿ]], [[Birshaʿ]], [[Shinʾav]], [[Shemʾever]], et le roi de [[Belaʿ]].
+Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
+Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
 
 ## Source
 

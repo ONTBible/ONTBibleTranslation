@@ -1,28 +1,29 @@
-# Kenaʿani
+# Kənaʿănī
 
 ## Prononciation
 
-*Ke-na-ʿa-NI* — quatre syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*ke-na-ʿa-NI* — on appuie sur *NI*.
 
-Le *'* est un ==alef ou ayin== : un petit arrêt de la glotte qui ==coupe la syllabe==, comme dans « ah ! ah ! » prononcé nettement.
+- *ke* : un *e* très bref, presque avalé.
+- *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shem
+## Le shém
 
-(*Kenaʿani* / הַכְּנַעֲנִי) — ==le Kenaʿani==, l'habitant de [[Kenaʿan]] : l'ethnonyme tiré du **shem** du pays.
+(*Kənaʿănī* / הַכְּנַעֲנִי) — ==le Kənaʿănī==, l'habitant de [[Kenaʿan|Kənaʿan]] : l'ethnonyme tiré du **shém** du pays.
 
 ## Ce que le corpus en fait
 
-Le texte l'emploie pour dire ==un mouvement==, et le verbe est précis. Après l'énumération des onze peuples, il écrit que ==les clans des Kenaʿani se dispersèrent== — *wa-yafoutsu*, de *puts* : s'éparpiller, essaimer.
+Le texte l'emploie pour dire ==un mouvement==, et le verbe est précis. Après l'énumération des onze peuples, il écrit que ==les clans des Kənaʿănī se dispersèrent== — *wa-yāfutsū*, de *puts* : s'éparpiller, essaimer.
 
-C'est le même verbe qui décrira la dispersion depuis [[Bavel]] au chapitre suivant. Mais ici il n'a ==aucune charge de jugement== : c'est simplement ==l'essaimage d'un peuple sur son territoire==, la façon dont des clans occupent une terre.
+C'est le même verbe qui décrira la dispersion depuis [[Bāvèl]] au chapitre suivant. Mais ici il n'a ==aucune charge de jugement== : c'est simplement ==l'essaimage d'un peuple sur son territoire==, la façon dont des clans occupent une terre.
 
-Et dans la suite du corpus, ==le Kenaʿani== devient une formule fixe : « *le Kenaʿani était alors dans le pays* ». Le texte la répète pour rappeler, chaque fois qu'[[ʾAvraham]] traverse, que ==la terre promise est habitée==.
+Et dans la suite du corpus, ==le Kənaʿănī== devient une formule fixe : « *le Kənaʿănī était alors dans le pays* ». Le texte la répète pour rappeler, chaque fois qu'[[ʾAvřāhām]] traverse, que ==la terre promise est habitée==.
 
 ## Voir aussi
 
-Le pays dont il est l'habitant : [[Kenaʿan]], et les onze peuples de sa liste.
+Le pays dont il est l'habitant : [[Kenaʿan|Kənaʿan]], et les onze peuples de sa liste.
 
-Où le corpus le reprend : la formule « *le Kenaʿani était alors dans le pays* », tout au long du cycle d'[[ʾAvraham]].
+Où le corpus le reprend : la formule « *le Kənaʿănī était alors dans le pays* », tout au long du cycle d'[[ʾAvřāhām]].
 
 ## Source
 

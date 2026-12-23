@@ -153,6 +153,13 @@ jobs:
           cd ONTBibleTranslation
           python3 knowledge/banc-recherche.py
 
+      # Un « (§2.12) » lu dans l'app ne dit rien à personne : c'est un numéro de
+      # notre document de référence. Gloire, 23 décembre 2026.
+      - name: Aucun lecteur ne voit nos règles internes
+        run: |
+          cd ONTBibleTranslation
+          python3 scripts/verifier-les-textes-lus.py
+
       # Une valeur recopiée qu'aucun contrôle ne rapproche de sa source finit
       # toujours par diverger. Ce pas la rapproche.
       - name: La propagation suit ce que le pipeline lit

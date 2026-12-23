@@ -1,32 +1,34 @@
-# ʾAshkenaz
+# ʾAshkənaz
 
 ## Prononciation
 
-*Ash-ke-NAZ* — trois syllabes, accent sur la dernière, ==qui est la règle générale== (§2.12).
+*ʾash-ke-NAZ* — on appuie sur *NAZ*.
 
-Le *sh* est un ==shin== : c'est le « ch » de « chat » — ==dans l'ONT, c'est *sh* qui porte ce son, jamais *ch*==.
+- *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
+- *sh* : le « ch » de « chat ».
+- *ke* : un *e* très bref, presque avalé.
 
-## Le shem
+## Le shém
 
-(*ʾAshkenaz* / אַשְׁכְּנַז) désigne ==les peuples des steppes au septentrion de la mer Noire== — les *Ashkuza* que les textes assyriens nomment, cavaliers redoutés.
+(*ʾAshkənaz* / אַשְׁכְּנַז) désigne ==les peuples des steppes au septentrion de la mer Noire== — les *Ashkuza* que les textes assyriens nomment, cavaliers redoutés.
 
-Un mot pour qui le lit aujourd'hui : ce **shem** sera repris au Moyen Âge pour désigner les communautés juives d'Europe centrale et orientale. ==Cet emploi n'est pas celui du corpus==, et il ne faut pas le projeter ici. Dans *Bereshit* 10, il est un peuple de cavaliers, et rien d'autre.
+Un mot pour qui le lit aujourd'hui : ce **shém** sera repris au Moyen Âge pour désigner les communautés juives d'Europe centrale et orientale. ==Cet emploi n'est pas celui du corpus==, et il ne faut pas le projeter ici. Dans *Bə-řéʾshīth* 10, il est un peuple de cavaliers, et rien d'autre.
 
-## Convoqué contre Bavel
+## Convoqué contre Bāvèl
 
-Il revient dans les *Neviʾim* avec une fonction précise.
+Il revient dans les *Nəvīʾīm* avec une fonction précise.
 
-*Jérémie* 51:27 le convoque ==avec [[ʾArarat]] et Mini contre [[Bavel]]==. Trois puissances du septentrion appelées à monter contre l'empire — et le prophète les nomme comme on nomme des instruments. C'est le même motif que pour [[Madai]] : ==une lignée de [[Yafet]] exécute un **mishpat** prononcé depuis la lignée de [[Shem-fils-de-Noaḥ]]==. Les peuples de la carte deviennent les mains d'un jugement qu'ils n'ont pas prononcé.
+*Jérémie* 51:27 le convoque ==avec [[ʾĂřāřāt]] et Mini contre [[Bāvèl]]==. Trois puissances du septentrion appelées à monter contre l'empire — et le prophète les nomme comme on nomme des instruments. C'est le même motif que pour [[Madai|Māday]] : ==une lignée de [[Yafet|Yèfèth]] exécute un **mishpāt** prononcé depuis la lignée de [[Shem-fils-de-Noaḥ|Shém]]==. Les peuples de la carte deviennent les mains d'un jugement qu'ils n'ont pas prononcé.
 
 ## Voir aussi
 
-Sa maison : [[Gomer]] son père, [[Yafet]] son grand-père ; ses frères [[Rifat]] et [[Togarmah]].
+Sa maison : [[Gomèř]] son père, [[Yafet|Yèfèth]] son grand-père ; ses frères [[Rifat|Řīfath]] et [[Togařmāh]].
 
-Ceux avec qui il monte : [[ʾArarat]], contre [[Bavel]].
+Ceux avec qui il monte : [[ʾĂřāřāt]], contre [[Bāvèl]].
 
 ## Source
 
 813 · אַשְׁכְּנַז
 
 Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bereshit 10:3*.
+retrouvé à *Bə-řéʾshīth 10:3*.

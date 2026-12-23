@@ -2,9 +2,9 @@
 
 ## Prononciation
 
-*GAN* — une syllabe. Le *g* est ==toujours dur==, comme dans « gare ».
+*GAN* — une seule syllabe.
 
-La voyelle ==n'est pas nasale== : on dit *ga-n*, jamais « gan » comme dans « banc ».
+- *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
 ## Ce que le mot dit
 
@@ -16,9 +16,9 @@ Trois choses, et chacune se voit dans le récit.
 
 ==Il a une limite.== Un *gan* a des bords, donc un dedans et un dehors. On peut en être chassé, ce qui n'aurait aucun sens pour une étendue sans bornes.
 
-==Il est planté.== Le corpus dit que **YHWH** **ʾElohim** *plante* un *gan*. Ce n'est pas un lieu trouvé, c'est ==un lieu disposé==, avec une intention sur chaque chose qui s'y trouve.
+==Il est planté.== Le corpus dit que **YHWH** **ʾĔlohīm** *plante* un *gan*. Ce n'est pas un lieu trouvé, c'est ==un lieu disposé==, avec une intention sur chaque chose qui s'y trouve.
 
-==Il est confié.== L'**ʾAdam** y est placé pour le *servir* et le *garder* — deux verbes qui reviendront pour le service du sanctuaire. Il n'y est pas locataire : il y ==tient un office==.
+==Il est confié.== L'**ʾĀdām** y est placé pour le *servir* et le *garder* — deux verbes qui reviendront pour le service du sanctuaire. Il n'y est pas locataire : il y ==tient un office==.
 
 ## Pourquoi ce n'est pas un décor
 
@@ -26,7 +26,7 @@ Le mot que les traducteurs grecs ont employé, *paradeisos*, vient d'un terme pe
 
 ## Ce sur quoi cette fiche repose
 
-*Genèse* 2:8-15 et 3:23-24 ; les verbes *ʿavad* et *shamar*, dont l'emploi conjoint est celui du service sacerdotal.
+*Genèse* 2:8-15 et 3:23-24 ; les verbes *ʿāvad* et *shāmař*, dont l'emploi conjoint est celui du service sacerdotal.
 
 ## Formes
 
