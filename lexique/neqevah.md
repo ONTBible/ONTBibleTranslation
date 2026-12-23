@@ -32,7 +32,7 @@ Le récit d'ouverture dit que l'**ʾAdam** est fait **zakhar** et *neqevah*, et 
 
 ## Formes
 
-neqevah · neqevot · ha-neqevah · u-neqevah
+neqevah · neqevot · ha-neqevah · u-neqevah · nəqévāh
 
 ## Source
 

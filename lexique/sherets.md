@@ -20,6 +20,10 @@ Le corpus emploiera plus tard le même mot pour des bêtes rampantes de la terre
 
 Traduire par « reptiles » ou « petits animaux » manque tout. Ce sont des mots de zoologie, et le ==sherets== n'est pas une classe d'êtres : c'est ==une densité==.
 
+## Formes
+
+shāřətsū
+
 ## Source
 
 8318 · שֶׁרֶץ

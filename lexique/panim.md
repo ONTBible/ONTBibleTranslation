@@ -20,7 +20,7 @@ Et il dit encore le rapport entre deux personnes : *panim el panim*, face à fac
 
 ## Formes
 
-panim · panaw · pnei · penei · ʿal-pnei · mippnei · mippnei · lifnei
+panim · panaw · pnei · penei · ʿal-pnei · mippnei · mippnei · lifnei · pəné · ʿal-pəné
 
 ## Source
 

@@ -24,7 +24,7 @@ Le corpus place les luminaires *dans* le ==raqiaʿ==, comme des lampes fixées �
 
 ## Formes
 
-raqiaʿ · raqiaʿ · raqiaʿ ha-shamayim
+raqiaʿ · raqiaʿ · raqiaʿ ha-shamayim · řəqīaʿ ha-shāmayim · řəqīaʿ ha-shāmāyim
 
 ## Source
 

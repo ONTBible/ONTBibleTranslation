@@ -18,6 +18,10 @@ Ce qui rend le reste du récit lisible comme un examen. Comment l'homme **radah*
 
 Le mot reparaît une fois d'une manière saisissante : ==**ʾAdam**== engendre un fils ==selon sa demut, comme son tselem==. La formule du premier chapitre, transposée d'un homme à son fils. Ce qui se transmet n'est pas une nature — c'est ==une manière et une charge==.
 
+## Formes
+
+dəmūth
+
 ## Source
 
 1823 · דְּמוּת

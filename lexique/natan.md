@@ -20,7 +20,7 @@ Le mot travaille aussi dans le vocabulaire de la **berit** : on ==natan== une al
 
 ## Formes
 
-natan · natatti · natattah · wa-yitten · we-ʾettnah
+natan · natatti · natattah · wa-yitten · we-ʾettnah · nāthattī
 
 ## Source
 
