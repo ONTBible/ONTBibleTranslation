@@ -36,3 +36,9 @@ Vers qui : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]].
 - [« The Book of Giants », traduction de Michael Wise, Martin Abegg et Edward Cook, *The Dead Sea Scrolls: A New Translation*](https://web.archive.org/web/20250327073316/https://www.gnosis.org/library/dss/dss_book_of_giants.htm), 1996, p. 246-250. L'envoi et le vol sont dans le rouleau 4Q530, colonnes 2 et 3 ; le père, dans 6Q8.
 - [Werner Sundermann, « Giants, The Book of », *Encyclopædia Iranica*](https://web.archive.org/web/20250118065741/https://www.iranicaonline.org/articles/giants-the-book-of), volume X, 2001, p. 592-594, pour *Māhaway* chez les manichéens.
 - [James R. Davila, introduction au *Livre des Géants*, dans *Old Testament Pseudepigrapha: More Noncanonical Scriptures*, volume 2](https://web.archive.org/web/20250713024034/https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/2025-04/Davila-BauckhamExcerptGiants_0.pdf), 2025. Il remet les fragments en ordre et signale que c'est le second voyage.
+
+## Source
+
+— · מהוי
+
+Le nom est araméen. Il se lit sur les fragments de Qumrân, sans voyelles (4Q203, 4Q530). Il ne paraît dans aucun livre du texte hébreu : il n'a donc pas de numéro.

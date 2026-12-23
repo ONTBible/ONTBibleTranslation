@@ -37,3 +37,9 @@ Le livre place donc son histoire ==sur une route ordinaire, au milieu des affair
 - [*Apocalypse d'Abraham*, traduction d'Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapitre 2, pour tout le récit. Kulik écrit directement *Paddan Aram*.
 - [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page 37, note : Fandana est « *probablement* » *Paddan-ʾĂřām*.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour *Genèse* 25:20, 28:2, 31:41 et 37:25-28.
+
+## Source
+
+— · *(aucun témoin hébreu)*
+
+Le nom ne nous vient que du slavon d'église, par un grec perdu. Aucune forme hébraïque n'est attestée, et aucun numéro ne peut lui être attribué.

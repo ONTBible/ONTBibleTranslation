@@ -49,3 +49,9 @@ Ce que son chant touche : le signe posé sur [[Qayin]], et le *ḥāmās* qui re
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לֶמֶךְ. Ils disent que le sens du nom n'est que conjecture.
 - [*International Standard Bible Encyclopedia*, article « Lamech »](https://www.internationalstandardbible.com/L/lamech.html), 1915. Il propose « un jeune homme fort », avec un point d'interrogation, et note que c'est le premier homme à deux femmes dont on ait le récit.
 - [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), le grand recueil des anciens maîtres sur la Genèse : Naʿămāh, femme de Noaḥ selon l'un, une autre Naʿămāh selon ses collègues.
+
+## Source
+
+— · לֶמֶךְ
+
+Le texte hébreu donne un seul numéro au nom, 3929, et deux personnes le portent dans la même *Bə-řéʾshīth*. Aucune des deux fiches ne le prend : toucher le nom de l'une ouvrirait la fiche de l'autre.

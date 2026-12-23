@@ -30,3 +30,9 @@ Son frère : [[ʾOhyah]].
 - [Werner Sundermann, « Giants, The Book of », *Encyclopædia Iranica*](https://web.archive.org/web/20250118065741/https://www.iranicaonline.org/articles/giants-the-book-of), volume X, 2001, p. 592-594. Il rapporte que la version sogdienne donne la forme sans *h*.
 - [W. B. Henning, « The Book of the Giants », *BSOAS*, 11](https://neonvagabond.xyz/mirrors/sacred-texts/chr/giants/giants.htm), 1943. Il publie les fragments manichéens où les deux frères s'appellent « Ohya et Ahya ».
 - [Talmud de Babylone, *Niddah* 61a](https://www.sefaria.org/Niddah.61a), pour Sīḥōn et ʿŌg.
+
+## Source
+
+— · ההיה
+
+C'est la graphie de Qumrân, que porte aussi la fiche de Hahyah : *Ahyah* est la forme des manichéens, dans une autre écriture. Le nom ne paraît dans aucun livre du texte hébreu : il n'a pas de numéro.

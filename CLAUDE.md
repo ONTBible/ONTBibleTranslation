@@ -2785,10 +2785,19 @@ devant un lieu (`# Shaʾul de Tarsos`). Le fichier, lui, garde la clé.
 - ==Une personne n'a de fiche que si un lien la touche.== Un porteur que le
   corpus ne fait pas paraître n'en reçoit pas ; la fiche d'un autre peut le
   nommer en une phrase.
-- ==Un numéro de Strong ne va qu'à une seule fiche.== Le témoin numérote le
-  nom, non la personne, et le pipeline laisse inerte un mot que deux fiches
-  revendiquent. La personne que le témoin nomme le plus sous ce numéro le
-  prend ; les autres écrivent `— · <hébreu>`, et une note dit pourquoi.
+- ==Un numéro de Strong ne va qu'à une seule fiche, et seulement si elle est
+  juste partout où le lecteur touche le nom.== Le témoin numérote le nom, non la
+  personne. Quand le corpus écrit fait paraître les deux porteurs dans le texte
+  hébreu, ==aucun ne prend le numéro== : les deux écrivent `— · <hébreu>`, le nom
+  reste inerte, et une note dit pourquoi. Quand un seul y paraît, il le prend.
+  La règle donnait le numéro à celui que le témoin nomme le plus ; corrigée le
+  23 décembre 2026, après mesure : en *Genèse* 11:22-25, toucher [[Naḥor-fils-de-Serug|Nāḥōř]]
+  fils de Səřūg ouvrait la fiche de son petit-fils. Un mot inerte vaut mieux
+  qu'un mot qui envoie ailleurs (§2.5 ter).
+- ==Un nom sans témoin hébreu le dit aussi== : `— · אוהיה` pour un nom araméen
+  de Qumrân, sans voyelles comme sur le fragment ; `— · *(aucun témoin
+  hébreu)*` pour un nom qui ne nous vient que du slavon. Une forme restituée par
+  les savants s'explique dans le corps de la fiche, jamais en tête.
 - ==Un homme qui porte deux formes de son nom== n'a qu'une fiche, et les liens
   de l'autre forme s'écrivent `[[Clé|autre forme]]`.
 

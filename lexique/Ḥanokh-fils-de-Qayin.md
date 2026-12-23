@@ -44,3 +44,9 @@ Ce que sa lignée donnera : [[Yāvāl]], [[Youval|Yūvāl]], [[Tūval-Qayin]], [
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le verbe *ḥānakh* y a été compté : cinq emplois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חָנַךְ, pour les deux sens, inaugurer et former. Ils le rapprochent d'un geste arabe : frotter le palais du nouveau-né avec une datte mâchée, avant sa première tétée.
 - [*1 Maccabées* 4:36-59](https://www.biblegateway.com/passage/?search=1%20Maccabees%204%3A36-59&version=NRSVUE), dans la traduction anglaise NRSVue, pour l'autel démonté, rebâti et fêté.
+
+## Source
+
+— · חֲנוֹךְ
+
+Le texte hébreu donne un seul numéro au nom, 2585, et deux personnes le portent dans la même *Bə-řéʾshīth*. Aucune des deux fiches ne le prend : toucher le nom de l'une ouvrirait la fiche de l'autre.

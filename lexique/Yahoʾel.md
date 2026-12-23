@@ -46,3 +46,9 @@ Ce qu'il est : un **malʾākh**, un envoyé. Et le **shém**, pour ce que porter
 - [*Apocalypse d'Abraham*, traduction d'Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapitres 10 à 12 et 17. C'est lui qui rétablit *Yahoel* sous le slavon *Iaoil*.
 - [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page XXV de l'introduction et notes du chapitre 10. Ils rapprochent cet envoyé d'*Exode* 23:21, et relèvent que le chapitre 17 donne le même nom à Dieu.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour *Exode* 23:21.
+
+## Source
+
+— · *(aucun témoin hébreu)*
+
+Le nom ne nous vient que du slavon d'église, par un grec perdu. Aucune forme hébraïque n'est attestée, et aucun numéro ne peut lui être attribué. יַהוֹאֵל est une restitution des savants, d'après le slavon *Iaoil*.

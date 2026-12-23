@@ -43,3 +43,9 @@ Ce que sa parole touche : le **nāḥam**, dont c'est le premier emploi du corpu
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Genèse* 4:15-24 et 5:6-31 y ont été lus côte à côte.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לֶמֶךְ. Ils disent que le sens du nom n'est que conjecture.
 - ==La Septante== de *Genèse* 5:29, lue dans la [traduction anglaise de Brenton](https://biblehub.com/sep/genesis/5.htm) : « This one will cause us to cease from our works ».
+
+## Source
+
+— · לֶמֶךְ
+
+Le texte hébreu donne un seul numéro au nom, 3929, et deux personnes le portent dans la même *Bə-řéʾshīth*. Aucune des deux fiches ne le prend : toucher le nom de l'une ouvrirait la fiche de l'autre.

@@ -35,3 +35,9 @@ Ce que son **shém** touche : les **gibbořīm** et les **nəfīlīm** de *Bə-�
 - [Matthew Goff, *Gilgamesh the Giant*](https://orion-bibliography.huji.ac.il/node/53758), *Dead Sea Discoveries* 16, 2009, pages 221-253, dont nous avons lu le résumé : moquerie, ou personnage repris à neuf.
 - [Morris Jastrow, *Gilgamesh, Epic of*, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gilgamesh,_Epic_of), 1911, volume 12, pour le récit de l'épopée, tablette par tablette.
 - [Morris Jastrow et Albert Clay, *An Old Babylonian Version of the Gilgamesh Epic*](https://www.gutenberg.org/ebooks/11000), 1920, tablette de Yale, ligne 148 : « *If I fall, I will establish my name* ».
+
+## Source
+
+— · גלגמיש
+
+Le nom est mésopotamien, écrit en lettres araméennes à Qumrân, sans voyelles. Un fragment finit par un *shin*, l'autre par un *samekh* (גלגמיס, 4Q530). Il ne paraît dans aucun livre du texte hébreu : il n'a pas de numéro.

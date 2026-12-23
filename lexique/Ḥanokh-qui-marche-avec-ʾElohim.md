@@ -63,3 +63,8 @@ Le même verbe : *hālakh*, à cette même forme, est déjà celui de **YHWH** *
 - [*Book of Giants*, traduction des fragments de Qumrân](https://www.datapacrat.com/Art/LBHOST/lbks/dsea/012.htm), pour le scribe, le vol de Mahaway et la seconde tablette (4Q530 et 4Q203).
 - [*Encyclopaedia Judaica*, « Ethiopic Book of Enoch »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-ethiopic-book) : les fragments du livre retrouvés à Qumrân sont tous en araméen.
 
+## Source
+
+— · חֲנוֹךְ
+
+Le texte hébreu donne un seul numéro au nom, 2585, et deux personnes le portent dans la même *Bə-řéʾshīth*. Aucune des deux fiches ne le prend : toucher le nom de l'une ouvrirait la fiche de l'autre.

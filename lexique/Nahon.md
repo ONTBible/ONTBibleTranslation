@@ -37,3 +37,9 @@ Le manuscrit qui écrit *Naviison* s'est sans doute trompé, et sa forme voudrai
 - [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page 36, note, pour les trois formes du nom.
 - ==Ryszard Rubinkiewicz==, *Apocalypse of Abraham*, dans J. H. Charlesworth, *The Old Testament Pseudepigrapha*, volume 1, 1983, note au chapitre 1. Il explique la forme du plus ancien manuscrit comme une erreur pour le mot slavon « nommé ».
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour la chute de Dāgōn, *1 Samuel* 5:3-4.
+
+## Source
+
+— · *(aucun témoin hébreu)*
+
+Le nom ne nous vient que du slavon d'église, par un grec perdu. Aucune forme hébraïque n'est attestée, et aucun numéro ne peut lui être attribué.

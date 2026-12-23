@@ -44,4 +44,6 @@ Sa maison : [[Tèřaḥ]] son père, [[ʾAvřāhām]] et [[Hāřān]] ses frère
 
 ## Source
 
-5152 · נָחוֹר
+— · נָחוֹר
+
+Le texte hébreu donne un seul numéro au nom, 5152, et deux personnes le portent dans la même *Bə-řéʾshīth*. Aucune des deux fiches ne le prend : toucher le nom de l'une ouvrirait la fiche de l'autre.

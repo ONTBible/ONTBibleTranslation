@@ -43,3 +43,9 @@ Qui prononce sur lui : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], par la 
 - [J. T. Milik, *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4*](https://archive.org/details/MILIKEnochInAramaicQumranCave4), 1976. Le nom et son sens sont dans le tableau des anges, vers la page 152 ; les songes des deux fils, page 304 ; la seconde tablette, pages 314 et 315.
 - [R. H. Charles, *The Book of Enoch*, chapitre 6](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06) et [chapitre 10](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10). C'est la traduction lue ici pour le serment et pour l'ordre de le lier. Pour les deux façons de voir : [chapitre 1](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_01) et [chapitre 16](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_16).
 - [Werner Sundermann, *Giants, the Book of*, dans l'*Encyclopædia Iranica*](https://web.archive.org/web/2018/https://iranicaonline.org/articles/giants-the-book-of), 2001. L'article montre que le livre de Mani garde le nom, sous la forme *Shahmīzād*.
+
+## Source
+
+— · שמיחזה
+
+Le nom est araméen. Il se lit sur les fragments de Qumrân, sans voyelles (4Q203). Il ne paraît dans aucun livre du texte hébreu : il n'a donc pas de numéro.

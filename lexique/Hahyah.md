@@ -35,3 +35,9 @@ Qui l'assemblée envoie : [[Mahaway]].
 - [J. T. Milik, *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4*](https://archive.org/details/MILIKEnochInAramaicQumranCave4), 1976, page 304 : le rêveur du jardin est Hahyah, à cause de « son frère ʾOhyah » qui parle ensuite (4Q530).
 - [Albert L. A. Hogeterp, « The End of the World of Giants », *ARYS*, 10](https://e-revistas.uc3m.es/index.php/ARYS/article/download/4849/3332), 2012, p. 147-162. Page 154, les fragments qui nomment les deux frères (4Q203), leurs songes et le recours au scribe (4Q530).
 - [Jeffrey M. Bradshaw, Matthew L. Bowen et Ryan Dahle, « Where Did the Names Mahaway and Mahujah Come From? », *Interpreter*, 40](https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/bradshaw/2020-11-04/jeffrey_m._bradshaw_i_40_where_did_the_names_mahaway_and_mahujah_come_from_part_2_of_2_2020.pdf), 2020, p. 188-192. Il rapporte les avis de Milik, de Nickelsburg et de Stuckenbruck sur le nom, et donne les deux frères pour fils de Shemiḥazah.
+
+## Source
+
+— · ההיה
+
+Le nom est araméen. Il se lit sur les fragments de Qumrân, sans voyelles (4Q203, 4Q530). Il ne paraît dans aucun livre du texte hébreu : il n'a donc pas de numéro.

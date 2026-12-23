@@ -39,3 +39,9 @@ Qui ils envoient : [[Mahaway]], vers [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥăn�
 
 - [A. L. A. Hogeterp, « The End of the World of Giants », *ARYS*, 10](https://e-revistas.uc3m.es/index.php/ARYS/article/download/4849/3332), 2012, p. 147-162. Il suit les fragments un par un : les deux frères (4Q203, 4Q530, 4Q531, 6Q8), les deux songes (4Q530), la tablette lavée (2Q26).
 - [Jeffrey M. Bradshaw, Matthew L. Bowen et Ryan Dahle, « Where Did the Names Mahaway and Mahujah Come From? », *Interpreter*, 40](https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/bradshaw/2020-11-04/jeffrey_m._bradshaw_i_40_where_did_the_names_mahaway_and_mahujah_come_from_part_2_of_2_2020.pdf), 2020, p. 181-242. Il cite l'avis de Józef Milik (*The Books of Enoch*, 1976) et celui de George Nickelsburg sur le nom, et rappelle que les deux frères sont les fils de Shemiḥazah.
+
+## Source
+
+— · אוהיה
+
+Le nom est araméen. Il se lit sur les fragments de Qumrân, sans voyelles (4Q203, 4Q530). Il ne paraît dans aucun livre du texte hébreu : il n'a donc pas de numéro.

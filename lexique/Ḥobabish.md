@@ -38,3 +38,9 @@ Ce qu'il est : l'un des **gibbarayaʾ**.
 - [James R. Davila, introduction au *Livre des Géants*, dans *Old Testament Pseudepigrapha: More Noncanonical Scriptures*, volume 2](https://web.archive.org/web/20250713024034/https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/2025-04/Davila-BauckhamExcerptGiants_0.pdf), 2025. Pour Ḥobabish et Humbaba, pour les deux morceaux de Qumrân (4Q203 et 4Q530) et leurs deux graphies, et pour la forme manichéenne. Il note que le livre ne raconte jamais directement les scènes de l'épopée.
 - [Morris Jastrow, *Gilgamesh, Epic of*, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gilgamesh,_Epic_of), 1911, volume 12, pour le combat contre le gardien des cèdres, qu'il écrit *Khumbaba*.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour *Genèse* 1:21.
+
+## Source
+
+— · חובבש
+
+Le nom est araméen. Il se lit sur les fragments de Qumrân, sans voyelles (4Q203). Il ne paraît dans aucun livre du texte hébreu : il n'a donc pas de numéro.
