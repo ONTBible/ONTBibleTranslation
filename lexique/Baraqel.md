@@ -42,3 +42,9 @@ Ce qu'il est : un des **ʿīřīn**. Et ceux qui sont nés d'eux : les **gibbara
 - [James R. Davila, introduction au *Livre des Géants*, dans *Old Testament Pseudepigrapha: More Noncanonical Scriptures*, volume 2](https://web.archive.org/web/20250713024034/https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/2025-04/Davila-BauckhamExcerptGiants_0.pdf), 2025. Bařaqel y est le père de Mahaway, sous son nom araméen et sous son nom perse.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בָּרָק, pour l'éclair et les mots voisins.
 - [*Bereshit Rabbah*, 23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2), le grand recueil des anciens maîtres sur la Genèse, pour le jeu de mots sur Məḥūyāʾél.
+
+## Source
+
+— · ברקאל
+
+Le nom est araméen. Il se lit sur les fragments de Qumrân, sans voyelles (4Q203, et la liste des chefs dans le livre d'Hénoch araméen). Il ne paraît dans aucun livre du texte hébreu : il n'a donc pas de numéro.

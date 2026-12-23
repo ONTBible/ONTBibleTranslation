@@ -37,3 +37,9 @@ Le livre ne nous est parvenu qu'en slavon. On ne connaît pas le nom que le fleu
 
 - [G. H. Box, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, chapitres II et III, pages 37 et 38. La note y donne la leçon du manuscrit K, celle de la mer Morte.
 - [*Mishnah*, *ʿAvodah Zarah* 3:3](https://www.sefaria.org/Mishnah_Avodah_Zarah.3.3), pour les objets à emporter à la mer de Sel.
+
+## Source
+
+— · *(aucun témoin hébreu)*
+
+Le nom ne nous vient que du slavon d'église, par un grec perdu. Aucune forme hébraïque n'est attestée, et aucun numéro ne peut lui être attribué.

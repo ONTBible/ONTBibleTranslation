@@ -35,4 +35,4 @@ Sa ligne : [[Serug|Səřūg]] son père, [[Tèřaḥ]] son fils, puis [[ʾAvřā
 
 — · נָחוֹר
 
-Le numéro du nom est porté par la fiche de son petit-fils, que le texte hébreu nomme bien plus souvent.
+Le texte hébreu donne un seul numéro au nom, 5152, et deux personnes le portent dans la même *Bə-řéʾshīth*. Aucune des deux fiches ne le prend : toucher le nom de l'une ouvrirait la fiche de l'autre.
