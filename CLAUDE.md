@@ -1235,6 +1235,27 @@ sens* : 2 à 5 phrases, 120 mots au plus ; une phrase reste seule quand elle est
 voulue — une ligne en `==…==`, une chute, un pivot qui annonce la section.
 Cela vaut partout où l'on lit : fiches, ḥuqqot, feuilles d'introduction.
 
+**La fiche dit d'où elle le sait** — décision de l'auteur du 23 décembre 2026 :
+citer nos sources *« ça appuie nos affirmations »*, et il veut des fiches de très
+bonne qualité. Après le corps et avant les `## Formes`, une rubrique
+`## D'où nous le savons` nomme les sources, une par puce. *(Pas `## Sources` : la
+section `## Source` est celle du numéro de Strong.)*
+
+- **Ce qui demande une source** : tout ce que le verset cité ne montre pas de
+  lui-même — une langue voisine, l'histoire, l'archéologie, une coutume, une
+  prononciation, une date, l'avis d'un savant. Le texte hébreu se cite par son
+  verset, et un compte dit sur quoi il porte.
+- **La forme** : l'auteur, le titre en italique, l'année, la page ou l'entrée, puis
+  ==ce que cette source établit==. Le titre porte le lien quand il en existe un.
+- **Une source se lit avant de se citer.** Jamais de mémoire, jamais d'après un
+  résumé de moteur de recherche ; citée par un autre livre, elle le dit.
+- **Un avis contraire se nomme aussi**, quand un ouvrage sérieux le tient.
+- **Rien trouvé** : l'affirmation part, ou la fiche dit qu'on ne sait pas.
+
+Les modèles sont `lexique/ruaḥ.md` et `lexique/prononciation.md`. Le jour de cette
+décision, 155 fiches parlaient d'une langue voisine ou d'histoire, et deux
+nommaient une source.
+
 **Le critère : la fiche doit agir dans les six ruachim.** Ce n'est ni
 l'exactitude ni la densité qui font une fiche — c'est qu'elle opère selon les
 six capacités de *Ésaïe* 11:2-3, qui sont aussi bien la règle d'écriture que

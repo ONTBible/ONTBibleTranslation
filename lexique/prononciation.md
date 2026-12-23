@@ -109,3 +109,31 @@ une fois sur quatre==. Aucune règle ne dispense donc de regarder.
 
 Chaque fiche du lexique écrit ==en majuscules== la syllabe où l'on appuie, telle
 que le texte la porte.
+
+## D'où nous le savons
+
+Personne n'a enregistré la voix d'un ancien Hébreu. On la retrouve par quatre
+chemins : les langues sœurs, les noms hébreux écrits en grec et en latin, les
+traités des grammairiens du Moyen Âge, et les lectures juives restées vivantes.
+
+- [Geoffrey Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*](https://doi.org/10.11647/OBP.0163),
+  volume I, 2020. C'est l'étude de référence sur la lecture de Tibériade, d'où
+  viennent les points du texte. Pour chaque lettre : *v* page 150, *w* page 171,
+  *ḥ* page 193, *kh* page 204, *ʿ* page 209, *q* page 221, *ř* page 223, *th*
+  page 237. Le petit *a* de la fin est à la page 289.
+- [Carlo Meloni, *The Resh Riddle*](https://en-humanities.tau.ac.il/sites/humanities_en.tau.ac.il/files/media_server/humanities/linguistics/Dissertations%20and%20Theses/%D7%A7%D7%A8%D7%9C%D7%95%20%D7%9E%D7%9C%D7%95%D7%A0%D7%99%20%D7%A2%D7%91%D7%95%D7%93%D7%AA%20%D7%AA%D7%96%D7%94.pdf),
+  université de Tel-Aviv, 2021. Le *r* roulé des origines, pages 61 à 67 ; son
+  passage vers la gorge, pages 67 à 72. Un avis contraire y est rapporté page 36 :
+  Gumpertz pensait que le *r* de gorge était le premier.
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Les accents y sont comptés
+  mot par mot : 75 % sur la dernière syllabe, 25 % sur l'avant-dernière.
+
+## Là où Tibériade disait autrement
+
+Pour deux lettres, l'ONT garde un son plus ancien que celui de Tibériade.
+
+- *w* : à Tibériade, on disait déjà *v*. Les noms écrits en grec et en latin avant
+  elle supposent un *w*, et les Juifs d'Irak et du Yémen l'ont gardé (Khan, pages
+  188 à 190).
+- *ř* : à Tibériade, on le disait souvent dans la gorge (Khan, page 223). Il était
+  roulé avant.
