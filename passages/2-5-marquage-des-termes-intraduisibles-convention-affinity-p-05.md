@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 5. Empreinte de la section : `036d07a134297284`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 5. Empreinte de la section : `7acc40fc75648c03`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - `**ʾEl Shaddai**` — deux mots, les deux en gras. Même traitement qu'**ʾEl ʿElyon** et **ʾEl Roʾi**. Premier emploi *Genèse* 17:1.
 - `**milah**`. Premier emploi *Bereshit* 17.
@@ -8,7 +8,7 @@
 - `**ʿorlah**` / `**ʿarel**` / `**ʿarelim**`
 - `**mishpat**` / `**mishpatim**`. Premier emploi *Bereshit* 18.
 - `**shofet**` / `**shoftim**`. Première apparition du lemme *Genèse* 16:5, sous la forme verbale *yishpot*. ==Locus== *Genèse* 18:25, où le participe devient un titre : *shofet kol haʾarets*.
-- `**ʿolam**` — intraduisible : de la racine "caché, dissimulé" — la limite temporelle que le regard humain ne peut pas discerner. **Règle de rendu en corps de texte : translittérer le construit en entier** — `**berit-ʿolam**`, `**ʾaḥuzzat-ʿolam**`, `**le-dorot-ʿolam**`, `**ʿad-ʿolam**`, `**le-ʿolam**`, `**me-ʿolam**`. Premier emploi *Genèse* 3:22 (*weḥai leʿolam*).
+- `**ʿolam**` — intraduisible : ==un temps dont on ne voit pas le bout==, devant comme derrière. L'ONT l'entend depuis *ʿalam*, être caché ; l'origine du mot est discutée, et on le dit au lecteur — la limite temporelle que le regard humain ne peut pas discerner. **Règle de rendu en corps de texte : translittérer le construit en entier** — `**berit-ʿolam**`, `**ʾaḥuzzat-ʿolam**`, `**le-dorot-ʿolam**`, `**ʿad-ʿolam**`, `**le-ʿolam**`, `**me-ʿolam**`. Premier emploi *Genèse* 3:22 (*weḥai leʿolam*).
 - `**Sheʾol**` — intraduisible : le domaine des morts dans l'attente (שְׁאוֹל). Jamais « enfer » ni « séjour des morts » édulcoré. Le gras porte l'apostrophe de l'alef, comme la translittération. Premier emploi *Toledot Adam ve-Ḥawwah*.
 - `**teshuvah**` — intraduisible : le retour, le réalignement vers la présence quittée (תְּשׁוּבָה). ==Dans la Bible hébraïque, c'est le verbe *shuv* qui porte ce sens== ; le nom, huit emplois, y dit le retour chez soi, le retour de l'année ou une réponse, et ne prend le sens plein que chez les rabbins. Jamais « repentance » ni « pénitence ». Premier emploi *Toledot Adam ve-Ḥawwah*.
 - `**ha-satan**` — intraduisible : l'accusateur, la *fonction* d'accusation du Conseil Divin (הַשָּׂטָן). L'article « ha- » marque la fonction ; il est là 17 fois sur 27, dans *Job* 1-2 et *Zacharie* 3. ==En *1 Chroniques* 21:1 il disparaît==, et le mot y devient un nom. Jamais un dieu rival. Traitement définitif à *Iyov*. Premier emploi *Toledot Adam ve-Ḥawwah*.

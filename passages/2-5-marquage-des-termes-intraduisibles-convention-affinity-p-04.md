@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 4. Empreinte de la section : `036d07a134297284`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 4. Empreinte de la section : `7acc40fc75648c03`. Régénérer : `python3 knowledge/decouper.py`.*
 
 ==Passe du 12 septembre 2026== : 45 en forme nue, 29 avec l'article français,
   15 avec le `ha-`. Le personnage de *Toledot Adam ve-Ḥawwah* s'écrivait jusque-là
@@ -169,7 +169,8 @@
   rien n'écrivait. La fiche est renommée avec les autres mots d'or.
 - `**ʾadamah**` — intraduisible depuis le 12 septembre 2026 : ==le sol qu'on
   travaille et dont on est fait== (אֲדָמָה). Non « la terre » : c'est ==la glaise
-  cultivable==, celle qu'on ouvre et qui rend. ==Même racine qu'**ʾadam**==, et
+  cultivable==, celle qu'on ouvre et qui rend. ==Le texte fait entendre la
+  parenté avec **ʾadam**==, sans que l'origine des deux mots soit certaine, et
   c'est tout le §3.2 : l'**ʾAdam** tient son nom de ce dont il est
   tiré. C'est l'*ʾadamah* qui est frappée en *Bereshit* 3, pas l'**ʾeretz** —
   ==ce n'est pas le domaine qui est atteint, c'est ce qui nourrit==.
