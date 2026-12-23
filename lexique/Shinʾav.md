@@ -13,7 +13,7 @@
 
 (*Shinʾāv* / שִׁנְאָב), roi d'[[ʾAdmāh]]. On ne sait pas ce que son nom veut dire.
 
-On a essayé de l'entendre en hébreu. La fin ressemble à *ʾāv*, le père, et le début au verbe *haïr* : Rashi, au onzième siècle, lisait « *il hait son Père qui est au ciel* ». *Genèse Rabba* y entendait un homme qui puise l'argent. ==Ce sont des jeux de lecture, pas des preuves.==
+On a essayé de l'entendre en hébreu. La fin ressemble à *ʾāv*, le père, et le début au verbe *haïr* : Rashi, au onzième siècle, lisait « *il hait son Père qui est au ciel* ». *Bereshit Rabbah* y entendait un homme qui puise l'argent. ==Ce sont des jeux de lecture, pas des preuves.==
 
 Une piste vient d'ailleurs. Une inscription d'un roi assyrien, Tiglath-Piléser, nomme un roi d'ʿAmmōn appelé *Sanibu*. Le nom est voisin, le pays aussi, de l'autre côté du [[Yařdén]]. Mais c'est un autre homme, et il a vécu bien plus tard.
 
@@ -32,7 +32,7 @@ Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît une seule fois.
-- [*Genèse Rabba*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5), au paragraphe 5 : l'homme qui puise l'argent.
+- [*Bereshit Rabbah*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5), au paragraphe 5 : l'homme qui puise l'argent.
 - [Rashi, *Commentaire de la Genèse*, 14:2](https://www.sefaria.org/Rashi_on_Genesis.14.2) : « *il hait son Père* ».
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 259 : le rapprochement avec *Sanibu*, roi d'Ammon.
 

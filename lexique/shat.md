@@ -54,7 +54,7 @@ Ne cherche pourtant pas une cloison entre eux. Yōséf conseille à Pařʿoh de 
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y paraît 83 fois, dont huit dans la *Genèse*. Les comptes de *nāthan* (2 011) et de *sīm* (581) viennent du même relevé.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שׁית : « poser, mettre », et le jeu avec le nom de Shéth en *Genèse* 4:25.
-- [*Bəřéshīth Rabbah* 23:5](https://www.sefaria.org/Bereishit_Rabbah.23.5), un commentaire juif ancien de la *Genèse*, pour l'« *autre semence* » de *Genèse* 4:25.
+- [*Bereshit Rabbah* 23:5](https://www.sefaria.org/Bereishit_Rabbah.23.5), un commentaire juif ancien de la *Genèse*, pour l'« *autre semence* » de *Genèse* 4:25.
 
 ## Formes
 

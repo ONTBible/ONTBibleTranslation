@@ -30,7 +30,7 @@ Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ
 
 - ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît une seule fois, en *Genèse* 14:2. Au verset 10, le roi est désigné par sa ville.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בִּרְשַׁע : racine et sens inconnus.
-- [*Genèse Rabba*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5), au paragraphe 5 : le jeu sur les deux noms.
+- [*Bereshit Rabbah*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5), au paragraphe 5 : le jeu sur les deux noms.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 259 : le même jeu, et l'idée que ces rois de la plaine seraient des noms composés exprès.
 
 ## Source

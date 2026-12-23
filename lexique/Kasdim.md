@@ -26,7 +26,7 @@ C'est le point qui donne à ce **shém** tout son poids, et il faut le poser len
 
 [[ʾAvřām]] sort d'[[ʾŪř Kasdīm]]. Toute l'histoire de son peuple commence par ce départ, et **YHWH** s'en réclamera comme d'un acte fondateur : « *je suis **YHWH** qui t'ai fait sortir d'ʾŪř Kasdīm* » (*Genèse* 15:7).
 
-Et des siècles plus tard, dans le même corpus, ce nom revient — mais comme ==l'empire==. Les Kasdīm sont alors la puissance néo-babylonienne : celle qui monte contre Yəřūshālaim, qui brûle le Bayith et abat les murs (*2 Rois* 25:9-10), et qui emmène le peuple vers le pays d'où ʾAvřām était parti. Le nom paraît quatre-vingts fois dans le corpus, et *Yiřməyāhū* en porte quarante-six à lui seul. *Ḥăvaqqūq* s'étonne devant **YHWH**, qui répond en faisant lever « *les Kasdīm, le peuple amer et pressé* » (*Habacuc* 1:6).
+Et des siècles plus tard, dans le même corpus, ce nom revient — mais comme ==l'empire==. Les Kasdīm sont alors la puissance néo-babylonienne : celle qui monte contre Yəřūshālayim, qui brûle le Bayith et abat les murs (*2 Rois* 25:9-10), et qui emmène le peuple vers le pays d'où ʾAvřām était parti. Le nom paraît quatre-vingts fois dans le corpus, et *Yiřməyāhū* en porte quarante-six à lui seul. *Ḥăvaqqūq* s'étonne devant **YHWH**, qui répond en faisant lever « *les Kasdīm, le peuple amer et pressé* » (*Habacuc* 1:6).
 
 *Yəḥèzqéʾl* reçoit sa vision « *au pays des Kasdīm* », parmi les déportés (*Ézéchiel* 1:3). Et dans *Daniel*, le mot change encore : les *kasdīm* y sont aussi ==ceux qu'un roi appelle pour lire ses songes== (*Daniel* 2:2). Les Grecs l'emploieront de même, pour dire les astrologues.
 
