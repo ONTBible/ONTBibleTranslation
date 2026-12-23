@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 11. Empreinte de la section : `eb829f9062207de1`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 11. Empreinte de la section : `14c4bd8b05269bec`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - ==*Genèse* 2:7== — *« Majuscule à Gn 2:7 seulement »*. Au moment où **YHWH**
   **ʾElohim** la donne, c'est son souffle : **Neshamah**. Une fois donnée, c'est

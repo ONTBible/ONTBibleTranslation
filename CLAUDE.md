@@ -263,7 +263,13 @@ unités, sans changer une lettre : *Bereshit* passe de 483 blocs de versets à
   fiche `lexique/YHWH.md`==, avec les objections et les autres reconstructions.
   Décision de l'auteur du 21 décembre 2026. Ni les versets ni les **shemot**
   théophores ne changent.
-- `**Ruaḥ**` / `**ruaḥ**`
+- `**Ruaḥ**` / `**ruaḥ**` — ==l'article suit l'accord que porte le verset==,
+  décision de l'auteur du 23 décembre 2026. L'hébreu accorde ce mot le plus
+  souvent au féminin, parfois au masculin : on lit le verbe ou l'adjectif du
+  verset, et l'on écrit « la » ou « le » d'après lui. *Genèse* 1:2 porte
+  *məřaḥèfèth*, un féminin : « la **Ruaḥ** ». Là où aucun verset n'est en
+  cause, ou quand il ne montre pas l'accord, on écrit « la », le genre
+  ordinaire du mot.
 - `**Nefesh**` / `**nefesh**`
 - `**Neshamah**` / `**neshamah**`
 - `**ʾishshah**` / `**ʾIshshah**` et formes dérivées : `**ʾishto**`, `**ʾeshet**`, `**neshei**` (pluriel construit), `**nashim**` (pluriel absolu)
@@ -467,6 +473,9 @@ unités, sans changer une lettre : *Bereshit* passe de 483 blocs de versets à
   l'étendue sous les Cieux==, et le français doit choisir à chaque verset :
   *eretz Kenaʿan* est un pays, *ha-shamayim veha-ʾeretz* est la totalité. 2504
   emplois — ==l'un des mots les plus fréquents du corpus==.
+  ==Le mot d'or s'écrira *ʾèřèts*==, décision de l'auteur du 23 décembre 2026 :
+  le tsade se rend `ts` ici comme partout, et le `tz` était une exception que
+  rien n'écrivait. La fiche est renommée avec les autres mots d'or.
 - `**ʾadamah**` — intraduisible depuis le 12 septembre 2026 : ==le sol qu'on
   travaille et dont on est fait== (אֲדָמָה). Non « la terre » : c'est ==la glaise
   cultivable==, celle qu'on ouvre et qui rend. ==Même racine qu'**ʾadam**==, et
