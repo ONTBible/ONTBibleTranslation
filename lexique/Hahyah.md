@@ -16,7 +16,7 @@ Ce que le nom veut dire n'est pas sûr non plus. Józef Milik, qui a publié ces
 
 Hahyah est l'un des **gibbarayaʾ**, ces êtres démesurés nés des **ʿīřīn** et des filles des hommes. On le donne pour fils de [[Shemiḥazah]]. Dans les fragments, il ne va jamais loin de son frère : ils parlent ensemble du châtiment qui vient, et ils rêvent tous les deux.
 
-Dans le livre tel que l'ONT le restitue, ==le songe du jardin est le sien==. Des plants, de l'eau, puis des langues de feu. Il se réveille, le souffle court. Les deux frères vont raconter leurs songes à l'assemblée.
+==Le songe du jardin est le sien.== Le morceau de cuir a perdu le nom du rêveur, mais celui qui raconte après lui est « *son frère ʾOhyah* ». Des plants, de l'eau, puis des langues de feu. Il se réveille, le souffle court. Les deux frères vont raconter leurs songes à l'assemblée.
 
 Et là, plus rien. Les **gibbarayaʾ** sont les plus forts de la terre, et ==pas un ne sait lire un rêve==. Alors on envoie [[Mahaway]] chez [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], le scribe.
 
@@ -32,5 +32,6 @@ Qui l'assemblée envoie : [[Mahaway]].
 
 ## D'où nous le savons
 
+- [J. T. Milik, *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4*](https://archive.org/details/MILIKEnochInAramaicQumranCave4), 1976, page 304 : le rêveur du jardin est Hahyah, à cause de « son frère ʾOhyah » qui parle ensuite (4Q530).
 - [Albert L. A. Hogeterp, « The End of the World of Giants », *ARYS*, 10](https://e-revistas.uc3m.es/index.php/ARYS/article/download/4849/3332), 2012, p. 147-162. Page 154, les fragments qui nomment les deux frères (4Q203), leurs songes et le recours au scribe (4Q530).
 - [Jeffrey M. Bradshaw, Matthew L. Bowen et Ryan Dahle, « Where Did the Names Mahaway and Mahujah Come From? », *Interpreter*, 40](https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/bradshaw/2020-11-04/jeffrey_m._bradshaw_i_40_where_did_the_names_mahaway_and_mahujah_come_from_part_2_of_2_2020.pdf), 2020, p. 188-192. Il rapporte les avis de Milik, de Nickelsburg et de Stuckenbruck sur le nom, et donne les deux frères pour fils de Shemiḥazah.
