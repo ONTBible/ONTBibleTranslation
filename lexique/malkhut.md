@@ -70,7 +70,7 @@ Le corpus de l'ONT n'a pas encore rencontré ce mot : son unique emploi dans la 
 
 ## Formes
 
-malkhut · ha-malkhut · malkhuto · malkhutekha · malkhuti · malkhutam · malkhutah · malkhuyot
+malkhut · ha-malkhut · malkhuto · malkhutekha · malkhuti · malkhutam · malkhutah · malkhuyot · malkhūth
 
 ## Source
 

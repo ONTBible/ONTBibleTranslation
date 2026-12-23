@@ -24,6 +24,10 @@ C'est pourquoi la **təvīlāh** peut en être le geste : passer par les eaux, c
 
 Et c'est pourquoi les **nəvīʾīm** ne demandent presque jamais aux hommes de se sentir coupables. Ils leur disent : *revenez*. Le verbe est à l'impératif, et il s'adresse aux pieds.
 
+## Formes
+
+təshūvāh
+
 ## Source
 
 8666 · תְּשׁוּבָה

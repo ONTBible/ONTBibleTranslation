@@ -31,7 +31,7 @@ Un mot voisin se lit presque pareil et n'est pas le même. Celui-ci finit par un
 
 ## Formes
 
-ḥattāʾāh
+ḥattāʾāh · ḥattāʾth
 
 ## Source
 

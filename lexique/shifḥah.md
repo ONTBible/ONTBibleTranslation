@@ -24,6 +24,10 @@ Ce qui se brise ensuite se lit dans le même vocabulaire. ==Hāgāř== conçoit,
 
 Reste que le texte ne s'arrête pas à la structure. La ==shifḥāh== affligée s'enfuit vers le désert, et c'est là, sans statut, sans protection, sans sphère, qu'un **malʾākh** la trouve et l'appelle par ce mot même : ==shifḥāh== de ==Sāřay==. Il ne lui rend pas une position. Il lui dit qu'elle est vue — et c'est elle, la femme sans droits, qui donnera un **Shém** à **YHWH**.
 
+## Formes
+
+shəfāḥōth
+
 ## Source
 
 8198 · שִׁפְחָה

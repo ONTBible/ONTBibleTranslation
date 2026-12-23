@@ -64,7 +64,7 @@ Les quatre-vingt-une occurrences de la racine dans le témoin hébreu, dont troi
 
 ## Formes
 
-nistar · nistarot · Nistarot · ha-nistarot · ha-nistarim · mi-nistarot
+nistar · nistarot · Nistarot · ha-nistarot · ha-nistarim · mi-nistarot · nistāřōth
 
 ## Source
 

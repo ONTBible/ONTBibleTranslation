@@ -27,6 +27,10 @@ Ceux qu'on frappe avec eux : [[Zouzim|Zūzīm]], [[ʾÉmīm]], Horiens.
 
 Ce dont ils sont le vestige : les **nəfīlīm** et les **gibbořīm** de *Bə-řéʾshīth* 6.
 
+## Formes
+
+řəfāʾīm
+
 ## Source
 
 7496 + 7497 b · רְפָאִים

@@ -71,7 +71,7 @@ Le mot ==ne paraît pas dans la Torah==, et le corpus de l'ONT ne l'a donc pas e
 
 ## Formes
 
-melukhah · ha-melukhah
+melukhah · ha-melukhah · məlūkhāh
 
 ## Source
 

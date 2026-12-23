@@ -178,7 +178,7 @@ présence, où les emplois travaillent tous ensemble.
 
 ## Formes
 
-le-ʿolam · ʿad-ʿolam
+le-ʿolam · ʿad-ʿolam · bəřīth-ʿōlām · lə-ʿolām · lə-dořoth-ʿōlām · ʾăḥuzzath-ʿōlām
 
 ## Source
 

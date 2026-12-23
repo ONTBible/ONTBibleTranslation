@@ -22,6 +22,10 @@ Ce qui donne son poids à la manière dont le corpus parle de la vie. Puisque ri
 
 Le mot garde son apostrophe dans le corpus, comme la translittération : l'alef s'entend.
 
+## Formes
+
+shəʾōl
+
 ## Source
 
 7585 · שְׁאוֹל

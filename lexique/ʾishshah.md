@@ -23,7 +23,7 @@ Une règle d'écriture en découle, et elle n'est pas une coquetterie : on écri
 
 ## Formes
 
-ʾishto · ʾeshet · neshei · nashim · nəshé
+ʾishto · ʾeshet · neshei · nashim · nəshé · ʾéshèth
 
 ## Source
 

@@ -69,7 +69,7 @@ L'ONT rejette cette catégorie pour le corpus, et il faut voir qu'elle n'a pas d
 
 ## Formes
 
-seter · ba-seter · be-seter · va-seter · ba-sater · sitro · sitri · setarim
+seter · ba-seter · be-seter · va-seter · ba-sater · sitro · sitri · setarim · séthèř
 
 ## Source
 

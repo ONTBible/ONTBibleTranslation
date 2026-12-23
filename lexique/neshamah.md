@@ -24,7 +24,7 @@ Le corpus tient donc trois mots que les traductions fondent en un seul : la **n�
 
 ## Formes
 
-neshamah · nishmato
+neshamah · nishmato · nəshāmāh
 
 ## Source
 

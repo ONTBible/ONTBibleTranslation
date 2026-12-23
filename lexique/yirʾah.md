@@ -20,6 +20,10 @@ C'est pourquoi elle appartient à la même famille qu'**ʾĕmūnāh** et **təsh
 
 Sa forme construite, ==yirat YHWH==, ferme les six capacités de *Ésaïe* 11:2. Et le verset suivant les scelle par un jeu que la traduction perd toujours : « *wa-hăřīḥō bə-yiřʾath YHWH* » — « *il ==respirera== dans la ==yirat YHWH==* ». Le verbe vient de רו״ח, ==les consonnes mêmes de řūaḥ==. Après **ḥokhmāh**, **bīnāh**, **ʿétsāh**, **gəvūřāh** et **daʿath**, le texte revient à son premier mot : le souffle. Les six ne sont pas six dons posés côte à côte — elles sont ce que fait ==la Řūaḥ ha-Qodesh== quand elle repose sur quelqu'un.
 
+## Formes
+
+yiřʾath YHWH
+
 ## Source
 
 3374 · יִרְאָה

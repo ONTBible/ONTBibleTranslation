@@ -67,7 +67,7 @@ L'hébreu tient ce que le français sépare. C'est pourquoi l'ONT traduit le bou
 
 ## Formes
 
-saʿir · seʿirim · la-seʿirim · u-seʿirim · we-saʿir · we-la-seʿirim · Saʿir · Seʿirim
+saʿir · seʿirim · la-seʿirim · u-seʿirim · we-saʿir · we-la-seʿirim · Saʿir · Seʿirim · səʿīřīm
 
 ## Source
 

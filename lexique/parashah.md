@@ -34,7 +34,7 @@ Le renvoi classique reste affiché à côté, parce qu'il faut bien retrouver «
 
 ## Formes
 
-parashiyyot
+parashiyyot · pāřāshiyyōth
 
 ## Source
 

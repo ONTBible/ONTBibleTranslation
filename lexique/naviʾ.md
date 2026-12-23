@@ -23,7 +23,7 @@ Et c'est ce qui donne son nom au n° 44 : *Gəvūřōth ha-==Nəvīʾīm==*, les
 
 ## Formes
 
-naviʾ · neviʾim · Neviʾim
+naviʾ · neviʾim · Neviʾim · nəvīʾīm
 
 ## Source
 

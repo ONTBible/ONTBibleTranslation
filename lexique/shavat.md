@@ -21,3 +21,7 @@ Car dans tout le Proche-Orient ancien, un dieu qui cesse et se tient dans son te
 C'est aussi le seul jour que **ʾĔlohīm** *bāřakh* et met à part. Un jour n'a pourtant rien à faire croître — mais il reçoit une capacité propre, et **qādash** le retire du compte des jours utiles. Le premier ==qodèsh== du corpus n'est ni un lieu ni un objet : c'est ==du temps==.
 
 Le mot donnera *Shabbat*, et ce qu'on y fait suit exactement le verbe : on ==cesse==. Non pour récupérer, mais pour tenir, une fois par semaine, la posture de celui qui n'a plus à produire pour exister.
+
+## Formes
+
+shāvath

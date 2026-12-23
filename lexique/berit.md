@@ -22,6 +22,10 @@ Ce que ça change pour lire la suite : une ==bəřīth== n'est pas une condition
 
 De là vient tout le reste du vocabulaire de fidélité — le **ḥèsèd**, la loyauté qu'on doit à l'intérieur d'un lien ; l'**ʾĕmūnāh**, la fidélité qui tient dans la durée. Aucun de ces mots n'a de sens hors d'une ==bəřīth==. Ils décrivent comment on se tient dans une structure qu'un autre a dressée.
 
+## Formes
+
+bəřīth
+
 ## Source
 
 1285 · בְּרִית

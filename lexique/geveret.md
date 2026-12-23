@@ -62,7 +62,7 @@ Les neuf emplois du lemme dans le témoin, relevés par programme, et la vérifi
 
 ## Formes
 
-geveret · gevaret · gevirtah · gevirti · gevirtekh · ka-gevirtah
+geveret · gevaret · gevirtah · gevirti · gevirtekh · ka-gevirtah · gəvèřèth
 
 ## Source
 

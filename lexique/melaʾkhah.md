@@ -21,6 +21,10 @@ Ce qui donne aussi son sens à ce dont on cesse chaque septième jour. L'interdi
 
 La racine est celle de *malʾākh*, l'envoyé — ce qui est confié, la mission. Une ==məlāʾkhāh== est un ouvrage ==qu'on a reçu à faire==.
 
+## Formes
+
+məlāʾkhāh
+
 ## Source
 
 4399 · מְלָאכָה

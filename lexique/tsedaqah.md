@@ -23,6 +23,10 @@ Ni un mérite gagné, ni un cadeau sans rapport avec ce qu'on fait : ==une inscr
 
 Et c'est aussi ce que **YHWH** attend d'==ʾAvřāhām== : ==garder la voie de YHWH en faisant tsədāqāh et mishpāt==. Non pas être juste dans son cœur — ==tenir le monde droit== autour de soi, et redresser ce qui penche.
 
+## Formes
+
+tsədāqāh · tsədāqāh ū-mishpāt
+
 ## Source
 
 6666 · צְדָקָה

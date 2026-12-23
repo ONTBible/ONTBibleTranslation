@@ -20,6 +20,10 @@ Voilà pourquoi « baptême » ne convient pas. Le mot est grec, et il désigne 
 
 C'est dans ce monde-là qu'il faut entendre l'immersion que ==Yohanan== pratique au ==Yařdén==, et que les textes disent faite ==pour la təshūvāh==. Ce n'est pas l'invention d'un rite nouveau : c'est un geste que tout le monde connaît, appliqué à un demi-tour qu'on demande à tout un peuple.
 
+## Formes
+
+təvīlāh
+
 ## Source
 
 — · טְבִילָה

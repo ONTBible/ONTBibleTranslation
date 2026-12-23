@@ -25,6 +25,10 @@ Son pluriel, ==**gəvūřōth**==, nomme les actes où elle s'est manifestée �
 
 Dans *Ésaïe* 11:2, la ==gəvūřāh== est appariée à **ʿétsāh** : le dessein arrêté, et le pouvoir de le tenir. C'est précisément ce qui manque à l'homme qui entre dans le village en faisant baisser les voix — et c'est pourquoi le roi qu'annonce le passage n'est pas un **gibbōř** de plus.
 
+## Formes
+
+gəvūřāh · gəvūřōth
+
 ## Source
 
 1369 · גְּבוּרָה

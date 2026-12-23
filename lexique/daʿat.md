@@ -21,6 +21,10 @@ Tu comprends alors pourquoi ce mot commande tout le reste. Un lecteur du 21ᵉ s
 
 Dans *Ésaïe* 11:2, la ==daʿath== est appariée à **yiřʾāh** : connaître du dedans, et se tenir à son rang. Les deux vont ensemble parce qu'on ne peut pas entrer dans ce qu'on prétend surplomber.
 
+## Formes
+
+daʿath
+
 ## Source
 
 1847 · דַּעַת

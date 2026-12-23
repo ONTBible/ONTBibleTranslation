@@ -21,6 +21,10 @@ Et le texte ajoute une phrase qui déroute : **YHWH** ==respira l'odeur apaisant
 
 Pluriel **ʿoloth**. Le corpus la laisse en hébreu partout.
 
+## Formes
+
+ʿoloth
+
 ## Source
 
 5930 a · עֹלָה

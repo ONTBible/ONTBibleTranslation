@@ -19,6 +19,10 @@ De là, une expression que les traductions rendent en la vidant : *dəvař YHWH*
 
 Le pluriel **dəvāřīm** donne son nom au cinquième livre — que le grec a appelé *Deutéronome*, « seconde loi », en le rangeant du côté du texte juridique. En hébreu, ce sont ==les **dəvāřīm**== : les paroles-événements, ce qui a été dit et ce qui s'est passé, sans qu'on ait à choisir.
 
+## Formes
+
+dəvāřīm
+
 ## Source
 
 1697 · דָּבָר

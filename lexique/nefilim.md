@@ -27,6 +27,10 @@ Leur ombre ne s'arrête pas là. *Genèse* 10:8 dit de ==Nimřod== qu'il fut « 
 
 Et le texte ne dit jamais qu'ils ont été détruits. Il dit qu'ils étaient là en ces jours-là — ==et aussi après==. La brèche ne se referme pas avec les eaux.
 
+## Formes
+
+nəfīlīm
+
 ## Source
 
 5303 · נְפִלִים

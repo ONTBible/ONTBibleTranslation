@@ -23,6 +23,10 @@ Le mot désigne aussi, par extension, ce que le renom porte au loin. Les **gibbo
 
 Un dernier point, qui explique une bizarrerie de la traduction. Le même mot sert de nom propre à l'un des fils de ==Noaḥ==. La casse ne les sépare pas en hébreu, et le corpus ONT mêle les deux sens sur 213 occurrences : c'est pourquoi le balisage de ce mot-là reste un arbitrage verset par verset, réservé à l'auteur, au lieu d'être posé en masse par une machine.
 
+## Formes
+
+shémōth
+
 ## Source
 
 8034 · שֵׁם

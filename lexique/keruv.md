@@ -29,7 +29,7 @@ Ceux qui gardent avec eux : [[Mīkhāʾél]], posté à la garde.
 
 ## Formes
 
-keruvim
+keruvim · kəřuvīm
 
 ## Source
 
