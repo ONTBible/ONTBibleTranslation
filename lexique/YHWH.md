@@ -131,7 +131,7 @@ Sur ses 6 521 emplois les plus courants, le Nom en compte ==820 avec une particu
 
 ## Formes
 
-la-YHWH · ba-YHWH · wa-YHWH · me-YHWH · ka-YHWH · u-me-YHWH · u-va-YHWH · we-la-YHWH · ha-YHWH · she-YHWH · la-YHWH · wa-YHWH
+la-YHWH · ba-YHWH · wa-YHWH · me-YHWH · ka-YHWH · u-me-YHWH · u-va-YHWH · we-la-YHWH · ha-YHWH · she-YHWH
 
 ## Source
 

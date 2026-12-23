@@ -48,7 +48,7 @@ Devant la vallée pleine d'os, **YHWH** demande à Yəḥèzqéʾl si ces os peu
 
 ## Formes
 
-yadaʿ · wa-yedaʿ · nedaʿ · yodeʿah · la-daʿat · la-daʿat
+yadaʿ · wa-yedaʿ · nedaʿ · yodeʿah · la-daʿat
 
 ## Source
 

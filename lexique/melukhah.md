@@ -27,7 +27,7 @@ L'hébreu a trois mots pour la royauté, et la grammaire les sépare.
 | mamlākhāh | plus de deux fois sur cinq | parfois |
 | məlūkhāh | jamais | jamais |
 
-La **məlūkhāh** paraît vingt-quatre fois. Vingt fois, c'est « *la* **məlūkhāh** », avec l'article. Aucun roi ne l'appelle sienne. L'ONT en tire une image : c'est la chose elle-même, vue au moment où elle change de main.
+La **məlūkhāh** paraît vingt-quatre fois. Vingt fois, c'est « *la* **məlūkhāh** », avec l'article. Aucun roi ne l'appelle sienne. C'est la chose elle-même, vue au moment où elle change de main.
 
 ## Ce qu'on lui fait
 

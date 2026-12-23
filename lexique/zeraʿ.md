@@ -45,7 +45,7 @@ Il peut donc désigner ==un seul fils==. À la naissance de [[Shet|Shéth]], sa 
 
 ## Formes
 
-zeraʿ · zeraʿ · zarʿo · zarʿakha · zarʿam · le-zarʿakha · u-le-zarʿakha · zarʿakha · zarʿah
+zeraʿ · zarʿo · zarʿakha · zarʿam · le-zarʿakha · u-le-zarʿakha · zarʿah
 
 ## Source
 

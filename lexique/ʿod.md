@@ -47,7 +47,7 @@ Un vieux commentaire juif rapporte une chose surprenante. Selon Rabbi Simon, les
 
 ## Formes
 
-ʿod · ʿod · we-loʾ ʿod · ʿod ʿomed · wa-yosef ʿod
+ʿod · we-loʾ ʿod · ʿod ʿomed · wa-yosef ʿod
 
 ## Source
 

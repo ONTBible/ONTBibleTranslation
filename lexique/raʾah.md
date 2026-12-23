@@ -51,7 +51,7 @@ Shəmūʾél cherche un roi. Il voit un garçon grand et beau, et il croit l'avo
 
 ## Formes
 
-wa-yarʾ · wa-yirʾu · raʾah · wa-yarʾ · marʾeh · wa-yeraʾ · raʾiti · u-reʾitiha · li-rʾot · nirʾu · wa-yeraʾ ʾelaw YHWH
+wa-yarʾ · wa-yirʾu · raʾah · marʾeh · wa-yeraʾ · raʾiti · u-reʾitiha · li-rʾot · nirʾu · wa-yeraʾ ʾelaw YHWH
 
 ## Source
 

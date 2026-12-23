@@ -20,7 +20,7 @@ Le détour est rare. On le retrouve pour un homme à qui il est arrivé quelque 
 
 Retire d'abord la morale. Celui qui touche un mort est *tāméʾ* sept jours (*Nombres* 19:11). Or il faut bien enterrer les morts, et même un **kohén** le fait pour son père ou sa mère (*Lévitique* 21:1-2). La femme qui vient d'accoucher l'est aussi (*Lévitique* 12:2). ==Personne n'a rien fait de mal.==
 
-Il s'agit de ce qu'on peut approcher, et quand. Dans cet état, on n'entre pas en contact avec ce qui est mis à part. « Impur » nous fait penser à une souillure. L'ONT préfère penser à ==une incompatibilité==.
+Il s'agit de ce qu'on peut approcher, et quand. Dans cet état, on n'entre pas en contact avec ce qui est mis à part. « Impur » nous fait penser à une souillure. Le texte décrit plutôt ==une incompatibilité== : deux états qu'on ne met pas en contact.
 
 Le *Lévitique* connaît aussi des fautes graves qui rendent *tāméʾ* (*Lévitique* 18:24-25). C'est une autre histoire : aucun bain ne les efface.
 
