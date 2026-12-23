@@ -29,7 +29,7 @@ L'âne est dans la liste. Il ne sait pas quel jour on est. Mais ce jour-là, on 
 
 Et un proverbe reconnaît quelqu'un à cela :
 
-> « *Le **tsaddīq** connaît le **nèfèsh** de sa* bəhémāh. »
+> « *Le **tsaddīq** connaît la **nèfèsh** de sa* bəhémāh. »
 
 C'est *Proverbes* 12:10. Le mot est *yōdéaʿ*, connaître. ==Il sait quand elle a soif.==
 

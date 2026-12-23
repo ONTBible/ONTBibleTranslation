@@ -49,7 +49,7 @@ En 1979, près de Yəřūshālaim, on a trouvé dans une tombe deux petits roule
 
 ## Et quand c'est l'homme qui bāřakh Dieu ?
 
-Le même verbe va dans l'autre sens : « bāřakh ***YHWH**, mon **nèfèsh*** » (*Psaumes* 103:1). On ne dote pas Dieu de ce qui lui manque. ==On dit tout haut d'où l'on tient ce qu'on a.== Ainsi à la fin d'un repas : « *tu mangeras, tu seras rassasié, et tu* bāřakheras ***YHWH*** » (*Deutéronome* 8:10).
+Le même verbe va dans l'autre sens : « bāřakh ***YHWH**, ma **nèfèsh*** » (*Psaumes* 103:1). On ne dote pas Dieu de ce qui lui manque. ==On dit tout haut d'où l'on tient ce qu'on a.== Ainsi à la fin d'un repas : « *tu mangeras, tu seras rassasié, et tu* bāřakheras ***YHWH*** » (*Deutéronome* 8:10).
 
 C'est aussi un bonjour. Le maître du champ dit aux moissonneurs : « ***YHWH** soit avec vous* ». Ils répondent : « *que **YHWH** te* bāřakhe » (*Ruth* 2:4).
 

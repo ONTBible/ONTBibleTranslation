@@ -31,7 +31,7 @@ L'image de la ceinture fait le lien. **YHWH** dit à Yiřməyāhū : « *Comme 
 
 ## Aimer, et ne pas s'éloigner
 
-L'amour n'est pas loin de ce mot. Le **nèfèsh** de Shəkhèm **dāvaq** à Dīnāh, « *et il aima la jeune fille* » (Genèse 34:3). Le Deutéronome met les deux verbes à la suite : aimer **YHWH**, marcher dans ses chemins, et **dāvaq** à lui (Deutéronome 11:22).
+L'amour n'est pas loin de ce mot. La **nèfèsh** de Shəkhèm **dāvaq** à Dīnāh, « *et il aima la jeune fille* » (Genèse 34:3). Le Deutéronome met les deux verbes à la suite : aimer **YHWH**, marcher dans ses chemins, et **dāvaq** à lui (Deutéronome 11:22).
 
 Mais **dāvaq** ajoute quelque chose à l'amour : on reste. Quand Noʿŏmī renvoie ses deux belles-filles, toutes deux pleurent. ʿOřpāh l'embrasse et repart. « *Et Řūth* **dāvaq** *à elle* » (*wə-Řūth dāvəqāh bāh* / וְרוּת דָּבְקָה בָּהּ), Ruth 1:14.
 
@@ -54,7 +54,7 @@ De là vient un autre sens. À une forme du verbe qui veut dire « faire coller
 
 Le psaume 119 emploie le verbe deux fois, à quelques lignes d'écart.
 
-« *Mon* **nèfèsh** **dāvaq** *à la poussière* » (Psaumes 119:25).
+« *Ma* **nèfèsh** **dāvaq** *à la poussière* » (Psaumes 119:25).
 
 « *Je* **dāvaq** *à tes témoignages* » (Psaumes 119:31).
 

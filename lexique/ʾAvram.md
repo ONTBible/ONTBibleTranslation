@@ -17,7 +17,7 @@ On peut les lire de deux façons. « Père élevé », et le nom parle de l'ho
 
 ## Celui à qui il est dit de partir
 
-La parole tombe sans préparation : *lèkh-ləkhā*, « va, pour toi » (*Genèse* 12:1). On l'entend aussi « va vers toi », ou simplement « va-t'en ».
+La parole tombe sans préparation : *lèkh-ləkhā*, « *va vers toi-même* » (*Genèse* 12:1). *Lèkh*, « va », aurait suffi. Le verset ajoute *ləkhā*, « à toi ». Le Zohar y entend : « *pour te connaître toi-même, et te redresser* ».
 
 Ce qu'il doit quitter se resserre à chaque mot : sa terre, sa parenté, ==la maison de son père==. On commence par le plus large, on finit par la porte de chez soi.
 
@@ -59,6 +59,7 @@ Ce que son histoire touche : la **bəřīth**, l'**ʾĕmūnāh**, la **tsədāq�
 
 ## D'où nous le savons
 
+- Zohar, [*Lèkh Ləkhā* 5:8](https://www.sefaria.org/Zohar%2C_Lech_Lecha.5.8) : *ləkhā* y est compris « *pour te connaître, et pour te redresser* ». Le livre paraît en Espagne au XIIIᵉ siècle.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît soixante et une fois : cinquante-neuf dans la *Genèse*, une dans les *Chroniques*, une dans *Néhémie*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אַבְרָם : « père élevé », ou « le Père est élevé ».
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 244 : la liste de Karnak, et la lecture « champ d'Abram », proposée par James Breasted.

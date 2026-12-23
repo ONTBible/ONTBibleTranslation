@@ -33,7 +33,7 @@ La porte d'une ville, c'est là qu'on se retrouve, qu'on traite les affaires et 
 
 Ce soir-là, il ouvre sa maison à deux inconnus. Il les protège, au point d'offrir ses propres filles à la foule. Le texte le raconte et ne dit rien.
 
-À l'aube, il faut fuir. ==Et il traîne.== Alors les **malʾākhīm** le prennent par la main, lui, son **ʾishshāh** et ses deux filles, « *par la compassion de **YHWH** pour lui* » (*Genèse* 19:16). Il dira lui-même qu'un grand **ḥèsèd** a gardé en vie son **nèfèsh** (*Genèse* 19:19).
+À l'aube, il faut fuir. ==Et il traîne.== Alors les **malʾākhīm** le prennent par la main, lui, son **ʾishshāh** et ses deux filles, « *par la compassion de **YHWH** pour lui* » (*Genèse* 19:16). Il dira lui-même qu'un grand **ḥèsèd** a gardé en vie sa **nèfèsh** (*Genèse* 19:19).
 
 Il finit dans une grotte, avec ses filles. Elles croient qu'il ne reste plus d'homme sur la terre, l'enivrent, et ont de lui deux fils : [[Moʾav|Mōʾāv]] et Bèn-ʿAmmī (*Genèse* 19:30-38). Deux peuples en sortiront. Et **YHWH** interdira à Yisřāʾél de toucher à leur pays, car il l'a donné « *aux fils de Lōt* » (*Deutéronome* 2:9 et 2:19).
 

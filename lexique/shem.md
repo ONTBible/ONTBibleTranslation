@@ -19,7 +19,7 @@ On ne sait pas d'où vient le mot. Il est ancien : l'akkadien dit *šumu*, l'ara
 
 Regarde la première page autrement. **ʾĔlohīm** sépare la lumière de l'obscurité, puis il ==appelle== la lumière jour et l'obscurité nuit (Genèse 1:4-5). Le second geste achève le premier. Séparer trace la frontière, nommer installe ce qu'elle délimite.
 
-Et regarde ce qu'on donne à faire à l'homme. **YHWH** **ʾĔlohīm** amène devant lui les vivants, « *pour voir comment il les appellerait* ; *et tout ce que l'* **ʾĀdām** *appellerait, chaque* **nèfèsh** *vivant, c'est son* **shém** » (Genèse 2:19). Ce n'est pas un jeu. C'est une part du gouvernement qu'on lui confie.
+Et regarde ce qu'on donne à faire à l'homme. **YHWH** **ʾĔlohīm** amène devant lui les vivants, « *pour voir comment il les appellerait* ; *et tout ce que l'* **ʾĀdām** *appellerait, chaque* **nèfèsh** *vivante, c'est son* **shém** » (Genèse 2:19). Ce n'est pas un jeu. C'est une part du gouvernement qu'on lui confie.
 
 ## Recevoir un shém, ou s'en faire un
 

@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 5. Empreinte de la section : `7acc40fc75648c03`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 5. Empreinte de la section : `121a7d2650b638c4`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - `**ʾEl Shaddai**` — deux mots, les deux en gras. Même traitement qu'**ʾEl ʿElyon** et **ʾEl Roʾi**. Premier emploi *Genèse* 17:1.
 - `**milah**`. Premier emploi *Bereshit* 17.

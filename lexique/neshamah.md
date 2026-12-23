@@ -14,7 +14,7 @@ Le premier chapitre ne montre jamais **ʾĔlohīm** en train de toucher quoi que
 
 Puis, au chapitre suivant, il façonne avec de la terre, comme un potier. Et il ==souffle dans des narines== : « *il souffla dans ses narines une **nəshāmāh** de vie, et l'**ʾĀdām** devint une **nèfèsh** vivante* » (*Genèse* 2:7). Pour souffler dans des narines, il faut approcher son visage. Le mot pour ce qui passe alors est **Nəshāmāh** (*nəshāmāh* / נְשָׁמָה).
 
-Il faut mesurer ce que le texte fait là. Les bêtes, les oiseaux, les poissons sont des **nèfèsh** vivants dans les mêmes termes que l'**ʾĀdām** — *Genèse* le dit en 1:20, 1:24 et 2:19. La vie ne le distingue pas. Le mot non plus : quand les eaux du **mabbūl** ont tout couvert, meurt « *tout ce qui avait la **nəshāmāh** de la **řūaḥ** de vie dans ses narines* » (*Genèse* 7:22), bêtes comprises.
+Il faut mesurer ce que le texte fait là. Les bêtes, les oiseaux, les poissons sont des **nèfèsh** vivantes dans les mêmes termes que l'**ʾĀdām** — *Genèse* le dit en 1:20, 1:24 et 2:19. La vie ne le distingue pas. Le mot non plus : quand les eaux du **mabbūl** ont tout couvert, meurt « *tout ce qui avait la **nəshāmāh** de la **řūaḥ** de vie dans ses narines* » (*Genèse* 7:22), bêtes comprises.
 
 Ce que le récit ne raconte que pour l'**ʾĀdām**, c'est ==le geste==. Les bêtes aussi sont façonnées de l'**ʾădāmāh** ; pour lui seul, le texte montre le souffle donné ==bouche contre narines==, sans intermédiaire.
 

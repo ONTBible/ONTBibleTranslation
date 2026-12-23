@@ -24,7 +24,7 @@ Et il a *məʾod* (מְאֹד), qu'on pose après une chose pour dire qu'elle es
 
 *Məʾod* se traduit presque toujours par « très ». Mais deux versets montrent ce qu'il était au départ.
 
-Le *Shəmaʿ* demande d'aimer **YHWH** de tout son **lévāv**, de tout son **nèfèsh**, et *bə-khol məʾodèkhā*, « *de tout ton* məʾod » (Deutéronome 6:5). Et l'on dira d'un seul roi, Yoʾshiyyāhū, qu'il l'a fait, avec les mêmes trois mots (2 Rois 23:25).
+Le *Shəmaʿ* demande d'aimer **YHWH** de tout son **lévāv**, de toute sa **nèfèsh**, et *bə-khol məʾodèkhā*, « *de tout ton* məʾod » (Deutéronome 6:5). Et l'on dira d'un seul roi, Yoʾshiyyāhū, qu'il l'a fait, avec les mêmes trois mots (2 Rois 23:25).
 
 On ne peut pas dire « de tout ton très ». Ici, *məʾod* est un nom : ==l'abondance, la force==, ce dont quelqu'un dispose. Les langues voisines ont gardé ce sens : en akkadien, *maʾādu* veut dire « être nombreux ».
 

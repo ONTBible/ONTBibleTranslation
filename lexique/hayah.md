@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-**ʾĔlohīm** prend de la poussière du sol, en façonne l'**ʾādām**, et souffle dans ses narines. « *Et l'**ʾādām** devint un* **nèfèsh** *vivant* » (*wa-yəhī hā-ʾādām lə-nèfèsh ḥayyāh* / וַיְהִי הָאָדָם לְנֶפֶשׁ חַיָּה), Genèse 2:7.
+**ʾĔlohīm** prend de la poussière du sol, en façonne l'**ʾādām**, et souffle dans ses narines. « *Et l'**ʾādām** devint une* **nèfèsh** *vivante* » (*wa-yəhī hā-ʾādām lə-nèfèsh ḥayyāh* / וַיְהִי הָאָדָם לְנֶפֶשׁ חַיָּה), Genèse 2:7.
 
 Le verbe est *hāyāh* (הָיָה). On le traduit souvent par « être ». ==Il dit d'abord arriver, advenir, devenir.== C'est l'un des verbes les plus fréquents de la Bible hébraïque : 3560 emplois. Seul « dire » revient plus souvent.
 

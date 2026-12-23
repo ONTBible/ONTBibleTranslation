@@ -20,7 +20,7 @@ Le français dit « entre A et B ». L'hébreu répète le mot devant chacun :
 
 Et s'il y a trois parties, il peut en planter trois. Après les eaux, **ʾĔlohīm** montre l'arc dans le nuage.
 
-> « *Voici le signe de la **bəřīth** que je donne entre moi, et entre vous, et entre tout **nèfèsh** vivant qui est avec vous.* »
+> « *Voici le signe de la **bəřīth** que je donne entre moi, et entre vous, et entre toute **nèfèsh** vivante qui est avec vous.* »
 
 C'est *Genèse* 9:12 : *bénī ū-vénékhèm ū-vén kol nèfèsh ḥayyāh*. Les bêtes ont leur piquet, elles aussi.
 

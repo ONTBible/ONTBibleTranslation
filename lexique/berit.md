@@ -26,7 +26,7 @@ La **bəřīth** n'est pourtant pas réservée à Dieu. Les hommes en coupent en
 
 - [[ʾAvřāhām]] et le roi ʾĂvīmèlèkh, pour un puits (*Genèse* 21:27-32).
 - [[Yitsḥaq|Yitsḥāq]] et le même royaume, et l'on mange et l'on boit ensemble (26:28-30).
-- Yəhōnāthān, fils de roi, et Dāwid, le berger : « *parce qu'il l'aimait comme son propre **nèfèsh*** » (*1 Samuel* 18:3). Il ôte son manteau et le lui donne, avec son épée et son arc.
+- Yəhōnāthān, fils de roi, et Dāwid, le berger : « *parce qu'il l'aimait comme sa propre **nèfèsh*** » (*1 Samuel* 18:3). Il ôte son manteau et le lui donne, avec son épée et son arc.
 - Un homme et la femme de sa jeunesse, « *ta compagne, la femme de ta **bəřīth*** » (*Malachie* 2:14).
 
 ==C'est une parole donnée qui change ce qu'on est l'un pour l'autre.== Après, on peut trahir. On ne peut plus être des étrangers.

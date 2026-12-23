@@ -57,7 +57,7 @@ C'est *Genèse* 16:13. Elle ne parle pas *de* lui. ==Elle lui dit « toi ».==
 
 ## Quand « il » devient « toi »
 
-Écoute un psaume que beaucoup savent par cœur. Au début, le berger est loin, on parle de lui : *il* me fait coucher dans l'herbe, *il* me mène près des eaux, *il* ramène mon **nèfèsh**. Puis le chemin descend dans la vallée sombre.
+Écoute un psaume que beaucoup savent par cœur. Au début, le berger est loin, on parle de lui : *il* me fait coucher dans l'herbe, *il* me mène près des eaux, *il* ramène ma **nèfèsh**. Puis le chemin descend dans la vallée sombre.
 
 > « *Je ne crains aucun **řaʿ**, car toi, tu es avec moi.* »
 

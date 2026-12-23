@@ -28,7 +28,7 @@ Notre enfer est un ==tri== : un lieu de peine pour certains, en face d'un autre 
 
 Yaʿăqov, qui croit Yōséf mort, dit : « *je descendrai en deuil vers mon fils, à Shəʾōl* » (Genèse 37:35). Il ne pense pas y être puni, ni que son fils le soit. Il dit seulement qu'il le rejoindra.
 
-Quelques chants y envoient les **řəshāʿīm** en particulier (Psaumes 9:18). Et quelqu'un espère en être racheté : « **ʾĔlohīm** *rachètera mon* **nèfèsh** *de la main de Shəʾōl* » (Psaumes 49:16).
+Quelques chants y envoient les **řəshāʿīm** en particulier (Psaumes 9:18). Et quelqu'un espère en être racheté : « **ʾĔlohīm** *rachètera ma* **nèfèsh** *de la main de Shəʾōl* » (Psaumes 49:16).
 
 ## Y attend-on quelque chose ?
 

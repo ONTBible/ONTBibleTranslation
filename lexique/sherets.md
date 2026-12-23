@@ -12,7 +12,7 @@
 
 Penche-toi sur une mare en été. Tu ne vois plus des bêtes, tu vois ==un mouvement==. C'est cela, le ==shèřèts== (*shèřèts* / שֶׁרֶץ) : ==ce qui grouille==.
 
-Le mot arrive au cinquième jour, avec son verbe, *shāřats*, et les deux sonnent ensemble : *yishřətsū ha-mayim shèřèts*, « *que les eaux grouillent d'un grouillement de **nèfèsh** vivants* » (*Genèse* 1:20). Le *shèřèts* n'est pas une espèce. C'est ==une façon d'occuper un lieu==, par le nombre plutôt que par la taille.
+Le mot arrive au cinquième jour, avec son verbe, *shāřats*, et les deux sonnent ensemble : *yishřətsū ha-mayim shèřèts*, « *que les eaux grouillent d'un grouillement de **nèfèsh** vivantes* » (*Genèse* 1:20). Le *shèřèts* n'est pas une espèce. C'est ==une façon d'occuper un lieu==, par le nombre plutôt que par la taille.
 
 Le verset suivant met tout près de lui son contraire : les grands *tannīnim*. ==L'innombrable et l'immense, dans les mêmes eaux.==
 

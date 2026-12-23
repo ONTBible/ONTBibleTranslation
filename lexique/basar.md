@@ -21,9 +21,9 @@ Un autre verset le dit de nous : **YHWH** « *se souvint qu'ils étaient* bās�
 
 ## Ce n'est pas un étage de toi
 
-Nous pensons volontiers l'homme en morceaux : un corps, et quelque chose dedans. Lis plutôt ce chant : « *mon* **nèfèsh** *a soif de toi, mon* bāsāř *languit après toi* » (Psaumes 63:2). Les deux ont soif de la même chose, en même temps.
+Nous pensons volontiers l'homme en morceaux : un corps, et quelque chose dedans. Lis plutôt ce chant : « *ma* **nèfèsh** *a soif de toi, mon* bāsāř *languit après toi* » (Psaumes 63:2). Les deux ont soif de la même chose, en même temps.
 
-Le ==bāsāř==, c'est ==toi, en tant que tu es palpable et mortel==. Le **nèfèsh**, c'est toi en tant que tu es vivant, et les bêtes en sont un aussi. L'ONT lit donc deux façons de dire l'être entier, et non deux étages.
+Le ==bāsāř==, c'est ==toi, en tant que tu es palpable et mortel==. La **nèfèsh**, c'est toi en tant que tu es vivant, et les bêtes en sont une aussi. L'ONT lit donc deux façons de dire l'être entier, et non deux étages.
 
 ## Mon os et mon bāsāř
 

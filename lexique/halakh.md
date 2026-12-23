@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-*Hālakh* (הָלַךְ), c'est ==marcher, aller==. Le verbe revient plus de 1500 fois. On y trouve les bergers, les armées, les fuyards, et le départ d'[[ʾAvram|ʾAvřām]] : « *Va-t'en de ton pays* » (*lèkh-ləkhā mé-ʾařtsəkhā* / לֶךְ־לְךָ מֵאַרְצְךָ), Genèse 12:1.
+*Hālakh* (הָלַךְ), c'est ==marcher, aller==. Le verbe revient plus de 1500 fois. On y trouve les bergers, les armées, les fuyards, et le départ d'[[ʾAvram|ʾAvřām]] : « *Va vers toi-même, de ta terre* » (*lèkh-ləkhā mé-ʾařtsəkhā* / לֶךְ־לְךָ מֵאַרְצְךָ), Genèse 12:1.
 
 ## Se promener, aller et venir
 
