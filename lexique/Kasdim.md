@@ -10,7 +10,7 @@
 
 (*Kasdīm* / כַּשְׂדִּים) est le nom hébreu du peuple de la basse Mésopotamie, dans le pays des deux fleuves, sur le cours inférieur de l'Euphrate et du Tigre. Le français dit « les Chaldéens ». C'est la forme grecque *Khaldaioi* passée par le latin. Et le grec avait pris le nom aux Assyriens, qui disaient *Kaldu*. Une forme plus ancienne se disait *Kashdu*. ==L'hébreu a gardé l's là où les autres ont mis un l.== L'ONT écarte donc « Chaldéens », comme elle écarte Sodome pour [[Sedom|Sədom]] et l'Égypte pour [[Mitsřayim]] : ==un nom qui a traversé deux langues avant d'arriver n'est plus le nom==. Kasdīm est ce que le texte écrit.
 
-Le sens du nom, lui, n'est pas connu, et le corpus ne le commente pas. On l'a rapproché de ==Kèsèd==, neveu d'[[ʾAvřām]] par [[Nāḥōř]] (*Genèse* 22:22). C'est possible, et rien dans le texte ne l'établit.
+Le sens du nom, lui, n'est pas connu, et le corpus ne le commente pas. On l'a rapproché de ==Kèsèd==, neveu d'[[ʾAvřām]] par [[Naḥor-fils-de-Teraḥ|Nāḥōř]] (*Genèse* 22:22). C'est possible, et rien dans le texte ne l'établit.
 
 ## Un nom qui arrive des siècles trop tôt
 

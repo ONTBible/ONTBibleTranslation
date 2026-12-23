@@ -24,7 +24,7 @@ On a même pensé qu'il s'agissait d'une région : un pays de canaux, dont le no
 
 ## Ce que le texte en fait
 
-Pèlèg vit deux cent trente-neuf ans, à peu près la moitié de son père [[ʿÉvèř]] (*Genèse* 11:16-19). Et la ligne passe par lui : [[Reʿu|Řəʿū]], [[Serug|Səřūg]], [[Nāḥōř]], [[Tèřaḥ]], puis [[ʾAvřām]].
+Pèlèg vit deux cent trente-neuf ans, à peu près la moitié de son père [[ʿÉvèř]] (*Genèse* 11:16-19). Et la ligne passe par lui : [[Reʿu|Řəʿū]], [[Serug|Səřūg]], [[Naḥor-fils-de-Serug|Nāḥōř]], [[Tèřaḥ]], puis [[ʾAvřām]].
 
 ==La maison qui recevra la promesse descend de l'homme qui s'appelle « partage ».==
 

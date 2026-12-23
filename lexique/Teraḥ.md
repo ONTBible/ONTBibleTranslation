@@ -27,7 +27,7 @@ Son mouvement est inachevé. Il prend [[ʾAvřāhām]], [[Sarai|Sāřay]] et [[L
 
 ## Voir aussi
 
-Sa maison : [[Nāḥōř]] son père, ses fils [[ʾAvřāhām]], [[Nāḥōř]] et [[Hāřān]], son petit-fils [[Lōt]].
+Sa maison : [[Naḥor-fils-de-Serug|Nāḥōř]] son père, ses fils [[ʾAvřāhām]], [[Naḥor-fils-de-Teraḥ|Nāḥōř]] et [[Hāřān]], son petit-fils [[Lōt]].
 
 Ce que son histoire touche : Ur des [[Kasdīm]] et le culte de la lune, et le voyage vers [[Kenaʿan|Kənaʿan]] qu'il n'achève pas.
 

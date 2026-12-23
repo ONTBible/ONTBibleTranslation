@@ -1,4 +1,4 @@
-# Nāḥōř
+# Nāḥōř, fils de Tèřaḥ
 
 ## Prononciation
 
@@ -11,14 +11,7 @@
 
 (*Nāḥōř* / נָחוֹר). ==Le sens du nom est obscur.== On y entend une racine rare qui dit ==le souffle bruyant des chevaux== : *Jérémie* 8:16 parle du « *naḥřath* de ses chevaux », leur ébrouement, qu'on entend depuis Dān. Le lien avec cet homme n'est pas établi, et le texte n'explique rien.
 
-## Deux hommes, un seul nom
-
-Dans la même famille, le nom revient deux fois :
-
-- ==le grand-père==, fils de [[Serug|Səřūg]] et père de [[Tèřaḥ]] (*Genèse* 11:22-25). Il vit cent quarante-huit ans, moins que tous les autres de la liste ;
-- ==le petit-fils==, fils de [[Tèřaḥ]], frère d'[[ʾAvřām]] et de [[Hāřān]] (*Genèse* 11:26).
-
-L'enfant a reçu le nom de son grand-père. C'est du second que parle la suite.
+Ce nom était déjà celui de son grand-père, [[Naḥor-fils-de-Serug|Nāḥōř]], fils de [[Serug|Səřūg]] (*Genèse* 11:22-26). Le petit-fils l'a reçu.
 
 ## Celui qu'on ne voit pas partir
 
@@ -40,7 +33,7 @@ Une ville nommée *Naḫur* a vraiment existé, dans la région de [[Ḥāřān]
 
 ## Voir aussi
 
-Sa maison : [[Tèřaḥ]] son père, [[ʾAvřāhām]] et [[Hāřān]] ses frères, [[Milkāh]] son **ʾishshāh**. Son grand-père, du même nom, est le fils de [[Serug|Səřūg]].
+Sa maison : [[Tèřaḥ]] son père, [[ʾAvřāhām]] et [[Hāřān]] ses frères, [[Milkāh]] son **ʾishshāh**. Son grand-père, du même nom : [[Naḥor-fils-de-Serug|Nāḥōř]].
 
 ## D'où nous le savons
 

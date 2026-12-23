@@ -18,17 +18,17 @@ Certains comprennent donc le nom comme ==« le jeune rameau »==. Le texte ne 
 
 C'est aussi un nom de lieu. Une ville nommée *Sarugi* se trouvait à l'occident de [[Ḥāřān]], à deux jours de marche environ. Un recensement assyrien la cite au septième siècle avant notre ère. Son nom a survécu : c'est Suruç, ou Seruj, en Turquie.
 
-Or les noms de cette famille ressemblent souvent à des lieux de la même région : Səřūg, [[Nāḥōř]], peut-être [[Tèřaḥ]]. ==La maison d'[[ʾAvřām]] garde dans ses noms la carte du pays d'où elle vient.==
+Or les noms de cette famille ressemblent souvent à des lieux de la même région : Səřūg, [[Naḥor-fils-de-Serug|Nāḥōř]], peut-être [[Tèřaḥ]]. ==La maison d'[[ʾAvřām]] garde dans ses noms la carte du pays d'où elle vient.==
 
 ## La liste sans morts
 
-Səřūg vit trente ans, a pour fils [[Nāḥōř]], et vit encore deux cents ans (*Genèse* 11:22-23).
+Səřūg vit trente ans, a pour fils [[Naḥor-fils-de-Serug|Nāḥōř]], et vit encore deux cents ans (*Genèse* 11:22-23).
 
-Relis maintenant la liste de *Genèse* 5. Après presque chaque homme tombe la même phrase : « *et il mourut* ». Dans celle-ci, de [[Shem-fils-de-Noaḥ|Shém]] à [[Nāḥōř]], ==la phrase a disparu==. Elle ne revient que pour [[Tèřaḥ]], à la fin du chapitre (*Genèse* 11:32). Le texte ne dit pas pourquoi. On avance, simplement, vers quelqu'un.
+Relis maintenant la liste de *Genèse* 5. Après presque chaque homme tombe la même phrase : « *et il mourut* ». Dans celle-ci, de [[Shem-fils-de-Noaḥ|Shém]] à [[Naḥor-fils-de-Serug|Nāḥōř]], ==la phrase a disparu==. Elle ne revient que pour [[Tèřaḥ]], à la fin du chapitre (*Genèse* 11:32). Le texte ne dit pas pourquoi. On avance, simplement, vers quelqu'un.
 
 ## Voir aussi
 
-Sa ligne : [[Reʿu|Řəʿū]] son père, [[Nāḥōř]] son fils, puis [[Tèřaḥ]] et [[ʾAvřām]].
+Sa ligne : [[Reʿu|Řəʿū]] son père, [[Naḥor-fils-de-Serug|Nāḥōř]] son fils, puis [[Tèřaḥ]] et [[ʾAvřām]].
 
 La ville voisine : [[Ḥāřān]].
 

@@ -27,13 +27,13 @@ Mets les âges bout à bout, et tu vois la vie raccourcir. ==Elle descend par ma
 - [[ʾAřpakhshad]], [[Shelaḥ|Shèlaḥ]] et [[ʿÉvèř]], entre 433 et 464 ans ;
 - [[Pèlèg]] et Řəʿū, 239 ans chacun ;
 - [[Serug|Səřūg]], 230 ans ;
-- [[Nāḥōř]], 148 ans.
+- [[Naḥor-fils-de-Serug|Nāḥōř]], 148 ans.
 
 La marche la plus haute est juste avant lui, entre [[ʿÉvèř]] et [[Pèlèg]]. D'un coup, la vie perd la moitié de sa longueur. Le texte donne les nombres et ne dit pas pourquoi.
 
 ## Voir aussi
 
-Sa ligne : [[Pèlèg]] son père, [[Serug|Səřūg]] son fils, puis [[Nāḥōř]], [[Tèřaḥ]] et [[ʾAvřām]].
+Sa ligne : [[Pèlèg]] son père, [[Serug|Səřūg]] son fils, puis [[Naḥor-fils-de-Serug|Nāḥōř]], [[Tèřaḥ]] et [[ʾAvřām]].
 
 ## D'où nous le savons
 

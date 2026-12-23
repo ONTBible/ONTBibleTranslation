@@ -45,7 +45,7 @@ Et de quoi sortait-on ? Ni du fouet, ni des briques. Yəhōshuaʿ le dira au peu
 
 ## Voir aussi
 
-La maison qui en sort : [[Tèřaḥ]] le père, [[Haran|Hāřān]] le fils qui y meurt, [[ʾAvřām]], [[Sarai|Sāřay]], [[Lōt]], [[Nāḥōř]] et [[Milkāh]].
+La maison qui en sort : [[Tèřaḥ]] le père, [[Haran|Hāřān]] le fils qui y meurt, [[ʾAvřām]], [[Sarai|Sāřay]], [[Lōt]], [[Naḥor-fils-de-Teraḥ|Nāḥōř]] et [[Milkāh]].
 
 L'étape où le voyage s'arrête : [[Ḥaran|Ḥāřān]] la ville.
 

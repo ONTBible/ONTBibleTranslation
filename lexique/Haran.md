@@ -29,7 +29,7 @@ Un mot de ce verset va revenir. *Bə-ʾèřèts mōladtō*, « au pays de sa na
 Trois enfants (*Genèse* 11:27-29) :
 
 - [[Lōt]], que [[Tèřaḥ]] emmène avec lui ;
-- [[Milkāh]], que [[Nāḥōř]] son oncle prend pour **ʾishshāh** ;
+- [[Milkāh]], que [[Naḥor-fils-de-Teraḥ|Nāḥōř]] son oncle prend pour **ʾishshāh** ;
 - [[Yiskāh]], nommée une fois, et plus jamais.
 
 Regarde comment le texte parle de [[Lōt]] au moment du départ : « *fils de Hāřān, fils de son fils* » (*Genèse* 11:31). Il aurait pu dire « son petit-fils ». ==Il fait passer la phrase par le nom du mort.==
@@ -46,7 +46,7 @@ La *Genèse*, elle, se tait.
 
 ## Voir aussi
 
-Sa maison : [[Tèřaḥ]] son père, [[ʾAvřāhām]] et [[Nāḥōř]] ses frères, [[Lōt]], [[Milkāh]] et [[Yiskāh]] ses enfants.
+Sa maison : [[Tèřaḥ]] son père, [[ʾAvřāhām]] et [[Naḥor-fils-de-Teraḥ|Nāḥōř]] ses frères, [[Lōt]], [[Milkāh]] et [[Yiskāh]] ses enfants.
 
 Le lieu de sa mort : [[ʾŪř Kasdīm]]. À ne pas confondre avec lui : la ville de [[Ḥāřān]].
 

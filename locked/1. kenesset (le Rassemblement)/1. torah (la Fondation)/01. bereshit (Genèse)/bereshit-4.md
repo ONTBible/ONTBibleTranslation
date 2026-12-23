@@ -68,7 +68,7 @@ et [[Lamekh-fils-de-Metoushael|Lèmèkh]] soixante-dix-sept fois (*shivʿīm wə
 *Bə-řéʾshīth 4 — Version 1.0 — verrouillée*
 *Décisions terminologiques propres à ce Bə-řéʾshīth 4 :*
 - *Minḥāh — "tribut" (geste vassal envers le suzerain — non encore terme sacrificiel technique)*
-- *==Ḥātāʾ== / ==ḥattāʾth== (חָטָא / חַטָּאת) — intraduisibles. Rater sa cible : **ḥātāʾ** est l'acte, **ḥattāʾth** le manquement devenu chose. Premier usage en 4:7, personnifié comme la bête qui guette à l'entrée. Décision révisée le 25 août 2026 — la famille était traduite « dévier / la déviation », elle passe entière en hébreu ; **ḥātāʾ** est le premier verbe intraduisible de l'ONT*
+- *==Ḥātāʾ== / ==ḥattāʾth== (חָטָא / חַטָּאת) — intraduisibles. Rater sa cible : **ḥātāʾ** est l'acte, **ḥattāʾth** le manquement devenu chose. Premier usage en 4:7, personnifié comme la bête qui guette à l'entrée.*
 - *ʿĀwon — "iniquité" (distinct de ḥattāʾth : la torsion durable de l'être et son poids de conséquence)*
 - *Prénoms hébreux : [[Qayin]], [[Hèvèl]], [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], [[ʿĪřād]], [[Meḥouyaʾel|Məḥūyāʾél]], [[Metoushaʾel|Məthūshāʾél]], [[Lamekh-fils-de-Metoushael|Lèmèkh]], [[ʿĀdāh]], [[Tsillāh]], [[Tūval-Qayin]], [[Naʿămāh]], [[Shet|Shéth]], [[ʾĔnōsh]]*
 - *ʿĪř — "ville" (première occurrence dans la Bible — Bə-řéʾshīth 4)*

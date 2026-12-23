@@ -12,7 +12,7 @@
 
 (*ʿŪts* / עוּץ) — ==le pays d'ʿŪts==, quelque part à l'orient de [[Kenaʿan|Kənaʿan]]. Le sens du nom n'est pas connu.
 
-Le corpus donne des indices, et ils ne vont pas tous au même endroit. Trois hommes portent ce nom. L'un est fils d'[[ʾĂřām]] (*Genèse* 10:23), l'autre est l'aîné de Nāḥōř, le frère d'ʾAvřāhām (*Genèse* 22:21) : cela mène ==au septentrion, chez les Araméens==. Le troisième est de Séʿīř, en ʾĔdōm (*Genèse* 36:28), et les *Lamentations* parlent de la « *fille d'ʾĔdōm qui habite au pays d'ʿŪts* » (4:21) : cela mène ==au midi==. La question reste ouverte.
+Le corpus donne des indices, et ils ne vont pas tous au même endroit. Trois hommes portent ce nom. L'un est fils d'[[ʾĂřām]] (*Genèse* 10:23), l'autre est l'aîné de [[Naḥor-fils-de-Teraḥ|Nāḥōř]], le frère d'ʾAvřāhām (*Genèse* 22:21) : cela mène ==au septentrion, chez les Araméens==. Le troisième est de Séʿīř, en ʾĔdōm (*Genèse* 36:28), et les *Lamentations* parlent de la « *fille d'ʾĔdōm qui habite au pays d'ʿŪts* » (4:21) : cela mène ==au midi==. La question reste ouverte.
 
 ## Ce que le corpus en fait
 
