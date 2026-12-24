@@ -14086,7 +14086,7 @@ service s'apprennent donc sous les deux noms avant que l'ancien ne parte.
 
 | contrat | ce que le backend accepte | ce qu'il émet | qui le lit |
 |---|---|---|---|
-| routes | `/workshop`, `/workshop/manifest` **et** `/atelier`, `/atelier/manifeste` | — | iOS, Android |
+| routes | `/workshop`, `/workshop/manifest` **et** `/atelier`, `/atelier/manifeste` | — | iOS (#983) et Android (#985) n'appellent plus que les neuves ; les versions installées avant, les anciennes |
 | pointeur | `application/vnd.ont.workshop-pointer+json` **et** `application/vnd.ont.atelier-pointer+json` | le type demandé, le neuf si les deux | iOS, Android |
 | droits | `workshop`, `workshop-preview` **et** `atelier`, `atelier-essai` (ONT_DROITS, PUT, base) | **`atelier`, `atelier-essai`** — inchangé | iOS, Android, **le site** (écran d'administration) |
 | environnement | `ONT_WORKSHOP_BUCKET`/`_DIR`, sinon `ONT_ATELIER_*` | — | backend, pipeline |
@@ -14117,13 +14117,19 @@ S3 `lambda-atelier/…` restent tels quels : les renommer est un `terraform appl
 5. Plus tard, avec Gloire : retirer `ONT_ATELIER_BUCKET` (un `terraform apply`),
    basculer l'émission des droits, renommer les branches du dépôt privé.
 
-Les points 1 à 3 sont fusionnés dans `device` (le site, dans `main`).
+Les points 1 à 3 sont fusionnés dans `device` (le site, dans `main`), et le backend
+est déployé depuis le 24 décembre.
+
+> ==Les routes `/atelier` ne se retirent du backend qu'une fois toutes les apps
+> installées au-delà de #983 (iOS) et de #985 (Android).== Et un retour arrière du
+> backend sous #932 rendrait 404 aux apps neuves : elles garderaient l'atelier déjà
+> posé, sans mise à jour.
 
 ### Ce que ça change pour les voisins
 
 | dépôt | état |
 |---|---|
-| `ONTBibleApp` | fusionnés dans `device` : backend #932 (issue #929), iOS/macOS #944, pipeline #942, scripts et CI #943, Android #931 (issue #930). Android lit encore les anciens contrats : routes `/atelier`, pointeur sous les deux types, droits `workshop*` ramenés à `atelier*`, `files/atelier` migré vers `files/workshop` au lancement, canal de notification renommé sans perdre son importance |
+| `ONTBibleApp` | fusionnés dans `device` : backend #932 (issue #929), iOS/macOS #944, pipeline #942, scripts et CI #943, Android #931 (issue #930). iOS (#983) et Android (#985) demandent l'atelier sur `/workshop` et `/workshop/manifest`, et n'acceptent plus que le pointeur `workshop-pointer`. Côté Android : droits `workshop*` ramenés à `atelier*`, `files/atelier` migré vers `files/workshop` au lancement, canal de notification renommé sans perdre son importance |
 | `ONTBibleWebapp` | fait (site #393) : `/admin` lit `workshop` et `workshop-preview` comme les anciens noms, et ses PUT écrivent toujours les anciens |
 | `ONTBibleTranslation` | à faire en dernier : déplacer `atelier/`. Les clés S3 de publication ne changent pas |
 
@@ -14172,7 +14178,7 @@ en-GB, puis en, puis le français, fiche par fiche.
 | dépôt | ce que ça engage |
 |---|---|
 | `ONTBibleTranslation` | écrire `traductions/en-GB/lexique/` : en cours, sur la branche `traductions-essai` |
-| `ONTBibleApp` | iOS : fait (#950, dans `device`). **Android** : à porter |
+| `ONTBibleApp` | iOS (#950) et Android (#989) : fait, dans `device`. Android choisit la variante selon la région de l'appareil. ==Ce qui est publié sous `shemot/en-GB/` atteint donc les deux== |
 | `ONTBibleWebapp` | `corpus-publie.py` publie `shemot/en-GB/` sous `shemot.languages["en-GB"]` |
 
 ## 24 décembre 2026 — les scripts du vault lisent l'ancien et le nouveau rangement
@@ -14220,7 +14226,7 @@ ne livre que celles qui en ont une (ONTBibleApp #967, ouverte).
 | dépôt | ce que ça engage |
 |---|---|
 | `ONTBibleTranslation` | rien à changer : les fiches traduites sont sur la branche `traductions-essai`, pas encore dans `lambda-corpus` |
-| `ONTBibleApp` | iOS et macOS : fait (#966, dans `device`). **Android** : à porter. Pipeline : livrer les 47 fiches (#967) |
+| `ONTBibleApp` | iOS et macOS (#966), Android (#991) : fait, dans `device`. `pipeline/src/emissions.rs` déclare le glossaire lu par Android, et `tests.yml` copie `dist/glossary`. Pipeline : livrer les 47 fiches (#967) |
 | `ONTBibleWebapp` | `corpus-publie.py` publie `shemot/<langue>/`, pas encore `glossary/<langue>/` : à ajouter, avec la carte `glossary.languages`. Sans elle, l'app garde les mots d'or traduits de son paquet |
 
 ## 24 décembre 2026 — les langues sources se téléchargent sur iOS et sur Android
@@ -14264,6 +14270,14 @@ cache les résultats d'un autre corpus. Le dossier est maintenant une entrée d�
 
 > ==Une épreuve qui lit un fichier non déclaré reste verte sur des données
 > périmées.==
+
+**La même famille, le même jour : une épreuve qui nomme un livre du vault casse
+quand le vault le complète.** Le syriaque du *Ḥazon Barukh* a fait rougir `device`
+sur les deux plateformes : les épreuves désignaient ce livre comme un livre sans
+texte. Elles cherchent désormais dans le manifeste un livre dont la cause est
+« témoin » (iOS #995, Android #993). Il n'en reste qu'un, `toledot-adam-ve-chavah`,
+et Gloire a accepté d'en montrer le grec : ce jour-là l'épreuve échouera en le
+disant, et ce sera attendu.
 
 | dépôt | ce que ça engage |
 |---|---|
@@ -14331,3 +14345,48 @@ côte à côte (vault, issue #338).
 | `ONTBibleApp` | rien aujourd'hui : le livre 42 n'a aucune **parashah**. Quand il en aura, l'appui long montrera deux témoins, latin et syriaque — et la police syriaque déjà demandée servira ici aussi |
 | `ONTBibleWebapp` | rien : `/sources/` suit le manifeste |
 | `ONTBibleTranslation` | fait |
+
+## 24 décembre 2026 — en japonais et en chinois, chaque nom porte aussi l'écriture du pays
+
+Décision de l'auteur, au sélecteur : garder la forme latine et mettre à côté la
+transcription du pays, « aussi rigoureuse », ==partout, à chaque fois== —
+`ʾAvřāhām（アヴラーハーㇺ）`, `ʾAvřāhām（阿弗喇¯哈¯姆）`. Un programme retrouve la
+forme latine exacte à partir d'elle. **YHWH** n'en reçoit jamais : elle
+choisirait des voyelles.
+
+- **Où elle vit.** Dans les fiches `ja` et `zh-Hans` du vault, titres compris, sur
+  la branche `traductions-essai` ; l'outil et ses tables sont dans
+  `scripts/transcriptions/`. Elle ne s'écrit pas à la main.
+- **Jamais de NFKC** sur ces formes : il réécrit leurs marques. NFC est sans danger.
+- **Une transcription ne se coupe pas en fin de ligne.** Le japonais et le chinois
+  permettent une coupure entre deux caractères quelconques, et un titre long se
+  coupait au milieu de la sienne. Le remède est à l'affichage seulement : les
+  données, la recherche et le tri ne changent pas.
+- **Vu au simulateur iPhone**, en parchemin et en mystique : signes justes, aucun
+  carré vide. ==Aucun locuteur ne les a encore relues==, et ni un vrai iPhone ni un
+  Android ne les ont montrées.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleApp` | iOS : U+2060 entre les graphèmes de « （…） », à l'affichage, libellé VoiceOver sans joint (issue #1017, PR #1018, ouverte à l'heure où ceci s'écrit). Android : le même geste, avec un `BreakIterator` de caractères et une `contentDescription` sans joint |
+| `ONTBibleWebapp` | un `span` en `white-space: nowrap` autour de chaque « （…） », plutôt qu'un caractère invisible dans la page. « Le pourquoi » les porte déjà sur sa branche (PR #416) |
+| `ONTBibleTranslation` | fait sur `traductions-essai`, qui attend le passage d'iOS comme les autres langues |
+
+## 24 décembre 2026 — le site parle sept langues aux moteurs, et ses transcriptions ne se coupent plus
+
+**Le site est ouvert aux moteurs dans ses sept langues** (ONTBibleWebapp #429). `/en/`, `/es/`, `/de/`, `/he/`, `/ja/` et `/zh/` ne portent plus de `noindex`, le plan du site en déclare 3 220 adresses, chaque page porte un `hreflang` vers les six autres, et le pied propose les sept langues. Le corpus reste en français partout : seules l'interface et la prose du site sont traduites. Décision de l'auteur, au sélecteur.
+
+**La ligne `ONTBibleWebapp` de l'entrée précédente n'est plus exacte.** Elle annonçait un `span` en `white-space: nowrap` autour de chaque « （…） ». Mesuré sur /ja/why à 320 px, `nowrap` poussait « （イェ˘ルーシャーラ゚イィㇺ） » hors de l'écran dès le corps par défaut. Ce qui est en ligne (ONTBibleWebapp #431) :
+
+- **les bornes d'iOS**, reprises telles quelles : une « （…） » de 24 graphèmes au plus, sans 、，。； ni espace, est une transcription ; au-delà, c'est de la prose, et elle se coupe ;
+- la coupure reste permise **après ・ ＝ ゠ · -** ;
+- chaque morceau est un `span` en `inline-block` borné à la colonne : il ne se coupe à l'intérieur que s'il ne tient sur aucune ligne entière ;
+- **la ponctuation fermante (、。」 …) est soudée au dernier morceau.** Sans elle, un 、 commençait une ligne à 1,6 × : un `inline-block` interrompt la règle du navigateur qui l'empêche (kinsoku). Côté iOS, le joint U+2060 ne crée pas cette frontière, et Core Text tient la règle seul.
+
+Rien n'est écrit dans le texte : le copier-coller, la recherche et les attributs `title` et `aria-label` voient les caractères tels quels.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleApp` | rien à porter. Si Android rend une transcription par blocs séparés plutôt que par un joint, la ponctuation fermante doit les suivre, pour la raison ci-dessus |
+| `ONTBibleWebapp` | fait — #429, #431 |
+| `ONTBibleTranslation` | rien. Les fiches `ja` et `zh-Hans` passeront par la même fonction (`domain::transcription`) dès qu'elles atteindront le site : titres de fiches et rangées du lexique l'appellent déjà |
