@@ -18,7 +18,15 @@ spec = importlib.util.spec_from_file_location("ont_kb_documents", RACINE / "kb-p
 documents = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(documents)
 
-DOMAINES = {"grammaire", "concepts", "histoire", "sources", "interpretations", "decisions", "methodes"}
+DOMAINES = {"grammaire", "concepts", "histoire", "sources", "interpretations", "decisions", "methodes", "monde_du_lecteur"}
+# Ces notices disent ce qu'un lecteur d'aujourd'hui apporte avec lui, pas ce que dit le texte.
+# Elles ne paraissent que si la tâche nomme un lecteur, une langue ou un pays : sinon elles
+# prendraient la place des notices sur l'hébreu dans un dossier de traduction.
+APPELS_DU_LECTEUR = re.compile(
+    r"\b(?:lecteurs?|lectrices?|lectorat|traduire en|"
+    r"anglais\w*|anglophones?|american\w*|americain\w*|african\w*|africain\w*|nigerian\w*|yoruba|igbo|akan|kikuyu|"
+    r"jamaic\w*|jamaiq\w*|indien\w*|espagnol\w*|hispano\w*|mexic\w*|quechua|aymara|maya|nahuatl|mapuche|"
+    r"allemand\w*|germanophones?|japon\w*|chinois\w*|chine|coree\w*|israelien\w*|arabophones?|hebreu moderne)\b")
 MOTS_OUTILS = set("a au aux avec ce ces cet cette dans de des du elle elles en et est il ils je la le les leur lui ma mais me mes mon ne nos notre nous on ou par pas plus pour pourquoi que quel quelle quelles quels qui sa se ses si son sont sur ta te tes toi ton tu un une vos votre vous y ca cest jai jaimerais peux peut voudrais explique expliquer aide travailler taffer faut comment faire travail sujet concernant propos".split())
 
 
@@ -148,7 +156,10 @@ def notices_pertinentes(vault, texte, limite=8, data=None):
         return []
     with sqlite3.connect(":memory:") as db:
         db.execute("CREATE VIRTUAL TABLE notices USING fts5(titre, aliases, texte)")
+        lecteur = APPELS_DU_LECTEUR.search(documents.normaliser(texte))
         for i, n in enumerate(data["notices"], 1):
+            if n["domaine"] == "monde_du_lecteur" and not lecteur:
+                continue
             db.execute("INSERT INTO notices(rowid,titre,aliases,texte) VALUES(?,?,?,?)",
                        (i, documents.normaliser(n["titre"]), documents.normaliser(" ".join(n["aliases"])),
                         documents.normaliser(n["texte"] or " ".join(s.get("ancre", "") for s in n["sources"]))))

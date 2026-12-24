@@ -58,6 +58,10 @@ CAS = [
     ("Le bet sans dagesh se prononce-t-il [β] bilabial ou [v] labio-dental ?", ["KB-0074"], ["labio-dental", "trait secondaire"]),
     ("Le vav consonne se disait-il w ou v chez les Tibériens ?", ["KB-0075"], ["Palestine", "babylonienne"]),
     ("Le resh ancien était-il roulé ou uvulaire ?", ["KB-0076"], ["vibrante alvéolaire", "uvulaire avancé"]),
+    ("Pour un lecteur chinois, le cœur pense-t-il ?", ["KB-0160"], ["Mèngzǐ"]),
+    ("Quels mots allemands le nazisme a-t-il abîmés ?", ["KB-0128"], ["Boden"]),
+    ("Que sait déjà un lecteur israélien du mot ʿolam ?", ["KB-0155"], ["le-ʿolam"]),
+    ("Un lecteur yoruba et le souffle de Genèse 2:7", ["KB-0103"], ["potier"]),
     ("Merci, peux-tu vérifier si le piel veut toujours dire intensif ?", ["KB-0006"], ["causatif", "Gesenius"]),
     ("Les tests passent. La session du vault demande si la forme nue majoritaire est forcément la forme de citation.", ["KB-0073"], ["trois questions distinctes"]),
 ]
