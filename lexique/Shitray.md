@@ -13,7 +13,7 @@
 
 ## L'homme du Shāřōn
 
-Le Shāřōn est une longue plaine au bord de la mer, avec de bons pâturages. Shitřay y est né, ou y habite : on l'appelle « *le Shāřōnī* » (*1 Chroniques* 27:29). [[Dawid|Dāwid]] lui confie les bœufs qui paissent là. Il connaît donc le terrain. Le texte hébreu porte deux façons d'écrire son nom, celle-ci et *Shiřtay*. Deux lettres ont changé de place.
+Le [[Sharon|Shāřōn]] est une longue plaine au bord de la mer, avec de bons pâturages. Shitřay y est né, ou y habite : on l'appelle « *le [[Sharon|Shāřōnī]]* » (*1 Chroniques* 27:29). [[Dawid|Dāwid]] lui confie les bœufs qui paissent là. Il connaît donc le terrain. Le texte hébreu porte deux façons d'écrire son nom, celle-ci et *Shiřtay*. Deux lettres ont changé de place.
 
 ## D'où nous le savons
 

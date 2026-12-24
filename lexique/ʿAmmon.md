@@ -18,7 +18,7 @@ Le texte ne dit presque jamais « ʿAmmōn » tout court. Sur cent six emplois
 
 ## Le pays
 
-À l'orient du [[Yařdén]], au bord du désert, en amont du torrent du Yabboq. Sa ville est Řabbāh — *Řabbath bəné ʿAmmōn* —, que le corpus appelle aussi ==la ville de la **məlūkhāh**==. Elle garde son **shém** aujourd'hui encore : c'est ʿAmman. On y montrait le lit de fer d'[[ʿŌg]], le dernier des **řəfāʾīm** (*Deutéronome* 3:11).
+À l'orient du [[Yařdén]], au bord du désert, en amont du torrent du Yabboq. Sa ville est [[Rabbah|Řabbāh]] — *Řabbath bəné ʿAmmōn* —, que le corpus appelle aussi ==la ville de la **məlūkhāh**==. Elle garde son **shém** aujourd'hui encore : c'est ʿAmman. On y montrait le lit de fer d'[[ʿŌg]], le dernier des **řəfāʾīm** (*Deutéronome* 3:11).
 
 Ce peuple a laissé sa propre écriture. Une bouteille de bronze trouvée à Tell Siran, dans ʿAmman, nomme un « *ʿAmmīnādāv, roi des fils d'ʿAmmōn* » : ==ils se disaient comme le texte les dit==. Une pierre de la citadelle, du IXᵉ siècle avant notre ère, porte le nom de leur dieu, [[Milkom]].
 
@@ -28,7 +28,7 @@ D'abord ==un pays donné==. Quand [[Yisřāʾél]] longe sa frontière, **YHWH**
 
 Puis ==une porte fermée==. « *L'ʿAmmōnī et le [[Moʾav|Mōʾāvī]] n'entreront pas dans le* **qāhāl** *de* **YHWH** », parce qu'ils ne sont pas venus au-devant d'[[Yisřāʾél]] avec le pain et l'eau, sur le chemin (*Deutéronome* 23:4-5 (23:3-4)).
 
-Puis ==un adversaire constant==. [[Yiftaḥ|Yiftāḥ]] le [[Gilʿad|Gilʿādī]] les combat (*Juges* 11). Le premier geste de [[Shaʾul-fils-de-Qish|Shāʾūl]] roi est de délivrer [[Yavesh|Yāvésh]] de [[Gilʿād]] que [[Naḥash-qui-assiege-Yavesh-Gilʿad|Nāḥāsh]] l'ʿAmmōnī menace de crever l'œil droit (*1 Samuel* 11). [[Dāwid]] fait assiéger Řabbāh, et c'est pendant ce siège, resté à [[Yerushalayim|Yəřūshālayim]], qu'il fait venir [[Bat-Shevaʿ|Bath-Shèvaʿ]] (*2 Samuel* 11).
+Puis ==un adversaire constant==. [[Yiftaḥ|Yiftāḥ]] le [[Gilʿad|Gilʿādī]] les combat (*Juges* 11). Le premier geste de [[Shaʾul-fils-de-Qish|Shāʾūl]] roi est de délivrer [[Yavesh|Yāvésh]] de [[Gilʿād]] que [[Naḥash-qui-assiege-Yavesh-Gilʿad|Nāḥāsh]] l'ʿAmmōnī menace de crever l'œil droit (*1 Samuel* 11). [[Dāwid]] fait assiéger [[Rabbah|Řabbāh]], et c'est pendant ce siège, resté à [[Yerushalayim|Yəřūshālayim]], qu'il fait venir [[Bat-Shevaʿ|Bath-Shèvaʿ]] (*2 Samuel* 11).
 
 Et jusqu'au bout. [[Yehoshafat|Yəhōshāfāt]] voit monter contre [[Yehudah|Yəhūdāh]] une coalition des fils de [[Mōʾāv]], des fils d'ʿAmmōn et de la montagne de [[Séʿīř]] (*2 Chroniques* 20). Les **nəvīʾīm** les nomment parmi les peuples à qui le **mishpāt** est annoncé.
 

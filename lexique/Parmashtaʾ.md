@@ -16,7 +16,7 @@
 
 La liste des fils de [[Haman|Hāmān]] tient en trois versets. Pařmashtāʾ ouvre le dernier (*Esther* 9:9).
 
-On ne compte pas ces dix hommes avec les autres morts de Shūshan. Il y a les cinq cents, dont aucun n'a de nom, et il y a « *les dix fils de [[Haman|Hāmān]]* », nommés un par un. Leur père s'était déclaré l'ennemi de tous les [[Yehudah|Yəhūdīm]]. Le livre tient à dire que sa maison est finie.
+On ne compte pas ces dix hommes avec les autres morts de [[Shushan|Shūshan]]. Il y a les cinq cents, dont aucun n'a de nom, et il y a « *les dix fils de [[Haman|Hāmān]]* », nommés un par un. Leur père s'était déclaré l'ennemi de tous les [[Yehudah|Yəhūdīm]]. Le livre tient à dire que sa maison est finie.
 
 ## Voir aussi
 

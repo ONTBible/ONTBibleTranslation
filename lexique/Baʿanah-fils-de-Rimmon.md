@@ -13,7 +13,7 @@
 
 ## Au service de celui qu'il va tuer
 
-Baʿănāh et son frère [[Rekhav-fils-de-Rimmon|Řékhāv]] commandent des bandes armées pour le fils de [[Shaʾul-fils-de-Qish|Shāʾūl]], [[ʾIsh-Boshet|ʾĪsh-Boshèth]]. Ils sont de Bəʾéřōth, une ville comptée dans la tribu de [[Binyamin|Binyāmin]] (*2 Samuel* 4:2). C'est aussi la tribu de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Ils font donc partie des siens.
+Baʿănāh et son frère [[Rekhav-fils-de-Rimmon|Řékhāv]] commandent des bandes armées pour le fils de [[Shaʾul-fils-de-Qish|Shāʾūl]], [[ʾIsh-Boshet|ʾĪsh-Boshèth]]. Ils sont de [[Beʾerot|Bəʾéřōth]], une ville comptée dans la tribu de [[Binyamin|Binyāmin]] (*2 Samuel* 4:2). C'est aussi la tribu de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Ils font donc partie des siens.
 
 [[ʾAvner|ʾAvnéř]], l'homme fort du royaume, vient d'être tué. Tout le monde a peur.
 

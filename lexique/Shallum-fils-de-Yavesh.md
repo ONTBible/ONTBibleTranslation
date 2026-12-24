@@ -19,7 +19,7 @@
 
 ## Un mois de règne
 
-==Il tient un mois.== [[Menaḥem-fils-de-Gadi|Mənaḥém]], fils de [[Gadi|Gādī]], monte de [[Tirtsah|Tiřtsāh]], l'ancienne capitale. Il entre dans [[Shomron|Shoməřōn]], tue Shallūm et devient **mèlèkh** (*2 Rois* 15:13-14).
+==Il tient un mois.== [[Menaḥem-fils-de-Gadi|Mənaḥém]], fils de [[Gadi|Gādī]], monte de [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], l'ancienne capitale. Il entre dans [[Shomron|Shoməřōn]], tue Shallūm et devient **mèlèkh** (*2 Rois* 15:13-14).
 
 Le livre des *Rois* juge chaque **mèlèkh** de [[Yisraʾel|Yisřāʾél]], presque toujours en mal. Sur Shallūm, il ne donne aucun avis. Il renvoie seulement à un autre livre, aujourd'hui perdu, pour « *le complot qu'il a formé* » (*2 Rois* 15:15).
 

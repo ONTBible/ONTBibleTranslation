@@ -26,7 +26,7 @@ Kālév a encore des enfants de deux concubines, des femmes unies à lui avec un
 
 ## Des fils qui sont des villes
 
-Dans la liste, beaucoup de noms ne sont pas seulement ceux de personnes. [[Meshaʿ-fils-de-Kalev|Méshāʿ]], le premier-né, est « *père de [[Zif|Zīf]]* ». Plus loin viennent [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], [[Madmannah|Madmannāh]], Qiřyath Yəʿāřīm. Ce sont des villes et des villages du pays de [[Yehudah|Yəhūdāh]].
+Dans la liste, beaucoup de noms ne sont pas seulement ceux de personnes. [[Meshaʿ-fils-de-Kalev|Méshāʿ]], le premier-né, est « *père de [[Zif|Zīf]]* ». Plus loin viennent [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], [[Madmannah|Madmannāh]], [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]. Ce sont des villes et des villages du pays de [[Yehudah|Yəhūdāh]].
 
 « Père » veut dire ici : ancêtre de ceux qui y habitent, ou fondateur. La liste sert ainsi de carte. Elle montre où vivaient les gens qui se disaient de la famille de Kālév.
 

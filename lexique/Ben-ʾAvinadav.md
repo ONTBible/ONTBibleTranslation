@@ -14,7 +14,7 @@
 
 ## Gendre du mèlèkh
 
-Bèn-ʾĂvīnādāv est le quatrième des douze intendants. Il a la charge de toute la région de Doʾř (*1 Rois* 4:11).
+Bèn-ʾĂvīnādāv est le quatrième des douze intendants. Il a la charge de toute la région de [[Dor|Doʾř]] (*1 Rois* 4:11).
 
 Le verset ajoute une chose sur sa vie : [[Tafat|Tāfath]], fille de [[Shelomoh|Shəlomoh]], « *fut sa **ʾishshāh*** ». Celui qui nourrit un mois par an la table du **mèlèkh** est donc aussi de sa famille. Un seul autre intendant est dans ce cas, [[ʾAḥimaʿats-gendre-de-Shelomoh|ʾĂḥīmaʿats]], en [[Naftali|Naftālī]].
 

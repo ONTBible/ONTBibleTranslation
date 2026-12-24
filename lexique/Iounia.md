@@ -8,7 +8,7 @@
 
 ## Le **Shém**
 
-(*Iounia* / Ἰουνία) est un nom latin écrit à la grecque. On ne sait pas ce qu'il veut dire. Le verset écrit *Iounian*. Selon l'accent qu'on y met, c'est une femme, Iounia, ou un homme, Iounias. Iounia était un nom de femme courant à Rōmē.
+(*Iounia* / Ἰουνία) est un nom latin écrit à la grecque. On ne sait pas ce qu'il veut dire. Le verset écrit *Iounian*. Selon l'accent qu'on y met, c'est une femme, Iounia, ou un homme, Iounias. Iounia était un nom de femme courant à [[Rome|Rōmē]].
 
 ## Remarquable parmi les envoyés
 

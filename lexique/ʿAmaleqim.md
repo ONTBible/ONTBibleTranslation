@@ -32,7 +32,7 @@ Les anciens lecteurs l'avaient vu. Rashi, au onzième siècle, l'écrit en une l
 
 Dans la Genèse, ils ne sont qu'une étape. Mais ils habitent ==sur la route par où l'on sortira de [[Mitsrayim|Mitsřayim]]==.
 
-Quand [[Yisraʾel|Yisřāʾél]] vient de traverser la mer, ils sont les premiers à l'attaquer, à Řəfīdīm (Exode 17:8). Le Deutéronome dit comment : ils ont coupé ==la queue de la colonne==, les traînards, « *alors que tu étais épuisé et à bout* » (Deutéronome 25:18). Le verbe est tiré du mot « queue ».
+Quand [[Yisraʾel|Yisřāʾél]] vient de traverser la mer, ils sont les premiers à l'attaquer, à [[Refidim|Řəfīdīm]] (Exode 17:8). Le Deutéronome dit comment : ils ont coupé ==la queue de la colonne==, les traînards, « *alors que tu étais épuisé et à bout* » (Deutéronome 25:18). Le verbe est tiré du mot « queue ».
 
 ## Voir aussi
 

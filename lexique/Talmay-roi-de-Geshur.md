@@ -10,7 +10,7 @@
 
 ## Beau-père de Dāwid
 
-Talmay est le **mèlèkh** de Gəshūř, un petit royaume du pays d'[[ʾAram|ʾĂřām]]. Son père s'appelle [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd]]. Sa fille [[Maʿakhah-fille-de-Talmay|Maʿăkhāh]] épouse [[Dawid|Dāwid]], qui règne alors à [[Ḥevron|Ḥèvřōn]] (*2 Samuel* 3:3). Leur fils est [[ʾAvshalom|ʾAvshālōm]].
+Talmay est le **mèlèkh** de [[Geshur|Gəshūř]], un petit royaume du pays d'[[ʾAram|ʾĂřām]]. Son père s'appelle [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd]]. Sa fille [[Maʿakhah-fille-de-Talmay|Maʿăkhāh]] épouse [[Dawid|Dāwid]], qui règne alors à [[Ḥevron|Ḥèvřōn]] (*2 Samuel* 3:3). Leur fils est [[ʾAvshalom|ʾAvshālōm]].
 
 ## Un refuge pour son petit-fils
 

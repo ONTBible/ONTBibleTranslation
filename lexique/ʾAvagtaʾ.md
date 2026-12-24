@@ -14,7 +14,7 @@
 
 ## Le cinquième des sept
 
-Au septième jour du festin de Shūshan, le roi [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] est gai de vin. Il donne un ordre à sept hommes qui servent devant lui. ʾĂvagthāʾ est le cinquième (*Esther* 1:10).
+Au septième jour du festin de [[Shushan|Shūshan]], le roi [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] est gai de vin. Il donne un ordre à sept hommes qui servent devant lui. ʾĂvagthāʾ est le cinquième (*Esther* 1:10).
 
 Le mot hébreu pour ces hommes est *sāřīsīm* : des serviteurs du palais, souvent des eunuques, qui peuvent entrer chez les femmes du roi. On les envoie pour cela chez la reine. Ils reviendront sans elle.
 

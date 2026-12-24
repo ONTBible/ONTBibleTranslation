@@ -14,7 +14,7 @@
 
 ## L'homme en prison
 
-Hērōdēs gouverne le [[Galil|Gālīl]] avec le titre de tétrarque : un petit souverain, placé sous l'autorité de Rōmē. Il a épousé [[Herodias|Hērōdias]], qui était l'**ʾishshāh** de son frère [[Filippos-premier-mari-de-Herodias|Filippos]].
+Hērōdēs gouverne le [[Galil|Gālīl]] avec le titre de tétrarque : un petit souverain, placé sous l'autorité de [[Rome|Rōmē]]. Il a épousé [[Herodias|Hērōdias]], qui était l'**ʾishshāh** de son frère [[Filippos-premier-mari-de-Herodias|Filippos]].
 
 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui immerge les gens dans l'eau, le lui dit en face : « *Il ne t'est pas permis d'avoir la **ʾishshāh** de ton frère* » (*Marc* 6:18). Hērōdēs le fait arrêter et enchaîner.
 

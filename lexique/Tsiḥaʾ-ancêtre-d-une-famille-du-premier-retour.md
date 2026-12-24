@@ -14,7 +14,7 @@
 
 ## En tête des serviteurs du temple
 
-Les *nəthīnīm*, les « donnés », sont attachés au temple pour aider les [[Lewi|Ləwiyyim]]. Quand on compte ceux qui rentrent de [[Bavel|Bāvèl]], la famille de Tsīḥāʾ est la première nommée (*Esdras* 2:43 ; *Néhémie* 7:46). Plus tard, à [[Yerushalayim|Yəřūshālayim]], ces serviteurs habitent la colline du ʿOfèl. Deux hommes sont à leur tête, et l'un s'appelle aussi [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] (*Néhémie* 11:21). Il est peut-être de la même famille, ou il en porte seulement le nom.
+Les *nəthīnīm*, les « donnés », sont attachés au temple pour aider les [[Lewi|Ləwiyyim]]. Quand on compte ceux qui rentrent de [[Bavel|Bāvèl]], la famille de Tsīḥāʾ est la première nommée (*Esdras* 2:43 ; *Néhémie* 7:46). Plus tard, à [[Yerushalayim|Yəřūshālayim]], ces serviteurs habitent la colline du [[ʿOfel|ʿOfèl]]. Deux hommes sont à leur tête, et l'un s'appelle aussi [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] (*Néhémie* 11:21). Il est peut-être de la même famille, ou il en porte seulement le nom.
 
 ## Le même nom
 

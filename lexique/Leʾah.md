@@ -31,7 +31,7 @@ Aucune de ces lectures n'est sûre, et l'ONT ne choisit pas.
 
 ### Où elle repose
 
-Le récit ne raconte pas sa mort. Il la dit une seule fois, dans la bouche de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] mourant, qui demande à être enseveli à Makhpélāh avec [[ʾAvřāhām]], [[Sāřāh]], [[Yitsḥāq]] et [[Řivqāh]] — « *et là, j'ai enseveli Léʾāh* » (*Genèse* 49:31).
+Le récit ne raconte pas sa mort. Il la dit une seule fois, dans la bouche de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] mourant, qui demande à être enseveli à [[Makhpelah|Makhpélāh]] avec [[ʾAvřāhām]], [[Sāřāh]], [[Yitsḥāq]] et [[Řivqāh]] — « *et là, j'ai enseveli Léʾāh* » (*Genèse* 49:31).
 
 ==Celle qu'il n'avait pas choisie repose à côté de lui.== [[Řāḥél]] est restée au bord de la route.
 

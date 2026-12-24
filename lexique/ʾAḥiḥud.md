@@ -15,7 +15,7 @@
 
 ## Une famille déplacée
 
-Les fils d'ʾÉḥūd sont des chefs de famille à Gèvaʿ, une ville de [[Binyamin|Binyāmin]]. On les emmène de force à [[Manaḥat|Mānāḥath]] (*1 Chroniques* 8:6). Le texte ajoute, à propos de [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] semble-t-il : « *c'est lui qui les emmena, et il engendra [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] et ʾĂḥīḥud* » (*1 Chroniques* 8:7).
+Les fils d'[[ʾEḥud|ʾÉḥūd]] sont des chefs de famille à [[Gevaʿ|Gèvaʿ]], une ville de [[Binyamin|Binyāmin]]. On les emmène de force à [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]] (*1 Chroniques* 8:6). Le texte ajoute, à propos de [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] semble-t-il : « *c'est lui qui les emmena, et il engendra [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] et ʾĂḥīḥud* » (*1 Chroniques* 8:7).
 
 Qui est donc le père d'ʾĂḥīḥud ? [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], si l'on suit la phrase. On le range aussi parmi les fils d'[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]. Le passage est si serré que les deux lectures existent.
 

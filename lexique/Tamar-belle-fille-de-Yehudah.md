@@ -18,7 +18,7 @@
 
 ## Le voile, le sceau et le bâton
 
-Un jour, on lui dit que son beau-père monte à Timnāh pour la tonte. Elle quitte ses habits de veuve, se couvre d'un voile et s'assoit au bord de la route. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] ne la reconnaît pas. Il la prend pour une prostituée et lui promet un chevreau. En gage, elle demande son sceau, son cordon et son bâton (*Genèse* 38:18).
+Un jour, on lui dit que son beau-père monte à [[Timnah|Timnāh]] pour la tonte. Elle quitte ses habits de veuve, se couvre d'un voile et s'assoit au bord de la route. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] ne la reconnaît pas. Il la prend pour une prostituée et lui promet un chevreau. En gage, elle demande son sceau, son cordon et son bâton (*Genèse* 38:18).
 
 Puis elle rentre et remet ses habits de veuve. Elle est enceinte.
 

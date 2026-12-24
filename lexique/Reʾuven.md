@@ -17,9 +17,9 @@
 
 ## Le pays des troupeaux
 
-Au bout du désert, les fils de Řəʾūvén et les fils de Gad ont ==beaucoup de bétail, énormément==. Ils regardent le pays de Yaʿzéř et le pays de [[Gilʿād]], « *et voici : le lieu était un lieu de troupeaux* » (*Nombres* 32:1). Ils demandent à rester là, de ce côté du fleuve. [[Moshèh]] y voit d'abord une désertion, et ils promettent de passer en armes devant leurs frères jusqu'à ce que le pays soit pris. Ils tiendront parole, et reviendront.
+Au bout du désert, les fils de Řəʾūvén et les fils de Gad ont ==beaucoup de bétail, énormément==. Ils regardent le pays de [[Yaʿzer|Yaʿzéř]] et le pays de [[Gilʿād]], « *et voici : le lieu était un lieu de troupeaux* » (*Nombres* 32:1). Ils demandent à rester là, de ce côté du fleuve. [[Moshèh]] y voit d'abord une désertion, et ils promettent de passer en armes devant leurs frères jusqu'à ce que le pays soit pris. Ils tiendront parole, et reviendront.
 
-*Nombres* 32:37-38 donne la liste des villes qu'ils rebâtissent. Un roi de [[Mōʾāv]], Mésha, en nomme deux sur une pierre gravée au IXᵉ siècle avant notre ère : Baʿal-Məʿōn et Qiřyāthayim. Il dit les avoir bâties, lui. Il parle des gens de Gad, installés dans le pays depuis longtemps ; ==il ne nomme pas Řəʾūvén==.
+*Nombres* 32:37-38 donne la liste des villes qu'ils rebâtissent. Un roi de [[Mōʾāv]], Mésha, en nomme deux sur une pierre gravée au IXᵉ siècle avant notre ère : [[Baʿal-Meʿon|Baʿal-Məʿōn]] et [[Qiryatayim|Qiřyāthayim]]. Il dit les avoir bâties, lui. Il parle des gens de Gad, installés dans le pays depuis longtemps ; ==il ne nomme pas Řəʾūvén==.
 
 [[Datan|Dāthān]] et [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], qui se dressent avec [[Qořaḥ]] contre [[Mosheh|Moshèh]], sont de cette tribu (*Nombres* 16:1).
 

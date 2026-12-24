@@ -15,7 +15,7 @@
 
 ## Une famille qui change de ville
 
-*1 Chroniques* 8 dresse la liste des familles de la tribu de [[Binyamin|Binyāmin]]. Celle d'[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] habite Gèvaʿ. Puis elle doit partir : on l'emmène à [[Manaḥat|Mānāḥath]], sans que le texte dise qui l'y oblige (*1 Chroniques* 8:6).
+*1 Chroniques* 8 dresse la liste des familles de la tribu de [[Binyamin|Binyāmin]]. Celle d'[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] habite [[Gevaʿ|Gèvaʿ]]. Puis elle doit partir : on l'emmène à [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]], sans que le texte dise qui l'y oblige (*1 Chroniques* 8:6).
 
 ʾĂḥiyyāh est nommé juste après, entre [[Naʿaman-fils-d-ʾEhud|Naʿămān]] et [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] (*1 Chroniques* 8:7). Le texte ne dit rien d'autre de lui.
 

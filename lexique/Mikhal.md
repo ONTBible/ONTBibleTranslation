@@ -18,7 +18,7 @@ Elle est la plus jeune des deux filles de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1
 
 La première fenêtre. Les hommes de [[Shaʾul-fils-de-Qish|Shāʾūl]] gardent la maison pour tuer [[Dawid|Dāwid]] au matin. Mīkhal le fait descendre par la fenêtre, et il s'enfuit. Puis elle couche les *təřāfīm* dans le lit, pose à la tête un ouvrage de poil de chèvre — le mot hébreu n'est pas sûr —, et couvre le tout d'un vêtement (*1 Samuel* 19:12-13). Devant son père, elle ment pour couvrir son mari.
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] la donne alors à un autre homme, Palti, fils de [[Layish]] (*1 Samuel* 25:44). Des années plus tard, [[Dawid|Dāwid]] exige qu'on la lui rende. Son mari la suit en pleurant jusqu'à Baḥūřīm, et il faut qu'[[ʾAvner|ʾAvnéř]] lui dise : « *Va, retourne* » (*2 Samuel* 3:16). Le texte donne ses larmes à lui. Il ne dit rien de ce qu'elle éprouve.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] la donne alors à un autre homme, Palti, fils de [[Layish]] (*1 Samuel* 25:44). Des années plus tard, [[Dawid|Dāwid]] exige qu'on la lui rende. Son mari la suit en pleurant jusqu'à [[Baḥurim|Baḥūřīm]], et il faut qu'[[ʾAvner|ʾAvnéř]] lui dise : « *Va, retourne* » (*2 Samuel* 3:16). Le texte donne ses larmes à lui. Il ne dit rien de ce qu'elle éprouve.
 
 La seconde fenêtre. Le coffre de **YHWH** entre dans la ville de [[Dawid|Dāwid]], et [[Dawid|Dāwid]] saute et tournoie devant **YHWH**. « *Mīkhal, fille de [[Shaʾul-fils-de-Qish|Shāʾūl]], regardait par la fenêtre* » — le texte ne dit pas « femme de [[Dawid|Dāwid]] » — « *et elle le méprisa dans son **lév*** » (*2 Samuel* 6:16).
 

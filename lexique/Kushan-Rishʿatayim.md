@@ -18,7 +18,7 @@
 
 ## Un roi venu de très loin
 
-Kūshan est le **mèlèkh**, le roi, d'ʾĂřam Nahăřāyim, « [[ʾAram|ʾĂřām]] des deux fleuves ». C'est le pays entre les grands fleuves, bien au septentrion de [[Kenaʿan|Kənaʿan]].
+Kūshan est le **mèlèkh**, le roi, d'[[ʾAram-Naharayim|ʾĂřam Nahăřāyim]], « [[ʾAram|ʾĂřām]] des deux fleuves ». C'est le pays entre les grands fleuves, bien au septentrion de [[Kenaʿan|Kənaʿan]].
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] s'est mis à servir d'autres dieux. **YHWH** le livre à ce roi, et le peuple le sert huit ans (*Juges* 3:8).
 

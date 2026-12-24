@@ -14,7 +14,7 @@
 
 ## Celui qui emmène les siens
 
-Des familles de [[Binyamin|Binyāmin]] quittent la ville de Gèvaʿ pour [[Manaḥat|Mānāḥath]]. Trois hommes sont nommés, puis le texte précise, au singulier : « *c'est lui qui les emmena* » (*1 Chroniques* 8:7). Géřāʾ est le dernier des trois, donc c'est sans doute de lui qu'il s'agit.
+Des familles de [[Binyamin|Binyāmin]] quittent la ville de [[Gevaʿ|Gèvaʿ]] pour [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]]. Trois hommes sont nommés, puis le texte précise, au singulier : « *c'est lui qui les emmena* » (*1 Chroniques* 8:7). Géřāʾ est le dernier des trois, donc c'est sans doute de lui qu'il s'agit.
 
 La phrase continue : « *et il engendra [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] et [[ʾAḥiḥud|ʾĂḥīḥud]]* ». Là encore, « il » peut être Géřāʾ, ou bien [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]. Le texte ne tranche pas.
 

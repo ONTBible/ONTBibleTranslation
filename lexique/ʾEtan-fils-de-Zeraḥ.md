@@ -16,7 +16,7 @@
 
 ʾÉthān est le petit-fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Son père [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] est l'un des deux jumeaux de [[Tamar-belle-fille-de-Yehudah|Tāmāř]] (*1 Chroniques* 2:4-6).
 
-Un [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] est resté célèbre pour sa sagesse. On l'appelle hā-ʾÈzřāḥī (*1 Rois* 5:11 (4:31)). En hébreu, on retrouve dans ce surnom les trois lettres de Zèřaḥ. C'est ce qui fait penser au même homme, ou à un homme de sa famille. Le texte ne fait pas le lien lui-même. De celui-ci, il ne dit qu'une chose de plus : il a un fils, [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh]] (*1 Chroniques* 2:8).
+Un [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] est resté célèbre pour sa sagesse. On l'appelle hā-[[ʾEzraḥi|ʾÈzřāḥī]] (*1 Rois* 5:11 (4:31)). En hébreu, on retrouve dans ce surnom les trois lettres de Zèřaḥ. C'est ce qui fait penser au même homme, ou à un homme de sa famille. Le texte ne fait pas le lien lui-même. De celui-ci, il ne dit qu'une chose de plus : il a un fils, [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh]] (*1 Chroniques* 2:8).
 
 ## Voir aussi
 

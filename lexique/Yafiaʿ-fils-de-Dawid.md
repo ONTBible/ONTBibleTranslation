@@ -15,7 +15,7 @@
 
 Yāfīaʿ est un des fils de [[Dawid|Dāwid]] nés à [[Yerushalayim|Yəřūshālayim]]. Il suit toujours [[Nefeg-fils-de-Dawid|Nèfèg]] dans les listes (*2 Samuel* 5:15 ; *1 Chroniques* 3:7). Sa mère n'est pas nommée, et rien n'est raconté de lui.
 
-Le nom existait dans le pays bien avant lui. Un **mèlèkh** de Lākhīsh le portait au temps de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 10:3), et un village aussi.
+Le nom existait dans le pays bien avant lui. Un **mèlèkh** de [[Lakhish|Lākhīsh]] le portait au temps de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 10:3), et un village aussi.
 
 ## Voir aussi
 

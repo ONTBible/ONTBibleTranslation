@@ -14,7 +14,7 @@
 
 ## Celui qui travaille avec nous
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] termine sa lettre à ceux de Rōmē en saluant une à une les personnes qu'il connaît là-bas. Pour Ourbanos, il écrit : « *Saluez Ourbanos, qui travaille avec nous dans l'Oint* » (*Romains* 16:9).
+[[Shaʾul-de-Tarsos|Shāʾūl]] termine sa lettre à ceux de [[Rome|Rōmē]] en saluant une à une les personnes qu'il connaît là-bas. Pour Ourbanos, il écrit : « *Saluez Ourbanos, qui travaille avec nous dans l'Oint* » (*Romains* 16:9).
 
 L'Oint, c'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Le mot grec employé ici, *sunergos*, désigne un compagnon de travail. [[Shaʾul-de-Tarsos|Shāʾūl]] ne dit pas de quel travail il s'agit, ni où ils l'ont fait ensemble. [[Stakhus]] est salué dans la même phrase.
 

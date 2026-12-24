@@ -2,7 +2,7 @@
 
 ## Une chambre sur le toit
 
-Elle vit à Shūném. Le texte dit « *une grande femme* » (*2 Rois* 4:8), c'est-à-dire riche et respectée. Il ne donne pas son nom.
+Elle vit à [[Shunem|Shūném]]. Le texte dit « *une grande femme* » (*2 Rois* 4:8), c'est-à-dire riche et respectée. Il ne donne pas son nom.
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] passe souvent par là. Elle insiste pour qu'il mange chez elle. Puis elle propose à son mari de lui bâtir une petite chambre en haut : « *Mettons-y pour lui un lit, une table, une chaise et une lampe* » (*2 Rois* 4:10).
 

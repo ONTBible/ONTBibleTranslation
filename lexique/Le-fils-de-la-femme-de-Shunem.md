@@ -2,7 +2,7 @@
 
 ## Un enfant qu'on n'attendait plus
 
-[[La-femme-de-Shunem|Sa mère]] vit à Shūném. Son père est vieux. [[ʾElishaʿ|ʾĔlīshāʿ]], qu'ils logent dans une chambre en haut de la maison, annonce sa naissance un an à l'avance. Sa mère n'ose pas y croire. Il naît pourtant à l'époque dite. Le texte ne donne pas son nom.
+[[La-femme-de-Shunem|Sa mère]] vit à [[Shunem|Shūném]]. Son père est vieux. [[ʾElishaʿ|ʾĔlīshāʿ]], qu'ils logent dans une chambre en haut de la maison, annonce sa naissance un an à l'avance. Sa mère n'ose pas y croire. Il naît pourtant à l'époque dite. Le texte ne donne pas son nom.
 
 ## Ma tête, ma tête
 

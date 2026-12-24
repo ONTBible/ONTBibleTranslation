@@ -25,7 +25,7 @@ Nous disons « prêtre », et nous voyons un homme devant un autel. L'autel es
 
 Le premier kohén de la Bible n'est pas de [[Yisraʾel|Yisřāʾél]]. [[ʾAvram|ʾAvřām]] revient d'une bataille. Un roi vient à sa rencontre avec du pain et du vin : [[Malki-tsedeq|Malkī-Tsèdèq]], roi de [[Shalem|Shālém]], « *kohén d'**ʾÉl ʿÈlyōn*** » (Genèse 14:18). Il le bénit, et il sort du récit.
 
-Il n'y a encore ni Temple, ni loi, ni tribu de [[Lewi|Léwī]]. ==La fonction est là avant l'institution.== D'autres peuples ont aussi leurs kohănīm : [[Yosef-fils-de-Yaʿaqov|Yōséf]] épouse la fille de celui de la ville d'ʾŌn (Genèse 41:45), et le beau-père de [[Mosheh|Moshèh]] est kohén de [[Midyan|Midyān]] (Exode 3:1).
+Il n'y a encore ni Temple, ni loi, ni tribu de [[Lewi|Léwī]]. ==La fonction est là avant l'institution.== D'autres peuples ont aussi leurs kohănīm : [[Yosef-fils-de-Yaʿaqov|Yōséf]] épouse la fille de celui de la ville d'[[ʾOn-ville-de-Mitsrayim|ʾŌn]] (Genèse 41:45), et le beau-père de [[Mosheh|Moshèh]] est kohén de [[Midyan|Midyān]] (Exode 3:1).
 
 ## Garder et servir
 

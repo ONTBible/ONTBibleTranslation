@@ -15,9 +15,9 @@
 
 ## L'ʿAřvāthī
 
-ʾĂvī-ʿAlvōn est un des Trente, la troupe d'élite de [[Dawid|Dāwid]]. On l'appelle « *l'ʿAřvāthī* » (*2 Samuel* 23:31). Ce surnom vient peut-être d'un lieu nommé d'après la *ʿăřāvāh*, la plaine sèche du bas [[Yarden|Yařdén]].
+ʾĂvī-ʿAlvōn est un des Trente, la troupe d'élite de [[Dawid|Dāwid]]. On l'appelle « *l'[[Bet-ha-ʿAravah|ʿAřvāthī]]* » (*2 Samuel* 23:31). Ce surnom vient peut-être d'un lieu nommé d'après la *ʿăřāvāh*, la plaine sèche du bas [[Yarden|Yařdén]].
 
-L'autre liste donne, à la même place, « *ʾĂvīʾél l'ʿAřvāthī* » (*1 Chroniques* 11:32). C'est sans doute le même homme. On ne sait pas laquelle des deux formes est la première.
+L'autre liste donne, à la même place, « *ʾĂvīʾél l'[[Bet-ha-ʿAravah|ʿAřvāthī]]* » (*1 Chroniques* 11:32). C'est sans doute le même homme. On ne sait pas laquelle des deux formes est la première.
 
 ## D'où nous le savons
 

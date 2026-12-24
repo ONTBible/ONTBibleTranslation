@@ -19,7 +19,7 @@
 
 Le texte écrit, à la suite : « [[Rafah-fils-de-Binʿaʾ|Řāfāh]] *son fils, [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]] son fils, ʾĀtsél son fils* » (*1 Chroniques* 8:37). On peut comprendre de deux façons. Ou bien les trois hommes sont frères, tous fils de [[Binʿaʾ|Binʿāʾ]]. Ou bien chacun est le fils du précédent, et ʾĀtsél a pour père [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]]. Beaucoup de listes de la Bible avancent de cette seconde façon.
 
-Il a aussi un frère, ʿÉshèq, dont les petits-fils sont des archers (*1 Chroniques* 8:39-40).
+Il a aussi un frère, [[ʿEsheq|ʿÉshèq]], dont les petits-fils sont des archers (*1 Chroniques* 8:39-40).
 
 ## Voir aussi
 

@@ -15,9 +15,9 @@
 
 ## Le nom d'une ville et de deux hommes
 
-Deux villes s'appellent aussi Yizřəʿèʾl. L'une est au septentrion. L'autre est dans les montagnes de [[Yehudah|Yəhūdāh]] (*Josué* 15:56), la tribu de cet homme.
+Deux villes s'appellent aussi [[Yizreʿeʾl|Yizřəʿèʾl]]. L'une est au septentrion. L'autre est dans les montagnes de [[Yehudah|Yəhūdāh]] (*Josué* 15:56), la tribu de cet homme.
 
-Il est le premier des trois frères liés à la ville de ʿÉtām (*1 Chroniques* 4:3). L'autre homme de ce nom est [[Yizreʿeʾl-fils-de-Hosheaʿ|un fils]] du **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]]. **YHWH** lui-même choisit ce nom pour l'enfant (*Osée* 1:4). Ici, personne n'explique le choix.
+Il est le premier des trois frères liés à la ville de [[ʿEtam|ʿÉtām]] (*1 Chroniques* 4:3). L'autre homme de ce nom est [[Yizreʿeʾl-fils-de-Hosheaʿ|un fils]] du **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]]. **YHWH** lui-même choisit ce nom pour l'enfant (*Osée* 1:4). Ici, personne n'explique le choix.
 
 ## Voir aussi
 

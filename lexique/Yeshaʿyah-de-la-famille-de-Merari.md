@@ -15,7 +15,7 @@
 
 ## Venu avec Ḥăshavyāh
 
-Yəshaʿyāh descend de [[Merari|Məřāřī]], un des trois fils de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Il vit à Kāsifyāʾ, ou près de là, quand des envoyés de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] viennent demander des hommes pour le sanctuaire de [[Yerushalayim|Yəřūshālayim]].
+Yəshaʿyāh descend de [[Merari|Məřāřī]], un des trois fils de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Il vit à [[Kasifyaʾ|Kāsifyāʾ]], ou près de là, quand des envoyés de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] viennent demander des hommes pour le sanctuaire de [[Yerushalayim|Yəřūshālayim]].
 
 Il part. Le verset le nomme avec [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]], et compte vingt hommes de leur parenté, frères et fils (*Esdras* 8:19).
 

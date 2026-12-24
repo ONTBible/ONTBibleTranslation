@@ -28,7 +28,7 @@ Les hommes ont honte. [[Dawid|Dāwid]] leur fait dire de rester à [[Yeriḥo|Y�
 
 Ḥānūn comprend trop tard ce qu'il a fait. Au lieu de s'excuser, il dépense mille *kikkāř* d'argent, des tonnes de métal, pour louer des chars et des cavaliers aux pays d'[[ʾAram|ʾĂřām]] (*1 Chroniques* 19:6).
 
-==Une visite de condoléances est devenue une guerre.== Ses alliés sont battus deux fois, puis sa ville de Řabbāh est assiégée et prise. [[Dawid|Dāwid]] y reçoit la lourde couronne d'or du **mèlèkh** (*2 Samuel* 12:30). Le texte ne dit pas ce qu'est devenu Ḥānūn.
+==Une visite de condoléances est devenue une guerre.== Ses alliés sont battus deux fois, puis sa ville de [[Rabbah|Řabbāh]] est assiégée et prise. [[Dawid|Dāwid]] y reçoit la lourde couronne d'or du **mèlèkh** (*2 Samuel* 12:30). Le texte ne dit pas ce qu'est devenu Ḥānūn.
 
 ## Voir aussi
 

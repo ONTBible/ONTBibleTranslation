@@ -14,7 +14,7 @@
 
 (*Yəřūshālayim* / יְרוּשָׁלַיִם), que le français appelle Jérusalem. Le nom est ==plus ancien que [[Yisraʾel|Yisřāʾél]]==. On le reconnaît déjà, vers le XIXe siècle avant notre ère, dans des textes de [[Mitsrayim|Mitsřayim]] qui maudissent des villes et des rois étrangers. Au XIVe, son prince écrit au pharaon, et ses tablettes disent *Urusalim*.
 
-Son sens est débattu, et l'ONT ne tranche pas. On y lit le plus souvent *yāřāh* — ==poser une fondation== — et *shālém*. Mais *shālém* peut être deux choses : le mot de l'entier, celui de **shālōm**, ou le nom d'un dieu, Shalem, dont les tablettes d'Ougarit racontent la naissance. ==La fondation de Shālém==, ou ==la fondation de l'entier== : la première lecture a la faveur des savants, et le nom peut laisser entendre les deux.
+Son sens est débattu, et l'ONT ne tranche pas. On y lit le plus souvent *yāřāh* — ==poser une fondation== — et *shālém*. Mais *shālém* peut être deux choses : le mot de l'entier, celui de **shālōm**, ou le nom d'un dieu, [[Shalem]], dont les tablettes d'Ougarit racontent la naissance. ==La fondation de Shālém==, ou ==la fondation de l'entier== : la première lecture a la faveur des savants, et le nom peut laisser entendre les deux.
 
 Le texte hébreu garde une trace de ce nom qui a bougé. Ses consonnes écrivent presque toujours ירושלם, sans le second *yod* : *Yerushalem*. Ses voyelles, elles, disent *Yəřūshālayim*. On l'explique d'ordinaire ainsi : les scribes ont gardé l'écrit ancien, et posé dessus la lecture de leur temps. Cinq versets seulement écrivent le *yod* en toutes lettres (Jérémie 26:18 ; Esther 2:6 ; 1 Chroniques 3:5 ; 2 Chroniques 25:1 et 32:9).
 

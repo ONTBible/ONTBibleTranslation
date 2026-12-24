@@ -13,7 +13,7 @@
 
 ## Elle vient de Rōmē
 
-Priskilla est la **ʾishshāh** d'[[Akulas]]. Un ordre de l'empereur a chassé de Rōmē tous les [[Yehudah|Yəhūdīm]], et le couple s'est installé à Korinthos. [[Shaʾul-de-Tarsos|Shāʾūl]] loge et travaille avec eux : ils font des tentes (*Actes* 18:2-3). Ils partent ensuite tous ensemble. Le couple s'arrête à Efesos.
+Priskilla est la **ʾishshāh** d'[[Akulas]]. Un ordre de l'empereur a chassé de [[Rome|Rōmē]] tous les [[Yehudah|Yəhūdīm]], et le couple s'est installé à Korinthos. [[Shaʾul-de-Tarsos|Shāʾūl]] loge et travaille avec eux : ils font des tentes (*Actes* 18:2-3). Ils partent ensuite tous ensemble. Le couple s'arrête à Efesos.
 
 ## Elle enseigne un homme savant
 

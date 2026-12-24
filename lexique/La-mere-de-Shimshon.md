@@ -2,7 +2,7 @@
 
 ## Une visite pour elle
 
-Elle vit à Tsořʿāh. Son mari s'appelle [[Manoaḥ|Mānōaḥ]]. D'elle, le texte ne donne pas le nom. Il dit qu'elle ne peut pas avoir d'enfant.
+Elle vit à [[Tsorʿah|Tsořʿāh]]. Son mari s'appelle [[Manoaḥ|Mānōaḥ]]. D'elle, le texte ne donne pas le nom. Il dit qu'elle ne peut pas avoir d'enfant.
 
 Le **malʾākh** de **YHWH**, son envoyé, se montre à elle, et à elle seule : « *Tu deviendras enceinte et tu mettras au monde un fils* » (*Juges* 13:3). Il lui donne des consignes précises. Pas de vin, rien d'interdit à manger. Et le rasoir ne passera pas sur la tête du garçon, car il sera mis à part pour **ʾĔlohīm** dès le ventre. Il commencera à délivrer [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] de la main des [[Pelishtim|Pəlishtīm]].
 
@@ -24,7 +24,7 @@ Il veut des instructions. L'envoyé le renvoie à ce qu'il a déjà dit : « *
 
 Elle a un fils, et c'est elle qui l'appelle [[Shimshon|Shimshōn]] (*Juges* 13:24).
 
-Quand il est grand, il veut épouser [[La-femme-de-Timnah-epouse-de-Shimshon|une femme de Timnāh]], chez les [[Pelishtim|Pəlishtīm]]. Son père et sa mère protestent : n'y a-t-il pas de femme dans ton peuple ? Ils ne savent pas que cela vient de **YHWH** (*Juges* 14:4). Elle descend pourtant avec eux à Timnāh. Le récit ne dit pas si elle a vu la fin de son fils.
+Quand il est grand, il veut épouser [[La-femme-de-Timnah-epouse-de-Shimshon|une femme de Timnāh]], chez les [[Pelishtim|Pəlishtīm]]. Son père et sa mère protestent : n'y a-t-il pas de femme dans ton peuple ? Ils ne savent pas que cela vient de **YHWH** (*Juges* 14:4). Elle descend pourtant avec eux à [[Timnah|Timnāh]]. Le récit ne dit pas si elle a vu la fin de son fils.
 
 ## D'où nous le savons
 

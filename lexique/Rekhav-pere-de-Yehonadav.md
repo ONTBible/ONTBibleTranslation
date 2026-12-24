@@ -20,7 +20,7 @@ Ses descendants, eux, portent le nom de l'ancêtre. On les appelle « la maison
 
 ## Des gens venus de Ḥammath
 
-Une liste de *1 Chroniques* remonte plus haut. Elle nomme des familles de scribes qui habitent à Yaʿbéts. Ce sont, dit-elle, « *les [[Qeni|Qīnīm]] venus de [[Ḥammat|Ḥammath]], père de la maison de Řékhāv* » (*1 Chroniques* 2:55).
+Une liste de *1 Chroniques* remonte plus haut. Elle nomme des familles de scribes qui habitent à [[Yaʿbets-ville-de-Yehudah|Yaʿbéts]]. Ce sont, dit-elle, « *les [[Qeni|Qīnīm]] venus de [[Ḥammat|Ḥammath]], père de la maison de Řékhāv* » (*1 Chroniques* 2:55).
 
 [[Ḥammat|Ḥammath]] peut être un ancêtre ou un lieu : le verset se lit des deux façons. Les [[Qeni|Qīnīm]] sont un peuple à part, qui vit parmi les tribus. Le beau-père de [[Mosheh|Moshèh]] en était (*Juges* 1:16).
 

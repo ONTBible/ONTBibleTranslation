@@ -13,11 +13,11 @@
 
 ## Le cinquième mèlèkh
 
-Samlāh devient **mèlèkh**, roi d'[[ʾEdom|ʾĔdōm]], à la mort de [[Hadad-fils-de-Bedad|Hădad]], le vainqueur de [[Midyan|Midyān]] (*Genèse* 36:36). Il vient de Masřéqāh. C'est tout ce qu'on sait de son origine : ni père, ni clan. La ville n'est nommée que dans cette liste, ici et dans *1 Chroniques* 1:47.
+Samlāh devient **mèlèkh**, roi d'[[ʾEdom|ʾĔdōm]], à la mort de [[Hadad-fils-de-Bedad|Hădad]], le vainqueur de [[Midyan|Midyān]] (*Genèse* 36:36). Il vient de [[Masreqah|Masřéqāh]]. C'est tout ce qu'on sait de son origine : ni père, ni clan. La ville n'est nommée que dans cette liste, ici et dans *1 Chroniques* 1:47.
 
 ## Des rois venus de partout
 
-Le premier roi était à Dinhāvāh, le deuxième de Botsřāh, le troisième du pays de [[Teman|Témān]], le quatrième à ʿĂwīth. Avec Samlāh, le trône change encore de ville. [[ʾEdom|ʾĔdōm]] ne semble pas avoir eu, en ce temps-là, une capitale où tous les rois habitaient.
+Le premier roi était à [[Dinhavah|Dinhāvāh]], le deuxième de [[Botsrah|Botsřāh]], le troisième du pays de [[Teman|Témān]], le quatrième à [[ʿAwit|ʿĂwīth]]. Avec Samlāh, le trône change encore de ville. [[ʾEdom|ʾĔdōm]] ne semble pas avoir eu, en ce temps-là, une capitale où tous les rois habitaient.
 
 À sa mort, c'est [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]] qui règne (*Genèse* 36:37 ; *1 Chroniques* 1:48).
 

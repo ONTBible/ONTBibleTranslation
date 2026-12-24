@@ -39,7 +39,7 @@ Le texte dit alors : ==le roi Yōʾāsh ne se souvint pas du **ḥèsèd** que [
 
 L'enfant qu'on avait caché six ans dans la maison de **YHWH** fait tuer, dans la cour de cette maison, le fils de celui qui l'avait sauvé. Ses serviteurs le tuent sur son lit ; on l'enterre dans la ville de [[Dāwid]], ==mais pas dans les tombeaux des rois== (24:25).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle du sang de [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh]], ==versé entre l'autel et la maison== (*Luc* 11:51). Beaucoup de lecteurs y reconnaissent celui-ci ; *Matthieu* 23:35 le dit fils de Barakhyāh, et la question reste ouverte.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle du sang de [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh]], ==versé entre l'autel et la maison== (*Luc* 11:51). Beaucoup de lecteurs y reconnaissent celui-ci ; *Matthieu* 23:35 le dit fils de [[Berekhyah-fils-de-ʿIddoʾ|Barakhyāh]], et la question reste ouverte.
 
 ## Voir aussi
 

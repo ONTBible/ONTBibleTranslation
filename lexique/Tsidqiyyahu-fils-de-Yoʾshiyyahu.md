@@ -42,7 +42,7 @@ La dernière fois, il le fait venir à la troisième entrée de la maison de **Y
 
 ## La dernière chose qu'il voit
 
-La neuvième année, l'armée de [[Bavel|Bāvèl]] campe devant [[Yerushalayim|Yəřūshālayim]]. La onzième, la faim tient la ville, et le mur est percé (*2 Rois* 25:1-4). Il fuit de nuit, par la porte entre les deux murs, près du jardin du roi. On le rattrape dans les plaines de [[Yeriḥo|Yəřīḥō]], et son armée se disperse loin de lui. On l'amène au roi de [[Bavel|Bāvèl]], à Řivlāh, ==et l'on prononce sur lui le **mishpāt**== (25:4-6).
+La neuvième année, l'armée de [[Bavel|Bāvèl]] campe devant [[Yerushalayim|Yəřūshālayim]]. La onzième, la faim tient la ville, et le mur est percé (*2 Rois* 25:1-4). Il fuit de nuit, par la porte entre les deux murs, près du jardin du roi. On le rattrape dans les plaines de [[Yeriḥo|Yəřīḥō]], et son armée se disperse loin de lui. On l'amène au roi de [[Bavel|Bāvèl]], à [[Rivlah|Řivlāh]], ==et l'on prononce sur lui le **mishpāt**== (25:4-6).
 
 On égorge ses fils sous ses yeux, puis on lui crève les yeux ; on l'emmène à [[Bavel|Bāvèl]] lié de chaînes de bronze (25:7). ==La dernière chose qu'il voit est la fin de sa maison.== On le met dans une maison de garde jusqu'au jour de sa mort (*Jérémie* 52:11).
 

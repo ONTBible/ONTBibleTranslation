@@ -32,7 +32,7 @@ Le voilà embarrassé. Il doit envoyer un prisonnier sans savoir de quoi l'accus
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] raconte sa vie, et finit par l'Oint relevé d'entre les morts. Fēstos n'y tient plus. ==Il crie au milieu du discours : « *Tu es fou, [[Shaʾul-de-Tarsos|Shāʾūl]] ! Ton grand savoir te fait perdre la tête* »== (*Actes* 26:24). [[Shaʾul-de-Tarsos|Shāʾūl]] répond avec politesse. Il n'est pas fou, il dit des paroles vraies et sensées.
 
-La séance se termine. Tous sont d'accord : cet homme ne mérite ni la mort ni les chaînes. [[Agrippas]] dit à Fēstos qu'on aurait pu le relâcher, s'il n'en avait pas appelé à l'empereur (*Actes* 26:32). Fēstos le fera donc partir pour Rōmē.
+La séance se termine. Tous sont d'accord : cet homme ne mérite ni la mort ni les chaînes. [[Agrippas]] dit à Fēstos qu'on aurait pu le relâcher, s'il n'en avait pas appelé à l'empereur (*Actes* 26:32). Fēstos le fera donc partir pour [[Rome|Rōmē]].
 
 ## D'où nous le savons
 

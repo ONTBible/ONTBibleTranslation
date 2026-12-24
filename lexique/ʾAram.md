@@ -16,7 +16,7 @@
 
 Les Araméens entrent dans les archives à la fin du deuxième millénaire avant notre ère. Un roi d'Assyrie, Téglath-Phalasar Iᵉʳ, écrit qu'il a passé l'Euphrate ==pour la vingt-huitième fois== en les poursuivant. Il ne les a donc pas arrêtés.
 
-La Bible se souvient d'eux comme de parents. ʾĂřām est un fils de [[Shem-fils-de-Noaḥ|Shém]] (Genèse 10:22). C'est à Paddan-ʾĂřām que [[Yitsḥaq|Yitsḥāq]] prend femme, puis [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (Genèse 25:20 et 28:2).
+La Bible se souvient d'eux comme de parents. ʾĂřām est un fils de [[Shem-fils-de-Noaḥ|Shém]] (Genèse 10:22). C'est à [[Paddan-ʾAram|Paddan-ʾĂřām]] que [[Yitsḥaq|Yitsḥāq]] prend femme, puis [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (Genèse 25:20 et 28:2).
 
 Et l'homme de [[Yisraʾel|Yisřāʾél]] qui apporte au Temple ses premiers fruits doit dire : « *mon père était* ==un Araméen errant== » (Deutéronome 26:5). Le mot hébreu *ʾovéd* veut dire aussi « qui se perd », « près de périr », et les lecteurs hésitent. Le propriétaire d'un champ se rappelle devant **YHWH** qu'il vient de gens sans champ.
 

@@ -13,19 +13,19 @@
 
 ## Il tue son maître
 
-Zimřī est un **sař**, un chef : il commande la moitié des chars de [[Yisraʾel|Yisřāʾél]]. Un jour, [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], son **mèlèkh**, s'enivre chez [[ʾArtsaʾ|ʾAřtsāʾ]], à [[Tirtsah|Tiřtsāh]]. Zimřī entre et le tue (*1 Rois* 16:10).
+Zimřī est un **sař**, un chef : il commande la moitié des chars de [[Yisraʾel|Yisřāʾél]]. Un jour, [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], son **mèlèkh**, s'enivre chez [[ʾArtsaʾ|ʾAřtsāʾ]], à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Zimřī entre et le tue (*1 Rois* 16:10).
 
 À peine assis sur le trône, il fait mourir toute la maison de [[Baʿshaʾ|Baʿshāʾ]], le père d'[[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], sans épargner les parents ni les amis.
 
 ## Sept jours
 
-L'armée est au camp, devant Gibbəthōn. La nouvelle y arrive : « *Zimřī a comploté, il a même frappé le **mèlèkh*** » (*1 Rois* 16:16). Les soldats ne veulent pas de lui. Le jour même, ils proclament leur général, [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], et marchent sur [[Tirtsah|Tiřtsāh]].
+L'armée est au camp, devant [[Gibbeton|Gibbəthōn]]. La nouvelle y arrive : « *Zimřī a comploté, il a même frappé le **mèlèkh*** » (*1 Rois* 16:16). Les soldats ne veulent pas de lui. Le jour même, ils proclament leur général, [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], et marchent sur [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]].
 
 Zimřī voit que la ville est prise. Il se retire dans la partie fortifiée du palais, y met le feu, et meurt dans l'incendie (*1 Rois* 16:18). Il a régné sept jours.
 
 ## Son nom devient une insulte
 
-Une quarantaine d'années plus tard, un autre officier, [[Yehuʾ|Yéhūʾ]], vient de tuer son **mèlèkh**. Il entre à Yizřəʿèʾl. De sa fenêtre, la vieille reine [[ʾIzevel|ʾĪzèvèl]], les yeux maquillés, lui lance : « *Est-ce la paix, Zimřī, meurtrier de son maître ?* » (*2 Rois* 9:31). Lui aussi vient de tuer celui qu'il servait. Et Zimřī n'avait tenu que sept jours.
+Une quarantaine d'années plus tard, un autre officier, [[Yehuʾ|Yéhūʾ]], vient de tuer son **mèlèkh**. Il entre à [[Yizreʿeʾl|Yizřəʿèʾl]]. De sa fenêtre, la vieille reine [[ʾIzevel|ʾĪzèvèl]], les yeux maquillés, lui lance : « *Est-ce la paix, Zimřī, meurtrier de son maître ?* » (*2 Rois* 9:31). Lui aussi vient de tuer celui qu'il servait. Et Zimřī n'avait tenu que sept jours.
 
 ## Le même nom
 

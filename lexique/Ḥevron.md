@@ -21,11 +21,11 @@ L'ancien nom était *Qiřyath ʾAřbaʿ*, et le texte le rappelle plusieurs fois
 
 C'est là qu'il se lie avec ses voisins, là qu'on vient lui dire que [[Lōt]] est prisonnier. ==Le nom de la ville va bien avec ce qui s'y passe==, même si le texte ne fait pas le rapprochement.
 
-Bien plus tard, il y achète un champ et une grotte, à Makhpélāh, pour enterrer [[Sāřāh]] (23:19). Il y sera couché à son tour (25:9), puis [[Yitsḥāq]], [[Rivqah|Řivqāh]], [[Leʾah|Léʾāh]] et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. ==L'homme à qui tout le pays était promis y possède d'abord une tombe.==
+Bien plus tard, il y achète un champ et une grotte, à [[Makhpelah|Makhpélāh]], pour enterrer [[Sāřāh]] (23:19). Il y sera couché à son tour (25:9), puis [[Yitsḥāq]], [[Rivqah|Řivqāh]], [[Leʾah|Léʾāh]] et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. ==L'homme à qui tout le pays était promis y possède d'abord une tombe.==
 
 ## La ville de Dāwid
 
-*Nombres* 13:22 la dit bâtie sept ans avant Tsoʿan, en [[Mitsřayim]]. C'était une façon de dire : elle est très vieille. Les fouilles sont d'accord. Sur la colline de Tell er-Rumeida, on a trouvé une ville fortifiée dès l'âge du Bronze.
+*Nombres* 13:22 la dit bâtie sept ans avant [[Tsoʿan]], en [[Mitsřayim]]. C'était une façon de dire : elle est très vieille. Les fouilles sont d'accord. Sur la colline de Tell er-Rumeida, on a trouvé une ville fortifiée dès l'âge du Bronze.
 
 C'est à Ḥèvřōn que [[Dawid|Dāwid]] règne d'abord, sept ans et six mois (*2 Samuel* 2:11). Et c'est là que tout [[Yisraʾel|Yisřāʾél]] vient à lui. « *Le roi [[Dawid|Dāwid]] coupa pour eux une **bəřīth** à Ḥèvřōn* » (5:3). ==Encore une fois, on s'y lie.==
 

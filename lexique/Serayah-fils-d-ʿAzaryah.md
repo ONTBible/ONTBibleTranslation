@@ -16,7 +16,7 @@
 
 Səřāyāh est « ***kohén** de tête* » : le premier de ceux qui servent au temple de [[Yerushalayim|Yəřūshālayim]]. Quand [[Bavel|Bāvèl]] prend la ville, le temple brûle. [[Nevuzarʾadan|Nəvūzařʾădān]], le chef de la garde, arrête Səřāyāh, le **kohén** en second et trois gardiens de l'entrée (*2 Rois* 25:18).
 
-On les conduit à Řivlāh, devant le **mèlèkh** de [[Bavel|Bāvèl]]. ==Il les fait mettre à mort== (*2 Rois* 25:21).
+On les conduit à [[Rivlah|Řivlāh]], devant le **mèlèkh** de [[Bavel|Bāvèl]]. ==Il les fait mettre à mort== (*2 Rois* 25:21).
 
 ## La famille continue
 

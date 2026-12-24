@@ -15,7 +15,7 @@
 
 Il règne quarante et un ans à [[Yerushalayim|Yəřūshālayim]] (*1 Rois* 15:10). Il chasse du pays les *qədéshīm*, que l'on comprend d'ordinaire comme des gens attachés aux sanctuaires, et ôte les idoles que ses pères avaient faites (15:12).
 
-Et il fait une chose que le texte ne raconte d'aucun autre roi : il démet sa propre mère. [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] — le texte la dit sa mère, et la donne aussi pour mère de son père (15:2, 10) — tenait la charge de *gəvīřāh*, ==la mère du roi==, une fonction de cour. Elle avait fait ==une horreur== pour [[ʾĂshéřāh]]. ʾĀsāʾ la lui retire, abat l'objet, et le brûle au torrent du Qidřōn (15:13).
+Et il fait une chose que le texte ne raconte d'aucun autre roi : il démet sa propre mère. [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] — le texte la dit sa mère, et la donne aussi pour mère de son père (15:2, 10) — tenait la charge de *gəvīřāh*, ==la mère du roi==, une fonction de cour. Elle avait fait ==une horreur== pour [[ʾĂshéřāh]]. ʾĀsāʾ la lui retire, abat l'objet, et le brûle au torrent du [[Qidron|Qidřōn]] (15:13).
 
 ### Sur quoi il s'appuie
 

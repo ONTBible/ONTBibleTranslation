@@ -14,17 +14,17 @@
 
 ## Un trône pris pendant un siège
 
-Baʿshāʾ est fils d'[[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh]], de la tribu de [[Yissakhar|Yissākhāř]]. L'armée de [[Yisraʾel|Yisřāʾél]] encercle Gibbəthōn, une ville des [[Pelishtim|Pəlishtīm]]. Son **mèlèkh**, [[Nadav-fils-de-Yarovʿam|Nādāv]], est avec elle. Baʿshāʾ complote, le tue sur place et règne à sa place (*1 Rois* 15:27-28).
+Baʿshāʾ est fils d'[[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh]], de la tribu de [[Yissakhar|Yissākhāř]]. L'armée de [[Yisraʾel|Yisřāʾél]] encercle [[Gibbeton|Gibbəthōn]], une ville des [[Pelishtim|Pəlishtīm]]. Son **mèlèkh**, [[Nadav-fils-de-Yarovʿam|Nādāv]], est avec elle. Baʿshāʾ complote, le tue sur place et règne à sa place (*1 Rois* 15:27-28).
 
-Puis il fait mourir toute la famille de [[Yarovʿam|Yāřovʿām]], le père de [[Nadav-fils-de-Yarovʿam|Nādāv]]. Un **nāvīʾ** avait annoncé la fin de cette maison. Baʿshāʾ s'installe à [[Tirtsah|Tiřtsāh]] et règne vingt-quatre ans.
+Puis il fait mourir toute la famille de [[Yarovʿam|Yāřovʿām]], le père de [[Nadav-fils-de-Yarovʿam|Nādāv]]. Un **nāvīʾ** avait annoncé la fin de cette maison. Baʿshāʾ s'installe à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] et règne vingt-quatre ans.
 
 ## La ville qui ferme la route
 
-Il est en guerre toute sa vie avec [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Il se met à fortifier Řāmāh, tout près de [[Yerushalayim|Yəřūshālayim]], « *pour ne laisser personne sortir ni entrer* » chez [[ʾAsaʾ|ʾĀsāʾ]] (*1 Rois* 15:17).
+Il est en guerre toute sa vie avec [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Il se met à fortifier [[Ramah|Řāmāh]], tout près de [[Yerushalayim|Yəřūshālayim]], « *pour ne laisser personne sortir ni entrer* » chez [[ʾAsaʾ|ʾĀsāʾ]] (*1 Rois* 15:17).
 
 [[ʾAsaʾ|ʾĀsāʾ]] prend l'argent et l'or qui restent dans la maison de **YHWH**. Il les envoie à [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], **mèlèkh** d'[[ʾAram|ʾĂřām]], qui était l'allié de Baʿshāʾ. [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] change de camp et frappe les villes du septentrion. Baʿshāʾ doit lâcher son chantier.
 
-[[ʾAsaʾ|ʾĀsāʾ]] appelle alors tout [[Yehudah|Yəhūdāh]], sans exception. On emporte les pierres et le bois de Řāmāh, et on en bâtit deux autres villes, Gèvaʿ et Mitspāh (*1 Rois* 15:22).
+[[ʾAsaʾ|ʾĀsāʾ]] appelle alors tout [[Yehudah|Yəhūdāh]], sans exception. On emporte les pierres et le bois de [[Ramah|Řāmāh]], et on en bâtit deux autres villes, [[Gevaʿ|Gèvaʿ]] et [[Mitspah|Mitspāh]] (*1 Rois* 15:22).
 
 *2 Chroniques* 16:1 place cette affaire dans la trente-sixième année d'[[ʾAsaʾ|ʾĀsāʾ]]. Pour le livre des *Rois*, Baʿshāʾ est mort dix ans plus tôt (*1 Rois* 16:8). Les deux dates ne s'accordent pas.
 
@@ -36,7 +36,7 @@ Le récit ajoute un motif : c'est aussi « *parce qu'il l'avait frappée* » (
 
 ## Après lui
 
-Baʿshāʾ meurt et on l'enterre à [[Tirtsah|Tiřtsāh]]. Son fils [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] règne deux ans. Un officier, [[Zimri-melekh-pendant-sept-jours|Zimřī]], le tue et ne laisse vivant aucun homme de la famille (*1 Rois* 16:11).
+Baʿshāʾ meurt et on l'enterre à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Son fils [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] règne deux ans. Un officier, [[Zimri-melekh-pendant-sept-jours|Zimřī]], le tue et ne laisse vivant aucun homme de la famille (*1 Rois* 16:11).
 
 Son nom reste comme un avertissement. On le cite à [[ʾAḥʾav|ʾAḥʾāv]] : ta maison deviendra « *comme la maison de Baʿshāʾ* » (*1 Rois* 21:22).
 

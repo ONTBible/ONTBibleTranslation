@@ -22,7 +22,7 @@
 
 Un ==village sans passé==. Aucun livre de la Bible hébraïque ne le nomme. Josèphe non plus, lui qui a commandé en [[Gālīl]] et y compte deux cent quarante villes et villages.
 
-Le village tient une hauteur du bas [[Gālīl]], au-dessus de la plaine de Yizřəʿèʾl qui s'étend à son midi.
+Le village tient une hauteur du bas [[Gālīl]], au-dessus de la plaine de [[Yizreʿeʾl|Yizřəʿèʾl]] qui s'étend à son midi.
 
 C'est là que [[Gavřīʾél]] est envoyé, « dans une ville du [[Gālīl]] nommée Nātsəřath » (*Luc* 1:26). C'est de là que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] descend vers le [[Yařdén]] (*Marc* 1:9), et c'est son nom qui reste attaché au sien : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *de Nātsəřath*.
 

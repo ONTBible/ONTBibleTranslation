@@ -15,7 +15,7 @@
 
 ## Troisième fils de Ḥosāh
 
-Ce nom ne se lit qu'une fois dans la Bible. Il est au milieu d'une courte liste : les fils de [[Ḥosah|Ḥosāh]], portiers de la famille de [[Merari|Məřāřī]]. Təvalyāhū est le troisième (*1 Chroniques* 26:11). Le sort a donné à cette maison la porte de l'occident, près du chemin qui monte (*1 Chroniques* 26:16). Quatre gardes se tiennent sur cette route, et deux à un endroit appelé Pařbāř, qu'on ne sait plus situer (*1 Chroniques* 26:18).
+Ce nom ne se lit qu'une fois dans la Bible. Il est au milieu d'une courte liste : les fils de [[Ḥosah|Ḥosāh]], portiers de la famille de [[Merari|Məřāřī]]. Təvalyāhū est le troisième (*1 Chroniques* 26:11). Le sort a donné à cette maison la porte de l'occident, près du chemin qui monte (*1 Chroniques* 26:16). Quatre gardes se tiennent sur cette route, et deux à un endroit appelé [[Parbar|Pařbāř]], qu'on ne sait plus situer (*1 Chroniques* 26:18).
 
 ## Voir aussi
 

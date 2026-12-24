@@ -12,7 +12,7 @@
 
 (*Gəřāř* / גְּרָר) est une ville du midi de [[Kenaʿan|Kənaʿan]], près de [[ʿAzzah|ʿAzzāh]], sur le chemin de [[Mitsrayim|Mitsřayim]]. Autour d'elle, il y a une vallée, des troupeaux, et des puits que l'on se dispute.
 
-On n'est pas certain de son emplacement. Un archéologue a proposé la plus grande colline de ruines de la région, Tell Haror, au nord-occident de Bəʾéř-Shèvaʿ.
+On n'est pas certain de son emplacement. Un archéologue a proposé la plus grande colline de ruines de la région, Tell Haror, au nord-occident de [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]].
 
 La table des peuples s'en sert pour dire où finit le pays du [[Kenaʿani|Kənaʿănī]] (*Genèse* 10:19).
 

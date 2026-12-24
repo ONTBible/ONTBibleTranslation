@@ -13,7 +13,7 @@
 
 ## Un tireur des deux mains
 
-Yaḥăzīʾél fait partie de la troupe de [[Binyamin|Binyāmin]] arrivée à Tsīqəlag (*1 Chroniques* 12:5 (12:4)). Ces hommes ont l'arc, la fronde et les flèches. Ils se servent « *de la droite et de la gauche* » (*1 Chroniques* 12:2).
+Yaḥăzīʾél fait partie de la troupe de [[Binyamin|Binyāmin]] arrivée à [[Tsiqlag|Tsīqəlag]] (*1 Chroniques* 12:5 (12:4)). Ces hommes ont l'arc, la fronde et les flèches. Ils se servent « *de la droite et de la gauche* » (*1 Chroniques* 12:2).
 
 C'est une spécialité de leur tribu. Autrefois, sept cents hommes de [[Binyamin|Binyāmin]] savaient lancer une pierre sur un cheveu sans le manquer (*Juges* 20:16). Son nom est cité entre celui de [[Yirmeyahu-archer-de-Binyamin|Yiřməyāh]] et celui de [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]].
 

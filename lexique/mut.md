@@ -17,7 +17,7 @@ L'hébreu sait pourtant parler de la mort avec douceur. [[ʾAvraham|ʾAvřāhām
 
 Genèse 2:17 porte une tournure que le français n'a pas : ==*mōth tāmūth*==, mot à mot *mourir, tu mourras*. L'hébreu pose d'abord le verbe nu, à l'infinitif, puis le même verbe conjugué. La grammaire l'appelle ==infinitif absolu==. Placé devant, il renforce le verbe : la chose est certaine, surtout quand c'est une menace.
 
-Un roi parle exactement ainsi. [[Shelomoh|Shəlomoh]] interdit à [[Shimʿi-fils-de-Geraʾ|Shimʿī]] de quitter [[Yerushalayim|Yəřūshālayim]] : « *le jour où tu sortiras et passeras le torrent du Qidřōn, sache-le bien,* mōth tāmūth » (1 Rois 2:37). [[Shimʿi-fils-de-Geraʾ|Shimʿī]] sort, il revient, et le roi le fait mourir (2:46). C'est la parole de celui qui a autorité, ==et elle s'accomplit==.
+Un roi parle exactement ainsi. [[Shelomoh|Shəlomoh]] interdit à [[Shimʿi-fils-de-Geraʾ|Shimʿī]] de quitter [[Yerushalayim|Yəřūshālayim]] : « *le jour où tu sortiras et passeras le torrent du [[Qidron|Qidřōn]], sache-le bien,* mōth tāmūth » (1 Rois 2:37). [[Shimʿi-fils-de-Geraʾ|Shimʿī]] sort, il revient, et le roi le fait mourir (2:46). C'est la parole de celui qui a autorité, ==et elle s'accomplit==.
 
 Les lois emploient la même tournure pour dire la peine : *mōth yūmāth*, « on le fera mourir » (Exode 21:12). La formule de Genèse 2:17, elle, est *tāmūth*, « tu mourras ». Certaines traductions écrivent « tu deviendras mortel ». Le verbe ne dit pas cela, et le texte ne dit pas non plus comment ni quand.
 

@@ -17,7 +17,7 @@
 
 ## L'homme qui tient les comptes de la ville
 
-À la fin de la lettre envoyée à Rōmē, plusieurs personnes saluent les lecteurs. L'une d'elles est « *Erastos, l'intendant de la ville* » (*Romains* 16:23). Un intendant gère les biens et l'argent d'un autre, ici ceux d'une cité entière. La lettre ne nomme pas cette ville.
+À la fin de la lettre envoyée à [[Rome|Rōmē]], plusieurs personnes saluent les lecteurs. L'une d'elles est « *Erastos, l'intendant de la ville* » (*Romains* 16:23). Un intendant gère les biens et l'argent d'un autre, ici ceux d'une cité entière. La lettre ne nomme pas cette ville.
 
 Dans une autre lettre, [[Shaʾul-de-Tarsos|Shāʾūl]] donne des nouvelles des siens : « *Erastos est resté à Korinthos* » (*2 Timothée* 4:20). La ville de l'intendant était donc peut-être Korinthos.
 

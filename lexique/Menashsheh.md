@@ -21,7 +21,7 @@ C'est la seule tribu ==coupée en deux par le [[Yařdén]]==.
 
 Quand [[Reʾuven|Řəʾūvén]] et Gad demandent à [[Moshèh]] le pays de bétail à l'orient du fleuve, Mənashshèh ne demande rien. Mais au moment du don, ==la moitié de sa tribu paraît dans le verset== : [[Mosheh|Moshèh]] donne le royaume de [[Siḥon|Sīḥōn]] et celui d'[[ʿŌg]] aux fils de Gad, aux fils de [[Reʾuven|Řəʾūvén]], « *et à la moitié de la tribu de Mənashshèh, fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]]* » (*Nombres* 32:33). Les fils de [[Makhir-fils-de-Menashsheh|Mākhīř]], fils de Mənashshèh, vont au [[Gilʿād]] et le prennent (32:39). La demi-tribu de l'orient tient le [[Gilʿad|Gilʿād]] et le [[Bāshān]] (*Deutéronome* 3:13 ; *Josué* 13:29-31).
 
-L'autre moitié reçoit son lot à l'occident, dans les collines, ==parce qu'il était le premier-né de [[Yosef-fils-de-Yaʿaqov|Yōséf]]== — *kī hūʾ bəkhōř [[Yosef-fils-de-Yaʿaqov|Yōséf]]* (*Josué* 17:1). Elle n'en chasse pas tous les habitants : à Béth-Shəʾān, à Taʿnakh, à [[Megiddo|Məgiddō]], ==le [[Kenaʿani|Kənaʿănī]] s'obstine à rester== (*Josué* 17:12 ; *Juges* 1:27).
+L'autre moitié reçoit son lot à l'occident, dans les collines, ==parce qu'il était le premier-né de [[Yosef-fils-de-Yaʿaqov|Yōséf]]== — *kī hūʾ bəkhōř [[Yosef-fils-de-Yaʿaqov|Yōséf]]* (*Josué* 17:1). Elle n'en chasse pas tous les habitants : à [[Bet-Sheʾan|Béth-Shəʾān]], à [[Taʿnakh]], à [[Megiddo|Məgiddō]], ==le [[Kenaʿani|Kənaʿănī]] s'obstine à rester== (*Josué* 17:12 ; *Juges* 1:27).
 
 ## L'autel au bord du fleuve
 

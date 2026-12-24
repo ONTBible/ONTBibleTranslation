@@ -14,7 +14,7 @@
 
 ## Trois générations avant Yéhūʾ
 
-Pour [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]], un chef de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], la liste ne se contente pas du père. Elle remonte : « *fils de [[Yoshivyah|Yōshivyāh]], fils de [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]], fils de ʿĂsīʾél* » (*1 Chroniques* 4:35). ʿĂsīʾél est l'arrière-grand-père, et c'est à lui qu'on s'arrête. Cette famille tenait sans doute à son ancêtre. Il vivait plusieurs dizaines d'années avant le départ des chefs vers les pâturages de [[Gedor|Gədoř]].
+Pour [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]], un chef de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], la liste ne se contente pas du père. Elle remonte : « *fils de [[Yoshivyah|Yōshivyāh]], fils de [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]], fils de ʿĂsīʾél* » (*1 Chroniques* 4:35). ʿĂsīʾél est l'arrière-grand-père, et c'est à lui qu'on s'arrête. Cette famille tenait sans doute à son ancêtre. Il vivait plusieurs dizaines d'années avant le départ des chefs vers les pâturages de [[Gedor-ville-de-Yehudah|Gədoř]].
 
 ## Voir aussi
 

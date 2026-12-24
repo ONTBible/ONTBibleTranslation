@@ -21,7 +21,7 @@ Là-bas, des gens venus d'Asia l'aperçoivent en ville, à côté de [[Shaʾul-d
 
 ## Laissé malade à Milētos
 
-On le retrouve dans une lettre. [[Shaʾul-de-Tarsos|Shāʾūl]] donne des nouvelles de ses compagnons, dispersés un peu partout : « *Trofimos, je l'ai laissé malade à Milētos* » (*2 Timothée* 4:20). C'est un port, au midi d'Efesos. Trofimos était donc presque chez lui. La lettre ne dit pas s'il a guéri.
+On le retrouve dans une lettre. [[Shaʾul-de-Tarsos|Shāʾūl]] donne des nouvelles de ses compagnons, dispersés un peu partout : « *Trofimos, je l'ai laissé malade à [[Miletos|Milētos]]* » (*2 Timothée* 4:20). C'est un port, au midi d'Efesos. Trofimos était donc presque chez lui. La lettre ne dit pas s'il a guéri.
 
 ## D'où nous le savons
 

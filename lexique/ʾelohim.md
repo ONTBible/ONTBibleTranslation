@@ -36,7 +36,7 @@ La forme du mot déroute. ==**ʾĔlohīm**== porte la terminaison du pluriel, *-
 
 Les grammairiens parlent d'un pluriel ==de plénitude== : il ne compte pas, il rassemble en un seul toute la puissance que le mot désigne. Quelques versets mettent tout de même le verbe au pluriel, ainsi à [[Bet-ʾEl|Béth-ʾÉl]] : « *là s'étaient découverts à lui les* ʾĔlohīm » (Genèse 35:7). On en discute encore.
 
-Le même mot sert d'ailleurs pour d'autres que lui. Ce sont « *d'autres* ʾĕlohīm » que la première Parole interdit (Exode 20:3). Et quand la femme de ʿÉn-Dōř voit monter [[Shemuʾel|Shəmūʾél]] de chez les morts, elle dit : « *je vois des* ʾĕlohīm *qui montent de la terre* » (1 Samuel 28:13). Le mot nomme le plus souvent ==ce qui dépasse la condition des humains== ; le verbe et le récit disent de qui l'on parle.
+Le même mot sert d'ailleurs pour d'autres que lui. Ce sont « *d'autres* ʾĕlohīm » que la première Parole interdit (Exode 20:3). Et quand la femme de [[ʿEn-Dor|ʿÉn-Dōř]] voit monter [[Shemuʾel|Shəmūʾél]] de chez les morts, elle dit : « *je vois des* ʾĕlohīm *qui montent de la terre* » (1 Samuel 28:13). Le mot nomme le plus souvent ==ce qui dépasse la condition des humains== ; le verbe et le récit disent de qui l'on parle.
 
 ## Le lointain et le proche
 

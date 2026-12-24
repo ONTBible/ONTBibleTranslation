@@ -13,7 +13,7 @@
 
 ## Entre deux noms
 
-Flegōn vient en deuxième dans un groupe de cinq, après [[Asunkritos]] et avant [[Hermes|Hermēs]] (*Romains* 16:14). Ils vivent à Rōmē, et d'autres frères sont avec eux.
+Flegōn vient en deuxième dans un groupe de cinq, après [[Asunkritos]] et avant [[Hermes|Hermēs]] (*Romains* 16:14). Ils vivent à [[Rome|Rōmē]], et d'autres frères sont avec eux.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] n'est encore jamais allé dans cette ville quand il écrit : il dit son désir d'y venir enfin (*Romains* 15:23). A-t-il rencontré Flegōn ailleurs, ou a-t-il seulement entendu son nom ? La lettre ne le précise pas.
 

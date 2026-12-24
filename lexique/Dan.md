@@ -18,7 +18,7 @@ Mais le fils de [[Raḥel|Řāḥél]] n'est pas encore né, et la ville s'appel
 
 ## Le bout du pays
 
-La ville est tout au septentrion, près d'une source du [[Yařdén]]. Elle sert à mesurer le pays : « *de Dān à Bəʾéř Shèvaʿ* », c'est-à-dire d'un bout à l'autre (*Juges* 20:1). C'est là aussi qu'un roi, [[Yarovʿam|Yāřovʿām]], fera placer un veau d'or (*1 Rois* 12:29).
+La ville est tout au septentrion, près d'une source du [[Yařdén]]. Elle sert à mesurer le pays : « *de Dān à [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]* », c'est-à-dire d'un bout à l'autre (*Juges* 20:1). C'est là aussi qu'un roi, [[Yarovʿam|Yāřovʿām]], fera placer un veau d'or (*1 Rois* 12:29).
 
 On sait où elle était. En 1976, les fouilleurs ont trouvé sur la colline une pierre écrite en grec et en araméen : « *au Dieu qui est à Dān* ». Ils ont dégagé plus bas une porte de ville en briques, à trois arches, vieille de près de quatre mille ans. ==Elle était déjà là au temps de Layish.==
 

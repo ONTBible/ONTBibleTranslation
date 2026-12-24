@@ -17,7 +17,7 @@
 
 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] arrive à [[Yerushalayim|Yəřūshālayim]] avec des lettres du **mèlèkh** de [[Paras|Pāřas]], le roi, pour relever la muraille. Sanvallat l'apprend. Cela lui déplaît beaucoup : « *un homme était venu chercher le bien des fils de [[Yisraʾel|Yisřāʾél]]* » (*Néhémie* 2:10).
 
-Le livre l'appelle « le Ḥořonī », du nom d'un lieu qu'on ne situe pas avec certitude. Il ne dit pas quelle charge il a. On le voit seulement parler devant l'armée de [[Shomron|Shoməřōn]], la grande ville au septentrion de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 3:34 (4:2)).
+Le livre l'appelle « le [[Ḥoroni|Ḥořonī]] », du nom d'un lieu qu'on ne situe pas avec certitude. Il ne dit pas quelle charge il a. On le voit seulement parler devant l'armée de [[Shomron|Shoməřōn]], la grande ville au septentrion de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 3:34 (4:2)).
 
 Quand les habitants décident de bâtir, il se moque d'eux avec [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] et [[Geshem|Gèshèm]]. Il les accuse aussi : « *Vous révoltez-vous contre le **mèlèkh** ?* » (*Néhémie* 2:19). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] répond que ces trois hommes n'ont aucune part dans la ville.
 
@@ -29,7 +29,7 @@ Les brèches se ferment quand même. Sanvallat et ses alliés décident alors de
 
 ## Cinq messages
 
-Il ne manque plus que les portes. Sanvallat et [[Geshem|Gèshèm]] invitent [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] à les rencontrer dans la plaine d'ʾŌnō. Il comprend qu'ils lui veulent du mal, et il répond : « *Je fais un grand travail, je ne peux pas descendre* » (*Néhémie* 6:3). Quatre fois ils envoient le même message, quatre fois il répond la même chose.
+Il ne manque plus que les portes. Sanvallat et [[Geshem|Gèshèm]] invitent [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] à les rencontrer dans la plaine d'[[ʾOno|ʾŌnō]]. Il comprend qu'ils lui veulent du mal, et il répond : « *Je fais un grand travail, je ne peux pas descendre* » (*Néhémie* 6:3). Quatre fois ils envoient le même message, quatre fois il répond la même chose.
 
 La cinquième fois, Sanvallat envoie une lettre ouverte, que tout le monde peut lire en chemin. Elle dit que [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] veut se révolter et devenir **mèlèkh**. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] répond que tout cela est inventé (*Néhémie* 6:5-8).
 

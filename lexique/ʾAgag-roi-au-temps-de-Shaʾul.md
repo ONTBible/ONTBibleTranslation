@@ -18,7 +18,7 @@
 
 ## Les bêlements
 
-[[Shemuʾel|Shəmūʾél]], le **nāvīʾ**, arrive au Gilgāl. [[Shaʾul-fils-de-Qish|Shāʾūl]] affirme qu'il a obéi. [[Shemuʾel|Shəmūʾél]] lui demande d'où viennent les cris de moutons qu'il entend.
+[[Shemuʾel|Shəmūʾél]], le **nāvīʾ**, arrive au [[Gilgal|Gilgāl]]. [[Shaʾul-fils-de-Qish|Shāʾūl]] affirme qu'il a obéi. [[Shemuʾel|Shəmūʾél]] lui demande d'où viennent les cris de moutons qu'il entend.
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]] se défend. Les bêtes sont là pour être offertes à **YHWH**, dit-il, et il a bien ramené « *ʾĂgāg, **mèlèkh** de [[ʿAmaleq|ʿĂmāléq]]* » (*1 Samuel* 15:20). Il présente donc le prisonnier comme une preuve. Pour [[Shemuʾel|Shəmūʾél]], c'est la preuve du contraire. ==À cause de cette journée, [[Shaʾul-fils-de-Qish|Shāʾūl]] perd la royauté.==
 
@@ -32,7 +32,7 @@
 
 Le nom reparaît dans le livre d'*Esther*, au temps de l'empire de Perse. [[Haman|Hāmān]], l'homme qui veut faire périr tous les [[Yehudah|Yəhūdīm]], y est appelé « *l'ʾĂgāgī* » (*Esther* 3:1).
 
-Ce surnom veut dire « celui d'ʾĂgāg ». [[Haman|Hāmān]] descend-il du **mèlèkh** tué au Gilgāl ? Le livre ne le dit pas. Mais un lecteur qui connaît l'histoire de [[Shaʾul-fils-de-Qish|Shāʾūl]] reconnaît le nom d'un vieil ennemi.
+Ce surnom veut dire « celui d'ʾĂgāg ». [[Haman|Hāmān]] descend-il du **mèlèkh** tué au [[Gilgal|Gilgāl]] ? Le livre ne le dit pas. Mais un lecteur qui connaît l'histoire de [[Shaʾul-fils-de-Qish|Shāʾūl]] reconnaît le nom d'un vieil ennemi.
 
 ## Le même nom
 

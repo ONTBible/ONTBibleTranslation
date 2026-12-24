@@ -14,7 +14,7 @@
 
 ## Le **Shém**
 
-(*Shāwéh Qiřyāthayim* / שָׁוֵה קִרְיָתַיִם). On traduit souvent par ==la plaine de Qiřyāthayim==. Le premier mot vient d'une racine qui dit ce qui est égal, au même niveau : de là, un terrain plat. C'est une bonne supposition, pas une certitude.
+(*Shāwéh Qiřyāthayim* / שָׁוֵה קִרְיָתַיִם). On traduit souvent par ==la plaine de [[Qiryatayim|Qiřyāthayim]]==. Le premier mot vient d'une racine qui dit ce qui est égal, au même niveau : de là, un terrain plat. C'est une bonne supposition, pas une certitude.
 
 *Qiřyāthayim* est un duel, la forme de ce qui va par deux : peut-être ==la double ville==. On retrouve cette forme dans [[Mitsřayim]].
 
@@ -22,7 +22,7 @@
 
 L'armée des rois y frappe les [[ʾÉmīm]] (*Genèse* 14:5). Le verset n'en dit pas plus, mais la ville, on la connaît par ailleurs.
 
-Elle est sur le plateau, à l'orient de la mer du Sel. Les fils de [[Reʾuven|Řəʾūvén]] la rebâtissent (*Nombres* 32:37). Plus tard elle est à [[Mōʾāv]], et *Jérémie* 48:1 pleure sa chute : « *elle a honte, elle est prise, Qiřyāthayim* ». *Ézéchiel* 25:9 la compte parmi les villes qui sont ==la parure du pays==.
+Elle est sur le plateau, à l'orient de la mer du Sel. Les fils de [[Reʾuven|Řəʾūvén]] la rebâtissent (*Nombres* 32:37). Plus tard elle est à [[Mōʾāv]], et *Jérémie* 48:1 pleure sa chute : « *elle a honte, elle est prise, [[Qiryatayim|Qiřyāthayim]]* ». *Ézéchiel* 25:9 la compte parmi les villes qui sont ==la parure du pays==.
 
 *Deutéronome* 2:10 raconte la même chose par l'autre bout : les [[ʾÉmīm]] habitaient là avant [[Mōʾāv]]. ==Les deux textes se rejoignent sur la carte.==
 

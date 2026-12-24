@@ -14,7 +14,7 @@
 
 ## Un homme de ʿĂnāthōth
 
-Yéhūʾ quitte sa ville, dans le pays de [[Binyamin|Binyāmin]], pour rejoindre [[Dawid|Dāwid]] à Tsīqəlag (*1 Chroniques* 12:3). [[ʿAnatot|ʿĂnāthōth]] est tout près de [[Yerushalayim|Yəřūshālayim]]. Des **kohănīm**, ceux qui servent au sanctuaire, y habitent (*Josué* 21:18). Le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], qui portera la parole de **YHWH**, y naîtra des siècles plus tard (*Jérémie* 1:1).
+Yéhūʾ quitte sa ville, dans le pays de [[Binyamin|Binyāmin]], pour rejoindre [[Dawid|Dāwid]] à [[Tsiqlag|Tsīqəlag]] (*1 Chroniques* 12:3). [[ʿAnatot|ʿĂnāthōth]] est tout près de [[Yerushalayim|Yəřūshālayim]]. Des **kohănīm**, ceux qui servent au sanctuaire, y habitent (*Josué* 21:18). Le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], qui portera la parole de **YHWH**, y naîtra des siècles plus tard (*Jérémie* 1:1).
 
 Un [[Yehuʾ|Yéhūʾ]] beaucoup plus connu renversera une famille de rois. Celui-ci est un simple archer.
 

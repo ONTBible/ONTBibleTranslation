@@ -13,7 +13,7 @@
 
 ## Une ville renommée
 
-À l'orient du [[Yarden|Yařdén]], les gens de [[Menashsheh|Mənashshèh]] prennent leurs terres par les armes. Novaḥ s'empare de Qənāth et des villages autour. « *Il l'appela, de son propre **shém**, Novaḥ* » (*Nombres* 32:42).
+À l'orient du [[Yarden|Yařdén]], les gens de [[Menashsheh|Mənashshèh]] prennent leurs terres par les armes. Novaḥ s'empare de [[Qenat|Qənāth]] et des villages autour. « *Il l'appela, de son propre **shém**, Novaḥ* » (*Nombres* 32:42).
 
 Le verset juste avant raconte le même geste pour [[Yaʾir-fils-de-Seguv|Yāʾīř]]. Des générations plus tard, [[Gidʿon|Gidʿōn]] poursuit ses ennemis par une route qui passe près d'un lieu appelé Novaḥ (*Juges* 8:11). C'est peut-être cette ville.
 

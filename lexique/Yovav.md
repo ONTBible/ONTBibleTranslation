@@ -19,7 +19,7 @@ Yōvāv ferme la liste des fils de [[Yoqtān]] : « *tous ceux-là, fils de [[Y
 D'autres hommes portent ce nom dans le texte hébreu :
 
 - un roi d'[[ʾEdom|ʾĔdōm]], [[Yovav-fils-de-Zeraḥ|Yōvāv]] fils de [[Zeraḥ-pere-de-Yovav|Zèřaḥ]] (*Genèse* 36:33) ;
-- un roi de Mādōn, qui se bat contre [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 11:1) ;
+- un roi de [[Madon|Mādōn]], qui se bat contre [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 11:1) ;
 - deux hommes de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:9 et 8:18).
 
 ## Yōvāv, ou ʾIyyōv ?

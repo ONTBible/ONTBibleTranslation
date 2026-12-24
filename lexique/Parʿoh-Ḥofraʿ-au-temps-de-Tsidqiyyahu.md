@@ -30,7 +30,7 @@ D'autres images suivent. **YHWH** a cassé un bras à Pařʿoh, et personne ne l
 
 ## Des pierres devant sa maison
 
-Après la chute de [[Yerushalayim|Yəřūshālayim]], des survivants s'enfuient à [[Mitsrayim|Mitsřayim]] et emmènent [[Yirmeyahu|Yiřməyāhū]]. À Taḥpanḥés, il enterre de grandes pierres à l'entrée de la maison de Pařʿoh. Le **mèlèkh** de [[Bavel|Bāvèl]] posera son trône dessus (*Jérémie* 43:9-10).
+Après la chute de [[Yerushalayim|Yəřūshālayim]], des survivants s'enfuient à [[Mitsrayim|Mitsřayim]] et emmènent [[Yirmeyahu|Yiřməyāhū]]. À [[Taḥpanḥes|Taḥpanḥés]], il enterre de grandes pierres à l'entrée de la maison de Pařʿoh. Le **mèlèkh** de [[Bavel|Bāvèl]] posera son trône dessus (*Jérémie* 43:9-10).
 
 Il donne enfin un signe : Pařʿoh Ḥofřaʿ sera livré à ses ennemis, comme [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] l'a été (*Jérémie* 44:30).
 

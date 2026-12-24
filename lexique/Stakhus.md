@@ -14,9 +14,9 @@
 
 ## Un nom pris aux champs
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] salue Stakhus à Rōmē, dans la même phrase qu'[[Ourbanos]]. Les deux saluts ne se ressemblent pas. [[Ourbanos]] est « *notre compagnon de travail* ». Stakhus est « *mon bien-aimé* » (*Romains* 16:9), le mot que [[Shaʾul-de-Tarsos|Shāʾūl]] vient d'employer pour [[Amplias]].
+[[Shaʾul-de-Tarsos|Shāʾūl]] salue Stakhus à [[Rome|Rōmē]], dans la même phrase qu'[[Ourbanos]]. Les deux saluts ne se ressemblent pas. [[Ourbanos]] est « *notre compagnon de travail* ». Stakhus est « *mon bien-aimé* » (*Romains* 16:9), le mot que [[Shaʾul-de-Tarsos|Shāʾūl]] vient d'employer pour [[Amplias]].
 
-C'est donc un ami. Où se sont-ils connus, puisque [[Shaʾul-de-Tarsos|Shāʾūl]] n'est pas encore allé à Rōmē ? La lettre ne le raconte pas.
+C'est donc un ami. Où se sont-ils connus, puisque [[Shaʾul-de-Tarsos|Shāʾūl]] n'est pas encore allé à [[Rome|Rōmē]] ? La lettre ne le raconte pas.
 
 ## D'où nous le savons
 

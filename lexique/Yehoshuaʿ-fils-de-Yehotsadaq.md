@@ -27,7 +27,7 @@ Son père porte un nom de la famille de **tsèdèq** : (*Yəhōtsādāq* / יְ�
 
 Les *Chroniques* déroulent la lignée des **kohănīm** depuis [[Lewi-fils-de-Yaʿaqov|Léwī]] : [[Qehat|Qəhāth]], [[ʿAmram-fils-de-Qehat|ʿAmřām]], [[ʾAhăřon]], puis de père en fils, génération après génération, jusqu'à un homme. Et la liste s'arrête sur lui, par une phrase qui n'est plus une généalogie : « [[Yehotsadaq|Yəhōtsādāq]] *partit, quand* **YHWH** *exila [[Yehudah|Yəhūdāh]] et [[Yerushalayim|Yəřūshālayim]] par la main de* [[Nevukhadnettsar|Nəvūkhadnètstsař]] » (*1 Chroniques* 5:41 (6:15)).
 
-Le père de [[Yehotsadaq|Yəhōtsādāq]] s'appelait [[Serayah-fils-d-ʿAzaryah|Səřāyāh]] (5:40). Un [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], premier **kohén**, est emmené avec les derniers serviteurs du Temple et mis à mort à Řivlāh, au pays de [[Ḥamati|Ḥămāth]] (*2 Rois* 25:18-21) ; la liste et le récit ne disent pas en toutes lettres que c'est le même homme.
+Le père de [[Yehotsadaq|Yəhōtsādāq]] s'appelait [[Serayah-fils-d-ʿAzaryah|Səřāyāh]] (5:40). Un [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], premier **kohén**, est emmené avec les derniers serviteurs du Temple et mis à mort à [[Rivlah|Řivlāh]], au pays de [[Ḥamat|Ḥămāth]] (*2 Rois* 25:18-21) ; la liste et le récit ne disent pas en toutes lettres que c'est le même homme.
 
 C'est ==par le fils de [[Yehotsadaq|Yəhōtsādāq]] que la liste repart==. *Néhémie* la reprend où les *Chroniques* l'avaient laissée : « *Yéshūaʿ engendra [[Yoyaqim|Yōyāqīm]], et [[Yoyaqim|Yōyāqīm]] engendra [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]]* » (*Néhémie* 12:10).
 

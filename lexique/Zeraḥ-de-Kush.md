@@ -13,7 +13,7 @@
 
 ## Une armée immense
 
-Zèřaḥ est un Kūshī, un homme de [[Koush|Kūsh]], le pays au midi de [[Mitsrayim|Mitsřayim]]. Il attaque [[Yehudah|Yəhūdāh]] avec « *mille milliers d'hommes et trois cents chars* », et il arrive jusqu'à [[Mareshah-fils-de-Laʿdah|Māřéshāh]] (*2 Chroniques* 14:8 (14:9)). Le **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] a bien moins de soldats. Il appelle **YHWH** à l'aide, et les [[Koush|Kūshīm]] s'enfuient (*2 Chroniques* 14:10-11 (14:11-12)). Le texte ne dit pas ce que Zèřaḥ est devenu. Il ne dit pas non plus qu'il était roi.
+Zèřaḥ est un Kūshī, un homme de [[Koush|Kūsh]], le pays au midi de [[Mitsrayim|Mitsřayim]]. Il attaque [[Yehudah|Yəhūdāh]] avec « *mille milliers d'hommes et trois cents chars* », et il arrive jusqu'à [[Mareshah-ville-de-Yehudah|Māřéshāh]] (*2 Chroniques* 14:8 (14:9)). Le **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] a bien moins de soldats. Il appelle **YHWH** à l'aide, et les [[Koush|Kūshīm]] s'enfuient (*2 Chroniques* 14:10-11 (14:11-12)). Le texte ne dit pas ce que Zèřaḥ est devenu. Il ne dit pas non plus qu'il était roi.
 
 ## Le même nom
 

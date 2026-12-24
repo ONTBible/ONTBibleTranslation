@@ -15,7 +15,7 @@
 
 ## Près des tombeaux
 
-Ce Nəḥèmyāh n'est pas [[Neḥemyah-fils-de-Ḥakhalyah|celui qui dirige le chantier]]. Il est le **sař**, le chef, de la moitié du district de Béth Tsūř, une ville des montagnes de [[Yehudah|Yəhūdāh]]. Sa part de muraille passe dans un quartier ancien. Elle va jusqu'en face des tombeaux de la famille de [[Dawid|Dāwid]], puis jusqu'au « *bassin qu'on a fait* », et jusqu'à la « *maison des **gibbōřīm*** », les guerriers (*Néhémie* 3:16). Le livre n'explique pas ce qu'était cette maison.
+Ce Nəḥèmyāh n'est pas [[Neḥemyah-fils-de-Ḥakhalyah|celui qui dirige le chantier]]. Il est le **sař**, le chef, de la moitié du district de [[Bet-Tsur|Béth Tsūř]], une ville des montagnes de [[Yehudah|Yəhūdāh]]. Sa part de muraille passe dans un quartier ancien. Elle va jusqu'en face des tombeaux de la famille de [[Dawid|Dāwid]], puis jusqu'au « *bassin qu'on a fait* », et jusqu'à la « *maison des **gibbōřīm*** », les guerriers (*Néhémie* 3:16). Le livre n'explique pas ce qu'était cette maison.
 
 ## Voir aussi
 

@@ -13,7 +13,7 @@
 
 ## Un autel pour Baʿal
 
-Yōʾāsh habite ʿOfřāh. Il est du clan d'[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]. Un grand arbre lui appartient, et c'est là que le **malʾākh** de **YHWH**, son envoyé, vient s'asseoir pour parler à son fils [[Gidʿon|Gidʿōn]] (*Juges* 6:11).
+Yōʾāsh habite [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]]. Il est du clan d'[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]. Un grand arbre lui appartient, et c'est là que le **malʾākh** de **YHWH**, son envoyé, vient s'asseoir pour parler à son fils [[Gidʿon|Gidʿōn]] (*Juges* 6:11).
 
 Yōʾāsh a aussi chez lui un autel du dieu [[Baʿal]], et à côté un poteau de bois dressé pour la déesse [[ʾAsherah|ʾĂshéřāh]]. La nuit, sur l'ordre de **YHWH**, [[Gidʿon|Gidʿōn]] renverse l'autel de son père et coupe le poteau.
 
@@ -25,7 +25,7 @@ L'autel était à lui, et pourtant il prend le parti de son fils. Est-ce à vous
 
 ## La tombe du père
 
-On ne revoit plus Yōʾāsh, mais on continue d'appeler [[Gidʿon|Gidʿōn]] par son nom. Même un soldat ennemi, qui explique un rêve à son camarade, parle de « *l'épée de [[Gidʿon|Gidʿōn]], fils de Yōʾāsh* » (*Juges* 7:14). À la fin de sa vie, [[Gidʿon|Gidʿōn]] est enterré à ʿOfřāh, dans la tombe de son père (*Juges* 8:32).
+On ne revoit plus Yōʾāsh, mais on continue d'appeler [[Gidʿon|Gidʿōn]] par son nom. Même un soldat ennemi, qui explique un rêve à son camarade, parle de « *l'épée de [[Gidʿon|Gidʿōn]], fils de Yōʾāsh* » (*Juges* 7:14). À la fin de sa vie, [[Gidʿon|Gidʿōn]] est enterré à [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], dans la tombe de son père (*Juges* 8:32).
 
 ## Voir aussi
 

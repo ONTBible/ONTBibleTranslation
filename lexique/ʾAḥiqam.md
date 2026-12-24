@@ -31,7 +31,7 @@ Des années passent. [[Yirmeyahu|Yiřməyāhū]] annonce, dans la cour du temple
 
 Après cela, ʾĂḥīqām n'agit plus. Mais son nom revient seize fois, toujours derrière celui de son fils : « [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]*, fils d'ʾĂḥīqām* ».
 
-[[Yerushalayim|Yəřūshālayim]] est tombée. [[Nevukhadnettsar|Nəvūkhadnètstsař]] confie à [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] les gens qui restent dans le pays (*2 Rois* 25:22). [[Yirmeyahu|Yiřməyāhū]], enfin libre, va vivre auprès de lui à Mitspāh (*Jérémie* 40:6). Le père avait sauvé le **nāvīʾ** ; le fils l'accueille.
+[[Yerushalayim|Yəřūshālayim]] est tombée. [[Nevukhadnettsar|Nəvūkhadnètstsař]] confie à [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] les gens qui restent dans le pays (*2 Rois* 25:22). [[Yirmeyahu|Yiřməyāhū]], enfin libre, va vivre auprès de lui à [[Mitspah|Mitspāh]] (*Jérémie* 40:6). Le père avait sauvé le **nāvīʾ** ; le fils l'accueille.
 
 Cela dure peu. [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], un homme de la famille royale, vient manger chez [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], puis il le tue à l'épée (*Jérémie* 41:1-2). Le texte ne dit pas si ʾĂḥīqām était encore en vie.
 

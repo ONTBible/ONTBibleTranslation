@@ -12,7 +12,7 @@
 
 ## La maison des femmes
 
-Le roi n'a plus de reine. On rassemble donc à Shūshan les plus belles jeunes filles de l'empire, et on les confie à Hégay. Il est le gardien des femmes, et il leur fournit les huiles et les parfums (*Esther* 2:3). Les soins durent un an : six mois d'huile de myrrhe, six mois d'aromates (*Esther* 2:12).
+Le roi n'a plus de reine. On rassemble donc à [[Shushan|Shūshan]] les plus belles jeunes filles de l'empire, et on les confie à Hégay. Il est le gardien des femmes, et il leur fournit les huiles et les parfums (*Esther* 2:3). Les soins durent un an : six mois d'huile de myrrhe, six mois d'aromates (*Esther* 2:12).
 
 ## Il choisit ʾÈstéř avant le roi
 

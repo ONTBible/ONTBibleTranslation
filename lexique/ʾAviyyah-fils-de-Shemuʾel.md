@@ -15,7 +15,7 @@
 
 ## Juge à Bəʾéř Shèvaʿ
 
-[[Shemuʾel|Shəmūʾél]] a vieilli. Il nomme ses deux fils juges en [[Yisraʾel|Yisřāʾél]]. ʾĂviyyāh est le second, après [[Yoʾel-fils-de-Shemuʾel|Yōʾél]]. Ils siègent à Bəʾéř Shèvaʿ, tout au midi du pays (*1 Samuel* 8:2).
+[[Shemuʾel|Shəmūʾél]] a vieilli. Il nomme ses deux fils juges en [[Yisraʾel|Yisřāʾél]]. ʾĂviyyāh est le second, après [[Yoʾel-fils-de-Shemuʾel|Yōʾél]]. Ils siègent à [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], tout au midi du pays (*1 Samuel* 8:2).
 
 Ils ne vivent pas comme leur père. Ils courent après le gain, « *ils prirent des cadeaux et tordirent le **mishpāt*** », le jugement droit (*1 Samuel* 8:3).
 

@@ -13,13 +13,13 @@
 
 ## Un fils à chaque fois
 
-Le verset avance vite : « *Les fils d'ʾAppāyim : Yishʿī. Les fils de Yishʿī : [[Sheshan|Shéshān]]* » (*1 Chroniques* 2:31). Le texte écrit « les fils », mais il n'en nomme qu'un.
+Le verset avance vite : « *Les fils d'[[ʾAppayim|ʾAppāyim]] : Yishʿī. Les fils de Yishʿī : [[Sheshan|Shéshān]]* » (*1 Chroniques* 2:31). Le texte écrit « les fils », mais il n'en nomme qu'un.
 
-Yishʿī est le fils d'ʾAppāyim et le père de [[Sheshan|Shéshān]]. Trois autres hommes portent ce nom dans *1 Chroniques*, deux chez [[Yehudah|Yəhūdāh]] et [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], un chez [[Menashsheh|Mənashshèh]]. Aucun n'est connu par une histoire à lui.
+Yishʿī est le fils d'[[ʾAppayim|ʾAppāyim]] et le père de [[Sheshan|Shéshān]]. Trois autres hommes portent ce nom dans *1 Chroniques*, deux chez [[Yehudah|Yəhūdāh]] et [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], un chez [[Menashsheh|Mənashshèh]]. Aucun n'est connu par une histoire à lui.
 
 ## Voir aussi
 
-Sa maison : ʾAppāyim son père.
+Sa maison : [[ʾAppayim|ʾAppāyim]] son père.
 
 Son fils : [[Sheshan|Shéshān]].
 

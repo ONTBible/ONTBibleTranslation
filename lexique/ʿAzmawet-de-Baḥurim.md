@@ -14,7 +14,7 @@
 
 ## Le village des insultes
 
-ʿAzmāwèth combat parmi les Trente, l'élite de [[Dawid|Dāwid]] (*2 Samuel* 23:31). Les deux listes n'écrivent pas son surnom de la même façon, mais il désigne sans doute Baḥūřīm, un village de [[Binyamin|Binyāmin]] à côté de [[Yerushalayim|Yəřūshālayim]].
+ʿAzmāwèth combat parmi les Trente, l'élite de [[Dawid|Dāwid]] (*2 Samuel* 23:31). Les deux listes n'écrivent pas son surnom de la même façon, mais il désigne sans doute [[Baḥurim|Baḥūřīm]], un village de [[Binyamin|Binyāmin]] à côté de [[Yerushalayim|Yəřūshālayim]].
 
 C'est de là que sortit [[Shimʿi-fils-de-Geraʾ|Shimʿī]], le jour où il jeta des pierres à [[Dawid|Dāwid]] en fuite (*2 Samuel* 16:5). C'est là aussi qu'une femme cacha dans un puits deux messagers du roi. [[Dawid|Dāwid]] avait donc, dans ce village, des ennemis et des amis.
 

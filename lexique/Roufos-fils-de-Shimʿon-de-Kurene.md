@@ -16,7 +16,7 @@
 
 Roufos est nommé une fois, avec son frère [[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]. Leur père est l'homme que les soldats ont obligé à porter la croix de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 15:21).
 
-Un [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] paraît aussi dans la lettre que [[Shaʾul-de-Tarsos|Shāʾūl]] envoie à Rōmē. Il le salue, avec « *sa mère et la mienne* » (*Romains* 16:13). Est-ce le même homme ? Rien ne le prouve. Le nom était très répandu chez les gens de langue latine.
+Un [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] paraît aussi dans la lettre que [[Shaʾul-de-Tarsos|Shāʾūl]] envoie à [[Rome|Rōmē]]. Il le salue, avec « *sa mère et la mienne* » (*Romains* 16:13). Est-ce le même homme ? Rien ne le prouve. Le nom était très répandu chez les gens de langue latine.
 
 ## Voir aussi
 

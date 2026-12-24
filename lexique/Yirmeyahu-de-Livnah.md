@@ -21,7 +21,7 @@ Cet homme n'est pas le célèbre **nāvīʾ**, celui qui parle dans le livre de 
 
 Sa fille [[Ḥamutal|Ḥămūtal]] a épousé le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]]. Par elle, il est le grand-père de deux rois : [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], qui règne trois mois (*2 Rois* 23:31), et [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], qui règne onze ans (*2 Rois* 24:18).
 
-Chaque fois, le texte redit la même phrase : « [[Ḥamutal|Ḥămūtal]]*, fille de Yiřməyāhū, de Livnāh* ». C'est tout ce qu'il raconte de lui.
+Chaque fois, le texte redit la même phrase : « [[Ḥamutal|Ḥămūtal]]*, fille de Yiřməyāhū, de [[Livnah|Livnāh]]* ». C'est tout ce qu'il raconte de lui.
 
 ## Voir aussi
 

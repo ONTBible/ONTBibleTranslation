@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Tavřimmon* / טַבְרִמֹּן). Le nom veut dire « Řimmōn est bon », ou « est sage ». Řimmōn est un dieu d'[[ʾAram|ʾĂřām]] ; il avait une maison où le **mèlèkh** du pays venait se prosterner (*2 Rois* 5:18).
+(*Tavřimmon* / טַבְרִמֹּן). Le nom veut dire « [[Rimmon-dieu-d-ʾAram|Řimmōn]] est bon », ou « est sage ». [[Rimmon-dieu-d-ʾAram|Řimmōn]] est un dieu d'[[ʾAram|ʾĂřām]] ; il avait une maison où le **mèlèkh** du pays venait se prosterner (*2 Rois* 5:18).
 
 ## Un accord entre deux pères
 

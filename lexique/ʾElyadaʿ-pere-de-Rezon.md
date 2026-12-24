@@ -13,7 +13,7 @@
 
 ## Père d'un ennemi
 
-ʾÈlyādāʿ n'est connu que par son fils, [[Rezon|Řəzōn]]. Celui-ci servait [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** de Tsōvāh, au pays d'[[ʾAram|ʾĂřām]]. Il s'est enfui, il est devenu chef de bande, puis l'adversaire de [[Shelomoh|Shəlomoh]] (*1 Rois* 11:23). Le verset ne dit pas de quel peuple était le père.
+ʾÈlyādāʿ n'est connu que par son fils, [[Rezon|Řəzōn]]. Celui-ci servait [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** de [[Tsovah|Tsōvāh]], au pays d'[[ʾAram|ʾĂřām]]. Il s'est enfui, il est devenu chef de bande, puis l'adversaire de [[Shelomoh|Shəlomoh]] (*1 Rois* 11:23). Le verset ne dit pas de quel peuple était le père.
 
 ## Voir aussi
 

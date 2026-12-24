@@ -9,17 +9,17 @@
 
 ## Le **Shém**
 
-(*Ḥămāthī* / הַחֲמָתִי), ce sont ==les gens de Ḥămāth==. La ville existe toujours. Elle s'appelle Ḥama, en Syrie, sur le fleuve Oronte. Elle est connue pour ses roues géantes, qui montent l'eau de la rivière jusqu'aux jardins.
+(*Ḥămāthī* / הַחֲמָתִי), ce sont ==les gens de [[Ḥamat|Ḥămāth]]==. La ville existe toujours. Elle s'appelle Ḥama, en Syrie, sur le fleuve Oronte. Elle est connue pour ses roues géantes, qui montent l'eau de la rivière jusqu'aux jardins.
 
-*Amos* 6:2 l'appelle « *Ḥămath la grande* ». Elle avait son roi. L'un d'eux, [[Toʿi|Toʿī]], envoie saluer [[Dawid|Dāwid]] après une victoire sur leur ennemi commun (*2 Samuel* 8:9-10).
+*Amos* 6:2 l'appelle « [[Ḥamat|Ḥămath]] *la grande* ». Elle avait son roi. L'un d'eux, [[Toʿi|Toʿī]], envoie saluer [[Dawid|Dāwid]] après une victoire sur leur ennemi commun (*2 Samuel* 8:9-10).
 
 ## Le bout du pays
 
-Dans le texte, Ḥămāth sert surtout de repère. *Ləvōʾ Ḥămāth*, « l'entrée de Ḥămāth », c'est ==la limite du septentrion==. Les hommes envoyés explorer le pays vont jusque-là (*Nombres* 13:21). La frontière y passe (*Nombres* 34:8). Et quand [[Shelomoh|Shəlomoh]] fait la fête, on vient « *depuis Ləvōʾ Ḥămāth jusqu'au torrent de [[Mitsrayim|Mitsřayim]]* » (*1 Rois* 8:65).
+Dans le texte, [[Ḥamat|Ḥămāth]] sert surtout de repère. *Ləvōʾ Ḥămāth*, « l'entrée de [[Ḥamat|Ḥămāth]] », c'est ==la limite du septentrion==. Les hommes envoyés explorer le pays vont jusque-là (*Nombres* 13:21). La frontière y passe (*Nombres* 34:8). Et quand [[Shelomoh|Shəlomoh]] fait la fête, on vient « *depuis [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]] jusqu'au torrent de [[Mitsrayim|Mitsřayim]]* » (*1 Rois* 8:65).
 
 ## Le va-et-vient des exilés
 
-Plus tard, l'Assyrie déplace les peuples. Des gens de Ḥămāth sont installés à [[Shomron|Shoməřōn]], à la place des enfants de [[Yisraʾel|Yisřāʾél]] (*2 Rois* 17:24). Et *Ésaïe* 11:11 parle de ceux que **YHWH** ira rechercher, à Ḥămāth justement.
+Plus tard, l'Assyrie déplace les peuples. Des gens de [[Ḥamat|Ḥămāth]] sont installés à [[Shomron|Shoməřōn]], à la place des enfants de [[Yisraʾel|Yisřāʾél]] (*2 Rois* 17:24). Et *Ésaïe* 11:11 parle de ceux que **YHWH** ira rechercher, à [[Ḥamat|Ḥămāth]] justement.
 
 ==La borne du pays est devenue un lieu d'exil.== Et un lieu d'où l'on revient.
 

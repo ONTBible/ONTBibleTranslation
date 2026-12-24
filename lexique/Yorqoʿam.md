@@ -15,7 +15,7 @@
 
 ## Une personne, ou un village
 
-[[Raḥam|Řaḥam]] est appelé « *père de Yořqŏʿām* » (*1 Chroniques* 2:44). Dans ce chapitre, la même tournure sert souvent pour un lieu : père de [[Zif|Zīf]], père de Béth Tsūř, père de [[Beit-Leḥem|Béth Lèḥèm]].
+[[Raḥam|Řaḥam]] est appelé « *père de Yořqŏʿām* » (*1 Chroniques* 2:44). Dans ce chapitre, la même tournure sert souvent pour un lieu : père de [[Zif|Zīf]], père de [[Bet-Tsur|Béth Tsūř]], père de [[Beit-Leḥem|Béth Lèḥèm]].
 
 Yořqŏʿām peut donc être un fils, ou un village que [[Raḥam|Řaḥam]] aurait fondé. Le nom ne se lit qu'ici. Aucune liste de villes ne le contient sous cette forme, et on ne peut pas décider.
 

@@ -16,7 +16,7 @@
 
 Géřāʾ ne paraît jamais lui-même. On le connaît par [[Shimʿi-fils-de-Geraʾ|Shimʿī]], l'homme qui jette des pierres à [[Dawid|Dāwid]] en fuite. Quatre fois, le récit l'appelle « [[Shimʿi-fils-de-Geraʾ|Shimʿī]]*, fils de Géřāʾ* » : quand il maudit le roi, quand il revient lui demander pardon, et encore quand [[Dawid|Dāwid]], très vieux, parle de lui à [[Shelomoh|Shəlomoh]] (*1 Rois* 2:8).
 
-La famille est de Baḥūřīm, près de [[Yerushalayim|Yəřūshālayim]]. Elle appartient au clan de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier roi (*2 Samuel* 16:5). Cela explique la colère du fils : la royauté est passée de cette maison à celle de [[Dawid|Dāwid]].
+La famille est de [[Baḥurim|Baḥūřīm]], près de [[Yerushalayim|Yəřūshālayim]]. Elle appartient au clan de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier roi (*2 Samuel* 16:5). Cela explique la colère du fils : la royauté est passée de cette maison à celle de [[Dawid|Dāwid]].
 
 ## Un nom de famille ?
 

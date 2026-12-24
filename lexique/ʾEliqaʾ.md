@@ -13,7 +13,7 @@
 
 ## Deux hommes du même endroit
 
-ʾĔlīqāʾ est l'un des Trente, la troupe d'élite de [[Dawid|Dāwid]]. Il est « *le Ḥăřodī* », comme [[Shammah-le-Ḥarodi|Shammāh]], nommé juste avant lui (*2 Samuel* 23:25). Ce nom rappelle la source de Ḥăřod, où [[Gidʿon|Gidʿōn]] avait campé avec ses hommes (*Juges* 7:1).
+ʾĔlīqāʾ est l'un des Trente, la troupe d'élite de [[Dawid|Dāwid]]. Il est « *le [[Ḥarod|Ḥăřodī]]* », comme [[Shammah-le-Ḥarodi|Shammāh]], nommé juste avant lui (*2 Samuel* 23:25). Ce nom rappelle la source de [[Ḥarod|Ḥăřod]], où [[Gidʿon|Gidʿōn]] avait campé avec ses hommes (*Juges* 7:1).
 
 L'autre liste de ces combattants, dans le premier livre des *Chroniques*, nomme [[Shammah-le-Ḥarodi|Shammāh]], puis passe au suivant. ʾĔlīqāʾ n'y est pas. On ne sait pas pourquoi.
 

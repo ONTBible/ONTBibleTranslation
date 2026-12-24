@@ -14,7 +14,7 @@
 
 ʾÈzbāy est le père de [[Naʿaray|Naʿăřay]], un combattant de [[Dawid|Dāwid]]. C'est ce que dit *1 Chroniques* 11:37 : « [[Naʿaray|Naʿăřay]]*, fils d'ʾÈzbāy* ».
 
-L'autre liste donne au même endroit « [[Paʿaray|Paʿăřay]]*, l'ʾAřbī* » (*2 Samuel* 23:35). L'ʾAřbī, c'est l'homme d'ʾĂřav, un village de montagne. En hébreu, « fils d'ʾÈzbāy » et « l'ʾAřbī » s'écrivent avec des lettres assez proches. ʾÈzbāy est donc peut-être un père. Peut-être aussi le nom d'un village mal recopié.
+L'autre liste donne au même endroit « [[Paʿaray|Paʿăřay]]*, l'[[ʾArav|ʾAřbī]]* » (*2 Samuel* 23:35). L'[[ʾArav|ʾAřbī]], c'est l'homme d'[[ʾArav|ʾĂřav]], un village de montagne. En hébreu, « fils d'ʾÈzbāy » et « l'[[ʾArav|ʾAřbī]] » s'écrivent avec des lettres assez proches. ʾÈzbāy est donc peut-être un père. Peut-être aussi le nom d'un village mal recopié.
 
 ## Voir aussi
 

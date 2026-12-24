@@ -14,7 +14,7 @@
 
 ## Ce que le texte en fait
 
-C'est une vallée, et surtout ==un passage==. Elle monte de la plaine côtière vers les hauteurs de [[Binyāmīn]], par la descente de Béth-Ḥōřōn. Qui veut aller de la mer aux collines passe par là ; les armées aussi.
+C'est une vallée, et surtout ==un passage==. Elle monte de la plaine côtière vers les hauteurs de [[Binyāmīn]], par la descente de [[Bet-Ḥoron|Béth-Ḥōřōn]]. Qui veut aller de la mer aux collines passe par là ; les armées aussi.
 
 Le jour où les cinq **məlākhīm** des [[ʾĔmořī]] attaquent [[Givʿōn]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] les met en fuite par cette route. Alors il dit : « *Shèmèsh, à [[Givʿon|Givʿōn]], dom ; et yāřéaḥ, dans la vallée d'ʾAyyālōn* » (*Josué* 10:12). Le soleil est sur la colline, la lune sur la vallée — ==les deux astres nommés ensemble, chacun au-dessus de son lieu==.
 
@@ -22,13 +22,13 @@ Si on les lit à leur place, [[Givʿon|Givʿōn]] à l'orient et ʾAyyālōn à 
 
 La vallée reste disputée. Les [[ʾĔmořī]] s'obstinent à y demeurer, jusqu'à ce que la maison de [[Yosef-fils-de-Yaʿaqov|Yōséf]] les soumette au travail forcé (*Juges* 1:35). Le partage la donne à [[Dan|Dān]] (*Josué* 19:42), puis aux *ləwiyyīm* (*Josué* 21:24).
 
-Le jour de Mikhmās, celui où [[Yehonatan|Yəhōnāthān]] a gravi le rocher, [[Yisraʾel|Yisřāʾél]] frappe les [[Pelishtim|Pəlishtīm]] « *depuis Mikhmās jusqu'à ʾAyyālōn* », et le peuple est ==à bout de forces== : il se jette sur le butin et mange la viande avec le sang (*1 Samuel* 14:31-32). Plus tard, [[Reḥavʿam|Řəḥavʿām]] la fortifie (*2 Chroniques* 11:10), et les [[Pelishtim|Pəlishtīm]] la reprennent au temps d'[[ʾĀḥāz]] (*2 Chroniques* 28:18). Celui qui tient ʾAyyālōn tient la route.
+Le jour de [[Mikhmas|Mikhmās]], celui où [[Yehonatan|Yəhōnāthān]] a gravi le rocher, [[Yisraʾel|Yisřāʾél]] frappe les [[Pelishtim|Pəlishtīm]] « *depuis [[Mikhmas|Mikhmās]] jusqu'à ʾAyyālōn* », et le peuple est ==à bout de forces== : il se jette sur le butin et mange la viande avec le sang (*1 Samuel* 14:31-32). Plus tard, [[Reḥavʿam|Řəḥavʿām]] la fortifie (*2 Chroniques* 11:10), et les [[Pelishtim|Pəlishtīm]] la reprennent au temps d'[[ʾĀḥāz]] (*2 Chroniques* 28:18). Celui qui tient ʾAyyālōn tient la route.
 
 Un autre ʾAyyālōn, au pays de [[Zevulun|Zəvūlun]], est le lieu où l'on enterre [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]], le **shofét** (*Juges* 12:12).
 
 ## Voir aussi
 
-La ville sur la hauteur : [[Givʿōn]]. Celui qui parle au soleil et à la lune : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Ceux qui s'y accrochent : [[ʾĔmořī]]. Le jour de Mikhmās : [[Yehonatan|Yəhōnāthān]].
+La ville sur la hauteur : [[Givʿōn]]. Celui qui parle au soleil et à la lune : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Ceux qui s'y accrochent : [[ʾĔmořī]]. Le jour de [[Mikhmas|Mikhmās]] : [[Yehonatan|Yəhōnāthān]].
 
 ## D'où nous le savons
 

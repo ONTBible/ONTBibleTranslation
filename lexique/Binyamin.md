@@ -26,7 +26,7 @@ Et quand la tribu entière se rassemble pour la guerre, le texte compte ==sept c
 
 ## Une tribu retranchée, puis le premier roi
 
-Cette guerre-là, celle des derniers chapitres de *Juges* (20-21), est menée contre elle par toutes les autres tribus. Il en reste six cents hommes, réfugiés quatre mois au rocher de Řimmōn (*Juges* 20:47). Puis le texte écrit que les fils de [[Yisraʾel|Yisřāʾél]] **nāḥam**èrent ==envers Binyāmin leur frère== (*wa-yinnāḥămū* / וַיִּנָּחֲמוּ), et qu'ils dirent : « *une tribu est retranchée aujourd'hui de [[Yisraʾel|Yisřāʾél]]* » (*Juges* 21:6). Le verbe est celui qui saisit au fond et fait reconsidérer.
+Cette guerre-là, celle des derniers chapitres de *Juges* (20-21), est menée contre elle par toutes les autres tribus. Il en reste six cents hommes, réfugiés quatre mois au rocher de [[Rimmon-le-rocher|Řimmōn]] (*Juges* 20:47). Puis le texte écrit que les fils de [[Yisraʾel|Yisřāʾél]] **nāḥam**èrent ==envers Binyāmin leur frère== (*wa-yinnāḥămū* / וַיִּנָּחֲמוּ), et qu'ils dirent : « *une tribu est retranchée aujourd'hui de [[Yisraʾel|Yisřāʾél]]* » (*Juges* 21:6). Le verbe est celui qui saisit au fond et fait reconsidérer.
 
 Elle donne pourtant ==le premier roi== : [[Shaʾul-fils-de-Qish|Shāʾūl]], fils de [[Qīsh]], un homme de Binyāmin (*1 Samuel* 9:1-2). Et il le dit lui-même devant [[Shemuʾel|Shəmūʾél]] : « *ne suis-je pas un* bèn-yəmīnī, *des plus petites tribus de [[Yisraʾel|Yisřāʾél]] ?* » (*1 Samuel* 9:21).
 

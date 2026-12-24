@@ -15,7 +15,7 @@ Le village ne nous est nommé qu'en grec, *Bēthania* (Βηθανία), que le f
 
 - *ʿanyah* — ==la maison du courbé==, de la famille de **ʿānī**, celui que la vie a fait ployer ;
 - *Ḥănanyāh* — ==la maison de Ḥănanyāh==, un nom de personne ;
-- ou un écho de ʿĂnānəyāh, un bourg de [[Binyāmīn]] que *Néhémie* 11:32 nomme dans ces parages.
+- ou un écho de [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]], un bourg de [[Binyāmīn]] que *Néhémie* 11:32 nomme dans ces parages.
 
 Le grec ne peut pas trancher : ==il ne note ni le ʿayin ni l'alef, et souvent pas le ḥéth== — Ḥănanyāh y devient *Ananias*. Les trois lectures y donneraient le même mot. L'ONT écrit *ʿAnyāh*, d'après la première ; c'est un choix, non une lettre qu'un texte hébreu aurait gardée.
 

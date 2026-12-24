@@ -13,7 +13,7 @@
 
 ## Chassé de Rōmē
 
-Akulas est un Yəhūdī né dans le Pontos, au bord de la mer Noire. Il vit à Rōmē avec [[Priskilla]], sa **ʾishshāh**. L'empereur [[Klaudios]] ordonne à tous les [[Yehudah|Yəhūdīm]] de quitter la ville. Ils partent et arrivent à Korinthos (*Actes* 18:2).
+Akulas est un Yəhūdī né dans le Pontos, au bord de la mer Noire. Il vit à [[Rome|Rōmē]] avec [[Priskilla]], sa **ʾishshāh**. L'empereur [[Klaudios]] ordonne à tous les [[Yehudah|Yəhūdīm]] de quitter la ville. Ils partent et arrivent à Korinthos (*Actes* 18:2).
 
 ## Le même métier que Shāʾūl
 
@@ -23,7 +23,7 @@ Quand il repart, bien plus tard, Akulas et [[Priskilla]] s'embarquent avec lui. 
 
 ## Leur cou pour le sien
 
-À Efesos, puis à Rōmē, une assemblée de disciples se réunit dans leur maison (*1 Corinthiens* 16:19 ; *Romains* 16:5). Ils étaient donc revenus dans la ville d'où on les avait chassés.
+À Efesos, puis à [[Rome|Rōmē]], une assemblée de disciples se réunit dans leur maison (*1 Corinthiens* 16:19 ; *Romains* 16:5). Ils étaient donc revenus dans la ville d'où on les avait chassés.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] écrit d'eux : « *pour ma vie, ils ont risqué leur propre cou* » (*Romains* 16:4). Il ne raconte pas ce qui s'est passé. Il ajoute que toutes les assemblées des **gōyim**, les autres peuples, leur disent merci. Son dernier salut pour eux est dans *2 Timothée* 4:19.
 

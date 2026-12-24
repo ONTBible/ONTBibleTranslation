@@ -14,7 +14,7 @@
 
 ## Des enfants dans le feu
 
-ʿĂnammèlèkh est un dieu, honoré à côté d'[[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]. Ses fidèles viennent de Səfařwayim. [[ʾAssur|ʾAshshūř]] les a déplacés de force dans les villes autour de [[Shomron|Shoməřōn]], dont les habitants avaient été emmenés au loin.
+ʿĂnammèlèkh est un dieu, honoré à côté d'[[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]. Ses fidèles viennent de [[Sefarwayim|Səfařwayim]]. [[ʾAssur|ʾAshshūř]] les a déplacés de force dans les villes autour de [[Shomron|Shoməřōn]], dont les habitants avaient été emmenés au loin.
 
 Ils apprennent à craindre **YHWH**, le dieu du pays, mais continuent à servir les leurs (*2 Rois* 17:33). Pour ces deux dieux, ils brûlent leurs enfants (*2 Rois* 17:31). Ce verset est le seul à nommer ʿĂnammèlèkh.
 

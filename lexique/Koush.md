@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-Remonte le Nil au-delà de [[Mitsřayim]], passe Səwénéh, la dernière ville : là commence Kūsh (*Kūsh* / כּוּשׁ). C'est ==la Nubie==, aujourd'hui le septentrion du Soudan. Les Grecs l'appelaient Éthiopie ; ce n'est pas le pays qui porte ce nom maintenant.
+Remonte le Nil au-delà de [[Mitsřayim]], passe [[Seweneh|Səwénéh]], la dernière ville : là commence Kūsh (*Kūsh* / כּוּשׁ). C'est ==la Nubie==, aujourd'hui le septentrion du Soudan. Les Grecs l'appelaient Éthiopie ; ce n'est pas le pays qui porte ce nom maintenant.
 
 Le corpus n'explique pas le nom. Il était en usage chez les voisins aussi : les [[Mitsrayim|Mitsřīm]] et les Assyriens disaient Kush.
 

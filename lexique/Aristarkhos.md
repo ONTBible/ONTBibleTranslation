@@ -14,11 +14,11 @@
 
 ## Traîné au théâtre
 
-Aristarkhos est de Thessalonikē, en Makedonia. Il voyage avec [[Shaʾul-de-Tarsos|Shāʾūl]]. À Efesos, les orfèvres soulèvent la ville contre leur groupe. La foule attrape Aristarkhos et [[Gaios-de-Makedonia|Gaios]], et les entraîne au théâtre (*Actes* 19:29). Le secrétaire de la ville finit par calmer tout le monde et reconnaît que ces hommes n'ont rien volé, ni insulté la déesse (*Actes* 19:37).
+Aristarkhos est de [[Thessalonike|Thessalonikē]], en Makedonia. Il voyage avec [[Shaʾul-de-Tarsos|Shāʾūl]]. À Efesos, les orfèvres soulèvent la ville contre leur groupe. La foule attrape Aristarkhos et [[Gaios-de-Makedonia|Gaios]], et les entraîne au théâtre (*Actes* 19:29). Le secrétaire de la ville finit par calmer tout le monde et reconnaît que ces hommes n'ont rien volé, ni insulté la déesse (*Actes* 19:37).
 
 ## Sur le bateau du prisonnier
 
-Il repart avec [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Yerushalayim|Yəřūshālayim]], parmi sept compagnons (*Actes* 20:4). Deux ans plus tard au moins, [[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier, est embarqué pour Rōmē. ==Aristarkhos monte sur le même bateau== : « *il y avait avec nous Aristarkhos, un Macédonien de Thessalonikē* » (*Actes* 27:2). Le texte ne dit pas s'il est prisonnier lui aussi, ni s'il va jusqu'au bout.
+Il repart avec [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Yerushalayim|Yəřūshālayim]], parmi sept compagnons (*Actes* 20:4). Deux ans plus tard au moins, [[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier, est embarqué pour [[Rome|Rōmē]]. ==Aristarkhos monte sur le même bateau== : « *il y avait avec nous Aristarkhos, un Macédonien de [[Thessalonike|Thessalonikē]]* » (*Actes* 27:2). Le texte ne dit pas s'il est prisonnier lui aussi, ni s'il va jusqu'au bout.
 
 ## Nommé dans deux lettres
 

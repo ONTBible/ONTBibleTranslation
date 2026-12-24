@@ -16,7 +16,7 @@ Deux parties : *ʾÉlī* (אֵלִי), ==mon **ʾÉl**==, et *shèvaʿ* (שֶׁ�
 - de *shāvaʿ* (שָׁבַע) — ==jurer== : « mon **ʾÉl** est serment », celui qui s'engage et tient ;
 - *shèvaʿ* — ==sept==, le nombre de la plénitude : « mon **ʾÉl** est plénitude ».
 
-On a souvent rapproché les deux, comme si jurer, c'était ==se lier par sept==. Le texte en joue au moins une fois : [[ʾAvřāhām]] donne sept agnelles en gage, et le puits prend le nom de Bəʾéř-Shèvaʿ, ==le puits du serment, ou des sept== (*Genèse* 21:28-31). Le rapprochement est un jeu du texte ; qu'il soit une étymologie reste débattu.
+On a souvent rapproché les deux, comme si jurer, c'était ==se lier par sept==. Le texte en joue au moins une fois : [[ʾAvřāhām]] donne sept agnelles en gage, et le puits prend le nom de [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]], ==le puits du serment, ou des sept== (*Genèse* 21:28-31). Le rapprochement est un jeu du texte ; qu'il soit une étymologie reste débattu.
 
 ## La femme d'ʾAhăřon
 

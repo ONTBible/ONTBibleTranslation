@@ -13,7 +13,7 @@
 
 ## Un frère vite oublié
 
-Yōnāthān et son frère [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] viennent à Mitspāh avec leurs hommes. Ils veulent savoir ce que le nouveau gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], attend d'eux. Il leur demande de rester et de faire la récolte (*Jérémie* 40:8-10).
+Yōnāthān et son frère [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] viennent à [[Mitspah|Mitspāh]] avec leurs hommes. Ils veulent savoir ce que le nouveau gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], attend d'eux. Il leur demande de rester et de faire la récolte (*Jérémie* 40:8-10).
 
 Ensuite, on ne parle plus que de [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]. *2 Rois* 25:23, qui donne la même liste, ne connaît pas Yōnāthān. Les deux noms se ressemblent beaucoup en hébreu, et l'un a pu être copié deux fois, ou sauté une fois.
 

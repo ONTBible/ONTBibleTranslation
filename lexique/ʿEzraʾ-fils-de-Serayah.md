@@ -20,7 +20,7 @@ Il est « *scribe habile dans la* tōřāh *de [[Mosheh|Moshèh]]* » (*Esdras
 
 ## La route sans soldats
 
-Il réunit ceux qui partent au bord de la rivière ʾAhăwāʾ. Ils ont des enfants avec eux, et beaucoup d'argent à transporter. La route est dangereuse. ʿÈzřāʾ n'ose pourtant pas demander une escorte. Il en donne la raison lui-même : « *j'ai eu honte* » (*Esdras* 8:22). Il avait dit au **mèlèkh** que la main de Dieu est sur ceux qui le cherchent.
+Il réunit ceux qui partent au bord de la rivière [[ʾAhawaʾ|ʾAhăwāʾ]]. Ils ont des enfants avec eux, et beaucoup d'argent à transporter. La route est dangereuse. ʿÈzřāʾ n'ose pourtant pas demander une escorte. Il en donne la raison lui-même : « *j'ai eu honte* » (*Esdras* 8:22). Il avait dit au **mèlèkh** que la main de Dieu est sur ceux qui le cherchent.
 
 Alors ils jeûnent, et ils partent. Quatre mois après le départ de [[Bavel|Bāvèl]], ils sont à [[Yerushalayim|Yəřūshālayim]] (*Esdras* 7:9).
 

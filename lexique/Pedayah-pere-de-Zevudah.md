@@ -13,7 +13,7 @@
 
 ## De Řūmāh
 
-Pədāyāh est de Řūmāh, un lieu que la Bible ne nomme qu'ici. Sa fille [[Zevudah|Zəvūdāh]] est entrée dans la maison du **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Pədāyāh est de [[Rumah|Řūmāh]], un lieu que la Bible ne nomme qu'ici. Sa fille [[Zevudah|Zəvūdāh]] est entrée dans la maison du **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]].
 
 Leur fils [[Yehoyaqim|Yəhōyāqīm]] règne onze ans à [[Yerushalayim|Yəřūshālayim]]. C'est en présentant ce roi que le texte nomme sa mère, puis le père de sa mère (*2 Rois* 23:36). On n'apprend rien d'autre sur Pədāyāh.
 

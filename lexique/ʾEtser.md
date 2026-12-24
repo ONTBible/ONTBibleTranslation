@@ -22,7 +22,7 @@ La liste le place en sixième, entre deux frères aux noms presque pareils, [[Di
 
 Ses fils sont [[Bilhan-fils-de-ʾEtser|Bilhān]], [[Zaʿawan|Zaʿăwān]] et un troisième dont le nom change d'un livre à l'autre : [[Yaʿaqan|ʿĂqān]] dans *Genèse* 36:27, [[Yaʿaqan|Yaʿăqān]] dans *1 Chroniques* 1:42.
 
-Ce dernier nom se retrouve sur la route du désert. Après la sortie de [[Mitsrayim|Mitsřayim]], [[Yisraʾel|Yisřāʾél]] campe à Bəné [[Yaʿaqan|Yaʿăqān]], « les fils de [[Yaʿaqan|Yaʿăqān]] » (*Nombres* 33:31). Il y avait là des puits (*Deutéronome* 10:6). C'était peut-être le territoire de cette famille ; le texte ne le précise pas.
+Ce dernier nom se retrouve sur la route du désert. Après la sortie de [[Mitsrayim|Mitsřayim]], [[Yisraʾel|Yisřāʾél]] campe à [[Bene-Yaʿaqan|Bəné Yaʿăqān]], « les fils de [[Yaʿaqan|Yaʿăqān]] » (*Nombres* 33:31). Il y avait là des puits (*Deutéronome* 10:6). C'était peut-être le territoire de cette famille ; le texte ne le précise pas.
 
 ## Voir aussi
 

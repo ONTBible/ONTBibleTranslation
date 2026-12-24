@@ -19,7 +19,7 @@ Yəhōzāvād est un serviteur du **mèlèkh** [[Yoʾash|Yōʾāsh]]. Avec [[Yoz
 
 *2 Chroniques* 24:25-26 donne la raison. Le **mèlèkh** avait fait tuer le fils du **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], l'homme qui l'avait sauvé enfant. Blessé à la guerre, il est couché. Ses deux serviteurs vengent ce sang et le tuent sur son lit.
 
-Le fils du **mèlèkh**, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], attend d'avoir le pouvoir bien en main. Puis il fait mourir les meurtriers, mais il laisse vivre leurs enfants (*2 Rois* 14:5-6). *2 Chroniques* appelle Yəhōzāvād « *fils de Shimřīth, la [[Moʾav|Mōʾāvīth]]* », une femme de [[Moʾav|Mōʾāv]].
+Le fils du **mèlèkh**, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], attend d'avoir le pouvoir bien en main. Puis il fait mourir les meurtriers, mais il laisse vivre leurs enfants (*2 Rois* 14:5-6). *2 Chroniques* appelle Yəhōzāvād « *fils de [[Shimrit|Shimřīth]], la [[Moʾav|Mōʾāvīth]]* », une femme de [[Moʾav|Mōʾāv]].
 
 ## Voir aussi
 

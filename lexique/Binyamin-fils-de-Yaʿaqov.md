@@ -16,7 +16,7 @@ La caravane descend de [[Bet-ʾEl|Béth-ʾÉl]]. Il reste un bout de chemin avan
 
 ==Un nom donné par une mère qui meurt, et remplacé dans la même phrase.== Le texte ne dit pas pourquoi le père change le nom. Il pose les deux côte à côte, et c'est le second qui reste.
 
-Il est le dernier des douze, et ==le seul né dans le pays de [[Kenaʿan|Kənaʿan]]== : tous ses frères sont nés au loin, chez [[Lāvān]]. La liste des douze, huit versets plus bas, les fait pourtant tous naître à Paddan-[[ʾAram|ʾĂřām]], lui compris (*Genèse* 35:26). ==Le texte garde les deux== et ne les accorde pas.
+Il est le dernier des douze, et ==le seul né dans le pays de [[Kenaʿan|Kənaʿan]]== : tous ses frères sont nés au loin, chez [[Lāvān]]. La liste des douze, huit versets plus bas, les fait pourtant tous naître à [[Paddan-ʾAram|Paddan-ʾĂřām]], lui compris (*Genèse* 35:26). ==Le texte garde les deux== et ne les accorde pas.
 
 ## Le plus jeune, qu'on ne laisse pas partir
 

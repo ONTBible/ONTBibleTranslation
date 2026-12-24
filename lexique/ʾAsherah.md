@@ -24,7 +24,7 @@ Le sens du nom est ==débattu==. On le rattache souvent à une racine *ʾ-sh-r*,
 
 La scène qui le montre le mieux est de nuit. **YHWH** dit à [[Gidʿōn]] : renverse l'autel du [[Baʿal]] qui est à ton père, ==abats l'ʾăshéřāh qui est dessus==, bâtis un autel à **YHWH**, et offre le taureau en **ʿolāh** ==avec le bois de l'ʾăshéřāh que tu auras abattue== (Juges 6:25-26). L'objet qu'on servait finit en bois de feu sous l'offrande. Au matin, la ville veut tuer [[Gidʿōn]], et son père répond : si c'est un **ʾĕlohīm**, qu'il plaide pour lui-même (6:31).
 
-==Mais la déesse est là aussi.== Quatre cents **nəvīʾīm** de *hā-ʾĂshéřāh* mangent à la table d'[[ʾĪzèvèl]] (1 Rois 18:19). [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] place l'image de *hā-ʾĂshéřāh* dans la maison de **YHWH** (2 Rois 21:7). Et [[Yoʾshiyyāhū]] la sort du Temple, la brûle dans le torrent du Qidřōn, ==la broie en poussière==, et abat les maisons où des femmes tissaient pour elle (2 Rois 23:6-7).
+==Mais la déesse est là aussi.== Quatre cents **nəvīʾīm** de *hā-ʾĂshéřāh* mangent à la table d'[[ʾĪzèvèl]] (1 Rois 18:19). [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] place l'image de *hā-ʾĂshéřāh* dans la maison de **YHWH** (2 Rois 21:7). Et [[Yoʾshiyyāhū]] la sort du Temple, la brûle dans le torrent du [[Qidron|Qidřōn]], ==la broie en poussière==, et abat les maisons où des femmes tissaient pour elle (2 Rois 23:6-7).
 
 L'objet était entré dans la maison même de **YHWH**. Le texte ne le cache pas.
 

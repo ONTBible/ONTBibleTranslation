@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*ʿÉlām* / עֵילָם) : on ne sait pas avec certitude ce que ce nom veut dire. C'est aussi celui d'un pays à l'orient de [[Bavel|Bāvèl]], avec la ville de Shūshan (*Daniel* 8:2).
+(*ʿÉlām* / עֵילָם) : on ne sait pas avec certitude ce que ce nom veut dire. C'est aussi celui d'un pays à l'orient de [[Bavel|Bāvèl]], avec la ville de [[Shushan|Shūshan]] (*Daniel* 8:2).
 
 ## Deux fois le même nombre
 

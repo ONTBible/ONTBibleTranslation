@@ -27,7 +27,7 @@ Il y a pourtant un détail important. Yāvīn est en **shālōm**, en paix, avec
 
 Ce jour-là, Yāvīn est abaissé. Il n'est pas encore détruit. La main de [[Yisraʾel|Yisřāʾél]] pèse de plus en plus sur lui, jusqu'à sa fin (*Juges* 4:24).
 
-Un psaume demande à **ʾĔlohīm** de traiter d'autres ennemis « *comme [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], comme Yāvīn, au torrent de Qīshōn* » (*Psaumes* 83:10 (83:9)).
+Un psaume demande à **ʾĔlohīm** de traiter d'autres ennemis « *comme [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], comme Yāvīn, au torrent de [[Qishon|Qīshōn]]* » (*Psaumes* 83:10 (83:9)).
 
 ## Le même nom
 

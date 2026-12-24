@@ -17,7 +17,7 @@
 
 Nəthanyāh ne parle pas et ne fait rien dans le récit. On le nomme parce que son fils, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], a tué [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], le gouverneur que [[Bavel|Bāvèl]] avait placé à la tête du pays.
 
-Le texte écrit presque partout « [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] *fils de Nəthanyāh* ». On le lit quand il arrive à Mitspāh, quand il mange à la table du gouverneur, quand il se lève pour le frapper. On le lit encore quand il s'enfuit chez les fils de [[ʿAmmon|ʿAmmōn]] (*Jérémie* 41:15).
+Le texte écrit presque partout « [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] *fils de Nəthanyāh* ». On le lit quand il arrive à [[Mitspah|Mitspāh]], quand il mange à la table du gouverneur, quand il se lève pour le frapper. On le lit encore quand il s'enfuit chez les fils de [[ʿAmmon|ʿAmmōn]] (*Jérémie* 41:15).
 
 ## Une famille royale
 
@@ -27,7 +27,7 @@ Nəthanyāh appartenait donc à la maison des rois de [[Yehudah|Yəhūdāh]]. [[
 
 ## Ce qu'on ne sait pas de lui
 
-Était-il encore en vie quand son fils est entré à Mitspāh avec dix hommes ? Avait-il été emmené à [[Bavel|Bāvèl]] ? Rien ne le dit. Un autre [[Netanyah-fils-d-ʾAsaf|Nəthanyāh]], un musicien, vivait au temps de [[Dawid|Dāwid]].
+Était-il encore en vie quand son fils est entré à [[Mitspah|Mitspāh]] avec dix hommes ? Avait-il été emmené à [[Bavel|Bāvèl]] ? Rien ne le dit. Un autre [[Netanyah-fils-d-ʾAsaf|Nəthanyāh]], un musicien, vivait au temps de [[Dawid|Dāwid]].
 
 ## Voir aussi
 

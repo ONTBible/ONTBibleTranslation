@@ -15,7 +15,7 @@
 
 Deux Taḥath se suivent dans la famille d'[[ʾEfrayim|ʾÈfřayim]], dans le même verset (*1 Chroniques* 7:20). Celui-ci est le plus ancien, fils de [[Bered|Bèřèd]]. L'autre est son [[Taḥat-fils-d-ʾElʿadah|petit-fils]].
 
-Après la sortie de [[Mitsrayim|Mitsřayim]], le peuple campe dans un lieu du désert qui s'appelle aussi Taḥath (*Nombres* 33:26). Rien ne le relie à cet homme.
+Après la sortie de [[Mitsrayim|Mitsřayim]], le peuple campe dans un lieu du désert qui s'appelle aussi [[Taḥat-etape-du-desert|Taḥath]] (*Nombres* 33:26). Rien ne le relie à cet homme.
 
 ## Voir aussi
 

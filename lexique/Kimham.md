@@ -15,13 +15,13 @@
 
 [[Dawid|Dāwid]] veut emmener à [[Yerushalayim|Yəřūshālayim]] [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]], qui l'a nourri pendant sa fuite. À quatre-vingts ans, [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] refuse. Il présente quelqu'un d'autre : « *Voici ton serviteur Kimhām : qu'il passe avec mon maître le **mèlèkh*** » (*2 Samuel* 19:38 (19:37)).
 
-[[Dawid|Dāwid]] accepte. Il promet de faire pour Kimhām tout ce que [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] jugera **tōv**, bon. Et Kimhām traverse le [[Yarden|Yařdén]] à ses côtés, jusqu'au Gilgāl (*2 Samuel* 19:41 (19:40)).
+[[Dawid|Dāwid]] accepte. Il promet de faire pour Kimhām tout ce que [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] jugera **tōv**, bon. Et Kimhām traverse le [[Yarden|Yařdén]] à ses côtés, jusqu'au [[Gilgal|Gilgāl]] (*2 Samuel* 19:41 (19:40)).
 
 ## Son fils, sans doute
 
 Le texte n'indique pas qui il est pour [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]]. On pense à un fils : à la fin de sa vie, [[Dawid|Dāwid]] demande que « *les fils de [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]]* » mangent à la table royale (*1 Rois* 2:7).
 
-Environ quatre siècles après, des gens qui fuient vers [[Mitsrayim|Mitsřayim]] s'arrêtent près de [[Beit-Leḥem|Béth Lèḥèm]], la ville de [[Dawid|Dāwid]], à un endroit appelé Géřūth Kimhām (*Jérémie* 41:17). Kimhām avait peut-être reçu là une terre. Le livre de *Jérémie* n'explique pas ce nom.
+Environ quatre siècles après, des gens qui fuient vers [[Mitsrayim|Mitsřayim]] s'arrêtent près de [[Beit-Leḥem|Béth Lèḥèm]], la ville de [[Dawid|Dāwid]], à un endroit appelé [[Gerut-Kimham|Géřūth Kimhām]] (*Jérémie* 41:17). Kimhām avait peut-être reçu là une terre. Le livre de *Jérémie* n'explique pas ce nom.
 
 ## D'où nous le savons
 

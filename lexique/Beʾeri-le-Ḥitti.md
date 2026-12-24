@@ -16,7 +16,7 @@
 
 Bəʾéřī est un [[Ḥitti|Ḥittī]], un homme du peuple de [[Ḥitti|Ḥéth]], en [[Kenaʿan|Kənaʿan]]. Sa fille [[Yehudit|Yəhūdīth]] épouse [[ʾEdom|ʿÉsāw]], qui a quarante ans (*Genèse* 26:34).
 
-Un hasard du récit : le verset d'avant raconte un puits. Les serviteurs de [[Yitsḥaq|Yitsḥāq]] viennent de trouver de l'eau, et la ville voisine s'appelle depuis Bəʾéř Shèvaʿ (*Genèse* 26:33). Le père du **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]] porte le même nom que ce [[Ḥitti|Ḥittī]] (*Osée* 1:1).
+Un hasard du récit : le verset d'avant raconte un puits. Les serviteurs de [[Yitsḥaq|Yitsḥāq]] viennent de trouver de l'eau, et la ville voisine s'appelle depuis [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]] (*Genèse* 26:33). Le père du **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]] porte le même nom que ce [[Ḥitti|Ḥittī]] (*Osée* 1:1).
 
 ## Voir aussi
 

@@ -13,9 +13,9 @@
 
 ## Le manteau oublié
 
-L'hiver approche, et [[Shaʾul-de-Tarsos|Shāʾūl]] est en prison. Il demande à [[Timoteos|Timotheos]] : « *Le manteau que j'ai laissé à Trōas, chez Karpos, apporte-le en venant, et les livres, surtout les parchemins* » (*2 Timothée* 4:13).
+L'hiver approche, et [[Shaʾul-de-Tarsos|Shāʾūl]] est en prison. Il demande à [[Timoteos|Timotheos]] : « *Le manteau que j'ai laissé à [[Troas|Trōas]], chez Karpos, apporte-le en venant, et les livres, surtout les parchemins* » (*2 Timothée* 4:13).
 
-Trōas est un port de la mer Égée. Karpos y avait donc une maison où l'on pouvait laisser ses affaires en confiance. ==Un manteau contre le froid et des livres : c'est tout ce que [[Shaʾul-de-Tarsos|Shāʾūl]] réclame.== On ne sait pas ce qu'il y avait d'écrit sur ces parchemins.
+[[Troas|Trōas]] est un port de la mer Égée. Karpos y avait donc une maison où l'on pouvait laisser ses affaires en confiance. ==Un manteau contre le froid et des livres : c'est tout ce que [[Shaʾul-de-Tarsos|Shāʾūl]] réclame.== On ne sait pas ce qu'il y avait d'écrit sur ces parchemins.
 
 ## D'où nous le savons
 

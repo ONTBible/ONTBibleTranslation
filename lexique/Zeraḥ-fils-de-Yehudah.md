@@ -31,7 +31,7 @@ Quand on l'emmène pour le mettre à mort, le texte l'appelle seulement « [[ʿ
 
 *1 Chroniques* 2:6 donne cinq fils à Zèřaḥ : Zimřī, [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]], [[Heman-fils-de-Zeraḥ|Hémān]], [[Kalkol-fils-de-Zeraḥ|Kalkol]] et [[Daraʿ|Dāřaʿ]]. Zimřī est peut-être le [[Zavdi-fils-de-Zeraḥ|Zavdī]] du livre de *Josué* ; les deux noms se ressemblent, et le texte n'explique pas l'écart.
 
-Les quatre autres noms font penser à des sages célèbres. Pour dire combien le **mèlèkh** [[Shelomoh|Shəlomoh]] est sage, on le place au-dessus d'[[ʾEtan-l-ʾEzraḥi|ʾÉthān]], de [[Heman-fils-de-Maḥol|Hémān]], de [[Kalkol-fils-de-Maḥol|Kalkol]] et de [[Dardaʿ|Dařdaʿ]] (*1 Rois* 5:11 (4:31)). Un psaume porte le nom de [[Heman-fils-de-Maḥol|Hémān]], un autre celui d'[[ʾEtan-l-ʾEzraḥi|ʾÉthān]] (*Psaumes* 88:1 ; 89:1). Tous deux y sont appelés « *l'ʾÈzřāḥī* », ce qui veut peut-être dire « de la famille de Zèřaḥ ».
+Les quatre autres noms font penser à des sages célèbres. Pour dire combien le **mèlèkh** [[Shelomoh|Shəlomoh]] est sage, on le place au-dessus d'[[ʾEtan-l-ʾEzraḥi|ʾÉthān]], de [[Heman-fils-de-Maḥol|Hémān]], de [[Kalkol-fils-de-Maḥol|Kalkol]] et de [[Dardaʿ|Dařdaʿ]] (*1 Rois* 5:11 (4:31)). Un psaume porte le nom de [[Heman-fils-de-Maḥol|Hémān]], un autre celui d'[[ʾEtan-l-ʾEzraḥi|ʾÉthān]] (*Psaumes* 88:1 ; 89:1). Tous deux y sont appelés « *l'[[ʾEzraḥi|ʾÈzřāḥī]]* », ce qui veut peut-être dire « de la famille de Zèřaḥ ».
 
 Sont-ce les mêmes hommes ? *1 Rois* parle aussi de « *fils de [[Maḥol|Māḥōl]]* », et le texte ne tranche pas.
 

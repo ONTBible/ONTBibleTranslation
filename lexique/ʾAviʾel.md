@@ -21,7 +21,7 @@ Un second verset nomme ʾĂvīʾél, à propos du chef de l'armée. [[Ner-fils-d
 
 Les *Chroniques* disent autre chose : « [[Ner-fils-de-ʾAviʾel|Néř]] *engendra [[Qish|Qīsh]], et [[Qish|Qīsh]] engendra [[Shaʾul-fils-de-Qish|Shāʾūl]]* » (*1 Chroniques* 8:33 ; 9:39). [[Ner-fils-de-ʾAviʾel|Néř]] serait alors le père de [[Qish|Qīsh]], non son frère. Peut-être y a-t-il eu deux [[Ner-fils-de-ʾAviʾel|Néř]] dans la famille, ou un nom sauté dans une liste. Les textes ne le disent pas.
 
-Au-dessus, ces listes placent un homme de [[Givʿon|Givʿōn]], Yəʿīʾél, mari de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1 Chroniques* 9:35). Certains pensent que c'est un autre nom d'ʾĂvīʾél. Ce n'est qu'une hypothèse : aucun verset ne l'affirme.
+Au-dessus, ces listes placent un homme de [[Givʿon|Givʿōn]], [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]], mari de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1 Chroniques* 9:35). Certains pensent que c'est un autre nom d'ʾĂvīʾél. Ce n'est qu'une hypothèse : aucun verset ne l'affirme.
 
 ## Voir aussi
 

@@ -27,7 +27,7 @@ Ils sont le quatrième nom de la liste des dix peuples que **YHWH** énumère à
 
 ## Le tombeau acheté
 
-Au chapitre 23 de *Genèse*, les *bəné [[Ḥet|Ḥéth]]* reçoivent la première demande d'achat de terre que le corpus raconte. [[Sāřāh]] meurt à [[Ḥèvřōn]], et [[ʾAvřāhām]] — à qui la terre entière vient d'être promise — se tient devant eux : « *je suis un étranger et un résident parmi vous* » (*géř wə-thōshāv* / גֵּר וְתוֹשָׁב), *Genèse* 23:4. Il lui faut un endroit où enterrer sa morte. Il achète la grotte de Makhpélāh à [[ʿEfron|ʿÈfřōn]] le Ḥittī : quatre cents sheqel d'argent, pesés devant témoins, à la porte de la ville (*Genèse* 23:10-18).
+Au chapitre 23 de *Genèse*, les *bəné [[Ḥet|Ḥéth]]* reçoivent la première demande d'achat de terre que le corpus raconte. [[Sāřāh]] meurt à [[Ḥèvřōn]], et [[ʾAvřāhām]] — à qui la terre entière vient d'être promise — se tient devant eux : « *je suis un étranger et un résident parmi vous* » (*géř wə-thōshāv* / גֵּר וְתוֹשָׁב), *Genèse* 23:4. Il lui faut un endroit où enterrer sa morte. Il achète la grotte de [[Makhpelah|Makhpélāh]] à [[ʿEfron|ʿÈfřōn]] le Ḥittī : quatre cents sheqel d'argent, pesés devant témoins, à la porte de la ville (*Genèse* 23:10-18).
 
 Regarde ce que le récit vient de faire : ==le seul morceau de la terre promise que le patriarche possède réellement est un tombeau, et il l'a payé==. La promesse porte sur tout le pays ; ce qu'il en tient de son vivant tient dans un caveau acheté à ce peuple-là.
 

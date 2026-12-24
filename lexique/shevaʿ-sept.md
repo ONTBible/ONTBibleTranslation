@@ -12,7 +12,7 @@
 
 Deux hommes se disputent un puits. [[ʾAvraham|ʾAvřāhām]] l'a creusé, les gens du roi l'ont pris. Il faut s'entendre. [[ʾAvraham|ʾAvřāhām]] met alors sept agnelles à part, et le roi demande ce que cela veut dire.
 
-« *Tu prendras les sept agnelles de ma main, pour que ce soit un témoignage que j'ai creusé ce puits* » (*Genèse* 21:30). Ils se prêtent serment, et le lieu s'appelle Bəʾéř Shèvaʿ, ==le puits du sept, ou le puits du serment== (21:31).
+« *Tu prendras les sept agnelles de ma main, pour que ce soit un témoignage que j'ai creusé ce puits* » (*Genèse* 21:30). Ils se prêtent serment, et le lieu s'appelle [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], ==le puits du sept, ou le puits du serment== (21:31).
 
 Car en hébreu les deux mots sont de la même famille. *Shèvaʿ* (שֶׁבַע), c'est sept. *Nishbaʿ*, c'est jurer. Beaucoup de savants pensent que jurer, c'était à l'origine ==se lier par sept choses==.
 

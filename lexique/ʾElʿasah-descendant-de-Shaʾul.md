@@ -21,7 +21,7 @@ Après chacun de ces noms, le texte écrit « *son fils* ». On peut lire que 
 
 ## ʿÉshèq, le frère nommé après
 
-Juste après, la liste parle de « *ʿÉshèq son frère* », le frère d'[[ʾAtsel|ʾĀtsél]] (*1 Chroniques* 8:39). Si ʾÈlʿāsāh est bien le père d'[[ʾAtsel|ʾĀtsél]], ʿÉshèq est aussi son fils. Il serait alors le grand-père de [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], dont les fils sont connus comme archers.
+Juste après, la liste parle de « [[ʿEsheq|ʿÉshèq]] *son frère* », le frère d'[[ʾAtsel|ʾĀtsél]] (*1 Chroniques* 8:39). Si ʾÈlʿāsāh est bien le père d'[[ʾAtsel|ʾĀtsél]], [[ʿEsheq|ʿÉshèq]] est aussi son fils. Il serait alors le grand-père de [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], dont les fils sont connus comme archers.
 
 Le même nom est porté par [[ʾElʿasah-fils-de-Shafan|un messager]]. Il emporta à [[Bavel|Bāvèl]] la lettre que [[Yirmeyahu|Yiřməyāhū]] écrivait aux déportés (*Jérémie* 29:3).
 

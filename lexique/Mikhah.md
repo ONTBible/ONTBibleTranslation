@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Mīkhāh* / מִיכָה) — ==une question==. *Mi*, qui ? *kha*, comme. Et le nom divin, qui est tombé : la forme pleine est *Mīkhāyāh*, ==qui est comme *Yāh* ?== Le texte hébreu la garde une fois pour lui. Quand les anciens de [[Yehudah|Yəhūdāh]] rappellent son oracle, ils l'appellent *Mīkhāyāh ha-Mōřashtī* (*Jérémie* 26:18) — le texte écrit מיכיה, le nom entier.
+(*Mīkhāh* / מִיכָה) — ==une question==. *Mi*, qui ? *kha*, comme. Et le nom divin, qui est tombé : la forme pleine est *Mīkhāyāh*, ==qui est comme *Yāh* ?== Le texte hébreu la garde une fois pour lui. Quand les anciens de [[Yehudah|Yəhūdāh]] rappellent son oracle, ils l'appellent *Mīkhāyāh ha-[[Moreshet-Gat|Mōřashtī]]* (*Jérémie* 26:18) — le texte écrit מיכיה, le nom entier.
 
 C'est la question que pose aussi [[Mīkhāʾél]] — *qui est comme* **ʾÉl** ? Une question qui ==n'attend pas de réponse==, parce que la réponse est : personne.
 
@@ -17,7 +17,7 @@ Et son livre ==finit sur son nom==. Les dernières lignes demandent : *mi-ʾÉl 
 
 ## Ce que le corpus en fait
 
-Il est ==de Mōřèshèth-[[Gat|Gath]]==, un bourg du Bas-Pays, au midi-occident de [[Yerushalayim|Yəřūshālayim]], vers la plaine des [[Pelishtim|Pəlishtīm]] (*Michée* 1:1, 14). Un homme de la campagne, qui parle contre les deux capitales — [[Shomron|Shoməřōn]] et [[Yerushalayim|Yəřūshālayim]] —, au temps de [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], d'[[ʾĀḥāz]] et de [[Ḥizqiyyāhū]]. Le contemporain de [[Yeshaʿyahu|Yəshaʿyāhū]]. Il dit ce que personne ne voulait entendre dans la ville de la maison de **YHWH** : « [[Tsiyyōn]] *sera labourée comme un champ, [[Yerushalayim|Yəřūshālayim]] deviendra des monceaux de ruines, et la montagne de la maison, des hauteurs boisées* » (*Michée* 3:12).
+Il est ==de [[Moreshet-Gat|Mōřèshèth-Gath]]==, un bourg du Bas-Pays, au midi-occident de [[Yerushalayim|Yəřūshālayim]], vers la plaine des [[Pelishtim|Pəlishtīm]] (*Michée* 1:1, 14). Un homme de la campagne, qui parle contre les deux capitales — [[Shomron|Shoməřōn]] et [[Yerushalayim|Yəřūshālayim]] —, au temps de [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], d'[[ʾĀḥāz]] et de [[Ḥizqiyyāhū]]. Le contemporain de [[Yeshaʿyahu|Yəshaʿyāhū]]. Il dit ce que personne ne voulait entendre dans la ville de la maison de **YHWH** : « [[Tsiyyōn]] *sera labourée comme un champ, [[Yerushalayim|Yəřūshālayim]] deviendra des monceaux de ruines, et la montagne de la maison, des hauteurs boisées* » (*Michée* 3:12).
 
 ### Un oracle qui sauve un autre homme
 

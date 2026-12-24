@@ -14,9 +14,9 @@
 
 ## Le mèlèkh de Yařmūth
 
-Piřʾām est l'un des cinq rois qui montent contre [[Givʿon|Givʿōn]] (*Josué* 10:3). Sa ville, Yařmūth, sera plus tard donnée à [[Yehudah|Yəhūdāh]] (*Josué* 15:35).
+Piřʾām est l'un des cinq rois qui montent contre [[Givʿon|Givʿōn]] (*Josué* 10:3). Sa ville, [[Yarmut|Yařmūth]], sera plus tard donnée à [[Yehudah|Yəhūdāh]] (*Josué* 15:35).
 
-Après la défaite, on le tire de la grotte de Maqqédāh avec les autres. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] fait venir ses officiers : « *Mettez vos pieds sur le cou de ces rois* » (*Josué* 10:24). Les cinq sont tués, puis pendus à des arbres jusqu'au soir.
+Après la défaite, on le tire de la grotte de [[Maqqedah|Maqqédāh]] avec les autres. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] fait venir ses officiers : « *Mettez vos pieds sur le cou de ces rois* » (*Josué* 10:24). Les cinq sont tués, puis pendus à des arbres jusqu'au soir.
 
 ## D'où nous le savons
 

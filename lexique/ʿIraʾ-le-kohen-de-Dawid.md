@@ -14,9 +14,9 @@
 
 ## Le dernier de la liste
 
-Le chapitre se termine par les gens en charge autour de [[Dawid|Dāwid]] : l'armée, la corvée, les écrits. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] et [[ʾEvyatar|ʾÈvyāthāř]] sont **kohănīm**. Puis vient une dernière ligne : « *Et aussi ʿĪřāʾ le Yāʾiřī était **kohén** pour [[Dawid|Dāwid]]* » (*2 Samuel* 20:26).
+Le chapitre se termine par les gens en charge autour de [[Dawid|Dāwid]] : l'armée, la corvée, les écrits. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] et [[ʾEvyatar|ʾÈvyāthāř]] sont **kohănīm**. Puis vient une dernière ligne : « *Et aussi ʿĪřāʾ le [[Yaʾir-fils-de-Seguv|Yāʾiřī]] était **kohén** pour [[Dawid|Dāwid]]* » (*2 Samuel* 20:26).
 
-Il est donc attaché à la personne du roi. Yāʾiřī semble vouloir dire « du clan de [[Yaʾir-fils-de-Seguv|Yāʾīř]] », dont les villages sont en [[Gilʿad|Gilʿād]] (*Nombres* 32:41). Le texte n'explique pas comment un homme de là-bas servait comme **kohén**.
+Il est donc attaché à la personne du roi. [[Yaʾir-fils-de-Seguv|Yāʾiřī]] semble vouloir dire « du clan de [[Yaʾir-fils-de-Seguv|Yāʾīř]] », dont les villages sont en [[Gilʿad|Gilʿād]] (*Nombres* 32:41). Le texte n'explique pas comment un homme de là-bas servait comme **kohén**.
 
 ## Le même nom
 

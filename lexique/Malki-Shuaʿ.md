@@ -21,9 +21,9 @@ Aucune parole de lui n'est rapportée, et aucun enfant ne lui est donné.
 
 ## Sur la montagne de Gilboaʿ
 
-Les [[Pelishtim|Pəlishtīm]] attaquent. Les hommes de [[Yisraʾel|Yisřāʾél]] s'enfuient et tombent sur la montagne de Gilboaʿ. L'ennemi serre de près [[Shaʾul-fils-de-Qish|Shāʾūl]] et ses fils. ==Il tue trois frères le même jour== : [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]] et Malkī-Shūaʿ (*1 Samuel* 31:2). Leur père, blessé par les archers, meurt à son tour.
+Les [[Pelishtim|Pəlishtīm]] attaquent. Les hommes de [[Yisraʾel|Yisřāʾél]] s'enfuient et tombent sur la montagne de [[Gilboaʿ]]. L'ennemi serre de près [[Shaʾul-fils-de-Qish|Shāʾūl]] et ses fils. ==Il tue trois frères le même jour== : [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]] et Malkī-Shūaʿ (*1 Samuel* 31:2). Leur père, blessé par les archers, meurt à son tour.
 
-Des hommes de [[Yavesh|Yāvésh]] [[Gilʿad|Gilʿād]] marchent toute la nuit pour aller reprendre les corps de [[Shaʾul-fils-de-Qish|Shāʾūl]] et de ses fils (*1 Samuel* 31:12).
+Des hommes de [[Yavesh-Gilʿad|Yāvésh Gilʿād]] marchent toute la nuit pour aller reprendre les corps de [[Shaʾul-fils-de-Qish|Shāʾūl]] et de ses fils (*1 Samuel* 31:12).
 
 ## Voir aussi
 

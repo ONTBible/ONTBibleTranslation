@@ -14,7 +14,7 @@
 
 ## « J'ai entendu parler de cet homme »
 
-Ḥănanyāh est un disciple de [[Dammeseq|Dammèsèq]]. Le Seigneur l'appelle dans une vision : qu'il se lève, aille dans la rue appelée Droite et demande [[Shaʾul-de-Tarsos|Shāʾūl]], un homme de Tarsos.
+Ḥănanyāh est un disciple de [[Dammeseq|Dammèsèq]]. Le Seigneur l'appelle dans une vision : qu'il se lève, aille dans la rue appelée Droite et demande [[Shaʾul-de-Tarsos|Shāʾūl]], un homme de [[Tarsos]].
 
 Ḥănanyāh a peur. ==[[Shaʾul-de-Tarsos|Shāʾūl]] est venu avec le pouvoir d'arrêter les disciples de la ville.== Ḥănanyāh répond qu'on lui a raconté tout le mal que cet homme a fait à [[Yerushalayim|Yəřūshālayim]] (*Actes* 9:13). Le Seigneur insiste : il a choisi [[Shaʾul-de-Tarsos|Shāʾūl]] pour porter son **shém** devant les **gōyim**, les autres peuples, et devant des rois.
 

@@ -20,7 +20,7 @@ Ses années servent alors de calendrier aux **nəvīʾīm** du retour : « *la 
 
 ## Le rouleau retrouvé
 
-Le gouverneur d'au-delà du Fleuve, [[Tattenay|Tattənay]], vient demander : qui vous a donné l'ordre de bâtir cette maison ? Il ne fait pas arrêter le travail ; il écrit au roi (*Esdras* 5:3-7). Dāřəyāwèsh fait chercher ==dans la maison des archives==, à [[Bāvèl]]. C'est ailleurs qu'on trouve, à ʾAḥməthāʾ, la citadelle de [[Madai|Māday]], ==un rouleau== : le décret de [[Kōřèsh]], qui ordonnait de rebâtir la maison (6:1-3).
+Le gouverneur d'au-delà du Fleuve, [[Tattenay|Tattənay]], vient demander : qui vous a donné l'ordre de bâtir cette maison ? Il ne fait pas arrêter le travail ; il écrit au roi (*Esdras* 5:3-7). Dāřəyāwèsh fait chercher ==dans la maison des archives==, à [[Bāvèl]]. C'est ailleurs qu'on trouve, à [[ʾAḥmetaʾ|ʾAḥməthāʾ]], la citadelle de [[Madai|Māday]], ==un rouleau== : le décret de [[Kōřèsh]], qui ordonnait de rebâtir la maison (6:1-3).
 
 Alors il écrit le sien. Laissez faire le travail de cette maison ; que les frais soient payés ==sur les revenus du roi==, sur le tribut d'au-delà du Fleuve ; qu'on donne chaque jour aux **kohănīm** de [[Yerushalayim|Yəřūshālayim]] ce qu'il faut pour les **ʿoloth** à l'ʾĔlāh des *shəmayyāʾ*, ==et qu'on prie pour la vie du roi et de ses fils== (6:7-10).
 

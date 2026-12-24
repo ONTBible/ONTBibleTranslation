@@ -19,7 +19,7 @@ Les scribes l'écrivent de trois façons. ==C'est pourtant une seule ville== :
 - צביים, en *Genèse* 14:2 et 14:8, et en *Deutéronome* 29:22 (29:23) ;
 - כִּצְבֹאיִם, avec un *ʾālèf* de plus, en *Osée* 11:8.
 
-Il existe aussi une vallée de Tsəvoʿīm, qui regarde vers le désert (*1 Samuel* 13:18). Elle s'écrit avec un *ʿayin*. ==C'est un autre lieu.==
+Il existe aussi une vallée de [[Tsevoʿim|Tsəvoʿīm]], qui regarde vers le désert (*1 Samuel* 13:18). Elle s'écrit avec un *ʿayin*. ==C'est un autre lieu.==
 
 ## Une guerre, puis une ruine
 

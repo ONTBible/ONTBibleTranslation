@@ -13,7 +13,7 @@
 
 ## Deux Yōzāvād dans la même troupe
 
-[[Dawid|Dāwid]] vit chez les [[Pelishtim|Pəlishtīm]], loin de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Leurs chefs refusent qu'il combatte avec eux et le renvoient. Il reprend donc la route de Tsīqəlag, la ville où il habite. En chemin, sept hommes de la tribu de [[Menashsheh|Mənashshèh]] passent de son côté. Chacun commande mille hommes. Yōzāvād est le deuxième nommé, après [[ʿAdnaḥ]]. Trois noms plus loin, un [[Yozavad-second-du-nom-chez-Menashsheh|autre Yōzāvād]] est cité dans la même phrase (*1 Chroniques* 12:21 (12:20)). Rien ne permet de les distinguer, sauf leur place.
+[[Dawid|Dāwid]] vit chez les [[Pelishtim|Pəlishtīm]], loin de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Leurs chefs refusent qu'il combatte avec eux et le renvoient. Il reprend donc la route de [[Tsiqlag|Tsīqəlag]], la ville où il habite. En chemin, sept hommes de la tribu de [[Menashsheh|Mənashshèh]] passent de son côté. Chacun commande mille hommes. Yōzāvād est le deuxième nommé, après [[ʿAdnaḥ]]. Trois noms plus loin, un [[Yozavad-second-du-nom-chez-Menashsheh|autre Yōzāvād]] est cité dans la même phrase (*1 Chroniques* 12:21 (12:20)). Rien ne permet de les distinguer, sauf leur place.
 
 ## Le même nom
 

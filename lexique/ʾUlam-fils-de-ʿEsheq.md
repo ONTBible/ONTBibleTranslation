@@ -14,7 +14,7 @@
 
 ## Cent cinquante archers
 
-ʾŪlām est le fils aîné de ʿÉshèq, le frère d'[[ʾAtsel|ʾĀtsél]] (*1 Chroniques* 8:39). Ses fils sont « *des hommes vaillants à la guerre, des tireurs à l'arc* ». Avec leurs propres enfants, ils sont cent cinquante (*1 Chroniques* 8:40).
+ʾŪlām est le fils aîné de [[ʿEsheq|ʿÉshèq]], le frère d'[[ʾAtsel|ʾĀtsél]] (*1 Chroniques* 8:39). Ses fils sont « *des hommes vaillants à la guerre, des tireurs à l'arc* ». Avec leurs propres enfants, ils sont cent cinquante (*1 Chroniques* 8:40).
 
 La tribu de [[Binyamin|Binyāmin]] était connue pour ses archers. Plusieurs savaient tirer de la main droite et de la main gauche (*1 Chroniques* 12:2). Le long chapitre sur cette tribu se termine avec la famille d'ʾŪlām.
 

@@ -6,7 +6,7 @@ Elle est la fille de [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]], le roi de [[Mits
 
 Il l'installe dans la cité de [[Dawid|Dāwid]] en attendant d'avoir fini de bâtir sa maison à lui, la maison de **YHWH** et le mur de [[Yerushalayim|Yəřūshālayim]] (*1 Rois* 3:1).
 
-Sa dot est une ville. Son père a pris Gèzèř, l'a brûlée, a tué ses habitants, « *et l'a donnée en cadeau de départ à sa fille, la femme de [[Shelomoh|Shəlomoh]]* » (*1 Rois* 9:16).
+Sa dot est une ville. Son père a pris [[Gezer|Gèzèř]], l'a brûlée, a tué ses habitants, « *et l'a donnée en cadeau de départ à sa fille, la femme de [[Shelomoh|Shəlomoh]]* » (*1 Rois* 9:16).
 
 ## Une maison pour elle
 

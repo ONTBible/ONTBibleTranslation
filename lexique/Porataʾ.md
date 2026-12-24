@@ -16,7 +16,7 @@
 
 Pōřāthāʾ est le quatrième des dix fils de [[Haman|Hāmān]] (*Esther* 9:8). Il est tué le treize de ʾĂdāř.
 
-La reine [[ʾEster|ʾÈstéř]] demande alors une chose de plus : un second jour de combat à Shūshan, et les dix fils « *pendus au poteau* » (*Esther* 9:13). Ils sont déjà morts. On expose leurs corps, comme on avait pendu leur père. Le roi l'accorde, et c'est fait (*Esther* 9:14).
+La reine [[ʾEster|ʾÈstéř]] demande alors une chose de plus : un second jour de combat à [[Shushan|Shūshan]], et les dix fils « *pendus au poteau* » (*Esther* 9:13). Ils sont déjà morts. On expose leurs corps, comme on avait pendu leur père. Le roi l'accorde, et c'est fait (*Esther* 9:14).
 
 ## Voir aussi
 

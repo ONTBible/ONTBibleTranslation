@@ -13,7 +13,7 @@
 
 ## Le dernier nommé
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] salue une à une des personnes de Rōmē, sur treize versets. ==Olumpas est la dernière à être appelée par son nom== (*Romains* 16:15). Après lui, il n'y a plus que « *tous ceux qui sont avec eux* ».
+[[Shaʾul-de-Tarsos|Shāʾūl]] salue une à une des personnes de [[Rome|Rōmē]], sur treize versets. ==Olumpas est la dernière à être appelée par son nom== (*Romains* 16:15). Après lui, il n'y a plus que « *tous ceux qui sont avec eux* ».
 
 Puis [[Shaʾul-de-Tarsos|Shāʾūl]] élargit : « *Saluez-vous les uns les autres* » (*Romains* 16:16). On ne sait pas ce que faisait Olumpas, ni quel lien il avait avec [[Nereus|Nēreus]], nommé juste avant lui.
 

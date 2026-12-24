@@ -8,7 +8,7 @@
 
 ## Le **Shém**
 
-(*Klaudios* / Κλαύδιος). C'est le nom d'une vieille famille romaine. On ne sait pas avec certitude ce qu'il veut dire. L'homme est empereur à Rōmē, de l'an 41 à l'an 54. On l'appelle aussi *Kaisar*, César, comme tous les empereurs.
+(*Klaudios* / Κλαύδιος). C'est le nom d'une vieille famille romaine. On ne sait pas avec certitude ce qu'il veut dire. L'homme est empereur à [[Rome|Rōmē]], de l'an 41 à l'an 54. On l'appelle aussi *Kaisar*, César, comme tous les empereurs.
 
 ## La famine
 
@@ -16,17 +16,17 @@
 
 ## Dehors, tous les Yəhūdīm
 
-Klaudios ordonne à tous les [[Yehudah|Yəhūdīm]] de quitter Rōmē (*Actes* 18:2). Le texte ne dit pas pourquoi.
+Klaudios ordonne à tous les [[Yehudah|Yəhūdīm]] de quitter [[Rome|Rōmē]] (*Actes* 18:2). Le texte ne dit pas pourquoi.
 
 ==Cet ordre jette sur les routes un homme et sa **ʾishshāh** : [[Akulas]] et [[Priskilla]].== Ils quittent l'Italie et s'installent à Korinthos. C'est là que [[Shaʾul-de-Tarsos|Shāʾūl]] les rencontre et travaille avec eux.
 
 ## Accusés de trahir César
 
-À Thessalonikē, une foule traîne [[Iason|Iasōn]] devant les chefs de la ville. Il a logé [[Shaʾul-de-Tarsos|Shāʾūl]]. L'accusation est grave : ces gens agissent « *contre les décrets de César* », car ils disent « *qu'il y a un autre roi, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]* » (*Actes* 17:7). César, à ce moment, c'est sans doute Klaudios.
+À [[Thessalonike|Thessalonikē]], une foule traîne [[Iason|Iasōn]] devant les chefs de la ville. Il a logé [[Shaʾul-de-Tarsos|Shāʾūl]]. L'accusation est grave : ces gens agissent « *contre les décrets de César* », car ils disent « *qu'il y a un autre roi, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]* » (*Actes* 17:7). César, à ce moment, c'est sans doute Klaudios.
 
 ## « J'en appelle à César »
 
-Bien plus tard, [[Shaʾul-de-Tarsos|Shāʾūl]] est prisonnier à Kaisareia. Le gouverneur [[Festos|Fēstos]] lui propose d'être jugé à [[Yerushalayim|Yəřūshālayim]]. Il refuse : « *J'en appelle à César* » (*Actes* 25:11). Un citoyen romain peut demander à être jugé par l'empereur. [[Festos|Fēstos]] répond : « *À César tu iras* » (*Actes* 25:12). C'est pour cela que [[Shaʾul-de-Tarsos|Shāʾūl]] prend la mer vers Rōmē.
+Bien plus tard, [[Shaʾul-de-Tarsos|Shāʾūl]] est prisonnier à Kaisareia. Le gouverneur [[Festos|Fēstos]] lui propose d'être jugé à [[Yerushalayim|Yəřūshālayim]]. Il refuse : « *J'en appelle à César* » (*Actes* 25:11). Un citoyen romain peut demander à être jugé par l'empereur. [[Festos|Fēstos]] répond : « *À César tu iras* » (*Actes* 25:12). C'est pour cela que [[Shaʾul-de-Tarsos|Shāʾūl]] prend la mer vers [[Rome|Rōmē]].
 
 Ces chapitres disent seulement « César ». Ils ne donnent pas son nom. Il s'agit peut-être déjà de [[Neron|Nerōn]], l'empereur suivant.
 

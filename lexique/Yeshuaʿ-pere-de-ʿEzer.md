@@ -15,7 +15,7 @@
 
 ## Le père du chef de Mitspāh
 
-Le fils de Yéshūaʿ, [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]], commande la ville de Mitspāh et répare un angle de la muraille (*Néhémie* 3:19). Après la chute de [[Yerushalayim|Yəřūshālayim]], près d'un siècle et demi plus tôt, c'est à Mitspāh que s'étaient rassemblés ceux qui restaient dans le pays (*Jérémie* 40:6). On ne sait pas si la famille de Yéshūaʿ y vivait déjà. Beaucoup d'hommes portent ce nom après le retour de [[Bavel|Bāvèl]], et celui-ci n'apparaît qu'ici.
+Le fils de Yéshūaʿ, [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]], commande la ville de [[Mitspah|Mitspāh]] et répare un angle de la muraille (*Néhémie* 3:19). Après la chute de [[Yerushalayim|Yəřūshālayim]], près d'un siècle et demi plus tôt, c'est à [[Mitspah|Mitspāh]] que s'étaient rassemblés ceux qui restaient dans le pays (*Jérémie* 40:6). On ne sait pas si la famille de Yéshūaʿ y vivait déjà. Beaucoup d'hommes portent ce nom après le retour de [[Bavel|Bāvèl]], et celui-ci n'apparaît qu'ici.
 
 ## Voir aussi
 

@@ -22,7 +22,7 @@ Il appelle quatre autres rois : « *Montez vers moi et aidez-moi, frappons [[Gi
 
 [[Givʿon|Givʿōn]] appelle au secours. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] marche toute la nuit et surprend les cinq armées au matin. Elles s'enfuient, et des pierres tombent du ciel sur elles.
 
-Les cinq rois se cachent dans une grotte, à Maqqédāh. On roule de grosses pierres devant l'entrée. Le combat fini, on les fait sortir et on les tue (*Josué* 10:26-27).
+Les cinq rois se cachent dans une grotte, à [[Maqqedah|Maqqédāh]]. On roule de grosses pierres devant l'entrée. Le combat fini, on les fait sortir et on les tue (*Josué* 10:26-27).
 
 ## D'où nous le savons
 

@@ -45,11 +45,11 @@ Le geste lui-même est discuté. *Wa-yātsař ba-ḥèřèt* : on comprend le pl
 
 Quand ses deux fils aînés meurent devant **YHWH**, [[Mosheh|Moshèh]] lui rapporte une parole : « *par ceux qui m'approchent je serai mis à part, et devant tout le peuple je serai rendu lourd* » — *ʾèkkāvéd*, de la racine de la **kāvōd**. Et le texte dit seulement : « *et ʾAhăřon se tut* » (*wa-yiddom ʾAhăřon*, *Lévitique* 10:3).
 
-Il parle avec [[Miryam-sœur-de-Mosheh|Miřyām]] contre [[Mosheh|Moshèh]] (*Nombres* 12). Il est avec lui à Məřīvāh, quand le rocher est frappé, et la sentence tombe sur les deux : « *parce que vous ne vous êtes pas appuyés sur moi* » — *hèʾĕmantèm*, le verbe de l'**ʾĕmūnāh** —, ils ne feront pas entrer ce **qāhāl** dans le pays (*Nombres* 20:12).
+Il parle avec [[Miryam-sœur-de-Mosheh|Miřyām]] contre [[Mosheh|Moshèh]] (*Nombres* 12). Il est avec lui à [[Merivah|Məřīvāh]], quand le rocher est frappé, et la sentence tombe sur les deux : « *parce que vous ne vous êtes pas appuyés sur moi* » — *hèʾĕmantèm*, le verbe de l'**ʾĕmūnāh** —, ils ne feront pas entrer ce **qāhāl** dans le pays (*Nombres* 20:12).
 
 ## Une charge qui passe par le vêtement
 
-Sa mort se fait sur une montagne, Hoř hā-Hāř. [[Mosheh|Moshèh]] lui ôte ses vêtements et les met sur [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], son fils. ʾAhăřon meurt là, au sommet, et [[Mosheh|Moshèh]] redescend avec [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] (*Nombres* 20:28).
+Sa mort se fait sur une montagne, [[Hor-ha-Har|Hoř hā-Hāř]]. [[Mosheh|Moshèh]] lui ôte ses vêtements et les met sur [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], son fils. ʾAhăřon meurt là, au sommet, et [[Mosheh|Moshèh]] redescend avec [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] (*Nombres* 20:28).
 
 ==Le vêtement descend, l'homme reste en haut.== La charge ne meurt pas avec celui qui la portait. Et le verset suivant dit ce qu'il laissait : « *toute la maison de [[Yisraʾel|Yisřāʾél]] le pleura trente jours* » (*Nombres* 20:29).
 

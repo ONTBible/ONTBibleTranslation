@@ -13,11 +13,11 @@
 
 ## Deux ans à Tiřtsāh
 
-[[Baʿshaʾ|Baʿshāʾ]] meurt, et on l'enterre à [[Tirtsah|Tiřtsāh]], la ville d'où il gouvernait. Son fils ʾÉlāh devient **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*1 Rois* 16:6). Il règne deux ans, et le récit ne garde qu'une seule de ses journées : la dernière.
+[[Baʿshaʾ|Baʿshāʾ]] meurt, et on l'enterre à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], la ville d'où il gouvernait. Son fils ʾÉlāh devient **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*1 Rois* 16:6). Il règne deux ans, et le récit ne garde qu'une seule de ses journées : la dernière.
 
 ## Ivre chez l'intendant
 
-L'armée est loin : elle assiège Gibbəthōn, une ville des [[Pelishtim|Pəlishtīm]]. ʾÉlāh, lui, est resté à [[Tirtsah|Tiřtsāh]]. Il boit et s'enivre dans la maison d'[[ʾArtsaʾ|ʾAřtsāʾ]], l'intendant du palais.
+L'armée est loin : elle assiège [[Gibbeton|Gibbəthōn]], une ville des [[Pelishtim|Pəlishtīm]]. ʾÉlāh, lui, est resté à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Il boit et s'enivre dans la maison d'[[ʾArtsaʾ|ʾAřtsāʾ]], l'intendant du palais.
 
 [[Zimri-melekh-pendant-sept-jours|Zimřī]], qui commande la moitié de ses chars, entre, le frappe et le tue (*1 Rois* 16:9-10). Puis il tue toute sa famille, et même ses amis. Un **nāvīʾ** l'avait annoncé à [[Baʿshaʾ|Baʿshāʾ]].
 

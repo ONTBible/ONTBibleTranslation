@@ -13,7 +13,7 @@
 
 ## À la recherche d'herbe
 
-Yamlékh est un chef de famille de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], nommé après [[Meshovav|Məshōvāv]] (*1 Chroniques* 4:34). Les familles avaient grandi, et il fallait nourrir les bêtes. Les chefs allèrent jusqu'à l'entrée de [[Gedor|Gədoř]]. Là, « *ils trouvèrent un pâturage gras et bon* », dans un pays large et tranquille (*1 Chroniques* 4:40).
+Yamlékh est un chef de famille de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], nommé après [[Meshovav|Məshōvāv]] (*1 Chroniques* 4:34). Les familles avaient grandi, et il fallait nourrir les bêtes. Les chefs allèrent jusqu'à l'entrée de [[Gedor-ville-de-Yehudah|Gədoř]]. Là, « *ils trouvèrent un pâturage gras et bon* », dans un pays large et tranquille (*1 Chroniques* 4:40).
 
 D'autres y vivaient déjà. Les gens de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] les attaquèrent et prirent leur place, au temps du roi [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*1 Chroniques* 4:41).
 

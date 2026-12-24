@@ -14,9 +14,9 @@
 
 ## Venu au secours de Lākhīsh
 
-Hořām est le **mèlèkh**, le roi, de Gèzèř. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] assiège Lākhīsh, dont le roi est déjà mort. Hořām monte aider la ville. Il est battu avec tout son peuple, « *jusqu'à ne pas lui laisser un survivant* » (*Josué* 10:33).
+Hořām est le **mèlèkh**, le roi, de [[Gezer|Gèzèř]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] assiège [[Lakhish|Lākhīsh]], dont le roi est déjà mort. Hořām monte aider la ville. Il est battu avec tout son peuple, « *jusqu'à ne pas lui laisser un survivant* » (*Josué* 10:33).
 
-Le texte ne dit pas que Gèzèř elle-même ait été prise ce jour-là. Des gens de [[Kenaʿan|Kənaʿan]] y habitent encore plus tard, au milieu d'[[ʾEfrayim|ʾÈfřayim]] (*Josué* 16:10).
+Le texte ne dit pas que [[Gezer|Gèzèř]] elle-même ait été prise ce jour-là. Des gens de [[Kenaʿan|Kənaʿan]] y habitent encore plus tard, au milieu d'[[ʾEfrayim|ʾÈfřayim]] (*Josué* 16:10).
 
 ## D'où nous le savons
 

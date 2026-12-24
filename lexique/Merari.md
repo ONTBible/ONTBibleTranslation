@@ -27,7 +27,7 @@ Leur place au campement est du côté du septentrion (*Nombres* 3:35). Quand on 
 
 Les fils de Məřāřī reçoivent douze villes, chez [[Reʾuven|Řəʾūvén]], chez [[Gad-fils-de-Yaʿaqov|Gād]] et chez [[Zevulun|Zəvūlun]] (*Josué* 21:7). Deux de ces trois tribus vivent de l'autre côté du [[Yarden|Yařdén]], à l'orient.
 
-L'une des villes est Řāmoth, au pays de [[Gilʿad|Gilʿād]]. Celui qui a tué quelqu'un peut s'y réfugier (*Josué* 21:38).
+L'une des villes est [[Ramot-Gilʿad|Řāmoth]], au pays de [[Gilʿad|Gilʿād]]. Celui qui a tué quelqu'un peut s'y réfugier (*Josué* 21:38).
 
 ## À la porte, au chant, sur le chantier
 

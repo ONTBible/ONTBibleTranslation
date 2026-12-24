@@ -14,7 +14,7 @@
 
 ## Le roi de Shoməřōn
 
-Il est roi de [[Yisřāʾél]], au temps où le royaume du septentrion se défait. Mənaḥém fils de [[Gadi|Gādī]] monte de [[Tirtsah|Tiřtsāh]], frappe à [[Shomron|Shoməřōn]] [[Shallum-fils-de-Yavesh|Shallum]], qui n'a régné qu'un mois, et prend sa place (*2 Rois* 15:14). Une ville, Tifsaḥ, ne lui ouvre pas ses portes : il la frappe, ==et fend le ventre de ses femmes enceintes== (15:16). Il règne dix ans, et fait le **řaʿ** ; le texte dit qu'il ne s'écarte pas des manquements de [[Yarovʿam|Yāřovʿām]], ==tous ses jours== (15:18).
+Il est roi de [[Yisřāʾél]], au temps où le royaume du septentrion se défait. Mənaḥém fils de [[Gadi|Gādī]] monte de [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], frappe à [[Shomron|Shoməřōn]] [[Shallum-fils-de-Yavesh|Shallum]], qui n'a régné qu'un mois, et prend sa place (*2 Rois* 15:14). Une ville, [[Tifsaḥ]], ne lui ouvre pas ses portes : il la frappe, ==et fend le ventre de ses femmes enceintes== (15:16). Il règne dix ans, et fait le **řaʿ** ; le texte dit qu'il ne s'écarte pas des manquements de [[Yarovʿam|Yāřovʿām]], ==tous ses jours== (15:18).
 
 [[Tiglat-Pilʾeser|Pūl]], roi d'[[ʾAssur|ʾAshshūř]], entre dans le pays. Mənaḥém lui donne mille talents d'argent, ==pour que sa main l'aide à tenir la **mamlākhāh**==, et il les prélève sur les notables de [[Yisraʾel|Yisřāʾél]], cinquante sicles par tête (15:19-20). [[Tiglat-Pilʾeser|Pūl]] est l'autre nom de Tiglath-Piléser III, qui règne de 745 à 727. Ses annales nomment, elles aussi, ==*Menihimmu* de *Samerina*== parmi les rois qui paient tribut. On ne sait pas si c'est le même versement.
 

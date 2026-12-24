@@ -20,7 +20,7 @@ Ils ont préparé leur phrase : « *Voici la tête d'[[ʾIsh-Boshet|ʾĪsh-Bosh
 
 ## La réponse de Dāwid
 
-[[Dawid|Dāwid]] répond que **YHWH** l'a lui-même tiré de toute détresse. Puis il leur raconte une histoire. Un homme était venu à Tsīqəlag lui annoncer la mort de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Il croyait porter une bonne nouvelle, et [[Dawid|Dāwid]] l'a fait tuer.
+[[Dawid|Dāwid]] répond que **YHWH** l'a lui-même tiré de toute détresse. Puis il leur raconte une histoire. Un homme était venu à [[Tsiqlag|Tsīqəlag]] lui annoncer la mort de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Il croyait porter une bonne nouvelle, et [[Dawid|Dāwid]] l'a fait tuer.
 
 « *À plus forte raison* », continue-t-il, quand des hommes mauvais ont tué « *un homme juste, dans sa maison, sur son lit* » (*2 Samuel* 4:11). Il donne un ordre à ses soldats, et les deux frères meurent aussitôt.
 

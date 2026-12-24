@@ -21,7 +21,7 @@ Et l'oreille hébraïque entend autre chose, qui ==n'est pas une étymologie== :
 
 ## Ce que le corpus en fait
 
-« *Il aima une **ʾishshāh** dans le torrent de Sořéq, et son **shém** était Dəlīlāh* » (*Juges* 16:4). C'est tout ce qu'on sait d'elle avant l'affaire. ==Le texte ne dit jamais de quel peuple elle est== : on l'a crue des [[Pelishtim|Pəlishtīm]] parce que leurs princes viennent chez elle, mais aucun verset ne le dit.
+« *Il aima une **ʾishshāh** dans le torrent de [[Soreq|Sořéq]], et son **shém** était Dəlīlāh* » (*Juges* 16:4). C'est tout ce qu'on sait d'elle avant l'affaire. ==Le texte ne dit jamais de quel peuple elle est== : on l'a crue des [[Pelishtim|Pəlishtīm]] parce que leurs princes viennent chez elle, mais aucun verset ne le dit.
 
 Ces princes lui offrent chacun mille cent pièces d'argent pour savoir ==où est sa force==. Elle le demande sans détour, et il ment trois fois : sept cordes fraîches, des cordes neuves, sept tresses tissées dans la trame. Chaque fois elle crie « *les* [[Pelishtim|Pəlishtīm]] *sont sur toi* », et chaque fois il se lève.
 

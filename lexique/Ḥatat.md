@@ -13,7 +13,7 @@
 
 ## Le fils d'un vainqueur
 
-Son père est [[ʿOtniʾel|ʿOthnīʾél]]. [[Kalev|Kālév]] avait promis sa fille à celui qui prendrait la ville de Qiřyath Séfèř. [[ʿOtniʾel|ʿOthnīʾél]] la prit, et reçut [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] pour **ʾishshāh** (*Juges* 1:12-13). Plus tard, il délivra [[Yisraʾel|Yisřāʾél]] d'un roi étranger (*Juges* 3:9-10).
+Son père est [[ʿOtniʾel|ʿOthnīʾél]]. [[Kalev|Kālév]] avait promis sa fille à celui qui prendrait la ville de [[Devir-ville-de-Yehudah|Qiřyath Séfèř]]. [[ʿOtniʾel|ʿOthnīʾél]] la prit, et reçut [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] pour **ʾishshāh** (*Juges* 1:12-13). Plus tard, il délivra [[Yisraʾel|Yisřāʾél]] d'un roi étranger (*Juges* 3:9-10).
 
 De Ḥăthath, le fils, la Bible ne garde qu'un mot : « *et les fils de [[ʿOtniʾel|ʿOthnīʾél]] : Ḥăthath* » (*1 Chroniques* 4:13). Le nom de sa mère n'est pas répété.
 

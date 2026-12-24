@@ -20,9 +20,9 @@ Les **řəfāʾīm**, ce sont ==les êtres d'une stature redoutable==, et le mê
 
 ## Le lit de fer
 
-Le verset continue, et c'est le seul objet que le texte lui laisse : « *voici, son lit était un lit de fer ; n'est-il pas à Řabbath des fils d'[[ʿAmmon|ʿAmmōn]] ? Neuf coudées de long, quatre de large, à la coudée d'homme.* » Une coudée fait entre quarante-quatre et cinquante-trois centimètres : cela donne un lit de quatre mètres, ou un peu plus. Le texte ne dit pas qu'il était grand ; ==il montre son lit==, et il dit où on peut encore le voir.
+Le verset continue, et c'est le seul objet que le texte lui laisse : « *voici, son lit était un lit de fer ; n'est-il pas à [[Rabbah|Řabbath]] des fils d'[[ʿAmmon|ʿAmmōn]] ? Neuf coudées de long, quatre de large, à la coudée d'homme.* » Une coudée fait entre quarante-quatre et cinquante-trois centimètres : cela donne un lit de quatre mètres, ou un peu plus. Le texte ne dit pas qu'il était grand ; ==il montre son lit==, et il dit où on peut encore le voir.
 
-Le mot *ʿèřès* dit la couche où l'on dort. Certains y voient ==un tombeau== : le savant Timo Veijola pense à un dolmen, une tombe faite de grandes pierres. Le [[Bashan|Bāshān]] en est couvert, et l'on en a trouvé un près d'ʿAmmān, l'ancienne Řabbath, à peu près aux mesures du verset. D'autres gardent le sens ordinaire, celui qu'*ʿèřès* a dans les *Psaumes* et chez *Amos* : un lit.
+Le mot *ʿèřès* dit la couche où l'on dort. Certains y voient ==un tombeau== : le savant Timo Veijola pense à un dolmen, une tombe faite de grandes pierres. Le [[Bashan|Bāshān]] en est couvert, et l'on en a trouvé un près d'ʿAmmān, l'ancienne [[Rabbah|Řabbath]], à peu près aux mesures du verset. D'autres gardent le sens ordinaire, celui qu'*ʿèřès* a dans les *Psaumes* et chez *Amos* : un lit.
 
 ## La bataille, et le souvenir
 

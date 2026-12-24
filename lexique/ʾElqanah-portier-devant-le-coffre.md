@@ -14,7 +14,7 @@
 
 ## Garder ce qu'on ne touche pas
 
-Le coffre de **YHWH** voyage au milieu du peuple. Au premier voyage, un homme avait tendu la main pour le retenir, et il était mort (*1 Chroniques* 13:9-10). Cette fois, on place des portiers auprès de lui. ʾÈlqānāh en est un, avec Bèřèkhyāh (*1 Chroniques* 15:23). Le verset suivant en ajoute deux autres : [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] et Yəḥiyyāh. ʾÈlqānāh est un nom fréquent chez les [[Lewi|Ləwiyyim]]. Celui-ci n'a ni père ni famille indiqués.
+Le coffre de **YHWH** voyage au milieu du peuple. Au premier voyage, un homme avait tendu la main pour le retenir, et il était mort (*1 Chroniques* 13:9-10). Cette fois, on place des portiers auprès de lui. ʾÈlqānāh en est un, avec Bèřèkhyāh (*1 Chroniques* 15:23). Le verset suivant en ajoute deux autres : [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] et [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəḥiyyāh]]. ʾÈlqānāh est un nom fréquent chez les [[Lewi|Ləwiyyim]]. Celui-ci n'a ni père ni famille indiqués.
 
 ## Le même nom
 

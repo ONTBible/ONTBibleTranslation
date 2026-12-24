@@ -15,7 +15,7 @@
 
 Dans la liste des Trente, l'élite de [[Dawid|Dāwid]], on lit tout à coup « *les fils de Yāshén* » (*2 Samuel* 23:32). La phrase ne dit ni combien ils sont, ni comment ils s'appellent. Le mot suivant est [[Yonatan-le-Harari|Yōnāthān]], qui a un autre père.
 
-L'autre liste écrit « *les fils de Hāshém le Gizōnī* » (*1 Chroniques* 11:34). Yāshén et Hāshém désignent sans doute le même homme. Le mot « fils » a pu être ajouté par erreur : Yāshén serait alors lui-même le combattant.
+L'autre liste écrit « *les fils de Hāshém le [[Gizoni|Gizōnī]]* » (*1 Chroniques* 11:34). Yāshén et Hāshém désignent sans doute le même homme. Le mot « fils » a pu être ajouté par erreur : Yāshén serait alors lui-même le combattant.
 
 ## D'où nous le savons
 

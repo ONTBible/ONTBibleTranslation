@@ -19,7 +19,7 @@ Les deux listes des *Chroniques* donnent quatre fils, et cette fois ʾĂvīnād�
 
 ## Mort avec son père
 
-On ne le voit qu'une fois hors des listes, et c'est pour mourir. Les [[Pelishtim|Pəlishtīm]] écrasent l'armée de [[Yisraʾel|Yisřāʾél]] à la montagne de Gilboaʿ. Ils rattrapent [[Shaʾul-fils-de-Qish|Shāʾūl]] et tuent trois de ses fils : [[Yehonatan|Yəhōnāthān]], ʾĂvīnādāv et [[Malki-Shuaʿ|Malkī-Shūaʿ]] (*1 Samuel* 31:2).
+On ne le voit qu'une fois hors des listes, et c'est pour mourir. Les [[Pelishtim|Pəlishtīm]] écrasent l'armée de [[Yisraʾel|Yisřāʾél]] à la montagne de [[Gilboaʿ]]. Ils rattrapent [[Shaʾul-fils-de-Qish|Shāʾūl]] et tuent trois de ses fils : [[Yehonatan|Yəhōnāthān]], ʾĂvīnādāv et [[Malki-Shuaʿ|Malkī-Shūaʿ]] (*1 Samuel* 31:2).
 
 Un quatrième, [[ʾIsh-Boshet|ʾĪsh-Boshèth]], est encore en vie. C'est lui qui régnera après leur père.
 

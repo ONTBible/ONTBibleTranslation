@@ -15,7 +15,7 @@
 
 « *Saluez ceux de chez Narkissos qui sont dans le Seigneur* » (*Romains* 16:11). [[Shaʾul-de-Tarsos|Shāʾūl]] ne salue pas toute la maison. Il précise : ceux qui sont « dans le Seigneur », c'est-à-dire attachés à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il y avait peut-être, sous le même toit, des gens qui ne l'étaient pas.
 
-De Narkissos, le maître de cette maison de Rōmē, on n'apprend rien. La lettre ne le salue pas et ne dit pas ce qu'il pensait. [[Herodion|Hērōdiōn]] est nommé dans la même phrase.
+De Narkissos, le maître de cette maison de [[Rome|Rōmē]], on n'apprend rien. La lettre ne le salue pas et ne dit pas ce qu'il pensait. [[Herodion|Hērōdiōn]] est nommé dans la même phrase.
 
 ## D'où nous le savons
 

@@ -110,9 +110,9 @@ Le corpus pose le fait et n'en dit pas un mot de plus.
 
 Le nom revient deux fois, et jamais comme un simple point sur une carte.
 
-*Dəvāřīm* le rappelle ==au pluriel== — *ʾélōné Mořèh* (*ʾélōné Mořèh* / אֵלוֹנֵי מֹרֶה), les arbres de Mořèh — pour situer deux montagnes, Gəřizīm et ʿÉvāl, en face de Gilgal (*Deutéronome* 11:29-30).
+*Dəvāřīm* le rappelle ==au pluriel== — *ʾélōné Mořèh* (*ʾélōné Mořèh* / אֵלוֹנֵי מֹרֶה), les arbres de Mořèh — pour situer deux montagnes, [[Gerizim|Gəřizīm]] et [[ʿEval-la-montagne|ʿÉvāl]], en face de [[Gilgal]] (*Deutéronome* 11:29-30).
 
-*Shofətīm* nomme une ==colline== (*Juges* 7:1) : *Givʿath ha-Mōřèh* (*Givʿath ha-Mōřèh* / גִּבְעַת הַמּוֹרֶה). [[Gidʿon|Gidʿōn]] campe en face, à la source de Ḥăřod ; le camp de [[Midyan|Midyān]] s'étend au septentrion, dans la vallée, ==depuis cette colline-là==. Le lieu qui montre la direction est cette fois du côté de ce qu'il faut affronter.
+*Shofətīm* nomme une ==colline== (*Juges* 7:1) : *Givʿath ha-Mōřèh* (*Givʿath ha-Mōřèh* / גִּבְעַת הַמּוֹרֶה). [[Gidʿon|Gidʿōn]] campe en face, à la source de [[Ḥarod|Ḥăřod]] ; le camp de [[Midyan|Midyān]] s'étend au septentrion, dans la vallée, ==depuis cette colline-là==. Le lieu qui montre la direction est cette fois du côté de ce qu'il faut affronter.
 
 ## Sa place parmi les cinq
 

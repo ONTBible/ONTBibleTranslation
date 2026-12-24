@@ -14,7 +14,7 @@
 
 ## Aussi le nom d'une ville
 
-Une ville de [[Yehudah|Yəhūdāh]] s'appelle Gədōř, dans la montagne (*Josué* 15:58). Un homme de [[Givʿon|Givʿōn]] porte le même nom. Il est fils de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] et du fondateur de [[Givʿon|Givʿōn]], nommé après [[Nadav-fils-de-Maʿakhah|Nādāv]] (*1 Chroniques* 8:31 et 9:37). Rien ne relie l'homme et la ville. Du temps de [[Dawid|Dāwid]], un certain [[Yeroḥam-de-Gedor|Yəřoḥām]] de Gədōř aura deux fils parmi ses combattants (*1 Chroniques* 12:8 (12:7)).
+Une ville de [[Yehudah|Yəhūdāh]] s'appelle [[Gedor-ville-de-Yehudah|Gədōř]], dans la montagne (*Josué* 15:58). Un homme de [[Givʿon|Givʿōn]] porte le même nom. Il est fils de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] et du fondateur de [[Givʿon|Givʿōn]], nommé après [[Nadav-fils-de-Maʿakhah|Nādāv]] (*1 Chroniques* 8:31 et 9:37). Rien ne relie l'homme et la ville. Du temps de [[Dawid|Dāwid]], un certain [[Yeroḥam-de-Gedor|Yəřoḥām]] de [[Gedor-ville-de-Yehudah|Gədōř]] aura deux fils parmi ses combattants (*1 Chroniques* 12:8 (12:7)).
 
 ## Voir aussi
 

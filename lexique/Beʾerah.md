@@ -17,7 +17,7 @@
 
 Bəʾéřāh est le chef de la tribu de [[Reʾuven|Řəʾūvén]]. Elle habite à l'orient du [[Yarden|Yařdén]], du côté par où arrivent les armées d'[[ʾAssur|ʾAshshūř]]. Le **mèlèkh** [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]] envahit le pays et l'emmène (*1 Chroniques* 5:6).
 
-==Il ne part pas seul.== Les tribus de [[Reʾuven|Řəʾūvén]] et de [[Gad-fils-de-Yaʿaqov|Gād]], et la moitié de celle de [[Menashsheh|Mənashshèh]], sont déportées loin de chez elles, jusqu'au fleuve de Gōzān. Le livre ajoute qu'elles y sont encore « *jusqu'à ce jour* » (*1 Chroniques* 5:26).
+==Il ne part pas seul.== Les tribus de [[Reʾuven|Řəʾūvén]] et de [[Gad-fils-de-Yaʿaqov|Gād]], et la moitié de celle de [[Menashsheh|Mənashshèh]], sont déportées loin de chez elles, jusqu'au fleuve de [[Gozan|Gōzān]]. Le livre ajoute qu'elles y sont encore « *jusqu'à ce jour* » (*1 Chroniques* 5:26).
 
 ## Voir aussi
 

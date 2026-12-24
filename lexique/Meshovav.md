@@ -14,7 +14,7 @@
 
 ## Le premier de la liste des chefs
 
-Treize chefs de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] sont nommés à la suite, et Məshōvāv vient en tête, avant [[Yamlekh|Yamlékh]] (*1 Chroniques* 4:34). Leurs maisons avaient « *débordé en grand nombre* » (*1 Chroniques* 4:38). L'espace manquait autour de leurs villes du midi. Ils sont donc partis avec leurs troupeaux vers [[Gedor|Gədoř]], à l'orient de la vallée. Məshōvāv est de ce voyage. Ni son père ni son village ne sont donnés.
+Treize chefs de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] sont nommés à la suite, et Məshōvāv vient en tête, avant [[Yamlekh|Yamlékh]] (*1 Chroniques* 4:34). Leurs maisons avaient « *débordé en grand nombre* » (*1 Chroniques* 4:38). L'espace manquait autour de leurs villes du midi. Ils sont donc partis avec leurs troupeaux vers [[Gedor-ville-de-Yehudah|Gədoř]], à l'orient de la vallée. Məshōvāv est de ce voyage. Ni son père ni son village ne sont donnés.
 
 ## D'où nous le savons
 

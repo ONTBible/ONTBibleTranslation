@@ -27,7 +27,7 @@ Tsəfanyāh ne l'arrête pas. Il lit la lettre devant [[Yirmeyahu|Yiřməyāhū]
 
 ## À Řivlāh
 
-La ville tombe. [[Nevuzarʾadan|Nəvūzařʾădān]] le prend avec [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], le premier **kohén**. Ils sont mis à mort à Řivlāh, sur l'ordre du **mèlèkh** de [[Bavel|Bāvèl]] (*2 Rois* 25:18-21).
+La ville tombe. [[Nevuzarʾadan|Nəvūzařʾădān]] le prend avec [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], le premier **kohén**. Ils sont mis à mort à [[Rivlah|Řivlāh]], sur l'ordre du **mèlèkh** de [[Bavel|Bāvèl]] (*2 Rois* 25:18-21).
 
 ## Voir aussi
 

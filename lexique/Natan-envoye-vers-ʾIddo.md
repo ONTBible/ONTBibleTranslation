@@ -13,7 +13,7 @@
 
 ## Aller chercher ceux qui manquent
 
-Au bord de la rivière ʾAhăwāʾ, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] s'aperçoit qu'aucun homme de [[Lewi|Léwī]] n'est du voyage. Or il en faut pour servir au sanctuaire de [[Yerushalayim|Yəřūshālayim]]. Il choisit onze messagers. Nāthān est le septième, entre un [[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān]] et [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]] (*Esdras* 8:16).
+Au bord de la rivière [[ʾAhawaʾ|ʾAhăwāʾ]], [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] s'aperçoit qu'aucun homme de [[Lewi|Léwī]] n'est du voyage. Or il en faut pour servir au sanctuaire de [[Yerushalayim|Yəřūshālayim]]. Il choisit onze messagers. Nāthān est le septième, entre un [[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān]] et [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]] (*Esdras* 8:16).
 
 Le [[Natan-le-naviʾ|Nāthān]] le plus connu de la Bible a vécu bien avant lui : c'est le **nāvīʾ** qui parlait à [[Dawid|Dāwid]].
 

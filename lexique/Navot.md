@@ -13,7 +13,7 @@
 
 ## Ce que le corpus en fait
 
-Il a une vigne à Yizřəʿèʾl, ==à côté du palais du roi==. C'est tout ce qu'on sait de lui avant qu'il parle. [[ʾAḥʾāv]] la veut. Il offre une meilleure vigne, ou de l'argent, au prix qu'elle vaut. Il veut en faire ==un jardin de légumes==, *gan yāřāq* (גַּן יָרָק), parce qu'elle touche sa maison.
+Il a une vigne à [[Yizreʿeʾl|Yizřəʿèʾl]], ==à côté du palais du roi==. C'est tout ce qu'on sait de lui avant qu'il parle. [[ʾAḥʾāv]] la veut. Il offre une meilleure vigne, ou de l'argent, au prix qu'elle vaut. Il veut en faire ==un jardin de légumes==, *gan yāřāq* (גַּן יָרָק), parce qu'elle touche sa maison.
 
 L'expression n'a qu'un autre emploi dans tout le texte hébreu : *Deutéronome* 11:10, où elle décrit [[Mitsřayim]], ==le pays qu'on arrose du pied comme un jardin de légumes==, par opposition à la terre qui boit la pluie des **shāmayim**. Le texte ne relie pas les deux passages. Mais dans la bouche du roi, l'héritage deviendrait un jardin de légumes : le mot même que la *Tōřāh* réserve au pays d'où l'on est sorti.
 

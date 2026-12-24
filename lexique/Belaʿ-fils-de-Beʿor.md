@@ -14,7 +14,7 @@
 
 *Genèse* 36 contient une liste de huit rois. Elle commence ainsi : « *Voici les rois qui ont régné au pays d'[[ʾEdom|ʾĔdōm]], avant qu'un **mèlèkh** règne pour les fils de [[Yisraʾel|Yisřāʾél]]* » (*Genèse* 36:31).
 
-==Bèlaʿ est le premier de tous.== On connaît son père, [[Beʿor-pere-de-Belaʿ|Bəʿōř]], et sa ville, Dinhāvāh (*Genèse* 36:32). La Bible ne parle nulle part ailleurs de cette ville, et on ne sait pas où elle était.
+==Bèlaʿ est le premier de tous.== On connaît son père, [[Beʿor-pere-de-Belaʿ|Bəʿōř]], et sa ville, [[Dinhavah|Dinhāvāh]] (*Genèse* 36:32). La Bible ne parle nulle part ailleurs de cette ville, et on ne sait pas où elle était.
 
 Le peuple d'[[ʾEdom|ʾĔdōm]] descend de [[ʿEsaw|ʿÉsāw]], et [[Yisraʾel|Yisřāʾél]] de son jumeau [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Les cousins ont donc eu un roi bien avant.
 

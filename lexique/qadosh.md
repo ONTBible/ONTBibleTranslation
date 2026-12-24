@@ -9,7 +9,7 @@
 
 ## Une chambre sur le toit
 
-Une femme de Shūném a remarqué un homme qui passe souvent devant chez elle. C'est [[ʾElishaʿ|ʾĔlīshāʿ]], et elle dit à son mari : « *Je sais que c'est un homme d'**ʾĔlohīm**,* qādōsh » (*2 Rois* 4:9).
+Une femme de [[Shunem|Shūném]] a remarqué un homme qui passe souvent devant chez elle. C'est [[ʾElishaʿ|ʾĔlīshāʿ]], et elle dit à son mari : « *Je sais que c'est un homme d'**ʾĔlohīm**,* qādōsh » (*2 Rois* 4:9).
 
 Que fait-elle de cette découverte ? Elle ne lui fait pas de compliments. Elle fait bâtir une petite chambre sur le toit, avec un lit, une table, un siège et une lampe (4:10). ==Pour un homme qui n'est pas comme les autres, il faut un lieu à part.==
 

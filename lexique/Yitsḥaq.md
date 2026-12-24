@@ -28,7 +28,7 @@ Plus tard, le mot joue encore. Un roi regarde par la fenêtre et voit [[Yitsḥ�
 
 Sa vie est plus calme que celle de son père. Il ne quitte pas le pays. Il sème à [[Gerar|Gəřāř]] pendant une famine, et récolte cent fois ce qu'il a semé (26:12). Il rouvre les puits que son père avait creusés, et qu'on avait bouchés (26:18). ==Il redonne de l'eau à ce qu'on lui a laissé.==
 
-Et quand [[ʾAvřāhām]] meurt, il l'enterre à Makhpélāh, avec [[Yishmāʿéʾl]] (25:9). Ce jour-là, les deux frères sont ensemble.
+Et quand [[ʾAvřāhām]] meurt, il l'enterre à [[Makhpelah|Makhpélāh]], avec [[Yishmāʿéʾl]] (25:9). Ce jour-là, les deux frères sont ensemble.
 
 ## Voir aussi
 

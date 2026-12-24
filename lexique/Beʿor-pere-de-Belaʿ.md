@@ -16,7 +16,7 @@
 
 Bəʿōř est nommé pour dire de qui est né [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], le premier **mèlèkh** d'[[ʾEdom|ʾĔdōm]] (*Genèse* 36:32 ; *1 Chroniques* 1:43). Il n'est pas roi lui-même.
 
-Un autre [[Beʿor-pere-de-Bilʿam|Bəʿōř]] a pour fils [[Bilʿam|Bilʿām]], l'homme que le **mèlèkh** de [[Moʾav|Mōʾāv]] fait venir pour maudire [[Yisraʾel|Yisřāʾél]] (*Nombres* 22:5). [[Belaʿ-fils-de-Beʿor|Bèlaʿ]] fils de Bəʿōř, [[Bilʿam|Bilʿām]] fils de Bəʿōř : les noms se ressemblent beaucoup. Mais l'un règne à Dinhāvāh, l'autre habite Pəthōř, près du fleuve. Le texte n'en fait pas une seule famille.
+Un autre [[Beʿor-pere-de-Bilʿam|Bəʿōř]] a pour fils [[Bilʿam|Bilʿām]], l'homme que le **mèlèkh** de [[Moʾav|Mōʾāv]] fait venir pour maudire [[Yisraʾel|Yisřāʾél]] (*Nombres* 22:5). [[Belaʿ-fils-de-Beʿor|Bèlaʿ]] fils de Bəʿōř, [[Bilʿam|Bilʿām]] fils de Bəʿōř : les noms se ressemblent beaucoup. Mais l'un règne à [[Dinhavah|Dinhāvāh]], l'autre habite [[Petor|Pəthōř]], près du fleuve. Le texte n'en fait pas une seule famille.
 
 ## Voir aussi
 

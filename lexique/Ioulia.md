@@ -8,7 +8,7 @@
 
 ## Le **Shém**
 
-(*Ioulia* / Ἰουλία). C'est un nom latin, le féminin d'Ioulios, nom d'une grande famille de Rōmē. On ne sait pas ce qu'il veut dire.
+(*Ioulia* / Ἰουλία). C'est un nom latin, le féminin d'Ioulios, nom d'une grande famille de [[Rome|Rōmē]]. On ne sait pas ce qu'il veut dire.
 
 ## À côté de Filologos
 

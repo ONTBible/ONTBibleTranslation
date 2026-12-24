@@ -14,7 +14,7 @@
 
 ## Le troisième de Ḥèlʾāh
 
-ʾÈthnan termine le verset des fils de [[Ḥelʾah|Ḥèlʾāh]], après [[Tseret|Tsèřèth]] et [[Yitsḥar|Yitsḥař]] (*1 Chroniques* 4:7). Leur père est [[ʾAshḥur|ʾAshḥūř]], l'ancêtre du bourg de [[Teqoaʿ|Təqōaʿ]]. On rapproche parfois son nom de celui d'une ville du midi de [[Yehudah|Yəhūdāh]], Yithnān (*Josué* 15:23). Les fils de ces listes portent souvent le nom d'un lieu. Pour lui, ce n'est qu'une supposition.
+ʾÈthnan termine le verset des fils de [[Ḥelʾah|Ḥèlʾāh]], après [[Tseret|Tsèřèth]] et [[Yitsḥar|Yitsḥař]] (*1 Chroniques* 4:7). Leur père est [[ʾAshḥur|ʾAshḥūř]], l'ancêtre du bourg de [[Teqoaʿ|Təqōaʿ]]. On rapproche parfois son nom de celui d'une ville du midi de [[Yehudah|Yəhūdāh]], [[Yitnan|Yithnān]] (*Josué* 15:23). Les fils de ces listes portent souvent le nom d'un lieu. Pour lui, ce n'est qu'une supposition.
 
 ## Voir aussi
 

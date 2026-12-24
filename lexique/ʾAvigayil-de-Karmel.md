@@ -35,7 +35,7 @@ Chez elle, [[Naval|Nāvāl]] festoie et il est ivre. Elle attend le matin pour t
 
 ## Avec Dāwid
 
-Elle partage sa vie de fugitif à [[Gat|Gath]], chez les [[Pelishtim|Pəlishtīm]], avec [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], son autre **ʾishshāh**. À Tsīqəlag, des pillards de [[ʿAmaleq|ʿĂmāléq]] emmènent les deux femmes. [[Dawid|Dāwid]] les poursuit et les délivre (*1 Samuel* 30:5-18).
+Elle partage sa vie de fugitif à [[Gat|Gath]], chez les [[Pelishtim|Pəlishtīm]], avec [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], son autre **ʾishshāh**. À [[Tsiqlag|Tsīqəlag]], des pillards de [[ʿAmaleq|ʿĂmāléq]] emmènent les deux femmes. [[Dawid|Dāwid]] les poursuit et les délivre (*1 Samuel* 30:5-18).
 
 Elle monte ensuite avec lui à [[Ḥevron|Ḥèvřōn]], où il devient **mèlèkh**, roi. Elle y met au monde un fils, le deuxième de [[Dawid|Dāwid]]. Il s'appelle [[Kilʾav|Kilʾāv]] dans *2 Samuel* 3:3, et Dāniyyéʾl dans *1 Chroniques* 3:1.
 

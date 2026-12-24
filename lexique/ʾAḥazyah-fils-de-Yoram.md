@@ -20,7 +20,7 @@ Il est le plus jeune fils de [[Yoram-fils-de-Yehoshafat|Yōřām]] de [[Yehudah|
 
 Il marche dans les voies de la maison d'[[ʾAḥʾav|ʾAḥʾāv]], ==car sa mère était sa conseillère pour faire le mal== — *lə-hařshīaʿ*, le verbe du **řāshāʿ** (*2 Chroniques* 22:3). Sa mère est [[ʿAtalyah|ʿĂthalyāh]], une fille de cette maison ; et *2 Rois* 8:27 dit de lui qu'il était ==gendre de la maison d'[[ʾAḥʾav|ʾAḥʾāv]]==.
 
-Il descend à Yizřəʿèʾl visiter son parent [[Yoram-fils-de-ʾAḥʾav|Yōřām]] de [[Yisraʾel|Yisřāʾél]], blessé — et il s'y trouve le jour où [[Yéhūʾ]] arrive. Les deux rois sortent ensemble, chacun sur son char, et rencontrent [[Yehuʾ|Yéhūʾ]] ==dans le champ de [[Navot|Nāvōth]]==. Quand [[Yoram-fils-de-ʾAḥʾav|Yōřām]] comprend, il tourne bride et crie : « *trahison, ʾĂḥazyāh !* » (*miřmāh ʾĂḥazyāh* / מִרְמָה אֲחַזְיָה), *2 Rois* 9:23.
+Il descend à [[Yizreʿeʾl|Yizřəʿèʾl]] visiter son parent [[Yoram-fils-de-ʾAḥʾav|Yōřām]] de [[Yisraʾel|Yisřāʾél]], blessé — et il s'y trouve le jour où [[Yéhūʾ]] arrive. Les deux rois sortent ensemble, chacun sur son char, et rencontrent [[Yehuʾ|Yéhūʾ]] ==dans le champ de [[Navot|Nāvōth]]==. Quand [[Yoram-fils-de-ʾAḥʾav|Yōřām]] comprend, il tourne bride et crie : « *trahison, ʾĂḥazyāh !* » (*miřmāh ʾĂḥazyāh* / מִרְמָה אֲחַזְיָה), *2 Rois* 9:23.
 
 ## Deux récits d'une mort
 

@@ -12,9 +12,9 @@
 
 ## Un homme de loi en voyage
 
-Zēnas et [[Apollos|Apollōs]] passent par l'île de Krētē. Ce sont peut-être eux qui apportent à [[Titos]] la lettre de [[Shaʾul-de-Tarsos|Shāʾūl]]. Elle demande qu'on prépare avec soin la suite de leur route, « *pour que rien ne leur manque* » (*Tite* 3:13) : de quoi manger, de l'argent, un bateau.
+Zēnas et [[Apollos|Apollōs]] passent par l'île de [[Krete|Krētē]]. Ce sont peut-être eux qui apportent à [[Titos]] la lettre de [[Shaʾul-de-Tarsos|Shāʾūl]]. Elle demande qu'on prépare avec soin la suite de leur route, « *pour que rien ne leur manque* » (*Tite* 3:13) : de quoi manger, de l'argent, un bateau.
 
-Zēnas est appelé « *l'homme de loi* ». Connaissait-il la loi de [[Mosheh|Moshèh]], ou celle de Rōmē ? Le mot grec se dit des deux, et le texte ne précise pas.
+Zēnas est appelé « *l'homme de loi* ». Connaissait-il la loi de [[Mosheh|Moshèh]], ou celle de [[Rome|Rōmē]] ? Le mot grec se dit des deux, et le texte ne précise pas.
 
 ## D'où nous le savons
 

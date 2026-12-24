@@ -12,9 +12,9 @@
 
 ## Il répond à l'appel
 
-Yōvāv règne à Mādōn, une ville du septentrion de [[Kenaʿan|Kənaʿan]]. [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], le **mèlèkh** de [[Ḥatsor|Ḥātsōř]], lui envoie un message pour s'unir contre [[Yisraʾel|Yisřāʾél]] (*Josué* 11:1). C'est le seul des rois invités dont on donne le nom.
+Yōvāv règne à [[Madon|Mādōn]], une ville du septentrion de [[Kenaʿan|Kənaʿan]]. [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], le **mèlèkh** de [[Ḥatsor|Ḥātsōř]], lui envoie un message pour s'unir contre [[Yisraʾel|Yisřāʾél]] (*Josué* 11:1). C'est le seul des rois invités dont on donne le nom.
 
-Ils campent ensemble aux eaux de Méřōm. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] arrive tout à coup et les met en fuite. Il fait couper les jarrets des chevaux et brûler les chars (*Josué* 11:9). Le **mèlèkh** de Mādōn est compté parmi les rois vaincus, sans son nom (*Josué* 12:19).
+Ils campent ensemble aux eaux de [[Merom|Méřōm]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] arrive tout à coup et les met en fuite. Il fait couper les jarrets des chevaux et brûler les chars (*Josué* 11:9). Le **mèlèkh** de [[Madon|Mādōn]] est compté parmi les rois vaincus, sans son nom (*Josué* 12:19).
 
 ## Le même nom
 

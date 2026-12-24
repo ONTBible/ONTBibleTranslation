@@ -19,7 +19,7 @@ Vous marchez depuis des jours. Ce qui paraît d'abord n'est pas une masse de toi
 
 Puis ==une porte==, et des hommes assis. Ils ne sont pas là par hasard. La porte est ==l'endroit où l'on tranche==. C'est là qu'on amène une affaire aux anciens, *Deutéronome* 21:19, là que [[Boʿaz]] règle le rachat d'un champ devant dix témoins, *Ruth* 4:1-2. Et c'est là que [[Lōt]] est assis, à [[Sedom|Sədom]], quand les **malʾākhīm** arrivent, *Genèse* 19:1.
 
-On a retrouvé de ces portes. À Lākhīsh, dans le pays de [[Yehudah|Yəhūdāh]], celle du huitième siècle avant notre ère compte six salles, trois de chaque côté de la rue. Dans l'une d'elles, il y a encore ==des bancs==.
+On a retrouvé de ces portes. À [[Lakhish|Lākhīsh]], dans le pays de [[Yehudah|Yəhūdāh]], celle du huitième siècle avant notre ère compte six salles, trois de chaque côté de la rue. Dans l'une d'elles, il y a encore ==des bancs==.
 
 ## Le mur, la taille
 

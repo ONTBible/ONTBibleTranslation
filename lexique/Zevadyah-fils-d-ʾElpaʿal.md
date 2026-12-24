@@ -16,7 +16,7 @@
 
 Après les fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], la liste passe à ceux d'[[ʾElpaʿal|ʾÈlpaʿal]]. Zəvadyāh est nommé le premier, et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] le dernier (*1 Chroniques* 8:17-18). Deux versets plus haut, [[Zevadyah-fils-de-Beriʿah|un fils de Bəřiʿāh]] s'appelait déjà ainsi (*1 Chroniques* 8:15).
 
-Un troisième homme de ce nom rejoint [[Dawid|Dāwid]] à Tsīqəlag, quand celui-ci fuit le roi [[Shaʾul-fils-de-Qish|Shāʾūl]]. C'est [[Zevadyah-fils-de-Yeroḥam|le fils de Yəřoḥām]] (*1 Chroniques* 12:8 (12:7)).
+Un troisième homme de ce nom rejoint [[Dawid|Dāwid]] à [[Tsiqlag|Tsīqəlag]], quand celui-ci fuit le roi [[Shaʾul-fils-de-Qish|Shāʾūl]]. C'est [[Zevadyah-fils-de-Yeroḥam|le fils de Yəřoḥām]] (*1 Chroniques* 12:8 (12:7)).
 
 ## Voir aussi
 

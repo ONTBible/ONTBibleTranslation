@@ -15,7 +15,7 @@
 
 Depuis vingt ans, [[Yavin-maître-de-Siseraʾ|Yāvīn]], **mèlèkh** de [[Kenaʿan|Kənaʿan]], écrase les fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Il a neuf cents chars de fer. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] est le **sař** de son armée, son chef.
 
-[[Devorah|Dəvōřāh]] porte la parole de **YHWH** et tranche les affaires du peuple, assise sous un palmier. Elle fait venir Bāřāq de Qèdèsh, une ville de la tribu de [[Naftali|Naftālī]]. **YHWH** lui commande de prendre dix mille hommes et de monter sur la montagne de Tāvōř. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] viendra au torrent de Qīshōn avec ses chars, et il sera livré entre ses mains (*Juges* 4:6-7).
+[[Devorah|Dəvōřāh]] porte la parole de **YHWH** et tranche les affaires du peuple, assise sous un palmier. Elle fait venir Bāřāq de Qèdèsh, une ville de la tribu de [[Naftali|Naftālī]]. **YHWH** lui commande de prendre dix mille hommes et de monter sur la montagne de [[Tavor|Tāvōř]]. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] viendra au torrent de [[Qishon|Qīshōn]] avec ses chars, et il sera livré entre ses mains (*Juges* 4:6-7).
 
 ## « Si tu viens avec moi, j'irai »
 
@@ -27,7 +27,7 @@ Bāřāq pose une condition : « *Si tu viens avec moi, j'irai ; et si tu ne vi
 
 Bāřāq rassemble les tribus de [[Zevulun|Zəvūlun]] et de [[Naftali|Naftālī]]. Dix mille hommes montent derrière lui, et [[Devorah|Dəvōřāh]] avec eux. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] l'apprend. Il conduit ses neuf cents chars au bord du torrent.
 
-C'est encore [[Devorah|Dəvōřāh]] qui donne le signal : « *Lève-toi, car voici le jour où **YHWH** a livré [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] entre tes mains* » (*Juges* 4:14). Bāřāq descend. **YHWH** jette le désordre parmi les chars et les soldats. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] saute de son char et s'enfuit à pied. Bāřāq, lui, poursuit l'armée jusqu'à Ḥăřoshèth Haggōyim. Pas un homme n'en réchappe (*Juges* 4:16).
+C'est encore [[Devorah|Dəvōřāh]] qui donne le signal : « *Lève-toi, car voici le jour où **YHWH** a livré [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] entre tes mains* » (*Juges* 4:14). Bāřāq descend. **YHWH** jette le désordre parmi les chars et les soldats. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] saute de son char et s'enfuit à pied. Bāřāq, lui, poursuit l'armée jusqu'à [[Ḥaroshet-ha-Goyim|Ḥăřoshèth Haggōyim]]. Pas un homme n'en réchappe (*Juges* 4:16).
 
 ## Arrivé trop tard
 

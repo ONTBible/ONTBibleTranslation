@@ -13,7 +13,7 @@
 
 ## Un nom, trois hommes et un pays
 
-Ce Ḥéfèř est le deuxième fils de [[ʾAshḥur|ʾAshḥūř]] et de [[Naʿarah|Naʿăřāh]], dans la tribu de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 4:6). [[Ḥefer-fils-de-Gilʿad|Un autre]], de la tribu de [[Menashsheh|Mənashshèh]], est plus connu à cause de ses petites-filles, qui réclamèrent leur part de terre. [[Ḥefer-le-Mekherati|Un troisième]] combattait pour [[Dawid|Dāwid]]. Du temps de [[Shelomoh|Shəlomoh]], on parle aussi du « *pays de Ḥéfèř* » (*1 Rois* 4:10).
+Ce Ḥéfèř est le deuxième fils de [[ʾAshḥur|ʾAshḥūř]] et de [[Naʿarah|Naʿăřāh]], dans la tribu de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 4:6). [[Ḥefer-fils-de-Gilʿad|Un autre]], de la tribu de [[Menashsheh|Mənashshèh]], est plus connu à cause de ses petites-filles, qui réclamèrent leur part de terre. [[Ḥefer-le-Mekherati|Un troisième]] combattait pour [[Dawid|Dāwid]]. Du temps de [[Shelomoh|Shəlomoh]], on parle aussi du « *pays de [[Ḥefer-ville-de-Kenaʿan|Ḥéfèř]]* » (*1 Rois* 4:10).
 
 ## Voir aussi
 

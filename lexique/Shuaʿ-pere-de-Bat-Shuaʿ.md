@@ -15,7 +15,7 @@
 
 ## Un homme de Kənaʿan
 
-Shūaʿ habite du côté de ʿĂdullām, là où [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] s'est installé, loin de ses frères. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] voit sa fille et l'épouse (*Genèse* 38:2). Rien n'est dit d'une demande au père, ni d'un présent, ni d'un accord entre les familles.
+Shūaʿ habite du côté de [[ʿAdullam|ʿĂdullām]], là où [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] s'est installé, loin de ses frères. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] voit sa fille et l'épouse (*Genèse* 38:2). Rien n'est dit d'une demande au père, ni d'un présent, ni d'un accord entre les familles.
 
 [[ʾAvraham|ʾAvřāhām]] avait fait jurer à son serviteur de ne pas prendre une femme de [[Kenaʿan|Kənaʿan]] pour son fils (*Genèse* 24:3). [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], son arrière-petit-fils, le fait sans que le récit le lui reproche.
 

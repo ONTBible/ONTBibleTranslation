@@ -33,7 +33,7 @@ Une nuit, le message est urgent : [[Dawid|Dāwid]] doit passer le [[Yarden|Yařd
 
 [[Dawid|Dāwid]] est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] se voit déjà **mèlèkh** et donne un grand repas. [[ʾEvyatar|ʾÈvyāthāř]] est de son côté. Tsādōq, non, et il n'est pas invité (*1 Rois* 1:8 ; *1 Rois* 1:26).
 
-[[Dawid|Dāwid]] lui donne alors un ordre. Avec [[Natan-le-naviʾ|Nāthān]], le **nāvīʾ**, et [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], il fait monter [[Shelomoh|Shəlomoh]] sur la mule de son père. Ils descendent à la source de Giḥōn. ==Tsādōq prend la corne d'huile dans la tente et la verse sur [[Shelomoh|Shəlomoh]]== (*1 Rois* 1:39). On sonne du cor, le peuple crie si fort que la terre semble se fendre.
+[[Dawid|Dāwid]] lui donne alors un ordre. Avec [[Natan-le-naviʾ|Nāthān]], le **nāvīʾ**, et [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], il fait monter [[Shelomoh|Shəlomoh]] sur la mule de son père. Ils descendent à la source de [[Giḥon-source-de-Yerushalayim|Giḥōn]]. ==Tsādōq prend la corne d'huile dans la tente et la verse sur [[Shelomoh|Shəlomoh]]== (*1 Rois* 1:39). On sonne du cor, le peuple crie si fort que la terre semble se fendre.
 
 Une fois sur le trône, [[Shelomoh|Shəlomoh]] renvoie [[ʾEvyatar|ʾÈvyāthāř]] et met Tsādōq à sa place (*1 Rois* 2:35).
 

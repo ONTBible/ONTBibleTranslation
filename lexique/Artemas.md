@@ -13,7 +13,7 @@
 
 ## Celui qui prendra la relève
 
-[[Titos]] est dans l'île de Krētē, où il a beaucoup à faire. [[Shaʾul-de-Tarsos|Shāʾūl]] veut le voir, mais il ne laisse pas la place vide : « *Quand je t'enverrai Artemas, ou [[Tukhikos]], hâte-toi de me rejoindre à Nikopolis* » (*Tite* 3:12).
+[[Titos]] est dans l'île de [[Krete|Krētē]], où il a beaucoup à faire. [[Shaʾul-de-Tarsos|Shāʾūl]] veut le voir, mais il ne laisse pas la place vide : « *Quand je t'enverrai Artemas, ou [[Tukhikos]], hâte-toi de me rejoindre à Nikopolis* » (*Tite* 3:12).
 
 Il hésite donc entre deux hommes, Artemas et [[Tukhikos]]. Il faisait assez confiance à Artemas pour lui donner la charge de [[Titos]]. Lequel est parti ? La lettre ne pouvait pas encore le dire.
 

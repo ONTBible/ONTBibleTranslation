@@ -14,7 +14,7 @@
 
 ## Il porte le nom d'un dieu
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] salue à Rōmē un homme appelé Hermēs, parmi ceux qui s'attachent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Romains* 16:14). Il a le nom d'un dieu des nations, et il l'a gardé. Personne, dans la lettre, ne lui demande d'en changer.
+[[Shaʾul-de-Tarsos|Shāʾūl]] salue à [[Rome|Rōmē]] un homme appelé Hermēs, parmi ceux qui s'attachent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Romains* 16:14). Il a le nom d'un dieu des nations, et il l'a gardé. Personne, dans la lettre, ne lui demande d'en changer.
 
 Il est au milieu d'un groupe de cinq hommes, entre [[Flegon|Flegōn]] et [[Patrobas]]. [[Shaʾul-de-Tarsos|Shāʾūl]] n'ajoute rien sur lui.
 

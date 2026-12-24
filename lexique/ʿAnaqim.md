@@ -26,7 +26,7 @@ C'est leur rôle dans le récit : ==le nom de ce qui fait peur==. Quand le peupl
 
 [[Kālév]] a quatre-vingt-cinq ans quand il demande la montagne de [[Ḥèvřōn]]. « *Les ʿĂnāqīm y sont, avec de grandes villes fortes ; peut-être* **YHWH** *sera-t-il avec moi, et je les déposséderai* » (*Josué* 14:12). Il l'obtient.
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] retranche les ʿĂnāqīm de la montagne — de [[Ḥèvřōn]], de Dəvīř, d'ʿĂnāv, de toute la montagne de [[Yehudah|Yəhūdāh]] et d'[[Yisřāʾél]]. Le texte dresse le compte de ce qui reste : ==il n'en demeura qu'à [[ʿAzzāh]], à [[Gat|Gath]] et à [[ʾAshdōd]]==, trois villes que tiendront les [[Pelishtim|Pəlishtīm]] (*Josué* 11:21-22). C'est de [[Gat|Gath]] que sortira plus tard un autre homme démesuré, [[Golyat|Golyāth]] (*1 Samuel* 17:4).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] retranche les ʿĂnāqīm de la montagne — de [[Ḥèvřōn]], de [[Devir-ville-de-Yehudah|Dəvīř]], d'[[ʿAnav|ʿĂnāv]], de toute la montagne de [[Yehudah|Yəhūdāh]] et d'[[Yisřāʾél]]. Le texte dresse le compte de ce qui reste : ==il n'en demeura qu'à [[ʿAzzāh]], à [[Gat|Gath]] et à [[ʾAshdōd]]==, trois villes que tiendront les [[Pelishtim|Pəlishtīm]] (*Josué* 11:21-22). C'est de [[Gat|Gath]] que sortira plus tard un autre homme démesuré, [[Golyat|Golyāth]] (*1 Samuel* 17:4).
 
 ## Voir aussi
 

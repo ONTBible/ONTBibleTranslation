@@ -14,7 +14,7 @@
 
 ## Une famille de bergers
 
-Shimřī est de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Il est le quatrième ancêtre de [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], un des chefs qui partent chercher des pâturages près de [[Gedor|Gədoř]] (*1 Chroniques* 4:37-39).
+Shimřī est de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Il est le quatrième ancêtre de [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], un des chefs qui partent chercher des pâturages près de [[Gedor-ville-de-Yehudah|Gədoř]] (*1 Chroniques* 4:37-39).
 
 De tous ces chefs, [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] est celui dont la famille est donnée le plus loin. C'est ainsi que Shimřī, mort depuis longtemps, a son nom dans la liste. Le texte ne raconte rien de lui.
 

@@ -14,7 +14,7 @@
 
 ## Personne pour consoler Nīnəwéh
 
-Naḥūm est d'un lieu appelé ʾÈlqosh, qu'on ne sait plus situer. Son livre est court et tout entier tourné contre une ville : « *Annonce sur [[Ninweh|Nīnəwéh]]. Livre de la vision de Naḥūm, l'ʾÈlqoshī* » (*Nahoum* 1:1). [[Ninweh|Nīnəwéh]] est la capitale d'[[ʾAssur|ʾAshshūř]], l'empire qui a écrasé les pays autour de lui.
+Naḥūm est d'un lieu appelé [[ʾElqosh|ʾÈlqosh]], qu'on ne sait plus situer. Son livre est court et tout entier tourné contre une ville : « *Annonce sur [[Ninweh|Nīnəwéh]]. Livre de la vision de Naḥūm, l'[[ʾElqosh|ʾÈlqoshī]]* » (*Nahoum* 1:1). [[Ninweh|Nīnəwéh]] est la capitale d'[[ʾAssur|ʾAshshūř]], l'empire qui a écrasé les pays autour de lui.
 
 Le nom de Naḥūm vient du verbe consoler. Il annonce une ville détruite, et demande : « *Où te chercherais-je des consolateurs ?* » (*Nahoum* 3:7). En hébreu, « consolateurs » est de la même famille que son nom.
 

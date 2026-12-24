@@ -17,7 +17,7 @@
 
 [[Shewaʾ|Shəwāʾ]] est dit « *père de [[Makhbenah|Makhbénāh]] et père de Givʿāʾ* » (*1 Chroniques* 2:49). On pourrait y lire le nom d'une fille. Mais dans ce chapitre, « père de » introduit très souvent un lieu.
 
-Une ville de [[Yehudah|Yəhūdāh]] s'appelle Givʿāh, « la colline », dans le même groupe que [[Maʿon-fils-de-Shammay|Māʿōn]] et [[Zif|Zīf]] (*Josué* 15:55-57). Les noms voisins de la liste viennent de ce coin de pays. Givʿāʾ est donc probablement ce village, que [[Shewaʾ|Shəwāʾ]] aurait fondé.
+Une ville de [[Yehudah|Yəhūdāh]] s'appelle [[Givʿah-ville-de-Yehudah|Givʿāh]], « la colline », dans le même groupe que [[Maʿon-fils-de-Shammay|Māʿōn]] et [[Zif|Zīf]] (*Josué* 15:55-57). Les noms voisins de la liste viennent de ce coin de pays. Givʿāʾ est donc probablement ce village, que [[Shewaʾ|Shəwāʾ]] aurait fondé.
 
 ## Voir aussi
 

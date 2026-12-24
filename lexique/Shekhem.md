@@ -13,7 +13,7 @@
 
 (*Shəkhèm* / שְׁכֶם) — ==l'épaule==. L'endroit du corps où l'on pose ce qui est lourd. Quand [[Shem-fils-de-Noaḥ|Shém]] et [[Yafet|Yèfèth]] portent le manteau de leur père, ils le mettent « *sur l'épaule de tous les deux* », et c'est ce mot-là (*Genèse* 9:23).
 
-La ville est ==dans un passage entre deux montagnes==, le Gəřizīm et le ʿÉvāl. De loin, on peut y voir une épaule. C'est sans doute de là que vient le nom.
+La ville est ==dans un passage entre deux montagnes==, le [[Gerizim|Gəřizīm]] et le [[ʿEval-la-montagne|ʿÉvāl]]. De loin, on peut y voir une épaule. C'est sans doute de là que vient le nom.
 
 ## La première halte
 

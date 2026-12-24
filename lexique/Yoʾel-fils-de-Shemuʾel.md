@@ -12,7 +12,7 @@
 
 ## Le fils aîné
 
-[[Shemuʾel|Shəmūʾél]] a passé sa vie à aller de ville en ville pour rendre la justice. Vieilli, il confie cette charge à ses fils. Yōʾél est l'aîné. Avec [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]], il juge à Bəʾéř Shèvaʿ.
+[[Shemuʾel|Shəmūʾél]] a passé sa vie à aller de ville en ville pour rendre la justice. Vieilli, il confie cette charge à ses fils. Yōʾél est l'aîné. Avec [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]], il juge à [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]].
 
 Tous deux acceptent de l'argent pour fausser leurs décisions (*1 Samuel* 8:3). Les anciens s'en plaignent à leur père et réclament un **mèlèkh**.
 

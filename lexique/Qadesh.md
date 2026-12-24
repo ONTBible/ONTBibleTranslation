@@ -15,7 +15,7 @@
 
 Dans la *Genèse*, c'est surtout un repère. Le puits de [[Hāgāř]] est « *entre [[Qādésh]] et [[Bāřèd]]* » (16:14). [[ʾAvřāhām]] campe un temps « *entre [[Qādésh]] et [[Shūř]]* » (20:1). Et son vieux nom était [[ʿÉn Mishpāt]], la source du jugement (14:7).
 
-On cherche le lieu à environ quatre-vingts kilomètres au midi de Bəʾéř Shèvaʿ, là où plusieurs sources sortent du désert. L'une d'elles s'appelle encore ʿAin Qudeis, et garde le nom. Une autre, ʿAin el-Qudeirat, donne bien plus d'eau. On y a dégagé trois forteresses, bâties l'une sur l'autre au temps des rois.
+On cherche le lieu à environ quatre-vingts kilomètres au midi de [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], là où plusieurs sources sortent du désert. L'une d'elles s'appelle encore ʿAin Qudeis, et garde le nom. Une autre, ʿAin el-Qudeirat, donne bien plus d'eau. On y a dégagé trois forteresses, bâties l'une sur l'autre au temps des rois.
 
 ## Là où l'on s'arrête
 

@@ -14,11 +14,11 @@
 
 ## Le premier des sages cités
 
-Quand le texte veut mesurer la sagesse de [[Shelomoh|Shəlomoh]], il nomme quatre hommes qu'il a dépassés. « *ʾÉthān l'ʾÈzřāḥī* » vient en tête (*1 Rois* 5:11 (4:31)). Ce surnom rappelle peut-être [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], dont un fils s'appelle aussi [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] (*1 Chroniques* 2:6).
+Quand le texte veut mesurer la sagesse de [[Shelomoh|Shəlomoh]], il nomme quatre hommes qu'il a dépassés. « *ʾÉthān l'[[ʾEzraḥi|ʾÈzřāḥī]]* » vient en tête (*1 Rois* 5:11 (4:31)). Ce surnom rappelle peut-être [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], dont un fils s'appelle aussi [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] (*1 Chroniques* 2:6).
 
 ## Le psaume 89
 
-Un psaume porte son nom : « *poème d'ʾÉthān l'ʾÈzřāḥī* » (*Psaumes* 89:1). Il commence par chanter le **ḥèsèd** de **YHWH**, sa bonté fidèle, et la promesse faite à [[Dawid|Dāwid]]. Puis tout se retourne : « *Et toi, tu as rejeté* » (*Psaumes* 89:39 (89:38)). La couronne est par terre, les murs sont ouverts. Le psaume demande où est passée la promesse.
+Un psaume porte son nom : « *poème d'ʾÉthān l'[[ʾEzraḥi|ʾÈzřāḥī]]* » (*Psaumes* 89:1). Il commence par chanter le **ḥèsèd** de **YHWH**, sa bonté fidèle, et la promesse faite à [[Dawid|Dāwid]]. Puis tout se retourne : « *Et toi, tu as rejeté* » (*Psaumes* 89:39 (89:38)). La couronne est par terre, les murs sont ouverts. Le psaume demande où est passée la promesse.
 
 ## Voir aussi
 

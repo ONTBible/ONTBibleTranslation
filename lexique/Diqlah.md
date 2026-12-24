@@ -15,7 +15,7 @@ L'hébreu de la Bible, lui, n'emploie jamais ce mot pour l'arbre. Il dit *tāmā
 
 ## Sous les palmiers
 
-Pense à une route dans le sable. On marche, puis on voit des palmes : là, il y a de l'eau. C'est ainsi que [[Yisraʾel|Yisřāʾél]] arrive à ʾÉlim, où l'attendent douze sources et « *soixante-dix palmiers* » (*Exode* 15:27).
+Pense à une route dans le sable. On marche, puis on voit des palmes : là, il y a de l'eau. C'est ainsi que [[Yisraʾel|Yisřāʾél]] arrive à [[ʾElim|ʾÉlim]], où l'attendent douze sources et « *soixante-dix palmiers* » (*Exode* 15:27).
 
 Un lieu nommé « palmier » est sans doute ==une oasis==. Laquelle ? On a proposé celle du Jawf, au septentrion de l'Arabie. D'autres restent prudents : le lieu est inconnu.
 

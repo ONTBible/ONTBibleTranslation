@@ -14,7 +14,7 @@
 
 ## Soixante-dix ânes
 
-ʿAvdōn juge [[Yisraʾel|Yisřāʾél]] huit ans, après [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]]. Il est de Piřʿāthōn, au pays d'[[ʾEfrayim|ʾÈfřayim]] (*Juges* 12:13).
+ʿAvdōn juge [[Yisraʾel|Yisřāʾél]] huit ans, après [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]]. Il est de [[Pirʿaton|Piřʿāthōn]], au pays d'[[ʾEfrayim|ʾÈfřayim]] (*Juges* 12:13).
 
 ==Ses quarante fils et ses trente petits-fils ont chacun leur monture : soixante-dix ânons== (*Juges* 12:14). Dans un pays où l'on va à pied, c'est un signe de richesse et de rang.
 

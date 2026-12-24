@@ -21,7 +21,7 @@ Le **ḥèsèd** est une bonté fidèle, qui tient dans la durée. Qu'avait donc
 
 Au temps de [[Shaʾul-fils-de-Qish|Shāʾūl]], un [[Naḥash-qui-assiege-Yavesh-Gilʿad|Nāḥāsh]] de [[ʿAmmon|ʿAmmōn]] assiège la ville de [[Yavesh|Yāvésh]]. Il exige de crever l'œil droit à tous les habitants (*1 Samuel* 11:1-2). C'est peut-être le même homme, ennemi de [[Shaʾul-fils-de-Qish|Shāʾūl]] puis ami de [[Dawid|Dāwid]]. Le texte ne fait pas le lien.
 
-Plus tard, un certain [[Shovi|Shovī]], « *fils de [[Naḥash-pere-de-Shovi|Nāḥāsh]], de Řabbāh* », apporte des vivres à [[Dawid|Dāwid]] en fuite (*2 Samuel* 17:27). Řabbāh est la ville des rois de [[ʿAmmon|ʿAmmōn]]. [[Shovi|Shovī]] serait alors un frère de [[Ḥanun-fils-de-Naḥash|Ḥānūn]], mais cela non plus n'est pas écrit.
+Plus tard, un certain [[Shovi|Shovī]], « *fils de [[Naḥash-pere-de-Shovi|Nāḥāsh]], de [[Rabbah|Řabbāh]]* », apporte des vivres à [[Dawid|Dāwid]] en fuite (*2 Samuel* 17:27). [[Rabbah|Řabbāh]] est la ville des rois de [[ʿAmmon|ʿAmmōn]]. [[Shovi|Shovī]] serait alors un frère de [[Ḥanun-fils-de-Naḥash|Ḥānūn]], mais cela non plus n'est pas écrit.
 
 ## Voir aussi
 

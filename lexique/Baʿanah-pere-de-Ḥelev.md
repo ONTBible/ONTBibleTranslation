@@ -13,7 +13,7 @@
 
 ## Un homme de Nətofāh
 
-Baʿănāh est connu par son fils [[Ḥelev|Ḥélèv]], un combattant d'élite de [[Dawid|Dāwid]] (*2 Samuel* 23:29). La famille est de Nətofāh, un village cité à côté de [[Beit-Leḥem|Béth Lèḥèm]].
+Baʿănāh est connu par son fils [[Ḥelev|Ḥélèv]], un combattant d'élite de [[Dawid|Dāwid]] (*2 Samuel* 23:29). La famille est de [[Netofah|Nətofāh]], un village cité à côté de [[Beit-Leḥem|Béth Lèḥèm]].
 
 Le même livre parle d'[[Baʿanah-fils-de-Rimmon|un autre Baʿănāh]], qui avait tué un fils de [[Shaʾul-fils-de-Qish|Shāʾūl]] dans son lit et apporté sa tête à [[Dawid|Dāwid]] (*2 Samuel* 4:8). [[Dawid|Dāwid]] l'avait fait mettre à mort. Seul le nom est commun aux deux hommes.
 

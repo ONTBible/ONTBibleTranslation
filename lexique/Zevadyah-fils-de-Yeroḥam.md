@@ -16,7 +16,7 @@
 
 Zəvadyāh et [[Yozavad-de-Gederah|Yōzāvād]] sont dans la même troupe. Leurs noms sont faits des deux mêmes morceaux, le nom de Dieu et le verbe *zāvad*, « faire un cadeau ». L'un met Dieu à la fin, l'autre au début.
 
-Zəvadyāh est venu à Tsīqəlag avec son frère [[Yoʿeʾlah|Yōʿéʾlāh]]. Ils sont fils de [[Yeroḥam-de-Gedor|Yəřoḥām]], « *de [[Gedor|Gədōř]]* » (*1 Chroniques* 12:8 (12:7)). Après lui, le récit change de lieu : on passe au désert.
+Zəvadyāh est venu à [[Tsiqlag|Tsīqəlag]] avec son frère [[Yoʿeʾlah|Yōʿéʾlāh]]. Ils sont fils de [[Yeroḥam-de-Gedor|Yəřoḥām]], « *de [[Gedor-ville-de-Yehudah|Gədōř]]* » (*1 Chroniques* 12:8 (12:7)). Après lui, le récit change de lieu : on passe au désert.
 
 ## Voir aussi
 

@@ -15,9 +15,9 @@
 
 ## Le chef des archers
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] veut la mort de [[Dawid|Dāwid]]. [[Dawid|Dāwid]] s'est réfugié à Tsīqəlag, une ville que lui a donnée un roi des [[Pelishtim|Pəlishtīm]]. Et voici que des hommes de [[Binyamin|Binyāmin]], la tribu même de [[Shaʾul-fils-de-Qish|Shāʾūl]], viennent se ranger de son côté (*1 Chroniques* 12:1-2). Ils tirent à l'arc et lancent des pierres, de la main droite comme de la gauche.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] veut la mort de [[Dawid|Dāwid]]. [[Dawid|Dāwid]] s'est réfugié à [[Tsiqlag|Tsīqəlag]], une ville que lui a donnée un roi des [[Pelishtim|Pəlishtīm]]. Et voici que des hommes de [[Binyamin|Binyāmin]], la tribu même de [[Shaʾul-fils-de-Qish|Shāʾūl]], viennent se ranger de son côté (*1 Chroniques* 12:1-2). Ils tirent à l'arc et lancent des pierres, de la main droite comme de la gauche.
 
-ʾĂḥīʿèzèř est « *le chef* » (*1 Chroniques* 12:3). Son frère [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] le suit. Leur famille est de Givʿāh, comme [[Shaʾul-fils-de-Qish|Shāʾūl]].
+ʾĂḥīʿèzèř est « *le chef* » (*1 Chroniques* 12:3). Son frère [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] le suit. Leur famille est de [[Givʿah-de-Binyamin|Givʿāh]], comme [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
 ## Voir aussi
 

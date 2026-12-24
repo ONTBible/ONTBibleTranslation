@@ -2,7 +2,7 @@
 
 ## Entrée sans être invitée
 
-Un homme nommé Shimʿōn a invité [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à manger. Shimʿōn est un *Farisaios* : il est de ceux qui veulent garder la *tōřāh*, l'enseignement reçu de [[Mosheh|Moshèh]], jusque dans les petites choses. Pendant le repas, une femme entre.
+Un homme nommé [[Shimʿon-le-Farisaios|Shimʿōn]] a invité [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à manger. [[Shimʿon-le-Farisaios|Shimʿōn]] est un *Farisaios* : il est de ceux qui veulent garder la *tōřāh*, l'enseignement reçu de [[Mosheh|Moshèh]], jusque dans les petites choses. Pendant le repas, une femme entre.
 
 Toute la ville la connaît pour ses manquements (*Luc* 7:37). Le texte ne dit pas lesquels. Il ne dit pas non plus son nom. Elle a appris que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] était là, et elle a apporté un vase d'albâtre, une pierre blanche et tendre, plein de parfum.
 
@@ -14,9 +14,9 @@ Elle ne prononce pas un mot, ni à ce moment, ni après.
 
 ## Ce que pense Shimʿōn
 
-Shimʿōn se dit que si cet homme était un **nāvīʾ**, il saurait qui le touche. Il ne le dit pas tout haut. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui répond quand même, par une question. Deux hommes doivent de l'argent au même prêteur : l'un cinq cents deniers, l'autre cinquante. Aucun ne peut payer, et le prêteur efface les deux dettes. Lequel l'aimera le plus ? « *Celui, je suppose, à qui il a remis le plus* », dit Shimʿōn (*Luc* 7:43).
+[[Shimʿon-le-Farisaios|Shimʿōn]] se dit que si cet homme était un **nāvīʾ**, il saurait qui le touche. Il ne le dit pas tout haut. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui répond quand même, par une question. Deux hommes doivent de l'argent au même prêteur : l'un cinq cents deniers, l'autre cinquante. Aucun ne peut payer, et le prêteur efface les deux dettes. Lequel l'aimera le plus ? « *Celui, je suppose, à qui il a remis le plus* », dit [[Shimʿon-le-Farisaios|Shimʿōn]] (*Luc* 7:43).
 
-Alors [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se tourne vers la femme, tout en parlant à son hôte : « *Vois-tu cette femme ?* » (*Luc* 7:44). Et il compte. Shimʿōn n'a pas donné d'eau pour les pieds : elle a donné ses larmes. Il n'a pas donné de baiser : elle n'a pas cessé d'en donner. Il n'a pas versé d'huile sur la tête : elle a versé du parfum sur les pieds.
+Alors [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se tourne vers la femme, tout en parlant à son hôte : « *Vois-tu cette femme ?* » (*Luc* 7:44). Et il compte. [[Shimʿon-le-Farisaios|Shimʿōn]] n'a pas donné d'eau pour les pieds : elle a donné ses larmes. Il n'a pas donné de baiser : elle n'a pas cessé d'en donner. Il n'a pas versé d'huile sur la tête : elle a versé du parfum sur les pieds.
 
 ## « Va en paix »
 

@@ -17,7 +17,7 @@
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] est le père des douze tribus. Aucun autre homme du temps des rois ne porte son nom dans la Bible. Yaʿăqovāh est celui qui s'en approche le plus.
 
-Il est chef d'un clan de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], une de ces douze tribus. Son nom est le deuxième d'un verset qui en compte sept (*1 Chroniques* 4:36). Il part avec les autres chefs chercher de l'herbe pour les troupeaux, du côté de [[Gedor|Gədoř]].
+Il est chef d'un clan de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], une de ces douze tribus. Son nom est le deuxième d'un verset qui en compte sept (*1 Chroniques* 4:36). Il part avec les autres chefs chercher de l'herbe pour les troupeaux, du côté de [[Gedor-ville-de-Yehudah|Gədoř]].
 
 ## D'où nous le savons
 

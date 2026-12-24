@@ -32,7 +32,7 @@ Dans la *Bəřīth Ḥădāshāh*, [[Filippos-un-des-Sept|Filippos]], après avo
 
 ## Voir aussi
 
-Les cinq villes : [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], ʾAshqəlōn et ʾAshdōd. Le champion qui tombe de même, sur sa face : [[Golyat|Golyāth]]. Le **nāvīʾ** qui marche nu pour elle : [[Yeshaʿyahu|Yəshaʿyāhū]].
+Les cinq villes : [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAshqəlōn]] et ʾAshdōd. Le champion qui tombe de même, sur sa face : [[Golyat|Golyāth]]. Le **nāvīʾ** qui marche nu pour elle : [[Yeshaʿyahu|Yəshaʿyāhū]].
 
 ## D'où nous le savons
 

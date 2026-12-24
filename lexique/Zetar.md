@@ -13,7 +13,7 @@
 
 ## L'avant-dernier
 
-Zéthař est le sixième des sept hommes qui servent en personne le roi [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], à Shūshan. Avec eux, il est envoyé vers la reine [[Washti|Washtī]] le dernier jour du festin (*Esther* 1:10).
+Zéthař est le sixième des sept hommes qui servent en personne le roi [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], à [[Shushan|Shūshan]]. Avec eux, il est envoyé vers la reine [[Washti|Washtī]] le dernier jour du festin (*Esther* 1:10).
 
 À ce moment-là, la reine reçoit de son côté : elle a invité les femmes. Les sept serviteurs entrent donc dans une autre fête, avec un ordre du roi. Zéthař et ses compagnons n'ont pas de paroles dans le récit.
 

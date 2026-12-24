@@ -14,7 +14,7 @@
 
 ## Reconnu à son frère
 
-D'habitude, on désigne un homme par son père. Kəlūv, lui, est « *le frère de [[Shuḥah|Shūḥāh]]* » (*1 Chroniques* 4:11). Son père n'est pas nommé : la liste de [[Yehudah|Yəhūdāh]] ne dit pas à quelle branche il se rattache. Il a un fils, [[Meḥir|Məḥīř]], et un petit-fils, [[ʾEshton|ʾÈshtōn]]. Leurs descendants sont « *les hommes de Řékhāh* », un lieu que personne ne sait situer (*1 Chroniques* 4:12).
+D'habitude, on désigne un homme par son père. Kəlūv, lui, est « *le frère de [[Shuḥah|Shūḥāh]]* » (*1 Chroniques* 4:11). Son père n'est pas nommé : la liste de [[Yehudah|Yəhūdāh]] ne dit pas à quelle branche il se rattache. Il a un fils, [[Meḥir|Məḥīř]], et un petit-fils, [[ʾEshton|ʾÈshtōn]]. Leurs descendants sont « *les hommes de [[Rekhah|Řékhāh]]* », un lieu que personne ne sait situer (*1 Chroniques* 4:12).
 
 ## Voir aussi
 

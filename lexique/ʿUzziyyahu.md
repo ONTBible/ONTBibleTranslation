@@ -39,7 +39,7 @@ Les livres se servent de lui comme d'une date. [[Yeshaʿyahu|Yəshaʿyāhū]] co
 
 Les **nəvīʾīm** datent par lui. [[Hōshéaʿ]] parle ==aux jours d'ʿUzziyyāh== (*Osée* 1:1). [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], le berger de [[Teqoaʿ|Təqōaʿ]], parle ==deux ans avant le tremblement de terre== (*Amos* 1:1). Et bien plus tard, le livre de [[Zekharyah-le-naviʾ|Zəkhařyāh]] s'en souvient encore : ==vous fuirez comme vous avez fui devant le tremblement de terre aux jours d'ʿUzziyyāh== (*Zacharie* 14:5).
 
-Le sol en a peut-être gardé la trace. À [[Ḥatsor|Ḥātsōř]], à Lākhīsh, à Gèzèř, des géologues et des archéologues ont relevé des murs penchés ou couchés d'un bloc, qu'ils datent du milieu du VIIIe siècle avant l'ère commune.
+Le sol en a peut-être gardé la trace. À [[Ḥatsor|Ḥātsōř]], à [[Lakhish|Lākhīsh]], à [[Gezer|Gèzèř]], des géologues et des archéologues ont relevé des murs penchés ou couchés d'un bloc, qu'ils datent du milieu du VIIIe siècle avant l'ère commune.
 
 ### Le même jour, selon Josèphe
 

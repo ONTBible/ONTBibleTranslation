@@ -16,7 +16,7 @@
 
 ## Le fils renvoyé
 
-Un autre de ses fils se marie dans la famille de [[Sanvallat]] le Ḥořonī. Cet homme avait tout fait pour arrêter les travaux du mur. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le gouverneur, chasse le jeune marié (*Néhémie* 13:28).
+Un autre de ses fils se marie dans la famille de [[Sanvallat]] le [[Ḥoroni|Ḥořonī]]. Cet homme avait tout fait pour arrêter les travaux du mur. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le gouverneur, chasse le jeune marié (*Néhémie* 13:28).
 
 Pour lui, c'est grave, parce que la famille du grand **kohén** n'est pas une famille comme les autres. La *tōřāh* lui demande de choisir une épouse dans son peuple (*Lévitique* 21:14). Le texte ne garde aucune parole de Yōyādāʿ.
 

@@ -15,7 +15,7 @@
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh**, est mort au combat. Son petit-fils [[Mefivoshet|Məfīvoshèth]] était alors un enfant de cinq ans. Sa nourrice l'a laissé tomber en s'enfuyant, et il ne marche plus.
 
-Quand [[Dawid|Dāwid]] demande où il est, [[Tsivaʾ|Tsīvāʾ]] répond : « *Le voici dans la maison de Mākhīř, fils d'[[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél]], à Loʾ Dəvāř* » (*2 Samuel* 9:4). Mākhīř abritait donc chez lui un descendant du **mèlèkh** déchu. [[Dawid|Dāwid]] le fait venir, non pour le tuer, mais pour l'asseoir à sa table.
+Quand [[Dawid|Dāwid]] demande où il est, [[Tsivaʾ|Tsīvāʾ]] répond : « *Le voici dans la maison de Mākhīř, fils d'[[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél]], à [[Lo-Devar|Loʾ Dəvāř]]* » (*2 Samuel* 9:4). Mākhīř abritait donc chez lui un descendant du **mèlèkh** déchu. [[Dawid|Dāwid]] le fait venir, non pour le tuer, mais pour l'asseoir à sa table.
 
 ## Il nourrit un fugitif
 

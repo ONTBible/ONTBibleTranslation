@@ -13,7 +13,7 @@
 
 ## La fête des femmes
 
-[[ʾAḥashwerosh|ʾĂḥashwéřōsh]] règne sur cent vingt-sept provinces, de l'Inde au pays de [[Koush|Kūsh]]. La troisième année, il invite ses **sāřīm** et leur montre ses richesses pendant cent quatre-vingts jours. Puis il ouvre son jardin à toute la ville de Shūshan pour sept jours de plus. On boit dans des coupes d'or.
+[[ʾAḥashwerosh|ʾĂḥashwéřōsh]] règne sur cent vingt-sept provinces, de l'Inde au pays de [[Koush|Kūsh]]. La troisième année, il invite ses **sāřīm** et leur montre ses richesses pendant cent quatre-vingts jours. Puis il ouvre son jardin à toute la ville de [[Shushan|Shūshan]] pour sept jours de plus. On boit dans des coupes d'or.
 
 Washtī est la **malkāh**, la reine. Pendant ce temps, elle donne un festin aux femmes, dans la maison royale (*Esther* 1:9). C'est la première chose qu'on apprend d'elle.
 

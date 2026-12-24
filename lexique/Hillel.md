@@ -15,7 +15,7 @@
 
 Hillél n'est nommé que pour dire de qui [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] est le fils. Le livre l'écrit deux fois : quand [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] commence à juger [[Yisraʾel|Yisřāʾél]], et quand il meurt (*Juges* 12:13 et 12:15).
 
-La famille est de Piřʿāthōn, une ville du pays d'[[ʾEfrayim|ʾÈfřayim]]. Hillél a eu par [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] quarante petits-fils. C'est tout ce que l'on sait de lui.
+La famille est de [[Pirʿaton|Piřʿāthōn]], une ville du pays d'[[ʾEfrayim|ʾÈfřayim]]. Hillél a eu par [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] quarante petits-fils. C'est tout ce que l'on sait de lui.
 
 ## Voir aussi
 

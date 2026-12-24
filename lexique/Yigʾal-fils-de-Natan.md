@@ -12,7 +12,7 @@
 
 ## De Tsovāh
 
-Yigʾāl, fils de [[Natan-de-Tsovah|Nāthān]], est l'un des Trente de [[Dawid|Dāwid]]. Il vient « *de Tsovāh* » (*2 Samuel* 23:36). Tsovāh était un royaume des [[ʾAram|ʾĂřammīm]], au septentrion, et [[Dawid|Dāwid]] lui avait fait la guerre (*2 Samuel* 8:3). Yigʾāl venait donc peut-être d'un pays vaincu.
+Yigʾāl, fils de [[Natan-de-Tsovah|Nāthān]], est l'un des Trente de [[Dawid|Dāwid]]. Il vient « *de [[Tsovah|Tsovāh]]* » (*2 Samuel* 23:36). [[Tsovah|Tsovāh]] était un royaume des [[ʾAram|ʾĂřammīm]], au septentrion, et [[Dawid|Dāwid]] lui avait fait la guerre (*2 Samuel* 8:3). Yigʾāl venait donc peut-être d'un pays vaincu.
 
 L'autre liste donne à peu près au même endroit « [[Yoʾel-frere-de-Natan|Yōʾél]]*, frère de [[Natan-de-Tsovah|Nāthān]]* » (*1 Chroniques* 11:38). En hébreu, Yigʾāl et Yōʾél s'écrivent presque pareil. On ne sait pas quel nom est le bon.
 

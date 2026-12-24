@@ -13,7 +13,7 @@
 
 ## Une pierre sur la frontière
 
-« *La pierre de Bohan, fils de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]* » : c'est tout ce qu'on sait de lui. Elle marque la limite entre [[Yehudah|Yəhūdāh]] et [[Binyamin|Binyāmin]], près de la montée d'ʾĂdummīm. Une première description y monte (*Josué* 15:6), l'autre y descend (*Josué* 18:17).
+« *La pierre de Bohan, fils de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]* » : c'est tout ce qu'on sait de lui. Elle marque la limite entre [[Yehudah|Yəhūdāh]] et [[Binyamin|Binyāmin]], près de la montée d'[[ʾAdummim|ʾĂdummīm]]. Une première description y monte (*Josué* 15:6), l'autre y descend (*Josué* 18:17).
 
 La terre de [[Reʾuven|Řəʾūvén]] se trouve pourtant de l'autre côté du [[Yarden|Yařdén]]. Comment un homme de cette tribu a-t-il donné son nom à une pierre ici ? Le texte ne le raconte pas.
 

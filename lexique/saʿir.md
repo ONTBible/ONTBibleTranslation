@@ -47,7 +47,7 @@ Plusieurs savants les retrouvent encore à [[Yerushalayim|Yəřūshālayim]]. Le
 
 Les deux derniers emplois sont chez [[Yeshaʿyahu|Yəshaʿyāhū]], et ce sont des scènes de ruines. Sur [[Bāvèl]] renversée : « *et des **səʿīřīm** y danseront* » (*ū-səʿīřīm yəřaqqədū shām* / וּשְׂעִירִים יְרַקְּדוּ שָׁם), *Ésaïe* 13:21. Ils y voisinent avec les **tsiyyīm** et avec des bêtes dont on ne sait plus bien les noms.
 
-Sur [[ʾEdom|ʾĔdōm]] : « *et un **sāʿīř** appellera son compagnon* » (*wə-sāʿīř ʿal řéʿéhū yiqřāʾ* / וְשָׂעִיר עַל רֵעֵהוּ יִקְרָא), *Ésaïe* 34:14. Le même oracle avait commencé par un sacrifice : le sang des agneaux et des boucs à Botsřāh, en [[ʾEdom|ʾĔdōm]] (*Ésaïe* 34:6). Ces boucs-là portent un autre mot, *ʿattudīm*.
+Sur [[ʾEdom|ʾĔdōm]] : « *et un **sāʿīř** appellera son compagnon* » (*wə-sāʿīř ʿal řéʿéhū yiqřāʾ* / וְשָׂעִיר עַל רֵעֵהוּ יִקְרָא), *Ésaïe* 34:14. Le même oracle avait commencé par un sacrifice : le sang des agneaux et des boucs à [[Botsrah|Botsřāh]], en [[ʾEdom|ʾĔdōm]] (*Ésaïe* 34:6). Ces boucs-là portent un autre mot, *ʿattudīm*.
 
 Or *Genèse* 36:8 établit [[ʿEsaw|ʿÉsāw]], qui est [[ʾEdom|ʾĔdōm]], dans la montagne de [[Séʿīř]]. ==Le velu crie dans le pays du velu.== Les lettres sont les mêmes ; l'oracle ne le dit pas à voix haute, et l'ONT ne le fera pas davantage.
 

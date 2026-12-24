@@ -2,13 +2,13 @@
 
 ## Des vêtements déchirés
 
-Le troisième jour après son retour à Tsīqəlag, [[Dawid|Dāwid]] voit arriver un homme. Ses vêtements sont déchirés, il a de la terre sur la tête : les signes du deuil. Il se jette par terre devant lui. Le texte l'appelle « *le jeune homme qui racontait* » et ne donne pas son nom.
+Le troisième jour après son retour à [[Tsiqlag|Tsīqəlag]], [[Dawid|Dāwid]] voit arriver un homme. Ses vêtements sont déchirés, il a de la terre sur la tête : les signes du deuil. Il se jette par terre devant lui. Le texte l'appelle « *le jeune homme qui racontait* » et ne donne pas son nom.
 
 Il s'est échappé du camp de [[Yisraʾel|Yisřāʾél]]. L'armée a fui, beaucoup sont morts, « *et aussi [[Shaʾul-fils-de-Qish|Shāʾūl]] et [[Yehonatan|Yəhōnāthān]] son fils* » (*2 Samuel* 1:4).
 
 ## Ce qu'il dit avoir fait
 
-[[Dawid|Dāwid]] demande comment il le sait. Il raconte. Il se trouvait par hasard sur le mont Gilboaʿ. [[Shaʾul-fils-de-Qish|Shāʾūl]] s'appuyait sur sa lance, et les chars approchaient. Le roi l'appelle : « *Qui es-tu ?* » Il répond : « *Je suis un [[ʿAmaleq|ʿĂmāléqī]]* » (*2 Samuel* 1:8), un homme du peuple que [[Shaʾul-fils-de-Qish|Shāʾūl]] avait combattu.
+[[Dawid|Dāwid]] demande comment il le sait. Il raconte. Il se trouvait par hasard sur le mont [[Gilboaʿ]]. [[Shaʾul-fils-de-Qish|Shāʾūl]] s'appuyait sur sa lance, et les chars approchaient. Le roi l'appelle : « *Qui es-tu ?* » Il répond : « *Je suis un [[ʿAmaleq|ʿĂmāléqī]]* » (*2 Samuel* 1:8), un homme du peuple que [[Shaʾul-fils-de-Qish|Shāʾūl]] avait combattu.
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]] lui demande de l'achever. « *Je me suis tenu près de lui et je l'ai fait mourir, car je savais qu'il ne vivrait pas après être tombé* » (*2 Samuel* 1:10). Il a pris la couronne et le bracelet du roi, et il les apporte à [[Dawid|Dāwid]].
 

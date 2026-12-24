@@ -14,7 +14,7 @@
 
 ## Dans la vallée de Gədoř
 
-Yəsīmiʾél est l'avant-dernier des sept chefs de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] nommés en *1 Chroniques* 4:36. Il est du nombre de ceux qui quittent leurs terres avec leurs troupeaux et s'installent près de [[Gedor|Gədoř]].
+Yəsīmiʾél est l'avant-dernier des sept chefs de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] nommés en *1 Chroniques* 4:36. Il est du nombre de ceux qui quittent leurs terres avec leurs troupeaux et s'installent près de [[Gedor-ville-de-Yehudah|Gədoř]].
 
 Les gens qui vivaient là avant eux étaient de la famille de [[Ḥam|Ḥām]], un des fils de [[Noaḥ]] (*1 Chroniques* 4:40). Le texte raconte sans détour qu'ils ont été exterminés. Les clans de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] ont habité à leur place, « *parce qu'il y avait là un pâturage pour leur petit bétail* » (*1 Chroniques* 4:41).
 

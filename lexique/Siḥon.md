@@ -13,9 +13,9 @@
 
 ## Le mèlèkh de Ḥèshbōn
 
-Sīḥōn est un [[ʾEmori|ʾĔmořī]]. Il est **mèlèkh**, c'est-à-dire qu'il règne, à l'orient du [[Yarden|Yařdén]]. Sa ville s'appelle Ḥèshbōn.
+Sīḥōn est un [[ʾEmori|ʾĔmořī]]. Il est **mèlèkh**, c'est-à-dire qu'il règne, à l'orient du [[Yarden|Yařdén]]. Sa ville s'appelle [[Ḥeshbon|Ḥèshbōn]].
 
-Il ne l'a pas reçue de ses pères. Il a fait la guerre à un **mèlèkh** de [[Moʾav|Mōʾāv]] et lui a pris toute cette terre, jusqu'au torrent de l'ʾAřnōn (*Nombres* 21:26). Les poètes en ont fait un chant, où un feu sort de Ḥèshbōn et dévore [[Moʾav|Mōʾāv]] (*Nombres* 21:28).
+Il ne l'a pas reçue de ses pères. Il a fait la guerre à un **mèlèkh** de [[Moʾav|Mōʾāv]] et lui a pris toute cette terre, jusqu'au torrent de l'[[ʾArnon|ʾAřnōn]] (*Nombres* 21:26). Les poètes en ont fait un chant, où un feu sort de [[Ḥeshbon|Ḥèshbōn]] et dévore [[Moʾav|Mōʾāv]] (*Nombres* 21:28).
 
 ## « Laisse-moi passer »
 
@@ -27,9 +27,9 @@ Sīḥōn refuse. Le livre des *Juges* dit qu'il n'a pas eu confiance (*Juges* 1
 
 ## La bataille de Yāhtsāh
 
-Il rassemble tout son peuple et sort au-devant d'eux, vers le désert. On se bat à Yāhtsāh. Sīḥōn est battu, et sa terre est prise, de l'ʾAřnōn jusqu'au Yabboq (*Nombres* 21:23-24).
+Il rassemble tout son peuple et sort au-devant d'eux, vers le désert. On se bat à [[Yahtsah|Yāhtsāh]]. Sīḥōn est battu, et sa terre est prise, de l'[[ʾArnon|ʾAřnōn]] jusqu'au Yabboq (*Nombres* 21:23-24).
 
-Le *Deutéronome* dit qu'on ne laissa aucun survivant dans ses villes, pas même les enfants (*Deutéronome* 2:34). ==Celui qui avait pris Ḥèshbōn par la guerre la perd par la guerre.==
+Le *Deutéronome* dit qu'on ne laissa aucun survivant dans ses villes, pas même les enfants (*Deutéronome* 2:34). ==Celui qui avait pris [[Ḥeshbon|Ḥèshbōn]] par la guerre la perd par la guerre.==
 
 ## À qui va sa terre
 

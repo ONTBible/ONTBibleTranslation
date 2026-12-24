@@ -13,9 +13,9 @@
 
 ## Le jour où Dāwid est renvoyé
 
-Les [[Pelishtim|Pəlishtīm]] partent en guerre contre [[Shaʾul-fils-de-Qish|Shāʾūl]]. [[Dawid|Dāwid]] est avec eux, mais leurs chefs ne lui font pas confiance et le renvoient (*1 Chroniques* 12:20 (12:19)). Il reprend le chemin de Tsīqəlag.
+Les [[Pelishtim|Pəlishtīm]] partent en guerre contre [[Shaʾul-fils-de-Qish|Shāʾūl]]. [[Dawid|Dāwid]] est avec eux, mais leurs chefs ne lui font pas confiance et le renvoient (*1 Chroniques* 12:20 (12:19)). Il reprend le chemin de [[Tsiqlag|Tsīqəlag]].
 
-Pendant cette marche, sept chefs de [[Menashsheh|Mənashshèh]] passent de son côté. ʿAdnaḥ est le premier nommé (*1 Chroniques* 12:21 (12:20)). Chacun commande mille hommes. [[Dawid|Dāwid]] va avoir besoin d'eux : à Tsīqəlag, une bande a brûlé la ville et emmené les familles (*1 Samuel* 30:1-2).
+Pendant cette marche, sept chefs de [[Menashsheh|Mənashshèh]] passent de son côté. ʿAdnaḥ est le premier nommé (*1 Chroniques* 12:21 (12:20)). Chacun commande mille hommes. [[Dawid|Dāwid]] va avoir besoin d'eux : à [[Tsiqlag|Tsīqəlag]], une bande a brûlé la ville et emmené les familles (*1 Samuel* 30:1-2).
 
 ## D'où nous le savons
 

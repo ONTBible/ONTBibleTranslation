@@ -22,7 +22,7 @@ Le titre du *Psaume* 34 rappelle un moment où [[Dawid|Dāwid]] a caché sa rais
 
 ## Le maître trompé
 
-Plus tard, [[Dawid|Dāwid]] revient à [[Gat|Gath]] avec six cents hommes et leurs familles. Il demande à vivre loin de la ville royale. ʾĀkhīsh lui donne Tsīqəlag (*1 Samuel* 27:6).
+Plus tard, [[Dawid|Dāwid]] revient à [[Gat|Gath]] avec six cents hommes et leurs familles. Il demande à vivre loin de la ville royale. ʾĀkhīsh lui donne [[Tsiqlag|Tsīqəlag]] (*1 Samuel* 27:6).
 
 De là, [[Dawid|Dāwid]] attaque des peuples du désert, du côté de [[Mitsrayim|Mitsřayim]]. Quand ʾĀkhīsh lui demande où il est allé, il répond qu'il a frappé le midi de [[Yehudah|Yəhūdāh]]. Il ne laisse personne en vie, pour que nul ne vienne raconter la vérité à [[Gat|Gath]].
 
@@ -36,7 +36,7 @@ Les **sāřīm** des [[Pelishtim|Pəlishtīm]], leurs chefs, refusent. Ils craig
 
 ## Les deux esclaves de Shimʿī
 
-Le nom revient au début du règne de [[Shelomoh|Shəlomoh]]. Deux esclaves d'un homme nommé [[Shimʿi-fils-de-Geraʾ|Shimʿī]] s'enfuient à [[Gat|Gath]], chez « ʾĀkhīsh, fils de Maʿăkhāh » (*1 Rois* 2:39). [[Shimʿi-fils-de-Geraʾ|Shimʿī]] va les chercher. Il avait juré de ne pas quitter [[Yerushalayim|Yəřūshālayim]], et ce voyage lui coûte la vie.
+Le nom revient au début du règne de [[Shelomoh|Shəlomoh]]. Deux esclaves d'un homme nommé [[Shimʿi-fils-de-Geraʾ|Shimʿī]] s'enfuient à [[Gat|Gath]], chez « ʾĀkhīsh, fils de [[Maʿokh|Maʿăkhāh]] » (*1 Rois* 2:39). [[Shimʿi-fils-de-Geraʾ|Shimʿī]] va les chercher. Il avait juré de ne pas quitter [[Yerushalayim|Yəřūshālayim]], et ce voyage lui coûte la vie.
 
 L'ʾĀkhīsh de [[Dawid|Dāwid]] était « fils de [[Maʿokh|Māʿōkh]] ». Les deux noms de père se ressemblent, et tout le règne de [[Dawid|Dāwid]] a passé entre les deux récits. C'est peut-être le même homme, devenu vieux, ou un autre **mèlèkh** du même nom. Le texte ne tranche pas.
 

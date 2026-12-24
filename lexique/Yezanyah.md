@@ -14,7 +14,7 @@
 
 ## Les hommes armés de Mitspāh
 
-[[Yerushalayim|Yəřūshālayim]] est tombée. Le **mèlèkh** de [[Bavel|Bāvèl]] a mis [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] à la tête de ceux qui restent au pays. Yəzanyāh est un chef de troupe qui tient encore la campagne. Il arrive à Mitspāh avec ses hommes, et le texte l'appelle « *le fils du Maʿăkhāthī* » (*Jérémie* 40:8).
+[[Yerushalayim|Yəřūshālayim]] est tombée. Le **mèlèkh** de [[Bavel|Bāvèl]] a mis [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] à la tête de ceux qui restent au pays. Yəzanyāh est un chef de troupe qui tient encore la campagne. Il arrive à [[Mitspah|Mitspāh]] avec ses hommes, et le texte l'appelle « *le fils du [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]* » (*Jérémie* 40:8).
 
 [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] leur jure qu'ils n'ont rien à craindre : servez [[Bavel|Bāvèl]], ramassez le vin, les fruits et l'huile, habitez vos villes. Au septième mois, il est assassiné à table par [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]].
 
@@ -22,7 +22,7 @@
 
 Un Yəzanyāh fils de [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh]] vient ensuite, avec les autres chefs, demander à [[Yirmeyahu|Yiřməyāhū]] de prier pour eux (*Jérémie* 42:1). Ils promettent d'écouter **YHWH** « *que ce soit **tōv** ou que ce soit **řaʿ*** », agréable ou non (*Jérémie* 42:6).
 
-==La réponse est de rester au pays, et ils partent pour [[Mitsrayim|Mitsřayim]].== Celui qui crie alors au mensonge s'appelle ʿĂzařyāh, fils de [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh]] lui aussi (*Jérémie* 43:2). Est-ce un frère, ou le même homme sous un autre nom ? Le texte ne le dit pas. Il ne dit pas non plus si le fils du Maʿăkhāthī et le fils de [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh]] sont une seule personne.
+==La réponse est de rester au pays, et ils partent pour [[Mitsrayim|Mitsřayim]].== Celui qui crie alors au mensonge s'appelle [[ʿAzaryah-fils-de-Hoshaʿyah|ʿĂzařyāh]], fils de [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh]] lui aussi (*Jérémie* 43:2). Est-ce un frère, ou le même homme sous un autre nom ? Le texte ne le dit pas. Il ne dit pas non plus si le fils du [[Maʿakhah-royaume-arameen|Maʿăkhāthī]] et le fils de [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh]] sont une seule personne.
 
 ## Voir aussi
 

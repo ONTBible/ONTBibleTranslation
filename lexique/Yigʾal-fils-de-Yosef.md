@@ -14,7 +14,7 @@
 
 Yigʾāl est l'homme de la tribu de [[Yissakhar|Yissākhāř]] parmi les douze qui vont voir [[Kenaʿan|Kənaʿan]] (*Nombres* 13:7).
 
-Ils partent du midi, montent par le désert de Tsin et vont jusqu'à Řəḥov, tout au septentrion (*Nombres* 13:21). Le voyage dure quarante jours. Il coûtera cher : pour chaque jour passé à explorer le pays, le peuple devra rester un an au désert, parce qu'il a refusé d'y entrer (*Nombres* 14:34).
+Ils partent du midi, montent par le désert de Tsin et vont jusqu'à [[Reḥov-ville-d-ʾAsher|Řəḥov]], tout au septentrion (*Nombres* 13:21). Le voyage dure quarante jours. Il coûtera cher : pour chaque jour passé à explorer le pays, le peuple devra rester un an au désert, parce qu'il a refusé d'y entrer (*Nombres* 14:34).
 
 ## Voir aussi
 

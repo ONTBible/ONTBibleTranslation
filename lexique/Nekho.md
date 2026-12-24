@@ -13,7 +13,7 @@
 
 ## En route vers le fleuve
 
-Nəkhō quitte son pays avec une armée. Il monte vers le [[Prat|Pəřāth]], le grand fleuve du septentrion, jusqu'à la ville de Kařkəmīsh (*2 Chroniques* 35:20). *2 Rois* 23:29 dit qu'il va « *contre* » le roi d'[[ʾAssur|ʾAshshūř]], ou bien « *vers* » lui : le petit mot hébreu *ʿal* permet les deux. Les documents de [[Bavel|Bāvèl]] montrent que [[Mitsrayim|Mitsřayim]] soutenait alors [[ʾAssur|ʾAshshūř]].
+Nəkhō quitte son pays avec une armée. Il monte vers le [[Prat|Pəřāth]], le grand fleuve du septentrion, jusqu'à la ville de [[Karkemish|Kařkəmīsh]] (*2 Chroniques* 35:20). *2 Rois* 23:29 dit qu'il va « *contre* » le roi d'[[ʾAssur|ʾAshshūř]], ou bien « *vers* » lui : le petit mot hébreu *ʿal* permet les deux. Les documents de [[Bavel|Bāvèl]] montrent que [[Mitsrayim|Mitsřayim]] soutenait alors [[ʾAssur|ʾAshshūř]].
 
 Pour y arriver, il doit traverser le pays. [[Yoʾshiyyahu|Yoʾshiyyāhū]], le **mèlèkh** de [[Yehudah|Yəhūdāh]], sort pour lui barrer la route.
 
@@ -25,13 +25,13 @@ Nəkhō ne veut pas de ce combat. Il envoie des messagers : « *Qu'y a-t-il ent
 
 ## Il choisit le roi de Yəhūdāh
 
-Le peuple met sur le trône [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], un fils du roi mort. Il règne trois mois. Nəkhō le fait enchaîner à Řivlāh, dans le pays de [[Ḥamati|Ḥămāth]], puis l'emmène en [[Mitsrayim|Mitsřayim]], où il mourra (*2 Rois* 23:33-34).
+Le peuple met sur le trône [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], un fils du roi mort. Il règne trois mois. Nəkhō le fait enchaîner à [[Rivlah|Řivlāh]], dans le pays de [[Ḥamat|Ḥămāth]], puis l'emmène en [[Mitsrayim|Mitsřayim]], où il mourra (*2 Rois* 23:33-34).
 
 À sa place, il installe un autre fils, ʾÈlyāqīm, et change son nom : il s'appellera [[Yehoyaqim|Yəhōyāqīm]]. Donner un nouveau nom à un roi, c'est montrer qu'on est son maître. Le pays doit aussi payer cent *kikkāř* d'argent et un d'or. Un *kikkāř* pèse plus de trente kilos. [[Yehoyaqim|Yəhōyāqīm]] prend cet argent aux habitants, à chacun selon ses biens (*2 Rois* 23:35).
 
 ## La défaite à Kařkəmīsh
 
-La domination de Nəkhō dure peu. La quatrième année de [[Yehoyaqim|Yəhōyāqīm]], [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** de [[Bavel|Bāvèl]], bat son armée au bord du [[Prat|Pəřāth]], à Kařkəmīsh (*Jérémie* 46:2).
+La domination de Nəkhō dure peu. La quatrième année de [[Yehoyaqim|Yəhōyāqīm]], [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** de [[Bavel|Bāvèl]], bat son armée au bord du [[Prat|Pəřāth]], à [[Karkemish|Kařkəmīsh]] (*Jérémie* 46:2).
 
 Le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] en fait un chant moqueur. On y crie : « *Pařʿoh, **mèlèkh** de [[Mitsrayim|Mitsřayim]] : du bruit ! Il a laissé passer le moment* » (*Jérémie* 46:17). Cette partie du chant ne dit pas le nom du roi. Elle vise peut-être Nəkhō, peut-être un de ceux qui l'ont suivi.
 

@@ -13,7 +13,7 @@
 
 ## Peut-être le fils d'un ami de Dāwid
 
-Baʿănāʾ est le neuvième des douze intendants. Il s'occupe du pays d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] et de Bəʿālōth (*1 Rois* 4:16).
+Baʿănāʾ est le neuvième des douze intendants. Il s'occupe du pays d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] et de [[Beʿalot|Bəʿālōth]] (*1 Rois* 4:16).
 
 Son père s'appelle [[Ḥushay|Ḥūshay]]. C'est le nom d'un ami fidèle de [[Dawid|Dāwid]], revenu en ville pour le servir en secret pendant la révolte d'[[ʾAvshalom|ʾAvshālōm]] (*2 Samuel* 15:37). Beaucoup pensent que c'est le même homme. Le **mèlèkh** [[Shelomoh|Shəlomoh]] aurait alors donné une charge au fils de celui qui avait aidé son père. Le verset ne le précise pas.
 

@@ -13,7 +13,7 @@
 
 ## Un homme d'Afrique à Antiokheia
 
-Loukios est de Kurēnē, une ville grecque de la côte d'Afrique. On le trouve à Antiokheia, en Syrie, où des gens de Kurēnē étaient venus porter l'annonce (*Actes* 11:20).
+Loukios est de [[Kurene|Kurēnē]], une ville grecque de la côte d'Afrique. On le trouve à Antiokheia, en Syrie, où des gens de [[Kurene|Kurēnē]] étaient venus porter l'annonce (*Actes* 11:20).
 
 Le **qāhāl**, l'assemblée des disciples, y a des **nəvīʾīm**, qui portent la parole d'**ʾĔlohīm**, et des hommes qui enseignent. Loukios est le troisième des cinq noms, avec [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 13:1).
 

@@ -26,7 +26,7 @@ Le narrateur ne commente pas. Il note : *wə-ʾén qōl wə-ʾén ʿonèh* — =
 
 ==Il le remplace par la honte.== Des fils de la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]] portaient le titre dans leur nom : *ʾÈshbāʿal*, *Məřīv-baʿal* (*1 Chroniques* 8:33-34). Le texte de *Shəmūʾél* les écrit *ʾĪsh-boshèth* et [[Mefivoshet|Məfīvoshèth]] (*2 Samuel* 2:8 ; 4:4) : *boshèth* (בֹּשֶׁת), ==la honte==, là où était le Maître. [[Gidʿōn]], appelé *Yəřubbaʿal*, y devient *Yəřubbèshèth* (*2 Samuel* 11:21). Et [[Yirmeyahu|Yiřməyāhū]] met les deux mots en parallèle : des autels « pour la honte », des autels « pour le Baʿal » (*Jérémie* 11:13).
 
-==Et il le met au pluriel.== *Ha-Bəʿālīm*, les Baʿal (*Juges* 2:11) : le titre que chaque lieu donnait à son maître — Baʿal-Pəʿōř, Baʿal-Bəřīth, [[Baʿal-Zevuv|Baʿal Zəvūv]] à [[ʿÈqřōn]]. Un nom de personne, en hébreu, ne prend ni article ni pluriel ; celui-ci a les deux. Il se comporte comme *ha-mèlèkh*, « le roi » : ==c'est un rang==, et non quelqu'un.
+==Et il le met au pluriel.== *Ha-Bəʿālīm*, les Baʿal (*Juges* 2:11) : le titre que chaque lieu donnait à son maître — Baʿal-[[Peʿor|Pəʿōř]], Baʿal-Bəřīth, [[Baʿal-Zevuv|Baʿal Zəvūv]] à [[ʿÈqřōn]]. Un nom de personne, en hébreu, ne prend ni article ni pluriel ; celui-ci a les deux. Il se comporte comme *ha-mèlèkh*, « le roi » : ==c'est un rang==, et non quelqu'un.
 
 ## Voir aussi
 

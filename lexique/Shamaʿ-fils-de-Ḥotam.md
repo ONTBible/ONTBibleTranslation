@@ -13,7 +13,7 @@
 
 ## Deux frères dans la troupe
 
-Shāmāʿ et [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]] sont « *les fils de [[Ḥotam-de-ʿAroʿer|Ḥōthām]], l'homme de ʿĂřoʿéř* » (*1 Chroniques* 11:44). Le nom de leur ville était connu de [[Dawid|Dāwid]]. Après une victoire, il a envoyé une part du butin aux gens d'une ʿĂřoʿéř, parmi ceux qui l'avaient aidé (*1 Samuel* 30:26-28). On ne sait pas si c'est la même ville : plusieurs portaient ce nom.
+Shāmāʿ et [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]] sont « *les fils de [[Ḥotam-de-ʿAroʿer|Ḥōthām]], l'homme de [[ʿAroʿer|ʿĂřoʿéř]]* » (*1 Chroniques* 11:44). Le nom de leur ville était connu de [[Dawid|Dāwid]]. Après une victoire, il a envoyé une part du butin aux gens d'une [[ʿAroʿer|ʿĂřoʿéř]], parmi ceux qui l'avaient aidé (*1 Samuel* 30:26-28). On ne sait pas si c'est la même ville : plusieurs portaient ce nom.
 
 Un des deux frères a un nom qui parle d'écouter. L'autre a un nom qu'on ne comprend plus.
 

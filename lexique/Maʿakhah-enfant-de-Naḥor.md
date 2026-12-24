@@ -16,7 +16,7 @@
 
 Avec Maʿăkhāh se termine la liste des enfants de [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. Sa mère est [[Reʾumah|Řəʾūmāh]], la concubine (*Genèse* 22:24). On compte d'habitude Maʿăkhāh parmi les fils, mais le verset ne dit ni « fils » ni « fille ».
 
-Un peuple porte aussi ce nom, les Maʿăkhāthī, voisins du pays de [[Bashan|Bāshān]] (*Deutéronome* 3:14). Le texte ne dit pas s'ils descendent de cet enfant de [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
+Un peuple porte aussi ce nom, les [[Maʿakhah-royaume-arameen|Maʿăkhāthī]], voisins du pays de [[Bashan|Bāshān]] (*Deutéronome* 3:14). Le texte ne dit pas s'ils descendent de cet enfant de [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
 
 ## Voir aussi
 

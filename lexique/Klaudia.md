@@ -6,7 +6,7 @@
 
 ## Le **Shém**
 
-(*Klaudia* / Κλαυδία). C'est un nom latin, le féminin de Klaudios, nom d'une grande famille de Rōmē. On ne sait pas ce qu'il veut dire.
+(*Klaudia* / Κλαυδία). C'est un nom latin, le féminin de Klaudios, nom d'une grande famille de [[Rome|Rōmē]]. On ne sait pas ce qu'il veut dire.
 
 ## La seule femme nommée
 

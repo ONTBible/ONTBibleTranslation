@@ -13,7 +13,7 @@
 
 ## Venus de la butte du sel
 
-Des voyageurs arrivent de cinq endroits du pays de [[Bavel|Bāvèl]], comme Tél Mèlaḥ, « la butte du sel ». On leur demande de quelle famille ils viennent. Ils ne peuvent pas dire « *s'ils sont de [[Yisraʾel|Yisřāʾél]]* » (*Esdras* 2:59). Les fils de Dəlāyāh sont les premiers nommés, avant ceux de [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] et de [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. Les trois familles font 652 personnes (*Esdras* 2:60), ou 642 (*Néhémie* 7:62). Elles rentrent quand même avec les autres.
+Des voyageurs arrivent de cinq endroits du pays de [[Bavel|Bāvèl]], comme [[Tel-Melaḥ|Tél Mèlaḥ]], « la butte du sel ». On leur demande de quelle famille ils viennent. Ils ne peuvent pas dire « *s'ils sont de [[Yisraʾel|Yisřāʾél]]* » (*Esdras* 2:59). Les fils de Dəlāyāh sont les premiers nommés, avant ceux de [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] et de [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. Les trois familles font 652 personnes (*Esdras* 2:60), ou 642 (*Néhémie* 7:62). Elles rentrent quand même avec les autres.
 
 ## Le même nom
 

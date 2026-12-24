@@ -19,9 +19,9 @@ Il est le troisième fils de [[Dāwid]], né à [[Ḥèvřōn]]. Le texte dit qu
 
 Sa sœur [[Tamar-fille-de-Dawid|Tāmāř]] est violée par leur demi-frère [[ʾAmnon-fils-de-Dawid|ʾAmnōn]]. ʾAvshālōm ne lui dit rien, « *ni **řaʿ** ni **tōv*** » (*2 Samuel* 13:22) — les deux bouts nommés pour dire : rien du tout. Il attend deux ans.
 
-Puis vient la fête de la tonte, celle où un troupeau rend sa laine. ʾAvshālōm a des tondeurs à Baʿal-Ḥātsōř, il y invite tous les fils du **mèlèkh**, et [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] y meurt (*2 Samuel* 13:23-29). Le meurtre a lieu ==au milieu d'une fête de tonte== — le verbe est **gāzaz**.
+Puis vient la fête de la tonte, celle où un troupeau rend sa laine. ʾAvshālōm a des tondeurs à [[Baʿal-Ḥatsor|Baʿal-Ḥātsōř]], il y invite tous les fils du **mèlèkh**, et [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] y meurt (*2 Samuel* 13:23-29). Le meurtre a lieu ==au milieu d'une fête de tonte== — le verbe est **gāzaz**.
 
-Il fuit trois ans à Gəshūř. Une femme de [[Teqoaʿ|Təqōaʿ]], envoyée par [[Yōʾāv]], obtient son retour. Alors il s'assied chaque matin près de la porte. À tout homme qui vient au **mèlèkh** pour un **mishpāt**, il dit qu'il lui donnerait raison, s'il était juge. « *Et ʾAvshālōm vola le **lév** des hommes de [[Yisraʾel|Yisřāʾél]]* » (*2 Samuel* 15:6).
+Il fuit trois ans à [[Geshur|Gəshūř]]. Une femme de [[Teqoaʿ|Təqōaʿ]], envoyée par [[Yōʾāv]], obtient son retour. Alors il s'assied chaque matin près de la porte. À tout homme qui vient au **mèlèkh** pour un **mishpāt**, il dit qu'il lui donnerait raison, s'il était juge. « *Et ʾAvshālōm vola le **lév** des hommes de [[Yisraʾel|Yisřāʾél]]* » (*2 Samuel* 15:6).
 
 La révolte éclate à [[Ḥevron|Ḥèvřōn]]. [[Dāwid]] quitte la ville à pied, la tête couverte, en pleurant, par la montée des Oliviers (*2 Samuel* 15:30).
 

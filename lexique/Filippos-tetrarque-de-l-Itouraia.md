@@ -12,7 +12,7 @@
 
 ## Le frère d'à côté
 
-L'an quinze de [[Tiberios]], le pays est partagé. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] tient le [[Galil|Gālīl]]. Son frère Filippos est tétrarque, petit prince sous l'autorité de Rōmē, « *du pays d'Itouraia et de Trakhōnitis* » (*Luc* 3:1). Ces terres sont à l'orient du [[Yarden|Yařdén]], vers le septentrion.
+L'an quinze de [[Tiberios]], le pays est partagé. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] tient le [[Galil|Gālīl]]. Son frère Filippos est tétrarque, petit prince sous l'autorité de [[Rome|Rōmē]], « *du pays d'Itouraia et de [[Trakhonitis|Trakhōnitis]]* » (*Luc* 3:1). Ces terres sont à l'orient du [[Yarden|Yařdén]], vers le septentrion.
 
 Un autre verset parle d'un [[Filippos-premier-mari-de-Herodias|Filippos]], frère d'[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] lui aussi : [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] lui a pris [[Herodias|Hērōdias]], sa **ʾishshāh** (*Matthieu* 14:3). Le texte ne dit pas si c'est celui-ci ou un second frère du même nom.
 

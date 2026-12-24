@@ -16,7 +16,7 @@
 
 C'est le sommet le plus haut du pays, à plus de deux mille huit cents mètres. Il se dresse au septentrion, au bout de la chaîne qui fait face au [[Levanon|Ləvānōn]], de l'autre côté de la vallée. ==La neige y blanchit la crête== une grande partie de l'année, et on la voit de très loin.
 
-Le texte en fait ==la borne du septentrion== : la conquête va « *du torrent de l'ʾAřnōn jusqu'au mont Ḥèřmōn* » (*Josué* 12:1). Et il en fait une source de vie : « *comme la rosée du Ḥèřmōn qui descend sur les montagnes de* [[Tsiyyōn]] », dit le psaume (*Psaumes* 133:3) — l'eau de la plus haute montagne, portée jusqu'au lieu où **YHWH** donne la bénédiction.
+Le texte en fait ==la borne du septentrion== : la conquête va « *du torrent de l'[[ʾArnon|ʾAřnōn]] jusqu'au mont Ḥèřmōn* » (*Josué* 12:1). Et il en fait une source de vie : « *comme la rosée du Ḥèřmōn qui descend sur les montagnes de* [[Tsiyyōn]] », dit le psaume (*Psaumes* 133:3) — l'eau de la plus haute montagne, portée jusqu'au lieu où **YHWH** donne la bénédiction.
 
 ## Ce qu'en fait le livre de Ḥănōkh
 

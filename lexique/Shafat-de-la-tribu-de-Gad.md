@@ -15,7 +15,7 @@
 
 Shāfāt est le dernier des quatre hommes placés à la tête de [[Gad-fils-de-Yaʿaqov|Gād]]. Son nom est suivi de deux mots : « *en [[Bashan|Bāshān]]* » (*1 Chroniques* 5:12). Ces mots disent où vivait Shāfāt, ou bien les quatre chefs ensemble. L'hébreu permet les deux.
 
-La tribu occupait ce pays jusqu'à Salkhāh, une ville au bord du désert (*1 Chroniques* 5:11). Un autre [[Shafat-pere-d-ʾElishaʿ|Shāfāt]] est bien plus connu : c'est le père du **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]].
+La tribu occupait ce pays jusqu'à [[Salkhah|Salkhāh]], une ville au bord du désert (*1 Chroniques* 5:11). Un autre [[Shafat-pere-d-ʾElishaʿ|Shāfāt]] est bien plus connu : c'est le père du **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]].
 
 ## Le même nom
 

@@ -13,7 +13,7 @@
 
 ## Un nom raccourci
 
-Patrobas est le quatrième de cinq hommes que [[Shaʾul-de-Tarsos|Shāʾūl]] salue ensemble à Rōmē (*Romains* 16:14). Son voisin [[Hermas]] porte lui aussi un nom en « -as ». En grec, c'est souvent ainsi qu'on raccourcissait un nom, comme on dit « Alex » pour Alexandre.
+Patrobas est le quatrième de cinq hommes que [[Shaʾul-de-Tarsos|Shāʾūl]] salue ensemble à [[Rome|Rōmē]] (*Romains* 16:14). Son voisin [[Hermas]] porte lui aussi un nom en « -as ». En grec, c'est souvent ainsi qu'on raccourcissait un nom, comme on dit « Alex » pour Alexandre.
 
 Ils étaient avec d'autres frères, que la lettre salue sans les nommer. On ne sait rien d'autre de Patrobas.
 

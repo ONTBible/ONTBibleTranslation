@@ -15,7 +15,7 @@
 
 Shoméř n'est connu que par [[Yehozavad-fils-de-Shomer|Yəhōzāvād]], l'un des deux serviteurs qui ont tué le **mèlèkh** [[Yoʾash|Yōʾāsh]]. Le livre des *Rois* l'appelle « fils de Shoméř » (*2 Rois* 12:22 (12:21)). Le nom a une forme d'homme, et on pense au père.
 
-*2 Chroniques* 24:26 raconte le même meurtre et dit « *fils de Shimřīth, la [[Moʾav|Mōʾāvīth]]* ». Shimřīth est une femme de [[Moʾav|Mōʾāv]], et son nom vient du même verbe, « garder ». Les deux livres nomment peut-être deux parents différents. Il se peut aussi que ce soit une seule personne, dont le nom a été écrit de deux façons.
+*2 Chroniques* 24:26 raconte le même meurtre et dit « *fils de [[Shimrit|Shimřīth]], la [[Moʾav|Mōʾāvīth]]* ». [[Shimrit|Shimřīth]] est une femme de [[Moʾav|Mōʾāv]], et son nom vient du même verbe, « garder ». Les deux livres nomment peut-être deux parents différents. Il se peut aussi que ce soit une seule personne, dont le nom a été écrit de deux façons.
 
 ## Voir aussi
 

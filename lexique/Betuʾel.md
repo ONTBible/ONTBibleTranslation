@@ -27,7 +27,7 @@ Ensuite, on ne le voit plus. Les cadeaux vont au frère et à la mère (*Genèse
 
 ## Une maison où l'on revient
 
-Une génération plus tard, [[Yitsḥaq|Yitsḥāq]] envoie son fils [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] à Paddan [[ʾAram|ʾĂřām]], « *à la maison de Bəthūʾél, père de ta mère* » (*Genèse* 28:2). Il doit y trouver une **ʾishshāh** parmi les filles de [[Lavan|Lāvān]].
+Une génération plus tard, [[Yitsḥaq|Yitsḥāq]] envoie son fils [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] à [[Paddan-ʾAram|Paddan ʾĂřām]], « *à la maison de Bəthūʾél, père de ta mère* » (*Genèse* 28:2). Il doit y trouver une **ʾishshāh** parmi les filles de [[Lavan|Lāvān]].
 
 ## Voir aussi
 

@@ -20,7 +20,7 @@ Le sens de tous les jours est celui qu'on attend : l'homme de qui l'on naît. Il
 On le donne aussi à des hommes qui n'ont engendré personne de la maison :
 
 - celui qui protège : « *J'étais un* ʾāv *pour les pauvres* » (Job 29:16) ;
-- celui qu'on consulte : un homme engage un jeune Léwī et lui dit : « *Sois pour moi un* ʾāv *et un* **kohén** » (Juges 17:10). Le verset suivant ajoute que ce « père » était traité comme un fils de la maison ;
+- celui qu'on consulte : un homme engage un jeune [[Lewi|Léwī]] et lui dit : « *Sois pour moi un* ʾāv *et un* **kohén** » (Juges 17:10). Le verset suivant ajoute que ce « père » était traité comme un fils de la maison ;
 - celui qui conduit : [[Yosef-fils-de-Yaʿaqov|Yōséf]] dit à ses frères que Dieu a fait de lui « *un* ʾāv *pour* [[Parʿoh|Pařʿoh]] » (Genèse 45:8).
 
 ## Père d'une multitude

@@ -29,7 +29,7 @@ Gilʿād est aussi ==le pays du baume==, le *tsŏřī* (*tsŏřī* / צֳרִי)
 
 ## Ceux qui en viennent
 
-Trois hommes, au moins, viennent de ce pays d'au-delà du fleuve. [[Yiftaḥ|Yiftāḥ]] le Gilʿādī, fils d'une *zōnāh*, chassé par ses frères et rappelé par les anciens de Gilʿād (*Juges* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] de Gilʿād, qui exerce la fonction de **shofét** (*Juges* 10:3). Et [[ʾÉliyyāhū]] le Tishbī, ==un des résidents de Gilʿād== — *toshāv*, celui qui habite un lieu sans y avoir de terre —, qui se dresse devant [[ʾAḥʾāv]] sans que le récit l'ait présenté (*1 Rois* 17:1).
+Trois hommes, au moins, viennent de ce pays d'au-delà du fleuve. [[Yiftaḥ|Yiftāḥ]] le Gilʿādī, fils d'une *zōnāh*, chassé par ses frères et rappelé par les anciens de Gilʿād (*Juges* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] de Gilʿād, qui exerce la fonction de **shofét** (*Juges* 10:3). Et [[ʾÉliyyāhū]] le [[Tishbi|Tishbī]], ==un des résidents de Gilʿād== — *toshāv*, celui qui habite un lieu sans y avoir de terre —, qui se dresse devant [[ʾAḥʾāv]] sans que le récit l'ait présenté (*1 Rois* 17:1).
 
 ## Voir aussi
 

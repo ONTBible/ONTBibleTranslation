@@ -14,7 +14,7 @@
 
 ## Loin, près du fleuve
 
-Bəʿōř est le père de [[Bilʿam|Bilʿām]], l'homme que [[Balaq|Bālāq]] fait venir pour maudire [[Yisraʾel|Yisřāʾél]]. La famille habite Pəthōř, au bord du grand fleuve, en ʾĂřam Nahăřayim (*Nombres* 22:5 ; *Deutéronome* 23:5 (23:4)). C'est un long voyage jusqu'à [[Moʾav|Mōʾāv]].
+Bəʿōř est le père de [[Bilʿam|Bilʿām]], l'homme que [[Balaq|Bālāq]] fait venir pour maudire [[Yisraʾel|Yisřāʾél]]. La famille habite [[Petor|Pəthōř]], au bord du grand fleuve, en [[ʾAram-Naharayim|ʾĂřam Nahăřayim]] (*Nombres* 22:5 ; *Deutéronome* 23:5 (23:4)). C'est un long voyage jusqu'à [[Moʾav|Mōʾāv]].
 
 Le père n'agit jamais dans le récit. On ne sait pas s'il faisait le même métier que son fils.
 

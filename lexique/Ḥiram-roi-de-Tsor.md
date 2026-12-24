@@ -26,13 +26,13 @@
 
 ## Vingt villes qui ne plaisent pas
 
-Les travaux ont duré vingt ans. [[Shelomoh|Shəlomoh]] donne à Ḥīřām vingt villes de la région du [[Galil|Gālīl]]. Ḥīřām vient les voir, et il est déçu : « *Qu'est-ce que ces villes que tu m'as données, mon frère ?* » (*1 Rois* 9:13). « Mon frère » est la manière dont deux rois alliés se parlent. Le pays en garde un surnom, Kāvūl.
+Les travaux ont duré vingt ans. [[Shelomoh|Shəlomoh]] donne à Ḥīřām vingt villes de la région du [[Galil|Gālīl]]. Ḥīřām vient les voir, et il est déçu : « *Qu'est-ce que ces villes que tu m'as données, mon frère ?* » (*1 Rois* 9:13). « Mon frère » est la manière dont deux rois alliés se parlent. Le pays en garde un surnom, [[Kavul|Kāvūl]].
 
 *2 Chroniques* 8:2 parle au contraire de villes que Ḥūřām a données à [[Shelomoh|Shəlomoh]]. Les a-t-il rendues ? Le texte ne fait pas le lien.
 
 ## Les bateaux
 
-Les gens de [[Tsor|Tsoř]] connaissent la mer. Ḥīřām envoie ses marins avec ceux de [[Shelomoh|Shəlomoh]], qui a construit des navires sur la mer de Sūf. Ils vont jusqu'à [[ʾOfir|ʾŌfīř]], un pays lointain qu'on ne sait plus situer, et en rapportent de l'or (*1 Rois* 9:28). D'autres voyages ramènent du bois précieux, des pierres, de l'argent, de l'ivoire et des singes.
+Les gens de [[Tsor|Tsoř]] connaissent la mer. Ḥīřām envoie ses marins avec ceux de [[Shelomoh|Shəlomoh]], qui a construit des navires sur la mer de [[Suf|Sūf]]. Ils vont jusqu'à [[ʾOfir|ʾŌfīř]], un pays lointain qu'on ne sait plus situer, et en rapportent de l'or (*1 Rois* 9:28). D'autres voyages ramènent du bois précieux, des pierres, de l'argent, de l'ivoire et des singes.
 
 ## Un autre homme du même nom
 

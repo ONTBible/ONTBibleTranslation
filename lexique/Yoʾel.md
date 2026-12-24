@@ -14,7 +14,7 @@ C'est le nom d'[[ʾÉliyyāhū]] ==à l'envers==. Lui dit *ʾÉliyyāhū*, mon *
 
 ## Un nom très porté
 
-Le texte hébreu l'écrit pour ==une douzaine d'hommes au moins==, presque tous dans les listes des *Chroniques*, d'*ʿÈzřāʾ* et de *Nəḥèmyāh* : des [[Lewi|Ləwiyyim]], des chefs de famille, un guerrier de [[Dāwid]]. Le premier qu'on rencontre est ==le fils aîné de [[Shemuʾel|Shəmūʾél]]==, établi juge à Bəʾéř-Shèvaʿ avec son frère, et qui ==prend des présents et fait plier le droit== (*1 Samuel* 8:2-3). C'est à cause de lui et de son frère que le peuple demande un roi.
+Le texte hébreu l'écrit pour ==une douzaine d'hommes au moins==, presque tous dans les listes des *Chroniques*, d'*ʿÈzřāʾ* et de *Nəḥèmyāh* : des [[Lewi|Ləwiyyim]], des chefs de famille, un guerrier de [[Dāwid]]. Le premier qu'on rencontre est ==le fils aîné de [[Shemuʾel|Shəmūʾél]]==, établi juge à [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]] avec son frère, et qui ==prend des présents et fait plier le droit== (*1 Samuel* 8:2-3). C'est à cause de lui et de son frère que le peuple demande un roi.
 
 Celui dont on parle ici est ==le **nāvīʾ**==, fils de [[Petuʾel|Pəthūʾél]] (*Joël* 1:1).
 

@@ -12,7 +12,7 @@
 
 ## Le père de plusieurs chefs
 
-ʿŌfay vient de Nətofāh, un bourg proche de [[Beit-Leḥem|Béth Lèḥèm]]. Ses fils commandent des hommes armés restés dans la campagne après la chute de [[Yerushalayim|Yəřūshālayim]]. Ils viennent à Mitspāh voir le gouverneur [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] (*Jérémie* 40:8).
+ʿŌfay vient de [[Netofah|Nətofāh]], un bourg proche de [[Beit-Leḥem|Béth Lèḥèm]]. Ses fils commandent des hommes armés restés dans la campagne après la chute de [[Yerushalayim|Yəřūshālayim]]. Ils viennent à [[Mitspah|Mitspāh]] voir le gouverneur [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] (*Jérémie* 40:8).
 
 Le texte ne dit ni leurs noms, ni combien ils étaient. *2 Rois* 25:23 raconte la même visite sans parler de ʿŌfay.
 

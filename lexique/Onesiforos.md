@@ -13,7 +13,7 @@
 
 ## Il a cherché, il a trouvé
 
-Être l'ami d'un prisonnier pouvait être dangereux. Onēsiforos vient pourtant à Rōmē, une ville immense, et cherche où l'on a enfermé [[Shaʾul-de-Tarsos|Shāʾūl]]. « *Il m'a cherché avec ardeur, et il m'a trouvé* » (*2 Timothée* 1:17). Il est revenu souvent, et n'a pas eu honte de sa chaîne.
+Être l'ami d'un prisonnier pouvait être dangereux. Onēsiforos vient pourtant à [[Rome|Rōmē]], une ville immense, et cherche où l'on a enfermé [[Shaʾul-de-Tarsos|Shāʾūl]]. « *Il m'a cherché avec ardeur, et il m'a trouvé* » (*2 Timothée* 1:17). Il est revenu souvent, et n'a pas eu honte de sa chaîne.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] demande pour sa maison le **ḥèsèd** du Seigneur, sa bonté fidèle (*2 Timothée* 1:16). À la fin, il salue encore « *la maison d'Onēsiforos* », mais pas lui (*2 Timothée* 4:19). Était-il mort, ou en voyage ? On ne le sait pas.
 

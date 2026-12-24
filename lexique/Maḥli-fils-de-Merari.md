@@ -24,7 +24,7 @@ La maison d'[[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] s'arrête là. Un chap
 
 ## Un homme avisé, au bord d'une rivière
 
-Des siècles passent encore. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ramène un groupe de [[Bavel|Bāvèl]] à [[Yerushalayim|Yəřūshālayim]]. Il campe au bord de la rivière ʾAhăwāʾ, compte ses gens, et s'aperçoit qu'il n'a personne de la tribu de [[Lewi|Léwī]] pour servir dans la maison d'**ʾĔlohīm**.
+Des siècles passent encore. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ramène un groupe de [[Bavel|Bāvèl]] à [[Yerushalayim|Yəřūshālayim]]. Il campe au bord de la rivière [[ʾAhawaʾ|ʾAhăwāʾ]], compte ses gens, et s'aperçoit qu'il n'a personne de la tribu de [[Lewi|Léwī]] pour servir dans la maison d'**ʾĔlohīm**.
 
 Il envoie chercher du monde. On lui amène « *un homme avisé, des fils de Maḥlī* » : [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]], avec ses fils et ses frères, dix-huit personnes (*Esdras* 8:18). ==Le nom de Maḥlī sert encore, après l'exil, à dire d'où vient un homme.==
 

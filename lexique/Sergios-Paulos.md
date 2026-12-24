@@ -14,7 +14,7 @@
 
 ## Le gouverneur de Kupros
 
-Sergios Paulos gouverne l'île de Kupros au nom de Rōmē. C'est « *un homme intelligent* » (*Actes* 13:7). Il fait venir [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]], car il veut entendre la parole d'**ʾĔlohīm**.
+Sergios Paulos gouverne l'île de Kupros au nom de [[Rome|Rōmē]]. C'est « *un homme intelligent* » (*Actes* 13:7). Il fait venir [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]], car il veut entendre la parole d'**ʾĔlohīm**.
 
 Un magicien de son entourage essaie de l'en empêcher. [[Shaʾul-de-Tarsos|Shāʾūl]] lui répond, et l'homme devient aveugle. Le gouverneur voit la scène et donne sa confiance au Seigneur, très frappé par cet enseignement (*Actes* 13:12).
 

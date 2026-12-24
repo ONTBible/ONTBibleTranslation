@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Ḥūshay* / חוּשַׁי). On ne sait pas avec certitude ce que ce nom veut dire. Ḥūshay est un ʾAřkī, d'un clan dont le territoire touche celui de [[Bet-ʾEl|Béth-ʾÉl]] (*Josué* 16:2).
+(*Ḥūshay* / חוּשַׁי). On ne sait pas avec certitude ce que ce nom veut dire. Ḥūshay est un [[ʾArki|ʾAřkī]], d'un clan dont le territoire touche celui de [[Bet-ʾEl|Béth-ʾÉl]] (*Josué* 16:2).
 
 ## La tunique déchirée
 

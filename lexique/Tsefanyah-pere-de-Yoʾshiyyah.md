@@ -15,9 +15,9 @@
 
 ## Un père et deux noms de fils
 
-Tsəfanyāh n'est là que pour dire de qui l'on parle. La première fois, il est le père de [[Yoʾshiyyah|Yoʾshiyyāh]], chez qui l'on reçoit l'or venu de [[Bavel|Bāvèl]] (*Zacharie* 6:10). La seconde fois, il est le père de Ḥén, l'un des quatre dont le temple gardera le souvenir (*Zacharie* 6:14).
+Tsəfanyāh n'est là que pour dire de qui l'on parle. La première fois, il est le père de [[Yoʾshiyyah|Yoʾshiyyāh]], chez qui l'on reçoit l'or venu de [[Bavel|Bāvèl]] (*Zacharie* 6:10). La seconde fois, il est le père de [[Yoʾshiyyah|Ḥén]], l'un des quatre dont le temple gardera le souvenir (*Zacharie* 6:14).
 
-[[Yoʾshiyyah|Yoʾshiyyāh]] et Ḥén sont peut-être le même homme. Sinon, Tsəfanyāh avait deux fils à [[Yerushalayim|Yəřūshālayim]]. Rien ne dit s'il vivait encore.
+[[Yoʾshiyyah|Yoʾshiyyāh]] et [[Yoʾshiyyah|Ḥén]] sont peut-être le même homme. Sinon, Tsəfanyāh avait deux fils à [[Yerushalayim|Yəřūshālayim]]. Rien ne dit s'il vivait encore.
 
 ## Voir aussi
 

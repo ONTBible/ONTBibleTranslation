@@ -13,7 +13,7 @@
 
 ## L'autre moitié de Qəʿīlāh
 
-Bawway est le **sař**, le chef, d'une moitié du district de Qəʿīlāh. [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]] commande l'autre. Les deux moitiés réparent la muraille de [[Yerushalayim|Yəřūshālayim]] côte à côte (*Néhémie* 3:17-18).
+Bawway est le **sař**, le chef, d'une moitié du district de [[Qeʿilah|Qəʿīlāh]]. [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]] commande l'autre. Les deux moitiés réparent la muraille de [[Yerushalayim|Yəřūshālayim]] côte à côte (*Néhémie* 3:17-18).
 
 Six versets plus loin, [[Binnuy-fils-de-Ḥenadad|Binnūy]], fils de [[Ḥenadad-pere-de-Binnuy|Ḥénādād]] lui aussi, répare « *un second morceau* » (*Néhémie* 3:24). En hébreu, les deux noms se ressemblent. C'est peut-être le même homme, dont le nom a été mal recopié, ou bien deux frères.
 

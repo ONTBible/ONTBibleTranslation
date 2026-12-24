@@ -19,7 +19,7 @@ On ne connaît ʾĂḥīlūd que par ses fils. [[Yehoshafat-fils-d-ʾAḥilud|Y�
 
 ## Un second fils ?
 
-[[Shelomoh|Shəlomoh]] partage le pays entre douze responsables. Chacun doit nourrir la maison du **mèlèkh** un mois par an. L'un d'eux est [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]], « *fils d'ʾĂḥīlūd* » lui aussi. Il a la charge de Taʿnakh, de [[Megiddo|Məgiddō]] et de toute la région de Béth Shəʾān (*1 Rois* 4:12).
+[[Shelomoh|Shəlomoh]] partage le pays entre douze responsables. Chacun doit nourrir la maison du **mèlèkh** un mois par an. L'un d'eux est [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]], « *fils d'ʾĂḥīlūd* » lui aussi. Il a la charge de [[Taʿnakh]], de [[Megiddo|Məgiddō]] et de toute la région de [[Bet-Sheʾan|Béth Shəʾān]] (*1 Rois* 4:12).
 
 Est-ce le même père ? C'est probable, car les deux noms se lisent à quelques lignes l'un de l'autre. Le texte ne le dit pourtant pas.
 

@@ -16,7 +16,7 @@
 
 Depuis trois jours, le groupe de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] attend au bord de l'eau, sur le chemin de [[Yerushalayim|Yəřūshālayim]]. Il lui manque des [[Lewi|Ləwiyyim]], les hommes de la tribu de [[Lewi|Léwī]] qui servent au sanctuaire. Aucun n'est venu.
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] appelle onze hommes, et ʾĔlīʿèzèř en premier (*Esdras* 8:16). Il leur dit mot pour mot ce qu'ils devront demander à [[ʾIddo|ʾIddō]], le chef d'un lieu nommé Kāsifyāʾ. Ils reviendront avec une quarantaine de [[Lewi|Ləwiyyim]] et deux cent vingt serviteurs du sanctuaire.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] appelle onze hommes, et ʾĔlīʿèzèř en premier (*Esdras* 8:16). Il leur dit mot pour mot ce qu'ils devront demander à [[ʾIddo|ʾIddō]], le chef d'un lieu nommé [[Kasifyaʾ|Kāsifyāʾ]]. Ils reviendront avec une quarantaine de [[Lewi|Ləwiyyim]] et deux cent vingt serviteurs du sanctuaire.
 
 ## Le même nom
 

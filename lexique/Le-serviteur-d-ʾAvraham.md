@@ -10,7 +10,7 @@ Le serviteur pense tout de suite à ce qui peut rater : « *Peut-être que la 
 
 ## Au puits, le soir
 
-Il part avec dix chameaux chargés de bonnes choses, jusqu'à ʾĂřam Nahăřayim, à la ville de [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. Il fait plier les genoux aux chameaux près du puits, à l'heure où les femmes viennent puiser.
+Il part avec dix chameaux chargés de bonnes choses, jusqu'à [[ʾAram-Naharayim|ʾĂřam Nahăřayim]], à la ville de [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. Il fait plier les genoux aux chameaux près du puits, à l'heure où les femmes viennent puiser.
 
 Là, il parle à **YHWH** et lui demande un signe. Il dira à une jeune fille : penche ta cruche. Celle qui répondra « *Bois, et je ferai boire aussi tes chameaux* », ce sera elle. « *Par elle je saurai que tu as agi avec **ḥèsèd** envers mon maître* » (*Genèse* 24:14). Le **ḥèsèd**, c'est la fidélité de quelqu'un qui tient à toi et qui le montre en agissant.
 

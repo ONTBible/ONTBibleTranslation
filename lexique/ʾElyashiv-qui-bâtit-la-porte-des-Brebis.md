@@ -16,7 +16,7 @@
 
 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] a décidé les habitants de [[Yerushalayim|Yəřūshālayim]] à relever la muraille. Le livre fait alors le tour du chantier, porte après porte, et nomme ceux qui bâtissent. Le premier est ʾÈlyāshīv, le **kohén gādōl**, chef de tous les **kohănīm**.
 
-Il se lève avec les siens, et ils bâtissent la porte des Brebis. Ils la consacrent, puis ils posent ses battants (*Néhémie* 3:1). Ils continuent jusqu'à deux tours, celle de Méʾāh et celle de Ḥănanʾél.
+Il se lève avec les siens, et ils bâtissent la porte des Brebis. Ils la consacrent, puis ils posent ses battants (*Néhémie* 3:1). Ils continuent jusqu'à deux tours, celle de Méʾāh et celle de [[Ḥananʾel|Ḥănanʾél]].
 
 ## Une longue maison
 

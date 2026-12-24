@@ -14,7 +14,7 @@
 
 Yōvāv est le deuxième **mèlèkh**, le deuxième roi d'[[ʾEdom|ʾĔdōm]]. Il prend la place de [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], qui vient de mourir (*Genèse* 36:33).
 
-Il est « *fils de [[Zeraḥ-pere-de-Yovav|Zèřaḥ]], de Botsřāh* ». Cette ville restera l'une des grandes places du pays. Quand [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] annonce le feu sur [[ʾEdom|ʾĔdōm]], c'est elle qu'il nomme : le feu mangera « *les palais de Botsřāh* » (*Amos* 1:12).
+Il est « *fils de [[Zeraḥ-pere-de-Yovav|Zèřaḥ]], de [[Botsrah|Botsřāh]]* ». Cette ville restera l'une des grandes places du pays. Quand [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] annonce le feu sur [[ʾEdom|ʾĔdōm]], c'est elle qu'il nomme : le feu mangera « *les palais de [[Botsrah|Botsřāh]]* » (*Amos* 1:12).
 
 ## Un petit-fils de Řəʿūʾél ?
 

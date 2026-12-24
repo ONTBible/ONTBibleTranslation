@@ -39,7 +39,7 @@ Rentré en [[Kenaʿan|Kənaʿan]], le père le compte parmi ses pertes, avec les
 
 Regarde ce que devient la tribu qui sort de lui. Elle reçoit sa part ==à l'intérieur de celle de [[Yehudah|Yəhūdāh]]==, parce que le lot de [[Yehudah|Yəhūdāh]] était trop grand pour lui (*Josué* 19:1, 9) ; et quand [[Yehudah|Yəhūdāh]] monte combattre, il dit à Shimʿōn ==son frère== : « *monte avec moi dans mon lot* » (*Juges* 1:3).
 
-Les nombres vont dans le même sens. Au premier dénombrement du désert, la tribu compte cinquante-neuf mille trois cents hommes (*Nombres* 1:23) ; au second, vingt-deux mille deux cents (26:14). Entre les deux il y a Pəʿōř, et l'homme qui fait entrer une Midyanite dans le camp est un chef de maison de Shimʿōn (25:14). Le texte ne relie pas ce chiffre à cet homme.
+Les nombres vont dans le même sens. Au premier dénombrement du désert, la tribu compte cinquante-neuf mille trois cents hommes (*Nombres* 1:23) ; au second, vingt-deux mille deux cents (26:14). Entre les deux il y a [[Peʿor|Pəʿōř]], et l'homme qui fait entrer une Midyanite dans le camp est un chef de maison de Shimʿōn (25:14). Le texte ne relie pas ce chiffre à cet homme.
 
 Quand [[Moshèh]] dote les tribus avant de mourir, ==il ne nomme pas Shimʿōn== (*Deutéronome* 33) — lui qui, quelques chapitres plus tôt, l'avait placé parmi ceux qui se tiendraient sur le mont Gerizim pour doter le peuple (27:12). Et le **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]], dans la terre qu'il voit partagée de nouveau entre les tribus, lui rend ==une bande entière==, d'orient en occident, et une porte qui porte son nom, au midi de la ville (*Ézéchiel* 48:24-25, 33).
 

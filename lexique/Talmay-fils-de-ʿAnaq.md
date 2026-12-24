@@ -18,7 +18,7 @@ On le voit d'abord à [[Ḥevron|Ḥèvřōn]], quand les explorateurs de [[Mosh
 
 Des années plus tard, le peuple entre dans le pays. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] a donné [[Ḥevron|Ḥèvřōn]] à [[Kalev|Kālév]], qui la prend et en chasse Talmay et ses deux frères (*Josué* 15:14). Le livre des *Juges* rapporte aussi cette défaite (*Juges* 1:10).
 
-Un autre [[Talmay-roi-de-Geshur|Talmay]] sera **mèlèkh** à Gəshūř, au temps de [[Dawid|Dāwid]]. Sa fille sera la mère d'[[ʾAvshalom|ʾAvshālōm]] (*2 Samuel* 3:3).
+Un autre [[Talmay-roi-de-Geshur|Talmay]] sera **mèlèkh** à [[Geshur|Gəshūř]], au temps de [[Dawid|Dāwid]]. Sa fille sera la mère d'[[ʾAvshalom|ʾAvshālōm]] (*2 Samuel* 3:3).
 
 ## Voir aussi
 

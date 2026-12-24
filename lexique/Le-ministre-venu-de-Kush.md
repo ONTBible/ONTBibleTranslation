@@ -2,7 +2,7 @@
 
 ## Un haut responsable sur la route
 
-Il vient de [[Koush|Kūsh]], le pays au midi de [[Mitsrayim|Mitsřayim]]. Il a la charge de tout le trésor de la Kandakē, la **malkāh** de [[Koush|Kūsh]], la reine. Le texte dit aussi qu'il est eunuque : on l'a privé de pouvoir engendrer, comme souvent ceux qui servaient une reine. Il ne donne pas son nom.
+Il vient de [[Koush|Kūsh]], le pays au midi de [[Mitsrayim|Mitsřayim]]. Il a la charge de tout le trésor de la [[Kandake|Kandakē]], la **malkāh** de [[Koush|Kūsh]], la reine. Le texte dit aussi qu'il est eunuque : on l'a privé de pouvoir engendrer, comme souvent ceux qui servaient une reine. Il ne donne pas son nom.
 
 Il est monté à [[Yerushalayim|Yəřūshālayim]] pour se prosterner devant **ʾĔlohīm**. Il en revient, assis sur son char, sur la route de [[ʿAzzah|ʿAzzāh]]. Il lit à haute voix le livre du **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] (*Actes* 8:28).
 

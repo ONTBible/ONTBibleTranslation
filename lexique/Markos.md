@@ -19,7 +19,7 @@
 
 ## Il fait demi-tour
 
-[[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] prennent la mer pour porter l'annonce. Markos les aide (*Actes* 13:5). Ils traversent l'île de Kupros, puis débarquent sur le continent, à Pergē. Là, Markos les quitte et rentre à [[Yerushalayim|Yəřūshālayim]] (*Actes* 13:13). Le texte ne dit pas pourquoi.
+[[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] prennent la mer pour porter l'annonce. Markos les aide (*Actes* 13:5). Ils traversent l'île de Kupros, puis débarquent sur le continent, à [[Perge|Pergē]]. Là, Markos les quitte et rentre à [[Yerushalayim|Yəřūshālayim]] (*Actes* 13:13). Le texte ne dit pas pourquoi.
 
 ## Deux amis se séparent à cause de lui
 

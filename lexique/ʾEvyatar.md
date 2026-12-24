@@ -23,7 +23,7 @@
 
 En fuyant, ʾÈvyāthāř a emporté un éphod, un objet du sanctuaire. [[Dawid|Dāwid]] le fait apporter quand il veut interroger **YHWH**.
 
-À Qəʿīlāh, [[Dawid|Dāwid]] demande si les habitants vont le livrer à [[Shaʾul-fils-de-Qish|Shāʾūl]]. La réponse est oui, et il part à temps (*1 Samuel* 23:9-13). À Tsīqəlag, des pillards ont brûlé la ville et emmené les familles. [[Dawid|Dāwid]] demande s'il faut les poursuivre. La réponse est encore oui, et tous les captifs sont repris (*1 Samuel* 30:7-19).
+À [[Qeʿilah|Qəʿīlāh]], [[Dawid|Dāwid]] demande si les habitants vont le livrer à [[Shaʾul-fils-de-Qish|Shāʾūl]]. La réponse est oui, et il part à temps (*1 Samuel* 23:9-13). À [[Tsiqlag|Tsīqəlag]], des pillards ont brûlé la ville et emmené les familles. [[Dawid|Dāwid]] demande s'il faut les poursuivre. La réponse est encore oui, et tous les captifs sont repris (*1 Samuel* 30:7-19).
 
 ## Les oreilles du mèlèkh
 

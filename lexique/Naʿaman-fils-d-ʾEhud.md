@@ -15,7 +15,7 @@
 
 Ce nom est ancien dans la tribu de [[Binyamin|Binyāmin]]. Il est déjà celui d'[[Naʿaman-fils-de-Binyamin|un fils]] de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] lui-même (*Genèse* 46:21). Trois versets avant notre homme, la même liste nomme [[Naʿaman-fils-de-Belaʿ|un autre Naʿămān]], parmi les fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Chroniques* 8:4).
 
-Celui-ci vient en tête des trois hommes liés au départ de Gèvaʿ vers [[Manaḥat|Mānāḥath]] (*1 Chroniques* 8:7). Hors de [[Binyamin|Binyāmin]], le nom est surtout connu par [[Naʿaman|un chef de l'armée d'ʾĂřām]] (*2 Rois* 5:1).
+Celui-ci vient en tête des trois hommes liés au départ de [[Gevaʿ|Gèvaʿ]] vers [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]] (*1 Chroniques* 8:7). Hors de [[Binyamin|Binyāmin]], le nom est surtout connu par [[Naʿaman|un chef de l'armée d'ʾĂřām]] (*2 Rois* 5:1).
 
 ## Voir aussi
 

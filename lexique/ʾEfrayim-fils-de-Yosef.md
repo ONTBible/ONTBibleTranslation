@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*ʾÈfřayim* / אֶפְרַיִם) — de *pāřāh* (*pāřāh* / פָּרָה), ==porter du fruit==. C'est [[Yosef-fils-de-Yaʿaqov|Yōséf]] qui le donne, en [[Mitsřayim]], à son second fils. Il est vice-roi d'un pays étranger, marié à la fille d'un **kohén** d'ʾŌn. Et il dit : « *car dans le pays de mon **ʿŏnī**, **ʾĔlohīm** m'a rendu fécond* » — *kī-hifřanī ʾĔlohīm bə-ʾèřèts ʿonyī* (כִּי־הִפְרַנִי אֱלֹהִים בְּאֶרֶץ עָנְיִי), Genèse 41:52.
+(*ʾÈfřayim* / אֶפְרַיִם) — de *pāřāh* (*pāřāh* / פָּרָה), ==porter du fruit==. C'est [[Yosef-fils-de-Yaʿaqov|Yōséf]] qui le donne, en [[Mitsřayim]], à son second fils. Il est vice-roi d'un pays étranger, marié à la fille d'un **kohén** d'[[ʾOn-ville-de-Mitsrayim|ʾŌn]]. Et il dit : « *car dans le pays de mon **ʿŏnī**, **ʾĔlohīm** m'a rendu fécond* » — *kī-hifřanī ʾĔlohīm bə-ʾèřèts ʿonyī* (כִּי־הִפְרַנִי אֱלֹהִים בְּאֶרֶץ עָנְיִי), Genèse 41:52.
 
 ==La fécondité, et la courbure dans la même phrase.== Il ne dit pas que la courbure est finie : il dit que le fruit est venu ==dans le pays où il a été courbé==.
 
@@ -26,7 +26,7 @@ Et il les dote : « *c'est par toi que [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾé
 
 Le texte le suit au-delà de cette scène. [[Yosef-fils-de-Yaʿaqov|Yōséf]] voit encore ==les fils de la troisième génération== d'ʾÈfřayim (Genèse 50:23). Et les Chroniques gardent de lui un deuil. Des fils d'ʾÈfřayim descendent prendre le bétail des hommes de [[Gat|Gath]], et ceux-ci les tuent. « *Et ʾÈfřayim leur père fut en deuil des jours nombreux, et ses frères vinrent pour le* **nāḥam**er » (*wa-yāvoʾū ʾèḥāw lə-naḥămō* / וַיָּבֹאוּ אֶחָיו לְנַחֲמוֹ), 1 Chroniques 7:22.
 
-Puis il va vers sa femme, un fils naît, et il le nomme [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], « *car c'est dans le* **řaʿ** *que sa maison était* » (*kī və-řāʿāh hāyəthāh bə-véthō* / כִּי בְרָעָה הָיְתָה בְּבֵיתוֹ), 1 Chroniques 7:23. ==Celui qui avait été nommé du fruit nomme son fils du malheur.== Et sa fille, [[Sheʾerah|Shèʾĕřāh]], bâtit les deux Béth-Ḥōřōn, celle d'en bas et celle d'en haut (1 Chroniques 7:24).
+Puis il va vers sa femme, un fils naît, et il le nomme [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], « *car c'est dans le* **řaʿ** *que sa maison était* » (*kī və-řāʿāh hāyəthāh bə-véthō* / כִּי בְרָעָה הָיְתָה בְּבֵיתוֹ), 1 Chroniques 7:23. ==Celui qui avait été nommé du fruit nomme son fils du malheur.== Et sa fille, [[Sheʾerah|Shèʾĕřāh]], bâtit les deux [[Bet-Ḥoron|Béth-Ḥōřōn]], celle d'en bas et celle d'en haut (1 Chroniques 7:24).
 
 ## Voir aussi
 

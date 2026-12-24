@@ -16,7 +16,7 @@
 
 « *Et Shimʿī eut seize fils et six filles* » (*1 Chroniques* 4:27). C'est le seul détail que cette liste donne sur un homme de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. S'il est noté, c'est qu'il étonnait. La phrase continue : « *mais ses frères n'eurent pas beaucoup de fils* ».
 
-La tribu entière est restée petite. Elle ne s'est pas multipliée « *autant que les fils de [[Yehudah|Yəhūdāh]]* », ses voisins. Elle habitait des villes du midi, autour de Bəʾéř Shèvaʿ (*1 Chroniques* 4:28).
+La tribu entière est restée petite. Elle ne s'est pas multipliée « *autant que les fils de [[Yehudah|Yəhūdāh]]* », ses voisins. Elle habitait des villes du midi, autour de [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]] (*1 Chroniques* 4:28).
 
 Le père de Shimʿī est [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]].
 

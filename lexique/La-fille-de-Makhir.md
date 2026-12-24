@@ -8,7 +8,7 @@ Le livre ne dit pas comment elle s'appelle. Il la nomme par son père, « *la f
 
 ## Les villes de son petit-fils
 
-[[Seguv-fils-de-Ḥetsron|Səgūv]] a un fils, [[Yaʾir-fils-de-Seguv|Yāʾīř]]. Celui-ci possède vingt-trois villes au pays de [[Gilʿad|Gilʿād]], à l'orient du [[Yarden|Yařdén]]. Puis Gəshūř et [[ʾAram|ʾĂřām]], deux voisins du septentrion, prennent ses villages, et soixante villes en tout (*1 Chroniques* 2:22-23).
+[[Seguv-fils-de-Ḥetsron|Səgūv]] a un fils, [[Yaʾir-fils-de-Seguv|Yāʾīř]]. Celui-ci possède vingt-trois villes au pays de [[Gilʿad|Gilʿād]], à l'orient du [[Yarden|Yařdén]]. Puis [[Geshur|Gəshūř]] et [[ʾAram|ʾĂřām]], deux voisins du septentrion, prennent ses villages, et soixante villes en tout (*1 Chroniques* 2:22-23).
 
 [[Gilʿad-fils-de-Makhir|Gilʿād]] est aussi le nom du frère de cette femme. Son petit-fils a donc ses villes dans le pays qui porte le nom de sa famille à elle. Le livre finit ainsi : « *tous ceux-là sont les fils de [[Makhir-fils-de-Menashsheh|Mākhīř]]* » (*1 Chroniques* 2:23). Or, par son grand-père [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], [[Yaʾir-fils-de-Seguv|Yāʾīř]] descend de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Il est peut-être compté chez [[Makhir-fils-de-Menashsheh|Mākhīř]] à cause d'elle. Le texte ne l'explique pas.
 

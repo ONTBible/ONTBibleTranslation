@@ -27,7 +27,7 @@ Les **nəvīʾīm** y voient l'assurance d'un peuple qui ne craint rien. ==Les v
 
 Un siège l'affame au temps d'[[ʾĔlīshāʿ]]. Une tête d'âne s'y vend quatre-vingts pièces d'argent. Le **nāvīʾ** annonce que demain, ==à la porte de Shoməřōn==, la fleur de farine se vendra un sicle la mesure ; et ce sont quatre hommes atteints de *tsāřaʿath*, assis dehors devant la porte, qui découvrent le camp araméen vide.
 
-Puis le roi d'[[ʾAssur|ʾAshshūř]] monte, assiège la ville trois ans et la prend. [[Yisraʾel|Yisřāʾél]] est emmené en exil : le roi Sargon se vante, dans ses inscriptions, d'en avoir déporté 27 290 habitants. On fait venir à sa place des gens de [[Bāvèl]], de Kūthāh, de [[Ḥamati|Ḥămāth]] et d'ailleurs, et on les installe ==dans les villes de Shoməřōn==. Le texte les décrit d'une phrase : ils craignaient **YHWH** — le verbe de la **yiřʾāh** — ==et servaient leurs propres **ʾĕlohīm**==. C'est là, et une seule fois dans toute la Bible hébraïque, que paraît le mot *ha-Shoməřonīm*, ==les gens de Shoməřōn== (*2 Rois* 17:29).
+Puis le roi d'[[ʾAssur|ʾAshshūř]] monte, assiège la ville trois ans et la prend. [[Yisraʾel|Yisřāʾél]] est emmené en exil : le roi Sargon se vante, dans ses inscriptions, d'en avoir déporté 27 290 habitants. On fait venir à sa place des gens de [[Bāvèl]], de [[Kutah|Kūthāh]], de [[Ḥamat|Ḥămāth]] et d'ailleurs, et on les installe ==dans les villes de Shoməřōn==. Le texte les décrit d'une phrase : ils craignaient **YHWH** — le verbe de la **yiřʾāh** — ==et servaient leurs propres **ʾĕlohīm**==. C'est là, et une seule fois dans toute la Bible hébraïque, que paraît le mot *ha-Shoməřonīm*, ==les gens de Shoməřōn== (*2 Rois* 17:29).
 
 ## Ce que les Bəsōřōth en font
 

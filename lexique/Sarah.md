@@ -29,7 +29,7 @@ Quand l'enfant naît, on l'appelle [[Yitsḥāq]], *il rit*. Et elle rit encore,
 
 Elle meurt à cent vingt-sept ans, à [[Ḥèvřōn]] (*Genèse* 23:1-2). [[ʾAvřāhām]] la pleure. Puis il se lève, et il négocie.
 
-Il est étranger, il n'a pas un coin de terre. On lui offre une grotte pour rien. Il refuse, il pèse quatre cents sicles d'argent devant tout le monde, et le champ de Makhpélāh est à lui. ==Le premier morceau du pays promis qu'il achète, c'est pour l'y coucher, elle.==
+Il est étranger, il n'a pas un coin de terre. On lui offre une grotte pour rien. Il refuse, il pèse quatre cents sicles d'argent devant tout le monde, et le champ de [[Makhpelah|Makhpélāh]] est à lui. ==Le premier morceau du pays promis qu'il achète, c'est pour l'y coucher, elle.==
 
 Longtemps après, un **nāvīʾ** dira aux découragés : « *regardez vers [[ʾAvřāhām]] votre père, et vers Sāřāh qui vous a enfantés* » (*Ésaïe* 51:2).
 

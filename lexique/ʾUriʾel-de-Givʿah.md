@@ -14,7 +14,7 @@
 
 ## Grand-père d'un roi
 
-La mère du **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] s'appelle ici « [[Maʿakhah-mere-d-ʾAviyyah|Mīkhāyāhū]]*, fille d'ʾŪřīʾél, de Givʿāh* » (*2 Chroniques* 13:2). Ailleurs, elle s'appelle [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], fille d'[[ʾAvshalom|ʾAvshālōm]] (*2 Chroniques* 11:20). On explique souvent l'écart ainsi : ʾŪřīʾél aurait épousé une fille d'[[ʾAvshalom|ʾAvshālōm]], et la mère du roi serait la petite-fille de celui-ci. En hébreu, « fille » peut avoir ce sens. Mais aucun verset ne le dit.
+La mère du **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] s'appelle ici « [[Maʿakhah-mere-d-ʾAviyyah|Mīkhāyāhū]]*, fille d'ʾŪřīʾél, de [[Givʿah-de-Binyamin|Givʿāh]]* » (*2 Chroniques* 13:2). Ailleurs, elle s'appelle [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], fille d'[[ʾAvshalom|ʾAvshālōm]] (*2 Chroniques* 11:20). On explique souvent l'écart ainsi : ʾŪřīʾél aurait épousé une fille d'[[ʾAvshalom|ʾAvshālōm]], et la mère du roi serait la petite-fille de celui-ci. En hébreu, « fille » peut avoir ce sens. Mais aucun verset ne le dit.
 
 ## Voir aussi
 

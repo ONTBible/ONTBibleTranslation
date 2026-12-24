@@ -18,9 +18,9 @@ Il a deux porteurs principaux. Le premier est un **nāvīʾ**, [[Yehuʾ-naviʾ-f
 
 ## Ce que le texte en fait
 
-À [[Ḥořév]], [[ʾÉliyyāhū]] reçoit l'ordre de l'oindre roi sur [[Yisřāʾél]]. ==Le texte ne raconte jamais qu'il l'ait fait.== C'est [[ʾĔlīshāʿ]], des années plus tard, qui envoie un jeune homme des fils des **nəvīʾīm**, une fiole d'huile à la main, à Řāmoth [[Gilʿād]].
+À [[Ḥořév]], [[ʾÉliyyāhū]] reçoit l'ordre de l'oindre roi sur [[Yisřāʾél]]. ==Le texte ne raconte jamais qu'il l'ait fait.== C'est [[ʾĔlīshāʿ]], des années plus tard, qui envoie un jeune homme des fils des **nəvīʾīm**, une fiole d'huile à la main, à [[Ramot-Gilʿad|Řāmoth]] [[Gilʿād]].
 
-Le jeune homme le prend à part dans une chambre au fond d'une chambre, verse l'huile sur sa tête, prononce la parole, ouvre la porte ==et s'enfuit==. Dehors, les officiers demandent : « *Pourquoi ce fou est-il venu te voir ?* » Il le leur dit. Ils étendent leurs manteaux sous ses pieds, sur les marches nues, sonnent du *shōfāř* : « *Yéhūʾ est roi !* » Et le guetteur de Yizřəʿèʾl le reconnaît de loin, à sa façon de mener : ==il conduit comme un fou==. L'hébreu dit *bə-shiggāʿōn*, « avec folie ». C'est la même racine que *ha-məshuggāʿ*, « le fou », que les officiers avaient jeté à l'envoyé d'[[ʾElishaʿ|ʾĔlīshāʿ]] (*2 Rois* 9:11, 20).
+Le jeune homme le prend à part dans une chambre au fond d'une chambre, verse l'huile sur sa tête, prononce la parole, ouvre la porte ==et s'enfuit==. Dehors, les officiers demandent : « *Pourquoi ce fou est-il venu te voir ?* » Il le leur dit. Ils étendent leurs manteaux sous ses pieds, sur les marches nues, sonnent du *shōfāř* : « *Yéhūʾ est roi !* » Et le guetteur de [[Yizreʿeʾl|Yizřəʿèʾl]] le reconnaît de loin, à sa façon de mener : ==il conduit comme un fou==. L'hébreu dit *bə-shiggāʿōn*, « avec folie ». C'est la même racine que *ha-məshuggāʿ*, « le fou », que les officiers avaient jeté à l'envoyé d'[[ʾElishaʿ|ʾĔlīshāʿ]] (*2 Rois* 9:11, 20).
 
 Il avait déjà entendu la parole qu'il va accomplir. Jeune homme, il chevauchait derrière [[ʾAḥʾāv]], à côté d'un autre officier, le jour où **YHWH** prononça contre lui le jugement de la vigne de [[Navot|Nāvōth]]. ==Il s'en souvient tout haut==, au moment de jeter un corps dans ce champ.
 
@@ -34,7 +34,7 @@ Il rassemble enfin les serviteurs de [[Baʿal]] par une ruse : « [[ʾAḥʾav|
 
 Il a détruit [[Baʿal]] de [[Yisraʾel|Yisřāʾél]]. Il n'a pas touché aux veaux d'or de [[Yarovʿam|Yāřovʿām]], à [[Bet-ʾEl|Béth-ʾÉl]] et à [[Dān]], et il ==n'a pas pris garde de marcher dans la *tōřāh* de **YHWH** de tout son **lév**==.
 
-**YHWH** lui promet quatre générations sur le trône, ==parce qu'il a bien fait== ce qui était droit à ses yeux (*2 Rois* 10:30). Et un siècle plus tard, par [[Hōshéaʿ]] : ==je ferai rendre compte du sang de Yizřəʿèʾl à la maison de Yéhūʾ== (*Osée* 1:4). Les deux paroles portent sur le même sang. Le texte ne les accorde pas, et l'ONT ne les accorde pas à sa place.
+**YHWH** lui promet quatre générations sur le trône, ==parce qu'il a bien fait== ce qui était droit à ses yeux (*2 Rois* 10:30). Et un siècle plus tard, par [[Hōshéaʿ]] : ==je ferai rendre compte du sang de [[Yizreʿeʾl|Yizřəʿèʾl]] à la maison de Yéhūʾ== (*Osée* 1:4). Les deux paroles portent sur le même sang. Le texte ne les accorde pas, et l'ONT ne les accorde pas à sa place.
 
 Les voisins ont gardé une image de ce règne. Sur l'Obélisque noir du roi d'[[ʾAssur|ʾAshshūř]] Shalmaneser III, un homme est ==à genoux, le front contre terre==, et l'on apporte un tribut derrière lui. C'est Yéhūʾ, ou son envoyé. L'inscription le nomme *Yaʾua, fils de Ḫumri*, c'est-à-dire de [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] : le nom de la maison même qu'il venait d'abattre. Quelques savants y lisent plutôt un autre roi, [[Yoram-fils-de-ʾAḥʾav|Yōřām]].
 

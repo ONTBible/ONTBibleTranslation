@@ -13,7 +13,7 @@
 
 ## Le mot qui revient partout
 
-*ʿÉzèř*, « secours », « aide » : tout le chapitre est bâti sur ce mot. Ceux qui viennent à Tsīqəlag « *aident au combat* » (*1 Chroniques* 12:1). Leur chef s'appelle [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], « mon frère est secours ». [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél]] porte le même verbe. Et bientôt, un homme dira à [[Dawid|Dāwid]] : « *ton Dieu t'aide* » (*1 Chroniques* 12:19 (12:18)).
+*ʿÉzèř*, « secours », « aide » : tout le chapitre est bâti sur ce mot. Ceux qui viennent à [[Tsiqlag|Tsīqəlag]] « *aident au combat* » (*1 Chroniques* 12:1). Leur chef s'appelle [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], « mon frère est secours ». [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél]] porte le même verbe. Et bientôt, un homme dira à [[Dawid|Dāwid]] : « *ton Dieu t'aide* » (*1 Chroniques* 12:19 (12:18)).
 
 Yōʿèzèř est l'un des cinq [[Qoraḥ|Qořḥīm]] de la troupe (*1 Chroniques* 12:7 (12:6)). Son nom dit d'où vient l'aide.
 

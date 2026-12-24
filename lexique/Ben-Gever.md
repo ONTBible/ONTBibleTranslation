@@ -15,7 +15,7 @@
 
 ## Soixante villes fortifiées
 
-Bèn-Gèvèř est le sixième intendant de [[Shelomoh|Shəlomoh]]. Il se tient à Řāmoth [[Gilʿad|Gilʿād]], de l'autre côté du [[Yarden|Yařdén]]. Il a les villages de [[Yaʾir-fils-de-Seguv|Yāʾīř]] et la région d'[[ʾArgov|ʾAřgov]], au pays de [[Bashan|Bāshān]] : « *soixante grandes villes, avec muraille et verrou de bronze* » (*1 Rois* 4:13).
+Bèn-Gèvèř est le sixième intendant de [[Shelomoh|Shəlomoh]]. Il se tient à [[Ramot-Gilʿad|Řāmoth Gilʿād]], de l'autre côté du [[Yarden|Yařdén]]. Il a les villages de [[Yaʾir-fils-de-Seguv|Yāʾīř]] et la région d'[[ʾArgov|ʾAřgov]], au pays de [[Bashan|Bāshān]] : « *soixante grandes villes, avec muraille et verrou de bronze* » (*1 Rois* 4:13).
 
 À la fin de la liste, un certain [[Gever-fils-de-ʾUri|Gèvèř]] a lui aussi une charge au pays de [[Gilʿad|Gilʿād]]. Est-ce son père ? Le texte ne le dit pas.
 

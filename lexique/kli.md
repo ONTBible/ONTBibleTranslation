@@ -38,7 +38,7 @@ La matière compte pourtant, et la loi s'en occupe. Un **kəlī** de terre deven
 
 Le mot sert aussi à parler des hommes, et c'est toujours une image. Un roi rejeté est « *un* **kəlī** *dont personne ne veut* » (Jérémie 22:28). Un homme oublié de tous dit : « *je suis comme un* **kəlī** *perdu* » (Psaume 31:13 (31:12)).
 
-La *Bəřīth Ḥădāshāh* reprend l'image en grec, avec le mot *skeuos*. [[Shaʾul-de-Tarsos|Shāʾūl]] de Tarsos y est « *un* skeuos *de choix* », pour porter un nom devant les peuples (Actes 9:15). Et lui-même écrit : « *nous avons ce trésor dans des* skeuos *d'argile* » (2 Corinthiens 4:7).
+La *Bəřīth Ḥădāshāh* reprend l'image en grec, avec le mot *skeuos*. [[Shaʾul-de-Tarsos|Shāʾūl]] de [[Tarsos]] y est « *un* skeuos *de choix* », pour porter un nom devant les peuples (Actes 9:15). Et lui-même écrit : « *nous avons ce trésor dans des* skeuos *d'argile* » (2 Corinthiens 4:7).
 
 ## Un kəlī pour entendre, un kəlī pour voir
 

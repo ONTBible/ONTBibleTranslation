@@ -17,7 +17,7 @@
 
 [[Yerushalayim|Yəřūshālayim]] est brûlée, le **mèlèkh** est prisonnier, beaucoup de gens sont partis pour [[Bavel|Bāvèl]]. Il reste des pauvres, des paysans, des petites troupes cachées dans la campagne. [[Nevukhadnettsar|Nəvūkhadnètstsař]] leur donne un responsable : Gədalyāhū (*2 Rois* 25:22).
 
-Il s'installe à Mitspāh. [[Yirmeyahu|Yiřməyāhū]], le **nāvīʾ**, vient vivre auprès de lui. Son père [[ʾAḥiqam|ʾĂḥīqām]] avait autrefois sauvé la vie de [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 26:24).
+Il s'installe à [[Mitspah|Mitspāh]]. [[Yirmeyahu|Yiřməyāhū]], le **nāvīʾ**, vient vivre auprès de lui. Son père [[ʾAḥiqam|ʾĂḥīqām]] avait autrefois sauvé la vie de [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 26:24).
 
 ## Un été de récoltes
 

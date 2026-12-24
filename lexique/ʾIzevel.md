@@ -31,7 +31,7 @@ Puis vient [[Yéhūʾ]]. Elle l'apprend, se fard les yeux, pare sa tête, et se 
 
 « Qui est avec moi ? » demande [[Yehuʾ|Yéhūʾ]]. Deux ou trois eunuques se penchent. « Jetez-la. » Il entre manger et boire, puis se ravise : enterrez-la, ==c'est une fille de roi==. On ne trouve plus que le crâne, les pieds et les paumes des mains.
 
-Le récit se ferme sur son nom. Son corps sera comme du fumier sur le champ de Yizřəʿèʾl, ==en sorte qu'on ne puisse plus dire : c'est ʾĪzèvèl==. Un **shém** qui ne peut plus se poser sur rien.
+Le récit se ferme sur son nom. Son corps sera comme du fumier sur le champ de [[Yizreʿeʾl|Yizřəʿèʾl]], ==en sorte qu'on ne puisse plus dire : c'est ʾĪzèvèl==. Un **shém** qui ne peut plus se poser sur rien.
 
 Dans le *Maḥăzéh Yōḥānān*, le nom revient comme une figure. Dans la ville de *Thuateira*, ==une femme se dit *profētis*== — en hébreu *nəvīʾāh*, **nāvīʾ** au féminin. Elle égare les serviteurs, et le texte l'appelle ʾĪzèvèl (*Apocalypse* 2:20).
 

@@ -14,7 +14,7 @@
 
 ## Promise à celui qui prendra la ville
 
-[[Kalev|Kālév]] a reçu [[Ḥevron|Ḥèvřōn]]. Il lui reste à prendre Qiřyath Séfèř, une ville des collines. Il fait une promesse : « *Celui qui frappera Qiřyath Séfèř et la prendra, je lui donnerai ma fille ʿAkhsāh pour femme* » (*Josué* 15:16).
+[[Kalev|Kālév]] a reçu [[Ḥevron|Ḥèvřōn]]. Il lui reste à prendre [[Devir-ville-de-Yehudah|Qiřyath Séfèř]], une ville des collines. Il fait une promesse : « *Celui qui frappera Qiřyath Séfèř et la prendra, je lui donnerai ma fille ʿAkhsāh pour femme* » (*Josué* 15:16).
 
 [[ʿOtniʾel|ʿOthnīʾél]] prend la ville. ʿAkhsāh devient sa **ʾishshāh**, sa femme. Jusque-là, elle n'a rien dit.
 

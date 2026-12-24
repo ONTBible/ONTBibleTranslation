@@ -27,7 +27,7 @@ Le tribut remis, il renvoie les porteurs, puis fait demi-tour. Seul avec le roi,
 
 Dans la montagne d'[[ʾEfrayim|ʾÈfřayim]], il sonne du shofar. Les hommes descendent derrière lui et tiennent les passages du fleuve. Personne de [[Moʾav|Mōʾāv]] ne traverse. Le pays est tranquille quatre-vingts ans (*Juges* 3:30).
 
-*1 Chroniques* 8:6 nomme un chef de famille de [[Binyamin|Binyāmin]] dont le nom s'écrit presque pareil, ʾÉḥūd. C'est peut-être lui, mais rien ne le prouve.
+*1 Chroniques* 8:6 nomme un chef de famille de [[Binyamin|Binyāmin]] dont le nom s'écrit presque pareil, [[ʾEḥud|ʾÉḥūd]]. C'est peut-être lui, mais rien ne le prouve.
 
 ## Voir aussi
 

@@ -17,7 +17,7 @@
 
 Trois hommes de ce nom rejoignent [[Dawid|Dāwid]] pendant sa fuite. Les deux autres sont des chefs de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], le cinquième et le dixième de leur liste. Celui-ci est de [[Binyamin|Binyāmin]] (*1 Chroniques* 12:5 (12:4)).
 
-Il arrive à Tsīqəlag avec [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél]] et d'autres archers. Aucun des trois n'est le [[Yirmeyahu|Yiřməyāhū]] du livre de *Jérémie*, qui vivra bien plus tard.
+Il arrive à [[Tsiqlag|Tsīqəlag]] avec [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél]] et d'autres archers. Aucun des trois n'est le [[Yirmeyahu|Yiřməyāhū]] du livre de *Jérémie*, qui vivra bien plus tard.
 
 ## Le même nom
 

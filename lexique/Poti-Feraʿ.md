@@ -13,7 +13,7 @@
 
 ## Le kohén d'ʾŌn
 
-Pōtī-Fèřaʿ est **kohén** : il sert dans un sanctuaire, à ʾŌn, une ville de [[Mitsrayim|Mitsřayim]]. Le mot est celui que la Bible emploie aussi pour ceux qui servent **YHWH**. Elle ne dit pas ici quel dieu il servait.
+Pōtī-Fèřaʿ est **kohén** : il sert dans un sanctuaire, à [[ʾOn-ville-de-Mitsrayim|ʾŌn]], une ville de [[Mitsrayim|Mitsřayim]]. Le mot est celui que la Bible emploie aussi pour ceux qui servent **YHWH**. Elle ne dit pas ici quel dieu il servait.
 
 On ne le voit jamais agir. Il est nommé trois fois, toujours pour dire de qui [[ʾAsenat|ʾĀsənath]] est la fille. [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] la donne à [[Yosef-fils-de-Yaʿaqov|Yōséf]] le jour où il lui confie le pays (*Genèse* 41:45).
 

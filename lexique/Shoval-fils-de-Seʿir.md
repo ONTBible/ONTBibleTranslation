@@ -25,7 +25,7 @@ Deux de ces cinq noms changent un peu dans *1 Chroniques* 1:40. [[ʿAlwan|ʿAlw�
 
 ## Un autre Shōvāl
 
-Le nom reparaît dans la tribu de [[Yehudah|Yəhūdāh]] : [[Shoval-fils-de-Ḥur|Shōvāl]], fils de [[Ḥur-de-Yehudah|Ḥūř]], est appelé père de Qiřyath Yəʿāřīm (*1 Chroniques* 2:50). Il vit en [[Yisraʾel|Yisřāʾél]], et rien dans le texte ne le relie au chef ḥořī.
+Le nom reparaît dans la tribu de [[Yehudah|Yəhūdāh]] : [[Shoval-fils-de-Ḥur|Shōvāl]], fils de [[Ḥur-de-Yehudah|Ḥūř]], est appelé père de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Chroniques* 2:50). Il vit en [[Yisraʾel|Yisřāʾél]], et rien dans le texte ne le relie au chef ḥořī.
 
 ## Voir aussi
 

@@ -13,9 +13,9 @@
 
 ## Une ville du midi
 
-[[Shaʿaf-pere-de-Madmannah|Shaʿaf]], un fils de [[Kalev-fils-de-Ḥetsron|Kālév]], est appelé « *père de Madmannāh* » (*1 Chroniques* 2:49). Le nom se retrouve dans la liste des villes données à la tribu de [[Yehudah|Yəhūdāh]]. Il y suit Tsīqəlag, tout au midi du pays (*Josué* 15:31).
+[[Shaʿaf-pere-de-Madmannah|Shaʿaf]], un fils de [[Kalev-fils-de-Ḥetsron|Kālév]], est appelé « *père de Madmannāh* » (*1 Chroniques* 2:49). Le nom se retrouve dans la liste des villes données à la tribu de [[Yehudah|Yəhūdāh]]. Il y suit [[Tsiqlag|Tsīqəlag]], tout au midi du pays (*Josué* 15:31).
 
-Tsīqəlag est la ville où [[Dawid|Dāwid]] habita quand il vivait chez les [[Pelishtim|Pəlishtīm]]. Madmannāh était donc à la limite des terres cultivées, vers le désert. L'homme de la liste et la ville ne font sans doute qu'un : dire « père » était une façon de raconter qui l'avait peuplée.
+[[Tsiqlag|Tsīqəlag]] est la ville où [[Dawid|Dāwid]] habita quand il vivait chez les [[Pelishtim|Pəlishtīm]]. Madmannāh était donc à la limite des terres cultivées, vers le désert. L'homme de la liste et la ville ne font sans doute qu'un : dire « père » était une façon de raconter qui l'avait peuplée.
 
 ## Voir aussi
 

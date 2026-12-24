@@ -18,9 +18,9 @@ Certains se demandent même si c'est une ville. Avec les mêmes consonnes et d'a
 
 ## L'autre Kalnéh
 
-[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] nomme aussi une Kalnéh. Il lance aux gens tranquilles de [[Yisraʾel|Yisřāʾél]] : « *Passez à* Kalnéh *et voyez* » (Amos 6:2). ==Ce n'est probablement pas la même ville.== Il l'aligne avec [[Ḥamati|Ḥămāth]], loin au septentrion, en Syrie.
+[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] nomme aussi une Kalnéh. Il lance aux gens tranquilles de [[Yisraʾel|Yisřāʾél]] : « *Passez à* Kalnéh *et voyez* » (Amos 6:2). ==Ce n'est probablement pas la même ville.== Il l'aligne avec [[Ḥamat|Ḥămāth]], loin au septentrion, en Syrie.
 
-Ésaïe l'appelle *Kalnō*, à côté d'ʾAřpad et de [[Ḥamati|Ḥămāth]] (Ésaïe 10:9). Les textes assyriens connaissent là une *Kullani*, prise par le roi Téglath-Phalasar III en 738 avant notre ère. ==Une ville puissante, tombée d'un coup== : [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] n'a qu'à la montrer du doigt.
+Ésaïe l'appelle *Kalnō*, à côté d'[[ʾArpad|ʾAřpad]] et de [[Ḥamat|Ḥămāth]] (Ésaïe 10:9). Les textes assyriens connaissent là une *Kullani*, prise par le roi Téglath-Phalasar III en 738 avant notre ère. ==Une ville puissante, tombée d'un coup== : [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] n'a qu'à la montrer du doigt.
 
 ## Voir aussi
 

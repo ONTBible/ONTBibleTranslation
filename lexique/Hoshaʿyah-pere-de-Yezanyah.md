@@ -16,7 +16,7 @@
 
 Le gouverneur de [[Yehudah|Yəhūdāh]] vient d'être assassiné. Les chefs et le peuple vont demander à [[Yirmeyahu|Yiřməyāhū]] s'il faut partir. [[Yezanyah|Yəzanyāh]], « *fils de Hōshaʿyāh* », est l'un des deux chefs que l'on nomme (*Jérémie* 42:1).
 
-La réponse ne plaît pas. Celui qui accuse alors [[Yirmeyahu|Yiřməyāhū]] de mentir est « *ʿĂzařyāh fils de Hōshaʿyāh* » (*Jérémie* 43:2). Est-ce le même homme, avec un autre nom, ou un frère ? Le texte ne tranche pas. Il ne raconte rien de Hōshaʿyāh lui-même.
+La réponse ne plaît pas. Celui qui accuse alors [[Yirmeyahu|Yiřməyāhū]] de mentir est « [[ʿAzaryah-fils-de-Hoshaʿyah|ʿĂzařyāh]] *fils de Hōshaʿyāh* » (*Jérémie* 43:2). Est-ce le même homme, avec un autre nom, ou un frère ? Le texte ne tranche pas. Il ne raconte rien de Hōshaʿyāh lui-même.
 
 ## Voir aussi
 

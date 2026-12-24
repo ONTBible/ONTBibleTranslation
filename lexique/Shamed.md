@@ -13,9 +13,9 @@
 
 ## Deux villes dans la plaine
 
-Shāmèd est un fils d'[[ʾElpaʿal|ʾÈlpaʿal]], de la tribu de [[Binyamin|Binyāmin]]. La liste s'arrête sur lui le temps d'une phrase : « *c'est lui qui bâtit ʾŌnō, et Lod et ses villages* » (*1 Chroniques* 8:12).
+Shāmèd est un fils d'[[ʾElpaʿal|ʾÈlpaʿal]], de la tribu de [[Binyamin|Binyāmin]]. La liste s'arrête sur lui le temps d'une phrase : « *c'est lui qui bâtit [[ʾOno|ʾŌnō]], et Lod et ses villages* » (*1 Chroniques* 8:12).
 
-==Ces deux villes vont durer.== Après le retour de [[Bavel|Bāvèl]], on compte ensemble les gens de Lod, de Ḥādīd et de ʾŌnō : ils sont 721 (*Néhémie* 7:37). C'est aussi dans la plaine de ʾŌnō que les ennemis de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] lui donnent rendez-vous, pour lui faire du mal (*Néhémie* 6:2).
+==Ces deux villes vont durer.== Après le retour de [[Bavel|Bāvèl]], on compte ensemble les gens de Lod, de [[Ḥadid|Ḥādīd]] et de [[ʾOno|ʾŌnō]] : ils sont 721 (*Néhémie* 7:37). C'est aussi dans la plaine de [[ʾOno|ʾŌnō]] que les ennemis de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] lui donnent rendez-vous, pour lui faire du mal (*Néhémie* 6:2).
 
 ## Voir aussi
 

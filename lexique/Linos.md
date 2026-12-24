@@ -12,7 +12,7 @@
 
 ## Un salut, et rien d'autre
 
-Linos est le troisième des quatre amis qui saluent [[Timoteos|Timotheos]] à la fin d'une lettre de [[Shaʾul-de-Tarsos|Shāʾūl]], après [[Poudes|Poudēs]] et avant [[Klaudia]] (*2 Timothée* 4:21). [[Shaʾul-de-Tarsos|Shāʾūl]] est alors prisonnier à Rōmē, où Linos habite sans doute.
+Linos est le troisième des quatre amis qui saluent [[Timoteos|Timotheos]] à la fin d'une lettre de [[Shaʾul-de-Tarsos|Shāʾūl]], après [[Poudes|Poudēs]] et avant [[Klaudia]] (*2 Timothée* 4:21). [[Shaʾul-de-Tarsos|Shāʾūl]] est alors prisonnier à [[Rome|Rōmē]], où Linos habite sans doute.
 
 La Bible ne donne de lui que ce salut. Elle ne dit ni son métier, ni sa place parmi les frères, ni ce qu'il est devenu.
 

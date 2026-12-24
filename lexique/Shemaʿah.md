@@ -17,7 +17,7 @@
 
 L'hébreu écrit une chose rare : « *les fils de ha-Shəmāʿāh* », avec l'article, comme si l'on disait « le Shəmāʿāh » (*1 Chroniques* 12:3). En hébreu, un nom de personne n'a presque jamais d'article. C'était peut-être un surnom.
 
-L'homme est de Givʿāh, la ville de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Ses deux fils sont passés chez [[Dawid|Dāwid]]. [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]] commande les archers de [[Binyamin|Binyāmin]], et [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] est à ses côtés.
+L'homme est de [[Givʿah-de-Binyamin|Givʿāh]], la ville de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Ses deux fils sont passés chez [[Dawid|Dāwid]]. [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]] commande les archers de [[Binyamin|Binyāmin]], et [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] est à ses côtés.
 
 ## Voir aussi
 

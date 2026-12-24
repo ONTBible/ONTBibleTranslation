@@ -19,7 +19,7 @@ L'hébreu connaît le *gath* comme ==un lieu où l'on foule== : ses cinq emplois
 
 ## Ce que le corpus en fait
 
-Un domaine ==au mont des Oliviers==, à l'orient de [[Yerushalayim|Yəřūshālayim]], de l'autre côté du torrent du Qidřōn. *Matthieu* et *Marc* disent *khōrion*, une terre, un domaine ; *Jean* dit *kēpos*, un jardin, et ajoute que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'y retrouvait souvent avec les siens (*Jean* 18:1-2).
+Un domaine ==au mont des Oliviers==, à l'orient de [[Yerushalayim|Yəřūshālayim]], de l'autre côté du torrent du [[Qidron|Qidřōn]]. *Matthieu* et *Marc* disent *khōrion*, une terre, un domaine ; *Jean* dit *kēpos*, un jardin, et ajoute que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'y retrouvait souvent avec les siens (*Jean* 18:1-2).
 
 C'est la nuit, après le repas de Pèsaḥ. Il y prend trois d'entre eux un peu plus loin — [[Kéfāʾ]], et les deux fils de [[Zavday]], [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] —, et leur dit : « *ma* **nèfèsh** *est accablée jusqu'à la mort ; restez ici, et veillez.* » Il s'avance, tombe à terre, et prie que, s'il est possible, l'heure passe loin de lui. Il revient : ils dorment. Trois fois. Puis une troupe arrive avec des épées et des bâtons, et celui qui le livre est avec elle (*Marc* 14:32-46).
 
@@ -27,7 +27,7 @@ C'est la nuit, après le repas de Pèsaḥ. Il y prend trois d'entre eux un peu 
 
 ## Le même chemin, mille ans plus tôt
 
-Le *Second livre de Samuel* raconte un roi qui ==a déjà fait ce trajet==. Chassé de sa ville par son propre fils, [[Dāwid]] traverse le torrent du Qidřōn, puis gravit la montée des Oliviers ==en pleurant, la tête couverte, pieds nus== (*2 Samuel* 15:23-30).
+Le *Second livre de Samuel* raconte un roi qui ==a déjà fait ce trajet==. Chassé de sa ville par son propre fils, [[Dāwid]] traverse le torrent du [[Qidron|Qidřōn]], puis gravit la montée des Oliviers ==en pleurant, la tête couverte, pieds nus== (*2 Samuel* 15:23-30).
 
 Les Bəsōřōth ne le rappellent pas. Le chemin, lui, est le même.
 

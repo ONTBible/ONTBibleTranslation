@@ -13,19 +13,19 @@
 
 ## Des villages à son nom
 
-La tribu de [[Menashsheh|Mənashshèh]] est en train de prendre les hauteurs du [[Gilʿad|Gilʿād]], à l'orient du [[Yarden|Yařdén]]. Yāʾīř part de son côté. Il s'empare de plusieurs villages et les appelle Ḥawwoth Yāʾīř, « les villages de Yāʾīř » (*Nombres* 32:41).
+La tribu de [[Menashsheh|Mənashshèh]] est en train de prendre les hauteurs du [[Gilʿad|Gilʿād]], à l'orient du [[Yarden|Yařdén]]. Yāʾīř part de son côté. Il s'empare de plusieurs villages et les appelle [[Ḥawwot-Yaʾir|Ḥawwoth Yāʾīř]], « les villages de Yāʾīř » (*Nombres* 32:41).
 
-*Deutéronome* 3:14 élargit la prise : toute la région d'[[ʾArgov|ʾAřgov]], dans le [[Bashan|Bāshān]], jusqu'à la frontière des Gəshūřī. Le nom y est resté « *jusqu'à ce jour* ».
+*Deutéronome* 3:14 élargit la prise : toute la région d'[[ʾArgov|ʾAřgov]], dans le [[Bashan|Bāshān]], jusqu'à la frontière des [[Geshur|Gəshūřī]]. Le nom y est resté « *jusqu'à ce jour* ».
 
 ## De quelle tribu ?
 
 On l'appelle « fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]] ». Pourtant son père, [[Seguv-fils-de-Ḥetsron|Səgūv]], descend de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. C'est sa grand-mère qui était de [[Menashsheh|Mənashshèh]] : la fille de [[Makhir-fils-de-Menashsheh|Mākhīř]] (*1 Chroniques* 2:21-22). Yāʾīř est donc compté dans la famille de cette femme, là où il a pris sa terre.
 
-*1 Chroniques* lui donne vingt-trois villes. Il ajoute que les gens de Gəshūř et d'[[ʾAram|ʾĂřām]] les ont reprises (*1 Chroniques* 2:23).
+*1 Chroniques* lui donne vingt-trois villes. Il ajoute que les gens de [[Geshur|Gəshūř]] et d'[[ʾAram|ʾĂřām]] les ont reprises (*1 Chroniques* 2:23).
 
 ## Le nom après lui
 
-Sous le **mèlèkh** [[Shelomoh|Shəlomoh]], un intendant, [[Ben-Gever|Bèn-Gèvèř]], a encore la charge de ces villages (*1 Rois* 4:13). Un autre [[Yaʾir-de-Gilʿad|Yāʾīř]], juge en [[Gilʿad|Gilʿād]], a trente fils et trente villes, qu'on appelle aussi Ḥawwoth Yāʾīř (*Juges* 10:4).
+Sous le **mèlèkh** [[Shelomoh|Shəlomoh]], un intendant, [[Ben-Gever|Bèn-Gèvèř]], a encore la charge de ces villages (*1 Rois* 4:13). Un autre [[Yaʾir-de-Gilʿad|Yāʾīř]], juge en [[Gilʿad|Gilʿād]], a trente fils et trente villes, qu'on appelle aussi [[Ḥawwot-Yaʾir|Ḥawwoth Yāʾīř]] (*Juges* 10:4).
 
 ## Voir aussi
 

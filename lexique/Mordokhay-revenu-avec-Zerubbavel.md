@@ -13,7 +13,7 @@
 
 ## Le même que chez ʾÈstéř ?
 
-Un Mořdŏkhay rentre de [[Bavel|Bāvèl]] à [[Yerushalayim|Yəřūshālayim]], parmi les hommes qui conduisent le convoi avec [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2 ; *Néhémie* 7:7). Un autre [[Mordekhai|Mořdŏkhay]] est bien plus célèbre. Il élève sa cousine [[ʾEster|ʾÈstéř]], qui devient reine. Celui-là vit à Shūshan, la ville du roi de [[Paras|Pāřas]], et le livre d'*Esther* ne parle pas d'un retour. Rien dans le texte ne dit que les deux hommes n'en font qu'un.
+Un Mořdŏkhay rentre de [[Bavel|Bāvèl]] à [[Yerushalayim|Yəřūshālayim]], parmi les hommes qui conduisent le convoi avec [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2 ; *Néhémie* 7:7). Un autre [[Mordekhai|Mořdŏkhay]] est bien plus célèbre. Il élève sa cousine [[ʾEster|ʾÈstéř]], qui devient reine. Celui-là vit à [[Shushan|Shūshan]], la ville du roi de [[Paras|Pāřas]], et le livre d'*Esther* ne parle pas d'un retour. Rien dans le texte ne dit que les deux hommes n'en font qu'un.
 
 ## Le même nom
 

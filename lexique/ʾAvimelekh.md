@@ -34,7 +34,7 @@ Alors [[ʾAvřāhām]] prie, et **ʾĔlohīm** ==guérit== ʾĂvīmèlèkh, sa *
 
 ## Ce qui suit
 
-Plus tard, ʾĂvīmèlèkh revient avec [[Pikhol|Pīkhol]], le chef de son armée, et conclut avec [[ʾAvřāhām]] une **bəřīth** au puits de Bəʾéř-Shèvaʿ. Un ʾĂvīmèlèkh de [[Gerar|Gəřāř]] traitera de même avec [[Yitsḥāq]], pour les mêmes puits ; ==le texte ne dit pas si c'est le même homme==.
+Plus tard, ʾĂvīmèlèkh revient avec [[Pikhol|Pīkhol]], le chef de son armée, et conclut avec [[ʾAvřāhām]] une **bəřīth** au puits de [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]]. Un ʾĂvīmèlèkh de [[Gerar|Gəřāř]] traitera de même avec [[Yitsḥāq]], pour les mêmes puits ; ==le texte ne dit pas si c'est le même homme==.
 
 ## L'autre ʾĂvīmèlèkh
 

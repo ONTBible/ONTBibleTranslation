@@ -13,7 +13,7 @@
 
 ## Un village qu'on ne retrouve pas
 
-« *[[ʿEr-fils-de-Shelah|ʿÉř]], père de Lékhāh* » : à côté, un frère est « *père de [[Mareshah-fils-de-Laʿdah|Māřéshāh]]* », et [[Mareshah-fils-de-Laʿdah|Māřéshāh]] est une ville bien connue (*1 Chroniques* 4:21). Lékhāh est donc très probablement un lieu, lui aussi, fondé par la famille de [[Shelah|Shélāh]]. Mais aucun autre texte de la Bible ne le nomme. On ne peut pas le placer sur une carte.
+« *[[ʿEr-fils-de-Shelah|ʿÉř]], père de Lékhāh* » : à côté, un frère est « *père de [[Mareshah-fils-de-Laʿdah|Māřéshāh]]* », et [[Mareshah-ville-de-Yehudah|Māřéshāh]] est une ville bien connue (*1 Chroniques* 4:21). Lékhāh est donc très probablement un lieu, lui aussi, fondé par la famille de [[Shelah|Shélāh]]. Mais aucun autre texte de la Bible ne le nomme. On ne peut pas le placer sur une carte.
 
 ## Voir aussi
 

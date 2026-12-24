@@ -14,11 +14,11 @@
 
 ## Un homme de Bəʾéřōth
 
-Řimmōn habite Bəʾéřōth, ou en est originaire. La ville est comptée dans la tribu de [[Binyamin|Binyāmin]], mais ses premiers habitants étaient d'un autre peuple : ils avaient conclu un accord avec [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], avec ceux de [[Givʿon|Givʿōn]] (*Josué* 9:17). Le récit précise qu'ils se sont enfuis à Gittāyim et qu'ils y vivent en étrangers (*2 Samuel* 4:3).
+Řimmōn habite [[Beʾerot|Bəʾéřōth]], ou en est originaire. La ville est comptée dans la tribu de [[Binyamin|Binyāmin]], mais ses premiers habitants étaient d'un autre peuple : ils avaient conclu un accord avec [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], avec ceux de [[Givʿon|Givʿōn]] (*Josué* 9:17). Le récit précise qu'ils se sont enfuis à [[Gittayim|Gittāyim]] et qu'ils y vivent en étrangers (*2 Samuel* 4:3).
 
 ## Le père de deux meurtriers
 
-Ses fils, [[Baʿanah-fils-de-Rimmon|Baʿănāh]] et [[Rekhav-fils-de-Rimmon|Řékhāv]], tuent [[ʾIsh-Boshet|ʾĪsh-Boshèth]], le fils de [[Shaʾul-fils-de-Qish|Shāʾūl]], pendant son sommeil. [[Dawid|Dāwid]] les fait mettre à mort. En leur parlant, il les appelle « *fils de Řimmōn, de Bəʾéřōth* » (*2 Samuel* 4:9). Le nom du père reste ainsi lié à leur crime. On ne sait pas ce que lui-même en a su.
+Ses fils, [[Baʿanah-fils-de-Rimmon|Baʿănāh]] et [[Rekhav-fils-de-Rimmon|Řékhāv]], tuent [[ʾIsh-Boshet|ʾĪsh-Boshèth]], le fils de [[Shaʾul-fils-de-Qish|Shāʾūl]], pendant son sommeil. [[Dawid|Dāwid]] les fait mettre à mort. En leur parlant, il les appelle « *fils de Řimmōn, de [[Beʾerot|Bəʾéřōth]]* » (*2 Samuel* 4:9). Le nom du père reste ainsi lié à leur crime. On ne sait pas ce que lui-même en a su.
 
 ## Voir aussi
 

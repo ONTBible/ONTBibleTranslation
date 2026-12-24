@@ -23,7 +23,7 @@ D'autres avant lui avaient écrit pour accuser la ville. Lui rapporte à [[Darey
 
 ## L'ordre est retrouvé
 
-Le rouleau est découvert à ʾAḥməthāʾ, au pays de [[Madai|Māday]]. [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] le confirme : que le gouverneur reste à l'écart, et que l'impôt de sa région paie les travaux. ==Tattənay était venu contrôler le chantier ; c'est lui qui doit le financer.== Il le fait avec soin (*Esdras* 6:13).
+Le rouleau est découvert à [[ʾAḥmetaʾ|ʾAḥməthāʾ]], au pays de [[Madai|Māday]]. [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] le confirme : que le gouverneur reste à l'écart, et que l'impôt de sa région paie les travaux. ==Tattənay était venu contrôler le chantier ; c'est lui qui doit le financer.== Il le fait avec soin (*Esdras* 6:13).
 
 ## D'où nous le savons
 

@@ -17,7 +17,7 @@
 
 ## Une reine qui a un nom
 
-Sa ville s'appelle Pāʿū, ou Pāʿī selon le livre. ==Il est le seul des huit dont on nomme la **ʾishshāh**== : [[Mehetavʾel-fille-de-Matred|Məhétavʾél]], fille de [[Matred|Matřéd]] (*Genèse* 36:39). Le texte n'explique pas pourquoi.
+Sa ville s'appelle [[Paʿu|Pāʿū]], ou [[Paʿu|Pāʿī]] selon le livre. ==Il est le seul des huit dont on nomme la **ʾishshāh**== : [[Mehetavʾel-fille-de-Matred|Məhétavʾél]], fille de [[Matred|Matřéd]] (*Genèse* 36:39). Le texte n'explique pas pourquoi.
 
 La *Genèse* raconte la mort des sept autres, et se tait sur la sienne. *1 Chroniques* 1:51 l'ajoute : « *Et Hădad mourut* ». Après lui, la liste ne donne plus de rois, seulement des chefs de familles.
 

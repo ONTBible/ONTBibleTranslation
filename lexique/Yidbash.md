@@ -12,7 +12,7 @@
 
 ## Un frère de ʿÉtām
 
-Yidbāsh est le troisième de trois frères, avec [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]] et [[Yishmaʾ|Yishmāʾ]] (*1 Chroniques* 4:3). Le début du verset est obscur. Il dit mot à mot : « *et ceux-ci, le père de ʿÉtām* ». On comprend que les trois sont fils de l'homme qui a fondé ʿÉtām, ou qu'ils l'ont fondée ensemble. ʿÉtām est une ville de [[Yehudah|Yəhūdāh]]. Plus tard, le roi [[Reḥavʿam|Řəḥavʿām]] l'a entourée de murs (*2 Chroniques* 11:6).
+Yidbāsh est le troisième de trois frères, avec [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]] et [[Yishmaʾ|Yishmāʾ]] (*1 Chroniques* 4:3). Le début du verset est obscur. Il dit mot à mot : « *et ceux-ci, le père de [[ʿEtam|ʿÉtām]]* ». On comprend que les trois sont fils de l'homme qui a fondé [[ʿEtam|ʿÉtām]], ou qu'ils l'ont fondée ensemble. [[ʿEtam|ʿÉtām]] est une ville de [[Yehudah|Yəhūdāh]]. Plus tard, le roi [[Reḥavʿam|Řəḥavʿām]] l'a entourée de murs (*2 Chroniques* 11:6).
 
 ## Voir aussi
 

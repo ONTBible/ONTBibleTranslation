@@ -16,7 +16,7 @@ Un homme marche sur une route. Il s'arrête, il se retourne, il repart dans l'au
 
 Dans la Bible hébraïque, le nom ne dit presque que cela, et il le dit simplement. Il n'a que huit emplois.
 
-- [[Shemuʾel|Shəmūʾél]] fait sa tournée de juge, puis vient « *son retour à Řāmāh, car là était sa maison* » (*1 Samuel* 7:17).
+- [[Shemuʾel|Shəmūʾél]] fait sa tournée de juge, puis vient « *son retour à [[Ramah|Řāmāh]], car là était sa maison* » (*1 Samuel* 7:17).
 - Cinq fois, c'est « *le retour de l'année* », la saison où les rois repartent en guerre (*2 Samuel* 11:1 ; *1 Rois* 20:22).
 - Deux fois, dans *Job*, c'est ==une réponse== : la parole qui revient (*Job* 21:34 et 34:36).
 

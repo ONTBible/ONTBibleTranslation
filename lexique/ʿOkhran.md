@@ -15,7 +15,7 @@
 
 ## Un nom difficile à porter
 
-Le même verbe revient dans une histoire du livre de *Josué*. Un homme, [[ʿAkhan|ʿĀkhān]], a caché du butin sous sa tente. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] lui reproche d'avoir troublé tout [[Yisraʾel|Yisřāʾél]], et le lieu où il meurt s'appelle la vallée de ʿĀkhōř, « le trouble » (*Josué* 7:25-26).
+Le même verbe revient dans une histoire du livre de *Josué*. Un homme, [[ʿAkhan|ʿĀkhān]], a caché du butin sous sa tente. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] lui reproche d'avoir troublé tout [[Yisraʾel|Yisřāʾél]], et le lieu où il meurt s'appelle la vallée de [[ʿEmeq-ʿAkhor|ʿĀkhōř]], « le trouble » (*Josué* 7:25-26).
 
 Rien n'explique pourquoi on avait nommé ʿOkhřān ainsi. Ses parents pensaient peut-être à un malheur du moment, ou à tout autre chose.
 

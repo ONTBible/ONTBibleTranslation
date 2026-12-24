@@ -21,7 +21,7 @@ La liste s'arrête sur une phrase qui explique pourquoi elle ne va pas plus loin
 
 ## Ce qu'il laisse derrière lui
 
-L'autre récit de ces jours-là est plus dur. Les soldats de [[Bavel|Bāvèl]] ont brûlé le temple. Ils arrêtent [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], le premier des **kohănīm**, et l'emmènent à Řivlāh, où se trouve le **mèlèkh** [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Il y est mis à mort (*2 Rois* 25:18-21).
+L'autre récit de ces jours-là est plus dur. Les soldats de [[Bavel|Bāvèl]] ont brûlé le temple. Ils arrêtent [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], le premier des **kohănīm**, et l'emmènent à [[Rivlah|Řivlāh]], où se trouve le **mèlèkh** [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Il y est mis à mort (*2 Rois* 25:18-21).
 
 Le fils prend donc la route de l'exil au moment où son père est tué, ou peu après. Il est d'une famille faite pour servir au temple, et il n'y a plus de temple. Le texte ne dit pas s'il a vu mourir [[Serayah-fils-d-ʿAzaryah|Səřāyāh]]. Il ne dit pas non plus où il a vécu à [[Bavel|Bāvèl]], ni quand il est mort.
 

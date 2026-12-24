@@ -10,7 +10,7 @@ Il est un descendant de [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]], l'an
 
 « *Il insulta [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]* » (*2 Samuel* 21:21). Le récit n'en dit pas plus sur lui. Ses paroles ne sont pas rapportées.
 
-L'homme qui le tue s'appelle Yəhōnāthān, fils de [[Shimʿah-fils-de-Yishay|Shimʿāh]], un frère de [[Dawid|Dāwid]]. C'est donc un neveu du roi. Des années plus tôt, [[Dawid|Dāwid]] avait affronté [[Golyat|Golyāth]], qui était lui aussi de [[Gat|Gath]].
+L'homme qui le tue s'appelle [[Yehonatan-fils-de-Shimʿah|Yəhōnāthān]], fils de [[Shimʿah-fils-de-Yishay|Shimʿāh]], un frère de [[Dawid|Dāwid]]. C'est donc un neveu du roi. Des années plus tôt, [[Dawid|Dāwid]] avait affronté [[Golyat|Golyāth]], qui était lui aussi de [[Gat|Gath]].
 
 Le chapitre finit par un compte : ces quatre-là « *tombèrent par la main de [[Dawid|Dāwid]] et par la main de ses serviteurs* » (*2 Samuel* 21:22). Pour celui-ci, on n'apprend ni sa taille exacte, ni ses armes.
 

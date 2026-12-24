@@ -16,7 +16,7 @@
 
 ## Mère à la cour de Yəřūshālayim
 
-Məshullèmèth est l'**ʾishshāh** de [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], le **mèlèkh** qui a régné le plus longtemps sur [[Yehudah|Yəhūdāh]]. Elle vient de Yotvāh. Son fils [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] règne à vingt-deux ans (*2 Rois* 21:19).
+Məshullèmèth est l'**ʾishshāh** de [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], le **mèlèkh** qui a régné le plus longtemps sur [[Yehudah|Yəhūdāh]]. Elle vient de [[Yotvah|Yotvāh]]. Son fils [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] règne à vingt-deux ans (*2 Rois* 21:19).
 
 Deux ans plus tard, il est assassiné dans sa maison. Le texte ne dit pas si Məshullèmèth vivait encore. *2 Chroniques* 33:21, qui raconte le même règne, ne donne pas son nom.
 

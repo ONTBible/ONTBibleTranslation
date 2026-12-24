@@ -26,7 +26,7 @@ Un jour, il tombe par le treillis de sa chambre haute. Blessé, il envoie des me
 
 Sur la route, un autre envoi les croise. Le **malʾākh** de **YHWH** fait lever [[ʾÉliyyāhū]] : « *Est-ce parce qu'il n'y a pas* d'**ʾĔlohīm** *en [[Yisraʾel|Yisřāʾél]] que vous allez interroger [[Baʿal-Zevuv|Baʿal Zəvūv]] ?* » (1:3) Et pour le roi : « *du lit où tu es monté, tu ne descendras pas : mourir, tu mourras* » (1:4). ==Le même mot, deux fois dans deux versets== : les envoyés du roi vont vers [[ʿEqron|ʿÈqřōn]], l'envoyé de **YHWH** vient vers eux.
 
-Les messagers rentrent sans être allés jusqu'au bout. Le roi demande comment était l'homme. Ils disent : *ʾīsh baʿal séʿāř*, ==un homme « à poils »==, une ceinture de cuir aux reins. L'hébreu ne dit pas si c'est l'homme ou son manteau qui est velu ; la Septante a compris l'homme. Le roi, lui, a compris : « *C'est ʾÉliyyāh, le Tishbī* » (1:8).
+Les messagers rentrent sans être allés jusqu'au bout. Le roi demande comment était l'homme. Ils disent : *ʾīsh baʿal séʿāř*, ==un homme « à poils »==, une ceinture de cuir aux reins. L'hébreu ne dit pas si c'est l'homme ou son manteau qui est velu ; la Septante a compris l'homme. Le roi, lui, a compris : « *C'est ʾÉliyyāh, le [[Tishbi|Tishbī]]* » (1:8).
 
 Il envoie un chef de cinquante pour le faire descendre de sa montagne ; le feu tombe des **shāmayim** (1:10). Un second ; le feu tombe encore (1:12). Le troisième ==s'agenouille== et demande que sa **nèfèsh** soit précieuse à ses yeux (1:13). [[ʾEliyyahu|ʾÉliyyāhū]] descend avec lui, et redit au roi, en face, ce qu'il avait dit sur la route (1:15-16).
 

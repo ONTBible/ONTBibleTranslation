@@ -15,7 +15,7 @@
 
 On ne connaît Shāřāř que par son fils [[ʾAḥiʾam|ʾĂḥīʾām]], l'un des Trente, la troupe d'élite de [[Dawid|Dāwid]] (*2 Samuel* 23:33).
 
-L'autre liste de ces combattants l'appelle *Sākhāř* (*1 Chroniques* 11:35), un mot qui veut dire « salaire ». En hébreu, les deux noms ont trois lettres, et une seule change. C'est donc très probablement le même homme. Les deux listes le disent Hăřāřī, d'une famille qui a donné plusieurs combattants à [[Dawid|Dāwid]].
+L'autre liste de ces combattants l'appelle *Sākhāř* (*1 Chroniques* 11:35), un mot qui veut dire « salaire ». En hébreu, les deux noms ont trois lettres, et une seule change. C'est donc très probablement le même homme. Les deux listes le disent [[Harari|Hăřāřī]], d'une famille qui a donné plusieurs combattants à [[Dawid|Dāwid]].
 
 ## Voir aussi
 

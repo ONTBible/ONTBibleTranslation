@@ -16,7 +16,7 @@ Hérodote raconte que les Scythes les ont chassés de leur pays, au septentrion 
 
 ## Ce que le corpus en fait
 
-Il est le premier fils de [[Yafet|Yèfèth]] (Genèse 10:2). Bien plus tard, *Yəḥèzqéʾl* le range dans l'armée de [[Gog|Gōg]] : « *Gomèř et toutes ses troupes, la maison de* [[Togařmāh]], *au fond du septentrion* » (Ézéchiel 38:6). Quelques lignes plus loin, il les montre tous « *montés sur des chevaux* » (Ézéchiel 38:15). Le peuple de la table est devenu une menace qui descend du septentrion.
+Il est le premier fils de [[Yafet|Yèfèth]] (Genèse 10:2). Bien plus tard, *Yəḥèzqéʾl* le range dans l'armée de [[Gog-du-pays-de-Magog|Gōg]] : « *Gomèř et toutes ses troupes, la maison de* [[Togařmāh]], *au fond du septentrion* » (Ézéchiel 38:6). Quelques lignes plus loin, il les montre tous « *montés sur des chevaux* » (Ézéchiel 38:15). Le peuple de la table est devenu une menace qui descend du septentrion.
 
 Le même **shém** est aussi celui d'une **ʾishshāh** : [[Gomer-fille-de-Divlayim|Gomèř]] fille de [[Divlayim]], que prend *Hōshéaʿ* (Osée 1:3). Rien ne la relie au fils de [[Yafet|Yèfèth]].
 
@@ -26,7 +26,7 @@ Sa maison : [[Yafet|Yèfèth]] son père, [[Noaḥ]] son grand-père ; ses frèr
 
 Ses fils : [[ʾAshkenaz|ʾAshkənaz]], [[Rifat|Řīfath]], [[Togařmāh]].
 
-Où le corpus le reprend : l'assemblée de [[Gog|Gōg]] en *Yəḥèzqéʾl* 38.
+Où le corpus le reprend : l'assemblée de [[Gog-du-pays-de-Magog|Gōg]] en *Yəḥèzqéʾl* 38.
 
 ## Le même nom
 

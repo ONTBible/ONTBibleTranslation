@@ -15,7 +15,7 @@
 
 « *Et ʿÉzèř, père de [[Ḥushah|Ḥūshāh]]* » : le verset n'en dit pas plus (*1 Chroniques* 4:4). [[Ḥushah|Ḥūshāh]] est un lieu de [[Yehudah|Yəhūdāh]]. « Père » veut donc sans doute dire ici celui qui a fondé le village, ou l'ancêtre de ceux qui y vivent.
 
-ʿÉzèř est rangé parmi les fils de [[Ḥur-de-Yehudah|Ḥūř]], qui se rattachent tous à la région de [[Beit-Leḥem|Béth Lèḥèm]]. Son frère [[Penuʾel-pere-de-Gedor|Pənūʾél]] est présenté de la même façon, comme père de [[Gedor|Gədoř]].
+ʿÉzèř est rangé parmi les fils de [[Ḥur-de-Yehudah|Ḥūř]], qui se rattachent tous à la région de [[Beit-Leḥem|Béth Lèḥèm]]. Son frère [[Penuʾel-pere-de-Gedor|Pənūʾél]] est présenté de la même façon, comme père de [[Gedor-ville-de-Yehudah|Gədoř]].
 
 ## Voir aussi
 

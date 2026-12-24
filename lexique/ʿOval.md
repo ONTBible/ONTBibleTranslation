@@ -19,7 +19,7 @@ Lequel des deux comptes est le premier ? Certains pensent que la liste avait dou
 
 On a rapproché ʿŌvāl d'un nom de lieu courant au Yémen, *ʿAbīl*. C'est une supposition.
 
-Il y a, dans le même livre, un autre [[ʿEval|ʿÉvāl]] : un petit-fils de [[Seʿir|Séʿīř]] (*Genèse* 36:23). Et une montagne porte aussi ce nom, en face de Gərizzīm (*Deutéronome* 11:29). Rien ne les relie à lui.
+Il y a, dans le même livre, un autre [[ʿEval|ʿÉvāl]] : un petit-fils de [[Seʿir|Séʿīř]] (*Genèse* 36:23). Et une montagne porte aussi ce nom, en face de [[Gerizim|Gərizzīm]] (*Deutéronome* 11:29). Rien ne les relie à lui.
 
 ## Voir aussi
 

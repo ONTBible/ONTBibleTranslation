@@ -13,7 +13,7 @@
 
 ## Un membre de l'Aréopage
 
-L'Aréopage est le vieux conseil d'Athēnai. Il tire son nom d'une colline, celle du dieu Arès. Dionusios en fait partie.
+L'Aréopage est le vieux conseil d'[[Athenai|Athēnai]]. Il tire son nom d'une colline, celle du dieu Arès. Dionusios en fait partie.
 
 Des hommes curieux d'idées nouvelles y amènent [[Shaʾul-de-Tarsos|Shāʾūl]] pour qu'il explique ce qu'il enseigne. Il parle d'**ʾĔlohīm**, qui a fait le monde et qui n'habite pas dans des temples bâtis à la main. Les uns se moquent, d'autres remettent la suite à plus tard. Dionusios, lui, s'attache à [[Shaʾul-de-Tarsos|Shāʾūl]] et donne sa confiance (*Actes* 17:34). [[Damaris]] et lui sont les deux seuls que le texte nomme.
 

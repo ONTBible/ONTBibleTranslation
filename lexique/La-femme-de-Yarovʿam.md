@@ -20,7 +20,7 @@ Puis il lui parle à elle : « *Et toi, lève-toi, va dans ta maison. Quand te
 
 Il ajoute une seule chose douce. Tout [[Yisraʾel|Yisřāʾél]] pleurera ce fils-là, et il sera le seul de la famille à avoir une tombe, « *parce qu'on a trouvé en lui quelque chose de **tōv*** » (*1 Rois* 14:13), quelque chose de juste et de bon devant **YHWH**.
 
-Elle doit donc rentrer en sachant que son retour sera l'heure de la mort. Le texte ne dit pas si elle a ralenti. « *Elle se leva, partit et arriva à [[Tirtsah|Tiřtsāh]]. Comme elle passait le seuil de la maison, le garçon mourut* » (*1 Rois* 14:17).
+Elle doit donc rentrer en sachant que son retour sera l'heure de la mort. Le texte ne dit pas si elle a ralenti. « *Elle se leva, partit et arriva à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Comme elle passait le seuil de la maison, le garçon mourut* » (*1 Rois* 14:17).
 
 On l'enterre, et tout le pays le pleure (*1 Rois* 14:18). Elle n'a pas prononcé un mot de tout le récit. On ne sait pas ce qu'elle a répété à son mari.
 

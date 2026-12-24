@@ -13,7 +13,7 @@
 
 ## Un chef à la porte des Ordures
 
-Par cette porte, on sortait de la ville ce qu'on jetait. Celui qui la rebâtit est pourtant un **sař**, un chef. Malkiyyāh commande le district de Béth ha-Kāřèm, dont le nom veut dire « maison de la vigne ». Le verset le montre à l'ouvrage : « *il la bâtit, il dresse ses battants, ses verrous et ses barres* » (*Néhémie* 3:14). Au temps de [[Yirmeyahu|Yiřməyāhū]], on allumait à Béth ha-Kāřèm un feu pour prévenir du danger (*Jérémie* 6:1).
+Par cette porte, on sortait de la ville ce qu'on jetait. Celui qui la rebâtit est pourtant un **sař**, un chef. Malkiyyāh commande le district de [[Bet-ha-Kerem|Béth ha-Kāřèm]], dont le nom veut dire « maison de la vigne ». Le verset le montre à l'ouvrage : « *il la bâtit, il dresse ses battants, ses verrous et ses barres* » (*Néhémie* 3:14). Au temps de [[Yirmeyahu|Yiřməyāhū]], on allumait à [[Bet-ha-Kerem|Béth ha-Kāřèm]] un feu pour prévenir du danger (*Jérémie* 6:1).
 
 ## Voir aussi
 

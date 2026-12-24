@@ -15,9 +15,9 @@
 
 ## Le père d'un ennemi
 
-Řəḥov n'est cité que pour présenter son fils, [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** de Tsōvāh en pays d'[[ʾAram|ʾĂřām]]. [[Dawid|Dāwid]] bat ce fils et garde son butin pour **YHWH** (*2 Samuel* 8:3 ; *2 Samuel* 8:12).
+Řəḥov n'est cité que pour présenter son fils, [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** de [[Tsovah|Tsōvāh]] en pays d'[[ʾAram|ʾĂřām]]. [[Dawid|Dāwid]] bat ce fils et garde son butin pour **YHWH** (*2 Samuel* 8:3 ; *2 Samuel* 8:12).
 
-Le texte ne dit pas si Řəḥov a régné avant lui. Son nom est aussi celui d'un pays voisin : deux chapitres plus loin, on parle des [[ʾAram|ʾĂřām]] de Béth [[Reḥov-Lewi-qui-scelle-l-engagement|Řəḥōv]], « la maison de [[Reḥov-Lewi-qui-scelle-l-engagement|Řəḥōv]] » (*2 Samuel* 10:6). Rien n'indique s'il y a un lien.
+Le texte ne dit pas si Řəḥov a régné avant lui. Son nom est aussi celui d'un pays voisin : deux chapitres plus loin, on parle des [[ʾAram|ʾĂřām]] de [[Bet-Reḥov|Béth Řəḥōv]], « la maison de [[Reḥov-Lewi-qui-scelle-l-engagement|Řəḥōv]] » (*2 Samuel* 10:6). Rien n'indique s'il y a un lien.
 
 ## Voir aussi
 

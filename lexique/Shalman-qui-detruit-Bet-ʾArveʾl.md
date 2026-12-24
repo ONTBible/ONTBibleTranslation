@@ -13,7 +13,7 @@
 
 ## Un souvenir de guerre
 
-[[Hosheaʿ|Hōshéaʿ]] annonce la ruine à [[Yisraʾel|Yisřāʾél]]. Pour qu'on comprenne, il rappelle une horreur que ses auditeurs connaissent : toutes les forteresses tomberont, « *comme Shalman a détruit Béth ʾAřvéʾl, au jour de la guerre, quand la mère fut écrasée sur ses enfants* » (*Osée* 10:14).
+[[Hosheaʿ|Hōshéaʿ]] annonce la ruine à [[Yisraʾel|Yisřāʾél]]. Pour qu'on comprenne, il rappelle une horreur que ses auditeurs connaissent : toutes les forteresses tomberont, « *comme Shalman a détruit [[Bet-ʾArveʾl|Béth ʾAřvéʾl]], au jour de la guerre, quand la mère fut écrasée sur ses enfants* » (*Osée* 10:14).
 
 ## Qui était-ce ?
 

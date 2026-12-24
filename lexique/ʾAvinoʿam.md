@@ -17,7 +17,7 @@
 
 ʾĂvīnoʿam est nommé quatre fois, et chaque fois de la même façon : « *[[Baraq|Bāřāq]], fils d'ʾĂvīnoʿam* ». On sait par là que la famille est de Qèdèsh, dans la tribu de [[Naftali|Naftālī]] (*Juges* 4:6).
 
-Le nom passe dans toutes les bouches. [[Devorah|Dəvōřāh]] fait appeler le fils d'ʾĂvīnoʿam. Des gens rapportent à [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] que le fils d'ʾĂvīnoʿam est monté sur le mont Tāvōř (*Juges* 4:12).
+Le nom passe dans toutes les bouches. [[Devorah|Dəvōřāh]] fait appeler le fils d'ʾĂvīnoʿam. Des gens rapportent à [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] que le fils d'ʾĂvīnoʿam est monté sur le mont [[Tavor|Tāvōř]] (*Juges* 4:12).
 
 ## Dans le chant
 

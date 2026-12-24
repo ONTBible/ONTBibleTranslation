@@ -14,7 +14,7 @@
 
 ## Des pierres et de la poussière
 
-[[Dawid|Dāwid]] fuit [[Yerushalayim|Yəřūshālayim]], chassé par son propre fils. À Baḥūřīm, un homme sort du village. C'est Shimʿī, du clan de [[Shaʾul-fils-de-Qish|Shāʾūl]], le roi d'avant. Il maudit [[Dawid|Dāwid]] et lui jette des pierres, alors que des soldats marchent à sa droite et à sa gauche.
+[[Dawid|Dāwid]] fuit [[Yerushalayim|Yəřūshālayim]], chassé par son propre fils. À [[Baḥurim|Baḥūřīm]], un homme sort du village. C'est Shimʿī, du clan de [[Shaʾul-fils-de-Qish|Shāʾūl]], le roi d'avant. Il maudit [[Dawid|Dāwid]] et lui jette des pierres, alors que des soldats marchent à sa droite et à sa gauche.
 
 « *Va-t'en, va-t'en, homme de sang, vaurien !* » (*2 Samuel* 16:7). Pour lui, **YHWH** fait payer à [[Dawid|Dāwid]] le sang de la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
@@ -30,7 +30,7 @@
 
 Avant de mourir, [[Dawid|Dāwid]] parle à son fils [[Shelomoh|Shəlomoh]] de cette malédiction. Lui a juré de ne pas tuer Shimʿī. Mais il ajoute : « *Ne le laisse pas impuni* » (*1 Rois* 2:9).
 
-[[Shelomoh|Shəlomoh]] fait bâtir à Shimʿī une maison à [[Yerushalayim|Yəřūshālayim]], avec interdiction d'en sortir. Le jour où il passera le ravin du Qidřōn, il mourra. « *La chose est **tōv*** », c'est bien, répond Shimʿī (*1 Rois* 2:38). Il y vit longtemps.
+[[Shelomoh|Shəlomoh]] fait bâtir à Shimʿī une maison à [[Yerushalayim|Yəřūshālayim]], avec interdiction d'en sortir. Le jour où il passera le ravin du [[Qidron|Qidřōn]], il mourra. « *La chose est **tōv*** », c'est bien, répond Shimʿī (*1 Rois* 2:38). Il y vit longtemps.
 
 ## Deux esclaves en fuite
 

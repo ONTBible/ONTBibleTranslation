@@ -14,7 +14,7 @@
 
 ## Le village des chanteurs
 
-Bèřèkhyāh ferme la liste des [[Lewi|Ləwiyyim]], avant celle des portiers. Le verset finit par ces mots : « *qui habite dans les villages de Nətofāthī* » (*1 Chroniques* 9:16). Ils peuvent parler de lui, ou de son grand-père [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
+Bèřèkhyāh ferme la liste des [[Lewi|Ləwiyyim]], avant celle des portiers. Le verset finit par ces mots : « *qui habite dans les villages de [[Netofah|Nətofāthī]]* » (*1 Chroniques* 9:16). Ils peuvent parler de lui, ou de son grand-père [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
 
 Des chanteurs habitaient ces villages. Le jour où l'on fête la muraille de [[Yerushalayim|Yəřūshālayim]] enfin rebâtie, on va les chercher jusque-là (*Néhémie* 12:28). Le verset ne dit pas si Bèřèkhyāh chantait.
 

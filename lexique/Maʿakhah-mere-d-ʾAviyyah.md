@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Maʿăkhāh* / מַעֲכָה). On ne sait pas ce que ce nom veut dire. La mère d'[[ʾAvshalom|ʾAvshālōm]], une princesse de Gəshūř, le portait déjà.
+(*Maʿăkhāh* / מַעֲכָה). On ne sait pas ce que ce nom veut dire. La mère d'[[ʾAvshalom|ʾAvshālōm]], une princesse de [[Geshur|Gəshūř]], le portait déjà.
 
 ## La préférée
 
@@ -24,7 +24,7 @@ Le texte la dit fille d'[[ʾAvshalom|ʾAvshālōm]]. Mais [[ʾAvshalom|ʾAvshāl
 
 Maʿăkhāh garde longtemps le titre de *gəvīřāh*, la grande dame, la mère du **mèlèkh**. Elle le porte encore sous [[ʾAsaʾ|ʾĀsāʾ]], dont elle est appelée la mère. C'était plutôt sa grand-mère, si [[ʾAsaʾ|ʾĀsāʾ]] est bien le fils d'[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]].
 
-Elle a fait faire un objet horrible pour [[ʾAsherah|ʾĂshéřāh]], une déesse. [[ʾAsaʾ|ʾĀsāʾ]] lui retire son rang. Il abat l'objet et le brûle dans la vallée du Qidřōn (*1 Rois* 15:13).
+Elle a fait faire un objet horrible pour [[ʾAsherah|ʾĂshéřāh]], une déesse. [[ʾAsaʾ|ʾĀsāʾ]] lui retire son rang. Il abat l'objet et le brûle dans la vallée du [[Qidron|Qidřōn]] (*1 Rois* 15:13).
 
 ## Voir aussi
 

@@ -29,7 +29,7 @@ Le verset fait partie d'un passage qui ==répète trois fois le même geste==, p
 - les fils d'[[ʿAmmōn]] ont pris celui des Zamzummīm ;
 - les fils d'[[ʿÉsāw]] ont pris [[Séʿīř]] sur les [[Ḥořīm]].
 
-Un quatrième cas s'y ajoute, en une phrase : les [[Kaftorim|Kaftořīm]], sortis de [[Kaftorim|Kaftōř]], ont détruit les ʿAwwīm près de [[ʿAzzah|ʿAzzāh]], et habité à leur place (2:23).
+Un quatrième cas s'y ajoute, en une phrase : les [[Kaftorim|Kaftořīm]], sortis de [[Kaftorim|Kaftōř]], ont détruit les [[ʿAwwim|ʿAwwīm]] près de [[ʿAzzah|ʿAzzāh]], et habité à leur place (2:23).
 
 Pour les deux premiers, le texte nomme le peuple ancien ==dans la langue de celui qui l'a remplacé==. Et pour les trois voisins, **YHWH** dit avoir ==donné== le pays : *ʿĀř* aux fils de [[Lōt]], [[Séʿīř]] à [[ʿÉsāw]]. Juste avant, *Deutéronome* 2:19 a donné l'ordre : ne touche pas aux fils d'[[ʿAmmōn]], *car c'est aux fils de [[Lōt]] que j'ai donné ce pays*.
 

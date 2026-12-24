@@ -14,7 +14,7 @@
 
 ## « Le frère »
 
-Autour de [[Shaʾul-de-Tarsos|Shāʾūl]], au moment où il finit sa lettre à ceux de Rōmē, plusieurs personnes veulent ajouter leur salut. [[Gaios-hôte-de-Shaʾul|Gaios]] est celui qui le loge. [[Erastos]] est l'intendant de la ville. Le dernier est seulement « *Kouartos, le frère* » (*Romains* 16:23).
+Autour de [[Shaʾul-de-Tarsos|Shāʾūl]], au moment où il finit sa lettre à ceux de [[Rome|Rōmē]], plusieurs personnes veulent ajouter leur salut. [[Gaios-hôte-de-Shaʾul|Gaios]] est celui qui le loge. [[Erastos]] est l'intendant de la ville. Le dernier est seulement « *Kouartos, le frère* » (*Romains* 16:23).
 
 Frère de qui ? Entre eux, ceux qui s'attachent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'appelaient « frères ». C'est sans doute ce que le mot veut dire ici. On ne sait rien de plus de lui.
 

@@ -2,7 +2,7 @@
 
 ## Une fiole d'huile et un ordre
 
-[[ʾElishaʿ|ʾĔlīshāʿ]] appelle un des « *fils des **nəvīʾīm*** », ces hommes qui vivent autour de lui et portent la parole de **YHWH**. Il lui donne une petite fiole d'huile et l'envoie à Řāmoth [[Gilʿad|Gilʿād]]. L'armée de [[Yisraʾel|Yisřāʾél]] y garde la frontière contre [[ʾAram|ʾĂřām]].
+[[ʾElishaʿ|ʾĔlīshāʿ]] appelle un des « *fils des **nəvīʾīm*** », ces hommes qui vivent autour de lui et portent la parole de **YHWH**. Il lui donne une petite fiole d'huile et l'envoie à [[Ramot-Gilʿad|Řāmoth Gilʿād]]. L'armée de [[Yisraʾel|Yisřāʾél]] y garde la frontière contre [[ʾAram|ʾĂřām]].
 
 Les consignes sont précises. Trouver [[Yehuʾ|Yéhūʾ]], un des chefs. Le faire lever du milieu des autres. L'emmener dans une chambre au fond. Lui verser l'huile sur la tête et lui dire que **YHWH** l'a oint comme **mèlèkh**, roi de [[Yisraʾel|Yisřāʾél]]. Et ensuite : « *Tu ouvriras la porte et tu t'enfuiras, sans attendre* » (*2 Rois* 9:3).
 

@@ -21,7 +21,7 @@ Deux des Douze s'appellent Shimʿōn. L'un reçoit de [[Yeshuaʿ-de-Natsrat|Yés
 
 ## Zélé pour quoi ?
 
-On a plus tard appelé « zélotes » des hommes qui combattaient le pouvoir de Rōmē. Shimʿōn a-t-il été proche de gens comme eux ? Ou était-il simplement ardent à garder la loi de [[Mosheh|Moshèh]] ? Le texte ne l'explique pas.
+On a plus tard appelé « zélotes » des hommes qui combattaient le pouvoir de [[Rome|Rōmē]]. Shimʿōn a-t-il été proche de gens comme eux ? Ou était-il simplement ardent à garder la loi de [[Mosheh|Moshèh]] ? Le texte ne l'explique pas.
 
 Il est nommé vers la fin des listes. Chez *Matthieu*, il vient juste avant [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], celui qui livrera [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 10:4). Dans la chambre haute de [[Yerushalayim|Yəřūshālayim]], il est encore là, parmi les onze qui restent (*Actes* 1:13).
 

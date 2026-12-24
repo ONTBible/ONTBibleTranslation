@@ -18,9 +18,9 @@ On lit ce nom une vingtaine de fois, et presque toujours dans la même expressio
 
 ## Une famille de Qavtsəʾél
 
-Un verset en dit un peu plus. Il présente [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] comme « *fils de Yəhōyādāʿ, fils d'un homme vaillant, aux nombreux exploits, de Qavtsəʾél* » (*1 Chroniques* 11:22). Le courage semble donc venir de loin dans cette maison.
+Un verset en dit un peu plus. Il présente [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] comme « *fils de Yəhōyādāʿ, fils d'un homme vaillant, aux nombreux exploits, de [[Qavtseʾel|Qavtsəʾél]]* » (*1 Chroniques* 11:22). Le courage semble donc venir de loin dans cette maison.
 
-La phrase laisse un doute. L'homme aux nombreux exploits peut être le père de Yəhōyādāʿ, ou bien [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] lui-même. Qavtsəʾél, leur ville, se trouve au midi de [[Yehudah|Yəhūdāh]], près de la frontière d'[[ʾEdom|ʾĔdōm]] (*Josué* 15:21).
+La phrase laisse un doute. L'homme aux nombreux exploits peut être le père de Yəhōyādāʿ, ou bien [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] lui-même. [[Qavtseʾel|Qavtsəʾél]], leur ville, se trouve au midi de [[Yehudah|Yəhūdāh]], près de la frontière d'[[ʾEdom|ʾĔdōm]] (*Josué* 15:21).
 
 ## Était-il kohén ?
 

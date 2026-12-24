@@ -19,9 +19,9 @@ Son père est chef de clan. De lui, on ne lit rien de tel : il est seulement un 
 
 ## Des gens du même nom en Yəhūdāh
 
-Bien plus loin, *1 Chroniques* énumère les familles de [[Yehudah|Yəhūdāh]]. Chez les descendants de [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], à côté de [[Beit-Leḥem|Béth Lèḥèm]], on trouve « *la moitié du Mānaḥtī* », la moitié des gens de Mānaḥath (*1 Chroniques* 2:54).
+Bien plus loin, *1 Chroniques* énumère les familles de [[Yehudah|Yəhūdāh]]. Chez les descendants de [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], à côté de [[Beit-Leḥem|Béth Lèḥèm]], on trouve « *la moitié du [[Menuḥot|Mānaḥtī]]* », la moitié des gens de Mānaḥath (*1 Chroniques* 2:54).
 
-Mānaḥath est aussi le nom d'un lieu. Des familles de Gèvaʿ y sont emmenées de force (*1 Chroniques* 8:6). Ces gens tiennent peut-être leur nom de cet endroit. Rien ne dit qu'ils descendent du fils de [[Shoval-fils-de-Seʿir|Shōvāl]].
+Mānaḥath est aussi le nom d'un lieu. Des familles de [[Gevaʿ|Gèvaʿ]] y sont emmenées de force (*1 Chroniques* 8:6). Ces gens tiennent peut-être leur nom de cet endroit. Rien ne dit qu'ils descendent du fils de [[Shoval-fils-de-Seʿir|Shōvāl]].
 
 ## Voir aussi
 

@@ -19,7 +19,7 @@ Il devient *ʾallūf*, chef de clan, dans le pays d'[[ʾEdom|ʾĔdōm]] (*Genès
 
 ## Le père d'un mèlèkh ?
 
-Plus bas dans le même chapitre, un **mèlèkh**, un roi d'[[ʾEdom|ʾĔdōm]], s'appelle [[Yovav-fils-de-Zeraḥ|Yōvāv]], « *fils de [[Zeraḥ-pere-de-Yovav|Zèřaḥ]], de Botsřāh* » (*Genèse* 36:33). Ce [[Zeraḥ-pere-de-Yovav|Zèřaḥ]] est peut-être le même homme, ou quelqu'un de son clan. Le texte ne fait pas le lien.
+Plus bas dans le même chapitre, un **mèlèkh**, un roi d'[[ʾEdom|ʾĔdōm]], s'appelle [[Yovav-fils-de-Zeraḥ|Yōvāv]], « *fils de [[Zeraḥ-pere-de-Yovav|Zèřaḥ]], de [[Botsrah|Botsřāh]]* » (*Genèse* 36:33). Ce [[Zeraḥ-pere-de-Yovav|Zèřaḥ]] est peut-être le même homme, ou quelqu'un de son clan. Le texte ne fait pas le lien.
 
 ## Voir aussi
 

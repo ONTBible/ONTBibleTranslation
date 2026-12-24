@@ -14,7 +14,7 @@
 
 ## Il se présente avec les autres chefs
 
-[[Bavel|Bāvèl]] a brûlé [[Yerushalayim|Yəřūshālayim]] et emmené une partie du peuple. Pour ceux qui restent, son **mèlèkh** a nommé un gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], qui s'installe à Mitspāh.
+[[Bavel|Bāvèl]] a brûlé [[Yerushalayim|Yəřūshālayim]] et emmené une partie du peuple. Pour ceux qui restent, son **mèlèkh** a nommé un gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], qui s'installe à [[Mitspah|Mitspāh]].
 
 Des chefs de troupes tenaient encore la campagne avec leurs hommes. Ils viennent le voir, et Yishmāʿéʾl est le premier de la liste (*2 Rois* 25:23). [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] leur jure qu'ils n'ont rien à craindre : qu'ils habitent le pays et servent le **mèlèkh** de [[Bavel|Bāvèl]].
 
@@ -36,7 +36,7 @@ Yishmāʿéʾl sort à leur rencontre en pleurant : « *Venez chez [[Gedalyahu-
 
 ## Près des grandes eaux
 
-Yishmāʿéʾl emmène tous ceux qui restaient à Mitspāh, dont les filles du **mèlèkh**. Il part vers le pays des fils de [[ʿAmmon|ʿAmmōn]].
+Yishmāʿéʾl emmène tous ceux qui restaient à [[Mitspah|Mitspāh]], dont les filles du **mèlèkh**. Il part vers le pays des fils de [[ʿAmmon|ʿAmmōn]].
 
 [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] et les autres chefs le rattrapent près des grandes eaux de [[Givʿon|Givʿōn]]. À leur vue, les captifs se réjouissent, font demi-tour et courent vers eux. Yishmāʿéʾl s'échappe avec huit hommes et passe chez les fils de [[ʿAmmon|ʿAmmōn]] (*Jérémie* 41:15). On n'apprend plus rien de lui.
 

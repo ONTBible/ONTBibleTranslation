@@ -14,7 +14,7 @@
 
 Quatre mots grecs suffisent à [[Shaʾul-de-Tarsos|Shāʾūl]] pour le présenter : « *Apellēs, l'éprouvé dans l'Oint* » (*Romains* 16:10). L'Oint, c'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
-« Éprouvé » se dit de ce qu'on a mis à l'essai et qui a tenu, comme une pièce de monnaie qu'on vérifie. Apellēs a donc traversé quelque chose de difficile. Quoi, et quand ? La lettre ne le dit pas. Ceux de Rōmē, qui la recevaient, le savaient peut-être.
+« Éprouvé » se dit de ce qu'on a mis à l'essai et qui a tenu, comme une pièce de monnaie qu'on vérifie. Apellēs a donc traversé quelque chose de difficile. Quoi, et quand ? La lettre ne le dit pas. Ceux de [[Rome|Rōmē]], qui la recevaient, le savaient peut-être.
 
 ## D'où nous le savons
 

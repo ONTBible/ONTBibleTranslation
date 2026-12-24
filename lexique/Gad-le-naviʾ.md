@@ -12,7 +12,7 @@
 
 ## « Ne reste pas dans la forteresse »
 
-Gād est un **nāvīʾ**, un homme qui porte la parole de **YHWH**. Il paraît quand [[Dawid|Dāwid]] n'est encore qu'un fugitif, chef de quatre cents hommes en difficulté. [[Dawid|Dāwid]] se cache dans une forteresse. Gād lui dit d'en sortir et de rentrer au pays de [[Yehudah|Yəhūdāh]]. [[Dawid|Dāwid]] l'écoute et gagne la forêt de Ḥāřèth (*1 Samuel* 22:5). Le texte ne raconte pas d'où vient Gād, ni comment les deux hommes se sont connus.
+Gād est un **nāvīʾ**, un homme qui porte la parole de **YHWH**. Il paraît quand [[Dawid|Dāwid]] n'est encore qu'un fugitif, chef de quatre cents hommes en difficulté. [[Dawid|Dāwid]] se cache dans une forteresse. Gād lui dit d'en sortir et de rentrer au pays de [[Yehudah|Yəhūdāh]]. [[Dawid|Dāwid]] l'écoute et gagne la forêt de [[Ḥaret|Ḥāřèth]] (*1 Samuel* 22:5). Le texte ne raconte pas d'où vient Gād, ni comment les deux hommes se sont connus.
 
 ## Trois malheurs au choix
 

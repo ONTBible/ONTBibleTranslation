@@ -11,7 +11,7 @@
 
 (*Mèshèkh* / מֶשֶׁךְ) est ==un peuple d'Anatolie==, dans la Turquie d'aujourd'hui. Les Assyriens l'appellent *Mushki* et le combattent dès le douzième siècle avant notre ère. Les Grecs disent *Moskhoi*, les Mosques. À leur époque, ils vivent plus à l'orient, près de la mer Noire.
 
-Il paraît presque toujours avec [[Tuval|Tūvāl]]. *Yəḥèzqéʾl* les voit au marché de [[Tsor|Tsoř]] (*Ézéchiel* 27:13), parmi les morts (32:26), et dans l'armée de [[Gog|Gōg]] (38:2).
+Il paraît presque toujours avec [[Tuval|Tūvāl]]. *Yəḥèzqéʾl* les voit au marché de [[Tsor|Tsoř]] (*Ézéchiel* 27:13), parmi les morts (32:26), et dans l'armée de [[Gog-du-pays-de-Magog|Gōg]] (38:2).
 
 ## Trop longtemps loin
 

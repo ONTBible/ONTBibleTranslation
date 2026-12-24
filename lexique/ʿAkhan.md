@@ -34,9 +34,9 @@ Il dit aussi : *ḥātāʾthī*, j'ai manqué ma cible — le verbe **ḥātāʾ
 
 ### Le monceau
 
-On le lapide dans une vallée, avec ce qu'il a pris et toute sa maison, et l'on dresse sur lui ==un grand monceau de pierres==. Le lieu s'appelle depuis ==ʿÉmèq ʿĀkhōř, la vallée du trouble== : *pourquoi nous as-tu troublés ? **YHWH** te troublera aujourd'hui*.
+On le lapide dans une vallée, avec ce qu'il a pris et toute sa maison, et l'on dresse sur lui ==un grand monceau de pierres==. Le lieu s'appelle depuis ==[[ʿEmeq-ʿAkhor|ʿÉmèq ʿĀkhōř]], la vallée du trouble== : *pourquoi nous as-tu troublés ? **YHWH** te troublera aujourd'hui*.
 
-Puis la vallée change de sens, des siècles plus tard. *Osée* 2:17 (2:15) la promet comme ==une porte== : *la vallée d'ʿĀkhōř, pour une ouverture d'espérance*.
+Puis la vallée change de sens, des siècles plus tard. *Osée* 2:17 (2:15) la promet comme ==une porte== : *la [[ʿEmeq-ʿAkhor|vallée d'ʿĀkhōř]], pour une ouverture d'espérance*.
 
 ## Voir aussi
 

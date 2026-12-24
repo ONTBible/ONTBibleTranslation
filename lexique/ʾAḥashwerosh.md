@@ -16,7 +16,7 @@
 
 ## Cent vingt-sept provinces
 
-ʾĂḥashwéřōsh est **mèlèkh**, roi, « *de Hoddū jusqu'à [[Koush|Kūsh]]* », de l'Inde jusqu'au midi de [[Mitsrayim|Mitsřayim]] (*Esther* 1:1). Il siège à Shūshan. La troisième année de son règne, il montre ses richesses à ses **sāřīm**, ses chefs, pendant cent quatre-vingts jours. Puis il invite toute la ville, sept jours, dans son jardin. Les lits sont d'or et d'argent, et chacun boit autant qu'il veut (*Esther* 1:3-8).
+ʾĂḥashwéřōsh est **mèlèkh**, roi, « *de [[Hoddu|Hoddū]] jusqu'à [[Koush|Kūsh]]* », de l'Inde jusqu'au midi de [[Mitsrayim|Mitsřayim]] (*Esther* 1:1). Il siège à [[Shushan|Shūshan]]. La troisième année de son règne, il montre ses richesses à ses **sāřīm**, ses chefs, pendant cent quatre-vingts jours. Puis il invite toute la ville, sept jours, dans son jardin. Les lits sont d'or et d'argent, et chacun boit autant qu'il veut (*Esther* 1:3-8).
 
 ## La reine qui dit non
 

@@ -36,7 +36,7 @@ Le peuple se tait. [[Ḥizqiyyahu|Ḥizqiyyāhū]] l'a ordonné : « *Vous ne l
 
 [[Ḥizqiyyahu|Ḥizqiyyāhū]] fait prévenir [[Yeshaʿyahu|Yəshaʿyāhū]]. Peut-être, dit-il, **YHWH** entendra-t-il « *toutes les paroles de Řavshāqéh* », envoyé pour insulter l'**ʾĔlohīm** vivant (*2 Rois* 19:4). Le **nāvīʾ** répond de ne pas avoir peur.
 
-Řavshāqéh repart. Son maître a déjà quitté Lākhīsh. Il le retrouve en train d'attaquer une autre ville, Livnāh (*2 Rois* 19:8). Ensuite, le texte ne parle plus de lui.
+Řavshāqéh repart. Son maître a déjà quitté [[Lakhish|Lākhīsh]]. Il le retrouve en train d'attaquer une autre ville, [[Livnah|Livnāh]] (*2 Rois* 19:8). Ensuite, le texte ne parle plus de lui.
 
 ## D'où nous le savons
 

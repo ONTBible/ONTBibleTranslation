@@ -13,7 +13,7 @@
 
 ## Mère de deux rois
 
-Ḥămūtal vient de Livnāh. Elle est l'**ʾishshāh** de [[Yoʾshiyyahu|Yoʾshiyyāhū]], et deux de ses fils deviennent **mèlèkh**. Le premier, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], règne trois mois (*2 Rois* 23:31). Le roi de [[Mitsrayim|Mitsřayim]] l'emmène, et il meurt là-bas.
+Ḥămūtal vient de [[Livnah|Livnāh]]. Elle est l'**ʾishshāh** de [[Yoʾshiyyahu|Yoʾshiyyāhū]], et deux de ses fils deviennent **mèlèkh**. Le premier, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], règne trois mois (*2 Rois* 23:31). Le roi de [[Mitsrayim|Mitsřayim]] l'emmène, et il meurt là-bas.
 
 Le second, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], règne onze ans (*2 Rois* 24:18). C'est le dernier **mèlèkh** de [[Yehudah|Yəhūdāh]].
 

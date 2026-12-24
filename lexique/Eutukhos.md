@@ -14,7 +14,7 @@
 
 ## Endormi au bord de la fenêtre
 
-À Trōas, une salle à l'étage, beaucoup de lampes. [[Shaʾul-de-Tarsos|Shāʾūl]] part le lendemain, et il parle jusqu'à minuit. Le jeune Eutukhos est assis sur la fenêtre. Le sommeil le gagne. ==Il tombe du troisième étage, et on le relève mort== (*Actes* 20:9).
+À [[Troas|Trōas]], une salle à l'étage, beaucoup de lampes. [[Shaʾul-de-Tarsos|Shāʾūl]] part le lendemain, et il parle jusqu'à minuit. Le jeune Eutukhos est assis sur la fenêtre. Le sommeil le gagne. ==Il tombe du troisième étage, et on le relève mort== (*Actes* 20:9).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] descend, se penche sur lui et le serre dans ses bras : « *Ne vous troublez pas, car sa **nèfèsh** est en lui* » (*Actes* 20:10). La **nèfèsh**, c'est la vie qui respire. Puis il remonte, mange, et parle jusqu'à l'aube. On ramène le garçon vivant.
 

@@ -12,7 +12,7 @@
 
 ## La nouvelle qui fait pleurer
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] est à Shūshan, loin de [[Yerushalayim|Yəřūshālayim]]. Ḥănānī, « *l'un de mes frères* », arrive de [[Yehudah|Yəhūdāh]] avec quelques hommes (*Néhémie* 1:2). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] leur demande des nouvelles. Elles sont mauvaises : la muraille est percée, les portes ont brûlé. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] s'assoit et pleure. ==Quelques mois plus tard, il demande au **mèlèkh**, le roi, la permission d'aller rebâtir la ville== (*Néhémie* 2:5).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] est à [[Shushan|Shūshan]], loin de [[Yerushalayim|Yəřūshālayim]]. Ḥănānī, « *l'un de mes frères* », arrive de [[Yehudah|Yəhūdāh]] avec quelques hommes (*Néhémie* 1:2). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] leur demande des nouvelles. Elles sont mauvaises : la muraille est percée, les portes ont brûlé. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] s'assoit et pleure. ==Quelques mois plus tard, il demande au **mèlèkh**, le roi, la permission d'aller rebâtir la ville== (*Néhémie* 2:5).
 
 ## Gardien de Yəřūshālayim
 

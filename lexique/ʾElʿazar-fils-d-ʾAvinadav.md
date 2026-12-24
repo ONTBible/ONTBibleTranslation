@@ -14,7 +14,7 @@
 
 ## Le gardien du coffre
 
-Les hommes de Qiřyath Yəʿāřīm installent le coffre de **YHWH** dans la maison de son père, [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]]. Puis ils mettent ʾÈlʿāzāř à part, « *pour garder le coffre de **YHWH*** » (*1 Samuel* 7:1).
+Les hommes de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] installent le coffre de **YHWH** dans la maison de son père, [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]]. Puis ils mettent ʾÈlʿāzāř à part, « *pour garder le coffre de **YHWH*** » (*1 Samuel* 7:1).
 
 On ne raconte pas comment il a rempli cette tâche. Le coffre reste là au moins vingt ans. Quand [[Dawid|Dāwid]] vient le chercher, deux autres fils d'[[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]] conduisent le chariot. ʾÈlʿāzāř n'est pas nommé.
 

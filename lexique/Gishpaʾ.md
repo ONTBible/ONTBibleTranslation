@@ -14,7 +14,7 @@
 
 ## Sur la colline de ʿOfèl
 
-Au sanctuaire, il y a des serviteurs qu'on appelle les *nəthīnīm*, « les donnés » : [[Dawid|Dāwid]] et ses **sāřīm**, ses hauts responsables, les avaient donnés aux [[Lewi|Ləwiyyim]] pour les aider (*Esdras* 8:20). Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], ils habitent ʿOfèl, un quartier de [[Yerushalayim|Yəřūshālayim]]. Deux hommes sont à leur tête, [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] et Gishpāʾ (*Néhémie* 11:21).
+Au sanctuaire, il y a des serviteurs qu'on appelle les *nəthīnīm*, « les donnés » : [[Dawid|Dāwid]] et ses **sāřīm**, ses hauts responsables, les avaient donnés aux [[Lewi|Ləwiyyim]] pour les aider (*Esdras* 8:20). Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], ils habitent [[ʿOfel|ʿOfèl]], un quartier de [[Yerushalayim|Yəřūshālayim]]. Deux hommes sont à leur tête, [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] et Gishpāʾ (*Néhémie* 11:21).
 
 ## D'où nous le savons
 

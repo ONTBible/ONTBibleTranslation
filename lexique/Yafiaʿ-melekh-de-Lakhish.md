@@ -13,7 +13,7 @@
 
 ## Venu de Lākhīsh
 
-Yāfīaʿ règne à Lākhīsh, une ville forte des collines. Il rejoint la coalition de cinq rois formée contre [[Givʿon|Givʿōn]] (*Josué* 10:3).
+Yāfīaʿ règne à [[Lakhish|Lākhīsh]], une ville forte des collines. Il rejoint la coalition de cinq rois formée contre [[Givʿon|Givʿōn]] (*Josué* 10:3).
 
 La bataille se perd en une journée. C'est celle où [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] demande au soleil de s'arrêter au-dessus de [[Givʿon|Givʿōn]] (*Josué* 10:12). Yāfīaʿ fuit, se cache dans une grotte avec les autres, et y est pris.
 

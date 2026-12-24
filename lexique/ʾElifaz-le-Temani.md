@@ -40,7 +40,7 @@ Il ne dit pas non plus que la vision de la nuit était fausse. Il dit que ==celu
 
 Le même **shém**, porté par un autre : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] — le premier-né d'[[ʿEsaw|ʿÉsāw]], père de [[Teman|Témān]] et d'[[ʿĂmāléq]]. Le corpus rattache les deux au même pays, ==sans dire qu'ils sont le même==.
 
-Celui à qui il parle le premier : [[ʾIyyōv]]. Ses deux compagnons : [[Bildad]] le [[Shuaḥ|Shūḥī]] et Tsofar le Naʿămāthī (*Job* 2:11). Son pays : [[ʾĔdōm]].
+Celui à qui il parle le premier : [[ʾIyyōv]]. Ses deux compagnons : [[Bildad]] le [[Shuaḥ|Shūḥī]] et Tsofar [[Naʿamati|le Naʿămāthī]] (*Job* 2:11). Son pays : [[ʾĔdōm]].
 
 Ce que son pays est réputé porter : la **ḥokhmāh**. Ce qui tombe sur lui la nuit : la **tařdémāh**.
 

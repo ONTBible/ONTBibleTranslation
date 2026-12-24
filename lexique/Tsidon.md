@@ -29,7 +29,7 @@ On les connaît d'abord par leur travail. Homère, chez les Grecs, parle de robe
 
 De la même côte vient autre chose. [[Shelomoh|Shəlomoh]], vieux, marche derrière [[ʿAshtoret|ʿAshtořèth]], l'**ʾĕlohīm** des Tsīdonīm (*1 Rois* 11:5). [[ʾAḥʾav|ʾAḥʾāv]] épouse [[ʾIzevel|ʾĪzèvèl]] et sert le [[Baʿal]] (*1 Rois* 16:31). *Ézéchiel* 28:22 reçoit une parole contre la ville : « *me voici contre toi, Tsīdon* ».
 
-Et pourtant, quand la faim couvre le pays, c'est là que **YHWH** envoie [[ʾEliyyahu|ʾÉliyyāhū]], chez une veuve de Tsāřəfath, « *qui est à Tsīdon* » (*1 Rois* 17:9). C'est elle qui le nourrit.
+Et pourtant, quand la faim couvre le pays, c'est là que **YHWH** envoie [[ʾEliyyahu|ʾÉliyyāhū]], chez une veuve de [[Tsarefat|Tsāřəfath]], « *qui est à Tsīdon* » (*1 Rois* 17:9). C'est elle qui le nourrit.
 
 ==Le texte garde tout cela ensemble== : le bois du Temple, les dieux qu'on y fait entrer, et le pain de la veuve.
 

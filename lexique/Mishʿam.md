@@ -14,7 +14,7 @@
 
 ## Au milieu du verset
 
-Mishʿām est le deuxième des trois fils d'[[ʾElpaʿal|ʾÈlpaʿal]] nommés ensemble, après [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]] et avant [[Shamed|Shāmèd]] (*1 Chroniques* 8:12). Le verset continue avec la fondation de deux villes, ʾŌnō et Lod. Mais il dit « lui », au singulier : ce travail est celui d'un seul homme, sans doute [[Shamed|Shāmèd]]. Mishʿām n'a que son nom, et sa place dans une famille de [[Binyamin|Binyāmin]].
+Mishʿām est le deuxième des trois fils d'[[ʾElpaʿal|ʾÈlpaʿal]] nommés ensemble, après [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]] et avant [[Shamed|Shāmèd]] (*1 Chroniques* 8:12). Le verset continue avec la fondation de deux villes, [[ʾOno|ʾŌnō]] et Lod. Mais il dit « lui », au singulier : ce travail est celui d'un seul homme, sans doute [[Shamed|Shāmèd]]. Mishʿām n'a que son nom, et sa place dans une famille de [[Binyamin|Binyāmin]].
 
 ## Voir aussi
 

@@ -14,7 +14,7 @@
 
 ## L'homme de Řāmāh
 
-Les vignes du **mèlèkh** [[Dawid|Dāwid]] sont confiées à Shimʿī, un homme de Řāmāh (*1 Chroniques* 27:27). Plusieurs villes s'appellent ainsi, car le mot veut dire « hauteur ». On ne sait pas laquelle est la sienne. Son travail s'arrête à la récolte. Le vin, une fois en réserve, passe sous la garde d'un autre, [[Zavdi-gardien-du-vin-de-Dawid|Zavdī]]. Seize hommes portent le nom de Shimʿī dans la Bible.
+Les vignes du **mèlèkh** [[Dawid|Dāwid]] sont confiées à Shimʿī, un homme de [[Ramah|Řāmāh]] (*1 Chroniques* 27:27). Plusieurs villes s'appellent ainsi, car le mot veut dire « hauteur ». On ne sait pas laquelle est la sienne. Son travail s'arrête à la récolte. Le vin, une fois en réserve, passe sous la garde d'un autre, [[Zavdi-gardien-du-vin-de-Dawid|Zavdī]]. Seize hommes portent le nom de Shimʿī dans la Bible.
 
 ## Le même nom
 

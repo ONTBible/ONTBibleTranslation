@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Agrippas* / Ἀγρίππας) est un nom romain écrit à la grecque. On ne sait pas bien ce qu'il veut dire. Celui qui le porte est de la famille des Hērōdēs, des rois placés sous l'autorité de Rōmē.
+(*Agrippas* / Ἀγρίππας) est un nom romain écrit à la grecque. On ne sait pas bien ce qu'il veut dire. Celui qui le porte est de la famille des Hērōdēs, des rois placés sous l'autorité de [[Rome|Rōmē]].
 
 ## Une visite de politesse
 
@@ -32,7 +32,7 @@ Agrippas et [[Bernike|Bernikē]] entrent dans la salle en grand appareil, au mil
 
 ## Son avis
 
-Le roi se lève, et tout le monde avec lui. À l'écart, ils se disent que cet homme n'a rien fait qui mérite la mort ou la prison. Agrippas conclut devant [[Festos|Fēstos]] : « *Cet homme pouvait être relâché, s'il n'en avait pas appelé à l'empereur* » (*Actes* 26:32). Mais l'appel est fait. [[Shaʾul-de-Tarsos|Shāʾūl]] partira pour Rōmē.
+Le roi se lève, et tout le monde avec lui. À l'écart, ils se disent que cet homme n'a rien fait qui mérite la mort ou la prison. Agrippas conclut devant [[Festos|Fēstos]] : « *Cet homme pouvait être relâché, s'il n'en avait pas appelé à l'empereur* » (*Actes* 26:32). Mais l'appel est fait. [[Shaʾul-de-Tarsos|Shāʾūl]] partira pour [[Rome|Rōmē]].
 
 ## D'où nous le savons
 

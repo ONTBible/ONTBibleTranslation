@@ -16,7 +16,7 @@
 
 ## Un autre fils, au bureau des taxes ?
 
-*Marc* raconte que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passe un jour devant le bureau où l'on perçoit les taxes. Un homme y est assis : « *Léwī, le fils de Ḥalfay* ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit : « *Suis-moi* ». Il se lève et le suit (*Marc* 2:14).
+*Marc* raconte que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passe un jour devant le bureau où l'on perçoit les taxes. Un homme y est assis : « [[Lewi-fils-de-Ḥalfay|Léwī]]*, le fils de Ḥalfay* ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit : « *Suis-moi* ». Il se lève et le suit (*Marc* 2:14).
 
 Dans la même scène, *Matthieu* appelle cet homme [[Mattityahu|Mattithyāhū]]. Est-il le frère de [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]], ou leurs pères portaient-ils seulement le même nom ? Le texte ne le précise pas. Aucune liste des Douze ne dit que ces deux-là sont frères, alors qu'elle le dit pour d'autres.
 

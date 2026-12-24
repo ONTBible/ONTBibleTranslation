@@ -28,7 +28,7 @@ La nouvelle arrive jusqu'au **mèlèkh**. ==Ce que [[Dawid|Dāwid]] voit chez ʿ
 
 ## Des lyres et des portes
 
-Un ʿOvéd ʾĔdōm participe à cette seconde montée. Il est parmi ceux qui jouent de la lyre (*1 Chroniques* 15:21). Il est aussi nommé avec Yəḥiyyāh comme portier du coffre (*1 Chroniques* 15:24).
+Un ʿOvéd ʾĔdōm participe à cette seconde montée. Il est parmi ceux qui jouent de la lyre (*1 Chroniques* 15:21). Il est aussi nommé avec [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəḥiyyāh]] comme portier du coffre (*1 Chroniques* 15:24).
 
 Une fois le coffre installé, il reste à son service. On le trouve parmi les musiciens d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 16:5). On le trouve encore aux portes, avec soixante-huit parents (*1 Chroniques* 16:38).
 
@@ -40,7 +40,7 @@ Avec leurs fils et leurs frères, ils sont soixante-deux, tous solides à la tâ
 
 ## Un seul homme ?
 
-Rien n'assure que toutes ces lignes parlent de la même personne. L'hôte du coffre est un homme de [[Gat|Gath]]. [[Gat|Gath]] est une ville des [[Pelishtim|Pəlishtīm]], mais une ville de la tribu de [[Lewi|Léwī]] s'appelle aussi Gath-Řimmōn (*Josué* 21:24). Le portier, lui, est rangé parmi les fils de [[Lewi|Léwī]].
+Rien n'assure que toutes ces lignes parlent de la même personne. L'hôte du coffre est un homme de [[Gat|Gath]]. [[Gat|Gath]] est une ville des [[Pelishtim|Pəlishtīm]], mais une ville de la tribu de [[Lewi|Léwī]] s'appelle aussi [[Gat-Rimmon|Gath-Řimmōn]] (*Josué* 21:24). Le portier, lui, est rangé parmi les fils de [[Lewi|Léwī]].
 
 Un seul verset cite deux fois ce nom, la seconde fois avec un père : « *ʿOvéd ʾĔdōm, fils de [[Yedutun|Yədīthūn]]* » (*1 Chroniques* 16:38). S'agit-il de l'hôte, d'un autre, ou de deux hommes ? Le texte ne tranche pas.
 

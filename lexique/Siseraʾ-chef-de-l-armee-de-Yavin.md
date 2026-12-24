@@ -15,13 +15,13 @@
 
 ## Neuf cents chars
 
-Sīsəřāʾ est le **sař**, le chef, de l'armée de [[Yavin-maître-de-Siseraʾ|Yāvīn]], qui règne à [[Ḥatsor|Ḥātsōř]]. Il habite Ḥăřoshèth ha-Gōyim. Il commande neuf cents chars de fer, et [[Yisraʾel|Yisřāʾél]] n'a rien de tel. L'oppression dure depuis vingt ans (*Juges* 4:3).
+Sīsəřāʾ est le **sař**, le chef, de l'armée de [[Yavin-maître-de-Siseraʾ|Yāvīn]], qui règne à [[Ḥatsor|Ḥātsōř]]. Il habite [[Ḥaroshet-ha-Goyim|Ḥăřoshèth ha-Gōyim]]. Il commande neuf cents chars de fer, et [[Yisraʾel|Yisřāʾél]] n'a rien de tel. L'oppression dure depuis vingt ans (*Juges* 4:3).
 
-Une femme, [[Devorah|Dəvōřāh]], rend la justice sous un palmier. Elle fait venir [[Baraq|Bāřāq]] et lui dit de rassembler dix mille hommes sur le mont Tāvōř. Il ne veut pas y aller sans elle. Elle ira, répond-elle, mais l'honneur ne sera pas pour lui : « *C'est par la main d'une femme que **YHWH** livrera Sīsəřāʾ* » (*Juges* 4:9).
+Une femme, [[Devorah|Dəvōřāh]], rend la justice sous un palmier. Elle fait venir [[Baraq|Bāřāq]] et lui dit de rassembler dix mille hommes sur le mont [[Tavor|Tāvōř]]. Il ne veut pas y aller sans elle. Elle ira, répond-elle, mais l'honneur ne sera pas pour lui : « *C'est par la main d'une femme que **YHWH** livrera Sīsəřāʾ* » (*Juges* 4:9).
 
 ## Le torrent de Qīshōn
 
-Quand Sīsəřāʾ apprend que [[Baraq|Bāřāq]] est sur la montagne, il fait avancer tous ses chars vers le torrent de Qīshōn. Dans la plaine, il devrait gagner.
+Quand Sīsəřāʾ apprend que [[Baraq|Bāřāq]] est sur la montagne, il fait avancer tous ses chars vers le torrent de [[Qishon|Qīshōn]]. Dans la plaine, il devrait gagner.
 
 [[Baraq|Bāřāq]] descend avec ses hommes, et **YHWH** jette la panique dans l'armée ennemie. Le chant de [[Devorah|Dəvōřāh]] parle d'étoiles qui combattent depuis le ciel et d'un torrent qui emporte tout (*Juges* 5:20-21). On imagine les roues prises dans la boue, mais le récit ne le dit pas.
 

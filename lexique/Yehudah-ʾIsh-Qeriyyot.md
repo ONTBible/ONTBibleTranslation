@@ -21,7 +21,7 @@ C'est ==le même **shém**== que celui du fils de [[Léʾāh]], [[Yehudah-fils-d
 
 ## Le surnom
 
-Marc l'appelle Ἰσκαριώθ, *Iskariōth* (Marc 3:19), Jean Ἰσκαριώτης, *Iskariōtēs*. On le lit le plus souvent *ʾīsh Qəřiyyōth*, ==l'homme de Qəřiyyōth==, une ville du midi de [[Yehudah|Yəhūdāh]] (Josué 15:25). D'autres lectures existent ; aucune n'est sûre, et les *Bəsōřōth* ne commentent pas son nom.
+Marc l'appelle Ἰσκαριώθ, *Iskariōth* (Marc 3:19), Jean Ἰσκαριώτης, *Iskariōtēs*. On le lit le plus souvent *ʾīsh [[Qeriyyot|Qəřiyyōth]]*, ==l'homme de [[Qeriyyot|Qəřiyyōth]]==, une ville du midi de [[Yehudah|Yəhūdāh]] (Josué 15:25). D'autres lectures existent ; aucune n'est sûre, et les *Bəsōřōth* ne commentent pas son nom.
 
 Jean le dit aussi ==fils de [[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn]]==, et le surnom se dit parfois du père : en Jean 6:71, les éditions ne s'accordent pas sur celui qui le porte, les unes l'accordant au père, les autres au fils. Ce surnom est ce qui le sépare de l'autre [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]] des Douze : « [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]]*, non pas l'Iskariōtēs* », écrit Jean 14:22.
 

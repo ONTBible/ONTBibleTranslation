@@ -15,7 +15,7 @@
 
 ## Trente fils, trente filles
 
-ʾIvtsān juge [[Yisraʾel|Yisřāʾél]] après [[Yiftaḥ|Yiftāḥ]], pendant sept ans. Il est de [[Beit-Leḥem|Béth Lèḥèm]] (*Juges* 12:8). Le livre retient surtout sa grande famille.
+ʾIvtsān juge [[Yisraʾel|Yisřāʾél]] après [[Yiftaḥ|Yiftāḥ]], pendant sept ans. Il est de Béth Lèḥèm (*Juges* 12:8). Le livre retient surtout sa grande famille.
 
 ==Il a trente fils et trente filles.== Il marie ses filles au-dehors et fait venir du dehors trente jeunes filles pour ses fils (*Juges* 12:9). Cela fait beaucoup de familles liées à la sienne. Le texte ne précise pas si « dehors » veut dire hors de son clan ou hors de sa tribu. Il est enterré dans sa ville.
 

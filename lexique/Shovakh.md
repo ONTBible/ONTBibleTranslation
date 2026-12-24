@@ -14,7 +14,7 @@
 
 ## À la tête des ʾĂřām
 
-[[Hadadʿezer|Hădadʿèzèř]] est un **mèlèkh** puissant du pays d'[[ʾAram|ʾĂřām]]. Ses troupes viennent d'être repoussées par [[Yoʾav|Yōʾāv]]. Il en fait venir d'autres, de l'autre côté du grand fleuve. Shōvakh, **sař** de son armée, c'est-à-dire son chef, marche devant elles jusqu'à Ḥélām (*2 Samuel* 10:16).
+[[Hadadʿezer|Hădadʿèzèř]] est un **mèlèkh** puissant du pays d'[[ʾAram|ʾĂřām]]. Ses troupes viennent d'être repoussées par [[Yoʾav|Yōʾāv]]. Il en fait venir d'autres, de l'autre côté du grand fleuve. Shōvakh, **sař** de son armée, c'est-à-dire son chef, marche devant elles jusqu'à [[Ḥelam|Ḥélām]] (*2 Samuel* 10:16).
 
 ## Une seule bataille
 

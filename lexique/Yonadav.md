@@ -24,7 +24,7 @@ Yōnādāv le détrompe : « [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] *seul est mort*
 
 ## Un frère, ou un autre nom ?
 
-Un fils de [[Shimʿah-fils-de-Yishay|Shimʿāh]], appelé Yəhōnāthān, tue à [[Gat|Gath]] un géant qui avait six doigts à chaque main et à chaque pied (*2 Samuel* 21:20-21 ; *1 Chroniques* 20:6-7). C'est sans doute un frère de Yōnādāv. Comme les deux noms se ressemblent, c'est peut-être aussi le même homme.
+Un fils de [[Shimʿah-fils-de-Yishay|Shimʿāh]], appelé [[Yehonatan-fils-de-Shimʿah|Yəhōnāthān]], tue à [[Gat|Gath]] un géant qui avait six doigts à chaque main et à chaque pied (*2 Samuel* 21:20-21 ; *1 Chroniques* 20:6-7). C'est sans doute un frère de Yōnādāv. Comme les deux noms se ressemblent, c'est peut-être aussi le même homme.
 
 ## Voir aussi
 

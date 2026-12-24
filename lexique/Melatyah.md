@@ -13,7 +13,7 @@
 
 ## Un homme de Givʿōn
 
-Məlatyāh est « *le [[Givʿon|Givʿōnī]]* », l'homme de [[Givʿon|Givʿōn]]. Au temps de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], les gens de cette ville étaient des étrangers. Ils avaient obtenu la vie sauve par une ruse, avec du pain sec et des habits usés (*Josué* 9:3-15). Bien des siècles après, un [[Givʿon|Givʿōnī]] vient aider à relever la muraille de [[Yerushalayim|Yəřūshālayim]]. Il travaille à côté de [[Yadon|Yādōn]], avec des hommes de sa ville et de Mitspāh (*Néhémie* 3:7).
+Məlatyāh est « *le [[Givʿon|Givʿōnī]]* », l'homme de [[Givʿon|Givʿōn]]. Au temps de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], les gens de cette ville étaient des étrangers. Ils avaient obtenu la vie sauve par une ruse, avec du pain sec et des habits usés (*Josué* 9:3-15). Bien des siècles après, un [[Givʿon|Givʿōnī]] vient aider à relever la muraille de [[Yerushalayim|Yəřūshālayim]]. Il travaille à côté de [[Yadon|Yādōn]], avec des hommes de sa ville et de [[Mitspah|Mitspāh]] (*Néhémie* 3:7).
 
 ## D'où nous le savons
 

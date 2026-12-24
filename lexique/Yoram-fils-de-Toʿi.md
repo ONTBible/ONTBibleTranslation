@@ -13,7 +13,7 @@
 
 ## En visite chez le vainqueur
 
-Yōřām est le fils de [[Toʿi|Toʿī]], **mèlèkh** de [[Ḥamati|Ḥămāth]]. Son père l'envoie féliciter [[Dawid|Dāwid]], qui vient de battre leur ennemi commun, [[Hadadʿezer|Hădadʿèzèř]]. Il arrive les mains pleines d'objets d'argent, d'or et de bronze (*2 Samuel* 8:10).
+Yōřām est le fils de [[Toʿi|Toʿī]], **mèlèkh** de [[Ḥamat|Ḥămāth]]. Son père l'envoie féliciter [[Dawid|Dāwid]], qui vient de battre leur ennemi commun, [[Hadadʿezer|Hădadʿèzèř]]. Il arrive les mains pleines d'objets d'argent, d'or et de bronze (*2 Samuel* 8:10).
 
 *1 Chroniques* raconte la même visite, mais appelle ce fils Hădōřām (*1 Chroniques* 18:10). Le texte n'explique ni cette différence, ni pourquoi un étranger porte ici un nom qui contient celui de **YHWH**.
 

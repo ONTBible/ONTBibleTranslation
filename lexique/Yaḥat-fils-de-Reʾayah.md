@@ -13,7 +13,7 @@
 
 ## Un ancêtre des gens de Tsořʿāh
 
-Les premiers chapitres de *1 Chroniques* rangent chaque tribu en familles, et souvent chaque famille en villages. Yaḥath est de la tribu de [[Yehudah|Yəhūdāh]]. Son père [[ha-Roʾeh|Řəʾāyāh]] est fils de [[Shoval-fils-de-Ḥur|Shōvāl]]. Il a lui-même deux fils, [[ʾAḥumay|ʾĂḥūmay]] et [[Lahad|Lāhad]]. D'eux sortent « *les familles du Tsāřəʿāthī* », les gens de Tsořʿāh (*1 Chroniques* 4:2). Les autres Yaḥath de la Bible sont de la tribu de [[Lewi|Léwī]].
+Les premiers chapitres de *1 Chroniques* rangent chaque tribu en familles, et souvent chaque famille en villages. Yaḥath est de la tribu de [[Yehudah|Yəhūdāh]]. Son père [[ha-Roʾeh|Řəʾāyāh]] est fils de [[Shoval-fils-de-Ḥur|Shōvāl]]. Il a lui-même deux fils, [[ʾAḥumay|ʾĂḥūmay]] et [[Lahad|Lāhad]]. D'eux sortent « *les familles du [[Tsorʿah|Tsāřəʿāthī]]* », les gens de [[Tsorʿah|Tsořʿāh]] (*1 Chroniques* 4:2). Les autres Yaḥath de la Bible sont de la tribu de [[Lewi|Léwī]].
 
 ## Voir aussi
 

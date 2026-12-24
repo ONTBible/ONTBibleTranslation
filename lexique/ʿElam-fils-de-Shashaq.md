@@ -13,7 +13,7 @@
 
 ## Un pays, un ancêtre, un fils
 
-Le premier ʿÉlām est [[ʿElam|un fils de Shém]], lui-même fils de [[Noaḥ]] (*Genèse* 10:22). Le pays a pris son nom. [[Daniyyeʾl|Dāniyyéʾl]] se verra plus tard, en vision, dans sa grande ville, Shūshan (*Daniel* 8:2).
+Le premier ʿÉlām est [[ʿElam|un fils de Shém]], lui-même fils de [[Noaḥ]] (*Genèse* 10:22). Le pays a pris son nom. [[Daniyyeʾl|Dāniyyéʾl]] se verra plus tard, en vision, dans sa grande ville, [[Shushan|Shūshan]] (*Daniel* 8:2).
 
 L'homme de cette liste n'a pas de lien connu avec ce pays. Il est le huitième fils de [[Shashaq|Shāshāq]], de la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:24).
 

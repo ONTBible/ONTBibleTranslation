@@ -14,7 +14,7 @@
 
 ## Le mari de la fille promise
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] avait promis sa fille aînée, [[Merav|Méřav]], à [[Dawid|Dāwid]]. Au moment de la lui donner, il la donne à ʿAdřīʾél (*1 Samuel* 18:19). Le texte n'explique pas ce changement. Il dit seulement que l'homme est de Məḥolāh.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] avait promis sa fille aînée, [[Merav|Méřav]], à [[Dawid|Dāwid]]. Au moment de la lui donner, il la donne à ʿAdřīʾél (*1 Samuel* 18:19). Le texte n'explique pas ce changement. Il dit seulement que l'homme est de [[ʾAvel-Meḥolah|Məḥolāh]].
 
 Bien plus tard, ʿAdřīʾél perd ses cinq fils le même jour. [[Dawid|Dāwid]] les livre aux gens de [[Givʿon|Givʿōn]], qui réclamaient justice contre la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*2 Samuel* 21:8). On ne sait pas s'il vivait encore.
 

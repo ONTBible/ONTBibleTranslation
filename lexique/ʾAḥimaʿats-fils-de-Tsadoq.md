@@ -17,11 +17,11 @@
 
 [[ʾAvshalom|ʾAvshālōm]] s'est soulevé contre [[Dawid|Dāwid]], son père. [[Dawid|Dāwid]] fuit [[Yerushalayim|Yəřūshālayim]]. Il renvoie pourtant dans la ville deux **kohănīm** fidèles, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] et [[ʾEvyatar|ʾÈvyāthāř]], avec leurs fils ʾĂḥīmaʿats et [[Yonatan|Yəhōnāthān]]. Les pères écouteront ce qui se dit autour d'[[ʾAvshalom|ʾAvshālōm]]. Les fils porteront les nouvelles (*2 Samuel* 15:36).
 
-Les deux jeunes hommes attendent hors des murs, à la source de Řogél. Ils ne peuvent pas entrer dans la ville sans être vus. Une servante vient leur dire ce qu'il faut savoir (*2 Samuel* 17:17).
+Les deux jeunes hommes attendent hors des murs, à la source de [[ʿEn-Rogel|Řogél]]. Ils ne peuvent pas entrer dans la ville sans être vus. Une servante vient leur dire ce qu'il faut savoir (*2 Samuel* 17:17).
 
 ## Au fond du puits
 
-Un garçon les aperçoit et prévient [[ʾAvshalom|ʾAvshālōm]]. Ils s'enfuient vite jusqu'à Baḥūřīm, chez un homme qui a un puits dans sa cour. Ils y descendent.
+Un garçon les aperçoit et prévient [[ʾAvshalom|ʾAvshālōm]]. Ils s'enfuient vite jusqu'à [[Baḥurim|Baḥūřīm]], chez un homme qui a un puits dans sa cour. Ils y descendent.
 
 La femme de la maison étend une couverture sur le puits et répand du grain dessus. On ne voit plus rien. Les serviteurs d'[[ʾAvshalom|ʾAvshālōm]] arrivent : « *Où sont ʾĂḥīmaʿats et [[Yonatan|Yəhōnāthān]] ?* » Ils ont passé l'eau, répond-elle. Les hommes cherchent, ne trouvent pas, et rentrent à [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 17:20).
 

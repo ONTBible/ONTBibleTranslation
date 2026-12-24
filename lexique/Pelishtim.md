@@ -12,7 +12,7 @@
 
 (*Pəlishtīm* / פְּלִשְׁתִּים) : ce sont ==les Philistins==, le peuple de la plaine côtière, au midi-occident de [[Kenaʿan|Kənaʿan]]. Le texte n'explique pas leur nom.
 
-Ils ont cinq villes, chacune avec son chef, un *séřèn* : [[ʿAzzah|ʿAzzāh]], [[ʾAshdod|ʾAshdōd]], ʾAshqəlōn, [[Gat|Gath]] et [[ʿEqron|ʿÈqřōn]] (Josué 13:3).
+Ils ont cinq villes, chacune avec son chef, un *séřèn* : [[ʿAzzah|ʿAzzāh]], [[ʾAshdod|ʾAshdōd]], [[ʾAshqelon|ʾAshqəlōn]], [[Gat|Gath]] et [[ʿEqron|ʿÈqřōn]] (Josué 13:3).
 
 ## D'où ils viennent
 
@@ -28,7 +28,7 @@ On les croit toujours ennemis, et ce n'est pas exact. Leur roi [[ʾAvimelekh|ʾ�
 
 ## La phrase d'ʿĀmōs
 
-« *N'ai-je pas fait monter [[Yisraʾel|Yisřāʾél]] de la terre de [[Mitsřayim]], et les Pəlishtīm de [[Kaftorim|Kaftōř]], et [[ʾAram|ʾĂřām]] de Qīř ?* » (Amos 9:7).
+« *N'ai-je pas fait monter [[Yisraʾel|Yisřāʾél]] de la terre de [[Mitsřayim]], et les Pəlishtīm de [[Kaftorim|Kaftōř]], et [[ʾAram|ʾĂřām]] de [[Qir|Qīř]] ?* » (Amos 9:7).
 
 **YHWH** parle de lui-même, et il met ==trois sorties sur la même ligne==. Celui qui a conduit [[Yisraʾel|Yisřāʾél]] a conduit aussi ses adversaires. Le verset s'adresse à [[Yisraʾel|Yisřāʾél]], et il commence par une autre comparaison : « *N'êtes-vous pas pour moi comme les fils de [[Koush|Kūsh]] ?* »
 

@@ -16,7 +16,7 @@
 
 « *Saluez ceux de chez Aristoboulos* » (*Romains* 16:10). La salutation va aux gens de sa maison : une maison comptait alors la famille, et souvent des serviteurs et des esclaves.
 
-==Aristoboulos lui-même n'est pas salué.== Était-il mort, absent, ou étranger à ce que croyaient les siens ? Le texte ne le dit pas. Son nom sert seulement à dire de quelle maison on parle. Il vient juste après celui d'[[Apelles|Apellēs]], dans la liste que [[Shaʾul-de-Tarsos|Shāʾūl]] adresse à Rōmē.
+==Aristoboulos lui-même n'est pas salué.== Était-il mort, absent, ou étranger à ce que croyaient les siens ? Le texte ne le dit pas. Son nom sert seulement à dire de quelle maison on parle. Il vient juste après celui d'[[Apelles|Apellēs]], dans la liste que [[Shaʾul-de-Tarsos|Shāʾūl]] adresse à [[Rome|Rōmē]].
 
 ## D'où nous le savons
 

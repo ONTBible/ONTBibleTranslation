@@ -17,7 +17,7 @@
 
 [[Yosef-fils-de-Yaʿaqov|Yōséf]] sort de prison. Il vient d'expliquer les rêves de [[Parʿoh-au-temps-de-Yosef|Pařʿoh]], et le voilà chargé de tout le pays. [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] lui passe son anneau au doigt, un collier d'or au cou. Il lui donne un nouveau nom, [[Yosef-fils-de-Yaʿaqov|Tsāfənath Paʿnéaḥ]]. Puis il lui donne ʾĀsənath « *pour **ʾishshāh*** » (*Genèse* 41:45).
 
-Elle vient d'une maison importante : son père est **kohén** de la ville d'ʾŌn, au service d'un sanctuaire de [[Mitsrayim|Mitsřayim]]. Le texte ne rapporte aucune parole d'elle, et ne dit pas ce qu'elle pense de ce mariage.
+Elle vient d'une maison importante : son père est **kohén** de la ville d'[[ʾOn-ville-de-Mitsrayim|ʾŌn]], au service d'un sanctuaire de [[Mitsrayim|Mitsřayim]]. Le texte ne rapporte aucune parole d'elle, et ne dit pas ce qu'elle pense de ce mariage.
 
 ## Deux fils avant la faim
 

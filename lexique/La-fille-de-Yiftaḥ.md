@@ -4,7 +4,7 @@
 
 Avant de combattre les gens de [[ʿAmmon|ʿAmmōn]], [[Yiftaḥ|Yiftāḥ]] a fait un vœu à **YHWH**. Si je reviens vainqueur, celui qui sortira de ma maison à ma rencontre, je le ferai monter en **ʿolāh**, une offrande qui brûle tout entière (*Juges* 11:30-31).
 
-Il gagne et rentre à la Mitspāh. Sa fille sort à sa rencontre, avec des tambourins et des danses. « *Elle était son unique* » (*Juges* 11:34). Le texte ne donne pas son nom.
+Il gagne et rentre à la [[Mitspah-de-Gilʿad|Mitspāh]]. Sa fille sort à sa rencontre, avec des tambourins et des danses. « *Elle était son unique* » (*Juges* 11:34). Le texte ne donne pas son nom.
 
 ## Deux mois dans les montagnes
 

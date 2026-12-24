@@ -18,7 +18,7 @@
 
 **YHWH** donna ce jour-là une grande victoire, dit le récit. La troupe revint derrière lui, seulement pour ramasser le butin.
 
-Le livre des *Chroniques* le place aussi à Pas Dammīm, avec [[Dawid|Dāwid]], près d'un champ d'orge que le peuple avait abandonné (*1 Chroniques* 11:13).
+Le livre des *Chroniques* le place aussi à [[Pas-Dammim|Pas Dammīm]], avec [[Dawid|Dāwid]], près d'un champ d'orge que le peuple avait abandonné (*1 Chroniques* 11:13).
 
 ## Voir aussi
 

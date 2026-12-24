@@ -13,7 +13,7 @@
 
 ## Une ferme à ʾĀvél Məḥōlāh
 
-Shāfāt est le père d'[[ʾElishaʿ|ʾĔlīshāʿ]]. La famille vit à ʾĀvél Məḥōlāh. Elle a de la terre et des bêtes : quand [[ʾEliyyahu|ʾÉliyyāhū]] arrive, douze paires de bœufs labourent, et le fils mène la dernière (*1 Rois* 19:19).
+Shāfāt est le père d'[[ʾElishaʿ|ʾĔlīshāʿ]]. La famille vit à [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]]. Elle a de la terre et des bêtes : quand [[ʾEliyyahu|ʾÉliyyāhū]] arrive, douze paires de bœufs labourent, et le fils mène la dernière (*1 Rois* 19:19).
 
 [[ʾEliyyahu|ʾÉliyyāhū]] jette son manteau sur le jeune homme. C'est un appel à le suivre. [[ʾElishaʿ|ʾĔlīshāʿ]] demande une seule chose : « *Que j'embrasse mon père et ma mère, et j'irai derrière toi* » (*1 Rois* 19:20). Puis il tue sa paire de bœufs, fait un repas pour les gens, et part.
 

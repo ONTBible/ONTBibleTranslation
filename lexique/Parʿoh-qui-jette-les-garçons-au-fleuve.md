@@ -16,7 +16,7 @@
 
 Un nouveau **mèlèkh** règne sur [[Mitsrayim|Mitsřayim]]. Il n'a pas connu [[Yosef-fils-de-Yaʿaqov|Yōséf]], l'homme qui avait sauvé le pays de la faim. Il voit seulement que les fils de [[Yisraʾel|Yisřāʾél]] sont partout, et il a peur : en cas de guerre, ils se mettraient du côté de l'ennemi. « *Allons, soyons habiles avec lui* », dit-il en parlant de ce peuple (*Exode* 1:10).
 
-Il place sur eux des **sāřīm**, des chefs de corvée. Les fils de [[Yisraʾel|Yisřāʾél]] lui bâtissent deux villes de réserves, Pithom et Řaʿamsés (*Exode* 1:11). On leur rend la vie amère avec l'argile et les briques. Mais plus on les écrase, plus ils se multiplient.
+Il place sur eux des **sāřīm**, des chefs de corvée. Les fils de [[Yisraʾel|Yisřāʾél]] lui bâtissent deux villes de réserves, Pithom et [[Raʿamses|Řaʿamsés]] (*Exode* 1:11). On leur rend la vie amère avec l'argile et les briques. Mais plus on les écrase, plus ils se multiplient.
 
 ## L'ordre donné aux accoucheuses
 

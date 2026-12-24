@@ -15,7 +15,7 @@
 
 ʾĂřiday est le neuvième des dix fils de [[Haman|Hāmān]] (*Esther* 9:9). Il vient entre [[ʾArisay|ʾĂřīsay]], dont le nom ne diffère que par une lettre ou deux, et [[Wayzataʾ|Wayzāthāʾ]].
 
-Tous sont tués le même jour à Shūshan. Le livre ne leur donne ni âge, ni charge, ni parole. On sait seulement de qui ils étaient les fils.
+Tous sont tués le même jour à [[Shushan|Shūshan]]. Le livre ne leur donne ni âge, ni charge, ni parole. On sait seulement de qui ils étaient les fils.
 
 ## Voir aussi
 

@@ -14,7 +14,7 @@
 
 ## Un lion, un jour de neige
 
-Bənāyāhū, fils de [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]], vient de Qavtsəʾél, une ville du midi de [[Yehudah|Yəhūdāh]]. Le texte raconte trois de ses exploits.
+Bənāyāhū, fils de [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]], vient de [[Qavtseʾel|Qavtsəʾél]], une ville du midi de [[Yehudah|Yəhūdāh]]. Le texte raconte trois de ses exploits.
 
 Il a frappé les deux ʾĂřiʾél de [[Moʾav|Mōʾāv]] ; on ne sait pas bien ce que ce mot désigne. Un jour de neige, il est descendu dans une citerne et y a tué un lion (*2 Samuel* 23:20).
 
@@ -24,13 +24,13 @@ Il a aussi affronté un homme de [[Mitsrayim|Mitsřayim]], un géant de cinq cou
 
 [[Dawid|Dāwid]] a autour de lui trente **gibbōřīm**, des combattants d'élite, et trois autres au-dessus de tous. Bənāyāhū est plus honoré que les trente, sans égaler les trois. [[Dawid|Dāwid]] le met à la tête de sa garde (*2 Samuel* 23:23).
 
-Il commande les Kəřéthī et les Pəléthī, des soldats attachés à la personne du **mèlèkh** (*2 Samuel* 20:23). Une autre liste lui donne aussi la troupe du troisième mois : vingt-quatre mille hommes, dont son fils [[ʿAmmizavad|ʿAmmīzāvād]] s'occupe avec lui (*1 Chroniques* 27:5-6).
+Il commande les [[Kereti|Kəřéthī]] et [[Peleti|les Pəléthī]], des soldats attachés à la personne du **mèlèkh** (*2 Samuel* 20:23). Une autre liste lui donne aussi la troupe du troisième mois : vingt-quatre mille hommes, dont son fils [[ʿAmmizavad|ʿAmmīzāvād]] s'occupe avec lui (*1 Chroniques* 27:5-6).
 
 ## « ʾĀmén »
 
 [[Dawid|Dāwid]] vieillit. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] se proclame **mèlèkh** sans le prévenir. Bənāyāhū ne le suit pas (*1 Rois* 1:8).
 
-[[Dawid|Dāwid]] choisit [[Shelomoh|Shəlomoh]] et donne ses ordres. Bənāyāhū répond le premier : « *ʾĀmén ! Qu'ainsi parle **YHWH**, l'**ʾĔlohīm** de mon seigneur le **mèlèkh*** » (*1 Rois* 1:36). Puis il escorte [[Shelomoh|Shəlomoh]] jusqu'à la source de Giḥōn avec ses hommes.
+[[Dawid|Dāwid]] choisit [[Shelomoh|Shəlomoh]] et donne ses ordres. Bənāyāhū répond le premier : « *ʾĀmén ! Qu'ainsi parle **YHWH**, l'**ʾĔlohīm** de mon seigneur le **mèlèkh*** » (*1 Rois* 1:36). Puis il escorte [[Shelomoh|Shəlomoh]] jusqu'à la source de [[Giḥon-source-de-Yerushalayim|Giḥōn]] avec ses hommes.
 
 ## L'homme qui exécute
 

@@ -2,7 +2,7 @@
 
 ## Un Grec de Lustra
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] passe par Derbē et Lustra, deux villes de l'actuelle Turquie. Il y rencontre un disciple, [[Timoteos|Timotheos]], « *fils d'une Yəhūdīth qui avait l'**ʾĕmūnāh**, mais d'un père grec* » (*Actes* 16:1). Le livre n'en dit pas plus sur cet homme. Son nom n'est pas donné. Celui de sa femme se lit ailleurs : [[Eunike|Eunikē]] (*2 Timothée* 1:5).
+[[Shaʾul-de-Tarsos|Shāʾūl]] passe par [[Derbe|Derbē]] et Lustra, deux villes de l'actuelle Turquie. Il y rencontre un disciple, [[Timoteos|Timotheos]], « *fils d'une Yəhūdīth qui avait l'**ʾĕmūnāh**, mais d'un père grec* » (*Actes* 16:1). Le livre n'en dit pas plus sur cet homme. Son nom n'est pas donné. Celui de sa femme se lit ailleurs : [[Eunike|Eunikē]] (*2 Timothée* 1:5).
 
 ## Tout le monde le savait
 

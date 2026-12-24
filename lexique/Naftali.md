@@ -16,15 +16,15 @@ Sur l'homme lui-même, on ne sait presque rien. Il descend à [[Mitsrayim|Mitsř
 
 ## Un pays au bord du lac
 
-Ses descendants reçoivent les hauteurs du septentrion et le bord du lac de Kinnèřèth. Une de leurs villes, Qèdèsh, sert de refuge : celui qui a tué quelqu'un sans le vouloir peut y courir pour échapper à la vengeance (*Josué* 20:7).
+Ses descendants reçoivent les hauteurs du septentrion et le bord du lac de [[Kinneret|Kinnèřèth]]. Une de leurs villes, Qèdèsh, sert de refuge : celui qui a tué quelqu'un sans le vouloir peut y courir pour échapper à la vengeance (*Josué* 20:7).
 
-Ils ne chassent pas tout le monde. À Béth Shèmèsh et à Béth ʿĂnāth, les gens de [[Kenaʿan|Kənaʿan]] restent, et Naftālī vit au milieu d'eux (*Juges* 1:33).
+Ils ne chassent pas tout le monde. À Béth Shèmèsh et à [[Bet-ʿAnat|Béth ʿĂnāth]], les gens de [[Kenaʿan|Kənaʿan]] restent, et Naftālī vit au milieu d'eux (*Juges* 1:33).
 
 ## Dix mille hommes sur une montagne
 
 C'est à Qèdèsh qu'habite [[Baraq|Bāřāq]]. [[Devorah|Dəvōřāh]] le fait appeler et lui dit de prendre dix mille hommes de Naftālī et de [[Zevulun|Zəvūlun]]. En face, il y a [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] et ses chars. [[Baraq|Bāřāq]] veut bien, mais pas sans elle : « *Si tu viens avec moi, j'irai* » (*Juges* 4:8).
 
-Ils montent ensemble au mont Tāvōř, et ils gagnent. Dans le chant de victoire, Naftālī se tient « *sur les hauteurs du champ* » (*Juges* 5:18), là où l'on risque sa vie.
+Ils montent ensemble au mont [[Tavor|Tāvōř]], et ils gagnent. Dans le chant de victoire, Naftālī se tient « *sur les hauteurs du champ* » (*Juges* 5:18), là où l'on risque sa vie.
 
 Plus tard, des hommes de Naftālī répondent aussi à l'appel de [[Gidʿon|Gidʿōn]] (*Juges* 6:35). Et le jour où l'on fait de [[Dawid|Dāwid]] le **mèlèkh** de tout [[Yisraʾel|Yisřāʾél]], ceux de Naftālī arrivent avec des ânes, des chameaux et des mulets chargés de farine, de figues et de vin (*1 Chroniques* 12:41 (12:40)).
 

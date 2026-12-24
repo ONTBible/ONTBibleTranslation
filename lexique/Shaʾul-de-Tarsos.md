@@ -20,7 +20,7 @@ Les lettres שאול, sans leurs voyelles, sont aussi celles du **Shəʾōl**. S
 
 ## L'homme de Tarsos
 
-Il naît à *Tarsos* (Tarse), en *Kilikia* (Cilicie), et grandit à [[Yerushalayim|Yəřūshālayim]], « *aux pieds de* [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] » (*Actes des apôtres* 22:3). Arrêté dans le Temple, il dit d'où il vient : « *je suis un homme* yəhūdī, *de* Tarsos *en* Kilikia, *citoyen d'une ville qui n'est pas sans renom* » (*Actes des apôtres* 21:39).
+Il naît à *Tarsos* (Tarse), en *Kilikia* (Cilicie), et grandit à [[Yerushalayim|Yəřūshālayim]], « *aux pieds de* [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] » (*Actes des apôtres* 22:3). Arrêté dans le Temple, il dit d'où il vient : « *je suis un homme* yəhūdī, *de* [[Tarsos]] *en* Kilikia, *citoyen d'une ville qui n'est pas sans renom* » (*Actes des apôtres* 21:39).
 
 Le récit le fait entrer en silence. Des hommes lapident *Stefanos* (Étienne) hors de la ville, et les témoins déposent leurs vêtements « *aux pieds d'un jeune homme qu'on appelait* Saulos » (*Actes des apôtres* 7:58). Puis il entre dans les maisons et traîne au-dehors ceux du **qāhāl**, hommes et femmes (*Actes des apôtres* 8:3).
 

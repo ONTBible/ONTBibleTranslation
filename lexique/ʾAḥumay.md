@@ -14,9 +14,9 @@
 
 ## Une famille de Tsořʿāh
 
-ʾĂḥūmay et son frère [[Lahad|Lāhad]] sont fils de [[Yaḥat-fils-de-Reʾayah|Yaḥath]], dans la tribu de [[Yehudah|Yəhūdāh]]. Le verset conclut : « *ce sont les familles du Tsāřəʿāthī* », c'est-à-dire des gens de Tsořʿāh (*1 Chroniques* 4:2).
+ʾĂḥūmay et son frère [[Lahad|Lāhad]] sont fils de [[Yaḥat-fils-de-Reʾayah|Yaḥath]], dans la tribu de [[Yehudah|Yəhūdāh]]. Le verset conclut : « *ce sont les familles du [[Tsorʿah|Tsāřəʿāthī]]* », c'est-à-dire des gens de [[Tsorʿah|Tsořʿāh]] (*1 Chroniques* 4:2).
 
-Tsořʿāh est un village des collines basses, à l'occident. C'est de là que venait [[Manoaḥ|Mānōaḥ]], le père de [[Shimshon|Shimshōn]], l'homme à la force immense (*Juges* 13:2). La liste rattache donc un village à une famille.
+[[Tsorʿah|Tsořʿāh]] est un village des collines basses, à l'occident. C'est de là que venait [[Manoaḥ|Mānōaḥ]], le père de [[Shimshon|Shimshōn]], l'homme à la force immense (*Juges* 13:2). La liste rattache donc un village à une famille.
 
 ## Voir aussi
 

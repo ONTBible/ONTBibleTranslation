@@ -14,7 +14,7 @@
 
 ## Un beau mot pour nom
 
-Un seul homme de la Bible s'appelle ainsi. On le connaît par son fils, [[Ben-Ḥesed|Bèn-Ḥèsèd]], intendant de [[Shelomoh|Shəlomoh]] à ʾĂřubbōth (*1 Rois* 4:10). La liste ne parle que du fils et de son territoire. Du père, elle ne garde que le nom.
+Un seul homme de la Bible s'appelle ainsi. On le connaît par son fils, [[Ben-Ḥesed|Bèn-Ḥèsèd]], intendant de [[Shelomoh|Shəlomoh]] à [[ʾArubbot|ʾĂřubbōth]] (*1 Rois* 4:10). La liste ne parle que du fils et de son territoire. Du père, elle ne garde que le nom.
 
 ## Voir aussi
 

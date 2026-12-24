@@ -13,7 +13,7 @@
 
 ## Père de Béth Gādéř
 
-Trois frères, trois villes. [[Shoval-fils-de-Ḥur|Shōvāl]] est père de Qiřyath Yəʿāřīm, [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]] est père de [[Beit-Leḥem|Béth Lèḥèm]], et Ḥāřéf est « *père de Béth Gādéř* » (*1 Chroniques* 2:51). Leur père à tous est [[Ḥur-de-Yehudah|Ḥūř]].
+Trois frères, trois villes. [[Shoval-fils-de-Ḥur|Shōvāl]] est père de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]] est père de [[Beit-Leḥem|Béth Lèḥèm]], et Ḥāřéf est « *père de [[Bet-Gader|Béth Gādéř]]* » (*1 Chroniques* 2:51). Leur père à tous est [[Ḥur-de-Yehudah|Ḥūř]].
 
 Les deux premières villes sont célèbres. La troisième n'est nommée qu'ici. Son nom veut dire « maison de la clôture ». La liste donne ensuite des descendants à ses deux frères, et plus rien à Ḥāřéf.
 

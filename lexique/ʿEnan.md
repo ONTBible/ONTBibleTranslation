@@ -13,7 +13,7 @@
 
 ## Un nom d'homme et un nom de lieu
 
-Le même nom se trouve sur la carte. Quand **YHWH** trace à [[Mosheh|Moshèh]] les limites du pays de [[Kenaʿan|Kənaʿan]], la frontière du septentrion s'arrête à Ḥătsař ʿÉnān, « l'enclos de ʿÉnān » (*Nombres* 34:9). De là, la limite de l'orient commence à descendre.
+Le même nom se trouve sur la carte. Quand **YHWH** trace à [[Mosheh|Moshèh]] les limites du pays de [[Kenaʿan|Kənaʿan]], la frontière du septentrion s'arrête à [[Ḥatsar-ʿEnan|Ḥătsař ʿÉnān]], « l'enclos de ʿÉnān » (*Nombres* 34:9). De là, la limite de l'orient commence à descendre.
 
 Rien ne relie cet endroit au père d'[[ʾAḥiraʿ|ʾĂḥīřaʿ]]. L'homme vit au désert, et il n'a jamais vu cette frontière. Mais le nom convient bien à un lieu où l'eau sort de terre.
 

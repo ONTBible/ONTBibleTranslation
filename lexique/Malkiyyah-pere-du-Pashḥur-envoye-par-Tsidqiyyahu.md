@@ -17,9 +17,9 @@ Malkiyyāh est nommé derrière son fils [[Pashḥur-fils-de-Malkiyyah-envoye-pa
 
 ## La citerne de Malkiyyāhū
 
-On jette alors [[Yirmeyahu|Yiřməyāhū]] « *dans la citerne de Malkiyyāhū, fils du **mèlèkh*** » (*Jérémie* 38:6). Elle se trouve dans la cour de la garde. Il n'y a plus d'eau au fond, seulement de la boue, et [[Yirmeyahu|Yiřməyāhū]] s'y enfonce.
+On jette alors [[Yirmeyahu|Yiřməyāhū]] « *dans la citerne de [[Malkiyyahu-fils-du-melekh|Malkiyyāhū]], fils du **mèlèkh*** » (*Jérémie* 38:6). Elle se trouve dans la cour de la garde. Il n'y a plus d'eau au fond, seulement de la boue, et [[Yirmeyahu|Yiřməyāhū]] s'y enfonce.
 
-Ce Malkiyyāhū est-il le père de [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]] ? Le nom est le même, à une petite différence d'écriture près, et les deux paraissent à cinq versets de distance. Le texte ne dit pas que ce soit le même homme. « Fils du **mèlèkh** » peut vouloir dire qu'il était de la famille royale, ou qu'il servait au palais.
+[[Malkiyyahu-fils-du-melekh|Ce Malkiyyāhū]] est-il le père de [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]] ? Le nom est le même, à une petite différence d'écriture près, et les deux paraissent à cinq versets de distance. Le texte ne dit pas que ce soit le même homme. « Fils du **mèlèkh** » peut vouloir dire qu'il était de la famille royale, ou qu'il servait au palais.
 
 ## Voir aussi
 

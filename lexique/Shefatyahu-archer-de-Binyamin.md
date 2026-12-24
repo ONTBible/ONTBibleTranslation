@@ -17,7 +17,7 @@
 
 Des cinq hommes de [[Binyamin|Binyāmin]] nommés dans le verset, lui seul a un surnom (*1 Chroniques* 12:6 (12:5)). Mais il s'écrit d'une façon et se lit d'une autre : *Ḥařīfī* ou *Ḥařūfī*. C'est peut-être le nom d'une famille. On trouve bien des « *fils de [[Ḥarif|Ḥāřīf]]* » au retour de [[Bavel|Bāvèl]] (*Néhémie* 7:24).
 
-Shəfatyāhū arrive à Tsīqəlag avec [[Shemaryahu|Shəmařyāhū]], cité juste avant lui.
+Shəfatyāhū arrive à [[Tsiqlag|Tsīqəlag]] avec [[Shemaryahu|Shəmařyāhū]], cité juste avant lui.
 
 ## Le même nom
 

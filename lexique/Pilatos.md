@@ -12,13 +12,13 @@
 
 ## Le gouverneur de Yəhūdāh
 
-Pilatos gouverne [[Yehudah|Yəhūdāh]] pour Rōmē, au temps de l'empereur [[Tiberios]]. *Luc* rapporte un acte violent : il a mêlé le sang de gens de [[Galil|Gālīl]] à celui des bêtes qu'ils offraient (*Luc* 13:1). On n'en sait pas plus sur cette affaire.
+Pilatos gouverne [[Yehudah|Yəhūdāh]] pour [[Rome|Rōmē]], au temps de l'empereur [[Tiberios]]. *Luc* rapporte un acte violent : il a mêlé le sang de gens de [[Galil|Gālīl]] à celui des bêtes qu'ils offraient (*Luc* 13:1). On n'en sait pas plus sur cette affaire.
 
 ## « Es-tu le roi des Yəhūdīm ? »
 
 Un matin, on lui amène [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], attaché. Ceux qui l'accusent n'ont pas le droit de mettre quelqu'un à mort. Il leur faut donc la décision du gouverneur (*Jean* 18:31).
 
-Pilatos lui pose la question qui intéresse Rōmē : « *Es-tu le roi des [[Yehudah|Yəhūdīm]] ?* » [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *C'est toi qui le dis* » (*Marc* 15:2). Puis il se tait, et Pilatos s'en étonne.
+Pilatos lui pose la question qui intéresse [[Rome|Rōmē]] : « *Es-tu le roi des [[Yehudah|Yəhūdīm]] ?* » [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *C'est toi qui le dis* » (*Marc* 15:2). Puis il se tait, et Pilatos s'en étonne.
 
 Chez *Jean*, ils se parlent plus longuement. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit qu'il est venu pour témoigner de la vérité. « *Qu'est-ce que la vérité ?* » demande Pilatos (*Jean* 18:38). Il sort sans attendre la réponse.
 

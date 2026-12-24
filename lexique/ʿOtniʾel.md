@@ -14,7 +14,7 @@
 
 ## Une ville contre un mariage
 
-[[Kalev|Kālév]] promet sa fille [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] à celui qui prendra Qiřyath Séfèř. ʿOthnīʾél, fils de [[Qenaz-pere-de-ʿOtniʾel|Qənaz]], la prend (*Josué* 15:17). Avec sa femme, il reçoit une terre sèche, puis, parce qu'elle le demande, des sources.
+[[Kalev|Kālév]] promet sa fille [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] à celui qui prendra [[Devir-ville-de-Yehudah|Qiřyath Séfèř]]. ʿOthnīʾél, fils de [[Qenaz-pere-de-ʿOtniʾel|Qənaz]], la prend (*Josué* 15:17). Avec sa femme, il reçoit une terre sèche, puis, parce qu'elle le demande, des sources.
 
 ## Le premier juge
 

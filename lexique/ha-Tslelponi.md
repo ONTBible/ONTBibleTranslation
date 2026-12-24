@@ -13,7 +13,7 @@
 
 ## La sœur qu'on n'a pas oubliée
 
-Le verset cite trois frères, liés à la ville de ʿÉtām, en [[Yehudah|Yəhūdāh]] : [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]] et [[Yidbash|Yidbāsh]]. Puis il ajoute : « *et le **shém** de leur sœur était ha-Tslèlpōnī* » (*1 Chroniques* 4:3).
+Le verset cite trois frères, liés à la ville de [[ʿEtam|ʿÉtām]], en [[Yehudah|Yəhūdāh]] : [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]] et [[Yidbash|Yidbāsh]]. Puis il ajoute : « *et le **shém** de leur sœur était ha-Tslèlpōnī* » (*1 Chroniques* 4:3).
 
 Dans ces listes, les femmes sont rares. D'ordinaire, on les nomme comme mères ou comme épouses. Elle, on la nomme sans mari et sans enfant. Le texte n'en donne pas la raison.
 

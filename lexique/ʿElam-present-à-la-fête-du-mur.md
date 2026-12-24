@@ -13,7 +13,7 @@
 
 ## Le nom d'un pays lointain
 
-ʿÉlām est aussi un pays, à l'orient de [[Bavel|Bāvèl]]. Sa ville, Shūshan, est celle où [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] servait le roi avant de venir réparer le mur (*Néhémie* 1:1). Un homme de ce nom se tient maintenant dans la maison de Dieu, à [[Yerushalayim|Yəřūshālayim]], le jour de la fête. Il est le septième d'une liste de huit, qui suit celle des joueurs de trompette (*Néhémie* 12:42). Rien ne dit que sa famille venait de là-bas.
+ʿÉlām est aussi un pays, à l'orient de [[Bavel|Bāvèl]]. Sa ville, [[Shushan|Shūshan]], est celle où [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] servait le roi avant de venir réparer le mur (*Néhémie* 1:1). Un homme de ce nom se tient maintenant dans la maison de Dieu, à [[Yerushalayim|Yəřūshālayim]], le jour de la fête. Il est le septième d'une liste de huit, qui suit celle des joueurs de trompette (*Néhémie* 12:42). Rien ne dit que sa famille venait de là-bas.
 
 ## Le même nom
 

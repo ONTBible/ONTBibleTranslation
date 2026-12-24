@@ -31,7 +31,7 @@ Il rentre et dit au malade : « *Il m'a dit que tu vivras* ». Le lendemain, i
 
 ## La terreur des deux pays
 
-Il se bat contre [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], à Řāmoth [[Gilʿad|Gilʿād]]. Les soldats d'[[ʾAram|ʾĂřām]] blessent [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] (*2 Rois* 8:28). Plus tard, il prend à [[Yisraʾel|Yisřāʾél]] toutes les terres à l'orient du [[Yarden|Yařdén]] (*2 Rois* 10:32-33).
+Il se bat contre [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], à [[Ramot-Gilʿad|Řāmoth Gilʿād]]. Les soldats d'[[ʾAram|ʾĂřām]] blessent [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] (*2 Rois* 8:28). Plus tard, il prend à [[Yisraʾel|Yisřāʾél]] toutes les terres à l'orient du [[Yarden|Yařdén]] (*2 Rois* 10:32-33).
 
 Il descend ensuite jusqu'à [[Gat|Gath]], chez les [[Pelishtim|Pəlishtīm]], la prend, et se tourne vers [[Yerushalayim|Yəřūshālayim]]. Le **mèlèkh** [[Yoʾash|Yōʾāsh]] lui envoie tout l'or de la maison de **YHWH** et du palais. Ḥăzāʾél s'en va (*2 Rois* 12:18-19 (12:17-18)).
 

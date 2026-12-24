@@ -14,13 +14,13 @@
 
 ## Un chef d'ʾĀshéř
 
-Ḥannīʾél est nommé entre [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] et [[Ritsyaʾ|Řitsyāʾ]]. Le verset en fait des fils de ʿUllāʾ, qui est peut-être [[Shuʿal|Shūʿāl]] (*1 Chroniques* 7:39).
+Ḥannīʾél est nommé entre [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] et [[Ritsyaʾ|Řitsyāʾ]]. Le verset en fait des fils de [[ʿUllaʾ|ʿUllāʾ]], qui est peut-être [[Shuʿal|Shūʿāl]] (*1 Chroniques* 7:39).
 
 Au temps du partage du pays, un [[Ḥanniʾel-fils-d-ʾEfod|autre Ḥannīʾél]] représente la tribu de [[Menashsheh|Mənashshèh]]. Il aide à donner à chaque famille sa part de terre (*Nombres* 34:23).
 
 ## Voir aussi
 
-Sa maison : ʿUllāʾ son père, peut-être [[Shuʿal|Shūʿāl]].
+Sa maison : [[ʿUllaʾ|ʿUllāʾ]] son père, peut-être [[Shuʿal|Shūʿāl]].
 
 Ses frères : [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] et [[Ritsyaʾ|Řitsyāʾ]].
 

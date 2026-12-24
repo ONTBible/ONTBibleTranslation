@@ -39,7 +39,7 @@ Le verset suivant amène les rois de [[Tařshīsh]], des îles, de [[Shevaʾ|Sh�
 
 L'oreille entend d'ailleurs la paire des ruines, *tsiyyīm* puis *ʾiyyīm*. Mais les *ʾiyyīm* de ce psaume sont les îles. Ceux qui se répondent dans les palais déserts de [[Bāvèl]] (*Ésaïe* 13:22) sont des bêtes. ==Même son, autre mot.==
 
-Un autre psaume rappelle une victoire des premiers temps : « *c'est toi qui as écrasé les têtes de Liwyāthān ; tu l'as donné en nourriture au peuple, aux **tsiyyīm*** » (*tittənènnū maʾăkhāl lə-ʿām lə-tsiyyīm* / תִּתְּנֶנּוּ מַאֲכָל לְעָם לְצִיִּים), *Psaumes* 74:14. Le peuple du désert, ou les bêtes du désert : le verset n'en dit pas plus.
+Un autre psaume rappelle une victoire des premiers temps : « *c'est toi qui as écrasé les têtes de [[Liwyatan|Liwyāthān]] ; tu l'as donné en nourriture au peuple, aux **tsiyyīm*** » (*tittənènnū maʾăkhāl lə-ʿām lə-tsiyyīm* / תִּתְּנֶנּוּ מַאֲכָל לְעָם לְצִיִּים), *Psaumes* 74:14. Le peuple du désert, ou les bêtes du désert : le verset n'en dit pas plus.
 
 Le sixième emploi est le plus obscur. Il parle du pays des [[Kasdīm]] : « [[ʾAssur|ʾAshshūř]] *l'a fondé pour les **tsiyyīm*** » (*ʾAshshūř yəsādāh lə-tsiyyīm* / אַשּׁוּר יְסָדָהּ לְצִיִּים), *Ésaïe* 23:13. La suite du verset parle de tours et de palais mis en ruine, et le texte y est difficile à lire.
 

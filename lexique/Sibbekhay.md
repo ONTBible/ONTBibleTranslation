@@ -14,7 +14,7 @@
 
 ## Un exploit
 
-Sibbəkhay fait partie des **gibbōřīm** de [[Dawid|Dāwid]], ses combattants les plus vaillants (*1 Chroniques* 11:29). Un combat l'a rendu célèbre. Face aux [[Pelishtim|Pəlishtīm]], il abat [[Saf]], un descendant de [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]] (*2 Samuel* 21:18). Le livre des *Chroniques* place la bataille à Gèzèř (*1 Chroniques* 20:4).
+Sibbəkhay fait partie des **gibbōřīm** de [[Dawid|Dāwid]], ses combattants les plus vaillants (*1 Chroniques* 11:29). Un combat l'a rendu célèbre. Face aux [[Pelishtim|Pəlishtīm]], il abat [[Saf]], un descendant de [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]] (*2 Samuel* 21:18). Le livre des *Chroniques* place la bataille à [[Gezer|Gèzèř]] (*1 Chroniques* 20:4).
 
 ## Le huitième mois
 

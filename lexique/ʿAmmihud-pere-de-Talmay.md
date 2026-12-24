@@ -16,7 +16,7 @@
 
 ## Le père d'un hôte
 
-[[ʾAvshalom|ʾAvshālōm]] a fait tuer son frère [[ʾAmnon-fils-de-Dawid|ʾAmnōn]]. Il s'enfuit « *chez [[Talmay-roi-de-Geshur|Talmay]], fils d'ʿAmmīhūd, **mèlèkh** de Gəshūř* » (*2 Samuel* 13:37). Il y reste trois ans. [[Talmay-roi-de-Geshur|Talmay]] est le père de sa mère (*2 Samuel* 3:3) : ʿAmmīhūd serait donc un de ses arrière-grands-pères.
+[[ʾAvshalom|ʾAvshālōm]] a fait tuer son frère [[ʾAmnon-fils-de-Dawid|ʾAmnōn]]. Il s'enfuit « *chez [[Talmay-roi-de-Geshur|Talmay]], fils d'ʿAmmīhūd, **mèlèkh** de [[Geshur|Gəshūř]]* » (*2 Samuel* 13:37). Il y reste trois ans. [[Talmay-roi-de-Geshur|Talmay]] est le père de sa mère (*2 Samuel* 3:3) : ʿAmmīhūd serait donc un de ses arrière-grands-pères.
 
 Les lettres du manuscrit donnent un nom un peu différent, ʿAmmīḥūř. Ce sont les lecteurs anciens qui ont noté, en marge, de lire ʿAmmīhūd. Les deux noms se ressemblent beaucoup en hébreu.
 

@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Tsofař* / צֹפַר). On ne sait pas ce que ce nom veut dire. Il est Naʿămāthī, d'un lieu nommé Naʿămāh qu'on ne sait pas situer.
+(*Tsofař* / צֹפַר). On ne sait pas ce que ce nom veut dire. Il est [[Naʿamati|Naʿămāthī]], d'un lieu nommé Naʿămāh qu'on ne sait pas situer.
 
 ## Le plus dur des trois
 

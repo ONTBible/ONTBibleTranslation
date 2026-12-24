@@ -21,7 +21,7 @@ Il a vingt-trois ans. Son frère [[Yehoyaqim|Yəhōyāqīm]] en a deux de plus, 
 
 ## Trois mois
 
-[[Nekho|Nəkhō]] ne laisse pas faire. Il enchaîne Yəhōʾāḥāz à Řivlāh, impose un lourd tribut au pays et met [[Yehoyaqim|Yəhōyāqīm]] à sa place. ==Yəhōʾāḥāz est emmené en [[Mitsrayim|Mitsřayim]], et il y meurt== (*2 Rois* 23:33-34).
+[[Nekho|Nəkhō]] ne laisse pas faire. Il enchaîne Yəhōʾāḥāz à [[Rivlah|Řivlāh]], impose un lourd tribut au pays et met [[Yehoyaqim|Yəhōyāqīm]] à sa place. ==Yəhōʾāḥāz est emmené en [[Mitsrayim|Mitsřayim]], et il y meurt== (*2 Rois* 23:33-34).
 
 ## Celui qu'il faut pleurer
 

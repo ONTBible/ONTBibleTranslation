@@ -30,7 +30,7 @@ Le texte ne dit pas où était ce livre, ni depuis combien de temps on l'avait p
 
 ## Il vide le temple
 
-Le **mèlèkh** lui donne un nouvel ordre : sortir du temple tous les objets faits pour [[Baʿal]], pour [[ʾAsherah|ʾĂshéřāh]] et pour l'armée du ciel. [[Baʿal]] et [[ʾAsherah|ʾĂshéřāh]] sont des dieux du pays, et l'armée du ciel, ce sont les astres. ==Ces objets étaient dans la maison même de **YHWH**.== On les brûle hors de la ville, dans les champs du Qidřōn (*2 Rois* 23:4).
+Le **mèlèkh** lui donne un nouvel ordre : sortir du temple tous les objets faits pour [[Baʿal]], pour [[ʾAsherah|ʾĂshéřāh]] et pour l'armée du ciel. [[Baʿal]] et [[ʾAsherah|ʾĂshéřāh]] sont des dieux du pays, et l'armée du ciel, ce sont les astres. ==Ces objets étaient dans la maison même de **YHWH**.== On les brûle hors de la ville, dans les champs du [[Qidron|Qidřōn]] (*2 Rois* 23:4).
 
 Puis on célèbre une grande fête de Pèsaḥ. Ḥilqiyyāhū est nommé avec deux autres responsables de la maison d'**ʾĔlohīm**. À eux trois, ils donnent aux **kohănīm** deux mille six cents bêtes du petit bétail et trois cents bœufs (*2 Chroniques* 35:8).
 

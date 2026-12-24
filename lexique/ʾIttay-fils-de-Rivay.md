@@ -13,7 +13,7 @@
 
 ## De la ville de Shāʾūl
 
-ʾIttay, fils de [[Rivay|Řīvay]], vient « *de Givʿāh des fils de [[Binyamin|Binyāmin]]* » (*2 Samuel* 23:29). C'est la ville où habitait [[Shaʾul-fils-de-Qish|Shāʾūl]], le roi que [[Dawid|Dāwid]] a remplacé. ʾIttay sert pourtant parmi les Trente, l'élite de [[Dawid|Dāwid]].
+ʾIttay, fils de [[Rivay|Řīvay]], vient « *de [[Givʿah-de-Binyamin|Givʿāh]] des fils de [[Binyamin|Binyāmin]]* » (*2 Samuel* 23:29). C'est la ville où habitait [[Shaʾul-fils-de-Qish|Shāʾūl]], le roi que [[Dawid|Dāwid]] a remplacé. ʾIttay sert pourtant parmi les Trente, l'élite de [[Dawid|Dāwid]].
 
 L'autre liste écrit son nom *ʾĪthay* (*1 Chroniques* 11:31). Il ne faut pas le confondre avec [[ʾIttay-de-Gat|ʾIttay de Gath]], un étranger qui suivit [[Dawid|Dāwid]] quand il dut fuir.
 

@@ -12,9 +12,9 @@
 
 ## Deux fils
 
-Nādāv est le fils aîné de [[Shammay-fils-d-ʾOnam|Shammay]]. Il a deux garçons, [[Seled|Sèlèd]] et ʾAppāyim. [[Seled|Sèlèd]] meurt sans avoir de fils (*1 Chroniques* 2:30).
+Nādāv est le fils aîné de [[Shammay-fils-d-ʾOnam|Shammay]]. Il a deux garçons, [[Seled|Sèlèd]] et [[ʾAppayim|ʾAppāyim]]. [[Seled|Sèlèd]] meurt sans avoir de fils (*1 Chroniques* 2:30).
 
-Tout repose alors sur ʾAppāyim. Après lui, chaque père n'a plus qu'un enfant nommé. Deux générations plus tard naît [[Sheshan|Shéshān]], qui n'aura que des filles. La lignée de Nādāv a donc failli s'arrêter plusieurs fois.
+Tout repose alors sur [[ʾAppayim|ʾAppāyim]]. Après lui, chaque père n'a plus qu'un enfant nommé. Deux générations plus tard naît [[Sheshan|Shéshān]], qui n'aura que des filles. La lignée de Nādāv a donc failli s'arrêter plusieurs fois.
 
 ## Voir aussi
 
@@ -22,7 +22,7 @@ Sa maison : [[Shammay-fils-d-ʾOnam|Shammay]] son père.
 
 Son frère : [[ʾAvishur|ʾĂvīshūř]].
 
-Ses enfants : [[Seled|Sèlèd]] et ʾAppāyim.
+Ses enfants : [[Seled|Sèlèd]] et [[ʾAppayim|ʾAppāyim]].
 
 ## Le même nom
 

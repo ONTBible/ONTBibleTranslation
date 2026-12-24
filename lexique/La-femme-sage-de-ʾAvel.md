@@ -2,13 +2,13 @@
 
 ## Écoutez, écoutez
 
-Un homme nommé [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]], fils de [[Bikhri|Bikhřī]], s'est révolté contre le roi [[Dawid|Dāwid]]. Il s'est réfugié à ʾĀvél. [[Yoʾav|Yōʾāv]] assiège la ville. Ses hommes ont monté une rampe de terre et cognent pour faire tomber le mur.
+Un homme nommé [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]], fils de [[Bikhri|Bikhřī]], s'est révolté contre le roi [[Dawid|Dāwid]]. Il s'est réfugié à [[ʾAvel-Bet-Maʿakhah|ʾĀvél]]. [[Yoʾav|Yōʾāv]] assiège la ville. Ses hommes ont monté une rampe de terre et cognent pour faire tomber le mur.
 
 Une femme crie depuis la ville : « *Écoutez, écoutez ! Dites donc à [[Yoʾav|Yōʾāv]] : approche jusqu'ici, que je te parle* » (*2 Samuel* 20:16). Le texte l'appelle « *une femme sage* » et ne donne pas son nom. Le chef de l'armée s'approche.
 
 ## Une ville qui est une mère
 
-Elle vérifie d'abord à qui elle parle : « *Es-tu [[Yoʾav|Yōʾāv]] ?* » Puis elle lui rappelle un vieux dicton. Autrefois, on venait à ʾĀvél demander conseil, et l'affaire était réglée.
+Elle vérifie d'abord à qui elle parle : « *Es-tu [[Yoʾav|Yōʾāv]] ?* » Puis elle lui rappelle un vieux dicton. Autrefois, on venait à [[ʾAvel-Bet-Maʿakhah|ʾĀvél]] demander conseil, et l'affaire était réglée.
 
 Et elle pose la question en face : « *Toi, tu cherches à faire mourir une ville, une mère en [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Pourquoi veux-tu avaler ce qui appartient à **YHWH** ?* » (*2 Samuel* 20:19).
 

@@ -14,7 +14,7 @@
 
 ## Le dernier des cinq
 
-Hermas ferme un petit groupe d'hommes de Rōmē. Deux noms avant le sien, on lit [[Hermes|Hermēs]] : une seule lettre les sépare. Entre les deux, il y a [[Patrobas]]. Ce sont bien deux personnes : [[Shaʾul-de-Tarsos|Shāʾūl]] les salue toutes les deux dans la même phrase (*Romains* 16:14).
+Hermas ferme un petit groupe d'hommes de [[Rome|Rōmē]]. Deux noms avant le sien, on lit [[Hermes|Hermēs]] : une seule lettre les sépare. Entre les deux, il y a [[Patrobas]]. Ce sont bien deux personnes : [[Shaʾul-de-Tarsos|Shāʾūl]] les salue toutes les deux dans la même phrase (*Romains* 16:14).
 
 Après Hermas viennent « *les frères qui sont avec eux* ». Leurs noms à eux ne sont pas écrits.
 

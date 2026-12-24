@@ -15,7 +15,7 @@
 
 ## Un homme et une vallée
 
-Ce mot se dit tous les jours en hébreu. Comme nom d'homme, on ne le trouve qu'ici. Bəřākhāh est un des archers de [[Binyamin|Binyāmin]] venus trouver [[Dawid|Dāwid]] à Tsīqəlag (*1 Chroniques* 12:3). Il est cité sans père et sans ville.
+Ce mot se dit tous les jours en hébreu. Comme nom d'homme, on ne le trouve qu'ici. Bəřākhāh est un des archers de [[Binyamin|Binyāmin]] venus trouver [[Dawid|Dāwid]] à [[Tsiqlag|Tsīqəlag]] (*1 Chroniques* 12:3). Il est cité sans père et sans ville.
 
 Une vallée porte le même nom. Bien après [[Dawid|Dāwid]], un peuple sauvé de la guerre s'y rassemble pour bénir **YHWH**. Depuis, on l'appelle « *la vallée de Bəřākhāh* » (*2 Chroniques* 20:26).
 

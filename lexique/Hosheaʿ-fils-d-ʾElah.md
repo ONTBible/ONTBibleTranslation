@@ -23,7 +23,7 @@ Hōshéaʿ prend le pouvoir en tuant [[Peqaḥ|Pèqaḥ]] (*2 Rois* 15:30). Il r
 
 L'armée d'[[ʾAssur|ʾAshshūř]] couvre tout le pays et encercle la capitale. La ville tient trois ans. ==La neuvième année de Hōshéaʿ, elle tombe, et il n'y aura plus de **mèlèkh** en [[Yisraʾel|Yisřāʾél]].==
 
-Les habitants sont emmenés à Ḥălaḥ, sur le Ḥāvōř, le fleuve de Gōzān, et dans les villes de [[Madai|Māday]] (*2 Rois* 17:6). *2 Rois* 18:9-11 répète ces dates, vues de [[Yerushalayim|Yəřūshālayim]]. Le texte ne dit pas ce que devient Hōshéaʿ après sa prison.
+Les habitants sont emmenés à [[Ḥalaḥ|Ḥălaḥ]], sur le [[Ḥavor|Ḥāvōř]], le fleuve de [[Gozan|Gōzān]], et dans les villes de [[Madai|Māday]] (*2 Rois* 17:6). *2 Rois* 18:9-11 répète ces dates, vues de [[Yerushalayim|Yəřūshālayim]]. Le texte ne dit pas ce que devient Hōshéaʿ après sa prison.
 
 ## Voir aussi
 

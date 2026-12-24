@@ -13,7 +13,7 @@
 
 ## De Řabbāh, chez les fils de ʿAmmōn
 
-Nāḥāsh est nommé une fois, comme père de [[Shovi|Shovī]], un homme « *de Řabbāh des fils de [[ʿAmmon|ʿAmmōn]]* » (*2 Samuel* 17:27). Řabbāh est la capitale de ce peuple, à l'orient du [[Yarden|Yařdén]].
+Nāḥāsh est nommé une fois, comme père de [[Shovi|Shovī]], un homme « *de [[Rabbah|Řabbāh]] des fils de [[ʿAmmon|ʿAmmōn]]* » (*2 Samuel* 17:27). [[Rabbah|Řabbāh]] est la capitale de ce peuple, à l'orient du [[Yarden|Yařdén]].
 
 Un roi de [[ʿAmmon|ʿAmmōn]] s'appelait justement Nāḥāsh. [[Dawid|Dāwid]] disait de lui qu'il avait agi à son égard avec **ḥèsèd**, avec fidélité (*2 Samuel* 10:2). Est-ce le père de [[Shovi|Shovī]] ? C'est possible : la ville est la même, et l'amitié pour [[Dawid|Dāwid]] aussi. Mais le verset ne lui donne pas le titre de **mèlèkh**.
 

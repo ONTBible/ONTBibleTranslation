@@ -35,7 +35,7 @@ Le nom de la ville est dessus, et ==ce sont ses propres habitants qui l'ont écr
 
 ## Voir aussi
 
-Les cinq villes : [[ʿAzzāh]], [[ʾAshdōd]], [[Gat|Gath]], ʾAshqəlōn et ʿÈqřōn. Son dieu : [[Baʿal-Zevuv|Baʿal Zəvūv]]. Ce qu'elle deviendra selon [[Zekharyah-le-naviʾ|Zəkhařyāh]] : comme le [[Yevousi|Yəvūsī]].
+Les cinq villes : [[ʿAzzāh]], [[ʾAshdōd]], [[Gat|Gath]], [[ʾAshqelon|ʾAshqəlōn]] et ʿÈqřōn. Son dieu : [[Baʿal-Zevuv|Baʿal Zəvūv]]. Ce qu'elle deviendra selon [[Zekharyah-le-naviʾ|Zəkhařyāh]] : comme le [[Yevousi|Yəvūsī]].
 
 ## D'où nous le savons
 

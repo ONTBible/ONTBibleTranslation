@@ -10,13 +10,13 @@
 
 ## Le **Shém**
 
-(*Augoustos* / Αὔγουστος). C'est un mot latin, *Augustus* : « le vénérable ». Ce titre fut donné au premier empereur de Rōmē, et il est devenu son nom. Il a régné jusqu'en l'an 14.
+(*Augoustos* / Αὔγουστος). C'est un mot latin, *Augustus* : « le vénérable ». Ce titre fut donné au premier empereur de [[Rome|Rōmē]], et il est devenu son nom. Il a régné jusqu'en l'an 14.
 
 ## L'ordre de compter tout le monde
 
 « *Un décret sortit de Kaisar Augoustos* » : il faut inscrire toute la terre habitée (*Luc* 2:1). Kaisar est le nom que portaient les empereurs. Chacun part se faire inscrire dans sa ville.
 
-[[Yosef-epoux-de-Miryam|Yōséf]] quitte donc [[Natsrat|Nātsəřath]], dans le [[Galil|Gālīl]], et monte à [[Beit-Leḥem|Béth Lèḥèm]], la ville de [[Dawid|Dāwid]], avec [[Miryam-mère-de-Yeshuaʿ|Miřyām]], qui attend un enfant. ==C'est là que naît [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], à cause d'une décision prise à Rōmē.== *Luc* ne dit rien d'autre de l'empereur.
+[[Yosef-epoux-de-Miryam|Yōséf]] quitte donc [[Natsrat|Nātsəřath]], dans le [[Galil|Gālīl]], et monte à [[Beit-Leḥem|Béth Lèḥèm]], la ville de [[Dawid|Dāwid]], avec [[Miryam-mère-de-Yeshuaʿ|Miřyām]], qui attend un enfant. ==C'est là que naît [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], à cause d'une décision prise à [[Rome|Rōmē]].== *Luc* ne dit rien d'autre de l'empereur.
 
 ## Le même titre, un autre homme
 

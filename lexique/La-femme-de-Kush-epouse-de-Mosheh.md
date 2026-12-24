@@ -8,7 +8,7 @@ Le verset le dit deux fois : « *car il avait pris une femme de [[Koush|Kūsh]
 
 ## Est-ce Tsippořāh ?
 
-[[Mosheh|Moshèh]] avait déjà épousé [[Tsipporah|Tsippořāh]], qui est de [[Midyan|Midyān]]. Certains pensent que c'est la même femme, car un poème nomme côte à côte Kūshān et [[Midyan|Midyān]] (*Habacuc* 3:7). D'autres pensent à une seconde épouse. Le texte ne tranche pas.
+[[Mosheh|Moshèh]] avait déjà épousé [[Tsipporah|Tsippořāh]], qui est de [[Midyan|Midyān]]. Certains pensent que c'est la même femme, car un poème nomme côte à côte [[Kushan|Kūshān]] et [[Midyan|Midyān]] (*Habacuc* 3:7). D'autres pensent à une seconde épouse. Le texte ne tranche pas.
 
 [[Miryam-sœur-de-Mosheh|Miřyām]] et [[ʾAharon|ʾAhăřon]] passent aussitôt à un autre reproche, et **YHWH** défend [[Mosheh|Moshèh]]. De la femme de [[Koush|Kūsh]], on n'entend rien.
 

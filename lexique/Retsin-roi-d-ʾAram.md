@@ -17,7 +17,7 @@
 
 Řətsīn règne à [[Dammeseq|Dammèsèq]]. Avec [[Peqaḥ|Pèqaḥ]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], il commence à attaquer [[Yehudah|Yəhūdāh]] sous [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] (*2 Rois* 15:37). Il continue sous [[ʾAḥaz|ʾĀḥāz]]. Les deux rois encerclent [[Yerushalayim|Yəřūshālayim]], mais ils ne peuvent pas la prendre (*2 Rois* 16:5).
 
-Plus au midi, il réussit. Il s'empare d'ʾÉlath, un port sur la mer Rouge, et en chasse les gens de [[Yehudah|Yəhūdāh]] (*2 Rois* 16:6).
+Plus au midi, il réussit. Il s'empare d'[[ʾElat|ʾÉlath]], un port sur la mer Rouge, et en chasse les gens de [[Yehudah|Yəhūdāh]] (*2 Rois* 16:6).
 
 ## Un tison qui fume
 
@@ -25,7 +25,7 @@ Le **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] rassure [[ʾAḥaz|ʾĀḥāz]]. 
 
 ## La mort de Řətsīn
 
-[[ʾAḥaz|ʾĀḥāz]], lui, préfère appeler à l'aide le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] et le payer. Ce puissant voisin monte contre [[Dammeseq|Dammèsèq]] et la prend. Il emmène ses habitants à Qīř ==et met Řətsīn à mort== (*2 Rois* 16:9). Après lui, le livre des *Rois* ne nomme plus aucun **mèlèkh** à [[Dammeseq|Dammèsèq]].
+[[ʾAḥaz|ʾĀḥāz]], lui, préfère appeler à l'aide le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] et le payer. Ce puissant voisin monte contre [[Dammeseq|Dammèsèq]] et la prend. Il emmène ses habitants à [[Qir|Qīř]] ==et met Řətsīn à mort== (*2 Rois* 16:9). Après lui, le livre des *Rois* ne nomme plus aucun **mèlèkh** à [[Dammeseq|Dammèsèq]].
 
 ## Le même nom
 

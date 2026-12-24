@@ -13,7 +13,7 @@
 
 ## Celui qui avait prévenu
 
-[[Yerushalayim|Yəřūshālayim]] est tombée. Yōḥānān commande une troupe qui tient encore la campagne. Il vient à Mitspāh se présenter à [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], le gouverneur nommé par [[Bavel|Bāvèl]].
+[[Yerushalayim|Yəřūshālayim]] est tombée. Yōḥānān commande une troupe qui tient encore la campagne. Il vient à [[Mitspah|Mitspāh]] se présenter à [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], le gouverneur nommé par [[Bavel|Bāvèl]].
 
 Il revient bientôt avec les autres chefs : un des leurs, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], est envoyé pour tuer le gouverneur. [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] ne les croit pas.
 
@@ -21,9 +21,9 @@ Yōḥānān lui parle alors seul à seul. Il tuera [[Yishmaʿeʾl-fils-de-Netan
 
 ## Il ramène les captifs
 
-Le meurtrier s'enfuit en emmenant tous les gens de Mitspāh. Yōḥānān et les chefs prennent leurs hommes et le rejoignent près des grandes eaux de [[Givʿon|Givʿōn]]. Les captifs les voient, se réjouissent et courent vers Yōḥānān (*Jérémie* 41:13-14). [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] lui échappe avec huit hommes.
+Le meurtrier s'enfuit en emmenant tous les gens de [[Mitspah|Mitspāh]]. Yōḥānān et les chefs prennent leurs hommes et le rejoignent près des grandes eaux de [[Givʿon|Givʿōn]]. Les captifs les voient, se réjouissent et courent vers Yōḥānān (*Jérémie* 41:13-14). [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] lui échappe avec huit hommes.
 
-Il y a là des soldats, des femmes et des enfants. Yōḥānān ne les reconduit pas à Mitspāh. Il s'arrête près de [[Beit-Leḥem|Béth Lèḥèm]], sur la route de [[Mitsrayim|Mitsřayim]]. Il a peur : le gouverneur de [[Bavel|Bāvèl]] est mort, et [[Bavel|Bāvèl]] peut se venger (*Jérémie* 41:17-18).
+Il y a là des soldats, des femmes et des enfants. Yōḥānān ne les reconduit pas à [[Mitspah|Mitspāh]]. Il s'arrête près de [[Beit-Leḥem|Béth Lèḥèm]], sur la route de [[Mitsrayim|Mitsřayim]]. Il a peur : le gouverneur de [[Bavel|Bāvèl]] est mort, et [[Bavel|Bāvèl]] peut se venger (*Jérémie* 41:17-18).
 
 ## La question posée à Yiřməyāhū
 
@@ -35,7 +35,7 @@ La réponse vient au bout de dix jours. [[Yirmeyahu|Yiřməyāhū]] appelle Yō�
 
 Yōḥānān et d'autres hommes répondent : « *C'est un mensonge, ce que tu dis* » (*Jérémie* 43:2). C'est presque la phrase que [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] lui avait dite, à lui, quand il disait vrai.
 
-==Il prend tout le monde et part pour [[Mitsrayim|Mitsřayim]].== Il emmène les hommes, les femmes, les enfants, les filles du **mèlèkh**, et même [[Yirmeyahu|Yiřməyāhū]] et [[Barukh|Bāřūkh]]. Ils arrivent à Taḥpanḥés (*Jérémie* 43:5-7). Après cela, le texte ne nomme plus Yōḥānān.
+==Il prend tout le monde et part pour [[Mitsrayim|Mitsřayim]].== Il emmène les hommes, les femmes, les enfants, les filles du **mèlèkh**, et même [[Yirmeyahu|Yiřməyāhū]] et [[Barukh|Bāřūkh]]. Ils arrivent à [[Taḥpanḥes|Taḥpanḥés]] (*Jérémie* 43:5-7). Après cela, le texte ne nomme plus Yōḥānān.
 
 ## Voir aussi
 

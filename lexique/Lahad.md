@@ -13,7 +13,7 @@
 
 ## Deux frères pour un village
 
-Lāhad est nommé une fois, après son frère [[ʾAḥumay|ʾĂḥūmay]]. Leur père est [[Yaḥat-fils-de-Reʾayah|Yaḥath]], leur arrière-grand-père [[Shoval-fils-de-Ḥur|Shōvāl]] (*1 Chroniques* 4:2). Ce [[Shoval-fils-de-Ḥur|Shōvāl]] est donné comme le père d'une ville, Qiřyath Yəʿāřīm (*1 Chroniques* 2:50). Ses descendants ont essaimé jusqu'à Tsořʿāh, un village des collines basses. Lāhad est l'un des deux ancêtres que ce village se connaît.
+Lāhad est nommé une fois, après son frère [[ʾAḥumay|ʾĂḥūmay]]. Leur père est [[Yaḥat-fils-de-Reʾayah|Yaḥath]], leur arrière-grand-père [[Shoval-fils-de-Ḥur|Shōvāl]] (*1 Chroniques* 4:2). Ce [[Shoval-fils-de-Ḥur|Shōvāl]] est donné comme le père d'une ville, [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Chroniques* 2:50). Ses descendants ont essaimé jusqu'à [[Tsorʿah|Tsořʿāh]], un village des collines basses. Lāhad est l'un des deux ancêtres que ce village se connaît.
 
 ## Voir aussi
 

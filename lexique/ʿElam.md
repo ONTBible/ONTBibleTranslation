@@ -27,7 +27,7 @@ Puis vient l'oracle de *Jérémie* 49:34-39. **YHWH** y brise « *l'arc d'Élam
 
 ==La même promesse est faite à [[Moʾav|Mōʾāv]] et aux fils de [[ʿAmmon|ʿAmmōn]]== (*Jérémie* 48:47 et 49:6). Être dispersé, puis ramené : dans ce livre, ce n'est pas réservé à [[Yisraʾel|Yisřāʾél]].
 
-La dernière image est calme. [[Daniyyeʾl|Dāniyyéʾl]] se voit à Shūshan, « *la citadelle qui est dans le pays d'Élam* », au bord d'une rivière (*Daniel* 8:2). Shūshan, c'est Suse.
+La dernière image est calme. [[Daniyyeʾl|Dāniyyéʾl]] se voit à [[Shushan|Shūshan]], « *la citadelle qui est dans le pays d'Élam* », au bord d'une rivière (*Daniel* 8:2). [[Shushan|Shūshan]], c'est Suse.
 
 ## Voir aussi
 

@@ -14,7 +14,7 @@
 
 ## Le onzième fils
 
-Bəʾéřāʾ est le dernier nommé des onze fils de [[Tsofaḥ|Tsōfaḥ]] (*1 Chroniques* 7:37). Dans un pays où l'eau manque une partie de l'année, un puits fait vivre une famille et ses bêtes. On comprend qu'un enfant ait pu en recevoir le nom. La Bible connaît aussi une ville appelée Bəʾéř, « Puits ». Lui est de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
+Bəʾéřāʾ est le dernier nommé des onze fils de [[Tsofaḥ|Tsōfaḥ]] (*1 Chroniques* 7:37). Dans un pays où l'eau manque une partie de l'année, un puits fait vivre une famille et ses bêtes. On comprend qu'un enfant ait pu en recevoir le nom. La Bible connaît aussi une ville appelée [[Beʾer|Bəʾéř]], « Puits ». Lui est de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
 ## Voir aussi
 

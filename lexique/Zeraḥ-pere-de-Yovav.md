@@ -13,7 +13,7 @@
 
 ## Un homme de Botsřāh
 
-Zèřaḥ est le père de [[Yovav-fils-de-Zeraḥ|Yōvāv]], le deuxième **mèlèkh** d'[[ʾEdom|ʾĔdōm]]. Le verset donne une ville à cette famille, Botsřāh (*Genèse* 36:33 ; *1 Chroniques* 1:44). Il ne dit pas si Zèřaḥ y tenait une charge.
+Zèřaḥ est le père de [[Yovav-fils-de-Zeraḥ|Yōvāv]], le deuxième **mèlèkh** d'[[ʾEdom|ʾĔdōm]]. Le verset donne une ville à cette famille, [[Botsrah|Botsřāh]] (*Genèse* 36:33 ; *1 Chroniques* 1:44). Il ne dit pas si Zèřaḥ y tenait une charge.
 
 Le petit-fils de [[ʿEsaw|ʿÉsāw]] qui s'appelle aussi [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] était chef de clan dans le même pays. C'est peut-être le même homme. Vingt versets séparent les deux mentions, et le texte ne les rapproche pas.
 

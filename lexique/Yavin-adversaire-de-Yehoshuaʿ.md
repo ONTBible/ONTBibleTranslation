@@ -15,7 +15,7 @@
 
 Yāvīn est le **mèlèkh**, le roi, de [[Ḥatsor|Ḥātsōř]], au septentrion. Il apprend que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] a pris tout le midi. Il appelle alors [[Yovav-melekh-de-Madon|Yōvāv]] et tous les rois de la région (*Josué* 11:1). Leur armée est nombreuse « *comme le sable au bord de la mer* », avec des chevaux et des chars.
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] les surprend près des eaux de Méřōm. Le roi de [[Ḥatsor|Ḥātsōř]] est tué, et sa ville brûlée (*Josué* 11:10-11).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] les surprend près des eaux de [[Merom|Méřōm]]. Le roi de [[Ḥatsor|Ḥātsōř]] est tué, et sa ville brûlée (*Josué* 11:10-11).
 
 Plus tard, un autre [[Yavin-maître-de-Siseraʾ|Yāvīn]] règne à [[Ḥatsor|Ḥātsōř]].
 

@@ -12,7 +12,7 @@
 
 ## Trois jours chez le premier de l'île
 
-Un bateau s'est brisé sur l'île de Melitē, aujourd'hui Malte. Les passagers sont trempés, il pleut et il fait froid. Poplios est « *le premier de l'île* », sans doute celui qui la dirige. Il a des terres tout près. Il reçoit les naufragés trois jours, avec bonté (*Actes* 28:7).
+Un bateau s'est brisé sur l'île de [[Melite|Melitē]], aujourd'hui Malte. Les passagers sont trempés, il pleut et il fait froid. Poplios est « *le premier de l'île* », sans doute celui qui la dirige. Il a des terres tout près. Il reçoit les naufragés trois jours, avec bonté (*Actes* 28:7).
 
 Son père est au lit, avec de la fièvre et le ventre malade. [[Shaʾul-de-Tarsos|Shāʾūl]] entre, prie, pose les mains sur lui et le guérit (*Actes* 28:8). Les autres malades de l'île viennent alors à leur tour.
 

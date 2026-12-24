@@ -15,7 +15,7 @@
 
 ## Le pays de Ḥéfèř
 
-Bèn-Ḥèsèd est le troisième des douze intendants de [[Shelomoh|Shəlomoh]]. Il se tient à ʾĂřubbōth. « *À lui, Sokhoh et tout le pays de Ḥéfèř* », précise la liste (*1 Rois* 4:10).
+Bèn-Ḥèsèd est le troisième des douze intendants de [[Shelomoh|Shəlomoh]]. Il se tient à [[ʾArubbot|ʾĂřubbōth]]. « *À lui, Sokhoh et tout le pays de [[Ḥefer-ville-de-Kenaʿan|Ḥéfèř]]* », précise la liste (*1 Rois* 4:10).
 
 Il doit y trouver, un mois par an, la nourriture de la maison du **mèlèkh**. Les intendants fournissent aussi l'orge et la paille des chevaux (*1 Rois* 5:8 (4:28)).
 

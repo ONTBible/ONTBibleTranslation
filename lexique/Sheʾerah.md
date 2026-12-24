@@ -17,7 +17,7 @@
 
 Le livre vient de parler de [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]]. Il continue : « *et sa fille, Shèʾĕřāh* » (*1 Chroniques* 7:24). C'est la fille de [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], ou bien celle d'[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] ; la phrase permet les deux.
 
-==Elle bâtit trois villes== : Béth Ḥōřōn la basse, Béth Ḥōřōn la haute, et ʾUzzén Shèʾĕřāh, qui porte son nom. Les deux Béth Ḥōřōn tiennent une route en pente, entre la montagne et la plaine. Des armées y passeront souvent. Bien plus tard, [[Shelomoh|Shəlomoh]] les entoure de murs, avec des portes et des verrous (*2 Chroniques* 8:5).
+==Elle bâtit trois villes== : [[Bet-Ḥoron|Béth Ḥōřōn]] la basse, [[Bet-Ḥoron|Béth Ḥōřōn]] la haute, et [[ʾUzzen-Sheʾerah|ʾUzzén Shèʾĕřāh]], qui porte son nom. Les deux [[Bet-Ḥoron|Béth Ḥōřōn]] tiennent une route en pente, entre la montagne et la plaine. Des armées y passeront souvent. Bien plus tard, [[Shelomoh|Shəlomoh]] les entoure de murs, avec des portes et des verrous (*2 Chroniques* 8:5).
 
 ## Voir aussi
 

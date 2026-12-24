@@ -13,7 +13,7 @@
 
 ## Père, ou ville ?
 
-Yāvésh paraît trois fois, toujours dans la même formule : « [[Shallum-fils-de-Yavesh|Shallūm]], fils de Yāvésh ». Ce [[Shallum-fils-de-Yavesh|Shallūm]] tue le **mèlèkh** [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]] et prend son trône à [[Shomron|Shoməřōn]] (*2 Rois* 15:10). Il le garde un mois. Puis [[Menaḥem-fils-de-Gadi|Mənaḥém]] vient de [[Tirtsah|Tiřtsāh]] et le tue à son tour (*2 Rois* 15:13-14).
+Yāvésh paraît trois fois, toujours dans la même formule : « [[Shallum-fils-de-Yavesh|Shallūm]], fils de Yāvésh ». Ce [[Shallum-fils-de-Yavesh|Shallūm]] tue le **mèlèkh** [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]] et prend son trône à [[Shomron|Shoməřōn]] (*2 Rois* 15:10). Il le garde un mois. Puis [[Menaḥem-fils-de-Gadi|Mənaḥém]] vient de [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] et le tue à son tour (*2 Rois* 15:13-14).
 
 ## Une ville du même nom
 

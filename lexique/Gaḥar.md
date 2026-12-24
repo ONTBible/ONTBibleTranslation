@@ -13,7 +13,7 @@
 
 ## Entre Giddél et Řəʾāyāh
 
-Gaḥař est l'ancêtre d'une famille de serviteurs du temple, revenue de [[Bavel|Bāvèl]]. Son nom suit celui de [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]] et précède celui de [[Reʾayah-ancêtre-de-serviteurs-du-temple|Řəʾāyāh]] (*Esdras* 2:47 ; *Néhémie* 7:49-50). Ces familles auront plus tard leur quartier à [[Yerushalayim|Yəřūshālayim]], sur la colline du ʿOfèl, en face de la porte des Eaux (*Néhémie* 3:26). De Gaḥař, personne n'a rien écrit d'autre.
+Gaḥař est l'ancêtre d'une famille de serviteurs du temple, revenue de [[Bavel|Bāvèl]]. Son nom suit celui de [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]] et précède celui de [[Reʾayah-ancêtre-de-serviteurs-du-temple|Řəʾāyāh]] (*Esdras* 2:47 ; *Néhémie* 7:49-50). Ces familles auront plus tard leur quartier à [[Yerushalayim|Yəřūshālayim]], sur la colline du [[ʿOfel|ʿOfèl]], en face de la porte des Eaux (*Néhémie* 3:26). De Gaḥař, personne n'a rien écrit d'autre.
 
 ## D'où nous le savons
 

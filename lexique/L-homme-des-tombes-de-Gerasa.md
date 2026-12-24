@@ -10,7 +10,7 @@ Nuit et jour, dans les tombes et sur les collines, il crie et se blesse avec des
 
 Il voit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de loin. Il court, se jette devant lui et crie : « *Que me veux-tu, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], fils du **ʾĔlohīm** très-haut ?* » (*Marc* 5:7). Il le supplie de ne pas le tourmenter. On ne sait plus très bien qui parle, l'homme ou ce qui le tient.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui demande son nom. La réponse n'est pas le nom de l'homme : « *Mon nom est Légion, car nous sommes nombreux* » (*Marc* 5:9). Une légion, c'est une armée de Rōmē, des milliers de soldats.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui demande son nom. La réponse n'est pas le nom de l'homme : « *Mon nom est Légion, car nous sommes nombreux* » (*Marc* 5:9). Une légion, c'est une armée de [[Rome|Rōmē]], des milliers de soldats.
 
 ## Deux mille porcs
 

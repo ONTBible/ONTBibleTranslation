@@ -13,7 +13,7 @@
 
 ## Père ou frère
 
-Nāthān n'est pas lui-même dans la troupe d'élite de [[Dawid|Dāwid]]. Il y est nommé à cause d'un proche. Une liste cite « *[[Yigʾal-fils-de-Natan|Yigʾāl]], fils de Nāthān, de Tsovāh* » (*2 Samuel* 23:36). L'autre cite « *[[Yoʾel-frere-de-Natan|Yōʾél]], frère de Nāthān* » (*1 Chroniques* 11:38).
+Nāthān n'est pas lui-même dans la troupe d'élite de [[Dawid|Dāwid]]. Il y est nommé à cause d'un proche. Une liste cite « *[[Yigʾal-fils-de-Natan|Yigʾāl]], fils de Nāthān, de [[Tsovah|Tsovāh]]* » (*2 Samuel* 23:36). L'autre cite « *[[Yoʾel-frere-de-Natan|Yōʾél]], frère de Nāthān* » (*1 Chroniques* 11:38).
 
 Il s'agit soit de deux proches du même Nāthān, soit d'un seul combattant dont le nom a été copié de deux façons. Rien ne permet non plus de le confondre avec [[Natan-le-naviʾ|Nāthān le **nāvīʾ**]], qui parlait à [[Dawid|Dāwid]] au nom de **YHWH**.
 

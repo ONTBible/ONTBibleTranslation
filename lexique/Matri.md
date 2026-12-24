@@ -12,7 +12,7 @@
 
 ## Le tirage au sort
 
-[[Yisraʾel|Yisřāʾél]] veut un **mèlèkh**. [[Shemuʾel|Shəmūʾél]] rassemble le peuple à Mitspāh et tire au sort. La tribu de [[Binyamin|Binyāmin]] est désignée. Dans cette tribu, c'est « *la famille du Matřī* ». Puis, dans cette famille, [[Shaʾul-fils-de-Qish|Shāʾūl]], fils de [[Qish|Qīsh]] (*1 Samuel* 10:21). On le cherche : il s'est caché parmi les bagages.
+[[Yisraʾel|Yisřāʾél]] veut un **mèlèkh**. [[Shemuʾel|Shəmūʾél]] rassemble le peuple à [[Mitspah|Mitspāh]] et tire au sort. La tribu de [[Binyamin|Binyāmin]] est désignée. Dans cette tribu, c'est « *la famille du Matřī* ». Puis, dans cette famille, [[Shaʾul-fils-de-Qish|Shāʾūl]], fils de [[Qish|Qīsh]] (*1 Samuel* 10:21). On le cherche : il s'est caché parmi les bagages.
 
 Matřī est donc le nom d'une famille, sans doute celui d'un ancêtre. Il ne paraît nulle part ailleurs, pas même parmi les ancêtres de [[Shaʾul-fils-de-Qish|Shāʾūl]] donnés un peu plus haut (*1 Samuel* 9:1).
 

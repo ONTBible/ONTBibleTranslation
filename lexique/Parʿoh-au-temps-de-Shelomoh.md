@@ -20,7 +20,7 @@ Plus tard, il lui bâtit une maison à part (*1 Rois* 7:8). Le livre des *Chroni
 
 ## Une ville en cadeau
 
-Pařʿoh monte avec son armée contre Gèzèř, une ville que [[Yisraʾel|Yisřāʾél]] n'avait jamais vidée de ses anciens habitants. ==Il la prend, la brûle, tue ceux qui y vivent, puis la donne à sa fille pour son mariage== (*1 Rois* 9:16). [[Shelomoh|Shəlomoh]] n'aura plus qu'à la reconstruire.
+Pařʿoh monte avec son armée contre [[Gezer|Gèzèř]], une ville que [[Yisraʾel|Yisřāʾél]] n'avait jamais vidée de ses anciens habitants. ==Il la prend, la brûle, tue ceux qui y vivent, puis la donne à sa fille pour son mariage== (*1 Rois* 9:16). [[Shelomoh|Shəlomoh]] n'aura plus qu'à la reconstruire.
 
 ## L'enfant réfugié
 

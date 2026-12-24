@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Ioulios* / Ἰούλιος) est le nom latin Julius, écrit à la grecque. C'était celui d'une grande famille de Rōmē. On ne sait pas ce qu'il veut dire.
+(*Ioulios* / Ἰούλιος) est le nom latin Julius, écrit à la grecque. C'était celui d'une grande famille de [[Rome|Rōmē]]. On ne sait pas ce qu'il veut dire.
 
 ## Le centurion du voyage
 

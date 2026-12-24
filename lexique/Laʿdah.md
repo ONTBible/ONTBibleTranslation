@@ -13,7 +13,7 @@
 
 ## Une ville et des tisserands
 
-Laʿdāh est fils de [[Shelah|Shélāh]] et petit-fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Il est « *père de [[Mareshah-fils-de-Laʿdah|Māřéshāh]]* », une ville des collines basses (*1 Chroniques* 4:21).
+Laʿdāh est fils de [[Shelah|Shélāh]] et petit-fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Il est « *père de [[Mareshah-ville-de-Yehudah|Māřéshāh]]* », une ville des collines basses (*1 Chroniques* 4:21).
 
 Le même verset cite ensuite « *les familles de la maison du travail du lin fin* ». Chez les gens de [[Shelah|Shélāh]], un métier passait donc de père en fils dans des maisons entières. On ne sait pas si ces tisserands descendaient de Laʿdāh ou d'un de ses frères.
 

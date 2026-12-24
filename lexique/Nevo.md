@@ -14,7 +14,7 @@
 - ==le nom d'un dieu== : Nabû, le dieu babylonien de l'écriture, s'écrit exactement de même. *Ésaïe* 46:1 le montre ployé sous sa charge : « *Bel s'est courbé, Nəvō s'affaisse* » ;
 - ==la hauteur== : on rapproche aussi le nom d'un mot arabe, *nabāwa*, un lieu élevé.
 
-Un verset laisse voir que ces noms gênaient. Quand les fils de [[Reʾuven|Řəʾūvén]] rebâtissent Nəvō et Baʿal-Məʿōn, il précise qu'ils le font « *en changeant les noms* » (*Nombres* 32:38). Il ne dit pas pourquoi.
+Un verset laisse voir que ces noms gênaient. Quand les fils de [[Reʾuven|Řəʾūvén]] rebâtissent Nəvō et [[Baʿal-Meʿon|Baʿal-Məʿōn]], il précise qu'ils le font « *en changeant les noms* » (*Nombres* 32:38). Il ne dit pas pourquoi.
 
 ## Une montagne et une ville
 
@@ -22,7 +22,7 @@ Le nom désigne ==une montagne== du pays de [[Mōʾāv]], en face de [[Yeriḥo|
 
 ## Monte, et regarde
 
-Le même jour, **YHWH** parle à [[Mosheh|Moshèh]] : « *monte sur cette montagne des ʿĂvāřīm, le mont Nəvō, qui est au pays de [[Moʾav|Mōʾāv]], en face de [[Yeriḥo|Yəřīḥō]] ; et regarde le pays de* [[Kenaʿan|Kənaʿan]] *que je donne aux fils de [[Yisraʾel|Yisřāʾél]]. Et meurs sur la montagne où tu montes* » (*Deutéronome* 32:49-50). ==Le pays lui est donné à voir, non à fouler.== « *Car de loin tu verras le pays ; mais tu n'y entreras pas* » (32:52).
+Le même jour, **YHWH** parle à [[Mosheh|Moshèh]] : « *monte sur cette montagne des [[ʿAvarim|ʿĂvāřīm]], le mont Nəvō, qui est au pays de [[Moʾav|Mōʾāv]], en face de [[Yeriḥo|Yəřīḥō]] ; et regarde le pays de* [[Kenaʿan|Kənaʿan]] *que je donne aux fils de [[Yisraʾel|Yisřāʾél]]. Et meurs sur la montagne où tu montes* » (*Deutéronome* 32:49-50). ==Le pays lui est donné à voir, non à fouler.== « *Car de loin tu verras le pays ; mais tu n'y entreras pas* » (32:52).
 
 Le geste a un ancêtre. À [[ʾAvřām]], au début, il avait été dit : « *lève les yeux, et regarde* », vers le septentrion, le midi, l'orient et l'occident (*Genèse* 13:14). *Deutéronome* 3:27 redonne le même ordre à [[Mosheh|Moshèh]], au sommet du Pisgah : lève les yeux vers les quatre horizons, et regarde. ==Le premier regarde un pays promis ; le dernier, un pays tout proche, où il n'entrera pas.== Ni l'un ni l'autre n'y possède encore rien.
 

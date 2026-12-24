@@ -30,7 +30,7 @@ Ce Bèn-Hădad vient avec trente-deux **məlākhīm** et encercle [[Shomron|Shom
 
 ## « Il est mon frère »
 
-Ses serviteurs expliquent la défaite : le dieu de [[Yisraʾel|Yisřāʾél]] est un dieu des montagnes ; en plaine, on gagnera. L'année suivante, ils se battent donc en plaine, près d'ʾĂféq. Ils perdent encore, et Bèn-Hădad se cache de chambre en chambre (*1 Rois* 20:30).
+Ses serviteurs expliquent la défaite : le dieu de [[Yisraʾel|Yisřāʾél]] est un dieu des montagnes ; en plaine, on gagnera. L'année suivante, ils se battent donc en plaine, près d'[[ʾAfeq-de-la-guerre-d-ʾAram|ʾĂféq]]. Ils perdent encore, et Bèn-Hădad se cache de chambre en chambre (*1 Rois* 20:30).
 
 Ses hommes sortent avec des sacs autour des reins et des cordes sur la tête. Ils demandent la vie pour lui. « *Est-il encore vivant ? Il est mon frère* », répond [[ʾAḥʾav|ʾAḥʾāv]] (*1 Rois* 20:32). ==Il le fait monter sur son char, conclut avec lui une **bəřīth**, et le laisse partir.== Un **nāvīʾ** le lui reproche aussitôt.
 

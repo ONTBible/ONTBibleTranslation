@@ -18,7 +18,7 @@ Un mot pour qui le lit aujourd'hui. Au Moyen Âge, les textes juifs ont donné c
 
 Il revient dans les *Nəvīʾīm* avec une fonction précise.
 
-« *Faites entendre contre elle les royaumes d'[[ʾĂřāřāt]], de Minnī et d'ʾAshkənaz […] ; faites monter le cheval comme le criquet hérissé* » (*Jérémie* 51:27). Elle, c'est [[Bāvèl]]. Trois royaumes du septentrion sont appelés à monter contre l'empire, et le **nāvīʾ** les nomme comme on nomme des instruments. Les textes assyriens connaissent eux aussi les gens de Minnī, et les disent alliés des *Ashkuza*.
+« *Faites entendre contre elle les royaumes d'[[ʾĂřāřāt]], de [[Minni|Minnī]] et d'ʾAshkənaz […] ; faites monter le cheval comme le criquet hérissé* » (*Jérémie* 51:27). Elle, c'est [[Bāvèl]]. Trois royaumes du septentrion sont appelés à monter contre l'empire, et le **nāvīʾ** les nomme comme on nomme des instruments. Les textes assyriens connaissent eux aussi les gens de [[Minni|Minnī]], et les disent alliés des *Ashkuza*.
 
 Le verset suivant appelle [[Madai|Māday]] de la même façon : ==une lignée de [[Yafet|Yèfèth]] exécute un **mishpāt** prononcé dans la lignée de [[Shem-fils-de-Noaḥ|Shém]]==. Les peuples de la carte deviennent les mains d'un jugement qu'ils n'ont pas prononcé.
 

@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Tiberios* / Τιβέριος). C'est un nom latin, *Tiberius*. Il vient probablement du Tibre, le fleuve qui traverse Rōmē.
+(*Tiberios* / Τιβέριος). C'est un nom latin, *Tiberius*. Il vient probablement du Tibre, le fleuve qui traverse [[Rome|Rōmē]].
 
 ## L'an quinze
 
-Tiberios est le deuxième empereur de Rōmē. Il règne de l'an 14 à l'an 37. La Bible n'écrit son nom qu'une fois, pour donner une date : « *la quinzième année du règne de Tiberios Kaisar* » (*Luc* 3:1). Cette année-là, la parole de Dieu vient sur [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], dans le désert.
+Tiberios est le deuxième empereur de [[Rome|Rōmē]]. Il règne de l'an 14 à l'an 37. La Bible n'écrit son nom qu'une fois, pour donner une date : « *la quinzième année du règne de Tiberios Kaisar* » (*Luc* 3:1). Cette année-là, la parole de Dieu vient sur [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], dans le désert.
 
 Partout ailleurs, on lit seulement *Kaisar*. C'est ainsi qu'on appelait l'empereur. Puisque tout se passe pendant son règne, ce Kaisar est Tiberios.
 
@@ -27,7 +27,7 @@ La même scène est racontée trois fois, chez *Matthieu*, *Marc* et *Luc*. L'em
 
 ## La réponse retournée
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est arrêté et conduit devant [[Pilatos]], le gouverneur. On l'accuse d'empêcher les gens « *de donner des impôts à Kaisar* », et de se dire l'Oint, un **mèlèkh** (*Luc* 23:2). Un **mèlèkh** est un roi : devant un homme de Rōmē, l'accusation est grave.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est arrêté et conduit devant [[Pilatos]], le gouverneur. On l'accuse d'empêcher les gens « *de donner des impôts à Kaisar* », et de se dire l'Oint, un **mèlèkh** (*Luc* 23:2). Un **mèlèkh** est un roi : devant un homme de [[Rome|Rōmē]], l'accusation est grave.
 
 ## « L'ami de Kaisar »
 

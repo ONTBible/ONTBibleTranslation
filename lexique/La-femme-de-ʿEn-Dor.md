@@ -2,7 +2,7 @@
 
 ## Un métier interdit
 
-Elle vit à ʿÉn-Dōř. Elle fait parler les morts. C'est interdit : le roi [[Shaʾul-fils-de-Qish|Shāʾūl]] a lui-même chassé du pays ceux qui le font. Le texte ne donne pas son nom.
+Elle vit à [[ʿEn-Dor|ʿÉn-Dōř]]. Elle fait parler les morts. C'est interdit : le roi [[Shaʾul-fils-de-Qish|Shāʾūl]] a lui-même chassé du pays ceux qui le font. Le texte ne donne pas son nom.
 
 Or le roi a peur. L'armée des [[Pelishtim|Pəlishtīm]] est là, et **YHWH** ne lui répond plus. Il demande à ses serviteurs de lui trouver une femme qui interroge les morts. Ils savent tout de suite où aller.
 

@@ -14,7 +14,7 @@
 
 ## Assis parmi les siens
 
-[[Sarah|Sāřāh]] vient de mourir à [[Ḥevron|Ḥèvřōn]]. [[ʾAvraham|ʾAvřāhām]], son mari, est un étranger dans le pays : il n'y possède même pas de quoi l'enterrer. Il se lève et parle aux fils de [[Ḥet|Ḥéth]], les gens de la ville. Il voudrait une grotte, la Makhpélāh. Elle est au bout du champ d'un certain ʿÈfřōn, « *fils de [[Tsoḥar|Tsoḥař]]* », et il la paiera son plein prix (*Genèse* 23:8-9).
+[[Sarah|Sāřāh]] vient de mourir à [[Ḥevron|Ḥèvřōn]]. [[ʾAvraham|ʾAvřāhām]], son mari, est un étranger dans le pays : il n'y possède même pas de quoi l'enterrer. Il se lève et parle aux fils de [[Ḥet|Ḥéth]], les gens de la ville. Il voudrait une grotte, la [[Makhpelah|Makhpélāh]]. Elle est au bout du champ d'un certain ʿÈfřōn, « *fils de [[Tsoḥar|Tsoḥař]]* », et il la paiera son plein prix (*Genèse* 23:8-9).
 
 Or ʿÈfřōn est là, assis au milieu des autres. C'est un [[Ḥitti|Ḥittī]], un homme de [[Ḥet|Ḥéth]]. Il répond lui-même, devant tous ceux qui passent la porte de la ville. Les accords se font ainsi, en public.
 

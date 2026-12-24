@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Mənashshèh* / מְנַשֶּׁה) — de *nāshāh* (*nāshāh* / נָשָׁה), ==oublier== : *celui qui fait oublier*. Il naît en [[Mitsřayim]], ==avant que vienne l'année de la faim==, d'[[ʾAsenat|ʾĀsənath]], fille de [[Poti-Feraʿ|Pōtī-Fèřaʿ]], **kohén** d'ʾŌn (*Genèse* 41:50). C'est [[Yosef-fils-de-Yaʿaqov|Yōséf]] qui lui donne son nom, et il dit pourquoi : « *car* **ʾĔlohīm** *m'a fait oublier toute ma peine et toute la maison de mon père* » (*kī-nashshanī ʾĔlohīm ʾèth-kol-ʿămālī wə-ʾéth kol-béth ʾāvī* / כִּי־נַשַּׁנִי אֱלֹהִים אֶת־כָּל־עֲמָלִי וְאֵת כָּל־בֵּית אָבִי), *Genèse* 41:51.
+(*Mənashshèh* / מְנַשֶּׁה) — de *nāshāh* (*nāshāh* / נָשָׁה), ==oublier== : *celui qui fait oublier*. Il naît en [[Mitsřayim]], ==avant que vienne l'année de la faim==, d'[[ʾAsenat|ʾĀsənath]], fille de [[Poti-Feraʿ|Pōtī-Fèřaʿ]], **kohén** d'[[ʾOn-ville-de-Mitsrayim|ʾŌn]] (*Genèse* 41:50). C'est [[Yosef-fils-de-Yaʿaqov|Yōséf]] qui lui donne son nom, et il dit pourquoi : « *car* **ʾĔlohīm** *m'a fait oublier toute ma peine et toute la maison de mon père* » (*kī-nashshanī ʾĔlohīm ʾèth-kol-ʿămālī wə-ʾéth kol-béth ʾāvī* / כִּי־נַשַּׁנִי אֱלֹהִים אֶת־כָּל־עֲמָלִי וְאֵת כָּל־בֵּית אָבִי), *Genèse* 41:51.
 
 Il faut voir ce que fait un tel nom. ==On le prononcera chaque jour== — et chaque fois, on redira la maison qu'il fallait oublier. Le texte ne relève pas ce paradoxe. Mais quelques chapitres plus loin, quand les frères paraissent devant [[Yosef-fils-de-Yaʿaqov|Yōséf]] sans le reconnaître, il écrit : *wa-yizkoř [[Yosef-fils-de-Yaʿaqov|Yōséf]]* — ==[[Yosef-fils-de-Yaʿaqov|Yōséf]] se souvint==. Ce qui lui revient, ce sont ==les songes== qu'il avait faits à leur sujet, dans la maison de son père (*Genèse* 42:9).
 

@@ -18,7 +18,7 @@
 
 Shəmaʿyāhū est le père d'[[ʾUriyyahu|ʾŪřiyyāhū]], qui parlait au nom de **YHWH** contre [[Yerushalayim|Yəřūshālayim]]. Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] l'a fait mourir par l'épée.
 
-La famille venait de Qiřyath Yəʿāřīm, « la ville des forêts » (*Jérémie* 26:20). C'est là que le coffre de **YHWH** était resté longtemps, avant que [[Dawid|Dāwid]] le fasse monter à [[Yerushalayim|Yəřūshālayim]]. Le texte ne dit rien de plus sur le père.
+La famille venait de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]], « la ville des forêts » (*Jérémie* 26:20). C'est là que le coffre de **YHWH** était resté longtemps, avant que [[Dawid|Dāwid]] le fasse monter à [[Yerushalayim|Yəřūshālayim]]. Le texte ne dit rien de plus sur le père.
 
 ## Voir aussi
 

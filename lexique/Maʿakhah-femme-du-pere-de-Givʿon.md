@@ -14,7 +14,7 @@
 
 ## Une mère nommée à Givʿōn
 
-« *À [[Givʿon|Givʿōn]] habitait le père de [[Givʿon|Givʿōn]], et le nom de sa* **ʾishshāh** *était Maʿăkhāh* » (*1 Chroniques* 8:29). « Père » d'une ville veut dire ici celui qui l'a fondée, ou qui la dirige. Le premier passage ne donne pas son nom. Le second l'appelle Yəʿīʾél (*1 Chroniques* 9:35).
+« *À [[Givʿon|Givʿōn]] habitait le père de [[Givʿon|Givʿōn]], et le nom de sa* **ʾishshāh** *était Maʿăkhāh* » (*1 Chroniques* 8:29). « Père » d'une ville veut dire ici celui qui l'a fondée, ou qui la dirige. Le premier passage ne donne pas son nom. Le second l'appelle [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] (*1 Chroniques* 9:35).
 
 Leur aîné est [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]. Parmi les autres fils, il y a un Qīsh et un [[Ner-fils-de-ʾAviʾel|Néř]] : ce sont des noms de la famille du roi [[Shaʾul-fils-de-Qish|Shāʾūl]]. Maʿăkhāh est donc peut-être une de ses aïeules, mais le texte ne relie pas clairement les deux familles.
 

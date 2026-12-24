@@ -14,7 +14,7 @@
 
 ## Le sixième fils
 
-ʾĂřīdāthāʾ est nommé une fois, au milieu des dix fils de [[Haman|Hāmān]] tués à Shūshan (*Esther* 9:8).
+ʾĂřīdāthāʾ est nommé une fois, au milieu des dix fils de [[Haman|Hāmān]] tués à [[Shushan|Shūshan]] (*Esther* 9:8).
 
 Le soir même, on apporte au roi le nombre des morts. Il le répète à [[ʾEster|ʾÈstéř]] : cinq cents hommes, « *et les dix fils de [[Haman|Hāmān]]* ». Puis il lui demande ce qu'elle veut encore (*Esther* 9:12).
 

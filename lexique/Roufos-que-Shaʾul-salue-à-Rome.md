@@ -14,7 +14,7 @@
 
 ## Sa mère, « et la mienne »
 
-« *Saluez Roufos, celui qui est choisi dans le Seigneur, et sa mère, qui est aussi la mienne* » (*Romains* 16:13). ==Une femme de Rōmē, dont on ne sait pas le nom, a donc été comme une mère pour [[Shaʾul-de-Tarsos|Shāʾūl]].== Il ne raconte ni où, ni comment.
+« *Saluez Roufos, celui qui est choisi dans le Seigneur, et sa mère, qui est aussi la mienne* » (*Romains* 16:13). ==Une femme de [[Rome|Rōmē]], dont on ne sait pas le nom, a donc été comme une mère pour [[Shaʾul-de-Tarsos|Shāʾūl]].== Il ne raconte ni où, ni comment.
 
 *Marc* 15:21 nomme un autre [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]], fils de [[Shimʿon-de-Kurene|Shimʿōn]], l'homme qu'on force à porter la croix de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Est-ce le même ? C'est possible, mais aucun des deux textes ne le dit, et le nom était courant.
 

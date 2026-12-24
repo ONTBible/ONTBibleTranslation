@@ -22,7 +22,7 @@ Les hommes de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] le suivent. Seuls ceux
 
 [[Dawid|Dāwid]] s'inquiète. Shèvaʿ peut faire plus de mal qu'[[ʾAvshalom|ʾAvshālōm]], s'il trouve des villes fortifiées (*2 Samuel* 20:6). Il lance ses meilleurs soldats derrière lui.
 
-Shèvaʿ traverse tout le pays vers le septentrion et s'enferme dans la ville d'ʾĀvél Béth Maʿăkhāh. [[Yoʾav|Yōʾāv]] l'assiège et fait attaquer la muraille.
+Shèvaʿ traverse tout le pays vers le septentrion et s'enferme dans la ville d'[[ʾAvel-Bet-Maʿakhah|ʾĀvél Béth Maʿăkhāh]]. [[Yoʾav|Yōʾāv]] l'assiège et fait attaquer la muraille.
 
 ## La femme sur le mur
 

@@ -14,7 +14,7 @@
 
 ## Le père de Nəḥèmyāh
 
-On lit son nom dès la première phrase d'un livre : « *Paroles de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], fils de Ḥăkhalyāh* » (*Néhémie* 1:1). Son fils [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] sert alors à boire au **mèlèkh** de [[Paras|Pāřas]], le roi, dans la forteresse de Shūshan. Il obtient de lui la permission d'aller rebâtir [[Yerushalayim|Yəřūshālayim]].
+On lit son nom dès la première phrase d'un livre : « *Paroles de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], fils de Ḥăkhalyāh* » (*Néhémie* 1:1). Son fils [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] sert alors à boire au **mèlèkh** de [[Paras|Pāřas]], le roi, dans la forteresse de [[Shushan|Shūshan]]. Il obtient de lui la permission d'aller rebâtir [[Yerushalayim|Yəřūshālayim]].
 
 Plus tard, [[Yisraʾel|Yisřāʾél]] s'engage par écrit à suivre la Tōřāh. La première signature est celle de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], et le nom de Ḥăkhalyāh y est encore (*Néhémie* 10:2 (10:1)). De Ḥăkhalyāh lui-même, la Bible ne raconte rien.
 

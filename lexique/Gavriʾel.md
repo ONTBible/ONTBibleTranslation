@@ -10,7 +10,7 @@
 
 ## Au bord du ʾŪlāy
 
-[[Daniyyeʾl|Dāniyyéʾl]] vient de voir une vision, et il ne la comprend pas. Il se tient au bord du ʾŪlāy, un cours d'eau du pays de [[ʿElam|ʿÉlām]]. Devant lui se dresse quelqu'un qui a *comme l'aspect d'un homme fort* (*kə-mařʾéh gāvèř* / כְּמַרְאֵה גָבֶר). Puis une voix monte entre les rives : « ==Gavřīʾél==, *fais comprendre à celui-ci la vision* » (Daniel 8:15-16).
+[[Daniyyeʾl|Dāniyyéʾl]] vient de voir une vision, et il ne la comprend pas. Il se tient au bord du [[ʾUlay|ʾŪlāy]], un cours d'eau du pays de [[ʿElam|ʿÉlām]]. Devant lui se dresse quelqu'un qui a *comme l'aspect d'un homme fort* (*kə-mařʾéh gāvèř* / כְּמַרְאֵה גָבֶר). Puis une voix monte entre les rives : « ==Gavřīʾél==, *fais comprendre à celui-ci la vision* » (Daniel 8:15-16).
 
 C'est la première fois que ce nom paraît. Et le texte joue déjà avec lui : il a dit *gāvèř* juste avant de dire *Gavřīʾél*.
 

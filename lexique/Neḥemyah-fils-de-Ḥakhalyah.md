@@ -21,7 +21,7 @@ Le texte lui donne deux titres du gouvernement de [[Pāřas]] : *ha-tiřshāthā
 
 ## La nouvelle
 
-Il est à Shūshan, la citadelle du roi de [[Paras|Pāřas]], au mois de Kisləw. Des hommes arrivent de [[Yehudah|Yəhūdāh]], et parmi eux [[Ḥănānī]], son frère. Il leur demande comment vont ceux qui sont restés, et comment va la ville.
+Il est à [[Shushan|Shūshan]], la citadelle du roi de [[Paras|Pāřas]], au mois de Kisləw. Des hommes arrivent de [[Yehudah|Yəhūdāh]], et parmi eux [[Ḥănānī]], son frère. Il leur demande comment vont ceux qui sont restés, et comment va la ville.
 
 ==Le mur de [[Yerushalayim|Yəřūshālayim]] est ouvert, et ses portes sont brûlées au feu== (1:3).
 
@@ -53,13 +53,13 @@ Il est gouverneur douze ans, et ne mange pas le pain du gouverneur. Ceux d'avant
 
 On lit la *tōřāh* devant tout le peuple, et le peuple pleure en l'entendant. Nəḥèmyāh, le gouverneur, avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] le **kohén** et scribe : ==ce jour est consacré à **YHWH** ; ne soyez pas en deuil, ne pleurez pas==. Allez manger, buvez, envoyez des parts à qui n'a rien de prêt, ==car la joie de **YHWH** est votre force== (8:9-10).
 
-L'homme qui avait pleuré des jours à Shūshan arrête les pleurs de tout un peuple.
+L'homme qui avait pleuré des jours à [[Shushan|Shūshan]] arrête les pleurs de tout un peuple.
 
 Le livre finit sur sa voix : ==souviens-toi de moi, mon **ʾĔlohīm**, pour le **tōv**== (13:31).
 
 ## Voir aussi
 
-Le même **shém** : [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh]], rentré d'exil près d'un siècle plus tôt. Un autre [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]] encore, fils d'[[ʿAzbuq|ʿAzbūq]], chef d'un demi-district de Béth-Tsūř, répare le mur ==jusqu'en face des tombeaux de [[Dāwid]]== (*Néhémie* 3:16).
+Le même **shém** : [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh]], rentré d'exil près d'un siècle plus tôt. Un autre [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]] encore, fils d'[[ʿAzbuq|ʿAzbūq]], chef d'un demi-district de [[Bet-Tsur|Béth-Tsūř]], répare le mur ==jusqu'en face des tombeaux de [[Dāwid]]== (*Néhémie* 3:16).
 
 Son frère : [[Ḥănānī]]. Son peuple et sa ville : [[Yehudah|Yəhūdāh]], [[Yerushalayim|Yəřūshālayim]]. Le royaume qu'il sert : [[Pāřas]].
 

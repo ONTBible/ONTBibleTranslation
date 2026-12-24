@@ -13,7 +13,7 @@
 
 ## Les bœufs des vallées
 
-[[Dawid|Dāwid]] a trop de bœufs pour un seul gardien. Il les a donc partagés. Ceux de la plaine du Shāřōn, près de la mer, sont à [[Shitray|Shitřay]]. Ceux des vallées sont à Shāfāt, fils de [[ʿAdlay|ʿAdlāy]] (*1 Chroniques* 27:29). Une vallée garde l'eau et l'herbe plus longtemps que les collines. Un autre [[Shafat-pere-d-ʾElishaʿ|Shāfāt]] est plus connu, à cause de son fils : c'est le père du **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]], qui labourait avec des bœufs lui aussi (*1 Rois* 19:19).
+[[Dawid|Dāwid]] a trop de bœufs pour un seul gardien. Il les a donc partagés. Ceux de la plaine du [[Sharon|Shāřōn]], près de la mer, sont à [[Shitray|Shitřay]]. Ceux des vallées sont à Shāfāt, fils de [[ʿAdlay|ʿAdlāy]] (*1 Chroniques* 27:29). Une vallée garde l'eau et l'herbe plus longtemps que les collines. Un autre [[Shafat-pere-d-ʾElishaʿ|Shāfāt]] est plus connu, à cause de son fils : c'est le père du **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]], qui labourait avec des bœufs lui aussi (*1 Rois* 19:19).
 
 ## Voir aussi
 

@@ -26,7 +26,7 @@ La lettre aux Éphésiens finit presque avec les mêmes mots : Tukhikos fera to
 
 ## Encore deux voyages
 
-Dans la lettre à Tite, [[Shaʾul-de-Tarsos|Shāʾūl]] pense envoyer en Krētē [[Artemas]] « *ou Tukhikos* ». Tite pourra alors le rejoindre pour l'hiver (*Tite* 3:12). On ne sait pas lequel des deux est parti.
+Dans la lettre à Tite, [[Shaʾul-de-Tarsos|Shāʾūl]] pense envoyer en [[Krete|Krētē]] [[Artemas]] « *ou Tukhikos* ». Tite pourra alors le rejoindre pour l'hiver (*Tite* 3:12). On ne sait pas lequel des deux est parti.
 
 Ailleurs, la décision est prise : « *Tukhikos, je l'ai envoyé à Efesos* » (*2 Timothée* 4:12). [[Shaʾul-de-Tarsos|Shāʾūl]] est alors presque seul. Il n'a plus que [[Loukas]] auprès de lui.
 

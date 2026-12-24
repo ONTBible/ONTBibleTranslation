@@ -14,7 +14,7 @@
 
 ## Un chef de troupe à Mitspāh
 
-[[Yerushalayim|Yəřūshālayim]] est prise, mais des hommes armés sont encore dans la campagne. Ils apprennent que [[Bavel|Bāvèl]] a nommé un gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Leurs chefs viennent le voir à Mitspāh, et Səřāyāh est l'un d'eux (*2 Rois* 25:23).
+[[Yerushalayim|Yəřūshālayim]] est prise, mais des hommes armés sont encore dans la campagne. Ils apprennent que [[Bavel|Bāvèl]] a nommé un gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Leurs chefs viennent le voir à [[Mitspah|Mitspāh]], et Səřāyāh est l'un d'eux (*2 Rois* 25:23).
 
 [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] leur jure qu'ils peuvent vivre en paix dans le pays. Il leur dit de rentrer le vin, les fruits d'été et l'huile (*Jérémie* 40:10). Le texte ne dit pas ce que Səřāyāh devient après le meurtre du gouverneur.
 

@@ -10,9 +10,9 @@
 
 ## Recommandée à Rōmē
 
-Foibē est la première personne nommée à la fin de la lettre envoyée à Rōmē. [[Shaʾul-de-Tarsos|Shāʾūl]] la présente : « *notre sœur* », celle qui sert le **qāhāl**, l'assemblée, de Kenkhreai (*Romains* 16:1). C'est un port de Korinthos.
+Foibē est la première personne nommée à la fin de la lettre envoyée à [[Rome|Rōmē]]. [[Shaʾul-de-Tarsos|Shāʾūl]] la présente : « *notre sœur* », celle qui sert le **qāhāl**, l'assemblée, de Kenkhreai (*Romains* 16:1). C'est un port de Korinthos.
 
-Il demande qu'on la reçoive et qu'on l'aide en tout ce dont elle aura besoin. Elle-même a protégé et soutenu beaucoup de gens, « *et moi aussi* », dit-il (*Romains* 16:2). Elle part donc pour Rōmē. A-t-elle porté la lettre dans ses bagages ? C'est possible. Le texte ne le dit pas.
+Il demande qu'on la reçoive et qu'on l'aide en tout ce dont elle aura besoin. Elle-même a protégé et soutenu beaucoup de gens, « *et moi aussi* », dit-il (*Romains* 16:2). Elle part donc pour [[Rome|Rōmē]]. A-t-elle porté la lettre dans ses bagages ? C'est possible. Le texte ne le dit pas.
 
 ## D'où nous le savons
 

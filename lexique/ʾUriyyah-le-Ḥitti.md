@@ -16,7 +16,7 @@
 
 ## Rappelé du siège
 
-L'armée de [[Dawid|Dāwid]] assiège Řabbāh, la ville des fils de [[ʿAmmon|ʿAmmōn]]. ʾŪřiyyāh est au combat. [[Dawid|Dāwid]], lui, est resté à [[Yerushalayim|Yəřūshālayim]]. Il a couché avec [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** d'ʾŪřiyyāh, et elle attend un enfant.
+L'armée de [[Dawid|Dāwid]] assiège [[Rabbah|Řabbāh]], la ville des fils de [[ʿAmmon|ʿAmmōn]]. ʾŪřiyyāh est au combat. [[Dawid|Dāwid]], lui, est resté à [[Yerushalayim|Yəřūshālayim]]. Il a couché avec [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** d'ʾŪřiyyāh, et elle attend un enfant.
 
 [[Dawid|Dāwid]] fait revenir ʾŪřiyyāh. Il lui demande des nouvelles de la guerre, puis il lui dit de descendre chez lui et de se laver les pieds. S'il dort dans sa maison, on croira que l'enfant est de lui.
 

@@ -20,7 +20,7 @@ Il s'enfuit au pays de Tōv. Des hommes sans attaches se rassemblent autour de l
 
 Les fils de [[ʿAmmon|ʿAmmōn]] attaquent [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Les anciens de [[Gilʿad|Gilʿād]] vont alors chercher celui qu'on a chassé. Yiftāḥ leur répond : « *N'est-ce pas vous qui m'avez haï et chassé de la maison de mon père ? Pourquoi venez-vous à moi maintenant que vous êtes en détresse ?* » (*Juges* 11:7).
 
-Il négocie. S'il gagne, il sera leur chef. Les anciens le jurent devant **YHWH**, et le peuple le met à sa tête à Mitspāh.
+Il négocie. S'il gagne, il sera leur chef. Les anciens le jurent devant **YHWH**, et le peuple le met à sa tête à [[Mitspah-de-Gilʿad|Mitspāh]].
 
 ## Des messagers avant l'épée
 
@@ -32,7 +32,7 @@ Yiftāḥ lui raconte l'histoire du pays, point par point. [[Yisraʾel|Yisřāʾ
 
 La **Řūaḥ** de **YHWH**, son souffle, vient sur Yiftāḥ. Il marche contre [[ʿAmmon|ʿAmmōn]], et il fait une promesse. S'il est vainqueur, ce qui sortira des portes de sa maison à sa rencontre « *sera à **YHWH**, et je le ferai monter en **ʿolāh*** », l'offrande entièrement brûlée (*Juges* 11:31).
 
-Il gagne. Il rentre à Mitspāh. ==Sa fille sort à sa rencontre avec des tambourins et des danses. C'est son unique enfant.== Il déchire ses vêtements : « *J'ai ouvert ma bouche vers **YHWH**, et je ne peux pas revenir en arrière* » (*Juges* 11:35).
+Il gagne. Il rentre à [[Mitspah-de-Gilʿad|Mitspāh]]. ==Sa fille sort à sa rencontre avec des tambourins et des danses. C'est son unique enfant.== Il déchire ses vêtements : « *J'ai ouvert ma bouche vers **YHWH**, et je ne peux pas revenir en arrière* » (*Juges* 11:35).
 
 Elle accepte. Elle demande seulement deux mois pour aller pleurer dans les montagnes avec ses amies, elle qui n'aura pas de mari. À son retour, « *il fit pour elle ce qu'il avait promis* » (*Juges* 11:39). Le récit n'en dit pas plus. Beaucoup comprennent qu'elle est morte. D'autres pensent qu'elle est restée sans mari, car le verset ajoute qu'elle n'avait pas connu d'homme. Chaque année, les filles de [[Yisraʾel|Yisřāʾél]] vont quatre jours chanter pour elle.
 

@@ -14,7 +14,7 @@
 
 ## Une guerre pour Pəʿōř
 
-Des femmes de [[Midyan|Midyān]] avaient entraîné [[Yisraʾel|Yisřāʾél]] vers le [[Baʿal]] de Pəʿōř, et vingt-quatre mille personnes étaient mortes (*Nombres* 25:9). **YHWH** demande à [[Mosheh|Moshèh]] de répondre par les armes.
+Des femmes de [[Midyan|Midyān]] avaient entraîné [[Yisraʾel|Yisřāʾél]] vers le [[Baʿal]] de [[Peʿor|Pəʿōř]], et vingt-quatre mille personnes étaient mortes (*Nombres* 25:9). **YHWH** demande à [[Mosheh|Moshèh]] de répondre par les armes.
 
 Řèvaʿ est l'un des cinq **məlākhīm** de [[Midyan|Midyān]], des rois, tués dans cette guerre. Il ferme la liste (*Nombres* 31:8). [[Bilʿam|Bilʿām]], le devin qui avait conseillé [[Midyan|Midyān]], meurt avec eux. *Josué* 13:21 redonne les cinq noms dans le même ordre.
 

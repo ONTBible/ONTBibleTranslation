@@ -15,9 +15,9 @@
 
 ## Celui qui voit partir ses fils
 
-Yəřoḥām est de [[Gedor|Gədōř]]. Il a deux fils, [[Yoʿeʾlah|Yōʿéʾlāh]] et [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]], et les deux sont allés rejoindre [[Dawid|Dāwid]] à Tsīqəlag (*1 Chroniques* 12:8 (12:7)). Ce sont les derniers noms de la troupe.
+Yəřoḥām est de [[Gedor-ville-de-Yehudah|Gədōř]]. Il a deux fils, [[Yoʿeʾlah|Yōʿéʾlāh]] et [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]], et les deux sont allés rejoindre [[Dawid|Dāwid]] à [[Tsiqlag|Tsīqəlag]] (*1 Chroniques* 12:8 (12:7)). Ce sont les derniers noms de la troupe.
 
-Une ville de [[Gedor|Gədōř]] se trouve dans les montagnes de [[Yehudah|Yəhūdāh]] (*Josué* 15:58). La troupe, elle, est de [[Binyamin|Binyāmin]]. C'est donc peut-être un autre endroit. Un père du même nom, [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], est le grand-père de [[Shemuʾel|Shəmūʾél]].
+Une ville de [[Gedor-ville-de-Yehudah|Gədōř]] se trouve dans les montagnes de [[Yehudah|Yəhūdāh]] (*Josué* 15:58). La troupe, elle, est de [[Binyamin|Binyāmin]]. C'est donc peut-être un autre endroit. Un père du même nom, [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], est le grand-père de [[Shemuʾel|Shəmūʾél]].
 
 ## Voir aussi
 

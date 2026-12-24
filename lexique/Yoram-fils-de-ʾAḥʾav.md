@@ -23,7 +23,7 @@ Il marche avec [[Yehoshafat|Yəhōshāfāt]] contre [[Mōʾāv]]. Dans le déser
 
 ## Est-ce le shālōm ?
 
-Blessé par les Araméens, il revient se soigner à Yizřəʿèʾl, et son neveu [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], roi de [[Yehudah|Yəhūdāh]], descend le voir. C'est là que [[Yéhūʾ]] arrive. Il fait atteler, sort au-devant de lui, et le rencontre ==dans le champ de [[Navot|Nāvōth]]==. Il lui pose la question qu'on pose à qui revient : « *est-ce le* **shālōm**, [[Yehuʾ|Yéhūʾ]] *?* » Et [[Yehuʾ|Yéhūʾ]] répond : « *quel* **shālōm**, *tant que durent les prostitutions d'[[ʾĪzèvèl]] ta mère, et ses sortilèges sans nombre ?* » (*2 Rois* 9:22).
+Blessé par les Araméens, il revient se soigner à [[Yizreʿeʾl|Yizřəʿèʾl]], et son neveu [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], roi de [[Yehudah|Yəhūdāh]], descend le voir. C'est là que [[Yéhūʾ]] arrive. Il fait atteler, sort au-devant de lui, et le rencontre ==dans le champ de [[Navot|Nāvōth]]==. Il lui pose la question qu'on pose à qui revient : « *est-ce le* **shālōm**, [[Yehuʾ|Yéhūʾ]] *?* » Et [[Yehuʾ|Yéhūʾ]] répond : « *quel* **shālōm**, *tant que durent les prostitutions d'[[ʾĪzèvèl]] ta mère, et ses sortilèges sans nombre ?* » (*2 Rois* 9:22).
 
 Il tourne bride en criant à [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]] : *trahison !* La flèche de [[Yehuʾ|Yéhūʾ]] le frappe entre les bras et sort ==par son **lév**== (9:24). Et [[Yehuʾ|Yéhūʾ]] fait jeter son corps dans le champ de [[Navot|Nāvōth]], ==selon le **dāvāř** de **YHWH**== : le sang de [[Navot|Nāvōth]] et de ses fils lui est rendu sur cette parcelle même (9:25-26). Le verbe de ce « rendre » est *shillém*, ==de la racine de **shālōm**==. Il demandait si tout était entier ; on lui règle le compte de sa maison.
 
@@ -37,7 +37,7 @@ Sa maison : [[ʾAḥʾāv]] son père, [[ʾĪzèvèl]] sa mère, [[ʾAḥazyah-f
 
 Le même **shém**, porté par un autre, et dans les mêmes années : [[Yoram-fils-de-Yehoshafat|Yōřām]], roi de [[Yehudah|Yəhūdāh]].
 
-D'autres le portent, que le corpus nomme sans les faire paraître : un fils de [[Toʿi|Toʿī]], roi de [[Ḥamati|Ḥămāth]] (*2 Samuel* 8:10, que *1 Chroniques* 18:10 appelle [[Yoram-fils-de-Toʿi|Hădōřām]]), un [[Lewi|Léwī]] (*1 Chroniques* 26:25), un **kohén** (*2 Chroniques* 17:8).
+D'autres le portent, que le corpus nomme sans les faire paraître : un fils de [[Toʿi|Toʿī]], roi de [[Ḥamat|Ḥămāth]] (*2 Samuel* 8:10, que *1 Chroniques* 18:10 appelle [[Yoram-fils-de-Toʿi|Hădōřām]]), un [[Lewi|Léwī]] (*1 Chroniques* 26:25), un **kohén** (*2 Chroniques* 17:8).
 
 ## Le même nom
 

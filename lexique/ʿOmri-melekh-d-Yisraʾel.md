@@ -14,9 +14,9 @@
 
 ## Choisi par les soldats
 
-ʿOmřī est le général de l'armée de [[Yisraʾel|Yisřāʾél]]. Il campe avec ses hommes devant Gibbəthōn, une ville des [[Pelishtim|Pəlishtīm]]. On apprend que [[Zimri-melekh-pendant-sept-jours|Zimřī]], un officier des chars, a tué le **mèlèkh** à [[Tirtsah|Tiřtsāh]]. Le jour même, en plein camp, les soldats font d'ʿOmřī leur **mèlèkh** (*1 Rois* 16:16).
+ʿOmřī est le général de l'armée de [[Yisraʾel|Yisřāʾél]]. Il campe avec ses hommes devant [[Gibbeton|Gibbəthōn]], une ville des [[Pelishtim|Pəlishtīm]]. On apprend que [[Zimri-melekh-pendant-sept-jours|Zimřī]], un officier des chars, a tué le **mèlèkh** à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Le jour même, en plein camp, les soldats font d'ʿOmřī leur **mèlèkh** (*1 Rois* 16:16).
 
-Il lève le siège et marche sur [[Tirtsah|Tiřtsāh]]. La ville tombe. [[Zimri-melekh-pendant-sept-jours|Zimřī]] brûle avec le palais.
+Il lève le siège et marche sur [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. La ville tombe. [[Zimri-melekh-pendant-sept-jours|Zimřī]] brûle avec le palais.
 
 ## Un pays coupé en deux
 
@@ -26,7 +26,7 @@ Rien n'est encore gagné. La moitié du peuple veut un autre **mèlèkh**, [[Tiv
 
 ## Il achète une montagne
 
-Pendant six ans, ʿOmřī règne à [[Tirtsah|Tiřtsāh]]. Puis il se donne une capitale neuve.
+Pendant six ans, ʿOmřī règne à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Puis il se donne une capitale neuve.
 
 Il choisit une montagne et l'achète à son propriétaire, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], pour deux *kikkāř* d'argent. Un *kikkāř* pèse plus de trente kilos. ==Il y bâtit une ville et l'appelle [[Shomron|Shoməřōn]], d'après le nom du vendeur== (*1 Rois* 16:24). Les **məlākhīm** de [[Yisraʾel|Yisřāʾél]] y régneront jusqu'à la fin du pays, et c'est là qu'on l'enterre.
 

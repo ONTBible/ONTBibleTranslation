@@ -19,7 +19,7 @@ Il est le petit-fils d'[[ʿÉsāw]]. Son père est [[ʾElifaz-fils-de-ʿEsaw|ʾ�
 
 ## Le peuple, au premier pas hors de Mitsřayim
 
-Les fils de [[Yisřāʾél]] viennent de traverser la mer et campent à Řəfīdīm, au désert. « *Et ʿĂmāléq vint, et combattit [[Yisřāʾél]]* » (*Exode* 17:8).
+Les fils de [[Yisřāʾél]] viennent de traverser la mer et campent à [[Refidim|Řəfīdīm]], au désert. « *Et ʿĂmāléq vint, et combattit [[Yisřāʾél]]* » (*Exode* 17:8).
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] descend combattre ; [[Moshèh]] monte sur la colline, le bâton d'**ʾĔlohīm** à la main. « *Quand [[Moshèh]] élevait la main, [[Yisřāʾél]] l'emportait ; quand il la laissait reposer, ʿĂmāléq l'emportait* » (17:11). Le verbe est **gāvař**. Ses mains s'alourdissent ; [[ʾAhăřon]] et [[Ḥur-de-Yehudah|Ḥūř]] les soutiennent, chacun d'un côté, jusqu'au coucher du soleil.
 

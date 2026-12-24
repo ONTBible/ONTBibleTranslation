@@ -14,7 +14,7 @@
 
 D'habitude, un combattant est nommé avec son père ou son village. Yōʾél, lui, est « *frère de [[Natan-de-Tsovah|Nāthān]]* » (*1 Chroniques* 11:38). [[Natan-de-Tsovah|Nāthān]] devait être plus connu que lui.
 
-La liste de *2 Samuel* 23:36 dit autre chose à cet endroit : « [[Yigʾal-fils-de-Natan|Yigʾāl]]*, fils de [[Natan-de-Tsovah|Nāthān]], de Tsovāh* ». Tsovāh est un pays étranger, au septentrion. Yōʾél et [[Yigʾal-fils-de-Natan|Yigʾāl]] se ressemblent en hébreu : יואל et יגאל. Frère ou fils, il est sans doute le même homme, un des hommes forts de [[Dawid|Dāwid]].
+La liste de *2 Samuel* 23:36 dit autre chose à cet endroit : « [[Yigʾal-fils-de-Natan|Yigʾāl]]*, fils de [[Natan-de-Tsovah|Nāthān]], de [[Tsovah|Tsovāh]]* ». [[Tsovah|Tsovāh]] est un pays étranger, au septentrion. Yōʾél et [[Yigʾal-fils-de-Natan|Yigʾāl]] se ressemblent en hébreu : יואל et יגאל. Frère ou fils, il est sans doute le même homme, un des hommes forts de [[Dawid|Dāwid]].
 
 ## Voir aussi
 

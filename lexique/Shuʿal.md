@@ -14,9 +14,9 @@
 
 ## Un renard dans la famille
 
-Shūʿāl est le troisième des onze fils de [[Tsofaḥ|Tsōfaḥ]], dans la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chroniques* 7:36). Trois versets plus loin, la liste nomme les fils d'un certain ʿUllāʾ, dont elle n'a encore rien dit (*1 Chroniques* 7:39). Certains pensent que c'est Shūʿāl, sous un nom abîmé par les copies. Le texte ne le dit pas.
+Shūʿāl est le troisième des onze fils de [[Tsofaḥ|Tsōfaḥ]], dans la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chroniques* 7:36). Trois versets plus loin, la liste nomme les fils d'un certain [[ʿUllaʾ|ʿUllāʾ]], dont elle n'a encore rien dit (*1 Chroniques* 7:39). Certains pensent que c'est Shūʿāl, sous un nom abîmé par les copies. Le texte ne le dit pas.
 
-Un « *pays de Shūʿāl* » existe aussi, plus au midi, du côté de ʿOfřāh (*1 Samuel* 13:17). Il tirait peut-être son nom des bêtes qui y vivaient.
+Un « *pays de Shūʿāl* » existe aussi, plus au midi, du côté de [[ʿOfrah-ville-de-Binyamin|ʿOfřāh]] (*1 Samuel* 13:17). Il tirait peut-être son nom des bêtes qui y vivaient.
 
 ## Voir aussi
 

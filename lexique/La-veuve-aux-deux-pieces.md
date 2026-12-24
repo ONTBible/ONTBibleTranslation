@@ -4,7 +4,7 @@
 
 À [[Yerushalayim|Yəřūshālayim]], dans le Temple, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'est assis en face du trésor. C'est là que les gens déposent leur argent. Il regarde comment chacun donne. Beaucoup de riches mettent beaucoup (*Marc* 12:41).
 
-Une veuve arrive. Elle est pauvre. Elle met deux *lepta*, les plus petites pièces de cuivre. Pour ses lecteurs, *Marc* 12:42 convertit : cela fait un *kodrantēs*, une piécette de Rōmē. Il en fallait soixante-quatre pour un denier, et un denier payait une journée de travail (*Matthieu* 20:2).
+Une veuve arrive. Elle est pauvre. Elle met deux *lepta*, les plus petites pièces de cuivre. Pour ses lecteurs, *Marc* 12:42 convertit : cela fait un *kodrantēs*, une piécette de [[Rome|Rōmē]]. Il en fallait soixante-quatre pour un denier, et un denier payait une journée de travail (*Matthieu* 20:2).
 
 ## « Plus que tous »
 

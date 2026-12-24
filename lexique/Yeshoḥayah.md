@@ -17,7 +17,7 @@
 
 Yəshōḥāyāh est le troisième d'une ligne de sept noms (*1 Chroniques* 4:36). Avec les versets voisins, cela fait treize chefs de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]].
 
-Leur territoire est au midi, autour de Bəʾéř Shèvaʿ, au bord du désert. L'herbe y est rare. Quand leurs clans deviennent trop nombreux, ils vont en chercher ailleurs et gagnent une vallée où elle est abondante (*1 Chroniques* 4:39-40).
+Leur territoire est au midi, autour de [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], au bord du désert. L'herbe y est rare. Quand leurs clans deviennent trop nombreux, ils vont en chercher ailleurs et gagnent une vallée où elle est abondante (*1 Chroniques* 4:39-40).
 
 ## D'où nous le savons
 

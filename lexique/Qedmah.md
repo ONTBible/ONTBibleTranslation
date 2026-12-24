@@ -19,7 +19,7 @@ Qédmāh ferme la liste des fils de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 2
 
 ## Absent de la guerre
 
-Trois frères se suivent à la fin de la liste : [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], puis Qédmāh. Les deux premiers reviennent dans une guerre contre les tribus d'au-delà du [[Yarden|Yařdén]]. À la place où l'on attendrait Qédmāh, on lit un autre nom, Nōdāv (*1 Chroniques* 5:19).
+Trois frères se suivent à la fin de la liste : [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], puis Qédmāh. Les deux premiers reviennent dans une guerre contre les tribus d'au-delà du [[Yarden|Yařdén]]. À la place où l'on attendrait Qédmāh, on lit un autre nom, [[Nodav|Nōdāv]] (*1 Chroniques* 5:19).
 
 Est-ce le même peuple sous un autre nom, ou un peuple différent ? Le texte ne donne aucune explication.
 

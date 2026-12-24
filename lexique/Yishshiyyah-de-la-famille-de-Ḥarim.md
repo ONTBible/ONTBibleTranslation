@@ -14,7 +14,7 @@
 
 ## Le deuxième de Ḥāřim
 
-Yishshiyyāh suit [[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř]] dans la famille de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] (*Esdras* 10:31). Cette famille était petite au premier retour de [[Bavel|Bāvèl]] : 320 hommes (*Esdras* 2:32). Huit des siens ont pourtant épousé des étrangères, autant que dans la grande famille de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Bien avant lui, un homme du même nom avait rejoint [[Dawid|Dāwid]] à Tsīqəlag, quand [[Dawid|Dāwid]] fuyait [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chroniques* 12:1-7).
+Yishshiyyāh suit [[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř]] dans la famille de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] (*Esdras* 10:31). Cette famille était petite au premier retour de [[Bavel|Bāvèl]] : 320 hommes (*Esdras* 2:32). Huit des siens ont pourtant épousé des étrangères, autant que dans la grande famille de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Bien avant lui, un homme du même nom avait rejoint [[Dawid|Dāwid]] à [[Tsiqlag|Tsīqəlag]], quand [[Dawid|Dāwid]] fuyait [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chroniques* 12:1-7).
 
 ## Le même nom
 

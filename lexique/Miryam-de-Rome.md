@@ -13,9 +13,9 @@
 
 ## « Elle a beaucoup peiné pour vous »
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] n'est encore jamais allé à Rōmē, mais il y connaît du monde. Il salue une à une plus de vingt personnes. Miřyām est la quatrième, avec une phrase pour elle : « *elle a beaucoup peiné pour vous* » (*Romains* 16:6).
+[[Shaʾul-de-Tarsos|Shāʾūl]] n'est encore jamais allé à [[Rome|Rōmē]], mais il y connaît du monde. Il salue une à une plus de vingt personnes. Miřyām est la quatrième, avec une phrase pour elle : « *elle a beaucoup peiné pour vous* » (*Romains* 16:6).
 
-Le mot grec est celui du travail qui fatigue. [[Shaʾul-de-Tarsos|Shāʾūl]] ne dit pas ce qu'elle a fait : les gens de Rōmē le savaient sans doute. Plusieurs femmes portent ce nom autour de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], dont [[Miryam-mère-de-Yeshuaʿ|sa mère]]. Rien ne permet de dire que celle-ci soit l'une d'elles.
+Le mot grec est celui du travail qui fatigue. [[Shaʾul-de-Tarsos|Shāʾūl]] ne dit pas ce qu'elle a fait : les gens de [[Rome|Rōmē]] le savaient sans doute. Plusieurs femmes portent ce nom autour de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], dont [[Miryam-mère-de-Yeshuaʿ|sa mère]]. Rien ne permet de dire que celle-ci soit l'une d'elles.
 
 ## Le même nom
 

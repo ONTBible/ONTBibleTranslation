@@ -16,7 +16,7 @@
 
 Řèqèm est le troisième des quatre fils de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Chroniques* 2:43). Au verset suivant, le livre suit la famille du quatrième, [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], avant de revenir à lui : « *et Řèqèm fit naître [[Shammay-fils-de-Reqem|Shammay]]* » (*1 Chroniques* 2:44).
 
-De [[Shammay-fils-de-Reqem|Shammay]] viendront [[Maʿon-fils-de-Shammay|Māʿōn]], puis Béth Tsūř, deux noms de lieux au midi de [[Yerushalayim|Yəřūshālayim]]. Les deux premiers fils de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], eux, n'ont pas de suite dans la liste.
+De [[Shammay-fils-de-Reqem|Shammay]] viendront [[Maʿon-fils-de-Shammay|Māʿōn]], puis [[Bet-Tsur|Béth Tsūř]], deux noms de lieux au midi de [[Yerushalayim|Yəřūshālayim]]. Les deux premiers fils de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], eux, n'ont pas de suite dans la liste.
 
 ## Voir aussi
 

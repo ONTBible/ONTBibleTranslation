@@ -21,7 +21,7 @@ Sanḥéřīv est **mèlèkh** d'[[ʾAssur|ʾAshshūř]], la grande puissance du
 
 ## Il écrit une lettre
 
-L'argent est versé. Sanḥéřīv envoie quand même une armée devant [[Yerushalayim|Yəřūshālayim]]. Lui reste devant une autre ville, Lākhīsh, avec le gros de ses forces (*2 Chroniques* 32:9). Ses hommes crient au peuple de ne pas compter sur **YHWH** : aucun dieu des autres pays n'a su arrêter [[ʾAssur|ʾAshshūř]].
+L'argent est versé. Sanḥéřīv envoie quand même une armée devant [[Yerushalayim|Yəřūshālayim]]. Lui reste devant une autre ville, [[Lakhish|Lākhīsh]], avec le gros de ses forces (*2 Chroniques* 32:9). Ses hommes crient au peuple de ne pas compter sur **YHWH** : aucun dieu des autres pays n'a su arrêter [[ʾAssur|ʾAshshūř]].
 
 Puis il apprend que [[Tirhaqah|Tiřhāqāh]], **mèlèkh** de [[Koush|Kūsh]], marche contre lui. Il fait porter une lettre à [[Ḥizqiyyahu|Ḥizqiyyāhū]] : « *Que ton **ʾĔlohīm**, en qui tu te confies, ne te trompe pas* » (*2 Rois* 19:10).
 

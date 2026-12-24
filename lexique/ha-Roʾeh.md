@@ -14,9 +14,9 @@
 
 ## Un nom qui ressemble à un titre
 
-hā-Řoʾèh est un fils de [[Shoval-fils-de-Ḥur|Shōvāl]], le père de Qiřyath Yəʿāřīm (*1 Chroniques* 2:52). En hébreu, son nom commence par l'article, « le ». C'est rare pour un nom de personne.
+hā-Řoʾèh est un fils de [[Shoval-fils-de-Ḥur|Shōvāl]], le père de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Chroniques* 2:52). En hébreu, son nom commence par l'article, « le ». C'est rare pour un nom de personne.
 
-Deux chapitres plus loin, [[Shoval-fils-de-Ḥur|Shōvāl]] a un fils appelé Řəʾāyāh, « Yāh a vu » (*1 Chroniques* 4:2). Les deux noms viennent du même verbe, voir. On pense donc qu'il s'agit du même homme. La fin du verset, « *la moitié des Mənuḥōth* », désigne sans doute une partie d'un clan. Elle reste obscure.
+Deux chapitres plus loin, [[Shoval-fils-de-Ḥur|Shōvāl]] a un fils appelé Řəʾāyāh, « Yāh a vu » (*1 Chroniques* 4:2). Les deux noms viennent du même verbe, voir. On pense donc qu'il s'agit du même homme. La fin du verset, « *la moitié des [[Menuḥot|Mənuḥōth]]* », désigne sans doute une partie d'un clan. Elle reste obscure.
 
 ## Voir aussi
 

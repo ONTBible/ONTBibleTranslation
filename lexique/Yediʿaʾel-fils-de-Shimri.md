@@ -16,7 +16,7 @@
 
 « *Yədīʿăʾél, fils de [[Shimri-pere-de-Yediʿaʾel|Shimřī]], et [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]], son frère, le Tītsī* » (*1 Chroniques* 11:45). Voilà deux hommes forts de [[Dawid|Dāwid]]. Le surnom vient à la fin, après [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. Vaut-il pour les deux frères ou pour le second seulement ? La phrase ne permet pas de choisir.
 
-Un [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél]] de la tribu de [[Menashsheh|Mənashshèh]] rejoint aussi [[Dawid|Dāwid]], à Tsīqəlag (*1 Chroniques* 12:21 (12:20)). Rien ne dit que c'est lui.
+Un [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél]] de la tribu de [[Menashsheh|Mənashshèh]] rejoint aussi [[Dawid|Dāwid]], à [[Tsiqlag|Tsīqəlag]] (*1 Chroniques* 12:21 (12:20)). Rien ne dit que c'est lui.
 
 ## Voir aussi
 

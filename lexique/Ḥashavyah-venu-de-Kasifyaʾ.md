@@ -15,7 +15,7 @@
 
 ## Un renfort sur la route
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] campe avec les siens au bord d'une rivière, en chemin vers [[Yerushalayim|Yəřūshālayim]]. Il n'a pas d'hommes de [[Lewi|Léwī]] pour le service du sanctuaire. Ses envoyés en trouvent à Kāsifyāʾ. Ḥăshavyāh arrive avec [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] et vingt hommes de leur parenté, de la famille de [[Merari|Məřāřī]] (*Esdras* 8:19).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] campe avec les siens au bord d'une rivière, en chemin vers [[Yerushalayim|Yəřūshālayim]]. Il n'a pas d'hommes de [[Lewi|Léwī]] pour le service du sanctuaire. Ses envoyés en trouvent à [[Kasifyaʾ|Kāsifyāʾ]]. Ḥăshavyāh arrive avec [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] et vingt hommes de leur parenté, de la famille de [[Merari|Məřāřī]] (*Esdras* 8:19).
 
 Avec [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]], il reçoit la garde de l'argent, de l'or et des objets offerts pour la maison de Dieu, jusqu'à la fin du voyage (*Esdras* 8:24).
 

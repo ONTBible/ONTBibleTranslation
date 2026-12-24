@@ -22,7 +22,7 @@ Une ville du [[Bāshān]], le haut plateau de basalte ==à l'orient du [[Yařdé
 
 Quand [[Yisřāʾél]] monte par le chemin du [[Bāshān]], [[ʿŌg]] sort à sa rencontre, lui et tout son peuple, ==pour la bataille à ʾÈdřèʿī== (*Nombres* 21:33). Et **YHWH** dit à [[Moshèh]] : « *ne le crains pas, car je l'ai livré entre tes mains, lui, tout son peuple et son pays* » (21:34). [[ʿŌg]] est battu là, et soixante villes fortifiées sont prises (*Deutéronome* 3:4-5).
 
-Le texte dit pourquoi ce roi pesait : « *seul* [[ʿŌg]]*, roi du* [[Bāshān]]*, restait du reste des* **řəfāʾīm** ». On montrait encore son lit de fer à Řabbāh, chez les fils d'[[ʿAmmōn]] : neuf coudées de long (*Deutéronome* 3:11). ==ʾÈdřèʿī est le lieu où tombe le dernier roi issu des **řəfāʾīm**.==
+Le texte dit pourquoi ce roi pesait : « *seul* [[ʿŌg]]*, roi du* [[Bāshān]]*, restait du reste des* **řəfāʾīm** ». On montrait encore son lit de fer à [[Rabbah|Řabbāh]], chez les fils d'[[ʿAmmōn]] : neuf coudées de long (*Deutéronome* 3:11). ==ʾÈdřèʿī est le lieu où tombe le dernier roi issu des **řəfāʾīm**.==
 
 ## Une tablette d'Ougarit
 

@@ -14,9 +14,9 @@
 
 ## Dans les villages de Nətofāh
 
-La liste des [[Lewi|Ləwiyyim]] finit par lui : « [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]*, fils d'[[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]], fils d'ʾÈlqānāh, qui habite dans les villages de Nətofāthī* » (*1 Chroniques* 9:16). Qui habite là ? ʾÈlqānāh, nommé juste avant, ou son petit-fils [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]], dont parle le verset ? La phrase permet les deux.
+La liste des [[Lewi|Ləwiyyim]] finit par lui : « [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]*, fils d'[[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]], fils d'ʾÈlqānāh, qui habite dans les villages de [[Netofah|Nətofāthī]]* » (*1 Chroniques* 9:16). Qui habite là ? ʾÈlqānāh, nommé juste avant, ou son petit-fils [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]], dont parle le verset ? La phrase permet les deux.
 
-Nətofāh est cité avec [[Beit-Leḥem|Béth Lèḥèm]] dans le compte des familles revenues de [[Bavel|Bāvèl]] (*Néhémie* 7:26). Beaucoup de [[Lewi|Ləwiyyim]] se sont appelés ʾÈlqānāh. Le plus connu est [[ʾElqanah-fils-de-Yeroḥam|le père de Shəmūʾél]].
+[[Netofah|Nətofāh]] est cité avec [[Beit-Leḥem|Béth Lèḥèm]] dans le compte des familles revenues de [[Bavel|Bāvèl]] (*Néhémie* 7:26). Beaucoup de [[Lewi|Ləwiyyim]] se sont appelés ʾÈlqānāh. Le plus connu est [[ʾElqanah-fils-de-Yeroḥam|le père de Shəmūʾél]].
 
 ## Voir aussi
 

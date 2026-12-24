@@ -23,7 +23,7 @@ Le nom du père revient alors comme une étiquette. Quand [[Shaʾul-fils-de-Qish
 
 Les généalogies ne s'accordent pas tout à fait. *1 Samuel* 9:1 fait de Qīsh le fils d'[[ʾAviʾel|ʾĂvīʾél]] ; *1 Chroniques* 8:33 écrit : « [[Ner-fils-de-ʾAviʾel|Néř]] *engendra Qīsh, et Qīsh engendra [[Shaʾul-fils-de-Qish|Shāʾūl]]* ». Entre les deux, *1 Samuel* 14:51 nomme « *Qīsh, père de [[Shaʾul-fils-de-Qish|Shāʾūl]], et [[Ner-fils-de-ʾAviʾel|Néř]], père d'[[ʾAvner|ʾAvnéř]], fils d'[[ʾAviʾel|ʾĂvīʾél]]* » : [[Ner-fils-de-ʾAviʾel|Néř]] y paraît plutôt comme le frère de Qīsh. Le texte reçu garde les trois versets.
 
-À la fin, la lignée revient à lui. Les os de [[Shaʾul-fils-de-Qish|Shāʾūl]] et de [[Yehonatan|Yəhōnāthān]] sont enterrés en [[Binyamin|Binyāmin]], à Tsélāʿ, ==dans le tombeau de Qīsh son père== — « *et après cela, **ʾĔlohīm** se laissa fléchir envers le pays* » (*2 Samuel* 21:14).
+À la fin, la lignée revient à lui. Les os de [[Shaʾul-fils-de-Qish|Shāʾūl]] et de [[Yehonatan|Yəhōnāthān]] sont enterrés en [[Binyamin|Binyāmin]], à [[Tselaʿ|Tsélāʿ]], ==dans le tombeau de Qīsh son père== — « *et après cela, **ʾĔlohīm** se laissa fléchir envers le pays* » (*2 Samuel* 21:14).
 
 Le nom reparaît bien plus tard. [[Mordekhai|Mořdŏkhay]] est « *fils de [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], fils de [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]], fils de Qīsh, un [[Binyamin|Binyāmīnī]]* » (*Esther* 2:5), et il fait face à [[Hāmān]], « *l'ʾĂgāgī* » (*Esther* 3:1). Or [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] est le **mèlèkh** d'[[ʿĂmāléq]] que [[Shaʾul-fils-de-Qish|Shāʾūl]] avait épargné (*1 Samuel* 15). Que ce Qīsh soit le père de [[Shaʾul-fils-de-Qish|Shāʾūl]], le texte ne le dit pas. Mais il est de la même tribu, et Josèphe comprenait déjà qu'[[Hāmān]] était de naissance ʿămāléqī. Les deux lignées sont à nouveau face à face.
 
@@ -33,7 +33,7 @@ D'autres Qīsh, des *ləwiyyīm*, paraissent dans les listes des Chroniques (*1 
 
 ## Voir aussi
 
-Son fils : [[Shaʾul-fils-de-Qish|Shāʾūl]]. Son petit-fils : [[Yehonatan|Yəhōnāthān]]. Sa tribu : [[Binyāmīn]]. Le **řoʾèh** qui retrouve ses ânesses : [[Shemuʾel|Shəmūʾél]]. L'homme de Shūshan qui compte un Qīsh parmi ses pères : [[Mordekhai|Mořdŏkhay]].
+Son fils : [[Shaʾul-fils-de-Qish|Shāʾūl]]. Son petit-fils : [[Yehonatan|Yəhōnāthān]]. Sa tribu : [[Binyāmīn]]. Le **řoʾèh** qui retrouve ses ânesses : [[Shemuʾel|Shəmūʾél]]. L'homme de [[Shushan|Shūshan]] qui compte un Qīsh parmi ses pères : [[Mordekhai|Mořdŏkhay]].
 
 ## Le même nom
 

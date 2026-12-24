@@ -10,7 +10,7 @@ Le père est content de le voir. Il le retient trois jours, puis quatre, puis ci
 
 ## La nuit à Givʿāh
 
-Le cinquième jour, il part trop tard. Son serviteur propose de dormir chez les gens de [[Yevousi|Yəvūs]]. Il refuse : ce sont des étrangers. Il préfère aller à Givʿāh, une ville de [[Binyamin|Binyāmin]], chez des gens de son peuple (*Juges* 19:12).
+Le cinquième jour, il part trop tard. Son serviteur propose de dormir chez les gens de [[Yevousi|Yəvūs]]. Il refuse : ce sont des étrangers. Il préfère aller à [[Givʿah-de-Binyamin|Givʿāh]], une ville de [[Binyamin|Binyāmin]], chez des gens de son peuple (*Juges* 19:12).
 
 Là, personne ne les fait entrer. [[Le-vieil-homme-de-Givʿah|Un vieil homme]] les accueille enfin. Dans la nuit, des hommes de la ville entourent la maison et demandent qu'on leur livre le visiteur. Le vieil homme discute. Alors « *l'homme saisit sa femme et la fit sortir vers eux, dehors* » (*Juges* 19:25). Ils la violent toute la nuit.
 

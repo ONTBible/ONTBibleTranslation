@@ -18,7 +18,7 @@ Il est ==fils de [[Yimlah|Yimlāh]]==, **nāvīʾ** dans le royaume du septentri
 
 ### Quatre cents contre un
 
-[[ʾAḥʾāv]] veut reprendre Řāmoth [[Gilʿād]] à [[ʾĂřām]], et [[Yehoshafat|Yəhōshāfāt]], roi de [[Yehudah|Yəhūdāh]], est venu se joindre à lui. Avant de monter, [[Yehoshafat|Yəhōshāfāt]] demande qu'on interroge **YHWH**. On rassemble ==quatre cents **nəvīʾīm**==. Tous disent : monte, et réussis. L'un d'eux, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]] fils de [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh]], s'est fait ==des cornes de fer== : avec cela tu pousseras [[ʾAram|ʾĂřām]] jusqu'à l'achever.
+[[ʾAḥʾāv]] veut reprendre [[Ramot-Gilʿad|Řāmoth]] [[Gilʿād]] à [[ʾĂřām]], et [[Yehoshafat|Yəhōshāfāt]], roi de [[Yehudah|Yəhūdāh]], est venu se joindre à lui. Avant de monter, [[Yehoshafat|Yəhōshāfāt]] demande qu'on interroge **YHWH**. On rassemble ==quatre cents **nəvīʾīm**==. Tous disent : monte, et réussis. L'un d'eux, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]] fils de [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh]], s'est fait ==des cornes de fer== : avec cela tu pousseras [[ʾAram|ʾĂřām]] jusqu'à l'achever.
 
 [[Yehoshafat|Yəhōshāfāt]] demande s'il n'y en a pas un autre. [[ʾAḥʾav|ʾAḥʾāv]] répond qu'il en reste un, ==et qu'il le hait== : « *il ne fait jamais sur moi le* **nāvīʾ** *pour le* **tōv**, *mais pour le* **řaʿ** » (*1 Rois* 22:8).
 
@@ -50,7 +50,7 @@ Sa dernière parole : « *si tu reviens en* **shālōm**, **YHWH** *n'a pas par
 
 ## Voir aussi
 
-À ne pas confondre : [[Mīkhāh]], de Mōřèshèth.
+À ne pas confondre : [[Mīkhāh]], de [[Moreshet-Gat|Mōřèshèth]].
 
 Le même **shém**, porté par un autre : [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], qui entend [[Bāřūkh]] lire le rouleau de [[Yirmeyahu|Yiřməyāhū]], deux siècles et demi plus tard. Un homme d'[[ʾÈfřayim]], aux temps des juges, s'appelle lui aussi deux fois *Mīkhāyhū* avant de devenir [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]] (*Juges* 17:1-4). Et le livre des *Chroniques* écrit une fois le nom du fils de [[Yimlah|Yimlāh]] *Mīkhāh*, tout court (*2 Chroniques* 18:14).
 

@@ -15,7 +15,7 @@
 
 ## Une famille qui reçoit sa terre
 
-ʾĂvīʿèzèř est compté parmi les fils de [[Gilʿad-fils-de-Makhir|Gilʿād]], dans la tribu de [[Menashsheh|Mənashshèh]]. Quand [[Kenaʿan|Kənaʿan]] est partagé, il est nommé le premier de six familles (*Josué* 17:2). La sienne s'installe à ʿOfřāh.
+ʾĂvīʿèzèř est compté parmi les fils de [[Gilʿad-fils-de-Makhir|Gilʿād]], dans la tribu de [[Menashsheh|Mənashshèh]]. Quand [[Kenaʿan|Kənaʿan]] est partagé, il est nommé le premier de six familles (*Josué* 17:2). La sienne s'installe à [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]].
 
 ## Celle de Gidʿōn
 
@@ -25,7 +25,7 @@ Des générations plus tard, un homme de cette famille bat son blé en cachette,
 
 Après la victoire, les hommes d'[[ʾEfrayim|ʾÈfřayim]] sont furieux : on ne les a pas appelés au début. [[Gidʿon|Gidʿōn]] leur répond par une image : « *Le grappillage d'[[ʾEfrayim|ʾÈfřayim]] ne vaut-il pas mieux que la vendange d'ʾĂvīʿèzèř ?* » (*Juges* 8:2). Vos restes valent plus que toute notre récolte. La colère tombe.
 
-[[Gidʿon|Gidʿōn]] est enterré à ʿOfřāh, dans la tombe de son père (*Juges* 8:32).
+[[Gidʿon|Gidʿōn]] est enterré à [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], dans la tombe de son père (*Juges* 8:32).
 
 ## Voir aussi
 

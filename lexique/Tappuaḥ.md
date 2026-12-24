@@ -17,7 +17,7 @@
 
 Tappūaḥ est le deuxième fils de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Chroniques* 2:43).
 
-La ville de [[Ḥevron|Ḥèvřōn]] avait pour voisin un village appelé Béth Tappūaḥ, « maison de la pomme ». Les deux sont dans le même groupe de villes (*Josué* 15:53-54). Il y a donc de bonnes chances que le fils et le village soient liés. La liste raconterait alors, avec des mots de famille, qu'un village dépend d'une ville.
+La ville de [[Ḥevron|Ḥèvřōn]] avait pour voisin un village appelé [[Bet-Tappuaḥ|Béth Tappūaḥ]], « maison de la pomme ». Les deux sont dans le même groupe de villes (*Josué* 15:53-54). Il y a donc de bonnes chances que le fils et le village soient liés. La liste raconterait alors, avec des mots de famille, qu'un village dépend d'une ville.
 
 ## Voir aussi
 

@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Shélāh* / שֵׁלָה). On ne sait pas ce que ce nom veut dire. Il lui a été donné par sa mère, à Kəzīv (*Genèse* 38:5).
+(*Shélāh* / שֵׁלָה). On ne sait pas ce que ce nom veut dire. Il lui a été donné par sa mère, à [[Keziv|Kəzīv]] (*Genèse* 38:5).
 
 ## Celui qu'on garde à la maison
 

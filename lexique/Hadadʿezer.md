@@ -14,7 +14,7 @@
 
 ## Battu près du fleuve
 
-Hădadʿèzèř, fils de [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], est **mèlèkh** de Tsōvāh, un pays d'[[ʾAram|ʾĂřām]], au septentrion de [[Yisraʾel|Yisřāʾél]]. [[Dawid|Dāwid]] le bat au moment où l'un des deux part étendre son pouvoir vers le grand fleuve (*2 Samuel* 8:3). La phrase ne dit pas clairement lequel.
+Hădadʿèzèř, fils de [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], est **mèlèkh** de [[Tsovah|Tsōvāh]], un pays d'[[ʾAram|ʾĂřām]], au septentrion de [[Yisraʾel|Yisřāʾél]]. [[Dawid|Dāwid]] le bat au moment où l'un des deux part étendre son pouvoir vers le grand fleuve (*2 Samuel* 8:3). La phrase ne dit pas clairement lequel.
 
 [[Dawid|Dāwid]] lui prend mille sept cents cavaliers et vingt mille hommes à pied. Il coupe les jarrets des chevaux de char et n'en garde que pour cent chars (*2 Samuel* 8:4).
 
@@ -28,13 +28,13 @@ Les hommes de Hădadʿèzèř portaient des boucliers d'or. [[Dawid|Dāwid]] les
 
 ## Un voisin soulagé
 
-Tout le monde ne pleure pas cette défaite. Hădadʿèzèř faisait souvent la guerre à [[Toʿi|Toʿī]], **mèlèkh** de [[Ḥamati|Ḥămāth]]. En apprenant la nouvelle, [[Toʿi|Toʿī]] envoie son propre fils féliciter [[Dawid|Dāwid]], avec des objets d'argent, d'or et de bronze (*2 Samuel* 8:10).
+Tout le monde ne pleure pas cette défaite. Hădadʿèzèř faisait souvent la guerre à [[Toʿi|Toʿī]], **mèlèkh** de [[Ḥamat|Ḥămāth]]. En apprenant la nouvelle, [[Toʿi|Toʿī]] envoie son propre fils féliciter [[Dawid|Dāwid]], avec des objets d'argent, d'or et de bronze (*2 Samuel* 8:10).
 
 ## Une seconde armée
 
-Un autre récit met en scène une nouvelle guerre. Des hommes de Tsōvāh, payés par les fils de [[ʿAmmon|ʿAmmōn]], sont repoussés par [[Yoʾav|Yōʾāv]]. Hădadʿèzèř fait alors venir les [[ʾAram|ʾĂřām]] qui vivent de l'autre côté du fleuve. [[Shovakh|Shōvakh]], le **sař** de son armée, marche à leur tête (*2 Samuel* 10:16).
+Un autre récit met en scène une nouvelle guerre. Des hommes de [[Tsovah|Tsōvāh]], payés par les fils de [[ʿAmmon|ʿAmmōn]], sont repoussés par [[Yoʾav|Yōʾāv]]. Hădadʿèzèř fait alors venir les [[ʾAram|ʾĂřām]] qui vivent de l'autre côté du fleuve. [[Shovakh|Shōvakh]], le **sař** de son armée, marche à leur tête (*2 Samuel* 10:16).
 
-[[Dawid|Dāwid]] passe le [[Yarden|Yařdén]] et les affronte à Ḥélām. Les [[ʾAram|ʾĂřām]] s'enfuient, et [[Shovakh|Shōvakh]] meurt.
+[[Dawid|Dāwid]] passe le [[Yarden|Yařdén]] et les affronte à [[Ḥelam|Ḥélām]]. Les [[ʾAram|ʾĂřām]] s'enfuient, et [[Shovakh|Shōvakh]] meurt.
 
 Les autres rois qui servaient Hădadʿèzèř comprennent qu'il a perdu. Ils font la paix avec [[Yisraʾel|Yisřāʾél]] et changent de maître (*2 Samuel* 10:19).
 

@@ -14,7 +14,7 @@
 
 Quatorze hommes de la Bible s'appellent Yōʾél. Le plus connu est [[Yoʾel|le fils de Pəthūʾél]], un **nāvīʾ**, celui qui parle au nom de **YHWH**. Un livre porte son nom. Le Yōʾél de cette liste est un chef de famille de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Il est cité juste avant [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]], dont on donne trois ancêtres. Pour lui, aucun (*1 Chroniques* 4:35).
 
-Il est de ceux qui menèrent leurs troupeaux vers [[Gedor|Gədoř]] et s'y établirent (*1 Chroniques* 4:38-41).
+Il est de ceux qui menèrent leurs troupeaux vers [[Gedor-ville-de-Yehudah|Gədoř]] et s'y établirent (*1 Chroniques* 4:38-41).
 
 ## Le même nom
 

@@ -13,7 +13,7 @@
 
 ## Ce que le corpus en fait
 
-Un **ʾīsh** de Tsořʿāh, du clan des [[Dan|Dānī]] (*Juges* 13:2). Sa **ʾishshāh** n'enfante pas, et le texte ==ne lui donne pas de **shém**==. C'est à elle que vient le **malʾākh** de **YHWH**, et à elle seule. Elle rapporte à son **ʾīsh** : un **ʾīsh** d'**ʾĔlohīm** est venu, son aspect était celui d'un **malʾākh**, terrible ; « *je ne lui ai pas demandé d'où il était, et son **shém**, il ne me l'a pas dit* ».
+Un **ʾīsh** de [[Tsorʿah|Tsořʿāh]], du clan des [[Dan|Dānī]] (*Juges* 13:2). Sa **ʾishshāh** n'enfante pas, et le texte ==ne lui donne pas de **shém**==. C'est à elle que vient le **malʾākh** de **YHWH**, et à elle seule. Elle rapporte à son **ʾīsh** : un **ʾīsh** d'**ʾĔlohīm** est venu, son aspect était celui d'un **malʾākh**, terrible ; « *je ne lui ai pas demandé d'où il était, et son **shém**, il ne me l'a pas dit* ».
 
 Mānōaḥ prie pour qu'il revienne et leur apprenne quoi faire de l'enfant. Il revient — ==de nouveau à elle, dans un champ, Mānōaḥ n'étant pas là==. Elle court le chercher.
 
@@ -31,7 +31,7 @@ Mānōaḥ pose le chevreau et la *minḥāh* sur le rocher. Quand la flamme mon
 
 Mānōaḥ dit alors : *mōth nāmūth* (מוֹת נָמוּת) — ==mourir, nous mourrons==, car nous avons vu **ʾĔlohīm**. C'est sa **ʾishshāh** qui répond, et elle raisonne : si **YHWH** voulait nous faire mourir, il n'aurait pas reçu de nos mains **ʿolāh** et *minḥāh*, et il ne nous aurait pas fait voir tout cela. ==Le texte lui donne le dernier mot==, et ne le commente pas.
 
-L'enfant s'appellera [[Shimshōn]]. On l'ensevelira, des années plus tard, ==dans le tombeau de Mānōaḥ son père==, entre Tsořʿāh et ʾÈshtāʾol (*Juges* 16:31).
+L'enfant s'appellera [[Shimshōn]]. On l'ensevelira, des années plus tard, ==dans le tombeau de Mānōaḥ son père==, entre [[Tsorʿah|Tsořʿāh]] et [[ʾEshtaʾol|ʾÈshtāʾol]] (*Juges* 16:31).
 
 ## Voir aussi
 

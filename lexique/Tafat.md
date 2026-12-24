@@ -14,7 +14,7 @@
 
 [[Shelomoh|Shəlomoh]] a eu beaucoup de femmes, mais la Bible ne nomme que deux de ses filles : Tāfath et [[Basemat|Bāsəmath]]. On les trouve toutes les deux dans la liste des intendants du **mèlèkh**, à côté du nom de leur mari.
 
-Tāfath est la **ʾishshāh** de [[Ben-ʾAvinadav|Bèn-ʾĂvīnādāv]], qui administre la région de Doʾř (*1 Rois* 4:11). Le verset ne dit pas qui était sa mère.
+Tāfath est la **ʾishshāh** de [[Ben-ʾAvinadav|Bèn-ʾĂvīnādāv]], qui administre la région de [[Dor|Doʾř]] (*1 Rois* 4:11). Le verset ne dit pas qui était sa mère.
 
 ## Voir aussi
 

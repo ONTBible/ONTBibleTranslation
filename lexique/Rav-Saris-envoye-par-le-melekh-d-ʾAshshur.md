@@ -13,7 +13,7 @@
 
 ## Le deuxième des trois
 
-[[Sanḥeriv|Sanḥéřīv]], **mèlèkh** d'[[ʾAssur|ʾAshshūř]], assiège Lākhīsh. De là, il envoie trois hommes à [[Yerushalayim|Yəřūshālayim]] avec une grosse armée : [[Tartan|Tařtān]], Řav-Sāřīs et [[Ravshaqeh|Řavshāqéh]] (*2 Rois* 18:17).
+[[Sanḥeriv|Sanḥéřīv]], **mèlèkh** d'[[ʾAssur|ʾAshshūř]], assiège [[Lakhish|Lākhīsh]]. De là, il envoie trois hommes à [[Yerushalayim|Yəřūshālayim]] avec une grosse armée : [[Tartan|Tařtān]], Řav-Sāřīs et [[Ravshaqeh|Řavshāqéh]] (*2 Rois* 18:17).
 
 Ils s'arrêtent près du canal du réservoir d'en haut, sur la route du champ où l'on foule les étoffes. Seul [[Ravshaqeh|Řavshāqéh]] prend la parole. On n'entend pas Řav-Sāřīs. *Ésaïe* 36:2, qui raconte la même journée, ne cite même que [[Ravshaqeh|Řavshāqéh]].
 

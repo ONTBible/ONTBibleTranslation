@@ -12,7 +12,7 @@
 
 ## Le père d'un homme bien installé
 
-ʿĀzāz est de la tribu de [[Reʾuven|Řəʾūvén]]. Son fils [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]] habite un grand territoire, à l'orient de la mer Salée, « *à ʿĂřoʿéř, et jusqu'à [[Nevo|Nəvō]] et Baʿal Məʿōn* » (*1 Chroniques* 5:8).
+ʿĀzāz est de la tribu de [[Reʾuven|Řəʾūvén]]. Son fils [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]] habite un grand territoire, à l'orient de la mer Salée, « *à [[ʿAroʿer|ʿĂřoʿéř]], et jusqu'à [[Nevo|Nəvō]] et [[Baʿal-Meʿon|Baʿal Məʿōn]]* » (*1 Chroniques* 5:8).
 
 ʿĀzāz avait-il déjà ces terres ? Le texte ne parle que de son fils. Il remonte ensuite de deux générations : ʿĀzāz est fils de [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]], fils de [[Yoʾel-pere-de-Shemaʿ|Yōʾél]]. Il est le seul à porter ce nom dans la Bible.
 

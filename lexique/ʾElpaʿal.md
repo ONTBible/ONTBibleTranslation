@@ -17,7 +17,7 @@ Le père d'ʾÈlpaʿal, [[Shaḥarayim|Shaḥăřayim]], est de la tribu de [[Bi
 
 ## Des bâtisseurs
 
-C'est pourtant par lui que la famille compte le plus. Un de ses fils « *bâtit ʾŌnō, et Lod et ses villages* » (*1 Chroniques* 8:12). Ces deux villes sont dans la plaine, du côté de l'occident, loin de [[Moʾav|Mōʾāv]]. Elles existent encore après le retour de [[Bavel|Bāvèl]] (*Néhémie* 11:35).
+C'est pourtant par lui que la famille compte le plus. Un de ses fils « *bâtit [[ʾOno|ʾŌnō]], et Lod et ses villages* » (*1 Chroniques* 8:12). Ces deux villes sont dans la plaine, du côté de l'occident, loin de [[Moʾav|Mōʾāv]]. Elles existent encore après le retour de [[Bavel|Bāvèl]] (*Néhémie* 11:35).
 
 La liste nomme ensuite d'autres fils d'ʾÈlpaʿal, sept en deux versets (*1 Chroniques* 8:17-18). Il est possible que ces deux groupes n'aient pas le même père : deux hommes ont pu s'appeler ainsi. Le texte ne le précise pas.
 

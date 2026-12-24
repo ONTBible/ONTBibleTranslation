@@ -15,7 +15,7 @@ Le texte l'écrit le plus souvent ==avec l'article==, sept fois sur neuf — *h�
 
 ## Ce que le corpus en fait
 
-Des hommes envoyés reconnaître le pays montent par le [[Nègèv]] jusqu'à [[Ḥèvřōn]]. Là vivent trois hommes, [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]], [[Sheshay|Shéshay]] et [[Talmay-fils-de-ʿAnaq|Talmay]] — ==les enfants de l'ʿĂnāq== (*Nombres* 13:22). Le texte ajoute, comme pour dire l'ancienneté du lieu, que [[Ḥèvřōn]] a été bâtie sept ans avant Tsoʿan de [[Mitsřayim]].
+Des hommes envoyés reconnaître le pays montent par le [[Nègèv]] jusqu'à [[Ḥèvřōn]]. Là vivent trois hommes, [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]], [[Sheshay|Shéshay]] et [[Talmay-fils-de-ʿAnaq|Talmay]] — ==les enfants de l'ʿĂnāq== (*Nombres* 13:22). Le texte ajoute, comme pour dire l'ancienneté du lieu, que [[Ḥèvřōn]] a été bâtie sept ans avant [[Tsoʿan]] de [[Mitsřayim]].
 
 L'ʿĂnāq a lui-même un père. [[Ḥèvřōn]] s'appelait [[Ḥevron|Qiřyath-ʾAřbaʿ]], ==la ville d'[[ʾArbaʿ|ʾAřbaʿ]]==, et [[ʾArbaʿ|ʾAřbaʿ]] est ==le père de l'ʿĂnāq== — le plus grand **ʾĀdām** parmi les [[ʿĂnāqīm]], dit le texte (*Josué* 14:15 ; 15:13).
 

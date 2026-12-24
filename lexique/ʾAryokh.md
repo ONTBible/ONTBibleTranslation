@@ -10,9 +10,9 @@
 
 ## Le **Shém**
 
-(*ʾAřyōkh* / אַרְיוֹךְ), roi d'ʾÈllāsāř. Le texte ne l'explique pas, et ce n'est pas un nom hébreu.
+(*ʾAřyōkh* / אַרְיוֹךְ), roi d'[[ʾEllasar|ʾÈllāsāř]]. Le texte ne l'explique pas, et ce n'est pas un nom hébreu.
 
-On connaît un nom très proche, *Arriwuk*, porté dans les villes de Mari et de Nuzi, au pays du Tigre et de l'Euphrate, entre le dix-huitième et le quinzième siècle avant notre ère. ==Le nom est donc bien de ce monde-là.== L'homme, lui, n'a pas été retrouvé. Et personne ne sait où placer ʾÈllāsāř.
+On connaît un nom très proche, *Arriwuk*, porté dans les villes de Mari et de Nuzi, au pays du Tigre et de l'Euphrate, entre le dix-huitième et le quinzième siècle avant notre ère. ==Le nom est donc bien de ce monde-là.== L'homme, lui, n'a pas été retrouvé. Et personne ne sait où placer [[ʾEllasar|ʾÈllāsāř]].
 
 ## Ce que le texte en dit
 

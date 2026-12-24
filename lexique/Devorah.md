@@ -19,9 +19,9 @@ Mais le texte, lui, fait jouer les deux mots. Son chant l'appelle par son **shé
 
 Deux femmes portent ce **shém**.
 
-La première est ==la nourrice de [[Řivqāh]]==. Elle meurt et on l'enterre sous un chêne, au-dessous de [[Bet-ʾEl|Béth-ʾÉl]] ; le lieu s'appellera ʾAllōn Bākhūth, ==le chêne des pleurs== (*Genèse* 35:8).
+La première est ==la nourrice de [[Řivqāh]]==. Elle meurt et on l'enterre sous un chêne, au-dessous de [[Bet-ʾEl|Béth-ʾÉl]] ; le lieu s'appellera [[ʾAllon-Bakhut|ʾAllōn Bākhūth]], ==le chêne des pleurs== (*Genèse* 35:8).
 
-La seconde est celle des *Juges*. Elle ==siège sous un palmier== — le palmier de Dəvōřāh, entre Řāmāh et [[Bet-ʾEl|Béth-ʾÉl]], dans la montagne d'[[ʾÈfřayim]] (*Juges* 4:5). Aucun verset ne relie les deux femmes. Le texte les place pourtant ==sous un arbre et près du même lieu==.
+La seconde est celle des *Juges*. Elle ==siège sous un palmier== — le palmier de Dəvōřāh, entre [[Ramah|Řāmāh]] et [[Bet-ʾEl|Béth-ʾÉl]], dans la montagne d'[[ʾÈfřayim]] (*Juges* 4:5). Aucun verset ne relie les deux femmes. Le texte les place pourtant ==sous un arbre et près du même lieu==.
 
 ## Ce que le texte en fait
 
@@ -33,7 +33,7 @@ On croirait qu'elle parle d'elle-même. Ce sera [[Yaʿel|Yāʿél]], sous une te
 
 ### Le chant
 
-*Juges* 5 est le chant qu'elle chante avec [[Baraq|Bāřāq]]. Les rois de [[Kenaʿan|Kənaʿan]] y combattent à Taʿnakh, ==près des eaux de [[Megiddo|Məgiddō]]== ; les étoiles combattent de leurs chemins ; le torrent de Qīshōn balaie l'ennemi.
+*Juges* 5 est le chant qu'elle chante avec [[Baraq|Bāřāq]]. Les rois de [[Kenaʿan|Kənaʿan]] y combattent à [[Taʿnakh]], ==près des eaux de [[Megiddo|Məgiddō]]== ; les étoiles combattent de leurs chemins ; le torrent de [[Qishon|Qīshōn]] balaie l'ennemi.
 
 Le chant la nomme : *ʿad sha-qamtī Dəvōřāh, sha-qamtī ʾém bə-[[Yisraʾel|Yisřāʾél]]* — le verbe est **qūm**, se lever, tenir debout. La forme en *-tī* est d'ordinaire la première personne : ==je me suis levée, moi, Dəvōřāh, mère en [[Yisřāʾél]]==. Rashi la lit ainsi. Mais l'hébreu garde parfois un vieux *-tī* pour dire « tu » à une femme : ==tu t'es levée==, dirait alors le chant à celle qu'il vient d'appeler. La Septante, elle, dit « elle s'est levée ». Le verset (5:7) se lit des deux façons.
 

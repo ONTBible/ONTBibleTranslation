@@ -18,11 +18,11 @@ Dans la lettre à ceux de Kolossai, il salue encore, juste après [[Loukas]] (*C
 
 ## « Il m'a abandonné »
 
-Dans une autre lettre, [[Shaʾul-de-Tarsos|Shāʾūl]] attend la mort en prison. Il appelle [[Timoteos|Timotheos]] près de lui, vite, et il explique pourquoi : « *Dēmas m'a abandonné, parce qu'il a aimé le temps présent, et il est parti à Thessalonikē* » (*2 Timothée* 4:10).
+Dans une autre lettre, [[Shaʾul-de-Tarsos|Shāʾūl]] attend la mort en prison. Il appelle [[Timoteos|Timotheos]] près de lui, vite, et il explique pourquoi : « *Dēmas m'a abandonné, parce qu'il a aimé le temps présent, et il est parti à [[Thessalonike|Thessalonikē]]* » (*2 Timothée* 4:10).
 
 ==Quelques lignes plus haut, [[Shaʾul-de-Tarsos|Shāʾūl]] parlait de ceux qui aiment la venue du Seigneur== (*2 Timothée* 4:8). Dēmas, lui, a aimé le monde comme il est maintenant. C'est le même verbe.
 
-[[Kreskes|Krēskēs]] et [[Titos]] sont partis eux aussi, mais [[Shaʾul-de-Tarsos|Shāʾūl]] ne leur reproche rien. On ne sait pas ce que Dēmas allait faire à Thessalonikē, ni s'il est revenu.
+[[Kreskes|Krēskēs]] et [[Titos]] sont partis eux aussi, mais [[Shaʾul-de-Tarsos|Shāʾūl]] ne leur reproche rien. On ne sait pas ce que Dēmas allait faire à [[Thessalonike|Thessalonikē]], ni s'il est revenu.
 
 ## D'où nous le savons
 

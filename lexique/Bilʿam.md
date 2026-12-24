@@ -17,7 +17,7 @@ Le verbe *bālaʿ* est celui qui se dit quand ==la terre ouvre sa bouche== et av
 
 ## Celui qu'on fait venir de loin
 
-[[Yisřāʾél]] campe dans les plaines de [[Mōʾāv]]. [[Bālāq]], **mèlèkh** de [[Moʾav|Mōʾāv]], a vu ce qui est arrivé aux [[ʾĔmořī]]. Il envoie des messagers — des **malʾākhīm**, le même mot que pour les envoyés de **YHWH** — chercher Bilʿām, fils de [[Beʿor-pere-de-Bilʿam|Bəʿōř]], à Pəthōř, ==sur le fleuve==, au pays d'[[ʾĂřām]] (*Nombres* 22:5 ; *Deutéronome* 23:5 (23:4)).
+[[Yisřāʾél]] campe dans les plaines de [[Mōʾāv]]. [[Bālāq]], **mèlèkh** de [[Moʾav|Mōʾāv]], a vu ce qui est arrivé aux [[ʾĔmořī]]. Il envoie des messagers — des **malʾākhīm**, le même mot que pour les envoyés de **YHWH** — chercher Bilʿām, fils de [[Beʿor-pere-de-Bilʿam|Bəʿōř]], à [[Petor|Pəthōř]], ==sur le fleuve==, au pays d'[[ʾĂřām]] (*Nombres* 22:5 ; *Deutéronome* 23:5 (23:4)).
 
 Il attend de lui une chose précise : « *je sais que celui que tu dotes est doté, et que celui que tu frappes est frappé* » (*Nombres* 22:6). Ils ont dans la main ==le salaire de la divination== (22:7). La nuit, **ʾĔlohīm** vient à Bilʿām : « *tu n'iras pas avec eux ; tu ne frapperas pas ce peuple, car il est doté* » (22:12).
 
@@ -41,7 +41,7 @@ Il se présente lui-même ainsi : « *parole de l'homme à l'œil* shəthum ; *
 
 Le texte hébreu ==ne l'appelle jamais **nāvīʾ**==. *Josué* 13:22 l'appelle ==*ha-qōsém*, le devin== : celui qui lit les signes contre salaire. Il porte le **dāvāř** qu'on lui met dans la bouche, sans que ce soit sa fonction. Le grec de la Bəřīth Ḥădāshāh, lui, emploie pour lui le mot *profētēs* (προφήτης) (*2 Pierre* 2:16) : le grec n'a qu'un mot là où l'hébreu en tenait deux.
 
-Et ce qu'il n'a pas pu faire par la parole, il l'obtient autrement. *Nombres* 31:16 dit que les femmes de [[Midyan|Midyān]] ont fait tomber [[Yisraʾel|Yisřāʾél]] à Pəʿōř « *sur le* **dāvāř** *de Bilʿām* ». Il meurt par l'épée avec les **məlākhīm** de [[Midyan|Midyān]], dont [[Ḥur-melekh-de-Midyan|Ḥūř]] (*Nombres* 31:8).
+Et ce qu'il n'a pas pu faire par la parole, il l'obtient autrement. *Nombres* 31:16 dit que les femmes de [[Midyan|Midyān]] ont fait tomber [[Yisraʾel|Yisřāʾél]] à [[Peʿor|Pəʿōř]] « *sur le* **dāvāř** *de Bilʿām* ». Il meurt par l'épée avec les **məlākhīm** de [[Midyan|Midyān]], dont [[Ḥur-melekh-de-Midyan|Ḥūř]] (*Nombres* 31:8).
 
 On s'en souvient longtemps : « **YHWH** *ton* **ʾĔlohīm** *a changé pour toi la* qəlālāh *en dotation, parce que* **YHWH** *ton* **ʾĔlohīm** *t'aime* » (*Deutéronome* 23:6 (23:5)). La *qəlālāh* vient de *qālal*, être léger : c'est la parole qui ==allège==, qui retire à quelqu'un de sa **kāvōd**. Puis *Michée* 6:5 ; *Néhémie* 13:2 ; et, dans la Bəřīth Ḥădāshāh, *2 Pierre* 2:15-16 et *Jude* 11, qui font de lui ==l'homme qui a aimé le salaire==.
 

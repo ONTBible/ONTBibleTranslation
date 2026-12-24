@@ -12,7 +12,7 @@
 
 ## L'homme qui fuit
 
-Une bataille vient d'être perdue au torrent de Qīshōn. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], le chef de l'armée vaincue, arrive à pied devant la tente de Yāʿél. Il s'y croit en sûreté : son **mèlèkh** est en **shālōm**, en paix, avec la maison de [[Ḥever-le-Qeni|Ḥèvèř]], le mari de Yāʿél.
+Une bataille vient d'être perdue au torrent de [[Qishon|Qīshōn]]. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], le chef de l'armée vaincue, arrive à pied devant la tente de Yāʿél. Il s'y croit en sûreté : son **mèlèkh** est en **shālōm**, en paix, avec la maison de [[Ḥever-le-Qeni|Ḥèvèř]], le mari de Yāʿél.
 
 Elle sort au-devant de lui : « *Écarte-toi vers moi, mon seigneur, écarte-toi vers moi, n'aie pas peur* » (*Juges* 4:18). Il entre, et elle le couvre. Il demande un peu d'eau. Elle ouvre l'outre de lait et lui donne à boire. Il lui demande de se tenir à l'entrée et de dire qu'il n'y a personne.
 

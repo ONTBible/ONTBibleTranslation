@@ -15,7 +15,7 @@
 
 Magpīʿāsh est le vingt et unième des chefs du peuple qui scellent l'engagement. Il est nommé devant [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām]] (*Néhémie* 10:21 (10:20)).
 
-Dans la liste du premier retour de [[Bavel|Bāvèl]], on compte 156 « *fils de Magbīsh* » (*Esdras* 2:30). À l'oreille, Magbīsh et Magpīʿāsh sont proches. Le chef du document vient peut-être de ce groupe. Dans l'autre copie de la liste, celle de *Néhémie* 7, Magbīsh manque.
+Dans la liste du premier retour de [[Bavel|Bāvèl]], on compte 156 « *fils de [[Magbish|Magbīsh]]* » (*Esdras* 2:30). À l'oreille, [[Magbish|Magbīsh]] et Magpīʿāsh sont proches. Le chef du document vient peut-être de ce groupe. Dans l'autre copie de la liste, celle de *Néhémie* 7, [[Magbish|Magbīsh]] manque.
 
 ## D'où nous le savons
 

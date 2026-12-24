@@ -14,7 +14,7 @@ Le texte le nomme par son père, et par son rang : *ʾĔlīfaz bén [[ʿEsaw|ʿ�
 
 ## Le fils aîné
 
-Il naît d'[[ʿAdah-fille-d-ʾElon|ʿĀdāh]], fille d'ʾÉlōn le [[Ḥitti|Ḥittī]], l'une des **nāshīm** que [[ʿÉsāw]] a prises parmi les filles de [[Kenaʿan|Kənaʿan]] (*Genèse* 36:2, 4). Son frère [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] naît de Basmat, la fille de [[Yishmāʿéʾl]] (36:3-4). Ses fils s'appellent [[Teman|Témān]], [[ʾOmar|ʾŌmāř]], [[Tsefo|Tsəfō]], [[Gaʿtam|Gaʿtām]] et [[Qenaz-fils-d-ʾElifaz|Qənaz]] (36:11). Et de [[Timnaʿ|Timnāʿ]], une concubine — une *pīlègèsh* —, naît [[ʿĂmāléq]] (36:12).
+Il naît d'[[ʿAdah-fille-d-ʾElon|ʿĀdāh]], fille d'[[ʾElon-le-Ḥitti|ʾÉlōn le Ḥittī]], l'une des **nāshīm** que [[ʿÉsāw]] a prises parmi les filles de [[Kenaʿan|Kənaʿan]] (*Genèse* 36:2, 4). Son frère [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] naît de Basmat, la fille de [[Yishmāʿéʾl]] (36:3-4). Ses fils s'appellent [[Teman|Témān]], [[ʾOmar|ʾŌmāř]], [[Tsefo|Tsəfō]], [[Gaʿtam|Gaʿtām]] et [[Qenaz-fils-d-ʾElifaz|Qənaz]] (36:11). Et de [[Timnaʿ|Timnāʿ]], une concubine — une *pīlègèsh* —, naît [[ʿĂmāléq]] (36:12).
 
 ==C'est tout ce que le texte dit de lui== : un nom, une mère, des fils. Aucune parole ne lui est prêtée, aucun acte, aucune fin.
 

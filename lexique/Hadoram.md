@@ -18,7 +18,7 @@ C'est le cinquième des fils de [[Yoqtān]] (*Genèse* 10:27 ; *1 Chroniques* 1:
 
 Deux autres hommes portent ce nom dans le texte hébreu, et leurs histoires sont très différentes :
 
-- ==un fils de roi==. Son père règne à [[Ḥamati|Ḥămāth]], au septentrion. Il l'envoie saluer [[Dawid|Dāwid]] après une victoire, avec des objets d'or, d'argent et de bronze (*1 Chroniques* 18:10). Le livre de *Samuel* l'appelle [[Yoram-fils-de-Toʿi|Yōřām]] (*2 Samuel* 8:10) ;
+- ==un fils de roi==. Son père règne à [[Ḥamat|Ḥămāth]], au septentrion. Il l'envoie saluer [[Dawid|Dāwid]] après une victoire, avec des objets d'or, d'argent et de bronze (*1 Chroniques* 18:10). Le livre de *Samuel* l'appelle [[Yoram-fils-de-Toʿi|Yōřām]] (*2 Samuel* 8:10) ;
 - ==un chef de corvée==. Le roi [[Reḥavʿam|Řəḥavʿām]] l'envoie vers les tribus en colère, et elles le tuent à coups de pierres (*2 Chroniques* 10:18).
 
 Le premier, le fils de [[Yoqtān]], n'a pas d'histoire. De lui, nous n'avons qu'un nom dans une liste.

@@ -12,7 +12,7 @@
 
 ## Roi de quoi ?
 
-Son titre est étrange. Les autres sont rois d'un pays : [[Shinʿāř]], ʾÈllāsāř, [[ʿÉlām]]. Lui est roi de *gōyim*, et **gōyim** est le mot ordinaire pour dire ==les peuples==.
+Son titre est étrange. Les autres sont rois d'un pays : [[Shinʿāř]], [[ʾEllasar|ʾÈllāsāř]], [[ʿÉlām]]. Lui est roi de *gōyim*, et **gōyim** est le mot ordinaire pour dire ==les peuples==.
 
 On l'a compris de plusieurs façons, depuis longtemps :
 

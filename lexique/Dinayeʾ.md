@@ -14,7 +14,7 @@
 
 Le mot est au pluriel. Il désigne sans doute les gens d'un peuple ou d'un pays, qu'on ne sait plus situer.
 
-Ils viennent en tête d'une longue liste, dans une lettre envoyée au roi de [[Paras|Pāřas]]. [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm]] et [[Shimshay]] y énumèrent tous ceux qui se plaignent avec eux de [[Yerushalayim|Yəřūshālayim]] : les Dīnāyéʾ, puis des gens de [[Bavel|Bāvèl]], de Shūshan, de [[ʿElam|ʿÉlām]] et d'ailleurs (*Esdras* 4:9). Le verset suivant explique leur présence : un roi les avait déplacés et installés à [[Shomron|Shoməřōn]].
+Ils viennent en tête d'une longue liste, dans une lettre envoyée au roi de [[Paras|Pāřas]]. [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm]] et [[Shimshay]] y énumèrent tous ceux qui se plaignent avec eux de [[Yerushalayim|Yəřūshālayim]] : les Dīnāyéʾ, puis des gens de [[Bavel|Bāvèl]], de [[Shushan|Shūshan]], de [[ʿElam|ʿÉlām]] et d'ailleurs (*Esdras* 4:9). Le verset suivant explique leur présence : un roi les avait déplacés et installés à [[Shomron|Shoməřōn]].
 
 ## D'où nous le savons
 

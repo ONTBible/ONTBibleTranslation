@@ -13,7 +13,7 @@
 
 ## Il apprend que son prisonnier est romain
 
-Lusias commande les soldats de Rōmē à [[Yerushalayim|Yəřūshālayim]]. Il arrache [[Shaʾul-de-Tarsos|Shāʾūl]] à une foule qui veut le tuer, près du Temple. Puis il ordonne de le fouetter pour le faire parler. Un centurion l'arrête : cet homme est citoyen romain. Lusias a peur. Lui a acheté ce titre très cher, [[Shaʾul-de-Tarsos|Shāʾūl]] l'a reçu en naissant (*Actes* 22:28-29).
+Lusias commande les soldats de [[Rome|Rōmē]] à [[Yerushalayim|Yəřūshālayim]]. Il arrache [[Shaʾul-de-Tarsos|Shāʾūl]] à une foule qui veut le tuer, près du Temple. Puis il ordonne de le fouetter pour le faire parler. Un centurion l'arrête : cet homme est citoyen romain. Lusias a peur. Lui a acheté ce titre très cher, [[Shaʾul-de-Tarsos|Shāʾūl]] l'a reçu en naissant (*Actes* 22:28-29).
 
 ## La lettre qui arrange un peu les faits
 

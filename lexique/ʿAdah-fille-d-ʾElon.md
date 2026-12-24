@@ -15,7 +15,7 @@
 
 ʿĀdāh est la fille d'[[ʾElon-le-Ḥitti|ʾÉlon]], un homme du peuple de [[Ḥet|Ḥéth]]. [[ʾEdom|ʿÉsāw]] la prend pour **ʾishshāh** parmi les filles de [[Kenaʿan|Kənaʿan]] (*Genèse* 36:2).
 
-Un autre passage raconte ce mariage : [[ʿEsaw|ʿÉsāw]] a quarante ans, et ses femmes sont une amertume pour ses parents (*Genèse* 26:34-35). Mais là, la fille d'[[ʾElon-le-Ḥitti|ʾÉlon]] s'appelle Bāsəmath. A-t-elle eu deux noms, ou étaient-elles deux sœurs ? Le texte ne le dit pas.
+Un autre passage raconte ce mariage : [[ʿEsaw|ʿÉsāw]] a quarante ans, et ses femmes sont une amertume pour ses parents (*Genèse* 26:34-35). Mais là, la fille d'[[ʾElon-le-Ḥitti|ʾÉlon]] s'appelle [[Basemat-fille-d-ʾElon|Bāsəmath]]. A-t-elle eu deux noms, ou étaient-elles deux sœurs ? Le texte ne le dit pas.
 
 ## La mère de l'aîné
 

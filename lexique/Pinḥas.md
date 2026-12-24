@@ -17,7 +17,7 @@ Les deux plus connus sont **kohănīm**, et ils font de la même charge deux usa
 
 ## Le fils d'ʾÈlʿāzāř
 
-Il est le fils d'[[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] et le petit-fils d'[[ʾAhăřon]]. À Shittim, en face de [[Yeriḥo|Yəřīḥō]], le peuple s'est lié au [[Baʿal]] de Pəʿōř. Une plaie frappe le camp. La ʿédāh pleure à l'entrée de la tente. Et sous ses yeux, un **ʾīsh** de [[Yisraʾel|Yisřāʾél]] amène une femme de [[Midyan|Midyān]] vers les siens (*Nombres* 25:6).
+Il est le fils d'[[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] et le petit-fils d'[[ʾAhăřon]]. À Shittim, en face de [[Yeriḥo|Yəřīḥō]], le peuple s'est lié au [[Baʿal]] de [[Peʿor|Pəʿōř]]. Une plaie frappe le camp. La ʿédāh pleure à l'entrée de la tente. Et sous ses yeux, un **ʾīsh** de [[Yisraʾel|Yisřāʾél]] amène une femme de [[Midyan|Midyān]] vers les siens (*Nombres* 25:6).
 
 ==Pīnəḥās voit.== Il se lève du milieu de la ʿédāh, prend une lance, entre derrière l'homme dans l'alcôve, et les transperce tous les deux. La plaie s'arrête (*Nombres* 25:7-8).
 

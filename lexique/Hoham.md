@@ -15,7 +15,7 @@
 
 Hōhām règne à [[Ḥevron|Ḥèvřōn]]. C'est le premier à qui [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]] envoie un message : il faut frapper [[Givʿon|Givʿōn]], qui a fait la paix avec [[Yisraʾel|Yisřāʾél]] (*Josué* 10:3).
 
-Il finit comme les quatre autres, sorti d'une grotte et tué à Maqqédāh. Quelques jours plus tard, [[Ḥevron|Ḥèvřōn]] est prise, et on y tue encore « *son mèlèkh* » (*Josué* 10:37). C'est peut-être un successeur. Le texte ne l'explique pas.
+Il finit comme les quatre autres, sorti d'une grotte et tué à [[Maqqedah|Maqqédāh]]. Quelques jours plus tard, [[Ḥevron|Ḥèvřōn]] est prise, et on y tue encore « *son mèlèkh* » (*Josué* 10:37). C'est peut-être un successeur. Le texte ne l'explique pas.
 
 ## D'où nous le savons
 

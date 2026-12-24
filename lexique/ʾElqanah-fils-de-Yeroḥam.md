@@ -14,7 +14,7 @@
 
 ## Deux femmes dans une maison
 
-ʾÈlqānāh habite Řāmāh, dans la montagne d'[[ʾEfrayim|ʾÈfřayim]]. Il a deux femmes. [[Peninnah|Pəninnāh]] a des enfants, [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] n'en a pas.
+ʾÈlqānāh habite [[Ramah|Řāmāh]], dans la montagne d'[[ʾEfrayim|ʾÈfřayim]]. Il a deux femmes. [[Peninnah|Pəninnāh]] a des enfants, [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] n'en a pas.
 
 Chaque année, il monte avec les siens à [[Shiloh]] offrir un sacrifice à **YHWH**. Au repas, il distribue les parts de viande. [[Peninnah|Pəninnāh]] en reçoit pour elle et pour tous ses enfants. À [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] il donne une part spéciale, « *car il aimait [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]* » (*1 Samuel* 1:5). Le mot hébreu qui décrit cette part est difficile, et on ne sait pas si elle était double.
 
@@ -28,7 +28,7 @@ Le texte ne rapporte pas de réponse. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] 
 
 [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] a promis l'enfant à **YHWH**. Elle veut attendre qu'il soit sevré avant de monter à [[Shiloh]]. ʾÈlqānāh la laisse décider : « *Fais ce qui est **tōv** à tes yeux* » (*1 Samuel* 1:23).
 
-==Quand l'enfant est remis au **kohén** [[ʿEli-kohen-à-Shiloh|ʿÉlī]], ʾÈlqānāh rentre chez lui, à Řāmāh, sans lui== (*1 Samuel* 2:11). Chaque année, le couple revient. [[ʿEli-kohen-à-Shiloh|ʿÉlī]] bénit ʾÈlqānāh et sa **ʾishshāh**, et [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] met encore au monde trois fils et deux filles (*1 Samuel* 2:21).
+==Quand l'enfant est remis au **kohén** [[ʿEli-kohen-à-Shiloh|ʿÉlī]], ʾÈlqānāh rentre chez lui, à [[Ramah|Řāmāh]], sans lui== (*1 Samuel* 2:11). Chaque année, le couple revient. [[ʿEli-kohen-à-Shiloh|ʿÉlī]] bénit ʾÈlqānāh et sa **ʾishshāh**, et [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] met encore au monde trois fils et deux filles (*1 Samuel* 2:21).
 
 ## ʾÈfřayim ou Léwī ?
 

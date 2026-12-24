@@ -16,7 +16,7 @@
 
 Naḥūm est le fils d'[[Esli]]. Il appelle son fils [[ʿAmos-fils-de-Naḥum|ʿĀmōs]] (*Luc* 3:25). Père et fils ont donc chacun le nom d'un **nāvīʾ**, un homme qui porte la parole de **YHWH**.
 
-Le [[Naḥum-le-naviʾ|Naḥūm]] dont la Bible garde le livre est un autre homme. Il venait d'une ville nommée ʾÈlqosh, et il parlait contre [[Ninweh|Nīnəwéh]].
+Le [[Naḥum-le-naviʾ|Naḥūm]] dont la Bible garde le livre est un autre homme. Il venait d'une ville nommée [[ʾElqosh|ʾÈlqosh]], et il parlait contre [[Ninweh|Nīnəwéh]].
 
 ## Voir aussi
 

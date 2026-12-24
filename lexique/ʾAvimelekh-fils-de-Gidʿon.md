@@ -18,7 +18,7 @@
 
 ## Une seule pierre
 
-On lui donne soixante-dix pièces d'argent, prises dans la maison d'un dieu de la ville. Il paie des hommes prêts à tout. Il va à ʿOfřāh, chez son père, et tue ses soixante-dix frères « *sur une seule pierre* » (*Juges* 9:5). Un seul s'échappe parce qu'il s'est caché : [[Yotam-fils-de-Gidʿon|Yōthām]], le plus jeune.
+On lui donne soixante-dix pièces d'argent, prises dans la maison d'un dieu de la ville. Il paie des hommes prêts à tout. Il va à [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], chez son père, et tue ses soixante-dix frères « *sur une seule pierre* » (*Juges* 9:5). Un seul s'échappe parce qu'il s'est caché : [[Yotam-fils-de-Gidʿon|Yōthām]], le plus jeune.
 
 Près d'un arbre, à [[Shekhem|Shəkhèm]], on le fait **mèlèkh** (*Juges* 9:6). ==Il porte enfin le nom que son père lui a donné.==
 

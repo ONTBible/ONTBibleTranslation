@@ -24,7 +24,7 @@ Quand la **mamlākhāh** est affermie dans sa main, il frappe les serviteurs qui
 
 Il a pris à solde cent mille hommes de [[Yisraʾel|Yisřāʾél]], pour cent talents d'argent. Un homme d'**ʾĔlohīm** lui dit de les renvoyer : **YHWH** n'est pas avec eux. — Et les cent talents ? — **YHWH** a de quoi te donner bien plus que cela. Il les renvoie (*2 Chroniques* 25:6-10).
 
-Il bat [[ʾĔdōm]] dans la vallée du Sel, dix mille hommes, et prend la Roche, à laquelle il donne un nom nouveau, Yoqthəʾél (*2 Rois* 14:7). Puis il rapporte ==les dieux des fils de [[Séʿīř]]==, les dresse pour lui en dieux, et se prosterne devant eux (*2 Chroniques* 25:14).
+Il bat [[ʾĔdōm]] dans la vallée du Sel, dix mille hommes, et prend la Roche, à laquelle il donne un nom nouveau, [[Yoqteʾel|Yoqthəʾél]] (*2 Rois* 14:7). Puis il rapporte ==les dieux des fils de [[Séʿīř]]==, les dresse pour lui en dieux, et se prosterne devant eux (*2 Chroniques* 25:14).
 
 Un **nāvīʾ** vient lui demander : pourquoi chercher les dieux d'un peuple qui n'ont pas su délivrer leur peuple de ta main ? Le roi le coupe : « *T'a-t-on fait conseiller du roi ? Arrête !* » Le **nāvīʾ** s'arrête, et dit une dernière phrase : « *Je sais qu'**ʾĔlohīm** a arrêté de te détruire, parce que tu as fait cela et que tu n'as pas écouté mon* **ʿétsāh** » (25:15-16).
 
@@ -40,7 +40,7 @@ L'autre lui répond par une fable : le chardon du [[Levanon|Ləvānōn]] envoya 
 
 ## La fin
 
-Il survit quinze ans au roi qui l'a battu (14:17). Puis on conspire contre lui à [[Yerushalayim|Yəřūshālayim]] ; il fuit à Lākhīsh, on l'y poursuit, on l'y tue. On le rapporte ==sur des chevaux==, et on l'ensevelit avec ses pères dans la ville de [[Dāwid]] (14:19-20). *2 Chroniques* date la conspiration ==du jour où il s'est détourné de **YHWH**== (*2 Chroniques* 25:27). Le peuple de [[Yehudah|Yəhūdāh]] fait roi son fils, à seize ans — celui que *2 Rois* appelle [[ʿUzziyyahu|ʿĂzařyāh]], et *2 Chroniques* [[ʿUzziyyāhū]] (*2 Rois* 14:21 ; *2 Chroniques* 26:1).
+Il survit quinze ans au roi qui l'a battu (14:17). Puis on conspire contre lui à [[Yerushalayim|Yəřūshālayim]] ; il fuit à [[Lakhish|Lākhīsh]], on l'y poursuit, on l'y tue. On le rapporte ==sur des chevaux==, et on l'ensevelit avec ses pères dans la ville de [[Dāwid]] (14:19-20). *2 Chroniques* date la conspiration ==du jour où il s'est détourné de **YHWH**== (*2 Chroniques* 25:27). Le peuple de [[Yehudah|Yəhūdāh]] fait roi son fils, à seize ans — celui que *2 Rois* appelle [[ʿUzziyyahu|ʿĂzařyāh]], et *2 Chroniques* [[ʿUzziyyāhū]] (*2 Rois* 14:21 ; *2 Chroniques* 26:1).
 
 ## Voir aussi
 

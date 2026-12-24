@@ -21,7 +21,7 @@ Une lettre remonte plus loin. Avant lui, sa grand-mère [[Lois|Lōis]] et sa mè
 
 ## Celui qu'on envoie
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] doit fuir Thessalonikē, puis Beroia. Timotheos reste derrière avec [[Silas]]. [[Shaʾul-de-Tarsos|Shāʾūl]] s'inquiète pour les disciples de Thessalonikē. N'y tenant plus, il préfère rester seul à Athēnai et leur envoie Timotheos (*1 Thessaloniciens* 3:1-2). Celui-ci revient avec de bonnes nouvelles : ils tiennent ferme, et ils ont envie de revoir [[Shaʾul-de-Tarsos|Shāʾūl]].
+[[Shaʾul-de-Tarsos|Shāʾūl]] doit fuir [[Thessalonike|Thessalonikē]], puis Beroia. Timotheos reste derrière avec [[Silas]]. [[Shaʾul-de-Tarsos|Shāʾūl]] s'inquiète pour les disciples de [[Thessalonike|Thessalonikē]]. N'y tenant plus, il préfère rester seul à [[Athenai|Athēnai]] et leur envoie Timotheos (*1 Thessaloniciens* 3:1-2). Celui-ci revient avec de bonnes nouvelles : ils tiennent ferme, et ils ont envie de revoir [[Shaʾul-de-Tarsos|Shāʾūl]].
 
 Il est aussi envoyé à Korinthos, où l'assemblée est divisée. [[Shaʾul-de-Tarsos|Shāʾūl]] l'appelle « *mon enfant bien-aimé et fidèle* » (*1 Corinthiens* 4:17). Il craint qu'on le traite mal. Il écrit : « *Veillez à ce qu'il soit sans crainte chez vous* », et que personne ne le méprise (*1 Corinthiens* 16:10-11).
 
@@ -33,7 +33,7 @@ Son nom est à côté de celui de [[Shaʾul-de-Tarsos|Shāʾūl]] en tête de pl
 
 Deux lettres lui sont adressées. Dans la première, il est à Efesos et doit empêcher certains d'enseigner autre chose (*1 Timothée* 1:3). Il est encore jeune : « *Que personne ne méprise ta jeunesse* » (*1 Timothée* 4:12). Il a souvent mal au ventre. [[Shaʾul-de-Tarsos|Shāʾūl]] lui conseille de ne plus boire seulement de l'eau, mais aussi un peu de vin (*1 Timothée* 5:23).
 
-Dans la seconde, [[Shaʾul-de-Tarsos|Shāʾūl]] est prisonnier et presque seul. Il se souvient des larmes de Timotheos et voudrait le revoir. « *Hâte-toi de venir avant l'hiver* » (*2 Timothée* 4:21). Qu'il apporte le manteau laissé à Trōas, et les livres. On ne sait pas s'il est arrivé à temps.
+Dans la seconde, [[Shaʾul-de-Tarsos|Shāʾūl]] est prisonnier et presque seul. Il se souvient des larmes de Timotheos et voudrait le revoir. « *Hâte-toi de venir avant l'hiver* » (*2 Timothée* 4:21). Qu'il apporte le manteau laissé à [[Troas|Trōas]], et les livres. On ne sait pas s'il est arrivé à temps.
 
 ## Libéré
 

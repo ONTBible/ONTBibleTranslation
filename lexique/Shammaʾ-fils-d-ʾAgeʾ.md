@@ -14,7 +14,7 @@
 
 ## Un champ de lentilles
 
-Shammāʾ est le troisième des trois combattants placés au-dessus de tous les autres. Son père est [[ʾAgeʾ|ʾĀgéʾ]], un Hăřāřī.
+Shammāʾ est le troisième des trois combattants placés au-dessus de tous les autres. Son père est [[ʾAgeʾ|ʾĀgéʾ]], un [[Harari|Hăřāřī]].
 
 Les [[Pelishtim|Pəlishtīm]] approchent. Il y a là une pièce de terre pleine de lentilles, et le peuple s'enfuit. Shammāʾ « *se tint au milieu du terrain et le sauva* » (*2 Samuel* 23:12). ==Il défendait de quoi manger.== Le récit ajoute que **YHWH** donna ce jour-là une grande victoire.
 

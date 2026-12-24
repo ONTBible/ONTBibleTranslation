@@ -13,7 +13,7 @@
 
 ## Un des Trente
 
-ʾĔlīfèlèt fait partie de la troupe d'élite de [[Dawid|Dāwid]]. Son père est [[ʾAḥasbay|ʾĂḥasbay]], et sa famille vient d'un lieu nommé Maʿăkhāh (*2 Samuel* 23:34). Le verset nomme avec lui [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]], le fils d'un conseiller du roi.
+ʾĔlīfèlèt fait partie de la troupe d'élite de [[Dawid|Dāwid]]. Son père est [[ʾAḥasbay|ʾĂḥasbay]], et sa famille vient d'un lieu nommé [[Maʿakhah-royaume-arameen|Maʿăkhāh]] (*2 Samuel* 23:34). Le verset nomme avec lui [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]], le fils d'un conseiller du roi.
 
 [[Dawid|Dāwid]] donna ce même nom à [[ʾElifalet|un de ses fils]], né à [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 5:16). L'autre liste des combattants met à peu près à cette place [[ʾElifal|ʾĔlīfal]], fils d'[[ʾUr|ʾŪř]] (*1 Chroniques* 11:35). C'est peut-être le même homme, avec un nom mal copié.
 

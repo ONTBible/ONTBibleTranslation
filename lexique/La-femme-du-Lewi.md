@@ -10,7 +10,7 @@ Elle reste quatre mois. Quand il vient la chercher, c'est elle qui le fait entre
 
 ## La porte de Givʿāh
 
-Sur la route du retour, ils dorment à Givʿāh, chez [[Le-vieil-homme-de-Givʿah|un vieil homme]]. Des hommes de la ville encerclent la maison. Ils veulent son mari. Le vieil homme leur propose sa propre fille et elle. Ils n'écoutent pas.
+Sur la route du retour, ils dorment à [[Givʿah-de-Binyamin|Givʿāh]], chez [[Le-vieil-homme-de-Givʿah|un vieil homme]]. Des hommes de la ville encerclent la maison. Ils veulent son mari. Le vieil homme leur propose sa propre fille et elle. Ils n'écoutent pas.
 
 Alors son mari la saisit et la pousse dehors. « *Ils la connurent et la maltraitèrent toute la nuit, jusqu'au matin* » (*Juges* 19:25). « Connaître » veut dire ici qu'ils la violent. Ils la laissent partir quand le jour se lève.
 

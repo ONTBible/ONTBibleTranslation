@@ -19,7 +19,7 @@ Le nom a plusieurs porteurs : le *mazkīř* de [[Dāwid]] et de [[Shelomoh|Shəl
 
 Il commence par ==faire enseigner==. Il envoie dans les villes de [[Yehudah|Yəhūdāh]] des chefs, des [[Lewi|Ləwiyyim]] et des **kohănīm**, avec le livre de la *tōřāh* de **YHWH**, et ils font le tour des villes, et ils enseignent le peuple (*2 Chroniques* 17:7-9).
 
-Puis il fait ==ce que son nom dit==. Il parcourt le pays depuis Bəʾéř-Shèvaʿ jusqu'à la montagne d'[[ʾÈfřayim]], et il établit des **shofətīm** dans chaque ville forte. Il leur parle : « *Voyez ce que vous faites. Ce n'est pas pour* l'**ʾādām** *que vous jugez, c'est pour* **YHWH**, *et il est avec vous quand vous rendez le* **mishpāt** » (19:4-6).
+Puis il fait ==ce que son nom dit==. Il parcourt le pays depuis [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]] jusqu'à la montagne d'[[ʾÈfřayim]], et il établit des **shofətīm** dans chaque ville forte. Il leur parle : « *Voyez ce que vous faites. Ce n'est pas pour* l'**ʾādām** *que vous jugez, c'est pour* **YHWH**, *et il est avec vous quand vous rendez le* **mishpāt** » (19:4-6).
 
 Il a ==la richesse et la **kāvōd** en abondance== — et il s'allie par mariage à [[ʾAḥʾāv]] (18:1). Son fils [[Yoram-fils-de-Yehoshafat|Yōřām]] épouse [[ʿAtalyah|ʿĂthalyāh]], de la maison d'[[ʾAḥʾav|ʾAḥʾāv]] (*2 Rois* 8:18, 26). C'est par ce mariage que la maison du septentrion entre à [[Yerushalayim|Yəřūshālayim]] : plus tard, [[ʿAtalyah|ʿĂthalyāh]] y régnera (*2 Rois* 11:3).
 

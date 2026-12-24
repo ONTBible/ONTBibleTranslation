@@ -14,7 +14,7 @@ Le *ū* se dit ==« ou »==, comme dans « loup » : *ḥūř*.
 
 ## Après Pəʿōř
 
-Le récit commence ailleurs. À Pəʿōř, des fils de [[Yisraʾel|Yisřāʾél]] se sont attachés au [[Baʿal]] du lieu, avec les femmes de [[Moʾav|Mōʾāv]] et de [[Midyan|Midyān]] (*Nombres* 25). Ce qu'il en coûte vient en *Nombres* 31. **YHWH** dit à [[Moshèh]] d'exercer ==la vengeance des fils de [[Yisraʾel|Yisřāʾél]] sur les [[Midyan|Midyānīm]]==, et ce sera son dernier acte : « *ensuite tu seras recueilli vers ton peuple* » (31:2).
+Le récit commence ailleurs. À [[Peʿor|Pəʿōř]], des fils de [[Yisraʾel|Yisřāʾél]] se sont attachés au [[Baʿal]] du lieu, avec les femmes de [[Moʾav|Mōʾāv]] et de [[Midyan|Midyān]] (*Nombres* 25). Ce qu'il en coûte vient en *Nombres* 31. **YHWH** dit à [[Moshèh]] d'exercer ==la vengeance des fils de [[Yisraʾel|Yisřāʾél]] sur les [[Midyan|Midyānīm]]==, et ce sera son dernier acte : « *ensuite tu seras recueilli vers ton peuple* » (31:2).
 
 Mille hommes par tribu partent, et avec eux [[Pinḥas|Pīnəḥās]], fils d'[[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] le **kohén**, ==les ustensiles du **qodèsh** et les trompettes à la main== (31:6). Ils tuent tout mâle.
 

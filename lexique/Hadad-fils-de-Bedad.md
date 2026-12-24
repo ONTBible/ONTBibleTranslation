@@ -17,7 +17,7 @@ Huit rois se suivent dans la liste d'[[ʾEdom|ʾĔdōm]]. Hădad est le quatriè
 
 [[Midyan|Midyān]] est un peuple du désert, issu d'un fils d'[[ʾAvraham|ʾAvřāhām]]. [[Moʾav|Mōʾāv]] est le pays voisin d'[[ʾEdom|ʾĔdōm]], au septentrion. Hădad est donc allé se battre hors de chez lui. Le texte ne dit pas pourquoi, ni s'il aidait les gens de [[Moʾav|Mōʾāv]] ou s'il passait chez eux.
 
-Sa ville s'appelait ʿĂwīth. On ne sait pas où elle se trouvait.
+Sa ville s'appelait [[ʿAwit|ʿĂwīth]]. On ne sait pas où elle se trouvait.
 
 ## Un nom qui revient
 

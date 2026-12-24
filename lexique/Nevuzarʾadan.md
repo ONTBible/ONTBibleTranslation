@@ -23,7 +23,7 @@ Nəvūzařʾădān est *řav tabbāḥīm*, chef de la garde, au service de [[Ne
 
 ## Ceux qui partent, ceux qui restent
 
-Il emmène à [[Bavel|Bāvèl]] les habitants qui restaient dans la ville (*2 Rois* 25:11). Il choisit aussi des responsables, dont [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], le premier des **kohănīm**. Il les conduit à son maître, à Řivlāh, et on les met à mort.
+Il emmène à [[Bavel|Bāvèl]] les habitants qui restaient dans la ville (*2 Rois* 25:11). Il choisit aussi des responsables, dont [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], le premier des **kohănīm**. Il les conduit à son maître, à [[Rivlah|Řivlāh]], et on les met à mort.
 
 Aux plus pauvres, qui ne possédaient rien, il fait autre chose : « *il leur donna des vignes et des champs, ce jour-là* » (*Jérémie* 39:10). Quelqu'un doit cultiver la terre.
 
@@ -31,7 +31,7 @@ Aux plus pauvres, qui ne possédaient rien, il fait autre chose : « *il leur d
 
 Son **mèlèkh** lui a donné un ordre au sujet de [[Yirmeyahu|Yiřməyāhū]] : ne lui fais aucun mal, et agis avec lui comme il te le dira (*Jérémie* 39:12).
 
-À Řāmāh, le **nāvīʾ** est enchaîné au milieu des prisonniers. Nəvūzařʾădān le fait venir. Il lui dit, lui l'étranger, que **YHWH** a fait ce qu'il avait annoncé. Puis : « *Je te délie aujourd'hui des chaînes que tu as aux mains* » (*Jérémie* 40:4).
+À [[Ramah|Řāmāh]], le **nāvīʾ** est enchaîné au milieu des prisonniers. Nəvūzařʾădān le fait venir. Il lui dit, lui l'étranger, que **YHWH** a fait ce qu'il avait annoncé. Puis : « *Je te délie aujourd'hui des chaînes que tu as aux mains* » (*Jérémie* 40:4).
 
 Il lui laisse le choix. Venir à [[Bavel|Bāvèl]], où il veillera sur lui, ou rester. [[Yirmeyahu|Yiřməyāhū]] reste. Le chef de la garde lui donne des vivres et un cadeau, et le laisse partir chez [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] (*Jérémie* 40:5).
 

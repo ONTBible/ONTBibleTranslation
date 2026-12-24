@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Řāḥāv* / רָחָב) — de *řāḥav* (*řāḥav* / רָחַב), ==être large, faire de la place==. C'est la racine de *řəḥōv*, la place ouverte d'une ville — celle de [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]] —, et celle du puits que [[Yitsḥāq]] nomme Řəḥovōth : *maintenant **YHWH** nous a fait de la place*.
+(*Řāḥāv* / רָחָב) — de *řāḥav* (*řāḥav* / רָחַב), ==être large, faire de la place==. C'est la racine de *řəḥōv*, la place ouverte d'une ville — celle de [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]] —, et celle du puits que [[Yitsḥāq]] nomme [[Reḥovot|Řəḥovōth]] : *maintenant **YHWH** nous a fait de la place*.
 
 ==Ne pas la confondre avec *řahav*== (*řahav* / רַהַב), le monstre des eaux que **YHWH** frappe (*Psaumes* 89:11, *Ésaïe* 51:9), et dont un psaume et un **nāvīʾ** font un nom de [[Mitsřayim]] (*Psaumes* 87:4, *Ésaïe* 30:7). ==Un he là où elle porte un het== : deux mots que l'hébreu n'a jamais confondus, et que le français « Rahab » écrit pareil.
 

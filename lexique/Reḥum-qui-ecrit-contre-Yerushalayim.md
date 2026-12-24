@@ -16,7 +16,7 @@
 
 ## Celui qui donne les ordres
 
-Řəḥūm porte un titre araméen, *bəʿél təʿém* : le maître du décret. C'est lui qui fait appliquer les ordres du **mèlèkh** à [[Shomron|Shoməřōn]]. Autour de lui vivent des gens venus de partout, de [[Bavel|Bāvèl]], de Shūshan, de [[ʿElam|ʿÉlām]], qu'un roi a installés là autrefois.
+Řəḥūm porte un titre araméen, *bəʿél təʿém* : le maître du décret. C'est lui qui fait appliquer les ordres du **mèlèkh** à [[Shomron|Shoməřōn]]. Autour de lui vivent des gens venus de partout, de [[Bavel|Bāvèl]], de [[Shushan|Shūshan]], de [[ʿElam|ʿÉlām]], qu'un roi a installés là autrefois.
 
 Avec [[Shimshay]], le scribe, il envoie une lettre à [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]. Il y appelle [[Yerushalayim|Yəřūshālayim]] « *la ville rebelle et mauvaise* » (*Esdras* 4:12). Il prévient : si ses murs sont finis, le roi n'aura bientôt plus rien de ce côté du fleuve.
 

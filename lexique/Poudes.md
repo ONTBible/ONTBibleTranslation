@@ -13,7 +13,7 @@
 
 ## Un nom de Rōmē
 
-Trois des quatre personnes qui saluent [[Timoteos|Timotheos]] avec [[Shaʾul-de-Tarsos|Shāʾūl]] sont des hommes. Poudēs est le deuxième, juste après [[Euboulos]] (*2 Timothée* 4:21). Son nom est latin, comme celui de [[Klaudia]] : cela convient bien à des gens de Rōmē, où [[Shaʾul-de-Tarsos|Shāʾūl]] est enfermé.
+Trois des quatre personnes qui saluent [[Timoteos|Timotheos]] avec [[Shaʾul-de-Tarsos|Shāʾūl]] sont des hommes. Poudēs est le deuxième, juste après [[Euboulos]] (*2 Timothée* 4:21). Son nom est latin, comme celui de [[Klaudia]] : cela convient bien à des gens de [[Rome|Rōmē]], où [[Shaʾul-de-Tarsos|Shāʾūl]] est enfermé.
 
 La lettre s'arrête une ligne plus loin. On ne sait donc de Poudēs que ceci : il connaissait [[Timoteos|Timotheos]], et il a voulu le saluer.
 

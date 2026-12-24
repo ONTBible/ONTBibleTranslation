@@ -16,7 +16,7 @@
 
 Il est le quatrième fils de [[Dāwid]], né à [[Ḥèvřōn]] de [[Ḥaggit|Ḥaggīth]] (*2 Samuel* 3:4). Il vient après [[ʾAvshālōm]], et le texte dit de lui deux choses de suite : il était très beau, et ==son père ne l'avait jamais contrarié de sa vie, en lui disant : pourquoi as-tu fait cela ?== (*1 Rois* 1:6).
 
-[[Dawid|Dāwid]] est vieux, et on ne parvient plus à le réchauffer. ʾĂdoniyyāh ==s'élève== en disant : *ʾănī ʾèmlokh* — ==c'est moi qui régnerai== (1:5). Il se donne des chars, des cavaliers, cinquante hommes qui courent devant lui. [[Yōʾāv]] le chef de l'armée et [[ʾEvyatar|ʾÈvyāthāř]] le **kohén** le suivent. Il sacrifie près de la source de Řogél, et il invite tous ses frères, les fils du roi — tous sauf [[Shelomoh|Shəlomoh]] (1:7-10).
+[[Dawid|Dāwid]] est vieux, et on ne parvient plus à le réchauffer. ʾĂdoniyyāh ==s'élève== en disant : *ʾănī ʾèmlokh* — ==c'est moi qui régnerai== (1:5). Il se donne des chars, des cavaliers, cinquante hommes qui courent devant lui. [[Yōʾāv]] le chef de l'armée et [[ʾEvyatar|ʾÈvyāthāř]] le **kohén** le suivent. Il sacrifie près de la source de [[ʿEn-Rogel|Řogél]], et il invite tous ses frères, les fils du roi — tous sauf [[Shelomoh|Shəlomoh]] (1:7-10).
 
 ### Le festin interrompu
 

@@ -16,7 +16,7 @@
 
 Yətūř est le dixième fils de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 25:15). Son nom devient celui d'un peuple.
 
-Ce peuple perd une guerre. Les tribus de [[Yisraʾel|Yisřāʾél]] installées à l'orient du [[Yarden|Yařdén]], [[Reʾuven|Řəʾūvén]], [[Gad-fils-de-Yaʿaqov|Gād]] et la moitié de [[Menashsheh|Mənashshèh]], attaquent les [[Hagri|Hagřīʾīm]], Yətūř, [[Nafish|Nāfīsh]] et Nōdāv (*1 Chroniques* 5:19). Elles emmènent cinquante mille chameaux et beaucoup de prisonniers, puis s'établissent sur les terres des vaincus.
+Ce peuple perd une guerre. Les tribus de [[Yisraʾel|Yisřāʾél]] installées à l'orient du [[Yarden|Yařdén]], [[Reʾuven|Řəʾūvén]], [[Gad-fils-de-Yaʿaqov|Gād]] et la moitié de [[Menashsheh|Mənashshèh]], attaquent les [[Hagri|Hagřīʾīm]], Yətūř, [[Nafish|Nāfīsh]] et [[Nodav|Nōdāv]] (*1 Chroniques* 5:19). Elles emmènent cinquante mille chameaux et beaucoup de prisonniers, puis s'établissent sur les terres des vaincus.
 
 ## Voir aussi
 

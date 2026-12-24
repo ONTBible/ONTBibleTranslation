@@ -20,7 +20,7 @@
 
 Un ennemi le dit, mais **YHWH** le dit aussi. Des gens de [[Yehudah|Yəhūdāh]] descendent en [[Mitsrayim|Mitsřayim]] sans l'avoir consulté. Ils cherchent la protection de Pařʿoh et veulent s'abriter à son ombre. « *La protection de Pařʿoh sera votre honte* » (*Ésaïe* 30:3).
 
-Un autre passage se moque de ses conseillers : « *Les **sāřīm** de Tsoʿan ne sont que des sots* » (*Ésaïe* 19:11). Les **sāřīm** sont les hommes en charge, et Tsoʿan est une ville de [[Mitsrayim|Mitsřayim]]. Comment osent-ils se dire fils de sages devant Pařʿoh ? Ce passage n'est pas daté. Il peut viser un autre roi.
+Un autre passage se moque de ses conseillers : « *Les **sāřīm** de [[Tsoʿan]] ne sont que des sots* » (*Ésaïe* 19:11). Les **sāřīm** sont les hommes en charge, et [[Tsoʿan]] est une ville de [[Mitsrayim|Mitsřayim]]. Comment osent-ils se dire fils de sages devant Pařʿoh ? Ce passage n'est pas daté. Il peut viser un autre roi.
 
 ## Le même nom
 

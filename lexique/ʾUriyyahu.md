@@ -16,7 +16,7 @@
 
 ## Les mêmes paroles que Yiřməyāhū
 
-ʾŪřiyyāhū vient de Qiřyath Yəʿāřīm. Il parle au nom de **YHWH** contre la ville et contre le pays, « *selon toutes les paroles de [[Yirmeyahu|Yiřməyāhū]]* » (*Jérémie* 26:20).
+ʾŪřiyyāhū vient de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]. Il parle au nom de **YHWH** contre la ville et contre le pays, « *selon toutes les paroles de [[Yirmeyahu|Yiřməyāhū]]* » (*Jérémie* 26:20).
 
 Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] l'entend, avec ses **gibbōřīm**, ses guerriers, et ses **sāřīm**, ses hauts responsables. Il cherche à le tuer. ʾŪřiyyāhū l'apprend, prend peur et s'enfuit à [[Mitsrayim|Mitsřayim]].
 

@@ -20,7 +20,7 @@ Les commentateurs rabbiniques, plus tard, y verront un autre nom de [[Shelomoh|S
 
 Le premier verset est l'un des plus discutés du livre, et il faut voir pourquoi.
 
-Après le nom vient *ha-massāʾ*. C'est ==« l'oracle »== — mot à mot, la charge qu'on porte — ou c'est ==« le Massaʾite »== : [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]] est un fils de [[Yishmāʿéʾl]] (*Genèse* 25:14). ʾĀgūř serait alors un sage qui n'est pas de [[Yisřāʾél]]. Le chapitre suivant pose la même question : il s'ouvre sur les paroles de [[Lemuʾel|Ləmūʾél]], *mèlèkh massāʾ*, « roi, un oracle » ou « roi de [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]] » (*Proverbes* 31:1). Les deux lectures sont possibles, et le texte ne tranche pas.
+Après le nom vient *ha-massāʾ*. C'est ==« l'oracle »== — mot à mot, la charge qu'on porte — ou c'est ==« le [[Massaʾ-fils-de-Yishmaʿeʾl|Massaʾite]] »== : [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]] est un fils de [[Yishmāʿéʾl]] (*Genèse* 25:14). ʾĀgūř serait alors un sage qui n'est pas de [[Yisřāʾél]]. Le chapitre suivant pose la même question : il s'ouvre sur les paroles de [[Lemuʾel|Ləmūʾél]], *mèlèkh massāʾ*, « roi, un oracle » ou « roi de [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]] » (*Proverbes* 31:1). Les deux lectures sont possibles, et le texte ne tranche pas.
 
 Puis : *nəʾum ha-gèvèř* — « parole de l'homme ». C'est la formule qui ouvre les oracles de [[Bilʿām]] (*Nombres* 24:3) et les dernières paroles de [[Dāwid]] (*2 Samuel* 23:1). Le texte donne à ʾĀgūř la même entrée qu'à eux, et le même mot : **gèvèř**.
 

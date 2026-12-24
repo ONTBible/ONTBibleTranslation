@@ -13,7 +13,7 @@
 
 ## Le petit-fils de Shəmūʾél
 
-Hémān est de la tribu de [[Lewi|Léwī]]. Son père s'appelle [[Yoʾel-fils-de-Shemuʾel|Yōʾél]], et son grand-père est [[Shemuʾel|Shəmūʾél]], le **nāvīʾ** (*1 Chroniques* 6:18 (6:33)). [[Yoʾel-fils-de-Shemuʾel|Yōʾél]] avait mal tourné : juge à Bəʾéř Shèvaʿ, il prenait de l'argent pour fausser ses jugements (*1 Samuel* 8:2-3).
+Hémān est de la tribu de [[Lewi|Léwī]]. Son père s'appelle [[Yoʾel-fils-de-Shemuʾel|Yōʾél]], et son grand-père est [[Shemuʾel|Shəmūʾél]], le **nāvīʾ** (*1 Chroniques* 6:18 (6:33)). [[Yoʾel-fils-de-Shemuʾel|Yōʾél]] avait mal tourné : juge à [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], il prenait de l'argent pour fausser ses jugements (*1 Samuel* 8:2-3).
 
 Un ancêtre plus lointain est [[Qoraḥ|Qořaḥ]], avalé par la terre pour s'être dressé contre [[Mosheh|Moshèh]]. Le livre remonte ainsi plus de vingt noms, de Hémān jusqu'à [[Yisraʾel|Yisřāʾél]], le père des douze tribus.
 
@@ -41,7 +41,7 @@ Près de trois siècles plus tard, deux de ses descendants aident à purifier ce
 
 ## Et le psaume 88 ?
 
-Ce psaume est attribué à « *Hémān l'ʾÈzřāḥī* » (*Psaumes* 88:1). Son titre parle aussi des fils de [[Qoraḥ|Qořaḥ]], la famille du chanteur. Mais le mot *ʾÈzřāḥī* fait plutôt penser à [[Heman-fils-de-Maḥol|un autre Hémān]], un sage auquel on compare [[Shelomoh|Shəlomoh]]. On ne sait pas lequel des deux est nommé là.
+Ce psaume est attribué à « *Hémān l'[[ʾEzraḥi|ʾÈzřāḥī]]* » (*Psaumes* 88:1). Son titre parle aussi des fils de [[Qoraḥ|Qořaḥ]], la famille du chanteur. Mais le mot *ʾÈzřāḥī* fait plutôt penser à [[Heman-fils-de-Maḥol|un autre Hémān]], un sage auquel on compare [[Shelomoh|Shəlomoh]]. On ne sait pas lequel des deux est nommé là.
 
 ## Voir aussi
 

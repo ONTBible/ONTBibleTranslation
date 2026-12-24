@@ -13,7 +13,7 @@
 
 ## Un nom sur la carte
 
-Māʿōn est le fils de [[Shammay-fils-de-Reqem|Shammay]]. Il est « *père de Béth Tsūř* » (*1 Chroniques* 2:45). Béth Tsūř est une ville au septentrion de [[Ḥevron|Ḥèvřōn]]. Père veut dire ici fondateur, ou ancêtre des habitants.
+Māʿōn est le fils de [[Shammay-fils-de-Reqem|Shammay]]. Il est « *père de [[Bet-Tsur|Béth Tsūř]]* » (*1 Chroniques* 2:45). [[Bet-Tsur|Béth Tsūř]] est une ville au septentrion de [[Ḥevron|Ḥèvřōn]]. Père veut dire ici fondateur, ou ancêtre des habitants.
 
 Māʿōn est aussi le nom d'une ville, au midi de [[Ḥevron|Ḥèvřōn]]. [[Dawid|Dāwid]] s'est caché dans le désert voisin quand le roi [[Shaʾul-fils-de-Qish|Shāʾūl]] le poursuivait (*1 Samuel* 23:24-25). C'est là que vivait le riche [[Naval|Nāvāl]], qui lui refusa du pain (*1 Samuel* 25:2).
 

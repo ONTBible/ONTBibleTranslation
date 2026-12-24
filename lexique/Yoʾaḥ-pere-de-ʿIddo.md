@@ -13,7 +13,7 @@
 
 ## Deux fois la même famille
 
-Yōʾāḥ est de la tribu de [[Lewi|Léwī]], fils de [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Chroniques* 6:6 (6:21)). Dans la liste qui remonte depuis le chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le fils de [[Zimmah-fils-de-Shimʿi|Zimmāh]] s'appelle ʾÉthān (*1 Chroniques* 6:27 (6:42)). On ne sait pas si c'est le même homme.
+Yōʾāḥ est de la tribu de [[Lewi|Léwī]], fils de [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Chroniques* 6:6 (6:21)). Dans la liste qui remonte depuis le chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le fils de [[Zimmah-fils-de-Shimʿi|Zimmāh]] s'appelle [[ʾEtan-fils-de-Zimmah|ʾÉthān]] (*1 Chroniques* 6:27 (6:42)). On ne sait pas si c'est le même homme.
 
 Bien plus tard, sous le **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], un [[Yoʾaḥ-fils-de-Zimmah|autre Yōʾāḥ]] est lui aussi « *fils de [[Zimmah-pere-de-Yoʾaḥ|Zimmāh]]* ». Il aide à nettoyer le temple (*2 Chroniques* 29:12). Les noms revenaient dans la famille.
 

@@ -15,7 +15,7 @@
 
 ## La seule épouse de la liste
 
-Huit rois d'[[ʾEdom|ʾĔdōm]] se suivent dans *Genèse* 36. Pour sept d'entre eux, aucune femme n'est nommée. Le huitième, [[Hadad-mari-de-Mehetavʾel|Hădad]], habite la ville de Pāʿū, et le texte ajoute : « *le **shém** de sa **ʾishshāh** était Məhétavʾél* » (*Genèse* 36:39).
+Huit rois d'[[ʾEdom|ʾĔdōm]] se suivent dans *Genèse* 36. Pour sept d'entre eux, aucune femme n'est nommée. Le huitième, [[Hadad-mari-de-Mehetavʾel|Hădad]], habite la ville de [[Paʿu|Pāʿū]], et le texte ajoute : « *le **shém** de sa **ʾishshāh** était Məhétavʾél* » (*Genèse* 36:39).
 
 Il donne ensuite sa mère, [[Matred|Matřéd]], puis [[Me-Zahav|Mé Zāhāv]]. *1 Chroniques* 1:50 garde ces trois noms. On ne lui connaît pas d'enfant.
 

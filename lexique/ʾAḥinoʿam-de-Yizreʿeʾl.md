@@ -19,7 +19,7 @@
 
 ## Emmenée, puis reprise
 
-Elle suit [[Dawid|Dāwid]] à [[Gat|Gath]], chez les [[Pelishtim|Pəlishtīm]], puis à Tsīqəlag. Un jour, les hommes sont absents. Des pillards de [[ʿAmaleq|ʿĂmāléq]] brûlent la ville et emmènent toutes les femmes, ʾĂḥīnoʿam avec elles. [[Dawid|Dāwid]] et ses hommes pleurent jusqu'à n'avoir plus de force. Puis ils poursuivent les pillards. [[Dawid|Dāwid]] délivre ses deux femmes (*1 Samuel* 30:18).
+Elle suit [[Dawid|Dāwid]] à [[Gat|Gath]], chez les [[Pelishtim|Pəlishtīm]], puis à [[Tsiqlag|Tsīqəlag]]. Un jour, les hommes sont absents. Des pillards de [[ʿAmaleq|ʿĂmāléq]] brûlent la ville et emmènent toutes les femmes, ʾĂḥīnoʿam avec elles. [[Dawid|Dāwid]] et ses hommes pleurent jusqu'à n'avoir plus de force. Puis ils poursuivent les pillards. [[Dawid|Dāwid]] délivre ses deux femmes (*1 Samuel* 30:18).
 
 ## La mère du premier fils
 

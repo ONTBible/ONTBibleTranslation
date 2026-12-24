@@ -12,7 +12,7 @@
 
 ## Connu par le nom de son père
 
-Ce nom dit de qui il est le fils. Il avait peut-être aussi un nom à lui, que les listes ne donnent pas. Le nom de Talmay est ancien : c'était celui d'un roi de Gəshūř, dont la fille avait épousé [[Dawid|Dāwid]] (*2 Samuel* 3:3).
+Ce nom dit de qui il est le fils. Il avait peut-être aussi un nom à lui, que les listes ne donnent pas. Le nom de Talmay est ancien : c'était celui d'un roi de [[Geshur|Gəshūř]], dont la fille avait épousé [[Dawid|Dāwid]] (*2 Samuel* 3:3).
 
 ## Quatre listes, aucun récit
 

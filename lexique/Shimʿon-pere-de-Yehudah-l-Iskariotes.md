@@ -23,7 +23,7 @@ Son nom revient au dernier repas. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] trempe un m
 
 On a l'habitude d'appeler le fils « l'[[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]] », et *Jean* le fait aussi (*Jean* 12:4). Mais en grec, dans *Jean* 6:71 et 13:26, le surnom se rapporte au père. Il était donc à toute la famille.
 
-On y voit souvent l'hébreu *ʾīsh Qəřiyyōth*, « homme de Qəřiyyōth », une ville du midi de [[Yehudah|Yəhūdāh]]. Le père et le fils viendraient de là. Ce sens est discuté, et le texte ne l'explique pas.
+On y voit souvent l'hébreu *ʾīsh [[Qeriyyot|Qəřiyyōth]]*, « homme de [[Qeriyyot|Qəřiyyōth]] », une ville du midi de [[Yehudah|Yəhūdāh]]. Le père et le fils viendraient de là. Ce sens est discuté, et le texte ne l'explique pas.
 
 ## Voir aussi
 

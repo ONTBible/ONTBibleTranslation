@@ -24,7 +24,7 @@ Et aussitôt après Dān, le vieil homme s'interrompt pour une prière : « *ta
 
 ## Ce que le corpus garde de lui
 
-Il descend en [[Mitsřayim]] avec un seul fils, [[Ḥushim-fils-de-Dan|Ḥushīm]] (*Genèse* 46:23). Et son nom lui survit dans une ville. Quand ses descendants prennent [[Dan|Layish]], tout au septentrion, « *ils appelèrent la ville Dān, du nom de Dān leur père, qui était né à [[Yisraʾel|Yisřāʾél]]* » (*Juges* 18:29). Quand le corpus voudra dire « tout le pays », il dira « de [[Dān]] à Bəʾéř-Shèvaʿ » (*Juges* 20:1). ==Le nom d'un enfant reçu sur des genoux est devenu une borne.==
+Il descend en [[Mitsřayim]] avec un seul fils, [[Ḥushim-fils-de-Dan|Ḥushīm]] (*Genèse* 46:23). Et son nom lui survit dans une ville. Quand ses descendants prennent [[Dan|Layish]], tout au septentrion, « *ils appelèrent la ville Dān, du nom de Dān leur père, qui était né à [[Yisraʾel|Yisřāʾél]]* » (*Juges* 18:29). Quand le corpus voudra dire « tout le pays », il dira « de [[Dān]] à [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]] » (*Juges* 20:1). ==Le nom d'un enfant reçu sur des genoux est devenu une borne.==
 
 ## Voir aussi
 

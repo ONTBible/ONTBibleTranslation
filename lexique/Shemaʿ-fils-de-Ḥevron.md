@@ -15,7 +15,7 @@
 
 Shèmaʿ est le quatrième et dernier fils de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Chroniques* 2:43). C'est pourtant par lui que la liste continue. Il « *fit naître [[Raḥam|Řaḥam]], père de [[Yorqoʿam|Yořqŏʿām]]* » (*1 Chroniques* 2:44).
 
-Une ville du midi de [[Yehudah|Yəhūdāh]] s'appelle Shəmaʿ, avec les mêmes lettres (*Josué* 15:26). Le texte ne dit pas si elle a un lien avec lui.
+Une ville du midi de [[Yehudah|Yəhūdāh]] s'appelle [[Shemaʿ-ville-de-Yehudah|Shəmaʿ]], avec les mêmes lettres (*Josué* 15:26). Le texte ne dit pas si elle a un lien avec lui.
 
 ## Voir aussi
 

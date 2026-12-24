@@ -13,7 +13,7 @@
 
 ## Le bois des portes
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] est échanson du roi de [[Pāřas]], à Shūshan. Le roi lui demande ce qu'il veut, et il demande des lettres : pour les gouverneurs d'au-delà du fleuve, qu'ils le laissent passer jusqu'en [[Yehudah|Yəhūdāh]] ; ==et une lettre pour ʾĀsāf, le gardien du *pařdés* du roi==, « *pour qu'il me donne du bois, pour faire la charpente des portes de la citadelle de la maison, pour le mur de la ville, et pour la maison où j'entrerai* ». « *Et le roi me les donna, selon la main* **tōv** *de mon* **ʾĔlohīm** *sur moi* » (*Néhémie* 2:7-8).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] est échanson du roi de [[Pāřas]], à [[Shushan|Shūshan]]. Le roi lui demande ce qu'il veut, et il demande des lettres : pour les gouverneurs d'au-delà du fleuve, qu'ils le laissent passer jusqu'en [[Yehudah|Yəhūdāh]] ; ==et une lettre pour ʾĀsāf, le gardien du *pařdés* du roi==, « *pour qu'il me donne du bois, pour faire la charpente des portes de la citadelle de la maison, pour le mur de la ville, et pour la maison où j'entrerai* ». « *Et le roi me les donna, selon la main* **tōv** *de mon* **ʾĔlohīm** *sur moi* » (*Néhémie* 2:7-8).
 
 C'est tout. ʾĀsāf ne paraît pas ailleurs. Le chapitre suivant pose les charpentes des portes, une à une (*Néhémie* 3:3, 6) ; il ne dit pas d'où vient le bois.
 

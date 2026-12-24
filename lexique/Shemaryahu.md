@@ -18,7 +18,7 @@
 
 Le verbe *shāmař* se dit d'un berger qui veille sur ses bêtes, ou d'un garde devant une porte. C'est ce verbe que porte le nom de Shəmařyāhū.
 
-Il est de [[Binyamin|Binyāmin]]. Il rejoint [[Dawid|Dāwid]] à Tsīqəlag, avec [[Beʿalyah|Bəʿalyāh]] et trois autres (*1 Chroniques* 12:6 (12:5)). La ville sera brûlée peu après, un jour où [[Dawid|Dāwid]] et ses hommes étaient partis (*1 Samuel* 30:1). On ne sait pas si Shəmařyāhū était de ce départ.
+Il est de [[Binyamin|Binyāmin]]. Il rejoint [[Dawid|Dāwid]] à [[Tsiqlag|Tsīqəlag]], avec [[Beʿalyah|Bəʿalyāh]] et trois autres (*1 Chroniques* 12:6 (12:5)). La ville sera brûlée peu après, un jour où [[Dawid|Dāwid]] et ses hommes étaient partis (*1 Samuel* 30:1). On ne sait pas si Shəmařyāhū était de ce départ.
 
 ## D'où nous le savons
 

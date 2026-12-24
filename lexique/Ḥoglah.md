@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Ḥoglāh* / חׇגְלָה). Le nom veut dire « perdrix ». Un village de la frontière entre [[Yehudah|Yəhūdāh]] et [[Binyamin|Binyāmin]] s'appelle Béth Ḥoglāh, « la maison de la perdrix » (*Josué* 15:6).
+(*Ḥoglāh* / חׇגְלָה). Le nom veut dire « perdrix ». Un village de la frontière entre [[Yehudah|Yəhūdāh]] et [[Binyamin|Binyāmin]] s'appelle [[Bet-Ḥoglah|Béth Ḥoglāh]], « la maison de la perdrix » (*Josué* 15:6).
 
 ## Des femmes dans une liste d'hommes
 

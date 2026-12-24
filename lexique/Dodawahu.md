@@ -14,9 +14,9 @@
 
 ## Un homme de Māřéshāh
 
-Son fils est [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]], un homme qui reproche au **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] de s'être lié avec [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. Le texte présente ce fils par son père et par sa ville : « *fils de Dodāwāhū, de [[Mareshah-fils-de-Laʿdah|Māřéshāh]]* » (*2 Chroniques* 20:37).
+Son fils est [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]], un homme qui reproche au **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] de s'être lié avec [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. Le texte présente ce fils par son père et par sa ville : « *fils de Dodāwāhū, de [[Mareshah-ville-de-Yehudah|Māřéshāh]]* » (*2 Chroniques* 20:37).
 
-[[Mareshah-fils-de-Laʿdah|Māřéshāh]] est une ville de [[Yehudah|Yəhūdāh]]. Dodāwāhū y vivait peut-être aussi. Aucun autre homme de la Bible ne porte ce nom.
+[[Mareshah-ville-de-Yehudah|Māřéshāh]] est une ville de [[Yehudah|Yəhūdāh]]. Dodāwāhū y vivait peut-être aussi. Aucun autre homme de la Bible ne porte ce nom.
 
 ## Voir aussi
 

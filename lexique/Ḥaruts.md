@@ -17,7 +17,7 @@
 
 Quand un nouveau **mèlèkh** commence à régner sur [[Yehudah|Yəhūdāh]], le livre des *Rois* dit souvent qui est sa mère, et de quel père elle est née. Ḥāřūts est nommé pour cela, une seule fois. Sa fille [[Meshullemet|Məshullèmèth]] est la mère d'[[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] (*2 Rois* 21:19).
 
-Il est de Yotvāh. Le texte ne dit pas où se trouve ce lieu, ni comment sa fille est entrée dans la maison du **mèlèkh**.
+Il est de [[Yotvah|Yotvāh]]. Le texte ne dit pas où se trouve ce lieu, ni comment sa fille est entrée dans la maison du **mèlèkh**.
 
 ## Voir aussi
 

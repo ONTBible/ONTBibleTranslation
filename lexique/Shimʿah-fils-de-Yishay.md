@@ -25,7 +25,7 @@ Ces deux récits l'appellent Shammāh. Plus loin, il devient Shimʿāh (*2 Samue
 
 ## Ses fils
 
-Lui-même ne fait plus parler de lui, mais on retrouve ses fils auprès de [[Dawid|Dāwid]]. [[Yonadav|Yōnādāv]] est l'ami rusé d'[[ʾAmnon-fils-de-Dawid|ʾAmnōn]], celui qui lui souffle comment attirer sa sœur. Yəhōnāthān tue à [[Gat|Gath]] un géant aux vingt-quatre doigts (*2 Samuel* 21:20-21).
+Lui-même ne fait plus parler de lui, mais on retrouve ses fils auprès de [[Dawid|Dāwid]]. [[Yonadav|Yōnādāv]] est l'ami rusé d'[[ʾAmnon-fils-de-Dawid|ʾAmnōn]], celui qui lui souffle comment attirer sa sœur. [[Yehonatan-fils-de-Shimʿah|Yəhōnāthān]] tue à [[Gat|Gath]] un géant aux vingt-quatre doigts (*2 Samuel* 21:20-21).
 
 ## Voir aussi
 

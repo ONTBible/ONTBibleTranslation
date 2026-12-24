@@ -27,7 +27,7 @@ Le coup vient de l'intérieur. « *Les serviteurs d'ʾĀmōn complotèrent cont
 
 Les comploteurs n'en profitent pas. ==Le peuple du pays les tue tous et fait **mèlèkh** le fils d'ʾĀmōn.== Cet enfant, [[Yoʾshiyyahu|Yoʾshiyyāhū]], n'a que huit ans (*2 Rois* 22:1). En comptant les années, on voit qu'ʾĀmōn l'avait eu vers seize ans.
 
-On enterre ʾĀmōn dans le jardin de ʿUzzāʾ, là où repose déjà son père (*2 Rois* 21:26).
+On enterre ʾĀmōn dans le jardin de [[ʿUzzaʾ-du-jardin|ʿUzzāʾ]], là où repose déjà son père (*2 Rois* 21:26).
 
 ## Son nom après lui
 

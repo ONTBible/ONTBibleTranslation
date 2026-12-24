@@ -29,7 +29,7 @@ La famille de Ḥèvřōn envoie [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾ
 
 Sous [[Dawid|Dāwid]], cette famille reçoit un grand pouvoir. [[Ḥashavyahu-de-la-famille-de-Ḥevron|Ḥăshavyāhū]] et 1 700 hommes surveillent le pays à l'occident du fleuve, pour le travail de **YHWH** et pour le service du **mèlèkh** (*1 Chroniques* 26:30).
 
-La dernière année de son règne, la quarantième, [[Dawid|Dāwid]] fait chercher d'autres gens de Ḥèvřōn. On en trouve à Yaʿzéř, au pays de [[Gilʿad|Gilʿād]]. Il en place 2 700 à l'orient du fleuve, pour les affaires d'**ʾĔlohīm** et celles du **mèlèkh** (*1 Chroniques* 26:31-32).
+La dernière année de son règne, la quarantième, [[Dawid|Dāwid]] fait chercher d'autres gens de Ḥèvřōn. On en trouve à [[Yaʿzer|Yaʿzéř]], au pays de [[Gilʿad|Gilʿād]]. Il en place 2 700 à l'orient du fleuve, pour les affaires d'**ʾĔlohīm** et celles du **mèlèkh** (*1 Chroniques* 26:31-32).
 
 ## Voir aussi
 

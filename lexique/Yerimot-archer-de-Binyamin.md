@@ -14,7 +14,7 @@
 
 ## Arrivé à Tsīqəlag
 
-Tsīqəlag est loin de [[Binyamin|Binyāmin]], au midi, du côté des [[Pelishtim|Pəlishtīm]]. Pour y aller, il faut traverser le pays de [[Yehudah|Yəhūdāh]] avec son arc sur le dos, alors que [[Shaʾul-fils-de-Qish|Shāʾūl]] règne encore. Yəřīmōth a fait ce chemin (*1 Chroniques* 12:6 (12:5)).
+[[Tsiqlag|Tsīqəlag]] est loin de [[Binyamin|Binyāmin]], au midi, du côté des [[Pelishtim|Pəlishtīm]]. Pour y aller, il faut traverser le pays de [[Yehudah|Yəhūdāh]] avec son arc sur le dos, alors que [[Shaʾul-fils-de-Qish|Shāʾūl]] règne encore. Yəřīmōth a fait ce chemin (*1 Chroniques* 12:6 (12:5)).
 
 Il est le deuxième des cinq hommes du verset, après [[ʾElʿuzay|ʾÈlʿūzay]]. La Bible connaît d'autres Yəřīmōth, dont un fils de [[Dawid|Dāwid]] (*2 Chroniques* 11:18). L'archer n'a laissé que cette ligne.
 

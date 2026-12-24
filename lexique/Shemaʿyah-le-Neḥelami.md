@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». *Yāh* est une forme courte de **YHWH**. On l'appelle aussi Nèḥĕlāmī, d'après son lieu ou sa famille, qu'on ne connaît pas.
+(*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». *Yāh* est une forme courte de **YHWH**. On l'appelle aussi [[Neḥelami|Nèḥĕlāmī]], d'après son lieu ou sa famille, qu'on ne connaît pas.
 
 ## Une plainte envoyée de Bāvèl
 

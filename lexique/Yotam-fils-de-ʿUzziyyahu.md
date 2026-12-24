@@ -21,7 +21,7 @@ Il doit vivre à l'écart, dans une maison séparée, jusqu'à sa mort. ==Yōth�
 
 À la mort de [[ʿUzziyyahu|ʿUzziyyāhū]], il a vingt-cinq ans. Il règne seize ans à [[Yerushalayim|Yəřūshālayim]]. Sa mère s'appelle [[Yerushaʾ|Yəřūshāʾ]].
 
-Yōthām construit beaucoup. Il refait la porte haute de la maison de **YHWH**. Il travaille à la muraille de l'ʿOfèl, une hauteur de [[Yerushalayim|Yəřūshālayim]]. Il bâtit des villes dans la montagne de [[Yehudah|Yəhūdāh]], et dans les bois des forteresses et des tours (*2 Chroniques* 27:3-4).
+Yōthām construit beaucoup. Il refait la porte haute de la maison de **YHWH**. Il travaille à la muraille de l'[[ʿOfel|ʿOfèl]], une hauteur de [[Yerushalayim|Yəřūshālayim]]. Il bâtit des villes dans la montagne de [[Yehudah|Yəhūdāh]], et dans les bois des forteresses et des tours (*2 Chroniques* 27:3-4).
 
 Il gagne aussi une guerre contre les gens de [[ʿAmmon|ʿAmmōn]]. Pendant trois ans, ils lui versent chaque année cent talents d'argent, dix mille mesures de blé et autant d'orge.
 

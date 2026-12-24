@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*ʾAdřammèlèkh* / אַדְרַמֶּלֶךְ). Le nom veut peut-être dire « Adar est prince », Adar étant un dieu. Un dieu des gens de Səfařwayim s'appelle aussi [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]] : ils brûlaient leurs enfants pour lui (*2 Rois* 17:31).
+(*ʾAdřammèlèkh* / אַדְרַמֶּלֶךְ). Le nom veut peut-être dire « Adar est prince », Adar étant un dieu. Un dieu des gens de [[Sefarwayim|Səfařwayim]] s'appelle aussi [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]] : ils brûlaient leurs enfants pour lui (*2 Rois* 17:31).
 
 ## Il tue son père
 
