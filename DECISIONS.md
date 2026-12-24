@@ -248,7 +248,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - *Igeret ha-Ivrim* — Lettre aux Hébreux
 - *Maḥazeh Yohanan* — Apocalypse
 
-## Les 425 leçons du journal
+## Les 427 leçons du journal
 
 *Dans `SYNCHRONISATION.md`, et portées à l'identique dans les trois dépôts.*
 
@@ -677,6 +677,8 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Ce que ça change pour les voisins
 - Ce que ça change pour les voisins
 - Ce que ça change pour les voisins
+- Pourquoi l'émission ne change pas encore
+- L'ordre
 
 ---
 
