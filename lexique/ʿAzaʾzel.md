@@ -45,4 +45,4 @@ Où le **shém** revient : *Wa-yiqřāʾ* 16, le bouc envoyé au désert.
 
 5799 · עֲזָאזֵל
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie, retrouvé à *Lévitique* 16:8.
+On lit ce nom en *Lévitique* 16:8.
