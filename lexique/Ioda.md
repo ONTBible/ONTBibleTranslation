@@ -12,7 +12,7 @@
 
 Avec Iōda, la liste arrive tout près du retour de [[Bavel|Bāvèl]]. Son père est [[Yoḥanan-fils-de-Resa|Yōḥānān]], son grand-père [[Resa|Rēsa]], et le père de [[Resa|Rēsa]] est [[Zerubbavel|Zəřubbāvèl]] (*Luc* 3:26-27).
 
-Il aurait donc vécu sous les rois de Perse. *Luc* ne donne que son nom.
+Il aurait donc vécu sous les rois de [[Paras|Pāřas]]. *Luc* ne donne que son nom.
 
 ## Voir aussi
 

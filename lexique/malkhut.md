@@ -20,7 +20,7 @@ La frontière n'est pas étanche. Un édit peut courir « *dans toute sa **malk
 
 Regarde la fin du mot. ==Quarante-quatre fois sur quatre-vingt-onze, il porte un possessif== : *sa* **malkhūth**, *ta* **malkhūth**, *leur* **malkhūth**. Et vingt-cinq autres fois, un nom propre le suit : la **malkhūth** d'un tel. Trois emplois sur quatre rattachent donc la chose à une personne.
 
-Le siège le dit aussi. Le roi de Perse est assis « *sur le trône de sa **malkhūth*** » (*kisséʾ malkhūthō* / כִּסֵּא מַלְכוּתוֹ, *Esther* 1:2). Le trône n'est pas la **malkhūth** : il est ==le meuble d'où on l'exerce==.
+Le siège le dit aussi. Le roi de [[Paras|Pāřas]] est assis « *sur le trône de sa **malkhūth*** » (*kisséʾ malkhūthō* / כִּסֵּא מַלְכוּתוֹ, *Esther* 1:2). Le trône n'est pas la **malkhūth** : il est ==le meuble d'où on l'exerce==.
 
 ## Un diadème, et la moitié d'un royaume
 

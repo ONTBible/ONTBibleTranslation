@@ -39,7 +39,7 @@ Sont-ce les mêmes hommes ? *1 Rois* parle aussi de « *fils de [[Maḥol|Mā�
 
 Au désert, les descendants de Zèřaḥ forment l'un des clans de [[Yehudah|Yəhūdāh]] (*Nombres* 26:20). Après le retour de [[Bavel|Bāvèl]], six cent quatre-vingt-dix d'entre eux habitent à [[Yerushalayim|Yəřūshālayim]], avec [[Yeʿuʾel|Yəʿūʾél]] (*1 Chroniques* 9:6).
 
-Un autre, [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], se tient « *à la main du **mèlèkh**, pour toute affaire du peuple* » (*Néhémie* 11:24). Il s'occupe auprès du roi de Perse de ce qui concerne les siens.
+Un autre, [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], se tient « *à la main du **mèlèkh**, pour toute affaire du peuple* » (*Néhémie* 11:24). Il s'occupe auprès du roi de [[Paras|Pāřas]] de ce qui concerne les siens.
 
 ## Voir aussi
 

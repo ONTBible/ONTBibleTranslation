@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Pōřāthāʾ* / פּוֹרָתָא). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
+(*Pōřāthāʾ* / פּוֹרָתָא). C'est un nom de [[Paras|Pāřas]]. On ne sait pas ce qu'il veut dire.
 
 ## Pendu le lendemain
 

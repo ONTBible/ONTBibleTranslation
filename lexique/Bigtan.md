@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Bigthān* / בִּגְתָן). C'est un nom de Perse. Il veut peut-être dire « don de Dieu ». On l'écrit aussi *Bigthānāʾ* (*Esther* 6:2).
+(*Bigthān* / בִּגְתָן). C'est un nom de [[Paras|Pāřas]]. Il veut peut-être dire « don de Dieu ». On l'écrit aussi *Bigthānāʾ* (*Esther* 6:2).
 
 ## Le gardien qui veut tuer
 

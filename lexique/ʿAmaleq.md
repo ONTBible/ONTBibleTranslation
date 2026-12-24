@@ -41,7 +41,7 @@ Et le commandement se ferme sur deux ordres qui paraissent se contredire : « *
 
 Le premier roi, [[Shaʾul-fils-de-Qish|Shāʾūl]], fils de [[Qīsh]], reçoit l'ordre de vouer ʿĂmāléq à la destruction. Il épargne le roi [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] et le meilleur du troupeau (*1 Samuel* 15:9) — et [[Shemuʾel|Shəmūʾél]] lui annonce que la royauté lui est retirée.
 
-Des siècles plus tard, à la cour de Perse, l'ennemi des fils de [[Yehudah|Yəhūdāh]] s'appelle [[Hāmān]], « *l'ʾĂgāgī* » (*Esther* 3:1) ; et celui qui lui tient tête, [[Mordekhai|Mořdŏkhay]], descend de [[Qīsh]] (*Esther* 2:5). ==Le livre ne prononce pas le nom d'ʿĂmāléq.== Il pose seulement, face à face, le nom d'[[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] et la maison de [[Qīsh]]. Les lecteurs anciens ont fait le lien : au premier siècle, Josèphe écrit que [[Hāmān]] était ==amalécite de naissance==.
+Des siècles plus tard, à la cour de [[Paras|Pāřas]], l'ennemi des fils de [[Yehudah|Yəhūdāh]] s'appelle [[Hāmān]], « *l'ʾĂgāgī* » (*Esther* 3:1) ; et celui qui lui tient tête, [[Mordekhai|Mořdŏkhay]], descend de [[Qīsh]] (*Esther* 2:5). ==Le livre ne prononce pas le nom d'ʿĂmāléq.== Il pose seulement, face à face, le nom d'[[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] et la maison de [[Qīsh]]. Les lecteurs anciens ont fait le lien : au premier siècle, Josèphe écrit que [[Hāmān]] était ==amalécite de naissance==.
 
 ## Voir aussi
 

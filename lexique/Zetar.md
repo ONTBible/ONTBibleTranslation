@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Zéthař* / זֵתַר). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
+(*Zéthař* / זֵתַר). C'est un nom de [[Paras|Pāřas]]. On ne sait pas ce qu'il veut dire.
 
 ## L'avant-dernier
 

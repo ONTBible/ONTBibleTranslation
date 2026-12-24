@@ -18,7 +18,7 @@
 
 Řəḥūm est le trente-sixième des chefs du peuple, devant [[Ḥashavnah|Ḥăshavnāh]] (*Néhémie* 10:26 (10:25)).
 
-Les trois autres sont de la même grande période, celle des rois de Perse. [[Reḥum-revenu-avec-Zerubbavel|L'un]] revient de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2). [[Reḥum-fils-de-Bani|Un autre]], un [[Lewi|Léwī]], répare la muraille (*Néhémie* 3:17). [[Reḥum-qui-ecrit-contre-Yerushalayim|Le dernier]] est un officier du **mèlèkh** : il écrit une lettre contre [[Yerushalayim|Yəřūshālayim]] (*Esdras* 4:8). Le chef de l'engagement n'est relié à aucun d'eux.
+Les trois autres sont de la même grande période, celle des rois de [[Paras|Pāřas]]. [[Reḥum-revenu-avec-Zerubbavel|L'un]] revient de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2). [[Reḥum-fils-de-Bani|Un autre]], un [[Lewi|Léwī]], répare la muraille (*Néhémie* 3:17). [[Reḥum-qui-ecrit-contre-Yerushalayim|Le dernier]] est un officier du **mèlèkh** : il écrit une lettre contre [[Yerushalayim|Yəřūshālayim]] (*Esdras* 4:8). Le chef de l'engagement n'est relié à aucun d'eux.
 
 ## Le même nom
 

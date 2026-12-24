@@ -13,7 +13,7 @@
 
 ==C'est un mot fort, et il ne faut pas l'adoucir.== Il paraît quatorze fois. On *kāvash* un pays qu'on prend, et des peuples qu'on a battus (2 Samuel 8:11).
 
-On *kāvash* aussi des gens dont on fait des esclaves, et les **nəvīʾīm** le reprochent durement (Jérémie 34:16). Le roi de Perse emploie ce verbe pour accuser [[Haman|Hāmān]] de forcer la reine (Esther 7:8).
+On *kāvash* aussi des gens dont on fait des esclaves, et les **nəvīʾīm** le reprochent durement (Jérémie 34:16). Le roi de [[Paras|Pāřas]] emploie ce verbe pour accuser [[Haman|Hāmān]] de forcer la reine (Esther 7:8).
 
 ## Dans la phrase de Genèse 1:28
 

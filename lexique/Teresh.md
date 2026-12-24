@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Tèřèsh* / תֶּרֶשׁ). C'est un nom étranger, sans doute de Perse. On ne sait pas ce qu'il veut dire.
+(*Tèřèsh* / תֶּרֶשׁ). C'est un nom étranger, sans doute de [[Paras|Pāřas]]. On ne sait pas ce qu'il veut dire.
 
 ## Deux hommes à la porte
 

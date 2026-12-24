@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Bizzəthāʾ* / בִּזְּתָא). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
+(*Bizzəthāʾ* / בִּזְּתָא). C'est un nom de [[Paras|Pāřas]]. On ne sait pas ce qu'il veut dire.
 
 ## Deuxième de la liste
 

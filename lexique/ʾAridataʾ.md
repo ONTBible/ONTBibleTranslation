@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*ʾĂřīdāthāʾ* / אֲרִידָתָא). C'est un nom de Perse. On ne sait pas ce qu'il veut dire. Un de ses frères porte un nom très proche, [[ʾAriday|ʾĂřiday]].
+(*ʾĂřīdāthāʾ* / אֲרִידָתָא). C'est un nom de [[Paras|Pāřas]]. On ne sait pas ce qu'il veut dire. Un de ses frères porte un nom très proche, [[ʾAriday|ʾĂřiday]].
 
 ## Le sixième fils
 

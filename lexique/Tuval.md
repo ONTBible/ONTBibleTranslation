@@ -11,7 +11,7 @@
 
 (*Tūvāl* / תּוּבָל) est un peuple des montagnes d'Anatolie, dans la Turquie d'aujourd'hui. Les rois assyriens l'appellent *Tabal* et lui font la guerre pendant des siècles, dans les hauteurs du Taurus. En 705 avant notre ère, le roi Sargon II y laisse la vie.
 
-Plus tard, l'historien grec Hérodote connaît des *Tibarènes*, qui paient l'impôt au roi de Perse. C'est sans doute le même nom.
+Plus tard, l'historien grec Hérodote connaît des *Tibarènes*, qui paient l'impôt au roi de [[Paras|Pāřas]]. C'est sans doute le même nom.
 
 ## Deux noms qui marchent ensemble
 

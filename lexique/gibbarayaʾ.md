@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Le mot n'est pas hébreu, il est ==araméen==. C'est la langue des lettres qu'on envoie au roi de Perse dans le livre d'Esdras (4:7). C'est dans cette langue qu'un livre entier a été écrit sur ces êtres, et on en a retrouvé des morceaux dans les grottes de ==Qumrân==.
+Le mot n'est pas hébreu, il est ==araméen==. C'est la langue des lettres qu'on envoie au roi de [[Paras|Pāřas]] dans le livre d'Esdras (4:7). C'est dans cette langue qu'un livre entier a été écrit sur ces êtres, et on en a retrouvé des morceaux dans les grottes de ==Qumrân==.
 
 ==Gibbarayaʾ== (*gibbarayaʾ* / גבריא) est le pluriel araméen de ce que l'hébreu appelle **gibbořīm** : les puissants, ceux qui l'emportent. Le nom du livre, *Sefar Gibbarayaʾ*, vient de là.
 

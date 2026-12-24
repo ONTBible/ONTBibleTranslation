@@ -30,7 +30,7 @@
 
 ## Le surnom de Hāmān
 
-Le nom reparaît dans le livre d'*Esther*, au temps de l'empire de Perse. [[Haman|Hāmān]], l'homme qui veut faire périr tous les [[Yehudah|Yəhūdīm]], y est appelé « *l'ʾĂgāgī* » (*Esther* 3:1).
+Le nom reparaît dans le livre d'*Esther*, au temps de l'empire de [[Paras|Pāřas]]. [[Haman|Hāmān]], l'homme qui veut faire périr tous les [[Yehudah|Yəhūdīm]], y est appelé « *l'ʾĂgāgī* » (*Esther* 3:1).
 
 Ce surnom veut dire « celui d'ʾĂgāg ». [[Haman|Hāmān]] descend-il du **mèlèkh** tué au [[Gilgal|Gilgāl]] ? Le livre ne le dit pas. Mais un lecteur qui connaît l'histoire de [[Shaʾul-fils-de-Qish|Shāʾūl]] reconnaît le nom d'un vieil ennemi.
 

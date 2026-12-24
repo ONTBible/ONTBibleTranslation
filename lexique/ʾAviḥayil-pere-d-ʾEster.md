@@ -16,7 +16,7 @@
 
 ʾĂvīḥayil est déjà mort quand l'histoire commence, et sa femme aussi. Leur fille [[ʾEster|ʾÈstéř]] est orpheline. Son cousin [[Mordekhai|Mořdŏkhay]] l'a prise chez lui comme sa fille (*Esther* 2:7).
 
-On nomme pourtant ʾĂvīḥayil à deux moments importants. Le jour où [[ʾEster|ʾÈstéř]] entre chez le roi, elle est « *fille d'ʾĂvīḥayil* » (*Esther* 2:15). Et quand, devenue **malkāh**, elle écrit à son peuple pour fixer la fête de Fūřīm, elle l'est encore (*Esther* 9:29). ==La reine de Perse porte le nom de son père.==
+On nomme pourtant ʾĂvīḥayil à deux moments importants. Le jour où [[ʾEster|ʾÈstéř]] entre chez le roi, elle est « *fille d'ʾĂvīḥayil* » (*Esther* 2:15). Et quand, devenue **malkāh**, elle écrit à son peuple pour fixer la fête de Fūřīm, elle l'est encore (*Esther* 9:29). ==La reine de [[Paras|Pāřas]] porte le nom de son père.==
 
 ## Voir aussi
 

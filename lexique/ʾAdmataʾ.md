@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*ʾAdmāthāʾ* / אַדְמָתָא). C'est un nom de Perse. Il ressemble à un mot perse qui veut dire « sans entrave », mais ce n'est pas certain.
+(*ʾAdmāthāʾ* / אַדְמָתָא). C'est un nom de [[Paras|Pāřas]]. Il ressemble à un mot perse qui veut dire « sans entrave », mais ce n'est pas certain.
 
 ## Un homme qui voit le roi
 
