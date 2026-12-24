@@ -11,7 +11,7 @@
 
 *Yātsāʾ* (יָצָא) veut dire ==sortir==. Son contraire est *bōʾ*, entrer, venir. Les deux vont ensemble, et le ciel lui-même les emploie : le matin, le soleil ==sort== (Genèse 19:23) ; le soir, il ==entre== (Genèse 15:17).
 
-Quand [[Noaḥ]] lâche le corbeau, l'oiseau ne trouve pas où se poser. Il fait « *sortir et revenir* », *yātsōʾ wā-shōv*, jusqu'à ce que les eaux sèchent (Genèse 8:7).
+Quand [[Noaḥ]] lâche le corbeau, l'oiseau va et vient. Il fait « *sortir et revenir* », *yātsōʾ wā-shōv*, jusqu'à ce que les eaux sèchent (Genèse 8:7).
 
 ## La terre fait sortir
 

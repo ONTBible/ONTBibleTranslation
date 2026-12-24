@@ -27,7 +27,7 @@ L'hébreu fait entendre cette parenté, *ʾādām* et *ʾădāmāh*. L'origine d
 
 Et elle répond. « *Quand tu serviras* l'**ʾădāmāh**, *elle ne te donnera plus sa force* » (4:12). ==Le sol n'est pas un décor.== Il boit, il laisse monter le cri, puis il se refuse.
 
-Après les eaux, **YHWH** se tourne vers elle : « *Je ne recommencerai plus à* qallél l'**ʾădāmāh** *à cause de* l'**ʾĀdām** » (8:21). *Qallél*, c'est alléger, retirer du poids. Elle retrouve un peu de paix.
+Après les eaux, **YHWH** parle dans son **lév**, et c'est d'elle qu'il parle : « *Je ne recommencerai plus à* qallél l'**ʾădāmāh** *à cause de* l'**ʾĀdām** » (8:21). *Qallél*, c'est alléger, retirer du poids. Elle retrouve un peu de paix.
 
 ## Elle et l'ʾèřèts
 

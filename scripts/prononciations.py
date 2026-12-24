@@ -181,8 +181,9 @@ def read_stresses():
 
 
 # *Tūval-Qayin* : le témoin dit *TOU-val* devant Qayin (Genèse 4:22), et une forme
-# verbale aux mêmes lettres brouille le compte.
-SETTLED = {"תּוּבַל": 1}
+# verbale aux mêmes lettres brouille le compte. *Shāḥath* : le témoin n'écrit ces
+# points que pour « la fosse » en fin de phrase (SHA-ḥath), jamais pour le verbe.
+SETTLED = {"תּוּבַל": 1, "שָׁחַת": 0}
 
 
 def stress_of(word, stresses):
