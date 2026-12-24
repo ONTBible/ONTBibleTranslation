@@ -13,7 +13,7 @@
 
 ## La montagne vendue
 
-Shèmèř possède une montagne. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** d'Yisřāʾél, la lui achète pour deux *kikkāř* d'argent, plus de soixante kilos. Il y bâtit une ville.
+Shèmèř possède une montagne. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** de Yisřāʾél, la lui achète pour deux *kikkāř* d'argent, plus de soixante kilos. Il y bâtit une ville.
 
 Il aurait pu lui donner son propre nom. Il prend celui du vendeur : « *d'après le **shém** de Shèmèř, le maître de la montagne* », il l'appelle Shoməřōn (*1 Rois* 16:24). Ce sera la capitale du pays.
 

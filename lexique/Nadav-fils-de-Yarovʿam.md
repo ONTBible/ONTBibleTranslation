@@ -12,7 +12,7 @@
 
 ## Deux ans de règne
 
-[[Yarovʿam|Yāřovʿām]] meurt après vingt-deux ans sur le trône. Nādāv, son fils, devient **mèlèkh** d'Yisřāʾél (*1 Rois* 14:20). Il règne deux ans et continue comme son père : les veaux d'or restent en place.
+[[Yarovʿam|Yāřovʿām]] meurt après vingt-deux ans sur le trône. Nādāv, son fils, devient **mèlèkh** de Yisřāʾél (*1 Rois* 14:20). Il règne deux ans et continue comme son père : les veaux d'or restent en place.
 
 ## Tué par un des siens
 
@@ -20,7 +20,7 @@ Nādāv part en guerre. Avec toute son armée, il encercle Gibbəthōn, une vill
 
 Baʿshāʾ prend sa place. Aussitôt, il fait tuer toute la famille de Yāřovʿām : « *il ne laissa personne qui respire* » (*1 Rois* 15:29). Le **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] l'avait annoncé à la femme de Yāřovʿām, le jour où elle était venue pour son enfant malade.
 
-La lignée de Yāřovʿām s'arrête donc à son fils. Quant à Gibbəthōn, une autre armée d'Yisřāʾél campera devant ses murs bien des années plus tard (*1 Rois* 16:15).
+La lignée de Yāřovʿām s'arrête donc à son fils. Quant à Gibbəthōn, une autre armée de Yisřāʾél campera devant ses murs bien des années plus tard (*1 Rois* 16:15).
 
 ## Voir aussi
 

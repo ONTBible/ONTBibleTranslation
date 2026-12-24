@@ -20,7 +20,7 @@ Dans la Bible hébraïque, c'est ==une marche==, une terre de frontière qu'on d
 
 ### La lumière sur le cercle des gōyim
 
-Un seul verset fait de ce district autre chose qu'une frontière, et il est d'[[Yeshaʿyahu|Yəshaʿyāhū]]. Après les déportations, il dit de cette terre humiliée : ==« le peuple qui marchait dans les ténèbres a vu une grande lumière »== (*Ésaïe* 8:23 – 9:1 (9:1-2)). *Matthieu* 4:13-16 cite ce verset quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quitte [[Natsrat|Nātsəřath]] pour habiter [[Kefar-Naḥum|Kəfař-Naḥūm]], ==au bord du lac, sur la terre de Zəvulūn et de Naftālī==. Le récit dit lui-même qu'il s'y installe pour que ce verset s'accomplisse.
+Un seul verset fait de ce district autre chose qu'une frontière, et il est d'[[Yeshaʿyahu|Yəshaʿyāhū]]. Après les déportations, il dit de cette terre humiliée : ==« le peuple qui marchait dans les ténèbres a vu une grande lumière »== (*Ésaïe* 8:23 – 9:1 (9:1-2)). *Matthieu* 4:13-16 cite ce verset quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quitte [[Natsrat|Nātsəřath]] pour habiter [[Kefar-Naḥum|Kəfař-Naḥūm]], ==au bord du lac, sur la terre de Zəvūlun et de Naftālī==. Le récit dit lui-même qu'il s'y installe pour que ce verset s'accomplisse.
 
 Le Gālīl devient alors ==le pays des Bəsōřōth==. C'est là que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] grandit, appelle des pêcheurs sur la rive, et fait la plupart de ce qu'elles racontent. À [[Yerushalayim|Yəřūshālayim]], on le sait, et on le dit sans bienveillance. Quand [[Naqdīmōn]] demande qu'on l'écoute avant de le juger, on lui répond : « examine, et vois : ==du Gālīl, il ne se lève pas de **nāvīʾ**== » (*Jean* 7:52).
 

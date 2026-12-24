@@ -22,9 +22,9 @@ Il a quatre fils et une fille, [[Seraḥ|Sèřaḥ]] (*Genèse* 46:17). Les list
 
 Tout ce qu'on dit d'ʾĀshéř parle de bonne nourriture. Son père annonce que « *son pain est gras* » et qu'il fournira des plats dignes d'un **mèlèkh** (*Genèse* 49:20). Moshèh souhaite « *qu'il trempe son pied dans l'huile* » (*Deutéronome* 33:24).
 
-Sa part de pays répond à ces mots. C'est la plaine le long de la mer, du Kařmèl jusque vers Tsīdōn et Tsoř, avec vingt-deux villes (*Josué* 19:24-31). Les collines y portent des oliviers.
+Sa part de pays répond à ces mots. C'est la plaine le long de la mer, du Kařmèl jusque vers Tsīdon et Tsoř, avec vingt-deux villes (*Josué* 19:24-31). Les collines y portent des oliviers.
 
-Mais les grands ports restent aux mains de leurs habitants. ʾĀshéř ne prend ni ʿAkkō ni Tsīdōn. Le texte dit même qu'il s'installe « *au milieu* » des gens de Kənaʿan, et non l'inverse (*Juges* 1:31-32).
+Mais les grands ports restent aux mains de leurs habitants. ʾĀshéř ne prend ni ʿAkkō ni Tsīdon. Le texte dit même qu'il s'installe « *au milieu* » des gens de Kənaʿan, et non l'inverse (*Juges* 1:31-32).
 
 ## Resté au bord de la mer
 

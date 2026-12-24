@@ -20,7 +20,7 @@ L'**ʾèřèts** est ==le domaine== : on l'habite, on la reçoit, on en est chas
 
 L'**ʾădāmāh** est ==le sol== : on la travaille, on en est tiré, on y retourne. Elle peut être frappée de dysfonctionnement.
 
-Le **tévél** est ==l'étendue habitée==, et on n'en fait ==rien==. C'est la troisième ligne qui décide, et il faut s'y arrêter : les deux premiers mots nomment des choses qu'on manipule, celui-ci nomme ==l'étendue en tant qu'elle porte des vivants==. Ôte les vivants, et le mot devient un reproche : le roi de [[Bāvèl]] est celui qui « *a fait du **tévél** un désert, et rasé ses villes* » (*Ésaïe* 14:17).
+Le **tévél** est ==l'étendue habitée==, et on n'en fait ==rien==. C'est le troisième mot qui décide, et il faut s'y arrêter : les deux premiers nomment des choses qu'on manipule, celui-ci nomme ==l'étendue en tant qu'elle porte des vivants==. Ôte les vivants, et le mot devient un reproche : le roi de [[Bāvèl]] est celui qui « *a fait du **tévél** un désert, et rasé ses villes* » (*Ésaïe* 14:17).
 
 ## Trois choses que le texte montre
 

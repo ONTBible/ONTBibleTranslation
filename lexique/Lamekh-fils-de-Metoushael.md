@@ -18,8 +18,8 @@ Il est le premier dont le texte dise qu'il prend ==deux **ʾishshāh**== (*Genè
 
 Et la suite parle. Le premier chant du corpus, l'**ʾĀdām** l'avait dit devant son **ʾishshāh** : os de mes os (*Genèse* 2:23). Celui-ci aussi s'adresse à des **ʾishshāh**, et voici ce qu'il chante (*Genèse* 4:23-24) :
 
-> « *J'ai tué un **ʾīsh** pour ma blessure, un enfant pour ma meurtrissure.
-> Si [[Qayin]] est vengé sept fois, ==Lèmèkh== le sera soixante-dix-sept fois.* »
+> « *J'ai tué un **ʾīsh** pour ma blessure, un enfant pour ma meurtrissure.* »
+> « *Si [[Qayin]] est vengé sept fois, ==Lèmèkh== le sera soixante-dix-sept fois.* »
 
 Il faut mesurer ce qu'il fait là. **YHWH** avait posé un signe sur son ancêtre — une ==protection==, pour que celui qui le trouverait ne le frappe pas, et la vengeance septuple en était la garantie (*Genèse* 4:15). C'était un acte de **YHWH**, reçu par un banni qui n'avait rien demandé.
 
@@ -60,4 +60,4 @@ Une autre personne le porte.
 
 — · לֶמֶךְ
 
-Le texte hébreu donne un seul numéro au nom, 3929, et deux personnes le portent dans la même *Bə-řéʾshīth*. Aucune des deux fiches ne le prend : toucher le nom de l'une ouvrirait la fiche de l'autre.
+Les dictionnaires donnent un seul numéro à ce nom, 3929, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.

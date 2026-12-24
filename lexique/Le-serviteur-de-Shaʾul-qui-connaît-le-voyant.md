@@ -16,7 +16,7 @@ Shāʾūl, lui, ne parle pas de cet homme comme de quelqu'un qu'il connaît. Il 
 
 Le serviteur a encore une réponse : « *Il se trouve dans ma main un quart de shèqèl d'argent. Je le donnerai à l'homme d'**ʾĔlohīm**, et il nous dira notre chemin* » (*1 Samuel* 9:8). Le shèqèl est un poids. Un quart, c'est à peu près trois grammes. Il propose de le donner lui-même, pour les ânesses de son maître.
 
-« *Ta parole est **tōv**, viens, allons-y* », dit Shāʾūl (*1 Samuel* 9:10). Tōv : elle convient, elle est juste ce qu'il faut. ==Sans ce serviteur, Shāʾūl rentrait chez lui.== Or l'homme de la ville est [[Shemuʾel|Shəmūʾél]], et **YHWH** lui a annoncé la veille qu'il lui enverrait celui qu'il doit oindre comme chef d'Yisřāʾél (*1 Samuel* 9:15-16).
+« *Ta parole est **tōv**, viens, allons-y* », dit Shāʾūl (*1 Samuel* 9:10). Tōv : elle convient, elle est juste ce qu'il faut. ==Sans ce serviteur, Shāʾūl rentrait chez lui.== Or l'homme de la ville est [[Shemuʾel|Shəmūʾél]], et **YHWH** lui a annoncé la veille qu'il lui enverrait celui qu'il doit oindre comme chef de Yisřāʾél (*1 Samuel* 9:15-16).
 
 ## À la place d'honneur
 

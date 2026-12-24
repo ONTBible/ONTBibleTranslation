@@ -17,7 +17,7 @@
 
 ʿIqqésh est connu par son fils [[ʿIraʾ-fils-d-ʿIqqesh|ʿĪřāʾ]], un des combattants d'élite de [[Dawid|Dāwid]]. Deux listes le nomment ainsi : « *ʿĪřāʾ, fils d'ʿIqqésh, le Təqōʿī* » (*2 Samuel* 23:26 ; *1 Chroniques* 11:28).
 
-Təqōʿī veut dire « de Təqōaʿ », une petite ville de Yəhūdāh, au midi de Béth-Lèḥèm. C'est de là que Yōʾāv fit venir une femme sage pour parler à Dāwid (*2 Samuel* 14:2). C'est aussi le pays du **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], qui parla plus tard au nom de **YHWH** (*Amos* 1:1).
+Təqōʿī veut dire « de Təqōaʿ », une petite ville de Yəhūdāh, au midi de Béth Lèḥèm. C'est de là que Yōʾāv fit venir une femme sage pour parler à Dāwid (*2 Samuel* 14:2). C'est aussi le pays du **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], qui parla plus tard au nom de **YHWH** (*Amos* 1:1).
 
 ## Le sixième mois
 

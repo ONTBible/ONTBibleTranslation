@@ -9,12 +9,9 @@
 
 ## Ce que le mot dit
 
-Il y a voir, et il y a ==tenir son regard sur quelque chose jusqu'à ce que la
-chose s'ouvre==.
+Il y a voir, et il y a ==tenir son regard sur quelque chose jusqu'à ce que la chose s'ouvre==.
 
-Nous connaissons la différence sans la nommer. On peut regarder un visage et
-n'en rien savoir ; on peut le regarder autrement, et y lire ce qu'il ne dit pas.
-Ce n'est pas une question d'acuité — c'est ==une autre façon de regarder==.
+Nous connaissons la différence sans la nommer. On peut regarder un visage et n'en rien savoir ; on peut le regarder autrement, et y lire ce qu'il ne dit pas. Ce n'est pas une question d'acuité — c'est ==une autre façon de regarder==.
 
 L'hébreu a deux mots là où le français n'en a qu'un.
 
@@ -26,7 +23,7 @@ Il peut encore servir pour un choix qui demande du discernement : Yithřō dit �
 
 À la fin de la vie de Dāwid, le chroniqueur renvoie à ses sources, et il donne à chacun son titre : « *les paroles de Shəmūʾél le **řoʾèh**, les paroles de Nāthān le **nāvīʾ**, les paroles de Gād le **ḥozèh*** » (*1 Chroniques* 29:29).
 
-Les trois mots y sont, côte à côte, et le texte ne dit pas ce qui les sépare. Un même homme peut en porter deux : Gād est « *le **nāvīʾ**, le **ḥozèh** de Dāwid* » (*2 Samuel* 24:11). Et ʿĀmōs, qu'un prêtre veut chasser, se fait appeler **ḥozèh** (*Amos* 7:12).
+Les trois mots y sont, côte à côte, et le texte ne dit pas ce qui les sépare. Un même homme peut en porter deux : Gād est « *le **nāvīʾ**, le **ḥozèh** de Dāwid* » (*2 Samuel* 24:11). Et ʿĀmōs est appelé **ḥozèh** par le prêtre qui veut le chasser (*Amos* 7:12).
 
 ## Ce qui le sépare du řoʾèh
 
@@ -41,19 +38,9 @@ Même alors, l'un n'est pas au-dessus de l'autre. Ce serait ==une autre profonde
 
 ## Ce que le grec a fait des trois mots
 
-La Septante commence le travail sans l'achever. Le **nāvīʾ** y devient presque
-toujours *profētēs*, ==celui qui parle devant==. Mais pour le **řoʾèh** elle
-garde souvent un mot de regard, *blepōn*, « celui qui voit », et pour le
-**ḥozèh** elle hésite entre *profētēs* et *horōn*, qui voit encore.
-C'est le grec de la *Bəřīth Ḥădāshāh* qui achève : il n'a plus que *profētēs*
-pour **ḥozèh**, **řoʾèh** et **nāvīʾ**.
+La Septante commence le travail sans l'achever. Le **nāvīʾ** y devient presque toujours *profētēs*, ==celui qui parle devant==. Mais pour le **řoʾèh** elle garde souvent un mot de regard, *blepōn*, « celui qui voit », et pour le **ḥozèh** elle hésite entre *profētēs* et *horōn*, qui voit encore. C'est le grec de la *Bəřīth Ḥădāshāh* qui achève : il n'a plus que *profētēs* pour **ḥozèh**, **řoʾèh** et **nāvīʾ**.
 
-Regarde ce que ce mot unique retient : ==une fonction de porte-voix==. Quelqu'un
-qui transmet un message.
-Et regarde ce qu'il perd : ==la différence des regards==. Après cette
-traduction, on ne peut plus dire, en lisant un texte, si l'on parle d'une
-identité, d'une vision ordinaire, ou d'une contemplation de ce qui est voilé.
-Les trois portent le même habit.
+Regarde ce que ce mot unique retient : ==une fonction de porte-voix==. Quelqu'un qui transmet un message. Et regarde ce qu'il perd : ==la différence des regards==. Après cette traduction, on ne peut plus dire, en lisant un texte, si l'on parle d'une identité, d'une vision ordinaire, ou d'une contemplation de ce qui est voilé. Les trois portent le même habit.
 
 > C'est le cas où la perte se mesure le mieux : ==trois mots entrent, un seul
 > sort==, et rien dans le mot qui sort ne dit qu'il en a avalé deux.

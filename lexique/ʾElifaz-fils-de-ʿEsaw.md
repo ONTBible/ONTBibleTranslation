@@ -22,7 +22,7 @@ Il naît d'ʿĀdāh, fille d'ʾÉlōn le Ḥittī, l'une des **nāshīm** que [[
 
 Quelques versets plus loin, la même liste revient sous un autre titre. Ce ne sont plus des fils, ce sont des *ʾallufīm*, ==des chefs de clan== : *ʾallūf Témān, ʾallūf ʾOmař, ʾallūf Tsəfō, ʾallūf Qənaz* — puis Qořaḥ, Gaʿtām et ʿĂmāléq. « *Voici les chefs d'ʾĔlīfaz dans l'**ʾèřèts** d'[[ʾĔdōm]]* » (36:15-16).
 
-==Le nom d'un fils est devenu le nom d'une maison.== Et la liste des chefs compte un nom que celle des fils n'avait pas, Qořaḥ. Le même nom est ailleurs celui d'un fils d'ʿÉsāw et d'ʾOholīvāmāh (36:5, 14, 18) ; le texte ne l'explique pas. Les *Chroniques* reprennent la généalogie, écrivent Tsəfī pour Tsəfō, et rangent Timnāʿ elle-même parmi les fils (*1 Chroniques* 1:36).
+==Le nom d'un fils est devenu le nom d'une maison.== Et la liste des chefs compte un nom que celle des fils n'avait pas, Qořaḥ. Le même nom est ailleurs celui d'un fils d'ʿÉsāw et d'ʾOhŏlīvāmāh (36:5, 14, 18) ; le texte ne l'explique pas. Les *Chroniques* reprennent la généalogie, écrivent Tsəfī pour Tsəfō, et rangent Timnāʿ elle-même parmi les fils (*1 Chroniques* 1:36).
 
 Témān, l'aîné, donne aussi son nom à une contrée d'ʾĔdōm. [[Yirmeyahu|Yiřməyāhū]] la nomme pour sa réputation : « *N'y a-t-il plus de **ḥokhmāh** en Témān ?* » (*Jérémie* 49:7).
 

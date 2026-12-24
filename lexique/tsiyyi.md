@@ -72,4 +72,4 @@ tsiyyi · tsiyyim · le-tsiyyim
 
 6728 · צִיִּי
 
-Le témoin ne porte que le pluriel : *tsiyyīm* quatre fois, *lə-tsiyyīm* deux fois. Le singulier צִיִּי est la forme du dictionnaire, ==dérivée et non attestée== — le précédent est celui de **ḥuqqāh**. Le navire *tsī* porte un autre numéro, 6716, et n'appartient pas à cette fiche.
+Le texte hébreu n'emploie que le pluriel : *tsiyyīm* quatre fois, *lə-tsiyyīm* deux fois. Le singulier צִיִּי est la forme du dictionnaire. Aucun verset ne l'écrit. *Tsī*, le navire, est un autre mot (6716).

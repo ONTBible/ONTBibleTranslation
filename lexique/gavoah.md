@@ -40,7 +40,7 @@ Shəmūʾél vient chez Yishay désigner un roi. Il voit entrer le fils aîné, 
 
 C'est *1 Samuel* 16:7. Le lecteur sait pourquoi l'avertissement tombe là. Le roi qu'il faut remplacer, Shāʾūl, était entré dans le récit par ce même mot : « *plus haut que tout le peuple, depuis l'épaule* » (*1 Samuel* 9:2).
 
-On avait choisi une fois à la taille. ==La hauteur disait vrai : Shāʾūl était grand. Elle ne disait rien de son lév.==
+On avait choisi une fois à la taille. ==La hauteur disait vrai : Shāʾūl était grand. Elle ne disait rien de son **lév**.==
 
 ## Vu de plus haut
 

@@ -16,7 +16,7 @@
 
 Tāvəʾél est le troisième nom d'une lettre envoyée au **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]. Les deux premiers sont [[Bishlam|Bishlām]] et [[Mitredat-qui-ecrit-à-ʾArtaḥshastaʾ|Mithřədāth]]. Après lui, le verset dit seulement « *et le reste de ses compagnons* » (*Esdras* 4:7).
 
-C'est l'époque où l'on reconstruit Yəřūshālayim, et où les voisins s'en plaignent au roi de Pāřās. On n'a pas le texte de cette lettre-ci.
+C'est l'époque où l'on reconstruit Yəřūshālayim, et où les voisins s'en plaignent au roi de Pāřas. On n'a pas le texte de cette lettre-ci.
 
 ## D'où nous le savons
 

@@ -14,21 +14,21 @@
 
 ## Une question qui trouble la ville
 
-Hērōdēs est **mèlèkh**, roi, de Yəhūdāh. Rōmē domine le pays, et il règne avec son accord. C'est sous son règne que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] naît à Béth-Lèḥèm.
+Hērōdēs est **mèlèkh**, roi, de Yəhūdāh. Rōmē domine le pays, et il règne avec son accord. C'est sous son règne que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] naît à Béth Lèḥèm.
 
 Des *magoi*, des savants qui observent les étoiles, arrivent de l'orient à Yəřūshālayim. Ils demandent : « *Où est le roi des Yəhūdīm qui vient de naître ?* » (*Matthieu* 2:2). Ils ont vu son étoile. Hērōdēs est troublé, et toute la ville avec lui.
 
-Il réunit les chefs des **kohănīm** et les scribes. Où l'Oint doit-il naître ? À Béth-Lèḥèm, répondent-ils, car un **nāvīʾ** l'a écrit.
+Il réunit les chefs des **kohănīm** et les scribes. Où l'Oint doit-il naître ? À Béth Lèḥèm, répondent-ils, car un **nāvīʾ** l'a écrit.
 
 ## Convoqués en secret
 
-Hērōdēs fait venir les *magoi* sans que cela se sache. Il leur demande à quel moment exact l'étoile est apparue. Puis il les envoie à Béth-Lèḥèm chercher l'enfant : « *Quand vous l'aurez trouvé, prévenez-moi, pour que moi aussi j'aille me prosterner devant lui* » (*Matthieu* 2:8).
+Hērōdēs fait venir les *magoi* sans que cela se sache. Il leur demande à quel moment exact l'étoile est apparue. Puis il les envoie à Béth Lèḥèm chercher l'enfant : « *Quand vous l'aurez trouvé, prévenez-moi, pour que moi aussi j'aille me prosterner devant lui* » (*Matthieu* 2:8).
 
 Ils trouvent l'enfant et lui offrent de l'or, de l'encens et de la myrrhe. Mais un rêve les avertit de ne pas repasser chez Hērōdēs. Ils rentrent chez eux par un autre chemin.
 
-## Les enfants de Béth-Lèḥèm
+## Les enfants de Béth Lèḥèm
 
-Hērōdēs comprend que les *magoi* se sont joués de lui. Il entre dans une grande colère. ==Il fait tuer tous les garçons de deux ans et moins, à Béth-Lèḥèm et dans les environs== (*Matthieu* 2:16). L'âge est calculé sur le moment où l'étoile est apparue.
+Hērōdēs comprend que les *magoi* se sont joués de lui. Il entre dans une grande colère. ==Il fait tuer tous les garçons de deux ans et moins, à Béth Lèḥèm et dans les environs== (*Matthieu* 2:16). L'âge est calculé sur le moment où l'étoile est apparue.
 
 L'enfant qu'il visait n'est plus là. [[Yosef-epoux-de-Miryam|Yōséf]], averti en rêve, l'a emmené de nuit en Mitsřayim. Ils y restent jusqu'à la mort de Hērōdēs. Son fils [[Arkhelaos]] règne alors à sa place en Yəhūdāh (*Matthieu* 2:22).
 

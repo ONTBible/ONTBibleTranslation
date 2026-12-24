@@ -8,7 +8,7 @@ La ville de ʿAy est petite. Les hommes d'[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾ
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] revient. De nuit, il a caché des hommes derrière la ville. Au matin, le roi voit l'armée en face de lui. Il se dépêche et sort se battre avec tout son peuple. « *Mais lui ne savait pas qu'il y avait une embuscade contre lui derrière la ville* » (*Josué* 8:14).
 
-L'armée d'Yisřāʾél fait semblant de fuir vers le désert. Tous les hommes de ʿAy courent après elle. ==Ils laissent la ville ouverte derrière eux== (*Josué* 8:17). Ceux qui étaient cachés y entrent et y mettent le feu. Les hommes de ʿAy se retournent et voient la fumée. Ils sont pris entre deux troupes.
+L'armée de Yisřāʾél fait semblant de fuir vers le désert. Tous les hommes de ʿAy courent après elle. ==Ils laissent la ville ouverte derrière eux== (*Josué* 8:17). Ceux qui étaient cachés y entrent et y mettent le feu. Les hommes de ʿAy se retournent et voient la fumée. Ils sont pris entre deux troupes.
 
 ## Un tas de pierres
 

@@ -19,7 +19,7 @@ Les deux frères ont alors trop de bêtes. La terre « *ne pouvait pas les port
 
 ## Chef à son tour
 
-Là-bas, il devient l'un des chefs d'ʾÈdōm, comme [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] et [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]] (*Genèse* 36:18). *1 Chroniques* 1:35 redit son nom. On ne lui connaît ni enfant ni aventure.
+Là-bas, il devient l'un des chefs d'ʾĔdōm, comme [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] et [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]] (*Genèse* 36:18). *1 Chroniques* 1:35 redit son nom. On ne lui connaît ni enfant ni aventure.
 
 ## Voir aussi
 

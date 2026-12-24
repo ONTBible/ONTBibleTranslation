@@ -25,7 +25,7 @@ Le nom dit *voyez* ; la raison dit ==**YHWH** a vu==. Le regard qu'elle attend d
 
 ==La citerne.== À [[Dotan|Dothān]], quand les frères veulent tuer Yōséf, c'est lui qui dit : pas de sang, jetez-le dans cette citerne — ==avec l'idée de revenir le sortir==. Il revient : la citerne est vide. Il déchire ses vêtements : « *l'enfant n'est plus ; et moi, où vais-je, moi ?* » (*ha-yèlèd ʾénènnū, wa-ʾănī ʾānāh ʾănī-vāʾ*, *Genèse* 37:29-30). Des années plus tard, en [[Mitsřayim]], quand le malheur tombe sur les frères, il le leur rappelle : « *ne vous avais-je pas dit : ne faites pas de **ḥātāʾ** contre l'enfant ? Et vous n'avez pas écouté* » (*Genèse* 42:22).
 
-==La garantie refusée.== Pour que son père laisse partir [[Binyamin-fils-de-Yaʿaqov|Binyāmīn]], il offre ses deux propres fils : « *tu les feras mourir si je ne te le ramène pas* » (42:37). Le père refuse. Quelques versets plus loin, il accepte la garantie de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
+==La garantie refusée.== Pour que son père laisse partir [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], il offre ses deux propres fils : « *tu les feras mourir si je ne te le ramène pas* » (42:37). Le père refuse. Quelques versets plus loin, il accepte la garantie de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
 
 ## Ce que son père dit de lui
 

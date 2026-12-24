@@ -16,7 +16,7 @@
 
 Yaʿăqān est le troisième fils d'[[ʾEtser|ʾÉtsèř]], un des chefs qui vivaient au pays de Séʿīř avant les fils d'[[ʾEdom|ʿÉsāw]] (*1 Chroniques* 1:42).
 
-Bien plus tard, le peuple d'Yisřāʾél traverse le désert après sa sortie de Mitsřayim. Une de ses étapes s'appelle *Bəné Yaʿăqān*, « les fils de Yaʿăqān » (*Nombres* 33:31). Il y avait là des puits (*Deutéronome* 10:6). C'est peut-être le lieu de sa famille. Le texte ne le dit pas.
+Bien plus tard, le peuple de Yisřāʾél traverse le désert après sa sortie de Mitsřayim. Une de ses étapes s'appelle *Bəné Yaʿăqān*, « les fils de Yaʿăqān » (*Nombres* 33:31). Il y avait là des puits (*Deutéronome* 10:6). C'est peut-être le lieu de sa famille. Le texte ne le dit pas.
 
 ## Voir aussi
 

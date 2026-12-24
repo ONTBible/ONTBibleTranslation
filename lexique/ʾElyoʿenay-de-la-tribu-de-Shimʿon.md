@@ -15,7 +15,7 @@
 
 ʾÈlyōʿénay ouvre une ligne de sept noms, dans la liste des chefs de la tribu de Shimʿōn (*1 Chroniques* 4:36). Ces hommes vivent de leurs troupeaux, dans le midi du pays.
 
-Leurs familles « *se sont étendus en grand nombre* » (*1 Chroniques* 4:38). Il faut nourrir plus de bêtes. ʾÈlyōʿénay et les autres chefs partent donc chercher de nouvelles terres, au temps du **mèlèkh** Ḥizqiyyāhū.
+Leurs familles « *se sont étendues en grand nombre* » (*1 Chroniques* 4:38). Il faut nourrir plus de bêtes. ʾÈlyōʿénay et les autres chefs partent donc chercher de nouvelles terres, au temps du **mèlèkh** Ḥizqiyyāhū.
 
 ## Le même nom
 

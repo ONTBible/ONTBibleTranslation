@@ -14,7 +14,7 @@
 
 À Yəřūshālayim, on choisit sept hommes pour que les veuves ne soient plus oubliées à la distribution de nourriture. Stefanos est nommé en tête, « *un homme plein d'**ʾĕmūnāh** et de **Řūaḥ ha-Qodèsh*** » (*Actes* 6:5). L'**ʾĕmūnāh**, c'est tenir ferme en s'appuyant sur un autre.
 
-Il fait de grands signes parmi le peuple. Des hommes d'une synagogue discutent avec lui, mais ils ne peuvent pas tenir tête à sa sagesse. Ils poussent alors des gens à l'accuser : il aurait parlé contre Mosheh, contre le sanctuaire et contre la *tōřāh*. On le traîne devant le grand conseil.
+Il fait de grands signes parmi le peuple. Des hommes d'une synagogue discutent avec lui, mais ils ne peuvent pas tenir tête à sa sagesse. Ils poussent alors des gens à l'accuser : il aurait parlé contre Moshèh, contre le sanctuaire et contre la *tōřāh*. On le traîne devant le grand conseil.
 
 ## Son visage, puis les pierres
 

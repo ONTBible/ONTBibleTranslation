@@ -18,7 +18,7 @@
 
 Məshullām est le père de [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], un homme de Binyāmin installé à Yəřūshālayim. Ici, il est fils de [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] (*1 Chroniques* 9:7).
 
-Le livre de Néhémie donne lui aussi un [[Salluʾ-descendant-de-Yoʿed|Salluʾ, fils de Məshullām]], dans la même tribu et la même ville. Mais les ancêtres d'avant ne sont pas les mêmes : là, Məshullām est fils de Yōʿéd (*Néhémie* 11:7). Une des listes a peut-être sauté des noms. Il se peut aussi que ce soient deux familles.
+Le livre de Néhémie donne lui aussi un [[Salluʾ-descendant-de-Yoʿed|Sallūʾ, fils de Məshullām]], dans la même tribu et la même ville. Mais les ancêtres d'avant ne sont pas les mêmes : là, Məshullām est fils de Yōʿéd (*Néhémie* 11:7). Une des listes a peut-être sauté des noms. Il se peut aussi que ce soient deux familles.
 
 ## Voir aussi
 

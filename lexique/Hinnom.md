@@ -16,7 +16,7 @@ Le grec en a fait *geenna* — d'où le français « géhenne ».
 
 ## Ce que le corpus en fait
 
-Un ravin profond qui ==enveloppe la ville par l'occident et par le midi==, avant de rejoindre le Qidron. Au-dessus, les murs ; dans ses flancs, des tombes creusées dans le roc. C'est là, à l'endroit qu'on appelle aujourd'hui Ketef Hinnom, qu'on a retrouvé deux petits rouleaux d'argent gravés vers l'an 600, avec les mots de *Nombres* 6:24-26 : « *que* **YHWH** *te dote et te garde* ».
+Un ravin profond qui ==enveloppe la ville par l'occident et par le midi==, avant de rejoindre le Qidřōn. Au-dessus, les murs ; dans ses flancs, des tombes creusées dans le roc. C'est là, à l'endroit qu'on appelle aujourd'hui Ketef Hinnom, qu'on a retrouvé deux petits rouleaux d'argent gravés vers l'an 600, avec les mots de *Nombres* 6:24-26 : « *que* **YHWH** *te dote et te garde* ».
 
 C'est d'abord ==une frontière==. Celle de [[Yehudah|Yəhūdāh]] et de [[Binyāmīn]] passe au fond de la vallée, « *jusqu'à l'épaule du* [[Yevousi|Yəvūsī]], *au midi — c'est* [[Yerushalayim|Yəřūshālayim]] » (*Josué* 15:8). Au retour d'exil, [[Yehudah|Yəhūdāh]] s'établit encore « de Bəʾéř-Shèvaʿ jusqu'à la vallée de Hinnom » (*Néhémie* 11:30).
 

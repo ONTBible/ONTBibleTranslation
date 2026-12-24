@@ -16,7 +16,7 @@
 
 Son nom sert à présenter son fils, [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]. Le **mèlèkh** Yəhōshāfāt vient d'installer un tribunal à Yəřūshālayim. Il confie à Zəvadyāhū, « *fils de Yishmāʿéʾl* », les affaires qui touchent le **mèlèkh** (*2 Chroniques* 19:11).
 
-La famille compte donc à [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Mais on ne sait rien d'autre de ce père. Il porte le même nom que le premier fils d'ʾAvřāhām, celui que Hāgār a mis au monde (*Genèse* 16:15).
+La famille compte donc à [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Mais on ne sait rien d'autre de ce père. Il porte le même nom que le premier fils d'ʾAvřāhām, celui que Hāgāř a mis au monde (*Genèse* 16:15).
 
 ## Voir aussi
 

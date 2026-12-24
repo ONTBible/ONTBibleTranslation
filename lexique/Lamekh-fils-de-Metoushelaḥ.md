@@ -54,4 +54,4 @@ Une autre personne le porte.
 
 — · לֶמֶךְ
 
-Le texte hébreu donne un seul numéro au nom, 3929, et deux personnes le portent dans la même *Bə-řéʾshīth*. Aucune des deux fiches ne le prend : toucher le nom de l'une ouvrirait la fiche de l'autre.
+Les dictionnaires donnent un seul numéro à ce nom, 3929, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.

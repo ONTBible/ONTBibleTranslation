@@ -15,7 +15,7 @@ Un fils de l'exil porterait donc le nom du dieu de l'empire qui a déporté son 
 
 ## Ce que le texte en fait
 
-« *Il y avait à Shūshān, la citadelle, un Yəhūdī ; son nom était Mořdŏkhay, fils de Yāʾīř, fils de Shimʿī, fils de Qīsh, un Yəmīnī* » (*Esther* 2:5) — c'est-à-dire un homme de Binyāmīn. Le verset suivant poursuit : « *qui avait été exilé de* [[Yerushalayim|Yəřūshālayim]] *avec Yəkhonyāh* », au temps de [[Nevukhadnettsar|Nəvūkhadnèʾttsař]] (*Esther* 2:6). La phrase hébraïque peut rattacher ce « qui » à Mořdŏkhay ou à son ancêtre Qīsh. La grammaire permet les deux. Le calcul penche pour Qīsh : l'exil de Yəkhonyāh est de 597, et le roi d'*Esther* est d'ordinaire reconnu en Xerxès, qui règne à partir de 486.
+« *Il y avait à Shūshan, la citadelle, un Yəhūdī ; son nom était Mořdŏkhay, fils de Yāʾīř, fils de Shimʿī, fils de Qīsh, un Yəmīnī* » (*Esther* 2:5) — c'est-à-dire un homme de Binyāmin. Le verset suivant poursuit : « *qui avait été exilé de* [[Yerushalayim|Yəřūshālayim]] *avec Yəkhonyāh* », au temps de [[Nevukhadnettsar|Nəvūkhadnètstsař]] (*Esther* 2:6). La phrase hébraïque peut rattacher ce « qui » à Mořdŏkhay ou à son ancêtre Qīsh. La grammaire permet les deux. Le calcul penche pour Qīsh : l'exil de Yəkhonyāh est de 597, et le roi d'*Esther* est d'ordinaire reconnu en Xerxès, qui règne à partir de 486.
 
 Il élève [[ʾÈstéř]], la fille de son oncle, restée sans père ni mère, et la prend pour fille.
 

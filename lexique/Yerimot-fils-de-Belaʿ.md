@@ -16,7 +16,7 @@
 
 Yəřīmōth est le quatrième des cinq fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Chroniques* 7:7). Ils sont chefs de famille dans la tribu de Binyāmin.
 
-Au verset d'après, un fils de Bèkhèř, frère de Bèlaʿ, s'appelle Yəřémōth : c'est le même nom, avec une voyelle différente (*1 Chroniques* 7:8). Et parmi les hommes de Binyāmin qui rejoignent Dāwid à Tsiqlag, on trouve encore un [[Yerimot-archer-de-Binyamin|Yəřīmōth]] (*1 Chroniques* 12:6 (12:5)).
+Au verset d'après, un fils de Bèkhèř, frère de Bèlaʿ, s'appelle Yəřémōth : c'est le même nom, avec une voyelle différente (*1 Chroniques* 7:8). Et parmi les hommes de Binyāmin qui rejoignent Dāwid à Tsīqəlag, on trouve encore un [[Yerimot-archer-de-Binyamin|Yəřīmōth]] (*1 Chroniques* 12:6 (12:5)).
 
 ## Voir aussi
 

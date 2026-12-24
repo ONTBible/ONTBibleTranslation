@@ -15,7 +15,7 @@
 
 *Luc* veut dire en quelle année [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] s'est mis à parler au désert. Il nomme l'empereur, le gouverneur [[Pilatos]], puis trois tétrarques, c'est-à-dire de petits princes placés sous l'autorité de Rōmē.
 
-Lusanias est le troisième. Il tient l'Abilēnē (*Luc* 3:1), une région de montagne au septentrion du pays, du côté de Dammāsèq. Aucun autre verset ne parle de lui, ni de sa région.
+Lusanias est le troisième. Il tient l'Abilēnē (*Luc* 3:1), une région de montagne au septentrion du pays, du côté de Dammèsèq. Aucun autre verset ne parle de lui, ni de sa région.
 
 ## D'où nous le savons
 

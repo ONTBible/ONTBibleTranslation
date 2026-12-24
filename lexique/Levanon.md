@@ -22,7 +22,7 @@ L'olivier et le figuier donnent de l'huile, des fruits, de l'ombre. Pour une lon
 
 Tout l'Orient en voulait. Des bateaux en portaient en Égypte. Des rois d'Assyrie racontent qu'ils sont montés eux-mêmes en couper pour leurs temples.
 
-Shəlomoh, lui, envoie un message au roi de Tsōř : « *personne chez nous ne sait couper les arbres comme les gens de [[Tsīdon]]* » (*1 Rois* 5:20 (5:6)). La réponse décrit la route. On descend les troncs jusqu'à la mer, on en fait des radeaux, on les défait à l'arrivée, et tu me paieras en vivres (*1 Rois* 5:23 (5:9)). Puis les murs de la maison de **YHWH** se couvrent de cèdre, du sol au plafond (*1 Rois* 6:15).
+Shəlomoh, lui, envoie un message au roi de Tsoř : « *personne chez nous ne sait couper les arbres comme les gens de [[Tsīdon]]* » (*1 Rois* 5:20 (5:6)). La réponse décrit la route. On descend les troncs jusqu'à la mer, on en fait des radeaux, on les défait à l'arrivée, et tu me paieras en vivres (*1 Rois* 5:23 (5:9)). Puis les murs de la maison de **YHWH** se couvrent de cèdre, du sol au plafond (*1 Rois* 6:15).
 
 ==Une poutre de cèdre, dans une maison, raconte donc tout un voyage.== Au retour de l'exil, on refera le même chemin pour rebâtir (*Esdras* 3:7).
 

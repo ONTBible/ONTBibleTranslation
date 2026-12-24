@@ -2,7 +2,7 @@
 
 ## Deux morceaux de bois
 
-Il ne pleut plus. [[ʾEliyyahu|ʾÉliyyāhū]] l'a annoncé, et le ruisseau où il buvait est à sec. **YHWH** l'envoie à Tsāřəfath, près de Tsīdōn, hors de son pays : « *Voici, j'ai ordonné là-bas à une femme veuve de te nourrir* » (*1 Rois* 17:9). Le texte ne donne pas son nom.
+Il ne pleut plus. [[ʾEliyyahu|ʾÉliyyāhū]] l'a annoncé, et le ruisseau où il buvait est à sec. **YHWH** l'envoie à Tsāřəfath, près de Tsīdon, hors de son pays : « *Voici, j'ai ordonné là-bas à une femme veuve de te nourrir* » (*1 Rois* 17:9). Le texte ne donne pas son nom.
 
 Il la trouve à l'entrée de la ville. Elle ramasse du bois. Il lui demande de l'eau, et elle va en chercher. Il ajoute : un morceau de pain aussi.
 
@@ -24,7 +24,7 @@ Il prend l'enfant de ses bras et monte dans la chambre haute. Quand il redescend
 
 ## Une étrangère
 
-Des siècles plus tard, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la cite devant les gens de sa ville. Il y avait beaucoup de veuves en Yisřāʾél au temps de la sécheresse, et ʾÉliyyāhū n'a été envoyé chez aucune d'elles, « *mais à Tsāřəfath, au pays de Tsīdōn, chez une femme veuve* » (*Luc* 4:26). Ceux qui l'écoutent se mettent en colère.
+Des siècles plus tard, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la cite devant les gens de sa ville. Il y avait beaucoup de veuves en Yisřāʾél au temps de la sécheresse, et ʾÉliyyāhū n'a été envoyé chez aucune d'elles, « *mais à Tsāřəfath, au pays de Tsīdon, chez une femme veuve* » (*Luc* 4:26). Ceux qui l'écoutent se mettent en colère.
 
 ## D'où nous le savons
 

@@ -12,7 +12,7 @@
 
 (*Nīnəwéh* / נִינְוֵה) est la grande ville d'[[ʾAssur|ʾAshshūř]], sur le Tigre. Ses ruines sont en face de Mossoul, en Irak. L'une des deux collines qui les couvrent s'appelle encore *Nebi Yunus*, « le **nāvīʾ** Jonas ».
 
-La ville est très ancienne. Le roi Sennachérib en a fait la capitale de l'Assyrie, vers l'an 700. En 612, les Mèdes et les Babyloniens l'ont prise et détruite.
+La ville est très ancienne. Le roi Sennachérib en a fait la capitale de l'Assyrie, vers l'an 700 avant notre ère. En 612, les Mèdes et les Babyloniens l'ont prise et détruite.
 
 *Genèse* 10:11 raconte sa fondation, et la phrase se lit de deux façons. Ou bien [[Nimrod|Nimřod]] sort vers [[ʾAssur|ʾAshshūř]] et bâtit la ville. Ou bien c'est [[ʾAssur|ʾAshshūř]] lui-même qui la bâtit.
 

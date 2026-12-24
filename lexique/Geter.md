@@ -34,5 +34,4 @@ Sa maison : [[ʾĂřām]] son père, [[Shem-fils-de-Noaḥ|Shém]] son grand-pè
 
 1666 · גֶּתֶר
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 10:23*.
+On lit ce nom en *Genèse* 10:23.

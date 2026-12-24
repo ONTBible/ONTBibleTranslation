@@ -11,7 +11,7 @@
 
 ## Le shém
 
-(*Yəhōyāqīm* / יְהוֹיָקִים) — *Yeho-*, **YHWH**, et *yāqīm*, ==il fait se lever, il établit== : le verbe est **qūm** à sa forme causative. Le nom dit ==Yāh établit==.
+(*Yəhōyāqīm* / יְהוֹיָקִים) — *Yəhō-*, **YHWH**, et *yāqīm*, ==il fait se lever, il établit== : le verbe est **qūm** à sa forme causative. Le nom dit ==Yāh établit==.
 
 ==Ce n'est pas le nom de sa naissance.== Il s'appelait ʾÈlyāqīm — ==ʾÉl établit==. Quand [[Pařʿoh]] Nəkhoh le met sur le trône, il ==change son nom== en Yəhōyāqīm (*2 Rois* 23:34). Le verbe reste ; seul le nom divin change, de **ʾÉl** à *Yāh*.
 
@@ -41,7 +41,7 @@ Il fait chercher Bāřūkh et Yiřməyāhū. ==**YHWH** les avait cachés== — 
 
 ### La fin
 
-Il devient le vassal de [[Nevukhadnettsar|Nəvūkhadnèʾttsař]], puis se révolte au bout de trois ans (*2 Rois* 24:1). Les chroniques de Bāvèl donnent l'arrière-plan : la victoire de Nəvūkhadnèʾttsař à Karkemish en 605 avant notre ère, puis, l'année d'après, ==tous les rois de la région== qui viennent lui porter leur tribut. Elles ne nomment pas Yəhōyāqīm. *Dāniyyéʾl* s'ouvre sur ==la troisième année de son règne== (*Daniel* 1:1).
+Il devient le vassal de [[Nevukhadnettsar|Nəvūkhadnètstsař]], puis se révolte au bout de trois ans (*2 Rois* 24:1). Les chroniques de Bāvèl donnent l'arrière-plan : la victoire de Nəvūkhadnètstsař à Karkemish en 605 avant notre ère, puis, l'année d'après, ==tous les rois de la région== qui viennent lui porter leur tribut. Elles ne nomment pas Yəhōyāqīm. *Dāniyyéʾl* s'ouvre sur ==la troisième année de son règne== (*Daniel* 1:1).
 
 Yiřməyāhū avait dit qu'on ne le pleurerait pas : ni « *hélas, mon frère* », ni « *hélas, seigneur* ». ==Il sera enseveli comme on enterre un âne==, traîné et jeté hors des portes de [[Yerushalayim|Yəřūshālayim]] (*Jérémie* 22:18-19). Le livre des *Rois* dit seulement qu'il se coucha avec ses pères (*2 Rois* 24:6). Les *Chroniques* disent que le roi de Bāvèl le lia de chaînes de bronze pour l'emmener (*2 Chroniques* 36:6). ==Les trois textes ne se raccordent pas==, et l'ONT ne les raccorde pas à leur place.
 
@@ -53,7 +53,7 @@ Sa maison : [[Yoʾshiyyāhū]] son père, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsi
 
 En face de lui : [[Yirmeyahu|Yiřməyāhū]], [[Bāřūkh]], [[Néřiyyāhū]] père de Bāřūkh.
 
-Ses maîtres : [[Pařʿoh]], [[Nevukhadnettsar|Nəvūkhadnèʾttsař]]. Son nom d'avant : ʾÈlyāqīm.
+Ses maîtres : [[Pařʿoh]], [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Son nom d'avant : ʾÈlyāqīm.
 
 ## D'où nous le savons
 

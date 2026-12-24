@@ -9,7 +9,7 @@
 
 ## Le shém
 
-Une fois l'an, on amène deux boucs devant **YHWH**. On tire au sort : un sort pour **YHWH**, « *un sort pour ʿĂzāʾzél* » (Lévitique 16:8). Le premier est offert. Le second reste vivant. ʾAhărōn pose les mains sur sa tête, dit sur lui tout ce qui pèse sur le peuple, et un homme l'emmène au désert. « *Le bouc portera sur lui toutes leurs torsions, vers une terre coupée* » (Lévitique 16:22).
+Une fois l'an, on amène deux boucs devant **YHWH**. On tire au sort : un sort pour **YHWH**, « *un sort pour ʿĂzāʾzél* » (Lévitique 16:8). Le premier est offert. Le second reste vivant. ʾAhăřon pose les mains sur sa tête, dit sur lui tout ce qui pèse sur le peuple, et un homme l'emmène au désert. « *Le bouc portera sur lui toutes leurs torsions, vers une terre coupée* » (Lévitique 16:22).
 
 Qui est ʿĂzāʾzél ? ==Le texte ne le dit pas.== Le mot n'est nulle part ailleurs dans la Bible hébraïque, et on le lit de trois façons :
 
@@ -45,5 +45,4 @@ Où le **shém** revient : *Wa-yiqřāʾ* 16, le bouc envoyé au désert.
 
 5799 · עֲזָאזֵל
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Lévitique* 16:8.
+Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie, retrouvé à *Lévitique* 16:8.

@@ -13,7 +13,7 @@
 
 ## Là où les deux listes se séparent
 
-Yōʿéd est le grand-père de [[Salluʾ-descendant-de-Yoʿed|Salluʾ]], un habitant de Yəřūshālayim, de la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*Néhémie* 11:7). Le livre des *Chroniques* donne aussi un Salluʾ, fils de Məshullām, dans une liste semblable. Mais là, le grand-père s'appelle Hōdawyāh (*1 Chroniques* 9:7). Est-ce le même Salluʾ, avec un ancêtre choisi autrement, ou un autre homme ? Le texte ne l'explique pas. Yōʿéd n'est nommé nulle part ailleurs.
+Yōʿéd est le grand-père de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], un habitant de Yəřūshālayim, de la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*Néhémie* 11:7). Le livre des *Chroniques* donne aussi un Sallūʾ, fils de Məshullām, dans une liste semblable. Mais là, le grand-père s'appelle Hōdawyāh (*1 Chroniques* 9:7). Est-ce le même Sallūʾ, avec un ancêtre choisi autrement, ou un autre homme ? Le texte ne l'explique pas. Yōʿéd n'est nommé nulle part ailleurs.
 
 ## Voir aussi
 

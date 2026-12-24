@@ -13,7 +13,7 @@
 
 ## Un nom donné sur la montagne
 
-[[ʾEliyyahu|ʾÉliyyāhū]] s'est enfui loin de son pays. **YHWH** le renvoie avec trois noms : Ḥăzāʾél sera **mèlèkh** d'ʾĂřām, [[Yehuʾ|Yéhūʾ]] sera **mèlèkh** d'Yisřāʾél, [[ʾElishaʿ|ʾĔlīshāʿ]] sera **nāvīʾ**. « *Celui qui échappera à l'épée de Ḥăzāʾél, Yéhūʾ le tuera* » (*1 Rois* 19:15-17). Yisřāʾél a quitté **YHWH** pour Baʿal, et ces hommes le lui feront payer.
+[[ʾEliyyahu|ʾÉliyyāhū]] s'est enfui loin de son pays. **YHWH** le renvoie avec trois noms : Ḥăzāʾél sera **mèlèkh** d'ʾĂřām, [[Yehuʾ|Yéhūʾ]] sera **mèlèkh** de Yisřāʾél, [[ʾElishaʿ|ʾĔlīshāʿ]] sera **nāvīʾ**. « *Celui qui échappera à l'épée de Ḥăzāʾél, Yéhūʾ le tuera* » (*1 Rois* 19:15-17). Yisřāʾél a quitté **YHWH** pour Baʿal, et ces hommes le lui feront payer.
 
 Ḥăzāʾél est pourtant un étranger. Il sert à Dammèsèq, la capitale d'ʾĂřām.
 
@@ -31,7 +31,7 @@ Il rentre et dit au malade : « *Il m'a dit que tu vivras* ». Le lendemain, i
 
 ## La terreur des deux pays
 
-Il se bat contre [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], **mèlèkh** d'Yisřāʾél, à Řāmoth Gilʿād. Les soldats d'ʾĂřām blessent Yəhōřām (*2 Rois* 8:28). Plus tard, il prend à Yisřāʾél toutes les terres à l'orient du Yařdén (*2 Rois* 10:32-33).
+Il se bat contre [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], **mèlèkh** de Yisřāʾél, à Řāmoth Gilʿād. Les soldats d'ʾĂřām blessent Yəhōřām (*2 Rois* 8:28). Plus tard, il prend à Yisřāʾél toutes les terres à l'orient du Yařdén (*2 Rois* 10:32-33).
 
 Il descend ensuite jusqu'à Gath, chez les Pəlishtīm, la prend, et se tourne vers Yəřūshālayim. Le **mèlèkh** [[Yoʾash|Yōʾāsh]] lui envoie tout l'or de la maison de **YHWH** et du palais. Ḥăzāʾél s'en va (*2 Rois* 12:18-19 (12:17-18)).
 

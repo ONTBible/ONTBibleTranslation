@@ -44,8 +44,4 @@ Le bâtisseur, dans l'une des deux lectures : [[Nimrod|Nimřod]].
 
 7344 + 5892 b · רְחֹבֹת עִיר
 
-==Deux mots, deux numéros== — un composé, comme **YHWH ʾĔlohīm** et
-**bāsāř ʾèḥād**. Le témoin ne les unit pas : chacun porte le sien, sans
-la marque `+` qui dirait qu'un nom se continue. *Bə-řéʾshīth 10:11* :
-
-    רְחֹבֹת[7344] עִיר[5892 b]
+Le nom est fait de deux mots, et chacun a son numéro dans les dictionnaires : רְחֹבֹת (7344), puis עִיר (5892 b), « ville » (*Genèse* 10:11).

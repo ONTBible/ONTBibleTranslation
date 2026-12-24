@@ -41,7 +41,7 @@ Le mot revient au temps des rois. Yāřovʿām « *établit pour lui des **koh�
 
 « Qu'il avait faits » porte-t-il sur les veaux seulement, ou aussi sur les **səʿīřīm** ? La phrase permet les deux. Dans un cas, les **səʿīřīm** sont des figures fabriquées, comme les veaux ; dans l'autre, des êtres qu'on sert. ==Le texte ne tranche pas.==
 
-Plusieurs savants les retrouvent encore à Yərūshālayim. Le roi Yoʾshiyyāhū y abat « *les hauts lieux des portes* » (*bāmōth ha-shəʿāřīm* / בָּמוֹת הַשְּׁעָרִים), *2 Rois* 23:8. Avec les mêmes consonnes et d'autres points, on lirait *ha-səʿīřīm*, « les hauts lieux des velus ». C'est une proposition : le manuscrit pointe bien « portes ».
+Plusieurs savants les retrouvent encore à Yəřūshālayim. Le roi Yoʾshiyyāhū y abat « *les hauts lieux des portes* » (*bāmōth ha-shəʿāřīm* / בָּמוֹת הַשְּׁעָרִים), *2 Rois* 23:8. Avec les mêmes consonnes et d'autres points, on lirait *ha-səʿīřīm*, « les hauts lieux des velus ». C'est une proposition : le manuscrit pointe bien « portes ».
 
 ### Dans les ruines
 
@@ -83,4 +83,4 @@ saʿir · seʿirim · la-seʿirim · u-seʿirim · we-saʿir · we-la-seʿirim �
 
 8163 c · שָׂעִיר
 
-Le témoin sépare deux homographes : *8163 a*, l'adjectif « velu » qui qualifie l'homme de *Genèse* 27:11 et 27:23, et *8163 b*, le bouc, 53 emplois. Celui-ci est le troisième : les quatre emplois où le mot désigne des êtres, ceux à qui l'on sacrifiait et ceux qui hantent les ruines.
+Trois mots s'écrivent de la même façon, et les dictionnaires les séparent par une lettre. 8163 a : « velu », dit de l'homme de *Genèse* 27:11 et 27:23. 8163 b : le bouc, 53 emplois. 8163 c, celui de cette page : les quatre emplois où le mot désigne des êtres, ceux à qui l'on sacrifiait et ceux qui hantent les ruines.

@@ -18,7 +18,7 @@ Alors il entre aussi : « *il vit, et il s'appuya* » (*Jean* 20:8). Le verbe 
 
 ## Sur le lac
 
-Plus tard, des disciples pêchent sur le lac. Un homme leur parle depuis le bord, et personne ne le reconnaît. C'est lui qui dit à Kéfāʾ : « *C'est le Seigneur !* » (*Jean* 21:7).
+Plus tard, des disciples pêchent sur le lac. Un homme leur parle depuis le bord, et personne ne le reconnaît. C'est le disciple que Yéshūaʿ aimait qui dit à Kéfāʾ : « *C'est le Seigneur !* » (*Jean* 21:7).
 
 Le même jour, Kéfāʾ se retourne et le voit qui les suit. Il demande ce qui arrivera à celui-là. Yéshūaʿ répond : « *Si je veux qu'il demeure jusqu'à ce que je vienne, que t'importe ? Toi, suis-moi* » (*Jean* 21:22). Le bruit a couru que ce disciple ne mourrait pas. Le livre corrige : Yéshūaʿ n'a pas dit cela (*Jean* 21:23).
 

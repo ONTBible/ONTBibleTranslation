@@ -21,7 +21,7 @@ Il porte le même nom que le **nāvīʾ** de son père, qui est un autre homme.
 
 Le livre de *Zacharie* décrit un grand deuil dans le pays. Chaque famille pleure de son côté : la maison de Dāwid, puis « *la famille de la maison de Nāthān* » (*Zacharie* 12:12). Il s'agit probablement de ses descendants, mais le verset ne précise pas de quel Nāthān il parle.
 
-L'évangile de *Luc* donne la liste des ancêtres de Yēshūaʿ. Elle remonte jusqu'à Dāwid en passant par Nāthān (*Luc* 3:31). Celle de *Matthieu* passe par Shəlomoh (*Matthieu* 1:6).
+L'évangile de *Luc* donne la liste des ancêtres de Yéshūaʿ. Elle remonte jusqu'à Dāwid en passant par Nāthān (*Luc* 3:31). Celle de *Matthieu* passe par Shəlomoh (*Matthieu* 1:6).
 
 ## Voir aussi
 

@@ -50,10 +50,4 @@ Ceux qui y passent : [[ʾAvřām]], puis [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]
 
 1008 · בֵּית־אֵל
 
-==Un seul numéro, pour un nom que le témoin écrit en plusieurs mots.== Il
-marque le premier segment d'un `+` et donne le numéro au dernier —
-*Bə-řéʾshīth 12:8* :
-
-    לְבֵית[1008+] אֵל[1008]
-
-Le `+` dit ==« ce mot continue »==, non un autre lemme.
+Le nom s'écrit en deux mots, mais les dictionnaires le comptent comme un seul nom, avec un seul numéro (*Genèse* 12:8).

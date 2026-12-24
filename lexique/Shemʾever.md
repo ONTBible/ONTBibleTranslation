@@ -39,5 +39,4 @@ Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ
 
 8038 · שֶׁמְאֵבֶר
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 14:2*.
+On lit ce nom en *Genèse* 14:2.

@@ -15,7 +15,7 @@
 
 Dūmāh est le sixième fils de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 25:14). C'est le chef d'un peuple d'Arabie, dont on n'apprend rien.
 
-Le nom revient chez Yəshaʿyāhū, en tête d'une parole courte et obscure. Quelqu'un appelle depuis Séʿīř : « *Gardien, où en est la nuit ?* » (*Ésaïe* 21:11). Séʿīř est le pays d'ʾÈdōm. Est-ce la terre de ce fils de Yishmāʿéʾl, ou un autre nom donné à ʾÈdōm, « Silence » ? Le texte ne tranche pas.
+Le nom revient chez Yəshaʿyāhū, en tête d'une parole courte et obscure. Quelqu'un appelle depuis Séʿīř : « *Gardien, où en est la nuit ?* » (*Ésaïe* 21:11). Séʿīř est le pays d'ʾĔdōm. Est-ce la terre de ce fils de Yishmāʿéʾl, ou un autre nom donné à ʾĔdōm, « Silence » ? Le texte ne tranche pas.
 
 ## Voir aussi
 

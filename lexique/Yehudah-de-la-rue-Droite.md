@@ -14,7 +14,7 @@
 
 ## La maison où Shāʾūl attend
 
-Sur la route de Dammāsèq, une lumière a rendu [[Shaʾul-de-Tarsos|Shāʾūl]] aveugle. On l'a conduit par la main dans la ville. Pendant trois jours, il ne mange ni ne boit.
+Sur la route de Dammèsèq, une lumière a rendu [[Shaʾul-de-Tarsos|Shāʾūl]] aveugle. On l'a conduit par la main dans la ville. Pendant trois jours, il ne mange ni ne boit.
 
 Il loge chez Yəhūdāh. On l'apprend par l'ordre que le Seigneur donne à un disciple : va « *dans la rue appelée Droite* », et cherche Shāʾūl « *dans la maison de Yəhūdāh* » (*Actes* 9:11). Yəhūdāh était-il lui-même disciple ? Le texte n'en dit rien.
 

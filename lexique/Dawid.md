@@ -63,7 +63,7 @@ Et Yéshūaʿ lui-même pose la question au Temple : si Dāwid appelle le *māsh
 
 ## Son nom dans la pierre
 
-En 1993, on a trouvé à Tél Dan, au septentrion du pays, les morceaux d'une stèle de basalte gravée en araméen. Un roi ennemi y raconte ses victoires, et il y nomme *byt dwd* : ==la maison de Dāwid==.
+En 1993, on a trouvé à Tél Dān, au septentrion du pays, les morceaux d'une stèle de basalte gravée en araméen. Un roi ennemi y raconte ses victoires, et il y nomme *byt dwd* : ==la maison de Dāwid==.
 
 La pierre est du neuvième ou du huitième siècle avant notre ère. Quelques savants ont proposé de lire ces lettres autrement ; la plupart y reconnaissent son nom. Le mot qu'on y lit est celui de *2 Samuel* 7 : ==la maison==.
 

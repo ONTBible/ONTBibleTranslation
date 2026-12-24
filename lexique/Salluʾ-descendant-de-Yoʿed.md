@@ -1,4 +1,4 @@
-# Salluʾ, descendant de Yōʿéd
+# Sallūʾ, descendant de Yōʿéd
 
 ## Prononciation
 
@@ -14,7 +14,7 @@
 
 ## Le premier de sa tribu dans la ville
 
-Yəřūshālayim a retrouvé ses murs, et il faut des gens pour y vivre. Salluʾ est de ceux qui l'habitent. ==Pour la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], c'est lui que la liste nomme d'abord==, avec sept ancêtres (*Néhémie* 11:7).
+Yəřūshālayim a retrouvé ses murs, et il faut des gens pour y vivre. Sallūʾ est de ceux qui l'habitent. ==Pour la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], c'est lui que la liste nomme d'abord==, avec sept ancêtres (*Néhémie* 11:7).
 
 Le livre des *Chroniques* donne une liste très proche. Elle cite un [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], fils de Məshullām lui aussi, mais avec d'autres ancêtres (*1 Chroniques* 9:7). C'est peut-être le même homme.
 

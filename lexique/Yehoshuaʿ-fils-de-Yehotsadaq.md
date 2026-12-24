@@ -15,7 +15,7 @@ L'hébreu tardif l'abrège en Yéshūaʿ : *yé-SHOU-aʿ*.
 
 ## Le shém
 
-Il porte ==le même **shém**== que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], celui qui fit entrer le peuple dans le pays : *Yeho-*, la forme brève du Nom, et *shūaʿ*, d'une racine qui dit ==sauver, délivrer==. En arabe, un mot parent veut dire ==être large, spacieux==. Un psaume dit la délivrance de cette façon : « *de l'étroit j'ai appelé* Yāh, *il m'a répondu au large* » (*Psaumes* 118:5), et plus loin : « *il a été pour moi* yəshūʿāh » (118:14), un mot de la même racine. ==Délivrer, c'est faire de la place== à qui n'en avait plus. Certains savants séparent les deux mots et lisent « **YHWH** est abondance ».
+Il porte ==le même **shém**== que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], celui qui fit entrer le peuple dans le pays : *Yəhō-*, la forme brève du Nom, et *shūaʿ*, d'une racine qui dit ==sauver, délivrer==. En arabe, un mot parent veut dire ==être large, spacieux==. Un psaume dit la délivrance de cette façon : « *de l'étroit j'ai appelé* Yāh, *il m'a répondu au large* » (*Psaumes* 118:5), et plus loin : « *il a été pour moi* yəshūʿāh » (118:14), un mot de la même racine. ==Délivrer, c'est faire de la place== à qui n'en avait plus. Certains savants séparent les deux mots et lisent « **YHWH** est abondance ».
 
 Le texte hébreu l'écrit ==de deux façons==. Les deux **nəvīʾīm** qui lui parlent de son vivant, [[Ḥaggai|Ḥaggay]] et [[Zekharyah-le-naviʾ|Zəkhařyāh]], disent la forme longue (*Yəhōshuaʿ* / יְהוֹשֻׁעַ), et six fois sur onze avec son père et son office : *Yəhōshuaʿ bén Yəhōtsādāq ha-kohén ha-gādol*. Le récit d'*Esdras* et de *Néhémie* dit la forme brève (*Yéshūaʿ* / יֵשׁוּעַ), et le nom du père s'y resserre de même : *Yōtsādāq*.
 
@@ -25,9 +25,9 @@ Son père porte un nom de la famille de **tsèdèq** : (*Yəhōtsādāq* / יְ�
 
 ## Le fils d'une liste qui s'arrête
 
-Les *Chroniques* déroulent la lignée des **kohănīm** depuis [[Lewi-fils-de-Yaʿaqov|Léwī]] : Qəhāth, ʿAmřām, [[ʾAhăřon]], puis de père en fils, génération après génération, jusqu'à un homme. Et la liste s'arrête sur lui, par une phrase qui n'est plus une généalogie : « *Yəhōtsādāq partit, quand* **YHWH** *exila Yəhūdāh et Yəřūshālayim par la main de* [[Nevukhadnettsar|Nəvūkhadnèʾttsař]] » (*1 Chroniques* 5:41 (6:15)).
+Les *Chroniques* déroulent la lignée des **kohănīm** depuis [[Lewi-fils-de-Yaʿaqov|Léwī]] : Qəhāth, ʿAmřām, [[ʾAhăřon]], puis de père en fils, génération après génération, jusqu'à un homme. Et la liste s'arrête sur lui, par une phrase qui n'est plus une généalogie : « *Yəhōtsādāq partit, quand* **YHWH** *exila Yəhūdāh et Yəřūshālayim par la main de* [[Nevukhadnettsar|Nəvūkhadnètstsař]] » (*1 Chroniques* 5:41 (6:15)).
 
-Le père de Yəhōtsādāq s'appelait Səřāyāh (5:40). Un Səřāyāh, premier **kohén**, est emmené avec les derniers serviteurs du Temple et mis à mort à Rivlah, au pays de Ḥămāth (*2 Rois* 25:18-21) ; la liste et le récit ne disent pas en toutes lettres que c'est le même homme.
+Le père de Yəhōtsādāq s'appelait Səřāyāh (5:40). Un Səřāyāh, premier **kohén**, est emmené avec les derniers serviteurs du Temple et mis à mort à Řivlāh, au pays de Ḥămāth (*2 Rois* 25:18-21) ; la liste et le récit ne disent pas en toutes lettres que c'est le même homme.
 
 C'est ==par le fils de Yəhōtsādāq que la liste repart==. *Néhémie* la reprend où les *Chroniques* l'avaient laissée : « *Yéshūaʿ engendra Yōyāqīm, et Yōyāqīm engendra ʾÈlyāshīv* » (*Néhémie* 12:10).
 
@@ -35,7 +35,7 @@ C'est ==par le fils de Yəhōtsādāq que la liste repart==. *Néhémie* la repr
 
 Il rentre de [[Bāvèl]] avec les premiers, aux côtés de [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2), après le décret de [[Kōřèsh]]. Le pays a un Temple en ruine, et des voisins qu'il craint.
 
-Avant qu'on pose une seule fondation, « *Yéshūaʿ fils de Yōtsādāq se leva, avec ses frères les* **kohănīm** », et Zəřubbāvèl avec les siens, et ils bâtirent l'autel de l'**ʾĔlohīm** d'Yisřāʾél, pour y faire monter les **ʿoloth** « *comme il est écrit dans la Torah de Moshèh* » (*Esdras* 3:2). Ils le dressent sur ses anciennes assises, ==parce que la terreur des peuples du pays est sur eux==, et les **ʿoloth** montent matin et soir (3:3).
+Avant qu'on pose une seule fondation, « *Yéshūaʿ fils de Yōtsādāq se leva, avec ses frères les* **kohănīm** », et Zəřubbāvèl avec les siens, et ils bâtirent l'autel de l'**ʾĔlohīm** de Yisřāʾél, pour y faire monter les **ʿoloth** « *comme il est écrit dans la Torah de Moshèh* » (*Esdras* 3:2). Ils le dressent sur ses anciennes assises, ==parce que la terreur des peuples du pays est sur eux==, et les **ʿoloth** montent matin et soir (3:3).
 
 Quand d'autres viennent offrir de bâtir avec eux, c'est encore lui qui répond, avec Zəřubbāvèl : « *ce n'est pas à vous et à nous de bâtir une maison à notre* **ʾĔlohīm** » (4:3). Et quand le chantier, longtemps arrêté, reprend, le récit araméen le dit de nouveau debout : Zəřubbāvèl *bař* Shəʾaltīʾél et Yéshūaʿ *bař* Yōtsādāq ==se levèrent== et commencèrent à bâtir, et les **nəvīʾīm** étaient avec eux pour les soutenir (5:2).
 
@@ -90,4 +90,4 @@ Huit autres personnes le portent.
 
 Plusieurs personnes portent ce nom ; le numéro 3442 est le leur à toutes.
 
-Le texte hébreu l'écrit sous trois formes, qui ont chacune leur numéro, et c'est un seul homme. La forme brève de l'hébreu, celle d'*Esdras* et de *Néhémie*, est 3442 : il en est le porteur que le texte hébreu nomme le plus, dix emplois sur vingt-neuf. La forme araméenne d'*Esdras* 5:2 est 3443, le même nom dans l'autre langue du livre. La forme longue, celle d'*Aggée* et de *Zacharie*, est 3091 : c'est le numéro du fils de Nūn, que le témoin nomme ainsi plus de deux cents fois, et c'est sa fiche qui s'ouvre sur un יְהוֹשֻׁעַ, même chez *Aggée*.
+Le texte hébreu l'écrit sous trois formes, qui ont chacune leur numéro, et c'est un seul homme. La forme brève de l'hébreu, celle d'*Esdras* et de *Néhémie*, est 3442 : il en est le porteur que le texte hébreu nomme le plus, dix emplois sur vingt-neuf. La forme araméenne d'*Esdras* 5:2 est 3443, le même nom dans l'autre langue du livre. La forme longue, celle d'*Aggée* et de *Zacharie*, est 3091 : c'est aussi le numéro du fils de Nūn, que le texte hébreu nomme ainsi plus de deux cents fois.

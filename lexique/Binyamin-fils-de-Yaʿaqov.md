@@ -1,4 +1,4 @@
-# Binyāmīn, fils de Yaʿăqov
+# Binyāmin, fils de Yaʿăqov
 
 ## Prononciation
 
@@ -12,7 +12,7 @@
 
 ## Deux noms dans un seul verset
 
-La caravane descend de [[Bet-ʾEl|Béth-ʾÉl]]. Il reste un bout de chemin avant ʾÈfřāth, et [[Řāḥél]] accouche, et l'accouchement est dur. La sage-femme lui dit : « *ne crains pas, car celui-ci aussi est pour toi un fils* ». Puis le texte écrit, sans rien entre les deux : « *et comme sa **nèfèsh** sortait — car elle mourait — elle appela son **shém** [[Bèn-ʾŌnī]] ; et son père l'appela Binyāmīn* » (*Genèse* 35:18).
+La caravane descend de [[Bet-ʾEl|Béth-ʾÉl]]. Il reste un bout de chemin avant ʾÈfřāth, et [[Řāḥél]] accouche, et l'accouchement est dur. La sage-femme lui dit : « *ne crains pas, car celui-ci aussi est pour toi un fils* ». Puis le texte écrit, sans rien entre les deux : « *et comme sa **nèfèsh** sortait — car elle mourait — elle appela son **shém** [[Bèn-ʾŌnī]] ; et son père l'appela Binyāmin* » (*Genèse* 35:18).
 
 ==Un nom donné par une mère qui meurt, et remplacé dans la même phrase.== Le texte ne dit pas pourquoi le père change le nom. Il pose les deux côte à côte, et c'est le second qui reste.
 
@@ -22,9 +22,9 @@ Il est le dernier des douze, et ==le seul né dans le pays de [[Kenaʿan|Kənaʿ
 
 Quand la famine pousse les frères vers [[Mitsřayim]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] le garde : « *de peur qu'il ne lui arrive malheur* » (*Genèse* 42:4). Il a déjà perdu le premier fils de [[Řāḥél]] ; il ne lâche pas le second.
 
-Quand Yōséf le voit enfin, le texte écrit que ==ses entrailles se nouèrent pour son frère== (*kī nikhməřū řaḥămāw ʾèl-ʾāḥīw*), et qu'il sortit pleurer dans une chambre (*Genèse* 43:30). À table, la part de Binyāmīn est cinq fois plus grande que celle des autres (*Genèse* 43:34). Puis la coupe d'argent est trouvée dans son sac (44:12) — et c'est pour lui que [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] s'offre en esclave (44:33).
+Quand Yōséf le voit enfin, le texte écrit que ==ses entrailles se nouèrent pour son frère== (*kī nikhməřū řaḥămāw ʾèl-ʾāḥīw*), et qu'il sortit pleurer dans une chambre (*Genèse* 43:30). À table, la part de Binyāmin est cinq fois plus grande que celle des autres (*Genèse* 43:34). Puis la coupe d'argent est trouvée dans son sac (44:12) — et c'est pour lui que [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] s'offre en esclave (44:33).
 
-Sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] le dit ainsi : « *Binyāmīn est un loup qui déchire ; le matin il mange la proie, le soir il partage le butin* » (*Genèse* 49:27). La parole est adressée au fils ; elle regarde déjà vers la tribu qui sortira de lui, [[Binyāmīn]].
+Sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] le dit ainsi : « *Binyāmin est un loup qui déchire ; le matin il mange la proie, le soir il partage le butin* » (*Genèse* 49:27). La parole est adressée au fils ; elle regarde déjà vers la tribu qui sortira de lui, [[Binyāmīn]].
 
 ## Voir aussi
 

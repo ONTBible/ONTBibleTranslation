@@ -22,7 +22,7 @@ Ses deux grands-pères sont donc Yitsḥāq et Yishmāʿéʾl, les fils d'ʾAvř
 
 ## Quatre fils, quatre chefs
 
-Il a quatre garçons : [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾel|Shammāh]] et [[Mizzah|Mizzāh]] (*Genèse* 36:13). Aucun ne reste sans rang : tous les quatre sont chefs au pays d'ʾÈdōm (*Genèse* 36:17). De lui-même, le texte ne raconte rien.
+Il a quatre garçons : [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾel|Shammāh]] et [[Mizzah|Mizzāh]] (*Genèse* 36:13). Aucun ne reste sans rang : tous les quatre sont chefs au pays d'ʾĔdōm (*Genèse* 36:17). De lui-même, le texte ne raconte rien.
 
 Son nom reparaît au temps de Moshèh. À Midyān, le père des sept filles que Moshèh aide près du puits s'appelle aussi Řəʿūʾél (*Exode* 2:18). C'est un autre homme.
 

@@ -13,7 +13,7 @@
 
 C'est ==le même **shém**== que celui du fils de [[Léʾāh]] (*Shimʿōn* / שִׁמְעוֹן), de *shāmaʿ*, entendre : ==**YHWH** a entendu==. C'est l'explication que Léʾāh en donne à la naissance de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, fils de Yaʿăqov]] (*Genèse* 29:33).
 
-La mémoire d'Yisřāʾél le distingue par ce qu'il était : *Shimʿōn ha-tsaddīq*, celui qui est **tsaddīq** — ajusté à l'ordre. Non « le Juste » au sens d'une vertu qu'on cultive : un homme qui tenait sa place dans l'ordre.
+La mémoire de Yisřāʾél le distingue par ce qu'il était : *Shimʿōn ha-tsaddīq*, celui qui est **tsaddīq** — ajusté à l'ordre. Non « le Juste » au sens d'une vertu qu'on cultive : un homme qui tenait sa place dans l'ordre.
 
 ## Le kohén gādōl dont on se souvient
 

@@ -11,7 +11,7 @@
 
 ## Le shém
 
-(*Mattithyāhū* / מַתִּתְיָהוּ) se découpe en deux : *mattath* (מַתַּת), ==le don==, et *Yahu*, la forme du Nom divin qui ferme tant de noms. Soit : ==don de **YHWH**==. Le mot *mattath* est rare : six emplois. *Qohèlèth* l'emploie deux fois pour dire la même chose : qu'un homme mange, boive et voie le bien de son travail, ==c'est un don d'**ʾĔlohīm**== (*Ecclésiaste* 3:13 ; 5:18 (5:19)).
+(*Mattithyāhū* / מַתִּתְיָהוּ) se découpe en deux : *mattath* (מַתַּת), ==le don==, et *Yāhū*, la forme du Nom divin qui ferme tant de noms. Soit : ==don de **YHWH**==. Le mot *mattath* est rare : six emplois. *Qohèlèth* l'emploie deux fois pour dire la même chose : qu'un homme mange, boive et voie le bien de son travail, ==c'est un don d'**ʾĔlohīm**== (*Ecclésiaste* 3:13 ; 5:18 (5:19)).
 
 Le texte hébreu écrit le nom des deux façons, longue et courte : *Mattithyāhū* et *Mattithyāh*, parfois pour le même homme, à un chapitre d'écart (*1 Chroniques* 15:21 ; 16:5).
 
@@ -40,7 +40,7 @@ Une question reste ouverte. *Marc* et *Luc* racontent la même scène — le mê
 
 L'une des quatre *Bəsōřōth* porte son nom. Au début du IIᵉ siècle, Papias, que cite Eusèbe, écrit que Mattithyāhū a consigné les paroles ==dans la langue des Hébreux==, et que chacun les interprétait comme il pouvait. Le texte grec que nous avons ne se lit pas comme une traduction, et le lien entre ce qu'écrit Papias et ce que nous lisons reste débattu.
 
-L'ONT la range parmi les *Eduyot*, les trois témoins — au sens de *Deutéronome* 19:15, où une affaire se tient sur la parole de deux ou trois. Son nom y marque la provenance et l'autorité d'un témoignage, sans décider de la main qui a tenu le calame.
+L'ONT la range parmi les *ʿÉdūyōth*, les trois témoins — au sens de *Deutéronome* 19:15, où une affaire se tient sur la parole de deux ou trois. Son nom y marque la provenance et l'autorité d'un témoignage, sans décider de la main qui a tenu le calame.
 
 ## Voir aussi
 

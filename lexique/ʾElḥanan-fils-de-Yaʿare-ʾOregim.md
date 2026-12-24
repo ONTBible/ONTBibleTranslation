@@ -14,7 +14,7 @@
 
 ## Deux récits pour un combat
 
-Un premier récit dit qu'ʾÈlḥānān, de Béth-Lèḥèm, tua [[Golyat|Golyath]] de Gath, dont le bois de la lance était « *comme un rouleau de tisserands* » (*2 Samuel* 21:19). Or c'est [[Dawid|Dāwid]], lui aussi de Béth-Lèḥèm, qui abat Golyath dans l'histoire la plus connue (*1 Samuel* 17:50).
+Un premier récit dit qu'ʾÈlḥānān, de Béth Lèḥèm, tua [[Golyat|Golyath]] de Gath, dont le bois de la lance était « *comme un rouleau de tisserands* » (*2 Samuel* 21:19). Or c'est [[Dawid|Dāwid]], lui aussi de Béth Lèḥèm, qui abat Golyath dans l'histoire la plus connue (*1 Samuel* 17:50).
 
 Un second récit du même combat dit autre chose : ʾÈlḥānān tua [[Laḥmi|Laḥmī]], « *le frère de Golyath* » (*1 Chroniques* 20:5). Un copiste s'est peut-être trompé dans l'un des deux textes. On ne peut pas dire lequel avec certitude.
 

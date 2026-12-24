@@ -64,4 +64,4 @@ Onze autres personnes le portent.
 
 — · שִׁמְעוֹן
 
-Cet homme ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Σίμων. Les dictionnaires rangent le nom sous le numéro 8095, celui du fils de Yaʿăqov : c'est lui, et la tribu qui sort de lui, que le témoin nomme sous ce numéro.
+Cet homme ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Σίμων. Les dictionnaires rangent le nom sous le numéro 8095, celui du fils de Yaʿăqov : c'est lui, et la tribu qui sort de lui, que le texte hébreu nomme sous ce numéro.

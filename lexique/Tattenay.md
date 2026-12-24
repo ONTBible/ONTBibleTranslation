@@ -13,7 +13,7 @@
 
 ## Le gouverneur vient voir
 
-Tattənay gouverne, pour le roi de Pāřās, tout le pays à l'occident du grand fleuve. Yəřūshālayim en fait partie. Des murs y montent. Il s'y rend avec [[Shetar-Bozenay|Shəthař Bōzənay]] et demande : « *Qui vous a donné l'ordre de bâtir cette maison ?* » (*Esdras* 5:3).
+Tattənay gouverne, pour le roi de Pāřas, tout le pays à l'occident du grand fleuve. Yəřūshālayim en fait partie. Des murs y montent. Il s'y rend avec [[Shetar-Bozenay|Shəthař Bōzənay]] et demande : « *Qui vous a donné l'ordre de bâtir cette maison ?* » (*Esdras* 5:3).
 
 Les anciens répondent que le **mèlèkh** Kōřèsh l'a permis. Tattənay les laisse continuer en attendant de vérifier.
 

@@ -16,7 +16,7 @@
 
 ## Une visite sur le chantier
 
-À Yəřūshālayim, on s'est remis à bâtir la maison de Dieu. Des hommes du roi de Pāřās arrivent. [[Tattenay|Tattənay]], le gouverneur, marche en tête. Shəthař Bōzənay est nommé juste après lui, avec leurs compagnons.
+À Yəřūshālayim, on s'est remis à bâtir la maison de Dieu. Des hommes du roi de Pāřas arrivent. [[Tattenay|Tattənay]], le gouverneur, marche en tête. Shəthař Bōzənay est nommé juste après lui, avec leurs compagnons.
 
 Ils posent deux questions : qui vous a donné l'ordre de bâtir, et quels sont les noms de ceux qui dirigent (*Esdras* 5:3-4) ? Ils voient de grandes pierres, et du bois qu'on pose dans les murs. Ils n'arrêtent rien. Ils écrivent au **mèlèkh** [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] pour savoir si les bâtisseurs disent vrai.
 

@@ -49,9 +49,6 @@ shəlīḥīm
 
 — · שָׁלִיחַ
 
-Le témoin porte le verbe hébreu — *shālaḥ* (7971), huit cent quarante-
-sept emplois — et ==aucun nom d'agent en hébreu==. Le 7972 qu'on trouve
-parfois cité est ==de l'araméen==, et c'est un verbe. שָׁלִיחַ est postérieur.
+La Bible hébraïque n'emploie pas ce nom : il n'a donc pas de numéro. Elle emploie le verbe dont il vient, *shālaḥ* (7971), envoyer, huit cent quarante-sept fois. Le numéro 7972, parfois cité, est un verbe araméen. Le nom שָׁלִיחַ est apparu plus tard.
 
-Racine : 7971 · *shālaḥ*. ==Le tiret n'est pas un oubli== : le témoin ne
-porte pas ce nom, et la fiche le déclare plutôt que de se taire.
+Racine : 7971 · *shālaḥ*.

@@ -20,7 +20,7 @@ Il y a beaucoup de Ḥănanyāh dans la Bible. [[Ḥananyah-fils-de-ʿAzzur|L'un
 
 Quinze autres personnes le portent.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammāsèq]]
+- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammèsèq]]
 - [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh de la famille de Yiřməyāh]]
 - [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, chef du peuple sous Nəḥèmyāh]]
 - [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compagnon de Dāniyyéʾl]]

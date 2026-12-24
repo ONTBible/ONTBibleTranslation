@@ -14,7 +14,7 @@
 
 ## Le onzième tour
 
-Un **kohén** sert à l'autel. Mais ils sont trop nombreux pour y être tous à la fois. Le sort fixe donc l'ordre de vingt-quatre groupes, et celui d'ʾÈlyāshīv est le onzième (*1 Chroniques* 24:12). Un autre ʾÈlyāshīv est bien plus connu. Il est grand **kohén** au temps de Nəḥèmyāh, et il rebâtit avec ses frères la porte des moutons, à Yəřūshālayim (*Néhémie* 3:1). Des siècles les séparent, et rien ne dit qu'ils soient parents.
+Un **kohén** sert à l'autel. Mais ils sont trop nombreux pour y être tous à la fois. Le sort fixe donc l'ordre de vingt-quatre groupes, et celui d'ʾÈlyāshīv est le onzième (*1 Chroniques* 24:12). Un autre ʾÈlyāshīv est bien plus connu. Il est grand **kohén** au temps de Nəḥèmyāh, et il rebâtit avec ses frères la porte des Brebis, à Yəřūshālayim (*Néhémie* 3:1). Des siècles les séparent, et rien ne dit qu'ils soient parents.
 
 ## Le même nom
 

@@ -12,9 +12,9 @@
 
 (*Zakkūř* / זַכּוּר) vient du verbe *zākhař*, se souvenir.
 
-## Entre Yəřéḥō et les Poissons
+## Entre Yəřīḥō et les Poissons
 
-Sur la muraille de Yəřūshālayim, chacun a sa part. Le **kohén gādōl** et les siens font la porte des Brebis. À côté d'eux travaillent des hommes venus de Yəřéḥō, dans la vallée du Yařdén. À côté encore, il y a Zakkūř (*Néhémie* 3:2). La porte suivante est celle des Poissons. Zakkūř est le deuxième bâtisseur désigné par son nom, après [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]. Un Léwī nommé [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] s'engage plus tard à suivre la Tōřāh (*Néhémie* 10:13 (10:12)), mais rien ne dit que c'est lui.
+Sur la muraille de Yəřūshālayim, chacun a sa part. Le **kohén gādōl** et les siens font la porte des Brebis. À côté d'eux travaillent des hommes venus de Yəřīḥō, dans la vallée du Yařdén. À côté encore, il y a Zakkūř (*Néhémie* 3:2). La porte suivante est celle des Poissons. Zakkūř est le deuxième bâtisseur désigné par son nom, après [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]. Un Léwī nommé [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] s'engage plus tard à suivre la Tōřāh (*Néhémie* 10:13 (10:12)), mais rien ne dit que c'est lui.
 
 ## Voir aussi
 

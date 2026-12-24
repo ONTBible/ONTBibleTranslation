@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Mīkhāyhū* / מִיכָיְהוּ) — *mi*, qui ? *kha*, comme. Et *Yahu*. ==Qui est comme **YHWH** ?== Une question qui n'attend pas de réponse.
+(*Mīkhāyhū* / מִיכָיְהוּ) — *mi*, qui ? *kha*, comme. Et *Yāhū*. ==Qui est comme **YHWH** ?== Une question qui n'attend pas de réponse.
 
 ## Celui qui entend, et qui redit
 
@@ -22,7 +22,7 @@ Le fils de Gəmařyāhū est là, et il écoute. Le texte dit qu'il entend ==les
 
 Il descend à la maison du roi, dans la chambre du scribe. Tous les princes y sont assis, et son père parmi eux. ==Il leur redit tout ce qu'il a entendu== (36:12-13). Les princes font venir Bāřūkh, l'entendent à leur tour, et ont peur (36:14-16).
 
-Le rouleau arrive devant le roi, qui se chauffe devant un brasier : c'est l'hiver. À mesure qu'on lit, trois ou quatre colonnes à la fois, il les ==déchire== au canif du scribe et les jette au feu, jusqu'à la fin du rouleau. Son père, Gəmařyāhū, l'a supplié de ne pas le brûler ; il n'a pas écouté (36:22-25).
+Le rouleau arrive devant le roi, qui se chauffe devant un brasier : c'est l'hiver. À mesure qu'on lit, trois ou quatre colonnes à la fois, il les ==déchire== au canif du scribe et les jette au feu, jusqu'à la fin du rouleau. Gəmařyāhū, le père de Mīkhāyhū, a supplié le roi de ne pas le brûler ; il n'a pas écouté (36:22-25).
 
 Et le texte note : ==ni le roi ni ses serviteurs ne déchirèrent leurs vêtements== (36:24). C'est le même verbe, *qāřaʿ*, pour le canif du roi et pour les vêtements qu'on ne déchire pas — et c'est celui de [[Yoʾshiyyāhū]], qui avait déchiré les siens en entendant lire le livre retrouvé dans la maison de **YHWH** (*2 Rois* 22:11). Ce livre-là, c'est un Shāfān, scribe du roi, qui l'avait lu devant lui (*2 Rois* 22:10). On tient d'ordinaire ce Shāfān pour le grand-père de Mīkhāyhū ; ==le texte ne le dit pas==.
 

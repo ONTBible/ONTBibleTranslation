@@ -13,7 +13,7 @@
 
 ## Le dernier de huit rois
 
-*Genèse* 36 donne la liste des rois d'ʾĔdōm, « *avant qu'un **mèlèkh** règne sur les fils d'Yisřāʾél* » (*Genèse* 36:31). Ils sont huit. Aucun n'est le fils du précédent. Hădad vient en dernier, après [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
+*Genèse* 36 donne la liste des rois d'ʾĔdōm, « *avant qu'un **mèlèkh** règne sur les fils de Yisřāʾél* » (*Genèse* 36:31). Ils sont huit. Aucun n'est le fils du précédent. Hădad vient en dernier, après [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
 
 ## Une reine qui a un nom
 

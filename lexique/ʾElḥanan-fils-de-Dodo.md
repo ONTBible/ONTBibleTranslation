@@ -14,9 +14,9 @@
 
 ## Parmi les Trente
 
-Les Trente sont la troupe d'élite de Dāwid. Dans la liste, ʾÈlḥānān vient juste après [[ʿAsahʾel|ʿĂsāhʾél]], le frère de [[Yoʾav|Yōʾāv]] (*2 Samuel* 23:24). Son père est [[Dodo-pere-d-ʾElḥanan|Dodō]], et il est de Béth-Lèḥèm, comme Dāwid.
+Les Trente sont la troupe d'élite de Dāwid. Dans la liste, ʾÈlḥānān vient juste après [[ʿAsahʾel|ʿĂsāhʾél]], le frère de [[Yoʾav|Yōʾāv]] (*2 Samuel* 23:24). Son père est [[Dodo-pere-d-ʾElḥanan|Dodō]], et il est de Béth Lèḥèm, comme Dāwid.
 
-[[ʾElḥanan-fils-de-Yaʿare-ʾOregim|Un autre ʾÈlḥānān]] de Béth-Lèḥèm a vaincu un géant de Gath. Son père porte un nom différent. On les compte donc comme deux hommes, sans pouvoir l'affirmer.
+[[ʾElḥanan-fils-de-Yaʿare-ʾOregim|Un autre ʾÈlḥānān]] de Béth Lèḥèm a vaincu un géant de Gath. Son père porte un nom différent. On les compte donc comme deux hommes, sans pouvoir l'affirmer.
 
 ## Voir aussi
 

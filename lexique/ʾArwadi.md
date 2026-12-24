@@ -18,7 +18,7 @@ Le géographe grec Strabon la décrit au tournant de notre ère. Un rocher battu
 
 Les rois d'Assyrie la connaissent bien. L'un écrit qu'il est monté sur des navires d'ʾAřwad, un autre qu'il a reçu le tribut de cette ville « *qui est au milieu de la mer* ».
 
-La Genèse en fait un fils de [[Kenaʿan|Kənaʿan]] (Genèse 10:18). Puis Ézéchiel la montre au travail, dans son chant sur Tsōř, la grande ville marchande qu'il compare à un navire. ==Les gens de== [[Tsīdon]] ==et d'ʾAřwad en sont les rameurs== (Ézéchiel 27:8).
+La Genèse en fait un fils de [[Kenaʿan|Kənaʿan]] (Genèse 10:18). Puis Ézéchiel la montre au travail, dans son chant sur Tsoř, la grande ville marchande qu'il compare à un navire. ==Les gens de== [[Tsīdon]] ==et d'ʾAřwad en sont les rameurs== (Ézéchiel 27:8).
 
 Trois versets plus loin, les fils d'ʾAřwad sont sur ses murailles, tout autour. Leurs boucliers y sont accrochés, et ce sont eux qui ==achèvent sa beauté== (Ézéchiel 27:11). Une petite île prête à sa voisine ses bras et sa garde.
 

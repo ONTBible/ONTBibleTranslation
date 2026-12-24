@@ -2,7 +2,7 @@
 
 ## Un dernier repas
 
-C'est un enfant de Tsāřəfath, près de Tsīdōn. La sécheresse a tout pris. [[La-veuve-de-Tsarefat|Sa mère]], une veuve, ramasse du bois pour cuire ce qui reste : « *Nous le mangerons, et nous mourrons* » (*1 Rois* 17:12). Le texte ne donne pas son nom.
+C'est un enfant de Tsāřəfath, près de Tsīdon. La sécheresse a tout pris. [[La-veuve-de-Tsarefat|Sa mère]], une veuve, ramasse du bois pour cuire ce qui reste : « *Nous le mangerons, et nous mourrons* » (*1 Rois* 17:12). Le texte ne donne pas son nom.
 
 Ils ne meurent pas de faim. [[ʾEliyyahu|ʾÉliyyāhū]] loge chez eux, et la farine ne s'épuise plus.
 

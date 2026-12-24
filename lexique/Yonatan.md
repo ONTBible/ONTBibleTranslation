@@ -17,7 +17,7 @@ Une quinzaine d'hommes portent ce nom dans le texte hébreu, et la forme courte 
 
 - Le fils de [[Shaʾul-fils-de-Qish|Shāʾūl]] s'appelle presque toujours *Yōnāthān* dans *1 Samuel* 13-14, et presque toujours *Yəhōnāthān* à partir du chapitre 18. Le passage n'est pas net : *1 Samuel* 14:6 a déjà la forme longue, et 19:1 porte les deux dans le même verset. Son histoire se lit sous [[Yehonatan|Yəhōnāthān]].
 - Le fils du **kohén** ʾÈvyāthāř, coureur au service de [[Dāwid]], est *Yəhōnāthān* en *2 Samuel* 15:27 et *Yōnāthān* en *1 Rois* 1:42.
-- Un fils de Géřəshom, nommé là sous la forme longue, devient **kohén** de l'image taillée de Dan (*Juges* 18:30). Son grand-père y est [[Moshèh]] — ou Mənashshèh : un *nūn* écrit au-dessus de la ligne change l'un en l'autre. Le Talmud tient qu'il s'agit bien de Moshèh. Le verset l'aurait rattaché à Mənashshèh, le roi qui servait les idoles, parce qu'il agissait comme lui.
+- Un fils de Géřəshom, nommé là sous la forme longue, devient **kohén** de l'image taillée de Dān (*Juges* 18:30). Son grand-père y est [[Moshèh]] — ou Mənashshèh : un *nūn* écrit au-dessus de la ligne change l'un en l'autre. Le Talmud tient qu'il s'agit bien de Moshèh. Le verset l'aurait rattaché à Mənashshèh, le roi qui servait les idoles, parce qu'il agissait comme lui.
 
 Mais celui qu'on nomme le plus souvent ainsi, quand on parle des sages, ==n'est pas dans le texte hébreu==. C'est Yōnāthān ben ʿUzzīʾél, auquel la tradition attribue un *targum* — une traduction araméenne de l'Écriture.
 

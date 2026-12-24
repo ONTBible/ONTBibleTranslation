@@ -40,7 +40,7 @@ Sa maison d'origine : [[ʾAḥʾāv]], [[ʾĪzèvèl]]. Sa maison d'alliance : [
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *2 Rois* 8:18, 26 et 11 ; *2 Chroniques* 21:6, 22:2-12, 23 et 24:7. Les deux hommes de ce nom sont en *1 Chroniques* 8:26 et *Esdras* 8:7.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *2 Rois* 8:18 et 8:26, puis tout le chapitre 11 ; *2 Chroniques* 21:6, 22:2-12, 23 et 24:7. Les deux hommes de ce nom sont en *1 Chroniques* 8:26 et *Esdras* 8:7.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עתליה. Il traduit « **YHWH** est élevé », avec un point d'interrogation.
 - [*Athaliah*, dans l'*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/athaliah), 2e édition, 2007 : « peut-être “**YHWH** est seigneur” », par l'akkadien *etellu* ; la seule reine qui ait régné sur Yəhūdāh ; fille d'ʾAḥʾāv, ou peut-être de ʿOmřī.
 

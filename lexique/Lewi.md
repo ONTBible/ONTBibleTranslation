@@ -22,7 +22,7 @@ Léwī ne recevra pas de territoire. « *c'est **YHWH** qui est son héritage*�
 
 Quand **YHWH** confie le service à [[ʾAhăřon]], il lui dit de faire approcher ses frères, la tribu de Léwī : *wə-yillāwū ʿālèkhā* — ==qu'ils s'attachent à toi== (*Nombres* 18:2). C'est le verbe de la naissance, *yillāwèh*. Le texte ne le souligne pas ; il le répète.
 
-Et *Nombres* 3:12 dit ce qu'ils remplacent : **YHWH** prend les Ləwiyyīm ==à la place de tout premier-né== d'[[Yisřāʾél]]. La tribu entière tient lieu des aînés de toutes les autres.
+Et *Nombres* 3:12 dit ce qu'ils remplacent : **YHWH** prend les Ləwiyyim ==à la place de tout premier-né== d'[[Yisřāʾél]]. La tribu entière tient lieu des aînés de toutes les autres.
 
 [[Moshèh]] et [[ʾAhăřon]] sont eux-mêmes de cette maison (*Exode* 6:16-20).
 
@@ -48,4 +48,4 @@ L'autre maison des fils de Léʾāh, celle des rois : [[Yehudah|Yəhūdāh]].
 
 3878 · לֵוִי
 
-Le texte hébreu range aussi sous ce numéro l'homme, une vingtaine de fois ; le texte hébreu y nomme la tribu plus souvent, une quarantaine de fois. Le *léwī*, « celui de Léwī », est un autre mot pour lui, 3881.
+Ce numéro vaut aussi pour l'homme, une vingtaine de fois. Le texte hébreu nomme plus souvent la tribu, une quarantaine de fois. Le *léwī*, « celui de Léwī », est un autre mot pour lui, 3881.

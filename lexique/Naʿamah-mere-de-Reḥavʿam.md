@@ -19,7 +19,7 @@ Son fils [[Reḥavʿam|Řəḥavʿām]] a quarante et un ans quand il devient **
 
 ## Nommée deux fois
 
-Pour chaque **mèlèkh** de Yəhūdāh, ou presque, le récit donne le nom de la mère. Pour Naʿămāh, il le fait deux fois : au début du règne de son fils, puis quand on l'enterre. « *Et le **shém** de sa mère était Naʿămāh, l'ʿAmmonīth* » (*1 Rois* 14:31). *2 Chroniques* 12:13 le redit encore.
+Pour chaque **mèlèkh** de Yəhūdāh, ou presque, le récit donne le nom de la mère. Pour Naʿămāh, il le fait deux fois : au début du règne de son fils, puis quand on l'enterre. « *Et le **shém** de sa mère était Naʿămāh, l'ʿAmmōnīth* » (*1 Rois* 14:31). *2 Chroniques* 12:13 le redit encore.
 
 Le texte ne fait aucun commentaire. Il a pourtant raconté que Shəlomoh avait bâti un lieu de culte pour le dieu d'ʿAmmōn, sur la montagne en face de Yəřūshālayim (*1 Rois* 11:7). Il ne dit pas si c'était pour elle.
 

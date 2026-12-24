@@ -15,7 +15,7 @@
 
 ## Le troisième fils
 
-[[Shemuʾel|Shəmūʾél]] est venu à Béth-Lèḥèm chercher un futur **mèlèkh** parmi les fils de [[Yishai|Yishay]]. Ils passent devant lui l'un après l'autre. Le troisième s'avance. « *Celui-ci non plus, **YHWH** ne l'a pas choisi* » (*1 Samuel* 16:9). Le choix tombera sur le dernier, [[Dawid|Dāwid]].
+[[Shemuʾel|Shəmūʾél]] est venu à Béth Lèḥèm chercher un futur **mèlèkh** parmi les fils de [[Yishai|Yishay]]. Ils passent devant lui l'un après l'autre. Le troisième s'avance. « *Celui-ci non plus, **YHWH** ne l'a pas choisi* » (*1 Samuel* 16:9). Le choix tombera sur le dernier, [[Dawid|Dāwid]].
 
 Peu après, ses deux aînés et lui partent à la guerre avec Shāʾūl, contre les Pəlishtīm (*1 Samuel* 17:13). C'est à eux que Dāwid apporte du pain, le jour où il affronte Golyāth.
 

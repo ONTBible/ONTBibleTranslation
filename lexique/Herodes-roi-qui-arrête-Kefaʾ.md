@@ -20,7 +20,7 @@ Seize soldats se relaient pour le garder. La nuit, Kéfāʾ dort entre deux d'en
 
 ## « La voix d'un dieu »
 
-Il descend ensuite à Kaisareia. Il est en colère contre les villes de Tsoř et de Tsīdōn. Elles ont besoin de la nourriture qui vient de son pays et viennent demander la paix.
+Il descend ensuite à Kaisareia. Il est en colère contre les villes de Tsoř et de Tsīdon. Elles ont besoin de la nourriture qui vient de son pays et viennent demander la paix.
 
 Au jour fixé, il met son vêtement royal, s'assied et leur parle. Le peuple crie : « *C'est la voix d'un dieu, pas d'un homme !* » (*Actes* 12:22). ==Il ne rend pas la **kāvōd**, l'honneur, à **ʾĔlohīm**.== Aussitôt, le **malʾākh** du Seigneur le frappe. Il meurt rongé par les vers (*Actes* 12:23).
 

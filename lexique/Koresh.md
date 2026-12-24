@@ -27,13 +27,13 @@ Les deux gestes sont les mêmes, et dans les deux textes : ==la main saisie, le 
 
 « **YHWH** *réveilla la* **řūaḥ** *de Kōřèsh, roi de* [[Pāřas]] » — et le roi fait crier dans tout son royaume : « *tous les royaumes de* l'**ʾèřèts**, **YHWH** *me les a donnés, et il m'a chargé de lui bâtir une maison à Yəřūshālayim* » (*Esdras* 1:1-2).
 
-Puis il rend ce que [[Nevukhadnettsar|Nəvūkhadnèʾttsař]] avait pris. *Esdras* 1:7 emploie ==le même verbe pour les deux rois== : Kōřèsh *fait sortir* les **kélīm** de la maison de **YHWH**, que Nəvūkhadnèʾttsař avait *fait sortir* de Yəřūshālayim. Cinq mille quatre cents objets d'or et d'argent remontent avec les exilés. *Ésaïe* 45:13 l'avait dit d'avance : il renverra les exilés « *ni pour un prix, ni pour un présent* ».
+Puis il rend ce que [[Nevukhadnettsar|Nəvūkhadnètstsař]] avait pris. *Esdras* 1:7 emploie ==le même verbe pour les deux rois== : Kōřèsh *fait sortir* les **kélīm** de la maison de **YHWH**, que Nəvūkhadnètstsař avait *fait sortir* de Yəřūshālayim. Cinq mille quatre cents objets d'or et d'argent remontent avec les exilés. *Ésaïe* 45:13 l'avait dit d'avance : il renverra les exilés « *ni pour un prix, ni pour un présent* ».
 
 Le décret finit sur un seul mot : *wə-yāʿal* — « *et qu'il monte* » (*2 Chroniques* 36:23). Dans l'ordre des livres que donne le Talmud de Bāvèl, et que suivent les Bibles hébraïques imprimées, c'est le dernier mot de toute la Bible hébraïque.
 
 ## Voir aussi
 
-Son royaume : [[Pāřas]], et [[Madai|Māday]] à ses côtés. Celui dont il défait l'œuvre : [[Nevukhadnettsar|Nəvūkhadnèʾttsař]]. Ce qu'il fait rebâtir : [[Yerushalayim|Yəřūshālayim]]. Le roi qui confirmera son décret : [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]. Ce qu'on l'appelle : **řoʿèh**.
+Son royaume : [[Pāřas]], et [[Madai|Māday]] à ses côtés. Celui dont il défait l'œuvre : [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Ce qu'il fait rebâtir : [[Yerushalayim|Yəřūshālayim]]. Le roi qui confirmera son décret : [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]. Ce qu'on l'appelle : **řoʿèh**.
 
 ## D'où nous le savons
 

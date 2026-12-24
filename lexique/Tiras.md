@@ -33,5 +33,4 @@ Sa maison : [[Yafet|Yèfèth]] son père ; ses frères [[Gomer|Gomèř]], [[Mago
 
 8494 · תִּירָס
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 10:2*.
+On lit ce nom en *Genèse* 10:2.

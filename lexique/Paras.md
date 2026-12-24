@@ -24,15 +24,15 @@ Un soir, à [[Bāvèl]], le roi boit dans les **kélīm** d'or pris à la maison
 
 ## Le *sař* de Pāřas
 
-*Daniel* 10 regarde le même empire d'un autre endroit. Un envoyé que le texte ne nomme pas vient vers [[Dāniyyéʾl]], et lui explique son retard : « *le sar du royaume de Pāřas s'est tenu contre moi vingt et un jours ; et voici que [[Mīkhāʾél]], l'un des premiers sāřīm, est venu à mon aide* » (*Daniel* 10:13).
+*Daniel* 10 regarde le même empire d'un autre endroit. Un envoyé que le texte ne nomme pas vient vers [[Dāniyyéʾl]], et lui explique son retard : « *le **sař** du royaume de Pāřas s'est tenu contre moi vingt et un jours ; et voici que [[Mīkhāʾél]], l'un des premiers **sāřīm**, est venu à mon aide* » (*Daniel* 10:13).
 
 **Sař** (*sař* / שַׂר) est un mot de charge : le chef d'une armée, le haut fonctionnaire d'une cour. La Bible l'emploie pour des hommes, et ici pour une figure que l'on ne voit pas, ==attachée à un royaume==. Le même verset s'achève sur « *les rois de Pāřas* », auprès desquels l'envoyé est resté ; le texte nomme les deux dans une seule phrase et ne dit pas ce qui les relie.
 
 Vingt et un jours : c'est la durée exacte du deuil que Dāniyyéʾl vient de tenir, ==trois semaines== sans pain de choix, sans viande ni vin (*Daniel* 10:2-3). Le texte pose les deux durées côte à côte, et n'en dit pas plus.
 
-Et la suite élargit la scène : « *je retourne combattre le sar de Pāřas ; et quand je sortirai, voici que viendra le sar de [[Yāwān]]* » (*Daniel* 10:20). La succession des empires, Pāřas puis Yāwān, est racontée aussi ==de ce côté-là==.
+Et la suite élargit la scène : « *je retourne combattre le **sař** de Pāřas ; et quand je sortirai, voici que viendra le **sař** de [[Yāwān]]* » (*Daniel* 10:20). La succession des empires, Pāřas puis Yāwān, est racontée aussi ==de ce côté-là==.
 
-Ce qu'est ce **sař**, le texte ne le dit pas. Il ne l'appelle pas **malʾākh**, ne dit ni d'où il vient ni comment se mène le combat. Un verset plus ancien touche à la question sans la régler : *Deutéronome* 32:8 dit que ʿÈlyōn fixa les limites des peuples « *selon le nombre des fils d'Yisřāʾél* ». Un manuscrit de Qumrân y lit « *des fils de* **ʾĔlohīm** », et la Septante « des **malʾākhīm** de Dieu ». Les manuscrits ne s'accordent pas, et *Daniel* ne tranche pas.
+Ce qu'est ce **sař**, le texte ne le dit pas. Il ne l'appelle pas **malʾākh**, ne dit ni d'où il vient ni comment se mène le combat. Un verset plus ancien touche à la question sans la régler : *Deutéronome* 32:8 dit que ʿÈlyōn fixa les limites des peuples « *selon le nombre des fils de Yisřāʾél* ». Un manuscrit de Qumrân y lit « *des fils de* **ʾĔlohīm** », et la Septante « des **malʾākhīm** de Dieu ». Les manuscrits ne s'accordent pas, et *Daniel* ne tranche pas.
 
 ## Voir aussi
 

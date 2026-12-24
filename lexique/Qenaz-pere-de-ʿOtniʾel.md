@@ -13,7 +13,7 @@
 
 ## Un nom dans la phrase de son fils
 
-Qənaz ne fait rien dans le récit. On le nomme pour dire qui est [[ʿOtniʾel|ʿOthnīʾél]], l'homme qui prend Qiřyath Séfèř (*Josué* 15:17), puis le premier juge d'Yisřāʾél (*Juges* 3:9). *1 Chroniques* 4:13 lui donne un second fils, [[Serayah-fils-de-Qenaz|Səřāyāh]].
+Qənaz ne fait rien dans le récit. On le nomme pour dire qui est [[ʿOtniʾel|ʿOthnīʾél]], l'homme qui prend Qiřyath Séfèř (*Josué* 15:17), puis le premier juge de Yisřāʾél (*Juges* 3:9). *1 Chroniques* 4:13 lui donne un second fils, [[Serayah-fils-de-Qenaz|Səřāyāh]].
 
 ## Frère de Kālév ?
 

@@ -47,5 +47,4 @@ Lūd
 
 3865 · לוּד
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 10:22*.
+On lit ce nom en *Genèse* 10:22.

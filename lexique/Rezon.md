@@ -16,7 +16,7 @@
 
 Řəzōn, fils d'[[ʾElyadaʿ-pere-de-Rezon|ʾÈlyādāʿ]], sert d'abord [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** de Tsōvāh. Il le quitte en fuyant. Quand Dāwid frappe Tsōvāh, il rassemble des hommes et devient leur **sař**, leur chef. La bande s'installe à Dammèsèq et y prend le pouvoir (*1 Rois* 11:23-24).
 
-Le récit dit que **ʾĔlohīm** l'a fait lever contre [[Shelomoh|Shəlomoh]]. Il reste l'ennemi d'Yisřāʾél « *tous les jours de Shəlomoh* », et il règne sur ʾĂřām (*1 Rois* 11:25).
+Le récit dit que **ʾĔlohīm** l'a fait lever contre [[Shelomoh|Shəlomoh]]. Il reste l'ennemi de Yisřāʾél « *tous les jours de Shəlomoh* », et il règne sur ʾĂřām (*1 Rois* 11:25).
 
 ## Voir aussi
 

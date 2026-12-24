@@ -13,7 +13,7 @@
 
 ## Deux hommes du même clan
 
-Gāřév est l'un des Trente, l'élite des combattants de Dāwid. Il est Yithřī, comme [[ʿIraʾ-le-Yitri|ʿĪřāʾ]], nommé juste avant lui (*2 Samuel* 23:38). Les Yithřī sont une des familles de Qiřyath-Yəʿāřīm (*1 Chroniques* 2:53). C'est la ville où l'arche de **YHWH** était restée avant que Dāwid aille la chercher.
+Gāřév est l'un des Trente, l'élite des combattants de Dāwid. Il est Yithřī, comme [[ʿIraʾ-le-Yitri|ʿĪřāʾ]], nommé juste avant lui (*2 Samuel* 23:38). Les Yithřī sont une des familles de Qiřyath Yəʿāřīm (*1 Chroniques* 2:53). C'est la ville où l'arche de **YHWH** était restée avant que Dāwid aille la chercher.
 
 Une colline proche de Yəřūshālayim s'appelle aussi Gāřév (*Jérémie* 31:39). Aucun verset ne la relie à cet homme.
 

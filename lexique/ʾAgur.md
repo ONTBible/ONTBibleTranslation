@@ -12,7 +12,7 @@
 
 (*ʾĀgūř* / אָגוּר) — un nom qui n'a qu'un seul porteur, et qu'un seul verset donne : « *paroles d'ʾĀgūř, fils de Yāqèh* » (*Proverbes* 30:1).
 
-Il a la forme d'un participe passif de *ʾagar*, ==amasser== — le verbe de la fourmi qui amasse sa nourriture au temps de la moisson (*Proverbes* 6:8). ʾĀgūř serait « celui qui est amassé », ou « recueilli ». D'autres pensent à un mot arabe et araméen qui dit ==l'homme à gages==. Le texte ne l'explique pas.
+Il a la forme d'un participe passif de *ʾāgař*, ==amasser== — le verbe de la fourmi qui amasse sa nourriture au temps de la moisson (*Proverbes* 6:8). ʾĀgūř serait « celui qui est amassé », ou « recueilli ». D'autres pensent à un mot arabe et araméen qui dit ==l'homme à gages==. Le texte ne l'explique pas.
 
 Les commentateurs rabbiniques, plus tard, y verront un autre nom de [[Shelomoh|Shəlomoh]], celui qui a amassé la Torah, puis l'a rejetée. Le chapitre, lui, ne nomme pas Shəlomoh.
 

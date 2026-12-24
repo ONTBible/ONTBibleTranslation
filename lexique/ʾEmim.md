@@ -35,5 +35,4 @@ Où : à [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]].
 
 368 · אֵימִים
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 14:5*.
+On lit ce nom en *Genèse* 14:5.

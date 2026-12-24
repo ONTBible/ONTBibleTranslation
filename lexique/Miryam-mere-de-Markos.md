@@ -9,7 +9,7 @@
 
 ## Le shém
 
-(*Miřyām* / מִרְיָם | *Maria* / Μαρία). C'est le nom hébreu de la sœur de Mosheh, écrit à la grecque. On ne sait pas ce qu'il veut dire.
+(*Miřyām* / מִרְיָם | *Maria* / Μαρία). C'est le nom hébreu de la sœur de Moshèh, écrit à la grecque. On ne sait pas ce qu'il veut dire.
 
 ## Une maison où l'on prie la nuit
 

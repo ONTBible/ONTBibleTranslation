@@ -32,7 +32,7 @@ Sa maison : [[Léʾāh]] sa mère, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] son 
 
 Ce que son nom deviendra : [[Yissākhāř]], la tribu.
 
-Le même **shém**, porté par un autre : un portier, septième fils d'ʿOved-ʾEdom (*1 Chroniques* 26:5).
+Le même **shém**, porté par un autre : un portier, septième fils d'ʿOvéd ʾĔdōm (*1 Chroniques* 26:5).
 
 ## Le même nom
 

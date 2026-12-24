@@ -12,7 +12,7 @@
 
 ## Le shém
 
-(*Řəḥūm* / רְחוּם). Le nom veut peut-être dire « compassion ». D'autres Řəḥūm sont des hommes de Yisřāʾél. Celui-ci sert le roi de Pāřās.
+(*Řəḥūm* / רְחוּם). Le nom veut peut-être dire « compassion ». D'autres Řəḥūm sont des hommes de Yisřāʾél. Celui-ci sert le roi de Pāřas.
 
 ## Celui qui donne les ordres
 

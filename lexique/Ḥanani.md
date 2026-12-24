@@ -34,7 +34,7 @@ Ce Yéhūʾ n'est pas [[Yéhūʾ]] le roi, fils de Yəhōshāfāt fils de Nimsh�
 
 ## D'autres porteurs
 
-Ḥănānī, ==le frère de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]==, qui vient de [[Yehudah|Yəhūdāh]] à Shūshān lui apprendre que la muraille de [[Yerushalayim|Yəřūshālayim]] est brisée et ses portes brûlées (Néhémie 1:2-3). C'est par lui que commence tout le livre de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], et c'est à lui que [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] confiera ensuite la ville (Néhémie 7:2).
+Ḥănānī, ==le frère de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]==, qui vient de [[Yehudah|Yəhūdāh]] à Shūshan lui apprendre que la muraille de [[Yerushalayim|Yəřūshālayim]] est brisée et ses portes brûlées (Néhémie 1:2-3). C'est par lui que commence tout le livre de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], et c'est à lui que [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] confiera ensuite la ville (Néhémie 7:2).
 
 Un chantre, fils de Hémān (1 Chroniques 25:4) ; un **kohén** du retour (Esdras 10:20) ; un musicien, le jour où l'on dédie la muraille (Néhémie 12:36). ==Aucun d'eux n'est le voyant.==
 

@@ -32,7 +32,7 @@ Dans la liste, beaucoup de noms ne sont pas seulement ceux de personnes. [[Mesha
 
 ## Un seul Kālév, ou deux ?
 
-Un autre [[Kalev|Kālév]] est bien plus célèbre. Il est fils de Yəfunnèh. Mosheh l'envoie explorer le pays de Kənaʿan, et il reçoit la ville de Ḥèvřōn (*Josué* 14:13).
+Un autre [[Kalev|Kālév]] est bien plus célèbre. Il est fils de Yəfunnèh. Moshèh l'envoie explorer le pays de Kənaʿan, et il reçoit la ville de Ḥèvřōn (*Josué* 14:13).
 
 Les deux se ressemblent. Tous deux sont de Yəhūdāh, tous deux touchent à Ḥèvřōn. Et la liste finit par ces mots : « *La fille de Kālév, c'est ʿAkhsāh* » (*1 Chroniques* 2:49). Or ʿAkhsāh est aussi la fille du Kālév de *Josué* 15:16.
 

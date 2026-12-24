@@ -21,7 +21,7 @@ Le texte ne relie pas lui-même ce mot au nom de l'homme. Il emploie le même de
 
 Il est ==**kohén**==, fils de Būzī, déporté en [[Kasdīm]] avec le roi Yəhōyākhīn. ==Un **kohén** sans maison de **YHWH**==, très loin de l'autel où il aurait dû servir. Il habite au bord du [[Kevar|Kəvāř]], un canal qu'on situe près de Nippur.
 
-« *La trentième année* » : peut-être la sienne — l'âge où les Lewites entraient en service (*Nombres* 4:3). Le texte ne le précise pas. Ce jour-là, ==les **shāmayim** s'ouvrent== (*Ézéchiel* 1:1).
+« *La trentième année* » : peut-être la sienne — l'âge où les Ləwiyyim entraient en service (*Nombres* 4:3). Le texte ne le précise pas. Ce jour-là, ==les **shāmayim** s'ouvrent== (*Ézéchiel* 1:1).
 
 Ce qu'il voit, il ne le nomme jamais en face. Tout est *comme*, *l'apparence de*, *la ressemblance de*. Et quand il arrive au sommet, la phrase s'empile : « *c'était l'apparence de la ressemblance du* **kāvōd** *de* **YHWH** » (*Ézéchiel* 1:28). ==Trois écrans avant la chose.== Puis il tombe sur sa face.
 

@@ -59,7 +59,7 @@ Celui qui annonce le vœu accompli : [[Yōʾél]].
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Nombres* 11:14-30. Le nom y paraît deux fois, aux versets 26 et 27.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אלדד : « Dieu a aimé ». Il pense que c'est le même homme que *ʾĔlīdād*, le chef de la tribu de Binyāmīn, en *Nombres* 34:21.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אלדד : « Dieu a aimé ». Il pense que c'est le même homme que *ʾĔlīdād*, le chef de la tribu de Binyāmin, en *Nombres* 34:21.
 - Les anciennes traductions de *Nombres* 11:25 : la [Septante](https://ebible.org/grcbrent/NUM11.htm), [Onqelos](https://www.sefaria.org/Onkelos_Numbers.11.25) et la [Vulgate](https://www.thelatinlibrary.com/bible/numbers.shtml). [Rashi](https://www.sefaria.org/Rashi_on_Numbers.11.25) donne les deux sens.
 - [Talmud de Babylone, *Sanhedrin* 17a](https://www.sefaria.org/Sanhedrin.17a) : pourquoi ils étaient restés, et ce qu'ils auraient annoncé.
 - [*Le Pasteur* d'Hermas, *Vision* II, 3](https://www.newadvent.org/fathers/02011.htm), en traduction anglaise : la phrase citée du livre d'ʾÈldād et Médād.

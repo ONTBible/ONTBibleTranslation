@@ -33,7 +33,7 @@ Son nom est à côté de celui de Shāʾūl en tête de plusieurs lettres. Aux d
 
 Deux lettres lui sont adressées. Dans la première, il est à Efesos et doit empêcher certains d'enseigner autre chose (*1 Timothée* 1:3). Il est encore jeune : « *Que personne ne méprise ta jeunesse* » (*1 Timothée* 4:12). Il a souvent mal au ventre. Shāʾūl lui conseille de ne plus boire seulement de l'eau, mais aussi un peu de vin (*1 Timothée* 5:23).
 
-Dans la seconde, Shāʾūl est prisonnier et presque seul. Il se souvient des larmes de Timotheos et voudrait le revoir. « *Hâte-toi de venir avant l'hiver* » (*2 Timothée* 4:21). Qu'il apporte le manteau laissé à Troas, et les livres. On ne sait pas s'il est arrivé à temps.
+Dans la seconde, Shāʾūl est prisonnier et presque seul. Il se souvient des larmes de Timotheos et voudrait le revoir. « *Hâte-toi de venir avant l'hiver* » (*2 Timothée* 4:21). Qu'il apporte le manteau laissé à Trōas, et les livres. On ne sait pas s'il est arrivé à temps.
 
 ## Libéré
 

@@ -54,10 +54,4 @@ Sa ville : [[Shālém]].
 
 4442 · מַלְכִּי־צֶדֶק
 
-==Un seul numéro, pour un nom que le témoin écrit en plusieurs mots.== Il
-marque le premier segment d'un `+` et donne le numéro au dernier —
-*Bə-řéʾshīth 14:18* :
-
-    וּמַלְכִּי[4442+] צֶדֶק[4442]
-
-Le `+` dit ==« ce mot continue »==, non un autre lemme.
+Le nom s'écrit en deux mots, mais les dictionnaires le comptent comme un seul nom, avec un seul numéro (*Genèse* 14:18).

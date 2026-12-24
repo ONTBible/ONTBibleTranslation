@@ -49,7 +49,7 @@ Un fils de [[Dāwid]], né d'ʾĂvīgayil (*1 Chroniques* 3:1). Un **kohén** de
 
 Les envoyés qui lui parlent : [[Gavřīʾél]], [[Mīkhāʾél]].
 
-Les empires de son temps : [[Bāvèl]], [[Nevukhadnettsar|Nəvūkhadnèʾttsař]], [[Pāřas]], [[Dareyawesh-le-Madi|Dāřəyāwèsh]], [[Kōřèsh]].
+Les empires de son temps : [[Bāvèl]], [[Nevukhadnettsar|Nəvūkhadnètstsař]], [[Pāřas]], [[Dareyawesh-le-Madi|Dāřəyāwèsh]], [[Kōřèsh]].
 
 Ses compagnons de [[Yehudah|Yəhūdāh]] : [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]] et les deux autres, qu'on renomme avec lui.
 

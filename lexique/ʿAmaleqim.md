@@ -53,5 +53,4 @@ Ceux qui les frappent : [[Kedorlaʿomer|Kədořlāʿomèř]], [[ʾAmřāfèl]], 
 
 6003 · עֲמָלֵקִי
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 14:7*.
+On lit ce nom en *Genèse* 14:7.

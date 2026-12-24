@@ -30,7 +30,7 @@ Celle dont il est le titre : [[Devorah|Dəvōřāh]]. Les torches : [[Gidʿōn]]
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom n'y paraît qu'en Juges 4:4. La torche, *lappīd*, y paraît 14 fois, et son pluriel est toujours en *-īm*.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom n'y paraît qu'en *Juges* 4:4. La torche, *lappīd*, y paraît 14 fois, et son pluriel est toujours en *-īm*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לַפִּידוֹת. Ils y voient un homme, le mari de Dəvōřāh, et renvoient la question de la forme féminine aux commentateurs.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/deborah), 2e éd., 2007, à l'article « Deborah ». Il rapporte la tradition qui fait de Lappīdōth un autre nom de Bāřāq (*Seder Eliyahu Rabbah*, 10), et cette autre explication : il faisait des mèches pour le sanctuaire.
 

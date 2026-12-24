@@ -15,7 +15,7 @@
 
 Ḥèzyōn n'apparaît qu'au moment où l'on présente son petit-fils. [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** de Yəhūdāh, envoie de l'argent et de l'or à [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], « *fils de Tavřimmon, fils de Ḥèzyōn, **mèlèkh** d'ʾĂřām, qui habitait à Dammèsèq* » (*1 Rois* 15:18).
 
-Trois générations sont ainsi nommées d'un coup. Le texte ne dit pas clairement si Ḥèzyōn a régné lui aussi. ʾĂřām est le pays voisin d'Yisřāʾél, au septentrion.
+Trois générations sont ainsi nommées d'un coup. Le texte ne dit pas clairement si Ḥèzyōn a régné lui aussi. ʾĂřām est le pays voisin de Yisřāʾél, au septentrion.
 
 ## Voir aussi
 

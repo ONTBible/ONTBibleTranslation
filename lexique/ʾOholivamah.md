@@ -26,7 +26,7 @@ Ses fils y deviennent des chefs, et on les appelle par le nom de leur mère : «
 
 ## Un nom de chef
 
-À la fin du chapitre, une autre liste donne les chefs d'ʾÈdōm « *selon leurs lieux* ». On y lit « *le chef ʾOhŏlīvāmāh* » (*Genèse* 36:40-41). C'est peut-être un groupe ou un endroit qui avait pris son nom. La liste ne donne pas de précision.
+À la fin du chapitre, une autre liste donne les chefs d'ʾĔdōm « *selon leurs lieux* ». On y lit « *le chef ʾOhŏlīvāmāh* » (*Genèse* 36:40-41). C'est peut-être un groupe ou un endroit qui avait pris son nom. La liste ne donne pas de précision.
 
 ## Voir aussi
 

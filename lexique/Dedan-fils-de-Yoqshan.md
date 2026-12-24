@@ -15,7 +15,7 @@
 
 Dədān est un petit-fils d'[[ʾAvraham|ʾAvřāhām]] et de [[Qeturah|Qətūřāh]]. Ses trois fils portent des noms au pluriel, comme des noms de peuples : ʾAshshūřim, Lətūshīm et Ləʾummīm (*Genèse* 25:3).
 
-Dədān est aussi un peuple d'Arabie. Ses caravanes passent la nuit dans les broussailles (*Ésaïe* 21:13), et il vend à la ville de Tsōř des couvertures de selle (*Ézéchiel* 27:20). Mais un autre Dədān est fils de Řaʿmāh (*Genèse* 10:7). Le texte ne dit pas duquel vient ce peuple.
+Dədān est aussi un peuple d'Arabie. Ses caravanes passent la nuit dans les broussailles (*Ésaïe* 21:13), et il vend à la ville de Tsoř des couvertures de selle (*Ézéchiel* 27:20). Mais un autre Dədān est fils de Řaʿmāh (*Genèse* 10:7). Le texte ne dit pas duquel vient ce peuple.
 
 ## Voir aussi
 

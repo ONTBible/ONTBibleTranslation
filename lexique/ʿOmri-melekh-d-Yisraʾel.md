@@ -1,4 +1,4 @@
-# ʿOmřī, mèlèkh d'Yisřāʾél
+# ʿOmřī, mèlèkh de Yisřāʾél
 
 ## Prononciation
 
@@ -14,7 +14,7 @@
 
 ## Choisi par les soldats
 
-ʿOmřī est le général de l'armée d'Yisřāʾél. Il campe avec ses hommes devant Gibbəthōn, une ville des Pəlishtīm. On apprend que [[Zimri-melekh-pendant-sept-jours|Zimřī]], un officier des chars, a tué le **mèlèkh** à Tiřtsāh. Le jour même, en plein camp, les soldats font d'ʿOmřī leur **mèlèkh** (*1 Rois* 16:16).
+ʿOmřī est le général de l'armée de Yisřāʾél. Il campe avec ses hommes devant Gibbəthōn, une ville des Pəlishtīm. On apprend que [[Zimri-melekh-pendant-sept-jours|Zimřī]], un officier des chars, a tué le **mèlèkh** à Tiřtsāh. Le jour même, en plein camp, les soldats font d'ʿOmřī leur **mèlèkh** (*1 Rois* 16:16).
 
 Il lève le siège et marche sur Tiřtsāh. La ville tombe. Zimřī brûle avec le palais.
 
@@ -28,7 +28,7 @@ Rien n'est encore gagné. La moitié du peuple veut un autre **mèlèkh**, [[Tiv
 
 Pendant six ans, ʿOmřī règne à Tiřtsāh. Puis il se donne une capitale neuve.
 
-Il choisit une montagne et l'achète à son propriétaire, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], pour deux *kikkāř* d'argent. Un *kikkāř* pèse plus de trente kilos. ==Il y bâtit une ville et l'appelle Shoməřōn, d'après le nom du vendeur== (*1 Rois* 16:24). Les **məlākhīm** d'Yisřāʾél y régneront jusqu'à la fin du pays, et c'est là qu'on l'enterre.
+Il choisit une montagne et l'achète à son propriétaire, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], pour deux *kikkāř* d'argent. Un *kikkāř* pèse plus de trente kilos. ==Il y bâtit une ville et l'appelle Shoməřōn, d'après le nom du vendeur== (*1 Rois* 16:24). Les **məlākhīm** de Yisřāʾél y régneront jusqu'à la fin du pays, et c'est là qu'on l'enterre.
 
 ## Ce que le livre en retient
 

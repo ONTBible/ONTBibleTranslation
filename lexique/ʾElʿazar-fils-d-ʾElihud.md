@@ -16,7 +16,7 @@
 
 En comptant depuis [[Yosef-epoux-de-Miryam|Yōséf]], l'époux de Miřyām, on remonte à Yaʿăqov, son père, puis à [[Mattan-fils-d-ʾElʿazar|Mattān]], son grand-père, puis à ʾÈlʿāzāř (*Matthieu* 1:15-16).
 
-Son nom était très porté. Le premier à l'avoir est un fils d'ʾAhăřon, **kohén** après son père. Deux hommes que Yéshūaʿ nomme ou rencontre ont ce même nom sous une forme grecque plus courte, *Lazaros* : le [[ʾElʿazar-le-pauvre|pauvre]] d'un de ses récits, et le [[ʾElʿazar-de-Beit-Anyah|frère]] de Miřyām et de Martha.
+Son nom était très porté. Le premier à l'avoir est un fils d'ʾAhăřon, **kohén** après son père. Deux hommes que Yéshūaʿ nomme ou rencontre ont ce même nom sous une forme grecque plus courte, *Lazaros* : le [[ʾElʿazar-le-pauvre|pauvre]] d'un de ses récits, et le [[ʾElʿazar-de-Beit-Anyah|frère]] de Miřyām et de Marta.
 
 ## Voir aussi
 

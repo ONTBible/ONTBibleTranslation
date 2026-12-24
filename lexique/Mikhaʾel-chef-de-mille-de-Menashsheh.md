@@ -13,7 +13,7 @@
 
 ## Contre la bande
 
-Mīkhāʾél commande mille hommes de la tribu de Mənashshèh. Il rejoint [[Dawid|Dāwid]] qui rentre à Tsiqlag (*1 Chroniques* 12:21 (12:20)). Il arrive à temps. Lui et ses six compagnons aident Dāwid « *contre la bande* » (*1 Chroniques* 12:22 (12:21)). Il s'agit sans doute des pillards ʿĂmāléqī. Ils viennent de brûler Tsiqlag et d'emmener les femmes et les enfants (*1 Samuel* 30:1-2). Après cela, les sept chefs deviennent des **sāřīm**, des chefs, dans l'armée de Dāwid.
+Mīkhāʾél commande mille hommes de la tribu de Mənashshèh. Il rejoint [[Dawid|Dāwid]] qui rentre à Tsīqəlag (*1 Chroniques* 12:21 (12:20)). Il arrive à temps. Lui et ses six compagnons aident Dāwid « *contre la bande* » (*1 Chroniques* 12:22 (12:21)). Il s'agit sans doute des pillards ʿĂmāléqī. Ils viennent de brûler Tsīqəlag et d'emmener les femmes et les enfants (*1 Samuel* 30:1-2). Après cela, les sept chefs deviennent des **sāřīm**, des chefs, dans l'armée de Dāwid.
 
 ## Le même nom
 

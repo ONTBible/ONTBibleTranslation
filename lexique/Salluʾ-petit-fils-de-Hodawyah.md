@@ -16,7 +16,7 @@
 
 Quand Yəřūshālayim se repeuple, après le retour de Bāvèl, la liste cite d'abord des gens de Yəhūdāh, puis ceux de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Sallūʾ ouvre ce second groupe, avec les noms de son père [[Meshullam-fils-de-Hodawyah|Məshullām]] et de son grand-père [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] (*1 Chroniques* 9:7).
 
-Au total, ceux de sa tribu sont 956 dans la ville (*1 Chroniques* 9:9). *Néhémie* 11:7 commence aussi le groupe de Binyāmin par [[Salluʾ-descendant-de-Yoʿed|un Salluʾ]], sans doute le même.
+Au total, ceux de sa tribu sont 956 dans la ville (*1 Chroniques* 9:9). *Néhémie* 11:7 commence aussi le groupe de Binyāmin par [[Salluʾ-descendant-de-Yoʿed|un Sallūʾ]], sans doute le même.
 
 ## Voir aussi
 
@@ -26,7 +26,7 @@ Sa maison : [[Meshullam-fils-de-Hodawyah|Məshullām]] son père.
 
 Une autre personne le porte.
 
-- [[Salluʾ-descendant-de-Yoʿed|Salluʾ, descendant de Yōʿéd]]
+- [[Salluʾ-descendant-de-Yoʿed|Sallūʾ, descendant de Yōʿéd]]
 
 ## D'où nous le savons
 

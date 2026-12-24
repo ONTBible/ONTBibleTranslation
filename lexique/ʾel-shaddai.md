@@ -15,7 +15,7 @@ Un homme de quatre-vingt-dix-neuf ans, sans enfant de sa **ʾishshāh**, à qui 
 Retiens le moment plutôt que l'étymologie, parce que le moment est sûr et l'étymologie ne l'est pas. Les savants hésitent depuis longtemps, et voici les pistes les plus suivies.
 
 - *Shādad*, un verbe qui dit la violence qui dévaste. Les **nəvīʾīm** jouent sur cette ressemblance : le jour de **YHWH** vient « *comme une dévastation de Shadday* », *shod mi-Shadday* (*Joël* 1:15, et de même *Ésaïe* 13:6). Mais un jeu de sons n'est pas une origine.
-- L'akkadien *shadū*, la montagne, ce qui domine et ne bouge pas.
+- L'akkadien *šadû*, la montagne, ce qui domine et ne bouge pas.
 - Une lecture des rabbins, *shè-day* : ==celui qui suffit==, ou celui qui dit « assez ». Le Talmud raconte que le monde s'étendait sans fin à sa création, jusqu'à ce qu'il lui dise *day*, « assez ».
 
 D'autres encore ont été proposées. Aucune ne s'impose, et le corpus ne tranche pas.
@@ -34,7 +34,7 @@ Le nom fonctionne comme les autres composés avec *El*. **ʾÉl ʿÈlyōn**, cel
 
 ## Pourquoi il reste en hébreu
 
-« Le Tout-Puissant » vient du grec *pantokratōř* et du latin *omnipotens*. C'est choisir une piste et fermer les autres. Et la Septante elle-même ne traduit pas ainsi dans la *Genèse* : elle dit simplement « ton Dieu » ou « mon Dieu ». L'ONT garde le nom tel qu'il fut entendu.
+« Le Tout-Puissant » vient du grec *pantokratōr* et du latin *omnipotens*. C'est choisir une piste et fermer les autres. Et la Septante elle-même ne traduit pas ainsi dans la *Genèse* : elle dit simplement « ton Dieu » ou « mon Dieu ». L'ONT garde le nom tel qu'il fut entendu.
 
 ## D'où nous le savons
 

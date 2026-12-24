@@ -29,7 +29,7 @@ Le dernier mot des **nəvīʾīm** sur elle est inattendu. [[Zekharyah-le-naviʾ
 
 ## La pierre du temple
 
-On la situe aujourd'hui à Tel Miqne, à trente-cinq kilomètres à l'occident de Yəřūshālayim. Des fouilleurs y ont dégagé un grand sanctuaire. En 1996, ils ont trouvé au fond une pierre écrite, du septième siècle avant notre ère : « *Le temple qu'a bâti ʾAkhīsh, fils de Pādī… chef d'ʿÈqřōn, pour sa dame.* »
+On la situe aujourd'hui à Tel Miqne, à trente-cinq kilomètres à l'occident de Yəřūshālayim. Des fouilleurs y ont dégagé un grand sanctuaire. En 1996, ils ont trouvé au fond une pierre écrite, du septième siècle avant notre ère : « *Le temple qu'a bâti ʾĀkhīsh, fils de Pādī… chef d'ʿÈqřōn, pour sa dame.* »
 
 Le nom de la ville est dessus, et ==ce sont ses propres habitants qui l'ont écrit==. Le nom du bâtisseur fait dresser l'oreille : un autre ʾĀkhīsh, bien avant lui, régnait à [[Gat|Gath]] quand [[Dāwid]] vint s'y réfugier (*1 Samuel* 21:11 (21:10)).
 

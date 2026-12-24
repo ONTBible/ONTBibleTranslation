@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Yéhūʾ* / יֵהוּא) — on y lit *Yahu*, la forme brève de **YHWH** qui finit tant de noms, et *hūʾ* (הוּא), ==lui== : ==**YHWH**, c'est lui==. C'est la lecture la plus courante ; la construction exacte reste discutée.
+(*Yéhūʾ* / יֵהוּא) — on y lit *Yāhū*, la forme brève de **YHWH** qui finit tant de noms, et *hūʾ* (הוּא), ==lui== : ==**YHWH**, c'est lui==. C'est la lecture la plus courante ; la construction exacte reste discutée.
 
 Si on le lit ainsi, le nom porte ==les deux mots du cri du [[Kařmèl]]==. Quand le feu tombe, le peuple face contre terre crie : *YHWH hūʾ hā-ʾĔlohīm* — ==**YHWH**, c'est lui l'**ʾĔlohīm**==. Le texte ne fait pas lui-même le rapprochement.
 
@@ -18,7 +18,7 @@ Il a deux porteurs principaux. Le premier est un **nāvīʾ**, Yéhūʾ fils de 
 
 ## Ce que le texte en fait
 
-À [[Ḥořév]], [[ʾÉliyyāhū]] reçoit l'ordre de l'oindre roi sur [[Yisřāʾél]]. ==Le texte ne raconte jamais qu'il l'ait fait.== C'est [[ʾĔlīshāʿ]], des années plus tard, qui envoie un jeune homme des fils des **nəvīʾīm**, une fiole d'huile à la main, à Ramot-[[Gilʿād]].
+À [[Ḥořév]], [[ʾÉliyyāhū]] reçoit l'ordre de l'oindre roi sur [[Yisřāʾél]]. ==Le texte ne raconte jamais qu'il l'ait fait.== C'est [[ʾĔlīshāʿ]], des années plus tard, qui envoie un jeune homme des fils des **nəvīʾīm**, une fiole d'huile à la main, à Řāmoth [[Gilʿād]].
 
 Le jeune homme le prend à part dans une chambre au fond d'une chambre, verse l'huile sur sa tête, prononce la parole, ouvre la porte ==et s'enfuit==. Dehors, les officiers demandent : « *Pourquoi ce fou est-il venu te voir ?* » Il le leur dit. Ils étendent leurs manteaux sous ses pieds, sur les marches nues, sonnent du *shōfāř* : « *Yéhūʾ est roi !* » Et le guetteur de Yizřəʿèʾl le reconnaît de loin, à sa façon de mener : ==il conduit comme un fou==. L'hébreu dit *bə-shiggāʿōn*, « avec folie ». C'est la même racine que *ha-məshuggāʿ*, « le fou », que les officiers avaient jeté à l'envoyé d'ʾĔlīshāʿ (*2 Rois* 9:11, 20).
 

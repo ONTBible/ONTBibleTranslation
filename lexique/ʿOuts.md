@@ -18,7 +18,7 @@ Le corpus donne des indices, et ils ne vont pas tous au même endroit. Trois hom
 
 C'est là qu'habite ==ʾIyyōv==.
 
-Le livre qui porte son **shém** s'ouvre ainsi : *ʾīsh hāyāh və-ʾèřèts-ʿŪts* — ==un **ʾīsh** était dans le pays d'ʿŪts== (*Job* 1:1). Quatre mots en hébreu, et le livre est ouvert.
+Le livre qui porte son **shém** s'ouvre ainsi : *ʾīsh hāyāh bə-ʾèřèts-ʿŪts* — ==un **ʾīsh** était dans le pays d'ʿŪts== (*Job* 1:1). Quatre mots en hébreu, et le livre est ouvert.
 
 Ce détail géographique n'en est pas un. La question la plus dure du corpus — celle de l'**ʾīsh** **tsaddīq** qui souffre sans raison, et qui demande des comptes — ==n'est pas posée depuis Yisřāʾél==. Elle est posée ==depuis l'intérieur du monde sémitique==, chez un homme que le livre dit « *plus grand que tous les fils de l'orient* » (*Job* 1:3).
 

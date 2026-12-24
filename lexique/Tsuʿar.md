@@ -15,7 +15,7 @@
 
 ## Petit comme une ville
 
-Il y a dans la *Genèse* une ville dont le nom s'écrit avec les mêmes lettres : Tsōʿař. Lōt s'y réfugie quand Sədom va être détruite. Il demande qu'on épargne cette ville parce qu'elle est toute petite, et c'est de là qu'elle tient son nom (*Genèse* 19:20-22).
+Il y a dans la *Genèse* une ville dont le nom s'écrit avec les mêmes lettres : Tsoʿař. Lōt s'y réfugie quand Sədom va être détruite. Il demande qu'on épargne cette ville parce qu'elle est toute petite, et c'est de là qu'elle tient son nom (*Genèse* 19:20-22).
 
 Pour Tsūʿāř, la Bible ne donne aucune explication.
 

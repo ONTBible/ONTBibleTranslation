@@ -17,7 +17,7 @@ Gaʿtām est le quatrième des cinq fils d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]
 
 Un demi-frère s'ajoute à la liste : [[ʿAmaleq|ʿĂmāléq]], le fils d'une concubine (*Genèse* 36:12).
 
-## Un chef au pays d'ʾÈdōm
+## Un chef au pays d'ʾĔdōm
 
 Gaʿtām devient chef, comme les autres. Son nom arrive entre celui de [[Qoraḥ-fils-d-ʾElifaz|Qořaḥ]] et celui de ʿĂmāléq (*Genèse* 36:16). Un chef, dans cette liste, conduit un groupe de familles dans la montagne.
 

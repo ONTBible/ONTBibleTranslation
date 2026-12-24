@@ -15,7 +15,7 @@
 
 ## Un nom qui va bien à un kohén
 
-Les **kohănīm** servent au sanctuaire. Quand le pays avait été partagé entre les tribus, eux n'avaient pas reçu de terre : **YHWH** avait dit à ʾAhărōn qu'il serait lui-même sa part (*Nombres* 18:20).
+Les **kohănīm** servent au sanctuaire. Quand le pays avait été partagé entre les tribus, eux n'avaient pas reçu de terre : **YHWH** avait dit à ʾAhăřon qu'il serait lui-même sa part (*Nombres* 18:20).
 
 Ḥilqiyyāh est l'un de leurs chefs au retour de Bāvèl (*Néhémie* 12:7). Dans la génération qui suit, sa famille est conduite par [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh]] (*Néhémie* 12:21).
 

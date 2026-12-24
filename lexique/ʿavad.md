@@ -45,7 +45,7 @@ Au bord de la mer, le peuple a peur et le dit crûment : « *laisse-nous, que n
 - [*Bereshit Rabbah* 16:5](https://www.sefaria.org/Bereishit_Rabbah.16.5), un commentaire juif ancien de la *Genèse* : « *pour le servir et pour le garder : ce sont les offrandes* ».
 - [G. K. Beale, « Garden Temple »](https://reformedperspectives.org/articles/gk_beale/gre_beale.GardenTemplept1.html), qui défend aujourd'hui la lecture du Jardin comme sanctuaire et de l'homme comme desservant.
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 162 emplois : *douleuō*, « servir un maître », 74 fois ; *latreuō*, « servir un dieu », 32 fois ; *ergazomai*, « travailler », 17 fois. Le grec sépare ce que l'hébreu tient ensemble. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
-- [*Livre des Jubilés* 8:19](https://www.sefaria.org/Book_of_Jubilees.8.30), écrit au deuxième siècle avant notre ère environ, pour le jardin d'ʿÉdèn comme saint des saints.
+- [*Livre des Jubilés* 8:19](https://www.sefaria.org/Book_of_Jubilees.8.19), écrit au deuxième siècle avant notre ère environ, pour le jardin d'ʿÉdèn comme saint des saints.
 
 ## Source
 

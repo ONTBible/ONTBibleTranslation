@@ -10,7 +10,7 @@ Lōt va aussi prévenir ses gendres. Ils croient qu'il plaisante (*Genèse* 19:1
 
 ## La grotte
 
-La ville brûle, leur mère est morte en chemin. Lōt a peur de rester à Tsōʿař. Il monte s'installer dans la montagne, dans une grotte, avec ses deux filles (*Genèse* 19:30).
+La ville brûle, leur mère est morte en chemin. Lōt a peur de rester à Tsoʿař. Il monte s'installer dans la montagne, dans une grotte, avec ses deux filles (*Genèse* 19:30).
 
 C'est l'aînée qui parle : « *Notre père est vieux, et il n'y a pas d'homme dans le pays pour venir vers nous* » (*Genèse* 19:31). Le mot traduit par « pays », **ʾèřèts**, peut aussi vouloir dire toute la terre. On ne sait donc pas si elle se croit seule dans la région ou seule au monde.
 
@@ -24,7 +24,7 @@ Le narrateur raconte cela sans un mot de jugement. Il dit seulement le but de l'
 
 ## Son fils
 
-Elle met au monde un garçon et lui donne son nom, [[Moʾav|Mōʾāv]]. À l'oreille, ce nom ressemble aux mots hébreux pour « venu du père ». Le peuple de Mōʾāv, voisin d'Yisřāʾél, fait remonter son origine à lui (*Genèse* 19:37).
+Elle met au monde un garçon et lui donne son nom, [[Moʾav|Mōʾāv]]. À l'oreille, ce nom ressemble aux mots hébreux pour « venu du père ». Le peuple de Mōʾāv, voisin de Yisřāʾél, fait remonter son origine à lui (*Genèse* 19:37).
 
 ## D'où nous le savons
 

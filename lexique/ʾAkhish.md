@@ -22,7 +22,7 @@ Le titre du *Psaume* 34 rappelle un moment où Dāwid a caché sa raison. Il nom
 
 ## Le maître trompé
 
-Plus tard, Dāwid revient à Gath avec six cents hommes et leurs familles. Il demande à vivre loin de la ville royale. ʾĀkhīsh lui donne Tsiqlāg (*1 Samuel* 27:6).
+Plus tard, Dāwid revient à Gath avec six cents hommes et leurs familles. Il demande à vivre loin de la ville royale. ʾĀkhīsh lui donne Tsīqəlag (*1 Samuel* 27:6).
 
 De là, Dāwid attaque des peuples du désert, du côté de Mitsřayim. Quand ʾĀkhīsh lui demande où il est allé, il répond qu'il a frappé le midi de Yəhūdāh. Il ne laisse personne en vie, pour que nul ne vienne raconter la vérité à Gath.
 

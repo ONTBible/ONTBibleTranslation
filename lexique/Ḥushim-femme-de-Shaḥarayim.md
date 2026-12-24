@@ -17,7 +17,7 @@
 
 [[Shaḥarayim|Shaḥăřayim]], un homme de Binyāmin, renvoie deux de ses femmes : Ḥūshīm et [[Baʿaraʾ|Baʿăřāʾ]] (*1 Chroniques* 8:8).
 
-Trois versets plus loin, la liste revient à elle : « *et de Ḥushīm, il engendra ʾĂvītūv et ʾÈlpāʿal* » (*1 Chroniques* 8:11). Le nom de la mère sert à ranger les fils. ==C'est du fils de la femme renvoyée, [[ʾElpaʿal|ʾÈlpaʿal]], que descendent les hommes qui ont bâti les villes de ʾŌnō et de Lod== (*1 Chroniques* 8:12).
+Trois versets plus loin, la liste revient à elle : « *et de Ḥushīm, il engendra ʾĂvītūv et ʾÈlpaʿal* » (*1 Chroniques* 8:11). Le nom de la mère sert à ranger les fils. ==C'est du fils de la femme renvoyée, [[ʾElpaʿal|ʾÈlpaʿal]], que descendent les hommes qui ont bâti les villes de ʾŌnō et de Lod== (*1 Chroniques* 8:12).
 
 ## Voir aussi
 

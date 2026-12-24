@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Mīkhāyhū* / מִיכָיְהוּ) — *mi*, qui ? *kha*, comme. Et *Yahu*. ==Qui est comme **YHWH** ?== La même question que [[Mīkhāʾél]] pose avec **ʾÉl**, et que [[Mīkhāh]] pose avec un nom divin tombé. Une question qui n'attend pas de réponse : personne.
+(*Mīkhāyhū* / מִיכָיְהוּ) — *mi*, qui ? *kha*, comme. Et *Yāhū*. ==Qui est comme **YHWH** ?== La même question que [[Mīkhāʾél]] pose avec **ʾÉl**, et que [[Mīkhāh]] pose avec un nom divin tombé. Une question qui n'attend pas de réponse : personne.
 
 ## Ce que le texte en fait
 
@@ -18,7 +18,7 @@ Il est ==fils de Yimlāh==, **nāvīʾ** dans le royaume du septentrion, au temp
 
 ### Quatre cents contre un
 
-[[ʾAḥʾāv]] veut reprendre Ramot-[[Gilʿād]] à [[ʾĂřām]], et [[Yehoshafat|Yəhōshāfāt]], roi de [[Yehudah|Yəhūdāh]], est venu se joindre à lui. Avant de monter, Yəhōshāfāt demande qu'on interroge **YHWH**. On rassemble ==quatre cents **nəvīʾīm**==. Tous disent : monte, et réussis. L'un d'eux, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]] fils de Kənaʿănāh, s'est fait ==des cornes de fer== : avec cela tu pousseras ʾĂřām jusqu'à l'achever.
+[[ʾAḥʾāv]] veut reprendre Řāmoth [[Gilʿād]] à [[ʾĂřām]], et [[Yehoshafat|Yəhōshāfāt]], roi de [[Yehudah|Yəhūdāh]], est venu se joindre à lui. Avant de monter, Yəhōshāfāt demande qu'on interroge **YHWH**. On rassemble ==quatre cents **nəvīʾīm**==. Tous disent : monte, et réussis. L'un d'eux, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]] fils de Kənaʿănāh, s'est fait ==des cornes de fer== : avec cela tu pousseras ʾĂřām jusqu'à l'achever.
 
 Yəhōshāfāt demande s'il n'y en a pas un autre. ʾAḥʾāv répond qu'il en reste un, ==et qu'il le hait== : « *il ne fait jamais sur moi le* **nāvīʾ** *pour le* **tōv**, *mais pour le* **řaʿ** » (*1 Rois* 22:8).
 

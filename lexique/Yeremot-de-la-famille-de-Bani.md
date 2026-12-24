@@ -14,7 +14,7 @@
 
 ## Un nom écrit, un autre lu
 
-Il est le dernier des six hommes de la famille de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] mariés à des étrangères (*Esdras* 10:29). Dans le texte hébreu, les lettres de son nom sont celles de Yəřémōth. Mais les copistes ont ajouté une note : il faut lire « et Řāmōth ». Une seule lettre change, la première : ו à la place de י, deux petits traits qui se ressemblent. ==On ne sait donc pas avec certitude comment cet homme s'appelait.== Deux hommes appelés comme lui sont cités juste avant, dans les familles de [[Yeremot-de-la-famille-de-ʿElam|ʿÉlām]] et de [[Yeremot-de-la-famille-de-Zattuʾ|Zattūʾ]].
+Il est le dernier des six hommes de la famille de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] mariés à des étrangères (*Esdras* 10:29). Dans le texte hébreu, les lettres de son nom sont celles de Yəřémōth. Mais les copistes ont ajouté une note : il faut lire « et Řāmoth ». Une seule lettre change, la première : ו à la place de י, deux petits traits qui se ressemblent. ==On ne sait donc pas avec certitude comment cet homme s'appelait.== Deux hommes appelés comme lui sont cités juste avant, dans les familles de [[Yeremot-de-la-famille-de-ʿElam|ʿÉlām]] et de [[Yeremot-de-la-famille-de-Zattuʾ|Zattūʾ]].
 
 ## Le même nom
 

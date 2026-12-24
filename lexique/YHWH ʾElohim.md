@@ -63,5 +63,4 @@ On ne le sait pas avec certitude. On a proposé que deux récits, l'un disant **
 
 3068 + 430 · יְהוָה אֱלֹהִים
 
-Deux mots, deux numéros, comme **bāsāř ʾèḥād** : la formule de
-*Bə-řéʾshīth* 2-3 est un composé, non un lemme.
+Ce sont deux mots, et chacun a son numéro. *Genèse* 2 et 3 les disent ensemble.

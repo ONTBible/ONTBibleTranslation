@@ -20,11 +20,11 @@ Le jour où les cinq **məlākhīm** des [[ʾĔmořī]] attaquent [[Givʿōn]], 
 
 Si on les lit à leur place, Givʿōn à l'orient et ʾAyyālōn à l'occident, la scène est celle d'un petit matin, après une nuit de marche (*Josué* 10:9) : le soleil qui se lève, la lune qui n'est pas encore couchée. C'est une lecture ; le texte ne le dit pas.
 
-La vallée reste disputée. Les [[ʾĔmořī]] s'obstinent à y demeurer, jusqu'à ce que la maison de Yōséf les soumette au travail forcé (*Juges* 1:35). Le partage la donne à Dan (*Josué* 19:42), puis aux *ləwiyyīm* (*Josué* 21:24).
+La vallée reste disputée. Les [[ʾĔmořī]] s'obstinent à y demeurer, jusqu'à ce que la maison de Yōséf les soumette au travail forcé (*Juges* 1:35). Le partage la donne à Dān (*Josué* 19:42), puis aux *ləwiyyīm* (*Josué* 21:24).
 
 Le jour de Mikhmās, celui où [[Yehonatan|Yəhōnāthān]] a gravi le rocher, Yisřāʾél frappe les [[Pelishtim|Pəlishtīm]] « *depuis Mikhmās jusqu'à ʾAyyālōn* », et le peuple est ==à bout de forces== : il se jette sur le butin et mange la viande avec le sang (*1 Samuel* 14:31-32). Plus tard, Řəḥavʿām la fortifie (*2 Chroniques* 11:10), et les Pəlishtīm la reprennent au temps d'[[ʾĀḥāz]] (*2 Chroniques* 28:18). Celui qui tient ʾAyyālōn tient la route.
 
-Un autre ʾAyyālōn, au pays de Zəvulūn, est le lieu où l'on enterre ʾÉlōn, le **shofét** (*Juges* 12:12).
+Un autre ʾAyyālōn, au pays de Zəvūlun, est le lieu où l'on enterre ʾÉlōn, le **shofét** (*Juges* 12:12).
 
 ## Voir aussi
 
@@ -33,7 +33,7 @@ La ville sur la hauteur : [[Givʿōn]]. Celui qui parle au soleil et à la lune 
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix fois ; les versets cités y ont été relus.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אַיָּלוֹן : « le champ des cerfs » ; le village de Yālo, qui garde encore le nom ; et la ville du pays de Zəvulūn, comptée à part.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אַיָּלוֹן : « le champ des cerfs » ; le village de Yālo, qui garde encore le nom ; et la ville du pays de Zəvūlun, comptée à part.
 - [« Aijalon », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/aijalon.html), 1939 : la ville et sa vallée, au fil du récit biblique.
 
 ## Formes

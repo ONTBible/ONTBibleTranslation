@@ -16,7 +16,7 @@
 
 ʾĂvīḥayil est de la tribu de Léwī, dans la branche de [[Merari|Məřāřī]]. Un seul verset le nomme, parce que son fils [[Tsuriʾel|Tsūřīʾél]] dirige toute cette branche au temps de Moshèh (*Nombres* 3:35).
 
-Le nom a servi pour des hommes et pour des femmes. Quatre autres personnes le portent dans la Bible. Parmi elles, il y a le père d'ʾÈstéř (*Esther* 2:15) et une **ʾishshāh** du **mèlèkh** Řəḥavʿām (*2 Chroniques* 11:18).
+Le nom a servi pour des hommes et pour des femmes. Quatre autres personnes le portent dans la Bible. Parmi elles, il y a le père d'ʾÈstéř (*Esther* 2:15) et une femme de la maison de Dāwid, dans le récit des mariages du **mèlèkh** Řəḥavʿām (*2 Chroniques* 11:18).
 
 ## Voir aussi
 

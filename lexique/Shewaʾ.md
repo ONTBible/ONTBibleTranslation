@@ -25,7 +25,7 @@ Ses parents : [[Kalev-fils-de-Ḥetsron|Kālév]] son père et [[Maʿakhah-concu
 
 Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]] et [[Yotam-fils-de-Yohday|Yōthām]], et d'autres.
 
-Ses filles : [[Makhbenah|Makhbénāh]] et [[Givʿaʾ|Givʿāʾ]].
+Le texte le dit « père » de [[Makhbenah|Makhbénāh]] et de [[Givʿaʾ|Givʿāʾ]], deux noms qui sont peut-être ceux de villages.
 
 ## D'où nous le savons
 

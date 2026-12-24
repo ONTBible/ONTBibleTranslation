@@ -17,7 +17,7 @@ Le verbe *bālaʿ* est celui qui se dit quand ==la terre ouvre sa bouche== et av
 
 ## Celui qu'on fait venir de loin
 
-[[Yisřāʾél]] campe dans les plaines de [[Mōʾāv]]. [[Bālāq]], **mèlèkh** de Mōʾāv, a vu ce qui est arrivé aux [[ʾĔmořī]]. Il envoie des messagers — des **malʾākhīm**, le même mot que pour les envoyés de **YHWH** — chercher Bilʿām, fils de Bəʿōř, à Petor, ==sur le fleuve==, au pays d'[[ʾĂřām]] (*Nombres* 22:5 ; *Deutéronome* 23:5 (23:4)).
+[[Yisřāʾél]] campe dans les plaines de [[Mōʾāv]]. [[Bālāq]], **mèlèkh** de Mōʾāv, a vu ce qui est arrivé aux [[ʾĔmořī]]. Il envoie des messagers — des **malʾākhīm**, le même mot que pour les envoyés de **YHWH** — chercher Bilʿām, fils de Bəʿōř, à Pəthōř, ==sur le fleuve==, au pays d'[[ʾĂřām]] (*Nombres* 22:5 ; *Deutéronome* 23:5 (23:4)).
 
 Il attend de lui une chose précise : « *je sais que celui que tu dotes est doté, et que celui que tu frappes est frappé* » (*Nombres* 22:6). Ils ont dans la main ==le salaire de la divination== (22:7). La nuit, **ʾĔlohīm** vient à Bilʿām : « *tu n'iras pas avec eux ; tu ne frapperas pas ce peuple, car il est doté* » (22:12).
 

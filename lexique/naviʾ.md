@@ -47,7 +47,7 @@ C'est pourquoi l'ONT tient le **nāvīʾ** pour la même réalité que le **shā
 
 La lettre aux Éphésiens, écrite en grec, distribue les offices : les uns envoyés, d'autres prophètes, annonceurs, bergers, enseignants (Éphésiens 4:11). Mais regarde [[Mosheh|Moshèh]]. Il garde un troupeau (Exode 3:1), il est envoyé (3:10), il enseigne (Deutéronome 4:5), et on l'appelle **nāvīʾ** (34:10). ==Tout tient dans un seul homme.==
 
-C'est aussi pourquoi elle appelle *Gəvūřōth ha-Nəvīʾīm* le livre qu'on nomme d'ordinaire « Actes des apôtres ». Les **gəvūřōth** sont celles de **YHWH**, accomplies ==à travers== ses envoyés.
+C'est aussi pourquoi l'ONT appelle *Gəvūřōth ha-Nəvīʾīm* le livre qu'on nomme d'ordinaire « Actes des apôtres ». Les **gəvūřōth** sont celles de **YHWH**, accomplies ==à travers== ses envoyés.
 
 ## D'où nous le savons
 

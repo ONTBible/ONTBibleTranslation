@@ -12,7 +12,7 @@
 
 (*Ḥănanyāh* / חֲנַנְיָה) — *ḥānan* (חָנַן), ==se pencher vers==, le verbe du *ḥén*, et *Yāh*. ==**YHWH** s'est penché.==
 
-==On le lui retire.== Le chef des eunuques de [[Nevukhadnettsar|Nəvūkhadnèʾttsař]] pose sur les quatre jeunes gens de [[Yehudah|Yəhūdāh]] d'autres **shémōth** — le verbe est *sām*, poser à un poste : à Ḥănanyāh, *Shadřakh* (*Shadřakh* / שַׁדְרַךְ) (*Daniel* 1:7). Le nom qu'on lui pose ne porte plus *Yāh*. Le texte ne dit pas ce qu'il veut dire. On a proposé l'akkadien *Shudur-Aku*, « ordre d'Aku » ; rien n'est sûr.
+==On le lui retire.== Le chef des eunuques de [[Nevukhadnettsar|Nəvūkhadnètstsař]] pose sur les quatre jeunes gens de [[Yehudah|Yəhūdāh]] d'autres **shémōth** — le verbe est *sām*, poser à un poste : à Ḥănanyāh, *Shadřakh* (*Shadřakh* / שַׁדְרַךְ) (*Daniel* 1:7). Le nom qu'on lui pose ne porte plus *Yāh*. Le texte ne dit pas ce qu'il veut dire. On a proposé l'akkadien *Shudur-Aku*, « ordre d'Aku » ; rien n'est sûr.
 
 Dès lors, le récit l'appelle Shadřakh. Le nom de Ḥănanyāh ne paraît plus qu'une fois après le premier chapitre, ==dans la bouche de Dāniyyéʾl, chez lui, entre compagnons== (*Daniel* 2:17).
 
@@ -30,11 +30,11 @@ Quand le roi a rêvé et veut faire périr tous les sages de [[Bāvèl]], Dāniy
 
 ## Et sinon
 
-Sous le nom de Shadřakh, avec ses deux compagnons, il refuse de se prosterner devant la statue d'or que [[Nevukhadnettsar|Nəvūkhadnèʾttsař]] a dressée. Le roi demande : ==quel est le dieu qui vous délivrera de ma main ?== (*Daniel* 3:15).
+Sous le nom de Shadřakh, avec ses deux compagnons, il refuse de se prosterner devant la statue d'or que [[Nevukhadnettsar|Nəvūkhadnètstsař]] a dressée. Le roi demande : ==quel est le dieu qui vous délivrera de ma main ?== (*Daniel* 3:15).
 
 Ils répondent : « *Si notre ʾĔlāh, que nous servons, peut nous délivrer de la fournaise de feu ardent et de ta main, ô roi, il nous délivrera. Et sinon, qu'il te soit connu, ô roi, que nous ne servirons pas tes dieux* » (3:17-18).
 
-*We-hen la* — ==et sinon==. Ils ne disent pas que leur ʾĔlāh les sauvera ; ils disent qu'ils ne se prosterneront pas, ==qu'il les sauve ou non==.
+*Wə-hén lā* — ==et sinon==. Ils ne disent pas que leur ʾĔlāh les sauvera ; ils disent qu'ils ne se prosterneront pas, ==qu'il les sauve ou non==.
 
 Liés, ils sont jetés dans la fournaise chauffée sept fois plus ; les hommes qui les y jettent meurent de la flamme (3:19-23). Et le roi voit ==quatre hommes, déliés, qui marchent au milieu du feu==, et l'aspect du quatrième est semblable à un fils des dieux, *bař ʾĕlāhīn* (3:25).
 
@@ -46,7 +46,7 @@ Puis le texte se tait sur lui. ==On ne sait pas ce qu'il devient.==
 
 Le même **shém**, porté par d'autres : [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, fils de ʿAzzūř]], le **nāvīʾ** de [[Givʿōn]] qui brise le joug de [[Yirmeyahu|Yiřməyāhū]] à [[Yerushalayim|Yəřūshālayim]], sept ans avant la chute de la ville ; [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]], dans les *Gəvūřōth ha-Nəvīʾīm*.
 
-Ses compagnons : [[Dāniyyéʾl]], Mīshāʾél et ʿĂzařyāh, renommés avec lui — Bélətshaʾttsař, Méshakh et ʿĀvèd Nəgō. Le roi : [[Nevukhadnettsar|Nəvūkhadnèʾttsař]]. La ville : [[Bāvèl]].
+Ses compagnons : [[Dāniyyéʾl]], Mīshāʾél et ʿĂzařyāh, renommés avec lui — Bélətshaʾttsař, Méshakh et ʿĀvèd Nəgō. Le roi : [[Nevukhadnettsar|Nəvūkhadnètstsař]]. La ville : [[Bāvèl]].
 
 Un autre nom posé par Bāvèl : celui de [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. À l'un, Bāvèl donne un nom qui dit *Yāh* ; à l'autre, elle en retire un. Le texte ne rapproche pas les deux.
 
@@ -56,7 +56,7 @@ Ce qu'on reconnaît aux quatre : **ḥokhmāh**, **bīnāh**, **daʿath**.
 
 Quinze autres personnes le portent.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammāsèq]]
+- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammèsèq]]
 - [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh de la famille de Bévay]]
 - [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh de la famille de Yiřməyāh]]
 - [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, chef du peuple sous Nəḥèmyāh]]

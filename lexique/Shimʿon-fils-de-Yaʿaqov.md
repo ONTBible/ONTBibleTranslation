@@ -29,7 +29,7 @@ Alors Yōséf prend Shimʿōn, et le fait lier sous leurs yeux (42:24).
 
 Trois fois en trois versets, le verbe du nom — *shāmaʿ* — vient de passer : ==nous n'avons pas entendu, vous n'avez pas entendu, il entendait==. Puis c'est celui qui s'appelle « il a entendu » qu'on lie. Le texte ne relie pas les deux. L'oreille peut les entendre ensemble.
 
-Rentré en [[Kenaʿan|Kənaʿan]], le père le compte parmi ses pertes, avec les mots mêmes qui disaient la disparition de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] : « *Yōséf n'est plus là, et Shimʿōn n'est plus là* » — *ʾénènnū*, il n'est pas là (42:36). On ne le fait sortir que lorsque ses frères reviennent avec [[Binyamin-fils-de-Yaʿaqov|Binyāmīn]] (43:23).
+Rentré en [[Kenaʿan|Kənaʿan]], le père le compte parmi ses pertes, avec les mots mêmes qui disaient la disparition de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] : « *Yōséf n'est plus là, et Shimʿōn n'est plus là* » — *ʾénènnū*, il n'est pas là (42:36). On ne le fait sortir que lorsque ses frères reviennent avec [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (43:23).
 
 ## La parole du père
 

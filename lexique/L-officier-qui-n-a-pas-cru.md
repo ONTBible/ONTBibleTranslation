@@ -10,7 +10,7 @@ Il répond : « *Même si **YHWH** faisait des fenêtres dans le ciel, cela po
 
 ## À la porte
 
-Dans la nuit, l'armée d'ʾĂřam s'enfuit en laissant tout. Quatre malades de la peau découvrent le camp vide et donnent l'alerte. La foule affamée sort et pille les tentes.
+Dans la nuit, l'armée d'ʾĂřām s'enfuit en laissant tout. Quatre malades de la peau découvrent le camp vide et donnent l'alerte. La foule affamée sort et pille les tentes.
 
 Le roi a placé cet officier pour surveiller la porte. La ruée passe par là. « *Le peuple le piétina à la porte, et il mourut* » (*2 Rois* 7:17). La farine se vend au prix annoncé. Il l'a vu, et il n'en a pas mangé.
 

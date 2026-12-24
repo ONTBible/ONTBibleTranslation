@@ -14,7 +14,7 @@
 
 ## Le même nom qu'un roi
 
-[[Yehuʾ|Un roi d'Yisřāʾél]] s'appelle Yéhūʾ. Il est connu pour conduire son char comme un fou (*2 Rois* 9:20). Celui-ci n'a pas de char et pas d'histoire.
+[[Yehuʾ|Un roi de Yisřāʾél]] s'appelle Yéhūʾ. Il est connu pour conduire son char comme un fou (*2 Rois* 9:20). Celui-ci n'a pas de char et pas d'histoire.
 
 Il est le fils d'[[ʿOved-fils-d-ʾEflal|ʿŌvéd]] et le père d'[[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]], dans une famille de Yəhūdāh (*1 Chroniques* 2:38). Son nom et celui de son fils parlent tous deux de **YHWH**. Jusque-là, aucun nom de cette lignée ne le faisait depuis ʿAttay.
 

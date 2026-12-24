@@ -36,7 +36,7 @@ On chauffe le four sept fois plus que d'habitude. On les y jette ligotés, avec 
 
 Le roi regarde, et se lève d'un bond. Il voit quatre hommes, déliés, qui marchent dans les flammes (*Daniel* 3:25). Il appelle, et trois sortent. Leurs cheveux n'ont pas brûlé, et ils ne sentent même pas le feu (*Daniel* 3:27).
 
-L'homme dont le nom disait « YHWH a aidé » retourne à son travail, avec une charge plus haute (*Daniel* 3:30).
+L'homme dont le nom disait « **YHWH** a aidé » retourne à son travail, avec une charge plus haute (*Daniel* 3:30).
 
 ## Le même nom
 

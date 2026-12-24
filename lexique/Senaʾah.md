@@ -14,7 +14,7 @@
 
 ## Une famille, une ville, ou autre chose ?
 
-La liste du retour de Bāvèl compte « *les fils de Sənāʾāh* » en dernier, juste avant les **kohănīm**. ==C'est le plus grand nombre de toute la liste : 3 630 hommes== (*Esdras* 2:35). *Néhémie* en donne même 3 930 (*Néhémie* 7:38). Le nom arrive après plusieurs noms de villes, comme Yəřéḥō. Sənāʾāh est donc peut-être une ville, et non un homme. On a aussi pensé aux familles pauvres de Yəřūshālayim, les « mal-aimées ». Le texte ne tranche pas.
+La liste du retour de Bāvèl compte « *les fils de Sənāʾāh* » en dernier, juste avant les **kohănīm**. ==C'est le plus grand nombre de toute la liste : 3 630 hommes== (*Esdras* 2:35). *Néhémie* en donne même 3 930 (*Néhémie* 7:38). Le nom arrive après plusieurs noms de villes, comme Yəřīḥō. Sənāʾāh est donc peut-être une ville, et non un homme. On a aussi pensé aux familles pauvres de Yəřūshālayim, les « mal-aimées ». Le texte ne tranche pas.
 
 ## La porte des Poissons
 

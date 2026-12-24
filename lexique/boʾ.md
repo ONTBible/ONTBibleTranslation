@@ -28,7 +28,7 @@ Un psaume dit d'où il sort : comme un jeune marié, de sa chambre (*Psaumes* 19
 
 ## Une carte à hauteur de marcheur
 
-Où s'arrête le pays du Kənaʿănī ? Le texte ne montre pas une ligne. Il dit : depuis Tsīdōn, *boʾăkhāh Gəřāřāh*, « ==à ton arrivée à Gəřāř== » (*Genèse* 10:19).
+Où s'arrête le pays du Kənaʿănī ? Le texte ne montre pas une ligne. Il dit : depuis Tsīdon, *boʾăkhāh Gəřāřāh*, « ==à ton arrivée à Gəřāř== » (*Genèse* 10:19).
 
 *Ton* arrivée. La frontière est donnée à quelqu'un qui marche, comme lorsqu'on explique un chemin : tu vas jusqu'au puits, et là, c'est chez eux. La tournure revient en *Genèse* 10:30, 13:10 et 25:18.
 

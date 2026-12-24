@@ -39,7 +39,7 @@ Le livre finit sur **YHWH** qui chante. « **YHWH** *ton* **ʾĔlohīm** *est a
 
 ## Un autre porteur
 
-Tsəfanyāh fils de Maʿăséyāh, ==le **kohén** second== sous le roi [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. C'est par lui que le roi interroge [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 21:1 ; 37:3), et c'est lui qui lit à [[Yirmeyahu|Yiřməyāhū]] la lettre écrite contre lui de [[Bāvèl]] (*Jérémie* 29:29). [[Nevukhadnettsar|Nəvūkhadnèʾttsař]] le fait mettre à mort à Rivlah, après la chute (*Jérémie* 52:24-27). ==Un autre homme, sous le dernier roi de Yəřūshālayim.==
+Tsəfanyāh fils de Maʿăséyāh, ==le **kohén** second== sous le roi [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. C'est par lui que le roi interroge [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 21:1 ; 37:3), et c'est lui qui lit à [[Yirmeyahu|Yiřməyāhū]] la lettre écrite contre lui de [[Bāvèl]] (*Jérémie* 29:29). [[Nevukhadnettsar|Nəvūkhadnètstsař]] le fait mettre à mort à Řivlāh, après la chute (*Jérémie* 52:24-27). ==Un autre homme, sous le dernier roi de Yəřūshālayim.==
 
 ## Le livre qui porte son nom
 

@@ -15,13 +15,13 @@ Le texte, lui, fait entendre autre chose. Quand il résume ce qu'Hāmān a voulu
 
 ## Ce que le texte en fait
 
-Il est « *Hāmān, fils de Hammədāthāʾ, l'ʾAgagi* » (*Esther* 3:1). Le roi ʾĂḥashwéřōsh l'élève au-dessus de tous ses chefs, et ordonne qu'on s'incline devant lui à la porte du roi. Tous s'inclinent. [[Mordekhai|Mořdŏkhay]] ne s'incline pas.
+Il est « *Hāmān, fils de Hammədāthāʾ, l'ʾĂgāgī* » (*Esther* 3:1). Le roi ʾĂḥashwéřōsh l'élève au-dessus de tous ses chefs, et ordonne qu'on s'incline devant lui à la porte du roi. Tous s'inclinent. [[Mordekhai|Mořdŏkhay]] ne s'incline pas.
 
 Alors Hāmān juge trop petit de porter la main sur un seul homme. ==Il cherche à faire disparaître tout le peuple de Mořdŏkhay==, dans tout le royaume (*Esther* 3:6). Il fait jeter le *pur* — le sort — pour choisir le jour, et il obtient du roi des lettres scellées : ==détruire, tuer, anéantir==, en un seul jour, du jeune homme au vieillard (*Esther* 3:13).
 
 ### Ce qu'*ʾĂgāgī* fait entendre
 
-Le texte ne dit pas ce que veut dire *ʾĂgāgī*. Mais ailleurs dans la Bible, ʾĂgag est le nom d'un roi d'[[ʿĂmāléq]] — celui que le roi Shāʾūl épargna contre l'ordre reçu (*1 Samuel* 15:8-9). Et *Esther* 2:5 donne à Mořdŏkhay une généalogie qui remonte à un *Qīsh*, ==un homme de Binyāmīn== — le nom même du père de Shāʾūl, et la même formule, *ʾīsh Yəmīnī* (*1 Samuel* 9:1). Le texte pose les deux lignées face à face et ne commente pas. Flavius Josèphe, au premier siècle, le dit en clair : Hāmān était ==« ʿĂmāléqite de naissance »==.
+Le texte ne dit pas ce que veut dire *ʾĂgāgī*. Mais ailleurs dans la Bible, ʾĂgāg est le nom d'un roi d'[[ʿĂmāléq]] — celui que le roi Shāʾūl épargna contre l'ordre reçu (*1 Samuel* 15:8-9). Et *Esther* 2:5 donne à Mořdŏkhay une généalogie qui remonte à un *Qīsh*, ==un homme de Binyāmin== — le nom même du père de Shāʾūl, et la même formule, *ʾīsh Yəmīnī* (*1 Samuel* 9:1). Le texte pose les deux lignées face à face et ne commente pas. Flavius Josèphe, au premier siècle, le dit en clair : Hāmān était ==« ʿĂmāléqite de naissance »==.
 
 ### Tout ce qu'il prépare lui revient
 

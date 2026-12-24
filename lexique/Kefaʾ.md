@@ -32,7 +32,7 @@ La nuit de l'arrestation, il entre dans la cour du **kohén gādōl** et se chau
 
 ## Celui qu'on va voir
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'appelle presque toujours de son nom araméen, même quand il écrit en grec aux gens de *Korinthos* ou de *Galatia* : *Kēfas* huit fois, *Petros* deux fois. Trois ans après Dammāsèq, il monte à [[Yerushalayim|Yəřūshālayim]] pour faire sa connaissance, et reste quinze jours chez lui (*Galates* 1:18).
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'appelle presque toujours de son nom araméen, même quand il écrit en grec aux gens de *Korinthos* ou de *Galatia* : *Kēfas* huit fois, *Petros* deux fois. Trois ans après Dammèsèq, il monte à [[Yerushalayim|Yəřūshālayim]] pour faire sa connaissance, et reste quinze jours chez lui (*Galates* 1:18).
 
 Il le compte parmi les trois qu'on tient pour ==des colonnes==, avec [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Galates* 2:9). Et il raconte, sans l'adoucir, le jour où il s'est opposé à lui en face, à *Antiokheia* : Kéfāʾ mangeait avec les **gōyim**, et s'est retiré de leur table quand des gens sont venus de chez Yaʿăqov (*Galates* 2:11-12). ==Le corpus raconte aussi ses reculs.==
 

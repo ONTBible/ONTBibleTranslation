@@ -9,7 +9,7 @@
 
 ## Le shém
 
-(*Naʿămān* / נַעֲמָן) — de *nāʿém* (נָעֵם), ==être doux, être agréable==. Le nom dit ==l'agrément==, ce qui plaît à voir et à avoir près de soi. Un fils de la maison de Binyāmīn le porte aussi (*Genèse* 46:21 ; *Nombres* 26:40). Celui-ci est un autre : ==un Araméen==.
+(*Naʿămān* / נַעֲמָן) — de *nāʿém* (נָעֵם), ==être doux, être agréable==. Le nom dit ==l'agrément==, ce qui plaît à voir et à avoir près de soi. Un fils de la maison de Binyāmin le porte aussi (*Genèse* 46:21 ; *Nombres* 26:40). Celui-ci est un autre : ==un Araméen==.
 
 ## Ce que le texte en fait
 
@@ -21,7 +21,7 @@ Le roi d'ʾĂřām écrit au roi de Yisřāʾél, qui déchire ses vêtements : 
 
 Naʿămān arrive avec ses chevaux et son char, et s'arrête à la porte. ʾĔlīshāʿ ==ne sort pas==. Il envoie un messager : va, plonge sept fois dans le [[Yařdén]], ton **bāsāř** te reviendra, et tu seras **tāhōř**.
 
-Naʿămān s'en va en colère, et il dit ce qu'il attendait : « Je me disais : il va sortir, se tenir là, appeler le **shém** de **YHWH** son **ʾĔlohīm**, agiter la main sur l'endroit… » Il attendait ==un geste==. Et les fleuves de [[Dammeseq|Dammāsèq]], l'Amanah et le Parpar, ne valent-ils pas toutes les eaux de Yisřāʾél ? Ses serviteurs le ramènent : « Mon père, si le **nāvīʾ** t'avait demandé une grande chose, ne l'aurais-tu pas faite ? »
+Naʿămān s'en va en colère, et il dit ce qu'il attendait : « Je me disais : il va sortir, se tenir là, appeler le **shém** de **YHWH** son **ʾĔlohīm**, agiter la main sur l'endroit… » Il attendait ==un geste==. Et les fleuves de [[Dammeseq|Dammèsèq]], l'Amanah et le Parpar, ne valent-ils pas toutes les eaux de Yisřāʾél ? Ses serviteurs le ramènent : « Mon père, si le **nāvīʾ** t'avait demandé une grande chose, ne l'aurais-tu pas faite ? »
 
 Il descend et plonge sept fois — le verbe est *tāval*, celui dont vient la **təvīlāh**. Et son **bāsāř** redevient ==comme le **bāsāř** d'un petit garçon==. L'hébreu dit *naʿař qāton* ; au début du récit, la captive était une *naʿăřāh qətannāh*. ==Le grand chef est rendu à l'enfance par la parole d'une enfant.==
 
@@ -33,7 +33,7 @@ Dans les *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le nomme à [[Natsra
 
 ## Voir aussi
 
-Celui qui l'envoie au fleuve : [[ʾĔlīshāʿ]]. Celui qui court derrière son char, et à qui sa *tsāřaʿath* s'attache : [[Géḥăzī]]. Son pays : [[ʾĂřām]], et sa capitale [[Dammeseq|Dammāsèq]].
+Celui qui l'envoie au fleuve : [[ʾĔlīshāʿ]]. Celui qui court derrière son char, et à qui sa *tsāřaʿath* s'attache : [[Géḥăzī]]. Son pays : [[ʾĂřām]], et sa capitale [[Dammeseq|Dammèsèq]].
 
 ## Le même nom
 
@@ -46,7 +46,7 @@ Trois autres personnes le portent.
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *2 Rois* 5 y a été relu. Le nom y paraît seize fois, dont onze dans ce chapitre.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées נַעֲמָן et נָעֵם : « l'agrément » ; le fils de Binyāmīn, et le chef de l'armée d'ʾĂřām.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées נַעֲמָן et נָעֵם : « l'agrément » ; le fils de Binyāmin, et le chef de l'armée d'ʾĂřām.
 - ==Le texte grec== de *Luc* 4:27, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/).
 
 ## Source

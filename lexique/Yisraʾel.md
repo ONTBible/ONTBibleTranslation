@@ -79,7 +79,7 @@ Le nom reste, et il garde son étendue. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est e
 
 ## Hors de la Bible
 
-Le nom paraît sur une stèle de [[Mitsřayim]], celle du [[Pařʿoh]] Merneptah, vers 1208 avant notre ère. Il y est écrit avec le signe qui marque ==un peuple, et non un pays==. Au IXᵉ siècle, la stèle de Méshāʿ, **mèlèkh** de [[Mōʾāv]], nomme ʿOmřī, **mèlèkh** de Yisřāʾél.
+Le nom paraît sur une stèle de [[Mitsřayim]], celle du [[Pařʿoh]] Merneptah, vers 1208 avant notre ère. Il y est écrit avec le signe qui marque ==un peuple, et non un pays==. Au IXᵉ siècle avant notre ère, la stèle de Méshāʿ, **mèlèkh** de [[Mōʾāv]], nomme ʿOmřī, **mèlèkh** de Yisřāʾél.
 
 ## Voir aussi
 
@@ -95,7 +95,7 @@ Les noms de même forme : [[Yishmāʿéʾl]] et [[Yeḥezqeʾl|Yəḥèzqéʾl]]
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יִשְׂרָאֵל : « **ʾÉl** tient bon », ou « lutte » ; le nom en égyptien, en assyrien et sur la stèle de Méshāʿ.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la même entrée : « il lutte avec **ʾÉl** », d'après *Genèse* 32:29 (32:28). Les deux dictionnaires ne donnent donc pas le même sujet au verbe.
 - [Philon d'Alexandrie, *De Abrahamo*, 57](https://www.earlychristianwritings.com/yonge/book22.html), traduction anglaise de Yonge : « Israël », dit-il, veut dire « *voyant Dieu* ».
-- [« Merneptah Stele »](https://en.wikipedia.org/wiki/Merneptah_Stele) et [« Mesha Stele »](https://en.wikipedia.org/wiki/Mesha_Stele), *Wikipedia* : la stèle de Merneptah, vers 1208, et le signe du peuple ; la stèle de Méshāʿ, au Louvre, et « *ʿOmřī, roi d'Yisřāʾél* ».
+- [« Merneptah Stele »](https://en.wikipedia.org/wiki/Merneptah_Stele) et [« Mesha Stele »](https://en.wikipedia.org/wiki/Mesha_Stele), *Wikipedia* : la stèle de Merneptah, vers 1208, et le signe du peuple ; la stèle de Méshāʿ, au Louvre, et « *ʿOmřī, roi de Yisřāʾél* ».
 
 ## Source
 
