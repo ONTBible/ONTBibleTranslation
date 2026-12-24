@@ -74,8 +74,15 @@ on:
     # livre), `sources/` et `huqqot/` étaient lus et pas surveillés. Les deux
     # premiers échappent au contrôle d'`eprouver`, qui ne voit que les
     # constantes de chemin de `config.rs`.
+    #
+    # `corpus/**` et `drafts/**` précèdent le déménagement : décision de
+    # l'auteur du 24 décembre 2026, les arbres passent sous `corpus/` et
+    # `brouillons` devient `drafts`. Le pipeline lit déjà les deux noms
+    # (ONTBibleApp #926). Les anciens chemins restent jusqu'au déplacement.
     paths:
+      - "corpus/**"
       - "locked/**"
+      - "drafts/**"
       - "brouillons/**"
       - "in-writing/**"
       - "CLAUDE.md"
