@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh，Yəřaḥməʾél 的儿子
+# ʾĂḥiyyāh（阿˘希伊雅¯°），Yəřaḥməʾél（耶喇合默埃勒）的儿子
 
 ## 读音
 
@@ -9,34 +9,34 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂḥiyyāh* / אֲחִיָּה）。这个名字的意思是“Yāh 的兄弟”。*Yāh* 是 **YHWH** 的简短形式。
+（*ʾĂḥiyyāh* / אֲחִיָּה）（阿˘希伊雅¯°）。这个名字的意思是“Yāh 的兄弟”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 少了一个小字
 
-这一节列举 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] 的儿子：[[Ram-fils-de-Yeraḥmeʾel|Řām]]，“*和 [[Bunah|Būnāh]]，和 [[ʾOren|ʾOřèn]]，和 [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]，ʾĂḥiyyāh*”（*历代志上* 2:25）。最后一个名字前面，没有“和”。
+这一节列举 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）的儿子：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆），“*和 [[Bunah|Būnāh]]（布¯纳¯°），和 [[ʾOren|ʾOřèn]]（奥咧恩），和 [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（奥蔡姆），ʾĂḥiyyāh*（阿˘希伊雅¯°）”（*历代志上* 2:25）。最后一个名字前面，没有“和”。
 
-下一节说，[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] 有“*另一个*”**ʾishshāh**，另一个妻子。是在谁之外的另一个？有人认为 ʾĂḥiyyāh 是第一个妻子的名字，是那几个男孩的母亲。更常见的看法是，他就是第五个儿子。照希伯来文现在的写法，问题还是敞开的。
+下一节说，[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）有“*另一个*”**ʾishshāh**（以什沙¯°），另一个妻子。是在谁之外的另一个？有人认为 ʾĂḥiyyāh（阿˘希伊雅¯°）是第一个妻子的名字，是那几个男孩的母亲。更常见的看法是，他就是第五个儿子。照希伯来文现在的写法，问题还是敞开的。
 
 ## 另见
 
-家人：父亲 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]。
+家人：父亲 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）。
 
-兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]、[[Bunah|Būnāh]]、[[ʾOren|ʾOřèn]]、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]] 和 [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]。
+兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆）、[[Bunah|Būnāh]]（布¯纳¯°）、[[ʾOren|ʾOřèn]]（奥咧恩）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（奥蔡姆）和 [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（奥¯纳¯姆）。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[ʾAḥiyyah|Shiloh 的 ʾĂḥiyyāh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh，Nəḥèmyāh 时期的百姓首领]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh，ʾÉhūd 的儿子]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh，ʾĂḥitūv 的儿子]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh，看守宝库的人]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh，Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh，Baʿshāʾ 的父亲]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh，Shəlomoh 的文士]]
+- [[ʾAḥiyyah|Shiloh（席罗°）的 ʾĂḥiyyāh（阿˘希伊雅¯°）]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh（阿˘希伊雅¯°），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh（阿˘希伊雅¯°），ʾÉhūd（埃胡¯德）的儿子]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh（阿˘希伊雅¯°），ʾĂḥitūv（阿˘希图¯弗）的儿子]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh（阿˘希伊雅¯°），看守宝库的人]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh（阿˘希伊雅¯°），Pəlonī（珀罗尼¯）]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh（阿˘希伊雅¯°），Baʿshāʾ（巴鄂沙¯′）的父亲]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh（阿˘希伊雅¯°），Shəlomoh（舍罗摩°）的文士]]
 
 ## 我们从哪里知道
 

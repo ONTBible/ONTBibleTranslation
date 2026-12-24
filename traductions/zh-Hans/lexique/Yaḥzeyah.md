@@ -1,4 +1,4 @@
-# Yaḥzəyāh
+# Yaḥzəyāh（雅合泽雅¯°）
 
 ## 读音
 
@@ -8,19 +8,19 @@
 - *ze*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e；z 是浊音，像英语 zoo 的 z。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yaḥzəyāh* / יַחְזְיָה）的意思是“Yāh 看见”。Yāh 是 **YHWH** 的简短形式。
+（*Yaḥzəyāh* / יַחְזְיָה）（雅合泽雅¯°）的意思是“Yāh 看见”。Yāh 是 **YHWH** 的简短形式。
 
 ## 赞成还是反对？
 
-[[Yerushalayim|Yəřūshālayim]] 在下雨。众人坐在露天里，答应把外族妻子送走，但是要求宽限时间。这时，[[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh]] 的儿子 Yaḥzəyāh 和 [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]]“*为这事站了出来*”（*以斯拉记* 10:15）。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）在下雨。众人坐在露天里，答应把外族妻子送走，但是要求宽限时间。这时，[[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh]]（提刻娃¯°）的儿子 Yaḥzəyāh（雅合泽雅¯°）和 [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]]（约¯纳¯撒¯恩）“*为这事站了出来*”（*以斯拉记* 10:15）。
 
 ==希伯来文有两种读法==：他们站出来反对这个决定，或者他们接手办这件事。句子开头有一个小词“但是”，听起来更像是反对。文本不下定论。
 
 ## 另见
 
-家人：父亲 [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh]]。
+家人：父亲 [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh]]（提刻娃¯°）。
 
 ## 我们从哪里知道
 

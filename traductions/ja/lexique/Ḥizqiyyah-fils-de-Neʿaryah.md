@@ -1,4 +1,4 @@
-# Ḥizqiyyāh、Nəʿařyāhの息子
+# Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、Nəʿařyāh（ネ˘ʿアㇽヤー）の息子
 
 ## 発音
 
@@ -9,27 +9,27 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥizqiyyāh* / חִזְקִיָּה)。この名は「**YHWH**は強くした」という意味です。
+(*Ḥizqiyyāh* / חִזְקִיָּה)（ʿヒㇲ゙ʿキッヤー）。この名は「**YHWH**は強くした」という意味です。
 
 ## 王だった先祖の名
 
-同じ一覧は十節前に、[[Yehudah|Yəhūdāh]]の**mèlèkh**、[[Ḥizqiyyahu|Ḥizqiyyāhū]]を挙げています。最も重んじられた王の一人です（*歴代誌上* 3:13）。[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]の息子Ḥizqiyyāhは、その子孫で、同じ名を短くして持っています。三人兄弟の二番目です（*歴代誌上* 3:23）。先祖と彼の間には、[[Yerushalayim|Yəřūshālayim]]の陥落、[[Bavel|Bāvèl]]での捕囚、そして帰還がありました。彼は王ではありません。
+同じ一覧は十節前に、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の**mèlèkh**（メレ゚ッㇸ）、[[Ḥizqiyyahu|Ḥizqiyyāhū]]（ʿヒㇲ゙ʿキッヤーフー）を挙げています。最も重んじられた王の一人です（*歴代誌上* 3:13）。[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（ネ˘ʿアㇽヤー）の息子Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）は、その子孫で、同じ名を短くして持っています。三人兄弟の二番目です（*歴代誌上* 3:23）。先祖と彼の間には、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の陥落、[[Bavel|Bāvèl]]（バーヴェㇽ゚）での捕囚、そして帰還がありました。彼は王ではありません。
 
 ## あわせて読む
 
-家：父[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]。
+家：父[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（ネ˘ʿアㇽヤー）。
 
-兄弟：[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]、[[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]]。
+兄弟：[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）、[[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]]（ʿアㇲ゙リーʿカーㇺ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh、ʾĀtéřの一族の人]]
-- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh、Nəḥèmyāhの時代の民の長]]
-- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh、ʾĂmařyāhの父]]
+- [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、ʾĀtéř（アーテーㇽ）の一族の人]]
+- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、ʾĂmařyāh（ア˘マㇽヤー）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Mèlèkh
+# Mèlèkh（麦列赫）
 
 ## 读音
 
@@ -6,19 +6,19 @@
 
 - *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mèlèkh* / מֶלֶךְ）。这就是“王”这个词。
+（*Mèlèkh* / מֶלֶךְ）（麦列赫）。这就是“王”这个词。
 
 ## 一个不再作王的家族，一个叫“王”的名字
 
-Mèlèkh 是 [[Shaʾul-fils-de-Qish|Shāʾūl]] 的后代，[[Shaʾul-fils-de-Qish|Shāʾūl]] 是第一个 **mèlèkh**，[[Yisraʾel|Yisřāʾél]] 的第一个王。两人中间有 [[Yehonatan|Yəhōnāthān]]、[[Mefivoshet|Məfīvoshèth]] 和他的父亲 [[Mikhah-fils-de-Mefivoshet|Mīkhāh]]（*历代志上* 8:34-35）。他出生的时候，王位早已归了 [[Dawid|Dāwid]] 家。父母却还是给他起名叫“王”。他们想的是祖先，还是上帝？文本没有解释。第二份名单里又提到他（*历代志上* 9:41）。
+Mèlèkh（麦列赫）是 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的后代，[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）是第一个 **mèlèkh**（麦列赫），[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的第一个王。两人中间有 [[Yehonatan|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）、[[Mefivoshet|Məfīvoshèth]]（默菲¯沃榭思）和他的父亲 [[Mikhah-fils-de-Mefivoshet|Mīkhāh]]（米¯桦¯°；*历代志上* 8:34-35）。他出生的时候，王位早已归了 [[Dawid|Dāwid]]（达¯威德）家。父母却还是给他起名叫“王”。他们想的是祖先，还是上帝？文本没有解释。第二份名单里又提到他（*历代志上* 9:41）。
 
 ## 另见
 
-家人：父亲 [[Mikhah-fils-de-Mefivoshet|Mīkhāh]]。
+家人：父亲 [[Mikhah-fils-de-Mefivoshet|Mīkhāh]]（米¯桦¯°）。
 
-兄弟：[[Piton|Pīthōn]]、[[Taʾreaʿ|Taʾřéaʿ]] 和 [[ʾAḥaz-fils-de-Mikhah|ʾĀḥāz]]。
+兄弟：[[Piton|Pīthōn]]（皮¯梭¯恩）、[[Taʾreaʿ|Taʾřéaʿ]]（塔′嘞娅鄂）和 [[ʾAḥaz-fils-de-Mikhah|ʾĀḥāz]]（阿¯海¯兹）。
 
 ## 我们从哪里知道
 

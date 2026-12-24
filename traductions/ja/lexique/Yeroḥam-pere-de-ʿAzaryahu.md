@@ -1,4 +1,4 @@
-# Yəřoḥām、ʿĂzařyāhūの父
+# Yəřoḥām（イェ˘ロʿハーㇺ）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の父
 
 ## 発音
 
@@ -9,30 +9,30 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəřoḥām* / יְרֹחָם)。この名は「彼があわれまれますように」という意味です。生まれたばかりの子への願いです。
+(*Yəřoḥām* / יְרֹחָם)（イェ˘ロʿハーㇺ）。この名は「彼があわれまれますように」という意味です。生まれたばかりの子への願いです。
 
 ## 一覧の最初の父
 
-五人の将校が、**kohén**の[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]とともに、[[Yerushalayim|Yəřūshālayim]]で治める[[ʿAtalyah|ʿĂthalyāhū]]に立ち向かう約束を結びます。五人とも、父の名とともに挙げられています。一覧は「*Yəřoḥāmの息子[[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]]*」で始まります（*歴代誌下* 23:1）。
+五人の将校が、**kohén**（コヘーン）の[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）とともに、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で治める[[ʿAtalyah|ʿĂthalyāhū]]（ʿア˘サ゚ㇽ゚ヤーフー）に立ち向かう約束を結びます。五人とも、父の名とともに挙げられています。一覧は「*Yəřoḥām（イェ˘ロʿハーㇺ）の息子[[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]]*（ʿア˘ザㇽヤーフー）」で始まります（*歴代誌下* 23:1）。
 
-この父は、物語の役に立っています。五人の中には、[[ʿAzaryahu-fils-de-ʿOved|もう一人のʿĂzařyāhū]]がいるからです。Yəřoḥāmの名がなければ、どちらのことなのか分からないでしょう。
+この父は、物語の役に立っています。五人の中には、[[ʿAzaryahu-fils-de-ʿOved|もう一人のʿĂzařyāhū（ʿア˘ザㇽヤーフー）]]がいるからです。Yəřoḥām（イェ˘ロʿハーㇺ）の名がなければ、どちらのことなのか分からないでしょう。
 
 ## あわせて読む
 
-息子：[[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]]。
+息子：[[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]]（ʿア˘ザㇽヤーフー）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Yeroḥam-de-Gedor|GədōřのYəřoḥām]]
-- [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām、Dānの部族の人]]
-- [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām、ʾĔlīhūʾの息子]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām、Pəlalyāhの息子]]
-- [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām、Shamshəřayの父]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām、Yivnəyāhの父]]
+- [[Yeroḥam-de-Gedor|Gədōř（ゲ˘ドーㇽ）のYəřoḥām（イェ˘ロʿハーㇺ）]]
+- [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām（イェ˘ロʿハーㇺ）、Dān（ダーン）の部族の人]]
+- [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām（イェ˘ロʿハーㇺ）、ʾĔlīhūʾ（エ˘リ゚ーフーʾ）の息子]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（イェ˘ロʿハーㇺ）、Pəlalyāh（ペ˘ラ゚ㇽ゚ヤー）の息子]]
+- [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām（イェ˘ロʿハーㇺ）、Shamshəřay（シャㇺシェ˘ラィ）の父]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（イェ˘ロʿハーㇺ）、Yivnəyāh（イィヴネ˘ヤー）の父]]
 
 ## どうして分かるのか
 

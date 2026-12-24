@@ -1,4 +1,4 @@
-# ʿAqqūv，圣殿仆役的祖先
+# ʿAqqūv（亚刻窟¯弗），圣殿仆役的祖先
 
 ## 读音
 
@@ -10,21 +10,21 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *qq*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿAqqūv* / עַקּוּב）也许来自 *ʿāqav*，抓住脚跟，在 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] 的名字里也听得见这个动词。
+（*ʿAqqūv* / עַקּוּב）（亚刻窟¯弗）也许来自 *ʿāqav*，抓住脚跟，在 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）的名字里也听得见这个动词。
 
 ## 这里有，那里没有
 
-ʿAqqūv 的子孙是圣殿的仆役，从 [[Bavel|Bāvèl]] 归来时被数点，排在 [[Levanah|Ləvānāh]] 和 [[Ḥagavah|Ḥăgāvāh]] 的子孙后面（*以斯拉记* 2:45）。*尼希米记*抄这份名单的时候，他们不见了（*尼希米记* 7:48）。也许是抄写的人看漏了一行。三节以前，有些守门人出自另一个 [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]]（*以斯拉记* 2:42）。书里把他们分开来数。
+ʿAqqūv（亚刻窟¯弗）的子孙是圣殿的仆役，从 [[Bavel|Bāvèl]]（巴¯苇勒）归来时被数点，排在 [[Levanah|Ləvānāh]]（乐瓦¯纳¯°）和 [[Ḥagavah|Ḥăgāvāh]]（海˘加¯瓦¯°）的子孙后面（*以斯拉记* 2:45）。*尼希米记*抄这份名单的时候，他们不见了（*尼希米记* 7:48）。也许是抄写的人看漏了一行。三节以前，有些守门人出自另一个 [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]]（亚刻窟¯弗；*以斯拉记* 2:42）。书里把他们分开来数。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv，一个守门人家族的首领]]
-- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv，ʾÈlyōʿénay 的儿子]]
-- [[ʿAqquv-qui-explique-la-torah|ʿAqqūv，讲解 tōřāh 的人]]
+- [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv（亚刻窟¯弗），一个守门人家族的首领]]
+- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv（亚刻窟¯弗），ʾÈlyōʿénay（艾勒约¯蔼纳伊）的儿子]]
+- [[ʿAqquv-qui-explique-la-torah|ʿAqqūv（亚刻窟¯弗），讲解 tōřāh（托¯喇¯°）的人]]
 
 ## 我们从哪里知道
 

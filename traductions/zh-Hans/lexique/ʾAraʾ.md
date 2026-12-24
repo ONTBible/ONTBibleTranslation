@@ -1,4 +1,4 @@
-# ʾĂřāʾ
+# ʾĂřāʾ（阿˘喇¯′）
 
 ## 读音
 
@@ -7,19 +7,19 @@
 - *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂřāʾ* / אֲרָא）。意思不能确定。这个名字很像 *ʾăřī*，狮子。
+（*ʾĂřāʾ* / אֲרָא）（阿˘喇¯′）。意思不能确定。这个名字很像 *ʾăřī*，狮子。
 
 ## 一根枝子的末梢
 
-ʾĂřāʾ 是 [[Yitran-fils-de-Tsofaḥ|Yithřān]] 的第三个儿子，这一节把 [[Yitran-fils-de-Tsofaḥ|Yithřān]] 叫作 Yèthèř（*历代志上* 7:38）。如果真是同一位父亲，就可以把整根枝子往上数：[[Tsofaḥ|Tsōfaḥ]]、[[Ḥotam-fils-de-Ḥever|Ḥōthām]]、[[Ḥever-fils-de-Beriʿah|Ḥèvèř]]、[[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]。到了 ʾĂřāʾ，枝子就断了。不要把他和 [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] 弄混，那个名字在下一节，最后一个字母不同。
+ʾĂřāʾ（阿˘喇¯′）是 [[Yitran-fils-de-Tsofaḥ|Yithřān]]（易思喇¯恩）的第三个儿子，这一节把 [[Yitran-fils-de-Tsofaḥ|Yithřān]]（易思喇¯恩）叫作 Yèthèř（业噻尔；*历代志上* 7:38）。如果真是同一位父亲，就可以把整根枝子往上数：[[Tsofaḥ|Tsōfaḥ]]（措¯法合）、[[Ḥotam-fils-de-Ḥever|Ḥōthām]]（豁¯撒¯姆）、[[Ḥever-fils-de-Beriʿah|Ḥèvèř]]（鹤苇尔）、[[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]（伯哩¯亚¯°）、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）。到了 ʾĂřāʾ（阿˘喇¯′），枝子就断了。不要把他和 [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]]（阿¯喇合）弄混，那个名字在下一节，最后一个字母不同。
 
 ## 另见
 
-家人：父亲 [[Yitran-fils-de-Tsofaḥ|Yithřān]]。
+家人：父亲 [[Yitran-fils-de-Tsofaḥ|Yithřān]]（易思喇¯恩）。
 
-兄弟：[[Yefunneh-fils-de-Yitran|Yəfunnèh]] 和 [[Pispah|Pispāh]]。
+兄弟：[[Yefunneh-fils-de-Yitran|Yəfunnèh]]（耶富恩聂°）和 [[Pispah|Pispāh]]（皮斯帕¯°）。
 
 ## 我们从哪里知道
 

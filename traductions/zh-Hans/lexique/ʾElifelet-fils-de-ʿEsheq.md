@@ -1,4 +1,4 @@
-# ʾĔlīfèlèt，ʿÉshèq 的儿子
+# ʾĔlīfèlèt（艾˘利¯斐列特），ʿÉshèq（蔼榭刻）的儿子
 
 ## 读音
 
@@ -7,29 +7,29 @@
 - *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
 - *t*：要发出来，在词尾也一样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĔlīfèlèt* / אֱלִיפֶלֶט）的意思是“上帝是解救”。
+（*ʾĔlīfèlèt* / אֱלִיפֶלֶט）（艾˘利¯斐列特）的意思是“上帝是解救”。
 
 ## 三兄弟里最小的
 
-[[ʿEsheq|ʿÉshèq]] 是 [[ʾAtsel|ʾĀtsél]] 的兄弟，[[Shaʾul-fils-de-Qish|Shāʾūl]] 王的后代。文本数了他的儿子：[[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] 是长子，[[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]] 是次子，“*ʾĔlīfèlèt 是第三个*”（*历代志上* 8:39）。
+[[ʿEsheq|ʿÉshèq]]（蔼榭刻）是 [[ʾAtsel|ʾĀtsél]]（阿¯采勒）的兄弟，[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）王的后代。文本数了他的儿子：[[ʾUlam-fils-de-ʿEsheq|ʾŪlām]]（乌¯拉¯姆）是长子，[[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]]（耶伍¯什）是次子，“*ʾĔlīfèlèt（艾˘利¯斐列特）是第三个*”（*历代志上* 8:39）。
 
-老大后来有几个出名的儿子，都是弓箭手。最小的这个，没有再讲别的。[[ʾElifelet-fils-d-ʾAḥasbay|Dāwid 的一个战士]]早就叫过这个名字（*撒母耳记下* 23:34）。
+老大后来有几个出名的儿子，都是弓箭手。最小的这个，没有再讲别的。[[ʾElifelet-fils-d-ʾAḥasbay|Dāwid（达¯威德）的一个战士]]早就叫过这个名字（*撒母耳记下* 23:34）。
 
 ## 另见
 
-家人：父亲 [[ʿEsheq|ʿÉshèq]]。
+家人：父亲 [[ʿEsheq|ʿÉshèq]]（蔼榭刻）。
 
-兄弟：[[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] 和 [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]]。
+兄弟：[[ʾUlam-fils-de-ʿEsheq|ʾŪlām]]（乌¯拉¯姆）和 [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]]（耶伍¯什）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām 家族的 ʾĔlīfèlèt]]
-- [[ʾElifelet-de-la-famille-de-Ḥashum|Ḥāshum 家族的 ʾĔlīfèlèt]]
-- [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt，ʾĂḥasbay 的儿子]]
+- [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām（阿˘多尼¯喀¯姆）家族的 ʾĔlīfèlèt（艾˘利¯斐列特）]]
+- [[ʾElifelet-de-la-famille-de-Ḥashum|Ḥāshum（海¯舒姆）家族的 ʾĔlīfèlèt（艾˘利¯斐列特）]]
+- [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt（艾˘利¯斐列特），ʾĂḥasbay（阿˘海斯巴伊）的儿子]]
 
 ## 我们从哪里知道
 

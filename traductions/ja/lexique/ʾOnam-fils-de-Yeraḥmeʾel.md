@@ -1,4 +1,4 @@
-# ʾŌnām、Yəřaḥməʾélの息子
+# ʾŌnām（オーナーㇺ）、Yəřaḥməʾél（イェ˘ラʿㇵメ˘エーㇽ゚）の息子
 
 ## 発音
 
@@ -7,29 +7,29 @@
 - *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
 - *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾŌnām* / אוֹנָם)。この名は「たくましい」という意味です。
+(*ʾŌnām* / אוֹנָם)（オーナーㇺ）。この名は「たくましい」という意味です。
 
 ## いちばん長い枝
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]には六人の息子がいます。そのうち四人は、名が書かれているだけです。二番目の妻の息子ʾŌnāmには、続きのほとんどが割かれています。
+[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）には六人の息子がいます。そのうち四人は、名が書かれているだけです。二番目の妻の息子ʾŌnām（オーナーㇺ）には、続きのほとんどが割かれています。
 
-彼には二人の息子、[[Shammay-fils-d-ʾOnam|Shammay]]と[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]がいます（*歴代誌上* 2:28）。[[Shammay-fils-d-ʾOnam|Shammay]]の系図は、一覧の終わりまで何世代も続きます（*歴代誌上* 2:41）。[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]の系図は、もっと早く閉じます。
+彼には二人の息子、[[Shammay-fils-d-ʾOnam|Shammay]]（シャㇺマィ）と[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（ヤーダーʿァ）がいます（*歴代誌上* 2:28）。[[Shammay-fils-d-ʾOnam|Shammay]]（シャㇺマィ）の系図は、一覧の終わりまで何世代も続きます（*歴代誌上* 2:41）。[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（ヤーダーʿァ）の系図は、もっと早く閉じます。
 
 ## あわせて読む
 
-両親：父[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]、母[[ʿAtarah|ʿĂtāřāh]]。
+両親：父[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）、母[[ʿAtarah|ʿĂtāřāh]]（ʿア˘ターラー）。
 
-兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]、[[Bunah|Būnāh]]、[[ʾOren|ʾOřèn]]、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]]。
+兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（ラーㇺ）、[[Bunah|Būnāh]]（ブーナー）、[[ʾOren|ʾOřèn]]（オレン）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（オツェㇺ）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）。
 
-子ども：[[Shammay-fils-d-ʾOnam|Shammay]]、[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]。
+子ども：[[Shammay-fils-d-ʾOnam|Shammay]]（シャㇺマィ）、[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（ヤーダーʿァ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾOnam-fils-de-Shoval|ʾŌnām、Shōvālの息子]]
+- [[ʾOnam-fils-de-Shoval|ʾŌnām（オーナーㇺ）、Shōvāl（ショーヴァーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

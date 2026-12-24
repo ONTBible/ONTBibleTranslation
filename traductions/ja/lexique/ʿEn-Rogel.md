@@ -1,4 +1,4 @@
-# ʿÉn-Řogél
+# ʿÉn-Řogél（ʿエーン＝ロゲーㇽ゚）
 
 ## 発音
 
@@ -9,34 +9,34 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *g*：いつも「ガ」の最初の音です。「ジ」の音にはなりません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿÉn-Řogél* / עֵין רֹגֵל)。*ʿÉn*は泉です。*řogél*には、足を言う*řègèl*が響いています。「足で布を踏み洗いする人の泉」と解した人もいます。確かではありません。
+(*ʿÉn-Řogél* / עֵין רֹגֵל)（ʿエーン＝ロゲーㇽ゚）。*ʿÉn*は泉です。*řogél*（ロゲーㇽ゚）には、足を言う*řègèl*が響いています。「足で布を踏み洗いする人の泉」と解した人もいます。確かではありません。
 
 ## 待っている二人の若者
 
-泉は[[Yerushalayim|Yəřūshālayim]]のすぐ外、町のふもとにあります。[[Yehudah|Yəhūdāh]]と[[Binyamin|Binyāmin]]の境がそこを通っています（*ヨシュア記* 15:7と18:16）。
+泉は[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）のすぐ外、町のふもとにあります。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）と[[Binyamin|Binyāmin]]（ビンヤーミン）の境がそこを通っています（*ヨシュア記* 15:7と18:16）。
 
-[[ʾAvshalom|ʾAvshālōm]]が、父[[Dawid|Dāwid]]から町を奪いました。**kohănīm**の息子二人は、[[Dawid|Dāwid]]の側にとどまりました。[[ʾEvyatar|ʾÈvyāthāř]]の息子Yəhōnāthānと、[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]の息子[[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]です。二人はʿÉn-Řogélで待っています。町で姿を見られてはならないのです。[[La-servante-de-ʿEn-Rogel|仕え女の一人]]が来て知らせを伝え、二人は[[Dawid|Dāwid]]のもとへ走って届けます（*サムエル記下* 17:17）。女が泉へ行っても、誰もあやしみません。けれども、一人の少年がこの二人の使いに気づきます（*サムエル記下* 17:18）。
+[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）が、父[[Dawid|Dāwid]]（ダーウィㇳ゙）から町を奪いました。**kohănīm**（コハ˘ニーㇺ）の息子二人は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の側にとどまりました。[[ʾEvyatar|ʾÈvyāthāř]]（エヴヤーサ゚ーㇽ）の息子Yəhōnāthān（イェ˘ホーナーサ゚ーン）と、[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）の息子[[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]（ア˘ʿヒーマʿアツ）です。二人はʿÉn-Řogél（ʿエーン＝ロゲーㇽ゚）で待っています。町で姿を見られてはならないのです。[[La-servante-de-ʿEn-Rogel|仕え女の一人]]が来て知らせを伝え、二人は[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとへ走って届けます（*サムエル記下* 17:17）。女が泉へ行っても、誰もあやしみません。けれども、一人の少年がこの二人の使いに気づきます（*サムエル記下* 17:18）。
 
 ## 断ち切られた宴
 
-何年も後、[[Dawid|Dāwid]]は年老いています。息子の[[ʾAdoniyyah|ʾĂdoniyyāhū]]は王になりたいと思っています。彼は泉のそば、[[Zoḥelet|Zoḥèlèth]]の石のところに人々を招き、羊と牛と肥えた子牛をほふります（*列王記上* 1:9）。
+何年も後、[[Dawid|Dāwid]]（ダーウィㇳ゙）は年老いています。息子の[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）は王になりたいと思っています。彼は泉のそば、[[Zoḥelet|Zoḥèlèth]]（ゾʿヘレ゚ㇲ゚）の石のところに人々を招き、羊と牛と肥えた子牛をほふります（*列王記上* 1:9）。
 
-食べ終わるころ、町のほうから騒ぎが聞こえてきます（*列王記上* 1:41）。==もう一つの泉、[[Giḥon-source-de-Yerushalayim|Giḥōn]]で、[[Shelomoh|Shəlomoh]]がたった今、王にされたのです。==客たちは震えながら立ち上がり、めいめい自分の道へ去って行きます（*列王記上* 1:49）。
+食べ終わるころ、町のほうから騒ぎが聞こえてきます（*列王記上* 1:41）。==もう一つの泉、[[Giḥon-source-de-Yerushalayim|Giḥōn]]（ギʿホーン）で、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）がたった今、王にされたのです。==客たちは震えながら立ち上がり、めいめい自分の道へ去って行きます（*列王記上* 1:49）。
 
 ## どこにあったのか
 
-古い町の南、谷の中にあるビル・アイユーブの井戸がこの泉だと、よく言われます。もっと近い[[Giḥon-source-de-Yerushalayim|Giḥōn]]の泉を考えた人々もいます。けれども宴の物語は、はっきりと二つの泉のことを語っています。
+古い町の南、谷の中にあるビル・アイユーブの井戸がこの泉だと、よく言われます。もっと近い[[Giḥon-source-de-Yerushalayim|Giḥōn]]（ギʿホーン）の泉を考えた人々もいます。けれども宴の物語は、はっきりと二つの泉のことを語っています。
 
 ## あわせて読む
 
-知らせを伝える人：[[La-servante-de-ʿEn-Rogel|仕え女]]。ここで宴を開く人：[[ʾAdoniyyah|ʾĂdoniyyāhū]]。
+知らせを伝える人：[[La-servante-de-ʿEn-Rogel|仕え女]]。ここで宴を開く人：[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）。
 
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は4回現れます。*ヨシュア記* 15:7と18:16、*サムエル記下* 17:17、*列王記上* 1:9です。
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、עַיִןの項：泉。名のある泉の中に、ʿÉn-Řogélを挙げています。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、עַיִןの項：泉。名のある泉の中に、ʿÉn-Řogél（ʿエーン＝ロゲーㇽ゚）を挙げています。
 - [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/E/en-rogel.html)、1939年、「*En-rogel*」の項：意味が確かでないことと、挙げられている二つの場所。
 - [ウィキペディア、*Ein Rogel*](https://en.wikipedia.org/wiki/Ein_Rogel)：ビル・アイユーブと、それを疑う人々。
 

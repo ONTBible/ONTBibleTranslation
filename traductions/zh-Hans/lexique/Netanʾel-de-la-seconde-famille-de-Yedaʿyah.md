@@ -1,4 +1,4 @@
-# 第二个 Yədaʿyāh 家族的 Nəthanʾél
+# 第二个 Yədaʿyāh（耶达鄂雅¯°）家族的 Nəthanʾél（讷撒恩埃勒）
 
 ## 读音
 
@@ -9,28 +9,28 @@
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Nəthanʾél* / נְתַנְאֵל）的意思是“**ʾÉl** 给了”。**ʾÉl** 是上帝的一个名字。
+（*Nəthanʾél* / נְתַנְאֵל）（讷撒恩埃勒）的意思是“**ʾÉl**（埃勒）给了”。**ʾÉl**（埃勒）是上帝的一个名字。
 
 ## 最后一个名字
 
-[[Yoyaqim|Yōyāqīm]] 时代 **kohănīm** 首领的名单，以 Nəthanʾél 结束（*尼希米记* 12:21）。他的家族是[[Yedaʿyah-dernier-des-vingt-deux-chefs|第二个 Yədaʿyāh]] 的家族，在归来者的名单里，它已经是最后一个（*尼希米记* 12:7）。可见过了一代人，次序几乎没有变。庆祝城墙的那一天，有[[Netanʾel-musicien-à-la-fête-du-mur|另一个 Nəthanʾél]] 奏乐（*尼希米记* 12:36）。没有迹象表明那就是他。
+[[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）时代 **kohănīm**（科哈˘尼¯姆）首领的名单，以 Nəthanʾél（讷撒恩埃勒）结束（*尼希米记* 12:21）。他的家族是[[Yedaʿyah-dernier-des-vingt-deux-chefs|第二个 Yədaʿyāh（耶达鄂雅¯°）]] 的家族，在归来者的名单里，它已经是最后一个（*尼希米记* 12:7）。可见过了一代人，次序几乎没有变。庆祝城墙的那一天，有[[Netanʾel-musicien-à-la-fête-du-mur|另一个 Nəthanʾél（讷撒恩埃勒）]] 奏乐（*尼希米记* 12:36）。没有迹象表明那就是他。
 
 ## 同名的人
 
 另有十个人也叫这个名字。
 
-- [[Netanʾel-de-Kana-en-Galil|Gālīl 的 Kana 的 Nəthanʾél]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél，Yəhōshāfāt 时期的首领]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél，Tsūʿāř 的儿子]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél，Yishay 的儿子]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél，ʿOvéd ʾĔdōm 的儿子]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél，Kōnanyāhū 的兄弟]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél，Pashḥūř 家族的 kohén]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél，吹号的 kohén]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél，城墙庆典上的乐手]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél，文士 Shəmaʿyāh 的父亲]]
+- [[Netanʾel-de-Kana-en-Galil|Gālīl（加¯利¯勒）的 Kana（卡纳）的 Nəthanʾél（讷撒恩埃勒）]]
+- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél（讷撒恩埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的首领]]
+- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél（讷撒恩埃勒），Tsūʿāř（楚¯亚¯尔）的儿子]]
+- [[Netanʾel-fils-de-Yishay|Nəthanʾél（讷撒恩埃勒），Yishay（易沙伊）的儿子]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél（讷撒恩埃勒），ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）的儿子]]
+- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél（讷撒恩埃勒），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél（讷撒恩埃勒），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
+- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél（讷撒恩埃勒），吹号的 kohén（科亥恩）]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél（讷撒恩埃勒），城墙庆典上的乐手]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél（讷撒恩埃勒），文士 Shəmaʿyāh（舍玛鄂雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

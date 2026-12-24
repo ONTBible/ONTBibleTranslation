@@ -1,4 +1,4 @@
-# Ḥănanyāh、Hémānの息子
+# Ḥănanyāh（ʿハ˘ナンヤー）、Hémān（ヘーマーン）の息子
 
 ## 発音
 
@@ -8,39 +8,39 @@
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥănanyāh* / חֲנַנְיָה)は「**YHWH**は好意を示した」という意味です。
+(*Ḥănanyāh* / חֲנַנְיָה)（ʿハ˘ナンヤー）は「**YHWH**は好意を示した」という意味です。
 
 ## 十四人の息子と三人の娘
 
-「***ʾĔlohīm**は[[Heman-le-chanteur|Hémān]]に、十四人の息子と三人の娘を与えた*」（*歴代誌上* 25:5）。Ḥănanyāhは、その息子の六番目です。娘たちの名は挙がっていません。次の節は、みなが父[[Heman-le-chanteur|Hémān]]に導かれて、**YHWH**の家で歌うと言います。娘たちも歌うのかどうかを、本文ははっきりさせていません。Ḥănanyāhは、くじで第十六の組に当たります。そこでは、名が長い形、Ḥănanyāhūで書かれています（*歴代誌上* 25:23）。
+「***ʾĔlohīm**（エ˘ロ゚ヒーㇺ）は[[Heman-le-chanteur|Hémān]]（ヘーマーン）に、十四人の息子と三人の娘を与えた*」（*歴代誌上* 25:5）。Ḥănanyāh（ʿハ˘ナンヤー）は、その息子の六番目です。娘たちの名は挙がっていません。次の節は、みなが父[[Heman-le-chanteur|Hémān]]（ヘーマーン）に導かれて、**YHWH**の家で歌うと言います。娘たちも歌うのかどうかを、本文ははっきりさせていません。Ḥănanyāh（ʿハ˘ナンヤー）は、くじで第十六の組に当たります。そこでは、名が長い形、Ḥănanyāhū（ʿハ˘ナンヤーフー）で書かれています（*歴代誌上* 25:23）。
 
 ## あわせて読む
 
-家：父[[Heman-le-chanteur|Hémān]]。
+家：父[[Heman-le-chanteur|Hémān]]（ヘーマーン）。
 
-兄弟：[[Buqqiyyahu|Buqqiyyāhū]]、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]、[[Yerimot-fils-de-Heman|Yəřīmōth]]、[[Ḥanani-fils-de-Heman|Ḥănānī]]、[[ʾEliʾatah|ʾĔlīʾāthāh]]、[[Giddalti|Giddaltī]]、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]、[[Yoshbeqashah|Yoshbəqāshāh]]、[[Malloti|Mallōthī]]、[[Hotir|Hōthīř]]、ほか。
+兄弟：[[Buqqiyyahu|Buqqiyyāhū]]（ブッʿキッヤーフー）、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]（マッタンヤーフー）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]（シェ˘ヴゥーエーㇽ゚）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（ʿハ˘ナーニー）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（エ˘リ゚ーアーサ゚ー）、[[Giddalti|Giddaltī]]（ギッダㇽ゚ティー）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（ロマㇺティー・ʿエゼㇽ）、[[Yoshbeqashah|Yoshbəqāshāh]]（ヨㇱベ˘ʿカーシャー）、[[Malloti|Mallōthī]]（マッロ゚ース゚ィー）、[[Hotir|Hōthīř]]（ホース゚ィーㇽ）、ほか。
 
 ## 同じ名の人
 
 ほかに15人がこの名を持っています。
 
-- [[Ḥananyah-de-Dammaseq|DammèsèqのḤănanyāh]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh、Bévayの一族の人]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh、Yiřməyāhの一族の人]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh、Nəḥèmyāhの時代の民の長]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh、Dāniyyéʾlの仲間]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh、Shèlèmyāhの息子]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh、Shāshāqの息子]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh、Zəřubbāvèlの息子]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh、ʿAzzūřの息子]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh、Yiřʾiyyāyhの祖父]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh、祝いでラッパを吹く人]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh、kohén gādōl]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh、香料師]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh、要塞のsař]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh、Shappīřāʾのʾīsh]]
+- [[Ḥananyah-de-Dammaseq|Dammèsèq（ダㇺメセʿㇰ）のḤănanyāh（ʿハ˘ナンヤー）]]
+- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh（ʿハ˘ナンヤー）、Bévay（ベーヴァィ）の一族の人]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh（ʿハ˘ナンヤー）、Yiřməyāh（イィㇽメ˘ヤー）の一族の人]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh（ʿハ˘ナンヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh（ʿハ˘ナンヤー）、Dāniyyéʾl（ダーニッイェーʾㇽ゚）の仲間]]
+- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh（ʿハ˘ナンヤー）、Shèlèmyāh（シェレ゚ㇺヤー）の息子]]
+- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh（ʿハ˘ナンヤー）、Shāshāq（シャーシャーʿㇰ）の息子]]
+- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh（ʿハ˘ナンヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
+- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh（ʿハ˘ナンヤー）、ʿAzzūř（ʿアッズーㇽ）の息子]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh（ʿハ˘ナンヤー）、Yiřʾiyyāyh（イィㇽイッヤーィㇹ）の祖父]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh（ʿハ˘ナンヤー）、祝いでラッパを吹く人]]
+- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh（ʿハ˘ナンヤー）、kohén gādōl（コヘーン・ガードーㇽ゚）]]
+- [[Ḥananyah-le-parfumeur|Ḥănanyāh（ʿハ˘ナンヤー）、香料師]]
+- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh（ʿハ˘ナンヤー）、要塞のsař（サㇽ）]]
+- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh（ʿハ˘ナンヤー）、Shappīřāʾ（シャッピーラーʾ）のʾīsh（イーㇱ）]]
 
 ## どうして分かるのか
 

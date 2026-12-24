@@ -1,4 +1,4 @@
-# Nəvō 家族的 Mattithyāh
+# Nəvō（讷沃¯）家族的 Mattithyāh（玛特提思雅¯°）
 
 ## 读音
 
@@ -8,23 +8,23 @@
 - *h*：在词尾，不发音。
 - *tt*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mattithyāh* / מַתִּתְיָה）的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
+（*Mattithyāh* / מַתִּתְיָה）（玛特提思雅¯°）的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
 
-## 另一个站在 ʿÈzřāʾ 旁边
+## 另一个站在 ʿÈzřāʾ（爱兹喇¯′）旁边
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 站在木台上给百姓诵读 Tōřāh 的那一天，有一个 [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]] 站在他右边（*尼希米记* 8:4）。不知道是不是同一个人。这个词条里的人来自 [[Nevo|Nəvō]]。那个地方有七个男人娶了外族女人，他是第二个，在 [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél]] 后面（*以斯拉记* 10:43）。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）站在木台上给百姓诵读 Tōřāh（托¯喇¯°）的那一天，有一个 [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]]（玛特提思雅¯°）站在他右边（*尼希米记* 8:4）。不知道是不是同一个人。这个词条里的人来自 [[Nevo|Nəvō]]（讷沃¯）。那个地方有七个男人娶了外族女人，他是第二个，在 [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél]]（耶依¯埃勒）后面（*以斯拉记* 10:43）。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[Mattityah-choisi-par-le-sort|Mattithyāh，抽签选出的人]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh，站在 ʿÈzřāʾ 右边的人]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh，Shallūm 的儿子]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh，Shimʿī 的儿子]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh，ʿĀmōs 的儿子]]
+- [[Mattityah-choisi-par-le-sort|Mattithyāh（玛特提思雅¯°），抽签选出的人]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh（玛特提思雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人]]
+- [[Mattityah-fils-de-Shallum|Mattithyāh（玛特提思雅¯°），Shallūm（沙勒鲁¯姆）的儿子]]
+- [[Mattityah-fils-de-Shimʿi|Mattithyāh（玛特提思雅¯°），Shimʿī（席姆依¯）的儿子]]
+- [[Mattityah-fils-de-ʿAmos|Mattithyāh（玛特提思雅¯°），ʿĀmōs（亚¯摩¯斯）的儿子]]
 
 ## 我们从哪里知道
 

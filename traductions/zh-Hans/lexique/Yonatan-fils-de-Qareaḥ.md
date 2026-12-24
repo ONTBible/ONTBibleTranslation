@@ -1,4 +1,4 @@
-# Yōnāthān，Qāřéaḥ 的儿子
+# Yōnāthān（约¯纳¯撒¯恩），Qāřéaḥ（喀¯嘞娅合）的儿子
 
 ## 读音
 
@@ -7,32 +7,32 @@
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yōnāthān* / יוֹנָתָן）的意思是“**YHWH** 给了”。*Yō* 是 **YHWH** 的简短形式。
+（*Yōnāthān* / יוֹנָתָן）（约¯纳¯撒¯恩）的意思是“**YHWH** 给了”。*Yō* 是 **YHWH** 的简短形式。
 
 ## 一个很快被忘掉的兄弟
 
-Yōnāthān 和他的兄弟 [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] 带着手下来到 [[Mitspah|Mitspāh]]。他们想知道，新总督 [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] 要他们做什么。总督请他们留下来，收庄稼（*耶利米书* 40:8-10）。
+Yōnāthān（约¯纳¯撒¯恩）和他的兄弟 [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（约¯海¯纳¯恩）带着手下来到 [[Mitspah|Mitspāh]]（米茨帕¯°）。他们想知道，新总督 [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（葛达勒雅¯胡¯）要他们做什么。总督请他们留下来，收庄稼（*耶利米书* 40:8-10）。
 
-往后，就只说 [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] 了。*列王纪下* 25:23 有同一份名单，里面没有 Yōnāthān。这两个名字在希伯来文里很像，也许是一个名字抄了两遍，也许是漏抄了一个。
+往后，就只说 [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（约¯海¯纳¯恩）了。*列王纪下* 25:23 有同一份名单，里面没有 Yōnāthān（约¯纳¯撒¯恩）。这两个名字在希伯来文里很像，也许是一个名字抄了两遍，也许是漏抄了一个。
 
 ## 另见
 
-家人：父亲 [[Qareaḥ|Qāřéaḥ]]。
+家人：父亲 [[Qareaḥ|Qāřéaḥ]]（喀¯嘞娅合）。
 
-兄弟：[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]。
+兄弟：[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（约¯海¯纳¯恩）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Yonatan-de-la-famille-de-Mallukh|Mallūkh 家族的 Yōnāthān]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān，Shəmaʿyāh 的儿子]]
-- [[Yonatan-fils-de-Yadaʿ|Yōnāthān，Yādāʿ 的儿子]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān，ʿĂsāhʾél 的儿子]]
-- [[Yonatan-le-Harari|Yōnāthān，Hăřāřī]]
-- [[Yonatan-pere-de-ʿEved|Yōnāthān，ʿÈvèd 的父亲]]
+- [[Yonatan-de-la-famille-de-Mallukh|Mallūkh（玛勒鲁¯赫）家族的 Yōnāthān（约¯纳¯撒¯恩）]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（约¯纳¯撒¯恩），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Yonatan-fils-de-Yadaʿ|Yōnāthān（约¯纳¯撒¯恩），Yādāʿ（雅¯达¯鄂）的儿子]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（约¯纳¯撒¯恩），ʿĂsāhʾél（亚˘萨¯贺埃勒）的儿子]]
+- [[Yonatan-le-Harari|Yōnāthān（约¯纳¯撒¯恩），Hăřāřī（哈˘喇¯哩¯）]]
+- [[Yonatan-pere-de-ʿEved|Yōnāthān（约¯纳¯撒¯恩），ʿÈvèd（爱苇德）的父亲]]
 
 ## 我们从哪里知道
 

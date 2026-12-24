@@ -1,4 +1,4 @@
-# Zakkūř、Ḥammūʾélの息子
+# Zakkūř（ザックーㇽ）、Ḥammūʾél（ʿハㇺムーエーㇽ゚）の息子
 
 ## 発音
 
@@ -8,31 +8,31 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *kk*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zakkūř* / זַכּוּר)。この名は動詞*zākhař*（思い出す）から来ています。
+(*Zakkūř* / זַכּוּר)（ザックーㇽ）。この名は動詞*zākhař*（思い出す）から来ています。
 
-## Ḥammūʾélとの間、Shimʿīとの間
+## Ḥammūʾél（ʿハㇺムーエーㇽ゚）との間、Shimʿī（シㇺʿイー）との間
 
-Zakkūřは、この地のいちばん南に住みついた[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]の部族の人です。[[Ḥammuʾel|Ḥammūʾél]]の息子で、[[Shimʿi-fils-de-Zakkur|Shimʿī]]の父です。[[Shimʿi-fils-de-Zakkur|Shimʿī]]は、息子が16人、娘が6人いた人です（*歴代誌上* 4:26-27）。一覧は、Zakkūřの子を一人しか挙げません。けれども、[[Shimʿi-fils-de-Zakkur|Shimʿī]]の「*兄弟たち*」のことを語っています。この語を文字どおりにとるなら、Zakkūřにはほかにも息子がいたことになります。
+Zakkūř（ザックーㇽ）は、この地のいちばん南に住みついた[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族の人です。[[Ḥammuʾel|Ḥammūʾél]]（ʿハㇺムーエーㇽ゚）の息子で、[[Shimʿi-fils-de-Zakkur|Shimʿī]]（シㇺʿイー）の父です。[[Shimʿi-fils-de-Zakkur|Shimʿī]]（シㇺʿイー）は、息子が16人、娘が6人いた人です（*歴代誌上* 4:26-27）。一覧は、Zakkūř（ザックーㇽ）の子を一人しか挙げません。けれども、[[Shimʿi-fils-de-Zakkur|Shimʿī]]（シㇺʿイー）の「*兄弟たち*」のことを語っています。この語を文字どおりにとるなら、Zakkūř（ザックーㇽ）にはほかにも息子がいたことになります。
 
 ## あわせて読む
 
-家：父[[Ḥammuʾel|Ḥammūʾél]]。
+家：父[[Ḥammuʾel|Ḥammūʾél]]（ʿハㇺムーエーㇽ゚）。
 
-息子：[[Shimʿi-fils-de-Zakkur|Shimʿī]]。
+息子：[[Shimʿi-fils-de-Zakkur|Shimʿī]]（シㇺʿイー）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Zakkur-de-la-famille-de-Bigway|Zakkūř、Bigwayの一族の人]]
-- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř、誓約に印を押したLéwī]]
-- [[Zakkur-fils-d-ʾImri|Zakkūř、ʾImřīの息子]]
-- [[Zakkur-fils-d-ʾAsaf|Zakkūř、ʾĀsāfの息子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř、Mattanyāhの息子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř、Yaʿăziyyāhūの息子]]
-- [[Zakkur-pere-de-Shammuaʿ|Zakkūř、Shammūaʿの父]]
+- [[Zakkur-de-la-famille-de-Bigway|Zakkūř（ザックーㇽ）、Bigway（ビㇰ゙ワィ）の一族の人]]
+- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（ザックーㇽ）、誓約に印を押したLéwī（レ゚ーウィー）]]
+- [[Zakkur-fils-d-ʾImri|Zakkūř（ザックーㇽ）、ʾImřī（イㇺリー）の息子]]
+- [[Zakkur-fils-d-ʾAsaf|Zakkūř（ザックーㇽ）、ʾĀsāf（アーサーㇷ）の息子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（ザックーㇽ）、Mattanyāh（マッタンヤー）の息子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（ザックーㇽ）、Yaʿăziyyāhū（ヤʿア˘ズィッヤーフー）の息子]]
+- [[Zakkur-pere-de-Shammuaʿ|Zakkūř（ザックーㇽ）、Shammūaʿ（シャㇺムーァʿ）の父]]
 
 ## どうして分かるのか
 

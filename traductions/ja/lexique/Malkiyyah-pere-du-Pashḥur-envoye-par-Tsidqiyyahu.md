@@ -1,4 +1,4 @@
-# Malkiyyāh、Tsidqiyyāhūに遣わされたPashḥūřの父
+# Malkiyyāh（マㇽ゚キッヤー）、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）に遣わされたPashḥūř（パㇱʿフーㇽ）の父
 
 ## 発音
 
@@ -7,40 +7,40 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Malkiyyāh* / מַלְכִּיָּה)は「Yāhはわたしの王」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Malkiyyāh* / מַלְכִּיָּה)（マㇽ゚キッヤー）は「Yāhはわたしの王」という意味です。*Yāh*は**YHWH**の短い形です。
 
-## Pashḥūřの父
+## Pashḥūř（パㇱʿフーㇽ）の父
 
-Malkiyyāhの名は、息子の[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]の名の後ろに出てきます。[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]は、**mèlèkh**である[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]が信頼する人の一人です。[[Bavel|Bāvèl]]が町を攻めているとき、この息子は**nāvīʾ**である[[Yirmeyahu|Yiřməyāhū]]のところへ、たずねに行きます（*エレミヤ書* 21:1）。後には、彼を死なせるよう求める人々の一人になります（*エレミヤ書* 38:1）。
+Malkiyyāh（マㇽ゚キッヤー）の名は、息子の[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]（パㇱʿフーㇽ）の名の後ろに出てきます。[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]（パㇱʿフーㇽ）は、**mèlèkh**（メレ゚ッㇸ）である[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）が信頼する人の一人です。[[Bavel|Bāvèl]]（バーヴェㇽ゚）が町を攻めているとき、この息子は**nāvīʾ**（ナーヴィーʾ）である[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）のところへ、たずねに行きます（*エレミヤ書* 21:1）。後には、彼を死なせるよう求める人々の一人になります（*エレミヤ書* 38:1）。
 
-## Malkiyyāhūの水ため
+## Malkiyyāhū（マㇽ゚キッヤーフー）の水ため
 
-そのとき[[Yirmeyahu|Yiřməyāhū]]は、「***mèlèkh**の息子[[Malkiyyahu-fils-du-melekh|Malkiyyāhū]]の水ための中に*」投げ込まれます（*エレミヤ書* 38:6）。水ためは、監視の庭にあります。底にはもう水がなく、泥だけで、[[Yirmeyahu|Yiřməyāhū]]はその中に沈んでいきます。
+そのとき[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）は、「***mèlèkh**（メレ゚ッㇸ）の息子[[Malkiyyahu-fils-du-melekh|Malkiyyāhū]]（マㇽ゚キッヤーフー）の水ための中に*」投げ込まれます（*エレミヤ書* 38:6）。水ためは、監視の庭にあります。底にはもう水がなく、泥だけで、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）はその中に沈んでいきます。
 
-この[[Malkiyyahu-fils-du-melekh|Malkiyyāhū]]は、[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]の父なのでしょうか。書き方がわずかに違うだけで、名は同じです。二つの名は、五節しか離れていません。同じ人だとは、本文は言っていません。「**mèlèkh**の息子」は、王の一族だったということかもしれませんし、宮殿に仕えていたということかもしれません。
+この[[Malkiyyahu-fils-du-melekh|Malkiyyāhū]]（マㇽ゚キッヤーフー）は、[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]（パㇱʿフーㇽ）の父なのでしょうか。書き方がわずかに違うだけで、名は同じです。二つの名は、五節しか離れていません。同じ人だとは、本文は言っていません。「**mèlèkh**（メレ゚ッㇸ）の息子」は、王の一族だったということかもしれませんし、宮殿に仕えていたということかもしれません。
 
 ## あわせて読む
 
-息子：[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]。
+息子：[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]（パㇱʿフーㇽ）。
 
 ## 同じ名の人
 
 ほかに12人がこの名を持っています。
 
-- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh、ʾĀsāfの先祖]]
-- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh、ʿĂdāyāhの先祖]]
-- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh、ʿÈzřāʾの左に立つ人]]
-- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh、Řékhāvの息子]]
-- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh、Ḥāřimの息子]]
-- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh、第五の組のkohén]]
-- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh、誓約に印を押したkohén]]
-- [[Malkiyyah-l-orfevre|Malkiyyāh、金細工師]]
-- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh、Ḥāřimの一族で、よその国の女性をめとった人]]
-- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh、Pařʿoshの一族でこの名の一人目]]
-- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh、城壁の祝いにいた人]]
-- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh、Pařʿoshの一族でこの名の二人目]]
+- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh（マㇽ゚キッヤー）、ʾĀsāf（アーサーㇷ）の先祖]]
+- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh（マㇽ゚キッヤー）、ʿĂdāyāh（ʿア˘ダーヤー）の先祖]]
+- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh（マㇽ゚キッヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh（マㇽ゚キッヤー）、Řékhāv（レーッハーヴ）の息子]]
+- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh（マㇽ゚キッヤー）、Ḥāřim（ʿハーリㇺ）の息子]]
+- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh（マㇽ゚キッヤー）、第五の組のkohén（コヘーン）]]
+- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh（マㇽ゚キッヤー）、誓約に印を押したkohén（コヘーン）]]
+- [[Malkiyyah-l-orfevre|Malkiyyāh（マㇽ゚キッヤー）、金細工師]]
+- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh（マㇽ゚キッヤー）、Ḥāřim（ʿハーリㇺ）の一族で、よその国の女性をめとった人]]
+- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh（マㇽ゚キッヤー）、Pařʿosh（パㇽʿオㇱ）の一族でこの名の一人目]]
+- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh（マㇽ゚キッヤー）、城壁の祝いにいた人]]
+- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh（マㇽ゚キッヤー）、Pařʿosh（パㇽʿオㇱ）の一族でこの名の二人目]]
 
 ## どうして分かるのか
 

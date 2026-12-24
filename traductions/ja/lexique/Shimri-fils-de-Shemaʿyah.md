@@ -1,4 +1,4 @@
-# Shimřī、Shəmaʿyāhの息子
+# Shimřī（シㇺリー）、Shəmaʿyāh（シェ˘マʿァヤー）の息子
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *m*：はっきり聞こえます。「イ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shimřī* / שִׁמְרִי)。この名は、何かを守る、見張る、という動詞*shāmař*から来ているのかもしれません。
+(*Shimřī* / שִׁמְרִי)（シㇺリー）。この名は、何かを守る、見張る、という動詞*shāmař*から来ているのかもしれません。
 
 ## 羊飼いの一族
 
-Shimřīは[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]の部族の人です。[[Gedor-ville-de-Yehudah|Gədoř]]の近くへ牧草地を探しに出る長の一人、[[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]]の四代前の先祖です（*歴代誌上* 4:37-39）。
+Shimřī（シㇺリー）は[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族の人です。[[Gedor-ville-de-Yehudah|Gədoř]]（ゲ˘ドㇽ）の近くへ牧草地を探しに出る長の一人、[[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]]（ズィーザーʾ）の四代前の先祖です（*歴代誌上* 4:37-39）。
 
-この長たちの中で、家系がいちばん遠くまでさかのぼって書かれているのが[[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]]です。それで、ずっと前に死んだShimřīの名が一覧に載っているのです。本文は彼について何も物語っていません。
+この長たちの中で、家系がいちばん遠くまでさかのぼって書かれているのが[[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]]（ズィーザーʾ）です。それで、ずっと前に死んだShimřī（シㇺリー）の名が一覧に載っているのです。本文は彼について何も物語っていません。
 
 ## あわせて読む
 
-家：父[[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh]]。
+家：父[[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh]]（シェ˘マʿァヤー）。
 
-息子：[[Yedayah-fils-de-Shimri|Yədāyāh]]。
+息子：[[Yedayah-fils-de-Shimri|Yədāyāh]]（イェ˘ダーヤー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Shimri-descendant-d-ʾElitsafan|Shimřī、ʾĔlītsāfānの子孫]]
-- [[Shimri-fils-de-Ḥosah|Shimřī、Ḥosāhの息子]]
-- [[Shimri-pere-de-Yediʿaʾel|Shimřī、Yədīʿăʾélの父]]
+- [[Shimri-descendant-d-ʾElitsafan|Shimřī（シㇺリー）、ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子孫]]
+- [[Shimri-fils-de-Ḥosah|Shimřī（シㇺリー）、Ḥosāh（ʿホサー）の息子]]
+- [[Shimri-pere-de-Yediʿaʾel|Shimřī（シㇺリー）、Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Pəthaḥyāh，Məshézavʾél 的儿子
+# Pəthaḥyāh（珀撒合雅¯°），Məshézavʾél（默谢扎弗埃勒）的儿子
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Pəthaḥyāh* / פְּתַחְיָה）的意思是“Yāh 打开了”。*Yāh* 是 **YHWH** 的简短形式。
+（*Pəthaḥyāh* / פְּתַחְיָה）（珀撒合雅¯°）的意思是“Yāh 打开了”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 百姓在王面前的声音
 
-从 [[Bavel|Bāvèl]] 回来以后，[[Yerushalayim|Yəřūshālayim]] 不再有王。这地方归 [[Paras|Pāřas]] 的 **mèlèkh** 管，而他住得很远。Pəthaḥyāh 就在中间传话。他“*在 **mèlèkh** 手边，办理百姓的一切事务*”（*尼希米记* 11:24）。希伯来文说“在手边”，意思是在他身旁，为他办事。他住在宫廷里还是住在 [[Yerushalayim|Yəřūshālayim]]，文本没有说。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）回来以后，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）不再有王。这地方归 [[Paras|Pāřas]]（帕¯喇斯）的 **mèlèkh**（麦列赫）管，而他住得很远。Pəthaḥyāh（珀撒合雅¯°）就在中间传话。他“*在 **mèlèkh**（麦列赫）手边，办理百姓的一切事务*”（*尼希米记* 11:24）。希伯来文说“在手边”，意思是在他身旁，为他办事。他住在宫廷里还是住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），文本没有说。
 
-他属于 [[Yehudah|Yəhūdāh]] 支派，是 [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] 那一支的。
+他属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派，是 [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（择喇合）那一支的。
 
 ## 另见
 
-家人：父亲 [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél]]。
+家人：父亲 [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél]]（默谢扎弗埃勒）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh，娶了外族女人的 Léwī]]
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh，呼吁众人称颂的 Léwī]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh，第十九班的 kohén]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh（珀撒合雅¯°），娶了外族女人的 Léwī（莱威¯）]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh（珀撒合雅¯°），呼吁众人称颂的 Léwī（莱威¯）]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh（珀撒合雅¯°），第十九班的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

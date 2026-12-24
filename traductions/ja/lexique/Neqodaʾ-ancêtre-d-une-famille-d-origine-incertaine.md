@@ -1,4 +1,4 @@
-# Nəqōdāʾ、出どころの確かでない一族の先祖
+# Nəqōdāʾ（ネ˘ʿコーダーʾ）、出どころの確かでない一族の先祖
 
 ## 発音
 
@@ -8,19 +8,19 @@
 - *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
 - *ʾ*：文字としては書きますが、ここでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Nəqōdāʾ* / נְקוֹדָא)は、家畜の群れについて使う「ぶちのある」という語*nāqod*に似ています。この意味は確かではありません。
+(*Nəqōdāʾ* / נְקוֹדָא)（ネ˘ʿコーダーʾ）は、家畜の群れについて使う「ぶちのある」という語*nāqod*に似ています。この意味は確かではありません。
 
 ## 証しの書類がない一族
 
-[[Bavel|Bāvèl]]から帰って来た人々は、どの家の子孫なのかを言わなければなりません。Nəqōdāʾの子孫には、それができません。[[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]]や[[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]]の子孫も、同じ立場です（*エズラ記* 2:59-60、*ネヘミヤ記* 7:62）。別の[[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]]は、神殿のしもべたちの先祖です（*エズラ記* 2:48）。両者につながりがあるのかどうか、書は語っていません。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰って来た人々は、どの家の子孫なのかを言わなければなりません。Nəqōdāʾ（ネ˘ʿコーダーʾ）の子孫には、それができません。[[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]]（デ˘ラ゚ーヤー）や[[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]]（トーヴィッヤー）の子孫も、同じ立場です（*エズラ記* 2:59-60、*ネヘミヤ記* 7:62）。別の[[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]]（ネ˘ʿコーダーʾ）は、神殿のしもべたちの先祖です（*エズラ記* 2:48）。両者につながりがあるのかどうか、書は語っていません。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ、神殿のしもべたちの先祖]]
+- [[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ（ネ˘ʿコーダーʾ）、神殿のしもべたちの先祖]]
 
 ## どうして分かるのか
 

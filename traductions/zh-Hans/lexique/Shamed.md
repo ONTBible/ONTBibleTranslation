@@ -1,4 +1,4 @@
-# Shāmèd
+# Shāmèd（沙¯麦德）
 
 ## 读音
 
@@ -7,21 +7,21 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *d*：要发出来，在词尾也一样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shāmèd* / שָׁמֶד）。我们不知道这个名字是什么意思。
+（*Shāmèd* / שָׁמֶד）（沙¯麦德）。我们不知道这个名字是什么意思。
 
 ## 平原上的两座城
 
-Shāmèd 是 [[Binyamin|Binyāmin]] 支派 [[ʾElpaʿal|ʾÈlpaʿal]] 的儿子。名单为他停下来，多写了一句：“*建造 [[ʾOno|ʾŌnō]]、[[Lod]] 和它的村庄的，就是他*”（*历代志上* 8:12）。
+Shāmèd（沙¯麦德）是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派 [[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）的儿子。名单为他停下来，多写了一句：“*建造 [[ʾOno|ʾŌnō]]（奥¯诺¯）、[[Lod]]（罗德）和它的村庄的，就是他*”（*历代志上* 8:12）。
 
-==这两座城存在了很久。==从 [[Bavel|Bāvèl]] 归来以后，[[Lod]]、[[Ḥadid|Ḥādīd]] 和 [[ʾOno|ʾŌnō]] 的人合在一起数点：共 721 人（*尼希米记* 7:37）。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 的敌人约他见面，想要害他，地点也是 [[ʾOno|ʾŌnō]] 平原（*尼希米记* 6:2）。
+==这两座城存在了很久。==从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，[[Lod]]（罗德）、[[Ḥadid|Ḥādīd]]（海¯迪¯德）和 [[ʾOno|ʾŌnō]]（奥¯诺¯）的人合在一起数点：共 721 人（*尼希米记* 7:37）。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的敌人约他见面，想要害他，地点也是 [[ʾOno|ʾŌnō]]（奥¯诺¯）平原（*尼希米记* 6:2）。
 
 ## 另见
 
-家人：父亲 [[ʾElpaʿal|ʾÈlpaʿal]]。
+家人：父亲 [[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]、[[Mishʿam|Mishʿām]]、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]、[[Ḥizqi|Ḥizqī]]、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]、[[Yishmeray|Yishməřay]]、[[Yizliʾah|Yizlīʾāh]] 和 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（蔼苇尔）、[[Mishʿam|Mishʿām]]（米什亚¯姆）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（榭玛鄂）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（泽瓦德雅¯°）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（默舒勒拉¯姆）、[[Ḥizqi|Ḥizqī]]（希兹季¯）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（鹤苇尔）、[[Yishmeray|Yishməřay]]（易什默喇伊）、[[Yizliʾah|Yizlīʾāh]]（易兹利¯阿¯°）和 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（约¯瓦¯弗）。
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Zāvād、Nāthānの息子
+# Zāvād（ザーヴァーㇳ゙）、Nāthān（ナーサ゚ーン）の息子
 
 ## 発音
 
@@ -7,31 +7,31 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *d*：語の終わりでも聞こえます。「ド」のように母音をつけず、*d*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zāvād* / זָבָד)は「彼は与えた」、または「贈り物」という意味です。
+(*Zāvād* / זָבָד)（ザーヴァーㇳ゙）は「彼は与えた」、または「贈り物」という意味です。
 
-## Dāwidの戦士？
+## Dāwid（ダーウィㇳ゙）の戦士？
 
-Zāvādは、[[Mitsrayim|Mitsřayim]]から来たしもべ[[Yarḥaʿ|Yařḥāʿ]]の曽孫です。父は[[Natan-fils-d-ʿAttay|Nāthān]]、息子は[[ʾEflal|ʾÈflāl]]です（*歴代誌上* 2:36-37）。
+Zāvād（ザーヴァーㇳ゙）は、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）から来たしもべ[[Yarḥaʿ|Yařḥāʿ]]（ヤㇽʿハーʿァ）の曽孫です。父は[[Natan-fils-d-ʿAttay|Nāthān]]（ナーサ゚ーン）、息子は[[ʾEflal|ʾÈflāl]]（エㇷラ゚ーㇽ゚）です（*歴代誌上* 2:36-37）。
 
-[[Dawid|Dāwid]]の戦士たちの中に、「[[ʾAḥlay-parent-de-Zavad|ʾAḥlāy]]*の息子[[Zavad-fils-d-ʾAḥlay|Zāvād]]*」がいます（*歴代誌上* 11:41）。ところで[[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]]は、この人の先祖[[Sheshan|Shéshān]]の娘の名です。そこで、同じ人が、先祖の女の名で呼ばれているのではないかと考えられてきました。本文はそれを語っていません。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）の戦士たちの中に、「[[ʾAḥlay-parent-de-Zavad|ʾAḥlāy]]（アʿㇵラ゚ーィ）*の息子[[Zavad-fils-d-ʾAḥlay|Zāvād]]*（ザーヴァーㇳ゙）」がいます（*歴代誌上* 11:41）。ところで[[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]]（アʿㇵラ゚ーィ）は、この人の先祖[[Sheshan|Shéshān]]（シェーシャーン）の娘の名です。そこで、同じ人が、先祖の女の名で呼ばれているのではないかと考えられてきました。本文はそれを語っていません。
 
 ## あわせて読む
 
-家：父[[Natan-fils-d-ʿAttay|Nāthān]]。
+家：父[[Natan-fils-d-ʿAttay|Nāthān]]（ナーサ゚ーン）。
 
-息子：[[ʾEflal|ʾÈflāl]]。
+息子：[[ʾEflal|ʾÈflāl]]（エㇷラ゚ーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Zavad-de-la-famille-de-Nevo|Zāvād、Nəvōの一族の人]]
-- [[Zavad-de-la-famille-de-Zattuʾ|Zāvād、Zattūʾの一族の人]]
-- [[Zavad-de-la-famille-de-Ḥashum|Zāvād、Ḥāshumの一族の人]]
-- [[Zavad-fils-d-ʾAḥlay|Zāvād、ʾAḥlāyの息子]]
-- [[Zavad-fils-de-Taḥat|Zāvād、Taḥathの息子]]
+- [[Zavad-de-la-famille-de-Nevo|Zāvād（ザーヴァーㇳ゙）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Zavad-de-la-famille-de-Zattuʾ|Zāvād（ザーヴァーㇳ゙）、Zattūʾ（ザットゥーʾ）の一族の人]]
+- [[Zavad-de-la-famille-de-Ḥashum|Zāvād（ザーヴァーㇳ゙）、Ḥāshum（ʿハーシュㇺ）の一族の人]]
+- [[Zavad-fils-d-ʾAḥlay|Zāvād（ザーヴァーㇳ゙）、ʾAḥlāy（アʿㇵラ゚ーィ）の息子]]
+- [[Zavad-fils-de-Taḥat|Zāvād（ザーヴァーㇳ゙）、Taḥath（タʿハㇲ゚）の息子]]
 
 ## どうして分かるのか
 

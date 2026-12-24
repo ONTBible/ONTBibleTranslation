@@ -1,4 +1,4 @@
-# Yəqamyāh、Dāwidの家の人
+# Yəqamyāh（イェ˘ʿカㇺヤー）、Dāwid（ダーウィㇳ゙）の家の人
 
 ## 発音
 
@@ -9,25 +9,25 @@
 - *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəqamyāh* / יְקַמְיָה)。この名は「Yāhは立ち上がる」という意味です。*qūm*、起き上がる、まっすぐ立つ、から来ています。*Yāh*は**YHWH**の短い形です。
+(*Yəqamyāh* / יְקַמְיָה)（イェ˘ʿカㇺヤー）。この名は「Yāhは立ち上がる」という意味です。*qūm*（ʿクーㇺ）、起き上がる、まっすぐ立つ、から来ています。*Yāh*は**YHWH**の短い形です。
 
 ## 捕らわれの王の息子か、孫か
 
-Yəqamyāhは、[[Shenʾatstsar|Shènʾatstsař]]と[[Yehoshamaʿ|Yəhōshāmāʿ]]のあいだに挙げられています（*歴代誌上* 3:18）。一覧は、彼の前に「〜の息子」と書いていません。ですから、[[Bavel|Bāvèl]]へ連れて行かれた最後の若い王[[Yehoyakhin|Yəkhonyāh]]の息子とも、[[Sheʾaltiʾel|Shəʾaltīʾél]]の息子とも読めます。前の章には、[[Yehudah|Yəhūdāh]]の別の枝に、もう一人の[[Yeqamyah-fils-de-Shallum|Yəqamyāh]]が出てきます（*歴代誌上* 2:41）。
+Yəqamyāh（イェ˘ʿカㇺヤー）は、[[Shenʾatstsar|Shènʾatstsař]]（シェンアッツァㇽ）と[[Yehoshamaʿ|Yəhōshāmāʿ]]（イェ˘ホーシャーマーʿァ）のあいだに挙げられています（*歴代誌上* 3:18）。一覧は、彼の前に「〜の息子」と書いていません。ですから、[[Bavel|Bāvèl]]（バーヴェㇽ゚）へ連れて行かれた最後の若い王[[Yehoyakhin|Yəkhonyāh]]（イェ˘ッホンヤー）の息子とも、[[Sheʾaltiʾel|Shəʾaltīʾél]]（シェ˘アㇽ゚ティーエーㇽ゚）の息子とも読めます。前の章には、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の別の枝に、もう一人の[[Yeqamyah-fils-de-Shallum|Yəqamyāh]]（イェ˘ʿカㇺヤー）が出てきます（*歴代誌上* 2:41）。
 
 ## あわせて読む
 
-家：父[[Sheʾaltiʾel|Shəʾaltīʾél]]。
+家：父[[Sheʾaltiʾel|Shəʾaltīʾél]]（シェ˘アㇽ゚ティーエーㇽ゚）。
 
-兄弟：[[Malkiram|Malkīřām]]、[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]、[[Shenʾatstsar|Shènʾatstsař]]、[[Yehoshamaʿ|Yəhōshāmāʿ]]、[[Nedavyah|Nədavyāh]]。
+兄弟：[[Malkiram|Malkīřām]]（マㇽ゚キーラーㇺ）、[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（ペ˘ダーヤー）、[[Shenʾatstsar|Shènʾatstsař]]（シェンアッツァㇽ）、[[Yehoshamaʿ|Yəhōshāmāʿ]]（イェ˘ホーシャーマーʿァ）、[[Nedavyah|Nədavyāh]]（ネ˘ダヴヤー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Yeqamyah-fils-de-Shallum|Yəqamyāh、Shallūmの息子]]
+- [[Yeqamyah-fils-de-Shallum|Yəqamyāh（イェ˘ʿカㇺヤー）、Shallūm（シャッル゚ーㇺ）の息子]]
 
 ## どうして分かるのか
 

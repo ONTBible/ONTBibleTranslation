@@ -1,4 +1,4 @@
-# Shèlèmyāh、Bānīの第二の一族の人
+# Shèlèmyāh（シェレ゚ㇺヤー）、Bānī（バーニー）の第二の一族の人
 
 ## 発音
 
@@ -8,22 +8,22 @@
 - *m*：はっきり聞こえます。「エ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה)は、**YHWH**の短い形Yāhと、おそらく*shèlèm*、**YHWH**にささげる感謝の食事を含んでいます。正確な意味は確かではありません。
+(*Shèlèmyāh* / שֶׁלֶמְיָה)（シェレ゚ㇺヤー）は、**YHWH**の短い形Yāhと、おそらく*shèlèm*、**YHWH**にささげる感謝の食事を含んでいます。正確な意味は確かではありません。
 
 ## 同じ一族に二人
 
-[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]の一族には、よその国の女性をめとったこの名の男が二人いて、二節しか離れていません。こちらは一覧の十六番目です（*エズラ記* 10:39）。[[Shelemyahu-de-la-seconde-famille-de-Bani|もう一人]]は二十三番目で、名は長い形[[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]]で書かれています（*エズラ記* 10:41）。同じ名です。この小さな違いが、二人を取り違えないための助けになります。
+[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（バーニー）の一族には、よその国の女性をめとったこの名の男が二人いて、二節しか離れていません。こちらは一覧の十六番目です（*エズラ記* 10:39）。[[Shelemyahu-de-la-seconde-famille-de-Bani|もう一人]]は二十三番目で、名は長い形[[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]]（シェレ゚ㇺヤーフー）で書かれています（*エズラ記* 10:41）。同じ名です。この小さな違いが、二人を取り違えないための助けになります。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh、Ḥănanyāhの息子]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh、倉の番人であるkohén]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh、Yəhūkhalの父]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh、Ḥănanyāhの父]]
+- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh（シェレ゚ㇺヤー）、Ḥănanyāh（ʿハ˘ナンヤー）の息子]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh（シェレ゚ㇺヤー）、倉の番人であるkohén（コヘーン）]]
+- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh（シェレ゚ㇺヤー）、Yəhūkhal（イェ˘フーッハㇽ゚）の父]]
+- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh（シェレ゚ㇺヤー）、Ḥănanyāh（ʿハ˘ナンヤー）の父]]
 
 ## どうして分かるのか
 

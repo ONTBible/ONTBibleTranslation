@@ -1,4 +1,4 @@
-# ʾÈlyāshīv、Zattūʾの一族の人
+# ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Zattūʾ（ザットゥーʾ）の一族の人
 
 ## 発音
 
@@ -8,26 +8,26 @@
 - *sh*：「シャ」の最初の音です。
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÈlyāshīv* / אֶלְיָשִׁיב)は「神は立て直す」、神はもとの所に戻す、という意味です。
+(*ʾÈlyāshīv* / אֶלְיָשִׁיב)（エㇽ゚ヤーシーヴ）は「神は立て直す」、神はもとの所に戻す、という意味です。
 
-## よその国の女性をめとった三人のʾÈlyāshīv
+## よその国の女性をめとった三人のʾÈlyāshīv（エㇽ゚ヤーシーヴ）
 
-[[ʾElyashiv-chanteur-marie-à-une-etrangere|一人目]]は歌い手です（*エズラ記* 10:24）。二人目がこの人で、[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]の一族の人です（*エズラ記* 10:27）。[[ʾElyashiv-de-la-seconde-famille-de-Bani|三人目]]は、数行下に出てきます（*エズラ記* 10:36）。みな、[[Bavel|Bāvèl]]からの帰還の後に、ほかの民の女性をめとりました。[[Mosheh|Moshèh]]の法に通じた[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]は、その女性たちと別れるよう求めます。このʾÈlyāshīvについて、この書はその後のことを語っていません。
+[[ʾElyashiv-chanteur-marie-à-une-etrangere|一人目]]は歌い手です（*エズラ記* 10:24）。二人目がこの人で、[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（ザットゥーʾ）の一族の人です（*エズラ記* 10:27）。[[ʾElyashiv-de-la-seconde-famille-de-Bani|三人目]]は、数行下に出てきます（*エズラ記* 10:36）。みな、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後に、ほかの民の女性をめとりました。[[Mosheh|Moshèh]]（モシェ）の法に通じた[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）は、その女性たちと別れるよう求めます。このʾÈlyāshīv（エㇽ゚ヤーシーヴ）について、この書はその後のことを語っていません。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv、Bānīの第二の一族の人]]
-- [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv、よその国の女性をめとった歌い手]]
-- [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv、Yōyāqīmの息子]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv、ʾÈlyōʿénayの息子]]
-- [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv、倉を受け持つkohén]]
-- [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv、第十一の組のkohén]]
-- [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv、Yəhōḥānānの父]]
-- [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv、羊の門を建てる人]]
+- [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Bānī（バーニー）の第二の一族の人]]
+- [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、よその国の女性をめとった歌い手]]
+- [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Yōyāqīm（ヨーヤーʿキーㇺ）の息子]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
+- [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、倉を受け持つkohén（コヘーン）]]
+- [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、第十一の組のkohén（コヘーン）]]
+- [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Yəhōḥānān（イェ˘ホーʿハーナーン）の父]]
+- [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、羊の門を建てる人]]
 
 ## どうして分かるのか
 

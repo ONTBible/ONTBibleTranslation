@@ -1,4 +1,4 @@
-# Məshullām、Hōdawyāhの息子
+# Məshullām（メ˘シュッラ゚ーㇺ）、Hōdawyāh（ホーダゥヤー）の息子
 
 ## 発音
 
@@ -10,45 +10,45 @@
 - *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *ll*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Məshullām* / מְשֻׁלָּם)。この名の意味は、はっきりとは分かっていません。聖書では20人ほどの男性がこの名を持っています。
+(*Məshullām* / מְשֻׁלָּם)（メ˘シュッラ゚ーㇺ）。この名の意味は、はっきりとは分かっていません。聖書では20人ほどの男性がこの名を持っています。
 
 ## 一人の父、二つの一覧
 
-Məshullāmは、[[Yerushalayim|Yəřūshālayim]]に住みついた[[Binyamin|Binyāmin]]の人、[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]の父です。ここでは、彼は[[Hodawyah-pere-de-Meshullam|Hōdawyāh]]の息子です（*歴代誌上* 9:7）。
+Məshullām（メ˘シュッラ゚ーㇺ）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住みついた[[Binyamin|Binyāmin]]（ビンヤーミン）の人、[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]（サッル゚ーʾ）の父です。ここでは、彼は[[Hodawyah-pere-de-Meshullam|Hōdawyāh]]（ホーダゥヤー）の息子です（*歴代誌上* 9:7）。
 
-*ネヘミヤ記*にも、同じ部族、同じ町に、[[Salluʾ-descendant-de-Yoʿed|Məshullāmの子Sallūʾ]]がいます。けれども、その前の先祖が違います。そこではMəshullāmは[[Yoʿed|Yōʿéd]]の息子です（*ネヘミヤ記* 11:7）。どちらかの一覧が、名を飛ばしたのかもしれません。二つの別の家族だということもありえます。
+*ネヘミヤ記*にも、同じ部族、同じ町に、[[Salluʾ-descendant-de-Yoʿed|Məshullām（メ˘シュッラ゚ーㇺ）の子Sallūʾ（サッル゚ーʾ）]]がいます。けれども、その前の先祖が違います。そこではMəshullām（メ˘シュッラ゚ーㇺ）は[[Yoʿed|Yōʿéd]]（ヨーʿエーㇳ゙）の息子です（*ネヘミヤ記* 11:7）。どちらかの一覧が、名を飛ばしたのかもしれません。二つの別の家族だということもありえます。
 
 ## あわせて読む
 
-家：父[[Hodawyah-pere-de-Meshullam|Hōdawyāh]]。
+家：父[[Hodawyah-pere-de-Meshullam|Hōdawyāh]]（ホーダゥヤー）。
 
-息子：[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]。
+息子：[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]（サッル゚ーʾ）。
 
 ## 同じ名の人
 
 ほかに19人がこの名を持っています。
 
-- [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām、ʿÈzřāʾの一族の人]]
-- [[Meshullam-de-la-famille-de-Bani|Məshullām、Bānīの一族の人]]
-- [[Meshullam-de-la-famille-de-Ginneton|Məshullām、Ginnəthōnの一族の人]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām、Nəḥèmyāhの時代の民の長]]
-- [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām、ʿÈzřāʾの左に立つ人]]
-- [[Meshullam-envoye-vers-ʾIddo|Məshullām、ʾIddōのもとへ遣わされた人]]
-- [[Meshullam-fils-d-ʾElpaʿal|Məshullām、ʾÈlpaʿalの息子]]
-- [[Meshullam-fils-d-ʾAviḥayil|Məshullām、ʾĂvīḥayilの息子]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām、Bèřèkhyāhの息子]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām、Bəsōdəyāhの息子]]
-- [[Meshullam-fils-de-Meshillemit|Məshullām、Məshillémīthの息子]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām、Shəfatyāhの息子]]
-- [[Meshullam-fils-de-Yoʿed|Məshullām、Yōʿédの息子]]
-- [[Meshullam-fils-de-Zerubbavel|Məshullām、Zəřubbāvèlの息子]]
-- [[Meshullam-grand-pere-de-Shafan|Məshullām、Shāfānの祖父]]
-- [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām、誓約に印を押したkohén]]
-- [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām、結婚の件に関わった人]]
-- [[Meshullam-portier-des-reserves|Məshullām、倉の門番]]
-- [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām、神殿の工事の監督]]
+- [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām（メ˘シュッラ゚ーㇺ）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の一族の人]]
+- [[Meshullam-de-la-famille-de-Bani|Məshullām（メ˘シュッラ゚ーㇺ）、Bānī（バーニー）の一族の人]]
+- [[Meshullam-de-la-famille-de-Ginneton|Məshullām（メ˘シュッラ゚ーㇺ）、Ginnəthōn（ギンネ˘ソ゚ーン）の一族の人]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām（メ˘シュッラ゚ーㇺ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām（メ˘シュッラ゚ーㇺ）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Meshullam-envoye-vers-ʾIddo|Məshullām（メ˘シュッラ゚ーㇺ）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[Meshullam-fils-d-ʾElpaʿal|Məshullām（メ˘シュッラ゚ーㇺ）、ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子]]
+- [[Meshullam-fils-d-ʾAviḥayil|Məshullām（メ˘シュッラ゚ーㇺ）、ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）の息子]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām（メ˘シュッラ゚ーㇺ）、Bèřèkhyāh（ベレッㇸヤー）の息子]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām（メ˘シュッラ゚ーㇺ）、Bəsōdəyāh（ベ˘ソーデ˘ヤー）の息子]]
+- [[Meshullam-fils-de-Meshillemit|Məshullām（メ˘シュッラ゚ーㇺ）、Məshillémīth（メ˘シッレ゚ーミーㇲ゚）の息子]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām（メ˘シュッラ゚ーㇺ）、Shəfatyāh（シェ˘ファㇳヤー）の息子]]
+- [[Meshullam-fils-de-Yoʿed|Məshullām（メ˘シュッラ゚ーㇺ）、Yōʿéd（ヨーʿエーㇳ゙）の息子]]
+- [[Meshullam-fils-de-Zerubbavel|Məshullām（メ˘シュッラ゚ーㇺ）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
+- [[Meshullam-grand-pere-de-Shafan|Məshullām（メ˘シュッラ゚ーㇺ）、Shāfān（シャーファーン）の祖父]]
+- [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām（メ˘シュッラ゚ーㇺ）、誓約に印を押したkohén（コヘーン）]]
+- [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām（メ˘シュッラ゚ーㇺ）、結婚の件に関わった人]]
+- [[Meshullam-portier-des-reserves|Məshullām（メ˘シュッラ゚ーㇺ）、倉の門番]]
+- [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām（メ˘シュッラ゚ーㇺ）、神殿の工事の監督]]
 
 ## どうして分かるのか
 

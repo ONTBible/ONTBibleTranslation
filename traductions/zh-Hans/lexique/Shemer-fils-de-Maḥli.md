@@ -1,4 +1,4 @@
-# Shèmèř，Maḥlī 的儿子
+# Shèmèř（榭麦尔），Maḥlī（玛合利¯）的儿子
 
 ## 读音
 
@@ -7,27 +7,27 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shèmèř* / שֶׁמֶר）。这个名字和动词 *shāmař*（看守）很接近。
+（*Shèmèř* / שֶׁמֶר）（榭麦尔）。这个名字和动词 *shāmař*（看守）很接近。
 
 ## 靠近家族的源头
 
-Shèmèř 几乎在名单的最上面。在他上头，只剩四个名字：[[Maḥli-fils-de-Mushi|Maḥlī]]、[[Mushi|Mūshī]]、[[Merari|Məřāřī]] 和 [[Lewi-fils-de-Yaʿaqov|Léwī]]（*历代志上* 6:31-32 (6:46-47)）。在他下面，是他的儿子 [[Bani-fils-de-Shemer|Bānī]]，然后一代代往下，直到歌手 [[ʾEtan-fils-de-Qishi|ʾÉthān]]。
+Shèmèř（榭麦尔）几乎在名单的最上面。在他上头，只剩四个名字：[[Maḥli-fils-de-Mushi|Maḥlī]]（玛合利¯）、[[Mushi|Mūshī]]（穆¯席¯）、[[Merari|Məřāřī]]（默喇¯哩¯）和 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯；*历代志上* 6:31-32 (6:46-47)）。在他下面，是他的儿子 [[Bani-fils-de-Shemer|Bānī]]（巴¯尼¯），然后一代代往下，直到歌手 [[ʾEtan-fils-de-Qishi|ʾÉthān]]（埃撒¯恩）。
 
-另一个 [[Shemer-proprietaire-de-la-montagne|Shèmèř]] 更有名：他卖出了一座山，[[Shomron|Shoməřōn]] 城就建在那座山上（*列王纪上* 16:24）。
+另一个 [[Shemer-proprietaire-de-la-montagne|Shèmèř]]（榭麦尔）更有名：他卖出了一座山，[[Shomron|Shoməřōn]]（硕默啰¯恩）城就建在那座山上（*列王纪上* 16:24）。
 
 ## 另见
 
-家人：父亲 [[Maḥli-fils-de-Mushi|Maḥlī]]。
+家人：父亲 [[Maḥli-fils-de-Mushi|Maḥlī]]（玛合利¯）。
 
-儿子：[[Bani-fils-de-Shemer|Bānī]]。
+儿子：[[Bani-fils-de-Shemer|Bānī]]（巴¯尼¯）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Shemer-proprietaire-de-la-montagne|Shèmèř，那座山的主人]]
+- [[Shemer-proprietaire-de-la-montagne|Shèmèř（榭麦尔），那座山的主人]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Nəʿařyāh，Yishʿī 的儿子
+# Nəʿařyāh（讷亚尔雅¯°），Yishʿī（易什依¯）的儿子
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Nəʿařyāh* / נְעַרְיָה）。这个名字的意思是“Yāh 的仆人”。它由 *naʿař*，年轻人或仆人，和 *Yāh* 合成，*Yāh* 是 **YHWH** 的简短形式。
+（*Nəʿařyāh* / נְעַרְיָה）（讷亚尔雅¯°）。这个名字的意思是“Yāh 的仆人”。它由 *naʿař*，年轻人或仆人，和 *Yāh* 合成，*Yāh* 是 **YHWH** 的简短形式。
 
-## 向 Séʿīř 山进发
+## 向 Séʿīř（塞依¯尔）山进发
 
-Nəʿařyāh 和他的三个兄弟带领 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] 支派的五百人。他们向 [[Seʿir|Séʿīř]] 进军，那是他们荒漠东边的一片山地，在 [[ʾEdom|ʾĔdōm]] 地（*历代志上* 4:42）。
+Nəʿařyāh（讷亚尔雅¯°）和他的三个兄弟带领 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派的五百人。他们向 [[Seʿir|Séʿīř]]（塞依¯尔）进军，那是他们荒漠东边的一片山地，在 [[ʾEdom|ʾĔdōm]]（艾˘多¯姆）地（*历代志上* 4:42）。
 
-那里住着一些 [[ʿAmaleq|ʿĂmāléq]] 人，是从更早的战争里逃出来的。[[ʿAmaleq|ʿĂmāléq]] 是老仇敌：[[Yisraʾel|Yisřāʾél]] 刚离开 [[Mitsrayim|Mitsřayim]]，就遭到他们攻打（*出埃及记* 17:8）。Nəʿařyāh 的队伍击打了他们，占了他们的地方。
+那里住着一些 [[ʿAmaleq|ʿĂmāléq]]（亚˘玛¯莱刻）人，是从更早的战争里逃出来的。[[ʿAmaleq|ʿĂmāléq]]（亚˘玛¯莱刻）是老仇敌：[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）刚离开 [[Mitsrayim|Mitsřayim]]（米茨喇易姆），就遭到他们攻打（*出埃及记* 17:8）。Nəʿařyāh（讷亚尔雅¯°）的队伍击打了他们，占了他们的地方。
 
 ## 另见
 
-家人：父亲 [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]。
+家人：父亲 [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]（易什依¯）。
 
-兄弟：[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]、[[Refayah-fils-de-Yishʿi|Řəfāyāh]] 和 [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]]。
+兄弟：[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]（珀拉特雅¯°）、[[Refayah-fils-de-Yishʿi|Řəfāyāh]]（叻法¯雅¯°）和 [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]]（伍兹济¯埃勒）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh，Shəmaʿyāh 的儿子]]
+- [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh（讷亚尔雅¯°），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
 
 ## 我们从哪里知道
 

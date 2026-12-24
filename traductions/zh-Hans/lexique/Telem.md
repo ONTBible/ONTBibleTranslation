@@ -1,4 +1,4 @@
-# Tèlèm
+# Tèlèm（帖列姆）
 
 ## 读音
 
@@ -6,15 +6,15 @@
 
 - *m*：要发出来：先发 *ê*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Tèlèm* / טֶלֶם）。我们不知道这个名字是什么意思。
+（*Tèlèm* / טֶלֶם）（帖列姆）。我们不知道这个名字是什么意思。
 
 ## 一个人，一座城
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 的时候，Tèlèm 在 [[Yerushalayim|Yəřūshālayim]] 看守圣所的一道门。他娶了外族女子，名字记在另外两个守门人中间，[[Shallum-portier-marie-à-une-etrangere|Shallum]] 和 [[ʾUri-portier-marie-à-une-etrangere|ʾŪřī]]（*以斯拉记* 10:24）。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）的时候，Tèlèm（帖列姆）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）看守圣所的一道门。他娶了外族女子，名字记在另外两个守门人中间，[[Shallum-portier-marie-à-une-etrangere|Shallum]]（沙勒鲁姆）和 [[ʾUri-portier-marie-à-une-etrangere|ʾŪřī]]（乌¯哩¯；*以斯拉记* 10:24）。
 
-圣经里没有别的男人叫这个名字。不过它也是一座城的名字，在 [[Yehudah|Yəhūdāh]] 地的南边（*约书亚记* 15:24）。两者有没有关系，文本没有说。
+圣经里没有别的男人叫这个名字。不过它也是一座城的名字，在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）地的南边（*约书亚记* 15:24）。两者有没有关系，文本没有说。
 
 ## 我们从哪里知道
 

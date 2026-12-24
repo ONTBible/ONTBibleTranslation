@@ -1,4 +1,4 @@
-# Zikhřī，ʿĂmasyāh 的父亲
+# Zikhřī（济赫哩¯），ʿĂmasyāh（亚˘玛斯雅¯°）的父亲
 
 ## 读音
 
@@ -7,35 +7,35 @@
 - *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zikhřī* / זִכְרִי）来自 *zākhař*，记起。
+（*Zikhřī* / זִכְרִי）（济赫哩¯）来自 *zākhař*，记起。
 
 ## 唯一写出名字的父亲
 
-*历代志* 列出 [[Yehudah|Yəhūdāh]] 的 **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] 的五个军队首领。其中四个，没有说是谁的儿子。第三个例外：[[ʿAmasyah|ʿĂmasyāh]]，“*Zikhřī 的儿子*”（*历代志下* 17:16）。
+*历代志* 列出 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **mèlèkh**（麦列赫） [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）的五个军队首领。其中四个，没有说是谁的儿子。第三个例外：[[ʿAmasyah|ʿĂmasyāh]]（亚˘玛斯雅¯°），“*Zikhřī（济赫哩¯）的儿子*”（*历代志下* 17:16）。
 
-我们知道 Zikhřī，只靠这一行。大约过了一代，又有一个军队首领，父亲也叫 [[Zikhri-pere-d-ʾElishafat|Zikhřī]]（*历代志下* 23:1）。文本没有把两个人连起来。
+我们知道 Zikhřī（济赫哩¯），只靠这一行。大约过了一代，又有一个军队首领，父亲也叫 [[Zikhri-pere-d-ʾElishafat|Zikhřī]]（济赫哩¯；*历代志下* 23:1）。文本没有把两个人连起来。
 
 ## 另见
 
-儿子：[[ʿAmasyah|ʿĂmasyāh]]。
+儿子：[[ʿAmasyah|ʿĂmasyāh]]（亚˘玛斯雅¯°）。
 
 ## 同名的人
 
 另有十一个人也叫这个名字。
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|ʾĂviyyāh 家族的 Zikhřī]]
-- [[Zikhri-de-la-tribu-de-Reʾuven|Řəʾūvén 支派的 Zikhřī]]
-- [[Zikhri-fils-d-ʾAsaf|Zikhřī，ʾĀsāf 的儿子]]
-- [[Zikhri-fils-de-Shimʿi|Zikhřī，Shimʿī 的儿子]]
-- [[Zikhri-fils-de-Shashaq|Zikhřī，Shāshāq 的儿子]]
-- [[Zikhri-fils-de-Yitshar|Zikhřī，Yitshāř 的儿子]]
-- [[Zikhri-fils-de-Yoram|Zikhřī，Yořām 的儿子]]
-- [[Zikhri-fils-de-Yeroḥam|Zikhřī，Yəřoḥām 的儿子]]
-- [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī，ʾÈfřayim 的 gibbōř]]
-- [[Zikhri-pere-d-ʾElishafat|Zikhřī，ʾĔlīshāfāt 的父亲]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī，Yōʾél 的父亲]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|ʾĂviyyāh（阿˘维伊雅¯°）家族的 Zikhřī（济赫哩¯）]]
+- [[Zikhri-de-la-tribu-de-Reʾuven|Řəʾūvén（叻乌¯韦恩）支派的 Zikhřī（济赫哩¯）]]
+- [[Zikhri-fils-d-ʾAsaf|Zikhřī（济赫哩¯），ʾĀsāf（阿¯萨¯夫）的儿子]]
+- [[Zikhri-fils-de-Shimʿi|Zikhřī（济赫哩¯），Shimʿī（席姆依¯）的儿子]]
+- [[Zikhri-fils-de-Shashaq|Zikhřī（济赫哩¯），Shāshāq（沙¯沙¯刻）的儿子]]
+- [[Zikhri-fils-de-Yitshar|Zikhřī（济赫哩¯），Yitshāř（易茨哈¯尔）的儿子]]
+- [[Zikhri-fils-de-Yoram|Zikhřī（济赫哩¯），Yořām（约喇¯姆）的儿子]]
+- [[Zikhri-fils-de-Yeroḥam|Zikhřī（济赫哩¯），Yəřoḥām（耶啰海¯姆）的儿子]]
+- [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī（济赫哩¯），ʾÈfřayim（艾夫喇易姆）的 gibbōř（吉卜博¯尔）]]
+- [[Zikhri-pere-d-ʾElishafat|Zikhřī（济赫哩¯），ʾĔlīshāfāt（艾˘利¯沙¯法¯特）的父亲]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī（济赫哩¯），Yōʾél（约¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 

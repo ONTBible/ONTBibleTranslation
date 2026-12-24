@@ -1,4 +1,4 @@
-# Bunnī、Nəḥèmyāhの時代の民の長
+# Bunnī（ブンニー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長
 
 ## 発音
 
@@ -7,22 +7,22 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *nn*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bunnī* / בֻּנִּי)は、建てるという意味の動詞*bānāh*から来ているのかもしれません。
+(*Bunnī* / בֻּנִּי)（ブンニー）は、建てるという意味の動詞*bānāh*（バーナー）から来ているのかもしれません。
 
 ## 初めて出てくる、知らない名
 
-民の長たちのうち最初の五人は、[[Bavel|Bāvèl]]から帰った一族の名を持っています。Bunnīは六人目です（*ネヘミヤ記* 10:16 (10:15)）。帰還の一覧に、この名の一族は一つも数えられていません。彼の後の[[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād]]と[[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay]]は、また一覧にある名です。
+民の長たちのうち最初の五人は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った一族の名を持っています。Bunnī（ブンニー）は六人目です（*ネヘミヤ記* 10:16 (10:15)）。帰還の一覧に、この名の一族は一つも数えられていません。彼の後の[[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād]]（ʿアㇲ゙ガーㇳ゙）と[[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay]]（ベーヴァィ）は、また一覧にある名です。
 
-同じ時期に、[[Bunni-Lewi-sur-les-marches|Bunnī]]という名の[[Lewi|Léwī]]の人が生きています。断食の日に**YHWH**に向かって叫ぶ人です（*ネヘミヤ記* 9:4）。けれども、こちらの[[Bunni-Lewi-sur-les-marches|Bunnī]]は[[Lewi|Ləwiyyim]]ではなく、民のほうに並べられています。
+同じ時期に、[[Bunni-Lewi-sur-les-marches|Bunnī]]（ブンニー）という名の[[Lewi|Léwī]]（レ゚ーウィー）の人が生きています。断食の日に**YHWH**に向かって叫ぶ人です（*ネヘミヤ記* 9:4）。けれども、こちらの[[Bunni-Lewi-sur-les-marches|Bunnī]]（ブンニー）は[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）ではなく、民のほうに並べられています。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Bunni-Lewi-sur-les-marches|Bunnī、階段の上のLéwī]]
-- [[Bunni-pere-de-Ḥashavyah|Būnnī、Ḥăshavyāhの父]]
+- [[Bunni-Lewi-sur-les-marches|Bunnī（ブンニー）、階段の上のLéwī（レ゚ーウィー）]]
+- [[Bunni-pere-de-Ḥashavyah|Būnnī（ブーンニー）、Ḥăshavyāh（ʿハ˘シャヴヤー）の父]]
 
 ## どうして分かるのか
 

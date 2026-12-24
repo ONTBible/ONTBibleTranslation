@@ -1,4 +1,4 @@
-# ʿĂdāyāh、Yədīdāhの父
+# ʿĂdāyāh（ʿア˘ダーヤー）、Yədīdāh（イェ˘ディーダー）の父
 
 ## 発音
 
@@ -7,29 +7,29 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂdāyāh* / עֲדָיָה)。この名は「Yāhは身を飾った」という意味です。宝石を身につけるように、です。*Yāh*は**YHWH**の短い形です。
+(*ʿĂdāyāh* / עֲדָיָה)（ʿア˘ダーヤー）。この名は「Yāhは身を飾った」という意味です。宝石を身につけるように、です。*Yāh*は**YHWH**の短い形です。
 
-## Botsqathの人
+## Botsqath（ボツʿカㇲ゚）の人
 
-ʿĂdāyāhは[[Botsqat|Botsqath]]に住んでいます。[[Yehudah|Yəhūdāh]]の町で、ほかの所では[[Lakhish|Lākhīsh]]と[[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]]のあいだに挙がっています（*ヨシュア記* 15:39）。彼の娘[[Yedidah|Yədīdāh]]は、**mèlèkh**の[[ʾAmon-fils-de-Menashsheh|ʾĀmōn]]の妻になりました。
+ʿĂdāyāh（ʿア˘ダーヤー）は[[Botsqat|Botsqath]]（ボツʿカㇲ゚）に住んでいます。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の町で、ほかの所では[[Lakhish|Lākhīsh]]（ラ゚ーッヒーㇱ）と[[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]]（ʿエㇰ゙ロ゚ーン）のあいだに挙がっています（*ヨシュア記* 15:39）。彼の娘[[Yedidah|Yədīdāh]]（イェ˘ディーダー）は、**mèlèkh**（メレ゚ッㇸ）の[[ʾAmon-fils-de-Menashsheh|ʾĀmōn]]（アーモーン）の妻になりました。
 
-二人の息子[[Yoʾshiyyahu|Yoʾshiyyāhū]]は、八歳で**mèlèkh**になります。つまりʿĂdāyāhは、子どもの王の祖父です。彼のことは、この一文でしか知られていません（*列王記下* 22:1）。
+二人の息子[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）は、八歳で**mèlèkh**（メレ゚ッㇸ）になります。つまりʿĂdāyāh（ʿア˘ダーヤー）は、子どもの王の祖父です。彼のことは、この一文でしか知られていません（*列王記下* 22:1）。
 
 ## あわせて読む
 
-娘：[[Yedidah|Yədīdāh]]。
+娘：[[Yedidah|Yədīdāh]]（イェ˘ディーダー）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh、Bānīの第一の一族の人]]
-- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh、Bānīの第二の一族の人]]
-- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh、Shimʿīの息子]]
-- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh、Yōyāřīvの息子]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh、Yəřoḥāmの息子]]
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh（ʿア˘ダーヤー）、Bānī（バーニー）の第一の一族の人]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh（ʿア˘ダーヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh（ʿア˘ダーヤー）、Shimʿī（シㇺʿイー）の息子]]
+- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh（ʿア˘ダーヤー）、Yōyāřīv（ヨーヤーリーヴ）の息子]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh（ʿア˘ダーヤー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
 
 ## どうして分かるのか
 

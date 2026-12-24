@@ -1,4 +1,4 @@
-# ʾAdbəʾél
+# ʾAdbəʾél（アㇳ゙ベ˘エーㇽ゚）
 
 ## 発音
 
@@ -7,21 +7,21 @@
 - *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
 - *be*：この「エ」はごく短く、ほとんど飲み込むように言います。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾAdbəʾél* / אַדְבְּאֵל)。この名の意味は分かっていません。父の名と同じように、神の呼び名である**ʾÉl**で終わっています。
+(*ʾAdbəʾél* / אַדְבְּאֵל)（アㇳ゙ベ˘エーㇽ゚）。この名の意味は分かっていません。父の名と同じように、神の呼び名である**ʾÉl**（エーㇽ゚）で終わっています。
 
 ## 十二人の三番目
 
-**ʾĔlohīm**は[[ʾAvraham|ʾAvřāhām]]に、[[Yishmaʿeʾl|Yishmāʿéʾl]]のことで約束していました。「*彼は十二人の長をもうける*」（*創世記* 17:20）。*創世記* 25章の一覧が、彼らの名を生まれた順に挙げています。ʾAdbəʾélは三番目です（*創世記* 25:13）。
+**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）は[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）に、[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）のことで約束していました。「*彼は十二人の長をもうける*」（*創世記* 17:20）。*創世記* 25章の一覧が、彼らの名を生まれた順に挙げています。ʾAdbəʾél（アㇳ゙ベ˘エーㇽ゚）は三番目です（*創世記* 25:13）。
 
-二人の兄、[[Nevayot|Nəvāyōth]]と[[Qedar|Qédāř]]は、聖書のほかのところにもまた出てきます。彼のほうは、*歴代誌上* 1:29にある一覧の写しにだけです。
+二人の兄、[[Nevayot|Nəvāyōth]]（ネ˘ヴァーヨーㇲ゚）と[[Qedar|Qédāř]]（ʿケーダーㇽ）は、聖書のほかのところにもまた出てきます。彼のほうは、*歴代誌上* 1:29にある一覧の写しにだけです。
 
 ## あわせて読む
 
-家：父[[Yishmaʿeʾl|Yishmāʿéʾl]]。
+家：父[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）。
 
-兄弟姉妹：[[Nevayot|Nəvāyōth]]、[[Qedar|Qédāř]]、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]、[[Ḥadad|Ḥădad]]、[[Temaʾ|Témāʾ]]、[[Yetur|Yətūř]]、[[Nafish|Nāfīsh]]、[[Qedmah|Qédmāh]]、[[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]。
+兄弟姉妹：[[Nevayot|Nəvāyōth]]（ネ˘ヴァーヨーㇲ゚）、[[Qedar|Qédāř]]（ʿケーダーㇽ）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（ミヴサーㇺ）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（ミㇱマーʿァ）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（ドゥーマー）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（マッサーʾ）、[[Ḥadad|Ḥădad]]（ʿハ˘ダㇳ゙）、[[Temaʾ|Témāʾ]]（テーマーʾ）、[[Yetur|Yətūř]]（イェ˘トゥーㇽ）、[[Nafish|Nāfīsh]]（ナーフィーㇱ）、[[Qedmah|Qédmāh]]（ʿケーㇳ゙マー）、[[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）。
 
 ## どうして分かるのか
 

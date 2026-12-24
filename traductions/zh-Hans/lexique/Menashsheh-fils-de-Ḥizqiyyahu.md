@@ -1,4 +1,4 @@
-# Mənashshèh，Ḥizqiyyāhū 的儿子
+# Mənashshèh（默纳什榭°），Ḥizqiyyāhū（希兹季伊雅¯胡¯）的儿子
 
 ## 读音
 
@@ -9,49 +9,49 @@
 - *h*：在词尾，不发音。
 - *shsh*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（[[Menashsheh|Mənashshèh]] / מְנַשֶּׁה）——来自 *nāshāh*（*nāshāh* / נָשָׁה），==忘记==：*使人忘记的*。这是 [[Yosef-fils-de-Yaʿaqov|Yōséf]] 第一个儿子 [[Menashsheh-fils-de-Yosef|Mənashshèh，Yōséf 的儿子]] 的名字，也是从他出来的支派 [[Menashsheh|Mənashshèh]] 的名字。所以，[[Yehudah|Yəhūdāh]] 的一个王，得到的是==[[Yosef-fils-de-Yaʿaqov|Yōséf]] 家一个支派的名字==。他的父亲 [[Ḥizqiyyāhū]] 亲眼见过 [[Shomron|Shoməřōn]] 陷落（*列王纪下* 18:9-11），还写信给 [[ʾEfrayim|ʾÈfřayim]] 和 [[Menashsheh|Mənashshèh]]，请他们上 [[Yerushalayim|Yəřūshālayim]] 来守 Pèsaḥ（*历代志下* 30:1）。儿子为什么叫这个名字，文本没有说。
+（[[Menashsheh|Mənashshèh]]（默纳什榭°） / מְנַשֶּׁה）——来自 *nāshāh*（*nāshāh* / נָשָׁה），==忘记==：*使人忘记的*。这是 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）第一个儿子 [[Menashsheh-fils-de-Yosef|Mənashshèh（默纳什榭°），Yōséf（约¯塞夫）的儿子]] 的名字，也是从他出来的支派 [[Menashsheh|Mənashshèh]]（默纳什榭°）的名字。所以，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的一个王，得到的是==[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）家一个支派的名字==。他的父亲 [[Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）亲眼见过 [[Shomron|Shoməřōn]]（硕默啰¯恩）陷落（*列王纪下* 18:9-11），还写信给 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）和 [[Menashsheh|Mənashshèh]]（默纳什榭°），请他们上 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）来守 Pèsaḥ（*历代志下* 30:1）。儿子为什么叫这个名字，文本没有说。
 
 ## 在位最久的王
 
-他十二岁登上王位，在 [[Yerushalayim|Yəřūshālayim]] 作王==五十五年==——在 [[Yehudah|Yəhūdāh]] 所有的王里，在位最久（*列王纪下* 21:1）。他的母亲叫 Ḥèftsī-vāh，*我的喜悦在她身上*。
+他十二岁登上王位，在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）作王==五十五年==——在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）所有的王里，在位最久（*列王纪下* 21:1）。他的母亲叫 Ḥèftsī-vāh，*我的喜悦在她身上*。
 
-*列王纪下* 21 没有说他一句好话。他重建了父亲拆掉的高处祭所，为 [[Baʿal]] 立起祭坛，又做了一根 [[ʾĂshéřāh]]，还把 *hā-[[ʾAsherah|ʾĂshéřāh]]* 的像放进 **YHWH** 的殿里（21:7）。他让自己的儿子从火里经过（21:6），又==流无辜人的血，直到血充满 [[Yerushalayim|Yəřūshālayim]]==——*pèh lā-fèh*，从这一头的口到那一头的口（21:16）。
+*列王纪下* 21 没有说他一句好话。他重建了父亲拆掉的高处祭所，为 [[Baʿal]]（巴亚勒）立起祭坛，又做了一根 [[ʾĂshéřāh]]（阿˘谢喇¯°），还把 *hā-[[ʾAsherah|ʾĂshéřāh]]*（阿˘谢喇¯°）的像放进 **YHWH** 的殿里（21:7）。他让自己的儿子从火里经过（21:6），又==流无辜人的血，直到血充满 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）==——*pèh lā-fèh*，从这一头的口到那一头的口（21:16）。
 
-后来城陷落的时候，书上写道，那是“*因为 Mənashshèh 的* **ḥattāʾth**”（*列王纪下* 24:3）。*Yiřməyāhū* 也这样说：“*因为 [[Ḥizqiyyahu|Yəḥizqiyyāhū]] 的儿子、[[Yehudah|Yəhūdāh]] 的* **mèlèkh** *Mənashshèh，因为他在 [[Yerushalayim|Yəřūshālayim]] 所做的事*”（*耶利米书* 15:4）。
+后来城陷落的时候，书上写道，那是“*因为 Mənashshèh（默纳什榭°）的* **ḥattāʾth**（海特塔¯′思）”（*列王纪下* 24:3）。*Yiřməyāhū*（易尔默雅¯胡¯）也这样说：“*因为 [[Ḥizqiyyahu|Yəḥizqiyyāhū]]（耶希兹季伊雅¯胡¯）的儿子、[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的* **mèlèkh**（麦列赫） *Mənashshèh（默纳什榭°），因为他在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）所做的事*”（*耶利米书* 15:4）。
 
 ## *列王纪下* 没有讲的事
 
-*历代志下* 33 讲了一段后来的事，是 *列王纪下* 里没有的。[[ʾAssur|ʾAshshūř]] 的军队统领用钩子抓住他，用铜链锁住他，把他带到 [[Bāvèl]]。他在困境中恳求 **YHWH**，在他列祖的 **ʾĔlohīm** 面前俯得极低，向他祈求；**YHWH** 被他说动了，让他回到 [[Yerushalayim|Yəřūshālayim]]，恢复他的王位。“*Mənashshèh 就知道了*”——*kī YHWH hūʾ hā-ʾĔlohīm*，**YHWH** 就是 **ʾĔlohīm**（33:11-13）。
+*历代志下* 33 讲了一段后来的事，是 *列王纪下* 里没有的。[[ʾAssur|ʾAshshūř]]（阿什舒¯尔）的军队统领用钩子抓住他，用铜链锁住他，把他带到 [[Bāvèl]]（巴¯苇勒）。他在困境中恳求 **YHWH**，在他列祖的 **ʾĔlohīm**（艾˘罗熙¯姆）面前俯得极低，向他祈求；**YHWH** 被他说动了，让他回到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），恢复他的王位。“*Mənashshèh（默纳什榭°）就知道了*”——*kī YHWH hūʾ（胡¯′） hā-ʾĔlohīm*（艾˘罗熙¯姆），**YHWH** 就是 **ʾĔlohīm**（艾˘罗熙¯姆；33:11-13）。
 
 ==两卷书，对同一个王的两种讲法。==一卷对被掳的事一字不提，另一卷把它当作转折点。文本里没有什么话把两者调和起来。
 
-库姆兰保存了一段希伯来文的祷告，标题是：“[[Yehudah|Yəhūdāh]] *王 Mənashshèh 的祷告，那时 [[ʾAssur|ʾAshshūř]] 王囚禁了他*”。
+库姆兰保存了一段希伯来文的祷告，标题是：“[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）*王 Mənashshèh（默纳什榭°）的祷告，那时 [[ʾAssur|ʾAshshūř]]（阿什舒¯尔）王囚禁了他*”。
 
-## ʾAshshūř 诸王那里的他的名字
+## ʾAshshūř（阿什舒¯尔）诸王那里的他的名字
 
-亚述人写过他的名字。他们的王 [[ʾEsar-Ḥaddon|ʾÉsař-Ḥaddōn]] 列出二十二个王，命令他们为他在 [[Ninweh|Nīnəwéh]] 的王宫供应木梁和石料。==[[Yehudah|Yəhūdāh]] 王 Mənashshèh 排在第二==，紧跟在 [[Tsoř]] 王后面。铭文没有提到造反，也没有提到被掳：在那里，他和别的王一样，照数交纳。
+亚述人写过他的名字。他们的王 [[ʾEsar-Ḥaddon|ʾÉsař-Ḥaddōn]]（埃萨尔-海德多¯恩）列出二十二个王，命令他们为他在 [[Ninweh|Nīnəwéh]]（尼¯讷卫°）的王宫供应木梁和石料。==[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）王 Mənashshèh（默纳什榭°）排在第二==，紧跟在 [[Tsoř]]（措尔）王后面。铭文没有提到造反，也没有提到被掳：在那里，他和别的王一样，照数交纳。
 
 ## 在世系里
 
-他也出现在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 的世系里，在他父亲和他儿子 [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] 之间（*马太福音* 1:10）。
+他也出现在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的世系里，在他父亲和他儿子 [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]]（阿¯摩¯恩）之间（*马太福音* 1:10）。
 
 ## 另见
 
-同一个 **shém**：[[Menashsheh-fils-de-Yosef|Mənashshèh，Yōséf 的儿子]]，[[Yosef-fils-de-Yaʿaqov|Yōséf]] 的儿子，以及从他出来的支派 [[Menashsheh|Mənashshèh]]。
+同一个 **shém**（谢姆）：[[Menashsheh-fils-de-Yosef|Mənashshèh（默纳什榭°），Yōséf（约¯塞夫）的儿子]]，[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）的儿子，以及从他出来的支派 [[Menashsheh|Mənashshèh]]（默纳什榭°）。
 
-他的世系：父亲 [[Ḥizqiyyāhū]]，祖父 [[ʾĀḥāz]]，祖先 [[Dāwid]]。拆掉他那些祭坛的人：他的孙子 [[Yoʾshiyyāhū]]（*列王纪下* 23:12）。
+他的世系：父亲 [[Ḥizqiyyāhū]]（希兹季伊雅¯胡¯），祖父 [[ʾĀḥāz]]（阿¯海¯兹），祖先 [[Dāwid]]（达¯威德）。拆掉他那些祭坛的人：他的孙子 [[Yoʾshiyyāhū]]（约′席伊雅¯胡¯；*列王纪下* 23:12）。
 
-他立起来的：[[Baʿal]]、[[ʾĂshéřāh]]。
+他立起来的：[[Baʿal]]（巴亚勒）、[[ʾĂshéřāh]]（阿˘谢喇¯°）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv 家族的 Mənashshèh]]
-- [[Menashsheh-de-la-famille-de-Ḥashum|Ḥāshum 家族的 Mənashshèh]]
-- [[Menashsheh-fils-de-Yosef|Mənashshèh，Yōséf 的儿子]]
+- [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Mənashshèh（默纳什榭°）]]
+- [[Menashsheh-de-la-famille-de-Ḥashum|Ḥāshum（海¯舒姆）家族的 Mənashshèh（默纳什榭°）]]
+- [[Menashsheh-fils-de-Yosef|Mənashshèh（默纳什榭°），Yōséf（约¯塞夫）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Ḥăshavyāhū，Yədūthūn 的儿子
+# Ḥăshavyāhū（海˘沙弗雅¯胡¯），Yədūthūn（耶杜¯素¯恩）的儿子
 
 ## 读音
 
@@ -10,26 +10,26 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥăshavyāhū* / חֲשַׁבְיָהוּ）的意思是“Yāhū 把他放在心上”。*Yāhū* 是 **YHWH** 的一种简短形式。
+（*Ḥăshavyāhū* / חֲשַׁבְיָהוּ）（海˘沙弗雅¯胡¯）的意思是“Yāhū 把他放在心上”。*Yāhū* 是 **YHWH** 的一种简短形式。
 
 ## 说是六个，只读到五个
 
-[[Yedutun|Yədūthūn]] 儿子的名单，末尾说是“*六个*”。可是希伯来文只写了五个名字，Ḥăshavyāhū 是第四个（*历代志上* 25:3）。少了一个人。再往后，第十个班次出现了一个 [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī]]，这一章先前没有提过他（*历代志上* 25:17）。第六个儿子也许就是他。至于 Ḥăshavyāhū，他抽到第十二个班次，正好是二十四个班次的一半（*历代志上* 25:19）。
+[[Yedutun|Yədūthūn]]（耶杜¯素¯恩）儿子的名单，末尾说是“*六个*”。可是希伯来文只写了五个名字，Ḥăshavyāhū（海˘沙弗雅¯胡¯）是第四个（*历代志上* 25:3）。少了一个人。再往后，第十个班次出现了一个 [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī]]（席姆依¯），这一章先前没有提过他（*历代志上* 25:17）。第六个儿子也许就是他。至于 Ḥăshavyāhū（海˘沙弗雅¯胡¯），他抽到第十二个班次，正好是二十四个班次的一半（*历代志上* 25:19）。
 
 ## 另见
 
-家人：父亲 [[Yedutun|Yədūthūn]]。
+家人：父亲 [[Yedutun|Yədūthūn]]（耶杜¯素¯恩）。
 
-兄弟：[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]、[[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]]、[[Gedalyahu-fils-de-Yedutun|Gədalyāhū]]、[[Tseri|Tsəřī]] 和 [[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]]。
+兄弟：[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）、[[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]]（玛特提思雅¯胡¯）、[[Gedalyahu-fils-de-Yedutun|Gədalyāhū]]（葛达勒雅¯胡¯）、[[Tseri|Tsəřī]]（策哩¯）和 [[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Ḥashavyahu-de-la-famille-de-Ḥevron|Ḥèvřōn 家族的 Ḥăshavyāhū]]
-- [[Ḥashavyahu-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Ḥăshavyāhū，Yoʾshiyyāhū 时期 Ləwiyyim 的首领]]
+- [[Ḥashavyahu-de-la-famille-de-Ḥevron|Ḥèvřōn（鹤弗啰¯恩）家族的 Ḥăshavyāhū（海˘沙弗雅¯胡¯）]]
+- [[Ḥashavyahu-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Ḥăshavyāhū（海˘沙弗雅¯胡¯），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期 Ləwiyyim（乐威伊易姆）的首领]]
 
 ## 我们从哪里知道
 

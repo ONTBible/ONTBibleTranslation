@@ -1,4 +1,4 @@
-# Mattithyāh，ʿĀmōs 的儿子
+# Mattithyāh（玛特提思雅¯°），ʿĀmōs（亚¯摩¯斯）的儿子
 
 ## 读音
 
@@ -8,31 +8,31 @@
 - *h*：在词尾，不发音。
 - *tt*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mattithyāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας）。希腊文把这个希伯来名字稍微拉长了一点，它的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
+（*Mattithyāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας）（玛特提思雅¯°）。希腊文把这个希伯来名字稍微拉长了一点，它的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
 
 ## 再往上六代，名字又出现
 
-Mattithyāh 是 [[ʿAmos-fils-de-Naḥum|ʿĀmōs]] 的儿子，也是名单上第二个 [[Yosef-fils-de-Mattityah|Yōséf]] 的父亲（*路加福音* 3:24-25）。从 [[Miryam-mère-de-Yeshuaʿ|Miřyām]] 的丈夫 [[Yosef-epoux-de-Miryam|Yōséf]] 往上数，他排第八。
+Mattithyāh（玛特提思雅¯°）是 [[ʿAmos-fils-de-Naḥum|ʿĀmōs]]（亚¯摩¯斯）的儿子，也是名单上第二个 [[Yosef-fils-de-Mattityah|Yōséf]]（约¯塞夫）的父亲（*路加福音* 3:24-25）。从 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）的丈夫 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）往上数，他排第八。
 
-下一节里还有[[Mattityah-fils-de-Shimʿi|第二个 Mattithyāh]]。那是这一个的祖先。只有凭父亲的名字才能分清他们。
+下一节里还有[[Mattityah-fils-de-Shimʿi|第二个 Mattithyāh（玛特提思雅¯°）]]。那是这一个的祖先。只有凭父亲的名字才能分清他们。
 
 ## 另见
 
-家人：父亲 [[ʿAmos-fils-de-Naḥum|ʿĀmōs]]。
+家人：父亲 [[ʿAmos-fils-de-Naḥum|ʿĀmōs]]（亚¯摩¯斯）。
 
-儿子：[[Yosef-fils-de-Mattityah|Yōséf]]。
+儿子：[[Yosef-fils-de-Mattityah|Yōséf]]（约¯塞夫）。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[Mattityah-de-la-famille-de-Nevo|Nəvō 家族的 Mattithyāh]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh，抽签选出的人]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh，站在 ʿÈzřāʾ 右边的人]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh，Shallūm 的儿子]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh，Shimʿī 的儿子]]
+- [[Mattityah-de-la-famille-de-Nevo|Nəvō（讷沃¯）家族的 Mattithyāh（玛特提思雅¯°）]]
+- [[Mattityah-choisi-par-le-sort|Mattithyāh（玛特提思雅¯°），抽签选出的人]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh（玛特提思雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人]]
+- [[Mattityah-fils-de-Shallum|Mattithyāh（玛特提思雅¯°），Shallūm（沙勒鲁¯姆）的儿子]]
+- [[Mattityah-fils-de-Shimʿi|Mattithyāh（玛特提思雅¯°），Shimʿī（席姆依¯）的儿子]]
 
 ## 我们从哪里知道
 

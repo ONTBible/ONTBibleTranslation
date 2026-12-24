@@ -1,4 +1,4 @@
-# ʾĂvīḥayil，ʾĔlīʾāv 的女儿
+# ʾĂvīḥayil（阿˘维¯海易勒），ʾĔlīʾāv（艾˘利¯阿¯弗）的女儿
 
 ## 读音
 
@@ -8,30 +8,30 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂvīḥayil* / אֲבִיחַיִל）的意思是“我的父亲是力量”。
+（*ʾĂvīḥayil* / אֲבִיחַיִל）（阿˘维¯海易勒）的意思是“我的父亲是力量”。
 
 ## 母亲还是妻子？
 
-ʾĂvīḥayil 是 [[Dawid|Dāwid]] 的大哥 [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]] 的女儿。这一节说，**mèlèkh** [[Reḥavʿam|Řəḥavʿām]] 娶了 [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]，“[[Dawid|Dāwid]] *的儿子 [[Yerimot-fils-de-Dawid|Yəřīmōth]] 的女儿，ʾĂvīḥayil，[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]] 的女儿*”（*历代志下* 11:18）。希伯来文里，没有什么把这两个女人连起来。可以理解为：[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] 也是 ʾĂvīḥayil 的女儿。那么王在这里只娶了一个妻子。也可以理解为他娶了两个。后面的话只说到一个女人，“她”，这和第一种读法更合得来。
+ʾĂvīḥayil（阿˘维¯海易勒）是 [[Dawid|Dāwid]]（达¯威德）的大哥 [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（艾˘利¯阿¯弗）的女儿。这一节说，**mèlèkh**（麦列赫） [[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆）娶了 [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（玛海˘拉思），“[[Dawid|Dāwid]]（达¯威德）*的儿子 [[Yerimot-fils-de-Dawid|Yəřīmōth]]（耶哩¯摩¯思）的女儿，ʾĂvīḥayil（阿˘维¯海易勒），[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（艾˘利¯阿¯弗）的女儿*”（*历代志下* 11:18）。希伯来文里，没有什么把这两个女人连起来。可以理解为：[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（玛海˘拉思）也是 ʾĂvīḥayil（阿˘维¯海易勒）的女儿。那么王在这里只娶了一个妻子。也可以理解为他娶了两个。后面的话只说到一个女人，“她”，这和第一种读法更合得来。
 
 ## 另见
 
-家人：父亲 [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]。
+家人：父亲 [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（艾˘利¯阿¯弗）。
 
-丈夫：[[Yerimot-fils-de-Dawid|Yəřīmōth]] 和 [[Reḥavʿam|Řəḥavʿām]]。
+丈夫：[[Yerimot-fils-de-Dawid|Yəřīmōth]]（耶哩¯摩¯思）和 [[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆）。
 
-女儿：[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]。
+女儿：[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（玛海˘拉思）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[ʾAviḥayil-femme-d-ʾAvishur|ʾĂvīḥayil，ʾĂvīshūř 的妻子]]
-- [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil，Ḥūřī 的儿子]]
-- [[ʾAviḥayil-pere-d-ʾEster|ʾĂvīḥayil，ʾÈstéř 的父亲]]
-- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil，Tsūřīʾél 的父亲]]
+- [[ʾAviḥayil-femme-d-ʾAvishur|ʾĂvīḥayil（阿˘维¯海易勒），ʾĂvīshūř（阿˘维¯舒¯尔）的妻子]]
+- [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil（阿˘维¯海易勒），Ḥūřī（户¯哩¯）的儿子]]
+- [[ʾAviḥayil-pere-d-ʾEster|ʾĂvīḥayil（阿˘维¯海易勒），ʾÈstéř（艾斯泰尔）的父亲]]
+- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil（阿˘维¯海易勒），Tsūřīʾél（楚¯哩¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 

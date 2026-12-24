@@ -1,4 +1,4 @@
-# Pispāh
+# Pispāh（皮斯帕¯°）
 
 ## 读音
 
@@ -6,19 +6,19 @@
 
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Pispāh* / פִּסְפָּה）。我们不知道这个名字是什么意思。
+（*Pispāh* / פִּסְפָּה）（皮斯帕¯°）。我们不知道这个名字是什么意思。
 
 ## 三个里的第二个
 
-在 [[Yitran-fils-de-Tsofaḥ|Yithřān]] 的儿子里，Pispāh 排在 [[Yefunneh-fils-de-Yitran|Yəfunnèh]] 和 [[ʾAraʾ|ʾĂřāʾ]] 之间（*历代志上* 7:38）。他们的支派是 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]。他的名字让人两次听到相近的音，先是 *pis*，再是 *pāh*。在希伯来文里，两个音节以同一个字母开头。别的地方都没有提到他。
+在 [[Yitran-fils-de-Tsofaḥ|Yithřān]]（易思喇¯恩）的儿子里，Pispāh（皮斯帕¯°）排在 [[Yefunneh-fils-de-Yitran|Yəfunnèh]]（耶富恩聂°）和 [[ʾAraʾ|ʾĂřāʾ]]（阿˘喇¯′）之间（*历代志上* 7:38）。他们的支派是 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）。他的名字让人两次听到相近的音，先是 *pis*，再是 *pāh*。在希伯来文里，两个音节以同一个字母开头。别的地方都没有提到他。
 
 ## 另见
 
-家人：父亲 [[Yitran-fils-de-Tsofaḥ|Yithřān]]。
+家人：父亲 [[Yitran-fils-de-Tsofaḥ|Yithřān]]（易思喇¯恩）。
 
-兄弟：[[Yefunneh-fils-de-Yitran|Yəfunnèh]] 和 [[ʾAraʾ|ʾĂřāʾ]]。
+兄弟：[[Yefunneh-fils-de-Yitran|Yəfunnèh]]（耶富恩聂°）和 [[ʾAraʾ|ʾĂřāʾ]]（阿˘喇¯′）。
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ha-Qōts、Məřémōthの祖父
+# ha-Qōts（ハ＝ʿコーツ）、Məřémōth（メ˘レーモーㇲ゚）の祖父
 
 ## 発音
 
@@ -9,26 +9,26 @@
 - *ts*：「ツ」の最初の音。一息で出します。
 - *qq*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ha-Qōts* / הַקּוֹץ)は「とげ」という意味です。
+(*ha-Qōts* / הַקּוֹץ)（ハ＝ʿコーツ）は「とげ」という意味です。
 
 ## とげの一族
 
-城壁を築く人々の一人が[[Meremot-fils-d-ʾUriyyah|Məřémōth]]です。[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]の子で、[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]はha-Qōtsの子です。彼は城壁の二か所を直します（*ネヘミヤ記* 3:4と3:21）。
+城壁を築く人々の一人が[[Meremot-fils-d-ʾUriyyah|Məřémōth]]（メ˘レーモーㇲ゚）です。[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（ウーリッヤー）の子で、[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（ウーリッヤー）はha-Qōts（ハ＝ʿコーツ）の子です。彼は城壁の二か所を直します（*ネヘミヤ記* 3:4と3:21）。
 
-ha-Qōtsは、聖所で仕える**kohănīm**の[[ha-Qots-dont-la-famille-est-ecartee|ある一族]]の名でもあります。[[Bavel|Bāvèl]]から帰ったとき、この一族は自分の名を記録の中に見つけられず、務めから外されました（*エズラ記* 2:61-62）。ここでの「ha-Qōtsの子」は、もしかすると[[Meremot-fils-d-ʾUriyyah|Məřémōth]]がこの一族の出だという意味かもしれません。本文ははっきり語っていません。
+ha-Qōts（ハ＝ʿコーツ）は、聖所で仕える**kohănīm**（コハ˘ニーㇺ）の[[ha-Qots-dont-la-famille-est-ecartee|ある一族]]の名でもあります。[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰ったとき、この一族は自分の名を記録の中に見つけられず、務めから外されました（*エズラ記* 2:61-62）。ここでの「ha-Qōts（ハ＝ʿコーツ）の子」は、もしかすると[[Meremot-fils-d-ʾUriyyah|Məřémōth]]（メ˘レーモーㇲ゚）がこの一族の出だという意味かもしれません。本文ははっきり語っていません。
 
 ## あわせて読む
 
-息子：[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]。
+息子：[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（ウーリッヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[ha-Qots-dont-la-famille-est-ecartee|ha-Qōts、その一族が退けられた人]]
-- [[ha-Qots-kohen-du-septieme-tour|ha-Qōts、第七の組のkohén]]
+- [[ha-Qots-dont-la-famille-est-ecartee|ha-Qōts（ハ＝ʿコーツ）、その一族が退けられた人]]
+- [[ha-Qots-kohen-du-septieme-tour|ha-Qōts（ハ＝ʿコーツ）、第七の組のkohén（コヘーン）]]
 
 ## どうして分かるのか
 

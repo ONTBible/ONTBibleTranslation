@@ -1,4 +1,4 @@
-# Maʿăkhāh、Ḥānānの親
+# Maʿăkhāh（マʿア˘ッハー）、Ḥānān（ʿハーナーン）の親
 
 ## 発音
 
@@ -8,31 +8,31 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Maʿăkhāh* / מַעֲכָה)。この名の意味は分かっていません。聖書では、男性も女性もこの名を持っています。
+(*Maʿăkhāh* / מַעֲכָה)（マʿア˘ッハー）。この名の意味は分かっていません。聖書では、男性も女性もこの名を持っています。
 
 ## 男か、女か
 
-この節は「*Maʿăkhāhの子[[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]*」と言います（*歴代誌上* 11:43）。[[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]は[[Dawid|Dāwid]]の強い男たちの一人です。ふつうは父の名を挙げます。けれども、母の名を挙げることもあります。[[Dawid|Dāwid]]の三人の戦いの指揮官、[[Yoʾav|Yōʾāv]]とその兄弟たちは、「[[Tseruyah|Tsəřūyāh]]の子」と呼ばれていて、[[Tseruyah|Tsəřūyāh]]は女性です。
+この節は「*Maʿăkhāh（マʿア˘ッハー）の子[[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]*（ʿハーナーン）」と言います（*歴代誌上* 11:43）。[[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]（ʿハーナーン）は[[Dawid|Dāwid]]（ダーウィㇳ゙）の強い男たちの一人です。ふつうは父の名を挙げます。けれども、母の名を挙げることもあります。[[Dawid|Dāwid]]（ダーウィㇳ゙）の三人の戦いの指揮官、[[Yoʾav|Yōʾāv]]（ヨーアーヴ）とその兄弟たちは、「[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）の子」と呼ばれていて、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）は女性です。
 
-ですからMaʿăkhāhは、[[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]の父かもしれませんし、母かもしれません。この節のヘブライ語は、どちらにも合います。
+ですからMaʿăkhāh（マʿア˘ッハー）は、[[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]（ʿハーナーン）の父かもしれませんし、母かもしれません。この節のヘブライ語は、どちらにも合います。
 
 ## あわせて読む
 
-息子：[[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]。
+息子：[[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]（ʿハーナーン）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Maʿakhah-de-la-tribu-de-Shimʿon|Maʿăkhāh、Shimʿōnの部族の人]]
-- [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh、Kālévの側女]]
-- [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh、Nāḥōřの子]]
-- [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh、Givʿōnの父の妻]]
-- [[Maʿakhah-fille-de-Talmay|Maʿăkhāh、Talmayの娘]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh、ʾĂviyyāhの母]]
-- [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh、Mākhīřのʾishshāh]]
+- [[Maʿakhah-de-la-tribu-de-Shimʿon|Maʿăkhāh（マʿア˘ッハー）、Shimʿōn（シㇺʿオーン）の部族の人]]
+- [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh（マʿア˘ッハー）、Kālév（カーレ゚ーヴ）の側女]]
+- [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh（マʿア˘ッハー）、Nāḥōř（ナーʿホーㇽ）の子]]
+- [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh（マʿア˘ッハー）、Givʿōn（ギヴʿオーン）の父の妻]]
+- [[Maʿakhah-fille-de-Talmay|Maʿăkhāh（マʿア˘ッハー）、Talmay（タㇽ゚マィ）の娘]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（マʿア˘ッハー）、ʾĂviyyāh（ア˘ヴィッヤー）の母]]
+- [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh（マʿア˘ッハー）、Mākhīř（マーッヒーㇽ）のʾishshāh（イッシャー）]]
 
 ## どうして分かるのか
 

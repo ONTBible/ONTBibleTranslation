@@ -1,4 +1,4 @@
-# Shammūaʿ、Dāwidの息子
+# Shammūaʿ（シャㇺムーァʿ）、Dāwid（ダーウィㇳ゙）の息子
 
 ## 発音
 
@@ -10,28 +10,28 @@
 - *a*：終わりの小さな*a*は、最後の音の前に口が開くので、ひとりでに出てきます。強く言いません。
 - *mm*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shammūaʿ* / שַׁמּוּעַ)。この名の意味は分かっていません。
+(*Shammūaʿ* / שַׁמּוּעַ)（シャㇺムーァʿ）。この名の意味は分かっていません。
 
 ## 二つ目の一覧の先頭
 
-[[Dawid|Dāwid]]は[[Ḥevron|Ḥèvřōn]]を離れ、[[Yerushalayim|Yəřūshālayim]]を自分の町にします。そこで、さらに息子たちが生まれます。最初に名の挙がるのがShammūaʿです（*サムエル記下* 5:14）。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）は[[Ḥevron|Ḥèvřōn]]（ʿヘヴローン）を離れ、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）を自分の町にします。そこで、さらに息子たちが生まれます。最初に名の挙がるのがShammūaʿ（シャㇺムーァʿ）です（*サムエル記下* 5:14）。
 
-別の一覧は、この場所にShimʿāʾを置き、その母を[[Bat-Shevaʿ|Bath-Shèvaʿ]]としています（*歴代誌上* 3:5）。おそらく、名が少し違うだけの同じ息子でしょう。彼は[[Shelomoh|Shəlomoh]]より先に挙げられていますが、王になるのは[[Shelomoh|Shəlomoh]]です。Shammūaʿのことを語る物語はありません。
+別の一覧は、この場所にShimʿāʾ（シㇺʿアーʾ）を置き、その母を[[Bat-Shevaʿ|Bath-Shèvaʿ]]（バㇲ゚＝シェヴァʿァ）としています（*歴代誌上* 3:5）。おそらく、名が少し違うだけの同じ息子でしょう。彼は[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）より先に挙げられていますが、王になるのは[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）です。Shammūaʿ（シャㇺムーァʿ）のことを語る物語はありません。
 
 ## あわせて読む
 
-両親：父[[Dawid|Dāwid]]、母[[Bat-Shevaʿ|Bath-Shèvaʿ]]。
+両親：父[[Dawid|Dāwid]]（ダーウィㇳ゙）、母[[Bat-Shevaʿ|Bath-Shèvaʿ]]（バㇲ゚＝シェヴァʿァ）。
 
-兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]、[[Kilʾav|Kilʾāv]]、[[ʾAvshalom|ʾAvshālōm]]、[[ʾAdoniyyah|ʾĂdoniyyāhū]]、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]、[[Yitreʿam|Yithřəʿām]]、[[Shovav-fils-de-Dawid|Shōvāv]]、[[Natan-fils-de-Dawid|Nāthān]]、[[Shelomoh|Shəlomoh]]、[[Yivḥar|Yivḥāř]]、[[ʾElishuaʿ|ʾĔlīshūaʿ]]、[[Nefeg-fils-de-Dawid|Nèfèg]]、ほか。
+兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）、[[Kilʾav|Kilʾāv]]（キㇽ゚アーヴ）、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（シェ˘ファㇳヤー）、[[Yitreʿam|Yithřəʿām]]（イィㇲ゚レ˘ʿアーㇺ）、[[Shovav-fils-de-Dawid|Shōvāv]]（ショーヴァーヴ）、[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、[[Yivḥar|Yivḥāř]]（イィヴʿハーㇽ）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（エ˘リ゚ーシューァʿ）、[[Nefeg-fils-de-Dawid|Nèfèg]]（ネフェㇰ゙）、ほか。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ、Bilgāhの一族の人]]
-- [[Shammuaʿ-fils-de-Zakkur|Shammūaʿ、Zakkūřの息子]]
+- [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ（シャㇺムーァʿ）、Bilgāh（ビㇽ゚ガー）の一族の人]]
+- [[Shammuaʿ-fils-de-Zakkur|Shammūaʿ（シャㇺムーァʿ）、Zakkūř（ザックーㇽ）の息子]]
 
 ## どうして分かるのか
 

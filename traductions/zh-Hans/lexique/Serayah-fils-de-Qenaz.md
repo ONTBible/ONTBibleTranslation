@@ -1,4 +1,4 @@
-# Səřāyāh，Qənaz 的儿子
+# Səřāyāh（瑟喇¯雅¯°），Qənaz（客纳兹）的儿子
 
 ## 读音
 
@@ -8,32 +8,32 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Səřāyāh* / שְׂרָיָה）。这个名字的意思是“**YHWH** 坚立不动”。它的结尾是 *Yāh*，**YHWH** 的简短形式。
+（*Səřāyāh* / שְׂרָיָה）（瑟喇¯雅¯°）。这个名字的意思是“**YHWH** 坚立不动”。它的结尾是 *Yāh*，**YHWH** 的简短形式。
 
-## ʿOthnīʾél 的兄弟
+## ʿOthnīʾél（俄思尼¯埃勒）的兄弟
 
-[[Qenaz-pere-de-ʿOtniʾel|Qənaz]] 有两个儿子（*历代志上* 4:13）。[[ʿOtniʾel|ʿOthnīʾél]] 夺取了一座城，解救了自己的百姓。关于 Səřāyāh，没有打仗的故事。但他是 [[Yoʾav-fils-de-Serayah|Yōʾāv]] 的父亲，而 [[Yoʾav-fils-de-Serayah|Yōʾāv]] 是工匠谷的祖先，“*因为他们都是工匠*”（*历代志上* 4:14）。同一家里，一个兄弟留下了战士的名声，另一个留下了一群手艺人。
+[[Qenaz-pere-de-ʿOtniʾel|Qənaz]]（客纳兹）有两个儿子（*历代志上* 4:13）。[[ʿOtniʾel|ʿOthnīʾél]]（俄思尼¯埃勒）夺取了一座城，解救了自己的百姓。关于 Səřāyāh（瑟喇¯雅¯°），没有打仗的故事。但他是 [[Yoʾav-fils-de-Serayah|Yōʾāv]]（约¯阿¯弗）的父亲，而 [[Yoʾav-fils-de-Serayah|Yōʾāv]]（约¯阿¯弗）是工匠谷的祖先，“*因为他们都是工匠*”（*历代志上* 4:14）。同一家里，一个兄弟留下了战士的名声，另一个留下了一群手艺人。
 
 ## 另见
 
-家人：父亲 [[Qenaz-pere-de-ʿOtniʾel|Qənaz]]。
+家人：父亲 [[Qenaz-pere-de-ʿOtniʾel|Qənaz]]（客纳兹）。
 
-兄弟：[[ʿOtniʾel|ʿOthnīʾél]]。
+兄弟：[[ʿOtniʾel|ʿOthnīʾél]]（俄思尼¯埃勒）。
 
-儿子：[[Yoʾav-fils-de-Serayah|Yōʾāv]]。
+儿子：[[Yoʾav-fils-de-Serayah|Yōʾāv]]（约¯阿¯弗）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh，ʿĂzařyāh 的儿子]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh，Néřiyyāh 的儿子]]
-- [[Serayah-fils-de-Tanḥumet|Səřāyāh，Tanḥumèth 的儿子]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh，ʿĂsīʾél 的儿子]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh，Dāwid 的书记]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh，和 Zəřubbāvèl 一起回来的人]]
+- [[Serayah-fils-d-ʿAzaryah|Səřāyāh（瑟喇¯雅¯°），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子]]
+- [[Serayah-fils-de-Neriyyah|Səřāyāh（瑟喇¯雅¯°），Néřiyyāh（内哩伊雅¯°）的儿子]]
+- [[Serayah-fils-de-Tanḥumet|Səřāyāh（瑟喇¯雅¯°），Tanḥumèth（塔恩户麦思）的儿子]]
+- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh（瑟喇¯雅¯°），ʿĂsīʾél（亚˘西¯埃勒）的儿子]]
+- [[Serayah-le-secretaire-de-Dawid|Səřāyāh（瑟喇¯雅¯°），Dāwid（达¯威德）的书记]]
+- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh（瑟喇¯雅¯°），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人]]
 
 ## 我们从哪里知道
 

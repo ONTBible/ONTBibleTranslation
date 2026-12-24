@@ -1,4 +1,4 @@
-# Yèḥdəyāhū，Shəvūʾél 的儿子
+# Yèḥdəyāhū（业合得雅¯胡¯），Shəvūʾél（舍武¯埃勒）的儿子
 
 ## 读音
 
@@ -9,23 +9,23 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yèḥdəyāhū* / יֶחְדְּיָהוּ）的意思是“愿 **YHWH** 使人喜乐”。它以 Yāhū 结尾，那是 **YHWH** 的简短形式。
+（*Yèḥdəyāhū* / יֶחְדְּיָהוּ）（业合得雅¯胡¯）的意思是“愿 **YHWH** 使人喜乐”。它以 Yāhū 结尾，那是 **YHWH** 的简短形式。
 
-## 在 Moshèh 的后代中间
+## 在 Moshèh（摩榭°）的后代中间
 
-**kohănīm** 已经领了班次，接下来轮到“[[Lewi|Léwī]] *其余的子孙*”。Yèḥdəyāhū 是第一个新出现的名字。他属于 [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]] 家，这家是 [[Mosheh|Moshèh]] 的后代（*历代志上* 24:20）。这里的“儿子”可以是后代的意思。同一个时期[[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|另有一个 Yèḥdəyāhū]]，他照管 [[Dawid|Dāwid]] 的母驴（*历代志上* 27:30）。
+**kohănīm**（科哈˘尼¯姆）已经领了班次，接下来轮到“[[Lewi|Léwī]]（莱威¯）*其余的子孙*”。Yèḥdəyāhū（业合得雅¯胡¯）是第一个新出现的名字。他属于 [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]]（舒¯瓦¯埃勒）家，这家是 [[Mosheh|Moshèh]]（摩榭°）的后代（*历代志上* 24:20）。这里的“儿子”可以是后代的意思。同一个时期[[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|另有一个 Yèḥdəyāhū（业合得雅¯胡¯）]]，他照管 [[Dawid|Dāwid]]（达¯威德）的母驴（*历代志上* 27:30）。
 
 ## 另见
 
-家人：父亲 [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]]。
+家人：父亲 [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]]（舍武¯埃勒）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū，看管 Dāwid 母驴的人]]
+- [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū（业合得雅¯胡¯），看管 Dāwid（达¯威德）母驴的人]]
 
 ## 我们从哪里知道
 

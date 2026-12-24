@@ -1,4 +1,4 @@
-# Hōdawyāh、Məshullāmの父
+# Hōdawyāh（ホーダゥヤー）、Məshullām（メ˘シュッラ゚ーㇺ）の父
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *w*：「ワ」の最初の音。唇をしっかり丸めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Hōdawyāh* / הוֹדַוְיָה)。この名は、**YHWH**の短い形*Yāh*で終わります。初めのほうは、*hōd*、「輝き」「威光」を思わせます。
+(*Hōdawyāh* / הוֹדַוְיָה)（ホーダゥヤー）。この名は、**YHWH**の短い形*Yāh*で終わります。初めのほうは、*hōd*（ホーㇳ゙）、「輝き」「威光」を思わせます。
 
-## Sallūʾの祖父
+## Sallūʾ（サッル゚ーʾ）の祖父
 
-[[Binyamin|Binyāmin]]の部族の[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]は、[[Bavel|Bāvèl]]からの帰還のあと、[[Yerushalayim|Yəřūshālayim]]に住みます。彼を紹介するために、本文は父の[[Meshullam-fils-de-Hodawyah|Məshullām]]、それから「*ha-Sənuʾāhの息子*」Hōdawyāhまでさかのぼります（*歴代誌上* 9:7）。最後の名は、一人の男ではなく、ある集団の名かもしれません。[[Senaʾah|ha-Sənāʾāhの子ら]]は町の門の一つを建てていて（*ネヘミヤ記* 3:3）、二つの名はとてもよく似ています。
+[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]（サッル゚ーʾ）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還のあと、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住みます。彼を紹介するために、本文は父の[[Meshullam-fils-de-Hodawyah|Məshullām]]（メ˘シュッラ゚ーㇺ）、それから「*ha-Sənuʾāhの息子*」Hōdawyāh（ホーダゥヤー）までさかのぼります（*歴代誌上* 9:7）。最後の名は、一人の男ではなく、ある集団の名かもしれません。[[Senaʾah|ha-Sənāʾāh（ハ＝セ˘ナーアー）の子ら]]は町の門の一つを建てていて（*ネヘミヤ記* 3:3）、二つの名はとてもよく似ています。
 
 ## あわせて読む
 
-家：父[[Senaʾah|Sənāʾāh]]。
+家：父[[Senaʾah|Sənāʾāh]]（セ˘ナーアー）。
 
-息子：[[Meshullam-fils-de-Hodawyah|Məshullām]]。
+息子：[[Meshullam-fils-de-Hodawyah|Məshullām]]（メ˘シュッラ゚ーㇺ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh、Mənashshèhの部族の人]]
-- [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh、ʾÈlyōʿénayの息子]]
-- [[Hodawyah-le-Lewi|Hōdawyāh、Léwī]]
+- [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh（ホーダゥヤー）、Mənashshèh（メ˘ナッシェ）の部族の人]]
+- [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh（ホーダゥヤー）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
+- [[Hodawyah-le-Lewi|Hōdawyāh（ホーダゥヤー）、Léwī（レ゚ーウィー）]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Yishshiyyāh，ʿUzzīʾél 的儿子
+# Yishshiyyāh（易什席伊雅¯°），ʿUzzīʾél（伍兹济¯埃勒）的儿子
 
 ## 读音
 
@@ -8,29 +8,29 @@
 - *h*：在词尾，不发音。
 - *shsh*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yishshiyyāh* / יִשִּׁיָּה）的意思是“Yāh 会借出”。Yāh 是 **YHWH** 的简短形式。
+（*Yishshiyyāh* / יִשִּׁיָּה）（易什席伊雅¯°）的意思是“Yāh 会借出”。Yāh 是 **YHWH** 的简短形式。
 
-## “Mīkhāh 的兄弟”
+## “Mīkhāh（米¯桦¯°）的兄弟”
 
-[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] 是 [[Mosheh|Moshèh]] 父亲的兄弟。到了 [[Dawid|Dāwid]] 的时代，他家有两位首领：第一位 [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]，第二位 Yishshiyyāh（*历代志上* 23:20）。下一份名单用哥哥来介绍他：“[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] *的兄弟，Yishshiyyāh*”。在他后面提到[[Zekharyahu-fils-de-Yishshiyyah|一个 Zəkhařyāhū]]，说是他的儿子（*历代志上* 24:25）。就在同一处，[[Yishshiyyah-fils-de-Reḥavyah|另一个 Yishshiyyāh]] 是一个家族的首领，那家是 [[Mosheh|Moshèh]] 的后代（*历代志上* 24:21）。
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（伍兹济¯埃勒）是 [[Mosheh|Moshèh]]（摩榭°）父亲的兄弟。到了 [[Dawid|Dāwid]]（达¯威德）的时代，他家有两位首领：第一位 [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（米¯桦¯°），第二位 Yishshiyyāh（易什席伊雅¯°；*历代志上* 23:20）。下一份名单用哥哥来介绍他：“[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（米¯桦¯°）*的兄弟，Yishshiyyāh*（易什席伊雅¯°）”。在他后面提到[[Zekharyahu-fils-de-Yishshiyyah|一个 Zəkhařyāhū（泽桦尔雅¯胡¯）]]，说是他的儿子（*历代志上* 24:25）。就在同一处，[[Yishshiyyah-fils-de-Reḥavyah|另一个 Yishshiyyāh（易什席伊雅¯°）]] 是一个家族的首领，那家是 [[Mosheh|Moshèh]]（摩榭°）的后代（*历代志上* 24:21）。
 
 ## 另见
 
-家人：父亲 [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]。
+家人：父亲 [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（伍兹济¯埃勒）。
 
-兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]、[[Sitri|Sithřī]] 和 [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]。
+兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（米¯沙¯埃勒）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（艾˘利¯察¯法¯恩）、[[Sitri|Sithřī]]（西思哩¯）和 [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（米¯桦¯°）。
 
-儿子：[[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]]。
+儿子：[[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]]（泽桦尔雅¯胡¯）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Yishshiyyah-de-la-famille-de-Ḥarim|Ḥāřim 家族的 Yishshiyyāh]]
-- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh，Yizřaḥyāh 的儿子]]
-- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh，Řəḥavyāh 的儿子]]
+- [[Yishshiyyah-de-la-famille-de-Ḥarim|Ḥāřim（海¯哩姆）家族的 Yishshiyyāh（易什席伊雅¯°）]]
+- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh（易什席伊雅¯°），Yizřaḥyāh（易兹喇合雅¯°）的儿子]]
+- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh（易什席伊雅¯°），Řəḥavyāh（叻海弗雅¯°）的儿子]]
 
 ## 我们从哪里知道
 

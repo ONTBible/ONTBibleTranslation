@@ -1,4 +1,4 @@
-# Řèqèm，Ḥèvřōn 的儿子
+# Řèqèm（咧恺姆），Ḥèvřōn（鹤弗啰¯恩）的儿子
 
 ## 读音
 
@@ -8,30 +8,30 @@
 - *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
 - *m*：要发出来：先发 *ê*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Řèqèm* / רֶקֶם）。这个名字大概来自一个意思是“刺绣”的动词，就是把彩色的线织在一起。
+（*Řèqèm* / רֶקֶם）（咧恺姆）。这个名字大概来自一个意思是“刺绣”的动词，就是把彩色的线织在一起。
 
 ## 排在兄弟之后
 
-[[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] 有四个儿子，Řèqèm 是第三个（*历代志上* 2:43）。下一节先讲第四个儿子 [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]] 的家，然后才回到他：“*Řèqèm 生了 [[Shammay-fils-de-Reqem|Shammay]]*”（*历代志上* 2:44）。
+[[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]（鹤弗啰¯恩）有四个儿子，Řèqèm（咧恺姆）是第三个（*历代志上* 2:43）。下一节先讲第四个儿子 [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]]（榭玛鄂）的家，然后才回到他：“*Řèqèm（咧恺姆）生了 [[Shammay-fils-de-Reqem|Shammay]]*（沙姆玛伊）”（*历代志上* 2:44）。
 
-从 [[Shammay-fils-de-Reqem|Shammay]] 出了 [[Maʿon-fils-de-Shammay|Māʿōn]]，再出了 [[Bet-Tsur|Béth Tsūř]]，这是 [[Yerushalayim|Yəřūshālayim]] 南边的两个地名。[[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] 最大的两个儿子，在名单里却没有下文。
+从 [[Shammay-fils-de-Reqem|Shammay]]（沙姆玛伊）出了 [[Maʿon-fils-de-Shammay|Māʿōn]]（玛¯俄¯恩），再出了 [[Bet-Tsur|Béth Tsūř]]（贝思·楚¯尔），这是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）南边的两个地名。[[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]（鹤弗啰¯恩）最大的两个儿子，在名单里却没有下文。
 
 ## 另见
 
-家人：父亲 [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]。
+家人：父亲 [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]（鹤弗啰¯恩）。
 
-兄弟：[[Qoraḥ-fils-de-Ḥevron|Qořaḥ]]、[[Tappuaḥ|Tappūaḥ]] 和 [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]]。
+兄弟：[[Qoraḥ-fils-de-Ḥevron|Qořaḥ]]（廓喇合）、[[Tappuaḥ|Tappūaḥ]]（塔普浦¯娅合）和 [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]]（榭玛鄂）。
 
-儿子：[[Shammay-fils-de-Reqem|Shammay]]。
+儿子：[[Shammay-fils-de-Reqem|Shammay]]（沙姆玛伊）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Reqem-fils-de-Sharesh|Řèqèm，Shāřèsh 的儿子]]
-- [[Reqem-melekh-de-Midyan|Řèqèm，Midyān 的 mèlèkh]]
+- [[Reqem-fils-de-Sharesh|Řèqèm（咧恺姆），Shāřèsh（沙¯咧什）的儿子]]
+- [[Reqem-melekh-de-Midyan|Řèqèm（咧恺姆），Midyān（米德雅¯恩）的 mèlèkh（麦列赫）]]
 
 ## 我们从哪里知道
 

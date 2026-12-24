@@ -1,4 +1,4 @@
-# ʾÈlyāqīm，ʾĂvīhūd 的儿子
+# ʾÈlyāqīm（艾勒雅¯季¯姆），ʾĂvīhūd（阿˘维¯胡¯德）的儿子
 
 ## 读音
 
@@ -8,29 +8,29 @@
 - *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
 - *m*：要发出来：先发 *i*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakeim* / Ἐλιακείμ）。这是一个希伯来名字，按希腊文的样子写出来。意思是“**ʾÉl** 将扶起”：上帝会让它重新站起来。
+（*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakeim* / Ἐλιακείμ）（艾勒雅¯季¯姆）。这是一个希伯来名字，按希腊文的样子写出来。意思是“**ʾÉl**（埃勒）将扶起”：上帝会让它重新站起来。
 
-## Zəřubbāvèl 的孙子
+## Zəřubbāvèl（泽噜卜巴¯苇勒）的孙子
 
-一节经文里就有好几代人：[[Zerubbavel|Zəřubbāvèl]]，然后是 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]，然后是 ʾÈlyāqīm，他又生了 [[Azor|Azōr]]（*马太福音* 1:13）。
+一节经文里就有好几代人：[[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒），然后是 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（阿˘维¯胡¯德），然后是 ʾÈlyāqīm（艾勒雅¯季¯姆），他又生了 [[Azor|Azōr]]（娅佐¯洱；*马太福音* 1:13）。
 
-他的祖父在 [[Paras|Pāřas]] 诸王手下作 [[Yehudah|Yəhūdāh]] 的总督。至于他自己，担任什么职务，住在哪座城，究竟在什么年代，我们都不知道。另有一个 [[ʾElyaqim|ʾÈlyāqīm]] 出名得多，他在 **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] 的时代掌管王宫。
+他的祖父在 [[Paras|Pāřas]]（帕¯喇斯）诸王手下作 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的总督。至于他自己，担任什么职务，住在哪座城，究竟在什么年代，我们都不知道。另有一个 [[ʾElyaqim|ʾÈlyāqīm]]（艾勒雅¯季¯姆）出名得多，他在 **mèlèkh**（麦列赫） [[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）的时代掌管王宫。
 
 ## 另见
 
-家人：父亲 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]。
+家人：父亲 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（阿˘维¯胡¯德）。
 
-儿子：[[Azor|Azōr]]。
+儿子：[[Azor|Azōr]]（娅佐¯洱）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm，Meleas 的儿子]]
-- [[ʾElyaqim|ʾÈlyāqīm，Ḥilqiyyāhū 的儿子]]
-- [[ʾElyaqim-joueur-de-trompette-à-la-fête|ʾÈlyāqīm，庆典上的吹号人]]
+- [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm（艾勒雅¯季¯姆），Meleas（梅˘莱˘娅斯）的儿子]]
+- [[ʾElyaqim|ʾÈlyāqīm（艾勒雅¯季¯姆），Ḥilqiyyāhū（希勒季伊雅¯胡¯）的儿子]]
+- [[ʾElyaqim-joueur-de-trompette-à-la-fête|ʾÈlyāqīm（艾勒雅¯季¯姆），庆典上的吹号人]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʾĔlīshūaʿ
+# ʾĔlīshūaʿ（エ˘リ゚ーシューァʿ）
 
 ## 発音
 
@@ -10,21 +10,21 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *a*：終わりの小さな*a*は、最後の音の前に口が開くので、ひとりでに出てきます。強く言いません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĔlīshūaʿ* / אֱלִישׁוּעַ)。この名は「**ʾÉl**は救いだ」、または「**ʾÉl**は豊かさだ」という意味です。
+(*ʾĔlīshūaʿ* / אֱלִישׁוּעַ)（エ˘リ゚ーシューァʿ）。この名は「**ʾÉl**（エーㇽ゚）は救いだ」、または「**ʾÉl**（エーㇽ゚）は豊かさだ」という意味です。
 
 ## 三つの一覧、二つの名
 
-ʾĔlīshūaʿは、[[Yerushalayim|Yəřūshālayim]]で生まれた[[Dawid|Dāwid]]の息子です。二つの一覧が、彼を[[Yivḥar|Yivḥāř]]のすぐ後に置いています（*サムエル記下* 5:15、*歴代誌上* 14:5）。
+ʾĔlīshūaʿ（エ˘リ゚ーシューァʿ）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で生まれた[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子です。二つの一覧が、彼を[[Yivḥar|Yivḥāř]]（イィヴʿハーㇽ）のすぐ後に置いています（*サムエル記下* 5:15、*歴代誌上* 14:5）。
 
-三つ目の一覧は、同じ場所にʾĔlīshāmāʿと書いています（*歴代誌上* 3:6）。ところが[[Dawid|Dāwid]]には、同じ一覧の先のほうに、もうその名の息子がいるのです。始まりの似た二つの名を、書き写した人が取り違えたのかもしれません。それ以上のことは分かっていません。
+三つ目の一覧は、同じ場所にʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）と書いています（*歴代誌上* 3:6）。ところが[[Dawid|Dāwid]]（ダーウィㇳ゙）には、同じ一覧の先のほうに、もうその名の息子がいるのです。始まりの似た二つの名を、書き写した人が取り違えたのかもしれません。それ以上のことは分かっていません。
 
 ## あわせて読む
 
-家：父[[Dawid|Dāwid]]。
+家：父[[Dawid|Dāwid]]（ダーウィㇳ゙）。
 
-兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]、[[Kilʾav|Kilʾāv]]、[[ʾAvshalom|ʾAvshālōm]]、[[ʾAdoniyyah|ʾĂdoniyyāhū]]、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]、[[Yitreʿam|Yithřəʿām]]、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]、[[Shovav-fils-de-Dawid|Shōvāv]]、[[Natan-fils-de-Dawid|Nāthān]]、[[Shelomoh|Shəlomoh]]、[[Yivḥar|Yivḥāř]]、[[Nefeg-fils-de-Dawid|Nèfèg]]、ほか。
+兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）、[[Kilʾav|Kilʾāv]]（キㇽ゚アーヴ）、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（シェ˘ファㇳヤー）、[[Yitreʿam|Yithřəʿām]]（イィㇲ゚レ˘ʿアーㇺ）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（シャㇺムーァʿ）、[[Shovav-fils-de-Dawid|Shōvāv]]（ショーヴァーヴ）、[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、[[Yivḥar|Yivḥāř]]（イィヴʿハーㇽ）、[[Nefeg-fils-de-Dawid|Nèfèg]]（ネフェㇰ゙）、ほか。
 
 ## どうして分かるのか
 

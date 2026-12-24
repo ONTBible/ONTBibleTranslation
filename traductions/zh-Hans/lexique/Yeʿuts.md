@@ -1,4 +1,4 @@
-# Yəʿūts
+# Yəʿūts（耶伍¯茨）
 
 ## 读音
 
@@ -9,19 +9,19 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *ts*：一口气发出来，像拼音的 z（“杂”）。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəʿūts* / יְעוּץ）。这个名字也许来自一个动词，意思是“商议”。
+（*Yəʿūts* / יְעוּץ）（耶伍¯茨）。这个名字也许来自一个动词，意思是“商议”。
 
 ## 第五个儿子
 
-[[Ḥodesh|Ḥodèsh]] 有七个儿子。四个写在一节里，三个写在下一节。Yəʿūts 是第二行的开头（*历代志上* 8:10）。这一行这样结束：“*这些是他的儿子，都是家族的首领*”。所以七个人各自都管着一家，有自己的孩子和手下的人。他父亲 [[Shaḥarayim|Shaḥăřayim]] 属于 [[Binyamin|Binyāmin]] 支派，住在 [[Moʾav|Mōʾāv]] 地。
+[[Ḥodesh|Ḥodèsh]]（豁戴什）有七个儿子。四个写在一节里，三个写在下一节。Yəʿūts（耶伍¯茨）是第二行的开头（*历代志上* 8:10）。这一行这样结束：“*这些是他的儿子，都是家族的首领*”。所以七个人各自都管着一家，有自己的孩子和手下的人。他父亲 [[Shaḥarayim|Shaḥăřayim]]（沙海˘喇易姆）属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派，住在 [[Moʾav|Mōʾāv]]（摩¯阿¯弗）地。
 
 ## 另见
 
-父母：父亲 [[Shaḥarayim|Shaḥăřayim]]，母亲 [[Ḥodesh|Ḥodèsh]]。
+父母：父亲 [[Shaḥarayim|Shaḥăřayim]]（沙海˘喇易姆），母亲 [[Ḥodesh|Ḥodèsh]]（豁戴什）。
 
-兄弟：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]、[[Tsivyaʾ|Tsivyāʾ]]、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]、[[Malkam|Malkām]]、[[Sakheyah|Sākhəyāh]]、[[Mirmah|Miřmāh]]、[[ʾAvituv|ʾĂvītūv]] 和 [[ʾElpaʿal|ʾÈlpaʿal]]。
+兄弟：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]（约¯瓦¯弗）、[[Tsivyaʾ|Tsivyāʾ]]（齐弗雅¯′）、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]（梅沙¯′）、[[Malkam|Malkām]]（玛勒卡¯姆）、[[Sakheyah|Sākhəyāh]]（萨¯活雅¯°）、[[Mirmah|Miřmāh]]（米尔玛¯°）、[[ʾAvituv|ʾĂvītūv]]（阿˘维¯图¯弗）和 [[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）。
 
 ## 我们从哪里知道
 

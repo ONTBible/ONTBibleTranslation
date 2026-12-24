@@ -1,4 +1,4 @@
-# Shamshəřay
+# Shamshəřay（シャㇺシェ˘ラィ）
 
 ## 発音
 
@@ -9,19 +9,19 @@
 - *she*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shamshəřay* / שַׁמְשְׁרַי)。この名の意味は、よく分かっていません。始まりが、「太陽」を言う*shèmèsh*に似ています。
+(*Shamshəřay* / שַׁמְשְׁרַי)（シャㇺシェ˘ラィ）。この名の意味は、よく分かっていません。始まりが、「太陽」を言う*shèmèsh*に似ています。
 
 ## 六人兄弟の最初の人
 
-一覧のこの部分の最後の家族は、[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]の家族です。息子は六人で、Shamshəřayがその先頭です（*歴代誌上* 8:26）。次の人は[[Sheḥaryah|Shəḥařyāh]]といい、夜明けを思わせる名です。ですから、この二人は光にちなんだ名をもらったのかもしれません。けれども、それは推測にとどまります。
+一覧のこの部分の最後の家族は、[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）の家族です。息子は六人で、Shamshəřay（シャㇺシェ˘ラィ）がその先頭です（*歴代誌上* 8:26）。次の人は[[Sheḥaryah|Shəḥařyāh]]（シェ˘ʿハㇽヤー）といい、夜明けを思わせる名です。ですから、この二人は光にちなんだ名をもらったのかもしれません。けれども、それは推測にとどまります。
 
 ## あわせて読む
 
-家：父[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]。
+家：父[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）。
 
-兄弟：[[Sheḥaryah|Shəḥařyāh]]、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]、[[Yaʿareshyah|Yaʿăřèshyāh]]、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]。
+兄弟：[[Sheḥaryah|Shəḥařyāh]]（シェ˘ʿハㇽヤー）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]（ʿア˘サ゚ㇽ゚ヤー）、[[Yaʿareshyah|Yaʿăřèshyāh]]（ヤʿア˘レㇱヤー）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（エーリ゚ッヤー）、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）。
 
 ## どうして分かるのか
 

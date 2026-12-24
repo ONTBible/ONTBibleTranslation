@@ -1,4 +1,4 @@
-# Miřyām，Mèřèd 家族的孩子
+# Miřyām（米尔雅¯姆），Mèřèd（麦咧德）家族的孩子
 
 ## 读音
 
@@ -7,33 +7,33 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Miřyām* / מִרְיָם）。我们不知道这个名字是什么意思。
+（*Miřyām* / מִרְיָם）（米尔雅¯姆）。我们不知道这个名字是什么意思。
 
 ## 是女儿，还是儿子？
 
-[[Mosheh|Moshèh]] 的[[Miryam-sœur-de-Mosheh|姐妹]]也叫 [[Miryam-sœur-de-Mosheh|Miřyām]]。过了海以后，拿起手鼓、带着妇女们跳舞的就是她（*出埃及记* 15:20）。
+[[Mosheh|Moshèh]]（摩榭°）的[[Miryam-sœur-de-Mosheh|姐妹]]也叫 [[Miryam-sœur-de-Mosheh|Miřyām]]（米尔雅¯姆）。过了海以后，拿起手鼓、带着妇女们跳舞的就是她（*出埃及记* 15:20）。
 
-另一个 Miřyām，只占了短短几个字：“*她怀孕，生了 Miřyām、[[Shammay-fils-de-Mered|Shammay]] 和 [[Yishbaḥ]]*”（*历代志上* 4:17）。母亲大概是 [[Bityah|Bithyāh]]，父亲大概是 [[Mered|Mèřèd]]。这个名字让人想到女孩。但是名单没有说明，有些人认为是个男孩。
+另一个 Miřyām（米尔雅¯姆），只占了短短几个字：“*她怀孕，生了 Miřyām（米尔雅¯姆）、[[Shammay-fils-de-Mered|Shammay]]（沙姆玛伊）和 [[Yishbaḥ]]*（易什巴合）”（*历代志上* 4:17）。母亲大概是 [[Bityah|Bithyāh]]（比思雅¯°），父亲大概是 [[Mered|Mèřèd]]（麦咧德）。这个名字让人想到女孩。但是名单没有说明，有些人认为是个男孩。
 
 ## 另见
 
-父母：父亲 [[Mered|Mèřèd]]，母亲 [[Bityah|Bithyāh]]。
+父母：父亲 [[Mered|Mèřèd]]（麦咧德），母亲 [[Bityah|Bithyāh]]（比思雅¯°）。
 
-兄弟：[[Shammay-fils-de-Mered|Shammay]]、[[Yishbaḥ]]、[[Yered-pere-de-Gedor|Yèřèd]]、[[Ḥever-pere-de-Sokho|Ḥèvèř]] 和 [[Yequtiʾel|Yəqūthīʾél]]。
+兄弟：[[Shammay-fils-de-Mered|Shammay]]（沙姆玛伊）、[[Yishbaḥ]]（易什巴合）、[[Yered-pere-de-Gedor|Yèřèd]]（业咧德）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（鹤苇尔）和 [[Yequtiʾel|Yəqūthīʾél]]（耶窟¯锡¯埃勒）。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[Miryam-de-Beit-Anyah|Béth-ʿAnyāh 的 Miřyām]]
-- [[Miryam-de-Migdal|Migdāl 的 Miřyām]]
-- [[Miryam-de-Rome|Rōmē 的 Miřyām]]
-- [[Miryam-mere-de-Markos|Miřyām，Markos 的母亲]]
-- [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām，Yaʿăqov 和 Yōsé 的母亲]]
-- [[Miryam-mère-de-Yeshuaʿ|Miřyām，Yéshūaʿ 的母亲]]
-- [[Miryam-sœur-de-Mosheh|Miřyām，Moshèh 的姐妹]]
+- [[Miryam-de-Beit-Anyah|Béth-ʿAnyāh（贝思-亚恩雅¯°）的 Miřyām（米尔雅¯姆）]]
+- [[Miryam-de-Migdal|Migdāl（米格达¯勒）的 Miřyām（米尔雅¯姆）]]
+- [[Miryam-de-Rome|Rōmē（喽¯梅¯）的 Miřyām（米尔雅¯姆）]]
+- [[Miryam-mere-de-Markos|Miřyām（米尔雅¯姆），Markos（玛洱科斯）的母亲]]
+- [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām（米尔雅¯姆），Yaʿăqov（雅亚˘廓弗）和 Yōsé（约¯塞）的母亲]]
+- [[Miryam-mère-de-Yeshuaʿ|Miřyām（米尔雅¯姆），Yéshūaʿ（叶舒¯娅鄂）的母亲]]
+- [[Miryam-sœur-de-Mosheh|Miřyām（米尔雅¯姆），Moshèh（摩榭°）的姐妹]]
 
 ## 我们从哪里知道
 

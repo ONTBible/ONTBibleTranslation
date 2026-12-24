@@ -1,4 +1,4 @@
-# GālīlのYəhūdāh
+# Gālīl（ガーリ゚ーㇽ゚）のYəhūdāh（イェ˘フーダー）
 
 ## 発音
 
@@ -8,31 +8,31 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας)。ギリシア語の本文は、ヘブライ語の名Yəhūdāhをギリシア語風に書いています。もとは[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]の息子の一人の名です。母はこの名をこう説明していました。「*今度は、わたしは**YHWH**をほめたたえる*」（*創世記* 29:35）。
+(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας)（イェ˘フーダー）。ギリシア語の本文は、ヘブライ語の名Yəhūdāh（イェ˘フーダー）をギリシア語風に書いています。もとは[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の息子の一人の名です。母はこの名をこう説明していました。「*今度は、わたしは**YHWH**をほめたたえる*」（*創世記* 29:35）。
 
 ## 人口調査の頃
 
-ローマ人が、この地に住む人々を数えます。そのとき、[[Galil|Gālīl]]の人Yəhūdāhが立ち上がり、人々を後に従わせます（*使徒言行録* 5:37）。
+ローマ人が、この地に住む人々を数えます。そのとき、[[Galil|Gālīl]]（ガーリ゚ーㇽ゚）の人Yəhūdāh（イェ˘フーダー）が立ち上がり、人々を後に従わせます（*使徒言行録* 5:37）。
 
-[[Yerushalayim|Yəřūshālayim]]の大きな議会の前でこれを語るのは、*tōřāh*の教師[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]]です。一つ目の例、[[Teudas|Theudas]]に続けて、この人を挙げます。Yəhūdāhも滅び、彼に従っていた者はみな散らされました。どのように死んだのか、本文は語っていません。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の大きな議会の前でこれを語るのは、*tōřāh*（トーラー）の教師[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]]（ガㇺリ゚ーエーㇽ゚）です。一つ目の例、[[Teudas|Theudas]]（セ゚ウダㇲ′）に続けて、この人を挙げます。Yəhūdāh（イェ˘フーダー）も滅び、彼に従っていた者はみな散らされました。どのように死んだのか、本文は語っていません。
 
 ## 同じ名の人
 
 ほかに11人がこの名を持っています。
 
-- [[Yehudah-de-la-rue-Droite|「まっすぐ」という通りのYəhūdāh]]
-- [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]
-- [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh、よその国の女性をめとったLéwī]]
-- [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh、城壁の最初の行列にいた人]]
-- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh、Yaʿăqovの息子]]
-- [[Yehudah-fils-de-Yosef|Yəhūdāh、Yōséfの息子]]
-- [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh、Yéshūaʿの兄弟]]
-- [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh、Yaʿăqovの息子であるshālīaḥ]]
-- [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh、城壁の祝いの奏者]]
-- [[Yehudah-second-sur-la-ville|Yəhūdāh、町の第二の長]]
-- [[Yehudah-surnomme-Barsabbas|Yəhūdāh、またの名はBarsabbas]]
+- [[Yehudah-de-la-rue-Droite|「まっすぐ」という通りのYəhūdāh（イェ˘フーダー）]]
+- [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]（イェ˘フーダー・イーㇱ＝ʿケ˘リッヨーㇲ゚）
+- [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh（イェ˘フーダー）、よその国の女性をめとったLéwī（レ゚ーウィー）]]
+- [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh（イェ˘フーダー）、城壁の最初の行列にいた人]]
+- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh（イェ˘フーダー）、Yaʿăqov（ヤʿア˘ʿコヴ）の息子]]
+- [[Yehudah-fils-de-Yosef|Yəhūdāh（イェ˘フーダー）、Yōséf（ヨーセーㇷ）の息子]]
+- [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh（イェ˘フーダー）、Yéshūaʿ（イェーシューァʿ）の兄弟]]
+- [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh（イェ˘フーダー）、Yaʿăqov（ヤʿア˘ʿコヴ）の息子であるshālīaḥ（シャーリ゚ーァʿㇵ）]]
+- [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh（イェ˘フーダー）、城壁の祝いの奏者]]
+- [[Yehudah-second-sur-la-ville|Yəhūdāh（イェ˘フーダー）、町の第二の長]]
+- [[Yehudah-surnomme-Barsabbas|Yəhūdāh（イェ˘フーダー）、またの名はBarsabbas（バㇽサッバㇲ′）]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# ʿUzzīʾél，Yədūthūn 的后代
+# ʿUzzīʾél（伍兹济¯埃勒），Yədūthūn（耶杜¯素¯恩）的后代
 
 ## 读音
 
@@ -9,29 +9,29 @@
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 - *zz*：在这个字母上停留片刻；z 是浊音，像英语 zoo 的 z。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿUzzīʾél* / עֻזִּיאֵל）的意思是“我的力量是 **ʾÉl**”。**ʾÉl** 是上帝的一个名字。
+（*ʿUzzīʾél* / עֻזִּיאֵל）（伍兹济¯埃勒）的意思是“我的力量是 **ʾÉl**（埃勒）”。**ʾÉl**（埃勒）是上帝的一个名字。
 
 ## 第十四个名字
 
-名单到他为止。ʿUzzīʾél 是 [[Yedutun|Yədūthūn]] 的后代，[[Yedutun|Yədūthūn]] 是 [[Dawid|Dāwid]] 时代的一位乐长（*历代志下* 29:14）。这十四个人不是单独干活的：每个人都先去召集自己的弟兄（*历代志下* 29:15）。他们还把 [[ʾAḥaz|ʾĀḥāz]] 扔掉的器具拿回来，修整好，放在 **YHWH** 的祭坛前（*历代志下* 29:19）。
+名单到他为止。ʿUzzīʾél（伍兹济¯埃勒）是 [[Yedutun|Yədūthūn]]（耶杜¯素¯恩）的后代，[[Yedutun|Yədūthūn]]（耶杜¯素¯恩）是 [[Dawid|Dāwid]]（达¯威德）时代的一位乐长（*历代志下* 29:14）。这十四个人不是单独干活的：每个人都先去召集自己的弟兄（*历代志下* 29:15）。他们还把 [[ʾAḥaz|ʾĀḥāz]]（阿¯海¯兹）扔掉的器具拿回来，修整好，放在 **YHWH** 的祭坛前（*历代志下* 29:19）。
 
 ## 另见
 
-家人：父亲 [[Yedutun|Yədūthūn]]。
+家人：父亲 [[Yedutun|Yədūthūn]]（耶杜¯素¯恩）。
 
-兄弟：[[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh]]。
+兄弟：[[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh]]（舍玛鄂雅¯°）。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél，Bèlaʿ 的儿子]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél，Hémān 的儿子]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél，Qəhāth 的儿子]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél，Yishʿī 的儿子]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél，Ḥařhăyāh 的儿子]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél（伍兹济¯埃勒），Bèlaʿ（别拉鄂）的儿子]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél（伍兹济¯埃勒），Hémān（亥玛¯恩）的儿子]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél（伍兹济¯埃勒），Qəhāth（客哈¯思）的儿子]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél（伍兹济¯埃勒），Yishʿī（易什依¯）的儿子]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél（伍兹济¯埃勒），Ḥařhăyāh（海尔哈˘雅¯°）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Yəʿīʾél，Řəʾūvén 支派里的首领
+# Yəʿīʾél（耶依¯埃勒），Řəʾūvén（叻乌¯韦恩）支派里的首领
 
 ## 读音
 
@@ -8,28 +8,28 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəʿīʾél* / יְעִיאֵל）。这个名字以 **ʾÉl**，上帝，结尾。前半部分是什么意思，我们不知道。
+（*Yəʿīʾél* / יְעִיאֵל）（耶依¯埃勒）。这个名字以 **ʾÉl**（埃勒），上帝，结尾。前半部分是什么意思，我们不知道。
 
 ## “首领”
 
-[[Beʾerah|Bəʾéřāh]] 被流放以后，文本接着说到“*他的兄弟，按他们的宗族*”：就是 [[Reʾuven|Řəʾūvén]] 支派的其他家族。他们都登记在册。第一个名字是 Yəʿīʾél，带着他的头衔：“*首领*”（*历代志上* 5:7）。
+[[Beʾerah|Bəʾéřāh]]（伯埃喇¯°）被流放以后，文本接着说到“*他的兄弟，按他们的宗族*”：就是 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）支派的其他家族。他们都登记在册。第一个名字是 Yəʿīʾél（耶依¯埃勒），带着他的头衔：“*首领*”（*历代志上* 5:7）。
 
-这里的“兄弟”是指亲族，同一个支派的人。Yəʿīʾél 掌权是在 [[Beʾerah|Bəʾéřāh]] 离开以前还是以后，文本没有说。
+这里的“兄弟”是指亲族，同一个支派的人。Yəʿīʾél（耶依¯埃勒）掌权是在 [[Beʾerah|Bəʾéřāh]]（伯埃喇¯°）离开以前还是以后，文本没有说。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām 家族的 Yəʿīʾél]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Nəvō 家族的 Yəʿīʾél]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél，Yoʾshiyyāhū 时期 Ləwiyyim 的首领]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél，ʾĔlītsāfān 的后代]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél，Mattanyāh 的儿子]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél，Ḥōthām 的儿子]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél，守门人，也是弹琴的人]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél，ʿUzziyyāhū 的文士]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām（阿˘多尼¯喀¯姆）家族的 Yəʿīʾél（耶依¯埃勒）]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|Nəvō（讷沃¯）家族的 Yəʿīʾél（耶依¯埃勒）]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél（耶依¯埃勒），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期 Ləwiyyim（乐威伊易姆）的首领]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél（耶依¯埃勒），ʾĔlītsāfān（艾˘利¯察¯法¯恩）的后代]]
+- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél（耶依¯埃勒），Mattanyāh（玛特塔恩雅¯°）的儿子]]
+- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél（耶依¯埃勒），Ḥōthām（豁¯撒¯姆）的儿子]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél（耶依¯埃勒），守门人，也是弹琴的人]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél（耶依¯埃勒），ʿUzziyyāhū（伍兹济伊雅¯胡¯）的文士]]
 
 ## 我们从哪里知道
 

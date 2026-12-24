@@ -1,4 +1,4 @@
-# Shabbəthay、外の仕事を受け持つ人
+# Shabbəthay（シャッベ˘サ゚ィ）、外の仕事を受け持つ人
 
 ## 発音
 
@@ -9,22 +9,22 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *bb*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shabbəthay* / שַׁבְּתַי)は、働くのをやめる日、*shabbāth*から来ています。
+(*Shabbəthay* / שַׁבְּתַי)（シャッベ˘サ゚ィ）は、働くのをやめる日、*shabbāth*から来ています。
 
 ## 仕事を受け持つ人
 
-休みの日の名を持つ人が、仕事を受け持っています。神の家のために、外で行われることのすべてです（*ネヘミヤ記* 11:16）。彼はそれを[[Yozavad-charge-des-travaux-du-dehors|Yōzāvād]]と分け合います。二人とも、[[Lewi|Léwī]]族の人々、[[Lewi|Ləwiyyim]]の長です。
+休みの日の名を持つ人が、仕事を受け持っています。神の家のために、外で行われることのすべてです（*ネヘミヤ記* 11:16）。彼はそれを[[Yozavad-charge-des-travaux-du-dehors|Yōzāvād]]（ヨーザーヴァーㇳ゙）と分け合います。二人とも、[[Lewi|Léwī]]（レ゚ーウィー）族の人々、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長です。
 
-やはり[[Lewi|Léwī]]の人である[[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]]が、よその国の女性との結婚について[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]が調べていたときに、口をはさんでいました（*エズラ記* 10:15）。同じ人かもしれません。
+やはり[[Lewi|Léwī]]（レ゚ーウィー）の人である[[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]]（シャッベ˘サ゚ィ）が、よその国の女性との結婚について[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）が調べていたときに、口をはさんでいました（*エズラ記* 10:15）。同じ人かもしれません。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay、結婚の件に関わった人]]
-- [[Shabbetay-qui-explique-la-torah|Shabbəthay、tōřāhを説き明かす人]]
+- [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay（シャッベ˘サ゚ィ）、結婚の件に関わった人]]
+- [[Shabbetay-qui-explique-la-torah|Shabbəthay（シャッベ˘サ゚ィ）、tōřāh（トーラー）を説き明かす人]]
 
 ## どうして分かるのか
 

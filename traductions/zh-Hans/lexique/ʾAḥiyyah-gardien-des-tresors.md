@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh，看守宝库的人
+# ʾĂḥiyyāh（阿˘希伊雅¯°），看守宝库的人
 
 ## 读音
 
@@ -9,26 +9,26 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂḥiyyāh* / אֲחִיָּה）的意思是“Yāh 的兄弟”。*Yāh* 是 **YHWH** 的简短形式。
+（*ʾĂḥiyyāh* / אֲחִיָּה）（阿˘希伊雅¯°）的意思是“Yāh 的兄弟”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 两种财宝
 
-写完守门人，书里接着写看守财宝的人。第一个提到的是 ʾĂḥiyyāh，[[Lewi|Léwī]] 族的人。他掌管上帝殿里的财宝，也掌管献给 **YHWH** 的物品（*历代志上* 26:20）。后面这一种，有一部分是打仗得来的，比如 [[Dawid|Dāwid]] 献上的战利品（*历代志上* 26:26-27）。这一节没有写他的父亲，也没有写他的城。
+写完守门人，书里接着写看守财宝的人。第一个提到的是 ʾĂḥiyyāh（阿˘希伊雅¯°），[[Lewi|Léwī]]（莱威¯）族的人。他掌管上帝殿里的财宝，也掌管献给 **YHWH** 的物品（*历代志上* 26:20）。后面这一种，有一部分是打仗得来的，比如 [[Dawid|Dāwid]]（达¯威德）献上的战利品（*历代志上* 26:26-27）。这一节没有写他的父亲，也没有写他的城。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[ʾAḥiyyah|Shiloh 的 ʾĂḥiyyāh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh，Nəḥèmyāh 时期的百姓首领]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh，ʾÉhūd 的儿子]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh，ʾĂḥitūv 的儿子]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh，Yəřaḥməʾél 的儿子]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh，Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh，Baʿshāʾ 的父亲]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh，Shəlomoh 的文士]]
+- [[ʾAḥiyyah|Shiloh（席罗°）的 ʾĂḥiyyāh（阿˘希伊雅¯°）]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh（阿˘希伊雅¯°），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh（阿˘希伊雅¯°），ʾÉhūd（埃胡¯德）的儿子]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh（阿˘希伊雅¯°），ʾĂḥitūv（阿˘希图¯弗）的儿子]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh（阿˘希伊雅¯°），Yəřaḥməʾél（耶喇合默埃勒）的儿子]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh（阿˘希伊雅¯°），Pəlonī（珀罗尼¯）]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh（阿˘希伊雅¯°），Baʿshāʾ（巴鄂沙¯′）的父亲]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh（阿˘希伊雅¯°），Shəlomoh（舍罗摩°）的文士]]
 
 ## 我们从哪里知道
 

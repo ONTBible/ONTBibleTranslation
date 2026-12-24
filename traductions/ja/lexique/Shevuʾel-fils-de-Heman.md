@@ -1,4 +1,4 @@
-# Shəvūʾél、Hémānの息子
+# Shəvūʾél（シェ˘ヴゥーエーㇽ゚）、Hémān（ヘーマーン）の息子
 
 ## 発音
 
@@ -10,25 +10,25 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəvūʾél* / שְׁבוּאֵל)：この名の意味は分かっていません。分かるのは、**ʾÉl**、神、が入っていることだけです。
+(*Shəvūʾél* / שְׁבוּאֵל)（シェ˘ヴゥーエーㇽ゚）：この名の意味は分かっていません。分かるのは、**ʾÉl**（エーㇽ゚）、神、が入っていることだけです。
 
 ## 二人の男、二つの書き方
 
-[[Heman-le-chanteur|Hémān]]の四番目の息子は、兄弟の一覧ではShəvūʾélという名です（*歴代誌上* 25:4）。それが、歌い手の十三番目の組では[[Shevuʾel-fils-de-Gereshom|Shūvāʾél]]になります（*歴代誌上* 25:20）。同じことが、もう一人の[[Lewi|Léwī]]の人にも起こります。[[Mosheh|Moshèh]]の子孫の[[Shevuʾel-fils-de-Gereshom|Shəvūʾél]]です。*歴代誌上* 23:16では一方の形で、24:20ではもう一方の形で書かれています。つまり、一つの名に二つの形があったのです。
+[[Heman-le-chanteur|Hémān]]（ヘーマーン）の四番目の息子は、兄弟の一覧ではShəvūʾél（シェ˘ヴゥーエーㇽ゚）という名です（*歴代誌上* 25:4）。それが、歌い手の十三番目の組では[[Shevuʾel-fils-de-Gereshom|Shūvāʾél]]（シューヴァーエーㇽ゚）になります（*歴代誌上* 25:20）。同じことが、もう一人の[[Lewi|Léwī]]（レ゚ーウィー）の人にも起こります。[[Mosheh|Moshèh]]（モシェ）の子孫の[[Shevuʾel-fils-de-Gereshom|Shəvūʾél]]（シェ˘ヴゥーエーㇽ゚）です。*歴代誌上* 23:16では一方の形で、24:20ではもう一方の形で書かれています。つまり、一つの名に二つの形があったのです。
 
 ## あわせて読む
 
-家：父[[Heman-le-chanteur|Hémān]]。
+家：父[[Heman-le-chanteur|Hémān]]（ヘーマーン）。
 
-兄弟：[[Buqqiyyahu|Buqqiyyāhū]]、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]、[[Yerimot-fils-de-Heman|Yəřīmōth]]、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]、[[Ḥanani-fils-de-Heman|Ḥănānī]]、[[ʾEliʾatah|ʾĔlīʾāthāh]]、[[Giddalti|Giddaltī]]、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]、[[Yoshbeqashah|Yoshbəqāshāh]]、[[Malloti|Mallōthī]]、[[Hotir|Hōthīř]]、ほか。
+兄弟：[[Buqqiyyahu|Buqqiyyāhū]]（ブッʿキッヤーフー）、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]（マッタンヤーフー）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（ʿハ˘ナーニー）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（エ˘リ゚ーアーサ゚ー）、[[Giddalti|Giddaltī]]（ギッダㇽ゚ティー）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（ロマㇺティー・ʿエゼㇽ）、[[Yoshbeqashah|Yoshbəqāshāh]]（ヨㇱベ˘ʿカーシャー）、[[Malloti|Mallōthī]]（マッロ゚ース゚ィー）、[[Hotir|Hōthīř]]（ホース゚ィーㇽ）、ほか。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Shevuʾel-fils-de-Gereshom|Shəvūʾél、Géřəshomの息子]]
+- [[Shevuʾel-fils-de-Gereshom|Shəvūʾél（シェ˘ヴゥーエーㇽ゚）、Géřəshom（ゲーレ˘ショㇺ）の息子]]
 
 ## どうして分かるのか
 

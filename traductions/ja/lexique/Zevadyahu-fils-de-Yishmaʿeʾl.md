@@ -1,4 +1,4 @@
-# Zəvadyāhū、Yishmāʿéʾlの息子
+# Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の息子
 
 ## 発音
 
@@ -9,26 +9,26 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zəvadyāhū* / זְבַדְיָהוּ)は「**YHWH**は与えた」という意味です。
+(*Zəvadyāhū* / זְבַדְיָהוּ)（ゼ˘ヴァㇳ゙ヤーフー）は「**YHWH**は与えた」という意味です。
 
-## mèlèkhの事のために
+## mèlèkh（メレ゚ッㇸ）の事のために
 
-Zəvadyāhūは、[[Yehudah|Yəhūdāh]]の家の長です。[[Yehoshafat|Yəhōshāfāt]]が[[Yerushalayim|Yəřūshālayim]]に裁きの場を開くとき、仕事を二人の男に分けます。**YHWH**にかかわることは、**kohén**の長[[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]]が受け持ちます。Zəvadyāhūが受け持つのは「*およそ**mèlèkh**の**dāvāř**であるもの*」（*歴代誌下* 19:11）、つまり王国の事です。
+Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の家の長です。[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に裁きの場を開くとき、仕事を二人の男に分けます。**YHWH**にかかわることは、**kohén**（コヘーン）の長[[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]]（ア˘マㇽヤーフー）が受け持ちます。Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）が受け持つのは「*およそ**mèlèkh**（メレ゚ッㇸ）の**dāvāř**（ダーヴァーㇽ）であるもの*」（*歴代誌下* 19:11）、つまり王国の事です。
 
-[[Lewi|Ləwiyyim]]が役人として彼らを助けます。**mèlèkh**は、すべての裁く人にあらかじめ言っておきました。**YHWH**は、不正も、えこひいきも、裁きを買うための贈り物も受け入れない、と（*歴代誌下* 19:7）。
+[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）が役人として彼らを助けます。**mèlèkh**（メレ゚ッㇸ）は、すべての裁く人にあらかじめ言っておきました。**YHWH**は、不正も、えこひいきも、裁きを買うための贈り物も受け入れない、と（*歴代誌下* 19:7）。
 
 ## あわせて読む
 
-家：父[[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl]]。
+家：父[[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|Zəvadyāhū、Yəhōshāfātに遣わされたLéwī]]
-- [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū、Məshèlèmyāhūの息子]]
+- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）]]
+- [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
 
 ## どうして分かるのか
 

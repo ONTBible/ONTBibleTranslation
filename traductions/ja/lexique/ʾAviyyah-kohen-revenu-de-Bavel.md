@@ -1,4 +1,4 @@
-# ʾĂviyyāh、Bāvèlから帰ったkohén
+# ʾĂviyyāh（ア˘ヴィッヤー）、Bāvèl（バーヴェㇽ゚）から帰ったkohén（コヘーン）
 
 ## 発音
 
@@ -9,30 +9,30 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂviyyāh* / אֲבִיָּה)は「Yāhはわたしの父だ」という意味です。Yāhは**YHWH**の短い形です。
+(*ʾĂviyyāh* / אֲבִיָּה)（ア˘ヴィッヤー）は「Yāhはわたしの父だ」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 長く続く家族
 
-[[Dawid|Dāwid]]の下で、**kohănīm**は二十四の組に分けられ、かわるがわる務めました。八番目の組は、[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]]という人の名で呼ばれました（*歴代誌上* 24:10）。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）の下で、**kohănīm**（コハ˘ニーㇺ）は二十四の組に分けられ、かわるがわる務めました。八番目の組は、[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]]（ア˘ヴィッヤー）という人の名で呼ばれました（*歴代誌上* 24:10）。
 
-数百年後、最初の帰還で[[Bavel|Bāvèl]]から上って来た**kohănīm**の長たちの中に、一人のʾĂviyyāhがいます。十二番目です（*ネヘミヤ記* 12:4）。先の人の子孫なのかどうか、本文は語っていません。彼の後は、[[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]が家族を率います（*ネヘミヤ記* 12:17）。
+数百年後、最初の帰還で[[Bavel|Bāvèl]]（バーヴェㇽ゚）から上って来た**kohănīm**（コハ˘ニーㇺ）の長たちの中に、一人のʾĂviyyāh（ア˘ヴィッヤー）がいます。十二番目です（*ネヘミヤ記* 12:4）。先の人の子孫なのかどうか、本文は語っていません。彼の後は、[[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]（ズィッㇶリー）が家族を率います（*ネヘミヤ記* 12:17）。
 
 ## 民の誓約の上に
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の時代、民が自分たちの約束を書いた文書に、一人のʾĂviyyāhが印を押します。[[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]]と[[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]]のあいだです（*ネヘミヤ記* 10:8 (10:7)）。帰還の一覧でも、[[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]]は彼のすぐ後にいました。つまり家族の順はあまり動いていません。人のほうは、おそらく入れかわっているのですが。
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代、民が自分たちの約束を書いた文書に、一人のʾĂviyyāh（ア˘ヴィッヤー）が印を押します。[[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]]（メ˘シュッラ゚ーㇺ）と[[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]]（ミッヤーミン）のあいだです（*ネヘミヤ記* 10:8 (10:7)）。帰還の一覧でも、[[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]]（ミッヤーミン）は彼のすぐ後にいました。つまり家族の順はあまり動いていません。人のほうは、おそらく入れかわっているのですが。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh、Ḥètsřōnの妻]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh、Bèkhèřの息子]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh、Shəmūʾélの息子]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh、Yāřovʿāmの息子]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh、Řəḥavʿāmの息子]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh、第八の組のkohén]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh（ア˘ヴィッヤー）、Ḥètsřōn（ʿヘツローン）の妻]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh（ア˘ヴィッヤー）、Bèkhèř（ベッヘㇽ）の息子]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh（ア˘ヴィッヤー）、Shəmūʾél（シェ˘ムーエーㇽ゚）の息子]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh（ア˘ヴィッヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh（ア˘ヴィッヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh（ア˘ヴィッヤー）、第八の組のkohén（コヘーン）]]
 
 ## どうして分かるのか
 

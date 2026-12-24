@@ -1,4 +1,4 @@
-# Bèřèkhyāh，Zəřubbāvèl 的儿子
+# Bèřèkhyāh（别咧赫雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的儿子
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Bèřèkhyāh* / בֶּרֶכְיָה）。这个名字的意思是“Yāh 祝福”。*Yāh* 是 **YHWH** 的简短形式。
+（*Bèřèkhyāh* / בֶּרֶכְיָה）（别咧赫雅¯°）。这个名字的意思是“Yāh 祝福”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 五个人的正中间
 
-[[Zerubbavel|Zəřubbāvèl]] 的孩子分成两组写。先是两个儿子和他们的姐妹。然后是另外五个名字，单独数：“*五个*”，这一节末尾这样说（*历代志上* 3:20）。Bèřèkhyāh 是这五个里的第三个。为什么把他们分开，文本没有说。他们也许是另一个母亲生的。同一时期还有另一个 [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]]，**nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] 的父亲（*撒迦利亚书* 1:1）。
+[[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）的孩子分成两组写。先是两个儿子和他们的姐妹。然后是另外五个名字，单独数：“*五个*”，这一节末尾这样说（*历代志上* 3:20）。Bèřèkhyāh（别咧赫雅¯°）是这五个里的第三个。为什么把他们分开，文本没有说。他们也许是另一个母亲生的。同一时期还有另一个 [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]]（别咧赫雅¯°），**nāvīʾ**（纳¯维¯′） [[Zekharyah-le-naviʾ|Zəkhařyāh]]（泽桦尔雅¯°）的父亲（*撒迦利亚书* 1:1）。
 
 ## 另见
 
-家人：父亲 [[Zerubbavel|Zəřubbāvèl]]。
+家人：父亲 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）。
 
-兄弟姐妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]、[[Ḥashuvah|Ḥăshuvāh]]、[[ʾOhel|ʾOhèl]]、[[Ḥasadyah|Ḥăsadyāh]]、[[Yushav-Ḥesed|Yūshav Ḥèsèd]] 和 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]。
+兄弟姐妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（默舒勒拉¯姆）、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（舍罗米¯思）、[[Ḥashuvah|Ḥăshuvāh]]（海˘舒瓦¯°）、[[ʾOhel|ʾOhèl]]（奥禾勒）、[[Ḥasadyah|Ḥăsadyāh]]（海˘萨德雅¯°）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（尤¯沙弗·鹤赛德）和 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（阿˘维¯胡¯德）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh，ʾĀsāʾ 的儿子]]
-- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh，Məshézavʾél 的儿子]]
-- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh，ʿIddōʾ 的儿子]]
+- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh（别咧赫雅¯°），ʾĀsāʾ（阿¯萨¯′）的儿子]]
+- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh（别咧赫雅¯°），Məshézavʾél（默谢扎弗埃勒）的儿子]]
+- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh（别咧赫雅¯°），ʿIddōʾ（依德多¯′）的儿子]]
 
 ## 我们从哪里知道
 

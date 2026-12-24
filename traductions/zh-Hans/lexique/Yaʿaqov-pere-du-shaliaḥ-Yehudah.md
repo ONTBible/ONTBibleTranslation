@@ -1,4 +1,4 @@
-# Yaʿăqov，shālīaḥ Yəhūdāh 的父亲
+# Yaʿăqov（雅亚˘廓弗），shālīaḥ Yəhūdāh（沙¯利¯娅合·耶胡¯达¯°）的父亲
 
 ## 读音
 
@@ -8,28 +8,28 @@
 - *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yaʿăqov* / יַעֲקֹב | *Iakōbos* / Ἰάκωβος）。这是一个希伯来名字，配上了希腊文的词尾。*创世记*把它和脚跟连在一起：第一个 Yaʿăqov 出生时，手抓着哥哥的脚跟（*创世记* 25:26）。
+（*Yaʿăqov* / יַעֲקֹב | *Iakōbos* / Ἰάκωβος）（雅亚˘廓弗）。这是一个希伯来名字，配上了希腊文的词尾。*创世记*把它和脚跟连在一起：第一个 Yaʿăqov（雅亚˘廓弗）出生时，手抓着哥哥的脚跟（*创世记* 25:26）。
 
 ## 加一个名字，免得弄混
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 选出的十二个人里，有两个叫 Yəhūdāh。其中一个后来把他交了出去。为了不让人把两人弄混，*路加福音*写到另一个时说：“[[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]]*，Yaʿăqov 的*”（*路加福音* 6:16；*使徒行传* 1:13）。
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）选出的十二个人里，有两个叫 Yəhūdāh（耶胡¯达¯°）。其中一个后来把他交了出去。为了不让人把两人弄混，*路加福音*写到另一个时说：“[[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）*，Yaʿăqov（雅亚˘廓弗）的*”（*路加福音* 6:16；*使徒行传* 1:13）。
 
-这个 Yaʿăqov 的用处就只有这一样。希腊文只说“Yaʿăqov 的”，通常的意思是“Yaʿăqov 的儿子”。也有人理解成“Yaʿăqov 的兄弟”，但这种用法比较少。关于这个人，文本再没有说别的。
+这个 Yaʿăqov（雅亚˘廓弗）的用处就只有这一样。希腊文只说“Yaʿăqov（雅亚˘廓弗）的”，通常的意思是“Yaʿăqov（雅亚˘廓弗）的儿子”。也有人理解成“Yaʿăqov（雅亚˘廓弗）的兄弟”，但这种用法比较少。关于这个人，文本再没有说别的。
 
 ## 另见
 
-儿子：[[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]]。
+儿子：[[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Yaʿaqov-fils-de-Mattan|Yaʿăqov，Mattān 的儿子]]
-- [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov，Zavday 的儿子]]
-- [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov，Ḥalfay 的儿子]]
-- [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov，Yéshūaʿ 的兄弟]]
+- [[Yaʿaqov-fils-de-Mattan|Yaʿăqov（雅亚˘廓弗），Mattān（玛特塔¯恩）的儿子]]
+- [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov（雅亚˘廓弗），Zavday（扎弗达伊）的儿子]]
+- [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov（雅亚˘廓弗），Ḥalfay（海勒法伊）的儿子]]
+- [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov（雅亚˘廓弗），Yéshūaʿ（叶舒¯娅鄂）的兄弟]]
 
 ## 我们从哪里知道
 

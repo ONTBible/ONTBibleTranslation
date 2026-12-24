@@ -1,4 +1,4 @@
-# ʿOvadyāh、誓約に印を押したkohén
+# ʿOvadyāh（ʿオヴァㇳ゙ヤー）、誓約に印を押したkohén（コヘーン）
 
 ## 発音
 
@@ -8,28 +8,28 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿOvadyāh* / עֹבַדְיָה)は「Yāhに仕える者」という意味です。Yāhは**YHWH**の短い形です。
+(*ʿOvadyāh* / עֹבַדְיָה)（ʿオヴァㇳ゙ヤー）は「Yāhに仕える者」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 火のための薪
 
-ʿOvadyāhは、民の誓約に印を押す二十一人の**kohănīm**の、十二番目です。[[Meremot-fils-d-ʾUriyyah|Məřémōth]]の次に来ます（*ネヘミヤ記* 10:6 (10:5)）。
+ʿOvadyāh（ʿオヴァㇳ゙ヤー）は、民の誓約に印を押す二十一人の**kohănīm**（コハ˘ニーㇺ）の、十二番目です。[[Meremot-fils-d-ʾUriyyah|Məřémōth]]（メ˘レーモーㇲ゚）の次に来ます（*ネヘミヤ記* 10:6 (10:5)）。
 
-約束の一つは、**kohănīm**に深くかかわっています。祭壇の火のために、一年じゅう薪が要るのです。そこで、**kohănīm**と[[Lewi|Ləwiyyim]]と民の間でくじを引き、誰がいつ薪を持って来るかを決めます（*ネヘミヤ記* 10:35 (10:34)）。このʿOvadyāhについて、聖書はほかに何も語っていません。
+約束の一つは、**kohănīm**（コハ˘ニーㇺ）に深くかかわっています。祭壇の火のために、一年じゅう薪が要るのです。そこで、**kohănīm**（コハ˘ニーㇺ）と[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）と民の間でくじを引き、誰がいつ薪を持って来るかを決めます（*ネヘミヤ記* 10:35 (10:34)）。このʿOvadyāh（ʿオヴァㇳ゙ヤー）について、聖書はほかに何も語っていません。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh、Yəhōshāfātの時代の長]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh、Zəřubbāvèlの子孫]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh、Gādの長たちの二番目]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh、ʾĀtsélの息子]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh、Shəmaʿyāhの息子]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh、Yizřaḥyāhの息子]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh、Yəḥīʾélの息子]]
-- [[ʿOvadyah|ʿOvadyāh、nāvīʾ]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Gād（ガーㇳ゙）の長たちの二番目]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、ʾĀtsél（アーツェーㇽ゚）の息子]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）の息子]]
+- [[ʿOvadyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、nāvīʾ（ナーヴィーʾ）]]
 
 ## どうして分かるのか
 

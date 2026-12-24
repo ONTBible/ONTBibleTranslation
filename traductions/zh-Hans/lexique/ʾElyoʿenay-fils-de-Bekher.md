@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay，Bèkhèř 的儿子
+# ʾÈlyōʿénay（艾勒约¯蔼纳伊），Bèkhèř（别淮尔）的儿子
 
 ## 读音
 
@@ -7,31 +7,31 @@
 - *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי）的意思是“我的眼睛望着 **YHWH**”。
+（*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי）（艾勒约¯蔼纳伊）的意思是“我的眼睛望着 **YHWH**”。
 
 ## 名字里的目光
 
-ʾÈlyōʿénay 是 [[Bekher-fils-de-Binyamin|Bèkhèř]] 的第四个儿子，属于 [[Binyamin|Binyāmin]] 支派（*历代志上* 7:8）。他的名字是一句完整的短话：里面听得见 *ʿénay*，“我的眼睛”。诗篇用同样的词说同样的话：“*我的眼睛时时望着 **YHWH***”（*诗篇* 25:15）。
+ʾÈlyōʿénay（艾勒约¯蔼纳伊）是 [[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）的第四个儿子，属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派（*历代志上* 7:8）。他的名字是一句完整的短话：里面听得见 *ʿénay*，“我的眼睛”。诗篇用同样的词说同样的话：“*我的眼睛时时望着 **YHWH***”（*诗篇* 25:15）。
 
-还有五个人叫这个名字。他们大多生活在很久以后，在从 [[Bavel|Bāvèl]] 归来的前后。
+还有五个人叫这个名字。他们大多生活在很久以后，在从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的前后。
 
 ## 另见
 
-家人：父亲 [[Bekher-fils-de-Binyamin|Bèkhèř]]。
+家人：父亲 [[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）。
 
-兄弟：[[Zemirah|Zəmīřāh]]、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]、[[ʿOmri-fils-de-Bekher|ʿOmřī]]、[[Yeremot-fils-de-Bekher|Yəřémōth]]、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] 和 [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]。
+兄弟：[[Zemirah|Zəmīřāh]]（泽米¯喇¯°）、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（约¯亚¯什）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（俄姆哩¯）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（耶嘞摩¯思）、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]（阿˘维伊雅¯°）、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]（亚˘纳¯梭¯思）和 [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（亚¯列麦思）。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|Zattūʾ 家族的 ʾÈlyōʿénay]]
-- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|Shimʿōn 支派的 ʾÈlyōʿénay]]
-- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay，Nəʿařyāh 的儿子]]
-- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay，庆典上的吹号人]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay，Pashḥūř 家族的 kohén]]
+- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|Zattūʾ（扎特图¯′）家族的 ʾÈlyōʿénay（艾勒约¯蔼纳伊）]]
+- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|Shimʿōn（席姆俄¯恩）支派的 ʾÈlyōʿénay（艾勒约¯蔼纳伊）]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay（艾勒约¯蔼纳伊），Nəʿařyāh（讷亚尔雅¯°）的儿子]]
+- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay（艾勒约¯蔼纳伊），庆典上的吹号人]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay（艾勒约¯蔼纳伊），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

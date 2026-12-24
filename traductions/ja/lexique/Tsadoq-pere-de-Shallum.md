@@ -1,4 +1,4 @@
-# Tsādōq、Shallūmの父
+# Tsādōq（ツァードーʿㇰ）、Shallūm（シャッル゚ーㇺ）の父
 
 ## 発音
 
@@ -7,39 +7,39 @@
 - *ts*：「ツ」の最初の音。一息で出します。
 - *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Tsādōq* / צָדוֹק)。この名は「正しい」という意味です。**tsədāqāh**と同じ仲間の語で、正しい秩序、まっすぐなものを言います。
+(*Tsādōq* / צָדוֹק)（ツァードーʿㇰ）。この名は「正しい」という意味です。**tsədāqāh**（ツェ˘ダーʿカー）と同じ仲間の語で、正しい秩序、まっすぐなものを言います。
 
 ## 名高い先祖の名
 
-このTsādōqは、[[Yehudah|Yəhūdāh]]の王たちの時代の、**kohănīm**の一族の人です。父は[[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]]、息子は[[Shallum-fils-de-Tsadoq|Shallūm]]です（*歴代誌上* 5:38 (6:12)）。
+このTsādōq（ツァードーʿㇰ）は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王たちの時代の、**kohănīm**（コハ˘ニーㇺ）の一族の人です。父は[[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]]（ア˘ʿヒートゥーヴ）、息子は[[Shallum-fils-de-Tsadoq|Shallūm]]（シャッル゚ーㇺ）です（*歴代誌上* 5:38 (6:12)）。
 
-もっと昔の別の[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]は、[[Dawid|Dāwid]]に仕え、[[Shelomoh|Shəlomoh]]の頭に油を注ぎました。その父も[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]]という名でした。つまり二人は、本人の名も、父の名も同じなのです。系図では、二人は七代隔たっています。
+もっと昔の別の[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）に仕え、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）の頭に油を注ぎました。その父も[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]]（ア˘ʿヒートゥーヴ）という名でした。つまり二人は、本人の名も、父の名も同じなのです。系図では、二人は七代隔たっています。
 
 ## ぴったりとは合わない三つの系図
 
-*エズラ記*も、[[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]]、Tsādōq、[[Shallum-fils-de-Tsadoq|Shallūm]]という、父から子への同じ並びを載せています（*エズラ記* 7:2）。けれども[[Yerushalayim|Yəřūshālayim]]の二つの名簿は、彼の上にもう一人置きます。「*ʾĂḥītūvの息子[[Merayot|Məřāyōth]]の息子Tsādōq*」（*歴代誌上* 9:11、*ネヘミヤ記* 11:11）。
+*エズラ記*も、[[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]]（ア˘ʿヒートゥーヴ）、Tsādōq（ツァードーʿㇰ）、[[Shallum-fils-de-Tsadoq|Shallūm]]（シャッル゚ーㇺ）という、父から子への同じ並びを載せています（*エズラ記* 7:2）。けれども[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の二つの名簿は、彼の上にもう一人置きます。「*ʾĂḥītūv（ア˘ʿヒートゥーヴ）の息子[[Merayot|Məřāyōth]]（メ˘ラーヨーㇲ゚）の息子Tsādōq*（ツァードーʿㇰ）」（*歴代誌上* 9:11、*ネヘミヤ記* 11:11）。
 
-こうした系図は、いつもすべての名を挙げるわけではありません。「息子」が「子孫」を意味することもあります。どれがいちばん欠けの少ないものなのか、知るのは難しいことです。Tsādōqがどう生きたのかは、どれも何も語っていません。
+こうした系図は、いつもすべての名を挙げるわけではありません。「息子」が「子孫」を意味することもあります。どれがいちばん欠けの少ないものなのか、知るのは難しいことです。Tsādōq（ツァードーʿㇰ）がどう生きたのかは、どれも何も語っていません。
 
 ## あわせて読む
 
-家：父[[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]]。
+家：父[[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]]（ア˘ʿヒートゥーヴ）。
 
-息子：[[Shallum-fils-de-Tsadoq|Shallūm]]。
+息子：[[Shallum-fils-de-Tsadoq|Shallūm]]（シャッル゚ーㇺ）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq、Nəḥèmyāhの時代の民の長]]
-- [[Tsadoq-fils-d-Azor|Tsādōq、Azōrの息子]]
-- [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq、Baʿănāʾの息子]]
-- [[Tsadoq-fils-de-ʾImmer|Tsādōq、ʾImméřの息子]]
-- [[Tsadoq-le-kohen-de-Dawid|Tsādōq、Dāwidのkohén]]
-- [[Tsadoq-le-scribe|Tsādōq、書記]]
-- [[Tsadoq-pere-de-Yerushaʾ|Tsādōq、Yəřūshāʾの父]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq（ツァードーʿㇰ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Tsadoq-fils-d-Azor|Tsādōq（ツァードーʿㇰ）、Azōr（アゾーㇽ′）の息子]]
+- [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq（ツァードーʿㇰ）、Baʿănāʾ（バʿア˘ナーʾ）の息子]]
+- [[Tsadoq-fils-de-ʾImmer|Tsādōq（ツァードーʿㇰ）、ʾImméř（イㇺメーㇽ）の息子]]
+- [[Tsadoq-le-kohen-de-Dawid|Tsādōq（ツァードーʿㇰ）、Dāwid（ダーウィㇳ゙）のkohén（コヘーン）]]
+- [[Tsadoq-le-scribe|Tsādōq（ツァードーʿㇰ）、書記]]
+- [[Tsadoq-pere-de-Yerushaʾ|Tsādōq（ツァードーʿㇰ）、Yəřūshāʾ（イェ˘ルーシャーʾ）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Řəḥavyāh
+# Řəḥavyāh（レ˘ʿハヴヤー）
 
 ## 発音
 
@@ -10,25 +10,25 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Řəḥavyāh* / רְחַבְיָה)は「Yāhは広い所に置いた」、つまり場所を与えた、という意味です。Yāhは**YHWH**の短い形です。
+(*Řəḥavyāh* / רְחַבְיָה)（レ˘ʿハヴヤー）は「Yāhは広い所に置いた」、つまり場所を与えた、という意味です。Yāhは**YHWH**の短い形です。
 
 ## ひとり息子
 
-[[Mosheh|Moshèh]]の次男[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]には、息子が一人しかいません。Řəḥavyāhです。書は、念を押してこう言います。「[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]*にはほかに息子がなかったが、Řəḥavyāhの息子たちは非常に多かった*」（*歴代誌上* 23:17）。==[[Mosheh|Moshèh]]の家族の一つの枝が、まるごと、ただ一人の子どもを通っているのです。==
+[[Mosheh|Moshèh]]（モシェ）の次男[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）には、息子が一人しかいません。Řəḥavyāh（レ˘ʿハヴヤー）です。書は、念を押してこう言います。「[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）*にはほかに息子がなかったが、Řəḥavyāh（レ˘ʿハヴヤー）の息子たちは非常に多かった*」（*歴代誌上* 23:17）。==[[Mosheh|Moshèh]]（モシェ）の家族の一つの枝が、まるごと、ただ一人の子どもを通っているのです。==
 
 ## 彼のあとに来る人々
 
-[[Lewi|Ləwiyyim]]のあいだで務めを分けるとき、Řəḥavyāhの息子たちの長は、[[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]]という名です（*歴代誌上* 24:21）。
+[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）のあいだで務めを分けるとき、Řəḥavyāh（レ˘ʿハヴヤー）の息子たちの長は、[[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]]（イィッシッヤー）という名です（*歴代誌上* 24:21）。
 
-別の一覧は、[[Dawid|Dāwid]]の時代まで、彼の子孫をたどります。Yəshaʿyāhū、[[Yoram-fils-de-Yeshaʿyahu|Yořām]]、[[Zikhri-fils-de-Yoram|Zikhřī]]、それから[[Shelomot-fils-de-Zikhri|Shəlomōth]]です（*歴代誌上* 26:25）。この最後の人は、[[Dawid|Dāwid]]と長たちが戦いで得て**YHWH**に捧げた、貴い品々を守っています（*歴代誌上* 26:26-27）。
+別の一覧は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代まで、彼の子孫をたどります。Yəshaʿyāhū（イェ˘シャʿァヤーフー）、[[Yoram-fils-de-Yeshaʿyahu|Yořām]]（ヨラーㇺ）、[[Zikhri-fils-de-Yoram|Zikhřī]]（ズィッㇶリー）、それから[[Shelomot-fils-de-Zikhri|Shəlomōth]]（シェ˘ロ゚モーㇲ゚）です（*歴代誌上* 26:25）。この最後の人は、[[Dawid|Dāwid]]（ダーウィㇳ゙）と長たちが戦いで得て**YHWH**に捧げた、貴い品々を守っています（*歴代誌上* 26:26-27）。
 
 ## あわせて読む
 
-家：父[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]。
+家：父[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）。
 
-息子：[[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]]。
+息子：[[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]]（イィッシッヤー）。
 
 ## どうして分かるのか
 

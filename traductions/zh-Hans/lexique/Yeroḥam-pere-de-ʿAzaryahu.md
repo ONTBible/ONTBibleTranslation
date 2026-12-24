@@ -1,4 +1,4 @@
-# Yəřoḥām，ʿĂzařyāhū 的父亲
+# Yəřoḥām（耶啰海¯姆），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲
 
 ## 读音
 
@@ -9,30 +9,30 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəřoḥām* / יְרֹחָם）的意思是“愿有人怜悯他”。这是给刚出生的孩子的一个愿望。
+（*Yəřoḥām* / יְרֹחָם）（耶啰海¯姆）的意思是“愿有人怜悯他”。这是给刚出生的孩子的一个愿望。
 
 ## 名单上的第一位父亲
 
-[[ʿAtalyah|ʿĂthalyāhū]] 在 [[Yerushalayim|Yəřūshālayim]] 作王，有五个军官和 **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] 立约反对她。每个人的名字都带着父亲的名字。名单开头是“*Yəřoḥām 的儿子 [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]]*”（*历代志下* 23:1）。
+[[ʿAtalyah|ʿĂthalyāhū]]（亚˘撒勒雅¯胡¯）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）作王，有五个军官和 **kohén**（科亥恩） [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）立约反对她。每个人的名字都带着父亲的名字。名单开头是“*Yəřoḥām（耶啰海¯姆）的儿子 [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]]*（亚˘扎尔雅¯胡¯）”（*历代志下* 23:1）。
 
-这位父亲对故事有用处：五个人里还有[[ʿAzaryahu-fils-de-ʿOved|第二个 ʿĂzařyāhū]]。没有 Yəřoḥām 这个名字，就不知道说的是哪一个。
+这位父亲对故事有用处：五个人里还有[[ʿAzaryahu-fils-de-ʿOved|第二个 ʿĂzařyāhū（亚˘扎尔雅¯胡¯）]]。没有 Yəřoḥām（耶啰海¯姆）这个名字，就不知道说的是哪一个。
 
 ## 另见
 
-儿子：[[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]]。
+儿子：[[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]]（亚˘扎尔雅¯胡¯）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Yeroḥam-de-Gedor|Gədōř 的 Yəřoḥām]]
-- [[Yeroḥam-de-la-tribu-de-Dan|Dān 支派的 Yəřoḥām]]
-- [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām，ʾĔlīhūʾ 的儿子]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām，Pəlalyāh 的儿子]]
-- [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām，Shamshəřay 的父亲]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām，Yivnəyāh 的父亲]]
+- [[Yeroḥam-de-Gedor|Gədōř（葛多¯尔）的 Yəřoḥām（耶啰海¯姆）]]
+- [[Yeroḥam-de-la-tribu-de-Dan|Dān（达¯恩）支派的 Yəřoḥām（耶啰海¯姆）]]
+- [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām（耶啰海¯姆），ʾĔlīhūʾ（艾˘利¯胡¯′）的儿子]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（耶啰海¯姆），Pəlalyāh（珀拉勒雅¯°）的儿子]]
+- [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām（耶啰海¯姆），Shamshəřay（沙姆舍喇伊）的父亲]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（耶啰海¯姆），Yivnəyāh（易弗讷雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

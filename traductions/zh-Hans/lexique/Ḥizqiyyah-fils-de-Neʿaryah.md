@@ -1,4 +1,4 @@
-# Ḥizqiyyāh，Nəʿařyāh 的儿子
+# Ḥizqiyyāh（希兹季伊雅¯°），Nəʿařyāh（讷亚尔雅¯°）的儿子
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥizqiyyāh* / חִזְקִיָּה）。这个名字的意思是“**YHWH** 使他强壮”。
+（*Ḥizqiyyāh* / חִזְקִיָּה）（希兹季伊雅¯°）。这个名字的意思是“**YHWH** 使他强壮”。
 
 ## 祖上一位王的名字
 
-往前十节，同一份名单提到 [[Yehudah|Yəhūdāh]] 的 **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]]，最受敬重的王之一（*历代志上* 3:13）。[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] 的儿子 Ḥizqiyyāh 是他的后代，名字也一样，只是短一些。他在三兄弟里排第二（*历代志上* 3:23）。从那位先祖到他，中间隔着 [[Yerushalayim|Yəřūshālayim]] 的陷落、在 [[Bavel|Bāvèl]] 的囚居和归来。他自己不是王。
+往前十节，同一份名单提到 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **mèlèkh**（麦列赫） [[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯），最受敬重的王之一（*历代志上* 3:13）。[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（讷亚尔雅¯°）的儿子 Ḥizqiyyāh（希兹季伊雅¯°）是他的后代，名字也一样，只是短一些。他在三兄弟里排第二（*历代志上* 3:23）。从那位先祖到他，中间隔着 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的陷落、在 [[Bavel|Bāvèl]]（巴¯苇勒）的囚居和归来。他自己不是王。
 
 ## 另见
 
-家人：父亲 [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]。
+家人：父亲 [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（讷亚尔雅¯°）。
 
-兄弟：[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] 和 [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]]。
+兄弟：[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）和 [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]]（亚兹哩¯喀¯姆）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Ḥizqiyyah-de-la-famille-d-ʾAter|ʾĀtéř 家族的 Ḥizqiyyāh]]
-- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh，Nəḥèmyāh 时期的百姓首领]]
-- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh，ʾĂmařyāh 的父亲]]
+- [[Ḥizqiyyah-de-la-famille-d-ʾAter|ʾĀtéř（阿¯泰尔）家族的 Ḥizqiyyāh（希兹季伊雅¯°）]]
+- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh（希兹季伊雅¯°），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh（希兹季伊雅¯°），ʾĂmařyāh（阿˘玛尔雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

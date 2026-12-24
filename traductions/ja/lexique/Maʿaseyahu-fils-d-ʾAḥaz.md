@@ -1,4 +1,4 @@
-# Maʿăséyāhū、ʾĀḥāzの息子
+# Maʿăséyāhū（マʿア˘セーヤーフー）、ʾĀḥāz（アーʿハーㇲ゙）の息子
 
 ## 発音
 
@@ -9,23 +9,23 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ)は「Yāhūのわざ」という意味です。Yāhūは**YHWH**の短い形です。
+(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ)（マʿア˘セーヤーフー）は「Yāhūのわざ」という意味です。Yāhūは**YHWH**の短い形です。
 
 ## 王の息子
 
-この節は彼を「***mèlèkh**の息子*」と呼びます。そのときの王は[[ʾAḥaz|ʾĀḥāz]]です。北の王国の兵士たちが[[Yehudah|Yəhūdāh]]に入り、その戦士の一人[[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]]が、彼を殺します（*歴代誌下* 28:7）。本文は彼の年も、彼が治めるはずだったのかどうかも語っていません。父の後に王座につくのは、別の息子[[Ḥizqiyyahu|Ḥizqiyyāhū]]です。
+この節は彼を「***mèlèkh**（メレ゚ッㇸ）の息子*」と呼びます。そのときの王は[[ʾAḥaz|ʾĀḥāz]]（アーʿハーㇲ゙）です。北の王国の兵士たちが[[Yehudah|Yəhūdāh]]（イェ˘フーダー）に入り、その戦士の一人[[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]]（ズィッㇶリー）が、彼を殺します（*歴代誌下* 28:7）。本文は彼の年も、彼が治めるはずだったのかどうかも語っていません。父の後に王座につくのは、別の息子[[Ḥizqiyyahu|Ḥizqiyyāhū]]（ʿヒㇲ゙ʿキッヤーフー）です。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū、Yəřūshālayimの町の長]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū、敷居の番人Shallumの息子]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū、ʿĂdāyāhūの息子]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū、Dāwidの時代の竪琴の奏者]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū、ʿUzziyyāhūの役人]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū（マʿア˘セーヤーフー）、Yəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）の町の長]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū（マʿア˘セーヤーフー）、敷居の番人Shallum（シャッル゚ㇺ）の息子]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū（マʿア˘セーヤーフー）、ʿĂdāyāhū（ʿア˘ダーヤーフー）の息子]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū（マʿア˘セーヤーフー）、Dāwid（ダーウィㇳ゙）の時代の竪琴の奏者]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū（マʿア˘セーヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の役人]]
 
 ## どうして分かるのか
 

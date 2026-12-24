@@ -1,4 +1,4 @@
-# Ioustos，也叫 Yéshūaʿ
+# Ioustos（怡梧斯托斯），也叫 Yéshūaʿ（叶舒¯娅鄂）
 
 ## 读音
 
@@ -7,21 +7,21 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *s*：总是像“三”(sān)的 s，在词尾也要发出来。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ioustos* / Ἰοῦστος）。这是一个拉丁名字，用希腊文写出来。意思是“公正的”。
+（*Ioustos* / Ἰοῦστος）（怡梧斯托斯）。这是一个拉丁名字，用希腊文写出来。意思是“公正的”。
 
-## 另一个 Yéshūaʿ
+## 另一个 Yéshūaʿ（叶舒¯娅鄂）
 
-“*Yéshūaʿ，又叫 Ioustos*”（*歌罗西书* 4:11）：这个人有两个名字，一个希伯来的，一个拉丁的。那时在 [[Yisraʾel|Yisřāʾél]]，Yéshūaʿ 是常见的名字。有了第二个名字，大概就不会和别人弄混。
+“*Yéshūaʿ（叶舒¯娅鄂），又叫 Ioustos*（怡梧斯托斯）”（*歌罗西书* 4:11）：这个人有两个名字，一个希伯来的，一个拉丁的。那时在 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒），Yéshūaʿ（叶舒¯娅鄂）是常见的名字。有了第二个名字，大概就不会和别人弄混。
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] 在监狱里。在受过 **mīlāh** 的人，也就是 [[Yisraʾel|Yisřāʾél]] 的男人当中，只有三个和他一起做事：[[Aristarkhos]]、[[Markos]] 和 Ioustos。他说到他们：“*他们成了我的安慰。*”另一个 [[Ioustos-de-Korintos|Ioustos]] 住在 [[Korinthos]]，在会堂隔壁。
+[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）在监狱里。在受过 **mīlāh**（米¯拉¯°）的人，也就是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的男人当中，只有三个和他一起做事：[[Aristarkhos]]（娅喱斯塔洱霍斯）、[[Markos]]（玛洱科斯）和 Ioustos（怡梧斯托斯）。他说到他们：“*他们成了我的安慰。*”另一个 [[Ioustos-de-Korintos|Ioustos]]（怡梧斯托斯）住在 [[Korinthos]]（科喱恩梭斯），在会堂隔壁。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Ioustos-de-Korintos|Korinthos 的 Ioustos]]
+- [[Ioustos-de-Korintos|Korinthos（科喱恩梭斯）的 Ioustos（怡梧斯托斯）]]
 
 ## 我们从哪里知道
 

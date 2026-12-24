@@ -1,4 +1,4 @@
-# Shèlèmyāh、Ḥănanyāhの息子
+# Shèlèmyāh（シェレ゚ㇺヤー）、Ḥănanyāh（ʿハ˘ナンヤー）の息子
 
 ## 発音
 
@@ -8,30 +8,30 @@
 - *m*：はっきり聞こえます。「エ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה)は、**YHWH**の短い形*Yāh*と、おそらく*shèlèm*、**YHWH**にささげる感謝の食事を合わせた名です。正確な意味については、意見が分かれています。
+(*Shèlèmyāh* / שֶׁלֶמְיָה)（シェレ゚ㇺヤー）は、**YHWH**の短い形*Yāh*と、おそらく*shèlèm*、**YHWH**にささげる感謝の食事を合わせた名です。正確な意味については、意見が分かれています。
 
 ## 祖父と番兵の間で
 
-Shèlèmyāhの名は、息子の[[Yirʾiyyayh|Yiřʾiyyāyh]]が紹介されるところに出てきます。[[Binyamin|Binyāmin]]の門で番をする隊長です（*エレミヤ書* 37:13）。[[Yirmeyahu|Yiřməyāhū]]を裏切り者だと思って捕らえるのは、この息子です。
+Shèlèmyāh（シェレ゚ㇺヤー）の名は、息子の[[Yirʾiyyayh|Yiřʾiyyāyh]]（イィㇽイッヤーィㇹ）が紹介されるところに出てきます。[[Binyamin|Binyāmin]]（ビンヤーミン）の門で番をする隊長です（*エレミヤ書* 37:13）。[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）を裏切り者だと思って捕らえるのは、この息子です。
 
-そのころ[[Yerushalayim|Yəřūshālayim]]には、この名の人が何人もいました。そこで本文は、誰のことか分かるように、祖父の[[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]]の名を添えています。
+そのころ[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）には、この名の人が何人もいました。そこで本文は、誰のことか分かるように、祖父の[[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]]（ʿハ˘ナンヤー）の名を添えています。
 
 ## あわせて読む
 
-家：父[[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]]。
+家：父[[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]]（ʿハ˘ナンヤー）。
 
-息子：[[Yirʾiyyayh|Yiřʾiyyāyh]]。
+息子：[[Yirʾiyyayh|Yiřʾiyyāyh]]（イィㇽイッヤーィㇹ）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh、Bānīの第二の一族の人]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh、倉の番人であるkohén]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh、Yəhūkhalの父]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh、Ḥănanyāhの父]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh（シェレ゚ㇺヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh（シェレ゚ㇺヤー）、倉の番人であるkohén（コヘーン）]]
+- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh（シェレ゚ㇺヤー）、Yəhūkhal（イェ˘フーッハㇽ゚）の父]]
+- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh（シェレ゚ㇺヤー）、Ḥănanyāh（ʿハ˘ナンヤー）の父]]
 
 ## どうして分かるのか
 

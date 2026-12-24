@@ -1,4 +1,4 @@
-# Shimřī，Ḥosāh 的儿子
+# Shimřī（席姆哩¯），Ḥosāh（豁萨¯°）的儿子
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *m*：要发出来：先发 *i*，再合上嘴唇发 *m*。
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shimřī* / שִׁמְרִי）来自 *shāmař*，看守、照看一样东西。
+（*Shimřī* / שִׁמְרִי）（席姆哩¯）来自 *shāmař*，看守、照看一样东西。
 
 ## 父亲让他排在最前
 
-[[Ḥosah|Ḥosāh]] 是守门人，出自 [[Merari|Məřāřī]] 家族。他有四个儿子。平常总是长子在先。这里不是：“*他不是长子，他父亲却立他为首*”（*历代志上* 26:10）。==Shimřī 做首领，是父亲选的，不是生来的。==[[Ḥosah|Ḥosāh]] 为什么看中他，文本没有说。长子是谁，后来怎么样了，也没有说。
+[[Ḥosah|Ḥosāh]]（豁萨¯°）是守门人，出自 [[Merari|Məřāřī]]（默喇¯哩¯）家族。他有四个儿子。平常总是长子在先。这里不是：“*他不是长子，他父亲却立他为首*”（*历代志上* 26:10）。==Shimřī（席姆哩¯）做首领，是父亲选的，不是生来的。==[[Ḥosah|Ḥosāh]]（豁萨¯°）为什么看中他，文本没有说。长子是谁，后来怎么样了，也没有说。
 
 ## 另见
 
-家人：父亲 [[Ḥosah|Ḥosāh]]。
+家人：父亲 [[Ḥosah|Ḥosāh]]（豁萨¯°）。
 
-兄弟：[[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]]、[[Tevalyahu|Təvalyāhū]] 和 [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]]。
+兄弟：[[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]]（希勒季伊雅¯胡¯）、[[Tevalyahu|Təvalyāhū]]（忒瓦勒雅¯胡¯）和 [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]]（泽桦尔雅¯胡¯）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Shimri-descendant-d-ʾElitsafan|Shimřī，ʾĔlītsāfān 的后代]]
-- [[Shimri-fils-de-Shemaʿyah|Shimřī，Shəmaʿyāh 的儿子]]
-- [[Shimri-pere-de-Yediʿaʾel|Shimřī，Yədīʿăʾél 的父亲]]
+- [[Shimri-descendant-d-ʾElitsafan|Shimřī（席姆哩¯），ʾĔlītsāfān（艾˘利¯察¯法¯恩）的后代]]
+- [[Shimri-fils-de-Shemaʿyah|Shimřī（席姆哩¯），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Shimri-pere-de-Yediʿaʾel|Shimřī（席姆哩¯），Yədīʿăʾél（耶迪¯亚˘埃勒）的父亲]]
 
 ## 我们从哪里知道
 

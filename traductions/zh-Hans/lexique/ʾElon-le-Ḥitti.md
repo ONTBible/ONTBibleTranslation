@@ -1,4 +1,4 @@
-# ʾÉlon，Ḥittī
+# ʾÉlon（埃罗恩），Ḥittī（希特提¯）
 
 ## 读音
 
@@ -7,26 +7,26 @@
 - *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
 - *n*：要发出来：先发 *o*，再用舌尖抵住上齿龈发 *n*，不要读成 ong。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾÉlon* / אֵילֹן）。这个名字指一种大树，也许是橡树。
+（*ʾÉlon* / אֵילֹן）（埃罗恩）。这个名字指一种大树，也许是橡树。
 
 ## 他是哪个女儿的父亲？
 
-ʾÉlon 是 [[Ḥitti|Ḥittī]] 人，住在 [[Kenaʿan|Kənaʿan]]。他的一个女儿嫁给了 [[ʿEsaw|ʿÉsāw]]。可是圣经给了她两个名字。
+ʾÉlon（埃罗恩）是 [[Ḥitti|Ḥittī]]（希特提¯）人，住在 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）。他的一个女儿嫁给了 [[ʿEsaw|ʿÉsāw]]（蔼萨¯邬）。可是圣经给了她两个名字。
 
-先是 [[Basemat-fille-d-ʾElon|Bāsəmath]]，“[[Ḥitti|Ḥittī]] *人 ʾÉlon 的女儿*”（*创世记* 26:34）。过了十章，ʾÉlon 的女儿叫 [[ʿAdah-fille-d-ʾElon|ʿĀdāh]]，而 [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] 成了 [[Yishmaʿeʾl|Yishmāʿéʾl]] 的一个女儿（*创世记* 36:2-3）。是一个女人有两个名字，还是两个姐妹？文本没有解释。
+先是 [[Basemat-fille-d-ʾElon|Bāsəmath]]（巴¯瑟玛思），“[[Ḥitti|Ḥittī]]（希特提¯）*人 ʾÉlon（埃罗恩）的女儿*”（*创世记* 26:34）。过了十章，ʾÉlon（埃罗恩）的女儿叫 [[ʿAdah-fille-d-ʾElon|ʿĀdāh]]（亚¯达¯°），而 [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]]（巴¯瑟玛思）成了 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）的一个女儿（*创世记* 36:2-3）。是一个女人有两个名字，还是两个姐妹？文本没有解释。
 
 ## 另见
 
-女儿：[[ʿAdah-fille-d-ʾElon|ʿĀdāh]]。
+女儿：[[ʿAdah-fille-d-ʾElon|ʿĀdāh]]（亚¯达¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[ʾElon-fils-de-Zevulun|ʾÉlōn，Zəvūlun 的儿子]]
-- [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn，审理 Yisřāʾél 的人]]
+- [[ʾElon-fils-de-Zevulun|ʾÉlōn（埃罗¯恩），Zəvūlun（泽武¯鲁恩）的儿子]]
+- [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn（埃罗¯恩），审理 Yisřāʾél（易斯喇¯埃勒）的人]]
 
 ## 我们从哪里知道
 

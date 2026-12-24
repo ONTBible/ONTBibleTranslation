@@ -1,4 +1,4 @@
-# Mīkhāʾ、Zikhřīの息子
+# Mīkhāʾ（ミーッハーʾ）、Zikhřī（ズィッㇶリー）の息子
 
 ## 発音
 
@@ -7,28 +7,28 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *ʾ*：文字としては書きますが、ここでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mīkhāʾ* / מִיכָא)は、おそらくMīkhāyāhの短い形で、「Yāhのような者は誰か」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Mīkhāʾ* / מִיכָא)（ミーッハーʾ）は、おそらくMīkhāyāh（ミーッハーヤー）の短い形で、「Yāhのような者は誰か」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 一つの名の、三つの書き方
 
-Mīkhāʾは[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]の父です。[[Bavel|Bāvèl]]から帰った後の[[Yerushalayim|Yəřūshālayim]]で、たたえる歌を歌い出す[[Lewi|Léwī]]の人です。*歴代誌上* 9:15はMīkhāʾと、*ネヘミヤ記* 11:17はMīkhāhと書いています。最後の字が違うのです。
+Mīkhāʾ（ミーッハーʾ）は[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（マッタンヤー）の父です。[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後の[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で、たたえる歌を歌い出す[[Lewi|Léwī]]（レ゚ーウィー）の人です。*歴代誌上* 9:15はMīkhāʾ（ミーッハーʾ）と、*ネヘミヤ記* 11:17はMīkhāh（ミーッハー）と書いています。最後の字が違うのです。
 
-先のほうに、「[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*の子[[Zakkur-fils-d-ʾAsaf|Zakkūř]]の子[[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]]の子[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]*」を先祖に持つ、ラッパを吹く人が出てきます（*ネヘミヤ記* 12:35）。おそらく同じ家族で、名を全部書いたものでしょう。
+先のほうに、「[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）*の子[[Zakkur-fils-d-ʾAsaf|Zakkūř]]（ザックーㇽ）の子[[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]]（ミーッハーヤー）の子[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]*（マッタンヤー）」を先祖に持つ、ラッパを吹く人が出てきます（*ネヘミヤ記* 12:35）。おそらく同じ家族で、名を全部書いたものでしょう。
 
 ## あわせて読む
 
-家：父[[Zikhri-fils-d-ʾAsaf|Zikhřī]]。
+家：父[[Zikhri-fils-d-ʾAsaf|Zikhřī]]（ズィッㇶリー）。
 
-息子：[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]。
+息子：[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（マッタンヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ、誓約に印を押したLéwī]]
-- [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāʾ、ʿUzzīの先祖]]
+- [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ（ミーッハーʾ）、誓約に印を押したLéwī（レ゚ーウィー）]]
+- [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāʾ（ミーッハーʾ）、ʿUzzī（ʿウッズィー）の先祖]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Yiřʾiyyāyh
+# Yiřʾiyyāyh（易尔以伊雅¯伊°）
 
 ## 读音
 
@@ -9,21 +9,21 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yiřʾiyyāyh* / יִרְאִיָּיה）的意思是“Yāh 看见”。*Yāh* 是 **YHWH** 的简短形式。
+（*Yiřʾiyyāyh* / יִרְאִיָּיה）（易尔以伊雅¯伊°）的意思是“Yāh 看见”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 在城门口被抓
 
-[[Bavel|Bāvèl]] 的军队暂时退走了。[[Yirmeyahu|Yiřməyāhū]] 趁这个机会出 [[Yerushalayim|Yəřūshālayim]]：他要到 [[Binyamin|Binyāmin]] 地去，领取自己的一份产业。
+[[Bavel|Bāvèl]]（巴¯苇勒）的军队暂时退走了。[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）趁这个机会出 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）：他要到 [[Binyamin|Binyāmin]]（比恩雅¯米恩）地去，领取自己的一份产业。
 
-在 [[Binyamin|Binyāmin]] 门，守卫归 Yiřʾiyyāyh 指挥。他一把抓住他：“*你要投奔 [[Kasdim|Kasdīm]]！*”[[Kasdim|Kasdīm]] 就是 [[Bavel|Bāvèl]] 人。[[Yirmeyahu|Yiřməyāhū]] 分辩说：“*没有的事，我不是去投奔 [[Kasdim|Kasdīm]]*”（*耶利米书* 37:13-14）。
+在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）门，守卫归 Yiřʾiyyāyh（易尔以伊雅¯伊°）指挥。他一把抓住他：“*你要投奔 [[Kasdim|Kasdīm]]（卡斯迪¯姆）！*”[[Kasdim|Kasdīm]]（卡斯迪¯姆）就是 [[Bavel|Bāvèl]]（巴¯苇勒）人。[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）分辩说：“*没有的事，我不是去投奔 [[Kasdim|Kasdīm]]*（卡斯迪¯姆）”（*耶利米书* 37:13-14）。
 
-军官不听他的。这个指控也不算荒唐：[[Yirmeyahu|Yiřməyāhū]] 自己就劝百姓投降。军官把他押到 **sāřīm**，那些大官那里，他们叫人打了他，把他关起来。
+军官不听他的。这个指控也不算荒唐：[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）自己就劝百姓投降。军官把他押到 **sāřīm**（萨¯哩¯姆），那些大官那里，他们叫人打了他，把他关起来。
 
 ## 另见
 
-家人：父亲 [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]。
+家人：父亲 [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]（榭列姆雅¯°）。
 
 ## 我们从哪里知道
 

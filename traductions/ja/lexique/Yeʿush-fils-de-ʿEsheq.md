@@ -1,4 +1,4 @@
-# Yəʿūsh、ʿÉshèqの息子
+# Yəʿūsh（イェ˘ʿウーㇱ）、ʿÉshèq（ʿエーシェʿㇰ）の息子
 
 ## 発音
 
@@ -9,30 +9,30 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *sh*：「シャ」の最初の音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəʿūsh* / יְעוּשׁ)。この名はおそらく「彼は助けに来る」という意味です。
+(*Yəʿūsh* / יְעוּשׁ)（イェ˘ʿウーㇱ）。この名はおそらく「彼は助けに来る」という意味です。
 
 ## 二番目の息子
 
-Yəʿūshの父は、[[ʾAtsel|ʾĀtsél]]の兄弟[[ʿEsheq|ʿÉshèq]]です。彼は、長子の[[ʾUlam-fils-de-ʿEsheq|ʾŪlām]]と[[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]]の間に挙げられています（*歴代誌上* 8:39）。[[Binyamin|Binyāmin]]の一族です。
+Yəʿūsh（イェ˘ʿウーㇱ）の父は、[[ʾAtsel|ʾĀtsél]]（アーツェーㇽ゚）の兄弟[[ʿEsheq|ʿÉshèq]]（ʿエーシェʿㇰ）です。彼は、長子の[[ʾUlam-fils-de-ʿEsheq|ʾŪlām]]（ウーラ゚ーㇺ）と[[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]]（エ˘リ゚ーフェレ゚ㇳ）の間に挙げられています（*歴代誌上* 8:39）。[[Binyamin|Binyāmin]]（ビンヤーミン）の一族です。
 
-古くからある名です。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]の時代に、[[Yeʿush-fils-de-ʿEsaw|ʿÉsāwの息子の一人]]がこの名を持っていました（*創世記* 36:5）。一章前には、同じ名の[[Yeʿush-fils-de-Bilhan|Binyāminの別の人]]がいます（*歴代誌上* 7:10）。
+古くからある名です。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の時代に、[[Yeʿush-fils-de-ʿEsaw|ʿÉsāw（ʿエーサーゥ）の息子の一人]]がこの名を持っていました（*創世記* 36:5）。一章前には、同じ名の[[Yeʿush-fils-de-Bilhan|Binyāmin（ビンヤーミン）の別の人]]がいます（*歴代誌上* 7:10）。
 
 ## あわせて読む
 
-家：父[[ʿEsheq|ʿÉshèq]]。
+家：父[[ʿEsheq|ʿÉshèq]]（ʿエーシェʿㇰ）。
 
-兄弟：[[ʾUlam-fils-de-ʿEsheq|ʾŪlām]]、[[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]]。
+兄弟：[[ʾUlam-fils-de-ʿEsheq|ʾŪlām]]（ウーラ゚ーㇺ）、[[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]]（エ˘リ゚ーフェレ゚ㇳ）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Yeʿush-fils-de-Bilhan|Yəʿūsh、Bilhānの息子]]
-- [[Yeʿush-fils-de-Shimʿi|Yəʿūsh、Shimʿīの息子]]
-- [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh、Řəḥavʿāmの息子]]
-- [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh、ʿÉsāwの息子]]
+- [[Yeʿush-fils-de-Bilhan|Yəʿūsh（イェ˘ʿウーㇱ）、Bilhān（ビㇽ゚ハーン）の息子]]
+- [[Yeʿush-fils-de-Shimʿi|Yəʿūsh（イェ˘ʿウーㇱ）、Shimʿī（シㇺʿイー）の息子]]
+- [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh（イェ˘ʿウーㇱ）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子]]
+- [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh（イェ˘ʿウーㇱ）、ʿÉsāw（ʿエーサーゥ）の息子]]
 
 ## どうして分かるのか
 

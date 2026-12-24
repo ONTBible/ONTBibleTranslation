@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay、Zattūʾの一族の人
+# ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）、Zattūʾ（ザットゥーʾ）の一族の人
 
 ## 発音
 
@@ -7,23 +7,23 @@
 - *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי)は「わたしの目は**YHWH**に向かう」という意味です。
+(*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי)（エㇽ゚ヨーʿエーナィ）は「わたしの目は**YHWH**に向かう」という意味です。
 
 ## 一族の先頭に
 
-[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]の一族は、[[Bavel|Bāvèl]]からの最初の帰還のとき、945人でした（*エズラ記* 2:8）。そのうち六人が、よその国の女性をめとったために、後になって記されます。ʾÈlyōʿénayの名は最初に挙がります（*エズラ記* 10:27）。数行上では、別の[[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]]が同じ立場にあります。そちらは**kohén**、聖所で仕える人です（*エズラ記* 10:22）。二人をつなぐものは、名と結婚のほかに何もありません。
+[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（ザットゥーʾ）の一族は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの最初の帰還のとき、945人でした（*エズラ記* 2:8）。そのうち六人が、よその国の女性をめとったために、後になって記されます。ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の名は最初に挙がります（*エズラ記* 10:27）。数行上では、別の[[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）が同じ立場にあります。そちらは**kohén**（コヘーン）、聖所で仕える人です（*エズラ記* 10:22）。二人をつなぐものは、名と結婚のほかに何もありません。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlyōʿénay、Shimʿōnの部族の人]]
-- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay、Bèkhèřの息子]]
-- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay、Nəʿařyāhの息子]]
-- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay、祝いでラッパを吹く人]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay、Pashḥūřの一族のkohén]]
+- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）、Shimʿōn（シㇺʿオーン）の部族の人]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）、Bèkhèř（ベッヘㇽ）の息子]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）、Nəʿařyāh（ネ˘ʿアㇽヤー）の息子]]
+- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）、祝いでラッパを吹く人]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
 
 ## どうして分かるのか
 

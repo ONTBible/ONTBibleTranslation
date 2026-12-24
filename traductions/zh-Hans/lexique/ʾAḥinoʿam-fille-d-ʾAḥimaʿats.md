@@ -1,4 +1,4 @@
-# ʾĂḥīnoʿam，ʾĂḥīmaʿats 的女儿
+# ʾĂḥīnoʿam（阿˘希¯诺亚姆），ʾĂḥīmaʿats（阿˘希¯玛亚茨）的女儿
 
 ## 读音
 
@@ -9,29 +9,29 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂḥīnoʿam* / אֲחִינֹעַם）。这个名字的意思是“我的兄弟是温柔”，指的是让人觉得舒服、愉快。
+（*ʾĂḥīnoʿam* / אֲחִינֹעַם）（阿˘希¯诺亚姆）。这个名字的意思是“我的兄弟是温柔”，指的是让人觉得舒服、愉快。
 
-## 第一位 mèlèkh 的妻子
+## 第一位 mèlèkh（麦列赫）的妻子
 
-ʾĂḥīnoʿam 是 [[Yisraʾel|Yisřāʾél]] 第一位 **mèlèkh** [[Shaʾul-fils-de-Qish|Shāʾūl]] 的 **ʾishshāh**（*撒母耳记上* 14:50）。前一节写了 [[Shaʾul-fils-de-Qish|Shāʾūl]] 的三个儿子和两个女儿。紧接着就写到她。所以人们认为她是他们的母亲，尽管文本没有明白地写出来。
+ʾĂḥīnoʿam（阿˘希¯诺亚姆）是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）第一位 **mèlèkh**（麦列赫） [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的 **ʾishshāh**（以什沙¯°；*撒母耳记上* 14:50）。前一节写了 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的三个儿子和两个女儿。紧接着就写到她。所以人们认为她是他们的母亲，尽管文本没有明白地写出来。
 
-我们从来没有看见她做什么。后来 [[Dawid|Dāwid]] 的 **ʾishshāh** 是另一个 [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]]，Yizřəʿèʾl 人。
+我们从来没有看见她做什么。后来 [[Dawid|Dāwid]]（达¯威德）的 **ʾishshāh**（以什沙¯°）是另一个 [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]]（阿˘希¯诺亚姆），Yizřəʿèʾl（易兹叻爱′勒）人。
 
 ## 另见
 
-家人：父亲 [[ʾAḥimaʿats-pere-d-ʾAḥinoʿam|ʾĂḥīmaʿats]]。
+家人：父亲 [[ʾAḥimaʿats-pere-d-ʾAḥinoʿam|ʾĂḥīmaʿats]]（阿˘希¯玛亚茨）。
 
-**ʾīsh**：[[Shaʾul-fils-de-Qish|Shāʾūl]]。
+**ʾīsh**（以¯什）：[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）。
 
-儿女：[[Yehonatan|Yəhōnāthān]]、[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]、[[Malki-Shuaʿ|Malkī-Shūaʿ]]、[[Merav|Méřav]] 和 [[Mikhal|Mīkhal]]。
+儿女：[[Yehonatan|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）、[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）、[[Malki-Shuaʿ|Malkī-Shūaʿ]]（玛勒基¯-舒¯娅鄂）、[[Merav|Méřav]]（梅喇弗）和 [[Mikhal|Mīkhal]]（米¯桦勒）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʾAḥinoʿam-de-Yizreʿeʾl|Yizřəʿèʾl 的 ʾĂḥīnoʿam]]
+- [[ʾAḥinoʿam-de-Yizreʿeʾl|Yizřəʿèʾl（易兹叻爱′勒）的 ʾĂḥīnoʿam（阿˘希¯诺亚姆）]]
 
 ## 我们从哪里知道
 

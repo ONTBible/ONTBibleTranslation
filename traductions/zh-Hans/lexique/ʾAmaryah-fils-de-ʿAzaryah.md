@@ -1,4 +1,4 @@
-# ʾĂmařyāh，ʿĂzařyāh 的儿子
+# ʾĂmařyāh（阿˘玛尔雅¯°），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子
 
 ## 读音
 
@@ -8,32 +8,32 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂmařyāh* / אֲמַרְיָה）。这个名字的意思是“Yāh 许诺了”，来自动词 *ʾāmař*，说。*Yāh* 是 **YHWH** 的简短形式。
+（*ʾĂmařyāh* / אֲמַרְיָה）（阿˘玛尔雅¯°）。这个名字的意思是“Yāh 许诺了”，来自动词 *ʾāmař*（阿¯玛尔），说。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 也许是审断者的首领
 
-ʾĂmařyāh 是 [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]] 的儿子，出自 **kohănīm** 的家族（*历代志上* 5:37 (6:11)）。他也是 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 的祖先（*以斯拉记* 7:3）。
+ʾĂmařyāh（阿˘玛尔雅¯°）是 [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]]（亚˘扎尔雅¯°）的儿子，出自 **kohănīm**（科哈˘尼¯姆）的家族（*历代志上* 5:37 (6:11)）。他也是 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）的祖先（*以斯拉记* 7:3）。
 
-**mèlèkh** [[Yehoshafat|Yəhōshāfāt]] 在 [[Yerushalayim|Yəřūshālayim]] 设立审断者。他又派一位“*首席 **kohén** [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]]*”在他们之上，管 **YHWH** 的一切事（*历代志下* 19:11）。年代可能对得上。但这一节没有说他父亲叫什么，所以不能确定就是他。
+**mèlèkh**（麦列赫） [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）设立审断者。他又派一位“*首席 **kohén**（科亥恩） [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]]*（阿˘玛尔雅¯胡¯）”在他们之上，管 **YHWH** 的一切事（*历代志下* 19:11）。年代可能对得上。但这一节没有说他父亲叫什么，所以不能确定就是他。
 
 ## 另见
 
-家人：父亲 [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]]。
+家人：父亲 [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]]（亚˘扎尔雅¯°）。
 
-儿子：[[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]]。
+儿子：[[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]]（阿˘希¯图¯弗）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 ʾĂmařyāh]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh，Məřāyōth 的儿子]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh，Shəfatyāh 的儿子]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh，Ḥizqiyyāh 的儿子]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh，Ḥèvřōn 的儿子]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh，作家族首领的 kohén]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 ʾĂmařyāh（阿˘玛尔雅¯°）]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh（阿˘玛尔雅¯°），Məřāyōth（默喇¯约¯思）的儿子]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh（阿˘玛尔雅¯°），Shəfatyāh（舍法特雅¯°）的儿子]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh（阿˘玛尔雅¯°），Ḥizqiyyāh（希兹季伊雅¯°）的儿子]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh（阿˘玛尔雅¯°），Ḥèvřōn（鹤弗啰¯恩）的儿子]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh（阿˘玛尔雅¯°），作家族首领的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

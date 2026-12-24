@@ -1,4 +1,4 @@
-# Taḥash
+# Taḥash（タʿハㇱ）
 
 ## 発音
 
@@ -7,21 +7,21 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *sh*：「シャ」の最初の音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Taḥash* / תַּחַשׁ)。この名の意味は分かっていません。
+(*Taḥash* / תַּחַשׁ)（タʿハㇱ）。この名の意味は分かっていません。
 
-## Řəʾūmāhの三番目の子
+## Řəʾūmāh（レ˘ウーマー）の三番目の子
 
-[[Naḥor-fils-de-Teraḥ|Nāḥōř]]の十二人の子を順に数えると、Taḥashは十一番目です。母は側女の[[Reʾumah|Řəʾūmāh]]です（*創世記* 22:24）。
+[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）の十二人の子を順に数えると、Taḥash（タʿハㇱ）は十一番目です。母は側女の[[Reʾumah|Řəʾūmāh]]（レ˘ウーマー）です（*創世記* 22:24）。
 
-ですから、[[ʾAvraham|ʾAvřāhām]]の甥で、[[Rivqah|Řivqāh]]のおじに当たります。本文は彼について何も物語っていません。
+ですから、[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）の甥で、[[Rivqah|Řivqāh]]（リヴʿカー）のおじに当たります。本文は彼について何も物語っていません。
 
 ## あわせて読む
 
-両親：父[[Naḥor-fils-de-Teraḥ|Nāḥōř]]、母[[Reʾumah|Řəʾūmāh]]。
+両親：父[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）、母[[Reʾumah|Řəʾūmāh]]（レ˘ウーマー）。
 
-兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]、[[Buz-fils-de-Naḥor|Būz]]、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]、[[Kesed|Kèsèd]]、[[Ḥazo|Ḥăzō]]、[[Pildash|Pildāsh]]、[[Yidlaf|Yidlāf]]、[[Betuʾel|Bəthūʾél]]、[[Tevaḥ|Tèvaḥ]]、[[Gaḥam]]、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]。
+兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（ʿウーツ）、[[Buz-fils-de-Naḥor|Būz]]（ブーㇲ゙）、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]（ʿケ˘ムーエーㇽ゚）、[[Kesed|Kèsèd]]（ケセㇳ゙）、[[Ḥazo|Ḥăzō]]（ʿハ˘ゾー）、[[Pildash|Pildāsh]]（ピㇽ゚ダーㇱ）、[[Yidlaf|Yidlāf]]（イィㇳ゙ラ゚ーㇷ）、[[Betuʾel|Bəthūʾél]]（ベ˘ス゚ーエーㇽ゚）、[[Tevaḥ|Tèvaḥ]]（テヴァʿㇵ）、[[Gaḥam]]（ガʿハㇺ）、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（マʿア˘ッハー）。
 
 ## どうして分かるのか
 

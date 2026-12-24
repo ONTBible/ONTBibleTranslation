@@ -1,4 +1,4 @@
-# Tōviyyāh，和 Ḥèlday 一起从 Bāvèl 来的人
+# Tōviyyāh（托¯维伊雅¯°），和 Ḥèlday（鹤勒达伊）一起从 Bāvèl（巴¯苇勒）来的人
 
 ## 读音
 
@@ -8,22 +8,22 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Tōviyyāh* / טוֹבִיָּה）。这个名字的意思是“Yāh 是我的好处”。里面听得见 **tōv** 这个词，好。*Yāh* 是 **YHWH** 的简短形式。
+（*Tōviyyāh* / טוֹבִיָּה）（托¯维伊雅¯°）。这个名字的意思是“Yāh 是我的好处”。里面听得见 **tōv**（托¯弗）这个词，好。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 做冠冕的金子
 
-[[Zekharyah-le-naviʾ|Zəkhařyāh]] 要在 [[Yoʾshiyyah|Yoʾshiyyāh]] 家里，从三个人手里收下银子和金子，Tōviyyāh 是其中一个（*撒迦利亚书* 6:10）。他们刚从 [[Bavel|Bāvèl]] 来。那时圣殿还在修建。
+[[Zekharyah-le-naviʾ|Zəkhařyāh]]（泽桦尔雅¯°）要在 [[Yoʾshiyyah|Yoʾshiyyāh]]（约′席伊雅¯°）家里，从三个人手里收下银子和金子，Tōviyyāh（托¯维伊雅¯°）是其中一个（*撒迦利亚书* 6:10）。他们刚从 [[Bavel|Bāvèl]]（巴¯苇勒）来。那时圣殿还在修建。
 
-冠冕戴到 [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] 头上的时候，同时有一句话：有一个名叫“苗”的人，要建造 **YHWH** 的圣殿（*撒迦利亚书* 6:12）。以后冠冕就留在那里，好让人记住几个名字，Tōviyyāh 就是其中之一（*撒迦利亚书* 6:14）。
+冠冕戴到 [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]]（耶荷¯舒娅鄂）头上的时候，同时有一句话：有一个名叫“苗”的人，要建造 **YHWH** 的圣殿（*撒迦利亚书* 6:12）。以后冠冕就留在那里，好让人记住几个名字，Tōviyyāh（托¯维伊雅¯°）就是其中之一（*撒迦利亚书* 6:14）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh，一个来历不明的家族的祖先]]
-- [[Toviyyah-l-ʿAmmoni|Tōviyyāh，ʿAmmonī]]
+- [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh（托¯维伊雅¯°），一个来历不明的家族的祖先]]
+- [[Toviyyah-l-ʿAmmoni|Tōviyyāh（托¯维伊雅¯°），ʿAmmonī（亚姆摩尼¯）]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Pèlèt、Yohdayの息子
+# Pèlèt（ペレ゚ㇳ）、Yohday（ヨㇹダィ）の息子
 
 ## 発音
 
@@ -6,29 +6,29 @@
 
 - *t*：語の終わりでも聞こえます。「ト」のように母音をつけず、*t*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pèlèt* / פֶּלֶט)。この名は、「逃れる」あるいは「誰かを安全な所に置く」という意味の動詞から来ています。
+(*Pèlèt* / פֶּלֶט)（ペレ゚ㇳ）。この名は、「逃れる」あるいは「誰かを安全な所に置く」という意味の動詞から来ています。
 
 ## 四番目の息子
 
-Pèlètは、[[Yohday]]の六人の息子の一人です（*歴代誌上* 2:47）。一覧は彼の名を挙げて、次へ移ります。
+Pèlèt（ペレ゚ㇳ）は、[[Yohday]]（ヨㇹダィ）の六人の息子の一人です（*歴代誌上* 2:47）。一覧は彼の名を挙げて、次へ移ります。
 
-別の[[Pelet-fils-de-ʿAzmawet|Pèlèt]]には、もう少し物語があります。王[[Shaʾul-fils-de-Qish|Shāʾūl]]と同じ、[[Binyamin|Binyāmin]]の部族の人です。それでも、[[Dawid|Dāwid]]がこの王から身を隠しているときに、[[Tsiqlag|Tsīqəlag]]の[[Dawid|Dāwid]]のもとへ加わります（*歴代誌上* 12:3）。
+別の[[Pelet-fils-de-ʿAzmawet|Pèlèt]]（ペレ゚ㇳ）には、もう少し物語があります。王[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）と同じ、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の人です。それでも、[[Dawid|Dāwid]]（ダーウィㇳ゙）がこの王から身を隠しているときに、[[Tsiqlag|Tsīqəlag]]（ツィーʿケ˘ラ゚ㇰ゙）の[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとへ加わります（*歴代誌上* 12:3）。
 
 ## あわせて読む
 
-家：[[Yohday]]、そして[[Kalev-fils-de-Ḥetsron|Kālév]]もそうかもしれません。
+家：[[Yohday]]（ヨㇹダィ）、そして[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）もそうかもしれません。
 
-兄弟：[[Regem|Řègèm]]、[[Yotam-fils-de-Yohday|Yōthām]]、[[Geshan|Géshān]]、[[ʿEfah-fils-de-Yohday|ʿÉfāh]]、[[Shaʿaf-fils-de-Yohday|Shaʿaf]]。
+兄弟：[[Regem|Řègèm]]（レゲㇺ）、[[Yotam-fils-de-Yohday|Yōthām]]（ヨーサ゚ーㇺ）、[[Geshan|Géshān]]（ゲーシャーン）、[[ʿEfah-fils-de-Yohday|ʿÉfāh]]（ʿエーファー）、[[Shaʿaf-fils-de-Yohday|Shaʿaf]]（シャʿアㇷ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Pelet-fils-de-ʿAzmawet|Pèlèt、ʿAzmāwèthの息子]]
-- [[Pelet-fils-de-Yonatan|Pèlèth、Yōnāthānの息子]]
-- [[Pelet-pere-de-ʾOn|Pèlèth、ʾŌnの父]]
+- [[Pelet-fils-de-ʿAzmawet|Pèlèt（ペレ゚ㇳ）、ʿAzmāwèth（ʿアㇲ゙マーウェㇲ゚）の息子]]
+- [[Pelet-fils-de-Yonatan|Pèlèth（ペレ゚ㇲ゚）、Yōnāthān（ヨーナーサ゚ーン）の息子]]
+- [[Pelet-pere-de-ʾOn|Pèlèth（ペレ゚ㇲ゚）、ʾŌn（オーン）の父]]
 
 ## どうして分かるのか
 

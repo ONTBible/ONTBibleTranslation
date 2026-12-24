@@ -1,4 +1,4 @@
-# Maʿăkhāh，Talmay 的女儿
+# Maʿăkhāh（玛亚˘桦¯°），Talmay（塔勒玛伊）的女儿
 
 ## 读音
 
@@ -8,37 +8,37 @@
 - *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Maʿăkhāh* / מַעֲכָה）。我们不知道这个名字是什么意思。圣经里有男人叫这个名字，也有女人叫这个名字。
+（*Maʿăkhāh* / מַעֲכָה）（玛亚˘桦¯°）。我们不知道这个名字是什么意思。圣经里有男人叫这个名字，也有女人叫这个名字。
 
-## mèlèkh 的女儿
+## mèlèkh（麦列赫）的女儿
 
-[[Dawid|Dāwid]] 在 [[Yerushalayim|Yəřūshālayim]] 作王以前娶的女人里，只有 Maʿăkhāh 的父亲是 **mèlèkh**。[[Talmay-roi-de-Geshur|Talmay]] 统治 [[Geshur|Gəshūř]]，那是 [[ʾAram|ʾĂřām]] 地的一个小王国（*撒母耳记下* 3:3）。
+[[Dawid|Dāwid]]（达¯威德）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）作王以前娶的女人里，只有 Maʿăkhāh（玛亚˘桦¯°）的父亲是 **mèlèkh**（麦列赫）。[[Talmay-roi-de-Geshur|Talmay]]（塔勒玛伊）统治 [[Geshur|Gəshūř]]（葛舒¯尔），那是 [[ʾAram|ʾĂřām]]（阿˘喇¯姆）地的一个小王国（*撒母耳记下* 3:3）。
 
-她给 [[Dawid|Dāwid]] 生了第三个儿子，[[ʾAvshalom|ʾAvshālōm]]。美丽的 [[Tamar-fille-de-Dawid|Tāmāř]] 被称为 [[ʾAvshalom|ʾAvshālōm]] 的妹妹。人们由此推断，她也是 Maʿăkhāh 的女儿。
+她给 [[Dawid|Dāwid]]（达¯威德）生了第三个儿子，[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）。美丽的 [[Tamar-fille-de-Dawid|Tāmāř]]（塔¯玛¯尔）被称为 [[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）的妹妹。人们由此推断，她也是 Maʿăkhāh（玛亚˘桦¯°）的女儿。
 
-后来 [[ʾAvshalom|ʾAvshālōm]] 不得不逃离父亲的时候，去的就是 [[Geshur|Gəshūř]]，他母亲的娘家。
+后来 [[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）不得不逃离父亲的时候，去的就是 [[Geshur|Gəshūř]]（葛舒¯尔），他母亲的娘家。
 
 ## 另见
 
-家人：父亲 [[Talmay-roi-de-Geshur|Talmay]]。
+家人：父亲 [[Talmay-roi-de-Geshur|Talmay]]（塔勒玛伊）。
 
-**ʾīsh**：[[Dawid|Dāwid]]。
+**ʾīsh**（以¯什）：[[Dawid|Dāwid]]（达¯威德）。
 
-儿子：[[ʾAvshalom|ʾAvshālōm]]。
+儿子：[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[Maʿakhah-de-la-tribu-de-Shimʿon|Shimʿōn 支派的 Maʿăkhāh]]
-- [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh，Kālév 的妾]]
-- [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh，Nāḥōř 的孩子]]
-- [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh，Givʿōn 之父的妻子]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh，ʾĂviyyāh 的母亲]]
-- [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh，Ḥānān 的父亲或母亲]]
-- [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh，Mākhīř 的 ʾishshāh]]
+- [[Maʿakhah-de-la-tribu-de-Shimʿon|Shimʿōn（席姆俄¯恩）支派的 Maʿăkhāh（玛亚˘桦¯°）]]
+- [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh（玛亚˘桦¯°），Kālév（卡¯莱弗）的妾]]
+- [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh（玛亚˘桦¯°），Nāḥōř（纳¯豁¯尔）的孩子]]
+- [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh（玛亚˘桦¯°），Givʿōn（吉弗俄¯恩）之父的妻子]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（玛亚˘桦¯°），ʾĂviyyāh（阿˘维伊雅¯°）的母亲]]
+- [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh（玛亚˘桦¯°），Ḥānān（海¯纳¯恩）的父亲或母亲]]
+- [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh（玛亚˘桦¯°），Mākhīř（玛¯辉¯尔）的 ʾishshāh（以什沙¯°）]]
 
 ## 我们从哪里知道
 

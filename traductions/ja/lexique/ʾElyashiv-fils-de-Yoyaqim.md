@@ -1,4 +1,4 @@
-# ʾÈlyāshīv、Yōyāqīmの息子
+# ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Yōyāqīm（ヨーヤーʿキーㇺ）の息子
 
 ## 発音
 
@@ -8,40 +8,40 @@
 - *sh*：「シャ」の最初の音です。
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÈlyāshīv* / אֶלְיָשִׁיב)は「神は立て直す」、神はもとの所に戻す、という意味です。
+(*ʾÈlyāshīv* / אֶלְיָשִׁיב)（エㇽ゚ヤーシーヴ）は「神は立て直す」、神はもとの所に戻す、という意味です。
 
 ## 父から子へ伝わる務め
 
-大**kohén**は、聖所で仕える人々の第一の人です。[[Bavel|Bāvèl]]からの帰還の後、この務めは[[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]の家族の中に残ります。その息子が[[Yoyaqim|Yōyāqīm]]、[[Yoyaqim|Yōyāqīm]]の息子がʾÈlyāshīvです（*ネヘミヤ記* 12:10）。ʾÈlyāshīvの名は、年代を示すのにも使われます。[[Lewi|Ləwiyyim]]の長たちは「*ʾÈlyāshīvの日々に*」書きとめられたのです（*ネヘミヤ記* 12:22）。
+大**kohén**（コヘーン）は、聖所で仕える人々の第一の人です。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、この務めは[[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（イェーシューァʿ）の家族の中に残ります。その息子が[[Yoyaqim|Yōyāqīm]]（ヨーヤーʿキーㇺ）、[[Yoyaqim|Yōyāqīm]]（ヨーヤーʿキーㇺ）の息子がʾÈlyāshīv（エㇽ゚ヤーシーヴ）です（*ネヘミヤ記* 12:10）。ʾÈlyāshīv（エㇽ゚ヤーシーヴ）の名は、年代を示すのにも使われます。[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長たちは「*ʾÈlyāshīv（エㇽ゚ヤーシーヴ）の日々に*」書きとめられたのです（*ネヘミヤ記* 12:22）。
 
 ## 門を建てた人
 
-城壁の工事の初めに、[[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]という名の大**kohén**が、兄弟たちとともに立ち上がり、羊の門を建て直します（*ネヘミヤ記* 3:1）。名も、務めも、時代も同じです。この人である見込みが、とても高いのです。
+城壁の工事の初めに、[[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）という名の大**kohén**（コヘーン）が、兄弟たちとともに立ち上がり、羊の門を建て直します（*ネヘミヤ記* 3:1）。名も、務めも、時代も同じです。この人である見込みが、とても高いのです。
 
 ## 総督を怒らせた結婚
 
-彼の孫の一人が、城壁を建てる人々をあざけった男[[Sanvallat]]の娘と結婚します。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]はそれを許しません。「*わたしは彼を、わたしのもとから追い払った*」（*ネヘミヤ記* 13:28）。ʾÈlyāshīvがそれをどう思ったのか、節は語っていません。
+彼の孫の一人が、城壁を建てる人々をあざけった男[[Sanvallat]]（サンヴァッラ゚ㇳ）の娘と結婚します。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）はそれを許しません。「*わたしは彼を、わたしのもとから追い払った*」（*ネヘミヤ記* 13:28）。ʾÈlyāshīv（エㇽ゚ヤーシーヴ）がそれをどう思ったのか、節は語っていません。
 
 ## あわせて読む
 
-家：父[[Yoyaqim|Yōyāqīm]]。
+家：父[[Yoyaqim|Yōyāqīm]]（ヨーヤーʿキーㇺ）。
 
-息子：[[Yoyadaʿ-fils-d-ʾElyashiv|Yōyādāʿ]]。
+息子：[[Yoyadaʿ-fils-d-ʾElyashiv|Yōyādāʿ]]（ヨーヤーダーʿァ）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv、Zattūʾの一族の人]]
-- [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv、Bānīの第二の一族の人]]
-- [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv、よその国の女性をめとった歌い手]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv、ʾÈlyōʿénayの息子]]
-- [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv、倉を受け持つkohén]]
-- [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv、第十一の組のkohén]]
-- [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv、Yəhōḥānānの父]]
-- [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv、羊の門を建てる人]]
+- [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Zattūʾ（ザットゥーʾ）の一族の人]]
+- [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Bānī（バーニー）の第二の一族の人]]
+- [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、よその国の女性をめとった歌い手]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
+- [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、倉を受け持つkohén（コヘーン）]]
+- [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、第十一の組のkohén（コヘーン）]]
+- [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Yəhōḥānān（イェ˘ホーʿハーナーン）の父]]
+- [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、羊の門を建てる人]]
 
 ## どうして分かるのか
 

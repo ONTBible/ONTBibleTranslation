@@ -1,4 +1,4 @@
-# Tiřʿāthīm、Shimʿāthīm、Sūkhāthīm
+# Tiřʿāthīm（ティㇽʿアース゚ィーㇺ）、Shimʿāthīm（シㇺʿアース゚ィーㇺ）、Sūkhāthīm（スーッハース゚ィーㇺ）
 
 ## 発音
 
@@ -12,17 +12,17 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 
-## **Shém**
+## **Shém**（シェーㇺ）
 
-三つの家族、三つの名です。*Tiřʿāthīm*（תִּרְעָתִים）、*Shimʿāthīm*（שִׁמְעָתִים）、*Sūkhāthīm*（שׂוּכָתִים）。どこから来た名なのかは分かっていません。忘れられた先祖や村の名かもしれません。二つ目の名には、*shāmaʿ*、聞く、の文字が見えます。
+三つの家族、三つの名です。*Tiřʿāthīm*（ティㇽʿアース゚ィーㇺ；תִּרְעָתִים）、*Shimʿāthīm*（シㇺʿアース゚ィーㇺ；שִׁמְעָתִים）、*Sūkhāthīm*（スーッハース゚ィーㇺ；שׂוּכָתִים）。どこから来た名なのかは分かっていません。忘れられた先祖や村の名かもしれません。二つ目の名には、*shāmaʿ*、聞く、の文字が見えます。
 
 ## 書くことを仕事にする家族
 
-彼らの名を挙げるのは、ただ一つの節です。「[[Yaʿbets-ville-de-Yehudah|Yaʿbéts]]*に住む書記の家族*」（*歴代誌上* 2:55）。[[Yehudah|Yəhūdāh]]の諸家族の、長い一覧の終わりにあります。
+彼らの名を挙げるのは、ただ一つの節です。「[[Yaʿbets-ville-de-Yehudah|Yaʿbéts]]（ヤʿァベーツ）*に住む書記の家族*」（*歴代誌上* 2:55）。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の諸家族の、長い一覧の終わりにあります。
 
 ==この人たちのところでは、読み書きが家の中で受け継がれていました==。よその家で、土地や群れが受け継がれるのと同じです。読み書きのできる人は、わずかでした。手紙にも、勘定にも、売り買いにも、彼らが必要でした。
 
-この節は、彼らの出どころも言い添えます。[[Qeni|Qīnīm]]です。[[Yehudah|Yəhūdāh]]といっしょに暮らす、隣の民です。彼らは「[[Rekhav-pere-de-Yehonadav|Řékhāv]]*の家の父*」[[Ḥammat|Ḥammath]]から出ています。
+この節は、彼らの出どころも言い添えます。[[Qeni|Qīnīm]]（ʿキーニーㇺ）です。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）といっしょに暮らす、隣の民です。彼らは「[[Rekhav-pere-de-Yehonadav|Řékhāv]]（レーッハーヴ）*の家の父*」[[Ḥammat|Ḥammath]]（ʿハㇺマㇲ゚）から出ています。
 
 ## 名か、仕事か
 
@@ -30,12 +30,12 @@
 
 ## あわせて読む
 
-彼らの町：[[Yaʿbets-ville-de-Yehudah|Yaʿbéts]]。彼らの民：[[Qeni|Qīnīm]]。
+彼らの町：[[Yaʿbets-ville-de-Yehudah|Yaʿbéts]]（ヤʿァベーツ）。彼らの民：[[Qeni|Qīnīm]]（ʿキーニーㇺ）。
 
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。どの名も一度ずつ、*歴代誌上* 2:55に現れます。
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、תִּרְעָתִיםの項（[[Qeni|Qīnīm]]の一家族）、שִׁמְעָתִיםとשׂוּכָתִיםの項（書記の家族）。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、תִּרְעָתִיםの項（[[Qeni|Qīnīm]]（ʿキーニーㇺ）の一家族）、שִׁמְעָתִיםとשׂוּכָתִיםの項（書記の家族）。
 - [「Shimeathites」、*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/shimeathites.html)、1939年版：ラテン語訳、アラム語訳、そしてほかの説明。この項目は、この箇所を解き明かすことはできないと見ています。
 - [「Tirathites」、*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/T/tirathites.html)、1939年版。
 

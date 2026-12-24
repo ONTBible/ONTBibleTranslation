@@ -1,4 +1,4 @@
-# Shəmaʿyāhū，Dəlāyāhū 的父亲
+# Shəmaʿyāhū（舍玛鄂雅¯胡¯），Dəlāyāhū（得拉¯雅¯胡¯）的父亲
 
 ## 读音
 
@@ -10,28 +10,28 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shəmaʿyāhū* / שְׁמַעְיָהוּ）的意思是“Yāhū 听见了”。*Yāhū* 是 **YHWH** 的简短形式。
+（*Shəmaʿyāhū* / שְׁמַעְיָהוּ）（舍玛鄂雅¯胡¯）的意思是“Yāhū 听见了”。*Yāhū* 是 **YHWH** 的简短形式。
 
 ## 一位高官的父亲
 
-Shəmaʿyāhū 有一个儿子在宫里：[[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]。[[Barukh|Bāřūkh]] 念过书卷以后，有人去报告给几个人听，这个儿子就在其中（*耶利米书* 36:12）；后来他还求 **mèlèkh** 不要烧掉那卷书。
+Shəmaʿyāhū（舍玛鄂雅¯胡¯）有一个儿子在宫里：[[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]（得拉¯雅¯胡¯）。[[Barukh|Bāřūkh]]（巴¯噜¯赫）念过书卷以后，有人去报告给几个人听，这个儿子就在其中（*耶利米书* 36:12）；后来他还求 **mèlèkh**（麦列赫）不要烧掉那卷书。
 
-同一个时期，被这同一位 **mèlèkh** 杀害的 [[ʾUriyyahu|ʾŪřiyyāhū]]，父亲也叫 [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]]。没有什么能说明那是同一个人。
+同一个时期，被这同一位 **mèlèkh**（麦列赫）杀害的 [[ʾUriyyahu|ʾŪřiyyāhū]]（乌¯哩伊雅¯胡¯），父亲也叫 [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]]（舍玛鄂雅¯胡¯）。没有什么能说明那是同一个人。
 
 ## 另见
 
-儿子：[[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]。
+儿子：[[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]（得拉¯雅¯胡¯）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū，Yəhōshāfāt 所差的 Léwī]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū，在 kohănīm 各城里分发的人]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū，Kōnanyāhū 的兄弟]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū，ʾŪřiyyāhū 的父亲]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū（舍玛鄂雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的 Léwī（莱威¯）]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū（舍玛鄂雅¯胡¯），在 kohănīm（科哈˘尼¯姆）各城里分发的人]]
+- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū（舍玛鄂雅¯胡¯），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū（舍玛鄂雅¯胡¯），ʾŪřiyyāhū（乌¯哩伊雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 

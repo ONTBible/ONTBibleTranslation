@@ -1,4 +1,4 @@
-# Shimʿāh
+# Shimʿāh（シㇺʿアー）
 
 ## 発音
 
@@ -9,31 +9,31 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shimʿāh* / שִׁמְעָה)。この名は動詞*shāmaʿ*、「聞く」から来ています。おそらく、聞かれた何かを指しています。
+(*Shimʿāh* / שִׁמְעָה)（シㇺʿアー）。この名は動詞*shāmaʿ*、「聞く」から来ています。おそらく、聞かれた何かを指しています。
 
 ## 三番目の息子
 
-[[Shemuʾel|Shəmūʾél]]は、次の**mèlèkh**を[[Yishai|Yishay]]の息子たちの中に探しに、[[Beit-Leḥem|Béth Lèḥèm]]へ来ました。息子たちは一人ずつ彼の前を通ります。三番目が進み出ます。「***YHWH**は、この者も選ばなかった*」（*サムエル記上* 16:9）。選ばれるのは末の子、[[Dawid|Dāwid]]です。
+[[Shemuʾel|Shəmūʾél]]（シェ˘ムーエーㇽ゚）は、次の**mèlèkh**（メレ゚ッㇸ）を[[Yishai|Yishay]]（イィシャィ）の息子たちの中に探しに、[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）へ来ました。息子たちは一人ずつ彼の前を通ります。三番目が進み出ます。「***YHWH**は、この者も選ばなかった*」（*サムエル記上* 16:9）。選ばれるのは末の子、[[Dawid|Dāwid]]（ダーウィㇳ゙）です。
 
-その少し後、上の二人と彼は、[[Shaʾul-fils-de-Qish|Shāʾūl]]に従って[[Pelishtim|Pəlishtīm]]との戦いに出ます（*サムエル記上* 17:13）。[[Dawid|Dāwid]]が[[Golyat|Golyāth]]に立ち向かう日、パンを届けに来たのは、この三人のところです。
+その少し後、上の二人と彼は、[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）に従って[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）との戦いに出ます（*サムエル記上* 17:13）。[[Dawid|Dāwid]]（ダーウィㇳ゙）が[[Golyat|Golyāth]]（ゴㇽ゚ヤーㇲ゚）に立ち向かう日、パンを届けに来たのは、この三人のところです。
 
 ## 名のいくつもの書き方
 
-この二つの物語は、彼をShammāhと呼びます。先へ行くとShimʿāhになり（*サムエル記下* 13:3）、*歴代誌上* 2:13はShimʿāʾと書きます。三番目の息子という位置から、同じ人だと分かります。
+この二つの物語は、彼をShammāh（シャㇺマー）と呼びます。先へ行くとShimʿāh（シㇺʿアー）になり（*サムエル記下* 13:3）、*歴代誌上* 2:13はShimʿāʾ（シㇺʿアーʾ）と書きます。三番目の息子という位置から、同じ人だと分かります。
 
 ## 彼の息子たち
 
-彼自身の話はもう出てきませんが、息子たちは[[Dawid|Dāwid]]のそばに姿を見せます。[[Yonadav|Yōnādāv]]は、[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]の抜け目のない友です。妹をどうやっておびき寄せるかを、彼に吹きこむ人です。[[Yehonatan-fils-de-Shimʿah|Yəhōnāthān]]は、指が二十四本ある大男を[[Gat|Gath]]で倒します（*サムエル記下* 21:20-21）。
+彼自身の話はもう出てきませんが、息子たちは[[Dawid|Dāwid]]（ダーウィㇳ゙）のそばに姿を見せます。[[Yonadav|Yōnādāv]]（ヨーナーダーヴ）は、[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）の抜け目のない友です。妹をどうやっておびき寄せるかを、彼に吹きこむ人です。[[Yehonatan-fils-de-Shimʿah|Yəhōnāthān]]（イェ˘ホーナーサ゚ーン）は、指が二十四本ある大男を[[Gat|Gath]]（ガㇲ゚）で倒します（*サムエル記下* 21:20-21）。
 
 ## あわせて読む
 
-家：父[[Yishai|Yishay]]。
+家：父[[Yishai|Yishay]]（イィシャィ）。
 
-兄弟姉妹：[[Dawid|Dāwid]]、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]、[[Radday|Řadday]]、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]、[[Tseruyah|Tsəřūyāh]]、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]。
+兄弟姉妹：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Radday|Řadday]]（ラッダィ）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（オツェㇺ）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）。
 
-息子：[[Yonadav|Yōnādāv]]。
+息子：[[Yonadav|Yōnādāv]]（ヨーナーダーヴ）。
 
 ## どうして分かるのか
 

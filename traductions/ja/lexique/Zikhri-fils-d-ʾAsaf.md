@@ -1,4 +1,4 @@
-# Zikhřī、ʾĀsāfの息子
+# Zikhřī（ズィッㇶリー）、ʾĀsāf（アーサーㇷ）の息子
 
 ## 発音
 
@@ -7,37 +7,37 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zikhřī* / זִכְרִי)。この名は動詞*zākhař*（思い出す）と結びつきます。
+(*Zikhřī* / זִכְרִי)（ズィッㇶリー）。この名は動詞*zākhař*（思い出す）と結びつきます。
 
-## Zikhřī、Zavdī、それともZakkūř
+## Zikhřī（ズィッㇶリー）、Zavdī（ザヴディー）、それともZakkūř（ザックーㇽ）
 
-Zikhřīは、[[Bavel|Bāvèl]]からの帰還の後に賛美を歌い出す[[Lewi|Léwī]]の人、[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]の祖父です。*歴代誌上* 9:15は、彼を「[[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]*の息子Zikhřī*」と呼びます。同じ場所に、*ネヘミヤ記* 11:17はZavdīと書いています。ヘブライ語では、この二つの名はとてもよく似ています。זכריとזבדיです。書き写す人が取り違えたのかもしれません。
+Zikhřī（ズィッㇶリー）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後に賛美を歌い出す[[Lewi|Léwī]]（レ゚ーウィー）の人、[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（マッタンヤー）の祖父です。*歴代誌上* 9:15は、彼を「[[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]（アーサーㇷ）*の息子Zikhřī*（ズィッㇶリー）」と呼びます。同じ場所に、*ネヘミヤ記* 11:17はZavdī（ザヴディー）と書いています。ヘブライ語では、この二つの名はとてもよく似ています。זכריとזבדיです。書き写す人が取り違えたのかもしれません。
 
-*ネヘミヤ記* 12:35にある、とても近い系譜では、[[Zakkur-fils-d-ʾAsaf|Zakkūř]]となっています。この名も、「思い出す」という動詞から来ています。
+*ネヘミヤ記* 12:35にある、とても近い系譜では、[[Zakkur-fils-d-ʾAsaf|Zakkūř]]（ザックーㇽ）となっています。この名も、「思い出す」という動詞から来ています。
 
 ## あわせて読む
 
-家：父[[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]。
+家：父[[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]（アーサーㇷ）。
 
-息子：[[Mikhaʾ-fils-de-Zikhri|Mīkhāʾ]]。
+息子：[[Mikhaʾ-fils-de-Zikhri|Mīkhāʾ]]（ミーッハーʾ）。
 
 ## 同じ名の人
 
 ほかに11人がこの名を持っています。
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī、ʾĂviyyāhの一族の人]]
-- [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī、Řəʾūvénの部族の人]]
-- [[Zikhri-fils-de-Shimʿi|Zikhřī、Shimʿīの息子]]
-- [[Zikhri-fils-de-Shashaq|Zikhřī、Shāshāqの息子]]
-- [[Zikhri-fils-de-Yitshar|Zikhřī、Yitshāřの息子]]
-- [[Zikhri-fils-de-Yoram|Zikhřī、Yořāmの息子]]
-- [[Zikhri-fils-de-Yeroḥam|Zikhřī、Yəřoḥāmの息子]]
-- [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī、ʾÈfřayimのgibbōř]]
-- [[Zikhri-pere-d-ʾElishafat|Zikhřī、ʾĔlīshāfātの父]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī、Yōʾélの父]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī、ʿĂmasyāhの父]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī（ズィッㇶリー）、ʾĂviyyāh（ア˘ヴィッヤー）の一族の人]]
+- [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī（ズィッㇶリー）、Řəʾūvén（レ˘ウーヴェーン）の部族の人]]
+- [[Zikhri-fils-de-Shimʿi|Zikhřī（ズィッㇶリー）、Shimʿī（シㇺʿイー）の息子]]
+- [[Zikhri-fils-de-Shashaq|Zikhřī（ズィッㇶリー）、Shāshāq（シャーシャーʿㇰ）の息子]]
+- [[Zikhri-fils-de-Yitshar|Zikhřī（ズィッㇶリー）、Yitshāř（イィツハーㇽ）の息子]]
+- [[Zikhri-fils-de-Yoram|Zikhřī（ズィッㇶリー）、Yořām（ヨラーㇺ）の息子]]
+- [[Zikhri-fils-de-Yeroḥam|Zikhřī（ズィッㇶリー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
+- [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī（ズィッㇶリー）、ʾÈfřayim（エㇷライィㇺ）のgibbōř（ギッボーㇽ）]]
+- [[Zikhri-pere-d-ʾElishafat|Zikhřī（ズィッㇶリー）、ʾĔlīshāfāt（エ˘リ゚ーシャーファーㇳ）の父]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī（ズィッㇶリー）、Yōʾél（ヨーエーㇽ゚）の父]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（ズィッㇶリー）、ʿĂmasyāh（ʿア˘マㇲヤー）の父]]
 
 ## どうして分かるのか
 

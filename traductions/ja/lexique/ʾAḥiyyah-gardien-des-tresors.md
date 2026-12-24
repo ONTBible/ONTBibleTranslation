@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh、宝物の番人
+# ʾĂḥiyyāh（ア˘ʿヒッヤー）、宝物の番人
 
 ## 発音
 
@@ -9,26 +9,26 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂḥiyyāh* / אֲחִיָּה)は「Yāhの兄弟」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʾĂḥiyyāh* / אֲחִיָּה)（ア˘ʿヒッヤー）は「Yāhの兄弟」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 二種類の宝
 
-門番たちの後、書は宝を守る人々に移ります。最初に名が挙がるのは、[[Lewi|Léwī]]の人ʾĂḥiyyāhです。神の家の宝と、**YHWH**に捧げられた物の宝とを受け持ちます（*歴代誌上* 26:20）。捧げられた物の一部は、[[Dawid|Dāwid]]が捧げたぶんどり品のように、戦いから来ています（*歴代誌上* 26:26-27）。節は、父の名も町の名も挙げていません。
+門番たちの後、書は宝を守る人々に移ります。最初に名が挙がるのは、[[Lewi|Léwī]]（レ゚ーウィー）の人ʾĂḥiyyāh（ア˘ʿヒッヤー）です。神の家の宝と、**YHWH**に捧げられた物の宝とを受け持ちます（*歴代誌上* 26:20）。捧げられた物の一部は、[[Dawid|Dāwid]]（ダーウィㇳ゙）が捧げたぶんどり品のように、戦いから来ています（*歴代誌上* 26:26-27）。節は、父の名も町の名も挙げていません。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʾAḥiyyah|ShilohのʾĂḥiyyāh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh、Nəḥèmyāhの時代の民の長]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh、ʾÉhūdの息子]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh、ʾĂḥitūvの息子]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh、Yəřaḥməʾélの息子]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh、Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh、Baʿshāʾの父]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh、Shəlomohの書記]]
+- [[ʾAḥiyyah|Shiloh（シロ゚）のʾĂḥiyyāh（ア˘ʿヒッヤー）]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh（ア˘ʿヒッヤー）、ʾÉhūd（エーフーㇳ゙）の息子]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh（ア˘ʿヒッヤー）、ʾĂḥitūv（ア˘ʿヒトゥーヴ）の息子]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Yəřaḥməʾél（イェ˘ラʿㇵメ˘エーㇽ゚）の息子]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Pəlonī（ペ˘ロ゚ニー）]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Baʿshāʾ（バʿァシャーʾ）の父]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Shəlomoh（シェ˘ロ゚モ）の書記]]
 
 ## どうして分かるのか
 

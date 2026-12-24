@@ -1,4 +1,4 @@
-# Zəvūdāh
+# Zəvūdāh（泽武¯达¯°）
 
 ## 读音
 
@@ -9,23 +9,23 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zəvūdāh* / זְבוּדָה）。这个名字大概来自动词 *zāvad*，送礼物。[[Leʾah|Léʾāh]] 生下一个儿子的时候用过这个词：“*ʾĔlohīm 送了我一份好礼物*”（*创世记* 30:20）。
+（*Zəvūdāh* / זְבוּדָה）（泽武¯达¯°）。这个名字大概来自动词 *zāvad*，送礼物。[[Leʾah|Léʾāh]]（莱阿¯°）生下一个儿子的时候用过这个词：“*ʾĔlohīm（艾˘罗熙¯姆）送了我一份好礼物*”（*创世记* 30:20）。
 
-## Yoʾshiyyāhū 的另一个妻子
+## Yoʾshiyyāhū（约′席伊雅¯胡¯）的另一个妻子
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] 的儿子，至少出自两个女人。Zəvūdāh 是 [[Yehoyaqim|Yəhōyāqīm]] 的母亲（*列王纪下* 23:36）。另一个女人 [[Ḥamutal|Ḥămūtal]]，是 [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] 和 [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] 的母亲。
+[[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）的儿子，至少出自两个女人。Zəvūdāh（泽武¯达¯°）是 [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）的母亲（*列王纪下* 23:36）。另一个女人 [[Ḥamutal|Ḥămūtal]]（海˘穆¯塔勒），是 [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹）和 [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）的母亲。
 
-父亲死后，百姓先选了 [[Ḥamutal|Ḥămūtal]] 的一个儿子。[[Mitsrayim|Mitsřayim]] 的王把他撤掉，立了 Zəvūdāh 的儿子。两位母亲心里怎么想，文本一个字也没有说。
+父亲死后，百姓先选了 [[Ḥamutal|Ḥămūtal]]（海˘穆¯塔勒）的一个儿子。[[Mitsrayim|Mitsřayim]]（米茨喇易姆）的王把他撤掉，立了 Zəvūdāh（泽武¯达¯°）的儿子。两位母亲心里怎么想，文本一个字也没有说。
 
 ## 另见
 
-家人：父亲 [[Pedayah-pere-de-Zevudah|Pədāyāh]]。
+家人：父亲 [[Pedayah-pere-de-Zevudah|Pədāyāh]]（珀达¯雅¯°）。
 
-**ʾīsh**：[[Yoʾshiyyahu|Yoʾshiyyāhū]]。
+**ʾīsh**（以¯什）：[[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）。
 
-儿子：[[Yehoyaqim|Yəhōyāqīm]]。
+儿子：[[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）。
 
 ## 我们从哪里知道
 

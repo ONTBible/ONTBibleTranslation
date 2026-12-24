@@ -1,4 +1,4 @@
-# Yishmāʿéʾl，Zəvadyāhū 的父亲
+# Yishmāʿéʾl（易什玛¯蔼′勒），Zəvadyāhū（泽瓦德雅¯胡¯）的父亲
 
 ## 读音
 
@@ -8,29 +8,29 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *ʾ*：写出来，但在这里不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yishmāʿéʾl* / יִשְׁמָעֵאל）的意思是“**ʾÉl** 听见”。**ʾÉl** 是上帝的名字，单数形式。
+（*Yishmāʿéʾl* / יִשְׁמָעֵאל）（易什玛¯蔼′勒）的意思是“**ʾÉl**（埃勒）听见”。**ʾÉl**（埃勒）是上帝的名字，单数形式。
 
 ## 一位高官的父亲
 
-写出他的名字，是为了介绍他的儿子 [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]。**mèlèkh** [[Yehoshafat|Yəhōshāfāt]] 刚在 [[Yerushalayim|Yəřūshālayim]] 设立了法庭。凡是和 **mèlèkh** 有关的事，他都交给“*Yishmāʿéʾl 的儿子*”[[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]（*历代志下* 19:11）。
+写出他的名字，是为了介绍他的儿子 [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]（泽瓦德雅¯胡¯）。**mèlèkh**（麦列赫） [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）刚在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）设立了法庭。凡是和 **mèlèkh**（麦列赫）有关的事，他都交给“*Yishmāʿéʾl（易什玛¯蔼′勒）的儿子*”[[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]（泽瓦德雅¯胡¯；*历代志下* 19:11）。
 
-可见这家人在 [[Yehudah|Yəhūdāh]] 有些地位。但关于这位父亲，我们不知道别的。他和 [[ʾAvraham|ʾAvřāhām]] 的第一个儿子同名，就是 [[Hagar|Hāgāř]] 生的那一个（*创世记* 16:15）。
+可见这家人在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）有些地位。但关于这位父亲，我们不知道别的。他和 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）的第一个儿子同名，就是 [[Hagar|Hāgāř]]（哈¯加¯尔）生的那一个（*创世记* 16:15）。
 
 ## 另见
 
-儿子：[[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]。
+儿子：[[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]（泽瓦德雅¯胡¯）。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl，ʾAvřāhām 的儿子]]
-- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl，ʾĀtsél 的儿子]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl，Nəthanyāh 的儿子]]
-- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl，Yəhōḥānān 的儿子]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl，Pashḥūř 家族的 kohén]]
+- [[Yishmaʿeʾl|Yishmāʿéʾl（易什玛¯蔼′勒），ʾAvřāhām（阿弗喇¯哈¯姆）的儿子]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl（易什玛¯蔼′勒），ʾĀtsél（阿¯采勒）的儿子]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl（易什玛¯蔼′勒），Nəthanyāh（讷撒恩雅¯°）的儿子]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl（易什玛¯蔼′勒），Yəhōḥānān（耶荷¯海¯纳¯恩）的儿子]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl（易什玛¯蔼′勒），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

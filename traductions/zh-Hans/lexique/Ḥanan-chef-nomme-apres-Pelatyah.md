@@ -1,4 +1,4 @@
-# Ḥānān，名字排在 Pəlatyāh 后面的首领
+# Ḥānān（海¯纳¯恩），名字排在 Pəlatyāh（珀拉特雅¯°）后面的首领
 
 ## 读音
 
@@ -7,13 +7,13 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥānān* / חָנָן）的意思是“仁慈的”。它来自 *ḥānan*，带着善意俯身对待一个人。
+（*Ḥānān* / חָנָן）（海¯纳¯恩）的意思是“仁慈的”。它来自 *ḥānan*（海¯纳恩），带着善意俯身对待一个人。
 
-## 一份文件上的三个 Ḥānān
+## 一份文件上的三个 Ḥānān（海¯纳¯恩）
 
-在誓约上盖印的人当中，Ḥānān 写了三次。[[Ḥanan-qui-explique-la-torah|头一个]]是 [[Lewi|Léwī]] 族的人（*尼希米记* 10:11 (10:10)）。另外两个是百姓的首领。这一个排在 [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]] 和 [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh]] 中间（*尼希米记* 10:23 (10:22)）。再过四节，才是[[Ḥanan-qui-signe-avant-ʿAnan|另一个]]。
+在誓约上盖印的人当中，Ḥānān（海¯纳¯恩）写了三次。[[Ḥanan-qui-explique-la-torah|头一个]]是 [[Lewi|Léwī]]（莱威¯）族的人（*尼希米记* 10:11 (10:10)）。另外两个是百姓的首领。这一个排在 [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]]（珀拉特雅¯°）和 [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh]]（亚˘纳¯雅¯°）中间（*尼希米记* 10:23 (10:22)）。再过四节，才是[[Ḥanan-qui-signe-avant-ʿAnan|另一个]]。
 
 他是谁的儿子，他带领哪个家族，我们都不知道。
 
@@ -21,15 +21,15 @@
 
 另有九个人也叫这个名字。
 
-- [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān，圣殿仆役的祖先]]
-- [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān，Qayyāfāʾ 的岳父]]
-- [[Ḥanan-enfant-de-Maʿakhah|Ḥānān，Maʿăkhāh 的孩子]]
-- [[Ḥanan-fils-d-ʾAtsel|Ḥānān，ʾĀtsél 的儿子]]
-- [[Ḥanan-fils-de-Shashaq|Ḥānān，Shāshāq 的儿子]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān，Yigdalyāhū 的儿子]]
-- [[Ḥanan-fils-de-Zakkur|Ḥānān，Zakkūř 的儿子]]
-- [[Ḥanan-qui-explique-la-torah|Ḥānān，讲解 tōřāh 的人]]
-- [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān，在 ʿĀnān 前面签名的人]]
+- [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān（海¯纳¯恩），圣殿仆役的祖先]]
+- [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān（海¯纳¯恩），Qayyāfāʾ（喀伊雅¯法¯′）的岳父]]
+- [[Ḥanan-enfant-de-Maʿakhah|Ḥānān（海¯纳¯恩），Maʿăkhāh（玛亚˘桦¯°）的孩子]]
+- [[Ḥanan-fils-d-ʾAtsel|Ḥānān（海¯纳¯恩），ʾĀtsél（阿¯采勒）的儿子]]
+- [[Ḥanan-fils-de-Shashaq|Ḥānān（海¯纳¯恩），Shāshāq（沙¯沙¯刻）的儿子]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān（海¯纳¯恩），Yigdalyāhū（易格达勒雅¯胡¯）的儿子]]
+- [[Ḥanan-fils-de-Zakkur|Ḥānān（海¯纳¯恩），Zakkūř（扎克库¯尔）的儿子]]
+- [[Ḥanan-qui-explique-la-torah|Ḥānān（海¯纳¯恩），讲解 tōřāh（托¯喇¯°）的人]]
+- [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān（海¯纳¯恩），在 ʿĀnān（亚¯纳¯恩）前面签名的人]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʿĂzařyāhū、ʿŌdédの息子
+# ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、ʿŌdéd（ʿオーデーㇳ゙）の息子
 
 ## 発音
 
@@ -9,30 +9,30 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ)は「**YHWH**は助けた」という意味です。
+(*ʿĂzařyāhū* / עֲזַרְיָהוּ)（ʿア˘ザㇽヤーフー）は「**YHWH**は助けた」という意味です。
 
 ## 王を迎えに出る
 
-**mèlèkh**の[[ʾAsaʾ|ʾĀsāʾ]]は、とてつもなく大きな軍を破ったばかりです。**ʾĔlohīm**の**řūaḥ**、神の息が、ʿĂzařyāhūの上に来ます（*歴代誌下* 15:1）。彼は王を迎えに出て、あなたたちがともにいるとき、**YHWH**もあなたたちとともにいる、と告げます。そして言い足します。「*あなたたちが彼を探すなら、彼は見いだされる*」（*歴代誌下* 15:2）。終わりは励ましの言葉です。手をゆるめてはならない、と。[[ʾAsaʾ|ʾĀsāʾ]]は耳を傾け、偶像をその地から取り除かせます。
+**mèlèkh**（メレ゚ッㇸ）の[[ʾAsaʾ|ʾĀsāʾ]]（アーサーʾ）は、とてつもなく大きな軍を破ったばかりです。**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）の**řūaḥ**（ルーァʿㇵ）、神の息が、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の上に来ます（*歴代誌下* 15:1）。彼は王を迎えに出て、あなたたちがともにいるとき、**YHWH**もあなたたちとともにいる、と告げます。そして言い足します。「*あなたたちが彼を探すなら、彼は見いだされる*」（*歴代誌下* 15:2）。終わりは励ましの言葉です。手をゆるめてはならない、と。[[ʾAsaʾ|ʾĀsāʾ]]（アーサーʾ）は耳を傾け、偶像をその地から取り除かせます。
 
 ## あわせて読む
 
-家：父[[ʿOded-pere-de-ʿAzaryahu|ʿŌdéd]]。
+家：父[[ʿOded-pere-de-ʿAzaryahu|ʿŌdéd]]（ʿオーデーㇳ゙）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū、Nāthānの息子]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū、Yəhallèlʾélの息子]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū、Yəhōḥānānの息子]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū、Yəřoḥāmの息子]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū、ʿŌvédの息子]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū、ʿUzziyyāhūの時代のkohénの長]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū、Ḥizqiyyāhūの時代のkohénの長]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū、Yōʾélの父]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Nāthān（ナーサ゚ーン）の息子]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yəhallèlʾél（イェ˘ハッレ゚ㇽ゚エーㇽ゚）の息子]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yəhōḥānān（イェ˘ホーʿハーナーン）の息子]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、ʿŌvéd（ʿオーヴェーㇳ゙）の息子]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の時代のkohén（コヘーン）の長]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代のkohén（コヘーン）の長]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yōʾél（ヨーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 

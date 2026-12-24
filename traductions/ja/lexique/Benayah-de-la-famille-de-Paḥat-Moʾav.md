@@ -1,4 +1,4 @@
-# Bənāyāh、Paḥath Mōʾāvの一族の人
+# Bənāyāh（ベ˘ナーヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人
 
 ## 発音
 
@@ -7,24 +7,24 @@
 - *be*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bənāyāh* / בְּנָיָה)は「Yāhは建てた」という意味です。Yāhは**YHWH**の短い形です。
+(*Bənāyāh* / בְּנָיָה)（ベ˘ナーヤー）は「Yāhは建てた」という意味です。Yāhは**YHWH**の短い形です。
 
-## 一覧の四人のBənāyāhの一人
+## 一覧の四人のBənāyāh（ベ˘ナーヤー）の一人
 
-Bənāyāhという名の四人の男が、四つの違う一族で、よその国の女性をめとりました（*エズラ記* 10:25、30、35と43）。この人は[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]の一族の人です。[[Bavel|Bāvèl]]からの最初の帰還で、最も人数の多かった一族の一つで、男は2812人です（*エズラ記* 2:6）。彼の行にある八つの名の三番目で、[[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]]と[[Kelal|Kəlāl]]の後です。聖書は彼について、ほかに何も語っていません。
+Bənāyāh（ベ˘ナーヤー）という名の四人の男が、四つの違う一族で、よその国の女性をめとりました（*エズラ記* 10:25、30、35と43）。この人は[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（パʿハㇲ゚・モーアーヴ）の一族の人です。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの最初の帰還で、最も人数の多かった一族の一つで、男は2812人です（*エズラ記* 2:6）。彼の行にある八つの名の三番目で、[[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]]（ʿアㇳ゙ナーʾ）と[[Kelal|Kəlāl]]（ケ˘ラ゚ーㇽ゚）の後です。聖書は彼について、ほかに何も語っていません。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Benayah-de-Pirʿaton|PiřʿāthōnのBənāyāh]]
-- [[Benayah-de-la-famille-de-Nevo|Bənāyāh、Nəvōの一族の人]]
-- [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh、Pařʿoshの一族の人]]
-- [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh、Bānīの第二の一族の人]]
-- [[Benayah-de-la-tribu-de-Shimʿon|Bənāyāh、Shimʿōnの部族の人]]
-- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh、Yəʿīʾélの息子]]
+- [[Benayah-de-Pirʿaton|Piřʿāthōn（ピㇽʿアーソ゚ーン）のBənāyāh（ベ˘ナーヤー）]]
+- [[Benayah-de-la-famille-de-Nevo|Bənāyāh（ベ˘ナーヤー）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh（ベ˘ナーヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
+- [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh（ベ˘ナーヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Benayah-de-la-tribu-de-Shimʿon|Bənāyāh（ベ˘ナーヤー）、Shimʿōn（シㇺʿオーン）の部族の人]]
+- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh（ベ˘ナーヤー）、Yəʿīʾél（イェ˘ʿイーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

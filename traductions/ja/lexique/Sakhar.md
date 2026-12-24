@@ -1,4 +1,4 @@
-# Sākhāř
+# Sākhāř（サーッハーㇽ）
 
 ## 発音
 
@@ -7,19 +7,19 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Sākhāř* / שָׂכָר)は「報酬」、働いた人に渡すもの、という意味です。
+(*Sākhāř* / שָׂכָר)（サーッハーㇽ）は「報酬」、働いた人に渡すもの、という意味です。
 
 ## 八人のうちの四番目
 
-Sākhāřは、[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]の八人の息子の一人です（*歴代誌上* 26:4）。弟の一人は[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]といい、二つの名には同じ語が響いています。この人たちは、**YHWH**の家の門と倉を守ります。息子や兄弟を合わせて六十二人、「*奉仕のための力を持つ*」たくましい男たちです（*歴代誌上* 26:8）。
+Sākhāř（サーッハーㇽ）は、[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）の八人の息子の一人です（*歴代誌上* 26:4）。弟の一人は[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（イィッサーッハーㇽ）といい、二つの名には同じ語が響いています。この人たちは、**YHWH**の家の門と倉を守ります。息子や兄弟を合わせて六十二人、「*奉仕のための力を持つ*」たくましい男たちです（*歴代誌上* 26:8）。
 
 ## あわせて読む
 
-家：父[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]。
+家：父[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）。
 
-兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]、[[Peʿulletay|Pəʿulləthay]]。
+兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]（ʿアㇺミーエーㇽ゚）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（イィッサーッハーㇽ）、[[Peʿulletay|Pəʿulləthay]]（ペ˘ʿウッレ゚˘サ゚ィ）。
 
 ## どうして分かるのか
 

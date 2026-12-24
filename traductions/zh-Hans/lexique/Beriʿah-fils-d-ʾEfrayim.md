@@ -1,4 +1,4 @@
-# Bəřīʿāh，ʾÈfřayim 的儿子
+# Bəřīʿāh（伯哩¯亚¯°），ʾÈfřayim（艾夫喇易姆）的儿子
 
 ## 读音
 
@@ -9,33 +9,33 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Bəřīʿāh* / בְּרִיעָה）。文本用谐音来解释这个名字：*Bəřīʿāh* 听起来像 *bəřāʿāh*，“在苦难中”。
+（*Bəřīʿāh* / בְּרִיעָה）（伯哩¯亚¯°）。文本用谐音来解释这个名字：*Bəřīʿāh*（伯哩¯亚¯°）听起来像 *bəřāʿāh*，“在苦难中”。
 
 ## 丧事以后的孩子
 
-[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] 刚刚失去了几个儿子，他们被 [[Gat|Gath]] 人杀了。他哀哭了很久。他的兄弟们来安慰他。
+[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（艾夫喇易姆）刚刚失去了几个儿子，他们被 [[Gat|Gath]]（加思）人杀了。他哀哭了很久。他的兄弟们来安慰他。
 
-后来他到自己的 **ʾishshāh** 那里去。她怀了孕，生下一个儿子。父亲给他起名 Bəřīʿāh，“*因为他家里有苦难*”（*历代志上* 7:23）。==这个新生的孩子，名字里带着父亲的悲伤。==
+后来他到自己的 **ʾishshāh**（以什沙¯°）那里去。她怀了孕，生下一个儿子。父亲给他起名 Bəřīʿāh（伯哩¯亚¯°），“*因为他家里有苦难*”（*历代志上* 7:23）。==这个新生的孩子，名字里带着父亲的悲伤。==
 
-在别的家族里，还有三个人也叫 Bəřīʿāh。没有哪个故事解释他们的名字。
+在别的家族里，还有三个人也叫 Bəřīʿāh（伯哩¯亚¯°）。没有哪个故事解释他们的名字。
 
 ## 另见
 
-家人：父亲 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]。
+家人：父亲 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（艾夫喇易姆）。
 
-兄弟：[[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]]、[[Bekher-fils-d-ʾEfrayim|Bèkhèř]]、[[Taḥan-fils-d-ʾEfrayim|Taḥan]]、[[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř]] 和 [[ʾElʿad|ʾÈlʿād]]。
+兄弟：[[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]]（舒¯噻拉合）、[[Bekher-fils-d-ʾEfrayim|Bèkhèř]]（别淮尔）、[[Taḥan-fils-d-ʾEfrayim|Taḥan]]（塔海恩）、[[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř]]（蔼择尔）和 [[ʾElʿad|ʾÈlʿād]]（艾勒亚¯德）。
 
-儿女：[[Sheʾerah|Shèʾĕřāh]]、[[Refaḥ|Řèfaḥ]] 和 [[Reshef|Řèshèf]]。
+儿女：[[Sheʾerah|Shèʾĕřāh]]（榭艾˘喇¯°）、[[Refaḥ|Řèfaḥ]]（咧法合）和 [[Reshef|Řèshèf]]（咧榭夫）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh，在 ʾAyyālōn 的首领]]
-- [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh，ʾĀshéř 的儿子]]
-- [[Beriʿah-fils-de-Shimʿi|Bəřīʿāh，Shimʿī 的儿子]]
+- [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh（伯哩亚¯°），在 ʾAyyālōn（阿伊雅¯罗¯恩）的首领]]
+- [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh（伯哩¯亚¯°），ʾĀshéř（阿¯谢尔）的儿子]]
+- [[Beriʿah-fils-de-Shimʿi|Bəřīʿāh（伯哩¯亚¯°），Shimʿī（席姆依¯）的儿子]]
 
 ## 我们从哪里知道
 

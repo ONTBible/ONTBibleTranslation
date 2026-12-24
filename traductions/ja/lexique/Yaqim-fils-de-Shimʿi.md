@@ -1,4 +1,4 @@
-# Yāqīm、Shimʿīの息子
+# Yāqīm（ヤーʿキーㇺ）、Shimʿī（シㇺʿイー）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
 - *m*：はっきり聞こえます。「イ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yāqīm* / יָקִים)。この名は「彼は起こす」、もう一度立たせる、という意味です。
+(*Yāqīm* / יָקִים)（ヤーʿキーㇺ）。この名は「彼は起こす」、もう一度立たせる、という意味です。
 
 ## 九人兄弟の一番目
 
-[[Binyamin|Binyāmin]]の一覧は、[[Shimʿi-pere-de-Yaqim|Shimʿī]]の息子たちに来ます。三つの節に九人います。Yāqīmは一番目です（*歴代誌上* 8:19）。
+[[Binyamin|Binyāmin]]（ビンヤーミン）の一覧は、[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）の息子たちに来ます。三つの節に九人います。Yāqīm（ヤーʿキーㇺ）は一番目です（*歴代誌上* 8:19）。
 
-聖書の中のもう一人の[[Yaqim-kohen-du-douzieme-tour|Yāqīm]]は、[[Yaqim-kohen-du-douzieme-tour|あるkohén]]だけです。[[Dawid|Dāwid]]の時代、**kohănīm**の家族がどの順で聖所に仕えに来るかを、くじで決めます。彼の家族は十二番目に当たります（*歴代誌上* 24:12）。
+聖書の中のもう一人の[[Yaqim-kohen-du-douzieme-tour|Yāqīm]]（ヤーʿキーㇺ）は、[[Yaqim-kohen-du-douzieme-tour|あるkohén（コヘーン）]]だけです。[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代、**kohănīm**（コハ˘ニーㇺ）の家族がどの順で聖所に仕えに来るかを、くじで決めます。彼の家族は十二番目に当たります（*歴代誌上* 24:12）。
 
 ## あわせて読む
 
-家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]。
+家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）。
 
-兄弟：[[Zikhri-fils-de-Shimʿi|Zikhřī]]、[[Zavdi-fils-de-Shimʿi|Zavdī]]、[[ʾEliʿenay|ʾĔlīʿénay]]、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]、[[Beraʾyah|Bəřāʾyāh]]、[[Shimrat|Shimřāth]]。
+兄弟：[[Zikhri-fils-de-Shimʿi|Zikhřī]]（ズィッㇶリー）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（ザヴディー）、[[ʾEliʿenay|ʾĔlīʿénay]]（エ˘リ゚ーʿエーナィ）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（ツィッレ゚˘サ゚ィ）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（ʿア˘ダーヤー）、[[Beraʾyah|Bəřāʾyāh]]（ベ˘ラーʾヤー）、[[Shimrat|Shimřāth]]（シㇺラーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Yaqim-kohen-du-douzieme-tour|Yāqīm、第十二の組のkohén]]
+- [[Yaqim-kohen-du-douzieme-tour|Yāqīm（ヤーʿキーㇺ）、第十二の組のkohén（コヘーン）]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# ʾÈtsbōn，Bèlaʿ 的儿子
+# ʾÈtsbōn（艾茨博¯恩），Bèlaʿ（别拉鄂）的儿子
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *ts*：一口气发出来，像拼音的 z（“杂”）。后面的 i 读“衣”。
 - *n*：要发出来：先发 *o*，再用舌尖抵住上齿龈发 *n*，不要读成 ong。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾÈtsbōn* / אֶצְבּוֹן）。我们不知道这个名字是什么意思。
+（*ʾÈtsbōn* / אֶצְבּוֹן）（艾茨博¯恩）。我们不知道这个名字是什么意思。
 
 ## 别处找不到的五个名字
 
-[[Belaʿ-fils-de-Binyamin|Bèlaʿ]] 是 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] 的长子，他有五个儿子，ʾÈtsbōn 是第一个（*历代志上* 7:7）。到了下一章，同一卷书又给出另一份 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] 儿子的名单（*历代志上* 8:3-5）。先前那五个，一个也不在里面。“儿子”这个词也可以指更远的后代。这两份名单也许来自两个时代。
+[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）是 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）的长子，他有五个儿子，ʾÈtsbōn（艾茨博¯恩）是第一个（*历代志上* 7:7）。到了下一章，同一卷书又给出另一份 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）儿子的名单（*历代志上* 8:3-5）。先前那五个，一个也不在里面。“儿子”这个词也可以指更远的后代。这两份名单也许来自两个时代。
 
-[[ʾEtsbon-fils-de-Gad|另一个 ʾÈtsbōn]] 是 [[Gad-fils-de-Yaʿaqov|Gād]] 的儿子（*创世记* 46:16）。
+[[ʾEtsbon-fils-de-Gad|另一个 ʾÈtsbōn（艾茨博¯恩）]] 是 [[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）的儿子（*创世记* 46:16）。
 
 ## 另见
 
-家人：父亲 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]。
+家人：父亲 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]、[[ʿIri|ʿĪřī]]、[[ʾAddar|ʾAddāř]]、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] 和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（阿尔德）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（纳亚˘玛¯恩）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（伍兹济¯）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（伍兹济¯埃勒）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（耶哩¯摩¯思）、[[ʿIri|ʿĪřī]]（依¯哩¯）、[[ʾAddar|ʾAddāř]]（阿德达¯尔）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（盖喇¯′）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（阿˘维¯胡¯德）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（阿˘维¯舒¯娅鄂）和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]（阿˘豁¯娅合）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʾEtsbon-fils-de-Gad|ʾÈtsbōn，Gād 的儿子]]
+- [[ʾEtsbon-fils-de-Gad|ʾÈtsbōn（艾茨博¯恩），Gād（加¯德）的儿子]]
 
 ## 我们从哪里知道
 

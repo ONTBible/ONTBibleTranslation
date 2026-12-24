@@ -1,4 +1,4 @@
-# Shabbəthay，牵涉到婚姻那件事的人
+# Shabbəthay（沙卜伯撒伊），牵涉到婚姻那件事的人
 
 ## 读音
 
@@ -9,22 +9,22 @@
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 - *bb*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shabbəthay* / שַׁבְּתַי）来自 *shabbāth*，第七日，就是停下工作的那一天。
+（*Shabbəthay* / שַׁבְּתַי）（沙卜伯撒伊）来自 *shabbāth*，第七日，就是停下工作的那一天。
 
-## “那个 Léwī 族的人”
+## “那个 Léwī（莱威¯）族的人”
 
-这一节提到四个人，只有 Shabbəthay 写出了支派：他是“*那个 [[Lewi|Léwī]] 族的人*”。在娶外族女子这件事上，他和 [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] 一起支持 [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] 和 [[Yaḥzeyah|Yaḥzəyāh]]（*以斯拉记* 10:15）。我们不知道，他们是反对这件事，还是主持这件事。
+这一节提到四个人，只有 Shabbəthay（沙卜伯撒伊）写出了支派：他是“*那个 [[Lewi|Léwī]]（莱威¯）族的人*”。在娶外族女子这件事上，他和 [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]]（默舒勒拉¯姆）一起支持 [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]]（约¯纳¯撒¯恩）和 [[Yaḥzeyah|Yaḥzəyāh]]（雅合泽雅¯°；*以斯拉记* 10:15）。我们不知道，他们是反对这件事，还是主持这件事。
 
-后来有一个 [[Shabbetay-qui-explique-la-torah|Shabbəthay]]，向百姓讲解 [[Mosheh|Moshèh]] 的教导（*尼希米记* 8:7）。这个名字很少见。也许就是他。
+后来有一个 [[Shabbetay-qui-explique-la-torah|Shabbəthay]]（沙卜伯撒伊），向百姓讲解 [[Mosheh|Moshèh]]（摩榭°）的教导（*尼希米记* 8:7）。这个名字很少见。也许就是他。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Shabbetay-charge-des-travaux-du-dehors|Shabbəthay，负责外面工作的人]]
-- [[Shabbetay-qui-explique-la-torah|Shabbəthay，讲解 tōřāh 的人]]
+- [[Shabbetay-charge-des-travaux-du-dehors|Shabbəthay（沙卜伯撒伊），负责外面工作的人]]
+- [[Shabbetay-qui-explique-la-torah|Shabbəthay（沙卜伯撒伊），讲解 tōřāh（托¯喇¯°）的人]]
 
 ## 我们从哪里知道
 

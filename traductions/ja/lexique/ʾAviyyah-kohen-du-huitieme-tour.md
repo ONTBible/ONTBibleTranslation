@@ -1,4 +1,4 @@
-# ʾĂviyyāh、第八の組のkohén
+# ʾĂviyyāh（ア˘ヴィッヤー）、第八の組のkohén（コヘーン）
 
 ## 発音
 
@@ -9,26 +9,26 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂviyyāh* / אֲבִיָּה)は「Yāhはわたしの父だ」という意味です。Yāhは**YHWH**の短い形です。
+(*ʾĂviyyāh* / אֲבִיָּה)（ア˘ヴィッヤー）は「Yāhはわたしの父だ」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 千年後に
 
-[[Dawid|Dāwid]]の時代、**kohănīm**の務めの組の八番目が、くじでʾĂviyyāhに当たります（*歴代誌上* 24:10）。二十四の名の中の一つにすぎないように見えます。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代、**kohănīm**（コハ˘ニーㇺ）の務めの組の八番目が、くじでʾĂviyyāh（ア˘ヴィッヤー）に当たります（*歴代誌上* 24:10）。二十四の名の中の一つにすぎないように見えます。
 
-およそ千年後のヘロデの時代にも、組はまだ続いています。*ルカ福音書* 1:5は、[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]という名の**kohén**を「*ʾĂviyyāhの組の者*」と紹介しています。[[Yarden|Yařdén]]で人々を水に沈める[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]の、父になる人です。彼が**YHWH**の家に入って香をたくのは、自分の組が務めに当たっているときのことです（*ルカ福音書* 1:8-9）。
+およそ千年後のヘロデの時代にも、組はまだ続いています。*ルカ福音書* 1:5は、[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）という名の**kohén**（コヘーン）を「*ʾĂviyyāh（ア˘ヴィッヤー）の組の者*」と紹介しています。[[Yarden|Yařdén]]（ヤㇽデーン）で人々を水に沈める[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（ヨーʿハーナーン）の、父になる人です。彼が**YHWH**の家に入って香をたくのは、自分の組が務めに当たっているときのことです（*ルカ福音書* 1:8-9）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh、Ḥètsřōnの妻]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh、Bèkhèřの息子]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh、Shəmūʾélの息子]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh、Yāřovʿāmの息子]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh、Řəḥavʿāmの息子]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh、Bāvèlから帰ったkohén]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh（ア˘ヴィッヤー）、Ḥètsřōn（ʿヘツローン）の妻]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh（ア˘ヴィッヤー）、Bèkhèř（ベッヘㇽ）の息子]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh（ア˘ヴィッヤー）、Shəmūʾél（シェ˘ムーエーㇽ゚）の息子]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh（ア˘ヴィッヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh（ア˘ヴィッヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh（ア˘ヴィッヤー）、Bāvèl（バーヴェㇽ゚）から帰ったkohén（コヘーン）]]
 
 ## どうして分かるのか
 

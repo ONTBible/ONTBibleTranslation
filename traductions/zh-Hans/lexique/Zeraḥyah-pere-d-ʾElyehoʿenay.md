@@ -1,4 +1,4 @@
-# Zəřaḥyāh，ʾÈlyəhōʿénay 的父亲
+# Zəřaḥyāh（泽喇合雅¯°），ʾÈlyəhōʿénay（艾勒耶荷¯蔼纳伊）的父亲
 
 ## 读音
 
@@ -9,25 +9,25 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zəřaḥyāh* / זְרַחְיָה）的意思是“Yāh 升起了”，像太阳升起那样。Yāh 是 **YHWH** 的简短形式。
+（*Zəřaḥyāh* / זְרַחְיָה）（泽喇合雅¯°）的意思是“Yāh 升起了”，像太阳升起那样。Yāh 是 **YHWH** 的简短形式。
 
 ## 因儿子而留名
 
-Zəřaḥyāh 属于流放在 [[Bavel|Bāvèl]] 的 [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] 家族。他的儿子 [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] 从那里带两百个男人回 [[Yerushalayim|Yəřūshālayim]]（*以斯拉记* 8:4）。他自己有没有走这趟路，我们不知道。
+Zəřaḥyāh（泽喇合雅¯°）属于流放在 [[Bavel|Bāvèl]]（巴¯苇勒）的 [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（帕海思·摩¯阿¯弗）家族。他的儿子 [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]]（艾勒耶荷¯蔼纳伊）从那里带两百个男人回 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆；*以斯拉记* 8:4）。他自己有没有走这趟路，我们不知道。
 
-更早还有一个 [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]]，是带领这次归来的 **kohén** [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 的祖先（*以斯拉记* 7:4）。
+更早还有一个 [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]]（泽喇合雅¯°），是带领这次归来的 **kohén**（科亥恩） [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）的祖先（*以斯拉记* 7:4）。
 
 ## 另见
 
-儿子：[[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]]。
+儿子：[[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]]（艾勒耶荷¯蔼纳伊）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh，ʿUzzī 的儿子]]
+- [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh（泽喇合雅¯°），ʿUzzī（伍兹济¯）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʿAqqūv，ʾÈlyōʿénay 的儿子
+# ʿAqqūv（亚刻窟¯弗），ʾÈlyōʿénay（艾勒约¯蔼纳伊）的儿子
 
 ## 读音
 
@@ -10,27 +10,27 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *qq*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿAqqūv* / עַקּוּב）。这个名字很像动词 *ʿāqav*，抓住脚跟，或者欺骗。在 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] 的名字里，听见的也是这个动词。
+（*ʿAqqūv* / עַקּוּב）（亚刻窟¯弗）。这个名字很像动词 *ʿāqav*，抓住脚跟，或者欺骗。在 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）的名字里，听见的也是这个动词。
 
 ## 七个兄弟的正中间
 
-[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] 有七个儿子。ʿAqqūv 是第四个，正好在中间：前面三个，后面三个（*历代志上* 3:24）。他们属于 [[Dawid|Dāwid]] 家，生活在从 [[Bavel|Bāvèl]] 归来以后很久。那个时期，还有别的 ʿAqqūv 在 [[Yerushalayim|Yəřūshālayim]] 供职。[[ʿAqquv-chef-d-une-famille-de-portiers|一个]]是守门人（*历代志上* 9:17），[[ʿAqquv-qui-explique-la-torah|另一个]]向百姓讲解律法（*尼希米记* 8:7）。
+[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）有七个儿子。ʿAqqūv（亚刻窟¯弗）是第四个，正好在中间：前面三个，后面三个（*历代志上* 3:24）。他们属于 [[Dawid|Dāwid]]（达¯威德）家，生活在从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后很久。那个时期，还有别的 ʿAqqūv（亚刻窟¯弗）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）供职。[[ʿAqquv-chef-d-une-famille-de-portiers|一个]]是守门人（*历代志上* 9:17），[[ʿAqquv-qui-explique-la-torah|另一个]]向百姓讲解律法（*尼希米记* 8:7）。
 
 ## 另见
 
-家人：父亲 [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]。
+家人：父亲 [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）。
 
-兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]、[[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]]、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]、[[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] 和 [[ʿAnani|ʿĂnānī]]。
+兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]（荷¯达邬雅¯°）、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（艾勒雅¯席¯弗）、[[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]]（珀拉¯雅¯°）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（约¯海¯纳¯恩）、[[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]]（得拉¯雅¯°）和 [[ʿAnani|ʿĂnānī]]（亚˘纳¯尼¯）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[ʿAqquv-ancêtre-de-serviteurs-du-temple|ʿAqqūv，圣殿仆役的祖先]]
-- [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv，一个守门人家族的首领]]
-- [[ʿAqquv-qui-explique-la-torah|ʿAqqūv，讲解 tōřāh 的人]]
+- [[ʿAqquv-ancêtre-de-serviteurs-du-temple|ʿAqqūv（亚刻窟¯弗），圣殿仆役的祖先]]
+- [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv（亚刻窟¯弗），一个守门人家族的首领]]
+- [[ʿAqquv-qui-explique-la-torah|ʿAqqūv（亚刻窟¯弗），讲解 tōřāh（托¯喇¯°）的人]]
 
 ## 我们从哪里知道
 

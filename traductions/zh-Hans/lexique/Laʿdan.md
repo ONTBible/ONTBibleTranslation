@@ -1,4 +1,4 @@
-# Laʿdān
+# Laʿdān（拉鄂达¯恩）
 
 ## 读音
 
@@ -7,21 +7,21 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Laʿdān* / לַעְדָּן）。我们不知道这个名字是什么意思。
+（*Laʿdān* / לַעְדָּן）（拉鄂达¯恩）。我们不知道这个名字是什么意思。
 
 ## 荒漠里一位首领的祖父
 
-Laʿdān 是 [[Taḥan-fils-de-Telaḥ|Taḥan]] 的儿子，[[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]] 的父亲，属于 [[ʾEfrayim|ʾÈfřayim]] 支派（*历代志上* 7:26）。
+Laʿdān（拉鄂达¯恩）是 [[Taḥan-fils-de-Telaḥ|Taḥan]]（塔海恩）的儿子，[[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]]（亚姆米¯胡¯德）的父亲，属于 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）支派（*历代志上* 7:26）。
 
-他的孙子 [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]，我们从另一卷书里认识。[[Mosheh|Moshèh]] 在荒漠里数点百姓的时候，每个支派有一个人站在他身边。[[ʾEfrayim|ʾÈfřayim]] 的那一位是“[[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]] *的儿子 [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]*”（*民数记* 1:10）。这位 [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]] 的孙子就是 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]。
+他的孙子 [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]（艾˘利¯沙¯玛¯鄂），我们从另一卷书里认识。[[Mosheh|Moshèh]]（摩榭°）在荒漠里数点百姓的时候，每个支派有一个人站在他身边。[[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）的那一位是“[[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]]（亚姆米¯胡¯德）*的儿子 [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]*（艾˘利¯沙¯玛¯鄂）”（*民数记* 1:10）。这位 [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]（艾˘利¯沙¯玛¯鄂）的孙子就是 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）。
 
 ## 另见
 
-家人：父亲 [[Taḥan-fils-de-Telaḥ|Taḥan]]。
+家人：父亲 [[Taḥan-fils-de-Telaḥ|Taḥan]]（塔海恩）。
 
-儿子：[[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]]。
+儿子：[[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]]（亚姆米¯胡¯德）。
 
 ## 我们从哪里知道
 

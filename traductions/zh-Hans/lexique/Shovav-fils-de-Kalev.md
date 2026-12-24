@@ -1,4 +1,4 @@
-# Shōvāv，Kālév 的儿子
+# Shōvāv（硕¯瓦¯弗），Kālév（卡¯莱弗）的儿子
 
 ## 读音
 
@@ -7,27 +7,27 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shōvāv* / שׁוֹבָב）。同一个词的意思是“背离的人”，转身走开的人。为什么给孩子起这样的名字，我们不知道。
+（*Shōvāv* / שׁוֹבָב）（硕¯瓦¯弗）。同一个词的意思是“背离的人”，转身走开的人。为什么给孩子起这样的名字，我们不知道。
 
 ## 在两兄弟之间
 
-在 [[Kalev-fils-de-Ḥetsron|Kālév]] 孩子的名单里，Shōvāv 排在 [[Yesher|Yéshèř]] 和 [[ʾArdon|ʾAřdōn]] 中间（*历代志上* 2:18）。提到他的只有这一次。
+在 [[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）孩子的名单里，Shōvāv（硕¯瓦¯弗）排在 [[Yesher|Yéshèř]]（叶榭尔）和 [[ʾArdon|ʾAřdōn]]（阿尔多¯恩）中间（*历代志上* 2:18）。提到他的只有这一次。
 
-这个名字没有从 [[Yehudah|Yəhūdāh]] 家消失。许多代以后，[[Dawid|Dāwid]] 给生在 [[Yerushalayim|Yəřūshālayim]] 的一个儿子也起了这个名字：[[Shovav-fils-de-Dawid|Shōvāv]]，[[Shelomoh|Shəlomoh]] 的兄弟（*撒母耳记下* 5:14）。
+这个名字没有从 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）家消失。许多代以后，[[Dawid|Dāwid]]（达¯威德）给生在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的一个儿子也起了这个名字：[[Shovav-fils-de-Dawid|Shōvāv]]（硕¯瓦¯弗），[[Shelomoh|Shəlomoh]]（舍罗摩°）的兄弟（*撒母耳记下* 5:14）。
 
 ## 另见
 
-父母：父亲 [[Kalev-fils-de-Ḥetsron|Kālév]]，母亲 [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]。
+父母：父亲 [[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗），母亲 [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]（亚˘祖¯瓦¯°）。
 
-兄弟姐妹：[[Ḥur-de-Yehudah|Ḥūř]]、[[Yesher|Yéshèř]]、[[ʾArdon|ʾAřdōn]]、[[Meshaʿ-fils-de-Kalev|Méshāʿ]]、[[Ḥaran-fils-de-Kalev|Ḥāřān]]、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]]、[[Gazez-fils-de-Kalev|Gāzéz]]、[[Shever|Shèvèř]] 和 [[Tirḥanah|Tiřḥănāh]]，还有其他人。
+兄弟姐妹：[[Ḥur-de-Yehudah|Ḥūř]]（户¯尔）、[[Yesher|Yéshèř]]（叶榭尔）、[[ʾArdon|ʾAřdōn]]（阿尔多¯恩）、[[Meshaʿ-fils-de-Kalev|Méshāʿ]]（梅沙¯鄂）、[[Ḥaran-fils-de-Kalev|Ḥāřān]]（海¯喇¯恩）、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]]（摩¯察¯′）、[[Gazez-fils-de-Kalev|Gāzéz]]（加¯载兹）、[[Shever|Shèvèř]]（榭苇尔）和 [[Tirḥanah|Tiřḥănāh]]（提尔海˘纳¯°），还有其他人。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Shovav-fils-de-Dawid|Shōvāv，Dāwid 的儿子]]
+- [[Shovav-fils-de-Dawid|Shōvāv（硕¯瓦¯弗），Dāwid（达¯威德）的儿子]]
 
 ## 我们从哪里知道
 

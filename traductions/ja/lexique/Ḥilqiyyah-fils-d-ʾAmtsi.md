@@ -1,4 +1,4 @@
-# Ḥilqiyyāh、ʾAmtsīの息子
+# Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）、ʾAmtsī（アㇺツィー）の息子
 
 ## 発音
 
@@ -9,28 +9,28 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥilqiyyāh* / חִלְקִיָּה)。この名は「わたしの分はYāh」という意味です。Yāhは**YHWH**の短い形です。
+(*Ḥilqiyyāh* / חִלְקִיָּה)（ʿヒㇽ゚ʿキッヤー）。この名は「わたしの分はYāh」という意味です。Yāhは**YHWH**の短い形です。
 
-## Léwīの人によく似合う名
+## Léwī（レ゚ーウィー）の人によく似合う名
 
-Ḥilqiyyāhは[[Lewi|Léwī]]の部族の人で、歌い手[[ʾEtan-fils-de-Qishi|ʾÉthān]]の先祖の一人です。[[ʾAmtsi-fils-de-Bani|ʾAmtsī]]の息子で、[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]]の父です（*歴代誌上* 6:30 (6:45)）。
+Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）は[[Lewi|Léwī]]（レ゚ーウィー）の部族の人で、歌い手[[ʾEtan-fils-de-Qishi|ʾÉthān]]（エーサ゚ーン）の先祖の一人です。[[ʾAmtsi-fils-de-Bani|ʾAmtsī]]（アㇺツィー）の息子で、[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]]（ア˘マツヤー）の父です（*歴代誌上* 6:30 (6:45)）。
 
-地が分けられたとき、[[Lewi|Léwī]]の部族は、ほかの部族のような領地を受け取りませんでした。「*わたしがあなたの分である*」と、**YHWH**は[[ʾAharon|ʾAhăřon]]に言っていました（*民数記* 18:20）。Ḥilqiyyāhの名は、それと同じ語*ḥélèq*、分、を使っています。親がそれを思っていたとは、本文は語っていません。
+地が分けられたとき、[[Lewi|Léwī]]（レ゚ーウィー）の部族は、ほかの部族のような領地を受け取りませんでした。「*わたしがあなたの分である*」と、**YHWH**は[[ʾAharon|ʾAhăřon]]（アハ˘ロン）に言っていました（*民数記* 18:20）。Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）の名は、それと同じ語*ḥélèq*（ʿヘーレ゚ʿㇰ）、分、を使っています。親がそれを思っていたとは、本文は語っていません。
 
 ## あわせて読む
 
-家：父[[ʾAmtsi-fils-de-Bani|ʾAmtsī]]。
+家：父[[ʾAmtsi-fils-de-Bani|ʾAmtsī]]（アㇺツィー）。
 
-息子：[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]]。
+息子：[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]]（ア˘マツヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|Ḥilqiyyāh、ʿÈzřāʾの右に立つ人]]
-- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh、Zəřubbāvèlとともに帰った人]]
+- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の右に立つ人]]
+- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰った人]]
 
 ## どうして分かるのか
 

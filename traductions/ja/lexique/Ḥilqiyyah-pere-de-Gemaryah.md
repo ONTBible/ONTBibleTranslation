@@ -1,4 +1,4 @@
-# Ḥilqiyyāh、Gəmařyāhの父
+# Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）、Gəmařyāh（ゲ˘マㇽヤー）の父
 
 ## 発音
 
@@ -9,34 +9,34 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥilqiyyāh* / חִלְקִיָּה)は、「わたしの分け前、それはYāh」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Ḥilqiyyāh* / חִלְקִיָּה)（ʿヒㇽ゚ʿキッヤー）は、「わたしの分け前、それはYāh」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 使いをする人の父
 
-[[Yirmeyahu|Yiřməyāhū]]は、すでに[[Bavel|Bāvèl]]へ連れて行かれた人々に手紙を書きます。**mèlèkh**の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]が送り出した二人が、それを運びます。一人は[[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]。もう一人は「*Ḥilqiyyāhの子*」[[Gemaryah|Gəmařyāh]]です（*エレミヤ書* 29:3）。
+[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）は、すでに[[Bavel|Bāvèl]]（バーヴェㇽ゚）へ連れて行かれた人々に手紙を書きます。**mèlèkh**（メレ゚ッㇸ）の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）が送り出した二人が、それを運びます。一人は[[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]（エㇽ゚ʿアーサー）。もう一人は「*Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）の子*」[[Gemaryah|Gəmařyāh]]（ゲ˘マㇽヤー）です（*エレミヤ書* 29:3）。
 
-このḤilqiyyāhについて、ほかには何も分かっていません。同じ時代に、この名を持つ人が二人います。一人は、**YHWH**の家で*tōřāh*の書を見つけた[[Ḥilqiyyahu-fils-de-Shallum|kohén gādōl]]です（*列王記下* 22:8）。もう一人は[[Ḥilqiyyahu-pere-de-Yirmeyahu|Yiřməyāhūの父]]です（*エレミヤ書* 1:1）。もし一人目のほうなら、手紙は、とてもよく知られた人の息子といっしょに旅をしたことになります。けれども、本文はそこまで語っていません。
+このḤilqiyyāh（ʿヒㇽ゚ʿキッヤー）について、ほかには何も分かっていません。同じ時代に、この名を持つ人が二人います。一人は、**YHWH**の家で*tōřāh*（トーラー）の書を見つけた[[Ḥilqiyyahu-fils-de-Shallum|kohén gādōl]]（コヘーン・ガードーㇽ゚）です（*列王記下* 22:8）。もう一人は[[Ḥilqiyyahu-pere-de-Yirmeyahu|Yiřməyāhū（イィㇽメ˘ヤーフー）の父]]です（*エレミヤ書* 1:1）。もし一人目のほうなら、手紙は、とてもよく知られた人の息子といっしょに旅をしたことになります。けれども、本文はそこまで語っていません。
 
 ## あわせて読む
 
-息子：[[Gemaryah|Gəmařyāh]]。
+息子：[[Gemaryah|Gəmařyāh]]（ゲ˘マㇽヤー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|Ḥilqiyyāh、ʿÈzřāʾの右に立つ人]]
-- [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh、ʾAmtsīの息子]]
-- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh、Zəřubbāvèlとともに帰った人]]
+- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の右に立つ人]]
+- [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）、ʾAmtsī（アㇺツィー）の息子]]
+- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰った人]]
 
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、חִלְקִיָּהの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、2518番。
-- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、Cambridge。この一覧は、このḤilqiyyāhと**kohén gādōl**を同じ一人の人としています。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、Cambridge。この一覧は、このḤilqiyyāh（ʿヒㇽ゚ʿキッヤー）と**kohén gādōl**（コヘーン・ガードーㇽ゚）を同じ一人の人としています。
 
 ## Source
 

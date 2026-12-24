@@ -1,4 +1,4 @@
-# Shammūaʿ，Zakkūř 的儿子
+# Shammūaʿ（沙姆穆¯娅鄂），Zakkūř（扎克库¯尔）的儿子
 
 ## 读音
 
@@ -10,26 +10,26 @@
 - *a*：词尾这个小小的 *a* 是自己带出来的，因为发最后一个音之前，嘴必须先张开。不要重读它。
 - *mm*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shammūaʿ* / שַׁמּוּעַ）。里面认得出动词 *shāmaʿ*（听见）的字母。名字的确切意思并不肯定。
+（*Shammūaʿ* / שַׁמּוּעַ）（沙姆穆¯娅鄂）。里面认得出动词 *shāmaʿ*（听见）的字母。名字的确切意思并不肯定。
 
 ## 名单上的第一个
 
-**YHWH** 叫 [[Mosheh|Moshèh]] 在百姓进去以前，先派人去看看 [[Kenaʿan|Kənaʿan]] 地。每个支派出一个人，而且个个都要是首领。
+**YHWH** 叫 [[Mosheh|Moshèh]]（摩榭°）在百姓进去以前，先派人去看看 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）地。每个支派出一个人，而且个个都要是首领。
 
-名单从 [[Reʾuven|Řəʾūvén]] 支派开始，他是 [[Yisraʾel|Yisřāʾél]] 的长子。这个支派选了 Shammūaʿ（*民数记* 13:4）。他和十一个同伴从 [[Paʾran|Pāʾřān]] 荒漠出发，走了四十天。回来以后，他和多数人一样，劝大家不要进那地方：只有 [[Kalev|Kālév]] 和 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] 说的相反。
+名单从 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）支派开始，他是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的长子。这个支派选了 Shammūaʿ（沙姆穆¯娅鄂；*民数记* 13:4）。他和十一个同伴从 [[Paʾran|Pāʾřān]]（帕¯′喇¯恩）荒漠出发，走了四十天。回来以后，他和多数人一样，劝大家不要进那地方：只有 [[Kalev|Kālév]]（卡¯莱弗）和 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）说的相反。
 
 ## 另见
 
-家人：父亲 [[Zakkur-pere-de-Shammuaʿ|Zakkūř]]。
+家人：父亲 [[Zakkur-pere-de-Shammuaʿ|Zakkūř]]（扎克库¯尔）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Shammuaʿ-de-la-famille-de-Bilgah|Bilgāh 家族的 Shammūaʿ]]
-- [[Shammuaʿ-fils-de-Dawid|Shammūaʿ，Dāwid 的儿子]]
+- [[Shammuaʿ-de-la-famille-de-Bilgah|Bilgāh（比勒加¯°）家族的 Shammūaʿ（沙姆穆¯娅鄂）]]
+- [[Shammuaʿ-fils-de-Dawid|Shammūaʿ（沙姆穆¯娅鄂），Dāwid（达¯威德）的儿子]]
 
 ## 我们从哪里知道
 

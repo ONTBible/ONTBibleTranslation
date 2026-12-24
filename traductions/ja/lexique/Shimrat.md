@@ -1,4 +1,4 @@
-# Shimřāth
+# Shimřāth（シㇺラーㇲ゚）
 
 ## 発音
 
@@ -9,19 +9,19 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shimřāth* / שִׁמְרָת)。この名は動詞*shāmař*、「守る」から来ています。
+(*Shimřāth* / שִׁמְרָת)（シㇺラーㇲ゚）。この名は動詞*shāmař*、「守る」から来ています。
 
 ## 最後の息子
 
-Shimřāthは、[[Shimʿi-pere-de-Yaqim|Shimʿī]]の九人の息子の一覧の最後です。父の名は、彼の名のすぐ後に書かれています（*歴代誌上* 8:21）。その三節前には、同じ動詞から名を取った人がいました。[[ʾElpaʿal|ʾÈlpaʿal]]の息子[[Yishmeray|Yishməřay]]です。二つの一族は[[Binyamin|Binyāmin]]の部族に属し、[[Yerushalayim|Yəřūshālayim]]に住んでいます。Shimřāthのしたことは、何一つ知られていません。
+Shimřāth（シㇺラーㇲ゚）は、[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）の九人の息子の一覧の最後です。父の名は、彼の名のすぐ後に書かれています（*歴代誌上* 8:21）。その三節前には、同じ動詞から名を取った人がいました。[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）の息子[[Yishmeray|Yishməřay]]（イィㇱメ˘ラィ）です。二つの一族は[[Binyamin|Binyāmin]]（ビンヤーミン）の部族に属し、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいます。Shimřāth（シㇺラーㇲ゚）のしたことは、何一つ知られていません。
 
 ## あわせて読む
 
-家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]。
+家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]、[[Zikhri-fils-de-Shimʿi|Zikhřī]]、[[Zavdi-fils-de-Shimʿi|Zavdī]]、[[ʾEliʿenay|ʾĔlīʿénay]]、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]、[[Beraʾyah|Bəřāʾyāh]]。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（ヤーʿキーㇺ）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（ズィッㇶリー）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（ザヴディー）、[[ʾEliʿenay|ʾĔlīʿénay]]（エ˘リ゚ーʿエーナィ）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（ツィッレ゚˘サ゚ィ）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（ʿア˘ダーヤー）、[[Beraʾyah|Bəřāʾyāh]]（ベ˘ラーʾヤー）。
 
 ## どうして分かるのか
 

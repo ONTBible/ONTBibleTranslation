@@ -1,4 +1,4 @@
-# ʾĂsařʾélāh
+# ʾĂsařʾélāh（阿˘萨尔埃拉¯°）
 
 ## 读音
 
@@ -9,19 +9,19 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂsařʾélāh* / אֲשַׂרְאֵלָה）：我们不知道这个名字是什么意思。
+（*ʾĂsařʾélāh* / אֲשַׂרְאֵלָה）（阿˘萨尔埃拉¯°）：我们不知道这个名字是什么意思。
 
 ## 半路上变了样的名字
 
-他是 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] 四个儿子里的最后一个，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] 是 [[Dawid|Dāwid]] 的三位领唱之一（*历代志上* 25:2）。十二节以后，抽签决定歌手的次序。第七班抽到的是 Yəsařʾélāh（*历代志上* 25:14）。第一个字母不一样了。但确实是他：[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] 的另外三个儿子，已经抽到了第一、第三和第五班。他和他的儿子、兄弟一起供职。他们一共十二个人。
+他是 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）四个儿子里的最后一个，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）是 [[Dawid|Dāwid]]（达¯威德）的三位领唱之一（*历代志上* 25:2）。十二节以后，抽签决定歌手的次序。第七班抽到的是 Yəsařʾélāh（*历代志上* 25:14）。第一个字母不一样了。但确实是他：[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的另外三个儿子，已经抽到了第一、第三和第五班。他和他的儿子、兄弟一起供职。他们一共十二个人。
 
 ## 另见
 
-家人：父亲 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]。
+家人：父亲 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）。
 
-兄弟：[[Zakkur-fils-d-ʾAsaf|Zakkūř]]、[[Yosef-fils-d-ʾAsaf|Yōséf]] 和 [[Netanyah-fils-d-ʾAsaf|Nəthanyāh]]。
+兄弟：[[Zakkur-fils-d-ʾAsaf|Zakkūř]]（扎克库¯尔）、[[Yosef-fils-d-ʾAsaf|Yōséf]]（约¯塞夫）和 [[Netanyah-fils-d-ʾAsaf|Nəthanyāh]]（讷撒恩雅¯°）。
 
 ## 我们从哪里知道
 

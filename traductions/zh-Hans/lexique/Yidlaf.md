@@ -1,22 +1,22 @@
-# Yidlāf
+# Yidlāf（易德拉¯夫）
 
 ## 读音
 
 *yid-LAF*——重音在 *LAF*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yidlāf* / יִדְלָף）。我们不知道这个名字是什么意思。
+（*Yidlāf* / יִדְלָף）（易德拉¯夫）。我们不知道这个名字是什么意思。
 
-## 就在 Bəthūʾél 前面
+## 就在 Bəthūʾél（伯素¯埃勒）前面
 
-[[Milkah|Milkāh]] 给 [[Naḥor-fils-de-Teraḥ|Nāḥōř]] 生了八个儿子，Yidlāf 是第七个（*创世记* 22:22）。第八个是 [[Betuʾel|Bəthūʾél]]，故事接着讲的就是这个小儿子一家：他的女儿 [[Rivqah|Řivqāh]] 后来嫁给了 [[Yitsḥaq|Yitsḥāq]]。所以 Yidlāf 是 [[Rivqah|Řivqāh]] 父亲的哥哥。在那桩婚事的故事里，他没有出现。
+[[Milkah|Milkāh]]（米勒卡¯°）给 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔）生了八个儿子，Yidlāf（易德拉¯夫）是第七个（*创世记* 22:22）。第八个是 [[Betuʾel|Bəthūʾél]]（伯素¯埃勒），故事接着讲的就是这个小儿子一家：他的女儿 [[Rivqah|Řivqāh]]（哩弗喀¯°）后来嫁给了 [[Yitsḥaq|Yitsḥāq]]（易茨海¯刻）。所以 Yidlāf（易德拉¯夫）是 [[Rivqah|Řivqāh]]（哩弗喀¯°）父亲的哥哥。在那桩婚事的故事里，他没有出现。
 
 ## 另见
 
-父母：父亲 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]，母亲 [[Milkah|Milkāh]]。
+父母：父亲 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔），母亲 [[Milkah|Milkāh]]（米勒卡¯°）。
 
-兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]、[[Buz-fils-de-Naḥor|Būz]]、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]、[[Kesed|Kèsèd]]、[[Ḥazo|Ḥăzō]]、[[Pildash|Pildāsh]]、[[Betuʾel|Bəthūʾél]]、[[Tevaḥ|Tèvaḥ]]、[[Gaḥam]]、[[Taḥash-fils-de-Naḥor|Taḥash]] 和 [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]。
+兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（伍¯茨）、[[Buz-fils-de-Naḥor|Būz]]（布¯兹）、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]（客穆¯埃勒）、[[Kesed|Kèsèd]]（开赛德）、[[Ḥazo|Ḥăzō]]（海˘佐¯）、[[Pildash|Pildāsh]]（皮勒达¯什）、[[Betuʾel|Bəthūʾél]]（伯素¯埃勒）、[[Tevaḥ|Tèvaḥ]]（帖瓦合）、[[Gaḥam]]（加海姆）、[[Taḥash-fils-de-Naḥor|Taḥash]]（塔海什）和 [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（玛亚˘桦¯°）。
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʾĂdoniyyāh、Nəḥèmyāhの時代の民の長
+# ʾĂdoniyyāh（ア˘ドニッヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長
 
 ## 発音
 
@@ -8,15 +8,15 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂdoniyyāh* / אֲדֹנִיָּה)は「わたしの主人は**YHWH**」という意味です。終わりのYāhは、**YHWH**の短い形です。
+(*ʾĂdoniyyāh* / אֲדֹנִיָּה)（ア˘ドニッヤー）は「わたしの主人は**YHWH**」という意味です。終わりのYāhは、**YHWH**の短い形です。
 
-## ʾĂdoniyyāhか、ʾĂdonīqāmか
+## ʾĂdoniyyāh（ア˘ドニッヤー）か、ʾĂdonīqām（ア˘ドニーʿカーㇺ）か
 
-ʾĂdoniyyāhは民の長たちの九番目で、[[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway]]と[[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]]のすぐ前にいます（*ネヘミヤ記* 10:17 (10:16)）。
+ʾĂdoniyyāh（ア˘ドニッヤー）は民の長たちの九番目で、[[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway]]（ビㇰ゙ワィ）と[[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]]（ʿアーディーン）のすぐ前にいます（*ネヘミヤ記* 10:17 (10:16)）。
 
-最初の帰還の一覧では、[[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]]と[[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]]のすぐ前に置かれた家族は[[ʾAdoniqam|ʾĂdonīqām]]といい、666人です（*エズラ記* 2:13-15）。二つの名は出だしが同じで、同じ場所を占めています。同じ家族なのかもしれません。[[Shelomoh|Shəlomoh]]に代わって**mèlèkh**になろうとした[[Dawid|Dāwid]]の息子も、[[ʾAdoniyyah|ʾĂdoniyyāh]]という名でした（*列王記上* 1:5）。
+最初の帰還の一覧では、[[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]]（ビㇰ゙ワィ）と[[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]]（ʿアーディーン）のすぐ前に置かれた家族は[[ʾAdoniqam|ʾĂdonīqām]]（ア˘ドニーʿカーㇺ）といい、666人です（*エズラ記* 2:13-15）。二つの名は出だしが同じで、同じ場所を占めています。同じ家族なのかもしれません。[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）に代わって**mèlèkh**（メレ゚ッㇸ）になろうとした[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子も、[[ʾAdoniyyah|ʾĂdoniyyāh]]（ア˘ドニッヤー）という名でした（*列王記上* 1:5）。
 
 ## どうして分かるのか
 

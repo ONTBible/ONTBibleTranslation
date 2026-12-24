@@ -1,4 +1,4 @@
-# Mīkhāʾ，Zikhřī 的儿子
+# Mīkhāʾ（米¯桦¯′），Zikhřī（济赫哩¯）的儿子
 
 ## 读音
 
@@ -7,28 +7,28 @@
 - *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
 - *ʾ*：写出来，但在这里不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mīkhāʾ* / מִיכָא）大概是 Mīkhāyāh 的简短形式，“谁像 Yāh？”。*Yāh* 是 **YHWH** 的一个简短形式。
+（*Mīkhāʾ* / מִיכָא）（米¯桦¯′）大概是 Mīkhāyāh（米¯桦¯雅¯°）的简短形式，“谁像 Yāh？”。*Yāh* 是 **YHWH** 的一个简短形式。
 
 ## 一个名字，三种写法
 
-Mīkhāʾ 是 [[Mattanyah-qui-entonne-la-louange|Mattanyāh]] 的父亲；从 [[Bavel|Bāvèl]] 回来以后，在 [[Yerushalayim|Yəřūshālayim]] 领头唱赞美歌的，就是这个 [[Lewi|Léwī]] 族的人 [[Mattanyah-qui-entonne-la-louange|Mattanyāh]]。*历代志上* 9:15 写作 Mīkhāʾ，*尼希米记* 11:17 写作 Mīkhāh：最后一个字母变了。
+Mīkhāʾ（米¯桦¯′）是 [[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（玛特塔恩雅¯°）的父亲；从 [[Bavel|Bāvèl]]（巴¯苇勒）回来以后，在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）领头唱赞美歌的，就是这个 [[Lewi|Léwī]]（莱威¯）族的人 [[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（玛特塔恩雅¯°）。*历代志上* 9:15 写作 Mīkhāʾ（米¯桦¯′），*尼希米记* 11:17 写作 Mīkhāh（米¯桦¯°）：最后一个字母变了。
 
-后面还有一个吹号的人，他的祖先是“[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]*，[[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]] 的儿子，[[Zakkur-fils-d-ʾAsaf|Zakkūř]] 的孙子，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] 的曾孙*”（*尼希米记* 12:35）。这大概是同一家，名字写全了。
+后面还有一个吹号的人，他的祖先是“[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]（玛特塔恩雅¯°）*，[[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]]（米¯桦¯雅¯°）的儿子，[[Zakkur-fils-d-ʾAsaf|Zakkūř]]（扎克库¯尔）的孙子，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的曾孙*”（*尼希米记* 12:35）。这大概是同一家，名字写全了。
 
 ## 另见
 
-家人：父亲 [[Zikhri-fils-d-ʾAsaf|Zikhřī]]。
+家人：父亲 [[Zikhri-fils-d-ʾAsaf|Zikhřī]]（济赫哩¯）。
 
-儿子：[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]。
+儿子：[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（玛特塔恩雅¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ，在誓约上盖印的 Léwī]]
-- [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāʾ，ʿUzzī 的祖先]]
+- [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ（米¯桦¯′），在誓约上盖印的 Léwī（莱威¯）]]
+- [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāʾ（米¯桦¯′），ʿUzzī（伍兹济¯）的祖先]]
 
 ## 我们从哪里知道
 

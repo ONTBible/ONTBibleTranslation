@@ -1,4 +1,4 @@
-# Tsidqiyyāh、Yəhōyāqīmの家の人
+# Tsidqiyyāh（ツィㇳ゙ʿキッヤー）、Yəhōyāqīm（イェ˘ホーヤーʿキーㇺ）の家の人
 
 ## 発音
 
@@ -9,27 +9,27 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Tsidqiyyāh* / צִדְקִיָּה)は「**YHWH**は正しさ」という意味です。まっすぐなものは彼から来る、ということです。
+(*Tsidqiyyāh* / צִדְקִיָּה)（ツィㇳ゙ʿキッヤー）は「**YHWH**は正しさ」という意味です。まっすぐなものは彼から来る、ということです。
 
 ## 「その息子」とは、誰の息子か
 
-とても短い節です。「[[Yehoyaqim|Yəhōyāqīm]]*の息子たち：その息子[[Yehoyakhin|Yəkhonyāh]]、その息子Tsidqiyyāh*」（*歴代誌上* 3:16）。二つ目の「その」は、[[Yehoyaqim|Yəhōyāqīm]]を指すとも、[[Yehoyakhin|Yəkhonyāh]]を指すとも取れます。[[Yehoyakhin|Yəkhonyāh]]は、王[[Yehoyakhin|Yəhōyākhīn]]の別の名です。
+とても短い節です。「[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）*の息子たち：その息子[[Yehoyakhin|Yəkhonyāh]]（イェ˘ッホンヤー）、その息子Tsidqiyyāh*（ツィㇳ゙ʿキッヤー）」（*歴代誌上* 3:16）。二つ目の「その」は、[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）を指すとも、[[Yehoyakhin|Yəkhonyāh]]（イェ˘ッホンヤー）を指すとも取れます。[[Yehoyakhin|Yəkhonyāh]]（イェ˘ッホンヤー）は、王[[Yehoyakhin|Yəhōyākhīn]]（イェ˘ホーヤーッヒーン）の別の名です。
 
-[[Yehudah|Yəhūdāh]]の最後の王も[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]という名です。一つの書は彼を[[Yehoyakhin|Yəhōyākhīn]]のおじとし（*列王記下* 24:17）、もう一つの書は兄弟とします（*歴代誌下* 36:10）。「兄弟」が正しければ、ここにいるのは彼かもしれません。そうでなければ、何も分かっていない王子です。
+[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の最後の王も[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）という名です。一つの書は彼を[[Yehoyakhin|Yəhōyākhīn]]（イェ˘ホーヤーッヒーン）のおじとし（*列王記下* 24:17）、もう一つの書は兄弟とします（*歴代誌下* 36:10）。「兄弟」が正しければ、ここにいるのは彼かもしれません。そうでなければ、何も分かっていない王子です。
 
 ## あわせて読む
 
-家：父[[Yehoyakhin|Yəhōyākhīn]]。
+家：父[[Yehoyakhin|Yəhōyākhīn]]（イェ˘ホーヤーッヒーン）。
 
-兄弟：[[Sheʾaltiʾel|Shəʾaltīʾél]]。
+兄弟：[[Sheʾaltiʾel|Shəʾaltīʾél]]（シェ˘アㇽ゚ティーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Tsidqiyyah-nomme-apres-Neḥemyah|Tsidqiyyāh、Nəḥèmyāhの次に挙げられる人]]
+- [[Tsidqiyyah-nomme-apres-Neḥemyah|Tsidqiyyāh（ツィㇳ゙ʿキッヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の次に挙げられる人]]
 
 ## どうして分かるのか
 

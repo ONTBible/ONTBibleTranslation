@@ -1,4 +1,4 @@
-# ʿĂdāyāh、Shimʿīの息子
+# ʿĂdāyāh（ʿア˘ダーヤー）、Shimʿī（シㇺʿイー）の息子
 
 ## 発音
 
@@ -7,31 +7,31 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂdāyāh* / עֲדָיָה)。この名は「Yāhは身を飾った」という意味です。宝石を身につけるように、です。*Yāh*は**YHWH**の短い形です。
+(*ʿĂdāyāh* / עֲדָיָה)（ʿア˘ダーヤー）。この名は「Yāhは身を飾った」という意味です。宝石を身につけるように、です。*Yāh*は**YHWH**の短い形です。
 
 ## 一覧の終わりに三人の兄弟
 
-[[Shimʿi-pere-de-Yaqim|Shimʿī]]には九人の息子がいます。最後の三人は同じ節にいます。ʿĂdāyāh、[[Beraʾyah|Bəřāʾyāh]]、[[Shimrat|Shimřāth]]です（*歴代誌上* 8:21）。この三つの名のうち二つは*Yāh*で終わっています。
+[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）には九人の息子がいます。最後の三人は同じ節にいます。ʿĂdāyāh（ʿア˘ダーヤー）、[[Beraʾyah|Bəřāʾyāh]]（ベ˘ラーʾヤー）、[[Shimrat|Shimřāth]]（シㇺラーㇲ゚）です（*歴代誌上* 8:21）。この三つの名のうち二つは*Yāh*で終わっています。
 
-[[ʿAdayah-pere-de-Yedidah|別のʿĂdāyāh]]は、[[Yehudah|Yəhūdāh]]の王[[Yoʾshiyyahu|Yoʾshiyyāhū]]の祖父です。[[Botsqat|Botsqath]]という小さな町に住んでいました（*列王記下* 22:1）。
+[[ʿAdayah-pere-de-Yedidah|別のʿĂdāyāh（ʿア˘ダーヤー）]]は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）の祖父です。[[Botsqat|Botsqath]]（ボツʿカㇲ゚）という小さな町に住んでいました（*列王記下* 22:1）。
 
 ## あわせて読む
 
-家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]。
+家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]、[[Zikhri-fils-de-Shimʿi|Zikhřī]]、[[Zavdi-fils-de-Shimʿi|Zavdī]]、[[ʾEliʿenay|ʾĔlīʿénay]]、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]、[[Beraʾyah|Bəřāʾyāh]]、[[Shimrat|Shimřāth]]。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（ヤーʿキーㇺ）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（ズィッㇶリー）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（ザヴディー）、[[ʾEliʿenay|ʾĔlīʿénay]]（エ˘リ゚ーʿエーナィ）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（ツィッレ゚˘サ゚ィ）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[Beraʾyah|Bəřāʾyāh]]（ベ˘ラーʾヤー）、[[Shimrat|Shimřāth]]（シㇺラーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh、Bānīの第一の一族の人]]
-- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh、Bānīの第二の一族の人]]
-- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh、Yōyāřīvの息子]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh、Yəřoḥāmの息子]]
-- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh、Yədīdāhの父]]
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh（ʿア˘ダーヤー）、Bānī（バーニー）の第一の一族の人]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh（ʿア˘ダーヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh（ʿア˘ダーヤー）、Yōyāřīv（ヨーヤーリーヴ）の息子]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh（ʿア˘ダーヤー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
+- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh（ʿア˘ダーヤー）、Yədīdāh（イェ˘ディーダー）の父]]
 
 ## どうして分かるのか
 

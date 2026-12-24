@@ -1,4 +1,4 @@
-# Dāřaʿ
+# Dāřaʿ（达¯喇鄂）
 
 ## 读音
 
@@ -7,21 +7,21 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Dāřaʿ* / דָּרַע）。我们不知道这个名字是什么意思。
+（*Dāřaʿ* / דָּרַע）（达¯喇鄂）。我们不知道这个名字是什么意思。
 
-## Dāřaʿ 还是 Dařdaʿ？
+## Dāřaʿ（达¯喇鄂）还是 Dařdaʿ（达尔达鄂）？
 
-在 [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] 儿子的名单上，Dāřaʿ 是最后一个。文本接着报出总数：“*一共五个*”（*历代志上* 2:6）。
+在 [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（择喇合）儿子的名单上，Dāřaʿ（达¯喇鄂）是最后一个。文本接着报出总数：“*一共五个*”（*历代志上* 2:6）。
 
-*列王纪* 里有一个名字很相近的人，[[Dardaʿ|Dařdaʿ]]。书上把他和 [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]、[[Heman-fils-de-Maḥol|Hémān]]、[[Kalkol-fils-de-Maḥol|Kalkol]] 放在一起，说 [[Shelomoh|Shəlomoh]] 胜过了这些智者（*列王纪上* 5:11 (4:31)）。这三个同伴，和 Dāřaʿ 的兄弟同名。所以人们常常认为这是同一个人，只是写法不同。但是，两卷书里的父亲不是同一个人。
+*列王纪* 里有一个名字很相近的人，[[Dardaʿ|Dařdaʿ]]（达尔达鄂）。书上把他和 [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]（埃撒¯恩）、[[Heman-fils-de-Maḥol|Hémān]]（亥玛¯恩）、[[Kalkol-fils-de-Maḥol|Kalkol]]（卡勒科勒）放在一起，说 [[Shelomoh|Shəlomoh]]（舍罗摩°）胜过了这些智者（*列王纪上* 5:11 (4:31)）。这三个同伴，和 Dāřaʿ（达¯喇鄂）的兄弟同名。所以人们常常认为这是同一个人，只是写法不同。但是，两卷书里的父亲不是同一个人。
 
 ## 另见
 
-家人：父亲 [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]。
+家人：父亲 [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（择喇合）。
 
-兄弟：[[Zavdi-fils-de-Zeraḥ|Zavdī]]、[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]]、[[Heman-fils-de-Zeraḥ|Hémān]] 和 [[Kalkol-fils-de-Zeraḥ|Kalkol]]。
+兄弟：[[Zavdi-fils-de-Zeraḥ|Zavdī]]（扎弗迪¯）、[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]]（埃撒¯恩）、[[Heman-fils-de-Zeraḥ|Hémān]]（亥玛¯恩）和 [[Kalkol-fils-de-Zeraḥ|Kalkol]]（卡勒科勒）。
 
 ## 我们从哪里知道
 

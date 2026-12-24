@@ -1,4 +1,4 @@
-# Yéshūaʿ、kohănīmの町々で分け与える人
+# Yéshūaʿ（イェーシューァʿ）、kohănīm（コハ˘ニーㇺ）の町々で分け与える人
 
 ## 発音
 
@@ -9,26 +9,26 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *a*：終わりの小さな*a*は、最後の音の前に口が開くので、ひとりでに出てきます。強く言いません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yéshūaʿ* / יֵשׁוּעַ)は「**YHWH**は救い」、**YHWH**は救う、という意味です。Yəhōshuaʿの短い形です。
+(*Yéshūaʿ* / יֵשׁוּעַ)（イェーシューァʿ）は「**YHWH**は救い」、**YHWH**は救う、という意味です。Yəhōshuaʿ（イェ˘ホーシュァʿ）の短い形です。
 
 ## 食べ物を届ける人
 
-このYéshūaʿは、同じ名を持つ福音書のYéshūaʿより七百年前に生きた人です。**kohănīm**の町々で、民の贈り物を分ける六人の三番目です（*歴代誌下* 31:15）。家ごとの記録がつけられ、男の子は三歳から名が書き入れられます（*歴代誌下* 31:16）。Yéshūaʿは「*忠実に*」働く、と節は彼と仲間たちについて言います。
+このYéshūaʿ（イェーシューァʿ）は、同じ名を持つ福音書のYéshūaʿ（イェーシューァʿ）より七百年前に生きた人です。**kohănīm**（コハ˘ニーㇺ）の町々で、民の贈り物を分ける六人の三番目です（*歴代誌下* 31:15）。家ごとの記録がつけられ、男の子は三歳から名が書き入れられます（*歴代誌下* 31:16）。Yéshūaʿ（イェーシューァʿ）は「*忠実に*」働く、と節は彼と仲間たちについて言います。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ、Paḥath Mōʾāvの一族の人]]
-- [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ、kohănīmの第九の組の人]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ、ʾĂzanyāhの息子]]
-- [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ、ʾĔlīʿèzèřの息子]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ、Qadmīʾélの息子]]
-- [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ、Yōzāvādの父]]
-- [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ、ʿÉzèřの父]]
-- [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ、Yəhōtsādāqの息子]]
+- [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ（イェーシューァʿ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ（イェーシューァʿ）、kohănīm（コハ˘ニーㇺ）の第九の組の人]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ（イェーシューァʿ）、ʾĂzanyāh（ア˘ザンヤー）の息子]]
+- [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ（イェーシューァʿ）、ʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）の息子]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ（イェーシューァʿ）、Qadmīʾél（ʿカㇳ゙ミーエーㇽ゚）の息子]]
+- [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ（イェーシューァʿ）、Yōzāvād（ヨーザーヴァーㇳ゙）の父]]
+- [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ（イェーシューァʿ）、ʿÉzèř（ʿエーゼㇽ）の父]]
+- [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ（イェ˘ホーシュァʿ）、Yəhōtsādāq（イェ˘ホーツァーダーʿㇰ）の息子]]
 
 ## どうして分かるのか
 

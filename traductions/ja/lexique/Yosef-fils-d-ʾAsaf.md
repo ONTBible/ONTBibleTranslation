@@ -1,4 +1,4 @@
-# Yōséf、ʾĀsāfの息子
+# Yōséf（ヨーセーㇷ）、ʾĀsāf（アーサーㇷ）の息子
 
 ## 発音
 
@@ -6,33 +6,33 @@
 
 - *s*：「サ」の最初の音。母音にはさまれても、「ザ」のようには濁りません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yōséf* / יוֹסֵף)は、「彼は加える」という意味です。
+(*Yōséf* / יוֹסֵף)（ヨーセーㇷ）は、「彼は加える」という意味です。
 
 ## 最初のくじ
 
-歌い手の組は二十四あり、それぞれに順番が回ってきます。順を決めるために、くじを引きます。年も学びも問いません。「*小さい者も大きい者も、師も弟子も*」（*歴代誌上* 25:8）。==最初のくじは、Yōséfに当たります==。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]の息子です（*歴代誌上* 25:9）。兄弟たちの一覧では、二番目にすぎなかったのに。続く組については、どれも十二人だと本文は言います。彼の組については、数を書いていません。
+歌い手の組は二十四あり、それぞれに順番が回ってきます。順を決めるために、くじを引きます。年も学びも問いません。「*小さい者も大きい者も、師も弟子も*」（*歴代誌上* 25:8）。==最初のくじは、Yōséf（ヨーセーㇷ）に当たります==。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の息子です（*歴代誌上* 25:9）。兄弟たちの一覧では、二番目にすぎなかったのに。続く組については、どれも十二人だと本文は言います。彼の組については、数を書いていません。
 
 ## あわせて読む
 
-家：父[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]。
+家：父[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）。
 
-兄弟：[[Zakkur-fils-d-ʾAsaf|Zakkūř]]、[[Netanyah-fils-d-ʾAsaf|Nəthanyāh]]、[[ʾAsarʾelah|ʾĂsařʾélāh]]。
+兄弟：[[Zakkur-fils-d-ʾAsaf|Zakkūř]]（ザックーㇽ）、[[Netanyah-fils-d-ʾAsaf|Nəthanyāh]]（ネ˘サ゚ンヤー）、[[ʾAsarʾelah|ʾĂsařʾélāh]]（ア˘サㇽエーラ゚ー）。
 
 ## 同じ名の人
 
 ほかに9人がこの名を持っています。
 
-- [[Yosef-de-Harimataia|HarimathaiaのYōséf]]
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf、Shəvanyāhの一族の人]]
-- [[Yosef-de-la-seconde-famille-de-Bani|Yōséf、Bānīの第二の一族の人]]
-- [[Yosef-appele-Barsabbas|Yōséf、Barsabbasと呼ばれる人]]
-- [[Yosef-fils-de-Ionan|Yōséf、Iōnanの息子]]
-- [[Yosef-fils-de-Mattityah|Yōséf、Mattithyāhの息子]]
-- [[Yosef-fils-de-Yaʿaqov|Yōséf、Yaʿăqovの息子]]
-- [[Yosef-pere-de-Yigʾal|Yōséf、Yigʾālの父]]
-- [[Yosef-epoux-de-Miryam|Yōséf、Miřyāmの夫]]
+- [[Yosef-de-Harimataia|Harimathaia（ハリマサ゚イア′）のYōséf（ヨーセーㇷ）]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf（ヨーセーㇷ）、Shəvanyāh（シェ˘ヴァンヤー）の一族の人]]
+- [[Yosef-de-la-seconde-famille-de-Bani|Yōséf（ヨーセーㇷ）、Bānī（バーニー）の第二の一族の人]]
+- [[Yosef-appele-Barsabbas|Yōséf（ヨーセーㇷ）、Barsabbas（バㇽサッバㇲ′）と呼ばれる人]]
+- [[Yosef-fils-de-Ionan|Yōséf（ヨーセーㇷ）、Iōnan（イオーナン′）の息子]]
+- [[Yosef-fils-de-Mattityah|Yōséf（ヨーセーㇷ）、Mattithyāh（マッティㇲ゚ヤー）の息子]]
+- [[Yosef-fils-de-Yaʿaqov|Yōséf（ヨーセーㇷ）、Yaʿăqov（ヤʿア˘ʿコヴ）の息子]]
+- [[Yosef-pere-de-Yigʾal|Yōséf（ヨーセーㇷ）、Yigʾāl（イィㇰ゙アーㇽ゚）の父]]
+- [[Yosef-epoux-de-Miryam|Yōséf（ヨーセーㇷ）、Miřyām（ミㇽヤーㇺ）の夫]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Yishpāh
+# Yishpāh（イィㇱパー）
 
 ## 発音
 
@@ -7,19 +7,19 @@
 - *sh*：「シャ」の最初の音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yishpāh* / יִשְׁפָּה)。この名の意味は分かっていません。聖書に一度しか出てきません。
+(*Yishpāh* / יִשְׁפָּה)（イィㇱパー）。この名の意味は分かっていません。聖書に一度しか出てきません。
 
 ## 八番目の息子
 
-[[Binyamin|Binyāmin]]の部族の長の一人、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]には、九人の息子がいます。Yishpāhは終わりから二番目で、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]と[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]の間に挙げられています（*歴代誌上* 8:16）。彼の名は、甥の一人で[[Shashaq|Shāshāq]]の最初の息子、[[Yishpan|Yishpān]]の名に似ています（*歴代誌上* 8:22）。違うのは終わりの一文字だけです。
+[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の長の一人、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）には、九人の息子がいます。Yishpāh（イィㇱパー）は終わりから二番目で、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]（ミーッハーエーㇽ゚）と[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（ヨーʿハーʾ）の間に挙げられています（*歴代誌上* 8:16）。彼の名は、甥の一人で[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の最初の息子、[[Yishpan|Yishpān]]（イィㇱパーン）の名に似ています（*歴代誌上* 8:22）。違うのは終わりの一文字だけです。
 
 ## あわせて読む
 
-家：父[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]。
+家：父[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）。
 
-兄弟：[[ʿArad|ʿĂřād]]、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]、[[Shashaq|Shāshāq]]、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]、[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]。
+兄弟：[[ʿArad|ʿĂřād]]（ʿア˘ラーㇳ゙）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（アʿㇵヨー）、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（ʿエデㇽ）、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（ヨーʿハーʾ）。
 
 ## どうして分かるのか
 

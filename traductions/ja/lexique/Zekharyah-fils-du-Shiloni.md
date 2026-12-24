@@ -1,4 +1,4 @@
-# Zəkhařyāh、Shilonīの息子
+# Zəkhařyāh（ゼ˘ッハㇽヤー）、Shilonī（シロ゚ニー）の息子
 
 ## 発音
 
@@ -9,43 +9,43 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zəkhařyāh* / זְכַרְיָה)は「Yāhは思い出した」という意味で、*zākhař*（思い出す）から来ています。*Yāh*は**YHWH**の短い形です。
+(*Zəkhařyāh* / זְכַרְיָה)（ゼ˘ッハㇽヤー）は「Yāhは思い出した」という意味で、*zākhař*（思い出す）から来ています。*Yāh*は**YHWH**の短い形です。
 
-## Shilonīとは誰か
+## Shilonī（シロ゚ニー）とは誰か
 
-Zəkhařyāhは、[[Yerushalayim|Yəřūshālayim]]に住む[[Yehudah|Yəhūdāh]]の長[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]の先祖です。彼より上になると、節が挙げるのはもう名ではなく、呼び名です。彼は「[[Shiloh|Shilonī]]*の息子*」です（*ネヘミヤ記* 11:5）。
+Zəkhařyāh（ゼ˘ッハㇽヤー）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の長[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]（マʿア˘セーヤー）の先祖です。彼より上になると、節が挙げるのはもう名ではなく、呼び名です。彼は「[[Shiloh|Shilonī]]（シロ゚ニー）*の息子*」です（*ネヘミヤ記* 11:5）。
 
-この語には二つの受けとり方があります。[[Shiloh]]の町の人を指すのかもしれません。[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]の息子の一人、[[Shelah|Shélāh]]の家族を指すのかもしれません。この家族には、よく似た[[Shelah|Shélānī]]という名があるのです（*民数記* 26:20）。本文は決めていません。
+この語には二つの受けとり方があります。[[Shiloh]]（シロ゚）の町の人を指すのかもしれません。[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）の息子の一人、[[Shelah|Shélāh]]（シェーラ゚ー）の家族を指すのかもしれません。この家族には、よく似た[[Shelah|Shélānī]]（シェーラ゚ーニー）という名があるのです（*民数記* 26:20）。本文は決めていません。
 
 ## あわせて読む
 
-家：先祖[[Shiloh|Shilonī]]。
+家：先祖[[Shiloh|Shilonī]]（シロ゚ニー）。
 
-息子：[[Yoyariv-fils-de-Zekharyah|Yōyāřīv]]。
+息子：[[Yoyariv-fils-de-Zekharyah|Yōyāřīv]]（ヨーヤーリーヴ）。
 
 ## 同じ名の人
 
 ほかに17人がこの名を持っています。
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh、ʿIddōʾの一族の人]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh、Pařʿoshの一族の人]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh、ʿÉlāmの一族の人]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh、Yəhōshāfātの時代の長]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh、ʿÈzřāʾの左に立つ人]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh、ʾIddōのもとへ遣わされた人]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh、ʾĂmařyāhの息子]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh、Bévayの息子]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh、Pashḥūřの息子]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh、Yāřovʿāmの息子]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh、Yōnāthānの息子]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh、Yəhōyādāʿの息子]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh、祝いでラッパを吹く人]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh、nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh、ʾĂvīの父]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh、Yōḥānānの父]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh、神殿の工事の監督]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿIddōʾ（ʿイッドーʾ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂmařyāh（ア˘マㇽヤー）の息子]]
+- [[Zekharyah-fils-de-Bevay|Zəkhařyāh（ゼ˘ッハㇽヤー）、Bévay（ベーヴァィ）の息子]]
+- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pashḥūř（パㇱʿフーㇽ）の息子]]
+- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子]]
+- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōnāthān（ヨーナーサ゚ーン）の息子]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh（ゼ˘ッハㇽヤー）、祝いでラッパを吹く人]]
+- [[Zekharyah-le-naviʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）]]
+- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂvī（ア˘ヴィー）の父]]
+- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh（ゼ˘ッハㇽヤー）、神殿の工事の監督]]
 
 ## どうして分かるのか
 

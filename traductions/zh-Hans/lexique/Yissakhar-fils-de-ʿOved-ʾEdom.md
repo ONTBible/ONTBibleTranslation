@@ -1,4 +1,4 @@
-# Yissākhāř，ʿOvéd ʾĔdōm 的儿子
+# Yissākhāř（易斯萨¯桦¯尔），ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）的儿子
 
 ## 读音
 
@@ -8,25 +8,25 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *ss*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] / יִשָּׂשכָר）。里面听得见 *sākhāř*，工钱。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] 的儿子、第一个 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] 出生时，他母亲 [[Leʾah|Léʾāh]] 就用这个词做了文字游戏：“*上帝给了我工钱*”（*创世记* 30:18）。
+（[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易斯萨¯桦¯尔） / יִשָּׂשכָר）。里面听得见 *sākhāř*（萨¯桦¯尔），工钱。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）的儿子、第一个 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易斯萨¯桦¯尔）出生时，他母亲 [[Leʾah|Léʾāh]]（莱阿¯°）就用这个词做了文字游戏：“*上帝给了我工钱*”（*创世记* 30:18）。
 
 ## 一个支派的名字，叫在一个守门人身上
 
-第一个 Yissākhāř 把名字给了 [[Yisraʾel|Yisřāʾél]] 的一个支派。这一个却不属于那个支派。他算在 [[Lewi|Léwī]] 的人里，这些人在圣所供职。他是 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] 的第七个儿子，和父亲以及七个兄弟一起守门（*历代志上* 26:5）。
+第一个 Yissākhāř（易斯萨¯桦¯尔）把名字给了 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的一个支派。这一个却不属于那个支派。他算在 [[Lewi|Léwī]]（莱威¯）的人里，这些人在圣所供职。他是 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）的第七个儿子，和父亲以及七个兄弟一起守门（*历代志上* 26:5）。
 
 ## 另见
 
-家人：父亲 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]。
+家人：父亲 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）。
 
-兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]、[[Sakhar|Sākhāř]]、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]] 和 [[Peʿulletay|Pəʿulləthay]]。
+兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（耶荷¯扎¯瓦¯德）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（约¯阿¯合）、[[Sakhar|Sākhāř]]（萨¯桦¯尔）、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]（讷撒恩埃勒）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]（亚姆米¯埃勒）和 [[Peʿulletay|Pəʿulləthay]]（珀伍勒乐撒伊）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř，Yaʿăqov 的儿子]]
+- [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř（易斯萨¯桦¯尔），Yaʿăqov（雅亚˘廓弗）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Ḥodèsh
+# Ḥodèsh（豁戴什）
 
 ## 读音
 
@@ -7,21 +7,21 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥodèsh* / חֹדֶשׁ）。这是希伯来文里的一个常用词：新月，以及随着新月开始的那个月份。
+（*Ḥodèsh* / חֹדֶשׁ）（豁戴什）。这是希伯来文里的一个常用词：新月，以及随着新月开始的那个月份。
 
 ## 月亮和曙光
 
-[[Shaḥarayim|Shaḥăřayim]] 的名字让人想到曙光，他的 **ʾishshāh** 却名叫“新月”。他们住在 [[Moʾav|Mōʾāv]] 的乡野。在这以前，他已经打发走了另外两个妻子。
+[[Shaḥarayim|Shaḥăřayim]]（沙海˘喇易姆）的名字让人想到曙光，他的 **ʾishshāh**（以什沙¯°）却名叫“新月”。他们住在 [[Moʾav|Mōʾāv]]（摩¯阿¯弗）的乡野。在这以前，他已经打发走了另外两个妻子。
 
-Ḥodèsh 生了七个儿子，从 [[Yovav-fils-de-Shaḥarayim|Yōvāv]] 到 [[Mirmah|Miřmāh]]（*历代志上* 8:9-10）。名单补充说，他们都是家族的首领。三个妻子里，她的孩子最多。她是哪个民族的人，文本没有说。
+Ḥodèsh（豁戴什）生了七个儿子，从 [[Yovav-fils-de-Shaḥarayim|Yōvāv]]（约¯瓦¯弗）到 [[Mirmah|Miřmāh]]（米尔玛¯°；*历代志上* 8:9-10）。名单补充说，他们都是家族的首领。三个妻子里，她的孩子最多。她是哪个民族的人，文本没有说。
 
 ## 另见
 
-**ʾīsh**：[[Shaḥarayim|Shaḥăřayim]]。
+**ʾīsh**（以¯什）：[[Shaḥarayim|Shaḥăřayim]]（沙海˘喇易姆）。
 
-儿女：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]、[[Tsivyaʾ|Tsivyāʾ]]、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]、[[Malkam|Malkām]]、[[Yeʿuts|Yəʿūts]]、[[Sakheyah|Sākhəyāh]] 和 [[Mirmah|Miřmāh]]。
+儿女：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]（约¯瓦¯弗）、[[Tsivyaʾ|Tsivyāʾ]]（齐弗雅¯′）、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]（梅沙¯′）、[[Malkam|Malkām]]（玛勒卡¯姆）、[[Yeʿuts|Yəʿūts]]（耶伍¯茨）、[[Sakheyah|Sākhəyāh]]（萨¯活雅¯°）和 [[Mirmah|Miřmāh]]（米尔玛¯°）。
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʿĂzařyāh、ʾĂḥīmaʿatsの息子
+# ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾĂḥīmaʿats（ア˘ʿヒーマʿアツ）の息子
 
 ## 発音
 
@@ -8,36 +8,36 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařyāh* / עֲזַרְיָה)。この名は「*Yāh*は助けた」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʿĂzařyāh* / עֲזַרְיָה)（ʿア˘ザㇽヤー）。この名は「*Yāh*は助けた」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 一覧の最初の人
 
-[[Shelomoh|Shəlomoh]]が王になり、その**sāřīm**、王のもとで務めを持つ人々の一覧が作られます。一人目は「[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]*の子ʿĂzařyāhū、**kohén**である*」です（*列王記上* 4:2）。
+[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）が王になり、その**sāřīm**（サーリーㇺ）、王のもとで務めを持つ人々の一覧が作られます。一人目は「[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）*の子ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、**kohén**（コヘーン）である*」です（*列王記上* 4:2）。
 
-**kohănīm**の系譜は、二人のあいだに一人を置いています。[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]は[[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]の父で、[[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]がʿĂzařyāhの父です（*歴代誌上* 5:35 (6:9)）。ヘブライ語の「息子」は「孫」を意味することもあります。彼の父は、[[Dawid|Dāwid]]のもとへ知らせを運んだ、あの走る人です。
+**kohănīm**（コハ˘ニーㇺ）の系譜は、二人のあいだに一人を置いています。[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）は[[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]（ア˘ʿヒーマʿアツ）の父で、[[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]（ア˘ʿヒーマʿアツ）がʿĂzařyāh（ʿア˘ザㇽヤー）の父です（*歴代誌上* 5:35 (6:9)）。ヘブライ語の「息子」は「孫」を意味することもあります。彼の父は、[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとへ知らせを運んだ、あの走る人です。
 
 ## あわせて読む
 
-家：父[[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]。
+家：父[[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]（ア˘ʿヒーマʿアツ）。
 
-息子：[[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān]]。
+息子：[[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān]]（ヨーʿハーナーン）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh、Dāniyyéʾlの仲間]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh、ʾÉthānの息子]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh、Yéhūʾの息子]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh、Yōḥānānの息子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh、最初に挙げられる、Yəhōshāfātの息子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh、四番目に挙げられる、Yəhōshāfātの息子]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh、Ḥilqiyyāhūの息子]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh、自分の家のそばを建て直す人]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh、tōřāhを説き明かす人]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh、Zəřubbāvèlとともに帰る人]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh（ʿア˘ザㇽヤー）、Dāniyyéʾl（ダーニッイェーʾㇽ゚）の仲間]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾÉthān（エーサ゚ーン）の息子]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh（ʿア˘ザㇽヤー）、Yéhūʾ（イェーフーʾ）の息子]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh（ʿア˘ザㇽヤー）、Yōḥānān（ヨーʿハーナーン）の息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh（ʿア˘ザㇽヤー）、最初に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh（ʿア˘ザㇽヤー）、四番目に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh（ʿア˘ザㇽヤー）、Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh（ʿア˘ザㇽヤー）、自分の家のそばを建て直す人]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh（ʿア˘ザㇽヤー）、tōřāh（トーラー）を説き明かす人]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh（ʿア˘ザㇽヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰る人]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# ʿÈvèd，Yōnāthān 的儿子
+# ʿÈvèd（爱苇德），Yōnāthān（约¯纳¯撒¯恩）的儿子
 
 ## 读音
 
@@ -8,25 +8,25 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *d*：要发出来，在词尾也一样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿÈvèd* / עֶבֶד）。这个名字的意思是“仆人”：大概是上帝的仆人。
+（*ʿÈvèd* / עֶבֶד）（爱苇德）。这个名字的意思是“仆人”：大概是上帝的仆人。
 
 ## 一小队人
 
-[[Yonatan-pere-de-ʿEved|Yōnāthān]] 的儿子 ʿÈvèd 和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 一起离开 [[Bavel|Bāvèl]]。他带着 [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] 家的五十个男人（*以斯拉记* 8:6）。同行的队伍里，这是最小的几队之一，比它人还少的只有一家。
+[[Yonatan-pere-de-ʿEved|Yōnāthān]]（约¯纳¯撒¯恩）的儿子 ʿÈvèd（爱苇德）和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一起离开 [[Bavel|Bāvèl]]（巴¯苇勒）。他带着 [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]]（亚¯迪¯恩）家的五十个男人（*以斯拉记* 8:6）。同行的队伍里，这是最小的几队之一，比它人还少的只有一家。
 
-第一批人归来的时候，[[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] 家已经有 454 个男人回去了（*以斯拉记* 2:15）。所以，ʿÈvèd 是去和先在那里安家的亲族会合。
+第一批人归来的时候，[[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]]（亚¯迪¯恩）家已经有 454 个男人回去了（*以斯拉记* 2:15）。所以，ʿÈvèd（爱苇德）是去和先在那里安家的亲族会合。
 
 ## 另见
 
-家人：父亲 [[Yonatan-pere-de-ʿEved|Yōnāthān]]。
+家人：父亲 [[Yonatan-pere-de-ʿEved|Yōnāthān]]（约¯纳¯撒¯恩）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʿEved-pere-de-Gaʿal|ʿÈvèd，Gaʿal 的父亲]]
+- [[ʿEved-pere-de-Gaʿal|ʿÈvèd（爱苇德），Gaʿal（加亚勒）的父亲]]
 
 ## 我们从哪里知道
 

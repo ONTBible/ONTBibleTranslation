@@ -1,4 +1,4 @@
-# Tavřimmon
+# Tavřimmon（塔弗哩姆摩恩）
 
 ## 读音
 
@@ -9,19 +9,19 @@
 - *n*：要发出来：先发 *o*，再用舌尖抵住上齿龈发 *n*，不要读成 ong。
 - *mm*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Tavřimmon* / טַבְרִמֹּן）。这个名字的意思是“[[Rimmon-dieu-d-ʾAram|Řimmōn]] 是好的”，或者“是智慧的”。[[Rimmon-dieu-d-ʾAram|Řimmōn]] 是 [[ʾAram|ʾĂřām]] 的一个神；他有一座庙，那地的 **mèlèkh** 常去那里下拜（*列王纪下* 5:18）。
+（*Tavřimmon* / טַבְרִמֹּן）（塔弗哩姆摩恩）。这个名字的意思是“[[Rimmon-dieu-d-ʾAram|Řimmōn]]（哩姆摩¯恩）是好的”，或者“是智慧的”。[[Rimmon-dieu-d-ʾAram|Řimmōn]]（哩姆摩¯恩）是 [[ʾAram|ʾĂřām]]（阿˘喇¯姆）的一个神；他有一座庙，那地的 **mèlèkh**（麦列赫）常去那里下拜（*列王纪下* 5:18）。
 
 ## 两个父亲之间的约定
 
-Tavřimmon 是 [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] 的父亲，[[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] 是 [[ʾAram|ʾĂřām]] 的 **mèlèkh**，在 [[Dammeseq|Dammèsèq]]（*列王纪上* 15:18）。他大概在儿子以前作过王。[[Yehudah|Yəhūdāh]] 的 **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] 需要援助，就叫人对这儿子说：“*我和你之间有 **bəřīth**，我父亲和你父亲之间也有*”（*列王纪上* 15:19）。**bəřīth** 是把双方连在一起的约定。关于那一个，我们知道的就这些。
+Tavřimmon（塔弗哩姆摩恩）是 [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]]（别恩-哈˘达德）的父亲，[[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]]（别恩-哈˘达德）是 [[ʾAram|ʾĂřām]]（阿˘喇¯姆）的 **mèlèkh**（麦列赫），在 [[Dammeseq|Dammèsèq]]（达姆麦赛刻；*列王纪上* 15:18）。他大概在儿子以前作过王。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **mèlèkh**（麦列赫） [[ʾAsaʾ|ʾĀsāʾ]]（阿¯萨¯′）需要援助，就叫人对这儿子说：“*我和你之间有 **bəřīth**（伯哩¯思），我父亲和你父亲之间也有*”（*列王纪上* 15:19）。**bəřīth**（伯哩¯思）是把双方连在一起的约定。关于那一个，我们知道的就这些。
 
 ## 另见
 
-家人：父亲 [[Ḥezyon|Ḥèzyōn]]。
+家人：父亲 [[Ḥezyon|Ḥèzyōn]]（鹤兹约¯恩）。
 
-儿子：[[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]]。
+儿子：[[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]]（别恩-哈˘达德）。
 
 ## 我们从哪里知道
 

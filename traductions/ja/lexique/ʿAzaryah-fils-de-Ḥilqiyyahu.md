@@ -1,4 +1,4 @@
-# ʿĂzařyāh、Ḥilqiyyāhūの息子
+# ʿĂzařyāh（ʿア˘ザㇽヤー）、Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）の息子
 
 ## 発音
 
@@ -8,42 +8,42 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařyāh* / עֲזַרְיָה)。この名は「Yāhは助けた」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʿĂzařyāh* / עֲזַרְיָה)（ʿア˘ザㇽヤー）。この名は「Yāhは助けた」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 見つけものと災いのあいだ
 
-父は[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]、神殿で忘れられていた書を見つける大**kohén**です（*列王記下* 22:8）。息子は[[Serayah-fils-d-ʿAzaryah|Səřāyāh]]、[[Bavel|Bāvèl]]の軍がその神殿を焼くときの**kohén**です（*列王記下* 25:18）。彼はその二人のあいだにいます（*歴代誌上* 5:39-40 (6:13-14)）。
+父は[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]（ʿヒㇽ゚ʿキッヤーフー）、神殿で忘れられていた書を見つける大**kohén**（コヘーン）です（*列王記下* 22:8）。息子は[[Serayah-fils-d-ʿAzaryah|Səřāyāh]]（セ˘ラーヤー）、[[Bavel|Bāvèl]]（バーヴェㇽ゚）の軍がその神殿を焼くときの**kohén**（コヘーン）です（*列王記下* 25:18）。彼はその二人のあいだにいます（*歴代誌上* 5:39-40 (6:13-14)）。
 
-==本文は父のことを語り、息子のことを語ります。ʿĂzařyāhについて言うのは、名だけです。==二つの出来事のあいだは、だいたい三十年です。
+==本文は父のことを語り、息子のことを語ります。ʿĂzařyāh（ʿア˘ザㇽヤー）について言うのは、名だけです。==二つの出来事のあいだは、だいたい三十年です。
 
 ## 別の名の代わりに
 
-[[Yerushalayim|Yəřūshālayim]]の**kohănīm**を挙げる名簿が二つあります。ほとんど一語一語同じです。一方は「[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]*の子ʿĂzařyāh*」と始まります（*歴代誌上* 9:11）。もう一方は「[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]*の子Səřāyāh*」と書きます（*ネヘミヤ記* 11:11）。一方は父で、もう一方は息子なのでしょうか。それとも、名が写し間違えられたのでしょうか。分かっていません。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の**kohănīm**（コハ˘ニーㇺ）を挙げる名簿が二つあります。ほとんど一語一語同じです。一方は「[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]（ʿヒㇽ゚ʿキッヤー）*の子ʿĂzařyāh*（ʿア˘ザㇽヤー）」と始まります（*歴代誌上* 9:11）。もう一方は「[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]（ʿヒㇽ゚ʿキッヤー）*の子Səřāyāh*（セ˘ラーヤー）」と書きます（*ネヘミヤ記* 11:11）。一方は父で、もう一方は息子なのでしょうか。それとも、名が写し間違えられたのでしょうか。分かっていません。
 
-最後に、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]がこの家族の子孫です。「[[Serayah-fils-d-ʿAzaryah|Səřāyāh]]*の子、これはʿĂzařyāhの子、これは[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]の子*」（*エズラ記* 7:1）。
+最後に、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）がこの家族の子孫です。「[[Serayah-fils-d-ʿAzaryah|Səřāyāh]]（セ˘ラーヤー）*の子、これはʿĂzařyāh（ʿア˘ザㇽヤー）の子、これは[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]（ʿヒㇽ゚ʿキッヤー）の子*」（*エズラ記* 7:1）。
 
 ## あわせて読む
 
-家：父[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]。
+家：父[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]（ʿヒㇽ゚ʿキッヤーフー）。
 
-息子：[[Serayah-fils-d-ʿAzaryah|Səřāyāh]]。
+息子：[[Serayah-fils-d-ʿAzaryah|Səřāyāh]]（セ˘ラーヤー）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh、Dāniyyéʾlの仲間]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh、ʾÉthānの息子]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh、ʾĂḥīmaʿatsの息子]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh、Yéhūʾの息子]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh、Yōḥānānの息子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh、最初に挙げられる、Yəhōshāfātの息子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh、四番目に挙げられる、Yəhōshāfātの息子]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh、自分の家のそばを建て直す人]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh、tōřāhを説き明かす人]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh、Zəřubbāvèlとともに帰る人]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh（ʿア˘ザㇽヤー）、Dāniyyéʾl（ダーニッイェーʾㇽ゚）の仲間]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾÉthān（エーサ゚ーン）の息子]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾĂḥīmaʿats（ア˘ʿヒーマʿアツ）の息子]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh（ʿア˘ザㇽヤー）、Yéhūʾ（イェーフーʾ）の息子]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh（ʿア˘ザㇽヤー）、Yōḥānān（ヨーʿハーナーン）の息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh（ʿア˘ザㇽヤー）、最初に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh（ʿア˘ザㇽヤー）、四番目に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh（ʿア˘ザㇽヤー）、自分の家のそばを建て直す人]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh（ʿア˘ザㇽヤー）、tōřāh（トーラー）を説き明かす人]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh（ʿア˘ザㇽヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰る人]]
 
 ## どうして分かるのか
 

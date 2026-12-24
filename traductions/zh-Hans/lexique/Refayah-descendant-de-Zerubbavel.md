@@ -1,4 +1,4 @@
-# Řəfāyāh，Zəřubbāvèl 的后代
+# Řəfāyāh（叻法¯雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的后代
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *ře*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Řəfāyāh* / רְפָיָה）。这个名字的意思是“Yāh 医治了”。*Yāh* 是 **YHWH** 的简短形式。
+（*Řəfāyāh* / רְפָיָה）（叻法¯雅¯°）。这个名字的意思是“Yāh 医治了”。*Yāh* 是 **YHWH** 的简短形式。
 
-## “*Řəfāyāh 的子孙*”
+## “*Řəfāyāh（叻法¯雅¯°）的子孙*”
 
-从 [[Bavel|Bāvèl]] 回来以后，[[Dawid|Dāwid]] 家的名单里有连着的四个家族，Řəfāyāh 排在最前面：他自己的，然后是 [[ʾArnan|ʾAřnān]] 的、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] 的和 [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] 的（*历代志上* 3:21）。名单说到他的子孙，却没有写出名字。他是这一节开头提到的 [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] 的儿子，还是一个堂亲？句子两种读法都容得下。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）回来以后，[[Dawid|Dāwid]]（达¯威德）家的名单里有连着的四个家族，Řəfāyāh（叻法¯雅¯°）排在最前面：他自己的，然后是 [[ʾArnan|ʾAřnān]]（阿尔纳¯恩）的、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]（俄瓦德雅¯°）的和 [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（舍桦恩雅¯°）的（*历代志上* 3:21）。名单说到他的子孙，却没有写出名字。他是这一节开头提到的 [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°）的儿子，还是一个堂亲？句子两种读法都容得下。
 
 ## 另见
 
-家人：父亲 [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]。
+家人：父亲 [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°）。
 
-兄弟：[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]、[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]、[[ʾArnan|ʾAřnān]]、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] 和 [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]。
+兄弟：[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]（珀拉特雅¯°）、[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]（耶沙鄂雅¯°）、[[ʾArnan|ʾAřnān]]（阿尔纳¯恩）、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]（俄瓦德雅¯°）和 [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（舍桦恩雅¯°）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Refayah-fils-de-Tolaʿ|Řəfāyāh，Tōlāʿ 的儿子]]
-- [[Refayah-fils-de-Yishʿi|Řəfāyāh，Yishʿī 的儿子]]
-- [[Refayah-fils-de-Ḥur|Řəfāyāh，Ḥūř 的儿子]]
+- [[Refayah-fils-de-Tolaʿ|Řəfāyāh（叻法¯雅¯°），Tōlāʿ（托¯拉¯鄂）的儿子]]
+- [[Refayah-fils-de-Yishʿi|Řəfāyāh（叻法¯雅¯°），Yishʿī（易什依¯）的儿子]]
+- [[Refayah-fils-de-Ḥur|Řəfāyāh（叻法¯雅¯°），Ḥūř（户¯尔）的儿子]]
 
 ## 我们从哪里知道
 

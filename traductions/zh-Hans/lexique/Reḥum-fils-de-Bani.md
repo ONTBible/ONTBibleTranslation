@@ -1,4 +1,4 @@
-# Řəḥūm，Bānī 的儿子
+# Řəḥūm（叻户¯姆），Bānī（巴¯尼¯）的儿子
 
 ## 读音
 
@@ -10,25 +10,25 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *m*：要发出来：先发 *u*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Řəḥūm* / רְחוּם）的意思也许是“怜悯”，或者“温柔”。
+（*Řəḥūm* / רְחוּם）（叻户¯姆）的意思也许是“怜悯”，或者“温柔”。
 
-## 城墙上的一个 Léwī 族的人
+## 城墙上的一个 Léwī（莱威¯）族的人
 
-Řəḥūm 属于 [[Lewi|Léwī]] 支派。他和他的弟兄平常在圣殿里供职。在这里，他们修一段城墙，就在沿着 [[Dawid|Dāwid]] 坟地的那一段后面（*尼希米记* 3:17）。他们旁边是 [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]]，从 [[Qeʿilah|Qəʿīlāh]] 来的一位长官。后来有一个 [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] 签了遵行 Tōřāh 的誓约，但他列在百姓的首领里，不在 [[Lewi|Ləwiyyim]] 里（*尼希米记* 10:26 (10:25)）。所以大概是另一个人。
+Řəḥūm（叻户¯姆）属于 [[Lewi|Léwī]]（莱威¯）支派。他和他的弟兄平常在圣殿里供职。在这里，他们修一段城墙，就在沿着 [[Dawid|Dāwid]]（达¯威德）坟地的那一段后面（*尼希米记* 3:17）。他们旁边是 [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]]（海˘沙弗雅¯°），从 [[Qeʿilah|Qəʿīlāh]]（客依¯拉¯°）来的一位长官。后来有一个 [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]]（叻户¯姆）签了遵行 Tōřāh（托¯喇¯°）的誓约，但他列在百姓的首领里，不在 [[Lewi|Ləwiyyim]]（乐威伊易姆）里（*尼希米记* 10:26 (10:25)）。所以大概是另一个人。
 
 ## 另见
 
-家人：父亲 [[Bani-pere-de-Reḥum|Bānī]]。
+家人：父亲 [[Bani-pere-de-Reḥum|Bānī]]（巴¯尼¯）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm，Nəḥèmyāh 时期的百姓首领]]
-- [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm，写信控告 Yəřūshālayim 的人]]
-- [[Reḥum-revenu-avec-Zerubbavel|Řəḥūm，和 Zəřubbāvèl 一起回来的人]]
+- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm（叻户¯姆），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm（叻户¯姆），写信控告 Yəřūshālayim（耶噜¯沙¯拉易姆）的人]]
+- [[Reḥum-revenu-avec-Zerubbavel|Řəḥūm（叻户¯姆），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Yathnīʾél
+# Yathnīʾél（ヤㇲ゚ニーエーㇽ゚）
 
 ## 発音
 
@@ -7,19 +7,19 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yathnīʾél* / יַתְנִיאֵל)は「**ʾÉl**は雇い入れる」という意味です。働き手を雇うのと同じです。**ʾÉl**は、神の名の単数の形です。
+(*Yathnīʾél* / יַתְנִיאֵל)（ヤㇲ゚ニーエーㇽ゚）は「**ʾÉl**（エーㇽ゚）は雇い入れる」という意味です。働き手を雇うのと同じです。**ʾÉl**（エーㇽ゚）は、神の名の単数の形です。
 
 ## 門番の家族
 
-**YHWH**の家には門があり、門には番をする男たちがいります。その仕事をするのが、[[Meshelemyahu|Məshèlèmyāhū]]と七人の息子です。Yathnīʾélは四番目、一覧のちょうど真ん中にいます（*歴代誌上* 26:2）。くじは父に東の門を割り当てます（*歴代誌上* 26:14）。そこには番人が六人置かれます。北と南は、一日に四人ずつです（*歴代誌上* 26:17）。
+**YHWH**の家には門があり、門には番をする男たちがいります。その仕事をするのが、[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）と七人の息子です。Yathnīʾél（ヤㇲ゚ニーエーㇽ゚）は四番目、一覧のちょうど真ん中にいます（*歴代誌上* 26:2）。くじは父に東の門を割り当てます（*歴代誌上* 26:14）。そこには番人が六人置かれます。北と南は、一日に四人ずつです（*歴代誌上* 26:17）。
 
 ## あわせて読む
 
-家：父[[Meshelemyahu|Məshèlèmyāhū]]。
+家：父[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）。
 
-兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]、[[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]。
+兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]（ゼ˘ヴァㇳ゙ヤーフー）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（イェ˘ホーʿハーナーン）、[[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]（エㇽ゚イェ˘ホーʿエーナィ）。
 
 ## どうして分かるのか
 

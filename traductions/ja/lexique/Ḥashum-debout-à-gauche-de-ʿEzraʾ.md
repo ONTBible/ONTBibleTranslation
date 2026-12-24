@@ -1,4 +1,4 @@
-# Ḥāshum、ʿÈzřāʾの左に立つ人
+# Ḥāshum（ʿハーシュㇺ）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人
 
 ## 発音
 
@@ -9,22 +9,22 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *m*：はっきり聞こえます。「ウ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥāshum* / חָשֻׁם)。この名の意味は分かっていません。
+(*Ḥāshum* / חָשֻׁם)（ʿハーシュㇺ）。この名の意味は分かっていません。
 
 ## 書が開かれるとき
 
-Ḥāshumは、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の左に立つ七人の四番目です（*ネヘミヤ記* 8:4）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]は、群衆より高いところで書を開きます。「*彼がそれを開くと、民はみな立った*」（*ネヘミヤ記* 8:5）。
+Ḥāshum（ʿハーシュㇺ）は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の左に立つ七人の四番目です（*ネヘミヤ記* 8:4）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）は、群衆より高いところで書を開きます。「*彼がそれを開くと、民はみな立った*」（*ネヘミヤ記* 8:5）。
 
-[[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]の一族が、最初の帰還で[[Bavel|Bāvèl]]から帰っていました。そして[[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]]という長が、民の誓約に印を押します。彼らが親族なのかどうかを、本文は語っていません。
+[[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]（ʿハーシュㇺ）の一族が、最初の帰還で[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰っていました。そして[[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]]（ʿハーシュㇺ）という長が、民の誓約に印を押します。彼らが親族なのかどうかを、本文は語っていません。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum、最初に帰還した一族の先祖]]
-- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum、Nəḥèmyāhの時代の民の長]]
+- [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum（ʿハーシュㇺ）、最初に帰還した一族の先祖]]
+- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum（ʿハーシュㇺ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Būnnī，Ḥăshavyāh 的父亲
+# Būnnī（布¯恩尼¯），Ḥăshavyāh（海˘沙弗雅¯°）的父亲
 
 ## 读音
 
@@ -7,24 +7,24 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *nn*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Būnnī* / בּוּנִּי）也许来自动词 *bānāh*，建造。
+（*Būnnī* / בּוּנִּי）（布¯恩尼¯）也许来自动词 *bānāh*（巴¯纳¯°），建造。
 
 ## 世系里的最后一个名字
 
-在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 的时代，[[Yerushalayim|Yəřūshālayim]] 的 [[Lewi|Ləwiyyim]] 当中，第一个被提到的是 [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]]。[[Lewi|Ləwiyyim]] 是 [[Lewi|Léwī]] 支派里在圣所帮忙的人。书上列出他的四代祖先，Būnnī 是最远的一位（*尼希米记* 11:15）。*历代志* 抄录了同一份世系，结尾却不一样：没有写 Būnnī，而是写“*出自 [[Merari|Məřāřī]] 的子孙*”（*历代志上* 9:14）。[[Merari|Məřāřī]] 是这个支派的三个分支之一。
+在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的时代，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的 [[Lewi|Ləwiyyim]]（乐威伊易姆）当中，第一个被提到的是 [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]]（舍玛鄂雅¯°）。[[Lewi|Ləwiyyim]]（乐威伊易姆）是 [[Lewi|Léwī]]（莱威¯）支派里在圣所帮忙的人。书上列出他的四代祖先，Būnnī（布¯恩尼¯）是最远的一位（*尼希米记* 11:15）。*历代志* 抄录了同一份世系，结尾却不一样：没有写 Būnnī（布¯恩尼¯），而是写“*出自 [[Merari|Məřāřī]]（默喇¯哩¯）的子孙*”（*历代志上* 9:14）。[[Merari|Məřāřī]]（默喇¯哩¯）是这个支派的三个分支之一。
 
 ## 另见
 
-儿子：[[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]]。
+儿子：[[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]]（海˘沙弗雅¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Bunni-Lewi-sur-les-marches|Bunnī，站在台阶上的 Léwī]]
-- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī，Nəḥèmyāh 时期的百姓首领]]
+- [[Bunni-Lewi-sur-les-marches|Bunnī（布恩尼¯），站在台阶上的 Léwī（莱威¯）]]
+- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī（布恩尼¯），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
 
 ## 我们从哪里知道
 

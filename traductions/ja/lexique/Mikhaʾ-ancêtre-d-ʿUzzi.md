@@ -1,4 +1,4 @@
-# Mīkhāʾ、ʿUzzīの先祖
+# Mīkhāʾ（ミーッハーʾ）、ʿUzzī（ʿウッズィー）の先祖
 
 ## 発音
 
@@ -7,24 +7,24 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *ʾ*：文字としては書きますが、ここでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mīkhāʾ* / מִיכָא)は*Mīkhāyāh*の短い形の一つです。*Mīkhāyāh*は「Yāhのような者は誰か」という問いです。*Yāh*は**YHWH**の短い形です。
+(*Mīkhāʾ* / מִיכָא)（ミーッハーʾ）は*Mīkhāyāh*（ミーッハーヤー）の短い形の一つです。*Mīkhāyāh*（ミーッハーヤー）は「Yāhのような者は誰か」という問いです。*Yāh*は**YHWH**の短い形です。
 
 ## 二通りに書かれる名
 
-一つ目の箇所は、[[Lewi|Ləwiyyim]]の責任者[[ʿUzzi-fils-de-Bani|ʿUzzī]]の家系の中で、彼をMīkhāʾと呼びます（*ネヘミヤ記* 11:22）。二つ目の箇所は、ラッパを吹く[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]の家系の中で、彼をMīkhāyāhと呼びます。こちらは、父の名も添えています。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]の息子[[Zakkur-fils-d-ʾAsaf|Zakkūř]]です（*ネヘミヤ記* 12:35）。ところが[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]は、何世紀も前、[[Dawid|Dāwid]]の時代に歌っていた人です。ですからこの一覧は、おそらく何世代かを飛ばしています。
+一つ目の箇所は、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の責任者[[ʿUzzi-fils-de-Bani|ʿUzzī]]（ʿウッズィー）の家系の中で、彼をMīkhāʾ（ミーッハーʾ）と呼びます（*ネヘミヤ記* 11:22）。二つ目の箇所は、ラッパを吹く[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）の家系の中で、彼をMīkhāyāh（ミーッハーヤー）と呼びます。こちらは、父の名も添えています。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の息子[[Zakkur-fils-d-ʾAsaf|Zakkūř]]（ザックーㇽ）です（*ネヘミヤ記* 12:35）。ところが[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）は、何世紀も前、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に歌っていた人です。ですからこの一覧は、おそらく何世代かを飛ばしています。
 
 ## あわせて読む
 
-息子：[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]。
+息子：[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]（マッタンヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ、誓約に印を押したLéwī]]
-- [[Mikhaʾ-fils-de-Zikhri|Mīkhāʾ、Zikhřīの息子]]
+- [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ（ミーッハーʾ）、誓約に印を押したLéwī（レ゚ーウィー）]]
+- [[Mikhaʾ-fils-de-Zikhri|Mīkhāʾ（ミーッハーʾ）、Zikhřī（ズィッㇶリー）の息子]]
 
 ## どうして分かるのか
 

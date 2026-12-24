@@ -1,4 +1,4 @@
-# Mattithyāh、Shimʿīの息子
+# Mattithyāh（マッティㇲ゚ヤー）、Shimʿī（シㇺʿイー）の息子
 
 ## 発音
 
@@ -8,31 +8,31 @@
 - *h*：語の終わりでは聞こえません。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mattithyāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας)。ギリシア語ふうにしたヘブライ語の名で、「Yāhの贈り物」です。Yāhは**YHWH**の短い形です。
+(*Mattithyāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας)（マッティㇲ゚ヤー）。ギリシア語ふうにしたヘブライ語の名で、「Yāhの贈り物」です。Yāhは**YHWH**の短い形です。
 
 ## 「贈り物」という語の好きな一族
 
-この一覧の五人の名が、受け取った贈り物を語っています。二人の[[Mattat-pere-de-ʿEli|Mattāth]]、二人のMattithyāh、そして[[Mattattah-fils-de-Natan|Mattattāh]]です（*ルカ福音書* 3:24-31）。
+この一覧の五人の名が、受け取った贈り物を語っています。二人の[[Mattat-pere-de-ʿEli|Mattāth]]（マッターㇲ゚）、二人のMattithyāh（マッティㇲ゚ヤー）、そして[[Mattattah-fils-de-Natan|Mattattāh]]（マッタッター）です（*ルカ福音書* 3:24-31）。
 
-この人は[[Shimʿi-fils-de-Iosekh|Shimʿī]]の息子で、[[Maat|Maath]]の父です。彼の生涯については、何も分かっていません。
+この人は[[Shimʿi-fils-de-Iosekh|Shimʿī]]（シㇺʿイー）の息子で、[[Maat|Maath]]（マァㇲ゚）の父です。彼の生涯については、何も分かっていません。
 
 ## あわせて読む
 
-家：父[[Shimʿi-fils-de-Iosekh|Shimʿī]]。
+家：父[[Shimʿi-fils-de-Iosekh|Shimʿī]]（シㇺʿイー）。
 
-息子：[[Maat|Maath]]。
+息子：[[Maat|Maath]]（マァㇲ゚）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh、Nəvōの一族の人]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh、くじで選ばれた人]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh、ʿÈzřāʾの右に立つ人]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh、Shallūmの息子]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh、ʿĀmōsの息子]]
+- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh（マッティㇲ゚ヤー）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Mattityah-choisi-par-le-sort|Mattithyāh（マッティㇲ゚ヤー）、くじで選ばれた人]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh（マッティㇲ゚ヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の右に立つ人]]
+- [[Mattityah-fils-de-Shallum|Mattithyāh（マッティㇲ゚ヤー）、Shallūm（シャッル゚ーㇺ）の息子]]
+- [[Mattityah-fils-de-ʿAmos|Mattithyāh（マッティㇲ゚ヤー）、ʿĀmōs（ʿアーモーㇲ）の息子]]
 
 ## どうして分かるのか
 

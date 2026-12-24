@@ -1,4 +1,4 @@
-# Bənāyāhū，谋士 Yəhōyādāʿ 的父亲
+# Bənāyāhū（伯纳¯雅¯胡¯），谋士 Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的父亲
 
 ## 读音
 
@@ -8,26 +8,26 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Bənāyāhū* / בְּנָיָהוּ）的意思是“Yāhū 建造了”。*Yāhū* 是 **YHWH** 的简短形式。
+（*Bənāyāhū* / בְּנָיָהוּ）（伯纳¯雅¯胡¯）的意思是“Yāhū 建造了”。*Yāhū* 是 **YHWH** 的简短形式。
 
 ## 名字的问题
 
-最有名的 Bənāyāhū 是 [[Benayahu-fils-de-Yehoyadaʿ|Dāwid 的一名战士]]，“[[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]] 的儿子”。这里正好反过来。谋士 [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]] 被称为“*Bənāyāhū 的儿子*”（*历代志上* 27:34）。有两种可能的解释。也许那名战士有一个儿子，他用自己父亲的名字给儿子起了名。也可能是抄写文本的时候，把两个名字弄颠倒了。无法断定。
+最有名的 Bənāyāhū（伯纳¯雅¯胡¯）是 [[Benayahu-fils-de-Yehoyadaʿ|Dāwid（达¯威德）的一名战士]]，“[[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）的儿子”。这里正好反过来。谋士 [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）被称为“*Bənāyāhū（伯纳¯雅¯胡¯）的儿子*”（*历代志上* 27:34）。有两种可能的解释。也许那名战士有一个儿子，他用自己父亲的名字给儿子起了名。也可能是抄写文本的时候，把两个名字弄颠倒了。无法断定。
 
 ## 另见
 
-儿子：[[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]]。
+儿子：[[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū，Yəhōyādāʿ 的儿子]]
-- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū，在约柜前奏乐的人]]
-- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū，Pəlatyāhū 的父亲]]
-- [[Benayahu-surveillant-sous-Ḥizqiyyahu|Bənāyāhū，Ḥizqiyyāhū 时期的监督]]
+- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū（伯纳¯雅¯胡¯），Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的儿子]]
+- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū（伯纳¯雅¯胡¯），在约柜前奏乐的人]]
+- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū（伯纳¯雅¯胡¯），Pəlatyāhū（珀拉特雅¯胡¯）的父亲]]
+- [[Benayahu-surveillant-sous-Ḥizqiyyahu|Bənāyāhū（伯纳¯雅¯胡¯），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʾŪřiyyāh，站在 ʿÈzřāʾ 右边的人
+# ʾŪřiyyāh（乌¯哩伊雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人
 
 ## 读音
 
@@ -10,23 +10,23 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾŪřiyyāh* / אוּרִיָּה）的意思是“Yāh 的火焰”，或者“我的光是 Yāh”。Yāh 是 **YHWH** 的一个简短形式。
+（*ʾŪřiyyāh* / אוּרִיָּה）（乌¯哩伊雅¯°）的意思是“Yāh 的火焰”，或者“我的光是 Yāh”。Yāh 是 **YHWH** 的一个简短形式。
 
 ## 从天亮开始
 
-ʾŪřiyyāh 站在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 右边，六个人里排第四（*尼希米记* 8:4）。诵读从天一亮就开始了。
+ʾŪřiyyāh（乌¯哩伊雅¯°）站在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）右边，六个人里排第四（*尼希米记* 8:4）。诵读从天一亮就开始了。
 
-那个时期还有一个 [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]，是 **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] 的父亲。从 [[Bavel|Bāvèl]] 带回来的金银，就是这个 [[Meremot-fils-d-ʾUriyyah|Məřémōth]] 接收、过秤的（*以斯拉记* 8:33），后来他又修了两段城墙（*尼希米记* 3:4 和 3:21）。站在台上的就是那位父亲吗？文本只给了名字，没有写父亲是谁，也没有写做什么。
+那个时期还有一个 [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（乌¯哩伊雅¯°），是 **kohén**（科亥恩） [[Meremot-fils-d-ʾUriyyah|Məřémōth]]（默嘞摩¯思）的父亲。从 [[Bavel|Bāvèl]]（巴¯苇勒）带回来的金银，就是这个 [[Meremot-fils-d-ʾUriyyah|Məřémōth]]（默嘞摩¯思）接收、过秤的（*以斯拉记* 8:33），后来他又修了两段城墙（*尼希米记* 3:4 和 3:21）。站在台上的就是那位父亲吗？文本只给了名字，没有写父亲是谁，也没有写做什么。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh，ha-Qōts 的儿子]]
-- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh，ʾĀḥāz 时代的 kohén]]
-- [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh，Ḥittī]]
+- [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh（乌¯哩伊雅¯°），ha-Qōts（哈-廓¯茨）的儿子]]
+- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh（乌¯哩伊雅¯°），ʾĀḥāz（阿¯海¯兹）时代的 kohén（科亥恩）]]
+- [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh（乌¯哩伊雅¯°），Ḥittī（希特提¯）]]
 
 ## 我们从哪里知道
 

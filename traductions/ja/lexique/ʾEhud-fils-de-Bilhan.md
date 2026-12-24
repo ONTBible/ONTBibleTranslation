@@ -1,4 +1,4 @@
-# ʾÉhūd、Bilhānの息子
+# ʾÉhūd（エーフーㇳ゙）、Bilhān（ビㇽ゚ハーン）の息子
 
 ## 発音
 
@@ -9,27 +9,27 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *d*：語の終わりでも聞こえます。「ド」のように母音をつけず、*d*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÉhūd* / אֵהוּד)。この名の意味は確かではありません。
+(*ʾÉhūd* / אֵהוּד)（エーフーㇳ゙）。この名の意味は確かではありません。
 
-## Binyāminのもう一人のʾÉhūd
+## Binyāmin（ビンヤーミン）のもう一人のʾÉhūd（エーフーㇳ゙）
 
-ʾÉhūdは、[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]の七人の息子の三番目です（*歴代誌上* 7:10）。
+ʾÉhūd（エーフーㇳ゙）は、[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（ビㇽ゚ハーン）の七人の息子の三番目です（*歴代誌上* 7:10）。
 
-同じ部族に、名高い[[ʾEhud-fils-de-Geraʾ|別のʾÉhūd]]がいます。[[Geraʾ-fils-de-Binyamin|Géřāʾ]]の息子で、右手を使いませんでした。衣の下、右のももに剣を隠し、自分の民を[[Moʾav|Mōʾāv]]の**mèlèkh**から救い出しました（*士師記* 3:15-16）。こちらのʾÉhūdについては、そのような話は何も伝わっていません。
+同じ部族に、名高い[[ʾEhud-fils-de-Geraʾ|別のʾÉhūd（エーフーㇳ゙）]]がいます。[[Geraʾ-fils-de-Binyamin|Géřāʾ]]（ゲーラーʾ）の息子で、右手を使いませんでした。衣の下、右のももに剣を隠し、自分の民を[[Moʾav|Mōʾāv]]（モーアーヴ）の**mèlèkh**（メレ゚ッㇸ）から救い出しました（*士師記* 3:15-16）。こちらのʾÉhūd（エーフーㇳ゙）については、そのような話は何も伝わっていません。
 
 ## あわせて読む
 
-家：父[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]。
+家：父[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（ビㇽ゚ハーン）。
 
-兄弟：[[Yeʿush-fils-de-Bilhan|Yəʿūsh]]、[[Binyamin-fils-de-Bilhan|Binyāmin]]、[[Kenaʿanah-fils-de-Bilhan|Kənaʿănāh]]、[[Zetan|Zéthān]]、[[Tarshish-fils-de-Bilhan|Tařshīsh]]、[[ʾAḥishaḥar|ʾĂḥīshāḥař]]。
+兄弟：[[Yeʿush-fils-de-Bilhan|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Binyamin-fils-de-Bilhan|Binyāmin]]（ビンヤーミン）、[[Kenaʿanah-fils-de-Bilhan|Kənaʿănāh]]（ケ˘ナʿア˘ナー）、[[Zetan|Zéthān]]（ゼーサ゚ーン）、[[Tarshish-fils-de-Bilhan|Tařshīsh]]（タㇽシーㇱ）、[[ʾAḥishaḥar|ʾĂḥīshāḥař]]（ア˘ʿヒーシャーʿハㇽ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾEhud-fils-de-Geraʾ|ʾÉhūd、Géřāʾの息子]]
+- [[ʾEhud-fils-de-Geraʾ|ʾÉhūd（エーフーㇳ゙）、Géřāʾ（ゲーラーʾ）の息子]]
 
 ## どうして分かるのか
 

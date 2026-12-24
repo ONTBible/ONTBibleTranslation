@@ -1,4 +1,4 @@
-# ʿĂsāyāh、Shīlōnīの長子
+# ʿĂsāyāh（ʿア˘サーヤー）、Shīlōnī（シーロ゚ーニー）の長子
 
 ## 発音
 
@@ -8,24 +8,24 @@
 - *s*：「サ」の最初の音。母音にはさまれても、「ザ」のようには濁りません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂsāyāh* / עֲשָׂיָה)。この名は「Yāhはなした」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʿĂsāyāh* / עֲשָׂיָה)（ʿア˘サーヤー）。この名は「Yāhはなした」という意味です。*Yāh*は**YHWH**の短い形です。
 
-## Shīlōnīとは誰か
+## Shīlōnī（シーロ゚ーニー）とは誰か
 
-[[Bavel|Bāvèl]]からの帰還の後、[[Yerushalayim|Yəřūshālayim]]の住民の中に、「[[Shiloh|Shīlōnī]]*のうちでは、長子ʿĂsāyāhとその息子たち*」がいます（*歴代誌上* 9:5）。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の住民の中に、「[[Shiloh|Shīlōnī]]（シーロ゚ーニー）*のうちでは、長子ʿĂsāyāh（ʿア˘サーヤー）とその息子たち*」がいます（*歴代誌上* 9:5）。
 
-ふつう、[[Shiloh|Shīlōnī]]とは、[[Shiloh]]の町の人のことです。けれども、まわりにある名は、[[Yehudah|Yəhūdāh]]の家族の名です。ですから、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]の息子[[Shelah|Shélāh]]の子孫のことなのかもしれません。ヘブライ語では、二つの語は似ています。*ネヘミヤ記* 11:5は、同じ場所に[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]という人の名を挙げています。同じ人かもしれません。
+ふつう、[[Shiloh|Shīlōnī]]（シーロ゚ーニー）とは、[[Shiloh]]（シロ゚）の町の人のことです。けれども、まわりにある名は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の家族の名です。ですから、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）の息子[[Shelah|Shélāh]]（シェーラ゚ー）の子孫のことなのかもしれません。ヘブライ語では、二つの語は似ています。*ネヘミヤ記* 11:5は、同じ場所に[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]（マʿア˘セーヤー）という人の名を挙げています。同じ人かもしれません。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh、Shimʿōnの部族の人]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh、Məřāřīの子らの長]]
-- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh、Ḥaggiyyāhの息子]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh、Yoʾshiyyāhūのしもべ]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh（ʿア˘サーヤー）、Shimʿōn（シㇺʿオーン）の部族の人]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh（ʿア˘サーヤー）、Məřāřī（メ˘ラーリー）の子らの長]]
+- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh（ʿア˘サーヤー）、Ḥaggiyyāh（ʿハッギッヤー）の息子]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh（ʿア˘サーヤー）、Yoʾshiyyāhū（ヨʾシッヤーフー）のしもべ]]
 
 ## どうして分かるのか
 

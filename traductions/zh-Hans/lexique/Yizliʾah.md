@@ -1,4 +1,4 @@
-# Yizlīʾāh
+# Yizlīʾāh（易兹利¯阿¯°）
 
 ## 读音
 
@@ -7,19 +7,19 @@
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yizlīʾāh* / יִזְלִיאָה）。我们不知道这个名字是什么意思。
+（*Yizlīʾāh* / יִזְלִיאָה）（易兹利¯阿¯°）。我们不知道这个名字是什么意思。
 
 ## 独一无二的名字
 
-这份名单里，很多名字用了不止一次。这一个只用了一次。[[ʾElpaʿal|ʾÈlpaʿal]] 的儿子一个接一个写下来，Yizlīʾāh 是第六个，后面只剩最后一个 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（*历代志上* 8:18）。他属于 [[Binyamin|Binyāmin]] 支派。照名单往上推，他的一位祖母是 [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]]，就是 [[Shaḥarayim|Shaḥăřayim]] 打发走的那个妻子。
+这份名单里，很多名字用了不止一次。这一个只用了一次。[[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）的儿子一个接一个写下来，Yizlīʾāh（易兹利¯阿¯°）是第六个，后面只剩最后一个 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（约¯瓦¯弗；*历代志上* 8:18）。他属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派。照名单往上推，他的一位祖母是 [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]]（户¯席¯姆），就是 [[Shaḥarayim|Shaḥăřayim]]（沙海˘喇易姆）打发走的那个妻子。
 
 ## 另见
 
-家人：父亲 [[ʾElpaʿal|ʾÈlpaʿal]]。
+家人：父亲 [[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]、[[Mishʿam|Mishʿām]]、[[Shamed|Shāmèd]]、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]、[[Ḥizqi|Ḥizqī]]、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]、[[Yishmeray|Yishməřay]] 和 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（蔼苇尔）、[[Mishʿam|Mishʿām]]（米什亚¯姆）、[[Shamed|Shāmèd]]（沙¯麦德）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（榭玛鄂）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（泽瓦德雅¯°）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（默舒勒拉¯姆）、[[Ḥizqi|Ḥizqī]]（希兹季¯）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（鹤苇尔）、[[Yishmeray|Yishməřay]]（易什默喇伊）和 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（约¯瓦¯弗）。
 
 ## 我们从哪里知道
 

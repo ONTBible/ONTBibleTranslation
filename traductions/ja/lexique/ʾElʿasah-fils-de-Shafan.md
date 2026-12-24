@@ -1,4 +1,4 @@
-# ʾÈlʿāsāh、Shāfānの息子
+# ʾÈlʿāsāh（エㇽ゚ʿアーサー）、Shāfān（シャーファーン）の息子
 
 ## 発音
 
@@ -9,31 +9,31 @@
 - *s*：「サ」の最初の音。母音にはさまれても、「ザ」のようには濁りません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÈlʿāsāh* / אֶלְעָשָׂה)は「**ʾÉl**は造り上げた」という意味です。
+(*ʾÈlʿāsāh* / אֶלְעָשָׂה)（エㇽ゚ʿアーサー）は「**ʾÉl**（エーㇽ゚）は造り上げた」という意味です。
 
 ## 旅の荷の中の手紙
 
-**mèlèkh**の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]は、ʾÈlʿāsāhを[[Gemaryah|Gəmařyāh]]とともに、[[Bavel|Bāvèl]]の[[Nevukhadnettsar|Nəvūkhadnètstsař]]のもとへ送ります。[[Yirmeyahu|Yiřməyāhū]]はこの旅を役立てます。すでにそこへ連れて行かれた[[Yehudah|Yəhūdāh]]の人々にあてた手紙を、二人に託すのです（*エレミヤ書* 29:3）。
+**mèlèkh**（メレ゚ッㇸ）の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）は、ʾÈlʿāsāh（エㇽ゚ʿアーサー）を[[Gemaryah|Gəmařyāh]]（ゲ˘マㇽヤー）とともに、[[Bavel|Bāvèl]]（バーヴェㇽ゚）の[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）のもとへ送ります。[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）はこの旅を役立てます。すでにそこへ連れて行かれた[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の人々にあてた手紙を、二人に託すのです（*エレミヤ書* 29:3）。
 
-手紙は意外なことを言います。家を建てなさい。庭に植えなさい。子どもたちを結婚させなさい。あなたたちがいるその町の**shālōm**を求めなさい。つまり、その町に何一つ欠けることのないようにしなさい、というのです。
+手紙は意外なことを言います。家を建てなさい。庭に植えなさい。子どもたちを結婚させなさい。あなたたちがいるその町の**shālōm**（シャーロ゚ーㇺ）を求めなさい。つまり、その町に何一つ欠けることのないようにしなさい、というのです。
 
-ʾÈlʿāsāhの父は、それがたしかに書記[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]のことなら、宮廷に何人もの息子がいます。そしてほかの二人も、[[Yirmeyahu|Yiřməyāhū]]やその書を守ろうとします。
+ʾÈlʿāsāh（エㇽ゚ʿアーサー）の父は、それがたしかに書記[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]（シャーファーン）のことなら、宮廷に何人もの息子がいます。そしてほかの二人も、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）やその書を守ろうとします。
 
 ## あわせて読む
 
-家：父[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]。
+家：父[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]（シャーファーン）。
 
-兄弟：[[ʾAḥiqam|ʾĂḥīqām]]、[[Gemaryahu|Gəmařyāhū]]。
+兄弟：[[ʾAḥiqam|ʾĂḥīqām]]（ア˘ʿヒーʿカーㇺ）、[[Gemaryahu|Gəmařyāhū]]（ゲ˘マㇽヤーフー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh、Shāʾūlの子孫]]
-- [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh、Ḥèlètsの息子]]
-- [[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|ʾÈlʿāsāh、Pashḥūřの一族のkohén]]
+- [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh（エㇽ゚ʿアーサー）、Shāʾūl（シャーウーㇽ゚）の子孫]]
+- [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh（エㇽ゚ʿアーサー）、Ḥèlèts（ʿヘレ゚ツ）の息子]]
+- [[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|ʾÈlʿāsāh（エㇽ゚ʿアーサー）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
 
 ## どうして分かるのか
 

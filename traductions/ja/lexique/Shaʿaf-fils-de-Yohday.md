@@ -1,4 +1,4 @@
-# Shaʿaf、Yohdayの息子
+# Shaʿaf（シャʿアㇷ）、Yohday（ヨㇹダィ）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *sh*：「シャ」の最初の音です。
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shaʿaf* / שַׁעַף)。この名の意味は分かっていません。
+(*Shaʿaf* / שַׁעַף)（シャʿアㇷ）。この名の意味は分かっていません。
 
 ## 一人か、二人か
 
-Shaʿafは、[[Yohday]]の六人の息子の末の子です（*歴代誌上* 2:47）。二節先では、別の[[Shaʿaf-pere-de-Madmannah|Shaʿaf]]が、[[Kalev-fils-de-Ḥetsron|Kālév]]の側女[[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]から生まれます（*歴代誌上* 2:49）。
+Shaʿaf（シャʿアㇷ）は、[[Yohday]]（ヨㇹダィ）の六人の息子の末の子です（*歴代誌上* 2:47）。二節先では、別の[[Shaʿaf-pere-de-Madmannah|Shaʿaf]]（シャʿアㇷ）が、[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）の側女[[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]（マʿア˘ッハー）から生まれます（*歴代誌上* 2:49）。
 
 二人は母も違い、一覧の中の位置も違います。ですから、別の二人だと考えられています。とてもめずらしい名なので、一行がよそへ移ってしまったのではないか、とも思えます。確かめる手だてはありません。
 
 ## あわせて読む
 
-家：[[Yohday]]、そして[[Kalev-fils-de-Ḥetsron|Kālév]]もそうかもしれません。
+家：[[Yohday]]（ヨㇹダィ）、そして[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）もそうかもしれません。
 
-兄弟：[[Regem|Řègèm]]、[[Yotam-fils-de-Yohday|Yōthām]]、[[Geshan|Géshān]]、[[Pelet-fils-de-Yohday|Pèlèt]]、[[ʿEfah-fils-de-Yohday|ʿÉfāh]]。
+兄弟：[[Regem|Řègèm]]（レゲㇺ）、[[Yotam-fils-de-Yohday|Yōthām]]（ヨーサ゚ーㇺ）、[[Geshan|Géshān]]（ゲーシャーン）、[[Pelet-fils-de-Yohday|Pèlèt]]（ペレ゚ㇳ）、[[ʿEfah-fils-de-Yohday|ʿÉfāh]]（ʿエーファー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Shaʿaf-pere-de-Madmannah|Shaʿaf、Madmannāhの父]]
+- [[Shaʿaf-pere-de-Madmannah|Shaʿaf（シャʿアㇷ）、Madmannāh（マㇳ゙マンナー）の父]]
 
 ## どうして分かるのか
 

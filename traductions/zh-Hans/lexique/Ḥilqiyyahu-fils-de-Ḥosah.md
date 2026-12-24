@@ -1,4 +1,4 @@
-# Ḥilqiyyāhū，Ḥosāh 的儿子
+# Ḥilqiyyāhū（希勒季伊雅¯胡¯），Ḥosāh（豁萨¯°）的儿子
 
 ## 读音
 
@@ -10,27 +10,27 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥilqiyyāhū* / חִלְקִיָּהוּ）的意思是“我的那一份是 Yāhū”。*Yāhū* 是 **YHWH** 的简短形式。
+（*Ḥilqiyyāhū* / חִלְקִיָּהוּ）（希勒季伊雅¯胡¯）的意思是“我的那一份是 Yāhū”。*Yāhū* 是 **YHWH** 的简短形式。
 
-## 老二，排在 Shimřī 后面
+## 老二，排在 Shimřī（席姆哩¯）后面
 
-Ḥilqiyyāhū 是 [[Ḥosah|Ḥosāh]] 的第二个儿子（*历代志上* 26:11）。他的兄弟 [[Shimri-fils-de-Ḥosah|Shimřī]] 排在他前面，因为父亲是这样定的。这一家有十三个男人，是守门人家族里最小的一家，看守西边（*历代志上* 26:16）。叫这个名字的人，还有更出名的，比如几百年后找到律法书的那位 **kohănīm** 之首（*列王纪下* 22:8）。
+Ḥilqiyyāhū（希勒季伊雅¯胡¯）是 [[Ḥosah|Ḥosāh]]（豁萨¯°）的第二个儿子（*历代志上* 26:11）。他的兄弟 [[Shimri-fils-de-Ḥosah|Shimřī]]（席姆哩¯）排在他前面，因为父亲是这样定的。这一家有十三个男人，是守门人家族里最小的一家，看守西边（*历代志上* 26:16）。叫这个名字的人，还有更出名的，比如几百年后找到律法书的那位 **kohănīm**（科哈˘尼¯姆）之首（*列王纪下* 22:8）。
 
 ## 另见
 
-家人：父亲 [[Ḥosah|Ḥosāh]]。
+家人：父亲 [[Ḥosah|Ḥosāh]]（豁萨¯°）。
 
-兄弟：[[Shimri-fils-de-Ḥosah|Shimřī]]、[[Tevalyahu|Təvalyāhū]] 和 [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]]。
+兄弟：[[Shimri-fils-de-Ḥosah|Shimřī]]（席姆哩¯）、[[Tevalyahu|Təvalyāhū]]（忒瓦勒雅¯胡¯）和 [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]]（泽桦尔雅¯胡¯）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū，Shallūm 的儿子]]
-- [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū，ʾÈlyāqīm 的父亲]]
-- [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū，Yiřməyāhū 的父亲]]
+- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū（希勒季伊雅¯胡¯），Shallūm（沙勒鲁¯姆）的儿子]]
+- [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū（希勒季伊雅¯胡¯），ʾÈlyāqīm（艾勒雅¯季¯姆）的父亲]]
+- [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū（希勒季伊雅¯胡¯），Yiřməyāhū（易尔默雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 

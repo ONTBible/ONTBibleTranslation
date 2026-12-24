@@ -1,4 +1,4 @@
-# ʾĂvīhūd，Zəřubbāvèl 的儿子
+# ʾĂvīhūd（阿˘维¯胡¯德），Zəřubbāvèl（泽噜卜巴¯苇勒）的儿子
 
 ## 读音
 
@@ -10,29 +10,29 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *d*：要发出来，在词尾也一样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂvīhūd* / אֲבִיהוּד | *Abioud* / Ἀβιούδ）。希腊文本在这里用自己的字母，写了一个希伯来名字。它的意思是“我的父亲是威严”。
+（*ʾĂvīhūd* / אֲבִיהוּד | *Abioud* / Ἀβιούδ）（阿˘维¯胡¯德）。希腊文本在这里用自己的字母，写了一个希伯来名字。它的意思是“我的父亲是威严”。
 
 ## 另一份名单里没有的儿子
 
-[[Zerubbavel|Zəřubbāvèl]] 从 [[Bavel|Bāvèl]] 带回了一部分百姓。*历代志上* 3:19-20 写了他孩子们的名字，里面没有 ʾĂvīhūd。
+[[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）从 [[Bavel|Bāvèl]]（巴¯苇勒）带回了一部分百姓。*历代志上* 3:19-20 写了他孩子们的名字，里面没有 ʾĂvīhūd（阿˘维¯胡¯德）。
 
-*马太福音*有一份从 [[ʾAvraham|ʾAvřāhām]] 到 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 的名单，却紧跟在他后面写了这个名字：“[[Zerubbavel|Zəřubbāvèl]] *生了 ʾĂvīhūd*”（*马太福音* 1:13）。为什么不同，没有什么能解释。在这类名单里，“生了”也可能跳过一代或好几代。从他开始，直到 [[Yosef-epoux-de-Miryam|Yōséf]] 的父亲，名单上的人我们一个也不认识。
+*马太福音*有一份从 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）到 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的名单，却紧跟在他后面写了这个名字：“[[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）*生了 ʾĂvīhūd*（阿˘维¯胡¯德）”（*马太福音* 1:13）。为什么不同，没有什么能解释。在这类名单里，“生了”也可能跳过一代或好几代。从他开始，直到 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）的父亲，名单上的人我们一个也不认识。
 
 ## 另见
 
-家人：父亲 [[Zerubbavel|Zəřubbāvèl]]。
+家人：父亲 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）。
 
-兄弟姐妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]、[[Ḥashuvah|Ḥăshuvāh]]、[[ʾOhel|ʾOhèl]]、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]、[[Ḥasadyah|Ḥăsadyāh]] 和 [[Yushav-Ḥesed|Yūshav Ḥèsèd]]。
+兄弟姐妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（默舒勒拉¯姆）、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（舍罗米¯思）、[[Ḥashuvah|Ḥăshuvāh]]（海˘舒瓦¯°）、[[ʾOhel|ʾOhèl]]（奥禾勒）、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]（别咧赫雅¯°）、[[Ḥasadyah|Ḥăsadyāh]]（海˘萨德雅¯°）和 [[Yushav-Ḥesed|Yūshav Ḥèsèd]]（尤¯沙弗·鹤赛德）。
 
-儿子：[[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]]。
+儿子：[[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]]（艾勒雅¯季¯姆）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd，Bèlaʿ 的儿子]]
+- [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd（阿˘维¯胡¯德），Bèlaʿ（别拉鄂）的儿子]]
 
 ## 我们从哪里知道
 

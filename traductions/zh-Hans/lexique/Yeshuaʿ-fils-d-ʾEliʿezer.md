@@ -1,4 +1,4 @@
-# Yéshūaʿ，ʾĔlīʿèzèř 的儿子
+# Yéshūaʿ（叶舒¯娅鄂），ʾĔlīʿèzèř（艾˘利¯爱择尔）的儿子
 
 ## 读音
 
@@ -9,34 +9,34 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *a*：词尾这个小小的 *a* 是自己带出来的，因为发最后一个音之前，嘴必须先张开。不要重读它。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yéshūaʿ* / יֵשׁוּעַ | [[Yeshuaʿ-de-Natsrat|Iēsous]] / Ἰησοῦς）。这个希伯来名字的意思是“**YHWH** 是拯救”，**YHWH** 拯救人。希腊文没有 *sh* 这个音，又在末尾加上了 *s*。
+（*Yéshūaʿ* / יֵשׁוּעַ | [[Yeshuaʿ-de-Natsrat|Iēsous]] / Ἰησοῦς）（叶舒¯娅鄂）。这个希伯来名字的意思是“**YHWH** 是拯救”，**YHWH** 拯救人。希腊文没有 *sh* 这个音，又在末尾加上了 *s*。
 
 ## 同名的祖先
 
-*路加福音*的名单写了 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 的祖先，其中就有一位和他同名，一个字母也不差（*路加福音* 3:29）。==从这个人到 [[Miryam-mère-de-Yeshuaʿ|Miřyām]] 的丈夫 [[Yosef-epoux-de-Miryam|Yōséf]]，隔了二十七代。==
+*路加福音*的名单写了 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的祖先，其中就有一位和他同名，一个字母也不差（*路加福音* 3:29）。==从这个人到 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）的丈夫 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫），隔了二十七代。==
 
-有些希腊文版本在这里写的名字稍有不同，*Iōsē*。他的父亲是 [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]]，儿子是 [[ʿEr-fils-de-Yeshuaʿ|ʿÉř]]。关于他，什么也没有讲。
+有些希腊文版本在这里写的名字稍有不同，*Iōsē*。他的父亲是 [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]]（艾˘利¯爱择尔），儿子是 [[ʿEr-fils-de-Yeshuaʿ|ʿÉř]]（蔼尔）。关于他，什么也没有讲。
 
 ## 另见
 
-家人：父亲 [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]]。
+家人：父亲 [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）。
 
-儿子：[[ʿEr-fils-de-Yeshuaʿ|ʿÉř]]。
+儿子：[[ʿEr-fils-de-Yeshuaʿ|ʿÉř]]（蔼尔）。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv 家族的 Yéshūaʿ]]
-- [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|第九班 kohănīm 的 Yéshūaʿ]]
-- [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ，在 kohănīm 各城里分发的人]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ，ʾĂzanyāh 的儿子]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ，Qadmīʾél 的儿子]]
-- [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ，Yōzāvād 的父亲]]
-- [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ，ʿÉzèř 的父亲]]
-- [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ，Yəhōtsādāq 的儿子]]
+- [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Yéshūaʿ（叶舒¯娅鄂）]]
+- [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|第九班 kohănīm（科哈˘尼¯姆）的 Yéshūaʿ（叶舒¯娅鄂）]]
+- [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ（叶舒¯娅鄂），在 kohănīm（科哈˘尼¯姆）各城里分发的人]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ（叶舒¯娅鄂），ʾĂzanyāh（阿˘扎恩雅¯°）的儿子]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ（叶舒¯娅鄂），Qadmīʾél（喀德米¯埃勒）的儿子]]
+- [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ（叶舒¯娅鄂），Yōzāvād（约¯扎¯瓦¯德）的父亲]]
+- [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ（叶舒¯娅鄂），ʿÉzèř（蔼择尔）的父亲]]
+- [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ（耶荷¯舒娅鄂），Yəhōtsādāq（耶荷¯察¯达¯刻）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Yōnāthān、Shəmaʿyāhの息子
+# Yōnāthān（ヨーナーサ゚ーン）、Shəmaʿyāh（シェ˘マʿァヤー）の息子
 
 ## 発音
 
@@ -7,32 +7,32 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yōnāthān* / יוֹנָתָן)は「**YHWH**は与えた」という意味です。*Yō*は**YHWH**の短い形です。
+(*Yōnāthān* / יוֹנָתָן)（ヨーナーサ゚ーン）は「**YHWH**は与えた」という意味です。*Yō*は**YHWH**の短い形です。
 
 ## ラッパを吹く人の父
 
-[[Yerushalayim|Yəřūshālayim]]の壁を祝う日、Yōnāthānの息子[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]がラッパを吹きます。彼を紹介するのに、本文は先祖を六人さかのぼり、[[Dawid|Dāwid]]の時代の大いなる歌い手[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]に至ります（*ネヘミヤ記* 12:35）。Yōnāthānはその一番目です。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の壁を祝う日、Yōnāthān（ヨーナーサ゚ーン）の息子[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）がラッパを吹きます。彼を紹介するのに、本文は先祖を六人さかのぼり、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代の大いなる歌い手[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）に至ります（*ネヘミヤ記* 12:35）。Yōnāthān（ヨーナーサ゚ーン）はその一番目です。
 
-次の節は、八人の奏者を「*彼の兄弟たち*」として挙げています（*ネヘミヤ記* 12:36）。語を文字どおりに取れば、彼らもYōnāthānの息子です。けれどもここの「兄弟」は、務めの仲間という意味かもしれません。
+次の節は、八人の奏者を「*彼の兄弟たち*」として挙げています（*ネヘミヤ記* 12:36）。語を文字どおりに取れば、彼らもYōnāthān（ヨーナーサ゚ーン）の息子です。けれどもここの「兄弟」は、務めの仲間という意味かもしれません。
 
 ## あわせて読む
 
-家：父[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]。
+家：父[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]（シェ˘マʿァヤー）。
 
-子ども：[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]、[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]]、[[Milalay|Milălay]]、[[Gilalay|Gilălay]]、[[Maʿay|Māʿay]]、[[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]]、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]。
+子ども：[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）、[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]]（ʿア˘ザㇽエーㇽ゚）、[[Milalay|Milălay]]（ミラ゚˘ラ゚ィ）、[[Gilalay|Gilălay]]（ギラ゚˘ラ゚ィ）、[[Maʿay|Māʿay]]（マーʿアィ）、[[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（イェ˘フーダー）、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]（ʿハ˘ナーニー）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān、Mallūkhの一族の人]]
-- [[Yonatan-fils-de-Qareaḥ|Yōnāthān、Qāřéaḥの息子]]
-- [[Yonatan-fils-de-Yadaʿ|Yōnāthān、Yādāʿの息子]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān、ʿĂsāhʾélの息子]]
-- [[Yonatan-le-Harari|Yōnāthān、Hăřāřī]]
-- [[Yonatan-pere-de-ʿEved|Yōnāthān、ʿÈvèdの父]]
+- [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān（ヨーナーサ゚ーン）、Mallūkh（マッル゚ーッㇷ）の一族の人]]
+- [[Yonatan-fils-de-Qareaḥ|Yōnāthān（ヨーナーサ゚ーン）、Qāřéaḥ（ʿカーレーァʿㇵ）の息子]]
+- [[Yonatan-fils-de-Yadaʿ|Yōnāthān（ヨーナーサ゚ーン）、Yādāʿ（ヤーダーʿァ）の息子]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（ヨーナーサ゚ーン）、ʿĂsāhʾél（ʿア˘サーㇵエーㇽ゚）の息子]]
+- [[Yonatan-le-Harari|Yōnāthān（ヨーナーサ゚ーン）、Hăřāřī（ハ˘ラーリー）]]
+- [[Yonatan-pere-de-ʿEved|Yōnāthān（ヨーナーサ゚ーン）、ʿÈvèd（ʿエヴェㇳ゙）の父]]
 
 ## どうして分かるのか
 

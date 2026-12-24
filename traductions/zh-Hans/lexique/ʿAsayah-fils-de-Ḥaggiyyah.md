@@ -1,4 +1,4 @@
-# ʿĂsāyāh，Ḥaggiyyāh 的儿子
+# ʿĂsāyāh（亚˘萨¯雅¯°），Ḥaggiyyāh（海格吉伊雅¯°）的儿子
 
 ## 读音
 
@@ -8,28 +8,28 @@
 - *s*：像“三”(sān)的 s，夹在两个元音之间也一样。后面的 i 读“衣”。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿĂsāyāh* / עֲשָׂיָה）。这个名字的意思是“Yāh 做成了”。*Yāh* 是 **YHWH** 的简短形式。
+（*ʿĂsāyāh* / עֲשָׂיָה）（亚˘萨¯雅¯°）。这个名字的意思是“Yāh 做成了”。*Yāh* 是 **YHWH** 的简短形式。
 
-## 也许是 Dāwid 时代的人
+## 也许是 Dāwid（达¯威德）时代的人
 
-[[Lewi|Léwī]] 支派的 [[Merari|Məřāřī]] 家族有一份七个人的名单，ʿĂsāyāh 是最后一个（*历代志上* 6:15 (6:30)）。他的父亲是 [[Ḥaggiyyah|Ḥaggiyyāh]]。
+[[Lewi|Léwī]]（莱威¯）支派的 [[Merari|Məřāřī]]（默喇¯哩¯）家族有一份七个人的名单，ʿĂsāyāh（亚˘萨¯雅¯°）是最后一个（*历代志上* 6:15 (6:30)）。他的父亲是 [[Ḥaggiyyah|Ḥaggiyyāh]]（海格吉伊雅¯°）。
 
-[[Dawid|Dāwid]] 把 **YHWH** 的约柜接上 [[Yerushalayim|Yəřūshālayim]] 的时候，[[Merari|Məřāřī]] 家族的首领恰好就叫 [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]。有二百二十个亲族和他一起（*历代志上* 15:6）。名单写到他就停了，也许因为就是同一个人。文本没有说。
+[[Dawid|Dāwid]]（达¯威德）把 **YHWH** 的约柜接上 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的时候，[[Merari|Məřāřī]]（默喇¯哩¯）家族的首领恰好就叫 [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]（亚˘萨¯雅¯°）。有二百二十个亲族和他一起（*历代志上* 15:6）。名单写到他就停了，也许因为就是同一个人。文本没有说。
 
 ## 另见
 
-家人：父亲 [[Ḥaggiyyah|Ḥaggiyyāh]]。
+家人：父亲 [[Ḥaggiyyah|Ḥaggiyyāh]]（海格吉伊雅¯°）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|Shimʿōn 支派的 ʿĂsāyāh]]
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh，Shīlōnī 中的长子]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh，Məřāřī 子孙的首领]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh，Yoʾshiyyāhū 的仆人]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|Shimʿōn（席姆俄¯恩）支派的 ʿĂsāyāh（亚˘萨¯雅¯°）]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh（亚˘萨¯雅¯°），Shīlōnī（席¯罗¯尼¯）中的长子]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh（亚˘萨¯雅¯°），Məřāřī（默喇¯哩¯）子孙的首领]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh（亚˘萨¯雅¯°），Yoʾshiyyāhū（约′席伊雅¯胡¯）的仆人]]
 
 ## 我们从哪里知道
 

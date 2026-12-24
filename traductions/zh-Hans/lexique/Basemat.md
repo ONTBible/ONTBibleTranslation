@@ -1,4 +1,4 @@
-# Bāsəmath
+# Bāsəmath（巴¯瑟玛思）
 
 ## 读音
 
@@ -8,23 +8,23 @@
 - *se*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Bāsəmath* / בָּשְׂמַת）。这个名字也许来自香气，来自香料。早先 [[ʿEsaw|ʿÉsāw]] 的一个 **ʾishshāh** 就叫这个名字（*创世记* 36:3）。
+（*Bāsəmath* / בָּשְׂמַת）（巴¯瑟玛思）。这个名字也许来自香气，来自香料。早先 [[ʿEsaw|ʿÉsāw]]（蔼萨¯邬）的一个 **ʾishshāh**（以什沙¯°）就叫这个名字（*创世记* 36:3）。
 
-## 嫁到 Naftālī
+## 嫁到 Naftālī（纳夫塔¯利¯）
 
-[[Shelomoh|Shəlomoh]] 的女儿里，我们知道名字的有两个，Bāsəmath 是其中之一。另一个是 [[Tafat|Tāfath]]。父亲把她们嫁给了自己的两个管家。
+[[Shelomoh|Shəlomoh]]（舍罗摩°）的女儿里，我们知道名字的有两个，Bāsəmath（巴¯瑟玛思）是其中之一。另一个是 [[Tafat|Tāfath]]（塔¯法思）。父亲把她们嫁给了自己的两个管家。
 
-Bāsəmath 的丈夫 [[ʾAḥimaʿats-gendre-de-Shelomoh|ʾĂḥīmaʿats]] 负责北方的 [[Naftali|Naftālī]] 地区，离 [[Yerushalayim|Yəřūshālayim]] 很远（*列王纪上* 4:15）。她的母亲和孩子都没有留下名字。
+Bāsəmath（巴¯瑟玛思）的丈夫 [[ʾAḥimaʿats-gendre-de-Shelomoh|ʾĂḥīmaʿats]]（阿˘希¯玛亚茨）负责北方的 [[Naftali|Naftālī]]（纳夫塔¯利¯）地区，离 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）很远（*列王纪上* 4:15）。她的母亲和孩子都没有留下名字。
 
 ## 另见
 
-家人：父亲 [[Shelomoh|Shəlomoh]]。
+家人：父亲 [[Shelomoh|Shəlomoh]]（舍罗摩°）。
 
-兄弟姐妹：[[Tafat|Tāfath]] 和 [[Reḥavʿam|Řəḥavʿām]]。
+兄弟姐妹：[[Tafat|Tāfath]]（塔¯法思）和 [[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆）。
 
-**ʾīsh**：[[ʾAḥimaʿats-gendre-de-Shelomoh|ʾĂḥīmaʿats]]。
+**ʾīsh**（以¯什）：[[ʾAḥimaʿats-gendre-de-Shelomoh|ʾĂḥīmaʿats]]（阿˘希¯玛亚茨）。
 
 ## 我们从哪里知道
 

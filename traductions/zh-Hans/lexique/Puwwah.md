@@ -1,4 +1,4 @@
-# Puwwāh
+# Puwwāh（浦邬娃¯°）
 
 ## 读音
 
@@ -9,25 +9,25 @@
 - *h*：在词尾，不发音。
 - *ww*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Puwwāh* / פֻּוָּה）。我们不知道这个名字是什么意思。*历代志上* 7:1 的写法稍有不同，写作 Pūʾāh。
+（*Puwwāh* / פֻּוָּה）（浦邬娃¯°）。我们不知道这个名字是什么意思。*历代志上* 7:1 的写法稍有不同，写作 Pūʾāh（浦¯阿¯°）。
 
 ## 同行的四兄弟
 
-Puwwāh 是 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] 四个儿子里的第二个。饥荒把这一家赶出 [[Kenaʿan|Kənaʿan]] 的时候，他和他们一起下到 [[Mitsrayim|Mitsřayim]] 去（*创世记* 46:13）。在 [[Yarden|Yařdén]] 边上，他的后代单独数点：那就是“*Pūnī 的宗族*”（*民数记* 26:23）。
+Puwwāh（浦邬娃¯°）是 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易斯萨¯桦¯尔）四个儿子里的第二个。饥荒把这一家赶出 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）的时候，他和他们一起下到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）去（*创世记* 46:13）。在 [[Yarden|Yařdén]]（雅尔代恩）边上，他的后代单独数点：那就是“*Pūnī 的宗族*”（*民数记* 26:23）。
 
 ## 总在一起出现的两个名字
 
-在所有的名单里，Puwwāh 都紧跟在他兄弟 [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]] 后面。而过了很久以后，同一个支派里有一个人解救了 [[Yisraʾel|Yisřāʾél]]，带领它二十三年。他叫“[[Puʾah-fils-de-Dodo|Pūʾāh]] *的儿子 [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*”（*士师记* 10:1-2）。
+在所有的名单里，Puwwāh（浦邬娃¯°）都紧跟在他兄弟 [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（托¯拉¯鄂）后面。而过了很久以后，同一个支派里有一个人解救了 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒），带领它二十三年。他叫“[[Puʾah-fils-de-Dodo|Pūʾāh]]（浦¯阿¯°）*的儿子 [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*（托¯拉¯鄂）”（*士师记* 10:1-2）。
 
-两个兄弟的名字，变成了一个父亲和一个儿子的名字。可见 [[Yissakhar|Yissākhāř]] 支派一直在用这些名字给孩子起名。这一家是不是我们这位 Puwwāh 的后代，*士师记*没有说。
+两个兄弟的名字，变成了一个父亲和一个儿子的名字。可见 [[Yissakhar|Yissākhāř]]（易斯萨¯桦¯尔）支派一直在用这些名字给孩子起名。这一家是不是我们这位 Puwwāh（浦邬娃¯°）的后代，*士师记*没有说。
 
 ## 另见
 
-家人：父亲 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]。
+家人：父亲 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易斯萨¯桦¯尔）。
 
-兄弟：[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]、[[Yashuv-fils-de-Yissakhar|Yāshūv]] 和 [[Shimron|Shimřōn]]。
+兄弟：[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（托¯拉¯鄂）、[[Yashuv-fils-de-Yissakhar|Yāshūv]]（雅¯舒¯弗）和 [[Shimron|Shimřōn]]（席姆啰¯恩）。
 
 ## 我们从哪里知道
 

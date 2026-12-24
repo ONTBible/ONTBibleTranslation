@@ -1,4 +1,4 @@
-# Məshézavʾél、Pəthaḥyāhの父
+# Məshézavʾél（メ˘シェーザヴエーㇽ゚）、Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）の父
 
 ## 発音
 
@@ -9,24 +9,24 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל)は「**ʾÉl**に救い出された者」という意味です。**ʾÉl**は神の名の一つです。
+(*Məshézavʾél* / מְשֵׁיזַבְאֵל)（メ˘シェーザヴエーㇽ゚）は「**ʾÉl**（エーㇽ゚）に救い出された者」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## 王に仕える人の父
 
-息子の[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]は、[[Paras|Pāřas]]の王のもとで、民にかかわることをすべて扱います（*ネヘミヤ記* 11:24）。家族は[[Yehudah|Yəhūdāh]]の部族で、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]の枝の人々です。同じころ、ほかに二人の男がこの名を持っています。一人は[[Meshezavʾel-grand-pere-de-Meshullam|城壁の働き手]]の祖父です（*ネヘミヤ記* 3:4）。もう一人は、民の[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|誓約に名を連ねます]]（*ネヘミヤ記* 10:22 (10:21)）。このうちの何人かは、同じ人かもしれません。
+息子の[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（ペ˘サ゚ʿㇵヤー）は、[[Paras|Pāřas]]（パーラㇲ）の王のもとで、民にかかわることをすべて扱います（*ネヘミヤ記* 11:24）。家族は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族で、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（ゼラʿㇵ）の枝の人々です。同じころ、ほかに二人の男がこの名を持っています。一人は[[Meshezavʾel-grand-pere-de-Meshullam|城壁の働き手]]の祖父です（*ネヘミヤ記* 3:4）。もう一人は、民の[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|誓約に名を連ねます]]（*ネヘミヤ記* 10:22 (10:21)）。このうちの何人かは、同じ人かもしれません。
 
 ## あわせて読む
 
-息子：[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]。
+息子：[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（ペ˘サ゚ʿㇵヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél、Nəḥèmyāhの時代の民の長]]
-- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél、Məshullāmの祖父]]
+- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél（メ˘シェーザヴエーㇽ゚）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél（メ˘シェーザヴエーㇽ゚）、Məshullām（メ˘シュッラ゚ーㇺ）の祖父]]
 
 ## どうして分かるのか
 

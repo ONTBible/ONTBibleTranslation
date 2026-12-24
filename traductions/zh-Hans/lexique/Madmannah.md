@@ -1,4 +1,4 @@
-# Madmannāh
+# Madmannāh（玛德玛恩纳¯°）
 
 ## 读音
 
@@ -7,19 +7,19 @@
 - *h*：在词尾，不发音。
 - *nn*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Madmannāh* / מַדְמַנָּה）。这个名字的意思不能确定。
+（*Madmannāh* / מַדְמַנָּה）（玛德玛恩纳¯°）。这个名字的意思不能确定。
 
 ## 南方的一座城
 
-[[Kalev-fils-de-Ḥetsron|Kālév]] 的一个儿子 [[Shaʿaf-pere-de-Madmannah|Shaʿaf]] 被称为“*Madmannāh 的父亲*”（*历代志上* 2:49）。在分给 [[Yehudah|Yəhūdāh]] 支派的城的名单里，又见到这个名字。它排在 [[Tsiqlag|Tsīqəlag]] 后面，在全地的最南边（*约书亚记* 15:31）。
+[[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）的一个儿子 [[Shaʿaf-pere-de-Madmannah|Shaʿaf]]（沙亚夫）被称为“*Madmannāh（玛德玛恩纳¯°）的父亲*”（*历代志上* 2:49）。在分给 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派的城的名单里，又见到这个名字。它排在 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格）后面，在全地的最南边（*约书亚记* 15:31）。
 
-[[Tsiqlag|Tsīqəlag]] 是 [[Dawid|Dāwid]] 寄居在 [[Pelishtim|Pəlishtīm]] 人中间时住的城。所以 Madmannāh 在耕地的边缘，再过去就是荒漠。名单里的人和这座城大概是一回事：说“父亲”，是讲述谁在那里安家立户的一种方式。
+[[Tsiqlag|Tsīqəlag]]（齐¯客拉格）是 [[Dawid|Dāwid]]（达¯威德）寄居在 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆）人中间时住的城。所以 Madmannāh（玛德玛恩纳¯°）在耕地的边缘，再过去就是荒漠。名单里的人和这座城大概是一回事：说“父亲”，是讲述谁在那里安家立户的一种方式。
 
 ## 另见
 
-家人：父亲 [[Shaʿaf-pere-de-Madmannah|Shaʿaf]]。
+家人：父亲 [[Shaʿaf-pere-de-Madmannah|Shaʿaf]]（沙亚夫）。
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Tsəfanyāh，Yoʾshiyyāh 的父亲
+# Tsəfanyāh（策法恩雅¯°），Yoʾshiyyāh（约′席伊雅¯°）的父亲
 
 ## 读音
 
@@ -9,26 +9,26 @@
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Tsəfanyāh* / צְפַנְיָה）。这个名字的意思是“Yāh 收藏起来了”，来自 *tsāfan*，藏起来，放到安全的地方。*Yāh* 是 **YHWH** 的简短形式。
+（*Tsəfanyāh* / צְפַנְיָה）（策法恩雅¯°）。这个名字的意思是“Yāh 收藏起来了”，来自 *tsāfan*，藏起来，放到安全的地方。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 一个父亲，两个儿子的名字
 
-提到 Tsəfanyāh，只是为了说明讲的是谁。第一次，他是 [[Yoʾshiyyah|Yoʾshiyyāh]] 的父亲，从 [[Bavel|Bāvèl]] 带来的金子就是在那人家里收下的（*撒迦利亚书* 6:10）。第二次，他是 [[Yoʾshiyyah|Ḥén]] 的父亲，圣殿里要留下纪念的四个人，[[Yoʾshiyyah|Ḥén]] 是其中一个（*撒迦利亚书* 6:14）。
+提到 Tsəfanyāh（策法恩雅¯°），只是为了说明讲的是谁。第一次，他是 [[Yoʾshiyyah|Yoʾshiyyāh]]（约′席伊雅¯°）的父亲，从 [[Bavel|Bāvèl]]（巴¯苇勒）带来的金子就是在那人家里收下的（*撒迦利亚书* 6:10）。第二次，他是 [[Yoʾshiyyah|Ḥén]]（黑恩）的父亲，圣殿里要留下纪念的四个人，[[Yoʾshiyyah|Ḥén]]（黑恩）是其中一个（*撒迦利亚书* 6:14）。
 
-[[Yoʾshiyyah|Yoʾshiyyāh]] 和 [[Yoʾshiyyah|Ḥén]] 也许是同一个人。如果不是，Tsəfanyāh 在 [[Yerushalayim|Yəřūshālayim]] 就有两个儿子。没有什么能说明他当时是否还活着。
+[[Yoʾshiyyah|Yoʾshiyyāh]]（约′席伊雅¯°）和 [[Yoʾshiyyah|Ḥén]]（黑恩）也许是同一个人。如果不是，Tsəfanyāh（策法恩雅¯°）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）就有两个儿子。没有什么能说明他当时是否还活着。
 
 ## 另见
 
-儿子：[[Yoʾshiyyah|Yoʾshiyyāh]]。
+儿子：[[Yoʾshiyyah|Yoʾshiyyāh]]（约′席伊雅¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Tsefanyah|Tsəfanyāh，Kūshī 的儿子]]
-- [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh，Maʿăséyāh 的儿子]]
+- [[Tsefanyah|Tsəfanyāh（策法恩雅¯°），Kūshī（库¯席¯）的儿子]]
+- [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh（策法恩雅¯°），Maʿăséyāh（玛亚˘塞雅¯°）的儿子]]
 
 ## 我们从哪里知道
 

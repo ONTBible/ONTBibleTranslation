@@ -1,4 +1,4 @@
-# ʿAkhsāh、Ḥètsřōnの息子Kālévの娘
+# ʿAkhsāh（ʿアッㇵサー）、Ḥètsřōn（ʿヘツローン）の息子Kālév（カーレ゚ーヴ）の娘
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿAkhsāh* / עַכְסָה)。この名は、足首につける輪を指す語から来ています。この輪は、歩くと鳴りました。
+(*ʿAkhsāh* / עַכְסָה)（ʿアッㇵサー）。この名は、足首につける輪を指す語から来ています。この輪は、歩くと鳴りました。
 
-## 「Kālévの娘」
+## 「Kālév（カーレ゚ーヴ）の娘」
 
-[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]の息子[[Kalev-fils-de-Ḥetsron|Kālév]]の子らの一覧は、この言葉で閉じます。「[[Kalev-fils-de-Ḥetsron|Kālév]]*の娘はʿAkhsāhである*」（*歴代誌上* 2:49）。
+[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）の息子[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）の子らの一覧は、この言葉で閉じます。「[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）*の娘はʿAkhsāh（ʿアッㇵサー）である*」（*歴代誌上* 2:49）。
 
-ところが*ヨシュア記*には、偵察に行った[[Kalev|Kālév]]の娘、[[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]の話があります。彼女はろばから降りて、父に水の泉を求めます（*ヨシュア記* 15:18-19）。同じ名、同じ父の名、同じ地方。同じ女なのでしょうか。二人のKālévは父が違い、本文は二人を結びつけていません。
+ところが*ヨシュア記*には、偵察に行った[[Kalev|Kālév]]（カーレ゚ーヴ）の娘、[[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]（ʿアッㇵサー）の話があります。彼女はろばから降りて、父に水の泉を求めます（*ヨシュア記* 15:18-19）。同じ名、同じ父の名、同じ地方。同じ女なのでしょうか。二人のKālév（カーレ゚ーヴ）は父が違い、本文は二人を結びつけていません。
 
 ## あわせて読む
 
-家：父[[Kalev-fils-de-Ḥetsron|Kālév]]。
+家：父[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）。
 
-兄弟：[[Ḥur-de-Yehudah|Ḥūř]]、[[Yesher|Yéshèř]]、[[Shovav-fils-de-Kalev|Shōvāv]]、[[ʾArdon|ʾAřdōn]]、[[Meshaʿ-fils-de-Kalev|Méshāʿ]]、[[Ḥaran-fils-de-Kalev|Ḥāřān]]、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]]、[[Gazez-fils-de-Kalev|Gāzéz]]、[[Shever|Shèvèř]]、[[Tirḥanah|Tiřḥănāh]]、ほか。
+兄弟：[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）、[[Yesher|Yéshèř]]（イェーシェㇽ）、[[Shovav-fils-de-Kalev|Shōvāv]]（ショーヴァーヴ）、[[ʾArdon|ʾAřdōn]]（アㇽドーン）、[[Meshaʿ-fils-de-Kalev|Méshāʿ]]（メーシャーʿァ）、[[Ḥaran-fils-de-Kalev|Ḥāřān]]（ʿハーラーン）、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]]（モーツァーʾ）、[[Gazez-fils-de-Kalev|Gāzéz]]（ガーゼーㇲ゙）、[[Shever|Shèvèř]]（シェヴェㇽ）、[[Tirḥanah|Tiřḥănāh]]（ティㇽʿハ˘ナー）、ほか。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh、ʿOthnīʾélの妻]]
+- [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh（ʿアッㇵサー）、ʿOthnīʾél（ʿオㇲ゚ニーエーㇽ゚）の妻]]
 
 ## どうして分かるのか
 

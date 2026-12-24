@@ -1,4 +1,4 @@
-# Shəkhanyāh、Zəřubbāvèlの子孫
+# Shəkhanyāh（シェ˘ッハンヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫
 
 ## 発音
 
@@ -10,32 +10,32 @@
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəkhanyāh* / שְׁכַנְיָה)。この名は「**YHWH**は住まいを定めた」、住みに来た、という意味です。終わりの*Yāh*は、**YHWH**の短い形です。
+(*Shəkhanyāh* / שְׁכַנְיָה)（シェ˘ッハンヤー）。この名は「**YHWH**は住まいを定めた」、住みに来た、という意味です。終わりの*Yāh*は、**YHWH**の短い形です。
 
 ## 彼を通して一覧は続く
 
-この章は、一つの節の中で四つの家族を挙げたところです。三つはそこで終わります。先までたどられるのは、Shəkhanyāhの家族だけです。息子の[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]、それからその息子たちです（*歴代誌上* 3:21-22）。
+この章は、一つの節の中で四つの家族を挙げたところです。三つはそこで終わります。先までたどられるのは、Shəkhanyāh（シェ˘ッハンヤー）の家族だけです。息子の[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（シェ˘マʿァヤー）、それからその息子たちです（*歴代誌上* 3:21-22）。
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]が[[Bavel|Bāvèl]]から上るとき、[[Dawid|Dāwid]]の家の[[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]という人が同行します。その名のすぐ後に、「*Shəkhanyāhの子らから*」という言葉が続きます（*エズラ記* 8:2-3）。ところで、こちらのShəkhanyāhには、[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]という孫がいます。同じ家族なのかもしれません。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）が[[Bavel|Bāvèl]]（バーヴェㇽ゚）から上るとき、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の[[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]（ʿハットゥーㇱ）という人が同行します。その名のすぐ後に、「*Shəkhanyāh（シェ˘ッハンヤー）の子らから*」という言葉が続きます（*エズラ記* 8:2-3）。ところで、こちらのShəkhanyāh（シェ˘ッハンヤー）には、[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（ʿハットゥーㇱ）という孫がいます。同じ家族なのかもしれません。
 
 ## あわせて読む
 
-家：父[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]。
+家：父[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）。
 
-兄弟：[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]、[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]、[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]、[[ʾArnan|ʾAřnān]]、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]。
+兄弟：[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]（ペ˘ラ゚ㇳヤー）、[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]（イェ˘シャʿァヤー）、[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]（レ˘ファーヤー）、[[ʾArnan|ʾAřnān]]（アㇽナーン）、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）。
 
-息子：[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]。
+息子：[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（シェ˘マʿァヤー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh、ʾĀřaḥの息子]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh、Yaḥăzīʾélの息子]]
-- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh、Yəḥīʾélの息子]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh、Pařʿoshとともに名を挙げられる人]]
+- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh（シェ˘ッハンヤー）、ʾĀřaḥ（アーラʿㇵ）の息子]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh（シェ˘ッハンヤー）、Yaḥăzīʾél（ヤʿハ˘ズィーエーㇽ゚）の息子]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh（シェ˘ッハンヤー）、Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）の息子]]
+- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh（シェ˘ッハンヤー）、Pařʿosh（パㇽʿオㇱ）とともに名を挙げられる人]]
 
 ## どうして分かるのか
 

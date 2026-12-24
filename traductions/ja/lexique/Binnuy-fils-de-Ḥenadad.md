@@ -1,4 +1,4 @@
-# Binnūy、Ḥénādādの息子
+# Binnūy（ビンヌーィ）、Ḥénādād（ʿヘーナーダーㇳ゙）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *nn*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Binnūy* / בִּנּוּי)は「建てられた」という意味です。
+(*Binnūy* / בִּנּוּי)（ビンヌーィ）は「建てられた」という意味です。
 
 ## 角まで
 
-Binnūyは、城壁の次の区間を直します。[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]]の家から始めて、壁が折れる角まで進みます（*ネヘミヤ記* 3:24）。
+Binnūy（ビンヌーィ）は、城壁の次の区間を直します。[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]]（ʿア˘ザㇽヤー）の家から始めて、壁が折れる角まで進みます（*ネヘミヤ記* 3:24）。
 
-「次の」区間というからには、最初の区間があったはずですが、一覧ではこの名の下にそれがありません。一覧が挙げているのは[[Bawway]]だけで、彼も[[Ḥenadad-pere-de-Bawway|Ḥénādād]]の息子です（*ネヘミヤ記* 3:18）。二つの名は、同じ一人の人を指すのかもしれません。後に、「[[Ḥenadad-dont-les-fils-dirigent-le-chantier|Ḥénādād]]*の子ら*」の一人であるBinnūyが、[[Lewi|Ləwiyyim]]の中で署名します（*ネヘミヤ記* 10:10 (10:9)）。これは、ほぼまちがいなく彼です。
+「次の」区間というからには、最初の区間があったはずですが、一覧ではこの名の下にそれがありません。一覧が挙げているのは[[Bawway]]（バッワィ）だけで、彼も[[Ḥenadad-pere-de-Bawway|Ḥénādād]]（ʿヘーナーダーㇳ゙）の息子です（*ネヘミヤ記* 3:18）。二つの名は、同じ一人の人を指すのかもしれません。後に、「[[Ḥenadad-dont-les-fils-dirigent-le-chantier|Ḥénādād]]（ʿヘーナーダーㇳ゙）*の子ら*」の一人であるBinnūy（ビンヌーィ）が、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の中で署名します（*ネヘミヤ記* 10:10 (10:9)）。これは、ほぼまちがいなく彼です。
 
 ## あわせて読む
 
-家：父[[Ḥenadad-pere-de-Binnuy|Ḥénādād]]。
+家：父[[Ḥenadad-pere-de-Binnuy|Ḥénādād]]（ʿヘーナーダーㇳ゙）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Binnuy-de-la-famille-de-Paḥat-Moʾav|Binnūy、Paḥath Mōʾāvの一族の人]]
-- [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy、Bānīの第二の一族の人]]
-- [[Binnuy-pere-de-Noʿadyah|Binnūy、Nōʿadyāhの父]]
+- [[Binnuy-de-la-famille-de-Paḥat-Moʾav|Binnūy（ビンヌーィ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy（ビンヌーィ）、Bānī（バーニー）の第二の一族の人]]
+- [[Binnuy-pere-de-Noʿadyah|Binnūy（ビンヌーィ）、Nōʿadyāh（ノーʿアㇳ゙ヤー）の父]]
 
 ## どうして分かるのか
 

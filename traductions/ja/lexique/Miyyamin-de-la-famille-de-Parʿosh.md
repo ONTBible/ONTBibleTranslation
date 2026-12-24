@@ -1,4 +1,4 @@
-# Miyyāmin、Pařʿoshの一族の人
+# Miyyāmin（ミッヤーミン）、Pařʿosh（パㇽʿオㇱ）の一族の人
 
 ## 発音
 
@@ -7,20 +7,20 @@
 - *n*：はっきり聞こえます。「イ」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Miyyāmin* / מִיָּמִן)。この名の意味は分かっていません。
+(*Miyyāmin* / מִיָּמִן)（ミッヤーミン）。この名の意味は分かっていません。
 
-## たいていはkohănīmの名
+## たいていはkohănīm（コハ˘ニーㇺ）の名
 
-聖書に出てくるほかのMiyyāminは、聖所で仕える**kohănīm**です。[[Miyyamin-kohen-du-sixieme-tour|一人]]は[[Dawid|Dāwid]]の時代に（*歴代誌上* 24:9）、[[Miyyamin-kohen-revenu-de-Bavel|もう一人]]は[[Bavel|Bāvèl]]から帰った後に生きています（*ネヘミヤ記* 10:8 (10:7)）。ここにいる人は、そうではありません。民のほかの人々とともに、[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]の家族に数えられています。名が書かれているのは、[[Bavel|Bāvèl]]から帰った後、よその国の女性を妻にしたからです（*エズラ記* 10:25）。この一覧では、家族の四番目です。
+聖書に出てくるほかのMiyyāmin（ミッヤーミン）は、聖所で仕える**kohănīm**（コハ˘ニーㇺ）です。[[Miyyamin-kohen-du-sixieme-tour|一人]]は[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に（*歴代誌上* 24:9）、[[Miyyamin-kohen-revenu-de-Bavel|もう一人]]は[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後に生きています（*ネヘミヤ記* 10:8 (10:7)）。ここにいる人は、そうではありません。民のほかの人々とともに、[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（パㇽʿオㇱ）の家族に数えられています。名が書かれているのは、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後、よその国の女性を妻にしたからです（*エズラ記* 10:25）。この一覧では、家族の四番目です。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Miyyamin-kohen-du-sixieme-tour|Miyyāmin、第六の組のkohén]]
-- [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin、Bāvèlから帰ったkohén]]
+- [[Miyyamin-kohen-du-sixieme-tour|Miyyāmin（ミッヤーミン）、第六の組のkohén（コヘーン）]]
+- [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin（ミッヤーミン）、Bāvèl（バーヴェㇽ゚）から帰ったkohén（コヘーン）]]
 
 ## どうして分かるのか
 

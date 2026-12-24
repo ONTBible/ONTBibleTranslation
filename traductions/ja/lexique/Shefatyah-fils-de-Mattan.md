@@ -1,4 +1,4 @@
-# Shəfatyāh、Mattānの息子
+# Shəfatyāh（シェ˘ファㇳヤー）、Mattān（マッターン）の息子
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *she*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəfatyāh* / שְׁפַטְיָה)は「**YHWH**は裁いた」という意味です。
+(*Shəfatyāh* / שְׁפַטְיָה)（シェ˘ファㇳヤー）は「**YHWH**は裁いた」という意味です。
 
-## mèlèkhの前の四人
+## mèlèkh（メレ゚ッㇸ）の前の四人
 
-Shəfatyāhは、[[Yirmeyahu|Yiřməyāhū]]が民に話すのを聞く四人の高官の、最初の人です（*エレミヤ書* 38:1）。彼らに言わせれば、[[Yirmeyahu|Yiřməyāhū]]は兵士たちの気力を失わせ、町の災いばかりを求めています。彼らはその死を求めます。
+Shəfatyāh（シェ˘ファㇳヤー）は、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）が民に話すのを聞く四人の高官の、最初の人です（*エレミヤ書* 38:1）。彼らに言わせれば、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）は兵士たちの気力を失わせ、町の災いばかりを求めています。彼らはその死を求めます。
 
-**mèlèkh**の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]は彼らに答えます。「*見よ、彼はあなたたちの手の中にある*」（*エレミヤ書* 38:5）。彼らは自分の手では殺しません。水のない水溜めの穴に置き去りにし、[[Yirmeyahu|Yiřməyāhū]]はその泥の中に沈んでいきます。
+**mèlèkh**（メレ゚ッㇸ）の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）は彼らに答えます。「*見よ、彼はあなたたちの手の中にある*」（*エレミヤ書* 38:5）。彼らは自分の手では殺しません。水のない水溜めの穴に置き去りにし、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）はその泥の中に沈んでいきます。
 
 ## あわせて読む
 
-家：父[[Mattan-pere-de-Shefatyah|Mattān]]。
+家：父[[Mattan-pere-de-Shefatyah|Mattān]]（マッターン）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh、帰還した372人の先祖]]
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh、Shəlomohのしもべたちの先祖]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh、Dāwidの息子]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh、Mahălalʾélの息子]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh、Řəʿūʾélの息子]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh（シェ˘ファㇳヤー）、帰還した372人の先祖]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh（シェ˘ファㇳヤー）、Shəlomoh（シェ˘ロ゚モ）のしもべたちの先祖]]
+- [[Shefatyah-fils-de-Dawid|Shəfatyāh（シェ˘ファㇳヤー）、Dāwid（ダーウィㇳ゙）の息子]]
+- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh（シェ˘ファㇳヤー）、Mahălalʾél（マハ˘ラ゚ㇽ゚エーㇽ゚）の息子]]
+- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh（シェ˘ファㇳヤー）、Řəʿūʾél（レ˘ʿウーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

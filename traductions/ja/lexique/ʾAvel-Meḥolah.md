@@ -1,4 +1,4 @@
-# ʾĀvél Məḥōlāh
+# ʾĀvél Məḥōlāh（アーヴェーㇽ゚・メ˘ʿホーラ゚ー）
 
 ## 発音
 
@@ -10,33 +10,33 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĀvél Məḥōlāh* / אָבֵל מְחוֹלָה)。*Məḥōlāh*は踊りの語で、輪になって踊る踊りのことです。*ʾĀvél*は「草地」という意味かもしれません。そうだとすれば、この名は「踊りの草地」です。
+(*ʾĀvél Məḥōlāh* / אָבֵל מְחוֹלָה)（アーヴェーㇽ゚・メ˘ʿホーラ゚ー）。*Məḥōlāh*（メ˘ʿホーラ゚ー）は踊りの語で、輪になって踊る踊りのことです。*ʾĀvél*（アーヴェーㇽ゚）は「草地」という意味かもしれません。そうだとすれば、この名は「踊りの草地」です。
 
-## Midyānの逃走
+## Midyān（ミㇳ゙ヤーン）の逃走
 
-夜です。[[Gidʿon|Gidʿōn]]の三百人が、*shōfāř*、雄羊の角笛を吹き鳴らします。[[Midyan|Midyān]]の陣営では、だれもが隣の者に襲いかかります。軍勢は「*ʾĀvél Məḥōlāhのほとりまで*」逃げます（*士師記* 7:22）。
+夜です。[[Gidʿon|Gidʿōn]]（ギㇳ゙ʿオーン）の三百人が、*shōfāř*、雄羊の角笛を吹き鳴らします。[[Midyan|Midyān]]（ミㇳ゙ヤーン）の陣営では、だれもが隣の者に襲いかかります。軍勢は「*ʾĀvél Məḥōlāh（アーヴェーㇽ゚・メ˘ʿホーラ゚ー）のほとりまで*」逃げます（*士師記* 7:22）。
 
-## ʾĔlīshāʿの町
+## ʾĔlīshāʿ（エ˘リ゚ーシャーʿァ）の町
 
-**YHWH**は[[ʾEliyyahu|ʾÉliyyāhū]]を遣わし、彼に代わる**nāvīʾ**に油を注がせます。「[[ʾElishaʿ|ʾĔlīshāʿ]]、*ʾĀvél Məḥōlāhの、[[Shafat-pere-d-ʾElishaʿ|Shāfāt]]の子*」です（*列王記上* 19:16）。==[[ʾElishaʿ|ʾĔlīshāʿ]]は、この町の人です。==[[ʾEliyyahu|ʾÉliyyāhū]]が見つけたとき、彼は十二くびきの牛で畑を耕しています（19:19）。
+**YHWH**は[[ʾEliyyahu|ʾÉliyyāhū]]（エーリ゚ッヤーフー）を遣わし、彼に代わる**nāvīʾ**（ナーヴィーʾ）に油を注がせます。「[[ʾElishaʿ|ʾĔlīshāʿ]]（エ˘リ゚ーシャーʿァ）、*ʾĀvél Məḥōlāh（アーヴェーㇽ゚・メ˘ʿホーラ゚ー）の、[[Shafat-pere-d-ʾElishaʿ|Shāfāt]]（シャーファーㇳ）の子*」です（*列王記上* 19:16）。==[[ʾElishaʿ|ʾĔlīshāʿ]]（エ˘リ゚ーシャーʿァ）は、この町の人です。==[[ʾEliyyahu|ʾÉliyyāhū]]（エーリ゚ッヤーフー）が見つけたとき、彼は十二くびきの牛で畑を耕しています（19:19）。
 
-[[Shelomoh|Shəlomoh]]の時代、この町は、[[Megiddo|Məgiddō]]や[[Bet-Sheʾan|Béth Shəʾān]]とともに、[[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]]の受け持つ地区の一方の端になっています（*列王記上* 4:12）。
+[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）の時代、この町は、[[Megiddo|Məgiddō]]（メ˘ギッドー）や[[Bet-Sheʾan|Béth Shəʾān]]（ベーㇲ゚・シェ˘アーン）とともに、[[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]]（バʿア˘ナーʾ）の受け持つ地区の一方の端になっています（*列王記上* 4:12）。
 
 ## どこにあるのか
 
-[[Yarden|Yařdén]]の谷の、[[Bet-Sheʾan|Béth Shəʾān]]の南です。4世紀のエウセビオスは、その町から10ローマ・マイル、およそ15キロメートルの所だとしていました。今日ではTell Abu Susという案があります。案であって、証明されてはいません。
+[[Yarden|Yařdén]]（ヤㇽデーン）の谷の、[[Bet-Sheʾan|Béth Shəʾān]]（ベーㇲ゚・シェ˘アーン）の南です。4世紀のエウセビオスは、その町から10ローマ・マイル、およそ15キロメートルの所だとしていました。今日ではTell Abu Susという案があります。案であって、証明されてはいません。
 
 ## あわせて読む
 
-「Məḥolāthī」と呼ばれる人、おそらくこの町の人：[[ʿAdriʾel|ʿAdřīʾél]]。[[Shaʾul-fils-de-Qish|Shāʾūl]]が自分の娘を与えた相手です。
+「Məḥolāthī（メ˘ʿホラ゚ース゚ィー）」と呼ばれる人、おそらくこの町の人：[[ʿAdriʾel|ʿAdřīʾél]]（ʿアㇳ゙リーエーㇽ゚）。[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）が自分の娘を与えた相手です。
 
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は3回書かれており、三つの節をすべて読みなおしました。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אָבֵלの項：「踊りの草地」。
-- [「Abel-meholah」、*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/abel-meholah.html)：エウセビオスとヒエロニムスの記す距離と、ʿAdřīʾélとのありそうなつながり。
+- [「Abel-meholah」、*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/abel-meholah.html)：エウセビオスとヒエロニムスの記す距離と、ʿAdřīʾél（ʿアㇳ゙リーエーㇽ゚）とのありそうなつながり。
 - [「Abel-meholah」、英語版*ウィキペディア*](https://en.wikipedia.org/wiki/Abel-meholah)：Tell Abu Susと、場所が確かでないこと。
 
 ## Source

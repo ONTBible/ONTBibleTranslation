@@ -1,4 +1,4 @@
-# Yōthām、Yohdayの息子
+# Yōthām（ヨーサ゚ーㇺ）、Yohday（ヨㇹダィ）の息子
 
 ## 発音
 
@@ -7,28 +7,28 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yōthām* / יוֹתָם)は、「**YHWH**は全きものである」、欠けるところがない、という意味です。*Yō*は**YHWH**の短い形です。
+(*Yōthām* / יוֹתָם)（ヨーサ゚ーㇺ）は、「**YHWH**は全きものである」、欠けるところがない、という意味です。*Yō*は**YHWH**の短い形です。
 
 ## 王の名、しかし王国はなく
 
-ほかの二人のYōthāmには、物語があります。[[Yotam-fils-de-Gidʿon|Gidʿōnのいちばん下の息子]]は、兄弟たちが殺されたとき、ただ一人逃れます。[[Yotam-fils-de-ʿUzziyyahu|Yəhūdāhの王の一人]]は、病の父に代わって治めます。
+ほかの二人のYōthām（ヨーサ゚ーㇺ）には、物語があります。[[Yotam-fils-de-Gidʿon|Gidʿōn（ギㇳ゙ʿオーン）のいちばん下の息子]]は、兄弟たちが殺されたとき、ただ一人逃れます。[[Yotam-fils-de-ʿUzziyyahu|Yəhūdāh（イェ˘フーダー）の王の一人]]は、病の父に代わって治めます。
 
-この人は、[[Yohday]]の六人の息子の二番目です（*歴代誌上* 2:47）。六人のうち、名が**YHWH**を語っているのは彼だけです。
+この人は、[[Yohday]]（ヨㇹダィ）の六人の息子の二番目です（*歴代誌上* 2:47）。六人のうち、名が**YHWH**を語っているのは彼だけです。
 
 ## あわせて読む
 
-家：[[Yohday]]、そして[[Kalev-fils-de-Ḥetsron|Kālév]]もそうかもしれません。
+家：[[Yohday]]（ヨㇹダィ）、そして[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）もそうかもしれません。
 
-兄弟：[[Regem|Řègèm]]、[[Geshan|Géshān]]、[[Pelet-fils-de-Yohday|Pèlèt]]、[[ʿEfah-fils-de-Yohday|ʿÉfāh]]、[[Shaʿaf-fils-de-Yohday|Shaʿaf]]。
+兄弟：[[Regem|Řègèm]]（レゲㇺ）、[[Geshan|Géshān]]（ゲーシャーン）、[[Pelet-fils-de-Yohday|Pèlèt]]（ペレ゚ㇳ）、[[ʿEfah-fils-de-Yohday|ʿÉfāh]]（ʿエーファー）、[[Shaʿaf-fils-de-Yohday|Shaʿaf]]（シャʿアㇷ）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Yotam-fils-de-Gidʿon|Yōthām、Gidʿōnの息子]]
-- [[Yotam-fils-de-ʿUzziyyahu|Yōthām、ʿUzziyyāhūの息子]]
+- [[Yotam-fils-de-Gidʿon|Yōthām（ヨーサ゚ーㇺ）、Gidʿōn（ギㇳ゙ʿオーン）の息子]]
+- [[Yotam-fils-de-ʿUzziyyahu|Yōthām（ヨーサ゚ーㇺ）、ʿUzziyyāhū（ʿウッズィッヤーフー）の息子]]
 
 ## どうして分かるのか
 

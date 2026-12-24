@@ -1,4 +1,4 @@
-# ʿUzzī、Mikhřīの息子
+# ʿUzzī（ʿウッズィー）、Mikhřī（ミッㇶリー）の息子
 
 ## 発音
 
@@ -8,32 +8,32 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *zz*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿUzzī* / עֻזִּי)。この名は*ʿoz*、「力」、から来ています。
+(*ʿUzzī* / עֻזִּי)（ʿウッズィー）。この名は*ʿoz*、「力」、から来ています。
 
 ## 祖父と孫の間で
 
-ʿUzzīは、三人の真ん中に名が挙がります。息子の[[ʾElah-fils-de-ʿUzzi|ʾÉlāh]]が前に、父の[[Mikhri|Mikhřī]]が後に来ます（*歴代誌上* 9:8）。生きている人から始めてさかのぼるのが、こうした一覧の順番です。[[ʾElah-fils-de-ʿUzzi|ʾÉlāh]]は[[Yerushalayim|Yəřūshālayim]]に住んでいます。ʿUzzīのほうは、住民の中に数えられていません。
+ʿUzzī（ʿウッズィー）は、三人の真ん中に名が挙がります。息子の[[ʾElah-fils-de-ʿUzzi|ʾÉlāh]]（エーラ゚ー）が前に、父の[[Mikhri|Mikhřī]]（ミッㇶリー）が後に来ます（*歴代誌上* 9:8）。生きている人から始めてさかのぼるのが、こうした一覧の順番です。[[ʾElah-fils-de-ʿUzzi|ʾÉlāh]]（エーラ゚ー）は[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいます。ʿUzzī（ʿウッズィー）のほうは、住民の中に数えられていません。
 
-同じ部族では、ずっと前に、[[ʿUzzi-fils-de-Belaʿ|Bèlaʿの息子]]がもうʿUzzīという名でした（*歴代誌上* 7:7）。
+同じ部族では、ずっと前に、[[ʿUzzi-fils-de-Belaʿ|Bèlaʿ（ベラ゚ʿァ）の息子]]がもうʿUzzī（ʿウッズィー）という名でした（*歴代誌上* 7:7）。
 
 ## あわせて読む
 
-家：父[[Mikhri|Mikhřī]]。
+家：父[[Mikhri|Mikhřī]]（ミッㇶリー）。
 
-息子：[[ʾElah-fils-de-ʿUzzi|ʾÉlāh]]。
+息子：[[ʾElah-fils-de-ʿUzzi|ʾÉlāh]]（エーラ゚ー）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī、Yədaʿyāhの一族の人]]
-- [[ʿUzzi-fils-de-Buqqi|ʿUzzī、Buqqīの息子]]
-- [[ʿUzzi-fils-de-Belaʿ|ʿUzzī、Bèlaʿの息子]]
-- [[ʿUzzi-fils-de-Bani|ʿUzzī、Bānīの息子]]
-- [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī、Tōlāʿの息子]]
-- [[ʿUzzi-present-à-la-fête-du-mur|ʿUzzī、城壁の祝いにいた人]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī（ʿウッズィー）、Yədaʿyāh（イェ˘ダʿァヤー）の一族の人]]
+- [[ʿUzzi-fils-de-Buqqi|ʿUzzī（ʿウッズィー）、Buqqī（ブッʿキー）の息子]]
+- [[ʿUzzi-fils-de-Belaʿ|ʿUzzī（ʿウッズィー）、Bèlaʿ（ベラ゚ʿァ）の息子]]
+- [[ʿUzzi-fils-de-Bani|ʿUzzī（ʿウッズィー）、Bānī（バーニー）の息子]]
+- [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī（ʿウッズィー）、Tōlāʿ（トーラ゚ーʿァ）の息子]]
+- [[ʿUzzi-present-à-la-fête-du-mur|ʿUzzī（ʿウッズィー）、城壁の祝いにいた人]]
 
 ## どうして分かるのか
 

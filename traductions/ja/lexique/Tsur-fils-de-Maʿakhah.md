@@ -1,4 +1,4 @@
-# Tsūř、Maʿăkhāhの息子
+# Tsūř（ツゥーㇽ）、Maʿăkhāh（マʿア˘ッハー）の息子
 
 ## 発音
 
@@ -8,28 +8,28 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Tsūř* / צוּר)。この名は「岩」という意味です。
+(*Tsūř* / צוּר)（ツゥーㇽ）。この名は「岩」という意味です。
 
 ## 二番目の息子
 
-Tsūřは、[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]の子どもたちの中で、長子[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]のすぐ次に来ます（*歴代誌上* 8:30と9:36）。父は「[[Givʿon|Givʿōn]]の父」と呼ばれています。[[Givʿon|Givʿōn]]は高台に建つ町です。
+Tsūř（ツゥーㇽ）は、[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）の子どもたちの中で、長子[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]（ʿアヴドーン）のすぐ次に来ます（*歴代誌上* 8:30と9:36）。父は「[[Givʿon|Givʿōn]]（ギヴʿオーン）の父」と呼ばれています。[[Givʿon|Givʿōn]]（ギヴʿオーン）は高台に建つ町です。
 
-[[Tsur-pere-de-Kozbi|もう一人のTsūř]]は、[[Mosheh|Moshèh]]の時代に生きました。[[Midyan|Midyān]]の民の長でした。娘の[[Kozbi|Kozbī]]は、[[Yisraʾel|Yisřāʾél]]の男とともに殺されました（*民数記* 25:15）。
+[[Tsur-pere-de-Kozbi|もう一人のTsūř（ツゥーㇽ）]]は、[[Mosheh|Moshèh]]（モシェ）の時代に生きました。[[Midyan|Midyān]]（ミㇳ゙ヤーン）の民の長でした。娘の[[Kozbi|Kozbī]]（コㇲ゙ビー）は、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の男とともに殺されました（*民数記* 25:15）。
 
 ## あわせて読む
 
-家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]、父[[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]。
+家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）、父[[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]（イェ˘ʿイーエーㇽ゚）。
 
-兄弟：[[Qish|Qīsh]]、[[Ner-fils-de-ʾAviʾel|Néř]]、[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]、[[Baʿal-fils-de-Maʿakhah|Baʿal]]、[[Nadav-fils-de-Maʿakhah|Nādāv]]、[[Gedor|Gədōř]]、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]、[[Zekher|Zèkhèř]]、[[Miqlot-pere-de-Shimʾah|Miqlōth]]。
+兄弟：[[Qish|Qīsh]]（ʿキーㇱ）、[[Ner-fils-de-ʾAviʾel|Néř]]（ネーㇽ）、[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]（ʿアヴドーン）、[[Baʿal-fils-de-Maʿakhah|Baʿal]]（バʿアㇽ゚）、[[Nadav-fils-de-Maʿakhah|Nādāv]]（ナーダーヴ）、[[Gedor|Gədōř]]（ゲ˘ドーㇽ）、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]（アʿㇵヨー）、[[Zekher|Zèkhèř]]（ゼッヘㇽ）、[[Miqlot-pere-de-Shimʾah|Miqlōth]]（ミʿㇰロ゚ーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Tsur-melekh-de-Midyan|Tsūř、Midyānのmèlèkh]]
-- [[Tsur-pere-de-Kozbi|Tsūř、Kozbīの父]]
+- [[Tsur-melekh-de-Midyan|Tsūř（ツゥーㇽ）、Midyān（ミㇳ゙ヤーン）のmèlèkh（メレ゚ッㇸ）]]
+- [[Tsur-pere-de-Kozbi|Tsūř（ツゥーㇽ）、Kozbī（コㇲ゙ビー）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Pashḥūř、Gədalyāhūの父
+# Pashḥūř（パㇱʿフーㇽ）、Gədalyāhū（ゲ˘ダㇽ゚ヤーフー）の父
 
 ## 発音
 
@@ -9,28 +9,28 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pashḥūř* / פַּשְׁחוּר)。この名の意味は分かっていません。
+(*Pashḥūř* / פַּשְׁחוּר)（パㇱʿフーㇽ）。この名の意味は分かっていません。
 
-## 一つの節に二人のPashḥūř
+## 一つの節に二人のPashḥūř（パㇱʿフーㇽ）
 
-*エレミヤ書* 38:1は「*Pashḥūřの息子[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]*」の名を挙げ、少し先で「[[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]]*の息子[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]*」の名を挙げます。一人目は[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]の父です。二人目は、[[Yirmeyahu|Yiřməyāhū]]の死を望む一団の一人です。
+*エレミヤ書* 38:1は「*Pashḥūř（パㇱʿフーㇽ）の息子[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]*（ゲ˘ダㇽ゚ヤーフー）」の名を挙げ、少し先で「[[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]]（マㇽ゚キッヤー）*の息子[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]*（パㇱʿフーㇽ）」の名を挙げます。一人目は[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]（ゲ˘ダㇽ゚ヤーフー）の父です。二人目は、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）の死を望む一団の一人です。
 
-[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]の父は、[[Yirmeyahu|Yiřməyāhū]]に枷をはめた**kohén**、[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]]の息子[[Pashḥur-fils-d-ʾImmer|Pashḥūř]]でしょうか。そうだとすれば、息子は父の争いを引き継いだことになります。ありうることですが、本文は語っていません。
+[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]（ゲ˘ダㇽ゚ヤーフー）の父は、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）に枷をはめた**kohén**（コヘーン）、[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]]（イㇺメーㇽ）の息子[[Pashḥur-fils-d-ʾImmer|Pashḥūř]]（パㇱʿフーㇽ）でしょうか。そうだとすれば、息子は父の争いを引き継いだことになります。ありうることですが、本文は語っていません。
 
 ## あわせて読む
 
-息子：[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]。
+息子：[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]（ゲ˘ダㇽ゚ヤーフー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř、kohănīmの一族の先祖]]
-- [[Pashḥur-fils-d-ʾImmer|Pashḥūř、ʾImméřの息子]]
-- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř、Tsidqiyyāhūに遣わされた、Malkiyyāhの息子]]
-- [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř、誓約に印を押したkohén]]
+- [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř（パㇱʿフーㇽ）、kohănīm（コハ˘ニーㇺ）の一族の先祖]]
+- [[Pashḥur-fils-d-ʾImmer|Pashḥūř（パㇱʿフーㇽ）、ʾImméř（イㇺメーㇽ）の息子]]
+- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř（パㇱʿフーㇽ）、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）に遣わされた、Malkiyyāh（マㇽ゚キッヤー）の息子]]
+- [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř（パㇱʿフーㇽ）、誓約に印を押したkohén（コヘーン）]]
 
 ## どうして分かるのか
 

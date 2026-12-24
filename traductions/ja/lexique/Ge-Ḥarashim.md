@@ -1,4 +1,4 @@
-# Gé Ḥăřāshīm
+# Gé Ḥăřāshīm（ゲー゠・ʿハ˘ラーシーㇺ）
 
 ## 発音
 
@@ -11,25 +11,25 @@
 - *sh*：「シャ」の最初の音です。
 - *m*：はっきり聞こえます。「イ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Gé Ḥăřāshīm* / גֵּיא חֲרָשִׁים)、「職人たちの谷」。*ḥāřāsh*とは、木や石や金属を細工する人のことです。
+(*Gé Ḥăřāshīm* / גֵּיא חֲרָשִׁים)（ゲー゠・ʿハ˘ラーシーㇺ）、「職人たちの谷」。*ḥāřāsh*とは、木や石や金属を細工する人のことです。
 
 ## 説明された名
 
-[[Serayah-fils-de-Qenaz|Səřāyāh]]の息子[[Yoʾav-fils-de-Serayah|Yōʾāv]]は、「*Gé Ḥăřāshīmの父。彼らは職人だったからである*」と呼ばれています（*歴代誌上* 4:14）。場所の「父」とは、おそらくそこに住む人々の先祖のことです。==谷じゅうが同じ仕事で暮らし、その仕事が谷の名になります。==
+[[Serayah-fils-de-Qenaz|Səřāyāh]]（セ˘ラーヤー）の息子[[Yoʾav-fils-de-Serayah|Yōʾāv]]（ヨーアーヴ）は、「*Gé Ḥăřāshīm（ゲー゠・ʿハ˘ラーシーㇺ）の父。彼らは職人だったからである*」と呼ばれています（*歴代誌上* 4:14）。場所の「父」とは、おそらくそこに住む人々の先祖のことです。==谷じゅうが同じ仕事で暮らし、その仕事が谷の名になります。==
 
-数百年後、人々が[[Bavel|Bāvèl]]から帰って来ます。[[Binyamin|Binyāmin]]の人々は、昔の村々に住みつきます。一覧の最後は「[[Lod]]*と[[ʾOno|ʾŌnō]]、職人たちの谷*」です（*ネヘミヤ記* 11:35）。[[Lod]]は、[[Yerushalayim|Yəřūshālayim]]と海の間の平野にあります。谷もそのあたりにあるはずです。
+数百年後、人々が[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰って来ます。[[Binyamin|Binyāmin]]（ビンヤーミン）の人々は、昔の村々に住みつきます。一覧の最後は「[[Lod]]（ロ゚ㇳ゙）*と[[ʾOno|ʾŌnō]]（オーノー）、職人たちの谷*」です（*ネヘミヤ記* 11:35）。[[Lod]]（ロ゚ㇳ゙）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）と海の間の平野にあります。谷もそのあたりにあるはずです。
 
 ## あわせて読む
 
-この谷の父と言われる人：[[Yoʾav-fils-de-Serayah|Yōʾāv]]。となりの村：[[ʾOno|ʾŌnō]]。
+この谷の父と言われる人：[[Yoʾav-fils-de-Serayah|Yōʾāv]]（ヨーアーヴ）。となりの村：[[ʾOno|ʾŌnō]]（オーノー）。
 
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は2回現れます。*歴代誌上* 4:14と*ネヘミヤ記* 11:35です。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、חָרָשׁの項：職人、彫り、細工する人。
-- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/G/ge-harashim.html)、1939年、*Ge-harashim*の項：Lodの東にある遺跡の名。この谷の名を、いくらか残しているのかもしれません。
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/G/ge-harashim.html)、1939年、*Ge-harashim*の項：Lod（ロ゚ㇳ゙）の東にある遺跡の名。この谷の名を、いくらか残しているのかもしれません。
 
 ## Source
 

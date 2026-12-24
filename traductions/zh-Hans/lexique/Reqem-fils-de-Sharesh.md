@@ -1,4 +1,4 @@
-# Řèqèm，Shāřèsh 的儿子
+# Řèqèm（咧恺姆），Shāřèsh（沙¯咧什）的儿子
 
 ## 读音
 
@@ -8,28 +8,28 @@
 - *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
 - *m*：要发出来：先发 *ê*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Řèqèm* / רֶקֶם）。这个名字大概来自一个意思是“刺绣”的动词，就是把彩色的线织在一起。
+（*Řèqèm* / רֶקֶם）（咧恺姆）。这个名字大概来自一个意思是“刺绣”的动词，就是把彩色的线织在一起。
 
 ## 他这一支里最后一个名字
 
-这一节说：“*他的儿子是 [[ʾUlam-fils-de-Sharesh|ʾŪlām]] 和 Řāqèm*”（*历代志上* 7:16）。“他的儿子”大概指前面那个名字 [[Sharesh|Shāřèsh]]。那么 Řèqèm 就是 [[Menashsheh-fils-de-Yosef|Mənashshèh]] 的曾孙。
+这一节说：“*他的儿子是 [[ʾUlam-fils-de-Sharesh|ʾŪlām]]（乌¯拉¯姆）和 Řāqèm*”（*历代志上* 7:16）。“他的儿子”大概指前面那个名字 [[Sharesh|Shāřèsh]]（沙¯咧什）。那么 Řèqèm（咧恺姆）就是 [[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）的曾孙。
 
-名单接着讲他的兄弟 [[ʾUlam-fils-de-Sharesh|ʾŪlām]]，然后就停了。[[Reqem-melekh-de-Midyan|Midyān 的一位 mèlèkh]]，就是一个王，也叫这个名字（*民数记* 31:8）。
+名单接着讲他的兄弟 [[ʾUlam-fils-de-Sharesh|ʾŪlām]]（乌¯拉¯姆），然后就停了。[[Reqem-melekh-de-Midyan|Midyān（米德雅¯恩）的一位 mèlèkh（麦列赫）]]，就是一个王，也叫这个名字（*民数记* 31:8）。
 
 ## 另见
 
-家人：父亲 [[Sharesh|Shāřèsh]]。
+家人：父亲 [[Sharesh|Shāřèsh]]（沙¯咧什）。
 
-兄弟：[[ʾUlam-fils-de-Sharesh|ʾŪlām]]。
+兄弟：[[ʾUlam-fils-de-Sharesh|ʾŪlām]]（乌¯拉¯姆）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Reqem-fils-de-Ḥevron|Řèqèm，Ḥèvřōn 的儿子]]
-- [[Reqem-melekh-de-Midyan|Řèqèm，Midyān 的 mèlèkh]]
+- [[Reqem-fils-de-Ḥevron|Řèqèm（咧恺姆），Ḥèvřōn（鹤弗啰¯恩）的儿子]]
+- [[Reqem-melekh-de-Midyan|Řèqèm（咧恺姆），Midyān（米德雅¯恩）的 mèlèkh（麦列赫）]]
 
 ## 我们从哪里知道
 

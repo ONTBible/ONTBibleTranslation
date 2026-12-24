@@ -1,4 +1,4 @@
-# Ḥattūsh、ʿÈzřāʾとともに上る人
+# Ḥattūsh（ʿハットゥーㇱ）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）とともに上る人
 
 ## 発音
 
@@ -9,23 +9,23 @@
 - *sh*：「シャ」の最初の音です。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥattūsh* / חַטּוּשׁ)。この名の意味は分かっていません。
+(*Ḥattūsh* / חַטּוּשׁ)（ʿハットゥーㇱ）。この名の意味は分かっていません。
 
-## Dāwidの子孫
+## Dāwid（ダーウィㇳ゙）の子孫
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]とともに[[Bavel|Bāvèl]]を出る長たちのうち、初めの二人は**kohănīm**です。三人目のḤattūshは、**mèlèkh**の[[Dawid|Dāwid]]の一族の人です（*エズラ記* 8:2）。もう王座の話ではありません。この地は[[Paras|Pāřas]]の王に従っていて、Ḥattūshはほかの人たちと同じように帰って行きます。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）を出る長たちのうち、初めの二人は**kohănīm**（コハ˘ニーㇺ）です。三人目のḤattūsh（ʿハットゥーㇱ）は、**mèlèkh**（メレ゚ッㇸ）の[[Dawid|Dāwid]]（ダーウィㇳ゙）の一族の人です（*エズラ記* 8:2）。もう王座の話ではありません。この地は[[Paras|Pāřas]]（パーラㇲ）の王に従っていて、Ḥattūsh（ʿハットゥーㇱ）はほかの人たちと同じように帰って行きます。
 
-[[Dawid|Dāwid]]の子孫の一覧にも、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]という人の一家に[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]がいます（*歴代誌上* 3:22）。ところで*エズラ記*では、この[[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]という名が、Ḥattūshの名のすぐ後に来ます。同じ人かもしれません。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）の子孫の一覧にも、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（シェ˘ッハンヤー）という人の一家に[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（ʿハットゥーㇱ）がいます（*歴代誌上* 3:22）。ところで*エズラ記*では、この[[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]（シェ˘ッハンヤー）という名が、Ḥattūsh（ʿハットゥーㇱ）の名のすぐ後に来ます。同じ人かもしれません。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh、Shəmaʿyāhの息子]]
-- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh、Ḥăshavnəyāhの息子]]
-- [[Ḥattush-kohen-chef-de-famille|Ḥattūsh、一族の長であるkohén]]
+- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh（ʿハットゥーㇱ）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
+- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh（ʿハットゥーㇱ）、Ḥăshavnəyāh（ʿハ˘シャヴネ˘ヤー）の息子]]
+- [[Ḥattush-kohen-chef-de-famille|Ḥattūsh（ʿハットゥーㇱ）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
 

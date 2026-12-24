@@ -1,4 +1,4 @@
-# Məshézavʾél，Məshullām 的祖父
+# Məshézavʾél（默谢扎弗埃勒），Məshullām（默舒勒拉¯姆）的祖父
 
 ## 读音
 
@@ -9,24 +9,24 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Məshézavʾél* / מְשֵׁיזַבְאֵל）的意思是“**ʾÉl** 解救”。**ʾÉl** 就是上帝。名字的前半部分来自一个阿拉米语动词，那是 [[Bavel|Bāvèl]] 人说的语言。
+（*Məshézavʾél* / מְשֵׁיזַבְאֵל）（默谢扎弗埃勒）的意思是“**ʾÉl**（埃勒）解救”。**ʾÉl**（埃勒）就是上帝。名字的前半部分来自一个阿拉米语动词，那是 [[Bavel|Bāvèl]]（巴¯苇勒）人说的语言。
 
 ## 一行里的三代人
 
-书上这样介绍一个修城墙的人：“*Məshézavʾél 的孙子、[[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]] 的儿子 [[Meshullam-fils-de-Berekhyah|Məshullām]]*”（*尼希米记* 3:4）。Məshézavʾél 只在这里出现。他也许在 [[Bavel|Bāvèl]] 生活过，名字让人这样想，但是文本没有说。后来有一个 [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] 签了民众的誓约，答应遵行 Tōřāh（*尼希米记* 10:22 (10:21)）。
+书上这样介绍一个修城墙的人：“*Məshézavʾél（默谢扎弗埃勒）的孙子、[[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]]（别咧赫雅¯°）的儿子 [[Meshullam-fils-de-Berekhyah|Məshullām]]*（默舒勒拉¯姆）”（*尼希米记* 3:4）。Məshézavʾél（默谢扎弗埃勒）只在这里出现。他也许在 [[Bavel|Bāvèl]]（巴¯苇勒）生活过，名字让人这样想，但是文本没有说。后来有一个 [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]]（默谢扎弗埃勒）签了民众的誓约，答应遵行 Tōřāh（托¯喇¯°；*尼希米记* 10:22 (10:21)）。
 
 ## 另见
 
-儿子：[[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]]。
+儿子：[[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]]（别咧赫雅¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél，Nəḥèmyāh 时期的百姓首领]]
-- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél，Pəthaḥyāh 的父亲]]
+- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél（默谢扎弗埃勒），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél（默谢扎弗埃勒），Pəthaḥyāh（珀撒合雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

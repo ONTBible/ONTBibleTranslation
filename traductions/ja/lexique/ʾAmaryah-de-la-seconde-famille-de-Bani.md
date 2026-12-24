@@ -1,4 +1,4 @@
-# ʾĂmařyāh、Bānīの第二の一族の人
+# ʾĂmařyāh（ア˘マㇽヤー）、Bānī（バーニー）の第二の一族の人
 
 ## 発音
 
@@ -8,24 +8,24 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂmařyāh* / אֲמַרְיָה)は「Yāhは約束した」という意味で、動詞*ʾāmař*、言う、から来ています。Yāhは**YHWH**の短い形です。
+(*ʾĂmařyāh* / אֲמַרְיָה)（ア˘マㇽヤー）は「Yāhは約束した」という意味で、動詞*ʾāmař*（アーマㇽ）、言う、から来ています。Yāhは**YHWH**の短い形です。
 
-## Bānīの終わりから二番目
+## Bānī（バーニー）の終わりから二番目
 
-[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]の長い列は、三つの名で終わります。[[Shallum-de-la-seconde-famille-de-Bani|Shallūm]]、ʾĂmařyāh、[[Yosef-de-la-seconde-famille-de-Bani|Yōséf]]です（*エズラ記* 10:42）。ʾĂmařyāhは二十六番目です。何人もの**kohănīm**がこの名を持ち、**nāvīʾ**の[[Tsefanyah|Tsəfanyāh]]の先祖の一人もこの名でした（*ゼファニヤ書* 1:1）。彼のほうは、一般の民の一人です。知られているのは、彼の家族と、よその国の女性と結婚したことだけです。
+[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（バーニー）の長い列は、三つの名で終わります。[[Shallum-de-la-seconde-famille-de-Bani|Shallūm]]（シャッル゚ーㇺ）、ʾĂmařyāh（ア˘マㇽヤー）、[[Yosef-de-la-seconde-famille-de-Bani|Yōséf]]（ヨーセーㇷ）です（*エズラ記* 10:42）。ʾĂmařyāh（ア˘マㇽヤー）は二十六番目です。何人もの**kohănīm**（コハ˘ニーㇺ）がこの名を持ち、**nāvīʾ**（ナーヴィーʾ）の[[Tsefanyah|Tsəfanyāh]]（ツェ˘ファンヤー）の先祖の一人もこの名でした（*ゼファニヤ書* 1:1）。彼のほうは、一般の民の一人です。知られているのは、彼の家族と、よその国の女性と結婚したことだけです。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh、Məřāyōthの息子]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh、Shəfatyāhの息子]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh、ʿĂzařyāhの息子]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh、Ḥizqiyyāhの息子]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh、Ḥèvřōnの息子]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh、一族の長であるkohén]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh（ア˘マㇽヤー）、Məřāyōth（メ˘ラーヨーㇲ゚）の息子]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh（ア˘マㇽヤー）、Shəfatyāh（シェ˘ファㇳヤー）の息子]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh（ア˘マㇽヤー）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh（ア˘マㇽヤー）、Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）の息子]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh（ア˘マㇽヤー）、Ḥèvřōn（ʿヘヴローン）の息子]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh（ア˘マㇽヤー）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
 

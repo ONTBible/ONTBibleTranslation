@@ -1,4 +1,4 @@
-# Zəmīřāh
+# Zəmīřāh（泽米¯喇¯°）
 
 ## 读音
 
@@ -8,21 +8,21 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zəmīřāh* / זְמִירָה）。这个名字与一个意思是“歌”的词有关。
+（*Zəmīřāh* / זְמִירָה）（泽米¯喇¯°）。这个名字与一个意思是“歌”的词有关。
 
 ## 名单的第一个
 
-[[Bekher-fils-de-Binyamin|Bèkhèř]] 有九个儿子，最先写出的是 Zəmīřāh（*历代志上* 7:8）。他们都属于 [[Binyamin|Binyāmin]] 支派，和后代一起登记在册，都是能打仗的人：一共 20200 个男人（*历代志上* 7:9）。
+[[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）有九个儿子，最先写出的是 Zəmīřāh（泽米¯喇¯°；*历代志上* 7:8）。他们都属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派，和后代一起登记在册，都是能打仗的人：一共 20200 个男人（*历代志上* 7:9）。
 
-圣经里没有别人叫 Zəmīřāh。名字虽然是这个意思，却没有说他会唱歌。
+圣经里没有别人叫 Zəmīřāh（泽米¯喇¯°）。名字虽然是这个意思，却没有说他会唱歌。
 
 ## 另见
 
-家人：父亲 [[Bekher-fils-de-Binyamin|Bèkhèř]]。
+家人：父亲 [[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）。
 
-兄弟：[[Yoʿash-fils-de-Bekher|Yōʿāsh]]、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]、[[ʿOmri-fils-de-Bekher|ʿOmřī]]、[[Yeremot-fils-de-Bekher|Yəřémōth]]、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] 和 [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]。
+兄弟：[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（约¯亚¯什）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（俄姆哩¯）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（耶嘞摩¯思）、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]（阿˘维伊雅¯°）、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]（亚˘纳¯梭¯思）和 [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（亚¯列麦思）。
 
 ## 我们从哪里知道
 

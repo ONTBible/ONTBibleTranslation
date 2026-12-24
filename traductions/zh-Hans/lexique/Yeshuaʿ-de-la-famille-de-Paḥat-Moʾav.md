@@ -1,4 +1,4 @@
-# Paḥath Mōʾāv 家族的 Yéshūaʿ
+# Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Yéshūaʿ（叶舒¯娅鄂）
 
 ## 读音
 
@@ -9,32 +9,32 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *a*：词尾这个小小的 *a* 是自己带出来的，因为发最后一个音之前，嘴必须先张开。不要重读它。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yéshūaʿ* / יֵשׁוּעַ）的意思是“**YHWH** 是拯救”，**YHWH** 拯救。这是 Yəhōshuaʿ 的简短形式。
+（*Yéshūaʿ* / יֵשׁוּעַ）（叶舒¯娅鄂）的意思是“**YHWH** 是拯救”，**YHWH** 拯救。这是 Yəhōshuaʿ（耶荷¯舒娅鄂）的简短形式。
 
 ## 大家族里的一支
 
-[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] 的子孙太多了，归来的名单就写明是哪几支：“*Yéshūaʿ、[[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]] 的子孙*”，2812 人（*以斯拉记* 2:6）。两个名字之间，*以斯拉记*没有写“和”。*尼希米记*加上了，数目是 2818 人（*尼希米记* 7:11）。所以，Yéshūaʿ 大概是其中一支的祖先。不要把他和 **kohén** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] 弄混，那一位和 [[Zerubbavel|Zəřubbāvèl]] 一起带领百姓归来（*以斯拉记* 2:2）。
+[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（帕海思·摩¯阿¯弗）的子孙太多了，归来的名单就写明是哪几支：“*Yéshūaʿ（叶舒¯娅鄂）、[[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]（约¯阿¯弗）的子孙*”，2812 人（*以斯拉记* 2:6）。两个名字之间，*以斯拉记*没有写“和”。*尼希米记*加上了，数目是 2818 人（*尼希米记* 7:11）。所以，Yéshūaʿ（叶舒¯娅鄂）大概是其中一支的祖先。不要把他和 **kohén**（科亥恩） [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（叶舒¯娅鄂）弄混，那一位和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）一起带领百姓归来（*以斯拉记* 2:2）。
 
 ## 另见
 
-家人：父亲 [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]。
+家人：父亲 [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（帕海思·摩¯阿¯弗）。
 
-兄弟：[[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]。
+兄弟：[[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]（约¯阿¯弗）。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|第九班 kohănīm 的 Yéshūaʿ]]
-- [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ，在 kohănīm 各城里分发的人]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ，ʾĂzanyāh 的儿子]]
-- [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ，ʾĔlīʿèzèř 的儿子]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ，Qadmīʾél 的儿子]]
-- [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ，Yōzāvād 的父亲]]
-- [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ，ʿÉzèř 的父亲]]
-- [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ，Yəhōtsādāq 的儿子]]
+- [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|第九班 kohănīm（科哈˘尼¯姆）的 Yéshūaʿ（叶舒¯娅鄂）]]
+- [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ（叶舒¯娅鄂），在 kohănīm（科哈˘尼¯姆）各城里分发的人]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ（叶舒¯娅鄂），ʾĂzanyāh（阿˘扎恩雅¯°）的儿子]]
+- [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ（叶舒¯娅鄂），ʾĔlīʿèzèř（艾˘利¯爱择尔）的儿子]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ（叶舒¯娅鄂），Qadmīʾél（喀德米¯埃勒）的儿子]]
+- [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ（叶舒¯娅鄂），Yōzāvād（约¯扎¯瓦¯德）的父亲]]
+- [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ（叶舒¯娅鄂），ʿÉzèř（蔼择尔）的父亲]]
+- [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ（耶荷¯舒娅鄂），Yəhōtsādāq（耶荷¯察¯达¯刻）的儿子]]
 
 ## 我们从哪里知道
 

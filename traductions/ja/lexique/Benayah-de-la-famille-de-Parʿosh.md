@@ -1,4 +1,4 @@
-# Bənāyāh、Pařʿoshの一族の人
+# Bənāyāh（ベ˘ナーヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人
 
 ## 発音
 
@@ -7,26 +7,26 @@
 - *be*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bənāyāh* / בְּנָיָה)は「Yāhは建てた」という意味です。Yāhは**YHWH**の短い形です。
+(*Bənāyāh* / בְּנָיָה)（ベ˘ナーヤー）は「Yāhは建てた」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 同じ一覧に四度
 
-よその国の女性をめとった男たちの一覧には、四つの一族に四人のBənāyāhがいます。この人はその最初です。最も大きい一族の一つ、[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]の一族の人で、その七番目、[[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh]]の後の最後に来ます（*エズラ記* 10:25）。
+よその国の女性をめとった男たちの一覧には、四つの一族に四人のBənāyāh（ベ˘ナーヤー）がいます。この人はその最初です。最も大きい一族の一つ、[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（パㇽʿオㇱ）の一族の人で、その七番目、[[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh]]（マㇽ゚キッヤー）の後の最後に来ます（*エズラ記* 10:25）。
 
-[[Benayah-de-la-famille-de-Paḥat-Moʾav|次のBənāyāh]]は、[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]の一族の人です。建て直しの続いたこの年月に、この名はよくつけられました。本文は、二つを結びつけてはいません。
+[[Benayah-de-la-famille-de-Paḥat-Moʾav|次のBənāyāh（ベ˘ナーヤー）]]は、[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（パʿハㇲ゚・モーアーヴ）の一族の人です。建て直しの続いたこの年月に、この名はよくつけられました。本文は、二つを結びつけてはいません。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Benayah-de-Pirʿaton|PiřʿāthōnのBənāyāh]]
-- [[Benayah-de-la-famille-de-Nevo|Bənāyāh、Nəvōの一族の人]]
-- [[Benayah-de-la-famille-de-Paḥat-Moʾav|Bənāyāh、Paḥath Mōʾāvの一族の人]]
-- [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh、Bānīの第二の一族の人]]
-- [[Benayah-de-la-tribu-de-Shimʿon|Bənāyāh、Shimʿōnの部族の人]]
-- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh、Yəʿīʾélの息子]]
+- [[Benayah-de-Pirʿaton|Piřʿāthōn（ピㇽʿアーソ゚ーン）のBənāyāh（ベ˘ナーヤー）]]
+- [[Benayah-de-la-famille-de-Nevo|Bənāyāh（ベ˘ナーヤー）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Benayah-de-la-famille-de-Paḥat-Moʾav|Bənāyāh（ベ˘ナーヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh（ベ˘ナーヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Benayah-de-la-tribu-de-Shimʿon|Bənāyāh（ベ˘ナーヤー）、Shimʿōn（シㇺʿオーン）の部族の人]]
+- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh（ベ˘ナーヤー）、Yəʿīʾél（イェ˘ʿイーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Ḥattūsh，Ḥăshavnəyāh 的儿子
+# Ḥattūsh（海特图¯什），Ḥăshavnəyāh（海˘沙弗讷雅¯°）的儿子
 
 ## 读音
 
@@ -9,25 +9,25 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *tt*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥattūsh* / חַטּוּשׁ）。我们不知道这个名字是什么意思。
+（*Ḥattūsh* / חַטּוּשׁ）（海特图¯什）。我们不知道这个名字是什么意思。
 
 ## 没有地址的一段
 
-Néhémie 这卷书沿着 [[Yerushalayim|Yəřūshālayim]] 的城墙，一段一段地讲，写出每一段是谁修的。旁边的 [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]] 在自己房子对面干活。至于 Ḥattūsh，这一节只写了他父亲的名字 [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]]（*尼希米记* 3:10）。所以他住在哪里，我们不知道。后来签誓约的 **kohănīm** 当中，也有一个 [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]（*尼希米记* 10:5 (10:4)）。没有什么说明那就是他。
+Néhémie 这卷书沿着 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙，一段一段地讲，写出每一段是谁修的。旁边的 [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]]（耶达¯雅¯°）在自己房子对面干活。至于 Ḥattūsh（海特图¯什），这一节只写了他父亲的名字 [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]]（海˘沙弗讷雅¯°；*尼希米记* 3:10）。所以他住在哪里，我们不知道。后来签誓约的 **kohănīm**（科哈˘尼¯姆）当中，也有一个 [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]（海特图¯什；*尼希米记* 10:5 (10:4)）。没有什么说明那就是他。
 
 ## 另见
 
-家人：父亲 [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]]。
+家人：父亲 [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]]（海˘沙弗讷雅¯°）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh，Shəmaʿyāh 的儿子]]
-- [[Ḥattush-kohen-chef-de-famille|Ḥattūsh，作家族首领的 kohén]]
-- [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh，和 ʿÈzřāʾ 一起上去的人]]
+- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh（海特图¯什），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Ḥattush-kohen-chef-de-famille|Ḥattūsh（海特图¯什），作家族首领的 kohén（科亥恩）]]
+- [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh（海特图¯什），和 ʿÈzřāʾ（爱兹喇¯′）一起上去的人]]
 
 ## 我们从哪里知道
 

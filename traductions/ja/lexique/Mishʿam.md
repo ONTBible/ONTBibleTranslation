@@ -1,4 +1,4 @@
-# Mishʿām
+# Mishʿām（ミㇱʿアーㇺ）
 
 ## 発音
 
@@ -8,19 +8,19 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mishʿām* / מִשְׁעָם)。この名の意味は分かっていません。
+(*Mishʿām* / מִשְׁעָם)（ミㇱʿアーㇺ）。この名の意味は分かっていません。
 
 ## 節の真ん中に
 
-Mishʿāmは、まとめて名の挙がる[[ʾElpaʿal|ʾÈlpaʿal]]の三人の息子の二番目です。[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]の後、[[Shamed|Shāmèd]]の前です（*歴代誌上* 8:12）。節は、二つの町、[[ʾOno|ʾŌnō]]と[[Lod]]が築かれたことへと続きます。けれどもそこには「彼」と単数で書かれています。これは一人の男の仕事で、おそらく[[Shamed|Shāmèd]]のことでしょう。Mishʿāmに残っているのは、名と、[[Binyamin|Binyāmin]]の一つの家族の中の場所だけです。
+Mishʿām（ミㇱʿアーㇺ）は、まとめて名の挙がる[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）の三人の息子の二番目です。[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（ʿエーヴェㇽ）の後、[[Shamed|Shāmèd]]（シャーメㇳ゙）の前です（*歴代誌上* 8:12）。節は、二つの町、[[ʾOno|ʾŌnō]]（オーノー）と[[Lod]]（ロ゚ㇳ゙）が築かれたことへと続きます。けれどもそこには「彼」と単数で書かれています。これは一人の男の仕事で、おそらく[[Shamed|Shāmèd]]（シャーメㇳ゙）のことでしょう。Mishʿām（ミㇱʿアーㇺ）に残っているのは、名と、[[Binyamin|Binyāmin]]（ビンヤーミン）の一つの家族の中の場所だけです。
 
 ## あわせて読む
 
-家：父[[ʾElpaʿal|ʾÈlpaʿal]]。
+家：父[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]、[[Shamed|Shāmèd]]、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]、[[Ḥizqi|Ḥizqī]]、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]、[[Yishmeray|Yishməřay]]、[[Yizliʾah|Yizlīʾāh]]、[[Yovav-fils-d-ʾElpaʿal|Yōvāv]]。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（ʿエーヴェㇽ）、[[Shamed|Shāmèd]]（シャーメㇳ゙）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（シェマʿァ）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥizqi|Ḥizqī]]（ʿヒㇲ゙ʿキー）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yishmeray|Yishməřay]]（イィㇱメ˘ラィ）、[[Yizliʾah|Yizlīʾāh]]（イィㇲ゙リ゚ーアー）、[[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（ヨーヴァーヴ）。
 
 ## どうして分かるのか
 

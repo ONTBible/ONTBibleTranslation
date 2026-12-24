@@ -1,4 +1,4 @@
-# Məshézavʾél，Nəḥèmyāh 时期的百姓首领
+# Məshézavʾél（默谢扎弗埃勒），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领
 
 ## 读音
 
@@ -9,22 +9,22 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Məshézavʾél* / מְשֵׁיזַבְאֵל）的意思是“**ʾÉl** 解救”。**ʾÉl** 是上帝的名称，用的是单数。
+（*Məshézavʾél* / מְשֵׁיזַבְאֵל）（默谢扎弗埃勒）的意思是“**ʾÉl**（埃勒）解救”。**ʾÉl**（埃勒）是上帝的名称，用的是单数。
 
 ## 短短几页里出现三次
 
-这个名字只在 *尼希米记* 里读得到。[[Meshezavʾel-grand-pere-de-Meshullam|一个 Məshézavʾél]] 是一个修城墙的人的祖父（*尼希米记* 3:4）。[[Meshezavʾel-pere-de-Petaḥyah|另一个]]是 [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] 的父亲，[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] 在 [[Paras|Pāřas]] 的 **mèlèkh** 身边处理民众的事务（*尼希米记* 11:24）。
+这个名字只在 *尼希米记* 里读得到。[[Meshezavʾel-grand-pere-de-Meshullam|一个 Məshézavʾél（默谢扎弗埃勒）]] 是一个修城墙的人的祖父（*尼希米记* 3:4）。[[Meshezavʾel-pere-de-Petaḥyah|另一个]]是 [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（珀撒合雅¯°）的父亲，[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（珀撒合雅¯°）在 [[Paras|Pāřas]]（帕¯喇斯）的 **mèlèkh**（麦列赫）身边处理民众的事务（*尼希米记* 11:24）。
 
-这一个是在誓约上盖印的第二十四个首领，排在 [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] 前面（*尼希米记* 10:22 (10:21)）。他可能就是 [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] 的父亲。文本没有说明。
+这一个是在誓约上盖印的第二十四个首领，排在 [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]]（察¯多¯刻）前面（*尼希米记* 10:22 (10:21)）。他可能就是 [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（珀撒合雅¯°）的父亲。文本没有说明。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél，Məshullām 的祖父]]
-- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél，Pəthaḥyāh 的父亲]]
+- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél（默谢扎弗埃勒），Məshullām（默舒勒拉¯姆）的祖父]]
+- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél（默谢扎弗埃勒），Pəthaḥyāh（珀撒合雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

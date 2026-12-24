@@ -1,4 +1,4 @@
-# Məshullām，Shāfān 的祖父
+# Məshullām（默舒勒拉¯姆），Shāfān（沙¯法¯恩）的祖父
 
 ## 读音
 
@@ -10,43 +10,43 @@
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 - *ll*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Məshullām* / מְשֻׁלָּם）。不清楚这个名字到底是什么意思。圣经里大约有二十个男人叫这个名字。
+（*Məshullām* / מְשֻׁלָּם）（默舒勒拉¯姆）。不清楚这个名字到底是什么意思。圣经里大约有二十个男人叫这个名字。
 
 ## 一个文士家族的第一个名字
 
-Məshullām 只提到一次，是在介绍他孙子的那句话的末尾：“[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*，[[ʾAtsalyahu|ʾĂtsalyāhū]] 的儿子，Məshullām 的孙子，那位文士*”（*列王纪下* 22:3）。文士指的是 [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]，替 **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] 写字和念字的人。
+Məshullām（默舒勒拉¯姆）只提到一次，是在介绍他孙子的那句话的末尾：“[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]（沙¯法¯恩）*，[[ʾAtsalyahu|ʾĂtsalyāhū]]（阿˘察勒雅¯胡¯）的儿子，Məshullām（默舒勒拉¯姆）的孙子，那位文士*”（*列王纪下* 22:3）。文士指的是 [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]（沙¯法¯恩），替 **mèlèkh**（麦列赫） [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）写字和念字的人。
 
-说出父亲和祖父，就是告诉人他从哪里来。Məshullām 自己是不是文士，文本没有说明。
+说出父亲和祖父，就是告诉人他从哪里来。Məshullām（默舒勒拉¯姆）自己是不是文士，文本没有说明。
 
 ## 另见
 
-儿子：[[ʾAtsalyahu|ʾĂtsalyāhū]]。
+儿子：[[ʾAtsalyahu|ʾĂtsalyāhū]]（阿˘察勒雅¯胡¯）。
 
 ## 同名的人
 
 另有 19 个人也叫这个名字。
 
-- [[Meshullam-de-la-famille-d-ʿEzraʾ|ʿÈzřāʾ 家族的 Məshullām]]
-- [[Meshullam-de-la-famille-de-Bani|Bānī 家族的 Məshullām]]
-- [[Meshullam-de-la-famille-de-Ginneton|Ginnəthōn 家族的 Məshullām]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām，Nəḥèmyāh 时期的百姓首领]]
-- [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām，站在 ʿÈzřāʾ 左边的人]]
-- [[Meshullam-envoye-vers-ʾIddo|Məshullām，被差到 ʾIddō 那里的人]]
-- [[Meshullam-fils-d-ʾElpaʿal|Məshullām，ʾÈlpaʿal 的儿子]]
-- [[Meshullam-fils-d-ʾAviḥayil|Məshullām，ʾĂvīḥayil 的儿子]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām，Bèřèkhyāh 的儿子]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām，Bəsōdəyāh 的儿子]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām，Hōdawyāh 的儿子]]
-- [[Meshullam-fils-de-Meshillemit|Məshullām，Məshillémīth 的儿子]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām，Shəfatyāh 的儿子]]
-- [[Meshullam-fils-de-Yoʿed|Məshullām，Yōʿéd 的儿子]]
-- [[Meshullam-fils-de-Zerubbavel|Məshullām，Zəřubbāvèl 的儿子]]
-- [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām，在誓约上盖印的 kohén]]
-- [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām，牵涉到婚姻那件事的人]]
-- [[Meshullam-portier-des-reserves|Məshullām，看守库房大门的人]]
-- [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām，圣殿工地的监督]]
+- [[Meshullam-de-la-famille-d-ʿEzraʾ|ʿÈzřāʾ（爱兹喇¯′）家族的 Məshullām（默舒勒拉¯姆）]]
+- [[Meshullam-de-la-famille-de-Bani|Bānī（巴¯尼¯）家族的 Məshullām（默舒勒拉¯姆）]]
+- [[Meshullam-de-la-famille-de-Ginneton|Ginnəthōn（吉恩讷梭¯恩）家族的 Məshullām（默舒勒拉¯姆）]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām（默舒勒拉¯姆），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām（默舒勒拉¯姆），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
+- [[Meshullam-envoye-vers-ʾIddo|Məshullām（默舒勒拉¯姆），被差到 ʾIddō（以德多¯）那里的人]]
+- [[Meshullam-fils-d-ʾElpaʿal|Məshullām（默舒勒拉¯姆），ʾÈlpaʿal（艾勒帕亚勒）的儿子]]
+- [[Meshullam-fils-d-ʾAviḥayil|Məshullām（默舒勒拉¯姆），ʾĂvīḥayil（阿˘维¯海易勒）的儿子]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām（默舒勒拉¯姆），Bèřèkhyāh（别咧赫雅¯°）的儿子]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām（默舒勒拉¯姆），Bəsōdəyāh（伯索¯得雅¯°）的儿子]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām（默舒勒拉¯姆），Hōdawyāh（荷¯达邬雅¯°）的儿子]]
+- [[Meshullam-fils-de-Meshillemit|Məshullām（默舒勒拉¯姆），Məshillémīth（默席勒莱米¯思）的儿子]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām（默舒勒拉¯姆），Shəfatyāh（舍法特雅¯°）的儿子]]
+- [[Meshullam-fils-de-Yoʿed|Məshullām（默舒勒拉¯姆），Yōʿéd（约¯蔼德）的儿子]]
+- [[Meshullam-fils-de-Zerubbavel|Məshullām（默舒勒拉¯姆），Zəřubbāvèl（泽噜卜巴¯苇勒）的儿子]]
+- [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām（默舒勒拉¯姆），在誓约上盖印的 kohén（科亥恩）]]
+- [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām（默舒勒拉¯姆），牵涉到婚姻那件事的人]]
+- [[Meshullam-portier-des-reserves|Məshullām（默舒勒拉¯姆），看守库房大门的人]]
+- [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām（默舒勒拉¯姆），圣殿工地的监督]]
 
 ## 我们从哪里知道
 

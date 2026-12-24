@@ -1,4 +1,4 @@
-# Mīkhāyāh，ʿAkhbōř 的父亲
+# Mīkhāyāh（米¯桦¯雅¯°），ʿAkhbōř（亚赫博¯尔）的父亲
 
 ## 读音
 
@@ -7,25 +7,25 @@
 - *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mīkhāyāh* / מִיכָיָה）。这个名字是一个问句：“谁像 Yāh？”*Yāh* 是 **YHWH** 的一个简短形式。
+（*Mīkhāyāh* / מִיכָיָה）（米¯桦¯雅¯°）。这个名字是一个问句：“谁像 Yāh？”*Yāh* 是 **YHWH** 的一个简短形式。
 
 ## 一个名字，两种拼法
 
-Mīkhāyāh 的名字跟在他儿子 [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] 后面出现；[[Yoʾshiyyahu|Yoʾshiyyāhū]] 派五个人去见 [[Ḥuldah|Ḥuldāh]]，这个儿子是其中之一（*列王纪下* 22:12）。
+Mīkhāyāh（米¯桦¯雅¯°）的名字跟在他儿子 [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]]（亚赫博¯尔）后面出现；[[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）派五个人去见 [[Ḥuldah|Ḥuldāh]]（户勒达¯°），这个儿子是其中之一（*列王纪下* 22:12）。
 
-*历代志* 把他的名字缩短成 Mīkhāh，又把他的儿子叫作 [[ʿAkhbor-fils-de-Mikhayah|ʿAvdōn]]（*历代志下* 34:20）。Mīkhāh 是同一个问句，只是末尾没有写出 **YHWH** 的名字。关于这位父亲，我们再不知道别的：不知道他的城，也不知道他的职业。
+*历代志* 把他的名字缩短成 Mīkhāh（米¯桦¯°），又把他的儿子叫作 [[ʿAkhbor-fils-de-Mikhayah|ʿAvdōn]]（亚弗多¯恩；*历代志下* 34:20）。Mīkhāh（米¯桦¯°）是同一个问句，只是末尾没有写出 **YHWH** 的名字。关于这位父亲，我们再不知道别的：不知道他的城，也不知道他的职业。
 
 ## 另见
 
-儿子：[[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]]。
+儿子：[[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]]（亚赫博¯尔）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Mikhayah-joueur-de-trompette-à-la-fête|Mīkhāyāh，庆典上的吹号人]]
+- [[Mikhayah-joueur-de-trompette-à-la-fête|Mīkhāyāh（米¯桦¯雅¯°），庆典上的吹号人]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Paḥath Mōʾāv，Ḥashshūv 的父亲
+# Paḥath Mōʾāv（帕海思·摩¯阿¯弗），Ḥashshūv（海什舒¯弗）的父亲
 
 ## 读音
 
@@ -9,24 +9,24 @@
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Paḥath Mōʾāv* / פַּחַת מוֹאָב）。这两个词读作“[[Moʾav|Mōʾāv]] 的坑”。[[Moʾav|Mōʾāv]] 是一个邻国，在死海东边。这个名字，文本没有解释。
+（*Paḥath Mōʾāv* / פַּחַת מוֹאָב）（帕海思·摩¯阿¯弗）。这两个词读作“[[Moʾav|Mōʾāv]]（摩¯阿¯弗）的坑”。[[Moʾav|Mōʾāv]]（摩¯阿¯弗）是一个邻国，在死海东边。这个名字，文本没有解释。
 
 ## 一个大家族的名字
 
-修理炉楼的 [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]]，被称为“*Paḥath Mōʾāv 的儿子*”（*尼希米记* 3:11）。而这正是[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|一个家族]]的名字，人数非常多。从 [[Bavel|Bāvèl]] 归来时，这一家有两千八百一十二人（*以斯拉记* 2:6）。所以 Paḥath Mōʾāv 也许是 [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]] 的祖先，而不是他的父亲。在这份名单里，“儿子”这个词两种意思都可以。
+修理炉楼的 [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]]（海什舒¯弗），被称为“*Paḥath Mōʾāv（帕海思·摩¯阿¯弗）的儿子*”（*尼希米记* 3:11）。而这正是[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|一个家族]]的名字，人数非常多。从 [[Bavel|Bāvèl]]（巴¯苇勒）归来时，这一家有两千八百一十二人（*以斯拉记* 2:6）。所以 Paḥath Mōʾāv（帕海思·摩¯阿¯弗）也许是 [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]]（海什舒¯弗）的祖先，而不是他的父亲。在这份名单里，“儿子”这个词两种意思都可以。
 
 ## 另见
 
-儿子：[[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]]。
+儿子：[[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]]（海什舒¯弗）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv，第一批回归者中一个家族的祖先]]
-- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv，Nəḥèmyāh 时期的百姓首领]]
+- [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv（帕海思·摩¯阿¯弗），第一批回归者中一个家族的祖先]]
+- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv（帕海思·摩¯阿¯弗），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
 
 ## 我们从哪里知道
 

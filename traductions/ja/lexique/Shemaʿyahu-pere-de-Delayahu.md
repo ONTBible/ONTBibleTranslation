@@ -1,4 +1,4 @@
-# Shəmaʿyāhū、Dəlāyāhūの父
+# Shəmaʿyāhū（シェ˘マʿァヤーフー）、Dəlāyāhū（デ˘ラ゚ーヤーフー）の父
 
 ## 発音
 
@@ -10,28 +10,28 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ)は「Yāhūは聞いた」という意味です。*Yāhū*は**YHWH**の短い形です。
+(*Shəmaʿyāhū* / שְׁמַעְיָהוּ)（シェ˘マʿァヤーフー）は「Yāhūは聞いた」という意味です。*Yāhū*は**YHWH**の短い形です。
 
 ## 高官の父
 
-Shəmaʿyāhūには、宮廷にいる息子がいます。[[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]です。この息子は、[[Barukh|Bāřūkh]]の朗読のことを知らされる人々の一人で（*エレミヤ書* 36:12）、のちに、巻物を焼かないようにと**mèlèkh**に願います。
+Shəmaʿyāhū（シェ˘マʿァヤーフー）には、宮廷にいる息子がいます。[[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]（デ˘ラ゚ーヤーフー）です。この息子は、[[Barukh|Bāřūkh]]（バールーッㇷ）の朗読のことを知らされる人々の一人で（*エレミヤ書* 36:12）、のちに、巻物を焼かないようにと**mèlèkh**（メレ゚ッㇸ）に願います。
 
-同じころ、この**mèlèkh**に殺された男[[ʾUriyyahu|ʾŪřiyyāhū]]の父も、[[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]]といいます。同じ人だと言えるものは何もありません。
+同じころ、この**mèlèkh**（メレ゚ッㇸ）に殺された男[[ʾUriyyahu|ʾŪřiyyāhū]]（ウーリッヤーフー）の父も、[[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]]（シェ˘マʿァヤーフー）といいます。同じ人だと言えるものは何もありません。
 
 ## あわせて読む
 
-息子：[[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]。
+息子：[[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]（デ˘ラ゚ーヤーフー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū、Yəhōshāfātに遣わされたLéwī]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū、kohănīmの町々で分け与える人]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū、Kōnanyāhūの兄弟]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū、ʾŪřiyyāhūの父]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū（シェ˘マʿァヤーフー）、kohănīm（コハ˘ニーㇺ）の町々で分け与える人]]
+- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Kōnanyāhū（コーナンヤーフー）の兄弟]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、ʾŪřiyyāhū（ウーリッヤーフー）の父]]
 
 ## どうして分かるのか
 

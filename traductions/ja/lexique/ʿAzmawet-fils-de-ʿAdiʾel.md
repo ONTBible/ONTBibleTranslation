@@ -1,4 +1,4 @@
-# ʿAzmāwèth、ʿĂdīʾélの息子
+# ʿAzmāwèth（ʿアㇲ゙マーウェㇲ゚）、ʿĂdīʾél（ʿア˘ディーエーㇽ゚）の息子
 
 ## 発音
 
@@ -8,25 +8,25 @@
 - *w*：「ワ」の最初の音。唇をしっかり丸めます。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿAzmāwèth* / עַזְמָוֶת)。この名の意味について、確かなことは分かっていません。*māwèth*（「死」）という語が見てとれます。
+(*ʿAzmāwèth* / עַזְמָוֶת)（ʿアㇲ゙マーウェㇲ゚）。この名の意味について、確かなことは分かっていません。*māwèth*（「死」）という語が見てとれます。
 
 ## 宝の鍵
 
-[[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]]の息子ʿAzmāwèthは、[[Dawid|Dāwid]]の財産を取りしきる十二人の筆頭です。「***mèlèkh**の宝*」を任されています（*歴代誌上* 27:25）。もう一人の守り手、[[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]]は、都の外の倉を受け持ちます。畑、町、村、塔にある倉です。ですからʿAzmāwèthが守っているのは、おそらく[[Yerushalayim|Yəřūshālayim]]の倉です。
+[[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]]（ʿア˘ディーエーㇽ゚）の息子ʿAzmāwèth（ʿアㇲ゙マーウェㇲ゚）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の財産を取りしきる十二人の筆頭です。「***mèlèkh**（メレ゚ッㇸ）の宝*」を任されています（*歴代誌上* 27:25）。もう一人の守り手、[[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]]（イェ˘ホーナーサ゚ーン）は、都の外の倉を受け持ちます。畑、町、村、塔にある倉です。ですからʿAzmāwèth（ʿアㇲ゙マーウェㇲ゚）が守っているのは、おそらく[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の倉です。
 
 ## あわせて読む
 
-家：父[[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]]。
+家：父[[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]]（ʿア˘ディーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[ʿAzmawet-de-Baḥurim|BaḥūřīmのʿAzmāwèth]]
-- [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth、Yəhōʿaddāhの息子]]
-- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth、Yəzīʾélの父]]
+- [[ʿAzmawet-de-Baḥurim|Baḥūřīm（バʿフーリーㇺ）のʿAzmāwèth（ʿアㇲ゙マーウェㇲ゚）]]
+- [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth（ʿアㇲ゙マーウェㇲ゚）、Yəhōʿaddāh（イェ˘ホーʿアッダー）の息子]]
+- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth（ʿアㇲ゙マーウェㇲ゚）、Yəzīʾél（イェ˘ズィーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Mallōthī
+# Mallōthī（マッロ゚ース゚ィー）
 
 ## 発音
 
@@ -7,19 +7,19 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *ll*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mallōthī* / מַלּוֹתִי)は「わたしは語った」という意味です。
+(*Mallōthī* / מַלּוֹתִי)（マッロ゚ース゚ィー）は「わたしは語った」という意味です。
 
 ## 十二人の中の一つの声
 
-Mallōthīは[[Heman-le-chanteur|Hémān]]の十二番目の息子です（*歴代誌上* 25:4）。彼の名の動詞は、おもに詩の中で使われます。この一族は、シンバルと琴と竪琴の音に合わせて歌い、それを率いるのは父です（*歴代誌上* 25:6）。十九番目の組になると、Mallōthīが、息子たちと兄弟たちとともに務めにつきます。全部で十二人です（*歴代誌上* 25:26）。
+Mallōthī（マッロ゚ース゚ィー）は[[Heman-le-chanteur|Hémān]]（ヘーマーン）の十二番目の息子です（*歴代誌上* 25:4）。彼の名の動詞は、おもに詩の中で使われます。この一族は、シンバルと琴と竪琴の音に合わせて歌い、それを率いるのは父です（*歴代誌上* 25:6）。十九番目の組になると、Mallōthī（マッロ゚ース゚ィー）が、息子たちと兄弟たちとともに務めにつきます。全部で十二人です（*歴代誌上* 25:26）。
 
 ## あわせて読む
 
-家：父[[Heman-le-chanteur|Hémān]]。
+家：父[[Heman-le-chanteur|Hémān]]（ヘーマーン）。
 
-兄弟：[[Buqqiyyahu|Buqqiyyāhū]]、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]、[[Yerimot-fils-de-Heman|Yəřīmōth]]、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]、[[Ḥanani-fils-de-Heman|Ḥănānī]]、[[ʾEliʾatah|ʾĔlīʾāthāh]]、[[Giddalti|Giddaltī]]、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]、[[Yoshbeqashah|Yoshbəqāshāh]]、[[Hotir|Hōthīř]]、ほか。
+兄弟：[[Buqqiyyahu|Buqqiyyāhū]]（ブッʿキッヤーフー）、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]（マッタンヤーフー）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]（シェ˘ヴゥーエーㇽ゚）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（ʿハ˘ナーニー）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（エ˘リ゚ーアーサ゚ー）、[[Giddalti|Giddaltī]]（ギッダㇽ゚ティー）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（ロマㇺティー・ʿエゼㇽ）、[[Yoshbeqashah|Yoshbəqāshāh]]（ヨㇱベ˘ʿカーシャー）、[[Hotir|Hōthīř]]（ホース゚ィーㇽ）、ほか。
 
 ## どうして分かるのか
 

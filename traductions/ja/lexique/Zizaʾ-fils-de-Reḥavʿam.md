@@ -1,4 +1,4 @@
-# Zīzāʾ、Řəḥavʿāmの息子
+# Zīzāʾ（ズィーザーʾ）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子
 
 ## 発音
 
@@ -6,25 +6,25 @@
 
 - *ʾ*：文字としては書きますが、ここでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zīzāʾ* / זִיזָא)：この名の意味は分かっていません。
+(*Zīzāʾ* / זִיזָא)（ズィーザーʾ）：この名の意味は分かっていません。
 
-## Dāwidの曽孫
+## Dāwid（ダーウィㇳ゙）の曽孫
 
-Zīzāʾは、[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]の三番目の子です（*歴代誌下* 11:20）。父の[[Reḥavʿam|Řəḥavʿām]]は[[Shelomoh|Shəlomoh]]の息子、[[Shelomoh|Shəlomoh]]は[[Dawid|Dāwid]]の息子です。Zīzāʾが育つころ、王国はもう二つに分かれています。父が治めているのは、もう[[Yehudah|Yəhūdāh]]と[[Binyamin|Binyāmin]]だけです。大きくなると、王の息子たちはそれぞれ、守りの固い町で暮らすのに必要なものを受けとります（*歴代誌下* 11:23）。
+Zīzāʾ（ズィーザーʾ）は、[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（マʿア˘ッハー）の三番目の子です（*歴代誌下* 11:20）。父の[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）は[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）の息子、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）は[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子です。Zīzāʾ（ズィーザーʾ）が育つころ、王国はもう二つに分かれています。父が治めているのは、もう[[Yehudah|Yəhūdāh]]（イェ˘フーダー）と[[Binyamin|Binyāmin]]（ビンヤーミン）だけです。大きくなると、王の息子たちはそれぞれ、守りの固い町で暮らすのに必要なものを受けとります（*歴代誌下* 11:23）。
 
 ## あわせて読む
 
-両親：父[[Reḥavʿam|Řəḥavʿām]]、母[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]。
+両親：父[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）、母[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（マʿア˘ッハー）。
 
-兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]、[[Zaham|Zāham]]、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]。
+兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]（シェ˘マㇽヤー）、[[Zaham|Zāham]]（ザーハㇺ）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（ʿアッタィ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ、Shifʿīの息子]]
+- [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ（ズィーザーʾ）、Shifʿī（シㇷʿイー）の息子]]
 
 ## どうして分かるのか
 

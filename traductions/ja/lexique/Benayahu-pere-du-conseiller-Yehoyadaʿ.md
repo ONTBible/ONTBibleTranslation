@@ -1,4 +1,4 @@
-# Bənāyāhū、助言者Yəhōyādāʿの父
+# Bənāyāhū（ベ˘ナーヤーフー）、助言者Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の父
 
 ## 発音
 
@@ -8,26 +8,26 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bənāyāhū* / בְּנָיָהוּ)は「Yāhūは建てた」という意味です。*Yāhū*は**YHWH**の短い形です。
+(*Bənāyāhū* / בְּנָיָהוּ)（ベ˘ナーヤーフー）は「Yāhūは建てた」という意味です。*Yāhū*は**YHWH**の短い形です。
 
 ## 名をめぐる問い
 
-最も有名なBənāyāhūは、「[[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]]の息子」である[[Benayahu-fils-de-Yehoyadaʿ|Dāwidの戦士]]です。ここでは逆です。助言者[[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]]が「*Bənāyāhūの息子*」と呼ばれています（*歴代誌上* 27:34）。二つの説明がありえます。戦士に息子が生まれ、自分の父の名をつけたのかもしれません。あるいは、本文を書き写すときに、二つの名が誤って入れ替わったのかもしれません。どちらとも決められません。
+最も有名なBənāyāhū（ベ˘ナーヤーフー）は、「[[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）の息子」である[[Benayahu-fils-de-Yehoyadaʿ|Dāwid（ダーウィㇳ゙）の戦士]]です。ここでは逆です。助言者[[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）が「*Bənāyāhū（ベ˘ナーヤーフー）の息子*」と呼ばれています（*歴代誌上* 27:34）。二つの説明がありえます。戦士に息子が生まれ、自分の父の名をつけたのかもしれません。あるいは、本文を書き写すときに、二つの名が誤って入れ替わったのかもしれません。どちらとも決められません。
 
 ## あわせて読む
 
-息子：[[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]]。
+息子：[[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū、Yəhōyādāʿの息子]]
-- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū、箱の前の奏者]]
-- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū、Pəlatyāhūの父]]
-- [[Benayahu-surveillant-sous-Ḥizqiyyahu|Bənāyāhū、Ḥizqiyyāhūの時代の監督]]
+- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū（ベ˘ナーヤーフー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]
+- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū（ベ˘ナーヤーフー）、箱の前の奏者]]
+- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū（ベ˘ナーヤーフー）、Pəlatyāhū（ペ˘ラ゚ㇳヤーフー）の父]]
+- [[Benayahu-surveillant-sous-Ḥizqiyyahu|Bənāyāhū（ベ˘ナーヤーフー）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 

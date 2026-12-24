@@ -1,4 +1,4 @@
-# Yishshiyyāh、ʿUzzīʾélの息子
+# Yishshiyyāh（イィッシッヤー）、ʿUzzīʾél（ʿウッズィーエーㇽ゚）の息子
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *h*：語の終わりでは聞こえません。
 - *shsh*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yishshiyyāh* / יִשִּׁיָּה)は「Yāhは貸すだろう」という意味です。Yāhは**YHWH**の短い形です。
+(*Yishshiyyāh* / יִשִּׁיָּה)（イィッシッヤー）は「Yāhは貸すだろう」という意味です。Yāhは**YHWH**の短い形です。
 
-## 「Mīkhāhの兄弟」
+## 「Mīkhāh（ミーッハー）の兄弟」
 
-[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]は[[Mosheh|Moshèh]]のおじです。その家には、[[Dawid|Dāwid]]の時代に二人の長がいます。第一が[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]、第二がYishshiyyāhです（*歴代誌上* 23:20）。次の一覧では、彼は兄によって紹介されます。「[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]*の兄弟、Yishshiyyāh*」。その後に、息子として[[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]]が挙げられています（*歴代誌上* 24:25）。同じ所に、[[Yishshiyyah-fils-de-Reḥavyah|もう一人のYishshiyyāh]]がいます。[[Mosheh|Moshèh]]の血を引く家の長です（*歴代誌上* 24:21）。
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）は[[Mosheh|Moshèh]]（モシェ）のおじです。その家には、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に二人の長がいます。第一が[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）、第二がYishshiyyāh（イィッシッヤー）です（*歴代誌上* 23:20）。次の一覧では、彼は兄によって紹介されます。「[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）*の兄弟、Yishshiyyāh*（イィッシッヤー）」。その後に、息子として[[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）が挙げられています（*歴代誌上* 24:25）。同じ所に、[[Yishshiyyah-fils-de-Reḥavyah|もう一人のYishshiyyāh（イィッシッヤー）]]がいます。[[Mosheh|Moshèh]]（モシェ）の血を引く家の長です（*歴代誌上* 24:21）。
 
 ## あわせて読む
 
-家：父[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]。
+家：父[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）。
 
-兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]、[[Sitri|Sithřī]]、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]。
+兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）、[[Sitri|Sithřī]]（スィㇲ゚リー）、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）。
 
-息子：[[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]]。
+息子：[[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Yishshiyyah-de-la-famille-de-Ḥarim|Yishshiyyāh、Ḥāřimの一族の人]]
-- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh、Yizřaḥyāhの息子]]
-- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh、Řəḥavyāhの息子]]
+- [[Yishshiyyah-de-la-famille-de-Ḥarim|Yishshiyyāh（イィッシッヤー）、Ḥāřim（ʿハーリㇺ）の一族の人]]
+- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh（イィッシッヤー）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh（イィッシッヤー）、Řəḥavyāh（レ˘ʿハヴヤー）の息子]]
 
 ## どうして分かるのか
 

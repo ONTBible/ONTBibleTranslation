@@ -1,4 +1,4 @@
-# Merumath
+# Merumath（梅˘嚧玛思）
 
 ## 读音
 
@@ -9,19 +9,19 @@
 
 ## 一尊倒下的神
 
-[[ʾAvřāhām]] 走进庙里，他父亲的神都放在那里。其中一尊是石头刻的，名叫 Merumath。==它倒在地上==，倒在那尊铁神的脚边。
+[[ʾAvřāhām]]（阿弗喇¯哈¯姆）走进庙里，他父亲的神都放在那里。其中一尊是石头刻的，名叫 Merumath（梅˘嚧玛思）。==它倒在地上==，倒在那尊铁神的脚边。
 
-这个年轻人想把它放回原位，可是它太重了。他就去找父亲。两个人一起抬它，[[ʾAvřāhām]] 扶着它的头，就在这时候，==头掉了下来==。
+这个年轻人想把它放回原位，可是它太重了。他就去找父亲。两个人一起抬它，[[ʾAvřāhām]]（阿弗喇¯哈¯姆）扶着它的头，就在这时候，==头掉了下来==。
 
 ## 父亲把它修好
 
-[[Tèřaḥ]] 一点也不慌。他要来一把斧头和一把凿子，用另一块石头凿出一个没有头的身子，把掉下来的头安上去，然后把原来那尊剩下的部分砸碎。
+[[Tèřaḥ]]（帖喇合）一点也不慌。他要来一把斧头和一把凿子，用另一块石头凿出一个没有头的身子，把掉下来的头安上去，然后把原来那尊剩下的部分砸碎。
 
-看看现在立在那里的是什么。头是一块石头，身子是另一块。==人们照样叫它 Merumath。==
+看看现在立在那里的是什么。头是一块石头，身子是另一块。==人们照样叫它 Merumath（梅˘嚧玛思）。==
 
-在希伯来人的世界里，**shém** 说的是一样东西是什么，站在什么位置。这一个呢，一把凿子，一个上午，就给挪了地方。
+在希伯来人的世界里，**shém**（谢姆）说的是一样东西是什么，站在什么位置。这一个呢，一把凿子，一个上午，就给挪了地方。
 
-书里自己就在取笑它。[[ʾAvřāhām]] 在路上想到父亲：他岂不更像“*他那些神的神*”吗？那些神是靠他的工具才有的（3:3）。回到家里，他当面对父亲说：这些神是蒙你祝福的，“*因为你是他们的神，因为你造了他们*”（4:3）。==神在哪里，是工匠说了算。==
+书里自己就在取笑它。[[ʾAvřāhām]]（阿弗喇¯哈¯姆）在路上想到父亲：他岂不更像“*他那些神的神*”吗？那些神是靠他的工具才有的（3:3）。回到家里，他当面对父亲说：这些神是蒙你祝福的，“*因为你是他们的神，因为你造了他们*”（4:3）。==神在哪里，是工匠说了算。==
 
 ## 这个名字里也许藏着什么
 
@@ -31,13 +31,13 @@
 
 ## 另见
 
-[[Barisat]]，木头的神，被火吃掉了。[[Nahon]]，铁的神，Merumath 就是在他脚边被发现的。[[Zucheus]] 和 [[Joavon]]，金的和银的。[[Tèřaḥ]]，刻它的人。
+[[Barisat]]（巴喱萨特），木头的神，被火吃掉了。[[Nahon]]（纳荷恩），铁的神，Merumath（梅˘嚧玛思）就是在他脚边被发现的。[[Zucheus]]（祖怀˘吾斯）和 [[Joavon]]（约娅沃恩），金的和银的。[[Tèřaḥ]]（帖喇合），刻它的人。
 
 ## 我们从哪里知道
 
-- [*Apocalypse d'Abraham*，Alexander Kulik 的译本](https://www.marquette.edu/maqom/kuliktranslation.html)，第 1 章，是整个故事；第 3 章和第 4 章，是 ʾAvřāhām 对它的说法。教会斯拉夫语写作 *Marumafa*；Kulik 还原成 *Mar-Umath(a)*。
+- [*Apocalypse d'Abraham*，Alexander Kulik 的译本](https://www.marquette.edu/maqom/kuliktranslation.html)，第 1 章，是整个故事；第 3 章和第 4 章，是 ʾAvřāhām（阿弗喇¯哈¯姆）对它的说法。教会斯拉夫语写作 *Marumafa*；Kulik 还原成 *Mar-Umath(a)*。
 - [G. H. Box、J. I. Landsman，*The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg)，1918 年，第 36 页注释，“欺骗的石头”这种读法。
-- [Andrei Orlov，“The Gods of My Father Terah”，*Journal for the Study of the Pseudepigrapha*，18](https://www.marquette.edu/maqom/terah123.pdf)，2008 年，第 48 至 50 页。他指出，书里把这些雕像叫作“身体”，而 Tèřaḥ 在其中扮演的是造物者的角色。
+- [Andrei Orlov，“The Gods of My Father Terah”，*Journal for the Study of the Pseudepigrapha*，18](https://www.marquette.edu/maqom/terah123.pdf)，2008 年，第 48 至 50 页。他指出，书里把这些雕像叫作“身体”，而 Tèřaḥ（帖喇合）在其中扮演的是造物者的角色。
 
 ## Source
 

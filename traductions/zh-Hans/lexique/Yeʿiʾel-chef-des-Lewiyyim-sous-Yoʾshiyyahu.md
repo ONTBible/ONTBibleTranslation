@@ -1,4 +1,4 @@
-# Yəʿīʾél，Yoʾshiyyāhū 时期 Ləwiyyim 的首领
+# Yəʿīʾél（耶依¯埃勒），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期 Ləwiyyim（乐威伊易姆）的首领
 
 ## 读音
 
@@ -8,26 +8,26 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəʿīʾél* / יְעִיאֵל）：我们不知道这个名字是什么意思。
+（*Yəʿīʾél* / יְעִיאֵל）（耶依¯埃勒）：我们不知道这个名字是什么意思。
 
 ## 直到夜里
 
-[[Lewi|Ləwiyyim]] 有六位首领为 *pèsaḥ* 献出牲畜，Yəʿīʾél 是第五位（*历代志下* 35:9）。过节那天，**kohănīm** 在祭坛前忙到夜里，抽不开身，所以 [[Lewi|Ləwiyyim]] 连他们的饭也一起预备。他们还给歌手和守门人留出一份，因为这些人不能离开岗位（*历代志下* 35:14-15）。那一天 Yəʿīʾél 自己做了什么，书里没有说。
+[[Lewi|Ləwiyyim]]（乐威伊易姆）有六位首领为 *pèsaḥ* 献出牲畜，Yəʿīʾél（耶依¯埃勒）是第五位（*历代志下* 35:9）。过节那天，**kohănīm**（科哈˘尼¯姆）在祭坛前忙到夜里，抽不开身，所以 [[Lewi|Ləwiyyim]]（乐威伊易姆）连他们的饭也一起预备。他们还给歌手和守门人留出一份，因为这些人不能离开岗位（*历代志下* 35:14-15）。那一天 Yəʿīʾél（耶依¯埃勒）自己做了什么，书里没有说。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām 家族的 Yəʿīʾél]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Nəvō 家族的 Yəʿīʾél]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél，Řəʾūvén 支派里的首领]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél，ʾĔlītsāfān 的后代]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél，Mattanyāh 的儿子]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél，Ḥōthām 的儿子]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél，守门人，也是弹琴的人]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél，ʿUzziyyāhū 的文士]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām（阿˘多尼¯喀¯姆）家族的 Yəʿīʾél（耶依¯埃勒）]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|Nəvō（讷沃¯）家族的 Yəʿīʾél（耶依¯埃勒）]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél（耶依¯埃勒），Řəʾūvén（叻乌¯韦恩）支派里的首领]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél（耶依¯埃勒），ʾĔlītsāfān（艾˘利¯察¯法¯恩）的后代]]
+- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél（耶依¯埃勒），Mattanyāh（玛特塔恩雅¯°）的儿子]]
+- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél（耶依¯埃勒），Ḥōthām（豁¯撒¯姆）的儿子]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél（耶依¯埃勒），守门人，也是弹琴的人]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél（耶依¯埃勒），ʿUzziyyāhū（伍兹济伊雅¯胡¯）的文士]]
 
 ## 我们从哪里知道
 

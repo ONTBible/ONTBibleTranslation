@@ -1,4 +1,4 @@
-# Shimřāth
+# Shimřāth（席姆喇¯思）
 
 ## 读音
 
@@ -9,19 +9,19 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shimřāth* / שִׁמְרָת）。这个名字来自动词 *shāmař*，“看守”。
+（*Shimřāth* / שִׁמְרָת）（席姆喇¯思）。这个名字来自动词 *shāmař*，“看守”。
 
 ## 最后一个儿子
 
-[[Shimʿi-pere-de-Yaqim|Shimʿī]] 有九个儿子，名单到 Shimřāth 结束。父亲的名字紧跟在他的名字后面（*历代志上* 8:21）。往上三节，[[ʾElpaʿal|ʾÈlpaʿal]] 有一个儿子叫 [[Yishmeray|Yishməřay]]，名字也出自同一个动词。两家都属于 [[Binyamin|Binyāmin]] 支派，住在 [[Yerushalayim|Yəřūshālayim]]。Shimřāth 做过什么，我们一件也不知道。
+[[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）有九个儿子，名单到 Shimřāth（席姆喇¯思）结束。父亲的名字紧跟在他的名字后面（*历代志上* 8:21）。往上三节，[[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）有一个儿子叫 [[Yishmeray|Yishməřay]]（易什默喇伊），名字也出自同一个动词。两家都属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派，住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。Shimřāth（席姆喇¯思）做过什么，我们一件也不知道。
 
 ## 另见
 
-家人：父亲 [[Shimʿi-pere-de-Yaqim|Shimʿī]]。
+家人：父亲 [[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]、[[Zikhri-fils-de-Shimʿi|Zikhřī]]、[[Zavdi-fils-de-Shimʿi|Zavdī]]、[[ʾEliʿenay|ʾĔlīʿénay]]、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]] 和 [[Beraʾyah|Bəřāʾyāh]]。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（雅¯季¯姆）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（济赫哩¯）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（扎弗迪¯）、[[ʾEliʿenay|ʾĔlīʿénay]]（艾˘利¯蔼纳伊）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（齐勒乐撒伊）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（艾˘利¯埃勒）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（亚˘达¯雅¯°）和 [[Beraʾyah|Bəřāʾyāh]]（伯喇¯′雅¯°）。
 
 ## 我们从哪里知道
 

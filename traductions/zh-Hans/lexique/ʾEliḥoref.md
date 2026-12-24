@@ -1,4 +1,4 @@
-# ʾĔlīḥořèf
+# ʾĔlīḥořèf（艾˘利¯豁咧夫）
 
 ## 读音
 
@@ -8,21 +8,21 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĔlīḥořèf* / אֱלִיחֹרֶף）。这个名字的意思也许是“秋天的 **ʾÉl**”。**ʾÉl** 是上帝的一个名字，*ḥořèf* 是寒冷的季节。
+（*ʾĔlīḥořèf* / אֱלִיחֹרֶף）（艾˘利¯豁咧夫）。这个名字的意思也许是“秋天的 **ʾÉl**（埃勒）”。**ʾÉl**（埃勒）是上帝的一个名字，*ḥořèf* 是寒冷的季节。
 
 ## 王的书记
 
-ʾĔlīḥořèf 和他的兄弟 [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]] 是 [[Shelomoh|Shəlomoh]] 的两位文士（*列王纪上* 4:3）。[[Dawid|Dāwid]] 只有一位。王国变大了，要写的东西大概也多了。
+ʾĔlīḥořèf（艾˘利¯豁咧夫）和他的兄弟 [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]]（阿˘希伊雅¯°）是 [[Shelomoh|Shəlomoh]]（舍罗摩°）的两位文士（*列王纪上* 4:3）。[[Dawid|Dāwid]]（达¯威德）只有一位。王国变大了，要写的东西大概也多了。
 
-他们是“[[Serayah-le-secretaire-de-Dawid|Shīshāʾ]] *的儿子*”。这很可能是 [[Dawid|Dāwid]] 的书记 [[Serayah-le-secretaire-de-Dawid|Səřāyāh]] 的另一个名字。这一节在他们旁边还写了 [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]]，他负责记录王的大事，在 [[Dawid|Dāwid]] 手下就已经供职了。
+他们是“[[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]（席¯沙¯′）*的儿子*”。这很可能是 [[Dawid|Dāwid]]（达¯威德）的书记 [[Serayah-le-secretaire-de-Dawid|Səřāyāh]]（瑟喇¯雅¯°）的另一个名字。这一节在他们旁边还写了 [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]]（耶荷¯沙¯法¯特），他负责记录王的大事，在 [[Dawid|Dāwid]]（达¯威德）手下就已经供职了。
 
 ## 另见
 
-家人：父亲 [[Serayah-le-secretaire-de-Dawid|Səřāyāh]]。
+家人：父亲 [[Serayah-le-secretaire-de-Dawid|Səřāyāh]]（瑟喇¯雅¯°）。
 
-兄弟：[[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]]。
+兄弟：[[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]]（阿˘希伊雅¯°）。
 
 ## 我们从哪里知道
 

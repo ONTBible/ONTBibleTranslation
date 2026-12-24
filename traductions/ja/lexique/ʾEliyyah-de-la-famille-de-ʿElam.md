@@ -1,4 +1,4 @@
-# ʾÉliyyāh、ʿÉlāmの一族の人
+# ʾÉliyyāh（エーリ゚ッヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人
 
 ## 発音
 
@@ -8,20 +8,20 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÉliyyāh* / אֵלִיָּה)は「Yāhは神だ」という意味です。Yāhは**YHWH**の短い形です。
+(*ʾÉliyyāh* / אֵלִיָּה)（エーリ゚ッヤー）は「Yāhは神だ」という意味です。Yāhは**YHWH**の短い形です。
 
-## nāvīʾと同じ名
+## nāvīʾ（ナーヴィーʾ）と同じ名
 
-何百年も前に、ʾÉliyyāhūという人が生きていました。同じ名の、長い形です。彼は**nāvīʾ**で、**YHWH**の言葉を運びました。谷川のほとりで、烏に養われました（*列王記上* 17:6）。こちらの[[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]]は、Bāvèlからの帰還の後に生きています。[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]の家族で、よその国の女性と結婚しました。その名は六番目、家族の行の最後にあります（*エズラ記* 10:26）。同じ名の**kohén**、[[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]]も、同じ調べにかかっています（*エズラ記* 10:21）。
+何百年も前に、ʾÉliyyāhū（エーリ゚ッヤーフー）という人が生きていました。同じ名の、長い形です。彼は**nāvīʾ**（ナーヴィーʾ）で、**YHWH**の言葉を運びました。谷川のほとりで、烏に養われました（*列王記上* 17:6）。こちらの[[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]]（エーリ゚ッヤー）は、Bāvèl（バーヴェㇽ゚）からの帰還の後に生きています。[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（ʿエーラ゚ーㇺ）の家族で、よその国の女性と結婚しました。その名は六番目、家族の行の最後にあります（*エズラ記* 10:26）。同じ名の**kohén**（コヘーン）、[[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]]（エーリ゚ッヤー）も、同じ調べにかかっています（*エズラ記* 10:21）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh、Yəřoḥāmの息子]]
-- [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh、Ḥāřimの一族のkohén]]
+- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh（エーリ゚ッヤー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
+- [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh（エーリ゚ッヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
 
 ## どうして分かるのか
 

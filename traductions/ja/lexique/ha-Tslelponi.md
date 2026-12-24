@@ -1,4 +1,4 @@
-# ha-Tslèlpōnī
+# ha-Tslèlpōnī（ハ＝ツレ゚ㇽ゚ポーニー）
 
 ## 発音
 
@@ -7,21 +7,21 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *ts*：「ツ」の最初の音。一息で出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ha-Tslèlpōnī* / הַצְלֶלְפּוֹנִי)。この名は小さな祈りのように見えます。「陰をつくってください、わたしのほうを向くあなたよ」。
+(*ha-Tslèlpōnī* / הַצְלֶלְפּוֹנִי)（ハ＝ツレ゚ㇽ゚ポーニー）。この名は小さな祈りのように見えます。「陰をつくってください、わたしのほうを向くあなたよ」。
 
 ## 忘れられなかった姉妹
 
-節は、[[Yehudah|Yəhūdāh]]の町[[ʿEtam|ʿÉtām]]にゆかりのある三人の兄弟を挙げます。[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]、[[Yishmaʾ|Yishmāʾ]]、[[Yidbash|Yidbāsh]]です。それからこう書き足します。「*そして彼らの姉妹の**shém**はha-Tslèlpōnīであった*」（*歴代誌上* 4:3）。
+節は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の町[[ʿEtam|ʿÉtām]]（ʿエーターㇺ）にゆかりのある三人の兄弟を挙げます。[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）、[[Yishmaʾ|Yishmāʾ]]（イィㇱマーʾ）、[[Yidbash|Yidbāsh]]（イィㇳ゙バーㇱ）です。それからこう書き足します。「*そして彼らの姉妹の**shém**（シェーㇺ）はha-Tslèlpōnī（ハ＝ツレ゚ㇽ゚ポーニー）であった*」（*歴代誌上* 4:3）。
 
 こうした一覧に、女はめったに出てきません。出てくるときも、たいていは母として、妻としてです。彼女は、夫も子もなしに名を挙げられています。その理由を本文は語っていません。
 
 ## あわせて読む
 
-家：父[[Ḥur-de-Yehudah|Ḥūř]]。
+家：父[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）。
 
-兄弟：[[ʾUri-fils-de-Ḥur|ʾŪřī]]、[[Shoval-fils-de-Ḥur|Shōvāl]]、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]、[[Ḥaref|Ḥāřéf]]、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]、[[Yishmaʾ|Yishmāʾ]]、[[Yidbash|Yidbāsh]]、[[Penuʾel-pere-de-Gedor|Pənūʾél]]、[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]。
+兄弟：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（ウーリー）、[[Shoval-fils-de-Ḥur|Shōvāl]]（ショーヴァーㇽ゚）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（サㇽ゚マーʾ）、[[Ḥaref|Ḥāřéf]]（ʿハーレーㇷ）、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）、[[Yishmaʾ|Yishmāʾ]]（イィㇱマーʾ）、[[Yidbash|Yidbāsh]]（イィㇳ゙バーㇱ）、[[Penuʾel-pere-de-Gedor|Pənūʾél]]（ペ˘ヌーエーㇽ゚）、[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（ʿエーゼㇽ）。
 
 ## どうして分かるのか
 

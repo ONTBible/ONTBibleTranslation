@@ -1,4 +1,4 @@
-# Shəmaʿyāhū、Yəhōshāfātに遣わされたLéwī
+# Shəmaʿyāhū（シェ˘マʿァヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）
 
 ## 発音
 
@@ -10,24 +10,24 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ)は「Yāhūは聞いた」という意味で、聞く、を言う*shāmaʿ*から来ています。*Yāhū*は**YHWH**の短い形です。
+(*Shəmaʿyāhū* / שְׁמַעְיָהוּ)（シェ˘マʿァヤーフー）は「Yāhūは聞いた」という意味で、聞く、を言う*shāmaʿ*から来ています。*Yāhū*は**YHWH**の短い形です。
 
 ## 町から町へ教える
 
-[[Yehoshafat|Yəhōshāfāt]]は、三年前から[[Yehudah|Yəhūdāh]]の**mèlèkh**です。自分の町々で教えるために、十六人を送ります。五人の**sāřīm**、つまり長たち、それから九人の[[Lewi|Ləwiyyim]]と、聖所で仕える二人の**kohănīm**です。Shəmaʿyāhūは、九人の[[Lewi|Ləwiyyim]]の最初の人です（*歴代誌下* 17:8）。
+[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）は、三年前から[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の**mèlèkh**（メレ゚ッㇸ）です。自分の町々で教えるために、十六人を送ります。五人の**sāřīm**（サーリーㇺ）、つまり長たち、それから九人の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）と、聖所で仕える二人の**kohănīm**（コハ˘ニーㇺ）です。Shəmaʿyāhū（シェ˘マʿァヤーフー）は、九人の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の最初の人です（*歴代誌下* 17:8）。
 
-彼らは手ぶらで着くのではありません。「***YHWH**のtōřāhの書*」（*歴代誌下* 17:9）、書き記されたその教えを携えています。すべての町をめぐり、民に教えます。
+彼らは手ぶらで着くのではありません。「***YHWH**のtōřāh（トーラー）の書*」（*歴代誌下* 17:9）、書き記されたその教えを携えています。すべての町をめぐり、民に教えます。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū、kohănīmの町々で分け与える人]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū、Kōnanyāhūの兄弟]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū、ʾŪřiyyāhūの父]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū、Dəlāyāhūの父]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū（シェ˘マʿァヤーフー）、kohănīm（コハ˘ニーㇺ）の町々で分け与える人]]
+- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Kōnanyāhū（コーナンヤーフー）の兄弟]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、ʾŪřiyyāhū（ウーリッヤーフー）の父]]
+- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Dəlāyāhū（デ˘ラ゚ーヤーフー）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# ʾÉhūd 家族的 ʿUzzāʾ
+# ʾÉhūd（埃胡¯德）家族的 ʿUzzāʾ（伍兹扎¯′）
 
 ## 读音
 
@@ -9,28 +9,28 @@
 - *ʾ*：写出来，但在这里不发音。
 - *zz*：在这个字母上停留片刻；z 是浊音，像英语 zoo 的 z。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿUzzāʾ* / עֻזָּא）。这个名字来自 *ʿoz*，“力量”。
+（*ʿUzzāʾ* / עֻזָּא）（伍兹扎¯′）。这个名字来自 *ʿoz*，“力量”。
 
 ## 搬走以后才出生的？
 
-[[Geraʾ-fils-d-ʾEhud|Géřāʾ]] 的家族刚从 [[Gevaʿ|Gèvaʿ]] 被带到 [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]]。紧接着就读到：“*他生了 ʿUzzāʾ 和 [[ʾAḥiḥud|ʾĂḥīḥud]]*”（*历代志上* 8:7）。从语句的先后看，这两个男孩像是在新的城里出生的。文本没有明说。他们的父亲是 [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] 还是 [[ʾEḥud|ʾÉḥūd]]，文本也没有说。
+[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（盖喇¯′）的家族刚从 [[Gevaʿ|Gèvaʿ]]（革瓦鄂）被带到 [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]]（玛¯纳¯海思）。紧接着就读到：“*他生了 ʿUzzāʾ（伍兹扎¯′）和 [[ʾAḥiḥud|ʾĂḥīḥud]]*（阿˘希¯户德）”（*历代志上* 8:7）。从语句的先后看，这两个男孩像是在新的城里出生的。文本没有明说。他们的父亲是 [[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（盖喇¯′）还是 [[ʾEḥud|ʾÉḥūd]]（埃户¯德），文本也没有说。
 
-另一个 [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]]，在 [[Dawid|Dāwid]] 的时代赶着运 **ʾĔlohīm** 约柜的车（*撒母耳记下* 6:3）。
+另一个 [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]]（伍兹扎¯′），在 [[Dawid|Dāwid]]（达¯威德）的时代赶着运 **ʾĔlohīm**（艾˘罗熙¯姆）约柜的车（*撒母耳记下* 6:3）。
 
 ## 另见
 
-家人：[[ʾEḥud|ʾÉḥūd]]，也许是他的父亲。
+家人：[[ʾEḥud|ʾÉḥūd]]（埃户¯德），也许是他的父亲。
 
-兄弟：[[Naʿaman-fils-d-ʾEhud|Naʿămān]]、[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]]、[[Geraʾ-fils-d-ʾEhud|Géřāʾ]] 和 [[ʾAḥiḥud|ʾĂḥīḥud]]。
+兄弟：[[Naʿaman-fils-d-ʾEhud|Naʿămān]]（纳亚˘玛¯恩）、[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]]（阿˘希伊雅¯°）、[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（盖喇¯′）和 [[ʾAḥiḥud|ʾĂḥīḥud]]（阿˘希¯户德）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ，圣殿仆役的祖先]]
-- [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ，ʾĂvīnādāv 的儿子]]
+- [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ（伍兹扎¯′），圣殿仆役的祖先]]
+- [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ（伍兹扎¯′），ʾĂvīnādāv（阿˘维¯纳¯达¯弗）的儿子]]
 
 ## 我们从哪里知道
 

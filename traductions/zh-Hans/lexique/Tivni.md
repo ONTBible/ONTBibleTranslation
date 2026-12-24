@@ -1,4 +1,4 @@
-# Tivnī
+# Tivnī（提弗尼¯）
 
 ## 读音
 
@@ -6,19 +6,19 @@
 
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Tivnī* / תִּבְנִי）。这个名字和 *tèvèn*，麦秸，很像。
+（*Tivnī* / תִּבְנִי）（提弗尼¯）。这个名字和 *tèvèn*，麦秸，很像。
 
 ## 百姓的一半
 
-[[Zimri-melekh-pendant-sept-jours|Zimřī]] 死在王宫的大火里。军队已经选了 [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]。可是 [[Yisraʾel|Yisřāʾél]] 分成了两半：“*百姓的一半跟从 [[Ginat|Gīnath]] 的儿子 Tivnī，要立他作王*”（*列王纪上* 16:21）。
+[[Zimri-melekh-pendant-sept-jours|Zimřī]]（济姆哩¯）死在王宫的大火里。军队已经选了 [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（俄姆哩¯）。可是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）分成了两半：“*百姓的一半跟从 [[Ginat|Gīnath]]（吉¯纳思）的儿子 Tivnī（提弗尼¯），要立他作王*”（*列王纪上* 16:21）。
 
-最后，[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] 这一派占了上风。“*Tivnī 死了，[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] 就作了王*”（*列王纪上* 16:22）。他是怎么死的，文本没有说。文本也没有把他算在 **məlākhīm** 里。
+最后，[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（俄姆哩¯）这一派占了上风。“*Tivnī（提弗尼¯）死了，[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（俄姆哩¯）就作了王*”（*列王纪上* 16:22）。他是怎么死的，文本没有说。文本也没有把他算在 **məlākhīm**（默拉¯辉¯姆）里。
 
 ## 另见
 
-家人：父亲 [[Ginat|Gīnath]]。
+家人：父亲 [[Ginat|Gīnath]]（吉¯纳思）。
 
 ## 我们从哪里知道
 

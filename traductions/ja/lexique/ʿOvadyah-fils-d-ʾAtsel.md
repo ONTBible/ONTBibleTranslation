@@ -1,4 +1,4 @@
-# ʿOvadyāh、ʾĀtsélの息子
+# ʿOvadyāh（ʿオヴァㇳ゙ヤー）、ʾĀtsél（アーツェーㇽ゚）の息子
 
 ## 発音
 
@@ -8,34 +8,34 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿOvadyāh* / עֹבַדְיָה)。この名は「*Yāh*に仕える者」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʿOvadyāh* / עֹבַדְיָה)（ʿオヴァㇳ゙ヤー）。この名は「*Yāh*に仕える者」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 五番目の息子
 
-ʿOvadyāhは、[[ʾAtsel|ʾĀtsél]]の六人の息子の中で、[[Sheʿaryah|Shəʿařyāh]]と[[Ḥanan-fils-d-ʾAtsel|Ḥānān]]の間に名が挙がります（*歴代誌上* 8:38と9:44）。王[[Shaʾul-fils-de-Qish|Shāʾūl]]の家の人です。
+ʿOvadyāh（ʿオヴァㇳ゙ヤー）は、[[ʾAtsel|ʾĀtsél]]（アーツェーㇽ゚）の六人の息子の中で、[[Sheʿaryah|Shəʿařyāh]]（シェ˘ʿアㇽヤー）と[[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（ʿハーナーン）の間に名が挙がります（*歴代誌上* 8:38と9:44）。王[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）の家の人です。
 
-この名を持つ人は、たくさんいます。聖書の短い書の一つ、神の言葉を伝える人、[[ʿOvadyah|nāvīʾのʿOvadyāh]]の書も、この名を持っています（*オバデヤ書* 1:1）。同じ人ではありません。
+この名を持つ人は、たくさんいます。聖書の短い書の一つ、神の言葉を伝える人、[[ʿOvadyah|nāvīʾ（ナーヴィーʾ）のʿOvadyāh（ʿオヴァㇳ゙ヤー）]]の書も、この名を持っています（*オバデヤ書* 1:1）。同じ人ではありません。
 
 ## あわせて読む
 
-家：父[[ʾAtsel|ʾĀtsél]]。
+家：父[[ʾAtsel|ʾĀtsél]]（アーツェーㇽ゚）。
 
-兄弟：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]、[[Bokhru|Bokhřū]]、[[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]]、[[Sheʿaryah|Shəʿařyāh]]、[[Ḥanan-fils-d-ʾAtsel|Ḥānān]]。
+兄弟：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]（ʿアㇲ゙リーʿカーㇺ）、[[Bokhru|Bokhřū]]（ボッㇹルー）、[[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）、[[Sheʿaryah|Shəʿařyāh]]（シェ˘ʿアㇽヤー）、[[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（ʿハーナーン）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh、Yəhōshāfātの時代の長]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh、Zəřubbāvèlの子孫]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh、Gādの長たちの二番目]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh、Shəmaʿyāhの息子]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh、Yizřaḥyāhの息子]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh、Yəḥīʾélの息子]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh、誓約に印を押したkohén]]
-- [[ʿOvadyah|ʿOvadyāh、nāvīʾ]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Gād（ガーㇳ゙）の長たちの二番目]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）の息子]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、誓約に印を押したkohén（コヘーン）]]
+- [[ʿOvadyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、nāvīʾ（ナーヴィーʾ）]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# ʿÉfāh，Yohday 的儿子
+# ʿÉfāh（蔼法¯°），Yohday（约贺达伊）的儿子
 
 ## 读音
 
@@ -7,28 +7,28 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿÉfāh* / עֵיפָה）。这个名字的意思是“昏暗”。
+（*ʿÉfāh* / עֵיפָה）（蔼法¯°）。这个名字的意思是“昏暗”。
 
 ## 同一个名字，就在下一节
 
-[[Yohday]] 有六个儿子，ʿÉfāh 是第五个（*历代志上* 2:47）。就在前面，书里刚讲到一个叫 [[ʿEfah-concubine-de-Kalev|ʿÉfāh]] 的女人，Kālév 的妾。这孩子是跟着她起的名吗？文本没有把两人连起来。
+[[Yohday]]（约贺达伊）有六个儿子，ʿÉfāh（蔼法¯°）是第五个（*历代志上* 2:47）。就在前面，书里刚讲到一个叫 [[ʿEfah-concubine-de-Kalev|ʿÉfāh]]（蔼法¯°）的女人，Kālév（卡¯莱弗）的妾。这孩子是跟着她起的名吗？文本没有把两人连起来。
 
-第三个 [[ʿEfah-fils-de-Midyan|ʿÉfāh]] 要早得多。他是 ʾAvřāhām 的孙子，Midyān 的儿子。他的名字后来成了一个荒漠部落的名字，那个部落以骆驼出名（*以赛亚书* 60:6）。
+第三个 [[ʿEfah-fils-de-Midyan|ʿÉfāh]]（蔼法¯°）要早得多。他是 ʾAvřāhām（阿弗喇¯哈¯姆）的孙子，Midyān（米德雅¯恩）的儿子。他的名字后来成了一个荒漠部落的名字，那个部落以骆驼出名（*以赛亚书* 60:6）。
 
 ## 另见
 
-家人：[[Yohday]]，也许还有 [[Kalev-fils-de-Ḥetsron|Kālév]]。
+家人：[[Yohday]]（约贺达伊），也许还有 [[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）。
 
-兄弟：[[Regem|Řègèm]]、[[Yotam-fils-de-Yohday|Yōthām]]、[[Geshan|Géshān]]、[[Pelet-fils-de-Yohday|Pèlèt]] 和 [[Shaʿaf-fils-de-Yohday|Shaʿaf]]。
+兄弟：[[Regem|Řègèm]]（咧革姆）、[[Yotam-fils-de-Yohday|Yōthām]]（约¯撒¯姆）、[[Geshan|Géshān]]（盖沙¯恩）、[[Pelet-fils-de-Yohday|Pèlèt]]（派列特）和 [[Shaʿaf-fils-de-Yohday|Shaʿaf]]（沙亚夫）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[ʿEfah-concubine-de-Kalev|ʿÉfāh，Kālév 的妾]]
-- [[ʿEfah-fils-de-Midyan|ʿÉfāh，Midyān 的儿子]]
+- [[ʿEfah-concubine-de-Kalev|ʿÉfāh（蔼法¯°），Kālév（卡¯莱弗）的妾]]
+- [[ʿEfah-fils-de-Midyan|ʿÉfāh（蔼法¯°），Midyān（米德雅¯恩）的儿子]]
 
 ## 我们从哪里知道
 

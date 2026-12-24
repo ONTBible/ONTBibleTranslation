@@ -1,4 +1,4 @@
-# Shovī
+# Shovī（硕维¯）
 
 ## 读音
 
@@ -7,19 +7,19 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shovī* / שֹׁבִי）。不能确定这个名字是什么意思。
+（*Shovī* / שֹׁבִי）（硕维¯）。不能确定这个名字是什么意思。
 
-## 从 ʿAmmōn 来的帮助
+## 从 ʿAmmōn（亚姆摩¯恩）来的帮助
 
-[[Dawid|Dāwid]] 被儿子赶出来，到了 [[Maḥanayim|Maḥănayim]]，跟着他的人都累坏了。有几个人来帮助他，第一个写到的就是 [[Naḥash-pere-de-Shovi|Nāḥāsh]] 的儿子 Shovī。他和 [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]、[[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] 一起，送来了床铺、器皿和吃的东西（*撒母耳记下* 17:27）。
+[[Dawid|Dāwid]]（达¯威德）被儿子赶出来，到了 [[Maḥanayim|Maḥănayim]]（玛海˘纳易姆），跟着他的人都累坏了。有几个人来帮助他，第一个写到的就是 [[Naḥash-pere-de-Shovi|Nāḥāsh]]（纳¯海¯什）的儿子 Shovī（硕维¯）。他和 [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]（玛¯辉¯尔）、[[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]]（巴尔济勒拉伊）一起，送来了床铺、器皿和吃的东西（*撒母耳记下* 17:27）。
 
-这件事叫人意外，因为他是从 [[ʿAmmon|ʿAmmōn]] 的都城 [[Rabbah|Řabbāh]] 来的。那城的一个王，[[Ḥanun-fils-de-Naḥash|Ḥānūn]]，曾经羞辱 [[Dawid|Dāwid]] 的使者，后来就打起仗来。那个 [[Ḥanun-fils-de-Naḥash|Ḥānūn]] 也是“[[Naḥash-pere-de-Ḥanun|Nāḥāsh]] *的儿子*”（*撒母耳记下* 10:2）。Shovī 也许是他的兄弟。文本没有这样说。
+这件事叫人意外，因为他是从 [[ʿAmmon|ʿAmmōn]]（亚姆摩¯恩）的都城 [[Rabbah|Řabbāh]]（喇卜巴¯°）来的。那城的一个王，[[Ḥanun-fils-de-Naḥash|Ḥānūn]]（海¯努¯恩），曾经羞辱 [[Dawid|Dāwid]]（达¯威德）的使者，后来就打起仗来。那个 [[Ḥanun-fils-de-Naḥash|Ḥānūn]]（海¯努¯恩）也是“[[Naḥash-pere-de-Ḥanun|Nāḥāsh]]（纳¯海¯什）*的儿子*”（*撒母耳记下* 10:2）。Shovī（硕维¯）也许是他的兄弟。文本没有这样说。
 
 ## 另见
 
-家人：父亲 [[Naḥash-pere-de-Shovi|Nāḥāsh]]。
+家人：父亲 [[Naḥash-pere-de-Shovi|Nāḥāsh]]（纳¯海¯什）。
 
 ## 我们从哪里知道
 

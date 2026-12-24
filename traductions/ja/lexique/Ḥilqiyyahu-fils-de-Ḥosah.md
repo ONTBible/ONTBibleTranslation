@@ -1,4 +1,4 @@
-# Ḥilqiyyāhū、Ḥosāhの息子
+# Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）、Ḥosāh（ʿホサー）の息子
 
 ## 発音
 
@@ -10,27 +10,27 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥilqiyyāhū* / חִלְקִיָּהוּ)は「わたしの分はYāhū」という意味です。*Yāhū*は**YHWH**の短い形です。
+(*Ḥilqiyyāhū* / חִלְקִיָּהוּ)（ʿヒㇽ゚ʿキッヤーフー）は「わたしの分はYāhū」という意味です。*Yāhū*は**YHWH**の短い形です。
 
-## Shimřīの後ろの、二番目
+## Shimřī（シㇺリー）の後ろの、二番目
 
-Ḥilqiyyāhūは、[[Ḥosah|Ḥosāh]]の二番目の息子です（*歴代誌上* 26:11）。兄弟の[[Shimri-fils-de-Ḥosah|Shimřī]]が彼より先に立ちます。父がそう決めたからです。この家は十三人です。門番の一族の中でいちばん小さく、西側を守ります（*歴代誌上* 26:16）。同じ名の、もっと知られた人たちがほかにいます。たとえば何世紀も後に律法の書を見つける、**kohănīm**の長です（*列王記下* 22:8）。
+Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）は、[[Ḥosah|Ḥosāh]]（ʿホサー）の二番目の息子です（*歴代誌上* 26:11）。兄弟の[[Shimri-fils-de-Ḥosah|Shimřī]]（シㇺリー）が彼より先に立ちます。父がそう決めたからです。この家は十三人です。門番の一族の中でいちばん小さく、西側を守ります（*歴代誌上* 26:16）。同じ名の、もっと知られた人たちがほかにいます。たとえば何世紀も後に律法の書を見つける、**kohănīm**（コハ˘ニーㇺ）の長です（*列王記下* 22:8）。
 
 ## あわせて読む
 
-家：父[[Ḥosah|Ḥosāh]]。
+家：父[[Ḥosah|Ḥosāh]]（ʿホサー）。
 
-兄弟：[[Shimri-fils-de-Ḥosah|Shimřī]]、[[Tevalyahu|Təvalyāhū]]、[[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]]。
+兄弟：[[Shimri-fils-de-Ḥosah|Shimřī]]（シㇺリー）、[[Tevalyahu|Təvalyāhū]]（テ˘ヴァㇽ゚ヤーフー）、[[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū、Shallūmの息子]]
-- [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū、ʾÈlyāqīmの父]]
-- [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū、Yiřməyāhūの父]]
+- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）、Shallūm（シャッル゚ーㇺ）の息子]]
+- [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）、ʾÈlyāqīm（エㇽ゚ヤーʿキーㇺ）の父]]
+- [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）、Yiřməyāhū（イィㇽメ˘ヤーフー）の父]]
 
 ## どうして分かるのか
 

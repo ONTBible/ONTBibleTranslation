@@ -1,4 +1,4 @@
-# Yəřīmōth、Mūshīの息子
+# Yəřīmōth（イェ˘リーモーㇲ゚）、Mūshī（ムーシー）の息子
 
 ## 発音
 
@@ -8,30 +8,30 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəřīmōth* / יְרִימוֹת)：この名の意味は分かっていません。
+(*Yəřīmōth* / יְרִימוֹת)（イェ˘リーモーㇲ゚）：この名の意味は分かっていません。
 
 ## 三人のうちの三番目
 
-[[Mushi|Mūshī]]は[[Lewi-fils-de-Yaʿaqov|Léwī]]の孫です。息子が三人いて、本文はわざわざ数を言います。「[[Maḥli-fils-de-Mushi|Maḥlī]]*、[[ʿEder-fils-de-Mushi|ʿÉdèř]]、Yəřémōth、三人*」（*歴代誌上* 23:23）。Yəřémōthは、同じ名の別の書き方です。その子孫は、聖所で仕える家々になります。[[Dawid|Dāwid]]は年をとると、二十歳以上の者を一人ずつ数えさせます。Yəřīmōthの名は次の章にも、務めの組をくじで決める直前に、もう一度出てきます（*歴代誌上* 24:30）。
+[[Mushi|Mūshī]]（ムーシー）は[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）の孫です。息子が三人いて、本文はわざわざ数を言います。「[[Maḥli-fils-de-Mushi|Maḥlī]]（マʿㇵリ゚ー）*、[[ʿEder-fils-de-Mushi|ʿÉdèř]]（ʿエーデㇽ）、Yəřémōth（イェ˘レーモーㇲ゚）、三人*」（*歴代誌上* 23:23）。Yəřémōth（イェ˘レーモーㇲ゚）は、同じ名の別の書き方です。その子孫は、聖所で仕える家々になります。[[Dawid|Dāwid]]（ダーウィㇳ゙）は年をとると、二十歳以上の者を一人ずつ数えさせます。Yəřīmōth（イェ˘リーモーㇲ゚）の名は次の章にも、務めの組をくじで決める直前に、もう一度出てきます（*歴代誌上* 24:30）。
 
 ## あわせて読む
 
-家：父[[Mushi|Mūshī]]。
+家：父[[Mushi|Mūshī]]（ムーシー）。
 
-兄弟：[[Maḥli-fils-de-Mushi|Maḥlī]]、[[ʿEder-fils-de-Mushi|ʿÉdèř]]。
+兄弟：[[Maḥli-fils-de-Mushi|Maḥlī]]（マʿㇵリ゚ー）、[[ʿEder-fils-de-Mushi|ʿÉdèř]]（ʿエーデㇽ）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Yerimot-archer-de-Binyamin|Yəřīmōth、Binyāminの弓の射手]]
-- [[Yerimot-fils-de-Belaʿ|Yəřīmōth、Bèlaʿの息子]]
-- [[Yerimot-fils-de-Dawid|Yəřīmōth、Dāwidの息子]]
-- [[Yerimot-fils-de-Heman|Yəřīmōth、Hémānの息子]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth、ʿAzřīʾélの息子]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth、Ḥizqiyyāhūの時代の監督]]
+- [[Yerimot-archer-de-Binyamin|Yəřīmōth（イェ˘リーモーㇲ゚）、Binyāmin（ビンヤーミン）の弓の射手]]
+- [[Yerimot-fils-de-Belaʿ|Yəřīmōth（イェ˘リーモーㇲ゚）、Bèlaʿ（ベラ゚ʿァ）の息子]]
+- [[Yerimot-fils-de-Dawid|Yəřīmōth（イェ˘リーモーㇲ゚）、Dāwid（ダーウィㇳ゙）の息子]]
+- [[Yerimot-fils-de-Heman|Yəřīmōth（イェ˘リーモーㇲ゚）、Hémān（ヘーマーン）の息子]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth（イェ˘リーモーㇲ゚）、ʿAzřīʾél（ʿアㇲ゙リーエーㇽ゚）の息子]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth（イェ˘リーモーㇲ゚）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 

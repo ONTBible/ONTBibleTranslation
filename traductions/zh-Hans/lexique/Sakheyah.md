@@ -1,4 +1,4 @@
-# Sākhəyāh
+# Sākhəyāh（萨¯活雅¯°）
 
 ## 读音
 
@@ -8,19 +8,19 @@
 - *khe*：里面的 *e* 非常短，几乎吞掉了。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Sākhəyāh* / שָׂכְיָה）。我们不知道这个名字是什么意思。它在圣经里只写过一次。
+（*Sākhəyāh* / שָׂכְיָה）（萨¯活雅¯°）。我们不知道这个名字是什么意思。它在圣经里只写过一次。
 
 ## 在两兄弟之间
 
-Sākhəyāh 的名字排在 [[Yeʿuts|Yəʿūts]] 和 [[Mirmah|Miřmāh]] 之间（*历代志上* 8:10）。他们的父亲属于 [[Binyamin|Binyāmin]] 支派，在 [[Moʾav|Mōʾāv]] 的乡间安了家。儿子们就在那里长大，离自己支派的城很远。名单仍然把他们算在 [[Binyamin|Binyāmin]] 里：父亲住在哪里都一样，一家人跟着父亲算。
+Sākhəyāh（萨¯活雅¯°）的名字排在 [[Yeʿuts|Yəʿūts]]（耶伍¯茨）和 [[Mirmah|Miřmāh]]（米尔玛¯°）之间（*历代志上* 8:10）。他们的父亲属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派，在 [[Moʾav|Mōʾāv]]（摩¯阿¯弗）的乡间安了家。儿子们就在那里长大，离自己支派的城很远。名单仍然把他们算在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）里：父亲住在哪里都一样，一家人跟着父亲算。
 
 ## 另见
 
-父母：父亲 [[Shaḥarayim|Shaḥăřayim]]，母亲 [[Ḥodesh|Ḥodèsh]]。
+父母：父亲 [[Shaḥarayim|Shaḥăřayim]]（沙海˘喇易姆），母亲 [[Ḥodesh|Ḥodèsh]]（豁戴什）。
 
-兄弟：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]、[[Tsivyaʾ|Tsivyāʾ]]、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]、[[Malkam|Malkām]]、[[Yeʿuts|Yəʿūts]]、[[Mirmah|Miřmāh]]、[[ʾAvituv|ʾĂvītūv]] 和 [[ʾElpaʿal|ʾÈlpaʿal]]。
+兄弟：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]（约¯瓦¯弗）、[[Tsivyaʾ|Tsivyāʾ]]（齐弗雅¯′）、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]（梅沙¯′）、[[Malkam|Malkām]]（玛勒卡¯姆）、[[Yeʿuts|Yəʿūts]]（耶伍¯茨）、[[Mirmah|Miřmāh]]（米尔玛¯°）、[[ʾAvituv|ʾĂvītūv]]（阿˘维¯图¯弗）和 [[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）。
 
 ## 我们从哪里知道
 

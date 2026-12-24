@@ -1,4 +1,4 @@
-# Pəthaḥyāh，第十九班的 kohén
+# Pəthaḥyāh（珀撒合雅¯°），第十九班的 kohén（科亥恩）
 
 ## 读音
 
@@ -9,21 +9,21 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Pəthaḥyāh* / פְּתַחְיָה）的意思是“Yāh 打开了”。Yāh 是 **YHWH** 的简短形式。
+（*Pəthaḥyāh* / פְּתַחְיָה）（珀撒合雅¯°）的意思是“Yāh 打开了”。Yāh 是 **YHWH** 的简短形式。
 
 ## 第十九班
 
-给 **kohănīm** 抽签，快要抽完了。Pəthaḥyāh 的名字是第十九个抽出来的（*历代志上* 24:16）。名字排在后面，差事并不因此有什么不同：轮到自己的班次，每一组就进 **YHWH** 的殿，守的也是同一套规矩，是从 [[ʾAharon|ʾAhăřon]] 那里领受的（*历代志上* 24:19）。流放以后，有一个 [[Petaḥyah-Lewi-marie-à-une-etrangere|Léwī 族的人]]也叫这个名字（*以斯拉记* 10:23）。他不是 **kohén**。
+给 **kohănīm**（科哈˘尼¯姆）抽签，快要抽完了。Pəthaḥyāh（珀撒合雅¯°）的名字是第十九个抽出来的（*历代志上* 24:16）。名字排在后面，差事并不因此有什么不同：轮到自己的班次，每一组就进 **YHWH** 的殿，守的也是同一套规矩，是从 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）那里领受的（*历代志上* 24:19）。流放以后，有一个 [[Petaḥyah-Lewi-marie-à-une-etrangere|Léwī（莱威¯）族的人]]也叫这个名字（*以斯拉记* 10:23）。他不是 **kohén**（科亥恩）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh，娶了外族女人的 Léwī]]
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh，呼吁众人称颂的 Léwī]]
-- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh，Məshézavʾél 的儿子]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh（珀撒合雅¯°），娶了外族女人的 Léwī（莱威¯）]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh（珀撒合雅¯°），呼吁众人称颂的 Léwī（莱威¯）]]
+- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh（珀撒合雅¯°），Məshézavʾél（默谢扎弗埃勒）的儿子]]
 
 ## 我们从哪里知道
 

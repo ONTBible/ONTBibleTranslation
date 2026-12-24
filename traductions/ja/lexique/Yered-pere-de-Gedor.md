@@ -1,4 +1,4 @@
-# Yèřèd、Gədōřの父
+# Yèřèd（イェレㇳ゙）、Gədōř（ゲ˘ドーㇽ）の父
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *d*：語の終わりでも聞こえます。「ド」のように母音をつけず、*d*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yèřèd* / יֶרֶד)。この名は動詞*yāřad*、下る、から来ています。
+(*Yèřèd* / יֶרֶד)（イェレㇳ゙）。この名は動詞*yāřad*、下る、から来ています。
 
 ## 一つの町、二人の始祖
 
-Yèřèdは[[Yehudiyyah|あのYəhudiyyāh]]の長子です。「[[Gedor-ville-de-Yehudah|Gədōř]]*の父*」と呼ばれています（*歴代誌上* 4:18）。[[Gedor-ville-de-Yehudah|Gədōř]]は山地の町です（*ヨシュア記* 15:58）。ところが、数行前では、「[[Gedor-ville-de-Yehudah|Gədōř]]*の父*」は別の人、[[Penuʾel-pere-de-Gedor|Pənūʾél]]でした（*歴代誌上* 4:4）。二つの家が同じ所に住みついたのかもしれません。町が二つあったのかもしれません。
+Yèřèd（イェレㇳ゙）は[[Yehudiyyah|あのYəhudiyyāh（イェ˘フディッヤー）]]の長子です。「[[Gedor-ville-de-Yehudah|Gədōř]]（ゲ˘ドーㇽ）*の父*」と呼ばれています（*歴代誌上* 4:18）。[[Gedor-ville-de-Yehudah|Gədōř]]（ゲ˘ドーㇽ）は山地の町です（*ヨシュア記* 15:58）。ところが、数行前では、「[[Gedor-ville-de-Yehudah|Gədōř]]（ゲ˘ドーㇽ）*の父*」は別の人、[[Penuʾel-pere-de-Gedor|Pənūʾél]]（ペ˘ヌーエーㇽ゚）でした（*歴代誌上* 4:4）。二つの家が同じ所に住みついたのかもしれません。町が二つあったのかもしれません。
 
-[[Yered|もう一人のYèřèd]]は、大水の前に生きた人です。[[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]の父です（*創世記* 5:18）。
+[[Yered|もう一人のYèřèd（イェレㇳ゙）]]は、大水の前に生きた人です。[[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]（ʿハ˘ノーッㇹ）の父です（*創世記* 5:18）。
 
 ## あわせて読む
 
-両親：父[[Mered|Mèřèd]]、母[[Yehudiyyah|Yəhudiyyāh]]。
+両親：父[[Mered|Mèřèd]]（メレㇳ゙）、母[[Yehudiyyah|Yəhudiyyāh]]（イェ˘フディッヤー）。
 
-兄弟姉妹：[[Ḥever-pere-de-Sokho|Ḥèvèř]]、[[Yequtiʾel|Yəqūthīʾél]]、[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]、[[Shammay-fils-de-Mered|Shammay]]、[[Yishbaḥ]]。
+兄弟姉妹：[[Ḥever-pere-de-Sokho|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yequtiʾel|Yəqūthīʾél]]（イェ˘ʿクース゚ィーエーㇽ゚）、[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（ミㇽヤーㇺ）、[[Shammay-fils-de-Mered|Shammay]]（シャㇺマィ）、[[Yishbaḥ]]（イィㇱバʿㇵ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Yered|Yèřèd、Mahălalʾélの息子]]
+- [[Yered|Yèřèd（イェレㇳ゙）、Mahălalʾél（マハ˘ラ゚ㇽ゚エーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

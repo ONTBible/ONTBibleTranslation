@@ -1,4 +1,4 @@
-# Mīshāʾél、ʿUzzīʾélの息子
+# Mīshāʾél（ミーシャーエーㇽ゚）、ʿUzzīʾél（ʿウッズィーエーㇽ゚）の息子
 
 ## 発音
 
@@ -7,28 +7,28 @@
 - *sh*：「シャ」の最初の音です。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mīshāʾél* / מִישָׁאֵל)。この名は「**ʾÉl**がそうであるものに、誰がなれるか」という問いです。
+(*Mīshāʾél* / מִישָׁאֵל)（ミーシャーエーㇽ゚）。この名は「**ʾÉl**（エーㇽ゚）がそうであるものに、誰がなれるか」という問いです。
 
 ## 死んだ者を外へ運ぶ
 
-Mīshāʾélは、[[ʾAharon|ʾAhăřon]]と[[Mosheh|Moshèh]]のいとこです。[[ʾAharon|ʾAhăřon]]の二人の息子、[[Nadav|Nādāv]]と[[ʾAvihuʾ|ʾĂvīhūʾ]]が、**YHWH**の前で、火に打たれて死んだばかりです。
+Mīshāʾél（ミーシャーエーㇽ゚）は、[[ʾAharon|ʾAhăřon]]（アハ˘ロン）と[[Mosheh|Moshèh]]（モシェ）のいとこです。[[ʾAharon|ʾAhăřon]]（アハ˘ロン）の二人の息子、[[Nadav|Nādāv]]（ナーダーヴ）と[[ʾAvihuʾ|ʾĂvīhūʾ]]（ア˘ヴィーフーʾ）が、**YHWH**の前で、火に打たれて死んだばかりです。
 
-[[Mosheh|Moshèh]]は、Mīshāʾélとその兄弟[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]を呼びます。「*近寄って、あなたたちの兄弟を聖所から遠く、宿営の外へ運びなさい*」（*レビ記* 10:4）。二人は近寄り、長衣を着たままの彼らを運び出します。[[ʾAharon|ʾAhăřon]]とほかの二人の息子のほうは、天幕から出ることを許されません。
+[[Mosheh|Moshèh]]（モシェ）は、Mīshāʾél（ミーシャーエーㇽ゚）とその兄弟[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]（エㇽ゚ツァーファーン）を呼びます。「*近寄って、あなたたちの兄弟を聖所から遠く、宿営の外へ運びなさい*」（*レビ記* 10:4）。二人は近寄り、長衣を着たままの彼らを運び出します。[[ʾAharon|ʾAhăřon]]（アハ˘ロン）とほかの二人の息子のほうは、天幕から出ることを許されません。
 
 ## あわせて読む
 
-家：父[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]。
+家：父[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）。
 
-兄弟：[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]、[[Sitri|Sithřī]]、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]、[[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]。
+兄弟：[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）、[[Sitri|Sithřī]]（スィㇲ゚リー）、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）、[[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]（イィッシッヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél、Dāniyyéʾlの仲間]]
-- [[Mishaʾel-debout-à-gauche-de-ʿEzraʾ|Mīshāʾél、ʿÈzřāʾの左に立つ人]]
+- [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél（ミーシャーエーㇽ゚）、Dāniyyéʾl（ダーニッイェーʾㇽ゚）の仲間]]
+- [[Mishaʾel-debout-à-gauche-de-ʿEzraʾ|Mīshāʾél（ミーシャーエーㇽ゚）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
 
 ## どうして分かるのか
 

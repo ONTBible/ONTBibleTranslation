@@ -1,4 +1,4 @@
-# Dəlāyāh、ʾÈlyōʿénayの息子
+# Dəlāyāh（デ˘ラ゚ーヤー）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子
 
 ## 発音
 
@@ -7,26 +7,26 @@
 - *de*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Dəlāyāh* / דְּלָיָה)。この名は「**YHWH**は汲み上げた」という意味です。井戸から桶を引き上げるときのようにです。ふつう、危険の中から人を引き出す姿と取られます。
+(*Dəlāyāh* / דְּלָיָה)（デ˘ラ゚ーヤー）。この名は「**YHWH**は汲み上げた」という意味です。井戸から桶を引き上げるときのようにです。ふつう、危険の中から人を引き出す姿と取られます。
 
 ## 最後の王たちのもとで持たれていた名
 
-[[Yerushalayim|Yəřūshālayim]]が取られる前、[[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]という名の長が、[[Yirmeyahu|Yiřməyāhū]]の巻物を焼かないように王に願いました。王は聞き入れませんでした（*エレミヤ書* 36:25）。この項目のDəlāyāhは、同じ名を短くした名を持っています。生きたのはずっと後です。[[Yehudah|Yəhūdāh]]の王たちの子孫で、[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]の七人の息子の六番目です（*歴代誌上* 3:24）。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）が取られる前、[[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]（デ˘ラ゚ーヤーフー）という名の長が、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）の巻物を焼かないように王に願いました。王は聞き入れませんでした（*エレミヤ書* 36:25）。この項目のDəlāyāh（デ˘ラ゚ーヤー）は、同じ名を短くした名を持っています。生きたのはずっと後です。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王たちの子孫で、[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）の七人の息子の六番目です（*歴代誌上* 3:24）。
 
 ## あわせて読む
 
-家：父[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]。
+家：父[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）。
 
-兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]、[[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]]、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]、[[ʿAnani|ʿĂnānī]]。
+兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]（ホーダゥヤー）、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）、[[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]]（ペ˘ラ゚ーヤー）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（ʿアッʿクーヴ）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（ヨーʿハーナーン）、[[ʿAnani|ʿĂnānī]]（ʿア˘ナーニー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh、出どころの確かでない一族の先祖]]
-- [[Delayah-pere-de-Shemaʿyah|Dəlāyāh、Shəmaʿyāhの父]]
+- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh（デ˘ラ゚ーヤー）、出どころの確かでない一族の先祖]]
+- [[Delayah-pere-de-Shemaʿyah|Dəlāyāh（デ˘ラ゚ーヤー）、Shəmaʿyāh（シェ˘マʿァヤー）の父]]
 
 ## どうして分かるのか
 

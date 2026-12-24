@@ -1,4 +1,4 @@
-# ʾAshbél
+# ʾAshbél（アㇱベーㇽ゚）
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
 - *sh*：「シャ」の最初の音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾAshbél* / אַשְׁבֵּל)。この名の意味は分かっていません。
+(*ʾAshbél* / אַשְׁבֵּל)（アㇱベーㇽ゚）。この名の意味は分かっていません。
 
 ## ほかが変わっても残る名
 
-聖書は、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]の息子たちの一覧をいくつも載せていますが、たがいにうまく合いません。ʾAshbélは、そのうち三つに出てくる数少ない一人で、いつも同じ書き方です。
+聖書は、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）の息子たちの一覧をいくつも載せていますが、たがいにうまく合いません。ʾAshbél（アㇱベーㇽ゚）は、そのうち三つに出てくる数少ない一人で、いつも同じ書き方です。
 
-[[Mitsrayim|Mitsřayim]]への出発の時には、[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]と[[Bekher-fils-de-Binyamin|Bèkhèř]]の後、三番目です（*創世記* 46:21）。*歴代誌上* 8:1では、「*二番目のʾAshbél*」になります。
+[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）への出発の時には、[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）と[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）の後、三番目です（*創世記* 46:21）。*歴代誌上* 8:1では、「*二番目のʾAshbél*（アㇱベーㇽ゚）」になります。
 
 ## 彼の氏族
 
-[[Yarden|Yařdén]]のほとりでも、[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]のすぐ後に来ます。「*ʾAshbélからは、ʾAshbélīの氏族*」（*民数記* 26:38）。[[Bekher-fils-de-Binyamin|Bèkhèř]]はもういなくて、ʾAshbélが一覧の中のその場所に入っています。部族には、この時、戦える年齢の男が四万五千六百人います（*民数記* 26:41）。
+[[Yarden|Yařdén]]（ヤㇽデーン）のほとりでも、[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）のすぐ後に来ます。「*ʾAshbél（アㇱベーㇽ゚）からは、ʾAshbélīの氏族*」（*民数記* 26:38）。[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）はもういなくて、ʾAshbél（アㇱベーㇽ゚）が一覧の中のその場所に入っています。部族には、この時、戦える年齢の男が四万五千六百人います（*民数記* 26:41）。
 
-けれども別の一覧は、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]の息子を三人しか挙げず、ʾAshbélはその中にいません（*歴代誌上* 7:6）。
+けれども別の一覧は、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）の息子を三人しか挙げず、ʾAshbél（アㇱベーㇽ゚）はその中にいません（*歴代誌上* 7:6）。
 
 ## あわせて読む
 
-家：父[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]。
+家：父[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）。
 
-兄弟：[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]、[[Bekher-fils-de-Binyamin|Bèkhèř]]、[[Geraʾ-fils-de-Binyamin|Géřāʾ]]、[[Naʿaman-fils-de-Binyamin|Naʿămān]]、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]、[[Muppim|Muppīm]]、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]、[[ʾArd-fils-de-Binyamin|ʾAřd]]、[[ʾAḥiram|ʾĂḥīřām]]、[[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]]。
+兄弟：[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）、[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）、[[Geraʾ-fils-de-Binyamin|Géřāʾ]]（ゲーラーʾ）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（ナʿア˘マーン）、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]（ロʾㇱ）、[[Muppim|Muppīm]]（ムッピーㇺ）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（ʿフッピーㇺ）、[[ʾArd-fils-de-Binyamin|ʾAřd]]（アㇽㇳ゙）、[[ʾAḥiram|ʾĂḥīřām]]（ア˘ʿヒーラーㇺ）、[[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）。
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# ʾAmtsī、Bānīの息子
+# ʾAmtsī（アㇺツィー）、Bānī（バーニー）の息子
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *ts*：「ツ」の最初の音。一息で出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾAmtsī* / אַמְצִי)。この名は動詞*ʾāmats*「強い」から来ています。
+(*ʾAmtsī* / אַמְצִי)（アㇺツィー）。この名は動詞*ʾāmats*「強い」から来ています。
 
-## ʾÉthānの七代前
+## ʾÉthān（エーサ゚ーン）の七代前
 
-**YHWH**の箱の前で左に立つ歌い手[[ʾEtan-fils-de-Qishi|ʾÉthān]]を紹介するために、書は[[Lewi-fils-de-Yaʿaqov|Léwī]]まで十三の名をさかのぼります。ʾAmtsīは七番目、ちょうど真ん中です。[[Bani-fils-de-Shemer|Bānī]]の息子で、[[Shemer-fils-de-Maḥli|Shèmèř]]の孫です（*歴代誌上* 6:31 (6:46)）。
+**YHWH**の箱の前で左に立つ歌い手[[ʾEtan-fils-de-Qishi|ʾÉthān]]（エーサ゚ーン）を紹介するために、書は[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）まで十三の名をさかのぼります。ʾAmtsī（アㇺツィー）は七番目、ちょうど真ん中です。[[Bani-fils-de-Shemer|Bānī]]（バーニー）の息子で、[[Shemer-fils-de-Maḥli|Shèmèř]]（シェメㇽ）の孫です（*歴代誌上* 6:31 (6:46)）。
 
-この名を持つ人は、ほかに一人しかいません。もっと後の時代の[[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī]]で、聖所に仕える人々である**kohănīm**の家族にいます（*ネヘミヤ記* 11:12）。
+この名を持つ人は、ほかに一人しかいません。もっと後の時代の[[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī]]（アㇺツィー）で、聖所に仕える人々である**kohănīm**（コハ˘ニーㇺ）の家族にいます（*ネヘミヤ記* 11:12）。
 
 ## あわせて読む
 
-家：父[[Bani-fils-de-Shemer|Bānī]]。
+家：父[[Bani-fils-de-Shemer|Bānī]]（バーニー）。
 
-息子：[[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]]。
+息子：[[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]]（ʿヒㇽ゚ʿキッヤー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī、Zəkhařyāhの息子]]
+- [[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī（アㇺツィー）、Zəkhařyāh（ゼ˘ッハㇽヤー）の息子]]
 
 ## どうして分かるのか
 

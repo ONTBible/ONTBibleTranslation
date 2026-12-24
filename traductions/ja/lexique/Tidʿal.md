@@ -1,4 +1,4 @@
-# Tidʿāl
+# Tidʿāl（ティㇳ゙ʿアーㇽ゚）
 
 ## 発音
 
@@ -6,13 +6,13 @@
 
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Tidʿāl* / תִּדְעָל)、[[Goyyim|Gōyim]]の王。ヘブライ語からは説明できません。けれどもこの名は、紀元前1400年頃から1200年頃までに四人のヒッタイトの王が持っていた名、*Tudhaliya*にとてもよく似ています。彼らの国は、いまのトルコ、アナトリアでした。==これは名が似ているということです==。その王たちのどれが、わたしたちの王なのか、そもそもその中の一人なのかどうかさえ、それでは分かりません。
+(*Tidʿāl* / תִּדְעָל)（ティㇳ゙ʿアーㇽ゚）、[[Goyyim|Gōyim]]（ゴーイィㇺ）の王。ヘブライ語からは説明できません。けれどもこの名は、紀元前1400年頃から1200年頃までに四人のヒッタイトの王が持っていた名、*Tudhaliya*にとてもよく似ています。彼らの国は、いまのトルコ、アナトリアでした。==これは名が似ているということです==。その王たちのどれが、わたしたちの王なのか、そもそもその中の一人なのかどうかさえ、それでは分かりません。
 
 ## 何の王なのか
 
-彼の称号はふしぎなものです。ほかの者たちは、一つの国の王です。[[Shinʿāř]]、[[ʾEllasar|ʾÈllāsāř]]、[[ʿÉlām]]。彼は*gōyim*の王です。そして**gōyim**は、==もろもろの民==を表すふつうの語です。
+彼の称号はふしぎなものです。ほかの者たちは、一つの国の王です。[[Shinʿāř]]（シンʿアーㇽ）、[[ʾEllasar|ʾÈllāsāř]]（エッラ゚ーサーㇽ）、[[ʿÉlām]]（ʿエーラ゚ーㇺ）。彼は*gōyim*（ゴーイィㇺ）の王です。そして**gōyim**（ゴーイィㇺ）は、==もろもろの民==を表すふつうの語です。
 
 昔から、いくつもの理解がありました：
 
@@ -25,17 +25,17 @@
 
 ## あわせて読む
 
-同盟を組んだ四人の王：[[ʾAmřāfèl]]、[[ʾAřyōkh]]、[[Kedorlaʿomer|Kədořlāʿomèř]]、[[Tidʿāl]]。
+同盟を組んだ四人の王：[[ʾAmřāfèl]]（アㇺラーフェㇽ゚）、[[ʾAřyōkh]]（アㇽヨーッㇹ）、[[Kedorlaʿomer|Kədořlāʿomèř]]（ケ˘ドㇽラ゚ーʿオメㇽ）、[[Tidʿāl]]（ティㇳ゙ʿアーㇽ゚）。
 
-反旗をひるがえした五人の王：[[Bèřaʿ]]、[[Biřshaʿ]]、[[Shinʾāv]]、[[Shèmʾévèř]]、そして[[Bèlaʿ]]の王。
+反旗をひるがえした五人の王：[[Bèřaʿ]]（ベラʿァ）、[[Biřshaʿ]]（ビㇽシャʿァ）、[[Shinʾāv]]（シンアーヴ）、[[Shèmʾévèř]]（シェㇺエーヴェㇽ）、そして[[Bèlaʿ]]（ベラ゚ʿァ）の王。
 
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==を数えたもの。この名は*創世記* 14:1と14:9に、2回現れます。
 - [James K. Hoffmeier、「Abraham's Battle with the Mesopotamian Kings」、*HIPHIL Novum*、9/2](https://tidsskrift.dk/hiphilnovum/article/download/152114/194730/335788)、2024年、24ページ：*Tudhaliya*との比較と、この名を持つ四人のヒッタイトの王。
-- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft)、1910年、258-259ページ：*gōyim*の後ろにグティ人を見る仮説。
-- [*Bereshit Rabbah*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5)、4段：人々が自分たちに王を立て、その王の名がTidʿālだったという話。
-- [*創世記アポクリュフォン*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/)、クムランのアラム語の巻物、John C. Reevesによる英訳、第21欄：Gōyimの王Tidʿāl、「*二つの大河の間*」。
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft)、1910年、258-259ページ：*gōyim*（ゴーイィㇺ）の後ろにグティ人を見る仮説。
+- [*Bereshit Rabbah*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5)、4段：人々が自分たちに王を立て、その王の名がTidʿāl（ティㇳ゙ʿアーㇽ゚）だったという話。
+- [*創世記アポクリュフォン*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/)、クムランのアラム語の巻物、John C. Reevesによる英訳、第21欄：Gōyim（ゴーイィㇺ）の王Tidʿāl（ティㇳ゙ʿアーㇽ゚）、「*二つの大河の間*」。
 
 ## Source
 

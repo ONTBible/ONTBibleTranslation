@@ -1,4 +1,4 @@
-# Yədāyāh，Shimřī 的儿子
+# Yədāyāh（耶达¯雅¯°），Shimřī（席姆哩¯）的儿子
 
 ## 读音
 
@@ -7,27 +7,27 @@
 - *ye*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e，不要读成“耶”。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yədāyāh* / יְדָיָה）。这个名字的意思也许是“Yāh 受赞美”。*Yāh* 是 **YHWH** 的简短形式。
+（*Yədāyāh* / יְדָיָה）（耶达¯雅¯°）。这个名字的意思也许是“Yāh 受赞美”。*Yāh* 是 **YHWH** 的简短形式。
 
-## Zīzāʾ 的曾祖父
+## Zīzāʾ（济¯扎¯′）的曾祖父
 
-*历代志*介绍 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] 的一位宗族首领 [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] 时，没有说到父亲就停，而是一代一代往上数。Yədāyāh 是这一串里的第三位祖先（*历代志上* 4:37）。
+*历代志*介绍 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）的一位宗族首领 [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]]（济¯扎¯′）时，没有说到父亲就停，而是一代一代往上数。Yədāyāh（耶达¯雅¯°）是这一串里的第三位祖先（*历代志上* 4:37）。
 
-从 [[Bavel|Bāvèl]] 归来以后，还有另一个 [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]]。那一个修了 [[Yerushalayim|Yəřūshālayim]] 的一段城墙，正对着自己的家（*尼希米记* 3:10）。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，还有另一个 [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]]（耶达¯雅¯°）。那一个修了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的一段城墙，正对着自己的家（*尼希米记* 3:10）。
 
 ## 另见
 
-家人：父亲 [[Shimri-fils-de-Shemaʿyah|Shimřī]]。
+家人：父亲 [[Shimri-fils-de-Shemaʿyah|Shimřī]]（席姆哩¯）。
 
-儿子：[[ʾAllon|ʾAllōn]]。
+儿子：[[ʾAllon|ʾAllōn]]（阿勒罗¯恩）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yedayah-fils-de-Ḥarumaf|Yədāyāh，Ḥăřūmaf 的儿子]]
+- [[Yedayah-fils-de-Ḥarumaf|Yədāyāh（耶达¯雅¯°），Ḥăřūmaf（海˘噜¯玛夫）的儿子]]
 
 ## 我们从哪里知道
 

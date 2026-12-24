@@ -1,4 +1,4 @@
-# Kilʾāv
+# Kilʾāv（キㇽ゚アーヴ）
 
 ## 発音
 
@@ -7,23 +7,23 @@
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Kilʾāv* / כִּלְאָב)。この名の意味は分かっていません。
+(*Kilʾāv* / כִּלְאָב)（キㇽ゚アーヴ）。この名の意味は分かっていません。
 
 ## 一人の息子、二つの名
 
-Kilʾāvは[[Dawid|Dāwid]]の二番目の息子で、[[Ḥevron|Ḥèvřōn]]で生まれました。母は[[ʾAvigayil-de-Karmel|ʾĂvīgayil]]です。この節は、彼女がはじめ[[Naval|Nāvāl]]の**ʾishshāh**だったことを思い出させます。[[Naval|Nāvāl]]は家畜をたくさん持つ金持ちで、彼女が[[Dawid|Dāwid]]の妻になる前に死にました（*サムエル記下* 3:3）。
+Kilʾāv（キㇽ゚アーヴ）は[[Dawid|Dāwid]]（ダーウィㇳ゙）の二番目の息子で、[[Ḥevron|Ḥèvřōn]]（ʿヘヴローン）で生まれました。母は[[ʾAvigayil-de-Karmel|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）です。この節は、彼女がはじめ[[Naval|Nāvāl]]（ナーヴァーㇽ゚）の**ʾishshāh**（イッシャー）だったことを思い出させます。[[Naval|Nāvāl]]（ナーヴァーㇽ゚）は家畜をたくさん持つ金持ちで、彼女が[[Dawid|Dāwid]]（ダーウィㇳ゙）の妻になる前に死にました（*サムエル記下* 3:3）。
 
-[[Dawid|Dāwid]]の息子たちを並べたもう一つの一覧は、同じところに別の名を置いています。「*二番目はDāniyyéʾl、[[ʾAvigayil-de-Karmel|ʾĂvīgayil]]の子*」（*歴代誌上* 3:1）。順番も母も同じです。おそらく同じ息子でしょう。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子たちを並べたもう一つの一覧は、同じところに別の名を置いています。「*二番目はDāniyyéʾl（ダーニッイェーʾㇽ゚）、[[ʾAvigayil-de-Karmel|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）の子*」（*歴代誌上* 3:1）。順番も母も同じです。おそらく同じ息子でしょう。
 
 兄弟たちが王座を争うときでさえ、彼の名はどの物語にも出てきません。
 
 ## あわせて読む
 
-両親：父[[Dawid|Dāwid]]、母[[ʾAvigayil-de-Karmel|ʾĂvīgayil]]。
+両親：父[[Dawid|Dāwid]]（ダーウィㇳ゙）、母[[ʾAvigayil-de-Karmel|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）。
 
-兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]、[[ʾAvshalom|ʾAvshālōm]]、[[ʾAdoniyyah|ʾĂdoniyyāhū]]、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]、[[Yitreʿam|Yithřəʿām]]、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]、[[Shovav-fils-de-Dawid|Shōvāv]]、[[Natan-fils-de-Dawid|Nāthān]]、[[Shelomoh|Shəlomoh]]、[[Yivḥar|Yivḥāř]]、[[ʾElishuaʿ|ʾĔlīshūaʿ]]、[[Nefeg-fils-de-Dawid|Nèfèg]]、ほか。
+兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（シェ˘ファㇳヤー）、[[Yitreʿam|Yithřəʿām]]（イィㇲ゚レ˘ʿアーㇺ）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（シャㇺムーァʿ）、[[Shovav-fils-de-Dawid|Shōvāv]]（ショーヴァーヴ）、[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、[[Yivḥar|Yivḥāř]]（イィヴʿハーㇽ）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（エ˘リ゚ーシューァʿ）、[[Nefeg-fils-de-Dawid|Nèfèg]]（ネフェㇰ゙）、ほか。
 
 ## どうして分かるのか
 

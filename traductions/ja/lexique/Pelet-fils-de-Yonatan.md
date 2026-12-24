@@ -1,4 +1,4 @@
-# Pèlèth、Yōnāthānの息子
+# Pèlèth（ペレ゚ㇲ゚）、Yōnāthān（ヨーナーサ゚ーン）の息子
 
 ## 発音
 
@@ -6,29 +6,29 @@
 
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pèlèth* / פֶּלֶת)。この名の意味は分かっていません。
+(*Pèlèth* / פֶּלֶת)（ペレ゚ㇲ゚）。この名の意味は分かっていません。
 
 ## 荒れ野ですでに読んだ名
 
-Pèlèthは、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]の家族の中で、[[Yonatan-fils-de-Yadaʿ|Yōnāthān]]の二人の息子の兄のほうです（*歴代誌上* 2:33）。
+Pèlèth（ペレ゚ㇲ゚）は、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）の家族の中で、[[Yonatan-fils-de-Yadaʿ|Yōnāthān]]（ヨーナーサ゚ーン）の二人の息子の兄のほうです（*歴代誌上* 2:33）。
 
-*民数記*には、別の[[Pelet-pere-de-ʾOn|Pèlèth]]が出てきます。[[Reʾuven|Řəʾūvén]]の部族の人で、息子の[[ʾOn|ʾŌn]]は[[Qoraḥ|Qořaḥ]]とともに[[Mosheh|Moshèh]]に立ち向かいます（*民数記* 16:1）。二人に共通するのは名だけです。こちらの人について、一覧は何も語りません。
+*民数記*には、別の[[Pelet-pere-de-ʾOn|Pèlèth]]（ペレ゚ㇲ゚）が出てきます。[[Reʾuven|Řəʾūvén]]（レ˘ウーヴェーン）の部族の人で、息子の[[ʾOn|ʾŌn]]（オーン）は[[Qoraḥ|Qořaḥ]]（ʿコラʿㇵ）とともに[[Mosheh|Moshèh]]（モシェ）に立ち向かいます（*民数記* 16:1）。二人に共通するのは名だけです。こちらの人について、一覧は何も語りません。
 
 ## あわせて読む
 
-家：父[[Yonatan-fils-de-Yadaʿ|Yōnāthān]]。
+家：父[[Yonatan-fils-de-Yadaʿ|Yōnāthān]]（ヨーナーサ゚ーン）。
 
-兄弟：[[Zazaʾ|Zāzāʾ]]。
+兄弟：[[Zazaʾ|Zāzāʾ]]（ザーザーʾ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Pelet-fils-de-Yohday|Pèlèt、Yohdayの息子]]
-- [[Pelet-fils-de-ʿAzmawet|Pèlèt、ʿAzmāwèthの息子]]
-- [[Pelet-pere-de-ʾOn|Pèlèth、ʾŌnの父]]
+- [[Pelet-fils-de-Yohday|Pèlèt（ペレ゚ㇳ）、Yohday（ヨㇹダィ）の息子]]
+- [[Pelet-fils-de-ʿAzmawet|Pèlèt（ペレ゚ㇳ）、ʿAzmāwèth（ʿアㇲ゙マーウェㇲ゚）の息子]]
+- [[Pelet-pere-de-ʾOn|Pèlèth（ペレ゚ㇲ゚）、ʾŌn（オーン）の父]]
 
 ## どうして分かるのか
 

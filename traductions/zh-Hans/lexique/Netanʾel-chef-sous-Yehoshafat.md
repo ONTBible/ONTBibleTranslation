@@ -1,4 +1,4 @@
-# Nəthanʾél，Yəhōshāfāt 时期的首领
+# Nəthanʾél（讷撒恩埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的首领
 
 ## 读音
 
@@ -9,28 +9,28 @@
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Nəthanʾél* / נְתַנְאֵל）的意思是“**ʾÉl** 给了”。**ʾÉl** 是上帝的名字，用的是单数。
+（*Nəthanʾél* / נְתַנְאֵל）（讷撒恩埃勒）的意思是“**ʾÉl**（埃勒）给了”。**ʾÉl**（埃勒）是上帝的名字，用的是单数。
 
 ## 一座城又一座城
 
-**mèlèkh** [[Yehoshafat|Yəhōshāfāt]] 选了五个 **sāřīm**，也就是负责的官员，去教导百姓，Nəthanʾél 是其中之一（*历代志下* 17:7）。他们不是把人叫到都城来。走动的是他们自己：“*他们走遍了 [[Yehudah|Yəhūdāh]] 所有的城*”（*历代志下* 17:9）。Nəthanʾél 在名单上是第四个。他的家族和他的城都没有写明。
+**mèlèkh**（麦列赫） [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）选了五个 **sāřīm**（萨¯哩¯姆），也就是负责的官员，去教导百姓，Nəthanʾél（讷撒恩埃勒）是其中之一（*历代志下* 17:7）。他们不是把人叫到都城来。走动的是他们自己：“*他们走遍了 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）所有的城*”（*历代志下* 17:9）。Nəthanʾél（讷撒恩埃勒）在名单上是第四个。他的家族和他的城都没有写明。
 
 ## 同名的人
 
 另有十个人也叫这个名字。
 
-- [[Netanʾel-de-Kana-en-Galil|Gālīl 的 Kana 的 Nəthanʾél]]
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|第二个 Yədaʿyāh 家族的 Nəthanʾél]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél，Tsūʿāř 的儿子]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél，Yishay 的儿子]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél，ʿOvéd ʾĔdōm 的儿子]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél，Kōnanyāhū 的兄弟]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél，Pashḥūř 家族的 kohén]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél，吹号的 kohén]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél，城墙庆典上的乐手]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél，文士 Shəmaʿyāh 的父亲]]
+- [[Netanʾel-de-Kana-en-Galil|Gālīl（加¯利¯勒）的 Kana（卡纳）的 Nəthanʾél（讷撒恩埃勒）]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|第二个 Yədaʿyāh（耶达鄂雅¯°）家族的 Nəthanʾél（讷撒恩埃勒）]]
+- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél（讷撒恩埃勒），Tsūʿāř（楚¯亚¯尔）的儿子]]
+- [[Netanʾel-fils-de-Yishay|Nəthanʾél（讷撒恩埃勒），Yishay（易沙伊）的儿子]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél（讷撒恩埃勒），ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）的儿子]]
+- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél（讷撒恩埃勒），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél（讷撒恩埃勒），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
+- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél（讷撒恩埃勒），吹号的 kohén（科亥恩）]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél（讷撒恩埃勒），城墙庆典上的乐手]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél（讷撒恩埃勒），文士 Shəmaʿyāh（舍玛鄂雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

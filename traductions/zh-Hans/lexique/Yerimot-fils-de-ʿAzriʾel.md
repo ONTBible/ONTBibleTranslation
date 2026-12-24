@@ -1,4 +1,4 @@
-# Yəřīmōth，ʿAzřīʾél 的儿子
+# Yəřīmōth（耶哩¯摩¯思），ʿAzřīʾél（亚兹哩¯埃勒）的儿子
 
 ## 读音
 
@@ -8,28 +8,28 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəřīmōth* / יְרִימוֹת）：我们不知道这个名字是什么意思。
+（*Yəřīmōth* / יְרִימוֹת）（耶哩¯摩¯思）：我们不知道这个名字是什么意思。
 
-## Naftālī 的首领
+## Naftālī（纳夫塔¯利¯）的首领
 
-[[Dawid|Dāwid]] 作全 [[Yisraʾel|Yisřāʾél]] 的王，各支派仍然有自己的首领。[[Naftali|Naftālī]] 的首领是 [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]] 的儿子 Yəřīmōth（*历代志上* 27:19）。同一卷书还写了另外四个 Yəřīmōth，其中有 [[Yerimot-fils-de-Heman|Hémān 的一个儿子]]，同一个时期在圣所唱歌（*历代志上* 25:4）。一个是歌手，一个带领北边的支派。
+[[Dawid|Dāwid]]（达¯威德）作全 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的王，各支派仍然有自己的首领。[[Naftali|Naftālī]]（纳夫塔¯利¯）的首领是 [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]]（亚兹哩¯埃勒）的儿子 Yəřīmōth（耶哩¯摩¯思；*历代志上* 27:19）。同一卷书还写了另外四个 Yəřīmōth（耶哩¯摩¯思），其中有 [[Yerimot-fils-de-Heman|Hémān（亥玛¯恩）的一个儿子]]，同一个时期在圣所唱歌（*历代志上* 25:4）。一个是歌手，一个带领北边的支派。
 
 ## 另见
 
-家人：父亲 [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]]。
+家人：父亲 [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]]（亚兹哩¯埃勒）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Yerimot-archer-de-Binyamin|Yəřīmōth，Binyāmin 的弓箭手]]
-- [[Yerimot-fils-de-Belaʿ|Yəřīmōth，Bèlaʿ 的儿子]]
-- [[Yerimot-fils-de-Dawid|Yəřīmōth，Dāwid 的儿子]]
-- [[Yerimot-fils-de-Heman|Yəřīmōth，Hémān 的儿子]]
-- [[Yerimot-fils-de-Mushi|Yəřīmōth，Mūshī 的儿子]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth，Ḥizqiyyāhū 时期的监督]]
+- [[Yerimot-archer-de-Binyamin|Yəřīmōth（耶哩¯摩¯思），Binyāmin（比恩雅¯米恩）的弓箭手]]
+- [[Yerimot-fils-de-Belaʿ|Yəřīmōth（耶哩¯摩¯思），Bèlaʿ（别拉鄂）的儿子]]
+- [[Yerimot-fils-de-Dawid|Yəřīmōth（耶哩¯摩¯思），Dāwid（达¯威德）的儿子]]
+- [[Yerimot-fils-de-Heman|Yəřīmōth（耶哩¯摩¯思），Hémān（亥玛¯恩）的儿子]]
+- [[Yerimot-fils-de-Mushi|Yəřīmōth（耶哩¯摩¯思），Mūshī（穆¯席¯）的儿子]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth（耶哩¯摩¯思），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 

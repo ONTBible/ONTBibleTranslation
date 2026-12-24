@@ -1,4 +1,4 @@
-# ʿIyyé hā-ʿĂvāřīm
+# ʿIyyé hā-ʿĂvāřīm（依伊叶·哈¯-亚˘瓦¯哩¯姆）
 
 ## 读音
 
@@ -11,13 +11,13 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *m*：要发出来：先发 *i*，再合上嘴唇发 *m*。
 
-## 那个 **Shém**
+## 那个 **Shém**（谢姆）
 
-（*ʿIyyé hā-ʿĂvāřīm* / עִיֵּי הָעֲבָרִים）。“[[ʿAvarim|ʿĂvāřīm]] 的废墟”。*ʿī* 是一堆石头，一座城倒塌以后剩下的东西。[[ʿAvarim|ʿĂvāřīm]] 是死海东边的群山。
+（*ʿIyyé hā-ʿĂvāřīm* / עִיֵּי הָעֲבָרִים）（依伊叶·哈¯-亚˘瓦¯哩¯姆）。“[[ʿAvarim|ʿĂvāřīm]]（亚˘瓦¯哩¯姆）的废墟”。*ʿī* 是一堆石头，一座城倒塌以后剩下的东西。[[ʿAvarim|ʿĂvāřīm]]（亚˘瓦¯哩¯姆）是死海东边的群山。
 
 ## 荒漠的尽头
 
-[[Yisraʾel|Yisřāʾél]] 终于走近有人住的地方。他们离开 [[ʾOvot|ʾOvoth]]，在 ʿIyyé hā-ʿĂvāřīm 扎营，“*在* [[Moʾav|Mōʾāv]] *对面的荒漠里，朝着日出的方向*”（*民数记* 21:11）。路程的名单上说：“*在* [[Moʾav|Mōʾāv]] *的边界上*”（*民数记* 33:44）。
+[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）终于走近有人住的地方。他们离开 [[ʾOvot|ʾOvoth]]（奥沃思），在 ʿIyyé hā-ʿĂvāřīm（依伊叶·哈¯-亚˘瓦¯哩¯姆）扎营，“*在* [[Moʾav|Mōʾāv]]（摩¯阿¯弗）*对面的荒漠里，朝着日出的方向*”（*民数记* 21:11）。路程的名单上说：“*在* [[Moʾav|Mōʾāv]]（摩¯阿¯弗）*的边界上*”（*民数记* 33:44）。
 
 ==到了有人烟的地方，营地的名字却是一堆废墟。==那里倒塌的是哪一座城，文本没有说。
 
@@ -27,12 +27,12 @@
 
 ## 另见
 
-前一站：[[ʾOvot|ʾOvoth]]。那片山：[[ʿAvarim|ʿĂvāřīm]]。邻近的国家：[[Moʾav|Mōʾāv]]。
+前一站：[[ʾOvot|ʾOvoth]]（奥沃思）。那片山：[[ʿAvarim|ʿĂvāřīm]]（亚˘瓦¯哩¯姆）。邻近的国家：[[Moʾav|Mōʾāv]]（摩¯阿¯弗）。
 
 ## 我们从哪里知道
 
-- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现三次：*民数记* 21:11 和 33:44，还有 33:45 的简短形式。[[Yehudah|Yəhūdāh]] 有一座城也叫 *ʿIyyīm*（*约书亚记* 15:29）：那是另一个地方。
-- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 עִיִּים 条：路上的那一站，在 [[Moʾav|Mōʾāv]] 的东边边界；还有 [[Yehudah|Yəhūdāh]] 的那座城。
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现三次：*民数记* 21:11 和 33:44，还有 33:45 的简短形式。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）有一座城也叫 *ʿIyyīm*（*约书亚记* 15:29）：那是另一个地方。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 עִיִּים 条：路上的那一站，在 [[Moʾav|Mōʾāv]]（摩¯阿¯弗）的东边边界；还有 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的那座城。
 - [*International Standard Bible Encyclopedia*，“Iye-abarim”](https://www.internationalstandardbible.com/I/iye-abarim.html)，1939 年版：“Abarim 的石堆”；没有任何依据可以确定它的位置。
 
 ## Source

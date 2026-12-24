@@ -1,4 +1,4 @@
-# Yəhōḥānān，Məshèlèmyāhū 的儿子
+# Yəhōḥānān（耶荷¯海¯纳¯恩），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子
 
 ## 读音
 
@@ -9,32 +9,32 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəhōḥānān* / יְהוֹחָנָן）的意思是“**YHWH** 施了恩惠”。
+（*Yəhōḥānān* / יְהוֹחָנָן）（耶荷¯海¯纳¯恩）的意思是“**YHWH** 施了恩惠”。
 
 ## 大家小家，一起抽签
 
-要把各道门分给各家，就抽签，“*小的和大的一样*”，一家一家地抽（*历代志上* 26:13）。[[Meshelemyahu|Məshèlèmyāhū]] 家有十八个人，Yəhōḥānān 是他的第六个儿子（*历代志上* 26:3）。[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] 家有六十二个人。抽签可不管这个。小的那一家抽到了东边，守卫最多的一边。
+要把各道门分给各家，就抽签，“*小的和大的一样*”，一家一家地抽（*历代志上* 26:13）。[[Meshelemyahu|Məshèlèmyāhū]]（默榭列姆雅¯胡¯）家有十八个人，Yəhōḥānān（耶荷¯海¯纳¯恩）是他的第六个儿子（*历代志上* 26:3）。[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）家有六十二个人。抽签可不管这个。小的那一家抽到了东边，守卫最多的一边。
 
 ## 另见
 
-家人：父亲 [[Meshelemyahu|Məshèlèmyāhū]]。
+家人：父亲 [[Meshelemyahu|Məshèlèmyāhū]]（默榭列姆雅¯胡¯）。
 
-兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]、[[Yatniʾel|Yathnīʾél]]、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]] 和 [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]。
+兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（泽桦尔雅¯胡¯）、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]（耶迪¯亚˘埃勒）、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]（泽瓦德雅¯胡¯）、[[Yatniʾel|Yathnīʾél]]（雅思尼¯埃勒）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（蔼拉¯姆）和 [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]（艾勒耶荷¯蔼纳伊）。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|ʾĂmařyāh 家族的 Yəhōḥānān]]
-- [[Yehoḥanan-de-la-famille-de-Bevay|Bévay 家族的 Yəhōḥānān]]
-- [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān，Yəhōshāfāt 的军队首领]]
-- [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān，ʾÈlyāshīv 的儿子]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān，Tōviyyāh 的儿子]]
-- [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān，出席城墙庆典的人]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān，Yishmāʿéʾl 的父亲]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān，ʿĂzařyāhū 的父亲]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|ʾĂmařyāh（阿˘玛尔雅¯°）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
+- [[Yehoḥanan-de-la-famille-de-Bevay|Bévay（贝瓦伊）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
+- [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān（耶荷¯海¯纳¯恩），Yəhōshāfāt（耶荷¯沙¯法¯特）的军队首领]]
+- [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān（耶荷¯海¯纳¯恩），ʾÈlyāshīv（艾勒雅¯席¯弗）的儿子]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān（耶荷¯海¯纳¯恩），Tōviyyāh（托¯维伊雅¯°）的儿子]]
+- [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān（耶荷¯海¯纳¯恩），出席城墙庆典的人]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān（耶荷¯海¯纳¯恩），Yishmāʿéʾl（易什玛¯蔼′勒）的父亲]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān（耶荷¯海¯纳¯恩），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 

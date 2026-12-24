@@ -1,4 +1,4 @@
-# Ḥilqiyyāh 家族的 Ḥăshavyāh
+# Ḥilqiyyāh（希勒季伊雅¯°）家族的 Ḥăshavyāh（海˘沙弗雅¯°）
 
 ## 读音
 
@@ -9,24 +9,24 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥăshavyāh* / חֲשַׁבְיָה）的意思是“Yāh 顾念了”。*Yāh* 是 **YHWH** 的简短形式。
+（*Ḥăshavyāh* / חֲשַׁבְיָה）（海˘沙弗雅¯°）的意思是“Yāh 顾念了”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 快到名单末尾
 
-在大 **kohén** [[Yoyaqim|Yōyāqīm]] 手下，在圣所供职的每个家族都有自己的首领。[[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] 带领 [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] 家（*尼希米记* 12:21）。他是倒数第二个。他后面是 [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]]，名单就到这里。再过三节，又写到[[Ḥashavyah-venu-de-Kasifyaʾ|另一个 Ḥăshavyāh]]，不过那是 [[Lewi|Ləwiyyim]] 的首领（*尼希米记* 12:24）。
+在大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）手下，在圣所供职的每个家族都有自己的首领。[[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]]（海˘沙弗雅¯°）带领 [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]]（希勒季伊雅¯°）家（*尼希米记* 12:21）。他是倒数第二个。他后面是 [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]]（讷撒恩埃勒），名单就到这里。再过三节，又写到[[Ḥashavyah-venu-de-Kasifyaʾ|另一个 Ḥăshavyāh（海˘沙弗雅¯°）]]，不过那是 [[Lewi|Ləwiyyim]]（乐威伊易姆）的首领（*尼希米记* 12:24）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh，在 Qəʿīlāh 的首领]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh，ʾĂmatsyāh 的儿子]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh，Būnnī 的儿子]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh，Mattanyāh 的儿子]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh，Qəmūʾél 的儿子]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh，从 Kāsifyāʾ 来的人]]
+- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh（海˘沙弗雅¯°），在 Qəʿīlāh（客依¯拉¯°）的首领]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh（海˘沙弗雅¯°），ʾĂmatsyāh（阿˘玛茨雅¯°）的儿子]]
+- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh（海˘沙弗雅¯°），Būnnī（布¯恩尼¯）的儿子]]
+- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh（海˘沙弗雅¯°），Mattanyāh（玛特塔恩雅¯°）的儿子]]
+- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh（海˘沙弗雅¯°），Qəmūʾél（客穆¯埃勒）的儿子]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh（海˘沙弗雅¯°），从 Kāsifyāʾ（卡¯西夫雅¯′）来的人]]
 
 ## 我们从哪里知道
 

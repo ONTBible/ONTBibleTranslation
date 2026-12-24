@@ -1,4 +1,4 @@
-# Mattān，ʾÈlʿāzāř 的儿子
+# Mattān（玛特塔¯恩），ʾÈlʿāzāř（艾勒亚¯扎¯尔）的儿子
 
 ## 读音
 
@@ -7,26 +7,26 @@
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 - *tt*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mattān* / מַתָּן | *Matthan* / Ματθάν）。希腊文本写的是一个希伯来名字，意思是“礼物”。
+（*Mattān* / מַתָּן | *Matthan* / Ματθάν）（玛特塔¯恩）。希腊文本写的是一个希伯来名字，意思是“礼物”。
 
-## Yōséf 的祖父
+## Yōséf（约¯塞夫）的祖父
 
-Mattān 是 [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]] 的儿子，[[Yaʿaqov-fils-de-Mattan|Yaʿăqov]] 的父亲（*马太福音* 1:15）。这样，他就是 [[Yosef-epoux-de-Miryam|Yōséf]] 的祖父。
+Mattān（玛特塔¯恩）是 [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]（艾勒亚¯扎¯尔）的儿子，[[Yaʿaqov-fils-de-Mattan|Yaʿăqov]]（雅亚˘廓弗）的父亲（*马太福音* 1:15）。这样，他就是 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）的祖父。
 
-路加的名单给 [[Yosef-epoux-de-Miryam|Yōséf]] 列出的是另一位祖父，[[Mattat-pere-de-ʿEli|Matthat]]（*路加福音* 3:24）。两个名字很像，有人问过这是不是同一个人。但是他们的父亲不同：一个是 [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]，另一个是 [[Lewi-fils-de-Malki|Léwī]]。文本没有办法让我们断定。
+路加的名单给 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）列出的是另一位祖父，[[Mattat-pere-de-ʿEli|Matthat]]（玛特撒特；*路加福音* 3:24）。两个名字很像，有人问过这是不是同一个人。但是他们的父亲不同：一个是 [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]（艾勒亚¯扎¯尔），另一个是 [[Lewi-fils-de-Malki|Léwī]]（莱威¯）。文本没有办法让我们断定。
 
 ## 另见
 
-家人：父亲 [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]。
+家人：父亲 [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]（艾勒亚¯扎¯尔）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Mattan-kohen-du-Baʿal|Mattān，Baʿal 的 kohén]]
-- [[Mattan-pere-de-Shefatyah|Mattān，Shəfatyāh 的父亲]]
+- [[Mattan-kohen-du-Baʿal|Mattān（玛特塔¯恩），Baʿal（巴亚勒）的 kohén（科亥恩）]]
+- [[Mattan-pere-de-Shefatyah|Mattān（玛特塔¯恩），Shəfatyāh（舍法特雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

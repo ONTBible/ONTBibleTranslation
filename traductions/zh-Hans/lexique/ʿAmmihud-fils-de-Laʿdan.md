@@ -1,4 +1,4 @@
-# ʿAmmīhūd，Laʿdān 的儿子
+# ʿAmmīhūd（亚姆米¯胡¯德），Laʿdān（拉鄂达¯恩）的儿子
 
 ## 读音
 
@@ -10,36 +10,36 @@
 - *d*：要发出来，在词尾也一样。
 - *mm*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿAmmīhūd* / עַמִּיהוּד）。这个名字的意思是“我的亲人是威严”。亲人，在这里就是一家人；说的大概是上帝。
+（*ʿAmmīhūd* / עַמִּיהוּד）（亚姆米¯胡¯德）。这个名字的意思是“我的亲人是威严”。亲人，在这里就是一家人；说的大概是上帝。
 
 ## 一个首领的父亲
 
-ʿAmmīhūd 属于 [[ʾEfrayim|ʾÈfřayim]] 支派。在*民数记*里，他只跟在儿子 [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]] 的名字后面出现。这个儿子帮 [[Mosheh|Moshèh]] 数点人数，后来在荒漠里带领这个支派（*民数记* 1:10；10:22）。
+ʿAmmīhūd（亚姆米¯胡¯德）属于 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）支派。在*民数记*里，他只跟在儿子 [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]（艾˘利¯沙¯玛¯鄂）的名字后面出现。这个儿子帮 [[Mosheh|Moshèh]]（摩榭°）数点人数，后来在荒漠里带领这个支派（*民数记* 1:10；10:22）。
 
-另外还有四个叫 ʿAmmīhūd 的人，我们只知道他们是谁的父亲，别的什么也没有。关于这一位，知道的稍微多一点。
+另外还有四个叫 ʿAmmīhūd（亚姆米¯胡¯德）的人，我们只知道他们是谁的父亲，别的什么也没有。关于这一位，知道的稍微多一点。
 
-## 通向 Yəhōshuaʿ 的一家
+## 通向 Yəhōshuaʿ（耶荷¯舒娅鄂）的一家
 
-*历代志上* 里有一份名单，写出了 [[ʾEfrayim|ʾÈfřayim]] 家的一代又一代。上面写着：[[Laʿdan|Laʿdān]]，然后是 ʿAmmīhūd，然后是 [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]，然后是 [[Nun|Nūn]]，然后是 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（*历代志上* 7:26-27）。
+*历代志上* 里有一份名单，写出了 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）家的一代又一代。上面写着：[[Laʿdan|Laʿdān]]（拉鄂达¯恩），然后是 ʿAmmīhūd（亚姆米¯胡¯德），然后是 [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]（艾˘利¯沙¯玛¯鄂），然后是 [[Nun|Nūn]]（努¯恩），然后是 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂；*历代志上* 7:26-27）。
 
-==照这样，后来带百姓进入 [[Kenaʿan|Kənaʿan]] 的 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]，就是 ʿAmmīhūd 的曾孙。==*民数记*没有说起这件事，但父亲和儿子的名字都一样，支派也一样。
+==照这样，后来带百姓进入 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）的 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂），就是 ʿAmmīhūd（亚姆米¯胡¯德）的曾孙。==*民数记*没有说起这件事，但父亲和儿子的名字都一样，支派也一样。
 
 ## 另见
 
-家人：父亲 [[Laʿdan|Laʿdān]]。
+家人：父亲 [[Laʿdan|Laʿdān]]（拉鄂达¯恩）。
 
-儿子：[[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]。
+儿子：[[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]（艾˘利¯沙¯玛¯鄂）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd，ʿOmřī 的儿子]]
-- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd，Pədahʾél 的父亲]]
-- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd，Shəmūʾél 的父亲]]
-- [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd，Talmay 的父亲]]
+- [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd（亚姆米¯胡¯德），ʿOmřī（俄姆哩¯）的儿子]]
+- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd（亚姆米¯胡¯德），Pədahʾél（珀达贺埃勒）的父亲]]
+- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd（亚姆米¯胡¯德），Shəmūʾél（舍穆¯埃勒）的父亲]]
+- [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd（亚姆米¯胡¯德），Talmay（塔勒玛伊）的父亲]]
 
 ## 我们从哪里知道
 

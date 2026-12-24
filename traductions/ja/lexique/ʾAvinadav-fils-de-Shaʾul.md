@@ -1,4 +1,4 @@
-# ʾĂvīnādāv、Shāʾūlの息子
+# ʾĂvīnādāv（ア˘ヴィーナーダーヴ）、Shāʾūl（シャーウーㇽ゚）の息子
 
 ## 発音
 
@@ -7,35 +7,35 @@
 - *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂvīnādāv* / אֲבִינָדָב)。この名は「わたしの父は高貴だ」という意味です。
+(*ʾĂvīnādāv* / אֲבִינָדָב)（ア˘ヴィーナーダーヴ）。この名は「わたしの父は高貴だ」という意味です。
 
 ## 最初の一覧にはいない
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]]は[[Yisraʾel|Yisřāʾél]]の最初の**mèlèkh**です。物語がその息子たちを並べるとき、挙げるのは[[Yehonatan|Yōnāthān]]、[[Yishwi-fils-de-Shaʾul|Yishwī]]、[[Malki-Shuaʿ|Malkī-Shūaʿ]]です（*サムエル記上* 14:49）。ʾĂvīnādāvはそこにいません。[[Yishwi-fils-de-Shaʾul|Yishwī]]は彼の別の名だと考える人もいます。本文はそう言っていません。
+[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）は[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の最初の**mèlèkh**（メレ゚ッㇸ）です。物語がその息子たちを並べるとき、挙げるのは[[Yehonatan|Yōnāthān]]（ヨーナーサ゚ーン）、[[Yishwi-fils-de-Shaʾul|Yishwī]]（イィㇱウィー）、[[Malki-Shuaʿ|Malkī-Shūaʿ]]（マㇽ゚キー＝シューァʿ）です（*サムエル記上* 14:49）。ʾĂvīnādāv（ア˘ヴィーナーダーヴ）はそこにいません。[[Yishwi-fils-de-Shaʾul|Yishwī]]（イィㇱウィー）は彼の別の名だと考える人もいます。本文はそう言っていません。
 
-*歴代誌*の二つの一覧は息子を四人挙げ、今度はʾĂvīnādāvが三番目にいます（*歴代誌上* 8:33、9:39）。
+*歴代誌*の二つの一覧は息子を四人挙げ、今度はʾĂvīnādāv（ア˘ヴィーナーダーヴ）が三番目にいます（*歴代誌上* 8:33、9:39）。
 
 ## 父とともに死ぬ
 
-一覧のほかで彼が出てくるのは一度だけ、それも死ぬ場面です。[[Pelishtim|Pəlishtīm]]が、[[Gilboaʿ]]の山で[[Yisraʾel|Yisřāʾél]]の軍を打ち破ります。彼らは[[Shaʾul-fils-de-Qish|Shāʾūl]]に追いつき、その息子三人を殺します。[[Yehonatan|Yəhōnāthān]]、ʾĂvīnādāv、[[Malki-Shuaʿ|Malkī-Shūaʿ]]です（*サムエル記上* 31:2）。
+一覧のほかで彼が出てくるのは一度だけ、それも死ぬ場面です。[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）が、[[Gilboaʿ]]（ギㇽ゚ボァʿ）の山で[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の軍を打ち破ります。彼らは[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）に追いつき、その息子三人を殺します。[[Yehonatan|Yəhōnāthān]]（イェ˘ホーナーサ゚ーン）、ʾĂvīnādāv（ア˘ヴィーナーダーヴ）、[[Malki-Shuaʿ|Malkī-Shūaʿ]]（マㇽ゚キー＝シューァʿ）です（*サムエル記上* 31:2）。
 
-四人目の[[ʾIsh-Boshet|ʾĪsh-Boshèth]]は、まだ生きています。父の後に王となるのは彼です。
+四人目の[[ʾIsh-Boshet|ʾĪsh-Boshèth]]（イーㇱ＝ボシェㇲ゚）は、まだ生きています。父の後に王となるのは彼です。
 
 ## あわせて読む
 
-両親：父[[Shaʾul-fils-de-Qish|Shāʾūl]]、母[[ʾAḥinoʿam-fille-d-ʾAḥimaʿats|ʾĂḥīnoʿam]]。
+両親：父[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）、母[[ʾAḥinoʿam-fille-d-ʾAḥimaʿats|ʾĂḥīnoʿam]]（ア˘ʿヒーノʿアㇺ）。
 
-兄弟姉妹：[[Yehonatan|Yəhōnāthān]]、[[Malki-Shuaʿ|Malkī-Shūaʿ]]、[[Merav|Méřav]]、[[Mikhal|Mīkhal]]、[[ʾIsh-Boshet|ʾĪsh-Boshèth]]、[[ʾArmoni|ʾAřmonī]]、[[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]]。
+兄弟姉妹：[[Yehonatan|Yəhōnāthān]]（イェ˘ホーナーサ゚ーン）、[[Malki-Shuaʿ|Malkī-Shūaʿ]]（マㇽ゚キー＝シューァʿ）、[[Merav|Méřav]]（メーラヴ）、[[Mikhal|Mīkhal]]（ミーッハㇽ゚）、[[ʾIsh-Boshet|ʾĪsh-Boshèth]]（イーㇱ＝ボシェㇲ゚）、[[ʾArmoni|ʾAřmonī]]（アㇽモニー）、[[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]]（メ˘フィヴォシェㇲ゚）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[ʾAvinadav-de-Qiryat-Yeʿarim|Qiřyath YəʿāřīmのʾĂvīnādāv]]
-- [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv、Yishayの息子]]
-- [[ʾAvinadav-pere-du-gendre-de-Shelomoh|ʾĂvīnādāv、Shəlomohの婿の父]]
+- [[ʾAvinadav-de-Qiryat-Yeʿarim|Qiřyath Yəʿāřīm（ʿキㇽヤㇲ゚・イェ˘ʿアーリーㇺ）のʾĂvīnādāv（ア˘ヴィーナーダーヴ）]]
+- [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv（ア˘ヴィーナーダーヴ）、Yishay（イィシャィ）の息子]]
+- [[ʾAvinadav-pere-du-gendre-de-Shelomoh|ʾĂvīnādāv（ア˘ヴィーナーダーヴ）、Shəlomoh（シェ˘ロ゚モ）の婿の父]]
 
 ## どうして分かるのか
 

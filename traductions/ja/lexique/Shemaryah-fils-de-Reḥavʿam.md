@@ -1,4 +1,4 @@
-# Shəmařyāh、Řəḥavʿāmの息子
+# Shəmařyāh（シェ˘マㇽヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子
 
 ## 発音
 
@@ -9,26 +9,26 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəmařyāh* / שְׁמַרְיָה)は「Yāhは守った」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Shəmařyāh* / שְׁמַרְיָה)（シェ˘マㇽヤー）は「Yāhは守った」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 砦の町々の王子たち
 
-Shəmařyāhは、[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]と**mèlèkh**の[[Reḥavʿam|Řəḥavʿām]]の二番目の息子です（*歴代誌下* 11:19）。王になれる息子は一人だけです。王はほかの息子たちを、[[Yehudah|Yəhūdāh]]と[[Binyamin|Binyāmin]]の砦の町々に散らします。食べ物をたっぷり与え、彼らのために多くの妻を求めます（*歴代誌下* 11:23）。Shəmařyāhもおそらく、都から離れてそのように暮らしたのでしょう。
+Shəmařyāh（シェ˘マㇽヤー）は、[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）と**mèlèkh**（メレ゚ッㇸ）の[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）の二番目の息子です（*歴代誌下* 11:19）。王になれる息子は一人だけです。王はほかの息子たちを、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）と[[Binyamin|Binyāmin]]（ビンヤーミン）の砦の町々に散らします。食べ物をたっぷり与え、彼らのために多くの妻を求めます（*歴代誌下* 11:23）。Shəmařyāh（シェ˘マㇽヤー）もおそらく、都から離れてそのように暮らしたのでしょう。
 
 ## あわせて読む
 
-両親：父[[Reḥavʿam|Řəḥavʿām]]、母[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]。
+両親：父[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）、母[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）。
 
-兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]、[[Zaham|Zāham]]、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]。
+兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Zaham|Zāham]]（ザーハㇺ）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（ʿアッタィ）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（ズィーザーʾ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Shemaryah-de-la-famille-de-Ḥarim|Shəmařyāh、Ḥāřimの一族の人]]
-- [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh、Bānīの第二の一族の人]]
+- [[Shemaryah-de-la-famille-de-Ḥarim|Shəmařyāh（シェ˘マㇽヤー）、Ḥāřim（ʿハーリㇺ）の一族の人]]
+- [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh（シェ˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
 
 ## どうして分かるのか
 

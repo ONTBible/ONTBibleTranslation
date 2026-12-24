@@ -1,4 +1,4 @@
-# Mishʿām
+# Mishʿām（米什亚¯姆）
 
 ## 读音
 
@@ -8,19 +8,19 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mishʿām* / מִשְׁעָם）。我们不知道这个名字是什么意思。
+（*Mishʿām* / מִשְׁעָם）（米什亚¯姆）。我们不知道这个名字是什么意思。
 
 ## 在一节的中间
 
-[[ʾElpaʿal|ʾÈlpaʿal]] 有三个儿子写在一起，Mishʿām 是第二个，在 [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]] 后面，[[Shamed|Shāmèd]] 前面（*历代志上* 8:12）。这一节接着说到两座城的建立，[[ʾOno|ʾŌnō]] 和 [[Lod]]。但是它说的是“他”，用的是单数：这件事是一个人做的，大概是 [[Shamed|Shāmèd]]。Mishʿām 有的只是他的名字，和他在 [[Binyamin|Binyāmin]] 一个家族里的位置。
+[[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）有三个儿子写在一起，Mishʿām（米什亚¯姆）是第二个，在 [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（蔼苇尔）后面，[[Shamed|Shāmèd]]（沙¯麦德）前面（*历代志上* 8:12）。这一节接着说到两座城的建立，[[ʾOno|ʾŌnō]]（奥¯诺¯）和 [[Lod]]（罗德）。但是它说的是“他”，用的是单数：这件事是一个人做的，大概是 [[Shamed|Shāmèd]]（沙¯麦德）。Mishʿām（米什亚¯姆）有的只是他的名字，和他在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）一个家族里的位置。
 
 ## 另见
 
-家人：父亲 [[ʾElpaʿal|ʾÈlpaʿal]]。
+家人：父亲 [[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]、[[Shamed|Shāmèd]]、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]、[[Ḥizqi|Ḥizqī]]、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]、[[Yishmeray|Yishməřay]]、[[Yizliʾah|Yizlīʾāh]] 和 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（蔼苇尔）、[[Shamed|Shāmèd]]（沙¯麦德）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（榭玛鄂）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（泽瓦德雅¯°）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（默舒勒拉¯姆）、[[Ḥizqi|Ḥizqī]]（希兹季¯）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（鹤苇尔）、[[Yishmeray|Yishməřay]]（易什默喇伊）、[[Yizliʾah|Yizlīʾāh]]（易兹利¯阿¯°）和 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（约¯瓦¯弗）。
 
 ## 我们从哪里知道
 

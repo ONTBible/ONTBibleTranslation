@@ -1,4 +1,4 @@
-# ʿUzziyyāh、Zəkhařyāhの息子
+# ʿUzziyyāh（ʿウッズィッヤー）、Zəkhařyāh（ゼ˘ッハㇽヤー）の息子
 
 ## 発音
 
@@ -9,26 +9,26 @@
 - *h*：語の終わりでは聞こえません。
 - *zz*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿUzziyyāh* / עֻזִּיָּה)は「わたしの力、それは**YHWH**」という意味です。
+(*ʿUzziyyāh* / עֻזִּיָּה)（ʿウッズィッヤー）は「わたしの力、それは**YHWH**」という意味です。
 
 ## 住みつく人の父
 
-ʿUzziyyāhの息子[[ʿAtayah|ʿĂthāyāh]]は、[[Bavel|Bāvèl]]から帰ったあと、[[Yerushalayim|Yəřūshālayim]]に来て住みます。ʿUzziyyāhがもうそこに住んでいたのか、そもそもまだ生きていたのか、本文は語っていません（*ネヘミヤ記* 11:4）。ただ、その位置だけを示します。[[Yehudah|Yəhūdāh]]の部族の中で、名の挙がる五人の先祖の一人目です。三百年前には、[[Yehudah|Yəhūdāh]]の**mèlèkh**、つまり王が、同じ名を持っていました。
+ʿUzziyyāh（ʿウッズィッヤー）の息子[[ʿAtayah|ʿĂthāyāh]]（ʿア˘サ゚ーヤー）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰ったあと、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に来て住みます。ʿUzziyyāh（ʿウッズィッヤー）がもうそこに住んでいたのか、そもそもまだ生きていたのか、本文は語っていません（*ネヘミヤ記* 11:4）。ただ、その位置だけを示します。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族の中で、名の挙がる五人の先祖の一人目です。三百年前には、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の**mèlèkh**（メレ゚ッㇸ）、つまり王が、同じ名を持っていました。
 
 ## あわせて読む
 
-家：父[[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh]]。
+家：父[[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh]]（ゼ˘ッハㇽヤー）。
 
-息子：[[ʿAtayah|ʿĂthāyāh]]。
+息子：[[ʿAtayah|ʿĂthāyāh]]（ʿア˘サ゚ーヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh、ʾŪřīʾélの息子]]
-- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh、Ḥāřimの一族のkohén]]
+- [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh（ʿウッズィッヤー）、ʾŪřīʾél（ウーリーエーㇽ゚）の息子]]
+- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh（ʿウッズィッヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Yishshiyyāh、Řəḥavyāhの息子
+# Yishshiyyāh（イィッシッヤー）、Řəḥavyāh（レ˘ʿハヴヤー）の息子
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *h*：語の終わりでは聞こえません。
 - *shsh*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yishshiyyāh* / יִשִּׁיָּה)は「Yāhは貸すだろう」という意味です。Yāhは**YHWH**の短い形です。
+(*Yishshiyyāh* / יִשִּׁיָּה)（イィッシッヤー）は「Yāhは貸すだろう」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 大きな家の長
 
-[[Mosheh|Moshèh]]には[[Reḥavyah|Řəḥavyāh]]という孫がいて、その子孫は「*とても多い*」とあります（*歴代誌上* 23:17）。[[Lewi|Ləwiyyim]]の間で務めが割り当てられるとき、Yishshiyyāhはその長です（*歴代誌上* 24:21）。別の一覧は、[[Reḥavyah|Řəḥavyāh]]の息子として、かなり近いYəshaʿyāhūという名を挙げています（*歴代誌上* 26:25）。同じ人だったのでしょうか。二つの名は意味が違い、本文は両者を結びつけていません。
+[[Mosheh|Moshèh]]（モシェ）には[[Reḥavyah|Řəḥavyāh]]（レ˘ʿハヴヤー）という孫がいて、その子孫は「*とても多い*」とあります（*歴代誌上* 23:17）。[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の間で務めが割り当てられるとき、Yishshiyyāh（イィッシッヤー）はその長です（*歴代誌上* 24:21）。別の一覧は、[[Reḥavyah|Řəḥavyāh]]（レ˘ʿハヴヤー）の息子として、かなり近いYəshaʿyāhū（イェ˘シャʿァヤーフー）という名を挙げています（*歴代誌上* 26:25）。同じ人だったのでしょうか。二つの名は意味が違い、本文は両者を結びつけていません。
 
 ## あわせて読む
 
-家：父[[Reḥavyah|Řəḥavyāh]]。
+家：父[[Reḥavyah|Řəḥavyāh]]（レ˘ʿハヴヤー）。
 
-息子かもしれない人：[[Yoram-fils-de-Yeshaʿyahu|Yořām]]。
+息子かもしれない人：[[Yoram-fils-de-Yeshaʿyahu|Yořām]]（ヨラーㇺ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Yishshiyyah-de-la-famille-de-Ḥarim|Yishshiyyāh、Ḥāřimの一族の人]]
-- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh、Yizřaḥyāhの息子]]
-- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh、ʿUzzīʾélの息子]]
+- [[Yishshiyyah-de-la-famille-de-Ḥarim|Yishshiyyāh（イィッシッヤー）、Ḥāřim（ʿハーリㇺ）の一族の人]]
+- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh（イィッシッヤー）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh（イィッシッヤー）、ʿUzzīʾél（ʿウッズィーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Nəthanʾél、Yədaʿyāhの第二の一族の人
+# Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Yədaʿyāh（イェ˘ダʿァヤー）の第二の一族の人
 
 ## 発音
 
@@ -9,28 +9,28 @@
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Nəthanʾél* / נְתַנְאֵל)は「**ʾÉl**は与えた」という意味です。**ʾÉl**は神の名の一つです。
+(*Nəthanʾél* / נְתַנְאֵל)（ネ˘サ゚ンエーㇽ゚）は「**ʾÉl**（エーㇽ゚）は与えた」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## 最後の名
 
-Nəthanʾélは、[[Yoyaqim|Yōyāqīm]]の時代の**kohănīm**の長の一覧の、いちばん最後にいます（*ネヘミヤ記* 12:21）。彼の一族は[[Yedaʿyah-dernier-des-vingt-deux-chefs|二人目のYədaʿyāh]]の一族で、帰還の一覧でもすでに最後でした（*ネヘミヤ記* 12:7）。つまり一世代たっても、順序はほとんど動いていません。[[Netanʾel-musicien-à-la-fête-du-mur|別のNəthanʾél]]が、城壁を祝う日に楽を奏でます（*ネヘミヤ記* 12:36）。それが彼だと示すものは何もありません。
+Nəthanʾél（ネ˘サ゚ンエーㇽ゚）は、[[Yoyaqim|Yōyāqīm]]（ヨーヤーʿキーㇺ）の時代の**kohănīm**（コハ˘ニーㇺ）の長の一覧の、いちばん最後にいます（*ネヘミヤ記* 12:21）。彼の一族は[[Yedaʿyah-dernier-des-vingt-deux-chefs|二人目のYədaʿyāh（イェ˘ダʿァヤー）]]の一族で、帰還の一覧でもすでに最後でした（*ネヘミヤ記* 12:7）。つまり一世代たっても、順序はほとんど動いていません。[[Netanʾel-musicien-à-la-fête-du-mur|別のNəthanʾél（ネ˘サ゚ンエーㇽ゚）]]が、城壁を祝う日に楽を奏でます（*ネヘミヤ記* 12:36）。それが彼だと示すものは何もありません。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Netanʾel-de-Kana-en-Galil|GālīlのKanaのNəthanʾél]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél、Yəhōshāfātの時代の長]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél、Tsūʿāřの息子]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél、Yishayの息子]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél、ʿOvéd ʾĔdōmの息子]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél、Kōnanyāhūの兄弟]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél、Pashḥūřの一族のkohén]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél、ラッパを吹くkohén]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél、城壁の祝いの奏者]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél、書記Shəmaʿyāhの父]]
+- [[Netanʾel-de-Kana-en-Galil|Gālīl（ガーリ゚ーㇽ゚）のKana（カナ）のNəthanʾél（ネ˘サ゚ンエーㇽ゚）]]
+- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Tsūʿāř（ツゥーʿアーㇽ）の息子]]
+- [[Netanʾel-fils-de-Yishay|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Yishay（イィシャィ）の息子]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子]]
+- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Kōnanyāhū（コーナンヤーフー）の兄弟]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
+- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、ラッパを吹くkohén（コヘーン）]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、城壁の祝いの奏者]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、書記Shəmaʿyāh（シェ˘マʿァヤー）の父]]
 
 ## どうして分かるのか
 

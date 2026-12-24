@@ -1,4 +1,4 @@
-# Mishmāʿ、Yishmāʿéʾlの息子
+# Mishmāʿ（ミㇱマーʿァ）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *sh*：「シャ」の最初の音です。
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mishmāʿ* / מִשְׁמָע)。この語は「聞こえるもの」という意味です。聞く、という動詞*shāmaʿ*から来ています。
+(*Mishmāʿ* / מִשְׁמָע)（ミㇱマーʿァ）。この語は「聞こえるもの」という意味です。聞く、という動詞*shāmaʿ*から来ています。
 
 ## 父と同じ動詞
 
-*shāmaʿ*は、息子の名の中にも、父の名の中にも聞き取れます。[[Yishmaʿeʾl|Yishmāʿéʾl]]は「**ʾÉl**は聞く」という意味です（*創世記* 16:11）。
+*shāmaʿ*は、息子の名の中にも、父の名の中にも聞き取れます。[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）は「**ʾÉl**（エーㇽ゚）は聞く」という意味です（*創世記* 16:11）。
 
-Mishmāʿは、十二人兄弟の五番目です。三つの名だけでできた節の、初めに来ます。「*Mishmāʿ、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]*」（*創世記* 25:14）。別の[[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]が、もっと後に[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]の部族にいます（*歴代誌上* 4:25）。
+Mishmāʿ（ミㇱマーʿァ）は、十二人兄弟の五番目です。三つの名だけでできた節の、初めに来ます。「*Mishmāʿ（ミㇱマーʿァ）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（ドゥーマー）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]*（マッサーʾ）」（*創世記* 25:14）。別の[[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（ミㇱマーʿァ）が、もっと後に[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族にいます（*歴代誌上* 4:25）。
 
 ## あわせて読む
 
-家：父[[Yishmaʿeʾl|Yishmāʿéʾl]]。
+家：父[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）。
 
-兄弟姉妹：[[Nevayot|Nəvāyōth]]、[[Qedar|Qédāř]]、[[ʾAdbeʾel|ʾAdbəʾél]]、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]、[[Ḥadad|Ḥădad]]、[[Temaʾ|Témāʾ]]、[[Yetur|Yətūř]]、[[Nafish|Nāfīsh]]、[[Qedmah|Qédmāh]]、[[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]。
+兄弟姉妹：[[Nevayot|Nəvāyōth]]（ネ˘ヴァーヨーㇲ゚）、[[Qedar|Qédāř]]（ʿケーダーㇽ）、[[ʾAdbeʾel|ʾAdbəʾél]]（アㇳ゙ベ˘エーㇽ゚）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（ミヴサーㇺ）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（ドゥーマー）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（マッサーʾ）、[[Ḥadad|Ḥădad]]（ʿハ˘ダㇳ゙）、[[Temaʾ|Témāʾ]]（テーマーʾ）、[[Yetur|Yətūř]]（イェ˘トゥーㇽ）、[[Nafish|Nāfīsh]]（ナーフィーㇱ）、[[Qedmah|Qédmāh]]（ʿケーㇳ゙マー）、[[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ、Mivsāmの息子]]
+- [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ（ミㇱマーʿァ）、Mivsām（ミヴサーㇺ）の息子]]
 
 ## どうして分かるのか
 

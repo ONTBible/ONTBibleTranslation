@@ -1,4 +1,4 @@
-# Mivsām、Shallumの息子
+# Mivsām（ミヴサーㇺ）、Shallum（シャッル゚ㇺ）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mivsām* / מִבְשָׂם)。この名は、香り、香油を言う*bosèm*から来ています。
+(*Mivsām* / מִבְשָׂם)（ミヴサーㇺ）。この名は、香り、香油を言う*bosèm*から来ています。
 
 ## 荒れ野から来た二つの名か
 
-[[Yishmaʿeʾl|Yishmāʿéʾl]]の[[Mivsam-fils-de-Yishmaʿeʾl|息子の一人]]はMivsāmといい、その次の子は[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]といいます（*創世記* 25:13-14）。ところが[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]の部族に、この二つの名がまたそろって出てきます。[[Shallum-fils-de-Shaʾul|Shallum]]の子Mivsāmと、その息子[[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]です（*歴代誌上* 4:25）。
+[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の[[Mivsam-fils-de-Yishmaʿeʾl|息子の一人]]はMivsām（ミヴサーㇺ）といい、その次の子は[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（ミㇱマーʿァ）といいます（*創世記* 25:13-14）。ところが[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族に、この二つの名がまたそろって出てきます。[[Shallum-fils-de-Shaʾul|Shallum]]（シャッル゚ㇺ）の子Mivsām（ミヴサーㇺ）と、その息子[[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（ミㇱマーʿァ）です（*歴代誌上* 4:25）。
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]は南に、[[Yishmaʿeʾl|Yishmāʿéʾl]]の人々が行き来する荒れ野のふちに住んでいました。家族がまじり合ったのかもしれません。本文は語っていません。
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）は南に、[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の人々が行き来する荒れ野のふちに住んでいました。家族がまじり合ったのかもしれません。本文は語っていません。
 
 ## あわせて読む
 
-家：父[[Shallum-fils-de-Shaʾul|Shallum]]。
+家：父[[Shallum-fils-de-Shaʾul|Shallum]]（シャッル゚ㇺ）。
 
-息子：[[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]。
+息子：[[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（ミㇱマーʿァ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām、Yishmāʿéʾlの息子]]
+- [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām（ミヴサーㇺ）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の息子]]
 
 ## どうして分かるのか
 

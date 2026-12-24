@@ -1,4 +1,4 @@
-# Mīkhāʾél、Zəvadyāhの父
+# Mīkhāʾél（ミーッハーエーㇽ゚）、Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）の父
 
 ## 発音
 
@@ -7,34 +7,34 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mīkhāʾél* / מִיכָאֵל)。この名は「**ʾÉl**のような者は誰か」という問いです。**ʾÉl**は神の名の一つです。
+(*Mīkhāʾél* / מִיכָאֵל)（ミーッハーエーㇽ゚）。この名は「**ʾÉl**（エーㇽ゚）のような者は誰か」という問いです。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## ほかにも多くの人が持つ名
 
-聖書では、十人ほどの男がMīkhāʾélといいます。*ダニエル書*で[[Yisraʾel|Yisřāʾél]]の民を守る[[Mikhaʾel|天の者]]の名でもあります。
+聖書では、十人ほどの男がMīkhāʾél（ミーッハーエーㇽ゚）といいます。*ダニエル書*で[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の民を守る[[Mikhaʾel|天の者]]の名でもあります。
 
-ここにいるのは、[[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]]の家族の人です。名が挙がるのは一度だけ、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]といっしょに[[Bavel|Bāvèl]]から帰る長[[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]]の父としてです（*エズラ記* 8:8）。
+ここにいるのは、[[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]]（シェ˘ファㇳヤー）の家族の人です。名が挙がるのは一度だけ、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）といっしょに[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰る長[[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）の父としてです（*エズラ記* 8:8）。
 
 ## あわせて読む
 
-息子：[[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]]。
+息子：[[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél、Mənashshèhの千人の長]]
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél、ʾĂvīḥayilの息子]]
-- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél、Baʿăséyāhの息子]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél、Bəřiʿāhの息子]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél、Yizřaḥyāhの息子]]
-- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél、Yəhōshāfātの息子]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél、Yəshīshayの息子]]
-- [[Mikhaʾel|Mīkhāʾél、malʾākh]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél、Səthūřの父]]
-- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél、ʿOmřīの父]]
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél（ミーッハーエーㇽ゚）、Mənashshèh（メ˘ナッシェ）の千人の長]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél（ミーッハーエーㇽ゚）、ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）の息子]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél（ミーッハーエーㇽ゚）、Baʿăséyāh（バʿア˘セーヤー）の息子]]
+- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél（ミーッハーエーㇽ゚）、Bəřiʿāh（ベ˘リʿアー）の息子]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél（ミーッハーエーㇽ゚）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél（ミーッハーエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél（ミーッハーエーㇽ゚）、Yəshīshay（イェ˘シーシャィ）の息子]]
+- [[Mikhaʾel|Mīkhāʾél（ミーッハーエーㇽ゚）、malʾākh（マㇽ゚アーッㇵ）]]
+- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél（ミーッハーエーㇽ゚）、Səthūř（セ˘ス゚ーㇽ）の父]]
+- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél（ミーッハーエーㇽ゚）、ʿOmřī（ʿオㇺリー）の父]]
 
 ## どうして分かるのか
 

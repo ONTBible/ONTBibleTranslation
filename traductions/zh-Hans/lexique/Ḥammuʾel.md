@@ -1,4 +1,4 @@
-# Ḥammūʾél
+# Ḥammūʾél（海姆穆¯埃勒）
 
 ## 读音
 
@@ -9,19 +9,19 @@
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 - *mm*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥammūʾél* / חַמּוּאֵל）。名字的末尾是 **ʾÉl**，上帝。开头是什么意思，不能确定。
+（*Ḥammūʾél* / חַמּוּאֵל）（海姆穆¯埃勒）。名字的末尾是 **ʾÉl**（埃勒），上帝。开头是什么意思，不能确定。
 
 ## 在名单中间
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] 支派只有一份短短的名单。Ḥammūʾél 就在中间。他是 [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] 的儿子，[[Zakkur-fils-de-Ḥammuʾel|Zakkūř]] 的父亲，[[Shimʿi-fils-de-Zakkur|Shimʿī]] 的祖父（*历代志上* 4:26）。这个孙子后来家口极多，有二十二个孩子。关于 Ḥammūʾél 自己，什么也没有讲，他的名字也没有在别处再出现。
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派只有一份短短的名单。Ḥammūʾél（海姆穆¯埃勒）就在中间。他是 [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（米什玛¯鄂）的儿子，[[Zakkur-fils-de-Ḥammuʾel|Zakkūř]]（扎克库¯尔）的父亲，[[Shimʿi-fils-de-Zakkur|Shimʿī]]（席姆依¯）的祖父（*历代志上* 4:26）。这个孙子后来家口极多，有二十二个孩子。关于 Ḥammūʾél（海姆穆¯埃勒）自己，什么也没有讲，他的名字也没有在别处再出现。
 
 ## 另见
 
-家人：父亲 [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]。
+家人：父亲 [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（米什玛¯鄂）。
 
-儿子：[[Zakkur-fils-de-Ḥammuʾel|Zakkūř]]。
+儿子：[[Zakkur-fils-de-Ḥammuʾel|Zakkūř]]（扎克库¯尔）。
 
 ## 我们从哪里知道
 

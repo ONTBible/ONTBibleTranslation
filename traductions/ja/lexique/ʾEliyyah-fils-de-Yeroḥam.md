@@ -1,4 +1,4 @@
-# ʾÉliyyāh、Yəřoḥāmの息子
+# ʾÉliyyāh（エーリ゚ッヤー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子
 
 ## 発音
 
@@ -8,26 +8,26 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÉliyyāh* / אֵלִיָּה)は「Yāhは神だ」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʾÉliyyāh* / אֵלִיָּה)（エーリ゚ッヤー）は「Yāhは神だ」という意味です。*Yāh*は**YHWH**の短い形です。
 
-## Kařmèl山の人ではない
+## Kařmèl（カㇽメㇽ゚）山の人ではない
 
-この名を見ると、[[ʾEliyyahu|ʾÉliyyāhū]]が思い浮かびます。神の名によって語り、[[Karmel|Kařmèl]]山の上で**YHWH**の祭壇を建て直した**nāvīʾ**です（*列王記上* 18:30）。ここにいるのは別の人です。[[Binyamin|Binyāmin]]の部族の人で、[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]の五番目の息子です（*歴代誌上* 8:27）。[[Bavel|Bāvèl]]からの帰還の後にも、この名を持つ人がもう二人います。二人とも、よその国の女性と結婚していました（*エズラ記* 10:21と10:26）。
+この名を見ると、[[ʾEliyyahu|ʾÉliyyāhū]]（エーリ゚ッヤーフー）が思い浮かびます。神の名によって語り、[[Karmel|Kařmèl]]（カㇽメㇽ゚）山の上で**YHWH**の祭壇を建て直した**nāvīʾ**（ナーヴィーʾ）です（*列王記上* 18:30）。ここにいるのは別の人です。[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の人で、[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）の五番目の息子です（*歴代誌上* 8:27）。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後にも、この名を持つ人がもう二人います。二人とも、よその国の女性と結婚していました（*エズラ記* 10:21と10:26）。
 
 ## あわせて読む
 
-家：父[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]。
+家：父[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）。
 
-兄弟：[[Shamsheray|Shamshəřay]]、[[Sheḥaryah|Shəḥařyāh]]、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]、[[Yaʿareshyah|Yaʿăřèshyāh]]、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]。
+兄弟：[[Shamsheray|Shamshəřay]]（シャㇺシェ˘ラィ）、[[Sheḥaryah|Shəḥařyāh]]（シェ˘ʿハㇽヤー）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]（ʿア˘サ゚ㇽ゚ヤー）、[[Yaʿareshyah|Yaʿăřèshyāh]]（ヤʿア˘レㇱヤー）、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[ʾEliyyah-de-la-famille-de-ʿElam|ʾÉliyyāh、ʿÉlāmの一族の人]]
-- [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh、Ḥāřimの一族のkohén]]
+- [[ʾEliyyah-de-la-famille-de-ʿElam|ʾÉliyyāh（エーリ゚ッヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh（エーリ゚ッヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
 
 ## どうして分かるのか
 

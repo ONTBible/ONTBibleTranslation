@@ -1,4 +1,4 @@
-# Sallūʾ，Yōʿéd 的后代
+# Sallūʾ（萨勒鲁¯′），Yōʿéd（约¯蔼德）的后代
 
 ## 读音
 
@@ -8,25 +8,25 @@
 - *ʾ*：写出来，但在这里不发音。
 - *ll*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
 （*Salluʾ* / סַלֻּא）。我们不知道这个名字是什么意思。
 
 ## 城里，他这个支派的第一个
 
-[[Yerushalayim|Yəřūshālayim]] 重新有了城墙，现在需要有人来住。Sallūʾ 就是住进城里的一个。==说到 [[Binyamin|Binyāmin]] 支派，名单最先写的就是他==，还列出了七代祖先（*尼希米记* 11:7）。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）重新有了城墙，现在需要有人来住。Sallūʾ（萨勒鲁¯′）就是住进城里的一个。==说到 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派，名单最先写的就是他==，还列出了七代祖先（*尼希米记* 11:7）。
 
-*历代志*有一份非常相近的名单。那里提到一个 [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]，也是 [[Meshullam-fils-de-Hodawyah|Məshullām]] 的儿子，但往上的祖先不同（*历代志上* 9:7）。也许是同一个人。
+*历代志*有一份非常相近的名单。那里提到一个 [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]（萨勒鲁¯′），也是 [[Meshullam-fils-de-Hodawyah|Məshullām]]（默舒勒拉¯姆）的儿子，但往上的祖先不同（*历代志上* 9:7）。也许是同一个人。
 
 ## 另见
 
-家人：父亲 [[Meshullam-fils-de-Yoʿed|Məshullām]]。
+家人：父亲 [[Meshullam-fils-de-Yoʿed|Məshullām]]（默舒勒拉¯姆）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ，Hōdawyāh 的孙子]]
+- [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ（萨勒鲁¯′），Hōdawyāh（荷¯达邬雅¯°）的孙子]]
 
 ## 我们从哪里知道
 

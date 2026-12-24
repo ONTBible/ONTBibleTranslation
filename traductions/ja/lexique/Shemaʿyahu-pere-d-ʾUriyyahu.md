@@ -1,4 +1,4 @@
-# Shəmaʿyāhū、ʾŪřiyyāhūの父
+# Shəmaʿyāhū（シェ˘マʿァヤーフー）、ʾŪřiyyāhū（ウーリッヤーフー）の父
 
 ## 発音
 
@@ -10,28 +10,28 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ)は「Yāhūは聞いた」という意味です。*Yāhū*は**YHWH**の短い形です。
+(*Shəmaʿyāhū* / שְׁמַעְיָהוּ)（シェ˘マʿァヤーフー）は「Yāhūは聞いた」という意味です。*Yāhū*は**YHWH**の短い形です。
 
 ## 殺された人の父
 
-Shəmaʿyāhūは[[ʾUriyyahu|ʾŪřiyyāhū]]の父です。この息子は、**YHWH**の名によって、[[Yerushalayim|Yəřūshālayim]]に向かって厳しい言葉を語りました。**mèlèkh**の[[Yehoyaqim|Yəhōyāqīm]]は、彼を剣で殺させました。
+Shəmaʿyāhū（シェ˘マʿァヤーフー）は[[ʾUriyyahu|ʾŪřiyyāhū]]（ウーリッヤーフー）の父です。この息子は、**YHWH**の名によって、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に向かって厳しい言葉を語りました。**mèlèkh**（メレ゚ッㇸ）の[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）は、彼を剣で殺させました。
 
-一家は、「森の町」[[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]の出です（*エレミヤ書* 26:20）。[[Dawid|Dāwid]]が[[Yerushalayim|Yəřūshālayim]]へ運び上げさせるまで、**YHWH**の箱が長く置かれていたのは、そこです。父について、本文はそれ以上何も語っていません。
+一家は、「森の町」[[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]（ʿキㇽヤㇲ゚・イェ˘ʿアーリーㇺ）の出です（*エレミヤ書* 26:20）。[[Dawid|Dāwid]]（ダーウィㇳ゙）が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ運び上げさせるまで、**YHWH**の箱が長く置かれていたのは、そこです。父について、本文はそれ以上何も語っていません。
 
 ## あわせて読む
 
-息子：[[ʾUriyyahu|ʾŪřiyyāhū]]。
+息子：[[ʾUriyyahu|ʾŪřiyyāhū]]（ウーリッヤーフー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū、Yəhōshāfātに遣わされたLéwī]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū、kohănīmの町々で分け与える人]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū、Kōnanyāhūの兄弟]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū、Dəlāyāhūの父]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū（シェ˘マʿァヤーフー）、kohănīm（コハ˘ニーㇺ）の町々で分け与える人]]
+- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Kōnanyāhū（コーナンヤーフー）の兄弟]]
+- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Dəlāyāhū（デ˘ラ゚ーヤーフー）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Shuppim，ʿĪř 的儿子
+# Shuppim（舒普皮姆），ʿĪř（依¯尔）的儿子
 
 ## 读音
 
@@ -9,29 +9,29 @@
 - *m*：要发出来：先发 *i*，再合上嘴唇发 *m*。
 - *pp*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shuppim* / שֻׁפִּם）。我们不知道这个名字是什么意思。
+（*Shuppim* / שֻׁפִּם）（舒普皮姆）。我们不知道这个名字是什么意思。
 
-## 总和 Ḥuppim 在一起
+## 总和 Ḥuppim（户普皮姆）在一起
 
-这个 Shuppim 从来不单独出现，总和他的兄弟 [[Ḥuppim-fils-de-ʿIr|Ḥuppim]] 写在一起。他们先是 [[ʿIr-pere-de-Shuppim|ʿĪř]] 的儿子（*历代志上* 7:12）。后来写到 [[Makhir-fils-de-Menashsheh|Mākhīř]] 的婚事，又提到他们，他的一个妻子似乎出自他们家（*历代志上* 7:15）。
+这个 Shuppim（舒普皮姆）从来不单独出现，总和他的兄弟 [[Ḥuppim-fils-de-ʿIr|Ḥuppim]]（户普皮姆）写在一起。他们先是 [[ʿIr-pere-de-Shuppim|ʿĪř]]（依¯尔）的儿子（*历代志上* 7:12）。后来写到 [[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔）的婚事，又提到他们，他的一个妻子似乎出自他们家（*历代志上* 7:15）。
 
-*民数记* 这卷书给 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] 写了两个儿子，名字相近，[[Muppim|Shəfūfām]] 和 [[Ḥuppim-fils-de-Binyamin|Ḥūfām]]（*民数记* 26:39）。也许说的是同样的家族。
+*民数记* 这卷书给 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）写了两个儿子，名字相近，[[Muppim|Shəfūfām]]（舍富¯法¯姆）和 [[Ḥuppim-fils-de-Binyamin|Ḥūfām]]（户¯法¯姆；*民数记* 26:39）。也许说的是同样的家族。
 
-[[Dawid|Dāwid]] 的时候，[[Shuppim-le-portier|另一个 Shuppim]] 看守西边的一道门（*历代志上* 26:16）。
+[[Dawid|Dāwid]]（达¯威德）的时候，[[Shuppim-le-portier|另一个 Shuppim（舒普皮姆）]] 看守西边的一道门（*历代志上* 26:16）。
 
 ## 另见
 
-家人：父亲 [[ʿIr-pere-de-Shuppim|ʿĪř]]。
+家人：父亲 [[ʿIr-pere-de-Shuppim|ʿĪř]]（依¯尔）。
 
-兄弟姐妹：[[Ḥuppim-fils-de-ʿIr|Ḥuppim]] 和 [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]。
+兄弟姐妹：[[Ḥuppim-fils-de-ʿIr|Ḥuppim]]（户普皮姆）和 [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]（玛亚˘桦¯°）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Shuppim-le-portier|Shuppīm，守门人]]
+- [[Shuppim-le-portier|Shuppīm（舒普皮¯姆），守门人]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Mattanyāh、Zattūʾの一族の人
+# Mattanyāh（マッタンヤー）、Zattūʾ（ザットゥーʾ）の一族の人
 
 ## 発音
 
@@ -8,25 +8,25 @@
 - *h*：語の終わりでは聞こえません。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mattanyāh* / מַתַּנְיָה)は「Yāhの贈り物」という意味です。Yāhは**YHWH**の短い形です。
+(*Mattanyāh* / מַתַּנְיָה)（マッタンヤー）は「Yāhの贈り物」という意味です。Yāhは**YHWH**の短い形です。
 
-## Zattūʾの三番目
+## Zattūʾ（ザットゥーʾ）の三番目
 
-節一つをへだてて、二つの一族にそれぞれMattanyāhがいます。[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]の一族は、[[Mattanyah-de-la-famille-de-ʿElam|自分たちのMattanyāh]]を最初に挙げています。[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]の一族は、この人を三番目に、[[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]]と[[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv]]の後に挙げています（*エズラ記* 10:26-27）。彼もまた、よその国の女性と結婚しました。名を挙げて選ばれた一族の長たちが、第十の月の一日から、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]とともに座って、こうした結婚を調べます（*エズラ記* 10:16）。
+節一つをへだてて、二つの一族にそれぞれMattanyāh（マッタンヤー）がいます。[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（ʿエーラ゚ーㇺ）の一族は、[[Mattanyah-de-la-famille-de-ʿElam|自分たちのMattanyāh（マッタンヤー）]]を最初に挙げています。[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（ザットゥーʾ）の一族は、この人を三番目に、[[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）と[[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）の後に挙げています（*エズラ記* 10:26-27）。彼もまた、よその国の女性と結婚しました。名を挙げて選ばれた一族の長たちが、第十の月の一日から、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに座って、こうした結婚を調べます（*エズラ記* 10:16）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh、Paḥath Mōʾāvの一族の人]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh、ʿÉlāmの一族の人]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh、Bānīの第二の一族の人]]
-- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh、ʿUzzīの曾祖父]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh、Ḥānānの祖父]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh、Yəʿīʾélの父]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh、賛美を歌い始める人]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh（マッタンヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh（マッタンヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh（マッタンヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh（マッタンヤー）、ʿUzzī（ʿウッズィー）の曾祖父]]
+- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh（マッタンヤー）、Ḥānān（ʿハーナーン）の祖父]]
+- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh（マッタンヤー）、Yəʿīʾél（イェ˘ʿイーエーㇽ゚）の父]]
+- [[Mattanyah-qui-entonne-la-louange|Mattanyāh（マッタンヤー）、賛美を歌い始める人]]
 
 ## どうして分かるのか
 

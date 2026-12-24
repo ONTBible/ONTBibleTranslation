@@ -1,4 +1,4 @@
-# Bənāyāh、Shimʿōnの部族の人
+# Bənāyāh（ベ˘ナーヤー）、Shimʿōn（シㇺʿオーン）の部族の人
 
 ## 発音
 
@@ -7,26 +7,26 @@
 - *be*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bənāyāh* / בְּנָיָה)。この名は「Yāhは建てた」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Bənāyāh* / בְּנָיָה)（ベ˘ナーヤー）。この名は「Yāhは建てた」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 七人の最後
 
-Bənāyāhは、七つの名が並ぶ行の最後です。みな[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]の部族の長です（*歴代誌上* 4:36）。[[Yesimiʾel|Yəsīmiʾél]]の後に挙げられています。
+Bənāyāh（ベ˘ナーヤー）は、七つの名が並ぶ行の最後です。みな[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族の長です（*歴代誌上* 4:36）。[[Yesimiʾel|Yəsīmiʾél]]（イェ˘スィーミエーㇽ゚）の後に挙げられています。
 
-本文はこの男たちについて、「*その名によって来た*」と言います。一人ずつ、自分の氏族の長として書き記されているのです（*歴代誌上* 4:38）。Bənāyāhについて分かっているのは、それだけです。よくある名でした。この名を持つ最も有名な人は、二世紀以上前の、[[Dawid|Dāwid]]の戦士です。
+本文はこの男たちについて、「*その名によって来た*」と言います。一人ずつ、自分の氏族の長として書き記されているのです（*歴代誌上* 4:38）。Bənāyāh（ベ˘ナーヤー）について分かっているのは、それだけです。よくある名でした。この名を持つ最も有名な人は、二世紀以上前の、[[Dawid|Dāwid]]（ダーウィㇳ゙）の戦士です。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Benayah-de-Pirʿaton|PiřʿāthōnのBənāyāh]]
-- [[Benayah-de-la-famille-de-Nevo|Bənāyāh、Nəvōの一族の人]]
-- [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh、Pařʿoshの一族の人]]
-- [[Benayah-de-la-famille-de-Paḥat-Moʾav|Bənāyāh、Paḥath Mōʾāvの一族の人]]
-- [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh、Bānīの第二の一族の人]]
-- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh、Yəʿīʾélの息子]]
+- [[Benayah-de-Pirʿaton|Piřʿāthōn（ピㇽʿアーソ゚ーン）のBənāyāh（ベ˘ナーヤー）]]
+- [[Benayah-de-la-famille-de-Nevo|Bənāyāh（ベ˘ナーヤー）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh（ベ˘ナーヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
+- [[Benayah-de-la-famille-de-Paḥat-Moʾav|Bənāyāh（ベ˘ナーヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh（ベ˘ナーヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh（ベ˘ナーヤー）、Yəʿīʾél（イェ˘ʿイーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

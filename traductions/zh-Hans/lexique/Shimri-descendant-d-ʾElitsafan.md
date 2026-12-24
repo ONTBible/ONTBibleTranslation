@@ -1,4 +1,4 @@
-# Shimřī，ʾĔlītsāfān 的后代
+# Shimřī（席姆哩¯），ʾĔlītsāfān（艾˘利¯察¯法¯恩）的后代
 
 ## 读音
 
@@ -8,21 +8,21 @@
 - *m*：要发出来：先发 *i*，再合上嘴唇发 *m*。
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shimřī* / שִׁמְרִי）和 *shāmař* 有关，就是看守、照看。
+（*Shimřī* / שִׁמְרִי）（席姆哩¯）和 *shāmař* 有关，就是看守、照看。
 
 ## 十四个人里的第七个
 
-响应 [[Ḥizqiyyahu|Ḥizqiyyāhū]] 的 [[Lewi|Ləwiyyim]]，一家来两个，一家一家地写。Shimřī 和 [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél]] 代表 [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] 的子孙（*历代志下* 29:13）。Shimřī 是名单上的第七个名字。他和其他人一起召集自己的弟兄，作好准备，然后进去洁净 **YHWH** 的殿（*历代志下* 29:15）。
+响应 [[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）的 [[Lewi|Ləwiyyim]]（乐威伊易姆），一家来两个，一家一家地写。Shimřī（席姆哩¯）和 [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél]]（耶依¯埃勒）代表 [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（艾˘利¯察¯法¯恩）的子孙（*历代志下* 29:13）。Shimřī（席姆哩¯）是名单上的第七个名字。他和其他人一起召集自己的弟兄，作好准备，然后进去洁净 **YHWH** 的殿（*历代志下* 29:15）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Shimri-fils-de-Shemaʿyah|Shimřī，Shəmaʿyāh 的儿子]]
-- [[Shimri-fils-de-Ḥosah|Shimřī，Ḥosāh 的儿子]]
-- [[Shimri-pere-de-Yediʿaʾel|Shimřī，Yədīʿăʾél 的父亲]]
+- [[Shimri-fils-de-Shemaʿyah|Shimřī（席姆哩¯），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Shimri-fils-de-Ḥosah|Shimřī（席姆哩¯），Ḥosāh（豁萨¯°）的儿子]]
+- [[Shimri-pere-de-Yediʿaʾel|Shimřī（席姆哩¯），Yədīʿăʾél（耶迪¯亚˘埃勒）的父亲]]
 
 ## 我们从哪里知道
 

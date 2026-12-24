@@ -1,4 +1,4 @@
-# Yəhūdāh，Yōséf 的儿子
+# Yəhūdāh（耶胡¯达¯°），Yōséf（约¯塞夫）的儿子
 
 ## 读音
 
@@ -8,37 +8,37 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας）。希腊文转写的是一个希伯来名字，有一位母亲解释过它。[[Leʾah|Léʾāh]] 给儿子起名时说：“*这一次，我要赞美 **YHWH***”（*创世记* 29:35）。
+（*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας）（耶胡¯达¯°）。希腊文转写的是一个希伯来名字，有一位母亲解释过它。[[Leʾah|Léʾāh]]（莱阿¯°）给儿子起名时说：“*这一次，我要赞美 **YHWH***”（*创世记* 29:35）。
 
 ## 他用的是自己支派的名字
 
-[[Dawid|Dāwid]] 和他所有的后代，都属于 Yəhūdāh 支派。支派的祖先，[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] 的儿子 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]，也在这同一份名单里，就在三节以后（*路加福音* 3:33）。
+[[Dawid|Dāwid]]（达¯威德）和他所有的后代，都属于 Yəhūdāh（耶胡¯达¯°）支派。支派的祖先，[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）的儿子 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°），也在这同一份名单里，就在三节以后（*路加福音* 3:33）。
 
-这一位晚得多。他在 [[Dawid|Dāwid]] 之后，列王的时代。他的父亲是 [[Yosef-fils-de-Ionan|Yōséf]]，儿子是 [[Shimʿon-fils-de-Yehudah|Shimʿōn]]（*路加福音* 3:30）。
+这一位晚得多。他在 [[Dawid|Dāwid]]（达¯威德）之后，列王的时代。他的父亲是 [[Yosef-fils-de-Ionan|Yōséf]]（约¯塞夫），儿子是 [[Shimʿon-fils-de-Yehudah|Shimʿōn]]（席姆俄¯恩；*路加福音* 3:30）。
 
 ## 另见
 
-家人：父亲 [[Yosef-fils-de-Ionan|Yōséf]]。
+家人：父亲 [[Yosef-fils-de-Ionan|Yōséf]]（约¯塞夫）。
 
-儿子：[[Shimʿon-fils-de-Yehudah|Shimʿōn]]。
+儿子：[[Shimʿon-fils-de-Yehudah|Shimʿōn]]（席姆俄¯恩）。
 
 ## 同名的人
 
 另有十一个人也叫这个名字。
 
-- [[Yehudah-de-Galil|Gālīl 的 Yəhūdāh]]
-- [[Yehudah-de-la-rue-Droite|直街的 Yəhūdāh]]
-- [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]
-- [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh，娶了外族女人的 Léwī]]
-- [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh，在城墙上第一支队伍里的人]]
-- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh，Yaʿăqov 的儿子]]
-- [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh，Yéshūaʿ 的兄弟]]
-- [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh，Yaʿăqov 的儿子，那位 shālīaḥ]]
-- [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh，城墙庆典上的乐手]]
-- [[Yehudah-second-sur-la-ville|Yəhūdāh，城里的第二号首领]]
-- [[Yehudah-surnomme-Barsabbas|Yəhūdāh，外号 Barsabbas]]
+- [[Yehudah-de-Galil|Gālīl（加¯利¯勒）的 Yəhūdāh（耶胡¯达¯°）]]
+- [[Yehudah-de-la-rue-Droite|直街的 Yəhūdāh（耶胡¯达¯°）]]
+- [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]（耶胡¯达¯°·以¯什-客哩伊约¯思）
+- [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh（耶胡¯达¯°），娶了外族女人的 Léwī（莱威¯）]]
+- [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh（耶胡¯达¯°），在城墙上第一支队伍里的人]]
+- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh（耶胡¯达¯°），Yaʿăqov（雅亚˘廓弗）的儿子]]
+- [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh（耶胡¯达¯°），Yéshūaʿ（叶舒¯娅鄂）的兄弟]]
+- [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh（耶胡¯达¯°），Yaʿăqov（雅亚˘廓弗）的儿子，那位 shālīaḥ（沙¯利¯娅合）]]
+- [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh（耶胡¯达¯°），城墙庆典上的乐手]]
+- [[Yehudah-second-sur-la-ville|Yəhūdāh（耶胡¯达¯°），城里的第二号首领]]
+- [[Yehudah-surnomme-Barsabbas|Yəhūdāh（耶胡¯达¯°），外号 Barsabbas（巴洱萨卜巴斯）]]
 
 ## 我们从哪里知道
 

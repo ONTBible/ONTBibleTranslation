@@ -1,4 +1,4 @@
-# Shəvanyāh 家族的 Yōséf
+# Shəvanyāh（舍瓦恩雅¯°）家族的 Yōséf（约¯塞夫）
 
 ## 读音
 
@@ -6,27 +6,27 @@
 
 - *s*：像“三”(sān)的 s，夹在两个元音之间也一样。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yōséf* / יוֹסֵף）的意思是“他添加”。
+（*Yōséf* / יוֹסֵף）（约¯塞夫）的意思是“他添加”。
 
-## kohănīm 里的一个 Yōséf
+## kohănīm（科哈˘尼¯姆）里的一个 Yōséf（约¯塞夫）
 
-最有名的 Yōséf，是 [[Yosef-fils-de-Yaʿaqov|Yaʿăqov 的儿子]]，他被兄弟卖掉，后来在 [[Mitsrayim|Mitsřayim]] 掌了大权。这一个比他晚一千多年。他在 [[Yerushalayim|Yəřūshālayim]] 的圣所供职，是自己家族 [[Shevanyah-kohen-chef-de-famille|Shəvanyāh]] 家的首领（*尼希米记* 12:14）。从 [[Bavel|Bāvèl]] 归来的首领名单，在这个位置写的却是 Shəkhanyāh（*尼希米记* 12:3）。在希伯来文里，只差一个字母，而且那两个字母很像。
+最有名的 Yōséf（约¯塞夫），是 [[Yosef-fils-de-Yaʿaqov|Yaʿăqov（雅亚˘廓弗）的儿子]]，他被兄弟卖掉，后来在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）掌了大权。这一个比他晚一千多年。他在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的圣所供职，是自己家族 [[Shevanyah-kohen-chef-de-famille|Shəvanyāh]]（舍瓦恩雅¯°）家的首领（*尼希米记* 12:14）。从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的首领名单，在这个位置写的却是 Shəkhanyāh（舍桦恩雅¯°；*尼希米记* 12:3）。在希伯来文里，只差一个字母，而且那两个字母很像。
 
 ## 同名的人
 
 另有九个人也叫这个名字。
 
-- [[Yosef-de-Harimataia|Harimathaia 的 Yōséf]]
-- [[Yosef-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Yōséf]]
-- [[Yosef-appele-Barsabbas|Yōséf，又叫 Barsabbas]]
-- [[Yosef-fils-d-ʾAsaf|Yōséf，ʾĀsāf 的儿子]]
-- [[Yosef-fils-de-Ionan|Yōséf，Iōnan 的儿子]]
-- [[Yosef-fils-de-Mattityah|Yōséf，Mattithyāh 的儿子]]
-- [[Yosef-fils-de-Yaʿaqov|Yōséf，Yaʿăqov 的儿子]]
-- [[Yosef-pere-de-Yigʾal|Yōséf，Yigʾāl 的父亲]]
-- [[Yosef-epoux-de-Miryam|Yōséf，Miřyām 的丈夫]]
+- [[Yosef-de-Harimataia|Harimathaia（哈喱玛撒怡娅）的 Yōséf（约¯塞夫）]]
+- [[Yosef-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Yōséf（约¯塞夫）]]
+- [[Yosef-appele-Barsabbas|Yōséf（约¯塞夫），又叫 Barsabbas（巴洱萨卜巴斯）]]
+- [[Yosef-fils-d-ʾAsaf|Yōséf（约¯塞夫），ʾĀsāf（阿¯萨¯夫）的儿子]]
+- [[Yosef-fils-de-Ionan|Yōséf（约¯塞夫），Iōnan（怡欧¯纳恩）的儿子]]
+- [[Yosef-fils-de-Mattityah|Yōséf（约¯塞夫），Mattithyāh（玛特提思雅¯°）的儿子]]
+- [[Yosef-fils-de-Yaʿaqov|Yōséf（约¯塞夫），Yaʿăqov（雅亚˘廓弗）的儿子]]
+- [[Yosef-pere-de-Yigʾal|Yōséf（约¯塞夫），Yigʾāl（易格阿¯勒）的父亲]]
+- [[Yosef-epoux-de-Miryam|Yōséf（约¯塞夫），Miřyām（米尔雅¯姆）的丈夫]]
 
 ## 我们从哪里知道
 

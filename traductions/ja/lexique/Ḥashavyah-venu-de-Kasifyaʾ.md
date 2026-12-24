@@ -1,4 +1,4 @@
-# Ḥăshavyāh、Kāsifyāʾから来た人
+# Ḥăshavyāh（ʿハ˘シャヴヤー）、Kāsifyāʾ（カースィㇷヤーʾ）から来た人
 
 ## 発音
 
@@ -9,32 +9,32 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה)は「Yāhは心にとめた」という意味です。Yāhは**YHWH**の短い形です。
+(*Ḥăshavyāh* / חֲשַׁבְיָה)（ʿハ˘シャヴヤー）は「Yāhは心にとめた」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 道の途中の助け手
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]は、[[Yerushalayim|Yəřūshālayim]]へ向かう途中、仲間とともに川のほとりに宿営しています。聖所の務めをする[[Lewi|Léwī]]の人がいません。使いの者たちが、[[Kasifyaʾ|Kāsifyāʾ]]でそうした人を見つけます。Ḥăshavyāhは、[[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]]と、二人の親族二十人とともにやって来ます。[[Merari|Məřāřī]]の一族です（*エズラ記* 8:19）。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ向かう途中、仲間とともに川のほとりに宿営しています。聖所の務めをする[[Lewi|Léwī]]（レ゚ーウィー）の人がいません。使いの者たちが、[[Kasifyaʾ|Kāsifyāʾ]]（カースィㇷヤーʾ）でそうした人を見つけます。Ḥăshavyāh（ʿハ˘シャヴヤー）は、[[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]]（イェ˘シャʿァヤー）と、二人の親族二十人とともにやって来ます。[[Merari|Məřāřī]]（メ˘ラーリー）の一族です（*エズラ記* 8:19）。
 
-[[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]]とともに、彼は、神の家のためにささげられた銀と金と器を、旅の終わりまで預かります（*エズラ記* 8:24）。
+[[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]]（シェーレーヴェ˘ヤー）とともに、彼は、神の家のためにささげられた銀と金と器を、旅の終わりまで預かります（*エズラ記* 8:24）。
 
 ## かわるがわる歌う
 
-後に、Ḥăshavyāhという人が、[[Lewi|Ləwiyyim]]の中で、民の誓約の文書に印を押します（*ネヘミヤ記* 10:12 (10:11)）。
+後に、Ḥăshavyāh（ʿハ˘シャヴヤー）という人が、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の中で、民の誓約の文書に印を押します（*ネヘミヤ記* 10:12 (10:11)）。
 
-[[Lewi|Ləwiyyim]]の長たちの先頭にも、この名が見つかります。[[Dawid|Dāwid]]が求めたとおりに、二つの組が向かい合って立ち、「*組と組とがかわるがわる*」神をたたえ、感謝するのです（*ネヘミヤ記* 12:24）。おそらく同じ人ですが、こうした一覧は彼の父を挙げていません。
+[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長たちの先頭にも、この名が見つかります。[[Dawid|Dāwid]]（ダーウィㇳ゙）が求めたとおりに、二つの組が向かい合って立ち、「*組と組とがかわるがわる*」神をたたえ、感謝するのです（*ネヘミヤ記* 12:24）。おそらく同じ人ですが、こうした一覧は彼の父を挙げていません。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh、Ḥilqiyyāhの一族の人]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh、Qəʿīlāhの長]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh、ʾĂmatsyāhの息子]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh、Būnnīの息子]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh、Mattanyāhの息子]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh、Qəmūʾélの息子]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）の一族の人]]
+- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəʿīlāh（ʿケ˘ʿイーラ゚ー）の長]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、ʾĂmatsyāh（ア˘マツヤー）の息子]]
+- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh（ʿハ˘シャヴヤー）、Būnnī（ブーンニー）の息子]]
+- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Mattanyāh（マッタンヤー）の息子]]
+- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəmūʾél（ʿケ˘ムーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

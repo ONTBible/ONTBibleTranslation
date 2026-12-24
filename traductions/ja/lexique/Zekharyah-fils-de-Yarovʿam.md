@@ -1,4 +1,4 @@
-# Zəkhařyāh、Yāřovʿāmの息子
+# Zəkhařyāh（ゼ˘ッハㇽヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子
 
 ## 発音
 
@@ -9,47 +9,47 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zəkhařyāh* / זְכַרְיָה)。この名は「Yāhは思い出した」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Zəkhařyāh* / זְכַרְיָה)（ゼ˘ッハㇽヤー）。この名は「Yāhは思い出した」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 六か月
 
-父[[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]は、41年の間王でした。Zəkhařyāhのほうは、[[Shomron|Shoməřōn]]で六か月しかもちません（*列王記下* 15:8）。この書は、彼が父たちと同じように**řaʿ**であることを行った、と言います。
+父[[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]（ヤーロヴʿアーㇺ）は、41年の間王でした。Zəkhařyāh（ゼ˘ッハㇽヤー）のほうは、[[Shomron|Shoməřōn]]（ショメ˘ローン）で六か月しかもちません（*列王記下* 15:8）。この書は、彼が父たちと同じように**řaʿ**（ラʿァ）であることを行った、と言います。
 
-[[Shallum-fils-de-Yavesh|Shallūm]]という男が、彼に対してたくらみます。==民の前で彼を打ち、殺し、その座を奪います==（*列王記下* 15:10）。
+[[Shallum-fils-de-Yavesh|Shallūm]]（シャッル゚ーㇺ）という男が、彼に対してたくらみます。==民の前で彼を打ち、殺し、その座を奪います==（*列王記下* 15:10）。
 
 ## 四代目
 
-そこで本文は、古い約束に目をとめます。**YHWH**は、Zəkhařyāhの祖父の祖父[[Yehuʾ|Yéhūʾ]]に、こう言っていました。「*四代目までの子らが、あなたのために、[[Yisraʾel|Yisřāʾél]]の王座に座る*」（*列王記下* 15:12）。
+そこで本文は、古い約束に目をとめます。**YHWH**は、Zəkhařyāh（ゼ˘ッハㇽヤー）の祖父の祖父[[Yehuʾ|Yéhūʾ]]（イェーフーʾ）に、こう言っていました。「*四代目までの子らが、あなたのために、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の王座に座る*」（*列王記下* 15:12）。
 
-数はぴったり合います。[[Yehuʾ|Yéhūʾ]]の後、[[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]]、[[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]]、[[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]、Zəkhařyāhが王になりました。この家族から王座に上る人は、もう誰もいません。
+数はぴったり合います。[[Yehuʾ|Yéhūʾ]]（イェーフーʾ）の後、[[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）、[[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]]（ヨーアーㇱ）、[[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]（ヤーロヴʿアーㇺ）、Zəkhařyāh（ゼ˘ッハㇽヤー）が王になりました。この家族から王座に上る人は、もう誰もいません。
 
 ## あわせて読む
 
-家：父[[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]。
+家：父[[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]（ヤーロヴʿアーㇺ）。
 
 ## 同じ名の人
 
 ほかに17人がこの名を持っています。
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh、ʿIddōʾの一族の人]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh、Pařʿoshの一族の人]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh、ʿÉlāmの一族の人]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh、Yəhōshāfātの時代の長]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh、ʿÈzřāʾの左に立つ人]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh、ʾIddōのもとへ遣わされた人]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh、ʾĂmařyāhの息子]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh、Bévayの息子]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh、Pashḥūřの息子]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh、Yōnāthānの息子]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh、Yəhōyādāʿの息子]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh、Shilonīの息子]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh、祝いでラッパを吹く人]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh、nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh、ʾĂvīの父]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh、Yōḥānānの父]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh、神殿の工事の監督]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿIddōʾ（ʿイッドーʾ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂmařyāh（ア˘マㇽヤー）の息子]]
+- [[Zekharyah-fils-de-Bevay|Zəkhařyāh（ゼ˘ッハㇽヤー）、Bévay（ベーヴァィ）の息子]]
+- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pashḥūř（パㇱʿフーㇽ）の息子]]
+- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōnāthān（ヨーナーサ゚ーン）の息子]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]
+- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh（ゼ˘ッハㇽヤー）、Shilonī（シロ゚ニー）の息子]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh（ゼ˘ッハㇽヤー）、祝いでラッパを吹く人]]
+- [[Zekharyah-le-naviʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）]]
+- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂvī（ア˘ヴィー）の父]]
+- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh（ゼ˘ッハㇽヤー）、神殿の工事の監督]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# ʿĂdāyāh、Yōyāřīvの息子
+# ʿĂdāyāh（ʿア˘ダーヤー）、Yōyāřīv（ヨーヤーリーヴ）の息子
 
 ## 発音
 
@@ -7,29 +7,29 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂdāyāh* / עֲדָיָה)は「**YHWH**は身を飾った」という意味です。飾りを身につけるときの言い方です。
+(*ʿĂdāyāh* / עֲדָיָה)（ʿア˘ダーヤー）は「**YHWH**は身を飾った」という意味です。飾りを身につけるときの言い方です。
 
 ## 道の半ばにいる先祖
 
-[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]は[[Yehudah|Yəhūdāh]]の部族の人で、[[Bavel|Bāvèl]]からの帰還の後、[[Yerushalayim|Yəřūshālayim]]に住む長の一人です。節は、彼の家族を七つの名でさかのぼります。ʿĂdāyāhは、彼から数えて四番目です（*ネヘミヤ記* 11:5）。この時代の[[Yerushalayim|Yəřūshālayim]]には[[ʿAdayah-fils-de-Yeroḥam|同じ名のkohén]]が住んでいて、同じ章に出てきます（*ネヘミヤ記* 11:12）。部族も世代も違います。
+[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]（マʿア˘セーヤー）は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族の人で、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む長の一人です。節は、彼の家族を七つの名でさかのぼります。ʿĂdāyāh（ʿア˘ダーヤー）は、彼から数えて四番目です（*ネヘミヤ記* 11:5）。この時代の[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）には[[ʿAdayah-fils-de-Yeroḥam|同じ名のkohén（コヘーン）]]が住んでいて、同じ章に出てきます（*ネヘミヤ記* 11:12）。部族も世代も違います。
 
 ## あわせて読む
 
-家：父[[Yoyariv-fils-de-Zekharyah|Yōyāřīv]]。
+家：父[[Yoyariv-fils-de-Zekharyah|Yōyāřīv]]（ヨーヤーリーヴ）。
 
-息子：[[Ḥazayah|Ḥăzāyāh]]。
+息子：[[Ḥazayah|Ḥăzāyāh]]（ʿハ˘ザーヤー）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh、Bānīの第一の一族の人]]
-- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh、Bānīの第二の一族の人]]
-- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh、Shimʿīの息子]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh、Yəřoḥāmの息子]]
-- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh、Yədīdāhの父]]
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh（ʿア˘ダーヤー）、Bānī（バーニー）の第一の一族の人]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh（ʿア˘ダーヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh（ʿア˘ダーヤー）、Shimʿī（シㇺʿイー）の息子]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh（ʿア˘ダーヤー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
+- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh（ʿア˘ダーヤー）、Yədīdāh（イェ˘ディーダー）の父]]
 
 ## どうして分かるのか
 

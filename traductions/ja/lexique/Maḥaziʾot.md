@@ -1,4 +1,4 @@
-# Maḥăzīʾōth
+# Maḥăzīʾōth（マʿハ˘ズィーオーㇲ゚）
 
 ## 発音
 
@@ -8,19 +8,19 @@
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Maḥăzīʾōth* / מַחֲזִיאוֹת)は「幻」という意味です。
+(*Maḥăzīʾōth* / מַחֲזִיאוֹת)（マʿハ˘ズィーオーㇲ゚）は「幻」という意味です。
 
 ## 見る者の息子
 
-父の[[Heman-le-chanteur|Hémān]]は「*ḥozéh*」、神の見せるものを見る人と呼ばれています（*歴代誌上* 25:5）。この呼び名と息子の名は、同じ動詞*ḥāzāh*、幻のうちに見る、から来ています。Maḥăzīʾōthは一覧の最後、十四番目です（*歴代誌上* 25:4）。くじ引きでは、もう少しで最後になるところでした。二十四の歌の組のうち、二十三番目です（*歴代誌上* 25:30）。
+父の[[Heman-le-chanteur|Hémān]]（ヘーマーン）は「*ḥozéh*」、神の見せるものを見る人と呼ばれています（*歴代誌上* 25:5）。この呼び名と息子の名は、同じ動詞*ḥāzāh*、幻のうちに見る、から来ています。Maḥăzīʾōth（マʿハ˘ズィーオーㇲ゚）は一覧の最後、十四番目です（*歴代誌上* 25:4）。くじ引きでは、もう少しで最後になるところでした。二十四の歌の組のうち、二十三番目です（*歴代誌上* 25:30）。
 
 ## あわせて読む
 
-家：父[[Heman-le-chanteur|Hémān]]。
+家：父[[Heman-le-chanteur|Hémān]]（ヘーマーン）。
 
-兄弟：[[Buqqiyyahu|Buqqiyyāhū]]、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]、[[Yerimot-fils-de-Heman|Yəřīmōth]]、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]、[[Ḥanani-fils-de-Heman|Ḥănānī]]、[[ʾEliʾatah|ʾĔlīʾāthāh]]、[[Giddalti|Giddaltī]]、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]、[[Yoshbeqashah|Yoshbəqāshāh]]、[[Malloti|Mallōthī]]、ほか。
+兄弟：[[Buqqiyyahu|Buqqiyyāhū]]（ブッʿキッヤーフー）、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]（マッタンヤーフー）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]（シェ˘ヴゥーエーㇽ゚）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（ʿハ˘ナーニー）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（エ˘リ゚ーアーサ゚ー）、[[Giddalti|Giddaltī]]（ギッダㇽ゚ティー）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（ロマㇺティー・ʿエゼㇽ）、[[Yoshbeqashah|Yoshbəqāshāh]]（ヨㇱベ˘ʿカーシャー）、[[Malloti|Mallōthī]]（マッロ゚ース゚ィー）、ほか。
 
 ## どうして分かるのか
 

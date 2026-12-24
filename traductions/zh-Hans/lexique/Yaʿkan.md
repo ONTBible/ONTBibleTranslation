@@ -1,4 +1,4 @@
-# Yaʿkān
+# Yaʿkān（雅鄂卡¯恩）
 
 ## 读音
 
@@ -7,21 +7,21 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yaʿkān* / יַעְכָּן）。这个名字是什么意思，我们不知道。它在圣经里只出现一次。
+（*Yaʿkān* / יַעְכָּן）（雅鄂卡¯恩）。这个名字是什么意思，我们不知道。它在圣经里只出现一次。
 
 ## 七个里的一个
 
-[[Gad-fils-de-Yaʿaqov|Gād]] 支派的首领刚刚点完名，文本又加上“*他们的兄弟，按着父家*”，也就是他们的亲族（*历代志上* 5:13）。一共七个人，Yaʿkān 是第五个。
+[[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）支派的首领刚刚点完名，文本又加上“*他们的兄弟，按着父家*”，也就是他们的亲族（*历代志上* 5:13）。一共七个人，Yaʿkān（雅鄂卡¯恩）是第五个。
 
-下一节给他们的父亲 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] 列出了一长串祖先。这家人住在 [[Gilʿad|Gilʿād]] 和 [[Bashan|Bāshān]]，[[Yarden|Yařdén]] 东边放牧的地方（*历代志上* 5:16）。
+下一节给他们的父亲 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（阿˘维¯海易勒）列出了一长串祖先。这家人住在 [[Gilʿad|Gilʿād]]（吉勒亚¯德）和 [[Bashan|Bāshān]]（巴¯沙¯恩），[[Yarden|Yařdén]]（雅尔代恩）东边放牧的地方（*历代志上* 5:16）。
 
 ## 另见
 
-家人：父亲 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]。
+家人：父亲 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（阿˘维¯海易勒）。
 
-兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]]、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]、[[Yoray|Yōřay]]、[[Ziaʿ|Zīaʿ]] 和 [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]。
+兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]]（米¯桦¯埃勒）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（默舒勒拉¯姆）、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]（榭瓦鄂）、[[Yoray|Yōřay]]（约¯喇伊）、[[Ziaʿ|Zīaʿ]]（济¯娅鄂）和 [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]（蔼苇尔）。
 
 ## 我们从哪里知道
 

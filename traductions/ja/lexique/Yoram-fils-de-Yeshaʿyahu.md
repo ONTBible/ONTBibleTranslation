@@ -1,4 +1,4 @@
-# Yořām、Yəshaʿyāhūの息子
+# Yořām（ヨラーㇺ）、Yəshaʿyāhū（イェ˘シャʿァヤーフー）の息子
 
 ## 発音
 
@@ -7,25 +7,25 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yořām* / יֹרָם)は、「**YHWH**は高い」という意味です。
+(*Yořām* / יֹרָם)（ヨラーㇺ）は、「**YHWH**は高い」という意味です。
 
-## Moshèhの子孫
+## Moshèh（モシェ）の子孫
 
-[[Mosheh|Moshèh]]には二人の息子がいました。二番目の[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]から、五つの名の続く線が出ます。[[Reḥavyah|Řəḥavyāhū]]、Yəshaʿyāhū、Yořām、[[Zikhri-fils-de-Yoram|Zikhřī]]、[[Shelomot-fils-de-Zikhri|Shəlomōth]]です（*歴代誌上* 26:25）。Yořāmはその真ん中です。父のYəshaʿyāhūは、別の章が[[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]]と呼ぶ人かもしれません（*歴代誌上* 24:21）。書がこの線をさかのぼるのは、最後の人、Yořāmの孫[[Shelomot-fils-de-Zikhri|Shəlomōth]]を紹介するためです。[[Dawid|Dāwid]]の時代に**YHWH**の宝を守るのは、この人です。
+[[Mosheh|Moshèh]]（モシェ）には二人の息子がいました。二番目の[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）から、五つの名の続く線が出ます。[[Reḥavyah|Řəḥavyāhū]]（レ˘ʿハヴヤーフー）、Yəshaʿyāhū（イェ˘シャʿァヤーフー）、Yořām（ヨラーㇺ）、[[Zikhri-fils-de-Yoram|Zikhřī]]（ズィッㇶリー）、[[Shelomot-fils-de-Zikhri|Shəlomōth]]（シェ˘ロ゚モーㇲ゚）です（*歴代誌上* 26:25）。Yořām（ヨラーㇺ）はその真ん中です。父のYəshaʿyāhū（イェ˘シャʿァヤーフー）は、別の章が[[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]]（イィッシッヤー）と呼ぶ人かもしれません（*歴代誌上* 24:21）。書がこの線をさかのぼるのは、最後の人、Yořām（ヨラーㇺ）の孫[[Shelomot-fils-de-Zikhri|Shəlomōth]]（シェ˘ロ゚モーㇲ゚）を紹介するためです。[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に**YHWH**の宝を守るのは、この人です。
 
 ## あわせて読む
 
-家：父かもしれない[[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]]。
+家：父かもしれない[[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]]（イィッシッヤー）。
 
-息子：[[Zikhri-fils-de-Yoram|Zikhřī]]。
+息子：[[Zikhri-fils-de-Yoram|Zikhřī]]（ズィッㇶリー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Yoram-fils-de-Toʿi|Yōřām、Toʿīの息子]]
+- [[Yoram-fils-de-Toʿi|Yōřām（ヨーラーㇺ）、Toʿī（トʿイー）の息子]]
 
 ## どうして分かるのか
 

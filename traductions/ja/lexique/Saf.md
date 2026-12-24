@@ -1,24 +1,24 @@
-# Saf
+# Saf（サㇷ）
 
 ## 発音
 
 *SAF* — 一音節です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Saf* / סַף)。ヘブライ語の*saf*という語は、敷居、または鉢を言います。この名がそこから来ているのかどうかは、分かっていません。
+(*Saf* / סַף)（サㇷ）。ヘブライ語の*saf*（サㇷ）という語は、敷居、または鉢を言います。この名がそこから来ているのかどうかは、分かっていません。
 
 ## 戦いで倒れる
 
-Safは[[Pelishtim|Pəlishtīm]]の戦士で、[[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]]の子孫です。[[Dawid|Dāwid]]の部下たちとの戦いで、[[Sibbekhay|Sibbəkhay]]に打たれて死にます（*サムエル記下* 21:18）。
+Saf（サㇷ）は[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）の戦士で、[[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]]（ラーファー）の子孫です。[[Dawid|Dāwid]]（ダーウィㇳ゙）の部下たちとの戦いで、[[Sibbekhay|Sibbəkhay]]（スィッベ˘ッハィ）に打たれて死にます（*サムエル記下* 21:18）。
 
-この戦いを語るもう一つの物語では、細かい点が二つ違います。男の名は*Sippay*で、戦いの場所は[[Gov|Gōv]]ではなく[[Gezer|Gèzèř]]です（*歴代誌上* 20:4）。そして、[[Pelishtim|Pəlishtīm]]は屈服させられた、とつけ加えています。
+この戦いを語るもう一つの物語では、細かい点が二つ違います。男の名は*Sippay*で、戦いの場所は[[Gov|Gōv]]（ゴーヴ）ではなく[[Gezer|Gèzèř]]（ゲゼㇽ）です（*歴代誌上* 20:4）。そして、[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）は屈服させられた、とつけ加えています。
 
 ## あわせて読む
 
-家：父[[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]]。
+家：父[[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]]（ラーファー）。
 
-兄弟：[[Golyat|Golyath]]、[[Yishbo-Benov|Yishbō Bənov]]、[[Laḥmi|Laḥmī]]。
+兄弟：[[Golyat|Golyath]]（ゴㇽ゚ヤㇲ゚）、[[Yishbo-Benov|Yishbō Bənov]]（イィㇱボー・ベ˘ノヴ）、[[Laḥmi|Laḥmī]]（ラ゚ʿㇵミー）。
 
 ## どうして分かるのか
 

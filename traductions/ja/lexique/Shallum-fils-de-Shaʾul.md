@@ -1,4 +1,4 @@
-# Shallum、Shāʾūlの息子
+# Shallum（シャッル゚ㇺ）、Shāʾūl（シャーウーㇽ゚）の息子
 
 ## 発音
 
@@ -9,38 +9,38 @@
 - *m*：はっきり聞こえます。「ウ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *ll*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shallum* / שַׁלֻּם)。この名は、「返すべきものを返す」という意味の動詞から来ています。
+(*Shallum* / שַׁלֻּם)（シャッル゚ㇺ）。この名は、「返すべきものを返す」という意味の動詞から来ています。
 
-## Kənaʿanの女の孫
+## Kənaʿan（ケ˘ナʿアン）の女の孫
 
-父は、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]の息子の一人[[Shaʾul-fils-de-Shimʿon|Shāʾūl]]です。*創世記*は、この[[Shaʾul-fils-de-Shimʿon|Shāʾūl]]の母が[[Kenaʿan|Kənaʿan]]の女だったと記しています（*創世記* 46:10）。ですからShallumは、二つの民の血を引いています。
+父は、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の息子の一人[[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（シャーウーㇽ゚）です。*創世記*は、この[[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（シャーウーㇽ゚）の母が[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）の女だったと記しています（*創世記* 46:10）。ですからShallum（シャッル゚ㇺ）は、二つの民の血を引いています。
 
-「*その子Shallum、その子[[Mivsam-fils-de-Shallum|Mivsām]]、その子[[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]*」。ヘブライ語の六つの語で、三世代を下ります（*歴代誌上* 4:25）。Shallumという名は、ほかにも多くの男が、そして一人の王が持っていました。
+「*その子Shallum（シャッル゚ㇺ）、その子[[Mivsam-fils-de-Shallum|Mivsām]]（ミヴサーㇺ）、その子[[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]*（ミㇱマーʿァ）」。ヘブライ語の六つの語で、三世代を下ります（*歴代誌上* 4:25）。Shallum（シャッル゚ㇺ）という名は、ほかにも多くの男が、そして一人の王が持っていました。
 
 ## あわせて読む
 
-家：父[[Shaʾul-fils-de-Shimʿon|Shāʾūl]]。
+家：父[[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（シャーウーㇽ゚）。
 
-息子：[[Mivsam-fils-de-Shallum|Mivsām]]。
+息子：[[Mivsam-fils-de-Shallum|Mivsām]]（ミヴサーㇺ）。
 
 ## 同じ名の人
 
 ほかに12人がこの名を持っています。
 
-- [[Shallum-fils-de-Tiqwah|Shallum、Tiqwāhの息子]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum、Yiřməyāhūのおじ]]
-- [[Shallum-portier-marie-à-une-etrangere|Shallum、よその国の女性をめとった門番]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum、Maʿăséyāhūの父]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum、Yəḥizqiyyāhūの父]]
-- [[Shallum-de-la-seconde-famille-de-Bani|Shallūm、Bānīの第二の一族の人]]
-- [[Shallum-fils-de-Halloḥesh|Shallūm、Hallōḥéshの息子]]
-- [[Shallum-fils-de-Qoreʾ|Shallūm、Qōřéʾの息子]]
-- [[Shallum-fils-de-Sismay|Shallūm、Sismayの息子]]
-- [[Shallum-fils-de-Tsadoq|Shallūm、Tsādōqの息子]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm、Yoʾshiyyāhūの息子]]
-- [[Shallum-fils-de-Yavesh|Shallūm、Yāvéshの息子]]
+- [[Shallum-fils-de-Tiqwah|Shallum（シャッル゚ㇺ）、Tiqwāh（ティʿㇰワー）の息子]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum（シャッル゚ㇺ）、Yiřməyāhū（イィㇽメ˘ヤーフー）のおじ]]
+- [[Shallum-portier-marie-à-une-etrangere|Shallum（シャッル゚ㇺ）、よその国の女性をめとった門番]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum（シャッル゚ㇺ）、Maʿăséyāhū（マʿア˘セーヤーフー）の父]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（シャッル゚ㇺ）、Yəḥizqiyyāhū（イェ˘ʿヒㇲ゙ʿキッヤーフー）の父]]
+- [[Shallum-de-la-seconde-famille-de-Bani|Shallūm（シャッル゚ーㇺ）、Bānī（バーニー）の第二の一族の人]]
+- [[Shallum-fils-de-Halloḥesh|Shallūm（シャッル゚ーㇺ）、Hallōḥésh（ハッロ゚ーʿヘーㇱ）の息子]]
+- [[Shallum-fils-de-Qoreʾ|Shallūm（シャッル゚ーㇺ）、Qōřéʾ（ʿコーレーʾ）の息子]]
+- [[Shallum-fils-de-Sismay|Shallūm（シャッル゚ーㇺ）、Sismay（スィㇲマィ）の息子]]
+- [[Shallum-fils-de-Tsadoq|Shallūm（シャッル゚ーㇺ）、Tsādōq（ツァードーʿㇰ）の息子]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（シャッル゚ーㇺ）、Yoʾshiyyāhū（ヨʾシッヤーフー）の息子]]
+- [[Shallum-fils-de-Yavesh|Shallūm（シャッル゚ーㇺ）、Yāvésh（ヤーヴェーㇱ）の息子]]
 
 ## どうして分かるのか
 

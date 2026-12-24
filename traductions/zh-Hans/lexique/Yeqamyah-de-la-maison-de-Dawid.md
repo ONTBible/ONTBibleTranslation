@@ -1,4 +1,4 @@
-# Dāwid 家的 Yəqamyāh
+# Dāwid（达¯威德）家的 Yəqamyāh（耶喀姆雅¯°）
 
 ## 读音
 
@@ -9,25 +9,25 @@
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəqamyāh* / יְקַמְיָה）。这个名字的意思是“Yāh 要起来”。它来自 *qūm*，起来，站立。*Yāh* 是 **YHWH** 的简短形式。
+（*Yəqamyāh* / יְקַמְיָה）（耶喀姆雅¯°）。这个名字的意思是“Yāh 要起来”。它来自 *qūm*（窟¯姆），起来，站立。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 被掳的王，他的儿子或孙子
 
-Yəqamyāh 写在 [[Shenʾatstsar|Shènʾatstsař]] 和 [[Yehoshamaʿ|Yəhōshāmāʿ]] 之间（*历代志上* 3:18）。名单在他前面没有写“……的儿子”。所以，可以把他看作 [[Yehoyakhin|Yəkhonyāh]] 的儿子，就是最后被带到 [[Bavel|Bāvèl]] 的那位年轻的王；也可以看作 [[Sheʾaltiʾel|Shəʾaltīʾél]] 的儿子。上一章还有另一个 [[Yeqamyah-fils-de-Shallum|Yəqamyāh]]，属于 [[Yehudah|Yəhūdāh]] 的另一支（*历代志上* 2:41）。
+Yəqamyāh（耶喀姆雅¯°）写在 [[Shenʾatstsar|Shènʾatstsař]]（榭恩阿茨察尔）和 [[Yehoshamaʿ|Yəhōshāmāʿ]]（耶荷¯沙¯玛¯鄂）之间（*历代志上* 3:18）。名单在他前面没有写“……的儿子”。所以，可以把他看作 [[Yehoyakhin|Yəkhonyāh]]（耶霍恩雅¯°）的儿子，就是最后被带到 [[Bavel|Bāvèl]]（巴¯苇勒）的那位年轻的王；也可以看作 [[Sheʾaltiʾel|Shəʾaltīʾél]]（舍阿勒提¯埃勒）的儿子。上一章还有另一个 [[Yeqamyah-fils-de-Shallum|Yəqamyāh]]（耶喀姆雅¯°），属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的另一支（*历代志上* 2:41）。
 
 ## 另见
 
-家人：父亲 [[Sheʾaltiʾel|Shəʾaltīʾél]]。
+家人：父亲 [[Sheʾaltiʾel|Shəʾaltīʾél]]（舍阿勒提¯埃勒）。
 
-兄弟：[[Malkiram|Malkīřām]]、[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]、[[Shenʾatstsar|Shènʾatstsař]]、[[Yehoshamaʿ|Yəhōshāmāʿ]] 和 [[Nedavyah|Nədavyāh]]。
+兄弟：[[Malkiram|Malkīřām]]（玛勒基¯喇¯姆）、[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（珀达¯雅¯°）、[[Shenʾatstsar|Shènʾatstsař]]（榭恩阿茨察尔）、[[Yehoshamaʿ|Yəhōshāmāʿ]]（耶荷¯沙¯玛¯鄂）和 [[Nedavyah|Nədavyāh]]（讷达弗雅¯°）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yeqamyah-fils-de-Shallum|Yəqamyāh，Shallūm 的儿子]]
+- [[Yeqamyah-fils-de-Shallum|Yəqamyāh（耶喀姆雅¯°），Shallūm（沙勒鲁¯姆）的儿子]]
 
 ## 我们从哪里知道
 

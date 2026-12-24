@@ -1,4 +1,4 @@
-# Zəkhařyāh，Yōḥānān 的父亲
+# Zəkhařyāh（泽桦尔雅¯°），Yōḥānān（约¯海¯纳¯恩）的父亲
 
 ## 读音
 
@@ -9,55 +9,55 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zəkhařyāh* / זְכַרְיָה）——*zākhař*（זָכַר），==记起==，加上 *Yāh*。==**YHWH** 记起了。==在希伯来文里，记起就是==为自己记起的那个人做点什么==。==这个 **shém**== 和归来时代的那位 **nāvīʾ** 相同，[[Zekharyah-le-naviʾ|nāvīʾ Zəkhařyāh]]；也和在院子里被石头打死的 **kohén** 相同，[[Zekharyah-fils-de-Yehoyadaʿ|Yəhōyādāʿ 的儿子 Zəkhařyāh]]——这个名字，**kohănīm** 用，**nəvīʾīm** 也用。希腊文写作 Ζαχαρίας；是同一个名字。
+（*Zəkhařyāh* / זְכַרְיָה）（泽桦尔雅¯°）——*zākhař*（זָכַר），==记起==，加上 *Yāh*。==**YHWH** 记起了。==在希伯来文里，记起就是==为自己记起的那个人做点什么==。==这个 **shém**（谢姆）== 和归来时代的那位 **nāvīʾ**（纳¯维¯′）相同，[[Zekharyah-le-naviʾ|nāvīʾ Zəkhařyāh]]（纳¯维¯′·泽桦尔雅¯°）；也和在院子里被石头打死的 **kohén**（科亥恩）相同，[[Zekharyah-fils-de-Yehoyadaʿ|Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的儿子 Zəkhařyāh（泽桦尔雅¯°）]]——这个名字，**kohănīm**（科哈˘尼¯姆）用，**nəvīʾīm**（讷维¯以¯姆）也用。希腊文写作 Ζαχαρίας；是同一个名字。
 
-## hékhāl 里的 kohén
+## hékhāl 里的 kohén（科亥恩）
 
-Zəkhařyāh 是 [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] 班次的 **kohén**，生活在 [[Yehudah|Yəhūdāh]] 王 [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]（希律）的时代（*路加福音* 1:5）。*历代志上* 说，**kohănīm** 用抽签分成班次，[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] 是==二十四个班次中的第八个==（*历代志上* 24:10）。他的妻子 [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] ==出自 [[ʾAharon|ʾAhăřon]] 的女儿==：两家都是 **kohănīm**。“*两个人在* **ʾĔlohīm** *面前都是* **tsaddīqīm**”，却没有孩子；他们都上了年纪（*路加福音* 1:6-7）。
+Zəkhařyāh（泽桦尔雅¯°）是 [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]]（阿˘维伊雅¯°）班次的 **kohén**（科亥恩），生活在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）王 [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]（亥¯喽¯代¯斯；希律）的时代（*路加福音* 1:5）。*历代志上* 说，**kohănīm**（科哈˘尼¯姆）用抽签分成班次，[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]]（阿˘维伊雅¯°）是==二十四个班次中的第八个==（*历代志上* 24:10）。他的妻子 [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂）==出自 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的女儿==：两家都是 **kohănīm**（科哈˘尼¯姆）。“*两个人在* **ʾĔlohīm**（艾˘罗熙¯姆）*面前都是* **tsaddīqīm**（察德迪¯季¯姆）”，却没有孩子；他们都上了年纪（*路加福音* 1:6-7）。
 
-他抽中了签，要在 *hékhāl* 里献香（*路加福音* 1:9）。==[[Gavřīʾél]] 就站在那里，在祭坛右边==，告诉他会有一个儿子。他问，凭什么能知道这事（*路加福音* 1:18），得到的是沉默：==直到孩子出生，他都不能说话==。大家想照父亲的名字给孩子取名，他要来一块写字板，写道：“*他的名字是 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]*”（*路加福音* 1:63）。他的口就开了。
+他抽中了签，要在 *hékhāl* 里献香（*路加福音* 1:9）。==[[Gavřīʾél]]（加弗哩¯埃勒）就站在那里，在祭坛右边==，告诉他会有一个儿子。他问，凭什么能知道这事（*路加福音* 1:18），得到的是沉默：==直到孩子出生，他都不能说话==。大家想照父亲的名字给孩子取名，他要来一块写字板，写道：“*他的名字是 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]*（约¯海¯纳¯恩）”（*路加福音* 1:63）。他的口就开了。
 
 ## 一个记起来的人唱的歌
 
-他充满了 **Řūaḥ ha-Qodèsh**，像 **nəvīʾīm** 那样说话（*路加福音* 1:67）。他的歌里有一句说，**ʾĔlohīm** 愿意==记起他神圣的 **Bəřīth**，记起他起的誓==，就是向 [[ʾAvřāhām]] 起的誓（*路加福音* 1:72-73）。
+他充满了 **Řūaḥ ha-Qodèsh**（噜¯娅合·哈-廓戴什），像 **nəvīʾīm**（讷维¯以¯姆）那样说话（*路加福音* 1:67）。他的歌里有一句说，**ʾĔlohīm**（艾˘罗熙¯姆）愿意==记起他神圣的 **Bəřīth**（伯哩¯思），记起他起的誓==，就是向 [[ʾAvřāhām]]（阿弗喇¯哈¯姆）起的誓（*路加福音* 1:72-73）。
 
-*Zəkhařyāh*，**YHWH** 记起。他的妻子 [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]，==我的 **ʾÉl** 是誓言==。==两个名字都在这句话里。==[[Loukas|Lūqās]] 用希腊文写作，没有点出来；ONT 能听出来，是因为名字背后的希伯来文。
+*Zəkhařyāh*（泽桦尔雅¯°），**YHWH** 记起。他的妻子 [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂），==我的 **ʾÉl**（埃勒）是誓言==。==两个名字都在这句话里。==[[Loukas|Lūqās]]（鲁¯喀¯斯）用希腊文写作，没有点出来；ONT 能听出来，是因为名字背后的希伯来文。
 
 ## 另见
 
-儿子：[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]。妻子：[[ʾElishevaʿ-mère-de-Yoḥanan|Yōḥānān 的母亲 ʾĔlīshèvaʿ]]，和 [[ʾAharon|ʾAhăřon]] 的妻子同名，[[ʾElishevaʿ-fille-d-ʿAmminadav|ʿAmmīnādāv 的女儿 ʾĔlīshèvaʿ]]。在 *hékhāl* 里对他说话的：[[Gavřīʾél]]。来他们家的亲戚：[[Miryam-mère-de-Yeshuaʿ|Miřyām]]。
+儿子：[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）。妻子：[[ʾElishevaʿ-mère-de-Yoḥanan|Yōḥānān（约¯海¯纳¯恩）的母亲 ʾĔlīshèvaʿ（艾˘利¯榭瓦鄂）]]，和 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的妻子同名，[[ʾElishevaʿ-fille-d-ʿAmminadav|ʿAmmīnādāv（亚姆米¯纳¯达¯弗）的女儿 ʾĔlīshèvaʿ（艾˘利¯榭瓦鄂）]]。在 *hékhāl* 里对他说话的：[[Gavřīʾél]]（加弗哩¯埃勒）。来他们家的亲戚：[[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）。
 
-叫同一个 **shém** 的人：[[Zekharyah-le-naviʾ|nāvīʾ Zəkhařyāh]]，[[Zekharyah-fils-de-Yehoyadaʿ|Yəhōyādāʿ 的儿子 Zəkhařyāh]]。
+叫同一个 **shém**（谢姆）的人：[[Zekharyah-le-naviʾ|nāvīʾ Zəkhařyāh]]（纳¯维¯′·泽桦尔雅¯°），[[Zekharyah-fils-de-Yehoyadaʿ|Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的儿子 Zəkhařyāh（泽桦尔雅¯°）]]。
 
 ## 同名的人
 
 另有 17 个人也叫这个名字。
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ʿIddōʾ 家族的 Zəkhařyāh]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Pařʿosh 家族的 Zəkhařyāh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|ʿÉlām 家族的 Zəkhařyāh]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh，Yəhōshāfāt 时期的首领]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh，站在 ʿÈzřāʾ 左边的人]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh，被差到 ʾIddō 那里的人]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh，ʾĂmařyāh 的儿子]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh，Bévay 的儿子]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh，Pashḥūř 的儿子]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh，Yāřovʿām 的儿子]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh，Yōnāthān 的儿子]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh，Yəhōyādāʿ 的儿子]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh，那个 Shilonī 的儿子]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh，庆典上的吹号人]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh，nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh，ʾĂvī 的父亲]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh，圣殿工地的监督]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ʿIddōʾ（依德多¯′）家族的 Zəkhařyāh（泽桦尔雅¯°）]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|Pařʿosh（帕尔俄什）家族的 Zəkhařyāh（泽桦尔雅¯°）]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ʿÉlām（蔼拉¯姆）家族的 Zəkhařyāh（泽桦尔雅¯°）]]
+- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh（泽桦尔雅¯°），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的首领]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh（泽桦尔雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
+- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh（泽桦尔雅¯°），被差到 ʾIddō（以德多¯）那里的人]]
+- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh（泽桦尔雅¯°），ʾĂmařyāh（阿˘玛尔雅¯°）的儿子]]
+- [[Zekharyah-fils-de-Bevay|Zəkhařyāh（泽桦尔雅¯°），Bévay（贝瓦伊）的儿子]]
+- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh（泽桦尔雅¯°），Pashḥūř（帕什户¯尔）的儿子]]
+- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh（泽桦尔雅¯°），Yāřovʿām（雅¯啰弗亚¯姆）的儿子]]
+- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh（泽桦尔雅¯°），Yōnāthān（约¯纳¯撒¯恩）的儿子]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh（泽桦尔雅¯°），Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的儿子]]
+- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh（泽桦尔雅¯°），那个 Shilonī（席罗尼¯）的儿子]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh（泽桦尔雅¯°），庆典上的吹号人]]
+- [[Zekharyah-le-naviʾ|Zəkhařyāh（泽桦尔雅¯°），nāvīʾ（纳¯维¯′）]]
+- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh（泽桦尔雅¯°），ʾĂvī（阿˘维¯）的父亲]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh（泽桦尔雅¯°），圣殿工地的监督]]
 
 ## 我们从哪里知道
 
 - ==希腊文本==：SBLGNT 版，2010 年：*Zacharias* 出现十一次，其中九次是这个人（*路加福音* 1 八次，*路加福音* 3:2 一次）。
-- ==希伯来文本==：列宁格勒抄本，约公元 1008 年，*历代志上* 24:1-19，讲抽签定下的二十四个班次；ʾĂviyyāh 是第八个（24:10）。
-- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 זְכַרְיָה 条，“Yāh 记起了”，以及 אֱלִישֶׁבַע 条，“**ʾÉl** 是誓言”。
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年，*历代志上* 24:1-19，讲抽签定下的二十四个班次；ʾĂviyyāh（阿˘维伊雅¯°）是第八个（24:10）。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 זְכַרְיָה 条，“Yāh 记起了”，以及 אֱלִישֶׁבַע 条，“**ʾÉl**（埃勒）是誓言”。
 
 ## Source
 

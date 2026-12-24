@@ -1,4 +1,4 @@
-# Yéshūaʿ，ʿÉzèř 的父亲
+# Yéshūaʿ（叶舒¯娅鄂），ʿÉzèř（蔼择尔）的父亲
 
 ## 读音
 
@@ -9,30 +9,30 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *a*：词尾这个小小的 *a* 是自己带出来的，因为发最后一个音之前，嘴必须先张开。不要重读它。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yéshūaʿ* / יֵשׁוּעַ）的意思是“**YHWH** 是拯救”，**YHWH** 拯救。这是 Yəhōshuaʿ 的简短形式。
+（*Yéshūaʿ* / יֵשׁוּעַ）（叶舒¯娅鄂）的意思是“**YHWH** 是拯救”，**YHWH** 拯救。这是 Yəhōshuaʿ（耶荷¯舒娅鄂）的简短形式。
 
-## Mitspāh 首领的父亲
+## Mitspāh（米茨帕¯°）首领的父亲
 
-Yéshūaʿ 的儿子 [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]] 管理 [[Mitspah|Mitspāh]] 城，修了城墙的一个转角（*尼希米记* 3:19）。将近一个半世纪以前，[[Yerushalayim|Yəřūshālayim]] 陷落以后，留在这片土地上的人就聚集在 [[Mitspah|Mitspāh]]（*耶利米书* 40:6）。我们不知道 Yéshūaʿ 一家那时是不是已经住在那里。从 [[Bavel|Bāvèl]] 归来以后，叫这个名字的人很多，而这一位只在这里出现。
+Yéshūaʿ（叶舒¯娅鄂）的儿子 [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]]（蔼择尔）管理 [[Mitspah|Mitspāh]]（米茨帕¯°）城，修了城墙的一个转角（*尼希米记* 3:19）。将近一个半世纪以前，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）陷落以后，留在这片土地上的人就聚集在 [[Mitspah|Mitspāh]]（米茨帕¯°；*耶利米书* 40:6）。我们不知道 Yéshūaʿ（叶舒¯娅鄂）一家那时是不是已经住在那里。从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，叫这个名字的人很多，而这一位只在这里出现。
 
 ## 另见
 
-儿子：[[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]]。
+儿子：[[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]]（蔼择尔）。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv 家族的 Yéshūaʿ]]
-- [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|第九班 kohănīm 的 Yéshūaʿ]]
-- [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ，在 kohănīm 各城里分发的人]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ，ʾĂzanyāh 的儿子]]
-- [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ，ʾĔlīʿèzèř 的儿子]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ，Qadmīʾél 的儿子]]
-- [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ，Yōzāvād 的父亲]]
-- [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ，Yəhōtsādāq 的儿子]]
+- [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Yéshūaʿ（叶舒¯娅鄂）]]
+- [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|第九班 kohănīm（科哈˘尼¯姆）的 Yéshūaʿ（叶舒¯娅鄂）]]
+- [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ（叶舒¯娅鄂），在 kohănīm（科哈˘尼¯姆）各城里分发的人]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ（叶舒¯娅鄂），ʾĂzanyāh（阿˘扎恩雅¯°）的儿子]]
+- [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ（叶舒¯娅鄂），ʾĔlīʿèzèř（艾˘利¯爱择尔）的儿子]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ（叶舒¯娅鄂），Qadmīʾél（喀德米¯埃勒）的儿子]]
+- [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ（叶舒¯娅鄂），Yōzāvād（约¯扎¯瓦¯德）的父亲]]
+- [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ（耶荷¯舒娅鄂），Yəhōtsādāq（耶荷¯察¯达¯刻）的儿子]]
 
 ## 我们从哪里知道
 

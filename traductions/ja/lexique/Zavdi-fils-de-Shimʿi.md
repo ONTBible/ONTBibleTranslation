@@ -1,4 +1,4 @@
-# Zavdī、Shimʿīの息子
+# Zavdī（ザヴディー）、Shimʿī（シㇺʿイー）の息子
 
 ## 発音
 
@@ -6,28 +6,28 @@
 
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zavdī* / זַבְדִּי)。この名は「贈り物」という意味の語から来ています。
+(*Zavdī* / זַבְדִּי)（ザヴディー）。この名は「贈り物」という意味の語から来ています。
 
 ## 三番目の息子
 
-Zavdīは、[[Binyamin|Binyāmin]]の部族の[[Shimʿi-pere-de-Yaqim|Shimʿī]]の息子です。[[Yaqim-fils-de-Shimʿi|Yāqīm]]と[[Zikhri-fils-de-Shimʿi|Zikhřī]]に続いて、三つの名が並ぶ節の最後にいます（*歴代誌上* 8:19）。
+Zavdī（ザヴディー）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）の息子です。[[Yaqim-fils-de-Shimʿi|Yāqīm]]（ヤーʿキーㇺ）と[[Zikhri-fils-de-Shimʿi|Zikhřī]]（ズィッㇶリー）に続いて、三つの名が並ぶ節の最後にいます（*歴代誌上* 8:19）。
 
-[[Yehudah|Yəhūdāh]]の部族では、[[Zavdi-fils-de-Zeraḥ|別のZavdī]]が[[ʿAkhan|ʿĀkhān]]の先祖です。[[ʿAkhan|ʿĀkhān]]は、[[Yeriḥo|Yəřīḥō]]の禁じられたぶんどり品の一部を自分のものにした男です（*ヨシュア記* 7:1）。二人のZavdīは、同じ家族ではありません。
+[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族では、[[Zavdi-fils-de-Zeraḥ|別のZavdī（ザヴディー）]]が[[ʿAkhan|ʿĀkhān]]（ʿアーッハーン）の先祖です。[[ʿAkhan|ʿĀkhān]]（ʿアーッハーン）は、[[Yeriḥo|Yəřīḥō]]（イェ˘リーʿホー）の禁じられたぶんどり品の一部を自分のものにした男です（*ヨシュア記* 7:1）。二人のZavdī（ザヴディー）は、同じ家族ではありません。
 
 ## あわせて読む
 
-家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]。
+家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]、[[Zikhri-fils-de-Shimʿi|Zikhřī]]、[[ʾEliʿenay|ʾĔlīʿénay]]、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]、[[Beraʾyah|Bəřāʾyāh]]、[[Shimrat|Shimřāth]]。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（ヤーʿキーㇺ）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（ズィッㇶリー）、[[ʾEliʿenay|ʾĔlīʿénay]]（エ˘リ゚ーʿエーナィ）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（ツィッレ゚˘サ゚ィ）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（ʿア˘ダーヤー）、[[Beraʾyah|Bəřāʾyāh]]（ベ˘ラーʾヤー）、[[Shimrat|Shimřāth]]（シㇺラーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Zavdi-fils-de-Zeraḥ|Zavdī、Zèřaḥの息子]]
-- [[Zavdi-gardien-du-vin-de-Dawid|Zavdī、Dāwidのぶどう酒の番人]]
+- [[Zavdi-fils-de-Zeraḥ|Zavdī（ザヴディー）、Zèřaḥ（ゼラʿㇵ）の息子]]
+- [[Zavdi-gardien-du-vin-de-Dawid|Zavdī（ザヴディー）、Dāwid（ダーウィㇳ゙）のぶどう酒の番人]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Ḥăshavyāh，从 Kāsifyāʾ 来的人
+# Ḥăshavyāh（海˘沙弗雅¯°），从 Kāsifyāʾ（卡¯西夫雅¯′）来的人
 
 ## 读音
 
@@ -9,32 +9,32 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥăshavyāh* / חֲשַׁבְיָה）的意思是“Yāh 把他放在心上”。Yāh 是 **YHWH** 的一种简短形式。
+（*Ḥăshavyāh* / חֲשַׁבְיָה）（海˘沙弗雅¯°）的意思是“Yāh 把他放在心上”。Yāh 是 **YHWH** 的一种简短形式。
 
 ## 半路上来的帮手
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 和同行的人往 [[Yerushalayim|Yəřūshālayim]] 去，在一条河边扎营。他身边没有 [[Lewi|Léwī]] 族的人来做圣所的事。他派出去的人在 [[Kasifyaʾ|Kāsifyāʾ]] 找到了一些。Ḥăshavyāh 就这样来了，同来的有 [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] 和他们亲族里的二十个人，都是 [[Merari|Məřāřī]] 家的（*以斯拉记* 8:19）。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）和同行的人往 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）去，在一条河边扎营。他身边没有 [[Lewi|Léwī]]（莱威¯）族的人来做圣所的事。他派出去的人在 [[Kasifyaʾ|Kāsifyāʾ]]（卡¯西夫雅¯′）找到了一些。Ḥăshavyāh（海˘沙弗雅¯°）就这样来了，同来的有 [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]]（耶沙鄂雅¯°）和他们亲族里的二十个人，都是 [[Merari|Məřāřī]]（默喇¯哩¯）家的（*以斯拉记* 8:19）。
 
-人们为上帝的家献了金银和器皿，就交给他和 [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] 看守，直到路走完（*以斯拉记* 8:24）。
+人们为上帝的家献了金银和器皿，就交给他和 [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]]（谢嘞伏雅¯°）看守，直到路走完（*以斯拉记* 8:24）。
 
 ## 轮流歌唱
 
-后来，在百姓写下的誓约上，[[Lewi|Ləwiyyim]] 当中有一个 Ḥăshavyāh 盖了印（*尼希米记* 10:12 (10:11)）。
+后来，在百姓写下的誓约上，[[Lewi|Ləwiyyim]]（乐威伊易姆）当中有一个 Ḥăshavyāh（海˘沙弗雅¯°）盖了印（*尼希米记* 10:12 (10:11)）。
 
-在 [[Lewi|Ləwiyyim]] 首领的名单上，他的名字也排在最前面。两队人面对面站着，赞美上帝，感谢上帝，照 [[Dawid|Dāwid]] 吩咐过的，“*一班对着一班*”（*尼希米记* 12:24）。这很可能是同一个人，但这些名单没有写他的父亲。
+在 [[Lewi|Ləwiyyim]]（乐威伊易姆）首领的名单上，他的名字也排在最前面。两队人面对面站着，赞美上帝，感谢上帝，照 [[Dawid|Dāwid]]（达¯威德）吩咐过的，“*一班对着一班*”（*尼希米记* 12:24）。这很可能是同一个人，但这些名单没有写他的父亲。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥilqiyyāh 家族的 Ḥăshavyāh]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh，在 Qəʿīlāh 的首领]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh，ʾĂmatsyāh 的儿子]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh，Būnnī 的儿子]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh，Mattanyāh 的儿子]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh，Qəmūʾél 的儿子]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥilqiyyāh（希勒季伊雅¯°）家族的 Ḥăshavyāh（海˘沙弗雅¯°）]]
+- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh（海˘沙弗雅¯°），在 Qəʿīlāh（客依¯拉¯°）的首领]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh（海˘沙弗雅¯°），ʾĂmatsyāh（阿˘玛茨雅¯°）的儿子]]
+- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh（海˘沙弗雅¯°），Būnnī（布¯恩尼¯）的儿子]]
+- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh（海˘沙弗雅¯°），Mattanyāh（玛特塔恩雅¯°）的儿子]]
+- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh（海˘沙弗雅¯°），Qəmūʾél（客穆¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 

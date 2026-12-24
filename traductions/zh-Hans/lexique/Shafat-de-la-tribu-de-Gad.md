@@ -1,4 +1,4 @@
-# Gād 支派的 Shāfāt
+# Gād（加¯德）支派的 Shāfāt（沙¯法¯特）
 
 ## 读音
 
@@ -7,24 +7,24 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *t*：要发出来，在词尾也一样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shāfāt* / שָׁפָט）。这个名字的意思是“他审判了”。
+（*Shāfāt* / שָׁפָט）（沙¯法¯特）。这个名字的意思是“他审判了”。
 
-## 在 Bāshān
+## 在 Bāshān（巴¯沙¯恩）
 
-带领 [[Gad-fils-de-Yaʿaqov|Gād]] 的有四个人，Shāfāt 是最后一个。他的名字后面跟着几个字：“*在 [[Bashan|Bāshān]]*”（*历代志上* 5:12）。这说的是 Shāfāt 住的地方，或者是四位首领共同住的地方。希伯来文两种读法都可以。
+带领 [[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）的有四个人，Shāfāt（沙¯法¯特）是最后一个。他的名字后面跟着几个字：“*在 [[Bashan|Bāshān]]*（巴¯沙¯恩）”（*历代志上* 5:12）。这说的是 Shāfāt（沙¯法¯特）住的地方，或者是四位首领共同住的地方。希伯来文两种读法都可以。
 
-这个支派占有这片地方，一直到荒漠边上的城 [[Salkhah|Salkhāh]]（*历代志上* 5:11）。另一个 [[Shafat-pere-d-ʾElishaʿ|Shāfāt]] 出名得多：他是 **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]] 的父亲。
+这个支派占有这片地方，一直到荒漠边上的城 [[Salkhah|Salkhāh]]（萨勒桦¯°；*历代志上* 5:11）。另一个 [[Shafat-pere-d-ʾElishaʿ|Shāfāt]]（沙¯法¯特）出名得多：他是 **nāvīʾ**（纳¯维¯′） [[ʾElishaʿ|ʾĔlīshāʿ]]（艾˘利¯沙¯鄂）的父亲。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Shafat-fils-de-Shemaʿyah|Shāfāt，Shəmaʿyāh 的儿子]]
-- [[Shafat-fils-de-ʿAdlay|Shāfāt，ʿAdlāy 的儿子]]
-- [[Shafat-fils-de-Ḥori|Shāfāt，Ḥōřī 的儿子]]
-- [[Shafat-pere-d-ʾElishaʿ|Shāfāt，ʾĔlīshāʿ 的父亲]]
+- [[Shafat-fils-de-Shemaʿyah|Shāfāt（沙¯法¯特），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Shafat-fils-de-ʿAdlay|Shāfāt（沙¯法¯特），ʿAdlāy（亚德拉¯伊）的儿子]]
+- [[Shafat-fils-de-Ḥori|Shāfāt（沙¯法¯特），Ḥōřī（豁¯哩¯）的儿子]]
+- [[Shafat-pere-d-ʾElishaʿ|Shāfāt（沙¯法¯特），ʾĔlīshāʿ（艾˘利¯沙¯鄂）的父亲]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Shəmaʿyāhū、Kōnanyāhūの兄弟
+# Shəmaʿyāhū（シェ˘マʿァヤーフー）、Kōnanyāhū（コーナンヤーフー）の兄弟
 
 ## 発音
 
@@ -10,22 +10,22 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ)は「Yāhūは聞いた」という意味で、聞く、という*shāmaʿ*から来ています。Yāhūは**YHWH**の短い形です。
+(*Shəmaʿyāhū* / שְׁמַעְיָהוּ)（シェ˘マʿァヤーフー）は「Yāhūは聞いた」という意味で、聞く、という*shāmaʿ*から来ています。Yāhūは**YHWH**の短い形です。
 
 ## 長たちからの贈り物
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]]の*pèsaḥ*の祭りのために、誰もが差し出します。王は民に、神殿の長たちは**kohănīm**に、[[Lewi|Ləwiyyim]]の長たちは[[Lewi|Ləwiyyim]]に贈ります。Shəmaʿyāhūは、この最後の人々の一人です。兄弟の[[Konanyahu|Kōnanyāhū]]のすぐ次、[[Netanʾel-frere-de-Konanyahu|Nəthanʾél]]の前、二番目に名が挙がります（*歴代誌下* 35:9）。
+[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）の*pèsaḥ*の祭りのために、誰もが差し出します。王は民に、神殿の長たちは**kohănīm**（コハ˘ニーㇺ）に、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長たちは[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）に贈ります。Shəmaʿyāhū（シェ˘マʿァヤーフー）は、この最後の人々の一人です。兄弟の[[Konanyahu|Kōnanyāhū]]（コーナンヤーフー）のすぐ次、[[Netanʾel-frere-de-Konanyahu|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）の前、二番目に名が挙がります（*歴代誌下* 35:9）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū、Yəhōshāfātに遣わされたLéwī]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū、kohănīmの町々で分け与える人]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū、ʾŪřiyyāhūの父]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū、Dəlāyāhūの父]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū（シェ˘マʿァヤーフー）、kohănīm（コハ˘ニーㇺ）の町々で分け与える人]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、ʾŪřiyyāhū（ウーリッヤーフー）の父]]
+- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Dəlāyāhū（デ˘ラ゚ーヤーフー）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# ʾŌnām，Yəřaḥməʾél 的儿子
+# ʾŌnām（奥¯纳¯姆），Yəřaḥməʾél（耶喇合默埃勒）的儿子
 
 ## 读音
 
@@ -7,29 +7,29 @@
 - *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾŌnām* / אוֹנָם）。这个名字的意思是“精力旺盛的”。
+（*ʾŌnām* / אוֹנָם）（奥¯纳¯姆）。这个名字的意思是“精力旺盛的”。
 
 ## 最长的一支
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] 有六个儿子。其中四个，只留下名字。ʾŌnām 是第二个妻子生的，后面的篇幅几乎都归了他。
+[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）有六个儿子。其中四个，只留下名字。ʾŌnām（奥¯纳¯姆）是第二个妻子生的，后面的篇幅几乎都归了他。
 
-他有两个儿子，[[Shammay-fils-d-ʾOnam|Shammay]] 和 [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（*历代志上* 2:28）。[[Shammay-fils-d-ʾOnam|Shammay]] 这一支一代一代写下去，直到名单末尾（*历代志上* 2:41）。[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] 那一支早早就结束了。
+他有两个儿子，[[Shammay-fils-d-ʾOnam|Shammay]]（沙姆玛伊）和 [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（雅¯达¯鄂；*历代志上* 2:28）。[[Shammay-fils-d-ʾOnam|Shammay]]（沙姆玛伊）这一支一代一代写下去，直到名单末尾（*历代志上* 2:41）。[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（雅¯达¯鄂）那一支早早就结束了。
 
 ## 另见
 
-父母：父亲 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]，母亲 [[ʿAtarah|ʿĂtāřāh]]。
+父母：父亲 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒），母亲 [[ʿAtarah|ʿĂtāřāh]]（亚˘塔¯喇¯°）。
 
-兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]、[[Bunah|Būnāh]]、[[ʾOren|ʾOřèn]]、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]] 和 [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]]。
+兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆）、[[Bunah|Būnāh]]（布¯纳¯°）、[[ʾOren|ʾOřèn]]（奥咧恩）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（奥蔡姆）和 [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]]（阿˘希伊雅¯°）。
 
-儿女：[[Shammay-fils-d-ʾOnam|Shammay]] 和 [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]。
+儿女：[[Shammay-fils-d-ʾOnam|Shammay]]（沙姆玛伊）和 [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（雅¯达¯鄂）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʾOnam-fils-de-Shoval|ʾŌnām，Shōvāl 的儿子]]
+- [[ʾOnam-fils-de-Shoval|ʾŌnām（奥¯纳¯姆），Shōvāl（硕¯瓦¯勒）的儿子]]
 
 ## 我们从哪里知道
 

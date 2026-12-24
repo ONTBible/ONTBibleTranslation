@@ -1,24 +1,24 @@
-# Ianna
+# Ianna（イアンナ′）
 
 ## 発音
 
 *i-an-NA* — *NA*を強く発音します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ianna* / Ἰαννά)。この名の意味は分かっていません。おそらくヘブライ語から来ていますが、もとの形は確かではありません。ギリシア語で*Iannai*と書かれていることもあります。
+(*Ianna* / Ἰαννά)（イアンナ′）。この名の意味は分かっていません。おそらくヘブライ語から来ていますが、もとの形は確かではありません。ギリシア語で*Iannai*と書かれていることもあります。
 
-## Yéshūaʿの六世代前
+## Yéshūaʿ（イェーシューァʿ）の六世代前
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]からさかのぼると、[[Yosef-epoux-de-Miryam|Yōséf]]、[[ʿEli-fils-de-Mattat|ʿÉlī]]、[[Mattat-pere-de-ʿEli|Mattāth]]、[[Lewi-fils-de-Malki|Léwī]]、[[Malki-fils-d-Ianna|Malkī]]、そしてIannaと数えられます（*ルカ福音書* 3:23-24）。彼は[[Malki-fils-d-Ianna|Malkī]]の父で、もっと昔の[[Yosef-fils-de-Mattityah|Yōséf]]の息子です。
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）からさかのぼると、[[Yosef-epoux-de-Miryam|Yōséf]]（ヨーセーㇷ）、[[ʿEli-fils-de-Mattat|ʿÉlī]]（ʿエーリ゚ー）、[[Mattat-pere-de-ʿEli|Mattāth]]（マッターㇲ゚）、[[Lewi-fils-de-Malki|Léwī]]（レ゚ーウィー）、[[Malki-fils-d-Ianna|Malkī]]（マㇽ゚キー）、そしてIanna（イアンナ′）と数えられます（*ルカ福音書* 3:23-24）。彼は[[Malki-fils-d-Ianna|Malkī]]（マㇽ゚キー）の父で、もっと昔の[[Yosef-fils-de-Mattityah|Yōséf]]（ヨーセーㇷ）の息子です。
 
-彼は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]が生まれる一世紀か二世紀前に生きていたはずです。聖書のどの物語も、彼のことを語っていません。
+彼は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）が生まれる一世紀か二世紀前に生きていたはずです。聖書のどの物語も、彼のことを語っていません。
 
 ## あわせて読む
 
-家：父[[Yosef-fils-de-Mattityah|Yōséf]]。
+家：父[[Yosef-fils-de-Mattityah|Yōséf]]（ヨーセーㇷ）。
 
-息子：[[Malki-fils-d-Ianna|Malkī]]。
+息子：[[Malki-fils-d-Ianna|Malkī]]（マㇽ゚キー）。
 
 ## どうして分かるのか
 

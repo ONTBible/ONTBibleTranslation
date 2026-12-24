@@ -1,4 +1,4 @@
-# Ḥăkhalyāh
+# Ḥăkhalyāh（海˘桦勒雅¯°）
 
 ## 读音
 
@@ -8,19 +8,19 @@
 - *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。它的位置比 *ḥ* 靠前得多。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥăkhalyāh* / חֲכַלְיָה）。这个名字的意思有争论。它说的也许是“等候 **YHWH** 吧”。名字末尾的 Yāh 是 **YHWH** 的一种简短形式。
+（*Ḥăkhalyāh* / חֲכַלְיָה）（海˘桦勒雅¯°）。这个名字的意思有争论。它说的也许是“等候 **YHWH** 吧”。名字末尾的 Yāh 是 **YHWH** 的一种简短形式。
 
-## Nəḥèmyāh 的父亲
+## Nəḥèmyāh（讷鹤姆雅¯°）的父亲
 
-有一卷书，头一句就写着他的名字：“*Ḥăkhalyāh 的儿子 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 的话*”（*尼希米记* 1:1）。那时，他的儿子 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 在 [[Shushan|Shūshan]] 的堡垒里，给 [[Paras|Pāřas]] 的 **mèlèkh**，就是王，端酒。他得到王的准许，回去重建 [[Yerushalayim|Yəřūshālayim]]。
+有一卷书，头一句就写着他的名字：“*Ḥăkhalyāh（海˘桦勒雅¯°）的儿子 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的话*”（*尼希米记* 1:1）。那时，他的儿子 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）在 [[Shushan|Shūshan]]（舒¯沙恩）的堡垒里，给 [[Paras|Pāřas]]（帕¯喇斯）的 **mèlèkh**（麦列赫），就是王，端酒。他得到王的准许，回去重建 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。
 
-后来，[[Yisraʾel|Yisřāʾél]] 立下字据，要照 Tōřāh 去行。第一个签名的是 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]，Ḥăkhalyāh 的名字又写在那里（*尼希米记* 10:2 (10:1)）。至于 Ḥăkhalyāh 自己，圣经什么也没有讲。
+后来，[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）立下字据，要照 Tōřāh（托¯喇¯°）去行。第一个签名的是 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°），Ḥăkhalyāh（海˘桦勒雅¯°）的名字又写在那里（*尼希米记* 10:2 (10:1)）。至于 Ḥăkhalyāh（海˘桦勒雅¯°）自己，圣经什么也没有讲。
 
 ## 另见
 
-儿女：[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 和 [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]]。
+儿女：[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）和 [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]]（海˘纳¯尼¯）。
 
 ## 我们从哪里知道
 

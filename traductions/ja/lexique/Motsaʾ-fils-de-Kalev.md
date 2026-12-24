@@ -1,4 +1,4 @@
-# Mōtsāʾ、Kālévの息子
+# Mōtsāʾ（モーツァーʾ）、Kālév（カーレ゚ーヴ）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *ts*：「ツ」の最初の音。一息で出します。
 - *ʾ*：文字としては書きますが、ここでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mōtsāʾ* / מוֹצָא)。この語は「出ること」という意味です。水が地から出てくるところ、泉のことも言います。
+(*Mōtsāʾ* / מוֹצָא)（モーツァーʾ）。この語は「出ること」という意味です。水が地から出てくるところ、泉のことも言います。
 
 ## まん中の子
 
-[[Kalev-fils-de-Ḥetsron|Kālév]]には、側女の[[ʿEfah-concubine-de-Kalev|ʿÉfāh]]から三人の息子がいます。Mōtsāʾは二番目です（*歴代誌上* 2:46）。二人の兄弟のうち、一人には名の挙がる子がいます。彼にはいません。
+[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）には、側女の[[ʿEfah-concubine-de-Kalev|ʿÉfāh]]（ʿエーファー）から三人の息子がいます。Mōtsāʾ（モーツァーʾ）は二番目です（*歴代誌上* 2:46）。二人の兄弟のうち、一人には名の挙がる子がいます。彼にはいません。
 
-聖書のもう一人の[[Motsaʾ-fils-de-Zimri|Mōtsāʾ]]は、[[Binyamin|Binyāmin]]の部族の、王[[Shaʾul-fils-de-Qish|Shāʾūl]]の子孫です。その家族は何世代にもわたって追われています。ここにいる人について残っているのは、親の名だけです。
+聖書のもう一人の[[Motsaʾ-fils-de-Zimri|Mōtsāʾ]]（モーツァーʾ）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の、王[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）の子孫です。その家族は何世代にもわたって追われています。ここにいる人について残っているのは、親の名だけです。
 
 ## あわせて読む
 
-両親：父[[Kalev-fils-de-Ḥetsron|Kālév]]、母[[ʿEfah-concubine-de-Kalev|ʿÉfāh]]。
+両親：父[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）、母[[ʿEfah-concubine-de-Kalev|ʿÉfāh]]（ʿエーファー）。
 
-兄弟姉妹：[[Ḥur-de-Yehudah|Ḥūř]]、[[Yesher|Yéshèř]]、[[Shovav-fils-de-Kalev|Shōvāv]]、[[ʾArdon|ʾAřdōn]]、[[Meshaʿ-fils-de-Kalev|Méshāʿ]]、[[Ḥaran-fils-de-Kalev|Ḥāřān]]、[[Gazez-fils-de-Kalev|Gāzéz]]、[[Shever|Shèvèř]]、[[Tirḥanah|Tiřḥănāh]]、ほか。
+兄弟姉妹：[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）、[[Yesher|Yéshèř]]（イェーシェㇽ）、[[Shovav-fils-de-Kalev|Shōvāv]]（ショーヴァーヴ）、[[ʾArdon|ʾAřdōn]]（アㇽドーン）、[[Meshaʿ-fils-de-Kalev|Méshāʿ]]（メーシャーʿァ）、[[Ḥaran-fils-de-Kalev|Ḥāřān]]（ʿハーラーン）、[[Gazez-fils-de-Kalev|Gāzéz]]（ガーゼーㇲ゙）、[[Shever|Shèvèř]]（シェヴェㇽ）、[[Tirḥanah|Tiřḥănāh]]（ティㇽʿハ˘ナー）、ほか。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Motsaʾ-fils-de-Zimri|Mōtsāʾ、Zimřīの息子]]
+- [[Motsaʾ-fils-de-Zimri|Mōtsāʾ（モーツァーʾ）、Zimřī（ズィㇺリー）の息子]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Məshullèmèth
+# Məshullèmèth（默舒勒列麦思）
 
 ## 读音
 
@@ -10,23 +10,23 @@
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 - *ll*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Məshullèmèth* / מְשֻׁלֶּמֶת）。这是 Məshullām 的阴性形式，Məshullām 是个很常见的名字。不清楚它到底是什么意思。
+（*Məshullèmèth* / מְשֻׁלֶּמֶת）（默舒勒列麦思）。这是 Məshullām（默舒勒拉¯姆）的阴性形式，Məshullām（默舒勒拉¯姆）是个很常见的名字。不清楚它到底是什么意思。
 
-## Yəřūshālayim 王宫里的一位母亲
+## Yəřūshālayim（耶噜¯沙¯拉易姆）王宫里的一位母亲
 
-Məshullèmèth 是 [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] 的 **ʾishshāh**，他是在 [[Yehudah|Yəhūdāh]] 作王最久的 **mèlèkh**。她来自 [[Yotvah|Yotvāh]]。她的儿子 [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] 二十二岁作王（*列王纪下* 21:19）。
+Məshullèmèth（默舒勒列麦思）是 [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（默纳什榭°）的 **ʾishshāh**（以什沙¯°），他是在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）作王最久的 **mèlèkh**（麦列赫）。她来自 [[Yotvah|Yotvāh]]（约特瓦¯°）。她的儿子 [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]]（阿¯摩¯恩）二十二岁作王（*列王纪下* 21:19）。
 
-两年以后，他在自己的宫里被人杀害。那时 Məshullèmèth 是不是还活着，文本没有说。*历代志下* 33:21 讲的是同一个王，却没有写她的名字。
+两年以后，他在自己的宫里被人杀害。那时 Məshullèmèth（默舒勒列麦思）是不是还活着，文本没有说。*历代志下* 33:21 讲的是同一个王，却没有写她的名字。
 
 ## 另见
 
-家人：父亲 [[Ḥaruts|Ḥāřūts]]。
+家人：父亲 [[Ḥaruts|Ḥāřūts]]（海¯噜¯茨）。
 
-**ʾīsh**：[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]。
+**ʾīsh**（以¯什）：[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（默纳什榭°）。
 
-儿子：[[ʾAmon-fils-de-Menashsheh|ʾĀmōn]]。
+儿子：[[ʾAmon-fils-de-Menashsheh|ʾĀmōn]]（阿¯摩¯恩）。
 
 ## 我们从哪里知道
 

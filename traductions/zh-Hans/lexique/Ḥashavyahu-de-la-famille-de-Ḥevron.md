@@ -1,4 +1,4 @@
-# Ḥèvřōn 家族的 Ḥăshavyāhū
+# Ḥèvřōn（鹤弗啰¯恩）家族的 Ḥăshavyāhū（海˘沙弗雅¯胡¯）
 
 ## 读音
 
@@ -10,20 +10,20 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥăshavyāhū* / חֲשַׁבְיָהוּ）的意思是“Yāhū 把他放在心上”。*Yāhū* 是 **YHWH** 的一种简短形式。
+（*Ḥăshavyāhū* / חֲשַׁבְיָהוּ）（海˘沙弗雅¯胡¯）的意思是“Yāhū 把他放在心上”。*Yāhū* 是 **YHWH** 的一种简短形式。
 
 ## 一千七百人
 
-[[Lewi|Léwī]] 族的人并不都在圣所做事。Ḥăshavyāhū 属于 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] 家，手下有 1700 个能干的人。他和他们一起看管 [[Yarden|Yařdén]] 河西边的 [[Yisraʾel|Yisřāʾél]] 地。他们在那里同时管两件事：“***YHWH** 的一切工作和 **mèlèkh** 的事务*”（*历代志上* 26:30）。河的另一边，同样的差事交给 [[Yeriyyah|Yəřiyyāh]]。
+[[Lewi|Léwī]]（莱威¯）族的人并不都在圣所做事。Ḥăshavyāhū（海˘沙弗雅¯胡¯）属于 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）家，手下有 1700 个能干的人。他和他们一起看管 [[Yarden|Yařdén]]（雅尔代恩）河西边的 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）地。他们在那里同时管两件事：“***YHWH** 的一切工作和 **mèlèkh**（麦列赫）的事务*”（*历代志上* 26:30）。河的另一边，同样的差事交给 [[Yeriyyah|Yəřiyyāh]]（耶哩伊雅¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Ḥashavyahu-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Ḥăshavyāhū，Yoʾshiyyāhū 时期 Ləwiyyim 的首领]]
-- [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū，Yədūthūn 的儿子]]
+- [[Ḥashavyahu-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Ḥăshavyāhū（海˘沙弗雅¯胡¯），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期 Ləwiyyim（乐威伊易姆）的首领]]
+- [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū（海˘沙弗雅¯胡¯），Yədūthūn（耶杜¯素¯恩）的儿子]]
 
 ## 我们从哪里知道
 

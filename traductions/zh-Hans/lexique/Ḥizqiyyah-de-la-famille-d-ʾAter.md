@@ -1,4 +1,4 @@
-# ʾĀtéř 家族的 Ḥizqiyyāh
+# ʾĀtéř（阿¯泰尔）家族的 Ḥizqiyyāh（希兹季伊雅¯°）
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥizqiyyāh* / חִזְקִיָּה）的意思是“**YHWH** 使他强壮”。末尾的 Yāh 是 **YHWH** 的简短形式。
+（*Ḥizqiyyāh* / חִזְקִיָּה）（希兹季伊雅¯°）的意思是“**YHWH** 使他强壮”。末尾的 Yāh 是 **YHWH** 的简短形式。
 
 ## 九十八个男人
 
-从 [[Bavel|Bāvèl]] 回来的家族有一份名单，按祖先清点男丁。其中一行说：“*Ḥizqiyyāh 一支的 [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]] 子孙，九十八名*”（*以斯拉记* 2:16）。这是名单里人数较少的一群。*尼希米记* 7:21 给出的数字也一样。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的家族有一份名单，按祖先清点男丁。其中一行说：“*Ḥizqiyyāh（希兹季伊雅¯°）一支的 [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]]（阿¯泰尔）子孙，九十八名*”（*以斯拉记* 2:16）。这是名单里人数较少的一群。*尼希米记* 7:21 给出的数字也一样。
 
-可见 Ḥizqiyyāh 这个名字是用来说明，这里讲的是 [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]] 家族的哪一支。在他以前，[[Yehudah|Yəhūdāh]] 有一位 **mèlèkh** 叫过这个名字。没有什么能说明这一家是那位王的后代。
+可见 Ḥizqiyyāh（希兹季伊雅¯°）这个名字是用来说明，这里讲的是 [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]]（阿¯泰尔）家族的哪一支。在他以前，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）有一位 **mèlèkh**（麦列赫）叫过这个名字。没有什么能说明这一家是那位王的后代。
 
 ## 另见
 
-家人：父亲 [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]]。
+家人：父亲 [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]]（阿¯泰尔）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh，Nəḥèmyāh 时期的百姓首领]]
-- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh，Nəʿařyāh 的儿子]]
-- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh，ʾĂmařyāh 的父亲]]
+- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh（希兹季伊雅¯°），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh（希兹季伊雅¯°），Nəʿařyāh（讷亚尔雅¯°）的儿子]]
+- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh（希兹季伊雅¯°），ʾĂmařyāh（阿˘玛尔雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

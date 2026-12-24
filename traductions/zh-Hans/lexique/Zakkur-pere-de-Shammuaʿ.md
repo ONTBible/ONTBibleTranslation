@@ -1,4 +1,4 @@
-# Zakkūř，Shammūaʿ 的父亲
+# Zakkūř（扎克库¯尔），Shammūaʿ（沙姆穆¯娅鄂）的父亲
 
 ## 读音
 
@@ -8,31 +8,31 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *kk*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zakkūř* / זַכּוּר）。这个名字来自动词 *zākhař*，记起。
+（*Zakkūř* / זַכּוּר）（扎克库¯尔）。这个名字来自动词 *zākhař*，记起。
 
-## Řəʾūvén 支派的一位父亲
+## Řəʾūvén（叻乌¯韦恩）支派的一位父亲
 
-[[Mosheh|Moshèh]] 派十二个人去探查 [[Kenaʿan|Kənaʿan]]，名单上写出的第一位父亲就是 Zakkūř。他的儿子 [[Shammuaʿ-fils-de-Zakkur|Shammūaʿ]] 代表 [[Reʾuven|Řəʾūvén]]（*民数记* 13:4）。
+[[Mosheh|Moshèh]]（摩榭°）派十二个人去探查 [[Kenaʿan|Kənaʿan]]（柯纳亚恩），名单上写出的第一位父亲就是 Zakkūř（扎克库¯尔）。他的儿子 [[Shammuaʿ-fils-de-Zakkur|Shammūaʿ]]（沙姆穆¯娅鄂）代表 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩；*民数记* 13:4）。
 
-除此以外，关于他我们什么也不知道。他的名字用得很多：圣经里另有七个人叫这个名字，几乎都晚得多，不是在圣殿供职的，就是从 [[Bavel|Bāvèl]] 归来的。
+除此以外，关于他我们什么也不知道。他的名字用得很多：圣经里另有七个人叫这个名字，几乎都晚得多，不是在圣殿供职的，就是从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的。
 
 ## 另见
 
-儿子：[[Shammuaʿ-fils-de-Zakkur|Shammūaʿ]]。
+儿子：[[Shammuaʿ-fils-de-Zakkur|Shammūaʿ]]（沙姆穆¯娅鄂）。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[Zakkur-de-la-famille-de-Bigway|Bigway 家族的 Zakkūř]]
-- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř，在誓约上盖印的 Léwī]]
-- [[Zakkur-fils-d-ʾImri|Zakkūř，ʾImřī 的儿子]]
-- [[Zakkur-fils-d-ʾAsaf|Zakkūř，ʾĀsāf 的儿子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř，Mattanyāh 的儿子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř，Yaʿăziyyāhū 的儿子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř，Ḥammūʾél 的儿子]]
+- [[Zakkur-de-la-famille-de-Bigway|Bigway（比格娃伊）家族的 Zakkūř（扎克库¯尔）]]
+- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（扎克库¯尔），在誓约上盖印的 Léwī（莱威¯）]]
+- [[Zakkur-fils-d-ʾImri|Zakkūř（扎克库¯尔），ʾImřī（以姆哩¯）的儿子]]
+- [[Zakkur-fils-d-ʾAsaf|Zakkūř（扎克库¯尔），ʾĀsāf（阿¯萨¯夫）的儿子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（扎克库¯尔），Mattanyāh（玛特塔恩雅¯°）的儿子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（扎克库¯尔），Yaʿăziyyāhū（雅亚˘济伊雅¯胡¯）的儿子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（扎克库¯尔），Ḥammūʾél（海姆穆¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 

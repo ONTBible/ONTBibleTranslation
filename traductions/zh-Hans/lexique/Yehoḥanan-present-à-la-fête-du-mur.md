@@ -1,4 +1,4 @@
-# Yəhōḥānān，出席城墙庆典的人
+# Yəhōḥānān（耶荷¯海¯纳¯恩），出席城墙庆典的人
 
 ## 读音
 
@@ -9,26 +9,26 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəhōḥānān* / יְהוֹחָנָן）的意思是“**YHWH** 施了恩惠”。*Yəhō* 是 **YHWH** 的简短形式。
+（*Yəhōḥānān* / יְהוֹחָנָן）（耶荷¯海¯纳¯恩）的意思是“**YHWH** 施了恩惠”。*Yəhō* 是 **YHWH** 的简短形式。
 
 ## 八个人里的一个
 
-在上帝的殿里，吹号的人后面写了八个人。Yəhōḥānān 是第五个（*尼希米记* 12:42）。他们做什么，文本没有说。他们跟在七位 **kohănīm** 后面，所以也许自己也是。在大 **kohén** [[Yoyaqim|Yōyāqīm]] 的时代，有一个 [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān]] 带领一个 **kohănīm** 家族（*尼希米记* 12:13）。有可能就是他，年纪大了些。
+在上帝的殿里，吹号的人后面写了八个人。Yəhōḥānān（耶荷¯海¯纳¯恩）是第五个（*尼希米记* 12:42）。他们做什么，文本没有说。他们跟在七位 **kohănīm**（科哈˘尼¯姆）后面，所以也许自己也是。在大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）的时代，有一个 [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān]]（耶荷¯海¯纳¯恩）带领一个 **kohănīm**（科哈˘尼¯姆）家族（*尼希米记* 12:13）。有可能就是他，年纪大了些。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|ʾĂmařyāh 家族的 Yəhōḥānān]]
-- [[Yehoḥanan-de-la-famille-de-Bevay|Bévay 家族的 Yəhōḥānān]]
-- [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān，Yəhōshāfāt 的军队首领]]
-- [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān，ʾÈlyāshīv 的儿子]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān，Məshèlèmyāhū 的儿子]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān，Tōviyyāh 的儿子]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān，Yishmāʿéʾl 的父亲]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān，ʿĂzařyāhū 的父亲]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|ʾĂmařyāh（阿˘玛尔雅¯°）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
+- [[Yehoḥanan-de-la-famille-de-Bevay|Bévay（贝瓦伊）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
+- [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān（耶荷¯海¯纳¯恩），Yəhōshāfāt（耶荷¯沙¯法¯特）的军队首领]]
+- [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān（耶荷¯海¯纳¯恩），ʾÈlyāshīv（艾勒雅¯席¯弗）的儿子]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（耶荷¯海¯纳¯恩），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān（耶荷¯海¯纳¯恩），Tōviyyāh（托¯维伊雅¯°）的儿子]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān（耶荷¯海¯纳¯恩），Yishmāʿéʾl（易什玛¯蔼′勒）的父亲]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān（耶荷¯海¯纳¯恩），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 

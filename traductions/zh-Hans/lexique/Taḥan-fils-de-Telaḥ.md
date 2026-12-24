@@ -1,4 +1,4 @@
-# Taḥan，Tèlaḥ 的儿子
+# Taḥan（塔海恩），Tèlaḥ（帖拉合）的儿子
 
 ## 读音
 
@@ -7,27 +7,27 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Taḥan* / תַּחַן）。我们不知道这个名字是什么意思。
+（*Taḥan* / תַּחַן）（塔海恩）。我们不知道这个名字是什么意思。
 
-## Yəhōshuaʿ 以前五代
+## Yəhōshuaʿ（耶荷¯舒娅鄂）以前五代
 
-Taḥan 是 [[Telaḥ|Tèlaḥ]] 的儿子，[[Laʿdan|Laʿdān]] 的父亲（*历代志上* 7:25-26）。从他到 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]，数下来是五代：[[Laʿdan|Laʿdān]]、[[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]]、[[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]、[[Nun|Nūn]]、[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]。
+Taḥan（塔海恩）是 [[Telaḥ|Tèlaḥ]]（帖拉合）的儿子，[[Laʿdan|Laʿdān]]（拉鄂达¯恩）的父亲（*历代志上* 7:25-26）。从他到 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂），数下来是五代：[[Laʿdan|Laʿdān]]（拉鄂达¯恩）、[[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]]（亚姆米¯胡¯德）、[[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]（艾˘利¯沙¯玛¯鄂）、[[Nun|Nūn]]（努¯恩）、[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）。
 
-[[Taḥan-fils-d-ʾEfrayim|另一个 Taḥan]] 写作 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] 的儿子，支派里有一个家族用他的名字（*民数记* 26:35）。
+[[Taḥan-fils-d-ʾEfrayim|另一个 Taḥan（塔海恩）]] 写作 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（艾夫喇易姆）的儿子，支派里有一个家族用他的名字（*民数记* 26:35）。
 
 ## 另见
 
-家人：父亲 [[Telaḥ|Tèlaḥ]]。
+家人：父亲 [[Telaḥ|Tèlaḥ]]（帖拉合）。
 
-儿子：[[Laʿdan|Laʿdān]]。
+儿子：[[Laʿdan|Laʿdān]]（拉鄂达¯恩）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Taḥan-fils-d-ʾEfrayim|Taḥan，ʾÈfřayim 的儿子]]
+- [[Taḥan-fils-d-ʾEfrayim|Taḥan（塔海恩），ʾÈfřayim（艾夫喇易姆）的儿子]]
 
 ## 我们从哪里知道
 

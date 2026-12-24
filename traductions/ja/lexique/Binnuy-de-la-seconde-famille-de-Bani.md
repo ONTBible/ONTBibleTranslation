@@ -1,4 +1,4 @@
-# Binnūy、Bānīの第二の一族の人
+# Binnūy（ビンヌーィ）、Bānī（バーニー）の第二の一族の人
 
 ## 発音
 
@@ -7,21 +7,21 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *nn*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Binnūy* / בִּנּוּי)は「建てられた」という意味で、動詞*bānāh*（建てる）から来ています。
+(*Binnūy* / בִּנּוּי)（ビンヌーィ）は「建てられた」という意味で、動詞*bānāh*（バーナー；建てる）から来ています。
 
-## BānīとBinnūy
+## Bānī（バーニー）とBinnūy（ビンヌーィ）
 
-ヘブライ語では、この二つの名は最初の文字が同じで、しかも隣り合っています。「*そして[[Bani-de-la-seconde-famille-de-Bani|Bānī]]、そしてBinnūy、[[Shimʿi-de-la-seconde-famille-de-Bani|Shimʿī]]*」（*エズラ記* 10:38）。Binnūyは、よその国の女性と結婚していた[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]の二十七人のうちの十四人目です。前に十三人、後に十三人の名があります。*ネヘミヤ記*では、[[Binnuy-fils-de-Ḥenadad|Binnūy]]という人が[[Yerushalayim|Yəřūshālayim]]の城壁を直していますが、そちらは[[Ḥenadad-pere-de-Binnuy|Ḥénādād]]の息子です（*ネヘミヤ記* 3:24）。
+ヘブライ語では、この二つの名は最初の文字が同じで、しかも隣り合っています。「*そして[[Bani-de-la-seconde-famille-de-Bani|Bānī]]（バーニー）、そしてBinnūy（ビンヌーィ）、[[Shimʿi-de-la-seconde-famille-de-Bani|Shimʿī]]*（シㇺʿイー）」（*エズラ記* 10:38）。Binnūy（ビンヌーィ）は、よその国の女性と結婚していた[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（バーニー）の二十七人のうちの十四人目です。前に十三人、後に十三人の名があります。*ネヘミヤ記*では、[[Binnuy-fils-de-Ḥenadad|Binnūy]]（ビンヌーィ）という人が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を直していますが、そちらは[[Ḥenadad-pere-de-Binnuy|Ḥénādād]]（ʿヘーナーダーㇳ゙）の息子です（*ネヘミヤ記* 3:24）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Binnuy-de-la-famille-de-Paḥat-Moʾav|Binnūy、Paḥath Mōʾāvの一族の人]]
-- [[Binnuy-fils-de-Ḥenadad|Binnūy、Ḥénādādの息子]]
-- [[Binnuy-pere-de-Noʿadyah|Binnūy、Nōʿadyāhの父]]
+- [[Binnuy-de-la-famille-de-Paḥat-Moʾav|Binnūy（ビンヌーィ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Binnuy-fils-de-Ḥenadad|Binnūy（ビンヌーィ）、Ḥénādād（ʿヘーナーダーㇳ゙）の息子]]
+- [[Binnuy-pere-de-Noʿadyah|Binnūy（ビンヌーィ）、Nōʿadyāh（ノーʿアㇳ゙ヤー）の父]]
 
 ## どうして分かるのか
 

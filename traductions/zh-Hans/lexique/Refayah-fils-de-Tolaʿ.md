@@ -1,4 +1,4 @@
-# Řəfāyāh，Tōlāʿ 的儿子
+# Řəfāyāh（叻法¯雅¯°），Tōlāʿ（托¯拉¯鄂）的儿子
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *ře*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Řəfāyāh* / רְפָיָה）。这个名字的意思是“Yāh 医治了”，出自动词 *řāfāʾ*，医治。Yāh 是 **YHWH** 的简短形式。
+（*Řəfāyāh* / רְפָיָה）（叻法¯雅¯°）。这个名字的意思是“Yāh 医治了”，出自动词 *řāfāʾ*（喇¯法¯′），医治。Yāh 是 **YHWH** 的简短形式。
 
 ## 六兄弟中的第二个
 
-[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]] 有六个儿子，Řəfāyāh 是第二个提到的，紧跟在 [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] 后面（*历代志上* 7:2）。接着，名单列出 [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] 的儿子和孙子。Řəfāyāh 的儿孙，它一句也没有说。他是自己家的首领，属于 [[Yissakhar|Yissākhāř]] 支派。
+[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（托¯拉¯鄂）有六个儿子，Řəfāyāh（叻法¯雅¯°）是第二个提到的，紧跟在 [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（伍兹济¯）后面（*历代志上* 7:2）。接着，名单列出 [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（伍兹济¯）的儿子和孙子。Řəfāyāh（叻法¯雅¯°）的儿孙，它一句也没有说。他是自己家的首领，属于 [[Yissakhar|Yissākhāř]]（易斯萨¯桦¯尔）支派。
 
 ## 另见
 
-家人：父亲 [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]。
+家人：父亲 [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（托¯拉¯鄂）。
 
-兄弟：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]、[[Yeriʾel|Yəřīʾél]]、[[Yaḥmay]]、[[Yivsam|Yivsām]] 和 [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]]。
+兄弟：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（伍兹济¯）、[[Yeriʾel|Yəřīʾél]]（耶哩¯埃勒）、[[Yaḥmay]]（雅合玛伊）、[[Yivsam|Yivsām]]（易弗萨¯姆）和 [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]]（舍穆¯埃勒）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh，Zəřubbāvèl 的后代]]
-- [[Refayah-fils-de-Yishʿi|Řəfāyāh，Yishʿī 的儿子]]
-- [[Refayah-fils-de-Ḥur|Řəfāyāh，Ḥūř 的儿子]]
+- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh（叻法¯雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的后代]]
+- [[Refayah-fils-de-Yishʿi|Řəfāyāh（叻法¯雅¯°），Yishʿī（易什依¯）的儿子]]
+- [[Refayah-fils-de-Ḥur|Řəfāyāh（叻法¯雅¯°），Ḥūř（户¯尔）的儿子]]
 
 ## 我们从哪里知道
 

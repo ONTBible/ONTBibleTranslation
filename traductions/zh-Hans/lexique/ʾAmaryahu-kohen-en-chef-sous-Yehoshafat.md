@@ -1,4 +1,4 @@
-# ʾĂmařyāhū，Yəhōshāfāt 时期为首的 kohén
+# ʾĂmařyāhū（阿˘玛尔雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）时期为首的 kohén（科亥恩）
 
 ## 读音
 
@@ -9,21 +9,21 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂmařyāhū* / אֲמַרְיָהוּ）的意思是“Yāhū 许诺了”，来自 *ʾāmař*，说。Yāhū 是 **YHWH** 的简短形式。
+（*ʾĂmařyāhū* / אֲמַרְיָהוּ）（阿˘玛尔雅¯胡¯）的意思是“Yāhū 许诺了”，来自 *ʾāmař*（阿¯玛尔），说。Yāhū 是 **YHWH** 的简短形式。
 
 ## 管 YHWH 的事
 
-[[Yehoshafat|Yəhōshāfāt]] 整顿审断的事。他在每座坚固的城里设立审断者，又在 [[Yerushalayim|Yəřūshālayim]] 设一个法庭，处理难断的案子：人命案，或者对一条规矩有不同的看法。
+[[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）整顿审断的事。他在每座坚固的城里设立审断者，又在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）设一个法庭，处理难断的案子：人命案，或者对一条规矩有不同的看法。
 
-法庭由两个人负责。首席 **kohén** ʾĂmařyāhū 管“***YHWH** 的一切 **dāvāř***”，凡和他有关的事。[[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]] 管 **mèlèkh** 的事（*历代志下* 19:11）。[[Yehoshafat|Yəhōshāfāt]] 最后鼓励他们：“*你们要刚强，去做吧。*”
+法庭由两个人负责。首席 **kohén**（科亥恩）ʾĂmařyāhū（阿˘玛尔雅¯胡¯）管“***YHWH** 的一切 **dāvāř***（达¯瓦¯尔）”，凡和他有关的事。[[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]（泽瓦德雅¯胡¯）管 **mèlèkh**（麦列赫）的事（*历代志下* 19:11）。[[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）最后鼓励他们：“*你们要刚强，去做吧。*”
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʾAmaryahu-distributeur-dans-les-villes-des-kohanim|ʾĂmařyāhū，在 kohănīm 各城里分发的人]]
+- [[ʾAmaryahu-distributeur-dans-les-villes-des-kohanim|ʾĂmařyāhū（阿˘玛尔雅¯胡¯），在 kohănīm（科哈˘尼¯姆）各城里分发的人]]
 
 ## 我们从哪里知道
 

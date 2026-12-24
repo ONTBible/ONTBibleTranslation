@@ -1,4 +1,4 @@
-# Shəvanyāh、階段の上のLéwī
+# Shəvanyāh（シェ˘ヴァンヤー）、階段の上のLéwī（レ゚ーウィー）
 
 ## 発音
 
@@ -10,28 +10,28 @@
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəvanyāh* / שְׁבַנְיָה)。この名の意味は、はっきりとは分かっていません。終わりのYāhは**YHWH**の短い形です。
+(*Shəvanyāh* / שְׁבַנְיָה)（シェ˘ヴァンヤー）。この名の意味は、はっきりとは分かっていません。終わりのYāhは**YHWH**の短い形です。
 
 ## 叫び、それからたたえる
 
-Shəvanyāhは、神殿で仕える部族、[[Lewi|Léwī]]の人です。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の時代に、[[Yerushalayim|Yəřūshālayim]]で暮らしています。第七の月の二十四日、民は粗布をまとって断食します。八人の[[Lewi|Ləwiyyim]]が段に上り、**YHWH**に向かって叫びます。Shəvanyāhは四番目です（*ネヘミヤ記* 9:4）。
+Shəvanyāh（シェ˘ヴァンヤー）は、神殿で仕える部族、[[Lewi|Léwī]]（レ゚ーウィー）の人です。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代に、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で暮らしています。第七の月の二十四日、民は粗布をまとって断食します。八人の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）が段に上り、**YHWH**に向かって叫びます。Shəvanyāh（シェ˘ヴァンヤー）は四番目です（*ネヘミヤ記* 9:4）。
 
-そのすぐ後に、八人の[[Lewi|Ləwiyyim]]が、立って**YHWH**をたたえるように人々に言います。みなが同じ顔ぶれではありません。Shəvanyāhはどちらの組にもいて、今度は終わりから二番目、[[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]]の前です（*ネヘミヤ記* 9:5）。
+そのすぐ後に、八人の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）が、立って**YHWH**をたたえるように人々に言います。みなが同じ顔ぶれではありません。Shəvanyāh（シェ˘ヴァンヤー）はどちらの組にもいて、今度は終わりから二番目、[[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]]（ペ˘サ゚ʿㇵヤー）の前です（*ネヘミヤ記* 9:5）。
 
 ## 書面にした約束
 
-祈りの終わりに、誓約が書かれます。長たち、[[Lewi|Ləwiyyim]]、**kohănīm**が、署名の代わりになる印を押します。Shəvanyāhの名は、初めの三人の[[Lewi|Ləwiyyim]]のすぐ後、[[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]]の前に来ます（*ネヘミヤ記* 10:11 (10:10)）。
+祈りの終わりに、誓約が書かれます。長たち、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）、**kohănīm**（コハ˘ニーㇺ）が、署名の代わりになる印を押します。Shəvanyāh（シェ˘ヴァンヤー）の名は、初めの三人の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）のすぐ後、[[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]]（ホーディッヤー）の前に来ます（*ネヘミヤ記* 10:11 (10:10)）。
 
-Shəvanyāhという名の三人が、この文書に印を押しています。彼と、[[Shevanyah-Lewi-nomme-apres-Shereveyah|もう一人のLéwīの人]]と、[[Shevanyah-kohen-chef-de-famille|kohén]]です。
+Shəvanyāh（シェ˘ヴァンヤー）という名の三人が、この文書に印を押しています。彼と、[[Shevanyah-Lewi-nomme-apres-Shereveyah|もう一人のLéwī（レ゚ーウィー）の人]]と、[[Shevanyah-kohen-chef-de-famille|kohén]]（コヘーン）です。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Shevanyah-Lewi-nomme-apres-Shereveyah|Shəvanyāh、Shéřévəyāhの次に挙げられるLéwī]]
-- [[Shevanyah-kohen-chef-de-famille|Shəvanyāh、一族の長であるkohén]]
+- [[Shevanyah-Lewi-nomme-apres-Shereveyah|Shəvanyāh（シェ˘ヴァンヤー）、Shéřévəyāh（シェーレーヴェ˘ヤー）の次に挙げられるLéwī（レ゚ーウィー）]]
+- [[Shevanyah-kohen-chef-de-famille|Shəvanyāh（シェ˘ヴァンヤー）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
 

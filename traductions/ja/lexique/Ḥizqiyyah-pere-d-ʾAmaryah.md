@@ -1,4 +1,4 @@
-# Ḥizqiyyāh、ʾĂmařyāhの父
+# Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、ʾĂmařyāh（ア˘マㇽヤー）の父
 
 ## 発音
 
@@ -9,27 +9,27 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥizqiyyāh* / חִזְקִיָּה)。この名は「Yāhは強くした」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Ḥizqiyyāh* / חִזְקִיָּה)（ʿヒㇲ゙ʿキッヤー）。この名は「Yāhは強くした」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 王か、別の人か
 
-Ḥizqiyyāhは、[[Tsefanyah|Tsəfanyāh]]の書が名を挙げる四代の父の、いちばん古い人です（*ゼファニヤ書* 1:1）。そこまでさかのぼるのは、ふつうではありません。そこから、ある考えが出てきました。このḤizqiyyāhは、[[ʾAssur|ʾAshshūř]]に立ち向かった[[Yehudah|Yəhūdāh]]の**mèlèkh**で、[[Tsefanyah|Tsəfanyāh]]は王の血を引いているのではないか、というのです。
+Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）は、[[Tsefanyah|Tsəfanyāh]]（ツェ˘ファンヤー）の書が名を挙げる四代の父の、いちばん古い人です（*ゼファニヤ書* 1:1）。そこまでさかのぼるのは、ふつうではありません。そこから、ある考えが出てきました。このḤizqiyyāh（ʿヒㇲ゙ʿキッヤー）は、[[ʾAssur|ʾAshshūř]]（アッシューㇽ）に立ち向かった[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の**mèlèkh**（メレ゚ッㇸ）で、[[Tsefanyah|Tsəfanyāh]]（ツェ˘ファンヤー）は王の血を引いているのではないか、というのです。
 
-過ぎた年月から見れば、ありえます。けれども節は彼を**mèlèkh**と呼びません。すぐ後の[[Yoʾshiyyahu|Yoʾshiyyāhū]]には、その称号をつけているのにです。問いは開いたままです。
+過ぎた年月から見れば、ありえます。けれども節は彼を**mèlèkh**（メレ゚ッㇸ）と呼びません。すぐ後の[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）には、その称号をつけているのにです。問いは開いたままです。
 
 ## あわせて読む
 
-息子：[[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]]。
+息子：[[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]]（ア˘マㇽヤー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh、ʾĀtéřの一族の人]]
-- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh、Nəḥèmyāhの時代の民の長]]
-- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh、Nəʿařyāhの息子]]
+- [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、ʾĀtéř（アーテーㇽ）の一族の人]]
+- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、Nəʿařyāh（ネ˘ʿアㇽヤー）の息子]]
 
 ## どうして分かるのか
 

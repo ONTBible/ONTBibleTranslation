@@ -1,4 +1,4 @@
-# Řəfāyāh、Yishʿīの息子
+# Řəfāyāh（レ˘ファーヤー）、Yishʿī（イィㇱʿイー）の息子
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *ře*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Řəfāyāh* / רְפָיָה)。この名は「Yāhは癒やした」という意味です。*Yāh*は**YHWH**の短い形で、*řāfāʾ*は「癒やす」という意味です。
+(*Řəfāyāh* / רְפָיָה)（レ˘ファーヤー）。この名は「Yāhは癒やした」という意味です。*Yāh*は**YHWH**の短い形で、*řāfāʾ*（ラーファーʾ）は「癒やす」という意味です。
 
 ## 「今日まで」住みついて
 
-Řəfāyāhは、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]の部族の男五百人を率いる四人の兄弟の、三番目です（*歴代誌上* 4:42）。
+Řəfāyāh（レ˘ファーヤー）は、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族の男五百人を率いる四人の兄弟の、三番目です（*歴代誌上* 4:42）。
 
-彼らは、一度襲って引きあげるのではありません。[[ʿAmaleq|ʿĂmāléq]]の人々を打ち破ったあと、そこに残ります。「*彼らは今日までそこに住んだ*」（*歴代誌上* 4:43）。「今日」とは、この行が書かれた日のことです。つまりそのころ、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]の家族たちが、まだ[[Seʿir|Séʿīř]]の山地に暮らしていたのです。
+彼らは、一度襲って引きあげるのではありません。[[ʿAmaleq|ʿĂmāléq]]（ʿア˘マーレ゚ーʿㇰ）の人々を打ち破ったあと、そこに残ります。「*彼らは今日までそこに住んだ*」（*歴代誌上* 4:43）。「今日」とは、この行が書かれた日のことです。つまりそのころ、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の家族たちが、まだ[[Seʿir|Séʿīř]]（セーʿイーㇽ）の山地に暮らしていたのです。
 
 ## あわせて読む
 
-家：父[[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]。
+家：父[[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]（イィㇱʿイー）。
 
-兄弟：[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]、[[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]]、[[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]]。
+兄弟：[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]（ペ˘ラ゚ㇳヤー）、[[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]]（ネ˘ʿアㇽヤー）、[[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh、Zəřubbāvèlの子孫]]
-- [[Refayah-fils-de-Tolaʿ|Řəfāyāh、Tōlāʿの息子]]
-- [[Refayah-fils-de-Ḥur|Řəfāyāh、Ḥūřの息子]]
+- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh（レ˘ファーヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫]]
+- [[Refayah-fils-de-Tolaʿ|Řəfāyāh（レ˘ファーヤー）、Tōlāʿ（トーラ゚ーʿァ）の息子]]
+- [[Refayah-fils-de-Ḥur|Řəfāyāh（レ˘ファーヤー）、Ḥūř（ʿフーㇽ）の息子]]
 
 ## どうして分かるのか
 

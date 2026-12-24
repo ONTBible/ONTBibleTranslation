@@ -1,4 +1,4 @@
-# Yaʿăziyyāhū
+# Yaʿăziyyāhū（ヤʿア˘ズィッヤーフー）
 
 ## 発音
 
@@ -9,21 +9,21 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yaʿăziyyāhū* / יַעֲזִיָּהוּ)。この名の意味は、よく分かっていません。終わりのYāhūは、**YHWH**の短い形です。
+(*Yaʿăziyyāhū* / יַעֲזִיָּהוּ)（ヤʿア˘ズィッヤーフー）。この名の意味は、よく分かっていません。終わりのYāhūは、**YHWH**の短い形です。
 
 ## 思いがけない三人目の息子
 
-[[Merari|Məřāřī]]には、[[Maḥli-fils-de-Merari|Maḥlī]]と[[Mushi|Mūshī]]という二人の息子がいます。*出エジプト記* 6:19と*民数記* 3:33がそう言っています。ところが、[[Dawid|Dāwid]]が[[Lewi|Ləwiyyim]]の務めをくじで決めさせるとき、三つ目の枝、Yaʿăziyyāhūの枝が現れます（*歴代誌上* 24:26）。しかも、そこから何人も出ています。[[Shoham]]、[[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]]、[[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]]です（*歴代誌上* 24:27）。Yaʿăziyyāhūは、[[Merari|Məřāřī]]のもっと遠い子孫なのかもしれません。この書は何も説明していません。
+[[Merari|Məřāřī]]（メ˘ラーリー）には、[[Maḥli-fils-de-Merari|Maḥlī]]（マʿㇵリ゚ー）と[[Mushi|Mūshī]]（ムーシー）という二人の息子がいます。*出エジプト記* 6:19と*民数記* 3:33がそう言っています。ところが、[[Dawid|Dāwid]]（ダーウィㇳ゙）が[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の務めをくじで決めさせるとき、三つ目の枝、Yaʿăziyyāhū（ヤʿア˘ズィッヤーフー）の枝が現れます（*歴代誌上* 24:26）。しかも、そこから何人も出ています。[[Shoham]]（ショハㇺ）、[[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]]（ザックーㇽ）、[[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]]（ʿイヴリー）です（*歴代誌上* 24:27）。Yaʿăziyyāhū（ヤʿア˘ズィッヤーフー）は、[[Merari|Məřāřī]]（メ˘ラーリー）のもっと遠い子孫なのかもしれません。この書は何も説明していません。
 
 ## あわせて読む
 
-家：父[[Merari|Məřāřī]]。
+家：父[[Merari|Məřāřī]]（メ˘ラーリー）。
 
-兄弟：[[Maḥli-fils-de-Merari|Maḥlī]]、[[Mushi|Mūshī]]。
+兄弟：[[Maḥli-fils-de-Merari|Maḥlī]]（マʿㇵリ゚ー）、[[Mushi|Mūshī]]（ムーシー）。
 
-子ども：[[Beno|Bənō]]、[[Shoham]]、[[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]]、[[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]]。
+子ども：[[Beno|Bənō]]（ベ˘ノー）、[[Shoham]]（ショハㇺ）、[[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]]（ザックーㇽ）、[[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]]（ʿイヴリー）。
 
 ## どうして分かるのか
 

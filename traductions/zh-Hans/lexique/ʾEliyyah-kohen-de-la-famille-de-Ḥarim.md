@@ -1,4 +1,4 @@
-# ʾÉliyyāh，Ḥāřim 家族的 kohén
+# ʾÉliyyāh（埃利伊雅¯°），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）
 
 ## 读音
 
@@ -8,22 +8,22 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾÉliyyāh* / אֵלִיָּה）的意思是“Yāh 是上帝”。Yāh 是 **YHWH** 的简短形式。
+（*ʾÉliyyāh* / אֵלִיָּה）（埃利伊雅¯°）的意思是“Yāh 是上帝”。Yāh 是 **YHWH** 的简短形式。
 
-## 和一位 nāvīʾ 同名
+## 和一位 nāvīʾ（纳¯维¯′）同名
 
-四百年前，有一位 **nāvīʾ** [[ʾEliyyahu|ʾÉliyyāhū]]，和一个娶了外族女子的 **mèlèkh** 正面对抗（*列王纪上* 16:31）。这里的 **kohén** 用着他的名字，只是写得短一些，自己也娶了外族女子。他是 [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] 家族的人（*以斯拉记* 10:21）。
+四百年前，有一位 **nāvīʾ**（纳¯维¯′） [[ʾEliyyahu|ʾÉliyyāhū]]（埃利伊雅¯胡¯），和一个娶了外族女子的 **mèlèkh**（麦列赫）正面对抗（*列王纪上* 16:31）。这里的 **kohén**（科亥恩）用着他的名字，只是写得短一些，自己也娶了外族女子。他是 [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]（海¯哩姆）家族的人（*以斯拉记* 10:21）。
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 作的调查，在这一家里查出五个人。ʾÉliyyāh 是第二个，排在 [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]] 后面。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）作的调查，在这一家里查出五个人。ʾÉliyyāh（埃利伊雅¯°）是第二个，排在 [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]]（玛亚˘塞雅¯°）后面。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[ʾEliyyah-de-la-famille-de-ʿElam|ʿÉlām 家族的 ʾÉliyyāh]]
-- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh，Yəřoḥām 的儿子]]
+- [[ʾEliyyah-de-la-famille-de-ʿElam|ʿÉlām（蔼拉¯姆）家族的 ʾÉliyyāh（埃利伊雅¯°）]]
+- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh（埃利伊雅¯°），Yəřoḥām（耶啰海¯姆）的儿子]]
 
 ## 我们从哪里知道
 

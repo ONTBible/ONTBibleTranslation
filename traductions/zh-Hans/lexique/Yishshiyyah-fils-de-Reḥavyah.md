@@ -1,4 +1,4 @@
-# Yishshiyyāh，Řəḥavyāh 的儿子
+# Yishshiyyāh（易什席伊雅¯°），Řəḥavyāh（叻海弗雅¯°）的儿子
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *h*：在词尾，不发音。
 - *shsh*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yishshiyyāh* / יִשִּׁיָּה）的意思是“Yāh 会借出”。Yāh 是 **YHWH** 的简短形式。
+（*Yishshiyyāh* / יִשִּׁיָּה）（易什席伊雅¯°）的意思是“Yāh 会借出”。Yāh 是 **YHWH** 的简短形式。
 
 ## 一个大家族的首领
 
-[[Mosheh|Moshèh]] 有一个孙子 [[Reḥavyah|Řəḥavyāh]]，他的后代“*非常多*”（*历代志上* 23:17）。给 [[Lewi|Ləwiyyim]] 分派职务的时候，Yishshiyyāh 是他们的首领（*历代志上* 24:21）。另一份名单说 [[Reḥavyah|Řəḥavyāh]] 有一个儿子，名字很相近，叫 Yəshaʿyāhū（*历代志上* 26:25）。是同一个人吗？两个名字意思不同，文本也没有把它们连起来。
+[[Mosheh|Moshèh]]（摩榭°）有一个孙子 [[Reḥavyah|Řəḥavyāh]]（叻海弗雅¯°），他的后代“*非常多*”（*历代志上* 23:17）。给 [[Lewi|Ləwiyyim]]（乐威伊易姆）分派职务的时候，Yishshiyyāh（易什席伊雅¯°）是他们的首领（*历代志上* 24:21）。另一份名单说 [[Reḥavyah|Řəḥavyāh]]（叻海弗雅¯°）有一个儿子，名字很相近，叫 Yəshaʿyāhū（耶沙鄂雅¯胡¯；*历代志上* 26:25）。是同一个人吗？两个名字意思不同，文本也没有把它们连起来。
 
 ## 另见
 
-家人：父亲 [[Reḥavyah|Řəḥavyāh]]。
+家人：父亲 [[Reḥavyah|Řəḥavyāh]]（叻海弗雅¯°）。
 
-儿子也许是：[[Yoram-fils-de-Yeshaʿyahu|Yořām]]。
+儿子也许是：[[Yoram-fils-de-Yeshaʿyahu|Yořām]]（约喇¯姆）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Yishshiyyah-de-la-famille-de-Ḥarim|Ḥāřim 家族的 Yishshiyyāh]]
-- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh，Yizřaḥyāh 的儿子]]
-- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh，ʿUzzīʾél 的儿子]]
+- [[Yishshiyyah-de-la-famille-de-Ḥarim|Ḥāřim（海¯哩姆）家族的 Yishshiyyāh（易什席伊雅¯°）]]
+- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh（易什席伊雅¯°），Yizřaḥyāh（易兹喇合雅¯°）的儿子]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh（易什席伊雅¯°），ʿUzzīʾél（伍兹济¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 

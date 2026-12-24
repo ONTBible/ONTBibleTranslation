@@ -1,4 +1,4 @@
-# Shəkhanyāh、Pařʿoshとともに名を挙げられる人
+# Shəkhanyāh（シェ˘ッハンヤー）、Pařʿosh（パㇽʿオㇱ）とともに名を挙げられる人
 
 ## 発音
 
@@ -10,24 +10,24 @@
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəkhanyāh* / שְׁכַנְיָה)は「Yāhは住まいを定めた」という意味です。Yāhは**YHWH**の短い形です。
+(*Shəkhanyāh* / שְׁכַנְיָה)（シェ˘ッハンヤー）は「Yāhは住まいを定めた」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 名だけが残った
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]とともに出発する人々の一覧では、どの一族にも、その長の名が続きます。ここでは「*Shəkhanyāhの子らから*」とあって、その後に何もありません。本文はすぐに[[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]]の一族に移ります（*エズラ記* 8:3）。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに出発する人々の一覧では、どの一族にも、その長の名が続きます。ここでは「*Shəkhanyāh（シェ˘ッハンヤー）の子らから*」とあって、その後に何もありません。本文はすぐに[[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]]（パㇽʿオㇱ）の一族に移ります（*エズラ記* 8:3）。
 
-この言葉は、前の文の終わりなのかもしれません。前の文は、[[Dawid|Dāwid]]の一族の[[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]のことを語っています。というのも、[[Dawid|Dāwid]]の子孫の[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]には、ちょうど[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]という家族がいるのです（*歴代誌上* 3:22）。本文からは、確かなことは言えません。
+この言葉は、前の文の終わりなのかもしれません。前の文は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の一族の[[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]（ʿハットゥーㇱ）のことを語っています。というのも、[[Dawid|Dāwid]]（ダーウィㇳ゙）の子孫の[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（シェ˘ッハンヤー）には、ちょうど[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（ʿハットゥーㇱ）という家族がいるのです（*歴代誌上* 3:22）。本文からは、確かなことは言えません。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh、Zəřubbāvèlの子孫]]
-- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh、ʾĀřaḥの息子]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh、Yaḥăzīʾélの息子]]
-- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh、Yəḥīʾélの息子]]
+- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh（シェ˘ッハンヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫]]
+- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh（シェ˘ッハンヤー）、ʾĀřaḥ（アーラʿㇵ）の息子]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh（シェ˘ッハンヤー）、Yaḥăzīʾél（ヤʿハ˘ズィーエーㇽ゚）の息子]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh（シェ˘ッハンヤー）、Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

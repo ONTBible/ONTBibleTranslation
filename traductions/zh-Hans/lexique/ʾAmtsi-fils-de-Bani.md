@@ -1,4 +1,4 @@
-# ʾAmtsī，Bānī 的儿子
+# ʾAmtsī（阿姆齐¯），Bānī（巴¯尼¯）的儿子
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 - *ts*：一口气发出来，像拼音的 z（“杂”）。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾAmtsī* / אַמְצִי）。这个名字来自动词 *ʾāmats*，“强壮”。
+（*ʾAmtsī* / אַמְצִי）（阿姆齐¯）。这个名字来自动词 *ʾāmats*，“强壮”。
 
-## 在 ʾÉthān 以前七代
+## 在 ʾÉthān（埃撒¯恩）以前七代
 
-[[ʾEtan-fils-de-Qishi|ʾÉthān]] 是站在 **YHWH** 约柜左边的歌手。为了介绍他，书里往上数了十三个名字，一直数到 [[Lewi-fils-de-Yaʿaqov|Léwī]]。ʾAmtsī 是第七个，正好在中间。他是 [[Bani-fils-de-Shemer|Bānī]] 的儿子，[[Shemer-fils-de-Maḥli|Shèmèř]] 的孙子（*历代志上* 6:31 (6:46)）。
+[[ʾEtan-fils-de-Qishi|ʾÉthān]]（埃撒¯恩）是站在 **YHWH** 约柜左边的歌手。为了介绍他，书里往上数了十三个名字，一直数到 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）。ʾAmtsī（阿姆齐¯）是第七个，正好在中间。他是 [[Bani-fils-de-Shemer|Bānī]]（巴¯尼¯）的儿子，[[Shemer-fils-de-Maḥli|Shèmèř]]（榭麦尔）的孙子（*历代志上* 6:31 (6:46)）。
 
-另外只有一个人叫这个名字：年代更晚的[[ʾAmtsi-fils-de-Zekharyah|一个 ʾAmtsī]]，出自 **kohănīm** 的家族，就是在圣所里供职的人（*尼希米记* 11:12）。
+另外只有一个人叫这个名字：年代更晚的[[ʾAmtsi-fils-de-Zekharyah|一个 ʾAmtsī（阿姆齐¯）]]，出自 **kohănīm**（科哈˘尼¯姆）的家族，就是在圣所里供职的人（*尼希米记* 11:12）。
 
 ## 另见
 
-家人：父亲 [[Bani-fils-de-Shemer|Bānī]]。
+家人：父亲 [[Bani-fils-de-Shemer|Bānī]]（巴¯尼¯）。
 
-儿子：[[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]]。
+儿子：[[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]]（希勒季伊雅¯°）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī，Zəkhařyāh 的儿子]]
+- [[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī（阿姆齐¯），Zəkhařyāh（泽桦尔雅¯°）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʿĂzařyāh、tōřāhを説き明かす人
+# ʿĂzařyāh（ʿア˘ザㇽヤー）、tōřāh（トーラー）を説き明かす人
 
 ## 発音
 
@@ -8,30 +8,30 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařyāh* / עֲזַרְיָה)は「**YHWH**は助けた」という意味です。終わりのYāhは、**YHWH**の短い形です。
+(*ʿĂzařyāh* / עֲזַרְיָה)（ʿア˘ザㇽヤー）は「**YHWH**は助けた」という意味です。終わりのYāhは、**YHWH**の短い形です。
 
 ## 意味を伝える
 
-ʿĂzařyāhは、民が*tōřāh*を理解するのを助ける十三人の十番目で（*ネヘミヤ記* 8:7）、[[Qelitaʾ|Qəlītāʾ]]と[[Yozavad-qui-explique-la-torah|Yōzāvād]]のあいだにいます。その仕事は次の節に書かれています。彼らは書を「*はっきりと*」読み、意味を伝えます。「*人々は読まれたことを理解した*」（*ネヘミヤ記* 8:8）。
+ʿĂzařyāh（ʿア˘ザㇽヤー）は、民が*tōřāh*（トーラー）を理解するのを助ける十三人の十番目で（*ネヘミヤ記* 8:7）、[[Qelitaʾ|Qəlītāʾ]]（ʿケ˘リ゚ーターʾ）と[[Yozavad-qui-explique-la-torah|Yōzāvād]]（ヨーザーヴァーㇳ゙）のあいだにいます。その仕事は次の節に書かれています。彼らは書を「*はっきりと*」読み、意味を伝えます。「*人々は読まれたことを理解した*」（*ネヘミヤ記* 8:8）。
 
-[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|Maʿăséyāhの息子]]のʿĂzařyāhという人が、自分の家の近くの城壁を直しました（*ネヘミヤ記* 3:23）。この人だと示すものは、何もありません。
+[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|Maʿăséyāh（マʿア˘セーヤー）の息子]]のʿĂzařyāh（ʿア˘ザㇽヤー）という人が、自分の家の近くの城壁を直しました（*ネヘミヤ記* 3:23）。この人だと示すものは、何もありません。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh、Dāniyyéʾlの仲間]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh、ʾÉthānの息子]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh、ʾĂḥīmaʿatsの息子]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh、Yéhūʾの息子]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh、Yōḥānānの息子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh、最初に挙げられる、Yəhōshāfātの息子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh、四番目に挙げられる、Yəhōshāfātの息子]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh、Ḥilqiyyāhūの息子]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh、自分の家のそばを建て直す人]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh、Zəřubbāvèlとともに帰る人]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh（ʿア˘ザㇽヤー）、Dāniyyéʾl（ダーニッイェーʾㇽ゚）の仲間]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾÉthān（エーサ゚ーン）の息子]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾĂḥīmaʿats（ア˘ʿヒーマʿアツ）の息子]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh（ʿア˘ザㇽヤー）、Yéhūʾ（イェーフーʾ）の息子]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh（ʿア˘ザㇽヤー）、Yōḥānān（ヨーʿハーナーン）の息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh（ʿア˘ザㇽヤー）、最初に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh（ʿア˘ザㇽヤー）、四番目に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh（ʿア˘ザㇽヤー）、Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh（ʿア˘ザㇽヤー）、自分の家のそばを建て直す人]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh（ʿア˘ザㇽヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰る人]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Ḥāřim 家族的 Shəmařyāh
+# Ḥāřim（海¯哩姆）家族的 Shəmařyāh（舍玛尔雅¯°）
 
 ## 读音
 
@@ -9,20 +9,20 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shəmařyāh* / שְׁמַרְיָה）的意思是“**YHWH** 看守了”，他保护了。
+（*Shəmařyāh* / שְׁמַרְיָה）（舍玛尔雅¯°）的意思是“**YHWH** 看守了”，他保护了。
 
 ## 第八个，也是最后一个
 
-[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] 家族到 Shəmařyāh 就写完了，一共八个人，都从别的民族娶了女子（*以斯拉记* 10:31-32）。再过九节，另一个 [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]] 也是同样的情形（*以斯拉记* 10:41）。几百年以前，[[Yehudah|Yəhūdāh]] 的王，**mèlèkh** [[Reḥavʿam|Řəḥavʿām]]，也有[[Shemaryah-fils-de-Reḥavʿam|一个儿子]]叫这个名字（*历代志下* 11:19）。关于这一位，我们只知道他的家族和他的婚事。
+[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（海¯哩姆）家族到 Shəmařyāh（舍玛尔雅¯°）就写完了，一共八个人，都从别的民族娶了女子（*以斯拉记* 10:31-32）。再过九节，另一个 [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]（舍玛尔雅¯°）也是同样的情形（*以斯拉记* 10:41）。几百年以前，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的王，**mèlèkh**（麦列赫） [[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆），也有[[Shemaryah-fils-de-Reḥavʿam|一个儿子]]叫这个名字（*历代志下* 11:19）。关于这一位，我们只知道他的家族和他的婚事。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Shemaryah-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Shəmařyāh]]
-- [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh，Řəḥavʿām 的儿子]]
+- [[Shemaryah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Shəmařyāh（舍玛尔雅¯°）]]
+- [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh（舍玛尔雅¯°），Řəḥavʿām（叻海弗亚¯姆）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Antiokheia מSyrie
+# Antiokheia שבסוריה
 
 ## הגייה
 

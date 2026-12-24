@@ -1,4 +1,4 @@
-# Sākhəyāh
+# Sākhəyāh（サーッヘ˘ヤー）
 
 ## 発音
 
@@ -8,19 +8,19 @@
 - *khe*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Sākhəyāh* / שָׂכְיָה)。この名の意味は分かっていません。聖書に一度書かれているだけです。
+(*Sākhəyāh* / שָׂכְיָה)（サーッヘ˘ヤー）。この名の意味は分かっていません。聖書に一度書かれているだけです。
 
 ## 二人の兄弟の間に
 
-Sākhəyāhの名は、[[Yeʿuts|Yəʿūts]]と[[Mirmah|Miřmāh]]の間にあります（*歴代誌上* 8:10）。父は[[Binyamin|Binyāmin]]族の人ですが、[[Moʾav|Mōʾāv]]の野に住みついています。息子たちはそこで、自分の部族の町々から遠く離れて育ちます。それでも一覧は、彼らを[[Binyamin|Binyāmin]]に数えます。どこに住もうと、家族は父に従うのです。
+Sākhəyāh（サーッヘ˘ヤー）の名は、[[Yeʿuts|Yəʿūts]]（イェ˘ʿウーツ）と[[Mirmah|Miřmāh]]（ミㇽマー）の間にあります（*歴代誌上* 8:10）。父は[[Binyamin|Binyāmin]]（ビンヤーミン）族の人ですが、[[Moʾav|Mōʾāv]]（モーアーヴ）の野に住みついています。息子たちはそこで、自分の部族の町々から遠く離れて育ちます。それでも一覧は、彼らを[[Binyamin|Binyāmin]]（ビンヤーミン）に数えます。どこに住もうと、家族は父に従うのです。
 
 ## あわせて読む
 
-両親：父[[Shaḥarayim|Shaḥăřayim]]、母[[Ḥodesh|Ḥodèsh]]。
+両親：父[[Shaḥarayim|Shaḥăřayim]]（シャʿハ˘ライィㇺ）、母[[Ḥodesh|Ḥodèsh]]（ʿホデㇱ）。
 
-兄弟：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]、[[Tsivyaʾ|Tsivyāʾ]]、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]、[[Malkam|Malkām]]、[[Yeʿuts|Yəʿūts]]、[[Mirmah|Miřmāh]]、[[ʾAvituv|ʾĂvītūv]]、[[ʾElpaʿal|ʾÈlpaʿal]]。
+兄弟：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]（ヨーヴァーヴ）、[[Tsivyaʾ|Tsivyāʾ]]（ツィヴヤーʾ）、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]（メーシャーʾ）、[[Malkam|Malkām]]（マㇽ゚カーㇺ）、[[Yeʿuts|Yəʿūts]]（イェ˘ʿウーツ）、[[Mirmah|Miřmāh]]（ミㇽマー）、[[ʾAvituv|ʾĂvītūv]]（ア˘ヴィートゥーヴ）、[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）。
 
 ## どうして分かるのか
 

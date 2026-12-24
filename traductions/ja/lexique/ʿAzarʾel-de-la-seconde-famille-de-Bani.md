@@ -1,4 +1,4 @@
-# ʿĂzařʾél、Bānīの第二の一族の人
+# ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）、Bānī（バーニー）の第二の一族の人
 
 ## 発音
 
@@ -8,21 +8,21 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařʾél* / עֲזַרְאֵל)は「**ʾÉl**は助けた」という意味です。**ʾÉl**は神のことです。
+(*ʿĂzařʾél* / עֲזַרְאֵל)（ʿア˘ザㇽエーㇽ゚）は「**ʾÉl**（エーㇽ゚）は助けた」という意味です。**ʾÉl**（エーㇽ゚）は神のことです。
 
 ## 神のことを語る三つの名
 
-ʿĂzařʾél、[[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]]、[[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]。この節の三つの名には、どれにも神の名、**ʾÉl**か**YHWH**が入っています（*エズラ記* 10:41）。ʿĂzařʾélは、[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]の一族でよその国の女性をめとった、二十二番目の男です。のちに城壁の完成を祝う日、[[ʿAzarʾel-musicien-à-la-fête-du-mur|同じ名]]の楽人が[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の後ろを歩きます（*ネヘミヤ記* 12:36）。二人を結びつけるものは何もありません。
+ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）、[[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]]（シェレ゚ㇺヤーフー）、[[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]（シェ˘マㇽヤー）。この節の三つの名には、どれにも神の名、**ʾÉl**（エーㇽ゚）か**YHWH**が入っています（*エズラ記* 10:41）。ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）は、[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（バーニー）の一族でよその国の女性をめとった、二十二番目の男です。のちに城壁の完成を祝う日、[[ʿAzarʾel-musicien-à-la-fête-du-mur|同じ名]]の楽人が[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の後ろを歩きます（*ネヘミヤ記* 12:36）。二人を結びつけるものは何もありません。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél、Tsīqəlagに来たQořḥī]]
-- [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél、Yəřoḥāmの息子]]
-- [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél、城壁の祝いの奏者]]
+- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）、Tsīqəlag（ツィーʿケ˘ラ゚ㇰ゙）に来たQořḥī（ʿコㇽʿヒー）]]
+- [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
+- [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）、城壁の祝いの奏者]]
 
 ## どうして分かるのか
 

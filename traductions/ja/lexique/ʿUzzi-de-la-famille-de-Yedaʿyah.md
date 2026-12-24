@@ -1,4 +1,4 @@
-# ʿUzzī、Yədaʿyāhの一族の人
+# ʿUzzī（ʿウッズィー）、Yədaʿyāh（イェ˘ダʿァヤー）の一族の人
 
 ## 発音
 
@@ -8,26 +8,26 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *zz*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿUzzī* / עֻזִּי)は*ʿoz*（力）と結びつきます。
+(*ʿUzzī* / עֻזִּי)（ʿウッズィー）は*ʿoz*（力）と結びつきます。
 
 ## 千人近い家
 
-[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]の一族には、聖所で仕える人々、**kohănīm**がたくさんいます。[[Bavel|Bāvèl]]から帰った者は973人でした（*エズラ記* 2:36）。一世代後、大**kohén**の[[Yoyaqim|Yōyāqīm]]の時代には、ʿUzzīがその頭です（*ネヘミヤ記* 12:19）。
+[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]（イェ˘ダʿァヤー）の一族には、聖所で仕える人々、**kohănīm**（コハ˘ニーㇺ）がたくさんいます。[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った者は973人でした（*エズラ記* 2:36）。一世代後、大**kohén**（コヘーン）の[[Yoyaqim|Yōyāqīm]]（ヨーヤーʿキーㇺ）の時代には、ʿUzzī（ʿウッズィー）がその頭です（*ネヘミヤ記* 12:19）。
 
-この一覧では、二つの一族がYədaʿyāhという名を持っています。ʿUzzīの一族は一つ目です。[[Yedaʿyah-dernier-des-vingt-deux-chefs|二つ目]]の長は、二節先の[[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]]です（*ネヘミヤ記* 12:21）。
+この一覧では、二つの一族がYədaʿyāh（イェ˘ダʿァヤー）という名を持っています。ʿUzzī（ʿウッズィー）の一族は一つ目です。[[Yedaʿyah-dernier-des-vingt-deux-chefs|二つ目]]の長は、二節先の[[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）です（*ネヘミヤ記* 12:21）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʿUzzi-fils-de-Buqqi|ʿUzzī、Buqqīの息子]]
-- [[ʿUzzi-fils-de-Belaʿ|ʿUzzī、Bèlaʿの息子]]
-- [[ʿUzzi-fils-de-Bani|ʿUzzī、Bānīの息子]]
-- [[ʿUzzi-fils-de-Mikhri|ʿUzzī、Mikhřīの息子]]
-- [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī、Tōlāʿの息子]]
-- [[ʿUzzi-present-à-la-fête-du-mur|ʿUzzī、城壁の祝いにいた人]]
+- [[ʿUzzi-fils-de-Buqqi|ʿUzzī（ʿウッズィー）、Buqqī（ブッʿキー）の息子]]
+- [[ʿUzzi-fils-de-Belaʿ|ʿUzzī（ʿウッズィー）、Bèlaʿ（ベラ゚ʿァ）の息子]]
+- [[ʿUzzi-fils-de-Bani|ʿUzzī（ʿウッズィー）、Bānī（バーニー）の息子]]
+- [[ʿUzzi-fils-de-Mikhri|ʿUzzī（ʿウッズィー）、Mikhřī（ミッㇶリー）の息子]]
+- [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī（ʿウッズィー）、Tōlāʿ（トーラ゚ーʿァ）の息子]]
+- [[ʿUzzi-present-à-la-fête-du-mur|ʿUzzī（ʿウッズィー）、城壁の祝いにいた人]]
 
 ## どうして分かるのか
 

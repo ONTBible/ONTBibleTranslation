@@ -1,4 +1,4 @@
-# Ḥāřéf
+# Ḥāřéf（ʿハーレーㇷ）
 
 ## 発音
 
@@ -7,21 +7,21 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥāřéf* / חָרֵף)。この名の意味は分かっていません。
+(*Ḥāřéf* / חָרֵף)（ʿハーレーㇷ）。この名の意味は分かっていません。
 
-## Béth Gādéřの父
+## Béth Gādéř（ベーㇲ゚・ガーデーㇽ）の父
 
-三人の兄弟に、三つの町。[[Shoval-fils-de-Ḥur|Shōvāl]]は[[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]の父、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]は[[Beit-Leḥem|Béth Lèḥèm]]の父、そしてḤāřéfは「[[Bet-Gader|Béth Gādéř]]*の父*」です（*歴代誌上* 2:51）。三人の父は[[Ḥur-de-Yehudah|Ḥūř]]です。
+三人の兄弟に、三つの町。[[Shoval-fils-de-Ḥur|Shōvāl]]（ショーヴァーㇽ゚）は[[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]（ʿキㇽヤㇲ゚・イェ˘ʿアーリーㇺ）の父、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（サㇽ゚マーʾ）は[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）の父、そしてḤāřéf（ʿハーレーㇷ）は「[[Bet-Gader|Béth Gādéř]]（ベーㇲ゚・ガーデーㇽ）*の父*」です（*歴代誌上* 2:51）。三人の父は[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）です。
 
-初めの二つの町は、よく知られています。三つ目は、ここにしか出てきません。その名は「囲いの家」という意味です。一覧はその後、二人の兄弟には子孫を挙げますが、Ḥāřéfにはもう何も挙げません。
+初めの二つの町は、よく知られています。三つ目は、ここにしか出てきません。その名は「囲いの家」という意味です。一覧はその後、二人の兄弟には子孫を挙げますが、Ḥāřéf（ʿハーレーㇷ）にはもう何も挙げません。
 
 ## あわせて読む
 
-家：父[[Ḥur-de-Yehudah|Ḥūř]]。
+家：父[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）。
 
-兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]、[[Shoval-fils-de-Ḥur|Shōvāl]]、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]、[[Yishmaʾ|Yishmāʾ]]、[[Yidbash|Yidbāsh]]、[[ha-Tslelponi|ha-Tslèlpōnī]]、[[Penuʾel-pere-de-Gedor|Pənūʾél]]、[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]。
+兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（ウーリー）、[[Shoval-fils-de-Ḥur|Shōvāl]]（ショーヴァーㇽ゚）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（サㇽ゚マーʾ）、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）、[[Yishmaʾ|Yishmāʾ]]（イィㇱマーʾ）、[[Yidbash|Yidbāsh]]（イィㇳ゙バーㇱ）、[[ha-Tslelponi|ha-Tslèlpōnī]]（ハ＝ツレ゚ㇽ゚ポーニー）、[[Penuʾel-pere-de-Gedor|Pənūʾél]]（ペ˘ヌーエーㇽ゚）、[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（ʿエーゼㇽ）。
 
 ## どうして分かるのか
 

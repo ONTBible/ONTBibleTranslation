@@ -1,4 +1,4 @@
-# ʾAřd、Binyāminの息子
+# ʾAřd（アㇽㇳ゙）、Binyāmin（ビンヤーミン）の息子
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *d*：語の終わりでも聞こえます。「ド」のように母音をつけず、*d*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾAřd* / אַרְדְּ)。この名の意味は分かっていません。
+(*ʾAřd* / אַרְדְּ)（アㇽㇳ゙）。この名の意味は分かっていません。
 
 ## 十人の最後
 
-[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]は、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]のいちばん下の息子です。それなのに*創世記*は、[[Mitsrayim|Mitsřayim]]へ出発する時、彼に十人の息子がいたとしています。兄たちの誰よりも多いのです。ʾAřdはその一覧の終わりにいます（*創世記* 46:21）。
+[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）は、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）のいちばん下の息子です。それなのに*創世記*は、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）へ出発する時、彼に十人の息子がいたとしています。兄たちの誰よりも多いのです。ʾAřd（アㇽㇳ゙）はその一覧の終わりにいます（*創世記* 46:21）。
 
-[[Yarden|Yařdén]]のほとりでは、[[ʾArd-fils-de-Belaʿ|ʾAřd]]という人が[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]の息子たちの中に数えられています（*民数記* 26:40）。それなら、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]の孫になります。同じ人が別のところに並べられたのでしょうか。それとも、おじの名をもらった甥でしょうか。本文は語っていません。
+[[Yarden|Yařdén]]（ヤㇽデーン）のほとりでは、[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）という人が[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）の息子たちの中に数えられています（*民数記* 26:40）。それなら、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）の孫になります。同じ人が別のところに並べられたのでしょうか。それとも、おじの名をもらった甥でしょうか。本文は語っていません。
 
 ## あわせて読む
 
-家：父[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]。
+家：父[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）。
 
-兄弟：[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]、[[Bekher-fils-de-Binyamin|Bèkhèř]]、[[ʾAshbel|ʾAshbél]]、[[Geraʾ-fils-de-Binyamin|Géřāʾ]]、[[Naʿaman-fils-de-Binyamin|Naʿămān]]、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]、[[Muppim|Muppīm]]、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]、[[ʾAḥiram|ʾĂḥīřām]]、[[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]]。
+兄弟：[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）、[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）、[[ʾAshbel|ʾAshbél]]（アㇱベーㇽ゚）、[[Geraʾ-fils-de-Binyamin|Géřāʾ]]（ゲーラーʾ）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（ナʿア˘マーン）、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]（ロʾㇱ）、[[Muppim|Muppīm]]（ムッピーㇺ）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（ʿフッピーㇺ）、[[ʾAḥiram|ʾĂḥīřām]]（ア˘ʿヒーラーㇺ）、[[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾArd-fils-de-Belaʿ|ʾAřd、Bèlaʿの息子]]
+- [[ʾArd-fils-de-Belaʿ|ʾAřd（アㇽㇳ゙）、Bèlaʿ（ベラ゚ʿァ）の息子]]
 
 ## どうして分かるのか
 

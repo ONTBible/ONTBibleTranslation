@@ -1,4 +1,4 @@
-# ʿAzmāwèth，ʿĂdīʾél 的儿子
+# ʿAzmāwèth（亚兹玛¯伟思），ʿĂdīʾél（亚˘迪¯埃勒）的儿子
 
 ## 读音
 
@@ -8,25 +8,25 @@
 - *w*：像拼音的 *w*（“我”），嘴唇收圆。
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿAzmāwèth* / עַזְמָוֶת）。不能确定这个名字是什么意思。从中能认出 *māwèth*，“死亡”。
+（*ʿAzmāwèth* / עַזְמָוֶת）（亚兹玛¯伟思）。不能确定这个名字是什么意思。从中能认出 *māwèth*，“死亡”。
 
 ## 库房的钥匙
 
-替 [[Dawid|Dāwid]] 管理产业的有十二个人，[[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]] 的儿子 ʿAzmāwèth 排在第一。他掌管“***mèlèkh** 的库房*”（*历代志上* 27:25）。另一个看管的人 [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]]，负责京城以外的库房，在田野、城镇、村庄和塔楼里的。那么 ʿAzmāwèth 看管的，大概就是 [[Yerushalayim|Yəřūshālayim]] 城里的库房。
+替 [[Dawid|Dāwid]]（达¯威德）管理产业的有十二个人，[[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]]（亚˘迪¯埃勒）的儿子 ʿAzmāwèth（亚兹玛¯伟思）排在第一。他掌管“***mèlèkh**（麦列赫）的库房*”（*历代志上* 27:25）。另一个看管的人 [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]]（耶荷¯纳¯撒¯恩），负责京城以外的库房，在田野、城镇、村庄和塔楼里的。那么 ʿAzmāwèth（亚兹玛¯伟思）看管的，大概就是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）城里的库房。
 
 ## 另见
 
-家人：父亲 [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]]。
+家人：父亲 [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]]（亚˘迪¯埃勒）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[ʿAzmawet-de-Baḥurim|Baḥūřīm 的 ʿAzmāwèth]]
-- [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth，Yəhōʿaddāh 的儿子]]
-- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth，Yəzīʾél 的父亲]]
+- [[ʿAzmawet-de-Baḥurim|Baḥūřīm（巴户¯哩¯姆）的 ʿAzmāwèth（亚兹玛¯伟思）]]
+- [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth（亚兹玛¯伟思），Yəhōʿaddāh（耶荷¯亚德达¯°）的儿子]]
+- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth（亚兹玛¯伟思），Yəzīʾél（耶济¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 

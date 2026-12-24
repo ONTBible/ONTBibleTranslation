@@ -1,4 +1,4 @@
-# Shèkhèm、Gilʿādの息子
+# Shèkhèm（シェッヘㇺ）、Gilʿād（ギㇽ゚ʿアーㇳ゙）の息子
 
 ## 発音
 
@@ -8,28 +8,28 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *m*：はっきり聞こえます。「エ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shèkhèm* / שֶׁכֶם)。ヘブライ語では、同じ語が「肩」を意味します。町の名でもあります。
+(*Shèkhèm* / שֶׁכֶם)（シェッヘㇺ）。ヘブライ語では、同じ語が「肩」を意味します。町の名でもあります。
 
 ## 六つの家族の中に
 
-Shèkhèmは、[[Gilʿad-fils-de-Makhir|Gilʿād]]の六人の息子の四番目です。[[Mosheh|Moshèh]]は、[[Kenaʿan|Kənaʿan]]に入る前にその一族を数えます。一族はShikhmīと呼ばれています（*民数記* 26:31）。のちに、[[Menashsheh|Mənashshèh]]の残りの人々とともに土地を受けます（*ヨシュア記* 17:2）。
+Shèkhèm（シェッヘㇺ）は、[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）の六人の息子の四番目です。[[Mosheh|Moshèh]]（モシェ）は、[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）に入る前にその一族を数えます。一族はShikhmīと呼ばれています（*民数記* 26:31）。のちに、[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）の残りの人々とともに土地を受けます（*ヨシュア記* 17:2）。
 
-この部族の境は、ちょうど[[Shekhem|Shəkhèm]]の町の近くを通っています（*ヨシュア記* 17:7）。この人とこの町につながりがあるのかどうか、本文は語っていません。町のほうは、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]の時代にはもうありました。
+この部族の境は、ちょうど[[Shekhem|Shəkhèm]]（シェ˘ッヘㇺ）の町の近くを通っています（*ヨシュア記* 17:7）。この人とこの町につながりがあるのかどうか、本文は語っていません。町のほうは、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の時代にはもうありました。
 
 ## あわせて読む
 
-家：父[[Gilʿad-fils-de-Makhir|Gilʿād]]。
+家：父[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）。
 
-兄弟：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]、[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]]、[[Shemidaʿ|Shəmīdāʿ]]、[[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]。
+兄弟：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]（ア˘ヴィーʿエゼㇽ）、[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（ʿヘーレ゚ʿㇰ）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]]（アㇲリーエーㇽ゚）、[[Shemidaʿ|Shəmīdāʿ]]（シェ˘ミーダーʿァ）、[[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]（ʿヘーフェㇽ）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Shekhem-fils-de-Shemidaʿ|Shèkhèm、Shəmīdāʿの息子]]
-- [[Shekhem-fils-de-Ḥamor|Shəkhèm、Ḥămōřの息子]]
+- [[Shekhem-fils-de-Shemidaʿ|Shèkhèm（シェッヘㇺ）、Shəmīdāʿ（シェ˘ミーダーʿァ）の息子]]
+- [[Shekhem-fils-de-Ḥamor|Shəkhèm（シェ˘ッヘㇺ）、Ḥămōř（ʿハ˘モーㇽ）の息子]]
 
 ## どうして分かるのか
 

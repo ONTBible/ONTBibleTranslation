@@ -1,4 +1,4 @@
-# Pildāsh
+# Pildāsh（ピㇽ゚ダーㇱ）
 
 ## 発音
 
@@ -6,21 +6,21 @@
 
 - *sh*：「シャ」の最初の音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pildāsh* / פִּלְדָּשׁ)。この名の意味は分かっていません。
+(*Pildāsh* / פִּלְדָּשׁ)（ピㇽ゚ダーㇱ）。この名の意味は分かっていません。
 
 ## 遠くに残った人
 
-[[Naḥor-fils-de-Teraḥ|Nāḥōř]]は、兄弟の[[ʾAvraham|ʾAvřāhām]]について[[Kenaʿan|Kənaʿan]]へ行きませんでした。子どもたちは遠くで育ちます。おじがその名を知っているのは、人が知らせに来たからです。
+[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）は、兄弟の[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）について[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）へ行きませんでした。子どもたちは遠くで育ちます。おじがその名を知っているのは、人が知らせに来たからです。
 
-Pildāshは、[[Milkah|Milkāh]]の八人の息子の六番目で、[[Ḥazo|Ḥăzō]]と[[Yidlaf|Yidlāf]]のあいだにいます（*創世記* 22:22）。彼の名が挙がるのは、この節だけです。
+Pildāsh（ピㇽ゚ダーㇱ）は、[[Milkah|Milkāh]]（ミㇽ゚カー）の八人の息子の六番目で、[[Ḥazo|Ḥăzō]]（ʿハ˘ゾー）と[[Yidlaf|Yidlāf]]（イィㇳ゙ラ゚ーㇷ）のあいだにいます（*創世記* 22:22）。彼の名が挙がるのは、この節だけです。
 
 ## あわせて読む
 
-両親：父[[Naḥor-fils-de-Teraḥ|Nāḥōř]]、母[[Milkah|Milkāh]]。
+両親：父[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）、母[[Milkah|Milkāh]]（ミㇽ゚カー）。
 
-兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]、[[Buz-fils-de-Naḥor|Būz]]、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]、[[Kesed|Kèsèd]]、[[Ḥazo|Ḥăzō]]、[[Yidlaf|Yidlāf]]、[[Betuʾel|Bəthūʾél]]、[[Tevaḥ|Tèvaḥ]]、[[Gaḥam]]、[[Taḥash-fils-de-Naḥor|Taḥash]]、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]。
+兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（ʿウーツ）、[[Buz-fils-de-Naḥor|Būz]]（ブーㇲ゙）、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]（ʿケ˘ムーエーㇽ゚）、[[Kesed|Kèsèd]]（ケセㇳ゙）、[[Ḥazo|Ḥăzō]]（ʿハ˘ゾー）、[[Yidlaf|Yidlāf]]（イィㇳ゙ラ゚ーㇷ）、[[Betuʾel|Bəthūʾél]]（ベ˘ス゚ーエーㇽ゚）、[[Tevaḥ|Tèvaḥ]]（テヴァʿㇵ）、[[Gaḥam]]（ガʿハㇺ）、[[Taḥash-fils-de-Naḥor|Taḥash]]（タʿハㇱ）、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（マʿア˘ッハー）。
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Zakkūř、ʾĀsāfの息子
+# Zakkūř（ザックーㇽ）、ʾĀsāf（アーサーㇷ）の息子
 
 ## 発音
 
@@ -8,35 +8,35 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *kk*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zakkūř* / זַכּוּר)は*zākhař*、思い出す、から来ています。
+(*Zakkūř* / זַכּוּר)（ザックーㇽ）は*zākhař*、思い出す、から来ています。
 
 ## 一覧では一番目、くじでは三番目
 
-[[Dawid|Dāwid]]と軍の指揮官たちは、三つの家族を取り分け、竪琴と琴とシンバルに合わせて**YHWH**の前で歌わせます。最初に挙がるのは[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]の家族で、Zakkūřはその息子たちの一番目です（*歴代誌上* 25:1-2）。それから、組の順番をくじで決めます。第一の組は兄弟の[[Yosef-fils-d-ʾAsaf|Yōséf]]に当たります。Zakkūřには第三の組が当たります（*歴代誌上* 25:10）。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）と軍の指揮官たちは、三つの家族を取り分け、竪琴と琴とシンバルに合わせて**YHWH**の前で歌わせます。最初に挙がるのは[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の家族で、Zakkūř（ザックーㇽ）はその息子たちの一番目です（*歴代誌上* 25:1-2）。それから、組の順番をくじで決めます。第一の組は兄弟の[[Yosef-fils-d-ʾAsaf|Yōséf]]（ヨーセーㇷ）に当たります。Zakkūř（ザックーㇽ）には第三の組が当たります（*歴代誌上* 25:10）。
 
 ## 何世紀も後、城壁の上で
 
-[[Yerushalayim|Yəřūshālayim]]は滅ぼされ、それから建て直されました。新しい城壁を祝う日、二つの大きな歌い手の列がその上を歩きます。一つ目の列の中を、[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]が進みます。本文は彼の父たちの一覧をさかのぼります。[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]、[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]、[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]、[[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]]、そして「*Zakkūřの息子、[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]の息子*」（*ネヘミヤ記* 12:35）。Zakkūřの家族は、このときもまだ**YHWH**のために音楽を奏でているのです。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）は滅ぼされ、それから建て直されました。新しい城壁を祝う日、二つの大きな歌い手の列がその上を歩きます。一つ目の列の中を、[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）が進みます。本文は彼の父たちの一覧をさかのぼります。[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（ヨーナーサ゚ーン）、[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]（マッタンヤー）、[[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]]（ミーッハーヤー）、そして「*Zakkūř（ザックーㇽ）の息子、[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の息子*」（*ネヘミヤ記* 12:35）。Zakkūř（ザックーㇽ）の家族は、このときもまだ**YHWH**のために音楽を奏でているのです。
 
 ## あわせて読む
 
-家：父[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]。
+家：父[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）。
 
-兄弟：[[Yosef-fils-d-ʾAsaf|Yōséf]]、[[Netanyah-fils-d-ʾAsaf|Nəthanyāh]]、[[ʾAsarʾelah|ʾĂsařʾélāh]]。
+兄弟：[[Yosef-fils-d-ʾAsaf|Yōséf]]（ヨーセーㇷ）、[[Netanyah-fils-d-ʾAsaf|Nəthanyāh]]（ネ˘サ゚ンヤー）、[[ʾAsarʾelah|ʾĂsařʾélāh]]（ア˘サㇽエーラ゚ー）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Zakkur-de-la-famille-de-Bigway|Zakkūř、Bigwayの一族の人]]
-- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř、誓約に印を押したLéwī]]
-- [[Zakkur-fils-d-ʾImri|Zakkūř、ʾImřīの息子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř、Mattanyāhの息子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř、Yaʿăziyyāhūの息子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř、Ḥammūʾélの息子]]
-- [[Zakkur-pere-de-Shammuaʿ|Zakkūř、Shammūaʿの父]]
+- [[Zakkur-de-la-famille-de-Bigway|Zakkūř（ザックーㇽ）、Bigway（ビㇰ゙ワィ）の一族の人]]
+- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（ザックーㇽ）、誓約に印を押したLéwī（レ゚ーウィー）]]
+- [[Zakkur-fils-d-ʾImri|Zakkūř（ザックーㇽ）、ʾImřī（イㇺリー）の息子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（ザックーㇽ）、Mattanyāh（マッタンヤー）の息子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（ザックーㇽ）、Yaʿăziyyāhū（ヤʿア˘ズィッヤーフー）の息子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（ザックーㇽ）、Ḥammūʾél（ʿハㇺムーエーㇽ゚）の息子]]
+- [[Zakkur-pere-de-Shammuaʿ|Zakkūř（ザックーㇽ）、Shammūaʿ（シャㇺムーァʿ）の父]]
 
 ## どうして分かるのか
 

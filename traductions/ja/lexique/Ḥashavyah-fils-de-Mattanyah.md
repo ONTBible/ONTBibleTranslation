@@ -1,4 +1,4 @@
-# Ḥăshavyāh、Mattanyāhの息子
+# Ḥăshavyāh（ʿハ˘シャヴヤー）、Mattanyāh（マッタンヤー）の息子
 
 ## 発音
 
@@ -9,32 +9,32 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה)は「Yāhは心に留めた」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Ḥăshavyāh* / חֲשַׁבְיָה)（ʿハ˘シャヴヤー）は「Yāhは心に留めた」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 責任者の祖父
 
-[[Yerushalayim|Yəřūshālayim]]にふたたび人が住むようになると、[[ʿUzzi-fils-de-Bani|ʿUzzī]]という[[Lewi|Léwī]]の人が、町のほかの[[Lewi|Ləwiyyim]]を率います。Ḥăshavyāhはその祖父です（*ネヘミヤ記* 11:22）。この一家は、[[Dawid|Dāwid]]の時代から歌ってきました。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]の子孫なのです。[[Ḥashavyah-fils-de-Bunni|別のḤăshavyāh]]が、七節前に、やはり[[Lewi|Ləwiyyim]]の中に出てきます（*ネヘミヤ記* 11:15）。けれども、その父の名は[[Bunni-pere-de-Ḥashavyah|Būnnī]]で、[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]ではありません。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）にふたたび人が住むようになると、[[ʿUzzi-fils-de-Bani|ʿUzzī]]（ʿウッズィー）という[[Lewi|Léwī]]（レ゚ーウィー）の人が、町のほかの[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）を率います。Ḥăshavyāh（ʿハ˘シャヴヤー）はその祖父です（*ネヘミヤ記* 11:22）。この一家は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代から歌ってきました。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の子孫なのです。[[Ḥashavyah-fils-de-Bunni|別のḤăshavyāh（ʿハ˘シャヴヤー）]]が、七節前に、やはり[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の中に出てきます（*ネヘミヤ記* 11:15）。けれども、その父の名は[[Bunni-pere-de-Ḥashavyah|Būnnī]]（ブーンニー）で、[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]（マッタンヤー）ではありません。
 
 ## あわせて読む
 
-家：父[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]。
+家：父[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]（マッタンヤー）。
 
-兄弟：[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]。
+兄弟：[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]（シェ˘マʿァヤー）。
 
-息子：[[Bani-fils-de-Ḥashavyah|Bānī]]。
+息子：[[Bani-fils-de-Ḥashavyah|Bānī]]（バーニー）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh、Ḥilqiyyāhの一族の人]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh、Qəʿīlāhの長]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh、ʾĂmatsyāhの息子]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh、Būnnīの息子]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh、Qəmūʾélの息子]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh、Kāsifyāʾから来た人]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）の一族の人]]
+- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəʿīlāh（ʿケ˘ʿイーラ゚ー）の長]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、ʾĂmatsyāh（ア˘マツヤー）の息子]]
+- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh（ʿハ˘シャヴヤー）、Būnnī（ブーンニー）の息子]]
+- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəmūʾél（ʿケ˘ムーエーㇽ゚）の息子]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh（ʿハ˘シャヴヤー）、Kāsifyāʾ（カースィㇷヤーʾ）から来た人]]
 
 ## どうして分かるのか
 

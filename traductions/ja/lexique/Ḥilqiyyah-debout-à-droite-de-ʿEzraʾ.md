@@ -1,4 +1,4 @@
-# Ḥilqiyyāh、ʿÈzřāʾの右に立つ人
+# Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の右に立つ人
 
 ## 発音
 
@@ -9,22 +9,22 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥilqiyyāh* / חִלְקִיָּה)は「わたしの分は**YHWH**」という意味です。分とは、分け合うときに一人一人の手に渡るもののことです。終わりのYāhは、**YHWH**の短い形です。
+(*Ḥilqiyyāh* / חִלְקִיָּה)（ʿヒㇽ゚ʿキッヤー）は「わたしの分は**YHWH**」という意味です。分とは、分け合うときに一人一人の手に渡るもののことです。終わりのYāhは、**YHWH**の短い形です。
 
 ## 「ʾĀmén、ʾāmén」
 
-Ḥilqiyyāhは、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の右に立つ六人の五番目です（*ネヘミヤ記* 8:4）。読む前に、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]は**YHWH**をたたえます。民はみな手を上げ、二度「*ʾāmén*」と答えます。確かだ、そのとおりだ、ということです。それから一人一人が身をかがめ、顔を地につけます（*ネヘミヤ記* 8:6）。
+Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の右に立つ六人の五番目です（*ネヘミヤ記* 8:4）。読む前に、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）は**YHWH**をたたえます。民はみな手を上げ、二度「*ʾāmén*」と答えます。確かだ、そのとおりだ、ということです。それから一人一人が身をかがめ、顔を地につけます（*ネヘミヤ記* 8:6）。
 
-もう一人の[[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]]は、最初の帰還のころの**kohănīm**の長です。こちらの[[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]]がどの一族の人なのかは、何も語られていません。
+もう一人の[[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]]（ʿヒㇽ゚ʿキッヤー）は、最初の帰還のころの**kohănīm**（コハ˘ニーㇺ）の長です。こちらの[[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]]（ʿヒㇽ゚ʿキッヤー）がどの一族の人なのかは、何も語られていません。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh、ʾAmtsīの息子]]
-- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh、Zəřubbāvèlとともに帰った人]]
+- [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）、ʾAmtsī（アㇺツィー）の息子]]
+- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰った人]]
 
 ## どうして分かるのか
 

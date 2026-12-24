@@ -1,10 +1,10 @@
-# ʿÉn-Řogél 的女仆
+# ʿÉn-Řogél（蔼恩-啰盖勒）的女仆
 
 ## 一个去泉边的女仆
 
-[[Dawid|Dāwid]] 逃出了 [[Yerushalayim|Yəřūshālayim]]，他的儿子 [[ʾAvshalom|ʾAvshālōm]] 占了那座城。他留在城里的朋友要给他报信。两个年轻人，[[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]] 和 [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]，在城外的 [[ʿEn-Rogel|ʿÉn-Řogél]] 等着，那是城下的一处泉水。他们不能露面。
+[[Dawid|Dāwid]]（达¯威德）逃出了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），他的儿子 [[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）占了那座城。他留在城里的朋友要给他报信。两个年轻人，[[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）和 [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]（阿˘希¯玛亚茨），在城外的 [[ʿEn-Rogel|ʿÉn-Řogél]]（蔼恩-啰盖勒）等着，那是城下的一处泉水。他们不能露面。
 
-“*女仆常去把消息带给他们，他们再去报告 [[Dawid|Dāwid]] 王*”（*撒母耳记下* 17:17）。一个女仆出门到泉边去，谁也不会注意。
+“*女仆常去把消息带给他们，他们再去报告 [[Dawid|Dāwid]]（达¯威德）王*”（*撒母耳记下* 17:17）。一个女仆出门到泉边去，谁也不会注意。
 
 ## 我们知道的全部
 

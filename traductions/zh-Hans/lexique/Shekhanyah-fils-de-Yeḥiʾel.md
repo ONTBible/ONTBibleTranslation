@@ -1,4 +1,4 @@
-# Shəkhanyāh，Yəḥīʾél 的儿子
+# Shəkhanyāh（舍桦恩雅¯°），Yəḥīʾél（耶希¯埃勒）的儿子
 
 ## 读音
 
@@ -10,32 +10,32 @@
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shəkhanyāh* / שְׁכַנְיָה）的意思是“Yāh 安设了自己的居所”。Yāh 是 **YHWH** 的简短形式。
+（*Shəkhanyāh* / שְׁכַנְיָה）（舍桦恩雅¯°）的意思是“Yāh 安设了自己的居所”。Yāh 是 **YHWH** 的简短形式。
 
 ## 站出来说话的人
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 伏在上帝的殿前，哭泣着：百姓中有些男人不顾 [[Mosheh|Moshèh]] 的教导，娶了外族女子。一大群人和他一起哭。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）伏在上帝的殿前，哭泣着：百姓中有些男人不顾 [[Mosheh|Moshèh]]（摩榭°）的教导，娶了外族女子。一大群人和他一起哭。
 
-这时 [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]] 的儿子 Shəkhanyāh 开口了。他说：“*现在，[[Yisraʾel|Yisřāʾél]] 还有希望*”（*以斯拉记* 10:2）。他提议在上帝面前立约定，把这些女人和她们的孩子送走。然后他催促 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]：“*起来吧，因为这件事该由你来办*”（*以斯拉记* 10:4）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 就起来了。
+这时 [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]]（耶希¯埃勒）的儿子 Shəkhanyāh（舍桦恩雅¯°）开口了。他说：“*现在，[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）还有希望*”（*以斯拉记* 10:2）。他提议在上帝面前立约定，把这些女人和她们的孩子送走。然后他催促 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）：“*起来吧，因为这件事该由你来办*”（*以斯拉记* 10:4）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）就起来了。
 
-后来，Shəkhanyāh 的一个儿子 [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]]，看守东门的人，参加修城墙（*尼希米记* 3:29）。我们不知道那是不是同一个 Shəkhanyāh。
+后来，Shəkhanyāh（舍桦恩雅¯°）的一个儿子 [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]]（舍玛鄂雅¯°），看守东门的人，参加修城墙（*尼希米记* 3:29）。我们不知道那是不是同一个 Shəkhanyāh（舍桦恩雅¯°）。
 
 ## 另见
 
-家人：父亲 [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]]。
+家人：父亲 [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]]（耶希¯埃勒）。
 
-儿子：[[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]]。
+儿子：[[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]]（舍玛鄂雅¯°）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh，Zəřubbāvèl 的后代]]
-- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh，ʾĀřaḥ 的儿子]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh，Yaḥăzīʾél 的儿子]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh，和 Pařʿosh 一起点名的人]]
+- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh（舍桦恩雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的后代]]
+- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh（舍桦恩雅¯°），ʾĀřaḥ（阿¯喇合）的儿子]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh（舍桦恩雅¯°），Yaḥăzīʾél（雅海˘济¯埃勒）的儿子]]
+- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh（舍桦恩雅¯°），和 Pařʿosh（帕尔俄什）一起点名的人]]
 
 ## 我们从哪里知道
 

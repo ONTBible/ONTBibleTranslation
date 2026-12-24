@@ -1,4 +1,4 @@
-# Yəʿūsh、Řəḥavʿāmの息子
+# Yəʿūsh（イェ˘ʿウーㇱ）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子
 
 ## 発音
 
@@ -9,28 +9,28 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *sh*：「シャ」の最初の音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəʿūsh* / יְעוּשׁ)。この名はおそらく「彼は助けに来る」という意味です。
+(*Yəʿūsh* / יְעוּשׁ)（イェ˘ʿウーㇱ）。この名はおそらく「彼は助けに来る」という意味です。
 
 ## 最初に名の挙がる人
 
-Yəʿūshは、[[Reḥavʿam|Řəḥavʿām]]の息子たちの一覧の最初に来ます。母は、妻のうち最初に挙げられる[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]です（*歴代誌下* 11:19）。ですから彼は長子かもしれません。それでも、**mèlèkh**になることはありません。父が選ぶのは別の妻の息子[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]で、治める者とするために、兄弟たちの上に立てます（*歴代誌下* 11:22）。Yəʿūshがそれをどう受けとめたのか、聖書は語っていません。
+Yəʿūsh（イェ˘ʿウーㇱ）は、[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）の息子たちの一覧の最初に来ます。母は、妻のうち最初に挙げられる[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）です（*歴代誌下* 11:19）。ですから彼は長子かもしれません。それでも、**mèlèkh**（メレ゚ッㇸ）になることはありません。父が選ぶのは別の妻の息子[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）で、治める者とするために、兄弟たちの上に立てます（*歴代誌下* 11:22）。Yəʿūsh（イェ˘ʿウーㇱ）がそれをどう受けとめたのか、聖書は語っていません。
 
 ## あわせて読む
 
-両親：父[[Reḥavʿam|Řəḥavʿām]]、母[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]。
+両親：父[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）、母[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）。
 
-兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]、[[Zaham|Zāham]]、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]。
+兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]（シェ˘マㇽヤー）、[[Zaham|Zāham]]（ザーハㇺ）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（ʿアッタィ）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（ズィーザーʾ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Yeʿush-fils-de-Bilhan|Yəʿūsh、Bilhānの息子]]
-- [[Yeʿush-fils-de-Shimʿi|Yəʿūsh、Shimʿīの息子]]
-- [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh、ʿÉshèqの息子]]
-- [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh、ʿÉsāwの息子]]
+- [[Yeʿush-fils-de-Bilhan|Yəʿūsh（イェ˘ʿウーㇱ）、Bilhān（ビㇽ゚ハーン）の息子]]
+- [[Yeʿush-fils-de-Shimʿi|Yəʿūsh（イェ˘ʿウーㇱ）、Shimʿī（シㇺʿイー）の息子]]
+- [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh（イェ˘ʿウーㇱ）、ʿÉshèq（ʿエーシェʿㇰ）の息子]]
+- [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh（イェ˘ʿウーㇱ）、ʿÉsāw（ʿエーサーゥ）の息子]]
 
 ## どうして分かるのか
 

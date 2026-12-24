@@ -1,4 +1,4 @@
-# Zəvadyāhū，Yəhōshāfāt 所差的 Léwī
+# Zəvadyāhū（泽瓦德雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的 Léwī（莱威¯）
 
 ## 读音
 
@@ -9,22 +9,22 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zəvadyāhū* / זְבַדְיָהוּ）的意思是“**YHWH** 赐给了”。
+（*Zəvadyāhū* / זְבַדְיָהוּ）（泽瓦德雅¯胡¯）的意思是“**YHWH** 赐给了”。
 
 ## 九个人中的第三个
 
-Zəvadyāhū 是 [[Lewi|Léwī]] 族的人，出自在圣所供职的支派。**mèlèkh** [[Yehoshafat|Yəhōshāfāt]] 派他和另外十五个人到 [[Yehudah|Yəhūdāh]] 各城去教导百姓。在 [[Lewi|Ləwiyyim]] 里，他写在第三位，前面是 [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū]] 和 [[Netanyahu-de-la-tribu-de-Lewi|Nəthanyāhū]]（*历代志下* 17:8）。
+Zəvadyāhū（泽瓦德雅¯胡¯）是 [[Lewi|Léwī]]（莱威¯）族的人，出自在圣所供职的支派。**mèlèkh**（麦列赫） [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）派他和另外十五个人到 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）各城去教导百姓。在 [[Lewi|Ləwiyyim]]（乐威伊易姆）里，他写在第三位，前面是 [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū]]（舍玛鄂雅¯胡¯）和 [[Netanyahu-de-la-tribu-de-Lewi|Nəthanyāhū]]（讷撒恩雅¯胡¯；*历代志下* 17:8）。
 
-同一位 **mèlèkh** 手下还有一个大官，也叫 [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]，是 [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl]] 的儿子，管王国的事务（*历代志下* 19:11）。没有什么能说明他们是同一个人。
+同一位 **mèlèkh**（麦列赫）手下还有一个大官，也叫 [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]（泽瓦德雅¯胡¯），是 [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl]]（易什玛¯蔼′勒）的儿子，管王国的事务（*历代志下* 19:11）。没有什么能说明他们是同一个人。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū，Məshèlèmyāhū 的儿子]]
-- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū，Yishmāʿéʾl 的儿子]]
+- [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū（泽瓦德雅¯胡¯），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū（泽瓦德雅¯胡¯），Yishmāʿéʾl（易什玛¯蔼′勒）的儿子]]
 
 ## 我们从哪里知道
 

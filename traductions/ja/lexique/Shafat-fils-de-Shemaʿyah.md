@@ -1,4 +1,4 @@
-# Shāfāt、Shəmaʿyāhの息子
+# Shāfāt（シャーファーㇳ）、Shəmaʿyāh（シェ˘マʿァヤー）の息子
 
 ## 発音
 
@@ -7,28 +7,28 @@
 - *sh*：「シャ」の最初の音です。
 - *t*：語の終わりでも聞こえます。「ト」のように母音をつけず、*t*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shāfāt* / שָׁפָט)。この名は「彼は裁いた」、判断を下した、という意味です。
+(*Shāfāt* / שָׁפָט)（シャーファーㇳ）。この名は「彼は裁いた」、判断を下した、という意味です。
 
 ## 六人なのに、名は五つ
 
-Shāfātは、[[Dawid|Dāwid]]の家の[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]の息子たちの一覧の、最後の人です。その名のすぐ後で、節は人数を言います。「*六人*」（*歴代誌上* 3:22）。ところが数え直してみると、名は五つです。[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]、[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]、[[Bariaḥ|Bāřīaḥ]]、[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]、Shāfāt。写すときに名が一つ失われたのかもしれません。あるいは、父の[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]も数に入っているのかもしれません。Shāfātという名の人の中でいちばんよく知られているのは、**nāvīʾ**の[[ʾElishaʿ|ʾĔlīshāʿ]]の[[Shafat-pere-d-ʾElishaʿ|父]]です（*列王記上* 19:16）。
+Shāfāt（シャーファーㇳ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（シェ˘マʿァヤー）の息子たちの一覧の、最後の人です。その名のすぐ後で、節は人数を言います。「*六人*」（*歴代誌上* 3:22）。ところが数え直してみると、名は五つです。[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（ʿハットゥーㇱ）、[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]（イィㇰ゙アーㇽ゚）、[[Bariaḥ|Bāřīaḥ]]（バーリーァʿㇵ）、[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（ネ˘ʿアㇽヤー）、Shāfāt（シャーファーㇳ）。写すときに名が一つ失われたのかもしれません。あるいは、父の[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（シェ˘マʿァヤー）も数に入っているのかもしれません。Shāfāt（シャーファーㇳ）という名の人の中でいちばんよく知られているのは、**nāvīʾ**（ナーヴィーʾ）の[[ʾElishaʿ|ʾĔlīshāʿ]]（エ˘リ゚ーシャーʿァ）の[[Shafat-pere-d-ʾElishaʿ|父]]です（*列王記上* 19:16）。
 
 ## あわせて読む
 
-家：父[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]。
+家：父[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（シェ˘マʿァヤー）。
 
-兄弟：[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]、[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]、[[Bariaḥ|Bāřīaḥ]]、[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]。
+兄弟：[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（ʿハットゥーㇱ）、[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]（イィㇰ゙アーㇽ゚）、[[Bariaḥ|Bāřīaḥ]]（バーリーァʿㇵ）、[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（ネ˘ʿアㇽヤー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shafat-de-la-tribu-de-Gad|Shāfāt、Gādの部族の人]]
-- [[Shafat-fils-de-ʿAdlay|Shāfāt、ʿAdlāyの息子]]
-- [[Shafat-fils-de-Ḥori|Shāfāt、Ḥōřīの息子]]
-- [[Shafat-pere-d-ʾElishaʿ|Shāfāt、ʾĔlīshāʿの父]]
+- [[Shafat-de-la-tribu-de-Gad|Shāfāt（シャーファーㇳ）、Gād（ガーㇳ゙）の部族の人]]
+- [[Shafat-fils-de-ʿAdlay|Shāfāt（シャーファーㇳ）、ʿAdlāy（ʿアㇳ゙ラ゚ーィ）の息子]]
+- [[Shafat-fils-de-Ḥori|Shāfāt（シャーファーㇳ）、Ḥōřī（ʿホーリー）の息子]]
+- [[Shafat-pere-d-ʾElishaʿ|Shāfāt（シャーファーㇳ）、ʾĔlīshāʿ（エ˘リ゚ーシャーʿァ）の父]]
 
 ## どうして分かるのか
 

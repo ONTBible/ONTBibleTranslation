@@ -1,4 +1,4 @@
-# ʾÉlōn Béth Ḥānān
+# ʾÉlōn Béth Ḥānān（埃罗¯恩·贝思·海¯纳¯恩）
 
 ## 读音
 
@@ -10,26 +10,26 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## 那个 **Shém**
+## 那个 **Shém**（谢姆）
 
-（*ʾÉlōn Béth Ḥānān* / אֵילוֹן בֵּית חָנָן）。*ʾÉlōn* 是一种大树，也许是笃耨香树。*Béth Ḥānān* 是“Ḥānān 的家”。这样，这个名字说的就是：Ḥānān 家的大树。这个人是谁，我们不知道。
+（*ʾÉlōn Béth Ḥānān* / אֵילוֹן בֵּית חָנָן）（埃罗¯恩·贝思·海¯纳¯恩）。*ʾÉlōn*（埃罗¯恩）是一种大树，也许是笃耨香树。*Béth Ḥānān*（海¯纳¯恩）是“Ḥānān（海¯纳¯恩）的家”。这样，这个名字说的就是：Ḥānān（海¯纳¯恩）家的大树。这个人是谁，我们不知道。
 
 ## 供王吃一个月
 
-[[Shelomoh|Shəlomoh]] 王把全地分给十二个管家。每人每年供养王和王的一家一个月（*列王纪上* 4:7）。
+[[Shelomoh|Shəlomoh]]（舍罗摩°）王把全地分给十二个管家。每人每年供养王和王的一家一个月（*列王纪上* 4:7）。
 
-[[Ben-Deqer|Bèn-Dèqèř]] 负责四座城：[[Maqats|Māqats]]、[[Shaʿalvim|Shaʿalvīm]]、[[Bet-Shemesh|Béth Shèmèsh]] 和 ʾÉlōn Béth Ḥānān（*列王纪上* 4:9）。==圣经提到它，只有这一次。==
+[[Ben-Deqer|Bèn-Dèqèř]]（别恩-戴恺尔）负责四座城：[[Maqats|Māqats]]（玛¯喀茨）、[[Shaʿalvim|Shaʿalvīm]]（沙亚勒维¯姆）、[[Bet-Shemesh|Béth Shèmèsh]]（贝思·榭麦什）和 ʾÉlōn Béth Ḥānān（埃罗¯恩·贝思·海¯纳¯恩；*列王纪上* 4:9）。==圣经提到它，只有这一次。==
 
-[[Dan|Dān]] 人那里有一座城，只叫 ʾÉlōn，离 [[Timnah|Timnāh]] 很近（*约书亚记* 19:43）。也许就是同一座。这两个地方，都还没有找到能确定的地点。
+[[Dan|Dān]]（达¯恩）人那里有一座城，只叫 ʾÉlōn（埃罗¯恩），离 [[Timnah|Timnāh]]（提姆纳¯°）很近（*约书亚记* 19:43）。也许就是同一座。这两个地方，都还没有找到能确定的地点。
 
 ## 另见
 
-那位管家：[[Ben-Deqer|Bèn-Dèqèř]]。另外几座城：[[Maqats|Māqats]]、[[Shaʿalvim|Shaʿalvīm]]、[[Bet-Shemesh|Béth Shèmèsh]]。
+那位管家：[[Ben-Deqer|Bèn-Dèqèř]]（别恩-戴恺尔）。另外几座城：[[Maqats|Māqats]]（玛¯喀茨）、[[Shaʿalvim|Shaʿalvīm]]（沙亚勒维¯姆）、[[Bet-Shemesh|Béth Shèmèsh]]（贝思·榭麦什）。
 
 ## 我们从哪里知道
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现一次：*列王纪上* 4:9。也查对过：*列王纪上* 4:7 和 *约书亚记* 19:43。
-- [*International Standard Bible Encyclopedia*，“Elon”](https://www.internationalstandardbible.com/E/elon-(2).html)，1939 年版：*ʾélōn* 的意思，以及 [[Dan|Dān]] 人那里叫 ʾÉlōn 的城，也许是同一座。
+- [*International Standard Bible Encyclopedia*，“Elon”](https://www.internationalstandardbible.com/E/elon-(2).html)，1939 年版：*ʾélōn* 的意思，以及 [[Dan|Dān]]（达¯恩）人那里叫 ʾÉlōn（埃罗¯恩）的城，也许是同一座。
 
 ## Source
 

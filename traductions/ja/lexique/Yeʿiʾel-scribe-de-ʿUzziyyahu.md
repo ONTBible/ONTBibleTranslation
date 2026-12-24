@@ -1,4 +1,4 @@
-# Yəʿīʾél、ʿUzziyyāhūの書記
+# Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、ʿUzziyyāhū（ʿウッズィッヤーフー）の書記
 
 ## 発音
 
@@ -8,28 +8,28 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəʿīʾél* / יְעִיאֵל)。この名の意味は分かっていません。終わりは**ʾÉl**、神です。
+(*Yəʿīʾél* / יְעִיאֵל)（イェ˘ʿイーエーㇽ゚）。この名の意味は分かっていません。終わりは**ʾÉl**（エーㇽ゚）、神です。
 
 ## 兵士を数える
 
-Yəʿīʾélは書記、つまり書くことを仕事とする人です。**mèlèkh**の[[ʿUzziyyahu|ʿUzziyyāhū]]のもとで、軍の数を帳簿につけるのは彼です。男たちは、彼が役人の[[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū]]とともに調べた人数に従い、隊を組んで戦いに出ます（*歴代誌下* 26:11）。
+Yəʿīʾél（イェ˘ʿイーエーㇽ゚）は書記、つまり書くことを仕事とする人です。**mèlèkh**（メレ゚ッㇸ）の[[ʿUzziyyahu|ʿUzziyyāhū]]（ʿウッズィッヤーフー）のもとで、軍の数を帳簿につけるのは彼です。男たちは、彼が役人の[[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū]]（マʿア˘セーヤーフー）とともに調べた人数に従い、隊を組んで戦いに出ます（*歴代誌下* 26:11）。
 
-書物は、その数を二つ挙げています。家の長が2,600人、その指揮の下にある男が307,500人です（*歴代誌下* 26:12-13）。Yəʿīʾélの一覧から来た数だと考えることができます。
+書物は、その数を二つ挙げています。家の長が2,600人、その指揮の下にある男が307,500人です（*歴代誌下* 26:12-13）。Yəʿīʾél（イェ˘ʿイーエーㇽ゚）の一覧から来た数だと考えることができます。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél、ʾĂdonīqāmの一族の人]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél、Nəvōの一族の人]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél、Řəʾūvénの部族の長の一人]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél、Yoʾshiyyāhūの時代のLəwiyyimの長]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél、ʾĔlītsāfānの子孫]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél、Mattanyāhの息子]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél、Ḥōthāmの息子]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél、門番で竪琴の奏者]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、ʾĂdonīqām（ア˘ドニーʿカーㇺ）の一族の人]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Řəʾūvén（レ˘ウーヴェーン）の部族の長の一人]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子孫]]
+- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Mattanyāh（マッタンヤー）の息子]]
+- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Ḥōthām（ʿホーサ゚ーㇺ）の息子]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、門番で竪琴の奏者]]
 
 ## どうして分かるのか
 

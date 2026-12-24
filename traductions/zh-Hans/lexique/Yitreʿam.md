@@ -1,4 +1,4 @@
-# Yithřəʿām
+# Yithřəʿām（易思叻亚¯姆）
 
 ## 读音
 
@@ -10,21 +10,21 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yithřəʿām* / יִתְרְעָם）。里面可以认出 *yèthèř*，“超出的、多出来的”，和 *ʿam*，“百姓”。这个名字的意思也许是“百姓众多”。
+（*Yithřəʿām* / יִתְרְעָם）（易思叻亚¯姆）。里面可以认出 *yèthèř*（业噻尔），“超出的、多出来的”，和 *ʿam*，“百姓”。这个名字的意思也许是“百姓众多”。
 
-## 在 Ḥèvřōn 出生的最后一个
+## 在 Ḥèvřōn（鹤弗啰¯恩）出生的最后一个
 
-[[Dawid|Dāwid]] 起初在 [[Ḥevron|Ḥèvřōn]] 作王七年零六个月。他有六个儿子生在那里。Yithřəʿām 是第六个（*撒母耳记下* 3:5），母亲是 [[ʿEglah|ʿÈglāh]]。
+[[Dawid|Dāwid]]（达¯威德）起初在 [[Ḥevron|Ḥèvřōn]]（鹤弗啰¯恩）作王七年零六个月。他有六个儿子生在那里。Yithřəʿām（易思叻亚¯姆）是第六个（*撒母耳记下* 3:5），母亲是 [[ʿEglah|ʿÈglāh]]（爱格拉¯°）。
 
-在他以后，一家人换了城。[[Dawid|Dāwid]] 后来的儿子都生在 [[Yerushalayim|Yəřūshālayim]]，另起一份名单。Yithřəʿām 的名字再也没有出现，只有 *历代志上* 3:3 又提了一次。
+在他以后，一家人换了城。[[Dawid|Dāwid]]（达¯威德）后来的儿子都生在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），另起一份名单。Yithřəʿām（易思叻亚¯姆）的名字再也没有出现，只有 *历代志上* 3:3 又提了一次。
 
 ## 另见
 
-父母：父亲 [[Dawid|Dāwid]]，母亲 [[ʿEglah|ʿÈglāh]]。
+父母：父亲 [[Dawid|Dāwid]]（达¯威德），母亲 [[ʿEglah|ʿÈglāh]]（爱格拉¯°）。
 
-兄弟姐妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]、[[Kilʾav|Kilʾāv]]、[[ʾAvshalom|ʾAvshālōm]]、[[ʾAdoniyyah|ʾĂdoniyyāhū]]、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]、[[Shovav-fils-de-Dawid|Shōvāv]]、[[Natan-fils-de-Dawid|Nāthān]]、[[Shelomoh|Shəlomoh]]、[[Yivḥar|Yivḥāř]]、[[ʾElishuaʿ|ʾĔlīshūaʿ]]、[[Nefeg-fils-de-Dawid|Nèfèg]]，还有其他人。
+兄弟姐妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（阿姆诺¯恩）、[[Kilʾav|Kilʾāv]]（基勒阿¯弗）、[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（阿˘多尼伊雅¯胡¯）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（舍法特雅¯°）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（沙姆穆¯娅鄂）、[[Shovav-fils-de-Dawid|Shōvāv]]（硕¯瓦¯弗）、[[Natan-fils-de-Dawid|Nāthān]]（纳¯撒¯恩）、[[Shelomoh|Shəlomoh]]（舍罗摩°）、[[Yivḥar|Yivḥāř]]（易弗海¯尔）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（艾˘利¯舒¯娅鄂）、[[Nefeg-fils-de-Dawid|Nèfèg]]（聂斐格），还有其他人。
 
 ## 我们从哪里知道
 

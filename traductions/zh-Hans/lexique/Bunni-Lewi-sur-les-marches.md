@@ -1,4 +1,4 @@
-# Bunnī，站在台阶上的 Léwī
+# Bunnī（布恩尼¯），站在台阶上的 Léwī（莱威¯）
 
 ## 读音
 
@@ -7,22 +7,22 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *nn*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Bunnī* / בֻּנִּי）也许来自动词 *bānāh*，建造。
+（*Bunnī* / בֻּנִּי）（布恩尼¯）也许来自动词 *bānāh*（巴¯纳¯°），建造。
 
 ## 哀哭的一天
 
-那是七月二十四日。人们来的时候禁着食，穿着麻布，身上撒着土：这些都是哀悼的记号（*尼希米记* 9:1）。有八个 [[Lewi|Ləwiyyim]] 走上台阶，当着众人向 **YHWH** 大声呼求，Bunnī 是其中之一。他排第五，在 [[Shevanyah-Lewi-sur-les-marches|Shəvanyāh]] 和 [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] 中间（*尼希米记* 9:4）。
+那是七月二十四日。人们来的时候禁着食，穿着麻布，身上撒着土：这些都是哀悼的记号（*尼希米记* 9:1）。有八个 [[Lewi|Ləwiyyim]]（乐威伊易姆）走上台阶，当着众人向 **YHWH** 大声呼求，Bunnī（布恩尼¯）是其中之一。他排第五，在 [[Shevanyah-Lewi-sur-les-marches|Shəvanyāh]]（舍瓦恩雅¯°）和 [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]]（谢嘞伏雅¯°）中间（*尼希米记* 9:4）。
 
-同一节里还有两个 [[Bani-qui-explique-la-torah|Bānī]]，这样一来，八个名字里有三个几乎一样。
+同一节里还有两个 [[Bani-qui-explique-la-torah|Bānī]]（巴¯尼¯），这样一来，八个名字里有三个几乎一样。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī，Nəḥèmyāh 时期的百姓首领]]
-- [[Bunni-pere-de-Ḥashavyah|Būnnī，Ḥăshavyāh 的父亲]]
+- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī（布恩尼¯），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Bunni-pere-de-Ḥashavyah|Būnnī（布¯恩尼¯），Ḥăshavyāh（海˘沙弗雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

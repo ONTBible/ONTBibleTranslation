@@ -1,4 +1,4 @@
-# Yoshbəqāshāh
+# Yoshbəqāshāh（约什伯喀¯沙¯°）
 
 ## 读音
 
@@ -9,19 +9,19 @@
 - *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yoshbəqāshāh* / יׇשְׁבְּקָשָׁה）：我们不知道这个名字是什么意思。没有别人叫它。
+（*Yoshbəqāshāh* / יׇשְׁבְּקָשָׁה）（约什伯喀¯沙¯°）：我们不知道这个名字是什么意思。没有别人叫它。
 
 ## 第十七班
 
-[[Heman-le-chanteur|Hémān]] 是 [[Dawid|Dāwid]] 时代领唱的首领，有十四个儿子，Yoshbəqāshāh 是第十一个（*历代志上* 25:4）。他和兄弟们一样，学的是向 **YHWH** 歌唱。会这一行的一共有 288 人（*历代志上* 25:7）。他们分成二十四班，每班十二个人。他这一班排第十七（*历代志上* 25:24）。
+[[Heman-le-chanteur|Hémān]]（亥玛¯恩）是 [[Dawid|Dāwid]]（达¯威德）时代领唱的首领，有十四个儿子，Yoshbəqāshāh（约什伯喀¯沙¯°）是第十一个（*历代志上* 25:4）。他和兄弟们一样，学的是向 **YHWH** 歌唱。会这一行的一共有 288 人（*历代志上* 25:7）。他们分成二十四班，每班十二个人。他这一班排第十七（*历代志上* 25:24）。
 
 ## 另见
 
-家人：父亲 [[Heman-le-chanteur|Hémān]]。
+家人：父亲 [[Heman-le-chanteur|Hémān]]（亥玛¯恩）。
 
-兄弟：[[Buqqiyyahu|Buqqiyyāhū]]、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]、[[Yerimot-fils-de-Heman|Yəřīmōth]]、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]、[[Ḥanani-fils-de-Heman|Ḥănānī]]、[[ʾEliʾatah|ʾĔlīʾāthāh]]、[[Giddalti|Giddaltī]]、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]、[[Malloti|Mallōthī]]、[[Hotir|Hōthīř]]，还有其他人。
+兄弟：[[Buqqiyyahu|Buqqiyyāhū]]（布刻季伊雅¯胡¯）、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]（玛特塔恩雅¯胡¯）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]（伍兹济¯埃勒）、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]（舍武¯埃勒）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（耶哩¯摩¯思）、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（海˘纳恩雅¯°）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（海˘纳¯尼¯）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（艾˘利¯阿¯撒¯°）、[[Giddalti|Giddaltī]]（吉德达勒提¯）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（啰玛姆提¯·爱择尔）、[[Malloti|Mallōthī]]（玛勒罗¯锡¯）、[[Hotir|Hōthīř]]（荷¯锡¯尔），还有其他人。
 
 ## 我们从哪里知道
 

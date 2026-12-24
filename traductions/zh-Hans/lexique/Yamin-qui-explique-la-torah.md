@@ -1,4 +1,4 @@
-# Yāmīn，讲解 tōřāh 的人
+# Yāmīn（雅¯米¯恩），讲解 tōřāh（托¯喇¯°）的人
 
 ## 读音
 
@@ -6,22 +6,22 @@
 
 - *n*：要发出来：先发 *i*，再用舌尖抵住上齿龈发 *n*，“因”(yīn)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yāmīn* / יָמִין）的意思是“右”，右手，或者右边。
+（*Yāmīn* / יָמִין）（雅¯米¯恩）的意思是“右”，右手，或者右边。
 
 ## 三个熟人之后的第一个
 
-给百姓讲解 *tōřāh* 的人，名单开头是三个 [[Lewi|Ləwiyyim]]，他们在书里常常出现：[[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]]、[[Bani-qui-explique-la-torah|Bānī]] 和 [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]]。Yāmīn 是第四个（*尼希米记* 8:7）。他以后再也没有出现。
+给百姓讲解 *tōřāh*（托¯喇¯°）的人，名单开头是三个 [[Lewi|Ləwiyyim]]（乐威伊易姆），他们在书里常常出现：[[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]]（叶舒¯娅鄂）、[[Bani-qui-explique-la-torah|Bānī]]（巴¯尼¯）和 [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]]（谢嘞伏雅¯°）。Yāmīn（雅¯米¯恩）是第四个（*尼希米记* 8:7）。他以后再也没有出现。
 
-往上三节，同一个词 *yāmīn* 说的是六个人站在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 的哪一边：他的右边（*尼希米记* 8:4）。Yāmīn 自己却在另一组，讲解的那一组。
+往上三节，同一个词 *yāmīn*（雅¯米¯恩）说的是六个人站在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）的哪一边：他的右边（*尼希米记* 8:4）。Yāmīn（雅¯米¯恩）自己却在另一组，讲解的那一组。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Yamin-fils-de-Shimʿon|Yāmīn，Shimʿōn 的儿子]]
-- [[Yamin-fils-de-Ram|Yāmīn，Řām 的儿子]]
+- [[Yamin-fils-de-Shimʿon|Yāmīn（雅¯米¯恩），Shimʿōn（席姆俄¯恩）的儿子]]
+- [[Yamin-fils-de-Ram|Yāmīn（雅¯米¯恩），Řām（喇¯姆）的儿子]]
 
 ## 我们从哪里知道
 

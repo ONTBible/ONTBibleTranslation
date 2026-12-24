@@ -1,4 +1,4 @@
-# Maʿăséyāhū、ʿĂdāyāhūの息子
+# Maʿăséyāhū（マʿア˘セーヤーフー）、ʿĂdāyāhū（ʿア˘ダーヤーフー）の息子
 
 ## 発音
 
@@ -9,29 +9,29 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ)は「**YHWH**のわざ」という意味です。
+(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ)（マʿア˘セーヤーフー）は「**YHWH**のわざ」という意味です。
 
 ## 冠の日
 
-[[ʿAdayahu|ʿĂdāyāhū]]の子Maʿăséyāhūは、百人の兵士を率いています。ほかの四人の隊長とともに、**kohén**の[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]と手を結びます（*歴代誌下* 23:1）。神殿に隠されている七歳の男の子、[[Yoʾash|Yōʾāsh]]を王にしようというのです。
+[[ʿAdayahu|ʿĂdāyāhū]]（ʿア˘ダーヤーフー）の子Maʿăséyāhū（マʿア˘セーヤーフー）は、百人の兵士を率いています。ほかの四人の隊長とともに、**kohén**（コヘーン）の[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）と手を結びます（*歴代誌下* 23:1）。神殿に隠されている七歳の男の子、[[Yoʾash|Yōʾāsh]]（ヨーアーㇱ）を王にしようというのです。
 
-子どもが連れ出されます。冠をかぶせられ、油を注がれます。みなが叫びます。「***mèlèkh**ばんざい！*」（*歴代誌下* 23:11）。最後に、百人の隊長たちは彼とともに神殿から下り、彼を王座につけます（*歴代誌下* 23:20）。
+子どもが連れ出されます。冠をかぶせられ、油を注がれます。みなが叫びます。「***mèlèkh**（メレ゚ッㇸ）ばんざい！*」（*歴代誌下* 23:11）。最後に、百人の隊長たちは彼とともに神殿から下り、彼を王座につけます（*歴代誌下* 23:20）。
 
 ## あわせて読む
 
-家：父[[ʿAdayahu|ʿĂdāyāhū]]。
+家：父[[ʿAdayahu|ʿĂdāyāhū]]（ʿア˘ダーヤーフー）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū、Yəřūshālayimの町の長]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū、ʾĀḥāzの息子]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū、敷居の番人Shallumの息子]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū、Dāwidの時代の竪琴の奏者]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū、ʿUzziyyāhūの役人]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū（マʿア˘セーヤーフー）、Yəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）の町の長]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū（マʿア˘セーヤーフー）、ʾĀḥāz（アーʿハーㇲ゙）の息子]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū（マʿア˘セーヤーフー）、敷居の番人Shallum（シャッル゚ㇺ）の息子]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū（マʿア˘セーヤーフー）、Dāwid（ダーウィㇳ゙）の時代の竪琴の奏者]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū（マʿア˘セーヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の役人]]
 
 ## どうして分かるのか
 

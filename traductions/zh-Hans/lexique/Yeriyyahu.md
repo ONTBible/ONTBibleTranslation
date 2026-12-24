@@ -1,4 +1,4 @@
-# Yəřiyyāhū
+# Yəřiyyāhū（耶哩伊雅¯胡¯）
 
 ## 读音
 
@@ -10,19 +10,19 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəřiyyāhū* / יְרִיָּהוּ）：这个名字是什么意思，不太清楚。结尾的 Yāhū 是 **YHWH** 的简短形式。
+（*Yəřiyyāhū* / יְרִיָּהוּ）（耶哩伊雅¯胡¯）：这个名字是什么意思，不太清楚。结尾的 Yāhū 是 **YHWH** 的简短形式。
 
-## 在 Gilʿād 找到的
+## 在 Gilʿād（吉勒亚¯德）找到的
 
-Yəřiyyāhū 是 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] 子孙的“*首领*”，他们是 [[Lewi|Ləwiyyim]]（*历代志上* 23:19）。另一段说的大概也是他，写的是 [[Yeriyyah|Yəřiyyāh]]。[[Dawid|Dāwid]] 在位第四十年，叫人查访 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] 家的人。他们当中有 **gibbōřīm**，有力量的人，是在 [[Gilʿad|Gilʿād]] 的 [[Yaʿzer|Yaʿzéř]] 找到的。[[Yeriyyah|Yəřiyyāh]] 是他们的首领。[[Dawid|Dāwid]] 把 [[Yarden|Yařdén]] 那一边的两个半支派交给他的弟兄们，一共两千七百人（*历代志上* 26:31-32）。
+Yəřiyyāhū（耶哩伊雅¯胡¯）是 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）子孙的“*首领*”，他们是 [[Lewi|Ləwiyyim]]（乐威伊易姆；*历代志上* 23:19）。另一段说的大概也是他，写的是 [[Yeriyyah|Yəřiyyāh]]（耶哩伊雅¯°）。[[Dawid|Dāwid]]（达¯威德）在位第四十年，叫人查访 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）家的人。他们当中有 **gibbōřīm**（吉卜博¯哩¯姆），有力量的人，是在 [[Gilʿad|Gilʿād]]（吉勒亚¯德）的 [[Yaʿzer|Yaʿzéř]]（雅鄂载尔）找到的。[[Yeriyyah|Yəřiyyāh]]（耶哩伊雅¯°）是他们的首领。[[Dawid|Dāwid]]（达¯威德）把 [[Yarden|Yařdén]]（雅尔代恩）那一边的两个半支派交给他的弟兄们，一共两千七百人（*历代志上* 26:31-32）。
 
 ## 另见
 
-家人：父亲 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]。
+家人：父亲 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）。
 
-兄弟：[[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]]、[[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]] 和 [[Yeqamʿam|Yəqamʿām]]。
+兄弟：[[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]]（阿˘玛尔雅¯°）、[[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]]（雅海˘济¯埃勒）和 [[Yeqamʿam|Yəqamʿām]]（耶喀姆亚¯姆）。
 
 ## 我们从哪里知道
 

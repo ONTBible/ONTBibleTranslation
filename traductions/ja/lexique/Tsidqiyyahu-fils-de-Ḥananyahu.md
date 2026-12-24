@@ -1,4 +1,4 @@
-# Tsidqiyyāhū、Ḥănanyāhūの息子
+# Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）、Ḥănanyāhū（ʿハ˘ナンヤーフー）の息子
 
 ## 発音
 
@@ -10,27 +10,27 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Tsidqiyyāhū* / צִדְקִיָּהוּ)は「わたしの正しさは**YHWH**」という意味です。
+(*Tsidqiyyāhū* / צִדְקִיָּהוּ)（ツィㇳ゙ʿキッヤーフー）は「わたしの正しさは**YHWH**」という意味です。
 
 ## 彼はそこにいた
 
-断食の日、Tsidqiyyāhūは王宮で、ほかの**sāřīm**、つまり高官たちとともに座っています。[[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]]が入って来て、[[Barukh|Bāřūkh]]がたった今読んだことを彼らに伝えます（*エレミヤ書* 36:12）。
+断食の日、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）は王宮で、ほかの**sāřīm**（サーリーㇺ）、つまり高官たちとともに座っています。[[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]]（ミーッハーィフー）が入って来て、[[Barukh|Bāřūkh]]（バールーッㇷ）がたった今読んだことを彼らに伝えます（*エレミヤ書* 36:12）。
 
-彼らは、読み手とその巻物を呼び寄せ、聞いて恐れます。そのあと、彼らのうち三人が、巻物を焼かないでくれと**mèlèkh**に頼みこみます。その三人の中に、Tsidqiyyāhūの名はありません。のちに[[Yehudah|Yəhūdāh]]の**mèlèkh**となる人も同じ名ですが、別の人です。
+彼らは、読み手とその巻物を呼び寄せ、聞いて恐れます。そのあと、彼らのうち三人が、巻物を焼かないでくれと**mèlèkh**（メレ゚ッㇸ）に頼みこみます。その三人の中に、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の名はありません。のちに[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の**mèlèkh**（メレ゚ッㇸ）となる人も同じ名ですが、別の人です。
 
 ## あわせて読む
 
-家：父[[Ḥananyahu-pere-de-Tsidqiyyahu|Ḥănanyāhū]]。
+家：父[[Ḥananyahu-pere-de-Tsidqiyyahu|Ḥănanyāhū]]（ʿハ˘ナンヤーフー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū、Kənaʿănāhの息子]]
-- [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū、Maʿăséyāhの息子]]
-- [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū、Yoʾshiyyāhūの息子]]
+- [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）、Kənaʿănāh（ケ˘ナʿア˘ナー）の息子]]
+- [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）、Maʿăséyāh（マʿア˘セーヤー）の息子]]
+- [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）、Yoʾshiyyāhū（ヨʾシッヤーフー）の息子]]
 
 ## どうして分かるのか
 

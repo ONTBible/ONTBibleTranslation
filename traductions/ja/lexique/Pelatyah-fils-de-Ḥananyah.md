@@ -1,4 +1,4 @@
-# Pəlatyāh、Ḥănanyāhの息子
+# Pəlatyāh（ペ˘ラ゚ㇳヤー）、Ḥănanyāh（ʿハ˘ナンヤー）の息子
 
 ## 発音
 
@@ -7,26 +7,26 @@
 - *pe*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pəlatyāh* / פְּלַטְיָה)。この名は「Yāhは逃れさせた」、危険から引き出した、という意味です。*Yāh*は**YHWH**の短い形です。
+(*Pəlatyāh* / פְּלַטְיָה)（ペ˘ラ゚ㇳヤー）。この名は「Yāhは逃れさせた」、危険から引き出した、という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 生きのびた者の名
 
-祖父の[[Zerubbavel|Zəřubbāvèl]]は、捕らわれの家族に生まれ、[[Yerushalayim|Yəřūshālayim]]に帰って来ました。Pəlatyāhは、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]の息子の中で最初に名が挙がる人で、その帰還のあとに育ちます（*歴代誌上* 3:21）。彼は、逃れることを語る名を持っています。のちに、[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の時代の誓約に署名する長たちの中にも、[[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]]という人がいます。それが彼だと言えるものは何もありません。
+祖父の[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）は、捕らわれの家族に生まれ、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に帰って来ました。Pəlatyāh（ペ˘ラ゚ㇳヤー）は、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）の息子の中で最初に名が挙がる人で、その帰還のあとに育ちます（*歴代誌上* 3:21）。彼は、逃れることを語る名を持っています。のちに、[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代の誓約に署名する長たちの中にも、[[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]]（ペ˘ラ゚ㇳヤー）という人がいます。それが彼だと言えるものは何もありません。
 
 ## あわせて読む
 
-家：父[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]。
+家：父[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）。
 
-兄弟：[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]、[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]、[[ʾArnan|ʾAřnān]]、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]。
+兄弟：[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]（イェ˘シャʿァヤー）、[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]（レ˘ファーヤー）、[[ʾArnan|ʾAřnān]]（アㇽナーン）、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（シェ˘ッハンヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh、Nəḥèmyāhの時代の民の長]]
-- [[Pelatyah-fils-de-Yishʿi|Pəlatyāh、Yishʿīの息子]]
+- [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh（ペ˘ラ゚ㇳヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Pelatyah-fils-de-Yishʿi|Pəlatyāh（ペ˘ラ゚ㇳヤー）、Yishʿī（イィㇱʿイー）の息子]]
 
 ## どうして分かるのか
 

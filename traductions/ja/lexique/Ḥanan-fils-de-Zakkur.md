@@ -1,4 +1,4 @@
-# Ḥānān、Zakkūřの息子
+# Ḥānān（ʿハーナーン）、Zakkūř（ザックーㇽ）の息子
 
 ## 発音
 
@@ -7,33 +7,33 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥānān* / חָנָן)は「思いやりのある」という意味です。*ḥānan*（好意をもって誰かのほうへ身をかがめる）から来ています。
+(*Ḥānān* / חָנָן)（ʿハーナーン）は「思いやりのある」という意味です。*ḥānan*（ʿハーナン；好意をもって誰かのほうへ身をかがめる）から来ています。
 
 ## 信頼される人
 
-[[Lewi|Ləwiyyim]]は、もう自分たちの分け前を受けとっていませんでした。食べるために聖所を離れ、畑の仕事に戻っていたのです（*ネヘミヤ記* 13:10）。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]は彼らを呼び戻し、民はまた穀物と新しいぶどう酒と油を持って来ます。
+[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）は、もう自分たちの分け前を受けとっていませんでした。食べるために聖所を離れ、畑の仕事に戻っていたのです（*ネヘミヤ記* 13:10）。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）は彼らを呼び戻し、民はまた穀物と新しいぶどう酒と油を持って来ます。
 
-そうなると、それを分ける、確かな人が必要です。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]は三人を選びます。**kohén**が一人、書記が一人、[[Lewi|Léwī]]の人が一人です。そしてその助け手としてḤānānを付けます。「*彼らは確かな者と見なされていたからである*」（*ネヘミヤ記* 13:13）。
+そうなると、それを分ける、確かな人が必要です。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）は三人を選びます。**kohén**（コヘーン）が一人、書記が一人、[[Lewi|Léwī]]（レ゚ーウィー）の人が一人です。そしてその助け手としてḤānān（ʿハーナーン）を付けます。「*彼らは確かな者と見なされていたからである*」（*ネヘミヤ記* 13:13）。
 
 ## あわせて読む
 
-家：父[[Zakkur-fils-de-Mattanyah|Zakkūř]]。
+家：父[[Zakkur-fils-de-Mattanyah|Zakkūř]]（ザックーㇽ）。
 
 ## 同じ名の人
 
 ほかに9人がこの名を持っています。
 
-- [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān、神殿のしもべたちの先祖]]
-- [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān、Qayyāfāʾのしゅうと]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān、Pəlatyāhの次に挙げられる長]]
-- [[Ḥanan-enfant-de-Maʿakhah|Ḥānān、Maʿăkhāhの子]]
-- [[Ḥanan-fils-d-ʾAtsel|Ḥānān、ʾĀtsélの息子]]
-- [[Ḥanan-fils-de-Shashaq|Ḥānān、Shāshāqの息子]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān、Yigdalyāhūの息子]]
-- [[Ḥanan-qui-explique-la-torah|Ḥānān、tōřāhを説き明かす人]]
-- [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān、ʿĀnānの前に署名する人]]
+- [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān（ʿハーナーン）、神殿のしもべたちの先祖]]
+- [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān（ʿハーナーン）、Qayyāfāʾ（ʿカッヤーファーʾ）のしゅうと]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān（ʿハーナーン）、Pəlatyāh（ペ˘ラ゚ㇳヤー）の次に挙げられる長]]
+- [[Ḥanan-enfant-de-Maʿakhah|Ḥānān（ʿハーナーン）、Maʿăkhāh（マʿア˘ッハー）の子]]
+- [[Ḥanan-fils-d-ʾAtsel|Ḥānān（ʿハーナーン）、ʾĀtsél（アーツェーㇽ゚）の息子]]
+- [[Ḥanan-fils-de-Shashaq|Ḥānān（ʿハーナーン）、Shāshāq（シャーシャーʿㇰ）の息子]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān（ʿハーナーン）、Yigdalyāhū（イィㇰ゙ダㇽ゚ヤーフー）の息子]]
+- [[Ḥanan-qui-explique-la-torah|Ḥānān（ʿハーナーン）、tōřāh（トーラー）を説き明かす人]]
+- [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān（ʿハーナーン）、ʿĀnān（ʿアーナーン）の前に署名する人]]
 
 ## どうして分かるのか
 

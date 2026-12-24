@@ -1,4 +1,4 @@
-# Məfivoshèth，Shāʾūl 的儿子
+# Məfivoshèth（默菲沃榭思），Shāʾūl（沙¯乌¯勒）的儿子
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Məfivoshèth* / מְפִבֹשֶׁת）。不能确定这个名字是什么意思。
+（*Məfivoshèth* / מְפִבֹשֶׁת）（默菲沃榭思）。不能确定这个名字是什么意思。
 
 ## 和兄弟一起被交出去
 
-三年饥荒以后，[[Givʿon|Givʿōn]] 人要求交出 [[Shaʾul-fils-de-Qish|Shāʾūl]] 家的七个男人，因为 [[Shaʾul-fils-de-Qish|Shāʾūl]] 曾想消灭他们。[[Dawid|Dāwid]] 把 [[Ritspah|Řitspāh]] 给 [[Shaʾul-fils-de-Qish|Shāʾūl]] 生的两个儿子交给他们：[[ʾArmoni|ʾAřmonī]] 和 Məfivoshèth（*撒母耳记下* 21:8）。他们在山上被处死，母亲守着尸体。
+三年饥荒以后，[[Givʿon|Givʿōn]]（吉弗俄¯恩）人要求交出 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）家的七个男人，因为 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）曾想消灭他们。[[Dawid|Dāwid]]（达¯威德）把 [[Ritspah|Řitspāh]]（哩茨帕¯°）给 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）生的两个儿子交给他们：[[ʾArmoni|ʾAřmonī]]（阿尔摩尼¯）和 Məfivoshèth（默菲沃榭思；*撒母耳记下* 21:8）。他们在山上被处死，母亲守着尸体。
 
-在前一节里，[[Dawid|Dāwid]] 因为一个誓言，保全了[[Mefivoshet|另一个 Məfivoshèth]]，[[Yehonatan|Yəhōnāthān]] 的儿子。叔叔和侄子同名。一个死了，一个得救。
+在前一节里，[[Dawid|Dāwid]]（达¯威德）因为一个誓言，保全了[[Mefivoshet|另一个 Məfivoshèth（默菲沃榭思）]]，[[Yehonatan|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）的儿子。叔叔和侄子同名。一个死了，一个得救。
 
 ## 另见
 
-父母：父亲 [[Shaʾul-fils-de-Qish|Shāʾūl]]，母亲 [[Ritspah|Řitspāh]]。
+父母：父亲 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒），母亲 [[Ritspah|Řitspāh]]（哩茨帕¯°）。
 
-兄弟姐妹：[[Yehonatan|Yəhōnāthān]]、[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]、[[Malki-Shuaʿ|Malkī-Shūaʿ]]、[[Merav|Méřav]]、[[Mikhal|Mīkhal]]、[[ʾIsh-Boshet|ʾĪsh-Boshèth]] 和 [[ʾArmoni|ʾAřmonī]]。
+兄弟姐妹：[[Yehonatan|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）、[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）、[[Malki-Shuaʿ|Malkī-Shūaʿ]]（玛勒基¯-舒¯娅鄂）、[[Merav|Méřav]]（梅喇弗）、[[Mikhal|Mīkhal]]（米¯桦勒）、[[ʾIsh-Boshet|ʾĪsh-Boshèth]]（以¯什-博榭思）和 [[ʾArmoni|ʾAřmonī]]（阿尔摩尼¯）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Mefivoshet|Məfīvoshèth，Yəhōnāthān 的儿子]]
+- [[Mefivoshet|Məfīvoshèth（默菲¯沃榭思），Yəhōnāthān（耶荷¯纳¯撒¯恩）的儿子]]
 
 ## 我们从哪里知道
 

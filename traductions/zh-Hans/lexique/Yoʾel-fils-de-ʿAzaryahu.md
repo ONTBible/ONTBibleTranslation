@@ -1,4 +1,4 @@
-# Yōʾél，ʿĂzařyāhū 的儿子
+# Yōʾél（约¯埃勒），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的儿子
 
 ## 读音
 
@@ -6,35 +6,35 @@
 
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yōʾél* / יוֹאֵל）的意思是“**YHWH** 是上帝”。*Yō* 是 **YHWH** 的简短形式。
+（*Yōʾél* / יוֹאֵל）（约¯埃勒）的意思是“**YHWH** 是上帝”。*Yō* 是 **YHWH** 的简短形式。
 
 ## 干了十六天
 
-Yōʾél 是 [[Lewi|Léwī]] 族的人，属于 [[Qehat|Qəhāth]] 这一支，从前在荒漠里抬圣所器物的就是他们。自愿出来的有十四个人，他排第二（*历代志下* 29:12）。正月初一开工。到圣殿的门廊用了八天，殿本身又用了八天。==到第十六天，全部做完==（*历代志下* 29:17）。
+Yōʾél（约¯埃勒）是 [[Lewi|Léwī]]（莱威¯）族的人，属于 [[Qehat|Qəhāth]]（客哈¯思）这一支，从前在荒漠里抬圣所器物的就是他们。自愿出来的有十四个人，他排第二（*历代志下* 29:12）。正月初一开工。到圣殿的门廊用了八天，殿本身又用了八天。==到第十六天，全部做完==（*历代志下* 29:17）。
 
 ## 另见
 
-家人：父亲 [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū]]。
+家人：父亲 [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū]]（亚˘扎尔雅¯胡¯）。
 
 ## 同名的人
 
 另有十三个人也叫这个名字。
 
-- [[Yoʾel-de-la-famille-de-Nevo|Nəvō 家族的 Yōʾél]]
-- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél，Gād 支派里的首领]]
-- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél，Shimʿōn 支派里的首领]]
-- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél，Géřəshōm 子孙的首领]]
-- [[Yoʾel-fils-de-Pedayahu|Yōʾél，Pədāyāhū 的儿子]]
-- [[Yoʾel|Yōʾél，Pəthūʾél 的儿子]]
-- [[Yoʾel-fils-de-Shemuʾel|Yōʾél，Shəmūʾél 的儿子]]
-- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél，Yizřaḥyāh 的儿子]]
-- [[Yoʾel-fils-de-Zikhri|Yōʾél，Zikhřī 的儿子]]
-- [[Yoʾel-frere-de-Natan|Yōʾél，Nāthān 的兄弟]]
-- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél，和 Zéthām 一起看守宝库的人]]
-- [[Yoʾel-pere-de-Shemaʿ|Yōʾél，Shèmaʿ 的父亲]]
-- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél，Shəmaʿyāh 的父亲]]
+- [[Yoʾel-de-la-famille-de-Nevo|Nəvō（讷沃¯）家族的 Yōʾél（约¯埃勒）]]
+- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél（约¯埃勒），Gād（加¯德）支派里的首领]]
+- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél（约¯埃勒），Shimʿōn（席姆俄¯恩）支派里的首领]]
+- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél（约¯埃勒），Géřəshōm（盖叻硕¯姆）子孙的首领]]
+- [[Yoʾel-fils-de-Pedayahu|Yōʾél（约¯埃勒），Pədāyāhū（珀达¯雅¯胡¯）的儿子]]
+- [[Yoʾel|Yōʾél（约¯埃勒），Pəthūʾél（珀素¯埃勒）的儿子]]
+- [[Yoʾel-fils-de-Shemuʾel|Yōʾél（约¯埃勒），Shəmūʾél（舍穆¯埃勒）的儿子]]
+- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél（约¯埃勒），Yizřaḥyāh（易兹喇合雅¯°）的儿子]]
+- [[Yoʾel-fils-de-Zikhri|Yōʾél（约¯埃勒），Zikhřī（济赫哩¯）的儿子]]
+- [[Yoʾel-frere-de-Natan|Yōʾél（约¯埃勒），Nāthān（纳¯撒¯恩）的兄弟]]
+- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél（约¯埃勒），和 Zéthām（载撒¯姆）一起看守宝库的人]]
+- [[Yoʾel-pere-de-Shemaʿ|Yōʾél（约¯埃勒），Shèmaʿ（榭玛鄂）的父亲]]
+- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél（约¯埃勒），Shəmaʿyāh（舍玛鄂雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

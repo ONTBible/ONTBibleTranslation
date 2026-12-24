@@ -1,4 +1,4 @@
-# Maḥălath，Řəḥavʿām 的妻子
+# Maḥălath（玛海˘拉思），Řəḥavʿām（叻海弗亚¯姆）的妻子
 
 ## 读音
 
@@ -7,27 +7,27 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Maḥălath* / מַחֲלַת）：我们不知道这个名字是什么意思。
+（*Maḥălath* / מַחֲלַת）（玛海˘拉思）：我们不知道这个名字是什么意思。
 
-## Dāwid 的一个孙女
+## Dāwid（达¯威德）的一个孙女
 
-Maḥălath 的父亲是 [[Dawid|Dāwid]] 的儿子 [[Yerimot-fils-de-Dawid|Yəřīmōth]]。她成了 **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] 的 **ʾishshāh**，他的妻子；他和她一样，也是 [[Dawid|Dāwid]] 的孙辈（*历代志下* 11:18）。她给他生了三个儿子。可是后来王又娶了一个妻子，[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]，爱她胜过所有别的女人（*历代志下* 11:21）。在他以后作王的，是 [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] 的儿子，不是 Maḥălath 的儿子。
+Maḥălath（玛海˘拉思）的父亲是 [[Dawid|Dāwid]]（达¯威德）的儿子 [[Yerimot-fils-de-Dawid|Yəřīmōth]]（耶哩¯摩¯思）。她成了 **mèlèkh**（麦列赫） [[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆）的 **ʾishshāh**（以什沙¯°），他的妻子；他和她一样，也是 [[Dawid|Dāwid]]（达¯威德）的孙辈（*历代志下* 11:18）。她给他生了三个儿子。可是后来王又娶了一个妻子，[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（玛亚˘桦¯°），爱她胜过所有别的女人（*历代志下* 11:21）。在他以后作王的，是 [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（玛亚˘桦¯°）的儿子，不是 Maḥălath（玛海˘拉思）的儿子。
 
 ## 另见
 
-父母：父亲 [[Yerimot-fils-de-Dawid|Yəřīmōth]]，母亲 [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]]。
+父母：父亲 [[Yerimot-fils-de-Dawid|Yəřīmōth]]（耶哩¯摩¯思），母亲 [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]]（阿˘维¯海易勒）。
 
-**ʾīsh**：[[Reḥavʿam|Řəḥavʿām]]。
+**ʾīsh**（以¯什）：[[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆）。
 
-儿女：[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]] 和 [[Zaham|Zāham]]。
+儿女：[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（耶伍¯什）、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]（舍玛尔雅¯°）和 [[Zaham|Zāham]]（扎¯哈姆）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath，Yishmāʿéʾl 的女儿]]
+- [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath（玛海˘拉思），Yishmāʿéʾl（易什玛¯蔼′勒）的女儿]]
 
 ## 我们从哪里知道
 

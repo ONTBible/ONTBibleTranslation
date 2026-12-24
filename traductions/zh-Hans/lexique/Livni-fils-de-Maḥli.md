@@ -1,4 +1,4 @@
-# Livnī，Maḥlī 的儿子
+# Livnī（利弗尼¯），Maḥlī（玛合利¯）的儿子
 
 ## 读音
 
@@ -6,29 +6,29 @@
 
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Livnī* / לִבְנִי）。这个名字和 *lāvān*，“白”，有关。
+（*Livnī* / לִבְנִי）（利弗尼¯）。这个名字和 *lāvān*（拉¯瓦¯恩），“白”，有关。
 
 ## 从堂亲那里拿来的名字
 
-Livnī 属于 [[Lewi|Léwī]] 支派，在 [[Merari|Məřāřī]] 家族里。他是 [[Maḥli-fils-de-Merari|Maḥlī]] 的儿子（*历代志上* 6:14 (6:29)）。
+Livnī（利弗尼¯）属于 [[Lewi|Léwī]]（莱威¯）支派，在 [[Merari|Məřāřī]]（默喇¯哩¯）家族里。他是 [[Maḥli-fils-de-Merari|Maḥlī]]（玛合利¯）的儿子（*历代志上* 6:14 (6:29)）。
 
-他有一个儿子叫 [[Shimʿi-fils-de-Livni|Shimʿī]]。而这两个名字，在别处早就成对出现过。[[Merari|Məřāřī]] 的兄弟 [[Gereshon|Géřəshōn]] 有两个儿子：[[Livni-fils-de-Gereshon|Livnī]] 和 [[Shimʿi-fils-de-Gereshon|Shimʿī]]（*出埃及记* 6:17）。可见同样的名字在支派的两个分支里又用了一次。另一份名单给 [[Maḥli-fils-de-Merari|Maḥlī]] 列出的是两个不同的儿子，[[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] 和 [[Qish-fils-de-Maḥli|Qīsh]]（*历代志上* 23:21）。
+他有一个儿子叫 [[Shimʿi-fils-de-Livni|Shimʿī]]（席姆依¯）。而这两个名字，在别处早就成对出现过。[[Merari|Məřāřī]]（默喇¯哩¯）的兄弟 [[Gereshon|Géřəshōn]]（盖叻硕¯恩）有两个儿子：[[Livni-fils-de-Gereshon|Livnī]]（利弗尼¯）和 [[Shimʿi-fils-de-Gereshon|Shimʿī]]（席姆依¯；*出埃及记* 6:17）。可见同样的名字在支派的两个分支里又用了一次。另一份名单给 [[Maḥli-fils-de-Merari|Maḥlī]]（玛合利¯）列出的是两个不同的儿子，[[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]（艾勒亚¯扎¯尔）和 [[Qish-fils-de-Maḥli|Qīsh]]（季¯什；*历代志上* 23:21）。
 
 ## 另见
 
-家人：父亲 [[Maḥli-fils-de-Merari|Maḥlī]]。
+家人：父亲 [[Maḥli-fils-de-Merari|Maḥlī]]（玛合利¯）。
 
-兄弟：[[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] 和 [[Qish-fils-de-Maḥli|Qīsh]]。
+兄弟：[[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]（艾勒亚¯扎¯尔）和 [[Qish-fils-de-Maḥli|Qīsh]]（季¯什）。
 
-儿子：[[Shimʿi-fils-de-Livni|Shimʿī]]。
+儿子：[[Shimʿi-fils-de-Livni|Shimʿī]]（席姆依¯）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Livni-fils-de-Gereshon|Livnī，Géřəshōn 的儿子]]
+- [[Livni-fils-de-Gereshon|Livnī（利弗尼¯），Géřəshōn（盖叻硕¯恩）的儿子]]
 
 ## 我们从哪里知道
 

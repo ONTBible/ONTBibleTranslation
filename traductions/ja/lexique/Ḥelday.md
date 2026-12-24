@@ -1,4 +1,4 @@
-# Ḥèlday
+# Ḥèlday（ʿヘㇽ゚ダィ）
 
 ## 発音
 
@@ -6,15 +6,15 @@
 
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥèlday* / חֶלְדַּי)。この名の意味は分かっていません。
+(*Ḥèlday* / חֶלְדַּי)（ʿヘㇽ゚ダィ）。この名の意味は分かっていません。
 
 ## 最初に差し出す人
 
-何人かの男が、銀と金を持って[[Bavel|Bāvèl]]から[[Yerushalayim|Yəřūshālayim]]に着きます。**YHWH**は[[Zekharyah-le-naviʾ|Zəkhařyāh]]に、その日のうちに、Ḥèldayと[[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]]と[[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh]]からそれを受けとれと言います（*ゼカリヤ書* 6:10）。[[Zekharyah-le-naviʾ|Zəkhařyāh]]はその金と銀で冠を作り、**kohén gādōl**、神殿で仕える人々の第一の人である[[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]]の頭に載せることになります。
+何人かの男が、銀と金を持って[[Bavel|Bāvèl]]（バーヴェㇽ゚）から[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に着きます。**YHWH**は[[Zekharyah-le-naviʾ|Zəkhařyāh]]（ゼ˘ッハㇽヤー）に、その日のうちに、Ḥèlday（ʿヘㇽ゚ダィ）と[[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]]（トーヴィッヤー）と[[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh]]（イェ˘ダʿァヤー）からそれを受けとれと言います（*ゼカリヤ書* 6:10）。[[Zekharyah-le-naviʾ|Zəkhařyāh]]（ゼ˘ッハㇽヤー）はその金と銀で冠を作り、**kohén gādōl**（コヘーン・ガードーㇽ゚）、神殿で仕える人々の第一の人である[[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]]（イェ˘ホーシュァʿ）の頭に載せることになります。
 
-四節先で、差し出した人たちの名がもう一度並びます。Ḥèldayのところには*Ḥélèm*とあります（*ゼカリヤ書* 6:14）。おそらく同じ人で、書き方が違うだけです。
+四節先で、差し出した人たちの名がもう一度並びます。Ḥèlday（ʿヘㇽ゚ダィ）のところには*Ḥélèm*とあります（*ゼカリヤ書* 6:14）。おそらく同じ人で、書き方が違うだけです。
 
 ## どうして分かるのか
 

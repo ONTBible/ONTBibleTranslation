@@ -1,4 +1,4 @@
-# Məʿūnīm
+# Məʿūnīm（メ˘ʿウーニーㇺ）
 
 ## 発音
 
@@ -9,32 +9,32 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *m*：はっきり聞こえます。「イ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Məʿūnīm* / מְעוּנִים)は、ある民の名です。「住まい」という*māʿōn*にも、[[Maʿon-fils-de-Shammay|Māʿōn]]の町の名にも似ています。つながりがあるかどうかは、確かではありません。
+(*Məʿūnīm* / מְעוּנִים)（メ˘ʿウーニーㇺ）は、ある民の名です。「住まい」という*māʿōn*（マーʿオーン）にも、[[Maʿon-fils-de-Shammay|Māʿōn]]（マーʿオーン）の町の名にも似ています。つながりがあるかどうかは、確かではありません。
 
 ## 天幕と牧草地
 
-Məʿūnīmは[[Kenaʿan|Kənaʿan]]の南に、おそらく天幕を張って暮らしています。その姿が見えるのは、たいてい攻められるときです。
+Məʿūnīm（メ˘ʿウーニーㇺ）は[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）の南に、おそらく天幕を張って暮らしています。その姿が見えるのは、たいてい攻められるときです。
 
-**mèlèkh**の[[Ḥizqiyyahu|Yəḥizqiyyāhū]]の時代、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]のいくつかの家族が、羊のための草を探しています。広くて静かな谷が見つかります。そこにはMəʿūnīmがいます。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]の人々は、その地の天幕と、そこにいるMəʿūnīmを打ちます。彼らを滅ぼし、「*そして代わりにそこに住んだ。羊のための牧草地がそこにあったからだ*」（*歴代誌上* 4:41）。
+**mèlèkh**（メレ゚ッㇸ）の[[Ḥizqiyyahu|Yəḥizqiyyāhū]]（イェ˘ʿヒㇲ゙ʿキッヤーフー）の時代、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）のいくつかの家族が、羊のための草を探しています。広くて静かな谷が見つかります。そこにはMəʿūnīm（メ˘ʿウーニーㇺ）がいます。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の人々は、その地の天幕と、そこにいるMəʿūnīm（メ˘ʿウーニーㇺ）を打ちます。彼らを滅ぼし、「*そして代わりにそこに住んだ。羊のための牧草地がそこにあったからだ*」（*歴代誌上* 4:41）。
 
-それより前に、**mèlèkh**の[[ʿUzziyyahu|ʿUzziyyāhū]]が、すでに彼らと戦っていました。[[Pelishtim|Pəlishtīm]]やアラブ人とも戦っています（*歴代誌下* 26:7）。
+それより前に、**mèlèkh**（メレ゚ッㇸ）の[[ʿUzziyyahu|ʿUzziyyāhū]]（ʿウッズィッヤーフー）が、すでに彼らと戦っていました。[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）やアラブ人とも戦っています（*歴代誌下* 26:7）。
 
 ## 神殿に仕えて
 
-同じ名が、思いがけないところにまた出てきます。[[Bavel|Bāvèl]]での捕囚のあと、神殿に仕える家族の中に、[[Yerushalayim|Yəřūshālayim]]へ帰る「*Məʿūnīmの子ら*」がいるのです（*エズラ記* 2:50、*ネヘミヤ記* 7:52）。
+同じ名が、思いがけないところにまた出てきます。[[Bavel|Bāvèl]]（バーヴェㇽ゚）での捕囚のあと、神殿に仕える家族の中に、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ帰る「*Məʿūnīm（メ˘ʿウーニーㇺ）の子ら*」がいるのです（*エズラ記* 2:50、*ネヘミヤ記* 7:52）。
 
 この戦いで捕らえられ、しもべとして神殿に与えられた人々の子孫だ、という説があります。ありうることです。本文は語っていません。
 
 ## あわせて読む
 
-彼らと戦う人：[[ʿUzziyyahu|ʿUzziyyāhū]]と[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]。帰還の一覧ですぐ前に来る家族：[[ʾAsnah|ʾAsnāh]]。
+彼らと戦う人：[[ʿUzziyyahu|ʿUzziyyāhū]]（ʿウッズィッヤーフー）と[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）。帰還の一覧ですぐ前に来る家族：[[ʾAsnah|ʾAsnāh]]（アㇲナー）。
 
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は4回現れます：*歴代誌上* 4:41、*歴代誌下* 26:7、*エズラ記* 2:50、*ネヘミヤ記* 7:52。*歴代誌上*と*エズラ記*では、書かれている文字の一部が、欄外に記された読みと違います。
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מְעוּנִיםの項：[[Kenaʿan|Kənaʿan]]の南の民。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מְעוּנִיםの項：[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）の南の民。
 - [*International Standard Bible Encyclopedia*、「Maon; Maonites」](https://www.internationalstandardbible.com/M/maon-maonites.html)、1939年版：神殿のしもべたちは、捕らえられた人々の子孫だろうという説。
 
 ## Source

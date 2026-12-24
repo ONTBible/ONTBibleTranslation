@@ -1,4 +1,4 @@
-# Maʿăséyāh、Tsəfanyāhの父
+# Maʿăséyāh（マʿア˘セーヤー）、Tsəfanyāh（ツェ˘ファンヤー）の父
 
 ## 発音
 
@@ -8,43 +8,43 @@
 - *s*：「サ」の最初の音。母音にはさまれても、「ザ」のようには濁りません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Maʿăséyāh* / מַעֲשֵׂיָה)は「Yāhのわざ」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Maʿăséyāh* / מַעֲשֵׂיָה)（マʿア˘セーヤー）は「Yāhのわざ」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 使いをする人の父
 
-Maʿăséyāhのことは、**kohén**である息子[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]を通してしか分かりません。息子は、町の最後の年月を[[Yerushalayim|Yəřūshālayim]]で生きています。宮殿と**nāvīʾ**の[[Yirmeyahu|Yiřməyāhū]]とのあいだをつなぐ人です。
+Maʿăséyāh（マʿア˘セーヤー）のことは、**kohén**（コヘーン）である息子[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（ツェ˘ファンヤー）を通してしか分かりません。息子は、町の最後の年月を[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で生きています。宮殿と**nāvīʾ**（ナーヴィーʾ）の[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）とのあいだをつなぐ人です。
 
-**mèlèkh**の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]は、彼を別の人とともに二度遣わします。一度目は、**YHWH**が[[Bavel|Bāvèl]]の軍を去らせてくれるかどうかをたずねるためです（*エレミヤ書* 21:1-2）。二度目は、町のために祈ってほしいと頼むためです（*エレミヤ書* 37:3）。
+**mèlèkh**（メレ゚ッㇸ）の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）は、彼を別の人とともに二度遣わします。一度目は、**YHWH**が[[Bavel|Bāvèl]]（バーヴェㇽ゚）の軍を去らせてくれるかどうかをたずねるためです（*エレミヤ書* 21:1-2）。二度目は、町のために祈ってほしいと頼むためです（*エレミヤ書* 37:3）。
 
-## Bāvèlから来た手紙
+## Bāvèl（バーヴェㇽ゚）から来た手紙
 
-その二度のあいだに、[[Bavel|Bāvèl]]から手紙が届きます。「***kohén**であるMaʿăséyāhの息子、[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]*」にあてたものです（*エレミヤ書* 29:25）。[[Yirmeyahu|Yiřməyāhū]]に語らせておくことを責める手紙です。[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]は**nāvīʾ**を罰しません。その手紙を彼に読み聞かせます。
+その二度のあいだに、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から手紙が届きます。「***kohén**（コヘーン）であるMaʿăséyāh（マʿア˘セーヤー）の息子、[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]*（ツェ˘ファンヤー）」にあてたものです（*エレミヤ書* 29:25）。[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）に語らせておくことを責める手紙です。[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（ツェ˘ファンヤー）は**nāvīʾ**（ナーヴィーʾ）を罰しません。その手紙を彼に読み聞かせます。
 
-父も**kohén**だったのでしょうか。息子はそうでしたし、この務めは父から子へ受けつがれます。けれども、Maʿăséyāhその人のことを語る節は、一つもありません。
+父も**kohén**（コヘーン）だったのでしょうか。息子はそうでしたし、この務めは父から子へ受けつがれます。けれども、Maʿăséyāh（マʿア˘セーヤー）その人のことを語る節は、一つもありません。
 
 ## あわせて読む
 
-息子：[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]。
+息子：[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（ツェ˘ファンヤー）。
 
 ## 同じ名の人
 
 ほかに13人がこの名を持っています。
 
-- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|Maʿăséyāh、Paḥath Mōʾāvの一族の人]]
-- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh、Nəḥèmyāhの時代の民の長]]
-- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh、ʿÈzřāʾの右に立つ人]]
-- [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh、ʾĪthīʾélの息子]]
-- [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh、Bāřūkhの息子]]
-- [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh、ʿĂnanyāhの息子]]
-- [[Maʿaseyah-joueur-de-trompette-à-la-fête|Maʿăséyāh、祝いでラッパを吹く人]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|Maʿăséyāh、Pashḥūřの一族のkohén]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh、Yéshūaʿの一族のkohén]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh、Ḥāřimの一族のkohén]]
-- [[Maʿaseyah-present-à-la-fête-du-mur|Maʿăséyāh、城壁の祝いにいた人]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|Maʿăséyāh、Bāvèlに捕囚となったTsidqiyyāhūの父]]
-- [[Maʿaseyah-qui-explique-la-torah|Maʿăséyāh、tōřāhを説き明かす人]]
+- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|Maʿăséyāh（マʿア˘セーヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh（マʿア˘セーヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh（マʿア˘セーヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の右に立つ人]]
+- [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh（マʿア˘セーヤー）、ʾĪthīʾél（イース゚ィーエーㇽ゚）の息子]]
+- [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh（マʿア˘セーヤー）、Bāřūkh（バールーッㇷ）の息子]]
+- [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh（マʿア˘セーヤー）、ʿĂnanyāh（ʿア˘ナンヤー）の息子]]
+- [[Maʿaseyah-joueur-de-trompette-à-la-fête|Maʿăséyāh（マʿア˘セーヤー）、祝いでラッパを吹く人]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|Maʿăséyāh（マʿア˘セーヤー）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh（マʿア˘セーヤー）、Yéshūaʿ（イェーシューァʿ）の一族のkohén（コヘーン）]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh（マʿア˘セーヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
+- [[Maʿaseyah-present-à-la-fête-du-mur|Maʿăséyāh（マʿア˘セーヤー）、城壁の祝いにいた人]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|Maʿăséyāh（マʿア˘セーヤー）、Bāvèl（バーヴェㇽ゚）に捕囚となったTsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の父]]
+- [[Maʿaseyah-qui-explique-la-torah|Maʿăséyāh（マʿア˘セーヤー）、tōřāh（トーラー）を説き明かす人]]
 
 ## どうして分かるのか
 

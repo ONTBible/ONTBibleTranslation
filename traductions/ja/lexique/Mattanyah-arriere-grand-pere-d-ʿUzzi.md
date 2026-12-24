@@ -1,4 +1,4 @@
-# Mattanyāh、ʿUzzīの曾祖父
+# Mattanyāh（マッタンヤー）、ʿUzzī（ʿウッズィー）の曾祖父
 
 ## 発音
 
@@ -8,33 +8,33 @@
 - *h*：語の終わりでは聞こえません。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mattanyāh* / מַתַּנְיָה)は「Yāhの贈り物」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Mattanyāh* / מַתַּנְיָה)（マッタンヤー）は「Yāhの贈り物」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 楽を奏でる二つの枝
 
-Mattanyāhは、歌い手[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]の子孫です。彼は、二つの枝の始まりに出てきます。一方には、[[Yerushalayim|Yəřūshālayim]]の[[Lewi|Ləwiyyim]]を率いる[[ʿUzzi-fils-de-Bani|ʿUzzī]]がいます（*ネヘミヤ記* 11:22）。もう一方には、直した城壁を祝う日にラッパを吹く[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]がいます（*ネヘミヤ記* 12:35）。
+Mattanyāh（マッタンヤー）は、歌い手[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の子孫です。彼は、二つの枝の始まりに出てきます。一方には、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）を率いる[[ʿUzzi-fils-de-Bani|ʿUzzī]]（ʿウッズィー）がいます（*ネヘミヤ記* 11:22）。もう一方には、直した城壁を祝う日にラッパを吹く[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）がいます（*ネヘミヤ記* 12:35）。
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の時代に、[[Mattanyah-qui-entonne-la-louange|Mīkhāʾの子Mattanyāh]]が、賛美の歌いだしを務めます（*ネヘミヤ記* 11:17）。父の名は同じで、祖先の名も同じです。一人の人なのか、二人なのか。はっきり言える手がかりはありません。
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代に、[[Mattanyah-qui-entonne-la-louange|Mīkhāʾ（ミーッハーʾ）の子Mattanyāh（マッタンヤー）]]が、賛美の歌いだしを務めます（*ネヘミヤ記* 11:17）。父の名は同じで、祖先の名も同じです。一人の人なのか、二人なのか。はっきり言える手がかりはありません。
 
 ## あわせて読む
 
-家：父[[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāʾ]]。
+家：父[[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāʾ]]（ミーッハーʾ）。
 
-子ども：[[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh]]、[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]。
+子ども：[[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh]]（ʿハ˘シャヴヤー）、[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]（シェ˘マʿァヤー）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh、Paḥath Mōʾāvの一族の人]]
-- [[Mattanyah-de-la-famille-de-Zattuʾ|Mattanyāh、Zattūʾの一族の人]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh、ʿÉlāmの一族の人]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh、Bānīの第二の一族の人]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh、Ḥānānの祖父]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh、Yəʿīʾélの父]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh、賛美を歌い始める人]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh（マッタンヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Mattanyah-de-la-famille-de-Zattuʾ|Mattanyāh（マッタンヤー）、Zattūʾ（ザットゥーʾ）の一族の人]]
+- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh（マッタンヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh（マッタンヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh（マッタンヤー）、Ḥānān（ʿハーナーン）の祖父]]
+- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh（マッタンヤー）、Yəʿīʾél（イェ˘ʿイーエーㇽ゚）の父]]
+- [[Mattanyah-qui-entonne-la-louange|Mattanyāh（マッタンヤー）、賛美を歌い始める人]]
 
 ## どうして分かるのか
 

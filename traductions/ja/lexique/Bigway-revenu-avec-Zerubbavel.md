@@ -1,4 +1,4 @@
-# Bigway、Zəřubbāvèlとともに帰った人
+# Bigway（ビㇰ゙ワィ）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰った人
 
 ## 発音
 
@@ -6,20 +6,20 @@
 
 - *w*：「ワ」の最初の音。唇をしっかり丸めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bigway* / בִּגְוַי)は「幸せな」という意味かもしれません。確かではありません。
+(*Bigway* / בִּגְוַי)（ビㇰ゙ワィ）は「幸せな」という意味かもしれません。確かではありません。
 
 ## 同じ名の長と一族
 
-Bigwayは、民が[[Bavel|Bāvèl]]から帰るとき、[[Zerubbavel|Zəřubbāvèl]]とともに先頭を歩く人々の一人です（*エズラ記* 2:2、*ネヘミヤ記* 7:7）。一覧の終わりから三人目です。十二節あとに、大きな一族が同じ名で出てきます。[[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigwayの子ら]]、2,056人です（*エズラ記* 2:14）。この長はその一族の人だったのでしょうか。本文は語っていません。
+Bigway（ビㇰ゙ワィ）は、民が[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰るとき、[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）とともに先頭を歩く人々の一人です（*エズラ記* 2:2、*ネヘミヤ記* 7:7）。一覧の終わりから三人目です。十二節あとに、大きな一族が同じ名で出てきます。[[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway（ビㇰ゙ワィ）の子ら]]、2,056人です（*エズラ記* 2:14）。この長はその一族の人だったのでしょうか。本文は語っていません。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway、最初に帰還した一族の先祖]]
-- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway、Nəḥèmyāhの時代の民の長]]
+- [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway（ビㇰ゙ワィ）、最初に帰還した一族の先祖]]
+- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway（ビㇰ゙ワィ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 
 ## どうして分かるのか
 

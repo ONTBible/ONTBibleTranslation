@@ -1,4 +1,4 @@
-# Zakkūř、ʾImřīの息子
+# Zakkūř（ザックーㇽ）、ʾImřī（イㇺリー）の息子
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *kk*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zakkūř* / זַכּוּר)は、動詞*zākhař*、思い出す、から来ています。
+(*Zakkūř* / זַכּוּר)（ザックーㇽ）は、動詞*zākhař*、思い出す、から来ています。
 
-## Yəřīḥōの人々と魚の門の間で
+## Yəřīḥō（イェ˘リーʿホー）の人々と魚の門の間で
 
-[[Yerushalayim|Yəřūshālayim]]の城壁では、一人一人に受け持ちがあります。**kohén gādōl**とその仲間は、羊の門を造ります。その隣で働くのは、[[Yarden|Yařdén]]の谷の[[Yeriḥo|Yəřīḥō]]から来た男たちです。さらにその隣に、Zakkūřがいます（*ネヘミヤ記* 3:2）。次の門は、魚の門です。Zakkūřは、[[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]に続いて、名を挙げて記される二人目の建てる人です。後に、[[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]]という名の[[Lewi|Léwī]]の人が、Tōřāhに従うことを約束します（*ネヘミヤ記* 10:13 (10:12)）が、それが彼だと言えるものは何もありません。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁では、一人一人に受け持ちがあります。**kohén gādōl**（コヘーン・ガードーㇽ゚）とその仲間は、羊の門を造ります。その隣で働くのは、[[Yarden|Yařdén]]（ヤㇽデーン）の谷の[[Yeriḥo|Yəřīḥō]]（イェ˘リーʿホー）から来た男たちです。さらにその隣に、Zakkūř（ザックーㇽ）がいます（*ネヘミヤ記* 3:2）。次の門は、魚の門です。Zakkūř（ザックーㇽ）は、[[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）に続いて、名を挙げて記される二人目の建てる人です。後に、[[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]]（ザックーㇽ）という名の[[Lewi|Léwī]]（レ゚ーウィー）の人が、Tōřāh（トーラー）に従うことを約束します（*ネヘミヤ記* 10:13 (10:12)）が、それが彼だと言えるものは何もありません。
 
 ## あわせて読む
 
-家：父[[ʾImri-pere-de-Zakkur|ʾImřī]]。
+家：父[[ʾImri-pere-de-Zakkur|ʾImřī]]（イㇺリー）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Zakkur-de-la-famille-de-Bigway|Zakkūř、Bigwayの一族の人]]
-- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř、誓約に印を押したLéwī]]
-- [[Zakkur-fils-d-ʾAsaf|Zakkūř、ʾĀsāfの息子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř、Mattanyāhの息子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř、Yaʿăziyyāhūの息子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř、Ḥammūʾélの息子]]
-- [[Zakkur-pere-de-Shammuaʿ|Zakkūř、Shammūaʿの父]]
+- [[Zakkur-de-la-famille-de-Bigway|Zakkūř（ザックーㇽ）、Bigway（ビㇰ゙ワィ）の一族の人]]
+- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（ザックーㇽ）、誓約に印を押したLéwī（レ゚ーウィー）]]
+- [[Zakkur-fils-d-ʾAsaf|Zakkūř（ザックーㇽ）、ʾĀsāf（アーサーㇷ）の息子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（ザックーㇽ）、Mattanyāh（マッタンヤー）の息子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（ザックーㇽ）、Yaʿăziyyāhū（ヤʿア˘ズィッヤーフー）の息子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（ザックーㇽ）、Ḥammūʾél（ʿハㇺムーエーㇽ゚）の息子]]
+- [[Zakkur-pere-de-Shammuaʿ|Zakkūř（ザックーㇽ）、Shammūaʿ（シャㇺムーァʿ）の父]]
 
 ## どうして分かるのか
 

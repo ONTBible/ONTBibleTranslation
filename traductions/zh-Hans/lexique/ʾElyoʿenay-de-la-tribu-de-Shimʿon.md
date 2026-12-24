@@ -1,4 +1,4 @@
-# Shimʿōn 支派的 ʾÈlyōʿénay
+# Shimʿōn（席姆俄¯恩）支派的 ʾÈlyōʿénay（艾勒约¯蔼纳伊）
 
 ## 读音
 
@@ -7,25 +7,25 @@
 - *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי）。这个名字是一句短短的话：“我的眼睛望着 **YHWH**”。中间的 *Yō* 是 **YHWH** 的一个简短形式。
+（*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי）（艾勒约¯蔼纳伊）。这个名字是一句短短的话：“我的眼睛望着 **YHWH**”。中间的 *Yō* 是 **YHWH** 的一个简短形式。
 
 ## 地方不够用的牧人
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] 支派的首领名单里，有一行七个名字，ʾÈlyōʿénay 排在最前面（*历代志上* 4:36）。这些人住在南方，靠牛羊过日子。
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派的首领名单里，有一行七个名字，ʾÈlyōʿénay（艾勒约¯蔼纳伊）排在最前面（*历代志上* 4:36）。这些人住在南方，靠牛羊过日子。
 
-他们的家族“*人数大大增多*”（*历代志上* 4:38）。要喂的牲口也更多了。于是在 **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] 的时代，ʾÈlyōʿénay 和别的首领出发去找新的草场。
+他们的家族“*人数大大增多*”（*历代志上* 4:38）。要喂的牲口也更多了。于是在 **mèlèkh**（麦列赫） [[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）的时代，ʾÈlyōʿénay（艾勒约¯蔼纳伊）和别的首领出发去找新的草场。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|Zattūʾ 家族的 ʾÈlyōʿénay]]
-- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay，Bèkhèř 的儿子]]
-- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay，Nəʿařyāh 的儿子]]
-- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay，庆典上的吹号人]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay，Pashḥūř 家族的 kohén]]
+- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|Zattūʾ（扎特图¯′）家族的 ʾÈlyōʿénay（艾勒约¯蔼纳伊）]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay（艾勒约¯蔼纳伊），Bèkhèř（别淮尔）的儿子]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay（艾勒约¯蔼纳伊），Nəʿařyāh（讷亚尔雅¯°）的儿子]]
+- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay（艾勒约¯蔼纳伊），庆典上的吹号人]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay（艾勒约¯蔼纳伊），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

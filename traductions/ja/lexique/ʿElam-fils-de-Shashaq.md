@@ -1,4 +1,4 @@
-# ʿÉlām、Shāshāqの息子
+# ʿÉlām（ʿエーラ゚ーㇺ）、Shāshāq（シャーシャーʿㇰ）の息子
 
 ## 発音
 
@@ -7,31 +7,31 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿÉlām* / עֵילָם)。この名の意味は、確かなことは分かっていません。これはまた、[[Bavel|Bāvèl]]の東の遠い国の名でもあります。
+(*ʿÉlām* / עֵילָם)（ʿエーラ゚ーㇺ）。この名の意味は、確かなことは分かっていません。これはまた、[[Bavel|Bāvèl]]（バーヴェㇽ゚）の東の遠い国の名でもあります。
 
 ## 国、先祖、息子
 
-最初のʿÉlāmは[[ʿElam|Shémの息子の一人]]で、[[Shem-fils-de-Noaḥ|Shém]]は[[Noaḥ]]の息子です（*創世記* 10:22）。国は彼の名を取りました。のちに[[Daniyyeʾl|Dāniyyéʾl]]は、幻の中で、その大きな町[[Shushan|Shūshan]]に自分がいるのを見ます（*ダニエル書* 8:2）。
+最初のʿÉlām（ʿエーラ゚ーㇺ）は[[ʿElam|Shém（シェーㇺ）の息子の一人]]で、[[Shem-fils-de-Noaḥ|Shém]]（シェーㇺ）は[[Noaḥ]]（ノァʿㇵ）の息子です（*創世記* 10:22）。国は彼の名を取りました。のちに[[Daniyyeʾl|Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）は、幻の中で、その大きな町[[Shushan|Shūshan]]（シューシャン）に自分がいるのを見ます（*ダニエル書* 8:2）。
 
-この一覧の人と、その国とのつながりは知られていません。彼は[[Binyamin|Binyāmin]]の部族の、[[Shashaq|Shāshāq]]の八番目の息子です（*歴代誌上* 8:24）。
+この一覧の人と、その国とのつながりは知られていません。彼は[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の八番目の息子です（*歴代誌上* 8:24）。
 
 ## あわせて読む
 
-家：父[[Shashaq|Shāshāq]]。
+家：父[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）。
 
-兄弟：[[Yishpan|Yishpān]]、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]、[[Zikhri-fils-de-Shashaq|Zikhřī]]、[[Ḥanan-fils-de-Shashaq|Ḥānān]]、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]、[[ʿAntotiyyah|ʿAnthothiyyāh]]、[[Yifdeyah|Yifdəyāh]]、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]。
+兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|Yifdəyāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[ʿElam|ʿÉlām]]
-- [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām、最初に帰還した一族の先祖]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām、Nəḥèmyāhの時代の民の長]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām、Məshèlèmyāhūの息子]]
-- [[ʿElam-present-à-la-fête-du-mur|ʿÉlām、城壁の祝いにいた人]]
+- [[ʿElam|ʿÉlām]]（ʿエーラ゚ーㇺ）
+- [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām（ʿエーラ゚ーㇺ）、最初に帰還した一族の先祖]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām（ʿエーラ゚ーㇺ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām（ʿエーラ゚ーㇺ）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
+- [[ʿElam-present-à-la-fête-du-mur|ʿÉlām（ʿエーラ゚ーㇺ）、城壁の祝いにいた人]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Ḥătītāʾ
+# Ḥătītāʾ（海˘提¯塔¯′）
 
 ## 读音
 
@@ -7,13 +7,13 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *ʾ*：写出来，但在这里不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥătītāʾ* / חֲטִיטָא）：这个名字是什么意思，我们不知道。
+（*Ḥătītāʾ* / חֲטִיטָא）（海˘提¯塔¯′）：这个名字是什么意思，我们不知道。
 
 ## 第五个守门人家族
 
-Ḥătītāʾ 的子孙是守门人。他们从 [[Bavel|Bāvèl]] 回来的时候，上帝的家还是一片废墟：已经没有门可以守了。他们家在六家里排第五，在 [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]] 家和 [[Shovay|Shovāy]] 家中间（*以斯拉记* 2:42；*尼希米记* 7:45）。[[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]]、[[Talmon|Talmōn]] 和 [[Shallum-fils-de-Qoreʾ|Shallūm]] 在别处还写到过，是 [[Yerushalayim|Yəřūshālayim]] 的守门人（*历代志上* 9:17）。Ḥătītāʾ 却再也没有写到。
+Ḥătītāʾ（海˘提¯塔¯′）的子孙是守门人。他们从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的时候，上帝的家还是一片废墟：已经没有门可以守了。他们家在六家里排第五，在 [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]]（亚刻窟¯弗）家和 [[Shovay|Shovāy]]（硕瓦¯伊）家中间（*以斯拉记* 2:42；*尼希米记* 7:45）。[[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]]（亚刻窟¯弗）、[[Talmon|Talmōn]]（塔勒摩¯恩）和 [[Shallum-fils-de-Qoreʾ|Shallūm]]（沙勒鲁¯姆）在别处还写到过，是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的守门人（*历代志上* 9:17）。Ḥătītāʾ（海˘提¯塔¯′）却再也没有写到。
 
 ## 我们从哪里知道
 

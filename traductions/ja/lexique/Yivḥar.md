@@ -1,4 +1,4 @@
-# Yivḥāř
+# Yivḥāř（イィヴʿハーㇽ）
 
 ## 発音
 
@@ -8,21 +8,21 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yivḥāř* / יִבְחָר)。「彼は選ぶ」という意味の名です。選ぶのは、おそらく**ʾÉl**、あるいは**YHWH**です。
+(*Yivḥāř* / יִבְחָר)（イィヴʿハーㇽ）。「彼は選ぶ」という意味の名です。選ぶのは、おそらく**ʾÉl**（エーㇽ゚）、あるいは**YHWH**です。
 
-## Bath-Shèvaʿの息子たちの後に
+## Bath-Shèvaʿ（バㇲ゚＝シェヴァʿァ）の息子たちの後に
 
-[[Yerushalayim|Yəřūshālayim]]に入ってから、[[Dawid|Dāwid]]はさらに妻や側女を迎えます（*サムエル記下* 5:13）。新しく生まれた息子たちは、一つの一覧に並べられています。はじめの四人は[[Bat-Shevaʿ|Bath-Shèvaʿ]]の子です。Yivḥāřは、残っている三つの一覧のどれでも、そのすぐ後に来ます。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に入ってから、[[Dawid|Dāwid]]（ダーウィㇳ゙）はさらに妻や側女を迎えます（*サムエル記下* 5:13）。新しく生まれた息子たちは、一つの一覧に並べられています。はじめの四人は[[Bat-Shevaʿ|Bath-Shèvaʿ]]（バㇲ゚＝シェヴァʿァ）の子です。Yivḥāř（イィヴʿハーㇽ）は、残っている三つの一覧のどれでも、そのすぐ後に来ます。
 
 母の名は書かれていません。彼自身もほかのどこにも現れず、子どもがいたのかどうかも分かっていません。
 
 ## あわせて読む
 
-家：父[[Dawid|Dāwid]]。
+家：父[[Dawid|Dāwid]]（ダーウィㇳ゙）。
 
-兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]、[[Kilʾav|Kilʾāv]]、[[ʾAvshalom|ʾAvshālōm]]、[[ʾAdoniyyah|ʾĂdoniyyāhū]]、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]、[[Yitreʿam|Yithřəʿām]]、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]、[[Shovav-fils-de-Dawid|Shōvāv]]、[[Natan-fils-de-Dawid|Nāthān]]、[[Shelomoh|Shəlomoh]]、[[ʾElishuaʿ|ʾĔlīshūaʿ]]、[[Nefeg-fils-de-Dawid|Nèfèg]]、ほか。
+兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）、[[Kilʾav|Kilʾāv]]（キㇽ゚アーヴ）、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（シェ˘ファㇳヤー）、[[Yitreʿam|Yithřəʿām]]（イィㇲ゚レ˘ʿアーㇺ）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（シャㇺムーァʿ）、[[Shovav-fils-de-Dawid|Shōvāv]]（ショーヴァーヴ）、[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（エ˘リ゚ーシューァʿ）、[[Nefeg-fils-de-Dawid|Nèfèg]]（ネフェㇰ゙）、ほか。
 
 ## どうして分かるのか
 

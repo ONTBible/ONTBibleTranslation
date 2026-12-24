@@ -1,4 +1,4 @@
-# ʾAllōn
+# ʾAllōn（阿勒罗¯恩）
 
 ## 读音
 
@@ -8,21 +8,21 @@
 - *n*：要发出来：先发 *o*，再用舌尖抵住上齿龈发 *n*，不要读成 ong。
 - *ll*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾAllōn* / אַלּוֹן）。在希伯来文里，*ʾallōn* 就是“橡树”。
+（*ʾAllōn* / אַלּוֹן）（阿勒罗¯恩）。在希伯来文里，*ʾallōn* 就是“橡树”。
 
 ## 名单里的一棵树
 
 圣经里很多人的名字都说到上帝。这个人的名字，却是一棵树。橡树高大，活得很久，人可以坐在它的荫下。
 
-ʾAllōn 是 [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] 的祖父，[[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] 是 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] 支派的一位首领。文本把 [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] 的祖先往上数了五代。ʾAllōn 是第二个（*历代志上* 4:37）。关于他，别的什么也没有说。
+ʾAllōn（阿勒罗¯恩）是 [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]]（济¯扎¯′）的祖父，[[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]]（济¯扎¯′）是 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派的一位首领。文本把 [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]]（济¯扎¯′）的祖先往上数了五代。ʾAllōn（阿勒罗¯恩）是第二个（*历代志上* 4:37）。关于他，别的什么也没有说。
 
 ## 另见
 
-家人：父亲 [[Yedayah-fils-de-Shimri|Yədāyāh]]。
+家人：父亲 [[Yedayah-fils-de-Shimri|Yədāyāh]]（耶达¯雅¯°）。
 
-儿子：[[Shifʿi|Shifʿī]]。
+儿子：[[Shifʿi|Shifʿī]]（席夫依¯）。
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Məshillémīth
+# Məshillémīth（默席勒莱米¯思）
 
 ## 读音
 
@@ -9,21 +9,21 @@
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 - *ll*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Məshillémīth* / מְשִׁלֵּמִית）。不清楚这个名字到底是什么意思。它很像动词 *shillém*，还清所欠的。
+（*Məshillémīth* / מְשִׁלֵּמִית）（默席勒莱米¯思）。不清楚这个名字到底是什么意思。它很像动词 *shillém*（席勒莱姆），还清所欠的。
 
 ## 差一个字母
 
-Məshillémīth 是 [[ʾImmer-pere-de-Meshillemit|ʾImméř]] 的儿子，这个父亲的名字，也是一个 **kohănīm** 大家族的名字。*历代志上* 9:12 里就是这样写的。*尼希米记* 11:13 写成 Məshillémōth。在希伯来文里，只差一个字母，而且那两个字母长得很像：י 和 ו。
+Məshillémīth（默席勒莱米¯思）是 [[ʾImmer-pere-de-Meshillemit|ʾImméř]]（以姆梅尔）的儿子，这个父亲的名字，也是一个 **kohănīm**（科哈˘尼¯姆）大家族的名字。*历代志上* 9:12 里就是这样写的。*尼希米记* 11:13 写成 Məshillémōth（默席勒莱摩¯思）。在希伯来文里，只差一个字母，而且那两个字母长得很像：י 和 ו。
 
-在第一份名单里，他有个儿子叫 [[Meshullam-fils-de-Meshillemit|Məshullām]]。第二份名单跳过了这个名字。
+在第一份名单里，他有个儿子叫 [[Meshullam-fils-de-Meshillemit|Məshullām]]（默舒勒拉¯姆）。第二份名单跳过了这个名字。
 
 ## 另见
 
-家人：父亲 [[ʾImmer-pere-de-Meshillemit|ʾImméř]]。
+家人：父亲 [[ʾImmer-pere-de-Meshillemit|ʾImméř]]（以姆梅尔）。
 
-儿子：[[Meshullam-fils-de-Meshillemit|Məshullām]]。
+儿子：[[Meshullam-fils-de-Meshillemit|Məshullām]]（默舒勒拉¯姆）。
 
 ## 我们从哪里知道
 

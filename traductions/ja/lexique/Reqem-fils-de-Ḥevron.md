@@ -1,4 +1,4 @@
-# Řèqèm、Ḥèvřōnの息子
+# Řèqèm（レʿケㇺ）、Ḥèvřōn（ʿヘヴローン）の息子
 
 ## 発音
 
@@ -8,30 +8,30 @@
 - *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
 - *m*：はっきり聞こえます。「エ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Řèqèm* / רֶקֶם)。この名はおそらく、「刺繍する」、色糸を織りまぜる、という意味の動詞から来ています。
+(*Řèqèm* / רֶקֶם)（レʿケㇺ）。この名はおそらく、「刺繍する」、色糸を織りまぜる、という意味の動詞から来ています。
 
 ## 弟のあとで
 
-Řèqèmは、[[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]の四人の息子の三番目です（*歴代誌上* 2:43）。次の節で、書はまず四番目の[[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]]の家族をたどり、それから彼に戻ります。「*そしてŘèqèmは[[Shammay-fils-de-Reqem|Shammay]]をもうけた*」（*歴代誌上* 2:44）。
+Řèqèm（レʿケㇺ）は、[[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]（ʿヘヴローン）の四人の息子の三番目です（*歴代誌上* 2:43）。次の節で、書はまず四番目の[[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]]（シェマʿァ）の家族をたどり、それから彼に戻ります。「*そしてŘèqèm（レʿケㇺ）は[[Shammay-fils-de-Reqem|Shammay]]（シャㇺマィ）をもうけた*」（*歴代誌上* 2:44）。
 
-[[Shammay-fils-de-Reqem|Shammay]]から[[Maʿon-fils-de-Shammay|Māʿōn]]が、それから[[Bet-Tsur|Béth Tsūř]]が出ます。どちらも、[[Yerushalayim|Yəřūshālayim]]の南にある場所の名です。[[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]の上の二人の息子については、一覧に続きがありません。
+[[Shammay-fils-de-Reqem|Shammay]]（シャㇺマィ）から[[Maʿon-fils-de-Shammay|Māʿōn]]（マーʿオーン）が、それから[[Bet-Tsur|Béth Tsūř]]（ベーㇲ゚・ツゥーㇽ）が出ます。どちらも、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の南にある場所の名です。[[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]（ʿヘヴローン）の上の二人の息子については、一覧に続きがありません。
 
 ## あわせて読む
 
-家：父[[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]。
+家：父[[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]（ʿヘヴローン）。
 
-兄弟：[[Qoraḥ-fils-de-Ḥevron|Qořaḥ]]、[[Tappuaḥ|Tappūaḥ]]、[[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]]。
+兄弟：[[Qoraḥ-fils-de-Ḥevron|Qořaḥ]]（ʿコラʿㇵ）、[[Tappuaḥ|Tappūaḥ]]（タップーァʿㇵ）、[[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]]（シェマʿァ）。
 
-息子：[[Shammay-fils-de-Reqem|Shammay]]。
+息子：[[Shammay-fils-de-Reqem|Shammay]]（シャㇺマィ）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Reqem-fils-de-Sharesh|Řèqèm、Shāřèshの息子]]
-- [[Reqem-melekh-de-Midyan|Řèqèm、Midyānのmèlèkh]]
+- [[Reqem-fils-de-Sharesh|Řèqèm（レʿケㇺ）、Shāřèsh（シャーレㇱ）の息子]]
+- [[Reqem-melekh-de-Midyan|Řèqèm（レʿケㇺ）、Midyān（ミㇳ゙ヤーン）のmèlèkh（メレ゚ッㇸ）]]
 
 ## どうして分かるのか
 

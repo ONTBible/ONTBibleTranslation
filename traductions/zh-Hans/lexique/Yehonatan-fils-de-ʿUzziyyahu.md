@@ -1,4 +1,4 @@
-# Yəhōnāthān，ʿUzziyyāhū 的儿子
+# Yəhōnāthān（耶荷¯纳¯撒¯恩），ʿUzziyyāhū（伍兹济伊雅¯胡¯）的儿子
 
 ## 读音
 
@@ -9,28 +9,28 @@
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəhōnāthān* / יְהוֹנָתָן）的意思是“**YHWH** 给了”。
+（*Yəhōnāthān* / יְהוֹנָתָן）（耶荷¯纳¯撒¯恩）的意思是“**YHWH** 给了”。
 
 ## 都城以外的库房
 
-**mèlèkh** [[Dawid|Dāwid]] 到处都有库房。王的宝库由 [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] 看管。其余的归 [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]] 的儿子 Yəhōnāthān 管，就是“*在田野、在城里、在村庄、在塔楼*”的那些（*历代志上* 27:25）。里面存放的大概是粮食、酒和油。塔楼是用来看守田地和牲畜的。要把这件事做好，就得在全国各处走动。
+**mèlèkh**（麦列赫） [[Dawid|Dāwid]]（达¯威德）到处都有库房。王的宝库由 [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]]（亚兹玛¯伟思）看管。其余的归 [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]]（伍兹济伊雅¯胡¯）的儿子 Yəhōnāthān（耶荷¯纳¯撒¯恩）管，就是“*在田野、在城里、在村庄、在塔楼*”的那些（*历代志上* 27:25）。里面存放的大概是粮食、酒和油。塔楼是用来看守田地和牲畜的。要把这件事做好，就得在全国各处走动。
 
 ## 另见
 
-家人：父亲 [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]]。
+家人：父亲 [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]]（伍兹济伊雅¯胡¯）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Yonatan-fils-de-ʾEvyatar|Yōnāthān，ʾÈvyāthāř 的儿子]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Shəmaʿyāh 家族的 Yəhōnāthān]]
-- [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān，Yəhōshāfāt 所差的人]]
-- [[Yehonatan-fils-de-Gereshom|Yəhōnāthān，Géřəshom 的儿子]]
-- [[Yehonatan|Yəhōnāthān，Shāʾūl 的儿子]]
-- [[Yehonatan-le-scribe|Yəhōnāthān，文士]]
+- [[Yonatan-fils-de-ʾEvyatar|Yōnāthān（约¯纳¯撒¯恩），ʾÈvyāthāř（艾弗雅¯撒¯尔）的儿子]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Shəmaʿyāh（舍玛鄂雅¯°）家族的 Yəhōnāthān（耶荷¯纳¯撒¯恩）]]
+- [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān（耶荷¯纳¯撒¯恩），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的人]]
+- [[Yehonatan-fils-de-Gereshom|Yəhōnāthān（耶荷¯纳¯撒¯恩），Géřəshom（盖叻硕姆）的儿子]]
+- [[Yehonatan|Yəhōnāthān（耶荷¯纳¯撒¯恩），Shāʾūl（沙¯乌¯勒）的儿子]]
+- [[Yehonatan-le-scribe|Yəhōnāthān（耶荷¯纳¯撒¯恩），文士]]
 
 ## 我们从哪里知道
 

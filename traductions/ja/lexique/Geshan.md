@@ -1,4 +1,4 @@
-# Géshān
+# Géshān（ゲーシャーン）
 
 ## 発音
 
@@ -8,21 +8,21 @@
 - *sh*：「シャ」の最初の音です。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Géshān* / גֵּישָׁן)。この名の意味は分かっていません。
+(*Géshān* / גֵּישָׁן)（ゲーシャーン）。この名の意味は分かっていません。
 
 ## 六人のうちの三番目
 
-「[[Yohday]]*の息子たちは、[[Regem|Řègèm]]、[[Yotam-fils-de-Yohday|Yōthām]]、Géshān、[[Pelet-fils-de-Yohday|Pèlèt]]、[[ʿEfah-fils-de-Yohday|ʿÉfāh]]、[[Shaʿaf-fils-de-Yohday|Shaʿaf]]*」（*歴代誌上* 2:47）。Géshānの名が出てくるのはこの文だけで、ほかのどこにもありません。
+「[[Yohday]]（ヨㇹダィ）*の息子たちは、[[Regem|Řègèm]]（レゲㇺ）、[[Yotam-fils-de-Yohday|Yōthām]]（ヨーサ゚ーㇺ）、Géshān（ゲーシャーン）、[[Pelet-fils-de-Yohday|Pèlèt]]（ペレ゚ㇳ）、[[ʿEfah-fils-de-Yohday|ʿÉfāh]]（ʿエーファー）、[[Shaʿaf-fils-de-Yohday|Shaʿaf]]*（シャʿアㇷ）」（*歴代誌上* 2:47）。Géshān（ゲーシャーン）の名が出てくるのはこの文だけで、ほかのどこにもありません。
 
-彼は[[Kalev-fils-de-Ḥetsron|Kālév]]の一族に入れられています。前後の節が[[Kalev-fils-de-Ḥetsron|Kālév]]のことを語っているからです。けれどもこの文そのものは、[[Yohday]]が誰なのか、その息子たちがこの家とどうつながるのかを言っていません。
+彼は[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）の一族に入れられています。前後の節が[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）のことを語っているからです。けれどもこの文そのものは、[[Yohday]]（ヨㇹダィ）が誰なのか、その息子たちがこの家とどうつながるのかを言っていません。
 
 ## あわせて読む
 
-家：[[Yohday]]、そして[[Kalev-fils-de-Ḥetsron|Kālév]]もそうかもしれません。
+家：[[Yohday]]（ヨㇹダィ）、そして[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）もそうかもしれません。
 
-兄弟：[[Regem|Řègèm]]、[[Yotam-fils-de-Yohday|Yōthām]]、[[Pelet-fils-de-Yohday|Pèlèt]]、[[ʿEfah-fils-de-Yohday|ʿÉfāh]]、[[Shaʿaf-fils-de-Yohday|Shaʿaf]]。
+兄弟：[[Regem|Řègèm]]（レゲㇺ）、[[Yotam-fils-de-Yohday|Yōthām]]（ヨーサ゚ーㇺ）、[[Pelet-fils-de-Yohday|Pèlèt]]（ペレ゚ㇳ）、[[ʿEfah-fils-de-Yohday|ʿÉfāh]]（ʿエーファー）、[[Shaʿaf-fils-de-Yohday|Shaʿaf]]（シャʿアㇷ）。
 
 ## どうして分かるのか
 

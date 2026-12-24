@@ -1,4 +1,4 @@
-# Malkī-Shūaʿ
+# Malkī-Shūaʿ（マㇽ゚キー＝シューァʿ）
 
 ## 発音
 
@@ -9,27 +9,27 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *a*：終わりの小さな*a*は、最後の音の前に口が開くので、ひとりでに出てきます。強く言いません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Malkī-Shūaʿ* / מַלְכִּי־שׁוּעַ)。この名は「わたしの王は豊かさ」という意味です。ここで言う王とは、**YHWH**のことです。
+(*Malkī-Shūaʿ* / מַלְכִּי־שׁוּעַ)（マㇽ゚キー＝シューァʿ）。この名は「わたしの王は豊かさ」という意味です。ここで言う王とは、**YHWH**のことです。
 
-## 最初のmèlèkhの息子の一人
+## 最初のmèlèkh（メレ゚ッㇸ）の息子の一人
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]]は、[[Yisraʾel|Yisřāʾél]]の最初の**mèlèkh**です。物語は彼の家を紹介するとき、三人の息子を挙げます。[[Yehonatan|Yōnāthān]]、[[Yishwi-fils-de-Shaʾul|Yishwī]]、Malkī-Shūaʿです（*サムエル記上* 14:49）。その後に二人の娘が来ます。*歴代誌*の一覧のほうは、彼を長子のすぐ後に置いています（*歴代誌上* 8:33）。
+[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）は、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の最初の**mèlèkh**（メレ゚ッㇸ）です。物語は彼の家を紹介するとき、三人の息子を挙げます。[[Yehonatan|Yōnāthān]]（ヨーナーサ゚ーン）、[[Yishwi-fils-de-Shaʾul|Yishwī]]（イィㇱウィー）、Malkī-Shūaʿ（マㇽ゚キー＝シューァʿ）です（*サムエル記上* 14:49）。その後に二人の娘が来ます。*歴代誌*の一覧のほうは、彼を長子のすぐ後に置いています（*歴代誌上* 8:33）。
 
 彼の言葉は一つも伝えられていません。子どもがいたとも書かれていません。
 
-## Gilboaʿの山で
+## Gilboaʿ（ギㇽ゚ボァʿ）の山で
 
-[[Pelishtim|Pəlishtīm]]が攻めて来ます。[[Yisraʾel|Yisřāʾél]]の男たちは逃げ、[[Gilboaʿ]]の山で倒れます。敵は[[Shaʾul-fils-de-Qish|Shāʾūl]]と息子たちに迫ります。==そして同じ日に、三人の兄弟を殺します。==[[Yehonatan|Yəhōnāthān]]と[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]とMalkī-Shūaʿです（*サムエル記上* 31:2）。射手たちに傷を負わされた父も、続いて死にます。
+[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）が攻めて来ます。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の男たちは逃げ、[[Gilboaʿ]]（ギㇽ゚ボァʿ）の山で倒れます。敵は[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）と息子たちに迫ります。==そして同じ日に、三人の兄弟を殺します。==[[Yehonatan|Yəhōnāthān]]（イェ˘ホーナーサ゚ーン）と[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）とMalkī-Shūaʿ（マㇽ゚キー＝シューァʿ）です（*サムエル記上* 31:2）。射手たちに傷を負わされた父も、続いて死にます。
 
-[[Yavesh-Gilʿad|Yāvésh Gilʿād]]の男たちが、[[Shaʾul-fils-de-Qish|Shāʾūl]]と息子たちの遺体を取り戻すために、夜通し歩きます（*サムエル記上* 31:12）。
+[[Yavesh-Gilʿad|Yāvésh Gilʿād]]（ヤーヴェーㇱ・ギㇽ゚ʿアーㇳ゙）の男たちが、[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）と息子たちの遺体を取り戻すために、夜通し歩きます（*サムエル記上* 31:12）。
 
 ## あわせて読む
 
-両親：父[[Shaʾul-fils-de-Qish|Shāʾūl]]、母[[ʾAḥinoʿam-fille-d-ʾAḥimaʿats|ʾĂḥīnoʿam]]。
+両親：父[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）、母[[ʾAḥinoʿam-fille-d-ʾAḥimaʿats|ʾĂḥīnoʿam]]（ア˘ʿヒーノʿアㇺ）。
 
-兄弟姉妹：[[Yehonatan|Yəhōnāthān]]、[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]、[[Merav|Méřav]]、[[Mikhal|Mīkhal]]、[[ʾIsh-Boshet|ʾĪsh-Boshèth]]、[[ʾArmoni|ʾAřmonī]]、[[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]]。
+兄弟姉妹：[[Yehonatan|Yəhōnāthān]]（イェ˘ホーナーサ゚ーン）、[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）、[[Merav|Méřav]]（メーラヴ）、[[Mikhal|Mīkhal]]（ミーッハㇽ゚）、[[ʾIsh-Boshet|ʾĪsh-Boshèth]]（イーㇱ＝ボシェㇲ゚）、[[ʾArmoni|ʾAřmonī]]（アㇽモニー）、[[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]]（メ˘フィヴォシェㇲ゚）。
 
 ## どうして分かるのか
 

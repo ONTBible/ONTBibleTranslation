@@ -1,4 +1,4 @@
-# Ḥilqiyyāh，站在 ʿÈzřāʾ 右边的人
+# Ḥilqiyyāh（希勒季伊雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人
 
 ## 读音
 
@@ -9,22 +9,22 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥilqiyyāh* / חִלְקִיָּה）的意思是“我的那一份是 **YHWH**”。那一份，就是分东西的时候归到各人名下的。末尾的 Yāh 是 **YHWH** 的简短形式。
+（*Ḥilqiyyāh* / חִלְקִיָּה）（希勒季伊雅¯°）的意思是“我的那一份是 **YHWH**”。那一份，就是分东西的时候归到各人名下的。末尾的 Yāh 是 **YHWH** 的简短形式。
 
 ## “ʾĀmén，ʾāmén”
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 右手边站着六个人，Ḥilqiyyāh 是第五个（*尼希米记* 8:4）。诵读以前，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 先称颂 **YHWH**。全体百姓举起手，应了两声“*ʾāmén*”：是这样，是真的。然后人人俯身，脸伏在地上（*尼希米记* 8:6）。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）右手边站着六个人，Ḥilqiyyāh（希勒季伊雅¯°）是第五个（*尼希米记* 8:4）。诵读以前，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）先称颂 **YHWH**。全体百姓举起手，应了两声“*ʾāmén*”：是这样，是真的。然后人人俯身，脸伏在地上（*尼希米记* 8:6）。
 
-第一批人回来的时候，还有另一个 [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]]，是 **kohănīm** 的首领。至于这一位出自哪个家族，没有任何说明。
+第一批人回来的时候，还有另一个 [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]]（希勒季伊雅¯°），是 **kohănīm**（科哈˘尼¯姆）的首领。至于这一位出自哪个家族，没有任何说明。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh，ʾAmtsī 的儿子]]
-- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh，和 Zəřubbāvèl 一起回来的人]]
+- [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh（希勒季伊雅¯°），ʾAmtsī（阿姆齐¯）的儿子]]
+- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh（希勒季伊雅¯°），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人]]
 
 ## 我们从哪里知道
 

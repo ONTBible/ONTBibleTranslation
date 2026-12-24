@@ -1,4 +1,4 @@
-# ʾAmtsī，Zəkhařyāh 的儿子
+# ʾAmtsī（阿姆齐¯），Zəkhařyāh（泽桦尔雅¯°）的儿子
 
 ## 读音
 
@@ -8,25 +8,25 @@
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 - *ts*：一口气发出来，像拼音的 z（“杂”）。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾAmtsī* / אַמְצִי）和动词 *ʾāmats* 有关，强壮，站得住。
+（*ʾAmtsī* / אַמְצִי）（阿姆齐¯）和动词 *ʾāmats* 有关，强壮，站得住。
 
-## 一位 kohén 的家族里
+## 一位 kohén（科亥恩）的家族里
 
-[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] 是 **kohănīm** 中的一位，他们在圣所里供职。他住在 [[Yerushalayim|Yəřūshālayim]]，同族的有 242 个男人（*尼希米记* 11:13）。*尼希米记*写了他的六位祖先，ʾAmtsī 是第三位（*尼希米记* 11:12）。*历代志*介绍同一个 [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]]，却跳过了好几个名字：从 [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]] 直接到了 [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（*历代志上* 9:12）。ʾAmtsī 就是被漏掉的一个。
+[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]]（亚˘达¯雅¯°）是 **kohănīm**（科哈˘尼¯姆）中的一位，他们在圣所里供职。他住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），同族的有 242 个男人（*尼希米记* 11:13）。*尼希米记*写了他的六位祖先，ʾAmtsī（阿姆齐¯）是第三位（*尼希米记* 11:12）。*历代志*介绍同一个 [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]]（亚˘达¯雅¯°），却跳过了好几个名字：从 [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]]（耶啰海¯姆）直接到了 [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（帕什户¯尔；*历代志上* 9:12）。ʾAmtsī（阿姆齐¯）就是被漏掉的一个。
 
 ## 另见
 
-家人：父亲 [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh]]。
+家人：父亲 [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh]]（泽桦尔雅¯°）。
 
-儿子：[[Pelalyah|Pəlalyāh]]。
+儿子：[[Pelalyah|Pəlalyāh]]（珀拉勒雅¯°）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʾAmtsi-fils-de-Bani|ʾAmtsī，Bānī 的儿子]]
+- [[ʾAmtsi-fils-de-Bani|ʾAmtsī（阿姆齐¯），Bānī（巴¯尼¯）的儿子]]
 
 ## 我们从哪里知道
 

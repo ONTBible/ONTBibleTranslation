@@ -1,4 +1,4 @@
-# Shāmèd
+# Shāmèd（シャーメㇳ゙）
 
 ## 発音
 
@@ -7,21 +7,21 @@
 - *sh*：「シャ」の最初の音です。
 - *d*：語の終わりでも聞こえます。「ド」のように母音をつけず、*d*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shāmèd* / שָׁמֶד)。この名の意味は分かっていません。
+(*Shāmèd* / שָׁמֶד)（シャーメㇳ゙）。この名の意味は分かっていません。
 
 ## 平野の二つの町
 
-Shāmèdは、[[Binyamin|Binyāmin]]族の[[ʾElpaʿal|ʾÈlpaʿal]]の息子です。一覧は、一つの文のあいだだけ、彼のところで立ち止まります。「[[ʾOno|ʾŌnō]]*と、[[Lod]]とその村々を建てたのは彼である*」（*歴代誌上* 8:12）。
+Shāmèd（シャーメㇳ゙）は、[[Binyamin|Binyāmin]]（ビンヤーミン）族の[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）の息子です。一覧は、一つの文のあいだだけ、彼のところで立ち止まります。「[[ʾOno|ʾŌnō]]（オーノー）*と、[[Lod]]（ロ゚ㇳ゙）とその村々を建てたのは彼である*」（*歴代誌上* 8:12）。
 
-==この二つの町は、長く残ります。==[[Bavel|Bāvèl]]から帰った後、[[Lod]]、[[Ḥadid|Ḥādīd]]、[[ʾOno|ʾŌnō]]の人々が合わせて数えられ、721人です（*ネヘミヤ記* 7:37）。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の敵が、害を加えようとして会う場所に決めたのも、[[ʾOno|ʾŌnō]]の平野です（*ネヘミヤ記* 6:2）。
+==この二つの町は、長く残ります。==[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後、[[Lod]]（ロ゚ㇳ゙）、[[Ḥadid|Ḥādīd]]（ʿハーディーㇳ゙）、[[ʾOno|ʾŌnō]]（オーノー）の人々が合わせて数えられ、721人です（*ネヘミヤ記* 7:37）。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の敵が、害を加えようとして会う場所に決めたのも、[[ʾOno|ʾŌnō]]（オーノー）の平野です（*ネヘミヤ記* 6:2）。
 
 ## あわせて読む
 
-家：父[[ʾElpaʿal|ʾÈlpaʿal]]。
+家：父[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]、[[Mishʿam|Mishʿām]]、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]、[[Ḥizqi|Ḥizqī]]、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]、[[Yishmeray|Yishməřay]]、[[Yizliʾah|Yizlīʾāh]]、[[Yovav-fils-d-ʾElpaʿal|Yōvāv]]。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（ʿエーヴェㇽ）、[[Mishʿam|Mishʿām]]（ミㇱʿアーㇺ）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（シェマʿァ）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥizqi|Ḥizqī]]（ʿヒㇲ゙ʿキー）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yishmeray|Yishməřay]]（イィㇱメ˘ラィ）、[[Yizliʾah|Yizlīʾāh]]（イィㇲ゙リ゚ーアー）、[[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（ヨーヴァーヴ）。
 
 ## どうして分かるのか
 

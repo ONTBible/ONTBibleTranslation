@@ -1,4 +1,4 @@
-# Mattanyāhū、Hémānの息子
+# Mattanyāhū（マッタンヤーフー）、Hémān（ヘーマーン）の息子
 
 ## 発音
 
@@ -9,25 +9,25 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mattanyāhū* / מַתַּנְיָהוּ)は「Yāhūの贈り物」という意味です。*Yāhū*は**YHWH**の短い形です。
+(*Mattanyāhū* / מַתַּנְיָהוּ)（マッタンヤーフー）は「Yāhūの贈り物」という意味です。*Yāhū*は**YHWH**の短い形です。
 
 ## 二番目の息子、九番目の組
 
-[[Heman-le-chanteur|Hémān]]には十四人の息子がいて、本文は、彼らを与えたのは神だと言います（*歴代誌上* 25:5）。そのうちの一人は、まさに「贈り物」という名です。二番目のMattanyāhūです。彼のいる十二人の歌い手は、九番目の組です（*歴代誌上* 25:16）。ずっと後、[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]の一族の別の[[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]]が、**YHWH**の家を整え直すのを手伝います（*歴代誌下* 29:13）。
+[[Heman-le-chanteur|Hémān]]（ヘーマーン）には十四人の息子がいて、本文は、彼らを与えたのは神だと言います（*歴代誌上* 25:5）。そのうちの一人は、まさに「贈り物」という名です。二番目のMattanyāhū（マッタンヤーフー）です。彼のいる十二人の歌い手は、九番目の組です（*歴代誌上* 25:16）。ずっと後、[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の一族の別の[[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]]（マッタンヤーフー）が、**YHWH**の家を整え直すのを手伝います（*歴代誌下* 29:13）。
 
 ## あわせて読む
 
-家：父[[Heman-le-chanteur|Hémān]]。
+家：父[[Heman-le-chanteur|Hémān]]（ヘーマーン）。
 
-兄弟：[[Buqqiyyahu|Buqqiyyāhū]]、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]、[[Yerimot-fils-de-Heman|Yəřīmōth]]、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]、[[Ḥanani-fils-de-Heman|Ḥănānī]]、[[ʾEliʾatah|ʾĔlīʾāthāh]]、[[Giddalti|Giddaltī]]、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]、[[Yoshbeqashah|Yoshbəqāshāh]]、[[Malloti|Mallōthī]]、[[Hotir|Hōthīř]]、ほか。
+兄弟：[[Buqqiyyahu|Buqqiyyāhū]]（ブッʿキッヤーフー）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]（シェ˘ヴゥーエーㇽ゚）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（ʿハ˘ナーニー）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（エ˘リ゚ーアーサ゚ー）、[[Giddalti|Giddaltī]]（ギッダㇽ゚ティー）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（ロマㇺティー・ʿエゼㇽ）、[[Yoshbeqashah|Yoshbəqāshāh]]（ヨㇱベ˘ʿカーシャー）、[[Malloti|Mallōthī]]（マッロ゚ース゚ィー）、[[Hotir|Hōthīř]]（ホース゚ィーㇽ）、ほか。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū、ʾĀsāfの子孫]]
+- [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū（マッタンヤーフー）、ʾĀsāf（アーサーㇷ）の子孫]]
 
 ## どうして分かるのか
 

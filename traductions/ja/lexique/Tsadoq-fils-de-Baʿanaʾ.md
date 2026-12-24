@@ -1,4 +1,4 @@
-# Tsādōq、Baʿănāʾの息子
+# Tsādōq（ツァードーʿㇰ）、Baʿănāʾ（バʿア˘ナーʾ）の息子
 
 ## 発音
 
@@ -7,31 +7,31 @@
 - *ts*：「ツ」の最初の音。一息で出します。
 - *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Tsādōq* / צָדוֹק)は「正しい」、まっすぐな人、という意味です。
+(*Tsādōq* / צָדוֹק)（ツァードーʿㇰ）は「正しい」、まっすぐな人、という意味です。
 
-## Təqōaʿの人々の隣
+## Təqōaʿ（テ˘ʿコーァʿ）の人々の隣
 
-Tsādōqは、[[Meshullam-fils-de-Berekhyah|Məshullām]]に続いて、城壁の一区間を直します（*ネヘミヤ記* 3:4）。反対側の隣は、小さな町[[Teqoaʿ|Təqōaʿ]]の人々です。その長たちは、首を垂れて働くことを拒みました（*ネヘミヤ記* 3:5）。Tsādōqのほうは、自分の分を果たしました。
+Tsādōq（ツァードーʿㇰ）は、[[Meshullam-fils-de-Berekhyah|Məshullām]]（メ˘シュッラ゚ーㇺ）に続いて、城壁の一区間を直します（*ネヘミヤ記* 3:4）。反対側の隣は、小さな町[[Teqoaʿ|Təqōaʿ]]（テ˘ʿコーァʿ）の人々です。その長たちは、首を垂れて働くことを拒みました（*ネヘミヤ記* 3:5）。Tsādōq（ツァードーʿㇰ）のほうは、自分の分を果たしました。
 
-のちに、ある[[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]]が、[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]]という人のすぐ後で、民の誓約に名を連ねます（*ネヘミヤ記* 10:22 (10:21)）。これは[[Meshullam-fils-de-Berekhyah|Məshullām]]の祖父の名でもあります。同じ隣どうしの家族なのでしょうか。それは知りようがありません。
+のちに、ある[[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]]（ツァードーʿㇰ）が、[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]]（メ˘シェーザヴエーㇽ゚）という人のすぐ後で、民の誓約に名を連ねます（*ネヘミヤ記* 10:22 (10:21)）。これは[[Meshullam-fils-de-Berekhyah|Məshullām]]（メ˘シュッラ゚ーㇺ）の祖父の名でもあります。同じ隣どうしの家族なのでしょうか。それは知りようがありません。
 
 ## あわせて読む
 
-家：父[[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]]。
+家：父[[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]]（バʿア˘ナーʾ）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq、Nəḥèmyāhの時代の民の長]]
-- [[Tsadoq-fils-d-Azor|Tsādōq、Azōrの息子]]
-- [[Tsadoq-fils-de-ʾImmer|Tsādōq、ʾImméřの息子]]
-- [[Tsadoq-le-kohen-de-Dawid|Tsādōq、Dāwidのkohén]]
-- [[Tsadoq-le-scribe|Tsādōq、書記]]
-- [[Tsadoq-pere-de-Shallum|Tsādōq、Shallūmの父]]
-- [[Tsadoq-pere-de-Yerushaʾ|Tsādōq、Yəřūshāʾの父]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq（ツァードーʿㇰ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Tsadoq-fils-d-Azor|Tsādōq（ツァードーʿㇰ）、Azōr（アゾーㇽ′）の息子]]
+- [[Tsadoq-fils-de-ʾImmer|Tsādōq（ツァードーʿㇰ）、ʾImméř（イㇺメーㇽ）の息子]]
+- [[Tsadoq-le-kohen-de-Dawid|Tsādōq（ツァードーʿㇰ）、Dāwid（ダーウィㇳ゙）のkohén（コヘーン）]]
+- [[Tsadoq-le-scribe|Tsādōq（ツァードーʿㇰ）、書記]]
+- [[Tsadoq-pere-de-Shallum|Tsādōq（ツァードーʿㇰ）、Shallūm（シャッル゚ーㇺ）の父]]
+- [[Tsadoq-pere-de-Yerushaʾ|Tsādōq（ツァードーʿㇰ）、Yəřūshāʾ（イェ˘ルーシャーʾ）の父]]
 
 ## どうして分かるのか
 

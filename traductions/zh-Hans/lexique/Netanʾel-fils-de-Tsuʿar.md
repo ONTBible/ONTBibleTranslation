@@ -1,4 +1,4 @@
-# Nəthanʾél，Tsūʿāř 的儿子
+# Nəthanʾél（讷撒恩埃勒），Tsūʿāř（楚¯亚¯尔）的儿子
 
 ## 读音
 
@@ -9,40 +9,40 @@
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Nəthanʾél* / נְתַנְאֵל）。这个名字的意思是“**ʾÉl** 给了”。它来自动词 *nāthan*，给。
+（*Nəthanʾél* / נְתַנְאֵל）（讷撒恩埃勒）。这个名字的意思是“**ʾÉl**（埃勒）给了”。它来自动词 *nāthan*，给。
 
 ## 第二天
 
-[[Mosheh|Moshèh]] 把油倒在祭坛上。一连十二天，每天有一个首领到那里献上礼物。[[Yehudah|Yəhūdāh]] 支派的 [[Naḥshon|Naḥshōn]] 第一个来。第二天来的是 Nəthanʾél，他代表 [[Yissakhar|Yissākhāř]]（*民数记* 7:18）。
+[[Mosheh|Moshèh]]（摩榭°）把油倒在祭坛上。一连十二天，每天有一个首领到那里献上礼物。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派的 [[Naḥshon|Naḥshōn]]（纳合硕¯恩）第一个来。第二天来的是 Nəthanʾél（讷撒恩埃勒），他代表 [[Yissakhar|Yissākhāř]]（易斯萨¯桦¯尔；*民数记* 7:18）。
 
 他带来一个银盘和一个银杯，都盛满调了油的细面，还有一个装满乳香的小金杯。他也牵来了牲畜。另外十一个人带来的东西完全一样，文本每一次都把清单重抄一遍。
 
 ## 最先动身的人
 
-在这以前，Nəthanʾél 已经帮助 [[Mosheh|Moshèh]] 数点自己支派的男人：一共 54400 人（*民数记* 1:29）。在营地里，他们把帐篷支在东边，靠着 [[Yehudah|Yəhūdāh]]（*民数记* 2:5）。
+在这以前，Nəthanʾél（讷撒恩埃勒）已经帮助 [[Mosheh|Moshèh]]（摩榭°）数点自己支派的男人：一共 54400 人（*民数记* 1:29）。在营地里，他们把帐篷支在东边，靠着 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°；*民数记* 2:5）。
 
-这一边总是最先出发。云彩升起，百姓离开 [[Sinai|Sīnay]] 荒漠的时候，Nəthanʾél 就走在前头，紧跟在 [[Yehudah|Yəhūdāh]] 的人后面（*民数记* 10:15）。
+这一边总是最先出发。云彩升起，百姓离开 [[Sinai|Sīnay]]（西¯纳伊）荒漠的时候，Nəthanʾél（讷撒恩埃勒）就走在前头，紧跟在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的人后面（*民数记* 10:15）。
 
 ## 另见
 
-家人：父亲 [[Tsuʿar|Tsūʿāř]]。
+家人：父亲 [[Tsuʿar|Tsūʿāř]]（楚¯亚¯尔）。
 
 ## 同名的人
 
 另有十个人也叫这个名字。
 
-- [[Netanʾel-de-Kana-en-Galil|Gālīl 的 Kana 的 Nəthanʾél]]
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|第二个 Yədaʿyāh 家族的 Nəthanʾél]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél，Yəhōshāfāt 时期的首领]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél，Yishay 的儿子]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél，ʿOvéd ʾĔdōm 的儿子]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél，Kōnanyāhū 的兄弟]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél，Pashḥūř 家族的 kohén]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél，吹号的 kohén]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél，城墙庆典上的乐手]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél，文士 Shəmaʿyāh 的父亲]]
+- [[Netanʾel-de-Kana-en-Galil|Gālīl（加¯利¯勒）的 Kana（卡纳）的 Nəthanʾél（讷撒恩埃勒）]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|第二个 Yədaʿyāh（耶达鄂雅¯°）家族的 Nəthanʾél（讷撒恩埃勒）]]
+- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél（讷撒恩埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的首领]]
+- [[Netanʾel-fils-de-Yishay|Nəthanʾél（讷撒恩埃勒），Yishay（易沙伊）的儿子]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél（讷撒恩埃勒），ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）的儿子]]
+- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél（讷撒恩埃勒），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél（讷撒恩埃勒），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
+- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél（讷撒恩埃勒），吹号的 kohén（科亥恩）]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél（讷撒恩埃勒），城墙庆典上的乐手]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél（讷撒恩埃勒），文士 Shəmaʿyāh（舍玛鄂雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Shəvūʾél，Géřəshom 的儿子
+# Shəvūʾél（舍武¯埃勒），Géřəshom（盖叻硕姆）的儿子
 
 ## 读音
 
@@ -10,31 +10,31 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shəvūʾél* / שְׁבוּאֵל）：不清楚这个名字是什么意思。它的结尾是 **ʾÉl**，上帝的一个名字。它也写作 Shūvāʾél（*历代志上* 24:20）。
+（*Shəvūʾél* / שְׁבוּאֵל）（舍武¯埃勒）：不清楚这个名字是什么意思。它的结尾是 **ʾÉl**（埃勒），上帝的一个名字。它也写作 Shūvāʾél（舒¯瓦¯埃勒；*历代志上* 24:20）。
 
-## Moshèh 的家
+## Moshèh（摩榭°）的家
 
-[[Mosheh|Moshèh]] 有两个儿子，[[Gereshom-fils-de-Mosheh|Géřəshom]] 和 [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]。他哥哥 [[ʾAharon|ʾAhăřon]] 的儿子们是 **kohănīm**：他们在祭坛前供职。[[Mosheh|Moshèh]] 的儿子们不是。他们和其他 [[Lewi|Ləwiyyim]] 算在一起（*历代志上* 23:14）。[[Gereshom-fils-de-Mosheh|Géřəshom]] 的子孙里，Shəvūʾél 是“*首领*”（*历代志上* 23:16）。
+[[Mosheh|Moshèh]]（摩榭°）有两个儿子，[[Gereshom-fils-de-Mosheh|Géřəshom]]（盖叻硕姆）和 [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）。他哥哥 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的儿子们是 **kohănīm**（科哈˘尼¯姆）：他们在祭坛前供职。[[Mosheh|Moshèh]]（摩榭°）的儿子们不是。他们和其他 [[Lewi|Ləwiyyim]]（乐威伊易姆）算在一起（*历代志上* 23:14）。[[Gereshom-fils-de-Mosheh|Géřəshom]]（盖叻硕姆）的子孙里，Shəvūʾél（舍武¯埃勒）是“*首领*”（*历代志上* 23:16）。
 
 ## 掌管宝库
 
-[[Dawid|Dāwid]] 派人看守 **YHWH** 殿的宝库，还有献给他的一切。Shəvūʾél 的职位在看守的人之上（*历代志上* 26:24）。这一节提到他的来历：“[[Gereshom-fils-de-Mosheh|Géřəshom]] *的儿子，[[Mosheh|Moshèh]] 的儿子*”。
+[[Dawid|Dāwid]]（达¯威德）派人看守 **YHWH** 殿的宝库，还有献给他的一切。Shəvūʾél（舍武¯埃勒）的职位在看守的人之上（*历代志上* 26:24）。这一节提到他的来历：“[[Gereshom-fils-de-Mosheh|Géřəshom]]（盖叻硕姆）*的儿子，[[Mosheh|Moshèh]]（摩榭°）的儿子*”。
 
-可是 [[Mosheh|Moshèh]] 和 [[Dawid|Dāwid]] 相隔好几百年。“儿子”在这里可能是“后代”的意思。也可能这是整个家族的名字。文本没有说明。
+可是 [[Mosheh|Moshèh]]（摩榭°）和 [[Dawid|Dāwid]]（达¯威德）相隔好几百年。“儿子”在这里可能是“后代”的意思。也可能这是整个家族的名字。文本没有说明。
 
 ## 另见
 
-家人：父亲 [[Gereshom-fils-de-Mosheh|Géřəshom]]。
+家人：父亲 [[Gereshom-fils-de-Mosheh|Géřəshom]]（盖叻硕姆）。
 
-儿子：[[Yeḥdeyahu-fils-de-Shevuʾel|Yèḥdəyāhū]]。
+儿子：[[Yeḥdeyahu-fils-de-Shevuʾel|Yèḥdəyāhū]]（业合得雅¯胡¯）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Shevuʾel-fils-de-Heman|Shəvūʾél，Hémān 的儿子]]
+- [[Shevuʾel-fils-de-Heman|Shəvūʾél（舍武¯埃勒），Hémān（亥玛¯恩）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Shallūm、Tsādōqの息子
+# Shallūm（シャッル゚ーㇺ）、Tsādōq（ツァードーʿㇰ）の息子
 
 ## 発音
 
@@ -9,46 +9,46 @@
 - *m*：はっきり聞こえます。「ウ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *ll*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shallūm* / שַׁלּוּם)。この名は「報い」、つまり人がしたことに対して返すもの、という意味かもしれません。
+(*Shallūm* / שַׁלּוּם)（シャッル゚ーㇺ）。この名は「報い」、つまり人がしたことに対して返すもの、という意味かもしれません。
 
 ## 書を見つける人の父
 
-Shallūmは、[[Yehudah|Yəhūdāh]]の最後の王たちの時代の、**kohănīm**の一族の人です。父は[[Tsadoq-pere-de-Shallum|Tsādōq]]、息子は[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]です（*歴代誌上* 5:38-39 (6:12-13)）。
+Shallūm（シャッル゚ーㇺ）は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の最後の王たちの時代の、**kohănīm**（コハ˘ニーㇺ）の一族の人です。父は[[Tsadoq-pere-de-Shallum|Tsādōq]]（ツァードーʿㇰ）、息子は[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]（ʿヒㇽ゚ʿキッヤーフー）です（*歴代誌上* 5:38-39 (6:12-13)）。
 
-==この息子が、神殿で、忘れられていた書を見つける大**kohén**です。==**YHWH**の*tōřāh*、その教えの書です（*歴代誌下* 34:14）。Shallūm自身については、本文は何のふるまいも伝えていません。
+==この息子が、神殿で、忘れられていた書を見つける大**kohén**（コヘーン）です。==**YHWH**の*tōřāh*（トーラー）、その教えの書です（*歴代誌下* 34:14）。Shallūm（シャッル゚ーㇺ）自身については、本文は何のふるまいも伝えていません。
 
-## ShallūmかMəshullāmか
+## Shallūm（シャッル゚ーㇺ）かMəshullām（メ˘シュッラ゚ーㇺ）か
 
-[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]の父の名を挙げる一覧が、ほかに二つあります。そこでは、彼はMəshullāmと呼ばれています。「[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]*、Məshullāmの子、[[Tsadoq-pere-de-Shallum|Tsādōq]]の子*」（*歴代誌上* 9:11、*ネヘミヤ記* 11:11）。ヘブライ語では、二つの名は*sh-l-m*の三文字を共に持っています。おそらく同じ人でしょう。
+[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]（ʿヒㇽ゚ʿキッヤーフー）の父の名を挙げる一覧が、ほかに二つあります。そこでは、彼はMəshullām（メ˘シュッラ゚ーㇺ）と呼ばれています。「[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]（ʿヒㇽ゚ʿキッヤー）*、Məshullām（メ˘シュッラ゚ーㇺ）の子、[[Tsadoq-pere-de-Shallum|Tsādōq]]（ツァードーʿㇰ）の子*」（*歴代誌上* 9:11、*ネヘミヤ記* 11:11）。ヘブライ語では、二つの名は*sh-l-m*の三文字を共に持っています。おそらく同じ人でしょう。
 
-## ʿÈzřāʾまで
+## ʿÈzřāʾ（ʿエㇲ゙ラーʾ）まで
 
-一族は捕囚を越えて続きます。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]が[[Bavel|Bāvèl]]から着くと、その先祖たちが紹介されます。さかのぼって四番目がShallūmです（*エズラ記* 7:2）。
+一族は捕囚を越えて続きます。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）が[[Bavel|Bāvèl]]（バーヴェㇽ゚）から着くと、その先祖たちが紹介されます。さかのぼって四番目がShallūm（シャッル゚ーㇺ）です（*エズラ記* 7:2）。
 
 ## あわせて読む
 
-家：父[[Tsadoq-pere-de-Shallum|Tsādōq]]。
+家：父[[Tsadoq-pere-de-Shallum|Tsādōq]]（ツァードーʿㇰ）。
 
-息子：[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]。
+息子：[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]（ʿヒㇽ゚ʿキッヤーフー）。
 
 ## 同じ名の人
 
 ほかに12人がこの名を持っています。
 
-- [[Shallum-fils-de-Shaʾul|Shallum、Shāʾūlの息子]]
-- [[Shallum-fils-de-Tiqwah|Shallum、Tiqwāhの息子]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum、Yiřməyāhūのおじ]]
-- [[Shallum-portier-marie-à-une-etrangere|Shallum、よその国の女性をめとった門番]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum、Maʿăséyāhūの父]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum、Yəḥizqiyyāhūの父]]
-- [[Shallum-de-la-seconde-famille-de-Bani|Shallūm、Bānīの第二の一族の人]]
-- [[Shallum-fils-de-Halloḥesh|Shallūm、Hallōḥéshの息子]]
-- [[Shallum-fils-de-Qoreʾ|Shallūm、Qōřéʾの息子]]
-- [[Shallum-fils-de-Sismay|Shallūm、Sismayの息子]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm、Yoʾshiyyāhūの息子]]
-- [[Shallum-fils-de-Yavesh|Shallūm、Yāvéshの息子]]
+- [[Shallum-fils-de-Shaʾul|Shallum（シャッル゚ㇺ）、Shāʾūl（シャーウーㇽ゚）の息子]]
+- [[Shallum-fils-de-Tiqwah|Shallum（シャッル゚ㇺ）、Tiqwāh（ティʿㇰワー）の息子]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum（シャッル゚ㇺ）、Yiřməyāhū（イィㇽメ˘ヤーフー）のおじ]]
+- [[Shallum-portier-marie-à-une-etrangere|Shallum（シャッル゚ㇺ）、よその国の女性をめとった門番]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum（シャッル゚ㇺ）、Maʿăséyāhū（マʿア˘セーヤーフー）の父]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（シャッル゚ㇺ）、Yəḥizqiyyāhū（イェ˘ʿヒㇲ゙ʿキッヤーフー）の父]]
+- [[Shallum-de-la-seconde-famille-de-Bani|Shallūm（シャッル゚ーㇺ）、Bānī（バーニー）の第二の一族の人]]
+- [[Shallum-fils-de-Halloḥesh|Shallūm（シャッル゚ーㇺ）、Hallōḥésh（ハッロ゚ーʿヘーㇱ）の息子]]
+- [[Shallum-fils-de-Qoreʾ|Shallūm（シャッル゚ーㇺ）、Qōřéʾ（ʿコーレーʾ）の息子]]
+- [[Shallum-fils-de-Sismay|Shallūm（シャッル゚ーㇺ）、Sismay（スィㇲマィ）の息子]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（シャッル゚ーㇺ）、Yoʾshiyyāhū（ヨʾシッヤーフー）の息子]]
+- [[Shallum-fils-de-Yavesh|Shallūm（シャッル゚ーㇺ）、Yāvésh（ヤーヴェーㇱ）の息子]]
 
 ## どうして分かるのか
 

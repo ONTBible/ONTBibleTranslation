@@ -1,4 +1,4 @@
-# Bèřèkhyāh、Məshézavʾélの息子
+# Bèřèkhyāh（ベレッㇸヤー）、Məshézavʾél（メ˘シェーザヴエーㇽ゚）の息子
 
 ## 発音
 
@@ -8,31 +8,31 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה)は「Yāhは祝福する」という意味です。Yāhは**YHWH**の短い形です。
+(*Bèřèkhyāh* / בֶּרֶכְיָה)（ベレッㇸヤー）は「Yāhは祝福する」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 三度挙げられ、いつも息子のために
 
-Bèřèkhyāhの名は、息子[[Meshullam-fils-de-Berekhyah|Məshullām]]の名のそばにしか読まれません。[[Meshullam-fils-de-Berekhyah|Məshullām]]が魚の門の近くで[[Yerushalayim|Yəřūshālayim]]の城壁を直すとき、彼は「[[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]]*の子Bèřèkhyāhの子*」です（*ネヘミヤ記* 3:4）。自分の部屋の前で、別の部分を直すときも、やはり「*Bèřèkhyāhの子*」です（*ネヘミヤ記* 3:30）。
+Bèřèkhyāh（ベレッㇸヤー）の名は、息子[[Meshullam-fils-de-Berekhyah|Məshullām]]（メ˘シュッラ゚ーㇺ）の名のそばにしか読まれません。[[Meshullam-fils-de-Berekhyah|Məshullām]]（メ˘シュッラ゚ーㇺ）が魚の門の近くで[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を直すとき、彼は「[[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]]（メ˘シェーザヴエーㇽ゚）*の子Bèřèkhyāh（ベレッㇸヤー）の子*」です（*ネヘミヤ記* 3:4）。自分の部屋の前で、別の部分を直すときも、やはり「*Bèřèkhyāh（ベレッㇸヤー）の子*」です（*ネヘミヤ記* 3:30）。
 
 ## 敵の家に嫁いだ孫娘
 
-三度目は、結婚の話です。[[Meshullam-fils-de-Berekhyah|Məshullām]]の娘は、[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]の息子[[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]]と結婚しました（*ネヘミヤ記* 6:18）。ところが[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]は、工事をやめさせようとしている人です。つまりBèřèkhyāhの孫娘は、自分の父が城壁の上で敵に回している男の家族の中で暮らしているのです。そのときBèřèkhyāhがまだ生きていたのかどうか、書は語っていません。
+三度目は、結婚の話です。[[Meshullam-fils-de-Berekhyah|Məshullām]]（メ˘シュッラ゚ーㇺ）の娘は、[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（トーヴィッヤー）の息子[[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]]（イェ˘ホーʿハーナーン）と結婚しました（*ネヘミヤ記* 6:18）。ところが[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（トーヴィッヤー）は、工事をやめさせようとしている人です。つまりBèřèkhyāh（ベレッㇸヤー）の孫娘は、自分の父が城壁の上で敵に回している男の家族の中で暮らしているのです。そのときBèřèkhyāh（ベレッㇸヤー）がまだ生きていたのかどうか、書は語っていません。
 
 ## あわせて読む
 
-家：父[[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]]。
+家：父[[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]]（メ˘シェーザヴエーㇽ゚）。
 
-息子：[[Meshullam-fils-de-Berekhyah|Məshullām]]。
+息子：[[Meshullam-fils-de-Berekhyah|Məshullām]]（メ˘シュッラ゚ーㇺ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh、ʾĀsāʾの息子]]
-- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh、Zəřubbāvèlの息子]]
-- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh、ʿIddōʾの息子]]
+- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh（ベレッㇸヤー）、ʾĀsāʾ（アーサーʾ）の息子]]
+- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh（ベレッㇸヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
+- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh（ベレッㇸヤー）、ʿIddōʾ（ʿイッドーʾ）の息子]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Tōviyyāh、ʿAmmonī
+# Tōviyyāh（トーヴィッヤー）、ʿAmmonī（ʿアㇺモニー）
 
 ## 発音
 
@@ -8,38 +8,38 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Tōviyyāh* / טוֹבִיָּה)は「Yāhはわたしの良いもの」という意味です。**tōv**、良い、という語が聞こえます。Yāhは**YHWH**の短い形です。==[[Yerushalayim|Yəřūshālayim]]に敵対するこの人は、つまり、自分の名の中に**YHWH**の名を持っているのです。==
+(*Tōviyyāh* / טוֹבִיָּה)（トーヴィッヤー）は「Yāhはわたしの良いもの」という意味です。**tōv**（トーヴ）、良い、という語が聞こえます。Yāhは**YHWH**の短い形です。==[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に敵対するこの人は、つまり、自分の名の中に**YHWH**の名を持っているのです。==
 
 ## 城壁の上の狐
 
-Tōviyyāhは、[[Yarden|Yařdén]]の東の隣の民、[[ʿAmmon|ʿAmmōn]]の人です。この書は彼を「*しもべ*」とも呼びますが、誰のしもべなのかは説明していません（*ネヘミヤ記* 2:10）。城壁を立て直そうとする[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]が来たことを、彼は[[Sanvallat]]とともに、苦々しく思っています。
+Tōviyyāh（トーヴィッヤー）は、[[Yarden|Yařdén]]（ヤㇽデーン）の東の隣の民、[[ʿAmmon|ʿAmmōn]]（ʿアㇺモーン）の人です。この書は彼を「*しもべ*」とも呼びますが、誰のしもべなのかは説明していません（*ネヘミヤ記* 2:10）。城壁を立て直そうとする[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）が来たことを、彼は[[Sanvallat]]（サンヴァッラ゚ㇳ）とともに、苦々しく思っています。
 
 工事が進むと、彼は冗談を言います。「*やつらの建てているものなど、狐が一匹登っただけで、石の壁に穴があく*」（*ネヘミヤ記* 3:35 (4:3)）。やがて壁の破れ目がふさがり、彼はもう笑いません。町を襲おうとする人々に加わります（*ネヘミヤ記* 4:1-2 (4:7-8)）。
 
 ## 町の中の友人たち
 
-Tōviyyāhには、ほかの敵にはない強みがあります。有力な人々と親戚なのです。彼は、[[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]の息子[[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]]の娘婿です。息子の[[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]]は、[[Meshullam-fils-de-Berekhyah|Məshullām]]の娘を妻にしました。[[Meshullam-fils-de-Berekhyah|Məshullām]]自身は、城壁の工事で働いている人です（*ネヘミヤ記* 3:4と6:18）。
+Tōviyyāh（トーヴィッヤー）には、ほかの敵にはない強みがあります。有力な人々と親戚なのです。彼は、[[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]（アーラʿㇵ）の息子[[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]]（シェ˘ッハンヤー）の娘婿です。息子の[[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]]（イェ˘ホーʿハーナーン）は、[[Meshullam-fils-de-Berekhyah|Məshullām]]（メ˘シュッラ゚ーㇺ）の娘を妻にしました。[[Meshullam-fils-de-Berekhyah|Məshullām]]（メ˘シュッラ゚ーㇺ）自身は、城壁の工事で働いている人です（*ネヘミヤ記* 3:4と6:18）。
 
-[[Yehudah|Yəhūdāh]]の多くの人が、誓いによって彼と結ばれています。国のおもだった人々は彼に手紙を書き、彼も返事を出します。人々は[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の前で彼の良い行いをほめ、それから、[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の言ったことをTōviyyāhに伝えます。彼のほうは、[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]をおびえさせる手紙を送ります（*ネヘミヤ記* 6:17-19）。人に金を払い、神殿に隠れるよう[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]に勧めさせたこともあります（*ネヘミヤ記* 6:12）。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]は屈しません。Tōviyyāhのしたことを覚えていてくださいと、自分の神に願います（*ネヘミヤ記* 6:14）。
+[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の多くの人が、誓いによって彼と結ばれています。国のおもだった人々は彼に手紙を書き、彼も返事を出します。人々は[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の前で彼の良い行いをほめ、それから、[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の言ったことをTōviyyāh（トーヴィッヤー）に伝えます。彼のほうは、[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）をおびえさせる手紙を送ります（*ネヘミヤ記* 6:17-19）。人に金を払い、神殿に隠れるよう[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）に勧めさせたこともあります（*ネヘミヤ記* 6:12）。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）は屈しません。Tōviyyāh（トーヴィッヤー）のしたことを覚えていてくださいと、自分の神に願います（*ネヘミヤ記* 6:14）。
 
 ## 外に投げ出された家具
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]は、しばらく**mèlèkh**、王のもとへ戻ります。その留守のあいだに、Tōviyyāhと親しい**kohén**の[[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv]]が、神殿の庭にある大きな部屋を彼に与えます。それまでそこには、捧げ物や香、神殿のしもべたちの取り分の麦とぶどう酒と油がしまわれていました（*ネヘミヤ記* 13:4-5）。
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）は、しばらく**mèlèkh**（メレ゚ッㇸ）、王のもとへ戻ります。その留守のあいだに、Tōviyyāh（トーヴィッヤー）と親しい**kohén**（コヘーン）の[[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）が、神殿の庭にある大きな部屋を彼に与えます。それまでそこには、捧げ物や香、神殿のしもべたちの取り分の麦とぶどう酒と油がしまわれていました（*ネヘミヤ記* 13:4-5）。
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]が戻って来て、それに気づきます。彼はこう語ります。「*わたしはTōviyyāhの家の家具を、みな部屋の外へ投げ出した*」（*ネヘミヤ記* 13:8）。部屋を清めさせ、神殿の道具と捧げ物と香をそこに戻します。聖書はこのあと、もうTōviyyāhのことを語りません。
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）が戻って来て、それに気づきます。彼はこう語ります。「*わたしはTōviyyāh（トーヴィッヤー）の家の家具を、みな部屋の外へ投げ出した*」（*ネヘミヤ記* 13:8）。部屋を清めさせ、神殿の道具と捧げ物と香をそこに戻します。聖書はこのあと、もうTōviyyāh（トーヴィッヤー）のことを語りません。
 
 ## あわせて読む
 
-息子：[[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]]。
+息子：[[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]]（イェ˘ホーʿハーナーン）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh、出どころの確かでない一族の先祖]]
-- [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh、ḤèldayとともにBāvèlから来た人]]
+- [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh（トーヴィッヤー）、出どころの確かでない一族の先祖]]
+- [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh（トーヴィッヤー）、Ḥèlday（ʿヘㇽ゚ダィ）とともにBāvèl（バーヴェㇽ゚）から来た人]]
 
 ## どうして分かるのか
 

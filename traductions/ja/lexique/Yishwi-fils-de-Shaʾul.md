@@ -1,4 +1,4 @@
-# Yishwī、Shāʾūlの息子
+# Yishwī（イィㇱウィー）、Shāʾūl（シャーウーㇽ゚）の息子
 
 ## 発音
 
@@ -7,29 +7,29 @@
 - *sh*：「シャ」の最初の音です。
 - *w*：「ワ」の最初の音。唇をしっかり丸めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yishwī* / יִשְׁוִי)。「等しい」という意味の動詞から来た名かもしれません。
+(*Yishwī* / יִשְׁוִי)（イィㇱウィー）。「等しい」という意味の動詞から来た名かもしれません。
 
 ## たった一度、挙げられた名
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]]が**mèlèkh**になると、物語は彼の家族を紹介します。息子が三人、[[Yehonatan|Yōnāthān]]、Yishwī、[[Malki-Shuaʿ|Malkī-Shūaʿ]]。娘が二人、[[Merav|Méřav]]と[[Mikhal|Mīkhal]]です（*サムエル記上* 14:49）。
+[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）が**mèlèkh**（メレ゚ッㇸ）になると、物語は彼の家族を紹介します。息子が三人、[[Yehonatan|Yōnāthān]]（ヨーナーサ゚ーン）、Yishwī（イィㇱウィー）、[[Malki-Shuaʿ|Malkī-Shūaʿ]]（マㇽ゚キー＝シューァʿ）。娘が二人、[[Merav|Méřav]]（メーラヴ）と[[Mikhal|Mīkhal]]（ミーッハㇽ゚）です（*サムエル記上* 14:49）。
 
 ## 消えていく名
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]]の三人の息子が、父とともに戦いで死にます。[[Yehonatan|Yōnāthān]]、[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]、[[Malki-Shuaʿ|Malkī-Shūaʿ]]です（*サムエル記上* 31:2）。Yishwīのいた所に、[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]が来ています。この家の大きな一覧にも、Yishwīはいません（*歴代誌上* 8:33）。
+[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）の三人の息子が、父とともに戦いで死にます。[[Yehonatan|Yōnāthān]]（ヨーナーサ゚ーン）、[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）、[[Malki-Shuaʿ|Malkī-Shūaʿ]]（マㇽ゚キー＝シューァʿ）です（*サムエル記上* 31:2）。Yishwī（イィㇱウィー）のいた所に、[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）が来ています。この家の大きな一覧にも、Yishwī（イィㇱウィー）はいません（*歴代誌上* 8:33）。
 
-[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]の別の名だと考える人もいれば、四人目の息子の名だと考える人もいます。==それを語っている箇所は、一つもありません。==
+[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）の別の名だと考える人もいれば、四人目の息子の名だと考える人もいます。==それを語っている箇所は、一つもありません。==
 
 ## あわせて読む
 
-家：父[[Shaʾul-fils-de-Qish|Shāʾūl]]。
+家：父[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Yishwi-fils-d-ʾAsher|Yishwī、ʾĀshéřの息子]]
+- [[Yishwi-fils-d-ʾAsher|Yishwī（イィㇱウィー）、ʾĀshéř（アーシェーㇽ）の息子]]
 
 ## どうして分かるのか
 

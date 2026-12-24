@@ -1,4 +1,4 @@
-# Shəmaʿyāh、Ḥashshūvの息子
+# Shəmaʿyāh（シェ˘マʿァヤー）、Ḥashshūv（ʿハッシューヴ）の息子
 
 ## 発音
 
@@ -9,44 +9,44 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəmaʿyāh* / שְׁמַעְיָה)は「Yāhは聞いた」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Shəmaʿyāh* / שְׁמַעְיָה)（シェ˘マʿァヤー）は「Yāhは聞いた」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 284人の最初の人
 
-[[Bavel|Bāvèl]]からの帰還の後、[[Yerushalayim|Yəřūshālayim]]には住む人が必要です。くじを引きます。十人に一人が、村を離れて町へ移ります（*ネヘミヤ記* 11:1）。聖所のまわりで仕える[[Lewi|Ləwiyyim]]は、町に284人います（*ネヘミヤ記* 11:18）。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）には住む人が必要です。くじを引きます。十人に一人が、村を離れて町へ移ります（*ネヘミヤ記* 11:1）。聖所のまわりで仕える[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）は、町に284人います（*ネヘミヤ記* 11:18）。
 
-住民の二つの一覧のどちらでも、この集まりの先頭に挙げられるのがShəmaʿyāhです（*歴代誌上* 9:14と*ネヘミヤ記* 11:15）。[[Merari|Məřāřī]]の枝の人です。一つ目の一覧では、二節先に、[[Galal-fils-de-Yedutun|Gālāl]]の息子である別の[[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]]が出てきます。
+住民の二つの一覧のどちらでも、この集まりの先頭に挙げられるのがShəmaʿyāh（シェ˘マʿァヤー）です（*歴代誌上* 9:14と*ネヘミヤ記* 11:15）。[[Merari|Məřāřī]]（メ˘ラーリー）の枝の人です。一つ目の一覧では、二節先に、[[Galal-fils-de-Yedutun|Gālāl]]（ガーラ゚ーㇽ゚）の息子である別の[[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]]（シェ˘マʿァヤー）が出てきます。
 
 ## あわせて読む
 
-家：父[[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]]。
+家：父[[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]]（ʿハッシューヴ）。
 
 ## 同じ名の人
 
 ほかに20人がこの名を持っています。
 
-- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh、ʾĂdonīqāmの一族の人]]
-- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh、Ḥāřimの第二の一族の人]]
-- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh、ʾĔlītsāfānの子らの長]]
-- [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh、Yədūthūnの子孫]]
-- [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh、ʾIddōのもとへ遣わされた人]]
-- [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh、Dəlāyāhの息子]]
-- [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh、Gālālの息子]]
-- [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh、Mattanyāhの息子]]
-- [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh、Yōʾélの息子]]
-- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh、ʿOvéd ʾĔdōmの息子]]
-- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh、東の門の番人]]
-- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh、Ḥāřimの一族のkohén]]
-- [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh、Bāvèlから帰ったkohén]]
-- [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh、Nèḥĕlāmī]]
-- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh、二十四の組を書きとめた書記]]
-- [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh、城壁の祝いの奏者]]
-- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh、Řəḥavʿāmの時代のnāvīʾ]]
-- [[Shemaʿyah-present-à-la-fête-du-mur|Shəmaʿyāh、城壁の祝いにいた人]]
-- [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh、Shimřīの父]]
-- [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh、Ḥattūshの父]]
+- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh（シェ˘マʿァヤー）、ʾĂdonīqām（ア˘ドニーʿカーㇺ）の一族の人]]
+- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh（シェ˘マʿァヤー）、Ḥāřim（ʿハーリㇺ）の第二の一族の人]]
+- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh（シェ˘マʿァヤー）、ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子らの長]]
+- [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh（シェ˘マʿァヤー）、Yədūthūn（イェ˘ドゥース゚ーン）の子孫]]
+- [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh（シェ˘マʿァヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh（シェ˘マʿァヤー）、Dəlāyāh（デ˘ラ゚ーヤー）の息子]]
+- [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh（シェ˘マʿァヤー）、Gālāl（ガーラ゚ーㇽ゚）の息子]]
+- [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh（シェ˘マʿァヤー）、Mattanyāh（マッタンヤー）の息子]]
+- [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh（シェ˘マʿァヤー）、Yōʾél（ヨーエーㇽ゚）の息子]]
+- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh（シェ˘マʿァヤー）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子]]
+- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh（シェ˘マʿァヤー）、東の門の番人]]
+- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh（シェ˘マʿァヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
+- [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh（シェ˘マʿァヤー）、Bāvèl（バーヴェㇽ゚）から帰ったkohén（コヘーン）]]
+- [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh（シェ˘マʿァヤー）、Nèḥĕlāmī（ネʿヘ˘ラ゚ーミー）]]
+- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh（シェ˘マʿァヤー）、二十四の組を書きとめた書記]]
+- [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh（シェ˘マʿァヤー）、城壁の祝いの奏者]]
+- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh（シェ˘マʿァヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の時代のnāvīʾ（ナーヴィーʾ）]]
+- [[Shemaʿyah-present-à-la-fête-du-mur|Shəmaʿyāh（シェ˘マʿァヤー）、城壁の祝いにいた人]]
+- [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh（シェ˘マʿァヤー）、Shimřī（シㇺリー）の父]]
+- [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh（シェ˘マʿァヤー）、Ḥattūsh（ʿハットゥーㇱ）の父]]
 
 ## どうして分かるのか
 

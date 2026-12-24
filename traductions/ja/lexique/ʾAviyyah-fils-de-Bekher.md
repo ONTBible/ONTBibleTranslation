@@ -1,4 +1,4 @@
-# ʾĂviyyāh、Bèkhèřの息子
+# ʾĂviyyāh（ア˘ヴィッヤー）、Bèkhèř（ベッヘㇽ）の息子
 
 ## 発音
 
@@ -9,32 +9,32 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂviyyāh* / אֲבִיָּה)。この名は「Yāhはわたしの父だ」という意味です。Yāhは**YHWH**の短い形です。
+(*ʾĂviyyāh* / אֲבִיָּה)（ア˘ヴィッヤー）。この名は「Yāhはわたしの父だ」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 九人のうちの七番目
 
-[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]の息子[[Bekher-fils-de-Binyamin|Bèkhèř]]には、この一覧では九人の息子がいます。ʾĂviyyāhはその七番目です（*歴代誌上* 7:8）。九人合わせて、20200人の戦う人の祖となりました（*歴代誌上* 7:9）。
+[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）の息子[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）には、この一覧では九人の息子がいます。ʾĂviyyāh（ア˘ヴィッヤー）はその七番目です（*歴代誌上* 7:8）。九人合わせて、20200人の戦う人の祖となりました（*歴代誌上* 7:9）。
 
-この名は、ずいぶん違う人たちにつけられました。[[ʾAviyyah-fils-de-Reḥavʿam|Yəhūdāhのmèlèkh]]、つまり王に、[[ʾAviyyah-fils-de-Shemuʾel|Shəmūʾélの息子]]に、そして[[ʾAviyyah-femme-de-Ḥetsron|一人の女]]に。
+この名は、ずいぶん違う人たちにつけられました。[[ʾAviyyah-fils-de-Reḥavʿam|Yəhūdāh（イェ˘フーダー）のmèlèkh（メレ゚ッㇸ）]]、つまり王に、[[ʾAviyyah-fils-de-Shemuʾel|Shəmūʾél（シェ˘ムーエーㇽ゚）の息子]]に、そして[[ʾAviyyah-femme-de-Ḥetsron|一人の女]]に。
 
 ## あわせて読む
 
-家：父[[Bekher-fils-de-Binyamin|Bèkhèř]]。
+家：父[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）。
 
-兄弟：[[Zemirah|Zəmīřāh]]、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]、[[ʿOmri-fils-de-Bekher|ʿOmřī]]、[[Yeremot-fils-de-Bekher|Yəřémōth]]、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]、[[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]。
+兄弟：[[Zemirah|Zəmīřāh]]（ゼ˘ミーラー）、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（ヨーʿアーㇱ）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（ʿオㇺリー）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）、[[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（ʿアーレ゚メㇲ゚）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh、Ḥètsřōnの妻]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh、Shəmūʾélの息子]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh、Yāřovʿāmの息子]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh、Řəḥavʿāmの息子]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh、第八の組のkohén]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh、Bāvèlから帰ったkohén]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh（ア˘ヴィッヤー）、Ḥètsřōn（ʿヘツローン）の妻]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh（ア˘ヴィッヤー）、Shəmūʾél（シェ˘ムーエーㇽ゚）の息子]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh（ア˘ヴィッヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh（ア˘ヴィッヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh（ア˘ヴィッヤー）、第八の組のkohén（コヘーン）]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh（ア˘ヴィッヤー）、Bāvèl（バーヴェㇽ゚）から帰ったkohén（コヘーン）]]
 
 ## どうして分かるのか
 

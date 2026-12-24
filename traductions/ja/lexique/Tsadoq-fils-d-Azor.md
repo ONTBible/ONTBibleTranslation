@@ -1,4 +1,4 @@
-# Tsādōq、Azōrの息子
+# Tsādōq（ツァードーʿㇰ）、Azōr（アゾーㇽ′）の息子
 
 ## 発音
 
@@ -7,33 +7,33 @@
 - *ts*：「ツ」の最初の音。一息で出します。
 - *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Tsādōq* / צָדוֹק | *Sadōk* / Σαδώκ)。ギリシア文字に移されたヘブライ語の名です。「正しい」、まっすぐな人、という意味です。
+(*Tsādōq* / צָדוֹק | *Sadōk* / Σαδώκ)（ツァードーʿㇰ）。ギリシア文字に移されたヘブライ語の名です。「正しい」、まっすぐな人、という意味です。
 
-## Dāwidの子孫の中の、kohénの名
+## Dāwid（ダーウィㇳ゙）の子孫の中の、kohén（コヘーン）の名
 
-いちばんよく知られた[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]は、[[Dawid|Dāwid]]の**kohén**で、聖所で仕えていました。この人は、その家族ではありません。*マタイ福音書*は、彼を[[Dawid|Dāwid]]自身の子孫に数えています。つまり[[Yehudah|Yəhūdāh]]の部族です。
+いちばんよく知られた[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の**kohén**（コヘーン）で、聖所で仕えていました。この人は、その家族ではありません。*マタイ福音書*は、彼を[[Dawid|Dāwid]]（ダーウィㇳ゙）自身の子孫に数えています。つまり[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族です。
 
-彼は[[Azor|Azōr]]の息子で、[[Akheim]]の父です（*マタイ福音書* 1:14）。本文は、彼についてほかに何も言っていません。
+彼は[[Azor|Azōr]]（アゾーㇽ′）の息子で、[[Akheim]]（アッヘイㇺ′）の父です（*マタイ福音書* 1:14）。本文は、彼についてほかに何も言っていません。
 
 ## あわせて読む
 
-家：父[[Azor|Azōr]]。
+家：父[[Azor|Azōr]]（アゾーㇽ′）。
 
-息子：[[Akheim]]。
+息子：[[Akheim]]（アッヘイㇺ′）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq、Nəḥèmyāhの時代の民の長]]
-- [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq、Baʿănāʾの息子]]
-- [[Tsadoq-fils-de-ʾImmer|Tsādōq、ʾImméřの息子]]
-- [[Tsadoq-le-kohen-de-Dawid|Tsādōq、Dāwidのkohén]]
-- [[Tsadoq-le-scribe|Tsādōq、書記]]
-- [[Tsadoq-pere-de-Shallum|Tsādōq、Shallūmの父]]
-- [[Tsadoq-pere-de-Yerushaʾ|Tsādōq、Yəřūshāʾの父]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq（ツァードーʿㇰ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq（ツァードーʿㇰ）、Baʿănāʾ（バʿア˘ナーʾ）の息子]]
+- [[Tsadoq-fils-de-ʾImmer|Tsādōq（ツァードーʿㇰ）、ʾImméř（イㇺメーㇽ）の息子]]
+- [[Tsadoq-le-kohen-de-Dawid|Tsādōq（ツァードーʿㇰ）、Dāwid（ダーウィㇳ゙）のkohén（コヘーン）]]
+- [[Tsadoq-le-scribe|Tsādōq（ツァードーʿㇰ）、書記]]
+- [[Tsadoq-pere-de-Shallum|Tsādōq（ツァードーʿㇰ）、Shallūm（シャッル゚ーㇺ）の父]]
+- [[Tsadoq-pere-de-Yerushaʾ|Tsādōq（ツァードーʿㇰ）、Yəřūshāʾ（イェ˘ルーシャーʾ）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Yəhūdāh、城壁の祝いの奏者
+# Yəhūdāh（イェ˘フーダー）、城壁の祝いの奏者
 
 ## 発音
 
@@ -8,35 +8,35 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəhūdāh* / יְהוּדָה)。[[Leʾah|Léʾāh]]は息子にこの名をつけるとき、「たたえる」という動詞に結びつけます。「*今度こそ、わたしは**YHWH**をたたえよう*」（*創世記* 29:35）。
+(*Yəhūdāh* / יְהוּדָה)（イェ˘フーダー）。[[Leʾah|Léʾāh]]（レ゚ーアー）は息子にこの名をつけるとき、「たたえる」という動詞に結びつけます。「*今度こそ、わたしは**YHWH**をたたえよう*」（*創世記* 29:35）。
 
 ## 歌うための名
 
-Yəhūdāhという名には、「ほめたたえる」「感謝する」という動詞が響いています。同じ語根から*tōdāh*、感謝、が出ていて、本文は祭りの二つの歌の列をこの語で呼びます（*ネヘミヤ記* 12:31）。Yəhūdāhは一つ目の列で、ほかの七人の楽人とともに奏でます（*ネヘミヤ記* 12:36）。同じ行列の少し前を、[[Yehudah-dans-le-premier-cortege-du-mur|別のYəhūdāh]]が歩いています（*ネヘミヤ記* 12:34）。
+Yəhūdāh（イェ˘フーダー）という名には、「ほめたたえる」「感謝する」という動詞が響いています。同じ語根から*tōdāh*、感謝、が出ていて、本文は祭りの二つの歌の列をこの語で呼びます（*ネヘミヤ記* 12:31）。Yəhūdāh（イェ˘フーダー）は一つ目の列で、ほかの七人の楽人とともに奏でます（*ネヘミヤ記* 12:36）。同じ行列の少し前を、[[Yehudah-dans-le-premier-cortege-du-mur|別のYəhūdāh（イェ˘フーダー）]]が歩いています（*ネヘミヤ記* 12:34）。
 
 ## あわせて読む
 
-家：父[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]。
+家：父[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（ヨーナーサ゚ーン）。
 
-兄弟：[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]、[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]]、[[Milalay|Milălay]]、[[Gilalay|Gilălay]]、[[Maʿay|Māʿay]]、[[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]]、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]。
+兄弟：[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）、[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]]（ʿア˘ザㇽエーㇽ゚）、[[Milalay|Milălay]]（ミラ゚˘ラ゚ィ）、[[Gilalay|Gilălay]]（ギラ゚˘ラ゚ィ）、[[Maʿay|Māʿay]]（マーʿアィ）、[[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]（ʿハ˘ナーニー）。
 
 ## 同じ名の人
 
 ほかに11人がこの名を持っています。
 
-- [[Yehudah-de-Galil|GālīlのYəhūdāh]]
-- [[Yehudah-de-la-rue-Droite|「まっすぐ」という通りのYəhūdāh]]
-- [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]
-- [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh、よその国の女性をめとったLéwī]]
-- [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh、城壁の最初の行列にいた人]]
-- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh、Yaʿăqovの息子]]
-- [[Yehudah-fils-de-Yosef|Yəhūdāh、Yōséfの息子]]
-- [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh、Yéshūaʿの兄弟]]
-- [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh、Yaʿăqovの息子であるshālīaḥ]]
-- [[Yehudah-second-sur-la-ville|Yəhūdāh、町の第二の長]]
-- [[Yehudah-surnomme-Barsabbas|Yəhūdāh、またの名はBarsabbas]]
+- [[Yehudah-de-Galil|Gālīl（ガーリ゚ーㇽ゚）のYəhūdāh（イェ˘フーダー）]]
+- [[Yehudah-de-la-rue-Droite|「まっすぐ」という通りのYəhūdāh（イェ˘フーダー）]]
+- [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]（イェ˘フーダー・イーㇱ＝ʿケ˘リッヨーㇲ゚）
+- [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh（イェ˘フーダー）、よその国の女性をめとったLéwī（レ゚ーウィー）]]
+- [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh（イェ˘フーダー）、城壁の最初の行列にいた人]]
+- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh（イェ˘フーダー）、Yaʿăqov（ヤʿア˘ʿコヴ）の息子]]
+- [[Yehudah-fils-de-Yosef|Yəhūdāh（イェ˘フーダー）、Yōséf（ヨーセーㇷ）の息子]]
+- [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh（イェ˘フーダー）、Yéshūaʿ（イェーシューァʿ）の兄弟]]
+- [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh（イェ˘フーダー）、Yaʿăqov（ヤʿア˘ʿコヴ）の息子であるshālīaḥ（シャーリ゚ーァʿㇵ）]]
+- [[Yehudah-second-sur-la-ville|Yəhūdāh（イェ˘フーダー）、町の第二の長]]
+- [[Yehudah-surnomme-Barsabbas|Yəhūdāh（イェ˘フーダー）、またの名はBarsabbas（バㇽサッバㇲ′）]]
 
 ## どうして分かるのか
 

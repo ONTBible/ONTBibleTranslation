@@ -1,4 +1,4 @@
-# Pèlèt、ʿAzmāwèthの息子
+# Pèlèt（ペレ゚ㇳ）、ʿAzmāwèth（ʿアㇲ゙マーウェㇲ゚）の息子
 
 ## 発音
 
@@ -6,29 +6,29 @@
 
 - *t*：語の終わりでも聞こえます。「ト」のように母音をつけず、*t*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pèlèt* / פֶּלֶט)は、「逃れる」「無事である」という意味の動詞から来ています。
+(*Pèlèt* / פֶּלֶט)（ペレ゚ㇳ）は、「逃れる」「無事である」という意味の動詞から来ています。
 
-## Tsīqəlagに似合う名
+## Tsīqəlag（ツィーʿケ˘ラ゚ㇰ゙）に似合う名
 
-[[Tsiqlag|Tsīqəlag]]では、[[Dawid|Dāwid]]自身が、逃れて来た人です。[[Shaʾul-fils-de-Qish|Shāʾūl]]は、隠れ場から隠れ場へと彼を追いました。Pèlètが、兄弟の[[Yeziʾel|Yəzīʾél]]とともに彼を訪ねて来るのは、この町です（*歴代誌上* 12:3）。
+[[Tsiqlag|Tsīqəlag]]（ツィーʿケ˘ラ゚ㇰ゙）では、[[Dawid|Dāwid]]（ダーウィㇳ゙）自身が、逃れて来た人です。[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）は、隠れ場から隠れ場へと彼を追いました。Pèlèt（ペレ゚ㇳ）が、兄弟の[[Yeziʾel|Yəzīʾél]]（イェ˘ズィーエーㇽ゚）とともに彼を訪ねて来るのは、この町です（*歴代誌上* 12:3）。
 
-二人は弓を射る者で、[[Binyamin|Binyāmin]]の部族の人です。[[ʿAzmawet-pere-de-Yeziʾel|父]]の名には「死」という語が入っています。息子の名は、そこから生きて逃れることを語っています。
+二人は弓を射る者で、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の人です。[[ʿAzmawet-pere-de-Yeziʾel|父]]の名には「死」という語が入っています。息子の名は、そこから生きて逃れることを語っています。
 
 ## あわせて読む
 
-家：父[[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth]]。
+家：父[[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth]]（ʿアㇲ゙マーウェㇲ゚）。
 
-兄弟：[[Yeziʾel|Yəzīʾél]]。
+兄弟：[[Yeziʾel|Yəzīʾél]]（イェ˘ズィーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Pelet-fils-de-Yohday|Pèlèt、Yohdayの息子]]
-- [[Pelet-fils-de-Yonatan|Pèlèth、Yōnāthānの息子]]
-- [[Pelet-pere-de-ʾOn|Pèlèth、ʾŌnの父]]
+- [[Pelet-fils-de-Yohday|Pèlèt（ペレ゚ㇳ）、Yohday（ヨㇹダィ）の息子]]
+- [[Pelet-fils-de-Yonatan|Pèlèth（ペレ゚ㇲ゚）、Yōnāthān（ヨーナーサ゚ーン）の息子]]
+- [[Pelet-pere-de-ʾOn|Pèlèth（ペレ゚ㇲ゚）、ʾŌn（オーン）の父]]
 
 ## どうして分かるのか
 

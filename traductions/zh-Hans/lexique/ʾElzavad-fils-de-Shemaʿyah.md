@@ -1,4 +1,4 @@
-# ʾÈlzāvād，Shəmaʿyāh 的儿子
+# ʾÈlzāvād（艾勒扎¯瓦¯德），Shəmaʿyāh（舍玛鄂雅¯°）的儿子
 
 ## 读音
 
@@ -8,25 +8,25 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *d*：要发出来，在词尾也一样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾÈlzāvād* / אֶלְזָבָד）的意思是“上帝送了礼物”。
+（*ʾÈlzāvād* / אֶלְזָבָד）（艾勒扎¯瓦¯德）的意思是“上帝送了礼物”。
 
 ## 和叔叔几乎同名
 
-ʾÈlzāvād 是 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] 的儿子里第四个写到的（*历代志上* 26:7）。他的叔叔叫 [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]，“**YHWH** 送了礼物”。动词是同一个，换的是上帝的名字：侄子用的是 **ʾÉl**，叔叔用的是 **YHWH** 的一个形式。两人都是 **YHWH** 家的守门人。圣经里还有一个 [[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād]]，是来投奔 [[Dawid|Dāwid]] 的战士（*历代志上* 12:13 (12:12)）。
+ʾÈlzāvād（艾勒扎¯瓦¯德）是 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）的儿子里第四个写到的（*历代志上* 26:7）。他的叔叔叫 [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（耶荷¯扎¯瓦¯德），“**YHWH** 送了礼物”。动词是同一个，换的是上帝的名字：侄子用的是 **ʾÉl**（埃勒），叔叔用的是 **YHWH** 的一个形式。两人都是 **YHWH** 家的守门人。圣经里还有一个 [[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād]]（艾勒扎¯瓦¯德），是来投奔 [[Dawid|Dāwid]]（达¯威德）的战士（*历代志上* 12:13 (12:12)）。
 
 ## 另见
 
-家人：父亲 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]。
+家人：父亲 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）。
 
-兄弟：[[ʿOtni|ʿOthnī]]、[[Refaʾel|Řəfāʾél]]、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]、[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] 和 [[Semakhyahu|Səmakhyāhū]]。
+兄弟：[[ʿOtni|ʿOthnī]]（俄思尼¯）、[[Refaʾel|Řəfāʾél]]（叻法¯埃勒）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（俄¯韦德）、[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（艾˘利¯胡¯）和 [[Semakhyahu|Səmakhyāhū]]（瑟玛赫雅¯胡¯）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād，Gād 的第九位首领]]
+- [[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād（艾勒扎¯瓦¯德），Gād（加¯德）的第九位首领]]
 
 ## 我们从哪里知道
 

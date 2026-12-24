@@ -1,4 +1,4 @@
-# ʿĂzařʾél、城壁の祝いの奏者
+# ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）、城壁の祝いの奏者
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařʾél* / עֲזַרְאֵל)は「**ʾÉl**は助けた」という意味です。**ʾÉl**は神の名の一つです。
+(*ʿĂzařʾél* / עֲזַרְאֵל)（ʿア˘ザㇽエーㇽ゚）は「**ʾÉl**（エーㇽ゚）は助けた」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
-## Dāwidの楽器
+## Dāwid（ダーウィㇳ゙）の楽器
 
-ʿĂzařʾélは、[[Yerushalayim|Yəřūshālayim]]の城壁を祝う日に、最初の行列で楽器を奏でる八人の一人です。彼らは「[[Dawid|Dāwid]]*の歌の楽器で*」奏でます（*ネヘミヤ記* 12:36）。[[Dawid|Dāwid]]が死んで、もう五百年以上たっています。おそらく、彼の楽器と同じような楽器、ということでしょう。祝いの初めには、シンバル、竪琴、琴の名が挙がっています（*ネヘミヤ記* 12:27）。
+ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を祝う日に、最初の行列で楽器を奏でる八人の一人です。彼らは「[[Dawid|Dāwid]]（ダーウィㇳ゙）*の歌の楽器で*」奏でます（*ネヘミヤ記* 12:36）。[[Dawid|Dāwid]]（ダーウィㇳ゙）が死んで、もう五百年以上たっています。おそらく、彼の楽器と同じような楽器、ということでしょう。祝いの初めには、シンバル、竪琴、琴の名が挙がっています（*ネヘミヤ記* 12:27）。
 
 ## あわせて読む
 
-家：父[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]。
+家：父[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（ヨーナーサ゚ーン）。
 
-兄弟：[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]、[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]、[[Milalay|Milălay]]、[[Gilalay|Gilălay]]、[[Maʿay|Māʿay]]、[[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]]、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]。
+兄弟：[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）、[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[Milalay|Milălay]]（ミラ゚˘ラ゚ィ）、[[Gilalay|Gilălay]]（ギラ゚˘ラ゚ィ）、[[Maʿay|Māʿay]]（マーʿアィ）、[[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（イェ˘フーダー）、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]（ʿハ˘ナーニー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[ʿAzarʾel-de-la-seconde-famille-de-Bani|ʿĂzařʾél、Bānīの第二の一族の人]]
-- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél、Tsīqəlagに来たQořḥī]]
-- [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél、Yəřoḥāmの息子]]
+- [[ʿAzarʾel-de-la-seconde-famille-de-Bani|ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）、Bānī（バーニー）の第二の一族の人]]
+- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）、Tsīqəlag（ツィーʿケ˘ラ゚ㇰ゙）に来たQořḥī（ʿコㇽʿヒー）]]
+- [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
 
 ## どうして分かるのか
 

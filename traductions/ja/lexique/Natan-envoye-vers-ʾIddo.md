@@ -1,4 +1,4 @@
-# Nāthān、ʾIddōのもとへ遣わされた人
+# Nāthān（ナーサ゚ーン）、ʾIddō（イッドー）のもとへ遣わされた人
 
 ## 発音
 
@@ -7,25 +7,25 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Nāthān* / נָתָן)は、「彼は与えた」という意味です。
+(*Nāthān* / נָתָן)（ナーサ゚ーン）は、「彼は与えた」という意味です。
 
 ## 足りない人々を呼びに行く
 
-[[ʾAhawaʾ|ʾAhăwāʾ]]川のほとりで、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]は、旅の一行に[[Lewi|Léwī]]の人が一人もいないことに気づきます。[[Yerushalayim|Yəřūshālayim]]の聖所に仕えるには、[[Lewi|Léwī]]の人がいなければなりません。彼は十一人の使いを選びます。Nāthānは七番目で、[[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān]]という人と[[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]]の間にいます（*エズラ記* 8:16）。
+[[ʾAhawaʾ|ʾAhăwāʾ]]（アハ˘ワーʾ）川のほとりで、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）は、旅の一行に[[Lewi|Léwī]]（レ゚ーウィー）の人が一人もいないことに気づきます。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の聖所に仕えるには、[[Lewi|Léwī]]（レ゚ーウィー）の人がいなければなりません。彼は十一人の使いを選びます。Nāthān（ナーサ゚ーン）は七番目で、[[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān]]（エㇽ゚ナーサ゚ーン）という人と[[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]]（ゼ˘ッハㇽヤー）の間にいます（*エズラ記* 8:16）。
 
-聖書でいちばんよく知られた[[Natan-le-naviʾ|Nāthān]]は、彼よりずっと前に生きた人です。[[Dawid|Dāwid]]に語った**nāvīʾ**です。
+聖書でいちばんよく知られた[[Natan-le-naviʾ|Nāthān]]（ナーサ゚ーン）は、彼よりずっと前に生きた人です。[[Dawid|Dāwid]]（ダーウィㇳ゙）に語った**nāvīʾ**（ナーヴィーʾ）です。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Natan-de-Tsovah|TsovāhのNāthān]]
-- [[Natan-de-la-seconde-famille-de-Bani|Nāthān、Bānīの第二の一族の人]]
-- [[Natan-fils-d-ʿAttay|Nāthān、ʿAttayの息子]]
-- [[Natan-fils-de-Dawid|Nāthān、Dāwidの息子]]
-- [[Natan-le-naviʾ|Nāthān、nāvīʾ]]
+- [[Natan-de-Tsovah|Tsovāh（ツォヴァー）のNāthān（ナーサ゚ーン）]]
+- [[Natan-de-la-seconde-famille-de-Bani|Nāthān（ナーサ゚ーン）、Bānī（バーニー）の第二の一族の人]]
+- [[Natan-fils-d-ʿAttay|Nāthān（ナーサ゚ーン）、ʿAttay（ʿアッタィ）の息子]]
+- [[Natan-fils-de-Dawid|Nāthān（ナーサ゚ーン）、Dāwid（ダーウィㇳ゙）の息子]]
+- [[Natan-le-naviʾ|Nāthān（ナーサ゚ーン）、nāvīʾ（ナーヴィーʾ）]]
 
 ## どうして分かるのか
 

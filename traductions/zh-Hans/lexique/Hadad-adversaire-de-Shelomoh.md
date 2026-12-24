@@ -1,4 +1,4 @@
-# Hădad，Shəlomoh 的对手
+# Hădad（哈˘达德），Shəlomoh（舍罗摩°）的对手
 
 ## 读音
 
@@ -7,36 +7,36 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *d*：要发出来，在词尾也一样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Hădad* / הֲדַד）。我们不知道这个名字是什么意思。[[ʾAram|ʾĂřām]] 人敬拜的一个神也叫这个名字，[[ʾEdom|ʾĔdōm]] 从前的两位 **məlākhīm** 也叫这个名字。
+（*Hădad* / הֲדַד）（哈˘达德）。我们不知道这个名字是什么意思。[[ʾAram|ʾĂřām]]（阿˘喇¯姆）人敬拜的一个神也叫这个名字，[[ʾEdom|ʾĔdōm]]（艾˘多¯姆）从前的两位 **məlākhīm**（默拉¯辉¯姆）也叫这个名字。
 
 ## 逃出来的孩子
 
-Hădad 出自 [[ʾEdom|ʾĔdōm]] 的王室。[[Dawid|Dāwid]] 的军队打进他的国家时，他还是个小男孩。军队的统领 [[Yoʾav|Yōʾāv]] 在那里留了六个月，派人把男人都杀掉（*列王纪上* 11:16）。
+Hădad（哈˘达德）出自 [[ʾEdom|ʾĔdōm]]（艾˘多¯姆）的王室。[[Dawid|Dāwid]]（达¯威德）的军队打进他的国家时，他还是个小男孩。军队的统领 [[Yoʾav|Yōʾāv]]（约¯阿¯弗）在那里留了六个月，派人把男人都杀掉（*列王纪上* 11:16）。
 
-他父亲的几个仆人带着他逃走。他们经过 [[Midyan|Midyān]]，又经过 [[Paʾran|Pāʾřān]]，到了 [[Mitsrayim|Mitsřayim]]。[[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] 给这孩子房子、粮食和一块地。
+他父亲的几个仆人带着他逃走。他们经过 [[Midyan|Midyān]]（米德雅¯恩），又经过 [[Paʾran|Pāʾřān]]（帕¯′喇¯恩），到了 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）。[[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]（帕尔俄°）给这孩子房子、粮食和一块地。
 
 ## “让我走吧”
 
-Hădad 在那里长大。[[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] 非常喜欢他，把自己妻子 [[Taḥpenes|Taḥpənés]] 的姐妹给他作 **ʾishshāh**（*列王纪上* 11:19）。
+Hădad（哈˘达德）在那里长大。[[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]（帕尔俄°）非常喜欢他，把自己妻子 [[Taḥpenes|Taḥpənés]]（塔合珀内斯）的姐妹给他作 **ʾishshāh**（以什沙¯°；*列王纪上* 11:19）。
 
-有一天，他听说 [[Dawid|Dāwid]] 死了，[[Yoʾav|Yōʾāv]] 也死了。他请求回去。[[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] 很奇怪：“*你在我这里缺什么呢？*”“*什么也不缺，可是让我走吧*”（*列王纪上* 11:22）。
+有一天，他听说 [[Dawid|Dāwid]]（达¯威德）死了，[[Yoʾav|Yōʾāv]]（约¯阿¯弗）也死了。他请求回去。[[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]（帕尔俄°）很奇怪：“*你在我这里缺什么呢？*”“*什么也不缺，可是让我走吧*”（*列王纪上* 11:22）。
 
-## 与 Shəlomoh 为敌
+## 与 Shəlomoh（舍罗摩°）为敌
 
-故事说，是 **YHWH** 使一个对头“*起来*”攻击 [[Shelomoh|Shəlomoh]]：[[ʾEdom|ʾĂdomī]] 人 Hădad（*列王纪上* 11:14）。对头，希伯来文叫 *sātān*。文本说到他做的坏事，却没有细讲（*列王纪上* 11:25）。
+故事说，是 **YHWH** 使一个对头“*起来*”攻击 [[Shelomoh|Shəlomoh]]（舍罗摩°）：[[ʾEdom|ʾĂdomī]]（阿˘多米¯）人 Hădad（哈˘达德；*列王纪上* 11:14）。对头，希伯来文叫 *sātān*。文本说到他做的坏事，却没有细讲（*列王纪上* 11:25）。
 
 ## 另见
 
-儿子：[[Genuvat|Gənuvath]]。
+儿子：[[Genuvat|Gənuvath]]（葛努瓦思）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Hadad-fils-de-Bedad|Hădad，Bədad 的儿子]]
-- [[Hadad-mari-de-Mehetavʾel|Hădad，Məhétavʾél 的丈夫]]
+- [[Hadad-fils-de-Bedad|Hădad（哈˘达德），Bədad（伯达德）的儿子]]
+- [[Hadad-mari-de-Mehetavʾel|Hădad（哈˘达德），Məhétavʾél（默亥塔弗埃勒）的丈夫]]
 
 ## 我们从哪里知道
 

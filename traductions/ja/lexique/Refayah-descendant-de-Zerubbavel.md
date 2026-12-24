@@ -1,4 +1,4 @@
-# Řəfāyāh、Zəřubbāvèlの子孫
+# Řəfāyāh（レ˘ファーヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *ře*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Řəfāyāh* / רְפָיָה)。この名は「Yāhは癒やした」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Řəfāyāh* / רְפָיָה)（レ˘ファーヤー）。この名は「Yāhは癒やした」という意味です。*Yāh*は**YHWH**の短い形です。
 
-## 「*Řəfāyāhの息子たち*」
+## 「*Řəfāyāh（レ˘ファーヤー）の息子たち*」
 
-[[Bavel|Bāvèl]]からの帰還の後の、[[Dawid|Dāwid]]の家の一覧で、Řəfāyāhは四つの家族の並びの先頭に立ちます。彼の家族、それから[[ʾArnan|ʾAřnān]]、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]の家族です（*歴代誌上* 3:21）。彼の息子たちのことが告げられますが、その名は書かれていません。彼は、節の初めに名の挙がる[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]の息子なのでしょうか、それともいとこなのでしょうか。文は、どちらの読み方も残しています。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後の、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の一覧で、Řəfāyāh（レ˘ファーヤー）は四つの家族の並びの先頭に立ちます。彼の家族、それから[[ʾArnan|ʾAřnān]]（アㇽナーン）、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（シェ˘ッハンヤー）の家族です（*歴代誌上* 3:21）。彼の息子たちのことが告げられますが、その名は書かれていません。彼は、節の初めに名の挙がる[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）の息子なのでしょうか、それともいとこなのでしょうか。文は、どちらの読み方も残しています。
 
 ## あわせて読む
 
-家：父[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]。
+家：父[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）。
 
-兄弟：[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]、[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]、[[ʾArnan|ʾAřnān]]、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]。
+兄弟：[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]（ペ˘ラ゚ㇳヤー）、[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]（イェ˘シャʿァヤー）、[[ʾArnan|ʾAřnān]]（アㇽナーン）、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（シェ˘ッハンヤー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Refayah-fils-de-Tolaʿ|Řəfāyāh、Tōlāʿの息子]]
-- [[Refayah-fils-de-Yishʿi|Řəfāyāh、Yishʿīの息子]]
-- [[Refayah-fils-de-Ḥur|Řəfāyāh、Ḥūřの息子]]
+- [[Refayah-fils-de-Tolaʿ|Řəfāyāh（レ˘ファーヤー）、Tōlāʿ（トーラ゚ーʿァ）の息子]]
+- [[Refayah-fils-de-Yishʿi|Řəfāyāh（レ˘ファーヤー）、Yishʿī（イィㇱʿイー）の息子]]
+- [[Refayah-fils-de-Ḥur|Řəfāyāh（レ˘ファーヤー）、Ḥūř（ʿフーㇽ）の息子]]
 
 ## どうして分かるのか
 

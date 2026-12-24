@@ -1,4 +1,4 @@
-# Yōséf，又叫 Barsabbas
+# Yōséf（约¯塞夫），又叫 Barsabbas（巴洱萨卜巴斯）
 
 ## 读音
 
@@ -6,29 +6,29 @@
 
 - *s*：像“三”(sān)的 s，夹在两个元音之间也一样。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yōséf* / יוֹסֵף | [[Iosekh|Iōsēf]] / Ἰωσήφ）。希腊文写的是一个希伯来名字，“他添加”。这个人另外还有两个名字：阿拉米语的 Barsabbas，和 Ioustos，来自拉丁语 *Justus*，“正直的人”。
+（*Yōséf* / יוֹסֵף | [[Iosekh|Iōsēf]] / Ἰωσήφ）（约¯塞夫）。希腊文写的是一个希伯来名字，“他添加”。这个人另外还有两个名字：阿拉米语的 Barsabbas（巴洱萨卜巴斯），和 Ioustos（怡梧斯托斯），来自拉丁语 *Justus*，“正直的人”。
 
 ## 没有抽中的那一个
 
-十二人里少了一个，因为 [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]] 人 [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] 死了。[[Kefaʾ|Kéfāʾ]] 提议补上一个。这个人必须从 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] 的 **təvīlāh**，就是浸在水里，一直到最后那天，都跟着 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]。
+十二人里少了一个，因为 [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]（怡斯卡喱欧¯泰¯斯）人 [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]（耶胡¯达¯°）死了。[[Kefaʾ|Kéfāʾ]]（凯法¯′）提议补上一个。这个人必须从 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的 **təvīlāh**（忒维¯拉¯°），就是浸在水里，一直到最后那天，都跟着 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。
 
-合适的有两个人：Yōséf 和 [[Mattityah-choisi-par-le-sort|Mattithyāh]]（*使徒行传* 1:23）。大家祷告，然后抽签。抽中的是另一个。这样说来，Yōséf 从头到尾什么都看见了。可是在这一天以前，在这一天以后，没有一卷书说到他。
+合适的有两个人：Yōséf（约¯塞夫）和 [[Mattityah-choisi-par-le-sort|Mattithyāh]]（玛特提思雅¯°；*使徒行传* 1:23）。大家祷告，然后抽签。抽中的是另一个。这样说来，Yōséf（约¯塞夫）从头到尾什么都看见了。可是在这一天以前，在这一天以后，没有一卷书说到他。
 
 ## 同名的人
 
 另有九个人也叫这个名字。
 
-- [[Yosef-de-Harimataia|Harimathaia 的 Yōséf]]
-- [[Yosef-de-la-famille-de-Shevanyah|Shəvanyāh 家族的 Yōséf]]
-- [[Yosef-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Yōséf]]
-- [[Yosef-fils-d-ʾAsaf|Yōséf，ʾĀsāf 的儿子]]
-- [[Yosef-fils-de-Ionan|Yōséf，Iōnan 的儿子]]
-- [[Yosef-fils-de-Mattityah|Yōséf，Mattithyāh 的儿子]]
-- [[Yosef-fils-de-Yaʿaqov|Yōséf，Yaʿăqov 的儿子]]
-- [[Yosef-pere-de-Yigʾal|Yōséf，Yigʾāl 的父亲]]
-- [[Yosef-epoux-de-Miryam|Yōséf，Miřyām 的丈夫]]
+- [[Yosef-de-Harimataia|Harimathaia（哈喱玛撒怡娅）的 Yōséf（约¯塞夫）]]
+- [[Yosef-de-la-famille-de-Shevanyah|Shəvanyāh（舍瓦恩雅¯°）家族的 Yōséf（约¯塞夫）]]
+- [[Yosef-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Yōséf（约¯塞夫）]]
+- [[Yosef-fils-d-ʾAsaf|Yōséf（约¯塞夫），ʾĀsāf（阿¯萨¯夫）的儿子]]
+- [[Yosef-fils-de-Ionan|Yōséf（约¯塞夫），Iōnan（怡欧¯纳恩）的儿子]]
+- [[Yosef-fils-de-Mattityah|Yōséf（约¯塞夫），Mattithyāh（玛特提思雅¯°）的儿子]]
+- [[Yosef-fils-de-Yaʿaqov|Yōséf（约¯塞夫），Yaʿăqov（雅亚˘廓弗）的儿子]]
+- [[Yosef-pere-de-Yigʾal|Yōséf（约¯塞夫），Yigʾāl（易格阿¯勒）的父亲]]
+- [[Yosef-epoux-de-Miryam|Yōséf（约¯塞夫），Miřyām（米尔雅¯姆）的丈夫]]
 
 ## 我们从哪里知道
 

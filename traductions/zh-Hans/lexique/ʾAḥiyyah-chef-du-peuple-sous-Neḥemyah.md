@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh，Nəḥèmyāh 时期的百姓首领
+# ʾĂḥiyyāh（阿˘希伊雅¯°），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领
 
 ## 读音
 
@@ -9,13 +9,13 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂḥiyyāh* / אֲחִיָּה）的意思是“Yāh 的兄弟”。Yāh 是 **YHWH** 的简短形式。
+（*ʾĂḥiyyāh* / אֲחִיָּה）（阿˘希伊雅¯°）的意思是“Yāh 的兄弟”。Yāh 是 **YHWH** 的简短形式。
 
 ## 名单里唯一的“和”
 
-百姓的四十四位首领一个接一个，名字之间没有任何别的字。==只有一次，希伯来文写了“和”：“*和 ʾĂḥiyyāh*”==（*尼希米记* 10:27 (10:26)）。他是第三十九个，排在 [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān]] 前面。
+百姓的四十四位首领一个接一个，名字之间没有任何别的字。==只有一次，希伯来文写了“和”：“*和 ʾĂḥiyyāh*（阿˘希伊雅¯°）”==（*尼希米记* 10:27 (10:26)）。他是第三十九个，排在 [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān]]（海¯纳¯恩）前面。
 
 这个小小的字，文本没有解释。也许它引出最后一组人。也许是抄写的人没有留意，随手加上的。至于这个人本身，圣经没有再说什么。
 
@@ -23,14 +23,14 @@
 
 另有八个人也叫这个名字。
 
-- [[ʾAḥiyyah|Shiloh 的 ʾĂḥiyyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh，ʾÉhūd 的儿子]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh，ʾĂḥitūv 的儿子]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh，Yəřaḥməʾél 的儿子]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh，看守宝库的人]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh，Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh，Baʿshāʾ 的父亲]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh，Shəlomoh 的文士]]
+- [[ʾAḥiyyah|Shiloh（席罗°）的 ʾĂḥiyyāh（阿˘希伊雅¯°）]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh（阿˘希伊雅¯°），ʾÉhūd（埃胡¯德）的儿子]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh（阿˘希伊雅¯°），ʾĂḥitūv（阿˘希图¯弗）的儿子]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh（阿˘希伊雅¯°），Yəřaḥməʾél（耶喇合默埃勒）的儿子]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh（阿˘希伊雅¯°），看守宝库的人]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh（阿˘希伊雅¯°），Pəlonī（珀罗尼¯）]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh（阿˘希伊雅¯°），Baʿshāʾ（巴鄂沙¯′）的父亲]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh（阿˘希伊雅¯°），Shəlomoh（舍罗摩°）的文士]]
 
 ## 我们从哪里知道
 

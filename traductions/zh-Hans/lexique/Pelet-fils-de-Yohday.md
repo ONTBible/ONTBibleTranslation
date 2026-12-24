@@ -1,4 +1,4 @@
-# Pèlèt，Yohday 的儿子
+# Pèlèt（派列特），Yohday（约贺达伊）的儿子
 
 ## 读音
 
@@ -6,29 +6,29 @@
 
 - *t*：要发出来，在词尾也一样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Pèlèt* / פֶּלֶט）。这个名字来自一个动词，意思是“逃脱”，或“把人带到安全的地方”。
+（*Pèlèt* / פֶּלֶט）（派列特）。这个名字来自一个动词，意思是“逃脱”，或“把人带到安全的地方”。
 
 ## 第四个儿子
 
-Pèlèt 是 [[Yohday]] 六个儿子中的一个（*历代志上* 2:47）。名单写下他的名字，就转到下一个了。
+Pèlèt（派列特）是 [[Yohday]]（约贺达伊）六个儿子中的一个（*历代志上* 2:47）。名单写下他的名字，就转到下一个了。
 
-另一个 [[Pelet-fils-de-ʿAzmawet|Pèlèt]]，留下的事稍多一点。他属于 [[Binyamin|Binyāmin]] 支派，和 [[Shaʾul-fils-de-Qish|Shāʾūl]] 王同一个支派。可是当 [[Dawid|Dāwid]] 躲避这位王的时候，他却到 [[Tsiqlag|Tsīqəlag]] 投奔了 [[Dawid|Dāwid]]（*历代志上* 12:3）。
+另一个 [[Pelet-fils-de-ʿAzmawet|Pèlèt]]（派列特），留下的事稍多一点。他属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派，和 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）王同一个支派。可是当 [[Dawid|Dāwid]]（达¯威德）躲避这位王的时候，他却到 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格）投奔了 [[Dawid|Dāwid]]（达¯威德；*历代志上* 12:3）。
 
 ## 另见
 
-家人：[[Yohday]]，也许还有 [[Kalev-fils-de-Ḥetsron|Kālév]]。
+家人：[[Yohday]]（约贺达伊），也许还有 [[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）。
 
-兄弟：[[Regem|Řègèm]]、[[Yotam-fils-de-Yohday|Yōthām]]、[[Geshan|Géshān]]、[[ʿEfah-fils-de-Yohday|ʿÉfāh]] 和 [[Shaʿaf-fils-de-Yohday|Shaʿaf]]。
+兄弟：[[Regem|Řègèm]]（咧革姆）、[[Yotam-fils-de-Yohday|Yōthām]]（约¯撒¯姆）、[[Geshan|Géshān]]（盖沙¯恩）、[[ʿEfah-fils-de-Yohday|ʿÉfāh]]（蔼法¯°）和 [[Shaʿaf-fils-de-Yohday|Shaʿaf]]（沙亚夫）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Pelet-fils-de-ʿAzmawet|Pèlèt，ʿAzmāwèth 的儿子]]
-- [[Pelet-fils-de-Yonatan|Pèlèth，Yōnāthān 的儿子]]
-- [[Pelet-pere-de-ʾOn|Pèlèth，ʾŌn 的父亲]]
+- [[Pelet-fils-de-ʿAzmawet|Pèlèt（派列特），ʿAzmāwèth（亚兹玛¯伟思）的儿子]]
+- [[Pelet-fils-de-Yonatan|Pèlèth（派列思），Yōnāthān（约¯纳¯撒¯恩）的儿子]]
+- [[Pelet-pere-de-ʾOn|Pèlèth（派列思），ʾŌn（奥¯恩）的父亲]]
 
 ## 我们从哪里知道
 

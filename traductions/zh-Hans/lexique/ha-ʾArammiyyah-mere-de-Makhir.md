@@ -1,4 +1,4 @@
-# ha-ʾĂřammiyyāh，Mākhīř 的母亲
+# ha-ʾĂřammiyyāh（哈-阿˘喇姆米伊雅¯°），Mākhīř（玛¯辉¯尔）的母亲
 
 ## 读音
 
@@ -9,21 +9,21 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *mm*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（[[ʾAram|ʾĂřammī]] / אֲרַמִּי）的意思是“[[ʾAram|ʾĂřām]] 民族的人”。说女人，就用 [[ʾAram|ʾĂřammiyyāh]]。这一位自己的名字，圣经没有说。
+（[[ʾAram|ʾĂřammī]]（阿˘喇姆米¯） / אֲרַמִּי）的意思是“[[ʾAram|ʾĂřām]]（阿˘喇¯姆）民族的人”。说女人，就用 [[ʾAram|ʾĂřammiyyāh]]（阿˘喇姆米伊雅¯°）。这一位自己的名字，圣经没有说。
 
 ## 一个支派，源头是外族女子
 
-[[Menashsheh-fils-de-Yosef|Mənashshèh]] 是 [[Yosef-fils-de-Yaʿaqov|Yōséf]] 的长子。他有一个妾，地位在正妻之下。她是从北边的 [[ʾAram|ʾĂřām]] 来的。
+[[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）是 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）的长子。他有一个妾，地位在正妻之下。她是从北边的 [[ʾAram|ʾĂřām]]（阿˘喇¯姆）来的。
 
-她生了 [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]]，又生了“[[Gilʿad-fils-de-Makhir|Gilʿād]] *的父亲 [[Makhir-fils-de-Menashsheh|Mākhīř]]*”（*历代志上* 7:14）。==可见 [[Gilʿad|Gilʿād]] 的人，是一个外族女子的后代，而她叫什么，没有人知道。==[[Mosheh|Moshèh]] 把 [[Yarden|Yařdén]] 河对岸的那片地方，就给了 [[Makhir-fils-de-Menashsheh|Mākhīř]]（*民数记* 32:40）。
+她生了 [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]]（阿斯哩¯埃勒），又生了“[[Gilʿad-fils-de-Makhir|Gilʿād]]（吉勒亚¯德）*的父亲 [[Makhir-fils-de-Menashsheh|Mākhīř]]*（玛¯辉¯尔）”（*历代志上* 7:14）。==可见 [[Gilʿad|Gilʿād]]（吉勒亚¯德）的人，是一个外族女子的后代，而她叫什么，没有人知道。==[[Mosheh|Moshèh]]（摩榭°）把 [[Yarden|Yařdén]]（雅尔代恩）河对岸的那片地方，就给了 [[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔；*民数记* 32:40）。
 
 ## 另见
 
-**ʾīsh**：[[Menashsheh-fils-de-Yosef|Mənashshèh]]。
+**ʾīsh**（以¯什）：[[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）。
 
-儿女：[[Makhir-fils-de-Menashsheh|Mākhīř]] 和 [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]]。
+儿女：[[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔）和 [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]]（阿斯哩¯埃勒）。
 
 ## 我们从哪里知道
 

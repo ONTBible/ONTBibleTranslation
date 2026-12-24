@@ -1,4 +1,4 @@
-# Livnī、Maḥlīの息子
+# Livnī（リ゚ヴニー）、Maḥlī（マʿㇵリ゚ー）の息子
 
 ## 発音
 
@@ -6,29 +6,29 @@
 
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Livnī* / לִבְנִי)。この名は、「白い」を言う*lāvān*につながります。
+(*Livnī* / לִבְנִי)（リ゚ヴニー）。この名は、「白い」を言う*lāvān*（ラ゚ーヴァーン）につながります。
 
 ## いとこたちの家と同じ名
 
-Livnīは[[Lewi|Léwī]]の部族、[[Merari|Məřāřī]]の一族の人です。[[Maḥli-fils-de-Merari|Maḥlī]]の息子です（*歴代誌上* 6:14 (6:29)）。
+Livnī（リ゚ヴニー）は[[Lewi|Léwī]]（レ゚ーウィー）の部族、[[Merari|Məřāřī]]（メ˘ラーリー）の一族の人です。[[Maḥli-fils-de-Merari|Maḥlī]]（マʿㇵリ゚ー）の息子です（*歴代誌上* 6:14 (6:29)）。
 
-彼には[[Shimʿi-fils-de-Livni|Shimʿī]]という息子がいます。ところで、この二つの名は、ほかのところでもう並んでいます。[[Merari|Məřāřī]]の兄弟[[Gereshon|Géřəshōn]]には、[[Livni-fils-de-Gereshon|Livnī]]と[[Shimʿi-fils-de-Gereshon|Shimʿī]]という二人の息子がいるのです（*出エジプト記* 6:17）。つまり、同じ名が、部族の二つの枝にくり返し出てきます。別の一覧は、[[Maḥli-fils-de-Merari|Maḥlī]]に別の二人の息子、[[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]と[[Qish-fils-de-Maḥli|Qīsh]]を挙げています（*歴代誌上* 23:21）。
+彼には[[Shimʿi-fils-de-Livni|Shimʿī]]（シㇺʿイー）という息子がいます。ところで、この二つの名は、ほかのところでもう並んでいます。[[Merari|Məřāřī]]（メ˘ラーリー）の兄弟[[Gereshon|Géřəshōn]]（ゲーレ˘ショーン）には、[[Livni-fils-de-Gereshon|Livnī]]（リ゚ヴニー）と[[Shimʿi-fils-de-Gereshon|Shimʿī]]（シㇺʿイー）という二人の息子がいるのです（*出エジプト記* 6:17）。つまり、同じ名が、部族の二つの枝にくり返し出てきます。別の一覧は、[[Maḥli-fils-de-Merari|Maḥlī]]（マʿㇵリ゚ー）に別の二人の息子、[[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）と[[Qish-fils-de-Maḥli|Qīsh]]（ʿキーㇱ）を挙げています（*歴代誌上* 23:21）。
 
 ## あわせて読む
 
-家：父[[Maḥli-fils-de-Merari|Maḥlī]]。
+家：父[[Maḥli-fils-de-Merari|Maḥlī]]（マʿㇵリ゚ー）。
 
-兄弟：[[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]、[[Qish-fils-de-Maḥli|Qīsh]]。
+兄弟：[[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）、[[Qish-fils-de-Maḥli|Qīsh]]（ʿキーㇱ）。
 
-息子：[[Shimʿi-fils-de-Livni|Shimʿī]]。
+息子：[[Shimʿi-fils-de-Livni|Shimʿī]]（シㇺʿイー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Livni-fils-de-Gereshon|Livnī、Géřəshōnの息子]]
+- [[Livni-fils-de-Gereshon|Livnī（リ゚ヴニー）、Géřəshōn（ゲーレ˘ショーン）の息子]]
 
 ## どうして分かるのか
 

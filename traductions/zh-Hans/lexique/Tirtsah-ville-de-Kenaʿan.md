@@ -1,4 +1,4 @@
-# Tiřtsāh，Kənaʿan 的城
+# Tiřtsāh（提尔察¯°），Kənaʿan（柯纳亚恩）的城
 
 ## 读音
 
@@ -8,39 +8,39 @@
 - *ts*：一口气发出来，像拼音的 z（“杂”）。后面的 i 读“衣”。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Tiřtsāh* / תִּרְצָה）。这个名字大概来自一个动词，意思是“喜欢”。那么它就是“喜悦”“叫人喜欢的”。[[Tselofḥad|Tsəlofḥād]] 的一个女儿也叫这个名字。
+（*Tiřtsāh* / תִּרְצָה）（提尔察¯°）。这个名字大概来自一个动词，意思是“喜欢”。那么它就是“喜悦”“叫人喜欢的”。[[Tselofḥad|Tsəlofḥād]]（策罗夫海¯德）的一个女儿也叫这个名字。
 
 ## 诸王的城
 
-先是 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] 打败了这座城的王（*约书亚记* 12:24）。过了很久，[[Yisraʾel|Yisřāʾél]] 国和 [[Yehudah|Yəhūdāh]] 分开了。它的第一位 **mèlèkh**，第一位王，是 [[Yarovʿam|Yāřovʿām]]。他有一个儿子病了。[[Yarovʿam|Yāřovʿām]] 的 **ʾishshāh**，[[La-femme-de-Yarovʿam|他的妻子]]，去求问 **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]]，想知道孩子能不能活。她回到 Tiřtsāh。她刚跨过家里的门槛，孩子就死了（*列王纪上* 14:17）。
+先是 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）打败了这座城的王（*约书亚记* 12:24）。过了很久，[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）国和 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）分开了。它的第一位 **mèlèkh**（麦列赫），第一位王，是 [[Yarovʿam|Yāřovʿām]]（雅¯啰弗亚¯姆）。他有一个儿子病了。[[Yarovʿam|Yāřovʿām]]（雅¯啰弗亚¯姆）的 **ʾishshāh**（以什沙¯°），[[La-femme-de-Yarovʿam|他的妻子]]，去求问 **nāvīʾ**（纳¯维¯′） [[ʾAḥiyyah|ʾĂḥiyyāh]]（阿˘希伊雅¯°），想知道孩子能不能活。她回到 Tiřtsāh（提尔察¯°）。她刚跨过家里的门槛，孩子就死了（*列王纪上* 14:17）。
 
-[[Baʿshaʾ|Baʿshāʾ]] 在那里作王二十四年，也葬在那里（*列王纪上* 15:33；16:6）。他的儿子 [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] 在宫廷管家 [[ʾArtsaʾ|ʾAřtsāʾ]] 家里喝得大醉。统领一半战车的 [[Zimri-melekh-pendant-sept-jours|Zimřī]] 闯进来，把他杀了（*列王纪上* 16:9-10）。
+[[Baʿshaʾ|Baʿshāʾ]]（巴鄂沙¯′）在那里作王二十四年，也葬在那里（*列王纪上* 15:33；16:6）。他的儿子 [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]]（埃拉¯°）在宫廷管家 [[ʾArtsaʾ|ʾAřtsāʾ]]（阿尔察¯′）家里喝得大醉。统领一半战车的 [[Zimri-melekh-pendant-sept-jours|Zimřī]]（济姆哩¯）闯进来，把他杀了（*列王纪上* 16:9-10）。
 
 ## 七天
 
-[[Zimri-melekh-pendant-sept-jours|Zimřī]] 占了死者的位子，坐了七天。[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] 带着军队来围城。[[Zimri-melekh-pendant-sept-jours|Zimřī]] 看见城破了，就把自己关在宫里，放火烧宫，死在里面（*列王纪上* 16:15-18）。
+[[Zimri-melekh-pendant-sept-jours|Zimřī]]（济姆哩¯）占了死者的位子，坐了七天。[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（俄姆哩¯）带着军队来围城。[[Zimri-melekh-pendant-sept-jours|Zimřī]]（济姆哩¯）看见城破了，就把自己关在宫里，放火烧宫，死在里面（*列王纪上* 16:15-18）。
 
-[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] 在 Tiřtsāh 作王六年。后来他用两他连得银子，向 [[Shemer-proprietaire-de-la-montagne|Shèmèř]] 买下一座空山，在上面建了 [[Shomron|Shoməřōn]]（*列王纪上* 16:23-24）。诸王就搬到那里去住了。
+[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（俄姆哩¯）在 Tiřtsāh（提尔察¯°）作王六年。后来他用两他连得银子，向 [[Shemer-proprietaire-de-la-montagne|Shèmèř]]（榭麦尔）买下一座空山，在上面建了 [[Shomron|Shoməřōn]]（硕默啰¯恩；*列王纪上* 16:23-24）。诸王就搬到那里去住了。
 
 ## 像一座城那样美
 
-有一首情歌还记着它的美：“*我的朋友啊，你美丽如 Tiřtsāh，可爱如 [[Yerushalayim|Yəřūshālayim]]*”（*雅歌* 6:4）。
+有一首情歌还记着它的美：“*我的朋友啊，你美丽如 Tiřtsāh（提尔察¯°），可爱如 [[Yerushalayim|Yəřūshālayim]]*（耶噜¯沙¯拉易姆）”（*雅歌* 6:4）。
 
 ## 它在哪里
 
-在高地上，在 [[Shekhem|Shəkhèm]] 的东北。一般认为它就是 Tell el-Far'ah 土丘。那里发掘出城墙和房屋，有些比这几位王古老得多。这是最通行的看法，不是定论。
+在高地上，在 [[Shekhem|Shəkhèm]]（舍淮姆）的东北。一般认为它就是 Tell el-Far'ah 土丘。那里发掘出城墙和房屋，有些比这几位王古老得多。这是最通行的看法，不是定论。
 
 ## 另见
 
-它的王：[[Yarovʿam|Yāřovʿām]]、[[Baʿshaʾ|Baʿshāʾ]]、[[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]]、[[Zimri-melekh-pendant-sept-jours|Zimřī]]、[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]。
+它的王：[[Yarovʿam|Yāřovʿām]]（雅¯啰弗亚¯姆）、[[Baʿshaʾ|Baʿshāʾ]]（巴鄂沙¯′）、[[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]]（埃拉¯°）、[[Zimri-melekh-pendant-sept-jours|Zimřī]]（济姆哩¯）、[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（俄姆哩¯）。
 
-[[Menaḥem-fils-de-Gadi|Mənaḥém]] 从这里出发，去杀了 [[Shallum-fils-de-Yavesh|Shallūm]]，夺了他的位（*列王纪下* 15:14）。
+[[Menaḥem-fils-de-Gadi|Mənaḥém]]（默纳黑姆）从这里出发，去杀了 [[Shallum-fils-de-Yavesh|Shallūm]]（沙勒鲁¯姆），夺了他的位（*列王纪下* 15:14）。
 
-取代它的城：[[Shomron|Shoməřōn]]。
+取代它的城：[[Shomron|Shoməřōn]]（硕默啰¯恩）。
 
-同名的女人：[[Tirtsah|Tiřtsāh]]，[[Tselofḥad|Tsəlofḥād]] 的女儿。
+同名的女人：[[Tirtsah|Tiřtsāh]]（提尔察¯°），[[Tselofḥad|Tsəlofḥād]]（策罗夫海¯德）的女儿。
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Bānī 家族的 Mallūkh
+# Bānī（巴¯尼¯）家族的 Mallūkh（玛勒鲁¯赫）
 
 ## 读音
 
@@ -8,22 +8,22 @@
 - *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
 - *ll*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mallūkh* / מַלּוּךְ）来自 *mālakh*，希伯来文的动词“作王”。
+（*Mallūkh* / מַלּוּךְ）（玛勒鲁¯赫）来自 *mālakh*，希伯来文的动词“作王”。
 
-## Bānī 家族的第二个
+## Bānī（巴¯尼¯）家族的第二个
 
-在 [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] 家族里，Mallūkh 排在 [[Meshullam-de-la-famille-de-Bani|Məshullām]] 后面（*以斯拉记* 10:29）。再过三节，[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] 家族里又提到另一个 [[Mallukh-de-la-famille-de-Ḥarim|Mallūkh]]（*以斯拉记* 10:32）。希伯来文说，两个人都“*让*”外族女人“*住进*”自己家里。这卷书说到这些婚姻，用的就是这个动词（*以斯拉记* 10:10）。它让人看见那个女人走进家门，在那里住下来。
+在 [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]]（巴¯尼¯）家族里，Mallūkh（玛勒鲁¯赫）排在 [[Meshullam-de-la-famille-de-Bani|Məshullām]]（默舒勒拉¯姆）后面（*以斯拉记* 10:29）。再过三节，[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（海¯哩姆）家族里又提到另一个 [[Mallukh-de-la-famille-de-Ḥarim|Mallūkh]]（玛勒鲁¯赫；*以斯拉记* 10:32）。希伯来文说，两个人都“*让*”外族女人“*住进*”自己家里。这卷书说到这些婚姻，用的就是这个动词（*以斯拉记* 10:10）。它让人看见那个女人走进家门，在那里住下来。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Mallukh-de-la-famille-de-Ḥarim|Ḥāřim 家族的 Mallūkh]]
-- [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh，在誓约上签名的百姓首领]]
-- [[Mallukh-fils-de-Ḥashavyah|Mallūkh，Ḥăshavyāh 的儿子]]
-- [[Mallukh-kohen-chef-de-famille|Mallūkh，作家族首领的 kohén]]
+- [[Mallukh-de-la-famille-de-Ḥarim|Ḥāřim（海¯哩姆）家族的 Mallūkh（玛勒鲁¯赫）]]
+- [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh（玛勒鲁¯赫），在誓约上签名的百姓首领]]
+- [[Mallukh-fils-de-Ḥashavyah|Mallūkh（玛勒鲁¯赫），Ḥăshavyāh（海˘沙弗雅¯°）的儿子]]
+- [[Mallukh-kohen-chef-de-famille|Mallūkh（玛勒鲁¯赫），作家族首领的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

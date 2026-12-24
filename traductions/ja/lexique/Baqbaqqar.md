@@ -1,4 +1,4 @@
-# Baqbaqqař
+# Baqbaqqař（バʿㇰバッʿカㇽ）
 
 ## 発音
 
@@ -8,15 +8,15 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *qq*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Baqbaqqař* / בַּקְבַּקַּר)。この名の意味は分かっていません。ヘブライ語の中でも、変わった形をしています。
+(*Baqbaqqař* / בַּקְבַּקַּר)（バʿㇰバッʿカㇽ）。この名の意味は分かっていません。ヘブライ語の中でも、変わった形をしています。
 
 ## 父のない名
 
-Baqbaqqařは[[Lewi|Léwī]]の人で、[[Bavel|Bāvèl]]からの帰還の後、[[Yerushalayim|Yəřūshālayim]]に住んでいます。この節はまず、何も言い添えずに三つの名を並べます。「*Baqbaqqař、[[Ḥeresh|Ḥèřèsh]]、そして[[Galal-nomme-avec-Ḥeresh|Gālāl]]*」（*歴代誌上* 9:15）。それから、[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]が、父、祖父、先祖の名とともに来ます。
+Baqbaqqař（バʿㇰバッʿカㇽ）は[[Lewi|Léwī]]（レ゚ーウィー）の人で、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいます。この節はまず、何も言い添えずに三つの名を並べます。「*Baqbaqqař（バʿㇰバッʿカㇽ）、[[Ḥeresh|Ḥèřèsh]]（ʿヘレㇱ）、そして[[Galal-nomme-avec-Ḥeresh|Gālāl]]*（ガーラ゚ーㇽ゚）」（*歴代誌上* 9:15）。それから、[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（マッタンヤー）が、父、祖父、先祖の名とともに来ます。
 
-よく似た*ネヘミヤ記* 11章の一覧には、Baqbaqqařはいません。[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]のそばに挙げられているのは[[Baqbuqyah|Baqbuqyāh]]です。二つの名は、始まりが同じです。同じ人でしょうか。それは言えません。
+よく似た*ネヘミヤ記* 11章の一覧には、Baqbaqqař（バʿㇰバッʿカㇽ）はいません。[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（マッタンヤー）のそばに挙げられているのは[[Baqbuqyah|Baqbuqyāh]]（バʿㇰブʿㇰヤー）です。二つの名は、始まりが同じです。同じ人でしょうか。それは言えません。
 
 ## どうして分かるのか
 

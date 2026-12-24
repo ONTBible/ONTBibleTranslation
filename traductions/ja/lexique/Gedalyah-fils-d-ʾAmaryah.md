@@ -1,4 +1,4 @@
-# Gədalyāh、ʾĂmařyāhの息子
+# Gədalyāh（ゲ˘ダㇽ゚ヤー）、ʾĂmařyāh（ア˘マㇽヤー）の息子
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *ge*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Gədalyāh* / גְּדַלְיָה)。この名は「Yāhは大きい」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Gədalyāh* / גְּדַלְיָה)（ゲ˘ダㇽ゚ヤー）。この名は「Yāhは大きい」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 祖父
 
-Gədalyāhは[[Tsefanyah|Tsəfanyāh]]の祖父です。名が挙がるのは一度だけ、この書の最初の行で、息子の[[Kushi-fils-de-Gedalyah|Kūshī]]と父の[[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]]の間です（*ゼファニヤ書* 1:1）。
+Gədalyāh（ゲ˘ダㇽ゚ヤー）は[[Tsefanyah|Tsəfanyāh]]（ツェ˘ファンヤー）の祖父です。名が挙がるのは一度だけ、この書の最初の行で、息子の[[Kushi-fils-de-Gedalyah|Kūshī]]（クーシー）と父の[[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]]（ア˘マㇽヤー）の間です（*ゼファニヤ書* 1:1）。
 
-[[Tsefanyah|Tsəfanyāh]]は[[Yoʾshiyyahu|Yoʾshiyyāhū]]の治世に語ります。ですから祖父は、おそらくその二代前の王、[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]の長い治世に生きていたのでしょう。これは計算です。本文は、彼について年代も、町も、仕事も示していません。
+[[Tsefanyah|Tsəfanyāh]]（ツェ˘ファンヤー）は[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）の治世に語ります。ですから祖父は、おそらくその二代前の王、[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（メ˘ナッシェ）の長い治世に生きていたのでしょう。これは計算です。本文は、彼について年代も、町も、仕事も示していません。
 
 ## あわせて読む
 
-家：父[[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]]。
+家：父[[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]]（ア˘マㇽヤー）。
 
-息子：[[Kushi-fils-de-Gedalyah|Kūshī]]。
+息子：[[Kushi-fils-de-Gedalyah|Kūshī]]（クーシー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|Gədalyāh、Yéshūaʿの一族のkohén]]
+- [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|Gədalyāh（ゲ˘ダㇽ゚ヤー）、Yéshūaʿ（イェーシューァʿ）の一族のkohén（コヘーン）]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Mādōn
+# Mādōn（玛¯多¯恩）
 
 ## 读音
 
@@ -6,13 +6,13 @@
 
 - *n*：要发出来：先发 *o*，再用舌尖抵住上齿龈发 *n*，不要读成 ong。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mādōn* / מָדוֹן）。有一个写法相同的词，意思是“争吵”。这座城的名字是不是从它来的，我们不知道。
+（*Mādōn* / מָדוֹן）（玛¯多¯恩）。有一个写法相同的词，意思是“争吵”。这座城的名字是不是从它来的，我们不知道。
 
 ## 一座城和它的王
 
-Mādōn 是 [[Kenaʿan|Kənaʿan]] 的一座城，大概和 [[Ḥatsor|Ḥātsōř]] 一样，在这片土地的北部。我们只知道它的 **mèlèkh**，[[Yovav-melekh-de-Madon|Yōvāv]]。[[Ḥatsor|Ḥātsōř]] 的 **mèlèkh** [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]] 召集邻居对付 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]，第一个提到的就是 [[Yovav-melekh-de-Madon|Yōvāv]]（*约书亚记* 11:1）。盟军在 [[Merom|Méřōm]] 的水边扎营，结果战败了。后来，Mādōn 又出现在战败诸王的名单里，就在 [[Ḥatsor|Ḥātsōř]] 前面（*约书亚记* 12:19）。
+Mādōn（玛¯多¯恩）是 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）的一座城，大概和 [[Ḥatsor|Ḥātsōř]]（海¯措¯尔）一样，在这片土地的北部。我们只知道它的 **mèlèkh**（麦列赫），[[Yovav-melekh-de-Madon|Yōvāv]]（约¯瓦¯弗）。[[Ḥatsor|Ḥātsōř]]（海¯措¯尔）的 **mèlèkh**（麦列赫） [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]]（雅¯维¯恩）召集邻居对付 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂），第一个提到的就是 [[Yovav-melekh-de-Madon|Yōvāv]]（约¯瓦¯弗；*约书亚记* 11:1）。盟军在 [[Merom|Méřōm]]（梅啰¯姆）的水边扎营，结果战败了。后来，Mādōn（玛¯多¯恩）又出现在战败诸王的名单里，就在 [[Ḥatsor|Ḥātsōř]]（海¯措¯尔）前面（*约书亚记* 12:19）。
 
 ## 它在哪里
 
@@ -20,7 +20,7 @@ Mādōn 是 [[Kenaʿan|Kənaʿan]] 的一座城，大概和 [[Ḥatsor|Ḥātsō
 
 ## 另见
 
-它的 **mèlèkh**：[[Yovav-melekh-de-Madon|Yōvāv]]。召他来的人：[[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]]。打仗的地方：[[Merom|Méřōm]]。
+它的 **mèlèkh**（麦列赫）：[[Yovav-melekh-de-Madon|Yōvāv]]（约¯瓦¯弗）。召他来的人：[[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]]（雅¯维¯恩）。打仗的地方：[[Merom|Méřōm]]（梅啰¯姆）。
 
 ## 我们从哪里知道
 

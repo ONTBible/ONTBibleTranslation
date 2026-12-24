@@ -1,4 +1,4 @@
-# ʾĔlīshāmāʿ、Dāwidの息子
+# ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Dāwid（ダーウィㇳ゙）の息子
 
 ## 発音
 
@@ -8,37 +8,37 @@
 - *sh*：「シャ」の最初の音です。
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĔlīshāmāʿ* / אֱלִישָׁמָע)。この名は「**ʾÉl**は聞いた」という意味です。神の名の一つ**ʾÉl**と、聞く、耳を傾けるという動詞*shāmaʿ*が見てとれます。
+(*ʾĔlīshāmāʿ* / אֱלִישָׁמָע)（エ˘リ゚ーシャーマーʿァ）。この名は「**ʾÉl**（エーㇽ゚）は聞いた」という意味です。神の名の一つ**ʾÉl**（エーㇽ゚）と、聞く、耳を傾けるという動詞*shāmaʿ*が見てとれます。
 
 ## 新しい町で生まれた息子
 
-[[Dawid|Dāwid]]は、[[Yerushalayim|Yəřūshālayim]]を取って自分の町としたばかりです。そこで息子や娘が生まれます。ʾĔlīshāmāʿは、[[ʾElyadaʿ-fils-de-Dawid|ʾÈlyādāʿ]]、[[ʾElifalet|ʾĔlīfālèt]]とともに、一覧の最後の組の先頭にいます（*サムエル記下* 5:16）。この一覧では、三人の兄弟の名はどれも*ʾÉl*で始まります。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）を取って自分の町としたばかりです。そこで息子や娘が生まれます。ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）は、[[ʾElyadaʿ-fils-de-Dawid|ʾÈlyādāʿ]]（エㇽ゚ヤーダーʿァ）、[[ʾElifalet|ʾĔlīfālèt]]（エ˘リ゚ーファーレ゚ㇳ）とともに、一覧の最後の組の先頭にいます（*サムエル記下* 5:16）。この一覧では、三人の兄弟の名はどれも*ʾÉl*（エーㇽ゚）で始まります。
 
 聖書は、彼について何も語っていません。母の名も、子どもがいたかどうかも、分かっていません。
 
 ## 二度書かれた名
 
-*歴代誌上* 3章では、ʾĔlīshāmāʿはいつもの場所、終わりのほうに出てきます（*歴代誌上* 3:8）。けれども、その二節前に、もう別のʾĔlīshāmāʿがいるのです（*歴代誌上* 3:6）。
+*歴代誌上* 3章では、ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）はいつもの場所、終わりのほうに出てきます（*歴代誌上* 3:8）。けれども、その二節前に、もう別のʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）がいるのです（*歴代誌上* 3:6）。
 
-ほかの二つの一覧は、その場所に、よく似た名[[ʾElishuaʿ|ʾĔlīshūaʿ]]を置いています（*サムエル記下* 5:15、*歴代誌上* 14:5）。おそらく同じ兄弟で、名の書き方が違うのです。
+ほかの二つの一覧は、その場所に、よく似た名[[ʾElishuaʿ|ʾĔlīshūaʿ]]（エ˘リ゚ーシューァʿ）を置いています（*サムエル記下* 5:15、*歴代誌上* 14:5）。おそらく同じ兄弟で、名の書き方が違うのです。
 
 ## あわせて読む
 
-家：父[[Dawid|Dāwid]]。
+家：父[[Dawid|Dāwid]]（ダーウィㇳ゙）。
 
-兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]、[[Kilʾav|Kilʾāv]]、[[ʾAvshalom|ʾAvshālōm]]、[[ʾAdoniyyah|ʾĂdoniyyāhū]]、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]、[[Yitreʿam|Yithřəʿām]]、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]、[[Shovav-fils-de-Dawid|Shōvāv]]、[[Natan-fils-de-Dawid|Nāthān]]、[[Shelomoh|Shəlomoh]]、[[Yivḥar|Yivḥāř]]、[[ʾElishuaʿ|ʾĔlīshūaʿ]]、ほか。
+兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）、[[Kilʾav|Kilʾāv]]（キㇽ゚アーヴ）、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（シェ˘ファㇳヤー）、[[Yitreʿam|Yithřəʿām]]（イィㇲ゚レ˘ʿアーㇺ）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（シャㇺムーァʿ）、[[Shovav-fils-de-Dawid|Shōvāv]]（ショーヴァーヴ）、[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、[[Yivḥar|Yivḥāř]]（イィヴʿハーㇽ）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（エ˘リ゚ーシューァʿ）、ほか。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ、Yəqamyāhの息子]]
-- [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ、ʿAmmīhūdの息子]]
-- [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ、Yəhōshāfātの時代のkohén]]
-- [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ、Yəhōyāqīmの書記]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ、Nəthanyāhの父]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəqamyāh（イェ˘ʿカㇺヤー）の息子]]
+- [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、ʿAmmīhūd（ʿアㇺミーフーㇳ゙）の息子]]
+- [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代のkohén（コヘーン）]]
+- [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəhōyāqīm（イェ˘ホーヤーʿキーㇺ）の書記]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Nəthanyāh（ネ˘サ゚ンヤー）の父]]
 
 ## どうして分かるのか
 

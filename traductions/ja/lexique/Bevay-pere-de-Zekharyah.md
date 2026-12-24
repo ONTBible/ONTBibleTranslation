@@ -1,4 +1,4 @@
-# Bévay、Zəkhařyāhの父
+# Bévay（ベーヴァィ）、Zəkhařyāh（ゼ˘ッハㇽヤー）の父
 
 ## 発音
 
@@ -6,26 +6,26 @@
 
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bévay* / בֵּבַי)。この名の意味は分かっていません。ヘブライ語の名には見えません。
+(*Bévay* / בֵּבַי)（ベーヴァィ）。この名の意味は分かっていません。ヘブライ語の名には見えません。
 
 ## 一族と同じ名
 
-「*Bévayの子らからは、Bévayの子Zəkhařyāh*」（*エズラ記* 8:11）。この名は、文の中に二度出てきます。一度目は、一族全体の[[Bevay-ancêtre-d-une-famille-du-premier-retour|先祖]]です。二度目は、長[[Zekharyah-fils-de-Bevay|Zəkhařyāh]]の父です。
+「*Bévay（ベーヴァィ）の子らからは、Bévay（ベーヴァィ）の子Zəkhařyāh*（ゼ˘ッハㇽヤー）」（*エズラ記* 8:11）。この名は、文の中に二度出てきます。一度目は、一族全体の[[Bevay-ancêtre-d-une-famille-du-premier-retour|先祖]]です。二度目は、長[[Zekharyah-fils-de-Bevay|Zəkhařyāh]]（ゼ˘ッハㇽヤー）の父です。
 
-父が、先祖の名を持っていたのかもしれません。あるいは「Bévayの子」は二度とも同じこと、Bévayの子孫、を言っているのかもしれません。本文は決めていません。
+父が、先祖の名を持っていたのかもしれません。あるいは「Bévay（ベーヴァィ）の子」は二度とも同じこと、Bévay（ベーヴァィ）の子孫、を言っているのかもしれません。本文は決めていません。
 
 ## あわせて読む
 
-息子：[[Zekharyah-fils-de-Bevay|Zəkhařyāh]]。
+息子：[[Zekharyah-fils-de-Bevay|Zəkhařyāh]]（ゼ˘ッハㇽヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay、最初に帰還した一族の先祖]]
-- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay、Nəḥèmyāhの時代の民の長]]
+- [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay（ベーヴァィ）、最初に帰還した一族の先祖]]
+- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay（ベーヴァィ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Zabbay、Bāřūkhの父
+# Zabbay（ザッバィ）、Bāřūkh（バールーッㇷ）の父
 
 ## 発音
 
@@ -6,23 +6,23 @@
 
 - *bb*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zabbay* / זַבַּי)：この名の意味は分かっていません。
+(*Zabbay* / זַבַּי)（ザッバィ）：この名の意味は分かっていません。
 
 ## 変わる一文字
 
-ヘブライ語の写本では、この名には二つの形があります。本文にはZabbayと書いてあります。欄外の注は、Zakkayと読むように求めています（*ネヘミヤ記* 3:20）。ヘブライ語では、問題の二つの文字、*b*と*k*がとてもよく似ていて、書き写した人が取り違えたのかもしれません。この人は、城壁を熱心に直す[[Barukh-fils-de-Zabbay|Bāřūkh]]の父です。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の時代には[[Zabbay-de-la-famille-de-Bevay|Zabbay]]という人がいますし（*エズラ記* 10:28）、[[Bavel|Bāvèl]]から帰って来た[[Zakkay-ancêtre-d-une-famille-du-premier-retour|Zakkay]]という一族もいます（*エズラ記* 2:9）。
+ヘブライ語の写本では、この名には二つの形があります。本文にはZabbay（ザッバィ）と書いてあります。欄外の注は、Zakkay（ザッカィ）と読むように求めています（*ネヘミヤ記* 3:20）。ヘブライ語では、問題の二つの文字、*b*と*k*がとてもよく似ていて、書き写した人が取り違えたのかもしれません。この人は、城壁を熱心に直す[[Barukh-fils-de-Zabbay|Bāřūkh]]（バールーッㇷ）の父です。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の時代には[[Zabbay-de-la-famille-de-Bevay|Zabbay]]（ザッバィ）という人がいますし（*エズラ記* 10:28）、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰って来た[[Zakkay-ancêtre-d-une-famille-du-premier-retour|Zakkay]]（ザッカィ）という一族もいます（*エズラ記* 2:9）。
 
 ## あわせて読む
 
-息子：[[Barukh-fils-de-Zabbay|Bāřūkh]]。
+息子：[[Barukh-fils-de-Zabbay|Bāřūkh]]（バールーッㇷ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Zabbay-de-la-famille-de-Bevay|Zabbay、Bévayの一族の人]]
+- [[Zabbay-de-la-famille-de-Bevay|Zabbay（ザッバィ）、Bévay（ベーヴァィ）の一族の人]]
 
 ## どうして分かるのか
 

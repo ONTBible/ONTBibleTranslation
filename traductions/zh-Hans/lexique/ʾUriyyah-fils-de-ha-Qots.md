@@ -1,4 +1,4 @@
-# ʾŪřiyyāh，ha-Qōts 的儿子
+# ʾŪřiyyāh（乌¯哩伊雅¯°），ha-Qōts（哈-廓¯茨）的儿子
 
 ## 读音
 
@@ -10,33 +10,33 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾŪřiyyāh* / אוּרִיָּה）的意思是“Yāh 的火焰”，或者“我的光是 Yāh”。Yāh 是 **YHWH** 的一个简短形式。
+（*ʾŪřiyyāh* / אוּרִיָּה）（乌¯哩伊雅¯°）的意思是“Yāh 的火焰”，或者“我的光是 Yāh”。Yāh 是 **YHWH** 的一个简短形式。
 
 ## 接收金子的人的父亲
 
-每次提到 ʾŪřiyyāh，都是因为他的儿子 [[Meremot-fils-d-ʾUriyyah|Məřémōth]]。第一次，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 刚从 [[Bavel|Bāvèl]] 来到。金银在上帝的家里过了秤，交给“[[Meremot-fils-d-ʾUriyyah|Məřémōth]]*，ʾŪřiyyāh 的儿子*”，后面带着 **kohén** 的头衔（*以斯拉记* 8:33）。这个头衔可以算父亲的，也可以算儿子的。在 **kohănīm** 的家里，两个人都合适。
+每次提到 ʾŪřiyyāh（乌¯哩伊雅¯°），都是因为他的儿子 [[Meremot-fils-d-ʾUriyyah|Məřémōth]]（默嘞摩¯思）。第一次，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）刚从 [[Bavel|Bāvèl]]（巴¯苇勒）来到。金银在上帝的家里过了秤，交给“[[Meremot-fils-d-ʾUriyyah|Məřémōth]]（默嘞摩¯思）*，ʾŪřiyyāh（乌¯哩伊雅¯°）的儿子*”，后面带着 **kohén**（科亥恩）的头衔（*以斯拉记* 8:33）。这个头衔可以算父亲的，也可以算儿子的。在 **kohănīm**（科哈˘尼¯姆）的家里，两个人都合适。
 
 ## 在工程的账上
 
-[[Yerushalayim|Yəřūshālayim]] 的城墙重新立起来，修墙人的名单里又有他的名字。他的儿子修了一段，然后又修第二段（*尼希米记* 3:4；3:21）。两次，名单都再往上写了一代：[[Meremot-fils-d-ʾUriyyah|Məřémōth]]，ʾŪřiyyāh 的儿子，[[ha-Qots-grand-pere-de-Meremot|ha-Qōts]] 的孙子。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙重新立起来，修墙人的名单里又有他的名字。他的儿子修了一段，然后又修第二段（*尼希米记* 3:4；3:21）。两次，名单都再往上写了一代：[[Meremot-fils-d-ʾUriyyah|Məřémōth]]（默嘞摩¯思），ʾŪřiyyāh（乌¯哩伊雅¯°）的儿子，[[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]（哈-廓¯茨）的孙子。
 
-这个 [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]，要么是 ʾŪřiyyāh 的父亲，要么是给了家族名字的那位祖先。修墙的时候 ʾŪřiyyāh 还在不在世，文本没有说。
+这个 [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]（哈-廓¯茨），要么是 ʾŪřiyyāh（乌¯哩伊雅¯°）的父亲，要么是给了家族名字的那位祖先。修墙的时候 ʾŪřiyyāh（乌¯哩伊雅¯°）还在不在世，文本没有说。
 
 ## 另见
 
-家人：父亲 [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]。
+家人：父亲 [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]（哈-廓¯茨）。
 
-儿子：[[Meremot-fils-d-ʾUriyyah|Məřémōth]]。
+儿子：[[Meremot-fils-d-ʾUriyyah|Məřémōth]]（默嘞摩¯思）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiyyāh，站在 ʿÈzřāʾ 右边的人]]
-- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh，ʾĀḥāz 时代的 kohén]]
-- [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh，Ḥittī]]
+- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiyyāh（乌¯哩伊雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人]]
+- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh（乌¯哩伊雅¯°），ʾĀḥāz（阿¯海¯兹）时代的 kohén（科亥恩）]]
+- [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh（乌¯哩伊雅¯°），Ḥittī（希特提¯）]]
 
 ## 我们从哪里知道
 

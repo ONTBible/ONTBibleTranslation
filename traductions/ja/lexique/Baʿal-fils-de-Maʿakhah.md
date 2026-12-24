@@ -1,4 +1,4 @@
-# Baʿal、Maʿăkhāhの息子
+# Baʿal（バʿアㇽ゚）、Maʿăkhāh（マʿア˘ッハー）の息子
 
 ## 発音
 
@@ -6,27 +6,27 @@
 
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Baʿal* / בַּעַל)。「主人」「持ち主」「夫」を言う、ふだんの語です。隣の民の大いなる神の名でもあります。
+(*Baʿal* / בַּעַל)（バʿアㇽ゚）。「主人」「持ち主」「夫」を言う、ふだんの語です。隣の民の大いなる神の名でもあります。
 
 ## 困りものになった名
 
-[[Givʿon|Givʿōn]]の人で、[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]の息子が、ただBaʿalという名です（*歴代誌上* 8:30と9:36）。同じ一覧で、王[[Shaʾul-fils-de-Qish|Shāʾūl]]には、[[ʾIsh-Boshet|ʾÈshbāʿal]]という息子と、[[Mefivoshet|Məřīv-Baʿal]]という孫がいます（*歴代誌上* 8:33-34）。
+[[Givʿon|Givʿōn]]（ギヴʿオーン）の人で、[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）の息子が、ただBaʿal（バʿアㇽ゚）という名です（*歴代誌上* 8:30と9:36）。同じ一覧で、王[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）には、[[ʾIsh-Boshet|ʾÈshbāʿal]]（エㇱバーʿアㇽ゚）という息子と、[[Mefivoshet|Məřīv-Baʿal]]（メ˘リーヴ＝バʿアㇽ゚）という孫がいます（*歴代誌上* 8:33-34）。
 
-そのころは、この語を、主人である**YHWH**について言うこともおそらくできたのでしょう。後に神は、もうそう呼ばないようにと求めます。「*あなたはもうわたしを、わたしのBaʿal、とは呼ばない*」（*ホセア書* 2:18 (2:16)）。
+そのころは、この語を、主人である**YHWH**について言うこともおそらくできたのでしょう。後に神は、もうそう呼ばないようにと求めます。「*あなたはもうわたしを、わたしのBaʿal（バʿアㇽ゚）、とは呼ばない*」（*ホセア書* 2:18 (2:16)）。
 
 ## あわせて読む
 
-家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]、父[[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]。
+家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）、父[[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]（イェ˘ʿイーエーㇽ゚）。
 
-兄弟：[[Qish|Qīsh]]、[[Ner-fils-de-ʾAviʾel|Néř]]、[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]、[[Tsur-fils-de-Maʿakhah|Tsūř]]、[[Nadav-fils-de-Maʿakhah|Nādāv]]、[[Gedor|Gədōř]]、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]、[[Zekher|Zèkhèř]]、[[Miqlot-pere-de-Shimʾah|Miqlōth]]。
+兄弟：[[Qish|Qīsh]]（ʿキーㇱ）、[[Ner-fils-de-ʾAviʾel|Néř]]（ネーㇽ）、[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]（ʿアヴドーン）、[[Tsur-fils-de-Maʿakhah|Tsūř]]（ツゥーㇽ）、[[Nadav-fils-de-Maʿakhah|Nādāv]]（ナーダーヴ）、[[Gedor|Gədōř]]（ゲ˘ドーㇽ）、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]（アʿㇵヨー）、[[Zekher|Zèkhèř]]（ゼッヘㇽ）、[[Miqlot-pere-de-Shimʾah|Miqlōth]]（ミʿㇰロ゚ーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Baʿal-fils-de-Reʾayah|Baʿal、Řəʾāyāhの息子]]
+- [[Baʿal-fils-de-Reʾayah|Baʿal（バʿアㇽ゚）、Řəʾāyāh（レ˘アーヤー）の息子]]
 
 ## どうして分かるのか
 

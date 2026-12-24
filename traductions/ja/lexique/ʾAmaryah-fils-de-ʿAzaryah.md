@@ -1,4 +1,4 @@
-# ʾĂmařyāh、ʿĂzařyāhの息子
+# ʾĂmařyāh（ア˘マㇽヤー）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子
 
 ## 発音
 
@@ -8,32 +8,32 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂmařyāh* / אֲמַרְיָה)。この名は「Yāhは約束した」という意味で、動詞*ʾāmař*、言う、から来ています。*Yāh*は**YHWH**の短い形です。
+(*ʾĂmařyāh* / אֲמַרְיָה)（ア˘マㇽヤー）。この名は「Yāhは約束した」という意味で、動詞*ʾāmař*（アーマㇽ）、言う、から来ています。*Yāh*は**YHWH**の短い形です。
 
 ## 裁く人たちの長かもしれない人
 
-ʾĂmařyāhは、**kohănīm**の家の、[[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]]の息子です（*歴代誌上* 5:37 (6:11)）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の先祖の一人でもあります（*エズラ記* 7:3）。
+ʾĂmařyāh（ア˘マㇽヤー）は、**kohănīm**（コハ˘ニーㇺ）の家の、[[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]]（ʿア˘ザㇽヤー）の息子です（*歴代誌上* 5:37 (6:11)）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の先祖の一人でもあります（*エズラ記* 7:3）。
 
-**mèlèkh**の[[Yehoshafat|Yəhōshāfāt]]は、[[Yerushalayim|Yəřūshālayim]]に裁く人たちを置きます。その上に、**YHWH**にかかわるすべての事柄のために、「***kohén**の頭[[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]]*」を立てます（*歴代誌下* 19:11）。時代は合うかもしれません。けれども、この節は父の名を挙げておらず、それがこの人だと言い切ることはできません。
+**mèlèkh**（メレ゚ッㇸ）の[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に裁く人たちを置きます。その上に、**YHWH**にかかわるすべての事柄のために、「***kohén**（コヘーン）の頭[[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]]*（ア˘マㇽヤーフー）」を立てます（*歴代誌下* 19:11）。時代は合うかもしれません。けれども、この節は父の名を挙げておらず、それがこの人だと言い切ることはできません。
 
 ## あわせて読む
 
-家：父[[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]]。
+家：父[[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]]（ʿア˘ザㇽヤー）。
 
-息子：[[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]]。
+息子：[[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]]（ア˘ʿヒートゥーヴ）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh、Bānīの第二の一族の人]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh、Məřāyōthの息子]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh、Shəfatyāhの息子]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh、Ḥizqiyyāhの息子]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh、Ḥèvřōnの息子]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh、一族の長であるkohén]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh（ア˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh（ア˘マㇽヤー）、Məřāyōth（メ˘ラーヨーㇲ゚）の息子]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh（ア˘マㇽヤー）、Shəfatyāh（シェ˘ファㇳヤー）の息子]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh（ア˘マㇽヤー）、Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）の息子]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh（ア˘マㇽヤー）、Ḥèvřōn（ʿヘヴローン）の息子]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh（ア˘マㇽヤー）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
 

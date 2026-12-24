@@ -1,4 +1,4 @@
-# Mallūkh、Ḥāřimの一族の人
+# Mallūkh（マッル゚ーッㇷ）、Ḥāřim（ʿハーリㇺ）の一族の人
 
 ## 発音
 
@@ -8,22 +8,22 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *ll*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mallūkh* / מַלּוּךְ)は、ヘブライ語で「王として治める」という動詞*mālakh*から来ています。
+(*Mallūkh* / מַלּוּךְ)（マッル゚ーッㇷ）は、ヘブライ語で「王として治める」という動詞*mālakh*から来ています。
 
-## Ḥāřimの隣に、二度
+## Ḥāřim（ʿハーリㇺ）の隣に、二度
 
-[[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]]は、よその国の女性と結婚した[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]の八人の男の七番目で、[[Binyamin-de-la-famille-de-Ḥarim|Binyāmin]]の次にいます（*エズラ記* 10:32）。後に民は、もうこうした結婚をしないと、文書で誓います（*ネヘミヤ記* 10:31 (10:30)）。印を押す長たちの中に、[[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]]と[[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim]]が並んでいます（*ネヘミヤ記* 10:28 (10:27)）。この[[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]]は、この項目の人なのでしょうか。それを知る手がかりを、本文は何も与えていません。
+[[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]]（マッル゚ーッㇷ）は、よその国の女性と結婚した[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（ʿハーリㇺ）の八人の男の七番目で、[[Binyamin-de-la-famille-de-Ḥarim|Binyāmin]]（ビンヤーミン）の次にいます（*エズラ記* 10:32）。後に民は、もうこうした結婚をしないと、文書で誓います（*ネヘミヤ記* 10:31 (10:30)）。印を押す長たちの中に、[[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]]（マッル゚ーッㇷ）と[[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim]]（ʿハーリㇺ）が並んでいます（*ネヘミヤ記* 10:28 (10:27)）。この[[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]]（マッル゚ーッㇷ）は、この項目の人なのでしょうか。それを知る手がかりを、本文は何も与えていません。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Mallukh-de-la-famille-de-Bani|Mallūkh、Bānīの一族の人]]
-- [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh、誓約に署名する民の長]]
-- [[Mallukh-fils-de-Ḥashavyah|Mallūkh、Ḥăshavyāhの息子]]
-- [[Mallukh-kohen-chef-de-famille|Mallūkh、一族の長であるkohén]]
+- [[Mallukh-de-la-famille-de-Bani|Mallūkh（マッル゚ーッㇷ）、Bānī（バーニー）の一族の人]]
+- [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh（マッル゚ーッㇷ）、誓約に署名する民の長]]
+- [[Mallukh-fils-de-Ḥashavyah|Mallūkh（マッル゚ーッㇷ）、Ḥăshavyāh（ʿハ˘シャヴヤー）の息子]]
+- [[Mallukh-kohen-chef-de-famille|Mallūkh（マッル゚ーッㇷ）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
 

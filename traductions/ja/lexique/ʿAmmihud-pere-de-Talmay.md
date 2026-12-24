@@ -1,4 +1,4 @@
-# ʿAmmīhūd、Talmayの父
+# ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Talmay（タㇽ゚マィ）の父
 
 ## 発音
 
@@ -10,28 +10,28 @@
 - *d*：語の終わりでも聞こえます。「ド」のように母音をつけず、*d*だけで止めます。
 - *mm*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿAmmīhūd* / עַמִּיהוּד)。この名は「わたしの身内は威光である」という意味です。初めの部分は家族のことを、終わりは輝きと偉大さを言っています。
+(*ʿAmmīhūd* / עַמִּיהוּד)（ʿアㇺミーフーㇳ゙）。この名は「わたしの身内は威光である」という意味です。初めの部分は家族のことを、終わりは輝きと偉大さを言っています。
 
 ## かくまった人の父
 
-[[ʾAvshalom|ʾAvshālōm]]は、兄弟の[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]を殺させました。彼は「[[Geshur|Gəshūř]]*の**mèlèkh**、ʿAmmīhūdの子[[Talmay-roi-de-Geshur|Talmay]]のもと*」へ逃げます（*サムエル記下* 13:37）。そこに三年とどまります。[[Talmay-roi-de-Geshur|Talmay]]は彼の母の父です（*サムエル記下* 3:3）。だからʿAmmīhūdは、彼の曾祖父の一人ということになります。
+[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）は、兄弟の[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）を殺させました。彼は「[[Geshur|Gəshūř]]（ゲ˘シューㇽ）*の**mèlèkh**（メレ゚ッㇸ）、ʿAmmīhūd（ʿアㇺミーフーㇳ゙）の子[[Talmay-roi-de-Geshur|Talmay]]（タㇽ゚マィ）のもと*」へ逃げます（*サムエル記下* 13:37）。そこに三年とどまります。[[Talmay-roi-de-Geshur|Talmay]]（タㇽ゚マィ）は彼の母の父です（*サムエル記下* 3:3）。だからʿAmmīhūd（ʿアㇺミーフーㇳ゙）は、彼の曾祖父の一人ということになります。
 
-写本の文字は、少し違う名ʿAmmīḥūřになっています。ʿAmmīhūdと読むようにと欄外に記したのは、昔の読み手たちです。二つの名は、ヘブライ語ではとてもよく似ています。
+写本の文字は、少し違う名ʿAmmīḥūřになっています。ʿAmmīhūd（ʿアㇺミーフーㇳ゙）と読むようにと欄外に記したのは、昔の読み手たちです。二つの名は、ヘブライ語ではとてもよく似ています。
 
 ## あわせて読む
 
-息子：[[Talmay-roi-de-Geshur|Talmay]]。
+息子：[[Talmay-roi-de-Geshur|Talmay]]（タㇽ゚マィ）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd、Laʿdānの息子]]
-- [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd、ʿOmřīの息子]]
-- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd、Pədahʾélの父]]
-- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd、Shəmūʾélの父]]
+- [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Laʿdān（ラ゚ʿァダーン）の息子]]
+- [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、ʿOmřī（ʿオㇺリー）の息子]]
+- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Pədahʾél（ペ˘ダㇵエーㇽ゚）の父]]
+- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Shəmūʾél（シェ˘ムーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 

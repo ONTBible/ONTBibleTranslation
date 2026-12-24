@@ -1,4 +1,4 @@
-# Səgūv，Ḥètsřōn 的儿子
+# Səgūv（瑟古¯弗），Ḥètsřōn（鹤茨啰¯恩）的儿子
 
 ## 读音
 
@@ -8,29 +8,29 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Səgūv* / שְׂגוּב）。这个名字的意思是“高举的”，放在高处，谁也够不着。
+（*Səgūv* / שְׂגוּב）（瑟古¯弗）。这个名字的意思是“高举的”，放在高处，谁也够不着。
 
 ## 六十岁男人的孩子
 
-[[Ḥetsron-fils-de-Perets|Ḥètsřōn]] 再娶的时候，儿子们都已经长大了。他娶的是 [[Makhir-fils-de-Menashsheh|Mākhīř]] 的一个女儿，属于另一个支派 [[Menashsheh|Mənashshèh]]。文本写出了他的年纪：六十岁。Səgūv 就是这样生下来的（*历代志上* 2:21）。
+[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）再娶的时候，儿子们都已经长大了。他娶的是 [[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔）的一个女儿，属于另一个支派 [[Menashsheh|Mənashshèh]]（默纳什榭°）。文本写出了他的年纪：六十岁。Səgūv（瑟古¯弗）就是这样生下来的（*历代志上* 2:21）。
 
-因为母亲，他和 [[Yarden|Yařdén]] 以东的 [[Gilʿad|Gilʿād]] 连在一起。他的儿子 [[Yaʾir-fils-de-Seguv|Yāʾīř]] 后来就在那里拥有二十三座城（*历代志上* 2:22）。[[Yehudah|Yəhūdāh]] 的一个分支就这样在远离族人的地方扎下了根。
+因为母亲，他和 [[Yarden|Yařdén]]（雅尔代恩）以东的 [[Gilʿad|Gilʿād]]（吉勒亚¯德）连在一起。他的儿子 [[Yaʾir-fils-de-Seguv|Yāʾīř]]（雅¯以¯尔）后来就在那里拥有二十三座城（*历代志上* 2:22）。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的一个分支就这样在远离族人的地方扎下了根。
 
 ## 另见
 
-家人：父亲 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]。
+家人：父亲 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）。
 
-兄弟：[[Ram-fils-de-Ḥetsron|Řām]]、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]、[[Kalev-fils-de-Ḥetsron|Kālév]] 和 [[ʾAshḥur|ʾAshḥūř]]。
+兄弟：[[Ram-fils-de-Ḥetsron|Řām]]（喇¯姆）、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）、[[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）和 [[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔）。
 
-儿子：[[Yaʾir-fils-de-Seguv|Yāʾīř]]。
+儿子：[[Yaʾir-fils-de-Seguv|Yāʾīř]]（雅¯以¯尔）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Seguv-fils-de-Ḥiʾel|Səgūv，Ḥīʾél 的儿子]]
+- [[Seguv-fils-de-Ḥiʾel|Səgūv（瑟古¯弗），Ḥīʾél（希¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 

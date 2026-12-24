@@ -1,4 +1,4 @@
-# Tōviyyāh，一个来历不明的家族的祖先
+# Tōviyyāh（托¯维伊雅¯°），一个来历不明的家族的祖先
 
 ## 读音
 
@@ -8,20 +8,20 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Tōviyyāh* / טוֹבִיָּה）的意思是“Yāh 是我的好处”。里面听得见 **tōv** 这个词，好。Yāh 是 **YHWH** 的简短形式。
+（*Tōviyyāh* / טוֹבִיָּה）（托¯维伊雅¯°）的意思是“Yāh 是我的好处”。里面听得见 **tōv**（托¯弗）这个词，好。Yāh 是 **YHWH** 的简短形式。
 
-## 名字是 Yisřāʾél 的，出身却没有凭据
+## 名字是 Yisřāʾél（易斯喇¯埃勒）的，出身却没有凭据
 
-Tōviyyāh 这个名字说到了 **YHWH**。可是他的后代从 [[Bavel|Bāvèl]] 回来以后，拿不出凭据证明自己的家族属于 [[Yisraʾel|Yisřāʾél]]（*以斯拉记* 2:59-60；*尼希米记* 7:62）。后来，另一个和 [[ʿAmmon|ʿAmmōn]] 人有关系的 [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] 会跟 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 作对（*尼希米记* 2:10）。有人猜想他就出自这一家。文本没有这样说。
+Tōviyyāh（托¯维伊雅¯°）这个名字说到了 **YHWH**。可是他的后代从 [[Bavel|Bāvèl]]（巴¯苇勒）回来以后，拿不出凭据证明自己的家族属于 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒；*以斯拉记* 2:59-60；*尼希米记* 7:62）。后来，另一个和 [[ʿAmmon|ʿAmmōn]]（亚姆摩¯恩）人有关系的 [[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（托¯维伊雅¯°）会跟 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）作对（*尼希米记* 2:10）。有人猜想他就出自这一家。文本没有这样说。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Toviyyah-l-ʿAmmoni|Tōviyyāh，ʿAmmonī]]
-- [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh，和 Ḥèlday 一起从 Bāvèl 来的人]]
+- [[Toviyyah-l-ʿAmmoni|Tōviyyāh（托¯维伊雅¯°），ʿAmmonī（亚姆摩尼¯）]]
+- [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh（托¯维伊雅¯°），和 Ḥèlday（鹤勒达伊）一起从 Bāvèl（巴¯苇勒）来的人]]
 
 ## 我们从哪里知道
 

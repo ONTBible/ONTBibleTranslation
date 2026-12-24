@@ -1,4 +1,4 @@
-# Zəkhařyāhū、Bənāyāhの息子
+# Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Bənāyāh（ベ˘ナーヤー）の息子
 
 ## 発音
 
@@ -10,36 +10,36 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ)は「Yāhūは思い出した」という意味で、*zākhař*（思い出す）から来ています。Yāhūは**YHWH**の短い形です。
+(*Zəkhařyāhū* / זְכַרְיָהוּ)（ゼ˘ッハㇽヤーフー）は「Yāhūは思い出した」という意味で、*zākhař*（思い出す）から来ています。Yāhūは**YHWH**の短い形です。
 
-## Yaḥăzīʾélの父
+## Yaḥăzīʾél（ヤʿハ˘ズィーエーㇽ゚）の父
 
-[[Moʾav|Mōʾāv]]と[[ʿAmmon|ʿAmmōn]]が[[Yehudah|Yəhūdāh]]に攻めて来ます。**mèlèkh**の[[Yehoshafat|Yəhōshāfāt]]は民みなの前で祈り、こう結びます。「*わたしたちは、どうすればよいか分かりません*」（*歴代誌下* 20:12）。
+[[Moʾav|Mōʾāv]]（モーアーヴ）と[[ʿAmmon|ʿAmmōn]]（ʿアㇺモーン）が[[Yehudah|Yəhūdāh]]（イェ˘フーダー）に攻めて来ます。**mèlèkh**（メレ゚ッㇸ）の[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）は民みなの前で祈り、こう結びます。「*わたしたちは、どうすればよいか分かりません*」（*歴代誌下* 20:12）。
 
-すると、Zəkhařyāhūの息子[[Yaḥaziʾel|Yaḥăzīʾél]]が、**qāhāl**、集まった人々の真ん中で語り始めます（*歴代誌下* 20:14）。彼は、恐れるなと言います。「*この戦いはあなたたちのものではない、**ʾĔlohīm**のものだ*」（*歴代誌下* 20:15）。Zəkhařyāhūについて本文が挙げるのは、名と家族だけです。
+すると、Zəkhařyāhū（ゼ˘ッハㇽヤーフー）の息子[[Yaḥaziʾel|Yaḥăzīʾél]]（ヤʿハ˘ズィーエーㇽ゚）が、**qāhāl**（ʿカーハーㇽ゚）、集まった人々の真ん中で語り始めます（*歴代誌下* 20:14）。彼は、恐れるなと言います。「*この戦いはあなたたちのものではない、**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）のものだ*」（*歴代誌下* 20:15）。Zəkhařyāhū（ゼ˘ッハㇽヤーフー）について本文が挙げるのは、名と家族だけです。
 
 ## あわせて読む
 
-家：父[[Benayah-fils-de-Yeʿiʾel|Bənāyāh]]。
+家：父[[Benayah-fils-de-Yeʿiʾel|Bənāyāh]]（ベ˘ナーヤー）。
 
-息子：[[Yaḥaziʾel|Yaḥăzīʾél]]。
+息子：[[Yaḥaziʾel|Yaḥăzīʾél]]（ヤʿハ˘ズィーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū、Řəʾūvénの部族の人]]
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū、ʿUzziyyāhūの時代の人]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū、Yoʾshiyyāhūの時代の神殿の長]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū、ʾĀsāfの子孫]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū、Məshèlèmyāhūの息子]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū、Yishshiyyāhの息子]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū、Yəhōshāfātの息子]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū、Yəvèřèkhyāhūの息子]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū、Ḥosāhの息子]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū、Yiddōの父]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Řəʾūvén（レ˘ウーヴェーン）の部族の人]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の時代の人]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代の神殿の長]]
+- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、ʾĀsāf（アーサーㇷ）の子孫]]
+- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
+- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yishshiyyāh（イィッシッヤー）の息子]]
+- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yəvèřèkhyāhū（イェ˘ヴェレッㇸヤーフー）の息子]]
+- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Ḥosāh（ʿホサー）の息子]]
+- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yiddō（イィッドー）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Tsādōq、Nəḥèmyāhの時代の民の長
+# Tsādōq（ツァードーʿㇰ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *ts*：「ツ」の最初の音。一息で出します。
 - *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Tsādōq* / צָדוֹק)は「正しい」という意味です。まっすぐなものを言う**tsədāqāh**と同じ仲間の語です。
+(*Tsādōq* / צָדוֹק)（ツァードーʿㇰ）は「正しい」という意味です。まっすぐなものを言う**tsədāqāh**（ツェ˘ダーʿカー）と同じ仲間の語です。
 
 ## 城壁のときと同じ並び？
 
-Tsādōqは、民の長たちの二十五番目です。隣は[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]]です（*ネヘミヤ記* 10:22 (10:21)）。
+Tsādōq（ツァードーʿㇰ）は、民の長たちの二十五番目です。隣は[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]]（メ˘シェーザヴエーㇽ゚）です（*ネヘミヤ記* 10:22 (10:21)）。
 
-城壁では、[[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]]の息子の[[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]]が、ある[[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]]の孫のすぐ隣で働いていました（*ネヘミヤ記* 3:4）。ですから、二つの家族は隣どうしで、これも同じ[[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]]かもしれません。けれども、自分の家の前の城壁を直した別の[[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]]がいて、三人目は書記です（*ネヘミヤ記* 3:29と13:13）。どれとも決められません。
+城壁では、[[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]]（バʿア˘ナーʾ）の息子の[[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]]（ツァードーʿㇰ）が、ある[[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]]（メ˘シェーザヴエーㇽ゚）の孫のすぐ隣で働いていました（*ネヘミヤ記* 3:4）。ですから、二つの家族は隣どうしで、これも同じ[[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]]（ツァードーʿㇰ）かもしれません。けれども、自分の家の前の城壁を直した別の[[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]]（ツァードーʿㇰ）がいて、三人目は書記です（*ネヘミヤ記* 3:29と13:13）。どれとも決められません。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Tsadoq-fils-d-Azor|Tsādōq、Azōrの息子]]
-- [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq、Baʿănāʾの息子]]
-- [[Tsadoq-fils-de-ʾImmer|Tsādōq、ʾImméřの息子]]
-- [[Tsadoq-le-kohen-de-Dawid|Tsādōq、Dāwidのkohén]]
-- [[Tsadoq-le-scribe|Tsādōq、書記]]
-- [[Tsadoq-pere-de-Shallum|Tsādōq、Shallūmの父]]
-- [[Tsadoq-pere-de-Yerushaʾ|Tsādōq、Yəřūshāʾの父]]
+- [[Tsadoq-fils-d-Azor|Tsādōq（ツァードーʿㇰ）、Azōr（アゾーㇽ′）の息子]]
+- [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq（ツァードーʿㇰ）、Baʿănāʾ（バʿア˘ナーʾ）の息子]]
+- [[Tsadoq-fils-de-ʾImmer|Tsādōq（ツァードーʿㇰ）、ʾImméř（イㇺメーㇽ）の息子]]
+- [[Tsadoq-le-kohen-de-Dawid|Tsādōq（ツァードーʿㇰ）、Dāwid（ダーウィㇳ゙）のkohén（コヘーン）]]
+- [[Tsadoq-le-scribe|Tsādōq（ツァードーʿㇰ）、書記]]
+- [[Tsadoq-pere-de-Shallum|Tsādōq（ツァードーʿㇰ）、Shallūm（シャッル゚ーㇺ）の父]]
+- [[Tsadoq-pere-de-Yerushaʾ|Tsādōq（ツァードーʿㇰ）、Yəřūshāʾ（イェ˘ルーシャーʾ）の父]]
 
 ## どうして分かるのか
 

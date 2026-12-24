@@ -1,4 +1,4 @@
-# Taḥan、Tèlaḥの息子
+# Taḥan（タʿハン）、Tèlaḥ（テラ゚ʿㇵ）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Taḥan* / תַּחַן)。この名の意味は分かっていません。
+(*Taḥan* / תַּחַן)（タʿハン）。この名の意味は分かっていません。
 
-## Yəhōshuaʿの五代前
+## Yəhōshuaʿ（イェ˘ホーシュァʿ）の五代前
 
-Taḥanは、[[Telaḥ|Tèlaḥ]]の息子で、[[Laʿdan|Laʿdān]]の父です（*歴代誌上* 7:25-26）。彼から[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]まで、五人が生まれます。[[Laʿdan|Laʿdān]]、[[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]]、[[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]、[[Nun|Nūn]]、[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]です。
+Taḥan（タʿハン）は、[[Telaḥ|Tèlaḥ]]（テラ゚ʿㇵ）の息子で、[[Laʿdan|Laʿdān]]（ラ゚ʿァダーン）の父です（*歴代誌上* 7:25-26）。彼から[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（イェ˘ホーシュァʿ）まで、五人が生まれます。[[Laʿdan|Laʿdān]]（ラ゚ʿァダーン）、[[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]]（ʿアㇺミーフーㇳ゙）、[[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]（エ˘リ゚ーシャーマーʿァ）、[[Nun|Nūn]]（ヌーン）、[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（イェ˘ホーシュァʿ）です。
 
-[[Taḥan-fils-d-ʾEfrayim|もう一人のTaḥan]]は、[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]の息子とされていて、部族の一族の一つがその名を持っています（*民数記* 26:35）。
+[[Taḥan-fils-d-ʾEfrayim|もう一人のTaḥan（タʿハン）]]は、[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（エㇷライィㇺ）の息子とされていて、部族の一族の一つがその名を持っています（*民数記* 26:35）。
 
 ## あわせて読む
 
-家：父[[Telaḥ|Tèlaḥ]]。
+家：父[[Telaḥ|Tèlaḥ]]（テラ゚ʿㇵ）。
 
-息子：[[Laʿdan|Laʿdān]]。
+息子：[[Laʿdan|Laʿdān]]（ラ゚ʿァダーン）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Taḥan-fils-d-ʾEfrayim|Taḥan、ʾÈfřayimの息子]]
+- [[Taḥan-fils-d-ʾEfrayim|Taḥan（タʿハン）、ʾÈfřayim（エㇷライィㇺ）の息子]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Pədāyāh、Zəvūdāhの父
+# Pədāyāh（ペ˘ダーヤー）、Zəvūdāh（ゼ˘ヴゥーダー）の父
 
 ## 発音
 
@@ -7,29 +7,29 @@
 - *pe*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pədāyāh* / פְּדָיָה)。この名は「Yāhは買い戻した」という意味です。人を自由にするために代価を払うような意味です。*Yāh*は**YHWH**の短い形です。
+(*Pədāyāh* / פְּדָיָה)（ペ˘ダーヤー）。この名は「Yāhは買い戻した」という意味です。人を自由にするために代価を払うような意味です。*Yāh*は**YHWH**の短い形です。
 
-## Řūmāhの人
+## Řūmāh（ルーマー）の人
 
-Pədāyāhは[[Rumah|Řūmāh]]の人です。聖書がこの地の名を挙げるのは、ここだけです。娘の[[Zevudah|Zəvūdāh]]は、**mèlèkh**である[[Yoʾshiyyahu|Yoʾshiyyāhū]]の家に入りました。
+Pədāyāh（ペ˘ダーヤー）は[[Rumah|Řūmāh]]（ルーマー）の人です。聖書がこの地の名を挙げるのは、ここだけです。娘の[[Zevudah|Zəvūdāh]]（ゼ˘ヴゥーダー）は、**mèlèkh**（メレ゚ッㇸ）である[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）の家に入りました。
 
-二人の息子[[Yehoyaqim|Yəhōyāqīm]]は、[[Yerushalayim|Yəřūshālayim]]で11年治めます。本文は、この王を紹介するときに母の名を挙げ、それから母の父の名を挙げます（*列王記下* 23:36）。Pədāyāhについて、ほかには何も分かりません。
+二人の息子[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で11年治めます。本文は、この王を紹介するときに母の名を挙げ、それから母の父の名を挙げます（*列王記下* 23:36）。Pədāyāh（ペ˘ダーヤー）について、ほかには何も分かりません。
 
 ## あわせて読む
 
-娘：[[Zevudah|Zəvūdāh]]。
+娘：[[Zevudah|Zəvūdāh]]（ゼ˘ヴゥーダー）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh、倉の番人であるLéwī]]
-- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh、ʿÈzřāʾの左に立つ人]]
-- [[Pedayah-fils-de-Parʿosh|Pədāyāh、Pařʿoshの息子]]
-- [[Pedayah-fils-de-Qolayah|Pədāyāh、Qōlāyāhの息子]]
-- [[Pedayah-pere-de-Zerubbavel|Pədāyāh、Zəřubbāvèlの父]]
+- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh（ペ˘ダーヤー）、倉の番人であるLéwī（レ゚ーウィー）]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh（ペ˘ダーヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Pedayah-fils-de-Parʿosh|Pədāyāh（ペ˘ダーヤー）、Pařʿosh（パㇽʿオㇱ）の息子]]
+- [[Pedayah-fils-de-Qolayah|Pədāyāh（ペ˘ダーヤー）、Qōlāyāh（ʿコーラ゚ーヤー）の息子]]
+- [[Pedayah-pere-de-Zerubbavel|Pədāyāh（ペ˘ダーヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Yidbāsh
+# Yidbāsh（イィㇳ゙バーㇱ）
 
 ## 発音
 
@@ -6,19 +6,19 @@
 
 - *sh*：「シャ」の最初の音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yidbāsh* / יִדְבָּשׁ)。*dəvash*、蜜、から来た名かもしれません。
+(*Yidbāsh* / יִדְבָּשׁ)（イィㇳ゙バーㇱ）。*dəvash*、蜜、から来た名かもしれません。
 
-## ʿÉtāmの兄弟の一人
+## ʿÉtām（ʿエーターㇺ）の兄弟の一人
 
-Yidbāshは、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]と[[Yishmaʾ|Yishmāʾ]]に続く、三人兄弟の三番目です（*歴代誌上* 4:3）。節の始めは意味がはっきりしません。一語ずつたどると、「*そしてこれらは、[[ʿEtam|ʿÉtām]]の父*」となります。三人は[[ʿEtam|ʿÉtām]]の町を開いた人の息子たちだとも、三人が一緒にこの町を開いたのだとも読めます。[[ʿEtam|ʿÉtām]]は[[Yehudah|Yəhūdāh]]の町です。後に、王[[Reḥavʿam|Řəḥavʿām]]がその周りに城壁をめぐらせました（*歴代誌下* 11:6）。
+Yidbāsh（イィㇳ゙バーㇱ）は、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）と[[Yishmaʾ|Yishmāʾ]]（イィㇱマーʾ）に続く、三人兄弟の三番目です（*歴代誌上* 4:3）。節の始めは意味がはっきりしません。一語ずつたどると、「*そしてこれらは、[[ʿEtam|ʿÉtām]]（ʿエーターㇺ）の父*」となります。三人は[[ʿEtam|ʿÉtām]]（ʿエーターㇺ）の町を開いた人の息子たちだとも、三人が一緒にこの町を開いたのだとも読めます。[[ʿEtam|ʿÉtām]]（ʿエーターㇺ）は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の町です。後に、王[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）がその周りに城壁をめぐらせました（*歴代誌下* 11:6）。
 
 ## あわせて読む
 
-家：父[[Ḥur-de-Yehudah|Ḥūř]]。
+家：父[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）。
 
-兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]、[[Shoval-fils-de-Ḥur|Shōvāl]]、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]、[[Ḥaref|Ḥāřéf]]、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]、[[Yishmaʾ|Yishmāʾ]]、[[ha-Tslelponi|ha-Tslèlpōnī]]、[[Penuʾel-pere-de-Gedor|Pənūʾél]]、[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]。
+兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（ウーリー）、[[Shoval-fils-de-Ḥur|Shōvāl]]（ショーヴァーㇽ゚）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（サㇽ゚マーʾ）、[[Ḥaref|Ḥāřéf]]（ʿハーレーㇷ）、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）、[[Yishmaʾ|Yishmāʾ]]（イィㇱマーʾ）、[[ha-Tslelponi|ha-Tslèlpōnī]]（ハ＝ツレ゚ㇽ゚ポーニー）、[[Penuʾel-pere-de-Gedor|Pənūʾél]]（ペ˘ヌーエーㇽ゚）、[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（ʿエーゼㇽ）。
 
 ## どうして分かるのか
 

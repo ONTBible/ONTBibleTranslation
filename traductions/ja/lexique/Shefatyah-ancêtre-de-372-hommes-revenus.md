@@ -1,4 +1,4 @@
-# Shəfatyāh、帰還した372人の先祖
+# Shəfatyāh（シェ˘ファㇳヤー）、帰還した372人の先祖
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *she*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəfatyāh* / שְׁפַטְיָה)は「**YHWH**は裁いた」という意味です。誰かのために正しい裁きをした、ということです。
+(*Shəfatyāh* / שְׁפַטְיָה)（シェ˘ファㇳヤー）は「**YHWH**は裁いた」という意味です。誰かのために正しい裁きをした、ということです。
 
 ## 一覧の二番目の一族
 
-民が[[Zerubbavel|Zəřubbāvèl]]とともに[[Bavel|Bāvèl]]から帰るとき、一族ごとに数えられます。Shəfatyāhの一族は、[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]の子らに続く二番目で、372人です（*エズラ記* 2:4）。この一覧を書き写した[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]も、同じ数を挙げています（*ネヘミヤ記* 7:9）。先のほうでは、[[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəlomohのしもべたち]]の中にも、この名の一族がいます（*エズラ記* 2:57）。
+民が[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰るとき、一族ごとに数えられます。Shəfatyāh（シェ˘ファㇳヤー）の一族は、[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（パㇽʿオㇱ）の子らに続く二番目で、372人です（*エズラ記* 2:4）。この一覧を書き写した[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）も、同じ数を挙げています（*ネヘミヤ記* 7:9）。先のほうでは、[[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəlomoh（シェ˘ロ゚モ）のしもべたち]]の中にも、この名の一族がいます（*エズラ記* 2:57）。
 
 ## さらに八十人
 
-一族の一部は、[[Bavel|Bāvèl]]に残っていました。何年もたって、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]が二度目の出発の用意をします。Shəfatyāhの氏族からは、[[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]]の子[[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]]が、八十人の男とともに来ます（*エズラ記* 8:8）。この書は旅のことを語っています。敵が待ち伏せしているかもしれない道でした。それでも旅人たちは、無事に[[Yerushalayim|Yəřūshālayim]]に着きます（*エズラ記* 8:31-32）。
+一族の一部は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）に残っていました。何年もたって、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）が二度目の出発の用意をします。Shəfatyāh（シェ˘ファㇳヤー）の氏族からは、[[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]]（ミーッハーエーㇽ゚）の子[[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）が、八十人の男とともに来ます（*エズラ記* 8:8）。この書は旅のことを語っています。敵が待ち伏せしているかもしれない道でした。それでも旅人たちは、無事に[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に着きます（*エズラ記* 8:31-32）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh、Shəlomohのしもべたちの先祖]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh、Dāwidの息子]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh、Mahălalʾélの息子]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh、Mattānの息子]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh、Řəʿūʾélの息子]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh（シェ˘ファㇳヤー）、Shəlomoh（シェ˘ロ゚モ）のしもべたちの先祖]]
+- [[Shefatyah-fils-de-Dawid|Shəfatyāh（シェ˘ファㇳヤー）、Dāwid（ダーウィㇳ゙）の息子]]
+- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh（シェ˘ファㇳヤー）、Mahălalʾél（マハ˘ラ゚ㇽ゚エーㇽ゚）の息子]]
+- [[Shefatyah-fils-de-Mattan|Shəfatyāh（シェ˘ファㇳヤー）、Mattān（マッターン）の息子]]
+- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh（シェ˘ファㇳヤー）、Řəʿūʾél（レ˘ʿウーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

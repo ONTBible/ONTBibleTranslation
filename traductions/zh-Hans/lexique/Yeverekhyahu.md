@@ -1,4 +1,4 @@
-# Yəvèřèkhyāhū
+# Yəvèřèkhyāhū（耶苇咧赫雅¯胡¯）
 
 ## 读音
 
@@ -11,19 +11,19 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəvèřèkhyāhū* / יְבֶרֶכְיָהוּ）的意思是“Yāhū 祝福”，说得更准确些：他给人东西，让人能活，能结果实。*Yāhū* 是 **YHWH** 的简短形式。
+（*Yəvèřèkhyāhū* / יְבֶרֶכְיָהוּ）（耶苇咧赫雅¯胡¯）的意思是“Yāhū 祝福”，说得更准确些：他给人东西，让人能活，能结果实。*Yāhū* 是 **YHWH** 的简短形式。
 
 ## 一个父亲的全名
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] 要在一块大板上写一句话，需要两个可靠的见证人。一个是 **kohén** [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]]，另一个是 [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]]，“*Yəvèřèkhyāhū 的儿子*”（*以赛亚书* 8:2）。
+[[Yeshaʿyahu|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）要在一块大板上写一句话，需要两个可靠的见证人。一个是 **kohén**（科亥恩） [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]]（乌¯哩伊雅¯°），另一个是 [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]]（泽桦尔雅¯胡¯），“*Yəvèřèkhyāhū（耶苇咧赫雅¯胡¯）的儿子*”（*以赛亚书* 8:2）。
 
-关于 Yəvèřèkhyāhū，我们只知道这些。在别处，这个名字几乎总是少写第一个音节：Bèřèkhyāh。
+关于 Yəvèřèkhyāhū（耶苇咧赫雅¯胡¯），我们只知道这些。在别处，这个名字几乎总是少写第一个音节：Bèřèkhyāh（别咧赫雅¯°）。
 
 ## 另见
 
-儿子：[[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]]。
+儿子：[[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]]（泽桦尔雅¯胡¯）。
 
 ## 我们从哪里知道
 

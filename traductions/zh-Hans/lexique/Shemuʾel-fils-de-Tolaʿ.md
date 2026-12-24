@@ -1,4 +1,4 @@
-# Shəmūʾél，Tōlāʿ 的儿子
+# Shəmūʾél（舍穆¯埃勒），Tōlāʿ（托¯拉¯鄂）的儿子
 
 ## 读音
 
@@ -9,28 +9,28 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shəmūʾél* / שְׁמוּאֵל）。这个名字的意思大概是“**ʾÉl** 的名字”，上帝的名字。
+（*Shəmūʾél* / שְׁמוּאֵל）（舍穆¯埃勒）。这个名字的意思大概是“**ʾÉl**（埃勒）的名字”，上帝的名字。
 
-## 与那位 nāvīʾ 同名
+## 与那位 nāvīʾ（纳¯维¯′）同名
 
-[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]] 有六个儿子，属于 [[Yissakhar|Yissākhāř]] 支派，这个 Shəmūʾél 是最后提到的一个（*历代志上* 7:2）。他是一个善战家族的首领。
+[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（托¯拉¯鄂）有六个儿子，属于 [[Yissakhar|Yissākhāř]]（易斯萨¯桦¯尔）支派，这个 Shəmūʾél（舍穆¯埃勒）是最后提到的一个（*历代志上* 7:2）。他是一个善战家族的首领。
 
-不要把他当成那位伟大的 [[Shemuʾel|Shəmūʾél]]，那位 **nāvīʾ**：他传 **YHWH** 的话，又把油倒在 Dāwid 头上。那一位是 [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]] 的儿子。
+不要把他当成那位伟大的 [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒），那位 **nāvīʾ**（纳¯维¯′）：他传 **YHWH** 的话，又把油倒在 Dāwid（达¯威德）头上。那一位是 [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]]（艾勒喀¯纳¯°）的儿子。
 
 ## 另见
 
-家人：父亲 [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]。
+家人：父亲 [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（托¯拉¯鄂）。
 
-兄弟：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]、[[Refayah-fils-de-Tolaʿ|Řəfāyāh]]、[[Yeriʾel|Yəřīʾél]]、[[Yaḥmay]] 和 [[Yivsam|Yivsām]]。
+兄弟：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（伍兹济¯）、[[Refayah-fils-de-Tolaʿ|Řəfāyāh]]（叻法¯雅¯°）、[[Yeriʾel|Yəřīʾél]]（耶哩¯埃勒）、[[Yaḥmay]]（雅合玛伊）和 [[Yivsam|Yivsām]]（易弗萨¯姆）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Shemuʾel|Shəmūʾél，ʾÈlqānāh 的儿子]]
-- [[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél，ʿAmmīhūd 的儿子]]
+- [[Shemuʾel|Shəmūʾél（舍穆¯埃勒），ʾÈlqānāh（艾勒喀¯纳¯°）的儿子]]
+- [[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél（舍穆¯埃勒），ʿAmmīhūd（亚姆米¯胡¯德）的儿子]]
 
 ## 我们从哪里知道
 

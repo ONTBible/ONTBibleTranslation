@@ -1,4 +1,4 @@
-# Yishwāh
+# Yishwāh（イィㇱワー）
 
 ## 発音
 
@@ -8,21 +8,21 @@
 - *w*：「ワ」の最初の音。唇をしっかり丸めます。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yishwāh* / יִשְׁוָה)。この名の意味は分かっていません。等しい、という動詞*shāwāh*に似ています。
+(*Yishwāh* / יִשְׁוָה)（イィㇱワー）。この名の意味は分かっていません。等しい、という動詞*shāwāh*に似ています。
 
 ## ほとんど同じ名の二人の兄弟
 
-[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]には、Yishwāhという息子がいて、次に[[Yishwi-fils-d-ʾAsher|Yishwī]]という息子がいます（*創世記* 46:17、*歴代誌上* 7:30）。ヘブライ語では、終わりの文字が違うだけです。
+[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（アーシェーㇽ）には、Yishwāh（イィㇱワー）という息子がいて、次に[[Yishwi-fils-d-ʾAsher|Yishwī]]（イィㇱウィー）という息子がいます（*創世記* 46:17、*歴代誌上* 7:30）。ヘブライ語では、終わりの文字が違うだけです。
 
-[[Yarden|Yařdén]]のほとりで、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]の氏族が数えられます。[[Yishwi-fils-d-ʾAsher|Yishwī]]の氏族はありますが、Yishwāhの氏族はありません（*民数記* 26:44）。子孫がいなかったのかもしれません。同じ名が二度書き写されただけなのかもしれません。本文からは決められません。
+[[Yarden|Yařdén]]（ヤㇽデーン）のほとりで、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（アーシェーㇽ）の氏族が数えられます。[[Yishwi-fils-d-ʾAsher|Yishwī]]（イィㇱウィー）の氏族はありますが、Yishwāh（イィㇱワー）の氏族はありません（*民数記* 26:44）。子孫がいなかったのかもしれません。同じ名が二度書き写されただけなのかもしれません。本文からは決められません。
 
 ## あわせて読む
 
-家：父[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]。
+家：父[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（アーシェーㇽ）。
 
-兄弟姉妹：[[Yimnah-fils-d-ʾAsher|Yimnāh]]、[[Yishwi-fils-d-ʾAsher|Yishwī]]、[[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]、[[Seraḥ|Sèřaḥ]]。
+兄弟姉妹：[[Yimnah-fils-d-ʾAsher|Yimnāh]]（イィㇺナー）、[[Yishwi-fils-d-ʾAsher|Yishwī]]（イィㇱウィー）、[[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]（ベ˘リーʿアー）、[[Seraḥ|Sèřaḥ]]（セラʿㇵ）。
 
 ## どうして分かるのか
 

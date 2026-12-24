@@ -1,4 +1,4 @@
-# Yizřaḥyāh、ʿUzzīの息子
+# Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）、ʿUzzī（ʿウッズィー）の息子
 
 ## 発音
 
@@ -8,25 +8,25 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yizřaḥyāh* / יִזְרַחְיָה)。「Yāhはのぼる」または「Yāhは輝く」という意味の名です。日の出に使う動詞が入っています。Yāhは**YHWH**の短い形です。
+(*Yizřaḥyāh* / יִזְרַחְיָה)（イィㇲ゙ラʿㇵヤー）。「Yāhはのぼる」または「Yāhは輝く」という意味の名です。日の出に使う動詞が入っています。Yāhは**YHWH**の短い形です。
 
-## ʿUzzīの、名の挙がるただ一人の息子
+## ʿUzzī（ʿウッズィー）の、名の挙がるただ一人の息子
 
-節は「[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]*の息子たち*」と複数で始まり、Yizřaḥyāhという名を一つだけ挙げます（*歴代誌上* 7:3）。家は彼を通して続きます。彼には四人の息子がいて、本文は五人の長と言います。Yizřaḥyāhは、おそらく子どもたちと一緒に数えられた五人目です。[[Yissakhar|Yissākhāř]]の部族の人々です。
+節は「[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（ʿウッズィー）*の息子たち*」と複数で始まり、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）という名を一つだけ挙げます（*歴代誌上* 7:3）。家は彼を通して続きます。彼には四人の息子がいて、本文は五人の長と言います。Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）は、おそらく子どもたちと一緒に数えられた五人目です。[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の部族の人々です。
 
 ## あわせて読む
 
-家：父[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]。
+家：父[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（ʿウッズィー）。
 
-子ども：[[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]]、[[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh]]、[[Yoʾel-fils-de-Yizraḥyah|Yōʾél]]、[[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh]]。
+子ども：[[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）、[[Yoʾel-fils-de-Yizraḥyah|Yōʾél]]（ヨーエーㇽ゚）、[[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh]]（イィッシッヤー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Yizraḥyah-chef-des-chanteurs|Yizřaḥyāh、歌い手の長]]
+- [[Yizraḥyah-chef-des-chanteurs|Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）、歌い手の長]]
 
 ## どうして分かるのか
 

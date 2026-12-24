@@ -1,4 +1,4 @@
-# Mishmāʿ、Mivsāmの息子
+# Mishmāʿ（ミㇱマーʿァ）、Mivsām（ミヴサーㇺ）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *sh*：「シャ」の最初の音です。
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mishmāʿ* / מִשְׁמָע)。この名は、聞く、という動詞*shāmaʿ*から来ています。「聞こえるもの」という意味です。
+(*Mishmāʿ* / מִשְׁמָע)（ミㇱマーʿァ）。この名は、聞く、という動詞*shāmaʿ*から来ています。「聞こえるもの」という意味です。
 
 ## 出発点
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]の一覧は、一世代に一人ずつ、息子から息子へと下っていきます。[[Shallum-fils-de-Shaʾul|Shallum]]、[[Mivsam-fils-de-Shallum|Mivsām]]、Mishmāʿ。そこでいったん止まり、彼からまた始まります。「*そしてMishmāʿの子らは*」（*歴代誌上* 4:25-26）。続くのは、[[Ḥammuʾel|Ḥammūʾél]]、[[Zakkur-fils-de-Ḥammuʾel|Zakkūř]]、[[Shimʿi-fils-de-Zakkur|Shimʿī]]です。
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の一覧は、一世代に一人ずつ、息子から息子へと下っていきます。[[Shallum-fils-de-Shaʾul|Shallum]]（シャッル゚ㇺ）、[[Mivsam-fils-de-Shallum|Mivsām]]（ミヴサーㇺ）、Mishmāʿ（ミㇱマーʿァ）。そこでいったん止まり、彼からまた始まります。「*そしてMishmāʿ（ミㇱマーʿァ）の子らは*」（*歴代誌上* 4:25-26）。続くのは、[[Ḥammuʾel|Ḥammūʾél]]（ʿハㇺムーエーㇽ゚）、[[Zakkur-fils-de-Ḥammuʾel|Zakkūř]]（ザックーㇽ）、[[Shimʿi-fils-de-Zakkur|Shimʿī]]（シㇺʿイー）です。
 
-ですからMishmāʿは、部族の一つの枝が自分たちの先祖だと名のっていた人だったのでしょう。[[Yishmaʿeʾl|Yishmāʿéʾl]]の息子の一人も、同じ名を持っています（*創世記* 25:14）。
+ですからMishmāʿ（ミㇱマーʿァ）は、部族の一つの枝が自分たちの先祖だと名のっていた人だったのでしょう。[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の息子の一人も、同じ名を持っています（*創世記* 25:14）。
 
 ## あわせて読む
 
-家：父[[Mivsam-fils-de-Shallum|Mivsām]]。
+家：父[[Mivsam-fils-de-Shallum|Mivsām]]（ミヴサーㇺ）。
 
-息子：[[Ḥammuʾel|Ḥammūʾél]]。
+息子：[[Ḥammuʾel|Ḥammūʾél]]（ʿハㇺムーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ、Yishmāʿéʾlの息子]]
+- [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ（ミㇱマーʿァ）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の息子]]
 
 ## どうして分かるのか
 

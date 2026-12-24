@@ -1,4 +1,4 @@
-# Minyāmin，在 kohănīm 各城里分发的人
+# Minyāmin（米恩雅¯米恩），在 kohănīm（科哈˘尼¯姆）各城里分发的人
 
 ## 读音
 
@@ -6,19 +6,19 @@
 
 - *n*：要发出来：先发 *i*，再用舌尖抵住上齿龈发 *n*，“因”(yīn)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Minyāmin* / מִנְיָמִן）。里面听得出 *yāmīn*，右手。名字的意思也许是“出自右手”。
+（*Minyāmin* / מִנְיָמִן）（米恩雅¯米恩）。里面听得出 *yāmīn*（雅¯米¯恩），右手。名字的意思也许是“出自右手”。
 
-## 在 ʿÉdèn 和 Yéshūaʿ 之间
+## 在 ʿÉdèn（蔼戴恩）和 Yéshūaʿ（叶舒¯娅鄂）之间
 
-Minyāmin 是 [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]] 六个助手里的第二个（*历代志下* 31:15）。他们把礼物分给 **kohănīm**，按着供职的次序，一班一班地分。几个世纪以后，有一个 [[Minyamin-joueur-de-trompette-à-la-fête|Minyāmin]] 是 **kohén**，在 [[Yerushalayim|Yəřūshālayim]] 城墙的落成礼上吹号（*尼希米记* 12:41）。他们是不是一家，我们不知道。
+Minyāmin（米恩雅¯米恩）是 [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]]（廓¯嘞′）六个助手里的第二个（*历代志下* 31:15）。他们把礼物分给 **kohănīm**（科哈˘尼¯姆），按着供职的次序，一班一班地分。几个世纪以后，有一个 [[Minyamin-joueur-de-trompette-à-la-fête|Minyāmin]]（米恩雅¯米恩）是 **kohén**（科亥恩），在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）城墙的落成礼上吹号（*尼希米记* 12:41）。他们是不是一家，我们不知道。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Minyamin-joueur-de-trompette-à-la-fête|Minyāmīn，庆典上的吹号人]]
+- [[Minyamin-joueur-de-trompette-à-la-fête|Minyāmīn（米恩雅¯米¯恩），庆典上的吹号人]]
 
 ## 我们从哪里知道
 

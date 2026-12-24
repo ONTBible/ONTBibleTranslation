@@ -1,4 +1,4 @@
-# ʾĂḥītūv、Shallūmの祖父
+# ʾĂḥītūv（ア˘ʿヒートゥーヴ）、Shallūm（シャッル゚ーㇺ）の祖父
 
 ## 発音
 
@@ -9,32 +9,32 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂḥītūv* / אֲחִיטוּב)。この名は「わたしの兄弟は良さだ」という意味です。*ʾāḥ*、「兄弟」と、*tūv*、良いもの、とを合わせています。*tūv*は**tōv**と同じ仲間の語です。
+(*ʾĂḥītūv* / אֲחִיטוּב)（ア˘ʿヒートゥーヴ）。この名は「わたしの兄弟は良さだ」という意味です。*ʾāḥ*（アーʿㇵ）、「兄弟」と、*tūv*、良いもの、とを合わせています。*tūv*は**tōv**（トーヴ）と同じ仲間の語です。
 
 ## 同じ三つの名が、二度
 
-**kohănīm**の一覧では、まず[[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]]、[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]]、[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]と読めます（*歴代誌上* 5:33-34 (6:7-8)）。この[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]は、[[Dawid|Dāwid]]の下で仕える人です。四節あとに、同じ三つの名が同じ順で戻ってきます。[[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]]、ʾĂḥītūv、[[Tsadoq-pere-de-Shallum|Tsādōq]]です（*歴代誌上* 5:37-38 (6:11-12)）。ここで語っているのは、二番目のʾĂḥītūvです。
+**kohănīm**（コハ˘ニーㇺ）の一覧では、まず[[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]]（ア˘マㇽヤー）、[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]]（ア˘ʿヒートゥーヴ）、[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）と読めます（*歴代誌上* 5:33-34 (6:7-8)）。この[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の下で仕える人です。四節あとに、同じ三つの名が同じ順で戻ってきます。[[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]]（ア˘マㇽヤー）、ʾĂḥītūv（ア˘ʿヒートゥーヴ）、[[Tsadoq-pere-de-Shallum|Tsādōq]]（ツァードーʿㇰ）です（*歴代誌上* 5:37-38 (6:11-12)）。ここで語っているのは、二番目のʾĂḥītūv（ア˘ʿヒートゥーヴ）です。
 
 先祖の名を繰り返しつける家族なら、ありうることです。書き写した人が、同じ並びを二度書いてしまったのかもしれません。本文からは、どちらとも選べません。
 
-## ʿÈzřāʾの先祖
+## ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の先祖
 
-[[Bavel|Bāvèl]]から帰って来た書記[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の血筋は、彼を通っています。「[[Shallum-fils-de-Tsadoq|Shallūm]]*の子、[[Tsadoq-pere-de-Shallum|Tsādōq]]の子、ʾĂḥītūvの子*」（*エズラ記* 7:2）。生きたのは、[[Yehudah|Yəhūdāh]]の王たちの時代、神殿が焼ける何世代か前だったことになります。その生涯については、何も語られていません。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰って来た書記[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の血筋は、彼を通っています。「[[Shallum-fils-de-Tsadoq|Shallūm]]（シャッル゚ーㇺ）*の子、[[Tsadoq-pere-de-Shallum|Tsādōq]]（ツァードーʿㇰ）の子、ʾĂḥītūv（ア˘ʿヒートゥーヴ）の子*」（*エズラ記* 7:2）。生きたのは、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王たちの時代、神殿が焼ける何世代か前だったことになります。その生涯については、何も語られていません。
 
 ## あわせて読む
 
-家：父[[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]]。
+家：父[[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]]（ア˘マㇽヤー）。
 
-息子：[[Tsadoq-pere-de-Shallum|Tsādōq]]。
+息子：[[Tsadoq-pere-de-Shallum|Tsādōq]]（ツァードーʿㇰ）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv、Pīnəḥāsの息子]]
-- [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv、Dāwidのkohénの父]]
+- [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv（ア˘ʿヒトゥーヴ）、Pīnəḥās（ピーネ˘ʿハーㇲ）の息子]]
+- [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv（ア˘ʿヒートゥーヴ）、Dāwid（ダーウィㇳ゙）のkohén（コヘーン）の父]]
 
 ## どうして分かるのか
 

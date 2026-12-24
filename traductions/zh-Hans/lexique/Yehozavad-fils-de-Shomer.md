@@ -1,4 +1,4 @@
-# Yəhōzāvād，Shoméř 的儿子
+# Yəhōzāvād（耶荷¯扎¯瓦¯德），Shoméř（硕梅尔）的儿子
 
 ## 读音
 
@@ -9,28 +9,28 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *d*：要发出来，在词尾也一样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəhōzāvād* / יְהוֹזָבָד）。这个名字的意思是“**YHWH** 给了”。
+（*Yəhōzāvād* / יְהוֹזָבָד）（耶荷¯扎¯瓦¯德）。这个名字的意思是“**YHWH** 给了”。
 
 ## 在床上被杀的王
 
-Yəhōzāvād 是 **mèlèkh** [[Yoʾash|Yōʾāsh]] 的仆人。他和另一个仆人 [[Yozavad-fils-de-Shimʿat|Yōzāvād]] 一起，把王击杀了（*列王纪下* 12:22 (12:21)）。
+Yəhōzāvād（耶荷¯扎¯瓦¯德）是 **mèlèkh**（麦列赫） [[Yoʾash|Yōʾāsh]]（约¯阿¯什）的仆人。他和另一个仆人 [[Yozavad-fils-de-Shimʿat|Yōzāvād]]（约¯扎¯瓦¯德）一起，把王击杀了（*列王纪下* 12:22 (12:21)）。
 
-*历代志下* 24:25-26 说出了原因。**mèlèkh** 曾叫人杀了 **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] 的儿子，而 [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] 在他小时候救过他。他打仗受了伤，躺在床上。两个仆人为那血报仇，在床上把他杀了。
+*历代志下* 24:25-26 说出了原因。**mèlèkh**（麦列赫）曾叫人杀了 **kohén**（科亥恩） [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）的儿子，而 [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）在他小时候救过他。他打仗受了伤，躺在床上。两个仆人为那血报仇，在床上把他杀了。
 
-**mèlèkh** 的儿子 [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] 等到大权握稳了，才把凶手处死，但是留下了他们孩子的性命（*列王纪下* 14:5-6）。*历代志下*称 Yəhōzāvād 为“[[Moʾav|Mōʾāv]] *女人 [[Shimrit|Shimřīth]] 的儿子*”，原文写作 [[Moʾav|Mōʾāvīth]]。
+**mèlèkh**（麦列赫）的儿子 [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]]（阿˘玛茨雅¯胡¯）等到大权握稳了，才把凶手处死，但是留下了他们孩子的性命（*列王纪下* 14:5-6）。*历代志下*称 Yəhōzāvād（耶荷¯扎¯瓦¯德）为“[[Moʾav|Mōʾāv]]（摩¯阿¯弗）*女人 [[Shimrit|Shimřīth]]（席姆哩¯思）的儿子*”，原文写作 [[Moʾav|Mōʾāvīth]]（摩¯阿¯维¯思）。
 
 ## 另见
 
-家人：父亲 [[Shomer-pere-de-Yehozavad|Shoméř]]。
+家人：父亲 [[Shomer-pere-de-Yehozavad|Shoméř]]（硕梅尔）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Yehozavad-chef-d-armee-de-Yehoshafat|Yəhōzāvād，Yəhōshāfāt 的军队首领]]
-- [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād，ʿOvéd ʾĔdōm 的儿子]]
+- [[Yehozavad-chef-d-armee-de-Yehoshafat|Yəhōzāvād（耶荷¯扎¯瓦¯德），Yəhōshāfāt（耶荷¯沙¯法¯特）的军队首领]]
+- [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād（耶荷¯扎¯瓦¯德），ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）的儿子]]
 
 ## 我们从哪里知道
 

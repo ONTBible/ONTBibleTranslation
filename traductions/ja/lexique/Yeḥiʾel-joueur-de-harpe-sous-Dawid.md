@@ -1,4 +1,4 @@
-# Yəḥīʾél、Dāwidの時代の竪琴の奏者
+# Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Dāwid（ダーウィㇳ゙）の時代の竪琴の奏者
 
 ## 発音
 
@@ -8,34 +8,34 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəḥīʾél* / יְחִיאֵל)は「**ʾÉl**が生きますように」という意味です。**ʾÉl**は神の名の一つです。
+(*Yəḥīʾél* / יְחִיאֵל)（イェ˘ʿヒーエーㇽ゚）は「**ʾÉl**（エーㇽ゚）が生きますように」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## 喜びのために選ばれて
 
-[[Dawid|Dāwid]]は[[Lewi|Ləwiyyim]]の長たちに命じます。楽人を立てよ、「*喜びのうちに声を上げさせるために*」と（*歴代誌上* 15:16）。まず三人の師の名が挙げられます。Yəḥīʾélはその次、第二の位の兄弟たちの中にいます（*歴代誌上* 15:18）。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）は[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長たちに命じます。楽人を立てよ、「*喜びのうちに声を上げさせるために*」と（*歴代誌上* 15:16）。まず三人の師の名が挙げられます。Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）はその次、第二の位の兄弟たちの中にいます（*歴代誌上* 15:18）。
 
-彼は琴を受け持ちます（*歴代誌上* 15:20）。その日が来ると、叫び声と、角笛、ラッパ、シンバル、琴、竪琴の音が響きます。[[Yisraʾel|Yisřāʾél]]のみなが、**YHWH**の箱を運び上げるのです。
+彼は琴を受け持ちます（*歴代誌上* 15:20）。その日が来ると、叫び声と、角笛、ラッパ、シンバル、琴、竪琴の音が響きます。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）のみなが、**YHWH**の箱を運び上げるのです。
 
 ## 天幕の前で
 
-祭りが終わっても、音楽は続かなければなりません。[[Dawid|Dāwid]]は[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]を頭に、十人ほどを指名します。Yəḥīʾélもその一人で、[[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]]のすぐ次です（*歴代誌上* 16:5）。その日初めて、[[Dawid|Dāwid]]は**YHWH**に感謝する務めを彼らに託します（*歴代誌上* 16:7）。
+祭りが終わっても、音楽は続かなければなりません。[[Dawid|Dāwid]]（ダーウィㇳ゙）は[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）を頭に、十人ほどを指名します。Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）もその一人で、[[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]]（シェ˘ミーラーモーㇲ゚）のすぐ次です（*歴代誌上* 16:5）。その日初めて、[[Dawid|Dāwid]]（ダーウィㇳ゙）は**YHWH**に感謝する務めを彼らに託します（*歴代誌上* 16:7）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél、Yoʾshiyyāhūの時代の神殿の長]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél、Hémānの子孫]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél、Yəhōshāfātの息子]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél、Ḥakhmōnīの息子]]
-- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél、Ḥāřimの一族のkohén]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél、宝物の番人]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél、ʿÉlāmの一族で、よその国の女性をめとった人]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél、Shəkhanyāhの父]]
-- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél、ʿOvadyāhの父]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél、Ḥizqiyyāhūの時代の監督]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代の神殿の長]]
+- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Hémān（ヘーマーン）の子孫]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Ḥakhmōnī（ʿハッㇵモーニー）の息子]]
+- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
+- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、宝物の番人]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、ʿÉlām（ʿエーラ゚ーㇺ）の一族で、よその国の女性をめとった人]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Shəkhanyāh（シェ˘ッハンヤー）の父]]
+- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、ʿOvadyāh（ʿオヴァㇳ゙ヤー）の父]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 

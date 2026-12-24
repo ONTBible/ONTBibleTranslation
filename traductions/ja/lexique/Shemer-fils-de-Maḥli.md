@@ -1,4 +1,4 @@
-# Shèmèř、Maḥlīの息子
+# Shèmèř（シェメㇽ）、Maḥlī（マʿㇵリ゚ー）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *sh*：「シャ」の最初の音です。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shèmèř* / שֶׁמֶר)。この名は、守る、という動詞*shāmař*に近い名です。
+(*Shèmèř* / שֶׁמֶר)（シェメㇽ）。この名は、守る、という動詞*shāmař*に近い名です。
 
 ## 一族の源の近くで
 
-Shèmèřは、一覧のほとんどいちばん上にいます。その上には、もう四つの名しかありません。[[Maḥli-fils-de-Mushi|Maḥlī]]、[[Mushi|Mūshī]]、[[Merari|Məřāřī]]、[[Lewi-fils-de-Yaʿaqov|Léwī]]です（*歴代誌上* 6:31-32 (6:46-47)）。その下には、息子の[[Bani-fils-de-Shemer|Bānī]]と、歌い手[[ʾEtan-fils-de-Qishi|ʾÉthān]]に至るまでの続きが来ます。
+Shèmèř（シェメㇽ）は、一覧のほとんどいちばん上にいます。その上には、もう四つの名しかありません。[[Maḥli-fils-de-Mushi|Maḥlī]]（マʿㇵリ゚ー）、[[Mushi|Mūshī]]（ムーシー）、[[Merari|Məřāřī]]（メ˘ラーリー）、[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）です（*歴代誌上* 6:31-32 (6:46-47)）。その下には、息子の[[Bani-fils-de-Shemer|Bānī]]（バーニー）と、歌い手[[ʾEtan-fils-de-Qishi|ʾÉthān]]（エーサ゚ーン）に至るまでの続きが来ます。
 
-もう一人の[[Shemer-proprietaire-de-la-montagne|Shèmèř]]のほうが、よく知られています。[[Shomron|Shoməřōn]]の町が建てられた山を売った人です（*列王記上* 16:24）。
+もう一人の[[Shemer-proprietaire-de-la-montagne|Shèmèř]]（シェメㇽ）のほうが、よく知られています。[[Shomron|Shoməřōn]]（ショメ˘ローン）の町が建てられた山を売った人です（*列王記上* 16:24）。
 
 ## あわせて読む
 
-家：父[[Maḥli-fils-de-Mushi|Maḥlī]]。
+家：父[[Maḥli-fils-de-Mushi|Maḥlī]]（マʿㇵリ゚ー）。
 
-息子：[[Bani-fils-de-Shemer|Bānī]]。
+息子：[[Bani-fils-de-Shemer|Bānī]]（バーニー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Shemer-proprietaire-de-la-montagne|Shèmèř、山の持ち主]]
+- [[Shemer-proprietaire-de-la-montagne|Shèmèř（シェメㇽ）、山の持ち主]]
 
 ## どうして分かるのか
 

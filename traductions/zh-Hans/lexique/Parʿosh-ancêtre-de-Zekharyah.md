@@ -1,4 +1,4 @@
-# Pařʿosh，Zəkhařyāh 的祖先
+# Pařʿosh（帕尔俄什），Zəkhařyāh（泽桦尔雅¯°）的祖先
 
 ## 读音
 
@@ -8,23 +8,23 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Pařʿosh* / פַּרְעֹשׁ）。这是希伯来文里“跳蚤”的意思，那种会跳的小虫子。
+（*Pařʿosh* / פַּרְעֹשׁ）（帕尔俄什）。这是希伯来文里“跳蚤”的意思，那种会跳的小虫子。
 
 ## 分两次回来的家族
 
-有一群人，一共一百五十个男子，和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 一起离开 [[Bavel|Bāvèl]]。他们的首领是 [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]]，“*Pařʿosh 的子孙*”（*以斯拉记* 8:3）。可见 Pařʿosh 是祖先，家族用着他的名字。
+有一群人，一共一百五十个男子，和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一起离开 [[Bavel|Bāvèl]]（巴¯苇勒）。他们的首领是 [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]]（泽桦尔雅¯°），“*Pařʿosh（帕尔俄什）的子孙*”（*以斯拉记* 8:3）。可见 Pařʿosh（帕尔俄什）是祖先，家族用着他的名字。
 
-第一次归来的时候，已经有一个 [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] 家族和 [[Zerubbavel|Zəřubbāvèl]] 一起回来了：2172 人，在百姓的名单上排第一（*以斯拉记* 2:3）。这极可能就是同一个家族。一部分先走了，另一部分留在 [[Bavel|Bāvèl]]。
+第一次归来的时候，已经有一个 [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（帕尔俄什）家族和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）一起回来了：2172 人，在百姓的名单上排第一（*以斯拉记* 2:3）。这极可能就是同一个家族。一部分先走了，另一部分留在 [[Bavel|Bāvèl]]（巴¯苇勒）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh，第一批回归者中一个家族的祖先]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh，Nəḥèmyāh 时期的百姓首领]]
-- [[Parʿosh-pere-de-Pedayah|Pařʿosh，Pədāyāh 的父亲]]
+- [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh（帕尔俄什），第一批回归者中一个家族的祖先]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh（帕尔俄什），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Parʿosh-pere-de-Pedayah|Pařʿosh（帕尔俄什），Pədāyāh（珀达¯雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

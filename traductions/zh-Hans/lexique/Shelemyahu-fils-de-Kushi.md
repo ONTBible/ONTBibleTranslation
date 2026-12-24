@@ -1,4 +1,4 @@
-# Shèlèmyāhū，Kūshī 的儿子
+# Shèlèmyāhū（榭列姆雅¯胡¯），Kūshī（库¯席¯）的儿子
 
 ## 读音
 
@@ -9,28 +9,28 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shèlèmyāhū* / שֶׁלֶמְיָהוּ）里面有 *Yāhū*，**YHWH** 的简短形式，大概还有 *shèlèm*，就是献给 **YHWH** 的感恩餐。确切意思并不肯定。
+（*Shèlèmyāhū* / שֶׁלֶמְיָהוּ）（榭列姆雅¯胡¯）里面有 *Yāhū*，**YHWH** 的简短形式，大概还有 *shèlèm*，就是献给 **YHWH** 的感恩餐。确切意思并不肯定。
 
-## 在 Kūshī 和 Yəhūdī 之间
+## 在 Kūshī（库¯席¯）和 Yəhūdī（耶胡¯迪¯）之间
 
-Shèlèmyāhū 是 [[Yehudi|Yəhūdī]] 的祖父，[[Yehudi|Yəhūdī]] 是 **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] 时代宫里的一个传令人（*耶利米书* 36:14）。
+Shèlèmyāhū（榭列姆雅¯胡¯）是 [[Yehudi|Yəhūdī]]（耶胡¯迪¯）的祖父，[[Yehudi|Yəhūdī]]（耶胡¯迪¯）是 **mèlèkh**（麦列赫） [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）时代宫里的一个传令人（*耶利米书* 36:14）。
 
-他的父亲名叫“[[Koush|Kūsh]] 人”，他的孙子名叫“[[Yehudah|Yəhūdāh]] 人”。有些读者从中看出一家人的经历：从远方来，慢慢在这地方扎了根。文本却只写出了名字。
+他的父亲名叫“[[Koush|Kūsh]]（库¯什）人”，他的孙子名叫“[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）人”。有些读者从中看出一家人的经历：从远方来，慢慢在这地方扎了根。文本却只写出了名字。
 
 ## 另见
 
-家人：父亲 [[Kushi-ancêtre-de-Yehudi|Kūshī]]。
+家人：父亲 [[Kushi-ancêtre-de-Yehudi|Kūshī]]（库¯席¯）。
 
-儿子：[[Netanyahu-pere-de-Yehudi|Nəthanyāhū]]。
+儿子：[[Netanyahu-pere-de-Yehudi|Nəthanyāhū]]（讷撒恩雅¯胡¯）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Shelemyahu-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Shèlèmyāhū]]
-- [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū，ʿAvdəʾél 的儿子]]
+- [[Shelemyahu-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Shèlèmyāhū（榭列姆雅¯胡¯）]]
+- [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū（榭列姆雅¯胡¯），ʿAvdəʾél（亚弗得埃勒）的儿子]]
 
 ## 我们从哪里知道
 

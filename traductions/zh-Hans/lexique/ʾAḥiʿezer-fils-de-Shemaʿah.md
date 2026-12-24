@@ -1,4 +1,4 @@
-# ʾĂḥīʿèzèř，Shəmāʿāh 的儿子
+# ʾĂḥīʿèzèř（阿˘希¯爱择尔），Shəmāʿāh（舍玛¯亚¯°）的儿子
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂḥīʿèzèř* / אֲחִיעֶזֶר）的意思是“我的兄弟是帮助”。
+（*ʾĂḥīʿèzèř* / אֲחִיעֶזֶר）（阿˘希¯爱择尔）的意思是“我的兄弟是帮助”。
 
 ## 弓箭手的首领
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] 要 [[Dawid|Dāwid]] 的命。[[Dawid|Dāwid]] 躲到了 [[Tsiqlag|Tsīqəlag]]，那是 [[Pelishtim|Pəlishtīm]] 的一个王给他的城。这时候，有些 [[Binyamin|Binyāmin]] 人，就是 [[Shaʾul-fils-de-Qish|Shāʾūl]] 自己支派的人，跑来站到他这一边（*历代志上* 12:1-2）。他们射箭甩石，左手右手一样灵。
+[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）要 [[Dawid|Dāwid]]（达¯威德）的命。[[Dawid|Dāwid]]（达¯威德）躲到了 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格），那是 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆）的一个王给他的城。这时候，有些 [[Binyamin|Binyāmin]]（比恩雅¯米恩）人，就是 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）自己支派的人，跑来站到他这一边（*历代志上* 12:1-2）。他们射箭甩石，左手右手一样灵。
 
-ʾĂḥīʿèzèř 是“*首领*”（*历代志上* 12:3）。他的兄弟 [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] 跟着他。他们家是 [[Givʿah-de-Binyamin|Givʿāh]] 人，和 [[Shaʾul-fils-de-Qish|Shāʾūl]] 一样。
+ʾĂḥīʿèzèř（阿˘希¯爱择尔）是“*首领*”（*历代志上* 12:3）。他的兄弟 [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]]（约¯阿¯什）跟着他。他们家是 [[Givʿah-de-Binyamin|Givʿāh]]（吉弗亚¯°）人，和 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）一样。
 
 ## 另见
 
-家人：父亲 [[Shemaʿah|Shəmāʿāh]]。
+家人：父亲 [[Shemaʿah|Shəmāʿāh]]（舍玛¯亚¯°）。
 
-兄弟：[[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]]。
+兄弟：[[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]]（约¯阿¯什）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʾAḥiʿezer-fils-de-ʿAmmishadday|ʾĂḥīʿèzèř，ʿAmmīshaddāy 的儿子]]
+- [[ʾAḥiʿezer-fils-de-ʿAmmishadday|ʾĂḥīʿèzèř（阿˘希¯爱择尔），ʿAmmīshaddāy（亚姆米¯沙德达¯伊）的儿子]]
 
 ## 我们从哪里知道
 

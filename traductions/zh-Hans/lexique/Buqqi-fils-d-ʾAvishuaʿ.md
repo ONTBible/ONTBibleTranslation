@@ -1,4 +1,4 @@
-# Buqqī，ʾĂvīshūaʿ 的儿子
+# Buqqī（布刻季¯），ʾĂvīshūaʿ（阿˘维¯舒¯娅鄂）的儿子
 
 ## 读音
 
@@ -8,33 +8,33 @@
 - *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
 - *qq*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Buqqī* / בֻּקִּי）。这个名字的意思不能确定。
+（*Buqqī* / בֻּקִּי）（布刻季¯）。这个名字的意思不能确定。
 
-## 从 ʾAhăřon 数起的第五位
+## 从 ʾAhăřon（阿哈˘啰恩）数起的第五位
 
-**kohănīm** 的职分是父亲传给儿子的。Buqqī 是这条线上的第五位：[[ʾAharon|ʾAhăřon]]，[[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]，[[Pinḥas|Pīnəḥās]]，[[ʾAvishuaʿ-fils-de-Pineḥas|ʾĂvīshūaʿ]]，然后是他（*历代志上* 5:31 (6:5)）。另一份名单给出同样的名字，次序也一样（*历代志上* 6:36 (6:51)）。
+**kohănīm**（科哈˘尼¯姆）的职分是父亲传给儿子的。Buqqī（布刻季¯）是这条线上的第五位：[[ʾAharon|ʾAhăřon]]（阿哈˘啰恩），[[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]（艾勒亚¯扎¯尔），[[Pinḥas|Pīnəḥās]]（皮¯讷海¯斯），[[ʾAvishuaʿ-fils-de-Pineḥas|ʾĂvīshūaʿ]]（阿˘维¯舒¯娅鄂），然后是他（*历代志上* 5:31 (6:5)）。另一份名单给出同样的名字，次序也一样（*历代志上* 6:36 (6:51)）。
 
-他的儿子是 [[ʿUzzi-fils-de-Buqqi|ʿUzzī]]。文本没有讲他的生平，也没有说他在哪里供职。
+他的儿子是 [[ʿUzzi-fils-de-Buqqi|ʿUzzī]]（伍兹济¯）。文本没有讲他的生平，也没有说他在哪里供职。
 
 ## 几百年以后
 
-Buqqī 的名字又出现在 *以斯拉记* 里。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 带着 [[Paras|Pāřas]] **mèlèkh** 的信从 [[Bavel|Bāvèl]] 来。书上说明他的出身：十五代祖先，一个一个往上数，直到 [[ʾAharon|ʾAhăřon]]。Buqqī 就在其中（*以斯拉记* 7:4）。
+Buqqī（布刻季¯）的名字又出现在 *以斯拉记* 里。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）带着 [[Paras|Pāřas]]（帕¯喇斯） **mèlèkh**（麦列赫）的信从 [[Bavel|Bāvèl]]（巴¯苇勒）来。书上说明他的出身：十五代祖先，一个一个往上数，直到 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）。Buqqī（布刻季¯）就在其中（*以斯拉记* 7:4）。
 
-另一个 [[Buqqi-fils-de-Yogli|Buqqī]] 属于 [[Dan|Dān]] 支派，在 [[Mosheh|Moshèh]] 的时代负责分地（*民数记* 34:22）。
+另一个 [[Buqqi-fils-de-Yogli|Buqqī]]（布刻季¯）属于 [[Dan|Dān]]（达¯恩）支派，在 [[Mosheh|Moshèh]]（摩榭°）的时代负责分地（*民数记* 34:22）。
 
 ## 另见
 
-家人：父亲 [[ʾAvishuaʿ-fils-de-Pineḥas|ʾĂvīshūaʿ]]。
+家人：父亲 [[ʾAvishuaʿ-fils-de-Pineḥas|ʾĂvīshūaʿ]]（阿˘维¯舒¯娅鄂）。
 
-儿子：[[ʿUzzi-fils-de-Buqqi|ʿUzzī]]。
+儿子：[[ʿUzzi-fils-de-Buqqi|ʿUzzī]]（伍兹济¯）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Buqqi-fils-de-Yogli|Buqqī，Yoglī 的儿子]]
+- [[Buqqi-fils-de-Yogli|Buqqī（布刻季¯），Yoglī（约格利¯）的儿子]]
 
 ## 我们从哪里知道
 

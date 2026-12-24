@@ -1,4 +1,4 @@
-# Pařʿoh、Ḥizqiyyāhūの時代の人
+# Pařʿoh（パㇽʿオ）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の人
 
 ## 発音
 
@@ -8,32 +8,32 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pařʿoh* / פַּרְעֹה)。この語は称号で、[[Mitsrayim|Mitsřayim]]の王たちのものです。この王が何という名だったのか、本文は語っていません。
+(*Pařʿoh* / פַּרְעֹה)（パㇽʿオ）。この語は称号で、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の王たちのものです。この王が何という名だったのか、本文は語っていません。
 
 ## 折れた葦
 
-[[Yerushalayim|Yəřūshālayim]]は、[[ʾAssur|ʾAshshūř]]におびやかされています。城壁の前で、[[Ravshaqeh|Řavshāqéh]]は、[[Mitsrayim|Mitsřayim]]の助けを待つ人々をあざけります。彼は言います。あの国は折れた葦だ。寄りかかる者がいれば、葦はその手に入って突き刺す。「[[Mitsrayim|Mitsřayim]]*の**mèlèkh**、Pařʿohは、彼に頼るすべての者にとって、そういうものだ*」（*列王記下* 18:21）。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）は、[[ʾAssur|ʾAshshūř]]（アッシューㇽ）におびやかされています。城壁の前で、[[Ravshaqeh|Řavshāqéh]]（ラヴシャーʿケー）は、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の助けを待つ人々をあざけります。彼は言います。あの国は折れた葦だ。寄りかかる者がいれば、葦はその手に入って突き刺す。「[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）*の**mèlèkh**（メレ゚ッㇸ）、Pařʿoh（パㇽʿオ）は、彼に頼るすべての者にとって、そういうものだ*」（*列王記下* 18:21）。
 
 ## 守ってくれない陰
 
-それを言うのは敵ですが、**YHWH**もそう言います。[[Yehudah|Yəhūdāh]]の人々が、何もたずねずに、[[Mitsrayim|Mitsřayim]]へ下って行きます。Pařʿohの守りを求め、その陰に身を寄せようとするのです。「*Pařʿohの守りは、あなたたちの恥となる*」（*イザヤ書* 30:3）。
+それを言うのは敵ですが、**YHWH**もそう言います。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の人々が、何もたずねずに、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）へ下って行きます。Pařʿoh（パㇽʿオ）の守りを求め、その陰に身を寄せようとするのです。「*Pařʿoh（パㇽʿオ）の守りは、あなたたちの恥となる*」（*イザヤ書* 30:3）。
 
-別の箇所は、彼の助言者たちをあざけります。「[[Tsoʿan]]*の**sāřīm**は、愚か者ばかりだ*」（*イザヤ書* 19:11）。**sāřīm**は務めを負う人々で、[[Tsoʿan]]は[[Mitsrayim|Mitsřayim]]の町です。Pařʿohの前で、自分は賢者の子だと、どうして言えるのでしょう。この箇所には日付がありません。別の王のことかもしれません。
+別の箇所は、彼の助言者たちをあざけります。「[[Tsoʿan]]（ツォʿアン）*の**sāřīm**（サーリーㇺ）は、愚か者ばかりだ*」（*イザヤ書* 19:11）。**sāřīm**（サーリーㇺ）は務めを負う人々で、[[Tsoʿan]]（ツォʿアン）は[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の町です。Pařʿoh（パㇽʿオ）の前で、自分は賢者の子だと、どうして言えるのでしょう。この箇所には日付がありません。別の王のことかもしれません。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[Parʿoh-de-la-sortie-de-Mitsrayim|Mitsřayimを出るときのPařʿoh]]
-- [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh、ʾAvřāmの時代の人]]
-- [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh、Shəlomohの時代の人]]
-- [[Parʿoh-au-temps-de-Yosef|Pařʿoh、Yōséfの時代の人]]
-- [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh、ぶどう酒の杯の話の人]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh、Bithyāhの父]]
-- [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh、男の子たちを川に投げ込ませる人]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh、Tsidqiyyāhūの時代のḤofřaʿ]]
+- [[Parʿoh-de-la-sortie-de-Mitsrayim|Mitsřayim（ミツライィㇺ）を出るときのPařʿoh（パㇽʿオ）]]
+- [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh（パㇽʿオ）、ʾAvřām（アヴラーㇺ）の時代の人]]
+- [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh（パㇽʿオ）、Shəlomoh（シェ˘ロ゚モ）の時代の人]]
+- [[Parʿoh-au-temps-de-Yosef|Pařʿoh（パㇽʿオ）、Yōséf（ヨーセーㇷ）の時代の人]]
+- [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh（パㇽʿオ）、ぶどう酒の杯の話の人]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh（パㇽʿオ）、Bithyāh（ビㇲ゚ヤー）の父]]
+- [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh（パㇽʿオ）、男の子たちを川に投げ込ませる人]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（パㇽʿオ）、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の時代のḤofřaʿ（ʿホㇷラʿァ）]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Zəvadyāh，Mīkhāʾél 的儿子
+# Zəvadyāh（泽瓦德雅¯°），Mīkhāʾél（米¯桦¯埃勒）的儿子
 
 ## 读音
 
@@ -8,29 +8,29 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zəvadyāh* / זְבַדְיָה）的意思是“Yāh 送了礼物”。Yāh 是 **YHWH** 的简短形式。
+（*Zəvadyāh* / זְבַדְיָה）（泽瓦德雅¯°）的意思是“Yāh 送了礼物”。Yāh 是 **YHWH** 的简短形式。
 
 ## 路上的八十个男人
 
-[[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]] 的儿子 Zəvadyāh，带着 [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]] 家族的八十个男人，从 [[Bavel|Bāvèl]] 走到 [[Yerushalayim|Yəřūshālayim]]（*以斯拉记* 8:8）。名单只数男人。可是孩子们也在路上，还有各家的全部家当（*以斯拉记* 8:21）。
+[[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]]（米¯桦¯埃勒）的儿子 Zəvadyāh（泽瓦德雅¯°），带着 [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]]（舍法特雅¯°）家族的八十个男人，从 [[Bavel|Bāvèl]]（巴¯苇勒）走到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆；*以斯拉记* 8:8）。名单只数男人。可是孩子们也在路上，还有各家的全部家当（*以斯拉记* 8:21）。
 
 动身以前，他们在一条河边扎营三天。然后禁食，祈求一路平安。
 
 ## 另见
 
-家人：父亲 [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]]。
+家人：父亲 [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]]（米¯桦¯埃勒）。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh，ʾÈlpaʿal 的儿子]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh，Bəřiʿāh 的儿子]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh，Yəřoḥām 的儿子]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh，ʿĂsāhʾél 的儿子]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh，ʾImméř 家族的 kohén]]
+- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh（泽瓦德雅¯°），ʾÈlpaʿal（艾勒帕亚勒）的儿子]]
+- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh（泽瓦德雅¯°），Bəřiʿāh（伯哩亚¯°）的儿子]]
+- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh（泽瓦德雅¯°），Yəřoḥām（耶啰海¯姆）的儿子]]
+- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh（泽瓦德雅¯°），ʿĂsāhʾél（亚˘萨¯贺埃勒）的儿子]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh（泽瓦德雅¯°），ʾImméř（以姆梅尔）家族的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

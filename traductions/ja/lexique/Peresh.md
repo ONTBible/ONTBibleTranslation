@@ -1,4 +1,4 @@
-# Pèřèsh
+# Pèřèsh（ペレㇱ）
 
 ## 発音
 
@@ -7,21 +7,21 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *sh*：「シャ」の最初の音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pèřèsh* / פֶּרֶשׁ)。この名の意味は分かっていません。
+(*Pèřèsh* / פֶּרֶשׁ)（ペレㇱ）。この名の意味は分かっていません。
 
 ## 母がつけた名
 
-「[[Makhir-fils-de-Menashsheh|Mākhīř]]*の**ʾishshāh**である[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]は男の子を産み、その**shém**をPèřèshと呼んだ*」（*歴代誌上* 7:16）。こうした長い一覧で目にするのは、ほとんど父ばかりです。ここでは、母が子に名をつけるのが見えます。[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]です。
+「[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）*の**ʾishshāh**（イッシャー）である[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]（マʿア˘ッハー）は男の子を産み、その**shém**（シェーㇺ）をPèřèsh（ペレㇱ）と呼んだ*」（*歴代誌上* 7:16）。こうした長い一覧で目にするのは、ほとんど父ばかりです。ここでは、母が子に名をつけるのが見えます。[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]（マʿア˘ッハー）です。
 
-つまりPèřèshは、[[Menashsheh-fils-de-Yosef|Mənashshèh]]の孫です。本文はすぐに兄弟の[[Sharesh|Shāřèsh]]へ移ります。その名は、彼の名と韻を踏んでいます。
+つまりPèřèsh（ペレㇱ）は、[[Menashsheh-fils-de-Yosef|Mənashshèh]]（メ˘ナッシェ）の孫です。本文はすぐに兄弟の[[Sharesh|Shāřèsh]]（シャーレㇱ）へ移ります。その名は、彼の名と韻を踏んでいます。
 
 ## あわせて読む
 
-両親：父[[Makhir-fils-de-Menashsheh|Mākhīř]]、母[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]。
+両親：父[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）、母[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]（マʿア˘ッハー）。
 
-兄弟姉妹：[[Gilʿad-fils-de-Makhir|Gilʿād]]、[[Sharesh|Shāřèsh]]、[[ha-Molekhet|ha-Molèkhèth]]。
+兄弟姉妹：[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）、[[Sharesh|Shāřèsh]]（シャーレㇱ）、[[ha-Molekhet|ha-Molèkhèth]]（ハ＝モレ゚ッヘㇲ゚）。
 
 ## どうして分かるのか
 

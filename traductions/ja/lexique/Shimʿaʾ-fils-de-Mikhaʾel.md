@@ -1,4 +1,4 @@
-# Shimʿāʾ、Mīkhāʾélの息子
+# Shimʿāʾ（シㇺʿアーʾ）、Mīkhāʾél（ミーッハーエーㇽ゚）の息子
 
 ## 発音
 
@@ -9,27 +9,27 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *ʾ*：文字としては書きますが、ここでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shimʿāʾ* / שִׁמְעָא)。この名の意味は分かっていません。
+(*Shimʿāʾ* / שִׁמְעָא)（シㇺʿアーʾ）。この名の意味は分かっていません。
 
-## ʾĀsāfの祖父
+## ʾĀsāf（アーサーㇷ）の祖父
 
-Shimʿāʾは[[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]]の父で、[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]の祖父です。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]は、[[Dawid|Dāwid]]の時代の三人のすぐれた歌い手の一人です（*歴代誌上* 6:24 (6:39)）。
+Shimʿāʾ（シㇺʿアーʾ）は[[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]]（ベレッㇸヤーフー）の父で、[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の祖父です。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代の三人のすぐれた歌い手の一人です（*歴代誌上* 6:24 (6:39)）。
 
-この書は[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]を紹介するとき、父と祖父の名を彼と同じ文の中に書きます。ほかの先祖は、その後の節に出てきます。Shimʿāʾについては、ほかに何も語られていません。
+この書は[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）を紹介するとき、父と祖父の名を彼と同じ文の中に書きます。ほかの先祖は、その後の節に出てきます。Shimʿāʾ（シㇺʿアーʾ）については、ほかに何も語られていません。
 
 ## あわせて読む
 
-家：父[[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]]。
+家：父[[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]]（ミーッハーエーㇽ゚）。
 
-息子：[[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]]。
+息子：[[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]]（ベレッㇸヤーフー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Shimʿaʾ-fils-de-ʿUzzah|Shimʿāʾ、ʿUzzāhの息子]]
+- [[Shimʿaʾ-fils-de-ʿUzzah|Shimʿāʾ（シㇺʿアーʾ）、ʿUzzāh（ʿウッザー）の息子]]
 
 ## どうして分かるのか
 

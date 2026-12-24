@@ -1,4 +1,4 @@
-# Yəřīmōth、ʿAzřīʾélの息子
+# Yəřīmōth（イェ˘リーモーㇲ゚）、ʿAzřīʾél（ʿアㇲ゙リーエーㇽ゚）の息子
 
 ## 発音
 
@@ -8,28 +8,28 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəřīmōth* / יְרִימוֹת)：この名の意味は分かっていません。
+(*Yəřīmōth* / יְרִימוֹת)（イェ˘リーモーㇲ゚）：この名の意味は分かっていません。
 
-## Naftālīの長
+## Naftālī（ナㇷターリ゚ー）の長
 
-[[Dawid|Dāwid]]が[[Yisraʾel|Yisřāʾél]]全体を治めるとき、どの部族も自分の長を持ち続けます。[[Naftali|Naftālī]]の長は、[[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]]の息子Yəřīmōthです（*歴代誌上* 27:19）。同じ書はほかに四人のYəřīmōthを挙げていて、その一人は、同じ頃に聖所で歌う[[Yerimot-fils-de-Heman|Hémānの息子]]です（*歴代誌上* 25:4）。一人は歌い手、もう一人は北の部族を導く人です。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）が[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）全体を治めるとき、どの部族も自分の長を持ち続けます。[[Naftali|Naftālī]]（ナㇷターリ゚ー）の長は、[[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]]（ʿアㇲ゙リーエーㇽ゚）の息子Yəřīmōth（イェ˘リーモーㇲ゚）です（*歴代誌上* 27:19）。同じ書はほかに四人のYəřīmōth（イェ˘リーモーㇲ゚）を挙げていて、その一人は、同じ頃に聖所で歌う[[Yerimot-fils-de-Heman|Hémān（ヘーマーン）の息子]]です（*歴代誌上* 25:4）。一人は歌い手、もう一人は北の部族を導く人です。
 
 ## あわせて読む
 
-家：父[[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]]。
+家：父[[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]]（ʿアㇲ゙リーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Yerimot-archer-de-Binyamin|Yəřīmōth、Binyāminの弓の射手]]
-- [[Yerimot-fils-de-Belaʿ|Yəřīmōth、Bèlaʿの息子]]
-- [[Yerimot-fils-de-Dawid|Yəřīmōth、Dāwidの息子]]
-- [[Yerimot-fils-de-Heman|Yəřīmōth、Hémānの息子]]
-- [[Yerimot-fils-de-Mushi|Yəřīmōth、Mūshīの息子]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth、Ḥizqiyyāhūの時代の監督]]
+- [[Yerimot-archer-de-Binyamin|Yəřīmōth（イェ˘リーモーㇲ゚）、Binyāmin（ビンヤーミン）の弓の射手]]
+- [[Yerimot-fils-de-Belaʿ|Yəřīmōth（イェ˘リーモーㇲ゚）、Bèlaʿ（ベラ゚ʿァ）の息子]]
+- [[Yerimot-fils-de-Dawid|Yəřīmōth（イェ˘リーモーㇲ゚）、Dāwid（ダーウィㇳ゙）の息子]]
+- [[Yerimot-fils-de-Heman|Yəřīmōth（イェ˘リーモーㇲ゚）、Hémān（ヘーマーン）の息子]]
+- [[Yerimot-fils-de-Mushi|Yəřīmōth（イェ˘リーモーㇲ゚）、Mūshī（ムーシー）の息子]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth（イェ˘リーモーㇲ゚）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 

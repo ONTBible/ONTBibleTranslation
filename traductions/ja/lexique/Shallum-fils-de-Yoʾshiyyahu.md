@@ -1,4 +1,4 @@
-# Shallūm、Yoʾshiyyāhūの息子
+# Shallūm（シャッル゚ーㇺ）、Yoʾshiyyāhū（ヨʾシッヤーフー）の息子
 
 ## 発音
 
@@ -9,40 +9,40 @@
 - *m*：はっきり聞こえます。「ウ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *ll*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shallūm* / שַׁלּוּם)。この名は、「報い」、人に返すもの、という意味かもしれません。
+(*Shallūm* / שַׁלּוּם)（シャッル゚ーㇺ）。この名は、「報い」、人に返すもの、という意味かもしれません。
 
 ## もう帰って来ない王
 
-王[[Yoʾshiyyahu|Yoʾshiyyāhū]]には四人の息子がいます。Shallūmは一覧の最後です（*歴代誌上* 3:15）。
+王[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）には四人の息子がいます。Shallūm（シャッル゚ーㇺ）は一覧の最後です（*歴代誌上* 3:15）。
 
-[[Yirmeyahu|Yiřməyāhū]]が彼のことを語っています。Shallūmは父の後に治め、それから国の外へ遠く連れて行かれました。「*去って行く者のために泣け。彼はもう帰って来ないのだから*」（*エレミヤ書* 22:10）。
+[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）が彼のことを語っています。Shallūm（シャッル゚ーㇺ）は父の後に治め、それから国の外へ遠く連れて行かれました。「*去って行く者のために泣け。彼はもう帰って来ないのだから*」（*エレミヤ書* 22:10）。
 
-*列王記*は、[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]という息子について同じことを語ります。三か月治め、[[Mitsrayim|Mitsřayim]]の王に連れて行かれ、そこで死にます（*列王記下* 23:31-34）。二つの名を持つ同じ人でしょう。けれども、はっきりとそう言っている本文はありません。
+*列王記*は、[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）という息子について同じことを語ります。三か月治め、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の王に連れて行かれ、そこで死にます（*列王記下* 23:31-34）。二つの名を持つ同じ人でしょう。けれども、はっきりとそう言っている本文はありません。
 
 ## あわせて読む
 
-家：父[[Yoʾshiyyahu|Yoʾshiyyāhū]]。
+家：父[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）。
 
-兄弟：[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]、[[Yehoyaqim|Yəhōyāqīm]]、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]。
+兄弟：[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）、[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）。
 
 ## 同じ名の人
 
 ほかに12人がこの名を持っています。
 
-- [[Shallum-fils-de-Shaʾul|Shallum、Shāʾūlの息子]]
-- [[Shallum-fils-de-Tiqwah|Shallum、Tiqwāhの息子]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum、Yiřməyāhūのおじ]]
-- [[Shallum-portier-marie-à-une-etrangere|Shallum、よその国の女性をめとった門番]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum、Maʿăséyāhūの父]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum、Yəḥizqiyyāhūの父]]
-- [[Shallum-de-la-seconde-famille-de-Bani|Shallūm、Bānīの第二の一族の人]]
-- [[Shallum-fils-de-Halloḥesh|Shallūm、Hallōḥéshの息子]]
-- [[Shallum-fils-de-Qoreʾ|Shallūm、Qōřéʾの息子]]
-- [[Shallum-fils-de-Sismay|Shallūm、Sismayの息子]]
-- [[Shallum-fils-de-Tsadoq|Shallūm、Tsādōqの息子]]
-- [[Shallum-fils-de-Yavesh|Shallūm、Yāvéshの息子]]
+- [[Shallum-fils-de-Shaʾul|Shallum（シャッル゚ㇺ）、Shāʾūl（シャーウーㇽ゚）の息子]]
+- [[Shallum-fils-de-Tiqwah|Shallum（シャッル゚ㇺ）、Tiqwāh（ティʿㇰワー）の息子]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum（シャッル゚ㇺ）、Yiřməyāhū（イィㇽメ˘ヤーフー）のおじ]]
+- [[Shallum-portier-marie-à-une-etrangere|Shallum（シャッル゚ㇺ）、よその国の女性をめとった門番]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum（シャッル゚ㇺ）、Maʿăséyāhū（マʿア˘セーヤーフー）の父]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（シャッル゚ㇺ）、Yəḥizqiyyāhū（イェ˘ʿヒㇲ゙ʿキッヤーフー）の父]]
+- [[Shallum-de-la-seconde-famille-de-Bani|Shallūm（シャッル゚ーㇺ）、Bānī（バーニー）の第二の一族の人]]
+- [[Shallum-fils-de-Halloḥesh|Shallūm（シャッル゚ーㇺ）、Hallōḥésh（ハッロ゚ーʿヘーㇱ）の息子]]
+- [[Shallum-fils-de-Qoreʾ|Shallūm（シャッル゚ーㇺ）、Qōřéʾ（ʿコーレーʾ）の息子]]
+- [[Shallum-fils-de-Sismay|Shallūm（シャッル゚ーㇺ）、Sismay（スィㇲマィ）の息子]]
+- [[Shallum-fils-de-Tsadoq|Shallūm（シャッル゚ーㇺ）、Tsādōq（ツァードーʿㇰ）の息子]]
+- [[Shallum-fils-de-Yavesh|Shallūm（シャッル゚ーㇺ）、Yāvésh（ヤーヴェーㇱ）の息子]]
 
 ## どうして分かるのか
 

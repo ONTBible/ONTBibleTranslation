@@ -1,4 +1,4 @@
-# ʾĔlīʿèzèř、Řəʾūvénの部族の長
+# ʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）、Řəʾūvén（レ˘ウーヴェーン）の部族の長
 
 ## 発音
 
@@ -8,32 +8,32 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĔlīʿèzèř* / אֱלִיעֶזֶר)は「神は助け」という意味です。
+(*ʾĔlīʿèzèř* / אֱלִיעֶזֶר)（エ˘リ゚ーʿエゼㇽ）は「神は助け」という意味です。
 
 ## 部族の先頭に
 
-軍の指揮官たちの後に、この書は[[Yisraʾel|Yisřāʾél]]の部族ごとに一人ずつ長を挙げます。一覧は、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]の長子[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]から始まります。その長が、[[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]]の息子ʾĔlīʿèzèřです（*歴代誌上* 27:16）。この部族は[[Yarden|Yařdén]]の東に住んでいます。一覧が置かれているのは、民の数の話の近くです。[[Yoʾav|Yōʾāv]]が数えはじめ、ついに終えなかった、あの数です（*歴代誌上* 27:24）。
+軍の指揮官たちの後に、この書は[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の部族ごとに一人ずつ長を挙げます。一覧は、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の長子[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（レ˘ウーヴェーン）から始まります。その長が、[[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]]（ズィッㇶリー）の息子ʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）です（*歴代誌上* 27:16）。この部族は[[Yarden|Yařdén]]（ヤㇽデーン）の東に住んでいます。一覧が置かれているのは、民の数の話の近くです。[[Yoʾav|Yōʾāv]]（ヨーアーヴ）が数えはじめ、ついに終えなかった、あの数です（*歴代誌上* 27:24）。
 
 ## あわせて読む
 
-家：父[[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]]。
+家：父[[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]]（ズィッㇶリー）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[ʾEliʿezer|DammèsèqのʾĔlīʿèzèř]]
-- [[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř、Ḥāřimの一族の人]]
-- [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř、よその国の女性をめとったLéwī]]
-- [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř、ʾIddōのもとへ遣わされた人]]
-- [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř、Bèkhèřの息子]]
-- [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř、Dodāwāhūの息子]]
-- [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř、Iōreimの息子]]
-- [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř、Moshèhの息子]]
-- [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř、Yéshūaʿの一族のkohén]]
-- [[ʾEliʿezer-kohen-à-la-trompette|ʾĔlīʿèzèř、ラッパを吹くkohén]]
+- [[ʾEliʿezer|Dammèsèq（ダㇺメセʿㇰ）のʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）]]
+- [[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）、Ḥāřim（ʿハーリㇺ）の一族の人]]
+- [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）、よその国の女性をめとったLéwī（レ゚ーウィー）]]
+- [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）、Bèkhèř（ベッヘㇽ）の息子]]
+- [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）、Dodāwāhū（ドダーワーフー）の息子]]
+- [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）、Iōreim（イオーレイㇺ′）の息子]]
+- [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）、Moshèh（モシェ）の息子]]
+- [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）、Yéshūaʿ（イェーシューァʿ）の一族のkohén（コヘーン）]]
+- [[ʾEliʿezer-kohen-à-la-trompette|ʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）、ラッパを吹くkohén（コヘーン）]]
 
 ## どうして分かるのか
 

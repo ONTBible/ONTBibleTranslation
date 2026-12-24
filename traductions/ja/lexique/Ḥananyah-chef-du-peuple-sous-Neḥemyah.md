@@ -1,4 +1,4 @@
-# Ḥănanyāh、Nəḥèmyāhの時代の民の長
+# Ḥănanyāh（ʿハ˘ナンヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長
 
 ## 発音
 
@@ -8,35 +8,35 @@
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥănanyāh* / חֲנַנְיָה)は「**YHWH**は好意を示した」という意味です。終わりのYāhは、**YHWH**の短い形です。
+(*Ḥănanyāh* / חֲנַנְיָה)（ʿハ˘ナンヤー）は「**YHWH**は好意を示した」という意味です。終わりのYāhは、**YHWH**の短い形です。
 
 ## 三人の候補
 
-Ḥănanyāhは民の長たちの三十一番目で、[[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ]]の次です（*ネヘミヤ記* 10:24 (10:23)）。文書にあるのは名だけで、しかもありふれた名です。
+Ḥănanyāh（ʿハ˘ナンヤー）は民の長たちの三十一番目で、[[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ]]（ホーシェーァʿ）の次です（*ネヘミヤ記* 10:24 (10:23)）。文書にあるのは名だけで、しかもありふれた名です。
 
-[[Yerushalayim|Yəřūshālayim]]のとりでを指揮する[[Ḥananyah-sar-de-la-forteresse|Ḥănanyāhという人]]が知られています（*ネヘミヤ記* 7:2）。[[Ḥananyah-le-parfumeur|二人目]]は香料を作る仕事の人、[[Ḥananyah-fils-de-Shelemyah|三人目]]は[[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh]]の息子で、この二人は城壁を直しました（*ネヘミヤ記* 3:8と3:30）。印を押した長は、このうちの一人かもしれません。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）のとりでを指揮する[[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh（ʿハ˘ナンヤー）という人]]が知られています（*ネヘミヤ記* 7:2）。[[Ḥananyah-le-parfumeur|二人目]]は香料を作る仕事の人、[[Ḥananyah-fils-de-Shelemyah|三人目]]は[[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh]]（シェレ゚ㇺヤー）の息子で、この二人は城壁を直しました（*ネヘミヤ記* 3:8と3:30）。印を押した長は、このうちの一人かもしれません。
 
 ## 同じ名の人
 
 ほかに15人がこの名を持っています。
 
-- [[Ḥananyah-de-Dammaseq|DammèsèqのḤănanyāh]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh、Bévayの一族の人]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh、Yiřməyāhの一族の人]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh、Dāniyyéʾlの仲間]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh、Hémānの息子]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh、Shèlèmyāhの息子]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh、Shāshāqの息子]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh、Zəřubbāvèlの息子]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh、ʿAzzūřの息子]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh、Yiřʾiyyāyhの祖父]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh、祝いでラッパを吹く人]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh、kohén gādōl]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh、香料師]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh、要塞のsař]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh、Shappīřāʾのʾīsh]]
+- [[Ḥananyah-de-Dammaseq|Dammèsèq（ダㇺメセʿㇰ）のḤănanyāh（ʿハ˘ナンヤー）]]
+- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh（ʿハ˘ナンヤー）、Bévay（ベーヴァィ）の一族の人]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh（ʿハ˘ナンヤー）、Yiřməyāh（イィㇽメ˘ヤー）の一族の人]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh（ʿハ˘ナンヤー）、Dāniyyéʾl（ダーニッイェーʾㇽ゚）の仲間]]
+- [[Ḥananyah-fils-de-Heman|Ḥănanyāh（ʿハ˘ナンヤー）、Hémān（ヘーマーン）の息子]]
+- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh（ʿハ˘ナンヤー）、Shèlèmyāh（シェレ゚ㇺヤー）の息子]]
+- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh（ʿハ˘ナンヤー）、Shāshāq（シャーシャーʿㇰ）の息子]]
+- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh（ʿハ˘ナンヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
+- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh（ʿハ˘ナンヤー）、ʿAzzūř（ʿアッズーㇽ）の息子]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh（ʿハ˘ナンヤー）、Yiřʾiyyāyh（イィㇽイッヤーィㇹ）の祖父]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh（ʿハ˘ナンヤー）、祝いでラッパを吹く人]]
+- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh（ʿハ˘ナンヤー）、kohén gādōl（コヘーン・ガードーㇽ゚）]]
+- [[Ḥananyah-le-parfumeur|Ḥănanyāh（ʿハ˘ナンヤー）、香料師]]
+- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh（ʿハ˘ナンヤー）、要塞のsař（サㇽ）]]
+- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh（ʿハ˘ナンヤー）、Shappīřāʾ（シャッピーラーʾ）のʾīsh（イーㇱ）]]
 
 ## どうして分かるのか
 

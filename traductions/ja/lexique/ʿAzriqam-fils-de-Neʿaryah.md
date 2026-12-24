@@ -1,4 +1,4 @@
-# ʿAzřīqām、Nəʿařyāhの息子
+# ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、Nəʿařyāh（ネ˘ʿアㇽヤー）の息子
 
 ## 発音
 
@@ -9,27 +9,27 @@
 - *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
 - *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿAzřīqām* / עַזְרִיקָם)。二つの語が認められます。*ʿézèř*、助け、と*qūm*、立ち上がる、です。「わたしの助けは立ち上がった」という意味かもしれません。
+(*ʿAzřīqām* / עַזְרִיקָם)（ʿアㇲ゙リーʿカーㇺ）。二つの語が認められます。*ʿézèř*、助け、と*qūm*（ʿクーㇺ）、立ち上がる、です。「わたしの助けは立ち上がった」という意味かもしれません。
 
 ## 三人兄弟の最後
 
-[[Dawid|Dāwid]]の子孫[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]には、三人の息子がいます。ʿAzřīqāmは三番目です（*歴代誌上* 3:23）。もう一人の[[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]]は、[[Yehudah|Yəhūdāh]]の王たちのすぐそばで生きた人です。王の家を取りしきり、戦いで殺されました（*歴代誌下* 28:7）。この一覧の人が生きたのは、ずっと後、[[Yerushalayim|Yəřūshālayim]]にもう王がいない時代です。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）の子孫[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（ネ˘ʿアㇽヤー）には、三人の息子がいます。ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）は三番目です（*歴代誌上* 3:23）。もう一人の[[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]]（ʿアㇲ゙リーʿカーㇺ）は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王たちのすぐそばで生きた人です。王の家を取りしきり、戦いで殺されました（*歴代誌下* 28:7）。この一覧の人が生きたのは、ずっと後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）にもう王がいない時代です。
 
 ## あわせて読む
 
-家：父[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]。
+家：父[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（ネ˘ʿアㇽヤー）。
 
-兄弟：[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]、[[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh]]。
+兄弟：[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）、[[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh]]（ʿヒㇲ゙ʿキッヤー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām、ʾĀḥāzの家の長]]
-- [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām、ʾĀtsélの息子]]
-- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām、Ḥăshavyāhの息子]]
+- [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、ʾĀḥāz（アーʿハーㇲ゙）の家の長]]
+- [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、ʾĀtsél（アーツェーㇽ゚）の息子]]
+- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、Ḥăshavyāh（ʿハ˘シャヴヤー）の息子]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Hōdiyyāh，Nəḥèmyāh 时期的百姓首领
+# Hōdiyyāh（荷¯迪伊雅¯°），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领
 
 ## 读音
 
@@ -7,23 +7,23 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Hōdiyyāh* / הוֹדִיָּה）的意思是“Yāh 是我的光辉”。Yāh 是 **YHWH** 的简短形式。
+（*Hōdiyyāh* / הוֹדִיָּה）（荷¯迪伊雅¯°）的意思是“Yāh 是我的光辉”。Yāh 是 **YHWH** 的简短形式。
 
-## 不在 Ləwiyyim 当中
+## 不在 Ləwiyyim（乐威伊易姆）当中
 
-轮到百姓的首领时，已经有两个叫 Hōdiyyāh 的 [[Lewi|Ləwiyyim]] 在誓约上盖了印。这一位是首领中的第十五个，排在 [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] 前面（*尼希米记* 10:19 (10:18)）。
+轮到百姓的首领时，已经有两个叫 Hōdiyyāh（荷¯迪伊雅¯°）的 [[Lewi|Ləwiyyim]]（乐威伊易姆）在誓约上盖了印。这一位是首领中的第十五个，排在 [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]]（海¯舒姆）前面（*尼希米记* 10:19 (10:18)）。
 
-他前后两个人用的，都是从 [[Bavel|Bāvèl]] 回来的家族的名字。他却不是：第一批回来的百姓里，没有算进一个叫 Hōdiyyāh 的家族。所以这大概就是他自己的名字。
+他前后两个人用的，都是从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的家族的名字。他却不是：第一批回来的百姓里，没有算进一个叫 Hōdiyyāh（荷¯迪伊雅¯°）的家族。所以这大概就是他自己的名字。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh，和 Bənīnū 一起点名的 Léwī]]
-- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh，讲解 tōřāh 的人]]
-- [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh，Naḥam 的姐妹]]
+- [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh（荷¯迪伊雅¯°），和 Bənīnū（伯尼¯努¯）一起点名的 Léwī（莱威¯）]]
+- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh（荷¯迪伊雅¯°），讲解 tōřāh（托¯喇¯°）的人]]
+- [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh（荷¯迪伊雅¯°），Naḥam（纳海姆）的姐妹]]
 
 ## 我们从哪里知道
 

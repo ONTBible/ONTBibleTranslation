@@ -1,4 +1,4 @@
-# ʿÉvèř、Shāshāqの息子
+# ʿÉvèř（ʿエーヴェㇽ）、Shāshāq（シャーシャーʿㇰ）の息子
 
 ## 発音
 
@@ -8,30 +8,30 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿÉvèř* / עֵבֶר)。ヘブライ語の普通の語で、向こう側、向かいの岸のことです。
+(*ʿÉvèř* / עֵבֶר)（ʿエーヴェㇽ）。ヘブライ語の普通の語で、向こう側、向かいの岸のことです。
 
 ## 十一人兄弟の二番目
 
-[[Shashaq|Shāshāq]]には十一人の息子がいます。ʿÉvèřの名は、[[Yishpan|Yishpān]]と[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]の間に挙がっています（*歴代誌上* 8:22）。
+[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）には十一人の息子がいます。ʿÉvèř（ʿエーヴェㇽ）の名は、[[Yishpan|Yishpān]]（イィㇱパーン）と[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）の間に挙がっています（*歴代誌上* 8:22）。
 
-同じ[[Binyamin|Binyāmin]]の部族の[[ʿEver-fils-d-ʾElpaʿal|ʾÈlpaʿalの息子]]も、[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]といいます（*歴代誌上* 8:12）。この名のいちばん古い人は、[[ʾAvraham|ʾAvřāhām]]よりずっと前に生きていました。[[ʿEver|Noaḥの息子Shémの子孫]]です（*創世記* 10:21）。
+同じ[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[ʿEver-fils-d-ʾElpaʿal|ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子]]も、[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（ʿエーヴェㇽ）といいます（*歴代誌上* 8:12）。この名のいちばん古い人は、[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）よりずっと前に生きていました。[[ʿEver|Noaḥ（ノァʿㇵ）の息子Shém（シェーㇺ）の子孫]]です（*創世記* 10:21）。
 
 ## あわせて読む
 
-家：父[[Shashaq|Shāshāq]]。
+家：父[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）。
 
-兄弟：[[Yishpan|Yishpān]]、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]、[[Zikhri-fils-de-Shashaq|Zikhřī]]、[[Ḥanan-fils-de-Shashaq|Ḥānān]]、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]、[[ʿElam-fils-de-Shashaq|ʿÉlām]]、[[ʿAntotiyyah|ʿAnthothiyyāh]]、[[Yifdeyah|Yifdəyāh]]、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]。
+兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|Yifdəyāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[ʿEver-de-la-famille-d-ʿAmoq|ʿÉvèř、ʿĀmōqの一族の人]]
-- [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř、ʾÈlpaʿalの息子]]
-- [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř、ʾĂvīḥayilの息子]]
-- [[ʿEver|ʿÉvèř、Shèlaḥの息子]]
+- [[ʿEver-de-la-famille-d-ʿAmoq|ʿÉvèř（ʿエーヴェㇽ）、ʿĀmōq（ʿアーモーʿㇰ）の一族の人]]
+- [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř（ʿエーヴェㇽ）、ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子]]
+- [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř（ʿエーヴェㇽ）、ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）の息子]]
+- [[ʿEver|ʿÉvèř（ʿエーヴェㇽ）、Shèlaḥ（シェラ゚ʿㇵ）の息子]]
 
 ## どうして分かるのか
 

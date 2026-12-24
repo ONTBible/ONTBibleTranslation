@@ -1,4 +1,4 @@
-# Ḥăsadyāh
+# Ḥăsadyāh（ʿハ˘サㇳ゙ヤー）
 
 ## 発音
 
@@ -8,19 +8,19 @@
 - *s*：「サ」の最初の音。母音にはさまれても、「ザ」のようには濁りません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥăsadyāh* / חֲסַדְיָה)。この名は「Yāhは良い方で、変わることがない」という意味です。**ḥèsèd**、約束を守りとおす親切、という語が聞こえます。*Yāh*は**YHWH**の短い形です。
+(*Ḥăsadyāh* / חֲסַדְיָה)（ʿハ˘サㇳ゙ヤー）。この名は「Yāhは良い方で、変わることがない」という意味です。**ḥèsèd**（ʿヘセㇳ゙）、約束を守りとおす親切、という語が聞こえます。*Yāh*は**YHWH**の短い形です。
 
 ## 二人の兄弟に、同じ語
 
-Ḥăsadyāhは、[[Bavel|Bāvèl]]から捕らわれ人を連れ帰った長[[Zerubbavel|Zəřubbāvèl]]の息子です。まとめて挙げられる五人の息子の四番目です（*歴代誌上* 3:20）。すぐ次の五番目は、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]といいます。つまり父は、二人の男の子の名に**ḥèsèd**という語を入れたのです。聖書の中で、Ḥăsadyāhという名の人はほかにいません。
+Ḥăsadyāh（ʿハ˘サㇳ゙ヤー）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から捕らわれ人を連れ帰った長[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）の息子です。まとめて挙げられる五人の息子の四番目です（*歴代誌上* 3:20）。すぐ次の五番目は、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（ユーシャヴ・ʿヘセㇳ゙）といいます。つまり父は、二人の男の子の名に**ḥèsèd**（ʿヘセㇳ゙）という語を入れたのです。聖書の中で、Ḥăsadyāh（ʿハ˘サㇳ゙ヤー）という名の人はほかにいません。
 
 ## あわせて読む
 
-家：父[[Zerubbavel|Zəřubbāvèl]]。
+家：父[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）。
 
-兄弟姉妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]、[[Ḥashuvah|Ḥăshuvāh]]、[[ʾOhel|ʾOhèl]]、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]、[[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]。
+兄弟姉妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）、[[Ḥashuvah|Ḥăshuvāh]]（ʿハ˘シュヴァー）、[[ʾOhel|ʾOhèl]]（オヘㇽ゚）、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]（ベレッㇸヤー）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（ユーシャヴ・ʿヘセㇳ゙）、[[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）。
 
 ## どうして分かるのか
 

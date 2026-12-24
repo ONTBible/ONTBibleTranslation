@@ -1,4 +1,4 @@
-# Piřʿāthōn 的 Bənāyāh
+# Piřʿāthōn（皮尔亚¯梭¯恩）的 Bənāyāh（伯纳¯雅¯°）
 
 ## 读音
 
@@ -7,30 +7,30 @@
 - *be*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Bənāyāh* / בְּנָיָה）。这个名字的意思是“*Yāh* 建造了”。*Yāh* 是 **YHWH** 的简短形式。
+（*Bənāyāh* / בְּנָיָה）（伯纳¯雅¯°）。这个名字的意思是“*Yāh* 建造了”。*Yāh* 是 **YHWH** 的简短形式。
 
-## ʾÈfřayim 的一座城
+## ʾÈfřayim（艾夫喇易姆）的一座城
 
-Bənāyāh 是“三十人”之一，那是 [[Dawid|Dāwid]] 的精锐队伍（*撒母耳记下* 23:30）。他是 [[Pirʿaton|Piřʿāthōn]] 人，那是 [[ʾEfrayim|ʾÈfřayim]] 支派的一座城。古时的一位首领 [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] 就葬在那里（*士师记* 12:15）。
+Bənāyāh（伯纳¯雅¯°）是“三十人”之一，那是 [[Dawid|Dāwid]]（达¯威德）的精锐队伍（*撒母耳记下* 23:30）。他是 [[Pirʿaton|Piřʿāthōn]]（皮尔亚¯梭¯恩）人，那是 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）支派的一座城。古时的一位首领 [[ʿAvdon-fils-de-Hillel|ʿAvdōn]]（亚弗多¯恩）就葬在那里（*士师记* 12:15）。
 
-同一时期还有另一个 [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāh]]，名气大得多：[[Benayahu-fils-de-Yehoyadaʿ|Yəhōyādāʿ 的儿子]]，王的护卫长。有了城名，就不会把他们弄混。
+同一时期还有另一个 [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāh]]（伯纳¯雅¯°），名气大得多：[[Benayahu-fils-de-Yehoyadaʿ|Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的儿子]]，王的护卫长。有了城名，就不会把他们弄混。
 
 ## 第十一个月
 
-[[Dawid|Dāwid]] 的军队分成十二队，每队两万四千人。每队每年服役一个月。[[Pirʿaton|Piřʿāthōn]] 的 Bənāyāh 统领第十一个月的那一队。名单又说了一遍，他是“[[ʾEfrayim|ʾÈfřayim]] *的子孙*”（*历代志上* 27:14）。
+[[Dawid|Dāwid]]（达¯威德）的军队分成十二队，每队两万四千人。每队每年服役一个月。[[Pirʿaton|Piřʿāthōn]]（皮尔亚¯梭¯恩）的 Bənāyāh（伯纳¯雅¯°）统领第十一个月的那一队。名单又说了一遍，他是“[[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）*的子孙*”（*历代志上* 27:14）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Benayah-de-la-famille-de-Nevo|Nəvō 家族的 Bənāyāh]]
-- [[Benayah-de-la-famille-de-Parʿosh|Pařʿosh 家族的 Bənāyāh]]
-- [[Benayah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv 家族的 Bənāyāh]]
-- [[Benayah-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Bənāyāh]]
-- [[Benayah-de-la-tribu-de-Shimʿon|Shimʿōn 支派的 Bənāyāh]]
-- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh，Yəʿīʾél 的儿子]]
+- [[Benayah-de-la-famille-de-Nevo|Nəvō（讷沃¯）家族的 Bənāyāh（伯纳¯雅¯°）]]
+- [[Benayah-de-la-famille-de-Parʿosh|Pařʿosh（帕尔俄什）家族的 Bənāyāh（伯纳¯雅¯°）]]
+- [[Benayah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Bənāyāh（伯纳¯雅¯°）]]
+- [[Benayah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Bənāyāh（伯纳¯雅¯°）]]
+- [[Benayah-de-la-tribu-de-Shimʿon|Shimʿōn（席姆俄¯恩）支派的 Bənāyāh（伯纳¯雅¯°）]]
+- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh（伯纳¯雅¯°），Yəʿīʾél（耶依¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 

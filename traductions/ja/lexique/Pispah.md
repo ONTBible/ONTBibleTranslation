@@ -1,4 +1,4 @@
-# Pispāh
+# Pispāh（ピㇲパー）
 
 ## 発音
 
@@ -6,19 +6,19 @@
 
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pispāh* / פִּסְפָּה)。この名の意味は分かっていません。
+(*Pispāh* / פִּסְפָּה)（ピㇲパー）。この名の意味は分かっていません。
 
 ## 三人の二番目
 
-Pispāhの名は、[[Yitran-fils-de-Tsofaḥ|Yithřān]]の息子たちの中で、[[Yefunneh-fils-de-Yitran|Yəfunnèh]]と[[ʾAraʾ|ʾĂřāʾ]]のあいだに挙がっています（*歴代誌上* 7:38）。部族は[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]です。彼の名には、*pis*、*pāh*と、同じ音が二度響きます。ヘブライ語では、どちらの音節も同じ文字で始まるのです。ほかに彼の名を挙げる箇所はありません。
+Pispāh（ピㇲパー）の名は、[[Yitran-fils-de-Tsofaḥ|Yithřān]]（イィㇲ゚ラーン）の息子たちの中で、[[Yefunneh-fils-de-Yitran|Yəfunnèh]]（イェ˘フゥンネ）と[[ʾAraʾ|ʾĂřāʾ]]（ア˘ラーʾ）のあいだに挙がっています（*歴代誌上* 7:38）。部族は[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（アーシェーㇽ）です。彼の名には、*pis*、*pāh*と、同じ音が二度響きます。ヘブライ語では、どちらの音節も同じ文字で始まるのです。ほかに彼の名を挙げる箇所はありません。
 
 ## あわせて読む
 
-家：父[[Yitran-fils-de-Tsofaḥ|Yithřān]]。
+家：父[[Yitran-fils-de-Tsofaḥ|Yithřān]]（イィㇲ゚ラーン）。
 
-兄弟：[[Yefunneh-fils-de-Yitran|Yəfunnèh]]、[[ʾAraʾ|ʾĂřāʾ]]。
+兄弟：[[Yefunneh-fils-de-Yitran|Yəfunnèh]]（イェ˘フゥンネ）、[[ʾAraʾ|ʾĂřāʾ]]（ア˘ラーʾ）。
 
 ## どうして分かるのか
 

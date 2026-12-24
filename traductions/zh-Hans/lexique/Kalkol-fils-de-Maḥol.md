@@ -1,30 +1,30 @@
-# Kalkol，Māḥōl 的儿子
+# Kalkol（卡勒科勒），Māḥōl（玛¯豁¯勒）的儿子
 
 ## 读音
 
 *kal-KOL*——重音在 *KOL*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Kalkol* / כַּלְכֹּל）。这个名字也许来自动词 *kilkél*，供养一个人，养活他。
+（*Kalkol* / כַּלְכֹּל）（卡勒科勒）。这个名字也许来自动词 *kilkél*，供养一个人，养活他。
 
 ## 用来衡量智慧的人
 
-怎样说明 [[Shelomoh|Shəlomoh]] 有多智慧？文本拿他和四个人相比：[[ʾEtan-l-ʾEzraḥi|ʾÉthān]]、[[Heman-fils-de-Maḥol|Hémān]]、Kalkol 和 [[Dardaʿ|Dařdaʿ]]。他“*比所有的人都有智慧*”，连这几位也比不上他（*列王纪上* 5:11 (4:31)）。可见他们当时一定很有名。Kalkol 和 [[Dardaʿ|Dařdaʿ]] 这两个人，他们的话一句也没有留下来。
+怎样说明 [[Shelomoh|Shəlomoh]]（舍罗摩°）有多智慧？文本拿他和四个人相比：[[ʾEtan-l-ʾEzraḥi|ʾÉthān]]（埃撒¯恩）、[[Heman-fils-de-Maḥol|Hémān]]（亥玛¯恩）、Kalkol（卡勒科勒）和 [[Dardaʿ|Dařdaʿ]]（达尔达鄂）。他“*比所有的人都有智慧*”，连这几位也比不上他（*列王纪上* 5:11 (4:31)）。可见他们当时一定很有名。Kalkol（卡勒科勒）和 [[Dardaʿ|Dařdaʿ]]（达尔达鄂）这两个人，他们的话一句也没有留下来。
 
-[[Yehudah|Yəhūdāh]] 支派里，[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] 也有一个儿子叫 [[Kalkol-fils-de-Zeraḥ|Kalkol]]（*历代志上* 2:6）。也许是同一个人。
+[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派里，[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（择喇合）也有一个儿子叫 [[Kalkol-fils-de-Zeraḥ|Kalkol]]（卡勒科勒；*历代志上* 2:6）。也许是同一个人。
 
 ## 另见
 
-家人：父亲 [[Maḥol|Māḥōl]]。
+家人：父亲 [[Maḥol|Māḥōl]]（玛¯豁¯勒）。
 
-兄弟：[[ʾEtan-l-ʾEzraḥi|ʾÉthān]]、[[Heman-fils-de-Maḥol|Hémān]] 和 [[Dardaʿ|Dařdaʿ]]。
+兄弟：[[ʾEtan-l-ʾEzraḥi|ʾÉthān]]（埃撒¯恩）、[[Heman-fils-de-Maḥol|Hémān]]（亥玛¯恩）和 [[Dardaʿ|Dařdaʿ]]（达尔达鄂）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Kalkol-fils-de-Zeraḥ|Kalkol，Zèřaḥ 的儿子]]
+- [[Kalkol-fils-de-Zeraḥ|Kalkol（卡勒科勒），Zèřaḥ（择喇合）的儿子]]
 
 ## 我们从哪里知道
 

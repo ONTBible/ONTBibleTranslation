@@ -1,4 +1,4 @@
-# Zəřaḥyāh、ʾÈlyəhōʿénayの父
+# Zəřaḥyāh（ゼ˘ラʿㇵヤー）、ʾÈlyəhōʿénay（エㇽ゚イェ˘ホーʿエーナィ）の父
 
 ## 発音
 
@@ -9,25 +9,25 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zəřaḥyāh* / זְרַחְיָה)は、太陽が昇るように「Yāhは昇った」という意味です。Yāhは**YHWH**の短い形です。
+(*Zəřaḥyāh* / זְרַחְיָה)（ゼ˘ラʿㇵヤー）は、太陽が昇るように「Yāhは昇った」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 息子によって知られる人
 
-Zəřaḥyāhは、[[Bavel|Bāvèl]]へ連れ去られた[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]の一族の人です。息子の[[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]]は、そこから二百人の男を[[Yerushalayim|Yəřūshālayim]]へ連れ帰ります（*エズラ記* 8:4）。彼自身がその旅をしたのかどうかは、分かっていません。
+Zəřaḥyāh（ゼ˘ラʿㇵヤー）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）へ連れ去られた[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（パʿハㇲ゚・モーアーヴ）の一族の人です。息子の[[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]]（エㇽ゚イェ˘ホーʿエーナィ）は、そこから二百人の男を[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ連れ帰ります（*エズラ記* 8:4）。彼自身がその旅をしたのかどうかは、分かっていません。
 
-もっと古い時代の[[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]]は、この帰還を率いる**kohén**、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の先祖です（*エズラ記* 7:4）。
+もっと古い時代の[[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]]（ゼ˘ラʿㇵヤー）は、この帰還を率いる**kohén**（コヘーン）、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の先祖です（*エズラ記* 7:4）。
 
 ## あわせて読む
 
-息子：[[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]]。
+息子：[[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]]（エㇽ゚イェ˘ホーʿエーナィ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh、ʿUzzīの息子]]
+- [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh（ゼ˘ラʿㇵヤー）、ʿUzzī（ʿウッズィー）の息子]]
 
 ## どうして分かるのか
 

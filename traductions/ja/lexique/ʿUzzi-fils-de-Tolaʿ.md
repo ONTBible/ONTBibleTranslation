@@ -1,4 +1,4 @@
-# ʿUzzī、Tōlāʿの息子
+# ʿUzzī（ʿウッズィー）、Tōlāʿ（トーラ゚ーʿァ）の息子
 
 ## 発音
 
@@ -8,34 +8,34 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *zz*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿUzzī* / עֻזִּי)。この名は*ʿoz*、力、という語と結びついています。
+(*ʿUzzī* / עֻזִּי)（ʿウッズィー）。この名は*ʿoz*、力、という語と結びついています。
 
 ## 三万六千人の家族
 
-ʿUzzīは、[[Yissakhar|Yissākhāř]]の部族の[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]の六人の息子の中で、最初に名が挙がります（*歴代誌上* 7:2）。一覧がその先まで伝えているのは、彼だけです。息子の[[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]、それから四人の孫です（*歴代誌上* 7:3）。
+ʿUzzī（ʿウッズィー）は、[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の部族の[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（トーラ゚ーʿァ）の六人の息子の中で、最初に名が挙がります（*歴代誌上* 7:2）。一覧がその先まで伝えているのは、彼だけです。息子の[[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]（イィㇲ゙ラʿㇵヤー）、それから四人の孫です（*歴代誌上* 7:3）。
 
 ==彼らの戦の部隊は三万六千人を数えます。==この書は、その理由を言っています。「*彼らには妻と息子が多かったから*」です（*歴代誌上* 7:4）。
 
 ## あわせて読む
 
-家：父[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]。
+家：父[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（トーラ゚ーʿァ）。
 
-兄弟：[[Refayah-fils-de-Tolaʿ|Řəfāyāh]]、[[Yeriʾel|Yəřīʾél]]、[[Yaḥmay]]、[[Yivsam|Yivsām]]、[[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]]。
+兄弟：[[Refayah-fils-de-Tolaʿ|Řəfāyāh]]（レ˘ファーヤー）、[[Yeriʾel|Yəřīʾél]]（イェ˘リーエーㇽ゚）、[[Yaḥmay]]（ヤʿㇵマィ）、[[Yivsam|Yivsām]]（イィヴサーㇺ）、[[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]]（シェ˘ムーエーㇽ゚）。
 
-息子：[[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]。
+息子：[[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]（イィㇲ゙ラʿㇵヤー）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī、Yədaʿyāhの一族の人]]
-- [[ʿUzzi-fils-de-Buqqi|ʿUzzī、Buqqīの息子]]
-- [[ʿUzzi-fils-de-Belaʿ|ʿUzzī、Bèlaʿの息子]]
-- [[ʿUzzi-fils-de-Bani|ʿUzzī、Bānīの息子]]
-- [[ʿUzzi-fils-de-Mikhri|ʿUzzī、Mikhřīの息子]]
-- [[ʿUzzi-present-à-la-fête-du-mur|ʿUzzī、城壁の祝いにいた人]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī（ʿウッズィー）、Yədaʿyāh（イェ˘ダʿァヤー）の一族の人]]
+- [[ʿUzzi-fils-de-Buqqi|ʿUzzī（ʿウッズィー）、Buqqī（ブッʿキー）の息子]]
+- [[ʿUzzi-fils-de-Belaʿ|ʿUzzī（ʿウッズィー）、Bèlaʿ（ベラ゚ʿァ）の息子]]
+- [[ʿUzzi-fils-de-Bani|ʿUzzī（ʿウッズィー）、Bānī（バーニー）の息子]]
+- [[ʿUzzi-fils-de-Mikhri|ʿUzzī（ʿウッズィー）、Mikhřī（ミッㇶリー）の息子]]
+- [[ʿUzzi-present-à-la-fête-du-mur|ʿUzzī（ʿウッズィー）、城壁の祝いにいた人]]
 
 ## どうして分かるのか
 

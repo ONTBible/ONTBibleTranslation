@@ -1,4 +1,4 @@
-# ʿAmmīʾél、ʿOvéd ʾĔdōmの息子
+# ʿAmmīʾél（ʿアㇺミーエーㇽ゚）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子
 
 ## 発音
 
@@ -8,26 +8,26 @@
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 - *mm*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿAmmīʾél* / עַמִּיאֵל)は「神はわたしの身内である」という意味です。
+(*ʿAmmīʾél* / עַמִּיאֵל)（ʿアㇺミーエーㇽ゚）は「神はわたしの身内である」という意味です。
 
 ## 六番目の息子
 
-この書は、[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]の息子たちを、指を折るように数えていきます。長子、二番目、三番目……。六番目がʿAmmīʾélです（*歴代誌上* 26:5）。その後に、さらに二人います。みな、**YHWH**の家の門で、南側と倉の前で務めることになります。聖書がこのʿAmmīʾélのことを言うのは、この節だけです。
+この書は、[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子たちを、指を折るように数えていきます。長子、二番目、三番目……。六番目がʿAmmīʾél（ʿアㇺミーエーㇽ゚）です（*歴代誌上* 26:5）。その後に、さらに二人います。みな、**YHWH**の家の門で、南側と倉の前で務めることになります。聖書がこのʿAmmīʾél（ʿアㇺミーエーㇽ゚）のことを言うのは、この節だけです。
 
 ## あわせて読む
 
-家：父[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]。
+家：父[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）。
 
-兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]、[[Sakhar|Sākhāř]]、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]、[[Peʿulletay|Pəʿulləthay]]。
+兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Sakhar|Sākhāř]]（サーッハーㇽ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（イィッサーッハーㇽ）、[[Peʿulletay|Pəʿulləthay]]（ペ˘ʿウッレ゚˘サ゚ィ）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél、Gəmallīの息子]]
-- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél、Mākhīřの父]]
+- [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél（ʿアㇺミーエーㇽ゚）、Gəmallī（ゲ˘マッリ゚ー）の息子]]
+- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél（ʿアㇺミーエーㇽ゚）、Mākhīř（マーッヒーㇽ）の父]]
 
 ## どうして分かるのか
 

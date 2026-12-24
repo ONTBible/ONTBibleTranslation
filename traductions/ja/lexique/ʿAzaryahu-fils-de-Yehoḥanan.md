@@ -1,4 +1,4 @@
-# ʿĂzařyāhū、Yəhōḥānānの息子
+# ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yəhōḥānān（イェ˘ホーʿハーナーン）の息子
 
 ## 発音
 
@@ -9,30 +9,30 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ)は「**YHWH**は助けた」という意味です。
+(*ʿĂzařyāhū* / עֲזַרְיָהוּ)（ʿア˘ザㇽヤーフー）は「**YHWH**は助けた」という意味です。
 
 ## 味方の兵を止める
 
-ʿĂzařyāhūは、[[ʾEfrayim|ʾÈfřayim]]の部族の長の一人です。彼の側は、[[Yehudah|Yəhūdāh]]との戦いに勝ったばかりです。軍は捕虜を[[Shomron|Shoməřōn]]に連れて入り、奴隷にしようとします。**nāvīʾ**の[[ʿOded-naviʾ-à-Shomeron|ʿOdéd]]が、それは過ちだと言ったところです。そのとき、四人の男が勝った兵たちの前に立ちふさがります。ʿĂzařyāhūは、その最初に名が挙がる人です（*歴代誌下* 28:12）。彼らは言います。「*わたしたちの過ちは大きい*」（*歴代誌下* 28:13）。捕虜たちは返されることになります。
+ʿĂzařyāhū（ʿア˘ザㇽヤーフー）は、[[ʾEfrayim|ʾÈfřayim]]（エㇷライィㇺ）の部族の長の一人です。彼の側は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）との戦いに勝ったばかりです。軍は捕虜を[[Shomron|Shoməřōn]]（ショメ˘ローン）に連れて入り、奴隷にしようとします。**nāvīʾ**（ナーヴィーʾ）の[[ʿOded-naviʾ-à-Shomeron|ʿOdéd]]（ʿオデーㇳ゙）が、それは過ちだと言ったところです。そのとき、四人の男が勝った兵たちの前に立ちふさがります。ʿĂzařyāhū（ʿア˘ザㇽヤーフー）は、その最初に名が挙がる人です（*歴代誌下* 28:12）。彼らは言います。「*わたしたちの過ちは大きい*」（*歴代誌下* 28:13）。捕虜たちは返されることになります。
 
 ## あわせて読む
 
-家：父[[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān]]。
+家：父[[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān]]（イェ˘ホーʿハーナーン）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū、Nāthānの息子]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū、Yəhallèlʾélの息子]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū、Yəřoḥāmの息子]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū、ʿŌdédの息子]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū、ʿŌvédの息子]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū、ʿUzziyyāhūの時代のkohénの長]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū、Ḥizqiyyāhūの時代のkohénの長]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū、Yōʾélの父]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Nāthān（ナーサ゚ーン）の息子]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yəhallèlʾél（イェ˘ハッレ゚ㇽ゚エーㇽ゚）の息子]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、ʿŌdéd（ʿオーデーㇳ゙）の息子]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、ʿŌvéd（ʿオーヴェーㇳ゙）の息子]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の時代のkohén（コヘーン）の長]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代のkohén（コヘーン）の長]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yōʾél（ヨーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 

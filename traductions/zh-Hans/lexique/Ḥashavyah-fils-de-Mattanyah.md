@@ -1,4 +1,4 @@
-# Ḥăshavyāh，Mattanyāh 的儿子
+# Ḥăshavyāh（海˘沙弗雅¯°），Mattanyāh（玛特塔恩雅¯°）的儿子
 
 ## 读音
 
@@ -9,32 +9,32 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥăshavyāh* / חֲשַׁבְיָה）的意思是“Yāh 顾念了”。*Yāh* 是 **YHWH** 的简短形式。
+（*Ḥăshavyāh* / חֲשַׁבְיָה）（海˘沙弗雅¯°）的意思是“Yāh 顾念了”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 负责人的祖父
 
-[[Yerushalayim|Yəřūshālayim]] 重新住满人的时候，有一个 [[Lewi|Léwī]] 族的人叫 [[ʿUzzi-fils-de-Bani|ʿUzzī]]，管着城里别的 [[Lewi|Ləwiyyim]]。Ḥăshavyāh 是他的祖父（*尼希米记* 11:22）。这家人从 [[Dawid|Dāwid]] 的时代就歌唱：他们是 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] 的后代。往前七节还有[[Ḥashavyah-fils-de-Bunni|另一个 Ḥăshavyāh]]，也在 [[Lewi|Ləwiyyim]] 当中（*尼希米记* 11:15）。但他的父亲叫 [[Bunni-pere-de-Ḥashavyah|Būnnī]]，不是 [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）重新住满人的时候，有一个 [[Lewi|Léwī]]（莱威¯）族的人叫 [[ʿUzzi-fils-de-Bani|ʿUzzī]]（伍兹济¯），管着城里别的 [[Lewi|Ləwiyyim]]（乐威伊易姆）。Ḥăshavyāh（海˘沙弗雅¯°）是他的祖父（*尼希米记* 11:22）。这家人从 [[Dawid|Dāwid]]（达¯威德）的时代就歌唱：他们是 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的后代。往前七节还有[[Ḥashavyah-fils-de-Bunni|另一个 Ḥăshavyāh（海˘沙弗雅¯°）]]，也在 [[Lewi|Ləwiyyim]]（乐威伊易姆）当中（*尼希米记* 11:15）。但他的父亲叫 [[Bunni-pere-de-Ḥashavyah|Būnnī]]（布¯恩尼¯），不是 [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]（玛特塔恩雅¯°）。
 
 ## 另见
 
-家人：父亲 [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]。
+家人：父亲 [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]（玛特塔恩雅¯°）。
 
-兄弟：[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]。
+兄弟：[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]（舍玛鄂雅¯°）。
 
-儿子：[[Bani-fils-de-Ḥashavyah|Bānī]]。
+儿子：[[Bani-fils-de-Ḥashavyah|Bānī]]（巴¯尼¯）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥilqiyyāh 家族的 Ḥăshavyāh]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh，在 Qəʿīlāh 的首领]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh，ʾĂmatsyāh 的儿子]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh，Būnnī 的儿子]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh，Qəmūʾél 的儿子]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh，从 Kāsifyāʾ 来的人]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥilqiyyāh（希勒季伊雅¯°）家族的 Ḥăshavyāh（海˘沙弗雅¯°）]]
+- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh（海˘沙弗雅¯°），在 Qəʿīlāh（客依¯拉¯°）的首领]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh（海˘沙弗雅¯°），ʾĂmatsyāh（阿˘玛茨雅¯°）的儿子]]
+- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh（海˘沙弗雅¯°），Būnnī（布¯恩尼¯）的儿子]]
+- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh（海˘沙弗雅¯°），Qəmūʾél（客穆¯埃勒）的儿子]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh（海˘沙弗雅¯°），从 Kāsifyāʾ（卡¯西夫雅¯′）来的人]]
 
 ## 我们从哪里知道
 

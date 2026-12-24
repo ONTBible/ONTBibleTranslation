@@ -1,4 +1,4 @@
-# Mallūkh、Ḥăshavyāhの息子
+# Mallūkh（マッル゚ーッㇷ）、Ḥăshavyāh（ʿハ˘シャヴヤー）の息子
 
 ## 発音
 
@@ -8,30 +8,30 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *ll*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mallūkh* / מַלּוּךְ)は、ヘブライ語で「王として治める」という動詞*mālakh*から来ています。
+(*Mallūkh* / מַלּוּךְ)（マッル゚ーッㇷ）は、ヘブライ語で「王として治める」という動詞*mālakh*から来ています。
 
 ## 節の最後の名
 
-Mallūkhは、歌い手[[Yedutun|ʾÉthān]]を紹介する文を閉じます。「[[Qishi|Qīshī]]*の子、[[ʿAvdi-fils-de-Mallukh|ʿAvdī]]の子、Mallūkhの子*」（*歴代誌上* 6:29 (6:44)）。つまり、彼の曾祖父です。
+Mallūkh（マッル゚ーッㇷ）は、歌い手[[Yedutun|ʾÉthān]]（エーサ゚ーン）を紹介する文を閉じます。「[[Qishi|Qīshī]]（ʿキーシー）*の子、[[ʿAvdi-fils-de-Mallukh|ʿAvdī]]（ʿアヴディー）の子、Mallūkh（マッル゚ーッㇷ）の子*」（*歴代誌上* 6:29 (6:44)）。つまり、彼の曾祖父です。
 
-聖書のほかの四人のMallūkhは、みな何百年も後、[[Bavel|Bāvèl]]からの帰還の後に生きています。それより前の人は、彼だけです。
+聖書のほかの四人のMallūkh（マッル゚ーッㇷ）は、みな何百年も後、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後に生きています。それより前の人は、彼だけです。
 
 ## あわせて読む
 
-家：父[[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh]]。
+家：父[[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh]]（ʿハ˘シャヴヤー）。
 
-息子：[[ʿAvdi-fils-de-Mallukh|ʿAvdī]]。
+息子：[[ʿAvdi-fils-de-Mallukh|ʿAvdī]]（ʿアヴディー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Mallukh-de-la-famille-de-Bani|Mallūkh、Bānīの一族の人]]
-- [[Mallukh-de-la-famille-de-Ḥarim|Mallūkh、Ḥāřimの一族の人]]
-- [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh、誓約に署名する民の長]]
-- [[Mallukh-kohen-chef-de-famille|Mallūkh、一族の長であるkohén]]
+- [[Mallukh-de-la-famille-de-Bani|Mallūkh（マッル゚ーッㇷ）、Bānī（バーニー）の一族の人]]
+- [[Mallukh-de-la-famille-de-Ḥarim|Mallūkh（マッル゚ーッㇷ）、Ḥāřim（ʿハーリㇺ）の一族の人]]
+- [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh（マッル゚ーッㇷ）、誓約に署名する民の長]]
+- [[Mallukh-kohen-chef-de-famille|Mallūkh（マッル゚ーッㇷ）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
 

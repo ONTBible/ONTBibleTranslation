@@ -1,4 +1,4 @@
-# Zakkūř、Bigwayの一族の人
+# Zakkūř（ザックーㇽ）、Bigway（ビㇰ゙ワィ）の一族の人
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *kk*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zakkūř* / זַכּוּר)。この名は動詞*zākhař*（思い出す）から来ています。
+(*Zakkūř* / זַכּוּר)（ザックーㇽ）。この名は動詞*zākhař*（思い出す）から来ています。
 
 ## 一つの文字の代わりに別の文字
 
-ヘブライ語本文では、この名はבを入れてזבודと書かれています。書記たちは、כを入れて読むように書きとめました。Zakkūřです。二つの文字はとてもよく似ていて、写す手が取り違えたのかもしれません。そのため、もう一方の名、Zabbudを残している聖書もあります。
+ヘブライ語本文では、この名はבを入れてזבודと書かれています。書記たちは、כを入れて読むように書きとめました。Zakkūř（ザックーㇽ）です。二つの文字はとてもよく似ていて、写す手が取り違えたのかもしれません。そのため、もう一方の名、Zabbudを残している聖書もあります。
 
-この人は、[[ʿUtay-de-la-famille-de-Bigway|ʿŪthay]]とともに、[[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]]の一族の二人の長の一人です。二人は70人の男を率いて[[Bavel|Bāvèl]]から帰って来ます（*エズラ記* 8:14）。
+この人は、[[ʿUtay-de-la-famille-de-Bigway|ʿŪthay]]（ʿウーサ゚ィ）とともに、[[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]]（ビㇰ゙ワィ）の一族の二人の長の一人です。二人は70人の男を率いて[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰って来ます（*エズラ記* 8:14）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř、誓約に印を押したLéwī]]
-- [[Zakkur-fils-d-ʾImri|Zakkūř、ʾImřīの息子]]
-- [[Zakkur-fils-d-ʾAsaf|Zakkūř、ʾĀsāfの息子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř、Mattanyāhの息子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř、Yaʿăziyyāhūの息子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř、Ḥammūʾélの息子]]
-- [[Zakkur-pere-de-Shammuaʿ|Zakkūř、Shammūaʿの父]]
+- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（ザックーㇽ）、誓約に印を押したLéwī（レ゚ーウィー）]]
+- [[Zakkur-fils-d-ʾImri|Zakkūř（ザックーㇽ）、ʾImřī（イㇺリー）の息子]]
+- [[Zakkur-fils-d-ʾAsaf|Zakkūř（ザックーㇽ）、ʾĀsāf（アーサーㇷ）の息子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（ザックーㇽ）、Mattanyāh（マッタンヤー）の息子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（ザックーㇽ）、Yaʿăziyyāhū（ヤʿア˘ズィッヤーフー）の息子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（ザックーㇽ）、Ḥammūʾél（ʿハㇺムーエーㇽ゚）の息子]]
+- [[Zakkur-pere-de-Shammuaʿ|Zakkūř（ザックーㇽ）、Shammūaʿ（シャㇺムーァʿ）の父]]
 
 ## どうして分かるのか
 

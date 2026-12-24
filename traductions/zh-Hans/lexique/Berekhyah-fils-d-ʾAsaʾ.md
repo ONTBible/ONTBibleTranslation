@@ -1,4 +1,4 @@
-# Bèřèkhyāh，ʾĀsāʾ 的儿子
+# Bèřèkhyāh（别咧赫雅¯°），ʾĀsāʾ（阿¯萨¯′）的儿子
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Bèřèkhyāh* / בֶּרֶכְיָה）的意思是“Yāh 祝福”。*Yāh* 是 **YHWH** 的简短形式。
+（*Bèřèkhyāh* / בֶּרֶכְיָה）（别咧赫雅¯°）的意思是“Yāh 祝福”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 歌手的村子
 
-[[Lewi|Ləwiyyim]] 的名单到 Bèřèkhyāh 为止，接下来是守门人的名单。这一节以这句话结尾：“*住在 [[Netofah|Nətofāthī]] 的村子里*”（*历代志上* 9:16）。说的可能是他，也可能是他的祖父 [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]]。
+[[Lewi|Ləwiyyim]]（乐威伊易姆）的名单到 Bèřèkhyāh（别咧赫雅¯°）为止，接下来是守门人的名单。这一节以这句话结尾：“*住在 [[Netofah|Nətofāthī]]（讷托法¯锡¯）的村子里*”（*历代志上* 9:16）。说的可能是他，也可能是他的祖父 [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]]（艾勒喀¯纳¯°）。
 
-这些村子里住着歌手。[[Yerushalayim|Yəřūshālayim]] 的城墙终于重建好，庆祝的那一天，人们一直到那里去把他们请来（*尼希米记* 12:28）。Bèřèkhyāh 唱不唱歌，这一节没有说。
+这些村子里住着歌手。[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙终于重建好，庆祝的那一天，人们一直到那里去把他们请来（*尼希米记* 12:28）。Bèřèkhyāh（别咧赫雅¯°）唱不唱歌，这一节没有说。
 
 ## 另见
 
-家人：父亲 [[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]]。
+家人：父亲 [[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]]（阿¯萨¯′）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh，Məshézavʾél 的儿子]]
-- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh，Zəřubbāvèl 的儿子]]
-- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh，ʿIddōʾ 的儿子]]
+- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh（别咧赫雅¯°），Məshézavʾél（默谢扎弗埃勒）的儿子]]
+- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh（别咧赫雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的儿子]]
+- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh（别咧赫雅¯°），ʿIddōʾ（依德多¯′）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʾĔlīshāmāʿ、ʿAmmīhūdの息子
+# ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、ʿAmmīhūd（ʿアㇺミーフーㇳ゙）の息子
 
 ## 発音
 
@@ -8,39 +8,39 @@
 - *sh*：「シャ」の最初の音です。
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĔlīshāmāʿ* / אֱלִישָׁמָע)。この名は「**ʾÉl**は聞いた」という意味です。聞くという動詞*shāmaʿ*から来ています。
+(*ʾĔlīshāmāʿ* / אֱלִישָׁמָע)（エ˘リ゚ーシャーマーʿァ）。この名は「**ʾÉl**（エーㇽ゚）は聞いた」という意味です。聞くという動詞*shāmaʿ*から来ています。
 
 ## 西の側
 
-[[Yosef-fils-de-Yaʿaqov|Yōséf]]には息子が二人いて、それぞれが一つの部族のもとになりました。[[ʾEfrayim|ʾÈfřayim]]の部族の長はʾĔlīshāmāʿです（*民数記* 1:10）。彼は[[Mosheh|Moshèh]]とともに、40500人を数えます。
+[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）には息子が二人いて、それぞれが一つの部族のもとになりました。[[ʾEfrayim|ʾÈfřayim]]（エㇷライィㇺ）の部族の長はʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）です（*民数記* 1:10）。彼は[[Mosheh|Moshèh]]（モシェ）とともに、40500人を数えます。
 
-**YHWH**の天幕のまわりでは、宿営のどの側にも旗があります。西は[[ʾEfrayim|ʾÈfřayim]]の旗です（*民数記* 2:18）。[[Menashsheh|Mənashshèh]]と[[Binyamin|Binyāmin]]の部族が、そのそばに宿営します。ʾĔlīshāmāʿは七日目に捧げ物を持って来ます（*民数記* 7:48）。
+**YHWH**の天幕のまわりでは、宿営のどの側にも旗があります。西は[[ʾEfrayim|ʾÈfřayim]]（エㇷライィㇺ）の旗です（*民数記* 2:18）。[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）と[[Binyamin|Binyāmin]]（ビンヤーミン）の部族が、そのそばに宿営します。ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）は七日目に捧げ物を持って来ます（*民数記* 7:48）。
 
 ## 天幕の道具の後ろ
 
-[[Sinai|Sīnay]]を発つとき、先に通るのは[[Qehat|Qəhāth]]の人々です。天幕の最も貴い道具を、肩にかついでいます。そのすぐ後に[[ʾEfrayim|ʾÈfřayim]]の旗が動き出し、ʾĔlīshāmāʿが部隊の先頭に立ちます（*民数記* 10:21-22）。
+[[Sinai|Sīnay]]（スィーナィ）を発つとき、先に通るのは[[Qehat|Qəhāth]]（ʿケ˘ハーㇲ゚）の人々です。天幕の最も貴い道具を、肩にかついでいます。そのすぐ後に[[ʾEfrayim|ʾÈfřayim]]（エㇷライィㇺ）の旗が動き出し、ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）が部隊の先頭に立ちます（*民数記* 10:21-22）。
 
-## Yəhōshuaʿの祖父
+## Yəhōshuaʿ（イェ˘ホーシュァʿ）の祖父
 
-*歴代誌上* 7:26-27は、彼の子孫を伝えています。息子が[[Nun|Nūn]]、[[Nun|Nūn]]の息子が、のちに[[Mosheh|Moshèh]]の後を継ぐ[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]です。荒れ野では、祖父が部族を率い、そのあいだ孫は[[Mosheh|Moshèh]]に仕えています。
+*歴代誌上* 7:26-27は、彼の子孫を伝えています。息子が[[Nun|Nūn]]（ヌーン）、[[Nun|Nūn]]（ヌーン）の息子が、のちに[[Mosheh|Moshèh]]（モシェ）の後を継ぐ[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（イェ˘ホーシュァʿ）です。荒れ野では、祖父が部族を率い、そのあいだ孫は[[Mosheh|Moshèh]]（モシェ）に仕えています。
 
 ## あわせて読む
 
-家：父[[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]]。
+家：父[[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]]（ʿアㇺミーフーㇳ゙）。
 
-息子：[[Nun|Nūn]]。
+息子：[[Nun|Nūn]]（ヌーン）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ、Dāwidの息子]]
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ、Yəqamyāhの息子]]
-- [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ、Yəhōshāfātの時代のkohén]]
-- [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ、Yəhōyāqīmの書記]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ、Nəthanyāhの父]]
+- [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Dāwid（ダーウィㇳ゙）の息子]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəqamyāh（イェ˘ʿカㇺヤー）の息子]]
+- [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代のkohén（コヘーン）]]
+- [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəhōyāqīm（イェ˘ホーヤーʿキーㇺ）の書記]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Nəthanyāh（ネ˘サ゚ンヤー）の父]]
 
 ## どうして分かるのか
 

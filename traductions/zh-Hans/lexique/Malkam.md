@@ -1,4 +1,4 @@
-# Malkām
+# Malkām（玛勒卡¯姆）
 
 ## 读音
 
@@ -6,19 +6,19 @@
 
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Malkām* / מַלְכָּם）。在希伯来文里，这个词的意思是“他们的王”。但是同样的辅音也可以写成 [[Milkom|Milkom]]，[[ʿAmmon|ʿAmmonīm]] 的神的名字。
+（*Malkām* / מַלְכָּם）（玛勒卡¯姆）。在希伯来文里，这个词的意思是“他们的王”。但是同样的辅音也可以写成 [[Milkom|Milkom]]（米勒科姆），[[ʿAmmon|ʿAmmonīm]]（亚姆摩尼¯姆）的神的名字。
 
-## 来自 Yařdén 另一边的名字
+## 来自 Yařdén（雅尔代恩）另一边的名字
 
-Malkām 生在 [[Moʾav|Mōʾāv]] 的乡间，是 [[Ḥodesh|Ḥodèsh]] 的第四个儿子（*历代志上* 8:9）。[[ʿAmmon|ʿAmmonīm]] 的神叫 [[Milkom]]（*列王纪上* 11:5），他们是 [[Moʾav|Mōʾāv]] 的邻居。他父母想到的是王，还是那个神？文本没有说。它只是把 Malkām 算在 [[Binyamin|Binyāmin]] 的家族首领里。
+Malkām（玛勒卡¯姆）生在 [[Moʾav|Mōʾāv]]（摩¯阿¯弗）的乡间，是 [[Ḥodesh|Ḥodèsh]]（豁戴什）的第四个儿子（*历代志上* 8:9）。[[ʿAmmon|ʿAmmonīm]]（亚姆摩尼¯姆）的神叫 [[Milkom]]（米勒科姆；*列王纪上* 11:5），他们是 [[Moʾav|Mōʾāv]]（摩¯阿¯弗）的邻居。他父母想到的是王，还是那个神？文本没有说。它只是把 Malkām（玛勒卡¯姆）算在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的家族首领里。
 
 ## 另见
 
-父母：父亲 [[Shaḥarayim|Shaḥăřayim]]，母亲 [[Ḥodesh|Ḥodèsh]]。
+父母：父亲 [[Shaḥarayim|Shaḥăřayim]]（沙海˘喇易姆），母亲 [[Ḥodesh|Ḥodèsh]]（豁戴什）。
 
-兄弟：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]、[[Tsivyaʾ|Tsivyāʾ]]、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]、[[Yeʿuts|Yəʿūts]]、[[Sakheyah|Sākhəyāh]]、[[Mirmah|Miřmāh]]、[[ʾAvituv|ʾĂvītūv]] 和 [[ʾElpaʿal|ʾÈlpaʿal]]。
+兄弟：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]（约¯瓦¯弗）、[[Tsivyaʾ|Tsivyāʾ]]（齐弗雅¯′）、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]（梅沙¯′）、[[Yeʿuts|Yəʿūts]]（耶伍¯茨）、[[Sakheyah|Sākhəyāh]]（萨¯活雅¯°）、[[Mirmah|Miřmāh]]（米尔玛¯°）、[[ʾAvituv|ʾĂvītūv]]（阿˘维¯图¯弗）和 [[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）。
 
 ## 我们从哪里知道
 

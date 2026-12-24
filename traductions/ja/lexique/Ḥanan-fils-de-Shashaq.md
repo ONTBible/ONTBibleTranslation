@@ -1,4 +1,4 @@
-# Ḥānān、Shāshāqの息子
+# Ḥānān（ʿハーナーン）、Shāshāq（シャーシャーʿㇰ）の息子
 
 ## 発音
 
@@ -7,33 +7,33 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥānān* / חָנָן)は「思いやりのある」という意味です。*ḥānan*（好意をもって誰かのほうへ身をかがめる）から来ています。
+(*Ḥānān* / חָנָן)（ʿハーナーン）は「思いやりのある」という意味です。*ḥānan*（ʿハーナン；好意をもって誰かのほうへ身をかがめる）から来ています。
 
 ## 続いて出てくる二つの名
 
-Ḥānānは、[[Shashaq|Shāshāq]]の十一人の息子の六番目です（*歴代誌上* 8:23）。次の名は、兄弟の[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]です。ほとんど同じ名で、**YHWH**の短い形である*Yāh*が付いているだけです。後の名は、誰が身をかがめるのかを言います。先の名は、それを察してもらうのにまかせます。この章は、王[[Shaʾul-fils-de-Qish|Shāʾūl]]の子孫である[[Ḥanan-fils-d-ʾAtsel|もう一人のḤānān]]で終わります（*歴代誌上* 8:38）。
+Ḥānān（ʿハーナーン）は、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の十一人の息子の六番目です（*歴代誌上* 8:23）。次の名は、兄弟の[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）です。ほとんど同じ名で、**YHWH**の短い形である*Yāh*が付いているだけです。後の名は、誰が身をかがめるのかを言います。先の名は、それを察してもらうのにまかせます。この章は、王[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）の子孫である[[Ḥanan-fils-d-ʾAtsel|もう一人のḤānān（ʿハーナーン）]]で終わります（*歴代誌上* 8:38）。
 
 ## あわせて読む
 
-家：父[[Shashaq|Shāshāq]]。
+家：父[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）。
 
-兄弟：[[Yishpan|Yishpān]]、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]、[[Zikhri-fils-de-Shashaq|Zikhřī]]、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]、[[ʿElam-fils-de-Shashaq|ʿÉlām]]、[[ʿAntotiyyah|ʿAnthothiyyāh]]、[[Yifdeyah|Yifdəyāh]]、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]。
+兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|Yifdəyāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに9人がこの名を持っています。
 
-- [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān、神殿のしもべたちの先祖]]
-- [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān、Qayyāfāʾのしゅうと]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān、Pəlatyāhの次に挙げられる長]]
-- [[Ḥanan-enfant-de-Maʿakhah|Ḥānān、Maʿăkhāhの子]]
-- [[Ḥanan-fils-d-ʾAtsel|Ḥānān、ʾĀtsélの息子]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān、Yigdalyāhūの息子]]
-- [[Ḥanan-fils-de-Zakkur|Ḥānān、Zakkūřの息子]]
-- [[Ḥanan-qui-explique-la-torah|Ḥānān、tōřāhを説き明かす人]]
-- [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān、ʿĀnānの前に署名する人]]
+- [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān（ʿハーナーン）、神殿のしもべたちの先祖]]
+- [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān（ʿハーナーン）、Qayyāfāʾ（ʿカッヤーファーʾ）のしゅうと]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān（ʿハーナーン）、Pəlatyāh（ペ˘ラ゚ㇳヤー）の次に挙げられる長]]
+- [[Ḥanan-enfant-de-Maʿakhah|Ḥānān（ʿハーナーン）、Maʿăkhāh（マʿア˘ッハー）の子]]
+- [[Ḥanan-fils-d-ʾAtsel|Ḥānān（ʿハーナーン）、ʾĀtsél（アーツェーㇽ゚）の息子]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān（ʿハーナーン）、Yigdalyāhū（イィㇰ゙ダㇽ゚ヤーフー）の息子]]
+- [[Ḥanan-fils-de-Zakkur|Ḥānān（ʿハーナーン）、Zakkūř（ザックーㇽ）の息子]]
+- [[Ḥanan-qui-explique-la-torah|Ḥānān（ʿハーナーン）、tōřāh（トーラー）を説き明かす人]]
+- [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān（ʿハーナーン）、ʿĀnān（ʿアーナーン）の前に署名する人]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Yaḥath，圣殿工地的监督
+# Yaḥath（雅海思），圣殿工地的监督
 
 ## 读音
 
@@ -7,22 +7,22 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yaḥath* / יַחַת）：我们不知道这个名字是什么意思。
+（*Yaḥath* / יַחַת）（雅海思）：我们不知道这个名字是什么意思。
 
 ## 管得很好的工地
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] 在位的时候，圣殿已经破旧，工匠们在修理。书上说：“*这些人做工忠实可靠*”。四个 [[Lewi|Ləwiyyim]] 带领他们，Yaḥath 是第一个。他和 [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadyāhū]] 一样，属于 [[Merari|Məřāřī]] 这一支（*历代志下* 34:12）。从前在荒漠里，[[Merari|Məřāřī]] 的子孙扛的是圣所的木板和柱子（*民数记* 3:36）。到了这里，他们管的还是房子。
+[[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）在位的时候，圣殿已经破旧，工匠们在修理。书上说：“*这些人做工忠实可靠*”。四个 [[Lewi|Ləwiyyim]]（乐威伊易姆）带领他们，Yaḥath（雅海思）是第一个。他和 [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadyāhū]]（俄瓦德雅¯胡¯）一样，属于 [[Merari|Məřāřī]]（默喇¯哩¯）这一支（*历代志下* 34:12）。从前在荒漠里，[[Merari|Məřāřī]]（默喇¯哩¯）的子孙扛的是圣所的木板和柱子（*民数记* 3:36）。到了这里，他们管的还是房子。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath，ʾĀsāf 的祖先]]
-- [[Yaḥat-fils-de-Shimʿi|Yaḥath，Shimʿī 的儿子]]
-- [[Yaḥat-fils-de-Shelomit|Yaḥath，Shəlomīth 的儿子]]
-- [[Yaḥat-fils-de-Reʾayah|Yaḥath，Řəʾāyāh 的儿子]]
+- [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath（雅海思），ʾĀsāf（阿¯萨¯夫）的祖先]]
+- [[Yaḥat-fils-de-Shimʿi|Yaḥath（雅海思），Shimʿī（席姆依¯）的儿子]]
+- [[Yaḥat-fils-de-Shelomit|Yaḥath（雅海思），Shəlomīth（舍罗米¯思）的儿子]]
+- [[Yaḥat-fils-de-Reʾayah|Yaḥath（雅海思），Řəʾāyāh（叻阿¯雅¯°）的儿子]]
 
 ## 我们从哪里知道
 

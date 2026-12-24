@@ -1,4 +1,4 @@
-# Shəkhanyāh、ʾĀřaḥの息子
+# Shəkhanyāh（シェ˘ッハンヤー）、ʾĀřaḥ（アーラʿㇵ）の息子
 
 ## 発音
 
@@ -10,28 +10,28 @@
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəkhanyāh* / שְׁכַנְיָה)は「**YHWH**は住まいを据えた」という意味です。終わりのYāhは、**YHWH**の短い形です。
+(*Shəkhanyāh* / שְׁכַנְיָה)（シェ˘ッハンヤー）は「**YHWH**は住まいを据えた」という意味です。終わりのYāhは、**YHWH**の短い形です。
 
-## Tōviyyāhのしゅうと
+## Tōviyyāh（トーヴィッヤー）のしゅうと
 
-[[Yehudah|Yəhūdāh]]の有力者たちと[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]の間を、手紙が行き来しています。[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]は、城壁ができるのを望まない男です。なぜ彼に手紙を書くのでしょうか。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]がわけを語ります。[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]は「[[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]*の子Shəkhanyāhの婿*」なのです（*ネヘミヤ記* 6:18）。
+[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の有力者たちと[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（トーヴィッヤー）の間を、手紙が行き来しています。[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（トーヴィッヤー）は、城壁ができるのを望まない男です。なぜ彼に手紙を書くのでしょうか。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）がわけを語ります。[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（トーヴィッヤー）は「[[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]（アーラʿㇵ）*の子Shəkhanyāh（シェ˘ッハンヤー）の婿*」なのです（*ネヘミヤ記* 6:18）。
 
-つまりShəkhanyāhは、自分の娘をこの男に嫁がせたのです。[[Yehudah|Yəhūdāh]]には、誓いによって[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]と結ばれている人が大勢います。その人々は[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の前で[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]の良いところをほめ、それから[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の答えを[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]に伝えます（*ネヘミヤ記* 6:19）。
+つまりShəkhanyāh（シェ˘ッハンヤー）は、自分の娘をこの男に嫁がせたのです。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）には、誓いによって[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（トーヴィッヤー）と結ばれている人が大勢います。その人々は[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の前で[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（トーヴィッヤー）の良いところをほめ、それから[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の答えを[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（トーヴィッヤー）に伝えます（*ネヘミヤ記* 6:19）。
 
 ## あわせて読む
 
-家：父[[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]。
+家：父[[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]（アーラʿㇵ）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh、Zəřubbāvèlの子孫]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh、Yaḥăzīʾélの息子]]
-- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh、Yəḥīʾélの息子]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh、Pařʿoshとともに名を挙げられる人]]
+- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh（シェ˘ッハンヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh（シェ˘ッハンヤー）、Yaḥăzīʾél（ヤʿハ˘ズィーエーㇽ゚）の息子]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh（シェ˘ッハンヤー）、Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）の息子]]
+- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh（シェ˘ッハンヤー）、Pařʿosh（パㇽʿオㇱ）とともに名を挙げられる人]]
 
 ## どうして分かるのか
 

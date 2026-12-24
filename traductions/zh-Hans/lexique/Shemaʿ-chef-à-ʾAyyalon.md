@@ -1,4 +1,4 @@
-# Shèmaʿ，在 ʾAyyālōn 的首领
+# Shèmaʿ（榭玛鄂），在 ʾAyyālōn（阿伊雅¯罗¯恩）的首领
 
 ## 读音
 
@@ -7,29 +7,29 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shèmaʿ* / שֶׁמַע）。这是希伯来文里的一个词：听到的事，消息，传闻。它来自 *shāmaʿ*，听见。
+（*Shèmaʿ* / שֶׁמַע）（榭玛鄂）。这是希伯来文里的一个词：听到的事，消息，传闻。它来自 *shāmaʿ*，听见。
 
 ## 月亮停住的山谷
 
-[[ʾAyyalon|ʾAyyālōn]] 是山谷上方的一座城。[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] 曾经在那里叫月亮停住不动（*约书亚记* 10:12）。Shèmaʿ 是这座城的首领之一，另一个是 [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]。他们一起赶走了 [[Gat|Gath]] 人，[[Gat|Gath]] 是 [[Pelishtim|Pəlishtīm]] 的一座城（*历代志上* 8:13）。
+[[ʾAyyalon|ʾAyyālōn]]（阿伊雅¯罗¯恩）是山谷上方的一座城。[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）曾经在那里叫月亮停住不动（*约书亚记* 10:12）。Shèmaʿ（榭玛鄂）是这座城的首领之一，另一个是 [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）。他们一起赶走了 [[Gat|Gath]]（加思）人，[[Gat|Gath]]（加思）是 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆）的一座城（*历代志上* 8:13）。
 
-紧接着就写出了 [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] 的儿子们。Shèmaʿ 的儿子们却没有写。可是再往后，名单说有一个 [[Shimʿi-pere-de-Yaqim|Shimʿī]] 有九个儿子（*历代志上* 8:19-21）：名字非常接近，也许是同一个人。
+紧接着就写出了 [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）的儿子们。Shèmaʿ（榭玛鄂）的儿子们却没有写。可是再往后，名单说有一个 [[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）有九个儿子（*历代志上* 8:19-21）：名字非常接近，也许是同一个人。
 
 ## 另见
 
-家人：父亲 [[ʾElpaʿal|ʾÈlpaʿal]]。
+家人：父亲 [[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]、[[Mishʿam|Mishʿām]]、[[Shamed|Shāmèd]]、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]、[[Ḥizqi|Ḥizqī]]、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]、[[Yishmeray|Yishməřay]]、[[Yizliʾah|Yizlīʾāh]] 和 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（蔼苇尔）、[[Mishʿam|Mishʿām]]（米什亚¯姆）、[[Shamed|Shāmèd]]（沙¯麦德）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（泽瓦德雅¯°）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（默舒勒拉¯姆）、[[Ḥizqi|Ḥizqī]]（希兹季¯）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（鹤苇尔）、[[Yishmeray|Yishməřay]]（易什默喇伊）、[[Yizliʾah|Yizlīʾāh]]（易兹利¯阿¯°）和 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（约¯瓦¯弗）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Shemaʿ-debout-à-droite-de-ʿEzraʾ|Shèmaʿ，站在 ʿÈzřāʾ 右边的人]]
-- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ，Yōʾél 的儿子]]
-- [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ，Ḥèvřōn 的儿子]]
+- [[Shemaʿ-debout-à-droite-de-ʿEzraʾ|Shèmaʿ（榭玛鄂），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人]]
+- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ（榭玛鄂），Yōʾél（约¯埃勒）的儿子]]
+- [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ（榭玛鄂），Ḥèvřōn（鹤弗啰¯恩）的儿子]]
 
 ## 我们从哪里知道
 

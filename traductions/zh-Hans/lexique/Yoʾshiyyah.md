@@ -1,4 +1,4 @@
-# Yoʾshiyyāh
+# Yoʾshiyyāh（约′席伊雅¯°）
 
 ## 读音
 
@@ -9,19 +9,19 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yoʾshiyyāh* / יֹאשִׁיָּה）。这个名字的意思是“Yāh 扶持”。*Yāh* 是 **YHWH** 的简短形式。
+（*Yoʾshiyyāh* / יֹאשִׁיָּה）（约′席伊雅¯°）。这个名字的意思是“Yāh 扶持”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 大家见面的那所房子
 
-有几个被流放的人带着金银从 [[Bavel|Bāvèl]] 回来。[[Zekharyah-le-naviʾ|Zəkhařyāh]] 要去找他们，那一节写明了地址：“[[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]] *的儿子 Yoʾshiyyāh 的家*”（*撒迦利亚书* 6:10）。事情就在那里发生。
+有几个被流放的人带着金银从 [[Bavel|Bāvèl]]（巴¯苇勒）回来。[[Zekharyah-le-naviʾ|Zəkhařyāh]]（泽桦尔雅¯°）要去找他们，那一节写明了地址：“[[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]]（策法恩雅¯°）*的儿子 Yoʾshiyyāh（约′席伊雅¯°）的家*”（*撒迦利亚书* 6:10）。事情就在那里发生。
 
-末了，写出了圣殿要记念的几个人的名字，里面没有 Yoʾshiyyāh，倒有一位“[[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]] *的儿子 Ḥén*”（*撒迦利亚书* 6:14）。*Ḥén* 的意思是好感。这是 Yoʾshiyyāh 的另一个名字，是他的兄弟，还是用来说他待客热心？文本让人自己选。
+末了，写出了圣殿要记念的几个人的名字，里面没有 Yoʾshiyyāh（约′席伊雅¯°），倒有一位“[[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]]（策法恩雅¯°）*的儿子 Ḥén*（黑恩）”（*撒迦利亚书* 6:14）。*Ḥén*（黑恩）的意思是好感。这是 Yoʾshiyyāh（约′席伊雅¯°）的另一个名字，是他的兄弟，还是用来说他待客热心？文本让人自己选。
 
 ## 另见
 
-家人：父亲 [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]]。
+家人：父亲 [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]]（策法恩雅¯°）。
 
 ## 我们从哪里知道
 

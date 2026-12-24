@@ -1,4 +1,4 @@
-# Mattənay、Yōyāřīvの一族の人
+# Mattənay（マッテ˘ナィ）、Yōyāřīv（ヨーヤーリーヴ）の一族の人
 
 ## 発音
 
@@ -7,20 +7,20 @@
 - *te*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mattənay* / מַתְּנַי)は、「Yāhの贈り物」という*Mattanyāh*の短い形です。*Yāh*は**YHWH**の短い形です。
+(*Mattənay* / מַתְּנַי)（マッテ˘ナィ）は、「Yāhの贈り物」という*Mattanyāh*（マッタンヤー）の短い形です。*Yāh*は**YHWH**の短い形です。
 
-## Yōyāřīvの後をついで
+## Yōyāřīv（ヨーヤーリーヴ）の後をついで
 
-[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]は、[[Zerubbavel|Zəřubbāvèl]]とともに帰って来た**kohănīm**の長の一人でした。大**kohén**の[[Yoyaqim|Yōyāqīm]]のもとで、Mattənayがその一族を率います（*ネヘミヤ記* 12:19）。この家には、名誉ある場所がありました。[[Dawid|Dāwid]]の時代、務めの順をくじで決めたとき、最初に出たのがその名だったのです（*歴代誌上* 24:7）。次の一族、[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]の一族は、そのとき[[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]]が長です。
+[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]（ヨーヤーリーヴ）は、[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）とともに帰って来た**kohănīm**（コハ˘ニーㇺ）の長の一人でした。大**kohén**（コヘーン）の[[Yoyaqim|Yōyāqīm]]（ヨーヤーʿキーㇺ）のもとで、Mattənay（マッテ˘ナィ）がその一族を率います（*ネヘミヤ記* 12:19）。この家には、名誉ある場所がありました。[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代、務めの順をくじで決めたとき、最初に出たのがその名だったのです（*歴代誌上* 24:7）。次の一族、[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]（イェ˘ダʿァヤー）の一族は、そのとき[[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]]（ʿウッズィー）が長です。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Mattenay-de-la-famille-de-Ḥashum|Mattənay、Ḥāshumの一族の人]]
-- [[Mattenay-de-la-seconde-famille-de-Bani|Mattənay、Bānīの第二の一族の人]]
+- [[Mattenay-de-la-famille-de-Ḥashum|Mattənay（マッテ˘ナィ）、Ḥāshum（ʿハーシュㇺ）の一族の人]]
+- [[Mattenay-de-la-seconde-famille-de-Bani|Mattənay（マッテ˘ナィ）、Bānī（バーニー）の第二の一族の人]]
 
 ## どうして分かるのか
 

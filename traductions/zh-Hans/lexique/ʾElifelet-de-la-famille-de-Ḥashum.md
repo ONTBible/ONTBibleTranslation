@@ -1,4 +1,4 @@
-# Ḥāshum 家族的 ʾĔlīfèlèt
+# Ḥāshum（海¯舒姆）家族的 ʾĔlīfèlèt（艾˘利¯斐列特）
 
 ## 读音
 
@@ -7,21 +7,21 @@
 - *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
 - *t*：要发出来，在词尾也一样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĔlīfèlèt* / אֱלִיפֶלֶט）的意思是“上帝是解救”。
+（*ʾĔlīfèlèt* / אֱלִיפֶלֶט）（艾˘利¯斐列特）的意思是“上帝是解救”。
 
-## ʿÈzřāʾ 时代的两个 ʾĔlīfèlèt
+## ʿÈzřāʾ（爱兹喇¯′）时代的两个 ʾĔlīfèlèt（艾˘利¯斐列特）
 
-有一个 [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] 和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 一起从 [[Bavel|Bāvèl]] 走到 [[Yerushalayim|Yəřūshālayim]]，不过他是 [[ʾAdoniqam|ʾĂdonīqām]] 家族的人（*以斯拉记* 8:13）。这里的这一个，是 [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] 家族的人。这一家有七个男人娶了外族女子，他是第四个（*以斯拉记* 10:33）。他们家的人早就跟着 [[Zerubbavel|Zəřubbāvèl]] 回来了：223 个人（*以斯拉记* 2:19）。[[Dawid|Dāwid]] 的一个儿子已经叫过这个名字（*撒母耳记下* 5:16）。
+有一个 [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]]（艾˘利¯斐列特）和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一起从 [[Bavel|Bāvèl]]（巴¯苇勒）走到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），不过他是 [[ʾAdoniqam|ʾĂdonīqām]]（阿˘多尼¯喀¯姆）家族的人（*以斯拉记* 8:13）。这里的这一个，是 [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]（海¯舒姆）家族的人。这一家有七个男人娶了外族女子，他是第四个（*以斯拉记* 10:33）。他们家的人早就跟着 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）回来了：223 个人（*以斯拉记* 2:19）。[[Dawid|Dāwid]]（达¯威德）的一个儿子已经叫过这个名字（*撒母耳记下* 5:16）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām 家族的 ʾĔlīfèlèt]]
-- [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt，ʾĂḥasbay 的儿子]]
-- [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt，ʿÉshèq 的儿子]]
+- [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām（阿˘多尼¯喀¯姆）家族的 ʾĔlīfèlèt（艾˘利¯斐列特）]]
+- [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt（艾˘利¯斐列特），ʾĂḥasbay（阿˘海斯巴伊）的儿子]]
+- [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt（艾˘利¯斐列特），ʿÉshèq（蔼榭刻）的儿子]]
 
 ## 我们从哪里知道
 

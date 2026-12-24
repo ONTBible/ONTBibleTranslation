@@ -1,4 +1,4 @@
-# Shabbəthay、tōřāhを説き明かす人
+# Shabbəthay（シャッベ˘サ゚ィ）、tōřāh（トーラー）を説き明かす人
 
 ## 発音
 
@@ -9,22 +9,22 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *bb*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shabbəthay* / שַׁבְּתַי)は、*shabbāth*という語、働くのをやめる七日目の日から来ています。
+(*Shabbəthay* / שַׁבְּתַי)（シャッベ˘サ゚ィ）は、*shabbāth*という語、働くのをやめる七日目の日から来ています。
 
 ## 説き明かす人々の中に
 
-Shabbəthayは、民に*tōřāh*を分からせる十三人の六番目で、[[ʿAqquv-qui-explique-la-torah|ʿAqqūv]]と[[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]]の間にいます（*ネヘミヤ記* 8:7）。
+Shabbəthay（シャッベ˘サ゚ィ）は、民に*tōřāh*（トーラー）を分からせる十三人の六番目で、[[ʿAqquv-qui-explique-la-torah|ʿAqqūv]]（ʿアッʿクーヴ）と[[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]]（ホーディッヤー）の間にいます（*ネヘミヤ記* 8:7）。
 
-「[[Lewi|Léwī]]*の人*」である[[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]]が、すでに、よその国の女性との結婚の件に関わっていました（*エズラ記* 10:15）。[[Shabbetay-charge-des-travaux-du-dehors|また別の一人]]は、[[Lewi|Ləwiyyim]]の長で、神殿の外の仕事を率います（*ネヘミヤ記* 11:16）。めずらしい名で、三人とも同じ時代の人です。一人の人なのかもしれませんが、本文は語っていません。
+「[[Lewi|Léwī]]（レ゚ーウィー）*の人*」である[[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]]（シャッベ˘サ゚ィ）が、すでに、よその国の女性との結婚の件に関わっていました（*エズラ記* 10:15）。[[Shabbetay-charge-des-travaux-du-dehors|また別の一人]]は、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長で、神殿の外の仕事を率います（*ネヘミヤ記* 11:16）。めずらしい名で、三人とも同じ時代の人です。一人の人なのかもしれませんが、本文は語っていません。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Shabbetay-charge-des-travaux-du-dehors|Shabbəthay、外の仕事を受け持つ人]]
-- [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay、結婚の件に関わった人]]
+- [[Shabbetay-charge-des-travaux-du-dehors|Shabbəthay（シャッベ˘サ゚ィ）、外の仕事を受け持つ人]]
+- [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay（シャッベ˘サ゚ィ）、結婚の件に関わった人]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Shèvèř
+# Shèvèř（シェヴェㇽ）
 
 ## 発音
 
@@ -8,21 +8,21 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shèvèř* / שֶׁבֶר)。ヘブライ語では、同じ語に二つの意味があります。「砕けること」と、食べるために買う「穀物」です。この名の中にあるのがどちらなのかは、分かっていません。
+(*Shèvèř* / שֶׁבֶר)（シェヴェㇽ）。ヘブライ語では、同じ語に二つの意味があります。「砕けること」と、食べるために買う「穀物」です。この名の中にあるのがどちらなのかは、分かっていません。
 
 ## 飢饉の時の言葉
 
-Shèvèřは、[[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]が[[Kalev-fils-de-Ḥetsron|Kālév]]に産んだ、最初の息子です（*歴代誌上* 2:48）。
+Shèvèř（シェヴェㇽ）は、[[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]（マʿア˘ッハー）が[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）に産んだ、最初の息子です（*歴代誌上* 2:48）。
 
-この語は、[[Yosef-fils-de-Yaʿaqov|Yōséf]]の物語に出てきます。飢饉が襲い、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]は「[[Mitsrayim|Mitsřayim]]*にshèvèřがある*」と知ります（*創世記* 42:1）。売っている穀物がある、ということです。彼は息子たちをそこへ送ります。人の名としては、Shèvèřは一度しか出てきません。
+この語は、[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）の物語に出てきます。飢饉が襲い、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）は「[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）*にshèvèř（シェヴェㇽ）がある*」と知ります（*創世記* 42:1）。売っている穀物がある、ということです。彼は息子たちをそこへ送ります。人の名としては、Shèvèř（シェヴェㇽ）は一度しか出てきません。
 
 ## あわせて読む
 
-両親：父[[Kalev-fils-de-Ḥetsron|Kālév]]、母[[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]。
+両親：父[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）、母[[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]（マʿア˘ッハー）。
 
-兄弟姉妹：[[Ḥur-de-Yehudah|Ḥūř]]、[[Yesher|Yéshèř]]、[[Shovav-fils-de-Kalev|Shōvāv]]、[[ʾArdon|ʾAřdōn]]、[[Meshaʿ-fils-de-Kalev|Méshāʿ]]、[[Ḥaran-fils-de-Kalev|Ḥāřān]]、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]]、[[Gazez-fils-de-Kalev|Gāzéz]]、[[Tirḥanah|Tiřḥănāh]]、ほか。
+兄弟姉妹：[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）、[[Yesher|Yéshèř]]（イェーシェㇽ）、[[Shovav-fils-de-Kalev|Shōvāv]]（ショーヴァーヴ）、[[ʾArdon|ʾAřdōn]]（アㇽドーン）、[[Meshaʿ-fils-de-Kalev|Méshāʿ]]（メーシャーʿァ）、[[Ḥaran-fils-de-Kalev|Ḥāřān]]（ʿハーラーン）、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]]（モーツァーʾ）、[[Gazez-fils-de-Kalev|Gāzéz]]（ガーゼーㇲ゙）、[[Tirḥanah|Tiřḥănāh]]（ティㇽʿハ˘ナー）、ほか。
 
 ## どうして分かるのか
 

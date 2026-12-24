@@ -1,4 +1,4 @@
-# Yəhallèlʾél，Zīf 的父亲
+# Yəhallèlʾél（耶哈勒列勒埃勒），Zīf（济¯夫）的父亲
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 - *ll*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəhallèlʾél* / יְהַלֶּלְאֵל）。这个名字的意思是“他要赞美 **ʾÉl**”，他要歌颂上帝。这个动词就是 *halləlū Yāh*，“你们要赞美 Yāh”，里面的那个（*诗篇* 113:1）。
+（*Yəhallèlʾél* / יְהַלֶּלְאֵל）（耶哈勒列勒埃勒）。这个名字的意思是“他要赞美 **ʾÉl**（埃勒）”，他要歌颂上帝。这个动词就是 *halləlū Yāh*，“你们要赞美 Yāh”，里面的那个（*诗篇* 113:1）。
 
 ## 四个儿子，没有写父亲
 
-这一系从他开始：“[[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél]] *的儿子：[[Zif|Zīf]] 和 [[Zifah|Zīfāh]]，[[Tireyaʾ|Tīřəyāʾ]] 和 [[ʾAsarʾel|ʾĂsařʾél]]*”（*历代志上* 4:16）。前一节说的是 [[Kalev|Kālév]] 的儿子 [[ʾElah-fils-de-Kalev|ʾÉlāh]]。[[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél]] 也许就出自这一家，但是没有写明关系。圣经里[[Yehallelʾel-pere-de-ʿAzaryahu|另一个 Yəhallèlʾél]] 属于 [[Lewi|Léwī]] 支派（*历代志下* 29:12）。
+这一系从他开始：“[[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél]]（耶哈勒列勒埃勒）*的儿子：[[Zif|Zīf]]（济¯夫）和 [[Zifah|Zīfāh]]（济¯法¯°），[[Tireyaʾ|Tīřəyāʾ]]（提¯叻雅¯′）和 [[ʾAsarʾel|ʾĂsařʾél]]*（阿˘萨尔埃勒）”（*历代志上* 4:16）。前一节说的是 [[Kalev|Kālév]]（卡¯莱弗）的儿子 [[ʾElah-fils-de-Kalev|ʾÉlāh]]（埃拉¯°）。[[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél]]（耶哈勒列勒埃勒）也许就出自这一家，但是没有写明关系。圣经里[[Yehallelʾel-pere-de-ʿAzaryahu|另一个 Yəhallèlʾél（耶哈勒列勒埃勒）]] 属于 [[Lewi|Léwī]]（莱威¯）支派（*历代志下* 29:12）。
 
 ## 另见
 
-家人：父亲也许是 [[ʾElah-fils-de-Kalev|ʾÉlāh]]。
+家人：父亲也许是 [[ʾElah-fils-de-Kalev|ʾÉlāh]]（埃拉¯°）。
 
-也许是他的兄弟：[[Qenaz-fils-de-ʾElah|Qənaz]]。
+也许是他的兄弟：[[Qenaz-fils-de-ʾElah|Qənaz]]（客纳兹）。
 
-儿女：[[Zif|Zīf]]、[[Zifah|Zīfāh]]、[[Tireyaʾ|Tīřəyāʾ]] 和 [[ʾAsarʾel|ʾĂsařʾél]]。
+儿女：[[Zif|Zīf]]（济¯夫）、[[Zifah|Zīfāh]]（济¯法¯°）、[[Tireyaʾ|Tīřəyāʾ]]（提¯叻雅¯′）和 [[ʾAsarʾel|ʾĂsařʾél]]（阿˘萨尔埃勒）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél，ʿĂzařyāhū 的父亲]]
+- [[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél（耶哈勒列勒埃勒），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 

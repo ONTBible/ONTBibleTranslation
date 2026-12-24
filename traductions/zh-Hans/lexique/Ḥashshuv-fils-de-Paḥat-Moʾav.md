@@ -1,4 +1,4 @@
-# Ḥashshūv，Paḥath Mōʾāv 的儿子
+# Ḥashshūv（海什舒¯弗），Paḥath Mōʾāv（帕海思·摩¯阿¯弗）的儿子
 
 ## 读音
 
@@ -10,25 +10,25 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *shsh*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥashshūv* / חַשּׁוּב）的意思是“体贴的”，就是想着别人的人。
+（*Ḥashshūv* / חַשּׁוּב）（海什舒¯弗）的意思是“体贴的”，就是想着别人的人。
 
 ## 炉楼
 
-[[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]] 和 [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]] 一起干活。两个人修了一段城墙和一座楼，人们叫它炉楼（*尼希米记* 3:11）。也许人们就在那一带烤饼。城墙修完以后，一支队伍唱着歌在墙上走，从这座楼上面经过（*尼希米记* 12:38）。[[Ḥashshuv-voisin-de-Binyamin|另一个 Ḥashshūv]] 在城的另一边，在自己房子前面修墙。
+[[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]]（海什舒¯弗）和 [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]]（玛勒基伊雅¯°）一起干活。两个人修了一段城墙和一座楼，人们叫它炉楼（*尼希米记* 3:11）。也许人们就在那一带烤饼。城墙修完以后，一支队伍唱着歌在墙上走，从这座楼上面经过（*尼希米记* 12:38）。[[Ḥashshuv-voisin-de-Binyamin|另一个 Ḥashshūv（海什舒¯弗）]] 在城的另一边，在自己房子前面修墙。
 
 ## 另见
 
-家人：父亲 [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]]。
+家人：父亲 [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]]（帕海思·摩¯阿¯弗）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv，Nəḥèmyāh 时期的百姓首领]]
-- [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv，ʿAzřīqām 的儿子]]
-- [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv，Binyāmin 的邻居]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv（海什舒¯弗），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv（海什舒¯弗），ʿAzřīqām（亚兹哩¯喀¯姆）的儿子]]
+- [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv（海什舒¯弗），Binyāmin（比恩雅¯米恩）的邻居]]
 
 ## 我们从哪里知道
 

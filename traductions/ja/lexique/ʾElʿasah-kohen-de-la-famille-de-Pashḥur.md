@@ -1,4 +1,4 @@
-# ʾÈlʿāsāh、Pashḥūřの一族のkohén
+# ʾÈlʿāsāh（エㇽ゚ʿアーサー）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）
 
 ## 発音
 
@@ -9,23 +9,23 @@
 - *s*：「サ」の最初の音。母音にはさまれても、「ザ」のようには濁りません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÈlʿāsāh* / אֶלְעָשָׂה)は「**ʾÉl**は造り上げた」という意味です。**ʾÉl**は神の名の一つです。
+(*ʾÈlʿāsāh* / אֶלְעָשָׂה)（エㇽ゚ʿアーサー）は「**ʾÉl**（エーㇽ゚）は造り上げた」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
-## kohănīmの最後の人
+## kohănīm（コハ˘ニーㇺ）の最後の人
 
-よその国の女性をめとった男たちの一覧には、十七人の**kohănīm**がいます。ʾÈlʿāsāhはその十七番目です。[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]の一族の人で、[[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]]の後に来ます（*エズラ記* 10:22）。彼の後、本文は[[Lewi|Ləwiyyim]]に移ります。
+よその国の女性をめとった男たちの一覧には、十七人の**kohănīm**（コハ˘ニーㇺ）がいます。ʾÈlʿāsāh（エㇽ゚ʿアーサー）はその十七番目です。[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）の一族の人で、[[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]]（ヨーザーヴァーㇳ゙）の後に来ます（*エズラ記* 10:22）。彼の後、本文は[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）に移ります。
 
-[[Yirmeyahu|Yiřməyāhū]]の時代には、別の[[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]が、[[Yerushalayim|Yəřūshālayim]]から[[Bavel|Bāvèl]]の捕囚の人々へ手紙を運びました（*エレミヤ書* 29:3）。
+[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）の時代には、別の[[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]（エㇽ゚ʿアーサー）が、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）から[[Bavel|Bāvèl]]（バーヴェㇽ゚）の捕囚の人々へ手紙を運びました（*エレミヤ書* 29:3）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh、Shāʾūlの子孫]]
-- [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh、Shāfānの息子]]
-- [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh、Ḥèlètsの息子]]
+- [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh（エㇽ゚ʿアーサー）、Shāʾūl（シャーウーㇽ゚）の子孫]]
+- [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh（エㇽ゚ʿアーサー）、Shāfān（シャーファーン）の息子]]
+- [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh（エㇽ゚ʿアーサー）、Ḥèlèts（ʿヘレ゚ツ）の息子]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Pèlèt，ʿAzmāwèth 的儿子
+# Pèlèt（派列特），ʿAzmāwèth（亚兹玛¯伟思）的儿子
 
 ## 读音
 
@@ -6,29 +6,29 @@
 
 - *t*：要发出来，在词尾也一样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Pèlèt* / פֶּלֶט）来自一个动词，意思是“逃脱”，“平安无事”。
+（*Pèlèt* / פֶּלֶט）（派列特）来自一个动词，意思是“逃脱”，“平安无事”。
 
-## 一个适合 Tsīqəlag 的名字
+## 一个适合 Tsīqəlag（齐¯客拉格）的名字
 
-在 [[Tsiqlag|Tsīqəlag]]，[[Dawid|Dāwid]] 自己就是一个逃出来的人。[[Shaʾul-fils-de-Qish|Shāʾūl]] 追赶他，他从一个藏身处逃到另一个藏身处。Pèlèt 和他的兄弟 [[Yeziʾel|Yəzīʾél]] 就是到这座城来找他的（*历代志上* 12:3）。
+在 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格），[[Dawid|Dāwid]]（达¯威德）自己就是一个逃出来的人。[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）追赶他，他从一个藏身处逃到另一个藏身处。Pèlèt（派列特）和他的兄弟 [[Yeziʾel|Yəzīʾél]]（耶济¯埃勒）就是到这座城来找他的（*历代志上* 12:3）。
 
-他们是弓箭手，属于 [[Binyamin|Binyāmin]] 支派。[[ʿAzmawet-pere-de-Yeziʾel|他们父亲]]的名字里有“死”这个字。儿子的名字说的却是死里逃生。
+他们是弓箭手，属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派。[[ʿAzmawet-pere-de-Yeziʾel|他们父亲]]的名字里有“死”这个字。儿子的名字说的却是死里逃生。
 
 ## 另见
 
-家人：父亲 [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth]]。
+家人：父亲 [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth]]（亚兹玛¯伟思）。
 
-兄弟：[[Yeziʾel|Yəzīʾél]]。
+兄弟：[[Yeziʾel|Yəzīʾél]]（耶济¯埃勒）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Pelet-fils-de-Yohday|Pèlèt，Yohday 的儿子]]
-- [[Pelet-fils-de-Yonatan|Pèlèth，Yōnāthān 的儿子]]
-- [[Pelet-pere-de-ʾOn|Pèlèth，ʾŌn 的父亲]]
+- [[Pelet-fils-de-Yohday|Pèlèt（派列特），Yohday（约贺达伊）的儿子]]
+- [[Pelet-fils-de-Yonatan|Pèlèth（派列思），Yōnāthān（约¯纳¯撒¯恩）的儿子]]
+- [[Pelet-pere-de-ʾOn|Pèlèth（派列思），ʾŌn（奥¯恩）的父亲]]
 
 ## 我们从哪里知道
 

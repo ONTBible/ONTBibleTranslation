@@ -1,4 +1,4 @@
-# Mattithyāh，Shimʿī 的儿子
+# Mattithyāh（玛特提思雅¯°），Shimʿī（席姆依¯）的儿子
 
 ## 读音
 
@@ -8,31 +8,31 @@
 - *h*：在词尾，不发音。
 - *tt*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mattithyāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας）。希腊样式的希伯来名字：“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
+（*Mattithyāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας）（玛特提思雅¯°）。希腊样式的希伯来名字：“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
 
 ## 喜欢“礼物”这个词的一家
 
-这份名单里有五个人，名字说的都是得来的礼物：两个 [[Mattat-pere-de-ʿEli|Mattāth]]，两个 Mattithyāh，还有 [[Mattattah-fils-de-Natan|Mattattāh]]（*路加福音* 3:24-31）。
+这份名单里有五个人，名字说的都是得来的礼物：两个 [[Mattat-pere-de-ʿEli|Mattāth]]（玛特塔¯思），两个 Mattithyāh（玛特提思雅¯°），还有 [[Mattattah-fils-de-Natan|Mattattāh]]（玛特塔特塔¯°；*路加福音* 3:24-31）。
 
-这一个是 [[Shimʿi-fils-de-Iosekh|Shimʿī]] 的儿子，[[Maat|Maath]] 的父亲。他的一生，我们什么也不知道。
+这一个是 [[Shimʿi-fils-de-Iosekh|Shimʿī]]（席姆依¯）的儿子，[[Maat|Maath]]（玛娅思）的父亲。他的一生，我们什么也不知道。
 
 ## 另见
 
-家人：父亲 [[Shimʿi-fils-de-Iosekh|Shimʿī]]。
+家人：父亲 [[Shimʿi-fils-de-Iosekh|Shimʿī]]（席姆依¯）。
 
-儿子：[[Maat|Maath]]。
+儿子：[[Maat|Maath]]（玛娅思）。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[Mattityah-de-la-famille-de-Nevo|Nəvō 家族的 Mattithyāh]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh，抽签选出的人]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh，站在 ʿÈzřāʾ 右边的人]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh，Shallūm 的儿子]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh，ʿĀmōs 的儿子]]
+- [[Mattityah-de-la-famille-de-Nevo|Nəvō（讷沃¯）家族的 Mattithyāh（玛特提思雅¯°）]]
+- [[Mattityah-choisi-par-le-sort|Mattithyāh（玛特提思雅¯°），抽签选出的人]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh（玛特提思雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人]]
+- [[Mattityah-fils-de-Shallum|Mattithyāh（玛特提思雅¯°），Shallūm（沙勒鲁¯姆）的儿子]]
+- [[Mattityah-fils-de-ʿAmos|Mattithyāh（玛特提思雅¯°），ʿĀmōs（亚¯摩¯斯）的儿子]]
 
 ## 我们从哪里知道
 

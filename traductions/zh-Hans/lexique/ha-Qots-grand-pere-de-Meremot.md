@@ -1,4 +1,4 @@
-# ha-Qōts，Məřémōth 的祖父
+# ha-Qōts（哈-廓¯茨），Məřémōth（默嘞摩¯思）的祖父
 
 ## 读音
 
@@ -9,26 +9,26 @@
 - *ts*：一口气发出来，像拼音的 z（“杂”）。后面的 i 读“衣”。
 - *qq*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ha-Qōts* / הַקּוֹץ）的意思是“荆棘”。
+（*ha-Qōts* / הַקּוֹץ）（哈-廓¯茨）的意思是“荆棘”。
 
 ## 荆棘的一家
 
-修城墙的人里有一个 [[Meremot-fils-d-ʾUriyyah|Məřémōth]]，他是 [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]] 的儿子，[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]] 是 ha-Qōts 的儿子。他修了两段墙（*尼希米记* 3:4 和 3:21）。
+修城墙的人里有一个 [[Meremot-fils-d-ʾUriyyah|Məřémōth]]（默嘞摩¯思），他是 [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（乌¯哩伊雅¯°）的儿子，[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（乌¯哩伊雅¯°）是 ha-Qōts（哈-廓¯茨）的儿子。他修了两段墙（*尼希米记* 3:4 和 3:21）。
 
-ha-Qōts 也是[[ha-Qots-dont-la-famille-est-ecartee|一个家族]]的名字，那是在圣所供职的 **kohănīm** 家族。从 [[Bavel|Bāvèl]] 回来以后，他们在名册里找不到自己的名字，就被排除在职务以外（*以斯拉记* 2:61-62）。这里说“ha-Qōts 的儿子”，意思也许是 [[Meremot-fils-d-ʾUriyyah|Məřémōth]] 出自这一家。文本没有说明。
+ha-Qōts（哈-廓¯茨）也是[[ha-Qots-dont-la-famille-est-ecartee|一个家族]]的名字，那是在圣所供职的 **kohănīm**（科哈˘尼¯姆）家族。从 [[Bavel|Bāvèl]]（巴¯苇勒）回来以后，他们在名册里找不到自己的名字，就被排除在职务以外（*以斯拉记* 2:61-62）。这里说“ha-Qōts（哈-廓¯茨）的儿子”，意思也许是 [[Meremot-fils-d-ʾUriyyah|Məřémōth]]（默嘞摩¯思）出自这一家。文本没有说明。
 
 ## 另见
 
-儿子：[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]。
+儿子：[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（乌¯哩伊雅¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[ha-Qots-dont-la-famille-est-ecartee|ha-Qōts，他的家族被排除在外]]
-- [[ha-Qots-kohen-du-septieme-tour|ha-Qōts，第七班的 kohén]]
+- [[ha-Qots-dont-la-famille-est-ecartee|ha-Qōts（哈-廓¯茨），他的家族被排除在外]]
+- [[ha-Qots-kohen-du-septieme-tour|ha-Qōts（哈-廓¯茨），第七班的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

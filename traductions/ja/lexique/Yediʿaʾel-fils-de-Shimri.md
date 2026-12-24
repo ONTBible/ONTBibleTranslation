@@ -1,4 +1,4 @@
-# Yədīʿăʾél、Shimřīの息子
+# Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）、Shimřī（シㇺリー）の息子
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yədīʿăʾél* / יְדִיעֲאֵל)。「知る」という動詞*yādaʿ*と、「神」を表す**ʾÉl**が見て取れます。この名はおそらく「神に知られた者」という意味です。
+(*Yədīʿăʾél* / יְדִיעֲאֵל)（イェ˘ディーʿア˘エーㇽ゚）。「知る」という動詞*yādaʿ*（ヤーダʿァ）と、「神」を表す**ʾÉl**（エーㇽ゚）が見て取れます。この名はおそらく「神に知られた者」という意味です。
 
 ## 兄弟二人に、呼び名は一つ
 
-「[[Shimri-pere-de-Yediʿaʾel|Shimřī]]*の息子Yədīʿăʾélと、その兄弟[[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]、Tītsīの人*」（*歴代誌上* 11:45）。[[Dawid|Dāwid]]の勇士が二人います。呼び名は最後、[[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]の後についています。兄弟二人のものでしょうか、それとも二人目だけのものでしょうか。この文からは、どちらとも選べません。
+「[[Shimri-pere-de-Yediʿaʾel|Shimřī]]（シㇺリー）*の息子Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）と、その兄弟[[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]（ヨʿハーʾ）、Tītsīの人*」（*歴代誌上* 11:45）。[[Dawid|Dāwid]]（ダーウィㇳ゙）の勇士が二人います。呼び名は最後、[[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]（ヨʿハーʾ）の後についています。兄弟二人のものでしょうか、それとも二人目だけのものでしょうか。この文からは、どちらとも選べません。
 
-[[Menashsheh|Mənashshèh]]部族の[[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél]]も、[[Tsiqlag|Tsīqəlag]]で[[Dawid|Dāwid]]に加わります（*歴代誌上* 12:21 (12:20)）。同じ人だと言えるものは何もありません。
+[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）部族の[[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）も、[[Tsiqlag|Tsīqəlag]]（ツィーʿケ˘ラ゚ㇰ゙）で[[Dawid|Dāwid]]（ダーウィㇳ゙）に加わります（*歴代誌上* 12:21 (12:20)）。同じ人だと言えるものは何もありません。
 
 ## あわせて読む
 
-家：父[[Shimri-pere-de-Yediʿaʾel|Shimřī]]。
+家：父[[Shimri-pere-de-Yediʿaʾel|Shimřī]]（シㇺリー）。
 
-兄弟：[[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]。
+兄弟：[[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]（ヨʿハーʾ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél、Mənashshèhの千人の長]]
-- [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél、Binyāminの息子]]
-- [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél、Məshèlèmyāhūの息子]]
+- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）、Mənashshèh（メ˘ナッシェ）の千人の長]]
+- [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）、Binyāmin（ビンヤーミン）の息子]]
+- [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
 
 ## どうして分かるのか
 

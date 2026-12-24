@@ -1,4 +1,4 @@
-# Tsivyāʾ
+# Tsivyāʾ（ツィヴヤーʾ）
 
 ## 発音
 
@@ -8,19 +8,19 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *ʾ*：文字としては書きますが、ここでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Tsivyāʾ* / צִבְיָא)。この名は*tsəviyyāh*、「雌のかもしか」に似ています。
+(*Tsivyāʾ* / צִבְיָא)（ツィヴヤーʾ）。この名は*tsəviyyāh*、「雌のかもしか」に似ています。
 
 ## 男につけられた、かもしかの名
 
-[[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]の一人の女が、ほとんど同じ名[[Tsivyah|Tsivyāh]]を持っています。Yəhōʾāsh王の母です（*列王記下* 12:2 (12:1)）。こちらは男です。[[Ḥodesh|Ḥodèsh]]の、[[Yovav-fils-de-Shaḥarayim|Yōvāv]]に次ぐ二番目の息子で、[[Moʾav|Mōʾāv]]の野で生まれます（*歴代誌上* 8:9）。兄弟たちとともに、[[Binyamin|Binyāmin]]の部族の家長に数えられています。彼について分かっているのは、これがすべてです。
+[[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]（ベ˘エーㇽ・シェヴァʿァ）の一人の女が、ほとんど同じ名[[Tsivyah|Tsivyāh]]（ツィヴヤー）を持っています。Yəhōʾāsh王の母です（*列王記下* 12:2 (12:1)）。こちらは男です。[[Ḥodesh|Ḥodèsh]]（ʿホデㇱ）の、[[Yovav-fils-de-Shaḥarayim|Yōvāv]]（ヨーヴァーヴ）に次ぐ二番目の息子で、[[Moʾav|Mōʾāv]]（モーアーヴ）の野で生まれます（*歴代誌上* 8:9）。兄弟たちとともに、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の家長に数えられています。彼について分かっているのは、これがすべてです。
 
 ## あわせて読む
 
-両親：父[[Shaḥarayim|Shaḥăřayim]]、母[[Ḥodesh|Ḥodèsh]]。
+両親：父[[Shaḥarayim|Shaḥăřayim]]（シャʿハ˘ライィㇺ）、母[[Ḥodesh|Ḥodèsh]]（ʿホデㇱ）。
 
-兄弟：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]、[[Malkam|Malkām]]、[[Yeʿuts|Yəʿūts]]、[[Sakheyah|Sākhəyāh]]、[[Mirmah|Miřmāh]]、[[ʾAvituv|ʾĂvītūv]]、[[ʾElpaʿal|ʾÈlpaʿal]]。
+兄弟：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]（ヨーヴァーヴ）、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]（メーシャーʾ）、[[Malkam|Malkām]]（マㇽ゚カーㇺ）、[[Yeʿuts|Yəʿūts]]（イェ˘ʿウーツ）、[[Sakheyah|Sākhəyāh]]（サーッヘ˘ヤー）、[[Mirmah|Miřmāh]]（ミㇽマー）、[[ʾAvituv|ʾĂvītūv]]（ア˘ヴィートゥーヴ）、[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）。
 
 ## どうして分かるのか
 

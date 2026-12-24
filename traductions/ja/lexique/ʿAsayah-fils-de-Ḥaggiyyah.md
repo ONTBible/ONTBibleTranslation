@@ -1,4 +1,4 @@
-# ʿĂsāyāh、Ḥaggiyyāhの息子
+# ʿĂsāyāh（ʿア˘サーヤー）、Ḥaggiyyāh（ʿハッギッヤー）の息子
 
 ## 発音
 
@@ -8,28 +8,28 @@
 - *s*：「サ」の最初の音。母音にはさまれても、「ザ」のようには濁りません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂsāyāh* / עֲשָׂיָה)。この名は「Yāhはなした」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʿĂsāyāh* / עֲשָׂיָה)（ʿア˘サーヤー）。この名は「Yāhはなした」という意味です。*Yāh*は**YHWH**の短い形です。
 
-## Dāwidの時代の人かもしれない
+## Dāwid（ダーウィㇳ゙）の時代の人かもしれない
 
-ʿĂsāyāhは、[[Lewi|Léwī]]の部族の[[Merari|Məřāřī]]の家族の七人の一覧で、最後の人です（*歴代誌上* 6:15 (6:30)）。父は[[Ḥaggiyyah|Ḥaggiyyāh]]です。
+ʿĂsāyāh（ʿア˘サーヤー）は、[[Lewi|Léwī]]（レ゚ーウィー）の部族の[[Merari|Məřāřī]]（メ˘ラーリー）の家族の七人の一覧で、最後の人です（*歴代誌上* 6:15 (6:30)）。父は[[Ḥaggiyyah|Ḥaggiyyāh]]（ʿハッギッヤー）です。
 
-[[Dawid|Dāwid]]が[[Yerushalayim|Yəřūshālayim]]に**YHWH**の箱を運び上げるとき、[[Merari|Məřāřī]]の家族の長の名は、まさに[[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]です。親族二百二十人がいっしょです（*歴代誌上* 15:6）。名簿が彼で終わるのは、同じ人だからなのかもしれません。本文は語っていません。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に**YHWH**の箱を運び上げるとき、[[Merari|Məřāřī]]（メ˘ラーリー）の家族の長の名は、まさに[[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]（ʿア˘サーヤー）です。親族二百二十人がいっしょです（*歴代誌上* 15:6）。名簿が彼で終わるのは、同じ人だからなのかもしれません。本文は語っていません。
 
 ## あわせて読む
 
-家：父[[Ḥaggiyyah|Ḥaggiyyāh]]。
+家：父[[Ḥaggiyyah|Ḥaggiyyāh]]（ʿハッギッヤー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh、Shimʿōnの部族の人]]
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh、Shīlōnīの長子]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh、Məřāřīの子らの長]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh、Yoʾshiyyāhūのしもべ]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh（ʿア˘サーヤー）、Shimʿōn（シㇺʿオーン）の部族の人]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh（ʿア˘サーヤー）、Shīlōnī（シーロ゚ーニー）の長子]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh（ʿア˘サーヤー）、Məřāřī（メ˘ラーリー）の子らの長]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh（ʿア˘サーヤー）、Yoʾshiyyāhū（ヨʾシッヤーフー）のしもべ]]
 
 ## どうして分かるのか
 

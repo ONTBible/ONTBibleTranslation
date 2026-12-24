@@ -1,4 +1,4 @@
-# Shəvūʾél，Hémān 的儿子
+# Shəvūʾél（舍武¯埃勒），Hémān（亥玛¯恩）的儿子
 
 ## 读音
 
@@ -10,25 +10,25 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shəvūʾél* / שְׁבוּאֵל）：我们不知道这个名字是什么意思。里面只认得出 **ʾÉl**，上帝。
+（*Shəvūʾél* / שְׁבוּאֵל）（舍武¯埃勒）：我们不知道这个名字是什么意思。里面只认得出 **ʾÉl**（埃勒），上帝。
 
 ## 两个人，两种写法
 
-[[Heman-le-chanteur|Hémān]] 的第四个儿子，在兄弟的名单里叫 Shəvūʾél（*历代志上* 25:4）。到了歌手的第十三个班次，他成了 [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]]（*历代志上* 25:20）。[[Lewi|Léwī]] 支派还有一个人也是这样，就是 [[Mosheh|Moshèh]] 的后代 [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]]。他的名字在 *历代志上* 23:16 是一种写法，在 24:20 是另一种写法。可见这是同一个名字的两种形式。
+[[Heman-le-chanteur|Hémān]]（亥玛¯恩）的第四个儿子，在兄弟的名单里叫 Shəvūʾél（舍武¯埃勒；*历代志上* 25:4）。到了歌手的第十三个班次，他成了 [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]]（舒¯瓦¯埃勒；*历代志上* 25:20）。[[Lewi|Léwī]]（莱威¯）支派还有一个人也是这样，就是 [[Mosheh|Moshèh]]（摩榭°）的后代 [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]]（舍武¯埃勒）。他的名字在 *历代志上* 23:16 是一种写法，在 24:20 是另一种写法。可见这是同一个名字的两种形式。
 
 ## 另见
 
-家人：父亲 [[Heman-le-chanteur|Hémān]]。
+家人：父亲 [[Heman-le-chanteur|Hémān]]（亥玛¯恩）。
 
-兄弟：[[Buqqiyyahu|Buqqiyyāhū]]、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]、[[Yerimot-fils-de-Heman|Yəřīmōth]]、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]、[[Ḥanani-fils-de-Heman|Ḥănānī]]、[[ʾEliʾatah|ʾĔlīʾāthāh]]、[[Giddalti|Giddaltī]]、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]、[[Yoshbeqashah|Yoshbəqāshāh]]、[[Malloti|Mallōthī]]、[[Hotir|Hōthīř]]，还有其他人。
+兄弟：[[Buqqiyyahu|Buqqiyyāhū]]（布刻季伊雅¯胡¯）、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]（玛特塔恩雅¯胡¯）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]（伍兹济¯埃勒）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（耶哩¯摩¯思）、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（海˘纳恩雅¯°）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（海˘纳¯尼¯）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（艾˘利¯阿¯撒¯°）、[[Giddalti|Giddaltī]]（吉德达勒提¯）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（啰玛姆提¯·爱择尔）、[[Yoshbeqashah|Yoshbəqāshāh]]（约什伯喀¯沙¯°）、[[Malloti|Mallōthī]]（玛勒罗¯锡¯）、[[Hotir|Hōthīř]]（荷¯锡¯尔），还有其他人。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Shevuʾel-fils-de-Gereshom|Shəvūʾél，Géřəshom 的儿子]]
+- [[Shevuʾel-fils-de-Gereshom|Shəvūʾél（舍武¯埃勒），Géřəshom（盖叻硕姆）的儿子]]
 
 ## 我们从哪里知道
 

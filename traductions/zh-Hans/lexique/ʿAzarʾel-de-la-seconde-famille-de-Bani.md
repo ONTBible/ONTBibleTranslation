@@ -1,4 +1,4 @@
-# 第二个 Bānī 家族的 ʿĂzařʾél
+# 第二个 Bānī（巴¯尼¯）家族的 ʿĂzařʾél（亚˘扎尔埃勒）
 
 ## 读音
 
@@ -8,21 +8,21 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿĂzařʾél* / עֲזַרְאֵל）的意思是“**ʾÉl** 帮助了”。**ʾÉl** 就是上帝。
+（*ʿĂzařʾél* / עֲזַרְאֵל）（亚˘扎尔埃勒）的意思是“**ʾÉl**（埃勒）帮助了”。**ʾÉl**（埃勒）就是上帝。
 
 ## 三个提到上帝的名字
 
-ʿĂzařʾél、[[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]]、[[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]：这一节的三个名字，每一个里面都有上帝的名字，不是 **ʾÉl** 就是 **YHWH**（*以斯拉记* 10:41）。[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] 家娶了外族女子的人里，ʿĂzařʾél 是第二十二个。后来庆祝城墙完工的那天，有一个[[ʿAzarʾel-musicien-à-la-fête-du-mur|同名]]的乐手，走在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 后面（*尼希米记* 12:36）。没有什么能把这两个人连在一起。
+ʿĂzařʾél（亚˘扎尔埃勒）、[[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]]（榭列姆雅¯胡¯）、[[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]（舍玛尔雅¯°）：这一节的三个名字，每一个里面都有上帝的名字，不是 **ʾÉl**（埃勒）就是 **YHWH**（*以斯拉记* 10:41）。[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（巴¯尼¯）家娶了外族女子的人里，ʿĂzařʾél（亚˘扎尔埃勒）是第二十二个。后来庆祝城墙完工的那天，有一个[[ʿAzarʾel-musicien-à-la-fête-du-mur|同名]]的乐手，走在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）后面（*尼希米记* 12:36）。没有什么能把这两个人连在一起。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél，来到 Tsīqəlag 的 Qořḥī]]
-- [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél，Yəřoḥām 的儿子]]
-- [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél，城墙庆典上的乐手]]
+- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél（亚˘扎尔埃勒），来到 Tsīqəlag（齐¯客拉格）的 Qořḥī（廓尔希¯）]]
+- [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél（亚˘扎尔埃勒），Yəřoḥām（耶啰海¯姆）的儿子]]
+- [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél（亚˘扎尔埃勒），城墙庆典上的乐手]]
 
 ## 我们从哪里知道
 

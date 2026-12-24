@@ -1,4 +1,4 @@
-# Béth Lèḥèm、Zəvūlunの町
+# Béth Lèḥèm（ベーㇲ゚・レ゚ʿヘㇺ）、Zəvūlun（ゼ˘ヴゥール゚ン）の町
 
 ## 発音
 
@@ -8,25 +8,25 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *m*：はっきり聞こえます。「エ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Béth Lèḥèm* / בֵּית לֶחֶם)。「パンの家」。節の中では、この名は語のまとまりの終わり、声が止まるところに来ます。すると母音が長くなり、Béth Lāḥèmと言います。
+(*Béth Lèḥèm* / בֵּית לֶחֶם)（ベーㇲ゚・レ゚ʿヘㇺ）。「パンの家」。節の中では、この名は語のまとまりの終わり、声が止まるところに来ます。すると母音が長くなり、Béth Lāḥèmと言います。
 
 ## もう一つのパンの家
 
-この名を読むと、[[Yerushalayim|Yəřūshālayim]]の南にある[[Beit-Leḥem|Dāwidの町]]を思い浮かべます。こちらはそこから遠い、北の丘陵にあります。[[Zevulun|Zəvūlun]]の町々の一覧の、最後の名です（*ヨシュア記* 19:15）。
+この名を読むと、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の南にある[[Beit-Leḥem|Dāwid（ダーウィㇳ゙）の町]]を思い浮かべます。こちらはそこから遠い、北の丘陵にあります。[[Zevulun|Zəvūlun]]（ゼ˘ヴゥール゚ン）の町々の一覧の、最後の名です（*ヨシュア記* 19:15）。
 
-裁く人の一人は、ここの出かもしれません。[[ʾIvtsan|ʾIvtsān]]は「*Béth Lāḥèmの人*」でした（*士師記* 12:8）。息子が三十人、娘が三十人いて、自分の町に葬られました。二つのうちどちらの町なのか、本文は語っていません。次の裁く人が[[Zevulun|Zəvūlun]]の人なので、こちらの町のほうに傾くのです。
+裁く人の一人は、ここの出かもしれません。[[ʾIvtsan|ʾIvtsān]]（イヴツァーン）は「*Béth Lāḥèmの人*」でした（*士師記* 12:8）。息子が三十人、娘が三十人いて、自分の町に葬られました。二つのうちどちらの町なのか、本文は語っていません。次の裁く人が[[Zevulun|Zəvūlun]]（ゼ˘ヴゥール゚ン）の人なので、こちらの町のほうに傾くのです。
 
 ## どこにあるのか
 
-[[Natsrat|Nātsřath]]の北西、10キロメートルほどのところの村が、この名を残しています。
+[[Natsrat|Nātsřath]]（ナーツラㇲ゚）の北西、10キロメートルほどのところの村が、この名を残しています。
 
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。読み直した節：*ヨシュア記* 19:10-16、*士師記* 12:8-12。
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בֵּית לֶחֶםの項：Zəvūlunにある、この名の二つ目の町。
-- [「Bethlehem of Galilee」、英語版*ウィキペディア*](https://en.wikipedia.org/wiki/Bethlehem_of_Galilee)：今の村と、ʾIvtsānをめぐる問い。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בֵּית לֶחֶםの項：Zəvūlun（ゼ˘ヴゥール゚ン）にある、この名の二つ目の町。
+- [「Bethlehem of Galilee」、英語版*ウィキペディア*](https://en.wikipedia.org/wiki/Bethlehem_of_Galilee)：今の村と、ʾIvtsān（イヴツァーン）をめぐる問い。
 
 ## Source
 

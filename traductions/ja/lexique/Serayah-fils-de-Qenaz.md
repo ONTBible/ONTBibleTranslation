@@ -1,4 +1,4 @@
-# Səřāyāh、Qənazの息子
+# Səřāyāh（セ˘ラーヤー）、Qənaz（ʿケ˘ナㇲ゙）の息子
 
 ## 発音
 
@@ -8,32 +8,32 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Səřāyāh* / שְׂרָיָה)。この名は「**YHWH**はしっかりと立つ」という意味です。終わりの*Yāh*は、**YHWH**の短い形です。
+(*Səřāyāh* / שְׂרָיָה)（セ˘ラーヤー）。この名は「**YHWH**はしっかりと立つ」という意味です。終わりの*Yāh*は、**YHWH**の短い形です。
 
-## ʿOthnīʾélの兄弟
+## ʿOthnīʾél（ʿオㇲ゚ニーエーㇽ゚）の兄弟
 
-[[Qenaz-pere-de-ʿOtniʾel|Qənaz]]には二人の息子がいます（*歴代誌上* 4:13）。[[ʿOtniʾel|ʿOthnīʾél]]は町を取り、自分の民を救います。Səřāyāhには戦いの物語はありません。けれども彼は、職人の谷の先祖[[Yoʾav-fils-de-Serayah|Yōʾāv]]の父です。「*彼らは職人だったからである*」（*歴代誌上* 4:14）。同じ家族の中で、一人は戦う人の名を、もう一人は手に職を持つ人々を残しました。
+[[Qenaz-pere-de-ʿOtniʾel|Qənaz]]（ʿケ˘ナㇲ゙）には二人の息子がいます（*歴代誌上* 4:13）。[[ʿOtniʾel|ʿOthnīʾél]]（ʿオㇲ゚ニーエーㇽ゚）は町を取り、自分の民を救います。Səřāyāh（セ˘ラーヤー）には戦いの物語はありません。けれども彼は、職人の谷の先祖[[Yoʾav-fils-de-Serayah|Yōʾāv]]（ヨーアーヴ）の父です。「*彼らは職人だったからである*」（*歴代誌上* 4:14）。同じ家族の中で、一人は戦う人の名を、もう一人は手に職を持つ人々を残しました。
 
 ## あわせて読む
 
-家：父[[Qenaz-pere-de-ʿOtniʾel|Qənaz]]。
+家：父[[Qenaz-pere-de-ʿOtniʾel|Qənaz]]（ʿケ˘ナㇲ゙）。
 
-兄弟：[[ʿOtniʾel|ʿOthnīʾél]]。
+兄弟：[[ʿOtniʾel|ʿOthnīʾél]]（ʿオㇲ゚ニーエーㇽ゚）。
 
-息子：[[Yoʾav-fils-de-Serayah|Yōʾāv]]。
+息子：[[Yoʾav-fils-de-Serayah|Yōʾāv]]（ヨーアーヴ）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh、ʿĂzařyāhの息子]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh、Néřiyyāhの息子]]
-- [[Serayah-fils-de-Tanḥumet|Səřāyāh、Tanḥumèthの息子]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh、ʿĂsīʾélの息子]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh、Dāwidの書記官]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh、Zəřubbāvèlとともに帰った人]]
+- [[Serayah-fils-d-ʿAzaryah|Səřāyāh（セ˘ラーヤー）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
+- [[Serayah-fils-de-Neriyyah|Səřāyāh（セ˘ラーヤー）、Néřiyyāh（ネーリッヤー）の息子]]
+- [[Serayah-fils-de-Tanḥumet|Səřāyāh（セ˘ラーヤー）、Tanḥumèth（タンʿフメㇲ゚）の息子]]
+- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh（セ˘ラーヤー）、ʿĂsīʾél（ʿア˘スィーエーㇽ゚）の息子]]
+- [[Serayah-le-secretaire-de-Dawid|Səřāyāh（セ˘ラーヤー）、Dāwid（ダーウィㇳ゙）の書記官]]
+- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh（セ˘ラーヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰った人]]
 
 ## どうして分かるのか
 

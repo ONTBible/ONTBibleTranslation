@@ -1,4 +1,4 @@
-# Laʿdāh
+# Laʿdāh（拉鄂达¯°）
 
 ## 读音
 
@@ -7,23 +7,23 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Laʿdāh* / לַעְדָּה）。我们不知道这个名字是什么意思。
+（*Laʿdāh* / לַעְדָּה）（拉鄂达¯°）。我们不知道这个名字是什么意思。
 
 ## 一座城和一些织布的人
 
-Laʿdāh 是 [[Shelah|Shélāh]] 的儿子，[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] 的孙子。他是“[[Mareshah-ville-de-Yehudah|Māřéshāh]] *的父亲*”，[[Mareshah-ville-de-Yehudah|Māřéshāh]] 是低矮丘陵上的一座城（*历代志上* 4:21）。
+Laʿdāh（拉鄂达¯°）是 [[Shelah|Shélāh]]（谢拉¯°）的儿子，[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）的孙子。他是“[[Mareshah-ville-de-Yehudah|Māřéshāh]]（玛¯嘞沙¯°）*的父亲*”，[[Mareshah-ville-de-Yehudah|Māřéshāh]]（玛¯嘞沙¯°）是低矮丘陵上的一座城（*历代志上* 4:21）。
 
-同一节接着提到“*做细麻布的那一家的各家族*”。可见在 [[Shelah|Shélāh]] 的后代中间，有一门手艺由父亲传给儿子，整家整家地做。这些织布的人是 Laʿdāh 的后代，还是他哪个兄弟的后代，我们不知道。
+同一节接着提到“*做细麻布的那一家的各家族*”。可见在 [[Shelah|Shélāh]]（谢拉¯°）的后代中间，有一门手艺由父亲传给儿子，整家整家地做。这些织布的人是 Laʿdāh（拉鄂达¯°）的后代，还是他哪个兄弟的后代，我们不知道。
 
 ## 另见
 
-家人：父亲 [[Shelah|Shélāh]]。
+家人：父亲 [[Shelah|Shélāh]]（谢拉¯°）。
 
-兄弟：[[ʿEr-fils-de-Shelah|ʿÉř]]、[[Yoqim|Yōqīm]]、[[Yoʾash-fils-de-Shelah|Yōʾāsh]] 和 [[Saraf-fils-de-Shelah|Sāřāf]]。
+兄弟：[[ʿEr-fils-de-Shelah|ʿÉř]]（蔼尔）、[[Yoqim|Yōqīm]]（约¯季¯姆）、[[Yoʾash-fils-de-Shelah|Yōʾāsh]]（约¯阿¯什）和 [[Saraf-fils-de-Shelah|Sāřāf]]（萨¯喇¯夫）。
 
-儿子：[[Mareshah-fils-de-Laʿdah|Māřéshāh]]。
+儿子：[[Mareshah-fils-de-Laʿdah|Māřéshāh]]（玛¯嘞沙¯°）。
 
 ## 我们从哪里知道
 

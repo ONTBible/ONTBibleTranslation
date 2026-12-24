@@ -1,4 +1,4 @@
-# Ḥăshavnəyāh，Ḥattūsh 的父亲
+# Ḥăshavnəyāh（海˘沙弗讷雅¯°），Ḥattūsh（海特图¯什）的父亲
 
 ## 读音
 
@@ -10,23 +10,23 @@
 - *ne*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥăshavnəyāh* / חֲשַׁבְנְיָה）把动词 *ḥāshav*，思想，计算，和 Yāh 合在一起；Yāh 是 **YHWH** 的一种简短形式。
+（*Ḥăshavnəyāh* / חֲשַׁבְנְיָה）（海˘沙弗讷雅¯°）把动词 *ḥāshav*，思想，计算，和 Yāh 合在一起；Yāh 是 **YHWH** 的一种简短形式。
 
 ## 在 Néhémie 里两次
 
-这个名字只在这卷书里出现，指的是两个人。头一个是 [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]] 的父亲，那是修墙的人之一（*尼希米记* 3:10）。[[Ḥashavneyah-Lewi-qui-appelle-à-benir|第二个]]是 [[Lewi|Léwī]] 族的人。有一天大家禁食，他叫百姓起来赞美 **YHWH**（*尼希米记* 9:5）。没有什么表明他们是同一个人。
+这个名字只在这卷书里出现，指的是两个人。头一个是 [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]]（海特图¯什）的父亲，那是修墙的人之一（*尼希米记* 3:10）。[[Ḥashavneyah-Lewi-qui-appelle-à-benir|第二个]]是 [[Lewi|Léwī]]（莱威¯）族的人。有一天大家禁食，他叫百姓起来赞美 **YHWH**（*尼希米记* 9:5）。没有什么表明他们是同一个人。
 
 ## 另见
 
-儿子：[[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]]。
+儿子：[[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]]（海特图¯什）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Ḥashavneyah-Lewi-qui-appelle-à-benir|Ḥăshavnəyāh，呼吁众人称颂的 Léwī]]
+- [[Ḥashavneyah-Lewi-qui-appelle-à-benir|Ḥăshavnəyāh（海˘沙弗讷雅¯°），呼吁众人称颂的 Léwī（莱威¯）]]
 
 ## 我们从哪里知道
 

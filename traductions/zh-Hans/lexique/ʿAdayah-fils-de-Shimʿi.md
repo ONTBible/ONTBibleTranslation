@@ -1,4 +1,4 @@
-# ʿĂdāyāh，Shimʿī 的儿子
+# ʿĂdāyāh（亚˘达¯雅¯°），Shimʿī（席姆依¯）的儿子
 
 ## 读音
 
@@ -7,31 +7,31 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿĂdāyāh* / עֲדָיָה）。这个名字的意思是“Yāh 打扮了自己”，就像戴上一件首饰。*Yāh* 是 **YHWH** 的简短形式。
+（*ʿĂdāyāh* / עֲדָיָה）（亚˘达¯雅¯°）。这个名字的意思是“Yāh 打扮了自己”，就像戴上一件首饰。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 名单末尾的三兄弟
 
-[[Shimʿi-pere-de-Yaqim|Shimʿī]] 有九个儿子。最后三个写在同一节里：ʿĂdāyāh、[[Beraʾyah|Bəřāʾyāh]] 和 [[Shimrat|Shimřāth]]（*历代志上* 8:21）。三个名字里有两个以 *Yāh* 结尾。
+[[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）有九个儿子。最后三个写在同一节里：ʿĂdāyāh（亚˘达¯雅¯°）、[[Beraʾyah|Bəřāʾyāh]]（伯喇¯′雅¯°）和 [[Shimrat|Shimřāth]]（席姆喇¯思；*历代志上* 8:21）。三个名字里有两个以 *Yāh* 结尾。
 
-[[ʿAdayah-pere-de-Yedidah|另一个 ʿĂdāyāh]] 是 [[Yehudah|Yəhūdāh]] 王 [[Yoʾshiyyahu|Yoʾshiyyāhū]] 的外祖父。他住在一座小城，[[Botsqat|Botsqath]]（*列王纪下* 22:1）。
+[[ʿAdayah-pere-de-Yedidah|另一个 ʿĂdāyāh（亚˘达¯雅¯°）]] 是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）王 [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）的外祖父。他住在一座小城，[[Botsqat|Botsqath]]（博茨喀思；*列王纪下* 22:1）。
 
 ## 另见
 
-家人：父亲 [[Shimʿi-pere-de-Yaqim|Shimʿī]]。
+家人：父亲 [[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]、[[Zikhri-fils-de-Shimʿi|Zikhřī]]、[[Zavdi-fils-de-Shimʿi|Zavdī]]、[[ʾEliʿenay|ʾĔlīʿénay]]、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]、[[Beraʾyah|Bəřāʾyāh]] 和 [[Shimrat|Shimřāth]]。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（雅¯季¯姆）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（济赫哩¯）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（扎弗迪¯）、[[ʾEliʿenay|ʾĔlīʿénay]]（艾˘利¯蔼纳伊）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（齐勒乐撒伊）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（艾˘利¯埃勒）、[[Beraʾyah|Bəřāʾyāh]]（伯喇¯′雅¯°）和 [[Shimrat|Shimřāth]]（席姆喇¯思）。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[ʿAdayah-de-la-premiere-famille-de-Bani|第一个 Bānī 家族的 ʿĂdāyāh]]
-- [[ʿAdayah-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 ʿĂdāyāh]]
-- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh，Yōyāřīv 的儿子]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh，Yəřoḥām 的儿子]]
-- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh，Yədīdāh 的父亲]]
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|第一个 Bānī（巴¯尼¯）家族的 ʿĂdāyāh（亚˘达¯雅¯°）]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 ʿĂdāyāh（亚˘达¯雅¯°）]]
+- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh（亚˘达¯雅¯°），Yōyāřīv（约¯雅¯哩¯弗）的儿子]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh（亚˘达¯雅¯°），Yəřoḥām（耶啰海¯姆）的儿子]]
+- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh（亚˘达¯雅¯°），Yədīdāh（耶迪¯达¯°）的父亲]]
 
 ## 我们从哪里知道
 

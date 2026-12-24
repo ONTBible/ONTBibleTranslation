@@ -1,4 +1,4 @@
-# Hōdiyyāh、Naḥamの姉妹
+# Hōdiyyāh（ホーディッヤー）、Naḥam（ナʿハㇺ）の姉妹
 
 ## 発音
 
@@ -7,31 +7,31 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Hōdiyyāh* / הוֹדִיָּה)。この名は「Yāhはわたしの輝かしさ」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Hōdiyyāh* / הוֹדִיָּה)（ホーディッヤー）。この名は「Yāhはわたしの輝かしさ」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 二通りに読める文
 
-節はこう言います。「*そして、[[Naḥam-fils-de-Hodiyyah|Naḥam]]の姉妹、Hōdiyyāhの**ʾishshāh**の子ら*」（*歴代誌上* 4:19）。Hōdiyyāhは男で、名の挙げられていないその妻が[[Naḥam-fils-de-Hodiyyah|Naḥam]]の姉妹だ、と受けとることができます。Hōdiyyāhがその女性自身だ、と受けとることもできます。ほかのどの箇所でも、この名を持つのは男性です。
+節はこう言います。「*そして、[[Naḥam-fils-de-Hodiyyah|Naḥam]]（ナʿハㇺ）の姉妹、Hōdiyyāh（ホーディッヤー）の**ʾishshāh**（イッシャー）の子ら*」（*歴代誌上* 4:19）。Hōdiyyāh（ホーディッヤー）は男で、名の挙げられていないその妻が[[Naḥam-fils-de-Hodiyyah|Naḥam]]（ナʿハㇺ）の姉妹だ、と受けとることができます。Hōdiyyāh（ホーディッヤー）がその女性自身だ、と受けとることもできます。ほかのどの箇所でも、この名を持つのは男性です。
 
-[[Yehudah|Yəhūdāh]]の二つの町、[[Qeʿilah|Qəʿīlāh]]と[[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]が、その子どもたちにつながっています。
+[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の二つの町、[[Qeʿilah|Qəʿīlāh]]（ʿケ˘ʿイーラ゚ー）と[[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]（エㇱテ˘モァʿ）が、その子どもたちにつながっています。
 
 ## あわせて読む
 
-兄弟：[[Naḥam-fils-de-Hodiyyah|Naḥam]]。
+兄弟：[[Naḥam-fils-de-Hodiyyah|Naḥam]]（ナʿハㇺ）。
 
-この人の**ʾīsh**：[[Yishbaḥ]]。
+この人の**ʾīsh**（イーㇱ）：[[Yishbaḥ]]（イィㇱバʿㇵ）。
 
-息子：[[Garmi|Gařmī]]。
+息子：[[Garmi|Gařmī]]（ガㇽミー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh、Bənīnūとともに名を挙げられるLéwī]]
-- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|Hōdiyyāh、Nəḥèmyāhの時代の民の長]]
-- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh、tōřāhを説き明かす人]]
+- [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh（ホーディッヤー）、Bənīnū（ベ˘ニーヌー）とともに名を挙げられるLéwī（レ゚ーウィー）]]
+- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|Hōdiyyāh（ホーディッヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh（ホーディッヤー）、tōřāh（トーラー）を説き明かす人]]
 
 ## どうして分かるのか
 

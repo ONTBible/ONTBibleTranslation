@@ -1,4 +1,4 @@
-# Shèlèmyāhū，ʿAvdəʾél 的儿子
+# Shèlèmyāhū（榭列姆雅¯胡¯），ʿAvdəʾél（亚弗得埃勒）的儿子
 
 ## 读音
 
@@ -9,26 +9,26 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shèlèmyāhū* / שֶׁלֶמְיָהוּ）合在一起的是 *Yāhū*（**YHWH** 的简短形式），大概还有 *shèlèm*，就是献给 **YHWH** 的感恩餐。它的确切意思仍不能肯定。
+（*Shèlèmyāhū* / שֶׁלֶמְיָהוּ）（榭列姆雅¯胡¯）合在一起的是 *Yāhū*（**YHWH** 的简短形式），大概还有 *shèlèm*，就是献给 **YHWH** 的感恩餐。它的确切意思仍不能肯定。
 
 ## 第三个人
 
-三个人奉 **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] 的命令出发：**mèlèkh** 的儿子，[[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]] 的儿子，还有 [[ʿAvdeʾel|ʿAvdəʾél]] 的儿子 Shèlèmyāhū。他们要把文士 [[Barukh|Bāřūkh]] 和 **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] 带回来（*耶利米书* 36:26）。
+三个人奉 **mèlèkh**（麦列赫） [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）的命令出发：**mèlèkh**（麦列赫）的儿子，[[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]]（亚兹哩¯埃勒）的儿子，还有 [[ʿAvdeʾel|ʿAvdəʾél]]（亚弗得埃勒）的儿子 Shèlèmyāhū（榭列姆雅¯胡¯）。他们要把文士 [[Barukh|Bāřūkh]]（巴¯噜¯赫）和 **nāvīʾ**（纳¯维¯′） [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）带回来（*耶利米书* 36:26）。
 
-他们回来时，一个人也没有带到。[[Yirmeyahu|Yiřməyāhū]] 躲着，把整卷书重新口述了一遍，[[Barukh|Bāřūkh]] 又写了第二次（*耶利米书* 36:32）。
+他们回来时，一个人也没有带到。[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）躲着，把整卷书重新口述了一遍，[[Barukh|Bāřūkh]]（巴¯噜¯赫）又写了第二次（*耶利米书* 36:32）。
 
 ## 另见
 
-家人：父亲 [[ʿAvdeʾel|ʿAvdəʾél]]。
+家人：父亲 [[ʿAvdeʾel|ʿAvdəʾél]]（亚弗得埃勒）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Shelemyahu-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Shèlèmyāhū]]
-- [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū，Kūshī 的儿子]]
+- [[Shelemyahu-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Shèlèmyāhū（榭列姆雅¯胡¯）]]
+- [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū（榭列姆雅¯胡¯），Kūshī（库¯席¯）的儿子]]
 
 ## 我们从哪里知道
 

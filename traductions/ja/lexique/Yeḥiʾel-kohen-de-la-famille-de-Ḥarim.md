@@ -1,4 +1,4 @@
-# Yəḥīʾél、Ḥāřimの一族のkohén
+# Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）
 
 ## 発音
 
@@ -8,30 +8,30 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəḥīʾél* / יְחִיאֵל)は「**ʾÉl**が生きますように」という意味です。**ʾÉl**は神の名の一つです。
+(*Yəḥīʾél* / יְחִיאֵל)（イェ˘ʿヒーエーㇽ゚）は「**ʾÉl**（エーㇽ゚）が生きますように」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## 聖所に仕える
 
-Yəḥīʾélは、[[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]の一族の**kohén**です。よその国の女性をめとりました。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の調べは、同じ一族のほかの四人とともに、彼の名を[[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]]と[[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]]の間に記しています（*エズラ記* 10:21）。
+Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）は、[[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]（ʿハーリㇺ）の一族の**kohén**（コヘーン）です。よその国の女性をめとりました。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の調べは、同じ一族のほかの四人とともに、彼の名を[[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]]（シェ˘マʿァヤー）と[[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]]（ʿウッズィッヤー）の間に記しています（*エズラ記* 10:21）。
 
-**kohén**には、その務めのために、結婚についてほかの人よりも厳しい定めがありました（*レビ記* 21:7）。一覧が彼らから始まるのは、そのためかもしれません。
+**kohén**（コヘーン）には、その務めのために、結婚についてほかの人よりも厳しい定めがありました（*レビ記* 21:7）。一覧が彼らから始まるのは、そのためかもしれません。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél、Yoʾshiyyāhūの時代の神殿の長]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél、Hémānの子孫]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél、Yəhōshāfātの息子]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél、Ḥakhmōnīの息子]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél、Dāwidの時代の竪琴の奏者]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél、宝物の番人]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél、ʿÉlāmの一族で、よその国の女性をめとった人]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél、Shəkhanyāhの父]]
-- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél、ʿOvadyāhの父]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél、Ḥizqiyyāhūの時代の監督]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代の神殿の長]]
+- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Hémān（ヘーマーン）の子孫]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Ḥakhmōnī（ʿハッㇵモーニー）の息子]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Dāwid（ダーウィㇳ゙）の時代の竪琴の奏者]]
+- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、宝物の番人]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、ʿÉlām（ʿエーラ゚ーㇺ）の一族で、よその国の女性をめとった人]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Shəkhanyāh（シェ˘ッハンヤー）の父]]
+- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、ʿOvadyāh（ʿオヴァㇳ゙ヤー）の父]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 

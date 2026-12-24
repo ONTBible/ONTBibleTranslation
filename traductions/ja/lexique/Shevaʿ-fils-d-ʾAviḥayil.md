@@ -1,4 +1,4 @@
-# Shèvaʿ、ʾĂvīḥayilの息子
+# Shèvaʿ（シェヴァʿァ）、ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）の息子
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shèvaʿ* / שֶׁבַע)。ヘブライ語で*shèvaʿ*は「七」という意味です。
+(*Shèvaʿ* / שֶׁבַע)（シェヴァʿァ）。ヘブライ語で*shèvaʿ*（シェヴァʿァ）は「七」という意味です。
 
 ## 七人兄弟の一人
 
-[[Gad-fils-de-Yaʿaqov|Gād]]族の[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]には七人の息子がいます。そしてその一人が、ちょうど「七」という名なのです（*歴代誌上* 5:13）。けれども七番目ではありません。一覧では、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]の次、三番目に来ます。
+[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）族の[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（ア˘ヴィーʿハイィㇽ゚）には七人の息子がいます。そしてその一人が、ちょうど「七」という名なのです（*歴代誌上* 5:13）。けれども七番目ではありません。一覧では、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（メ˘シュッラ゚ーㇺ）の次、三番目に来ます。
 
-もう一人の[[Shevaʿ-fils-de-Bikhri|Shèvaʿ]]は、物語に残りました。角笛を吹き、民の一部を[[Dawid|Dāwid]]に背かせた人です（*サムエル記下* 20:1）。[[Gad-fils-de-Yaʿaqov|Gād]]の[[Shevaʿ-fils-de-Bikhri|Shèvaʿ]]が残したのは、名だけです。
+もう一人の[[Shevaʿ-fils-de-Bikhri|Shèvaʿ]]（シェヴァʿァ）は、物語に残りました。角笛を吹き、民の一部を[[Dawid|Dāwid]]（ダーウィㇳ゙）に背かせた人です（*サムエル記下* 20:1）。[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）の[[Shevaʿ-fils-de-Bikhri|Shèvaʿ]]（シェヴァʿァ）が残したのは、名だけです。
 
 ## あわせて読む
 
-家：父[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]。
+家：父[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（ア˘ヴィーʿハイィㇽ゚）。
 
-兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]]、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]、[[Yoray|Yōřay]]、[[Yaʿkan|Yaʿkān]]、[[Ziaʿ|Zīaʿ]]、[[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]。
+兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Yoray|Yōřay]]（ヨーラィ）、[[Yaʿkan|Yaʿkān]]（ヤʿァカーン）、[[Ziaʿ|Zīaʿ]]（ズィーァʿ）、[[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]（ʿエーヴェㇽ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Shevaʿ-fils-de-Bikhri|Shèvaʿ、Bikhřīの息子]]
+- [[Shevaʿ-fils-de-Bikhri|Shèvaʿ（シェヴァʿァ）、Bikhřī（ビッㇶリー）の息子]]
 
 ## どうして分かるのか
 

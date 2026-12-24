@@ -1,4 +1,4 @@
-# Pařʿoh，把男孩扔进河里的那一位
+# Pařʿoh（帕尔俄°），把男孩扔进河里的那一位
 
 ## 读音
 
@@ -8,44 +8,44 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Pařʿoh* / פַּרְעֹה）。这个词是一个称号，[[Mitsrayim|Mitsřayim]] 众王的称号。这一位王自己叫什么，文本没有说。
+（*Pařʿoh* / פַּרְעֹה）（帕尔俄°）。这个词是一个称号，[[Mitsrayim|Mitsřayim]]（米茨喇易姆）众王的称号。这一位王自己叫什么，文本没有说。
 
 ## 人数太多的民族
 
-一位新的 **mèlèkh** 在 [[Mitsrayim|Mitsřayim]] 作王。[[Yosef-fils-de-Yaʿaqov|Yōséf]] 曾经使这个国家免于饥荒，他却不认识这个人。他只看见 [[Yisraʾel|Yisřāʾél]] 的子孙到处都是，就害怕起来：万一打仗，他们会站到敌人那边去。“*来吧，我们要用巧计对付他们*”，他说的就是这个民族（*出埃及记* 1:10）。
+一位新的 **mèlèkh**（麦列赫）在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）作王。[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）曾经使这个国家免于饥荒，他却不认识这个人。他只看见 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的子孙到处都是，就害怕起来：万一打仗，他们会站到敌人那边去。“*来吧，我们要用巧计对付他们*”，他说的就是这个民族（*出埃及记* 1:10）。
 
-他派 **sāřīm**，就是监工的头目，管着他们。[[Yisraʾel|Yisřāʾél]] 的子孙给他造了两座存粮的城，[[Pitom|Pithom]] 和 [[Raʿamses|Řaʿamsés]]（*出埃及记* 1:11）。泥和砖使他们的日子苦不堪言。可是越压迫他们，他们就越多。
+他派 **sāřīm**（萨¯哩¯姆），就是监工的头目，管着他们。[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的子孙给他造了两座存粮的城，[[Pitom|Pithom]]（皮梭姆）和 [[Raʿamses|Řaʿamsés]]（喇亚姆塞斯；*出埃及记* 1:11）。泥和砖使他们的日子苦不堪言。可是越压迫他们，他们就越多。
 
 ## 给接生婆的命令
 
-于是 Pařʿoh 想暗地里动手。他叫来两个接生婆，[[Shifrah|Shifřāh]] 和 [[Puʿah-l-accoucheuse|Pūʿāh]]：孩子出生的时候，男孩要杀掉，女孩让她活着。她们没有照办。他质问她们，她们就回答说，那些女人生得太快，不等她们到就生下来了（*出埃及记* 1:19）。
+于是 Pařʿoh（帕尔俄°）想暗地里动手。他叫来两个接生婆，[[Shifrah|Shifřāh]]（席夫喇¯°）和 [[Puʿah-l-accoucheuse|Pūʿāh]]（浦¯亚¯°）：孩子出生的时候，男孩要杀掉，女孩让她活着。她们没有照办。他质问她们，她们就回答说，那些女人生得太快，不等她们到就生下来了（*出埃及记* 1:19）。
 
 于是他向自己的全体百姓下令：“*凡生下来的男孩，你们都要扔到河里*”（*出埃及记* 1:22）。
 
 ## 他家里的一个孩子
 
-他自己的女儿下到河边洗澡。她看见芦苇丛里有一个箱子，打开一看，是一个在哭的小男孩。她明白这是 ʿIvřīm 的孩子，就可怜他。她出钱请了一个奶妈，后来收他作儿子，给他起名叫 [[Mosheh|Moshèh]]（*出埃及记* 2:10）。
+他自己的女儿下到河边洗澡。她看见芦苇丛里有一个箱子，打开一看，是一个在哭的小男孩。她明白这是 ʿIvřīm 的孩子，就可怜他。她出钱请了一个奶妈，后来收他作儿子，给他起名叫 [[Mosheh|Moshèh]]（摩榭°；*出埃及记* 2:10）。
 
-==Pařʿoh 的命令要置于死地的孩子，就这样作为他女儿的儿子长大了。==
+==Pařʿoh（帕尔俄°）的命令要置于死地的孩子，就这样作为他女儿的儿子长大了。==
 
-[[Mosheh|Moshèh]] 长大以后，杀了一个正在打他弟兄的 [[Mitsri|Mitsřī]]。Pařʿoh 听说了，就要处死他。[[Mosheh|Moshèh]] 逃到 [[Midyan|Midyān]] 地去了（*出埃及记* 2:15）。
+[[Mosheh|Moshèh]]（摩榭°）长大以后，杀了一个正在打他弟兄的 [[Mitsri|Mitsřī]]（米茨哩¯）。Pařʿoh（帕尔俄°）听说了，就要处死他。[[Mosheh|Moshèh]]（摩榭°）逃到 [[Midyan|Midyān]]（米德雅¯恩）地去了（*出埃及记* 2:15）。
 
-过了很久，**mèlèkh** 死了。[[Yisraʾel|Yisřāʾél]] 的子孙却仍然是奴隶，他们哀叫（*出埃及记* 2:23）。
+过了很久，**mèlèkh**（麦列赫）死了。[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的子孙却仍然是奴隶，他们哀叫（*出埃及记* 2:23）。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Parʿoh-de-la-sortie-de-Mitsrayim|离开 Mitsřayim 时的 Pařʿoh]]
-- [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh，ʾAvřām 时代的]]
-- [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh，Shəlomoh 时代的]]
-- [[Parʿoh-au-temps-de-Yosef|Pařʿoh，Yōséf 时代的]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh，Ḥizqiyyāhū 时代的]]
-- [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh，酒杯故事里的那一位]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh，Bithyāh 的父亲]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh，Tsidqiyyāhū 时代的 Ḥofřaʿ]]
+- [[Parʿoh-de-la-sortie-de-Mitsrayim|离开 Mitsřayim（米茨喇易姆）时的 Pařʿoh（帕尔俄°）]]
+- [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh（帕尔俄°），ʾAvřām（阿弗喇¯姆）时代的]]
+- [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh（帕尔俄°），Shəlomoh（舍罗摩°）时代的]]
+- [[Parʿoh-au-temps-de-Yosef|Pařʿoh（帕尔俄°），Yōséf（约¯塞夫）时代的]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（帕尔俄°），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时代的]]
+- [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh（帕尔俄°），酒杯故事里的那一位]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh（帕尔俄°），Bithyāh（比思雅¯°）的父亲]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（帕尔俄°），Tsidqiyyāhū（齐德季伊雅¯胡¯）时代的 Ḥofřaʿ（豁夫喇鄂）]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Mīkhāh、ʿUzzīʾélの息子
+# Mīkhāh（ミーッハー）、ʿUzzīʾél（ʿウッズィーエーㇽ゚）の息子
 
 ## 発音
 
@@ -7,38 +7,38 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mīkhāh* / מִיכָה)は、「Yāhのような者は誰か」という意味のMīkhāyāhの、短い形の一つです。Yāhは**YHWH**の短い形です。
+(*Mīkhāh* / מִיכָה)（ミーッハー）は、「Yāhのような者は誰か」という意味のMīkhāyāh（ミーッハーヤー）の、短い形の一つです。Yāhは**YHWH**の短い形です。
 
 ## 出エジプト記の知らない息子たち
 
-[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]は、[[Qehat|Qəhāth]]の息子で、[[Lewi-fils-de-Yaʿaqov|Léwī]]の孫です。*出エジプト記*は、彼に[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]、[[Sitri|Sithřī]]という三人の息子を挙げます（*出エジプト記* 6:22）。Mīkhāhはその中にいません。
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）は、[[Qehat|Qəhāth]]（ʿケ˘ハーㇲ゚）の息子で、[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）の孫です。*出エジプト記*は、彼に[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]（エㇽ゚ツァーファーン）、[[Sitri|Sithřī]]（スィㇲ゚リー）という三人の息子を挙げます（*出エジプト記* 6:22）。Mīkhāh（ミーッハー）はその中にいません。
 
-彼が出てくるのは、[[Dawid|Dāwid]]の時代、[[Lewi|Ləwiyyim]]が数えられるときです。そのとき彼は[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]の子らの「*長*」で、[[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]が二番目です（*歴代誌上* 23:20）。[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]からは、もう何世紀もたっています。ですからMīkhāhは、おそらく遠い子孫で、その家族を率いる人でしょう。
+彼が出てくるのは、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）が数えられるときです。そのとき彼は[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）の子らの「*長*」で、[[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]（イィッシッヤー）が二番目です（*歴代誌上* 23:20）。[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）からは、もう何世紀もたっています。ですからMīkhāh（ミーッハー）は、おそらく遠い子孫で、その家族を率いる人でしょう。
 
 ## くじで決まる
 
-次の章では、務めの順番がくじで決められます。それぞれの家を、一つの名が代表します。Mīkhāhの家は[[Shamir|Shāmīř]]です（*歴代誌上* 24:24）。兄弟の家は[[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]]です（*歴代誌上* 24:25）。
+次の章では、務めの順番がくじで決められます。それぞれの家を、一つの名が代表します。Mīkhāh（ミーッハー）の家は[[Shamir|Shāmīř]]（シャーミーㇽ）です（*歴代誌上* 24:24）。兄弟の家は[[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）です（*歴代誌上* 24:25）。
 
-くじは、[[Dawid|Dāwid]]の前、[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]の前、そして**kohănīm**と[[Lewi|Ləwiyyim]]の家族の長たちの前で引かれます（*歴代誌上* 24:31）。
+くじは、[[Dawid|Dāwid]]（ダーウィㇳ゙）の前、[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）の前、そして**kohănīm**（コハ˘ニーㇺ）と[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の家族の長たちの前で引かれます（*歴代誌上* 24:31）。
 
 ## あわせて読む
 
-家：父[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]。
+家：父[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）。
 
-兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]、[[Sitri|Sithřī]]、[[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]。
+兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）、[[Sitri|Sithřī]]（スィㇲ゚リー）、[[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]（イィッシッヤー）。
 
-息子：[[Shamir|Shāmīř]]。
+息子：[[Shamir|Shāmīř]]（シャーミーㇽ）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Mikhah|MōřèshèthのMīkhāh]]
-- [[Mikhah-de-la-montagne-d-ʾEfrayim|ʾÈfřayimの山のMīkhāh]]
-- [[Mikhah-fils-de-Mefivoshet|Mīkhāh、Məfīvoshèthの息子]]
-- [[Mikhah-fils-de-Shimʿi|Mīkhāh、Shimʿīの息子]]
+- [[Mikhah|Mōřèshèth（モーレシェㇲ゚）のMīkhāh（ミーッハー）]]
+- [[Mikhah-de-la-montagne-d-ʾEfrayim|ʾÈfřayim（エㇷライィㇺ）の山のMīkhāh（ミーッハー）]]
+- [[Mikhah-fils-de-Mefivoshet|Mīkhāh（ミーッハー）、Məfīvoshèth（メ˘フィーヴォシェㇲ゚）の息子]]
+- [[Mikhah-fils-de-Shimʿi|Mīkhāh（ミーッハー）、Shimʿī（シㇺʿイー）の息子]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Ḥèftsī-Vāh
+# Ḥèftsī-Vāh（鹤夫齐¯-瓦¯°）
 
 ## 读音
 
@@ -9,21 +9,21 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *h*：在词尾，要发出来：轻轻一口气。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥèftsī-Vāh* / חֶפְצִי־בָהּ）。这个名字的意思是“我的喜悦在她身上”。
+（*Ḥèftsī-Vāh* / חֶפְצִי־בָהּ）（鹤夫齐¯-瓦¯°）。这个名字的意思是“我的喜悦在她身上”。
 
 ## 一座城也得了这个名字
 
-Ḥèftsī-Vāh 是 [[Ḥizqiyyahu|Ḥizqiyyāhū]] 的 **ʾishshāh**。她的儿子 [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] 十二岁作了 **mèlèkh**，在 [[Yerushalayim|Yəřūshālayim]] 作王五十五年。文本就是借这个机会写出母亲的名字（*列王纪下* 21:1）。关于她，别的什么也没有说。
+Ḥèftsī-Vāh（鹤夫齐¯-瓦¯°）是 [[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）的 **ʾishshāh**（以什沙¯°）。她的儿子 [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（默纳什榭°）十二岁作了 **mèlèkh**（麦列赫），在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）作王五十五年。文本就是借这个机会写出母亲的名字（*列王纪下* 21:1）。关于她，别的什么也没有说。
 
-*以赛亚书* 又把这几个字用在 [[Yerushalayim|Yəřūshālayim]] 身上。人不再叫它“被撇弃的”。“*你要称为 Ḥèftsī-Vāh*”，因为 **YHWH** 喜悦你（*以赛亚书* 62:4）。
+*以赛亚书* 又把这几个字用在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）身上。人不再叫它“被撇弃的”。“*你要称为 Ḥèftsī-Vāh*（鹤夫齐¯-瓦¯°）”，因为 **YHWH** 喜悦你（*以赛亚书* 62:4）。
 
 ## 另见
 
-**ʾīsh**：[[Ḥizqiyyahu|Ḥizqiyyāhū]]。
+**ʾīsh**（以¯什）：[[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）。
 
-儿子：[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]。
+儿子：[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（默纳什榭°）。
 
 ## 我们从哪里知道
 

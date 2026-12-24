@@ -1,4 +1,4 @@
-# Tsilləthay，Shimʿī 的儿子
+# Tsilləthay（齐勒乐撒伊），Shimʿī（席姆依¯）的儿子
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 - *ll*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Tsilləthay* / צִלְּתַי）。这个名字来自 *tsél*，“荫凉”。在太阳毒辣的地方，荫凉是护着人的。
+（*Tsilləthay* / צִלְּתַי）（齐勒乐撒伊）。这个名字来自 *tsél*，“荫凉”。在太阳毒辣的地方，荫凉是护着人的。
 
 ## 九兄弟里的老五
 
-Tsilləthay 是 [[Shimʿi-pere-de-Yaqim|Shimʿī]] 的儿子，属于 [[Binyamin|Binyāmin]] 支派（*历代志上* 8:20）。住在 [[Yerushalayim|Yəřūshālayim]] 的家族里，有他们一家（*历代志上* 8:28）。
+Tsilləthay（齐勒乐撒伊）是 [[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）的儿子，属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派（*历代志上* 8:20）。住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的家族里，有他们一家（*历代志上* 8:28）。
 
-[[Tsilletay-chef-de-mille-de-Menashsheh|另一个 Tsilləthay]] 属于 [[Menashsheh|Mənashshèh]] 支派，是带领一千人的首领。[[Dawid|Dāwid]] 回 [[Tsiqlag|Tsīqəlag]] 去的时候，他离开自己人，投奔了 [[Dawid|Dāwid]]（*历代志上* 12:21 (12:20)）。
+[[Tsilletay-chef-de-mille-de-Menashsheh|另一个 Tsilləthay（齐勒乐撒伊）]] 属于 [[Menashsheh|Mənashshèh]]（默纳什榭°）支派，是带领一千人的首领。[[Dawid|Dāwid]]（达¯威德）回 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格）去的时候，他离开自己人，投奔了 [[Dawid|Dāwid]]（达¯威德；*历代志上* 12:21 (12:20)）。
 
 ## 另见
 
-家人：父亲 [[Shimʿi-pere-de-Yaqim|Shimʿī]]。
+家人：父亲 [[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]、[[Zikhri-fils-de-Shimʿi|Zikhřī]]、[[Zavdi-fils-de-Shimʿi|Zavdī]]、[[ʾEliʿenay|ʾĔlīʿénay]]、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]、[[Beraʾyah|Bəřāʾyāh]] 和 [[Shimrat|Shimřāth]]。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（雅¯季¯姆）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（济赫哩¯）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（扎弗迪¯）、[[ʾEliʿenay|ʾĔlīʿénay]]（艾˘利¯蔼纳伊）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（艾˘利¯埃勒）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（亚˘达¯雅¯°）、[[Beraʾyah|Bəřāʾyāh]]（伯喇¯′雅¯°）和 [[Shimrat|Shimřāth]]（席姆喇¯思）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Tsilletay-chef-de-mille-de-Menashsheh|Tsilləthay，Mənashshèh 的千夫长]]
+- [[Tsilletay-chef-de-mille-de-Menashsheh|Tsilləthay（齐勒乐撒伊），Mənashshèh（默纳什榭°）的千夫长]]
 
 ## 我们从哪里知道
 

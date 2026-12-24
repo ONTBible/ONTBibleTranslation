@@ -1,4 +1,4 @@
-# Yōyāřīv 家族的 Mattənay
+# Yōyāřīv（约¯雅¯哩¯弗）家族的 Mattənay（玛特忒纳伊）
 
 ## 读音
 
@@ -7,20 +7,20 @@
 - *te*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
 - *tt*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mattənay* / מַתְּנַי）是 *Mattanyāh* 的简短形式，意思是“Yāh 的礼物”。*Yāh* 是 **YHWH** 的简短形式。
+（*Mattənay* / מַתְּנַי）（玛特忒纳伊）是 *Mattanyāh*（玛特塔恩雅¯°）的简短形式，意思是“Yāh 的礼物”。*Yāh* 是 **YHWH** 的简短形式。
 
-## 接在 Yōyāřīv 后面
+## 接在 Yōyāřīv（约¯雅¯哩¯弗）后面
 
-[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] 是和 [[Zerubbavel|Zəřubbāvèl]] 一起回来的 **kohănīm** 首领之一。到大 **kohén** [[Yoyaqim|Yōyāqīm]] 的时候，带领他家族的是 Mattənay（*尼希米记* 12:19）。这一家地位尊贵：[[Dawid|Dāwid]] 的时代抽签决定供职的次序，最先抽出的就是它的名字（*历代志上* 24:7）。下一个家族是 [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]] 家族，当时的首领是 [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]]。
+[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]（约¯雅¯哩¯弗）是和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）一起回来的 **kohănīm**（科哈˘尼¯姆）首领之一。到大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）的时候，带领他家族的是 Mattənay（玛特忒纳伊；*尼希米记* 12:19）。这一家地位尊贵：[[Dawid|Dāwid]]（达¯威德）的时代抽签决定供职的次序，最先抽出的就是它的名字（*历代志上* 24:7）。下一个家族是 [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]（耶达鄂雅¯°）家族，当时的首领是 [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]]（伍兹济¯）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Mattenay-de-la-famille-de-Ḥashum|Ḥāshum 家族的 Mattənay]]
-- [[Mattenay-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Mattənay]]
+- [[Mattenay-de-la-famille-de-Ḥashum|Ḥāshum（海¯舒姆）家族的 Mattənay（玛特忒纳伊）]]
+- [[Mattenay-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Mattənay（玛特忒纳伊）]]
 
 ## 我们从哪里知道
 

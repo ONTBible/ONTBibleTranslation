@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh，Shəlomoh 的文士
+# ʾĂḥiyyāh（阿˘希伊雅¯°），Shəlomoh（舍罗摩°）的文士
 
 ## 读音
 
@@ -9,34 +9,34 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂḥiyyāh* / אֲחִיָּה）。这个名字的意思是“*Yāh* 的兄弟”。*Yāh* 是 **YHWH** 的简短形式。
+（*ʾĂḥiyyāh* / אֲחִיָּה）（阿˘希伊雅¯°）。这个名字的意思是“*Yāh* 的兄弟”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 执笔的两兄弟
 
-[[Shelomoh|Shəlomoh]] 身边重要人物的名单里，有两位文士：[[ʾEliḥoref|ʾĔlīḥořèf]] 和 ʾĂḥiyyāh，“[[Serayah-le-secretaire-de-Dawid|Shīshāʾ]] *的儿子*”（*列王纪上* 4:3）。文士替王写信，也替他记账。
+[[Shelomoh|Shəlomoh]]（舍罗摩°）身边重要人物的名单里，有两位文士：[[ʾEliḥoref|ʾĔlīḥořèf]]（艾˘利¯豁咧夫）和 ʾĂḥiyyāh（阿˘希伊雅¯°），“[[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]（席¯沙¯′）*的儿子*”（*列王纪上* 4:3）。文士替王写信，也替他记账。
 
-他们的父亲大概早就是干这一行的。[[Dawid|Dāwid]] 的文士，在一份名单里叫 [[Serayah-le-secretaire-de-Dawid|Səřāyāh]]，在另一份里叫 [[Serayah-le-secretaire-de-Dawid|Shawshāʾ]]（*历代志上* 18:16）。[[Serayah-le-secretaire-de-Dawid|Shīshāʾ]] 很可能是它的又一种写法。王换了，这个职务还留在这一家。
+他们的父亲大概早就是干这一行的。[[Dawid|Dāwid]]（达¯威德）的文士，在一份名单里叫 [[Serayah-le-secretaire-de-Dawid|Səřāyāh]]（瑟喇¯雅¯°），在另一份里叫 [[Serayah-le-secretaire-de-Dawid|Shawshāʾ]]（沙邬沙¯′；*历代志上* 18:16）。[[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]（席¯沙¯′）很可能是它的又一种写法。王换了，这个职务还留在这一家。
 
 ## 另见
 
-家人：父亲 [[Serayah-le-secretaire-de-Dawid|Səřāyāh]]。
+家人：父亲 [[Serayah-le-secretaire-de-Dawid|Səřāyāh]]（瑟喇¯雅¯°）。
 
-兄弟：[[ʾEliḥoref|ʾĔlīḥořèf]]。
+兄弟：[[ʾEliḥoref|ʾĔlīḥořèf]]（艾˘利¯豁咧夫）。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[ʾAḥiyyah|Shiloh 的 ʾĂḥiyyāh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh，Nəḥèmyāh 时期的百姓首领]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh，ʾÉhūd 的儿子]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh，ʾĂḥitūv 的儿子]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh，Yəřaḥməʾél 的儿子]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh，看守宝库的人]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh，Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh，Baʿshāʾ 的父亲]]
+- [[ʾAḥiyyah|Shiloh（席罗°）的 ʾĂḥiyyāh（阿˘希伊雅¯°）]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh（阿˘希伊雅¯°），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh（阿˘希伊雅¯°），ʾÉhūd（埃胡¯德）的儿子]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh（阿˘希伊雅¯°），ʾĂḥitūv（阿˘希图¯弗）的儿子]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh（阿˘希伊雅¯°），Yəřaḥməʾél（耶喇合默埃勒）的儿子]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh（阿˘希伊雅¯°），看守宝库的人]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh（阿˘希伊雅¯°），Pəlonī（珀罗尼¯）]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh（阿˘希伊雅¯°），Baʿshāʾ（巴鄂沙¯′）的父亲]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʾĂvīshūaʿ、Bèlaʿの息子
+# ʾĂvīshūaʿ（ア˘ヴィーシューァʿ）、Bèlaʿ（ベラ゚ʿァ）の息子
 
 ## 発音
 
@@ -11,27 +11,27 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *a*：終わりの小さな*a*は、最後の音の前に口が開くので、ひとりでに出てきます。強く言いません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂvīshūaʿ* / אֲבִישׁוּעַ)。この名は「わたしの父は救いの助けだ」、または「わたしの父は豊かさだ」という意味です。
+(*ʾĂvīshūaʿ* / אֲבִישׁוּעַ)（ア˘ヴィーシューァʿ）。この名は「わたしの父は救いの助けだ」、または「わたしの父は豊かさだ」という意味です。
 
-## kohénとは別の人
+## kohén（コヘーン）とは別の人
 
-ʾĂvīshūaʿは、[[Binyamin|Binyāmin]]の部族の[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]の息子です。一覧の二つ目の節は、彼の名で始まります（*歴代誌上* 8:4）。
+ʾĂvīshūaʿ（ア˘ヴィーシューァʿ）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）の息子です。一覧の二つ目の節は、彼の名で始まります（*歴代誌上* 8:4）。
 
-[[ʾAvishuaʿ-fils-de-Pineḥas|もう一人のʾĂvīshūaʿ]]は、[[Lewi|Léwī]]の部族の人です。[[ʾAharon|ʾAhăřon]]のひ孫で、聖所で仕える**kohănīm**の家族にいます。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の先祖の一人に数えられています（*エズラ記* 7:5）。二人に共通するのは、名だけです。
+[[ʾAvishuaʿ-fils-de-Pineḥas|もう一人のʾĂvīshūaʿ（ア˘ヴィーシューァʿ）]]は、[[Lewi|Léwī]]（レ゚ーウィー）の部族の人です。[[ʾAharon|ʾAhăřon]]（アハ˘ロン）のひ孫で、聖所で仕える**kohănīm**（コハ˘ニーㇺ）の家族にいます。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の先祖の一人に数えられています（*エズラ記* 7:5）。二人に共通するのは、名だけです。
 
 ## あわせて読む
 
-家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]。
+家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]、[[ʿIri|ʿĪřī]]、[[ʾAddar|ʾAddāř]]、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]、[[ʾAḥoaḥ|ʾĂḥōaḥ]]。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（ナʿア˘マーン）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（エツボーン）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（ʿウッズィー）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[ʿIri|ʿĪřī]]（ʿイーリー）、[[ʾAddar|ʾAddāř]]（アッダーㇽ）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（ゲーラーʾ）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）、[[ʾAḥoaḥ|ʾĂḥōaḥ]]（ア˘ʿホーァʿㇵ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾAvishuaʿ-fils-de-Pineḥas|ʾĂvīshūaʿ、Pīnəḥāsの息子]]
+- [[ʾAvishuaʿ-fils-de-Pineḥas|ʾĂvīshūaʿ（ア˘ヴィーシューァʿ）、Pīnəḥās（ピーネ˘ʿハーㇲ）の息子]]
 
 ## どうして分かるのか
 

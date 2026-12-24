@@ -1,4 +1,4 @@
-# Mishmāʿ，Yishmāʿéʾl 的儿子
+# Mishmāʿ（米什玛¯鄂），Yishmāʿéʾl（易什玛¯蔼′勒）的儿子
 
 ## 读音
 
@@ -7,27 +7,27 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mishmāʿ* / מִשְׁמָע）。这个词的意思是“听见的事”。它来自动词 *shāmaʿ*，听见。
+（*Mishmāʿ* / מִשְׁמָע）（米什玛¯鄂）。这个词的意思是“听见的事”。它来自动词 *shāmaʿ*，听见。
 
 ## 和父亲同一个动词
 
-儿子的名字里听得见 *shāmaʿ*，父亲的名字里也听得见：[[Yishmaʿeʾl|Yishmāʿéʾl]] 的意思是“**ʾÉl** 听见”（*创世记* 16:11）。
+儿子的名字里听得见 *shāmaʿ*，父亲的名字里也听得见：[[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）的意思是“**ʾÉl**（埃勒）听见”（*创世记* 16:11）。
 
-Mishmāʿ 是十二兄弟里的第五个。有一节经文只有三个名字，开头的就是他：“*Mishmāʿ、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]*”（*创世记* 25:14）。后来，[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] 支派里也有一个 [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（*历代志上* 4:25）。
+Mishmāʿ（米什玛¯鄂）是十二兄弟里的第五个。有一节经文只有三个名字，开头的就是他：“*Mishmāʿ（米什玛¯鄂）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（杜¯玛¯°）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]*（玛斯萨¯′）”（*创世记* 25:14）。后来，[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派里也有一个 [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（米什玛¯鄂；*历代志上* 4:25）。
 
 ## 另见
 
-家人：父亲 [[Yishmaʿeʾl|Yishmāʿéʾl]]。
+家人：父亲 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）。
 
-兄弟姐妹：[[Nevayot|Nəvāyōth]]、[[Qedar|Qédāř]]、[[ʾAdbeʾel|ʾAdbəʾél]]、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]、[[Ḥadad|Ḥădad]]、[[Temaʾ|Témāʾ]]、[[Yetur|Yətūř]]、[[Nafish|Nāfīsh]]、[[Qedmah|Qédmāh]] 和 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]。
+兄弟姐妹：[[Nevayot|Nəvāyōth]]（讷瓦¯约¯思）、[[Qedar|Qédāř]]（楷达¯尔）、[[ʾAdbeʾel|ʾAdbəʾél]]（阿德伯埃勒）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（米弗萨¯姆）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（杜¯玛¯°）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（玛斯萨¯′）、[[Ḥadad|Ḥădad]]（海˘达德）、[[Temaʾ|Témāʾ]]（泰玛¯′）、[[Yetur|Yətūř]]（耶图¯尔）、[[Nafish|Nāfīsh]]（纳¯菲¯什）、[[Qedmah|Qédmāh]]（楷德玛¯°）和 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（玛海˘拉思）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ，Mivsām 的儿子]]
+- [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ（米什玛¯鄂），Mivsām（米弗萨¯姆）的儿子]]
 
 ## 我们从哪里知道
 

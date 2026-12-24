@@ -1,4 +1,4 @@
-# Géřūth Kimhām
+# Géřūth Kimhām（ゲールーㇲ゚・キㇺハーㇺ）
 
 ## 発音
 
@@ -11,27 +11,27 @@
 - *m*：はっきり聞こえます。「イ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Géřūth Kimhām* / גֵּרוּת כִּמְהָם)、「[[Kimham|Kimhām]]の宿」。*Géřūth*という語は、この節にしかありません。ここには*gūř*、よその人々の中に身を寄せる、が聞こえます。
+(*Géřūth Kimhām* / גֵּרוּת כִּמְהָם)（ゲールーㇲ゚・キㇺハーㇺ）、「[[Kimham|Kimhām]]（キㇺハーㇺ）の宿」。*Géřūth*という語は、この節にしかありません。ここには*gūř*（グーㇽ）、よその人々の中に身を寄せる、が聞こえます。
 
 ## 最後の休み場所
 
-[[Yerushalayim|Yəřūshālayim]]は滅ぼされました。[[Bavel|Bāvèl]]が総督に立てた[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]を、[[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]]が暗殺したところです。残った人々は、罰を受けるのを恐れています。[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]が彼らを連れて行きます。兵士たち、女たち、子どもたちです。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）は滅ぼされました。[[Bavel|Bāvèl]]（バーヴェㇽ゚）が総督に立てた[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（ゲ˘ダㇽ゚ヤーフー）を、[[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）が暗殺したところです。残った人々は、罰を受けるのを恐れています。[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（ヨーʿハーナーン）が彼らを連れて行きます。兵士たち、女たち、子どもたちです。
 
-「*彼らは行って、[[Beit-Leḥem|Béth Lèḥèm]]のそばのGéřūth Kimhāmにとどまった。[[Mitsrayim|Mitsřayim]]へ行くためである*」（*エレミヤ書* 41:17）。道の途中の宿屋なのかもしれません。
+「*彼らは行って、[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）のそばのGéřūth Kimhām（ゲールーㇲ゚・キㇺハーㇺ）にとどまった。[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）へ行くためである*」（*エレミヤ書* 41:17）。道の途中の宿屋なのかもしれません。
 
-四百年前、[[Beit-Leḥem|Béth Lèḥèm]]に生まれた[[Dawid|Dāwid]]は、年老いた[[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]]からあずけられた[[Kimham|Kimhām]]という人を、いっしょに連れて行きました（*サムエル記下* 19:38-41 (19:37-40)）。==そこに土地を少し与えたのかもしれません。==本文は語っていません。
+四百年前、[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）に生まれた[[Dawid|Dāwid]]（ダーウィㇳ゙）は、年老いた[[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]]（バㇽズィッラ゚ィ）からあずけられた[[Kimham|Kimhām]]（キㇺハーㇺ）という人を、いっしょに連れて行きました（*サムエル記下* 19:38-41 (19:37-40)）。==そこに土地を少し与えたのかもしれません。==本文は語っていません。
 
 ## あわせて読む
 
-この場所の名のもとになった人：[[Kimham|Kimhām]]。となりの町：[[Beit-Leḥem|Béth Lèḥèm]]。逃げる人々を率いる人：[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]。
+この場所の名のもとになった人：[[Kimham|Kimhām]]（キㇺハーㇺ）。となりの町：[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）。逃げる人々を率いる人：[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（ヨーʿハーナーン）。
 
 ## どうして分かるのか
 
-- レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は1回だけ現れます。*エレミヤ書* 41:17です。二つ目の語は、書かれている形と読む形が違います。読む形は*Kimhām*です。
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は1回だけ現れます。*エレミヤ書* 41:17です。二つ目の語は、書かれている形と読む形が違います。読む形は*Kimhām*（キㇺハーㇺ）です。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、גֵּרוּתの項：宿、宿屋かもしれないもの。
-- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/G/geruth-chimham.html)、1939年、*Geruth Chimham*の項：宿屋だという説と、Kimhāmが土地をもらったという説。どちらも仮説です。
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/G/geruth-chimham.html)、1939年、*Geruth Chimham*の項：宿屋だという説と、Kimhām（キㇺハーㇺ）が土地をもらったという説。どちらも仮説です。
 
 ## Source
 

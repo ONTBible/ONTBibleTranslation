@@ -1,4 +1,4 @@
-# Yəřémōth、Bəřiʿāhの息子
+# Yəřémōth（イェ˘レーモーㇲ゚）、Bəřiʿāh（ベ˘リʿアー）の息子
 
 ## 発音
 
@@ -8,30 +8,30 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəřémōth* / יְרֵמוֹת)。この名の意味は分かっていません。
+(*Yəřémōth* / יְרֵמוֹת)（イェ˘レーモーㇲ゚）。この名の意味は分かっていません。
 
-## Binyāminにくり返し出てくる名
+## Binyāmin（ビンヤーミン）にくり返し出てくる名
 
-Yəřémōthは、[[ʾAyyalon|ʾAyyālōn]]の町の長[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]の三番目の息子です（*歴代誌上* 8:14）。同じ部族では、[[Yeremot-fils-de-Bekher|Binyāminの孫の一人]]がすでにこの名を持っていました（*歴代誌上* 7:8）。
+Yəřémōth（イェ˘レーモーㇲ゚）は、[[ʾAyyalon|ʾAyyālōn]]（アッヤーロ゚ーン）の町の長[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）の三番目の息子です（*歴代誌上* 8:14）。同じ部族では、[[Yeremot-fils-de-Bekher|Binyāmin（ビンヤーミン）の孫の一人]]がすでにこの名を持っていました（*歴代誌上* 7:8）。
 
-聖書に出てくるほかのYəřémōthは、もっと後の時代の人です。[[Bavel|Bāvèl]]からの帰還の後、よその国の女性と結婚した三人です（*エズラ記* 10:26、27、29）。
+聖書に出てくるほかのYəřémōth（イェ˘レーモーㇲ゚）は、もっと後の時代の人です。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、よその国の女性と結婚した三人です（*エズラ記* 10:26、27、29）。
 
 ## あわせて読む
 
-家：父[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]。
+家：父[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）。
 
-兄弟：[[ʿArad|ʿĂřād]]、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]、[[Shashaq|Shāshāq]]、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]、[[Yishpah|Yishpāh]]、[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]。
+兄弟：[[ʿArad|ʿĂřād]]（ʿア˘ラーㇳ゙）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（アʿㇵヨー）、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（ʿエデㇽ）、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[Yishpah|Yishpāh]]（イィㇱパー）、[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（ヨーʿハーʾ）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Yeremot-de-la-famille-de-Bani|Yəřémōth、Bānīの一族の人]]
-- [[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth、Zattūʾの一族の人]]
-- [[Yeremot-de-la-famille-de-ʿElam|Yəřémōth、ʿÉlāmの一族の人]]
-- [[Yeremot-fils-de-Bekher|Yəřémōth、Bèkhèřの息子]]
+- [[Yeremot-de-la-famille-de-Bani|Yəřémōth（イェ˘レーモーㇲ゚）、Bānī（バーニー）の一族の人]]
+- [[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth（イェ˘レーモーㇲ゚）、Zattūʾ（ザットゥーʾ）の一族の人]]
+- [[Yeremot-de-la-famille-de-ʿElam|Yəřémōth（イェ˘レーモーㇲ゚）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Yeremot-fils-de-Bekher|Yəřémōth（イェ˘レーモーㇲ゚）、Bèkhèř（ベッヘㇽ）の息子]]
 
 ## どうして分かるのか
 

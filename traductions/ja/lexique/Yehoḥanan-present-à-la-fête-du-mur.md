@@ -1,4 +1,4 @@
-# Yəhōḥānān、城壁の祝いにいた人
+# Yəhōḥānān（イェ˘ホーʿハーナーン）、城壁の祝いにいた人
 
 ## 発音
 
@@ -9,26 +9,26 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəhōḥānān* / יְהוֹחָנָן)は「**YHWH**は好意を示した」という意味です。*Yəhō*は**YHWH**の短い形です。
+(*Yəhōḥānān* / יְהוֹחָנָן)（イェ˘ホーʿハーナーン）は「**YHWH**は好意を示した」という意味です。*Yəhō*は**YHWH**の短い形です。
 
 ## 八人の中の一人
 
-神の家で、ラッパを吹く人々の後に、八人の名が挙げられています。Yəhōḥānānは五番目です（*ネヘミヤ記* 12:42）。彼らが何をしているのか、本文は語っていません。七人の**kohănīm**の後に続くので、彼らもそうなのかもしれません。大**kohén**の[[Yoyaqim|Yōyāqīm]]の時代に、[[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān]]という人が**kohănīm**の家を率いていました（*ネヘミヤ記* 12:13）。年を重ねたその人なのかもしれません。
+神の家で、ラッパを吹く人々の後に、八人の名が挙げられています。Yəhōḥānān（イェ˘ホーʿハーナーン）は五番目です（*ネヘミヤ記* 12:42）。彼らが何をしているのか、本文は語っていません。七人の**kohănīm**（コハ˘ニーㇺ）の後に続くので、彼らもそうなのかもしれません。大**kohén**（コヘーン）の[[Yoyaqim|Yōyāqīm]]（ヨーヤーʿキーㇺ）の時代に、[[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān]]（イェ˘ホーʿハーナーン）という人が**kohănīm**（コハ˘ニーㇺ）の家を率いていました（*ネヘミヤ記* 12:13）。年を重ねたその人なのかもしれません。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān、ʾĂmařyāhの一族の人]]
-- [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān、Bévayの一族の人]]
-- [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān、Yəhōshāfātの軍の長]]
-- [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān、ʾÈlyāshīvの息子]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān、Məshèlèmyāhūの息子]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān、Tōviyyāhの息子]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān、Yishmāʿéʾlの父]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān、ʿĂzařyāhūの父]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʾĂmařyāh（ア˘マㇽヤー）の一族の人]]
+- [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān（イェ˘ホーʿハーナーン）、Bévay（ベーヴァィ）の一族の人]]
+- [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān（イェ˘ホーʿハーナーン）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の軍の長]]
+- [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʾÈlyāshīv（エㇽ゚ヤーシーヴ）の息子]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（イェ˘ホーʿハーナーン）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān（イェ˘ホーʿハーナーン）、Tōviyyāh（トーヴィッヤー）の息子]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān（イェ˘ホーʿハーナーン）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の父]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の父]]
 
 ## どうして分かるのか
 

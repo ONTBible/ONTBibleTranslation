@@ -1,4 +1,4 @@
-# 第二个 Bānī 家族的 ʾĂmařyāh
+# 第二个 Bānī（巴¯尼¯）家族的 ʾĂmařyāh（阿˘玛尔雅¯°）
 
 ## 读音
 
@@ -8,24 +8,24 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂmařyāh* / אֲמַרְיָה）的意思是“Yāh 许诺了”，来自动词 *ʾāmař*，说。Yāh 是 **YHWH** 的简短形式。
+（*ʾĂmařyāh* / אֲמַרְיָה）（阿˘玛尔雅¯°）的意思是“Yāh 许诺了”，来自动词 *ʾāmař*（阿¯玛尔），说。Yāh 是 **YHWH** 的简短形式。
 
-## Bānī 家的倒数第二个
+## Bānī（巴¯尼¯）家的倒数第二个
 
-[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] 家那一长串名字，最后三个是 [[Shallum-de-la-seconde-famille-de-Bani|Shallūm]]、ʾĂmařyāh、[[Yosef-de-la-seconde-famille-de-Bani|Yōséf]]（*以斯拉记* 10:42）。ʾĂmařyāh 排第二十六。有好几位 **kohănīm** 用过这个名字，**nāvīʾ** [[Tsefanyah|Tsəfanyāh]] 的一位祖先也叫这个名字（*西番雅书* 1:1）。他却是普通百姓。我们只知道他的家族，和他娶了外族女子的事。
+[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（巴¯尼¯）家那一长串名字，最后三个是 [[Shallum-de-la-seconde-famille-de-Bani|Shallūm]]（沙勒鲁¯姆）、ʾĂmařyāh（阿˘玛尔雅¯°）、[[Yosef-de-la-seconde-famille-de-Bani|Yōséf]]（约¯塞夫；*以斯拉记* 10:42）。ʾĂmařyāh（阿˘玛尔雅¯°）排第二十六。有好几位 **kohănīm**（科哈˘尼¯姆）用过这个名字，**nāvīʾ**（纳¯维¯′） [[Tsefanyah|Tsəfanyāh]]（策法恩雅¯°）的一位祖先也叫这个名字（*西番雅书* 1:1）。他却是普通百姓。我们只知道他的家族，和他娶了外族女子的事。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh，Məřāyōth 的儿子]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh，Shəfatyāh 的儿子]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh，ʿĂzařyāh 的儿子]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh，Ḥizqiyyāh 的儿子]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh，Ḥèvřōn 的儿子]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh，作家族首领的 kohén]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh（阿˘玛尔雅¯°），Məřāyōth（默喇¯约¯思）的儿子]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh（阿˘玛尔雅¯°），Shəfatyāh（舍法特雅¯°）的儿子]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh（阿˘玛尔雅¯°），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh（阿˘玛尔雅¯°），Ḥizqiyyāh（希兹季伊雅¯°）的儿子]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh（阿˘玛尔雅¯°），Ḥèvřōn（鹤弗啰¯恩）的儿子]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh（阿˘玛尔雅¯°），作家族首领的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

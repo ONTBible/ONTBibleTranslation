@@ -1,4 +1,4 @@
-# Ḥattūsh，和 ʿÈzřāʾ 一起上去的人
+# Ḥattūsh（海特图¯什），和 ʿÈzřāʾ（爱兹喇¯′）一起上去的人
 
 ## 读音
 
@@ -9,23 +9,23 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *tt*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥattūsh* / חַטּוּשׁ）。我们不知道这个名字是什么意思。
+（*Ḥattūsh* / חַטּוּשׁ）（海特图¯什）。我们不知道这个名字是什么意思。
 
-## Dāwid 的一个后代
+## Dāwid（达¯威德）的一个后代
 
-和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 一起离开 [[Bavel|Bāvèl]] 的首领，头两个是 **kohănīm**。第三个，Ḥattūsh，是 **mèlèkh** [[Dawid|Dāwid]] 家的人（*以斯拉记* 8:2）。王位已经不必提了：这片地听命于 [[Paras|Pāřas]] 的王，Ḥattūsh 和别人一样回来。
+和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一起离开 [[Bavel|Bāvèl]]（巴¯苇勒）的首领，头两个是 **kohănīm**（科哈˘尼¯姆）。第三个，Ḥattūsh（海特图¯什），是 **mèlèkh**（麦列赫） [[Dawid|Dāwid]]（达¯威德）家的人（*以斯拉记* 8:2）。王位已经不必提了：这片地听命于 [[Paras|Pāřas]]（帕¯喇斯）的王，Ḥattūsh（海特图¯什）和别人一样回来。
 
-[[Dawid|Dāwid]] 后代的名单里也有一个 [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]，属于一个叫 [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] 的人的家（*历代志上* 3:22）。而在 *以斯拉记* 里，紧跟在 Ḥattūsh 后面的正是 [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] 这个名字。这也许是同一个人。
+[[Dawid|Dāwid]]（达¯威德）后代的名单里也有一个 [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（海特图¯什），属于一个叫 [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（舍桦恩雅¯°）的人的家（*历代志上* 3:22）。而在 *以斯拉记* 里，紧跟在 Ḥattūsh（海特图¯什）后面的正是 [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]（舍桦恩雅¯°）这个名字。这也许是同一个人。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh，Shəmaʿyāh 的儿子]]
-- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh，Ḥăshavnəyāh 的儿子]]
-- [[Ḥattush-kohen-chef-de-famille|Ḥattūsh，作家族首领的 kohén]]
+- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh（海特图¯什），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh（海特图¯什），Ḥăshavnəyāh（海˘沙弗讷雅¯°）的儿子]]
+- [[Ḥattush-kohen-chef-de-famille|Ḥattūsh（海特图¯什），作家族首领的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

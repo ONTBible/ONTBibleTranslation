@@ -1,4 +1,4 @@
-# Yishshiyyāh、Ḥāřimの一族の人
+# Yishshiyyāh（イィッシッヤー）、Ḥāřim（ʿハーリㇺ）の一族の人
 
 ## 発音
 
@@ -8,21 +8,21 @@
 - *h*：語の終わりでは聞こえません。
 - *shsh*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yishshiyyāh* / יִשִּׁיָּה)は「Yāhは貸すだろう」という意味です。Yāhは**YHWH**の短い形です。
+(*Yishshiyyāh* / יִשִּׁיָּה)（イィッシッヤー）は「Yāhは貸すだろう」という意味です。Yāhは**YHWH**の短い形です。
 
-## Ḥāřimの二番目
+## Ḥāřim（ʿハーリㇺ）の二番目
 
-Yishshiyyāhは、[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]の一族の中で、[[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř]]の次に来ます（*エズラ記* 10:31）。[[Bavel|Bāvèl]]からの最初の帰還のとき、この一族は小さく、320人でした（*エズラ記* 2:32）。それなのに、よその国の女性をめとった人が八人いました。大きな[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]の一族と同じ人数です。はるか前に、同じ名の人が、[[Shaʾul-fils-de-Qish|Shāʾūl]]から逃げていた[[Dawid|Dāwid]]のもとに、[[Tsiqlag|Tsīqəlag]]で加わっていました（*歴代誌上* 12:1-7）。
+Yishshiyyāh（イィッシッヤー）は、[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（ʿハーリㇺ）の一族の中で、[[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）の次に来ます（*エズラ記* 10:31）。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの最初の帰還のとき、この一族は小さく、320人でした（*エズラ記* 2:32）。それなのに、よその国の女性をめとった人が八人いました。大きな[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（パʿハㇲ゚・モーアーヴ）の一族と同じ人数です。はるか前に、同じ名の人が、[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）から逃げていた[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとに、[[Tsiqlag|Tsīqəlag]]（ツィーʿケ˘ラ゚ㇰ゙）で加わっていました（*歴代誌上* 12:1-7）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh、Yizřaḥyāhの息子]]
-- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh、Řəḥavyāhの息子]]
-- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh、ʿUzzīʾélの息子]]
+- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh（イィッシッヤー）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh（イィッシッヤー）、Řəḥavyāh（レ˘ʿハヴヤー）の息子]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh（イィッシッヤー）、ʿUzzīʾél（ʿウッズィーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

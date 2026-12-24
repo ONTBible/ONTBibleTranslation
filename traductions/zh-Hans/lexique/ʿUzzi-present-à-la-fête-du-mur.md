@@ -1,4 +1,4 @@
-# ʿUzzī，出席城墙庆典的人
+# ʿUzzī（伍兹济¯），出席城墙庆典的人
 
 ## 读音
 
@@ -8,24 +8,24 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *zz*：在这个字母上停留片刻；z 是浊音，像英语 zoo 的 z。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿUzzī* / עֻזִּי）与 *ʿoz*（力量）有关。
+（*ʿUzzī* / עֻזִּי）（伍兹济¯）与 *ʿoz*（力量）有关。
 
 ## 在上帝的殿里
 
-庆典以前，**kohănīm** 和 [[Lewi|Ləwiyyim]] 先作了准备。他们使百姓、城门和城墙都洁净了，意思是可以亲近上帝了（*尼希米记* 12:30）。然后大家一起行走。到了终点，在吹号的人之后写了八个人，ʿUzzī 是其中一个（*尼希米记* 12:42）。那时候，有[[ʿUzzi-fils-de-Bani|另一个 ʿUzzī]] 管理城里的 [[Lewi|Ləwiyyim]]（*尼希米记* 11:22）。说的可能就是他。
+庆典以前，**kohănīm**（科哈˘尼¯姆）和 [[Lewi|Ləwiyyim]]（乐威伊易姆）先作了准备。他们使百姓、城门和城墙都洁净了，意思是可以亲近上帝了（*尼希米记* 12:30）。然后大家一起行走。到了终点，在吹号的人之后写了八个人，ʿUzzī（伍兹济¯）是其中一个（*尼希米记* 12:42）。那时候，有[[ʿUzzi-fils-de-Bani|另一个 ʿUzzī（伍兹济¯）]] 管理城里的 [[Lewi|Ləwiyyim]]（乐威伊易姆；*尼希米记* 11:22）。说的可能就是他。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|Yədaʿyāh 家族的 ʿUzzī]]
-- [[ʿUzzi-fils-de-Buqqi|ʿUzzī，Buqqī 的儿子]]
-- [[ʿUzzi-fils-de-Belaʿ|ʿUzzī，Bèlaʿ 的儿子]]
-- [[ʿUzzi-fils-de-Bani|ʿUzzī，Bānī 的儿子]]
-- [[ʿUzzi-fils-de-Mikhri|ʿUzzī，Mikhřī 的儿子]]
-- [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī，Tōlāʿ 的儿子]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|Yədaʿyāh（耶达鄂雅¯°）家族的 ʿUzzī（伍兹济¯）]]
+- [[ʿUzzi-fils-de-Buqqi|ʿUzzī（伍兹济¯），Buqqī（布刻季¯）的儿子]]
+- [[ʿUzzi-fils-de-Belaʿ|ʿUzzī（伍兹济¯），Bèlaʿ（别拉鄂）的儿子]]
+- [[ʿUzzi-fils-de-Bani|ʿUzzī（伍兹济¯），Bānī（巴¯尼¯）的儿子]]
+- [[ʿUzzi-fils-de-Mikhri|ʿUzzī（伍兹济¯），Mikhřī（米赫哩¯）的儿子]]
+- [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī（伍兹济¯），Tōlāʿ（托¯拉¯鄂）的儿子]]
 
 ## 我们从哪里知道
 

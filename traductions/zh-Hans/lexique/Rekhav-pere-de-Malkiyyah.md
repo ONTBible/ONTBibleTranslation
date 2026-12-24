@@ -1,4 +1,4 @@
-# Řékhāv，Malkiyyāh 的父亲
+# Řékhāv（嘞桦¯弗），Malkiyyāh（玛勒基伊雅¯°）的父亲
 
 ## 读音
 
@@ -8,24 +8,24 @@
 - *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Řékhāv* / רֵכָב）的意思也许是“马队”。它出自一个动词，意思是“骑”牲口或“乘”车。
+（*Řékhāv* / רֵכָב）（嘞桦¯弗）的意思也许是“马队”。它出自一个动词，意思是“骑”牲口或“乘”车。
 
 ## 住帐篷的人？
 
-Řékhāv 的儿子 [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]] 重建了粪门（*尼希米记* 3:14）。更早有一个 [[Rekhav-pere-de-Yehonadav|Řékhāv]]，一个有名的家族就用他的名字。他的后代不喝酒，不盖房子，住在帐篷里（*耶利米书* 35:6-10）。如果 [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]] 出自这一家，那他现在就成了盖房子的人，还作了一个区的长官，那个区偏偏叫“葡萄园之家”。是不是这样，文本没有说。
+Řékhāv（嘞桦¯弗）的儿子 [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]]（玛勒基伊雅¯°）重建了粪门（*尼希米记* 3:14）。更早有一个 [[Rekhav-pere-de-Yehonadav|Řékhāv]]（嘞桦¯弗），一个有名的家族就用他的名字。他的后代不喝酒，不盖房子，住在帐篷里（*耶利米书* 35:6-10）。如果 [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]]（玛勒基伊雅¯°）出自这一家，那他现在就成了盖房子的人，还作了一个区的长官，那个区偏偏叫“葡萄园之家”。是不是这样，文本没有说。
 
 ## 另见
 
-儿子：[[Malkiyyah-fils-de-Rekhav|Malkiyyāh]]。
+儿子：[[Malkiyyah-fils-de-Rekhav|Malkiyyāh]]（玛勒基伊雅¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Rekhav-fils-de-Rimmon|Řékhāv，Řimmōn 的儿子]]
-- [[Rekhav-pere-de-Yehonadav|Řékhāv，Yəhōnādāv 的父亲]]
+- [[Rekhav-fils-de-Rimmon|Řékhāv（嘞桦¯弗），Řimmōn（哩姆摩¯恩）的儿子]]
+- [[Rekhav-pere-de-Yehonadav|Řékhāv（嘞桦¯弗），Yəhōnādāv（耶荷¯纳¯达¯弗）的父亲]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ha-ʾĂřammiyyāh、Mākhīřの母
+# ha-ʾĂřammiyyāh（ハ＝ア˘ラㇺミッヤー）、Mākhīř（マーッヒーㇽ）の母
 
 ## 発音
 
@@ -9,21 +9,21 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *mm*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂřammī* / אֲרַמִּי)は「[[ʾAram|ʾĂřām]]の民の人」という意味です。女の場合は[[ʾAram|ʾĂřammiyyāh]]と言います。聖書は、この女自身の名を伝えていません。
+(*ʾĂřammī* / אֲרַמִּי)（ア˘ラㇺミー）は「[[ʾAram|ʾĂřām]]（ア˘ラーㇺ）の民の人」という意味です。女の場合は[[ʾAram|ʾĂřammiyyāh]]（ア˘ラㇺミッヤー）と言います。聖書は、この女自身の名を伝えていません。
 
 ## 部族のもとにいるよその国の女性
 
-[[Menashsheh-fils-de-Yosef|Mənashshèh]]は[[Yosef-fils-de-Yaʿaqov|Yōséf]]の長子です。彼には側女、つまり二番目の位の妻がいます。北の[[ʾAram|ʾĂřām]]から来た女です。
+[[Menashsheh-fils-de-Yosef|Mənashshèh]]（メ˘ナッシェ）は[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）の長子です。彼には側女、つまり二番目の位の妻がいます。北の[[ʾAram|ʾĂřām]]（ア˘ラーㇺ）から来た女です。
 
-彼女は[[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]]を産み、それから「[[Gilʿad-fils-de-Makhir|Gilʿād]]*の父[[Makhir-fils-de-Menashsheh|Mākhīř]]*」を産みます（*歴代誌上* 7:14）。==ですから[[Gilʿad|Gilʿād]]の人々は、名も分からないよその国の女性の子孫なのです。==[[Mosheh|Moshèh]]が、[[Yarden|Yařdén]]の向こう側にあるこの地方を与えるのは、この[[Makhir-fils-de-Menashsheh|Mākhīř]]にです（*民数記* 32:40）。
+彼女は[[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]]（アㇲリーエーㇽ゚）を産み、それから「[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）*の父[[Makhir-fils-de-Menashsheh|Mākhīř]]*（マーッヒーㇽ）」を産みます（*歴代誌上* 7:14）。==ですから[[Gilʿad|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）の人々は、名も分からないよその国の女性の子孫なのです。==[[Mosheh|Moshèh]]（モシェ）が、[[Yarden|Yařdén]]（ヤㇽデーン）の向こう側にあるこの地方を与えるのは、この[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）にです（*民数記* 32:40）。
 
 ## あわせて読む
 
-この人の**ʾīsh**：[[Menashsheh-fils-de-Yosef|Mənashshèh]]。
+この人の**ʾīsh**（イーㇱ）：[[Menashsheh-fils-de-Yosef|Mənashshèh]]（メ˘ナッシェ）。
 
-子ども：[[Makhir-fils-de-Menashsheh|Mākhīř]]、[[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]]。
+子ども：[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）、[[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]]（アㇲリーエーㇽ゚）。
 
 ## どうして分かるのか
 

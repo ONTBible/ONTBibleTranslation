@@ -1,4 +1,4 @@
-# ʾĂvīhūd、Bèlaʿの息子
+# ʾĂvīhūd（ア˘ヴィーフーㇳ゙）、Bèlaʿ（ベラ゚ʿァ）の息子
 
 ## 発音
 
@@ -10,27 +10,27 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *d*：語の終わりでも聞こえます。「ド」のように母音をつけず、*d*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂvīhūd* / אֲבִיהוּד)。この名は「わたしの父は威光だ」という意味です。
+(*ʾĂvīhūd* / אֲבִיהוּד)（ア˘ヴィーフーㇳ゙）。この名は「わたしの父は威光だ」という意味です。
 
-## Binyāminの孫
+## Binyāmin（ビンヤーミン）の孫
 
-[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]は[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]の最初の息子です。ʾĂvīhūdは、一覧の中でその三番目の息子です（*歴代誌上* 8:3）。
+[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）は[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）の最初の息子です。ʾĂvīhūd（ア˘ヴィーフーㇳ゙）は、一覧の中でその三番目の息子です（*歴代誌上* 8:3）。
 
-彼の名は二つの言葉を合わせています。*ʾāv*、父、と*hōd*、威光です。[[ʾAharon|ʾAhăřon]]の息子の一人が、ほとんど同じ名、[[ʾAvihuʾ|ʾĂvīhūʾ]]を持っています（*出エジプト記* 6:23）。耳で聞けば取りちがえそうです。ヘブライ語では、最後の文字が二つを分けています。
+彼の名は二つの言葉を合わせています。*ʾāv*（アーヴ）、父、と*hōd*（ホーㇳ゙）、威光です。[[ʾAharon|ʾAhăřon]]（アハ˘ロン）の息子の一人が、ほとんど同じ名、[[ʾAvihuʾ|ʾĂvīhūʾ]]（ア˘ヴィーフーʾ）を持っています（*出エジプト記* 6:23）。耳で聞けば取りちがえそうです。ヘブライ語では、最後の文字が二つを分けています。
 
 ## あわせて読む
 
-家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]。
+家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]、[[ʿIri|ʿĪřī]]、[[ʾAddar|ʾAddāř]]、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]、[[ʾAḥoaḥ|ʾĂḥōaḥ]]。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（ナʿア˘マーン）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（エツボーン）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（ʿウッズィー）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[ʿIri|ʿĪřī]]（ʿイーリー）、[[ʾAddar|ʾAddāř]]（アッダーㇽ）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（ゲーラーʾ）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（ア˘ヴィーシューァʿ）、[[ʾAḥoaḥ|ʾĂḥōaḥ]]（ア˘ʿホーァʿㇵ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd、Zəřubbāvèlの息子]]
+- [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd（ア˘ヴィーフーㇳ゙）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
 
 ## どうして分かるのか
 

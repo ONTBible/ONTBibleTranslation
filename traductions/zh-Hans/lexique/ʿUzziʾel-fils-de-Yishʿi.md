@@ -1,4 +1,4 @@
-# ʿUzzīʾél，Yishʿī 的儿子
+# ʿUzzīʾél（伍兹济¯埃勒），Yishʿī（易什依¯）的儿子
 
 ## 读音
 
@@ -9,31 +9,31 @@
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 - *zz*：在这个字母上停留片刻；z 是浊音，像英语 zoo 的 z。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿUzzīʾél* / עֻזִּיאֵל）。这个名字的意思是“我的力量是 **ʾÉl**”。**ʾÉl** 是上帝的名字，用的是单数。
+（*ʿUzzīʾél* / עֻזִּיאֵל）（伍兹济¯埃勒）。这个名字的意思是“我的力量是 **ʾÉl**（埃勒）”。**ʾÉl**（埃勒）是上帝的名字，用的是单数。
 
 ## 第四个首领
 
-[[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]] 有四个儿子，ʿUzzīʾél 是最后写到的。有五百个 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] 人出发去 [[Seʿir|Séʿīř]] 打仗，他们兄弟四个“*带头*”（*历代志上* 4:42）。
+[[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]（易什依¯）有四个儿子，ʿUzzīʾél（伍兹济¯埃勒）是最后写到的。有五百个 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）人出发去 [[Seʿir|Séʿīř]]（塞依¯尔）打仗，他们兄弟四个“*带头*”（*历代志上* 4:42）。
 
 四兄弟怎样分担指挥，文本没有说。它只写了他们名字的先后，还有结果：队伍打赢了，就住在那片山地。
 
 ## 另见
 
-家人：父亲 [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]。
+家人：父亲 [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]（易什依¯）。
 
-兄弟：[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]、[[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]] 和 [[Refayah-fils-de-Yishʿi|Řəfāyāh]]。
+兄弟：[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]（珀拉特雅¯°）、[[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]]（讷亚尔雅¯°）和 [[Refayah-fils-de-Yishʿi|Řəfāyāh]]（叻法¯雅¯°）。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél，Yədūthūn 的后代]]
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél，Bèlaʿ 的儿子]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél，Hémān 的儿子]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél，Qəhāth 的儿子]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél，Ḥařhăyāh 的儿子]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél（伍兹济¯埃勒），Yədūthūn（耶杜¯素¯恩）的后代]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél（伍兹济¯埃勒），Bèlaʿ（别拉鄂）的儿子]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél（伍兹济¯埃勒），Hémān（亥玛¯恩）的儿子]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél（伍兹济¯埃勒），Qəhāth（客哈¯思）的儿子]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél（伍兹济¯埃勒），Ḥařhăyāh（海尔哈˘雅¯°）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh、ʾÉhūdの息子
+# ʾĂḥiyyāh（ア˘ʿヒッヤー）、ʾÉhūd（エーフーㇳ゙）の息子
 
 ## 発音
 
@@ -9,34 +9,34 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂḥiyyāh* / אֲחִיָּה)。この名は「*Yāh*の兄弟」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʾĂḥiyyāh* / אֲחִיָּה)（ア˘ʿヒッヤー）。この名は「*Yāh*の兄弟」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 町を移る家族
 
-*歴代誌上* 8章は、[[Binyamin|Binyāmin]]の部族の家族の一覧を作っています。[[ʾEḥud|ʾÉḥūd]]の家族は[[Gevaʿ|Gèvaʿ]]に住んでいます。その後、そこを離れなければなりません。[[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]]に移されるのですが、誰がそうさせるのか、本文は語っていません（*歴代誌上* 8:6）。
+*歴代誌上* 8章は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の家族の一覧を作っています。[[ʾEḥud|ʾÉḥūd]]（エーʿフーㇳ゙）の家族は[[Gevaʿ|Gèvaʿ]]（ゲヴァʿァ）に住んでいます。その後、そこを離れなければなりません。[[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]]（マーナーʿハㇲ゚）に移されるのですが、誰がそうさせるのか、本文は語っていません（*歴代誌上* 8:6）。
 
-ʾĂḥiyyāhの名は、そのすぐ後に、[[Naʿaman-fils-d-ʾEhud|Naʿămān]]と[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]のあいだに挙がります（*歴代誌上* 8:7）。彼について、本文はほかに何も言いません。
+ʾĂḥiyyāh（ア˘ʿヒッヤー）の名は、そのすぐ後に、[[Naʿaman-fils-d-ʾEhud|Naʿămān]]（ナʿア˘マーン）と[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（ゲーラーʾ）のあいだに挙がります（*歴代誌上* 8:7）。彼について、本文はほかに何も言いません。
 
 ## あわせて読む
 
-家：[[ʾEḥud|ʾÉḥūd]]、父かもしれません。
+家：[[ʾEḥud|ʾÉḥūd]]（エーʿフーㇳ゙）、父かもしれません。
 
-兄弟：[[Naʿaman-fils-d-ʾEhud|Naʿămān]]、[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]、[[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]]、[[ʾAḥiḥud|ʾĂḥīḥud]]。
+兄弟：[[Naʿaman-fils-d-ʾEhud|Naʿămān]]（ナʿア˘マーン）、[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（ゲーラーʾ）、[[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]]（ʿウッザーʾ）、[[ʾAḥiḥud|ʾĂḥīḥud]]（ア˘ʿヒーʿフㇳ゙）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʾAḥiyyah|ShilohのʾĂḥiyyāh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh、Nəḥèmyāhの時代の民の長]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh、ʾĂḥitūvの息子]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh、Yəřaḥməʾélの息子]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh、宝物の番人]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh、Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh、Baʿshāʾの父]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh、Shəlomohの書記]]
+- [[ʾAḥiyyah|Shiloh（シロ゚）のʾĂḥiyyāh（ア˘ʿヒッヤー）]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh（ア˘ʿヒッヤー）、ʾĂḥitūv（ア˘ʿヒトゥーヴ）の息子]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Yəřaḥməʾél（イェ˘ラʿㇵメ˘エーㇽ゚）の息子]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh（ア˘ʿヒッヤー）、宝物の番人]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Pəlonī（ペ˘ロ゚ニー）]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Baʿshāʾ（バʿァシャーʾ）の父]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Shəlomoh（シェ˘ロ゚モ）の書記]]
 
 ## どうして分かるのか
 

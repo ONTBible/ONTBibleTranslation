@@ -1,4 +1,4 @@
-# Pəʿulləthay
+# Pəʿulləthay（珀伍勒乐撒伊）
 
 ## 读音
 
@@ -10,19 +10,19 @@
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 - *ll*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Pəʿulləthay* / פְּעֻלְּתַי）来自一个希伯来文的词，意思是“劳作”。
+（*Pəʿulləthay* / פְּעֻלְּתַי）（珀伍勒乐撒伊）来自一个希伯来文的词，意思是“劳作”。
 
 ## 第八个，以及原因
 
-说到 Pəʿulləthay，[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] 的儿子的名单就结束了。文本正是在这里停下来，解释这一家为什么这样兴旺：“*因为 **ʾĔlohīm** 祝福了他*”（*历代志上* 26:5）。读到这里就会想起，**YHWH** 神圣的约柜曾在这个人家里停放了三个月（*撒母耳记下* 6:11）。Pəʿulləthay 是八个里最小的。圣经里没有别人叫他这个名字。
+说到 Pəʿulləthay（珀伍勒乐撒伊），[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）的儿子的名单就结束了。文本正是在这里停下来，解释这一家为什么这样兴旺：“*因为 **ʾĔlohīm**（艾˘罗熙¯姆）祝福了他*”（*历代志上* 26:5）。读到这里就会想起，**YHWH** 神圣的约柜曾在这个人家里停放了三个月（*撒母耳记下* 6:11）。Pəʿulləthay（珀伍勒乐撒伊）是八个里最小的。圣经里没有别人叫他这个名字。
 
 ## 另见
 
-家人：父亲 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]。
+家人：父亲 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）。
 
-兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]、[[Sakhar|Sākhāř]]、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] 和 [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]。
+兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（耶荷¯扎¯瓦¯德）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（约¯阿¯合）、[[Sakhar|Sākhāř]]（萨¯桦¯尔）、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]（讷撒恩埃勒）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（易斯萨¯桦¯尔）和 [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]（亚姆米¯埃勒）。
 
 ## 我们从哪里知道
 

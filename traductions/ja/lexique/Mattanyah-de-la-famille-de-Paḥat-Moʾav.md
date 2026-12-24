@@ -1,4 +1,4 @@
-# Mattanyāh、Paḥath Mōʾāvの一族の人
+# Mattanyāh（マッタンヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人
 
 ## 発音
 
@@ -8,25 +8,25 @@
 - *h*：語の終わりでは聞こえません。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mattanyāh* / מַתַּנְיָה)は「Yāhの贈り物」という意味です。Yāhは**YHWH**の短い形です。
+(*Mattanyāh* / מַתַּנְיָה)（マッタンヤー）は「Yāhの贈り物」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 最後の王の、最初の名
 
-[[Yehudah|Yəhūdāh]]の最後の**mèlèkh**、最後の王は、はじめMattanyāhという名でした。[[Bavel|Bāvèl]]の王が彼を王座につけ、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]という別の名を与えました（*列王記下* 24:17）。[[Bavel|Bāvèl]]からの帰還の後も、この名はよく使われています。このMattanyāhは、よその国の女性と結婚した[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]の八人の男の五番目です（*エズラ記* 10:30）。
+[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の最後の**mèlèkh**（メレ゚ッㇸ）、最後の王は、はじめMattanyāh（マッタンヤー）という名でした。[[Bavel|Bāvèl]]（バーヴェㇽ゚）の王が彼を王座につけ、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）という別の名を与えました（*列王記下* 24:17）。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後も、この名はよく使われています。このMattanyāh（マッタンヤー）は、よその国の女性と結婚した[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（パʿハㇲ゚・モーアーヴ）の八人の男の五番目です（*エズラ記* 10:30）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Mattanyah-de-la-famille-de-Zattuʾ|Mattanyāh、Zattūʾの一族の人]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh、ʿÉlāmの一族の人]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh、Bānīの第二の一族の人]]
-- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh、ʿUzzīの曾祖父]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh、Ḥānānの祖父]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh、Yəʿīʾélの父]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh、賛美を歌い始める人]]
+- [[Mattanyah-de-la-famille-de-Zattuʾ|Mattanyāh（マッタンヤー）、Zattūʾ（ザットゥーʾ）の一族の人]]
+- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh（マッタンヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh（マッタンヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh（マッタンヤー）、ʿUzzī（ʿウッズィー）の曾祖父]]
+- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh（マッタンヤー）、Ḥānān（ʿハーナーン）の祖父]]
+- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh（マッタンヤー）、Yəʿīʾél（イェ˘ʿイーエーㇽ゚）の父]]
+- [[Mattanyah-qui-entonne-la-louange|Mattanyāh（マッタンヤー）、賛美を歌い始める人]]
 
 ## どうして分かるのか
 

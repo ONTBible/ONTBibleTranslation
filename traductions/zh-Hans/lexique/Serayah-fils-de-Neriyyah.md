@@ -1,4 +1,4 @@
-# Səřāyāh，Néřiyyāh 的儿子
+# Səřāyāh（瑟喇¯雅¯°），Néřiyyāh（内哩伊雅¯°）的儿子
 
 ## 读音
 
@@ -8,32 +8,32 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Səřāyāh* / שְׂרָיָה）。这个名字的意思是“Yāh 坚持到底”。*Yāh* 是 **YHWH** 的简短形式。[[Barukh|Bāřūkh]] 是他的兄弟，就是把 [[Yirmeyahu|Yiřməyāhū]] 口述的话写下来的那个人。
+（*Səřāyāh* / שְׂרָיָה）（瑟喇¯雅¯°）。这个名字的意思是“Yāh 坚持到底”。*Yāh* 是 **YHWH** 的简短形式。[[Barukh|Bāřūkh]]（巴¯噜¯赫）是他的兄弟，就是把 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）口述的话写下来的那个人。
 
-## 沉入 Pəřāth 河的石头
+## 沉入 Pəřāth（珀喇¯思）河的石头
 
-Səřāyāh 是管歇脚处的 **sař**：路上一站一站的安排由他负责。[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] 作王第四年，他陪同 [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] 去 [[Bavel|Bāvèl]]（*耶利米书* 51:59）。
+Səřāyāh（瑟喇¯雅¯°）是管歇脚处的 **sař**（萨尔）：路上一站一站的安排由他负责。[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）作王第四年，他陪同 [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）去 [[Bavel|Bāvèl]]（巴¯苇勒；*耶利米书* 51:59）。
 
-[[Yirmeyahu|Yiřməyāhū]] 交给他一卷书，上面写着将要临到 [[Bavel|Bāvèl]] 的一切灾祸。Səřāyāh 到了那里，要把它读出来，绑上一块石头，扔到 [[Prat|Pəřāth]] 河中间，然后说：“[[Bavel|Bāvèl]] *也要这样沉下去，再也起不来*”（*耶利米书* 51:64）。故事讲到这个命令就停了，没有讲 Səřāyāh 是怎样照办的。
+[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）交给他一卷书，上面写着将要临到 [[Bavel|Bāvèl]]（巴¯苇勒）的一切灾祸。Səřāyāh（瑟喇¯雅¯°）到了那里，要把它读出来，绑上一块石头，扔到 [[Prat|Pəřāth]]（珀喇¯思）河中间，然后说：“[[Bavel|Bāvèl]]（巴¯苇勒）*也要这样沉下去，再也起不来*”（*耶利米书* 51:64）。故事讲到这个命令就停了，没有讲 Səřāyāh（瑟喇¯雅¯°）是怎样照办的。
 
 ## 另见
 
-家人：父亲 [[Neriyyahu|Néřiyyāh]]。
+家人：父亲 [[Neriyyahu|Néřiyyāh]]（内哩伊雅¯°）。
 
-兄弟：[[Barukh|Bāřūkh]]。
+兄弟：[[Barukh|Bāřūkh]]（巴¯噜¯赫）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh，ʿĂzařyāh 的儿子]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh，Qənaz 的儿子]]
-- [[Serayah-fils-de-Tanḥumet|Səřāyāh，Tanḥumèth 的儿子]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh，ʿĂsīʾél 的儿子]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh，Dāwid 的书记]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh，和 Zəřubbāvèl 一起回来的人]]
+- [[Serayah-fils-d-ʿAzaryah|Səřāyāh（瑟喇¯雅¯°），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子]]
+- [[Serayah-fils-de-Qenaz|Səřāyāh（瑟喇¯雅¯°），Qənaz（客纳兹）的儿子]]
+- [[Serayah-fils-de-Tanḥumet|Səřāyāh（瑟喇¯雅¯°），Tanḥumèth（塔恩户麦思）的儿子]]
+- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh（瑟喇¯雅¯°），ʿĂsīʾél（亚˘西¯埃勒）的儿子]]
+- [[Serayah-le-secretaire-de-Dawid|Səřāyāh（瑟喇¯雅¯°），Dāwid（达¯威德）的书记]]
+- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh（瑟喇¯雅¯°），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Pařʿosh，Pədāyāh 的父亲
+# Pařʿosh（帕尔俄什），Pədāyāh（珀达¯雅¯°）的父亲
 
 ## 读音
 
@@ -8,25 +8,25 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Pařʿosh* / פַּרְעֹשׁ）的意思是“跳蚤”，那种会跳的小虫子。
+（*Pařʿosh* / פַּרְעֹשׁ）（帕尔俄什）的意思是“跳蚤”，那种会跳的小虫子。
 
 ## 小小的虫子，大大的家族
 
-[[Pedayah-fils-de-Parʿosh|Pədāyāh]] 是修城墙的人之一，他是“*Pařʿosh 的儿子*”（*尼希米记* 3:25）。这也许是他的父亲。也许是他家族的祖先：在从 [[Bavel|Bāvèl]] 回来的人的名单上，[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh 的子孙]]排第一，有两千一百七十二人（*以斯拉记* 2:3）。这样看来，最小的虫子的名字，竟属于最大的家族之一。
+[[Pedayah-fils-de-Parʿosh|Pədāyāh]]（珀达¯雅¯°）是修城墙的人之一，他是“*Pařʿosh（帕尔俄什）的儿子*”（*尼希米记* 3:25）。这也许是他的父亲。也许是他家族的祖先：在从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的人的名单上，[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh（帕尔俄什）的子孙]]排第一，有两千一百七十二人（*以斯拉记* 2:3）。这样看来，最小的虫子的名字，竟属于最大的家族之一。
 
 ## 另见
 
-儿子：[[Pedayah-fils-de-Parʿosh|Pədāyāh]]。
+儿子：[[Pedayah-fils-de-Parʿosh|Pədāyāh]]（珀达¯雅¯°）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh，第一批回归者中一个家族的祖先]]
-- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh，Zəkhařyāh 的祖先]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh，Nəḥèmyāh 时期的百姓首领]]
+- [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh（帕尔俄什），第一批回归者中一个家族的祖先]]
+- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh（帕尔俄什），Zəkhařyāh（泽桦尔雅¯°）的祖先]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh（帕尔俄什），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʿAmmīhūd、Shəmūʾélの父
+# ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Shəmūʾél（シェ˘ムーエーㇽ゚）の父
 
 ## 発音
 
@@ -10,28 +10,28 @@
 - *d*：語の終わりでも聞こえます。「ド」のように母音をつけず、*d*だけで止めます。
 - *mm*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿAmmīhūd* / עַמִּיהוּד)。この名は「わたしの身内は威光である」という意味です。
+(*ʿAmmīhūd* / עַמִּיהוּד)（ʿアㇺミーフーㇳ゙）。この名は「わたしの身内は威光である」という意味です。
 
 ## 選ばれた人の父
 
-[[Yisraʾel|Yisřāʾél]]は、これから[[Kenaʿan|Kənaʿan]]に入ります。地を分けるための人が、部族ごとに一人ずつ必要です。その一覧を、**YHWH**がみずから[[Mosheh|Moshèh]]に示します。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]からは「*ʿAmmīhūdの子[[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]*」です（*民数記* 34:20）。
+[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）は、これから[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）に入ります。地を分けるための人が、部族ごとに一人ずつ必要です。その一覧を、**YHWH**がみずから[[Mosheh|Moshèh]]（モシェ）に示します。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）からは「*ʿAmmīhūd（ʿアㇺミーフーㇳ゙）の子[[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]*（シェ˘ムーエーㇽ゚）」です（*民数記* 34:20）。
 
-ʿAmmīhūdは、この節でしか知られていません。八節先では、別の[[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]]が、[[Naftali|Naftālī]]のために選ばれた長の父です。名のほかに、二人を結びつけるものはありません。
+ʿAmmīhūd（ʿアㇺミーフーㇳ゙）は、この節でしか知られていません。八節先では、別の[[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]]（ʿアㇺミーフーㇳ゙）が、[[Naftali|Naftālī]]（ナㇷターリ゚ー）のために選ばれた長の父です。名のほかに、二人を結びつけるものはありません。
 
 ## あわせて読む
 
-息子：[[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]。
+息子：[[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]（シェ˘ムーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd、Laʿdānの息子]]
-- [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd、ʿOmřīの息子]]
-- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd、Pədahʾélの父]]
-- [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd、Talmayの父]]
+- [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Laʿdān（ラ゚ʿァダーン）の息子]]
+- [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、ʿOmřī（ʿオㇺリー）の息子]]
+- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Pədahʾél（ペ˘ダㇵエーㇽ゚）の父]]
+- [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Talmay（タㇽ゚マィ）の父]]
 
 ## どうして分かるのか
 

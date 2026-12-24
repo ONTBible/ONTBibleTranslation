@@ -1,4 +1,4 @@
-# Shōvāv、Kālévの息子
+# Shōvāv（ショーヴァーヴ）、Kālév（カーレ゚ーヴ）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *sh*：「シャ」の最初の音です。
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shōvāv* / שׁוֹבָב)。同じ語が「反抗する者」、背を向ける人、という意味を持ちます。どうして子どもがこの名をもらったのかは、分かっていません。
+(*Shōvāv* / שׁוֹבָב)（ショーヴァーヴ）。同じ語が「反抗する者」、背を向ける人、という意味を持ちます。どうして子どもがこの名をもらったのかは、分かっていません。
 
 ## 二人の兄弟の間に
 
-[[Kalev-fils-de-Ḥetsron|Kālév]]の子どもたちの一覧で、Shōvāvは[[Yesher|Yéshèř]]と[[ʾArdon|ʾAřdōn]]の間に来ます（*歴代誌上* 2:18）。彼のことが語られるのは、このときだけです。
+[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）の子どもたちの一覧で、Shōvāv（ショーヴァーヴ）は[[Yesher|Yéshèř]]（イェーシェㇽ）と[[ʾArdon|ʾAřdōn]]（アㇽドーン）の間に来ます（*歴代誌上* 2:18）。彼のことが語られるのは、このときだけです。
 
-この名は、[[Yehudah|Yəhūdāh]]の一族から消えはしませんでした。何代も後、[[Dawid|Dāwid]]は、[[Yerushalayim|Yəřūshālayim]]で生まれた息子の一人をこう呼びます。[[Shelomoh|Shəlomoh]]の兄弟の[[Shovav-fils-de-Dawid|Shōvāv]]です（*サムエル記下* 5:14）。
+この名は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の一族から消えはしませんでした。何代も後、[[Dawid|Dāwid]]（ダーウィㇳ゙）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で生まれた息子の一人をこう呼びます。[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）の兄弟の[[Shovav-fils-de-Dawid|Shōvāv]]（ショーヴァーヴ）です（*サムエル記下* 5:14）。
 
 ## あわせて読む
 
-両親：父[[Kalev-fils-de-Ḥetsron|Kālév]]、母[[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]。
+両親：父[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）、母[[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]（ʿア˘ズーヴァー）。
 
-兄弟姉妹：[[Ḥur-de-Yehudah|Ḥūř]]、[[Yesher|Yéshèř]]、[[ʾArdon|ʾAřdōn]]、[[Meshaʿ-fils-de-Kalev|Méshāʿ]]、[[Ḥaran-fils-de-Kalev|Ḥāřān]]、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]]、[[Gazez-fils-de-Kalev|Gāzéz]]、[[Shever|Shèvèř]]、[[Tirḥanah|Tiřḥănāh]]、ほか。
+兄弟姉妹：[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）、[[Yesher|Yéshèř]]（イェーシェㇽ）、[[ʾArdon|ʾAřdōn]]（アㇽドーン）、[[Meshaʿ-fils-de-Kalev|Méshāʿ]]（メーシャーʿァ）、[[Ḥaran-fils-de-Kalev|Ḥāřān]]（ʿハーラーン）、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]]（モーツァーʾ）、[[Gazez-fils-de-Kalev|Gāzéz]]（ガーゼーㇲ゙）、[[Shever|Shèvèř]]（シェヴェㇽ）、[[Tirḥanah|Tiřḥănāh]]（ティㇽʿハ˘ナー）、ほか。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Shovav-fils-de-Dawid|Shōvāv、Dāwidの息子]]
+- [[Shovav-fils-de-Dawid|Shōvāv（ショーヴァーヴ）、Dāwid（ダーウィㇳ゙）の息子]]
 
 ## どうして分かるのか
 

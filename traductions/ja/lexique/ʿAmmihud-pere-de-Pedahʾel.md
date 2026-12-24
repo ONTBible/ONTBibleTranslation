@@ -1,4 +1,4 @@
-# ʿAmmīhūd、Pədahʾélの父
+# ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Pədahʾél（ペ˘ダㇵエーㇽ゚）の父
 
 ## 発音
 
@@ -10,28 +10,28 @@
 - *d*：語の終わりでも聞こえます。「ド」のように母音をつけず、*d*だけで止めます。
 - *mm*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿAmmīhūd* / עַמִּיהוּד)。この名は「わたしの身内は威光である」という意味です。
+(*ʿAmmīhūd* / עַמִּיהוּד)（ʿアㇺミーフーㇳ゙）。この名は「わたしの身内は威光である」という意味です。
 
 ## 一覧の最後の父
 
-[[Kenaʿan|Kənaʿan]]を分ける人々の一覧は、[[Naftali|Naftālī]]の部族で終わります。「*一人の長、ʿAmmīhūdの子[[Pedahʾel|Pədahʾél]]*」（*民数記* 34:28）。
+[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）を分ける人々の一覧は、[[Naftali|Naftālī]]（ナㇷターリ゚ー）の部族で終わります。「*一人の長、ʿAmmīhūd（ʿアㇺミーフーㇳ゙）の子[[Pedahʾel|Pədahʾél]]*（ペ˘ダㇵエーㇽ゚）」（*民数記* 34:28）。
 
-同じ名は、もっと前に、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]の部族のところですでに出てきました。そちらの[[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]]は、[[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]の父です。三人目は[[ʾEfrayim|ʾÈfřayim]]の人で、[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]の父[[Nun|Nūn]]の祖父です。つまりこの名は、この時代にはよくある名でした。
+同じ名は、もっと前に、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族のところですでに出てきました。そちらの[[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]]（ʿアㇺミーフーㇳ゙）は、[[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]（シェ˘ムーエーㇽ゚）の父です。三人目は[[ʾEfrayim|ʾÈfřayim]]（エㇷライィㇺ）の人で、[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（イェ˘ホーシュァʿ）の父[[Nun|Nūn]]（ヌーン）の祖父です。つまりこの名は、この時代にはよくある名でした。
 
 ## あわせて読む
 
-息子：[[Pedahʾel|Pədahʾél]]。
+息子：[[Pedahʾel|Pədahʾél]]（ペ˘ダㇵエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd、Laʿdānの息子]]
-- [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd、ʿOmřīの息子]]
-- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd、Shəmūʾélの父]]
-- [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd、Talmayの父]]
+- [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Laʿdān（ラ゚ʿァダーン）の息子]]
+- [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、ʿOmřī（ʿオㇺリー）の息子]]
+- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Shəmūʾél（シェ˘ムーエーㇽ゚）の父]]
+- [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Talmay（タㇽ゚マィ）の父]]
 
 ## どうして分かるのか
 

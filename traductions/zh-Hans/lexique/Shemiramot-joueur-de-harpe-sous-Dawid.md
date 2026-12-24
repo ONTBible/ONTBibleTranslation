@@ -1,4 +1,4 @@
-# Shəmīřāmōth，Dāwid 时期的竖琴手
+# Shəmīřāmōth（舍米¯喇¯摩¯思），Dāwid（达¯威德）时期的竖琴手
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shəmīřāmōth* / שְׁמִירָמוֹת）：我们不知道这个名字是什么意思。
+（*Shəmīřāmōth* / שְׁמִירָמוֹת）（舍米¯喇¯摩¯思）：我们不知道这个名字是什么意思。
 
 ## 第三架竖琴
 
-[[Dawid|Dāwid]] 叫人为那个大日子挑选 [[Lewi|Ləwiyyim]]，Shəmīřāmōth 是其中之一。**YHWH** 的约柜就要进入 [[Yerushalayim|Yəřūshālayim]]。三位师傅敲响铜钹。Shəmīřāmōth 在他们后面弹竖琴，是八个人里的第三个（*历代志上* 15:20）。
+[[Dawid|Dāwid]]（达¯威德）叫人为那个大日子挑选 [[Lewi|Ləwiyyim]]（乐威伊易姆），Shəmīřāmōth（舍米¯喇¯摩¯思）是其中之一。**YHWH** 的约柜就要进入 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。三位师傅敲响铜钹。Shəmīřāmōth（舍米¯喇¯摩¯思）在他们后面弹竖琴，是八个人里的第三个（*历代志上* 15:20）。
 
-[[Dawid|Dāwid]] 当着众人跳舞。他的 **ʾishshāh** [[Mikhal|Mīkhal]] 在一扇窗前看着他，心里轻看他（*历代志上* 15:29）。
+[[Dawid|Dāwid]]（达¯威德）当着众人跳舞。他的 **ʾishshāh**（以什沙¯°） [[Mikhal|Mīkhal]]（米¯桦勒）在一扇窗前看着他，心里轻看他（*历代志上* 15:29）。
 
 ## 他留下来了
 
-庆典过后，不是所有乐手都留用。Shəmīřāmōth 留下来了。从此他在约柜的帐幕前弹奏，在 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] 的班子里（*历代志上* 16:5）。三份名单里，跟在他后面的都是同一个人，[[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél]]。
+庆典过后，不是所有乐手都留用。Shəmīřāmōth（舍米¯喇¯摩¯思）留下来了。从此他在约柜的帐幕前弹奏，在 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的班子里（*历代志上* 16:5）。三份名单里，跟在他后面的都是同一个人，[[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél]]（耶希¯埃勒）。
 
-一百多年以后，[[Shemiramot-Lewi-envoye-par-Yehoshafat|另一个 Léwī 族的人]]，名字相同，走遍 [[Yehudah|Yəhūdāh]] 各城去教导百姓（*历代志下* 17:8）。
+一百多年以后，[[Shemiramot-Lewi-envoye-par-Yehoshafat|另一个 Léwī（莱威¯）族的人]]，名字相同，走遍 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）各城去教导百姓（*历代志下* 17:8）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Shemiramot-Lewi-envoye-par-Yehoshafat|Shəmīřāmōth，Yəhōshāfāt 所差的 Léwī]]
+- [[Shemiramot-Lewi-envoye-par-Yehoshafat|Shəmīřāmōth（舍米¯喇¯摩¯思），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的 Léwī（莱威¯）]]
 
 ## 我们从哪里知道
 

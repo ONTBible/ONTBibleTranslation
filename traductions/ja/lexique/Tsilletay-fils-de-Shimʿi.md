@@ -1,4 +1,4 @@
-# Tsilləthay、Shimʿīの息子
+# Tsilləthay（ツィッレ゚˘サ゚ィ）、Shimʿī（シㇺʿイー）の息子
 
 ## 発音
 
@@ -9,27 +9,27 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *ll*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Tsilləthay* / צִלְּתַי)。この名は*tsél*、「影」から来ています。日ざしの強い国では、影は守ってくれるものです。
+(*Tsilləthay* / צִלְּתַי)（ツィッレ゚˘サ゚ィ）。この名は*tsél*、「影」から来ています。日ざしの強い国では、影は守ってくれるものです。
 
 ## 九人兄弟の五番目
 
-Tsilləthayは、[[Binyamin|Binyāmin]]の部族の[[Shimʿi-pere-de-Yaqim|Shimʿī]]の息子です（*歴代誌上* 8:20）。その家族は、[[Yerushalayim|Yəřūshālayim]]に住む家族の一つです（*歴代誌上* 8:28）。
+Tsilləthay（ツィッレ゚˘サ゚ィ）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）の息子です（*歴代誌上* 8:20）。その家族は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む家族の一つです（*歴代誌上* 8:28）。
 
-[[Tsilletay-chef-de-mille-de-Menashsheh|もう一人のTsilləthay]]は、[[Menashsheh|Mənashshèh]]の部族の人で、千人の長です。[[Dawid|Dāwid]]が[[Tsiqlag|Tsīqəlag]]へ戻るとき、仲間を離れて彼に加わります（*歴代誌上* 12:21 (12:20)）。
+[[Tsilletay-chef-de-mille-de-Menashsheh|もう一人のTsilləthay（ツィッレ゚˘サ゚ィ）]]は、[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）の部族の人で、千人の長です。[[Dawid|Dāwid]]（ダーウィㇳ゙）が[[Tsiqlag|Tsīqəlag]]（ツィーʿケ˘ラ゚ㇰ゙）へ戻るとき、仲間を離れて彼に加わります（*歴代誌上* 12:21 (12:20)）。
 
 ## あわせて読む
 
-家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]。
+家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]、[[Zikhri-fils-de-Shimʿi|Zikhřī]]、[[Zavdi-fils-de-Shimʿi|Zavdī]]、[[ʾEliʿenay|ʾĔlīʿénay]]、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]、[[Beraʾyah|Bəřāʾyāh]]、[[Shimrat|Shimřāth]]。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（ヤーʿキーㇺ）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（ズィッㇶリー）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（ザヴディー）、[[ʾEliʿenay|ʾĔlīʿénay]]（エ˘リ゚ーʿエーナィ）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（ʿア˘ダーヤー）、[[Beraʾyah|Bəřāʾyāh]]（ベ˘ラーʾヤー）、[[Shimrat|Shimřāth]]（シㇺラーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Tsilletay-chef-de-mille-de-Menashsheh|Tsilləthay、Mənashshèhの千人の長]]
+- [[Tsilletay-chef-de-mille-de-Menashsheh|Tsilləthay（ツィッレ゚˘サ゚ィ）、Mənashshèh（メ˘ナッシェ）の千人の長]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Nəvūshazbān
+# Nəvūshazbān（讷武¯沙兹巴¯恩）
 
 ## 读音
 
@@ -10,15 +10,15 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Nəvūshazbān* / נְבוּשַׁזְבָּן）是一个 [[Bavel|Bāvèl]] 的名字。它的意思是“[[Nevo-dieu-de-Bavel|Nəvō]] 解救我”。[[Nevo-dieu-de-Bavel|Nəvō]] 是文士的神。
+（*Nəvūshazbān* / נְבוּשַׁזְבָּן）（讷武¯沙兹巴¯恩）是一个 [[Bavel|Bāvèl]]（巴¯苇勒）的名字。它的意思是“[[Nevo-dieu-de-Bavel|Nəvō]]（讷沃¯）解救我”。[[Nevo-dieu-de-Bavel|Nəvō]]（讷沃¯）是文士的神。
 
 ## 他解救了一个囚犯
 
-Nəvūshazbān 是 *řav-sāřīs*，王宫亲信的首领。[[Yerushalayim|Yəřūshālayim]] 正在燃烧，俘虏正被一一分拣。他和 [[Nevuzarʾadan|Nəvūzařʾădān]] 还有别的首领一起，派人到护卫院里去接 [[Yirmeyahu|Yiřməyāhū]]（*耶利米书* 39:13-14）。
+Nəvūshazbān（讷武¯沙兹巴¯恩）是 *řav-sāřīs*，王宫亲信的首领。[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）正在燃烧，俘虏正被一一分拣。他和 [[Nevuzarʾadan|Nəvūzařʾădān]]（讷武¯扎尔阿˘达¯恩）还有别的首领一起，派人到护卫院里去接 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯；*耶利米书* 39:13-14）。
 
-他们把他交给 [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]，好让他回家去。[[Yirmeyahu|Yiřməyāhū]] 是被自己人关起来的，放他出来的却是征服者。
+他们把他交给 [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（葛达勒雅¯胡¯），好让他回家去。[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）是被自己人关起来的，放他出来的却是征服者。
 
 ## 我们从哪里知道
 

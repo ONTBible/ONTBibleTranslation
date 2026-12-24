@@ -1,4 +1,4 @@
-# Mattān、Shəfatyāhの父
+# Mattān（マッターン）、Shəfatyāh（シェ˘ファㇳヤー）の父
 
 ## 発音
 
@@ -7,26 +7,26 @@
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mattān* / מַתָּן)は「贈り物」という意味です。
+(*Mattān* / מַתָּן)（マッターン）は「贈り物」という意味です。
 
 ## 四人の父の一人
 
-四人の男が、[[Yirmeyahu|Yiřməyāhū]]を死なせるように求めます。四人とも、父の名といっしょに挙げられています。一人目は、「*Mattānの子*」[[Shefatyah-fils-de-Mattan|Shəfatyāh]]です（*エレミヤ書* 38:1）。父については、ほかに何も分かっていません。
+四人の男が、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）を死なせるように求めます。四人とも、父の名といっしょに挙げられています。一人目は、「*Mattān（マッターン）の子*」[[Shefatyah-fils-de-Mattan|Shəfatyāh]]（シェ˘ファㇳヤー）です（*エレミヤ書* 38:1）。父については、ほかに何も分かっていません。
 
-ずっと前に、別の[[Mattan-kohen-du-Baʿal|Mattān]]が、[[Yerushalayim|Yəřūshālayim]]で[[Baʿal]]の**kohén**をしていました。その人は、自分の祭壇の前で殺されました（*列王記下* 11:18）。
+ずっと前に、別の[[Mattan-kohen-du-Baʿal|Mattān]]（マッターン）が、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で[[Baʿal]]（バʿアㇽ゚）の**kohén**（コヘーン）をしていました。その人は、自分の祭壇の前で殺されました（*列王記下* 11:18）。
 
 ## あわせて読む
 
-息子：[[Shefatyah-fils-de-Mattan|Shəfatyāh]]。
+息子：[[Shefatyah-fils-de-Mattan|Shəfatyāh]]（シェ˘ファㇳヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Mattan-fils-d-ʾElʿazar|Mattān、ʾÈlʿāzāřの息子]]
-- [[Mattan-kohen-du-Baʿal|Mattān、Baʿalのkohén]]
+- [[Mattan-fils-d-ʾElʿazar|Mattān（マッターン）、ʾÈlʿāzāř（エㇽ゚ʿアーザーㇽ）の息子]]
+- [[Mattan-kohen-du-Baʿal|Mattān（マッターン）、Baʿal（バʿアㇽ゚）のkohén（コヘーン）]]
 
 ## どうして分かるのか
 

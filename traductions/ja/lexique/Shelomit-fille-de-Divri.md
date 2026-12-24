@@ -1,4 +1,4 @@
-# Shəlomīth、Divřīの娘
+# Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Divřī（ディヴリー）の娘
 
 ## 発音
 
@@ -8,28 +8,28 @@
 - *she*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəlomīth* / שְׁלֹמִית)。この名は、何も欠けていない人のあり方、**shālōm**とつながっています。男もこの名を持っています。
+(*Shəlomīth* / שְׁלֹמִית)（シェ˘ロ゚ミーㇲ゚）。この名は、何も欠けていない人のあり方、**shālōm**（シャーロ゚ーㇺ）とつながっています。男もこの名を持っています。
 
 ## この書でただ一人、名のある女
 
-Shəlomīthは、[[Dan|Dān]]族の人です。[[Mitsrayim|Mitsřayim]]の男との間に、息子が一人いました。ある日、宿営の中で、この息子が[[Yisraʾel|Yisřāʾél]]の男と争います。彼は**YHWH**の**shém**を口にして、呪います（*レビ記* 24:11）。
+Shəlomīth（シェ˘ロ゚ミーㇲ゚）は、[[Dan|Dān]]（ダーン）族の人です。[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の男との間に、息子が一人いました。ある日、宿営の中で、この息子が[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の男と争います。彼は**YHWH**の**shém**（シェーㇺ）を口にして、呪います（*レビ記* 24:11）。
 
 **YHWH**がどう決めるかが分かるまで、彼は閉じ込められます。それから宿営の外へ連れて行かれ、民が石を投げて彼を殺します（*レビ記* 24:23）。物語は息子の名を伏せ、母の名を挙げています。彼女がその後どうなったのかは、語っていません。
 
 ## あわせて読む
 
-家：父[[Divri|Divřī]]。
+家：父[[Divri|Divřī]]（ディヴリー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth、Řəḥavʿāmの子]]
-- [[Shelomit-fille-de-Zerubbavel|Shəlomīth、Zəřubbāvèlの娘]]
-- [[Shelomit-fils-de-Yitshar|Shəlomīth、Yitshāřの息子]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth、Yōsifyāhの息子]]
+- [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の子]]
+- [[Shelomit-fille-de-Zerubbavel|Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の娘]]
+- [[Shelomit-fils-de-Yitshar|Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Yitshāř（イィツハーㇽ）の息子]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（シェ˘ロ゚ーミーㇲ゚）、Yōsifyāh（ヨースィㇷヤー）の息子]]
 
 ## どうして分かるのか
 

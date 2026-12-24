@@ -1,4 +1,4 @@
-# Béth Ləʿafřāh
+# Béth Ləʿafřāh（ベーㇲ゚・レ゚˘ʿアㇷラー）
 
 ## 発音
 
@@ -10,24 +10,24 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Béth Ləʿafřāh* / בֵּית לְעַפְרָה)。「ちりの家」。*ʿAfřāh*は*ʿāfāř*、地面のちり、から来ています。
+(*Béth Ləʿafřāh* / בֵּית לְעַפְרָה)（ベーㇲ゚・レ゚˘ʿアㇷラー）。「ちりの家」。*ʿAfřāh*は*ʿāfāř*、地面のちり、から来ています。
 
 ## 自分の名の中を転げまわる町
 
-軍勢が近づいています。[[Mikhah|Mīkhāh]]は自分の国の町々の名を一つずつ呼び、それぞれの災いを、その町の名の響きで語ります。この町の番に来るのは、ちりです。「*Béth Ləʿafřāhで、ちりの中を転げまわれ*」（*ミカ書* 1:10）。
+軍勢が近づいています。[[Mikhah|Mīkhāh]]（ミーッハー）は自分の国の町々の名を一つずつ呼び、それぞれの災いを、その町の名の響きで語ります。この町の番に来るのは、ちりです。「*Béth Ləʿafřāh（ベーㇲ゚・レ゚˘ʿアㇷラー）で、ちりの中を転げまわれ*」（*ミカ書* 1:10）。
 
 ヘブライ語では*ʿafřāh*、続いて*ʿāfāř*と聞こえます。ちりの中を転げまわるのは、死んだ人を嘆いて泣くときのしぐさです。
 
-同じ節は[[Gat|Gath]]から始まります。そこにも、また別の音の遊びがあります。
+同じ節は[[Gat|Gath]]（ガㇲ゚）から始まります。そこにも、また別の音の遊びがあります。
 
-この町がどこにあったのかは、分かっていません。西の、[[Pelishtim|Pəlishtīm]]の平野のあたりが探されています。
+この町がどこにあったのかは、分かっていません。西の、[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）の平野のあたりが探されています。
 
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は1回だけ書かれています。読み直した節：*ミカ書* 1:10-15。
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בֵּית לְעַפְרָהの項：Pəlishtīmの平野、正確な場所は不明。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בֵּית לְעַפְרָהの項：Pəlishtīm（ペ˘リ゚ㇱティーㇺ）の平野、正確な場所は不明。
 - [「Beth-le-aphrah」、*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/beth-leaphrah.html)：「ちりの家」と、言葉の遊び。
 
 ## Source

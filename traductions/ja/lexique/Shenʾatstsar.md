@@ -1,4 +1,4 @@
-# Shènʾatstsař
+# Shènʾatstsař（シェンアッツァㇽ）
 
 ## 発音
 
@@ -11,21 +11,21 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shènʾatstsař* / שֶׁנְאַצַּר)。ヘブライ語の名ではありません。おそらく[[Bavel|Bāvèl]]の言葉から来ていて、意味は確かではありません。
+(*Shènʾatstsař* / שֶׁנְאַצַּר)（シェンアッツァㇽ）。ヘブライ語の名ではありません。おそらく[[Bavel|Bāvèl]]（バーヴェㇽ゚）の言葉から来ていて、意味は確かではありません。
 
 ## 勝った国の名
 
-同じ節で、六つの名のうち四つは、**YHWH**の短い形を含んでいます。[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]、[[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]]、[[Yehoshamaʿ|Yəhōshāmāʿ]]、[[Nedavyah|Nədavyāh]]です。その真ん中で、Shènʾatstsařは[[Bavel|Bāvèl]]の名を持っています（*歴代誌上* 3:18）。[[Dawid|Dāwid]]の家のこの家族は、そのころ、そこで捕らわれの暮らしをしていました。
+同じ節で、六つの名のうち四つは、**YHWH**の短い形を含んでいます。[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（ペ˘ダーヤー）、[[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]]（イェ˘ʿカㇺヤー）、[[Yehoshamaʿ|Yəhōshāmāʿ]]（イェ˘ホーシャーマーʿァ）、[[Nedavyah|Nədavyāh]]（ネ˘ダヴヤー）です。その真ん中で、Shènʾatstsař（シェンアッツァㇽ）は[[Bavel|Bāvèl]]（バーヴェㇽ゚）の名を持っています（*歴代誌上* 3:18）。[[Dawid|Dāwid]]（ダーウィㇳ゙）の家のこの家族は、そのころ、そこで捕らわれの暮らしをしていました。
 
-帰還のとき、**YHWH**の家の品々は、[[Sheshbatstsar-chef-de-Yehudah|Shéshbatstsař]]という名の[[Yehudah|Yəhūdāh]]の長に渡されます（*エズラ記* 1:8）。二つの名は似ています。同じ人でしょうか。そう言っている節はありません。
+帰還のとき、**YHWH**の家の品々は、[[Sheshbatstsar-chef-de-Yehudah|Shéshbatstsař]]（シェーㇱバッツァㇽ）という名の[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の長に渡されます（*エズラ記* 1:8）。二つの名は似ています。同じ人でしょうか。そう言っている節はありません。
 
 ## あわせて読む
 
-家：父[[Sheʾaltiʾel|Shəʾaltīʾél]]。
+家：父[[Sheʾaltiʾel|Shəʾaltīʾél]]（シェ˘アㇽ゚ティーエーㇽ゚）。
 
-兄弟：[[Malkiram|Malkīřām]]、[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]、[[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]]、[[Yehoshamaʿ|Yəhōshāmāʿ]]、[[Nedavyah|Nədavyāh]]。
+兄弟：[[Malkiram|Malkīřām]]（マㇽ゚キーラーㇺ）、[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（ペ˘ダーヤー）、[[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]]（イェ˘ʿカㇺヤー）、[[Yehoshamaʿ|Yəhōshāmāʿ]]（イェ˘ホーシャーマーʿァ）、[[Nedavyah|Nədavyāh]]（ネ˘ダヴヤー）。
 
 ## どうして分かるのか
 

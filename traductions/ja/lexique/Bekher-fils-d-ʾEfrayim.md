@@ -1,4 +1,4 @@
-# Bèkhèř、ʾÈfřayimの息子
+# Bèkhèř（ベッヘㇽ）、ʾÈfřayim（エㇷライィㇺ）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bèkhèř* / בֶּכֶר)。この名は「若いらくだ」という意味です。
+(*Bèkhèř* / בֶּכֶר)（ベッヘㇽ）。この名は「若いらくだ」という意味です。
 
 ## 一つの一覧にはいて、もう一つにはいない
 
-Bèkhèřは、[[Kenaʿan|Kənaʿan]]に入る前、[[Yarden|Yařdén]]のほとりで数えられる、[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]の三人の息子の二番目です。その一族はBakhřīと呼ばれます（*民数記* 26:35）。
+Bèkhèř（ベッヘㇽ）は、[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）に入る前、[[Yarden|Yařdén]]（ヤㇽデーン）のほとりで数えられる、[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（エㇷライィㇺ）の三人の息子の二番目です。その一族はBakhřīと呼ばれます（*民数記* 26:35）。
 
-*歴代誌上* 7:20は、[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]の子孫について別の一覧を挙げています。Bèkhèřはそこにいません。[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]の息子の一人、[[Bekher-fils-de-Binyamin|Bèkhèř]]が同じ名を持っています。こちらは反対に、*民数記*の数え上げのほうに出てきません。聖書は、どちらの抜けも説明していません。
+*歴代誌上* 7:20は、[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（エㇷライィㇺ）の子孫について別の一覧を挙げています。Bèkhèř（ベッヘㇽ）はそこにいません。[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）の息子の一人、[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）が同じ名を持っています。こちらは反対に、*民数記*の数え上げのほうに出てきません。聖書は、どちらの抜けも説明していません。
 
 ## あわせて読む
 
-家：父[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]。
+家：父[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（エㇷライィㇺ）。
 
-兄弟：[[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]]、[[Taḥan-fils-d-ʾEfrayim|Taḥan]]、[[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř]]、[[ʾElʿad|ʾÈlʿād]]、[[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]]。
+兄弟：[[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]]（シューセ゚ラ゚ʿㇵ）、[[Taḥan-fils-d-ʾEfrayim|Taḥan]]（タʿハン）、[[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř]]（ʿエーゼㇽ）、[[ʾElʿad|ʾÈlʿād]]（エㇽ゚ʿアーㇳ゙）、[[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]]（ベ˘リーʿアー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Bekher-fils-de-Binyamin|Bèkhèř、Binyāminの息子]]
+- [[Bekher-fils-de-Binyamin|Bèkhèř（ベッヘㇽ）、Binyāmin（ビンヤーミン）の息子]]
 
 ## どうして分かるのか
 

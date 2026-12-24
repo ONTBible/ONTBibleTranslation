@@ -1,4 +1,4 @@
-# Maʿăkhāh、ʾĂviyyāhの母
+# Maʿăkhāh（マʿア˘ッハー）、ʾĂviyyāh（ア˘ヴィッヤー）の母
 
 ## 発音
 
@@ -8,43 +8,43 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Maʿăkhāh* / מַעֲכָה)。この名の意味は分かっていません。[[ʾAvshalom|ʾAvshālōm]]の母、[[Geshur|Gəshūř]]の王女も、すでにこの名でした。
+(*Maʿăkhāh* / מַעֲכָה)（マʿア˘ッハー）。この名の意味は分かっていません。[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）の母、[[Geshur|Gəshūř]]（ゲ˘シューㇽ）の王女も、すでにこの名でした。
 
 ## いちばん愛された人
 
-[[Reḥavʿam|Řəḥavʿām]]には、十八人の妻と六十人の側女がいます。「*彼はMaʿăkhāhを、だれよりも愛した*」（*歴代誌下* 11:21）。彼女は彼に四人の子を産みます。最初に名の挙がる[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]が、治める者に選ばれます。
+[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）には、十八人の妻と六十人の側女がいます。「*彼はMaʿăkhāh（マʿア˘ッハー）を、だれよりも愛した*」（*歴代誌下* 11:21）。彼女は彼に四人の子を産みます。最初に名の挙がる[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）が、治める者に選ばれます。
 
 ## 誰の娘なのか
 
-本文は、彼女を[[ʾAvshalom|ʾAvshālōm]]の娘だと言います。けれども[[ʾAvshalom|ʾAvshālōm]]には、[[Tamar-fille-d-ʾAvshalom|Tāmāř]]という一人の娘しかいませんでした（*サムエル記下* 14:27）。そして*歴代誌下* 13:2は、[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]の母を、[[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]の娘Mīkhāyāhūと呼びます。Maʿăkhāhは、[[Tamar-fille-d-ʾAvshalom|Tāmāř]]と[[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]の娘だったと、よく考えられています。そうだとすれば、彼女は[[ʾAvshalom|ʾAvshālōm]]の孫娘です。ヘブライ語では、孫娘のことも「娘」と言えます。
+本文は、彼女を[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）の娘だと言います。けれども[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）には、[[Tamar-fille-d-ʾAvshalom|Tāmāř]]（ターマーㇽ）という一人の娘しかいませんでした（*サムエル記下* 14:27）。そして*歴代誌下* 13:2は、[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）の母を、[[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]（ウーリーエーㇽ゚）の娘Mīkhāyāhū（ミーッハーヤーフー）と呼びます。Maʿăkhāh（マʿア˘ッハー）は、[[Tamar-fille-d-ʾAvshalom|Tāmāř]]（ターマーㇽ）と[[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]（ウーリーエーㇽ゚）の娘だったと、よく考えられています。そうだとすれば、彼女は[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）の孫娘です。ヘブライ語では、孫娘のことも「娘」と言えます。
 
-## Qidřōnで焼かれたもの
+## Qidřōn（ʿキㇳ゙ローン）で焼かれたもの
 
-Maʿăkhāhは長いあいだ、*gəvīřāh*、身分の高い女主人、**mèlèkh**の母という呼び名を保ちます。[[ʾAsaʾ|ʾĀsāʾ]]のもとでも、まだそう呼ばれていて、彼の母とされています。[[ʾAsaʾ|ʾĀsāʾ]]が本当に[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]の息子なら、むしろ祖母でした。
+Maʿăkhāh（マʿア˘ッハー）は長いあいだ、*gəvīřāh*、身分の高い女主人、**mèlèkh**（メレ゚ッㇸ）の母という呼び名を保ちます。[[ʾAsaʾ|ʾĀsāʾ]]（アーサーʾ）のもとでも、まだそう呼ばれていて、彼の母とされています。[[ʾAsaʾ|ʾĀsāʾ]]（アーサーʾ）が本当に[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）の息子なら、むしろ祖母でした。
 
-彼女は、女神[[ʾAsherah|ʾĂshéřāh]]のために、おぞましいものを作らせました。[[ʾAsaʾ|ʾĀsāʾ]]は彼女から位を取り上げます。それを切り倒し、[[Qidron|Qidřōn]]の谷で焼きます（*列王記上* 15:13）。
+彼女は、女神[[ʾAsherah|ʾĂshéřāh]]（ア˘シェーラー）のために、おぞましいものを作らせました。[[ʾAsaʾ|ʾĀsāʾ]]（アーサーʾ）は彼女から位を取り上げます。それを切り倒し、[[Qidron|Qidřōn]]（ʿキㇳ゙ローン）の谷で焼きます（*列王記上* 15:13）。
 
 ## あわせて読む
 
-家：父[[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]。
+家：父[[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]（ウーリーエーㇽ゚）。
 
-この人の**ʾīsh**：[[Reḥavʿam|Řəḥavʿām]]。
+この人の**ʾīsh**（イーㇱ）：[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）。
 
-子ども：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]。
+子ども：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（ʿアッタィ）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（ズィーザーʾ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Maʿakhah-de-la-tribu-de-Shimʿon|Maʿăkhāh、Shimʿōnの部族の人]]
-- [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh、Kālévの側女]]
-- [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh、Nāḥōřの子]]
-- [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh、Givʿōnの父の妻]]
-- [[Maʿakhah-fille-de-Talmay|Maʿăkhāh、Talmayの娘]]
-- [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh、Ḥānānの親]]
-- [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh、Mākhīřのʾishshāh]]
+- [[Maʿakhah-de-la-tribu-de-Shimʿon|Maʿăkhāh（マʿア˘ッハー）、Shimʿōn（シㇺʿオーン）の部族の人]]
+- [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh（マʿア˘ッハー）、Kālév（カーレ゚ーヴ）の側女]]
+- [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh（マʿア˘ッハー）、Nāḥōř（ナーʿホーㇽ）の子]]
+- [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh（マʿア˘ッハー）、Givʿōn（ギヴʿオーン）の父の妻]]
+- [[Maʿakhah-fille-de-Talmay|Maʿăkhāh（マʿア˘ッハー）、Talmay（タㇽ゚マィ）の娘]]
+- [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh（マʿア˘ッハー）、Ḥānān（ʿハーナーン）の親]]
+- [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh（マʿア˘ッハー）、Mākhīř（マーッヒーㇽ）のʾishshāh（イッシャー）]]
 
 ## どうして分かるのか
 

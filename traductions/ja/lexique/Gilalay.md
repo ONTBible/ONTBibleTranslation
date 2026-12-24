@@ -1,4 +1,4 @@
-# Gilălay
+# Gilălay（ギラ゚˘ラ゚ィ）
 
 ## 発音
 
@@ -6,19 +6,19 @@
 
 - *g*：いつも「ガ」の最初の音です。「ジ」の音にはなりません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Gilălay* / גִּלֲלַי)。この名の意味は分かっていません。聖書でこの名を持つ人は、ほかにいません。
+(*Gilălay* / גִּלֲלַי)（ギラ゚˘ラ゚ィ）。この名の意味は分かっていません。聖書でこの名を持つ人は、ほかにいません。
 
 ## 声に出してくり返したい名
 
-[[Milalay|Milălay]]、Gilălay、[[Maʿay|Māʿay]]。この三つの名は、楽を奏でる人々の一覧に続けて並び、みな同じ音で終わります（*ネヘミヤ記* 12:36）。声に出すと、まるで歌のくり返しのようです。三人は祭りの日、[[Yerushalayim|Yəřūshālayim]]の城壁の上で楽を奏でます。その前を歩くのは、民に*tōřāh*を読み聞かせた書記、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]です。Gilălayの名が出てくるのは、ここだけです。
+[[Milalay|Milălay]]（ミラ゚˘ラ゚ィ）、Gilălay（ギラ゚˘ラ゚ィ）、[[Maʿay|Māʿay]]（マーʿアィ）。この三つの名は、楽を奏でる人々の一覧に続けて並び、みな同じ音で終わります（*ネヘミヤ記* 12:36）。声に出すと、まるで歌のくり返しのようです。三人は祭りの日、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁の上で楽を奏でます。その前を歩くのは、民に*tōřāh*（トーラー）を読み聞かせた書記、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）です。Gilălay（ギラ゚˘ラ゚ィ）の名が出てくるのは、ここだけです。
 
 ## あわせて読む
 
-家：父[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]。
+家：父[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（ヨーナーサ゚ーン）。
 
-兄弟：[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]、[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]]、[[Milalay|Milălay]]、[[Maʿay|Māʿay]]、[[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]]、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]。
+兄弟：[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）、[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]]（ʿア˘ザㇽエーㇽ゚）、[[Milalay|Milălay]]（ミラ゚˘ラ゚ィ）、[[Maʿay|Māʿay]]（マーʿアィ）、[[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（イェ˘フーダー）、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]（ʿハ˘ナーニー）。
 
 ## どうして分かるのか
 

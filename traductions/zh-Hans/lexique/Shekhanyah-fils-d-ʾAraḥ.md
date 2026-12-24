@@ -1,4 +1,4 @@
-# Shəkhanyāh，ʾĀřaḥ 的儿子
+# Shəkhanyāh（舍桦恩雅¯°），ʾĀřaḥ（阿¯喇合）的儿子
 
 ## 读音
 
@@ -10,28 +10,28 @@
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shəkhanyāh* / שְׁכַנְיָה）的意思是“**YHWH** 定下了自己的居所”。结尾的 Yāh 是 **YHWH** 的简短形式。
+（*Shəkhanyāh* / שְׁכַנְיָה）（舍桦恩雅¯°）的意思是“**YHWH** 定下了自己的居所”。结尾的 Yāh 是 **YHWH** 的简短形式。
 
-## Tōviyyāh 的岳父
+## Tōviyyāh（托¯维伊雅¯°）的岳父
 
-[[Yehudah|Yəhūdāh]] 的显贵和 [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] 之间书信往来，而 [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] 并不想让城墙修起来。他们为什么给他写信？[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 解释说：[[Toviyyah-l-ʿAmmoni|Tōviyyāh]] 是“[[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]] *的儿子 Shəkhanyāh 的女婿*”（*尼希米记* 6:18）。
+[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的显贵和 [[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（托¯维伊雅¯°）之间书信往来，而 [[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（托¯维伊雅¯°）并不想让城墙修起来。他们为什么给他写信？[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）解释说：[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（托¯维伊雅¯°）是“[[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]（阿¯喇合）*的儿子 Shəkhanyāh（舍桦恩雅¯°）的女婿*”（*尼希米记* 6:18）。
 
-所以 Shəkhanyāh 把女儿嫁给了这个人。[[Yehudah|Yəhūdāh]] 有许多人和 [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] 起过誓，绑在一起。他们在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 面前夸他的好处，又把 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 的回答传给 [[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（*尼希米记* 6:19）。
+所以 Shəkhanyāh（舍桦恩雅¯°）把女儿嫁给了这个人。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）有许多人和 [[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（托¯维伊雅¯°）起过誓，绑在一起。他们在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）面前夸他的好处，又把 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的回答传给 [[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（托¯维伊雅¯°；*尼希米记* 6:19）。
 
 ## 另见
 
-家人：父亲 [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]。
+家人：父亲 [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]（阿¯喇合）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh，Zəřubbāvèl 的后代]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh，Yaḥăzīʾél 的儿子]]
-- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh，Yəḥīʾél 的儿子]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh，和 Pařʿosh 一起点名的人]]
+- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh（舍桦恩雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的后代]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh（舍桦恩雅¯°），Yaḥăzīʾél（雅海˘济¯埃勒）的儿子]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh（舍桦恩雅¯°），Yəḥīʾél（耶希¯埃勒）的儿子]]
+- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh（舍桦恩雅¯°），和 Pařʿosh（帕尔俄什）一起点名的人]]
 
 ## 我们从哪里知道
 

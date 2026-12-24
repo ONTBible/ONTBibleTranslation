@@ -1,4 +1,4 @@
-# DammèsèqのḤănanyāh
+# Dammèsèq（ダㇺメセʿㇰ）のḤănanyāh（ʿハ˘ナンヤー）
 
 ## 発音
 
@@ -8,41 +8,41 @@
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας)。ギリシア語本文は、このヘブライ語の名をギリシア語ふうに書いています。「**YHWH**は好意を示した」という意味です。
+(*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας)（ʿハ˘ナンヤー）。ギリシア語本文は、このヘブライ語の名をギリシア語ふうに書いています。「**YHWH**は好意を示した」という意味です。
 
 ## 「その人のことは聞いています」
 
-Ḥănanyāhは、[[Dammeseq|Dammèsèq]]の弟子の一人です。主が幻の中で彼を呼びます。立って、「まっすぐ」という名の通りへ行き、[[Tarsos]]の[[Shaʾul-de-Tarsos|Shāʾūl]]という人をたずねよ、と。
+Ḥănanyāh（ʿハ˘ナンヤー）は、[[Dammeseq|Dammèsèq]]（ダㇺメセʿㇰ）の弟子の一人です。主が幻の中で彼を呼びます。立って、「まっすぐ」という名の通りへ行き、[[Tarsos]]（タㇽソㇲ′）の[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）という人をたずねよ、と。
 
-Ḥănanyāhはこわがります。==[[Shaʾul-de-Tarsos|Shāʾūl]]は、町の弟子たちを捕らえる権限を持って来ているのです。==その人が[[Yerushalayim|Yəřūshālayim]]でどれほどひどいことをしたかを聞いている、とḤănanyāhは答えます（*使徒言行録* 9:13）。主は重ねて言います。自分の**shém**を**gōyim**、つまりほかの民と、王たちの前に運ばせるために、[[Shaʾul-de-Tarsos|Shāʾūl]]を選んだのだ、と。
+Ḥănanyāh（ʿハ˘ナンヤー）はこわがります。==[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）は、町の弟子たちを捕らえる権限を持って来ているのです。==その人が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）でどれほどひどいことをしたかを聞いている、とḤănanyāh（ʿハ˘ナンヤー）は答えます（*使徒言行録* 9:13）。主は重ねて言います。自分の**shém**（シェーㇺ）を**gōyim**（ゴーイィㇺ）、つまりほかの民と、王たちの前に運ばせるために、[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）を選んだのだ、と。
 
-## 「Shāʾūl、わたしの兄弟」
+## 「Shāʾūl（シャーウーㇽ゚）、わたしの兄弟」
 
-[[Shaʾul-de-Tarsos|Shāʾūl]]は三日前から目が見えません。Ḥănanyāhは家に入り、両手を彼の上に置いて、「[[Shaʾul-de-Tarsos|Shāʾūl]]*、兄弟よ*」と呼びかけます（*使徒言行録* 9:17）。[[Shaʾul-de-Tarsos|Shāʾūl]]の目から、うろこのようなものが落ちます。彼は見えるようになり、立ち上がって、**təvīlāh**、水に浸ることを受けます。
+[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）は三日前から目が見えません。Ḥănanyāh（ʿハ˘ナンヤー）は家に入り、両手を彼の上に置いて、「[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）*、兄弟よ*」と呼びかけます（*使徒言行録* 9:17）。[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）の目から、うろこのようなものが落ちます。彼は見えるようになり、立ち上がって、**təvīlāh**（テ˘ヴィーラ゚ー）、水に浸ることを受けます。
 
-後に[[Shaʾul-de-Tarsos|Shāʾūl]]は、[[Yerushalayim|Yəřūshālayim]]の群衆の前で、この訪れのことを語ります。Ḥănanyāhは*tōřāh*に忠実な人で、[[Dammeseq|Dammèsèq]]の[[Yehudah|Yəhūdīm]]はみな彼のことを良く言っていた、と紹介します（*使徒言行録* 22:12）。
+後に[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の群衆の前で、この訪れのことを語ります。Ḥănanyāh（ʿハ˘ナンヤー）は*tōřāh*（トーラー）に忠実な人で、[[Dammeseq|Dammèsèq]]（ダㇺメセʿㇰ）の[[Yehudah|Yəhūdīm]]（イェ˘フーディーㇺ）はみな彼のことを良く言っていた、と紹介します（*使徒言行録* 22:12）。
 
 ## 同じ名の人
 
 ほかに15人がこの名を持っています。
 
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh、Bévayの一族の人]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh、Yiřməyāhの一族の人]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh、Nəḥèmyāhの時代の民の長]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh、Dāniyyéʾlの仲間]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh、Hémānの息子]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh、Shèlèmyāhの息子]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh、Shāshāqの息子]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh、Zəřubbāvèlの息子]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh、ʿAzzūřの息子]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh、Yiřʾiyyāyhの祖父]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh、祝いでラッパを吹く人]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh、kohén gādōl]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh、香料師]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh、要塞のsař]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh、Shappīřāʾのʾīsh]]
+- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh（ʿハ˘ナンヤー）、Bévay（ベーヴァィ）の一族の人]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh（ʿハ˘ナンヤー）、Yiřməyāh（イィㇽメ˘ヤー）の一族の人]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh（ʿハ˘ナンヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh（ʿハ˘ナンヤー）、Dāniyyéʾl（ダーニッイェーʾㇽ゚）の仲間]]
+- [[Ḥananyah-fils-de-Heman|Ḥănanyāh（ʿハ˘ナンヤー）、Hémān（ヘーマーン）の息子]]
+- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh（ʿハ˘ナンヤー）、Shèlèmyāh（シェレ゚ㇺヤー）の息子]]
+- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh（ʿハ˘ナンヤー）、Shāshāq（シャーシャーʿㇰ）の息子]]
+- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh（ʿハ˘ナンヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
+- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh（ʿハ˘ナンヤー）、ʿAzzūř（ʿアッズーㇽ）の息子]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh（ʿハ˘ナンヤー）、Yiřʾiyyāyh（イィㇽイッヤーィㇹ）の祖父]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh（ʿハ˘ナンヤー）、祝いでラッパを吹く人]]
+- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh（ʿハ˘ナンヤー）、kohén gādōl（コヘーン・ガードーㇽ゚）]]
+- [[Ḥananyah-le-parfumeur|Ḥănanyāh（ʿハ˘ナンヤー）、香料師]]
+- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh（ʿハ˘ナンヤー）、要塞のsař（サㇽ）]]
+- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh（ʿハ˘ナンヤー）、Shappīřāʾ（シャッピーラーʾ）のʾīsh（イーㇱ）]]
 
 ## どうして分かるのか
 

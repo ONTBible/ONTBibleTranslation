@@ -1,4 +1,4 @@
-# ha-Molèkhèth
+# ha-Molèkhèth（ハ＝モレ゚ッヘㇲ゚）
 
 ## 発音
 
@@ -8,23 +8,23 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ha-Molèkhèth* / הַמֹּלֶכֶת)。「治める女」という意味の名です。冠詞の*ha-*がついたままで、これは人の名としては珍しいことです。
+(*ha-Molèkhèth* / הַמֹּלֶכֶת)（ハ＝モレ゚ッヘㇲ゚）。「治める女」という意味の名です。冠詞の*ha-*がついたままで、これは人の名としては珍しいことです。
 
-## Gilʿādの姉妹
+## Gilʿād（ギㇽ゚ʿアーㇳ゙）の姉妹
 
-彼女は「*彼の姉妹*」、すぐ前に語られた[[Gilʿad-fils-de-Makhir|Gilʿād]]の姉妹です（*歴代誌上* 7:18）。三人の子を産みます。[[ʾIshehod|ʾĪshəhōd]]、[[ʾAviʿezer-fils-de-ha-Molekhet|ʾĂvīʿèzèř]]、[[Maḥlah-enfant-de-ha-Molekhet|Maḥlāh]]です。
+彼女は「*彼の姉妹*」、すぐ前に語られた[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）の姉妹です（*歴代誌上* 7:18）。三人の子を産みます。[[ʾIshehod|ʾĪshəhōd]]（イーシェ˘ホーㇳ゙）、[[ʾAviʿezer-fils-de-ha-Molekhet|ʾĂvīʿèzèř]]（ア˘ヴィーʿエゼㇽ）、[[Maḥlah-enfant-de-ha-Molekhet|Maḥlāh]]（マʿㇵラ゚ー）です。
 
-子らの父の名は挙げられていません。ですから、この子らは彼女を通して[[Menashsheh|Mənashshèh]]の部族に入るのです。彼女は実際にどこかを治めたのでしょうか。それとも、ただの名でしょうか。本文はそれ以上語っていません。
+子らの父の名は挙げられていません。ですから、この子らは彼女を通して[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）の部族に入るのです。彼女は実際にどこかを治めたのでしょうか。それとも、ただの名でしょうか。本文はそれ以上語っていません。
 
 ## あわせて読む
 
-両親：父[[Makhir-fils-de-Menashsheh|Mākhīř]]、母[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]。
+両親：父[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）、母[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]（マʿア˘ッハー）。
 
-兄弟：[[Gilʿad-fils-de-Makhir|Gilʿād]]、[[Peresh|Pèřèsh]]、[[Sharesh|Shāřèsh]]。
+兄弟：[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）、[[Peresh|Pèřèsh]]（ペレㇱ）、[[Sharesh|Shāřèsh]]（シャーレㇱ）。
 
-子ども：[[ʾIshehod|ʾĪshəhōd]]、[[ʾAviʿezer-fils-de-ha-Molekhet|ʾĂvīʿèzèř]]、[[Maḥlah-enfant-de-ha-Molekhet|Maḥlāh]]。
+子ども：[[ʾIshehod|ʾĪshəhōd]]（イーシェ˘ホーㇳ゙）、[[ʾAviʿezer-fils-de-ha-Molekhet|ʾĂvīʿèzèř]]（ア˘ヴィーʿエゼㇽ）、[[Maḥlah-enfant-de-ha-Molekhet|Maḥlāh]]（マʿㇵラ゚ー）。
 
 ## どうして分かるのか
 

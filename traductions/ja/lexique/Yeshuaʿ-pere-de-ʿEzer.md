@@ -1,4 +1,4 @@
-# Yéshūaʿ、ʿÉzèřの父
+# Yéshūaʿ（イェーシューァʿ）、ʿÉzèř（ʿエーゼㇽ）の父
 
 ## 発音
 
@@ -9,30 +9,30 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *a*：終わりの小さな*a*は、最後の音の前に口が開くので、ひとりでに出てきます。強く言いません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yéshūaʿ* / יֵשׁוּעַ)は「**YHWH**は救い」、**YHWH**は救う、という意味です。Yəhōshuaʿの短い形です。
+(*Yéshūaʿ* / יֵשׁוּעַ)（イェーシューァʿ）は「**YHWH**は救い」、**YHWH**は救う、という意味です。Yəhōshuaʿ（イェ˘ホーシュァʿ）の短い形です。
 
-## Mitspāhの長の父
+## Mitspāh（ミツパー）の長の父
 
-Yéshūaʿの息子[[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]]は、[[Mitspah|Mitspāh]]の町を治め、城壁の角を一つ修理します（*ネヘミヤ記* 3:19）。[[Yerushalayim|Yəřūshālayim]]が陥落したのは、それより一世紀半近く前のことです。そのとき、この地に残った人々が集まったのが[[Mitspah|Mitspāh]]でした（*エレミヤ書* 40:6）。Yéshūaʿの一族がもうそこに住んでいたのかどうかは、分かっていません。[[Bavel|Bāvèl]]からの帰還の後、この名を持つ人はたくさんいますが、この人が現れるのはここだけです。
+Yéshūaʿ（イェーシューァʿ）の息子[[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]]（ʿエーゼㇽ）は、[[Mitspah|Mitspāh]]（ミツパー）の町を治め、城壁の角を一つ修理します（*ネヘミヤ記* 3:19）。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）が陥落したのは、それより一世紀半近く前のことです。そのとき、この地に残った人々が集まったのが[[Mitspah|Mitspāh]]（ミツパー）でした（*エレミヤ書* 40:6）。Yéshūaʿ（イェーシューァʿ）の一族がもうそこに住んでいたのかどうかは、分かっていません。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、この名を持つ人はたくさんいますが、この人が現れるのはここだけです。
 
 ## あわせて読む
 
-息子：[[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]]。
+息子：[[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]]（ʿエーゼㇽ）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ、Paḥath Mōʾāvの一族の人]]
-- [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ、kohănīmの第九の組の人]]
-- [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ、kohănīmの町々で分け与える人]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ、ʾĂzanyāhの息子]]
-- [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ、ʾĔlīʿèzèřの息子]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ、Qadmīʾélの息子]]
-- [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ、Yōzāvādの父]]
-- [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ、Yəhōtsādāqの息子]]
+- [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ（イェーシューァʿ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ（イェーシューァʿ）、kohănīm（コハ˘ニーㇺ）の第九の組の人]]
+- [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ（イェーシューァʿ）、kohănīm（コハ˘ニーㇺ）の町々で分け与える人]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ（イェーシューァʿ）、ʾĂzanyāh（ア˘ザンヤー）の息子]]
+- [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ（イェーシューァʿ）、ʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）の息子]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ（イェーシューァʿ）、Qadmīʾél（ʿカㇳ゙ミーエーㇽ゚）の息子]]
+- [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ（イェーシューァʿ）、Yōzāvād（ヨーザーヴァーㇳ゙）の父]]
+- [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ（イェ˘ホーシュァʿ）、Yəhōtsādāq（イェ˘ホーツァーダーʿㇰ）の息子]]
 
 ## どうして分かるのか
 

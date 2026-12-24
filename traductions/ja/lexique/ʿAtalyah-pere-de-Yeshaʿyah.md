@@ -1,4 +1,4 @@
-# ʿĂthalyāh、Yəshaʿyāhの父
+# ʿĂthalyāh（ʿア˘サ゚ㇽ゚ヤー）、Yəshaʿyāh（イェ˘シャʿァヤー）の父
 
 ## 発音
 
@@ -8,25 +8,25 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂthalyāh* / עֲתַלְיָה)。この名は「Yāhは高い」という意味かもしれません。Yāhは**YHWH**の短い形です。
+(*ʿĂthalyāh* / עֲתַלְיָה)（ʿア˘サ゚ㇽ゚ヤー）。この名は「Yāhは高い」という意味かもしれません。Yāhは**YHWH**の短い形です。
 
 ## 女王の名
 
-この名は男にも女にも使われます。いちばん知られているのは[[Yehudah|Yəhūdāh]]の女王[[ʿAtalyah|ʿĂthalyāh]]で、王の一族を殺させて権力を握った人です（*列王記下* 11:1）。
+この名は男にも女にも使われます。いちばん知られているのは[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の女王[[ʿAtalyah|ʿĂthalyāh]]（ʿア˘サ゚ㇽ゚ヤー）で、王の一族を殺させて権力を握った人です（*列王記下* 11:1）。
 
-こちらは男の人で、[[Bavel|Bāvèl]]に連れて行かれた[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]の家族の者です。息子の[[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]]が、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]とともに、この家族の七十人の男を連れ帰ります（*エズラ記* 8:7）。彼について、ほかには何も分かっていません。
+こちらは男の人で、[[Bavel|Bāvèl]]（バーヴェㇽ゚）に連れて行かれた[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（ʿエーラ゚ーㇺ）の家族の者です。息子の[[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]]（イェ˘シャʿァヤー）が、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに、この家族の七十人の男を連れ帰ります（*エズラ記* 8:7）。彼について、ほかには何も分かっていません。
 
 ## あわせて読む
 
-息子：[[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]]。
+息子：[[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]]（イェ˘シャʿァヤー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh、Yəřoḥāmの息子]]
+- [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh（ʿア˘サ゚ㇽ゚ヤー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
 
 ## どうして分かるのか
 

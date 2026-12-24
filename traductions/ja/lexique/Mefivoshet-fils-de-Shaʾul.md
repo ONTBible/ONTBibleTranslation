@@ -1,4 +1,4 @@
-# Məfivoshèth、Shāʾūlの息子
+# Məfivoshèth（メ˘フィヴォシェㇲ゚）、Shāʾūl（シャーウーㇽ゚）の息子
 
 ## 発音
 
@@ -9,27 +9,27 @@
 - *sh*：「シャ」の最初の音です。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Məfivoshèth* / מְפִבֹשֶׁת)。この名の確かな意味は分かっていません。
+(*Məfivoshèth* / מְפִבֹשֶׁת)（メ˘フィヴォシェㇲ゚）。この名の確かな意味は分かっていません。
 
 ## 兄弟とともに引き渡される
 
-飢えが三年続いた後、[[Givʿon|Givʿōn]]の人々は、自分たちを滅ぼそうとした[[Shaʾul-fils-de-Qish|Shāʾūl]]の家の男を七人求めます。[[Dawid|Dāwid]]は、[[Ritspah|Řitspāh]]が[[Shaʾul-fils-de-Qish|Shāʾūl]]とのあいだにもうけた二人の息子、[[ʾArmoni|ʾAřmonī]]とMəfivoshèthを、彼らに引き渡します（*サムエル記下* 21:8）。二人は山の上で殺され、母が遺体の番をします。
+飢えが三年続いた後、[[Givʿon|Givʿōn]]（ギヴʿオーン）の人々は、自分たちを滅ぼそうとした[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）の家の男を七人求めます。[[Dawid|Dāwid]]（ダーウィㇳ゙）は、[[Ritspah|Řitspāh]]（リツパー）が[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）とのあいだにもうけた二人の息子、[[ʾArmoni|ʾAřmonī]]（アㇽモニー）とMəfivoshèth（メ˘フィヴォシェㇲ゚）を、彼らに引き渡します（*サムエル記下* 21:8）。二人は山の上で殺され、母が遺体の番をします。
 
-その前の節で、[[Dawid|Dāwid]]は、誓いのために、[[Yehonatan|Yəhōnāthān]]の息子である[[Mefivoshet|別のMəfivoshèth]]を助けています。おじとおいが、同じ名だったのです。一人は死に、もう一人は救われます。
+その前の節で、[[Dawid|Dāwid]]（ダーウィㇳ゙）は、誓いのために、[[Yehonatan|Yəhōnāthān]]（イェ˘ホーナーサ゚ーン）の息子である[[Mefivoshet|別のMəfivoshèth（メ˘フィヴォシェㇲ゚）]]を助けています。おじとおいが、同じ名だったのです。一人は死に、もう一人は救われます。
 
 ## あわせて読む
 
-両親：父[[Shaʾul-fils-de-Qish|Shāʾūl]]、母[[Ritspah|Řitspāh]]。
+両親：父[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）、母[[Ritspah|Řitspāh]]（リツパー）。
 
-兄弟姉妹：[[Yehonatan|Yəhōnāthān]]、[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]、[[Malki-Shuaʿ|Malkī-Shūaʿ]]、[[Merav|Méřav]]、[[Mikhal|Mīkhal]]、[[ʾIsh-Boshet|ʾĪsh-Boshèth]]、[[ʾArmoni|ʾAřmonī]]。
+兄弟姉妹：[[Yehonatan|Yəhōnāthān]]（イェ˘ホーナーサ゚ーン）、[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）、[[Malki-Shuaʿ|Malkī-Shūaʿ]]（マㇽ゚キー＝シューァʿ）、[[Merav|Méřav]]（メーラヴ）、[[Mikhal|Mīkhal]]（ミーッハㇽ゚）、[[ʾIsh-Boshet|ʾĪsh-Boshèth]]（イーㇱ＝ボシェㇲ゚）、[[ʾArmoni|ʾAřmonī]]（アㇽモニー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Mefivoshet|Məfīvoshèth、Yəhōnāthānの息子]]
+- [[Mefivoshet|Məfīvoshèth（メ˘フィーヴォシェㇲ゚）、Yəhōnāthān（イェ˘ホーナーサ゚ーン）の息子]]
 
 ## どうして分かるのか
 

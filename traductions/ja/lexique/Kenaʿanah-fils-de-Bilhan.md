@@ -1,4 +1,4 @@
-# Kənaʿănāh、Bilhānの息子
+# Kənaʿănāh（ケ˘ナʿア˘ナー）、Bilhān（ビㇽ゚ハーン）の息子
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Kənaʿănāh* / כְּנַעֲנָה)。地の名[[Kenaʿan|Kənaʿan]]の女性形です。ここでは男性がこの名を持っています。なぜなのかは分かっていません。
+(*Kənaʿănāh* / כְּנַעֲנָה)（ケ˘ナʿア˘ナー）。地の名[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）の女性形です。ここでは男性がこの名を持っています。なぜなのかは分かっていません。
 
 ## 二人の男が持つ名
 
-Kənaʿănāhは、[[Binyamin|Binyāmin]]の部族の[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]の七人の息子の四番目です（*歴代誌上* 7:10）。
+Kənaʿănāh（ケ˘ナʿア˘ナー）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（ビㇽ゚ハーン）の七人の息子の四番目です（*歴代誌上* 7:10）。
 
-[[Kenaʿanah-pere-de-Tsidqiyyahu|もう一人のKənaʿănāh]]は、息子の[[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāh]]によってしか知られていません。この息子はある日、鉄の角を作ります。[[Yisraʾel|Yisřāʾél]]の**mèlèkh**、つまり王に、戦いに勝つと告げるためです（*列王記上* 22:11）。
+[[Kenaʿanah-pere-de-Tsidqiyyahu|もう一人のKənaʿănāh（ケ˘ナʿア˘ナー）]]は、息子の[[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāh]]（ツィㇳ゙ʿキッヤー）によってしか知られていません。この息子はある日、鉄の角を作ります。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、つまり王に、戦いに勝つと告げるためです（*列王記上* 22:11）。
 
 ## あわせて読む
 
-家：父[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]。
+家：父[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（ビㇽ゚ハーン）。
 
-兄弟：[[Yeʿush-fils-de-Bilhan|Yəʿūsh]]、[[Binyamin-fils-de-Bilhan|Binyāmin]]、[[ʾEhud-fils-de-Bilhan|ʾÉhūd]]、[[Zetan|Zéthān]]、[[Tarshish-fils-de-Bilhan|Tařshīsh]]、[[ʾAḥishaḥar|ʾĂḥīshāḥař]]。
+兄弟：[[Yeʿush-fils-de-Bilhan|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Binyamin-fils-de-Bilhan|Binyāmin]]（ビンヤーミン）、[[ʾEhud-fils-de-Bilhan|ʾÉhūd]]（エーフーㇳ゙）、[[Zetan|Zéthān]]（ゼーサ゚ーン）、[[Tarshish-fils-de-Bilhan|Tařshīsh]]（タㇽシーㇱ）、[[ʾAḥishaḥar|ʾĂḥīshāḥař]]（ア˘ʿヒーシャーʿハㇽ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh、Tsidqiyyāhūの父]]
+- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh（ケ˘ナʿア˘ナー）、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の父]]
 
 ## どうして分かるのか
 

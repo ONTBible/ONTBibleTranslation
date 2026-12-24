@@ -1,4 +1,4 @@
-# ʿAttay、Řəḥavʿāmの息子
+# ʿAttay（ʿアッタィ）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子
 
 ## 発音
 
@@ -7,26 +7,26 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿAttay* / עַתַּי)：この名の意味は分かっていません。
+(*ʿAttay* / עַתַּי)（ʿアッタィ）：この名の意味は分かっていません。
 
 ## 次の王の兄弟
 
-ʿAttayの母は、[[Yehudah|Yəhūdāh]]の未来の**mèlèkh**、[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]の母と同じです。[[Reḥavʿam|Řəḥavʿām]]がいちばん愛した妻、[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]です。彼女には四人の子がいます。[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]、ʿAttay、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]です（*歴代誌下* 11:20）。王は、治める者として一人目を選びます。二人目のʿAttayの名は、もう出てきません。彼より前に、[[Dawid|Dāwid]]のもとへ来た[[Gad-fils-de-Yaʿaqov|Gād]]の部族の戦士が、この名を持っていました（*歴代誌上* 12:12 (12:11)）。
+ʿAttay（ʿアッタィ）の母は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の未来の**mèlèkh**（メレ゚ッㇸ）、[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）の母と同じです。[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）がいちばん愛した妻、[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（マʿア˘ッハー）です。彼女には四人の子がいます。[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）、ʿAttay（ʿアッタィ）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（ズィーザーʾ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）です（*歴代誌下* 11:20）。王は、治める者として一人目を選びます。二人目のʿAttay（ʿアッタィ）の名は、もう出てきません。彼より前に、[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとへ来た[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）の部族の戦士が、この名を持っていました（*歴代誌上* 12:12 (12:11)）。
 
 ## あわせて読む
 
-両親：父[[Reḥavʿam|Řəḥavʿām]]、母[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]。
+両親：父[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）、母[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（マʿア˘ッハー）。
 
-兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]、[[Zaham|Zāham]]、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]。
+兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]（シェ˘マㇽヤー）、[[Zaham|Zāham]]（ザーハㇺ）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（ズィーザーʾ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay、Yařḥāʿの息子]]
-- [[ʿAttay-sixieme-des-chefs-de-Gad|ʿAttay、Gādの長たちの六番目]]
+- [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay（ʿアッタィ）、Yařḥāʿ（ヤㇽʿハーʿァ）の息子]]
+- [[ʿAttay-sixieme-des-chefs-de-Gad|ʿAttay（ʿアッタィ）、Gād（ガーㇳ゙）の長たちの六番目]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Gibbəthōn
+# Gibbəthōn（ギッベ˘ソ゚ーン）
 
 ## 発音
 
@@ -10,23 +10,23 @@
 - *n*：はっきり聞こえます。「オ」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 - *bb*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Gibbəthōn* / גִּבְּתוֹן)。この名は「小高い丘」「高台」という意味です。
+(*Gibbəthōn* / גִּבְּתוֹן)（ギッベ˘ソ゚ーン）。この名は「小高い丘」「高台」という意味です。
 
 ## 二度囲まれた町
 
-Gibbəthōnは[[Dan|Dān]]の部族に与えられ（*ヨシュア記* 19:44）、それから[[Lewi-fils-de-Yaʿaqov|Léwī]]の子らに与えられます（*ヨシュア記* 21:23）。けれども、のちには[[Pelishtim|Pəlishtīm]]がこの町を握っています。
+Gibbəthōn（ギッベ˘ソ゚ーン）は[[Dan|Dān]]（ダーン）の部族に与えられ（*ヨシュア記* 19:44）、それから[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）の子らに与えられます（*ヨシュア記* 21:23）。けれども、のちには[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）がこの町を握っています。
 
-[[Yisraʾel|Yisřāʾél]]の**mèlèkh**、[[Nadav-fils-de-Yarovʿam|Nādāv]]が、全軍を率いて町を囲みに来ます。その城壁の前で[[Baʿshaʾ|Baʿshāʾ]]が[[Nadav-fils-de-Yarovʿam|Nādāv]]を殺し、代わって治めます（*列王記上* 15:27-28）。
+[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、[[Nadav-fils-de-Yarovʿam|Nādāv]]（ナーダーヴ）が、全軍を率いて町を囲みに来ます。その城壁の前で[[Baʿshaʾ|Baʿshāʾ]]（バʿァシャーʾ）が[[Nadav-fils-de-Yarovʿam|Nādāv]]（ナーダーヴ）を殺し、代わって治めます（*列王記上* 15:27-28）。
 
-二十四年が過ぎます。軍はまたGibbəthōnの前に陣を張っています。そこへ知らせが届きます。[[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]で[[Zimri-melekh-pendant-sept-jours|Zimřī]]が**mèlèkh**を殺した、と。==その日のうちに、天幕の並ぶ中で、兵たちは指揮官の[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]を**mèlèkh**にします。==[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]は囲みを解き、[[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]へ進みます（*列王記上* 16:15-17）。
+二十四年が過ぎます。軍はまたGibbəthōn（ギッベ˘ソ゚ーン）の前に陣を張っています。そこへ知らせが届きます。[[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（ティㇽツァー）で[[Zimri-melekh-pendant-sept-jours|Zimřī]]（ズィㇺリー）が**mèlèkh**（メレ゚ッㇸ）を殺した、と。==その日のうちに、天幕の並ぶ中で、兵たちは指揮官の[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（ʿオㇺリー）を**mèlèkh**（メレ゚ッㇸ）にします。==[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（ʿオㇺリー）は囲みを解き、[[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（ティㇽツァー）へ進みます（*列王記上* 16:15-17）。
 
 この町が取られたとは、本文は一度も語りません。どこにあったのかも分かっていません。ヤッファから26キロメートルほどの村Kibbiahだという説がありますが、証拠はありません。
 
 ## あわせて読む
 
-この町を囲む者たち：[[Nadav-fils-de-Yarovʿam|Nādāv]]、[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]。この町を握る者たち：[[Pelishtim|Pəlishtīm]]。
+この町を囲む者たち：[[Nadav-fils-de-Yarovʿam|Nādāv]]（ナーダーヴ）、[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（ʿオㇺリー）。この町を握る者たち：[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）。
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# ʾĂmařyāh、Məřāyōthの息子
+# ʾĂmařyāh（ア˘マㇽヤー）、Məřāyōth（メ˘ラーヨーㇲ゚）の息子
 
 ## 発音
 
@@ -8,32 +8,32 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂmařyāh* / אֲמַרְיָה)。この名は「Yāhは約束した」という意味で、動詞*ʾāmař*、言う、から来ています。*Yāh*は**YHWH**の短い形です。
+(*ʾĂmařyāh* / אֲמַרְיָה)（ア˘マㇽヤー）。この名は「Yāhは約束した」という意味で、動詞*ʾāmař*（アーマㇽ）、言う、から来ています。*Yāh*は**YHWH**の短い形です。
 
-## Dāwidのkohénの祖父
+## Dāwid（ダーウィㇳ゙）のkohén（コヘーン）の祖父
 
-ʾĂmařyāhは、**kohănīm**の家の、[[Merayot|Məřāyōth]]の息子です。息子は[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]]、孫は[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]で、この[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]が[[Dawid|Dāwid]]のもとで聖所に仕えることになります（*歴代誌上* 5:33-34 (6:7-8)）。
+ʾĂmařyāh（ア˘マㇽヤー）は、**kohănīm**（コハ˘ニーㇺ）の家の、[[Merayot|Məřāyōth]]（メ˘ラーヨーㇲ゚）の息子です。息子は[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]]（ア˘ʿヒートゥーヴ）、孫は[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）で、この[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）が[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとで聖所に仕えることになります（*歴代誌上* 5:33-34 (6:7-8)）。
 
-七代先に、同じ一覧は二人目の[[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]]を挙げています。この人もまた、[[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]]という人の父で、[[Tsadoq-pere-de-Shallum|Tsādōq]]という人の祖父です（*歴代誌上* 5:37-38 (6:11-12)）。
+七代先に、同じ一覧は二人目の[[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]]（ア˘マㇽヤー）を挙げています。この人もまた、[[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]]（ア˘ʿヒートゥーヴ）という人の父で、[[Tsadoq-pere-de-Shallum|Tsādōq]]（ツァードーʿㇰ）という人の祖父です（*歴代誌上* 5:37-38 (6:11-12)）。
 
 ## あわせて読む
 
-家：父[[Merayot|Məřāyōth]]。
+家：父[[Merayot|Məřāyōth]]（メ˘ラーヨーㇲ゚）。
 
-息子：[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]]。
+息子：[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]]（ア˘ʿヒートゥーヴ）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh、Bānīの第二の一族の人]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh、Shəfatyāhの息子]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh、ʿĂzařyāhの息子]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh、Ḥizqiyyāhの息子]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh、Ḥèvřōnの息子]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh、一族の長であるkohén]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh（ア˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh（ア˘マㇽヤー）、Shəfatyāh（シェ˘ファㇳヤー）の息子]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh（ア˘マㇽヤー）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh（ア˘マㇽヤー）、Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）の息子]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh（ア˘マㇽヤー）、Ḥèvřōn（ʿヘヴローン）の息子]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh（ア˘マㇽヤー）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
 

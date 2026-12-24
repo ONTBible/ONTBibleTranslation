@@ -1,4 +1,4 @@
-# Kurēnē 的 Shimʿōn
+# Kurēnē（居唻¯内¯）的 Shimʿōn（席姆俄¯恩）
 
 ## 读音
 
@@ -9,41 +9,41 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *n*：要发出来：先发 *o*，再用舌尖抵住上齿龈发 *n*，不要读成 ong。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων）。希腊文转写的是一个希伯来名字，来自 *shāmaʿ*，听见。
+（*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων）（席姆俄¯恩）。希腊文转写的是一个希伯来名字，来自 *shāmaʿ*，听见。
 
 ## 他正从田野回来
 
-Shimʿōn 是 [[Kurene|Kurēnē]] 人，那是非洲的一座城，在 [[Mitsrayim|Mitsřayim]] 西边。那里住着一些 [[Yehudah|Yəhūdīm]]。这一天，他从乡下来到 [[Yerushalayim|Yəřūshālayim]]，正在路上走。士兵们押着 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 出来，要去把他钉十字架。
+Shimʿōn（席姆俄¯恩）是 [[Kurene|Kurēnē]]（居唻¯内¯）人，那是非洲的一座城，在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）西边。那里住着一些 [[Yehudah|Yəhūdīm]]（耶胡¯迪¯姆）。这一天，他从乡下来到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），正在路上走。士兵们押着 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）出来，要去把他钉十字架。
 
-他们拦住 Shimʿōn，逼他背十字架（*马可福音* 15:21）。他并没有自己要求。[[Rome|Rōmē]] 的军队可以随便抓一个过路人去当差。*路加福音* 还说明，他走“*在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 后面*”（*路加福音* 23:26）。
+他们拦住 Shimʿōn（席姆俄¯恩），逼他背十字架（*马可福音* 15:21）。他并没有自己要求。[[Rome|Rōmē]]（喽¯梅¯）的军队可以随便抓一个过路人去当差。*路加福音* 还说明，他走“*在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）后面*”（*路加福音* 23:26）。
 
-## Alexandros 和 Roufos 的父亲
+## Alexandros（娅莱˘克斯娅恩德喽斯）和 Roufos（喽吾福斯）的父亲
 
-*马可福音* 添了一个别处没有的细节：Shimʿōn 是“[[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]] *和 [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]] 的父亲*”。这两个人是谁，他没有说。看来他最早的读者应该认识他们。
+*马可福音* 添了一个别处没有的细节：Shimʿōn（席姆俄¯恩）是“[[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]（娅莱˘克斯娅恩德喽斯）*和 [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]]（喽吾福斯）的父亲*”。这两个人是谁，他没有说。看来他最早的读者应该认识他们。
 
-在写给 [[Rome|Rōmē]] 的一封信里，[[Shaʾul-de-Tarsos|Shāʾūl]] 问候一个 [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]]（*罗马书* 16:13）。他是 Shimʿōn 的儿子吗？没有办法知道，因为这个名字很常见。
+在写给 [[Rome|Rōmē]]（喽¯梅¯）的一封信里，[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）问候一个 [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]]（喽吾福斯；*罗马书* 16:13）。他是 Shimʿōn（席姆俄¯恩）的儿子吗？没有办法知道，因为这个名字很常见。
 
 ## 另见
 
-儿女：[[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]] 和 [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]]。
+儿女：[[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]（娅莱˘克斯娅恩德喽斯）和 [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]]（喽吾福斯）。
 
 ## 同名的人
 
 另有十一个人也叫这个名字。
 
-- [[Shimʿon-de-la-famille-de-Ḥarim|Ḥāřim 家族的 Shimʿōn]]
-- [[Shimʿon-appelé-Niger|Shimʿōn，又叫 Niger]]
-- [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn，Yaʿăqov 的儿子]]
-- [[Shimʿon-fils-de-Yehudah|Shimʿōn，Yəhūdāh 的儿子]]
-- [[Shimʿon-frere-de-Yeshuaʿ|Shimʿōn，Yéshūaʿ 的兄弟]]
-- [[Shimʿon-le-Zele|Shimʿōn，热切的人]]
-- [[Shimʿon-le-lepreux|Shimʿōn，患麻风的人]]
-- [[Shimʿon-le-magicien|Shimʿōn，行法术的人]]
-- [[Shimʿon-le-tanneur|Shimʿōn，制皮匠]]
-- [[Shimʿon-le-tsaddiq|Shimʿōn，tsaddīq]]
-- [[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn，Yəhūdāh Iskariōtēs 的父亲]]
+- [[Shimʿon-de-la-famille-de-Ḥarim|Ḥāřim（海¯哩姆）家族的 Shimʿōn（席姆俄¯恩）]]
+- [[Shimʿon-appelé-Niger|Shimʿōn（席姆俄¯恩），又叫 Niger（尼盖˘洱）]]
+- [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn（席姆俄¯恩），Yaʿăqov（雅亚˘廓弗）的儿子]]
+- [[Shimʿon-fils-de-Yehudah|Shimʿōn（席姆俄¯恩），Yəhūdāh（耶胡¯达¯°）的儿子]]
+- [[Shimʿon-frere-de-Yeshuaʿ|Shimʿōn（席姆俄¯恩），Yéshūaʿ（叶舒¯娅鄂）的兄弟]]
+- [[Shimʿon-le-Zele|Shimʿōn（席姆俄¯恩），热切的人]]
+- [[Shimʿon-le-lepreux|Shimʿōn（席姆俄¯恩），患麻风的人]]
+- [[Shimʿon-le-magicien|Shimʿōn（席姆俄¯恩），行法术的人]]
+- [[Shimʿon-le-tanneur|Shimʿōn（席姆俄¯恩），制皮匠]]
+- [[Shimʿon-le-tsaddiq|Shimʿōn（席姆俄¯恩），tsaddīq（察德迪¯刻）]]
+- [[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn（席姆俄¯恩），Yəhūdāh Iskariōtēs（耶胡¯达¯°·怡斯卡喱欧¯泰¯斯）的父亲]]
 
 ## 我们从哪里知道
 

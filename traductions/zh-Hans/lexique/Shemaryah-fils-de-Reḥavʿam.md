@@ -1,4 +1,4 @@
-# Shəmařyāh，Řəḥavʿām 的儿子
+# Shəmařyāh（舍玛尔雅¯°），Řəḥavʿām（叻海弗亚¯姆）的儿子
 
 ## 读音
 
@@ -9,26 +9,26 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shəmařyāh* / שְׁמַרְיָה）的意思是“Yāh 看守了”。*Yāh* 是 **YHWH** 的简短形式。
+（*Shəmařyāh* / שְׁמַרְיָה）（舍玛尔雅¯°）的意思是“Yāh 看守了”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 坚固城里的王子
 
-Shəmařyāh 是 [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] 和 **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] 的第二个儿子（*历代志下* 11:19）。能作王的儿子只有一个。王把其余的儿子分散到 [[Yehudah|Yəhūdāh]] 和 [[Binyamin|Binyāmin]] 的坚固城里，给他们许多粮食，又为他们寻求许多妻子（*历代志下* 11:23）。Shəmařyāh 大概就这样过了一生，离都城很远。
+Shəmařyāh（舍玛尔雅¯°）是 [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（玛海˘拉思）和 **mèlèkh**（麦列赫） [[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆）的第二个儿子（*历代志下* 11:19）。能作王的儿子只有一个。王把其余的儿子分散到 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）和 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的坚固城里，给他们许多粮食，又为他们寻求许多妻子（*历代志下* 11:23）。Shəmařyāh（舍玛尔雅¯°）大概就这样过了一生，离都城很远。
 
 ## 另见
 
-父母：父亲 [[Reḥavʿam|Řəḥavʿām]]，母亲 [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]。
+父母：父亲 [[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆），母亲 [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（玛海˘拉思）。
 
-兄弟姐妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]、[[Zaham|Zāham]]、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] 和 [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]。
+兄弟姐妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（阿˘维伊雅¯°）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（耶伍¯什）、[[Zaham|Zāham]]（扎¯哈姆）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（亚特塔伊）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（济¯扎¯′）和 [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（舍罗米¯思）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Shemaryah-de-la-famille-de-Ḥarim|Ḥāřim 家族的 Shəmařyāh]]
-- [[Shemaryah-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Shəmařyāh]]
+- [[Shemaryah-de-la-famille-de-Ḥarim|Ḥāřim（海¯哩姆）家族的 Shəmařyāh（舍玛尔雅¯°）]]
+- [[Shemaryah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Shəmařyāh（舍玛尔雅¯°）]]
 
 ## 我们从哪里知道
 

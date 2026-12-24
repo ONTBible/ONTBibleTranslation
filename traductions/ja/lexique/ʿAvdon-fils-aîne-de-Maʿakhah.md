@@ -1,4 +1,4 @@
-# ʿAvdōn、Maʿăkhāhの長男
+# ʿAvdōn（ʿアヴドーン）、Maʿăkhāh（マʿア˘ッハー）の長男
 
 ## 発音
 
@@ -8,28 +8,28 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *n*：はっきり聞こえます。「オ」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿAvdōn* / עַבְדּוֹן)。この名は、おそらく動詞*ʿāvad*、「仕える」、から来ています。
+(*ʿAvdōn* / עַבְדּוֹן)（ʿアヴドーン）。この名は、おそらく動詞*ʿāvad*（ʿアーヴァㇳ゙）、「仕える」、から来ています。
 
-## Givʿōnの長子
+## Givʿōn（ギヴʿオーン）の長子
 
-[[Givʿon|Givʿōn]]は、[[Binyamin|Binyāmin]]の地の大きな町です。ʿAvdōnは、本文が「[[Givʿon|Givʿōn]]の父」と呼ぶ人と、[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]の長子です（*歴代誌上* 8:30と9:36）。
+[[Givʿon|Givʿōn]]（ギヴʿオーン）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の地の大きな町です。ʿAvdōn（ʿアヴドーン）は、本文が「[[Givʿon|Givʿōn]]（ギヴʿオーン）の父」と呼ぶ人と、[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）の長子です（*歴代誌上* 8:30と9:36）。
 
-長子はふつう、二倍の分け前と、父の後に家族を率いる役目を受け取りました。それなのに、一覧は彼の子孫をたどりません。ʿAvdōnを離れて、[[Ner-fils-de-ʾAviʾel|Néř]]の子孫のほうへ行きます。そこから最初の王[[Shaʾul-fils-de-Qish|Shāʾūl]]が出るのです（*歴代誌上* 8:33）。
+長子はふつう、二倍の分け前と、父の後に家族を率いる役目を受け取りました。それなのに、一覧は彼の子孫をたどりません。ʿAvdōn（ʿアヴドーン）を離れて、[[Ner-fils-de-ʾAviʾel|Néř]]（ネーㇽ）の子孫のほうへ行きます。そこから最初の王[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）が出るのです（*歴代誌上* 8:33）。
 
 ## あわせて読む
 
-家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]、父[[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]。
+家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）、父[[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]（イェ˘ʿイーエーㇽ゚）。
 
-兄弟：[[Qish|Qīsh]]、[[Ner-fils-de-ʾAviʾel|Néř]]、[[Tsur-fils-de-Maʿakhah|Tsūř]]、[[Baʿal-fils-de-Maʿakhah|Baʿal]]、[[Nadav-fils-de-Maʿakhah|Nādāv]]、[[Gedor|Gədōř]]、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]、[[Zekher|Zèkhèř]]、[[Miqlot-pere-de-Shimʾah|Miqlōth]]。
+兄弟：[[Qish|Qīsh]]（ʿキーㇱ）、[[Ner-fils-de-ʾAviʾel|Néř]]（ネーㇽ）、[[Tsur-fils-de-Maʿakhah|Tsūř]]（ツゥーㇽ）、[[Baʿal-fils-de-Maʿakhah|Baʿal]]（バʿアㇽ゚）、[[Nadav-fils-de-Maʿakhah|Nādāv]]（ナーダーヴ）、[[Gedor|Gədōř]]（ゲ˘ドーㇽ）、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]（アʿㇵヨー）、[[Zekher|Zèkhèř]]（ゼッヘㇽ）、[[Miqlot-pere-de-Shimʾah|Miqlōth]]（ミʿㇰロ゚ーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[ʿAvdon-fils-de-Hillel|ʿAvdōn、Hillélの息子]]
-- [[ʿAvdon-fils-de-Shashaq|ʿAvdōn、Shāshāqの息子]]
+- [[ʿAvdon-fils-de-Hillel|ʿAvdōn（ʿアヴドーン）、Hillél（ヒッレ゚ーㇽ゚）の息子]]
+- [[ʿAvdon-fils-de-Shashaq|ʿAvdōn（ʿアヴドーン）、Shāshāq（シャーシャーʿㇰ）の息子]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Bəsōdəyāh
+# Bəsōdəyāh（伯索¯得雅¯°）
 
 ## 读音
 
@@ -8,17 +8,17 @@
 - *s*：像“三”(sān)的 s，夹在两个元音之间也一样。后面的 i 读“衣”。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Bəsōdəyāh* / בְּסוֹדְיָה）的意思也许是“在 Yāh 的密谈中”，就是在他肯吐露心事的那个小圈子里。Yāh 是 **YHWH** 的简短形式。
+（*Bəsōdəyāh* / בְּסוֹדְיָה）（伯索¯得雅¯°）的意思也许是“在 Yāh 的密谈中”，就是在他肯吐露心事的那个小圈子里。Yāh 是 **YHWH** 的简短形式。
 
 ## 他的儿子在旧门
 
-[[Yerushalayim|Yəřūshālayim]] 有一座门叫 Yəshānāh 门，“旧的”。有两个人一起修它：[[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]] 和 Bəsōdəyāh 的儿子 [[Meshullam-fils-de-Besodeyah|Məshullām]]（*尼希米记* 3:6）。Bəsōdəyāh 的名字只写在这一节里。圣经里没有别人叫这个名字。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）有一座门叫 Yəshānāh 门，“旧的”。有两个人一起修它：[[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]（约¯雅¯达¯鄂）和 Bəsōdəyāh（伯索¯得雅¯°）的儿子 [[Meshullam-fils-de-Besodeyah|Məshullām]]（默舒勒拉¯姆；*尼希米记* 3:6）。Bəsōdəyāh（伯索¯得雅¯°）的名字只写在这一节里。圣经里没有别人叫这个名字。
 
 ## 另见
 
-儿子：[[Meshullam-fils-de-Besodeyah|Məshullām]]。
+儿子：[[Meshullam-fils-de-Besodeyah|Məshullām]]（默舒勒拉¯姆）。
 
 ## 我们从哪里知道
 

@@ -1661,6 +1661,24 @@ fiche —, et `[[Clé|Nom]]` pour un nom dont les lettres ont bougé :
 *Shemiḥazah*, *gibbarayaʾ*, les idoles du *Ḥăzōn ʾAvřāhām*), les récits datés de
 ce document et les journaux, qui citent les formes de leur temps.
 
+#### Le japonais et le chinois écrivent aussi le mot dans leur écriture — 24 décembre 2026
+
+**Décisions de l'auteur, au sélecteur.** Dans les fiches japonaises et chinoises, la
+forme latine reste, et la transcription du pays se met à côté, entre
+parenthèses : `ʾAvřāhām（アヴラーハーㇺ）`, `ʾAvřāhām（阿弗喇¯哈¯姆）`. Elle paraît
+==partout, à chaque fois==, et non au seul premier emploi. Elle est ==aussi
+rigoureuse que la forme latine== : un programme retrouve la forme latine exacte à
+partir d'elle, sans collision.
+
+- **YHWH** n'en reçoit jamais : elle choisirait des voyelles.
+- Elle ==se produit, elle ne s'écrit pas à la main== :
+  `scripts/transcriptions/poser.py` la pose sur des fiches nues. Les tables, leurs
+  sources et leurs doutes sont dans `kana.md` et `hanzi.md`, au même endroit.
+- Le lecteur reçoit la règle de lecture dans la fiche `prononciation`.
+- Ne jamais appliquer NFKC à ces formes : il réécrit leurs marques.
+- ==Aucun locuteur ne les a encore relues==, et l'ONT n'a trouvé aucun système
+  antérieur de ce genre pour l'hébreu.
+
 #### La réforme du 16 décembre 2026 — une seule graphie pour tout le corpus
 
 **Décisions de l'auteur, réunies le 16 décembre 2026** pour régler d'un seul
@@ -3175,7 +3193,7 @@ Ce glossaire est **immuable**. Chaque terme hébreu a sa traduction française f
 |---|---|---|---|
 | בָּרָא | *baraʾ* | orchestrer | Inaugurer dans l'existence fonctionnelle. À cette forme (le qal), le sujet est toujours Elohim, et aucune matière première n'est mentionnée. « Inaugurer dans la fonction » est la lecture de John Walton, que l'ONT suit et que d'autres contestent. |
 | עָשָׂה | *ʿasah* | mettre en place / accomplir | Réaliser concrètement. Dimension structurelle de la parole divine. |
-| יָצַר | *yatsar* | façonner | Verbe du potier. Acte matériel et artisanal. Toujours suivi d'une matière première. |
+| יָצַר | *yatsar* | façonner | Verbe du potier : donner une forme. *Genèse* 2:7 et 2:19 nomment la matière ; elle ne l'est pas toujours (*Ésaïe* 45:7, la lumière ; *Psaumes* 94:9, l'œil). |
 | אָמַר | *ʾamar/wa-yoʾmer* | formuler | Parole performative — qui en s'énonçant accomplit ce qu'elle énonce. |
 | דִּבֶּר | *dibber/wa-yedabber* | parla | De la même racine que **davar**. Communication relationnelle directe, adressée à quelqu'un. Non pas la parole cosmique performative de *wayomer* — la parole dans sa dimension d'adresse personnelle. Rendu "parla" pour maintenir la distinction avec "formula" (*wayomer*). |
 | רָאָה | *raʾah/wa-yarʾ* | examiner | Regard évaluateur du maître d'œuvre — inspection fonctionnelle. |

@@ -1,4 +1,4 @@
-# Yāfīaʿ，Dāwid 的儿子
+# Yāfīaʿ（雅¯菲¯娅鄂），Dāwid（达¯威德）的儿子
 
 ## 读音
 
@@ -7,27 +7,27 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *a*：词尾这个小小的 *a* 是自己带出来的，因为发最后一个音之前，嘴必须先张开。不要重读它。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yāfīaʿ* / יָפִיעַ）。这个名字很像一个动词，意思是“发亮，放出光彩”。那么它就是“他发亮”。
+（*Yāfīaʿ* / יָפִיעַ）（雅¯菲¯娅鄂）。这个名字很像一个动词，意思是“发亮，放出光彩”。那么它就是“他发亮”。
 
 ## 儿子、王和村子都用过的名字
 
-[[Dawid|Dāwid]] 在 [[Yerushalayim|Yəřūshālayim]] 生的儿子里，有一个叫 Yāfīaʿ。在名单上，他总是跟在 [[Nefeg-fils-de-Dawid|Nèfèg]] 后面（*撒母耳记下* 5:15；*历代志上* 3:7）。他母亲的名字没有写，他的事也没有讲。
+[[Dawid|Dāwid]]（达¯威德）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）生的儿子里，有一个叫 Yāfīaʿ（雅¯菲¯娅鄂）。在名单上，他总是跟在 [[Nefeg-fils-de-Dawid|Nèfèg]]（聂斐格）后面（*撒母耳记下* 5:15；*历代志上* 3:7）。他母亲的名字没有写，他的事也没有讲。
 
-在他以前很久，当地就有这个名字。[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] 的时代，[[Lakhish|Lākhīsh]] 的一位 **mèlèkh** 叫这个名字（*约书亚记* 10:3），还有一个村子也叫这个名字。
+在他以前很久，当地就有这个名字。[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）的时代，[[Lakhish|Lākhīsh]]（拉¯辉¯什）的一位 **mèlèkh**（麦列赫）叫这个名字（*约书亚记* 10:3），还有一个村子也叫这个名字。
 
 ## 另见
 
-家人：父亲 [[Dawid|Dāwid]]。
+家人：父亲 [[Dawid|Dāwid]]（达¯威德）。
 
-兄弟姐妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]、[[Kilʾav|Kilʾāv]]、[[ʾAvshalom|ʾAvshālōm]]、[[ʾAdoniyyah|ʾĂdoniyyāhū]]、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]、[[Yitreʿam|Yithřəʿām]]、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]、[[Shovav-fils-de-Dawid|Shōvāv]]、[[Natan-fils-de-Dawid|Nāthān]]、[[Shelomoh|Shəlomoh]]、[[Yivḥar|Yivḥāř]]、[[ʾElishuaʿ|ʾĔlīshūaʿ]]，还有其他人。
+兄弟姐妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（阿姆诺¯恩）、[[Kilʾav|Kilʾāv]]（基勒阿¯弗）、[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（阿˘多尼伊雅¯胡¯）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（舍法特雅¯°）、[[Yitreʿam|Yithřəʿām]]（易思叻亚¯姆）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（沙姆穆¯娅鄂）、[[Shovav-fils-de-Dawid|Shōvāv]]（硕¯瓦¯弗）、[[Natan-fils-de-Dawid|Nāthān]]（纳¯撒¯恩）、[[Shelomoh|Shəlomoh]]（舍罗摩°）、[[Yivḥar|Yivḥāř]]（易弗海¯尔）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（艾˘利¯舒¯娅鄂），还有其他人。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yafiaʿ-melekh-de-Lakhish|Yāfīaʿ，Lākhīsh 的 mèlèkh]]
+- [[Yafiaʿ-melekh-de-Lakhish|Yāfīaʿ（雅¯菲¯娅鄂），Lākhīsh（拉¯辉¯什）的 mèlèkh（麦列赫）]]
 
 ## 我们从哪里知道
 

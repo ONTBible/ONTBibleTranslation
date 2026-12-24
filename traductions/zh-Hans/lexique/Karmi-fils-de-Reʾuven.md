@@ -1,4 +1,4 @@
-# Kařmī，Řəʾūvén 的儿子
+# Kařmī（卡尔米¯），Řəʾūvén（叻乌¯韦恩）的儿子
 
 ## 读音
 
@@ -6,33 +6,33 @@
 
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Kařmī* / כַּרְמִי）。这个名字来自 *kèřèm*，葡萄园。意思也许是“种葡萄的人”。
+（*Kařmī* / כַּרְמִי）（卡尔米¯）。这个名字来自 *kèřèm*，葡萄园。意思也许是“种葡萄的人”。
 
 ## 四个里的最后一个
 
-[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] 是 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] 的长子。他有四个儿子，Kařmī 总是排在名单最后（*创世记* 46:9；*出埃及记* 6:14；*历代志上* 5:3）。没有哪一节讲过他做了什么。
+[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（叻乌¯韦恩）是 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）的长子。他有四个儿子，Kařmī（卡尔米¯）总是排在名单最后（*创世记* 46:9；*出埃及记* 6:14；*历代志上* 5:3）。没有哪一节讲过他做了什么。
 
-全家被饥荒所迫，离开 [[Kenaʿan|Kənaʿan]]，到 [[Mitsrayim|Mitsřayim]] 去投奔 [[Yosef-fils-de-Yaʿaqov|Yōséf]]，他也在这一路上。那一天，数出来一共七十人。
+全家被饥荒所迫，离开 [[Kenaʿan|Kənaʿan]]（柯纳亚恩），到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）去投奔 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫），他也在这一路上。那一天，数出来一共七十人。
 
 ## 用他的名字称呼的宗族
 
-许多年以后，百姓从 [[Mitsrayim|Mitsřayim]] 出来了，在 [[Yarden|Yařdén]] 河边扎营。[[Mosheh|Moshèh]] 叫人数点能打仗的男人。那时 Kařmī 的后代成了“*Kařmī 的宗族*”（*民数记* 26:6）。
+许多年以后，百姓从 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）出来了，在 [[Yarden|Yařdén]]（雅尔代恩）河边扎营。[[Mosheh|Moshèh]]（摩榭°）叫人数点能打仗的男人。那时 Kařmī（卡尔米¯）的后代成了“*Kařmī（卡尔米¯）的宗族*”（*民数记* 26:6）。
 
-另一个 [[Karmi-fils-de-Zavdi|Kařmī]] 属于 [[Yehudah|Yəhūdāh]] 支派。他的儿子 [[ʿAkhan|ʿĀkhān]] 偷了 [[Yeriḥo|Yəřīḥō]] 的一部分战利品（*约书亚记* 7:1）。这两家人不要弄混。
+另一个 [[Karmi-fils-de-Zavdi|Kařmī]]（卡尔米¯）属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派。他的儿子 [[ʿAkhan|ʿĀkhān]]（亚¯桦¯恩）偷了 [[Yeriḥo|Yəřīḥō]]（耶哩¯豁¯）的一部分战利品（*约书亚记* 7:1）。这两家人不要弄混。
 
 ## 另见
 
-家人：父亲 [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]。
+家人：父亲 [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（叻乌¯韦恩）。
 
-兄弟：[[Palluʾ|Pallūʾ]]、[[Ḥetsron-fils-de-Reʾuven|Ḥètsřōn]] 和 [[Ḥanokh-fils-de-Reʾuven|Ḥănōkh]]。
+兄弟：[[Palluʾ|Pallūʾ]]（帕勒鲁¯′）、[[Ḥetsron-fils-de-Reʾuven|Ḥètsřōn]]（鹤茨啰¯恩）和 [[Ḥanokh-fils-de-Reʾuven|Ḥănōkh]]（海˘诺¯赫）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Karmi-fils-de-Zavdi|Kařmī，Zavdī 的儿子]]
+- [[Karmi-fils-de-Zavdi|Kařmī（卡尔米¯），Zavdī（扎弗迪¯）的儿子]]
 
 ## 我们从哪里知道
 

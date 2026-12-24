@@ -1,4 +1,4 @@
-# Būz、Nāḥōřの息子
+# Būz（ブーㇲ゙）、Nāḥōř（ナーʿホーㇽ）の息子
 
 ## 発音
 
@@ -6,27 +6,27 @@
 
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Būz* / בּוּז)。この名の意味は分かっていません。
+(*Būz* / בּוּז)（ブーㇲ゙）。この名の意味は分かっていません。
 
 ## 長子の弟
 
-Būzは、[[Naḥor-fils-de-Teraḥ|Nāḥōř]]と[[Milkah|Milkāh]]の二番目の息子です。この節は、兄を通して彼を紹介します。「*その長子[[ʿUts-fils-de-Naḥor|ʿŪts]]と、その弟Būz*」（*創世記* 22:21）。
+Būz（ブーㇲ゙）は、[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）と[[Milkah|Milkāh]]（ミㇽ゚カー）の二番目の息子です。この節は、兄を通して彼を紹介します。「*その長子[[ʿUts-fils-de-Naḥor|ʿŪts]]（ʿウーツ）と、その弟Būz*（ブーㇲ゙）」（*創世記* 22:21）。
 
-この名は*ヨブ記*にまた現れます。[[ʾIyyov|ʾIyyōv]]に腹を立てる若者は、[[Barakhʾel|Bařakhʾél]]の息子[[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]]で、「*Būzī*」、つまりBūzの人と呼ばれます（*ヨブ記* 32:2）。彼はこのBūzの子孫なのでしょうか。本文ははっきり言っていません。
+この名は*ヨブ記*にまた現れます。[[ʾIyyov|ʾIyyōv]]（イッヨーヴ）に腹を立てる若者は、[[Barakhʾel|Bařakhʾél]]（バラッㇵエーㇽ゚）の息子[[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]]（エ˘リ゚ーフーʾ）で、「*Būzī*（ブーズィー）」、つまりBūz（ブーㇲ゙）の人と呼ばれます（*ヨブ記* 32:2）。彼はこのBūz（ブーㇲ゙）の子孫なのでしょうか。本文ははっきり言っていません。
 
 ## あわせて読む
 
-両親：父[[Naḥor-fils-de-Teraḥ|Nāḥōř]]、母[[Milkah|Milkāh]]。
+両親：父[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）、母[[Milkah|Milkāh]]（ミㇽ゚カー）。
 
-兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]、[[Kesed|Kèsèd]]、[[Ḥazo|Ḥăzō]]、[[Pildash|Pildāsh]]、[[Yidlaf|Yidlāf]]、[[Betuʾel|Bəthūʾél]]、[[Tevaḥ|Tèvaḥ]]、[[Gaḥam]]、[[Taḥash-fils-de-Naḥor|Taḥash]]、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]。
+兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（ʿウーツ）、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]（ʿケ˘ムーエーㇽ゚）、[[Kesed|Kèsèd]]（ケセㇳ゙）、[[Ḥazo|Ḥăzō]]（ʿハ˘ゾー）、[[Pildash|Pildāsh]]（ピㇽ゚ダーㇱ）、[[Yidlaf|Yidlāf]]（イィㇳ゙ラ゚ーㇷ）、[[Betuʾel|Bəthūʾél]]（ベ˘ス゚ーエーㇽ゚）、[[Tevaḥ|Tèvaḥ]]（テヴァʿㇵ）、[[Gaḥam]]（ガʿハㇺ）、[[Taḥash-fils-de-Naḥor|Taḥash]]（タʿハㇱ）、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（マʿア˘ッハー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Buz-de-la-tribu-de-Gad|Būz、Gādの部族の人]]
+- [[Buz-de-la-tribu-de-Gad|Būz（ブーㇲ゙）、Gād（ガーㇳ゙）の部族の人]]
 
 ## どうして分かるのか
 

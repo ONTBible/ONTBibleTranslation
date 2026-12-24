@@ -1,4 +1,4 @@
-# 第二个 Bānī 家族的 Shəmařyāh
+# 第二个 Bānī（巴¯尼¯）家族的 Shəmařyāh（舍玛尔雅¯°）
 
 ## 读音
 
@@ -9,20 +9,20 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shəmařyāh* / שְׁמַרְיָה）的意思是“**YHWH** 看守了”，他保护了。
+（*Shəmařyāh* / שְׁמַרְיָה）（舍玛尔雅¯°）的意思是“**YHWH** 看守了”，他保护了。
 
 ## 调查里出现两次
 
-这个名字第一次出现，是在 [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] 家那一行的末尾；那是[[Shemaryah-de-la-famille-de-Ḥarim|另一个 Shəmařyāh]]（*以斯拉记* 10:32）。这一个属于 [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] 家族，这次调查里牵涉人数最多的一家。他排第二十四，后面只剩三个名字（*以斯拉记* 10:41）。他的妻子是别的民族的人。圣经没有再说别的。
+这个名字第一次出现，是在 [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（海¯哩姆）家那一行的末尾；那是[[Shemaryah-de-la-famille-de-Ḥarim|另一个 Shəmařyāh（舍玛尔雅¯°）]]（*以斯拉记* 10:32）。这一个属于 [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（巴¯尼¯）家族，这次调查里牵涉人数最多的一家。他排第二十四，后面只剩三个名字（*以斯拉记* 10:41）。他的妻子是别的民族的人。圣经没有再说别的。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Shemaryah-de-la-famille-de-Ḥarim|Ḥāřim 家族的 Shəmařyāh]]
-- [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh，Řəḥavʿām 的儿子]]
+- [[Shemaryah-de-la-famille-de-Ḥarim|Ḥāřim（海¯哩姆）家族的 Shəmařyāh（舍玛尔雅¯°）]]
+- [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh（舍玛尔雅¯°），Řəḥavʿām（叻海弗亚¯姆）的儿子]]
 
 ## 我们从哪里知道
 

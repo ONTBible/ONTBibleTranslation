@@ -1,30 +1,30 @@
-# Kalkol、Māḥōlの息子
+# Kalkol（カㇽ゚コㇽ゚）、Māḥōl（マーʿホーㇽ゚）の息子
 
 ## 発音
 
 *kal-KOL* — *KOL*を強く発音します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Kalkol* / כַּלְכֹּל)。この名は、誰かを養う、支える、という動詞*kilkél*から来ているのかもしれません。
+(*Kalkol* / כַּלְכֹּל)（カㇽ゚コㇽ゚）。この名は、誰かを養う、支える、という動詞*kilkél*から来ているのかもしれません。
 
 ## 知恵をはかる物差し
 
-[[Shelomoh|Shəlomoh]]がどれほど知恵があるか、どう言えばよいでしょうか。本文は彼を四人の男と比べます。[[ʾEtan-l-ʾEzraḥi|ʾÉthān]]、[[Heman-fils-de-Maḥol|Hémān]]、Kalkol、[[Dardaʿ|Dařdaʿ]]です。彼は「*すべての人よりも知恵があった*」、この人々よりもです（*列王記上* 5:11 (4:31)）。ですから、彼らの評判は高かったはずです。けれどもKalkolと[[Dardaʿ|Dařdaʿ]]の二人の言葉は、一つも残っていません。
+[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）がどれほど知恵があるか、どう言えばよいでしょうか。本文は彼を四人の男と比べます。[[ʾEtan-l-ʾEzraḥi|ʾÉthān]]（エーサ゚ーン）、[[Heman-fils-de-Maḥol|Hémān]]（ヘーマーン）、Kalkol（カㇽ゚コㇽ゚）、[[Dardaʿ|Dařdaʿ]]（ダㇽダʿァ）です。彼は「*すべての人よりも知恵があった*」、この人々よりもです（*列王記上* 5:11 (4:31)）。ですから、彼らの評判は高かったはずです。けれどもKalkol（カㇽ゚コㇽ゚）と[[Dardaʿ|Dařdaʿ]]（ダㇽダʿァ）の二人の言葉は、一つも残っていません。
 
-[[Yehudah|Yəhūdāh]]の部族には、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]の息子である[[Kalkol-fils-de-Zeraḥ|Kalkol]]もいます（*歴代誌上* 2:6）。同じ人かもしれません。
+[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族には、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（ゼラʿㇵ）の息子である[[Kalkol-fils-de-Zeraḥ|Kalkol]]（カㇽ゚コㇽ゚）もいます（*歴代誌上* 2:6）。同じ人かもしれません。
 
 ## あわせて読む
 
-家：父[[Maḥol|Māḥōl]]。
+家：父[[Maḥol|Māḥōl]]（マーʿホーㇽ゚）。
 
-兄弟：[[ʾEtan-l-ʾEzraḥi|ʾÉthān]]、[[Heman-fils-de-Maḥol|Hémān]]、[[Dardaʿ|Dařdaʿ]]。
+兄弟：[[ʾEtan-l-ʾEzraḥi|ʾÉthān]]（エーサ゚ーン）、[[Heman-fils-de-Maḥol|Hémān]]（ヘーマーン）、[[Dardaʿ|Dařdaʿ]]（ダㇽダʿァ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Kalkol-fils-de-Zeraḥ|Kalkol、Zèřaḥの息子]]
+- [[Kalkol-fils-de-Zeraḥ|Kalkol（カㇽ゚コㇽ゚）、Zèřaḥ（ゼラʿㇵ）の息子]]
 
 ## どうして分かるのか
 

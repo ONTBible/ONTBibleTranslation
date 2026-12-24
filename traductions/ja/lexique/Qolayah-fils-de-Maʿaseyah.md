@@ -1,4 +1,4 @@
-# Qōlāyāh、Maʿăséyāhの息子
+# Qōlāyāh（ʿコーラ゚ーヤー）、Maʿăséyāh（マʿア˘セーヤー）の息子
 
 ## 発音
 
@@ -7,25 +7,25 @@
 - *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Qōlāyāh* / קוֹלָיָה)は「Yāhの声」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Qōlāyāh* / קוֹלָיָה)（ʿコーラ゚ーヤー）は「Yāhの声」という意味です。*Yāh*は**YHWH**の短い形です。
 
-## Sallūʾの四代前の先祖
+## Sallūʾ（サッル゚ーʾ）の四代前の先祖
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の時代、[[Binyamin|Binyāmin]]の男928人が[[Yerushalayim|Yəřūshālayim]]に住んでいます（*ネヘミヤ記* 11:8）。最初に名が挙がるのは[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]です。その家系をさかのぼると、四番目にQōlāyāhがいます（*ネヘミヤ記* 11:7）。[[Bavel|Bāvèl]]への捕囚の前か、その間に生きた人のはずです。年代は何も示されていません。[[Qolayah-pere-d-ʾAḥʾav|もう一人のQōlāyāh]]は、捕囚にいた男の父として、[[Yirmeyahu|Yiřməyāhū]]が名を挙げています（*エレミヤ書* 29:21）。
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代、[[Binyamin|Binyāmin]]（ビンヤーミン）の男928人が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいます（*ネヘミヤ記* 11:8）。最初に名が挙がるのは[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]（サッル゚ーʾ）です。その家系をさかのぼると、四番目にQōlāyāh（ʿコーラ゚ーヤー）がいます（*ネヘミヤ記* 11:7）。[[Bavel|Bāvèl]]（バーヴェㇽ゚）への捕囚の前か、その間に生きた人のはずです。年代は何も示されていません。[[Qolayah-pere-d-ʾAḥʾav|もう一人のQōlāyāh（ʿコーラ゚ーヤー）]]は、捕囚にいた男の父として、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）が名を挙げています（*エレミヤ書* 29:21）。
 
 ## あわせて読む
 
-家：父[[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh]]。
+家：父[[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh]]（マʿア˘セーヤー）。
 
-息子：[[Pedayah-fils-de-Qolayah|Pədāyāh]]。
+息子：[[Pedayah-fils-de-Qolayah|Pədāyāh]]（ペ˘ダーヤー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh、ʾAḥʾāvの父]]
+- [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh（ʿコーラ゚ーヤー）、ʾAḥʾāv（アʿㇵアーヴ）の父]]
 
 ## どうして分かるのか
 

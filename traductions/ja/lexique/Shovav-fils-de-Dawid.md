@@ -1,4 +1,4 @@
-# Shōvāv、Dāwidの息子
+# Shōvāv（ショーヴァーヴ）、Dāwid（ダーウィㇳ゙）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *sh*：「シャ」の最初の音です。
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shōvāv* / שׁוֹבָב)。同じ語が「反抗する者」、背を向ける人、という意味を持ちます。*エレミヤ書* 3:14がそのように使っています。どうして子どもがこの名をもらったのかは、分かっていません。
+(*Shōvāv* / שׁוֹבָב)（ショーヴァーヴ）。同じ語が「反抗する者」、背を向ける人、という意味を持ちます。*エレミヤ書* 3:14がそのように使っています。どうして子どもがこの名をもらったのかは、分かっていません。
 
-## Yəřūshālayim生まれ
+## Yəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）生まれ
 
-[[Yerushalayim|Yəřūshālayim]]で生まれた[[Dawid|Dāwid]]の息子たちの一覧は、いつもShōvāvを、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]と[[Natan-fils-de-Dawid|Nāthān]]の間、二番目に置いています（*サムエル記下* 5:14）。*歴代誌上* 3:5によれば、母は[[Bat-Shevaʿ|Bath-Shèvaʿ]]です。ですから、父も母も[[Shelomoh|Shəlomoh]]と同じ兄弟です。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で生まれた[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子たちの一覧は、いつもShōvāv（ショーヴァーヴ）を、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（シャㇺムーァʿ）と[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）の間、二番目に置いています（*サムエル記下* 5:14）。*歴代誌上* 3:5によれば、母は[[Bat-Shevaʿ|Bath-Shèvaʿ]]（バㇲ゚＝シェヴァʿァ）です。ですから、父も母も[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）と同じ兄弟です。
 
 彼がどう生きたのかは、どの書にも残っていません。
 
 ## あわせて読む
 
-両親：父[[Dawid|Dāwid]]、母[[Bat-Shevaʿ|Bath-Shèvaʿ]]。
+両親：父[[Dawid|Dāwid]]（ダーウィㇳ゙）、母[[Bat-Shevaʿ|Bath-Shèvaʿ]]（バㇲ゚＝シェヴァʿァ）。
 
-兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]、[[Kilʾav|Kilʾāv]]、[[ʾAvshalom|ʾAvshālōm]]、[[ʾAdoniyyah|ʾĂdoniyyāhū]]、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]、[[Yitreʿam|Yithřəʿām]]、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]、[[Natan-fils-de-Dawid|Nāthān]]、[[Shelomoh|Shəlomoh]]、[[Yivḥar|Yivḥāř]]、[[ʾElishuaʿ|ʾĔlīshūaʿ]]、[[Nefeg-fils-de-Dawid|Nèfèg]]、ほか。
+兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）、[[Kilʾav|Kilʾāv]]（キㇽ゚アーヴ）、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（シェ˘ファㇳヤー）、[[Yitreʿam|Yithřəʿām]]（イィㇲ゚レ˘ʿアーㇺ）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（シャㇺムーァʿ）、[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、[[Yivḥar|Yivḥāř]]（イィヴʿハーㇽ）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（エ˘リ゚ーシューァʿ）、[[Nefeg-fils-de-Dawid|Nèfèg]]（ネフェㇰ゙）、ほか。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Shovav-fils-de-Kalev|Shōvāv、Kālévの息子]]
+- [[Shovav-fils-de-Kalev|Shōvāv（ショーヴァーヴ）、Kālév（カーレ゚ーヴ）の息子]]
 
 ## どうして分かるのか
 

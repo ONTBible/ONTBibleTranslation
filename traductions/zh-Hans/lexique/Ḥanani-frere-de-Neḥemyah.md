@@ -1,4 +1,4 @@
-# Ḥănānī，Nəḥèmyāh 的兄弟
+# Ḥănānī（海˘纳¯尼¯），Nəḥèmyāh（讷鹤姆雅¯°）的兄弟
 
 ## 读音
 
@@ -6,32 +6,32 @@
 
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥănānī* / חֲנָנִי）来自动词 *ḥānan*，向某人施恩惠。
+（*Ḥănānī* / חֲנָנִי）（海˘纳¯尼¯）来自动词 *ḥānan*（海¯纳恩），向某人施恩惠。
 
 ## 让人流泪的消息
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 在 [[Shushan|Shūshan]]，离 [[Yerushalayim|Yəřūshālayim]] 很远。Ḥănānī，“*我的一个兄弟*”，和几个人从 [[Yehudah|Yəhūdāh]] 来了（*尼希米记* 1:2）。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 向他们打听消息。消息很坏：城墙有了缺口，城门烧掉了。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 坐下来哭。==几个月以后，他请求 **mèlèkh**，就是王，准他去重建那座城==（*尼希米记* 2:5）。
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）在 [[Shushan|Shūshan]]（舒¯沙恩），离 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）很远。Ḥănānī（海˘纳¯尼¯），“*我的一个兄弟*”，和几个人从 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）来了（*尼希米记* 1:2）。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）向他们打听消息。消息很坏：城墙有了缺口，城门烧掉了。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）坐下来哭。==几个月以后，他请求 **mèlèkh**（麦列赫），就是王，准他去重建那座城==（*尼希米记* 2:5）。
 
-## 看守 Yəřūshālayim 的人
+## 看守 Yəřūshālayim（耶噜¯沙¯拉易姆）的人
 
-城墙修好了。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 把守城的事交给两个人：Ḥănānī，“*我的兄弟*”，和 [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh]]，堡垒的 **sař**，就是那里的长官（*尼希米记* 7:2）。要等太阳晒热了，城门才打开（*尼希米记* 7:3）。在希伯来文里，“兄弟”也可以指远一些的亲戚。在这里，这个词出现了两次，没有什么理由非要作别的理解不可。
+城墙修好了。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）把守城的事交给两个人：Ḥănānī（海˘纳¯尼¯），“*我的兄弟*”，和 [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh]]（海˘纳恩雅¯°），堡垒的 **sař**（萨尔），就是那里的长官（*尼希米记* 7:2）。要等太阳晒热了，城门才打开（*尼希米记* 7:3）。在希伯来文里，“兄弟”也可以指远一些的亲戚。在这里，这个词出现了两次，没有什么理由非要作别的理解不可。
 
 ## 另见
 
-家人：父亲 [[Ḥakhalyah|Ḥăkhalyāh]]。
+家人：父亲 [[Ḥakhalyah|Ḥăkhalyāh]]（海˘桦勒雅¯°）。
 
-兄弟：[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]。
+兄弟：[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Ḥanani-fils-de-Heman|Ḥănānī，Hémān 的儿子]]
-- [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī，ʾImméř 家族的 kohén]]
-- [[Ḥanani|Ḥănānī，看见异象的人]]
-- [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī，城墙庆典上的乐手]]
+- [[Ḥanani-fils-de-Heman|Ḥănānī（海˘纳¯尼¯），Hémān（亥玛¯恩）的儿子]]
+- [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī（海˘纳¯尼¯），ʾImméř（以姆梅尔）家族的 kohén（科亥恩）]]
+- [[Ḥanani|Ḥănānī（海˘纳¯尼¯），看见异象的人]]
+- [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī（海˘纳¯尼¯），城墙庆典上的乐手]]
 
 ## 我们从哪里知道
 

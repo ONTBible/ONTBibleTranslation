@@ -1,4 +1,4 @@
-# ʿUzzī，Bèlaʿ 的儿子
+# ʿUzzī（伍兹济¯），Bèlaʿ（别拉鄂）的儿子
 
 ## 读音
 
@@ -8,32 +8,32 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *zz*：在这个字母上停留片刻；z 是浊音，像英语 zoo 的 z。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿUzzī* / עֻזִּי）。这个名字和 *ʿoz* 这个词有关，意思是力量。
+（*ʿUzzī* / עֻזִּי）（伍兹济¯）。这个名字和 *ʿoz* 这个词有关，意思是力量。
 
 ## 名字几乎一样的两兄弟
 
-ʿUzzī 是 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] 的第二个儿子。第三个叫 [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]：是同一个词，后面再加上帝的名字（*历代志上* 7:7）。他们家属于 [[Binyamin|Binyāmin]] 支派，有 22034 名战士。
+ʿUzzī（伍兹济¯）是 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）的第二个儿子。第三个叫 [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（伍兹济¯埃勒）：是同一个词，后面再加上帝的名字（*历代志上* 7:7）。他们家属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派，有 22034 名战士。
 
-往上几行，另一个 [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] 是 [[Yissakhar|Yissākhāř]] 一个家族的首领（*历代志上* 7:2）。
+往上几行，另一个 [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（伍兹济¯）是 [[Yissakhar|Yissākhāř]]（易斯萨¯桦¯尔）一个家族的首领（*历代志上* 7:2）。
 
 ## 另见
 
-家人：父亲 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]。
+家人：父亲 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]、[[ʿIri|ʿĪřī]]、[[ʾAddar|ʾAddāř]]、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] 和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（阿尔德）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（纳亚˘玛¯恩）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（艾茨博¯恩）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（伍兹济¯埃勒）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（耶哩¯摩¯思）、[[ʿIri|ʿĪřī]]（依¯哩¯）、[[ʾAddar|ʾAddāř]]（阿德达¯尔）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（盖喇¯′）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（阿˘维¯胡¯德）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（阿˘维¯舒¯娅鄂）和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]（阿˘豁¯娅合）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|Yədaʿyāh 家族的 ʿUzzī]]
-- [[ʿUzzi-fils-de-Buqqi|ʿUzzī，Buqqī 的儿子]]
-- [[ʿUzzi-fils-de-Bani|ʿUzzī，Bānī 的儿子]]
-- [[ʿUzzi-fils-de-Mikhri|ʿUzzī，Mikhřī 的儿子]]
-- [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī，Tōlāʿ 的儿子]]
-- [[ʿUzzi-present-à-la-fête-du-mur|ʿUzzī，出席城墙庆典的人]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|Yədaʿyāh（耶达鄂雅¯°）家族的 ʿUzzī（伍兹济¯）]]
+- [[ʿUzzi-fils-de-Buqqi|ʿUzzī（伍兹济¯），Buqqī（布刻季¯）的儿子]]
+- [[ʿUzzi-fils-de-Bani|ʿUzzī（伍兹济¯），Bānī（巴¯尼¯）的儿子]]
+- [[ʿUzzi-fils-de-Mikhri|ʿUzzī（伍兹济¯），Mikhřī（米赫哩¯）的儿子]]
+- [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī（伍兹济¯），Tōlāʿ（托¯拉¯鄂）的儿子]]
+- [[ʿUzzi-present-à-la-fête-du-mur|ʿUzzī（伍兹济¯），出席城墙庆典的人]]
 
 ## 我们从哪里知道
 

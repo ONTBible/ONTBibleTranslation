@@ -1,4 +1,4 @@
-# Yəshaʿyāhū，Yədūthūn 的儿子
+# Yəshaʿyāhū（耶沙鄂雅¯胡¯），Yədūthūn（耶杜¯素¯恩）的儿子
 
 ## 读音
 
@@ -10,25 +10,25 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəshaʿyāhū* / יְשַׁעְיָהוּ）的意思是“Yāhū 的解救”。*Yāhū* 是 **YHWH** 的简短形式。
+（*Yəshaʿyāhū* / יְשַׁעְיָהוּ）（耶沙鄂雅¯胡¯）的意思是“Yāhū 的解救”。*Yāhū* 是 **YHWH** 的简短形式。
 
-## 和那位大 nāvīʾ 同名
+## 和那位大 nāvīʾ（纳¯维¯′）同名
 
-Dāwid 以后过了很久，有一位 **nāvīʾ**，传 **YHWH** 话语的人，也叫 [[Yeshaʿyahu|Yəshaʿyāhū]]。有一整卷书用他的名字。这一位是乐手。他是 [[Yedutun|Yədūthūn]] 的第三个儿子，父亲弹里拉琴，指挥儿子们（*历代志上* 25:3）。抽签给了他第八个唱歌的班次。他和家里另外十一个人一起当班（*历代志上* 25:15）。
+Dāwid（达¯威德）以后过了很久，有一位 **nāvīʾ**（纳¯维¯′），传 **YHWH** 话语的人，也叫 [[Yeshaʿyahu|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）。有一整卷书用他的名字。这一位是乐手。他是 [[Yedutun|Yədūthūn]]（耶杜¯素¯恩）的第三个儿子，父亲弹里拉琴，指挥儿子们（*历代志上* 25:3）。抽签给了他第八个唱歌的班次。他和家里另外十一个人一起当班（*历代志上* 25:15）。
 
 ## 另见
 
-家人：父亲 [[Yedutun|Yədūthūn]]。
+家人：父亲 [[Yedutun|Yədūthūn]]（耶杜¯素¯恩）。
 
-兄弟：[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]、[[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]]、[[Gedalyahu-fils-de-Yedutun|Gədalyāhū]]、[[Tseri|Tsəřī]] 和 [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]]。
+兄弟：[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）、[[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]]（玛特提思雅¯胡¯）、[[Gedalyahu-fils-de-Yedutun|Gədalyāhū]]（葛达勒雅¯胡¯）、[[Tseri|Tsəřī]]（策哩¯）和 [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]]（海˘沙弗雅¯胡¯）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yeshaʿyahu|Yəshaʿyāhū，ʾĀmōts 的儿子]]
+- [[Yeshaʿyahu|Yəshaʿyāhū（耶沙鄂雅¯胡¯），ʾĀmōts（阿¯摩¯茨）的儿子]]
 
 ## 我们从哪里知道
 

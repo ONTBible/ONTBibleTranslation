@@ -1,31 +1,31 @@
-# Bānī、Bānīの第二の一族の人
+# Bānī（バーニー）、Bānī（バーニー）の第二の一族の人
 
 ## 発音
 
 *ba-NI* — *NI*を強く発音します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bānī* / בָּנִי)は、動詞*bānāh*（建てる）から来ているのかもしれません。
+(*Bānī* / בָּנִי)（バーニー）は、動詞*bānāh*（バーナー；建てる）から来ているのかもしれません。
 
 ## 自分の一族の名を持つ人
 
-一覧は、この男たちを「*Bānīの子らから*」の下にまとめています（*エズラ記* 10:34）。四節あと、十三番目に、そのうちの一人が、自分もBānīという名で出てきます（*エズラ記* 10:38）。[[Bani-ancêtre-de-la-famille-de-Maʿaday|先祖]]の名をもらったのでしょうか。そうかもしれませんが、本文は語っていません。隣の[[Binnuy-de-la-seconde-famille-de-Bani|Binnūy]]は、建てるという動詞から来た名を持っています。二人とも、よその国の女性をめとっていました。
+一覧は、この男たちを「*Bānī（バーニー）の子らから*」の下にまとめています（*エズラ記* 10:34）。四節あと、十三番目に、そのうちの一人が、自分もBānī（バーニー）という名で出てきます（*エズラ記* 10:38）。[[Bani-ancêtre-de-la-famille-de-Maʿaday|先祖]]の名をもらったのでしょうか。そうかもしれませんが、本文は語っていません。隣の[[Binnuy-de-la-seconde-famille-de-Bani|Binnūy]]（ビンヌーィ）は、建てるという動詞から来た名を持っています。二人とも、よその国の女性をめとっていました。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī、最初に帰還した一族の先祖]]
-- [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī、Maʿădayの一族の先祖]]
-- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī、Nəḥèmyāhの時代の民の長]]
-- [[Bani-fils-de-Shemer|Bānī、Shèmèřの息子]]
-- [[Bani-fils-de-Ḥashavyah|Bānī、Ḥăshavyāhの息子]]
-- [[Bani-le-Gadi|Bānī、Gādī]]
-- [[Bani-pere-d-ʾImri|Bānī、ʾImřīの父]]
-- [[Bani-pere-de-Reḥum|Bānī、Řəḥūmの父]]
-- [[Bani-qui-explique-la-torah|Bānī、tōřāhを説き明かす人]]
-- [[Bani-second-du-nom-sur-les-marches|Bānī、階段の上にいた、この名の二人目]]
+- [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī（バーニー）、最初に帰還した一族の先祖]]
+- [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī（バーニー）、Maʿăday（マʿア˘ダィ）の一族の先祖]]
+- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī（バーニー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Bani-fils-de-Shemer|Bānī（バーニー）、Shèmèř（シェメㇽ）の息子]]
+- [[Bani-fils-de-Ḥashavyah|Bānī（バーニー）、Ḥăshavyāh（ʿハ˘シャヴヤー）の息子]]
+- [[Bani-le-Gadi|Bānī（バーニー）、Gādī（ガーディー）]]
+- [[Bani-pere-d-ʾImri|Bānī（バーニー）、ʾImřī（イㇺリー）の父]]
+- [[Bani-pere-de-Reḥum|Bānī（バーニー）、Řəḥūm（レ˘ʿフーㇺ）の父]]
+- [[Bani-qui-explique-la-torah|Bānī（バーニー）、tōřāh（トーラー）を説き明かす人]]
+- [[Bani-second-du-nom-sur-les-marches|Bānī（バーニー）、階段の上にいた、この名の二人目]]
 
 ## どうして分かるのか
 

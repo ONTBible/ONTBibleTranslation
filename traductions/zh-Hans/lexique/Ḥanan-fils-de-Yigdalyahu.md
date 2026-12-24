@@ -1,4 +1,4 @@
-# Ḥānān，Yigdalyāhū 的儿子
+# Ḥānān（海¯纳¯恩），Yigdalyāhū（易格达勒雅¯胡¯）的儿子
 
 ## 读音
 
@@ -7,33 +7,33 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥānān* / חָנָן）的意思是“仁慈的”。它来自 *ḥānan*，带着善意俯身对待一个人。
+（*Ḥānān* / חָנָן）（海¯纳¯恩）的意思是“仁慈的”。它来自 *ḥānan*（海¯纳恩），带着善意俯身对待一个人。
 
 ## 他儿子们的房间
 
-**YHWH** 的家四周有许多房间。其中一间叫“*Ḥānān 儿子们的房间*”（*耶利米书* 35:4）。[[Yirmeyahu|Yiřməyāhū]] 就是在那里请 [[Rekhav-pere-de-Yehonadav|Řékhāvīm]] 坐下，给他们酒喝，他们却不喝。
+**YHWH** 的家四周有许多房间。其中一间叫“*Ḥānān（海¯纳¯恩）儿子们的房间*”（*耶利米书* 35:4）。[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）就是在那里请 [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]（嘞桦¯维¯姆）坐下，给他们酒喝，他们却不喝。
 
-“儿子”可以指他的孩子，也可以指聚在他身边的学生。不管是哪一种，能在这个地方有一间房，一定是受人敬重的：它就挨着 **sāřīm** 的房间，他们是国中的高官。
+“儿子”可以指他的孩子，也可以指聚在他身边的学生。不管是哪一种，能在这个地方有一间房，一定是受人敬重的：它就挨着 **sāřīm**（萨¯哩¯姆）的房间，他们是国中的高官。
 
 ## 另见
 
-家人：父亲 [[Yigdalyahu|Yigdalyāhū]]。
+家人：父亲 [[Yigdalyahu|Yigdalyāhū]]（易格达勒雅¯胡¯）。
 
 ## 同名的人
 
 另有九个人也叫这个名字。
 
-- [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān，圣殿仆役的祖先]]
-- [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān，Qayyāfāʾ 的岳父]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān，名字排在 Pəlatyāh 后面的首领]]
-- [[Ḥanan-enfant-de-Maʿakhah|Ḥānān，Maʿăkhāh 的孩子]]
-- [[Ḥanan-fils-d-ʾAtsel|Ḥānān，ʾĀtsél 的儿子]]
-- [[Ḥanan-fils-de-Shashaq|Ḥānān，Shāshāq 的儿子]]
-- [[Ḥanan-fils-de-Zakkur|Ḥānān，Zakkūř 的儿子]]
-- [[Ḥanan-qui-explique-la-torah|Ḥānān，讲解 tōřāh 的人]]
-- [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān，在 ʿĀnān 前面签名的人]]
+- [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān（海¯纳¯恩），圣殿仆役的祖先]]
+- [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān（海¯纳¯恩），Qayyāfāʾ（喀伊雅¯法¯′）的岳父]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān（海¯纳¯恩），名字排在 Pəlatyāh（珀拉特雅¯°）后面的首领]]
+- [[Ḥanan-enfant-de-Maʿakhah|Ḥānān（海¯纳¯恩），Maʿăkhāh（玛亚˘桦¯°）的孩子]]
+- [[Ḥanan-fils-d-ʾAtsel|Ḥānān（海¯纳¯恩），ʾĀtsél（阿¯采勒）的儿子]]
+- [[Ḥanan-fils-de-Shashaq|Ḥānān（海¯纳¯恩），Shāshāq（沙¯沙¯刻）的儿子]]
+- [[Ḥanan-fils-de-Zakkur|Ḥānān（海¯纳¯恩），Zakkūř（扎克库¯尔）的儿子]]
+- [[Ḥanan-qui-explique-la-torah|Ḥānān（海¯纳¯恩），讲解 tōřāh（托¯喇¯°）的人]]
+- [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān（海¯纳¯恩），在 ʿĀnān（亚¯纳¯恩）前面签名的人]]
 
 ## 我们从哪里知道
 

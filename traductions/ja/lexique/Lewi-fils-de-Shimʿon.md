@@ -1,4 +1,4 @@
-# Léwī、Shimʿōnの息子
+# Léwī（レ゚ーウィー）、Shimʿōn（シㇺʿオーン）の息子
 
 ## 発音
 
@@ -6,28 +6,28 @@
 
 - *w*：「ワ」の最初の音。唇をしっかり丸めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Léwī* / לֵוִי | *Leui* / Λευΐ)。ギリシア語に写された、ヘブライ語の名です。「結びつく」という動詞を思わせます。[[Leʾah|Léʾāh]]は、息子にこの名をつけるとき、そう説明しています（*創世記* 29:34）。
+(*Léwī* / לֵוִי | *Leui* / Λευΐ)（レ゚ーウィー）。ギリシア語に写された、ヘブライ語の名です。「結びつく」という動詞を思わせます。[[Leʾah|Léʾāh]]（レ゚ーアー）は、息子にこの名をつけるとき、そう説明しています（*創世記* 29:34）。
 
 ## 四人の兄弟の名が、父と子の名に
 
-*創世記*では、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]、Léwī、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]、[[Yosef-fils-de-Yaʿaqov|Yōséf]]は[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]の四人の息子、つまり四人の兄弟です。ここでは、同じ名が、父から子へと続きます。[[Yosef-fils-de-Ionan|Yōséf]]、[[Yehudah-fils-de-Yosef|Yəhūdāh]]、[[Shimʿon-fils-de-Yehudah|Shimʿōn]]、それからLéwīです（*ルカ福音書* 3:29-30）。
+*創世記*では、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）、Léwī（レ゚ーウィー）、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）、[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）は[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の四人の息子、つまり四人の兄弟です。ここでは、同じ名が、父から子へと続きます。[[Yosef-fils-de-Ionan|Yōséf]]（ヨーセーㇷ）、[[Yehudah-fils-de-Yosef|Yəhūdāh]]（イェ˘フーダー）、[[Shimʿon-fils-de-Yehudah|Shimʿōn]]（シㇺʿオーン）、それからLéwī（レ゚ーウィー）です（*ルカ福音書* 3:29-30）。
 
-[[Dawid|Dāwid]]の一族のこの枝は、部族の祖先たちの名を、一つまた一つと受けついでいったのです。四人の最後のLéwīは、息子を[[Mattat-pere-de-Ioreim|Mattāth]]と名づけます。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）の一族のこの枝は、部族の祖先たちの名を、一つまた一つと受けついでいったのです。四人の最後のLéwī（レ゚ーウィー）は、息子を[[Mattat-pere-de-Ioreim|Mattāth]]（マッターㇲ゚）と名づけます。
 
 ## あわせて読む
 
-家：父[[Shimʿon-fils-de-Yehudah|Shimʿōn]]。
+家：父[[Shimʿon-fils-de-Yehudah|Shimʿōn]]（シㇺʿオーン）。
 
-息子：[[Mattat-pere-de-Ioreim|Mattāth]]。
+息子：[[Mattat-pere-de-Ioreim|Mattāth]]（マッターㇲ゚）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Lewi-fils-de-Malki|Léwī、Malkīの息子]]
-- [[Lewi-fils-de-Yaʿaqov|Léwī、Yaʿăqovの息子]]
+- [[Lewi-fils-de-Malki|Léwī（レ゚ーウィー）、Malkī（マㇽ゚キー）の息子]]
+- [[Lewi-fils-de-Yaʿaqov|Léwī（レ゚ーウィー）、Yaʿăqov（ヤʿア˘ʿコヴ）の息子]]
 
 ## どうして分かるのか
 

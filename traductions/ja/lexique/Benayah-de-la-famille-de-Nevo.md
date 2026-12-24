@@ -1,4 +1,4 @@
-# Bənāyāh、Nəvōの一族の人
+# Bənāyāh（ベ˘ナーヤー）、Nəvō（ネ˘ヴォー）の一族の人
 
 ## 発音
 
@@ -7,24 +7,24 @@
 - *be*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bənāyāh* / בְּנָיָה)は「Yāhは建てた」という意味です。Yāhは**YHWH**の短い形です。
+(*Bənāyāh* / בְּנָיָה)（ベ˘ナーヤー）は「Yāhは建てた」という意味です。Yāhは**YHWH**の短い形です。
 
 ## いちばん最後の名
 
-==よその国の女性をめとった男たちの一覧は、百を超える名を数え、Bənāyāhの名で終わります==（*エズラ記* 10:43）。彼は[[Nevo|Nəvō]]の人々の七番目で、[[Yoʾel-de-la-famille-de-Nevo|Yōʾél]]の後です。続く文は、*エズラ記*全体の終わりでもあります。この男たちはみな、よその国の女性をめとっていて、その中には子どもを産んだ者もいた、と（*エズラ記* 10:44）。書はそこで閉じます。彼女たちがどうなったのかは、語りません。
+==よその国の女性をめとった男たちの一覧は、百を超える名を数え、Bənāyāh（ベ˘ナーヤー）の名で終わります==（*エズラ記* 10:43）。彼は[[Nevo|Nəvō]]（ネ˘ヴォー）の人々の七番目で、[[Yoʾel-de-la-famille-de-Nevo|Yōʾél]]（ヨーエーㇽ゚）の後です。続く文は、*エズラ記*全体の終わりでもあります。この男たちはみな、よその国の女性をめとっていて、その中には子どもを産んだ者もいた、と（*エズラ記* 10:44）。書はそこで閉じます。彼女たちがどうなったのかは、語りません。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Benayah-de-Pirʿaton|PiřʿāthōnのBənāyāh]]
-- [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh、Pařʿoshの一族の人]]
-- [[Benayah-de-la-famille-de-Paḥat-Moʾav|Bənāyāh、Paḥath Mōʾāvの一族の人]]
-- [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh、Bānīの第二の一族の人]]
-- [[Benayah-de-la-tribu-de-Shimʿon|Bənāyāh、Shimʿōnの部族の人]]
-- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh、Yəʿīʾélの息子]]
+- [[Benayah-de-Pirʿaton|Piřʿāthōn（ピㇽʿアーソ゚ーン）のBənāyāh（ベ˘ナーヤー）]]
+- [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh（ベ˘ナーヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
+- [[Benayah-de-la-famille-de-Paḥat-Moʾav|Bənāyāh（ベ˘ナーヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh（ベ˘ナーヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Benayah-de-la-tribu-de-Shimʿon|Bənāyāh（ベ˘ナーヤー）、Shimʿōn（シㇺʿオーン）の部族の人]]
+- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh（ベ˘ナーヤー）、Yəʿīʾél（イェ˘ʿイーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

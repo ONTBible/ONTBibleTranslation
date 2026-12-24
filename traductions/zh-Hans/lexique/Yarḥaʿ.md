@@ -1,4 +1,4 @@
-# Yařḥāʿ
+# Yařḥāʿ（雅尔海¯鄂）
 
 ## 读音
 
@@ -8,21 +8,21 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yařḥāʿ* / יַרְחָע）。我们不知道这个名字是什么意思。它大概来自 [[Mitsrayim|Mitsřayim]] 的语言。
+（*Yařḥāʿ* / יַרְחָע）（雅尔海¯鄂）。我们不知道这个名字是什么意思。它大概来自 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的语言。
 
 ## 从仆人到家人
 
-[[Sheshan|Shéshān]] 是 [[Yehudah|Yəhūdāh]] 人，有一个从 [[Mitsrayim|Mitsřayim]] 来的仆人：Yařḥāʿ。他没有儿子可以继承家业。他就把女儿给了 Yařḥāʿ 作 **ʾishshāh**，作妻子（*历代志上* 2:34-35）。
+[[Sheshan|Shéshān]]（谢沙¯恩）是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）人，有一个从 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）来的仆人：Yařḥāʿ（雅尔海¯鄂）。他没有儿子可以继承家业。他就把女儿给了 Yařḥāʿ（雅尔海¯鄂）作 **ʾishshāh**（以什沙¯°），作妻子（*历代志上* 2:34-35）。
 
-==[[Yisraʾel|Yisřāʾél]] 民从前在 [[Mitsrayim|Mitsřayim]] 作奴隶；在这里，是 [[Mitsrayim|Mitsřayim]] 人给 [[Yisraʾel|Yisřāʾél]] 的子孙作仆人。==他成了主人的女婿。生下的儿子 [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]] 写进了 [[Yehudah|Yəhūdāh]] 的名单，从他往下，一连记了十三代。
+==[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）民从前在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）作奴隶；在这里，是 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）人给 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的子孙作仆人。==他成了主人的女婿。生下的儿子 [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]]（亚特塔伊）写进了 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的名单，从他往下，一连记了十三代。
 
 ## 另见
 
-**ʾishshāh**：[[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]]。
+**ʾishshāh**（以什沙¯°）：[[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]]（阿合拉¯伊）。
 
-儿子：[[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]]。
+儿子：[[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]]（亚特塔伊）。
 
 ## 我们从哪里知道
 

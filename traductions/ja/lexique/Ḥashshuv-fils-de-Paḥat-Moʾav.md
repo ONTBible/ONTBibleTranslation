@@ -1,4 +1,4 @@
-# Ḥashshūv、Paḥath Mōʾāvの息子
+# Ḥashshūv（ʿハッシューヴ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の息子
 
 ## 発音
 
@@ -10,25 +10,25 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *shsh*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥashshūv* / חַשּׁוּב)は「気づかいのある」、ほかの人のことを考える人、という意味です。
+(*Ḥashshūv* / חַשּׁוּב)（ʿハッシューヴ）は「気づかいのある」、ほかの人のことを考える人、という意味です。
 
 ## 炉の塔
 
-Ḥashshūvは、[[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]]といっしょに働きます。二人で、城壁の一区間と、炉の塔と呼ばれていた塔を直します（*ネヘミヤ記* 3:11）。そのあたりでは、パンを焼いていたのかもしれません。城壁ができあがると、行列が歌いながらその上を歩き、この塔の上を通ります（*ネヘミヤ記* 12:38）。別の[[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]]は、町の反対側で、自分の家の前を建てています。
+Ḥashshūv（ʿハッシューヴ）は、[[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]]（マㇽ゚キッヤー）といっしょに働きます。二人で、城壁の一区間と、炉の塔と呼ばれていた塔を直します（*ネヘミヤ記* 3:11）。そのあたりでは、パンを焼いていたのかもしれません。城壁ができあがると、行列が歌いながらその上を歩き、この塔の上を通ります（*ネヘミヤ記* 12:38）。別の[[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]]（ʿハッシューヴ）は、町の反対側で、自分の家の前を建てています。
 
 ## あわせて読む
 
-家：父[[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]]。
+家：父[[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]]（パʿハㇲ゚・モーアーヴ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv、Nəḥèmyāhの時代の民の長]]
-- [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv、ʿAzřīqāmの息子]]
-- [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv、Binyāminの隣人]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv（ʿハッシューヴ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv（ʿハッシューヴ）、ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）の息子]]
+- [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv（ʿハッシューヴ）、Binyāmin（ビンヤーミン）の隣人]]
 
 ## どうして分かるのか
 

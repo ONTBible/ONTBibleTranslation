@@ -1,4 +1,4 @@
-# Shabbəthay、結婚の件に関わった人
+# Shabbəthay（シャッベ˘サ゚ィ）、結婚の件に関わった人
 
 ## 発音
 
@@ -9,22 +9,22 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *bb*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shabbəthay* / שַׁבְּתַי)は、*shabbāth*、働くのをやめる七日目の日から来ています。
+(*Shabbəthay* / שַׁבְּתַי)（シャッベ˘サ゚ィ）は、*shabbāth*、働くのをやめる七日目の日から来ています。
 
-## 「Léwīの人」
+## 「Léwī（レ゚ーウィー）の人」
 
-この節に名の挙がる四人のうち、部族が示されるのはShabbəthayだけです。「[[Lewi|Léwī]]*の人*」とあります。彼は[[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]]とともに、よその国の女性との結婚の件で、[[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]]と[[Yaḥzeyah|Yaḥzəyāh]]を支えます（*エズラ記* 10:15）。それに反対するためだったのか、それを進めるためだったのかは、分かっていません。
+この節に名の挙がる四人のうち、部族が示されるのはShabbəthay（シャッベ˘サ゚ィ）だけです。「[[Lewi|Léwī]]（レ゚ーウィー）*の人*」とあります。彼は[[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]]（メ˘シュッラ゚ーㇺ）とともに、よその国の女性との結婚の件で、[[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]]（ヨーナーサ゚ーン）と[[Yaḥzeyah|Yaḥzəyāh]]（ヤʿㇵゼ˘ヤー）を支えます（*エズラ記* 10:15）。それに反対するためだったのか、それを進めるためだったのかは、分かっていません。
 
-のちに、[[Shabbetay-qui-explique-la-torah|Shabbəthay]]という人が、[[Mosheh|Moshèh]]の教えを民に説き明かします（*ネヘミヤ記* 8:7）。めずらしい名です。彼かもしれません。
+のちに、[[Shabbetay-qui-explique-la-torah|Shabbəthay]]（シャッベ˘サ゚ィ）という人が、[[Mosheh|Moshèh]]（モシェ）の教えを民に説き明かします（*ネヘミヤ記* 8:7）。めずらしい名です。彼かもしれません。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Shabbetay-charge-des-travaux-du-dehors|Shabbəthay、外の仕事を受け持つ人]]
-- [[Shabbetay-qui-explique-la-torah|Shabbəthay、tōřāhを説き明かす人]]
+- [[Shabbetay-charge-des-travaux-du-dehors|Shabbəthay（シャッベ˘サ゚ィ）、外の仕事を受け持つ人]]
+- [[Shabbetay-qui-explique-la-torah|Shabbəthay（シャッベ˘サ゚ィ）、tōřāh（トーラー）を説き明かす人]]
 
 ## どうして分かるのか
 

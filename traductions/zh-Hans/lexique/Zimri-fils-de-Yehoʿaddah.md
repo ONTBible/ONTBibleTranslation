@@ -1,4 +1,4 @@
-# Zimřī，Yəhōʿaddāh 的儿子
+# Zimřī（济姆哩¯），Yəhōʿaddāh（耶荷¯亚德达¯°）的儿子
 
 ## 读音
 
@@ -7,30 +7,30 @@
 - *m*：要发出来：先发 *i*，再合上嘴唇发 *m*。
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zimřī* / זִמְרִי）。这个名字好像来自 *zāmař*，弹奏乐器、唱歌。
+（*Zimřī* / זִמְרִי）（济姆哩¯）。这个名字好像来自 *zāmař*，弹奏乐器、唱歌。
 
 ## 第三个兄弟
 
-[[Yehoʿaddah|Yəhōʿaddāh]] 有三个儿子：[[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]]、[[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]] 和 Zimřī。[[Shaʾul-fils-de-Qish|Shāʾūl]] 的家族在名单上是靠最后这一个接下去的，他的儿子是 [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]]（*历代志上* 8:36 和 9:42）。
+[[Yehoʿaddah|Yəhōʿaddāh]]（耶荷¯亚德达¯°）有三个儿子：[[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]]（亚¯列麦思）、[[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]]（亚兹玛¯伟思）和 Zimřī（济姆哩¯）。[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的家族在名单上是靠最后这一个接下去的，他的儿子是 [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]]（摩¯察¯′；*历代志上* 8:36 和 9:42）。
 
-有一个更出名的 Zimřī，用武力夺了 [[Yisraʾel|Yisřāʾél]] 的王座。[[Zimri-melekh-pendant-sept-jours|那个王]]只坐了七天（*列王纪上* 16:15）。他不是这一家的人。
+有一个更出名的 Zimřī（济姆哩¯），用武力夺了 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的王座。[[Zimri-melekh-pendant-sept-jours|那个王]]只坐了七天（*列王纪上* 16:15）。他不是这一家的人。
 
 ## 另见
 
-家人：父亲 [[Yehoʿaddah|Yəhōʿaddāh]]。
+家人：父亲 [[Yehoʿaddah|Yəhōʿaddāh]]（耶荷¯亚德达¯°）。
 
-兄弟：[[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]] 和 [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]]。
+兄弟：[[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]]（亚¯列麦思）和 [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]]（亚兹玛¯伟思）。
 
-儿子：[[Motsaʾ-fils-de-Zimri|Mōtsāʾ]]。
+儿子：[[Motsaʾ-fils-de-Zimri|Mōtsāʾ]]（摩¯察¯′）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Zimri-fils-de-Saluʾ|Zimřī，Salūʾ 的儿子]]
-- [[Zimri-melekh-pendant-sept-jours|Zimřī，只作了七天的 mèlèkh]]
+- [[Zimri-fils-de-Saluʾ|Zimřī（济姆哩¯），Salūʾ（萨鲁¯′）的儿子]]
+- [[Zimri-melekh-pendant-sept-jours|Zimřī（济姆哩¯），只作了七天的 mèlèkh（麦列赫）]]
 
 ## 我们从哪里知道
 

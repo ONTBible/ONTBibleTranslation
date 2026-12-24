@@ -1,4 +1,4 @@
-# ʾĂmařyāh，Ḥèvřōn 的儿子
+# ʾĂmařyāh（阿˘玛尔雅¯°），Ḥèvřōn（鹤弗啰¯恩）的儿子
 
 ## 读音
 
@@ -8,30 +8,30 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂmařyāh* / אֲמַרְיָה）的意思是“Yāh 许诺了”。动词是 *ʾāmař*，说。Yāh 是 **YHWH** 的简短形式。
+（*ʾĂmařyāh* / אֲמַרְיָה）（阿˘玛尔雅¯°）的意思是“Yāh 许诺了”。动词是 *ʾāmař*（阿¯玛尔），说。Yāh 是 **YHWH** 的简短形式。
 
 ## 他家里的第二个
 
-ʾĂmařyāh 是 [[Lewi|Léwī]] 族的人，出自 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] 家。四个人里他排第二，在 [[Yeriyyahu|Yəřiyyāhū]] 后面（*历代志上* 23:19）。这份名单在下一章又出现，他的位置没有变（*历代志上* 24:23）。这一次，是抽签决定供职的次序，当着 [[Dawid|Dāwid]] 和各家族首领的面。大的小的，都一样对待（*历代志上* 24:31）。
+ʾĂmařyāh（阿˘玛尔雅¯°）是 [[Lewi|Léwī]]（莱威¯）族的人，出自 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）家。四个人里他排第二，在 [[Yeriyyahu|Yəřiyyāhū]]（耶哩伊雅¯胡¯）后面（*历代志上* 23:19）。这份名单在下一章又出现，他的位置没有变（*历代志上* 24:23）。这一次，是抽签决定供职的次序，当着 [[Dawid|Dāwid]]（达¯威德）和各家族首领的面。大的小的，都一样对待（*历代志上* 24:31）。
 
 ## 另见
 
-家人：父亲 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]。
+家人：父亲 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）。
 
-兄弟：[[Yeriyyahu|Yəřiyyāhū]]、[[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]] 和 [[Yeqamʿam|Yəqamʿām]]。
+兄弟：[[Yeriyyahu|Yəřiyyāhū]]（耶哩伊雅¯胡¯）、[[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]]（雅海˘济¯埃勒）和 [[Yeqamʿam|Yəqamʿām]]（耶喀姆亚¯姆）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 ʾĂmařyāh]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh，Məřāyōth 的儿子]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh，Shəfatyāh 的儿子]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh，ʿĂzařyāh 的儿子]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh，Ḥizqiyyāh 的儿子]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh，作家族首领的 kohén]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 ʾĂmařyāh（阿˘玛尔雅¯°）]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh（阿˘玛尔雅¯°），Məřāyōth（默喇¯约¯思）的儿子]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh（阿˘玛尔雅¯°），Shəfatyāh（舍法特雅¯°）的儿子]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh（阿˘玛尔雅¯°），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh（阿˘玛尔雅¯°），Ḥizqiyyāh（希兹季伊雅¯°）的儿子]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh（阿˘玛尔雅¯°），作家族首领的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

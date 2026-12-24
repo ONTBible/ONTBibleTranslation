@@ -1,4 +1,4 @@
-# Shəmaʿyāhū，ʾŪřiyyāhū 的父亲
+# Shəmaʿyāhū（舍玛鄂雅¯胡¯），ʾŪřiyyāhū（乌¯哩伊雅¯胡¯）的父亲
 
 ## 读音
 
@@ -10,28 +10,28 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shəmaʿyāhū* / שְׁמַעְיָהוּ）的意思是“Yāhū 听见了”。*Yāhū* 是 **YHWH** 的简短形式。
+（*Shəmaʿyāhū* / שְׁמַעְיָהוּ）（舍玛鄂雅¯胡¯）的意思是“Yāhū 听见了”。*Yāhū* 是 **YHWH** 的简短形式。
 
 ## 一个被杀的人的父亲
 
-Shəmaʿyāhū 是 [[ʾUriyyahu|ʾŪřiyyāhū]] 的父亲。这个儿子奉 **YHWH** 的名说了攻击 [[Yerushalayim|Yəřūshālayim]] 的话，**mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] 用剑把他处死了。
+Shəmaʿyāhū（舍玛鄂雅¯胡¯）是 [[ʾUriyyahu|ʾŪřiyyāhū]]（乌¯哩伊雅¯胡¯）的父亲。这个儿子奉 **YHWH** 的名说了攻击 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的话，**mèlèkh**（麦列赫） [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）用剑把他处死了。
 
-这一家来自 [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]，意思是“森林之城”（*耶利米书* 26:20）。**YHWH** 的约柜曾经在那里停留很久，后来 [[Dawid|Dāwid]] 才把它抬上 [[Yerushalayim|Yəřūshālayim]]。关于这位父亲，文本没有再说别的。
+这一家来自 [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]（季尔雅思·耶亚¯哩¯姆），意思是“森林之城”（*耶利米书* 26:20）。**YHWH** 的约柜曾经在那里停留很久，后来 [[Dawid|Dāwid]]（达¯威德）才把它抬上 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。关于这位父亲，文本没有再说别的。
 
 ## 另见
 
-儿子：[[ʾUriyyahu|ʾŪřiyyāhū]]。
+儿子：[[ʾUriyyahu|ʾŪřiyyāhū]]（乌¯哩伊雅¯胡¯）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū，Yəhōshāfāt 所差的 Léwī]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū，在 kohănīm 各城里分发的人]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū，Kōnanyāhū 的兄弟]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū，Dəlāyāhū 的父亲]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū（舍玛鄂雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的 Léwī（莱威¯）]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū（舍玛鄂雅¯胡¯），在 kohănīm（科哈˘尼¯姆）各城里分发的人]]
+- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū（舍玛鄂雅¯胡¯），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū（舍玛鄂雅¯胡¯），Dəlāyāhū（得拉¯雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 

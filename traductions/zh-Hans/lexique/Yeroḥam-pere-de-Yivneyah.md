@@ -1,4 +1,4 @@
-# Yəřoḥām，Yivnəyāh 的父亲
+# Yəřoḥām（耶啰海¯姆），Yivnəyāh（易弗讷雅¯°）的父亲
 
 ## 读音
 
@@ -9,30 +9,30 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəřoḥām* / יְרֹחָם）。这个名字是一个愿望：“愿有人怜悯他”。
+（*Yəřoḥām* / יְרֹחָם）（耶啰海¯姆）。这个名字是一个愿望：“愿有人怜悯他”。
 
 ## 因儿子而留名
 
-Yəřoḥām 是 [[Yivneyah|Yivnəyāh]] 的父亲。[[Yivneyah|Yivnəyāh]] 是 [[Binyamin|Binyāmin]] 支派的一位家族首领，从 [[Bavel|Bāvèl]] 归来以后住在 [[Yerushalayim|Yəřūshālayim]]（*历代志上* 9:8）。后面写到的两个人，文本把祖先数得更远。写 [[Yivneyah|Yivnəyāh]]，数到父亲就停了。
+Yəřoḥām（耶啰海¯姆）是 [[Yivneyah|Yivnəyāh]]（易弗讷雅¯°）的父亲。[[Yivneyah|Yivnəyāh]]（易弗讷雅¯°）是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派的一位家族首领，从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆；*历代志上* 9:8）。后面写到的两个人，文本把祖先数得更远。写 [[Yivneyah|Yivnəyāh]]（易弗讷雅¯°），数到父亲就停了。
 
-往上一章，[[Binyamin|Binyāmin]] 支派还有[[Yeroḥam-pere-de-Shamsheray|另一个 Yəřoḥām]]，他有六个儿子，住在同一座城里。没有一个叫 [[Yivneyah|Yivnəyāh]]。
+往上一章，[[Binyamin|Binyāmin]]（比恩雅¯米恩）支派还有[[Yeroḥam-pere-de-Shamsheray|另一个 Yəřoḥām（耶啰海¯姆）]]，他有六个儿子，住在同一座城里。没有一个叫 [[Yivneyah|Yivnəyāh]]（易弗讷雅¯°）。
 
 ## 另见
 
-儿子：[[Yivneyah|Yivnəyāh]]。
+儿子：[[Yivneyah|Yivnəyāh]]（易弗讷雅¯°）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Yeroḥam-de-Gedor|Gədōř 的 Yəřoḥām]]
-- [[Yeroḥam-de-la-tribu-de-Dan|Dān 支派的 Yəřoḥām]]
-- [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām，ʾĔlīhūʾ 的儿子]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām，Pəlalyāh 的儿子]]
-- [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām，Shamshəřay 的父亲]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām，ʿĂzařyāhū 的父亲]]
+- [[Yeroḥam-de-Gedor|Gədōř（葛多¯尔）的 Yəřoḥām（耶啰海¯姆）]]
+- [[Yeroḥam-de-la-tribu-de-Dan|Dān（达¯恩）支派的 Yəřoḥām（耶啰海¯姆）]]
+- [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām（耶啰海¯姆），ʾĔlīhūʾ（艾˘利¯胡¯′）的儿子]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（耶啰海¯姆），Pəlalyāh（珀拉勒雅¯°）的儿子]]
+- [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām（耶啰海¯姆），Shamshəřay（沙姆舍喇伊）的父亲]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（耶啰海¯姆），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 

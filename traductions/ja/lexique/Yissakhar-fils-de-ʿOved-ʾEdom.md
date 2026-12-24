@@ -1,4 +1,4 @@
-# Yissākhāř、ʿOvéd ʾĔdōmの息子
+# Yissākhāř（イィッサーッハーㇽ）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子
 
 ## 発音
 
@@ -8,25 +8,25 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *ss*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yissākhāř* / יִשָּׂשכָר)。*sākhāř*、報酬、という語が響いています。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]の息子、最初の[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]が生まれたとき、母の[[Leʾah|Léʾāh]]はこの語に掛けて言います。「*神はわたしの報酬を与えた*」（*創世記* 30:18）。
+(*Yissākhāř* / יִשָּׂשכָר)（イィッサーッハーㇽ）。*sākhāř*（サーッハーㇽ）、報酬、という語が響いています。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の息子、最初の[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（イィッサーッハーㇽ）が生まれたとき、母の[[Leʾah|Léʾāh]]（レ゚ーアー）はこの語に掛けて言います。「*神はわたしの報酬を与えた*」（*創世記* 30:18）。
 
 ## 部族の名を持つ、一人の門番
 
-最初のYissākhāřは、[[Yisraʾel|Yisřāʾél]]の部族の一つに名を与えました。この人は、その部族の人ではありません。聖所に仕える[[Lewi|Léwī]]の人々とともに数えられています。[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]の七番目の息子で、父と七人の兄弟と一緒に門を守ります（*歴代誌上* 26:5）。
+最初のYissākhāř（イィッサーッハーㇽ）は、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の部族の一つに名を与えました。この人は、その部族の人ではありません。聖所に仕える[[Lewi|Léwī]]（レ゚ーウィー）の人々とともに数えられています。[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）の七番目の息子で、父と七人の兄弟と一緒に門を守ります（*歴代誌上* 26:5）。
 
 ## あわせて読む
 
-家：父[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]。
+家：父[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）。
 
-兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]、[[Sakhar|Sākhāř]]、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]、[[Peʿulletay|Pəʿulləthay]]。
+兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Sakhar|Sākhāř]]（サーッハーㇽ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]（ʿアㇺミーエーㇽ゚）、[[Peʿulletay|Pəʿulləthay]]（ペ˘ʿウッレ゚˘サ゚ィ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř、Yaʿăqovの息子]]
+- [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř（イィッサーッハーㇽ）、Yaʿăqov（ヤʿア˘ʿコヴ）の息子]]
 
 ## どうして分かるのか
 

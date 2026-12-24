@@ -1,4 +1,4 @@
-# Shāřèsh
+# Shāřèsh（シャーレㇱ）
 
 ## 発音
 
@@ -7,23 +7,23 @@
 - *sh*：「シャ」の最初の音です。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shāřèsh* / שָׁרֶשׁ)。この名は、植物の根を言う語*shořèsh*に似ています。
+(*Shāřèsh* / שָׁרֶשׁ)（シャーレㇱ）。この名は、植物の根を言う語*shořèsh*に似ています。
 
-## Pèřèshの兄弟
+## Pèřèsh（ペレㇱ）の兄弟
 
-Shāřèshは、[[Menashsheh|Mənashshèh]]族の[[Makhir-fils-de-Menashsheh|Mākhīř]]の息子です。節は、母の[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]がどのように[[Peresh|Pèřèsh]]に名をつけたかを語り、それからこう言い添えます。「*その兄弟の**shém**はShāřèshだった*」（*歴代誌上* 7:16）。
+Shāřèsh（シャーレㇱ）は、[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）族の[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）の息子です。節は、母の[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]（マʿア˘ッハー）がどのように[[Peresh|Pèřèsh]]（ペレㇱ）に名をつけたかを語り、それからこう言い添えます。「*その兄弟の**shém**（シェーㇺ）はShāřèsh（シャーレㇱ）だった*」（*歴代誌上* 7:16）。
 
-[[Peresh|Pèřèsh]]の子は、一人も知られていません。家族が続いていくのは、Shāřèshとその二人の息子を通してです。
+[[Peresh|Pèřèsh]]（ペレㇱ）の子は、一人も知られていません。家族が続いていくのは、Shāřèsh（シャーレㇱ）とその二人の息子を通してです。
 
 ## あわせて読む
 
-両親：父[[Makhir-fils-de-Menashsheh|Mākhīř]]、母[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]。
+両親：父[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）、母[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]（マʿア˘ッハー）。
 
-兄弟姉妹：[[Gilʿad-fils-de-Makhir|Gilʿād]]、[[Peresh|Pèřèsh]]、[[ha-Molekhet|ha-Molèkhèth]]。
+兄弟姉妹：[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）、[[Peresh|Pèřèsh]]（ペレㇱ）、[[ha-Molekhet|ha-Molèkhèth]]（ハ＝モレ゚ッヘㇲ゚）。
 
-子ども：[[ʾUlam-fils-de-Sharesh|ʾŪlām]]、[[Reqem-fils-de-Sharesh|Řèqèm]]。
+子ども：[[ʾUlam-fils-de-Sharesh|ʾŪlām]]（ウーラ゚ーㇺ）、[[Reqem-fils-de-Sharesh|Řèqèm]]（レʿケㇺ）。
 
 ## どうして分かるのか
 

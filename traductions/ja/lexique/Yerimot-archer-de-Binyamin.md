@@ -1,4 +1,4 @@
-# Yəřīmōth、Binyāminの弓の射手
+# Yəřīmōth（イェ˘リーモーㇲ゚）、Binyāmin（ビンヤーミン）の弓の射手
 
 ## 発音
 
@@ -8,26 +8,26 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəřīmōth* / יְרִימוֹת)。この名の意味は分かっていません。
+(*Yəřīmōth* / יְרִימוֹת)（イェ˘リーモーㇲ゚）。この名の意味は分かっていません。
 
-## Tsīqəlagに着いた人
+## Tsīqəlag（ツィーʿケ˘ラ゚ㇰ゙）に着いた人
 
-[[Tsiqlag|Tsīqəlag]]は[[Binyamin|Binyāmin]]から遠く、南の[[Pelishtim|Pəlishtīm]]のほうにあります。そこへ行くには、[[Shaʾul-fils-de-Qish|Shāʾūl]]がまだ治めているというのに、弓を背負って[[Yehudah|Yəhūdāh]]の地を横切らなければなりません。Yəřīmōthはその道を行きました（*歴代誌上* 12:6 (12:5)）。
+[[Tsiqlag|Tsīqəlag]]（ツィーʿケ˘ラ゚ㇰ゙）は[[Binyamin|Binyāmin]]（ビンヤーミン）から遠く、南の[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）のほうにあります。そこへ行くには、[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）がまだ治めているというのに、弓を背負って[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の地を横切らなければなりません。Yəřīmōth（イェ˘リーモーㇲ゚）はその道を行きました（*歴代誌上* 12:6 (12:5)）。
 
-彼は節の五人の二番目で、[[ʾElʿuzay|ʾÈlʿūzay]]の次にいます。聖書にはほかにもYəřīmōthがいて、その一人は[[Dawid|Dāwid]]の息子です（*歴代誌下* 11:18）。この射手が残したのは、この一行だけです。
+彼は節の五人の二番目で、[[ʾElʿuzay|ʾÈlʿūzay]]（エㇽ゚ʿウーザィ）の次にいます。聖書にはほかにもYəřīmōth（イェ˘リーモーㇲ゚）がいて、その一人は[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子です（*歴代誌下* 11:18）。この射手が残したのは、この一行だけです。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Yerimot-fils-de-Belaʿ|Yəřīmōth、Bèlaʿの息子]]
-- [[Yerimot-fils-de-Dawid|Yəřīmōth、Dāwidの息子]]
-- [[Yerimot-fils-de-Heman|Yəřīmōth、Hémānの息子]]
-- [[Yerimot-fils-de-Mushi|Yəřīmōth、Mūshīの息子]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth、ʿAzřīʾélの息子]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth、Ḥizqiyyāhūの時代の監督]]
+- [[Yerimot-fils-de-Belaʿ|Yəřīmōth（イェ˘リーモーㇲ゚）、Bèlaʿ（ベラ゚ʿァ）の息子]]
+- [[Yerimot-fils-de-Dawid|Yəřīmōth（イェ˘リーモーㇲ゚）、Dāwid（ダーウィㇳ゙）の息子]]
+- [[Yerimot-fils-de-Heman|Yəřīmōth（イェ˘リーモーㇲ゚）、Hémān（ヘーマーン）の息子]]
+- [[Yerimot-fils-de-Mushi|Yəřīmōth（イェ˘リーモーㇲ゚）、Mūshī（ムーシー）の息子]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth（イェ˘リーモーㇲ゚）、ʿAzřīʾél（ʿアㇲ゙リーエーㇽ゚）の息子]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth（イェ˘リーモーㇲ゚）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 

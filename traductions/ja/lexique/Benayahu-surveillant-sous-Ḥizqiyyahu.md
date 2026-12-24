@@ -1,4 +1,4 @@
-# Bənāyāhū、Ḥizqiyyāhūの時代の監督
+# Bənāyāhū（ベ˘ナーヤーフー）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督
 
 ## 発音
 
@@ -8,22 +8,22 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bənāyāhū* / בְּנָיָהוּ)は「Yāhūは建てた」という意味です。Yāhūは**YHWH**の短い形です。
+(*Bənāyāhū* / בְּנָיָהוּ)（ベ˘ナーヤーフー）は「Yāhūは建てた」という意味です。Yāhūは**YHWH**の短い形です。
 
 ## 十人の最後
 
-Bənāyāhūは、神殿の監督者の一覧を閉じます。その名のすぐ後で、節は彼らの務めを説明します。彼らは**mèlèkh**の命令により、[[Konanyahu|Kōnanyāhū]]と[[Shimʿi-frere-de-Konanyahu|Shimʿī]]の権限のもとに置かれています（*歴代誌下* 31:13）。いちばんよく知られた[[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]は、[[Dawid|Dāwid]]の護衛を率いていました。こちらは、蓄えを守っています。
+Bənāyāhū（ベ˘ナーヤーフー）は、神殿の監督者の一覧を閉じます。その名のすぐ後で、節は彼らの務めを説明します。彼らは**mèlèkh**（メレ゚ッㇸ）の命令により、[[Konanyahu|Kōnanyāhū]]（コーナンヤーフー）と[[Shimʿi-frere-de-Konanyahu|Shimʿī]]（シㇺʿイー）の権限のもとに置かれています（*歴代誌下* 31:13）。いちばんよく知られた[[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]（ベ˘ナーヤーフー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の護衛を率いていました。こちらは、蓄えを守っています。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū、Yəhōyādāʿの息子]]
-- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū、箱の前の奏者]]
-- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū、Pəlatyāhūの父]]
-- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū、助言者Yəhōyādāʿの父]]
+- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū（ベ˘ナーヤーフー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]
+- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū（ベ˘ナーヤーフー）、箱の前の奏者]]
+- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū（ベ˘ナーヤーフー）、Pəlatyāhū（ペ˘ラ゚ㇳヤーフー）の父]]
+- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū（ベ˘ナーヤーフー）、助言者Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# 直街的 Yəhūdāh
+# 直街的 Yəhūdāh（耶胡¯达¯°）
 
 ## 读音
 
@@ -8,31 +8,31 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας）。这是希伯来名字 Yəhūdāh，用希腊字母写出来。在*创世记*里，[[Leʾah|Léʾāh]] 把这个名字和“赞美”这个动词连在一起（*创世记* 29:35）。
+（*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας）（耶胡¯达¯°）。这是希伯来名字 Yəhūdāh（耶胡¯达¯°），用希腊字母写出来。在*创世记*里，[[Leʾah|Léʾāh]]（莱阿¯°）把这个名字和“赞美”这个动词连在一起（*创世记* 29:35）。
 
-## Shāʾūl 等候的那座房子
+## Shāʾūl（沙¯乌¯勒）等候的那座房子
 
-在去 [[Dammeseq|Dammèsèq]] 的路上，一道光使 [[Shaʾul-de-Tarsos|Shāʾūl]] 瞎了眼。人们拉着他的手，把他领进城。三天里，他不吃也不喝。
+在去 [[Dammeseq|Dammèsèq]]（达姆麦赛刻）的路上，一道光使 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）瞎了眼。人们拉着他的手，把他领进城。三天里，他不吃也不喝。
 
-他住在 Yəhūdāh 家。我们是从主对一个门徒的吩咐里知道的：去“*那条叫直街的街*”，“*在 Yəhūdāh 家里*”找 [[Shaʾul-de-Tarsos|Shāʾūl]]（*使徒行传* 9:11）。Yəhūdāh 自己是不是门徒？文本一点也没有提。
+他住在 Yəhūdāh（耶胡¯达¯°）家。我们是从主对一个门徒的吩咐里知道的：去“*那条叫直街的街*”，“*在 Yəhūdāh（耶胡¯达¯°）家里*”找 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒；*使徒行传* 9:11）。Yəhūdāh（耶胡¯达¯°）自己是不是门徒？文本一点也没有提。
 
 ## 同名的人
 
 另有十一个人也叫这个名字。
 
-- [[Yehudah-de-Galil|Gālīl 的 Yəhūdāh]]
-- [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]
-- [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh，娶了外族女人的 Léwī]]
-- [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh，在城墙上第一支队伍里的人]]
-- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh，Yaʿăqov 的儿子]]
-- [[Yehudah-fils-de-Yosef|Yəhūdāh，Yōséf 的儿子]]
-- [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh，Yéshūaʿ 的兄弟]]
-- [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh，Yaʿăqov 的儿子，那位 shālīaḥ]]
-- [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh，城墙庆典上的乐手]]
-- [[Yehudah-second-sur-la-ville|Yəhūdāh，城里的第二号首领]]
-- [[Yehudah-surnomme-Barsabbas|Yəhūdāh，外号 Barsabbas]]
+- [[Yehudah-de-Galil|Gālīl（加¯利¯勒）的 Yəhūdāh（耶胡¯达¯°）]]
+- [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]（耶胡¯达¯°·以¯什-客哩伊约¯思）
+- [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh（耶胡¯达¯°），娶了外族女人的 Léwī（莱威¯）]]
+- [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh（耶胡¯达¯°），在城墙上第一支队伍里的人]]
+- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh（耶胡¯达¯°），Yaʿăqov（雅亚˘廓弗）的儿子]]
+- [[Yehudah-fils-de-Yosef|Yəhūdāh（耶胡¯达¯°），Yōséf（约¯塞夫）的儿子]]
+- [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh（耶胡¯达¯°），Yéshūaʿ（叶舒¯娅鄂）的兄弟]]
+- [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh（耶胡¯达¯°），Yaʿăqov（雅亚˘廓弗）的儿子，那位 shālīaḥ（沙¯利¯娅合）]]
+- [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh（耶胡¯达¯°），城墙庆典上的乐手]]
+- [[Yehudah-second-sur-la-ville|Yəhūdāh（耶胡¯达¯°），城里的第二号首领]]
+- [[Yehudah-surnomme-Barsabbas|Yəhūdāh（耶胡¯达¯°），外号 Barsabbas（巴洱萨卜巴斯）]]
 
 ## 我们从哪里知道
 

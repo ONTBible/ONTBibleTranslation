@@ -1,4 +1,4 @@
-# 第二个 Bānī 家族的 Shèlèmyāh
+# 第二个 Bānī（巴¯尼¯）家族的 Shèlèmyāh（榭列姆雅¯°）
 
 ## 读音
 
@@ -8,22 +8,22 @@
 - *m*：要发出来：先发 *ê*，再合上嘴唇发 *m*。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shèlèmyāh* / שֶׁלֶמְיָה）里面有 Yāh，**YHWH** 的简短形式，大概还有 *shèlèm*，就是献给 **YHWH** 的感恩餐。确切意思并不肯定。
+（*Shèlèmyāh* / שֶׁלֶמְיָה）（榭列姆雅¯°）里面有 Yāh，**YHWH** 的简短形式，大概还有 *shèlèm*，就是献给 **YHWH** 的感恩餐。确切意思并不肯定。
 
 ## 同一家族里有两个
 
-[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] 家族里，有两个叫这个名字的人娶了外族女子，相隔两节。这一个在名单里排第十六（*以斯拉记* 10:39）。[[Shelemyahu-de-la-seconde-famille-de-Bani|另一个]]排第二十三，名字写的是长的形式 [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]]（*以斯拉记* 10:41）。名字是同一个。这点小小的差别，正好帮人不把他们弄混。
+[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（巴¯尼¯）家族里，有两个叫这个名字的人娶了外族女子，相隔两节。这一个在名单里排第十六（*以斯拉记* 10:39）。[[Shelemyahu-de-la-seconde-famille-de-Bani|另一个]]排第二十三，名字写的是长的形式 [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]]（榭列姆雅¯胡¯；*以斯拉记* 10:41）。名字是同一个。这点小小的差别，正好帮人不把他们弄混。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh，Ḥănanyāh 的儿子]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh，看守库房的 kohén]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh，Yəhūkhal 的父亲]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh，Ḥănanyāh 的父亲]]
+- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh（榭列姆雅¯°），Ḥănanyāh（海˘纳恩雅¯°）的儿子]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh（榭列姆雅¯°），看守库房的 kohén（科亥恩）]]
+- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh（榭列姆雅¯°），Yəhūkhal（耶胡¯桦勒）的父亲]]
+- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh（榭列姆雅¯°），Ḥănanyāh（海˘纳恩雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

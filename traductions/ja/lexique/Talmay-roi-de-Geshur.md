@@ -1,34 +1,34 @@
-# Talmay、Gəshūřの王
+# Talmay（タㇽ゚マィ）、Gəshūř（ゲ˘シューㇽ）の王
 
 ## 発音
 
 *tal-MAI* — *MAI*を強く発音します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Talmay* / תַּלְמַי)。この名の意味は分かっていません。
+(*Talmay* / תַּלְמַי)（タㇽ゚マィ）。この名の意味は分かっていません。
 
-## Dāwidの妻の父
+## Dāwid（ダーウィㇳ゙）の妻の父
 
-Talmayは、[[ʾAram|ʾĂřām]]の地の小さな王国[[Geshur|Gəshūř]]の**mèlèkh**です。父の名は[[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd]]です。娘の[[Maʿakhah-fille-de-Talmay|Maʿăkhāh]]は、そのころ[[Ḥevron|Ḥèvřōn]]で治めていた[[Dawid|Dāwid]]と結婚します（*サムエル記下* 3:3）。二人の息子が[[ʾAvshalom|ʾAvshālōm]]です。
+Talmay（タㇽ゚マィ）は、[[ʾAram|ʾĂřām]]（ア˘ラーㇺ）の地の小さな王国[[Geshur|Gəshūř]]（ゲ˘シューㇽ）の**mèlèkh**（メレ゚ッㇸ）です。父の名は[[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd]]（ʿアㇺミーフーㇳ゙）です。娘の[[Maʿakhah-fille-de-Talmay|Maʿăkhāh]]（マʿア˘ッハー）は、そのころ[[Ḥevron|Ḥèvřōn]]（ʿヘヴローン）で治めていた[[Dawid|Dāwid]]（ダーウィㇳ゙）と結婚します（*サムエル記下* 3:3）。二人の息子が[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）です。
 
 ## 孫の逃げ場
 
-[[ʾAvshalom|ʾAvshālōm]]は、[[Tamar-fille-de-Dawid|Tāmāř]]を犯した腹違いの兄弟[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]を殺させます。もう父のそばにはいられません。よその国の、Talmayのもとへ逃げ（*サムエル記下* 13:37）、そこに三年とどまります。
+[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）は、[[Tamar-fille-de-Dawid|Tāmāř]]（ターマーㇽ）を犯した腹違いの兄弟[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）を殺させます。もう父のそばにはいられません。よその国の、Talmay（タㇽ゚マィ）のもとへ逃げ（*サムエル記下* 13:37）、そこに三年とどまります。
 
-彼を迎えに来て[[Yerushalayim|Yəřūshālayim]]へ連れ帰るのは、[[Yoʾav|Yōʾāv]]です（*サムエル記下* 14:23）。Talmayの話す声は、一度も聞こえてきません。孫のしたことをよいと思ったのかどうかは、分かっていません。
+彼を迎えに来て[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ連れ帰るのは、[[Yoʾav|Yōʾāv]]（ヨーアーヴ）です（*サムエル記下* 14:23）。Talmay（タㇽ゚マィ）の話す声は、一度も聞こえてきません。孫のしたことをよいと思ったのかどうかは、分かっていません。
 
 ## あわせて読む
 
-家：父[[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd]]。
+家：父[[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd]]（ʿアㇺミーフーㇳ゙）。
 
-娘：[[Maʿakhah-fille-de-Talmay|Maʿăkhāh]]。
+娘：[[Maʿakhah-fille-de-Talmay|Maʿăkhāh]]（マʿア˘ッハー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Talmay-fils-de-ʿAnaq|Talmay、ʿĂnāqの息子]]
+- [[Talmay-fils-de-ʿAnaq|Talmay（タㇽ゚マィ）、ʿĂnāq（ʿア˘ナーʿㇰ）の息子]]
 
 ## どうして分かるのか
 

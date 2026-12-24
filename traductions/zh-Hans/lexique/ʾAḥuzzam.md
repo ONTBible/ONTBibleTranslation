@@ -1,4 +1,4 @@
-# ʾĂḥuzzām
+# ʾĂḥuzzām（阿˘户兹扎¯姆）
 
 ## 读音
 
@@ -10,19 +10,19 @@
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 - *zz*：在这个字母上停留片刻；z 是浊音，像英语 zoo 的 z。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂḥuzzām* / אֲחֻזָּם）。这个名字的意思是“拥有的人”，就是自己有一块地的人。
+（*ʾĂḥuzzām* / אֲחֻזָּם）（阿˘户兹扎¯姆）。这个名字的意思是“拥有的人”，就是自己有一块地的人。
 
-## Naʿăřāh 的第一个儿子
+## Naʿăřāh（纳亚˘喇¯°）的第一个儿子
 
-[[Teqoaʿ|Təqōaʿ]] 的 [[ʾAshḥur|ʾAshḥūř]] 有两个妻子。[[Naʿarah|Naʿăřāh]] 给他生了四个儿子，ʾĂḥuzzām 是第一个（*历代志上* 4:6）。他出身的家族很早就在这片土地上定居：他父亲是在年老的 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] 死后出生的，[[Ḥetsron-fils-de-Perets|Ḥètsřōn]] 是 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] 的孙子（*历代志上* 2:24）。别的地方都没有提到 ʾĂḥuzzām。
+[[Teqoaʿ|Təqōaʿ]]（忒廓¯娅鄂）的 [[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔）有两个妻子。[[Naʿarah|Naʿăřāh]]（纳亚˘喇¯°）给他生了四个儿子，ʾĂḥuzzām（阿˘户兹扎¯姆）是第一个（*历代志上* 4:6）。他出身的家族很早就在这片土地上定居：他父亲是在年老的 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）死后出生的，[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）是 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）的孙子（*历代志上* 2:24）。别的地方都没有提到 ʾĂḥuzzām（阿˘户兹扎¯姆）。
 
 ## 另见
 
-父母：父亲 [[ʾAshḥur|ʾAshḥūř]]，母亲 [[Naʿarah|Naʿăřāh]]。
+父母：父亲 [[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔），母亲 [[Naʿarah|Naʿăřāh]]（纳亚˘喇¯°）。
 
-兄弟：[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]、[[Temeni|Témənī]]、[[ʾAḥashtari|ʾĂḥashtāřī]]、[[Tseret|Tsèřèth]]、[[Yitsḥar|Yitsḥař]]、[[ʾEtnan|ʾÈthnan]] 和 [[Qots|Qōts]]。
+兄弟：[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]（黑斐尔）、[[Temeni|Témənī]]（泰默尼¯）、[[ʾAḥashtari|ʾĂḥashtāřī]]（阿˘海什塔¯哩¯）、[[Tseret|Tsèřèth]]（蔡咧思）、[[Yitsḥar|Yitsḥař]]（易茨海尔）、[[ʾEtnan|ʾÈthnan]]（艾思纳恩）和 [[Qots|Qōts]]（廓¯茨）。
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Shammāʾ，Tsōfaḥ 的儿子
+# Shammāʾ（沙姆玛¯′），Tsōfaḥ（措¯法合）的儿子
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *ʾ*：写出来，但在这里不发音。
 - *mm*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shammāʾ* / שַׁמָּא）。这个名字的意思不能肯定。
+（*Shammāʾ* / שַׁמָּא）（沙姆玛¯′）。这个名字的意思不能肯定。
 
 ## 没有故事的人，旁边是一位英雄
 
-Shammāʾ 是 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] 支派 [[Tsofaḥ|Tsōfaḥ]] 的第八个儿子（*历代志上* 7:37）。
+Shammāʾ（沙姆玛¯′）是 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）支派 [[Tsofaḥ|Tsōfaḥ]]（措¯法合）的第八个儿子（*历代志上* 7:37）。
 
-有一个同名的人一直很出名：[[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ，ʾĀgéʾ 的儿子]]。人人都从 [[Pelishtim|Pəlishtīm]] 面前逃跑，他却站定在一块扁豆田中间，把它守住了（*撒母耳记下* 23:11-12）。至于 [[Tsofaḥ|Tsōfaḥ]] 的儿子，没有讲过他有什么功绩。
+有一个同名的人一直很出名：[[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ（沙姆玛¯′），ʾĀgéʾ（阿¯盖′）的儿子]]。人人都从 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆）面前逃跑，他却站定在一块扁豆田中间，把它守住了（*撒母耳记下* 23:11-12）。至于 [[Tsofaḥ|Tsōfaḥ]]（措¯法合）的儿子，没有讲过他有什么功绩。
 
 ## 另见
 
-家人：父亲 [[Tsofaḥ|Tsōfaḥ]]。
+家人：父亲 [[Tsofaḥ|Tsōfaḥ]]（措¯法合）。
 
-兄弟：[[Suaḥ|Sūaḥ]]、[[Ḥarnefer|Ḥařnèfèř]]、[[Shuʿal|Shūʿāl]]、[[Beri|Béřī]]、[[Yimrah|Yimřāh]]、[[Betser|Bètsèř]]、[[Hod|Hōd]]、[[Shilshah|Shilshāh]]、[[Yitran-fils-de-Tsofaḥ|Yithřān]] 和 [[Beʾeraʾ|Bəʾéřāʾ]]。
+兄弟：[[Suaḥ|Sūaḥ]]（苏¯娅合）、[[Ḥarnefer|Ḥařnèfèř]]（海尔聂斐尔）、[[Shuʿal|Shūʿāl]]（舒¯亚¯勒）、[[Beri|Béřī]]（贝哩¯）、[[Yimrah|Yimřāh]]（易姆喇¯°）、[[Betser|Bètsèř]]（别蔡尔）、[[Hod|Hōd]]（荷¯德）、[[Shilshah|Shilshāh]]（席勒沙¯°）、[[Yitran-fils-de-Tsofaḥ|Yithřān]]（易思喇¯恩）和 [[Beʾeraʾ|Bəʾéřāʾ]]（伯埃喇¯′）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ，ʾĀgéʾ 的儿子]]
+- [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ（沙姆玛¯′），ʾĀgéʾ（阿¯盖′）的儿子]]
 
 ## 我们从哪里知道
 

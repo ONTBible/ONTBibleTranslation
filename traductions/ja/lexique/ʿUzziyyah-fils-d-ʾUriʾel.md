@@ -1,4 +1,4 @@
-# ʿUzziyyāh、ʾŪřīʾélの息子
+# ʿUzziyyāh（ʿウッズィッヤー）、ʾŪřīʾél（ウーリーエーㇽ゚）の息子
 
 ## 発音
 
@@ -9,28 +9,28 @@
 - *h*：語の終わりでは聞こえません。
 - *zz*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿUzziyyāh* / עֻזִּיָּה)。この名は「わたしの力はYāh」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʿUzziyyāh* / עֻזִּיָּה)（ʿウッズィッヤー）。この名は「わたしの力はYāh」という意味です。*Yāh*は**YHWH**の短い形です。
 
-## あのmèlèkhと同じように、二つの名
+## あのmèlèkh（メレ゚ッㇸ）と同じように、二つの名
 
-ʿUzziyyāhは[[Lewi|Léwī]]の部族の人で、[[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]]の息子、[[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]]の父です（*歴代誌上* 6:9 (6:24)）。[[Heman-le-chanteur|Hémān]]からさかのぼる一覧では、同じ位置にいる人はʿĂzařyāhという名です（*歴代誌上* 6:21 (6:36)）。
+ʿUzziyyāh（ʿウッズィッヤー）は[[Lewi|Léwī]]（レ゚ーウィー）の部族の人で、[[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]]（ウーリーエーㇽ゚）の息子、[[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]]（シャーウーㇽ゚）の父です（*歴代誌上* 6:9 (6:24)）。[[Heman-le-chanteur|Hémān]]（ヘーマーン）からさかのぼる一覧では、同じ位置にいる人はʿĂzařyāh（ʿア˘ザㇽヤー）という名です（*歴代誌上* 6:21 (6:36)）。
 
-よく似た例があり、そちらは確かです。[[Yehudah|Yəhūdāh]]のある**mèlèkh**は、[[ʿUzziyyahu|ʿUzziyyāh]]と呼ばれたり、[[ʿUzziyyahu|ʿĂzařyāh]]と呼ばれたりしています。この二つの名は似ていて、一人の人に使われたとしても不思議はありません。
+よく似た例があり、そちらは確かです。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）のある**mèlèkh**（メレ゚ッㇸ）は、[[ʿUzziyyahu|ʿUzziyyāh]]（ʿウッズィッヤー）と呼ばれたり、[[ʿUzziyyahu|ʿĂzařyāh]]（ʿア˘ザㇽヤー）と呼ばれたりしています。この二つの名は似ていて、一人の人に使われたとしても不思議はありません。
 
 ## あわせて読む
 
-家：父[[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]]。
+家：父[[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]]（ウーリーエーㇽ゚）。
 
-息子：[[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]]。
+息子：[[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]]（シャーウーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh、Zəkhařyāhの息子]]
-- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh、Ḥāřimの一族のkohén]]
+- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh（ʿウッズィッヤー）、Zəkhařyāh（ゼ˘ッハㇽヤー）の息子]]
+- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh（ʿウッズィッヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
 
 ## どうして分かるのか
 

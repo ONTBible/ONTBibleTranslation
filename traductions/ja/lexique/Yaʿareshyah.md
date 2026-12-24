@@ -1,4 +1,4 @@
-# Yaʿăřèshyāh
+# Yaʿăřèshyāh（ヤʿア˘レㇱヤー）
 
 ## 発音
 
@@ -9,19 +9,19 @@
 - *sh*：「シャ」の最初の音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yaʿăřèshyāh* / יַעֲרֶשְׁיָה)。名の終わりは*Yāh*、**YHWH**の短い形です。初めの部分が何を意味するのかは、分かっていません。
+(*Yaʿăřèshyāh* / יַעֲרֶשְׁיָה)（ヤʿア˘レㇱヤー）。名の終わりは*Yāh*、**YHWH**の短い形です。初めの部分が何を意味するのかは、分かっていません。
 
 ## 四番目の息子
 
-Yaʿăřèshyāhは[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]の息子で、同じ節に[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]と[[Zikhri-fils-de-Yeroḥam|Zikhřī]]も並んでいます（*歴代誌上* 8:27）。次の文が、この部分全体をしめくくります。この人たちは家の長で、[[Yerushalayim|Yəřūshālayim]]に住んでいる、と（*歴代誌上* 8:28）。長くて珍しいこの名は、ほかのどこにも書かれていません。
+Yaʿăřèshyāh（ヤʿア˘レㇱヤー）は[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）の息子で、同じ節に[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（エーリ゚ッヤー）と[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）も並んでいます（*歴代誌上* 8:27）。次の文が、この部分全体をしめくくります。この人たちは家の長で、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいる、と（*歴代誌上* 8:28）。長くて珍しいこの名は、ほかのどこにも書かれていません。
 
 ## あわせて読む
 
-家：父[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]。
+家：父[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）。
 
-兄弟：[[Shamsheray|Shamshəřay]]、[[Sheḥaryah|Shəḥařyāh]]、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]。
+兄弟：[[Shamsheray|Shamshəřay]]（シャㇺシェ˘ラィ）、[[Sheḥaryah|Shəḥařyāh]]（シェ˘ʿハㇽヤー）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]（ʿア˘サ゚ㇽ゚ヤー）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（エーリ゚ッヤー）、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）。
 
 ## どうして分かるのか
 

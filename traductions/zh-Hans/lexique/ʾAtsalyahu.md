@@ -1,4 +1,4 @@
-# ʾĂtsalyāhū
+# ʾĂtsalyāhū（阿˘察勒雅¯胡¯）
 
 ## 读音
 
@@ -9,21 +9,21 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂtsalyāhū* / אֲצַלְיָהוּ）。这个名字的意思是“Yāh 分了出来，留了下来”。结尾的 *Yāhū* 是 **YHWH** 的一种形式。
+（*ʾĂtsalyāhū* / אֲצַלְיָהוּ）（阿˘察勒雅¯胡¯）。这个名字的意思是“Yāh 分了出来，留了下来”。结尾的 *Yāhū* 是 **YHWH** 的一种形式。
 
 ## 在父亲和儿子之间
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] 作王第十八年，派他的文士到殿里去。文本介绍这位文士，写了两代祖先：“[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*，ʾĂtsalyāhū 的儿子，[[Meshullam-grand-pere-de-Shafan|Məshullām]] 的孙子*”（*列王纪下* 22:3）。
+[[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）作王第十八年，派他的文士到殿里去。文本介绍这位文士，写了两代祖先：“[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]（沙¯法¯恩）*，ʾĂtsalyāhū（阿˘察勒雅¯胡¯）的儿子，[[Meshullam-grand-pere-de-Shafan|Məshullām]]（默舒勒拉¯姆）的孙子*”（*列王纪下* 22:3）。
 
-ʾĂtsalyāhū 夹在中间。*历代志下* 34:8 也提到他，却漏了祖父。这一家出名，是因为 [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]：那一天，他带着一卷找回来的书回去了。至于 ʾĂtsalyāhū 自己，什么也没有讲。
+ʾĂtsalyāhū（阿˘察勒雅¯胡¯）夹在中间。*历代志下* 34:8 也提到他，却漏了祖父。这一家出名，是因为 [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]（沙¯法¯恩）：那一天，他带着一卷找回来的书回去了。至于 ʾĂtsalyāhū（阿˘察勒雅¯胡¯）自己，什么也没有讲。
 
 ## 另见
 
-家人：父亲 [[Meshullam-grand-pere-de-Shafan|Məshullām]]。
+家人：父亲 [[Meshullam-grand-pere-de-Shafan|Məshullām]]（默舒勒拉¯姆）。
 
-儿子：[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]。
+儿子：[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]（沙¯法¯恩）。
 
 ## 我们从哪里知道
 

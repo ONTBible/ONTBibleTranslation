@@ -1,4 +1,4 @@
-# ʾÈlyāqīm，Meleas 的儿子
+# ʾÈlyāqīm（艾勒雅¯季¯姆），Meleas（梅˘莱˘娅斯）的儿子
 
 ## 读音
 
@@ -8,29 +8,29 @@
 - *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
 - *m*：要发出来：先发 *i*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakeim* / Ἐλιακείμ）。希腊文本照着读音写下了一个希伯来名字：“**ʾÉl** 将扶起”，上帝会让它重新站起来。
+（*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakeim* / Ἐλιακείμ）（艾勒雅¯季¯姆）。希腊文本照着读音写下了一个希伯来名字：“**ʾÉl**（埃勒）将扶起”，上帝会让它重新站起来。
 
 ## 有一位王也叫过这个名字
 
-ʾÈlyāqīm 是 [[Meleas]] 的儿子，[[Ionan|Iōnan]] 的父亲（*路加福音* 3:30-31）。从 [[Dawid|Dāwid]] 数到他，隔了五代。
+ʾÈlyāqīm（艾勒雅¯季¯姆）是 [[Meleas]]（梅˘莱˘娅斯）的儿子，[[Ionan|Iōnan]]（怡欧¯纳恩）的父亲（*路加福音* 3:30-31）。从 [[Dawid|Dāwid]]（达¯威德）数到他，隔了五代。
 
-很久以后，**mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] 的一个儿子也叫这个名字。Pařʿoh [[Nekho|Nəkhoh]] 立他作 **mèlèkh** 的时候，把他的名字改成了 [[Yehoyaqim|Yəhōyāqīm]]（*列王纪下* 23:34）。*马太福音*的名单里也有一个 [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]]，不过那是波斯时代的人。
+很久以后，**mèlèkh**（麦列赫） [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）的一个儿子也叫这个名字。Pařʿoh（帕尔俄°） [[Nekho|Nəkhoh]]（讷霍°）立他作 **mèlèkh**（麦列赫）的时候，把他的名字改成了 [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆；*列王纪下* 23:34）。*马太福音*的名单里也有一个 [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]]（艾勒雅¯季¯姆），不过那是波斯时代的人。
 
 ## 另见
 
-家人：父亲 [[Meleas]]。
+家人：父亲 [[Meleas]]（梅˘莱˘娅斯）。
 
-儿子：[[Ionan|Iōnan]]。
+儿子：[[Ionan|Iōnan]]（怡欧¯纳恩）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm，ʾĂvīhūd 的儿子]]
-- [[ʾElyaqim|ʾÈlyāqīm，Ḥilqiyyāhū 的儿子]]
-- [[ʾElyaqim-joueur-de-trompette-à-la-fête|ʾÈlyāqīm，庆典上的吹号人]]
+- [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm（艾勒雅¯季¯姆），ʾĂvīhūd（阿˘维¯胡¯德）的儿子]]
+- [[ʾElyaqim|ʾÈlyāqīm（艾勒雅¯季¯姆），Ḥilqiyyāhū（希勒季伊雅¯胡¯）的儿子]]
+- [[ʾElyaqim-joueur-de-trompette-à-la-fête|ʾÈlyāqīm（艾勒雅¯季¯姆），庆典上的吹号人]]
 
 ## 我们从哪里知道
 

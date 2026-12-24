@@ -1,4 +1,4 @@
-# Maʿăkhāh，Mākhīř 的 ʾishshāh
+# Maʿăkhāh（玛亚˘桦¯°），Mākhīř（玛¯辉¯尔）的 ʾishshāh（以什沙¯°）
 
 ## 读音
 
@@ -8,37 +8,37 @@
 - *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Maʿăkhāh* / מַעֲכָה）。我们不知道这个名字是什么意思。圣经里有男人叫这个名字，也有女人叫这个名字。
+（*Maʿăkhāh* / מַעֲכָה）（玛亚˘桦¯°）。我们不知道这个名字是什么意思。圣经里有男人叫这个名字，也有女人叫这个名字。
 
 ## 谁的姐妹？
 
-[[Makhir-fils-de-Menashsheh|Mākhīř]] 娶了一位 **ʾishshāh**，一个妻子，她和 [[Ḥuppim-fils-de-ʿIr|Ḥuppīm]]、[[Shuppim-fils-de-ʿIr|Shuppīm]] 有关系。文本说：“*他姐妹的 **shém** 是 Maʿăkhāh*”（*历代志上* 7:15）。谁的姐妹？[[Makhir-fils-de-Menashsheh|Mākhīř]] 的，还是另外两个人的？从这句话里无法知道。
+[[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔）娶了一位 **ʾishshāh**（以什沙¯°），一个妻子，她和 [[Ḥuppim-fils-de-ʿIr|Ḥuppīm]]（户普皮¯姆）、[[Shuppim-fils-de-ʿIr|Shuppīm]]（舒普皮¯姆）有关系。文本说：“*他姐妹的 **shém**（谢姆）是 Maʿăkhāh*（玛亚˘桦¯°）”（*历代志上* 7:15）。谁的姐妹？[[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔）的，还是另外两个人的？从这句话里无法知道。
 
-下一节就清楚一些：Maʿăkhāh 是“[[Makhir-fils-de-Menashsheh|Mākhīř]] *的 **ʾishshāh***”。她生下一个儿子，名字是她自己选的：[[Peresh|Pèřèsh]]（*历代志上* 7:16）。
+下一节就清楚一些：Maʿăkhāh（玛亚˘桦¯°）是“[[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔）*的 **ʾishshāh***（以什沙¯°）”。她生下一个儿子，名字是她自己选的：[[Peresh|Pèřèsh]]（派咧什；*历代志上* 7:16）。
 
 ## 另见
 
-家人：父亲 [[ʿIr-pere-de-Shuppim|ʿĪř]]。
+家人：父亲 [[ʿIr-pere-de-Shuppim|ʿĪř]]（依¯尔）。
 
-兄弟：[[Shuppim-fils-de-ʿIr|Shuppim]] 和 [[Ḥuppim-fils-de-ʿIr|Ḥuppim]]。
+兄弟：[[Shuppim-fils-de-ʿIr|Shuppim]]（舒普皮姆）和 [[Ḥuppim-fils-de-ʿIr|Ḥuppim]]（户普皮姆）。
 
-**ʾīsh**：[[Makhir-fils-de-Menashsheh|Mākhīř]]。
+**ʾīsh**（以¯什）：[[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔）。
 
-儿女：[[ha-Molekhet|ha-Molèkhèth]]、[[Gilʿad-fils-de-Makhir|Gilʿād]]、[[Peresh|Pèřèsh]] 和 [[Sharesh|Shāřèsh]]。
+儿女：[[ha-Molekhet|ha-Molèkhèth]]（哈-摩列淮思）、[[Gilʿad-fils-de-Makhir|Gilʿād]]（吉勒亚¯德）、[[Peresh|Pèřèsh]]（派咧什）和 [[Sharesh|Shāřèsh]]（沙¯咧什）。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[Maʿakhah-de-la-tribu-de-Shimʿon|Shimʿōn 支派的 Maʿăkhāh]]
-- [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh，Kālév 的妾]]
-- [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh，Nāḥōř 的孩子]]
-- [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh，Givʿōn 之父的妻子]]
-- [[Maʿakhah-fille-de-Talmay|Maʿăkhāh，Talmay 的女儿]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh，ʾĂviyyāh 的母亲]]
-- [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh，Ḥānān 的父亲或母亲]]
+- [[Maʿakhah-de-la-tribu-de-Shimʿon|Shimʿōn（席姆俄¯恩）支派的 Maʿăkhāh（玛亚˘桦¯°）]]
+- [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh（玛亚˘桦¯°），Kālév（卡¯莱弗）的妾]]
+- [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh（玛亚˘桦¯°），Nāḥōř（纳¯豁¯尔）的孩子]]
+- [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh（玛亚˘桦¯°），Givʿōn（吉弗俄¯恩）之父的妻子]]
+- [[Maʿakhah-fille-de-Talmay|Maʿăkhāh（玛亚˘桦¯°），Talmay（塔勒玛伊）的女儿]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（玛亚˘桦¯°），ʾĂviyyāh（阿˘维伊雅¯°）的母亲]]
+- [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh（玛亚˘桦¯°），Ḥānān（海¯纳¯恩）的父亲或母亲]]
 
 ## 我们从哪里知道
 

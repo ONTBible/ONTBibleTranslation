@@ -1,4 +1,4 @@
-# Ḥăshavyāh、ʾĂmatsyāhの息子
+# Ḥăshavyāh（ʿハ˘シャヴヤー）、ʾĂmatsyāh（ア˘マツヤー）の息子
 
 ## 発音
 
@@ -9,30 +9,30 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה)。この名は「Yāhは心にとめた」という意味です。Yāhは**YHWH**の短い形です。
+(*Ḥăshavyāh* / חֲשַׁבְיָה)（ʿハ˘シャヴヤー）。この名は「Yāhは心にとめた」という意味です。Yāhは**YHWH**の短い形です。
 
 ## Yāhの付く三つの名
 
-歌い手の一覧の中に、三つの名しかない節があります。Ḥăshavyāh、父の[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]]、祖父の[[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]]です（*歴代誌上* 6:30 (6:45)）。三つとも、Yāhで終わっています。つまり[[Lewi|Léwī]]のこの一家は、三世代にわたって、息子の名の中に**YHWH**の名を入れたのです。
+歌い手の一覧の中に、三つの名しかない節があります。Ḥăshavyāh（ʿハ˘シャヴヤー）、父の[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]]（ア˘マツヤー）、祖父の[[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]]（ʿヒㇽ゚ʿキッヤー）です（*歴代誌上* 6:30 (6:45)）。三つとも、Yāhで終わっています。つまり[[Lewi|Léwī]]（レ゚ーウィー）のこの一家は、三世代にわたって、息子の名の中に**YHWH**の名を入れたのです。
 
 ## あわせて読む
 
-家：父[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]]。
+家：父[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]]（ア˘マツヤー）。
 
-息子：[[Mallukh-fils-de-Ḥashavyah|Mallūkh]]。
+息子：[[Mallukh-fils-de-Ḥashavyah|Mallūkh]]（マッル゚ーッㇷ）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh、Ḥilqiyyāhの一族の人]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh、Qəʿīlāhの長]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh、Būnnīの息子]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh、Mattanyāhの息子]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh、Qəmūʾélの息子]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh、Kāsifyāʾから来た人]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）の一族の人]]
+- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəʿīlāh（ʿケ˘ʿイーラ゚ー）の長]]
+- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh（ʿハ˘シャヴヤー）、Būnnī（ブーンニー）の息子]]
+- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Mattanyāh（マッタンヤー）の息子]]
+- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəmūʾél（ʿケ˘ムーエーㇽ゚）の息子]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh（ʿハ˘シャヴヤー）、Kāsifyāʾ（カースィㇷヤーʾ）から来た人]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# ʿUzziyyāh，ʾŪřīʾél 的儿子
+# ʿUzziyyāh（伍兹济伊雅¯°），ʾŪřīʾél（乌¯哩¯埃勒）的儿子
 
 ## 读音
 
@@ -9,28 +9,28 @@
 - *h*：在词尾，不发音。
 - *zz*：在这个字母上停留片刻；z 是浊音，像英语 zoo 的 z。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿUzziyyāh* / עֻזִּיָּה）。这个名字的意思是“我的力量是 Yāh”。*Yāh* 是 **YHWH** 的一种简短形式。
+（*ʿUzziyyāh* / עֻזִּיָּה）（伍兹济伊雅¯°）。这个名字的意思是“我的力量是 Yāh”。*Yāh* 是 **YHWH** 的一种简短形式。
 
-## 两个名字，和那位 mèlèkh 一样
+## 两个名字，和那位 mèlèkh（麦列赫）一样
 
-ʿUzziyyāh 属于 [[Lewi|Léwī]] 支派，是 [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]] 的儿子，[[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] 的父亲（*历代志上* 6:9 (6:24)）。另一份名单从 [[Heman-le-chanteur|Hémān]] 往上数，同一个位置上的人叫 ʿĂzařyāh（*历代志上* 6:21 (6:36)）。
+ʿUzziyyāh（伍兹济伊雅¯°）属于 [[Lewi|Léwī]]（莱威¯）支派，是 [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]]（乌¯哩¯埃勒）的儿子，[[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]]（沙¯乌¯勒）的父亲（*历代志上* 6:9 (6:24)）。另一份名单从 [[Heman-le-chanteur|Hémān]]（亥玛¯恩）往上数，同一个位置上的人叫 ʿĂzařyāh（亚˘扎尔雅¯°；*历代志上* 6:21 (6:36)）。
 
-有一个相似的例子，而且是确定的。[[Yehudah|Yəhūdāh]] 有一位 **mèlèkh**，有时叫 [[ʿUzziyyahu|ʿUzziyyāh]]，有时叫 [[ʿUzziyyahu|ʿĂzařyāh]]。两个名字很像，可能用在同一个人身上。
+有一个相似的例子，而且是确定的。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）有一位 **mèlèkh**（麦列赫），有时叫 [[ʿUzziyyahu|ʿUzziyyāh]]（伍兹济伊雅¯°），有时叫 [[ʿUzziyyahu|ʿĂzařyāh]]（亚˘扎尔雅¯°）。两个名字很像，可能用在同一个人身上。
 
 ## 另见
 
-家人：父亲 [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]]。
+家人：父亲 [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]]（乌¯哩¯埃勒）。
 
-儿子：[[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]]。
+儿子：[[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]]（沙¯乌¯勒）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh，Zəkhařyāh 的儿子]]
-- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh，Ḥāřim 家族的 kohén]]
+- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh（伍兹济伊雅¯°），Zəkhařyāh（泽桦尔雅¯°）的儿子]]
+- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh（伍兹济伊雅¯°），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

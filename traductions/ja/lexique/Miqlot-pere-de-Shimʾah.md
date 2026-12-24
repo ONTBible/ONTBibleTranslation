@@ -1,4 +1,4 @@
-# Miqlōth、Shimʾāhの父
+# Miqlōth（ミʿㇰロ゚ーㇲ゚）、Shimʾāh（シㇺアー）の父
 
 ## 発音
 
@@ -7,35 +7,35 @@
 - *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Miqlōth* / מִקְלוֹת)。ヘブライ語では、「杖」の複数形に似ています。それがほんとうにこの名の意味なのかは、分かっていません。
+(*Miqlōth* / מִקְלוֹת)（ミʿㇰロ゚ーㇲ゚）。ヘブライ語では、「杖」の複数形に似ています。それがほんとうにこの名の意味なのかは、分かっていません。
 
 ## 説明のないままの名
 
-[[Binyamin|Binyāmin]]の一覧は、[[Givʿon|Givʿōn]]を開いた人の息子たちの名を挙げ、それからこう続けます。「*そしてMiqlōthは[[Shimʾah-fils-de-Miqlot|Shimʾāh]]をもうけた*」（*歴代誌上* 8:32）。このMiqlōthがどこから出てきたのかは分かりません。それまで紹介されていないからです。
+[[Binyamin|Binyāmin]]（ビンヤーミン）の一覧は、[[Givʿon|Givʿōn]]（ギヴʿオーン）を開いた人の息子たちの名を挙げ、それからこう続けます。「*そしてMiqlōth（ミʿㇰロ゚ーㇲ゚）は[[Shimʾah-fils-de-Miqlot|Shimʾāh]]（シㇺアー）をもうけた*」（*歴代誌上* 8:32）。このMiqlōth（ミʿㇰロ゚ーㇲ゚）がどこから出てきたのかは分かりません。それまで紹介されていないからです。
 
-次の章が、同じ一覧をもう一度取り上げます。そこでは彼の名は、[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]の息子たちの終わり、[[Zekher|Zəkhařyāh]]の後に、ちゃんとあります（*歴代誌上* 9:37）。おそらく写し手が、一つ目の箇所で飛ばしたのでしょう。
+次の章が、同じ一覧をもう一度取り上げます。そこでは彼の名は、[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）の息子たちの終わり、[[Zekher|Zəkhařyāh]]（ゼ˘ッハㇽヤー）の後に、ちゃんとあります（*歴代誌上* 9:37）。おそらく写し手が、一つ目の箇所で飛ばしたのでしょう。
 
-## GivʿōnとYəřūshālayimの間で
+## Givʿōn（ギヴʿオーン）とYəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）の間で
 
-家族は[[Givʿon|Givʿōn]]の出ですが、一部はそこに残りませんでした。同じ部族のほかの人々とともに、「*兄弟たちの向かいで*」[[Yerushalayim|Yəřūshālayim]]に住んでいます（*歴代誌上* 8:32と9:38）。二つの町は近く、数時間も歩けば行き来できます。
+家族は[[Givʿon|Givʿōn]]（ギヴʿオーン）の出ですが、一部はそこに残りませんでした。同じ部族のほかの人々とともに、「*兄弟たちの向かいで*」[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいます（*歴代誌上* 8:32と9:38）。二つの町は近く、数時間も歩けば行き来できます。
 
-Miqlōthの息子で知られているのは一人、[[Shimʾah-fils-de-Miqlot|Shimʾāh]]だけです。[[Miqlot-chef-dans-l-armee-de-Dawid|別のMiqlōth]]は、[[Dawid|Dāwid]]の軍で仕えています（*歴代誌上* 27:4）。
+Miqlōth（ミʿㇰロ゚ーㇲ゚）の息子で知られているのは一人、[[Shimʾah-fils-de-Miqlot|Shimʾāh]]（シㇺアー）だけです。[[Miqlot-chef-dans-l-armee-de-Dawid|別のMiqlōth（ミʿㇰロ゚ーㇲ゚）]]は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の軍で仕えています（*歴代誌上* 27:4）。
 
 ## あわせて読む
 
-家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]、父[[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]。
+家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）、父[[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]（イェ˘ʿイーエーㇽ゚）。
 
-兄弟：[[Qish|Qīsh]]、[[Ner-fils-de-ʾAviʾel|Néř]]、[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]、[[Tsur-fils-de-Maʿakhah|Tsūř]]、[[Baʿal-fils-de-Maʿakhah|Baʿal]]、[[Nadav-fils-de-Maʿakhah|Nādāv]]、[[Gedor|Gədōř]]、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]、[[Zekher|Zèkhèř]]。
+兄弟：[[Qish|Qīsh]]（ʿキーㇱ）、[[Ner-fils-de-ʾAviʾel|Néř]]（ネーㇽ）、[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]（ʿアヴドーン）、[[Tsur-fils-de-Maʿakhah|Tsūř]]（ツゥーㇽ）、[[Baʿal-fils-de-Maʿakhah|Baʿal]]（バʿアㇽ゚）、[[Nadav-fils-de-Maʿakhah|Nādāv]]（ナーダーヴ）、[[Gedor|Gədōř]]（ゲ˘ドーㇽ）、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]（アʿㇵヨー）、[[Zekher|Zèkhèř]]（ゼッヘㇽ）。
 
-息子：[[Shimʾah-fils-de-Miqlot|Shimʾāh]]。
+息子：[[Shimʾah-fils-de-Miqlot|Shimʾāh]]（シㇺアー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Miqlot-chef-dans-l-armee-de-Dawid|Miqlōth、Dāwidの軍の長の一人]]
+- [[Miqlot-chef-dans-l-armee-de-Dawid|Miqlōth（ミʿㇰロ゚ーㇲ゚）、Dāwid（ダーウィㇳ゙）の軍の長の一人]]
 
 ## どうして分かるのか
 

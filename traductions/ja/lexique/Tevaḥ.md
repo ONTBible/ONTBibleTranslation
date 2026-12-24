@@ -1,4 +1,4 @@
-# Tèvaḥ
+# Tèvaḥ（テヴァʿㇵ）
 
 ## 発音
 
@@ -7,19 +7,19 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Tèvaḥ* / טֶבַח)。この名の意味は分かっていません。
+(*Tèvaḥ* / טֶבַח)（テヴァʿㇵ）。この名の意味は分かっていません。
 
 ## 母にとっての長子
 
-Tèvaḥは、[[Reʾumah|Řəʾūmāh]]が[[Naḥor-fils-de-Teraḥ|Nāḥōř]]に産んだ四人の子の最初です（*創世記* 22:24）。先頭に名が挙がりますが、それは母の組の中だけのことです。本文は[[Milkah|Milkāh]]の八人の息子をもう挙げていて、長子と呼ばれるのは[[ʿUts-fils-de-Naḥor|ʿŪts]]です。Tèvaḥについて分かるのは、生まれたことだけです。
+Tèvaḥ（テヴァʿㇵ）は、[[Reʾumah|Řəʾūmāh]]（レ˘ウーマー）が[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）に産んだ四人の子の最初です（*創世記* 22:24）。先頭に名が挙がりますが、それは母の組の中だけのことです。本文は[[Milkah|Milkāh]]（ミㇽ゚カー）の八人の息子をもう挙げていて、長子と呼ばれるのは[[ʿUts-fils-de-Naḥor|ʿŪts]]（ʿウーツ）です。Tèvaḥ（テヴァʿㇵ）について分かるのは、生まれたことだけです。
 
 ## あわせて読む
 
-両親：父[[Naḥor-fils-de-Teraḥ|Nāḥōř]]、母[[Reʾumah|Řəʾūmāh]]。
+両親：父[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）、母[[Reʾumah|Řəʾūmāh]]（レ˘ウーマー）。
 
-兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]、[[Buz-fils-de-Naḥor|Būz]]、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]、[[Kesed|Kèsèd]]、[[Ḥazo|Ḥăzō]]、[[Pildash|Pildāsh]]、[[Yidlaf|Yidlāf]]、[[Betuʾel|Bəthūʾél]]、[[Gaḥam]]、[[Taḥash-fils-de-Naḥor|Taḥash]]、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]。
+兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（ʿウーツ）、[[Buz-fils-de-Naḥor|Būz]]（ブーㇲ゙）、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]（ʿケ˘ムーエーㇽ゚）、[[Kesed|Kèsèd]]（ケセㇳ゙）、[[Ḥazo|Ḥăzō]]（ʿハ˘ゾー）、[[Pildash|Pildāsh]]（ピㇽ゚ダーㇱ）、[[Yidlaf|Yidlāf]]（イィㇳ゙ラ゚ーㇷ）、[[Betuʾel|Bəthūʾél]]（ベ˘ス゚ーエーㇽ゚）、[[Gaḥam]]（ガʿハㇺ）、[[Taḥash-fils-de-Naḥor|Taḥash]]（タʿハㇱ）、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（マʿア˘ッハー）。
 
 ## どうして分かるのか
 

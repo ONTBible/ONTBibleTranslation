@@ -1,4 +1,4 @@
-# Kənaʿănāh，Bilhān 的儿子
+# Kənaʿănāh（柯纳亚˘纳¯°），Bilhān（比勒哈¯恩）的儿子
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Kənaʿănāh* / כְּנַעֲנָה）。这是地名 [[Kenaʿan|Kənaʿan]] 的阴性形式。这里叫这个名字的是一个男人。为什么，我们不知道。
+（*Kənaʿănāh* / כְּנַעֲנָה）（柯纳亚˘纳¯°）。这是地名 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）的阴性形式。这里叫这个名字的是一个男人。为什么，我们不知道。
 
 ## 两个男人用过的名字
 
-Kənaʿănāh 在 [[Binyamin|Binyāmin]] 支派里，是 [[Bilhan-fils-de-Yediʿaʾel|Bilhān]] 七个儿子中的第四个（*历代志上* 7:10）。
+Kənaʿănāh（柯纳亚˘纳¯°）在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派里，是 [[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（比勒哈¯恩）七个儿子中的第四个（*历代志上* 7:10）。
 
-[[Kenaʿanah-pere-de-Tsidqiyyahu|另一个 Kənaʿănāh]]，我们只是从他的儿子 [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāh]] 知道他。这个儿子有一天给自己做了几个铁角，向 [[Yisraʾel|Yisřāʾél]] 的 **mèlèkh**，就是王，宣告他会打胜仗（*列王纪上* 22:11）。
+[[Kenaʿanah-pere-de-Tsidqiyyahu|另一个 Kənaʿănāh（柯纳亚˘纳¯°）]]，我们只是从他的儿子 [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāh]]（齐德季伊雅¯°）知道他。这个儿子有一天给自己做了几个铁角，向 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫），就是王，宣告他会打胜仗（*列王纪上* 22:11）。
 
 ## 另见
 
-家人：父亲 [[Bilhan-fils-de-Yediʿaʾel|Bilhān]]。
+家人：父亲 [[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（比勒哈¯恩）。
 
-兄弟：[[Yeʿush-fils-de-Bilhan|Yəʿūsh]]、[[Binyamin-fils-de-Bilhan|Binyāmin]]、[[ʾEhud-fils-de-Bilhan|ʾÉhūd]]、[[Zetan|Zéthān]]、[[Tarshish-fils-de-Bilhan|Tařshīsh]] 和 [[ʾAḥishaḥar|ʾĂḥīshāḥař]]。
+兄弟：[[Yeʿush-fils-de-Bilhan|Yəʿūsh]]（耶伍¯什）、[[Binyamin-fils-de-Bilhan|Binyāmin]]（比恩雅¯米恩）、[[ʾEhud-fils-de-Bilhan|ʾÉhūd]]（埃胡¯德）、[[Zetan|Zéthān]]（载撒¯恩）、[[Tarshish-fils-de-Bilhan|Tařshīsh]]（塔尔席¯什）和 [[ʾAḥishaḥar|ʾĂḥīshāḥař]]（阿˘希¯沙¯海尔）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh，Tsidqiyyāhū 的父亲]]
+- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh（柯纳亚˘纳¯°），Tsidqiyyāhū（齐德季伊雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 

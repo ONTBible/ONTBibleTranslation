@@ -1,4 +1,4 @@
-# Pəthaḥyāh、Məshézavʾélの息子
+# Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）、Məshézavʾél（メ˘シェーザヴエーㇽ゚）の息子
 
 ## 発音
 
@@ -9,27 +9,27 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pəthaḥyāh* / פְּתַחְיָה)は「Yāhは開いた」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Pəthaḥyāh* / פְּתַחְיָה)（ペ˘サ゚ʿㇵヤー）は「Yāhは開いた」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 王のそばにある民の声
 
-[[Bavel|Bāvèl]]から帰った後、[[Yerushalayim|Yəřūshālayim]]にはもう王がいません。この地は、はるか遠くに住む[[Paras|Pāřas]]の**mèlèkh**に従っています。そのあいだをつなぐのがPəthaḥyāhです。彼は「*民のすべての事がらについて、**mèlèkh**の手もとにいた*」とあります（*ネヘミヤ記* 11:24）。ヘブライ語で「手もとに」とは、そのそばにいて仕えることです。彼が宮廷に住んでいたのか、[[Yerushalayim|Yəřūshālayim]]に住んでいたのか、本文は語っていません。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）にはもう王がいません。この地は、はるか遠くに住む[[Paras|Pāřas]]（パーラㇲ）の**mèlèkh**（メレ゚ッㇸ）に従っています。そのあいだをつなぐのがPəthaḥyāh（ペ˘サ゚ʿㇵヤー）です。彼は「*民のすべての事がらについて、**mèlèkh**（メレ゚ッㇸ）の手もとにいた*」とあります（*ネヘミヤ記* 11:24）。ヘブライ語で「手もとに」とは、そのそばにいて仕えることです。彼が宮廷に住んでいたのか、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいたのか、本文は語っていません。
 
-彼は[[Yehudah|Yəhūdāh]]の部族の人で、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]の血筋です。
+彼は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族の人で、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（ゼラʿㇵ）の血筋です。
 
 ## あわせて読む
 
-家：父[[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél]]。
+家：父[[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél]]（メ˘シェーザヴエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh、よその国の女性をめとったLéwī]]
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh、たたえるよう呼びかけるLéwī]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh、第十九の組のkohén]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）、よその国の女性をめとったLéwī（レ゚ーウィー）]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）、たたえるよう呼びかけるLéwī（レ゚ーウィー）]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）、第十九の組のkohén（コヘーン）]]
 
 ## どうして分かるのか
 

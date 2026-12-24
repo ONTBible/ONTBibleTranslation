@@ -1,4 +1,4 @@
-# Malkiyyāh、ʾĀsāfの先祖
+# Malkiyyāh（マㇽ゚キッヤー）、ʾĀsāf（アーサーㇷ）の先祖
 
 ## 発音
 
@@ -7,38 +7,38 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Malkiyyāh* / מַלְכִּיָּה)は「Yāhはわたしの王」という意味です。Yāhは**YHWH**の短い形です。
+(*Malkiyyāh* / מַלְכִּיָּה)（マㇽ゚キッヤー）は「Yāhはわたしの王」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 二つの名を持つ父？
 
-Malkiyyāhは、歌い手[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]の家系をさかのぼるときの五番目の名です。[[Baʿaseyah|Baʿăséyāh]]の父です（*歴代誌上* 6:25 (6:40)）。
+Malkiyyāh（マㇽ゚キッヤー）は、歌い手[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の家系をさかのぼるときの五番目の名です。[[Baʿaseyah|Baʿăséyāh]]（バʿア˘セーヤー）の父です（*歴代誌上* 6:25 (6:40)）。
 
-彼自身の父は、次の節では[[Yeʾotray|ʾÈthnī]]といいます（*歴代誌上* 6:26 (6:41)）。少し前にある、同じ家系のもう一つの一覧は、この場所に似た名、[[Yeʾotray|Yəʾothřay]]を挙げています（*歴代誌上* 6:6 (6:21)）。同じ一人の人で、名が二とおりに書かれたのかもしれません。
+彼自身の父は、次の節では[[Yeʾotray|ʾÈthnī]]（エㇲ゚ニー）といいます（*歴代誌上* 6:26 (6:41)）。少し前にある、同じ家系のもう一つの一覧は、この場所に似た名、[[Yeʾotray|Yəʾothřay]]（イェ˘オㇲ゚ラィ）を挙げています（*歴代誌上* 6:6 (6:21)）。同じ一人の人で、名が二とおりに書かれたのかもしれません。
 
 ## あわせて読む
 
-家：父[[Yeʾotray|Yəʾothřay]]。
+家：父[[Yeʾotray|Yəʾothřay]]（イェ˘オㇲ゚ラィ）。
 
-息子：[[Baʿaseyah|Baʿăséyāh]]。
+息子：[[Baʿaseyah|Baʿăséyāh]]（バʿア˘セーヤー）。
 
 ## 同じ名の人
 
 ほかに12人がこの名を持っています。
 
-- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh、ʿĂdāyāhの先祖]]
-- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh、ʿÈzřāʾの左に立つ人]]
-- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh、Řékhāvの息子]]
-- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh、Ḥāřimの息子]]
-- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh、第五の組のkohén]]
-- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh、誓約に印を押したkohén]]
-- [[Malkiyyah-l-orfevre|Malkiyyāh、金細工師]]
-- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh、Ḥāřimの一族で、よその国の女性をめとった人]]
-- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh、Pařʿoshの一族でこの名の一人目]]
-- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh、城壁の祝いにいた人]]
-- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh、Tsidqiyyāhūに遣わされたPashḥūřの父]]
-- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh、Pařʿoshの一族でこの名の二人目]]
+- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh（マㇽ゚キッヤー）、ʿĂdāyāh（ʿア˘ダーヤー）の先祖]]
+- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh（マㇽ゚キッヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh（マㇽ゚キッヤー）、Řékhāv（レーッハーヴ）の息子]]
+- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh（マㇽ゚キッヤー）、Ḥāřim（ʿハーリㇺ）の息子]]
+- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh（マㇽ゚キッヤー）、第五の組のkohén（コヘーン）]]
+- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh（マㇽ゚キッヤー）、誓約に印を押したkohén（コヘーン）]]
+- [[Malkiyyah-l-orfevre|Malkiyyāh（マㇽ゚キッヤー）、金細工師]]
+- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh（マㇽ゚キッヤー）、Ḥāřim（ʿハーリㇺ）の一族で、よその国の女性をめとった人]]
+- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh（マㇽ゚キッヤー）、Pařʿosh（パㇽʿオㇱ）の一族でこの名の一人目]]
+- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh（マㇽ゚キッヤー）、城壁の祝いにいた人]]
+- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh（マㇽ゚キッヤー）、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）に遣わされたPashḥūř（パㇱʿフーㇽ）の父]]
+- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh（マㇽ゚キッヤー）、Pařʿosh（パㇽʿオㇱ）の一族でこの名の二人目]]
 
 ## どうして分かるのか
 

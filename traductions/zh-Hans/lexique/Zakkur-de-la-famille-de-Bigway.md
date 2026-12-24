@@ -1,4 +1,4 @@
-# Bigway 家族的 Zakkūř
+# Bigway（比格娃伊）家族的 Zakkūř（扎克库¯尔）
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *kk*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zakkūř* / זַכּוּר）。这个名字来自动词 *zākhař*，记起。
+（*Zakkūř* / זַכּוּר）（扎克库¯尔）。这个名字来自动词 *zākhař*，记起。
 
 ## 一个字母换成另一个
 
-在希伯来文本里，这个名字写作 זבוד，用的是 ב。抄经的人注明，要用 כ 来念：Zakkūř。这两个字母非常像，写的时候可能弄混了。所以有些圣经保留了另一个名字，Zabbud。
+在希伯来文本里，这个名字写作 זבוד，用的是 ב。抄经的人注明，要用 כ 来念：Zakkūř（扎克库¯尔）。这两个字母非常像，写的时候可能弄混了。所以有些圣经保留了另一个名字，Zabbud。
 
-这个人是 [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]] 家族的两个首领之一，另一个是 [[ʿUtay-de-la-famille-de-Bigway|ʿŪthay]]。他们带着七十个男人从 [[Bavel|Bāvèl]] 回来（*以斯拉记* 8:14）。
+这个人是 [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]]（比格娃伊）家族的两个首领之一，另一个是 [[ʿUtay-de-la-famille-de-Bigway|ʿŪthay]]（伍¯撒伊）。他们带着七十个男人从 [[Bavel|Bāvèl]]（巴¯苇勒）回来（*以斯拉记* 8:14）。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř，在誓约上盖印的 Léwī]]
-- [[Zakkur-fils-d-ʾImri|Zakkūř，ʾImřī 的儿子]]
-- [[Zakkur-fils-d-ʾAsaf|Zakkūř，ʾĀsāf 的儿子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř，Mattanyāh 的儿子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř，Yaʿăziyyāhū 的儿子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř，Ḥammūʾél 的儿子]]
-- [[Zakkur-pere-de-Shammuaʿ|Zakkūř，Shammūaʿ 的父亲]]
+- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（扎克库¯尔），在誓约上盖印的 Léwī（莱威¯）]]
+- [[Zakkur-fils-d-ʾImri|Zakkūř（扎克库¯尔），ʾImřī（以姆哩¯）的儿子]]
+- [[Zakkur-fils-d-ʾAsaf|Zakkūř（扎克库¯尔），ʾĀsāf（阿¯萨¯夫）的儿子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（扎克库¯尔），Mattanyāh（玛特塔恩雅¯°）的儿子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（扎克库¯尔），Yaʿăziyyāhū（雅亚˘济伊雅¯胡¯）的儿子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（扎克库¯尔），Ḥammūʾél（海姆穆¯埃勒）的儿子]]
+- [[Zakkur-pere-de-Shammuaʿ|Zakkūř（扎克库¯尔），Shammūaʿ（沙姆穆¯娅鄂）的父亲]]
 
 ## 我们从哪里知道
 

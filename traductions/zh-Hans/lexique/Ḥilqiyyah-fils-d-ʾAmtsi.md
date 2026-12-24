@@ -1,4 +1,4 @@
-# Ḥilqiyyāh，ʾAmtsī 的儿子
+# Ḥilqiyyāh（希勒季伊雅¯°），ʾAmtsī（阿姆齐¯）的儿子
 
 ## 读音
 
@@ -9,28 +9,28 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥilqiyyāh* / חִלְקִיָּה）。这个名字的意思是“我的那一份是 Yāh”。Yāh 是 **YHWH** 的简短形式。
+（*Ḥilqiyyāh* / חִלְקִיָּה）（希勒季伊雅¯°）。这个名字的意思是“我的那一份是 Yāh”。Yāh 是 **YHWH** 的简短形式。
 
-## 很适合 Léwī 族的人的名字
+## 很适合 Léwī（莱威¯）族的人的名字
 
-Ḥilqiyyāh 属于 [[Lewi|Léwī]] 支派，是歌手 [[ʾEtan-fils-de-Qishi|ʾÉthān]] 的一位先人。他是 [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] 的儿子，[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]] 的父亲（*历代志上* 6:30 (6:45)）。
+Ḥilqiyyāh（希勒季伊雅¯°）属于 [[Lewi|Léwī]]（莱威¯）支派，是歌手 [[ʾEtan-fils-de-Qishi|ʾÉthān]]（埃撒¯恩）的一位先人。他是 [[ʾAmtsi-fils-de-Bani|ʾAmtsī]]（阿姆齐¯）的儿子，[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]]（阿˘玛茨雅¯°）的父亲（*历代志上* 6:30 (6:45)）。
 
-分土地的时候，[[Lewi|Léwī]] 支派不像别的支派那样分到一片地方。**YHWH** 曾对 [[ʾAharon|ʾAhăřon]] 说：“*我就是你的那一份*”（*民数记* 18:20）。Ḥilqiyyāh 的名字用的正是这个词，*ḥélèq*，那一份。他父母起名的时候有没有想到这句话，文本没有说。
+分土地的时候，[[Lewi|Léwī]]（莱威¯）支派不像别的支派那样分到一片地方。**YHWH** 曾对 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）说：“*我就是你的那一份*”（*民数记* 18:20）。Ḥilqiyyāh（希勒季伊雅¯°）的名字用的正是这个词，*ḥélèq*（黑列刻），那一份。他父母起名的时候有没有想到这句话，文本没有说。
 
 ## 另见
 
-家人：父亲 [[ʾAmtsi-fils-de-Bani|ʾAmtsī]]。
+家人：父亲 [[ʾAmtsi-fils-de-Bani|ʾAmtsī]]（阿姆齐¯）。
 
-儿子：[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]]。
+儿子：[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]]（阿˘玛茨雅¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|Ḥilqiyyāh，站在 ʿÈzřāʾ 右边的人]]
-- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh，和 Zəřubbāvèl 一起回来的人]]
+- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|Ḥilqiyyāh（希勒季伊雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人]]
+- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh（希勒季伊雅¯°），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Bunnī，Nəḥèmyāh 时期的百姓首领
+# Bunnī（布恩尼¯），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领
 
 ## 读音
 
@@ -7,22 +7,22 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *nn*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Bunnī* / בֻּנִּי）也许来自动词 *bānāh*，建造。
+（*Bunnī* / בֻּנִּי）（布恩尼¯）也许来自动词 *bānāh*（巴¯纳¯°），建造。
 
 ## 第一个查不到来历的
 
-百姓首领中，前五位的名字都是从 [[Bavel|Bāvèl]] 回来的家族的名字。Bunnī 是第六位（*尼希米记* 10:16 (10:15)）。回来的人的名单上，没有哪个家族叫这个名字。在他后面，[[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād]] 和 [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay]] 又都在那份名单上。
+百姓首领中，前五位的名字都是从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的家族的名字。Bunnī（布恩尼¯）是第六位（*尼希米记* 10:16 (10:15)）。回来的人的名单上，没有哪个家族叫这个名字。在他后面，[[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād]]（亚兹加¯德）和 [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay]]（贝瓦伊）又都在那份名单上。
 
-同一时期，[[Lewi|Léwī]] 支派也有一个 [[Bunni-Lewi-sur-les-marches|Bunnī]]：禁食那天，他向 **YHWH** 大声呼求（*尼希米记* 9:4）。但这一位是列在百姓当中，不在 [[Lewi|Ləwiyyim]] 当中。
+同一时期，[[Lewi|Léwī]]（莱威¯）支派也有一个 [[Bunni-Lewi-sur-les-marches|Bunnī]]（布恩尼¯）：禁食那天，他向 **YHWH** 大声呼求（*尼希米记* 9:4）。但这一位是列在百姓当中，不在 [[Lewi|Ləwiyyim]]（乐威伊易姆）当中。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Bunni-Lewi-sur-les-marches|Bunnī，站在台阶上的 Léwī]]
-- [[Bunni-pere-de-Ḥashavyah|Būnnī，Ḥăshavyāh 的父亲]]
+- [[Bunni-Lewi-sur-les-marches|Bunnī（布恩尼¯），站在台阶上的 Léwī（莱威¯）]]
+- [[Bunni-pere-de-Ḥashavyah|Būnnī（布¯恩尼¯），Ḥăshavyāh（海˘沙弗雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

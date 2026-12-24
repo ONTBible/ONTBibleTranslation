@@ -1,4 +1,4 @@
-# ʾOtsèm，Yishay 的儿子
+# ʾOtsèm（奥蔡姆），Yishay（易沙伊）的儿子
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *ts*：一口气发出来，像拼音的 z（“杂”）。后面的 i 读“衣”。
 - *m*：要发出来：先发 *ê*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾOtsèm* / אֹצֶם）。我们不知道这个名字是什么意思。
+（*ʾOtsèm* / אֹצֶם）（奥蔡姆）。我们不知道这个名字是什么意思。
 
-## 就在 Dāwid 前面
+## 就在 Dāwid（达¯威德）前面
 
-“*第六个是 ʾOtsèm，第七个是 [[Dawid|Dāwid]]*”（*历代志上* 2:15）。名单上，紧挨在 [[Dawid|Dāwid]] 前面的哥哥就是 ʾOtsèm。
+“*第六个是 ʾOtsèm（奥蔡姆），第七个是 [[Dawid|Dāwid]]*（达¯威德）”（*历代志上* 2:15）。名单上，紧挨在 [[Dawid|Dāwid]]（达¯威德）前面的哥哥就是 ʾOtsèm（奥蔡姆）。
 
-另一卷书的数法不同。在那里，[[Yishai|Yishay]] 有八个儿子，[[Dawid|Dāwid]] 是最后一个（*撒母耳记上* 17:12-14）。这样说来，还该有一个兄弟，在 ʾOtsèm 和他之间，或者在名单的别处。这一点，两卷书都没有解释。
+另一卷书的数法不同。在那里，[[Yishai|Yishay]]（易沙伊）有八个儿子，[[Dawid|Dāwid]]（达¯威德）是最后一个（*撒母耳记上* 17:12-14）。这样说来，还该有一个兄弟，在 ʾOtsèm（奥蔡姆）和他之间，或者在名单的别处。这一点，两卷书都没有解释。
 
 ## 另见
 
-家人：父亲 [[Yishai|Yishay]]。
+家人：父亲 [[Yishai|Yishay]]（易沙伊）。
 
-兄弟姐妹：[[Dawid|Dāwid]]、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]、[[Shimʿah-fils-de-Yishay|Shimʿāh]]、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]、[[Radday|Řadday]]、[[Tseruyah|Tsəřūyāh]] 和 [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]。
+兄弟姐妹：[[Dawid|Dāwid]]（达¯威德）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（艾˘利¯阿¯弗）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（席姆亚¯°）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（讷撒恩埃勒）、[[Radday|Řadday]]（喇德达伊）、[[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）和 [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（阿˘维¯加易勒）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm，Yəřaḥməʾél 的儿子]]
+- [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm（奥蔡姆），Yəřaḥməʾél（耶喇合默埃勒）的儿子]]
 
 ## 我们从哪里知道
 

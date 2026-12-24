@@ -1,4 +1,4 @@
-# Yəhūdāh ʾĪsh-Qəřiyyōth
+# Yəhūdāh ʾĪsh-Qəřiyyōth（耶胡¯达¯°·以¯什-客哩伊约¯思）
 
 ## 读音
 
@@ -15,78 +15,78 @@
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-他和 [[Léʾāh]] 的儿子 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] 叫==同一个 **shém**==：来自 *yādāh*，==称颂，致敬==（创世记 29:35）。这也是那个支派和那片土地的名字，[[Yehudah|Yəhūdāh]]。中文圣经把他写作“犹大”，和那个支派一样。希腊文也没有把他分开：大家都叫 *Ioudas*。
+他和 [[Léʾāh]]（莱阿¯°）的儿子 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）叫==同一个 **shém**（谢姆）==：来自 *yādāh*，==称颂，致敬==（创世记 29:35）。这也是那个支派和那片土地的名字，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）。中文圣经把他写作“犹大”，和那个支派一样。希腊文也没有把他分开：大家都叫 *Ioudas*。
 
 ## 外号
 
-马可称他 Ἰσκαριώθ，*Iskariōth*（马可福音 3:19），约翰称他 Ἰσκαριώτης，*Iskariōtēs*。最常见的读法是 *ʾīsh [[Qeriyyot|Qəřiyyōth]]*，==[[Qeriyyot|Qəřiyyōth]] 人==，那是 [[Yehudah|Yəhūdāh]] 南部的一座城（约书亚记 15:25）。还有别的读法；没有一种能确定，*Bəsōřōth* 也没有解释他的名字。
+马可称他 Ἰσκαριώθ，*Iskariōth*（马可福音 3:19），约翰称他 Ἰσκαριώτης，*Iskariōtēs*（怡斯卡喱欧¯泰¯斯）。最常见的读法是 *ʾīsh（以¯什） [[Qeriyyot|Qəřiyyōth]]*（客哩伊约¯思），==[[Qeriyyot|Qəřiyyōth]]（客哩伊约¯思）人==，那是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）南部的一座城（约书亚记 15:25）。还有别的读法；没有一种能确定，*Bəsōřōth* 也没有解释他的名字。
 
-约翰还说他是==[[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn]] 的儿子==，这个外号有时说的是父亲：在 约翰福音 6:71，外号归谁，各版本不一致，有的归父亲，有的归儿子。十二人里另有一个 [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]]，靠的就是这个外号把两人分开：“[[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]]*，不是那个 Iskariōtēs*”，约翰福音 14:22 这样写。
+约翰还说他是==[[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn]]（席姆俄¯恩）的儿子==，这个外号有时说的是父亲：在 约翰福音 6:71，外号归谁，各版本不一致，有的归父亲，有的归儿子。十二人里另有一个 [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°），靠的就是这个外号把两人分开：“[[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）*，不是那个 Iskariōtēs*（怡斯卡喱欧¯泰¯斯）”，约翰福音 14:22 这样写。
 
 ## 管钱袋的人
 
 他是十二人之一（马可福音 3:19）。==大家的钱箱==由他保管。希腊文用的是 *glōssokomon*，一个小匣子；这个词可以指装笛嘴的套子，也可以指钱匣（约翰福音 12:6；13:29）。
 
-Pèsaḥ 前六天，在 [[Beit-Anyah|Béth-ʿAnyāh]]，[[Miryam-de-Beit-Anyah|Miřyām]] 把一磅哪哒香膏倒在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 的脚上，满屋都是香气。Yəhūdāh 问，为什么不把它卖三百个银币，拿去给穷人。约翰又写道：“*他说这话，不是因为关心穷人，而是因为他是贼；他管着钱箱，常拿走里面存的钱*”（约翰福音 12:3-6）。
+Pèsaḥ 前六天，在 [[Beit-Anyah|Béth-ʿAnyāh]]（贝思-亚恩雅¯°），[[Miryam-de-Beit-Anyah|Miřyām]]（米尔雅¯姆）把一磅哪哒香膏倒在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的脚上，满屋都是香气。Yəhūdāh（耶胡¯达¯°）问，为什么不把它卖三百个银币，拿去给穷人。约翰又写道：“*他说这话，不是因为关心穷人，而是因为他是贼；他管着钱箱，常拿走里面存的钱*”（约翰福音 12:3-6）。
 
 ## 三十块银子
 
-他去见那些大 **kohănīm**，要把他交给他们；他们答应给他钱（马可福音 14:10-11）。马太说出了数目：“*你们愿意给我多少？*”他们就给他==称了==三十块银子（马太福音 26:15）。
+他去见那些大 **kohănīm**（科哈˘尼¯姆），要把他交给他们；他们答应给他钱（马可福音 14:10-11）。马太说出了数目：“*你们愿意给我多少？*”他们就给他==称了==三十块银子（马太福音 26:15）。
 
-这正是 [[Zekharyah-le-naviʾ|Zəkhařyāh]] 说的价钱：“*他们称出我的工钱：三十块银子*”（*wa-yishqəlū ʾèth-səkhāřī shəloshīm kāsèf* / וַיִּשְׁקְלוּ אֶת־שְׂכָרִי שְׁלֹשִׁים כָּסֶף），撒迦利亚书 11:12。下一节，这些银子被扔==在 **YHWH** 的殿里，给了窑匠==。
+这正是 [[Zekharyah-le-naviʾ|Zəkhařyāh]]（泽桦尔雅¯°）说的价钱：“*他们称出我的工钱：三十块银子*”（*wa-yishqəlū ʾèth-səkhāřī shəloshīm kāsèf* / וַיִּשְׁקְלוּ אֶת־שְׂכָרִי שְׁלֹשִׁים כָּסֶף），撒迦利亚书 11:12。下一节，这些银子被扔==在 **YHWH** 的殿里，给了窑匠==。
 
 ## 一口饼，和黑夜
 
-最后一顿饭上，[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 蘸了一口饼，递给他。“*你要做的，快去做吧。*”他接过那口饼，马上就出去了。这一节停在短短一句话上：“*那时是黑夜*”（*ēn de nux*），约翰福音 13:26-30。
+最后一顿饭上，[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）蘸了一口饼，递给他。“*你要做的，快去做吧。*”他接过那口饼，马上就出去了。这一节停在短短一句话上：“*那时是黑夜*”（*ēn de nux*），约翰福音 13:26-30。
 
 马太写他在饭桌上问了一句：“*拉比，是我吗？*”回答是：“*你说了*”（马太福音 26:25）。
 
 ## 亲吻
 
-在 [[Gat-Shemanim|Gath-Shəmānīm]]，他带着一队拿剑拿棒的人来了。他给了他们一个暗号：==我亲谁，谁就是他==。他走上前，说了声“*拉比*”，就亲了他（马可福音 14:43-45）。
+在 [[Gat-Shemanim|Gath-Shəmānīm]]（加思-舍玛¯尼¯姆），他带着一队拿剑拿棒的人来了。他给了他们一个暗号：==我亲谁，谁就是他==。他走上前，说了声“*拉比*”，就亲了他（马可福音 14:43-45）。
 
 路加介绍他，用了一个动词：他==成了==出卖人的人（*hos egeneto prodotēs*，路加福音 6:16）。他没有说他本来就是。
 
 ## 两种结局
 
-马太讲了一种。他看见 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 被定了罪，心里懊悔，把三十块银子拿回来，说：“*我* **ḥātāʾ** *了，我把无辜的血交了出去*”。希腊文是 *hēmarton*，七十士译本绝大多数时候就用这个动词来译 **ḥātāʾ**。他们回答他：“*那跟我们有什么相干？你自己看着办吧。*”
+马太讲了一种。他看见 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）被定了罪，心里懊悔，把三十块银子拿回来，说：“*我* **ḥātāʾ**（海¯塔¯′）*了，我把无辜的血交了出去*”。希腊文是 *hēmarton*，七十士译本绝大多数时候就用这个动词来译 **ḥātāʾ**（海¯塔¯′）。他们回答他：“*那跟我们有什么相干？你自己看着办吧。*”
 
-他把银子扔在圣所里，走出去，上吊死了。那些大 **kohănīm** 不能把它放进银库（希腊文是 *korbanas*，来自希伯来文 *qořbān*），因为那是==血的价钱==；他们用它买了窑匠的那块田，用来埋葬外乡人，人们就叫它==血田==（马太福音 27:3-8）。马太说这是 [[Yirmeyahu|Yiřməyāhū]] 的话；他引的字句，大部分出自 撒迦利亚书 11:12-13。
+他把银子扔在圣所里，走出去，上吊死了。那些大 **kohănīm**（科哈˘尼¯姆）不能把它放进银库（希腊文是 *korbanas*，来自希伯来文 *qořbān*），因为那是==血的价钱==；他们用它买了窑匠的那块田，用来埋葬外乡人，人们就叫它==血田==（马太福音 27:3-8）。马太说这是 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）的话；他引的字句，大部分出自 撒迦利亚书 11:12-13。
 
-*Gəvūřōth ha-Nəvīʾīm* 讲了另一种。用不义的工钱买田的是他自己；他头朝下栽倒，身子从中间裂开，肠子都流了出来。[[Yerushalayim|Yəřūshālayim]] 的居民用自己的话叫那块田 Ἁκελδαμάχ，*Hakeldamakh*，就是==血田==（使徒行传 1:18-19）。
+*Gəvūřōth（葛武¯啰¯思） ha-Nəvīʾīm*（讷维¯以¯姆）讲了另一种。用不义的工钱买田的是他自己；他头朝下栽倒，身子从中间裂开，肠子都流了出来。[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的居民用自己的话叫那块田 Ἁκελδαμάχ，*Hakeldamakh*，就是==血田==（使徒行传 1:18-19）。
 
 两段故事说的不一样，ONT 不去把它们说成一样。它们在那块田和它的名字上是相合的。而 使徒行传 1:25 只说，他离开了这份职务，==往他自己的地方去了==，没有说是哪里。
 
 ## 另见
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh，Yaʿăqov 的儿子]]，就是 [[Leʾah|Léʾāh]] 的儿子，他用的是这一位的 **shém**；[[Yehudah|Yəhūdāh]]，那个支派和那片土地；[[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh，Yéshūaʿ 的兄弟]]，不要和他弄混。
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh（耶胡¯达¯°），Yaʿăqov（雅亚˘廓弗）的儿子]]，就是 [[Leʾah|Léʾāh]]（莱阿¯°）的儿子，他用的是这一位的 **shém**（谢姆）；[[Yehudah|Yəhūdāh]]（耶胡¯达¯°），那个支派和那片土地；[[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh（耶胡¯达¯°），Yéshūaʿ（叶舒¯娅鄂）的兄弟]]，不要和他弄混。
 
-他身边的人：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]，他把他交了出去；[[Miryam-de-Beit-Anyah|Miřyām]]，他嫌她的香膏白费了。地方：[[Beit-Anyah|Béth-ʿAnyāh]]、[[Gat-Shemanim|Gath-Shəmānīm]]、[[Yerushalayim|Yəřūshālayim]]。
+他身边的人：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂），他把他交了出去；[[Miryam-de-Beit-Anyah|Miřyām]]（米尔雅¯姆），他嫌她的香膏白费了。地方：[[Beit-Anyah|Béth-ʿAnyāh]]（贝思-亚恩雅¯°）、[[Gat-Shemanim|Gath-Shəmānīm]]（加思-舍玛¯尼¯姆）、[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。
 
-他的故事让人想起的：[[Zekharyah-le-naviʾ|Zəkhařyāh]] 和他的三十块银子；**ḥātāʾ**，他最后说的那个词。
+他的故事让人想起的：[[Zekharyah-le-naviʾ|Zəkhařyāh]]（泽桦尔雅¯°）和他的三十块银子；**ḥātāʾ**（海¯塔¯′），他最后说的那个词。
 
 ## 同名的人
 
 另有十一个人也叫这个名字。
 
-- [[Yehudah-de-Galil|Gālīl 的 Yəhūdāh]]
-- [[Yehudah-de-la-rue-Droite|直街的 Yəhūdāh]]
-- [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh，娶了外族女人的 Léwī]]
-- [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh，在城墙上第一支队伍里的人]]
-- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh，Yaʿăqov 的儿子]]
-- [[Yehudah-fils-de-Yosef|Yəhūdāh，Yōséf 的儿子]]
-- [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh，Yéshūaʿ 的兄弟]]
-- [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh，Yaʿăqov 的儿子，那位 shālīaḥ]]
-- [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh，城墙庆典上的乐手]]
-- [[Yehudah-second-sur-la-ville|Yəhūdāh，城里的第二号首领]]
-- [[Yehudah-surnomme-Barsabbas|Yəhūdāh，外号 Barsabbas]]
+- [[Yehudah-de-Galil|Gālīl（加¯利¯勒）的 Yəhūdāh（耶胡¯达¯°）]]
+- [[Yehudah-de-la-rue-Droite|直街的 Yəhūdāh（耶胡¯达¯°）]]
+- [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh（耶胡¯达¯°），娶了外族女人的 Léwī（莱威¯）]]
+- [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh（耶胡¯达¯°），在城墙上第一支队伍里的人]]
+- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh（耶胡¯达¯°），Yaʿăqov（雅亚˘廓弗）的儿子]]
+- [[Yehudah-fils-de-Yosef|Yəhūdāh（耶胡¯达¯°），Yōséf（约¯塞夫）的儿子]]
+- [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh（耶胡¯达¯°），Yéshūaʿ（叶舒¯娅鄂）的兄弟]]
+- [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh（耶胡¯达¯°），Yaʿăqov（雅亚˘廓弗）的儿子，那位 shālīaḥ（沙¯利¯娅合）]]
+- [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh（耶胡¯达¯°），城墙庆典上的乐手]]
+- [[Yehudah-second-sur-la-ville|Yəhūdāh（耶胡¯达¯°），城里的第二号首领]]
+- [[Yehudah-surnomme-Barsabbas|Yəhūdāh（耶胡¯达¯°），外号 Barsabbas（巴洱萨卜巴斯）]]
 
 ## 我们从哪里知道
 
 - ==希腊文本==：新约，圣经文学学会（Society of Biblical Literature）的版本（SBLGNT，2010 年）。马可福音 3:19 和 14:10-45；马太福音 26:14-25、26:47-49 和 27:3-10；路加福音 6:16；约翰福音 6:71、12:1-6、13:2-30 和 14:22；使徒行传 1:16-25。在 约翰福音 6:71，校勘版把外号归给父亲，拜占庭文本归给儿子。
-- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。三十块银子和窑匠，见 撒迦利亚书 11:12-13。*Qəřiyyōth* 见 约书亚记 15:25，那里这个名字紧挨着 Ḥètsřōn：该读成一座城还是两座，人们拿不准。
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。三十块银子和窑匠，见 撒迦利亚书 11:12-13。*Qəřiyyōth*（客哩伊约¯思）见 约书亚记 15:25，那里这个名字紧挨着 Ḥètsřōn（鹤茨啰¯恩）：该读成一座城还是两座，人们拿不准。
 - [Liddell、Scott、Jones，*A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B3%CE%BB%CF%89%CF%83%CF%83%CF%8C%CE%BA%CE%BF%CE%BC%CE%BF%CE%BD)，1940 年，见 γλωσσόκομον 条。盒子，匣子，装钱的小匣，装笛嘴的套子。
 
 ## Source

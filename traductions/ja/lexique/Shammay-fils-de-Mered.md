@@ -1,4 +1,4 @@
-# Shammay、Mèřèdの息子
+# Shammay（シャㇺマィ）、Mèřèd（メレㇳ゙）の息子
 
 ## 発音
 
@@ -7,26 +7,26 @@
 - *sh*：「シャ」の最初の音です。
 - *mm*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shammay* / שַׁמַּי)。この名の意味は、はっきりとは分かっていません。
+(*Shammay* / שַׁמַּי)（シャㇺマィ）。この名の意味は、はっきりとは分かっていません。
 
-## Mitsřayimの王の孫か
+## Mitsřayim（ミツライィㇺ）の王の孫か
 
-Shammayの名は、[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]と[[Yishbaḥ]]の間に挙げられています（*歴代誌上* 4:17）。次の節は、「[[Parʿoh-pere-de-Bityah|Pařʿoh]]*の娘[[Bityah|Bithyāh]]の子ら*」のことを語ります。もしそれがこの三人のことなら、Shammayの祖父は[[Mitsrayim|Mitsřayim]]の王で、父は[[Yehudah|Yəhūdāh]]族に数えられる男だったことになります。彼の生涯について、本文は何も語っていません。同じ部族には、この名の人がほかに二人います。
+Shammay（シャㇺマィ）の名は、[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（ミㇽヤーㇺ）と[[Yishbaḥ]]（イィㇱバʿㇵ）の間に挙げられています（*歴代誌上* 4:17）。次の節は、「[[Parʿoh-pere-de-Bityah|Pařʿoh]]（パㇽʿオ）*の娘[[Bityah|Bithyāh]]（ビㇲ゚ヤー）の子ら*」のことを語ります。もしそれがこの三人のことなら、Shammay（シャㇺマィ）の祖父は[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の王で、父は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）族に数えられる男だったことになります。彼の生涯について、本文は何も語っていません。同じ部族には、この名の人がほかに二人います。
 
 ## あわせて読む
 
-両親：父[[Mered|Mèřèd]]、母[[Bityah|Bithyāh]]。
+両親：父[[Mered|Mèřèd]]（メレㇳ゙）、母[[Bityah|Bithyāh]]（ビㇲ゚ヤー）。
 
-兄弟姉妹：[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]、[[Yishbaḥ]]、[[Yered-pere-de-Gedor|Yèřèd]]、[[Ḥever-pere-de-Sokho|Ḥèvèř]]、[[Yequtiʾel|Yəqūthīʾél]]。
+兄弟姉妹：[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（ミㇽヤーㇺ）、[[Yishbaḥ]]（イィㇱバʿㇵ）、[[Yered-pere-de-Gedor|Yèřèd]]（イェレㇳ゙）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yequtiʾel|Yəqūthīʾél]]（イェ˘ʿクース゚ィーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Shammay-fils-d-ʾOnam|Shammay、ʾŌnāmの息子]]
-- [[Shammay-fils-de-Reqem|Shammay、Řèqèmの息子]]
+- [[Shammay-fils-d-ʾOnam|Shammay（シャㇺマィ）、ʾŌnām（オーナーㇺ）の息子]]
+- [[Shammay-fils-de-Reqem|Shammay（シャㇺマィ）、Řèqèm（レʿケㇺ）の息子]]
 
 ## どうして分かるのか
 

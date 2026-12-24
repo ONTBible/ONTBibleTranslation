@@ -1,4 +1,4 @@
-# Yəřémōth、Bèkhèřの息子
+# Yəřémōth（イェ˘レーモーㇲ゚）、Bèkhèř（ベッヘㇽ）の息子
 
 ## 発音
 
@@ -8,30 +8,30 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəřémōth* / יְרֵמוֹת)：この名の意味は分かっていません。
+(*Yəřémōth* / יְרֵמוֹת)（イェ˘レーモーㇲ゚）：この名の意味は分かっていません。
 
-## ʿOmřīとʾĂviyyāhのあいだ
+## ʿOmřī（ʿオㇺリー）とʾĂviyyāh（ア˘ヴィッヤー）のあいだ
 
-Yəřémōthは[[Bekher-fils-de-Binyamin|Bèkhèř]]の九人の息子の六番目です（*歴代誌上* 7:8）。その前にいるのは[[ʿOmri-fils-de-Bekher|ʿOmřī]]で、のちに一人の**mèlèkh**、王が、この名を持つことになります。
+Yəřémōth（イェ˘レーモーㇲ゚）は[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）の九人の息子の六番目です（*歴代誌上* 7:8）。その前にいるのは[[ʿOmri-fils-de-Bekher|ʿOmřī]]（ʿオㇺリー）で、のちに一人の**mèlèkh**（メレ゚ッㇸ）、王が、この名を持つことになります。
 
-[[Binyamin|Binyāmin]]部族では、もう少し先に、もう一人の[[Yeremot-fils-de-Beriʿah|Yəřémōth]]が[[Beriʿah-chef-à-ʾAyyalon|Bəřīʿāh]]の息子たちの中に挙げられています（*歴代誌上* 8:14）。二人は同じ部族の人ですが、父は同じではありません。
+[[Binyamin|Binyāmin]]（ビンヤーミン）部族では、もう少し先に、もう一人の[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（イェ˘レーモーㇲ゚）が[[Beriʿah-chef-à-ʾAyyalon|Bəřīʿāh]]（ベ˘リーʿアー）の息子たちの中に挙げられています（*歴代誌上* 8:14）。二人は同じ部族の人ですが、父は同じではありません。
 
 ## あわせて読む
 
-家：父[[Bekher-fils-de-Binyamin|Bèkhèř]]。
+家：父[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）。
 
-兄弟：[[Zemirah|Zəmīřāh]]、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]、[[ʿOmri-fils-de-Bekher|ʿOmřī]]、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]、[[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]。
+兄弟：[[Zemirah|Zəmīřāh]]（ゼ˘ミーラー）、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（ヨーʿアーㇱ）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（ʿオㇺリー）、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）、[[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（ʿアーレ゚メㇲ゚）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Yeremot-de-la-famille-de-Bani|Yəřémōth、Bānīの一族の人]]
-- [[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth、Zattūʾの一族の人]]
-- [[Yeremot-de-la-famille-de-ʿElam|Yəřémōth、ʿÉlāmの一族の人]]
-- [[Yeremot-fils-de-Beriʿah|Yəřémōth、Bəřiʿāhの息子]]
+- [[Yeremot-de-la-famille-de-Bani|Yəřémōth（イェ˘レーモーㇲ゚）、Bānī（バーニー）の一族の人]]
+- [[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth（イェ˘レーモーㇲ゚）、Zattūʾ（ザットゥーʾ）の一族の人]]
+- [[Yeremot-de-la-famille-de-ʿElam|Yəřémōth（イェ˘レーモーㇲ゚）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Yeremot-fils-de-Beriʿah|Yəřémōth（イェ˘レーモーㇲ゚）、Bəřiʿāh（ベ˘リʿアー）の息子]]
 
 ## どうして分かるのか
 

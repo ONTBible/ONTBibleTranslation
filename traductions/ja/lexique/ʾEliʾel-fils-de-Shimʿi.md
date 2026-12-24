@@ -1,4 +1,4 @@
-# ʾĔlīʾél、Shimʿīの息子
+# ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、Shimʿī（シㇺʿイー）の息子
 
 ## 発音
 
@@ -6,33 +6,33 @@
 
 - *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĔlīʾél* / אֱלִיאֵל)。この名は「わたしの神は**ʾÉl**」という意味です。**ʾÉl**は神の名の一つです。
+(*ʾĔlīʾél* / אֱלִיאֵל)（エ˘リ゚ーエーㇽ゚）。この名は「わたしの神は**ʾÉl**（エーㇽ゚）」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## 六番目の息子
 
-ʾĔlīʾélは、三つの名が並ぶ節の最後にいます。[[ʾEliʿenay|ʾĔlīʿénay]]と[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]の後です（*歴代誌上* 8:20）。父の[[Shimʿi-pere-de-Yaqim|Shimʿī]]の名は、次の節になってようやく出てきます。
+ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）は、三つの名が並ぶ節の最後にいます。[[ʾEliʿenay|ʾĔlīʿénay]]（エ˘リ゚ーʿエーナィ）と[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（ツィッレ゚˘サ゚ィ）の後です（*歴代誌上* 8:20）。父の[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）の名は、次の節になってようやく出てきます。
 
-二節あとには、[[Shashaq|Shāshāq]]の息子たちの中に[[ʾEliʾel-fils-de-Shashaq|別のʾĔlīʾél]]が出てきます。歴代誌はこの名を好んでいます。八人がこの名を持ち、八人ともこの書にいます。そのうち三人は、[[Dawid|Dāwid]]のもとに来た戦士です。
+二節あとには、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の息子たちの中に[[ʾEliʾel-fils-de-Shashaq|別のʾĔlīʾél（エ˘リ゚ーエーㇽ゚）]]が出てきます。歴代誌はこの名を好んでいます。八人がこの名を持ち、八人ともこの書にいます。そのうち三人は、[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとに来た戦士です。
 
 ## あわせて読む
 
-家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]。
+家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]、[[Zikhri-fils-de-Shimʿi|Zikhřī]]、[[Zavdi-fils-de-Shimʿi|Zavdī]]、[[ʾEliʿenay|ʾĔlīʿénay]]、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]、[[Beraʾyah|Bəřāʾyāh]]、[[Shimrat|Shimřāth]]。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（ヤーʿキーㇺ）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（ズィッㇶリー）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（ザヴディー）、[[ʾEliʿenay|ʾĔlīʿénay]]（エ˘リ゚ーʿエーナィ）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（ツィッレ゚˘サ゚ィ）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（ʿア˘ダーヤー）、[[Beraʾyah|Bəřāʾyāh]]（ベ˘ラーʾヤー）、[[Shimrat|Shimřāth]]（シㇺラーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél、Mənashshèhの部族の人]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél、Ḥèvřōnの子らの長]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél、Shāshāqの息子]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél、ʿŌvédとともに名を挙げられるgibbōř]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél、Maḥăwīm]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél、Gādの長たちの七番目]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél、Ḥizqiyyāhūの時代の監督]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、Mənashshèh（メ˘ナッシェ）の部族の人]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、Ḥèvřōn（ʿヘヴローン）の子らの長]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、Shāshāq（シャーシャーʿㇰ）の息子]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、ʿŌvéd（ʿオーヴェーㇳ゙）とともに名を挙げられるgibbōř（ギッボーㇽ）]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、Maḥăwīm（マʿハ˘ウィーㇺ）]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、Gād（ガーㇳ゙）の長たちの七番目]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 

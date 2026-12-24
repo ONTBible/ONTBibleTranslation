@@ -1,4 +1,4 @@
-# Maʿăkhāh、Shimʿōnの部族の人
+# Maʿăkhāh（マʿア˘ッハー）、Shimʿōn（シㇺʿオーン）の部族の人
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Maʿăkhāh* / מַעֲכָה)：この名の意味は分かっていません。男にも女にも、この名の人がいます。
+(*Maʿăkhāh* / מַעֲכָה)（マʿア˘ッハー）：この名の意味は分かっていません。男にも女にも、この名の人がいます。
 
 ## 父か、母か
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]の部族の長は、「*Maʿăkhāhの子*」[[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]]といいます（*歴代誌上* 27:16）。この一覧では、どの長も父の名とともに挙げられています。そこで、Maʿăkhāhは男だと考えられています。けれども、この名の女性も何人かいて、その一人は、[[Dawid|Dāwid]]の妻で[[ʾAvshalom|ʾAvshālōm]]の母です（*サムエル記下* 3:3）。この節は、ほかに何の手がかりも与えていません。
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族の長は、「*Maʿăkhāh（マʿア˘ッハー）の子*」[[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]]（シェ˘ファㇳヤーフー）といいます（*歴代誌上* 27:16）。この一覧では、どの長も父の名とともに挙げられています。そこで、Maʿăkhāh（マʿア˘ッハー）は男だと考えられています。けれども、この名の女性も何人かいて、その一人は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の妻で[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）の母です（*サムエル記下* 3:3）。この節は、ほかに何の手がかりも与えていません。
 
 ## あわせて読む
 
-息子：[[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]]。
+息子：[[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]]（シェ˘ファㇳヤーフー）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh、Kālévの側女]]
-- [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh、Nāḥōřの子]]
-- [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh、Givʿōnの父の妻]]
-- [[Maʿakhah-fille-de-Talmay|Maʿăkhāh、Talmayの娘]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh、ʾĂviyyāhの母]]
-- [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh、Ḥānānの親]]
-- [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh、Mākhīřのʾishshāh]]
+- [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh（マʿア˘ッハー）、Kālév（カーレ゚ーヴ）の側女]]
+- [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh（マʿア˘ッハー）、Nāḥōř（ナーʿホーㇽ）の子]]
+- [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh（マʿア˘ッハー）、Givʿōn（ギヴʿオーン）の父の妻]]
+- [[Maʿakhah-fille-de-Talmay|Maʿăkhāh（マʿア˘ッハー）、Talmay（タㇽ゚マィ）の娘]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（マʿア˘ッハー）、ʾĂviyyāh（ア˘ヴィッヤー）の母]]
+- [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh（マʿア˘ッハー）、Ḥānān（ʿハーナーン）の親]]
+- [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh（マʿア˘ッハー）、Mākhīř（マーッヒーㇽ）のʾishshāh（イッシャー）]]
 
 ## どうして分かるのか
 

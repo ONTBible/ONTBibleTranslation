@@ -1,4 +1,4 @@
-# Yaʿăřèshyāh
+# Yaʿăřèshyāh（雅亚˘咧什雅¯°）
 
 ## 读音
 
@@ -9,19 +9,19 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yaʿăřèshyāh* / יַעֲרֶשְׁיָה）。这个名字以 *Yāh* 结尾，*Yāh* 是 **YHWH** 的简短形式。开头部分是什么意思，我们不知道。
+（*Yaʿăřèshyāh* / יַעֲרֶשְׁיָה）（雅亚˘咧什雅¯°）。这个名字以 *Yāh* 结尾，*Yāh* 是 **YHWH** 的简短形式。开头部分是什么意思，我们不知道。
 
 ## 第四个儿子
 
-Yaʿăřèshyāh 是 [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] 的儿子，和 [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]、[[Zikhri-fils-de-Yeroḥam|Zikhřī]] 写在同一节里（*历代志上* 8:27）。下一句给这一整段收尾：这些人都是家族的首领，住在 [[Yerushalayim|Yəřūshālayim]]（*历代志上* 8:28）。他的名字又长又少见，别处再没有写过。
+Yaʿăřèshyāh（雅亚˘咧什雅¯°）是 [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（耶啰海¯姆）的儿子，和 [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（埃利伊雅¯°）、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（济赫哩¯）写在同一节里（*历代志上* 8:27）。下一句给这一整段收尾：这些人都是家族的首领，住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆；*历代志上* 8:28）。他的名字又长又少见，别处再没有写过。
 
 ## 另见
 
-家人：父亲 [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]。
+家人：父亲 [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（耶啰海¯姆）。
 
-兄弟：[[Shamsheray|Shamshəřay]]、[[Sheḥaryah|Shəḥařyāh]]、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]] 和 [[Zikhri-fils-de-Yeroḥam|Zikhřī]]。
+兄弟：[[Shamsheray|Shamshəřay]]（沙姆舍喇伊）、[[Sheḥaryah|Shəḥařyāh]]（舍海尔雅¯°）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]（亚˘撒勒雅¯°）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（埃利伊雅¯°）和 [[Zikhri-fils-de-Yeroḥam|Zikhřī]]（济赫哩¯）。
 
 ## 我们从哪里知道
 

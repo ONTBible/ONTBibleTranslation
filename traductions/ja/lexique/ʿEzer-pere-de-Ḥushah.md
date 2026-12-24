@@ -1,4 +1,4 @@
-# ʿÉzèř、Ḥūshāhの父
+# ʿÉzèř（ʿエーゼㇽ）、Ḥūshāh（ʿフーシャー）の父
 
 ## 発音
 
@@ -7,31 +7,31 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿÉzèř* / עֵזֶר)。この名は、「助け」というありふれた語です。
+(*ʿÉzèř* / עֵזֶר)（ʿエーゼㇽ）。この名は、「助け」というありふれた語です。
 
 ## 村を開いた人
 
-「*そして[[Ḥushah|Ḥūshāh]]の父ʿÉzèř*」。節はそれだけしか言いません（*歴代誌上* 4:4）。[[Ḥushah|Ḥūshāh]]は[[Yehudah|Yəhūdāh]]にある場所です。ですからここの「父」は、おそらく、その村を開いた人か、そこに住む人々の先祖という意味でしょう。
+「*そして[[Ḥushah|Ḥūshāh]]（ʿフーシャー）の父ʿÉzèř*（ʿエーゼㇽ）」。節はそれだけしか言いません（*歴代誌上* 4:4）。[[Ḥushah|Ḥūshāh]]（ʿフーシャー）は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）にある場所です。ですからここの「父」は、おそらく、その村を開いた人か、そこに住む人々の先祖という意味でしょう。
 
-ʿÉzèřは[[Ḥur-de-Yehudah|Ḥūř]]の子らの中に置かれています。その子らはみな、[[Beit-Leḥem|Béth Lèḥèm]]のあたりと結びついています。兄弟の[[Penuʾel-pere-de-Gedor|Pənūʾél]]も同じように、[[Gedor-ville-de-Yehudah|Gədoř]]の父として紹介されています。
+ʿÉzèř（ʿエーゼㇽ）は[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）の子らの中に置かれています。その子らはみな、[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）のあたりと結びついています。兄弟の[[Penuʾel-pere-de-Gedor|Pənūʾél]]（ペ˘ヌーエーㇽ゚）も同じように、[[Gedor-ville-de-Yehudah|Gədoř]]（ゲ˘ドㇽ）の父として紹介されています。
 
 ## あわせて読む
 
-家：父[[Ḥur-de-Yehudah|Ḥūř]]。
+家：父[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）。
 
-兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]、[[Shoval-fils-de-Ḥur|Shōvāl]]、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]、[[Ḥaref|Ḥāřéf]]、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]、[[Yishmaʾ|Yishmāʾ]]、[[Yidbash|Yidbāsh]]、[[ha-Tslelponi|ha-Tslèlpōnī]]、[[Penuʾel-pere-de-Gedor|Pənūʾél]]。
+兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（ウーリー）、[[Shoval-fils-de-Ḥur|Shōvāl]]（ショーヴァーㇽ゚）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（サㇽ゚マーʾ）、[[Ḥaref|Ḥāřéf]]（ʿハーレーㇷ）、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）、[[Yishmaʾ|Yishmāʾ]]（イィㇱマーʾ）、[[Yidbash|Yidbāsh]]（イィㇳ゙バーㇱ）、[[ha-Tslelponi|ha-Tslèlpōnī]]（ハ＝ツレ゚ㇽ゚ポーニー）、[[Penuʾel-pere-de-Gedor|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。
 
-息子：[[Ḥushah|Ḥūshāh]]。
+息子：[[Ḥushah|Ḥūshāh]]（ʿフーシャー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř、ʾÈfřayimの息子]]
-- [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř、Yéshūaʿの息子]]
-- [[ʿEzer-premier-des-chefs-de-Gad|ʿÉzèř、Gādの長たちの一番目]]
+- [[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř（ʿエーゼㇽ）、ʾÈfřayim（エㇷライィㇺ）の息子]]
+- [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř（ʿエーゼㇽ）、Yéshūaʿ（イェーシューァʿ）の息子]]
+- [[ʿEzer-premier-des-chefs-de-Gad|ʿÉzèř（ʿエーゼㇽ）、Gād（ガーㇳ゙）の長たちの一番目]]
 
 ## どうして分かるのか
 

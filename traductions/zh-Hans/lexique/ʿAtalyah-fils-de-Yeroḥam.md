@@ -1,4 +1,4 @@
-# ʿĂthalyāh，Yəřoḥām 的儿子
+# ʿĂthalyāh（亚˘撒勒雅¯°），Yəřoḥām（耶啰海¯姆）的儿子
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿĂthalyāh* / עֲתַלְיָה）。这个名字的意思也许是“Yāh 被高举”。*Yāh* 是 **YHWH** 的简短形式。
+（*ʿĂthalyāh* / עֲתַלְיָה）（亚˘撒勒雅¯°）。这个名字的意思也许是“Yāh 被高举”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 一个和王后同名的男人
 
-ʿĂthalyāh 是 [[Binyamin|Binyāmin]] 支派的男人，[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] 的第三个儿子（*历代志上* 8:26）。
+ʿĂthalyāh（亚˘撒勒雅¯°）是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派的男人，[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（耶啰海¯姆）的第三个儿子（*历代志上* 8:26）。
 
-女人也用这个名字。[[ʿAtalyah|最出名的那一位]]叫人杀了王室的孩子，然后统治了 [[Yehudah|Yəhūdāh]]（*列王纪下* 11:1）。[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] 的儿子和她毫无关系。
+女人也用这个名字。[[ʿAtalyah|最出名的那一位]]叫人杀了王室的孩子，然后统治了 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°；*列王纪下* 11:1）。[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（耶啰海¯姆）的儿子和她毫无关系。
 
 ## 另见
 
-家人：父亲 [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]。
+家人：父亲 [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（耶啰海¯姆）。
 
-兄弟：[[Shamsheray|Shamshəřay]]、[[Sheḥaryah|Shəḥařyāh]]、[[Yaʿareshyah|Yaʿăřèshyāh]]、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]] 和 [[Zikhri-fils-de-Yeroḥam|Zikhřī]]。
+兄弟：[[Shamsheray|Shamshəřay]]（沙姆舍喇伊）、[[Sheḥaryah|Shəḥařyāh]]（舍海尔雅¯°）、[[Yaʿareshyah|Yaʿăřèshyāh]]（雅亚˘咧什雅¯°）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（埃利伊雅¯°）和 [[Zikhri-fils-de-Yeroḥam|Zikhřī]]（济赫哩¯）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh，Yəshaʿyāh 的父亲]]
+- [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh（亚˘撒勒雅¯°），Yəshaʿyāh（耶沙鄂雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

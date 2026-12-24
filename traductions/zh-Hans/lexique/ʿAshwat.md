@@ -1,4 +1,4 @@
-# ʿAshwāth
+# ʿAshwāth（亚什娃¯思）
 
 ## 读音
 
@@ -9,19 +9,19 @@
 - *w*：像拼音的 *w*（“我”），嘴唇收圆。
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿAshwāth* / עַשְׁוָת）。我们不太清楚这个名字是什么意思。
+（*ʿAshwāth* / עַשְׁוָת）（亚什娃¯思）。我们不太清楚这个名字是什么意思。
 
-## Yaflét 的第三个儿子
+## Yaflét（雅夫莱特）的第三个儿子
 
-[[Yaflet|Yaflét]] 属于 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] 支派，他儿子的名单很短，ʿAshwāth 排在最后（*历代志上* 7:33）。到他这里，是从 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] 往下的第五代：[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]、[[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]、[[Ḥever-fils-de-Beriʿah|Ḥèvèř]]、[[Yaflet|Yaflét]]、ʿAshwāth。这一边，名单不再往下写了。它退回去，转到他父亲的兄弟。
+[[Yaflet|Yaflét]]（雅夫莱特）属于 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）支派，他儿子的名单很短，ʿAshwāth（亚什娃¯思）排在最后（*历代志上* 7:33）。到他这里，是从 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）往下的第五代：[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）、[[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]（伯哩¯亚¯°）、[[Ḥever-fils-de-Beriʿah|Ḥèvèř]]（鹤苇尔）、[[Yaflet|Yaflét]]（雅夫莱特）、ʿAshwāth（亚什娃¯思）。这一边，名单不再往下写了。它退回去，转到他父亲的兄弟。
 
 ## 另见
 
-家人：父亲 [[Yaflet|Yaflét]]。
+家人：父亲 [[Yaflet|Yaflét]]（雅夫莱特）。
 
-兄弟：[[Pasakh|Pāsakh]] 和 [[Bimhal|Bimhāl]]。
+兄弟：[[Pasakh|Pāsakh]]（帕¯萨赫）和 [[Bimhal|Bimhāl]]（比姆哈¯勒）。
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʿĂthalyāh、Yəřoḥāmの息子
+# ʿĂthalyāh（ʿア˘サ゚ㇽ゚ヤー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂthalyāh* / עֲתַלְיָה)。この名は「Yāhは高い」という意味かもしれません。*Yāh*は**YHWH**の短い形です。
+(*ʿĂthalyāh* / עֲתַלְיָה)（ʿア˘サ゚ㇽ゚ヤー）。この名は「Yāhは高い」という意味かもしれません。*Yāh*は**YHWH**の短い形です。
 
 ## 女王の名を持つ男
 
-ʿĂthalyāhは、[[Binyamin|Binyāmin]]の部族の男で、[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]の三番目の息子です（*歴代誌上* 8:26）。
+ʿĂthalyāh（ʿア˘サ゚ㇽ゚ヤー）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の男で、[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）の三番目の息子です（*歴代誌上* 8:26）。
 
-この名は女の人にも使われます。[[ʿAtalyah|いちばん知られている人]]は、王の家の子どもたちを殺させた後、[[Yehudah|Yəhūdāh]]を治めました（*列王記下* 11:1）。[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]の息子は、彼女とは何の関わりもありません。
+この名は女の人にも使われます。[[ʿAtalyah|いちばん知られている人]]は、王の家の子どもたちを殺させた後、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）を治めました（*列王記下* 11:1）。[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）の息子は、彼女とは何の関わりもありません。
 
 ## あわせて読む
 
-家：父[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]。
+家：父[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）。
 
-兄弟：[[Shamsheray|Shamshəřay]]、[[Sheḥaryah|Shəḥařyāh]]、[[Yaʿareshyah|Yaʿăřèshyāh]]、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]。
+兄弟：[[Shamsheray|Shamshəřay]]（シャㇺシェ˘ラィ）、[[Sheḥaryah|Shəḥařyāh]]（シェ˘ʿハㇽヤー）、[[Yaʿareshyah|Yaʿăřèshyāh]]（ヤʿア˘レㇱヤー）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（エーリ゚ッヤー）、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh、Yəshaʿyāhの父]]
+- [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh（ʿア˘サ゚ㇽ゚ヤー）、Yəshaʿyāh（イェ˘シャʿァヤー）の父]]
 
 ## どうして分かるのか
 

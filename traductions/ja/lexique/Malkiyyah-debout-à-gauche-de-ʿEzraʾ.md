@@ -1,4 +1,4 @@
-# Malkiyyāh、ʿÈzřāʾの左に立つ人
+# Malkiyyāh（マㇽ゚キッヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人
 
 ## 発音
 
@@ -7,32 +7,32 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Malkiyyāh* / מַלְכִּיָּה)は「わたしの王はYāh」という意味です。Yāhは**YHWH**の短い形です。
+(*Malkiyyāh* / מַלְכִּיָּה)（マㇽ゚キッヤー）は「わたしの王はYāh」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 群衆の泣いた日
 
-Malkiyyāhは、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の左に立つ七人の三番目です（*ネヘミヤ記* 8:4）。彼の前で、人々は*tōřāh*の言葉を聞いて泣きだします。止めなければなりません。この日は**YHWH**のものだ、「*嘆いてはならない、泣いてはならない*」と（*ネヘミヤ記* 8:9）。
+Malkiyyāh（マㇽ゚キッヤー）は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の左に立つ七人の三番目です（*ネヘミヤ記* 8:4）。彼の前で、人々は*tōřāh*（トーラー）の言葉を聞いて泣きだします。止めなければなりません。この日は**YHWH**のものだ、「*嘆いてはならない、泣いてはならない*」と（*ネヘミヤ記* 8:9）。
 
-この時代には、Malkiyyāhという人が何人も生きています。三人は城壁を直した人で、その中には金細工師もいます（*ネヘミヤ記* 3:31）。この人がその一人なのかどうか、本文は語っていません。
+この時代には、Malkiyyāh（マㇽ゚キッヤー）という人が何人も生きています。三人は城壁を直した人で、その中には金細工師もいます（*ネヘミヤ記* 3:31）。この人がその一人なのかどうか、本文は語っていません。
 
 ## 同じ名の人
 
 ほかに12人がこの名を持っています。
 
-- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh、ʾĀsāfの先祖]]
-- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh、ʿĂdāyāhの先祖]]
-- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh、Řékhāvの息子]]
-- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh、Ḥāřimの息子]]
-- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh、第五の組のkohén]]
-- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh、誓約に印を押したkohén]]
-- [[Malkiyyah-l-orfevre|Malkiyyāh、金細工師]]
-- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh、Ḥāřimの一族で、よその国の女性をめとった人]]
-- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh、Pařʿoshの一族でこの名の一人目]]
-- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh、城壁の祝いにいた人]]
-- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh、Tsidqiyyāhūに遣わされたPashḥūřの父]]
-- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh、Pařʿoshの一族でこの名の二人目]]
+- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh（マㇽ゚キッヤー）、ʾĀsāf（アーサーㇷ）の先祖]]
+- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh（マㇽ゚キッヤー）、ʿĂdāyāh（ʿア˘ダーヤー）の先祖]]
+- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh（マㇽ゚キッヤー）、Řékhāv（レーッハーヴ）の息子]]
+- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh（マㇽ゚キッヤー）、Ḥāřim（ʿハーリㇺ）の息子]]
+- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh（マㇽ゚キッヤー）、第五の組のkohén（コヘーン）]]
+- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh（マㇽ゚キッヤー）、誓約に印を押したkohén（コヘーン）]]
+- [[Malkiyyah-l-orfevre|Malkiyyāh（マㇽ゚キッヤー）、金細工師]]
+- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh（マㇽ゚キッヤー）、Ḥāřim（ʿハーリㇺ）の一族で、よその国の女性をめとった人]]
+- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh（マㇽ゚キッヤー）、Pařʿosh（パㇽʿオㇱ）の一族でこの名の一人目]]
+- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh（マㇽ゚キッヤー）、城壁の祝いにいた人]]
+- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh（マㇽ゚キッヤー）、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）に遣わされたPashḥūř（パㇱʿフーㇽ）の父]]
+- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh（マㇽ゚キッヤー）、Pařʿosh（パㇽʿオㇱ）の一族でこの名の二人目]]
 
 ## どうして分かるのか
 

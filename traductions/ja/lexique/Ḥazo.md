@@ -1,4 +1,4 @@
-# Ḥăzō
+# Ḥăzō（ʿハ˘ゾー）
 
 ## 発音
 
@@ -6,21 +6,21 @@
 
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥăzō* / חֲזוֹ)。この名の意味は分かっていません。
+(*Ḥăzō* / חֲזוֹ)（ʿハ˘ゾー）。この名の意味は分かっていません。
 
 ## 家族の知らせ
 
-[[ʾAvraham|ʾAvřāhām]]は、生きている息子[[Yitsḥaq|Yitsḥāq]]とともに、山から下りて来たところです。そのとき、知らせが届きます。[[Milkah|Milkāh]]も「*あなたの兄弟[[Naḥor-fils-de-Teraḥ|Nāḥōř]]に、息子たちを産んだ*」というのです（*創世記* 22:20）。
+[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）は、生きている息子[[Yitsḥaq|Yitsḥāq]]（イィツʿハーʿㇰ）とともに、山から下りて来たところです。そのとき、知らせが届きます。[[Milkah|Milkāh]]（ミㇽ゚カー）も「*あなたの兄弟[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）に、息子たちを産んだ*」というのです（*創世記* 22:20）。
 
-Ḥăzōは、その息子たちの五番目です（*創世記* 22:22）。名が書かれているのは、そこだけです。その後どうなったかを、聖書は語っていません。
+Ḥăzō（ʿハ˘ゾー）は、その息子たちの五番目です（*創世記* 22:22）。名が書かれているのは、そこだけです。その後どうなったかを、聖書は語っていません。
 
 ## あわせて読む
 
-両親：父[[Naḥor-fils-de-Teraḥ|Nāḥōř]]、母[[Milkah|Milkāh]]。
+両親：父[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）、母[[Milkah|Milkāh]]（ミㇽ゚カー）。
 
-兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]、[[Buz-fils-de-Naḥor|Būz]]、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]、[[Kesed|Kèsèd]]、[[Pildash|Pildāsh]]、[[Yidlaf|Yidlāf]]、[[Betuʾel|Bəthūʾél]]、[[Tevaḥ|Tèvaḥ]]、[[Gaḥam]]、[[Taḥash-fils-de-Naḥor|Taḥash]]、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]。
+兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（ʿウーツ）、[[Buz-fils-de-Naḥor|Būz]]（ブーㇲ゙）、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]（ʿケ˘ムーエーㇽ゚）、[[Kesed|Kèsèd]]（ケセㇳ゙）、[[Pildash|Pildāsh]]（ピㇽ゚ダーㇱ）、[[Yidlaf|Yidlāf]]（イィㇳ゙ラ゚ーㇷ）、[[Betuʾel|Bəthūʾél]]（ベ˘ス゚ーエーㇽ゚）、[[Tevaḥ|Tèvaḥ]]（テヴァʿㇵ）、[[Gaḥam]]（ガʿハㇺ）、[[Taḥash-fils-de-Naḥor|Taḥash]]（タʿハㇱ）、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（マʿア˘ッハー）。
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Yifdəyāh
+# Yifdəyāh（易夫得雅¯°）
 
 ## 读音
 
@@ -7,21 +7,21 @@
 - *de*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yifdəyāh* / יִפְדְּיָה）。这个名字的意思是“Yāh 使人自由”。*Yāh* 是 **YHWH** 的简短形式。
+（*Yifdəyāh* / יִפְדְּיָה）（易夫得雅¯°）。这个名字的意思是“Yāh 使人自由”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 付出代价，让人自由
 
-这个名字里的动词是 *pādāh*，常用来说付出代价，让一个人或一只牲畜得到自由。圣经也用它来说离开 [[Mitsrayim|Mitsřayim]] 的事，[[Yisraʾel|Yisřāʾél]] 在那里作过奴隶（*申命记* 7:8）。
+这个名字里的动词是 *pādāh*，常用来说付出代价，让一个人或一只牲畜得到自由。圣经也用它来说离开 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的事，[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）在那里作过奴隶（*申命记* 7:8）。
 
-[[Shashaq|Shāshāq]] 有十一个儿子，Yifdəyāh 是倒数第二个，后面就是 [[Penuʾel-fils-de-Shashaq|Pənūʾél]]（*历代志上* 8:25）。圣经里没有别人叫这个名字。
+[[Shashaq|Shāshāq]]（沙¯沙¯刻）有十一个儿子，Yifdəyāh（易夫得雅¯°）是倒数第二个，后面就是 [[Penuʾel-fils-de-Shashaq|Pənūʾél]]（珀努¯埃勒；*历代志上* 8:25）。圣经里没有别人叫这个名字。
 
 ## 另见
 
-家人：父亲 [[Shashaq|Shāshāq]]。
+家人：父亲 [[Shashaq|Shāshāq]]（沙¯沙¯刻）。
 
-兄弟：[[Yishpan|Yishpān]]、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]、[[Zikhri-fils-de-Shashaq|Zikhřī]]、[[Ḥanan-fils-de-Shashaq|Ḥānān]]、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]、[[ʿElam-fils-de-Shashaq|ʿÉlām]]、[[ʿAntotiyyah|ʿAnthothiyyāh]] 和 [[Penuʾel-fils-de-Shashaq|Pənūʾél]]。
+兄弟：[[Yishpan|Yishpān]]（易什帕¯恩）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（蔼苇尔）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（艾˘利¯埃勒）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（亚弗多¯恩）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（济赫哩¯）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（海¯纳¯恩）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（海˘纳恩雅¯°）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（蔼拉¯姆）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（亚恩梭锡伊雅¯°）和 [[Penuʾel-fils-de-Shashaq|Pənūʾél]]（珀努¯埃勒）。
 
 ## 我们从哪里知道
 

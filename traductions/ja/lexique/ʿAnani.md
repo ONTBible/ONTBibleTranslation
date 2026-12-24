@@ -1,4 +1,4 @@
-# ʿĂnānī
+# ʿĂnānī（ʿア˘ナーニー）
 
 ## 発音
 
@@ -6,19 +6,19 @@
 
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂnānī* / עֲנָנִי)。この名は*ʿānān*、雲、に似ています。本当にそこから来ているのかは分かっていません。
+(*ʿĂnānī* / עֲנָנִי)（ʿア˘ナーニー）。この名は*ʿānān*、雲、に似ています。本当にそこから来ているのかは分かっていません。
 
-## Dāwidの家の最後の名
+## Dāwid（ダーウィㇳ゙）の家の最後の名
 
-*歴代誌上*の第三章は、[[Ḥevron|Ḥèvřōn]]で[[Dawid|Dāwid]]に生まれた息子たちから始まります。王から王へと下り、[[Bavel|Bāvèl]]での捕囚を通り、[[Zerubbavel|Zəřubbāvèl]]とその子孫に至ります。==いちばん最後の名が、ʿĂnānīです==。[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]の七番目の息子です（*歴代誌上* 3:24）。彼の後、節は「*七人*」と数え、次の章は[[Yehudah|Yəhūdāh]]のほかの家族の話になります。だからʿĂnānīは、この一覧が書かれたころに生きていたのかもしれません。
+*歴代誌上*の第三章は、[[Ḥevron|Ḥèvřōn]]（ʿヘヴローン）で[[Dawid|Dāwid]]（ダーウィㇳ゙）に生まれた息子たちから始まります。王から王へと下り、[[Bavel|Bāvèl]]（バーヴェㇽ゚）での捕囚を通り、[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）とその子孫に至ります。==いちばん最後の名が、ʿĂnānī（ʿア˘ナーニー）です==。[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）の七番目の息子です（*歴代誌上* 3:24）。彼の後、節は「*七人*」と数え、次の章は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）のほかの家族の話になります。だからʿĂnānī（ʿア˘ナーニー）は、この一覧が書かれたころに生きていたのかもしれません。
 
 ## あわせて読む
 
-家：父[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]。
+家：父[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）。
 
-兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]、[[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]]、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]、[[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]]。
+兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]（ホーダゥヤー）、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）、[[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]]（ペ˘ラ゚ーヤー）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（ʿアッʿクーヴ）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（ヨーʿハーナーン）、[[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]]（デ˘ラ゚ーヤー）。
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# ʿIddōʾ，nāvīʾ Zəkhařyāh 的祖父
+# ʿIddōʾ（依德多¯′），nāvīʾ Zəkhařyāh（纳¯维¯′·泽桦尔雅¯°）的祖父
 
 ## 读音
 
@@ -8,34 +8,34 @@
 - *ʾ*：写出来，但在这里不发音。
 - *dd*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿIddōʾ* / עִדּוֹא）。我们不知道这个名字是什么意思。
+（*ʿIddōʾ* / עִדּוֹא）（依德多¯′）。我们不知道这个名字是什么意思。
 
 ## 是父亲，还是祖父
 
-我们知道 ʿIddōʾ，全靠另一个人：**nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]]，他把 **YHWH** 的话传给从 [[Bavel|Bāvèl]] 归来的人。
+我们知道 ʿIddōʾ（依德多¯′），全靠另一个人：**nāvīʾ**（纳¯维¯′） [[Zekharyah-le-naviʾ|Zəkhařyāh]]（泽桦尔雅¯°），他把 **YHWH** 的话传给从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的人。
 
-*撒迦利亚书* 这卷书写了三代：[[Zekharyah-le-naviʾ|Zəkhařyāh]] 是 [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]] 的儿子，[[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]] 是 ʿIddōʾ 的儿子（*撒迦利亚书* 1:1）。那么 ʿIddōʾ 就是祖父。*以斯拉记* 说得简短，只写“[[Zekharyah-le-naviʾ|Zəkhařyāh]]*，ʿIddōʾ 的儿子*”（*以斯拉记* 5:1）。在圣经里，“儿子”也可以指孙子或后代。
+*撒迦利亚书* 这卷书写了三代：[[Zekharyah-le-naviʾ|Zəkhařyāh]]（泽桦尔雅¯°）是 [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]]（别咧赫雅¯°）的儿子，[[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]]（别咧赫雅¯°）是 ʿIddōʾ（依德多¯′）的儿子（*撒迦利亚书* 1:1）。那么 ʿIddōʾ（依德多¯′）就是祖父。*以斯拉记* 说得简短，只写“[[Zekharyah-le-naviʾ|Zəkhařyāh]]（泽桦尔雅¯°）*，ʿIddōʾ（依德多¯′）的儿子*”（*以斯拉记* 5:1）。在圣经里，“儿子”也可以指孙子或后代。
 
-## 两人当中，谁是 nāvīʾ？
+## 两人当中，谁是 nāvīʾ（纳¯维¯′）？
 
-在希伯来文里，这一节是这样结束的：“*ʿIddō 的儿子，那位 **nāvīʾ***”（*撒迦利亚书* 1:1）。这个称呼紧跟在祖父的名字后面。它可以指 [[Zekharyah-le-naviʾ|Zəkhařyāh]]，也可以指 ʿIddōʾ 自己。这句话两种读法都通。
+在希伯来文里，这一节是这样结束的：“*ʿIddō（依德多¯）的儿子，那位 **nāvīʾ***（纳¯维¯′）”（*撒迦利亚书* 1:1）。这个称呼紧跟在祖父的名字后面。它可以指 [[Zekharyah-le-naviʾ|Zəkhařyāh]]（泽桦尔雅¯°），也可以指 ʿIddōʾ（依德多¯′）自己。这句话两种读法都通。
 
-## 也许是一位 kohén
+## 也许是一位 kohén（科亥恩）
 
-和 [[Zerubbavel|Zəřubbāvèl]] 一起从 [[Bavel|Bāvèl]] 回来的 **kohănīm** 首领里，有一个 [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]]（*尼希米记* 12:4）。后来，这一家的首领叫 [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh]]（*尼希米记* 12:16）。同样两个名字，又都在归来的那些年里。是同样的人吗？文本没有说。
+和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）一起从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的 **kohănīm**（科哈˘尼¯姆）首领里，有一个 [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]]（依德多¯′；*尼希米记* 12:4）。后来，这一家的首领叫 [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh]]（泽桦尔雅¯°；*尼希米记* 12:16）。同样两个名字，又都在归来的那些年里。是同样的人吗？文本没有说。
 
 ## 另见
 
-儿子：[[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]]。
+儿子：[[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]]（别咧赫雅¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[ʿIddoʾ-pere-d-ʾAḥinadav|ʿIddoʾ，ʾĂḥīnādāv 的父亲]]
-- [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ，和 Zəřubbāvèl 一起回来的人]]
+- [[ʿIddoʾ-pere-d-ʾAḥinadav|ʿIddoʾ（依德多′），ʾĂḥīnādāv（阿˘希¯纳¯达¯弗）的父亲]]
+- [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ（依德多¯′），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人]]
 
 ## 我们从哪里知道
 

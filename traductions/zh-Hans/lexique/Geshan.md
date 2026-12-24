@@ -1,4 +1,4 @@
-# Géshān
+# Géshān（盖沙¯恩）
 
 ## 读音
 
@@ -8,21 +8,21 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Géshān* / גֵּישָׁן）。我们不知道这个名字是什么意思。
+（*Géshān* / גֵּישָׁן）（盖沙¯恩）。我们不知道这个名字是什么意思。
 
 ## 六个里的第三个
 
-“[[Yohday]] *的儿子是 [[Regem|Řègèm]]、[[Yotam-fils-de-Yohday|Yōthām]]、Géshān、[[Pelet-fils-de-Yohday|Pèlèt]]、[[ʿEfah-fils-de-Yohday|ʿÉfāh]] 和 [[Shaʿaf-fils-de-Yohday|Shaʿaf]]*”（*历代志上* 2:47）。Géshān 的名字只在这句话里出现，别处都没有。
+“[[Yohday]]（约贺达伊）*的儿子是 [[Regem|Řègèm]]（咧革姆）、[[Yotam-fils-de-Yohday|Yōthām]]（约¯撒¯姆）、Géshān（盖沙¯恩）、[[Pelet-fils-de-Yohday|Pèlèt]]（派列特）、[[ʿEfah-fils-de-Yohday|ʿÉfāh]]（蔼法¯°）和 [[Shaʿaf-fils-de-Yohday|Shaʿaf]]*（沙亚夫）”（*历代志上* 2:47）。Géshān（盖沙¯恩）的名字只在这句话里出现，别处都没有。
 
-人们把他归在 [[Kalev-fils-de-Ḥetsron|Kālév]] 的家族里，因为前后的几节说的都是 [[Kalev-fils-de-Ḥetsron|Kālév]]。但是这句话本身没有说 [[Yohday]] 是谁，也没有说他的儿子怎样和这一家连上。
+人们把他归在 [[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）的家族里，因为前后的几节说的都是 [[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）。但是这句话本身没有说 [[Yohday]]（约贺达伊）是谁，也没有说他的儿子怎样和这一家连上。
 
 ## 另见
 
-家人：[[Yohday]]，也许还有 [[Kalev-fils-de-Ḥetsron|Kālév]]。
+家人：[[Yohday]]（约贺达伊），也许还有 [[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）。
 
-兄弟：[[Regem|Řègèm]]、[[Yotam-fils-de-Yohday|Yōthām]]、[[Pelet-fils-de-Yohday|Pèlèt]]、[[ʿEfah-fils-de-Yohday|ʿÉfāh]] 和 [[Shaʿaf-fils-de-Yohday|Shaʿaf]]。
+兄弟：[[Regem|Řègèm]]（咧革姆）、[[Yotam-fils-de-Yohday|Yōthām]]（约¯撒¯姆）、[[Pelet-fils-de-Yohday|Pèlèt]]（派列特）、[[ʿEfah-fils-de-Yohday|ʿÉfāh]]（蔼法¯°）和 [[Shaʿaf-fils-de-Yohday|Shaʿaf]]（沙亚夫）。
 
 ## 我们从哪里知道
 

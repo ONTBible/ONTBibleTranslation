@@ -1,4 +1,4 @@
-# Bənāyāhū，Pəlatyāhū 的父亲
+# Bənāyāhū（伯纳¯雅¯胡¯），Pəlatyāhū（珀拉特雅¯胡¯）的父亲
 
 ## 读音
 
@@ -8,28 +8,28 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Bənāyāhū* / בְּנָיָהוּ）。这个名字的意思是“Yāh 建造了”。*Yāhū* 和 *Yāh* 都是 **YHWH** 的简短形式。
+（*Bənāyāhū* / בְּנָיָהוּ）（伯纳¯雅¯胡¯）。这个名字的意思是“Yāh 建造了”。*Yāhū* 和 *Yāh* 都是 **YHWH** 的简短形式。
 
 ## 两次和儿子一起提到
 
-Bənāyāhū 是 [[Pelatyahu|Pəlatyāhū]] 的父亲，[[Pelatyahu|Pəlatyāhū]] 是 [[Yerushalayim|Yəřūshālayim]] 百姓的一位首领。同一幕以他的名字开始，也以他的名字结束。第一次，他的儿子和另外二十四个人站在圣殿的门口（*以西结书* 11:1）。第二次，他的儿子倒下死了（*以西结书* 11:13）。
+Bənāyāhū（伯纳¯雅¯胡¯）是 [[Pelatyahu|Pəlatyāhū]]（珀拉特雅¯胡¯）的父亲，[[Pelatyahu|Pəlatyāhū]]（珀拉特雅¯胡¯）是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）百姓的一位首领。同一幕以他的名字开始，也以他的名字结束。第一次，他的儿子和另外二十四个人站在圣殿的门口（*以西结书* 11:1）。第二次，他的儿子倒下死了（*以西结书* 11:13）。
 
-在这第二节里，名字写得短一些：*Bənāyāh*。关于 Bənāyāhū 本人，什么也没有讲。
+在这第二节里，名字写得短一些：*Bənāyāh*（伯纳¯雅¯°）。关于 Bənāyāhū（伯纳¯雅¯胡¯）本人，什么也没有讲。
 
 ## 另见
 
-儿子：[[Pelatyahu|Pəlatyāhū]]。
+儿子：[[Pelatyahu|Pəlatyāhū]]（珀拉特雅¯胡¯）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū，Yəhōyādāʿ 的儿子]]
-- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū，在约柜前奏乐的人]]
-- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū，谋士 Yəhōyādāʿ 的父亲]]
-- [[Benayahu-surveillant-sous-Ḥizqiyyahu|Bənāyāhū，Ḥizqiyyāhū 时期的监督]]
+- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū（伯纳¯雅¯胡¯），Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的儿子]]
+- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū（伯纳¯雅¯胡¯），在约柜前奏乐的人]]
+- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū（伯纳¯雅¯胡¯），谋士 Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的父亲]]
+- [[Benayahu-surveillant-sous-Ḥizqiyyahu|Bənāyāhū（伯纳¯雅¯胡¯），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 

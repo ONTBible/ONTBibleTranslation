@@ -1,4 +1,4 @@
-# Shammay、Řèqèmの息子
+# Shammay（シャㇺマィ）、Řèqèm（レʿケㇺ）の息子
 
 ## 発音
 
@@ -7,28 +7,28 @@
 - *sh*：「シャ」の最初の音です。
 - *mm*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shammay* / שַׁמַּי)。この名の意味は分かっていません。
+(*Shammay* / שַׁמַּי)（シャㇺマィ）。この名の意味は分かっていません。
 
 ## 町の名を持つ息子
 
-Shammayは、[[Reqem-fils-de-Ḥevron|Řèqèm]]の息子で、[[Maʿon-fils-de-Shammay|Māʿōn]]の父です（*歴代誌上* 2:44-45）。この一族は、[[Yehudah|Yəhūdāh]]族の[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]の息子[[Kalev-fils-de-Ḥetsron|Kālév]]につながっています。
+Shammay（シャㇺマィ）は、[[Reqem-fils-de-Ḥevron|Řèqèm]]（レʿケㇺ）の息子で、[[Maʿon-fils-de-Shammay|Māʿōn]]（マーʿオーン）の父です（*歴代誌上* 2:44-45）。この一族は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）族の[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）の息子[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）につながっています。
 
-数節前には、[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]の息子である別の[[Shammay-fils-d-ʾOnam|Shammay]]がいます。三人目は4章に出てきます。三人とも[[Yehudah|Yəhūdāh]]の人です。この[[Shammay-fils-d-ʾOnam|Shammay]]は、息子で見分けられます。息子の名が、南の町の名でもあるからです。
+数節前には、[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（オーナーㇺ）の息子である別の[[Shammay-fils-d-ʾOnam|Shammay]]（シャㇺマィ）がいます。三人目は4章に出てきます。三人とも[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の人です。この[[Shammay-fils-d-ʾOnam|Shammay]]（シャㇺマィ）は、息子で見分けられます。息子の名が、南の町の名でもあるからです。
 
 ## あわせて読む
 
-家：父[[Reqem-fils-de-Ḥevron|Řèqèm]]。
+家：父[[Reqem-fils-de-Ḥevron|Řèqèm]]（レʿケㇺ）。
 
-息子：[[Maʿon-fils-de-Shammay|Māʿōn]]。
+息子：[[Maʿon-fils-de-Shammay|Māʿōn]]（マーʿオーン）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Shammay-fils-d-ʾOnam|Shammay、ʾŌnāmの息子]]
-- [[Shammay-fils-de-Mered|Shammay、Mèřèdの息子]]
+- [[Shammay-fils-d-ʾOnam|Shammay（シャㇺマィ）、ʾŌnām（オーナーㇺ）の息子]]
+- [[Shammay-fils-de-Mered|Shammay（シャㇺマィ）、Mèřèd（メレㇳ゙）の息子]]
 
 ## どうして分かるのか
 

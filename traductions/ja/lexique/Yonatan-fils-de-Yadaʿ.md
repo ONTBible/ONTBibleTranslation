@@ -1,4 +1,4 @@
-# Yōnāthān、Yādāʿの息子
+# Yōnāthān（ヨーナーサ゚ーン）、Yādāʿ（ヤーダーʿァ）の息子
 
 ## 発音
 
@@ -7,34 +7,34 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yōnāthān* / יוֹנָתָן)は「**YHWH**は与えた」という意味です。*Yō*は**YHWH**の短い形です。
+(*Yōnāthān* / יוֹנָתָן)（ヨーナーサ゚ーン）は「**YHWH**は与えた」という意味です。*Yō*は**YHWH**の短い形です。
 
 ## 子どものいる兄弟
 
-兄弟の[[Yeter-fils-de-Yadaʿ|Yèthèř]]は、息子のないまま死にます。Yōnāthānのほうには二人います。[[Pelet-fils-de-Yonatan|Pèlèth]]と[[Zazaʾ|Zāzāʾ]]です（*歴代誌上* 2:32-33）。
+兄弟の[[Yeter-fils-de-Yadaʿ|Yèthèř]]（イェセ゚ㇽ）は、息子のないまま死にます。Yōnāthān（ヨーナーサ゚ーン）のほうには二人います。[[Pelet-fils-de-Yonatan|Pèlèth]]（ペレ゚ㇲ゚）と[[Zazaʾ|Zāzāʾ]]（ザーザーʾ）です（*歴代誌上* 2:32-33）。
 
-この二つの名の後に、書は結びの文を書いています。「*これが[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]の息子たちであった*」。一覧は終わったかと思えます。ところが次の節で、[[Sheshan|Shéshān]]とそのしもべの話とともに、また始まるのです。
+この二つの名の後に、書は結びの文を書いています。「*これが[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）の息子たちであった*」。一覧は終わったかと思えます。ところが次の節で、[[Sheshan|Shéshān]]（シェーシャーン）とそのしもべの話とともに、また始まるのです。
 
 ## あわせて読む
 
-家：父[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]。
+家：父[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（ヤーダーʿァ）。
 
-兄弟：[[Yeter-fils-de-Yadaʿ|Yèthèř]]。
+兄弟：[[Yeter-fils-de-Yadaʿ|Yèthèř]]（イェセ゚ㇽ）。
 
-子ども：[[Pelet-fils-de-Yonatan|Pèlèth]]、[[Zazaʾ|Zāzāʾ]]。
+子ども：[[Pelet-fils-de-Yonatan|Pèlèth]]（ペレ゚ㇲ゚）、[[Zazaʾ|Zāzāʾ]]（ザーザーʾ）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān、Mallūkhの一族の人]]
-- [[Yonatan-fils-de-Qareaḥ|Yōnāthān、Qāřéaḥの息子]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān、Shəmaʿyāhの息子]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān、ʿĂsāhʾélの息子]]
-- [[Yonatan-le-Harari|Yōnāthān、Hăřāřī]]
-- [[Yonatan-pere-de-ʿEved|Yōnāthān、ʿÈvèdの父]]
+- [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān（ヨーナーサ゚ーン）、Mallūkh（マッル゚ーッㇷ）の一族の人]]
+- [[Yonatan-fils-de-Qareaḥ|Yōnāthān（ヨーナーサ゚ーン）、Qāřéaḥ（ʿカーレーァʿㇵ）の息子]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（ヨーナーサ゚ーン）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（ヨーナーサ゚ーン）、ʿĂsāhʾél（ʿア˘サーㇵエーㇽ゚）の息子]]
+- [[Yonatan-le-Harari|Yōnāthān（ヨーナーサ゚ーン）、Hăřāřī（ハ˘ラーリー）]]
+- [[Yonatan-pere-de-ʿEved|Yōnāthān（ヨーナーサ゚ーン）、ʿÈvèd（ʿエヴェㇳ゙）の父]]
 
 ## どうして分かるのか
 

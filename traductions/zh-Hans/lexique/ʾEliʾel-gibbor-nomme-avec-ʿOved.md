@@ -1,4 +1,4 @@
-# ʾĔlīʾél，和 ʿŌvéd 一起点名的 gibbōř
+# ʾĔlīʾél（艾˘利¯埃勒），和 ʿŌvéd（俄¯韦德）一起点名的 gibbōř（吉卜博¯尔）
 
 ## 读音
 
@@ -6,27 +6,27 @@
 
 - *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĔlīʾél* / אֱלִיאֵל）的意思是“**ʾÉl** 是上帝”，或者“我的上帝是上帝”。同一个词在里面出现两次。
+（*ʾĔlīʾél* / אֱלִיאֵל）（艾˘利¯埃勒）的意思是“**ʾÉl**（埃勒）是上帝”，或者“我的上帝是上帝”。同一个词在里面出现两次。
 
 ## 只有一个名字
 
-[[Dawid|Dāwid]] 的勇士名单，最后一节在希伯来文里只有四个词：“*ʾĔlīʾél、[[ʿOved-gibbor-de-Dawid|ʿŌvéd]] 和 [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél]] ha-[[Metsovayah|Mətsovāyāh]]*”（*历代志上* 11:47）。ʾĔlīʾél 是第一个。没有父亲，没有家乡，也没有战功。
+[[Dawid|Dāwid]]（达¯威德）的勇士名单，最后一节在希伯来文里只有四个词：“*ʾĔlīʾél（艾˘利¯埃勒）、[[ʿOved-gibbor-de-Dawid|ʿŌvéd]]（俄¯韦德）和 [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél]]（雅亚˘西¯埃勒） ha-[[Metsovayah|Mətsovāyāh]]*（默措瓦¯雅¯°）”（*历代志上* 11:47）。ʾĔlīʾél（艾˘利¯埃勒）是第一个。没有父亲，没有家乡，也没有战功。
 
-前一节有另一个 [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél]]，他带着一个外号。还有第三个，是 [[Gad-fils-de-Yaʿaqov|Gād]] 支派的，他会到荒漠里去投奔 [[Dawid|Dāwid]]（*历代志上* 12:12 (12:11)）。他和这一个是同一个人吗？说不准。
+前一节有另一个 [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél]]（艾˘利¯埃勒），他带着一个外号。还有第三个，是 [[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）支派的，他会到荒漠里去投奔 [[Dawid|Dāwid]]（达¯威德；*历代志上* 12:12 (12:11)）。他和这一个是同一个人吗？说不准。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|Mənashshèh 支派的 ʾĔlīʾél]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél，Ḥèvřōn 子孙的首领]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél，Shimʿī 的儿子]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél，Shāshāq 的儿子]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél，Maḥăwīm]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél，Gād 的第七位首领]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél，Ḥizqiyyāhū 时期的监督]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|Mənashshèh（默纳什榭°）支派的 ʾĔlīʾél（艾˘利¯埃勒）]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél（艾˘利¯埃勒），Ḥèvřōn（鹤弗啰¯恩）子孙的首领]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél（艾˘利¯埃勒），Shimʿī（席姆依¯）的儿子]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél（艾˘利¯埃勒），Shāshāq（沙¯沙¯刻）的儿子]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél（艾˘利¯埃勒），Maḥăwīm（玛海˘威¯姆）]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél（艾˘利¯埃勒），Gād（加¯德）的第七位首领]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél（艾˘利¯埃勒），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 

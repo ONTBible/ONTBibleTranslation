@@ -1,4 +1,4 @@
-# Zattūʾ 家族的 Mattanyāh
+# Zattūʾ（扎特图¯′）家族的 Mattanyāh（玛特塔恩雅¯°）
 
 ## 读音
 
@@ -8,25 +8,25 @@
 - *h*：在词尾，不发音。
 - *tt*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mattanyāh* / מַתַּנְיָה）的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
+（*Mattanyāh* / מַתַּנְיָה）（玛特塔恩雅¯°）的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
 
-## Zattūʾ 家族的第三个
+## Zattūʾ（扎特图¯′）家族的第三个
 
-前后只隔一节，两个家族各有一个 Mattanyāh。[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] 家族把[[Mattanyah-de-la-famille-de-ʿElam|他们的那一个]]列在第一位。[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] 家族把这一个列在第三位，在 [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] 和 [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv]] 后面（*以斯拉记* 10:26-27）。他也娶了外族女人。从十月初一起，一些按名字选出来的家族首领和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 一同坐下来，审查这些婚姻（*以斯拉记* 10:16）。
+前后只隔一节，两个家族各有一个 Mattanyāh（玛特塔恩雅¯°）。[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（蔼拉¯姆）家族把[[Mattanyah-de-la-famille-de-ʿElam|他们的那一个]]列在第一位。[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（扎特图¯′）家族把这一个列在第三位，在 [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）和 [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv]]（艾勒雅¯席¯弗）后面（*以斯拉记* 10:26-27）。他也娶了外族女人。从十月初一起，一些按名字选出来的家族首领和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一同坐下来，审查这些婚姻（*以斯拉记* 10:16）。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv 家族的 Mattanyāh]]
-- [[Mattanyah-de-la-famille-de-ʿElam|ʿÉlām 家族的 Mattanyāh]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Mattanyāh]]
-- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh，ʿUzzī 的曾祖父]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh，Ḥānān 的祖父]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh，Yəʿīʾél 的父亲]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh，领唱赞美的人]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Mattanyāh（玛特塔恩雅¯°）]]
+- [[Mattanyah-de-la-famille-de-ʿElam|ʿÉlām（蔼拉¯姆）家族的 Mattanyāh（玛特塔恩雅¯°）]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Mattanyāh（玛特塔恩雅¯°）]]
+- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh（玛特塔恩雅¯°），ʿUzzī（伍兹济¯）的曾祖父]]
+- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh（玛特塔恩雅¯°），Ḥānān（海¯纳¯恩）的祖父]]
+- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh（玛特塔恩雅¯°），Yəʿīʾél（耶依¯埃勒）的父亲]]
+- [[Mattanyah-qui-entonne-la-louange|Mattanyāh（玛特塔恩雅¯°），领唱赞美的人]]
 
 ## 我们从哪里知道
 

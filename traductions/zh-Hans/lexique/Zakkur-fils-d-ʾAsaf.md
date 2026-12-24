@@ -1,4 +1,4 @@
-# Zakkūř，ʾĀsāf 的儿子
+# Zakkūř（扎克库¯尔），ʾĀsāf（阿¯萨¯夫）的儿子
 
 ## 读音
 
@@ -8,35 +8,35 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *kk*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zakkūř* / זַכּוּר）来自 *zākhař*，记起。
+（*Zakkūř* / זַכּוּר）（扎克库¯尔）来自 *zākhař*，记起。
 
 ## 名单上第一，抽签第三
 
-[[Dawid|Dāwid]] 和军队的首领分出三个家族，让他们在 **YHWH** 面前歌唱，用里拉琴、竖琴和铙钹。最先写的是 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] 家族，Zakkūř 是他的头一个儿子（*历代志上* 25:1-2）。然后抽签定各组的次序。第一签归了他的兄弟 [[Yosef-fils-d-ʾAsaf|Yōséf]]。Zakkūř 抽到第三（*历代志上* 25:10）。
+[[Dawid|Dāwid]]（达¯威德）和军队的首领分出三个家族，让他们在 **YHWH** 面前歌唱，用里拉琴、竖琴和铙钹。最先写的是 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）家族，Zakkūř（扎克库¯尔）是他的头一个儿子（*历代志上* 25:1-2）。然后抽签定各组的次序。第一签归了他的兄弟 [[Yosef-fils-d-ʾAsaf|Yōséf]]（约¯塞夫）。Zakkūř（扎克库¯尔）抽到第三（*历代志上* 25:10）。
 
 ## 几百年后，在城墙上
 
-[[Yerushalayim|Yəřūshālayim]] 毁了，后来又重建起来。庆祝新城墙的那天，两支大合唱队在上面行走。第一支里有 [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]。文本把他的祖先一个个往上数：[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]、[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]、[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]、[[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]]，然后是“*Zakkūř 的儿子，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] 的孙子*”（*尼希米记* 12:35）。可见 Zakkūř 家族还在为 **YHWH** 奏乐。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）毁了，后来又重建起来。庆祝新城墙的那天，两支大合唱队在上面行走。第一支里有 [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（泽桦尔雅¯°）。文本把他的祖先一个个往上数：[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（约¯纳¯撒¯恩）、[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]（舍玛鄂雅¯°）、[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]（玛特塔恩雅¯°）、[[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]]（米¯桦¯雅¯°），然后是“*Zakkūř（扎克库¯尔）的儿子，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的孙子*”（*尼希米记* 12:35）。可见 Zakkūř（扎克库¯尔）家族还在为 **YHWH** 奏乐。
 
 ## 另见
 
-家人：父亲 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]。
+家人：父亲 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）。
 
-兄弟：[[Yosef-fils-d-ʾAsaf|Yōséf]]、[[Netanyah-fils-d-ʾAsaf|Nəthanyāh]] 和 [[ʾAsarʾelah|ʾĂsařʾélāh]]。
+兄弟：[[Yosef-fils-d-ʾAsaf|Yōséf]]（约¯塞夫）、[[Netanyah-fils-d-ʾAsaf|Nəthanyāh]]（讷撒恩雅¯°）和 [[ʾAsarʾelah|ʾĂsařʾélāh]]（阿˘萨尔埃拉¯°）。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[Zakkur-de-la-famille-de-Bigway|Bigway 家族的 Zakkūř]]
-- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř，在誓约上盖印的 Léwī]]
-- [[Zakkur-fils-d-ʾImri|Zakkūř，ʾImřī 的儿子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř，Mattanyāh 的儿子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř，Yaʿăziyyāhū 的儿子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř，Ḥammūʾél 的儿子]]
-- [[Zakkur-pere-de-Shammuaʿ|Zakkūř，Shammūaʿ 的父亲]]
+- [[Zakkur-de-la-famille-de-Bigway|Bigway（比格娃伊）家族的 Zakkūř（扎克库¯尔）]]
+- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（扎克库¯尔），在誓约上盖印的 Léwī（莱威¯）]]
+- [[Zakkur-fils-d-ʾImri|Zakkūř（扎克库¯尔），ʾImřī（以姆哩¯）的儿子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（扎克库¯尔），Mattanyāh（玛特塔恩雅¯°）的儿子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（扎克库¯尔），Yaʿăziyyāhū（雅亚˘济伊雅¯胡¯）的儿子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（扎克库¯尔），Ḥammūʾél（海姆穆¯埃勒）的儿子]]
+- [[Zakkur-pere-de-Shammuaʿ|Zakkūř（扎克库¯尔），Shammūaʿ（沙姆穆¯娅鄂）的父亲]]
 
 ## 我们从哪里知道
 

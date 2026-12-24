@@ -1,4 +1,4 @@
-# Shallūm，Yāvésh 的儿子
+# Shallūm（沙勒鲁¯姆），Yāvésh（雅¯韦什）的儿子
 
 ## 读音
 
@@ -9,40 +9,40 @@
 - *m*：要发出来：先发 *u*，再合上嘴唇发 *m*。
 - *ll*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shallūm* / שַׁלּוּם）。这个名字的意思也许是“报偿”，就是因一个人做过的事而还给他的东西。
+（*Shallūm* / שַׁלּוּם）（沙勒鲁¯姆）。这个名字的意思也许是“报偿”，就是因一个人做过的事而还给他的东西。
 
 ## 当众杀人
 
-在 [[Shomron|Shoməřōn]] 作王的是 [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]]，他已经在位六个月，他家掌权四代，他是最后一个继承人。Shallūm 密谋反对他。他不是暗中下手：他当着百姓的面击杀了他，然后接替他作王（*列王纪下* 15:10）。书里没有解释他想要什么。
+在 [[Shomron|Shoməřōn]]（硕默啰¯恩）作王的是 [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]]（泽桦尔雅¯°），他已经在位六个月，他家掌权四代，他是最后一个继承人。Shallūm（沙勒鲁¯姆）密谋反对他。他不是暗中下手：他当着百姓的面击杀了他，然后接替他作王（*列王纪下* 15:10）。书里没有解释他想要什么。
 
 ## 作王一个月
 
-==他撑了一个月。==[[Gadi|Gādī]] 的儿子 [[Menaḥem-fils-de-Gadi|Mənaḥém]] 从旧都 [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] 上来，进了 [[Shomron|Shoməřōn]]，杀了 Shallūm，自己作了 **mèlèkh**（*列王纪下* 15:13-14）。
+==他撑了一个月。==[[Gadi|Gādī]]（加¯迪¯）的儿子 [[Menaḥem-fils-de-Gadi|Mənaḥém]]（默纳黑姆）从旧都 [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（提尔察¯°）上来，进了 [[Shomron|Shoməřōn]]（硕默啰¯恩），杀了 Shallūm（沙勒鲁¯姆），自己作了 **mèlèkh**（麦列赫；*列王纪下* 15:13-14）。
 
-*列王记*对 [[Yisraʾel|Yisřāʾél]] 的每一位 **mèlèkh** 都有评判，几乎总是说他不好。对 Shallūm，它没有给出任何意见，只叫人去看另一本书，那本书今天已经失传，里面有“*他所策划的阴谋*”（*列王纪下* 15:15）。
+*列王记*对 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的每一位 **mèlèkh**（麦列赫）都有评判，几乎总是说他不好。对 Shallūm（沙勒鲁¯姆），它没有给出任何意见，只叫人去看另一本书，那本书今天已经失传，里面有“*他所策划的阴谋*”（*列王纪下* 15:15）。
 
 ## 另见
 
-家人：父亲 [[Yavesh|Yāvésh]]。
+家人：父亲 [[Yavesh|Yāvésh]]（雅¯韦什）。
 
 ## 同名的人
 
 另有十二个人也叫这个名字。
 
-- [[Shallum-fils-de-Shaʾul|Shallum，Shāʾūl 的儿子]]
-- [[Shallum-fils-de-Tiqwah|Shallum，Tiqwāh 的儿子]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum，Yiřməyāhū 父亲的兄弟]]
-- [[Shallum-portier-marie-à-une-etrangere|Shallum，娶了外族女人的守门人]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum，Maʿăséyāhū 的父亲]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum，Yəḥizqiyyāhū 的父亲]]
-- [[Shallum-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Shallūm]]
-- [[Shallum-fils-de-Halloḥesh|Shallūm，Hallōḥésh 的儿子]]
-- [[Shallum-fils-de-Qoreʾ|Shallūm，Qōřéʾ 的儿子]]
-- [[Shallum-fils-de-Sismay|Shallūm，Sismay 的儿子]]
-- [[Shallum-fils-de-Tsadoq|Shallūm，Tsādōq 的儿子]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm，Yoʾshiyyāhū 的儿子]]
+- [[Shallum-fils-de-Shaʾul|Shallum（沙勒鲁姆），Shāʾūl（沙¯乌¯勒）的儿子]]
+- [[Shallum-fils-de-Tiqwah|Shallum（沙勒鲁姆），Tiqwāh（提刻娃¯°）的儿子]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum（沙勒鲁姆），Yiřməyāhū（易尔默雅¯胡¯）父亲的兄弟]]
+- [[Shallum-portier-marie-à-une-etrangere|Shallum（沙勒鲁姆），娶了外族女人的守门人]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum（沙勒鲁姆），Maʿăséyāhū（玛亚˘塞雅¯胡¯）的父亲]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（沙勒鲁姆），Yəḥizqiyyāhū（耶希兹季伊雅¯胡¯）的父亲]]
+- [[Shallum-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Shallūm（沙勒鲁¯姆）]]
+- [[Shallum-fils-de-Halloḥesh|Shallūm（沙勒鲁¯姆），Hallōḥésh（哈勒罗¯黑什）的儿子]]
+- [[Shallum-fils-de-Qoreʾ|Shallūm（沙勒鲁¯姆），Qōřéʾ（廓¯嘞′）的儿子]]
+- [[Shallum-fils-de-Sismay|Shallūm（沙勒鲁¯姆），Sismay（西斯玛伊）的儿子]]
+- [[Shallum-fils-de-Tsadoq|Shallūm（沙勒鲁¯姆），Tsādōq（察¯多¯刻）的儿子]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（沙勒鲁¯姆），Yoʾshiyyāhū（约′席伊雅¯胡¯）的儿子]]
 
 ## 我们从哪里知道
 

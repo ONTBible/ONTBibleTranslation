@@ -1,4 +1,4 @@
-# Zəkhařyāh、Yōnāthānの息子
+# Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōnāthān（ヨーナーサ゚ーン）の息子
 
 ## 発音
 
@@ -9,43 +9,43 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zəkhařyāh* / זְכַרְיָה)は「Yāhは思い出した」という意味で、*zākhař*（思い出す）から来ています。*Yāh*は**YHWH**の短い形です。
+(*Zəkhařyāh* / זְכַרְיָה)（ゼ˘ッハㇽヤー）は「Yāhは思い出した」という意味で、*zākhař*（思い出す）から来ています。*Yāh*は**YHWH**の短い形です。
 
 ## 城壁の上のラッパ
 
-一つ目の行列が、城壁の上を歩きます。**kohănīm**の子らが「*ラッパを持って*」それに続き、最初に挙がる名がZəkhařyāhです（*ネヘミヤ記* 12:35）。彼とともに、八人の音楽の奏者が[[Dawid|Dāwid]]の楽器を持って進みます。
+一つ目の行列が、城壁の上を歩きます。**kohănīm**（コハ˘ニーㇺ）の子らが「*ラッパを持って*」それに続き、最初に挙がる名がZəkhařyāh（ゼ˘ッハㇽヤー）です（*ネヘミヤ記* 12:35）。彼とともに、八人の音楽の奏者が[[Dawid|Dāwid]]（ダーウィㇳ゙）の楽器を持って進みます。
 
-先祖は六代にわたって、[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]まで記されています。これは意外なことです。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]の子らは歌い手で、**kohănīm**ではないからです。彼はラッパの後ろを、音楽の奏者たちの先頭に立って歩いていた、と解すべきなのかもしれません。神の家の中では、[[Zekharyah-joueur-de-trompette-à-la-fête|二人目のZəkhařyāh]]が、今度はラッパを吹くことになります（*ネヘミヤ記* 12:41）。
+先祖は六代にわたって、[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）まで記されています。これは意外なことです。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の子らは歌い手で、**kohănīm**（コハ˘ニーㇺ）ではないからです。彼はラッパの後ろを、音楽の奏者たちの先頭に立って歩いていた、と解すべきなのかもしれません。神の家の中では、[[Zekharyah-joueur-de-trompette-à-la-fête|二人目のZəkhařyāh（ゼ˘ッハㇽヤー）]]が、今度はラッパを吹くことになります（*ネヘミヤ記* 12:41）。
 
 ## あわせて読む
 
-家：父[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]。
+家：父[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（ヨーナーサ゚ーン）。
 
-兄弟：[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]]、[[Milalay|Milălay]]、[[Gilalay|Gilălay]]、[[Maʿay|Māʿay]]、[[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]]、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]。
+兄弟：[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]]（ʿア˘ザㇽエーㇽ゚）、[[Milalay|Milălay]]（ミラ゚˘ラ゚ィ）、[[Gilalay|Gilălay]]（ギラ゚˘ラ゚ィ）、[[Maʿay|Māʿay]]（マーʿアィ）、[[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（イェ˘フーダー）、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]（ʿハ˘ナーニー）。
 
 ## 同じ名の人
 
 ほかに17人がこの名を持っています。
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh、ʿIddōʾの一族の人]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh、Pařʿoshの一族の人]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh、ʿÉlāmの一族の人]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh、Yəhōshāfātの時代の長]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh、ʿÈzřāʾの左に立つ人]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh、ʾIddōのもとへ遣わされた人]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh、ʾĂmařyāhの息子]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh、Bévayの息子]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh、Pashḥūřの息子]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh、Yāřovʿāmの息子]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh、Yəhōyādāʿの息子]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh、Shilonīの息子]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh、祝いでラッパを吹く人]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh、nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh、ʾĂvīの父]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh、Yōḥānānの父]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh、神殿の工事の監督]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿIddōʾ（ʿイッドーʾ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂmařyāh（ア˘マㇽヤー）の息子]]
+- [[Zekharyah-fils-de-Bevay|Zəkhařyāh（ゼ˘ッハㇽヤー）、Bévay（ベーヴァィ）の息子]]
+- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pashḥūř（パㇱʿフーㇽ）の息子]]
+- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]
+- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh（ゼ˘ッハㇽヤー）、Shilonī（シロ゚ニー）の息子]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh（ゼ˘ッハㇽヤー）、祝いでラッパを吹く人]]
+- [[Zekharyah-le-naviʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）]]
+- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂvī（ア˘ヴィー）の父]]
+- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh（ゼ˘ッハㇽヤー）、神殿の工事の監督]]
 
 ## どうして分かるのか
 

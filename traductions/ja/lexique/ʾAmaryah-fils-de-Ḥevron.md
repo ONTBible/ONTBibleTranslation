@@ -1,4 +1,4 @@
-# ʾĂmařyāh、Ḥèvřōnの息子
+# ʾĂmařyāh（ア˘マㇽヤー）、Ḥèvřōn（ʿヘヴローン）の息子
 
 ## 発音
 
@@ -8,30 +8,30 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂmařyāh* / אֲמַרְיָה)は「Yāhは約束した」という意味です。動詞は*ʾāmař*、言う、です。Yāhは**YHWH**の短い形です。
+(*ʾĂmařyāh* / אֲמַרְיָה)（ア˘マㇽヤー）は「Yāhは約束した」という意味です。動詞は*ʾāmař*（アーマㇽ）、言う、です。Yāhは**YHWH**の短い形です。
 
 ## 家の二番目
 
-ʾĂmařyāhは[[Lewi|Léwī]]の人で、[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]の家の者です。四人の二番目で、[[Yeriyyahu|Yəřiyyāhū]]の後に来ます（*歴代誌上* 23:19）。一覧は次の章でまた出てきて、彼は同じ場所にいます（*歴代誌上* 24:23）。こんどは、務めの順番をくじで決めます。[[Dawid|Dāwid]]と家族の長たちの前でのことです。いちばん大きい者も、いちばん小さい者も、同じように扱われます（*歴代誌上* 24:31）。
+ʾĂmařyāh（ア˘マㇽヤー）は[[Lewi|Léwī]]（レ゚ーウィー）の人で、[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（ʿヘヴローン）の家の者です。四人の二番目で、[[Yeriyyahu|Yəřiyyāhū]]（イェ˘リッヤーフー）の後に来ます（*歴代誌上* 23:19）。一覧は次の章でまた出てきて、彼は同じ場所にいます（*歴代誌上* 24:23）。こんどは、務めの順番をくじで決めます。[[Dawid|Dāwid]]（ダーウィㇳ゙）と家族の長たちの前でのことです。いちばん大きい者も、いちばん小さい者も、同じように扱われます（*歴代誌上* 24:31）。
 
 ## あわせて読む
 
-家：父[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]。
+家：父[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（ʿヘヴローン）。
 
-兄弟：[[Yeriyyahu|Yəřiyyāhū]]、[[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]]、[[Yeqamʿam|Yəqamʿām]]。
+兄弟：[[Yeriyyahu|Yəřiyyāhū]]（イェ˘リッヤーフー）、[[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]]（ヤʿハ˘ズィーエーㇽ゚）、[[Yeqamʿam|Yəqamʿām]]（イェ˘ʿカㇺʿアーㇺ）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh、Bānīの第二の一族の人]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh、Məřāyōthの息子]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh、Shəfatyāhの息子]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh、ʿĂzařyāhの息子]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh、Ḥizqiyyāhの息子]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh、一族の長であるkohén]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh（ア˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh（ア˘マㇽヤー）、Məřāyōth（メ˘ラーヨーㇲ゚）の息子]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh（ア˘マㇽヤー）、Shəfatyāh（シェ˘ファㇳヤー）の息子]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh（ア˘マㇽヤー）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh（ア˘マㇽヤー）、Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）の息子]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh（ア˘マㇽヤー）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
 

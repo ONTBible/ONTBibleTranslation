@@ -1,4 +1,4 @@
-# Tsidqiyyāhū，Ḥănanyāhū 的儿子
+# Tsidqiyyāhū（齐德季伊雅¯胡¯），Ḥănanyāhū（海˘纳恩雅¯胡¯）的儿子
 
 ## 读音
 
@@ -10,27 +10,27 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Tsidqiyyāhū* / צִדְקִיָּהוּ）的意思是“我的公道是 **YHWH**”。
+（*Tsidqiyyāhū* / צִדְקִיָּהוּ）（齐德季伊雅¯胡¯）的意思是“我的公道是 **YHWH**”。
 
 ## 他早就在那里
 
-一个禁食的日子，Tsidqiyyāhū 和其他 **sāřīm**，就是那些高官，坐在王宫里议事。[[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] 进来，把 [[Barukh|Bāřūkh]] 刚刚念的话讲给他们听（*耶利米书* 36:12）。
+一个禁食的日子，Tsidqiyyāhū（齐德季伊雅¯胡¯）和其他 **sāřīm**（萨¯哩¯姆），就是那些高官，坐在王宫里议事。[[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]]（米¯桦¯伊胡¯）进来，把 [[Barukh|Bāřūkh]]（巴¯噜¯赫）刚刚念的话讲给他们听（*耶利米书* 36:12）。
 
-他们派人把念书的人连同书卷一起叫来，听了就害怕。后来他们中间有三个人恳求 **mèlèkh** 不要烧掉它。这三个人里没有 Tsidqiyyāhū 的名字。[[Yehudah|Yəhūdāh]] 日后的 **mèlèkh** 也叫这个名字，但那是另一个人。
+他们派人把念书的人连同书卷一起叫来，听了就害怕。后来他们中间有三个人恳求 **mèlèkh**（麦列赫）不要烧掉它。这三个人里没有 Tsidqiyyāhū（齐德季伊雅¯胡¯）的名字。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）日后的 **mèlèkh**（麦列赫）也叫这个名字，但那是另一个人。
 
 ## 另见
 
-家人：父亲 [[Ḥananyahu-pere-de-Tsidqiyyahu|Ḥănanyāhū]]。
+家人：父亲 [[Ḥananyahu-pere-de-Tsidqiyyahu|Ḥănanyāhū]]（海˘纳恩雅¯胡¯）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū，Kənaʿănāh 的儿子]]
-- [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū，Maʿăséyāh 的儿子]]
-- [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū，Yoʾshiyyāhū 的儿子]]
+- [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū（齐德季伊雅¯胡¯），Kənaʿănāh（柯纳亚˘纳¯°）的儿子]]
+- [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū（齐德季伊雅¯胡¯），Maʿăséyāh（玛亚˘塞雅¯°）的儿子]]
+- [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū（齐德季伊雅¯胡¯），Yoʾshiyyāhū（约′席伊雅¯胡¯）的儿子]]
 
 ## 我们从哪里知道
 

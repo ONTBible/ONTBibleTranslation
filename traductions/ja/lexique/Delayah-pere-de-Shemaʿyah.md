@@ -1,4 +1,4 @@
-# Dəlāyāh、Shəmaʿyāhの父
+# Dəlāyāh（デ˘ラ゚ーヤー）、Shəmaʿyāh（シェ˘マʿァヤー）の父
 
 ## 発音
 
@@ -7,26 +7,26 @@
 - *de*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Dəlāyāh* / דְּלָיָה)は「Yāhは汲み上げた」という意味です。井戸から桶を引き上げるときのようにです。Yāhは**YHWH**の短い形です。
+(*Dəlāyāh* / דְּלָיָה)（デ˘ラ゚ーヤー）は「Yāhは汲み上げた」という意味です。井戸から桶を引き上げるときのようにです。Yāhは**YHWH**の短い形です。
 
 ## 金で雇われた人の父
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]は、ある日、Dəlāyāhの息子[[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]]の家に入ったと語ります。[[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]]は、夜にあなたを殺しに来る者がいるから神殿に隠れなさい、と勧めます（*ネヘミヤ記* 6:10）。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]は、敵たちが彼を金で雇ってこう言わせたのだと悟ります（*ネヘミヤ記* 6:12）。Dəlāyāhの名が挙がるのは、[[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]]が誰の息子かを言うためだけです。彼がこの件を知っていたことを示すものは、何もありません。
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）は、ある日、Dəlāyāh（デ˘ラ゚ーヤー）の息子[[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]]（シェ˘マʿァヤー）の家に入ったと語ります。[[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]]（シェ˘マʿァヤー）は、夜にあなたを殺しに来る者がいるから神殿に隠れなさい、と勧めます（*ネヘミヤ記* 6:10）。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）は、敵たちが彼を金で雇ってこう言わせたのだと悟ります（*ネヘミヤ記* 6:12）。Dəlāyāh（デ˘ラ゚ーヤー）の名が挙がるのは、[[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]]（シェ˘マʿァヤー）が誰の息子かを言うためだけです。彼がこの件を知っていたことを示すものは、何もありません。
 
 ## あわせて読む
 
-家：父[[Mehetavʾel-pere-de-Delayah|Məhétavʾél]]。
+家：父[[Mehetavʾel-pere-de-Delayah|Məhétavʾél]]（メ˘ヘータヴエーㇽ゚）。
 
-息子：[[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]]。
+息子：[[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]]（シェ˘マʿァヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh、出どころの確かでない一族の先祖]]
-- [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh、ʾÈlyōʿénayの息子]]
+- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh（デ˘ラ゚ーヤー）、出どころの確かでない一族の先祖]]
+- [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh（デ˘ラ゚ーヤー）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
 
 ## どうして分かるのか
 

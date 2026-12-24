@@ -1,4 +1,4 @@
-# Yəhōyādāʿ，在 Tsəfanyāh 以前的 kohén
+# Yəhōyādāʿ（耶荷¯雅¯达¯鄂），在 Tsəfanyāh（策法恩雅¯°）以前的 kohén（科亥恩）
 
 ## 读音
 
@@ -8,23 +8,23 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəhōyādāʿ* / יְהוֹיָדָע）的意思是“**YHWH** 认识”。
+（*Yəhōyādāʿ* / יְהוֹיָדָע）（耶荷¯雅¯达¯鄂）的意思是“**YHWH** 认识”。
 
 ## 被人接替的那一位
 
-从 [[Bavel|Bāvèl]] 来了一封信，是写给 **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] 的。信的开头是：“**YHWH** *立你作 **kohén**，接替 **kohén** Yəhōyādāʿ*”（*耶利米书* 29:26）。[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] 要看管 **YHWH** 的殿，把闹事的人关起来。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）来了一封信，是写给 **kohén**（科亥恩） [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（策法恩雅¯°）的。信的开头是：“**YHWH** *立你作 **kohén**（科亥恩），接替 **kohén**（科亥恩） Yəhōyādāʿ*（耶荷¯雅¯达¯鄂）”（*耶利米书* 29:26）。[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（策法恩雅¯°）要看管 **YHWH** 的殿，把闹事的人关起来。
 
-这个 Yəhōyādāʿ 是谁？也许只是在他之前担任这个职务的人。也许是那位有名的 **kohén**，两百多年以前，他在 **YHWH** 的殿里派过守卫（*列王纪下* 11:18）。这句话两种理解都行。
+这个 Yəhōyādāʿ（耶荷¯雅¯达¯鄂）是谁？也许只是在他之前担任这个职务的人。也许是那位有名的 **kohén**（科亥恩），两百多年以前，他在 **YHWH** 的殿里派过守卫（*列王纪下* 11:18）。这句话两种理解都行。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ，Dāwid 的谋士]]
-- [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ，Yəhōshèvaʿ 的丈夫]]
-- [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ，Bənāyāhū 的父亲]]
+- [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ（耶荷¯雅¯达¯鄂），Dāwid（达¯威德）的谋士]]
+- [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ（耶荷¯雅¯达¯鄂），Yəhōshèvaʿ（耶荷¯榭瓦鄂）的丈夫]]
+- [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ（耶荷¯雅¯达¯鄂），Bənāyāhū（伯纳¯雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Bèřèkhyāh、ʿIddōʾの息子
+# Bèřèkhyāh（ベレッㇸヤー）、ʿIddōʾ（ʿイッドーʾ）の息子
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה)。この名は「Yāhは祝福する」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Bèřèkhyāh* / בֶּרֶכְיָה)（ベレッㇸヤー）。この名は「Yāhは祝福する」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 挙げられたり、飛ばされたり
 
-Bèřèkhyāhは[[Zekharyah-le-naviʾ|Zəkhařyāh]]の父です。息子の書は彼の名を二度挙げます。[[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]の治世の第二年、捕囚の人々が[[Bavel|Bāvèl]]から帰った後のことです（*ゼカリヤ書* 1:1と1:7）。
+Bèřèkhyāh（ベレッㇸヤー）は[[Zekharyah-le-naviʾ|Zəkhařyāh]]（ゼ˘ッハㇽヤー）の父です。息子の書は彼の名を二度挙げます。[[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]（ダーレ˘ヤーウェㇱ）の治世の第二年、捕囚の人々が[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後のことです（*ゼカリヤ書* 1:1と1:7）。
 
-*エズラ記* 5:1は、同じ[[Zekharyah-le-naviʾ|Zəkhařyāh]]を別のように紹介します。「[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]*の子*」と。Bèřèkhyāhはそこにいません。ヘブライ語で「子」は孫を意味することもあり、[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]は祖父です。なぜ父が抜けているのか、本文は説明していません。
+*エズラ記* 5:1は、同じ[[Zekharyah-le-naviʾ|Zəkhařyāh]]（ゼ˘ッハㇽヤー）を別のように紹介します。「[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]（ʿイッドーʾ）*の子*」と。Bèřèkhyāh（ベレッㇸヤー）はそこにいません。ヘブライ語で「子」は孫を意味することもあり、[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]（ʿイッドーʾ）は祖父です。なぜ父が抜けているのか、本文は説明していません。
 
 ## あわせて読む
 
-家：父[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]。
+家：父[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]（ʿイッドーʾ）。
 
-息子：[[Zekharyah-le-naviʾ|Zəkhařyāh]]。
+息子：[[Zekharyah-le-naviʾ|Zəkhařyāh]]（ゼ˘ッハㇽヤー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh、ʾĀsāʾの息子]]
-- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh、Məshézavʾélの息子]]
-- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh、Zəřubbāvèlの息子]]
+- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh（ベレッㇸヤー）、ʾĀsāʾ（アーサーʾ）の息子]]
+- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh（ベレッㇸヤー）、Məshézavʾél（メ˘シェーザヴエーㇽ゚）の息子]]
+- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh（ベレッㇸヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
 
 ## どうして分かるのか
 

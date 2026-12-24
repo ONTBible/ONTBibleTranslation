@@ -1,4 +1,4 @@
-# Maʿăséyāhū，看守门槛的 Shallum 的儿子
+# Maʿăséyāhū（玛亚˘塞雅¯胡¯），看守门槛的 Shallum（沙勒鲁姆）的儿子
 
 ## 读音
 
@@ -9,29 +9,29 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Maʿăséyāhū* / מַעֲשֵׂיָהוּ）的意思是“Yāhū 的作为”。*Yāhū* 是 **YHWH** 的简短形式。
+（*Maʿăséyāhū* / מַעֲשֵׂיָהוּ）（玛亚˘塞雅¯胡¯）的意思是“Yāhū 的作为”。*Yāhū* 是 **YHWH** 的简短形式。
 
 ## 他的屋子在底层
 
-[[Yirmeyahu|Yiřməyāhū]] 把 [[Rekhav-pere-de-Yehonadav|Řékhāvīm]] 人带进一间屋子。为了说明是哪一间，他说出相邻的屋子：旁边是 **sāřīm**，就是高级官员的屋子；下面是 Maʿăséyāhū 的屋子，“[[Shallum-pere-de-Maʿaseyahu|Shallum]] *的儿子，看守门槛的*”（*耶利米书* 35:4）。
+[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）把 [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]（嘞桦¯维¯姆）人带进一间屋子。为了说明是哪一间，他说出相邻的屋子：旁边是 **sāřīm**（萨¯哩¯姆），就是高级官员的屋子；下面是 Maʿăséyāhū（玛亚˘塞雅¯胡¯）的屋子，“[[Shallum-pere-de-Maʿaseyahu|Shallum]]（沙勒鲁姆）*的儿子，看守门槛的*”（*耶利米书* 35:4）。
 
-看守门槛是一份重要的职责。担任这职责的有三个人，百姓带到 **YHWH** 家里的银子，由他们收下（*列王纪下* 22:4；25:18）。看守门槛的到底是 Maʿăséyāhū，还是他的父亲 [[Shallum-pere-de-Maʿaseyahu|Shallum]]，这句话没有说清楚。
+看守门槛是一份重要的职责。担任这职责的有三个人，百姓带到 **YHWH** 家里的银子，由他们收下（*列王纪下* 22:4；25:18）。看守门槛的到底是 Maʿăséyāhū（玛亚˘塞雅¯胡¯），还是他的父亲 [[Shallum-pere-de-Maʿaseyahu|Shallum]]（沙勒鲁姆），这句话没有说清楚。
 
 ## 另见
 
-家人：父亲 [[Shallum-pere-de-Maʿaseyahu|Shallum]]。
+家人：父亲 [[Shallum-pere-de-Maʿaseyahu|Shallum]]（沙勒鲁姆）。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū，Yəřūshālayim 城的首领]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū，ʾĀḥāz 的儿子]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū，ʿĂdāyāhū 的儿子]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū，Dāwid 时期的竖琴手]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū，ʿUzziyyāhū 的官员]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū（玛亚˘塞雅¯胡¯），Yəřūshālayim（耶噜¯沙¯拉易姆）城的首领]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū（玛亚˘塞雅¯胡¯），ʾĀḥāz（阿¯海¯兹）的儿子]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū（玛亚˘塞雅¯胡¯），ʿĂdāyāhū（亚˘达¯雅¯胡¯）的儿子]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū（玛亚˘塞雅¯胡¯），Dāwid（达¯威德）时期的竖琴手]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū（玛亚˘塞雅¯胡¯），ʿUzziyyāhū（伍兹济伊雅¯胡¯）的官员]]
 
 ## 我们从哪里知道
 

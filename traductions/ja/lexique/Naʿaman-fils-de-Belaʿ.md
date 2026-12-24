@@ -1,4 +1,4 @@
-# Naʿămān、Bèlaʿの息子
+# Naʿămān（ナʿア˘マーン）、Bèlaʿ（ベラ゚ʿァ）の息子
 
 ## 発音
 
@@ -7,29 +7,29 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Naʿămān* / נַעֲמָן)。この名は、「心地よさ」、快いものを言う語から来ています。のちに、[[Yarden|Yařdén]]でいやされる、[[ʾAram|ʾĂřām]]の軍の指揮官もこの名を持ちます（*列王記下* 5:1）。
+(*Naʿămān* / נַעֲמָן)（ナʿア˘マーン）。この名は、「心地よさ」、快いものを言う語から来ています。のちに、[[Yarden|Yařdén]]（ヤㇽデーン）でいやされる、[[ʾAram|ʾĂřām]]（ア˘ラーㇺ）の軍の指揮官もこの名を持ちます（*列王記下* 5:1）。
 
-## Binyāminの一族
+## Binyāmin（ビンヤーミン）の一族
 
-Naʿămānは[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]の二番目の息子で、[[ʾArd-fils-de-Belaʿ|ʾAřd]]の次です。[[Mosheh|Moshèh]]が部族を数えるとき、彼の子孫は一つの独立した一族、Naʿămīになっています（*民数記* 26:40）。
+Naʿămān（ナʿア˘マーン）は[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）の二番目の息子で、[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）の次です。[[Mosheh|Moshèh]]（モシェ）が部族を数えるとき、彼の子孫は一つの独立した一族、Naʿămīになっています（*民数記* 26:40）。
 
-*歴代誌上* 8:4も、[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]の息子たちの中に彼を挙げます。そこでは息子は九人です。この一覧には[[ʾArd-fils-de-Belaʿ|ʾAřd]]がいません。代わりに[[ʾAddar|ʾAddāř]]という名があり、同じ文字を違う順序で書いたものです。
+*歴代誌上* 8:4も、[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）の息子たちの中に彼を挙げます。そこでは息子は九人です。この一覧には[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）がいません。代わりに[[ʾAddar|ʾAddāř]]（アッダーㇽ）という名があり、同じ文字を違う順序で書いたものです。
 
 ## あわせて読む
 
-家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]。
+家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]、[[ʿIri|ʿĪřī]]、[[ʾAddar|ʾAddāř]]、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]、[[ʾAḥoaḥ|ʾĂḥōaḥ]]。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（エツボーン）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（ʿウッズィー）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[ʿIri|ʿĪřī]]（ʿイーリー）、[[ʾAddar|ʾAddāř]]（アッダーㇽ）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（ゲーラーʾ）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（ア˘ヴィーシューァʿ）、[[ʾAḥoaḥ|ʾĂḥōaḥ]]（ア˘ʿホーァʿㇵ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Naʿaman|Naʿămān、ʾĂřāmの軍の長]]
-- [[Naʿaman-fils-d-ʾEhud|Naʿămān、ʾÉhūdの息子]]
-- [[Naʿaman-fils-de-Binyamin|Naʿămān、Binyāminの息子]]
+- [[Naʿaman|Naʿămān（ナʿア˘マーン）、ʾĂřām（ア˘ラーㇺ）の軍の長]]
+- [[Naʿaman-fils-d-ʾEhud|Naʿămān（ナʿア˘マーン）、ʾÉhūd（エーフーㇳ゙）の息子]]
+- [[Naʿaman-fils-de-Binyamin|Naʿămān（ナʿア˘マーン）、Binyāmin（ビンヤーミン）の息子]]
 
 ## どうして分かるのか
 

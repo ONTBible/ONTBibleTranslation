@@ -1,4 +1,4 @@
-# ʾÈtsbōn、Bèlaʿの息子
+# ʾÈtsbōn（エツボーン）、Bèlaʿ（ベラ゚ʿァ）の息子
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *ts*：「ツ」の最初の音。一息で出します。
 - *n*：はっきり聞こえます。「オ」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÈtsbōn* / אֶצְבּוֹן)。この名の意味は分かっていません。
+(*ʾÈtsbōn* / אֶצְבּוֹן)（エツボーン）。この名の意味は分かっていません。
 
 ## ほかでは見つからない五つの名
 
-ʾÈtsbōnは、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]の長子[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]の五人の息子の最初です（*歴代誌上* 7:7）。次の章で、同じ書が[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]の息子たちの別の一覧を挙げます（*歴代誌上* 8:3-5）。先の五人は、そこに一人もいません。「息子」という語は、もっと遠い子孫を指すこともできます。二つの一覧は、二つの時代から来たのかもしれません。
+ʾÈtsbōn（エツボーン）は、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）の長子[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）の五人の息子の最初です（*歴代誌上* 7:7）。次の章で、同じ書が[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）の息子たちの別の一覧を挙げます（*歴代誌上* 8:3-5）。先の五人は、そこに一人もいません。「息子」という語は、もっと遠い子孫を指すこともできます。二つの一覧は、二つの時代から来たのかもしれません。
 
-[[ʾEtsbon-fils-de-Gad|もう一人のʾÈtsbōn]]は、[[Gad-fils-de-Yaʿaqov|Gād]]の息子です（*創世記* 46:16）。
+[[ʾEtsbon-fils-de-Gad|もう一人のʾÈtsbōn（エツボーン）]]は、[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）の息子です（*創世記* 46:16）。
 
 ## あわせて読む
 
-家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]。
+家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]、[[ʿIri|ʿĪřī]]、[[ʾAddar|ʾAddāř]]、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]、[[ʾAḥoaḥ|ʾĂḥōaḥ]]。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（ナʿア˘マーン）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（ʿウッズィー）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[ʿIri|ʿĪřī]]（ʿイーリー）、[[ʾAddar|ʾAddāř]]（アッダーㇽ）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（ゲーラーʾ）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（ア˘ヴィーシューァʿ）、[[ʾAḥoaḥ|ʾĂḥōaḥ]]（ア˘ʿホーァʿㇵ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾEtsbon-fils-de-Gad|ʾÈtsbōn、Gādの息子]]
+- [[ʾEtsbon-fils-de-Gad|ʾÈtsbōn（エツボーン）、Gād（ガーㇳ゙）の息子]]
 
 ## どうして分かるのか
 

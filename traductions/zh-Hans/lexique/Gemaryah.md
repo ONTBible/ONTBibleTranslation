@@ -1,4 +1,4 @@
-# Gəmařyāh
+# Gəmařyāh（葛玛尔雅¯°）
 
 ## 读音
 
@@ -9,19 +9,19 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Gəmařyāh* / גְּמַרְיָה）的意思是“Yāh 成就了”。*Yāh* 是 **YHWH** 的简短形式。
+（*Gəmařyāh* / גְּמַרְיָה）（葛玛尔雅¯°）的意思是“Yāh 成就了”。*Yāh* 是 **YHWH** 的简短形式。
 
-## 派往 Bāvèl 的两个人
+## 派往 Bāvèl（巴¯苇勒）的两个人
 
-Gəmařyāh 和 [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] 同路。他们的 **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] 派他们到 [[Nevukhadnettsar|Nəvūkhadnètstsař]] 那里去。他们顺路带着 [[Yirmeyahu|Yiřməyāhū]] 写给流放的人的一封信（*耶利米书* 29:3）。信上说，流放要持续七十年，应当在那里安家。
+Gəmařyāh（葛玛尔雅¯°）和 [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]（艾勒亚¯萨¯°）同路。他们的 **mèlèkh**（麦列赫） [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）派他们到 [[Nevukhadnettsar|Nəvūkhadnètstsař]]（讷武¯桦德聂茨察尔）那里去。他们顺路带着 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）写给流放的人的一封信（*耶利米书* 29:3）。信上说，流放要持续七十年，应当在那里安家。
 
-他的父亲叫 [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]]。大约三十年前，在 **YHWH** 的殿里找到那卷书的 **kohén gādōl**，就是 **kohănīm** 之首，也叫这个名字。[[Yirmeyahu|Yiřməyāhū]] 的父亲也叫这个名字。这里说的是哪一个 Ḥilqiyyāh，文本没有说。
+他的父亲叫 [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]]（希勒季伊雅¯°）。大约三十年前，在 **YHWH** 的殿里找到那卷书的 **kohén gādōl**（科亥恩·加¯多¯勒），就是 **kohănīm**（科哈˘尼¯姆）之首，也叫这个名字。[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）的父亲也叫这个名字。这里说的是哪一个 Ḥilqiyyāh（希勒季伊雅¯°），文本没有说。
 
 ## 另见
 
-家人：父亲 [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]]。
+家人：父亲 [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]]（希勒季伊雅¯°）。
 
 ## 我们从哪里知道
 

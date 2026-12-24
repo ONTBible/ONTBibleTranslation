@@ -1,4 +1,4 @@
-# ʾĂviyyāh、Ḥètsřōnの妻
+# ʾĂviyyāh（ア˘ヴィッヤー）、Ḥètsřōn（ʿヘツローン）の妻
 
 ## 発音
 
@@ -9,32 +9,32 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂviyyāh* / אֲבִיָּה)。この名は「Yāhはわたしの父だ」という意味です。*Yāh*は**YHWH**の短い形です。男も女もこの名を持っていました。
+(*ʾĂviyyāh* / אֲבִיָּה)（ア˘ヴィッヤー）。この名は「Yāhはわたしの父だ」という意味です。*Yāh*は**YHWH**の短い形です。男も女もこの名を持っていました。
 
 ## 父の死の後に生まれた子
 
-ʾĂviyyāhは[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]の**ʾishshāh**です。節は、夫がKālév [[ʾEfratah|ʾÈfřāthāh]]で死んだことから始まります。この地名は、ほかのどこにも出てきません。
+ʾĂviyyāh（ア˘ヴィッヤー）は[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）の**ʾishshāh**（イッシャー）です。節は、夫がKālév（カーレ゚ーヴ） [[ʾEfratah|ʾÈfřāthāh]]（エㇷラーサ゚ー）で死んだことから始まります。この地名は、ほかのどこにも出てきません。
 
-そして、こう続きます。「*彼女は彼に、[[Teqoaʿ|Təqōaʿ]]の父[[ʾAshḥur|ʾAshḥūř]]を産んだ*」（*歴代誌上* 2:24）。ですから子どもは、[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]がもういないときに生まれたようです。それでも彼の息子に数えられています。ヘブライ語の文はぎくしゃくしていて、違うふうに理解した訳者たちもいます。
+そして、こう続きます。「*彼女は彼に、[[Teqoaʿ|Təqōaʿ]]（テ˘ʿコーァʿ）の父[[ʾAshḥur|ʾAshḥūř]]（アㇱʿフーㇽ）を産んだ*」（*歴代誌上* 2:24）。ですから子どもは、[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）がもういないときに生まれたようです。それでも彼の息子に数えられています。ヘブライ語の文はぎくしゃくしていて、違うふうに理解した訳者たちもいます。
 
 ## あわせて読む
 
-この人の**ʾīsh**：[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]。
+この人の**ʾīsh**（イーㇱ）：[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）。
 
-息子：[[ʾAshḥur|ʾAshḥūř]]。
+息子：[[ʾAshḥur|ʾAshḥūř]]（アㇱʿフーㇽ）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh、Bèkhèřの息子]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh、Shəmūʾélの息子]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh、Yāřovʿāmの息子]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh、Řəḥavʿāmの息子]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh、第八の組のkohén]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh、Bāvèlから帰ったkohén]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh（ア˘ヴィッヤー）、Bèkhèř（ベッヘㇽ）の息子]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh（ア˘ヴィッヤー）、Shəmūʾél（シェ˘ムーエーㇽ゚）の息子]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh（ア˘ヴィッヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh（ア˘ヴィッヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh（ア˘ヴィッヤー）、第八の組のkohén（コヘーン）]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh（ア˘ヴィッヤー）、Bāvèl（バーヴェㇽ゚）から帰ったkohén（コヘーン）]]
 
 ## どうして分かるのか
 

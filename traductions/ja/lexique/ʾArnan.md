@@ -1,4 +1,4 @@
-# ʾAřnān
+# ʾAřnān（アㇽナーン）
 
 ## 発音
 
@@ -8,19 +8,19 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾAřnān* / אַרְנָן)。この名の意味は分かっていません。
+(*ʾAřnān* / אַרְנָן)（アㇽナーン）。この名の意味は分かっていません。
 
 ## 読みにくい節
 
-*歴代誌上* 3:21は、簡単に始まります。[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]の息子は[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]、そして[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]。それから文が変わります。「[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]*の息子たち、ʾAřnānの息子たち、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]の息子たち、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]の息子たち*」。[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]から出た別の四つの家だと取ることができます。はっきりしたつながりのない、[[Dawid|Dāwid]]の家の家族だと見ることもできます。ですからʾAřnānは、[[Dawid|Dāwid]]の子孫で、一人も名を挙げられていない家族の長です。
+*歴代誌上* 3:21は、簡単に始まります。[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）の息子は[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]（ペ˘ラ゚ㇳヤー）、そして[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]（イェ˘シャʿァヤー）。それから文が変わります。「[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]（レ˘ファーヤー）*の息子たち、ʾAřnān（アㇽナーン）の息子たち、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）の息子たち、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（シェ˘ッハンヤー）の息子たち*」。[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）から出た別の四つの家だと取ることができます。はっきりしたつながりのない、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の家族だと見ることもできます。ですからʾAřnān（アㇽナーン）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の子孫で、一人も名を挙げられていない家族の長です。
 
 ## あわせて読む
 
-家：父[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]。
+家：父[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）。
 
-兄弟：[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]、[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]、[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]。
+兄弟：[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]（ペ˘ラ゚ㇳヤー）、[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]（イェ˘シャʿァヤー）、[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]（レ˘ファーヤー）、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（シェ˘ッハンヤー）。
 
 ## どうして分かるのか
 

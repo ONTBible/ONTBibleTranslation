@@ -1,4 +1,4 @@
-# Nikolaos
+# Nikolaos（尼科拉欧斯）
 
 ## 读音
 
@@ -6,15 +6,15 @@
 
 - *s*：总是像“三”(sān)的 s，在词尾也要发出来。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Nikolaos* / Νικόλαος）。这是一个希腊名字，由 *nikē*，胜利，和 *laos*，人民，合成。
+（*Nikolaos* / Νικόλαος）（尼科拉欧斯）。这是一个希腊名字，由 *nikē*，胜利，和 *laos*，人民，合成。
 
-## 从 Antiokheia 来
+## 从 Antiokheia（娅恩提欧怀˘怡娅）来
 
-选出来给 [[Yerushalayim|Yəřūshālayim]] 的寡妇分食物的七个人，名单以 Nikolaos 结束。只有他，文本说明了是哪里来的：“*一个 [[Antiokheia-de-Syrie|Antiokheia]] 的皈依者*”（*使徒行传* 6:5）。
+选出来给 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的寡妇分食物的七个人，名单以 Nikolaos（尼科拉欧斯）结束。只有他，文本说明了是哪里来的：“*一个 [[Antiokheia-de-Syrie|Antiokheia]]（娅恩提欧怀˘怡娅）的皈依者*”（*使徒行传* 6:5）。
 
-皈依者是出生在 **gōyim**，别的民族，中间，后来加入 [[Yisraʾel|Yisřāʾél]] 民族的人。==可见 Nikolaos 在加入门徒以前，已经换过一次民族了。==他的城 [[Antiokheia-de-Syrie|Antiokheia]] 在叙利亚，在遥远的北方。喜报要稍后才传到那里（*使徒行传* 11:19-20）。
+皈依者是出生在 **gōyim**（戈¯易姆），别的民族，中间，后来加入 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）民族的人。==可见 Nikolaos（尼科拉欧斯）在加入门徒以前，已经换过一次民族了。==他的城 [[Antiokheia-de-Syrie|Antiokheia]]（娅恩提欧怀˘怡娅）在叙利亚，在遥远的北方。喜报要稍后才传到那里（*使徒行传* 11:19-20）。
 
 ## 我们从哪里知道
 

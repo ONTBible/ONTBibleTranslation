@@ -1,4 +1,4 @@
-# Zūzīm
+# Zūzīm（ズーズィーㇺ）
 
 ## 発音
 
@@ -9,15 +9,15 @@
 
 ## 通りすがりに打たれる民
 
-(*ha-zūzīm* / הַזּוּזִים)。東から来た王たちが、[[Yarden|Yařdén]]の東を南へ下り、道にいるものをすべて打ちます。本文はその一撃一撃を数えます。[[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]]で**řəfāʾīm**を、==[[Ham|Hām]]でZūzīmを==、[[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]]で[[ʾEmim|ʾÉmīm]]を、それから山地で[[Ḥorim|Ḥořīm]]を（創世記 14:5-6）。
+(*ha-zūzīm* / הַזּוּזִים)。東から来た王たちが、[[Yarden|Yařdén]]（ヤㇽデーン）の東を南へ下り、道にいるものをすべて打ちます。本文はその一撃一撃を数えます。[[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]]（ʿアㇱテ˘ロㇲ゚・ʿカㇽナイィㇺ）で**řəfāʾīm**（レ˘ファーイーㇺ）を、==[[Ham|Hām]]（ハーㇺ）でZūzīm（ズーズィーㇺ）を==、[[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]]（シャーウェー・ʿキㇽヤーサ゚イィㇺ）で[[ʾEmim|ʾÉmīm]]（エーミーㇺ）を、それから山地で[[Ḥorim|Ḥořīm]]（ʿホリーㇺ）を（創世記 14:5-6）。
 
-この四つの名には、共通点が一つあります。[[Yisraʾel|Yisřāʾél]]の記憶の中で、==前にいた住民たち==なのです。[[ʿAmmon|ʿAmmōn]]も[[Moʾav|Mōʾāv]]も[[ʾEdom|ʾĔdōm]]もまだいなかったころ、その地を持っていた人々です。王たちの戦いは、読み手の世界よりも古い世界を横切って行きます。
+この四つの名には、共通点が一つあります。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の記憶の中で、==前にいた住民たち==なのです。[[ʿAmmon|ʿAmmōn]]（ʿアㇺモーン）も[[Moʾav|Mōʾāv]]（モーアーヴ）も[[ʾEdom|ʾĔdōm]]（エ˘ドーㇺ）もまだいなかったころ、その地を持っていた人々です。王たちの戦いは、読み手の世界よりも古い世界を横切って行きます。
 
 ## たった一つの節、そしてもう一つの名かもしれないもの
 
-==Zūzīm==という名は、ほかのどこにも出てきません。けれども別の書が、同じところにいた、ほとんど同じ名の民のことを語っています。[[Zamzummim|Zamzummīm]]です。その書によれば、これは、自分たちより前にそこに住んでいた**řəfāʾīm**を、[[ʿAmmon|ʿAmmonīm]]が呼んだ名でした。「*大きく、数多く、背の高い民*」です（申命記 2:20-21）。
+==Zūzīm（ズーズィーㇺ）==という名は、ほかのどこにも出てきません。けれども別の書が、同じところにいた、ほとんど同じ名の民のことを語っています。[[Zamzummim|Zamzummīm]]（ザㇺズㇺミーㇺ）です。その書によれば、これは、自分たちより前にそこに住んでいた**řəfāʾīm**（レ˘ファーイーㇺ）を、[[ʿAmmon|ʿAmmonīm]]（ʿアㇺモニーㇺ）が呼んだ名でした。「*大きく、数多く、背の高い民*」です（申命記 2:20-21）。
 
-同じ民なのでしょうか。昔からそう考えられてきました。Qumrānで見つかった、同じ戦いをアラム語で語る巻物は、*創世記* 14章が==Zūzīm==と書くところに、もう「[[ʿAmmon|ʿAmmōn]]にいたZumzamim」と書いています。けれども、それは記憶ではなく、説明なのかもしれません。
+同じ民なのでしょうか。昔からそう考えられてきました。Qumrānで見つかった、同じ戦いをアラム語で語る巻物は、*創世記* 14章が==Zūzīm（ズーズィーㇺ）==と書くところに、もう「[[ʿAmmon|ʿAmmōn]]（ʿアㇺモーン）にいたZumzamim」と書いています。けれども、それは記憶ではなく、説明なのかもしれません。
 
 ## 名の意味
 
@@ -25,12 +25,12 @@
 
 ## あわせて読む
 
-ともに打たれる**Řəfāʾīm**と[[ʾEmim|ʾÉmīm]]。それが起こる場所[[Ham|Hām]]。戦いを率いる[[Kedorlaʿomer|Kədořlāʿomèř]]。
+ともに打たれる**Řəfāʾīm**（レ˘ファーイーㇺ）と[[ʾEmim|ʾÉmīm]]（エーミーㇺ）。それが起こる場所[[Ham|Hām]]（ハーㇺ）。戦いを率いる[[Kedorlaʿomer|Kədořlāʿomèř]]（ケ˘ドㇽラ゚ーʿオメㇽ）。
 
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は一度、*創世記* 14:5に、冠詞つきで現れます。
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、זוּזִיםとזַמְזֻמִּיםの項：「Yařdénの向こうにいた古い民で、ほかでは知られていない」。ふつうZamzummīmと同じだとされています。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、זוּזִיםとזַמְזֻמִּיםの項：「Yařdén（ヤㇽデーン）の向こうにいた古い民で、ほかでは知られていない」。ふつうZamzummīm（ザㇺズㇺミーㇺ）と同じだとされています。
 - [Qumrānの*創世記アポクリュフォン*](https://web.archive.org/web/20250114195302/http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/)、第21欄、John C. Reevesの英訳による。
 - [七十人訳、Brenton版のギリシア語本文](https://ebible.org/grcbrent/GEN14.htm)、*創世記* 14:5：*ethnē ischura*。
 

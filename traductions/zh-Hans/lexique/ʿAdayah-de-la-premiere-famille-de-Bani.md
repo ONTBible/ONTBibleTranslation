@@ -1,4 +1,4 @@
-# 第一个 Bānī 家族的 ʿĂdāyāh
+# 第一个 Bānī（巴¯尼¯）家族的 ʿĂdāyāh（亚˘达¯雅¯°）
 
 ## 读音
 
@@ -7,23 +7,23 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿĂdāyāh* / עֲדָיָה）的意思是“**YHWH** 佩戴了饰物”，就像人戴上首饰。
+（*ʿĂdāyāh* / עֲדָיָה）（亚˘达¯雅¯°）的意思是“**YHWH** 佩戴了饰物”，就像人戴上首饰。
 
-## 两个 Bānī 家族，两个 ʿĂdāyāh
+## 两个 Bānī（巴¯尼¯）家族，两个 ʿĂdāyāh（亚˘达¯雅¯°）
 
-娶了外族女子的人有一份名单，里面两次提到 [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] 家族，中间隔着五节（*以斯拉记* 10:29 和 10:34）。每个家族里都有一个 ʿĂdāyāh。这一个属于第一个家族，那里列了六个人，他是第三个。另一个 [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh]] 在十节以后才出现（*以斯拉记* 10:39）。两个家族之间有什么关系，这卷书没有说。
+娶了外族女子的人有一份名单，里面两次提到 [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]]（巴¯尼¯）家族，中间隔着五节（*以斯拉记* 10:29 和 10:34）。每个家族里都有一个 ʿĂdāyāh（亚˘达¯雅¯°）。这一个属于第一个家族，那里列了六个人，他是第三个。另一个 [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh]]（亚˘达¯雅¯°）在十节以后才出现（*以斯拉记* 10:39）。两个家族之间有什么关系，这卷书没有说。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[ʿAdayah-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 ʿĂdāyāh]]
-- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh，Shimʿī 的儿子]]
-- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh，Yōyāřīv 的儿子]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh，Yəřoḥām 的儿子]]
-- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh，Yədīdāh 的父亲]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 ʿĂdāyāh（亚˘达¯雅¯°）]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh（亚˘达¯雅¯°），Shimʿī（席姆依¯）的儿子]]
+- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh（亚˘达¯雅¯°），Yōyāřīv（约¯雅¯哩¯弗）的儿子]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh（亚˘达¯雅¯°），Yəřoḥām（耶啰海¯姆）的儿子]]
+- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh（亚˘达¯雅¯°），Yədīdāh（耶迪¯达¯°）的父亲]]
 
 ## 我们从哪里知道
 

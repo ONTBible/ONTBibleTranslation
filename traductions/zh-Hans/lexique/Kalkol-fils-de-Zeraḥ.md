@@ -1,30 +1,30 @@
-# Kalkol，Zèřaḥ 的儿子
+# Kalkol（卡勒科勒），Zèřaḥ（择喇合）的儿子
 
 ## 读音
 
 *kal-KOL*——重音在 *KOL*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Kalkol* / כַּלְכֹּל）。这个名字也许来自动词 *kilkél*，供养一个人，养活他。
+（*Kalkol* / כַּלְכֹּל）（卡勒科勒）。这个名字也许来自动词 *kilkél*，供养一个人，养活他。
 
 ## 智慧人当中的同一个名字
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] 的儿子 [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] 有五个儿子。Kalkol 是第四个（*历代志上* 2:6）。
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）的儿子 [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（择喇合）有五个儿子。Kalkol（卡勒科勒）是第四个（*历代志上* 2:6）。
 
-在别处也提到一个 [[Kalkol-fils-de-Maḥol|Kalkol]]，和他在一起的有三个同样的名字，或者差不多同样。那几个人以智慧出名，而 Shəlomoh 超过了他们所有的人。但是他们被称为“*Māḥōl 的儿子*”（*列王纪上* 5:11 (4:31)）。是同一个人，只是归在一位更远的祖先名下？还是另一个人？两卷书都没有说。
+在别处也提到一个 [[Kalkol-fils-de-Maḥol|Kalkol]]（卡勒科勒），和他在一起的有三个同样的名字，或者差不多同样。那几个人以智慧出名，而 Shəlomoh（舍罗摩°）超过了他们所有的人。但是他们被称为“*Māḥōl（玛¯豁¯勒）的儿子*”（*列王纪上* 5:11 (4:31)）。是同一个人，只是归在一位更远的祖先名下？还是另一个人？两卷书都没有说。
 
 ## 另见
 
-家人：父亲 [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]。
+家人：父亲 [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（择喇合）。
 
-兄弟：[[Zavdi-fils-de-Zeraḥ|Zavdī]]、[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]]、[[Heman-fils-de-Zeraḥ|Hémān]] 和 [[Daraʿ|Dāřaʿ]]。
+兄弟：[[Zavdi-fils-de-Zeraḥ|Zavdī]]（扎弗迪¯）、[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]]（埃撒¯恩）、[[Heman-fils-de-Zeraḥ|Hémān]]（亥玛¯恩）和 [[Daraʿ|Dāřaʿ]]（达¯喇鄂）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Kalkol-fils-de-Maḥol|Kalkol，Māḥōl 的儿子]]
+- [[Kalkol-fils-de-Maḥol|Kalkol（卡勒科勒），Māḥōl（玛¯豁¯勒）的儿子]]
 
 ## 我们从哪里知道
 

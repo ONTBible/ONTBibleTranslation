@@ -1,4 +1,4 @@
-# ʿOvadyāhū，圣殿工地的监督
+# ʿOvadyāhū（俄瓦德雅¯胡¯），圣殿工地的监督
 
 ## 读音
 
@@ -9,20 +9,20 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿOvadyāhū* / עֹבַדְיָהוּ）的意思是“Yāhū 的仆人”。Yāhū 是 **YHWH** 的一种简短形式。
+（*ʿOvadyāhū* / עֹבַדְיָהוּ）（俄瓦德雅¯胡¯）的意思是“Yāhū 的仆人”。Yāhū 是 **YHWH** 的一种简短形式。
 
 ## 工地上的乐手
 
-ʿOvadyāhū 是 [[Lewi|Léwī]] 族的人，属于 [[Merari|Məřāřī]] 那一支。他和 [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath]] 还有另外两个人，监督修理圣殿的工人。同一节又添了一个让人惊讶的细节：那里还有一些 [[Lewi|Ləwiyyim]]，“*善于演奏乐器*”（*历代志下* 34:12）。他们管理搬运的人。也许是用音乐打拍子；书里没有说明。
+ʿOvadyāhū（俄瓦德雅¯胡¯）是 [[Lewi|Léwī]]（莱威¯）族的人，属于 [[Merari|Məřāřī]]（默喇¯哩¯）那一支。他和 [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath]]（雅海思）还有另外两个人，监督修理圣殿的工人。同一节又添了一个让人惊讶的细节：那里还有一些 [[Lewi|Ləwiyyim]]（乐威伊易姆），“*善于演奏乐器*”（*历代志下* 34:12）。他们管理搬运的人。也许是用音乐打拍子；书里没有说明。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[ʿOvadyahu-de-la-tribu-de-Zevulun|Zəvūlun 支派的 ʿOvadyāhū]]
-- [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū，ʾAḥʾāv 的管家]]
+- [[ʿOvadyahu-de-la-tribu-de-Zevulun|Zəvūlun（泽武¯鲁恩）支派的 ʿOvadyāhū（俄瓦德雅¯胡¯）]]
+- [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū（俄瓦德雅¯胡¯），ʾAḥʾāv（阿合阿¯弗）的管家]]
 
 ## 我们从哪里知道
 

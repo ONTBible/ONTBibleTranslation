@@ -1,4 +1,4 @@
-# Yaʾăzanyāh，Řékhāvī Yiřməyāhū 的儿子
+# Yaʾăzanyāh（雅阿˘扎恩雅¯°），Řékhāvī Yiřməyāhū（嘞桦¯维¯·易尔默雅¯胡¯）的儿子
 
 ## 读音
 
@@ -8,25 +8,25 @@
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yaʾăzanyāh* / יַאֲזַנְיָה）的意思是“Yāh 倾听”。里面听得见 *ʾozèn*，“耳朵”。*Yāh* 是 **YHWH** 的简短形式。
+（*Yaʾăzanyāh* / יַאֲזַנְיָה）（雅阿˘扎恩雅¯°）的意思是“Yāh 倾听”。里面听得见 *ʾozèn*，“耳朵”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 摆在他面前的满杯
 
-Yaʾăzanyāh 是 [[Rekhav-pere-de-Yehonadav|Řékhāvīm]] 人，这个宗族住帐篷，不喝酒。**nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] 带他和他的兄弟、儿子，进了 **YHWH** 殿的一间屋子。他把盛满的酒壶和杯子摆在他们面前：“*请喝酒*”（*耶利米书* 35:5）。
+Yaʾăzanyāh（雅阿˘扎恩雅¯°）是 [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]（嘞桦¯维¯姆）人，这个宗族住帐篷，不喝酒。**nāvīʾ**（纳¯维¯′） [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）带他和他的兄弟、儿子，进了 **YHWH** 殿的一间屋子。他把盛满的酒壶和杯子摆在他们面前：“*请喝酒*”（*耶利米书* 35:5）。
 
-他们不喝。祖先 [[Yehonadav|Yōnādāv]] 不许喝酒，他们一代一代都听他的。[[Yirmeyahu|Yiřməyāhū]] 就拿他们给全城作榜样。==他们听一个死了很久的人的话，[[Yehudah|Yəhūdāh]] 却不听 **YHWH** 的。==
+他们不喝。祖先 [[Yehonadav|Yōnādāv]]（约¯纳¯达¯弗）不许喝酒，他们一代一代都听他的。[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）就拿他们给全城作榜样。==他们听一个死了很久的人的话，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）却不听 **YHWH** 的。==
 
 ## 另见
 
-家人：父亲 [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū]]。
+家人：父亲 [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū]]（易尔默雅¯胡¯）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh，ʿAzzuř 的儿子]]
+- [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh（雅阿˘扎恩雅¯°），ʿAzzuř（亚兹祖尔）的儿子]]
 
 ## 我们从哪里知道
 

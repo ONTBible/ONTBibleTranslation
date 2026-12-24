@@ -1,4 +1,4 @@
-# Bāřūkh，Kol-Ḥozèh 的儿子
+# Bāřūkh（巴¯噜¯赫），Kol-Ḥozèh（科勒-豁择°）的儿子
 
 ## 读音
 
@@ -8,29 +8,29 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Bāřūkh* / בָּרוּךְ）的意思是“蒙福的”。
+（*Bāřūkh* / בָּרוּךְ）（巴¯噜¯赫）的意思是“蒙福的”。
 
 ## 一个新居民的父亲
 
-谁要离开自己的村子、住到 [[Yerushalayim|Yəřūshālayim]] 去，是抽签决定的。首领们则是自己搬去的（*尼希米记* 11:1）。Bāřūkh 的儿子 [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]] 就是其中之一（*尼希米记* 11:5）。
+谁要离开自己的村子、住到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）去，是抽签决定的。首领们则是自己搬去的（*尼希米记* 11:1）。Bāřūkh（巴¯噜¯赫）的儿子 [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]（玛亚˘塞雅¯°）就是其中之一（*尼希米记* 11:5）。
 
-Bāřūkh 的父亲有一个少见的名字，[[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]。修好泉门的 [[Shallun|Shallūn]]，他的父亲也叫这个名字（*尼希米记* 3:15）。如果是同一个人，Bāřūkh 和 [[Shallun|Shallūn]] 就是兄弟。文本没有说。
+Bāřūkh（巴¯噜¯赫）的父亲有一个少见的名字，[[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]（科勒-豁择°）。修好泉门的 [[Shallun|Shallūn]]（沙勒鲁¯恩），他的父亲也叫这个名字（*尼希米记* 3:15）。如果是同一个人，Bāřūkh（巴¯噜¯赫）和 [[Shallun|Shallūn]]（沙勒鲁¯恩）就是兄弟。文本没有说。
 
 ## 另见
 
-家人：父亲 [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]。
+家人：父亲 [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]（科勒-豁择°）。
 
-儿子：[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]。
+儿子：[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]（玛亚˘塞雅¯°）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Barukh|Bāřūkh，Néřiyyāhū 的儿子]]
-- [[Barukh-fils-de-Zabbay|Bāřūkh，Zabbay 的儿子]]
-- [[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh，在誓约上盖印的 kohén]]
+- [[Barukh|Bāřūkh（巴¯噜¯赫），Néřiyyāhū（内哩伊雅¯胡¯）的儿子]]
+- [[Barukh-fils-de-Zabbay|Bāřūkh（巴¯噜¯赫），Zabbay（扎卜巴伊）的儿子]]
+- [[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh（巴¯噜¯赫），在誓约上盖印的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

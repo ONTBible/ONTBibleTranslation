@@ -1,4 +1,4 @@
-# Məshézavʾél，Pəthaḥyāh 的父亲
+# Məshézavʾél（默谢扎弗埃勒），Pəthaḥyāh（珀撒合雅¯°）的父亲
 
 ## 读音
 
@@ -9,24 +9,24 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Məshézavʾél* / מְשֵׁיזַבְאֵל）的意思是“被 **ʾÉl** 解救的”。**ʾÉl** 是上帝的一个名称。
+（*Məshézavʾél* / מְשֵׁיזַבְאֵל）（默谢扎弗埃勒）的意思是“被 **ʾÉl**（埃勒）解救的”。**ʾÉl**（埃勒）是上帝的一个名称。
 
 ## 王身边那个人的父亲
 
-他的儿子 [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] 在 [[Paras|Pāřas]] 王身边，处理一切和民众有关的事（*尼希米记* 11:24）。这一家属于 [[Yehudah|Yəhūdāh]] 支派，[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] 那一支。同一时期还有两个人叫这个名字。一个是[[Meshezavʾel-grand-pere-de-Meshullam|一个修城墙的人]]的祖父（*尼希米记* 3:4）。另一个[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|签了民众的誓约]]（*尼希米记* 10:22 (10:21)）。其中也许有的就是同一个人。
+他的儿子 [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（珀撒合雅¯°）在 [[Paras|Pāřas]]（帕¯喇斯）王身边，处理一切和民众有关的事（*尼希米记* 11:24）。这一家属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派，[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（择喇合）那一支。同一时期还有两个人叫这个名字。一个是[[Meshezavʾel-grand-pere-de-Meshullam|一个修城墙的人]]的祖父（*尼希米记* 3:4）。另一个[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|签了民众的誓约]]（*尼希米记* 10:22 (10:21)）。其中也许有的就是同一个人。
 
 ## 另见
 
-儿子：[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]。
+儿子：[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（珀撒合雅¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél，Nəḥèmyāh 时期的百姓首领]]
-- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél，Məshullām 的祖父]]
+- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél（默谢扎弗埃勒），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél（默谢扎弗埃勒），Məshullām（默舒勒拉¯姆）的祖父]]
 
 ## 我们从哪里知道
 

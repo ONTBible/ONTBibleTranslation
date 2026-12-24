@@ -1,4 +1,4 @@
-# Zəvadyāhū，Məshèlèmyāhū 的儿子
+# Zəvadyāhū（泽瓦德雅¯胡¯），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子
 
 ## 读音
 
@@ -9,26 +9,26 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zəvadyāhū* / זְבַדְיָהוּ）的意思是“Yāhū 赐下了礼物”。*Yāhū* 是 **YHWH** 的简短形式。
+（*Zəvadyāhū* / זְבַדְיָהוּ）（泽瓦德雅¯胡¯）的意思是“Yāhū 赐下了礼物”。*Yāhū* 是 **YHWH** 的简短形式。
 
 ## 看守一道门
 
-圣所的守门人，夜里就睡在旁边。他拿着钥匙。每天早上由他开门（*历代志上* 9:27）。[[Qoraḥ|Qořaḥ]] 家族做的就是这一行，Zəvadyāhū 就出生在这个家族里。他是 [[Meshelemyahu|Məshèlèmyāhū]] 七个儿子中的第三个（*历代志上* 26:2）。他们家守东边，太阳升起的那一边。
+圣所的守门人，夜里就睡在旁边。他拿着钥匙。每天早上由他开门（*历代志上* 9:27）。[[Qoraḥ|Qořaḥ]]（廓喇合）家族做的就是这一行，Zəvadyāhū（泽瓦德雅¯胡¯）就出生在这个家族里。他是 [[Meshelemyahu|Məshèlèmyāhū]]（默榭列姆雅¯胡¯）七个儿子中的第三个（*历代志上* 26:2）。他们家守东边，太阳升起的那一边。
 
 ## 另见
 
-家人：父亲 [[Meshelemyahu|Məshèlèmyāhū]]。
+家人：父亲 [[Meshelemyahu|Məshèlèmyāhū]]（默榭列姆雅¯胡¯）。
 
-兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]、[[Yatniʾel|Yathnīʾél]]、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] 和 [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]。
+兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（泽桦尔雅¯胡¯）、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]（耶迪¯亚˘埃勒）、[[Yatniʾel|Yathnīʾél]]（雅思尼¯埃勒）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（蔼拉¯姆）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（耶荷¯海¯纳¯恩）和 [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]（艾勒耶荷¯蔼纳伊）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|Zəvadyāhū，Yəhōshāfāt 所差的 Léwī]]
-- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū，Yishmāʿéʾl 的儿子]]
+- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|Zəvadyāhū（泽瓦德雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的 Léwī（莱威¯）]]
+- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū（泽瓦德雅¯胡¯），Yishmāʿéʾl（易什玛¯蔼′勒）的儿子]]
 
 ## 我们从哪里知道
 

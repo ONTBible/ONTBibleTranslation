@@ -1,28 +1,28 @@
-# Gālāl、Yədūthūnの息子
+# Gālāl（ガーラ゚ーㇽ゚）、Yədūthūn（イェ˘ドゥース゚ーン）の息子
 
 ## 発音
 
 *ga-LAL* — *LAL*を強く発音します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Gālāl* / גָּלָל)。この名の意味は分かっていません。
+(*Gālāl* / גָּלָל)（ガーラ゚ーㇽ゚）。この名の意味は分かっていません。
 
 ## 確かな先祖
 
-[[Bavel|Bāvèl]]からの帰還の後、[[Yerushalayim|Yəřūshālayim]]に住む人々の二つの一覧は、同じ一人の[[Lewi|Léwī]]の人を、少し違う名で挙げています。*歴代誌上* 9:16は、[[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]]の息子[[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]]と言います。*ネヘミヤ記* 11:17は、[[Shemaʿyah-fils-de-Galal|Shammūaʿ]]の息子[[ʿOvadyah-fils-de-Shemaʿyah|ʿAvdāʾ]]と言います。けれどもその先は、一語一語が一致します。「[[Yedutun-pere-de-Galal|Yədūthūn]]*の息子Gālālの息子*」。つまりGālālは、この家系の中で、二つの一覧が同じように書く最初の名なのです。彼は[[Yedutun-pere-de-Galal|Yədūthūn]]の息子です。[[Yedutun-pere-de-Galal|Yədūthūn]]は、音楽家の一族の名でもあります。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む人々の二つの一覧は、同じ一人の[[Lewi|Léwī]]（レ゚ーウィー）の人を、少し違う名で挙げています。*歴代誌上* 9:16は、[[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]]（シェ˘マʿァヤー）の息子[[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）と言います。*ネヘミヤ記* 11:17は、[[Shemaʿyah-fils-de-Galal|Shammūaʿ]]（シャㇺムーァʿ）の息子[[ʿOvadyah-fils-de-Shemaʿyah|ʿAvdāʾ]]（ʿアヴダーʾ）と言います。けれどもその先は、一語一語が一致します。「[[Yedutun-pere-de-Galal|Yədūthūn]]（イェ˘ドゥース゚ーン）*の息子Gālāl（ガーラ゚ーㇽ゚）の息子*」。つまりGālāl（ガーラ゚ーㇽ゚）は、この家系の中で、二つの一覧が同じように書く最初の名なのです。彼は[[Yedutun-pere-de-Galal|Yədūthūn]]（イェ˘ドゥース゚ーン）の息子です。[[Yedutun-pere-de-Galal|Yədūthūn]]（イェ˘ドゥース゚ーン）は、音楽家の一族の名でもあります。
 
 ## あわせて読む
 
-家：父[[Yedutun-pere-de-Galal|Yədūthūn]]。
+家：父[[Yedutun-pere-de-Galal|Yədūthūn]]（イェ˘ドゥース゚ーン）。
 
-息子：[[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]]。
+息子：[[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]]（シェ˘マʿァヤー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Galal-nomme-avec-Ḥeresh|Gālāl、Ḥèřèshとともに名を挙げられる人]]
+- [[Galal-nomme-avec-Ḥeresh|Gālāl（ガーラ゚ーㇽ゚）、Ḥèřèsh（ʿヘレㇱ）とともに名を挙げられる人]]
 
 ## どうして分かるのか
 

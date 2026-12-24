@@ -1,4 +1,4 @@
-# Yəshaʿyāh、ʾĪthīʾélの父
+# Yəshaʿyāh（イェ˘シャʿァヤー）、ʾĪthīʾél（イース゚ィーエーㇽ゚）の父
 
 ## 発音
 
@@ -9,25 +9,25 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəshaʿyāh* / יְשַׁעְיָה)。この名は「Yāhの助け」、Yāhは救う、という意味です。*Yāh*は**YHWH**の短い形です。
+(*Yəshaʿyāh* / יְשַׁעְיָה)（イェ˘シャʿァヤー）。この名は「Yāhの助け」、Yāhは救う、という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 系図のいちばん上
 
-[[Binyamin|Binyāmin]]部族の[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]は、七人の先祖とともに紹介されています。Yəshaʿyāhはその七番目、いちばん遠い先祖です（*ネヘミヤ記* 11:7）。一覧は彼で止まります。その名は、[[Yehudah|Yəhūdāh]]の王たちの時代に**YHWH**の言葉を運んだ**nāvīʾ**、[[Yeshaʿyahu|Yəshaʿyāhū]]の名の短い形です。二人は別の人です。**nāvīʾ**のほうは、[[ʾAmots|ʾĀmōts]]の息子でした（*イザヤ書* 1:1）。
+[[Binyamin|Binyāmin]]（ビンヤーミン）部族の[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]（サッル゚ーʾ）は、七人の先祖とともに紹介されています。Yəshaʿyāh（イェ˘シャʿァヤー）はその七番目、いちばん遠い先祖です（*ネヘミヤ記* 11:7）。一覧は彼で止まります。その名は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王たちの時代に**YHWH**の言葉を運んだ**nāvīʾ**（ナーヴィーʾ）、[[Yeshaʿyahu|Yəshaʿyāhū]]（イェ˘シャʿァヤーフー）の名の短い形です。二人は別の人です。**nāvīʾ**（ナーヴィーʾ）のほうは、[[ʾAmots|ʾĀmōts]]（アーモーツ）の息子でした（*イザヤ書* 1:1）。
 
 ## あわせて読む
 
-息子：[[ʾItiʾel-fils-de-Yeshaʿyah|ʾĪthīʾél]]。
+息子：[[ʾItiʾel-fils-de-Yeshaʿyah|ʾĪthīʾél]]（イース゚ィーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh、Məřāřīの一族の人]]
-- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh、ʿĂthalyāhの息子]]
-- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh、Ḥănanyāhの息子]]
+- [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh（イェ˘シャʿァヤー）、Məřāřī（メ˘ラーリー）の一族の人]]
+- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh（イェ˘シャʿァヤー）、ʿĂthalyāh（ʿア˘サ゚ㇽ゚ヤー）の息子]]
+- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh（イェ˘シャʿァヤー）、Ḥănanyāh（ʿハ˘ナンヤー）の息子]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# ʿÉfāh，Kālév 的妾
+# ʿÉfāh（蔼法¯°），Kālév（卡¯莱弗）的妾
 
 ## 读音
 
@@ -7,28 +7,28 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿÉfāh* / עֵיפָה）。这个名字的意思是“昏暗”。
+（*ʿÉfāh* / עֵיפָה）（蔼法¯°）。这个名字的意思是“昏暗”。
 
 ## 三个有名字的儿子
 
-妾也是和男人结合的女人，地位比妻子低。ʿÉfāh 是 [[Kalev-fils-de-Ḥetsron|Kālév]] 的妾。她“*生了 [[Ḥaran-fils-de-Kalev|Ḥāřān]]、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]] 和 [[Gazez-fils-de-Kalev|Gāzéz]]*”（*历代志上* 2:46）。
+妾也是和男人结合的女人，地位比妻子低。ʿÉfāh（蔼法¯°）是 [[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）的妾。她“*生了 [[Ḥaran-fils-de-Kalev|Ḥāřān]]（海¯喇¯恩）、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]]（摩¯察¯′）和 [[Gazez-fils-de-Kalev|Gāzéz]]*（加¯载兹）”（*历代志上* 2:46）。
 
-下一节又列出另外六个名字，其中一个还是 [[ʿEfah-fils-de-Yohday|ʿÉfāh]]，不过这回是个儿子，[[Yohday]] 的儿子。只隔一行，同一个名字，一个是女人，一个是男人。
+下一节又列出另外六个名字，其中一个还是 [[ʿEfah-fils-de-Yohday|ʿÉfāh]]（蔼法¯°），不过这回是个儿子，[[Yohday]]（约贺达伊）的儿子。只隔一行，同一个名字，一个是女人，一个是男人。
 
 ## 另见
 
-**ʾīsh**：[[Kalev-fils-de-Ḥetsron|Kālév]]。
+**ʾīsh**（以¯什）：[[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）。
 
-儿女：[[Ḥaran-fils-de-Kalev|Ḥāřān]]、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]] 和 [[Gazez-fils-de-Kalev|Gāzéz]]。
+儿女：[[Ḥaran-fils-de-Kalev|Ḥāřān]]（海¯喇¯恩）、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]]（摩¯察¯′）和 [[Gazez-fils-de-Kalev|Gāzéz]]（加¯载兹）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[ʿEfah-fils-de-Midyan|ʿÉfāh，Midyān 的儿子]]
-- [[ʿEfah-fils-de-Yohday|ʿÉfāh，Yohday 的儿子]]
+- [[ʿEfah-fils-de-Midyan|ʿÉfāh（蔼法¯°），Midyān（米德雅¯恩）的儿子]]
+- [[ʿEfah-fils-de-Yohday|ʿÉfāh（蔼法¯°），Yohday（约贺达伊）的儿子]]
 
 ## 我们从哪里知道
 

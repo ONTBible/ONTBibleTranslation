@@ -1,4 +1,4 @@
-# ʿOvadyāh，Yəhōshāfāt 时期的首领
+# ʿOvadyāh（俄瓦德雅¯°），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的首领
 
 ## 读音
 
@@ -8,26 +8,26 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿOvadyāh* / עֹבַדְיָה）的意思是“Yāh 的仆人”。*Yāh* 是 **YHWH** 的简短形式。
+（*ʿOvadyāh* / עֹבַדְיָה）（俄瓦德雅¯°）的意思是“Yāh 的仆人”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 十六个人，带着一本书
 
-ʿOvadyāh 和一队人一起出发，一共十六个：王的五个首领，他是第二个；九个 [[Lewi|Léwī]] 族的人；还有两个 **kohănīm**，在祭坛供职的人（*历代志下* 17:7-8）。就这样，王宫的人和圣所的人一同上路。命令是 **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] 在位第三年下的。他们带着 *tōřāh* 的书，**YHWH** 的教导。
+ʿOvadyāh（俄瓦德雅¯°）和一队人一起出发，一共十六个：王的五个首领，他是第二个；九个 [[Lewi|Léwī]]（莱威¯）族的人；还有两个 **kohănīm**（科哈˘尼¯姆），在祭坛供职的人（*历代志下* 17:7-8）。就这样，王宫的人和圣所的人一同上路。命令是 **mèlèkh**（麦列赫） [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）在位第三年下的。他们带着 *tōřāh*（托¯喇¯°）的书，**YHWH** 的教导。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh，Zəřubbāvèl 的后代]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh，Gād 的第二位首领]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh，ʾĀtsél 的儿子]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh，Shəmaʿyāh 的儿子]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh，Yizřaḥyāh 的儿子]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh，Yəḥīʾél 的儿子]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh，在誓约上盖印的 kohén]]
-- [[ʿOvadyah|ʿOvadyāh，nāvīʾ]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh（俄瓦德雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的后代]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh（俄瓦德雅¯°），Gād（加¯德）的第二位首领]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh（俄瓦德雅¯°），ʾĀtsél（阿¯采勒）的儿子]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh（俄瓦德雅¯°），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh（俄瓦德雅¯°），Yizřaḥyāh（易兹喇合雅¯°）的儿子]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh（俄瓦德雅¯°），Yəḥīʾél（耶希¯埃勒）的儿子]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh（俄瓦德雅¯°），在誓约上盖印的 kohén（科亥恩）]]
+- [[ʿOvadyah|ʿOvadyāh（俄瓦德雅¯°），nāvīʾ（纳¯维¯′）]]
 
 ## 我们从哪里知道
 

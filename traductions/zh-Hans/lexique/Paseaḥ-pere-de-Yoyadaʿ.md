@@ -1,4 +1,4 @@
-# Pāséaḥ，Yōyādāʿ 的父亲
+# Pāséaḥ（帕¯塞娅合），Yōyādāʿ（约¯雅¯达¯鄂）的父亲
 
 ## 读音
 
@@ -8,24 +8,24 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *a*：词尾这个小小的 *a* 是自己带出来的，因为发最后一个音之前，嘴必须先张开。不要重读它。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Pāséaḥ* / פָּסֵחַ）的意思是“瘸腿的人”。
+（*Pāséaḥ* / פָּסֵחַ）（帕¯塞娅合）的意思是“瘸腿的人”。
 
 ## 外号变成的名字？
 
-同一个动词，瘸腿，也用来讲 [[Shaʾul-fils-de-Qish|Shāʾūl]] 的孙子 [[Mefivoshet|Məfīvoshèth]] 出的事：他五岁的时候，从奶妈怀里摔了下来（*撒母耳记下* 4:4）。Pāséaḥ 是不是瘸腿，我们不知道。我们知道他的儿子 [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]，他重修了 [[Yerushalayim|Yəřūshālayim]] 的 Yəshānāh 门（*尼希米记* 3:6）。有一个圣殿仆役的家族也叫 [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]]（*以斯拉记* 2:49）。
+同一个动词，瘸腿，也用来讲 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的孙子 [[Mefivoshet|Məfīvoshèth]]（默菲¯沃榭思）出的事：他五岁的时候，从奶妈怀里摔了下来（*撒母耳记下* 4:4）。Pāséaḥ（帕¯塞娅合）是不是瘸腿，我们不知道。我们知道他的儿子 [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]（约¯雅¯达¯鄂），他重修了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的 Yəshānāh 门（*尼希米记* 3:6）。有一个圣殿仆役的家族也叫 [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]]（帕¯塞娅合；*以斯拉记* 2:49）。
 
 ## 另见
 
-儿子：[[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]。
+儿子：[[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]（约¯雅¯达¯鄂）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ，圣殿仆役的祖先]]
-- [[Paseaḥ-fils-de-ʾEshton|Pāséaḥ，ʾÈshtōn 的儿子]]
+- [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ（帕¯塞娅合），圣殿仆役的祖先]]
+- [[Paseaḥ-fils-de-ʾEshton|Pāséaḥ（帕¯塞娅合），ʾÈshtōn（艾什托¯恩）的儿子]]
 
 ## 我们从哪里知道
 

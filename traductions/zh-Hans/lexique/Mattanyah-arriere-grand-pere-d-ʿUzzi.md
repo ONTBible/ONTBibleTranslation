@@ -1,4 +1,4 @@
-# Mattanyāh，ʿUzzī 的曾祖父
+# Mattanyāh（玛特塔恩雅¯°），ʿUzzī（伍兹济¯）的曾祖父
 
 ## 读音
 
@@ -8,33 +8,33 @@
 - *h*：在词尾，不发音。
 - *tt*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mattanyāh* / מַתַּנְיָה）的意思是“Yāh 的礼物”。*Yāh* 是 **YHWH** 的简短形式。
+（*Mattanyāh* / מַתַּנְיָה）（玛特塔恩雅¯°）的意思是“Yāh 的礼物”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 乐师的两支后代
 
-Mattanyāh 是歌手 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] 的后代。有两支都从他开始。一支里有 [[ʿUzzi-fils-de-Bani|ʿUzzī]]，他带领 [[Yerushalayim|Yəřūshālayim]] 的 [[Lewi|Ləwiyyim]]（*尼希米记* 11:22）。另一支里有 [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]，庆祝城墙修好的那一天，他吹号（*尼希米记* 12:35）。
+Mattanyāh（玛特塔恩雅¯°）是歌手 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的后代。有两支都从他开始。一支里有 [[ʿUzzi-fils-de-Bani|ʿUzzī]]（伍兹济¯），他带领 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的 [[Lewi|Ləwiyyim]]（乐威伊易姆；*尼希米记* 11:22）。另一支里有 [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（泽桦尔雅¯°），庆祝城墙修好的那一天，他吹号（*尼希米记* 12:35）。
 
-在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 的时代，有一位 [[Mattanyah-qui-entonne-la-louange|Mīkhāʾ 的儿子 Mattanyāh]] 起头唱赞美（*尼希米记* 11:17）。父亲的名字一样，祖先也一样。是一个人，还是两个人？没有什么能让我们断定。
+在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的时代，有一位 [[Mattanyah-qui-entonne-la-louange|Mīkhāʾ（米¯桦¯′）的儿子 Mattanyāh（玛特塔恩雅¯°）]] 起头唱赞美（*尼希米记* 11:17）。父亲的名字一样，祖先也一样。是一个人，还是两个人？没有什么能让我们断定。
 
 ## 另见
 
-家人：父亲 [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāʾ]]。
+家人：父亲 [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāʾ]]（米¯桦¯′）。
 
-儿女：[[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh]] 和 [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]。
+儿女：[[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh]]（海˘沙弗雅¯°）和 [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]（舍玛鄂雅¯°）。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv 家族的 Mattanyāh]]
-- [[Mattanyah-de-la-famille-de-Zattuʾ|Zattūʾ 家族的 Mattanyāh]]
-- [[Mattanyah-de-la-famille-de-ʿElam|ʿÉlām 家族的 Mattanyāh]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Mattanyāh]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh，Ḥānān 的祖父]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh，Yəʿīʾél 的父亲]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh，领唱赞美的人]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Mattanyāh（玛特塔恩雅¯°）]]
+- [[Mattanyah-de-la-famille-de-Zattuʾ|Zattūʾ（扎特图¯′）家族的 Mattanyāh（玛特塔恩雅¯°）]]
+- [[Mattanyah-de-la-famille-de-ʿElam|ʿÉlām（蔼拉¯姆）家族的 Mattanyāh（玛特塔恩雅¯°）]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Mattanyāh（玛特塔恩雅¯°）]]
+- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh（玛特塔恩雅¯°），Ḥānān（海¯纳¯恩）的祖父]]
+- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh（玛特塔恩雅¯°），Yəʿīʾél（耶依¯埃勒）的父亲]]
+- [[Mattanyah-qui-entonne-la-louange|Mattanyāh（玛特塔恩雅¯°），领唱赞美的人]]
 
 ## 我们从哪里知道
 

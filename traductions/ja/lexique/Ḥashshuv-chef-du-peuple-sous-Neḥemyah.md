@@ -1,4 +1,4 @@
-# Ḥashshūv、Nəḥèmyāhの時代の民の長
+# Ḥashshūv（ʿハッシューヴ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長
 
 ## 発音
 
@@ -10,23 +10,23 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *shsh*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥashshūv* / חַשּׁוּב)は「よく気のつく、思いやりのある」という意味です。考える、*ḥāshav*から来ています。
+(*Ḥashshūv* / חַשּׁוּב)（ʿハッシューヴ）は「よく気のつく、思いやりのある」という意味です。考える、*ḥāshav*から来ています。
 
 ## 工事場の男たち
 
-Ḥashshūvは民の長たちの三十二番目で、[[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh]]の隣にいます（*ネヘミヤ記* 10:24 (10:23)）。
+Ḥashshūv（ʿハッシューヴ）は民の長たちの三十二番目で、[[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh]]（ʿハ˘ナンヤー）の隣にいます（*ネヘミヤ記* 10:24 (10:23)）。
 
-城壁の工事では、二人のḤashshūvが働きました。[[Ḥashshuv-fils-de-Paḥat-Moʾav|一人]]は[[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]]の一族で、炉の塔も直しました（*ネヘミヤ記* 3:11）。[[Ḥashshuv-voisin-de-Binyamin|もう一人]]は[[Binyamin-voisin-de-Ḥashshuv|Binyāmin]]とともに、二人の家の前の壁を直しました（*ネヘミヤ記* 3:23）。文書に署名した長は、この二人のどちらかかもしれません。確かめようにも、本文は父の名を挙げていません。
+城壁の工事では、二人のḤashshūv（ʿハッシューヴ）が働きました。[[Ḥashshuv-fils-de-Paḥat-Moʾav|一人]]は[[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]]（パʿハㇲ゚・モーアーヴ）の一族で、炉の塔も直しました（*ネヘミヤ記* 3:11）。[[Ḥashshuv-voisin-de-Binyamin|もう一人]]は[[Binyamin-voisin-de-Ḥashshuv|Binyāmin]]（ビンヤーミン）とともに、二人の家の前の壁を直しました（*ネヘミヤ記* 3:23）。文書に署名した長は、この二人のどちらかかもしれません。確かめようにも、本文は父の名を挙げていません。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv、Paḥath Mōʾāvの息子]]
-- [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv、ʿAzřīqāmの息子]]
-- [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv、Binyāminの隣人]]
+- [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv（ʿハッシューヴ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の息子]]
+- [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv（ʿハッシューヴ）、ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）の息子]]
+- [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv（ʿハッシューヴ）、Binyāmin（ビンヤーミン）の隣人]]
 
 ## どうして分かるのか
 

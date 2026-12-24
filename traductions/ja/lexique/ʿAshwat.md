@@ -1,4 +1,4 @@
-# ʿAshwāth
+# ʿAshwāth（ʿアㇱワーㇲ゚）
 
 ## 発音
 
@@ -9,19 +9,19 @@
 - *w*：「ワ」の最初の音。唇をしっかり丸めます。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿAshwāth* / עַשְׁוָת)。この名の意味は、よく分かっていません。
+(*ʿAshwāth* / עַשְׁוָת)（ʿアㇱワーㇲ゚）。この名の意味は、よく分かっていません。
 
-## Yaflétの三番目の息子
+## Yaflét（ヤㇷレ゚ーㇳ）の三番目の息子
 
-ʿAshwāthは、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]の部族の[[Yaflet|Yaflét]]の息子たちの、短い一覧を閉じます（*歴代誌上* 7:33）。彼まで来ると、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]から数えて五代目です。[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]、[[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]、[[Ḥever-fils-de-Beriʿah|Ḥèvèř]]、[[Yaflet|Yaflét]]、ʿAshwāth。一覧は、こちらの側ではこれより下へは行きません。引き返して、父の兄弟へ移ります。
+ʿAshwāth（ʿアㇱワーㇲ゚）は、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（アーシェーㇽ）の部族の[[Yaflet|Yaflét]]（ヤㇷレ゚ーㇳ）の息子たちの、短い一覧を閉じます（*歴代誌上* 7:33）。彼まで来ると、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）から数えて五代目です。[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（アーシェーㇽ）、[[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]（ベ˘リーʿアー）、[[Ḥever-fils-de-Beriʿah|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yaflet|Yaflét]]（ヤㇷレ゚ーㇳ）、ʿAshwāth（ʿアㇱワーㇲ゚）。一覧は、こちらの側ではこれより下へは行きません。引き返して、父の兄弟へ移ります。
 
 ## あわせて読む
 
-家：父[[Yaflet|Yaflét]]。
+家：父[[Yaflet|Yaflét]]（ヤㇷレ゚ーㇳ）。
 
-兄弟：[[Pasakh|Pāsakh]]、[[Bimhal|Bimhāl]]。
+兄弟：[[Pasakh|Pāsakh]]（パーサッㇵ）、[[Bimhal|Bimhāl]]（ビㇺハーㇽ゚）。
 
 ## どうして分かるのか
 

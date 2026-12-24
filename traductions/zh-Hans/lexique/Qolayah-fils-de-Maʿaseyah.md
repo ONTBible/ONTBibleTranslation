@@ -1,4 +1,4 @@
-# Qōlāyāh，Maʿăséyāh 的儿子
+# Qōlāyāh（廓¯拉¯雅¯°），Maʿăséyāh（玛亚˘塞雅¯°）的儿子
 
 ## 读音
 
@@ -7,25 +7,25 @@
 - *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Qōlāyāh* / קוֹלָיָה）的意思是“Yāh 的声音”。*Yāh* 是 **YHWH** 的简短形式。
+（*Qōlāyāh* / קוֹלָיָה）（廓¯拉¯雅¯°）的意思是“Yāh 的声音”。*Yāh* 是 **YHWH** 的简短形式。
 
-## Sallūʾ 往上第四代的祖先
+## Sallūʾ（萨勒鲁¯′）往上第四代的祖先
 
-在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 的时代，有九百二十八个 [[Binyamin|Binyāmin]] 人住在 [[Yerushalayim|Yəřūshālayim]]（*尼希米记* 11:8）。第一个提到的是 [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]。顺着他的家谱往上数，在第四位遇到 Qōlāyāh（*尼希米记* 11:7）。他应该生活在流放到 [[Bavel|Bāvèl]] 以前，或者流放期间：没有给出年代。[[Yirmeyahu|Yiřməyāhū]] 提到[[Qolayah-pere-d-ʾAḥʾav|另一个 Qōlāyāh]]，是一个流放者的父亲（*耶利米书* 29:21）。
+在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的时代，有九百二十八个 [[Binyamin|Binyāmin]]（比恩雅¯米恩）人住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆；*尼希米记* 11:8）。第一个提到的是 [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]（萨勒鲁¯′）。顺着他的家谱往上数，在第四位遇到 Qōlāyāh（廓¯拉¯雅¯°；*尼希米记* 11:7）。他应该生活在流放到 [[Bavel|Bāvèl]]（巴¯苇勒）以前，或者流放期间：没有给出年代。[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）提到[[Qolayah-pere-d-ʾAḥʾav|另一个 Qōlāyāh（廓¯拉¯雅¯°）]]，是一个流放者的父亲（*耶利米书* 29:21）。
 
 ## 另见
 
-家人：父亲 [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh]]。
+家人：父亲 [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh]]（玛亚˘塞雅¯°）。
 
-儿子：[[Pedayah-fils-de-Qolayah|Pədāyāh]]。
+儿子：[[Pedayah-fils-de-Qolayah|Pədāyāh]]（珀达¯雅¯°）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh，ʾAḥʾāv 的父亲]]
+- [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh（廓¯拉¯雅¯°），ʾAḥʾāv（阿合阿¯弗）的父亲]]
 
 ## 我们从哪里知道
 

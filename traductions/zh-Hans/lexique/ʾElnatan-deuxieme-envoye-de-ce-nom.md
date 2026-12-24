@@ -1,4 +1,4 @@
-# ʾÈlnāthān，第二个叫这个名字的使者
+# ʾÈlnāthān（艾勒纳¯撒¯恩），第二个叫这个名字的使者
 
 ## 读音
 
@@ -8,24 +8,24 @@
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾÈlnāthān* / אֶלְנָתָן）的意思是“**ʾÉl** 给了”。**ʾÉl** 是上帝的一个名字。
+（*ʾÈlnāthān* / אֶלְנָתָן）（艾勒纳¯撒¯恩）的意思是“**ʾÉl**（埃勒）给了”。**ʾÉl**（埃勒）是上帝的一个名字。
 
 ## 两个名字，同一个动词
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 派了十一个人去见 [[ʾIddo|ʾIddō]]，这个 ʾÈlnāthān 是第六个（*以斯拉记* 8:16）。往前两位，已经有过[[ʾElnatan-premier-envoye-de-ce-nom|另一个]]同名的人。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）派了十一个人去见 [[ʾIddo|ʾIddō]]（以德多¯），这个 ʾÈlnāthān（艾勒纳¯撒¯恩）是第六个（*以斯拉记* 8:16）。往前两位，已经有过[[ʾElnatan-premier-envoye-de-ce-nom|另一个]]同名的人。
 
-名单上紧接着的一位叫 [[Natan-envoye-vers-ʾIddo|Nāthān]]，“他给了”。是同一个动词，只是没有上帝的名字。两个人都是首领。他们要去带回 [[Lewi|Ləwiyyim]]，就是 [[Lewi|Léwī]] 族的人，好在上帝的家里供职。
+名单上紧接着的一位叫 [[Natan-envoye-vers-ʾIddo|Nāthān]]（纳¯撒¯恩），“他给了”。是同一个动词，只是没有上帝的名字。两个人都是首领。他们要去带回 [[Lewi|Ləwiyyim]]（乐威伊易姆），就是 [[Lewi|Léwī]]（莱威¯）族的人，好在上帝的家里供职。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[ʾElnatan-envoye-pour-son-discernement|ʾÈlnāthān，因为有分辨力而被差遣的人]]
-- [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān，ʿAkhbōř 的儿子]]
-- [[ʾElnatan-premier-envoye-de-ce-nom|ʾÈlnāthān，第一个叫这个名字的使者]]
-- [[ʾElnatan-pere-de-Neḥushtaʾ|ʾÈlnāthān，Nəḥushtāʾ 的父亲]]
+- [[ʾElnatan-envoye-pour-son-discernement|ʾÈlnāthān（艾勒纳¯撒¯恩），因为有分辨力而被差遣的人]]
+- [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān（艾勒纳¯撒¯恩），ʿAkhbōř（亚赫博¯尔）的儿子]]
+- [[ʾElnatan-premier-envoye-de-ce-nom|ʾÈlnāthān（艾勒纳¯撒¯恩），第一个叫这个名字的使者]]
+- [[ʾElnatan-pere-de-Neḥushtaʾ|ʾÈlnāthān（艾勒纳¯撒¯恩），Nəḥushtāʾ（讷户什塔¯′）的父亲]]
 
 ## 我们从哪里知道
 

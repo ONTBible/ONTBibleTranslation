@@ -1,4 +1,4 @@
-# ʿÉlām，Məshèlèmyāhū 的儿子
+# ʿÉlām（蔼拉¯姆），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子
 
 ## 读音
 
@@ -7,29 +7,29 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿÉlām* / עֵילָם）：我们不知道这个名字是什么意思。它也是一个民族和一个地方的名字，在 [[Bavel|Bāvèl]] 东边。
+（*ʿÉlām* / עֵילָם）（蔼拉¯姆）：我们不知道这个名字是什么意思。它也是一个民族和一个地方的名字，在 [[Bavel|Bāvèl]]（巴¯苇勒）东边。
 
 ## 是守门人，不是外族人
 
-名字虽然这样叫，他却不是 ʿÉlām 地方的人。他属于 [[Lewi|Léwī]]，出自看守圣所各门的 [[Qoraḥ|Qořaḥ]] 家。他的父亲 [[Meshelemyahu|Məshèlèmyāhū]] 有七个儿子，他是第五个（*历代志上* 26:3）。文本给每个人都写了次序，好像先排好队，再分派岗位。为什么给他起一个远方的地名，文本没有说。
+名字虽然这样叫，他却不是 ʿÉlām（蔼拉¯姆）地方的人。他属于 [[Lewi|Léwī]]（莱威¯），出自看守圣所各门的 [[Qoraḥ|Qořaḥ]]（廓喇合）家。他的父亲 [[Meshelemyahu|Məshèlèmyāhū]]（默榭列姆雅¯胡¯）有七个儿子，他是第五个（*历代志上* 26:3）。文本给每个人都写了次序，好像先排好队，再分派岗位。为什么给他起一个远方的地名，文本没有说。
 
 ## 另见
 
-家人：父亲 [[Meshelemyahu|Məshèlèmyāhū]]。
+家人：父亲 [[Meshelemyahu|Məshèlèmyāhū]]（默榭列姆雅¯胡¯）。
 
-兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]、[[Yatniʾel|Yathnīʾél]]、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] 和 [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]。
+兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（泽桦尔雅¯胡¯）、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]（耶迪¯亚˘埃勒）、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]（泽瓦德雅¯胡¯）、[[Yatniʾel|Yathnīʾél]]（雅思尼¯埃勒）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（耶荷¯海¯纳¯恩）和 [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]（艾勒耶荷¯蔼纳伊）。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[ʿElam|ʿÉlām]]
-- [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām，第一批回归者中一个家族的祖先]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām，Nəḥèmyāh 时期的百姓首领]]
-- [[ʿElam-fils-de-Shashaq|ʿÉlām，Shāshāq 的儿子]]
-- [[ʿElam-present-à-la-fête-du-mur|ʿÉlām，出席城墙庆典的人]]
+- [[ʿElam|ʿÉlām]]（蔼拉¯姆）
+- [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām（蔼拉¯姆），第一批回归者中一个家族的祖先]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām（蔼拉¯姆），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʿElam-fils-de-Shashaq|ʿÉlām（蔼拉¯姆），Shāshāq（沙¯沙¯刻）的儿子]]
+- [[ʿElam-present-à-la-fête-du-mur|ʿÉlām（蔼拉¯姆），出席城墙庆典的人]]
 
 ## 我们从哪里知道
 

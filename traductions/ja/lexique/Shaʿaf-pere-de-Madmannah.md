@@ -1,4 +1,4 @@
-# Shaʿaf、Madmannāhの父
+# Shaʿaf（シャʿアㇷ）、Madmannāh（マㇳ゙マンナー）の父
 
 ## 発音
 
@@ -7,29 +7,29 @@
 - *sh*：「シャ」の最初の音です。
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shaʿaf* / שַׁעַף)。この名の意味は分かっていません。
+(*Shaʿaf* / שַׁעַף)（シャʿアㇷ）。この名の意味は分かっていません。
 
 ## 町を開いた人
 
-Shaʿafは、[[Kalev-fils-de-Ḥetsron|Kālév]]の側女[[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]の息子です。二人の兄の後に、独立した文の中で、一つの肩書きとともに名が挙がります。「[[Madmannah|Madmannāh]]*の父*」（*歴代誌上* 2:49）。
+Shaʿaf（シャʿアㇷ）は、[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）の側女[[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]（マʿア˘ッハー）の息子です。二人の兄の後に、独立した文の中で、一つの肩書きとともに名が挙がります。「[[Madmannah|Madmannāh]]（マㇳ゙マンナー）*の父*」（*歴代誌上* 2:49）。
 
-[[Madmannah|Madmannāh]]は、[[Yehudah|Yəhūdāh]]のいちばん南の町です。Shaʿafはその先祖か、町を開いた人です。二節前の、もう一人の[[Shaʿaf-fils-de-Yohday|Shaʿaf]]には、その名と結びついた町はありません。
+[[Madmannah|Madmannāh]]（マㇳ゙マンナー）は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）のいちばん南の町です。Shaʿaf（シャʿアㇷ）はその先祖か、町を開いた人です。二節前の、もう一人の[[Shaʿaf-fils-de-Yohday|Shaʿaf]]（シャʿアㇷ）には、その名と結びついた町はありません。
 
 ## あわせて読む
 
-両親：父[[Kalev-fils-de-Ḥetsron|Kālév]]、母[[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]。
+両親：父[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）、母[[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]（マʿア˘ッハー）。
 
-兄弟姉妹：[[Ḥur-de-Yehudah|Ḥūř]]、[[Yesher|Yéshèř]]、[[Shovav-fils-de-Kalev|Shōvāv]]、[[ʾArdon|ʾAřdōn]]、[[Meshaʿ-fils-de-Kalev|Méshāʿ]]、[[Ḥaran-fils-de-Kalev|Ḥāřān]]、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]]、[[Gazez-fils-de-Kalev|Gāzéz]]、[[Shever|Shèvèř]]、[[Tirḥanah|Tiřḥănāh]]、ほか。
+兄弟姉妹：[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）、[[Yesher|Yéshèř]]（イェーシェㇽ）、[[Shovav-fils-de-Kalev|Shōvāv]]（ショーヴァーヴ）、[[ʾArdon|ʾAřdōn]]（アㇽドーン）、[[Meshaʿ-fils-de-Kalev|Méshāʿ]]（メーシャーʿァ）、[[Ḥaran-fils-de-Kalev|Ḥāřān]]（ʿハーラーン）、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]]（モーツァーʾ）、[[Gazez-fils-de-Kalev|Gāzéz]]（ガーゼーㇲ゙）、[[Shever|Shèvèř]]（シェヴェㇽ）、[[Tirḥanah|Tiřḥănāh]]（ティㇽʿハ˘ナー）、ほか。
 
-息子：[[Madmannah|Madmannāh]]。
+息子：[[Madmannah|Madmannāh]]（マㇳ゙マンナー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Shaʿaf-fils-de-Yohday|Shaʿaf、Yohdayの息子]]
+- [[Shaʿaf-fils-de-Yohday|Shaʿaf（シャʿアㇷ）、Yohday（ヨㇹダィ）の息子]]
 
 ## どうして分かるのか
 

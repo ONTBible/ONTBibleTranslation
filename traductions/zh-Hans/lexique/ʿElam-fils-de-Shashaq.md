@@ -1,4 +1,4 @@
-# ʿÉlām，Shāshāq 的儿子
+# ʿÉlām（蔼拉¯姆），Shāshāq（沙¯沙¯刻）的儿子
 
 ## 读音
 
@@ -7,31 +7,31 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿÉlām* / עֵילָם）。这个名字是什么意思，不能确定。它也是一个远方的地名，在 [[Bavel|Bāvèl]] 东边。
+（*ʿÉlām* / עֵילָם）（蔼拉¯姆）。这个名字是什么意思，不能确定。它也是一个远方的地名，在 [[Bavel|Bāvèl]]（巴¯苇勒）东边。
 
 ## 一个地方，一个祖先，一个儿子
 
-第一个 ʿÉlām 是 [[ʿElam|Shém 的一个儿子]]，[[Shem-fils-de-Noaḥ|Shém]] 是 [[Noaḥ]] 的儿子（*创世记* 10:22）。那片地方就用了他的名字。后来 [[Daniyyeʾl|Dāniyyéʾl]] 在异象里看见自己在那里的大城 [[Shushan|Shūshan]]（*但以理书* 8:2）。
+第一个 ʿÉlām（蔼拉¯姆）是 [[ʿElam|Shém（谢姆）的一个儿子]]，[[Shem-fils-de-Noaḥ|Shém]]（谢姆）是 [[Noaḥ]]（诺娅合）的儿子（*创世记* 10:22）。那片地方就用了他的名字。后来 [[Daniyyeʾl|Dāniyyéʾl]]（达¯尼伊叶′勒）在异象里看见自己在那里的大城 [[Shushan|Shūshan]]（舒¯沙恩；*但以理书* 8:2）。
 
-这份名单上的人，和那个地方没有什么已知的关系。他是 [[Binyamin|Binyāmin]] 支派 [[Shashaq|Shāshāq]] 的第八个儿子（*历代志上* 8:24）。
+这份名单上的人，和那个地方没有什么已知的关系。他是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派 [[Shashaq|Shāshāq]]（沙¯沙¯刻）的第八个儿子（*历代志上* 8:24）。
 
 ## 另见
 
-家人：父亲 [[Shashaq|Shāshāq]]。
+家人：父亲 [[Shashaq|Shāshāq]]（沙¯沙¯刻）。
 
-兄弟：[[Yishpan|Yishpān]]、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]、[[Zikhri-fils-de-Shashaq|Zikhřī]]、[[Ḥanan-fils-de-Shashaq|Ḥānān]]、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]、[[ʿAntotiyyah|ʿAnthothiyyāh]]、[[Yifdeyah|Yifdəyāh]] 和 [[Penuʾel-fils-de-Shashaq|Pənūʾél]]。
+兄弟：[[Yishpan|Yishpān]]（易什帕¯恩）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（蔼苇尔）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（艾˘利¯埃勒）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（亚弗多¯恩）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（济赫哩¯）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（海¯纳¯恩）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（海˘纳恩雅¯°）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（亚恩梭锡伊雅¯°）、[[Yifdeyah|Yifdəyāh]]（易夫得雅¯°）和 [[Penuʾel-fils-de-Shashaq|Pənūʾél]]（珀努¯埃勒）。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[ʿElam|ʿÉlām]]
-- [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām，第一批回归者中一个家族的祖先]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām，Nəḥèmyāh 时期的百姓首领]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām，Məshèlèmyāhū 的儿子]]
-- [[ʿElam-present-à-la-fête-du-mur|ʿÉlām，出席城墙庆典的人]]
+- [[ʿElam|ʿÉlām]]（蔼拉¯姆）
+- [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām（蔼拉¯姆），第一批回归者中一个家族的祖先]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām（蔼拉¯姆），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām（蔼拉¯姆），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[ʿElam-present-à-la-fête-du-mur|ʿÉlām（蔼拉¯姆），出席城墙庆典的人]]
 
 ## 我们从哪里知道
 

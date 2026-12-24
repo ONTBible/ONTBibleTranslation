@@ -1,4 +1,4 @@
-# Binnūy、Nōʿadyāhの父
+# Binnūy（ビンヌーィ）、Nōʿadyāh（ノーʿアㇳ゙ヤー）の父
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *nn*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Binnūy* / בִּנּוּי)は「建てられた」という意味で、動詞*bānāh*（建てる）から来ています。
+(*Binnūy* / בִּנּוּי)（ビンヌーィ）は「建てられた」という意味で、動詞*bānāh*（バーナー；建てる）から来ています。
 
 ## 証人の父
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]たちが[[Yerushalayim|Yəřūshālayim]]に着いて三日になります。四日目に、神の家で、[[Bavel|Bāvèl]]から運んできた銀と金を量ります。四人の人がそれに立ち会います。その一人が、[[Lewi|Léwī]]の部族の人で、Binnūyの息子の[[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]]です（*エズラ記* 8:33）。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）たちが[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に着いて三日になります。四日目に、神の家で、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から運んできた銀と金を量ります。四人の人がそれに立ち会います。その一人が、[[Lewi|Léwī]]（レ゚ーウィー）の部族の人で、Binnūy（ビンヌーィ）の息子の[[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]]（ノーʿアㇳ゙ヤー）です（*エズラ記* 8:33）。
 
-この時代、[[Lewi|Léwī]]の人でBinnūyという名の人は何人もいます。この人がその一人なのかどうか、本文は語っていません。
+この時代、[[Lewi|Léwī]]（レ゚ーウィー）の人でBinnūy（ビンヌーィ）という名の人は何人もいます。この人がその一人なのかどうか、本文は語っていません。
 
 ## あわせて読む
 
-息子：[[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]]。
+息子：[[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]]（ノーʿアㇳ゙ヤー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Binnuy-de-la-famille-de-Paḥat-Moʾav|Binnūy、Paḥath Mōʾāvの一族の人]]
-- [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy、Bānīの第二の一族の人]]
-- [[Binnuy-fils-de-Ḥenadad|Binnūy、Ḥénādādの息子]]
+- [[Binnuy-de-la-famille-de-Paḥat-Moʾav|Binnūy（ビンヌーィ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy（ビンヌーィ）、Bānī（バーニー）の第二の一族の人]]
+- [[Binnuy-fils-de-Ḥenadad|Binnūy（ビンヌーィ）、Ḥénādād（ʿヘーナーダーㇳ゙）の息子]]
 
 ## どうして分かるのか
 

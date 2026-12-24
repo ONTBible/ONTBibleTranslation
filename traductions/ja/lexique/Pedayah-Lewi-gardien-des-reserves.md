@@ -1,4 +1,4 @@
-# Pədāyāh、倉の番人であるLéwī
+# Pədāyāh（ペ˘ダーヤー）、倉の番人であるLéwī（レ゚ーウィー）
 
 ## 発音
 
@@ -7,25 +7,25 @@
 - *pe*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pədāyāh* / פְּדָיָה)は「**YHWH**は買い戻した」という意味です。人を自由にするために代価を払うような意味です。
+(*Pədāyāh* / פְּדָיָה)（ペ˘ダーヤー）は「**YHWH**は買い戻した」という意味です。人を自由にするために代価を払うような意味です。
 
-## Ləwiyyimのための一人のLéwī
+## Ləwiyyim（レ゚˘ウィッイィㇺ）のための一人のLéwī（レ゚ーウィー）
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]は、[[Lewi|Ləwiyyim]]が自分たちの取り分を受け取っておらず、自分の畑で暮らすために去ってしまったことを知ります。「*なぜ、神の家は見捨てられているのか*」と、責任を負う人々にたずねます（*ネヘミヤ記* 13:11）。
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）は、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）が自分たちの取り分を受け取っておらず、自分の畑で暮らすために去ってしまったことを知ります。「*なぜ、神の家は見捨てられているのか*」と、責任を負う人々にたずねます（*ネヘミヤ記* 13:11）。
 
-そこで彼は、倉を三人の男に任せます。[[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh]]は**kohén**、[[Tsadoq-le-scribe|Tsādōq]]は書記、そしてPədāyāhは[[Lewi|Léwī]]です（*ネヘミヤ記* 13:13）。今度は、忘れられていた人々の仲間が一人、穀物の袋の前に立っています。
+そこで彼は、倉を三人の男に任せます。[[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh]]（シェレ゚ㇺヤー）は**kohén**（コヘーン）、[[Tsadoq-le-scribe|Tsādōq]]（ツァードーʿㇰ）は書記、そしてPədāyāh（ペ˘ダーヤー）は[[Lewi|Léwī]]（レ゚ーウィー）です（*ネヘミヤ記* 13:13）。今度は、忘れられていた人々の仲間が一人、穀物の袋の前に立っています。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh、ʿÈzřāʾの左に立つ人]]
-- [[Pedayah-fils-de-Parʿosh|Pədāyāh、Pařʿoshの息子]]
-- [[Pedayah-fils-de-Qolayah|Pədāyāh、Qōlāyāhの息子]]
-- [[Pedayah-pere-de-Zevudah|Pədāyāh、Zəvūdāhの父]]
-- [[Pedayah-pere-de-Zerubbavel|Pədāyāh、Zəřubbāvèlの父]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh（ペ˘ダーヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Pedayah-fils-de-Parʿosh|Pədāyāh（ペ˘ダーヤー）、Pařʿosh（パㇽʿオㇱ）の息子]]
+- [[Pedayah-fils-de-Qolayah|Pədāyāh（ペ˘ダーヤー）、Qōlāyāh（ʿコーラ゚ーヤー）の息子]]
+- [[Pedayah-pere-de-Zevudah|Pədāyāh（ペ˘ダーヤー）、Zəvūdāh（ゼ˘ヴゥーダー）の父]]
+- [[Pedayah-pere-de-Zerubbavel|Pədāyāh（ペ˘ダーヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の父]]
 
 ## どうして分かるのか
 

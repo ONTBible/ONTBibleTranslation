@@ -1,4 +1,4 @@
-# Məshèlèmyāhū
+# Məshèlèmyāhū（默榭列姆雅¯胡¯）
 
 ## 读音
 
@@ -10,23 +10,23 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Məshèlèmyāhū* / מְשֶׁלֶמְיָהוּ）。里面可以认出 *Yāhū*，那是 **YHWH** 的一个简短形式，还有一个意思是“归还”“补足”的动词。确切的意思不能确定。这个名字也写成 Məshèlèmyāh。
+（*Məshèlèmyāhū* / מְשֶׁלֶמְיָהוּ）（默榭列姆雅¯胡¯）。里面可以认出 *Yāhū*，那是 **YHWH** 的一个简短形式，还有一个意思是“归还”“补足”的动词。确切的意思不能确定。这个名字也写成 Məshèlèmyāh。
 
 ## 一道门，十八个人
 
-在 [[Dawid|Dāwid]] 的时代，圣所的守门人编成了班次。名单的开头是 Məshèlèmyāhū。他是 [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]] 的儿子，属于 [[Qoraḥ|Qořaḥ]] 家（*历代志上* 26:1）。他有七个儿子，连同他的兄弟，一共十八个“*有力气的*”人（*历代志上* 26:9）。要守住一道门、挡住人群，没有力气不行。
+在 [[Dawid|Dāwid]]（达¯威德）的时代，圣所的守门人编成了班次。名单的开头是 Məshèlèmyāhū（默榭列姆雅¯胡¯）。他是 [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]]（廓¯嘞′）的儿子，属于 [[Qoraḥ|Qořaḥ]]（廓喇合）家（*历代志上* 26:1）。他有七个儿子，连同他的兄弟，一共十八个“*有力气的*”人（*历代志上* 26:9）。要守住一道门、挡住人群，没有力气不行。
 
 ## 抽签
 
-岗位不是自己挑的，要抽签。“*东边的签落在 Shèlèmyāhū 身上*”（*历代志上* 26:14）。这还是他，名字缩短了。东边是太阳升起的那一边。那里有六个 [[Lewi|Ləwiyyim]] 站岗，北边和南边每天只有四个（*历代志上* 26:17）。
+岗位不是自己挑的，要抽签。“*东边的签落在 Shèlèmyāhū（榭列姆雅¯胡¯）身上*”（*历代志上* 26:14）。这还是他，名字缩短了。东边是太阳升起的那一边。那里有六个 [[Lewi|Ləwiyyim]]（乐威伊易姆）站岗，北边和南边每天只有四个（*历代志上* 26:17）。
 
-他的大儿子 [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] 早已看守帐幕的入口（*历代志上* 9:21）。他分到的是北门。
+他的大儿子 [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（泽桦尔雅¯胡¯）早已看守帐幕的入口（*历代志上* 9:21）。他分到的是北门。
 
 ## 另见
 
-儿女：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]、[[Yatniʾel|Yathnīʾél]]、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] 和 [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]。
+儿女：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（泽桦尔雅¯胡¯）、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]（耶迪¯亚˘埃勒）、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]（泽瓦德雅¯胡¯）、[[Yatniʾel|Yathnīʾél]]（雅思尼¯埃勒）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（蔼拉¯姆）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（耶荷¯海¯纳¯恩）和 [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]（艾勒耶荷¯蔼纳伊）。
 
 ## 我们从哪里知道
 

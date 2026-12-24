@@ -1,4 +1,4 @@
-# Maʿăkhāh、Mākhīřのʾishshāh
+# Maʿăkhāh（マʿア˘ッハー）、Mākhīř（マーッヒーㇽ）のʾishshāh（イッシャー）
 
 ## 発音
 
@@ -8,37 +8,37 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Maʿăkhāh* / מַעֲכָה)。この名の意味は分かっていません。聖書では、男性も女性もこの名を持っています。
+(*Maʿăkhāh* / מַעֲכָה)（マʿア˘ッハー）。この名の意味は分かっていません。聖書では、男性も女性もこの名を持っています。
 
 ## 誰の姉妹か
 
-[[Makhir-fils-de-Menashsheh|Mākhīř]]は、[[Ḥuppim-fils-de-ʿIr|Ḥuppīm]]と[[Shuppim-fils-de-ʿIr|Shuppīm]]につながる**ʾishshāh**、妻をめとります。「*その姉妹の**shém**はMaʿăkhāhだった*」と本文は言います（*歴代誌上* 7:15）。誰の姉妹なのでしょう。[[Makhir-fils-de-Menashsheh|Mākhīř]]のでしょうか、それともほかの二人のでしょうか。この文からは分かりません。
+[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）は、[[Ḥuppim-fils-de-ʿIr|Ḥuppīm]]（ʿフッピーㇺ）と[[Shuppim-fils-de-ʿIr|Shuppīm]]（シュッピーㇺ）につながる**ʾishshāh**（イッシャー）、妻をめとります。「*その姉妹の**shém**（シェーㇺ）はMaʿăkhāh（マʿア˘ッハー）だった*」と本文は言います（*歴代誌上* 7:15）。誰の姉妹なのでしょう。[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）のでしょうか、それともほかの二人のでしょうか。この文からは分かりません。
 
-次の節は、もっとはっきりしています。Maʿăkhāhは「[[Makhir-fils-de-Menashsheh|Mākhīř]]*の**ʾishshāh**である*」とあります。彼女は息子を産み、その名を選ぶのも彼女です。[[Peresh|Pèřèsh]]です（*歴代誌上* 7:16）。
+次の節は、もっとはっきりしています。Maʿăkhāh（マʿア˘ッハー）は「[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）*の**ʾishshāh**（イッシャー）である*」とあります。彼女は息子を産み、その名を選ぶのも彼女です。[[Peresh|Pèřèsh]]（ペレㇱ）です（*歴代誌上* 7:16）。
 
 ## あわせて読む
 
-家：父[[ʿIr-pere-de-Shuppim|ʿĪř]]。
+家：父[[ʿIr-pere-de-Shuppim|ʿĪř]]（ʿイーㇽ）。
 
-兄弟：[[Shuppim-fils-de-ʿIr|Shuppim]]、[[Ḥuppim-fils-de-ʿIr|Ḥuppim]]。
+兄弟：[[Shuppim-fils-de-ʿIr|Shuppim]]（シュッピㇺ）、[[Ḥuppim-fils-de-ʿIr|Ḥuppim]]（ʿフッピㇺ）。
 
-この人の**ʾīsh**：[[Makhir-fils-de-Menashsheh|Mākhīř]]。
+この人の**ʾīsh**（イーㇱ）：[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）。
 
-子ども：[[ha-Molekhet|ha-Molèkhèth]]、[[Gilʿad-fils-de-Makhir|Gilʿād]]、[[Peresh|Pèřèsh]]、[[Sharesh|Shāřèsh]]。
+子ども：[[ha-Molekhet|ha-Molèkhèth]]（ハ＝モレ゚ッヘㇲ゚）、[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）、[[Peresh|Pèřèsh]]（ペレㇱ）、[[Sharesh|Shāřèsh]]（シャーレㇱ）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Maʿakhah-de-la-tribu-de-Shimʿon|Maʿăkhāh、Shimʿōnの部族の人]]
-- [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh、Kālévの側女]]
-- [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh、Nāḥōřの子]]
-- [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh、Givʿōnの父の妻]]
-- [[Maʿakhah-fille-de-Talmay|Maʿăkhāh、Talmayの娘]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh、ʾĂviyyāhの母]]
-- [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh、Ḥānānの親]]
+- [[Maʿakhah-de-la-tribu-de-Shimʿon|Maʿăkhāh（マʿア˘ッハー）、Shimʿōn（シㇺʿオーン）の部族の人]]
+- [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh（マʿア˘ッハー）、Kālév（カーレ゚ーヴ）の側女]]
+- [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh（マʿア˘ッハー）、Nāḥōř（ナーʿホーㇽ）の子]]
+- [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh（マʿア˘ッハー）、Givʿōn（ギヴʿオーン）の父の妻]]
+- [[Maʿakhah-fille-de-Talmay|Maʿăkhāh（マʿア˘ッハー）、Talmay（タㇽ゚マィ）の娘]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（マʿア˘ッハー）、ʾĂviyyāh（ア˘ヴィッヤー）の母]]
+- [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh（マʿア˘ッハー）、Ḥānān（ʿハーナーン）の親]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Pənūʾél、Shāshāqの息子
+# Pənūʾél（ペ˘ヌーエーㇽ゚）、Shāshāq（シャーシャーʿㇰ）の息子
 
 ## 発音
 
@@ -8,28 +8,28 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pənūʾél* / פְּנוּאֵל)。この名は「神の顔」という意味です。
+(*Pənūʾél* / פְּנוּאֵל)（ペ˘ヌーエーㇽ゚）。この名は「神の顔」という意味です。
 
-## Yaʿăqovがつけた名
+## Yaʿăqov（ヤʿア˘ʿコヴ）がつけた名
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]は、[[Yarden|Yařdén]]に近いある場所で一晩じゅう格闘し、そのあとでそこをこう名づけました。「*わたしは見た*、**ʾĔlohīm**を、*顔と顔を合わせて*」（*創世記* 32:31 (32:30)）。
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）は、[[Yarden|Yařdén]]（ヤㇽデーン）に近いある場所で一晩じゅう格闘し、そのあとでそこをこう名づけました。「*わたしは見た*、**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）を、*顔と顔を合わせて*」（*創世記* 32:31 (32:30)）。
 
-ここでは人の名です。[[Shashaq|Shāshāq]]の十一人の息子の最後の人です（*歴代誌上* 8:25）。昔の書記たちは、PənīʾélとPənūʾélという二つの書き方を残しました。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]の物語にも、この二つの形があります。
+ここでは人の名です。[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の十一人の息子の最後の人です（*歴代誌上* 8:25）。昔の書記たちは、Pənīʾél（ペ˘ニーエーㇽ゚）とPənūʾél（ペ˘ヌーエーㇽ゚）という二つの書き方を残しました。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の物語にも、この二つの形があります。
 
 ## あわせて読む
 
-家：父[[Shashaq|Shāshāq]]。
+家：父[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）。
 
-兄弟：[[Yishpan|Yishpān]]、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]、[[Zikhri-fils-de-Shashaq|Zikhřī]]、[[Ḥanan-fils-de-Shashaq|Ḥānān]]、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]、[[ʿElam-fils-de-Shashaq|ʿÉlām]]、[[ʿAntotiyyah|ʿAnthothiyyāh]]、[[Yifdeyah|Yifdəyāh]]。
+兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|Yifdəyāh]]（イィㇷデ˘ヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Penuʾel-pere-de-Gedor|Pənūʾél、Gədořの父]]
-- [[Penuʾel|Pənūʾél、Ḥannāhの父]]
+- [[Penuʾel-pere-de-Gedor|Pənūʾél（ペ˘ヌーエーㇽ゚）、Gədoř（ゲ˘ドㇽ）の父]]
+- [[Penuʾel|Pənūʾél（ペ˘ヌーエーㇽ゚）、Ḥannāh（ʿハンナー）の父]]
 
 ## どうして分かるのか
 

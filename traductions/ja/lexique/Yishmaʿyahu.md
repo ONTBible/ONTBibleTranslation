@@ -1,4 +1,4 @@
-# Yishmaʿyāhū
+# Yishmaʿyāhū（イィㇱマʿァヤーフー）
 
 ## 発音
 
@@ -9,17 +9,17 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yishmaʿyāhū* / יִשְׁמַעְיָהוּ)は、「**YHWH**は聞く」という意味です。
+(*Yishmaʿyāhū* / יִשְׁמַעְיָהוּ)（イィㇱマʿァヤーフー）は、「**YHWH**は聞く」という意味です。
 
-## Zəvūlunの長
+## Zəvūlun（ゼ˘ヴゥール゚ン）の長
 
-部族の一覧では、[[Zevulun|Zəvūlun]]は[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]の後に来ます。二つの部族の祖は、[[Leʾah|Léʾāh]]の産んだ兄弟です。[[Zevulun|Zəvūlun]]の長は、[[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]]の息子Yishmaʿyāhūです（*歴代誌上* 27:19）。父の名は「Yāhūに仕える者」、息子の名は「**YHWH**は聞く」という意味です。この家では、代ごとに**YHWH**の名を呼んでいるわけです。[[Givʿon|Givʿōn]]の人で、とてもよく似た名を持つ人が、[[Dawid|Dāwid]]の戦士の中にいます（*歴代誌上* 12:4）。
+部族の一覧では、[[Zevulun|Zəvūlun]]（ゼ˘ヴゥール゚ン）は[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（イィッサーッハーㇽ）の後に来ます。二つの部族の祖は、[[Leʾah|Léʾāh]]（レ゚ーアー）の産んだ兄弟です。[[Zevulun|Zəvūlun]]（ゼ˘ヴゥール゚ン）の長は、[[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]]（ʿオヴァㇳ゙ヤーフー）の息子Yishmaʿyāhū（イィㇱマʿァヤーフー）です（*歴代誌上* 27:19）。父の名は「Yāhūに仕える者」、息子の名は「**YHWH**は聞く」という意味です。この家では、代ごとに**YHWH**の名を呼んでいるわけです。[[Givʿon|Givʿōn]]（ギヴʿオーン）の人で、とてもよく似た名を持つ人が、[[Dawid|Dāwid]]（ダーウィㇳ゙）の戦士の中にいます（*歴代誌上* 12:4）。
 
 ## あわせて読む
 
-家：父[[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]]。
+家：父[[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]]（ʿオヴァㇳ゙ヤーフー）。
 
 ## どうして分かるのか
 

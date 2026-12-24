@@ -1,4 +1,4 @@
-# Yəshaʿyāh、Məřāřīの一族の人
+# Yəshaʿyāh（イェ˘シャʿァヤー）、Məřāřī（メ˘ラーリー）の一族の人
 
 ## 発音
 
@@ -9,23 +9,23 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəshaʿyāh* / יְשַׁעְיָה)。この名は「Yāhの救い出し」という意味です。Yāhは**YHWH**の短い形です。
+(*Yəshaʿyāh* / יְשַׁעְיָה)（イェ˘シャʿァヤー）。この名は「Yāhの救い出し」という意味です。Yāhは**YHWH**の短い形です。
 
-## Ḥăshavyāhとともに来た人
+## Ḥăshavyāh（ʿハ˘シャヴヤー）とともに来た人
 
-Yəshaʿyāhは、[[Lewi-fils-de-Yaʿaqov|Léwī]]の三人の息子の一人[[Merari|Məřāřī]]の子孫です。[[Yerushalayim|Yəřūshālayim]]の聖所のために人を求めて、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の使いが来るとき、彼は[[Kasifyaʾ|Kāsifyāʾ]]か、その近くに住んでいます。
+Yəshaʿyāh（イェ˘シャʿァヤー）は、[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）の三人の息子の一人[[Merari|Məřāřī]]（メ˘ラーリー）の子孫です。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の聖所のために人を求めて、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の使いが来るとき、彼は[[Kasifyaʾ|Kāsifyāʾ]]（カースィㇷヤーʾ）か、その近くに住んでいます。
 
-彼は出発します。節は彼の名を[[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]]とともに挙げ、兄弟と息子、合わせて二十人の身内を数えています（*エズラ記* 8:19）。
+彼は出発します。節は彼の名を[[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]]（ʿハ˘シャヴヤー）とともに挙げ、兄弟と息子、合わせて二十人の身内を数えています（*エズラ記* 8:19）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh、ʿĂthalyāhの息子]]
-- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh、Ḥănanyāhの息子]]
-- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh、ʾĪthīʾélの父]]
+- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh（イェ˘シャʿァヤー）、ʿĂthalyāh（ʿア˘サ゚ㇽ゚ヤー）の息子]]
+- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh（イェ˘シャʿァヤー）、Ḥănanyāh（ʿハ˘ナンヤー）の息子]]
+- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh（イェ˘シャʿァヤー）、ʾĪthīʾél（イース゚ィーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 

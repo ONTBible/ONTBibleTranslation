@@ -1,4 +1,4 @@
-# Řaʿamsés
+# Řaʿamsés（喇亚姆塞斯）
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Řaʿamsés* / רַעַמְסֵס）。这是 [[Mitsrayim|Mitsřayim]] 一位王的名字，拉美西斯。有好几位王都叫这个名字。希伯来文也写作 *Řaʿməsés*（רַעְמְסֵס）。
+（*Řaʿamsés* / רַעַמְסֵס）（喇亚姆塞斯）。这是 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）一位王的名字，拉美西斯。有好几位王都叫这个名字。希伯来文也写作 *Řaʿməsés*（רַעְמְסֵס）。
 
-## 给 Pařʿoh 做砖
+## 给 Pařʿoh（帕尔俄°）做砖
 
-[[Yisraʾel|Yisřāʾél]] 的子孙在 [[Mitsrayim|Mitsřayim]] 越来越多，[[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] 不安起来。他派监工的头目管着他们，要用重担把他们压垮。百姓就做工：“*他给 [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] 造了存粮的城，[[Pitom|Pithom]] 和 Řaʿamsés*”（*出埃及记* 1:11）。
+[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的子孙在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）越来越多，[[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]（帕尔俄°）不安起来。他派监工的头目管着他们，要用重担把他们压垮。百姓就做工：“*他给 [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]（帕尔俄°）造了存粮的城，[[Pitom|Pithom]]（皮梭姆）和 Řaʿamsés*（喇亚姆塞斯）”（*出埃及记* 1:11）。
 
 存粮的城，是用来存放粮食和各样物资的。
 
-后来的一切就从这里出发。另一位 [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] 放他们走的时候，他们离开 Řaʿməsés，往 [[Sukkot|Sukkōth]] 去，步行，还带着孩子（*出埃及记* 12:37）。
+后来的一切就从这里出发。另一位 [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]（帕尔俄°）放他们走的时候，他们离开 Řaʿməsés，往 [[Sukkot|Sukkōth]]（苏克科¯思）去，步行，还带着孩子（*出埃及记* 12:37）。
 
-这个名字也指一个地区。[[Yosef-fils-de-Yaʿaqov|Yōséf]] 从前把父亲和兄弟安置“*在那地最好的地方，在 Řaʿməsés 地*”（*创世记* 47:11）。所以他们离开的，正是当初接待他们的地方。
+这个名字也指一个地区。[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）从前把父亲和兄弟安置“*在那地最好的地方，在 Řaʿməsés 地*”（*创世记* 47:11）。所以他们离开的，正是当初接待他们的地方。
 
 ## 一座重新找到的城
 
-公元前十三世纪，拉美西斯二世的都城在大河的三角洲。它叫 Pi-Ramsès，“拉美西斯的家”。人们在 Qantir 找到了它：有水道，还有能养几百匹马的马厩。人们常认为，它就是文本里的 Řaʿamsés。
+公元前十三世纪，拉美西斯二世的都城在大河的三角洲。它叫 Pi-Ramsès，“拉美西斯的家”。人们在 Qantir 找到了它：有水道，还有能养几百匹马的马厩。人们常认为，它就是文本里的 Řaʿamsés（喇亚姆塞斯）。
 
 ## 另见
 
-下令造城的人：[[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]。从前把家人安置在这地方的人：[[Yosef-fils-de-Yaʿaqov|Yōséf]]。带他们出去的人：[[Mosheh|Moshèh]]。
+下令造城的人：[[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]（帕尔俄°）。从前把家人安置在这地方的人：[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）。带他们出去的人：[[Mosheh|Moshèh]]（摩榭°）。
 
 ## 我们从哪里知道
 

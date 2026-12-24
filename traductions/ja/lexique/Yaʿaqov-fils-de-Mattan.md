@@ -1,4 +1,4 @@
-# Yaʿăqov、Mattānの息子
+# Yaʿăqov（ヤʿア˘ʿコヴ）、Mattān（マッターン）の息子
 
 ## 発音
 
@@ -8,28 +8,28 @@
 - *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yaʿăqov* / יַעֲקֹב | *Iakōb* / Ἰακώβ)。ギリシア語風に書かれたヘブライ語の名です。*創世記*では、この名はかかとに結びつけられます。最初のYaʿăqovは、兄のかかとをつかんで生まれます（*創世記* 25:26）。
+(*Yaʿăqov* / יַעֲקֹב | *Iakōb* / Ἰακώβ)（ヤʿア˘ʿコヴ）。ギリシア語風に書かれたヘブライ語の名です。*創世記*では、この名はかかとに結びつけられます。最初のYaʿăqov（ヤʿア˘ʿコヴ）は、兄のかかとをつかんで生まれます（*創世記* 25:26）。
 
-## Yōséfの二人の父
+## Yōséf（ヨーセーㇷ）の二人の父
 
-*マタイ福音書*はこう書いています。「*Yaʿăqovは、[[Miryam-mère-de-Yeshuaʿ|Miřyām]]の夫[[Yosef-epoux-de-Miryam|Yōséf]]をもうけた*」（*マタイ福音書* 1:16）。ルカのほうは、[[Yosef-epoux-de-Miryam|Yōséf]]を[[ʿEli-fils-de-Mattat|ʿÉlī]]の子と呼びます（*ルカ福音書* 3:23）。つまり二つの一覧は、同じ人に別の父を与えていて、どちらももう一方を説明していません。
+*マタイ福音書*はこう書いています。「*Yaʿăqov（ヤʿア˘ʿコヴ）は、[[Miryam-mère-de-Yeshuaʿ|Miřyām]]（ミㇽヤーㇺ）の夫[[Yosef-epoux-de-Miryam|Yōséf]]（ヨーセーㇷ）をもうけた*」（*マタイ福音書* 1:16）。ルカのほうは、[[Yosef-epoux-de-Miryam|Yōséf]]（ヨーセーㇷ）を[[ʿEli-fils-de-Mattat|ʿÉlī]]（ʿエーリ゚ー）の子と呼びます（*ルカ福音書* 3:23）。つまり二つの一覧は、同じ人に別の父を与えていて、どちらももう一方を説明していません。
 
-Yaʿăqovとその息子は、二人合わせて、ずっと昔の父と子の名を持っています。[[Yisraʾel|Yisřāʾél]]の名を受けた[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]と、兄弟たちに[[Mitsrayim|Mitsřayim]]へ売られた[[Yosef-fils-de-Yaʿaqov|Yōséf]]です。本文は、そのことについて何も言いません。
+Yaʿăqov（ヤʿア˘ʿコヴ）とその息子は、二人合わせて、ずっと昔の父と子の名を持っています。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の名を受けた[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）と、兄弟たちに[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）へ売られた[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）です。本文は、そのことについて何も言いません。
 
 ## あわせて読む
 
-息子：[[Yosef-epoux-de-Miryam|Yōséf]]。
+息子：[[Yosef-epoux-de-Miryam|Yōséf]]（ヨーセーㇷ）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov、Zavdayの息子]]
-- [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov、Ḥalfayの息子]]
-- [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov、Yéshūaʿの兄弟]]
-- [[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov、shālīaḥ Yəhūdāhの父]]
+- [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov（ヤʿア˘ʿコヴ）、Zavday（ザヴダィ）の息子]]
+- [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov（ヤʿア˘ʿコヴ）、Ḥalfay（ʿハㇽ゚ファィ）の息子]]
+- [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov（ヤʿア˘ʿコヴ）、Yéshūaʿ（イェーシューァʿ）の兄弟]]
+- [[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov（ヤʿア˘ʿコヴ）、shālīaḥ Yəhūdāh（シャーリ゚ーァʿㇵ・イェ˘フーダー）の父]]
 
 ## どうして分かるのか
 

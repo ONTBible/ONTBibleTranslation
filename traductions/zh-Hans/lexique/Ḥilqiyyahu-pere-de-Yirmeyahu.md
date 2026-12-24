@@ -1,4 +1,4 @@
-# Ḥilqiyyāhū，Yiřməyāhū 的父亲
+# Ḥilqiyyāhū（希勒季伊雅¯胡¯），Yiřməyāhū（易尔默雅¯胡¯）的父亲
 
 ## 读音
 
@@ -10,27 +10,27 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥilqiyyāhū* / חִלְקִיָּהוּ）的意思是“我的那一份是 **YHWH**”。一份，就是归到各人名下的一块地，或者一份产业。
+（*Ḥilqiyyāhū* / חִלְקִיָּהוּ）（希勒季伊雅¯胡¯）的意思是“我的那一份是 **YHWH**”。一份，就是归到各人名下的一块地，或者一份产业。
 
-## kohănīm 住的村子
+## kohănīm（科哈˘尼¯姆）住的村子
 
-*耶利米书* 这卷书，一开头就是他的名字：“*Ḥilqiyyāhū 的儿子 [[Yirmeyahu|Yiřməyāhū]] 的话，他出自住在 [[ʿAnatot|ʿĂnāthōth]] 的 **kohănīm***”（*耶利米书* 1:1）。**kohănīm** 在圣所里服务。他们的村子在 [[Binyamin|Binyāmin]] 境内。
+*耶利米书* 这卷书，一开头就是他的名字：“*Ḥilqiyyāhū（希勒季伊雅¯胡¯）的儿子 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）的话，他出自住在 [[ʿAnatot|ʿĂnāthōth]]（亚˘纳¯梭¯思）的 **kohănīm***（科哈˘尼¯姆）”（*耶利米书* 1:1）。**kohănīm**（科哈˘尼¯姆）在圣所里服务。他们的村子在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）境内。
 
-同一个时期，[[Yerushalayim|Yəřūshālayim]] 有另一个 [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]，是 **kohén gādōl**，**kohănīm** 之首。名字一样，但没有什么能说明是同一个人。文本介绍 [[Yirmeyahu|Yiřməyāhū]] 的父亲，只说他是 [[ʿAnatot|ʿĂnāthōth]] 人，没有别的头衔。
+同一个时期，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）有另一个 [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]（希勒季伊雅¯胡¯），是 **kohén gādōl**（科亥恩·加¯多¯勒），**kohănīm**（科哈˘尼¯姆）之首。名字一样，但没有什么能说明是同一个人。文本介绍 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）的父亲，只说他是 [[ʿAnatot|ʿĂnāthōth]]（亚˘纳¯梭¯思）人，没有别的头衔。
 
 ## 另见
 
-儿子：[[Yirmeyahu|Yiřməyāhū]]。
+儿子：[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū，Shallūm 的儿子]]
-- [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū，Ḥosāh 的儿子]]
-- [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū，ʾÈlyāqīm 的父亲]]
+- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū（希勒季伊雅¯胡¯），Shallūm（沙勒鲁¯姆）的儿子]]
+- [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū（希勒季伊雅¯胡¯），Ḥosāh（豁萨¯°）的儿子]]
+- [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū（希勒季伊雅¯胡¯），ʾÈlyāqīm（艾勒雅¯季¯姆）的父亲]]
 
 ## 我们从哪里知道
 

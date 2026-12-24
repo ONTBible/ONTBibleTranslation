@@ -1,4 +1,4 @@
-# Yəřīmōth、Bèlaʿの息子
+# Yəřīmōth（イェ˘リーモーㇲ゚）、Bèlaʿ（ベラ゚ʿァ）の息子
 
 ## 発音
 
@@ -8,32 +8,32 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəřīmōth* / יְרִימוֹת)。この名の意味は分かっていません。
+(*Yəřīmōth* / יְרִימוֹת)（イェ˘リーモーㇲ゚）。この名の意味は分かっていません。
 
 ## 部族で好まれた名
 
-Yəřīmōthは[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]の五人の息子の四番目です（*歴代誌上* 7:7）。五人は[[Binyamin|Binyāmin]]部族の家々の長です。
+Yəřīmōth（イェ˘リーモーㇲ゚）は[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）の五人の息子の四番目です（*歴代誌上* 7:7）。五人は[[Binyamin|Binyāmin]]（ビンヤーミン）部族の家々の長です。
 
-次の節では、[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]の兄弟[[Bekher-fils-de-Binyamin|Bèkhèř]]の息子の一人が[[Yeremot-fils-de-Bekher|Yəřémōth]]といいます。母音が一つ違うだけの、同じ名です（*歴代誌上* 7:8）。そして[[Tsiqlag|Tsīqəlag]]の[[Dawid|Dāwid]]のもとに加わる[[Binyamin|Binyāmin]]の人々の中にも、もう一人の[[Yerimot-archer-de-Binyamin|Yəřīmōth]]がいます（*歴代誌上* 12:6 (12:5)）。
+次の節では、[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）の兄弟[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）の息子の一人が[[Yeremot-fils-de-Bekher|Yəřémōth]]（イェ˘レーモーㇲ゚）といいます。母音が一つ違うだけの、同じ名です（*歴代誌上* 7:8）。そして[[Tsiqlag|Tsīqəlag]]（ツィーʿケ˘ラ゚ㇰ゙）の[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとに加わる[[Binyamin|Binyāmin]]（ビンヤーミン）の人々の中にも、もう一人の[[Yerimot-archer-de-Binyamin|Yəřīmōth]]（イェ˘リーモーㇲ゚）がいます（*歴代誌上* 12:6 (12:5)）。
 
 ## あわせて読む
 
-家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]。
+家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]、[[ʿIri|ʿĪřī]]、[[ʾAddar|ʾAddāř]]、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]、[[ʾAḥoaḥ|ʾĂḥōaḥ]]。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（ナʿア˘マーン）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（エツボーン）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（ʿウッズィー）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[ʿIri|ʿĪřī]]（ʿイーリー）、[[ʾAddar|ʾAddāř]]（アッダーㇽ）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（ゲーラーʾ）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（ア˘ヴィーシューァʿ）、[[ʾAḥoaḥ|ʾĂḥōaḥ]]（ア˘ʿホーァʿㇵ）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Yerimot-archer-de-Binyamin|Yəřīmōth、Binyāminの弓の射手]]
-- [[Yerimot-fils-de-Dawid|Yəřīmōth、Dāwidの息子]]
-- [[Yerimot-fils-de-Heman|Yəřīmōth、Hémānの息子]]
-- [[Yerimot-fils-de-Mushi|Yəřīmōth、Mūshīの息子]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth、ʿAzřīʾélの息子]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth、Ḥizqiyyāhūの時代の監督]]
+- [[Yerimot-archer-de-Binyamin|Yəřīmōth（イェ˘リーモーㇲ゚）、Binyāmin（ビンヤーミン）の弓の射手]]
+- [[Yerimot-fils-de-Dawid|Yəřīmōth（イェ˘リーモーㇲ゚）、Dāwid（ダーウィㇳ゙）の息子]]
+- [[Yerimot-fils-de-Heman|Yəřīmōth（イェ˘リーモーㇲ゚）、Hémān（ヘーマーン）の息子]]
+- [[Yerimot-fils-de-Mushi|Yəřīmōth（イェ˘リーモーㇲ゚）、Mūshī（ムーシー）の息子]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth（イェ˘リーモーㇲ゚）、ʿAzřīʾél（ʿアㇲ゙リーエーㇽ゚）の息子]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth（イェ˘リーモーㇲ゚）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 

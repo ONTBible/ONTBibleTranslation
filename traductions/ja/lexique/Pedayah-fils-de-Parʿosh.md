@@ -1,4 +1,4 @@
-# Pədāyāh、Pařʿoshの息子
+# Pədāyāh（ペ˘ダーヤー）、Pařʿosh（パㇽʿオㇱ）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *pe*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pədāyāh* / פְּדָיָה)は「Yāhは買い戻した」、代価を払って自由にした、という意味です。Yāhは**YHWH**の短い形です。
+(*Pədāyāh* / פְּדָיָה)（ペ˘ダーヤー）は「Yāhは買い戻した」、代価を払って自由にした、という意味です。Yāhは**YHWH**の短い形です。
 
 ## 動詞のない文
 
-本文は、ただこう言います。「*彼の次に、[[Parʿosh-pere-de-Pedayah|Pařʿosh]]の息子Pədāyāh*」（*ネヘミヤ記* 3:25）。どの部分を直すのかは、書いていません。次の節は、神殿のしもべたちの住む坂[[ʿOfel|ʿOfèl]]のことを、水の門まで語っています。彼の受け持ちは、そこまで続いていたのかもしれません。彼は[[Palal-fils-de-ʾUzay|Pālāl]]の次に、昔の王の家の近くで働きます。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]がTōřāhを読む日、[[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh]]という人がその左に立っています（*ネヘミヤ記* 8:4）。それが彼なのかどうかは、分かっていません。
+本文は、ただこう言います。「*彼の次に、[[Parʿosh-pere-de-Pedayah|Pařʿosh]]（パㇽʿオㇱ）の息子Pədāyāh*（ペ˘ダーヤー）」（*ネヘミヤ記* 3:25）。どの部分を直すのかは、書いていません。次の節は、神殿のしもべたちの住む坂[[ʿOfel|ʿOfèl]]（ʿオフェㇽ゚）のことを、水の門まで語っています。彼の受け持ちは、そこまで続いていたのかもしれません。彼は[[Palal-fils-de-ʾUzay|Pālāl]]（パーラ゚ーㇽ゚）の次に、昔の王の家の近くで働きます。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）がTōřāh（トーラー）を読む日、[[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh]]（ペ˘ダーヤー）という人がその左に立っています（*ネヘミヤ記* 8:4）。それが彼なのかどうかは、分かっていません。
 
 ## あわせて読む
 
-家：父[[Parʿosh-pere-de-Pedayah|Pařʿosh]]。
+家：父[[Parʿosh-pere-de-Pedayah|Pařʿosh]]（パㇽʿオㇱ）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh、倉の番人であるLéwī]]
-- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh、ʿÈzřāʾの左に立つ人]]
-- [[Pedayah-fils-de-Qolayah|Pədāyāh、Qōlāyāhの息子]]
-- [[Pedayah-pere-de-Zevudah|Pədāyāh、Zəvūdāhの父]]
-- [[Pedayah-pere-de-Zerubbavel|Pədāyāh、Zəřubbāvèlの父]]
+- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh（ペ˘ダーヤー）、倉の番人であるLéwī（レ゚ーウィー）]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh（ペ˘ダーヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Pedayah-fils-de-Qolayah|Pədāyāh（ペ˘ダーヤー）、Qōlāyāh（ʿコーラ゚ーヤー）の息子]]
+- [[Pedayah-pere-de-Zevudah|Pədāyāh（ペ˘ダーヤー）、Zəvūdāh（ゼ˘ヴゥーダー）の父]]
+- [[Pedayah-pere-de-Zerubbavel|Pədāyāh（ペ˘ダーヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の父]]
 
 ## どうして分かるのか
 

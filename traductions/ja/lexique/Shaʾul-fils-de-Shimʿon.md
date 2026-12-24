@@ -1,4 +1,4 @@
-# Shāʾūl、Shimʿōnの息子
+# Shāʾūl（シャーウーㇽ゚）、Shimʿōn（シㇺʿオーン）の息子
 
 ## 発音
 
@@ -8,36 +8,36 @@
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shāʾūl* / שָׁאוּל)。この名は「求められた」という意味です。[[Yisraʾel|Yisřāʾél]]の最初の**mèlèkh**の名でもあります。
+(*Shāʾūl* / שָׁאוּל)（シャーウーㇽ゚）。この名は「求められた」という意味です。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の最初の**mèlèkh**（メレ゚ッㇸ）の名でもあります。
 
-## Kənaʿanの女の息子
+## Kənaʿan（ケ˘ナʿアン）の女の息子
 
-Shāʾūlは、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]の六人の息子の末の子です。一覧が母のことを記しているのは、彼だけです。「[[ha-Kenaʿanit-mere-de-Shaʾul|Kənaʿănīth]]*の子Shāʾūl*」（*創世記* 46:10）。つまり母は、[[Kenaʿan|Kənaʿan]]の地の人でした。ほかの息子たちは別の母の子なのでしょうか。ふつうはそう受けとられていますが、本文は語っていません。
+Shāʾūl（シャーウーㇽ゚）は、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の六人の息子の末の子です。一覧が母のことを記しているのは、彼だけです。「[[ha-Kenaʿanit-mere-de-Shaʾul|Kənaʿănīth]]（ケ˘ナʿア˘ニーㇲ゚）*の子Shāʾūl*（シャーウーㇽ゚）」（*創世記* 46:10）。つまり母は、[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）の地の人でした。ほかの息子たちは別の母の子なのでしょうか。ふつうはそう受けとられていますが、本文は語っていません。
 
 ## 名がたどられる枝
 
-荒れ野では、彼の子孫は、兄弟たちの子孫と同じように一つの氏族をなしています（*民数記* 26:13）。*歴代誌上*は、もっと先まで進みます。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]のすべての息子の中で、子孫を記すのはShāʾūlのものです。[[Shallum-fils-de-Shaʾul|Shallum]]、それから[[Mivsam-fils-de-Shallum|Mivsām]]、それから[[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]です（*歴代誌上* 4:25）。
+荒れ野では、彼の子孫は、兄弟たちの子孫と同じように一つの氏族をなしています（*民数記* 26:13）。*歴代誌上*は、もっと先まで進みます。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）のすべての息子の中で、子孫を記すのはShāʾūl（シャーウーㇽ゚）のものです。[[Shallum-fils-de-Shaʾul|Shallum]]（シャッル゚ㇺ）、それから[[Mivsam-fils-de-Shallum|Mivsām]]（ミヴサーㇺ）、それから[[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（ミㇱマーʿァ）です（*歴代誌上* 4:25）。
 
-さらに三世代下ると、十六人の息子と六人の娘の父、[[Shimʿi-fils-de-Zakkur|Shimʿī]]という人が来ます。その兄弟たちのほうは、子が多くありません。この部族は、[[Yehudah|Yəhūdāh]]族ほど数が増えることは決してありません（*歴代誌上* 4:27）。
+さらに三世代下ると、十六人の息子と六人の娘の父、[[Shimʿi-fils-de-Zakkur|Shimʿī]]（シㇺʿイー）という人が来ます。その兄弟たちのほうは、子が多くありません。この部族は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）族ほど数が増えることは決してありません（*歴代誌上* 4:27）。
 
 ## あわせて読む
 
-両親：父[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]、母[[ha-Kenaʿanit-mere-de-Shaʾul|ha-Kənaʿănīth]]。
+両親：父[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）、母[[ha-Kenaʿanit-mere-de-Shaʾul|ha-Kənaʿănīth]]（ハ＝ケ˘ナʿア˘ニーㇲ゚）。
 
-兄弟：[[Yemuʾel|Yəmūʾél]]、[[Yamin-fils-de-Shimʿon|Yāmīn]]、[[ʾOhad]]、[[Yakhin-fils-de-Shimʿon|Yākhīn]]、[[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]。
+兄弟：[[Yemuʾel|Yəmūʾél]]（イェ˘ムーエーㇽ゚）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（ヤーミーン）、[[ʾOhad]]（オハㇳ゙）、[[Yakhin-fils-de-Shimʿon|Yākhīn]]（ヤーッヒーン）、[[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]（ゼラʿㇵ）。
 
-息子：[[Shallum-fils-de-Shaʾul|Shallum]]。
+息子：[[Shallum-fils-de-Shaʾul|Shallum]]（シャッル゚ㇺ）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shaʾul-de-Tarsos|TarsosのShāʾūl]]
-- [[Shaʾul-fils-de-Qish|Shāʾūl、Qīshの息子]]
-- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl、ʿUzziyyāhの息子]]
-- [[Shaʾul-melekh-d-ʾEdom|Shāʾūl、ʾĔdōmのmèlèkh]]
+- [[Shaʾul-de-Tarsos|Tarsos（タㇽソㇲ′）のShāʾūl（シャーウーㇽ゚）]]
+- [[Shaʾul-fils-de-Qish|Shāʾūl（シャーウーㇽ゚）、Qīsh（ʿキーㇱ）の息子]]
+- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl（シャーウーㇽ゚）、ʿUzziyyāh（ʿウッズィッヤー）の息子]]
+- [[Shaʾul-melekh-d-ʾEdom|Shāʾūl（シャーウーㇽ゚）、ʾĔdōm（エ˘ドーㇺ）のmèlèkh（メレ゚ッㇸ）]]
 
 ## どうして分かるのか
 

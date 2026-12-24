@@ -1,4 +1,4 @@
-# ʾÈlʿāsāh、Ḥèlètsの息子
+# ʾÈlʿāsāh（エㇽ゚ʿアーサー）、Ḥèlèts（ʿヘレ゚ツ）の息子
 
 ## 発音
 
@@ -9,29 +9,29 @@
 - *s*：「サ」の最初の音。母音にはさまれても、「ザ」のようには濁りません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÈlʿāsāh* / אֶלְעָשָׂה)は「**ʾÉl**は造り上げた」という意味です。**ʾÉl**は、神を単数で言う名です。
+(*ʾÈlʿāsāh* / אֶלְעָשָׂה)（エㇽ゚ʿアーサー）は「**ʾÉl**（エーㇽ゚）は造り上げた」という意味です。**ʾÉl**（エーㇽ゚）は、神を単数で言う名です。
 
 ## 四人が持つ名
 
-ʾÈlʿāsāhは[[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]]の息子で、[[Sismay]]の父です（*歴代誌上* 2:39-40）。
+ʾÈlʿāsāh（エㇽ゚ʿアーサー）は[[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]]（ʿヘレ゚ツ）の息子で、[[Sismay]]（スィㇲマィ）の父です（*歴代誌上* 2:39-40）。
 
-ほかに三人がこの名を持っています。[[ʾElʿasah-descendant-de-Shaʾul|一人]]は[[Shaʾul-fils-de-Qish|Shāʾūl]]王の子孫です。[[ʾElʿasah-fils-de-Shafan|もう一人]]は、[[Yirmeyahu|Yiřməyāhū]]の手紙を[[Bavel|Bāvèl]]へ運びます（*エレミヤ書* 29:3）。[[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|最後の一人]]は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の時代の**kohén**です。この項目の人は、[[Mitsrayim|Mitsřayim]]から来たしもべ[[Yarḥaʿ|Yařḥāʿ]]の子孫で、[[Yehudah|Yəhūdāh]]の部族に属しています。
+ほかに三人がこの名を持っています。[[ʾElʿasah-descendant-de-Shaʾul|一人]]は[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）王の子孫です。[[ʾElʿasah-fils-de-Shafan|もう一人]]は、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）の手紙を[[Bavel|Bāvèl]]（バーヴェㇽ゚）へ運びます（*エレミヤ書* 29:3）。[[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|最後の一人]]は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の時代の**kohén**（コヘーン）です。この項目の人は、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）から来たしもべ[[Yarḥaʿ|Yařḥāʿ]]（ヤㇽʿハーʿァ）の子孫で、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族に属しています。
 
 ## あわせて読む
 
-家：父[[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]]。
+家：父[[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]]（ʿヘレ゚ツ）。
 
-息子：[[Sismay]]。
+息子：[[Sismay]]（スィㇲマィ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh、Shāʾūlの子孫]]
-- [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh、Shāfānの息子]]
-- [[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|ʾÈlʿāsāh、Pashḥūřの一族のkohén]]
+- [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh（エㇽ゚ʿアーサー）、Shāʾūl（シャーウーㇽ゚）の子孫]]
+- [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh（エㇽ゚ʿアーサー）、Shāfān（シャーファーン）の息子]]
+- [[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|ʾÈlʿāsāh（エㇽ゚ʿアーサー）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
 
 ## どうして分かるのか
 

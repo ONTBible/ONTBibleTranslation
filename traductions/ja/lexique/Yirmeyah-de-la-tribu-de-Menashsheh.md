@@ -1,4 +1,4 @@
-# Yiřməyāh、Mənashshèhの部族の人
+# Yiřməyāh（イィㇽメ˘ヤー）、Mənashshèh（メ˘ナッシェ）の部族の人
 
 ## 発音
 
@@ -8,22 +8,22 @@
 - *me*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yiřməyāh* / יִרְמְיָה)。結ばれていたものをほどくように、「Yāhはゆるめる」という意味の名かもしれません。*Yāh*は**YHWH**の短い形です。
+(*Yiřməyāh* / יִרְמְיָה)（イィㇽメ˘ヤー）。結ばれていたものをほどくように、「Yāhはゆるめる」という意味の名かもしれません。*Yāh*は**YHWH**の短い形です。
 
-## nāvīʾと同じ名
+## nāvīʾ（ナーヴィーʾ）と同じ名
 
-このYiřməyāhは、*エレミヤ書*の人ではありません。**YHWH**の言葉を伝えるあの**nāvīʾ**は、Yəřūshālayimに近い[[ʿAnatot|ʿĂnāthōth]]の人です。こちらは、ずっと北、Yařdénの東に、もっと早い時代に生きています。
+このYiřməyāh（イィㇽメ˘ヤー）は、*エレミヤ書*の人ではありません。**YHWH**の言葉を伝えるあの**nāvīʾ**（ナーヴィーʾ）は、Yəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）に近い[[ʿAnatot|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）の人です。こちらは、ずっと北、Yařdén（ヤㇽデーン）の東に、もっと早い時代に生きています。
 
-[[Menashsheh|Mənashshèh]]の半部族の七人の長の五番目で、[[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]]と[[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh]]の間に挙げられています（*歴代誌上* 5:24）。
+[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）の半部族の七人の長の五番目で、[[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]]（ʿアㇲ゙リーエーㇽ゚）と[[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh]]（ホーダゥヤー）の間に挙げられています（*歴代誌上* 5:24）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh、Gādの長たちの五番目]]
-- [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh、一族の長であるkohén]]
+- [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh（イィㇽメ˘ヤー）、Gād（ガーㇳ゙）の長たちの五番目]]
+- [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh（イィㇽメ˘ヤー）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
 

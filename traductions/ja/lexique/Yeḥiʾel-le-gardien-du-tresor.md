@@ -1,4 +1,4 @@
-# Yəḥīʾél、宝物の番人
+# Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、宝物の番人
 
 ## 発音
 
@@ -8,44 +8,44 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəḥīʾél* / יְחִיאֵל)は「**ʾÉl**が生きますように」という意味です。**ʾÉl**は神の名の一つです。
+(*Yəḥīʾél* / יְחִיאֵל)（イェ˘ʿヒーエーㇽ゚）は「**ʾÉl**（エーㇽ゚）が生きますように」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## 一つの家の頭
 
-[[Dawid|Dāwid]]は年老いています。息子が建てることになる**YHWH**の家の務めのために、[[Lewi|Ləwiyyim]]を家ごとに分けます。最初の家は[[Gereshon|Géřəshōn]]の家です。Yəḥīʾélはそこで、[[Zetam|Zéthām]]と[[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]]の前に、[[Livni-fils-de-Gereshon|Laʿdān]]の子らの「*長*」とされています（*歴代誌上* 23:8）。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）は年老いています。息子が建てることになる**YHWH**の家の務めのために、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）を家ごとに分けます。最初の家は[[Gereshon|Géřəshōn]]（ゲーレ˘ショーン）の家です。Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）はそこで、[[Zetam|Zéthām]]（ゼーサ゚ーㇺ）と[[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]]（ヨーエーㇽ゚）の前に、[[Livni-fils-de-Gereshon|Laʿdān]]（ラ゚ʿァダーン）の子らの「*長*」とされています（*歴代誌上* 23:8）。
 
-もっと先では、ほとんど同じYəḥīʾélīという名が、一つの家全体の名になっています。そこでは[[Zetam|Zéthām]]と[[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]]は、彼の兄弟ではなく息子とされています（*歴代誌上* 26:21-22）。本文は両方の書き方をそのまま残しています。
+もっと先では、ほとんど同じYəḥīʾélīという名が、一つの家全体の名になっています。そこでは[[Zetam|Zéthām]]（ゼーサ゚ーㇺ）と[[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]]（ヨーエーㇽ゚）は、彼の兄弟ではなく息子とされています（*歴代誌上* 26:21-22）。本文は両方の書き方をそのまま残しています。
 
 ## 貴い石
 
-[[Dawid|Dāwid]]は民に、**YHWH**の家のために差し出すよう求めます。長たちは金、銀、青銅、鉄を持って来ます。「*石を持っていた者たち*」は、それを宝物庫に納め、Yəḥīʾélの手に渡します（*歴代誌上* 29:8）。いちばん珍しいものを受け取るのは彼です。民は喜び、[[Dawid|Dāwid]]も喜びます（*歴代誌上* 29:9）。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）は民に、**YHWH**の家のために差し出すよう求めます。長たちは金、銀、青銅、鉄を持って来ます。「*石を持っていた者たち*」は、それを宝物庫に納め、Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）の手に渡します（*歴代誌上* 29:8）。いちばん珍しいものを受け取るのは彼です。民は喜び、[[Dawid|Dāwid]]（ダーウィㇳ゙）も喜びます（*歴代誌上* 29:9）。
 
 ## 同じ位置にいる先祖
 
-[[Gereshon|Géřəshōn]]の子らの別の一覧は、違う名を挙げています。[[Livni-fils-de-Gereshon|Livnī]]、それから[[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]]です（*歴代誌上* 6:5 (6:20)）。この[[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]]は、Yəḥīʾélと同じ位置にいます。同じ人なのかもしれません。けれども名は違い、それを裏づけるものは何もありません。
+[[Gereshon|Géřəshōn]]（ゲーレ˘ショーン）の子らの別の一覧は、違う名を挙げています。[[Livni-fils-de-Gereshon|Livnī]]（リ゚ヴニー）、それから[[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]]（ヤʿハㇲ゚）です（*歴代誌上* 6:5 (6:20)）。この[[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]]（ヤʿハㇲ゚）は、Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）と同じ位置にいます。同じ人なのかもしれません。けれども名は違い、それを裏づけるものは何もありません。
 
 ## あわせて読む
 
-家：父[[Livni-fils-de-Gereshon|Laʿdān]]。Laʿdānは、[[Livni-fils-de-Gereshon|Livnī]]の別の名かもしれません。
+家：父[[Livni-fils-de-Gereshon|Laʿdān]]（ラ゚ʿァダーン）。Laʿdān（ラ゚ʿァダーン）は、[[Livni-fils-de-Gereshon|Livnī]]（リ゚ヴニー）の別の名かもしれません。
 
-兄弟：[[Zetam|Zéthām]]、[[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]]。
+兄弟：[[Zetam|Zéthām]]（ゼーサ゚ーㇺ）、[[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]]（ヨーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél、Yoʾshiyyāhūの時代の神殿の長]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél、Hémānの子孫]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél、Yəhōshāfātの息子]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél、Ḥakhmōnīの息子]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél、Dāwidの時代の竪琴の奏者]]
-- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél、Ḥāřimの一族のkohén]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél、ʿÉlāmの一族で、よその国の女性をめとった人]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél、Shəkhanyāhの父]]
-- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél、ʿOvadyāhの父]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél、Ḥizqiyyāhūの時代の監督]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代の神殿の長]]
+- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Hémān（ヘーマーン）の子孫]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Ḥakhmōnī（ʿハッㇵモーニー）の息子]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Dāwid（ダーウィㇳ゙）の時代の竪琴の奏者]]
+- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、ʿÉlām（ʿエーラ゚ーㇺ）の一族で、よその国の女性をめとった人]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Shəkhanyāh（シェ˘ッハンヤー）の父]]
+- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、ʿOvadyāh（ʿオヴァㇳ゙ヤー）の父]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Dān 支派的 Yəřoḥām
+# Dān（达¯恩）支派的 Yəřoḥām（耶啰海¯姆）
 
 ## 读音
 
@@ -9,28 +9,28 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəřoḥām* / יְרֹחָם）是一个愿望：“愿有人怜悯他”，愿有人心疼他。
+（*Yəřoḥām* / יְרֹחָם）（耶啰海¯姆）是一个愿望：“愿有人怜悯他”，愿有人心疼他。
 
-## Dān 支派首领的父亲
+## Dān（达¯恩）支派首领的父亲
 
-[[Dawid|Dāwid]] 的时代，Yəřoḥām 的儿子 [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]] 带领 [[Dan|Dān]] 支派（*历代志上* 27:22）。圣经里有七个人叫 Yəřoḥām。最有名的是 [[Shemuʾel|Shəmūʾél]] 的[[Yeroḥam-fils-d-ʾElihuʾ|祖父]]，[[Shemuʾel|Shəmūʾél]] 就是把油倒在 [[Dawid|Dāwid]] 头上的人（*撒母耳记上* 1:1）。这一位要晚一两代，在另一个支派里。
+[[Dawid|Dāwid]]（达¯威德）的时代，Yəřoḥām（耶啰海¯姆）的儿子 [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]]（亚˘扎尔埃勒）带领 [[Dan|Dān]]（达¯恩）支派（*历代志上* 27:22）。圣经里有七个人叫 Yəřoḥām（耶啰海¯姆）。最有名的是 [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）的[[Yeroḥam-fils-d-ʾElihuʾ|祖父]]，[[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）就是把油倒在 [[Dawid|Dāwid]]（达¯威德）头上的人（*撒母耳记上* 1:1）。这一位要晚一两代，在另一个支派里。
 
 ## 另见
 
-儿子：[[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]]。
+儿子：[[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]]（亚˘扎尔埃勒）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Yeroḥam-de-Gedor|Gədōř 的 Yəřoḥām]]
-- [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām，ʾĔlīhūʾ 的儿子]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām，Pəlalyāh 的儿子]]
-- [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām，Shamshəřay 的父亲]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām，Yivnəyāh 的父亲]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām，ʿĂzařyāhū 的父亲]]
+- [[Yeroḥam-de-Gedor|Gədōř（葛多¯尔）的 Yəřoḥām（耶啰海¯姆）]]
+- [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām（耶啰海¯姆），ʾĔlīhūʾ（艾˘利¯胡¯′）的儿子]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（耶啰海¯姆），Pəlalyāh（珀拉勒雅¯°）的儿子]]
+- [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām（耶啰海¯姆），Shamshəřay（沙姆舍喇伊）的父亲]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（耶啰海¯姆），Yivnəyāh（易弗讷雅¯°）的父亲]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（耶啰海¯姆），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 

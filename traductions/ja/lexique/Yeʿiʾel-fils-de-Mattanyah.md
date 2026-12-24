@@ -1,4 +1,4 @@
-# Yəʿīʾél、Mattanyāhの息子
+# Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Mattanyāh（マッタンヤー）の息子
 
 ## 発音
 
@@ -8,34 +8,34 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəʿīʾél* / יְעִיאֵל)。この名の意味は分かっていません。終わりは**ʾÉl**、神です。
+(*Yəʿīʾél* / יְעִיאֵל)（イェ˘ʿイーエーㇽ゚）。この名の意味は分かっていません。終わりは**ʾÉl**（エーㇽ゚）、神です。
 
 ## 歌い手の一族
 
-Yəʿīʾélは、[[Dawid|Dāwid]]の時代の歌い手[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]の子孫です。そして[[Yaḥaziʾel|Yaḥăzīʾél]]の曾祖父にあたります。大きな危険が迫ったある日、**YHWH**の**řūaḥ**、その息が臨んだ人です（*歴代誌下* 20:14）。
+Yəʿīʾél（イェ˘ʿイーエーㇽ゚）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代の歌い手[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の子孫です。そして[[Yaḥaziʾel|Yaḥăzīʾél]]（ヤʿハ˘ズィーエーㇽ゚）の曾祖父にあたります。大きな危険が迫ったある日、**YHWH**の**řūaḥ**（ルーァʿㇵ）、その息が臨んだ人です（*歴代誌下* 20:14）。
 
-[[Yaḥaziʾel|Yaḥăzīʾél]]は、民は戦わなくてよい、と告げます。翌日、兵士たちの前を歌い手たちが進んで行きます（*歴代誌下* 20:21）。その中にYəʿīʾélの一族の人がいたのかどうかは、書かれていません。
+[[Yaḥaziʾel|Yaḥăzīʾél]]（ヤʿハ˘ズィーエーㇽ゚）は、民は戦わなくてよい、と告げます。翌日、兵士たちの前を歌い手たちが進んで行きます（*歴代誌下* 20:21）。その中にYəʿīʾél（イェ˘ʿイーエーㇽ゚）の一族の人がいたのかどうかは、書かれていません。
 
 ## あわせて読む
 
-家：父[[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh]]。
+家：父[[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh]]（マッタンヤー）。
 
-息子：[[Benayah-fils-de-Yeʿiʾel|Bənāyāh]]。
+息子：[[Benayah-fils-de-Yeʿiʾel|Bənāyāh]]（ベ˘ナーヤー）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél、ʾĂdonīqāmの一族の人]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél、Nəvōの一族の人]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél、Řəʾūvénの部族の長の一人]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél、Yoʾshiyyāhūの時代のLəwiyyimの長]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél、ʾĔlītsāfānの子孫]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél、Ḥōthāmの息子]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél、門番で竪琴の奏者]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél、ʿUzziyyāhūの書記]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、ʾĂdonīqām（ア˘ドニーʿカーㇺ）の一族の人]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Řəʾūvén（レ˘ウーヴェーン）の部族の長の一人]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子孫]]
+- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Ḥōthām（ʿホーサ゚ーㇺ）の息子]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、門番で竪琴の奏者]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、ʿUzziyyāhū（ʿウッズィッヤーフー）の書記]]
 
 ## どうして分かるのか
 

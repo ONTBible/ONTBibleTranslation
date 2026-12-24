@@ -1,4 +1,4 @@
-# Shəfatyāh、Mahălalʾélの息子
+# Shəfatyāh（シェ˘ファㇳヤー）、Mahălalʾél（マハ˘ラ゚ㇽ゚エーㇽ゚）の息子
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *she*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəfatyāh* / שְׁפַטְיָה)は「**YHWH**は裁いた」、誰かのために正しい裁きをした、という意味です。
+(*Shəfatyāh* / שְׁפַטְיָה)（シェ˘ファㇳヤー）は「**YHWH**は裁いた」、誰かのために正しい裁きをした、という意味です。
 
-## Pèřètsの一つの枝
+## Pèřèts（ペレツ）の一つの枝
 
-Shəfatyāhは、町に再び人が住むようになったとき[[Yerushalayim|Yəřūshālayim]]に住みつく、[[ʿAtayah|ʿĂthāyāh]]の先祖です（*ネヘミヤ記* 11:4）。二人の間には四世代あります。一族は、[[Dawid|Dāwid]]の一族と同じく、[[Perets-fils-de-Yehudah|Pèřèts]]から出ています。その[[Dawid|Dāwid]]の息子にも、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]という人がいました（*サムエル記下* 3:4）。けれども、この人ではありません。ここでは、父は[[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]]です。
+Shəfatyāh（シェ˘ファㇳヤー）は、町に再び人が住むようになったとき[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住みつく、[[ʿAtayah|ʿĂthāyāh]]（ʿア˘サ゚ーヤー）の先祖です（*ネヘミヤ記* 11:4）。二人の間には四世代あります。一族は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の一族と同じく、[[Perets-fils-de-Yehudah|Pèřèts]]（ペレツ）から出ています。その[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子にも、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（シェ˘ファㇳヤー）という人がいました（*サムエル記下* 3:4）。けれども、この人ではありません。ここでは、父は[[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]]（マハ˘ラ゚ㇽ゚エーㇽ゚）です。
 
 ## あわせて読む
 
-家：父[[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]]。
+家：父[[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]]（マハ˘ラ゚ㇽ゚エーㇽ゚）。
 
-息子：[[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh]]。
+息子：[[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh]]（ア˘マㇽヤー）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh、帰還した372人の先祖]]
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh、Shəlomohのしもべたちの先祖]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh、Dāwidの息子]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh、Mattānの息子]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh、Řəʿūʾélの息子]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh（シェ˘ファㇳヤー）、帰還した372人の先祖]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh（シェ˘ファㇳヤー）、Shəlomoh（シェ˘ロ゚モ）のしもべたちの先祖]]
+- [[Shefatyah-fils-de-Dawid|Shəfatyāh（シェ˘ファㇳヤー）、Dāwid（ダーウィㇳ゙）の息子]]
+- [[Shefatyah-fils-de-Mattan|Shəfatyāh（シェ˘ファㇳヤー）、Mattān（マッターン）の息子]]
+- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh（シェ˘ファㇳヤー）、Řəʿūʾél（レ˘ʿウーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

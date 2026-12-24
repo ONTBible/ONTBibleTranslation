@@ -1,4 +1,4 @@
-# Bilgāh 家族的 Shammūaʿ
+# Bilgāh（比勒加¯°）家族的 Shammūaʿ（沙姆穆¯娅鄂）
 
 ## 读音
 
@@ -10,20 +10,20 @@
 - *a*：词尾这个小小的 *a* 是自己带出来的，因为发最后一个音之前，嘴必须先张开。不要重读它。
 - *mm*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shammūaʿ* / שַׁמּוּעַ）。里面认得出动词 *shāmaʿ*（听见）的字母。名字的确切意思并不肯定。
+（*Shammūaʿ* / שַׁמּוּעַ）（沙姆穆¯娅鄂）。里面认得出动词 *shāmaʿ*（听见）的字母。名字的确切意思并不肯定。
 
-## 轮到 Bilgāh 的时候
+## 轮到 Bilgāh（比勒加¯°）的时候
 
-**kohănīm** 的各个家族，不是同时在圣所供职。每一家有自己的班次，先后是 [[Dawid|Dāwid]] 时代抽签排定的（*历代志上* 24:5）。[[Bilgah-revenu-avec-Zerubbavel|Bilgāh]] 家抽到第十五。从 [[Bavel|Bāvèl]] 归来以后，在大 **kohén** [[Yoyaqim|Yōyāqīm]] 的时候，带领这一家的是 Shammūaʿ（*尼希米记* 12:18）。[[Dawid|Dāwid]] 有一个儿子也叫这个名字。
+**kohănīm**（科哈˘尼¯姆）的各个家族，不是同时在圣所供职。每一家有自己的班次，先后是 [[Dawid|Dāwid]]（达¯威德）时代抽签排定的（*历代志上* 24:5）。[[Bilgah-revenu-avec-Zerubbavel|Bilgāh]]（比勒加¯°）家抽到第十五。从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，在大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）的时候，带领这一家的是 Shammūaʿ（沙姆穆¯娅鄂；*尼希米记* 12:18）。[[Dawid|Dāwid]]（达¯威德）有一个儿子也叫这个名字。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Shammuaʿ-fils-de-Dawid|Shammūaʿ，Dāwid 的儿子]]
-- [[Shammuaʿ-fils-de-Zakkur|Shammūaʿ，Zakkūř 的儿子]]
+- [[Shammuaʿ-fils-de-Dawid|Shammūaʿ（沙姆穆¯娅鄂），Dāwid（达¯威德）的儿子]]
+- [[Shammuaʿ-fils-de-Zakkur|Shammūaʿ（沙姆穆¯娅鄂），Zakkūř（扎克库¯尔）的儿子]]
 
 ## 我们从哪里知道
 

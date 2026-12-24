@@ -1,4 +1,4 @@
-# Gibbəthōn
+# Gibbəthōn（吉卜伯梭¯恩）
 
 ## 读音
 
@@ -10,23 +10,23 @@
 - *n*：要发出来：先发 *o*，再用舌尖抵住上齿龈发 *n*，不要读成 ong。
 - *bb*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Gibbəthōn* / גִּבְּתוֹן）。这个名字的意思是“土丘”“高地”。
+（*Gibbəthōn* / גִּבְּתוֹן）（吉卜伯梭¯恩）。这个名字的意思是“土丘”“高地”。
 
 ## 两次被围的城
 
-Gibbəthōn 先分给了 [[Dan|Dān]] 支派（*约书亚记* 19:44），后来给了 [[Lewi-fils-de-Yaʿaqov|Léwī]] 的子孙（*约书亚记* 21:23）。但是再往后，占着它的是 [[Pelishtim|Pəlishtīm]]。
+Gibbəthōn（吉卜伯梭¯恩）先分给了 [[Dan|Dān]]（达¯恩）支派（*约书亚记* 19:44），后来给了 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）的子孙（*约书亚记* 21:23）。但是再往后，占着它的是 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆）。
 
-[[Yisraʾel|Yisřāʾél]] 的 **mèlèkh** [[Nadav-fils-de-Yarovʿam|Nādāv]] 带着全军来围城。[[Baʿshaʾ|Baʿshāʾ]] 就在城墙前面杀了他，接替他作王（*列王纪上* 15:27-28）。
+[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫） [[Nadav-fils-de-Yarovʿam|Nādāv]]（纳¯达¯弗）带着全军来围城。[[Baʿshaʾ|Baʿshāʾ]]（巴鄂沙¯′）就在城墙前面杀了他，接替他作王（*列王纪上* 15:27-28）。
 
-二十四年过去了。军队又一次在 Gibbəthōn 城外扎营。一个消息传到营里：[[Zimri-melekh-pendant-sept-jours|Zimřī]] 在 [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] 杀了 **mèlèkh**。==就在当天，在帐篷中间，士兵们立自己的统领 [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] 作 **mèlèkh**。== 他撤了围，向 [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] 进军（*列王纪上* 16:15-17）。
+二十四年过去了。军队又一次在 Gibbəthōn（吉卜伯梭¯恩）城外扎营。一个消息传到营里：[[Zimri-melekh-pendant-sept-jours|Zimřī]]（济姆哩¯）在 [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（提尔察¯°）杀了 **mèlèkh**（麦列赫）。==就在当天，在帐篷中间，士兵们立自己的统领 [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（俄姆哩¯）作 **mèlèkh**（麦列赫）。== 他撤了围，向 [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（提尔察¯°）进军（*列王纪上* 16:15-17）。
 
 文本从来没有说过这座城被攻下来。我们不知道它在哪里。有人提出是 Kibbiah，一个离雅法大约二十六公里的村子，但没有证据。
 
 ## 另见
 
-围攻它的人：[[Nadav-fils-de-Yarovʿam|Nādāv]]、[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]。占着它的人：[[Pelishtim|Pəlishtīm]]。
+围攻它的人：[[Nadav-fils-de-Yarovʿam|Nādāv]]（纳¯达¯弗）、[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（俄姆哩¯）。占着它的人：[[Pelishtim|Pəlishtīm]]（珀利什提¯姆）。
 
 ## 我们从哪里知道
 

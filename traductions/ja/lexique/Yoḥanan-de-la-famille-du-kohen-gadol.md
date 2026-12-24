@@ -1,4 +1,4 @@
-# Yōḥānān、kohén gādōlの一族の人
+# Yōḥānān（ヨーʿハーナーン）、kohén gādōl（コヘーン・ガードーㇽ゚）の一族の人
 
 ## 発音
 
@@ -7,32 +7,32 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yōḥānān* / יוֹחָנָן | *Iōannēs* / Ἰωάννης)。ヘブライ語の名を、ギリシア語ふうに書いたものです。「**YHWH**は好意を示した」という意味です。*Yō*は**YHWH**の短い形です。
+(*Yōḥānān* / יוֹחָנָן | *Iōannēs* / Ἰωάννης)（ヨーʿハーナーン）。ヘブライ語の名を、ギリシア語ふうに書いたものです。「**YHWH**は好意を示した」という意味です。*Yō*は**YHWH**の短い形です。
 
-## 向かい合う二人のYōḥānān
+## 向かい合う二人のYōḥānān（ヨーʿハーナーン）
 
-その朝、部屋にはYōḥānānが二人います。[[Yoḥanan-fils-de-Zavdai|一人]]は[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]の弟子で、[[Kefaʾ|Kéfāʾ]]とともに真ん中に立ち、問いただされています。もう一人は問いただす側に、[[Qayafa|Qayyāfāʾ]]と[[Alexandros-de-la-famille-du-kohen-gadol|Alexandros]]の間に座っています（*使徒言行録* 4:6）。
+その朝、部屋にはYōḥānān（ヨーʿハーナーン）が二人います。[[Yoḥanan-fils-de-Zavdai|一人]]は[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の弟子で、[[Kefaʾ|Kéfāʾ]]（ケーファーʾ）とともに真ん中に立ち、問いただされています。もう一人は問いただす側に、[[Qayafa|Qayyāfāʾ]]（ʿカッヤーファーʾ）と[[Alexandros-de-la-famille-du-kohen-gadol|Alexandros]]（アレ゚ㇰサンㇳ゙ロㇲ′）の間に座っています（*使徒言行録* 4:6）。
 
-裁く人々は、いやされた男がそこにいるのを見て、返す言葉が見つかりません。二人の弟子をおどし、それから放します（*使徒言行録* 4:14-21）。このYōḥānānについて分かっているのは、**kohén gādōl**の家族か、それに近い人だったということだけです。
+裁く人々は、いやされた男がそこにいるのを見て、返す言葉が見つかりません。二人の弟子をおどし、それから放します（*使徒言行録* 4:14-21）。このYōḥānān（ヨーʿハーナーン）について分かっているのは、**kohén gādōl**（コヘーン・ガードーㇽ゚）の家族か、それに近い人だったということだけです。
 
 ## 同じ名の人
 
 ほかに12人がこの名を持っています。
 
-- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān、Binyāminの弓の射手]]
-- [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān、Qāřéaḥの息子]]
-- [[Yoḥanan-fils-de-Resa|Yōḥānān、Rēsaの息子]]
-- [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān、Yōyādāʿの息子]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān、Yoʾshiyyāhūの息子]]
-- [[Yoḥanan-fils-de-Zavdai|Yōḥānān、Zavdayの息子]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān、Zəkhařyāhの息子]]
-- [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān、ha-Qātānの息子]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān、ʾÈlyōʿénayの息子]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān、ʿĂzařyāhの息子]]
-- [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān、Gādの長たちの八番目]]
-- [[Yoḥanan-père-de-Kefaʾ|Yōḥānān、Kéfāʾの父]]
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān（ヨーʿハーナーン）、Binyāmin（ビンヤーミン）の弓の射手]]
+- [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān（ヨーʿハーナーン）、Qāřéaḥ（ʿカーレーァʿㇵ）の息子]]
+- [[Yoḥanan-fils-de-Resa|Yōḥānān（ヨーʿハーナーン）、Rēsa（レーサ′）の息子]]
+- [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān（ヨーʿハーナーン）、Yōyādāʿ（ヨーヤーダーʿァ）の息子]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（ヨーʿハーナーン）、Yoʾshiyyāhū（ヨʾシッヤーフー）の息子]]
+- [[Yoḥanan-fils-de-Zavdai|Yōḥānān（ヨーʿハーナーン）、Zavday（ザヴダィ）の息子]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（ヨーʿハーナーン）、Zəkhařyāh（ゼ˘ッハㇽヤー）の息子]]
+- [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān（ヨーʿハーナーン）、ha-Qātān（ハ＝ʿカーターン）の息子]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（ヨーʿハーナーン）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（ヨーʿハーナーン）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
+- [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān（ヨーʿハーナーン）、Gād（ガーㇳ゙）の長たちの八番目]]
+- [[Yoḥanan-père-de-Kefaʾ|Yōḥānān（ヨーʿハーナーン）、Kéfāʾ（ケーファーʾ）の父]]
 
 ## どうして分かるのか
 

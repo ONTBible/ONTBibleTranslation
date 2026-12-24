@@ -1,4 +1,4 @@
-# ʾAsřīʾél、Mənashshèhの息子
+# ʾAsřīʾél（アㇲリーエーㇽ゚）、Mənashshèh（メ˘ナッシェ）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾAsřīʾél* / אַשְׂרִיאֵל)。この名の意味は分かっていません。終わりは**ʾÉl**、神です。
+(*ʾAsřīʾél* / אַשְׂרִיאֵל)（アㇲリーエーㇽ゚）。この名の意味は分かっていません。終わりは**ʾÉl**（エーㇽ゚）、神です。
 
 ## 息子か、ひ孫か
 
-ここでは、ʾAsřīʾélは[[Menashsheh-fils-de-Yosef|Mənashshèh]]の息子です。母は[[ha-ʾArammiyyah-mere-de-Makhir|ʾĂřāmの女]]で、父の側女です（*歴代誌上* 7:14）。
+ここでは、ʾAsřīʾél（アㇲリーエーㇽ゚）は[[Menashsheh-fils-de-Yosef|Mənashshèh]]（メ˘ナッシェ）の息子です。母は[[ha-ʾArammiyyah-mere-de-Makhir|ʾĂřām（ア˘ラーㇺ）の女]]で、父の側女です（*歴代誌上* 7:14）。
 
-*民数記*は、二世代下に[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]]を置いています。[[Menashsheh-fils-de-Yosef|Mənashshèh]]の息子[[Makhir-fils-de-Menashsheh|Mākhīř]]の、その息子[[Gilʿad-fils-de-Makhir|Gilʿād]]の息子です（*民数記* 26:29-31）。同じ家族を、二つの一覧が別のところに並べたのかもしれません。どちらかを選ばせるものは、何もありません。
+*民数記*は、二世代下に[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]]（アㇲリーエーㇽ゚）を置いています。[[Menashsheh-fils-de-Yosef|Mənashshèh]]（メ˘ナッシェ）の息子[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）の、その息子[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）の息子です（*民数記* 26:29-31）。同じ家族を、二つの一覧が別のところに並べたのかもしれません。どちらかを選ばせるものは、何もありません。
 
 ## あわせて読む
 
-両親：父[[Menashsheh-fils-de-Yosef|Mənashshèh]]、母[[ha-ʾArammiyyah-mere-de-Makhir|ha-ʾĂřammiyyāh]]。
+両親：父[[Menashsheh-fils-de-Yosef|Mənashshèh]]（メ˘ナッシェ）、母[[ha-ʾArammiyyah-mere-de-Makhir|ha-ʾĂřammiyyāh]]（ハ＝ア˘ラㇺミッヤー）。
 
-兄弟：[[Makhir-fils-de-Menashsheh|Mākhīř]]。
+兄弟：[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél、Gilʿādの息子]]
+- [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél（アㇲリーエーㇽ゚）、Gilʿād（ギㇽ゚ʿアーㇳ゙）の息子]]
 
 ## どうして分かるのか
 

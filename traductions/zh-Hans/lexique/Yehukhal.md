@@ -1,4 +1,4 @@
-# Yəhūkhal
+# Yəhūkhal（耶胡¯桦勒）
 
 ## 读音
 
@@ -9,23 +9,23 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəhūkhal* / יְהוּכַל）的意思很可能是“**YHWH** 能够”。*耶利米书* 38:1 写得更短：Yūkhal。
+（*Yəhūkhal* / יְהוּכַל）（耶胡¯桦勒）的意思很可能是“**YHWH** 能够”。*耶利米书* 38:1 写得更短：Yūkhal。
 
 ## 请为我们祷告
 
-**mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] 不听 [[Yirmeyahu|Yiřməyāhū]] 的话，却又用得着他。他派 Yəhūkhal 和 **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] 去请求他：“*请你为我们向我们的 **ʾĔlohīm** **YHWH** 祷告*”（*耶利米书* 37:3）。[[Mitsrayim|Mitsřayim]] 的军队正往这边来，[[Bavel|Bāvèl]] 的军队刚刚撤了围。大家盼着危险已经过去。
+**mèlèkh**（麦列赫） [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）不听 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）的话，却又用得着他。他派 Yəhūkhal（耶胡¯桦勒）和 **kohén**（科亥恩） [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（策法恩雅¯°）去请求他：“*请你为我们向我们的 **ʾĔlohīm**（艾˘罗熙¯姆） **YHWH** 祷告*”（*耶利米书* 37:3）。[[Mitsrayim|Mitsřayim]]（米茨喇易姆）的军队正往这边来，[[Bavel|Bāvèl]]（巴¯苇勒）的军队刚刚撤了围。大家盼着危险已经过去。
 
-回答叫人失望：[[Bavel|Bāvèl]] 人还要回来，烧掉这座城。
+回答叫人失望：[[Bavel|Bāvèl]]（巴¯苇勒）人还要回来，烧掉这座城。
 
 ## 处死他
 
-后来，Yəhūkhal 又听见 [[Yirmeyahu|Yiřməyāhū]] 叫全体百姓出城投降。有四个人去见 **mèlèkh**，要求把 [[Yirmeyahu|Yiřməyāhū]] 处死，他就是其中一个（*耶利米书* 38:1-4）。人交到了他们手里，他们把他吊下一口满是淤泥的水窖。
+后来，Yəhūkhal（耶胡¯桦勒）又听见 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）叫全体百姓出城投降。有四个人去见 **mèlèkh**（麦列赫），要求把 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）处死，他就是其中一个（*耶利米书* 38:1-4）。人交到了他们手里，他们把他吊下一口满是淤泥的水窖。
 
 ## 另见
 
-家人：父亲 [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh]]。
+家人：父亲 [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh]]（榭列姆雅¯°）。
 
 ## 我们从哪里知道
 

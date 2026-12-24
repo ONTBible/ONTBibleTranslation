@@ -1,4 +1,4 @@
-# Ḥattūsh、Shəmaʿyāhの息子
+# Ḥattūsh（ʿハットゥーㇱ）、Shəmaʿyāh（シェ˘マʿァヤー）の息子
 
 ## 発音
 
@@ -9,29 +9,29 @@
 - *sh*：「シャ」の最初の音です。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥattūsh* / חַטּוּשׁ)。この名の意味は分かっていません。
+(*Ḥattūsh* / חַטּוּשׁ)（ʿハットゥーㇱ）。この名の意味は分かっていません。
 
-## ʿÈzřāʾとともに出発したのか
+## ʿÈzřāʾ（ʿエㇲ゙ラーʾ）とともに出発したのか
 
-Ḥattūshは、[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]の息子の一番目で、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]の孫です（*歴代誌上* 3:22）。一家は[[Dawid|Dāwid]]の子孫です。
+Ḥattūsh（ʿハットゥーㇱ）は、[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（シェ˘マʿァヤー）の息子の一番目で、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（シェ˘ッハンヤー）の孫です（*歴代誌上* 3:22）。一家は[[Dawid|Dāwid]]（ダーウィㇳ゙）の子孫です。
 
-[[Paras|Pāřas]]の王[[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]のとき、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]は家族の長たちとともに[[Bavel|Bāvèl]]を発ちます。その一人は、こう記されています。「[[Dawid|Dāwid]]*の子らのうち、[[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*」。次に来ることばは「[[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]*の子らのうち*」です（*エズラ記* 8:2-3）。名も家も同じです。この最後のことばがまだ彼のことを言っているのなら、先祖も同じです。同じ人なのかもしれません。
+[[Paras|Pāřas]]（パーラㇲ）の王[[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]（アㇽタʿㇵシャㇲターʾ）のとき、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）は家族の長たちとともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）を発ちます。その一人は、こう記されています。「[[Dawid|Dāwid]]（ダーウィㇳ゙）*の子らのうち、[[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*（ʿハットゥーㇱ）」。次に来ることばは「[[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]（シェ˘ッハンヤー）*の子らのうち*」です（*エズラ記* 8:2-3）。名も家も同じです。この最後のことばがまだ彼のことを言っているのなら、先祖も同じです。同じ人なのかもしれません。
 
 ## あわせて読む
 
-家：父[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]。
+家：父[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（シェ˘マʿァヤー）。
 
-兄弟：[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]、[[Bariaḥ|Bāřīaḥ]]、[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]、[[Shafat-fils-de-Shemaʿyah|Shāfāt]]。
+兄弟：[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]（イィㇰ゙アーㇽ゚）、[[Bariaḥ|Bāřīaḥ]]（バーリーァʿㇵ）、[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（ネ˘ʿアㇽヤー）、[[Shafat-fils-de-Shemaʿyah|Shāfāt]]（シャーファーㇳ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh、Ḥăshavnəyāhの息子]]
-- [[Ḥattush-kohen-chef-de-famille|Ḥattūsh、一族の長であるkohén]]
-- [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh、ʿÈzřāʾとともに上る人]]
+- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh（ʿハットゥーㇱ）、Ḥăshavnəyāh（ʿハ˘シャヴネ˘ヤー）の息子]]
+- [[Ḥattush-kohen-chef-de-famille|Ḥattūsh（ʿハットゥーㇱ）、一族の長であるkohén（コヘーン）]]
+- [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh（ʿハットゥーㇱ）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）とともに上る人]]
 
 ## どうして分かるのか
 

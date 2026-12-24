@@ -1,4 +1,4 @@
-# ʾAshḥūř
+# ʾAshḥūř（アㇱʿフーㇽ）
 
 ## 発音
 
@@ -10,25 +10,25 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾAshḥūř* / אַשְׁחוּר)。意味は確かではありません。「黒い」という動詞から来ているのかもしれません。
+(*ʾAshḥūř* / אַשְׁחוּר)（アㇱʿフーㇽ）。意味は確かではありません。「黒い」という動詞から来ているのかもしれません。
 
-## Təqōaʿの父
+## Təqōaʿ（テ˘ʿコーァʿ）の父
 
-ʾAshḥūřは、[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]の最後の息子で、父の死の後に生まれたようです（*歴代誌上* 2:24）。彼は「[[Teqoaʿ|Təqōaʿ]]*の父*」と呼ばれます。[[Teqoaʿ|Təqōaʿ]]は[[Yehudah|Yəhūdāh]]の地の村です。ʾAshḥūřは、その先祖か、村を開いた人です。ずっと後に、家畜を飼う人から**YHWH**の言葉を伝える人になった[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]]が、ここから出ます（*アモス書* 1:1）。
+ʾAshḥūř（アㇱʿフーㇽ）は、[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）の最後の息子で、父の死の後に生まれたようです（*歴代誌上* 2:24）。彼は「[[Teqoaʿ|Təqōaʿ]]（テ˘ʿコーァʿ）*の父*」と呼ばれます。[[Teqoaʿ|Təqōaʿ]]（テ˘ʿコーァʿ）は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の地の村です。ʾAshḥūř（アㇱʿフーㇽ）は、その先祖か、村を開いた人です。ずっと後に、家畜を飼う人から**YHWH**の言葉を伝える人になった[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]]（ʿアーモーㇲ）が、ここから出ます（*アモス書* 1:1）。
 
-彼には二人の妻、[[Ḥelʾah|Ḥèlʾāh]]と[[Naʿarah|Naʿăřāh]]がいます（*歴代誌上* 4:5）。一覧は、その息子たちを母ごとに分けて並べています。
+彼には二人の妻、[[Ḥelʾah|Ḥèlʾāh]]（ʿヘㇽ゚アー）と[[Naʿarah|Naʿăřāh]]（ナʿア˘ラー）がいます（*歴代誌上* 4:5）。一覧は、その息子たちを母ごとに分けて並べています。
 
 ## あわせて読む
 
-両親：父[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]、母[[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh]]。
+両親：父[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）、母[[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh]]（ア˘ヴィッヤー）。
 
-兄弟：[[Ram-fils-de-Ḥetsron|Řām]]、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]、[[Kalev-fils-de-Ḥetsron|Kālév]]、[[Seguv-fils-de-Ḥetsron|Səgūv]]。
+兄弟：[[Ram-fils-de-Ḥetsron|Řām]]（ラーㇺ）、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）、[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）、[[Seguv-fils-de-Ḥetsron|Səgūv]]（セ˘グーヴ）。
 
-妻：[[Ḥelʾah|Ḥèlʾāh]]、[[Naʿarah|Naʿăřāh]]。
+妻：[[Ḥelʾah|Ḥèlʾāh]]（ʿヘㇽ゚アー）、[[Naʿarah|Naʿăřāh]]（ナʿア˘ラー）。
 
-子どもたち：[[ʾAḥuzzam|ʾĂḥuzzām]]、[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]、[[Temeni|Témənī]]、[[ʾAḥashtari|ʾĂḥashtāřī]]、[[Tseret|Tsèřèth]]、[[Yitsḥar|Yitsḥař]]、[[ʾEtnan|ʾÈthnan]]、[[Qots|Qōts]]。
+子どもたち：[[ʾAḥuzzam|ʾĂḥuzzām]]（ア˘ʿフッザーㇺ）、[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]（ʿヘーフェㇽ）、[[Temeni|Témənī]]（テーメ˘ニー）、[[ʾAḥashtari|ʾĂḥashtāřī]]（ア˘ʿハㇱターリー）、[[Tseret|Tsèřèth]]（ツェレㇲ゚）、[[Yitsḥar|Yitsḥař]]（イィツʿハㇽ）、[[ʾEtnan|ʾÈthnan]]（エㇲ゚ナン）、[[Qots|Qōts]]（ʿコーツ）。
 
 ## どうして分かるのか
 

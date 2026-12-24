@@ -1,4 +1,4 @@
-# Roufos、KurēnēのShimʿōnの息子
+# Roufos（ルーフォㇲ′）、Kurēnē（クレーネー′）のShimʿōn（シㇺʿオーン）の息子
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *s*：いつも「サ」の最初の音です。語の終わりでも聞こえますが、後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Roufos* / Ῥοῦφος)。ラテン語の名*Rufus*を、ギリシア文字で書いたものです。「赤毛の人」という意味です。
+(*Roufos* / Ῥοῦφος)（ルーフォㇲ′）。ラテン語の名*Rufus*を、ギリシア文字で書いたものです。「赤毛の人」という意味です。
 
-## RōmēのRoufosか
+## Rōmē（ローメー′）のRoufos（ルーフォㇲ′）か
 
-Roufosは、兄弟の[[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]とともに、一度だけ名が挙がります。二人の父は、兵士たちが[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]の十字架を無理に負わせた人です（*マルコ福音書* 15:21）。
+Roufos（ルーフォㇲ′）は、兄弟の[[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]（アレ゚ㇰサンㇳ゙ロㇲ′）とともに、一度だけ名が挙がります。二人の父は、兵士たちが[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の十字架を無理に負わせた人です（*マルコ福音書* 15:21）。
 
-[[Shaʾul-de-Tarsos|Shāʾūl]]が[[Rome|Rōmē]]に送る手紙にも、[[Roufos-que-Shaʾul-salue-à-Rome|Roufos]]という人が出てきます。[[Shaʾul-de-Tarsos|Shāʾūl]]は「*彼の母、そしてわたしの母*」とともに、彼にあいさつを送ります（*ローマ書* 16:13）。同じ人でしょうか。それを証明するものは何もありません。ラテン語を話す人々のあいだでは、とてもよくある名でした。
+[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）が[[Rome|Rōmē]]（ローメー′）に送る手紙にも、[[Roufos-que-Shaʾul-salue-à-Rome|Roufos]]（ルーフォㇲ′）という人が出てきます。[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）は「*彼の母、そしてわたしの母*」とともに、彼にあいさつを送ります（*ローマ書* 16:13）。同じ人でしょうか。それを証明するものは何もありません。ラテン語を話す人々のあいだでは、とてもよくある名でした。
 
 ## あわせて読む
 
-家：父[[Shimʿon-de-Kurene|Shimʿōn]]。
+家：父[[Shimʿon-de-Kurene|Shimʿōn]]（シㇺʿオーン）。
 
-兄弟：[[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]。
+兄弟：[[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]（アレ゚ㇰサンㇳ゙ロㇲ′）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Roufos-que-Shaʾul-salue-à-Rome|Roufos、ShāʾūlがRōmēであいさつを送る人]]
+- [[Roufos-que-Shaʾul-salue-à-Rome|Roufos（ルーフォㇲ′）、Shāʾūl（シャーウーㇽ゚）がRōmē（ローメー′）であいさつを送る人]]
 
 ## どうして分かるのか
 

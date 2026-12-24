@@ -1,4 +1,4 @@
-# ʾĔlīhū、Shəmaʿyāhの息子
+# ʾĔlīhū（エ˘リ゚ーフー）、Shəmaʿyāh（シェ˘マʿァヤー）の息子
 
 ## 発音
 
@@ -8,25 +8,25 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĔlīhū* / אֱלִיהוּ)は「彼はわたしの神だ」という意味です。
+(*ʾĔlīhū* / אֱלִיהוּ)（エ˘リ゚ーフー）は「彼はわたしの神だ」という意味です。
 
 ## 兄弟か、息子か
 
-節はまず、[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]の四人の息子の名を挙げます。そして付け加えます。「*その兄弟たち、力ある者、ʾĔlīhūと[[Semakhyahu|Səmakhyāhū]]*」（*歴代誌上* 26:7）。文は切りつめられていて、二通りに読めます。ʾĔlīhūは、[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]のもう一人の息子で、初めの四人の兄弟なのかもしれません。もっと遠い親族なのかもしれません。どちらにしても、彼は[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]の家の人で、聖所の門を守っています。
+節はまず、[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）の四人の息子の名を挙げます。そして付け加えます。「*その兄弟たち、力ある者、ʾĔlīhū（エ˘リ゚ーフー）と[[Semakhyahu|Səmakhyāhū]]*（セ˘マッㇵヤーフー）」（*歴代誌上* 26:7）。文は切りつめられていて、二通りに読めます。ʾĔlīhū（エ˘リ゚ーフー）は、[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）のもう一人の息子で、初めの四人の兄弟なのかもしれません。もっと遠い親族なのかもしれません。どちらにしても、彼は[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）の家の人で、聖所の門を守っています。
 
 ## あわせて読む
 
-家：父[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]。
+家：父[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）。
 
-兄弟：[[ʿOtni|ʿOthnī]]、[[Refaʾel|Řəfāʾél]]、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]、[[Semakhyahu|Səmakhyāhū]]。
+兄弟：[[ʿOtni|ʿOthnī]]（ʿオㇲ゚ニー）、[[Refaʾel|Řəfāʾél]]（レ˘ファーエーㇽ゚）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（ʿオーヴェーㇳ゙）、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]（エㇽ゚ザーヴァーㇳ゙）、[[Semakhyahu|Səmakhyāhū]]（セ˘マッㇵヤーフー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾElihu-frere-de-Dawid|ʾĔlīhū、Dāwidの兄弟]]
+- [[ʾElihu-frere-de-Dawid|ʾĔlīhū（エ˘リ゚ーフー）、Dāwid（ダーウィㇳ゙）の兄弟]]
 
 ## どうして分かるのか
 

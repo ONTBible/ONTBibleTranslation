@@ -1,4 +1,4 @@
-# Yōʾél、Zikhřīの息子
+# Yōʾél（ヨーエーㇽ゚）、Zikhřī（ズィッㇶリー）の息子
 
 ## 発音
 
@@ -6,35 +6,35 @@
 
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yōʾél* / יוֹאֵל)。ふつう「**YHWH**は神」と解されています。*Yō*は**YHWH**の短い形で、**ʾÉl**は神という意味です。
+(*Yōʾél* / יוֹאֵל)（ヨーエーㇽ゚）。ふつう「**YHWH**は神」と解されています。*Yō*は**YHWH**の短い形で、**ʾÉl**（エーㇽ゚）は神という意味です。
 
-## Binyāminの人々の責任者
+## Binyāmin（ビンヤーミン）の人々の責任者
 
-この一覧は、[[Yerushalayim|Yəřūshālayim]]に住む[[Binyamin|Binyāmin]]の人を928人と数えます。そして、こう言い添えます。「[[Zikhri-pere-de-Yoʾel|Zikhřī]]*の息子Yōʾélが、彼らの責任者であった*」（*ネヘミヤ記* 11:9）。ヘブライ語の*pāqīd*は、ある務めを任された人のことです。いっしょに名の挙がる[[Yehudah-second-sur-la-ville|Yəhūdāh]]は、町全体で二番目の地位にあります。二人が日々何をしていたのか、本文は語っていません。
+この一覧は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む[[Binyamin|Binyāmin]]（ビンヤーミン）の人を928人と数えます。そして、こう言い添えます。「[[Zikhri-pere-de-Yoʾel|Zikhřī]]（ズィッㇶリー）*の息子Yōʾél（ヨーエーㇽ゚）が、彼らの責任者であった*」（*ネヘミヤ記* 11:9）。ヘブライ語の*pāqīd*は、ある務めを任された人のことです。いっしょに名の挙がる[[Yehudah-second-sur-la-ville|Yəhūdāh]]（イェ˘フーダー）は、町全体で二番目の地位にあります。二人が日々何をしていたのか、本文は語っていません。
 
 ## あわせて読む
 
-家：父[[Zikhri-pere-de-Yoʾel|Zikhřī]]。
+家：父[[Zikhri-pere-de-Yoʾel|Zikhřī]]（ズィッㇶリー）。
 
 ## 同じ名の人
 
 ほかに13人がこの名を持っています。
 
-- [[Yoʾel-de-la-famille-de-Nevo|Yōʾél、Nəvōの一族の人]]
-- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél、Gādの部族の長の一人]]
-- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél、Shimʿōnの部族の長の一人]]
-- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél、Géřəshōmの子らの長]]
-- [[Yoʾel-fils-de-Pedayahu|Yōʾél、Pədāyāhūの息子]]
-- [[Yoʾel|Yōʾél、Pəthūʾélの息子]]
-- [[Yoʾel-fils-de-Shemuʾel|Yōʾél、Shəmūʾélの息子]]
-- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél、Yizřaḥyāhの息子]]
-- [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél、ʿĂzařyāhūの息子]]
-- [[Yoʾel-frere-de-Natan|Yōʾél、Nāthānの兄弟]]
-- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél、Zéthāmとともに宝物を守る人]]
-- [[Yoʾel-pere-de-Shemaʿ|Yōʾél、Shèmaʿの父]]
-- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél、Shəmaʿyāhの父]]
+- [[Yoʾel-de-la-famille-de-Nevo|Yōʾél（ヨーエーㇽ゚）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél（ヨーエーㇽ゚）、Gād（ガーㇳ゙）の部族の長の一人]]
+- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél（ヨーエーㇽ゚）、Shimʿōn（シㇺʿオーン）の部族の長の一人]]
+- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél（ヨーエーㇽ゚）、Géřəshōm（ゲーレ˘ショーㇺ）の子らの長]]
+- [[Yoʾel-fils-de-Pedayahu|Yōʾél（ヨーエーㇽ゚）、Pədāyāhū（ペ˘ダーヤーフー）の息子]]
+- [[Yoʾel|Yōʾél（ヨーエーㇽ゚）、Pəthūʾél（ペ˘ス゚ーエーㇽ゚）の息子]]
+- [[Yoʾel-fils-de-Shemuʾel|Yōʾél（ヨーエーㇽ゚）、Shəmūʾél（シェ˘ムーエーㇽ゚）の息子]]
+- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél（ヨーエーㇽ゚）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél（ヨーエーㇽ゚）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の息子]]
+- [[Yoʾel-frere-de-Natan|Yōʾél（ヨーエーㇽ゚）、Nāthān（ナーサ゚ーン）の兄弟]]
+- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél（ヨーエーㇽ゚）、Zéthām（ゼーサ゚ーㇺ）とともに宝物を守る人]]
+- [[Yoʾel-pere-de-Shemaʿ|Yōʾél（ヨーエーㇽ゚）、Shèmaʿ（シェマʿァ）の父]]
+- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél（ヨーエーㇽ゚）、Shəmaʿyāh（シェ˘マʿァヤー）の父]]
 
 ## どうして分かるのか
 

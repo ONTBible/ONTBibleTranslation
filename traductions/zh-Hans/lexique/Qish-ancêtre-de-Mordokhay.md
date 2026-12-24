@@ -1,4 +1,4 @@
-# Qīsh，Mořdŏkhay 的祖先
+# Qīsh（季¯什），Mořdŏkhay（摩尔多˘桦伊）的祖先
 
 ## 读音
 
@@ -7,27 +7,27 @@
 - *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Qīsh* / קִישׁ）。我们不知道这个名字是什么意思。
+（*Qīsh* / קִישׁ）（季¯什）。我们不知道这个名字是什么意思。
 
 ## 被带走的是谁？
 
-[[Mordekhai|Mořdŏkhay]] 的身世往上写了三位先人，Qīsh 是最早的一位（*以斯帖记* 2:5）。下一节接着说：“*他从 [[Yerushalayim|Yəřūshālayim]] 被流放*”，在 **mèlèkh** [[Yehoyakhin|Yəkhonyāh]] 的时代（*以斯帖记* 2:6）。这句话说的可以是 Qīsh。也可以是 [[Mordekhai|Mořdŏkhay]]，那他这时就非常老了。
+[[Mordekhai|Mořdŏkhay]]（摩尔多˘桦伊）的身世往上写了三位先人，Qīsh（季¯什）是最早的一位（*以斯帖记* 2:5）。下一节接着说：“*他从 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）被流放*”，在 **mèlèkh**（麦列赫） [[Yehoyakhin|Yəkhonyāh]]（耶霍恩雅¯°）的时代（*以斯帖记* 2:6）。这句话说的可以是 Qīsh（季¯什）。也可以是 [[Mordekhai|Mořdŏkhay]]（摩尔多˘桦伊），那他这时就非常老了。
 
-[[Yisraʾel|Yisřāʾél]] 的第一位 **mèlèkh** [[Shaʾul-fils-de-Qish|Shāʾūl]]，也是 [[Binyamin|Binyāmin]] 支派的人，他的父亲叫 [[Qish|Qīsh]]。我们这位 Qīsh 也许就是那个人，是作为远祖提到的。文本没有说。
+[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的第一位 **mèlèkh**（麦列赫） [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒），也是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派的人，他的父亲叫 [[Qish|Qīsh]]（季¯什）。我们这位 Qīsh（季¯什）也许就是那个人，是作为远祖提到的。文本没有说。
 
 ## 另见
 
-儿子：[[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]]。
+儿子：[[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]]（席姆依¯）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Qish-fils-de-Maḥli|Qīsh，Maḥlī 的儿子]]
-- [[Qish-fils-de-ʿAvdi|Qīsh，ʿAvdī 的儿子]]
-- [[Qish|Qīsh，Shāʾūl 的父亲]]
+- [[Qish-fils-de-Maḥli|Qīsh（季¯什），Maḥlī（玛合利¯）的儿子]]
+- [[Qish-fils-de-ʿAvdi|Qīsh（季¯什），ʿAvdī（亚弗迪¯）的儿子]]
+- [[Qish|Qīsh（季¯什），Shāʾūl（沙¯乌¯勒）的父亲]]
 
 ## 我们从哪里知道
 

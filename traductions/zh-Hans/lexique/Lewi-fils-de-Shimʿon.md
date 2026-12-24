@@ -1,4 +1,4 @@
-# Léwī，Shimʿōn 的儿子
+# Léwī（莱威¯），Shimʿōn（席姆俄¯恩）的儿子
 
 ## 读音
 
@@ -6,28 +6,28 @@
 
 - *w*：像拼音的 *w*（“我”），嘴唇收圆。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Léwī* / לֵוִי | *Leui* / Λευΐ）。希伯来名字，用希腊字母写出来。它让人想到动词“连在一起”。[[Leʾah|Léʾāh]] 给儿子起这个名字的时候，就是这样解释的（*创世记* 29:34）。
+（*Léwī* / לֵוִי | *Leui* / Λευΐ）（莱威¯）。希伯来名字，用希腊字母写出来。它让人想到动词“连在一起”。[[Leʾah|Léʾāh]]（莱阿¯°）给儿子起这个名字的时候，就是这样解释的（*创世记* 29:34）。
 
 ## 四个兄弟变成了父与子
 
-在 *创世记* 里，[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]、Léwī、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] 和 [[Yosef-fils-de-Yaʿaqov|Yōséf]] 是 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] 的四个儿子，也就是四兄弟。在这里，同样的名字一个接一个，却是从父亲到儿子：[[Yosef-fils-de-Ionan|Yōséf]]、[[Yehudah-fils-de-Yosef|Yəhūdāh]]、[[Shimʿon-fils-de-Yehudah|Shimʿōn]]，然后是 Léwī（*路加福音* 3:29-30）。
+在 *创世记* 里，[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）、Léwī（莱威¯）、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）和 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）是 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）的四个儿子，也就是四兄弟。在这里，同样的名字一个接一个，却是从父亲到儿子：[[Yosef-fils-de-Ionan|Yōséf]]（约¯塞夫）、[[Yehudah-fils-de-Yosef|Yəhūdāh]]（耶胡¯达¯°）、[[Shimʿon-fils-de-Yehudah|Shimʿōn]]（席姆俄¯恩），然后是 Léwī（莱威¯；*路加福音* 3:29-30）。
 
-可见 [[Dawid|Dāwid]] 家族的这一支，把各支派祖先的名字一个接一个又用了一遍。Léwī 是四个里的最后一个，他给儿子起名叫 [[Mattat-pere-de-Ioreim|Mattāth]]。
+可见 [[Dawid|Dāwid]]（达¯威德）家族的这一支，把各支派祖先的名字一个接一个又用了一遍。Léwī（莱威¯）是四个里的最后一个，他给儿子起名叫 [[Mattat-pere-de-Ioreim|Mattāth]]（玛特塔¯思）。
 
 ## 另见
 
-家人：父亲 [[Shimʿon-fils-de-Yehudah|Shimʿōn]]。
+家人：父亲 [[Shimʿon-fils-de-Yehudah|Shimʿōn]]（席姆俄¯恩）。
 
-儿子：[[Mattat-pere-de-Ioreim|Mattāth]]。
+儿子：[[Mattat-pere-de-Ioreim|Mattāth]]（玛特塔¯思）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Lewi-fils-de-Malki|Léwī，Malkī 的儿子]]
-- [[Lewi-fils-de-Yaʿaqov|Léwī，Yaʿăqov 的儿子]]
+- [[Lewi-fils-de-Malki|Léwī（莱威¯），Malkī（玛勒基¯）的儿子]]
+- [[Lewi-fils-de-Yaʿaqov|Léwī（莱威¯），Yaʿăqov（雅亚˘廓弗）的儿子]]
 
 ## 我们从哪里知道
 

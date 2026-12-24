@@ -1,4 +1,4 @@
-# ʿÉtām 的 Yizřəʿèʾl
+# ʿÉtām（蔼塔¯姆）的 Yizřəʿèʾl（易兹叻爱′勒）
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *ʾ*：写出来，但在这里不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yizřəʿèʾl* / יִזְרְעֶאל）。这个名字的意思是“**ʾÉl** 撒种”。**ʾÉl** 是上帝的名字，单数形式。
+（*Yizřəʿèʾl* / יִזְרְעֶאל）（易兹叻爱′勒）。这个名字的意思是“**ʾÉl**（埃勒）撒种”。**ʾÉl**（埃勒）是上帝的名字，单数形式。
 
 ## 一个名字，城也叫，两个人也叫
 
-有两座城也叫 [[Yizreʿeʾl|Yizřəʿèʾl]]。一座在北边。另一座在 [[Yehudah|Yəhūdāh]] 的山地（*约书亚记* 15:56），这个人就属于 [[Yehudah|Yəhūdāh]] 支派。
+有两座城也叫 [[Yizreʿeʾl|Yizřəʿèʾl]]（易兹叻爱′勒）。一座在北边。另一座在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的山地（*约书亚记* 15:56），这个人就属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派。
 
-有三个兄弟和 [[ʿEtam|ʿÉtām]] 城有关，他是第一个（*历代志上* 4:3）。另一个叫这个名字的，是 **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]] 的[[Yizreʿeʾl-fils-de-Hosheaʿ|一个儿子]]。那个孩子的名字，是 **YHWH** 亲自选的（*何西阿书* 1:4）。这里呢，没有人解释为什么选它。
+有三个兄弟和 [[ʿEtam|ʿÉtām]]（蔼塔¯姆）城有关，他是第一个（*历代志上* 4:3）。另一个叫这个名字的，是 **nāvīʾ**（纳¯维¯′） [[Hosheaʿ|Hōshéaʿ]]（荷¯谢娅鄂）的[[Yizreʿeʾl-fils-de-Hosheaʿ|一个儿子]]。那个孩子的名字，是 **YHWH** 亲自选的（*何西阿书* 1:4）。这里呢，没有人解释为什么选它。
 
 ## 另见
 
-家人：父亲 [[Ḥur-de-Yehudah|Ḥūř]]。
+家人：父亲 [[Ḥur-de-Yehudah|Ḥūř]]（户¯尔）。
 
-兄弟姐妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]、[[Shoval-fils-de-Ḥur|Shōvāl]]、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]、[[Ḥaref|Ḥāřéf]]、[[Yishmaʾ|Yishmāʾ]]、[[Yidbash|Yidbāsh]]、[[ha-Tslelponi|ha-Tslèlpōnī]]、[[Penuʾel-pere-de-Gedor|Pənūʾél]] 和 [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]。
+兄弟姐妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（乌¯哩¯）、[[Shoval-fils-de-Ḥur|Shōvāl]]（硕¯瓦¯勒）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（萨勒玛¯′）、[[Ḥaref|Ḥāřéf]]（海¯嘞夫）、[[Yishmaʾ|Yishmāʾ]]（易什玛¯′）、[[Yidbash|Yidbāsh]]（易德巴¯什）、[[ha-Tslelponi|ha-Tslèlpōnī]]（哈-茨列勒波¯尼¯）、[[Penuʾel-pere-de-Gedor|Pənūʾél]]（珀努¯埃勒）和 [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（蔼择尔）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl，Hōshéaʿ 的儿子]]
+- [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl（易兹叻爱′勒），Hōshéaʿ（荷¯谢娅鄂）的儿子]]
 
 ## 我们从哪里知道
 

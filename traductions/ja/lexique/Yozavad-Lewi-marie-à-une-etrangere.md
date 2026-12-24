@@ -1,4 +1,4 @@
-# Yōzāvād、よその国の女性をめとったLéwī
+# Yōzāvād（ヨーザーヴァーㇳ゙）、よその国の女性をめとったLéwī（レ゚ーウィー）
 
 ## 発音
 
@@ -7,30 +7,30 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *d*：語の終わりでも聞こえます。「ド」のように母音をつけず、*d*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yōzāvād* / יוֹזָבָד)は「**YHWH**は与えた」という意味です。この名は動詞*zāvad*（贈り物をする）から来ています。
+(*Yōzāvād* / יוֹזָבָד)（ヨーザーヴァーㇳ゙）は「**YHWH**は与えた」という意味です。この名は動詞*zāvad*（贈り物をする）から来ています。
 
-## Ləwiyyimの先頭
+## Ləwiyyim（レ゚˘ウィッイィㇺ）の先頭
 
-Yōzāvādは、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の調べで、よその国の女性をめとっていると分かった[[Lewi|Léwī]]の六人の一番目です（*エズラ記* 10:23）。
+Yōzāvād（ヨーザーヴァーㇳ゙）は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の調べで、よその国の女性をめとっていると分かった[[Lewi|Léwī]]（レ゚ーウィー）の六人の一番目です（*エズラ記* 10:23）。
 
-その何か月か前、[[Lewi|Léwī]]の[[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]]という人が、[[Bavel|Bāvèl]]から運ばれた金を量るのに立ち会っていました（*エズラ記* 8:33）。また後には、[[Yozavad-qui-explique-la-torah|Yōzāvād]]という人が、[[Mosheh|Moshèh]]の教えを民に説き明かします（*ネヘミヤ記* 8:7）。もしどれも同じ人なら、彼は調べの後も地位を保ったことになります。けれども、これはありふれた名です。
+その何か月か前、[[Lewi|Léwī]]（レ゚ーウィー）の[[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]]（ヨーザーヴァーㇳ゙）という人が、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から運ばれた金を量るのに立ち会っていました（*エズラ記* 8:33）。また後には、[[Yozavad-qui-explique-la-torah|Yōzāvād]]（ヨーザーヴァーㇳ゙）という人が、[[Mosheh|Moshèh]]（モシェ）の教えを民に説き明かします（*ネヘミヤ記* 8:7）。もしどれも同じ人なら、彼は調べの後も地位を保ったことになります。けれども、これはありふれた名です。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Yozavad-de-Gederah|GədéřāhのYōzāvād]]
-- [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād、外の仕事を受け持つ人]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād、Yoʾshiyyāhūの時代のLəwiyyimの長]]
-- [[Yozavad-fils-de-Shimʿat|Yōzāvād、Shimʿāthの息子]]
-- [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād、Yéshūaʿの息子]]
-- [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād、Pashḥūřの一族のkohén]]
-- [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād、Mənashshèhの一族でこの名の一人目]]
-- [[Yozavad-qui-explique-la-torah|Yōzāvād、tōřāhを説き明かす人]]
-- [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād、Mənashshèhの一族でこの名の二人目]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād、Ḥizqiyyāhūの時代の監督]]
+- [[Yozavad-de-Gederah|Gədéřāh（ゲ˘デーラー）のYōzāvād（ヨーザーヴァーㇳ゙）]]
+- [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād（ヨーザーヴァーㇳ゙）、外の仕事を受け持つ人]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
+- [[Yozavad-fils-de-Shimʿat|Yōzāvād（ヨーザーヴァーㇳ゙）、Shimʿāth（シㇺʿアーㇲ゚）の息子]]
+- [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād（ヨーザーヴァーㇳ゙）、Yéshūaʿ（イェーシューァʿ）の息子]]
+- [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād（ヨーザーヴァーㇳ゙）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
+- [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād（ヨーザーヴァーㇳ゙）、Mənashshèh（メ˘ナッシェ）の一族でこの名の一人目]]
+- [[Yozavad-qui-explique-la-torah|Yōzāvād（ヨーザーヴァーㇳ゙）、tōřāh（トーラー）を説き明かす人]]
+- [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād（ヨーザーヴァーㇳ゙）、Mənashshèh（メ˘ナッシェ）の一族でこの名の二人目]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 

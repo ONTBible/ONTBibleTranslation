@@ -1,4 +1,4 @@
-# Yədaʿyāh 家族的 ʿUzzī
+# Yədaʿyāh（耶达鄂雅¯°）家族的 ʿUzzī（伍兹济¯）
 
 ## 读音
 
@@ -8,26 +8,26 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *zz*：在这个字母上停留片刻；z 是浊音，像英语 zoo 的 z。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿUzzī* / עֻזִּי）与 *ʿoz*（力量）有关。
+（*ʿUzzī* / עֻזִּי）（伍兹济¯）与 *ʿoz*（力量）有关。
 
 ## 近千人的一个家族
 
-[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]] 家有很多 **kohănīm**，就是在圣所供职的人。从 [[Bavel|Bāvèl]] 回来的有 973 个（*以斯拉记* 2:36）。过了一代，大 **kohén** [[Yoyaqim|Yōyāqīm]] 的时候，ʿUzzī 作他们的首领（*尼希米记* 12:19）。
+[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]（耶达鄂雅¯°）家有很多 **kohănīm**（科哈˘尼¯姆），就是在圣所供职的人。从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的有 973 个（*以斯拉记* 2:36）。过了一代，大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）的时候，ʿUzzī（伍兹济¯）作他们的首领（*尼希米记* 12:19）。
 
-这份名单上有两个家族都叫 Yədaʿyāh。ʿUzzī 的是第一个。[[Yedaʿyah-dernier-des-vingt-deux-chefs|第二个]]的首领是 [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]]，写在两节之后（*尼希米记* 12:21）。
+这份名单上有两个家族都叫 Yədaʿyāh（耶达鄂雅¯°）。ʿUzzī（伍兹济¯）的是第一个。[[Yedaʿyah-dernier-des-vingt-deux-chefs|第二个]]的首领是 [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]]（讷撒恩埃勒），写在两节之后（*尼希米记* 12:21）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʿUzzi-fils-de-Buqqi|ʿUzzī，Buqqī 的儿子]]
-- [[ʿUzzi-fils-de-Belaʿ|ʿUzzī，Bèlaʿ 的儿子]]
-- [[ʿUzzi-fils-de-Bani|ʿUzzī，Bānī 的儿子]]
-- [[ʿUzzi-fils-de-Mikhri|ʿUzzī，Mikhřī 的儿子]]
-- [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī，Tōlāʿ 的儿子]]
-- [[ʿUzzi-present-à-la-fête-du-mur|ʿUzzī，出席城墙庆典的人]]
+- [[ʿUzzi-fils-de-Buqqi|ʿUzzī（伍兹济¯），Buqqī（布刻季¯）的儿子]]
+- [[ʿUzzi-fils-de-Belaʿ|ʿUzzī（伍兹济¯），Bèlaʿ（别拉鄂）的儿子]]
+- [[ʿUzzi-fils-de-Bani|ʿUzzī（伍兹济¯），Bānī（巴¯尼¯）的儿子]]
+- [[ʿUzzi-fils-de-Mikhri|ʿUzzī（伍兹济¯），Mikhřī（米赫哩¯）的儿子]]
+- [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī（伍兹济¯），Tōlāʿ（托¯拉¯鄂）的儿子]]
+- [[ʿUzzi-present-à-la-fête-du-mur|ʿUzzī（伍兹济¯），出席城墙庆典的人]]
 
 ## 我们从哪里知道
 

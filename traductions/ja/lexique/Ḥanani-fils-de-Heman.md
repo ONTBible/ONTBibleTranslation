@@ -1,4 +1,4 @@
-# Ḥănānī、Hémānの息子
+# Ḥănānī（ʿハ˘ナーニー）、Hémān（ヘーマーン）の息子
 
 ## 発音
 
@@ -6,28 +6,28 @@
 
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥănānī* / חֲנָנִי)は、*ḥānan*、好意をもって誰かのほうへ身をかがめる、から来ています。
+(*Ḥănānī* / חֲנָנִי)（ʿハ˘ナーニー）は、*ḥānan*（ʿハーナン）、好意をもって誰かのほうへ身をかがめる、から来ています。
 
 ## 二人の兄弟、ほとんど同じ名
 
-[[Heman-le-chanteur|Hémān]]の息子の一覧で、Ḥănānīは[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]の次にいます。二人の名は同じ動詞から来ています。兄弟の名のほうは、そのうえに、誰が身をかがめるのかを言います。Yāh、つまり**YHWH**です（*歴代誌上* 25:4）。くじを引いても、二人はほとんど隣どうしのままです。歌の組で、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]は十六番目、Ḥănānīは十八番目に当たります（*歴代誌上* 25:25）。間に入るのは、また別の兄弟です。
+[[Heman-le-chanteur|Hémān]]（ヘーマーン）の息子の一覧で、Ḥănānī（ʿハ˘ナーニー）は[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（ʿハ˘ナンヤー）の次にいます。二人の名は同じ動詞から来ています。兄弟の名のほうは、そのうえに、誰が身をかがめるのかを言います。Yāh、つまり**YHWH**です（*歴代誌上* 25:4）。くじを引いても、二人はほとんど隣どうしのままです。歌の組で、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（ʿハ˘ナンヤー）は十六番目、Ḥănānī（ʿハ˘ナーニー）は十八番目に当たります（*歴代誌上* 25:25）。間に入るのは、また別の兄弟です。
 
 ## あわせて読む
 
-家：父[[Heman-le-chanteur|Hémān]]。
+家：父[[Heman-le-chanteur|Hémān]]（ヘーマーン）。
 
-兄弟：[[Buqqiyyahu|Buqqiyyāhū]]、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]、[[Yerimot-fils-de-Heman|Yəřīmōth]]、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]、[[ʾEliʾatah|ʾĔlīʾāthāh]]、[[Giddalti|Giddaltī]]、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]、[[Yoshbeqashah|Yoshbəqāshāh]]、[[Malloti|Mallōthī]]、[[Hotir|Hōthīř]]、ほか。
+兄弟：[[Buqqiyyahu|Buqqiyyāhū]]（ブッʿキッヤーフー）、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]（マッタンヤーフー）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]（シェ˘ヴゥーエーㇽ゚）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（エ˘リ゚ーアーサ゚ー）、[[Giddalti|Giddaltī]]（ギッダㇽ゚ティー）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（ロマㇺティー・ʿエゼㇽ）、[[Yoshbeqashah|Yoshbəqāshāh]]（ヨㇱベ˘ʿカーシャー）、[[Malloti|Mallōthī]]（マッロ゚ース゚ィー）、[[Hotir|Hōthīř]]（ホース゚ィーㇽ）、ほか。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī、Nəḥèmyāhの兄弟]]
-- [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī、ʾImméřの一族のkohén]]
-- [[Ḥanani|Ḥănānī、先見者]]
-- [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī、城壁の祝いの奏者]]
+- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī（ʿハ˘ナーニー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の兄弟]]
+- [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī（ʿハ˘ナーニー）、ʾImméř（イㇺメーㇽ）の一族のkohén（コヘーン）]]
+- [[Ḥanani|Ḥănānī（ʿハ˘ナーニー）、先見者]]
+- [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī（ʿハ˘ナーニー）、城壁の祝いの奏者]]
 
 ## どうして分かるのか
 

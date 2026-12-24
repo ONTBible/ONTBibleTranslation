@@ -1,4 +1,4 @@
-# Ḥănanyāh，kohén gādōl
+# Ḥănanyāh（海˘纳恩雅¯°），kohén gādōl（科亥恩·加¯多¯勒）
 
 ## 读音
 
@@ -8,35 +8,35 @@
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας）。希腊文本照希腊文的写法来写这个希伯来名字。它的意思是“Yāh 施了恩惠”。*Yāh* 是 **YHWH** 的一种简短形式。
+（*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας）（海˘纳恩雅¯°）。希腊文本照希腊文的写法来写这个希伯来名字。它的意思是“Yāh 施了恩惠”。*Yāh* 是 **YHWH** 的一种简短形式。
 
 ## “打他的嘴”
 
-Ḥănanyāh 是 **kohén gādōl**，在圣殿供职的人里为首的。[[Shaʾul-de-Tarsos|Shāʾūl]] 刚开始在议会面前说话，Ḥănanyāh 就吩咐人打他的嘴。[[Shaʾul-de-Tarsos|Shāʾūl]] 回答说，**ʾĔlohīm** 也要打他，还叫他“*刷白了的墙*”（*使徒行传* 23:3）。有人责怪他辱骂 **kohén gādōl**。他说，他不知道那就是。
+Ḥănanyāh（海˘纳恩雅¯°）是 **kohén gādōl**（科亥恩·加¯多¯勒），在圣殿供职的人里为首的。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）刚开始在议会面前说话，Ḥănanyāh（海˘纳恩雅¯°）就吩咐人打他的嘴。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）回答说，**ʾĔlohīm**（艾˘罗熙¯姆）也要打他，还叫他“*刷白了的墙*”（*使徒行传* 23:3）。有人责怪他辱骂 **kohén gādōl**（科亥恩·加¯多¯勒）。他说，他不知道那就是。
 
-五天以后，Ḥănanyāh 带着几个长老和一个律师 [[Tertullos]]，下到 [[Kaisareia-au-bord-de-la-mer|Kaisareia]]。他来向总督控告 [[Shaʾul-de-Tarsos|Shāʾūl]]（*使徒行传* 24:1）。
+五天以后，Ḥănanyāh（海˘纳恩雅¯°）带着几个长老和一个律师 [[Tertullos]]（泰˘洱推勒罗斯），下到 [[Kaisareia-au-bord-de-la-mer|Kaisareia]]（卡怡萨唻˘怡娅）。他来向总督控告 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒；*使徒行传* 24:1）。
 
 ## 同名的人
 
 另有十五个人也叫这个名字。
 
-- [[Ḥananyah-de-Dammaseq|Dammèsèq 的 Ḥănanyāh]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Bévay 家族的 Ḥănanyāh]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Yiřməyāh 家族的 Ḥănanyāh]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh，Nəḥèmyāh 时期的百姓首领]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh，Dāniyyéʾl 的同伴]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh，Hémān 的儿子]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh，Shèlèmyāh 的儿子]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh，Shāshāq 的儿子]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh，Zəřubbāvèl 的儿子]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh，ʿAzzūř 的儿子]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh，Yiřʾiyyāyh 的祖父]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh，庆典上的吹号人]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh，做香料的人]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh，堡垒的 sař]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh，Shappīřāʾ 的 ʾīsh]]
+- [[Ḥananyah-de-Dammaseq|Dammèsèq（达姆麦赛刻）的 Ḥănanyāh（海˘纳恩雅¯°）]]
+- [[Ḥananyah-de-la-famille-de-Bevay|Bévay（贝瓦伊）家族的 Ḥănanyāh（海˘纳恩雅¯°）]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|Yiřməyāh（易尔默雅¯°）家族的 Ḥănanyāh（海˘纳恩雅¯°）]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh（海˘纳恩雅¯°），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh（海˘纳恩雅¯°），Dāniyyéʾl（达¯尼伊叶′勒）的同伴]]
+- [[Ḥananyah-fils-de-Heman|Ḥănanyāh（海˘纳恩雅¯°），Hémān（亥玛¯恩）的儿子]]
+- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh（海˘纳恩雅¯°），Shèlèmyāh（榭列姆雅¯°）的儿子]]
+- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh（海˘纳恩雅¯°），Shāshāq（沙¯沙¯刻）的儿子]]
+- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh（海˘纳恩雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的儿子]]
+- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh（海˘纳恩雅¯°），ʿAzzūř（亚兹祖¯尔）的儿子]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh（海˘纳恩雅¯°），Yiřʾiyyāyh（易尔以伊雅¯伊°）的祖父]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh（海˘纳恩雅¯°），庆典上的吹号人]]
+- [[Ḥananyah-le-parfumeur|Ḥănanyāh（海˘纳恩雅¯°），做香料的人]]
+- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh（海˘纳恩雅¯°），堡垒的 sař（萨尔）]]
+- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh（海˘纳恩雅¯°），Shappīřāʾ（沙普皮¯喇¯′）的 ʾīsh（以¯什）]]
 
 ## 我们从哪里知道
 

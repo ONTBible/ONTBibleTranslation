@@ -1,4 +1,4 @@
-# Qəmūʾél、Nāḥōřの息子
+# Qəmūʾél（ʿケ˘ムーエーㇽ゚）、Nāḥōř（ナーʿホーㇽ）の息子
 
 ## 発音
 
@@ -9,30 +9,30 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Qəmūʾél* / קְמוּאֵל)。この名の意味は分かっていません。
+(*Qəmūʾél* / קְמוּאֵל)（ʿケ˘ムーエーㇽ゚）。この名の意味は分かっていません。
 
 ## 八人の三番目
 
-[[Milkah|Milkāh]]は[[Naḥor-fils-de-Teraḥ|Nāḥōř]]に八人の息子を産みます。そのうち六人については、一覧は子の名を一つも挙げていません。Qəmūʾélは二つの例外の一つで、「[[ʾAram-fils-de-Qemuʾel|ʾĂřām]]*の父*」とあります（*創世記* 22:21）。もう一人は、[[Rivqah|Řivqāh]]の父[[Betuʾel|Bəthūʾél]]です。
+[[Milkah|Milkāh]]（ミㇽ゚カー）は[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）に八人の息子を産みます。そのうち六人については、一覧は子の名を一つも挙げていません。Qəmūʾél（ʿケ˘ムーエーㇽ゚）は二つの例外の一つで、「[[ʾAram-fils-de-Qemuʾel|ʾĂřām]]（ア˘ラーㇺ）*の父*」とあります（*創世記* 22:21）。もう一人は、[[Rivqah|Řivqāh]]（リヴʿカー）の父[[Betuʾel|Bəthūʾél]]（ベ˘ス゚ーエーㇽ゚）です。
 
-聖書は彼について、それ以上語っていません。同じ名を持つ人がほかに二人います。一人は[[ʾEfrayim|ʾÈfřayim]]の部族の人、もう一人は[[Lewi|Léwī]]の部族の人です。
+聖書は彼について、それ以上語っていません。同じ名を持つ人がほかに二人います。一人は[[ʾEfrayim|ʾÈfřayim]]（エㇷライィㇺ）の部族の人、もう一人は[[Lewi|Léwī]]（レ゚ーウィー）の部族の人です。
 
 ## あわせて読む
 
-両親：父[[Naḥor-fils-de-Teraḥ|Nāḥōř]]、母[[Milkah|Milkāh]]。
+両親：父[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）、母[[Milkah|Milkāh]]（ミㇽ゚カー）。
 
-兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]、[[Buz-fils-de-Naḥor|Būz]]、[[Kesed|Kèsèd]]、[[Ḥazo|Ḥăzō]]、[[Pildash|Pildāsh]]、[[Yidlaf|Yidlāf]]、[[Betuʾel|Bəthūʾél]]、[[Tevaḥ|Tèvaḥ]]、[[Gaḥam]]、[[Taḥash-fils-de-Naḥor|Taḥash]]、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]。
+兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（ʿウーツ）、[[Buz-fils-de-Naḥor|Būz]]（ブーㇲ゙）、[[Kesed|Kèsèd]]（ケセㇳ゙）、[[Ḥazo|Ḥăzō]]（ʿハ˘ゾー）、[[Pildash|Pildāsh]]（ピㇽ゚ダーㇱ）、[[Yidlaf|Yidlāf]]（イィㇳ゙ラ゚ーㇷ）、[[Betuʾel|Bəthūʾél]]（ベ˘ス゚ーエーㇽ゚）、[[Tevaḥ|Tèvaḥ]]（テヴァʿㇵ）、[[Gaḥam]]（ガʿハㇺ）、[[Taḥash-fils-de-Naḥor|Taḥash]]（タʿハㇱ）、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（マʿア˘ッハー）。
 
-息子：[[ʾAram-fils-de-Qemuʾel|ʾĂřām]]。
+息子：[[ʾAram-fils-de-Qemuʾel|ʾĂřām]]（ア˘ラーㇺ）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél、Léwīの部族の人]]
-- [[Qemuʾel-fils-de-Shiftan|Qəmūʾél、Shiftānの息子]]
+- [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél（ʿケ˘ムーエーㇽ゚）、Léwī（レ゚ーウィー）の部族の人]]
+- [[Qemuʾel-fils-de-Shiftan|Qəmūʾél（ʿケ˘ムーエーㇽ゚）、Shiftān（シㇷターン）の息子]]
 
 ## どうして分かるのか
 

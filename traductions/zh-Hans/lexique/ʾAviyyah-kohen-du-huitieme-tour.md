@@ -1,4 +1,4 @@
-# ʾĂviyyāh，第八班的 kohén
+# ʾĂviyyāh（阿˘维伊雅¯°），第八班的 kohén（科亥恩）
 
 ## 读音
 
@@ -9,26 +9,26 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂviyyāh* / אֲבִיָּה）的意思是“Yāh 是我的父亲”。Yāh 是 **YHWH** 的简短形式。
+（*ʾĂviyyāh* / אֲבִיָּה）（阿˘维伊雅¯°）的意思是“Yāh 是我的父亲”。Yāh 是 **YHWH** 的简短形式。
 
 ## 一千年以后
 
-在 [[Dawid|Dāwid]] 的时代，ʾĂviyyāh 抽签得到 **kohănīm** 的第八个班次（*历代志上* 24:10）。看上去，他不过是二十四个名字里的一个。
+在 [[Dawid|Dāwid]]（达¯威德）的时代，ʾĂviyyāh（阿˘维伊雅¯°）抽签得到 **kohănīm**（科哈˘尼¯姆）的第八个班次（*历代志上* 24:10）。看上去，他不过是二十四个名字里的一个。
 
-大约一千年后，在希律的时代，这些班次还在。*路加福音* 1:5 这样介绍一位名叫 [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] 的 **kohén**：他属于“*ʾĂviyyāh 的班次*”。他将成为 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] 的父亲，就是把人浸在 [[Yarden|Yařdén]] 里的那一位。正是轮到他那一班供职的时候，他走进 **YHWH** 的殿里烧香（*路加福音* 1:8-9）。
+大约一千年后，在希律的时代，这些班次还在。*路加福音* 1:5 这样介绍一位名叫 [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（泽桦尔雅¯°）的 **kohén**（科亥恩）：他属于“*ʾĂviyyāh（阿˘维伊雅¯°）的班次*”。他将成为 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的父亲，就是把人浸在 [[Yarden|Yařdén]]（雅尔代恩）里的那一位。正是轮到他那一班供职的时候，他走进 **YHWH** 的殿里烧香（*路加福音* 1:8-9）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh，Ḥètsřōn 的妻子]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh，Bèkhèř 的儿子]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh，Shəmūʾél 的儿子]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh，Yāřovʿām 的儿子]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh，Řəḥavʿām 的儿子]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh，从 Bāvèl 回来的 kohén]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh（阿˘维伊雅¯°），Ḥètsřōn（鹤茨啰¯恩）的妻子]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh（阿˘维伊雅¯°），Bèkhèř（别淮尔）的儿子]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh（阿˘维伊雅¯°），Shəmūʾél（舍穆¯埃勒）的儿子]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh（阿˘维伊雅¯°），Yāřovʿām（雅¯啰弗亚¯姆）的儿子]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh（阿˘维伊雅¯°），Řəḥavʿām（叻海弗亚¯姆）的儿子]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh（阿˘维伊雅¯°），从 Bāvèl（巴¯苇勒）回来的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

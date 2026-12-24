@@ -1,4 +1,4 @@
-# Yiřməyāhū，Ḥăvatstsinyāh 的儿子
+# Yiřməyāhū（易尔默雅¯胡¯），Ḥăvatstsinyāh（海˘瓦茨齐恩雅¯°）的儿子
 
 ## 读音
 
@@ -9,30 +9,30 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yiřməyāhū* / יִרְמְיָהוּ）的意思也许是“Yāhū 解开”。*Yāhū* 是 **YHWH** 的简短形式。
+（*Yiřməyāhū* / יִרְמְיָהוּ）（易尔默雅¯胡¯）的意思也许是“Yāhū 解开”。*Yāhū* 是 **YHWH** 的简短形式。
 
-## 与那位 nāvīʾ 同名
+## 与那位 nāvīʾ（纳¯维¯′）同名
 
-讲述这一幕的是 **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]]，他去找“*Ḥăvatstsinyāh 的孙子、Yiřməyāhū 的儿子 Yaʾăzanyāh*”（*耶利米书* 35:3）。这第二个 Yiřməyāhū 和他没有任何关系。他属于 Řékhāvīm 宗族，这些人住帐篷，不喝酒。
+讲述这一幕的是 **nāvīʾ**（纳¯维¯′） [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯），他去找“*Ḥăvatstsinyāh（海˘瓦茨齐恩雅¯°）的孙子、Yiřməyāhū（易尔默雅¯胡¯）的儿子 Yaʾăzanyāh*（雅阿˘扎恩雅¯°）”（*耶利米书* 35:3）。这第二个 Yiřməyāhū（易尔默雅¯胡¯）和他没有任何关系。他属于 Řékhāvīm（嘞桦¯维¯姆）宗族，这些人住帐篷，不喝酒。
 
-被请进 **YHWH** 的殿的，是他的儿子 [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]]。关于他自己，文本只留下了名字。
+被请进 **YHWH** 的殿的，是他的儿子 [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]]（雅阿˘扎恩雅¯°）。关于他自己，文本只留下了名字。
 
 ## 另见
 
-家人：父亲 [[Ḥavatstsinyah|Ḥăvatstsinyāh]]。
+家人：父亲 [[Ḥavatstsinyah|Ḥăvatstsinyāh]]（海˘瓦茨齐恩雅¯°）。
 
-儿子：[[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]]。
+儿子：[[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]]（雅阿˘扎恩雅¯°）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Yirmeyahu-de-Livnah|Livnāh 的 Yiřməyāhū]]
-- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū，Binyāmin 的弓箭手]]
-- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū，Gād 的第十位首领]]
-- [[Yirmeyahu|Yiřməyāhū，Ḥilqiyyāhū 的儿子]]
+- [[Yirmeyahu-de-Livnah|Livnāh（利弗纳¯°）的 Yiřməyāhū（易尔默雅¯胡¯）]]
+- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū（易尔默雅¯胡¯），Binyāmin（比恩雅¯米恩）的弓箭手]]
+- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū（易尔默雅¯胡¯），Gād（加¯德）的第十位首领]]
+- [[Yirmeyahu|Yiřməyāhū（易尔默雅¯胡¯），Ḥilqiyyāhū（希勒季伊雅¯胡¯）的儿子]]
 
 ## 我们从哪里知道
 

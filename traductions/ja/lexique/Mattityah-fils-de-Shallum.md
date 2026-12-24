@@ -1,4 +1,4 @@
-# Mattithyāh、Shallūmの息子
+# Mattithyāh（マッティㇲ゚ヤー）、Shallūm（シャッル゚ーㇺ）の息子
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *h*：語の終わりでは聞こえません。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mattithyāh* / מַתִּתְיָה)は「Yāhの贈り物」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Mattithyāh* / מַתִּתְיָה)（マッティㇲ゚ヤー）は「Yāhの贈り物」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 平たい菓子を焼く人
 
-父の[[Shallum-fils-de-Qoreʾ|Shallūm]]は、[[Yerushalayim|Yəřūshālayim]]の門番の長です。Mattithyāhは長子ですが、彼の仕事は門にはありません。彼に任されるのは、「*鉄板で焼く平たい菓子の仕事*」です（*歴代誌上* 9:31）。つまり聖所のそばには、粉と油の匂いのする、暖かい場所があるのです。
+父の[[Shallum-fils-de-Qoreʾ|Shallūm]]（シャッル゚ーㇺ）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の門番の長です。Mattithyāh（マッティㇲ゚ヤー）は長子ですが、彼の仕事は門にはありません。彼に任されるのは、「*鉄板で焼く平たい菓子の仕事*」です（*歴代誌上* 9:31）。つまり聖所のそばには、粉と油の匂いのする、暖かい場所があるのです。
 
-この節は、彼について*ʾĕmūnāh*という語を使います。固いもの、寄りかかることのできるもののことです。彼がこの務めを与えられたのは、あてにできる人だったからです。
+この節は、彼について*ʾĕmūnāh*（エ˘ムーナー）という語を使います。固いもの、寄りかかることのできるもののことです。彼がこの務めを与えられたのは、あてにできる人だったからです。
 
 ## あわせて読む
 
-家：父[[Shallum-fils-de-Qoreʾ|Shallūm]]。
+家：父[[Shallum-fils-de-Qoreʾ|Shallūm]]（シャッル゚ーㇺ）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh、Nəvōの一族の人]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh、くじで選ばれた人]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh、ʿÈzřāʾの右に立つ人]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh、Shimʿīの息子]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh、ʿĀmōsの息子]]
+- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh（マッティㇲ゚ヤー）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Mattityah-choisi-par-le-sort|Mattithyāh（マッティㇲ゚ヤー）、くじで選ばれた人]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh（マッティㇲ゚ヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の右に立つ人]]
+- [[Mattityah-fils-de-Shimʿi|Mattithyāh（マッティㇲ゚ヤー）、Shimʿī（シㇺʿイー）の息子]]
+- [[Mattityah-fils-de-ʿAmos|Mattithyāh（マッティㇲ゚ヤー）、ʿĀmōs（ʿアーモーㇲ）の息子]]
 
 ## どうして分かるのか
 

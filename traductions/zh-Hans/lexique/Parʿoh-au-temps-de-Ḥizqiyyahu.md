@@ -1,4 +1,4 @@
-# Pařʿoh，Ḥizqiyyāhū 时代的
+# Pařʿoh（帕尔俄°），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时代的
 
 ## 读音
 
@@ -8,32 +8,32 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Pařʿoh* / פַּרְעֹה）。这个词是一个称号，[[Mitsrayim|Mitsřayim]] 众王的称号。这一位王自己叫什么，文本没有说。
+（*Pařʿoh* / פַּרְעֹה）（帕尔俄°）。这个词是一个称号，[[Mitsrayim|Mitsřayim]]（米茨喇易姆）众王的称号。这一位王自己叫什么，文本没有说。
 
 ## 折断的芦苇
 
-[[Yerushalayim|Yəřūshālayim]] 受到 [[ʾAssur|ʾAshshūř]] 的威胁。在城墙前面，[[Ravshaqeh|Řavshāqéh]] 嘲笑那些指望 [[Mitsrayim|Mitsřayim]] 来救的人。他说，那个国家是一根折断的芦苇。谁靠在上面，它就刺进谁的手，把手扎穿。“[[Mitsrayim|Mitsřayim]] *的 **mèlèkh** Pařʿoh，对所有信靠他的人，就是这样*”（*列王纪下* 18:21）。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）受到 [[ʾAssur|ʾAshshūř]]（阿什舒¯尔）的威胁。在城墙前面，[[Ravshaqeh|Řavshāqéh]]（喇弗沙¯楷°）嘲笑那些指望 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）来救的人。他说，那个国家是一根折断的芦苇。谁靠在上面，它就刺进谁的手，把手扎穿。“[[Mitsrayim|Mitsřayim]]（米茨喇易姆）*的 **mèlèkh**（麦列赫） Pařʿoh（帕尔俄°），对所有信靠他的人，就是这样*”（*列王纪下* 18:21）。
 
 ## 不能遮身的影子
 
-说这话的是敌人，但 **YHWH** 也这样说。[[Yehudah|Yəhūdāh]] 有些人没有求问他，就下到 [[Mitsrayim|Mitsřayim]] 去。他们寻求 Pařʿoh 的保护，想躲在他的影子里。“*Pařʿoh 的保护要成为你们的羞耻*”（*以赛亚书* 30:3）。
+说这话的是敌人，但 **YHWH** 也这样说。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）有些人没有求问他，就下到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）去。他们寻求 Pařʿoh（帕尔俄°）的保护，想躲在他的影子里。“*Pařʿoh（帕尔俄°）的保护要成为你们的羞耻*”（*以赛亚书* 30:3）。
 
-另一段话嘲笑他的谋士：“[[Tsoʿan]] *的 **sāřīm** 不过是愚人*”（*以赛亚书* 19:11）。**sāřīm** 是担任官职的人，[[Tsoʿan]] 是 [[Mitsrayim|Mitsřayim]] 的一座城。他们怎么敢在 Pařʿoh 面前说自己是智者的子孙呢？这段话没有写明年代。它说的可能是另一位王。
+另一段话嘲笑他的谋士：“[[Tsoʿan]]（措亚恩）*的 **sāřīm**（萨¯哩¯姆）不过是愚人*”（*以赛亚书* 19:11）。**sāřīm**（萨¯哩¯姆）是担任官职的人，[[Tsoʿan]]（措亚恩）是 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的一座城。他们怎么敢在 Pařʿoh（帕尔俄°）面前说自己是智者的子孙呢？这段话没有写明年代。它说的可能是另一位王。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Parʿoh-de-la-sortie-de-Mitsrayim|离开 Mitsřayim 时的 Pařʿoh]]
-- [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh，ʾAvřām 时代的]]
-- [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh，Shəlomoh 时代的]]
-- [[Parʿoh-au-temps-de-Yosef|Pařʿoh，Yōséf 时代的]]
-- [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh，酒杯故事里的那一位]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh，Bithyāh 的父亲]]
-- [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh，把男孩扔进河里的那一位]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh，Tsidqiyyāhū 时代的 Ḥofřaʿ]]
+- [[Parʿoh-de-la-sortie-de-Mitsrayim|离开 Mitsřayim（米茨喇易姆）时的 Pařʿoh（帕尔俄°）]]
+- [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh（帕尔俄°），ʾAvřām（阿弗喇¯姆）时代的]]
+- [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh（帕尔俄°），Shəlomoh（舍罗摩°）时代的]]
+- [[Parʿoh-au-temps-de-Yosef|Pařʿoh（帕尔俄°），Yōséf（约¯塞夫）时代的]]
+- [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh（帕尔俄°），酒杯故事里的那一位]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh（帕尔俄°），Bithyāh（比思雅¯°）的父亲]]
+- [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh（帕尔俄°），把男孩扔进河里的那一位]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（帕尔俄°），Tsidqiyyāhū（齐德季伊雅¯胡¯）时代的 Ḥofřaʿ（豁夫喇鄂）]]
 
 ## 我们从哪里知道
 

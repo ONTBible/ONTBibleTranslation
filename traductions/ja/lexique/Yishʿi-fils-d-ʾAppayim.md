@@ -1,4 +1,4 @@
-# Yishʿī、ʾAppāyimの息子
+# Yishʿī（イィㇱʿイー）、ʾAppāyim（アッパーイィㇺ）の息子
 
 ## 発音
 
@@ -7,29 +7,29 @@
 - *sh*：「シャ」の最初の音です。
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yishʿī* / יִשְׁעִי)。助けを語る名です。*yāshaʿ*、救う、危険から誰かを引き出す、という動詞から来ています。
+(*Yishʿī* / יִשְׁעִי)（イィㇱʿイー）。助けを語る名です。*yāshaʿ*、救う、危険から誰かを引き出す、という動詞から来ています。
 
 ## 一代に、息子が一人
 
-節は足早に進みます。「[[ʾAppayim|ʾAppāyim]]*の息子たち、Yishʿī。Yishʿīの息子たち、[[Sheshan|Shéshān]]*」（*歴代誌上* 2:31）。本文は「息子たち」と書きながら、一人しか挙げていません。
+節は足早に進みます。「[[ʾAppayim|ʾAppāyim]]（アッパーイィㇺ）*の息子たち、Yishʿī（イィㇱʿイー）。Yishʿī（イィㇱʿイー）の息子たち、[[Sheshan|Shéshān]]*（シェーシャーン）」（*歴代誌上* 2:31）。本文は「息子たち」と書きながら、一人しか挙げていません。
 
-Yishʿīは、[[ʾAppayim|ʾAppāyim]]の息子で、[[Sheshan|Shéshān]]の父です。*歴代誌上*には、この名の人がほかに三人います。[[Yehudah|Yəhūdāh]]と[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]に一人ずつ、[[Menashsheh|Mənashshèh]]に一人です。自分の物語を持つ人は、一人もいません。
+Yishʿī（イィㇱʿイー）は、[[ʾAppayim|ʾAppāyim]]（アッパーイィㇺ）の息子で、[[Sheshan|Shéshān]]（シェーシャーン）の父です。*歴代誌上*には、この名の人がほかに三人います。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）と[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）に一人ずつ、[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）に一人です。自分の物語を持つ人は、一人もいません。
 
 ## あわせて読む
 
-家：父[[ʾAppayim|ʾAppāyim]]。
+家：父[[ʾAppayim|ʾAppāyim]]（アッパーイィㇺ）。
 
-息子：[[Sheshan|Shéshān]]。
+息子：[[Sheshan|Shéshān]]（シェーシャーン）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Yishʿi-de-la-tribu-de-Menashsheh|Yishʿī、Mənashshèhの部族の人]]
-- [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī、Shimʿōnの部族の人]]
-- [[Yishʿi-pere-de-Zoḥet|Yishʿī、Zōḥéthの父]]
+- [[Yishʿi-de-la-tribu-de-Menashsheh|Yishʿī（イィㇱʿイー）、Mənashshèh（メ˘ナッシェ）の部族の人]]
+- [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī（イィㇱʿイー）、Shimʿōn（シㇺʿオーン）の部族の人]]
+- [[Yishʿi-pere-de-Zoḥet|Yishʿī（イィㇱʿイー）、Zōḥéth（ゾーʿヘーㇲ゚）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Zāvād、Nəvōの一族の人
+# Zāvād（ザーヴァーㇳ゙）、Nəvō（ネ˘ヴォー）の一族の人
 
 ## 発音
 
@@ -7,23 +7,23 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *d*：語の終わりでも聞こえます。「ド」のように母音をつけず、*d*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zāvād* / זָבָד)は「彼は与えた」、または「贈り物」という意味です。
+(*Zāvād* / זָבָד)（ザーヴァーㇳ゙）は「彼は与えた」、または「贈り物」という意味です。
 
-## Mattithyāh、それからZāvād
+## Mattithyāh（マッティㇲ゚ヤー）、それからZāvād（ザーヴァーㇳ゙）
 
-[[Nevo|Nəvō]]の男たちの中に、贈り物を語る二つの名が続けて出てきます。「Yāhの贈り物」という意味の[[Mattityah-de-la-famille-de-Nevo|Mattithyāh]]、それからZāvādです（*エズラ記* 10:43）。Zāvādは、ほかの民から妻をめとった[[Nevo|Nəvō]]の男七人の三番目です。この一覧のほかの二人のZāvādは、もっと人数の多い一族、[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]と[[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]の出です。こちらは、[[Bavel|Bāvèl]]からの最初の帰還のとき52人だった小さな集団の出です（*エズラ記* 2:29）。
+[[Nevo|Nəvō]]（ネ˘ヴォー）の男たちの中に、贈り物を語る二つの名が続けて出てきます。「Yāhの贈り物」という意味の[[Mattityah-de-la-famille-de-Nevo|Mattithyāh]]（マッティㇲ゚ヤー）、それからZāvād（ザーヴァーㇳ゙）です（*エズラ記* 10:43）。Zāvād（ザーヴァーㇳ゙）は、ほかの民から妻をめとった[[Nevo|Nəvō]]（ネ˘ヴォー）の男七人の三番目です。この一覧のほかの二人のZāvād（ザーヴァーㇳ゙）は、もっと人数の多い一族、[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（ザットゥーʾ）と[[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]（ʿハーシュㇺ）の出です。こちらは、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの最初の帰還のとき52人だった小さな集団の出です（*エズラ記* 2:29）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Zavad-de-la-famille-de-Zattuʾ|Zāvād、Zattūʾの一族の人]]
-- [[Zavad-de-la-famille-de-Ḥashum|Zāvād、Ḥāshumの一族の人]]
-- [[Zavad-fils-d-ʾAḥlay|Zāvād、ʾAḥlāyの息子]]
-- [[Zavad-fils-de-Natan|Zāvād、Nāthānの息子]]
-- [[Zavad-fils-de-Taḥat|Zāvād、Taḥathの息子]]
+- [[Zavad-de-la-famille-de-Zattuʾ|Zāvād（ザーヴァーㇳ゙）、Zattūʾ（ザットゥーʾ）の一族の人]]
+- [[Zavad-de-la-famille-de-Ḥashum|Zāvād（ザーヴァーㇳ゙）、Ḥāshum（ʿハーシュㇺ）の一族の人]]
+- [[Zavad-fils-d-ʾAḥlay|Zāvād（ザーヴァーㇳ゙）、ʾAḥlāy（アʿㇵラ゚ーィ）の息子]]
+- [[Zavad-fils-de-Natan|Zāvād（ザーヴァーㇳ゙）、Nāthān（ナーサ゚ーン）の息子]]
+- [[Zavad-fils-de-Taḥat|Zāvād（ザーヴァーㇳ゙）、Taḥath（タʿハㇲ゚）の息子]]
 
 ## どうして分かるのか
 

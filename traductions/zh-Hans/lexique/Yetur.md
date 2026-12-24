@@ -1,4 +1,4 @@
-# Yətūř
+# Yətūř（耶图¯尔）
 
 ## 读音
 
@@ -8,21 +8,21 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yətūř* / יְטוּר）。我们不知道这个名字是什么意思。
+（*Yətūř* / יְטוּר）（耶图¯尔）。我们不知道这个名字是什么意思。
 
-## 在 Gilʿād 以东战败
+## 在 Gilʿād（吉勒亚¯德）以东战败
 
-Yətūř 是 [[Yishmaʿeʾl|Yishmāʿéʾl]] 的第十个儿子（*创世记* 25:15）。他的名字后来成了一群人的名字。
+Yətūř（耶图¯尔）是 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）的第十个儿子（*创世记* 25:15）。他的名字后来成了一群人的名字。
 
-这群人打输了一场仗。[[Yisraʾel|Yisřāʾél]] 住在 [[Yarden|Yařdén]] 以东的支派，就是 [[Reʾuven|Řəʾūvén]]、[[Gad-fils-de-Yaʿaqov|Gād]] 和 [[Menashsheh|Mənashshèh]] 的半个支派，去攻打 [[Hagri|Hagřīʾīm]]、Yətūř、[[Nafish|Nāfīsh]] 和 [[Nodav|Nōdāv]]（*历代志上* 5:19）。他们带走五万只骆驼和许多俘虏，然后住进了战败者的土地。
+这群人打输了一场仗。[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）住在 [[Yarden|Yařdén]]（雅尔代恩）以东的支派，就是 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）、[[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）和 [[Menashsheh|Mənashshèh]]（默纳什榭°）的半个支派，去攻打 [[Hagri|Hagřīʾīm]]（哈格哩¯以¯姆）、Yətūř（耶图¯尔）、[[Nafish|Nāfīsh]]（纳¯菲¯什）和 [[Nodav|Nōdāv]]（诺¯达¯弗；*历代志上* 5:19）。他们带走五万只骆驼和许多俘虏，然后住进了战败者的土地。
 
 ## 另见
 
-家人：父亲 [[Yishmaʿeʾl|Yishmāʿéʾl]]。
+家人：父亲 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）。
 
-兄弟姐妹：[[Nevayot|Nəvāyōth]]、[[Qedar|Qédāř]]、[[ʾAdbeʾel|ʾAdbəʾél]]、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]、[[Ḥadad|Ḥădad]]、[[Temaʾ|Témāʾ]]、[[Nafish|Nāfīsh]]、[[Qedmah|Qédmāh]] 和 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]。
+兄弟姐妹：[[Nevayot|Nəvāyōth]]（讷瓦¯约¯思）、[[Qedar|Qédāř]]（楷达¯尔）、[[ʾAdbeʾel|ʾAdbəʾél]]（阿德伯埃勒）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（米弗萨¯姆）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（米什玛¯鄂）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（杜¯玛¯°）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（玛斯萨¯′）、[[Ḥadad|Ḥădad]]（海˘达德）、[[Temaʾ|Témāʾ]]（泰玛¯′）、[[Nafish|Nāfīsh]]（纳¯菲¯什）、[[Qedmah|Qédmāh]]（楷德玛¯°）和 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（玛海˘拉思）。
 
 ## 我们从哪里知道
 

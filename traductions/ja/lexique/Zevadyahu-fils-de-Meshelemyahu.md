@@ -1,4 +1,4 @@
-# Zəvadyāhū、Məshèlèmyāhūの息子
+# Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子
 
 ## 発音
 
@@ -9,26 +9,26 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zəvadyāhū* / זְבַדְיָהוּ)は「Yāhūは贈り物をした」という意味です。*Yāhū*は**YHWH**の短い形です。
+(*Zəvadyāhū* / זְבַדְיָהוּ)（ゼ˘ヴァㇳ゙ヤーフー）は「Yāhūは贈り物をした」という意味です。*Yāhū*は**YHWH**の短い形です。
 
 ## 門を守る
 
-聖所の門番は、夜、すぐそばで眠ります。鍵は彼が持っています。毎朝、彼が開けます（*歴代誌上* 9:27）。これが[[Qoraḥ|Qořaḥ]]の一族の仕事で、Zəvadyāhūはその一族に生まれました。[[Meshelemyahu|Məshèlèmyāhū]]の七人の息子の三番目です（*歴代誌上* 26:2）。その家が守るのは東側、太陽が昇るほうです。
+聖所の門番は、夜、すぐそばで眠ります。鍵は彼が持っています。毎朝、彼が開けます（*歴代誌上* 9:27）。これが[[Qoraḥ|Qořaḥ]]（ʿコラʿㇵ）の一族の仕事で、Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）はその一族に生まれました。[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）の七人の息子の三番目です（*歴代誌上* 26:2）。その家が守るのは東側、太陽が昇るほうです。
 
 ## あわせて読む
 
-家：父[[Meshelemyahu|Məshèlèmyāhū]]。
+家：父[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）。
 
-兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]、[[Yatniʾel|Yathnīʾél]]、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]、[[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]。
+兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）、[[Yatniʾel|Yathnīʾél]]（ヤㇲ゚ニーエーㇽ゚）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（イェ˘ホーʿハーナーン）、[[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]（エㇽ゚イェ˘ホーʿエーナィ）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|Zəvadyāhū、Yəhōshāfātに遣わされたLéwī]]
-- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū、Yishmāʿéʾlの息子]]
+- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）]]
+- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の息子]]
 
 ## どうして分かるのか
 

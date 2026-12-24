@@ -1,4 +1,4 @@
-# Ḥizqiyyāh、ʾĀtéřの一族の人
+# Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、ʾĀtéř（アーテーㇽ）の一族の人
 
 ## 発音
 
@@ -9,27 +9,27 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥizqiyyāh* / חִזְקִיָּה)は「**YHWH**は強くした」という意味です。終わりのYāhは、**YHWH**の短い形です。
+(*Ḥizqiyyāh* / חִזְקִיָּה)（ʿヒㇲ゙ʿキッヤー）は「**YHWH**は強くした」という意味です。終わりのYāhは、**YHWH**の短い形です。
 
 ## 九十八人
 
-[[Bavel|Bāvèl]]から帰った一族の一覧は、男たちを先祖ごとに数えます。ある行はこう言います。「*Ḥizqiyyāhの、[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]]の子ら、九十八人*」（*エズラ記* 2:16）。一覧の中では小さな集まりの一つです。*ネヘミヤ記* 7:21も同じ数を挙げています。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った一族の一覧は、男たちを先祖ごとに数えます。ある行はこう言います。「*Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）の、[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]]（アーテーㇽ）の子ら、九十八人*」（*エズラ記* 2:16）。一覧の中では小さな集まりの一つです。*ネヘミヤ記* 7:21も同じ数を挙げています。
 
-つまりḤizqiyyāhの名は、[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]]の一族のどの枝のことなのかを言うために使われています。彼より前に、[[Yehudah|Yəhūdāh]]の**mèlèkh**の一人がこの名を持っていました。この一族がその人から出たと言うものは、何もありません。
+つまりḤizqiyyāh（ʿヒㇲ゙ʿキッヤー）の名は、[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]]（アーテーㇽ）の一族のどの枝のことなのかを言うために使われています。彼より前に、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の**mèlèkh**（メレ゚ッㇸ）の一人がこの名を持っていました。この一族がその人から出たと言うものは、何もありません。
 
 ## あわせて読む
 
-家：父[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]]。
+家：父[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]]（アーテーㇽ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh、Nəḥèmyāhの時代の民の長]]
-- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh、Nəʿařyāhの息子]]
-- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh、ʾĂmařyāhの父]]
+- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、Nəʿařyāh（ネ˘ʿアㇽヤー）の息子]]
+- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、ʾĂmařyāh（ア˘マㇽヤー）の父]]
 
 ## どうして分かるのか
 

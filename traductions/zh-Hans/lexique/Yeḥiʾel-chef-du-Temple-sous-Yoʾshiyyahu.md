@@ -1,4 +1,4 @@
-# Yəḥīʾél，Yoʾshiyyāhū 时期的圣殿主管
+# Yəḥīʾél（耶希¯埃勒），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期的圣殿主管
 
 ## 读音
 
@@ -8,28 +8,28 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəḥīʾél* / יְחִיאֵל）的意思是“愿 **ʾÉl** 活着”。**ʾÉl** 是上帝的一个名字。
+（*Yəḥīʾél* / יְחִיאֵל）（耶希¯埃勒）的意思是“愿 **ʾÉl**（埃勒）活着”。**ʾÉl**（埃勒）是上帝的一个名字。
 
 ## 过节用的牲畜
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] 预备过 *pèsaḥ*，这个节日记念离开 [[Mitsrayim|Mitsřayim]] 的那一天。每家吃一只小绵羊或小山羊。王拿出了三万只（*历代志下* 35:7）。有三个人是“***ʾĔlohīm** 殿的首领*”，Yəḥīʾél 是其中之一，另外两个是 [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] 和 [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū]]。三人一共给了 **kohănīm** 两千六百只羊，三百头牛（*历代志下* 35:8）。
+[[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）预备过 *pèsaḥ*，这个节日记念离开 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的那一天。每家吃一只小绵羊或小山羊。王拿出了三万只（*历代志下* 35:7）。有三个人是“***ʾĔlohīm**（艾˘罗熙¯姆）殿的首领*”，Yəḥīʾél（耶希¯埃勒）是其中之一，另外两个是 [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]（希勒季伊雅¯胡¯）和 [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū]]（泽桦尔雅¯胡¯）。三人一共给了 **kohănīm**（科哈˘尼¯姆）两千六百只羊，三百头牛（*历代志下* 35:8）。
 
 ## 同名的人
 
 另有十个人也叫这个名字。
 
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél，Hémān 的后代]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél，Yəhōshāfāt 的儿子]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél，Ḥakhmōnī 的儿子]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél，Dāwid 时期的竖琴手]]
-- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél，Ḥāřim 家族的 kohén]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél，看守宝库的人]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél，ʿÉlām 家族里娶了外族女人的人]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél，Shəkhanyāh 的父亲]]
-- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél，ʿOvadyāh 的父亲]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél，Ḥizqiyyāhū 时期的监督]]
+- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél（耶希¯埃勒），Hémān（亥玛¯恩）的后代]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél（耶希¯埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél（耶希¯埃勒），Ḥakhmōnī（海赫摩¯尼¯）的儿子]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél（耶希¯埃勒），Dāwid（达¯威德）时期的竖琴手]]
+- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél（耶希¯埃勒），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
+- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél（耶希¯埃勒），看守宝库的人]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél（耶希¯埃勒），ʿÉlām（蔼拉¯姆）家族里娶了外族女人的人]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél（耶希¯埃勒），Shəkhanyāh（舍桦恩雅¯°）的父亲]]
+- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél（耶希¯埃勒），ʿOvadyāh（俄瓦德雅¯°）的父亲]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél（耶希¯埃勒），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Ḥizqī
+# Ḥizqī（ʿヒㇲ゙ʿキー）
 
 ## 発音
 
@@ -7,19 +7,19 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥizqī* / חִזְקִי)。この名は動詞*ḥāzaq*、「強い」から来ています。
+(*Ḥizqī* / חִזְקִי)（ʿヒㇲ゙ʿキー）。この名は動詞*ḥāzaq*、「強い」から来ています。
 
-## ただ一人のḤizqī
+## ただ一人のḤizqī（ʿヒㇲ゙ʿキー）
 
-この語根は、[[Ḥizqiyyahu|Ḥizqiyyāhū]]王の名のような、もっと長い名の中に見つかります。この短い形の名を持つ人は、聖書全体で一人だけです。[[ʾElpaʿal|ʾÈlpaʿal]]の息子で、いっしょに名を挙げられる七人兄弟の三番目です（*歴代誌上* 8:17-18）。この章は兄弟たちを、[[Yerushalayim|Yəřūshālayim]]に住んだ[[Binyamin|Binyāmin]]の家の長たちの中に数えます（*歴代誌上* 8:28）。
+この語根は、[[Ḥizqiyyahu|Ḥizqiyyāhū]]（ʿヒㇲ゙ʿキッヤーフー）王の名のような、もっと長い名の中に見つかります。この短い形の名を持つ人は、聖書全体で一人だけです。[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）の息子で、いっしょに名を挙げられる七人兄弟の三番目です（*歴代誌上* 8:17-18）。この章は兄弟たちを、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んだ[[Binyamin|Binyāmin]]（ビンヤーミン）の家の長たちの中に数えます（*歴代誌上* 8:28）。
 
 ## あわせて読む
 
-家：父[[ʾElpaʿal|ʾÈlpaʿal]]。
+家：父[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]、[[Mishʿam|Mishʿām]]、[[Shamed|Shāmèd]]、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]、[[Yishmeray|Yishməřay]]、[[Yizliʾah|Yizlīʾāh]]、[[Yovav-fils-d-ʾElpaʿal|Yōvāv]]。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（ʿエーヴェㇽ）、[[Mishʿam|Mishʿām]]（ミㇱʿアーㇺ）、[[Shamed|Shāmèd]]（シャーメㇳ゙）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（シェマʿァ）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yishmeray|Yishməřay]]（イィㇱメ˘ラィ）、[[Yizliʾah|Yizlīʾāh]]（イィㇲ゙リ゚ーアー）、[[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（ヨーヴァーヴ）。
 
 ## どうして分かるのか
 

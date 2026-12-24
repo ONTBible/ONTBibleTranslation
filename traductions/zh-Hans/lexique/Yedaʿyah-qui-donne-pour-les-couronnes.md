@@ -1,4 +1,4 @@
-# Yədaʿyāh，为冠冕献上金银的人
+# Yədaʿyāh（耶达鄂雅¯°），为冠冕献上金银的人
 
 ## 读音
 
@@ -8,23 +8,23 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yədaʿyāh* / יְדַעְיָה）。这个名字来自 *yādaʿ*，认识。意思是“Yāh 认识了”。*Yāh* 是 **YHWH** 的简短形式。
+（*Yədaʿyāh* / יְדַעְיָה）（耶达鄂雅¯°）。这个名字来自 *yādaʿ*（雅¯达鄂），认识。意思是“Yāh 认识了”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 存放在圣殿里的冠冕
 
-Yədaʿyāh 从 [[Bavel|Bāvèl]] 归来。他和 [[Ḥelday|Ḥèlday]]、[[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]] 一起带来了一份金银，要用来给 [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] 做冠冕（*撒迦利亚书* 6:10-11）。
+Yədaʿyāh（耶达鄂雅¯°）从 [[Bavel|Bāvèl]]（巴¯苇勒）归来。他和 [[Ḥelday|Ḥèlday]]（鹤勒达伊）、[[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]]（托¯维伊雅¯°）一起带来了一份金银，要用来给 [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]]（耶荷¯舒娅鄂）做冠冕（*撒迦利亚书* 6:10-11）。
 
-这些冠冕不会一直戴在他头上。它们要放在 **YHWH** 的圣殿里，好让人记得那些捐献的人：四个名字，其中就有 Yədaʿyāh（*撒迦利亚书* 6:14）。有一组 **kohănīm** 也叫这个名字。他是不是其中的人，文本没有说。
+这些冠冕不会一直戴在他头上。它们要放在 **YHWH** 的圣殿里，好让人记得那些捐献的人：四个名字，其中就有 Yədaʿyāh（耶达鄂雅¯°；*撒迦利亚书* 6:14）。有一组 **kohănīm**（科哈˘尼¯姆）也叫这个名字。他是不是其中的人，文本没有说。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Yedaʿyah-dernier-des-vingt-deux-chefs|Yədaʿyāh，二十二位首领中的最后一位]]
-- [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh，Yōyāřīv 的儿子]]
-- [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh，第二班的 kohén]]
+- [[Yedaʿyah-dernier-des-vingt-deux-chefs|Yədaʿyāh（耶达鄂雅¯°），二十二位首领中的最后一位]]
+- [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh（耶达鄂雅¯°），Yōyāřīv（约¯雅¯哩¯弗）的儿子]]
+- [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh（耶达鄂雅¯°），第二班的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʾĔlīʾél、ʿŌvédとともに名を挙げられるgibbōř
+# ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、ʿŌvéd（ʿオーヴェーㇳ゙）とともに名を挙げられるgibbōř（ギッボーㇽ）
 
 ## 発音
 
@@ -6,27 +6,27 @@
 
 - *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĔlīʾél* / אֱלִיאֵל)は「**ʾÉl**は神」、または「わたしの神は神」という意味です。同じ語が二度入っています。
+(*ʾĔlīʾél* / אֱלִיאֵל)（エ˘リ゚ーエーㇽ゚）は「**ʾÉl**（エーㇽ゚）は神」、または「わたしの神は神」という意味です。同じ語が二度入っています。
 
 ## 名のほかには何もない
 
-[[Dawid|Dāwid]]の勇士の一覧の最後の節は、ヘブライ語でたった四つの語です。「*ʾĔlīʾél、[[ʿOved-gibbor-de-Dawid|ʿŌvéd]]、そして[[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél]] ha-[[Metsovayah|Mətsovāyāh]]*」（*歴代誌上* 11:47）。ʾĔlīʾélはその最初です。父の名も、町も、手柄もありません。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）の勇士の一覧の最後の節は、ヘブライ語でたった四つの語です。「*ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、[[ʿOved-gibbor-de-Dawid|ʿŌvéd]]（ʿオーヴェーㇳ゙）、そして[[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél]]（ヤʿア˘スィーエーㇽ゚） ha-[[Metsovayah|Mətsovāyāh]]*（メ˘ツォヴァーヤー）」（*歴代誌上* 11:47）。ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）はその最初です。父の名も、町も、手柄もありません。
 
-前の節では、別の[[ʾEliʾel-le-Maḥawim|ʾĔlīʾél]]に呼び名がついていました。三人目は[[Gad-fils-de-Yaʿaqov|Gād]]の部族の人で、荒れ野で[[Dawid|Dāwid]]に加わります（*歴代誌上* 12:12 (12:11)）。この人と同じ人でしょうか。それは言えません。
+前の節では、別の[[ʾEliʾel-le-Maḥawim|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）に呼び名がついていました。三人目は[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）の部族の人で、荒れ野で[[Dawid|Dāwid]]（ダーウィㇳ゙）に加わります（*歴代誌上* 12:12 (12:11)）。この人と同じ人でしょうか。それは言えません。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél、Mənashshèhの部族の人]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél、Ḥèvřōnの子らの長]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél、Shimʿīの息子]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél、Shāshāqの息子]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél、Maḥăwīm]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél、Gādの長たちの七番目]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél、Ḥizqiyyāhūの時代の監督]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、Mənashshèh（メ˘ナッシェ）の部族の人]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、Ḥèvřōn（ʿヘヴローン）の子らの長]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、Shimʿī（シㇺʿイー）の息子]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、Shāshāq（シャーシャーʿㇰ）の息子]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、Maḥăwīm（マʿハ˘ウィーㇺ）]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、Gād（ガーㇳ゙）の長たちの七番目]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél（エ˘リ゚ーエーㇽ゚）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 

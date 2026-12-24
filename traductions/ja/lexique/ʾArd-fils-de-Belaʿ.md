@@ -1,4 +1,4 @@
-# ʾAřd、Bèlaʿの息子
+# ʾAřd（アㇽㇳ゙）、Bèlaʿ（ベラ゚ʿァ）の息子
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *d*：語の終わりでも聞こえます。「ド」のように母音をつけず、*d*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾAřd* / אַרְדְּ)。この名の意味は分かっていません。
+(*ʾAřd* / אַרְדְּ)（アㇽㇳ゙）。この名の意味は分かっていません。
 
-## Binyāminの息子か、孫か
+## Binyāmin（ビンヤーミン）の息子か、孫か
 
-部族を数える時、[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]には二人の息子、ʾAřdと[[Naʿaman-fils-de-Belaʿ|Naʿămān]]がいて、それぞれが一つの家族の頭です。ʾAřdの家族はʾAřdīと呼ばれます（*民数記* 26:40）。
+部族を数える時、[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）には二人の息子、ʾAřd（アㇽㇳ゙）と[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（ナʿア˘マーン）がいて、それぞれが一つの家族の頭です。ʾAřd（アㇽㇳ゙）の家族はʾAřdīと呼ばれます（*民数記* 26:40）。
 
-*創世記*は同じ二つの名を挙げますが、一段上、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]の息子たちの中に置いています（*創世記* 46:21）。おじ二人と甥二人なのかもしれませんし、同じ二人が別のところに並べられたのかもしれません。本文ははっきりさせていません。
+*創世記*は同じ二つの名を挙げますが、一段上、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）の息子たちの中に置いています（*創世記* 46:21）。おじ二人と甥二人なのかもしれませんし、同じ二人が別のところに並べられたのかもしれません。本文ははっきりさせていません。
 
 ## あわせて読む
 
-家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]。
+家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）。
 
-兄弟：[[Naʿaman-fils-de-Belaʿ|Naʿămān]]、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]、[[ʿIri|ʿĪřī]]、[[ʾAddar|ʾAddāř]]、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]、[[ʾAḥoaḥ|ʾĂḥōaḥ]]。
+兄弟：[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（ナʿア˘マーン）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（エツボーン）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（ʿウッズィー）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[ʿIri|ʿĪřī]]（ʿイーリー）、[[ʾAddar|ʾAddāř]]（アッダーㇽ）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（ゲーラーʾ）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（ア˘ヴィーシューァʿ）、[[ʾAḥoaḥ|ʾĂḥōaḥ]]（ア˘ʿホーァʿㇵ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾArd-fils-de-Binyamin|ʾAřd、Binyāminの息子]]
+- [[ʾArd-fils-de-Binyamin|ʾAřd（アㇽㇳ゙）、Binyāmin（ビンヤーミン）の息子]]
 
 ## どうして分かるのか
 

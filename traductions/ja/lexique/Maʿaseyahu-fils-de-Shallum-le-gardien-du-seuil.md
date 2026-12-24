@@ -1,4 +1,4 @@
-# Maʿăséyāhū、敷居の番人Shallumの息子
+# Maʿăséyāhū（マʿア˘セーヤーフー）、敷居の番人Shallum（シャッル゚ㇺ）の息子
 
 ## 発音
 
@@ -9,29 +9,29 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ)は「Yāhūのわざ」という意味です。*Yāhū*は**YHWH**の短い形です。
+(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ)（マʿア˘セーヤーフー）は「Yāhūのわざ」という意味です。*Yāhū*は**YHWH**の短い形です。
 
 ## 下の階にある部屋
 
-[[Rekhav-pere-de-Yehonadav|Řékhāvīm]]を連れて行く部屋がどこにあるのかを言うために、[[Yirmeyahu|Yiřməyāhū]]は隣り合う部屋を挙げます。横には、高い位の役人である**sāřīm**の部屋。下には、「[[Shallum-pere-de-Maʿaseyahu|Shallum]]*の子、敷居を守る者*」Maʿăséyāhūの部屋です（*エレミヤ書* 35:4）。
+[[Rekhav-pere-de-Yehonadav|Řékhāvīm]]（レーッハーヴィーㇺ）を連れて行く部屋がどこにあるのかを言うために、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）は隣り合う部屋を挙げます。横には、高い位の役人である**sāřīm**（サーリーㇺ）の部屋。下には、「[[Shallum-pere-de-Maʿaseyahu|Shallum]]（シャッル゚ㇺ）*の子、敷居を守る者*」Maʿăséyāhū（マʿア˘セーヤーフー）の部屋です（*エレミヤ書* 35:4）。
 
-敷居を守ることは、大切な務めでした。三人の男がそれにつき、民が**YHWH**の家に持って来る銀を受け取っていました（*列王記下* 22:4、25:18）。守る者がMaʿăséyāhūなのか、父の[[Shallum-pere-de-Maʿaseyahu|Shallum]]なのか、この文ははっきりとは言っていません。
+敷居を守ることは、大切な務めでした。三人の男がそれにつき、民が**YHWH**の家に持って来る銀を受け取っていました（*列王記下* 22:4、25:18）。守る者がMaʿăséyāhū（マʿア˘セーヤーフー）なのか、父の[[Shallum-pere-de-Maʿaseyahu|Shallum]]（シャッル゚ㇺ）なのか、この文ははっきりとは言っていません。
 
 ## あわせて読む
 
-家：父[[Shallum-pere-de-Maʿaseyahu|Shallum]]。
+家：父[[Shallum-pere-de-Maʿaseyahu|Shallum]]（シャッル゚ㇺ）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū、Yəřūshālayimの町の長]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū、ʾĀḥāzの息子]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū、ʿĂdāyāhūの息子]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū、Dāwidの時代の竪琴の奏者]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū、ʿUzziyyāhūの役人]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū（マʿア˘セーヤーフー）、Yəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）の町の長]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū（マʿア˘セーヤーフー）、ʾĀḥāz（アーʿハーㇲ゙）の息子]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū（マʿア˘セーヤーフー）、ʿĂdāyāhū（ʿア˘ダーヤーフー）の息子]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū（マʿア˘セーヤーフー）、Dāwid（ダーウィㇳ゙）の時代の竪琴の奏者]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū（マʿア˘セーヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の役人]]
 
 ## どうして分かるのか
 

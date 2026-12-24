@@ -1,4 +1,4 @@
-# Məshullām，在誓约上盖印的 kohén
+# Məshullām（默舒勒拉¯姆），在誓约上盖印的 kohén（科亥恩）
 
 ## 读音
 
@@ -10,39 +10,39 @@
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 - *ll*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Məshullām* / מְשֻׁלָּם）。不清楚这个名字到底是什么意思。圣经里大约有二十个男人叫这个名字。
+（*Məshullām* / מְשֻׁלָּם）（默舒勒拉¯姆）。不清楚这个名字到底是什么意思。圣经里大约有二十个男人叫这个名字。
 
 ## 盖一个印，走一段路
 
-在民众的誓约上盖印的 **kohănīm** 里，Məshullām 是第十六个，排在 [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]] 前面（*尼希米记* 10:8 (10:7)）。[[Meshullam-chef-du-peuple-sous-Neḥemyah|另一个 Məshullām]]，民众的首领，也在同一份文件上盖了印。
+在民众的誓约上盖印的 **kohănīm**（科哈˘尼¯姆）里，Məshullām（默舒勒拉¯姆）是第十六个，排在 [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]]（阿˘维伊雅¯°）前面（*尼希米记* 10:8 (10:7)）。[[Meshullam-chef-du-peuple-sous-Neḥemyah|另一个 Məshullām（默舒勒拉¯姆）]]，民众的首领，也在同一份文件上盖了印。
 
-庆祝城墙完工的那一天，两队歌手走上城墙，各走一边。第一队里走着“[[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]]*、[[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]] 和 Məshullām*”（*尼希米记* 12:33）。也许就是这位 **kohén**。但是当时住在 [[Yerushalayim|Yəřūshālayim]] 的 Məshullām 那么多，不能确定。
+庆祝城墙完工的那一天，两队歌手走上城墙，各走一边。第一队里走着“[[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]]（亚˘扎尔雅¯°）*、[[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]]（爱兹喇¯′）和 Məshullām*（默舒勒拉¯姆）”（*尼希米记* 12:33）。也许就是这位 **kohén**（科亥恩）。但是当时住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的 Məshullām（默舒勒拉¯姆）那么多，不能确定。
 
 ## 同名的人
 
 另有 19 个人也叫这个名字。
 
-- [[Meshullam-de-la-famille-d-ʿEzraʾ|ʿÈzřāʾ 家族的 Məshullām]]
-- [[Meshullam-de-la-famille-de-Bani|Bānī 家族的 Məshullām]]
-- [[Meshullam-de-la-famille-de-Ginneton|Ginnəthōn 家族的 Məshullām]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām，Nəḥèmyāh 时期的百姓首领]]
-- [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām，站在 ʿÈzřāʾ 左边的人]]
-- [[Meshullam-envoye-vers-ʾIddo|Məshullām，被差到 ʾIddō 那里的人]]
-- [[Meshullam-fils-d-ʾElpaʿal|Məshullām，ʾÈlpaʿal 的儿子]]
-- [[Meshullam-fils-d-ʾAviḥayil|Məshullām，ʾĂvīḥayil 的儿子]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām，Bèřèkhyāh 的儿子]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām，Bəsōdəyāh 的儿子]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām，Hōdawyāh 的儿子]]
-- [[Meshullam-fils-de-Meshillemit|Məshullām，Məshillémīth 的儿子]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām，Shəfatyāh 的儿子]]
-- [[Meshullam-fils-de-Yoʿed|Məshullām，Yōʿéd 的儿子]]
-- [[Meshullam-fils-de-Zerubbavel|Məshullām，Zəřubbāvèl 的儿子]]
-- [[Meshullam-grand-pere-de-Shafan|Məshullām，Shāfān 的祖父]]
-- [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām，牵涉到婚姻那件事的人]]
-- [[Meshullam-portier-des-reserves|Məshullām，看守库房大门的人]]
-- [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām，圣殿工地的监督]]
+- [[Meshullam-de-la-famille-d-ʿEzraʾ|ʿÈzřāʾ（爱兹喇¯′）家族的 Məshullām（默舒勒拉¯姆）]]
+- [[Meshullam-de-la-famille-de-Bani|Bānī（巴¯尼¯）家族的 Məshullām（默舒勒拉¯姆）]]
+- [[Meshullam-de-la-famille-de-Ginneton|Ginnəthōn（吉恩讷梭¯恩）家族的 Məshullām（默舒勒拉¯姆）]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām（默舒勒拉¯姆），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām（默舒勒拉¯姆），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
+- [[Meshullam-envoye-vers-ʾIddo|Məshullām（默舒勒拉¯姆），被差到 ʾIddō（以德多¯）那里的人]]
+- [[Meshullam-fils-d-ʾElpaʿal|Məshullām（默舒勒拉¯姆），ʾÈlpaʿal（艾勒帕亚勒）的儿子]]
+- [[Meshullam-fils-d-ʾAviḥayil|Məshullām（默舒勒拉¯姆），ʾĂvīḥayil（阿˘维¯海易勒）的儿子]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām（默舒勒拉¯姆），Bèřèkhyāh（别咧赫雅¯°）的儿子]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām（默舒勒拉¯姆），Bəsōdəyāh（伯索¯得雅¯°）的儿子]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām（默舒勒拉¯姆），Hōdawyāh（荷¯达邬雅¯°）的儿子]]
+- [[Meshullam-fils-de-Meshillemit|Məshullām（默舒勒拉¯姆），Məshillémīth（默席勒莱米¯思）的儿子]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām（默舒勒拉¯姆），Shəfatyāh（舍法特雅¯°）的儿子]]
+- [[Meshullam-fils-de-Yoʿed|Məshullām（默舒勒拉¯姆），Yōʿéd（约¯蔼德）的儿子]]
+- [[Meshullam-fils-de-Zerubbavel|Məshullām（默舒勒拉¯姆），Zəřubbāvèl（泽噜卜巴¯苇勒）的儿子]]
+- [[Meshullam-grand-pere-de-Shafan|Məshullām（默舒勒拉¯姆），Shāfān（沙¯法¯恩）的祖父]]
+- [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām（默舒勒拉¯姆），牵涉到婚姻那件事的人]]
+- [[Meshullam-portier-des-reserves|Məshullām（默舒勒拉¯姆），看守库房大门的人]]
+- [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām（默舒勒拉¯姆），圣殿工地的监督]]
 
 ## 我们从哪里知道
 

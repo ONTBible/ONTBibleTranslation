@@ -1,4 +1,4 @@
-# Purros
+# Purros（丕洱喽斯）
 
 ## 读音
 
@@ -8,19 +8,19 @@
 - *r*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。
 - *s*：总是像“三”(sān)的 s，在词尾也要发出来。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Purros* / Πύρρος）是一个希腊名字。同一个词也指火的颜色：“红褐色头发的人”。
+（*Purros* / Πύρρος）（丕洱喽斯）是一个希腊名字。同一个词也指火的颜色：“红褐色头发的人”。
 
 ## 一位只提到一次的父亲
 
-Purros 只出现在他儿子的名字后面：“[[Beroia]] *人 Purros 的儿子 [[Sopatros|Sōpatros]]*”（*使徒行传* 20:4）。[[Beroia]] 是 [[Makedonia]] 的一座城。[[Shaʾul-de-Tarsos|Shāʾūl]] 的七个旅伴的名单里，只有 [[Sopatros|Sōpatros]] 写了父亲的名字。
+Purros（丕洱喽斯）只出现在他儿子的名字后面：“[[Beroia]]（贝˘喽怡娅）*人 Purros（丕洱喽斯）的儿子 [[Sopatros|Sōpatros]]*（索¯帕特喽斯）”（*使徒行传* 20:4）。[[Beroia]]（贝˘喽怡娅）是 [[Makedonia]]（玛凯˘多尼娅）的一座城。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）的七个旅伴的名单里，只有 [[Sopatros|Sōpatros]]（索¯帕特喽斯）写了父亲的名字。
 
-Purros 没有同行。希腊文本的各个版本，也不是都有他的名字：有些版本只写“[[Beroia]] *人 [[Sopatros|Sōpatros]]*”。
+Purros（丕洱喽斯）没有同行。希腊文本的各个版本，也不是都有他的名字：有些版本只写“[[Beroia]]（贝˘喽怡娅）*人 [[Sopatros|Sōpatros]]*（索¯帕特喽斯）”。
 
 ## 另见
 
-儿子：[[Sopatros|Sōpatros]]。
+儿子：[[Sopatros|Sōpatros]]（索¯帕特喽斯）。
 
 ## 我们从哪里知道
 

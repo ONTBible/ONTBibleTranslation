@@ -1,4 +1,4 @@
-# Zīzāh
+# Zīzāh（济¯扎¯°）
 
 ## 读音
 
@@ -6,19 +6,19 @@
 
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zīzāh* / זִיזָה）：我们不知道这个名字是什么意思。
+（*Zīzāh* / זִיזָה）（济¯扎¯°）：我们不知道这个名字是什么意思。
 
 ## 变了一个字母
 
-[[Shimʿi-fils-de-Gereshon|Shimʿī]] 的第二个儿子有两个名字，只隔一节。前一节叫他 Zīnāʾ（*历代志上* 23:10）。后一节叫他 Zīzāh，而且确实是同一个人：他是“*第二个*”，紧接在 [[Yaḥat-fils-de-Shimʿi|Yaḥath]] 后面（*历代志上* 23:11）。也许是抄写的人把两个字母弄混了。[[Dawid|Dāwid]] 叫人数点 [[Lewi|Ləwiyyim]]，Zīzāh 的后代够多，自己就算一家。
+[[Shimʿi-fils-de-Gereshon|Shimʿī]]（席姆依¯）的第二个儿子有两个名字，只隔一节。前一节叫他 Zīnāʾ（*历代志上* 23:10）。后一节叫他 Zīzāh（济¯扎¯°），而且确实是同一个人：他是“*第二个*”，紧接在 [[Yaḥat-fils-de-Shimʿi|Yaḥath]]（雅海思）后面（*历代志上* 23:11）。也许是抄写的人把两个字母弄混了。[[Dawid|Dāwid]]（达¯威德）叫人数点 [[Lewi|Ləwiyyim]]（乐威伊易姆），Zīzāh（济¯扎¯°）的后代够多，自己就算一家。
 
 ## 另见
 
-家人：父亲 [[Shimʿi-fils-de-Gereshon|Shimʿī]]。
+家人：父亲 [[Shimʿi-fils-de-Gereshon|Shimʿī]]（席姆依¯）。
 
-兄弟：[[Yaḥat-fils-de-Shimʿi|Yaḥath]]、[[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] 和 [[Beriʿah-fils-de-Shimʿi|Bəřīʿāh]]。
+兄弟：[[Yaḥat-fils-de-Shimʿi|Yaḥath]]（雅海思）、[[Yeʿush-fils-de-Shimʿi|Yəʿūsh]]（耶伍¯什）和 [[Beriʿah-fils-de-Shimʿi|Bəřīʿāh]]（伯哩¯亚¯°）。
 
 ## 我们从哪里知道
 

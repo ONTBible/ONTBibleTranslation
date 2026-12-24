@@ -1,4 +1,4 @@
-# Yiddō，Zəkhařyāhū 的儿子
+# Yiddō（易德多¯），Zəkhařyāhū（泽桦尔雅¯胡¯）的儿子
 
 ## 读音
 
@@ -6,23 +6,23 @@
 
 - *dd*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yiddō* / יִדּוֹ）：我们不知道这个名字是什么意思。
+（*Yiddō* / יִדּוֹ）（易德多¯）：我们不知道这个名字是什么意思。
 
 ## 河的另一边
 
-[[Menashsheh|Mənashshèh]] 支派住在 [[Yarden|Yařdén]] 的两岸。[[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]] 的儿子 Yiddō，是住在东岸“[[Gilʿad|Gilʿād]]”那半个支派的首领（*历代志上* 27:21）。那是放牧的地方。在 [[Mosheh|Moshèh]] 的时代，牲畜多的几个支派就请求过在那里安家（*民数记* 32:1）。[[Dawid|Dāwid]] 作王时，管理他们后代的就是 Yiddō。
+[[Menashsheh|Mənashshèh]]（默纳什榭°）支派住在 [[Yarden|Yařdén]]（雅尔代恩）的两岸。[[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]]（泽桦尔雅¯胡¯）的儿子 Yiddō（易德多¯），是住在东岸“[[Gilʿad|Gilʿād]]（吉勒亚¯德）”那半个支派的首领（*历代志上* 27:21）。那是放牧的地方。在 [[Mosheh|Moshèh]]（摩榭°）的时代，牲畜多的几个支派就请求过在那里安家（*民数记* 32:1）。[[Dawid|Dāwid]]（达¯威德）作王时，管理他们后代的就是 Yiddō（易德多¯）。
 
 ## 另见
 
-家人：父亲 [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]]。
+家人：父亲 [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]]（泽桦尔雅¯胡¯）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yiddo-de-la-famille-de-Nevo|Nəvō 家族的 Yiddō]]
+- [[Yiddo-de-la-famille-de-Nevo|Nəvō（讷沃¯）家族的 Yiddō（易德多¯）]]
 
 ## 我们从哪里知道
 

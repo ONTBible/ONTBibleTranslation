@@ -1,4 +1,4 @@
-# Shəfatyāh、Dāwidの息子
+# Shəfatyāh（シェ˘ファㇳヤー）、Dāwid（ダーウィㇳ゙）の息子
 
 ## 発音
 
@@ -8,31 +8,31 @@
 - *she*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəfatyāh* / שְׁפַטְיָה)。この名は「Yāhは裁いた」、誰かのために正しい裁きをした、という意味です。*Yāh*は**YHWH**の短い形です。
+(*Shəfatyāh* / שְׁפַטְיָה)（シェ˘ファㇳヤー）。この名は「Yāhは裁いた」、誰かのために正しい裁きをした、という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 目立たない兄弟
 
-Shəfatyāhは、[[Ḥevron|Ḥèvřōn]]で生まれた、[[Dawid|Dāwid]]の五番目の息子です。母は[[ʾAvital|ʾĂvītāl]]です（*サムエル記下* 3:4）。
+Shəfatyāh（シェ˘ファㇳヤー）は、[[Ḥevron|Ḥèvřōn]]（ʿヘヴローン）で生まれた、[[Dawid|Dāwid]]（ダーウィㇳ゙）の五番目の息子です。母は[[ʾAvital|ʾĂvītāl]]（ア˘ヴィーターㇽ゚）です（*サムエル記下* 3:4）。
 
-兄たちのうち三人には、血なまぐさい物語があります。[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]は殺され、[[ʾAvshalom|ʾAvshālōm]]は反乱を起こし、[[ʾAdoniyyah|ʾĂdoniyyāhū]]は王座を求めます。Shəfatyāhについて、物語は何も語りません。[[ʾAdoniyyah|ʾĂdoniyyāhū]]が「*自分の兄弟、**mèlèkh**の息子たちをみな*」招いた宴に、彼もいたかもしれません（*列王記上* 1:9）。けれども、彼の名はそこに書かれていません。
+兄たちのうち三人には、血なまぐさい物語があります。[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）は殺され、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）は反乱を起こし、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）は王座を求めます。Shəfatyāh（シェ˘ファㇳヤー）について、物語は何も語りません。[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）が「*自分の兄弟、**mèlèkh**（メレ゚ッㇸ）の息子たちをみな*」招いた宴に、彼もいたかもしれません（*列王記上* 1:9）。けれども、彼の名はそこに書かれていません。
 
 ## あわせて読む
 
-両親：父[[Dawid|Dāwid]]、母[[ʾAvital|ʾĂvītāl]]。
+両親：父[[Dawid|Dāwid]]（ダーウィㇳ゙）、母[[ʾAvital|ʾĂvītāl]]（ア˘ヴィーターㇽ゚）。
 
-兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]、[[Kilʾav|Kilʾāv]]、[[ʾAvshalom|ʾAvshālōm]]、[[ʾAdoniyyah|ʾĂdoniyyāhū]]、[[Yitreʿam|Yithřəʿām]]、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]、[[Shovav-fils-de-Dawid|Shōvāv]]、[[Natan-fils-de-Dawid|Nāthān]]、[[Shelomoh|Shəlomoh]]、[[Yivḥar|Yivḥāř]]、[[ʾElishuaʿ|ʾĔlīshūaʿ]]、[[Nefeg-fils-de-Dawid|Nèfèg]]、ほか。
+兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）、[[Kilʾav|Kilʾāv]]（キㇽ゚アーヴ）、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）、[[Yitreʿam|Yithřəʿām]]（イィㇲ゚レ˘ʿアーㇺ）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（シャㇺムーァʿ）、[[Shovav-fils-de-Dawid|Shōvāv]]（ショーヴァーヴ）、[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、[[Yivḥar|Yivḥāř]]（イィヴʿハーㇽ）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（エ˘リ゚ーシューァʿ）、[[Nefeg-fils-de-Dawid|Nèfèg]]（ネフェㇰ゙）、ほか。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh、帰還した372人の先祖]]
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh、Shəlomohのしもべたちの先祖]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh、Mahălalʾélの息子]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh、Mattānの息子]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh、Řəʿūʾélの息子]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh（シェ˘ファㇳヤー）、帰還した372人の先祖]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh（シェ˘ファㇳヤー）、Shəlomoh（シェ˘ロ゚モ）のしもべたちの先祖]]
+- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh（シェ˘ファㇳヤー）、Mahălalʾél（マハ˘ラ゚ㇽ゚エーㇽ゚）の息子]]
+- [[Shefatyah-fils-de-Mattan|Shəfatyāh（シェ˘ファㇳヤー）、Mattān（マッターン）の息子]]
+- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh（シェ˘ファㇳヤー）、Řəʿūʾél（レ˘ʿウーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

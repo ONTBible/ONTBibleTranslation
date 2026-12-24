@@ -1,4 +1,4 @@
-# ʿÉlām，出席城墙庆典的人
+# ʿÉlām（蔼拉¯姆），出席城墙庆典的人
 
 ## 读音
 
@@ -7,23 +7,23 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿÉlām* / עֵילָם）：这个名字是什么意思，不能确定。
+（*ʿÉlām* / עֵילָם）（蔼拉¯姆）：这个名字是什么意思，不能确定。
 
 ## 远方的一个地名
 
-ʿÉlām 也是一个地方，在 [[Bavel|Bāvèl]] 东边。那里的 [[Shushan|Shūshan]] 城，就是 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] 来修城墙以前侍奉王的地方（*尼希米记* 1:1）。如今庆典那天，在 [[Yerushalayim|Yəřūshālayim]]，上帝的殿里站着一个叫这个名字的人。吹号的人之后还有八个名字，他是第七个（*尼希米记* 12:42）。没有什么说明他家是从那里来的。
+ʿÉlām（蔼拉¯姆）也是一个地方，在 [[Bavel|Bāvèl]]（巴¯苇勒）东边。那里的 [[Shushan|Shūshan]]（舒¯沙恩）城，就是 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）来修城墙以前侍奉王的地方（*尼希米记* 1:1）。如今庆典那天，在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），上帝的殿里站着一个叫这个名字的人。吹号的人之后还有八个名字，他是第七个（*尼希米记* 12:42）。没有什么说明他家是从那里来的。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[ʿElam|ʿÉlām]]
-- [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām，第一批回归者中一个家族的祖先]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām，Nəḥèmyāh 时期的百姓首领]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām，Məshèlèmyāhū 的儿子]]
-- [[ʿElam-fils-de-Shashaq|ʿÉlām，Shāshāq 的儿子]]
+- [[ʿElam|ʿÉlām]]（蔼拉¯姆）
+- [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām（蔼拉¯姆），第一批回归者中一个家族的祖先]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām（蔼拉¯姆），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām（蔼拉¯姆），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[ʿElam-fils-de-Shashaq|ʿÉlām（蔼拉¯姆），Shāshāq（沙¯沙¯刻）的儿子]]
 
 ## 我们从哪里知道
 

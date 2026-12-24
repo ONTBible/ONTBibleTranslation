@@ -1,4 +1,4 @@
-# Yōséf，Mattithyāh 的儿子
+# Yōséf（约¯塞夫），Mattithyāh（玛特提思雅¯°）的儿子
 
 ## 读音
 
@@ -6,35 +6,35 @@
 
 - *s*：像“三”(sān)的 s，夹在两个元音之间也一样。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yōséf* / יוֹסֵף | [[Iosekh|Iōsēf]] / Ἰωσήφ）。这是一个进了希腊文的希伯来名字，意思是“他添加”。
+（*Yōséf* / יוֹסֵף | [[Iosekh|Iōsēf]] / Ἰωσήφ）（约¯塞夫）。这是一个进了希腊文的希伯来名字，意思是“他添加”。
 
-## 同一份名单，三个 Yōséf
+## 同一份名单，三个 Yōséf（约¯塞夫）
 
-*路加福音* 3 的名单里有三个。第一个是 [[Yosef-epoux-de-Miryam|Miřyām 的丈夫]]。这一个往上隔六个名字：可见他是第一个的祖先，早已叫这个名字（*路加福音* 3:24）。[[Yosef-fils-de-Ionan|第三个]]要远得多，在 [[Dawid|Dāwid]] 以后没有几代。
+*路加福音* 3 的名单里有三个。第一个是 [[Yosef-epoux-de-Miryam|Miřyām（米尔雅¯姆）的丈夫]]。这一个往上隔六个名字：可见他是第一个的祖先，早已叫这个名字（*路加福音* 3:24）。[[Yosef-fils-de-Ionan|第三个]]要远得多，在 [[Dawid|Dāwid]]（达¯威德）以后没有几代。
 
-一家人常常拿长辈的名字再用一次。这一个是 [[Mattityah-fils-de-ʿAmos|Mattithyāh]] 的儿子，[[Ianna]] 的父亲。关于他，我们不知道别的。
+一家人常常拿长辈的名字再用一次。这一个是 [[Mattityah-fils-de-ʿAmos|Mattithyāh]]（玛特提思雅¯°）的儿子，[[Ianna]]（怡娅恩纳）的父亲。关于他，我们不知道别的。
 
 ## 另见
 
-家人：父亲 [[Mattityah-fils-de-ʿAmos|Mattithyāh]]。
+家人：父亲 [[Mattityah-fils-de-ʿAmos|Mattithyāh]]（玛特提思雅¯°）。
 
-儿子：[[Ianna]]。
+儿子：[[Ianna]]（怡娅恩纳）。
 
 ## 同名的人
 
 另有九个人也叫这个名字。
 
-- [[Yosef-de-Harimataia|Harimathaia 的 Yōséf]]
-- [[Yosef-de-la-famille-de-Shevanyah|Shəvanyāh 家族的 Yōséf]]
-- [[Yosef-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Yōséf]]
-- [[Yosef-appele-Barsabbas|Yōséf，又叫 Barsabbas]]
-- [[Yosef-fils-d-ʾAsaf|Yōséf，ʾĀsāf 的儿子]]
-- [[Yosef-fils-de-Ionan|Yōséf，Iōnan 的儿子]]
-- [[Yosef-fils-de-Yaʿaqov|Yōséf，Yaʿăqov 的儿子]]
-- [[Yosef-pere-de-Yigʾal|Yōséf，Yigʾāl 的父亲]]
-- [[Yosef-epoux-de-Miryam|Yōséf，Miřyām 的丈夫]]
+- [[Yosef-de-Harimataia|Harimathaia（哈喱玛撒怡娅）的 Yōséf（约¯塞夫）]]
+- [[Yosef-de-la-famille-de-Shevanyah|Shəvanyāh（舍瓦恩雅¯°）家族的 Yōséf（约¯塞夫）]]
+- [[Yosef-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Yōséf（约¯塞夫）]]
+- [[Yosef-appele-Barsabbas|Yōséf（约¯塞夫），又叫 Barsabbas（巴洱萨卜巴斯）]]
+- [[Yosef-fils-d-ʾAsaf|Yōséf（约¯塞夫），ʾĀsāf（阿¯萨¯夫）的儿子]]
+- [[Yosef-fils-de-Ionan|Yōséf（约¯塞夫），Iōnan（怡欧¯纳恩）的儿子]]
+- [[Yosef-fils-de-Yaʿaqov|Yōséf（约¯塞夫），Yaʿăqov（雅亚˘廓弗）的儿子]]
+- [[Yosef-pere-de-Yigʾal|Yōséf（约¯塞夫），Yigʾāl（易格阿¯勒）的父亲]]
+- [[Yosef-epoux-de-Miryam|Yōséf（约¯塞夫），Miřyām（米尔雅¯姆）的丈夫]]
 
 ## 我们从哪里知道
 

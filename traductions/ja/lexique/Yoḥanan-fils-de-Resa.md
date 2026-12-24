@@ -1,4 +1,4 @@
-# Yōḥānān、Rēsaの息子
+# Yōḥānān（ヨーʿハーナーン）、Rēsa（レーサ′）の息子
 
 ## 発音
 
@@ -7,38 +7,38 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yōḥānān* / יוֹחָנָן | *Iōannas* / Ἰωαννᾶς)。ギリシア語が、ヘブライ語の名を縮めています。「**YHWH**は好意を示した」という意味です。*Yō*は**YHWH**の短い形です。人々を[[Yarden|Yařdén]]の水に沈めていた、あの人の名でもあります。
+(*Yōḥānān* / יוֹחָנָן | *Iōannas* / Ἰωαννᾶς)（ヨーʿハーナーン）。ギリシア語が、ヘブライ語の名を縮めています。「**YHWH**は好意を示した」という意味です。*Yō*は**YHWH**の短い形です。人々を[[Yarden|Yařdén]]（ヤㇽデーン）の水に沈めていた、あの人の名でもあります。
 
 ## 総督の孫
 
-祖父の[[Zerubbavel|Zəřubbāvèl]]は、民の一部を[[Bavel|Bāvèl]]から連れ帰り、神殿を建て直した人です。Yōḥānānは[[Resa|Rēsa]]の息子です（*ルカ福音書* 3:27）。
+祖父の[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）は、民の一部を[[Bavel|Bāvèl]]（バーヴェㇽ゚）から連れ帰り、神殿を建て直した人です。Yōḥānān（ヨーʿハーナーン）は[[Resa|Rēsa]]（レーサ′）の息子です（*ルカ福音書* 3:27）。
 
-*歴代誌*は[[Zerubbavel|Zəřubbāvèl]]の子孫として別の人々を挙げていて、Yōḥānānはその中にいません。[[Resa|Rēsa]]から、[[Yosef-epoux-de-Miryam|Yōséf]]の父[[ʿEli-fils-de-Mattat|ʿÉlī]]までの名を記しているのは、*ルカ福音書*だけです。
+*歴代誌*は[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）の子孫として別の人々を挙げていて、Yōḥānān（ヨーʿハーナーン）はその中にいません。[[Resa|Rēsa]]（レーサ′）から、[[Yosef-epoux-de-Miryam|Yōséf]]（ヨーセーㇷ）の父[[ʿEli-fils-de-Mattat|ʿÉlī]]（ʿエーリ゚ー）までの名を記しているのは、*ルカ福音書*だけです。
 
 ## あわせて読む
 
-家：父[[Resa|Rēsa]]。
+家：父[[Resa|Rēsa]]（レーサ′）。
 
-息子：[[Ioda|Iōda]]。
+息子：[[Ioda|Iōda]]（イオーダ′）。
 
 ## 同じ名の人
 
 ほかに12人がこの名を持っています。
 
-- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān、Binyāminの弓の射手]]
-- [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān、kohén gādōlの一族の人]]
-- [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān、Qāřéaḥの息子]]
-- [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān、Yōyādāʿの息子]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān、Yoʾshiyyāhūの息子]]
-- [[Yoḥanan-fils-de-Zavdai|Yōḥānān、Zavdayの息子]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān、Zəkhařyāhの息子]]
-- [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān、ha-Qātānの息子]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān、ʾÈlyōʿénayの息子]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān、ʿĂzařyāhの息子]]
-- [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān、Gādの長たちの八番目]]
-- [[Yoḥanan-père-de-Kefaʾ|Yōḥānān、Kéfāʾの父]]
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān（ヨーʿハーナーン）、Binyāmin（ビンヤーミン）の弓の射手]]
+- [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān（ヨーʿハーナーン）、kohén gādōl（コヘーン・ガードーㇽ゚）の一族の人]]
+- [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān（ヨーʿハーナーン）、Qāřéaḥ（ʿカーレーァʿㇵ）の息子]]
+- [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān（ヨーʿハーナーン）、Yōyādāʿ（ヨーヤーダーʿァ）の息子]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（ヨーʿハーナーン）、Yoʾshiyyāhū（ヨʾシッヤーフー）の息子]]
+- [[Yoḥanan-fils-de-Zavdai|Yōḥānān（ヨーʿハーナーン）、Zavday（ザヴダィ）の息子]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（ヨーʿハーナーン）、Zəkhařyāh（ゼ˘ッハㇽヤー）の息子]]
+- [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān（ヨーʿハーナーン）、ha-Qātān（ハ＝ʿカーターン）の息子]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（ヨーʿハーナーン）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（ヨーʿハーナーン）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
+- [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān（ヨーʿハーナーン）、Gād（ガーㇳ゙）の長たちの八番目]]
+- [[Yoḥanan-père-de-Kefaʾ|Yōḥānān（ヨーʿハーナーン）、Kéfāʾ（ケーファーʾ）の父]]
 
 ## どうして分かるのか
 

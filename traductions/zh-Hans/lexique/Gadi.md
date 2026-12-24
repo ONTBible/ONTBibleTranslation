@@ -1,22 +1,22 @@
-# Gādī
+# Gādī（加¯迪¯）
 
 ## 读音
 
 *ga-DI*——重音在 *DI*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Gādī* / גָּדִי）。这个名字来自 *gad*，幸运。它也很像 [[Gad-fils-de-Yaʿaqov|Gād]] 支派的人的称呼。这个人是不是属于那个支派，文本没有说。
+（*Gādī* / גָּדִי）（加¯迪¯）。这个名字来自 *gad*，幸运。它也很像 [[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）支派的人的称呼。这个人是不是属于那个支派，文本没有说。
 
 ## 一个残暴的人的父亲
 
-Gādī 是 [[Menaḥem-fils-de-Gadi|Mənaḥém]] 的父亲。这个儿子从 [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] 出发，进了 [[Shomron|Shoməřōn]]，杀了 **mèlèkh** [[Shallum-fils-de-Yavesh|Shallūm]]，坐上他的位子（*列王纪下* 15:14）。他作王十年（*列王纪下* 15:17）。
+Gādī（加¯迪¯）是 [[Menaḥem-fils-de-Gadi|Mənaḥém]]（默纳黑姆）的父亲。这个儿子从 [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（提尔察¯°）出发，进了 [[Shomron|Shoməřōn]]（硕默啰¯恩），杀了 **mèlèkh**（麦列赫） [[Shallum-fils-de-Yavesh|Shallūm]]（沙勒鲁¯姆），坐上他的位子（*列王纪下* 15:14）。他作王十年（*列王纪下* 15:17）。
 
-他一作王，就先屠了一座城，因为那城不肯给他开门。至于 Gādī，只提到了名字。儿子夺权的时候，他是不是还活着，我们不知道。[[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] 也许就是他们家的城。
+他一作王，就先屠了一座城，因为那城不肯给他开门。至于 Gādī（加¯迪¯），只提到了名字。儿子夺权的时候，他是不是还活着，我们不知道。[[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（提尔察¯°）也许就是他们家的城。
 
 ## 另见
 
-儿子：[[Menaḥem-fils-de-Gadi|Mənaḥém]]。
+儿子：[[Menaḥem-fils-de-Gadi|Mənaḥém]]（默纳黑姆）。
 
 ## 我们从哪里知道
 

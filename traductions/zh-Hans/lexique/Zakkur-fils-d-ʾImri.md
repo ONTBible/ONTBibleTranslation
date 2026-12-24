@@ -1,4 +1,4 @@
-# Zakkūř，ʾImřī 的儿子
+# Zakkūř（扎克库¯尔），ʾImřī（以姆哩¯）的儿子
 
 ## 读音
 
@@ -8,29 +8,29 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *kk*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zakkūř* / זַכּוּר）来自动词 *zākhař*，记起。
+（*Zakkūř* / זַכּוּר）（扎克库¯尔）来自动词 *zākhař*，记起。
 
-## 在 Yəřīḥō 人和鱼门之间
+## 在 Yəřīḥō（耶哩¯豁¯）人和鱼门之间
 
-在 [[Yerushalayim|Yəřūshālayim]] 的城墙上，各人有各人的一段。**kohén gādōl** 和他的家人修羊门。他们旁边，是从 [[Yarden|Yařdén]] 河谷的 [[Yeriḥo|Yəřīḥō]] 来的人。再旁边，就是 Zakkūř（*尼希米记* 3:2）。下一座门是鱼门。写出自己名字的修墙人里，Zakkūř 是第二个，排在 [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] 后面。后来有一个叫 [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] 的 [[Lewi|Léwī]] 族的人立约要遵行 Tōřāh（*尼希米记* 10:13 (10:12)），但没有什么能说明就是他。
+在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙上，各人有各人的一段。**kohén gādōl**（科亥恩·加¯多¯勒）和他的家人修羊门。他们旁边，是从 [[Yarden|Yařdén]]（雅尔代恩）河谷的 [[Yeriḥo|Yəřīḥō]]（耶哩¯豁¯）来的人。再旁边，就是 Zakkūř（扎克库¯尔；*尼希米记* 3:2）。下一座门是鱼门。写出自己名字的修墙人里，Zakkūř（扎克库¯尔）是第二个，排在 [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]（艾勒雅¯席¯弗）后面。后来有一个叫 [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]]（扎克库¯尔）的 [[Lewi|Léwī]]（莱威¯）族的人立约要遵行 Tōřāh（托¯喇¯°；*尼希米记* 10:13 (10:12)），但没有什么能说明就是他。
 
 ## 另见
 
-家人：父亲 [[ʾImri-pere-de-Zakkur|ʾImřī]]。
+家人：父亲 [[ʾImri-pere-de-Zakkur|ʾImřī]]（以姆哩¯）。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[Zakkur-de-la-famille-de-Bigway|Bigway 家族的 Zakkūř]]
-- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř，在誓约上盖印的 Léwī]]
-- [[Zakkur-fils-d-ʾAsaf|Zakkūř，ʾĀsāf 的儿子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř，Mattanyāh 的儿子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř，Yaʿăziyyāhū 的儿子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř，Ḥammūʾél 的儿子]]
-- [[Zakkur-pere-de-Shammuaʿ|Zakkūř，Shammūaʿ 的父亲]]
+- [[Zakkur-de-la-famille-de-Bigway|Bigway（比格娃伊）家族的 Zakkūř（扎克库¯尔）]]
+- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（扎克库¯尔），在誓约上盖印的 Léwī（莱威¯）]]
+- [[Zakkur-fils-d-ʾAsaf|Zakkūř（扎克库¯尔），ʾĀsāf（阿¯萨¯夫）的儿子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（扎克库¯尔），Mattanyāh（玛特塔恩雅¯°）的儿子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（扎克库¯尔），Yaʿăziyyāhū（雅亚˘济伊雅¯胡¯）的儿子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（扎克库¯尔），Ḥammūʾél（海姆穆¯埃勒）的儿子]]
+- [[Zakkur-pere-de-Shammuaʿ|Zakkūř（扎克库¯尔），Shammūaʿ（沙姆穆¯娅鄂）的父亲]]
 
 ## 我们从哪里知道
 

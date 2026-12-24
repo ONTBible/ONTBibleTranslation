@@ -1,4 +1,4 @@
-# Tařshīsh、Bilhānの息子
+# Tařshīsh（タㇽシーㇱ）、Bilhān（ビㇽ゚ハーン）の息子
 
 ## 発音
 
@@ -7,28 +7,28 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *sh*：「シャ」の最初の音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Tařshīsh* / תַּרְשִׁישׁ)。この名の意味は分かっていません。同じ語が、ある宝石と、とても遠い港を指します。
+(*Tařshīsh* / תַּרְשִׁישׁ)（タㇽシーㇱ）。この名の意味は分かっていません。同じ語が、ある宝石と、とても遠い港を指します。
 
 ## 港の名を持つ子
 
-Tařshīshは、[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]の七人の息子の六番目です（*歴代誌上* 7:10）。その部族[[Binyamin|Binyāmin]]は、遠い船旅とは縁のない丘陵に住んでいます。
+Tařshīsh（タㇽシーㇱ）は、[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（ビㇽ゚ハーン）の七人の息子の六番目です（*歴代誌上* 7:10）。その部族[[Binyamin|Binyāmin]]（ビンヤーミン）は、遠い船旅とは縁のない丘陵に住んでいます。
 
-港のTařshīshのほうは、海の果てにあります。正確な場所はもう分かりません。[[Yonah|Yōnāh]]が船に乗って逃げようとしたのは、そこです（*ヨナ書* 1:3）。なぜ[[Binyamin|Binyāmin]]の子がこの名をもらったのか、本文は説明していません。
+港のTařshīsh（タㇽシーㇱ）のほうは、海の果てにあります。正確な場所はもう分かりません。[[Yonah|Yōnāh]]（ヨーナー）が船に乗って逃げようとしたのは、そこです（*ヨナ書* 1:3）。なぜ[[Binyamin|Binyāmin]]（ビンヤーミン）の子がこの名をもらったのか、本文は説明していません。
 
 ## あわせて読む
 
-家：父[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]。
+家：父[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（ビㇽ゚ハーン）。
 
-兄弟：[[Yeʿush-fils-de-Bilhan|Yəʿūsh]]、[[Binyamin-fils-de-Bilhan|Binyāmin]]、[[ʾEhud-fils-de-Bilhan|ʾÉhūd]]、[[Kenaʿanah-fils-de-Bilhan|Kənaʿănāh]]、[[Zetan|Zéthān]]、[[ʾAḥishaḥar|ʾĂḥīshāḥař]]。
+兄弟：[[Yeʿush-fils-de-Bilhan|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Binyamin-fils-de-Bilhan|Binyāmin]]（ビンヤーミン）、[[ʾEhud-fils-de-Bilhan|ʾÉhūd]]（エーフーㇳ゙）、[[Kenaʿanah-fils-de-Bilhan|Kənaʿănāh]]（ケ˘ナʿア˘ナー）、[[Zetan|Zéthān]]（ゼーサ゚ーン）、[[ʾAḥishaḥar|ʾĂḥīshāḥař]]（ア˘ʿヒーシャーʿハㇽ）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Tarshish|Tařshīsh]]
-- [[Tarshish-sar-de-Paras-et-Maday|Tařshīsh、PāřasとMādayのsař]]
+- [[Tarshish|Tařshīsh]]（タㇽシーㇱ）
+- [[Tarshish-sar-de-Paras-et-Maday|Tařshīsh（タㇽシーㇱ）、Pāřas（パーラㇲ）とMāday（マーダィ）のsař（サㇽ）]]
 
 ## どうして分かるのか
 

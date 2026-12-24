@@ -1,4 +1,4 @@
-# Shèlèmyāh，Ḥănanyāh 的儿子
+# Shèlèmyāh（榭列姆雅¯°），Ḥănanyāh（海˘纳恩雅¯°）的儿子
 
 ## 读音
 
@@ -8,30 +8,30 @@
 - *m*：要发出来：先发 *ê*，再合上嘴唇发 *m*。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shèlèmyāh* / שֶׁלֶמְיָה）由 *Yāh*（**YHWH** 的简短形式）和大概是 *shèlèm* 的词合成，*shèlèm* 就是献给 **YHWH** 的感恩餐。确切意思还有争论。
+（*Shèlèmyāh* / שֶׁלֶמְיָה）（榭列姆雅¯°）由 *Yāh*（**YHWH** 的简短形式）和大概是 *shèlèm* 的词合成，*shèlèm* 就是献给 **YHWH** 的感恩餐。确切意思还有争论。
 
 ## 夹在祖父和守卫之间
 
-提到 Shèlèmyāh，是在介绍他儿子 [[Yirʾiyyayh|Yiřʾiyyāyh]] 的时候，这个儿子是 [[Binyamin|Binyāmin]] 门的守卫长官（*耶利米书* 37:13）。把 [[Yirmeyahu|Yiřməyāhū]] 当成叛徒抓起来的，就是他。
+提到 Shèlèmyāh（榭列姆雅¯°），是在介绍他儿子 [[Yirʾiyyayh|Yiřʾiyyāyh]]（易尔以伊雅¯伊°）的时候，这个儿子是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）门的守卫长官（*耶利米书* 37:13）。把 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）当成叛徒抓起来的，就是他。
 
-那时 [[Yerushalayim|Yəřūshālayim]] 有好几个人叫这个名字。所以文本又加上祖父 [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]]，好让人知道说的是哪一个。
+那时 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）有好几个人叫这个名字。所以文本又加上祖父 [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]]（海˘纳恩雅¯°），好让人知道说的是哪一个。
 
 ## 另见
 
-家人：父亲 [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]]。
+家人：父亲 [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]]（海˘纳恩雅¯°）。
 
-儿子：[[Yirʾiyyayh|Yiřʾiyyāyh]]。
+儿子：[[Yirʾiyyayh|Yiřʾiyyāyh]]（易尔以伊雅¯伊°）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Shèlèmyāh]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh，看守库房的 kohén]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh，Yəhūkhal 的父亲]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh，Ḥănanyāh 的父亲]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Shèlèmyāh（榭列姆雅¯°）]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh（榭列姆雅¯°），看守库房的 kohén（科亥恩）]]
+- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh（榭列姆雅¯°），Yəhūkhal（耶胡¯桦勒）的父亲]]
+- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh（榭列姆雅¯°），Ḥănanyāh（海˘纳恩雅¯°）的父亲]]
 
 ## 我们从哪里知道
 

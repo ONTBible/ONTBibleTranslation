@@ -1,4 +1,4 @@
-# Yəhōḥānān，Yəhōshāfāt 的军队首领
+# Yəhōḥānān（耶荷¯海¯纳¯恩），Yəhōshāfāt（耶荷¯沙¯法¯特）的军队首领
 
 ## 读音
 
@@ -9,28 +9,28 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəhōḥānān* / יְהוֹחָנָן）的意思是“**YHWH** 施了恩惠”。
+（*Yəhōḥānān* / יְהוֹחָנָן）（耶荷¯海¯纳¯恩）的意思是“**YHWH** 施了恩惠”。
 
 ## 在第一位旁边
 
-书里介绍 **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] 的军队时，先说 [[ʿAdnah|ʿAdnāh]]，接着说到 Yəhōḥānān，他“*在他旁边*”（*历代志下* 17:15）。[[Yehudah|Yəhūdāh]] 的军队里，他是第二位统领。
+书里介绍 **mèlèkh**（麦列赫） [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）的军队时，先说 [[ʿAdnah|ʿAdnāh]]（亚德纳¯°），接着说到 Yəhōḥānān（耶荷¯海¯纳¯恩），他“*在他旁边*”（*历代志下* 17:15）。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的军队里，他是第二位统领。
 
-他也被称作“***sař***”，就是长官。名单上有五个带兵的人，文本只在他们两个的名字上加了这个词。Yəhōḥānān 率领二十八万人。他的父亲是谁，他是哪座城的人，都没有写。
+他也被称作“***sař***（萨尔）”，就是长官。名单上有五个带兵的人，文本只在他们两个的名字上加了这个词。Yəhōḥānān（耶荷¯海¯纳¯恩）率领二十八万人。他的父亲是谁，他是哪座城的人，都没有写。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|ʾĂmařyāh 家族的 Yəhōḥānān]]
-- [[Yehoḥanan-de-la-famille-de-Bevay|Bévay 家族的 Yəhōḥānān]]
-- [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān，ʾÈlyāshīv 的儿子]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān，Məshèlèmyāhū 的儿子]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān，Tōviyyāh 的儿子]]
-- [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān，出席城墙庆典的人]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān，Yishmāʿéʾl 的父亲]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān，ʿĂzařyāhū 的父亲]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|ʾĂmařyāh（阿˘玛尔雅¯°）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
+- [[Yehoḥanan-de-la-famille-de-Bevay|Bévay（贝瓦伊）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
+- [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān（耶荷¯海¯纳¯恩），ʾÈlyāshīv（艾勒雅¯席¯弗）的儿子]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（耶荷¯海¯纳¯恩），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān（耶荷¯海¯纳¯恩），Tōviyyāh（托¯维伊雅¯°）的儿子]]
+- [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān（耶荷¯海¯纳¯恩），出席城墙庆典的人]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān（耶荷¯海¯纳¯恩），Yishmāʿéʾl（易什玛¯蔼′勒）的父亲]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān（耶荷¯海¯纳¯恩），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 

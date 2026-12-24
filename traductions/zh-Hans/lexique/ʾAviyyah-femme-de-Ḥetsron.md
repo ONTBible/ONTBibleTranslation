@@ -1,4 +1,4 @@
-# ʾĂviyyāh，Ḥètsřōn 的妻子
+# ʾĂviyyāh（阿˘维伊雅¯°），Ḥètsřōn（鹤茨啰¯恩）的妻子
 
 ## 读音
 
@@ -9,32 +9,32 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂviyyāh* / אֲבִיָּה）。这个名字的意思是“Yāh 是我的父亲”。*Yāh* 是 **YHWH** 的简短形式。男人和女人都有叫这个名字的。
+（*ʾĂviyyāh* / אֲבִיָּה）（阿˘维伊雅¯°）。这个名字的意思是“Yāh 是我的父亲”。*Yāh* 是 **YHWH** 的简短形式。男人和女人都有叫这个名字的。
 
 ## 父亲死后出生的孩子
 
-ʾĂviyyāh 是 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] 的 **ʾishshāh**。这一节一开头就是她丈夫的死，在 Kālév [[ʾEfratah|ʾÈfřāthāh]]。这个地方，别处再没有提过。
+ʾĂviyyāh（阿˘维伊雅¯°）是 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）的 **ʾishshāh**（以什沙¯°）。这一节一开头就是她丈夫的死，在 Kālév（卡¯莱弗） [[ʾEfratah|ʾÈfřāthāh]]（艾夫喇¯撒¯°）。这个地方，别处再没有提过。
 
-接着又说：“*她给他生了 [[ʾAshḥur|ʾAshḥūř]]，[[Teqoaʿ|Təqōaʿ]] 的父亲*”（*历代志上* 2:24）。这样看来，孩子出生时，[[Ḥetsron-fils-de-Perets|Ḥètsřōn]] 似乎已经不在了。人们还是把他算作 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] 的儿子。这句希伯来文读起来磕磕绊绊，有些译者是另一种理解。
+接着又说：“*她给他生了 [[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔），[[Teqoaʿ|Təqōaʿ]]（忒廓¯娅鄂）的父亲*”（*历代志上* 2:24）。这样看来，孩子出生时，[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）似乎已经不在了。人们还是把他算作 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）的儿子。这句希伯来文读起来磕磕绊绊，有些译者是另一种理解。
 
 ## 另见
 
-**ʾīsh**：[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]。
+**ʾīsh**（以¯什）：[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）。
 
-儿子：[[ʾAshḥur|ʾAshḥūř]]。
+儿子：[[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh，Bèkhèř 的儿子]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh，Shəmūʾél 的儿子]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh，Yāřovʿām 的儿子]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh，Řəḥavʿām 的儿子]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh，第八班的 kohén]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh，从 Bāvèl 回来的 kohén]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh（阿˘维伊雅¯°），Bèkhèř（别淮尔）的儿子]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh（阿˘维伊雅¯°），Shəmūʾél（舍穆¯埃勒）的儿子]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh（阿˘维伊雅¯°），Yāřovʿām（雅¯啰弗亚¯姆）的儿子]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh（阿˘维伊雅¯°），Řəḥavʿām（叻海弗亚¯姆）的儿子]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh（阿˘维伊雅¯°），第八班的 kohén（科亥恩）]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh（阿˘维伊雅¯°），从 Bāvèl（巴¯苇勒）回来的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

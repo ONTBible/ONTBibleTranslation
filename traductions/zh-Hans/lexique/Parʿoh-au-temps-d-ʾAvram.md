@@ -1,4 +1,4 @@
-# Pařʿoh，ʾAvřām 时代的
+# Pařʿoh（帕尔俄°），ʾAvřām（阿弗喇¯姆）时代的
 
 ## 读音
 
@@ -8,34 +8,34 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Pařʿoh* / פַּרְעֹה）。这个词是一个称号：[[Mitsrayim|Mitsřayim]] 众王的称号。圣经把它当作名字来用。这一位王自己叫什么，圣经没有说。
+（*Pařʿoh* / פַּרְעֹה）（帕尔俄°）。这个词是一个称号：[[Mitsrayim|Mitsřayim]]（米茨喇易姆）众王的称号。圣经把它当作名字来用。这一位王自己叫什么，圣经没有说。
 
 ## 太美的女人
 
-[[Kenaʿan|Kənaʿan]] 闹起了严重的饥荒。[[ʾAvraham|ʾAvřām]] 带着他的 **ʾishshāh** [[Sarai|Sāřay]] 下到 [[Mitsrayim|Mitsřayim]] 去。她很美，他怕有人为了夺走她而杀死他。所以他请她说自己是他的妹妹。
+[[Kenaʿan|Kənaʿan]]（柯纳亚恩）闹起了严重的饥荒。[[ʾAvraham|ʾAvřām]]（阿弗喇¯姆）带着他的 **ʾishshāh**（以什沙¯°） [[Sarai|Sāřay]]（萨¯喇伊）下到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）去。她很美，他怕有人为了夺走她而杀死他。所以他请她说自己是他的妹妹。
 
-Pařʿoh 的 **sāřīm**，他的高官们，看见了她，就在他面前称赞她。她被带进他的宫里（*创世记* 12:15）。因为她，[[ʾAvram|ʾAvřām]] 得到了羊和牛、驴、仆人、女仆和骆驼。
+Pařʿoh（帕尔俄°）的 **sāřīm**（萨¯哩¯姆），他的高官们，看见了她，就在他面前称赞她。她被带进他的宫里（*创世记* 12:15）。因为她，[[ʾAvram|ʾAvřām]]（阿弗喇¯姆）得到了羊和牛、驴、仆人、女仆和骆驼。
 
 ## “你为什么没有告诉我？”
 
-于是 **YHWH** 为了 [[Sarai|Sāřay]]，用“*沉重的打击*”击打 Pařʿoh 和他的家（*创世记* 12:17）。那是什么打击，Pařʿoh 又是怎样明白原因的，文本都没有说。
+于是 **YHWH** 为了 [[Sarai|Sāřay]]（萨¯喇伊），用“*沉重的打击*”击打 Pařʿoh（帕尔俄°）和他的家（*创世记* 12:17）。那是什么打击，Pařʿoh（帕尔俄°）又是怎样明白原因的，文本都没有说。
 
-他把 [[ʾAvram|ʾAvřām]] 叫来，问了三个问题：你做了什么，为什么没有告诉我，为什么说“*她是我的妹妹*”？[[ʾAvram|ʾAvřām]] 有没有回答，没有记下来。Pařʿoh 把 [[Sarai|Sāřay]] 还给他：“*带她走吧*”（*创世记* 12:19）。然后他吩咐了手下的人。==[[ʾAvram|ʾAvřām]] 就和他的 **ʾishshāh**，带着他所有的一切，被送走了。==
+他把 [[ʾAvram|ʾAvřām]]（阿弗喇¯姆）叫来，问了三个问题：你做了什么，为什么没有告诉我，为什么说“*她是我的妹妹*”？[[ʾAvram|ʾAvřām]]（阿弗喇¯姆）有没有回答，没有记下来。Pařʿoh（帕尔俄°）把 [[Sarai|Sāřay]]（萨¯喇伊）还给他：“*带她走吧*”（*创世记* 12:19）。然后他吩咐了手下的人。==[[ʾAvram|ʾAvřām]]（阿弗喇¯姆）就和他的 **ʾishshāh**（以什沙¯°），带着他所有的一切，被送走了。==
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Parʿoh-de-la-sortie-de-Mitsrayim|离开 Mitsřayim 时的 Pařʿoh]]
-- [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh，Shəlomoh 时代的]]
-- [[Parʿoh-au-temps-de-Yosef|Pařʿoh，Yōséf 时代的]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh，Ḥizqiyyāhū 时代的]]
-- [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh，酒杯故事里的那一位]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh，Bithyāh 的父亲]]
-- [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh，把男孩扔进河里的那一位]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh，Tsidqiyyāhū 时代的 Ḥofřaʿ]]
+- [[Parʿoh-de-la-sortie-de-Mitsrayim|离开 Mitsřayim（米茨喇易姆）时的 Pařʿoh（帕尔俄°）]]
+- [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh（帕尔俄°），Shəlomoh（舍罗摩°）时代的]]
+- [[Parʿoh-au-temps-de-Yosef|Pařʿoh（帕尔俄°），Yōséf（约¯塞夫）时代的]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（帕尔俄°），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时代的]]
+- [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh（帕尔俄°），酒杯故事里的那一位]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh（帕尔俄°），Bithyāh（比思雅¯°）的父亲]]
+- [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh（帕尔俄°），把男孩扔进河里的那一位]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（帕尔俄°），Tsidqiyyāhū（齐德季伊雅¯胡¯）时代的 Ḥofřaʿ（豁夫喇鄂）]]
 
 ## 我们从哪里知道
 

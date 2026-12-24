@@ -1,4 +1,4 @@
-# Řəʾūvén 支派的 Zəkhařyāhū
+# Řəʾūvén（叻乌¯韦恩）支派的 Zəkhařyāhū（泽桦尔雅¯胡¯）
 
 ## 读音
 
@@ -10,30 +10,30 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zəkhařyāhū* / זְכַרְיָהוּ）。这个名字的意思是“Yāh 记起了”，来自动词 *zākhař*，记起。*Yāh* 是 **YHWH** 的简短形式。
+（*Zəkhařyāhū* / זְכַרְיָהוּ）（泽桦尔雅¯胡¯）。这个名字的意思是“Yāh 记起了”，来自动词 *zākhař*，记起。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 名册上的第二个
 
-[[Reʾuven|Řəʾūvén]] 的宗族一家一家登记在名册上。[[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél]] 是首领。Zəkhařyāhū 紧接在他后面（*历代志上* 5:7）。
+[[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）的宗族一家一家登记在名册上。[[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél]]（耶依¯埃勒）是首领。Zəkhařyāhū（泽桦尔雅¯胡¯）紧接在他后面（*历代志上* 5:7）。
 
-这一节没有写他的父亲，也没有写他的城。下一节讲的是第三个人 [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]] 的土地。关于 Zəkhařyāhū，我们只有名字和位置。
+这一节没有写他的父亲，也没有写他的城。下一节讲的是第三个人 [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]]（别拉鄂）的土地。关于 Zəkhařyāhū（泽桦尔雅¯胡¯），我们只有名字和位置。
 
 ## 同名的人
 
 另有十个人也叫这个名字。
 
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū，ʿUzziyyāhū 时代的]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū，Yoʾshiyyāhū 时期的圣殿主管]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū，ʾĀsāf 的后代]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū，Bənāyāh 的儿子]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū，Məshèlèmyāhū 的儿子]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū，Yishshiyyāh 的儿子]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū，Yəhōshāfāt 的儿子]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū，Yəvèřèkhyāhū 的儿子]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū，Ḥosāh 的儿子]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū，Yiddō 的父亲]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū（泽桦尔雅¯胡¯），ʿUzziyyāhū（伍兹济伊雅¯胡¯）时代的]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū（泽桦尔雅¯胡¯），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期的圣殿主管]]
+- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū（泽桦尔雅¯胡¯），ʾĀsāf（阿¯萨¯夫）的后代]]
+- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū（泽桦尔雅¯胡¯），Bənāyāh（伯纳¯雅¯°）的儿子]]
+- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū（泽桦尔雅¯胡¯），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū（泽桦尔雅¯胡¯），Yishshiyyāh（易什席伊雅¯°）的儿子]]
+- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū（泽桦尔雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū（泽桦尔雅¯胡¯），Yəvèřèkhyāhū（耶苇咧赫雅¯胡¯）的儿子]]
+- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū（泽桦尔雅¯胡¯），Ḥosāh（豁萨¯°）的儿子]]
+- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū（泽桦尔雅¯胡¯），Yiddō（易德多¯）的父亲]]
 
 ## 我们从哪里知道
 

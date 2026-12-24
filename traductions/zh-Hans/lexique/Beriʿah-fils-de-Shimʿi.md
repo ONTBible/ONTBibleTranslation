@@ -1,4 +1,4 @@
-# Bəřīʿāh，Shimʿī 的儿子
+# Bəřīʿāh（伯哩¯亚¯°），Shimʿī（席姆依¯）的儿子
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（[[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]] / בְּרִיעָה）：我们不知道这个名字是什么意思。另一个 [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]] 得这个名字，是因为苦难，*řāʿāh*，进了他父亲的家（*历代志上* 7:23）。
+（[[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]]（伯哩¯亚¯°） / בְּרִיעָה）：我们不知道这个名字是什么意思。另一个 [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]]（伯哩¯亚¯°）得这个名字，是因为苦难，*řāʿāh*，进了他父亲的家（*历代志上* 7:23）。
 
 ## 儿子太少
 
-Bəřīʿāh 是 [[Shimʿi-fils-de-Gereshon|Shimʿī]] 的第四个儿子，也是最小的（*历代志上* 23:10）。在 [[Lewi|Ləwiyyim]] 当中，每个家族成为一家，各担一份职事。但是 Bəřīʿāh 和他的兄弟 [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]]“*没有很多儿子*”。所以把他们合在一起，算作一家（*历代志上* 23:11）。他们的两个哥哥没有这个问题。
+Bəřīʿāh（伯哩¯亚¯°）是 [[Shimʿi-fils-de-Gereshon|Shimʿī]]（席姆依¯）的第四个儿子，也是最小的（*历代志上* 23:10）。在 [[Lewi|Ləwiyyim]]（乐威伊易姆）当中，每个家族成为一家，各担一份职事。但是 Bəřīʿāh（伯哩¯亚¯°）和他的兄弟 [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]]（耶伍¯什）“*没有很多儿子*”。所以把他们合在一起，算作一家（*历代志上* 23:11）。他们的两个哥哥没有这个问题。
 
 ## 另见
 
-家人：父亲 [[Shimʿi-fils-de-Gereshon|Shimʿī]]。
+家人：父亲 [[Shimʿi-fils-de-Gereshon|Shimʿī]]（席姆依¯）。
 
-兄弟：[[Yaḥat-fils-de-Shimʿi|Yaḥath]]、[[Zizah|Zīzāh]] 和 [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]]。
+兄弟：[[Yaḥat-fils-de-Shimʿi|Yaḥath]]（雅海思）、[[Zizah|Zīzāh]]（济¯扎¯°）和 [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]]（耶伍¯什）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh，在 ʾAyyālōn 的首领]]
-- [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh，ʾÈfřayim 的儿子]]
-- [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh，ʾĀshéř 的儿子]]
+- [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh（伯哩亚¯°），在 ʾAyyālōn（阿伊雅¯罗¯恩）的首领]]
+- [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh（伯哩¯亚¯°），ʾÈfřayim（艾夫喇易姆）的儿子]]
+- [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh（伯哩¯亚¯°），ʾĀshéř（阿¯谢尔）的儿子]]
 
 ## 我们从哪里知道
 

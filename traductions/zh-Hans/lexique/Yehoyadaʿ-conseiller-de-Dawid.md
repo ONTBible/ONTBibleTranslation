@@ -1,4 +1,4 @@
-# Yəhōyādāʿ，Dāwid 的谋士
+# Yəhōyādāʿ（耶荷¯雅¯达¯鄂），Dāwid（达¯威德）的谋士
 
 ## 读音
 
@@ -8,25 +8,25 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəhōyādāʿ* / יְהוֹיָדָע）的意思是“**YHWH** 知道”。
+（*Yəhōyādāʿ* / יְהוֹיָדָע）（耶荷¯雅¯达¯鄂）的意思是“**YHWH** 知道”。
 
-## ʾĂḥīthofèl 之后
+## ʾĂḥīthofèl（阿˘希¯梭斐勒）之后
 
-[[Dawid|Dāwid]] 最听得进话的谋士，是 [[ʾAḥitofel|ʾĂḥīthofèl]]。他背叛了 [[Dawid|Dāwid]]，去跟随造反的儿子 [[ʾAvshalom|ʾAvshālōm]]。后来他见自己的主意没有人听了，就上吊死了（*撒母耳记下* 17:23）。得有人接替他。“[[ʾAḥitofel|ʾĂḥīthofèl]] *之后，是 [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]] 的儿子 Yəhōyādāʿ，和 [[ʾEvyatar|ʾÈvyāthāř]]*”（*历代志上* 27:34）。可见是两个人接了他的位置。[[ʾEvyatar|ʾÈvyāthāř]] 是 **kohén**，在祭坛供职的人。至于 Yəhōyādāʿ，我们只知道他的名字和他的父亲。
+[[Dawid|Dāwid]]（达¯威德）最听得进话的谋士，是 [[ʾAḥitofel|ʾĂḥīthofèl]]（阿˘希¯梭斐勒）。他背叛了 [[Dawid|Dāwid]]（达¯威德），去跟随造反的儿子 [[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）。后来他见自己的主意没有人听了，就上吊死了（*撒母耳记下* 17:23）。得有人接替他。“[[ʾAḥitofel|ʾĂḥīthofèl]]（阿˘希¯梭斐勒）*之后，是 [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]]（伯纳¯雅¯胡¯）的儿子 Yəhōyādāʿ（耶荷¯雅¯达¯鄂），和 [[ʾEvyatar|ʾÈvyāthāř]]*（艾弗雅¯撒¯尔）”（*历代志上* 27:34）。可见是两个人接了他的位置。[[ʾEvyatar|ʾÈvyāthāř]]（艾弗雅¯撒¯尔）是 **kohén**（科亥恩），在祭坛供职的人。至于 Yəhōyādāʿ（耶荷¯雅¯达¯鄂），我们只知道他的名字和他的父亲。
 
 ## 另见
 
-家人：父亲 [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]]。
+家人：父亲 [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]]（伯纳¯雅¯胡¯）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Yehoyadaʿ-kohen-avant-Tsefanyah|Yəhōyādāʿ，在 Tsəfanyāh 以前的 kohén]]
-- [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ，Yəhōshèvaʿ 的丈夫]]
-- [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ，Bənāyāhū 的父亲]]
+- [[Yehoyadaʿ-kohen-avant-Tsefanyah|Yəhōyādāʿ（耶荷¯雅¯达¯鄂），在 Tsəfanyāh（策法恩雅¯°）以前的 kohén（科亥恩）]]
+- [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ（耶荷¯雅¯达¯鄂），Yəhōshèvaʿ（耶荷¯榭瓦鄂）的丈夫]]
+- [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ（耶荷¯雅¯达¯鄂），Bənāyāhū（伯纳¯雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 

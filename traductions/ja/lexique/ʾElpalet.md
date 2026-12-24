@@ -1,4 +1,4 @@
-# ʾÈlpālèt
+# ʾÈlpālèt（エㇽ゚パーレ゚ㇳ）
 
 ## 発音
 
@@ -7,19 +7,19 @@
 - *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
 - *t*：語の終わりでも聞こえます。「ト」のように母音をつけず、*t*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÈlpālèt* / אֶלְפָּלֶט)は「**ʾÉl**は救出」という意味です。**ʾÉl**は神の名の一つです。
+(*ʾÈlpālèt* / אֶלְפָּלֶט)（エㇽ゚パーレ゚ㇳ）は「**ʾÉl**（エーㇽ゚）は救出」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## 二人の兄弟に、ほとんど一つの名
 
-[[Dawid|Dāwid]]には、[[Yerushalayim|Yəřūshālayim]]で生まれた息子が大勢います。ʾÈlpālètはその一人です。*歴代誌上* 14:5は、彼の名をこう書いています。*歴代誌上* 3:6は、もっと長く[[ʾElifalet|ʾĔlīfālèt]]と書きます。ところが、同じ一覧の最後の息子も、この長い名を持っています（*歴代誌上* 3:8）。それなら[[Dawid|Dāwid]]は、同じ名を二度つけたことになります。*サムエル記下* 5:14-16の話は同じ家族を挙げていますが、[[ʾElifalet|ʾĔlīfālèt]]は最後の一人だけです。この違いを、本文は説明していません。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）には、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で生まれた息子が大勢います。ʾÈlpālèt（エㇽ゚パーレ゚ㇳ）はその一人です。*歴代誌上* 14:5は、彼の名をこう書いています。*歴代誌上* 3:6は、もっと長く[[ʾElifalet|ʾĔlīfālèt]]（エ˘リ゚ーファーレ゚ㇳ）と書きます。ところが、同じ一覧の最後の息子も、この長い名を持っています（*歴代誌上* 3:8）。それなら[[Dawid|Dāwid]]（ダーウィㇳ゙）は、同じ名を二度つけたことになります。*サムエル記下* 5:14-16の話は同じ家族を挙げていますが、[[ʾElifalet|ʾĔlīfālèt]]（エ˘リ゚ーファーレ゚ㇳ）は最後の一人だけです。この違いを、本文は説明していません。
 
 ## あわせて読む
 
-家：父[[Dawid|Dāwid]]。
+家：父[[Dawid|Dāwid]]（ダーウィㇳ゙）。
 
-兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]、[[Kilʾav|Kilʾāv]]、[[ʾAvshalom|ʾAvshālōm]]、[[ʾAdoniyyah|ʾĂdoniyyāhū]]、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]、[[Yitreʿam|Yithřəʿām]]、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]、[[Shovav-fils-de-Dawid|Shōvāv]]、[[Natan-fils-de-Dawid|Nāthān]]、[[Shelomoh|Shəlomoh]]、[[Yivḥar|Yivḥāř]]、[[ʾElishuaʿ|ʾĔlīshūaʿ]]、ほか。
+兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）、[[Kilʾav|Kilʾāv]]（キㇽ゚アーヴ）、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（シェ˘ファㇳヤー）、[[Yitreʿam|Yithřəʿām]]（イィㇲ゚レ˘ʿアーㇺ）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（シャㇺムーァʿ）、[[Shovav-fils-de-Dawid|Shōvāv]]（ショーヴァーヴ）、[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、[[Yivḥar|Yivḥāř]]（イィヴʿハーㇽ）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（エ˘リ゚ーシューァʿ）、ほか。
 
 ## どうして分かるのか
 

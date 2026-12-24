@@ -1,4 +1,4 @@
-# Yəhallèlʾél，ʿĂzařyāhū 的父亲
+# Yəhallèlʾél（耶哈勒列勒埃勒），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲
 
 ## 读音
 
@@ -9,23 +9,23 @@
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 - *ll*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəhallèlʾél* / יְהַלֶּלְאֵל）的意思是“他要赞美上帝”。里面能听出 *hallél*，赞美，就是 *haləlū-Yāh*（“哈利路亚”）的动词。
+（*Yəhallèlʾél* / יְהַלֶּלְאֵל）（耶哈勒列勒埃勒）的意思是“他要赞美上帝”。里面能听出 *hallél*，赞美，就是 *haləlū-Yāh*（“哈利路亚”）的动词。
 
 ## 会唱歌的名字
 
-Yəhallèlʾél 属于 [[Merari|Məřāřī]] 这一支。他的儿子 [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]] 帮着洁净 **YHWH** 的殿（*历代志下* 29:12）。工作做完了，王叫 [[Lewi|Ləwiyyim]] 用 [[Dawid|Dāwid]] 的话“*赞美 **YHWH***”。文本在这里两次用了动词 *hallél*（*历代志下* 29:30）。Yəhallèlʾél 那时还在不在世，能不能听见，我们不知道。
+Yəhallèlʾél（耶哈勒列勒埃勒）属于 [[Merari|Məřāřī]]（默喇¯哩¯）这一支。他的儿子 [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]]（亚˘扎尔雅¯胡¯）帮着洁净 **YHWH** 的殿（*历代志下* 29:12）。工作做完了，王叫 [[Lewi|Ləwiyyim]]（乐威伊易姆）用 [[Dawid|Dāwid]]（达¯威德）的话“*赞美 **YHWH***”。文本在这里两次用了动词 *hallél*（*历代志下* 29:30）。Yəhallèlʾél（耶哈勒列勒埃勒）那时还在不在世，能不能听见，我们不知道。
 
 ## 另见
 
-儿子：[[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]]。
+儿子：[[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]]（亚˘扎尔雅¯胡¯）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél，Zīf 的父亲]]
+- [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél（耶哈勒列勒埃勒），Zīf（济¯夫）的父亲]]
 
 ## 我们从哪里知道
 

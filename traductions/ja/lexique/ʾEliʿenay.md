@@ -1,4 +1,4 @@
-# ʾĔlīʿénay
+# ʾĔlīʿénay（エ˘リ゚ーʿエーナィ）
 
 ## 発音
 
@@ -7,19 +7,19 @@
 - *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĔlīʿénay* / אֱלִיעֵינַי)。おそらくʾÈlyōʿénay、「わたしの目は**YHWH**に向かう」の短い形です。
+(*ʾĔlīʿénay* / אֱלִיעֵינַי)（エ˘リ゚ーʿエーナィ）。おそらくʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）、「わたしの目は**YHWH**に向かう」の短い形です。
 
 ## 四番目の息子
 
-ʾĔlīʿénayは、[[Binyamin|Binyāmin]]の部族の[[Shimʿi-pere-de-Yaqim|Shimʿī]]の九人の息子の一人です（*歴代誌上* 8:20）。この名の長い形は、何人もの人が持っています。そのうち二人は、[[Bavel|Bāvèl]]からの帰還の後に、よその国の女性をめとりました（*エズラ記* 10:22と10:27）。短い形を持つのは彼だけです。一覧は彼の名を[[Zavdi-fils-de-Shimʿi|Zavdī]]と[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]の間に挙げて、次へ進みます。
+ʾĔlīʿénay（エ˘リ゚ーʿエーナィ）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）の九人の息子の一人です（*歴代誌上* 8:20）。この名の長い形は、何人もの人が持っています。そのうち二人は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後に、よその国の女性をめとりました（*エズラ記* 10:22と10:27）。短い形を持つのは彼だけです。一覧は彼の名を[[Zavdi-fils-de-Shimʿi|Zavdī]]（ザヴディー）と[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（ツィッレ゚˘サ゚ィ）の間に挙げて、次へ進みます。
 
 ## あわせて読む
 
-家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]。
+家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]、[[Zikhri-fils-de-Shimʿi|Zikhřī]]、[[Zavdi-fils-de-Shimʿi|Zavdī]]、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]、[[Beraʾyah|Bəřāʾyāh]]、[[Shimrat|Shimřāth]]。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（ヤーʿキーㇺ）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（ズィッㇶリー）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（ザヴディー）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（ツィッレ゚˘サ゚ィ）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（ʿア˘ダーヤー）、[[Beraʾyah|Bəřāʾyāh]]（ベ˘ラーʾヤー）、[[Shimrat|Shimřāth]]（シㇺラーㇲ゚）。
 
 ## どうして分かるのか
 

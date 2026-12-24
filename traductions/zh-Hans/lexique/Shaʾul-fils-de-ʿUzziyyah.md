@@ -1,4 +1,4 @@
-# Shāʾūl，ʿUzziyyāh 的儿子
+# Shāʾūl（沙¯乌¯勒），ʿUzziyyāh（伍兹济伊雅¯°）的儿子
 
 ## 读音
 
@@ -8,30 +8,30 @@
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shāʾūl* / שָׁאוּל）。这个名字的意思是“求来的”：求来的孩子。[[Yisraʾel|Yisřāʾél]] 的第一位 **mèlèkh** 也叫这个名字。
+（*Shāʾūl* / שָׁאוּל）（沙¯乌¯勒）。这个名字的意思是“求来的”：求来的孩子。[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的第一位 **mèlèkh**（麦列赫）也叫这个名字。
 
-## Shāʾūl 还是 Yōʾél？
+## Shāʾūl（沙¯乌¯勒）还是 Yōʾél（约¯埃勒）？
 
-这个 Shāʾūl 属于 [[Lewi|Léwī]] 支派，[[Qehat|Qəhāth]] 家族。他的父亲是 [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh]]（*历代志上* 6:9 (6:24)）。
+这个 Shāʾūl（沙¯乌¯勒）属于 [[Lewi|Léwī]]（莱威¯）支派，[[Qehat|Qəhāth]]（客哈¯思）家族。他的父亲是 [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh]]（伍兹济伊雅¯°；*历代志上* 6:9 (6:24)）。
 
-同一个家族又写了第二遍，这次从歌手 [[Heman-le-chanteur|Hémān]] 往上数。在 Shāʾūl 的位置上，写的是 ʿĂzařyāh 的儿子 [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]]（*历代志上* 6:21 (6:36)）。是一个人有两个名字，还是抄错了？凭文本无法选择。
+同一个家族又写了第二遍，这次从歌手 [[Heman-le-chanteur|Hémān]]（亥玛¯恩）往上数。在 Shāʾūl（沙¯乌¯勒）的位置上，写的是 ʿĂzařyāh（亚˘扎尔雅¯°）的儿子 [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]]（约¯埃勒；*历代志上* 6:21 (6:36)）。是一个人有两个名字，还是抄错了？凭文本无法选择。
 
 ## 另见
 
-家人：父亲 [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh]]。
+家人：父亲 [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh]]（伍兹济伊雅¯°）。
 
-儿子：[[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]]。
+儿子：[[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]]（艾勒喀¯纳¯°）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Shaʾul-de-Tarsos|Tarsos 的 Shāʾūl]]
-- [[Shaʾul-fils-de-Qish|Shāʾūl，Qīsh 的儿子]]
-- [[Shaʾul-fils-de-Shimʿon|Shāʾūl，Shimʿōn 的儿子]]
-- [[Shaʾul-melekh-d-ʾEdom|Shāʾūl，ʾĔdōm 的 mèlèkh]]
+- [[Shaʾul-de-Tarsos|Tarsos（塔洱索斯）的 Shāʾūl（沙¯乌¯勒）]]
+- [[Shaʾul-fils-de-Qish|Shāʾūl（沙¯乌¯勒），Qīsh（季¯什）的儿子]]
+- [[Shaʾul-fils-de-Shimʿon|Shāʾūl（沙¯乌¯勒），Shimʿōn（席姆俄¯恩）的儿子]]
+- [[Shaʾul-melekh-d-ʾEdom|Shāʾūl（沙¯乌¯勒），ʾĔdōm（艾˘多¯姆）的 mèlèkh（麦列赫）]]
 
 ## 我们从哪里知道
 

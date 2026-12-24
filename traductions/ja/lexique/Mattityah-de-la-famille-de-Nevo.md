@@ -1,4 +1,4 @@
-# Mattithyāh、Nəvōの一族の人
+# Mattithyāh（マッティㇲ゚ヤー）、Nəvō（ネ˘ヴォー）の一族の人
 
 ## 発音
 
@@ -8,23 +8,23 @@
 - *h*：語の終わりでは聞こえません。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mattithyāh* / מַתִּתְיָה)は「Yāhの贈り物」という意味です。Yāhは**YHWH**の短い形です。
+(*Mattithyāh* / מַתִּתְיָה)（マッティㇲ゚ヤー）は「Yāhの贈り物」という意味です。Yāhは**YHWH**の短い形です。
 
-## ʿÈzřāʾのそばに立つ、別の人
+## ʿÈzřāʾ（ʿエㇲ゙ラーʾ）のそばに立つ、別の人
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]が木の壇の上に立って、民にTōřāhを読み聞かせる日、[[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]]という人が、その右にいます（*ネヘミヤ記* 8:4）。同じ人なのかどうかは分かりません。この項目の人は、[[Nevo|Nəvō]]の出です。よその国の女性と結婚した、この土地の七人の男の二番目で、[[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél]]の次にいます（*エズラ記* 10:43）。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）が木の壇の上に立って、民にTōřāh（トーラー）を読み聞かせる日、[[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]]（マッティㇲ゚ヤー）という人が、その右にいます（*ネヘミヤ記* 8:4）。同じ人なのかどうかは分かりません。この項目の人は、[[Nevo|Nəvō]]（ネ˘ヴォー）の出です。よその国の女性と結婚した、この土地の七人の男の二番目で、[[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél]]（イェ˘ʿイーエーㇽ゚）の次にいます（*エズラ記* 10:43）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Mattityah-choisi-par-le-sort|Mattithyāh、くじで選ばれた人]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh、ʿÈzřāʾの右に立つ人]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh、Shallūmの息子]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh、Shimʿīの息子]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh、ʿĀmōsの息子]]
+- [[Mattityah-choisi-par-le-sort|Mattithyāh（マッティㇲ゚ヤー）、くじで選ばれた人]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh（マッティㇲ゚ヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の右に立つ人]]
+- [[Mattityah-fils-de-Shallum|Mattithyāh（マッティㇲ゚ヤー）、Shallūm（シャッル゚ーㇺ）の息子]]
+- [[Mattityah-fils-de-Shimʿi|Mattithyāh（マッティㇲ゚ヤー）、Shimʿī（シㇺʿイー）の息子]]
+- [[Mattityah-fils-de-ʿAmos|Mattithyāh（マッティㇲ゚ヤー）、ʿĀmōs（ʿアーモーㇲ）の息子]]
 
 ## どうして分かるのか
 

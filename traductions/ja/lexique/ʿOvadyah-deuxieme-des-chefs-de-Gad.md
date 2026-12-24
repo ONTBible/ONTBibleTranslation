@@ -1,4 +1,4 @@
-# ʿOvadyāh、Gādの長たちの二番目
+# ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Gād（ガーㇳ゙）の長たちの二番目
 
 ## 発音
 
@@ -8,28 +8,28 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿOvadyāh* / עֹבַדְיָה)は「Yāhに仕える者」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʿOvadyāh* / עֹבַדְיָה)（ʿオヴァㇳ゙ヤー）は「Yāhに仕える者」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 二番目
 
-[[Gad-fils-de-Yaʿaqov|Gād]]の長たちの一覧で、ʿOvadyāhは「*二番目*」、[[ʿEzer-premier-des-chefs-de-Gad|ʿÉzèř]]のすぐ後です（*歴代誌上* 12:10 (12:9)）。本文は、この男たちにどれほどの力があるかを言います。「*小さい者も百に対して一人、大きい者は千に対して*」（*歴代誌上* 12:15 (12:14)）。いちばん弱い者でも百人の敵に立ち向かう。あるいは、百人を率いる。ヘブライ語は、どちらも許しています。
+[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）の長たちの一覧で、ʿOvadyāh（ʿオヴァㇳ゙ヤー）は「*二番目*」、[[ʿEzer-premier-des-chefs-de-Gad|ʿÉzèř]]（ʿエーゼㇽ）のすぐ後です（*歴代誌上* 12:10 (12:9)）。本文は、この男たちにどれほどの力があるかを言います。「*小さい者も百に対して一人、大きい者は千に対して*」（*歴代誌上* 12:15 (12:14)）。いちばん弱い者でも百人の敵に立ち向かう。あるいは、百人を率いる。ヘブライ語は、どちらも許しています。
 
-[[Gad-fils-de-Yaʿaqov|Gād]]の地は[[Yarden|Yařdén]]の東にあります。ですから、[[Dawid|Dāwid]]のもとへ行くには、川を渡らなければなりませんでした。
+[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）の地は[[Yarden|Yařdén]]（ヤㇽデーン）の東にあります。ですから、[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとへ行くには、川を渡らなければなりませんでした。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh、Yəhōshāfātの時代の長]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh、Zəřubbāvèlの子孫]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh、ʾĀtsélの息子]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh、Shəmaʿyāhの息子]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh、Yizřaḥyāhの息子]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh、Yəḥīʾélの息子]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh、誓約に印を押したkohén]]
-- [[ʿOvadyah|ʿOvadyāh、nāvīʾ]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、ʾĀtsél（アーツェーㇽ゚）の息子]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）の息子]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、誓約に印を押したkohén（コヘーン）]]
+- [[ʿOvadyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、nāvīʾ（ナーヴィーʾ）]]
 
 ## どうして分かるのか
 

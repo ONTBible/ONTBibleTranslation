@@ -1,4 +1,4 @@
-# Shəḥařyāh
+# Shəḥařyāh（シェ˘ʿハㇽヤー）
 
 ## 発音
 
@@ -10,19 +10,19 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəḥařyāh* / שְׁחַרְיָה)。名の終わりは*Yāh*、**YHWH**の短い形です。初めの部分は動詞*shāḥař*、朝早くから探す、から来ています。意味は「Yāhは探し求めた」となりそうです。
+(*Shəḥařyāh* / שְׁחַרְיָה)（シェ˘ʿハㇽヤー）。名の終わりは*Yāh*、**YHWH**の短い形です。初めの部分は動詞*shāḥař*、朝早くから探す、から来ています。意味は「Yāhは探し求めた」となりそうです。
 
 ## 夜明けに探す
 
-この動詞は「あけぼの」という語から来ています。見つけるために早く起きる人の、熱心さを言います。Shəḥařyāhは、[[Binyamin|Binyāmin]]の部族の[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]の二番目の息子です（*歴代誌上* 8:26）。同じ一覧の[[Shaḥarayim|Shaḥăřayim]]も、あけぼのに近い名を持っています。この息子については、ほかに何も書かれていません。
+この動詞は「あけぼの」という語から来ています。見つけるために早く起きる人の、熱心さを言います。Shəḥařyāh（シェ˘ʿハㇽヤー）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）の二番目の息子です（*歴代誌上* 8:26）。同じ一覧の[[Shaḥarayim|Shaḥăřayim]]（シャʿハ˘ライィㇺ）も、あけぼのに近い名を持っています。この息子については、ほかに何も書かれていません。
 
 ## あわせて読む
 
-家：父[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]。
+家：父[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）。
 
-兄弟：[[Shamsheray|Shamshəřay]]、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]、[[Yaʿareshyah|Yaʿăřèshyāh]]、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]。
+兄弟：[[Shamsheray|Shamshəřay]]（シャㇺシェ˘ラィ）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]（ʿア˘サ゚ㇽ゚ヤー）、[[Yaʿareshyah|Yaʿăřèshyāh]]（ヤʿア˘レㇱヤー）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（エーリ゚ッヤー）、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）。
 
 ## どうして分かるのか
 

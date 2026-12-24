@@ -1,4 +1,4 @@
-# Shammay、ʾŌnāmの息子
+# Shammay（シャㇺマィ）、ʾŌnām（オーナーㇺ）の息子
 
 ## 発音
 
@@ -7,30 +7,30 @@
 - *sh*：「シャ」の最初の音です。
 - *mm*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shammay* / שַׁמַּי)。この名の意味は分かっていません。
+(*Shammay* / שַׁמַּי)（シャㇺマィ）。この名の意味は分かっていません。
 
 ## 二人兄弟の兄
 
-Shammayと[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]は、[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]の二人の息子です（*歴代誌上* 2:28）。この書は、まずShammayの家族を語ります。それから戻って、もう一人のことを語り、「*Shammayの兄弟[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]*」と呼びます（*歴代誌上* 2:32）。つまり、目印になっているのはShammayのほうなのです。
+Shammay（シャㇺマィ）と[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（ヤーダーʿァ）は、[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（オーナーㇺ）の二人の息子です（*歴代誌上* 2:28）。この書は、まずShammay（シャㇺマィ）の家族を語ります。それから戻って、もう一人のことを語り、「*Shammay（シャㇺマィ）の兄弟[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]*（ヤーダーʿァ）」と呼びます（*歴代誌上* 2:32）。つまり、目印になっているのはShammay（シャㇺマィ）のほうなのです。
 
-もう一人の[[Shammay-fils-de-Reqem|Shammay]]が、数節先の、[[Kalev-fils-de-Ḥetsron|Kālév]]の子孫の中に出てきます。その父は[[Reqem-fils-de-Ḥevron|Řèqèm]]といいます。
+もう一人の[[Shammay-fils-de-Reqem|Shammay]]（シャㇺマィ）が、数節先の、[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）の子孫の中に出てきます。その父は[[Reqem-fils-de-Ḥevron|Řèqèm]]（レʿケㇺ）といいます。
 
 ## あわせて読む
 
-家：父[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]。
+家：父[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（オーナーㇺ）。
 
-兄弟：[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]。
+兄弟：[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（ヤーダーʿァ）。
 
-子ども：[[Nadav-fils-de-Shammay|Nādāv]]、[[ʾAvishur|ʾĂvīshūř]]。
+子ども：[[Nadav-fils-de-Shammay|Nādāv]]（ナーダーヴ）、[[ʾAvishur|ʾĂvīshūř]]（ア˘ヴィーシューㇽ）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Shammay-fils-de-Mered|Shammay、Mèřèdの息子]]
-- [[Shammay-fils-de-Reqem|Shammay、Řèqèmの息子]]
+- [[Shammay-fils-de-Mered|Shammay（シャㇺマィ）、Mèřèd（メレㇳ゙）の息子]]
+- [[Shammay-fils-de-Reqem|Shammay（シャㇺマィ）、Řèqèm（レʿケㇺ）の息子]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Yōḥānān，Rēsa 的儿子
+# Yōḥānān（约¯海¯纳¯恩），Rēsa（唻¯萨）的儿子
 
 ## 读音
 
@@ -7,38 +7,38 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yōḥānān* / יוֹחָנָן | *Iōannas* / Ἰωαννᾶς）。希腊文把一个希伯来名字缩短了：“**YHWH** 施了恩惠”。*Yō* 是 **YHWH** 的简短形式。在 [[Yarden|Yařdén]] 让人浸入水中的那一位，也是这个名字。
+（*Yōḥānān* / יוֹחָנָן | *Iōannas* / Ἰωαννᾶς）（约¯海¯纳¯恩）。希腊文把一个希伯来名字缩短了：“**YHWH** 施了恩惠”。*Yō* 是 **YHWH** 的简短形式。在 [[Yarden|Yařdén]]（雅尔代恩）让人浸入水中的那一位，也是这个名字。
 
 ## 总督的孙子
 
-他的祖父 [[Zerubbavel|Zəřubbāvèl]] 把一部分百姓从 [[Bavel|Bāvèl]] 带回来，又重建了圣殿。Yōḥānān 是 [[Resa|Rēsa]] 的儿子（*路加福音* 3:27）。
+他的祖父 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）把一部分百姓从 [[Bavel|Bāvèl]]（巴¯苇勒）带回来，又重建了圣殿。Yōḥānān（约¯海¯纳¯恩）是 [[Resa|Rēsa]]（唻¯萨）的儿子（*路加福音* 3:27）。
 
-*历代志* 写出的 [[Zerubbavel|Zəřubbāvèl]] 的后代是另外一些人，其中没有 Yōḥānān。从 [[Resa|Rēsa]] 到 [[Yosef-epoux-de-Miryam|Yōséf]] 的父亲 [[ʿEli-fils-de-Mattat|ʿÉlī]]，这些名字只有 *路加福音* 写了出来。
+*历代志* 写出的 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）的后代是另外一些人，其中没有 Yōḥānān（约¯海¯纳¯恩）。从 [[Resa|Rēsa]]（唻¯萨）到 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）的父亲 [[ʿEli-fils-de-Mattat|ʿÉlī]]（蔼利¯），这些名字只有 *路加福音* 写了出来。
 
 ## 另见
 
-家人：父亲 [[Resa|Rēsa]]。
+家人：父亲 [[Resa|Rēsa]]（唻¯萨）。
 
-儿子：[[Ioda|Iōda]]。
+儿子：[[Ioda|Iōda]]（怡欧¯达）。
 
 ## 同名的人
 
 另有十二个人也叫这个名字。
 
-- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān，Binyāmin 的弓箭手]]
-- [[Yoḥanan-de-la-famille-du-kohen-gadol|kohén gādōl 家族的 Yōḥānān]]
-- [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān，Qāřéaḥ 的儿子]]
-- [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān，Yōyādāʿ 的儿子]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān，Yoʾshiyyāhū 的儿子]]
-- [[Yoḥanan-fils-de-Zavdai|Yōḥānān，Zavday 的儿子]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān，Zəkhařyāh 的儿子]]
-- [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān，ha-Qātān 的儿子]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān，ʾÈlyōʿénay 的儿子]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān，ʿĂzařyāh 的儿子]]
-- [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān，Gād 的第八位首领]]
-- [[Yoḥanan-père-de-Kefaʾ|Yōḥānān，Kéfāʾ 的父亲]]
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān（约¯海¯纳¯恩），Binyāmin（比恩雅¯米恩）的弓箭手]]
+- [[Yoḥanan-de-la-famille-du-kohen-gadol|kohén gādōl（科亥恩·加¯多¯勒）家族的 Yōḥānān（约¯海¯纳¯恩）]]
+- [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān（约¯海¯纳¯恩），Qāřéaḥ（喀¯嘞娅合）的儿子]]
+- [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān（约¯海¯纳¯恩），Yōyādāʿ（约¯雅¯达¯鄂）的儿子]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（约¯海¯纳¯恩），Yoʾshiyyāhū（约′席伊雅¯胡¯）的儿子]]
+- [[Yoḥanan-fils-de-Zavdai|Yōḥānān（约¯海¯纳¯恩），Zavday（扎弗达伊）的儿子]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（约¯海¯纳¯恩），Zəkhařyāh（泽桦尔雅¯°）的儿子]]
+- [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān（约¯海¯纳¯恩），ha-Qātān（哈-喀¯塔¯恩）的儿子]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（约¯海¯纳¯恩），ʾÈlyōʿénay（艾勒约¯蔼纳伊）的儿子]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（约¯海¯纳¯恩），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子]]
+- [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān（约¯海¯纳¯恩），Gād（加¯德）的第八位首领]]
+- [[Yoḥanan-père-de-Kefaʾ|Yōḥānān（约¯海¯纳¯恩），Kéfāʾ（凯法¯′）的父亲]]
 
 ## 我们从哪里知道
 

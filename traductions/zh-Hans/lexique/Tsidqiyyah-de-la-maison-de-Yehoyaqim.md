@@ -1,4 +1,4 @@
-# Yəhōyāqīm 家的 Tsidqiyyāh
+# Yəhōyāqīm（耶荷¯雅¯季¯姆）家的 Tsidqiyyāh（齐德季伊雅¯°）
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Tsidqiyyāh* / צִדְקִיָּה）的意思是“**YHWH** 是公道”：正的、直的，都从他而来。
+（*Tsidqiyyāh* / צִדְקִיָּה）（齐德季伊雅¯°）的意思是“**YHWH** 是公道”：正的、直的，都从他而来。
 
 ## “他的儿子”，谁的？
 
-这一节非常短：“[[Yehoyaqim|Yəhōyāqīm]] *的儿子：他的儿子 [[Yehoyakhin|Yəkhonyāh]]，他的儿子 Tsidqiyyāh*”（*历代志上* 3:16）。第二个“他的”，可以指 [[Yehoyaqim|Yəhōyāqīm]]，也可以指 [[Yehoyakhin|Yəkhonyāh]]，那是王 [[Yehoyakhin|Yəhōyākhīn]] 的另一个名字。
+这一节非常短：“[[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）*的儿子：他的儿子 [[Yehoyakhin|Yəkhonyāh]]（耶霍恩雅¯°），他的儿子 Tsidqiyyāh*（齐德季伊雅¯°）”（*历代志上* 3:16）。第二个“他的”，可以指 [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆），也可以指 [[Yehoyakhin|Yəkhonyāh]]（耶霍恩雅¯°），那是王 [[Yehoyakhin|Yəhōyākhīn]]（耶荷¯雅¯辉¯恩）的另一个名字。
 
-[[Yehudah|Yəhūdāh]] 的最后一位王也叫 [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]。一卷书说他是 [[Yehoyakhin|Yəhōyākhīn]] 的叔叔（*列王纪下* 24:17），另一卷说是兄弟（*历代志下* 36:10）。如果“兄弟”是准确的，这里说的可能就是他。如果不是，那就是一位我们一无所知的王子。
+[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的最后一位王也叫 [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）。一卷书说他是 [[Yehoyakhin|Yəhōyākhīn]]（耶荷¯雅¯辉¯恩）的叔叔（*列王纪下* 24:17），另一卷说是兄弟（*历代志下* 36:10）。如果“兄弟”是准确的，这里说的可能就是他。如果不是，那就是一位我们一无所知的王子。
 
 ## 另见
 
-家人：父亲 [[Yehoyakhin|Yəhōyākhīn]]。
+家人：父亲 [[Yehoyakhin|Yəhōyākhīn]]（耶荷¯雅¯辉¯恩）。
 
-兄弟：[[Sheʾaltiʾel|Shəʾaltīʾél]]。
+兄弟：[[Sheʾaltiʾel|Shəʾaltīʾél]]（舍阿勒提¯埃勒）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Tsidqiyyah-nomme-apres-Neḥemyah|Tsidqiyyāh，名字排在 Nəḥèmyāh 后面的人]]
+- [[Tsidqiyyah-nomme-apres-Neḥemyah|Tsidqiyyāh（齐德季伊雅¯°），名字排在 Nəḥèmyāh（讷鹤姆雅¯°）后面的人]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Yōyādāʿ，Pāséaḥ 的儿子
+# Yōyādāʿ（约¯雅¯达¯鄂），Pāséaḥ（帕¯塞娅合）的儿子
 
 ## 读音
 
@@ -6,23 +6,23 @@
 
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yōyādāʿ* / יוֹיָדָע）的意思是“**YHWH** 认识”。
+（*Yōyādāʿ* / יוֹיָדָע）（约¯雅¯达¯鄂）的意思是“**YHWH** 认识”。
 
 ## 重修一道门
 
-[[Yoyadaʿ-fils-d-ʾElyashiv|Yōyādāʿ]] 和 [[Meshullam-fils-de-Besodeyah|Məshullām]] 负责 Yəshānāh 门，就是“老门”。这一节照着次序写他们的活：先架横梁，再立门扇，然后装上门栓和门闩（*尼希米记* 3:6）。城里的门全都烧掉过（*尼希米记* 1:3）。同一个时代还有[[Yoyadaʿ-fils-d-ʾElyashiv|另一个 Yōyādāʿ]]，他的父亲是 **kohén gādōl**，就是 **kohănīm** 的首领。
+[[Yoyadaʿ-fils-d-ʾElyashiv|Yōyādāʿ]]（约¯雅¯达¯鄂）和 [[Meshullam-fils-de-Besodeyah|Məshullām]]（默舒勒拉¯姆）负责 Yəshānāh 门，就是“老门”。这一节照着次序写他们的活：先架横梁，再立门扇，然后装上门栓和门闩（*尼希米记* 3:6）。城里的门全都烧掉过（*尼希米记* 1:3）。同一个时代还有[[Yoyadaʿ-fils-d-ʾElyashiv|另一个 Yōyādāʿ（约¯雅¯达¯鄂）]]，他的父亲是 **kohén gādōl**（科亥恩·加¯多¯勒），就是 **kohănīm**（科哈˘尼¯姆）的首领。
 
 ## 另见
 
-家人：父亲 [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]]。
+家人：父亲 [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]]（帕¯塞娅合）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yoyadaʿ-fils-d-ʾElyashiv|Yōyādāʿ，ʾÈlyāshīv 的儿子]]
+- [[Yoyadaʿ-fils-d-ʾElyashiv|Yōyādāʿ（约¯雅¯达¯鄂），ʾÈlyāshīv（艾勒雅¯席¯弗）的儿子]]
 
 ## 我们从哪里知道
 

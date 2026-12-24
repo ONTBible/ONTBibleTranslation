@@ -1,4 +1,4 @@
-# Ḥăvatstsinyāh
+# Ḥăvatstsinyāh（ʿハ˘ヴァッツィンヤー）
 
 ## 発音
 
@@ -11,19 +11,19 @@
 - *h*：語の終わりでは聞こえません。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥăvatstsinyāh* / חֲבַצִּנְיָה)。この名の意味は分かっていません。
+(*Ḥăvatstsinyāh* / חֲבַצִּנְיָה)（ʿハ˘ヴァッツィンヤー）。この名の意味は分かっていません。
 
 ## 天幕に暮らす一族
 
-Ḥăvatstsinyāhは、[[Rekhav-pere-de-Yehonadav|Řékhāvīm]]の氏族の人です。彼らは[[Rekhav-pere-de-Yehonadav|Řékhāv]]の子孫で、先祖の[[Yehonadav|Yōnādāv]]が一つのきまりを残しました。ぶどう酒も、家も、畑も、ぶどう畑も持たない、というのです。彼らは天幕に住んでいます。
+Ḥăvatstsinyāh（ʿハ˘ヴァッツィンヤー）は、[[Rekhav-pere-de-Yehonadav|Řékhāvīm]]（レーッハーヴィーㇺ）の氏族の人です。彼らは[[Rekhav-pere-de-Yehonadav|Řékhāv]]（レーッハーヴ）の子孫で、先祖の[[Yehonadav|Yōnādāv]]（ヨーナーダーヴ）が一つのきまりを残しました。ぶどう酒も、家も、畑も、ぶどう畑も持たない、というのです。彼らは天幕に住んでいます。
 
-[[Bavel|Bāvèl]]の軍に追われて、彼らは[[Yerushalayim|Yəřūshālayim]]に逃げ込みました。そのとき、[[Yirmeyahu|Yiřməyāhū]]が一族みなとともに連れに行くのが、孫の[[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]]です（*エレミヤ書* 35:3）。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）の軍に追われて、彼らは[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に逃げ込みました。そのとき、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）が一族みなとともに連れに行くのが、孫の[[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]]（ヤア˘ザンヤー）です（*エレミヤ書* 35:3）。
 
 ## あわせて読む
 
-息子：[[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū]]。
+息子：[[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū]]（イィㇽメ˘ヤーフー）。
 
 ## どうして分かるのか
 

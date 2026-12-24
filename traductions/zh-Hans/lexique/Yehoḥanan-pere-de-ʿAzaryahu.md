@@ -1,4 +1,4 @@
-# Yəhōḥānān，ʿĂzařyāhū 的父亲
+# Yəhōḥānān（耶荷¯海¯纳¯恩），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲
 
 ## 读音
 
@@ -9,30 +9,30 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəhōḥānān* / יְהוֹחָנָן）的意思是“**YHWH** 施了恩惠”。
+（*Yəhōḥānān* / יְהוֹחָנָן）（耶荷¯海¯纳¯恩）的意思是“**YHWH** 施了恩惠”。
 
-## ʾÈfřayim 的一位父亲
+## ʾÈfřayim（艾夫喇易姆）的一位父亲
 
-他的儿子 [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]] 是 [[ʾEfrayim|ʾÈfřayim]] 支派的首领之一。一支得胜的军队带着俘虏回来，这个儿子竟敢对他们说不行（*历代志下* 28:12）。写到 Yəhōḥānān，只是为了说明 [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]] 是谁的儿子。北国和 [[Yerushalayim|Yəřūshālayim]] 早就断开了，可是那里的人给孩子起名，还是用能听出 **YHWH** 的名字。
+他的儿子 [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]]（亚˘扎尔雅¯胡¯）是 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）支派的首领之一。一支得胜的军队带着俘虏回来，这个儿子竟敢对他们说不行（*历代志下* 28:12）。写到 Yəhōḥānān（耶荷¯海¯纳¯恩），只是为了说明 [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]]（亚˘扎尔雅¯胡¯）是谁的儿子。北国和 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）早就断开了，可是那里的人给孩子起名，还是用能听出 **YHWH** 的名字。
 
 ## 另见
 
-儿子：[[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]]。
+儿子：[[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]]（亚˘扎尔雅¯胡¯）。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|ʾĂmařyāh 家族的 Yəhōḥānān]]
-- [[Yehoḥanan-de-la-famille-de-Bevay|Bévay 家族的 Yəhōḥānān]]
-- [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān，Yəhōshāfāt 的军队首领]]
-- [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān，ʾÈlyāshīv 的儿子]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān，Məshèlèmyāhū 的儿子]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān，Tōviyyāh 的儿子]]
-- [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān，出席城墙庆典的人]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān，Yishmāʿéʾl 的父亲]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|ʾĂmařyāh（阿˘玛尔雅¯°）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
+- [[Yehoḥanan-de-la-famille-de-Bevay|Bévay（贝瓦伊）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
+- [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān（耶荷¯海¯纳¯恩），Yəhōshāfāt（耶荷¯沙¯法¯特）的军队首领]]
+- [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān（耶荷¯海¯纳¯恩），ʾÈlyāshīv（艾勒雅¯席¯弗）的儿子]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（耶荷¯海¯纳¯恩），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān（耶荷¯海¯纳¯恩），Tōviyyāh（托¯维伊雅¯°）的儿子]]
+- [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān（耶荷¯海¯纳¯恩），出席城墙庆典的人]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān（耶荷¯海¯纳¯恩），Yishmāʿéʾl（易什玛¯蔼′勒）的父亲]]
 
 ## 我们从哪里知道
 

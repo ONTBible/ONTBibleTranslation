@@ -1,4 +1,4 @@
-# ʿŌvéd、Shəmaʿyāhの息子
+# ʿŌvéd（ʿオーヴェーㇳ゙）、Shəmaʿyāh（シェ˘マʿァヤー）の息子
 
 ## 発音
 
@@ -8,28 +8,28 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *d*：語の終わりでも聞こえます。「ド」のように母音をつけず、*d*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿŌvéd* / עוֹבֵד)は「仕える者」、神をあがめて仕える人、という意味です。
+(*ʿŌvéd* / עוֹבֵד)（ʿオーヴェーㇳ゙）は「仕える者」、神をあがめて仕える人、という意味です。
 
 ## 祖父の名
 
-祖父の名は[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]です。孫は、その名の前半分を持っています。[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]の、三番目に名の挙がる息子です（*歴代誌上* 26:7）。ʿŌvédと兄弟たちは、ただの番人ではありません。前の節は、[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]の息子たちが父の家を率いていると言います（*歴代誌上* 26:6）。彼らの務めは、**YHWH**の家の門を守ることです。
+祖父の名は[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）です。孫は、その名の前半分を持っています。[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）の、三番目に名の挙がる息子です（*歴代誌上* 26:7）。ʿŌvéd（ʿオーヴェーㇳ゙）と兄弟たちは、ただの番人ではありません。前の節は、[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）の息子たちが父の家を率いていると言います（*歴代誌上* 26:6）。彼らの務めは、**YHWH**の家の門を守ることです。
 
 ## あわせて読む
 
-家：父[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]。
+家：父[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）。
 
-兄弟：[[ʿOtni|ʿOthnī]]、[[Refaʾel|Řəfāʾél]]、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]、[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]、[[Semakhyahu|Səmakhyāhū]]。
+兄弟：[[ʿOtni|ʿOthnī]]（ʿオㇲ゚ニー）、[[Refaʾel|Řəfāʾél]]（レ˘ファーエーㇽ゚）、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]（エㇽ゚ザーヴァーㇳ゙）、[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（エ˘リ゚ーフー）、[[Semakhyahu|Səmakhyāhū]]（セ˘マッㇵヤーフー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[ʿOved-fils-d-ʾEflal|ʿŌvéd、ʾÈflālの息子]]
-- [[ʿOved|ʿŌvéd、Boʿazの息子]]
-- [[ʿOved-gibbor-de-Dawid|ʿŌvéd、Dāwidのgibbōř]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd、ʿĂzařyāhūの父]]
+- [[ʿOved-fils-d-ʾEflal|ʿŌvéd（ʿオーヴェーㇳ゙）、ʾÈflāl（エㇷラ゚ーㇽ゚）の息子]]
+- [[ʿOved|ʿŌvéd（ʿオーヴェーㇳ゙）、Boʿaz（ボʿアㇲ゙）の息子]]
+- [[ʿOved-gibbor-de-Dawid|ʿŌvéd（ʿオーヴェーㇳ゙）、Dāwid（ダーウィㇳ゙）のgibbōř（ギッボーㇽ）]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd（ʿオーヴェーㇳ゙）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の父]]
 
 ## どうして分かるのか
 

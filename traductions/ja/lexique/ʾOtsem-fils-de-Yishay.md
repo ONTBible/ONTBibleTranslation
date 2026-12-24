@@ -1,4 +1,4 @@
-# ʾOtsèm、Yishayの息子
+# ʾOtsèm（オツェㇺ）、Yishay（イィシャィ）の息子
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *ts*：「ツ」の最初の音。一息で出します。
 - *m*：はっきり聞こえます。「エ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾOtsèm* / אֹצֶם)。この名の意味は分かっていません。
+(*ʾOtsèm* / אֹצֶם)（オツェㇺ）。この名の意味は分かっていません。
 
-## Dāwidのすぐ前
+## Dāwid（ダーウィㇳ゙）のすぐ前
 
-「*六番目はʾOtsèm、七番目は[[Dawid|Dāwid]]*」（*歴代誌上* 2:15）。ʾOtsèmは、一覧で[[Dawid|Dāwid]]のすぐ前に来る兄です。
+「*六番目はʾOtsèm（オツェㇺ）、七番目は[[Dawid|Dāwid]]*（ダーウィㇳ゙）」（*歴代誌上* 2:15）。ʾOtsèm（オツェㇺ）は、一覧で[[Dawid|Dāwid]]（ダーウィㇳ゙）のすぐ前に来る兄です。
 
-別の書は、違う数え方をします。そこでは[[Yishai|Yishay]]に八人の息子がいて、[[Dawid|Dāwid]]は末の子です（*サムエル記上* 17:12-14）。そうだとすれば、ʾOtsèmと彼の間か、一覧のどこかに、兄がもう一人いたことになります。どちらの書も、この点を説明していません。
+別の書は、違う数え方をします。そこでは[[Yishai|Yishay]]（イィシャィ）に八人の息子がいて、[[Dawid|Dāwid]]（ダーウィㇳ゙）は末の子です（*サムエル記上* 17:12-14）。そうだとすれば、ʾOtsèm（オツェㇺ）と彼の間か、一覧のどこかに、兄がもう一人いたことになります。どちらの書も、この点を説明していません。
 
 ## あわせて読む
 
-家：父[[Yishai|Yishay]]。
+家：父[[Yishai|Yishay]]（イィシャィ）。
 
-兄弟姉妹：[[Dawid|Dāwid]]、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]、[[Shimʿah-fils-de-Yishay|Shimʿāh]]、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]、[[Radday|Řadday]]、[[Tseruyah|Tsəřūyāh]]、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]。
+兄弟姉妹：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（シㇺʿアー）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Radday|Řadday]]（ラッダィ）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm、Yəřaḥməʾélの息子]]
+- [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm（オツェㇺ）、Yəřaḥməʾél（イェ˘ラʿㇵメ˘エーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

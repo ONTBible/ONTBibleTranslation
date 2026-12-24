@@ -1,4 +1,4 @@
-# ʿUzzīʾél，Bèlaʿ 的儿子
+# ʿUzzīʾél（伍兹济¯埃勒），Bèlaʿ（别拉鄂）的儿子
 
 ## 读音
 
@@ -9,29 +9,29 @@
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 - *zz*：在这个字母上停留片刻；z 是浊音，像英语 zoo 的 z。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿUzzīʾél* / עֻזִּיאֵל）。这个名字的意思是“我的力量是 **ʾÉl**”，我的力量是上帝。
+（*ʿUzzīʾél* / עֻזִּיאֵל）（伍兹济¯埃勒）。这个名字的意思是“我的力量是 **ʾÉl**（埃勒）”，我的力量是上帝。
 
-## Binyāmin 支派的一个首领
+## Binyāmin（比恩雅¯米恩）支派的一个首领
 
-[[Belaʿ-fils-de-Binyamin|Bèlaʿ]] 有五个儿子，ʿUzzīʾél 排在正中间（*历代志上* 7:7）。经文称他们为“*父家的首领*”：每个人背后都有自己的亲族，和到了年纪能打仗的男人。所有这些人一家一家登记下来，数出来是 22034 人。
+[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）有五个儿子，ʿUzzīʾél（伍兹济¯埃勒）排在正中间（*历代志上* 7:7）。经文称他们为“*父家的首领*”：每个人背后都有自己的亲族，和到了年纪能打仗的男人。所有这些人一家一家登记下来，数出来是 22034 人。
 
 ## 另见
 
-家人：父亲 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]。
+家人：父亲 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]、[[ʿIri|ʿĪřī]]、[[ʾAddar|ʾAddāř]]、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] 和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（阿尔德）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（纳亚˘玛¯恩）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（艾茨博¯恩）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（伍兹济¯）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（耶哩¯摩¯思）、[[ʿIri|ʿĪřī]]（依¯哩¯）、[[ʾAddar|ʾAddāř]]（阿德达¯尔）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（盖喇¯′）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（阿˘维¯胡¯德）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（阿˘维¯舒¯娅鄂）和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]（阿˘豁¯娅合）。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél，Yədūthūn 的后代]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél，Hémān 的儿子]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél，Qəhāth 的儿子]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél，Yishʿī 的儿子]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél，Ḥařhăyāh 的儿子]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél（伍兹济¯埃勒），Yədūthūn（耶杜¯素¯恩）的后代]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél（伍兹济¯埃勒），Hémān（亥玛¯恩）的儿子]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél（伍兹济¯埃勒），Qəhāth（客哈¯思）的儿子]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél（伍兹济¯埃勒），Yishʿī（易什依¯）的儿子]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél（伍兹济¯埃勒），Ḥařhăyāh（海尔哈˘雅¯°）的儿子]]
 
 ## 我们从哪里知道
 

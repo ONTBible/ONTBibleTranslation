@@ -1,4 +1,4 @@
-# Sallūʾ，Hōdawyāh 的孙子
+# Sallūʾ（萨勒鲁¯′），Hōdawyāh（荷¯达邬雅¯°）的孙子
 
 ## 读音
 
@@ -8,25 +8,25 @@
 - *ʾ*：写出来，但在这里不发音。
 - *ll*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Sallūʾ* / סַלּוּא）。不能确定这个名字是什么意思。
+（*Sallūʾ* / סַלּוּא）（萨勒鲁¯′）。不能确定这个名字是什么意思。
 
-## Binyāmin 的头一个
+## Binyāmin（比恩雅¯米恩）的头一个
 
-从 [[Bavel|Bāvèl]] 归来以后，[[Yerushalayim|Yəřūshālayim]] 重新住满了人。名单先写 [[Yehudah|Yəhūdāh]] 的人，再写 [[Binyamin|Binyāmin]] 的人。第二组由 Sallūʾ 开头，还写出他父亲 [[Meshullam-fils-de-Hodawyah|Məshullām]] 和祖父 [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] 的名字（*历代志上* 9:7）。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）重新住满了人。名单先写 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的人，再写 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的人。第二组由 Sallūʾ（萨勒鲁¯′）开头，还写出他父亲 [[Meshullam-fils-de-Hodawyah|Məshullām]]（默舒勒拉¯姆）和祖父 [[Hodawyah-pere-de-Meshullam|Hōdawyāh]]（荷¯达邬雅¯°）的名字（*历代志上* 9:7）。
 
-他这个支派在城里总共有 956 人（*历代志上* 9:9）。*尼希米记* 11:7 写到 [[Binyamin|Binyāmin]] 这一组，开头也是[[Salluʾ-descendant-de-Yoʿed|一个 Sallūʾ]]，大概是同一个人。
+他这个支派在城里总共有 956 人（*历代志上* 9:9）。*尼希米记* 11:7 写到 [[Binyamin|Binyāmin]]（比恩雅¯米恩）这一组，开头也是[[Salluʾ-descendant-de-Yoʿed|一个 Sallūʾ（萨勒鲁¯′）]]，大概是同一个人。
 
 ## 另见
 
-家人：父亲 [[Meshullam-fils-de-Hodawyah|Məshullām]]。
+家人：父亲 [[Meshullam-fils-de-Hodawyah|Məshullām]]（默舒勒拉¯姆）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Salluʾ-descendant-de-Yoʿed|Sallūʾ，Yōʿéd 的后代]]
+- [[Salluʾ-descendant-de-Yoʿed|Sallūʾ（萨勒鲁¯′），Yōʿéd（约¯蔼德）的后代]]
 
 ## 我们从哪里知道
 

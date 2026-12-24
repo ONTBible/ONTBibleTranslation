@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh、Yəřaḥməʾélの息子
+# ʾĂḥiyyāh（ア˘ʿヒッヤー）、Yəřaḥməʾél（イェ˘ラʿㇵメ˘エーㇽ゚）の息子
 
 ## 発音
 
@@ -9,34 +9,34 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂḥiyyāh* / אֲחִיָּה)。この名は「Yāhの兄弟」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʾĂḥiyyāh* / אֲחִיָּה)（ア˘ʿヒッヤー）。この名は「Yāhの兄弟」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 欠けている小さな語
 
-節は、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]の息子たちを並べます。[[Ram-fils-de-Yeraḥmeʾel|Řām]]、「*と[[Bunah|Būnāh]]、と[[ʾOren|ʾOřèn]]、と[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]、ʾĂḥiyyāh*」（*歴代誌上* 2:25）。最後の名の前には、「と」がありません。
+節は、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）の息子たちを並べます。[[Ram-fils-de-Yeraḥmeʾel|Řām]]（ラーㇺ）、「*と[[Bunah|Būnāh]]（ブーナー）、と[[ʾOren|ʾOřèn]]（オレン）、と[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（オツェㇺ）、ʾĂḥiyyāh*（ア˘ʿヒッヤー）」（*歴代誌上* 2:25）。最後の名の前には、「と」がありません。
 
-次の節には、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]には「*別の*」**ʾishshāh**、もう一人の妻がいた、とあります。では、もとの一人は誰でしょうか。ʾĂḥiyyāhは最初の妻、つまりこの男の子たちの母の名だった、と考える人たちがいます。たいていは、ただ五番目の息子と見ます。ヘブライ語は、今書かれているとおりなら、問いを開いたままにしています。
+次の節には、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）には「*別の*」**ʾishshāh**（イッシャー）、もう一人の妻がいた、とあります。では、もとの一人は誰でしょうか。ʾĂḥiyyāh（ア˘ʿヒッヤー）は最初の妻、つまりこの男の子たちの母の名だった、と考える人たちがいます。たいていは、ただ五番目の息子と見ます。ヘブライ語は、今書かれているとおりなら、問いを開いたままにしています。
 
 ## あわせて読む
 
-家：父[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]。
+家：父[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）。
 
-兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]、[[Bunah|Būnāh]]、[[ʾOren|ʾOřèn]]、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]、[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]。
+兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（ラーㇺ）、[[Bunah|Būnāh]]（ブーナー）、[[ʾOren|ʾOřèn]]（オレン）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（オツェㇺ）、[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（オーナーㇺ）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʾAḥiyyah|ShilohのʾĂḥiyyāh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh、Nəḥèmyāhの時代の民の長]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh、ʾÉhūdの息子]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh、ʾĂḥitūvの息子]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh、宝物の番人]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh、Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh、Baʿshāʾの父]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh、Shəlomohの書記]]
+- [[ʾAḥiyyah|Shiloh（シロ゚）のʾĂḥiyyāh（ア˘ʿヒッヤー）]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh（ア˘ʿヒッヤー）、ʾÉhūd（エーフーㇳ゙）の息子]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh（ア˘ʿヒッヤー）、ʾĂḥitūv（ア˘ʿヒトゥーヴ）の息子]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh（ア˘ʿヒッヤー）、宝物の番人]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Pəlonī（ペ˘ロ゚ニー）]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Baʿshāʾ（バʿァシャーʾ）の父]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Shəlomoh（シェ˘ロ゚モ）の書記]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Pəthaḥyāh、よその国の女性をめとったLéwī
+# Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）、よその国の女性をめとったLéwī（レ゚ーウィー）
 
 ## 発音
 
@@ -9,23 +9,23 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pəthaḥyāh* / פְּתַחְיָה)は「Yāhは開いた」という意味です。*pāthaḥ*、開く、から来ています。Yāhは**YHWH**の短い形です。
+(*Pəthaḥyāh* / פְּתַחְיָה)（ペ˘サ゚ʿㇵヤー）は「Yāhは開いた」という意味です。*pāthaḥ*、開く、から来ています。Yāhは**YHWH**の短い形です。
 
 ## のちに壇の上にいたのかもしれない
 
-Pəthaḥyāhは、[[Lewi|Léwī]]の部族の人です。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の調べで、よその国の女性と結婚していることが分かります。名は[[Qelayah|Qélāyāh]]と[[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]]のあいだに挙がっています（*エズラ記* 10:23）。
+Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）は、[[Lewi|Léwī]]（レ゚ーウィー）の部族の人です。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の調べで、よその国の女性と結婚していることが分かります。名は[[Qelayah|Qélāyāh]]（ʿケーラ゚ーヤー）と[[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]]（イェ˘フーダー）のあいだに挙がっています（*エズラ記* 10:23）。
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の時代に、民は断食し、自分たちの過ちを認めます。立って神をほめたたえよと民に呼びかける人々の中に、同じく[[Lewi|Léwī]]の人である[[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]]がいます（*ネヘミヤ記* 9:5）。同じ人かもしれません。
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代に、民は断食し、自分たちの過ちを認めます。立って神をほめたたえよと民に呼びかける人々の中に、同じく[[Lewi|Léwī]]（レ゚ーウィー）の人である[[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]]（ペ˘サ゚ʿㇵヤー）がいます（*ネヘミヤ記* 9:5）。同じ人かもしれません。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh、たたえるよう呼びかけるLéwī]]
-- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh、Məshézavʾélの息子]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh、第十九の組のkohén]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）、たたえるよう呼びかけるLéwī（レ゚ーウィー）]]
+- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）、Məshézavʾél（メ˘シェーザヴエーㇽ゚）の息子]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）、第十九の組のkohén（コヘーン）]]
 
 ## どうして分かるのか
 

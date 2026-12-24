@@ -1,4 +1,4 @@
-# Zəkhařyāhū，Yoʾshiyyāhū 时期的圣殿主管
+# Zəkhařyāhū（泽桦尔雅¯胡¯），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期的圣殿主管
 
 ## 读音
 
@@ -10,28 +10,28 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Zəkhařyāhū* / זְכַרְיָהוּ）的意思是“Yāhū 记起了”，来自 *zākhař*，记起。Yāhū 是 **YHWH** 的简短形式。
+（*Zəkhařyāhū* / זְכַרְיָהוּ）（泽桦尔雅¯胡¯）的意思是“Yāhū 记起了”，来自 *zākhař*，记起。Yāhū 是 **YHWH** 的简短形式。
 
-## 在 Ḥilqiyyāhū 身边
+## 在 Ḥilqiyyāhū（希勒季伊雅¯胡¯）身边
 
-[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] 就是刚刚在圣殿里找到 *tōřāh* 之书的那位 **kohén**。Zəkhařyāhū 和他，还有 [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél]]，一起管理圣殿。为了盛大的 *pèsaḥ* 节，三个人把牲口送给 **kohănīm**（*历代志下* 35:8）。==从 [[Shemuʾel|Shəmūʾél]] 的时代以来，没有守过这样的 *pèsaḥ*==，书上说（*历代志下* 35:18）。
+[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]（希勒季伊雅¯胡¯）就是刚刚在圣殿里找到 *tōřāh*（托¯喇¯°）之书的那位 **kohén**（科亥恩）。Zəkhařyāhū（泽桦尔雅¯胡¯）和他，还有 [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél]]（耶希¯埃勒），一起管理圣殿。为了盛大的 *pèsaḥ* 节，三个人把牲口送给 **kohănīm**（科哈˘尼¯姆；*历代志下* 35:8）。==从 [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）的时代以来，没有守过这样的 *pèsaḥ*==，书上说（*历代志下* 35:18）。
 
 ## 同名的人
 
 另有十个人也叫这个名字。
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Řəʾūvén 支派的 Zəkhařyāhū]]
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū，ʿUzziyyāhū 时代的]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū，ʾĀsāf 的后代]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū，Bənāyāh 的儿子]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū，Məshèlèmyāhū 的儿子]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū，Yishshiyyāh 的儿子]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū，Yəhōshāfāt 的儿子]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū，Yəvèřèkhyāhū 的儿子]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū，Ḥosāh 的儿子]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū，Yiddō 的父亲]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|Řəʾūvén（叻乌¯韦恩）支派的 Zəkhařyāhū（泽桦尔雅¯胡¯）]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū（泽桦尔雅¯胡¯），ʿUzziyyāhū（伍兹济伊雅¯胡¯）时代的]]
+- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū（泽桦尔雅¯胡¯），ʾĀsāf（阿¯萨¯夫）的后代]]
+- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū（泽桦尔雅¯胡¯），Bənāyāh（伯纳¯雅¯°）的儿子]]
+- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū（泽桦尔雅¯胡¯），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū（泽桦尔雅¯胡¯），Yishshiyyāh（易什席伊雅¯°）的儿子]]
+- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū（泽桦尔雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū（泽桦尔雅¯胡¯），Yəvèřèkhyāhū（耶苇咧赫雅¯胡¯）的儿子]]
+- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū（泽桦尔雅¯胡¯），Ḥosāh（豁萨¯°）的儿子]]
+- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū（泽桦尔雅¯胡¯），Yiddō（易德多¯）的父亲]]
 
 ## 我们从哪里知道
 

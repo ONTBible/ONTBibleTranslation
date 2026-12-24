@@ -1,4 +1,4 @@
-# Mizzāh
+# Mizzāh（ミッザー）
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *h*：語の終わりでは聞こえません。
 - *zz*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mizzāh* / מִזָּה)。この名の意味は分かっていません。
+(*Mizzāh* / מִזָּה)（ミッザー）。この名の意味は分かっていません。
 
 ## 四人の最後
 
-[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]は[[ʿEsaw|ʿÉsāw]]の息子です。母の[[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]]は、[[Yishmaʿeʾl|Yishmāʿéʾl]]の娘です（*創世記* 36:3）。ですからMizzāhの曾祖父は、[[ʾAvraham|ʾAvřāhām]]の二人の息子です。[[ʿEsaw|ʿÉsāw]]の側では[[Yitsḥaq|Yitsḥāq]]、[[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]]の側では[[Yishmaʿeʾl|Yishmāʿéʾl]]です。
+[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（レ˘ʿウーエーㇽ゚）は[[ʿEsaw|ʿÉsāw]]（ʿエーサーゥ）の息子です。母の[[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]]（バーセ˘マㇲ゚）は、[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の娘です（*創世記* 36:3）。ですからMizzāh（ミッザー）の曾祖父は、[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）の二人の息子です。[[ʿEsaw|ʿÉsāw]]（ʿエーサーゥ）の側では[[Yitsḥaq|Yitsḥāq]]（イィツʿハーʿㇰ）、[[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]]（バーセ˘マㇲ゚）の側では[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）です。
 
-[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]には四人の息子がいて、Mizzāhは一覧の最後です（*創世記* 36:13）。
+[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（レ˘ʿウーエーㇽ゚）には四人の息子がいて、Mizzāh（ミッザー）は一覧の最後です（*創世記* 36:13）。
 
-## ʾĔdōmの地の長
+## ʾĔdōm（エ˘ドーㇺ）の地の長
 
-四人の兄弟は*ʾallūf*、氏族の長になります。「*ʾallūfの[[Naḥat-fils-de-Reʿuʾel|Naḥath]]、ʾallūfの[[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]]、ʾallūfの[[Shammah-fils-de-Reʿuʾel|Shammāh]]、ʾallūfのMizzāh*」（*創世記* 36:17）。最後に名の挙がる人でしたが、ほかの兄弟と同じように、自分の氏族を持ちました。
+四人の兄弟は*ʾallūf*、氏族の長になります。「*ʾallūfの[[Naḥat-fils-de-Reʿuʾel|Naḥath]]（ナʿハㇲ゚）、ʾallūfの[[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]]（ゼラʿㇵ）、ʾallūfの[[Shammah-fils-de-Reʿuʾel|Shammāh]]（シャㇺマー）、ʾallūfのMizzāh*（ミッザー）」（*創世記* 36:17）。最後に名の挙がる人でしたが、ほかの兄弟と同じように、自分の氏族を持ちました。
 
-*歴代誌上* 1:37が、四つの名をもう一度挙げます。その後、聖書はMizzāhのことも、その人々のことも、もう語りません。
+*歴代誌上* 1:37が、四つの名をもう一度挙げます。その後、聖書はMizzāh（ミッザー）のことも、その人々のことも、もう語りません。
 
 ## あわせて読む
 
-家：父[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]。
+家：父[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（レ˘ʿウーエーㇽ゚）。
 
-兄弟：[[Naḥat-fils-de-Reʿuʾel|Naḥath]]、[[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]]、[[Shammah-fils-de-Reʿuʾel|Shammāh]]。
+兄弟：[[Naḥat-fils-de-Reʿuʾel|Naḥath]]（ナʿハㇲ゚）、[[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]]（ゼラʿㇵ）、[[Shammah-fils-de-Reʿuʾel|Shammāh]]（シャㇺマー）。
 
 ## どうして分かるのか
 

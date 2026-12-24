@@ -1,4 +1,4 @@
-# Dāřəyāwèsh，Yaddūaʿ 时代的波斯王
+# Dāřəyāwèsh（达¯叻雅¯伟什），Yaddūaʿ（雅德杜¯娅鄂）时代的波斯王
 
 ## 读音
 
@@ -9,22 +9,22 @@
 - *w*：像拼音的 *w*（“我”），嘴唇收圆。
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Dāřəyāwèsh* / דָּרְיָוֶשׁ）是一个波斯名字。希伯来文没有说出它的意思。
+（*Dāřəyāwèsh* / דָּרְיָוֶשׁ）（达¯叻雅¯伟什）是一个波斯名字。希伯来文没有说出它的意思。
 
 ## 用来给名册记年代的王
 
-[[Lewi|Ləwiyyim]] 和 **kohănīm** 的族长，名字都登记在册。书上说登记到什么时候为止：[[Lewi|Ləwiyyim]] 登记到大 **kohén** [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]]，**kohănīm** 登记到“*波斯人 Dāřəyāwèsh 作王的时候*”（*尼希米记* 12:22）。
+[[Lewi|Ləwiyyim]]（乐威伊易姆）和 **kohănīm**（科哈˘尼¯姆）的族长，名字都登记在册。书上说登记到什么时候为止：[[Lewi|Ləwiyyim]]（乐威伊易姆）登记到大 **kohén**（科亥恩） [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]]（雅德杜¯娅鄂），**kohănīm**（科哈˘尼¯姆）登记到“*波斯人 Dāřəyāwèsh（达¯叻雅¯伟什）作王的时候*”（*尼希米记* 12:22）。
 
-是哪一位？[[Paras|Pāřas]] 有三个王叫这个名字。重建上帝的殿时在位的，是[[Dareyawesh-melekh-de-Paras|第一位]]。这一位更晚：是第二位或第三位。单凭文本，选不出来。
+是哪一位？[[Paras|Pāřas]]（帕¯喇斯）有三个王叫这个名字。重建上帝的殿时在位的，是[[Dareyawesh-melekh-de-Paras|第一位]]。这一位更晚：是第二位或第三位。单凭文本，选不出来。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Dareyawesh-le-Madi|Dāřəyāwèsh，Mādī]]
-- [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh，Pāřas 的 mèlèkh]]
+- [[Dareyawesh-le-Madi|Dāřəyāwèsh（达¯叻雅¯伟什），Mādī（玛¯迪¯）]]
+- [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh（达¯叻雅¯伟什），Pāřas（帕¯喇斯）的 mèlèkh（麦列赫）]]
 
 ## 我们从哪里知道
 

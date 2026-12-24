@@ -1,4 +1,4 @@
-# Yishmāʿéʾl、Yəhōḥānānの息子
+# Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、Yəhōḥānān（イェ˘ホーʿハーナーン）の息子
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *ʾ*：文字としては書きますが、ここでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל)は、「**ʾÉl**は聞く」という意味です。**ʾÉl**は、単数形で言う神の名です。
+(*Yishmāʿéʾl* / יִשְׁמָעֵאל)（イィㇱマーʿエーʾㇽ゚）は、「**ʾÉl**（エーㇽ゚）は聞く」という意味です。**ʾÉl**（エーㇽ゚）は、単数形で言う神の名です。
 
 ## 行動の前に、約束の結び
 
-[[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]]の息子Yishmāʿéʾlは隊長で、百人の兵士を従えています。**kohén**の[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]が「*彼とともに**bəřīth**に*」、つまり約束の結びに入らせる五人の、二番目です（*歴代誌下* 23:1）。
+[[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]]（イェ˘ホーʿハーナーン）の息子Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）は隊長で、百人の兵士を従えています。**kohén**（コヘーン）の[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）が「*彼とともに**bəřīth**（ベ˘リーㇲ゚）に*」、つまり約束の結びに入らせる五人の、二番目です（*歴代誌下* 23:1）。
 
-危険な企てです。治めているのは[[ʿAtalyah|ʿĂthalyāhū]]で、彼らは、隠されてきた子ども[[Yoʾash|Yōʾāsh]]をその座につけようとしています。[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]は見張りを三つに分けます。一つは神殿の門に、一つは**mèlèkh**の家に、一つは別の門に（*歴代誌下* 23:4-5）。
+危険な企てです。治めているのは[[ʿAtalyah|ʿĂthalyāhū]]（ʿア˘サ゚ㇽ゚ヤーフー）で、彼らは、隠されてきた子ども[[Yoʾash|Yōʾāsh]]（ヨーアーㇱ）をその座につけようとしています。[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）は見張りを三つに分けます。一つは神殿の門に、一つは**mèlèkh**（メレ゚ッㇸ）の家に、一つは別の門に（*歴代誌下* 23:4-5）。
 
 ## あわせて読む
 
-家：父[[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]]。
+家：父[[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]]（イェ˘ホーʿハーナーン）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl、ʾAvřāhāmの息子]]
-- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl、ʾĀtsélの息子]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl、Nəthanyāhの息子]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl、Pashḥūřの一族のkohén]]
-- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl、Zəvadyāhūの父]]
+- [[Yishmaʿeʾl|Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、ʾAvřāhām（アヴラーハーㇺ）の息子]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、ʾĀtsél（アーツェーㇽ゚）の息子]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、Nəthanyāh（ネ˘サ゚ンヤー）の息子]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Yōvāv、ʾÈlpaʿalの息子
+# Yōvāv（ヨーヴァーヴ）、ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子
 
 ## 発音
 
@@ -6,28 +6,28 @@
 
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yōvāv* / יוֹבָב)。この名の意味は分かっていません。
+(*Yōvāv* / יוֹבָב)（ヨーヴァーヴ）。この名の意味は分かっていません。
 
 ## おじの名
 
-[[ʾElpaʿal|ʾÈlpaʿal]]には、[[Moʾav|Mōʾāv]]の地で生まれた、[[Yovav-fils-de-Shaḥarayim|Yōvāv]]という母の違う兄弟がいました（*歴代誌上* 8:9）。彼の息子の一人が、同じ名を持っています。その名は最後に、「[[ʾElpaʿal|ʾÈlpaʿal]]*の息子たち*」という言葉のすぐ前に挙げられています（*歴代誌上* 8:18）。おじにちなんで名づけられたのかどうか、本文は語っていません。二人とも、[[Binyamin|Binyāmin]]の部族に数えられています。
+[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）には、[[Moʾav|Mōʾāv]]（モーアーヴ）の地で生まれた、[[Yovav-fils-de-Shaḥarayim|Yōvāv]]（ヨーヴァーヴ）という母の違う兄弟がいました（*歴代誌上* 8:9）。彼の息子の一人が、同じ名を持っています。その名は最後に、「[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）*の息子たち*」という言葉のすぐ前に挙げられています（*歴代誌上* 8:18）。おじにちなんで名づけられたのかどうか、本文は語っていません。二人とも、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族に数えられています。
 
 ## あわせて読む
 
-家：父[[ʾElpaʿal|ʾÈlpaʿal]]。
+家：父[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]、[[Mishʿam|Mishʿām]]、[[Shamed|Shāmèd]]、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]、[[Ḥizqi|Ḥizqī]]、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]、[[Yishmeray|Yishməřay]]、[[Yizliʾah|Yizlīʾāh]]。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（ʿエーヴェㇽ）、[[Mishʿam|Mishʿām]]（ミㇱʿアーㇺ）、[[Shamed|Shāmèd]]（シャーメㇳ゙）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（シェマʿァ）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥizqi|Ḥizqī]]（ʿヒㇲ゙ʿキー）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yishmeray|Yishməřay]]（イィㇱメ˘ラィ）、[[Yizliʾah|Yizlīʾāh]]（イィㇲ゙リ゚ーアー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Yovav-fils-de-Shaḥarayim|Yōvāv、Shaḥăřayimの息子]]
-- [[Yovav|Yōvāv、Yoqtānの息子]]
-- [[Yovav-fils-de-Zeraḥ|Yōvāv、Zèřaḥの息子]]
-- [[Yovav-melekh-de-Madon|Yōvāv、Mādōnのmèlèkh]]
+- [[Yovav-fils-de-Shaḥarayim|Yōvāv（ヨーヴァーヴ）、Shaḥăřayim（シャʿハ˘ライィㇺ）の息子]]
+- [[Yovav|Yōvāv（ヨーヴァーヴ）、Yoqtān（ヨʿㇰターン）の息子]]
+- [[Yovav-fils-de-Zeraḥ|Yōvāv（ヨーヴァーヴ）、Zèřaḥ（ゼラʿㇵ）の息子]]
+- [[Yovav-melekh-de-Madon|Yōvāv（ヨーヴァーヴ）、Mādōn（マードーン）のmèlèkh（メレ゚ッㇸ）]]
 
 ## どうして分かるのか
 

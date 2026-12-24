@@ -1,4 +1,4 @@
-# Řəfāyāh、Tōlāʿの息子
+# Řəfāyāh（レ˘ファーヤー）、Tōlāʿ（トーラ゚ーʿァ）の息子
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *ře*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Řəfāyāh* / רְפָיָה)。この名は「Yāhは癒やした」という意味です。癒やす、という動詞*řāfāʾ*から来ています。Yāhは**YHWH**の短い形です。
+(*Řəfāyāh* / רְפָיָה)（レ˘ファーヤー）。この名は「Yāhは癒やした」という意味です。癒やす、という動詞*řāfāʾ*（ラーファーʾ）から来ています。Yāhは**YHWH**の短い形です。
 
 ## 六人兄弟の二番目
 
-Řəfāyāhは、[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]の六人の息子の中で、[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]のすぐ次、二番目に名が挙がります（*歴代誌上* 7:2）。一覧はそのあと、[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]の子や孫を挙げます。Řəfāyāhの子や孫については、何も言いません。彼は[[Yissakhar|Yissākhāř]]の部族で、自分の家の長です。
+Řəfāyāh（レ˘ファーヤー）は、[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（トーラ゚ーʿァ）の六人の息子の中で、[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（ʿウッズィー）のすぐ次、二番目に名が挙がります（*歴代誌上* 7:2）。一覧はそのあと、[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（ʿウッズィー）の子や孫を挙げます。Řəfāyāh（レ˘ファーヤー）の子や孫については、何も言いません。彼は[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の部族で、自分の家の長です。
 
 ## あわせて読む
 
-家：父[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]。
+家：父[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（トーラ゚ーʿァ）。
 
-兄弟：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]、[[Yeriʾel|Yəřīʾél]]、[[Yaḥmay]]、[[Yivsam|Yivsām]]、[[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]]。
+兄弟：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（ʿウッズィー）、[[Yeriʾel|Yəřīʾél]]（イェ˘リーエーㇽ゚）、[[Yaḥmay]]（ヤʿㇵマィ）、[[Yivsam|Yivsām]]（イィヴサーㇺ）、[[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]]（シェ˘ムーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh、Zəřubbāvèlの子孫]]
-- [[Refayah-fils-de-Yishʿi|Řəfāyāh、Yishʿīの息子]]
-- [[Refayah-fils-de-Ḥur|Řəfāyāh、Ḥūřの息子]]
+- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh（レ˘ファーヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫]]
+- [[Refayah-fils-de-Yishʿi|Řəfāyāh（レ˘ファーヤー）、Yishʿī（イィㇱʿイー）の息子]]
+- [[Refayah-fils-de-Ḥur|Řəfāyāh（レ˘ファーヤー）、Ḥūř（ʿフーㇽ）の息子]]
 
 ## どうして分かるのか
 

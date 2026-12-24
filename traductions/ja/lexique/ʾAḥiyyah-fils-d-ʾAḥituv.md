@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh、ʾĂḥitūvの息子
+# ʾĂḥiyyāh（ア˘ʿヒッヤー）、ʾĂḥitūv（ア˘ʿヒトゥーヴ）の息子
 
 ## 発音
 
@@ -9,40 +9,40 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂḥiyyāh* / אֲחִיָּה)。この名は「Yāhはわたしの兄弟だ」という意味です。Yāhは**YHWH**の短い形です。
+(*ʾĂḥiyyāh* / אֲחִיָּה)（ア˘ʿヒッヤー）。この名は「Yāhはわたしの兄弟だ」という意味です。Yāhは**YHWH**の短い形です。
 
-## 陣営のkohén
+## 陣営のkohén（コヘーン）
 
-戦争が始まっていて、[[Shaʾul-fils-de-Qish|Shāʾūl]]は六百人とともに一本の木の下で待っています。ʾĂḥiyyāhはそのそばにいます。身につけているのは*ʾéfōd*、**YHWH**にたずねるときの衣です（*サムエル記上* 14:3）。
+戦争が始まっていて、[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）は六百人とともに一本の木の下で待っています。ʾĂḥiyyāh（ア˘ʿヒッヤー）はそのそばにいます。身につけているのは*ʾéfōd*、**YHWH**にたずねるときの衣です（*サムエル記上* 14:3）。
 
-彼は、傷を負った家族の出です。曽祖父は、[[Shiloh]]の年老いた**kohén**の[[ʿEli-kohen-à-Shiloh|ʿÉlī]]です。祖父の[[Pineḥas-fils-de-ʿEli|Pīnəḥās]]は、**YHWH**の箱が失われた日に死にました。
+彼は、傷を負った家族の出です。曽祖父は、[[Shiloh]]（シロ゚）の年老いた**kohén**（コヘーン）の[[ʿEli-kohen-à-Shiloh|ʿÉlī]]（ʿエーリ゚ー）です。祖父の[[Pineḥas-fils-de-ʿEli|Pīnəḥās]]（ピーネ˘ʿハーㇲ）は、**YHWH**の箱が失われた日に死にました。
 
 ## 途中で切れた問い
 
-敵の陣営から、大きなざわめきが上がります。[[Shaʾul-fils-de-Qish|Shāʾūl]]はどうすべきかを知りたくて、呼びかけます。「*神の箱を近くへ*」（*サムエル記上* 14:18）。けれども、ざわめきは大きくなります。[[Shaʾul-fils-de-Qish|Shāʾūl]]は答えを待ちません。「*手を引け*」（*サムエル記上* 14:19）。そして戦いに走ります。
+敵の陣営から、大きなざわめきが上がります。[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）はどうすべきかを知りたくて、呼びかけます。「*神の箱を近くへ*」（*サムエル記上* 14:18）。けれども、ざわめきは大きくなります。[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）は答えを待ちません。「*手を引け*」（*サムエル記上* 14:19）。そして戦いに走ります。
 
-## では、ʾĂḥīmèlèkhは？
+## では、ʾĂḥīmèlèkh（ア˘ʿヒーメレ゚ッㇸ）は？
 
-もっと先では、**kohén**の名は[[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]]で、彼もまた[[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]]の息子です（*サムエル記上* 22:9）。同じ人でしょうか、それともその兄弟でしょうか。本文は語っていません。
+もっと先では、**kohén**（コヘーン）の名は[[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]]（ア˘ʿヒーメレ゚ッㇸ）で、彼もまた[[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]]（ア˘ʿヒトゥーヴ）の息子です（*サムエル記上* 22:9）。同じ人でしょうか、それともその兄弟でしょうか。本文は語っていません。
 
 ## あわせて読む
 
-家：父[[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]]。
+家：父[[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]]（ア˘ʿヒトゥーヴ）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʾAḥiyyah|ShilohのʾĂḥiyyāh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh、Nəḥèmyāhの時代の民の長]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh、ʾÉhūdの息子]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh、Yəřaḥməʾélの息子]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh、宝物の番人]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh、Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh、Baʿshāʾの父]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh、Shəlomohの書記]]
+- [[ʾAḥiyyah|Shiloh（シロ゚）のʾĂḥiyyāh（ア˘ʿヒッヤー）]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh（ア˘ʿヒッヤー）、ʾÉhūd（エーフーㇳ゙）の息子]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Yəřaḥməʾél（イェ˘ラʿㇵメ˘エーㇽ゚）の息子]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh（ア˘ʿヒッヤー）、宝物の番人]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Pəlonī（ペ˘ロ゚ニー）]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Baʿshāʾ（バʿァシャーʾ）の父]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Shəlomoh（シェ˘ロ゚モ）の書記]]
 
 ## どうして分かるのか
 

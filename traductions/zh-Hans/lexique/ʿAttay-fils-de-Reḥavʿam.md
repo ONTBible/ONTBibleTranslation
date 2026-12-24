@@ -1,4 +1,4 @@
-# ʿAttay，Řəḥavʿām 的儿子
+# ʿAttay（亚特塔伊），Řəḥavʿām（叻海弗亚¯姆）的儿子
 
 ## 读音
 
@@ -7,26 +7,26 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *tt*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿAttay* / עַתַּי）：我们不知道这个名字是什么意思。
+（*ʿAttay* / עַתַּי）（亚特塔伊）：我们不知道这个名字是什么意思。
 
 ## 下一位王的兄弟
 
-ʿAttay 和 [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] 是同一个母亲，[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] 就是 [[Yehudah|Yəhūdāh]] 将来的 **mèlèkh**。母亲是 [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]，[[Reḥavʿam|Řəḥavʿām]] 最爱的妻子。她有四个孩子：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]、ʿAttay、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] 和 [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（*历代志下* 11:20）。王选了第一个来继位。ʿAttay 是第二个，以后再没有提到他。在他以前，[[Gad-fils-de-Yaʿaqov|Gād]] 支派有一个战士来投奔 [[Dawid|Dāwid]]，也叫这个名字（*历代志上* 12:12 (12:11)）。
+ʿAttay（亚特塔伊）和 [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（阿˘维伊雅¯°）是同一个母亲，[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（阿˘维伊雅¯°）就是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）将来的 **mèlèkh**（麦列赫）。母亲是 [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（玛亚˘桦¯°），[[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆）最爱的妻子。她有四个孩子：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（阿˘维伊雅¯°）、ʿAttay（亚特塔伊）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（济¯扎¯′）和 [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（舍罗米¯思；*历代志下* 11:20）。王选了第一个来继位。ʿAttay（亚特塔伊）是第二个，以后再没有提到他。在他以前，[[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）支派有一个战士来投奔 [[Dawid|Dāwid]]（达¯威德），也叫这个名字（*历代志上* 12:12 (12:11)）。
 
 ## 另见
 
-父母：父亲 [[Reḥavʿam|Řəḥavʿām]]，母亲 [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]。
+父母：父亲 [[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆），母亲 [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（玛亚˘桦¯°）。
 
-兄弟姐妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]、[[Zaham|Zāham]]、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] 和 [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]。
+兄弟姐妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（阿˘维伊雅¯°）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（耶伍¯什）、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]（舍玛尔雅¯°）、[[Zaham|Zāham]]（扎¯哈姆）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（济¯扎¯′）和 [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（舍罗米¯思）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay，Yařḥāʿ 的儿子]]
-- [[ʿAttay-sixieme-des-chefs-de-Gad|ʿAttay，Gād 的第六位首领]]
+- [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay（亚特塔伊），Yařḥāʿ（雅尔海¯鄂）的儿子]]
+- [[ʿAttay-sixieme-des-chefs-de-Gad|ʿAttay（亚特塔伊），Gād（加¯德）的第六位首领]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Binyāmin、Ḥashshūvの隣人
+# Binyāmin（ビンヤーミン）、Ḥashshūv（ʿハッシューヴ）の隣人
 
 ## 発音
 
@@ -6,22 +6,22 @@
 
 - *n*：はっきり聞こえます。「イ」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Binyāmin* / בִּנְיָמִן)は「右手の子」という意味です。
+(*Binyāmin* / בִּנְיָמִן)（ビンヤーミン）は「右手の子」という意味です。
 
 ## 二人で一つの家
 
-Binyāminと[[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]]は、「*自分たちの家の向かい側*」の城壁を直します（*ネヘミヤ記* 3:23）。「家」という語は単数です。二人はおそらく、いっしょに住んでいたか、一つの建物の二つの住まいに住んでいたのでしょう。この節は二人の父の名を挙げず、身内かどうかも語っていません。Binyāminは、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]の末の息子の名を持っています。それは[[Binyamin|一つの部族]]の名でもあります。城壁が仕上がると、[[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin]]という人が祝いの行列の中を歩きます（*ネヘミヤ記* 12:34）。
+Binyāmin（ビンヤーミン）と[[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]]（ʿハッシューヴ）は、「*自分たちの家の向かい側*」の城壁を直します（*ネヘミヤ記* 3:23）。「家」という語は単数です。二人はおそらく、いっしょに住んでいたか、一つの建物の二つの住まいに住んでいたのでしょう。この節は二人の父の名を挙げず、身内かどうかも語っていません。Binyāmin（ビンヤーミン）は、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の末の息子の名を持っています。それは[[Binyamin|一つの部族]]の名でもあります。城壁が仕上がると、[[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin]]（ビンヤーミン）という人が祝いの行列の中を歩きます（*ネヘミヤ記* 12:34）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Binyamin-de-la-famille-de-Ḥarim|Binyāmin、Ḥāřimの一族の人]]
-- [[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin、城壁の最初の行列にいた人]]
-- [[Binyamin-fils-de-Bilhan|Binyāmin、Bilhānの息子]]
-- [[Binyamin-fils-de-Yaʿaqov|Binyāmin、Yaʿăqovの息子]]
+- [[Binyamin-de-la-famille-de-Ḥarim|Binyāmin（ビンヤーミン）、Ḥāřim（ʿハーリㇺ）の一族の人]]
+- [[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin（ビンヤーミン）、城壁の最初の行列にいた人]]
+- [[Binyamin-fils-de-Bilhan|Binyāmin（ビンヤーミン）、Bilhān（ビㇽ゚ハーン）の息子]]
+- [[Binyamin-fils-de-Yaʿaqov|Binyāmin（ビンヤーミン）、Yaʿăqov（ヤʿア˘ʿコヴ）の息子]]
 
 ## どうして分かるのか
 

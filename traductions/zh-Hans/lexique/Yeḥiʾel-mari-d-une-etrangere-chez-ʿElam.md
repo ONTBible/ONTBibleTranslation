@@ -1,4 +1,4 @@
-# Yəḥīʾél，ʿÉlām 家族里娶了外族女人的人
+# Yəḥīʾél（耶希¯埃勒），ʿÉlām（蔼拉¯姆）家族里娶了外族女人的人
 
 ## 读音
 
@@ -8,28 +8,28 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəḥīʾél* / יְחִיאֵל）的意思是“愿 **ʾÉl** 活着”。**ʾÉl** 是上帝的名字，单数形式。
+（*Yəḥīʾél* / יְחִיאֵל）（耶希¯埃勒）的意思是“愿 **ʾÉl**（埃勒）活着”。**ʾÉl**（埃勒）是上帝的名字，单数形式。
 
 ## 开口说话的那个人，是他的儿子吗？
 
-[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] 家有一个人叫 [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]]，在痛哭的 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 面前开口说话。他提议把外族女子和她们的孩子送走（*以斯拉记* 10:2-3）。而 [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] 的[[Yeḥiʾel-pere-de-Shekhanyah|父亲]]和本词条的这个人同名，又是同一家的。娶了外族女子的男人名单上，偏偏就有这个名字（*以斯拉记* 10:26）。==[[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] 说的，也许就是自己父亲家里的事。==是不是同一个人，文本没有说。
+[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（蔼拉¯姆）家有一个人叫 [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]]（舍桦恩雅¯°），在痛哭的 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）面前开口说话。他提议把外族女子和她们的孩子送走（*以斯拉记* 10:2-3）。而 [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]]（舍桦恩雅¯°）的[[Yeḥiʾel-pere-de-Shekhanyah|父亲]]和本词条的这个人同名，又是同一家的。娶了外族女子的男人名单上，偏偏就有这个名字（*以斯拉记* 10:26）。==[[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]]（舍桦恩雅¯°）说的，也许就是自己父亲家里的事。==是不是同一个人，文本没有说。
 
 ## 同名的人
 
 另有十个人也叫这个名字。
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél，Yoʾshiyyāhū 时期的圣殿主管]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél，Hémān 的后代]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél，Yəhōshāfāt 的儿子]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél，Ḥakhmōnī 的儿子]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél，Dāwid 时期的竖琴手]]
-- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél，Ḥāřim 家族的 kohén]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél，看守宝库的人]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél，Shəkhanyāh 的父亲]]
-- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél，ʿOvadyāh 的父亲]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél，Ḥizqiyyāhū 时期的监督]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél（耶希¯埃勒），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期的圣殿主管]]
+- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél（耶希¯埃勒），Hémān（亥玛¯恩）的后代]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél（耶希¯埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél（耶希¯埃勒），Ḥakhmōnī（海赫摩¯尼¯）的儿子]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél（耶希¯埃勒），Dāwid（达¯威德）时期的竖琴手]]
+- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél（耶希¯埃勒），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
+- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél（耶希¯埃勒），看守宝库的人]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél（耶希¯埃勒），Shəkhanyāh（舍桦恩雅¯°）的父亲]]
+- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél（耶希¯埃勒），ʿOvadyāh（俄瓦德雅¯°）的父亲]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél（耶希¯埃勒），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 

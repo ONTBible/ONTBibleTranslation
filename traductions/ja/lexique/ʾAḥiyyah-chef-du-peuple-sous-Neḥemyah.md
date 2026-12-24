@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh、Nəḥèmyāhの時代の民の長
+# ʾĂḥiyyāh（ア˘ʿヒッヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長
 
 ## 発音
 
@@ -9,13 +9,13 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂḥiyyāh* / אֲחִיָּה)は「Yāhの兄弟」という意味です。Yāhは**YHWH**の短い形です。
+(*ʾĂḥiyyāh* / אֲחִיָּה)（ア˘ʿヒッヤー）は「Yāhの兄弟」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 一覧でただ一つの「と」
 
-民の長四十四人の名が、あいだに一語もはさまずに続きます。==ただ一度だけ、ヘブライ語は「と」を書きます。「*とʾĂḥiyyāh*」==（*ネヘミヤ記* 10:27 (10:26)）。彼は三十九番目で、[[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān]]の前にいます。
+民の長四十四人の名が、あいだに一語もはさまずに続きます。==ただ一度だけ、ヘブライ語は「と」を書きます。「*とʾĂḥiyyāh*（ア˘ʿヒッヤー）」==（*ネヘミヤ記* 10:27 (10:26)）。彼は三十九番目で、[[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān]]（ʿハーナーン）の前にいます。
 
 本文は、この小さな語を説明していません。最後の一組がここから始まっていたのかもしれません。書き写した人が、何気なく足したのかもしれません。この人自身について、聖書はそれ以上何も言いません。
 
@@ -23,14 +23,14 @@
 
 ほかに8人がこの名を持っています。
 
-- [[ʾAḥiyyah|ShilohのʾĂḥiyyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh、ʾÉhūdの息子]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh、ʾĂḥitūvの息子]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh、Yəřaḥməʾélの息子]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh、宝物の番人]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh、Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh、Baʿshāʾの父]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh、Shəlomohの書記]]
+- [[ʾAḥiyyah|Shiloh（シロ゚）のʾĂḥiyyāh（ア˘ʿヒッヤー）]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh（ア˘ʿヒッヤー）、ʾÉhūd（エーフーㇳ゙）の息子]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh（ア˘ʿヒッヤー）、ʾĂḥitūv（ア˘ʿヒトゥーヴ）の息子]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Yəřaḥməʾél（イェ˘ラʿㇵメ˘エーㇽ゚）の息子]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh（ア˘ʿヒッヤー）、宝物の番人]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Pəlonī（ペ˘ロ゚ニー）]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Baʿshāʾ（バʿァシャーʾ）の父]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh（ア˘ʿヒッヤー）、Shəlomoh（シェ˘ロ゚モ）の書記]]
 
 ## どうして分かるのか
 

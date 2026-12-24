@@ -1,4 +1,4 @@
-# Bigway 家族的 ʿŪthay
+# Bigway（比格娃伊）家族的 ʿŪthay（伍¯撒伊）
 
 ## 读音
 
@@ -8,21 +8,21 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿŪthay* / עוּתַי）。我们不知道这个名字是什么意思。
+（*ʿŪthay* / עוּתַי）（伍¯撒伊）。我们不知道这个名字是什么意思。
 
 ## 名单的最后一行
 
-和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 一起离开 [[Bavel|Bāvèl]] 的家族，有一份名单，最后一家是 [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]] 家。ʿŪthay 和 [[Zakkur-de-la-famille-de-Bigway|Zakkūř]] 一起带领他们，有七十个男人（*以斯拉记* 8:14）。
+和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一起离开 [[Bavel|Bāvèl]]（巴¯苇勒）的家族，有一份名单，最后一家是 [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]]（比格娃伊）家。ʿŪthay（伍¯撒伊）和 [[Zakkur-de-la-famille-de-Bigway|Zakkūř]]（扎克库¯尔）一起带领他们，有七十个男人（*以斯拉记* 8:14）。
 
-第一次归来的时候，这一家已经有 2056 个男人回去了（*以斯拉记* 2:14）。另一个 [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]] 属于 [[Yehudah|Yəhūdāh]] 支派，流放以后住在 [[Yerushalayim|Yəřūshālayim]]（*历代志上* 9:4）。
+第一次归来的时候，这一家已经有 2056 个男人回去了（*以斯拉记* 2:14）。另一个 [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]]（伍¯撒伊）属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派，流放以后住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆；*历代志上* 9:4）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay，ʿAmmīhūd 的儿子]]
+- [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay（伍¯撒伊），ʿAmmīhūd（亚姆米¯胡¯德）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Yishmaʿyāhū
+# Yishmaʿyāhū（易什玛鄂雅¯胡¯）
 
 ## 读音
 
@@ -9,17 +9,17 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yishmaʿyāhū* / יִשְׁמַעְיָהוּ）的意思是“**YHWH** 听见”。
+（*Yishmaʿyāhū* / יִשְׁמַעְיָהוּ）（易什玛鄂雅¯胡¯）的意思是“**YHWH** 听见”。
 
-## Zəvūlun 的首领
+## Zəvūlun（泽武¯鲁恩）的首领
 
-在各支派的名单上，[[Zevulun|Zəvūlun]] 排在 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] 后面。两人是兄弟，都是 [[Leʾah|Léʾāh]] 的儿子。[[Zevulun|Zəvūlun]] 的首领是 Yishmaʿyāhū，[[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]] 的儿子（*历代志上* 27:19）。父亲的名字意思是“Yāhū 的仆人”，儿子的名字意思是“**YHWH** 听见”。可见这家人每一代的名字里都有 **YHWH**。[[Dawid|Dāwid]] 的战士里也有一个 [[Givʿon|Givʿōn]] 人，名字和他很像（*历代志上* 12:4）。
+在各支派的名单上，[[Zevulun|Zəvūlun]]（泽武¯鲁恩）排在 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易斯萨¯桦¯尔）后面。两人是兄弟，都是 [[Leʾah|Léʾāh]]（莱阿¯°）的儿子。[[Zevulun|Zəvūlun]]（泽武¯鲁恩）的首领是 Yishmaʿyāhū（易什玛鄂雅¯胡¯），[[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]]（俄瓦德雅¯胡¯）的儿子（*历代志上* 27:19）。父亲的名字意思是“Yāhū 的仆人”，儿子的名字意思是“**YHWH** 听见”。可见这家人每一代的名字里都有 **YHWH**。[[Dawid|Dāwid]]（达¯威德）的战士里也有一个 [[Givʿon|Givʿōn]]（吉弗俄¯恩）人，名字和他很像（*历代志上* 12:4）。
 
 ## 另见
 
-家人：父亲 [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]]。
+家人：父亲 [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]]（俄瓦德雅¯胡¯）。
 
 ## 我们从哪里知道
 

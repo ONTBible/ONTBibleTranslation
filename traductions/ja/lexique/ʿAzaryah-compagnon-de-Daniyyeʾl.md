@@ -1,4 +1,4 @@
-# ʿĂzařyāh、Dāniyyéʾlの仲間
+# ʿĂzařyāh（ʿア˘ザㇽヤー）、Dāniyyéʾl（ダーニッイェーʾㇽ゚）の仲間
 
 ## 発音
 
@@ -8,25 +8,25 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařyāh* / עֲזַרְיָה)。この名は「Yāhは助けた」という意味です。*Yāh*は**YHWH**の短い形です。[[Bavel|Bāvèl]]では、ʿĂvéd Nəgōと呼ばれることになります。その初めの語に「仕える者」が聞こえます。
+(*ʿĂzařyāh* / עֲזַרְיָה)（ʿア˘ザㇽヤー）。この名は「Yāhは助けた」という意味です。*Yāh*は**YHWH**の短い形です。[[Bavel|Bāvèl]]（バーヴェㇽ゚）では、ʿĂvéd Nəgōと呼ばれることになります。その初めの語に「仕える者」が聞こえます。
 
 ## 変えられた名
 
-ʿĂzařyāhは[[Yehudah|Yəhūdāh]]の少年です。王[[Nevukhadnettsar|Nəvūkhadnètstsař]]は[[Yerushalayim|Yəřūshālayim]]を取り、良い家の若者たちを連れて行かせました。三年のあいだ仕込まれ、それから宮殿に仕えるのです。
+ʿĂzařyāh（ʿア˘ザㇽヤー）は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の少年です。王[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）は[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）を取り、良い家の若者たちを連れて行かせました。三年のあいだ仕込まれ、それから宮殿に仕えるのです。
 
-四人の友です。[[Daniyyeʾl|Dāniyyéʾl]]、[[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]]、[[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]]、そしてʿĂzařyāhです（*ダニエル書* 1:6）。しもべたちの長は、まず彼らの名を取りかえます。ʿĂzařyāhの名は**YHWH**のことを言っていました。新しい名は、もうそれを言いません（*ダニエル書* 1:7）。
+四人の友です。[[Daniyyeʾl|Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）、[[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]]（ミーシャーエーㇽ゚）、そしてʿĂzařyāh（ʿア˘ザㇽヤー）です（*ダニエル書* 1:6）。しもべたちの長は、まず彼らの名を取りかえます。ʿĂzařyāh（ʿア˘ザㇽヤー）の名は**YHWH**のことを言っていました。新しい名は、もうそれを言いません（*ダニエル書* 1:7）。
 
 ## 命を救うための一晩
 
-王は恐ろしい夢を見ます。賢者たちに、その夢を言い当てろと迫ります。彼らにはできず、王は[[Bavel|Bāvèl]]の賢者をみな殺せと命じます。四人の友もその中に入っています。
+王は恐ろしい夢を見ます。賢者たちに、その夢を言い当てろと迫ります。彼らにはできず、王は[[Bavel|Bāvèl]]（バーヴェㇽ゚）の賢者をみな殺せと命じます。四人の友もその中に入っています。
 
-[[Daniyyeʾl|Dāniyyéʾl]]は家に帰り、三人の仲間に知らせます。そして、いっしょに天の神に願い求めるように頼みます（*ダニエル書* 2:17-18）。答えは夜のうちに来ます。その後[[Daniyyeʾl|Dāniyyéʾl]]の願いで、友人たちは[[Bavel|Bāvèl]]の州の務めを任されます（*ダニエル書* 2:49）。
+[[Daniyyeʾl|Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）は家に帰り、三人の仲間に知らせます。そして、いっしょに天の神に願い求めるように頼みます（*ダニエル書* 2:17-18）。答えは夜のうちに来ます。その後[[Daniyyeʾl|Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）の願いで、友人たちは[[Bavel|Bāvèl]]（バーヴェㇽ゚）の州の務めを任されます（*ダニエル書* 2:49）。
 
 ## 金の像
 
-王は、高さ六十アンマ、30メートル近い金の像を立てます。音楽が鳴ったら、誰もがその前にひれ伏さなければなりません。[[Kasdim|Kasdīm]]の人々が、そうしない三人を訴え出ます。ʿĂvéd Nəgōはその一人です（*ダニエル書* 3:12）。
+王は、高さ六十アンマ、30メートル近い金の像を立てます。音楽が鳴ったら、誰もがその前にひれ伏さなければなりません。[[Kasdim|Kasdīm]]（カㇲディーㇺ）の人々が、そうしない三人を訴え出ます。ʿĂvéd Nəgōはその一人です（*ダニエル書* 3:12）。
 
 王は最後の機会を与えます。彼らは、申し開きをする必要はないと答えます。自分たちの神は火から救い出すことができる。「*たとえそうでなくても、王よ、知ってください。わたしたちはあなたの神々に仕えません*」（*ダニエル書* 3:18）。==救われるかどうか、彼らは知りません。それでも断るのです。==
 
@@ -42,16 +42,16 @@
 
 ほかに10人がこの名を持っています。
 
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh、ʾÉthānの息子]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh、ʾĂḥīmaʿatsの息子]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh、Yéhūʾの息子]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh、Yōḥānānの息子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh、最初に挙げられる、Yəhōshāfātの息子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh、四番目に挙げられる、Yəhōshāfātの息子]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh、Ḥilqiyyāhūの息子]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh、自分の家のそばを建て直す人]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh、tōřāhを説き明かす人]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh、Zəřubbāvèlとともに帰る人]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾÉthān（エーサ゚ーン）の息子]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾĂḥīmaʿats（ア˘ʿヒーマʿアツ）の息子]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh（ʿア˘ザㇽヤー）、Yéhūʾ（イェーフーʾ）の息子]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh（ʿア˘ザㇽヤー）、Yōḥānān（ヨーʿハーナーン）の息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh（ʿア˘ザㇽヤー）、最初に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh（ʿア˘ザㇽヤー）、四番目に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh（ʿア˘ザㇽヤー）、Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh（ʿア˘ザㇽヤー）、自分の家のそばを建て直す人]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh（ʿア˘ザㇽヤー）、tōřāh（トーラー）を説き明かす人]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh（ʿア˘ザㇽヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰る人]]
 
 ## どうして分かるのか
 

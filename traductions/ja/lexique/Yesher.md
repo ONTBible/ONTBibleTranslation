@@ -1,4 +1,4 @@
-# Yéshèř
+# Yéshèř（イェーシェㇽ）
 
 ## 発音
 
@@ -7,19 +7,19 @@
 - *sh*：「シャ」の最初の音です。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yéshèř* / יֵשֶׁר)。この名は「まっすぐさ」という意味です。動詞*yāshař*、まっすぐである、から来ています。
+(*Yéshèř* / יֵשֶׁר)（イェーシェㇽ）。この名は「まっすぐさ」という意味です。動詞*yāshař*、まっすぐである、から来ています。
 
 ## 三人の男の子の長子
 
-Yéshèřは、[[Kalev-fils-de-Ḥetsron|Kālév]]と、そしておそらく[[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]の、三人の息子の最初に挙げられています（*歴代誌上* 2:18）。次の弟は[[Shovav-fils-de-Kalev|Shōvāv]]といい、これは「背く者」という意味にもなる語です。並んだ二つの名は、ほとんど反対のことを言っています。本文は、それについて何も言いません。Yéshèřのことは、もう二度と語られません。
+Yéshèř（イェーシェㇽ）は、[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）と、そしておそらく[[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]（ʿア˘ズーヴァー）の、三人の息子の最初に挙げられています（*歴代誌上* 2:18）。次の弟は[[Shovav-fils-de-Kalev|Shōvāv]]（ショーヴァーヴ）といい、これは「背く者」という意味にもなる語です。並んだ二つの名は、ほとんど反対のことを言っています。本文は、それについて何も言いません。Yéshèř（イェーシェㇽ）のことは、もう二度と語られません。
 
 ## あわせて読む
 
-両親：父[[Kalev-fils-de-Ḥetsron|Kālév]]、母[[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]。
+両親：父[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）、母[[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]（ʿア˘ズーヴァー）。
 
-兄弟姉妹：[[Ḥur-de-Yehudah|Ḥūř]]、[[Shovav-fils-de-Kalev|Shōvāv]]、[[ʾArdon|ʾAřdōn]]、[[Meshaʿ-fils-de-Kalev|Méshāʿ]]、[[Ḥaran-fils-de-Kalev|Ḥāřān]]、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]]、[[Gazez-fils-de-Kalev|Gāzéz]]、[[Shever|Shèvèř]]、[[Tirḥanah|Tiřḥănāh]]、ほか。
+兄弟姉妹：[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）、[[Shovav-fils-de-Kalev|Shōvāv]]（ショーヴァーヴ）、[[ʾArdon|ʾAřdōn]]（アㇽドーン）、[[Meshaʿ-fils-de-Kalev|Méshāʿ]]（メーシャーʿァ）、[[Ḥaran-fils-de-Kalev|Ḥāřān]]（ʿハーラーン）、[[Motsaʾ-fils-de-Kalev|Mōtsāʾ]]（モーツァーʾ）、[[Gazez-fils-de-Kalev|Gāzéz]]（ガーゼーㇲ゙）、[[Shever|Shèvèř]]（シェヴェㇽ）、[[Tirḥanah|Tiřḥănāh]]（ティㇽʿハ˘ナー）、ほか。
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# ʾÉthām
+# ʾÉthām（エーサ゚ーㇺ）
 
 ## 発音
 
@@ -8,30 +8,30 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÉthām* / אֵתָם)。砦を言う[[Mitsrayim|Mitsřayim]]の語かもしれません。確かではありません。
+(*ʾÉthām* / אֵתָם)（エーサ゚ーㇺ）。砦を言う[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の語かもしれません。確かではありません。
 
 ## 荒れ野のほとり
 
-[[Yisraʾel|Yisřāʾél]]は[[Mitsrayim|Mitsřayim]]を発ちます。最初の宿営地は[[Sukkot|Sukkōth]]。二番目が、「*荒れ野の端*」のʾÉthāmです（*出エジプト記* 13:20）。その先には、もう町も畑もありません。
+[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）は[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）を発ちます。最初の宿営地は[[Sukkot|Sukkōth]]（スッコーㇲ゚）。二番目が、「*荒れ野の端*」のʾÉthām（エーサ゚ーㇺ）です（*出エジプト記* 13:20）。その先には、もう町も畑もありません。
 
 本文が初めて柱のことを語るのは、ここです。**YHWH**は、昼は雲の柱の中、夜は火の柱の中にいて、彼らの前を進みます。==昼も夜も進んで行けるように==です（*出エジプト記* 13:21）。
 
 それから彼らは引き返し、海の前に宿営します（*民数記* 33:7）。
 
-水の向こう側でも、荒れ野はまだこの名で呼ばれています。彼らはそこを三日歩いて、[[Marah|Māřāh]]に着きます（*民数記* 33:8）。*出エジプト記* 15:22は、この同じ荒れ野を[[Shur|Shūř]]と呼びます。
+水の向こう側でも、荒れ野はまだこの名で呼ばれています。彼らはそこを三日歩いて、[[Marah|Māřāh]]（マーラー）に着きます（*民数記* 33:8）。*出エジプト記* 15:22は、この同じ荒れ野を[[Shur|Shūř]]（シューㇽ）と呼びます。
 
 この宿営地がどこにあったのかは、分かっていません。
 
 ## あわせて読む
 
-同じ荒れ野：[[Shur|Shūř]]。海の次の宿営地：[[Marah|Māřāh]]。
+同じ荒れ野：[[Shur|Shūř]]（シューㇽ）。海の次の宿営地：[[Marah|Māřāh]]（マーラー）。
 
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は4回現れます。*出エジプト記* 13:20、*民数記* 33:6、33:7、33:8です。
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֵתָםの項：荒れ野の端の場所。Mitsřayimの語かもしれません。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֵתָםの項：荒れ野の端の場所。Mitsřayim（ミツライィㇺ）の語かもしれません。
 - [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/E/etham.html)、1939年、*Etham*の項：同じ仮説と、それが疑わしい理由。
 
 ## Source

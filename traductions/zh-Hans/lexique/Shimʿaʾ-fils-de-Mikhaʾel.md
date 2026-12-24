@@ -1,4 +1,4 @@
-# Shimʿāʾ，Mīkhāʾél 的儿子
+# Shimʿāʾ（席姆亚¯′），Mīkhāʾél（米¯桦¯埃勒）的儿子
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *ʾ*：写出来，但在这里不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shimʿāʾ* / שִׁמְעָא）。我们不知道这个名字是什么意思。
+（*Shimʿāʾ* / שִׁמְעָא）（席姆亚¯′）。我们不知道这个名字是什么意思。
 
-## ʾĀsāf 的祖父
+## ʾĀsāf（阿¯萨¯夫）的祖父
 
-Shimʿāʾ 是 [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]] 的父亲，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] 的祖父。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] 是 [[Dawid|Dāwid]] 时代的三大歌手之一（*历代志上* 6:24 (6:39)）。
+Shimʿāʾ（席姆亚¯′）是 [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]]（别咧赫雅¯胡¯）的父亲，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的祖父。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）是 [[Dawid|Dāwid]]（达¯威德）时代的三大歌手之一（*历代志上* 6:24 (6:39)）。
 
-书里介绍 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] 的时候，把他和父亲、祖父写在同一句里。其他祖先要到后面几节才写。关于 Shimʿāʾ，没有讲别的。
+书里介绍 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的时候，把他和父亲、祖父写在同一句里。其他祖先要到后面几节才写。关于 Shimʿāʾ（席姆亚¯′），没有讲别的。
 
 ## 另见
 
-家人：父亲 [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]]。
+家人：父亲 [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]]（米¯桦¯埃勒）。
 
-儿子：[[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]]。
+儿子：[[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]]（别咧赫雅¯胡¯）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Shimʿaʾ-fils-de-ʿUzzah|Shimʿāʾ，ʿUzzāh 的儿子]]
+- [[Shimʿaʾ-fils-de-ʿUzzah|Shimʿāʾ（席姆亚¯′），ʿUzzāh（伍兹扎¯°）的儿子]]
 
 ## 我们从哪里知道
 

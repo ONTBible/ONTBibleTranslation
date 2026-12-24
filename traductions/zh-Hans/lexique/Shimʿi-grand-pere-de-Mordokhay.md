@@ -1,4 +1,4 @@
-# Shimʿī，Mořdŏkhay 的祖父
+# Shimʿī（席姆依¯），Mořdŏkhay（摩尔多˘桦伊）的祖父
 
 ## 读音
 
@@ -8,43 +8,43 @@
 - *m*：要发出来：先发 *i*，再合上嘴唇发 *m*。
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shimʿī* / שִׁמְעִי）。这个名字里听得见动词 *shāmaʿ*，听。确切的意思不能确定。
+（*Shimʿī* / שִׁמְעִי）（席姆依¯）。这个名字里听得见动词 *shāmaʿ*，听。确切的意思不能确定。
 
-## Binyāmin 支派常见的名字
+## Binyāmin（比恩雅¯米恩）支派常见的名字
 
-Shimʿī 是 [[Mordekhai|Mořdŏkhay]] 的祖父；[[Mordekhai|Mořdŏkhay]] 住在 [[Shushan|Shūshan]]，在 [[Paras|Pāřas]] 的王宫那里。文本把他放在儿子 [[Yaʾir-pere-de-Mordokhay|Yāʾīř]] 和父亲 [[Qish-ancêtre-de-Mordokhay|Qīsh]] 中间（*以斯帖记* 2:5）。
+Shimʿī（席姆依¯）是 [[Mordekhai|Mořdŏkhay]]（摩尔多˘桦伊）的祖父；[[Mordekhai|Mořdŏkhay]]（摩尔多˘桦伊）住在 [[Shushan|Shūshan]]（舒¯沙恩），在 [[Paras|Pāřas]]（帕¯喇斯）的王宫那里。文本把他放在儿子 [[Yaʾir-pere-de-Mordokhay|Yāʾīř]]（雅¯以¯尔）和父亲 [[Qish-ancêtre-de-Mordokhay|Qīsh]]（季¯什）中间（*以斯帖记* 2:5）。
 
-同一个支派里还有一个 [[Shimʿi-fils-de-Geraʾ|Shimʿī]] 很出名：他是 [[Shaʾul-fils-de-Qish|Shāʾūl]] 的亲族，曾经一边咒骂 [[Dawid|Dāwid]]，一边朝他扔石头（*撒母耳记下* 16:5-6）。有人认为，这份名单跳过了几代，一直追溯到他。这一节没有这样说。
+同一个支派里还有一个 [[Shimʿi-fils-de-Geraʾ|Shimʿī]]（席姆依¯）很出名：他是 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的亲族，曾经一边咒骂 [[Dawid|Dāwid]]（达¯威德），一边朝他扔石头（*撒母耳记下* 16:5-6）。有人认为，这份名单跳过了几代，一直追溯到他。这一节没有这样说。
 
 ## 另见
 
-家人：父亲 [[Qish-ancêtre-de-Mordokhay|Qīsh]]。
+家人：父亲 [[Qish-ancêtre-de-Mordokhay|Qīsh]]（季¯什）。
 
-儿子：[[Yaʾir-pere-de-Mordokhay|Yāʾīř]]。
+儿子：[[Yaʾir-pere-de-Mordokhay|Yāʾīř]]（雅¯以¯尔）。
 
 ## 同名的人
 
 另有 17 个人也叫这个名字。
 
-- [[Shimʿi-de-la-famille-de-Ḥashum|Ḥāshum 家族的 Shimʿī]]
-- [[Shimʿi-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Shimʿī]]
-- [[Shimʿi-Lewi-marie-à-une-etrangere|Shimʿī，娶了外族女人的 Léwī]]
-- [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī，ʾĀsāf 的祖先]]
-- [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī，歌手第十班的首领]]
-- [[Shimʿi-descendant-de-Heman|Shimʿī，Hémān 的后代]]
-- [[Shimʿi-fils-d-ʾElaʾ|Shimʿī，ʾÉlāʾ 的儿子]]
-- [[Shimʿi-fils-de-Geraʾ|Shimʿī，Géřāʾ 的儿子]]
-- [[Shimʿi-fils-de-Gereshon|Shimʿī，Géřəshōn 的儿子]]
-- [[Shimʿi-fils-de-Gog|Shimʿī，Gōg 的儿子]]
-- [[Shimʿi-fils-de-Iosekh|Shimʿī，Iōsēkh 的儿子]]
-- [[Shimʿi-fils-de-Livni|Shimʿī，Livnī 的儿子]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī，Pədāyāh 的儿子]]
-- [[Shimʿi-fils-de-Zakkur|Shimʿī，Zakkūř 的儿子]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī，Kōnanyāhū 的兄弟]]
-- [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī，看管 Dāwid 葡萄园的人]]
-- [[Shimʿi-pere-de-Yaqim|Shimʿī，Yāqīm 的父亲]]
+- [[Shimʿi-de-la-famille-de-Ḥashum|Ḥāshum（海¯舒姆）家族的 Shimʿī（席姆依¯）]]
+- [[Shimʿi-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Shimʿī（席姆依¯）]]
+- [[Shimʿi-Lewi-marie-à-une-etrangere|Shimʿī（席姆依¯），娶了外族女人的 Léwī（莱威¯）]]
+- [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī（席姆依¯），ʾĀsāf（阿¯萨¯夫）的祖先]]
+- [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī（席姆依¯），歌手第十班的首领]]
+- [[Shimʿi-descendant-de-Heman|Shimʿī（席姆依¯），Hémān（亥玛¯恩）的后代]]
+- [[Shimʿi-fils-d-ʾElaʾ|Shimʿī（席姆依¯），ʾÉlāʾ（埃拉¯′）的儿子]]
+- [[Shimʿi-fils-de-Geraʾ|Shimʿī（席姆依¯），Géřāʾ（盖喇¯′）的儿子]]
+- [[Shimʿi-fils-de-Gereshon|Shimʿī（席姆依¯），Géřəshōn（盖叻硕¯恩）的儿子]]
+- [[Shimʿi-fils-de-Gog|Shimʿī（席姆依¯），Gōg（戈¯格）的儿子]]
+- [[Shimʿi-fils-de-Iosekh|Shimʿī（席姆依¯），Iōsēkh（怡欧¯塞¯赫）的儿子]]
+- [[Shimʿi-fils-de-Livni|Shimʿī（席姆依¯），Livnī（利弗尼¯）的儿子]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī（席姆依¯），Pədāyāh（珀达¯雅¯°）的儿子]]
+- [[Shimʿi-fils-de-Zakkur|Shimʿī（席姆依¯），Zakkūř（扎克库¯尔）的儿子]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī（席姆依¯），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī（席姆依¯），看管 Dāwid（达¯威德）葡萄园的人]]
+- [[Shimʿi-pere-de-Yaqim|Shimʿī（席姆依¯），Yāqīm（雅¯季¯姆）的父亲]]
 
 ## 我们从哪里知道
 

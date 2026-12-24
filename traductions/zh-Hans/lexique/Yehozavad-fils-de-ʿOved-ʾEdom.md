@@ -1,4 +1,4 @@
-# Yəhōzāvād，ʿOvéd ʾĔdōm 的儿子
+# Yəhōzāvād（耶荷¯扎¯瓦¯德），ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）的儿子
 
 ## 读音
 
@@ -9,26 +9,26 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *d*：要发出来，在词尾也一样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəhōzāvād* / יְהוֹזָבָד）的意思是“**YHWH** 赐下了礼物”。
+（*Yəhōzāvād* / יְהוֹזָבָד）（耶荷¯扎¯瓦¯德）的意思是“**YHWH** 赐下了礼物”。
 
 ## 家里的约柜
 
-有一天，[[Dawid|Dāwid]] 害怕了，不敢把约柜，就是 **YHWH** 的圣柜，留在自己身边。他把它放在 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] 家里，放了三个月。那三个月里，**YHWH** 祝福他全家（*撒母耳记下* 6:11）。后来，[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] 的儿子数起来有八个，都是守门人。Yəhōzāvād 是第二个（*历代志上* 26:4）。约柜在那里的时候，他出生了没有，文本没有说。
+有一天，[[Dawid|Dāwid]]（达¯威德）害怕了，不敢把约柜，就是 **YHWH** 的圣柜，留在自己身边。他把它放在 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）家里，放了三个月。那三个月里，**YHWH** 祝福他全家（*撒母耳记下* 6:11）。后来，[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）的儿子数起来有八个，都是守门人。Yəhōzāvād（耶荷¯扎¯瓦¯德）是第二个（*历代志上* 26:4）。约柜在那里的时候，他出生了没有，文本没有说。
 
 ## 另见
 
-家人：父亲 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]。
+家人：父亲 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）。
 
-兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]、[[Sakhar|Sākhāř]]、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] 和 [[Peʿulletay|Pəʿulləthay]]。
+兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（约¯阿¯合）、[[Sakhar|Sākhāř]]（萨¯桦¯尔）、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]（讷撒恩埃勒）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]（亚姆米¯埃勒）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（易斯萨¯桦¯尔）和 [[Peʿulletay|Pəʿulləthay]]（珀伍勒乐撒伊）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Yehozavad-chef-d-armee-de-Yehoshafat|Yəhōzāvād，Yəhōshāfāt 的军队首领]]
-- [[Yehozavad-fils-de-Shomer|Yəhōzāvād，Shoméř 的儿子]]
+- [[Yehozavad-chef-d-armee-de-Yehoshafat|Yəhōzāvād（耶荷¯扎¯瓦¯德），Yəhōshāfāt（耶荷¯沙¯法¯特）的军队首领]]
+- [[Yehozavad-fils-de-Shomer|Yəhōzāvād（耶荷¯扎¯瓦¯德），Shoméř（硕梅尔）的儿子]]
 
 ## 我们从哪里知道
 

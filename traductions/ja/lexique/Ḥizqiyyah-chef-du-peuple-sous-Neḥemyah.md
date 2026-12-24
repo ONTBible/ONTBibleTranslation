@@ -1,4 +1,4 @@
-# Ḥizqiyyāh、Nəḥèmyāhの時代の民の長
+# Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長
 
 ## 発音
 
@@ -9,23 +9,23 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥizqiyyāh* / חִזְקִיָּה)は「**YHWH**は強くした」という意味です。終わりのYāhは、**YHWH**の短い形です。
+(*Ḥizqiyyāh* / חִזְקִיָּה)（ʿヒㇲ゙ʿキッヤー）は「**YHWH**は強くした」という意味です。終わりのYāhは、**YHWH**の短い形です。
 
-## ʾĀtéřの隣で
+## ʾĀtéř（アーテーㇽ）の隣で
 
-Ḥizqiyyāhは、誓約に印を押す民の長たちの十三番目です。[[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř]]の次に来ます（*ネヘミヤ記* 10:18 (10:17)）。
+Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）は、誓約に印を押す民の長たちの十三番目です。[[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř]]（アーテーㇽ）の次に来ます（*ネヘミヤ記* 10:18 (10:17)）。
 
-最初の帰還の一覧には、ちょうど「[[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*の、[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]]の子ら*」という一族がいます（*エズラ記* 2:16）。ですから、ここで印を押す長は、先祖の名をもらった子孫なのかもしれません。[[Yehudah|Yəhūdāh]]の**mèlèkh**の一人も[[Ḥizqiyyahu|Ḥizqiyyāhū]]といいましたが、ずっと前のことです。
+最初の帰還の一覧には、ちょうど「[[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]（ʿヒㇲ゙ʿキッヤー）*の、[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]]（アーテーㇽ）の子ら*」という一族がいます（*エズラ記* 2:16）。ですから、ここで印を押す長は、先祖の名をもらった子孫なのかもしれません。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の**mèlèkh**（メレ゚ッㇸ）の一人も[[Ḥizqiyyahu|Ḥizqiyyāhū]]（ʿヒㇲ゙ʿキッヤーフー）といいましたが、ずっと前のことです。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh、ʾĀtéřの一族の人]]
-- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh、Nəʿařyāhの息子]]
-- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh、ʾĂmařyāhの父]]
+- [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、ʾĀtéř（アーテーㇽ）の一族の人]]
+- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、Nəʿařyāh（ネ˘ʿアㇽヤー）の息子]]
+- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）、ʾĂmařyāh（ア˘マㇽヤー）の父]]
 
 ## どうして分かるのか
 

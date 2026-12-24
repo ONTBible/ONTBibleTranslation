@@ -1,4 +1,4 @@
-# Shəlomīth、Yitshāřの息子
+# Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Yitshāř（イィツハーㇽ）の息子
 
 ## 発音
 
@@ -8,30 +8,30 @@
 - *she*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəlomīth* / שְׁלֹמִית)は、何も欠けていない人のあり方、**shālōm**とつながる名です。女もこの名を持っています。
+(*Shəlomīth* / שְׁלֹמִית)（シェ˘ロ゚ミーㇲ゚）は、何も欠けていない人のあり方、**shālōm**（シャーロ゚ーㇺ）とつながる名です。女もこの名を持っています。
 
 ## 一つの一覧にはいない、もう一つでは長
 
-[[Yitshar|Yitshāř]]は[[Mosheh|Moshèh]]のおじです。*出エジプト記*は彼に三人の息子を挙げていますが、その中にShəlomīthはいません（*出エジプト記* 6:21）。それなのに[[Dawid|Dāwid]]の時代、[[Yitshar|Yitshāř]]の子らの「*長*」は彼です（*歴代誌上* 23:18）。ここでの「子」は、おそらく「子孫」という意味でしょう。次の章では、彼の名はShəlomōthと書かれ、その後に[[Yaḥat-fils-de-Shelomit|Yaḥath]]の名が挙がります（*歴代誌上* 24:22）。
+[[Yitshar|Yitshāř]]（イィツハーㇽ）は[[Mosheh|Moshèh]]（モシェ）のおじです。*出エジプト記*は彼に三人の息子を挙げていますが、その中にShəlomīth（シェ˘ロ゚ミーㇲ゚）はいません（*出エジプト記* 6:21）。それなのに[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代、[[Yitshar|Yitshāř]]（イィツハーㇽ）の子らの「*長*」は彼です（*歴代誌上* 23:18）。ここでの「子」は、おそらく「子孫」という意味でしょう。次の章では、彼の名はShəlomōth（シェ˘ロ゚モーㇲ゚）と書かれ、その後に[[Yaḥat-fils-de-Shelomit|Yaḥath]]（ヤʿハㇲ゚）の名が挙がります（*歴代誌上* 24:22）。
 
 ## あわせて読む
 
-家：父[[Yitshar|Yitshāř]]。
+家：父[[Yitshar|Yitshāř]]（イィツハーㇽ）。
 
-兄弟：[[Qoraḥ|Qořaḥ]]、[[Nefeg-fils-de-Yitshar|Nèfèg]]、[[Zikhri-fils-de-Yitshar|Zikhřī]]。
+兄弟：[[Qoraḥ|Qořaḥ]]（ʿコラʿㇵ）、[[Nefeg-fils-de-Yitshar|Nèfèg]]（ネフェㇰ゙）、[[Zikhri-fils-de-Yitshar|Zikhřī]]（ズィッㇶリー）。
 
-息子：[[Yaḥat-fils-de-Shelomit|Yaḥath]]。
+息子：[[Yaḥat-fils-de-Shelomit|Yaḥath]]（ヤʿハㇲ゚）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth、Řəḥavʿāmの子]]
-- [[Shelomit-fille-de-Divri|Shəlomīth、Divřīの娘]]
-- [[Shelomit-fille-de-Zerubbavel|Shəlomīth、Zəřubbāvèlの娘]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth、Yōsifyāhの息子]]
+- [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の子]]
+- [[Shelomit-fille-de-Divri|Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Divřī（ディヴリー）の娘]]
+- [[Shelomit-fille-de-Zerubbavel|Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の娘]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（シェ˘ロ゚ーミーㇲ゚）、Yōsifyāh（ヨースィㇷヤー）の息子]]
 
 ## どうして分かるのか
 

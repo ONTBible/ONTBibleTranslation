@@ -1,4 +1,4 @@
-# Yaḥath、Shimʿīの息子
+# Yaḥath（ヤʿハㇲ゚）、Shimʿī（シㇺʿイー）の息子
 
 ## 発音
 
@@ -7,28 +7,28 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yaḥath* / יַחַת)：この名の意味は分かっていません。
+(*Yaḥath* / יַחַת)（ヤʿハㇲ゚）：この名の意味は分かっていません。
 
 ## 四人の一番目
 
-[[Lewi-fils-de-Yaʿaqov|Léwī]]の孫[[Shimʿi-fils-de-Gereshon|Shimʿī]]には四人の息子がいます。Yaḥathは「*長*」です（*歴代誌上* 23:11）。ですから、[[Dawid|Dāwid]]が[[Lewi|Ləwiyyim]]の務めを整えるとき、彼には自分の家があり、別に数えられます。二番目は[[Zizah|Zīzāh]]です。下の二人は、子孫が少ないため、二人で一つの席を分け合うことになります。Yaḥathという名は、[[Lewi|Ləwiyyim]]の中に何度も出てきます。
+[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）の孫[[Shimʿi-fils-de-Gereshon|Shimʿī]]（シㇺʿイー）には四人の息子がいます。Yaḥath（ヤʿハㇲ゚）は「*長*」です（*歴代誌上* 23:11）。ですから、[[Dawid|Dāwid]]（ダーウィㇳ゙）が[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の務めを整えるとき、彼には自分の家があり、別に数えられます。二番目は[[Zizah|Zīzāh]]（ズィーザー）です。下の二人は、子孫が少ないため、二人で一つの席を分け合うことになります。Yaḥath（ヤʿハㇲ゚）という名は、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の中に何度も出てきます。
 
 ## あわせて読む
 
-家：父[[Shimʿi-fils-de-Gereshon|Shimʿī]]。
+家：父[[Shimʿi-fils-de-Gereshon|Shimʿī]]（シㇺʿイー）。
 
-兄弟：[[Zizah|Zīzāh]]、[[Yeʿush-fils-de-Shimʿi|Yəʿūsh]]、[[Beriʿah-fils-de-Shimʿi|Bəřīʿāh]]。
+兄弟：[[Zizah|Zīzāh]]（ズィーザー）、[[Yeʿush-fils-de-Shimʿi|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Beriʿah-fils-de-Shimʿi|Bəřīʿāh]]（ベ˘リーʿアー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath、ʾĀsāfの先祖]]
-- [[Yaḥat-fils-de-Shelomit|Yaḥath、Shəlomīthの息子]]
-- [[Yaḥat-fils-de-Reʾayah|Yaḥath、Řəʾāyāhの息子]]
-- [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath、神殿の工事の監督]]
+- [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath（ヤʿハㇲ゚）、ʾĀsāf（アーサーㇷ）の先祖]]
+- [[Yaḥat-fils-de-Shelomit|Yaḥath（ヤʿハㇲ゚）、Shəlomīth（シェ˘ロ゚ミーㇲ゚）の息子]]
+- [[Yaḥat-fils-de-Reʾayah|Yaḥath（ヤʿハㇲ゚）、Řəʾāyāh（レ˘アーヤー）の息子]]
+- [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath（ヤʿハㇲ゚）、神殿の工事の監督]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Nəvō 家族的 Yəʿīʾél
+# Nəvō（讷沃¯）家族的 Yəʿīʾél（耶依¯埃勒）
 
 ## 读音
 
@@ -8,26 +8,26 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəʿīʾél* / יְעִיאֵל）以 **ʾÉl**，上帝，结尾。前半部分是什么意思，我们不知道。
+（*Yəʿīʾél* / יְעִיאֵל）（耶依¯埃勒）以 **ʾÉl**（埃勒），上帝，结尾。前半部分是什么意思，我们不知道。
 
-## Nəvō 的男人
+## Nəvō（讷沃¯）的男人
 
-[[Nevo|Nəvō]] 大概是一座城。第一批人从 [[Bavel|Bāvèl]] 归来的名单，把它写在 [[Bet-ʾEl|Béth-ʾÉl]] 和 [[ʿAi|ʿAy]] 这两座城后面，只给它算了 52 个男人（*以斯拉记* 2:28-29）。后来，那里有七个男人娶了外族女子。Yəʿīʾél 是七个里的第一个，排在 [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]] 前面（*以斯拉记* 10:43）。有一个同名的[[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|人]]跟着 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 回来，但属于另一个家族（*以斯拉记* 8:13）。
+[[Nevo|Nəvō]]（讷沃¯）大概是一座城。第一批人从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的名单，把它写在 [[Bet-ʾEl|Béth-ʾÉl]]（贝思-埃勒）和 [[ʿAi|ʿAy]]（亚伊）这两座城后面，只给它算了 52 个男人（*以斯拉记* 2:28-29）。后来，那里有七个男人娶了外族女子。Yəʿīʾél（耶依¯埃勒）是七个里的第一个，排在 [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]]（玛特提思雅¯°）前面（*以斯拉记* 10:43）。有一个同名的[[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|人]]跟着 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）回来，但属于另一个家族（*以斯拉记* 8:13）。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām 家族的 Yəʿīʾél]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél，Řəʾūvén 支派里的首领]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél，Yoʾshiyyāhū 时期 Ləwiyyim 的首领]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél，ʾĔlītsāfān 的后代]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél，Mattanyāh 的儿子]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél，Ḥōthām 的儿子]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél，守门人，也是弹琴的人]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél，ʿUzziyyāhū 的文士]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām（阿˘多尼¯喀¯姆）家族的 Yəʿīʾél（耶依¯埃勒）]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél（耶依¯埃勒），Řəʾūvén（叻乌¯韦恩）支派里的首领]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél（耶依¯埃勒），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期 Ləwiyyim（乐威伊易姆）的首领]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél（耶依¯埃勒），ʾĔlītsāfān（艾˘利¯察¯法¯恩）的后代]]
+- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél（耶依¯埃勒），Mattanyāh（玛特塔恩雅¯°）的儿子]]
+- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél（耶依¯埃勒），Ḥōthām（豁¯撒¯姆）的儿子]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél（耶依¯埃勒），守门人，也是弹琴的人]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél（耶依¯埃勒），ʿUzziyyāhū（伍兹济伊雅¯胡¯）的文士]]
 
 ## 我们从哪里知道
 

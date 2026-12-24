@@ -1,4 +1,4 @@
-# Shimʿī、Pədāyāhの息子
+# Shimʿī（シㇺʿイー）、Pədāyāh（ペ˘ダーヤー）の息子
 
 ## 発音
 
@@ -8,41 +8,41 @@
 - *m*：はっきり聞こえます。「イ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shimʿī* / שִׁמְעִי)。動詞*shāmaʿ*（聞く）が見てとれます。名の正確な意味は確かではありません。
+(*Shimʿī* / שִׁמְעִי)（シㇺʿイー）。動詞*shāmaʿ*（聞く）が見てとれます。名の正確な意味は確かではありません。
 
-## Zəřubbāvèlの兄弟
+## Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の兄弟
 
-[[Dawid|Dāwid]]の家の[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]に、二人の息子が生まれました。[[Zerubbavel|Zəřubbāvèl]]は捕らわれた人々の一団を[[Yerushalayim|Yəřūshālayim]]へ連れ帰り、少なくとも四つの書が彼のことを語ります。Shimʿīには、一つの節の中の一語しかありません（*歴代誌上* 3:19）。兄弟と一緒に出発したのでしょうか、[[Bavel|Bāvèl]]に残ったのでしょうか。誰も語っていません。一覧は次に[[Zerubbavel|Zəřubbāvèl]]の子どもたちを挙げますが、彼の子は一人も挙げません。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（ペ˘ダーヤー）に、二人の息子が生まれました。[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）は捕らわれた人々の一団を[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ連れ帰り、少なくとも四つの書が彼のことを語ります。Shimʿī（シㇺʿイー）には、一つの節の中の一語しかありません（*歴代誌上* 3:19）。兄弟と一緒に出発したのでしょうか、[[Bavel|Bāvèl]]（バーヴェㇽ゚）に残ったのでしょうか。誰も語っていません。一覧は次に[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）の子どもたちを挙げますが、彼の子は一人も挙げません。
 
 ## あわせて読む
 
-家：父[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]。
+家：父[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（ペ˘ダーヤー）。
 
-兄弟：[[Zerubbavel|Zəřubbāvèl]]。
+兄弟：[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）。
 
 ## 同じ名の人
 
 ほかに17人がこの名を持っています。
 
-- [[Shimʿi-de-la-famille-de-Ḥashum|Shimʿī、Ḥāshumの一族の人]]
-- [[Shimʿi-de-la-seconde-famille-de-Bani|Shimʿī、Bānīの第二の一族の人]]
-- [[Shimʿi-Lewi-marie-à-une-etrangere|Shimʿī、よその国の女性をめとったLéwī]]
-- [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī、ʾĀsāfの先祖]]
-- [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī、歌い手の第十の組の長]]
-- [[Shimʿi-descendant-de-Heman|Shimʿī、Hémānの子孫]]
-- [[Shimʿi-fils-d-ʾElaʾ|Shimʿī、ʾÉlāʾの息子]]
-- [[Shimʿi-fils-de-Geraʾ|Shimʿī、Géřāʾの息子]]
-- [[Shimʿi-fils-de-Gereshon|Shimʿī、Géřəshōnの息子]]
-- [[Shimʿi-fils-de-Gog|Shimʿī、Gōgの息子]]
-- [[Shimʿi-fils-de-Iosekh|Shimʿī、Iōsēkhの息子]]
-- [[Shimʿi-fils-de-Livni|Shimʿī、Livnīの息子]]
-- [[Shimʿi-fils-de-Zakkur|Shimʿī、Zakkūřの息子]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī、Kōnanyāhūの兄弟]]
-- [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī、Dāwidのぶどう畑の番人]]
-- [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī、Mořdŏkhayの祖父]]
-- [[Shimʿi-pere-de-Yaqim|Shimʿī、Yāqīmの父]]
+- [[Shimʿi-de-la-famille-de-Ḥashum|Shimʿī（シㇺʿイー）、Ḥāshum（ʿハーシュㇺ）の一族の人]]
+- [[Shimʿi-de-la-seconde-famille-de-Bani|Shimʿī（シㇺʿイー）、Bānī（バーニー）の第二の一族の人]]
+- [[Shimʿi-Lewi-marie-à-une-etrangere|Shimʿī（シㇺʿイー）、よその国の女性をめとったLéwī（レ゚ーウィー）]]
+- [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī（シㇺʿイー）、ʾĀsāf（アーサーㇷ）の先祖]]
+- [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī（シㇺʿイー）、歌い手の第十の組の長]]
+- [[Shimʿi-descendant-de-Heman|Shimʿī（シㇺʿイー）、Hémān（ヘーマーン）の子孫]]
+- [[Shimʿi-fils-d-ʾElaʾ|Shimʿī（シㇺʿイー）、ʾÉlāʾ（エーラ゚ーʾ）の息子]]
+- [[Shimʿi-fils-de-Geraʾ|Shimʿī（シㇺʿイー）、Géřāʾ（ゲーラーʾ）の息子]]
+- [[Shimʿi-fils-de-Gereshon|Shimʿī（シㇺʿイー）、Géřəshōn（ゲーレ˘ショーン）の息子]]
+- [[Shimʿi-fils-de-Gog|Shimʿī（シㇺʿイー）、Gōg（ゴーㇰ゙）の息子]]
+- [[Shimʿi-fils-de-Iosekh|Shimʿī（シㇺʿイー）、Iōsēkh（イオーセーッㇸ′）の息子]]
+- [[Shimʿi-fils-de-Livni|Shimʿī（シㇺʿイー）、Livnī（リ゚ヴニー）の息子]]
+- [[Shimʿi-fils-de-Zakkur|Shimʿī（シㇺʿイー）、Zakkūř（ザックーㇽ）の息子]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī（シㇺʿイー）、Kōnanyāhū（コーナンヤーフー）の兄弟]]
+- [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī（シㇺʿイー）、Dāwid（ダーウィㇳ゙）のぶどう畑の番人]]
+- [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī（シㇺʿイー）、Mořdŏkhay（モㇽド˘ッハィ）の祖父]]
+- [[Shimʿi-pere-de-Yaqim|Shimʿī（シㇺʿイー）、Yāqīm（ヤーʿキーㇺ）の父]]
 
 ## どうして分かるのか
 

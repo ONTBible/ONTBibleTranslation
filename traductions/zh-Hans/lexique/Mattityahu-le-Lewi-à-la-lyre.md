@@ -1,4 +1,4 @@
-# Mattithyāhū，弹琴的 Léwī
+# Mattithyāhū（玛特提思雅¯胡¯），弹琴的 Léwī（莱威¯）
 
 ## 读音
 
@@ -9,35 +9,35 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *tt*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mattithyāhū* / מַתִּתְיָהוּ）的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
+（*Mattithyāhū* / מַתִּתְיָהוּ）（玛特提思雅¯胡¯）的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
 
 ## 弹里拉琴的第一人
 
-[[Dawid|Dāwid]] 叫人把 **YHWH** 的约柜抬上 [[Yerushalayim|Yəřūshālayim]] 的时候，有六个 [[Lewi|Ləwiyyim]] 弹里拉琴领唱。Mattithyāhū 列在第一位（*历代志上* 15:21）。约柜安放在帐幕里以后，他留在 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] 的乐师中间（*历代志上* 16:5）。
+[[Dawid|Dāwid]]（达¯威德）叫人把 **YHWH** 的约柜抬上 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的时候，有六个 [[Lewi|Ləwiyyim]]（乐威伊易姆）弹里拉琴领唱。Mattithyāhū（玛特提思雅¯胡¯）列在第一位（*历代志上* 15:21）。约柜安放在帐幕里以后，他留在 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的乐师中间（*历代志上* 16:5）。
 
 ## 父亲弹的是同一种琴
 
-后来 [[Dawid|Dāwid]] 为将来 **YHWH** 的家安排歌唱。这时有一个 Mattithyāhū 算在 [[Yedutun|Yədūthūn]] 的儿子里（*历代志上* 25:3）。大概是同一个人。父亲用里拉琴指挥儿子们，一边弹，一边传达上帝的话，“*为要感谢赞美*”**YHWH**。
+后来 [[Dawid|Dāwid]]（达¯威德）为将来 **YHWH** 的家安排歌唱。这时有一个 Mattithyāhū（玛特提思雅¯胡¯）算在 [[Yedutun|Yədūthūn]]（耶杜¯素¯恩）的儿子里（*历代志上* 25:3）。大概是同一个人。父亲用里拉琴指挥儿子们，一边弹，一边传达上帝的话，“*为要感谢赞美*”**YHWH**。
 
-这一节说有六个儿子，却只写了五个名字。第六个在后面才出现：他是 [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī]]（*历代志上* 25:17）。
+这一节说有六个儿子，却只写了五个名字。第六个在后面才出现：他是 [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī]]（席姆依¯；*历代志上* 25:17）。
 
 ## 第十四个班次
 
-谁来唱、什么时候唱，都由抽签决定。小的和大的，师傅和徒弟，机会都一样（*历代志上* 25:8）。一共二十四组，每组十二人。第十四签归 Mattithyāhū，还有他的儿子和弟兄（*历代志上* 25:21）。
+谁来唱、什么时候唱，都由抽签决定。小的和大的，师傅和徒弟，机会都一样（*历代志上* 25:8）。一共二十四组，每组十二人。第十四签归 Mattithyāhū（玛特提思雅¯胡¯），还有他的儿子和弟兄（*历代志上* 25:21）。
 
 ## 另见
 
-家人：父亲 [[Yedutun|Yədūthūn]]。
+家人：父亲 [[Yedutun|Yədūthūn]]（耶杜¯素¯恩）。
 
-兄弟：[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]、[[Gedalyahu-fils-de-Yedutun|Gədalyāhū]]、[[Tseri|Tsəřī]]、[[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]] 和 [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]]。
+兄弟：[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）、[[Gedalyahu-fils-de-Yedutun|Gədalyāhū]]（葛达勒雅¯胡¯）、[[Tseri|Tsəřī]]（策哩¯）、[[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）和 [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]]（海˘沙弗雅¯胡¯）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Mattityahu|Mattithyāhū，收税人]]
+- [[Mattityahu|Mattithyāhū（玛特提思雅¯胡¯），收税人]]
 
 ## 我们从哪里知道
 

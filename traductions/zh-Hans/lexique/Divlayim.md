@@ -1,4 +1,4 @@
-# Divlayim
+# Divlayim（迪弗拉易姆）
 
 ## 读音
 
@@ -7,19 +7,19 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *m*：要发出来：先发 *i*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Divlayim* / דִּבְלַיִם）。我们不知道这个名字是什么意思。它很像 *dəvélāh* 这个词，压成的无花果饼，但没有什么能证明它就是从那里来的。
+（*Divlayim* / דִּבְלַיִם）（迪弗拉易姆）。我们不知道这个名字是什么意思。它很像 *dəvélāh* 这个词，压成的无花果饼，但没有什么能证明它就是从那里来的。
 
 ## 新娘的父亲
 
-Divlayim 是 [[Gomer-fille-de-Divlayim|Gomèř]] 的父亲，就是 [[Hosheaʿ|Hōshéaʿ]] 娶的那个女子。他的名字只写过一次，在成婚的时候：“*他去娶了 Divlayim 的女儿 [[Gomer-fille-de-Divlayim|Gomèř]]*”（*何西阿书* 1:3）。
+Divlayim（迪弗拉易姆）是 [[Gomer-fille-de-Divlayim|Gomèř]]（戈麦尔）的父亲，就是 [[Hosheaʿ|Hōshéaʿ]]（荷¯谢娅鄂）娶的那个女子。他的名字只写过一次，在成婚的时候：“*他去娶了 Divlayim（迪弗拉易姆）的女儿 [[Gomer-fille-de-Divlayim|Gomèř]]*（戈麦尔）”（*何西阿书* 1:3）。
 
-这门婚事生下的孩子，名字都含义深重，是 **YHWH** 选定并加以解释的。至于 [[Gomer-fille-de-Divlayim|Gomèř]] 和她的父亲，文本什么也没有解释。
+这门婚事生下的孩子，名字都含义深重，是 **YHWH** 选定并加以解释的。至于 [[Gomer-fille-de-Divlayim|Gomèř]]（戈麦尔）和她的父亲，文本什么也没有解释。
 
 ## 另见
 
-女儿：[[Gomer-fille-de-Divlayim|Gomèř]]。
+女儿：[[Gomer-fille-de-Divlayim|Gomèř]]（戈麦尔）。
 
 ## 我们从哪里知道
 

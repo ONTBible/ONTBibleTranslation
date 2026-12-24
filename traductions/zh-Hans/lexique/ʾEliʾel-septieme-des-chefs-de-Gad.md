@@ -1,4 +1,4 @@
-# ʾĔlīʾél，Gād 的第七位首领
+# ʾĔlīʾél（艾˘利¯埃勒），Gād（加¯德）的第七位首领
 
 ## 读音
 
@@ -6,27 +6,27 @@
 
 - *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĔlīʾél* / אֱלִיאֵל）的意思是“**ʾÉl** 是上帝”，或者“我的上帝是上帝”。同一个词在里面出现两次。
+（*ʾĔlīʾél* / אֱלִיאֵל）（艾˘利¯埃勒）的意思是“**ʾÉl**（埃勒）是上帝”，或者“我的上帝是上帝”。同一个词在里面出现两次。
 
 ## 第七个
 
-[[Dawid|Dāwid]] 的藏身地“*在荒漠*”（*历代志上* 12:9 (12:8)）。他躲在那里，和跟随他的人在一起。ʾĔlīʾél 和 [[Gad-fils-de-Yaʿaqov|Gād]] 的另外十个首领一同来到。他是“*第七*”，排在 [[ʿAttay-sixieme-des-chefs-de-Gad|ʿAttay]] 后面（*历代志上* 12:12 (12:11)）。
+[[Dawid|Dāwid]]（达¯威德）的藏身地“*在荒漠*”（*历代志上* 12:9 (12:8)）。他躲在那里，和跟随他的人在一起。ʾĔlīʾél（艾˘利¯埃勒）和 [[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）的另外十个首领一同来到。他是“*第七*”，排在 [[ʿAttay-sixieme-des-chefs-de-Gad|ʿAttay]]（亚特塔伊）后面（*历代志上* 12:12 (12:11)）。
 
-前一章的名单里，[[Dawid|Dāwid]] 有两个勇士也叫 ʾĔlīʾél（*历代志上* 11:46-47）。其中一个也许就是这位 [[Gad-fils-de-Yaʿaqov|Gād]] 的首领。没有什么能让人断定。
+前一章的名单里，[[Dawid|Dāwid]]（达¯威德）有两个勇士也叫 ʾĔlīʾél（艾˘利¯埃勒；*历代志上* 11:46-47）。其中一个也许就是这位 [[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）的首领。没有什么能让人断定。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|Mənashshèh 支派的 ʾĔlīʾél]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél，Ḥèvřōn 子孙的首领]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél，Shimʿī 的儿子]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél，Shāshāq 的儿子]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél，和 ʿŌvéd 一起点名的 gibbōř]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél，Maḥăwīm]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél，Ḥizqiyyāhū 时期的监督]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|Mənashshèh（默纳什榭°）支派的 ʾĔlīʾél（艾˘利¯埃勒）]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél（艾˘利¯埃勒），Ḥèvřōn（鹤弗啰¯恩）子孙的首领]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél（艾˘利¯埃勒），Shimʿī（席姆依¯）的儿子]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél（艾˘利¯埃勒），Shāshāq（沙¯沙¯刻）的儿子]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél（艾˘利¯埃勒），和 ʿŌvéd（俄¯韦德）一起点名的 gibbōř（吉卜博¯尔）]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél（艾˘利¯埃勒），Maḥăwīm（玛海˘威¯姆）]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél（艾˘利¯埃勒），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 

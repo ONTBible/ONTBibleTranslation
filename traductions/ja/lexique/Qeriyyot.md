@@ -1,4 +1,4 @@
-# Qəřiyyōth
+# Qəřiyyōth（ʿケ˘リッヨーㇲ゚）
 
 ## 発音
 
@@ -10,32 +10,32 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Qəřiyyōth* / קְרִיּוֹת)。ただの複数形で、「町々」という意味です。少なくとも二つの場所がこの名を持っています。
+(*Qəřiyyōth* / קְרִיּוֹת)（ʿケ˘リッヨーㇲ゚）。ただの複数形で、「町々」という意味です。少なくとも二つの場所がこの名を持っています。
 
-## Yəhūdāhの町
+## Yəhūdāh（イェ˘フーダー）の町
 
-[[ʾEdom|ʾĔdōm]]のほう、南の町々の一覧に、Qəřiyyōth Ḥètsřōnの名があり、Ḥātsōřとも呼ばれると書き添えられています（*ヨシュア記* 15:25）。本文が言うのは、それだけです。
+[[ʾEdom|ʾĔdōm]]（エ˘ドーㇺ）のほう、南の町々の一覧に、Qəřiyyōth（ʿケ˘リッヨーㇲ゚）Ḥètsřōn（ʿヘツローン）の名があり、Ḥātsōř（ʿハーツォーㇽ）とも呼ばれると書き添えられています（*ヨシュア記* 15:25）。本文が言うのは、それだけです。
 
-この町が思い出されるのは、一人の男のためです。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]を引き渡す[[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]は、ギリシア語で[[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]と呼ばれます。そこに、ヘブライ語の*ʾīsh Qəřiyyōth*、「Qəřiyyōthの人」を見る人が多いのです。これは一つの読み方で、確かめられてはいません。
+この町が思い出されるのは、一人の男のためです。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）を引き渡す[[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]（イェ˘フーダー）は、ギリシア語で[[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]（イㇲカリオーテーㇲ′）と呼ばれます。そこに、ヘブライ語の*ʾīsh（イーㇱ） Qəřiyyōth*（ʿケ˘リッヨーㇲ゚）、「Qəřiyyōth（ʿケ˘リッヨーㇲ゚）の人」を見る人が多いのです。これは一つの読み方で、確かめられてはいません。
 
-[[Ḥevron|Ḥèvřōn]]の南のel-Qaryatainだという説があります。確かではありません。
+[[Ḥevron|Ḥèvřōn]]（ʿヘヴローン）の南のel-Qaryatainだという説があります。確かではありません。
 
-## Mōʾāvの町
+## Mōʾāv（モーアーヴ）の町
 
 もう一つは、死海の東にあります。大きく堅固な館がいくつもあり、火がそれを焼き尽くすと**YHWH**が告げます（*アモス書* 2:2）。*エレミヤ書*は、裁かれる町々の中にこの名を挙げ（48:24）、町が奪われるのを見ています（48:41）。
 
-王[[Meshaʿ-roi-de-Moʾav|Méshaʿ]]は、ここに自分の神[[Kemosh|Kəmōsh]]を拝む場所を持っていました。紀元前9世紀、彼はそのことを自分の石に刻ませました。この町がどこにあったのかは、分かっていません。
+王[[Meshaʿ-roi-de-Moʾav|Méshaʿ]]（メーシャʿァ）は、ここに自分の神[[Kemosh|Kəmōsh]]（ケ˘モーㇱ）を拝む場所を持っていました。紀元前9世紀、彼はそのことを自分の石に刻ませました。この町がどこにあったのかは、分かっていません。
 
 ## あわせて読む
 
-この名に似た名の人：[[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]と、その父[[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn]]。地：[[Moʾav|Mōʾāv]]。その王：[[Meshaʿ-roi-de-Moʾav|Méshaʿ]]。
+この名に似た名の人：[[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]（イェ˘フーダー・イーㇱ＝ʿケ˘リッヨーㇲ゚）と、その父[[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn]]（シㇺʿオーン）。地：[[Moʾav|Mōʾāv]]（モーアーヴ）。その王：[[Meshaʿ-roi-de-Moʾav|Méshaʿ]]（メーシャʿァ）。
 
 ## どうして分かるのか
 
-- レニングラード写本（1008年頃）の==ヘブライ語本文==。[[Yehudah|Yəhūdāh]]の町は*ヨシュア記* 15:25。[[Moʾav|Mōʾāv]]の町は*エレミヤ書* 48:24と48:41、*アモス書* 2:2。
-- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/K/kerioth.html)、「Kerioth」の項、James Orr編、1939年：二つの町、[[Meshaʿ-roi-de-Moʾav|Méshaʿ]]の石、el-Qaryatain、そして確かなことは言えないということ。
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の町は*ヨシュア記* 15:25。[[Moʾav|Mōʾāv]]（モーアーヴ）の町は*エレミヤ書* 48:24と48:41、*アモス書* 2:2。
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/K/kerioth.html)、「Kerioth」の項、James Orr編、1939年：二つの町、[[Meshaʿ-roi-de-Moʾav|Méshaʿ]]（メーシャʿァ）の石、el-Qaryatain、そして確かなことは言えないということ。
 
 ## Source
 

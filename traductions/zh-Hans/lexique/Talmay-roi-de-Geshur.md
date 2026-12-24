@@ -1,34 +1,34 @@
-# Talmay，Gəshūř 的王
+# Talmay（塔勒玛伊），Gəshūř（葛舒¯尔）的王
 
 ## 读音
 
 *tal-MAI*——重音在 *MAI*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Talmay* / תַּלְמַי）。我们不知道这个名字是什么意思。
+（*Talmay* / תַּלְמַי）（塔勒玛伊）。我们不知道这个名字是什么意思。
 
-## Dāwid 的岳父
+## Dāwid（达¯威德）的岳父
 
-Talmay 是 [[Geshur|Gəshūř]] 的 **mèlèkh**，那是 [[ʾAram|ʾĂřām]] 地的一个小国。他的父亲叫 [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd]]。他的女儿 [[Maʿakhah-fille-de-Talmay|Maʿăkhāh]] 嫁给 [[Dawid|Dāwid]]，那时 [[Dawid|Dāwid]] 在 [[Ḥevron|Ḥèvřōn]] 作王（*撒母耳记下* 3:3）。他们的儿子就是 [[ʾAvshalom|ʾAvshālōm]]。
+Talmay（塔勒玛伊）是 [[Geshur|Gəshūř]]（葛舒¯尔）的 **mèlèkh**（麦列赫），那是 [[ʾAram|ʾĂřām]]（阿˘喇¯姆）地的一个小国。他的父亲叫 [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd]]（亚姆米¯胡¯德）。他的女儿 [[Maʿakhah-fille-de-Talmay|Maʿăkhāh]]（玛亚˘桦¯°）嫁给 [[Dawid|Dāwid]]（达¯威德），那时 [[Dawid|Dāwid]]（达¯威德）在 [[Ḥevron|Ḥèvřōn]]（鹤弗啰¯恩）作王（*撒母耳记下* 3:3）。他们的儿子就是 [[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）。
 
 ## 外孙的避难处
 
-[[ʾAvshalom|ʾAvshālōm]] 叫人杀了同父异母的兄弟 [[ʾAmnon-fils-de-Dawid|ʾAmnōn]]，因为他强暴了 [[Tamar-fille-de-Dawid|Tāmāř]]。他不能再留在父亲身边，就逃到 Talmay 那里去（*撒母耳记下* 13:37），在外邦住了三年。
+[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）叫人杀了同父异母的兄弟 [[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（阿姆诺¯恩），因为他强暴了 [[Tamar-fille-de-Dawid|Tāmāř]]（塔¯玛¯尔）。他不能再留在父亲身边，就逃到 Talmay（塔勒玛伊）那里去（*撒母耳记下* 13:37），在外邦住了三年。
 
-后来是 [[Yoʾav|Yōʾāv]] 到那里去找他，把他带回 [[Yerushalayim|Yəřūshālayim]]（*撒母耳记下* 14:23）。我们从来没有听见 Talmay 说话。他赞不赞成外孙做的事，也不知道。
+后来是 [[Yoʾav|Yōʾāv]]（约¯阿¯弗）到那里去找他，把他带回 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆；*撒母耳记下* 14:23）。我们从来没有听见 Talmay（塔勒玛伊）说话。他赞不赞成外孙做的事，也不知道。
 
 ## 另见
 
-家人：父亲 [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd]]。
+家人：父亲 [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd]]（亚姆米¯胡¯德）。
 
-女儿：[[Maʿakhah-fille-de-Talmay|Maʿăkhāh]]。
+女儿：[[Maʿakhah-fille-de-Talmay|Maʿăkhāh]]（玛亚˘桦¯°）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Talmay-fils-de-ʿAnaq|Talmay，ʿĂnāq 的儿子]]
+- [[Talmay-fils-de-ʿAnaq|Talmay（塔勒玛伊），ʿĂnāq（亚˘纳¯刻）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Ḥānān、ʿĀnānの前に署名する人
+# Ḥānān（ʿハーナーン）、ʿĀnān（ʿアーナーン）の前に署名する人
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥānān* / חָנָן)は「思いやりのある」という意味です。*ḥānan*（好意をもって誰かのほうへ身をかがめる）から来ています。
+(*Ḥānān* / חָנָן)（ʿハーナーン）は「思いやりのある」という意味です。*ḥānan*（ʿハーナン；好意をもって誰かのほうへ身をかがめる）から来ています。
 
-## 民の長たちの中の二人のḤānān
+## 民の長たちの中の二人のḤānān（ʿハーナーン）
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の時代、民は固い誓約を書き記します。神の*tōřāh*に従って生きる、というのです。責任ある人々がそこに印を押します。民の長は四十四人の名が挙がり、Ḥānānは四十番目です。[[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh]]と、彼とほとんど同じ響きの名を持つ[[ʿAnan-chef-du-peuple|ʿĀnān]]の間にいます（*ネヘミヤ記* 10:27 (10:26)）。[[Ḥanan-chef-nomme-apres-Pelatyah|もう一人のḤānān]]が、十二人前ですでに署名しています。
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代、民は固い誓約を書き記します。神の*tōřāh*（トーラー）に従って生きる、というのです。責任ある人々がそこに印を押します。民の長は四十四人の名が挙がり、Ḥānān（ʿハーナーン）は四十番目です。[[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）と、彼とほとんど同じ響きの名を持つ[[ʿAnan-chef-du-peuple|ʿĀnān]]（ʿアーナーン）の間にいます（*ネヘミヤ記* 10:27 (10:26)）。[[Ḥanan-chef-nomme-apres-Pelatyah|もう一人のḤānān（ʿハーナーン）]]が、十二人前ですでに署名しています。
 
 ## 同じ名の人
 
 ほかに9人がこの名を持っています。
 
-- [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān、神殿のしもべたちの先祖]]
-- [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān、Qayyāfāʾのしゅうと]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān、Pəlatyāhの次に挙げられる長]]
-- [[Ḥanan-enfant-de-Maʿakhah|Ḥānān、Maʿăkhāhの子]]
-- [[Ḥanan-fils-d-ʾAtsel|Ḥānān、ʾĀtsélの息子]]
-- [[Ḥanan-fils-de-Shashaq|Ḥānān、Shāshāqの息子]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān、Yigdalyāhūの息子]]
-- [[Ḥanan-fils-de-Zakkur|Ḥānān、Zakkūřの息子]]
-- [[Ḥanan-qui-explique-la-torah|Ḥānān、tōřāhを説き明かす人]]
+- [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān（ʿハーナーン）、神殿のしもべたちの先祖]]
+- [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān（ʿハーナーン）、Qayyāfāʾ（ʿカッヤーファーʾ）のしゅうと]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān（ʿハーナーン）、Pəlatyāh（ペ˘ラ゚ㇳヤー）の次に挙げられる長]]
+- [[Ḥanan-enfant-de-Maʿakhah|Ḥānān（ʿハーナーン）、Maʿăkhāh（マʿア˘ッハー）の子]]
+- [[Ḥanan-fils-d-ʾAtsel|Ḥānān（ʿハーナーン）、ʾĀtsél（アーツェーㇽ゚）の息子]]
+- [[Ḥanan-fils-de-Shashaq|Ḥānān（ʿハーナーン）、Shāshāq（シャーシャーʿㇰ）の息子]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān（ʿハーナーン）、Yigdalyāhū（イィㇰ゙ダㇽ゚ヤーフー）の息子]]
+- [[Ḥanan-fils-de-Zakkur|Ḥānān（ʿハーナーン）、Zakkūř（ザックーㇽ）の息子]]
+- [[Ḥanan-qui-explique-la-torah|Ḥānān（ʿハーナーン）、tōřāh（トーラー）を説き明かす人]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Ḥattūsh、Ḥăshavnəyāhの息子
+# Ḥattūsh（ʿハットゥーㇱ）、Ḥăshavnəyāh（ʿハ˘シャヴネ˘ヤー）の息子
 
 ## 発音
 
@@ -9,25 +9,25 @@
 - *sh*：「シャ」の最初の音です。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥattūsh* / חַטּוּשׁ)。この名の意味は分かっていません。
+(*Ḥattūsh* / חַטּוּשׁ)（ʿハットゥーㇱ）。この名の意味は分かっていません。
 
 ## 場所の書かれていない受け持ち
 
-ネヘミヤ記は、[[Yerushalayim|Yəřūshālayim]]の城壁を一区間ずつたどり、誰がどこを直すかを言います。隣の[[Yedayah-fils-de-Ḥarumaf|Yədāyāh]]は、自分の家の向かいで働いています。Ḥattūshについては、節は父の名[[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]]を挙げるだけです（*ネヘミヤ記* 3:10）。ですから、どこに住んでいたのかは分かっていません。後に、誓約に署名する**kohănīm**の中に[[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]という人が出てきます（*ネヘミヤ記* 10:5 (10:4)）。それが彼だと言えるものは、何もありません。
+ネヘミヤ記は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を一区間ずつたどり、誰がどこを直すかを言います。隣の[[Yedayah-fils-de-Ḥarumaf|Yədāyāh]]（イェ˘ダーヤー）は、自分の家の向かいで働いています。Ḥattūsh（ʿハットゥーㇱ）については、節は父の名[[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]]（ʿハ˘シャヴネ˘ヤー）を挙げるだけです（*ネヘミヤ記* 3:10）。ですから、どこに住んでいたのかは分かっていません。後に、誓約に署名する**kohănīm**（コハ˘ニーㇺ）の中に[[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]（ʿハットゥーㇱ）という人が出てきます（*ネヘミヤ記* 10:5 (10:4)）。それが彼だと言えるものは、何もありません。
 
 ## あわせて読む
 
-家：父[[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]]。
+家：父[[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]]（ʿハ˘シャヴネ˘ヤー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh、Shəmaʿyāhの息子]]
-- [[Ḥattush-kohen-chef-de-famille|Ḥattūsh、一族の長であるkohén]]
-- [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh、ʿÈzřāʾとともに上る人]]
+- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh（ʿハットゥーㇱ）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
+- [[Ḥattush-kohen-chef-de-famille|Ḥattūsh（ʿハットゥーㇱ）、一族の長であるkohén（コヘーン）]]
+- [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh（ʿハットゥーㇱ）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）とともに上る人]]
 
 ## どうして分かるのか
 

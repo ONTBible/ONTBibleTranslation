@@ -1,4 +1,4 @@
-# Yéshūaʿ、ʾĔlīʿèzèřの息子
+# Yéshūaʿ（イェーシューァʿ）、ʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）の息子
 
 ## 発音
 
@@ -9,34 +9,34 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *a*：終わりの小さな*a*は、最後の音の前に口が開くので、ひとりでに出てきます。強く言いません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yéshūaʿ* / יֵשׁוּעַ | *Iēsous* / Ἰησοῦς)。ヘブライ語の名は「**YHWH**は救い」、**YHWH**は救う、という意味です。ギリシア語には*sh*の音がなく、終わりに*s*を加えます。
+(*Yéshūaʿ* / יֵשׁוּעַ | *Iēsous* / Ἰησοῦς)（イェーシューァʿ）。ヘブライ語の名は「**YHWH**は救い」、**YHWH**は救う、という意味です。ギリシア語には*sh*の音がなく、終わりに*s*を加えます。
 
 ## 同じ名の先祖
 
-*ルカ福音書*の一覧は[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]の先祖を挙げています。その一人が、一文字も違わず、彼と同じ名なのです（*ルカ福音書* 3:29）。==この人と[[Miryam-mère-de-Yeshuaʿ|Miřyām]]の夫[[Yosef-epoux-de-Miryam|Yōséf]]のあいだには、二十七の世代があります。==
+*ルカ福音書*の一覧は[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の先祖を挙げています。その一人が、一文字も違わず、彼と同じ名なのです（*ルカ福音書* 3:29）。==この人と[[Miryam-mère-de-Yeshuaʿ|Miřyām]]（ミㇽヤーㇺ）の夫[[Yosef-epoux-de-Miryam|Yōséf]]（ヨーセーㇷ）のあいだには、二十七の世代があります。==
 
-ギリシア語本文のほかの版では、ここに*Iōsē*という少し違う名があります。父は[[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]]、息子は[[ʿEr-fils-de-Yeshuaʿ|ʿÉř]]です。彼については何も語られていません。
+ギリシア語本文のほかの版では、ここに*Iōsē*という少し違う名があります。父は[[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）、息子は[[ʿEr-fils-de-Yeshuaʿ|ʿÉř]]（ʿエーㇽ）です。彼については何も語られていません。
 
 ## あわせて読む
 
-家：父[[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]]。
+家：父[[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）。
 
-息子：[[ʿEr-fils-de-Yeshuaʿ|ʿÉř]]。
+息子：[[ʿEr-fils-de-Yeshuaʿ|ʿÉř]]（ʿエーㇽ）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ、Paḥath Mōʾāvの一族の人]]
-- [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ、kohănīmの第九の組の人]]
-- [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ、kohănīmの町々で分け与える人]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ、ʾĂzanyāhの息子]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ、Qadmīʾélの息子]]
-- [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ、Yōzāvādの父]]
-- [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ、ʿÉzèřの父]]
-- [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ、Yəhōtsādāqの息子]]
+- [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ（イェーシューァʿ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ（イェーシューァʿ）、kohănīm（コハ˘ニーㇺ）の第九の組の人]]
+- [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ（イェーシューァʿ）、kohănīm（コハ˘ニーㇺ）の町々で分け与える人]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ（イェーシューァʿ）、ʾĂzanyāh（ア˘ザンヤー）の息子]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ（イェーシューァʿ）、Qadmīʾél（ʿカㇳ゙ミーエーㇽ゚）の息子]]
+- [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ（イェーシューァʿ）、Yōzāvād（ヨーザーヴァーㇳ゙）の父]]
+- [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ（イェーシューァʿ）、ʿÉzèř（ʿエーゼㇽ）の父]]
+- [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ（イェ˘ホーシュァʿ）、Yəhōtsādāq（イェ˘ホーツァーダーʿㇰ）の息子]]
 
 ## どうして分かるのか
 

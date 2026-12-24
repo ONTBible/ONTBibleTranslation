@@ -1,4 +1,4 @@
-# Antiokheia de Syrie
+# Antiokheia de Siria
 
 ## Pronunciación
 

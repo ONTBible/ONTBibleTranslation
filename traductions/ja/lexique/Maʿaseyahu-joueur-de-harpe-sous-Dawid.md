@@ -1,4 +1,4 @@
-# Maʿăséyāhū、Dāwidの時代の竪琴の奏者
+# Maʿăséyāhū（マʿア˘セーヤーフー）、Dāwid（ダーウィㇳ゙）の時代の竪琴の奏者
 
 ## 発音
 
@@ -9,23 +9,23 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ)は「Yāhūのわざ」という意味です。Yāhūは**YHWH**の短い形です。
+(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ)（マʿア˘セーヤーフー）は「Yāhūのわざ」という意味です。Yāhūは**YHWH**の短い形です。
 
 ## ただ一日のため？
 
-Maʿăséyāhūは、[[Dawid|Dāwid]]が**YHWH**の箱を運ばせるとき、楽のために選ばれた[[Lewi|Léwī]]の者です（*歴代誌上* 15:18）。ほかの七人とともに、[[Benayahu-musicien-devant-le-coffre|Bənāyāhū]]と並んで琴をひきます（*歴代誌上* 15:20）。やがて箱が着き、[[Dawid|Dāwid]]は、これからその前で奏でる人々の名を挙げます。ほかの琴のひき手は、ほとんどみなそこにいます。Maʿăséyāhūと[[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]]はいません（*歴代誌上* 16:5）。その理由は書かれていません。
+Maʿăséyāhū（マʿア˘セーヤーフー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）が**YHWH**の箱を運ばせるとき、楽のために選ばれた[[Lewi|Léwī]]（レ゚ーウィー）の者です（*歴代誌上* 15:18）。ほかの七人とともに、[[Benayahu-musicien-devant-le-coffre|Bənāyāhū]]（ベ˘ナーヤーフー）と並んで琴をひきます（*歴代誌上* 15:20）。やがて箱が着き、[[Dawid|Dāwid]]（ダーウィㇳ゙）は、これからその前で奏でる人々の名を挙げます。ほかの琴のひき手は、ほとんどみなそこにいます。Maʿăséyāhū（マʿア˘セーヤーフー）と[[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]]（ʿウンニー）はいません（*歴代誌上* 16:5）。その理由は書かれていません。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū、Yəřūshālayimの町の長]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū、ʾĀḥāzの息子]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū、敷居の番人Shallumの息子]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū、ʿĂdāyāhūの息子]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū、ʿUzziyyāhūの役人]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū（マʿア˘セーヤーフー）、Yəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）の町の長]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū（マʿア˘セーヤーフー）、ʾĀḥāz（アーʿハーㇲ゙）の息子]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū（マʿア˘セーヤーフー）、敷居の番人Shallum（シャッル゚ㇺ）の息子]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū（マʿア˘セーヤーフー）、ʿĂdāyāhū（ʿア˘ダーヤーフー）の息子]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū（マʿア˘セーヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の役人]]
 
 ## どうして分かるのか
 

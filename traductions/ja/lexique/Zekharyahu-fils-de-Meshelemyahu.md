@@ -1,4 +1,4 @@
-# Zəkhařyāhū、Məshèlèmyāhūの息子
+# Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子
 
 ## 発音
 
@@ -10,42 +10,42 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ)は「Yāhūは思い出した」という意味です。*Yāhū*は**YHWH**の短い形です。
+(*Zəkhařyāhū* / זְכַרְיָהוּ)（ゼ˘ッハㇽヤーフー）は「Yāhūは思い出した」という意味です。*Yāhū*は**YHWH**の短い形です。
 
 ## 北の門
 
-Zəkhařyāhūは、[[Meshelemyahu|Məshèlèmyāhū]]の長子です（*歴代誌上* 26:2）。持ち場は会見の天幕の入り口、人が神のほうへ近づいて来るところです（*歴代誌上* 9:21）。
+Zəkhařyāhū（ゼ˘ッハㇽヤーフー）は、[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）の長子です（*歴代誌上* 26:2）。持ち場は会見の天幕の入り口、人が神のほうへ近づいて来るところです（*歴代誌上* 9:21）。
 
-[[Dawid|Dāwid]]の時代、どの門を守るかはくじで決めます。父には東、彼には北が当たります。本文は、息子について、それも彼についてだけ、一言添えます。「*思慮深い助言者*」だと（*歴代誌上* 26:14）。==つまりこの門には、助言を求めることのできる人がいたのです。==
+[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代、どの門を守るかはくじで決めます。父には東、彼には北が当たります。本文は、息子について、それも彼についてだけ、一言添えます。「*思慮深い助言者*」だと（*歴代誌上* 26:14）。==つまりこの門には、助言を求めることのできる人がいたのです。==
 
 ## 琴を持った、同じ人？
 
-[[Dawid|Dāwid]]は、神の箱を[[Yerushalayim|Yəřūshālayim]]へ上らせます。その祭りで、Zəkhařyāhūという人が「*第二の位の*」兄弟たちの中に名を挙げられます（*歴代誌上* 15:18）。彼は弦のある楽器を奏でます（*歴代誌上* 15:20）。その後、箱の前で、彼は歌い手[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]のすぐ次、二番目にいます（*歴代誌上* 16:5）。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）は、神の箱を[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ上らせます。その祭りで、Zəkhařyāhū（ゼ˘ッハㇽヤーフー）という人が「*第二の位の*」兄弟たちの中に名を挙げられます（*歴代誌上* 15:18）。彼は弦のある楽器を奏でます（*歴代誌上* 15:20）。その後、箱の前で、彼は歌い手[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）のすぐ次、二番目にいます（*歴代誌上* 16:5）。
 
-その日、ラッパを吹くZəkhařyāhūもいますが、こちらは**kohén**で、聖所で仕える人です（*歴代誌上* 15:24）。おそらく別の人でしょう。とてもよくある名でした。そして、門番と音楽の奏者が同じ一人の人だと証明するものも、何もありません。
+その日、ラッパを吹くZəkhařyāhū（ゼ˘ッハㇽヤーフー）もいますが、こちらは**kohén**（コヘーン）で、聖所で仕える人です（*歴代誌上* 15:24）。おそらく別の人でしょう。とてもよくある名でした。そして、門番と音楽の奏者が同じ一人の人だと証明するものも、何もありません。
 
 ## あわせて読む
 
-家：父[[Meshelemyahu|Məshèlèmyāhū]]。
+家：父[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）。
 
-兄弟：[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]、[[Yatniʾel|Yathnīʾél]]、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]、[[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]。
+兄弟：[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]（ゼ˘ヴァㇳ゙ヤーフー）、[[Yatniʾel|Yathnīʾél]]（ヤㇲ゚ニーエーㇽ゚）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（イェ˘ホーʿハーナーン）、[[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]（エㇽ゚イェ˘ホーʿエーナィ）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū、Řəʾūvénの部族の人]]
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū、ʿUzziyyāhūの時代の人]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū、Yoʾshiyyāhūの時代の神殿の長]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū、ʾĀsāfの子孫]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū、Bənāyāhの息子]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū、Yishshiyyāhの息子]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū、Yəhōshāfātの息子]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū、Yəvèřèkhyāhūの息子]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū、Ḥosāhの息子]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū、Yiddōの父]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Řəʾūvén（レ˘ウーヴェーン）の部族の人]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の時代の人]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代の神殿の長]]
+- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、ʾĀsāf（アーサーㇷ）の子孫]]
+- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Bənāyāh（ベ˘ナーヤー）の息子]]
+- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yishshiyyāh（イィッシッヤー）の息子]]
+- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yəvèřèkhyāhū（イェ˘ヴェレッㇸヤーフー）の息子]]
+- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Ḥosāh（ʿホサー）の息子]]
+- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yiddō（イィッドー）の父]]
 
 ## どうして分かるのか
 

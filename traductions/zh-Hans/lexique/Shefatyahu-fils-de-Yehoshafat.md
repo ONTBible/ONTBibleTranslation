@@ -1,4 +1,4 @@
-# Shəfatyāhū，Yəhōshāfāt 的儿子
+# Shəfatyāhū（舍法特雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子
 
 ## 读音
 
@@ -9,28 +9,28 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shəfatyāhū* / שְׁפַטְיָהוּ）的意思是“**YHWH** 审判了”，说的是他为某个人主持公道。
+（*Shəfatyāhū* / שְׁפַטְיָהוּ）（舍法特雅¯胡¯）的意思是“**YHWH** 审判了”，说的是他为某个人主持公道。
 
 ## 最后一个提到的名字
 
-[[Yoram-fils-de-Yehoshafat|Yəhōřām]] 有六个弟弟，Shəfatyāhū 是名单上最后一个（*历代志下* 21:2）。他们的父亲 [[Yehoshafat|Yəhōshāfāt]] 早给每个人安排好了一份：王国归长子，财富和坚固城归年幼的几个。
+[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（耶荷¯喇¯姆）有六个弟弟，Shəfatyāhū（舍法特雅¯胡¯）是名单上最后一个（*历代志下* 21:2）。他们的父亲 [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）早给每个人安排好了一份：王国归长子，财富和坚固城归年幼的几个。
 
-这样的分法没有保住他们。[[Yoram-fils-de-Yehoshafat|Yəhōřām]] 坐稳了王位，就把他们全都杀了（*历代志下* 21:4）。他只作王八年，死于肚腹的疾病（*历代志下* 21:18-20）。
+这样的分法没有保住他们。[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（耶荷¯喇¯姆）坐稳了王位，就把他们全都杀了（*历代志下* 21:4）。他只作王八年，死于肚腹的疾病（*历代志下* 21:18-20）。
 
 ## 另见
 
-家人：父亲 [[Yehoshafat|Yəhōshāfāt]]。
+家人：父亲 [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）。
 
-兄弟：[[Yoram-fils-de-Yehoshafat|Yəhōřām]]、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh]]、[[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél]]、[[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū]]、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh]] 和 [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél]]。
+兄弟：[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（耶荷¯喇¯姆）、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh]]（亚˘扎尔雅¯°）、[[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél]]（耶希¯埃勒）、[[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū]]（泽桦尔雅¯胡¯）、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh]]（亚˘扎尔雅¯°）和 [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél]]（米¯桦¯埃勒）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū，Binyāmin 的弓箭手]]
-- [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū，Maʿăkhāh 的儿子]]
+- [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū（舍法特雅¯胡¯），Binyāmin（比恩雅¯米恩）的弓箭手]]
+- [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū（舍法特雅¯胡¯），Maʿăkhāh（玛亚˘桦¯°）的儿子]]
 
 ## 我们从哪里知道
 

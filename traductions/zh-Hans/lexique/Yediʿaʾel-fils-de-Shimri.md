@@ -1,4 +1,4 @@
-# Yədīʿăʾél，Shimřī 的儿子
+# Yədīʿăʾél（耶迪¯亚˘埃勒），Shimřī（席姆哩¯）的儿子
 
 ## 读音
 
@@ -8,29 +8,29 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yədīʿăʾél* / יְדִיעֲאֵל）。从中能认出动词 *yādaʿ*，“认识”，和 **ʾÉl**，“上帝”。这个名字的意思大概是“上帝所认识的”。
+（*Yədīʿăʾél* / יְדִיעֲאֵל）（耶迪¯亚˘埃勒）。从中能认出动词 *yādaʿ*（雅¯达鄂），“认识”，和 **ʾÉl**（埃勒），“上帝”。这个名字的意思大概是“上帝所认识的”。
 
 ## 两兄弟，一个外号
 
-“[[Shimri-pere-de-Yediʿaʾel|Shimřī]] *的儿子 Yədīʿăʾél，和他的兄弟 [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]，那个 Tītsī*”（*历代志上* 11:45）。这是 [[Dawid|Dāwid]] 的两位勇士。外号放在最后，在 [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]] 后面。它说的是兄弟两个，还是只说后一个？从这句话看不出来。
+“[[Shimri-pere-de-Yediʿaʾel|Shimřī]]（席姆哩¯）*的儿子 Yədīʿăʾél（耶迪¯亚˘埃勒），和他的兄弟 [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]（约海¯′），那个 Tītsī*”（*历代志上* 11:45）。这是 [[Dawid|Dāwid]]（达¯威德）的两位勇士。外号放在最后，在 [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]（约海¯′）后面。它说的是兄弟两个，还是只说后一个？从这句话看不出来。
 
-[[Menashsheh|Mənashshèh]] 支派也有一个 [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél]] 到 [[Tsiqlag|Tsīqəlag]] 投奔 [[Dawid|Dāwid]]（*历代志上* 12:21 (12:20)）。没有什么说明那就是他。
+[[Menashsheh|Mənashshèh]]（默纳什榭°）支派也有一个 [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél]]（耶迪¯亚˘埃勒）到 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格）投奔 [[Dawid|Dāwid]]（达¯威德；*历代志上* 12:21 (12:20)）。没有什么说明那就是他。
 
 ## 另见
 
-家人：父亲 [[Shimri-pere-de-Yediʿaʾel|Shimřī]]。
+家人：父亲 [[Shimri-pere-de-Yediʿaʾel|Shimřī]]（席姆哩¯）。
 
-兄弟：[[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]。
+兄弟：[[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]（约海¯′）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél，Mənashshèh 的千夫长]]
-- [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél，Binyāmin 的儿子]]
-- [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél，Məshèlèmyāhū 的儿子]]
+- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél（耶迪¯亚˘埃勒），Mənashshèh（默纳什榭°）的千夫长]]
+- [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél（耶迪¯亚˘埃勒），Binyāmin（比恩雅¯米恩）的儿子]]
+- [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél（耶迪¯亚˘埃勒），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
 
 ## 我们从哪里知道
 

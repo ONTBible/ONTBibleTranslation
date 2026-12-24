@@ -1,4 +1,4 @@
-# Malkiyyāh，Pařʿosh 那里第二个叫这个名字的人
+# Malkiyyāh（玛勒基伊雅¯°），Pařʿosh（帕尔俄什）那里第二个叫这个名字的人
 
 ## 读音
 
@@ -7,30 +7,30 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Malkiyyāh* / מַלְכִּיָּה）的意思是“Yāh 是我的王”。Yāh 是 **YHWH** 的简短形式。
+（*Malkiyyāh* / מַלְכִּיָּה）（玛勒基伊雅¯°）的意思是“Yāh 是我的王”。Yāh 是 **YHWH** 的简短形式。
 
 ## 七个里的第六个
 
-[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] 家族很大：从 [[Bavel|Bāvèl]] 归来的第一批人里，有 2172 个男人（*以斯拉记* 2:3）。后来，他们中有七个人因为娶了外族女人被登记下来。这个 Malkiyyāh 是第六个，在 [[ʾElʿazar-de-la-famille-de-Parʿosh|ʾÈlʿāzāř]] 和 [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh]] 之间（*以斯拉记* 10:25）。往上数三个名字，已经提到过另一个 [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh]]。再往后，在 [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] 家族里，还有[[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|第三个]]（*以斯拉记* 10:31）。可见那个时代，这个名字很常见。
+[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（帕尔俄什）家族很大：从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的第一批人里，有 2172 个男人（*以斯拉记* 2:3）。后来，他们中有七个人因为娶了外族女人被登记下来。这个 Malkiyyāh（玛勒基伊雅¯°）是第六个，在 [[ʾElʿazar-de-la-famille-de-Parʿosh|ʾÈlʿāzāř]]（艾勒亚¯扎¯尔）和 [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh]]（伯纳¯雅¯°）之间（*以斯拉记* 10:25）。往上数三个名字，已经提到过另一个 [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh]]（玛勒基伊雅¯°）。再往后，在 [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（海¯哩姆）家族里，还有[[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|第三个]]（*以斯拉记* 10:31）。可见那个时代，这个名字很常见。
 
 ## 同名的人
 
 另有十二个人也叫这个名字。
 
-- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh，ʾĀsāf 的祖先]]
-- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh，ʿĂdāyāh 的祖先]]
-- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh，站在 ʿÈzřāʾ 左边的人]]
-- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh，Řékhāv 的儿子]]
-- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh，Ḥāřim 的儿子]]
-- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh，第五班的 kohén]]
-- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh，在誓约上盖印的 kohén]]
-- [[Malkiyyah-l-orfevre|Malkiyyāh，金匠]]
-- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh，Ḥāřim 家族里娶了外族女人的人]]
-- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh，Pařʿosh 那里第一个叫这个名字的人]]
-- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh，出席城墙庆典的人]]
-- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh，Tsidqiyyāhū 所差的那个 Pashḥūř 的父亲]]
+- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh（玛勒基伊雅¯°），ʾĀsāf（阿¯萨¯夫）的祖先]]
+- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh（玛勒基伊雅¯°），ʿĂdāyāh（亚˘达¯雅¯°）的祖先]]
+- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh（玛勒基伊雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
+- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh（玛勒基伊雅¯°），Řékhāv（嘞桦¯弗）的儿子]]
+- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh（玛勒基伊雅¯°），Ḥāřim（海¯哩姆）的儿子]]
+- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh（玛勒基伊雅¯°），第五班的 kohén（科亥恩）]]
+- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh（玛勒基伊雅¯°），在誓约上盖印的 kohén（科亥恩）]]
+- [[Malkiyyah-l-orfevre|Malkiyyāh（玛勒基伊雅¯°），金匠]]
+- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh（玛勒基伊雅¯°），Ḥāřim（海¯哩姆）家族里娶了外族女人的人]]
+- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh（玛勒基伊雅¯°），Pařʿosh（帕尔俄什）那里第一个叫这个名字的人]]
+- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh（玛勒基伊雅¯°），出席城墙庆典的人]]
+- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh（玛勒基伊雅¯°），Tsidqiyyāhū（齐德季伊雅¯胡¯）所差的那个 Pashḥūř（帕什户¯尔）的父亲]]
 
 ## 我们从哪里知道
 

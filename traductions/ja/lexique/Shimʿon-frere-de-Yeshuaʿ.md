@@ -1,4 +1,4 @@
-# Shimʿōn、Yéshūaʿの兄弟
+# Shimʿōn（シㇺʿオーン）、Yéshūaʿ（イェーシューァʿ）の兄弟
 
 ## 発音
 
@@ -9,37 +9,37 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *n*：はっきり聞こえます。「オ」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων)。ギリシア語がヘブライ語の名を写したもので、聞く、という動詞*shāmaʿ*から作られています。
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων)（シㇺʿオーン）。ギリシア語がヘブライ語の名を写したもので、聞く、という動詞*shāmaʿ*から作られています。
 
 ## 驚いた隣人たちが挙げる名
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]は、育った町に帰り、会堂で語ります。人々はびっくりします。この知恵はどこから来たのか。自分たちは彼の家族を知っている。母は[[Miryam-mère-de-Yeshuaʿ|Miřyām]]、「*兄弟たちは[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]、[[Yose-frere-de-Yeshuaʿ|Yōséf]]、Shimʿōn、[[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]]ではないか*」（*マタイ福音書* 13:55）。
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）は、育った町に帰り、会堂で語ります。人々はびっくりします。この知恵はどこから来たのか。自分たちは彼の家族を知っている。母は[[Miryam-mère-de-Yeshuaʿ|Miřyām]]（ミㇽヤーㇺ）、「*兄弟たちは[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]（ヤʿア˘ʿコヴ）、[[Yose-frere-de-Yeshuaʿ|Yōséf]]（ヨーセーㇷ）、Shimʿōn（シㇺʿオーン）、[[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]]（イェ˘フーダー）ではないか*」（*マタイ福音書* 13:55）。
 
-*マルコ福音書*も同じ四人の兄弟を挙げ、Shimʿōnを最後に置いています（*マルコ福音書* 6:3）。姉妹たちのことも出てきますが、名はありません。このShimʿōnについて分かるのは、これだけです。彼の名を挙げて語る箇所は、ほかに一つもありません。
+*マルコ福音書*も同じ四人の兄弟を挙げ、Shimʿōn（シㇺʿオーン）を最後に置いています（*マルコ福音書* 6:3）。姉妹たちのことも出てきますが、名はありません。このShimʿōn（シㇺʿオーン）について分かるのは、これだけです。彼の名を挙げて語る箇所は、ほかに一つもありません。
 
 ## あわせて読む
 
-家：母[[Miryam-mère-de-Yeshuaʿ|Miřyām]]。
+家：母[[Miryam-mère-de-Yeshuaʿ|Miřyām]]（ミㇽヤーㇺ）。
 
-兄弟：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]、[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]、[[Yose-frere-de-Yeshuaʿ|Yōsé]]、[[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]]。
+兄弟：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）、[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]（ヤʿア˘ʿコヴ）、[[Yose-frere-de-Yeshuaʿ|Yōsé]]（ヨーセー゠）、[[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]]（イェ˘フーダー）。
 
 ## 同じ名の人
 
 ほかに11人がこの名を持っています。
 
-- [[Shimʿon-de-Kurene|KurēnēのShimʿōn]]
-- [[Shimʿon-de-la-famille-de-Ḥarim|Shimʿōn、Ḥāřimの一族の人]]
-- [[Shimʿon-appelé-Niger|Shimʿōn、Nigerと呼ばれる人]]
-- [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn、Yaʿăqovの息子]]
-- [[Shimʿon-fils-de-Yehudah|Shimʿōn、Yəhūdāhの息子]]
-- [[Shimʿon-le-Zele|Shimʿōn、熱心な人]]
-- [[Shimʿon-le-lepreux|Shimʿōn、重い皮膚病の人]]
-- [[Shimʿon-le-magicien|Shimʿōn、魔術師]]
-- [[Shimʿon-le-tanneur|Shimʿōn、革なめし職人]]
-- [[Shimʿon-le-tsaddiq|Shimʿōn、tsaddīq]]
-- [[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn、IskariōtēsのYəhūdāhの父]]
+- [[Shimʿon-de-Kurene|Kurēnē（クレーネー′）のShimʿōn（シㇺʿオーン）]]
+- [[Shimʿon-de-la-famille-de-Ḥarim|Shimʿōn（シㇺʿオーン）、Ḥāřim（ʿハーリㇺ）の一族の人]]
+- [[Shimʿon-appelé-Niger|Shimʿōn（シㇺʿオーン）、Niger（ニゲㇽ′）と呼ばれる人]]
+- [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn（シㇺʿオーン）、Yaʿăqov（ヤʿア˘ʿコヴ）の息子]]
+- [[Shimʿon-fils-de-Yehudah|Shimʿōn（シㇺʿオーン）、Yəhūdāh（イェ˘フーダー）の息子]]
+- [[Shimʿon-le-Zele|Shimʿōn（シㇺʿオーン）、熱心な人]]
+- [[Shimʿon-le-lepreux|Shimʿōn（シㇺʿオーン）、重い皮膚病の人]]
+- [[Shimʿon-le-magicien|Shimʿōn（シㇺʿオーン）、魔術師]]
+- [[Shimʿon-le-tanneur|Shimʿōn（シㇺʿオーン）、革なめし職人]]
+- [[Shimʿon-le-tsaddiq|Shimʿōn（シㇺʿオーン）、tsaddīq（ツァッディーʿㇰ）]]
+- [[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn（シㇺʿオーン）、Iskariōtēs（イㇲカリオーテーㇲ′）のYəhūdāh（イェ˘フーダー）の父]]
 
 ## どうして分かるのか
 

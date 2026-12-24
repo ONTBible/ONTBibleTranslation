@@ -1,4 +1,4 @@
-# ʾĂvīshūaʿ，Bèlaʿ 的儿子
+# ʾĂvīshūaʿ（阿˘维¯舒¯娅鄂），Bèlaʿ（别拉鄂）的儿子
 
 ## 读音
 
@@ -11,27 +11,27 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *a*：词尾这个小小的 *a* 是自己带出来的，因为发最后一个音之前，嘴必须先张开。不要重读它。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂvīshūaʿ* / אֲבִישׁוּעַ）。这个名字的意思是“我的父亲是拯救”，或者“我的父亲是富足”。
+（*ʾĂvīshūaʿ* / אֲבִישׁוּעַ）（阿˘维¯舒¯娅鄂）。这个名字的意思是“我的父亲是拯救”，或者“我的父亲是富足”。
 
-## 不是那位 kohén
+## 不是那位 kohén（科亥恩）
 
-ʾĂvīshūaʿ 是 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] 的儿子，属于 [[Binyamin|Binyāmin]] 支派。名单的第二节由他开头（*历代志上* 8:4）。
+ʾĂvīshūaʿ（阿˘维¯舒¯娅鄂）是 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）的儿子，属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派。名单的第二节由他开头（*历代志上* 8:4）。
 
-[[ʾAvishuaʿ-fils-de-Pineḥas|另一个 ʾĂvīshūaʿ]] 是 [[Lewi|Léwī]] 支派的人。他是 [[ʾAharon|ʾAhăřon]] 的曾孙，属于 **kohănīm** 的家族，就是在圣所供职的人。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 把他算在自己的祖先里（*以斯拉记* 7:5）。这两个人只有名字相同。
+[[ʾAvishuaʿ-fils-de-Pineḥas|另一个 ʾĂvīshūaʿ（阿˘维¯舒¯娅鄂）]] 是 [[Lewi|Léwī]]（莱威¯）支派的人。他是 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的曾孙，属于 **kohănīm**（科哈˘尼¯姆）的家族，就是在圣所供职的人。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）把他算在自己的祖先里（*以斯拉记* 7:5）。这两个人只有名字相同。
 
 ## 另见
 
-家人：父亲 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]。
+家人：父亲 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]、[[ʿIri|ʿĪřī]]、[[ʾAddar|ʾAddāř]]、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]] 和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（阿尔德）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（纳亚˘玛¯恩）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（艾茨博¯恩）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（伍兹济¯）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（伍兹济¯埃勒）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（耶哩¯摩¯思）、[[ʿIri|ʿĪřī]]（依¯哩¯）、[[ʾAddar|ʾAddāř]]（阿德达¯尔）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（盖喇¯′）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（阿˘维¯胡¯德）和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]（阿˘豁¯娅合）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʾAvishuaʿ-fils-de-Pineḥas|ʾĂvīshūaʿ，Pīnəḥās 的儿子]]
+- [[ʾAvishuaʿ-fils-de-Pineḥas|ʾĂvīshūaʿ（阿˘维¯舒¯娅鄂），Pīnəḥās（皮¯讷海¯斯）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Yəshaʿyāh，ʿĂthalyāh 的儿子
+# Yəshaʿyāh（耶沙鄂雅¯°），ʿĂthalyāh（亚˘撒勒雅¯°）的儿子
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəshaʿyāh* / יְשַׁעְיָה）的意思是“Yāh 的解救”。Yāh 是 **YHWH** 的简短形式。
+（*Yəshaʿyāh* / יְשַׁעְיָה）（耶沙鄂雅¯°）的意思是“Yāh 的解救”。Yāh 是 **YHWH** 的简短形式。
 
-## ʿÉlām 家的七十个男人
+## ʿÉlām（蔼拉¯姆）家的七十个男人
 
-[[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh]] 的儿子 Yəshaʿyāh，带领 [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] 家的人，跟 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 一起离开 [[Bavel|Bāvèl]]。他们有七十个人（*以斯拉记* 8:7）。比他们早得多，第一次归来的时候，这一家已经走了 1254 人。
+[[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh]]（亚˘撒勒雅¯°）的儿子 Yəshaʿyāh（耶沙鄂雅¯°），带领 [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（蔼拉¯姆）家的人，跟 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一起离开 [[Bavel|Bāvèl]]（巴¯苇勒）。他们有七十个人（*以斯拉记* 8:7）。比他们早得多，第一次归来的时候，这一家已经走了 1254 人。
 
-圣经里有一卷书用一位 **nāvīʾ** 的名字，他叫 [[Yeshaʿyahu|Yəshaʿyāhū]]：这是同一个名字，形式长一些。还有另一个 [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]]，是半路上加入这趟行程的。
+圣经里有一卷书用一位 **nāvīʾ**（纳¯维¯′）的名字，他叫 [[Yeshaʿyahu|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）：这是同一个名字，形式长一些。还有另一个 [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]]（耶沙鄂雅¯°），是半路上加入这趟行程的。
 
 ## 另见
 
-家人：父亲 [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh]]。
+家人：父亲 [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh]]（亚˘撒勒雅¯°）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Yeshaʿyah-de-la-famille-de-Merari|Məřāřī 家族的 Yəshaʿyāh]]
-- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh，Ḥănanyāh 的儿子]]
-- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh，ʾĪthīʾél 的父亲]]
+- [[Yeshaʿyah-de-la-famille-de-Merari|Məřāřī（默喇¯哩¯）家族的 Yəshaʿyāh（耶沙鄂雅¯°）]]
+- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh（耶沙鄂雅¯°），Ḥănanyāh（海˘纳恩雅¯°）的儿子]]
+- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh（耶沙鄂雅¯°），ʾĪthīʾél（以¯锡¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Khouzas
+# Khouzas（沪扎斯）
 
 ## 读音
 
@@ -8,19 +8,19 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *s*：总是像“三”(sān)的 s，在词尾也要发出来。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Khouzas* / Χουζᾶς）。我们不知道这个名字是什么意思，也不知道它出自哪种语言。
+（*Khouzas* / Χουζᾶς）（沪扎斯）。我们不知道这个名字是什么意思，也不知道它出自哪种语言。
 
-## Hērōdēs 家里的人
+## Hērōdēs（亥¯喽¯代¯斯）家里的人
 
-Khouzas 是 [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] 的管家，替他打理财产。在治理 [[Galil|Gālīl]] 的这位王侯身边，这是个受信任的位置。
+Khouzas（沪扎斯）是 [[Herodes-le-tetrarque-de-Galil|Hērōdēs]]（亥¯喽¯代¯斯）的管家，替他打理财产。在治理 [[Galil|Gālīl]]（加¯利¯勒）的这位王侯身边，这是个受信任的位置。
 
-可是他的 **ʾishshāh** [[Yoḥanah|Yōḥānāh]] 跟着 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 走过一个又一个村庄，还拿自己的钱财帮助他（*路加福音* 8:3）。而 [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] 曾叫人砍了 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] 的头，就是把人浸入水中的那一位（*路加福音* 9:9）。文本没有说 Khouzas 怎么看他 **ʾishshāh** 的选择，也没有说他那时是不是还活着。
+可是他的 **ʾishshāh**（以什沙¯°） [[Yoḥanah|Yōḥānāh]]（约¯海¯纳¯°）跟着 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）走过一个又一个村庄，还拿自己的钱财帮助他（*路加福音* 8:3）。而 [[Herodes-le-tetrarque-de-Galil|Hērōdēs]]（亥¯喽¯代¯斯）曾叫人砍了 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的头，就是把人浸入水中的那一位（*路加福音* 9:9）。文本没有说 Khouzas（沪扎斯）怎么看他 **ʾishshāh**（以什沙¯°）的选择，也没有说他那时是不是还活着。
 
 ## 另见
 
-**ʾishshāh**：[[Yoḥanah|Yōḥānāh]]。
+**ʾishshāh**（以什沙¯°）：[[Yoḥanah|Yōḥānāh]]（约¯海¯纳¯°）。
 
 ## 我们从哪里知道
 

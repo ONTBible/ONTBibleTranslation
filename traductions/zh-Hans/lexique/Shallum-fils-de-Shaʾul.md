@@ -1,4 +1,4 @@
-# Shallum，Shāʾūl 的儿子
+# Shallum（沙勒鲁姆），Shāʾūl（沙¯乌¯勒）的儿子
 
 ## 读音
 
@@ -9,38 +9,38 @@
 - *m*：要发出来：先发 *u*，再合上嘴唇发 *m*。
 - *ll*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shallum* / שַׁלֻּם）。这个名字来自一个动词，意思是“把欠的还上”。
+（*Shallum* / שַׁלֻּם）（沙勒鲁姆）。这个名字来自一个动词，意思是“把欠的还上”。
 
-## 一个 Kənaʿan 女人的孙子
+## 一个 Kənaʿan（柯纳亚恩）女人的孙子
 
-他的父亲是 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] 的儿子 [[Shaʾul-fils-de-Shimʿon|Shāʾūl]]。*创世记*说明，这个 [[Shaʾul-fils-de-Shimʿon|Shāʾūl]] 的母亲是 [[Kenaʿan|Kənaʿan]] 女人（*创世记* 46:10）。所以 Shallum 身上有两个民族的血。
+他的父亲是 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）的儿子 [[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（沙¯乌¯勒）。*创世记*说明，这个 [[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（沙¯乌¯勒）的母亲是 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）女人（*创世记* 46:10）。所以 Shallum（沙勒鲁姆）身上有两个民族的血。
 
-“*他的儿子 Shallum，Shallum 的儿子 [[Mivsam-fils-de-Shallum|Mivsām]]，[[Mivsam-fils-de-Shallum|Mivsām]] 的儿子 [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]*”：希伯来文只用六个词，就往下走了三代（*历代志上* 4:25）。还有很多人，连同一位王，也叫 Shallum。
+“*他的儿子 Shallum（沙勒鲁姆），Shallum（沙勒鲁姆）的儿子 [[Mivsam-fils-de-Shallum|Mivsām]]（米弗萨¯姆），[[Mivsam-fils-de-Shallum|Mivsām]]（米弗萨¯姆）的儿子 [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]*（米什玛¯鄂）”：希伯来文只用六个词，就往下走了三代（*历代志上* 4:25）。还有很多人，连同一位王，也叫 Shallum（沙勒鲁姆）。
 
 ## 另见
 
-家人：父亲 [[Shaʾul-fils-de-Shimʿon|Shāʾūl]]。
+家人：父亲 [[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（沙¯乌¯勒）。
 
-儿子：[[Mivsam-fils-de-Shallum|Mivsām]]。
+儿子：[[Mivsam-fils-de-Shallum|Mivsām]]（米弗萨¯姆）。
 
 ## 同名的人
 
 另有十二个人也叫这个名字。
 
-- [[Shallum-fils-de-Tiqwah|Shallum，Tiqwāh 的儿子]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum，Yiřməyāhū 父亲的兄弟]]
-- [[Shallum-portier-marie-à-une-etrangere|Shallum，娶了外族女人的守门人]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum，Maʿăséyāhū 的父亲]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum，Yəḥizqiyyāhū 的父亲]]
-- [[Shallum-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Shallūm]]
-- [[Shallum-fils-de-Halloḥesh|Shallūm，Hallōḥésh 的儿子]]
-- [[Shallum-fils-de-Qoreʾ|Shallūm，Qōřéʾ 的儿子]]
-- [[Shallum-fils-de-Sismay|Shallūm，Sismay 的儿子]]
-- [[Shallum-fils-de-Tsadoq|Shallūm，Tsādōq 的儿子]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm，Yoʾshiyyāhū 的儿子]]
-- [[Shallum-fils-de-Yavesh|Shallūm，Yāvésh 的儿子]]
+- [[Shallum-fils-de-Tiqwah|Shallum（沙勒鲁姆），Tiqwāh（提刻娃¯°）的儿子]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum（沙勒鲁姆），Yiřməyāhū（易尔默雅¯胡¯）父亲的兄弟]]
+- [[Shallum-portier-marie-à-une-etrangere|Shallum（沙勒鲁姆），娶了外族女人的守门人]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum（沙勒鲁姆），Maʿăséyāhū（玛亚˘塞雅¯胡¯）的父亲]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（沙勒鲁姆），Yəḥizqiyyāhū（耶希兹季伊雅¯胡¯）的父亲]]
+- [[Shallum-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Shallūm（沙勒鲁¯姆）]]
+- [[Shallum-fils-de-Halloḥesh|Shallūm（沙勒鲁¯姆），Hallōḥésh（哈勒罗¯黑什）的儿子]]
+- [[Shallum-fils-de-Qoreʾ|Shallūm（沙勒鲁¯姆），Qōřéʾ（廓¯嘞′）的儿子]]
+- [[Shallum-fils-de-Sismay|Shallūm（沙勒鲁¯姆），Sismay（西斯玛伊）的儿子]]
+- [[Shallum-fils-de-Tsadoq|Shallūm（沙勒鲁¯姆），Tsādōq（察¯多¯刻）的儿子]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（沙勒鲁¯姆），Yoʾshiyyāhū（约′席伊雅¯胡¯）的儿子]]
+- [[Shallum-fils-de-Yavesh|Shallūm（沙勒鲁¯姆），Yāvésh（雅¯韦什）的儿子]]
 
 ## 我们从哪里知道
 

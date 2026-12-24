@@ -1,4 +1,4 @@
-# Sithřī
+# Sithřī（スィㇲ゚リー）
 
 ## 発音
 
@@ -7,21 +7,21 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Sithřī* / סִתְרִי)。この名は*séthèř*、隠れ場、身を隠していられる所、という語につながっています。
+(*Sithřī* / סִתְרִי)（スィㇲ゚リー）。この名は*séthèř*（セーセ゚ㇽ）、隠れ場、身を隠していられる所、という語につながっています。
 
 ## 三番目の兄弟
 
-Sithřīの名が挙がるのは一度だけ、兄弟たちとともにです。「[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]*の子は、[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]、Sithřī*」（*出エジプト記* 6:22）。父は[[Mosheh|Moshèh]]のおじです。
+Sithřī（スィㇲ゚リー）の名が挙がるのは一度だけ、兄弟たちとともにです。「[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）*の子は、[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]（エㇽ゚ツァーファーン）、Sithřī*（スィㇲ゚リー）」（*出エジプト記* 6:22）。父は[[Mosheh|Moshèh]]（モシェ）のおじです。
 
-上の二人は荒れ野でまた現れ、[[ʾAharon|ʾAhăřon]]の息子たちのなきがらを運び出します。物語はSithřīのことを語りません。のちに*歴代誌*が[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]の息子を挙げるときには、別の二人の名があって、彼の名はありません（*歴代誌上* 23:20）。
+上の二人は荒れ野でまた現れ、[[ʾAharon|ʾAhăřon]]（アハ˘ロン）の息子たちのなきがらを運び出します。物語はSithřī（スィㇲ゚リー）のことを語りません。のちに*歴代誌*が[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）の息子を挙げるときには、別の二人の名があって、彼の名はありません（*歴代誌上* 23:20）。
 
 ## あわせて読む
 
-家：父[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]。
+家：父[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）。
 
-兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]、[[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]。
+兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）、[[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]（イィッシッヤー）。
 
 ## どうして分かるのか
 

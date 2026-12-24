@@ -1,4 +1,4 @@
-# Səřāyāh、Tanḥumèthの息子
+# Səřāyāh（セ˘ラーヤー）、Tanḥumèth（タンʿフメㇲ゚）の息子
 
 ## 発音
 
@@ -8,30 +8,30 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Səřāyāh* / שְׂרָיָה)は「Yāhはしっかりと立つ」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Səřāyāh* / שְׂרָיָה)（セ˘ラーヤー）は「Yāhはしっかりと立つ」という意味です。*Yāh*は**YHWH**の短い形です。
 
-## Mitspāhに来た部隊の長
+## Mitspāh（ミツパー）に来た部隊の長
 
-[[Yerushalayim|Yəřūshālayim]]は落ちましたが、武器を持った男たちがまだ野にいます。彼らは、[[Bavel|Bāvèl]]が総督として[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]を立てたと知ります。その長たちが[[Mitspah|Mitspāh]]へ会いに来ます。Səřāyāhはその一人です（*列王記下* 25:23）。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）は落ちましたが、武器を持った男たちがまだ野にいます。彼らは、[[Bavel|Bāvèl]]（バーヴェㇽ゚）が総督として[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（ゲ˘ダㇽ゚ヤーフー）を立てたと知ります。その長たちが[[Mitspah|Mitspāh]]（ミツパー）へ会いに来ます。Səřāyāh（セ˘ラーヤー）はその一人です（*列王記下* 25:23）。
 
-[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]は、この地で平穏に暮らせると彼らに誓います。そして、ぶどう酒と夏の果物と油を取り入れるように言います（*エレミヤ書* 40:10）。総督が殺された後、Səřāyāhがどうなったのか、本文は語っていません。
+[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（ゲ˘ダㇽ゚ヤーフー）は、この地で平穏に暮らせると彼らに誓います。そして、ぶどう酒と夏の果物と油を取り入れるように言います（*エレミヤ書* 40:10）。総督が殺された後、Səřāyāh（セ˘ラーヤー）がどうなったのか、本文は語っていません。
 
 ## あわせて読む
 
-家：父[[Tanḥumet|Tanḥumèth]]。
+家：父[[Tanḥumet|Tanḥumèth]]（タンʿフメㇲ゚）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh、ʿĂzařyāhの息子]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh、Néřiyyāhの息子]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh、Qənazの息子]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh、ʿĂsīʾélの息子]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh、Dāwidの書記官]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh、Zəřubbāvèlとともに帰った人]]
+- [[Serayah-fils-d-ʿAzaryah|Səřāyāh（セ˘ラーヤー）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
+- [[Serayah-fils-de-Neriyyah|Səřāyāh（セ˘ラーヤー）、Néřiyyāh（ネーリッヤー）の息子]]
+- [[Serayah-fils-de-Qenaz|Səřāyāh（セ˘ラーヤー）、Qənaz（ʿケ˘ナㇲ゙）の息子]]
+- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh（セ˘ラーヤー）、ʿĂsīʾél（ʿア˘スィーエーㇽ゚）の息子]]
+- [[Serayah-le-secretaire-de-Dawid|Səřāyāh（セ˘ラーヤー）、Dāwid（ダーウィㇳ゙）の書記官]]
+- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh（セ˘ラーヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰った人]]
 
 ## どうして分かるのか
 

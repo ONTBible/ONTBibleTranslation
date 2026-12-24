@@ -1,4 +1,4 @@
-# Mənashshèh 支派的 Yiřməyāh
+# Mənashshèh（默纳什榭°）支派的 Yiřməyāh（易尔默雅¯°）
 
 ## 读音
 
@@ -8,22 +8,22 @@
 - *me*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yiřməyāh* / יִרְמְיָה）。这个名字的意思也许是“Yāh 松开”，就像把打了结的东西解开。*Yāh* 是 **YHWH** 的简短形式。
+（*Yiřməyāh* / יִרְמְיָה）（易尔默雅¯°）。这个名字的意思也许是“Yāh 松开”，就像把打了结的东西解开。*Yāh* 是 **YHWH** 的简短形式。
 
-## 与那位 nāvīʾ 同名
+## 与那位 nāvīʾ（纳¯维¯′）同名
 
-这个 Yiřməyāh 不是*耶利米书*里的那一位。那一位是 **nāvīʾ**，带来 **YHWH** 的话的人，家在 Yəřūshālayim 附近的 [[ʿAnatot|ʿĂnāthōth]]。这一位住在遥远的北边，在 Yařdén 以东，年代也更早。
+这个 Yiřməyāh（易尔默雅¯°）不是*耶利米书*里的那一位。那一位是 **nāvīʾ**（纳¯维¯′），带来 **YHWH** 的话的人，家在 Yəřūshālayim（耶噜¯沙¯拉易姆）附近的 [[ʿAnatot|ʿĂnāthōth]]（亚˘纳¯梭¯思）。这一位住在遥远的北边，在 Yařdén（雅尔代恩）以东，年代也更早。
 
-[[Menashsheh|Mənashshèh]] 半个支派有七位首领，他是第五位，排在 [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]] 和 [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh]] 中间（*历代志上* 5:24）。
+[[Menashsheh|Mənashshèh]]（默纳什榭°）半个支派有七位首领，他是第五位，排在 [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]]（亚兹哩¯埃勒）和 [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh]]（荷¯达邬雅¯°）中间（*历代志上* 5:24）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh，Gād 的第五位首领]]
-- [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh，作家族首领的 kohén]]
+- [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh（易尔默雅¯°），Gād（加¯德）的第五位首领]]
+- [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh（易尔默雅¯°），作家族首领的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

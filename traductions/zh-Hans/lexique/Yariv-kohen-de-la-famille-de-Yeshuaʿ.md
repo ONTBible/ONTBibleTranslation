@@ -1,4 +1,4 @@
-# Yāřīv，Yéshūaʿ 家族的 kohén
+# Yāřīv（雅¯哩¯弗），Yéshūaʿ（叶舒¯娅鄂）家族的 kohén（科亥恩）
 
 ## 读音
 
@@ -7,21 +7,21 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yāřīv* / יָרִיב）的意思是“他申辩”：他替人说话，护着人。
+（*Yāřīv* / יָרִיב）（雅¯哩¯弗）的意思是“他申辩”：他替人说话，护着人。
 
-## 大 kohén 的家里
+## 大 kohén（科亥恩）的家里
 
-Yāřīv 是 [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] 家的后代，从 [[Bavel|Bāvèl]] 回来以后重建祭坛的就是那位 [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]。过了许多年，这一家有四个人娶了外族女人。Yāřīv 是第三个，在 [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř]] 和 [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|Gədalyāh]] 之间（*以斯拉记* 10:18）。
+Yāřīv（雅¯哩¯弗）是 [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（叶舒¯娅鄂）家的后代，从 [[Bavel|Bāvèl]]（巴¯苇勒）回来以后重建祭坛的就是那位 [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（叶舒¯娅鄂）。过了许多年，这一家有四个人娶了外族女人。Yāřīv（雅¯哩¯弗）是第三个，在 [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）和 [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|Gədalyāh]]（葛达勒雅¯°）之间（*以斯拉记* 10:18）。
 
-到 [[Yerushalayim|Yəřūshālayim]] 以前，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 曾经派一个首领出去办事，他叫 [[Yariv-envoye-vers-ʾIddo|Yāřīv]]。我们不知道是不是同一个人。
+到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）以前，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）曾经派一个首领出去办事，他叫 [[Yariv-envoye-vers-ʾIddo|Yāřīv]]（雅¯哩¯弗）。我们不知道是不是同一个人。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yariv-envoye-vers-ʾIddo|Yāřīv，被差到 ʾIddō 那里的人]]
+- [[Yariv-envoye-vers-ʾIddo|Yāřīv（雅¯哩¯弗），被差到 ʾIddō（以德多¯）那里的人]]
 
 ## 我们从哪里知道
 

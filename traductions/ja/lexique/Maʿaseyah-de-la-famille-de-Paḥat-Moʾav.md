@@ -1,4 +1,4 @@
-# Maʿăséyāh、Paḥath Mōʾāvの一族の人
+# Maʿăséyāh（マʿア˘セーヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人
 
 ## 発音
 
@@ -8,31 +8,31 @@
 - *s*：「サ」の最初の音。母音にはさまれても、「ザ」のようには濁りません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Maʿăséyāh* / מַעֲשֵׂיָה)は「**YHWH**のわざ」という意味です。
+(*Maʿăséyāh* / מַעֲשֵׂיָה)（マʿア˘セーヤー）は「**YHWH**のわざ」という意味です。
 
-## 四人のうち、kohénでないただ一人
+## 四人のうち、kohén（コヘーン）でないただ一人
 
-よその国の女性と結婚した男たちの一覧には、Maʿăséyāhが四人います。初めの三人は**kohănīm**、聖所に仕える人々です（*エズラ記* [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|10:18]]、[[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|21]]、[[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|22]]）。四人目がこの人です。それ以外の民の一人で、[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]の一族にいます（*エズラ記* 10:30）。その列の八人の男の四番目でもあります。この時代にはとてもよくある名で、ほかの箇所に彼を見つける手がかりは、何もありません。
+よその国の女性と結婚した男たちの一覧には、Maʿăséyāh（マʿア˘セーヤー）が四人います。初めの三人は**kohănīm**（コハ˘ニーㇺ）、聖所に仕える人々です（*エズラ記* [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|10:18]]、[[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|21]]、[[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|22]]）。四人目がこの人です。それ以外の民の一人で、[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（パʿハㇲ゚・モーアーヴ）の一族にいます（*エズラ記* 10:30）。その列の八人の男の四番目でもあります。この時代にはとてもよくある名で、ほかの箇所に彼を見つける手がかりは、何もありません。
 
 ## 同じ名の人
 
 ほかに13人がこの名を持っています。
 
-- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh、Nəḥèmyāhの時代の民の長]]
-- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh、ʿÈzřāʾの右に立つ人]]
-- [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh、ʾĪthīʾélの息子]]
-- [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh、Bāřūkhの息子]]
-- [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh、ʿĂnanyāhの息子]]
-- [[Maʿaseyah-joueur-de-trompette-à-la-fête|Maʿăséyāh、祝いでラッパを吹く人]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|Maʿăséyāh、Pashḥūřの一族のkohén]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh、Yéshūaʿの一族のkohén]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh、Ḥāřimの一族のkohén]]
-- [[Maʿaseyah-present-à-la-fête-du-mur|Maʿăséyāh、城壁の祝いにいた人]]
-- [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh、Tsəfanyāhの父]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|Maʿăséyāh、Bāvèlに捕囚となったTsidqiyyāhūの父]]
-- [[Maʿaseyah-qui-explique-la-torah|Maʿăséyāh、tōřāhを説き明かす人]]
+- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh（マʿア˘セーヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh（マʿア˘セーヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の右に立つ人]]
+- [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh（マʿア˘セーヤー）、ʾĪthīʾél（イース゚ィーエーㇽ゚）の息子]]
+- [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh（マʿア˘セーヤー）、Bāřūkh（バールーッㇷ）の息子]]
+- [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh（マʿア˘セーヤー）、ʿĂnanyāh（ʿア˘ナンヤー）の息子]]
+- [[Maʿaseyah-joueur-de-trompette-à-la-fête|Maʿăséyāh（マʿア˘セーヤー）、祝いでラッパを吹く人]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|Maʿăséyāh（マʿア˘セーヤー）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh（マʿア˘セーヤー）、Yéshūaʿ（イェーシューァʿ）の一族のkohén（コヘーン）]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh（マʿア˘セーヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
+- [[Maʿaseyah-present-à-la-fête-du-mur|Maʿăséyāh（マʿア˘セーヤー）、城壁の祝いにいた人]]
+- [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh（マʿア˘セーヤー）、Tsəfanyāh（ツェ˘ファンヤー）の父]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|Maʿăséyāh（マʿア˘セーヤー）、Bāvèl（バーヴェㇽ゚）に捕囚となったTsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の父]]
+- [[Maʿaseyah-qui-explique-la-torah|Maʿăséyāh（マʿア˘セーヤー）、tōřāh（トーラー）を説き明かす人]]
 
 ## どうして分かるのか
 

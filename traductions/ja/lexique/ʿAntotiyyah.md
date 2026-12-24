@@ -1,4 +1,4 @@
-# ʿAnthothiyyāh
+# ʿAnthothiyyāh（ʿアンソ゚ス゚ィッヤー）
 
 ## 発音
 
@@ -10,19 +10,19 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿAnthothiyyāh* / עַנְתֹתִיָּה)。この名の正確な意味は分かっていません。町の名[[ʿAnatot|ʿĂnāthōth]]に似ています。
+(*ʿAnthothiyyāh* / עַנְתֹתִיָּה)（ʿアンソ゚ス゚ィッヤー）。この名の正確な意味は分かっていません。町の名[[ʿAnatot|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）に似ています。
 
-## Binyāminの町の名か
+## Binyāmin（ビンヤーミン）の町の名か
 
-[[ʿAnatot|ʿĂnāthōth]]は[[Yerushalayim|Yəřūshālayim]]のすぐ近く、[[Binyamin|Binyāmin]]の地にあります。神の言葉を運ぶために遣わされる**nāvīʾ**、[[Yirmeyahu|Yiřməyāhū]]は、ここから出ます（*エレミヤ書* 1:1）。ʿAnthothiyyāhも同じ部族の人で、[[Shashaq|Shāshāq]]の九番目の息子です（*歴代誌上* 8:24）。彼の名は、町の名をとどめているのかもしれません。家族がそこに住んでいたとは、本文は言いません。[[Yerushalayim|Yəřūshālayim]]に住んでいたとしています。
+[[ʿAnatot|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）は[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）のすぐ近く、[[Binyamin|Binyāmin]]（ビンヤーミン）の地にあります。神の言葉を運ぶために遣わされる**nāvīʾ**（ナーヴィーʾ）、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）は、ここから出ます（*エレミヤ書* 1:1）。ʿAnthothiyyāh（ʿアンソ゚ス゚ィッヤー）も同じ部族の人で、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の九番目の息子です（*歴代誌上* 8:24）。彼の名は、町の名をとどめているのかもしれません。家族がそこに住んでいたとは、本文は言いません。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいたとしています。
 
 ## あわせて読む
 
-家：父[[Shashaq|Shāshāq]]。
+家：父[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）。
 
-兄弟：[[Yishpan|Yishpān]]、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]、[[Zikhri-fils-de-Shashaq|Zikhřī]]、[[Ḥanan-fils-de-Shashaq|Ḥānān]]、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]、[[ʿElam-fils-de-Shashaq|ʿÉlām]]、[[Yifdeyah|Yifdəyāh]]、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]。
+兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Yifdeyah|Yifdəyāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。
 
 ## どうして分かるのか
 

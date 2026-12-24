@@ -1,4 +1,4 @@
-# Harimathaia
+# Harimathaia（哈喱玛撒怡娅）
 
 ## 读音
 
@@ -8,23 +8,23 @@
 - *r*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 
-## 那个 **Shém**
+## 那个 **Shém**（谢姆）
 
-（*Harimathaia* / Ἁριμαθαία）。这大概是一个用希腊文写出来的希伯来名字，*hā-Řāmāthayim*（הָרָמָתַיִם），“两处高地”。
+（*Harimathaia* / Ἁριμαθαία）（哈喱玛撒怡娅）。这大概是一个用希腊文写出来的希伯来名字，*hā-Řāmāthayim*（הָרָמָתַיִם），“两处高地”。
 
 ## 只因一个人而出名的城
 
-在四部福音书里，Harimathaia 没有发生过什么事。我们知道这座城，只因为一个人，[[Yosef-de-Harimataia|Yōséf]]。*路加福音*说，它是“[[Yehudah|Yəhūdīm]] *的一座城*”（*路加福音* 23:51）。
+在四部福音书里，Harimathaia（哈喱玛撒怡娅）没有发生过什么事。我们知道这座城，只因为一个人，[[Yosef-de-Harimataia|Yōséf]]（约¯塞夫）。*路加福音*说，它是“[[Yehudah|Yəhūdīm]]（耶胡¯迪¯姆）*的一座城*”（*路加福音* 23:51）。
 
-[[Yosef-de-Harimataia|Yōséf]] 很有钱，在 [[Yerushalayim|Yəřūshālayim]] 的议会里有席位。他去向 [[Pilatos|Pilatos]] 要 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 的遗体，把他安放在一座从岩石里凿出来的坟墓里。四部福音书都讲了这件事。==四部都说了他是从哪里来的。==
+[[Yosef-de-Harimataia|Yōséf]]（约¯塞夫）很有钱，在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的议会里有席位。他去向 [[Pilatos|Pilatos]]（皮拉托斯）要 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的遗体，把他安放在一座从岩石里凿出来的坟墓里。四部福音书都讲了这件事。==四部都说了他是从哪里来的。==
 
 ## 它在哪里
 
-希伯来文里，叫“两处高地”的，是 [[Shemuʾel|Shəmūʾél]] 一家住的城，在 [[ʾEfrayim|ʾÈfřayim]] 山地（*撒母耳记上* 1:1）。它也是一座 [[Ramah|Řāmāh]]。公元四世纪，优西比乌说它和 Harimathaia 是同一座城，位置在 [[Lod|Lod]] 附近。也有人提出别的地点。没有一个得到证明。
+希伯来文里，叫“两处高地”的，是 [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）一家住的城，在 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）山地（*撒母耳记上* 1:1）。它也是一座 [[Ramah|Řāmāh]]（喇¯玛¯°）。公元四世纪，优西比乌说它和 Harimathaia（哈喱玛撒怡娅）是同一座城，位置在 [[Lod|Lod]]（罗德）附近。也有人提出别的地点。没有一个得到证明。
 
 ## 另见
 
-从那里来的人：[[Yosef-de-Harimataia|Yōséf]]。[[Shemuʾel|Shəmūʾél]] 的城：[[Ramah|Řāmāh]]。
+从那里来的人：[[Yosef-de-Harimataia|Yōséf]]（约¯塞夫）。[[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）的城：[[Ramah|Řāmāh]]（喇¯玛¯°）。
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Bilhān、Yədīʿăʾélの息子
+# Bilhān（ビㇽ゚ハーン）、Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bilhān* / בִּלְהָן)。この名の意味は分かっていません。
+(*Bilhān* / בִּלְהָן)（ビㇽ゚ハーン）。この名の意味は分かっていません。
 
 ## 息子は一人、孫は七人
 
-Bilhānは、[[Binyamin|Binyāmin]]の部族で、[[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]]の息子としてただ一人名を挙げられる人です。彼自身には七人の息子がいます（*歴代誌上* 7:10）。つまり、一族はみな彼を通ってつながっています。戦いに出られる男が17,200人です（*歴代誌上* 7:11）。
+Bilhān（ビㇽ゚ハーン）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族で、[[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）の息子としてただ一人名を挙げられる人です。彼自身には七人の息子がいます（*歴代誌上* 7:10）。つまり、一族はみな彼を通ってつながっています。戦いに出られる男が17,200人です（*歴代誌上* 7:11）。
 
-[[Bilhan-fils-de-ʾEtser|もう一人のBilhān]]は、[[Seʿir|Séʿīř]]の山地にいる[[ʾEtser|ʾÉtsèř]]の息子です（*創世記* 36:27）。
+[[Bilhan-fils-de-ʾEtser|もう一人のBilhān（ビㇽ゚ハーン）]]は、[[Seʿir|Séʿīř]]（セーʿイーㇽ）の山地にいる[[ʾEtser|ʾÉtsèř]]（エーツェㇽ）の息子です（*創世記* 36:27）。
 
 ## あわせて読む
 
-家：父[[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]]。
+家：父[[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）。
 
-子ども：[[Yeʿush-fils-de-Bilhan|Yəʿūsh]]、[[Binyamin-fils-de-Bilhan|Binyāmin]]、[[ʾEhud-fils-de-Bilhan|ʾÉhūd]]、[[Kenaʿanah-fils-de-Bilhan|Kənaʿănāh]]、[[Zetan|Zéthān]]、[[Tarshish-fils-de-Bilhan|Tařshīsh]]、[[ʾAḥishaḥar|ʾĂḥīshāḥař]]。
+子ども：[[Yeʿush-fils-de-Bilhan|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Binyamin-fils-de-Bilhan|Binyāmin]]（ビンヤーミン）、[[ʾEhud-fils-de-Bilhan|ʾÉhūd]]（エーフーㇳ゙）、[[Kenaʿanah-fils-de-Bilhan|Kənaʿănāh]]（ケ˘ナʿア˘ナー）、[[Zetan|Zéthān]]（ゼーサ゚ーン）、[[Tarshish-fils-de-Bilhan|Tařshīsh]]（タㇽシーㇱ）、[[ʾAḥishaḥar|ʾĂḥīshāḥař]]（ア˘ʿヒーシャーʿハㇽ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Bilhan-fils-de-ʾEtser|Bilhān、ʾÉtsèřの息子]]
+- [[Bilhan-fils-de-ʾEtser|Bilhān（ビㇽ゚ハーン）、ʾÉtsèř（エーツェㇽ）の息子]]
 
 ## どうして分かるのか
 

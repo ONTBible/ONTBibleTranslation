@@ -1,4 +1,4 @@
-# Giddél，圣殿仆役的祖先
+# Giddél（吉德代勒），圣殿仆役的祖先
 
 ## 读音
 
@@ -7,19 +7,19 @@
 - *g*：像英语 go 的 g，声带振动，比拼音的 g 更浊。
 - *dd*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Giddél* / גִּדֵּל）的意思是“很大”。
+（*Giddél* / גִּדֵּל）（吉德代勒）的意思是“很大”。
 
-## 同一份名单里有两个 Giddél 家族
+## 同一份名单里有两个 Giddél（吉德代勒）家族
 
-从 [[Bavel|Bāvèl]] 回来的时候，清点了 [[Netinim|nəthīnīm]]，就是“献给”圣殿的仆役。其中一个家族是 Giddél 的后代。在 *以斯拉记* 里，它排在一行的开头，在 [[Gaḥar|Gaḥař]] 家族前面（*以斯拉记* 2:47）。在 *尼希米记* 里，它在中间（*尼希米记* 7:49）。再过九节，*以斯拉记* 又提到第二个 [[Giddel-ancêtre-de-serviteurs-de-Shelomoh|Giddél]] 家族。那一家是 [[Shelomoh|Shəlomoh]] 的仆人的后代（*以斯拉记* 2:56）。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的时候，清点了 [[Netinim|nəthīnīm]]（讷锡¯尼¯姆），就是“献给”圣殿的仆役。其中一个家族是 Giddél（吉德代勒）的后代。在 *以斯拉记* 里，它排在一行的开头，在 [[Gaḥar|Gaḥař]]（加海尔）家族前面（*以斯拉记* 2:47）。在 *尼希米记* 里，它在中间（*尼希米记* 7:49）。再过九节，*以斯拉记* 又提到第二个 [[Giddel-ancêtre-de-serviteurs-de-Shelomoh|Giddél]]（吉德代勒）家族。那一家是 [[Shelomoh|Shəlomoh]]（舍罗摩°）的仆人的后代（*以斯拉记* 2:56）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Giddel-ancêtre-de-serviteurs-de-Shelomoh|Giddél，Shəlomoh 仆役的祖先]]
+- [[Giddel-ancêtre-de-serviteurs-de-Shelomoh|Giddél（吉德代勒），Shəlomoh（舍罗摩°）仆役的祖先]]
 
 ## 我们从哪里知道
 

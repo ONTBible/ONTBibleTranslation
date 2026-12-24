@@ -1,4 +1,4 @@
-# Yōzāvād、Pashḥūřの一族のkohén
+# Yōzāvād（ヨーザーヴァーㇳ゙）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）
 
 ## 発音
 
@@ -7,30 +7,30 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *d*：語の終わりでも聞こえます。「ド」のように母音をつけず、*d*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yōzāvād* / יוֹזָבָד)は「**YHWH**は与えた」という意味です。この名は動詞*zāvad*（贈り物をする）から来ています。
+(*Yōzāvād* / יוֹזָבָד)（ヨーザーヴァーㇳ゙）は「**YHWH**は与えた」という意味です。この名は動詞*zāvad*（贈り物をする）から来ています。
 
-## 二つの節、二人のYōzāvād
+## 二つの節、二人のYōzāvād（ヨーザーヴァーㇳ゙）
 
-Yōzāvādは、[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]の家の**kohén**です。よその国の女性との結婚を調べた記録に、彼の名があります。六人の五番目、[[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél]]の次です（*エズラ記* 10:22）。
+Yōzāvād（ヨーザーヴァーㇳ゙）は、[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）の家の**kohén**（コヘーン）です。よその国の女性との結婚を調べた記録に、彼の名があります。六人の五番目、[[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）の次です（*エズラ記* 10:22）。
 
-次の節から、**kohănīm**を助ける[[Lewi|Léwī]]の人々、[[Lewi|Ləwiyyim]]の一覧が始まります。その初めにいるのは、もう一人の[[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]]です（*エズラ記* 10:23）。本文は二人を、確かに別々の群れに置いています。
+次の節から、**kohănīm**（コハ˘ニーㇺ）を助ける[[Lewi|Léwī]]（レ゚ーウィー）の人々、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の一覧が始まります。その初めにいるのは、もう一人の[[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]]（ヨーザーヴァーㇳ゙）です（*エズラ記* 10:23）。本文は二人を、確かに別々の群れに置いています。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Yozavad-de-Gederah|GədéřāhのYōzāvād]]
-- [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād、よその国の女性をめとったLéwī]]
-- [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād、外の仕事を受け持つ人]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād、Yoʾshiyyāhūの時代のLəwiyyimの長]]
-- [[Yozavad-fils-de-Shimʿat|Yōzāvād、Shimʿāthの息子]]
-- [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād、Yéshūaʿの息子]]
-- [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād、Mənashshèhの一族でこの名の一人目]]
-- [[Yozavad-qui-explique-la-torah|Yōzāvād、tōřāhを説き明かす人]]
-- [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād、Mənashshèhの一族でこの名の二人目]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād、Ḥizqiyyāhūの時代の監督]]
+- [[Yozavad-de-Gederah|Gədéřāh（ゲ˘デーラー）のYōzāvād（ヨーザーヴァーㇳ゙）]]
+- [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād（ヨーザーヴァーㇳ゙）、よその国の女性をめとったLéwī（レ゚ーウィー）]]
+- [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād（ヨーザーヴァーㇳ゙）、外の仕事を受け持つ人]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
+- [[Yozavad-fils-de-Shimʿat|Yōzāvād（ヨーザーヴァーㇳ゙）、Shimʿāth（シㇺʿアーㇲ゚）の息子]]
+- [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād（ヨーザーヴァーㇳ゙）、Yéshūaʿ（イェーシューァʿ）の息子]]
+- [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād（ヨーザーヴァーㇳ゙）、Mənashshèh（メ˘ナッシェ）の一族でこの名の一人目]]
+- [[Yozavad-qui-explique-la-torah|Yōzāvād（ヨーザーヴァーㇳ゙）、tōřāh（トーラー）を説き明かす人]]
+- [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād（ヨーザーヴァーㇳ゙）、Mənashshèh（メ˘ナッシェ）の一族でこの名の二人目]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 

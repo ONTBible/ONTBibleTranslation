@@ -1,4 +1,4 @@
-# Miřyām、Mèřèdの一族の子
+# Miřyām（ミㇽヤーㇺ）、Mèřèd（メレㇳ゙）の一族の子
 
 ## 発音
 
@@ -7,33 +7,33 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Miřyām* / מִרְיָם)。この名の意味は分かっていません。
+(*Miřyām* / מִרְיָם)（ミㇽヤーㇺ）。この名の意味は分かっていません。
 
 ## 娘か、息子か
 
-[[Mosheh|Moshèh]]の[[Miryam-sœur-de-Mosheh|姉妹]]も、[[Miryam-sœur-de-Mosheh|Miřyām]]といいます。海を渡った後、小さな手太鼓を取って、女たちを踊らせる人です（*出エジプト記* 15:20）。
+[[Mosheh|Moshèh]]（モシェ）の[[Miryam-sœur-de-Mosheh|姉妹]]も、[[Miryam-sœur-de-Mosheh|Miřyām]]（ミㇽヤーㇺ）といいます。海を渡った後、小さな手太鼓を取って、女たちを踊らせる人です（*出エジプト記* 15:20）。
 
-もう一人のMiřyāmのことは、わずかな言葉で終わります。「*そして彼女はMiřyām、[[Shammay-fils-de-Mered|Shammay]]、[[Yishbaḥ]]を身ごもった*」（*歴代誌上* 4:17）。母はおそらく[[Bityah|Bithyāh]]、父は[[Mered|Mèřèd]]です。名からすると、娘のように思えます。けれども一覧ははっきり言わず、男の子と見る人もいます。
+もう一人のMiřyām（ミㇽヤーㇺ）のことは、わずかな言葉で終わります。「*そして彼女はMiřyām（ミㇽヤーㇺ）、[[Shammay-fils-de-Mered|Shammay]]（シャㇺマィ）、[[Yishbaḥ]]（イィㇱバʿㇵ）を身ごもった*」（*歴代誌上* 4:17）。母はおそらく[[Bityah|Bithyāh]]（ビㇲ゚ヤー）、父は[[Mered|Mèřèd]]（メレㇳ゙）です。名からすると、娘のように思えます。けれども一覧ははっきり言わず、男の子と見る人もいます。
 
 ## あわせて読む
 
-両親：父[[Mered|Mèřèd]]、母[[Bityah|Bithyāh]]。
+両親：父[[Mered|Mèřèd]]（メレㇳ゙）、母[[Bityah|Bithyāh]]（ビㇲ゚ヤー）。
 
-兄弟：[[Shammay-fils-de-Mered|Shammay]]、[[Yishbaḥ]]、[[Yered-pere-de-Gedor|Yèřèd]]、[[Ḥever-pere-de-Sokho|Ḥèvèř]]、[[Yequtiʾel|Yəqūthīʾél]]。
+兄弟：[[Shammay-fils-de-Mered|Shammay]]（シャㇺマィ）、[[Yishbaḥ]]（イィㇱバʿㇵ）、[[Yered-pere-de-Gedor|Yèřèd]]（イェレㇳ゙）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yequtiʾel|Yəqūthīʾél]]（イェ˘ʿクース゚ィーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Miryam-de-Beit-Anyah|Béth-ʿAnyāhのMiřyām]]
-- [[Miryam-de-Migdal|MigdālのMiřyām]]
-- [[Miryam-de-Rome|RōmēのMiřyām]]
-- [[Miryam-mere-de-Markos|Miřyām、Markosの母]]
-- [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām、YaʿăqovとYōséの母]]
-- [[Miryam-mère-de-Yeshuaʿ|Miřyām、Yéshūaʿの母]]
-- [[Miryam-sœur-de-Mosheh|Miřyām、Moshèhの姉妹]]
+- [[Miryam-de-Beit-Anyah|Béth-ʿAnyāh（ベーㇲ゚＝ʿアンヤー）のMiřyām（ミㇽヤーㇺ）]]
+- [[Miryam-de-Migdal|Migdāl（ミㇰ゙ダーㇽ゚）のMiřyām（ミㇽヤーㇺ）]]
+- [[Miryam-de-Rome|Rōmē（ローメー′）のMiřyām（ミㇽヤーㇺ）]]
+- [[Miryam-mere-de-Markos|Miřyām（ミㇽヤーㇺ）、Markos（マㇽコㇲ′）の母]]
+- [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām（ミㇽヤーㇺ）、Yaʿăqov（ヤʿア˘ʿコヴ）とYōsé（ヨーセー゠）の母]]
+- [[Miryam-mère-de-Yeshuaʿ|Miřyām（ミㇽヤーㇺ）、Yéshūaʿ（イェーシューァʿ）の母]]
+- [[Miryam-sœur-de-Mosheh|Miřyām（ミㇽヤーㇺ）、Moshèh（モシェ）の姉妹]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Būz，Nāḥōř 的儿子
+# Būz（布¯兹），Nāḥōř（纳¯豁¯尔）的儿子
 
 ## 读音
 
@@ -6,27 +6,27 @@
 
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Būz* / בּוּז）。我们不知道这个名字是什么意思。
+（*Būz* / בּוּז）（布¯兹）。我们不知道这个名字是什么意思。
 
 ## 长子的弟弟
 
-Būz 是 [[Naḥor-fils-de-Teraḥ|Nāḥōř]] 和 [[Milkah|Milkāh]] 的第二个儿子。这一节是借着哥哥来介绍他的：“*他的长子 [[ʿUts-fils-de-Naḥor|ʿŪts]]，和 [[ʿUts-fils-de-Naḥor|ʿŪts]] 的弟弟 Būz*”（*创世记* 22:21）。
+Būz（布¯兹）是 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔）和 [[Milkah|Milkāh]]（米勒卡¯°）的第二个儿子。这一节是借着哥哥来介绍他的：“*他的长子 [[ʿUts-fils-de-Naḥor|ʿŪts]]（伍¯茨），和 [[ʿUts-fils-de-Naḥor|ʿŪts]]（伍¯茨）的弟弟 Būz*（布¯兹）”（*创世记* 22:21）。
 
-这个名字又出现在 *约伯记* 里。对 [[ʾIyyov|ʾIyyōv]] 发怒的那个年轻人叫 [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]]，是 [[Barakhʾel|Bařakhʾél]] 的儿子，“*Būzī*”，就是 Būz 人（*约伯记* 32:2）。他是这个 Būz 的后代吗？文本没有说明。
+这个名字又出现在 *约伯记* 里。对 [[ʾIyyov|ʾIyyōv]]（以伊约¯弗）发怒的那个年轻人叫 [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]]（艾˘利¯胡¯′），是 [[Barakhʾel|Bařakhʾél]]（巴喇赫埃勒）的儿子，“*Būzī*（布¯济¯）”，就是 Būz（布¯兹）人（*约伯记* 32:2）。他是这个 Būz（布¯兹）的后代吗？文本没有说明。
 
 ## 另见
 
-父母：父亲 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]，母亲 [[Milkah|Milkāh]]。
+父母：父亲 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔），母亲 [[Milkah|Milkāh]]（米勒卡¯°）。
 
-兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]、[[Kesed|Kèsèd]]、[[Ḥazo|Ḥăzō]]、[[Pildash|Pildāsh]]、[[Yidlaf|Yidlāf]]、[[Betuʾel|Bəthūʾél]]、[[Tevaḥ|Tèvaḥ]]、[[Gaḥam]]、[[Taḥash-fils-de-Naḥor|Taḥash]] 和 [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]。
+兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（伍¯茨）、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]（客穆¯埃勒）、[[Kesed|Kèsèd]]（开赛德）、[[Ḥazo|Ḥăzō]]（海˘佐¯）、[[Pildash|Pildāsh]]（皮勒达¯什）、[[Yidlaf|Yidlāf]]（易德拉¯夫）、[[Betuʾel|Bəthūʾél]]（伯素¯埃勒）、[[Tevaḥ|Tèvaḥ]]（帖瓦合）、[[Gaḥam]]（加海姆）、[[Taḥash-fils-de-Naḥor|Taḥash]]（塔海什）和 [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（玛亚˘桦¯°）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Buz-de-la-tribu-de-Gad|Gād 支派的 Būz]]
+- [[Buz-de-la-tribu-de-Gad|Gād（加¯德）支派的 Būz（布¯兹）]]
 
 ## 我们从哪里知道
 

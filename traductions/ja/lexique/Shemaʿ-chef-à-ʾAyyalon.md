@@ -1,4 +1,4 @@
-# Shèmaʿ、ʾAyyālōnの長
+# Shèmaʿ（シェマʿァ）、ʾAyyālōn（アッヤーロ゚ーン）の長
 
 ## 発音
 
@@ -7,29 +7,29 @@
 - *sh*：「シャ」の最初の音です。
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shèmaʿ* / שֶׁמַע)。ヘブライ語の一つの語で、耳に聞こえてくること、知らせ、うわさを言います。聞く、という*shāmaʿ*から来ています。
+(*Shèmaʿ* / שֶׁמַע)（シェマʿァ）。ヘブライ語の一つの語で、耳に聞こえてくること、知らせ、うわさを言います。聞く、という*shāmaʿ*から来ています。
 
 ## 月が止まった谷
 
-[[ʾAyyalon|ʾAyyālōn]]は、谷を見下ろす町です。[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]はそこで、月に、動かずにいるよう求めました（*ヨシュア記* 10:12）。Shèmaʿは、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]とともに、この町の長の一人です。二人は一緒に、[[Pelishtim|Pəlishtīm]]の町[[Gat|Gath]]の人々を追い払います（*歴代誌上* 8:13）。
+[[ʾAyyalon|ʾAyyālōn]]（アッヤーロ゚ーン）は、谷を見下ろす町です。[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（イェ˘ホーシュァʿ）はそこで、月に、動かずにいるよう求めました（*ヨシュア記* 10:12）。Shèmaʿ（シェマʿァ）は、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）とともに、この町の長の一人です。二人は一緒に、[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）の町[[Gat|Gath]]（ガㇲ゚）の人々を追い払います（*歴代誌上* 8:13）。
 
-[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]の息子たちの名は、すぐ後に挙がります。Shèmaʿの息子たちの名は、挙がりません。けれども先のほうで、一覧は[[Shimʿi-pere-de-Yaqim|Shimʿī]]という人に九人の息子を挙げています（*歴代誌上* 8:19-21）。名がとても近いので、同じ人かもしれません。
+[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）の息子たちの名は、すぐ後に挙がります。Shèmaʿ（シェマʿァ）の息子たちの名は、挙がりません。けれども先のほうで、一覧は[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）という人に九人の息子を挙げています（*歴代誌上* 8:19-21）。名がとても近いので、同じ人かもしれません。
 
 ## あわせて読む
 
-家：父[[ʾElpaʿal|ʾÈlpaʿal]]。
+家：父[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]、[[Mishʿam|Mishʿām]]、[[Shamed|Shāmèd]]、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]、[[Ḥizqi|Ḥizqī]]、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]、[[Yishmeray|Yishməřay]]、[[Yizliʾah|Yizlīʾāh]]、[[Yovav-fils-d-ʾElpaʿal|Yōvāv]]。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（ʿエーヴェㇽ）、[[Mishʿam|Mishʿām]]（ミㇱʿアーㇺ）、[[Shamed|Shāmèd]]（シャーメㇳ゙）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥizqi|Ḥizqī]]（ʿヒㇲ゙ʿキー）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yishmeray|Yishməřay]]（イィㇱメ˘ラィ）、[[Yizliʾah|Yizlīʾāh]]（イィㇲ゙リ゚ーアー）、[[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（ヨーヴァーヴ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Shemaʿ-debout-à-droite-de-ʿEzraʾ|Shèmaʿ、ʿÈzřāʾの右に立つ人]]
-- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ、Yōʾélの息子]]
-- [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ、Ḥèvřōnの息子]]
+- [[Shemaʿ-debout-à-droite-de-ʿEzraʾ|Shèmaʿ（シェマʿァ）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の右に立つ人]]
+- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ（シェマʿァ）、Yōʾél（ヨーエーㇽ゚）の息子]]
+- [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ（シェマʿァ）、Ḥèvřōn（ʿヘヴローン）の息子]]
 
 ## どうして分かるのか
 

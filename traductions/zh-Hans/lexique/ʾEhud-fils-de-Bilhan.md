@@ -1,4 +1,4 @@
-# ʾÉhūd，Bilhān 的儿子
+# ʾÉhūd（埃胡¯德），Bilhān（比勒哈¯恩）的儿子
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *d*：要发出来，在词尾也一样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾÉhūd* / אֵהוּד）。这个名字的意思不能确定。
+（*ʾÉhūd* / אֵהוּד）（埃胡¯德）。这个名字的意思不能确定。
 
-## Binyāmin 的另一个 ʾÉhūd
+## Binyāmin（比恩雅¯米恩）的另一个 ʾÉhūd（埃胡¯德）
 
-[[Bilhan-fils-de-Yediʿaʾel|Bilhān]] 有七个儿子，ʾÉhūd 是第三个（*历代志上* 7:10）。
+[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（比勒哈¯恩）有七个儿子，ʾÉhūd（埃胡¯德）是第三个（*历代志上* 7:10）。
 
-同一个支派里，有[[ʾEhud-fils-de-Geraʾ|另一个 ʾÉhūd]] 一直很有名。他是 [[Geraʾ-fils-de-Binyamin|Géřāʾ]] 的儿子，不用右手。他把一把剑藏在衣服底下，贴着右腿，从 [[Moʾav|Mōʾāv]] 的 **mèlèkh** 手里解救出了自己的百姓（*士师记* 3:15-16）。至于这里的这一个，没有讲过这样的事。
+同一个支派里，有[[ʾEhud-fils-de-Geraʾ|另一个 ʾÉhūd（埃胡¯德）]] 一直很有名。他是 [[Geraʾ-fils-de-Binyamin|Géřāʾ]]（盖喇¯′）的儿子，不用右手。他把一把剑藏在衣服底下，贴着右腿，从 [[Moʾav|Mōʾāv]]（摩¯阿¯弗）的 **mèlèkh**（麦列赫）手里解救出了自己的百姓（*士师记* 3:15-16）。至于这里的这一个，没有讲过这样的事。
 
 ## 另见
 
-家人：父亲 [[Bilhan-fils-de-Yediʿaʾel|Bilhān]]。
+家人：父亲 [[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（比勒哈¯恩）。
 
-兄弟：[[Yeʿush-fils-de-Bilhan|Yəʿūsh]]、[[Binyamin-fils-de-Bilhan|Binyāmin]]、[[Kenaʿanah-fils-de-Bilhan|Kənaʿănāh]]、[[Zetan|Zéthān]]、[[Tarshish-fils-de-Bilhan|Tařshīsh]] 和 [[ʾAḥishaḥar|ʾĂḥīshāḥař]]。
+兄弟：[[Yeʿush-fils-de-Bilhan|Yəʿūsh]]（耶伍¯什）、[[Binyamin-fils-de-Bilhan|Binyāmin]]（比恩雅¯米恩）、[[Kenaʿanah-fils-de-Bilhan|Kənaʿănāh]]（柯纳亚˘纳¯°）、[[Zetan|Zéthān]]（载撒¯恩）、[[Tarshish-fils-de-Bilhan|Tařshīsh]]（塔尔席¯什）和 [[ʾAḥishaḥar|ʾĂḥīshāḥař]]（阿˘希¯沙¯海尔）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʾEhud-fils-de-Geraʾ|ʾÉhūd，Géřāʾ 的儿子]]
+- [[ʾEhud-fils-de-Geraʾ|ʾÉhūd（埃胡¯德），Géřāʾ（盖喇¯′）的儿子]]
 
 ## 我们从哪里知道
 

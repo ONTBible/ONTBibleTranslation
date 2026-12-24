@@ -1,4 +1,4 @@
-# Mattanyāhū，ʾĀsāf 的后代
+# Mattanyāhū（玛特塔恩雅¯胡¯），ʾĀsāf（阿¯萨¯夫）的后代
 
 ## 读音
 
@@ -9,19 +9,19 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *tt*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mattanyāhū* / מַתַּנְיָהוּ）的意思是“Yāhū 的礼物”。Yāhū 是 **YHWH** 的简短形式。
+（*Mattanyāhū* / מַתַּנְיָהוּ）（玛特塔恩雅¯胡¯）的意思是“Yāhū 的礼物”。Yāhū 是 **YHWH** 的简短形式。
 
 ## 来清扫的歌手
 
-从 [[Dawid|Dāwid]] 的时代起，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] 家族就在圣殿里歌唱。但是在 [[ʾAḥaz|ʾĀḥāz]] 的时候，门关上了，再也没有人供职。[[Ḥizqiyyahu|Ḥizqiyyāhū]] 重新打开殿门时，Mattanyāhū 和 [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū]] 代表这个家族前来（*历代志下* 29:13）。先要搬空，要打扫。然后音乐重新响起来，有铙钹、竖琴和里拉琴（*历代志下* 29:25）。
+从 [[Dawid|Dāwid]]（达¯威德）的时代起，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）家族就在圣殿里歌唱。但是在 [[ʾAḥaz|ʾĀḥāz]]（阿¯海¯兹）的时候，门关上了，再也没有人供职。[[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）重新打开殿门时，Mattanyāhū（玛特塔恩雅¯胡¯）和 [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū]]（泽桦尔雅¯胡¯）代表这个家族前来（*历代志下* 29:13）。先要搬空，要打扫。然后音乐重新响起来，有铙钹、竖琴和里拉琴（*历代志下* 29:25）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Mattanyahu-fils-de-Heman|Mattanyāhū，Hémān 的儿子]]
+- [[Mattanyahu-fils-de-Heman|Mattanyāhū（玛特塔恩雅¯胡¯），Hémān（亥玛¯恩）的儿子]]
 
 ## 我们从哪里知道
 

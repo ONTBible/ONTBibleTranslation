@@ -1,4 +1,4 @@
-# Yōséf、Iōnanの息子
+# Yōséf（ヨーセーㇷ）、Iōnan（イオーナン′）の息子
 
 ## 発音
 
@@ -6,35 +6,35 @@
 
 - *s*：「サ」の最初の音。母音にはさまれても、「ザ」のようには濁りません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ)。ギリシア語がほとんど変えずに書いているヘブライ語の名。「彼は加える」。
+(*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ)（ヨーセーㇷ）。ギリシア語がほとんど変えずに書いているヘブライ語の名。「彼は加える」。
 
-## 血筋の最初のYōséf
+## 血筋の最初のYōséf（ヨーセーㇷ）
 
-この一覧には、Yōséfという名の人が三人います。この人がいちばん古く、[[Dawid|Dāwid]]の七代後に来ます（*ルカ福音書* 3:30）。最後の人は[[Yosef-epoux-de-Miryam|Miřyāmの夫]]です。
+この一覧には、Yōséf（ヨーセーㇷ）という名の人が三人います。この人がいちばん古く、[[Dawid|Dāwid]]（ダーウィㇳ゙）の七代後に来ます（*ルカ福音書* 3:30）。最後の人は[[Yosef-epoux-de-Miryam|Miřyām（ミㇽヤーㇺ）の夫]]です。
 
-彼は[[Ionan|Iōnan]]の息子で、自分の息子を[[Yehudah-fils-de-Yosef|Yəhūdāh]]と名づけます。*創世記*では、Yōséfと[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]は兄弟です。一人が、もう一人を売ろうと言い出したのでした（*創世記* 37:26-27）。
+彼は[[Ionan|Iōnan]]（イオーナン′）の息子で、自分の息子を[[Yehudah-fils-de-Yosef|Yəhūdāh]]（イェ˘フーダー）と名づけます。*創世記*では、Yōséf（ヨーセーㇷ）と[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）は兄弟です。一人が、もう一人を売ろうと言い出したのでした（*創世記* 37:26-27）。
 
 ## あわせて読む
 
-家：父[[Ionan|Iōnan]]。
+家：父[[Ionan|Iōnan]]（イオーナン′）。
 
-息子：[[Yehudah-fils-de-Yosef|Yəhūdāh]]。
+息子：[[Yehudah-fils-de-Yosef|Yəhūdāh]]（イェ˘フーダー）。
 
 ## 同じ名の人
 
 ほかに9人がこの名を持っています。
 
-- [[Yosef-de-Harimataia|HarimathaiaのYōséf]]
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf、Shəvanyāhの一族の人]]
-- [[Yosef-de-la-seconde-famille-de-Bani|Yōséf、Bānīの第二の一族の人]]
-- [[Yosef-appele-Barsabbas|Yōséf、Barsabbasと呼ばれる人]]
-- [[Yosef-fils-d-ʾAsaf|Yōséf、ʾĀsāfの息子]]
-- [[Yosef-fils-de-Mattityah|Yōséf、Mattithyāhの息子]]
-- [[Yosef-fils-de-Yaʿaqov|Yōséf、Yaʿăqovの息子]]
-- [[Yosef-pere-de-Yigʾal|Yōséf、Yigʾālの父]]
-- [[Yosef-epoux-de-Miryam|Yōséf、Miřyāmの夫]]
+- [[Yosef-de-Harimataia|Harimathaia（ハリマサ゚イア′）のYōséf（ヨーセーㇷ）]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf（ヨーセーㇷ）、Shəvanyāh（シェ˘ヴァンヤー）の一族の人]]
+- [[Yosef-de-la-seconde-famille-de-Bani|Yōséf（ヨーセーㇷ）、Bānī（バーニー）の第二の一族の人]]
+- [[Yosef-appele-Barsabbas|Yōséf（ヨーセーㇷ）、Barsabbas（バㇽサッバㇲ′）と呼ばれる人]]
+- [[Yosef-fils-d-ʾAsaf|Yōséf（ヨーセーㇷ）、ʾĀsāf（アーサーㇷ）の息子]]
+- [[Yosef-fils-de-Mattityah|Yōséf（ヨーセーㇷ）、Mattithyāh（マッティㇲ゚ヤー）の息子]]
+- [[Yosef-fils-de-Yaʿaqov|Yōséf（ヨーセーㇷ）、Yaʿăqov（ヤʿア˘ʿコヴ）の息子]]
+- [[Yosef-pere-de-Yigʾal|Yōséf（ヨーセーㇷ）、Yigʾāl（イィㇰ゙アーㇽ゚）の父]]
+- [[Yosef-epoux-de-Miryam|Yōséf（ヨーセーㇷ）、Miřyām（ミㇽヤーㇺ）の夫]]
 
 ## どうして分かるのか
 

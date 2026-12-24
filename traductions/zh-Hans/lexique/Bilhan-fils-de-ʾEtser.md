@@ -1,4 +1,4 @@
-# Bilhān，ʾÉtsèř 的儿子
+# Bilhān（比勒哈¯恩），ʾÉtsèř（埃蔡尔）的儿子
 
 ## 读音
 
@@ -7,27 +7,27 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Bilhān* / בִּלְהָן）。我们不知道这个名字是什么意思。
+（*Bilhān* / בִּלְהָן）（比勒哈¯恩）。我们不知道这个名字是什么意思。
 
-## ʾÉtsèř 的第一个儿子
+## ʾÉtsèř（埃蔡尔）的第一个儿子
 
-[[ʾEtser|ʾÉtsèř]] 有三个儿子，名单由 Bilhān 开头（*创世记* 36:27）。他们一家属于 [[Ḥorim|Ḥořī]] 族。*历代志上* 1:42 也把他排在第一。
+[[ʾEtser|ʾÉtsèř]]（埃蔡尔）有三个儿子，名单由 Bilhān（比勒哈¯恩）开头（*创世记* 36:27）。他们一家属于 [[Ḥorim|Ḥořī]]（豁哩¯）族。*历代志上* 1:42 也把他排在第一。
 
-他的名字很像 [[Bilhah|Bilhāh]]，就是 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] 家里 [[Raḥel|Řāḥél]] 的那个女仆。后来在 [[Yisraʾel|Yisřāʾél]]，[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] 的一个孙子也叫 [[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（*历代志上* 7:10）。这几个人之间，没有什么关联。
+他的名字很像 [[Bilhah|Bilhāh]]（比勒哈¯°），就是 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）家里 [[Raḥel|Řāḥél]]（喇¯黑勒）的那个女仆。后来在 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒），[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）的一个孙子也叫 [[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（比勒哈¯恩；*历代志上* 7:10）。这几个人之间，没有什么关联。
 
 ## 另见
 
-家人：父亲 [[ʾEtser|ʾÉtsèř]]。
+家人：父亲 [[ʾEtser|ʾÉtsèř]]（埃蔡尔）。
 
-兄弟：[[Zaʿawan|Zaʿăwān]] 和 [[Yaʿaqan|Yaʿăqān]]。
+兄弟：[[Zaʿawan|Zaʿăwān]]（扎亚˘娃¯恩）和 [[Yaʿaqan|Yaʿăqān]]（雅亚˘喀¯恩）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Bilhan-fils-de-Yediʿaʾel|Bilhān，Yədīʿăʾél 的儿子]]
+- [[Bilhan-fils-de-Yediʿaʾel|Bilhān（比勒哈¯恩），Yədīʿăʾél（耶迪¯亚˘埃勒）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Shèlèmyāh、Yəhūkhalの父
+# Shèlèmyāh（シェレ゚ㇺヤー）、Yəhūkhal（イェ˘フーッハㇽ゚）の父
 
 ## 発音
 
@@ -8,28 +8,28 @@
 - *m*：はっきり聞こえます。「エ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה)は、**YHWH**の短い形*Yāh*と、おそらく*shèlèm*、**YHWH**にささげる感謝の食事を結びつけた名です。正確な意味は確かではありません。
+(*Shèlèmyāh* / שֶׁלֶמְיָה)（シェレ゚ㇺヤー）は、**YHWH**の短い形*Yāh*と、おそらく*shèlèm*、**YHWH**にささげる感謝の食事を結びつけた名です。正確な意味は確かではありません。
 
-## Yiřməyāhūのもとへ行く息子
+## Yiřməyāhū（イィㇽメ˘ヤーフー）のもとへ行く息子
 
-Shèlèmyāhには、**mèlèkh**の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]に仕える息子がいます。[[Yehukhal|Yəhūkhal]]です。この息子は、はじめは、町のために祈ってくれるよう[[Yirmeyahu|Yiřməyāhū]]に頼みに送られます（*エレミヤ書* 37:3）。その後、[[Yirmeyahu|Yiřməyāhū]]を死なせようとする人々の中に、もう一度出てきます（*エレミヤ書* 38:1）。
+Shèlèmyāh（シェレ゚ㇺヤー）には、**mèlèkh**（メレ゚ッㇸ）の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）に仕える息子がいます。[[Yehukhal|Yəhūkhal]]（イェ˘フーッハㇽ゚）です。この息子は、はじめは、町のために祈ってくれるよう[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）に頼みに送られます（*エレミヤ書* 37:3）。その後、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）を死なせようとする人々の中に、もう一度出てきます（*エレミヤ書* 38:1）。
 
-37章で[[Yirmeyahu|Yiřməyāhū]]を捕らえる役人も、[[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]という人の息子です。そちらの[[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]は[[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]]の息子だと書かれています。同じ人だとは、本文は言っていません。
+37章で[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）を捕らえる役人も、[[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]（シェレ゚ㇺヤー）という人の息子です。そちらの[[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]（シェレ゚ㇺヤー）は[[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]]（ʿハ˘ナンヤー）の息子だと書かれています。同じ人だとは、本文は言っていません。
 
 ## あわせて読む
 
-息子：[[Yehukhal|Yəhūkhal]]。
+息子：[[Yehukhal|Yəhūkhal]]（イェ˘フーッハㇽ゚）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh、Bānīの第二の一族の人]]
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh、Ḥănanyāhの息子]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh、倉の番人であるkohén]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh、Ḥănanyāhの父]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh（シェレ゚ㇺヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh（シェレ゚ㇺヤー）、Ḥănanyāh（ʿハ˘ナンヤー）の息子]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh（シェレ゚ㇺヤー）、倉の番人であるkohén（コヘーン）]]
+- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh（シェレ゚ㇺヤー）、Ḥănanyāh（ʿハ˘ナンヤー）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Nəvō 家族的 Bənāyāh
+# Nəvō（讷沃¯）家族的 Bənāyāh（伯纳¯雅¯°）
 
 ## 读音
 
@@ -7,24 +7,24 @@
 - *be*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Bənāyāh* / בְּנָיָה）的意思是“Yāh 建造了”。Yāh 是 **YHWH** 的简短形式。
+（*Bənāyāh* / בְּנָיָה）（伯纳¯雅¯°）的意思是“Yāh 建造了”。Yāh 是 **YHWH** 的简短形式。
 
 ## 最后一个名字
 
-==娶了外族女人的男人，名单上有一百多个名字，最后停在 Bənāyāh 的名字上==（*以斯拉记* 10:43）。他是 [[Nevo|Nəvō]] 家的第七个，在 [[Yoʾel-de-la-famille-de-Nevo|Yōʾél]] 后面。接下来的一句话，也是整卷*以斯拉记*的结尾：这些人都娶了外族女人，其中有的女人已经生了孩子（*以斯拉记* 10:44）。书就在那里合上了，没有说她们后来怎么样。
+==娶了外族女人的男人，名单上有一百多个名字，最后停在 Bənāyāh（伯纳¯雅¯°）的名字上==（*以斯拉记* 10:43）。他是 [[Nevo|Nəvō]]（讷沃¯）家的第七个，在 [[Yoʾel-de-la-famille-de-Nevo|Yōʾél]]（约¯埃勒）后面。接下来的一句话，也是整卷*以斯拉记*的结尾：这些人都娶了外族女人，其中有的女人已经生了孩子（*以斯拉记* 10:44）。书就在那里合上了，没有说她们后来怎么样。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Benayah-de-Pirʿaton|Piřʿāthōn 的 Bənāyāh]]
-- [[Benayah-de-la-famille-de-Parʿosh|Pařʿosh 家族的 Bənāyāh]]
-- [[Benayah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv 家族的 Bənāyāh]]
-- [[Benayah-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Bənāyāh]]
-- [[Benayah-de-la-tribu-de-Shimʿon|Shimʿōn 支派的 Bənāyāh]]
-- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh，Yəʿīʾél 的儿子]]
+- [[Benayah-de-Pirʿaton|Piřʿāthōn（皮尔亚¯梭¯恩）的 Bənāyāh（伯纳¯雅¯°）]]
+- [[Benayah-de-la-famille-de-Parʿosh|Pařʿosh（帕尔俄什）家族的 Bənāyāh（伯纳¯雅¯°）]]
+- [[Benayah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Bənāyāh（伯纳¯雅¯°）]]
+- [[Benayah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Bənāyāh（伯纳¯雅¯°）]]
+- [[Benayah-de-la-tribu-de-Shimʿon|Shimʿōn（席姆俄¯恩）支派的 Bənāyāh（伯纳¯雅¯°）]]
+- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh（伯纳¯雅¯°），Yəʿīʾél（耶依¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 

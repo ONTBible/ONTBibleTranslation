@@ -1,4 +1,4 @@
-# ʿUzzīʾél、Yishʿīの息子
+# ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Yishʿī（イィㇱʿイー）の息子
 
 ## 発音
 
@@ -9,31 +9,31 @@
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 - *zz*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿUzzīʾél* / עֻזִּיאֵל)。この名は「わたしの力は**ʾÉl**」という意味です。**ʾÉl**は、神を指す名の単数形です。
+(*ʿUzzīʾél* / עֻזִּיאֵל)（ʿウッズィーエーㇽ゚）。この名は「わたしの力は**ʾÉl**（エーㇽ゚）」という意味です。**ʾÉl**（エーㇽ゚）は、神を指す名の単数形です。
 
 ## 四人目の長
 
-ʿUzzīʾélは、[[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]の四人の息子の中で、最後に名が挙がります。彼らは、[[Seʿir|Séʿīř]]へ戦いに出る[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]の五百人の「*先頭に*」立っています（*歴代誌上* 4:42）。
+ʿUzzīʾél（ʿウッズィーエーㇽ゚）は、[[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]（イィㇱʿイー）の四人の息子の中で、最後に名が挙がります。彼らは、[[Seʿir|Séʿīř]]（セーʿイーㇽ）へ戦いに出る[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の五百人の「*先頭に*」立っています（*歴代誌上* 4:42）。
 
 四人の兄弟が指揮をどう分け合ったのか、本文は語っていません。示しているのは、名の順番と、結果だけです。部隊は勝ち、山地に住みつきます。
 
 ## あわせて読む
 
-家：父[[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]。
+家：父[[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]（イィㇱʿイー）。
 
-兄弟：[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]、[[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]]、[[Refayah-fils-de-Yishʿi|Řəfāyāh]]。
+兄弟：[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]（ペ˘ラ゚ㇳヤー）、[[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]]（ネ˘ʿアㇽヤー）、[[Refayah-fils-de-Yishʿi|Řəfāyāh]]（レ˘ファーヤー）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél、Yədūthūnの子孫]]
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél、Bèlaʿの息子]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél、Hémānの息子]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél、Qəhāthの息子]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél、Ḥařhăyāhの息子]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Yədūthūn（イェ˘ドゥース゚ーン）の子孫]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Bèlaʿ（ベラ゚ʿァ）の息子]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Hémān（ヘーマーン）の息子]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Qəhāth（ʿケ˘ハーㇲ゚）の息子]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Ḥařhăyāh（ʿハㇽハ˘ヤー）の息子]]
 
 ## どうして分かるのか
 

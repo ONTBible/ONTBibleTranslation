@@ -1,4 +1,4 @@
-# Zavdī、Zèřaḥの息子
+# Zavdī（ザヴディー）、Zèřaḥ（ゼラʿㇵ）の息子
 
 ## 発音
 
@@ -6,34 +6,34 @@
 
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zavdī* / זַבְדִּי)。この名は「贈り物」という意味の語から来ています。
+(*Zavdī* / זַבְדִּי)（ザヴディー）。この名は「贈り物」という意味の語から来ています。
 
 ## くじの当たった家
 
-[[ʿAi|ʿAy]]で敗れた後、[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]は早く起き、[[Yisraʾel|Yisřāʾél]]を部族ごとに進み出させます。[[Yehudah|Yəhūdāh]]に当たります。それから[[Yehudah|Yəhūdāh]]の中で、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]の氏族に。それからその氏族の中で、Zavdīの家に（*ヨシュア記* 7:17）。
+[[ʿAi|ʿAy]]（ʿアィ）で敗れた後、[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（イェ˘ホーシュァʿ）は早く起き、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）を部族ごとに進み出させます。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）に当たります。それから[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の中で、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（ゼラʿㇵ）の氏族に。それからその氏族の中で、Zavdī（ザヴディー）の家に（*ヨシュア記* 7:17）。
 
-残るは、その家の男たちを一人ずつ進み出させることです。くじは[[ʿAkhan|ʿĀkhān]]に当たります。「[[Yehudah|Yəhūdāh]]*の部族の、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]の息子Zavdīの息子、[[Karmi-fils-de-Zavdi|Kařmī]]の息子*」（*ヨシュア記* 7:18）。**YHWH**のものになるはずの物を盗んだのは、彼です。Zavdīは彼の祖父で、自分が訴えられているのではありません。
+残るは、その家の男たちを一人ずつ進み出させることです。くじは[[ʿAkhan|ʿĀkhān]]（ʿアーッハーン）に当たります。「[[Yehudah|Yəhūdāh]]（イェ˘フーダー）*の部族の、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（ゼラʿㇵ）の息子Zavdī（ザヴディー）の息子、[[Karmi-fils-de-Zavdi|Kařmī]]（カㇽミー）の息子*」（*ヨシュア記* 7:18）。**YHWH**のものになるはずの物を盗んだのは、彼です。Zavdī（ザヴディー）は彼の祖父で、自分が訴えられているのではありません。
 
-## ZavdīかZimřīか
+## Zavdī（ザヴディー）かZimřī（ズィㇺリー）か
 
-*歴代誌上* 2:6は、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]の息子を五人数えます。そこでは一人目の名がZimřīで、Zavdīはいません。ヘブライ語ではこの二つの名は似ていて、同じ人だとよく考えられています。ほかの四人は、たとえば[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]]や[[Heman-fils-de-Zeraḥ|Hémān]]のように、名高い知恵者たちの名を持っています。本文は、この食い違いを説明していません。
+*歴代誌上* 2:6は、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（ゼラʿㇵ）の息子を五人数えます。そこでは一人目の名がZimřī（ズィㇺリー）で、Zavdī（ザヴディー）はいません。ヘブライ語ではこの二つの名は似ていて、同じ人だとよく考えられています。ほかの四人は、たとえば[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]]（エーサ゚ーン）や[[Heman-fils-de-Zeraḥ|Hémān]]（ヘーマーン）のように、名高い知恵者たちの名を持っています。本文は、この食い違いを説明していません。
 
 ## あわせて読む
 
-家：父[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]。
+家：父[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（ゼラʿㇵ）。
 
-兄弟：[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]]、[[Heman-fils-de-Zeraḥ|Hémān]]、[[Kalkol-fils-de-Zeraḥ|Kalkol]]、[[Daraʿ|Dāřaʿ]]。
+兄弟：[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]]（エーサ゚ーン）、[[Heman-fils-de-Zeraḥ|Hémān]]（ヘーマーン）、[[Kalkol-fils-de-Zeraḥ|Kalkol]]（カㇽ゚コㇽ゚）、[[Daraʿ|Dāřaʿ]]（ダーラʿァ）。
 
-息子：[[Karmi-fils-de-Zavdi|Kařmī]]。
+息子：[[Karmi-fils-de-Zavdi|Kařmī]]（カㇽミー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Zavdi-fils-de-Shimʿi|Zavdī、Shimʿīの息子]]
-- [[Zavdi-gardien-du-vin-de-Dawid|Zavdī、Dāwidのぶどう酒の番人]]
+- [[Zavdi-fils-de-Shimʿi|Zavdī（ザヴディー）、Shimʿī（シㇺʿイー）の息子]]
+- [[Zavdi-gardien-du-vin-de-Dawid|Zavdī（ザヴディー）、Dāwid（ダーウィㇳ゙）のぶどう酒の番人]]
 
 ## どうして分かるのか
 

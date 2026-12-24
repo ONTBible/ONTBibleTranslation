@@ -1,4 +1,4 @@
-# Yəʿīʾél，ʾĔlītsāfān 的后代
+# Yəʿīʾél（耶依¯埃勒），ʾĔlītsāfān（艾˘利¯察¯法¯恩）的后代
 
 ## 读音
 
@@ -8,26 +8,26 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəʿīʾél* / יְעִיאֵל）：我们不知道这个名字是什么意思。在这一节里，照正文的字母，更像是读 *Yəʿūʾél*。
+（*Yəʿīʾél* / יְעִיאֵל）（耶依¯埃勒）：我们不知道这个名字是什么意思。在这一节里，照正文的字母，更像是读 *Yəʿūʾél*（耶伍¯埃勒）。
 
-## ʾĔlītsāfān 的子孙
+## ʾĔlītsāfān（艾˘利¯察¯法¯恩）的子孙
 
-Yəʿīʾél 是 [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] 的后代，[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] 是荒漠时期 [[Qehat|Qəhāth]] 一支 [[Lewi|Ləwiyyim]] 的首领。那时他的家族负责看管圣所的约柜、桌子和灯台（*民数记* 3:30-31）。几百年以后，这个家族又派出两个人去洁净圣殿：[[Shimri-descendant-d-ʾElitsafan|Shimřī]] 和 Yəʿīʾél（*历代志下* 29:13）。
+Yəʿīʾél（耶依¯埃勒）是 [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（艾˘利¯察¯法¯恩）的后代，[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（艾˘利¯察¯法¯恩）是荒漠时期 [[Qehat|Qəhāth]]（客哈¯思）一支 [[Lewi|Ləwiyyim]]（乐威伊易姆）的首领。那时他的家族负责看管圣所的约柜、桌子和灯台（*民数记* 3:30-31）。几百年以后，这个家族又派出两个人去洁净圣殿：[[Shimri-descendant-d-ʾElitsafan|Shimřī]]（席姆哩¯）和 Yəʿīʾél（耶依¯埃勒；*历代志下* 29:13）。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām 家族的 Yəʿīʾél]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Nəvō 家族的 Yəʿīʾél]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél，Řəʾūvén 支派里的首领]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél，Yoʾshiyyāhū 时期 Ləwiyyim 的首领]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél，Mattanyāh 的儿子]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél，Ḥōthām 的儿子]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél，守门人，也是弹琴的人]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél，ʿUzziyyāhū 的文士]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām（阿˘多尼¯喀¯姆）家族的 Yəʿīʾél（耶依¯埃勒）]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|Nəvō（讷沃¯）家族的 Yəʿīʾél（耶依¯埃勒）]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél（耶依¯埃勒），Řəʾūvén（叻乌¯韦恩）支派里的首领]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél（耶依¯埃勒），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期 Ləwiyyim（乐威伊易姆）的首领]]
+- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél（耶依¯埃勒），Mattanyāh（玛特塔恩雅¯°）的儿子]]
+- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél（耶依¯埃勒），Ḥōthām（豁¯撒¯姆）的儿子]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél（耶依¯埃勒），守门人，也是弹琴的人]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél（耶依¯埃勒），ʿUzziyyāhū（伍兹济伊雅¯胡¯）的文士]]
 
 ## 我们从哪里知道
 

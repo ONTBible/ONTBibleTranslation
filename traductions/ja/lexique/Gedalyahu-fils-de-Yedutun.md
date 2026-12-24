@@ -1,4 +1,4 @@
-# Gədalyāhū、Yədūthūnの息子
+# Gədalyāhū（ゲ˘ダㇽ゚ヤーフー）、Yədūthūn（イェ˘ドゥース゚ーン）の息子
 
 ## 発音
 
@@ -9,26 +9,26 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Gədalyāhū* / גְּדַלְיָהוּ)は「Yāhūは大きい」という意味です。*Yāhū*は**YHWH**の短い形です。
+(*Gədalyāhū* / גְּדַלְיָהוּ)（ゲ˘ダㇽ゚ヤーフー）は「Yāhūは大きい」という意味です。*Yāhū*は**YHWH**の短い形です。
 
 ## 二番目の組
 
-父の[[Yedutun|Yədūthūn]]は、**YHWH**に感謝し、ほめたたえるために竪琴を奏でます。六人の息子が彼の指揮のもとで奏で、Gədalyāhūは最初に名が挙がります（*歴代誌上* 25:3）。歌い手の順番をくじで決めると、彼は[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]の一族の[[Yosef-fils-d-ʾAsaf|Yōséf]]のすぐ後、二番目に出ます。本文は「*彼とその兄弟たちと息子たち、十二人*」とはっきり言います（*歴代誌上* 25:9）。この数が現れるのはこれが初めてです。この後の組も、みな同じ数になります。
+父の[[Yedutun|Yədūthūn]]（イェ˘ドゥース゚ーン）は、**YHWH**に感謝し、ほめたたえるために竪琴を奏でます。六人の息子が彼の指揮のもとで奏で、Gədalyāhū（ゲ˘ダㇽ゚ヤーフー）は最初に名が挙がります（*歴代誌上* 25:3）。歌い手の順番をくじで決めると、彼は[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の一族の[[Yosef-fils-d-ʾAsaf|Yōséf]]（ヨーセーㇷ）のすぐ後、二番目に出ます。本文は「*彼とその兄弟たちと息子たち、十二人*」とはっきり言います（*歴代誌上* 25:9）。この数が現れるのはこれが初めてです。この後の組も、みな同じ数になります。
 
 ## あわせて読む
 
-家：父[[Yedutun|Yədūthūn]]。
+家：父[[Yedutun|Yədūthūn]]（イェ˘ドゥース゚ーン）。
 
-兄弟：[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]、[[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]]、[[Tseri|Tsəřī]]、[[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]]、[[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]]。
+兄弟：[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）、[[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]]（マッティㇲ゚ヤーフー）、[[Tseri|Tsəřī]]（ツェ˘リー）、[[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]]（イェ˘シャʿァヤーフー）、[[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]]（ʿハ˘シャヴヤーフー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū、ʾĂḥīqāmの息子]]
-- [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū、Pashḥūřの息子]]
+- [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū（ゲ˘ダㇽ゚ヤーフー）、ʾĂḥīqām（ア˘ʿヒーʿカーㇺ）の息子]]
+- [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū（ゲ˘ダㇽ゚ヤーフー）、Pashḥūř（パㇱʿフーㇽ）の息子]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# ʿĀlèmèth、Yəhōʿaddāhの息子
+# ʿĀlèmèth（ʿアーレ゚メㇲ゚）、Yəhōʿaddāh（イェ˘ホーʿアッダー）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĀlèmèth* / עָלֶמֶת)。この名の意味について、確かなことは分かっていません。ある町の名でもあります。
+(*ʿĀlèmèth* / עָלֶמֶת)（ʿアーレ゚メㇲ゚）。この名の意味について、確かなことは分かっていません。ある町の名でもあります。
 
 ## 三人の兄弟、この地方の三つの名
 
-ʿĀlèmèthは、王[[Shaʾul-fils-de-Qish|Shāʾūl]]の子孫[[Yehoʿaddah|Yəhōʿaddāh]]の最初の息子です（*歴代誌上* 8:36と9:42）。[[Binyamin|Binyāmin]]の地に、彼と同じ名の町があります。**kohănīm**、聖所で仕える人々に与えられた町です（*歴代誌上* 6:45 (6:60)）。
+ʿĀlèmèth（ʿアーレ゚メㇲ゚）は、王[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）の子孫[[Yehoʿaddah|Yəhōʿaddāh]]（イェ˘ホーʿアッダー）の最初の息子です（*歴代誌上* 8:36と9:42）。[[Binyamin|Binyāmin]]（ビンヤーミン）の地に、彼と同じ名の町があります。**kohănīm**（コハ˘ニーㇺ）、聖所で仕える人々に与えられた町です（*歴代誌上* 6:45 (6:60)）。
 
-兄弟の[[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]]の名も、[[Yerushalayim|Yəřūshālayim]]に近い村の名と同じです。この家族は、そのあたりに住んでいたのかもしれません。一覧のほうは、三人目の兄弟[[Zimri-fils-de-Yehoʿaddah|Zimřī]]へと続きます。
+兄弟の[[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]]（ʿアㇲ゙マーウェㇲ゚）の名も、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に近い村の名と同じです。この家族は、そのあたりに住んでいたのかもしれません。一覧のほうは、三人目の兄弟[[Zimri-fils-de-Yehoʿaddah|Zimřī]]（ズィㇺリー）へと続きます。
 
 ## あわせて読む
 
-家：父[[Yehoʿaddah|Yəhōʿaddāh]]。
+家：父[[Yehoʿaddah|Yəhōʿaddāh]]（イェ˘ホーʿアッダー）。
 
-兄弟：[[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]]、[[Zimri-fils-de-Yehoʿaddah|Zimřī]]。
+兄弟：[[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]]（ʿアㇲ゙マーウェㇲ゚）、[[Zimri-fils-de-Yehoʿaddah|Zimřī]]（ズィㇺリー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth、Bèkhèřの息子]]
+- [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth（ʿアーレ゚メㇲ゚）、Bèkhèř（ベッヘㇽ）の息子]]
 
 ## どうして分かるのか
 

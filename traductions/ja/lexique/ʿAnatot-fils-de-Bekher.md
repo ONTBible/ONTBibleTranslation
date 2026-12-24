@@ -1,4 +1,4 @@
-# ʿĂnāthōth、Bèkhèřの息子
+# ʿĂnāthōth（ʿア˘ナーソ゚ーㇲ゚）、Bèkhèř（ベッヘㇽ）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂnāthōth* / עֲנָתוֹת)。この名の意味は分かっていません。[[Yerushalayim|Yəřūshālayim]]に近い町の名でもあります。
+(*ʿĂnāthōth* / עֲנָתוֹת)（ʿア˘ナーソ゚ーㇲ゚）。この名の意味は分かっていません。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に近い町の名でもあります。
 
 ## 名高い村の名
 
-ʿĂnāthōthは、[[Bekher-fils-de-Binyamin|Bèkhèř]]の九人の息子の八番目です（*歴代誌上* 7:8）。同じ名の町が、彼の部族[[Binyamin|Binyāmin]]の地にあります。何百年も後、そこに**nāvīʾ**の[[Yirmeyahu|Yiřməyāhū]]が生まれ、**YHWH**の言葉を運びます（*エレミヤ書* 1:1）。
+ʿĂnāthōth（ʿア˘ナーソ゚ーㇲ゚）は、[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）の九人の息子の八番目です（*歴代誌上* 7:8）。同じ名の町が、彼の部族[[Binyamin|Binyāmin]]（ビンヤーミン）の地にあります。何百年も後、そこに**nāvīʾ**（ナーヴィーʾ）の[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）が生まれ、**YHWH**の言葉を運びます（*エレミヤ書* 1:1）。
 
 町がこの人の名を取ったのでしょうか。それとも、彼の家族が町の名を取ったのでしょうか。本文は説明していません。
 
 ## あわせて読む
 
-家：父[[Bekher-fils-de-Binyamin|Bèkhèř]]。
+家：父[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）。
 
-兄弟：[[Zemirah|Zəmīřāh]]、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]、[[ʿOmri-fils-de-Bekher|ʿOmřī]]、[[Yeremot-fils-de-Bekher|Yəřémōth]]、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]、[[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]。
+兄弟：[[Zemirah|Zəmīřāh]]（ゼ˘ミーラー）、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（ヨーʿアーㇱ）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（ʿオㇺリー）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（ʿアーレ゚メㇲ゚）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth、Nəḥèmyāhの時代の民の長]]
+- [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth（ʿア˘ナーソ゚ーㇲ゚）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 
 ## どうして分かるのか
 

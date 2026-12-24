@@ -1,4 +1,4 @@
-# Řitspāh
+# Řitspāh（哩茨帕¯°）
 
 ## 读音
 
@@ -8,31 +8,31 @@
 - *ts*：一口气发出来，像拼音的 z（“杂”）。后面的 i 读“衣”。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Řitspāh* / רִצְפָּה）。同一个词指烧红的石头，像 *以赛亚书* 6:6 里从坛上取下来的那种。它也指铺了石头的地面。这个名字出自哪一个意思，我们不知道。
+（*Řitspāh* / רִצְפָּה）（哩茨帕¯°）。同一个词指烧红的石头，像 *以赛亚书* 6:6 里从坛上取下来的那种。它也指铺了石头的地面。这个名字出自哪一个意思，我们不知道。
 
 ## 被人争来争去的女人
 
-Řitspāh 是 [[Shaʾul-fils-de-Qish|Shāʾūl]] 的妾，地位在妻子以下。**mèlèkh** 死后，他的儿子 [[ʾIsh-Boshet|ʾĪsh-Boshèth]] 指责统领 [[ʾAvner|ʾAvnéř]]，说他和她亲近（*撒母耳记下* 3:7）。[[ʾAvner|ʾAvnéř]] 大怒，投到了另一边。没有人去问 Řitspāh 究竟是怎么回事。
+Řitspāh（哩茨帕¯°）是 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的妾，地位在妻子以下。**mèlèkh**（麦列赫）死后，他的儿子 [[ʾIsh-Boshet|ʾĪsh-Boshèth]]（以¯什-博榭思）指责统领 [[ʾAvner|ʾAvnéř]]（阿弗内尔），说他和她亲近（*撒母耳记下* 3:7）。[[ʾAvner|ʾAvnéř]]（阿弗内尔）大怒，投到了另一边。没有人去问 Řitspāh（哩茨帕¯°）究竟是怎么回事。
 
 ## 交出去的七个人
 
-[[Dawid|Dāwid]] 在位时，闹了三年饥荒。**YHWH** 说出了原因：[[Shaʾul-fils-de-Qish|Shāʾūl]] 杀过 [[Givʿon|Givʿōn]] 的人。活下来的人要他家里的七个人。[[Dawid|Dāwid]] 把 Řitspāh 的两个儿子 [[ʾArmoni|ʾAřmonī]] 和 [[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]] 交给他们，还有 [[Shaʾul-fils-de-Qish|Shāʾūl]] 的五个外孙。他们在山上被处死，正是开始收大麦的时候。
+[[Dawid|Dāwid]]（达¯威德）在位时，闹了三年饥荒。**YHWH** 说出了原因：[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）杀过 [[Givʿon|Givʿōn]]（吉弗俄¯恩）的人。活下来的人要他家里的七个人。[[Dawid|Dāwid]]（达¯威德）把 Řitspāh（哩茨帕¯°）的两个儿子 [[ʾArmoni|ʾAřmonī]]（阿尔摩尼¯）和 [[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]]（默菲沃榭思）交给他们，还有 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的五个外孙。他们在山上被处死，正是开始收大麦的时候。
 
 ## 磐石上的守望
 
-Řitspāh 拿了一块麻布，铺在磐石上，就守在那里。==白天，她赶走飞鸟；夜里，她赶走野兽。==她一直守到雨终于落在尸体上（*撒母耳记下* 21:10）。
+Řitspāh（哩茨帕¯°）拿了一块麻布，铺在磐石上，就守在那里。==白天，她赶走飞鸟；夜里，她赶走野兽。==她一直守到雨终于落在尸体上（*撒母耳记下* 21:10）。
 
-有人把这事告诉了 [[Dawid|Dāwid]]。他就叫人去取回 [[Shaʾul-fils-de-Qish|Shāʾūl]] 和 [[Yehonatan|Yəhōnāthān]] 的骨头，又收殓了那七个人的骨头。**mèlèkh** 和他儿子的骨头，葬在他们家的坟墓里。
+有人把这事告诉了 [[Dawid|Dāwid]]（达¯威德）。他就叫人去取回 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）和 [[Yehonatan|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）的骨头，又收殓了那七个人的骨头。**mèlèkh**（麦列赫）和他儿子的骨头，葬在他们家的坟墓里。
 
 ## 另见
 
-家人：父亲 [[ʾAyyah-pere-de-Ritspah|ʾAyyāh]]。
+家人：父亲 [[ʾAyyah-pere-de-Ritspah|ʾAyyāh]]（阿伊雅¯°）。
 
-**ʾīsh**：[[Shaʾul-fils-de-Qish|Shāʾūl]]。
+**ʾīsh**（以¯什）：[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）。
 
-儿女：[[ʾArmoni|ʾAřmonī]] 和 [[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]]。
+儿女：[[ʾArmoni|ʾAřmonī]]（阿尔摩尼¯）和 [[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]]（默菲沃榭思）。
 
 ## 我们从哪里知道
 

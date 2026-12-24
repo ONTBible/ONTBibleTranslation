@@ -1,4 +1,4 @@
-# ʾÈlnāthān、Nəḥushtāʾの父
+# ʾÈlnāthān（エㇽ゚ナーサ゚ーン）、Nəḥushtāʾ（ネ˘ʿフㇱターʾ）の父
 
 ## 発音
 
@@ -8,28 +8,28 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÈlnāthān* / אֶלְנָתָן)。この名は「**ʾÉl**は与えた」という意味です。**ʾÉl**は神の名の一つです。
+(*ʾÈlnāthān* / אֶלְנָתָן)（エㇽ゚ナーサ゚ーン）。この名は「**ʾÉl**（エーㇽ゚）は与えた」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## 都の人
 
-娘の[[Neḥushtaʾ|Nəḥushtāʾ]]は、**mèlèkh**の[[Yehoyakhin|Yəhōyākhīn]]の母です。王の母には、小さな町の出の人もいます。彼女は「[[Yerushalayim|Yəřūshālayim]]*のʾÈlnāthānの娘*」です（*列王記下* 24:8）。
+娘の[[Neḥushtaʾ|Nəḥushtāʾ]]（ネ˘ʿフㇱターʾ）は、**mèlèkh**（メレ゚ッㇸ）の[[Yehoyakhin|Yəhōyākhīn]]（イェ˘ホーヤーッヒーン）の母です。王の母には、小さな町の出の人もいます。彼女は「[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）*のʾÈlnāthān（エㇽ゚ナーサ゚ーン）の娘*」です（*列王記下* 24:8）。
 
-同じころ、別の箇所が、宮殿の**sāřīm**、務めを持つ人々の一人として、[[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]]の息子[[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]を挙げています（*エレミヤ書* 36:12）。同じ人でしょうか。そうかもしれません。本文は二人を結びつけていません。
+同じころ、別の箇所が、宮殿の**sāřīm**（サーリーㇺ）、務めを持つ人々の一人として、[[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]]（ʿアッㇵボーㇽ）の息子[[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]（エㇽ゚ナーサ゚ーン）を挙げています（*エレミヤ書* 36:12）。同じ人でしょうか。そうかもしれません。本文は二人を結びつけていません。
 
 ## あわせて読む
 
-娘：[[Neḥushtaʾ|Nəḥushtāʾ]]。
+娘：[[Neḥushtaʾ|Nəḥushtāʾ]]（ネ˘ʿフㇱターʾ）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān、遣わされた人のうち、この名の二人目]]
-- [[ʾElnatan-envoye-pour-son-discernement|ʾÈlnāthān、見分ける力のために遣わされた人]]
-- [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān、ʿAkhbōřの息子]]
-- [[ʾElnatan-premier-envoye-de-ce-nom|ʾÈlnāthān、遣わされた人のうち、この名の一人目]]
+- [[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān（エㇽ゚ナーサ゚ーン）、遣わされた人のうち、この名の二人目]]
+- [[ʾElnatan-envoye-pour-son-discernement|ʾÈlnāthān（エㇽ゚ナーサ゚ーン）、見分ける力のために遣わされた人]]
+- [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān（エㇽ゚ナーサ゚ーン）、ʿAkhbōř（ʿアッㇵボーㇽ）の息子]]
+- [[ʾElnatan-premier-envoye-de-ce-nom|ʾÈlnāthān（エㇽ゚ナーサ゚ーン）、遣わされた人のうち、この名の一人目]]
 
 ## どうして分かるのか
 

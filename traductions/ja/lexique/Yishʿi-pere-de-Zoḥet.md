@@ -1,4 +1,4 @@
-# Yishʿī、Zōḥéthの父
+# Yishʿī（イィㇱʿイー）、Zōḥéth（ゾーʿヘーㇲ゚）の父
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *sh*：「シャ」の最初の音です。
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yishʿī* / יִשְׁעִי)。助け、救うもの、を言う語根から来た名です。
+(*Yishʿī* / יִשְׁעִי)（イィㇱʿイー）。助け、救うもの、を言う語根から来た名です。
 
-## Shīmōnと同じ行に
+## Shīmōn（シーモーン）と同じ行に
 
-一つの節が二人の父を並べています。息子たちを連れた[[Shimon|Shīmōn]]と、[[Zoḥet|Zōḥéth]]と[[Ben-Zoḥet|Bèn-Zōḥéth]]を連れたYishʿīです（*歴代誌上* 4:20）。二人が親族だったのかどうか、本文は語っていません。二人は、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]の息子の一人[[Shelah|Shélāh]]の子らの、すぐ前に置かれています。
+一つの節が二人の父を並べています。息子たちを連れた[[Shimon|Shīmōn]]（シーモーン）と、[[Zoḥet|Zōḥéth]]（ゾーʿヘーㇲ゚）と[[Ben-Zoḥet|Bèn-Zōḥéth]]（ベン＝ゾーʿヘーㇲ゚）を連れたYishʿī（イィㇱʿイー）です（*歴代誌上* 4:20）。二人が親族だったのかどうか、本文は語っていません。二人は、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）の息子の一人[[Shelah|Shélāh]]（シェーラ゚ー）の子らの、すぐ前に置かれています。
 
-この名は、同じ章の先のほうで、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]の人々の中にまた出てきます。[[Yishʿi-de-la-tribu-de-Shimʿon|もう一人のYishʿī]]には四人の息子がいて、五百人を率いて遠征に出ます（*歴代誌上* 4:42）。
+この名は、同じ章の先のほうで、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の人々の中にまた出てきます。[[Yishʿi-de-la-tribu-de-Shimʿon|もう一人のYishʿī（イィㇱʿイー）]]には四人の息子がいて、五百人を率いて遠征に出ます（*歴代誌上* 4:42）。
 
 ## あわせて読む
 
-子ども：[[Zoḥet|Zōḥéth]]、[[Ben-Zoḥet|Bèn-Zōḥéth]]。
+子ども：[[Zoḥet|Zōḥéth]]（ゾーʿヘーㇲ゚）、[[Ben-Zoḥet|Bèn-Zōḥéth]]（ベン＝ゾーʿヘーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Yishʿi-de-la-tribu-de-Menashsheh|Yishʿī、Mənashshèhの部族の人]]
-- [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī、Shimʿōnの部族の人]]
-- [[Yishʿi-fils-d-ʾAppayim|Yishʿī、ʾAppāyimの息子]]
+- [[Yishʿi-de-la-tribu-de-Menashsheh|Yishʿī（イィㇱʿイー）、Mənashshèh（メ˘ナッシェ）の部族の人]]
+- [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī（イィㇱʿイー）、Shimʿōn（シㇺʿオーン）の部族の人]]
+- [[Yishʿi-fils-d-ʾAppayim|Yishʿī（イィㇱʿイー）、ʾAppāyim（アッパーイィㇺ）の息子]]
 
 ## どうして分かるのか
 

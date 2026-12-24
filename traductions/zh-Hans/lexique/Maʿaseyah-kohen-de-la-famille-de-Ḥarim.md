@@ -1,4 +1,4 @@
-# Maʿăséyāh，Ḥāřim 家族的 kohén
+# Maʿăséyāh（玛亚˘塞雅¯°），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）
 
 ## 读音
 
@@ -8,13 +8,13 @@
 - *s*：像“三”(sān)的 s，夹在两个元音之间也一样。后面的 i 读“衣”。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Maʿăséyāh* / מַעֲשֵׂיָה）的意思是“Yāh 的作为”。Yāh 是 **YHWH** 的简短形式。
+（*Maʿăséyāh* / מַעֲשֵׂיָה）（玛亚˘塞雅¯°）的意思是“Yāh 的作为”。Yāh 是 **YHWH** 的简短形式。
 
 ## 五个名字里的第一个
 
-[[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] 家族是从 [[Bavel|Bāvèl]] 回来的四大 **kohănīm** 家族之一。那时它有 1017 个男人（*以斯拉记* 2:39）。到 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 的时代，其中五个人娶了外族女人。Maʿăséyāh 列在第一位，在 [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]] 前面（*以斯拉记* 10:21）。
+[[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]（海¯哩姆）家族是从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的四大 **kohănīm**（科哈˘尼¯姆）家族之一。那时它有 1017 个男人（*以斯拉记* 2:39）。到 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）的时代，其中五个人娶了外族女人。Maʿăséyāh（玛亚˘塞雅¯°）列在第一位，在 [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]]（埃利伊雅¯°）前面（*以斯拉记* 10:21）。
 
 文本只说到男人。女人们叫什么、来自哪个地方，都没有写。
 
@@ -22,19 +22,19 @@
 
 另有十三个人也叫这个名字。
 
-- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv 家族的 Maʿăséyāh]]
-- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh，Nəḥèmyāh 时期的百姓首领]]
-- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh，站在 ʿÈzřāʾ 右边的人]]
-- [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh，ʾĪthīʾél 的儿子]]
-- [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh，Bāřūkh 的儿子]]
-- [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh，ʿĂnanyāh 的儿子]]
-- [[Maʿaseyah-joueur-de-trompette-à-la-fête|Maʿăséyāh，庆典上的吹号人]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|Maʿăséyāh，Pashḥūř 家族的 kohén]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh，Yéshūaʿ 家族的 kohén]]
-- [[Maʿaseyah-present-à-la-fête-du-mur|Maʿăséyāh，出席城墙庆典的人]]
-- [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh，Tsəfanyāh 的父亲]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|Maʿăséyāh，流放到 Bāvèl 的那个 Tsidqiyyāhū 的父亲]]
-- [[Maʿaseyah-qui-explique-la-torah|Maʿăséyāh，讲解 tōřāh 的人]]
+- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Maʿăséyāh（玛亚˘塞雅¯°）]]
+- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh（玛亚˘塞雅¯°），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh（玛亚˘塞雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人]]
+- [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh（玛亚˘塞雅¯°），ʾĪthīʾél（以¯锡¯埃勒）的儿子]]
+- [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh（玛亚˘塞雅¯°），Bāřūkh（巴¯噜¯赫）的儿子]]
+- [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh（玛亚˘塞雅¯°），ʿĂnanyāh（亚˘纳恩雅¯°）的儿子]]
+- [[Maʿaseyah-joueur-de-trompette-à-la-fête|Maʿăséyāh（玛亚˘塞雅¯°），庆典上的吹号人]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|Maʿăséyāh（玛亚˘塞雅¯°），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh（玛亚˘塞雅¯°），Yéshūaʿ（叶舒¯娅鄂）家族的 kohén（科亥恩）]]
+- [[Maʿaseyah-present-à-la-fête-du-mur|Maʿăséyāh（玛亚˘塞雅¯°），出席城墙庆典的人]]
+- [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh（玛亚˘塞雅¯°），Tsəfanyāh（策法恩雅¯°）的父亲]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|Maʿăséyāh（玛亚˘塞雅¯°），流放到 Bāvèl（巴¯苇勒）的那个 Tsidqiyyāhū（齐德季伊雅¯胡¯）的父亲]]
+- [[Maʿaseyah-qui-explique-la-torah|Maʿăséyāh（玛亚˘塞雅¯°），讲解 tōřāh（托¯喇¯°）的人]]
 
 ## 我们从哪里知道
 

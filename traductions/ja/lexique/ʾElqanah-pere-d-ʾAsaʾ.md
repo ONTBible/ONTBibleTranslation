@@ -1,4 +1,4 @@
-# ʾÈlqānāh、ʾĀsāʾの父
+# ʾÈlqānāh（エㇽ゚ʿカーナー）、ʾĀsāʾ（アーサーʾ）の父
 
 ## 発音
 
@@ -8,31 +8,31 @@
 - *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÈlqānāh* / אֶלְקָנָה)。この名は「**ʾÉl**は造った」、または「**ʾÉl**は手に入れた」という意味です。一つの動詞が、その両方を言います。
+(*ʾÈlqānāh* / אֶלְקָנָה)（エㇽ゚ʿカーナー）。この名は「**ʾÉl**（エーㇽ゚）は造った」、または「**ʾÉl**（エーㇽ゚）は手に入れた」という意味です。一つの動詞が、その両方を言います。
 
-## Nətofāhの村々に
+## Nətofāh（ネ˘トファー）の村々に
 
-[[Lewi|Ləwiyyim]]の一覧は彼で終わります。「[[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]*、[[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]]の息子、ʾÈlqānāhの息子、[[Netofah|Nətofāthī]]の村々に住む者*」（*歴代誌上* 9:16）。そこに住むのは誰でしょうか。すぐ前に名の出たʾÈlqānāhでしょうか、それともこの節が語っている孫の[[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]でしょうか。文はどちらにも読めます。
+[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の一覧は彼で終わります。「[[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]（ベレッㇸヤー）*、[[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]]（アーサーʾ）の息子、ʾÈlqānāh（エㇽ゚ʿカーナー）の息子、[[Netofah|Nətofāthī]]（ネ˘トファース゚ィー）の村々に住む者*」（*歴代誌上* 9:16）。そこに住むのは誰でしょうか。すぐ前に名の出たʾÈlqānāh（エㇽ゚ʿカーナー）でしょうか、それともこの節が語っている孫の[[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]（ベレッㇸヤー）でしょうか。文はどちらにも読めます。
 
-[[Netofah|Nətofāh]]は、[[Bavel|Bāvèl]]から帰った家族を数えるところで、[[Beit-Leḥem|Béth Lèḥèm]]といっしょに挙げられています（*ネヘミヤ記* 7:26）。ʾÈlqānāhという名の[[Lewi|Ləwiyyim]]は大勢いました。いちばんよく知られているのは、[[ʾElqanah-fils-de-Yeroḥam|Shəmūʾélの父]]です。
+[[Netofah|Nətofāh]]（ネ˘トファー）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った家族を数えるところで、[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）といっしょに挙げられています（*ネヘミヤ記* 7:26）。ʾÈlqānāh（エㇽ゚ʿカーナー）という名の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）は大勢いました。いちばんよく知られているのは、[[ʾElqanah-fils-de-Yeroḥam|Shəmūʾél（シェ˘ムーエーㇽ゚）の父]]です。
 
 ## あわせて読む
 
-息子：[[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]]。
+息子：[[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]]（アーサーʾ）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[ʾElqanah-Qorḥi-venu-à-Tsiqelag|ʾÈlqānāh、Tsīqəlagに来たQořḥī]]
-- [[ʾElqanah-fils-d-ʾAḥimot|ʾÈlqānāh、ʾĂḥīmōthの息子]]
-- [[ʾElqanah-fils-de-Qoraḥ|ʾÈlqānāh、Qořaḥの息子]]
-- [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh、Shāʾūlの息子]]
-- [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh、Yəřoḥāmの息子]]
-- [[ʾElqanah-portier-devant-le-coffre|ʾÈlqānāh、箱の前の門番]]
-- [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh、mèlèkh ʾĀḥāzに次ぐ人]]
+- [[ʾElqanah-Qorḥi-venu-à-Tsiqelag|ʾÈlqānāh（エㇽ゚ʿカーナー）、Tsīqəlag（ツィーʿケ˘ラ゚ㇰ゙）に来たQořḥī（ʿコㇽʿヒー）]]
+- [[ʾElqanah-fils-d-ʾAḥimot|ʾÈlqānāh（エㇽ゚ʿカーナー）、ʾĂḥīmōth（ア˘ʿヒーモーㇲ゚）の息子]]
+- [[ʾElqanah-fils-de-Qoraḥ|ʾÈlqānāh（エㇽ゚ʿカーナー）、Qořaḥ（ʿコラʿㇵ）の息子]]
+- [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh（エㇽ゚ʿカーナー）、Shāʾūl（シャーウーㇽ゚）の息子]]
+- [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh（エㇽ゚ʿカーナー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
+- [[ʾElqanah-portier-devant-le-coffre|ʾÈlqānāh（エㇽ゚ʿカーナー）、箱の前の門番]]
+- [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh（エㇽ゚ʿカーナー）、mèlèkh ʾĀḥāz（メレ゚ッㇸ・アーʿハーㇲ゙）に次ぐ人]]
 
 ## どうして分かるのか
 

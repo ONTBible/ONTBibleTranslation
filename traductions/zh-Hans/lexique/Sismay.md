@@ -1,24 +1,24 @@
-# Sismay
+# Sismay（西斯玛伊）
 
 ## 读音
 
 *sis-MAI*——重音在 *MAI*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Sismay* / סִסְמַי）。我们不知道这个名字是什么意思。
+（*Sismay* / סִסְמַי）（西斯玛伊）。我们不知道这个名字是什么意思。
 
 ## 奇怪的名字
 
-他家里的名字，几乎个个都看得出意思：上帝给了，上帝帮助了，上帝做了。Sismay 的名字却不清楚，也没有别人用它。也许是外来的名字。这一家的祖先是一个 [[Mitsrayim|Mitsřayim]] 人，[[Yarḥaʿ|Yařḥāʿ]]，不过中间隔了十代。
+他家里的名字，几乎个个都看得出意思：上帝给了，上帝帮助了，上帝做了。Sismay（西斯玛伊）的名字却不清楚，也没有别人用它。也许是外来的名字。这一家的祖先是一个 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）人，[[Yarḥaʿ|Yařḥāʿ]]（雅尔海¯鄂），不过中间隔了十代。
 
-Sismay 是 [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]] 的儿子，[[Shallum-fils-de-Sismay|Shallūm]] 的父亲（*历代志上* 2:40）。
+Sismay（西斯玛伊）是 [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]（艾勒亚¯萨¯°）的儿子，[[Shallum-fils-de-Sismay|Shallūm]]（沙勒鲁¯姆）的父亲（*历代志上* 2:40）。
 
 ## 另见
 
-家人：父亲 [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]。
+家人：父亲 [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]（艾勒亚¯萨¯°）。
 
-儿子：[[Shallum-fils-de-Sismay|Shallūm]]。
+儿子：[[Shallum-fils-de-Sismay|Shallūm]]（沙勒鲁¯姆）。
 
 ## 我们从哪里知道
 

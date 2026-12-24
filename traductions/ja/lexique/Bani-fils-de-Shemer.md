@@ -1,39 +1,39 @@
-# Bānī、Shèmèřの息子
+# Bānī（バーニー）、Shèmèř（シェメㇽ）の息子
 
 ## 発音
 
 *ba-NI* — *NI*を強く発音します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bānī* / בָּנִי)。この名は、動詞*bānāh*（「建てる」）から来ているのかもしれません。
+(*Bānī* / בָּנִי)（バーニー）。この名は、動詞*bānāh*（バーナー；「建てる」）から来ているのかもしれません。
 
 ## 誰もが持つ名
 
-聖書には、Bānīという名の男が十一人います。多くは、[[Bavel|Bāvèl]]からの帰還より後に生きた人です。この人はずっと古い人です。[[Lewi|Léwī]]の部族の者で、[[Dawid|Dāwid]]より何世代も前にいました。
+聖書には、Bānī（バーニー）という名の男が十一人います。多くは、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還より後に生きた人です。この人はずっと古い人です。[[Lewi|Léwī]]（レ゚ーウィー）の部族の者で、[[Dawid|Dāwid]]（ダーウィㇳ゙）より何世代も前にいました。
 
-彼は[[Shemer-fils-de-Maḥli|Shèmèř]]の息子で、[[ʾAmtsi-fils-de-Bani|ʾAmtsī]]の父です（*歴代誌上* 6:31 (6:46)）。この一族から、[[Dawid|Dāwid]]が先頭に立たせる三人の歌い手の一人、[[ʾEtan-fils-de-Qishi|ʾÉthān]]が出ることになります。
+彼は[[Shemer-fils-de-Maḥli|Shèmèř]]（シェメㇽ）の息子で、[[ʾAmtsi-fils-de-Bani|ʾAmtsī]]（アㇺツィー）の父です（*歴代誌上* 6:31 (6:46)）。この一族から、[[Dawid|Dāwid]]（ダーウィㇳ゙）が先頭に立たせる三人の歌い手の一人、[[ʾEtan-fils-de-Qishi|ʾÉthān]]（エーサ゚ーン）が出ることになります。
 
 ## あわせて読む
 
-家：父[[Shemer-fils-de-Maḥli|Shèmèř]]。
+家：父[[Shemer-fils-de-Maḥli|Shèmèř]]（シェメㇽ）。
 
-息子：[[ʾAmtsi-fils-de-Bani|ʾAmtsī]]。
+息子：[[ʾAmtsi-fils-de-Bani|ʾAmtsī]]（アㇺツィー）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Bani-de-la-seconde-famille-de-Bani|Bānī、Bānīの第二の一族の人]]
-- [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī、最初に帰還した一族の先祖]]
-- [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī、Maʿădayの一族の先祖]]
-- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī、Nəḥèmyāhの時代の民の長]]
-- [[Bani-fils-de-Ḥashavyah|Bānī、Ḥăshavyāhの息子]]
-- [[Bani-le-Gadi|Bānī、Gādī]]
-- [[Bani-pere-d-ʾImri|Bānī、ʾImřīの父]]
-- [[Bani-pere-de-Reḥum|Bānī、Řəḥūmの父]]
-- [[Bani-qui-explique-la-torah|Bānī、tōřāhを説き明かす人]]
-- [[Bani-second-du-nom-sur-les-marches|Bānī、階段の上にいた、この名の二人目]]
+- [[Bani-de-la-seconde-famille-de-Bani|Bānī（バーニー）、Bānī（バーニー）の第二の一族の人]]
+- [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī（バーニー）、最初に帰還した一族の先祖]]
+- [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī（バーニー）、Maʿăday（マʿア˘ダィ）の一族の先祖]]
+- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī（バーニー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Bani-fils-de-Ḥashavyah|Bānī（バーニー）、Ḥăshavyāh（ʿハ˘シャヴヤー）の息子]]
+- [[Bani-le-Gadi|Bānī（バーニー）、Gādī（ガーディー）]]
+- [[Bani-pere-d-ʾImri|Bānī（バーニー）、ʾImřī（イㇺリー）の父]]
+- [[Bani-pere-de-Reḥum|Bānī（バーニー）、Řəḥūm（レ˘ʿフーㇺ）の父]]
+- [[Bani-qui-explique-la-torah|Bānī（バーニー）、tōřāh（トーラー）を説き明かす人]]
+- [[Bani-second-du-nom-sur-les-marches|Bānī（バーニー）、階段の上にいた、この名の二人目]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Məshullām、誓約に印を押したkohén
+# Məshullām（メ˘シュッラ゚ーㇺ）、誓約に印を押したkohén（コヘーン）
 
 ## 発音
 
@@ -10,39 +10,39 @@
 - *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *ll*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Məshullām* / מְשֻׁלָּם)。この名の意味は、はっきりとは分かっていません。聖書では20人ほどの男性がこの名を持っています。
+(*Məshullām* / מְשֻׁלָּם)（メ˘シュッラ゚ーㇺ）。この名の意味は、はっきりとは分かっていません。聖書では20人ほどの男性がこの名を持っています。
 
 ## 印と行進
 
-Məshullāmは、民の誓約に印を押す**kohănīm**の十六番目で、[[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]]の前に挙げられます（*ネヘミヤ記* 10:8 (10:7)）。民の長である[[Meshullam-chef-du-peuple-sous-Neḥemyah|別のMəshullām]]も、同じ文書に印を押します。
+Məshullām（メ˘シュッラ゚ーㇺ）は、民の誓約に印を押す**kohănīm**（コハ˘ニーㇺ）の十六番目で、[[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]]（ア˘ヴィッヤー）の前に挙げられます（*ネヘミヤ記* 10:8 (10:7)）。民の長である[[Meshullam-chef-du-peuple-sous-Neḥemyah|別のMəshullām（メ˘シュッラ゚ーㇺ）]]も、同じ文書に印を押します。
 
-城壁の完成を祝う日、歌い手の二つの隊がその上に上がり、それぞれ反対のほうへ進みます。第一の隊には、「[[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]]*、[[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]]、Məshullām*」が歩いています（*ネヘミヤ記* 12:33）。この**kohén**かもしれません。けれども、このころ[[Yerushalayim|Yəřūshālayim]]にはMəshullāmがとても多いので、確かなことは言えません。
+城壁の完成を祝う日、歌い手の二つの隊がその上に上がり、それぞれ反対のほうへ進みます。第一の隊には、「[[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]]（ʿア˘ザㇽヤー）*、[[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）、Məshullām*（メ˘シュッラ゚ーㇺ）」が歩いています（*ネヘミヤ記* 12:33）。この**kohén**（コヘーン）かもしれません。けれども、このころ[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）にはMəshullām（メ˘シュッラ゚ーㇺ）がとても多いので、確かなことは言えません。
 
 ## 同じ名の人
 
 ほかに19人がこの名を持っています。
 
-- [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām、ʿÈzřāʾの一族の人]]
-- [[Meshullam-de-la-famille-de-Bani|Məshullām、Bānīの一族の人]]
-- [[Meshullam-de-la-famille-de-Ginneton|Məshullām、Ginnəthōnの一族の人]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām、Nəḥèmyāhの時代の民の長]]
-- [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām、ʿÈzřāʾの左に立つ人]]
-- [[Meshullam-envoye-vers-ʾIddo|Məshullām、ʾIddōのもとへ遣わされた人]]
-- [[Meshullam-fils-d-ʾElpaʿal|Məshullām、ʾÈlpaʿalの息子]]
-- [[Meshullam-fils-d-ʾAviḥayil|Məshullām、ʾĂvīḥayilの息子]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām、Bèřèkhyāhの息子]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām、Bəsōdəyāhの息子]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām、Hōdawyāhの息子]]
-- [[Meshullam-fils-de-Meshillemit|Məshullām、Məshillémīthの息子]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām、Shəfatyāhの息子]]
-- [[Meshullam-fils-de-Yoʿed|Məshullām、Yōʿédの息子]]
-- [[Meshullam-fils-de-Zerubbavel|Məshullām、Zəřubbāvèlの息子]]
-- [[Meshullam-grand-pere-de-Shafan|Məshullām、Shāfānの祖父]]
-- [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām、結婚の件に関わった人]]
-- [[Meshullam-portier-des-reserves|Məshullām、倉の門番]]
-- [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām、神殿の工事の監督]]
+- [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām（メ˘シュッラ゚ーㇺ）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の一族の人]]
+- [[Meshullam-de-la-famille-de-Bani|Məshullām（メ˘シュッラ゚ーㇺ）、Bānī（バーニー）の一族の人]]
+- [[Meshullam-de-la-famille-de-Ginneton|Məshullām（メ˘シュッラ゚ーㇺ）、Ginnəthōn（ギンネ˘ソ゚ーン）の一族の人]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām（メ˘シュッラ゚ーㇺ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām（メ˘シュッラ゚ーㇺ）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Meshullam-envoye-vers-ʾIddo|Məshullām（メ˘シュッラ゚ーㇺ）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[Meshullam-fils-d-ʾElpaʿal|Məshullām（メ˘シュッラ゚ーㇺ）、ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子]]
+- [[Meshullam-fils-d-ʾAviḥayil|Məshullām（メ˘シュッラ゚ーㇺ）、ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）の息子]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām（メ˘シュッラ゚ーㇺ）、Bèřèkhyāh（ベレッㇸヤー）の息子]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām（メ˘シュッラ゚ーㇺ）、Bəsōdəyāh（ベ˘ソーデ˘ヤー）の息子]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām（メ˘シュッラ゚ーㇺ）、Hōdawyāh（ホーダゥヤー）の息子]]
+- [[Meshullam-fils-de-Meshillemit|Məshullām（メ˘シュッラ゚ーㇺ）、Məshillémīth（メ˘シッレ゚ーミーㇲ゚）の息子]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām（メ˘シュッラ゚ーㇺ）、Shəfatyāh（シェ˘ファㇳヤー）の息子]]
+- [[Meshullam-fils-de-Yoʿed|Məshullām（メ˘シュッラ゚ーㇺ）、Yōʿéd（ヨーʿエーㇳ゙）の息子]]
+- [[Meshullam-fils-de-Zerubbavel|Məshullām（メ˘シュッラ゚ーㇺ）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
+- [[Meshullam-grand-pere-de-Shafan|Məshullām（メ˘シュッラ゚ーㇺ）、Shāfān（シャーファーン）の祖父]]
+- [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām（メ˘シュッラ゚ーㇺ）、結婚の件に関わった人]]
+- [[Meshullam-portier-des-reserves|Məshullām（メ˘シュッラ゚ーㇺ）、倉の門番]]
+- [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām（メ˘シュッラ゚ーㇺ）、神殿の工事の監督]]
 
 ## どうして分かるのか
 

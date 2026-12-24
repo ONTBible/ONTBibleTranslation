@@ -1,4 +1,4 @@
-# Yəřoḥām、Shamshəřayの父
+# Yəřoḥām（イェ˘ロʿハーㇺ）、Shamshəřay（シャㇺシェ˘ラィ）の父
 
 ## 発音
 
@@ -9,30 +9,30 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəřoḥām* / יְרֹחָם)。この名は願いです。「彼があわれまれますように」、いつくしみを受けますように、という意味です。
+(*Yəřoḥām* / יְרֹחָם)（イェ˘ロʿハーㇺ）。この名は願いです。「彼があわれまれますように」、いつくしみを受けますように、という意味です。
 
 ## どこの家の人か
 
-[[Shamsheray|Shamshəřay]]から[[Zikhri-fils-de-Yeroḥam|Zikhřī]]まで、Yəřoḥāmの六人の息子の名が挙がっています（*歴代誌上* 8:26-27）。けれども一覧は、彼の父が誰なのかを言っていません。
+[[Shamsheray|Shamshəřay]]（シャㇺシェ˘ラィ）から[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）まで、Yəřoḥām（イェ˘ロʿハーㇺ）の六人の息子の名が挙がっています（*歴代誌上* 8:26-27）。けれども一覧は、彼の父が誰なのかを言っていません。
 
-一つ気づくことがあります。もっと前に、二人の兄弟が続けて出てきます。[[Shashaq|Shāshāq]]と[[Yeremot-fils-de-Beriʿah|Yəřémōth]]です（*歴代誌上* 8:14）。そしてここでは、Yəřoḥāmの息子たちが、[[Shashaq|Shāshāq]]の息子たちのすぐ後に来ます。ですから、Yəřoḥāmは別の名で呼ばれた[[Yeremot-fils-de-Beriʿah|Yəřémōth]]なのかもしれません。それを証明するものはありません。
+一つ気づくことがあります。もっと前に、二人の兄弟が続けて出てきます。[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）と[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（イェ˘レーモーㇲ゚）です（*歴代誌上* 8:14）。そしてここでは、Yəřoḥām（イェ˘ロʿハーㇺ）の息子たちが、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の息子たちのすぐ後に来ます。ですから、Yəřoḥām（イェ˘ロʿハーㇺ）は別の名で呼ばれた[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（イェ˘レーモーㇲ゚）なのかもしれません。それを証明するものはありません。
 
 ## あわせて読む
 
-子ども：[[Shamsheray|Shamshəřay]]、[[Sheḥaryah|Shəḥařyāh]]、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]、[[Yaʿareshyah|Yaʿăřèshyāh]]、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]。
+子ども：[[Shamsheray|Shamshəřay]]（シャㇺシェ˘ラィ）、[[Sheḥaryah|Shəḥařyāh]]（シェ˘ʿハㇽヤー）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]（ʿア˘サ゚ㇽ゚ヤー）、[[Yaʿareshyah|Yaʿăřèshyāh]]（ヤʿア˘レㇱヤー）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（エーリ゚ッヤー）、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Yeroḥam-de-Gedor|GədōřのYəřoḥām]]
-- [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām、Dānの部族の人]]
-- [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām、ʾĔlīhūʾの息子]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām、Pəlalyāhの息子]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām、Yivnəyāhの父]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām、ʿĂzařyāhūの父]]
+- [[Yeroḥam-de-Gedor|Gədōř（ゲ˘ドーㇽ）のYəřoḥām（イェ˘ロʿハーㇺ）]]
+- [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām（イェ˘ロʿハーㇺ）、Dān（ダーン）の部族の人]]
+- [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām（イェ˘ロʿハーㇺ）、ʾĔlīhūʾ（エ˘リ゚ーフーʾ）の息子]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（イェ˘ロʿハーㇺ）、Pəlalyāh（ペ˘ラ゚ㇽ゚ヤー）の息子]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（イェ˘ロʿハーㇺ）、Yivnəyāh（イィヴネ˘ヤー）の父]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（イェ˘ロʿハーㇺ）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Taḥash
+# Taḥash（塔海什）
 
 ## 读音
 
@@ -7,21 +7,21 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Taḥash* / תַּחַשׁ）。我们不知道这个名字是什么意思。
+（*Taḥash* / תַּחַשׁ）（塔海什）。我们不知道这个名字是什么意思。
 
-## Řəʾūmāh 的第三个孩子
+## Řəʾūmāh（叻乌¯玛¯°）的第三个孩子
 
-[[Naḥor-fils-de-Teraḥ|Nāḥōř]] 有十二个孩子，一个一个数下来，Taḥash 是第十一个。他的母亲是妾，[[Reʾumah|Řəʾūmāh]]（*创世记* 22:24）。
+[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔）有十二个孩子，一个一个数下来，Taḥash（塔海什）是第十一个。他的母亲是妾，[[Reʾumah|Řəʾūmāh]]（叻乌¯玛¯°；*创世记* 22:24）。
 
-所以他是 [[ʾAvraham|ʾAvřāhām]] 的侄子，[[Rivqah|Řivqāh]] 的叔父。关于他，文本什么也没有讲。
+所以他是 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）的侄子，[[Rivqah|Řivqāh]]（哩弗喀¯°）的叔父。关于他，文本什么也没有讲。
 
 ## 另见
 
-父母：父亲 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]，母亲 [[Reʾumah|Řəʾūmāh]]。
+父母：父亲 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔），母亲 [[Reʾumah|Řəʾūmāh]]（叻乌¯玛¯°）。
 
-兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]、[[Buz-fils-de-Naḥor|Būz]]、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]、[[Kesed|Kèsèd]]、[[Ḥazo|Ḥăzō]]、[[Pildash|Pildāsh]]、[[Yidlaf|Yidlāf]]、[[Betuʾel|Bəthūʾél]]、[[Tevaḥ|Tèvaḥ]]、[[Gaḥam]] 和 [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]。
+兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（伍¯茨）、[[Buz-fils-de-Naḥor|Būz]]（布¯兹）、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]（客穆¯埃勒）、[[Kesed|Kèsèd]]（开赛德）、[[Ḥazo|Ḥăzō]]（海˘佐¯）、[[Pildash|Pildāsh]]（皮勒达¯什）、[[Yidlaf|Yidlāf]]（易德拉¯夫）、[[Betuʾel|Bəthūʾél]]（伯素¯埃勒）、[[Tevaḥ|Tèvaḥ]]（帖瓦合）、[[Gaḥam]]（加海姆）和 [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（玛亚˘桦¯°）。
 
 ## 我们从哪里知道
 

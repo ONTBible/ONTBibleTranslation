@@ -1,4 +1,4 @@
-# Yəfunnèh，Yithřān 的儿子
+# Yəfunnèh（耶富恩聂°），Yithřān（易思喇¯恩）的儿子
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *h*：在词尾，不发音。
 - *nn*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəfunnèh* / יְפֻנֶּה）。这个名字很像动词 *pānāh*，“转向”。确切的意思不能确定。
+（*Yəfunnèh* / יְפֻנֶּה）（耶富恩聂°）。这个名字很像动词 *pānāh*，“转向”。确切的意思不能确定。
 
 ## 因为另一个人而耳熟的名字
 
-Yəfunnèh 是 [[Yitran-fils-de-Tsofaḥ|Yithřān]] 的第一个儿子，属于 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] 支派（*历代志上* 7:38）。
+Yəfunnèh（耶富恩聂°）是 [[Yitran-fils-de-Tsofaḥ|Yithřān]]（易思喇¯恩）的第一个儿子，属于 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）支派（*历代志上* 7:38）。
 
-读圣经的人更熟悉的是[[Yefunneh-pere-de-Kalev|另一个 Yəfunnèh]]。他是 [[Kalev|Kālév]] 的父亲，[[Kalev|Kālév]] 是派去探察那片土地的十二个人之一（*民数记* 13:6）。[[Kalev|Kālév]] 属于 [[Yehudah|Yəhūdāh]] 支派。所以，这两个 Yəfunnèh 之间，看不出有亲属关系。
+读圣经的人更熟悉的是[[Yefunneh-pere-de-Kalev|另一个 Yəfunnèh（耶富恩聂°）]]。他是 [[Kalev|Kālév]]（卡¯莱弗）的父亲，[[Kalev|Kālév]]（卡¯莱弗）是派去探察那片土地的十二个人之一（*民数记* 13:6）。[[Kalev|Kālév]]（卡¯莱弗）属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派。所以，这两个 Yəfunnèh（耶富恩聂°）之间，看不出有亲属关系。
 
 ## 另见
 
-家人：父亲 [[Yitran-fils-de-Tsofaḥ|Yithřān]]。
+家人：父亲 [[Yitran-fils-de-Tsofaḥ|Yithřān]]（易思喇¯恩）。
 
-兄弟：[[Pispah|Pispāh]] 和 [[ʾAraʾ|ʾĂřāʾ]]。
+兄弟：[[Pispah|Pispāh]]（皮斯帕¯°）和 [[ʾAraʾ|ʾĂřāʾ]]（阿˘喇¯′）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yefunneh-pere-de-Kalev|Yəfunnèh，Kālév 的父亲]]
+- [[Yefunneh-pere-de-Kalev|Yəfunnèh（耶富恩聂°），Kālév（卡¯莱弗）的父亲]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Léwī，Malkī 的儿子
+# Léwī（莱威¯），Malkī（玛勒基¯）的儿子
 
 ## 读音
 
@@ -6,28 +6,28 @@
 
 - *w*：像拼音的 *w*（“我”），嘴唇收圆。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Léwī* / לֵוִי | *Leui* / Λευΐ）。希腊文把这个希伯来名字一个字母一个字母地写了过来。[[Leʾah|Léʾāh]] 给儿子起这个名字的时候，想到的是动词“连在一起”：她说，这一次，我丈夫要和我连在一起了（*创世记* 29:34）。
+（*Léwī* / לֵוִי | *Leui* / Λευΐ）（莱威¯）。希腊文把这个希伯来名字一个字母一个字母地写了过来。[[Leʾah|Léʾāh]]（莱阿¯°）给儿子起这个名字的时候，想到的是动词“连在一起”：她说，这一次，我丈夫要和我连在一起了（*创世记* 29:34）。
 
-## 一个不属于 Léwī 支派的 Léwī
+## 一个不属于 Léwī（莱威¯）支派的 Léwī（莱威¯）
 
-平常一听到这个名字，就想到在圣殿里服务的那个支派。但是 *路加福音* 的名单往上追到 [[Dawid|Dāwid]]，而 [[Dawid|Dāwid]] 属于 [[Yehudah|Yəhūdāh]] 支派。所以这个人用的是一个支派的名字，自己却属于另一个支派。
+平常一听到这个名字，就想到在圣殿里服务的那个支派。但是 *路加福音* 的名单往上追到 [[Dawid|Dāwid]]（达¯威德），而 [[Dawid|Dāwid]]（达¯威德）属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派。所以这个人用的是一个支派的名字，自己却属于另一个支派。
 
-他是 [[Miryam-mère-de-Yeshuaʿ|Miřyām]] 的丈夫 [[Yosef-epoux-de-Miryam|Yōséf]] 的曾祖父，中间隔着 [[Mattat-pere-de-ʿEli|Mattāth]] 和 [[ʿEli-fils-de-Mattat|ʿÉlī]]（*路加福音* 3:23-24）。
+他是 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）的丈夫 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）的曾祖父，中间隔着 [[Mattat-pere-de-ʿEli|Mattāth]]（玛特塔¯思）和 [[ʿEli-fils-de-Mattat|ʿÉlī]]（蔼利¯；*路加福音* 3:23-24）。
 
 ## 另见
 
-家人：父亲 [[Malki-fils-d-Ianna|Malkī]]。
+家人：父亲 [[Malki-fils-d-Ianna|Malkī]]（玛勒基¯）。
 
-儿子：[[Mattat-pere-de-ʿEli|Mattāth]]。
+儿子：[[Mattat-pere-de-ʿEli|Mattāth]]（玛特塔¯思）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Lewi-fils-de-Shimʿon|Léwī，Shimʿōn 的儿子]]
-- [[Lewi-fils-de-Yaʿaqov|Léwī，Yaʿăqov 的儿子]]
+- [[Lewi-fils-de-Shimʿon|Léwī（莱威¯），Shimʿōn（席姆俄¯恩）的儿子]]
+- [[Lewi-fils-de-Yaʿaqov|Léwī（莱威¯），Yaʿăqov（雅亚˘廓弗）的儿子]]
 
 ## 我们从哪里知道
 

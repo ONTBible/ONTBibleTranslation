@@ -1,4 +1,4 @@
-# Ḥattūsh，Shəmaʿyāh 的儿子
+# Ḥattūsh（海特图¯什），Shəmaʿyāh（舍玛鄂雅¯°）的儿子
 
 ## 读音
 
@@ -9,29 +9,29 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *tt*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥattūsh* / חַטּוּשׁ）。我们不知道这个名字是什么意思。
+（*Ḥattūsh* / חַטּוּשׁ）（海特图¯什）。我们不知道这个名字是什么意思。
 
-## 他是和 ʿÈzřāʾ 一起走的吗？
+## 他是和 ʿÈzřāʾ（爱兹喇¯′）一起走的吗？
 
-Ḥattūsh 是 [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]] 的头一个儿子，[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] 的孙子（*历代志上* 3:22）。他们家是 [[Dawid|Dāwid]] 的后代。
+Ḥattūsh（海特图¯什）是 [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（舍玛鄂雅¯°）的头一个儿子，[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（舍桦恩雅¯°）的孙子（*历代志上* 3:22）。他们家是 [[Dawid|Dāwid]]（达¯威德）的后代。
 
-在 [[Paras|Pāřas]] 王 [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] 的时候，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 和一些家族首领一起离开 [[Bavel|Bāvèl]]。其中一位是这样记的：“[[Dawid|Dāwid]] *的子孙：[[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*”。接下来的几个字是：“[[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] *的子孙*”（*以斯拉记* 8:2-3）。名字相同，家族相同，如果最后这几个字说的还是他，那么连祖先也相同。也许是同一个人。
+在 [[Paras|Pāřas]]（帕¯喇斯）王 [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]（阿尔塔合沙斯塔¯′）的时候，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）和一些家族首领一起离开 [[Bavel|Bāvèl]]（巴¯苇勒）。其中一位是这样记的：“[[Dawid|Dāwid]]（达¯威德）*的子孙：[[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*（海特图¯什）”。接下来的几个字是：“[[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]（舍桦恩雅¯°）*的子孙*”（*以斯拉记* 8:2-3）。名字相同，家族相同，如果最后这几个字说的还是他，那么连祖先也相同。也许是同一个人。
 
 ## 另见
 
-家人：父亲 [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]。
+家人：父亲 [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（舍玛鄂雅¯°）。
 
-兄弟：[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]、[[Bariaḥ|Bāřīaḥ]]、[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] 和 [[Shafat-fils-de-Shemaʿyah|Shāfāt]]。
+兄弟：[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]（易格阿¯勒）、[[Bariaḥ|Bāřīaḥ]]（巴¯哩¯娅合）、[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（讷亚尔雅¯°）和 [[Shafat-fils-de-Shemaʿyah|Shāfāt]]（沙¯法¯特）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh，Ḥăshavnəyāh 的儿子]]
-- [[Ḥattush-kohen-chef-de-famille|Ḥattūsh，作家族首领的 kohén]]
-- [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh，和 ʿÈzřāʾ 一起上去的人]]
+- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh（海特图¯什），Ḥăshavnəyāh（海˘沙弗讷雅¯°）的儿子]]
+- [[Ḥattush-kohen-chef-de-famille|Ḥattūsh（海特图¯什），作家族首领的 kohén（科亥恩）]]
+- [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh（海特图¯什），和 ʿÈzřāʾ（爱兹喇¯′）一起上去的人]]
 
 ## 我们从哪里知道
 

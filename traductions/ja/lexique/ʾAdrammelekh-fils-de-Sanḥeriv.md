@@ -1,4 +1,4 @@
-# ʾAdřammèlèkh、Sanḥéřīvの息子
+# ʾAdřammèlèkh（アㇳ゙ラㇺメレ゚ッㇸ）、Sanḥéřīv（サンʿヘーリーヴ）の息子
 
 ## 発音
 
@@ -9,27 +9,27 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *mm*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾAdřammèlèkh* / אַדְרַמֶּלֶךְ)。この名は「Adarは君主である」という意味かもしれません。Adarは神の名です。[[Sefarwayim|Səfařwayim]]の人々の神の一つも[[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]という名で、彼らはその神のために自分の子どもを焼いていました（*列王記下* 17:31）。
+(*ʾAdřammèlèkh* / אַדְרַמֶּלֶךְ)（アㇳ゙ラㇺメレ゚ッㇸ）。この名は「Adarは君主である」という意味かもしれません。Adarは神の名です。[[Sefarwayim|Səfařwayim]]（セ˘ファㇽワイィㇺ）の人々の神の一つも[[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]（アㇳ゙ラㇺメレ゚ッㇸ）という名で、彼らはその神のために自分の子どもを焼いていました（*列王記下* 17:31）。
 
 ## 父を殺す
 
-[[Sanḥeriv|Sanḥéřīv]]は、[[Yerushalayim|Yəřūshālayim]]の前でしくじり、[[Ninweh|Nīnəwéh]]に帰って来ました。彼は自分の神[[Nisrokh|Nisřokh]]の家でひれ伏しています。ʾAdřammèlèkhとその兄弟[[Sarʾetser|Sařʾètsèř]]は、「*彼を剣で打った*」（*列王記下* 19:37）。
+[[Sanḥeriv|Sanḥéřīv]]（サンʿヘーリーヴ）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の前でしくじり、[[Ninweh|Nīnəwéh]]（ニーネ˘ウェー）に帰って来ました。彼は自分の神[[Nisrokh|Nisřokh]]（ニㇲロッㇹ）の家でひれ伏しています。ʾAdřammèlèkh（アㇳ゙ラㇺメレ゚ッㇸ）とその兄弟[[Sarʾetser|Sařʾètsèř]]（サㇽエツェㇽ）は、「*彼を剣で打った*」（*列王記下* 19:37）。
 
-[[Yeshaʿyahu|Yəshaʿyāhū]]はそれを告げていました。この男は自分の国で剣に倒れる、と（*列王記下* 19:7）。二人の息子は[[ʾArarat|ʾĂřāřāt]]の地へ逃れます。ʾAdřammèlèkhは**mèlèkh**になりません。治めるのは別の兄弟です。
+[[Yeshaʿyahu|Yəshaʿyāhū]]（イェ˘シャʿァヤーフー）はそれを告げていました。この男は自分の国で剣に倒れる、と（*列王記下* 19:7）。二人の息子は[[ʾArarat|ʾĂřāřāt]]（ア˘ラーラーㇳ）の地へ逃れます。ʾAdřammèlèkh（アㇳ゙ラㇺメレ゚ッㇸ）は**mèlèkh**（メレ゚ッㇸ）になりません。治めるのは別の兄弟です。
 
 ## あわせて読む
 
-家：父[[Sanḥeriv|Sanḥéřīv]]。
+家：父[[Sanḥeriv|Sanḥéřīv]]（サンʿヘーリーヴ）。
 
-兄弟：[[Sarʾetser|Sařʾètsèř]]、[[ʾEsar-Ḥaddon|ʾÉsař-Ḥaddōn]]。
+兄弟：[[Sarʾetser|Sařʾètsèř]]（サㇽエツェㇽ）、[[ʾEsar-Ḥaddon|ʾÉsař-Ḥaddōn]]（エーサㇽ＝ʿハッドーン）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh、Səfařwayimの人々の神]]
+- [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh（アㇳ゙ラㇺメレ゚ッㇸ）、Səfařwayim（セ˘ファㇽワイィㇺ）の人々の神]]
 
 ## どうして分かるのか
 

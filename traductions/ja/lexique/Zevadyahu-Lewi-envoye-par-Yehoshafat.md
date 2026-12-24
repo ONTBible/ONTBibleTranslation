@@ -1,4 +1,4 @@
-# Zəvadyāhū、Yəhōshāfātに遣わされたLéwī
+# Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）
 
 ## 発音
 
@@ -9,22 +9,22 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zəvadyāhū* / זְבַדְיָהוּ)は「**YHWH**は与えた」という意味です。
+(*Zəvadyāhū* / זְבַדְיָהוּ)（ゼ˘ヴァㇳ゙ヤーフー）は「**YHWH**は与えた」という意味です。
 
 ## 九人の三番目
 
-Zəvadyāhūは、[[Lewi|Léwī]]の人、つまり聖所で仕える部族の人です。**mèlèkh**の[[Yehoshafat|Yəhōshāfāt]]は彼を、ほかの十五人とともに、[[Yehudah|Yəhūdāh]]の町々で民に教えるために送ります。[[Lewi|Ləwiyyim]]の中では、[[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū]]と[[Netanyahu-de-la-tribu-de-Lewi|Nəthanyāhū]]の後、三番目に名が挙がります（*歴代誌下* 17:8）。
+Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）は、[[Lewi|Léwī]]（レ゚ーウィー）の人、つまり聖所で仕える部族の人です。**mèlèkh**（メレ゚ッㇸ）の[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）は彼を、ほかの十五人とともに、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の町々で民に教えるために送ります。[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の中では、[[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū]]（シェ˘マʿァヤーフー）と[[Netanyahu-de-la-tribu-de-Lewi|Nəthanyāhū]]（ネ˘サ゚ンヤーフー）の後、三番目に名が挙がります（*歴代誌下* 17:8）。
 
-同じ**mèlèkh**には、[[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]という名の高い役人もいます。[[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl]]の息子で、王国の事を任されています（*歴代誌下* 19:11）。同じ人だと示すものは何もありません。
+同じ**mèlèkh**（メレ゚ッㇸ）には、[[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]（ゼ˘ヴァㇳ゙ヤーフー）という名の高い役人もいます。[[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の息子で、王国の事を任されています（*歴代誌下* 19:11）。同じ人だと示すものは何もありません。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū、Məshèlèmyāhūの息子]]
-- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū、Yishmāʿéʾlの息子]]
+- [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
+- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の息子]]
 
 ## どうして分かるのか
 

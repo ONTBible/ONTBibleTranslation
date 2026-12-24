@@ -1,4 +1,4 @@
-# ʾĂviyyāh，Bèkhèř 的儿子
+# ʾĂviyyāh（阿˘维伊雅¯°），Bèkhèř（别淮尔）的儿子
 
 ## 读音
 
@@ -9,32 +9,32 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂviyyāh* / אֲבִיָּה）。这个名字的意思是“Yāh 是我的父亲”。Yāh 是 **YHWH** 的简短形式。
+（*ʾĂviyyāh* / אֲבִיָּה）（阿˘维伊雅¯°）。这个名字的意思是“Yāh 是我的父亲”。Yāh 是 **YHWH** 的简短形式。
 
 ## 九个里的第七个
 
-在这份名单里，[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] 的儿子 [[Bekher-fils-de-Binyamin|Bèkhèř]] 有九个儿子。ʾĂviyyāh 是第七个（*历代志上* 7:8）。从他们几个传下来的，有 20200 名战士（*历代志上* 7:9）。
+在这份名单里，[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）的儿子 [[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）有九个儿子。ʾĂviyyāh（阿˘维伊雅¯°）是第七个（*历代志上* 7:8）。从他们几个传下来的，有 20200 名战士（*历代志上* 7:9）。
 
-叫这个名字的人很不一样：一位 [[ʾAviyyah-fils-de-Reḥavʿam|Yəhūdāh 的 mèlèkh]]，就是王；一个 [[ʾAviyyah-fils-de-Shemuʾel|Shəmūʾél 的儿子]]；还有一个[[ʾAviyyah-femme-de-Ḥetsron|女人]]。
+叫这个名字的人很不一样：一位 [[ʾAviyyah-fils-de-Reḥavʿam|Yəhūdāh（耶胡¯达¯°）的 mèlèkh（麦列赫）]]，就是王；一个 [[ʾAviyyah-fils-de-Shemuʾel|Shəmūʾél（舍穆¯埃勒）的儿子]]；还有一个[[ʾAviyyah-femme-de-Ḥetsron|女人]]。
 
 ## 另见
 
-家人：父亲 [[Bekher-fils-de-Binyamin|Bèkhèř]]。
+家人：父亲 [[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）。
 
-兄弟：[[Zemirah|Zəmīřāh]]、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]、[[ʿOmri-fils-de-Bekher|ʿOmřī]]、[[Yeremot-fils-de-Bekher|Yəřémōth]]、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] 和 [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]。
+兄弟：[[Zemirah|Zəmīřāh]]（泽米¯喇¯°）、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（约¯亚¯什）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（俄姆哩¯）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（耶嘞摩¯思）、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]（亚˘纳¯梭¯思）和 [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（亚¯列麦思）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh，Ḥètsřōn 的妻子]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh，Shəmūʾél 的儿子]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh，Yāřovʿām 的儿子]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh，Řəḥavʿām 的儿子]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh，第八班的 kohén]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh，从 Bāvèl 回来的 kohén]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh（阿˘维伊雅¯°），Ḥètsřōn（鹤茨啰¯恩）的妻子]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh（阿˘维伊雅¯°），Shəmūʾél（舍穆¯埃勒）的儿子]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh（阿˘维伊雅¯°），Yāřovʿām（雅¯啰弗亚¯姆）的儿子]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh（阿˘维伊雅¯°），Řəḥavʿām（叻海弗亚¯姆）的儿子]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh（阿˘维伊雅¯°），第八班的 kohén（科亥恩）]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh（阿˘维伊雅¯°），从 Bāvèl（巴¯苇勒）回来的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

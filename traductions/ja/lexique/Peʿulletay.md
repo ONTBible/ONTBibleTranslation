@@ -1,4 +1,4 @@
-# Pəʿulləthay
+# Pəʿulləthay（ペ˘ʿウッレ゚˘サ゚ィ）
 
 ## 発音
 
@@ -10,19 +10,19 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *ll*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pəʿulləthay* / פְּעֻלְּתַי)は、「働き」という意味のヘブライ語から来ています。
+(*Pəʿulləthay* / פְּעֻלְּתַי)（ペ˘ʿウッレ゚˘サ゚ィ）は、「働き」という意味のヘブライ語から来ています。
 
 ## 八番目、そしてその理由
 
-Pəʿulləthayで、[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]の息子たちの名簿は終わります。本文はちょうどここで足を止め、これほど大きな家族のわけを説明します。「***ʾĔlohīm**が彼を祝福したからである*」（*歴代誌上* 26:5）。ここで思い出されるのが、**YHWH**の聖なる箱が、この人のところに三か月とどまったことです（*サムエル記下* 6:11）。Pəʿulləthayは八人のいちばん下です。聖書でこの名を持つ人は、ほかにいません。
+Pəʿulləthay（ペ˘ʿウッレ゚˘サ゚ィ）で、[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子たちの名簿は終わります。本文はちょうどここで足を止め、これほど大きな家族のわけを説明します。「***ʾĔlohīm**（エ˘ロ゚ヒーㇺ）が彼を祝福したからである*」（*歴代誌上* 26:5）。ここで思い出されるのが、**YHWH**の聖なる箱が、この人のところに三か月とどまったことです（*サムエル記下* 6:11）。Pəʿulləthay（ペ˘ʿウッレ゚˘サ゚ィ）は八人のいちばん下です。聖書でこの名を持つ人は、ほかにいません。
 
 ## あわせて読む
 
-家：父[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]。
+家：父[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）。
 
-兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]、[[Sakhar|Sākhāř]]、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]。
+兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Sakhar|Sākhāř]]（サーッハーㇽ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（イィッサーッハーㇽ）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]（ʿアㇺミーエーㇽ゚）。
 
 ## どうして分かるのか
 

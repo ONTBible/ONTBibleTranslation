@@ -1,4 +1,4 @@
-# Sekoundos
+# Sekoundos（セクーンドㇲ′）
 
 ## 発音
 
@@ -7,15 +7,15 @@
 - *s*：いつも「サ」の最初の音です。語の終わりでも聞こえますが、後ろに「ウ」はつけません。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Sekoundos* / Σεκοῦνδος)は、ラテン語の名*secundus*、「二番目」をギリシア語風に書いたものです。家の二番目の子を、こう呼ぶことがありました。日本の「二郎」のような名です。
+(*Sekoundos* / Σεκοῦνδος)（セクーンドㇲ′）は、ラテン語の名*secundus*、「二番目」をギリシア語風に書いたものです。家の二番目の子を、こう呼ぶことがありました。日本の「二郎」のような名です。
 
-## Thessalonikēの二人目
+## Thessalonikē（セ゚ッサロ゚ニケー′）の二人目
 
-Sekoundosは、[[Makedonia]]の大きな港町[[Thessalonike|Thessalonikē]]の人です。[[Shaʾul-de-Tarsos|Shāʾūl]]とともに、[[Yerushalayim|Yəřūshālayim]]へ向けて出発します。一覧は道連れを土地ごとに並べています。[[Thessalonike|Thessalonikē]]からは二人、まず[[Aristarkhos]]、それから彼です（*使徒言行録* 20:4）。
+Sekoundos（セクーンドㇲ′）は、[[Makedonia]]（マケドニア′）の大きな港町[[Thessalonike|Thessalonikē]]（セ゚ッサロ゚ニケー′）の人です。[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）とともに、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ向けて出発します。一覧は道連れを土地ごとに並べています。[[Thessalonike|Thessalonikē]]（セ゚ッサロ゚ニケー′）からは二人、まず[[Aristarkhos]]（アリㇲタㇽッホㇲ′）、それから彼です（*使徒言行録* 20:4）。
 
-[[Aristarkhos]]はこの後も何度か出てきます。Sekoundosは、もう出てきません。ほかの人たちとともに[[Troas|Trōas]]で[[Shaʾul-de-Tarsos|Shāʾūl]]を待ったこと（*使徒言行録* 20:5）、分かっているのはそれだけです。
+[[Aristarkhos]]（アリㇲタㇽッホㇲ′）はこの後も何度か出てきます。Sekoundos（セクーンドㇲ′）は、もう出てきません。ほかの人たちとともに[[Troas|Trōas]]（ㇳローアㇲ′）で[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）を待ったこと（*使徒言行録* 20:5）、分かっているのはそれだけです。
 
 ## どうして分かるのか
 

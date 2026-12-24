@@ -1,30 +1,30 @@
-# Nèfèg，Yitshāř 的儿子
+# Nèfèg（聂斐格），Yitshāř（易茨哈¯尔）的儿子
 
 ## 读音
 
 *NÊ-fêg*——重音在 *NÊ*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Nèfèg* / נֶפֶג）。我们不知道这个名字是什么意思。[[Dawid|Dāwid]] 有一个儿子也叫这个名字。
+（*Nèfèg* / נֶפֶג）（聂斐格）。我们不知道这个名字是什么意思。[[Dawid|Dāwid]]（达¯威德）有一个儿子也叫这个名字。
 
 ## 反叛者的兄弟
 
-Nèfèg 只被提到一次，夹在他两个兄弟中间：“[[Yitshar|Yitshāř]] *的儿子是 [[Qoraḥ|Qořaḥ]]、Nèfèg 和 [[Zikhri-fils-de-Yitshar|Zikhřī]]*”（*出埃及记* 6:21）。
+Nèfèg（聂斐格）只被提到一次，夹在他两个兄弟中间：“[[Yitshar|Yitshāř]]（易茨哈¯尔）*的儿子是 [[Qoraḥ|Qořaḥ]]（廓喇合）、Nèfèg（聂斐格）和 [[Zikhri-fils-de-Yitshar|Zikhřī]]*（济赫哩¯）”（*出埃及记* 6:21）。
 
-长子 [[Qoraḥ|Qořaḥ]] 后来在荒漠里起来反对 [[Mosheh|Moshèh]]。名单接着写 [[Qoraḥ|Qořaḥ]] 的儿子，然后转到别的人。它没有给 Nèfèg 写上任何孩子，反叛的故事也没有提到他。所以我们不知道他站在哪一边。
+长子 [[Qoraḥ|Qořaḥ]]（廓喇合）后来在荒漠里起来反对 [[Mosheh|Moshèh]]（摩榭°）。名单接着写 [[Qoraḥ|Qořaḥ]]（廓喇合）的儿子，然后转到别的人。它没有给 Nèfèg（聂斐格）写上任何孩子，反叛的故事也没有提到他。所以我们不知道他站在哪一边。
 
 ## 另见
 
-家人：父亲 [[Yitshar|Yitshāř]]。
+家人：父亲 [[Yitshar|Yitshāř]]（易茨哈¯尔）。
 
-兄弟：[[Qoraḥ|Qořaḥ]]、[[Zikhri-fils-de-Yitshar|Zikhřī]] 和 [[Shelomit-fils-de-Yitshar|Shəlomīth]]。
+兄弟：[[Qoraḥ|Qořaḥ]]（廓喇合）、[[Zikhri-fils-de-Yitshar|Zikhřī]]（济赫哩¯）和 [[Shelomit-fils-de-Yitshar|Shəlomīth]]（舍罗米¯思）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Nefeg-fils-de-Dawid|Nèfèg，Dāwid 的儿子]]
+- [[Nefeg-fils-de-Dawid|Nèfèg（聂斐格），Dāwid（达¯威德）的儿子]]
 
 ## 我们从哪里知道
 

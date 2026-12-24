@@ -1,4 +1,4 @@
-# ʾÈlyəhōʿénay、Məshèlèmyāhūの息子
+# ʾÈlyəhōʿénay（エㇽ゚イェ˘ホーʿエーナィ）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子
 
 ## 発音
 
@@ -9,25 +9,25 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÈlyəhōʿénay* / אֶלְיְהוֹעֵינַי)は「わたしの目は**YHWH**に向かう」という意味です。
+(*ʾÈlyəhōʿénay* / אֶלְיְהוֹעֵינַי)（エㇽ゚イェ˘ホーʿエーナィ）は「わたしの目は**YHWH**に向かう」という意味です。
 
 ## 七人の最後
 
-[[Meshelemyahu|Məshèlèmyāhū]]のまわりには七人の息子がいて、ʾÈlyəhōʿénayは末の子です（*歴代誌上* 26:3）。彼の名は、目のことを言っています。彼の仕事は、その目を開けておくことです。この家族は**YHWH**の家の門を見張っているのです。別の[[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]]は、何百年も後の人です。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]とともに、二百人を[[Bavel|Bāvèl]]から連れ帰ります（*エズラ記* 8:4）。
+[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）のまわりには七人の息子がいて、ʾÈlyəhōʿénay（エㇽ゚イェ˘ホーʿエーナィ）は末の子です（*歴代誌上* 26:3）。彼の名は、目のことを言っています。彼の仕事は、その目を開けておくことです。この家族は**YHWH**の家の門を見張っているのです。別の[[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]]（エㇽ゚イェ˘ホーʿエーナィ）は、何百年も後の人です。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに、二百人を[[Bavel|Bāvèl]]（バーヴェㇽ゚）から連れ帰ります（*エズラ記* 8:4）。
 
 ## あわせて読む
 
-家：父[[Meshelemyahu|Məshèlèmyāhū]]。
+家：父[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）。
 
-兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]、[[Yatniʾel|Yathnīʾél]]、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]。
+兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]（ゼ˘ヴァㇳ゙ヤーフー）、[[Yatniʾel|Yathnīʾél]]（ヤㇲ゚ニーエーㇽ゚）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（イェ˘ホーʿハーナーン）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay、Zəřaḥyāhの息子]]
+- [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay（エㇽ゚イェ˘ホーʿエーナィ）、Zəřaḥyāh（ゼ˘ラʿㇵヤー）の息子]]
 
 ## どうして分かるのか
 

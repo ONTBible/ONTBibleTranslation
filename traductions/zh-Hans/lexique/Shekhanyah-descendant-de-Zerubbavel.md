@@ -1,4 +1,4 @@
-# Shəkhanyāh，Zəřubbāvèl 的后代
+# Shəkhanyāh（舍桦恩雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的后代
 
 ## 读音
 
@@ -10,32 +10,32 @@
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shəkhanyāh* / שְׁכַנְיָה）。这个名字的意思是“**YHWH** 住下了”，他来安家了。它的结尾是 *Yāh*，**YHWH** 的简短形式。
+（*Shəkhanyāh* / שְׁכַנְיָה）（舍桦恩雅¯°）。这个名字的意思是“**YHWH** 住下了”，他来安家了。它的结尾是 *Yāh*，**YHWH** 的简短形式。
 
 ## 名单由他接下去
 
-这一章在一节里提到四个家族。三个到那里就停了，只有 Shəkhanyāh 家继续写下去：他的儿子 [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]，然后是这个儿子的儿子们（*历代志上* 3:21-22）。
+这一章在一节里提到四个家族。三个到那里就停了，只有 Shəkhanyāh（舍桦恩雅¯°）家继续写下去：他的儿子 [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（舍玛鄂雅¯°），然后是这个儿子的儿子们（*历代志上* 3:21-22）。
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 从 [[Bavel|Bāvèl]] 上来的时候，同行的有 [[Dawid|Dāwid]] 家的一个 [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]。他的名字后面紧跟着“*属于 Shəkhanyāh 的子孙*”几个字（*以斯拉记* 8:2-3）。而我们这个 Shəkhanyāh 正好有一个孙子叫 [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]。说的也许是同一家。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）从 [[Bavel|Bāvèl]]（巴¯苇勒）上来的时候，同行的有 [[Dawid|Dāwid]]（达¯威德）家的一个 [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]（海特图¯什）。他的名字后面紧跟着“*属于 Shəkhanyāh（舍桦恩雅¯°）的子孙*”几个字（*以斯拉记* 8:2-3）。而我们这个 Shəkhanyāh（舍桦恩雅¯°）正好有一个孙子叫 [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（海特图¯什）。说的也许是同一家。
 
 ## 另见
 
-家人：父亲 [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]。
+家人：父亲 [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°）。
 
-兄弟：[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]、[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]、[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]、[[ʾArnan|ʾAřnān]] 和 [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]。
+兄弟：[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]（珀拉特雅¯°）、[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]（耶沙鄂雅¯°）、[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]（叻法¯雅¯°）、[[ʾArnan|ʾAřnān]]（阿尔纳¯恩）和 [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]（俄瓦德雅¯°）。
 
-儿子：[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]。
+儿子：[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（舍玛鄂雅¯°）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh，ʾĀřaḥ 的儿子]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh，Yaḥăzīʾél 的儿子]]
-- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh，Yəḥīʾél 的儿子]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh，和 Pařʿosh 一起点名的人]]
+- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh（舍桦恩雅¯°），ʾĀřaḥ（阿¯喇合）的儿子]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh（舍桦恩雅¯°），Yaḥăzīʾél（雅海˘济¯埃勒）的儿子]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh（舍桦恩雅¯°），Yəḥīʾél（耶希¯埃勒）的儿子]]
+- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh（舍桦恩雅¯°），和 Pařʿosh（帕尔俄什）一起点名的人]]
 
 ## 我们从哪里知道
 

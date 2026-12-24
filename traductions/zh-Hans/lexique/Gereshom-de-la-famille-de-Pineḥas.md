@@ -1,4 +1,4 @@
-# Pīnəḥās 家族的 Géřəshom
+# Pīnəḥās（皮¯讷海¯斯）家族的 Géřəshom（盖叻硕姆）
 
 ## 读音
 
@@ -10,21 +10,21 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *m*：要发出来：先发 *o*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（[[Gereshom-fils-de-Mosheh|Géřəshom]] / גֵּרְשֹׁם）。[[Mosheh|Moshèh]] 的一个儿子叫 [[Gereshom-fils-de-Mosheh|Géřəshom]]。说到那个儿子时，文本把这个名字和 *géř* 连在一起，就是住在别人中间的外乡人（*出埃及记* 2:22）。
+（[[Gereshom-fils-de-Mosheh|Géřəshom]]（盖叻硕姆） / גֵּרְשֹׁם）。[[Mosheh|Moshèh]]（摩榭°）的一个儿子叫 [[Gereshom-fils-de-Mosheh|Géřəshom]]（盖叻硕姆）。说到那个儿子时，文本把这个名字和 *géř* 连在一起，就是住在别人中间的外乡人（*出埃及记* 2:22）。
 
 ## 名单上的第一个
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 从 [[Bavel|Bāvèl]] 上来的时候，写下了和他同行的首领的名字。Géřəshom 排在最前面。他是 [[ʾAharon|ʾAhăřon]] 的孙子 [[Pinḥas|Pīnəḥās]] 的后代（*以斯拉记* 8:2）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 也是 [[Pinḥas|Pīnəḥās]] 的后代：他们同属一支 **kohănīm**，就是在圣所里供职的人。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）从 [[Bavel|Bāvèl]]（巴¯苇勒）上来的时候，写下了和他同行的首领的名字。Géřəshom（盖叻硕姆）排在最前面。他是 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的孙子 [[Pinḥas|Pīnəḥās]]（皮¯讷海¯斯）的后代（*以斯拉记* 8:2）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）也是 [[Pinḥas|Pīnəḥās]]（皮¯讷海¯斯）的后代：他们同属一支 **kohănīm**（科哈˘尼¯姆），就是在圣所里供职的人。
 
-后面的家族，名单都数了男人有多少。Géřəshom 的家族，名单没有给出数目。
+后面的家族，名单都数了男人有多少。Géřəshom（盖叻硕姆）的家族，名单没有给出数目。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Gereshom-fils-de-Mosheh|Géřəshom，Moshèh 的儿子]]
+- [[Gereshom-fils-de-Mosheh|Géřəshom（盖叻硕姆），Moshèh（摩榭°）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Māřéshāh，Ḥèvřōn 的父亲
+# Māřéshāh（玛¯嘞沙¯°），Ḥèvřōn（鹤弗啰¯恩）的父亲
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Māřéshāh* / מָרֵשָׁה）。我们不知道这个名字是什么意思。它也是 [[Yehudah|Yəhūdāh]] 一座城的名字，在低地的丘陵间。
+（*Māřéshāh* / מָרֵשָׁה）（玛¯嘞沙¯°）。我们不知道这个名字是什么意思。它也是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）一座城的名字，在低地的丘陵间。
 
 ## 跳过了一步的句子
 
-这一节先说 [[Meshaʿ-fils-de-Kalev|Méshāʿ]]，[[Kalev-fils-de-Ḥetsron|Kālév]] 的长子，[[Zif|Zīf]] 的父亲。接着说：“*还有 Māřéshāh 的儿子们，他是 [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] 的父亲*”（*历代志上* 2:42）。它没有说 Māřéshāh 是谁的儿子。通常人们把他归在 [[Meshaʿ-fils-de-Kalev|Méshāʿ]] 名下。
+这一节先说 [[Meshaʿ-fils-de-Kalev|Méshāʿ]]（梅沙¯鄂），[[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）的长子，[[Zif|Zīf]]（济¯夫）的父亲。接着说：“*还有 Māřéshāh（玛¯嘞沙¯°）的儿子们，他是 [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]（鹤弗啰¯恩）的父亲*”（*历代志上* 2:42）。它没有说 Māřéshāh（玛¯嘞沙¯°）是谁的儿子。通常人们把他归在 [[Meshaʿ-fils-de-Kalev|Méshāʿ]]（梅沙¯鄂）名下。
 
-同名的那座城有城墙，是王 [[Reḥavʿam|Řəḥavʿām]] 修建的（*历代志下* 11:8）。这卷书在别处给 [[Mareshah-fils-de-Laʿdah|Māřéshāh]] 说出另一个父亲：[[Laʿdah|Laʿdāh]]（*历代志上* 4:21）。
+同名的那座城有城墙，是王 [[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆）修建的（*历代志下* 11:8）。这卷书在别处给 [[Mareshah-fils-de-Laʿdah|Māřéshāh]]（玛¯嘞沙¯°）说出另一个父亲：[[Laʿdah|Laʿdāh]]（拉鄂达¯°；*历代志上* 4:21）。
 
 ## 另见
 
-家人：父亲 [[Meshaʿ-fils-de-Kalev|Méshāʿ]]。
+家人：父亲 [[Meshaʿ-fils-de-Kalev|Méshāʿ]]（梅沙¯鄂）。
 
-儿子：[[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]。
+儿子：[[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]（鹤弗啰¯恩）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Mareshah-fils-de-Laʿdah|Māřéshāh，Laʿdāh 的儿子]]
+- [[Mareshah-fils-de-Laʿdah|Māřéshāh（玛¯嘞沙¯°），Laʿdāh（拉鄂达¯°）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʾAshshūřim
+# ʾAshshūřim（アッシューリㇺ）
 
 ## 発音
 
@@ -11,21 +11,21 @@
 - *m*：はっきり聞こえます。「イ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *shsh*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾAshshūřim* / אַשּׁוּרִם)。この名は、民の名のように複数形になっています。
+(*ʾAshshūřim* / אַשּׁוּרִם)（アッシューリㇺ）。この名は、民の名のように複数形になっています。
 
 ## 荒れ野の親類
 
-[[ʾAvraham|ʾAvřāhām]]は年老いてから、[[Qeturah|Qətūřāh]]とのあいだにさらに息子たちをもうけました。その一人が、[[Dedan-fils-de-Yoqshan|Dədān]]の父[[Yoqshan|Yoqshān]]です。そして[[Dedan-fils-de-Yoqshan|Dədān]]から三つの集団が出ます。「*ʾAshshūřim、[[Letushim|Lətūshīm]]、[[Leʾummim|Ləʾummīm]]*」です（*創世記* 25:3）。
+[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）は年老いてから、[[Qeturah|Qətūřāh]]（ʿケ˘トゥーラー）とのあいだにさらに息子たちをもうけました。その一人が、[[Dedan-fils-de-Yoqshan|Dədān]]（デ˘ダーン）の父[[Yoqshan|Yoqshān]]（ヨʿㇰシャーン）です。そして[[Dedan-fils-de-Yoqshan|Dədān]]（デ˘ダーン）から三つの集団が出ます。「*ʾAshshūřim（アッシューリㇺ）、[[Letushim|Lətūshīm]]（レ゚˘トゥーシーㇺ）、[[Leʾummim|Ləʾummīm]]*（レ゚˘ウㇺミーㇺ）」です（*創世記* 25:3）。
 
-おそらく、[[Dedan-fils-de-Yoqshan|Dədān]]と同じく荒れ野の人々だったのでしょう。本文はそれ以上語っていません。
+おそらく、[[Dedan-fils-de-Yoqshan|Dədān]]（デ˘ダーン）と同じく荒れ野の人々だったのでしょう。本文はそれ以上語っていません。
 
-彼らの名は、[[Ḥiddeqel|Ḥiddèqèl]]、つまりティグリス川のほとりに築かれた大帝国[[ʾAssur|ʾAshshūř]]の名に似ています。同じ民だと示すものは何もありません。
+彼らの名は、[[Ḥiddeqel|Ḥiddèqèl]]（ʿヒッデʿケㇽ゚）、つまりティグリス川のほとりに築かれた大帝国[[ʾAssur|ʾAshshūř]]（アッシューㇽ）の名に似ています。同じ民だと示すものは何もありません。
 
 ## あわせて読む
 
-父：[[Dedan-fils-de-Yoqshan|Dədān]]。その父：[[Yoqshan|Yoqshān]]。一家の母：[[Qeturah|Qətūřāh]]。
+父：[[Dedan-fils-de-Yoqshan|Dədān]]（デ˘ダーン）。その父：[[Yoqshan|Yoqshān]]（ヨʿㇰシャーン）。一家の母：[[Qeturah|Qətūřāh]]（ʿケ˘トゥーラー）。
 
 ## どうして分かるのか
 

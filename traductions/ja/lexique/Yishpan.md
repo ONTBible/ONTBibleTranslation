@@ -1,4 +1,4 @@
-# Yishpān
+# Yishpān（イィㇱパーン）
 
 ## 発音
 
@@ -7,19 +7,19 @@
 - *sh*：「シャ」の最初の音です。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yishpān* / יִשְׁפָּן)。この名の意味は分かっていません。
+(*Yishpān* / יִשְׁפָּן)（イィㇱパーン）。この名の意味は分かっていません。
 
 ## 十一人兄弟の最初
 
-Yishpānは、[[Shashaq|Shāshāq]]の息子たちの先頭に挙げられています（*歴代誌上* 8:22）。長子だとは書かれていませんが、こうした一覧では、最初に挙げられる人はたいてい長子です。その後に、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]まで十人の兄弟が続きます。一家はみな[[Binyamin|Binyāmin]]の部族の人です。[[Yerushalayim|Yəřūshālayim]]に住み着いた家々の中に数えられています（*歴代誌上* 8:28）。
+Yishpān（イィㇱパーン）は、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の息子たちの先頭に挙げられています（*歴代誌上* 8:22）。長子だとは書かれていませんが、こうした一覧では、最初に挙げられる人はたいてい長子です。その後に、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）まで十人の兄弟が続きます。一家はみな[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の人です。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住み着いた家々の中に数えられています（*歴代誌上* 8:28）。
 
 ## あわせて読む
 
-家：父[[Shashaq|Shāshāq]]。
+家：父[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）。
 
-兄弟：[[ʿEver-fils-de-Shashaq|ʿÉvèř]]、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]、[[Zikhri-fils-de-Shashaq|Zikhřī]]、[[Ḥanan-fils-de-Shashaq|Ḥānān]]、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]、[[ʿElam-fils-de-Shashaq|ʿÉlām]]、[[ʿAntotiyyah|ʿAnthothiyyāh]]、[[Yifdeyah|Yifdəyāh]]、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]。
+兄弟：[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|Yifdəyāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# ʾĔlīfèlèt、Ḥāshumの一族の人
+# ʾĔlīfèlèt（エ˘リ゚ーフェレ゚ㇳ）、Ḥāshum（ʿハーシュㇺ）の一族の人
 
 ## 発音
 
@@ -7,21 +7,21 @@
 - *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
 - *t*：語の終わりでも聞こえます。「ト」のように母音をつけず、*t*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĔlīfèlèt* / אֱלִיפֶלֶט)は「神は救出だ」という意味です。
+(*ʾĔlīfèlèt* / אֱלִיפֶלֶט)（エ˘リ゚ーフェレ゚ㇳ）は「神は救出だ」という意味です。
 
-## ʿÈzřāʾの時代の二人のʾĔlīfèlèt
+## ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の時代の二人のʾĔlīfèlèt（エ˘リ゚ーフェレ゚ㇳ）
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]とともに[[Bavel|Bāvèl]]から[[Yerushalayim|Yəřūshālayim]]へ旅をする[[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]]がいますが、その人は[[ʾAdoniqam|ʾĂdonīqām]]の家族です（*エズラ記* 8:13）。こちらは[[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]の家族です。この家族でよその国の女性と結婚した七人の、四番目です（*エズラ記* 10:33）。家族の人々は、ずっと前に[[Zerubbavel|Zəřubbāvèl]]とともに帰っていました。223人です（*エズラ記* 2:19）。[[Dawid|Dāwid]]の息子の一人も、もうこの名を持っていました（*サムエル記下* 5:16）。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）から[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ旅をする[[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]]（エ˘リ゚ーフェレ゚ㇳ）がいますが、その人は[[ʾAdoniqam|ʾĂdonīqām]]（ア˘ドニーʿカーㇺ）の家族です（*エズラ記* 8:13）。こちらは[[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]（ʿハーシュㇺ）の家族です。この家族でよその国の女性と結婚した七人の、四番目です（*エズラ記* 10:33）。家族の人々は、ずっと前に[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）とともに帰っていました。223人です（*エズラ記* 2:19）。[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子の一人も、もうこの名を持っていました（*サムエル記下* 5:16）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt、ʾĂdonīqāmの一族の人]]
-- [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt、ʾĂḥasbayの息子]]
-- [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt、ʿÉshèqの息子]]
+- [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt（エ˘リ゚ーフェレ゚ㇳ）、ʾĂdonīqām（ア˘ドニーʿカーㇺ）の一族の人]]
+- [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt（エ˘リ゚ーフェレ゚ㇳ）、ʾĂḥasbay（ア˘ʿハㇲバィ）の息子]]
+- [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt（エ˘リ゚ーフェレ゚ㇳ）、ʿÉshèq（ʿエーシェʿㇰ）の息子]]
 
 ## どうして分かるのか
 

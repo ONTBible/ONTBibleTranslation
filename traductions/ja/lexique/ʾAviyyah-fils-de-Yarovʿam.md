@@ -1,4 +1,4 @@
-# ʾĂviyyāh、Yāřovʿāmの息子
+# ʾĂviyyāh（ア˘ヴィッヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子
 
 ## 発音
 
@@ -9,32 +9,32 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂviyyāh* / אֲבִיָּה)。この名は「Yāhはわたしの父だ」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʾĂviyyāh* / אֲבִיָּה)（ア˘ヴィッヤー）。この名は「Yāhはわたしの父だ」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 病気の子ども
 
-まだ幼いʾĂviyyāhが、病気になります（*列王記上* 14:1）。父の[[Yarovʿam|Yāřovʿām]]は、この子の母を変装させ、[[Shiloh]]にいる**nāvīʾ**の[[ʾAḥiyyah|ʾĂḥiyyāh]]にたずねに行かせます。老人は目が見えませんが、足音で彼女だと分かります。
+まだ幼いʾĂviyyāh（ア˘ヴィッヤー）が、病気になります（*列王記上* 14:1）。父の[[Yarovʿam|Yāřovʿām]]（ヤーロヴʿアーㇺ）は、この子の母を変装させ、[[Shiloh]]（シロ゚）にいる**nāvīʾ**（ナーヴィーʾ）の[[ʾAḥiyyah|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）にたずねに行かせます。老人は目が見えませんが、足音で彼女だと分かります。
 
-母が町に戻るその時に、子どもは死ぬ、というのが答えです。家族の中で墓に入れるのは、この子だけです。「*彼のうちに、**YHWH**に対して何か**tōv**なものが見いだされたから*」です（*列王記上* 14:13）。母が家の敷居をまたぐと、男の子は死にます。[[Yisraʾel|Yisřāʾél]]は皆、この子のために泣きます。
+母が町に戻るその時に、子どもは死ぬ、というのが答えです。家族の中で墓に入れるのは、この子だけです。「*彼のうちに、**YHWH**に対して何か**tōv**（トーヴ）なものが見いだされたから*」です（*列王記上* 14:13）。母が家の敷居をまたぐと、男の子は死にます。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）は皆、この子のために泣きます。
 
 ## あわせて読む
 
-家：父[[Yarovʿam|Yāřovʿām]]。
+家：父[[Yarovʿam|Yāřovʿām]]（ヤーロヴʿアーㇺ）。
 
-兄弟：[[Nadav-fils-de-Yarovʿam|Nādāv]]。
+兄弟：[[Nadav-fils-de-Yarovʿam|Nādāv]]（ナーダーヴ）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh、Ḥètsřōnの妻]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh、Bèkhèřの息子]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh、Shəmūʾélの息子]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh、Řəḥavʿāmの息子]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh、第八の組のkohén]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh、Bāvèlから帰ったkohén]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh（ア˘ヴィッヤー）、Ḥètsřōn（ʿヘツローン）の妻]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh（ア˘ヴィッヤー）、Bèkhèř（ベッヘㇽ）の息子]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh（ア˘ヴィッヤー）、Shəmūʾél（シェ˘ムーエーㇽ゚）の息子]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh（ア˘ヴィッヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh（ア˘ヴィッヤー）、第八の組のkohén（コヘーン）]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh（ア˘ヴィッヤー）、Bāvèl（バーヴェㇽ゚）から帰ったkohén（コヘーン）]]
 
 ## どうして分かるのか
 

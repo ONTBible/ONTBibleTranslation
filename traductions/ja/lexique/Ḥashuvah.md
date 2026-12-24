@@ -1,4 +1,4 @@
-# Ḥăshuvāh
+# Ḥăshuvāh（ʿハ˘シュヴァー）
 
 ## 発音
 
@@ -10,19 +10,19 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥăshuvāh* / חֲשֻׁבָה)。この名は「心にとめること」、誰かに心を向けること、という意味です。
+(*Ḥăshuvāh* / חֲשֻׁבָה)（ʿハ˘シュヴァー）。この名は「心にとめること」、誰かに心を向けること、という意味です。
 
 ## 二つ目のまとまりの初め
 
-[[Zerubbavel|Zəřubbāvèl]]は、[[Bavel|Bāvèl]]からの帰還を率いました。その子どもの一覧は、まず[[Meshullam-fils-de-Zerubbavel|Məshullām]]と[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]、そして二人の姉妹を挙げます。次の節で、一覧はḤăshuvāhとほかの四人から始め直し、そこで止まって数えます。「*五人*」（*歴代誌上* 3:20）。Ḥăshuvāhは、その五人の一番目です。出てくるのは、そこだけです。[[Bavel|Bāvèl]]で生まれたのか[[Yerushalayim|Yəřūshālayim]]で生まれたのかも、その後どうなったのかも、分かっていません。
+[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還を率いました。その子どもの一覧は、まず[[Meshullam-fils-de-Zerubbavel|Məshullām]]（メ˘シュッラ゚ーㇺ）と[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）、そして二人の姉妹を挙げます。次の節で、一覧はḤăshuvāh（ʿハ˘シュヴァー）とほかの四人から始め直し、そこで止まって数えます。「*五人*」（*歴代誌上* 3:20）。Ḥăshuvāh（ʿハ˘シュヴァー）は、その五人の一番目です。出てくるのは、そこだけです。[[Bavel|Bāvèl]]（バーヴェㇽ゚）で生まれたのか[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で生まれたのかも、その後どうなったのかも、分かっていません。
 
 ## あわせて読む
 
-家：父[[Zerubbavel|Zəřubbāvèl]]。
+家：父[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）。
 
-兄弟姉妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]、[[ʾOhel|ʾOhèl]]、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]、[[Ḥasadyah|Ḥăsadyāh]]、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]、[[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]。
+兄弟姉妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）、[[ʾOhel|ʾOhèl]]（オヘㇽ゚）、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]（ベレッㇸヤー）、[[Ḥasadyah|Ḥăsadyāh]]（ʿハ˘サㇳ゙ヤー）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（ユーシャヴ・ʿヘセㇳ゙）、[[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）。
 
 ## どうして分かるのか
 

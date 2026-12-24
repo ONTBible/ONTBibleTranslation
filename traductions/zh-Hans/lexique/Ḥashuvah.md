@@ -1,4 +1,4 @@
-# Ḥăshuvāh
+# Ḥăshuvāh（海˘舒瓦¯°）
 
 ## 读音
 
@@ -10,19 +10,19 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥăshuvāh* / חֲשֻׁבָה）。这个名字的意思是“看重”，把一个人放在心上。
+（*Ḥăshuvāh* / חֲשֻׁבָה）（海˘舒瓦¯°）。这个名字的意思是“看重”，把一个人放在心上。
 
 ## 他开了第二组的头
 
-[[Zerubbavel|Zəřubbāvèl]] 带领人们从 [[Bavel|Bāvèl]] 回来。他儿女的名单先写 [[Meshullam-fils-de-Zerubbavel|Məshullām]]、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] 和他们的姐妹。到了下一节，名单从 Ḥăshuvāh 重新开始，又写了四个，然后停下来数一数：“*五个*”（*历代志上* 3:20）。Ḥăshuvāh 是这五个里的头一个。他只在这里出现。他生在 [[Bavel|Bāvèl]] 还是 [[Yerushalayim|Yəřūshālayim]]，后来怎样，我们都不知道。
+[[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）带领人们从 [[Bavel|Bāvèl]]（巴¯苇勒）回来。他儿女的名单先写 [[Meshullam-fils-de-Zerubbavel|Məshullām]]（默舒勒拉¯姆）、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°）和他们的姐妹。到了下一节，名单从 Ḥăshuvāh（海˘舒瓦¯°）重新开始，又写了四个，然后停下来数一数：“*五个*”（*历代志上* 3:20）。Ḥăshuvāh（海˘舒瓦¯°）是这五个里的头一个。他只在这里出现。他生在 [[Bavel|Bāvèl]]（巴¯苇勒）还是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），后来怎样，我们都不知道。
 
 ## 另见
 
-家人：父亲 [[Zerubbavel|Zəřubbāvèl]]。
+家人：父亲 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）。
 
-兄弟姐妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]、[[ʾOhel|ʾOhèl]]、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]、[[Ḥasadyah|Ḥăsadyāh]]、[[Yushav-Ḥesed|Yūshav Ḥèsèd]] 和 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]。
+兄弟姐妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（默舒勒拉¯姆）、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（舍罗米¯思）、[[ʾOhel|ʾOhèl]]（奥禾勒）、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]（别咧赫雅¯°）、[[Ḥasadyah|Ḥăsadyāh]]（海˘萨德雅¯°）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（尤¯沙弗·鹤赛德）和 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（阿˘维¯胡¯德）。
 
 ## 我们从哪里知道
 

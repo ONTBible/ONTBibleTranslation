@@ -1,4 +1,4 @@
-# Maḥlāh，ha-Molèkhèth 的孩子
+# Maḥlāh（玛合拉¯°），ha-Molèkhèth（哈-摩列淮思）的孩子
 
 ## 读音
 
@@ -7,27 +7,27 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Maḥlāh* / מַחְלָה）。这个名字是什么意思，不太清楚。它很像动词 *ḥālāh*，生病。
+（*Maḥlāh* / מַחְלָה）（玛合拉¯°）。这个名字是什么意思，不太清楚。它很像动词 *ḥālāh*，生病。
 
 ## 女儿还是儿子？
 
-Maḥlāh 是 [[ha-Molekhet|ha-Molèkhèth]] 的第三个孩子（*历代志上* 7:18）。这一节接连写出三个名字，没有说“儿子”，也没有说“女儿”。
+Maḥlāh（玛合拉¯°）是 [[ha-Molekhet|ha-Molèkhèth]]（哈-摩列淮思）的第三个孩子（*历代志上* 7:18）。这一节接连写出三个名字，没有说“儿子”，也没有说“女儿”。
 
-人们多半认为是女儿，因为圣经里另一个 [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]] 就是女儿。她属于同一个支派，[[Menashsheh|Mənashshèh]]。她和四个姐妹一起，向 [[Mosheh|Moshèh]] 要父亲应得的那份地，因为父亲没有儿子（*民数记* 27:1-4）。
+人们多半认为是女儿，因为圣经里另一个 [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]]（玛合拉¯°）就是女儿。她属于同一个支派，[[Menashsheh|Mənashshèh]]（默纳什榭°）。她和四个姐妹一起，向 [[Mosheh|Moshèh]]（摩榭°）要父亲应得的那份地，因为父亲没有儿子（*民数记* 27:1-4）。
 
 ## 另见
 
-家人：母亲 [[ha-Molekhet|ha-Molèkhèth]]。
+家人：母亲 [[ha-Molekhet|ha-Molèkhèth]]（哈-摩列淮思）。
 
-兄弟：[[ʾIshehod|ʾĪshəhōd]] 和 [[ʾAviʿezer-fils-de-ha-Molekhet|ʾĂvīʿèzèř]]。
+兄弟：[[ʾIshehod|ʾĪshəhōd]]（以¯舍荷¯德）和 [[ʾAviʿezer-fils-de-ha-Molekhet|ʾĂvīʿèzèř]]（阿˘维¯爱择尔）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Maḥlah-fille-de-Tselofḥad|Maḥlāh，Tsəlofḥād 的女儿]]
+- [[Maḥlah-fille-de-Tselofḥad|Maḥlāh（玛合拉¯°），Tsəlofḥād（策罗夫海¯德）的女儿]]
 
 ## 我们从哪里知道
 

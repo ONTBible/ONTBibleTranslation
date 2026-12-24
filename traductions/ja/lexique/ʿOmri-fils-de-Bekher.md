@@ -1,4 +1,4 @@
-# ʿOmřī、Bèkhèřの息子
+# ʿOmřī（ʿオㇺリー）、Bèkhèř（ベッヘㇽ）の息子
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *m*：はっきり聞こえます。「オ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿOmřī* / עׇמְרִי)。この名の意味は、よく分かっていません。
+(*ʿOmřī* / עׇמְרִי)（ʿオㇺリー）。この名の意味は、よく分かっていません。
 
 ## 同じ名の王より前に
 
-ʿOmřīは、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]の息子[[Bekher-fils-de-Binyamin|Bèkhèř]]の、九人の息子の五番目です（*歴代誌上* 7:8）。部族の中の一つの家の長です。
+ʿOmřī（ʿオㇺリー）は、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）の息子[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）の、九人の息子の五番目です（*歴代誌上* 7:8）。部族の中の一つの家の長です。
 
-ずっと後に、[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]という軍の指揮官が、[[Yisraʾel|Yisřāʾél]]の**mèlèkh**、王になります。[[Shomron|Shoməřōn]]の町を建てたのは、その人です（*列王記上* 16:24）。聖書は、その人がどの部族の出だったのかを語っていません。こちらの[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]と結びつけるものも、何もありません。
+ずっと後に、[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（ʿオㇺリー）という軍の指揮官が、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、王になります。[[Shomron|Shoməřōn]]（ショメ˘ローン）の町を建てたのは、その人です（*列王記上* 16:24）。聖書は、その人がどの部族の出だったのかを語っていません。こちらの[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（ʿオㇺリー）と結びつけるものも、何もありません。
 
 ## あわせて読む
 
-家：父[[Bekher-fils-de-Binyamin|Bèkhèř]]。
+家：父[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）。
 
-兄弟：[[Zemirah|Zəmīřāh]]、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]、[[Yeremot-fils-de-Bekher|Yəřémōth]]、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]、[[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]。
+兄弟：[[Zemirah|Zəmīřāh]]（ゼ˘ミーラー）、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（ヨーʿアーㇱ）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）、[[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（ʿアーレ゚メㇲ゚）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[ʿOmri-fils-d-ʾImri|ʿOmřī、ʾImřīの息子]]
-- [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī、Mīkhāʾélの息子]]
-- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī、Yisřāʾélのmèlèkh]]
+- [[ʿOmri-fils-d-ʾImri|ʿOmřī（ʿオㇺリー）、ʾImřī（イㇺリー）の息子]]
+- [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī（ʿオㇺリー）、Mīkhāʾél（ミーッハーエーㇽ゚）の息子]]
+- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī（ʿオㇺリー）、Yisřāʾél（イィㇲラーエーㇽ゚）のmèlèkh（メレ゚ッㇸ）]]
 
 ## どうして分かるのか
 

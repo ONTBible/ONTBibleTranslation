@@ -1,4 +1,4 @@
-# Mattattāh，Nāthān 的儿子
+# Mattattāh（玛特塔特塔¯°），Nāthān（纳¯撒¯恩）的儿子
 
 ## 读音
 
@@ -7,27 +7,27 @@
 - *h*：在词尾，不发音。
 - *tt*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mattattāh* / מַתַּתָּה | *Mattatha* / Ματταθά）。希腊文写的是一个希伯来名字，大概是 Mattithyāh 的简短形式，意思是“Yāh 的礼物”。Yāh 本身又是 **YHWH** 的简短形式。
+（*Mattattāh* / מַתַּתָּה | *Mattatha* / Ματταθά）（玛特塔特塔¯°）。希腊文写的是一个希伯来名字，大概是 Mattithyāh（玛特提思雅¯°）的简短形式，意思是“Yāh 的礼物”。Yāh 本身又是 **YHWH** 的简短形式。
 
-## Dāwid 的孙子
+## Dāwid（达¯威德）的孙子
 
-[[Dawid|Dāwid]] 在 [[Yerushalayim|Yəřūshālayim]] 生的儿子里，有后来成为 **mèlèkh** 的 [[Shelomoh|Shəlomoh]]，还有他的兄弟 [[Natan-fils-de-Dawid|Nāthān]]。*马太福音* 的名单经过 [[Shelomoh|Shəlomoh]]。*路加福音* 选了 [[Natan-fils-de-Dawid|Nāthān]]，也就经过他的儿子 Mattattāh（*路加福音* 3:31）。
+[[Dawid|Dāwid]]（达¯威德）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）生的儿子里，有后来成为 **mèlèkh**（麦列赫）的 [[Shelomoh|Shəlomoh]]（舍罗摩°），还有他的兄弟 [[Natan-fils-de-Dawid|Nāthān]]（纳¯撒¯恩）。*马太福音* 的名单经过 [[Shelomoh|Shəlomoh]]（舍罗摩°）。*路加福音* 选了 [[Natan-fils-de-Dawid|Nāthān]]（纳¯撒¯恩），也就经过他的儿子 Mattattāh（玛特塔特塔¯°；*路加福音* 3:31）。
 
-==两份名单就在这里分开。== 希伯来文的各卷书没有往下记 [[Natan-fils-de-Dawid|Nāthān]] 的后代。说到这个 Mattattāh 的，只有 *路加福音*。
+==两份名单就在这里分开。== 希伯来文的各卷书没有往下记 [[Natan-fils-de-Dawid|Nāthān]]（纳¯撒¯恩）的后代。说到这个 Mattattāh（玛特塔特塔¯°）的，只有 *路加福音*。
 
 ## 另见
 
-家人：父亲 [[Natan-fils-de-Dawid|Nāthān]]。
+家人：父亲 [[Natan-fils-de-Dawid|Nāthān]]（纳¯撒¯恩）。
 
-儿子：[[Mainan]]。
+儿子：[[Mainan]]（玛怡纳恩）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Mattattah-de-la-famille-de-Ḥashum|Ḥāshum 家族的 Mattattāh]]
+- [[Mattattah-de-la-famille-de-Ḥashum|Ḥāshum（海¯舒姆）家族的 Mattattāh（玛特塔特塔¯°）]]
 
 ## 我们从哪里知道
 

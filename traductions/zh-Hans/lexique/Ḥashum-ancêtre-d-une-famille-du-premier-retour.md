@@ -1,4 +1,4 @@
-# Ḥāshum，第一批回归者中一个家族的祖先
+# Ḥāshum（海¯舒姆），第一批回归者中一个家族的祖先
 
 ## 读音
 
@@ -9,24 +9,24 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *m*：要发出来：先发 *u*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥāshum* / חָשֻׁם）：这个名字是什么意思，我们不知道。
+（*Ḥāshum* / חָשֻׁם）（海¯舒姆）：这个名字是什么意思，我们不知道。
 
 ## 一个归来的家族
 
-Ḥāshum 的子孙随第一批人离开 [[Bavel|Bāvèl]]，带队的是 [[Zerubbavel|Zəřubbāvèl]]。*以斯拉记* 数了 223 人（*以斯拉记* 2:19），*尼希米记* 数了 328 人（*尼希米记* 7:22）。后来和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 一起上来的家族里，没有写到这一家。也许他们头一次就全都回来了。
+Ḥāshum（海¯舒姆）的子孙随第一批人离开 [[Bavel|Bāvèl]]（巴¯苇勒），带队的是 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）。*以斯拉记* 数了 223 人（*以斯拉记* 2:19），*尼希米记* 数了 328 人（*尼希米记* 7:22）。后来和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一起上来的家族里，没有写到这一家。也许他们头一次就全都回来了。
 
 ## 婚姻名单上的七个名字
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 得知许多人娶了邻近各族的女人。人们查问以后，把他们的名字记了下来。有七个是 Ḥāshum 家的（*以斯拉记* 10:33）。头一个是 [[Mattenay-de-la-famille-de-Ḥashum|Mattənay]]，第二个叫 [[Mattattah-de-la-famille-de-Ḥashum|Mattattāh]]，两个名字来自同一个希伯来文词，“礼物”。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 站在木台上向百姓宣读律法的时候，有一个 [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] 站在他左边（*尼希米记* 8:4）。他也许就是这一家的人。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）得知许多人娶了邻近各族的女人。人们查问以后，把他们的名字记了下来。有七个是 Ḥāshum（海¯舒姆）家的（*以斯拉记* 10:33）。头一个是 [[Mattenay-de-la-famille-de-Ḥashum|Mattənay]]（玛特忒纳伊），第二个叫 [[Mattattah-de-la-famille-de-Ḥashum|Mattattāh]]（玛特塔特塔¯°），两个名字来自同一个希伯来文词，“礼物”。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）站在木台上向百姓宣读律法的时候，有一个 [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]]（海¯舒姆）站在他左边（*尼希米记* 8:4）。他也许就是这一家的人。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum，Nəḥèmyāh 时期的百姓首领]]
-- [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum，站在 ʿÈzřāʾ 左边的人]]
+- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum（海¯舒姆），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum（海¯舒姆），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
 
 ## 我们从哪里知道
 

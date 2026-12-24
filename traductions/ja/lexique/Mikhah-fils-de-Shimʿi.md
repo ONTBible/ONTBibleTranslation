@@ -1,4 +1,4 @@
-# Mīkhāh、Shimʿīの息子
+# Mīkhāh（ミーッハー）、Shimʿī（シㇺʿイー）の息子
 
 ## 発音
 
@@ -7,30 +7,30 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mīkhāh* / מִיכָה)。Mīkhāyāhの短い形の一つです。Mīkhāyāhは「Yāhのような者は誰か」という問いです。*Yāh*は**YHWH**の短い形です。
+(*Mīkhāh* / מִיכָה)（ミーッハー）。Mīkhāyāh（ミーッハーヤー）の短い形の一つです。Mīkhāyāh（ミーッハーヤー）は「Yāhのような者は誰か」という問いです。*Yāh*は**YHWH**の短い形です。
 
-## Yařdénの向こう側
+## Yařdén（ヤㇽデーン）の向こう側
 
-Mīkhāhは[[Reʾuven|Řəʾūvén]]の部族の人です（*歴代誌上* 5:5）。この部族は、[[Yarden|Yařdén]]川の東の、家畜の群れの多い地に住んでいます。彼は、父から子へと続く八人の男の一覧の五番目です。
+Mīkhāh（ミーッハー）は[[Reʾuven|Řəʾūvén]]（レ˘ウーヴェーン）の部族の人です（*歴代誌上* 5:5）。この部族は、[[Yarden|Yařdén]]（ヤㇽデーン）川の東の、家畜の群れの多い地に住んでいます。彼は、父から子へと続く八人の男の一覧の五番目です。
 
-孫は[[Baʿal-fils-de-Reʾayah|Baʿal]]という名です。この地の神の名です。同じ家族の中で、一つの名は「Yāhのような者は誰か」とたずね、もう一つの名は「Baʿal」と言っています。
+孫は[[Baʿal-fils-de-Reʾayah|Baʿal]]（バʿアㇽ゚）という名です。この地の神の名です。同じ家族の中で、一つの名は「Yāhのような者は誰か」とたずね、もう一つの名は「Baʿal（バʿアㇽ゚）」と言っています。
 
 ## あわせて読む
 
-家：父[[Shimʿi-fils-de-Gog|Shimʿī]]。
+家：父[[Shimʿi-fils-de-Gog|Shimʿī]]（シㇺʿイー）。
 
-息子：[[Reʾayah-fils-de-Mikhah|Řəʾāyāh]]。
+息子：[[Reʾayah-fils-de-Mikhah|Řəʾāyāh]]（レ˘アーヤー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Mikhah|MōřèshèthのMīkhāh]]
-- [[Mikhah-de-la-montagne-d-ʾEfrayim|ʾÈfřayimの山のMīkhāh]]
-- [[Mikhah-fils-de-Mefivoshet|Mīkhāh、Məfīvoshèthの息子]]
-- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh、ʿUzzīʾélの息子]]
+- [[Mikhah|Mōřèshèth（モーレシェㇲ゚）のMīkhāh（ミーッハー）]]
+- [[Mikhah-de-la-montagne-d-ʾEfrayim|ʾÈfřayim（エㇷライィㇺ）の山のMīkhāh（ミーッハー）]]
+- [[Mikhah-fils-de-Mefivoshet|Mīkhāh（ミーッハー）、Məfīvoshèth（メ˘フィーヴォシェㇲ゚）の息子]]
+- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh（ミーッハー）、ʿUzzīʾél（ʿウッズィーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 

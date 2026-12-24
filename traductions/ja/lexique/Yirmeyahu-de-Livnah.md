@@ -1,4 +1,4 @@
-# LivnāhのYiřməyāhū
+# Livnāh（リ゚ヴナー）のYiřməyāhū（イィㇽメ˘ヤーフー）
 
 ## 発音
 
@@ -9,32 +9,32 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yiřməyāhū* / יִרְמְיָהוּ)。意味については議論があります。「Yāhは解く、ゆるめる」という意味の名かもしれません。終わりの*Yāhū*は、**YHWH**の一つの形です。
+(*Yiřməyāhū* / יִרְמְיָהוּ)（イィㇽメ˘ヤーフー）。意味については議論があります。「Yāhは解く、ゆるめる」という意味の名かもしれません。終わりの*Yāhū*は、**YHWH**の一つの形です。
 
-## nāvīʾと同じ名
+## nāvīʾ（ナーヴィーʾ）と同じ名
 
-この人は、*エレミヤ書*の中で語る、あの有名な**nāvīʾ**ではありません。あちらは[[ʿAnatot|ʿĂnāthōth]]の人です。こちらはLivnāhの人です。Ḥizqiyyāhūの時代にʾAshshūřの軍が攻めた、[[Yehudah|Yəhūdāh]]の町です（*列王記下* 19:8）。二人は顔を合わせたことがあったかもしれません。同じ時代の人だからです。
+この人は、*エレミヤ書*の中で語る、あの有名な**nāvīʾ**（ナーヴィーʾ）ではありません。あちらは[[ʿAnatot|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）の人です。こちらはLivnāh（リ゚ヴナー）の人です。Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代にʾAshshūř（アッシューㇽ）の軍が攻めた、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の町です（*列王記下* 19:8）。二人は顔を合わせたことがあったかもしれません。同じ時代の人だからです。
 
 ## 王座についた二人の孫
 
-娘の[[Ḥamutal|Ḥămūtal]]は、**mèlèkh**の[[Yoʾshiyyahu|Yoʾshiyyāhū]]の妻になりました。彼女を通して、彼は二人の王の祖父です。三か月治める[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（*列王記下* 23:31）と、十一年治める[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（*列王記下* 24:18）です。
+娘の[[Ḥamutal|Ḥămūtal]]（ʿハ˘ムータㇽ゚）は、**mèlèkh**（メレ゚ッㇸ）の[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）の妻になりました。彼女を通して、彼は二人の王の祖父です。三か月治める[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙；*列王記下* 23:31）と、十一年治める[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー；*列王記下* 24:18）です。
 
-そのたびに、本文は同じ言葉をくり返します。「[[Livnah|Livnāh]]*のYiřməyāhūの娘、[[Ḥamutal|Ḥămūtal]]*」。彼について語られているのは、これだけです。
+そのたびに、本文は同じ言葉をくり返します。「[[Livnah|Livnāh]]（リ゚ヴナー）*のYiřməyāhū（イィㇽメ˘ヤーフー）の娘、[[Ḥamutal|Ḥămūtal]]*（ʿハ˘ムータㇽ゚）」。彼について語られているのは、これだけです。
 
 ## あわせて読む
 
-娘：[[Ḥamutal|Ḥămūtal]]。
+娘：[[Ḥamutal|Ḥămūtal]]（ʿハ˘ムータㇽ゚）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū、Binyāminの弓の射手]]
-- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū、Gādの長たちの十番目]]
-- [[Yirmeyahu|Yiřməyāhū、Ḥilqiyyāhūの息子]]
-- [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū、Ḥăvatstsinyāhの息子]]
+- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū（イィㇽメ˘ヤーフー）、Binyāmin（ビンヤーミン）の弓の射手]]
+- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū（イィㇽメ˘ヤーフー）、Gād（ガーㇳ゙）の長たちの十番目]]
+- [[Yirmeyahu|Yiřməyāhū（イィㇽメ˘ヤーフー）、Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
+- [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū（イィㇽメ˘ヤーフー）、Ḥăvatstsinyāh（ʿハ˘ヴァッツィンヤー）の息子]]
 
 ## どうして分かるのか
 

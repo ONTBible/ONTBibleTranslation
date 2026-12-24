@@ -1,4 +1,4 @@
-# Ḥashshūv，Binyāmin 的邻居
+# Ḥashshūv（海什舒¯弗），Binyāmin（比恩雅¯米恩）的邻居
 
 ## 读音
 
@@ -10,21 +10,21 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *shsh*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Ḥashshūv* / חַשּׁוּב）的意思是“体贴的”，就是想着别人的人。
+（*Ḥashshūv* / חַשּׁוּב）（海什舒¯弗）的意思是“体贴的”，就是想着别人的人。
 
 ## 在自家门前
 
-这一带住的是 **kohănīm**，离他们的首领 **kohén gādōl** 的房子很近。[[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]] 和 [[Binyamin-voisin-de-Ḥashshuv|Binyāmin]] 住在那里，两个人就在自家门前把墙重新立起来（*尼希米记* 3:23）。他自己是 **kohén** 吗？这一节没有说。[[Ḥashshuv-fils-de-Paḥat-Moʾav|另一个 Ḥashshūv]]，[[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]] 的儿子，在炉楼那里干活（*尼希米记* 3:11）。这一个没有写父亲的名字，所以也不能排除他们是同一个人。
+这一带住的是 **kohănīm**（科哈˘尼¯姆），离他们的首领 **kohén gādōl**（科亥恩·加¯多¯勒）的房子很近。[[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]]（海什舒¯弗）和 [[Binyamin-voisin-de-Ḥashshuv|Binyāmin]]（比恩雅¯米恩）住在那里，两个人就在自家门前把墙重新立起来（*尼希米记* 3:23）。他自己是 **kohén**（科亥恩）吗？这一节没有说。[[Ḥashshuv-fils-de-Paḥat-Moʾav|另一个 Ḥashshūv（海什舒¯弗）]]，[[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]]（帕海思·摩¯阿¯弗）的儿子，在炉楼那里干活（*尼希米记* 3:11）。这一个没有写父亲的名字，所以也不能排除他们是同一个人。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv，Nəḥèmyāh 时期的百姓首领]]
-- [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv，Paḥath Mōʾāv 的儿子]]
-- [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv，ʿAzřīqām 的儿子]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv（海什舒¯弗），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv（海什舒¯弗），Paḥath Mōʾāv（帕海思·摩¯阿¯弗）的儿子]]
+- [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv（海什舒¯弗），ʿAzřīqām（亚兹哩¯喀¯姆）的儿子]]
 
 ## 我们从哪里知道
 

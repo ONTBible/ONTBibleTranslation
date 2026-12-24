@@ -1,4 +1,4 @@
-# Yəřémōth、ʿÉlāmの一族の人
+# Yəřémōth（イェ˘レーモーㇲ゚）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人
 
 ## 発音
 
@@ -8,22 +8,22 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəřémōth* / יְרֵמוֹת)：この名の意味は分かっていません。
+(*Yəřémōth* / יְרֵמוֹת)（イェ˘レーモーㇲ゚）：この名の意味は分かっていません。
 
-## ʿAvdīとʾÉliyyāhのあいだ
+## ʿAvdī（ʿアヴディー）とʾÉliyyāh（エーリ゚ッヤー）のあいだ
 
-Yəřémōthは、よその国の女性を妻にした[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]の家の六人のうち、最後から二番目です（*エズラ記* 10:26）。父も、町も、妻がどの民の人だったのかも、分かっていません。次の節では、別の[[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth]]が、別の家、[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]の家に挙げられています。さらに[[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]]の家に[[Yeremot-de-la-famille-de-Bani|三人目]]が続きます。三人は別々の人で、[[Bavel|Bāvèl]]からの帰還の後、同じ調べで書き出されました。
+Yəřémōth（イェ˘レーモーㇲ゚）は、よその国の女性を妻にした[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（ʿエーラ゚ーㇺ）の家の六人のうち、最後から二番目です（*エズラ記* 10:26）。父も、町も、妻がどの民の人だったのかも、分かっていません。次の節では、別の[[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth]]（イェ˘レーモーㇲ゚）が、別の家、[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（ザットゥーʾ）の家に挙げられています。さらに[[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]]（バーニー）の家に[[Yeremot-de-la-famille-de-Bani|三人目]]が続きます。三人は別々の人で、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、同じ調べで書き出されました。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Yeremot-de-la-famille-de-Bani|Yəřémōth、Bānīの一族の人]]
-- [[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth、Zattūʾの一族の人]]
-- [[Yeremot-fils-de-Bekher|Yəřémōth、Bèkhèřの息子]]
-- [[Yeremot-fils-de-Beriʿah|Yəřémōth、Bəřiʿāhの息子]]
+- [[Yeremot-de-la-famille-de-Bani|Yəřémōth（イェ˘レーモーㇲ゚）、Bānī（バーニー）の一族の人]]
+- [[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth（イェ˘レーモーㇲ゚）、Zattūʾ（ザットゥーʾ）の一族の人]]
+- [[Yeremot-fils-de-Bekher|Yəřémōth（イェ˘レーモーㇲ゚）、Bèkhèř（ベッヘㇽ）の息子]]
+- [[Yeremot-fils-de-Beriʿah|Yəřémōth（イェ˘レーモーㇲ゚）、Bəřiʿāh（ベ˘リʿアー）の息子]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Nāḥāsh、ʾĂvīgayilの母または父
+# Nāḥāsh（ナーʿハーㇱ）、ʾĂvīgayil（ア˘ヴィーガイィㇽ゚）の母または父
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *sh*：「シャ」の最初の音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Nāḥāsh* / נָחָשׁ)。ヘブライ語で「蛇」を指す語です。
+(*Nāḥāsh* / נָחָשׁ)（ナーʿハーㇱ）。ヘブライ語で「蛇」を指す語です。
 
 ## 女か、男か
 
-この名は、[[ʾAvshalom|ʾAvshālōm]]の軍の新しい指揮官[[ʿAmasaʾ|ʿĂmāsāʾ]]を紹介するついでに出てきます。彼の母は「[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]]*、Nāḥāshの娘、[[Tseruyah|Tsəřūyāh]]の姉妹*」です（*サムエル記下* 17:25）。
+この名は、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）の軍の新しい指揮官[[ʿAmasaʾ|ʿĂmāsāʾ]]（ʿア˘マーサーʾ）を紹介するついでに出てきます。彼の母は「[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]]（ア˘ヴィーガㇽ゚）*、Nāḥāsh（ナーʿハーㇱ）の娘、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）の姉妹*」です（*サムエル記下* 17:25）。
 
-別のところでは、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]と[[Tseruyah|Tsəřūyāh]]は[[Dawid|Dāwid]]の姉妹で、[[Dawid|Dāwid]]の父は[[Yishai|Yishay]]といいます（*歴代誌上* 2:16）。この二つは、どう折り合うのでしょうか。Nāḥāshは[[Yishai|Yishay]]の**ʾishshāh**、つまり二人の母なのかもしれません。あるいは男で、二人の母の最初の夫だったのかもしれません。本文は決めていません。
+別のところでは、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）と[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）は[[Dawid|Dāwid]]（ダーウィㇳ゙）の姉妹で、[[Dawid|Dāwid]]（ダーウィㇳ゙）の父は[[Yishai|Yishay]]（イィシャィ）といいます（*歴代誌上* 2:16）。この二つは、どう折り合うのでしょうか。Nāḥāsh（ナーʿハーㇱ）は[[Yishai|Yishay]]（イィシャィ）の**ʾishshāh**（イッシャー）、つまり二人の母なのかもしれません。あるいは男で、二人の母の最初の夫だったのかもしれません。本文は決めていません。
 
 ## あわせて読む
 
-子ども：[[Dawid|Dāwid]]、[[Tseruyah|Tsəřūyāh]]、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]。
+子ども：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Naḥash-pere-de-Shovi|Nāḥāsh、Shovīの父]]
-- [[Naḥash-pere-de-Ḥanun|Nāḥāsh、Ḥānūnの父]]
-- [[Naḥash-qui-assiege-Yavesh-Gilʿad|Nāḥāsh、Yāvésh Gilʿādを包囲する人]]
+- [[Naḥash-pere-de-Shovi|Nāḥāsh（ナーʿハーㇱ）、Shovī（ショヴィー）の父]]
+- [[Naḥash-pere-de-Ḥanun|Nāḥāsh（ナーʿハーㇱ）、Ḥānūn（ʿハーヌーン）の父]]
+- [[Naḥash-qui-assiege-Yavesh-Gilʿad|Nāḥāsh（ナーʿハーㇱ）、Yāvésh Gilʿād（ヤーヴェーㇱ・ギㇽ゚ʿアーㇳ゙）を包囲する人]]
 
 ## どうして分かるのか
 

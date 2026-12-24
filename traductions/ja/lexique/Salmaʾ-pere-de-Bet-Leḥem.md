@@ -1,4 +1,4 @@
-# Salmāʾ、Béth Lèḥèmの父
+# Salmāʾ（サㇽ゚マーʾ）、Béth Lèḥèm（ベーㇲ゚・レ゚ʿヘㇺ）の父
 
 ## 発音
 
@@ -6,27 +6,27 @@
 
 - *ʾ*：文字としては書きますが、ここでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Salmāʾ* / שַׂלְמָא)。この名の意味について、確かなことは分かっていません。上着を言う語*salmāh*に似ています。
+(*Salmāʾ* / שַׂלְמָא)（サㇽ゚マーʾ）。この名の意味について、確かなことは分かっていません。上着を言う語*salmāh*に似ています。
 
-## 同じ町をめぐる二人のSalmāʾ
+## 同じ町をめぐる二人のSalmāʾ（サㇽ゚マーʾ）
 
-このSalmāʾは、[[Ḥur-de-Yehudah|Ḥūř]]の息子です。「[[Beit-Leḥem|Béth Lèḥèm]]*の父*」、つまりその町の先祖、または町を開いた人です（*歴代誌上* 2:51）。
+このSalmāʾ（サㇽ゚マーʾ）は、[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）の息子です。「[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）*の父*」、つまりその町の先祖、または町を開いた人です（*歴代誌上* 2:51）。
 
-ところが同じ章には、もう一人の[[Salmaʾ-pere-de-Boʿaz|Salmāʾ]]がいます。[[Beit-Leḥem|Béth Lèḥèm]]の裕福な住人、[[Boʿaz]]の父です。混同しないようにしましょう。そちらは[[Naḥshon|Naḥshōn]]の息子です。こちらの[[Salmaʾ-pere-de-Boʿaz|Salmāʾ]]からは、[[Netofah|Nətofāh]]をはじめ、いくつもの村が出たとされています（*歴代誌上* 2:54）。
+ところが同じ章には、もう一人の[[Salmaʾ-pere-de-Boʿaz|Salmāʾ]]（サㇽ゚マーʾ）がいます。[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）の裕福な住人、[[Boʿaz]]（ボʿアㇲ゙）の父です。混同しないようにしましょう。そちらは[[Naḥshon|Naḥshōn]]（ナʿㇵショーン）の息子です。こちらの[[Salmaʾ-pere-de-Boʿaz|Salmāʾ]]（サㇽ゚マーʾ）からは、[[Netofah|Nətofāh]]（ネ˘トファー）をはじめ、いくつもの村が出たとされています（*歴代誌上* 2:54）。
 
 ## あわせて読む
 
-家：父[[Ḥur-de-Yehudah|Ḥūř]]。
+家：父[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）。
 
-兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]、[[Shoval-fils-de-Ḥur|Shōvāl]]、[[Ḥaref|Ḥāřéf]]、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]、[[Yishmaʾ|Yishmāʾ]]、[[Yidbash|Yidbāsh]]、[[ha-Tslelponi|ha-Tslèlpōnī]]、[[Penuʾel-pere-de-Gedor|Pənūʾél]]、[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]。
+兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（ウーリー）、[[Shoval-fils-de-Ḥur|Shōvāl]]（ショーヴァーㇽ゚）、[[Ḥaref|Ḥāřéf]]（ʿハーレーㇷ）、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）、[[Yishmaʾ|Yishmāʾ]]（イィㇱマーʾ）、[[Yidbash|Yidbāsh]]（イィㇳ゙バーㇱ）、[[ha-Tslelponi|ha-Tslèlpōnī]]（ハ＝ツレ゚ㇽ゚ポーニー）、[[Penuʾel-pere-de-Gedor|Pənūʾél]]（ペ˘ヌーエーㇽ゚）、[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（ʿエーゼㇽ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Salmaʾ-pere-de-Boʿaz|Salmāʾ、Boʿazの父]]
+- [[Salmaʾ-pere-de-Boʿaz|Salmāʾ（サㇽ゚マーʾ）、Boʿaz（ボʿアㇲ゙）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Ḥāřim 家族的 ʾĔlīʿèzèř
+# Ḥāřim（海¯哩姆）家族的 ʾĔlīʿèzèř（艾˘利¯爱择尔）
 
 ## 读音
 
@@ -8,28 +8,28 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĔlīʿèzèř* / אֱלִיעֶזֶר）的意思是“上帝是帮助”。
+（*ʾĔlīʿèzèř* / אֱלִיעֶזֶר）（艾˘利¯爱择尔）的意思是“上帝是帮助”。
 
-## 三个 ʾĔlīʿèzèř，三群人
+## 三个 ʾĔlīʿèzèř（艾˘利¯爱择尔），三群人
 
-娶了外族女人的男人名单上，有三个 ʾĔlīʿèzèř。[[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|第一个]]是 **kohén**，在圣所供职（*以斯拉记* 10:18）。[[ʾEliʿezer-Lewi-marie-à-une-etrangere|第二个]]是 [[Lewi|Léwī]] 族的人（*以斯拉记* 10:23）。第三个就是这一位，属于其余的百姓。[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] 家族那一行由他开头，两节里一共八个名字（*以斯拉记* 10:31-32）。要分清他们三个，只能看各自属于哪一群人。
+娶了外族女人的男人名单上，有三个 ʾĔlīʿèzèř（艾˘利¯爱择尔）。[[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|第一个]]是 **kohén**（科亥恩），在圣所供职（*以斯拉记* 10:18）。[[ʾEliʿezer-Lewi-marie-à-une-etrangere|第二个]]是 [[Lewi|Léwī]]（莱威¯）族的人（*以斯拉记* 10:23）。第三个就是这一位，属于其余的百姓。[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（海¯哩姆）家族那一行由他开头，两节里一共八个名字（*以斯拉记* 10:31-32）。要分清他们三个，只能看各自属于哪一群人。
 
 ## 同名的人
 
 另有十个人也叫这个名字。
 
-- [[ʾEliʿezer|Dammèsèq 的 ʾĔlīʿèzèř]]
-- [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř，娶了外族女人的 Léwī]]
-- [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř，Řəʾūvén 支派的首领]]
-- [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř，被差到 ʾIddō 那里的人]]
-- [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř，Bèkhèř 的儿子]]
-- [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř，Dodāwāhū 的儿子]]
-- [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř，Iōreim 的儿子]]
-- [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř，Moshèh 的儿子]]
-- [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř，Yéshūaʿ 家族的 kohén]]
-- [[ʾEliʿezer-kohen-à-la-trompette|ʾĔlīʿèzèř，吹号的 kohén]]
+- [[ʾEliʿezer|Dammèsèq（达姆麦赛刻）的 ʾĔlīʿèzèř（艾˘利¯爱择尔）]]
+- [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř（艾˘利¯爱择尔），娶了外族女人的 Léwī（莱威¯）]]
+- [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř（艾˘利¯爱择尔），Řəʾūvén（叻乌¯韦恩）支派的首领]]
+- [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř（艾˘利¯爱择尔），被差到 ʾIddō（以德多¯）那里的人]]
+- [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř（艾˘利¯爱择尔），Bèkhèř（别淮尔）的儿子]]
+- [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř（艾˘利¯爱择尔），Dodāwāhū（多达¯娃¯胡¯）的儿子]]
+- [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř（艾˘利¯爱择尔），Iōreim（怡欧¯唻˘怡姆）的儿子]]
+- [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř（艾˘利¯爱择尔），Moshèh（摩榭°）的儿子]]
+- [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř（艾˘利¯爱择尔），Yéshūaʿ（叶舒¯娅鄂）家族的 kohén（科亥恩）]]
+- [[ʾEliʿezer-kohen-à-la-trompette|ʾĔlīʿèzèř（艾˘利¯爱择尔），吹号的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʾÈlqānāh，mèlèkh ʾĀḥāz 的副手
+# ʾÈlqānāh（艾勒喀¯纳¯°），mèlèkh ʾĀḥāz（麦列赫·阿¯海¯兹）的副手
 
 ## 读音
 
@@ -8,25 +8,25 @@
 - *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾÈlqānāh* / אֶלְקָנָה）的意思是“上帝创造了”，或者“上帝得到了”：两个意思是同一个希伯来动词。
+（*ʾÈlqānāh* / אֶלְקָנָה）（艾勒喀¯纳¯°）的意思是“上帝创造了”，或者“上帝得到了”：两个意思是同一个希伯来动词。
 
 ## 王国里的第二人
 
-他的头衔只有两个词：*mishnéh ha-mèlèkh*，“*仅次于 **mèlèkh** 的人*”。除了王 [[ʾAḥaz|ʾĀḥāz]]，没有人在他之上。和北方王国打仗的时候，他死在 [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]] 手里（*历代志下* 28:7）。在那一天以前，书里没有讲过他的任何事。他的父亲是谁，他在任上做过什么，我们都不知道。
+他的头衔只有两个词：*mishnéh ha-mèlèkh*，“*仅次于 **mèlèkh**（麦列赫）的人*”。除了王 [[ʾAḥaz|ʾĀḥāz]]（阿¯海¯兹），没有人在他之上。和北方王国打仗的时候，他死在 [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]]（济赫哩¯）手里（*历代志下* 28:7）。在那一天以前，书里没有讲过他的任何事。他的父亲是谁，他在任上做过什么，我们都不知道。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[ʾElqanah-Qorḥi-venu-à-Tsiqelag|ʾÈlqānāh，来到 Tsīqəlag 的 Qořḥī]]
-- [[ʾElqanah-fils-d-ʾAḥimot|ʾÈlqānāh，ʾĂḥīmōth 的儿子]]
-- [[ʾElqanah-fils-de-Qoraḥ|ʾÈlqānāh，Qořaḥ 的儿子]]
-- [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh，Shāʾūl 的儿子]]
-- [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh，Yəřoḥām 的儿子]]
-- [[ʾElqanah-portier-devant-le-coffre|ʾÈlqānāh，在约柜前守门的人]]
-- [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh，ʾĀsāʾ 的父亲]]
+- [[ʾElqanah-Qorḥi-venu-à-Tsiqelag|ʾÈlqānāh（艾勒喀¯纳¯°），来到 Tsīqəlag（齐¯客拉格）的 Qořḥī（廓尔希¯）]]
+- [[ʾElqanah-fils-d-ʾAḥimot|ʾÈlqānāh（艾勒喀¯纳¯°），ʾĂḥīmōth（阿˘希¯摩¯思）的儿子]]
+- [[ʾElqanah-fils-de-Qoraḥ|ʾÈlqānāh（艾勒喀¯纳¯°），Qořaḥ（廓喇合）的儿子]]
+- [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh（艾勒喀¯纳¯°），Shāʾūl（沙¯乌¯勒）的儿子]]
+- [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh（艾勒喀¯纳¯°），Yəřoḥām（耶啰海¯姆）的儿子]]
+- [[ʾElqanah-portier-devant-le-coffre|ʾÈlqānāh（艾勒喀¯纳¯°），在约柜前守门的人]]
+- [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh（艾勒喀¯纳¯°），ʾĀsāʾ（阿¯萨¯′）的父亲]]
 
 ## 我们从哪里知道
 

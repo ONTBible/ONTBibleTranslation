@@ -1,4 +1,4 @@
-# Řadday
+# Řadday（ラッダィ）
 
 ## 発音
 
@@ -7,21 +7,21 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *dd*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Řadday* / רַדַּי)。この名の意味は分かっていません。
+(*Řadday* / רַדַּי)（ラッダィ）。この名の意味は分かっていません。
 
 ## 五番目の兄弟
 
-[[Pelishtim|Pəlishtīm]]との戦いが起こると、[[Yishai|Yishay]]の上の三人の息子が軍に加わります。いちばん下の[[Dawid|Dāwid]]は、羊の番をしています（*サムエル記上* 17:13-15）。あいだの兄弟たちのことを、物語は語りません。
+[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）との戦いが起こると、[[Yishai|Yishay]]（イィシャィ）の上の三人の息子が軍に加わります。いちばん下の[[Dawid|Dāwid]]（ダーウィㇳ゙）は、羊の番をしています（*サムエル記上* 17:13-15）。あいだの兄弟たちのことを、物語は語りません。
 
-Řaddayはその一人です。その名は家族の一覧から知られ、そこでは「*五番目*」とあります（*歴代誌上* 2:14）。聖書でこの名の人は、ほかにいません。
+Řadday（ラッダィ）はその一人です。その名は家族の一覧から知られ、そこでは「*五番目*」とあります（*歴代誌上* 2:14）。聖書でこの名の人は、ほかにいません。
 
 ## あわせて読む
 
-家：父[[Yishai|Yishay]]。
+家：父[[Yishai|Yishay]]（イィシャィ）。
 
-兄弟姉妹：[[Dawid|Dāwid]]、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]、[[Shimʿah-fils-de-Yishay|Shimʿāh]]、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]、[[Tseruyah|Tsəřūyāh]]、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]。
+兄弟姉妹：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（シㇺʿアー）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（オツェㇺ）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）。
 
 ## どうして分かるのか
 

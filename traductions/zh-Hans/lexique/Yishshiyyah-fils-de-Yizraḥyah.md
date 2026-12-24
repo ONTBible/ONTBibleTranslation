@@ -1,4 +1,4 @@
-# Yishshiyyāh，Yizřaḥyāh 的儿子
+# Yishshiyyāh（易什席伊雅¯°），Yizřaḥyāh（易兹喇合雅¯°）的儿子
 
 ## 读音
 
@@ -8,29 +8,29 @@
 - *h*：在词尾，不发音。
 - *shsh*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yishshiyyāh* / יִשִּׁיָּה）的意思是“Yāh 会借出”。Yāh 是 **YHWH** 的简短形式。
+（*Yishshiyyāh* / יִשִּׁיָּה）（易什席伊雅¯°）的意思是“Yāh 会借出”。Yāh 是 **YHWH** 的简短形式。
 
 ## 一个让人奇怪的数目
 
-Yishshiyyāh 是 [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] 最后一个儿子。把儿子数一数，是四个。这一节的结尾却说：“*五个，都是首领*”（*历代志上* 7:3）。
+Yishshiyyāh（易什席伊雅¯°）是 [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]（易兹喇合雅¯°）最后一个儿子。把儿子数一数，是四个。这一节的结尾却说：“*五个，都是首领*”（*历代志上* 7:3）。
 
-也许连父亲也数进去了：[[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] 和他的四个儿子，正好五个。文本没有解释。这家人属于 [[Yissakhar|Yissākhāř]] 支派。
+也许连父亲也数进去了：[[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]（易兹喇合雅¯°）和他的四个儿子，正好五个。文本没有解释。这家人属于 [[Yissakhar|Yissākhāř]]（易斯萨¯桦¯尔）支派。
 
 ## 另见
 
-家人：父亲 [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]。
+家人：父亲 [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]（易兹喇合雅¯°）。
 
-兄弟：[[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]]、[[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh]] 和 [[Yoʾel-fils-de-Yizraḥyah|Yōʾél]]。
+兄弟：[[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]]（米¯桦¯埃勒）、[[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh]]（俄瓦德雅¯°）和 [[Yoʾel-fils-de-Yizraḥyah|Yōʾél]]（约¯埃勒）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Yishshiyyah-de-la-famille-de-Ḥarim|Ḥāřim 家族的 Yishshiyyāh]]
-- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh，Řəḥavyāh 的儿子]]
-- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh，ʿUzzīʾél 的儿子]]
+- [[Yishshiyyah-de-la-famille-de-Ḥarim|Ḥāřim（海¯哩姆）家族的 Yishshiyyāh（易什席伊雅¯°）]]
+- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh（易什席伊雅¯°），Řəḥavyāh（叻海弗雅¯°）的儿子]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh（易什席伊雅¯°），ʿUzzīʾél（伍兹济¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 

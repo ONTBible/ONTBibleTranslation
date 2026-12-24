@@ -1,4 +1,4 @@
-# ʿĂzařyāhū、Nāthānの息子
+# ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Nāthān（ナーサ゚ーン）の息子
 
 ## 発音
 
@@ -9,34 +9,34 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ)。この名は「*Yāhū*は助けた」という意味です。*Yāhū*は**YHWH**の短い形です。
+(*ʿĂzařyāhū* / עֲזַרְיָהוּ)（ʿア˘ザㇽヤーフー）。この名は「*Yāhū*は助けた」という意味です。*Yāhū*は**YHWH**の短い形です。
 
 ## 管理人たちの長
 
-[[Shelomoh|Shəlomoh]]には、地域ごとに一人ずつ、十二人の管理人がいます。それぞれが一年に一か月、王の家を養います（*列王記上* 4:7）。ʿĂzařyāhūは「*管理人たちの上に*」立つ人です（*列王記上* 4:5）。つまり、王の食卓は彼にかかっています。
+[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）には、地域ごとに一人ずつ、十二人の管理人がいます。それぞれが一年に一か月、王の家を養います（*列王記上* 4:7）。ʿĂzařyāhū（ʿア˘ザㇽヤーフー）は「*管理人たちの上に*」立つ人です（*列王記上* 4:5）。つまり、王の食卓は彼にかかっています。
 
-父の名はNāthān。いっしょに名の挙がる[[Zavud|Zāvūd]]の父も、同じ名です。**YHWH**の名によって[[Dawid|Dāwid]]に語り、[[Shelomoh|Shəlomoh]]が王になるのを助けた、あの[[Natan-le-naviʾ|nāvīʾのNāthān]]なのでしょうか。そう考える人は多くいます。けれども、[[Dawid|Dāwid]]の息子の一人も[[Natan-fils-de-Dawid|Nāthān]]といいました。節は、どちらとも書いていません。
+父の名はNāthān（ナーサ゚ーン）。いっしょに名の挙がる[[Zavud|Zāvūd]]（ザーヴゥーㇳ゙）の父も、同じ名です。**YHWH**の名によって[[Dawid|Dāwid]]（ダーウィㇳ゙）に語り、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）が王になるのを助けた、あの[[Natan-le-naviʾ|nāvīʾ（ナーヴィーʾ）のNāthān（ナーサ゚ーン）]]なのでしょうか。そう考える人は多くいます。けれども、[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子の一人も[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）といいました。節は、どちらとも書いていません。
 
 ## あわせて読む
 
-家：父[[Natan-le-naviʾ|Nāthān]]。
+家：父[[Natan-le-naviʾ|Nāthān]]（ナーサ゚ーン）。
 
-兄弟：[[Zavud|Zāvūd]]。
+兄弟：[[Zavud|Zāvūd]]（ザーヴゥーㇳ゙）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū、Yəhallèlʾélの息子]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū、Yəhōḥānānの息子]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū、Yəřoḥāmの息子]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū、ʿŌdédの息子]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū、ʿŌvédの息子]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū、ʿUzziyyāhūの時代のkohénの長]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū、Ḥizqiyyāhūの時代のkohénの長]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū、Yōʾélの父]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yəhallèlʾél（イェ˘ハッレ゚ㇽ゚エーㇽ゚）の息子]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yəhōḥānān（イェ˘ホーʿハーナーン）の息子]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、ʿŌdéd（ʿオーデーㇳ゙）の息子]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、ʿŌvéd（ʿオーヴェーㇳ゙）の息子]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の時代のkohén（コヘーン）の長]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代のkohén（コヘーン）の長]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yōʾél（ヨーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Témāʾ
+# Témāʾ（テーマーʾ）
 
 ## 発音
 
@@ -6,21 +6,21 @@
 
 - *ʾ*：文字としては書きますが、ここでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Témāʾ* / תֵּימָא)。この名の意味は分かっていません。アラビアの一つの国の名でもあります。
+(*Témāʾ* / תֵּימָא)（テーマーʾ）。この名の意味は分かっていません。アラビアの一つの国の名でもあります。
 
 ## のどの渇いた人に水を
 
-Témāʾは、[[Yishmaʿeʾl|Yishmāʿéʾl]]の九番目の息子です（*創世記* 25:15）。その子孫は、隊商の道のそばに住んでいます。[[ʾIyyov|ʾIyyōv]]は、目で川を探し、それが干上がっているのを見つける、Témāʾの旅人たちのことを語ります（*ヨブ記* 6:19）。
+Témāʾ（テーマーʾ）は、[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の九番目の息子です（*創世記* 25:15）。その子孫は、隊商の道のそばに住んでいます。[[ʾIyyov|ʾIyyōv]]（イッヨーヴ）は、目で川を探し、それが干上がっているのを見つける、Témāʾ（テーマーʾ）の旅人たちのことを語ります（*ヨブ記* 6:19）。
 
-[[Yeshaʿyahu|Yəshaʿyāhū]]のほうは、「*Témāʾの地に住む者たち*」に呼びかけます。剣から逃げて来る人々がいます。のどが渇いています。Témāʾは、水とパンを持って迎えに出ます（*イザヤ書* 21:14-15）。
+[[Yeshaʿyahu|Yəshaʿyāhū]]（イェ˘シャʿァヤーフー）のほうは、「*Témāʾ（テーマーʾ）の地に住む者たち*」に呼びかけます。剣から逃げて来る人々がいます。のどが渇いています。Témāʾ（テーマーʾ）は、水とパンを持って迎えに出ます（*イザヤ書* 21:14-15）。
 
 ## あわせて読む
 
-家：父[[Yishmaʿeʾl|Yishmāʿéʾl]]。
+家：父[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）。
 
-兄弟姉妹：[[Nevayot|Nəvāyōth]]、[[Qedar|Qédāř]]、[[ʾAdbeʾel|ʾAdbəʾél]]、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]、[[Ḥadad|Ḥădad]]、[[Yetur|Yətūř]]、[[Nafish|Nāfīsh]]、[[Qedmah|Qédmāh]]、[[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]。
+兄弟姉妹：[[Nevayot|Nəvāyōth]]（ネ˘ヴァーヨーㇲ゚）、[[Qedar|Qédāř]]（ʿケーダーㇽ）、[[ʾAdbeʾel|ʾAdbəʾél]]（アㇳ゙ベ˘エーㇽ゚）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（ミヴサーㇺ）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（ミㇱマーʿァ）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（ドゥーマー）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（マッサーʾ）、[[Ḥadad|Ḥădad]]（ʿハ˘ダㇳ゙）、[[Yetur|Yətūř]]（イェ˘トゥーㇽ）、[[Nafish|Nāfīsh]]（ナーフィーㇱ）、[[Qedmah|Qédmāh]]（ʿケーㇳ゙マー）、[[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）。
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# KurēnēのShimʿōn
+# Kurēnē（クレーネー′）のShimʿōn（シㇺʿオーン）
 
 ## 発音
 
@@ -9,41 +9,41 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *n*：はっきり聞こえます。「オ」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων)。ギリシア語がヘブライ語の名を写したもので、*shāmaʿ*、聞く、から来ています。
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων)（シㇺʿオーン）。ギリシア語がヘブライ語の名を写したもので、*shāmaʿ*、聞く、から来ています。
 
 ## 畑から帰るところ
 
-Shimʿōnは、[[Mitsrayim|Mitsřayim]]の西にあるアフリカの町、[[Kurene|Kurēnē]]の出身です。そこには[[Yehudah|Yəhūdīm]]が住んでいました。その日、彼はいなかから来て、[[Yerushalayim|Yəřūshālayim]]で道を通りかかります。兵士たちが、十字架につけるために[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]を引いて行くところです。
+Shimʿōn（シㇺʿオーン）は、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の西にあるアフリカの町、[[Kurene|Kurēnē]]（クレーネー′）の出身です。そこには[[Yehudah|Yəhūdīm]]（イェ˘フーディーㇺ）が住んでいました。その日、彼はいなかから来て、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で道を通りかかります。兵士たちが、十字架につけるために[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）を引いて行くところです。
 
-兵士たちはShimʿōnを引き止め、むりやり十字架をかつがせます（*マルコ福音書* 15:21）。彼が望んだことではありません。[[Rome|Rōmē]]の軍は、通りがかりの人に力仕事をさせることができました。*ルカ福音書*は、彼が「[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]*の後ろから*」歩いたと記しています（*ルカ福音書* 23:26）。
+兵士たちはShimʿōn（シㇺʿオーン）を引き止め、むりやり十字架をかつがせます（*マルコ福音書* 15:21）。彼が望んだことではありません。[[Rome|Rōmē]]（ローメー′）の軍は、通りがかりの人に力仕事をさせることができました。*ルカ福音書*は、彼が「[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）*の後ろから*」歩いたと記しています（*ルカ福音書* 23:26）。
 
-## AlexandrosとRoufosの父
+## Alexandros（アレ゚ㇰサンㇳ゙ロㇲ′）とRoufos（ルーフォㇲ′）の父
 
-*マルコ福音書*は、ほかの書にない細かいことを一つ加えます。Shimʿōnは「[[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]*と[[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]]の父*」だ、と。二人が誰なのかは語りません。ですから、この書を最初に読んだ人たちは、二人を知っていたのでしょう。
+*マルコ福音書*は、ほかの書にない細かいことを一つ加えます。Shimʿōn（シㇺʿオーン）は「[[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]（アレ゚ㇰサンㇳ゙ロㇲ′）*と[[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]]（ルーフォㇲ′）の父*」だ、と。二人が誰なのかは語りません。ですから、この書を最初に読んだ人たちは、二人を知っていたのでしょう。
 
-[[Shaʾul-de-Tarsos|Shāʾūl]]は、[[Rome|Rōmē]]に送った手紙の中で、[[Roufos-que-Shaʾul-salue-à-Rome|Roufos]]という人にあいさつしています（*ローマ書* 16:13）。Shimʿōnの息子でしょうか。よくある名だったので、確かめることはできません。
+[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）は、[[Rome|Rōmē]]（ローメー′）に送った手紙の中で、[[Roufos-que-Shaʾul-salue-à-Rome|Roufos]]（ルーフォㇲ′）という人にあいさつしています（*ローマ書* 16:13）。Shimʿōn（シㇺʿオーン）の息子でしょうか。よくある名だったので、確かめることはできません。
 
 ## あわせて読む
 
-子ども：[[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]、[[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]]。
+子ども：[[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]（アレ゚ㇰサンㇳ゙ロㇲ′）、[[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]]（ルーフォㇲ′）。
 
 ## 同じ名の人
 
 ほかに11人がこの名を持っています。
 
-- [[Shimʿon-de-la-famille-de-Ḥarim|Shimʿōn、Ḥāřimの一族の人]]
-- [[Shimʿon-appelé-Niger|Shimʿōn、Nigerと呼ばれる人]]
-- [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn、Yaʿăqovの息子]]
-- [[Shimʿon-fils-de-Yehudah|Shimʿōn、Yəhūdāhの息子]]
-- [[Shimʿon-frere-de-Yeshuaʿ|Shimʿōn、Yéshūaʿの兄弟]]
-- [[Shimʿon-le-Zele|Shimʿōn、熱心な人]]
-- [[Shimʿon-le-lepreux|Shimʿōn、重い皮膚病の人]]
-- [[Shimʿon-le-magicien|Shimʿōn、魔術師]]
-- [[Shimʿon-le-tanneur|Shimʿōn、革なめし職人]]
-- [[Shimʿon-le-tsaddiq|Shimʿōn、tsaddīq]]
-- [[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn、IskariōtēsのYəhūdāhの父]]
+- [[Shimʿon-de-la-famille-de-Ḥarim|Shimʿōn（シㇺʿオーン）、Ḥāřim（ʿハーリㇺ）の一族の人]]
+- [[Shimʿon-appelé-Niger|Shimʿōn（シㇺʿオーン）、Niger（ニゲㇽ′）と呼ばれる人]]
+- [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn（シㇺʿオーン）、Yaʿăqov（ヤʿア˘ʿコヴ）の息子]]
+- [[Shimʿon-fils-de-Yehudah|Shimʿōn（シㇺʿオーン）、Yəhūdāh（イェ˘フーダー）の息子]]
+- [[Shimʿon-frere-de-Yeshuaʿ|Shimʿōn（シㇺʿオーン）、Yéshūaʿ（イェーシューァʿ）の兄弟]]
+- [[Shimʿon-le-Zele|Shimʿōn（シㇺʿオーン）、熱心な人]]
+- [[Shimʿon-le-lepreux|Shimʿōn（シㇺʿオーン）、重い皮膚病の人]]
+- [[Shimʿon-le-magicien|Shimʿōn（シㇺʿオーン）、魔術師]]
+- [[Shimʿon-le-tanneur|Shimʿōn（シㇺʿオーン）、革なめし職人]]
+- [[Shimʿon-le-tsaddiq|Shimʿōn（シㇺʿオーン）、tsaddīq（ツァッディーʿㇰ）]]
+- [[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn（シㇺʿオーン）、Iskariōtēs（イㇲカリオーテーㇲ′）のYəhūdāh（イェ˘フーダー）の父]]
 
 ## どうして分かるのか
 

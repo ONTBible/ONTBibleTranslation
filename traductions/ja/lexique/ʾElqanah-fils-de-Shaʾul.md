@@ -1,4 +1,4 @@
-# ʾÈlqānāh、Shāʾūlの息子
+# ʾÈlqānāh（エㇽ゚ʿカーナー）、Shāʾūl（シャーウーㇽ゚）の息子
 
 ## 発音
 
@@ -8,33 +8,33 @@
 - *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾÈlqānāh* / אֶלְקָנָה)。この名は「**ʾÉl**は造った」、または「**ʾÉl**は手に入れた」という意味です。ヘブライ語の動詞には両方の意味があります。
+(*ʾÈlqānāh* / אֶלְקָנָה)（エㇽ゚ʿカーナー）。この名は「**ʾÉl**（エーㇽ゚）は造った」、または「**ʾÉl**（エーㇽ゚）は手に入れた」という意味です。ヘブライ語の動詞には両方の意味があります。
 
 ## ほとんど一族の姓のような名
 
-[[Lewi|Léwī]]の部族のこの系図には、ʾÈlqānāhという名の男が四人います。最初は[[ʾElqanah-fils-de-Qoraḥ|Qořaḥの息子]]です。いちばんよく知られた最後の人は、[[Shemuʾel|Shəmūʾél]]の父です。この人は、その間に来ます。
+[[Lewi|Léwī]]（レ゚ーウィー）の部族のこの系図には、ʾÈlqānāh（エㇽ゚ʿカーナー）という名の男が四人います。最初は[[ʾElqanah-fils-de-Qoraḥ|Qořaḥ（ʿコラʿㇵ）の息子]]です。いちばんよく知られた最後の人は、[[Shemuʾel|Shəmūʾél]]（シェ˘ムーエーㇽ゚）の父です。この人は、その間に来ます。
 
-彼の息子は[[ʿAmasay-fils-d-ʾElqanah|ʿĂmāsay]]です（*歴代誌上* 6:10 (6:25)）。父は、一つの一覧では[[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]]、もう一つの一覧では[[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]]です（*歴代誌上* 6:21 (6:36)）。おそらく二つの名を持つ同じ人ですが、それを証すものは何もありません。
+彼の息子は[[ʿAmasay-fils-d-ʾElqanah|ʿĂmāsay]]（ʿア˘マーサィ）です（*歴代誌上* 6:10 (6:25)）。父は、一つの一覧では[[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]]（シャーウーㇽ゚）、もう一つの一覧では[[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]]（ヨーエーㇽ゚）です（*歴代誌上* 6:21 (6:36)）。おそらく二つの名を持つ同じ人ですが、それを証すものは何もありません。
 
 ## あわせて読む
 
-家：父[[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]]。
+家：父[[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]]（シャーウーㇽ゚）。
 
-息子：[[ʿAmasay-fils-d-ʾElqanah|ʿĂmāsay]]。
+息子：[[ʿAmasay-fils-d-ʾElqanah|ʿĂmāsay]]（ʿア˘マーサィ）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[ʾElqanah-Qorḥi-venu-à-Tsiqelag|ʾÈlqānāh、Tsīqəlagに来たQořḥī]]
-- [[ʾElqanah-fils-d-ʾAḥimot|ʾÈlqānāh、ʾĂḥīmōthの息子]]
-- [[ʾElqanah-fils-de-Qoraḥ|ʾÈlqānāh、Qořaḥの息子]]
-- [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh、Yəřoḥāmの息子]]
-- [[ʾElqanah-portier-devant-le-coffre|ʾÈlqānāh、箱の前の門番]]
-- [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh、ʾĀsāʾの父]]
-- [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh、mèlèkh ʾĀḥāzに次ぐ人]]
+- [[ʾElqanah-Qorḥi-venu-à-Tsiqelag|ʾÈlqānāh（エㇽ゚ʿカーナー）、Tsīqəlag（ツィーʿケ˘ラ゚ㇰ゙）に来たQořḥī（ʿコㇽʿヒー）]]
+- [[ʾElqanah-fils-d-ʾAḥimot|ʾÈlqānāh（エㇽ゚ʿカーナー）、ʾĂḥīmōth（ア˘ʿヒーモーㇲ゚）の息子]]
+- [[ʾElqanah-fils-de-Qoraḥ|ʾÈlqānāh（エㇽ゚ʿカーナー）、Qořaḥ（ʿコラʿㇵ）の息子]]
+- [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh（エㇽ゚ʿカーナー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
+- [[ʾElqanah-portier-devant-le-coffre|ʾÈlqānāh（エㇽ゚ʿカーナー）、箱の前の門番]]
+- [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh（エㇽ゚ʿカーナー）、ʾĀsāʾ（アーサーʾ）の父]]
+- [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh（エㇽ゚ʿカーナー）、mèlèkh ʾĀḥāz（メレ゚ッㇸ・アーʿハーㇲ゙）に次ぐ人]]
 
 ## どうして分かるのか
 

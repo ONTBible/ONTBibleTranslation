@@ -1,4 +1,4 @@
-# ʾŪřiyyāh、ha-Qōtsの息子
+# ʾŪřiyyāh（ウーリッヤー）、ha-Qōts（ハ＝ʿコーツ）の息子
 
 ## 発音
 
@@ -10,33 +10,33 @@
 - *h*：語の終わりでは聞こえません。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾŪřiyyāh* / אוּרִיָּה)は「Yāhの炎」、あるいは「わたしの光はYāh」という意味です。Yāhは**YHWH**の短い形です。
+(*ʾŪřiyyāh* / אוּרִיָּה)（ウーリッヤー）は「Yāhの炎」、あるいは「わたしの光はYāh」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 金を受け取る人の父
 
-ʾŪřiyyāhの名が出るのは、いつも息子の[[Meremot-fils-d-ʾUriyyah|Məřémōth]]のためです。一度目は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]が[[Bavel|Bāvèl]]から着いたばかりのときです。銀と金を神の家で量り、「*ʾŪřiyyāhの子[[Meremot-fils-d-ʾUriyyah|Məřémōth]]*」に渡します。**kohén**という称号がついています（*エズラ記* 8:33）。この称号は、父のものとも、息子のものとも取れます。**kohănīm**の一族なら、二人のどちらにも合います。
+ʾŪřiyyāh（ウーリッヤー）の名が出るのは、いつも息子の[[Meremot-fils-d-ʾUriyyah|Məřémōth]]（メ˘レーモーㇲ゚）のためです。一度目は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）が[[Bavel|Bāvèl]]（バーヴェㇽ゚）から着いたばかりのときです。銀と金を神の家で量り、「*ʾŪřiyyāh（ウーリッヤー）の子[[Meremot-fils-d-ʾUriyyah|Məřémōth]]*（メ˘レーモーㇲ゚）」に渡します。**kohén**（コヘーン）という称号がついています（*エズラ記* 8:33）。この称号は、父のものとも、息子のものとも取れます。**kohănīm**（コハ˘ニーㇺ）の一族なら、二人のどちらにも合います。
 
 ## 工事の記録の中に
 
-[[Yerushalayim|Yəřūshālayim]]の城壁を建て直す人々の一覧に、彼の名はまた出てきます。息子がそこで一つの区間を、それから二つ目を修復しています（*ネヘミヤ記* 3:4、3:21）。どちらのときも、一覧はもっと上までさかのぼります。[[Meremot-fils-d-ʾUriyyah|Məřémōth]]、ʾŪřiyyāhの子、[[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]の子、と。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を建て直す人々の一覧に、彼の名はまた出てきます。息子がそこで一つの区間を、それから二つ目を修復しています（*ネヘミヤ記* 3:4、3:21）。どちらのときも、一覧はもっと上までさかのぼります。[[Meremot-fils-d-ʾUriyyah|Məřémōth]]（メ˘レーモーㇲ゚）、ʾŪřiyyāh（ウーリッヤー）の子、[[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]（ハ＝ʿコーツ）の子、と。
 
-この[[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]は、ʾŪřiyyāhの父か、その名を一族が名乗っている先祖かの、どちらかです。工事の間、ʾŪřiyyāhがまだ生きていたのかどうか、本文は語っていません。
+この[[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]（ハ＝ʿコーツ）は、ʾŪřiyyāh（ウーリッヤー）の父か、その名を一族が名乗っている先祖かの、どちらかです。工事の間、ʾŪřiyyāh（ウーリッヤー）がまだ生きていたのかどうか、本文は語っていません。
 
 ## あわせて読む
 
-家：父[[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]。
+家：父[[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]（ハ＝ʿコーツ）。
 
-息子：[[Meremot-fils-d-ʾUriyyah|Məřémōth]]。
+息子：[[Meremot-fils-d-ʾUriyyah|Məřémōth]]（メ˘レーモーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiyyāh、ʿÈzřāʾの右に立つ人]]
-- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh、ʾĀḥāzの時代のkohén]]
-- [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh、Ḥittī]]
+- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiyyāh（ウーリッヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の右に立つ人]]
+- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh（ウーリッヤー）、ʾĀḥāz（アーʿハーㇲ゙）の時代のkohén（コヘーン）]]
+- [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh（ウーリッヤー）、Ḥittī（ʿヒッティー）]]
 
 ## どうして分かるのか
 

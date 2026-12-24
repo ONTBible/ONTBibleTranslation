@@ -1,4 +1,4 @@
-# ʾOtsèm、Yəřaḥməʾélの息子
+# ʾOtsèm（オツェㇺ）、Yəřaḥməʾél（イェ˘ラʿㇵメ˘エーㇽ゚）の息子
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *ts*：「ツ」の最初の音。一息で出します。
 - *m*：はっきり聞こえます。「エ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾOtsèm* / אֹצֶם)。この名の意味は分かっていません。
+(*ʾOtsèm* / אֹצֶם)（オツェㇺ）。この名の意味は分かっていません。
 
 ## もう一人から十節あとに
 
-聖書でこの名を持つ人は二人だけで、二人とも同じ章にいます。一人目は[[ʾOtsem-fils-de-Yishay|Dāwidの兄]]です（*歴代誌上* 2:15）。二人目がこの人で、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]の四番目の息子です（*歴代誌上* 2:25）。
+聖書でこの名を持つ人は二人だけで、二人とも同じ章にいます。一人目は[[ʾOtsem-fils-de-Yishay|Dāwid（ダーウィㇳ゙）の兄]]です（*歴代誌上* 2:15）。二人目がこの人で、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）の四番目の息子です（*歴代誌上* 2:25）。
 
-一覧では[[Dawid|Dāwid]]の兄が先に来ます。けれども、生きたのはこの人のほうがずっと前です。[[Dawid|Dāwid]]の遠い先祖[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]の孫なのです。
+一覧では[[Dawid|Dāwid]]（ダーウィㇳ゙）の兄が先に来ます。けれども、生きたのはこの人のほうがずっと前です。[[Dawid|Dāwid]]（ダーウィㇳ゙）の遠い先祖[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）の孫なのです。
 
 ## あわせて読む
 
-家：父[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]。
+家：父[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）。
 
-兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]、[[Bunah|Būnāh]]、[[ʾOren|ʾOřèn]]、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]]、[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]。
+兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（ラーㇺ）、[[Bunah|Būnāh]]（ブーナー）、[[ʾOren|ʾOřèn]]（オレン）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）、[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（オーナーㇺ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾOtsem-fils-de-Yishay|ʾOtsèm、Yishayの息子]]
+- [[ʾOtsem-fils-de-Yishay|ʾOtsèm（オツェㇺ）、Yishay（イィシャィ）の息子]]
 
 ## どうして分かるのか
 

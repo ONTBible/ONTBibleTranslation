@@ -1,4 +1,4 @@
-# Kəlāl
+# Kəlāl（柯拉¯勒）
 
 ## 读音
 
@@ -6,13 +6,13 @@
 
 - *ke*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Kəlāl* / כְּלָל）的意思是“完全”。
+（*Kəlāl* / כְּלָל）（柯拉¯勒）的意思是“完全”。
 
 ## 只在这里读到的名字
 
-在 [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] 家族里，Kəlāl 排在第二，紧跟在 [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] 后面（*以斯拉记* 10:30）。从 [[Bavel|Bāvèl]] 回来以后，他娶了别的民族的女人。那年冬天，从十月到第二年正月，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 和各家族的首领查问了他的事（*以斯拉记* 10:16-17）。圣经里再没有别人叫 Kəlāl。
+在 [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（帕海思·摩¯阿¯弗）家族里，Kəlāl（柯拉¯勒）排在第二，紧跟在 [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]]（亚德纳¯′）后面（*以斯拉记* 10:30）。从 [[Bavel|Bāvèl]]（巴¯苇勒）回来以后，他娶了别的民族的女人。那年冬天，从十月到第二年正月，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）和各家族的首领查问了他的事（*以斯拉记* 10:16-17）。圣经里再没有别人叫 Kəlāl（柯拉¯勒）。
 
 ## 我们从哪里知道
 

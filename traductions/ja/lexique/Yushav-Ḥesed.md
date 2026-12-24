@@ -1,4 +1,4 @@
-# Yūshav Ḥèsèd
+# Yūshav Ḥèsèd（ユーシャヴ・ʿヘセㇳ゙）
 
 ## 発音
 
@@ -11,19 +11,19 @@
 - *s*：「サ」の最初の音。母音にはさまれても、「ザ」のようには濁りません。
 - *d*：語の終わりでも聞こえます。「ド」のように母音をつけず、*d*だけで止めます。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yūshav Ḥèsèd* / יוּשַׁב חֶסֶד)。この名は二つの語でできています。「**ḥèsèd**は返される」。**ḥèsèd**とは、裏切らない優しさ、約束を守る優しさのことです。
+(*Yūshav Ḥèsèd* / יוּשַׁב חֶסֶד)（ユーシャヴ・ʿヘセㇳ゙）。この名は二つの語でできています。「**ḥèsèd**（ʿヘセㇳ゙）は返される」。**ḥèsèd**（ʿヘセㇳ゙）とは、裏切らない優しさ、約束を守る優しさのことです。
 
 ## 文になっている名
 
-この一覧の名は、ほとんどが一語です。この名は、短い文です。Yūshavは動詞*shūv*、帰る、から来ています。捕囚の人々が故郷に帰ることを言うときにも使う動詞です。そして、この子の父[[Zerubbavel|Zəřubbāvèl]]は、まさに[[Bavel|Bāvèl]]からの帰還を率いた人です。本文自身は、この二つを結びつけていません。Yūshav Ḥèsèdは、彼の息子たちの中で最後に名の挙がる人です（*歴代誌上* 3:20）。
+この一覧の名は、ほとんどが一語です。この名は、短い文です。Yūshavは動詞*shūv*（シューヴ）、帰る、から来ています。捕囚の人々が故郷に帰ることを言うときにも使う動詞です。そして、この子の父[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）は、まさに[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還を率いた人です。本文自身は、この二つを結びつけていません。Yūshav Ḥèsèd（ユーシャヴ・ʿヘセㇳ゙）は、彼の息子たちの中で最後に名の挙がる人です（*歴代誌上* 3:20）。
 
 ## あわせて読む
 
-家：父[[Zerubbavel|Zəřubbāvèl]]。
+家：父[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）。
 
-兄弟姉妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]、[[Ḥashuvah|Ḥăshuvāh]]、[[ʾOhel|ʾOhèl]]、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]、[[Ḥasadyah|Ḥăsadyāh]]、[[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]。
+兄弟姉妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）、[[Ḥashuvah|Ḥăshuvāh]]（ʿハ˘シュヴァー）、[[ʾOhel|ʾOhèl]]（オヘㇽ゚）、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]（ベレッㇸヤー）、[[Ḥasadyah|Ḥăsadyāh]]（ʿハ˘サㇳ゙ヤー）、[[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）。
 
 ## どうして分かるのか
 

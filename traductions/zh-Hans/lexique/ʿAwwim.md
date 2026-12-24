@@ -1,4 +1,4 @@
-# ʿAwwīm
+# ʿAwwīm（亚邬威¯姆）
 
 ## 读音
 
@@ -9,28 +9,28 @@
 - *m*：要发出来：先发 *i*，再合上嘴唇发 *m*。
 - *ww*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿAwwīm* / עַוִּים）。这是一个民族的名字。我们不知道它是什么意思。
+（*ʿAwwīm* / עַוִּים）（亚邬威¯姆）。这是一个民族的名字。我们不知道它是什么意思。
 
 ## 消失的村民
 
-他们的结局，只有一句话：“*至于 ʿAwwīm，他们住在村庄里，直到 [[ʿAzzah|ʿAzzāh]]；从 [[Kaftorim|Kaftōř]] 出来的 [[Kaftorim|Kaftořīm]] 把他们灭了，住在他们的地方*”（*申命记* 2:23）。
+他们的结局，只有一句话：“*至于 ʿAwwīm（亚邬威¯姆），他们住在村庄里，直到 [[ʿAzzah|ʿAzzāh]]（亚兹扎¯°）；从 [[Kaftorim|Kaftōř]]（卡夫托¯尔）出来的 [[Kaftorim|Kaftořīm]]（卡夫托哩¯姆）把他们灭了，住在他们的地方*”（*申命记* 2:23）。
 
 可见他们住在靠海的地方，在南边。说他们村庄用的词是 *ḥătsérīm*，指没有城墙的小村子。新来的人是从海的那一边来的。
 
-==但还有人留了下来。==[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] 年老的时候，**YHWH** 数点还没有得到的土地。他一城一城地点出 [[Pelishtim|Pəlishtīm]] 的五位首领，然后加上一句：“*还有 ʿAwwīm*”（*约书亚记* 13:3）。
+==但还有人留了下来。==[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）年老的时候，**YHWH** 数点还没有得到的土地。他一城一城地点出 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆）的五位首领，然后加上一句：“*还有 ʿAwwīm*（亚邬威¯姆）”（*约书亚记* 13:3）。
 
 ## 别处的同一个名字
 
-[[Binyamin|Binyāmin]] 有一座城也叫 ha-ʿAwwīm（*约书亚记* 18:23）。也许这个民族的人在那里住过；文本没有说。
+[[Binyamin|Binyāmin]]（比恩雅¯米恩）有一座城也叫 ha-ʿAwwīm（亚邬威¯姆；*约书亚记* 18:23）。也许这个民族的人在那里住过；文本没有说。
 
-很久以后，[[ʾAssur|ʾAshshūř]] 的王把从 ʿAwwā 来的人安置在 [[Shomron|Shoməřōn]] 的各城里。人们也叫他们 ʿAwwīm（*列王纪下* 17:31）。他们来自远方，是另一群人。
+很久以后，[[ʾAssur|ʾAshshūř]]（阿什舒¯尔）的王把从 ʿAwwā 来的人安置在 [[Shomron|Shoməřōn]]（硕默啰¯恩）的各城里。人们也叫他们 ʿAwwīm（亚邬威¯姆；*列王纪下* 17:31）。他们来自远方，是另一群人。
 
 ## 我们从哪里知道
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。重读过的经文：*申命记* 2:23；*约书亚记* 13:3 和 18:23；*列王纪下* 17:24 和 17:31。
-- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 עַוִּים 条：ʿAzzāh 附近的那个民族，和从 ʿAwwā 来的人，分开列出。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 עַוִּים 条：ʿAzzāh（亚兹扎¯°）附近的那个民族，和从 ʿAwwā 来的人，分开列出。
 - [“Avim”，英文维基百科](https://en.wikipedia.org/wiki/Avim)：这个民族，和他们住过的那一角土地。
 
 ## Source

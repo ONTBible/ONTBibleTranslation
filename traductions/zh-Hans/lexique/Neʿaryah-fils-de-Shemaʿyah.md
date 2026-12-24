@@ -1,4 +1,4 @@
-# Nəʿařyāh，Shəmaʿyāh 的儿子
+# Nəʿařyāh（讷亚尔雅¯°），Shəmaʿyāh（舍玛鄂雅¯°）的儿子
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Nəʿařyāh* / נְעַרְיָה）。这个名字的意思是“Yāh 的少年”，也就是年轻的仆人：*naʿař* 就是少年。*Yāh* 是 **YHWH** 的简短形式。
+（*Nəʿařyāh* / נְעַרְיָה）（讷亚尔雅¯°）。这个名字的意思是“Yāh 的少年”，也就是年轻的仆人：*naʿař* 就是少年。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 第四个儿子，和家谱的下文
 
-[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]] 有好几个儿子，Nəʿařyāh 只是第四个（*历代志上* 3:22）。可是名单偏偏选了他这一支往下写。它写出他的三个儿子，还数了数：“*三个*”（*历代志上* 3:23）。然后三个中的长子 [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] 又有七个儿子。从 [[Dawid|Dāwid]] 开始的这份名单，到这里再过两代就结束了。
+[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（舍玛鄂雅¯°）有好几个儿子，Nəʿařyāh（讷亚尔雅¯°）只是第四个（*历代志上* 3:22）。可是名单偏偏选了他这一支往下写。它写出他的三个儿子，还数了数：“*三个*”（*历代志上* 3:23）。然后三个中的长子 [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）又有七个儿子。从 [[Dawid|Dāwid]]（达¯威德）开始的这份名单，到这里再过两代就结束了。
 
 ## 另见
 
-家人：父亲 [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]。
+家人：父亲 [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（舍玛鄂雅¯°）。
 
-兄弟：[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]、[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]、[[Bariaḥ|Bāřīaḥ]] 和 [[Shafat-fils-de-Shemaʿyah|Shāfāt]]。
+兄弟：[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（海特图¯什）、[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]（易格阿¯勒）、[[Bariaḥ|Bāřīaḥ]]（巴¯哩¯娅合）和 [[Shafat-fils-de-Shemaʿyah|Shāfāt]]（沙¯法¯特）。
 
-儿女：[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]、[[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh]] 和 [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]]。
+儿女：[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）、[[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh]]（希兹季伊雅¯°）和 [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]]（亚兹哩¯喀¯姆）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh，Yishʿī 的儿子]]
+- [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh（讷亚尔雅¯°），Yishʿī（易什依¯）的儿子]]
 
 ## 我们从哪里知道
 

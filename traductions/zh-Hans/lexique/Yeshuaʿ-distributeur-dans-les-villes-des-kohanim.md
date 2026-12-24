@@ -1,4 +1,4 @@
-# Yéshūaʿ，在 kohănīm 各城里分发的人
+# Yéshūaʿ（叶舒¯娅鄂），在 kohănīm（科哈˘尼¯姆）各城里分发的人
 
 ## 读音
 
@@ -9,26 +9,26 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *a*：词尾这个小小的 *a* 是自己带出来的，因为发最后一个音之前，嘴必须先张开。不要重读它。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yéshūaʿ* / יֵשׁוּעַ）的意思是“**YHWH** 是拯救”，**YHWH** 拯救。这是 Yəhōshuaʿ 的简短形式。
+（*Yéshūaʿ* / יֵשׁוּעַ）（叶舒¯娅鄂）的意思是“**YHWH** 是拯救”，**YHWH** 拯救。这是 Yəhōshuaʿ（耶荷¯舒娅鄂）的简短形式。
 
 ## 送口粮的人
 
-福音书里的那位 Yéshūaʿ 和他同名，这一个比那一位早七百年。百姓献的礼物，由六个人分送到 **kohănīm** 的各城，他是第三个（*历代志下* 31:15）。各家都登记在册，男孩从三岁起就写进去（*历代志下* 31:16）。这一节说到他和同伴们，说他们做事“*忠实可靠*”。
+福音书里的那位 Yéshūaʿ（叶舒¯娅鄂）和他同名，这一个比那一位早七百年。百姓献的礼物，由六个人分送到 **kohănīm**（科哈˘尼¯姆）的各城，他是第三个（*历代志下* 31:15）。各家都登记在册，男孩从三岁起就写进去（*历代志下* 31:16）。这一节说到他和同伴们，说他们做事“*忠实可靠*”。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv 家族的 Yéshūaʿ]]
-- [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|第九班 kohănīm 的 Yéshūaʿ]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ，ʾĂzanyāh 的儿子]]
-- [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ，ʾĔlīʿèzèř 的儿子]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ，Qadmīʾél 的儿子]]
-- [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ，Yōzāvād 的父亲]]
-- [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ，ʿÉzèř 的父亲]]
-- [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ，Yəhōtsādāq 的儿子]]
+- [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Yéshūaʿ（叶舒¯娅鄂）]]
+- [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|第九班 kohănīm（科哈˘尼¯姆）的 Yéshūaʿ（叶舒¯娅鄂）]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ（叶舒¯娅鄂），ʾĂzanyāh（阿˘扎恩雅¯°）的儿子]]
+- [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ（叶舒¯娅鄂），ʾĔlīʿèzèř（艾˘利¯爱择尔）的儿子]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ（叶舒¯娅鄂），Qadmīʾél（喀德米¯埃勒）的儿子]]
+- [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ（叶舒¯娅鄂），Yōzāvād（约¯扎¯瓦¯德）的父亲]]
+- [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ（叶舒¯娅鄂），ʿÉzèř（蔼择尔）的父亲]]
+- [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ（耶荷¯舒娅鄂），Yəhōtsādāq（耶荷¯察¯达¯刻）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʿAmmīhūd，ʿOmřī 的儿子
+# ʿAmmīhūd（亚姆米¯胡¯德），ʿOmřī（俄姆哩¯）的儿子
 
 ## 读音
 
@@ -10,30 +10,30 @@
 - *d*：要发出来，在词尾也一样。
 - *mm*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿAmmīhūd* / עַמִּיהוּד）。这个名字的意思是“我的亲人是威严”。亲人，在这里就是一家人；说的大概是上帝。
+（*ʿAmmīhūd* / עַמִּיהוּד）（亚姆米¯胡¯德）。这个名字的意思是“我的亲人是威严”。亲人，在这里就是一家人；说的大概是上帝。
 
-## 一个 Yəřūshālayim 居民的父亲
+## 一个 Yəřūshālayim（耶噜¯沙¯拉易姆）居民的父亲
 
-*历代志上* 9 列出了从 [[Bavel|Bāvèl]] 归来以后住在 [[Yerushalayim|Yəřūshālayim]] 的人。第一个是 [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]]，ʿAmmīhūd 是他的父亲（*历代志上* 9:4）。这一家属于 [[Yehudah|Yəhūdāh]] 支派。
+*历代志上* 9 列出了从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的人。第一个是 [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]]（伍¯撒伊），ʿAmmīhūd（亚姆米¯胡¯德）是他的父亲（*历代志上* 9:4）。这一家属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派。
 
-[[ʿAmmihud-fils-de-Laʿdan|另一个 ʿAmmīhūd]] 活在荒漠的时代，属于 [[ʾEfrayim|ʾÈfřayim]] 支派。他的孙子将是 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] 的父亲。
+[[ʿAmmihud-fils-de-Laʿdan|另一个 ʿAmmīhūd（亚姆米¯胡¯德）]] 活在荒漠的时代，属于 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）支派。他的孙子将是 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）的父亲。
 
 ## 另见
 
-家人：父亲 [[ʿOmri-fils-d-ʾImri|ʿOmřī]]。
+家人：父亲 [[ʿOmri-fils-d-ʾImri|ʿOmřī]]（俄姆哩¯）。
 
-儿子：[[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]]。
+儿子：[[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]]（伍¯撒伊）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd，Laʿdān 的儿子]]
-- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd，Pədahʾél 的父亲]]
-- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd，Shəmūʾél 的父亲]]
-- [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd，Talmay 的父亲]]
+- [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd（亚姆米¯胡¯德），Laʿdān（拉鄂达¯恩）的儿子]]
+- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd（亚姆米¯胡¯德），Pədahʾél（珀达贺埃勒）的父亲]]
+- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd（亚姆米¯胡¯德），Shəmūʾél（舍穆¯埃勒）的父亲]]
+- [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd（亚姆米¯胡¯德），Talmay（塔勒玛伊）的父亲]]
 
 ## 我们从哪里知道
 

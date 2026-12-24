@@ -1,4 +1,4 @@
-# ʾĂvīnādāv、Yishayの息子
+# ʾĂvīnādāv（ア˘ヴィーナーダーヴ）、Yishay（イィシャィ）の息子
 
 ## 発音
 
@@ -7,33 +7,33 @@
 - *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂvīnādāv* / אֲבִינָדָב)。この名は「わたしの父は高貴だ」という意味です。
+(*ʾĂvīnādāv* / אֲבִינָדָב)（ア˘ヴィーナーダーヴ）。この名は「わたしの父は高貴だ」という意味です。
 
 ## 二番目に前を通る
 
-[[Shemuʾel|Shəmūʾél]]は、未来の**mèlèkh**を[[Yishai|Yishay]]の息子たちの中から見いだすために、[[Beit-Leḥem|Béth Lèḥèm]]に来ています。長子が退けられたばかりです。そこで[[Yishai|Yishay]]はʾĂvīnādāvを呼び、[[Shemuʾel|Shəmūʾél]]の前を通らせます。「*この者も、**YHWH**は選ばなかった*」（*サムエル記上* 16:8）。この言葉は、次の弟のときにも繰り返されます。
+[[Shemuʾel|Shəmūʾél]]（シェ˘ムーエーㇽ゚）は、未来の**mèlèkh**（メレ゚ッㇸ）を[[Yishai|Yishay]]（イィシャィ）の息子たちの中から見いだすために、[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）に来ています。長子が退けられたばかりです。そこで[[Yishai|Yishay]]（イィシャィ）はʾĂvīnādāv（ア˘ヴィーナーダーヴ）を呼び、[[Shemuʾel|Shəmūʾél]]（シェ˘ムーエーㇽ゚）の前を通らせます。「*この者も、**YHWH**は選ばなかった*」（*サムエル記上* 16:8）。この言葉は、次の弟のときにも繰り返されます。
 
-## Shāʾūlの兵士
+## Shāʾūl（シャーウーㇽ゚）の兵士
 
-[[Yishai|Yishay]]の上の息子三人は、[[Shaʾul-fils-de-Qish|Shāʾūl]]とともに戦いに出ます。ʾĂvīnādāvはその一人です（*サムエル記上* 17:13）。つまり彼は、[[Pelishtim|Pəlishtīm]]の巨人が毎日軍勢に挑みに来る、あの谷に陣を張っています。若い[[Dawid|Dāwid]]がその場にやって来るのは、兄たちとその隊長に、炒った麦とパンとチーズを届けるためです。
+[[Yishai|Yishay]]（イィシャィ）の上の息子三人は、[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）とともに戦いに出ます。ʾĂvīnādāv（ア˘ヴィーナーダーヴ）はその一人です（*サムエル記上* 17:13）。つまり彼は、[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）の巨人が毎日軍勢に挑みに来る、あの谷に陣を張っています。若い[[Dawid|Dāwid]]（ダーウィㇳ゙）がその場にやって来るのは、兄たちとその隊長に、炒った麦とパンとチーズを届けるためです。
 
-この場面で、ʾĂvīnādāvは何も話しません。家族の一覧も彼を同じ位置に置いています。「*二番目*」です（*歴代誌上* 2:13）。
+この場面で、ʾĂvīnādāv（ア˘ヴィーナーダーヴ）は何も話しません。家族の一覧も彼を同じ位置に置いています。「*二番目*」です（*歴代誌上* 2:13）。
 
 ## あわせて読む
 
-家：父[[Yishai|Yishay]]。
+家：父[[Yishai|Yishay]]（イィシャィ）。
 
-兄弟姉妹：[[Dawid|Dāwid]]、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]、[[Shimʿah-fils-de-Yishay|Shimʿāh]]、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]、[[Radday|Řadday]]、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]、[[Tseruyah|Tsəřūyāh]]、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]。
+兄弟姉妹：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（シㇺʿアー）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Radday|Řadday]]（ラッダィ）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（オツェㇺ）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[ʾAvinadav-de-Qiryat-Yeʿarim|Qiřyath YəʿāřīmのʾĂvīnādāv]]
-- [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv、Shāʾūlの息子]]
-- [[ʾAvinadav-pere-du-gendre-de-Shelomoh|ʾĂvīnādāv、Shəlomohの婿の父]]
+- [[ʾAvinadav-de-Qiryat-Yeʿarim|Qiřyath Yəʿāřīm（ʿキㇽヤㇲ゚・イェ˘ʿアーリーㇺ）のʾĂvīnādāv（ア˘ヴィーナーダーヴ）]]
+- [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv（ア˘ヴィーナーダーヴ）、Shāʾūl（シャーウーㇽ゚）の息子]]
+- [[ʾAvinadav-pere-du-gendre-de-Shelomoh|ʾĂvīnādāv（ア˘ヴィーナーダーヴ）、Shəlomoh（シェ˘ロ゚モ）の婿の父]]
 
 ## どうして分かるのか
 

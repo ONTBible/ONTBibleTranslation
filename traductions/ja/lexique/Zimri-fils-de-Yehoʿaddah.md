@@ -1,4 +1,4 @@
-# Zimřī、Yəhōʿaddāhの息子
+# Zimřī（ズィㇺリー）、Yəhōʿaddāh（イェ˘ホーʿアッダー）の息子
 
 ## 発音
 
@@ -7,30 +7,30 @@
 - *m*：はっきり聞こえます。「イ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Zimřī* / זִמְרִי)。この名は、楽器を奏でる、歌うという*zāmař*から来ているようです。
+(*Zimřī* / זִמְרִי)（ズィㇺリー）。この名は、楽器を奏でる、歌うという*zāmař*から来ているようです。
 
 ## 三番目の兄弟
 
-[[Yehoʿaddah|Yəhōʿaddāh]]には三人の息子がいます。[[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]]、[[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]]、そしてZimřīです。一覧の中で[[Shaʾul-fils-de-Qish|Shāʾūl]]の家族が続いていくのは、この最後の息子と、その息子[[Motsaʾ-fils-de-Zimri|Mōtsāʾ]]を通してです（*歴代誌上* 8:36と9:42）。
+[[Yehoʿaddah|Yəhōʿaddāh]]（イェ˘ホーʿアッダー）には三人の息子がいます。[[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]]（ʿアーレ゚メㇲ゚）、[[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]]（ʿアㇲ゙マーウェㇲ゚）、そしてZimřī（ズィㇺリー）です。一覧の中で[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）の家族が続いていくのは、この最後の息子と、その息子[[Motsaʾ-fils-de-Zimri|Mōtsāʾ]]（モーツァーʾ）を通してです（*歴代誌上* 8:36と9:42）。
 
-もっと名高いZimřīは、力ずくで[[Yisraʾel|Yisřāʾél]]の王座を奪いました。[[Zimri-melekh-pendant-sept-jours|その王]]が治めたのは、七日間だけです（*列王記上* 16:15）。彼はこの家族の人ではありません。
+もっと名高いZimřī（ズィㇺリー）は、力ずくで[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の王座を奪いました。[[Zimri-melekh-pendant-sept-jours|その王]]が治めたのは、七日間だけです（*列王記上* 16:15）。彼はこの家族の人ではありません。
 
 ## あわせて読む
 
-家：父[[Yehoʿaddah|Yəhōʿaddāh]]。
+家：父[[Yehoʿaddah|Yəhōʿaddāh]]（イェ˘ホーʿアッダー）。
 
-兄弟：[[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]]、[[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]]。
+兄弟：[[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]]（ʿアーレ゚メㇲ゚）、[[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]]（ʿアㇲ゙マーウェㇲ゚）。
 
-息子：[[Motsaʾ-fils-de-Zimri|Mōtsāʾ]]。
+息子：[[Motsaʾ-fils-de-Zimri|Mōtsāʾ]]（モーツァーʾ）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Zimri-fils-de-Saluʾ|Zimřī、Salūʾの息子]]
-- [[Zimri-melekh-pendant-sept-jours|Zimřī、七日間のmèlèkh]]
+- [[Zimri-fils-de-Saluʾ|Zimřī（ズィㇺリー）、Salūʾ（サル゚ーʾ）の息子]]
+- [[Zimri-melekh-pendant-sept-jours|Zimřī（ズィㇺリー）、七日間のmèlèkh（メレ゚ッㇸ）]]
 
 ## どうして分かるのか
 

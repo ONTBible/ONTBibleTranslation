@@ -1,4 +1,4 @@
-# Bèřèkhyāh、Zəřubbāvèlの息子
+# Bèřèkhyāh（ベレッㇸヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה)。この名は「Yāhは祝福する」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Bèřèkhyāh* / בֶּרֶכְיָה)（ベレッㇸヤー）。この名は「Yāhは祝福する」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 五人の真ん中で
 
-[[Zerubbavel|Zəřubbāvèl]]の子どもたちは、二つの組に分けて挙げられています。まず二人の息子とその姉妹がいます。それから別に数えられた五つの名が来ます。「*五人*」と、節の終わりは言います（*歴代誌上* 3:20）。Bèřèkhyāhは、この五人の三番目です。なぜ分けられているのか、本文は語っていません。母が違ったのかもしれません。同じ時代に、もう一人の[[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]]が生きています。**nāvīʾ**の[[Zekharyah-le-naviʾ|Zəkhařyāh]]の父です（*ゼカリヤ書* 1:1）。
+[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）の子どもたちは、二つの組に分けて挙げられています。まず二人の息子とその姉妹がいます。それから別に数えられた五つの名が来ます。「*五人*」と、節の終わりは言います（*歴代誌上* 3:20）。Bèřèkhyāh（ベレッㇸヤー）は、この五人の三番目です。なぜ分けられているのか、本文は語っていません。母が違ったのかもしれません。同じ時代に、もう一人の[[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]]（ベレッㇸヤー）が生きています。**nāvīʾ**（ナーヴィーʾ）の[[Zekharyah-le-naviʾ|Zəkhařyāh]]（ゼ˘ッハㇽヤー）の父です（*ゼカリヤ書* 1:1）。
 
 ## あわせて読む
 
-家：父[[Zerubbavel|Zəřubbāvèl]]。
+家：父[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）。
 
-兄弟姉妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]、[[Ḥashuvah|Ḥăshuvāh]]、[[ʾOhel|ʾOhèl]]、[[Ḥasadyah|Ḥăsadyāh]]、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]、[[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]。
+兄弟姉妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）、[[Ḥashuvah|Ḥăshuvāh]]（ʿハ˘シュヴァー）、[[ʾOhel|ʾOhèl]]（オヘㇽ゚）、[[Ḥasadyah|Ḥăsadyāh]]（ʿハ˘サㇳ゙ヤー）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（ユーシャヴ・ʿヘセㇳ゙）、[[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh、ʾĀsāʾの息子]]
-- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh、Məshézavʾélの息子]]
-- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh、ʿIddōʾの息子]]
+- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh（ベレッㇸヤー）、ʾĀsāʾ（アーサーʾ）の息子]]
+- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh（ベレッㇸヤー）、Məshézavʾél（メ˘シェーザヴエーㇽ゚）の息子]]
+- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh（ベレッㇸヤー）、ʿIddōʾ（ʿイッドーʾ）の息子]]
 
 ## どうして分かるのか
 

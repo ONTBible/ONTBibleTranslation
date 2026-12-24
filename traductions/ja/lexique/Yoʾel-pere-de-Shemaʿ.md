@@ -1,4 +1,4 @@
-# Yōʾél、Shèmaʿの父
+# Yōʾél（ヨーエーㇽ゚）、Shèmaʿ（シェマʿァ）の父
 
 ## 発音
 
@@ -6,37 +6,37 @@
 
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yōʾél* / יוֹאֵל)。この名は「**YHWH**は神」という意味です。*Yō*は**YHWH**の短い形です。
+(*Yōʾél* / יוֹאֵל)（ヨーエーㇽ゚）。この名は「**YHWH**は神」という意味です。*Yō*は**YHWH**の短い形です。
 
-## 少し前に出たYōʾélと同じ人？
+## 少し前に出たYōʾél（ヨーエーㇽ゚）と同じ人？
 
-このYōʾélは、[[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]]の曽祖父です。[[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]]は、塩の海の東に住む[[Reʾuven|Řəʾūvén]]の部族の人です（*歴代誌上* 5:8）。
+このYōʾél（ヨーエーㇽ゚）は、[[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]]（ベラ゚ʿァ）の曽祖父です。[[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]]（ベラ゚ʿァ）は、塩の海の東に住む[[Reʾuven|Řəʾūvén]]（レ˘ウーヴェーン）の部族の人です（*歴代誌上* 5:8）。
 
-四節前に、同じ部族の[[Yoʾel-pere-de-Shemaʿyah|Yōʾél]]がもう一人出てきます。そちらは別の家系の初めにいます（*歴代誌上* 5:4）。同じ人で、子孫が二つの枝に分かれたのかもしれません。本文は決めていません。
+四節前に、同じ部族の[[Yoʾel-pere-de-Shemaʿyah|Yōʾél]]（ヨーエーㇽ゚）がもう一人出てきます。そちらは別の家系の初めにいます（*歴代誌上* 5:4）。同じ人で、子孫が二つの枝に分かれたのかもしれません。本文は決めていません。
 
 ## あわせて読む
 
-息子：[[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]]。
+息子：[[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]]（シェマʿァ）。
 
 ## 同じ名の人
 
 ほかに13人がこの名を持っています。
 
-- [[Yoʾel-de-la-famille-de-Nevo|Yōʾél、Nəvōの一族の人]]
-- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél、Gādの部族の長の一人]]
-- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél、Shimʿōnの部族の長の一人]]
-- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél、Géřəshōmの子らの長]]
-- [[Yoʾel-fils-de-Pedayahu|Yōʾél、Pədāyāhūの息子]]
-- [[Yoʾel|Yōʾél、Pəthūʾélの息子]]
-- [[Yoʾel-fils-de-Shemuʾel|Yōʾél、Shəmūʾélの息子]]
-- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél、Yizřaḥyāhの息子]]
-- [[Yoʾel-fils-de-Zikhri|Yōʾél、Zikhřīの息子]]
-- [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél、ʿĂzařyāhūの息子]]
-- [[Yoʾel-frere-de-Natan|Yōʾél、Nāthānの兄弟]]
-- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél、Zéthāmとともに宝物を守る人]]
-- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél、Shəmaʿyāhの父]]
+- [[Yoʾel-de-la-famille-de-Nevo|Yōʾél（ヨーエーㇽ゚）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél（ヨーエーㇽ゚）、Gād（ガーㇳ゙）の部族の長の一人]]
+- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél（ヨーエーㇽ゚）、Shimʿōn（シㇺʿオーン）の部族の長の一人]]
+- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél（ヨーエーㇽ゚）、Géřəshōm（ゲーレ˘ショーㇺ）の子らの長]]
+- [[Yoʾel-fils-de-Pedayahu|Yōʾél（ヨーエーㇽ゚）、Pədāyāhū（ペ˘ダーヤーフー）の息子]]
+- [[Yoʾel|Yōʾél（ヨーエーㇽ゚）、Pəthūʾél（ペ˘ス゚ーエーㇽ゚）の息子]]
+- [[Yoʾel-fils-de-Shemuʾel|Yōʾél（ヨーエーㇽ゚）、Shəmūʾél（シェ˘ムーエーㇽ゚）の息子]]
+- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél（ヨーエーㇽ゚）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[Yoʾel-fils-de-Zikhri|Yōʾél（ヨーエーㇽ゚）、Zikhřī（ズィッㇶリー）の息子]]
+- [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél（ヨーエーㇽ゚）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の息子]]
+- [[Yoʾel-frere-de-Natan|Yōʾél（ヨーエーㇽ゚）、Nāthān（ナーサ゚ーン）の兄弟]]
+- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél（ヨーエーㇽ゚）、Zéthām（ゼーサ゚ーㇺ）とともに宝物を守る人]]
+- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél（ヨーエーㇽ゚）、Shəmaʿyāh（シェ˘マʿァヤー）の父]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Pařʿoh、ぶどう酒の杯の話の人
+# Pařʿoh（パㇽʿオ）、ぶどう酒の杯の話の人
 
 ## 発音
 
@@ -8,28 +8,28 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Pařʿoh* / פַּרְעֹה)は、名というより称号です。[[Mitsrayim|Mitsřayim]]の言葉で「大きな家」という意味でした。つまり宮殿のことで、それから、そこに住む王のことになりました。
+(*Pařʿoh* / פַּרְעֹה)（パㇽʿオ）は、名というより称号です。[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の言葉で「大きな家」という意味でした。つまり宮殿のことで、それから、そこに住む王のことになりました。
 
 ## 回される杯
 
-**YHWH**は[[Yirmeyahu|Yiřməyāhū]]に、ぶどう酒の杯を差し出します。それは怒りの杯です。すべての国々が、それを飲まなければなりません。やって来る剣のために、よろめくことになります（*エレミヤ書* 25:15-16）。
+**YHWH**は[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）に、ぶどう酒の杯を差し出します。それは怒りの杯です。すべての国々が、それを飲まなければなりません。やって来る剣のために、よろめくことになります（*エレミヤ書* 25:15-16）。
 
-最初に飲むのは[[Yerushalayim|Yəřūshālayim]]です。すぐその次に、「[[Mitsrayim|Mitsřayim]]*の**mèlèkh**、Pařʿohと、その家来たち、その**sāřīm**、そのすべての民*」が来ます（*エレミヤ書* 25:19）。**sāřīm**は彼の高官たちです。本文は、この王の名を書いていません。
+最初に飲むのは[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）です。すぐその次に、「[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）*の**mèlèkh**（メレ゚ッㇸ）、Pařʿoh（パㇽʿオ）と、その家来たち、その**sāřīm**（サーリーㇺ）、そのすべての民*」が来ます（*エレミヤ書* 25:19）。**sāřīm**（サーリーㇺ）は彼の高官たちです。本文は、この王の名を書いていません。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[Parʿoh-de-la-sortie-de-Mitsrayim|Mitsřayimを出るときのPařʿoh]]
-- [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh、ʾAvřāmの時代の人]]
-- [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh、Shəlomohの時代の人]]
-- [[Parʿoh-au-temps-de-Yosef|Pařʿoh、Yōséfの時代の人]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh、Ḥizqiyyāhūの時代の人]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh、Bithyāhの父]]
-- [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh、男の子たちを川に投げ込ませる人]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh、Tsidqiyyāhūの時代のḤofřaʿ]]
+- [[Parʿoh-de-la-sortie-de-Mitsrayim|Mitsřayim（ミツライィㇺ）を出るときのPařʿoh（パㇽʿオ）]]
+- [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh（パㇽʿオ）、ʾAvřām（アヴラーㇺ）の時代の人]]
+- [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh（パㇽʿオ）、Shəlomoh（シェ˘ロ゚モ）の時代の人]]
+- [[Parʿoh-au-temps-de-Yosef|Pařʿoh（パㇽʿオ）、Yōséf（ヨーセーㇷ）の時代の人]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（パㇽʿオ）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の人]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh（パㇽʿオ）、Bithyāh（ビㇲ゚ヤー）の父]]
+- [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh（パㇽʿオ）、男の子たちを川に投げ込ませる人]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（パㇽʿオ）、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の時代のḤofřaʿ（ʿホㇷラʿァ）]]
 
 ## どうして分かるのか
 

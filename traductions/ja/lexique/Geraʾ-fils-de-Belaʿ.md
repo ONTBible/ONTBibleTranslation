@@ -1,4 +1,4 @@
-# Géřāʾ、Bèlaʿの息子
+# Géřāʾ（ゲーラーʾ）、Bèlaʿ（ベラ゚ʿァ）の息子
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *ʾ*：文字としては書きますが、ここでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Géřāʾ* / גֵּרָא)。この名の意味は確かではありません。
+(*Géřāʾ* / גֵּרָא)（ゲーラーʾ）。この名の意味は確かではありません。
 
 ## 同じ一覧に二度
 
-Géřāʾは[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]の二番目の息子です（*歴代誌上* 8:3）。二節あと、同じ名の並びの中に、もう一度「*そしてGéřāʾ*」とあります（*歴代誌上* 8:5）。同じ名の兄弟が二人いたのでしょうか。一つの名が二度書き写されたのでしょうか。分かっていません。
+Géřāʾ（ゲーラーʾ）は[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）の二番目の息子です（*歴代誌上* 8:3）。二節あと、同じ名の並びの中に、もう一度「*そしてGéřāʾ*（ゲーラーʾ）」とあります（*歴代誌上* 8:5）。同じ名の兄弟が二人いたのでしょうか。一つの名が二度書き写されたのでしょうか。分かっていません。
 
-[[Binyamin|Binyāmin]]の部族は、この名を好みました。*創世記*は、[[Geraʾ-fils-de-Binyamin|Binyāminの息子]]の一人をこの名で呼んでいます（*創世記* 46:21）。[[Dawid|Dāwid]]の時代には、[[Geraʾ-pere-de-Shimʿi|Shimʿīの父]]の名です。[[Shimʿi-fils-de-Geraʾ|Shimʿī]]は、**mèlèkh**、つまり王である[[Dawid|Dāwid]]に石を投げる男です（*サムエル記下* 16:5-6）。
+[[Binyamin|Binyāmin]]（ビンヤーミン）の部族は、この名を好みました。*創世記*は、[[Geraʾ-fils-de-Binyamin|Binyāmin（ビンヤーミン）の息子]]の一人をこの名で呼んでいます（*創世記* 46:21）。[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代には、[[Geraʾ-pere-de-Shimʿi|Shimʿī（シㇺʿイー）の父]]の名です。[[Shimʿi-fils-de-Geraʾ|Shimʿī]]（シㇺʿイー）は、**mèlèkh**（メレ゚ッㇸ）、つまり王である[[Dawid|Dāwid]]（ダーウィㇳ゙）に石を投げる男です（*サムエル記下* 16:5-6）。
 
 ## あわせて読む
 
-家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]。
+家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]、[[ʿIri|ʿĪřī]]、[[ʾAddar|ʾAddāř]]、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]、[[ʾAḥoaḥ|ʾĂḥōaḥ]]。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（ナʿア˘マーン）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（エツボーン）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（ʿウッズィー）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[ʿIri|ʿĪřī]]（ʿイーリー）、[[ʾAddar|ʾAddāř]]（アッダーㇽ）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（ア˘ヴィーシューァʿ）、[[ʾAḥoaḥ|ʾĂḥōaḥ]]（ア˘ʿホーァʿㇵ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Geraʾ-fils-d-ʾEhud|Géřāʾ、ʾÉhūdの息子]]
-- [[Geraʾ-fils-de-Binyamin|Géřāʾ、Binyāminの息子]]
-- [[Geraʾ-pere-de-Shimʿi|Géřāʾ、Shimʿīの父]]
+- [[Geraʾ-fils-d-ʾEhud|Géřāʾ（ゲーラーʾ）、ʾÉhūd（エーフーㇳ゙）の息子]]
+- [[Geraʾ-fils-de-Binyamin|Géřāʾ（ゲーラーʾ）、Binyāmin（ビンヤーミン）の息子]]
+- [[Geraʾ-pere-de-Shimʿi|Géřāʾ（ゲーラーʾ）、Shimʿī（シㇺʿイー）の父]]
 
 ## どうして分かるのか
 

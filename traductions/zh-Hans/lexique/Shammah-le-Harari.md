@@ -1,4 +1,4 @@
-# Shammāh，Hăřāřī
+# Shammāh（沙姆玛¯°），Hăřāřī（哈˘喇¯哩¯）
 
 ## 读音
 
@@ -8,26 +8,26 @@
 - *h*：在词尾，不发音。
 - *mm*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shammāh* / שַׁמָּה）。不能确定这个名字是什么意思。
+（*Shammāh* / שַׁמָּה）（沙姆玛¯°）。不能确定这个名字是什么意思。
 
 ## 是父亲，还是勇士？
 
-[[Dawid|Dāwid]] 勇士的第一份名单写着“[[Harari|Hăřāřī]] *人 Shammāh*”，紧跟在 [[Yonatan-le-Harari|Yōnāthān]] 后面（*撒母耳记下* 23:33）。读起来像是两个人。另一份名单写的是：“[[Yonatan-le-Harari|Yōnāthān]]*，[[Harari|Hăřāřī]] 人 Shāgéh 的儿子*”（*历代志上* 11:34）。这样看来，Shammāh 是 [[Yonatan-le-Harari|Yōnāthān]] 的父亲，只是“的儿子”这个小词掉了。
+[[Dawid|Dāwid]]（达¯威德）勇士的第一份名单写着“[[Harari|Hăřāřī]]（哈˘喇¯哩¯）*人 Shammāh*（沙姆玛¯°）”，紧跟在 [[Yonatan-le-Harari|Yōnāthān]]（约¯纳¯撒¯恩）后面（*撒母耳记下* 23:33）。读起来像是两个人。另一份名单写的是：“[[Yonatan-le-Harari|Yōnāthān]]（约¯纳¯撒¯恩）*，[[Harari|Hăřāřī]]（哈˘喇¯哩¯）人 Shāgéh（沙¯盖°）的儿子*”（*历代志上* 11:34）。这样看来，Shammāh（沙姆玛¯°）是 [[Yonatan-le-Harari|Yōnāthān]]（约¯纳¯撒¯恩）的父亲，只是“的儿子”这个小词掉了。
 
-稍前一点，有一个 [[Harari|Hăřāřī]] 人名叫 [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ]]，独自守住了一块扁豆田。是同一个人吗？有可能，但没有哪一节这样说。
+稍前一点，有一个 [[Harari|Hăřāřī]]（哈˘喇¯哩¯）人名叫 [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ]]（沙姆玛¯′），独自守住了一块扁豆田。是同一个人吗？有可能，但没有哪一节这样说。
 
 ## 另见
 
-儿子：[[Yonatan-le-Harari|Yōnāthān]]。
+儿子：[[Yonatan-le-Harari|Yōnāthān]]（约¯纳¯撒¯恩）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Shammah-fils-de-Reʿuʾel|Shammāh，Řəʿūʾél 的儿子]]
-- [[Shammah-le-Ḥarodi|Shammāh，Ḥăřodī]]
+- [[Shammah-fils-de-Reʿuʾel|Shammāh（沙姆玛¯°），Řəʿūʾél（叻伍¯埃勒）的儿子]]
+- [[Shammah-le-Ḥarodi|Shammāh（沙姆玛¯°），Ḥăřodī（海˘啰迪¯）]]
 
 ## 我们从哪里知道
 

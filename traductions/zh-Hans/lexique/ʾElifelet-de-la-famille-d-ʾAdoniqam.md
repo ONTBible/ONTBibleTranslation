@@ -1,4 +1,4 @@
-# ʾĂdonīqām 家族的 ʾĔlīfèlèt
+# ʾĂdonīqām（阿˘多尼¯喀¯姆）家族的 ʾĔlīfèlèt（艾˘利¯斐列特）
 
 ## 读音
 
@@ -7,23 +7,23 @@
 - *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
 - *t*：要发出来，在词尾也一样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĔlīfèlèt* / אֱלִיפֶלֶט）的意思是“**ʾÉl** 是解救”。**ʾÉl** 是上帝的一个名字。
+（*ʾĔlīfèlèt* / אֱלִיפֶלֶט）（艾˘利¯斐列特）的意思是“**ʾÉl**（埃勒）是解救”。**ʾÉl**（埃勒）是上帝的一个名字。
 
 ## 家族里的最后一批
 
-写到 [[ʾAdoniqam|ʾĂdonīqām]] 家族，名单多加了一个词：这些是“*最后的*”（*以斯拉记* 8:13）。其余的 666 个人，第一批归来时就离开 [[Bavel|Bāvèl]] 了。只剩下这一群。
+写到 [[ʾAdoniqam|ʾĂdonīqām]]（阿˘多尼¯喀¯姆）家族，名单多加了一个词：这些是“*最后的*”（*以斯拉记* 8:13）。其余的 666 个人，第一批归来时就离开 [[Bavel|Bāvèl]]（巴¯苇勒）了。只剩下这一群。
 
-他们有三个带头的，ʾĔlīfèlèt 是第一个。他和 [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]]、[[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]] 一起带着六十个人。
+他们有三个带头的，ʾĔlīfèlèt（艾˘利¯斐列特）是第一个。他和 [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]]（耶依¯埃勒）、[[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]]（舍玛鄂雅¯°）一起带着六十个人。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[ʾElifelet-de-la-famille-de-Ḥashum|Ḥāshum 家族的 ʾĔlīfèlèt]]
-- [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt，ʾĂḥasbay 的儿子]]
-- [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt，ʿÉshèq 的儿子]]
+- [[ʾElifelet-de-la-famille-de-Ḥashum|Ḥāshum（海¯舒姆）家族的 ʾĔlīfèlèt（艾˘利¯斐列特）]]
+- [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt（艾˘利¯斐列特），ʾĂḥasbay（阿˘海斯巴伊）的儿子]]
+- [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt（艾˘利¯斐列特），ʿÉshèq（蔼榭刻）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Yəřaḥməʾél，Ḥètsřōn 的儿子
+# Yəřaḥməʾél（耶喇合默埃勒），Ḥètsřōn（鹤茨啰¯恩）的儿子
 
 ## 读音
 
@@ -9,40 +9,40 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəřaḥməʾél* / יְרַחְמְאֵל）的意思是“愿 **ʾÉl** 怜悯”。**ʾÉl** 是上帝之名的单数形式。
+（*Yəřaḥməʾél* / יְרַחְמְאֵל）（耶喇合默埃勒）的意思是“愿 **ʾÉl**（埃勒）怜悯”。**ʾÉl**（埃勒）是上帝之名的单数形式。
 
 ## 头生子
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] 的孙子 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] 有三个儿子写在一起：Yəřaḥməʾél、[[Ram-fils-de-Ḥetsron|Řām]] 和 [[Kalev-fils-de-Ḥetsron|Kəlūvay]]，[[Kalev-fils-de-Ḥetsron|Kəlūvay]] 是 [[Kalev-fils-de-Ḥetsron|Kālév]] 的另一个名字（*历代志上* 2:9）。Yəřaḥməʾél 是长子。可是 [[Dawid|Dāwid]] 却出自他的弟弟 [[Ram-fils-de-Ḥetsron|Řām]]。
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）的孙子 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）有三个儿子写在一起：Yəřaḥməʾél（耶喇合默埃勒）、[[Ram-fils-de-Ḥetsron|Řām]]（喇¯姆）和 [[Kalev-fils-de-Ḥetsron|Kəlūvay]]（柯鲁¯瓦伊），[[Kalev-fils-de-Ḥetsron|Kəlūvay]]（柯鲁¯瓦伊）是 [[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）的另一个名字（*历代志上* 2:9）。Yəřaḥməʾél（耶喇合默埃勒）是长子。可是 [[Dawid|Dāwid]]（达¯威德）却出自他的弟弟 [[Ram-fils-de-Ḥetsron|Řām]]（喇¯姆）。
 
-这位长子有两个妻子。第一个给他生了五个儿子，她的名字写得不清楚。另一个叫 [[ʿAtarah|ʿĂtāřāh]]。文本跟着她们的孩子，写了好几代，连没有儿子就死去的也记下来。然后名单收尾：“*这些就是 Yəřaḥməʾél 的子孙*”（*历代志上* 2:33）。
+这位长子有两个妻子。第一个给他生了五个儿子，她的名字写得不清楚。另一个叫 [[ʿAtarah|ʿĂtāřāh]]（亚˘塔¯喇¯°）。文本跟着她们的孩子，写了好几代，连没有儿子就死去的也记下来。然后名单收尾：“*这些就是 Yəřaḥməʾél（耶喇合默埃勒）的子孙*”（*历代志上* 2:33）。
 
 ## 南边的村庄
 
-到了 [[Dawid|Dāwid]] 的时代，这个名字成了一个宗族的名字。他们住在 [[Yehudah|Yəhūdāh]] 地南边的一些村庄里。
+到了 [[Dawid|Dāwid]]（达¯威德）的时代，这个名字成了一个宗族的名字。他们住在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）地南边的一些村庄里。
 
-那时 [[Dawid|Dāwid]] 住在 [[Pelishtim|Pəlishtīm]] 人那里，在 [[ʾAkhish|ʾĀkhīsh]] 手下做事。[[ʾAkhish|ʾĀkhīsh]] 问他到哪里去抢掠了。[[Dawid|Dāwid]] 回答：到 [[Yehudah|Yəhūdāh]] 人那里，到 Yəřaḥməʾél 人那里，到 [[Qeni|Qénī]] 人那里（*撒母耳记上* 27:10）。==这是谎话。==其实他攻打的是别的民族，而且一个活口也不留，免得有人说出去。
+那时 [[Dawid|Dāwid]]（达¯威德）住在 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆）人那里，在 [[ʾAkhish|ʾĀkhīsh]]（阿¯辉¯什）手下做事。[[ʾAkhish|ʾĀkhīsh]]（阿¯辉¯什）问他到哪里去抢掠了。[[Dawid|Dāwid]]（达¯威德）回答：到 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）人那里，到 Yəřaḥməʾél（耶喇合默埃勒）人那里，到 [[Qeni|Qénī]]（楷尼¯）人那里（*撒母耳记上* 27:10）。==这是谎话。==其实他攻打的是别的民族，而且一个活口也不留，免得有人说出去。
 
-后来，他把一份战利品送“*给 Yəřaḥməʾél 各城的人*”（*撒母耳记上* 30:29）。他是把他们当朋友看待的。
+后来，他把一份战利品送“*给 Yəřaḥməʾél（耶喇合默埃勒）各城的人*”（*撒母耳记上* 30:29）。他是把他们当朋友看待的。
 
 ## 另见
 
-家人：父亲 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]。
+家人：父亲 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）。
 
-兄弟：[[Ram-fils-de-Ḥetsron|Řām]]、[[Kalev-fils-de-Ḥetsron|Kālév]]、[[Seguv-fils-de-Ḥetsron|Səgūv]] 和 [[ʾAshḥur|ʾAshḥūř]]。
+兄弟：[[Ram-fils-de-Ḥetsron|Řām]]（喇¯姆）、[[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）、[[Seguv-fils-de-Ḥetsron|Səgūv]]（瑟古¯弗）和 [[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔）。
 
-**ʾishshāh**：[[ʿAtarah|ʿĂtāřāh]]。
+**ʾishshāh**（以什沙¯°）：[[ʿAtarah|ʿĂtāřāh]]（亚˘塔¯喇¯°）。
 
-儿女：[[Ram-fils-de-Yeraḥmeʾel|Řām]]、[[Bunah|Būnāh]]、[[ʾOren|ʾOřèn]]、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]] 和 [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]。
+儿女：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆）、[[Bunah|Būnāh]]（布¯纳¯°）、[[ʾOren|ʾOřèn]]（奥咧恩）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（奥蔡姆）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]]（阿˘希伊雅¯°）和 [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（奥¯纳¯姆）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél，Qīsh 的儿子]]
-- [[Yeraḥmeʾel-fils-du-melekh|Yəřaḥməʾél，mèlèkh 的儿子]]
+- [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél（耶喇合默埃勒），Qīsh（季¯什）的儿子]]
+- [[Yeraḥmeʾel-fils-du-melekh|Yəřaḥməʾél（耶喇合默埃勒），mèlèkh（麦列赫）的儿子]]
 
 ## 我们从哪里知道
 

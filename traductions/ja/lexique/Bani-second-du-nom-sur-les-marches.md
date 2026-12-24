@@ -1,33 +1,33 @@
-# Bānī、階段の上にいた、この名の二人目
+# Bānī（バーニー）、階段の上にいた、この名の二人目
 
 ## 発音
 
 *ba-NI* — *NI*を強く発音します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bānī* / בָּנִי)は、動詞*bānāh*（建てる）から来ているのかもしれません。
+(*Bānī* / בָּנִי)（バーニー）は、動詞*bānāh*（バーナー；建てる）から来ているのかもしれません。
 
-## 二度書かれたBānī
+## 二度書かれたBānī（バーニー）
 
-民は断食し、自分たちの過ちを言い表します。八人の[[Lewi|Ləwiyyim]]が段に上り、**YHWH**に向かって叫びます。Bānīはそこに二度書かれています。[[Bani-qui-explique-la-torah|一人目]]は二番目に、この人は七番目に、[[Kenani|Kənānī]]の前にいます（*ネヘミヤ記* 9:4）。
+民は断食し、自分たちの過ちを言い表します。八人の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）が段に上り、**YHWH**に向かって叫びます。Bānī（バーニー）はそこに二度書かれています。[[Bani-qui-explique-la-torah|一人目]]は二番目に、この人は七番目に、[[Kenani|Kənānī]]（ケ˘ナーニー）の前にいます（*ネヘミヤ記* 9:4）。
 
-民の誓約にも、Bānīという人が印を押しています。[[Lewi|Ləwiyyim]]の一覧の終わり、[[Beninu|Bənīnū]]の前です（*ネヘミヤ記* 10:14 (10:13)）。この二人目のBānīかもしれません。本文は、それを確かめられるような父の名を記していません。
+民の誓約にも、Bānī（バーニー）という人が印を押しています。[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の一覧の終わり、[[Beninu|Bənīnū]]（ベ˘ニーヌー）の前です（*ネヘミヤ記* 10:14 (10:13)）。この二人目のBānī（バーニー）かもしれません。本文は、それを確かめられるような父の名を記していません。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Bani-de-la-seconde-famille-de-Bani|Bānī、Bānīの第二の一族の人]]
-- [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī、最初に帰還した一族の先祖]]
-- [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī、Maʿădayの一族の先祖]]
-- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī、Nəḥèmyāhの時代の民の長]]
-- [[Bani-fils-de-Shemer|Bānī、Shèmèřの息子]]
-- [[Bani-fils-de-Ḥashavyah|Bānī、Ḥăshavyāhの息子]]
-- [[Bani-le-Gadi|Bānī、Gādī]]
-- [[Bani-pere-d-ʾImri|Bānī、ʾImřīの父]]
-- [[Bani-pere-de-Reḥum|Bānī、Řəḥūmの父]]
-- [[Bani-qui-explique-la-torah|Bānī、tōřāhを説き明かす人]]
+- [[Bani-de-la-seconde-famille-de-Bani|Bānī（バーニー）、Bānī（バーニー）の第二の一族の人]]
+- [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī（バーニー）、最初に帰還した一族の先祖]]
+- [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī（バーニー）、Maʿăday（マʿア˘ダィ）の一族の先祖]]
+- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī（バーニー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Bani-fils-de-Shemer|Bānī（バーニー）、Shèmèř（シェメㇽ）の息子]]
+- [[Bani-fils-de-Ḥashavyah|Bānī（バーニー）、Ḥăshavyāh（ʿハ˘シャヴヤー）の息子]]
+- [[Bani-le-Gadi|Bānī（バーニー）、Gādī（ガーディー）]]
+- [[Bani-pere-d-ʾImri|Bānī（バーニー）、ʾImřī（イㇺリー）の父]]
+- [[Bani-pere-de-Reḥum|Bānī（バーニー）、Řəḥūm（レ˘ʿフーㇺ）の父]]
+- [[Bani-qui-explique-la-torah|Bānī（バーニー）、tōřāh（トーラー）を説き明かす人]]
 
 ## どうして分かるのか
 

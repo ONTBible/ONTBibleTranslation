@@ -1,4 +1,4 @@
-# ʿŪthay，ʿAmmīhūd 的儿子
+# ʿŪthay（伍¯撒伊），ʿAmmīhūd（亚姆米¯胡¯德）的儿子
 
 ## 读音
 
@@ -8,25 +8,25 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿŪthay* / עוּתַי）。这个名字是什么意思，不能确定。
+（*ʿŪthay* / עוּתַי）（伍¯撒伊）。这个名字是什么意思，不能确定。
 
 ## 回到一座缺人住的城
 
-有些 [[Yehudah|Yəhūdāh]] 人被掳到了 [[Bavel|Bāvèl]]。他们回来时，[[Yerushalayim|Yəřūshālayim]] 地方很大，却几乎是空的。*历代志上* 9 列出了在那里住下的人，第一个写到的就是 ʿŪthay（*历代志上* 9:4）。他是 [[Perets-fils-de-Yehudah|Pèřèts]] 的后代，[[Perets-fils-de-Yehudah|Pèřèts]] 是 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] 的儿子。
+有些 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）人被掳到了 [[Bavel|Bāvèl]]（巴¯苇勒）。他们回来时，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）地方很大，却几乎是空的。*历代志上* 9 列出了在那里住下的人，第一个写到的就是 ʿŪthay（伍¯撒伊；*历代志上* 9:4）。他是 [[Perets-fils-de-Yehudah|Pèřèts]]（派咧茨）的后代，[[Perets-fils-de-Yehudah|Pèřèts]]（派咧茨）是 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）的儿子。
 
-*尼希米记* 11:4 有一份很相近的名单。同一个位置上，写的是另一个名字 [[ʿAtayah|ʿĂthāyāh]]，祖先也不一样。也许是同一个人，也许是一个亲属。
+*尼希米记* 11:4 有一份很相近的名单。同一个位置上，写的是另一个名字 [[ʿAtayah|ʿĂthāyāh]]（亚˘撒¯雅¯°），祖先也不一样。也许是同一个人，也许是一个亲属。
 
 ## 另见
 
-家人：父亲 [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd]]。
+家人：父亲 [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd]]（亚姆米¯胡¯德）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʿUtay-de-la-famille-de-Bigway|Bigway 家族的 ʿŪthay]]
+- [[ʿUtay-de-la-famille-de-Bigway|Bigway（比格娃伊）家族的 ʿŪthay（伍¯撒伊）]]
 
 ## 我们从哪里知道
 

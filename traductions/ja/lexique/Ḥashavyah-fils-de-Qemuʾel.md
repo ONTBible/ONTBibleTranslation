@@ -1,4 +1,4 @@
-# Ḥăshavyāh、Qəmūʾélの息子
+# Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəmūʾél（ʿケ˘ムーエーㇽ゚）の息子
 
 ## 発音
 
@@ -9,28 +9,28 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה)は「Yāhは心に留めた」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Ḥăshavyāh* / חֲשַׁבְיָה)（ʿハ˘シャヴヤー）は「Yāhは心に留めた」という意味です。*Yāh*は**YHWH**の短い形です。
 
-## Léwīに二人の長
+## Léwī（レ゚ーウィー）に二人の長
 
-部族には、それぞれ長が一人います。[[Lewi|Léwī]]の部族には二人います。[[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél]]の息子Ḥăshavyāhが、部族を率います。[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]は別に、[[ʾAharon|ʾAhăřon]]の子孫、祭壇で仕える**kohănīm**を率います（*歴代誌上* 27:17）。同じころ、ほとんど同じ名の[[Lewi|Léwī]]の人がもう一人、[[Yarden|Yařdén]]の西側を見張っています（*歴代誌上* 26:30）。同じ人かどうかを、本文は語っていません。
+部族には、それぞれ長が一人います。[[Lewi|Léwī]]（レ゚ーウィー）の部族には二人います。[[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél]]（ʿケ˘ムーエーㇽ゚）の息子Ḥăshavyāh（ʿハ˘シャヴヤー）が、部族を率います。[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）は別に、[[ʾAharon|ʾAhăřon]]（アハ˘ロン）の子孫、祭壇で仕える**kohănīm**（コハ˘ニーㇺ）を率います（*歴代誌上* 27:17）。同じころ、ほとんど同じ名の[[Lewi|Léwī]]（レ゚ーウィー）の人がもう一人、[[Yarden|Yařdén]]（ヤㇽデーン）の西側を見張っています（*歴代誌上* 26:30）。同じ人かどうかを、本文は語っていません。
 
 ## あわせて読む
 
-家：父[[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél]]。
+家：父[[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél]]（ʿケ˘ムーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh、Ḥilqiyyāhの一族の人]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh、Qəʿīlāhの長]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh、ʾĂmatsyāhの息子]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh、Būnnīの息子]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh、Mattanyāhの息子]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh、Kāsifyāʾから来た人]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）の一族の人]]
+- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəʿīlāh（ʿケ˘ʿイーラ゚ー）の長]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、ʾĂmatsyāh（ア˘マツヤー）の息子]]
+- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh（ʿハ˘シャヴヤー）、Būnnī（ブーンニー）の息子]]
+- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Mattanyāh（マッタンヤー）の息子]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh（ʿハ˘シャヴヤー）、Kāsifyāʾ（カースィㇷヤーʾ）から来た人]]
 
 ## どうして分かるのか
 

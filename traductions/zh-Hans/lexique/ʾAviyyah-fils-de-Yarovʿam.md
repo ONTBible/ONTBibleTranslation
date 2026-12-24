@@ -1,4 +1,4 @@
-# ʾĂviyyāh，Yāřovʿām 的儿子
+# ʾĂviyyāh（阿˘维伊雅¯°），Yāřovʿām（雅¯啰弗亚¯姆）的儿子
 
 ## 读音
 
@@ -9,32 +9,32 @@
 - *h*：在词尾，不发音。
 - *yy*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾĂviyyāh* / אֲבִיָּה）。这个名字的意思是“Yāh 是我的父亲”。*Yāh* 是 **YHWH** 的简短形式。
+（*ʾĂviyyāh* / אֲבִיָּה）（阿˘维伊雅¯°）。这个名字的意思是“Yāh 是我的父亲”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 生病的孩子
 
-ʾĂviyyāh 年纪还小，病倒了（*列王纪上* 14:1）。他的父亲 [[Yarovʿam|Yāřovʿām]] 叫孩子的母亲改了装，到 [[Shiloh]] 去问 **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]]。老人眼睛瞎了，但一听脚步声就认出了她。
+ʾĂviyyāh（阿˘维伊雅¯°）年纪还小，病倒了（*列王纪上* 14:1）。他的父亲 [[Yarovʿam|Yāřovʿām]]（雅¯啰弗亚¯姆）叫孩子的母亲改了装，到 [[Shiloh]]（席罗°）去问 **nāvīʾ**（纳¯维¯′） [[ʾAḥiyyah|ʾĂḥiyyāh]]（阿˘希伊雅¯°）。老人眼睛瞎了，但一听脚步声就认出了她。
 
-她一回到城里，孩子就会死。全家只有他能得到一座坟墓，因为“*在他身上还有一点对 **YHWH** 的 **tōv***”（*列王纪上* 14:13）。她跨进家门，孩子就死了。整个 [[Yisraʾel|Yisřāʾél]] 都为他哀哭。
+她一回到城里，孩子就会死。全家只有他能得到一座坟墓，因为“*在他身上还有一点对 **YHWH** 的 **tōv***（托¯弗）”（*列王纪上* 14:13）。她跨进家门，孩子就死了。整个 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）都为他哀哭。
 
 ## 另见
 
-家人：父亲 [[Yarovʿam|Yāřovʿām]]。
+家人：父亲 [[Yarovʿam|Yāřovʿām]]（雅¯啰弗亚¯姆）。
 
-兄弟：[[Nadav-fils-de-Yarovʿam|Nādāv]]。
+兄弟：[[Nadav-fils-de-Yarovʿam|Nādāv]]（纳¯达¯弗）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh，Ḥètsřōn 的妻子]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh，Bèkhèř 的儿子]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh，Shəmūʾél 的儿子]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh，Řəḥavʿām 的儿子]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh，第八班的 kohén]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh，从 Bāvèl 回来的 kohén]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh（阿˘维伊雅¯°），Ḥètsřōn（鹤茨啰¯恩）的妻子]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh（阿˘维伊雅¯°），Bèkhèř（别淮尔）的儿子]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh（阿˘维伊雅¯°），Shəmūʾél（舍穆¯埃勒）的儿子]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh（阿˘维伊雅¯°），Řəḥavʿām（叻海弗亚¯姆）的儿子]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh（阿˘维伊雅¯°），第八班的 kohén（科亥恩）]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh（阿˘维伊雅¯°），从 Bāvèl（巴¯苇勒）回来的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

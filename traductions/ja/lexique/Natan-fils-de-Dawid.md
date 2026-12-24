@@ -1,4 +1,4 @@
-# Nāthān、Dāwidの息子
+# Nāthān（ナーサ゚ーン）、Dāwid（ダーウィㇳ゙）の息子
 
 ## 発音
 
@@ -7,39 +7,39 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Nāthān* / נָתָן)。この名は「彼は与えた」という意味です。
+(*Nāthān* / נָתָן)（ナーサ゚ーン）。この名は「彼は与えた」という意味です。
 
-## Shəlomohの兄弟
+## Shəlomoh（シェ˘ロ゚モ）の兄弟
 
-Nāthānは、[[Dawid|Dāwid]]が[[Yerushalayim|Yəřūshālayim]]でもうけた息子の一人です（*サムエル記下* 5:14）。*歴代誌上* 3:5によれば、母は[[Shelomoh|Shəlomoh]]と同じ[[Bat-Shevaʿ|Bath-Shèvaʿ]]です。[[Shelomoh|Shəlomoh]]は**mèlèkh**になります。Nāthānは、どの物語にも出てきません。
+Nāthān（ナーサ゚ーン）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）でもうけた息子の一人です（*サムエル記下* 5:14）。*歴代誌上* 3:5によれば、母は[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）と同じ[[Bat-Shevaʿ|Bath-Shèvaʿ]]（バㇲ゚＝シェヴァʿァ）です。[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）は**mèlèkh**（メレ゚ッㇸ）になります。Nāthān（ナーサ゚ーン）は、どの物語にも出てきません。
 
-彼は父の**nāvīʾ**と同じ名を持っていますが、別の人です。
+彼は父の**nāvīʾ**（ナーヴィーʾ）と同じ名を持っていますが、別の人です。
 
 ## のちにまた現れる一族
 
-*ゼカリヤ書*は、国じゅうの大きな嘆きを描いています。それぞれの一族が、別々に泣きます。[[Dawid|Dāwid]]の家、それから「*Nāthānの家の一族*」です（*ゼカリヤ書* 12:12）。おそらく彼の子孫のことでしょう。けれども節は、どのNāthānのことなのかを書いていません。
+*ゼカリヤ書*は、国じゅうの大きな嘆きを描いています。それぞれの一族が、別々に泣きます。[[Dawid|Dāwid]]（ダーウィㇳ゙）の家、それから「*Nāthān（ナーサ゚ーン）の家の一族*」です（*ゼカリヤ書* 12:12）。おそらく彼の子孫のことでしょう。けれども節は、どのNāthān（ナーサ゚ーン）のことなのかを書いていません。
 
-*ルカ福音書*は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]の先祖の一覧を載せています。それはNāthānを通って[[Dawid|Dāwid]]までさかのぼります（*ルカ福音書* 3:31）。*マタイ福音書*の一覧は、[[Shelomoh|Shəlomoh]]を通ります（*マタイ福音書* 1:6）。
+*ルカ福音書*は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の先祖の一覧を載せています。それはNāthān（ナーサ゚ーン）を通って[[Dawid|Dāwid]]（ダーウィㇳ゙）までさかのぼります（*ルカ福音書* 3:31）。*マタイ福音書*の一覧は、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）を通ります（*マタイ福音書* 1:6）。
 
 ## あわせて読む
 
-両親：父[[Dawid|Dāwid]]、母[[Bat-Shevaʿ|Bath-Shèvaʿ]]。
+両親：父[[Dawid|Dāwid]]（ダーウィㇳ゙）、母[[Bat-Shevaʿ|Bath-Shèvaʿ]]（バㇲ゚＝シェヴァʿァ）。
 
-兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]、[[Kilʾav|Kilʾāv]]、[[ʾAvshalom|ʾAvshālōm]]、[[ʾAdoniyyah|ʾĂdoniyyāhū]]、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]、[[Yitreʿam|Yithřəʿām]]、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]、[[Shovav-fils-de-Dawid|Shōvāv]]、[[Shelomoh|Shəlomoh]]、[[Yivḥar|Yivḥāř]]、[[ʾElishuaʿ|ʾĔlīshūaʿ]]、[[Nefeg-fils-de-Dawid|Nèfèg]]、ほか。
+兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）、[[Kilʾav|Kilʾāv]]（キㇽ゚アーヴ）、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（シェ˘ファㇳヤー）、[[Yitreʿam|Yithřəʿām]]（イィㇲ゚レ˘ʿアーㇺ）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（シャㇺムーァʿ）、[[Shovav-fils-de-Dawid|Shōvāv]]（ショーヴァーヴ）、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、[[Yivḥar|Yivḥāř]]（イィヴʿハーㇽ）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（エ˘リ゚ーシューァʿ）、[[Nefeg-fils-de-Dawid|Nèfèg]]（ネフェㇰ゙）、ほか。
 
-息子：[[Mattattah-fils-de-Natan|Mattattāh]]。
+息子：[[Mattattah-fils-de-Natan|Mattattāh]]（マッタッター）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Natan-de-Tsovah|TsovāhのNāthān]]
-- [[Natan-de-la-seconde-famille-de-Bani|Nāthān、Bānīの第二の一族の人]]
-- [[Natan-envoye-vers-ʾIddo|Nāthān、ʾIddōのもとへ遣わされた人]]
-- [[Natan-fils-d-ʿAttay|Nāthān、ʿAttayの息子]]
-- [[Natan-le-naviʾ|Nāthān、nāvīʾ]]
+- [[Natan-de-Tsovah|Tsovāh（ツォヴァー）のNāthān（ナーサ゚ーン）]]
+- [[Natan-de-la-seconde-famille-de-Bani|Nāthān（ナーサ゚ーン）、Bānī（バーニー）の第二の一族の人]]
+- [[Natan-envoye-vers-ʾIddo|Nāthān（ナーサ゚ーン）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[Natan-fils-d-ʿAttay|Nāthān（ナーサ゚ーン）、ʿAttay（ʿアッタィ）の息子]]
+- [[Natan-le-naviʾ|Nāthān（ナーサ゚ーン）、nāvīʾ（ナーヴィーʾ）]]
 
 ## どうして分かるのか
 

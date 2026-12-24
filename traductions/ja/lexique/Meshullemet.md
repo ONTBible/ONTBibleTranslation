@@ -1,4 +1,4 @@
-# Məshullèmèth
+# Məshullèmèth（メ˘シュッレ゚メㇲ゚）
 
 ## 発音
 
@@ -10,23 +10,23 @@
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 - *ll*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Məshullèmèth* / מְשֻׁלֶּמֶת)。とてもよくある名Məshullāmの、女性形です。意味は、はっきりとは分かっていません。
+(*Məshullèmèth* / מְשֻׁלֶּמֶת)（メ˘シュッレ゚メㇲ゚）。とてもよくある名Məshullām（メ˘シュッラ゚ーㇺ）の、女性形です。意味は、はっきりとは分かっていません。
 
-## Yəřūshālayimの宮廷の母
+## Yəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）の宮廷の母
 
-Məshullèmèthは、[[Yehudah|Yəhūdāh]]をいちばん長く治めた**mèlèkh**、[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]の**ʾishshāh**です。[[Yotvah|Yotvāh]]の出です。息子の[[ʾAmon-fils-de-Menashsheh|ʾĀmōn]]は、二十二歳で王になります（*列王記下* 21:19）。
+Məshullèmèth（メ˘シュッレ゚メㇲ゚）は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）をいちばん長く治めた**mèlèkh**（メレ゚ッㇸ）、[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（メ˘ナッシェ）の**ʾishshāh**（イッシャー）です。[[Yotvah|Yotvāh]]（ヨㇳヴァー）の出です。息子の[[ʾAmon-fils-de-Menashsheh|ʾĀmōn]]（アーモーン）は、二十二歳で王になります（*列王記下* 21:19）。
 
-二年後、彼は自分の家で殺されます。Məshullèmèthがまだ生きていたのかどうか、本文は語っていません。同じ治世を語る*歴代誌下* 33:21は、彼女の名を挙げていません。
+二年後、彼は自分の家で殺されます。Məshullèmèth（メ˘シュッレ゚メㇲ゚）がまだ生きていたのかどうか、本文は語っていません。同じ治世を語る*歴代誌下* 33:21は、彼女の名を挙げていません。
 
 ## あわせて読む
 
-家：父[[Ḥaruts|Ḥāřūts]]。
+家：父[[Ḥaruts|Ḥāřūts]]（ʿハールーツ）。
 
-この人の**ʾīsh**：[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]。
+この人の**ʾīsh**（イーㇱ）：[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（メ˘ナッシェ）。
 
-息子：[[ʾAmon-fils-de-Menashsheh|ʾĀmōn]]。
+息子：[[ʾAmon-fils-de-Menashsheh|ʾĀmōn]]（アーモーン）。
 
 ## どうして分かるのか
 

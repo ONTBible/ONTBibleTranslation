@@ -1,4 +1,4 @@
-# Ḥèvèř、ʾÈlpaʿalの息子
+# Ḥèvèř（ʿヘヴェㇽ）、ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥèvèř* / חֶבֶר)。ヘブライ語のふつうの語でもあります。*ḥèvèř*とは、互いに結ばれた人々の集まりのことです。
+(*Ḥèvèř* / חֶבֶר)（ʿヘヴェㇽ）。ヘブライ語のふつうの語でもあります。*ḥèvèř*（ʿヘヴェㇽ）とは、互いに結ばれた人々の集まりのことです。
 
 ## 一つの節に四つの名
 
-この節は、四つの名だけでできています。[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]、[[Ḥizqi|Ḥizqī]]、そしてḤèvèřです（*歴代誌上* 8:17）。彼らは、[[Binyamin|Binyāmin]]の部族の[[ʾElpaʿal|ʾÈlpaʿal]]の息子たちです。[[Yerushalayim|Yəřūshālayim]]に住みついた一家です（*歴代誌上* 8:28）。
+この節は、四つの名だけでできています。[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥizqi|Ḥizqī]]（ʿヒㇲ゙ʿキー）、そしてḤèvèř（ʿヘヴェㇽ）です（*歴代誌上* 8:17）。彼らは、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）の息子たちです。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住みついた一家です（*歴代誌上* 8:28）。
 
-[[Ḥever-le-Qeni|別のḤèvèř]]のほうがよく知られています。敵の指揮官[[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]が隠れに来たのは、その**ʾishshāh**である[[Yaʿel|Yāʿél]]の天幕でした（*士師記* 4:17）。
+[[Ḥever-le-Qeni|別のḤèvèř（ʿヘヴェㇽ）]]のほうがよく知られています。敵の指揮官[[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]（スィーセ˘ラーʾ）が隠れに来たのは、その**ʾishshāh**（イッシャー）である[[Yaʿel|Yāʿél]]（ヤーʿエーㇽ゚）の天幕でした（*士師記* 4:17）。
 
 ## あわせて読む
 
-家：父[[ʾElpaʿal|ʾÈlpaʿal]]。
+家：父[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]、[[Mishʿam|Mishʿām]]、[[Shamed|Shāmèd]]、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]、[[Ḥizqi|Ḥizqī]]、[[Yishmeray|Yishməřay]]、[[Yizliʾah|Yizlīʾāh]]、[[Yovav-fils-d-ʾElpaʿal|Yōvāv]]。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（ʿエーヴェㇽ）、[[Mishʿam|Mishʿām]]（ミㇱʿアーㇺ）、[[Shamed|Shāmèd]]（シャーメㇳ゙）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（シェマʿァ）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥizqi|Ḥizqī]]（ʿヒㇲ゙ʿキー）、[[Yishmeray|Yishməřay]]（イィㇱメ˘ラィ）、[[Yizliʾah|Yizlīʾāh]]（イィㇲ゙リ゚ーアー）、[[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（ヨーヴァーヴ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥever-fils-de-Beriʿah|Ḥèvèř、Bəřīʿāhの息子]]
-- [[Ḥever-le-Qeni|Ḥèvèř、Qénī]]
-- [[Ḥever-pere-de-Sokho|Ḥèvèř、Sōkhōの父]]
+- [[Ḥever-fils-de-Beriʿah|Ḥèvèř（ʿヘヴェㇽ）、Bəřīʿāh（ベ˘リーʿアー）の息子]]
+- [[Ḥever-le-Qeni|Ḥèvèř（ʿヘヴェㇽ）、Qénī（ʿケーニー）]]
+- [[Ḥever-pere-de-Sokho|Ḥèvèř（ʿヘヴェㇽ）、Sōkhō（ソーッホー）の父]]
 
 ## どうして分かるのか
 

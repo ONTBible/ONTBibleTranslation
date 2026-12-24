@@ -1,4 +1,4 @@
-# ʿĂzařyāhū，Yəřoḥām 的儿子
+# ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yəřoḥām（耶啰海¯姆）的儿子
 
 ## 读音
 
@@ -9,32 +9,32 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿĂzařyāhū* / עֲזַרְיָהוּ）的意思是“**YHWH** 帮助了”。
+（*ʿĂzařyāhū* / עֲזַרְיָהוּ）（亚˘扎尔雅¯胡¯）的意思是“**YHWH** 帮助了”。
 
 ## 五个人的秘密
 
-一个女人，[[ʿAtalyah|ʿĂthalyāhū]]，杀了王位的继承人，自己在 [[Yehudah|Yəhūdāh]] 掌权。只有一个孩子逃脱，**kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] 把他藏了起来。要让这孩子坐上王位，他需要靠得住的士兵。
+一个女人，[[ʿAtalyah|ʿĂthalyāhū]]（亚˘撒勒雅¯胡¯），杀了王位的继承人，自己在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）掌权。只有一个孩子逃脱，**kohén**（科亥恩） [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）把他藏了起来。要让这孩子坐上王位，他需要靠得住的士兵。
 
-他挑了五个百夫长，和他们立了 **bəřīth**，一个约定。[[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]] 的儿子 ʿĂzařyāhū 是第一个写到的（*历代志下* 23:1）。然后他们走遍 [[Yehudah|Yəhūdāh]]，把 [[Lewi|Ləwiyyim]] 和各家的首领召集到 [[Yerushalayim|Yəřūshālayim]]（*历代志下* 23:2）。
+他挑了五个百夫长，和他们立了 **bəřīth**（伯哩¯思），一个约定。[[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]]（耶啰海¯姆）的儿子 ʿĂzařyāhū（亚˘扎尔雅¯胡¯）是第一个写到的（*历代志下* 23:1）。然后他们走遍 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°），把 [[Lewi|Ləwiyyim]]（乐威伊易姆）和各家的首领召集到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆；*历代志下* 23:2）。
 
 ## 另见
 
-家人：父亲 [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]]。
+家人：父亲 [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]]（耶啰海¯姆）。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū，Nāthān 的儿子]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū，Yəhallèlʾél 的儿子]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū，Yəhōḥānān 的儿子]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū，ʿŌdéd 的儿子]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū，ʿŌvéd 的儿子]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū，ʿUzziyyāhū 时期为首的 kohén]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū，Ḥizqiyyāhū 时期为首的 kohén]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū，Yōʾél 的父亲]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Nāthān（纳¯撒¯恩）的儿子]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yəhallèlʾél（耶哈勒列勒埃勒）的儿子]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yəhōḥānān（耶荷¯海¯纳¯恩）的儿子]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），ʿŌdéd（俄¯代德）的儿子]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），ʿŌvéd（俄¯韦德）的儿子]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），ʿUzziyyāhū（伍兹济伊雅¯胡¯）时期为首的 kohén（科亥恩）]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期为首的 kohén（科亥恩）]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yōʾél（约¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 

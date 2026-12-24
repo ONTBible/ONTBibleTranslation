@@ -1,4 +1,4 @@
-# Ḥashshūv、ʿAzřīqāmの息子
+# Ḥashshūv（ʿハッシューヴ）、ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）の息子
 
 ## 発音
 
@@ -10,27 +10,27 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *shsh*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥashshūv* / חַשּׁוּב)は「気づかいのある」、ほかの人のことを考える人、という意味です。
+(*Ḥashshūv* / חַשּׁוּב)（ʿハッシューヴ）は「気づかいのある」、ほかの人のことを考える人、という意味です。
 
 ## 曾祖父の動詞
 
-[[Lewi|Ləwiyyim]]のこの一家には、[[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]]の息子[[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]]、その息子Ḥashshūv、と書かれています（*歴代誌上* 9:14と*ネヘミヤ記* 11:15）。Ḥashshūvとその祖父の名は、同じ動詞*ḥāshav*、考える、数える、から来ています。孫は、祖父の名を思い出させる名をもらったのかもしれません。Ḥashshūvの息子[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]]は、[[Bavel|Bāvèl]]から帰った後、[[Yerushalayim|Yəřūshālayim]]の住民の中で最初に名の挙がる[[Lewi|Léwī]]の人です。
+[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）のこの一家には、[[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]]（ʿハ˘シャヴヤー）の息子[[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]]（ʿアㇲ゙リーʿカーㇺ）、その息子Ḥashshūv（ʿハッシューヴ）、と書かれています（*歴代誌上* 9:14と*ネヘミヤ記* 11:15）。Ḥashshūv（ʿハッシューヴ）とその祖父の名は、同じ動詞*ḥāshav*、考える、数える、から来ています。孫は、祖父の名を思い出させる名をもらったのかもしれません。Ḥashshūv（ʿハッシューヴ）の息子[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]]（シェ˘マʿァヤー）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の住民の中で最初に名の挙がる[[Lewi|Léwī]]（レ゚ーウィー）の人です。
 
 ## あわせて読む
 
-家：父[[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]]。
+家：父[[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]]（ʿアㇲ゙リーʿカーㇺ）。
 
-息子：[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]]。
+息子：[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]]（シェ˘マʿァヤー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv、Nəḥèmyāhの時代の民の長]]
-- [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv、Paḥath Mōʾāvの息子]]
-- [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv、Binyāminの隣人]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv（ʿハッシューヴ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv（ʿハッシューヴ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の息子]]
+- [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv（ʿハッシューヴ）、Binyāmin（ビンヤーミン）の隣人]]
 
 ## どうして分かるのか
 

@@ -1,4 +1,4 @@
-# Řivlāh
+# Řivlāh（リヴラ゚ー）
 
 ## 発音
 
@@ -8,33 +8,33 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Řivlāh* / רִבְלָה)。意味は分かっていません。
+(*Řivlāh* / רִבְלָה)（リヴラ゚ー）。意味は分かっていません。
 
 ## 王たちが陣を張る所
 
-Řivlāhは[[Yerushalayim|Yəřūshālayim]]から遠く離れた北、[[Ḥamat|Ḥămāth]]の地にあります。今のシリアです。オロンテス川が流れ、大きな平野が広がっています。軍隊が水を飲み、待つことのできる場所です。[[Mitsrayim|Mitsřayim]]と[[Bavel|Bāvèl]]を結ぶ道の途中にあたります。
+Řivlāh（リヴラ゚ー）は[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）から遠く離れた北、[[Ḥamat|Ḥămāth]]（ʿハ˘マーㇲ゚）の地にあります。今のシリアです。オロンテス川が流れ、大きな平野が広がっています。軍隊が水を飲み、待つことのできる場所です。[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）と[[Bavel|Bāvèl]]（バーヴェㇽ゚）を結ぶ道の途中にあたります。
 
-大国の王たちはここに陣を構え、[[Yehudah|Yəhūdāh]]の王たちはここへ引き出されます。
+大国の王たちはここに陣を構え、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王たちはここへ引き出されます。
 
 ## 三か月の王
 
-最初に来るのは、[[Mitsrayim|Mitsřayim]]の王[[Nekho|Nəkhō]]です。[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]は王になったばかりでした。[[Nekho|Nəkhō]]は彼をŘivlāhで鎖につなぎ、それから[[Mitsrayim|Mitsřayim]]へ連れて行きます（*列王記下* 23:33）。彼はそこで死ぬことになります。
+最初に来るのは、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の王[[Nekho|Nəkhō]]（ネ˘ッホー）です。[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）は王になったばかりでした。[[Nekho|Nəkhō]]（ネ˘ッホー）は彼をŘivlāh（リヴラ゚ー）で鎖につなぎ、それから[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）へ連れて行きます（*列王記下* 23:33）。彼はそこで死ぬことになります。
 
 ## 最後に見たもの
 
-それから二十年ほどして、[[Yerushalayim|Yəřūshālayim]]が落ちます。[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]は夜のうちに逃げますが、[[Yeriḥo|Yəřīḥō]]の近くで追いつかれ、Řivlāhの[[Nevukhadnettsar|Nəvūkhadnètstsař]]の前へ引いて行かれます。
+それから二十年ほどして、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）が落ちます。[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）は夜のうちに逃げますが、[[Yeriḥo|Yəřīḥō]]（イェ˘リーʿホー）の近くで追いつかれ、Řivlāh（リヴラ゚ー）の[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）の前へ引いて行かれます。
 
-目の前で、息子たちが殺されます。それから両目をつぶされ、鎖につながれて[[Bavel|Bāvèl]]へ連れて行かれます（*列王記下* 25:7）。
+目の前で、息子たちが殺されます。それから両目をつぶされ、鎖につながれて[[Bavel|Bāvèl]]（バーヴェㇽ゚）へ連れて行かれます（*列王記下* 25:7）。
 
-その後[[Nevuzarʾadan|Nəvūzařʾădān]]は、**kohănīm**の筆頭[[Serayah-fils-d-ʿAzaryah|Səřāyāh]]と、次の位の[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]を、町のほかの男たちといっしょにここへ引いて来ます。[[Bavel|Bāvèl]]の王は、その人々をここで殺させます。「*こうして[[Yehudah|Yəhūdāh]]は、自分の土地から遠くへ連れ去られた*」（25:21）。
+その後[[Nevuzarʾadan|Nəvūzařʾădān]]（ネ˘ヴゥーザㇽア˘ダーン）は、**kohănīm**（コハ˘ニーㇺ）の筆頭[[Serayah-fils-d-ʿAzaryah|Səřāyāh]]（セ˘ラーヤー）と、次の位の[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（ツェ˘ファンヤー）を、町のほかの男たちといっしょにここへ引いて来ます。[[Bavel|Bāvèl]]（バーヴェㇽ゚）の王は、その人々をここで殺させます。「*こうして[[Yehudah|Yəhūdāh]]（イェ˘フーダー）は、自分の土地から遠くへ連れ去られた*」（25:21）。
 
-*民数記* 34:11は、国の境にある別のŘivlāhを挙げています。おそらく同じ場所ではありません。
+*民数記* 34:11は、国の境にある別のŘivlāh（リヴラ゚ー）を挙げています。おそらく同じ場所ではありません。
 
 ## あわせて読む
 
-引き出された王：[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]。裁く王：[[Nekho|Nəkhō]]、[[Nevukhadnettsar|Nəvūkhadnètstsař]]。**kohănīm**：[[Serayah-fils-d-ʿAzaryah|Səřāyāh]]、[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]。
+引き出された王：[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）。裁く王：[[Nekho|Nəkhō]]（ネ˘ッホー）、[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）。**kohănīm**（コハ˘ニーㇺ）：[[Serayah-fils-d-ʿAzaryah|Səřāyāh]]（セ˘ラーヤー）、[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（ツェ˘ファンヤー）。
 
 ## どうして分かるのか
 

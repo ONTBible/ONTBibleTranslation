@@ -1,4 +1,4 @@
-# Binyāmin，Ḥashshūv 的邻居
+# Binyāmin（比恩雅¯米恩），Ḥashshūv（海什舒¯弗）的邻居
 
 ## 读音
 
@@ -6,22 +6,22 @@
 
 - *n*：要发出来：先发 *i*，再用舌尖抵住上齿龈发 *n*，“因”(yīn)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Binyāmin* / בִּנְיָמִן）的意思是“右手之子”。
+（*Binyāmin* / בִּנְיָמִן）（比恩雅¯米恩）的意思是“右手之子”。
 
 ## 两个人，一座房子
 
-Binyāmin 和 [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]] 修的城墙，在“*他们房子的对面*”（*尼希米记* 3:23）。“房子”这个词是单数：他们大概住在一起，或者住在同一座房子的两个部分。这一节没有说出他们父亲的名字，也没有说他们是不是亲属。Binyāmin 和 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] 最小的儿子同名，那也是[[Binyamin|一个支派]]的名字。城墙完工以后，有一个 [[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin]] 走在庆典的队伍里（*尼希米记* 12:34）。
+Binyāmin（比恩雅¯米恩）和 [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]]（海什舒¯弗）修的城墙，在“*他们房子的对面*”（*尼希米记* 3:23）。“房子”这个词是单数：他们大概住在一起，或者住在同一座房子的两个部分。这一节没有说出他们父亲的名字，也没有说他们是不是亲属。Binyāmin（比恩雅¯米恩）和 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）最小的儿子同名，那也是[[Binyamin|一个支派]]的名字。城墙完工以后，有一个 [[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin]]（比恩雅¯米恩）走在庆典的队伍里（*尼希米记* 12:34）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Binyamin-de-la-famille-de-Ḥarim|Ḥāřim 家族的 Binyāmin]]
-- [[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin，在城墙上第一支队伍里的人]]
-- [[Binyamin-fils-de-Bilhan|Binyāmin，Bilhān 的儿子]]
-- [[Binyamin-fils-de-Yaʿaqov|Binyāmin，Yaʿăqov 的儿子]]
+- [[Binyamin-de-la-famille-de-Ḥarim|Ḥāřim（海¯哩姆）家族的 Binyāmin（比恩雅¯米恩）]]
+- [[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin（比恩雅¯米恩），在城墙上第一支队伍里的人]]
+- [[Binyamin-fils-de-Bilhan|Binyāmin（比恩雅¯米恩），Bilhān（比勒哈¯恩）的儿子]]
+- [[Binyamin-fils-de-Yaʿaqov|Binyāmin（比恩雅¯米恩），Yaʿăqov（雅亚˘廓弗）的儿子]]
 
 ## 我们从哪里知道
 

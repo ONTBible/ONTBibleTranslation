@@ -1,4 +1,4 @@
-# Mallūkh，在誓约上签名的百姓首领
+# Mallūkh（玛勒鲁¯赫），在誓约上签名的百姓首领
 
 ## 读音
 
@@ -8,22 +8,22 @@
 - *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
 - *ll*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mallūkh* / מַלּוּךְ）来自 *mālakh*，希伯来文的动词“作王”。
+（*Mallūkh* / מַלּוּךְ）（玛勒鲁¯赫）来自 *mālakh*，希伯来文的动词“作王”。
 
 ## 同样的一对，出现两次
 
-在 **kohănīm**，就是在圣所服务的人里，[[Mallukh-kohen-chef-de-famille|第一个 Mallūkh]] 签了誓约。跟在他后面的名字是 [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]（*尼希米记* 10:5-6 (10:4-5)）。再往下，在百姓首领那一组里，两个名字又并排出现：Mallūkh，然后是 [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim]]（*尼希米记* 10:28 (10:27)）。不过这是另外两个人，因为他们是在另一组里签的。关于第二个 Mallūkh，他的父亲、他的城，我们都不知道。
+在 **kohănīm**（科哈˘尼¯姆），就是在圣所服务的人里，[[Mallukh-kohen-chef-de-famille|第一个 Mallūkh（玛勒鲁¯赫）]] 签了誓约。跟在他后面的名字是 [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]（海¯哩姆；*尼希米记* 10:5-6 (10:4-5)）。再往下，在百姓首领那一组里，两个名字又并排出现：Mallūkh（玛勒鲁¯赫），然后是 [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim]]（海¯哩姆；*尼希米记* 10:28 (10:27)）。不过这是另外两个人，因为他们是在另一组里签的。关于第二个 Mallūkh（玛勒鲁¯赫），他的父亲、他的城，我们都不知道。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Mallukh-de-la-famille-de-Bani|Bānī 家族的 Mallūkh]]
-- [[Mallukh-de-la-famille-de-Ḥarim|Ḥāřim 家族的 Mallūkh]]
-- [[Mallukh-fils-de-Ḥashavyah|Mallūkh，Ḥăshavyāh 的儿子]]
-- [[Mallukh-kohen-chef-de-famille|Mallūkh，作家族首领的 kohén]]
+- [[Mallukh-de-la-famille-de-Bani|Bānī（巴¯尼¯）家族的 Mallūkh（玛勒鲁¯赫）]]
+- [[Mallukh-de-la-famille-de-Ḥarim|Ḥāřim（海¯哩姆）家族的 Mallūkh（玛勒鲁¯赫）]]
+- [[Mallukh-fils-de-Ḥashavyah|Mallūkh（玛勒鲁¯赫），Ḥăshavyāh（海˘沙弗雅¯°）的儿子]]
+- [[Mallukh-kohen-chef-de-famille|Mallūkh（玛勒鲁¯赫），作家族首领的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

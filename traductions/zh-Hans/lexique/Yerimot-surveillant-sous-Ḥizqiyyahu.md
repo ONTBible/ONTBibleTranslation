@@ -1,4 +1,4 @@
-# Yəřīmōth，Ḥizqiyyāhū 时期的监督
+# Yəřīmōth（耶哩¯摩¯思），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督
 
 ## 读音
 
@@ -8,24 +8,24 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəřīmōth* / יְרִימוֹת）：我们不知道这个名字是什么意思。
+（*Yəřīmōth* / יְרִימוֹת）（耶哩¯摩¯思）：我们不知道这个名字是什么意思。
 
 ## 队里的第五个
 
-Yəřīmōth 和另外九个监督一起，在圣殿的库房做事。他排第五，在 [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]] 后面，[[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] 前面（*历代志下* 31:13）。他们看管的房间刚刚预备好。[[Ḥizqiyyahu|Ḥizqiyyāhū]] 看见礼物一堆一堆的，就下令预备（*历代志下* 31:11）。
+Yəřīmōth（耶哩¯摩¯思）和另外九个监督一起，在圣殿的库房做事。他排第五，在 [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]]（亚˘萨¯贺埃勒）后面，[[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]]（约¯扎¯瓦¯德）前面（*历代志下* 31:13）。他们看管的房间刚刚预备好。[[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）看见礼物一堆一堆的，就下令预备（*历代志下* 31:11）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Yerimot-archer-de-Binyamin|Yəřīmōth，Binyāmin 的弓箭手]]
-- [[Yerimot-fils-de-Belaʿ|Yəřīmōth，Bèlaʿ 的儿子]]
-- [[Yerimot-fils-de-Dawid|Yəřīmōth，Dāwid 的儿子]]
-- [[Yerimot-fils-de-Heman|Yəřīmōth，Hémān 的儿子]]
-- [[Yerimot-fils-de-Mushi|Yəřīmōth，Mūshī 的儿子]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth，ʿAzřīʾél 的儿子]]
+- [[Yerimot-archer-de-Binyamin|Yəřīmōth（耶哩¯摩¯思），Binyāmin（比恩雅¯米恩）的弓箭手]]
+- [[Yerimot-fils-de-Belaʿ|Yəřīmōth（耶哩¯摩¯思），Bèlaʿ（别拉鄂）的儿子]]
+- [[Yerimot-fils-de-Dawid|Yəřīmōth（耶哩¯摩¯思），Dāwid（达¯威德）的儿子]]
+- [[Yerimot-fils-de-Heman|Yəřīmōth（耶哩¯摩¯思），Hémān（亥玛¯恩）的儿子]]
+- [[Yerimot-fils-de-Mushi|Yəřīmōth（耶哩¯摩¯思），Mūshī（穆¯席¯）的儿子]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth（耶哩¯摩¯思），ʿAzřīʾél（亚兹哩¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 

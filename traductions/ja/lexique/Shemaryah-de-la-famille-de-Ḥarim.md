@@ -1,4 +1,4 @@
-# Shəmařyāh、Ḥāřimの一族の人
+# Shəmařyāh（シェ˘マㇽヤー）、Ḥāřim（ʿハーリㇺ）の一族の人
 
 ## 発音
 
@@ -9,20 +9,20 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəmařyāh* / שְׁמַרְיָה)は「**YHWH**は守った」という意味です。
+(*Shəmařyāh* / שְׁמַרְיָה)（シェ˘マㇽヤー）は「**YHWH**は守った」という意味です。
 
 ## 八番目、最後の人
 
-[[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]で、[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]の一族が終わります。ほかの民の女をめとった、合わせて八人です（*エズラ記* 10:31-32）。九節先では、もう一人の[[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]が同じことをしています（*エズラ記* 10:41）。何世紀も前、[[Yehudah|Yəhūdāh]]の王である**mèlèkh**の[[Reḥavʿam|Řəḥavʿām]]の[[Shemaryah-fils-de-Reḥavʿam|息子の一人]]も、この名でした（*歴代誌下* 11:19）。こちらの[[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]について分かっているのは、一族と結婚のことだけです。
+[[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]（シェ˘マㇽヤー）で、[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（ʿハーリㇺ）の一族が終わります。ほかの民の女をめとった、合わせて八人です（*エズラ記* 10:31-32）。九節先では、もう一人の[[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]（シェ˘マㇽヤー）が同じことをしています（*エズラ記* 10:41）。何世紀も前、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王である**mèlèkh**（メレ゚ッㇸ）の[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）の[[Shemaryah-fils-de-Reḥavʿam|息子の一人]]も、この名でした（*歴代誌下* 11:19）。こちらの[[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]（シェ˘マㇽヤー）について分かっているのは、一族と結婚のことだけです。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh、Bānīの第二の一族の人]]
-- [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh、Řəḥavʿāmの息子]]
+- [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh（シェ˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh（シェ˘マㇽヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子]]
 
 ## どうして分かるのか
 

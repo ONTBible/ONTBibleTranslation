@@ -1,4 +1,4 @@
-# Yəʿīʾél、ʾĔlītsāfānの子孫
+# Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子孫
 
 ## 発音
 
@@ -8,26 +8,26 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəʿīʾél* / יְעִיאֵל)。この名の意味は分かっていません。この節では、本文の文字はむしろ*Yəʿūʾél*と読めます。
+(*Yəʿīʾél* / יְעִיאֵל)（イェ˘ʿイーエーㇽ゚）。この名の意味は分かっていません。この節では、本文の文字はむしろ*Yəʿūʾél*（イェ˘ʿウーエーㇽ゚）と読めます。
 
-## ʾĔlītsāfānの子ら
+## ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子ら
 
-Yəʿīʾélは[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]の子孫です。荒れ野の時代に、[[Qehat|Qəhāth]]の[[Lewi|Ləwiyyim]]の長だった人です。そのころ、彼の一族は聖所の箱と机と燭台を守る務めを負っていました（*民数記* 3:30-31）。何世紀も後、この一族はなお二人を神殿の清めに送り出します。[[Shimri-descendant-d-ʾElitsafan|Shimřī]]とYəʿīʾélです（*歴代誌下* 29:13）。
+Yəʿīʾél（イェ˘ʿイーエーㇽ゚）は[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）の子孫です。荒れ野の時代に、[[Qehat|Qəhāth]]（ʿケ˘ハーㇲ゚）の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長だった人です。そのころ、彼の一族は聖所の箱と机と燭台を守る務めを負っていました（*民数記* 3:30-31）。何世紀も後、この一族はなお二人を神殿の清めに送り出します。[[Shimri-descendant-d-ʾElitsafan|Shimřī]]（シㇺリー）とYəʿīʾél（イェ˘ʿイーエーㇽ゚）です（*歴代誌下* 29:13）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél、ʾĂdonīqāmの一族の人]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél、Nəvōの一族の人]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél、Řəʾūvénの部族の長の一人]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél、Yoʾshiyyāhūの時代のLəwiyyimの長]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél、Mattanyāhの息子]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél、Ḥōthāmの息子]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél、門番で竪琴の奏者]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél、ʿUzziyyāhūの書記]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、ʾĂdonīqām（ア˘ドニーʿカーㇺ）の一族の人]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Řəʾūvén（レ˘ウーヴェーン）の部族の長の一人]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
+- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Mattanyāh（マッタンヤー）の息子]]
+- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Ḥōthām（ʿホーサ゚ーㇺ）の息子]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、門番で竪琴の奏者]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、ʿUzziyyāhū（ʿウッズィッヤーフー）の書記]]
 
 ## どうして分かるのか
 

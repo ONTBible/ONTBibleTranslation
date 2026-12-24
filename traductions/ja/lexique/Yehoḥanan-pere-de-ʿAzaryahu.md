@@ -1,4 +1,4 @@
-# Yəhōḥānān、ʿĂzařyāhūの父
+# Yəhōḥānān（イェ˘ホーʿハーナーン）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の父
 
 ## 発音
 
@@ -9,30 +9,30 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəhōḥānān* / יְהוֹחָנָן)は「**YHWH**は好意を示した」という意味です。
+(*Yəhōḥānān* / יְהוֹחָנָן)（イェ˘ホーʿハーナーン）は「**YHWH**は好意を示した」という意味です。
 
-## ʾÈfřayimのある父
+## ʾÈfřayim（エㇷライィㇺ）のある父
 
-息子の[[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]]は、[[ʾEfrayim|ʾÈfřayim]]部族の長の一人です。この息子は、捕虜を連れて帰って来る勝ち戦の軍に、いけないと言う勇気を持っていました（*歴代誌下* 28:12）。Yəhōḥānānが出てくるのは、[[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]]が誰の息子かを示すためだけです。北の王国はずっと前に[[Yerushalayim|Yəřūshālayim]]と別れましたが、そこでもまだ、**YHWH**の名が聞こえる名を子どもにつけているのです。
+息子の[[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]]（ʿア˘ザㇽヤーフー）は、[[ʾEfrayim|ʾÈfřayim]]（エㇷライィㇺ）部族の長の一人です。この息子は、捕虜を連れて帰って来る勝ち戦の軍に、いけないと言う勇気を持っていました（*歴代誌下* 28:12）。Yəhōḥānān（イェ˘ホーʿハーナーン）が出てくるのは、[[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]]（ʿア˘ザㇽヤーフー）が誰の息子かを示すためだけです。北の王国はずっと前に[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）と別れましたが、そこでもまだ、**YHWH**の名が聞こえる名を子どもにつけているのです。
 
 ## あわせて読む
 
-息子：[[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]]。
+息子：[[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]]（ʿア˘ザㇽヤーフー）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān、ʾĂmařyāhの一族の人]]
-- [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān、Bévayの一族の人]]
-- [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān、Yəhōshāfātの軍の長]]
-- [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān、ʾÈlyāshīvの息子]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān、Məshèlèmyāhūの息子]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān、Tōviyyāhの息子]]
-- [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān、城壁の祝いにいた人]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān、Yishmāʿéʾlの父]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʾĂmařyāh（ア˘マㇽヤー）の一族の人]]
+- [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān（イェ˘ホーʿハーナーン）、Bévay（ベーヴァィ）の一族の人]]
+- [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān（イェ˘ホーʿハーナーン）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の軍の長]]
+- [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʾÈlyāshīv（エㇽ゚ヤーシーヴ）の息子]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（イェ˘ホーʿハーナーン）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān（イェ˘ホーʿハーナーン）、Tōviyyāh（トーヴィッヤー）の息子]]
+- [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān（イェ˘ホーʿハーナーン）、城壁の祝いにいた人]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān（イェ˘ホーʿハーナーン）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の父]]
 
 ## どうして分かるのか
 

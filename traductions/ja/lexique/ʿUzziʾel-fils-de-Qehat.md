@@ -1,4 +1,4 @@
-# ʿUzzīʾél、Qəhāthの息子
+# ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Qəhāth（ʿケ˘ハーㇲ゚）の息子
 
 ## 発音
 
@@ -9,47 +9,47 @@
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 - *zz*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿUzzīʾél* / עֻזִּיאֵל)。この名は「わたしの力は**ʾÉl**」という意味です。
+(*ʿUzzīʾél* / עֻזִּיאֵל)（ʿウッズィーエーㇽ゚）。この名は「わたしの力は**ʾÉl**（エーㇽ゚）」という意味です。
 
 ## つらい仕事に呼ばれた二人の息子
 
-ʿUzzīʾélは、[[Qehat|Qəhāth]]の四人の息子の末の子で、[[ʾAharon|ʾAhăřon]]のおじです。
+ʿUzzīʾél（ʿウッズィーエーㇽ゚）は、[[Qehat|Qəhāth]]（ʿケ˘ハーㇲ゚）の四人の息子の末の子で、[[ʾAharon|ʾAhăřon]]（アハ˘ロン）のおじです。
 
-荒れ野で、わざわいが[[ʾAharon|ʾAhăřon]]の家をおそいます。息子のうちの二人が、**YHWH**の前に、求められていない火を持って来るのです。火が出て、二人を殺します。なきがらを運び出さなければなりませんが、父は天幕を離れてはなりません。
+荒れ野で、わざわいが[[ʾAharon|ʾAhăřon]]（アハ˘ロン）の家をおそいます。息子のうちの二人が、**YHWH**の前に、求められていない火を持って来るのです。火が出て、二人を殺します。なきがらを運び出さなければなりませんが、父は天幕を離れてはなりません。
 
-そこで[[Mosheh|Moshèh]]は、「[[ʾAharon|ʾAhăřon]]*のおじʿUzzīʾélの息子たち*」、[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]と[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]を呼びます（*レビ記* 10:4）。いとこの二人は近寄り、死んだ二人を、その長い衣のまま、宿営の外へ運び出します。
+そこで[[Mosheh|Moshèh]]（モシェ）は、「[[ʾAharon|ʾAhăřon]]（アハ˘ロン）*のおじʿUzzīʾél（ʿウッズィーエーㇽ゚）の息子たち*」、[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（ミーシャーエーㇽ゚）と[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]（エㇽ゚ツァーファーン）を呼びます（*レビ記* 10:4）。いとこの二人は近寄り、死んだ二人を、その長い衣のまま、宿営の外へ運び出します。
 
 ## いちばん若い枝が、ほかの枝を率いる
 
-四人兄弟の子孫は、ただ一つの組、[[Qehat|Qəhāth]]の組をなしています。**YHWH**の天幕の南に宿営します。旅立つたびに、箱と机と燭台を運びます。
+四人兄弟の子孫は、ただ一つの組、[[Qehat|Qəhāth]]（ʿケ˘ハーㇲ゚）の組をなしています。**YHWH**の天幕の南に宿営します。旅立つたびに、箱と机と燭台を運びます。
 
-その頭には、長子の息子が立ちそうなものです。ところが彼らを率いるのは、「*ʿUzzīʾélの息子*」[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]なのです（*民数記* 3:30）。[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]と同じ人で、名の書き方が二通りあります。なぜ彼が選ばれたのか、本文は説明していません。
+その頭には、長子の息子が立ちそうなものです。ところが彼らを率いるのは、「*ʿUzzīʾél（ʿウッズィーエーㇽ゚）の息子*」[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）なのです（*民数記* 3:30）。[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]（エㇽ゚ツァーファーン）と同じ人で、名の書き方が二通りあります。なぜ彼が選ばれたのか、本文は説明していません。
 
 ## 箱のために百十二人
 
-[[Dawid|Dāwid]]の時代にも、この一族は続いています。**YHWH**の箱が[[Yerushalayim|Yəřūshālayim]]へ上るとき、一族は、その**sař**、長である[[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv]]を、百十二人の男とともに送ります（*歴代誌上* 15:10）。[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]の人々は別に数えられていて、二百人です。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代にも、この一族は続いています。**YHWH**の箱が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ上るとき、一族は、その**sař**（サㇽ）、長である[[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv]]（ʿアㇺミーナーダーヴ）を、百十二人の男とともに送ります（*歴代誌上* 15:10）。[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）の人々は別に数えられていて、二百人です。
 
-それから[[Dawid|Dāwid]]は、息子が建てることになる家のために、仕事を割り当てます。ʿUzzīʾélの分としては、二人の長が書き入れられています。一番目が[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]、二番目が[[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]です（*歴代誌上* 23:20）。
+それから[[Dawid|Dāwid]]（ダーウィㇳ゙）は、息子が建てることになる家のために、仕事を割り当てます。ʿUzzīʾél（ʿウッズィーエーㇽ゚）の分としては、二人の長が書き入れられています。一番目が[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）、二番目が[[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]（イィッシッヤー）です（*歴代誌上* 23:20）。
 
 ## あわせて読む
 
-家：父[[Qehat|Qəhāth]]。
+家：父[[Qehat|Qəhāth]]（ʿケ˘ハーㇲ゚）。
 
-兄弟：[[ʿAmram-fils-de-Qehat|ʿAmřām]]、[[Yitshar|Yitshāř]]、[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]。
+兄弟：[[ʿAmram-fils-de-Qehat|ʿAmřām]]（ʿアㇺラーㇺ）、[[Yitshar|Yitshāř]]（イィツハーㇽ）、[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（ʿヘヴローン）。
 
-子ども：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]、[[Sitri|Sithřī]]、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]、[[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]。
+子ども：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）、[[Sitri|Sithřī]]（スィㇲ゚リー）、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）、[[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]（イィッシッヤー）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél、Yədūthūnの子孫]]
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél、Bèlaʿの息子]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél、Hémānの息子]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél、Yishʿīの息子]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél、Ḥařhăyāhの息子]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Yədūthūn（イェ˘ドゥース゚ーン）の子孫]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Bèlaʿ（ベラ゚ʿァ）の息子]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Hémān（ヘーマーン）の息子]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Yishʿī（イィㇱʿイー）の息子]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Ḥařhăyāh（ʿハㇽハ˘ヤー）の息子]]
 
 ## どうして分かるのか
 

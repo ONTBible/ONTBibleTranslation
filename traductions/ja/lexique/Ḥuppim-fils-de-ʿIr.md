@@ -1,4 +1,4 @@
-# Ḥuppim、ʿĪřの息子
+# Ḥuppim（ʿフッピㇺ）、ʿĪř（ʿイーㇽ）の息子
 
 ## 発音
 
@@ -9,27 +9,27 @@
 - *m*：はっきり聞こえます。「イ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *pp*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥuppim* / חֻפִּם)。この名の意味は分かっていません。
+(*Ḥuppim* / חֻפִּם)（ʿフッピㇺ）。この名の意味は分かっていません。
 
 ## 対になる二つの名
 
-[[Binyamin|Binyāmin]]の諸家族の後に、ぽつんと一行があります。「[[ʿIr-pere-de-Shuppim|ʿĪř]]*の子ら、[[Shuppim-fils-de-ʿIr|Shuppim]]とḤuppim*」（*歴代誌上* 7:12）。*創世記*にはすでに、[[Muppim|Muppīm]]と並んで挙げられる[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]の息子[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]がいます（*創世記* 46:21）。同じ人が別のところに置かれているのでしょうか。本文は決めていません。
+[[Binyamin|Binyāmin]]（ビンヤーミン）の諸家族の後に、ぽつんと一行があります。「[[ʿIr-pere-de-Shuppim|ʿĪř]]（ʿイーㇽ）*の子ら、[[Shuppim-fils-de-ʿIr|Shuppim]]（シュッピㇺ）とḤuppim*（ʿフッピㇺ）」（*歴代誌上* 7:12）。*創世記*にはすでに、[[Muppim|Muppīm]]（ムッピーㇺ）と並んで挙げられる[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）の息子[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（ʿフッピーㇺ）がいます（*創世記* 46:21）。同じ人が別のところに置かれているのでしょうか。本文は決めていません。
 
-二つの名は、先でもう一度現れます。[[Makhir-fils-de-Menashsheh|Mākhīř]]が「[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]*のため、[[Shuppim-fils-de-ʿIr|Shuppīm]]のために*」**ʾishshāh**、妻をめとるのです（*歴代誌上* 7:15）。難しい文です。彼らの一族の中から妻をめとる、と理解することもできます。
+二つの名は、先でもう一度現れます。[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）が「[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（ʿフッピーㇺ）*のため、[[Shuppim-fils-de-ʿIr|Shuppīm]]（シュッピーㇺ）のために*」**ʾishshāh**（イッシャー）、妻をめとるのです（*歴代誌上* 7:15）。難しい文です。彼らの一族の中から妻をめとる、と理解することもできます。
 
 ## あわせて読む
 
-家：父[[ʿIr-pere-de-Shuppim|ʿĪř]]。
+家：父[[ʿIr-pere-de-Shuppim|ʿĪř]]（ʿイーㇽ）。
 
-兄弟姉妹：[[Shuppim-fils-de-ʿIr|Shuppim]]、[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]。
+兄弟姉妹：[[Shuppim-fils-de-ʿIr|Shuppim]]（シュッピㇺ）、[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]（マʿア˘ッハー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Ḥuppim-fils-de-Binyamin|Ḥuppīm、Binyāminの息子]]
+- [[Ḥuppim-fils-de-Binyamin|Ḥuppīm（ʿフッピーㇺ）、Binyāmin（ビンヤーミン）の息子]]
 
 ## どうして分かるのか
 

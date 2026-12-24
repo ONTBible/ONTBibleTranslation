@@ -1,4 +1,4 @@
-# Shəvanyāh，名字排在 Shéřévəyāh 后面的 Léwī
+# Shəvanyāh（舍瓦恩雅¯°），名字排在 Shéřévəyāh（谢嘞伏雅¯°）后面的 Léwī（莱威¯）
 
 ## 读音
 
@@ -10,22 +10,22 @@
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shəvanyāh* / שְׁבַנְיָה）。不清楚这个名字到底是什么意思。它以 Yāh 结尾，那是 **YHWH** 的简短形式。
+（*Shəvanyāh* / שְׁבַנְיָה）（舍瓦恩雅¯°）。不清楚这个名字到底是什么意思。它以 Yāh 结尾，那是 **YHWH** 的简短形式。
 
 ## 同名的第三个
 
-在百姓的誓约上，Shəvanyāh 写了三次。[[Shevanyah-kohen-chef-de-famille|第一个]]是一位 **kohén**（*尼希米记* 10:5 (10:4)）。[[Shevanyah-Lewi-sur-les-marches|第二个]]是 [[Lewi|Léwī]] 族的人，禁食那天已经在台阶上见过他（*尼希米记* 10:11 (10:10)）。
+在百姓的誓约上，Shəvanyāh（舍瓦恩雅¯°）写了三次。[[Shevanyah-kohen-chef-de-famille|第一个]]是一位 **kohén**（科亥恩；*尼希米记* 10:5 (10:4)）。[[Shevanyah-Lewi-sur-les-marches|第二个]]是 [[Lewi|Léwī]]（莱威¯）族的人，禁食那天已经在台阶上见过他（*尼希米记* 10:11 (10:10)）。
 
-这一个在两节以后，跟在 [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] 和 [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]] 后面。他也是 [[Lewi|Léwī]] 族的人，十七个里的第十四个（*尼希米记* 10:13 (10:12)）。没有写出父亲的名字，来区分这两个 [[Lewi|Ləwiyyim]]。最后这一个，我们只从这一行知道他。
+这一个在两节以后，跟在 [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]]（扎克库¯尔）和 [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]（谢嘞伏雅¯°）后面。他也是 [[Lewi|Léwī]]（莱威¯）族的人，十七个里的第十四个（*尼希米记* 10:13 (10:12)）。没有写出父亲的名字，来区分这两个 [[Lewi|Ləwiyyim]]（乐威伊易姆）。最后这一个，我们只从这一行知道他。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Shevanyah-Lewi-sur-les-marches|Shəvanyāh，站在台阶上的 Léwī]]
-- [[Shevanyah-kohen-chef-de-famille|Shəvanyāh，作家族首领的 kohén]]
+- [[Shevanyah-Lewi-sur-les-marches|Shəvanyāh（舍瓦恩雅¯°），站在台阶上的 Léwī（莱威¯）]]
+- [[Shevanyah-kohen-chef-de-famille|Shəvanyāh（舍瓦恩雅¯°），作家族首领的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʿAzřīqām，Ḥăshavyāh 的儿子
+# ʿAzřīqām（亚兹哩¯喀¯姆），Ḥăshavyāh（海˘沙弗雅¯°）的儿子
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿAzřīqām* / עַזְרִיקָם）。里面认得出 *ʿézèř*，“帮助”，也许还有动词 *qām*，“起来”。合起来是什么意思，不能确定。
+（*ʿAzřīqām* / עַזְרִיקָם）（亚兹哩¯喀¯姆）。里面认得出 *ʿézèř*，“帮助”，也许还有动词 *qām*，“起来”。合起来是什么意思，不能确定。
 
-## 名单上第一个 Léwī 族的人的祖父
+## 名单上第一个 Léwī（莱威¯）族的人的祖父
 
-从 [[Bavel|Bāvèl]] 回来以后，谁住在 [[Yerushalayim|Yəřūshālayim]]，有两份名单。**kohănīm** 之后是 [[Lewi|Ləwiyyim]]，在圣所里帮助他们的人。第一个是 [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]]，ʿAzřīqām 是他的祖父（*历代志上* 9:14 和 *尼希米记* 11:15）。这一次两份名单一致：[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]]、[[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]]、ʿAzřīqām、[[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]]，顺序也一样。这一家是 [[Lewi-fils-de-Yaʿaqov|Léwī]] 的儿子 [[Merari|Məřāřī]] 的后代。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）回来以后，谁住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），有两份名单。**kohănīm**（科哈˘尼¯姆）之后是 [[Lewi|Ləwiyyim]]（乐威伊易姆），在圣所里帮助他们的人。第一个是 [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]]（舍玛鄂雅¯°），ʿAzřīqām（亚兹哩¯喀¯姆）是他的祖父（*历代志上* 9:14 和 *尼希米记* 11:15）。这一次两份名单一致：[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]]（舍玛鄂雅¯°）、[[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]]（海什舒¯弗）、ʿAzřīqām（亚兹哩¯喀¯姆）、[[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]]（海˘沙弗雅¯°），顺序也一样。这一家是 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）的儿子 [[Merari|Məřāřī]]（默喇¯哩¯）的后代。
 
 ## 另见
 
-家人：父亲 [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]]。
+家人：父亲 [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]]（海˘沙弗雅¯°）。
 
-儿子：[[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]]。
+儿子：[[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]]（海什舒¯弗）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām，ʾĀḥāz 家的总管]]
-- [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām，ʾĀtsél 的儿子]]
-- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām，Nəʿařyāh 的儿子]]
+- [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām（亚兹哩¯喀¯姆），ʾĀḥāz（阿¯海¯兹）家的总管]]
+- [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām（亚兹哩¯喀¯姆），ʾĀtsél（阿¯采勒）的儿子]]
+- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām（亚兹哩¯喀¯姆），Nəʿařyāh（讷亚尔雅¯°）的儿子]]
 
 ## 我们从哪里知道
 

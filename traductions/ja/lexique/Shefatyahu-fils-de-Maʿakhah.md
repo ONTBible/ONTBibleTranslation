@@ -1,4 +1,4 @@
-# Shəfatyāhū、Maʿăkhāhの息子
+# Shəfatyāhū（シェ˘ファㇳヤーフー）、Maʿăkhāh（マʿア˘ッハー）の息子
 
 ## 発音
 
@@ -9,24 +9,24 @@
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəfatyāhū* / שְׁפַטְיָהוּ)は「**YHWH**は裁いた」、誰かのために正しい裁きをした、という意味です。
+(*Shəfatyāhū* / שְׁפַטְיָהוּ)（シェ˘ファㇳヤーフー）は「**YHWH**は裁いた」、誰かのために正しい裁きをした、という意味です。
 
-## Shimʿōnの長
+## Shimʿōn（シㇺʿオーン）の長
 
-Shəfatyāhūは、[[Dawid|Dāwid]]の時代に[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]族を率いています（*歴代誌上* 27:16）。一覧では、[[Reʾuven|Řəʾūvén]]の長[[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]]のすぐ次、二番目です。順番は、生まれた順です。[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]と[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]は、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]の上の二人の息子なのです。一覧はこう終わります。「*これが[[Yisraʾel|Yisřāʾél]]の諸部族の**sāřīm**である*」。長たちのことです（*歴代誌上* 27:22）。
+Shəfatyāhū（シェ˘ファㇳヤーフー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）族を率いています（*歴代誌上* 27:16）。一覧では、[[Reʾuven|Řəʾūvén]]（レ˘ウーヴェーン）の長[[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）のすぐ次、二番目です。順番は、生まれた順です。[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（レ˘ウーヴェーン）と[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）は、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の上の二人の息子なのです。一覧はこう終わります。「*これが[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の諸部族の**sāřīm**（サーリーㇺ）である*」。長たちのことです（*歴代誌上* 27:22）。
 
 ## あわせて読む
 
-家：父[[Maʿakhah-de-la-tribu-de-Shimʿon|Maʿăkhāh]]。
+家：父[[Maʿakhah-de-la-tribu-de-Shimʿon|Maʿăkhāh]]（マʿア˘ッハー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū、Binyāminの弓の射手]]
-- [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū、Yəhōshāfātの息子]]
+- [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū（シェ˘ファㇳヤーフー）、Binyāmin（ビンヤーミン）の弓の射手]]
+- [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū（シェ˘ファㇳヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
 
 ## どうして分かるのか
 

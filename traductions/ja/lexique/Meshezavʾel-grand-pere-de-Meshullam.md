@@ -1,4 +1,4 @@
-# Məshézavʾél、Məshullāmの祖父
+# Məshézavʾél（メ˘シェーザヴエーㇽ゚）、Məshullām（メ˘シュッラ゚ーㇺ）の祖父
 
 ## 発音
 
@@ -9,24 +9,24 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל)は「**ʾÉl**は救い出す」という意味です。**ʾÉl**は神のことです。名の前半は、[[Bavel|Bāvèl]]で話されていた言葉、アラム語の動詞から来ています。
+(*Məshézavʾél* / מְשֵׁיזַבְאֵל)（メ˘シェーザヴエーㇽ゚）は「**ʾÉl**（エーㇽ゚）は救い出す」という意味です。**ʾÉl**（エーㇽ゚）は神のことです。名の前半は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）で話されていた言葉、アラム語の動詞から来ています。
 
 ## 一行に三世代
 
-書は、城壁を修理する一人の男をこう紹介します。「*Məshézavʾélの子[[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]]の子、[[Meshullam-fils-de-Berekhyah|Məshullām]]*」（*ネヘミヤ記* 3:4）。Məshézavʾélが出てくるのはここだけです。名から考えると、[[Bavel|Bāvèl]]に住んでいたのかもしれませんが、本文は語っていません。のちに、[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]]という人が、Tōřāhに従うという民の誓約に名を連ねます（*ネヘミヤ記* 10:22 (10:21)）。
+書は、城壁を修理する一人の男をこう紹介します。「*Məshézavʾél（メ˘シェーザヴエーㇽ゚）の子[[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]]（ベレッㇸヤー）の子、[[Meshullam-fils-de-Berekhyah|Məshullām]]*（メ˘シュッラ゚ーㇺ）」（*ネヘミヤ記* 3:4）。Məshézavʾél（メ˘シェーザヴエーㇽ゚）が出てくるのはここだけです。名から考えると、[[Bavel|Bāvèl]]（バーヴェㇽ゚）に住んでいたのかもしれませんが、本文は語っていません。のちに、[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]]（メ˘シェーザヴエーㇽ゚）という人が、Tōřāh（トーラー）に従うという民の誓約に名を連ねます（*ネヘミヤ記* 10:22 (10:21)）。
 
 ## あわせて読む
 
-息子：[[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]]。
+息子：[[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]]（ベレッㇸヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél、Nəḥèmyāhの時代の民の長]]
-- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél、Pəthaḥyāhの父]]
+- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél（メ˘シェーザヴエーㇽ゚）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél（メ˘シェーザヴエーㇽ゚）、Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）の父]]
 
 ## どうして分かるのか
 

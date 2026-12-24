@@ -1,4 +1,4 @@
-# Məshézavʾél、Nəḥèmyāhの時代の民の長
+# Məshézavʾél（メ˘シェーザヴエーㇽ゚）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長
 
 ## 発音
 
@@ -9,22 +9,22 @@
 - *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל)は「**ʾÉl**は救い出す」という意味です。**ʾÉl**は、神の名の単数の形です。
+(*Məshézavʾél* / מְשֵׁיזַבְאֵל)（メ˘シェーザヴエーㇽ゚）は「**ʾÉl**（エーㇽ゚）は救い出す」という意味です。**ʾÉl**（エーㇽ゚）は、神の名の単数の形です。
 
 ## 数ページの中に三度
 
-この名は、*ネヘミヤ記*にしか出てきません。[[Meshezavʾel-grand-pere-de-Meshullam|一人のMəshézavʾél]]は、城壁を築いた人の祖父です（*ネヘミヤ記* 3:4）。[[Meshezavʾel-pere-de-Petaḥyah|もう一人]]は、[[Paras|Pāřas]]の**mèlèkh**のもとで民のことを扱う[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]の父です（*ネヘミヤ記* 11:24）。
+この名は、*ネヘミヤ記*にしか出てきません。[[Meshezavʾel-grand-pere-de-Meshullam|一人のMəshézavʾél（メ˘シェーザヴエーㇽ゚）]]は、城壁を築いた人の祖父です（*ネヘミヤ記* 3:4）。[[Meshezavʾel-pere-de-Petaḥyah|もう一人]]は、[[Paras|Pāřas]]（パーラㇲ）の**mèlèkh**（メレ゚ッㇸ）のもとで民のことを扱う[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（ペ˘サ゚ʿㇵヤー）の父です（*ネヘミヤ記* 11:24）。
 
-ここにいるのは、誓約に印を押す長の二十四番目で、[[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]]の前に挙げられます（*ネヘミヤ記* 10:22 (10:21)）。[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]の父かもしれません。本文ははっきり言っていません。
+ここにいるのは、誓約に印を押す長の二十四番目で、[[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]]（ツァードーʿㇰ）の前に挙げられます（*ネヘミヤ記* 10:22 (10:21)）。[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（ペ˘サ゚ʿㇵヤー）の父かもしれません。本文ははっきり言っていません。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél、Məshullāmの祖父]]
-- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél、Pəthaḥyāhの父]]
+- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél（メ˘シェーザヴエーㇽ゚）、Məshullām（メ˘シュッラ゚ーㇺ）の祖父]]
+- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél（メ˘シェーザヴエーㇽ゚）、Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）の父]]
 
 ## どうして分かるのか
 

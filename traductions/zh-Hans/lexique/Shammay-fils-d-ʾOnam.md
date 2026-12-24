@@ -1,4 +1,4 @@
-# Shammay，ʾŌnām 的儿子
+# Shammay（沙姆玛伊），ʾŌnām（奥¯纳¯姆）的儿子
 
 ## 读音
 
@@ -7,30 +7,30 @@
 - *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
 - *mm*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shammay* / שַׁמַּי）。我们不知道这个名字是什么意思。
+（*Shammay* / שַׁמַּי）（沙姆玛伊）。我们不知道这个名字是什么意思。
 
 ## 两兄弟里的哥哥
 
-[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]] 有两个儿子，Shammay 和 [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（*历代志上* 2:28）。书里先讲 Shammay 这一家，再回头讲另一个，称他为“*Shammay 的兄弟 [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]*”（*历代志上* 2:32）。可见 Shammay 是用来认人的那一个。
+[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（奥¯纳¯姆）有两个儿子，Shammay（沙姆玛伊）和 [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（雅¯达¯鄂；*历代志上* 2:28）。书里先讲 Shammay（沙姆玛伊）这一家，再回头讲另一个，称他为“*Shammay（沙姆玛伊）的兄弟 [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]*（雅¯达¯鄂）”（*历代志上* 2:32）。可见 Shammay（沙姆玛伊）是用来认人的那一个。
 
-再过几节，[[Kalev-fils-de-Ḥetsron|Kālév]] 的后代里又出现另一个 [[Shammay-fils-de-Reqem|Shammay]]。他的父亲叫 [[Reqem-fils-de-Ḥevron|Řèqèm]]。
+再过几节，[[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）的后代里又出现另一个 [[Shammay-fils-de-Reqem|Shammay]]（沙姆玛伊）。他的父亲叫 [[Reqem-fils-de-Ḥevron|Řèqèm]]（咧恺姆）。
 
 ## 另见
 
-家人：父亲 [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]。
+家人：父亲 [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（奥¯纳¯姆）。
 
-兄弟：[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]。
+兄弟：[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]（雅¯达¯鄂）。
 
-儿女：[[Nadav-fils-de-Shammay|Nādāv]] 和 [[ʾAvishur|ʾĂvīshūř]]。
+儿女：[[Nadav-fils-de-Shammay|Nādāv]]（纳¯达¯弗）和 [[ʾAvishur|ʾĂvīshūř]]（阿˘维¯舒¯尔）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Shammay-fils-de-Mered|Shammay，Mèřèd 的儿子]]
-- [[Shammay-fils-de-Reqem|Shammay，Řèqèm 的儿子]]
+- [[Shammay-fils-de-Mered|Shammay（沙姆玛伊），Mèřèd（麦咧德）的儿子]]
+- [[Shammay-fils-de-Reqem|Shammay（沙姆玛伊），Řèqèm（咧恺姆）的儿子]]
 
 ## 我们从哪里知道
 

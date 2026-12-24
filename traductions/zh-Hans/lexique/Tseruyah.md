@@ -1,4 +1,4 @@
-# Tsəřūyāh
+# Tsəřūyāh（策噜¯雅¯°）
 
 ## 读音
 
@@ -10,39 +10,39 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Tsəřūyāh* / צְרוּיָה）。我们不知道这个名字是什么意思。
+（*Tsəřūyāh* / צְרוּיָה）（策噜¯雅¯°）。我们不知道这个名字是什么意思。
 
 ## 写父亲的地方，写了母亲
 
-平常介绍一个人，说的是他父亲是谁。Tsəřūyāh 的三个儿子，却总是用母亲来介绍：“[[Yoʾav|Yōʾāv]]*，Tsəřūyāh 的儿子*”。他们的父亲叫什么，哪里都没有写。我们只知道他在 [[Beit-Leḥem|Béth Lèḥèm]] 有一座坟，[[ʿAsahʾel|ʿĂsāhʾél]] 就葬在那里（*撒母耳记下* 2:32）。
+平常介绍一个人，说的是他父亲是谁。Tsəřūyāh（策噜¯雅¯°）的三个儿子，却总是用母亲来介绍：“[[Yoʾav|Yōʾāv]]（约¯阿¯弗）*，Tsəřūyāh（策噜¯雅¯°）的儿子*”。他们的父亲叫什么，哪里都没有写。我们只知道他在 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆）有一座坟，[[ʿAsahʾel|ʿĂsāhʾél]]（亚˘萨¯贺埃勒）就葬在那里（*撒母耳记下* 2:32）。
 
-原因也许在这个家族里：Tsəřūyāh 被算作 [[Dawid|Dāwid]] 的姐妹（*历代志上* 2:16）。所以她的儿子是 **mèlèkh** 的外甥。另有一节把事情弄复杂了。它说她的姐妹 [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]] 是“[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]] *的女儿*”，不是 [[Yishai|Yishay]] 的（*撒母耳记下* 17:25）。也许这两个女人是她们母亲头一次婚姻生的，但文本没有解释。
+原因也许在这个家族里：Tsəřūyāh（策噜¯雅¯°）被算作 [[Dawid|Dāwid]]（达¯威德）的姐妹（*历代志上* 2:16）。所以她的儿子是 **mèlèkh**（麦列赫）的外甥。另有一节把事情弄复杂了。它说她的姐妹 [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]]（阿˘维¯加勒）是“[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（纳¯海¯什）*的女儿*”，不是 [[Yishai|Yishay]]（易沙伊）的（*撒母耳记下* 17:25）。也许这两个女人是她们母亲头一次婚姻生的，但文本没有解释。
 
 ## 三个当兵的
 
-她的儿子是 [[Yoʾav|Yōʾāv]]、[[ʾAvishay|ʾĂvīshay]] 和 [[ʿAsahʾel|ʿĂsāhʾél]]，[[ʿAsahʾel|ʿĂsāhʾél]] 跑得最快（*撒母耳记下* 2:18）。==三个人都为 [[Dawid|Dāwid]] 打仗，头一个还统领他的军队。==
+她的儿子是 [[Yoʾav|Yōʾāv]]（约¯阿¯弗）、[[ʾAvishay|ʾĂvīshay]]（阿˘维¯沙伊）和 [[ʿAsahʾel|ʿĂsāhʾél]]（亚˘萨¯贺埃勒），[[ʿAsahʾel|ʿĂsāhʾél]]（亚˘萨¯贺埃勒）跑得最快（*撒母耳记下* 2:18）。==三个人都为 [[Dawid|Dāwid]]（达¯威德）打仗，头一个还统领他的军队。==
 
-[[ʿAsahʾel|ʿĂsāhʾél]] 死得早，是被 [[ʾAvner|ʾAvnéř]] 杀死的。他的兄弟为他报了仇。[[ʾAvishay|ʾĂvīshay]] 在战场上救过 [[Dawid|Dāwid]] 的命。[[Yoʾav|Yōʾāv]] 为 **mèlèkh** 效力，一直到老。
+[[ʿAsahʾel|ʿĂsāhʾél]]（亚˘萨¯贺埃勒）死得早，是被 [[ʾAvner|ʾAvnéř]]（阿弗内尔）杀死的。他的兄弟为他报了仇。[[ʾAvishay|ʾĂvīshay]]（阿˘维¯沙伊）在战场上救过 [[Dawid|Dāwid]]（达¯威德）的命。[[Yoʾav|Yōʾāv]]（约¯阿¯弗）为 **mèlèkh**（麦列赫）效力，一直到老。
 
-## “Tsəřūyāh 的儿子”
+## “Tsəřūyāh（策噜¯雅¯°）的儿子”
 
-在 [[Dawid|Dāwid]] 口中，这个名字成了责备。[[ʾAvner|ʾAvnéř]] 被杀以后，他诉苦说：“*这些人，Tsəřūyāh 的儿子，比我强硬*”（*撒母耳记下* 3:39）。
+在 [[Dawid|Dāwid]]（达¯威德）口中，这个名字成了责备。[[ʾAvner|ʾAvnéř]]（阿弗内尔）被杀以后，他诉苦说：“*这些人，Tsəřūyāh（策噜¯雅¯°）的儿子，比我强硬*”（*撒母耳记下* 3:39）。
 
-有人辱骂 **mèlèkh**，[[ʾAvishay|ʾĂvīshay]] 想砍掉那人的头，[[Dawid|Dāwid]] 说：“*Tsəřūyāh 的儿子，我和你们有什么相干？*”（*撒母耳记下* 16:10）。回来的路上，[[ʾAvishay|ʾĂvīshay]] 又要求处死那个人，他又说了同样的话。
+有人辱骂 **mèlèkh**（麦列赫），[[ʾAvishay|ʾĂvīshay]]（阿˘维¯沙伊）想砍掉那人的头，[[Dawid|Dāwid]]（达¯威德）说：“*Tsəřūyāh（策噜¯雅¯°）的儿子，我和你们有什么相干？*”（*撒母耳记下* 16:10）。回来的路上，[[ʾAvishay|ʾĂvīshay]]（阿˘维¯沙伊）又要求处死那个人，他又说了同样的话。
 
-到了晚年，[[Dawid|Dāwid]] 对 [[Shelomoh|Shəlomoh]] 提起“*Tsəřūyāh 的儿子 [[Yoʾav|Yōʾāv]] 对我所做的事*”（*列王纪上* 2:5）。[[Yoʾav|Yōʾāv]] 在太平的时候杀了两个统领。
+到了晚年，[[Dawid|Dāwid]]（达¯威德）对 [[Shelomoh|Shəlomoh]]（舍罗摩°）提起“*Tsəřūyāh（策噜¯雅¯°）的儿子 [[Yoʾav|Yōʾāv]]（约¯阿¯弗）对我所做的事*”（*列王纪上* 2:5）。[[Yoʾav|Yōʾāv]]（约¯阿¯弗）在太平的时候杀了两个统领。
 
-至于 Tsəřūyāh 自己，故事什么也没有让我们看见：没有一句话，没有一个动作，也没有说儿子死了，她怎么样。
+至于 Tsəřūyāh（策噜¯雅¯°）自己，故事什么也没有让我们看见：没有一句话，没有一个动作，也没有说儿子死了，她怎么样。
 
 ## 另见
 
-父母：父亲 [[Yishai|Yishay]]，母亲 [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]。
+父母：父亲 [[Yishai|Yishay]]（易沙伊），母亲 [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（纳¯海¯什）。
 
-兄弟姐妹：[[Dawid|Dāwid]]、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]、[[Radday|Řadday]]、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]] 和 [[Shimʿah-fils-de-Yishay|Shimʿāh]]。
+兄弟姐妹：[[Dawid|Dāwid]]（达¯威德）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（艾˘利¯阿¯弗）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（讷撒恩埃勒）、[[Radday|Řadday]]（喇德达伊）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（奥蔡姆）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（阿˘维¯加易勒）和 [[Shimʿah-fils-de-Yishay|Shimʿāh]]（席姆亚¯°）。
 
-儿女：[[ʾAvishay|ʾĂvīshay]]、[[Yoʾav|Yōʾāv]] 和 [[ʿAsahʾel|ʿĂsāhʾél]]。
+儿女：[[ʾAvishay|ʾĂvīshay]]（阿˘维¯沙伊）、[[Yoʾav|Yōʾāv]]（约¯阿¯弗）和 [[ʿAsahʾel|ʿĂsāhʾél]]（亚˘萨¯贺埃勒）。
 
 ## 我们从哪里知道
 

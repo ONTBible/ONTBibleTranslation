@@ -1,4 +1,4 @@
-# Ḥānān、Maʿăkhāhの子
+# Ḥānān（ʿハーナーン）、Maʿăkhāh（マʿア˘ッハー）の子
 
 ## 発音
 
@@ -7,33 +7,33 @@
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥānān* / חָנָן)は、*ḥānan*、好意をもって誰かのほうへ身をかがめる、という動詞から来ています。この名は「あたたかく迎える人」という意味です。
+(*Ḥānān* / חָנָן)（ʿハーナーン）は、*ḥānan*（ʿハーナン）、好意をもって誰かのほうへ身をかがめる、という動詞から来ています。この名は「あたたかく迎える人」という意味です。
 
 ## やさしい名の戦士
 
-Ḥānānは、[[Dawid|Dāwid]]の力ある男たちの一人です。一覧の中でも、*歴代誌上*だけが残している部分に挙げられています。「[[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh]]*の子Ḥānān*」（*歴代誌上* 11:43）。
+Ḥānān（ʿハーナーン）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の力ある男たちの一人です。一覧の中でも、*歴代誌上*だけが残している部分に挙げられています。「[[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh]]（マʿア˘ッハー）*の子Ḥānān*（ʿハーナーン）」（*歴代誌上* 11:43）。
 
-[[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh]]は、女の名でもあり、男の名でもあります。[[Dawid|Dāwid]]の妻の一人がそう呼ばれていました。北の小さな王国もそうでした。ですから、Ḥānānが父の名で紹介されているのか、母の名なのか、国の名なのかは、分かっていません。
+[[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh]]（マʿア˘ッハー）は、女の名でもあり、男の名でもあります。[[Dawid|Dāwid]]（ダーウィㇳ゙）の妻の一人がそう呼ばれていました。北の小さな王国もそうでした。ですから、Ḥānān（ʿハーナーン）が父の名で紹介されているのか、母の名なのか、国の名なのかは、分かっていません。
 
 ## あわせて読む
 
-家：父[[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh]]。
+家：父[[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh]]（マʿア˘ッハー）。
 
 ## 同じ名の人
 
 ほかに9人がこの名を持っています。
 
-- [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān、神殿のしもべたちの先祖]]
-- [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān、Qayyāfāʾのしゅうと]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān、Pəlatyāhの次に挙げられる長]]
-- [[Ḥanan-fils-d-ʾAtsel|Ḥānān、ʾĀtsélの息子]]
-- [[Ḥanan-fils-de-Shashaq|Ḥānān、Shāshāqの息子]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān、Yigdalyāhūの息子]]
-- [[Ḥanan-fils-de-Zakkur|Ḥānān、Zakkūřの息子]]
-- [[Ḥanan-qui-explique-la-torah|Ḥānān、tōřāhを説き明かす人]]
-- [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān、ʿĀnānの前に署名する人]]
+- [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān（ʿハーナーン）、神殿のしもべたちの先祖]]
+- [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān（ʿハーナーン）、Qayyāfāʾ（ʿカッヤーファーʾ）のしゅうと]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān（ʿハーナーン）、Pəlatyāh（ペ˘ラ゚ㇳヤー）の次に挙げられる長]]
+- [[Ḥanan-fils-d-ʾAtsel|Ḥānān（ʿハーナーン）、ʾĀtsél（アーツェーㇽ゚）の息子]]
+- [[Ḥanan-fils-de-Shashaq|Ḥānān（ʿハーナーン）、Shāshāq（シャーシャーʿㇰ）の息子]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān（ʿハーナーン）、Yigdalyāhū（イィㇰ゙ダㇽ゚ヤーフー）の息子]]
+- [[Ḥanan-fils-de-Zakkur|Ḥānān（ʿハーナーン）、Zakkūř（ザックーㇽ）の息子]]
+- [[Ḥanan-qui-explique-la-torah|Ḥānān（ʿハーナーン）、tōřāh（トーラー）を説き明かす人]]
+- [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān（ʿハーナーン）、ʿĀnān（ʿアーナーン）の前に署名する人]]
 
 ## どうして分かるのか
 

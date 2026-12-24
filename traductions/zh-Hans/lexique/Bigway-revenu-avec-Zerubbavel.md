@@ -1,4 +1,4 @@
-# Bigway，和 Zəřubbāvèl 一起回来的人
+# Bigway（比格娃伊），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人
 
 ## 读音
 
@@ -6,20 +6,20 @@
 
 - *w*：像拼音的 *w*（“我”），嘴唇收圆。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Bigway* / בִּגְוַי）的意思也许是“幸福的”。这个意思不能确定。
+（*Bigway* / בִּגְוַי）（比格娃伊）的意思也许是“幸福的”。这个意思不能确定。
 
 ## 同名的一位首领和一个家族
 
-百姓从 [[Bavel|Bāvèl]] 回来时，和 [[Zerubbavel|Zəřubbāvèl]] 一起走在最前面的人里有 Bigway（*以斯拉记* 2:2；*尼希米记* 7:7）。他在名单上是倒数第三个。往下十二节，有一个大家族也叫这个名字：[[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway 的子孙]]，2056 个男人（*以斯拉记* 2:14）。这位首领是不是这个家族的人？文本没有说。
+百姓从 [[Bavel|Bāvèl]]（巴¯苇勒）回来时，和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）一起走在最前面的人里有 Bigway（比格娃伊；*以斯拉记* 2:2；*尼希米记* 7:7）。他在名单上是倒数第三个。往下十二节，有一个大家族也叫这个名字：[[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway（比格娃伊）的子孙]]，2056 个男人（*以斯拉记* 2:14）。这位首领是不是这个家族的人？文本没有说。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway，第一批回归者中一个家族的祖先]]
-- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway，Nəḥèmyāh 时期的百姓首领]]
+- [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway（比格娃伊），第一批回归者中一个家族的祖先]]
+- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway（比格娃伊），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
 
 ## 我们从哪里知道
 

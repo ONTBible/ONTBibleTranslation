@@ -1,4 +1,4 @@
-# Shimʿōn，Yéshūaʿ 的兄弟
+# Shimʿōn（席姆俄¯恩），Yéshūaʿ（叶舒¯娅鄂）的兄弟
 
 ## 读音
 
@@ -9,37 +9,37 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *n*：要发出来：先发 *o*，再用舌尖抵住上齿龈发 *n*，不要读成 ong。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων）。希腊文转写的是一个希伯来名字，取自动词 *shāmaʿ*，听见。
+（*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων）（席姆俄¯恩）。希腊文转写的是一个希伯来名字，取自动词 *shāmaʿ*，听见。
 
 ## 吃惊的乡邻说出了他的名字
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 回到他长大的城，在会堂里讲话。大家都吃了一惊。他这份智慧是从哪里来的？他们认识他一家：他的母亲 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]，“*还有他的兄弟 [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]、[[Yose-frere-de-Yeshuaʿ|Yōséf]]、Shimʿōn 和 [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]]*”（*马太福音* 13:55）。
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）回到他长大的城，在会堂里讲话。大家都吃了一惊。他这份智慧是从哪里来的？他们认识他一家：他的母亲 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆），“*还有他的兄弟 [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]（雅亚˘廓弗）、[[Yose-frere-de-Yeshuaʿ|Yōséf]]（约¯塞夫）、Shimʿōn（席姆俄¯恩）和 [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]]*（耶胡¯达¯°）”（*马太福音* 13:55）。
 
-*马可福音* 写出同样的四个兄弟，把 Shimʿōn 放在最后（*马可福音* 6:3）。也提到有姐妹，没有写名字。关于这个 Shimʿōn，我们知道的就是这些。再没有别的地方提名说到他。
+*马可福音* 写出同样的四个兄弟，把 Shimʿōn（席姆俄¯恩）放在最后（*马可福音* 6:3）。也提到有姐妹，没有写名字。关于这个 Shimʿōn（席姆俄¯恩），我们知道的就是这些。再没有别的地方提名说到他。
 
 ## 另见
 
-家人：母亲 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]。
+家人：母亲 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）。
 
-兄弟：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]、[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]、[[Yose-frere-de-Yeshuaʿ|Yōsé]] 和 [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]]。
+兄弟：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）、[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]（雅亚˘廓弗）、[[Yose-frere-de-Yeshuaʿ|Yōsé]]（约¯塞）和 [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]]（耶胡¯达¯°）。
 
 ## 同名的人
 
 另有十一个人也叫这个名字。
 
-- [[Shimʿon-de-Kurene|Kurēnē 的 Shimʿōn]]
-- [[Shimʿon-de-la-famille-de-Ḥarim|Ḥāřim 家族的 Shimʿōn]]
-- [[Shimʿon-appelé-Niger|Shimʿōn，又叫 Niger]]
-- [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn，Yaʿăqov 的儿子]]
-- [[Shimʿon-fils-de-Yehudah|Shimʿōn，Yəhūdāh 的儿子]]
-- [[Shimʿon-le-Zele|Shimʿōn，热切的人]]
-- [[Shimʿon-le-lepreux|Shimʿōn，患麻风的人]]
-- [[Shimʿon-le-magicien|Shimʿōn，行法术的人]]
-- [[Shimʿon-le-tanneur|Shimʿōn，制皮匠]]
-- [[Shimʿon-le-tsaddiq|Shimʿōn，tsaddīq]]
-- [[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn，Yəhūdāh Iskariōtēs 的父亲]]
+- [[Shimʿon-de-Kurene|Kurēnē（居唻¯内¯）的 Shimʿōn（席姆俄¯恩）]]
+- [[Shimʿon-de-la-famille-de-Ḥarim|Ḥāřim（海¯哩姆）家族的 Shimʿōn（席姆俄¯恩）]]
+- [[Shimʿon-appelé-Niger|Shimʿōn（席姆俄¯恩），又叫 Niger（尼盖˘洱）]]
+- [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn（席姆俄¯恩），Yaʿăqov（雅亚˘廓弗）的儿子]]
+- [[Shimʿon-fils-de-Yehudah|Shimʿōn（席姆俄¯恩），Yəhūdāh（耶胡¯达¯°）的儿子]]
+- [[Shimʿon-le-Zele|Shimʿōn（席姆俄¯恩），热切的人]]
+- [[Shimʿon-le-lepreux|Shimʿōn（席姆俄¯恩），患麻风的人]]
+- [[Shimʿon-le-magicien|Shimʿōn（席姆俄¯恩），行法术的人]]
+- [[Shimʿon-le-tanneur|Shimʿōn（席姆俄¯恩），制皮匠]]
+- [[Shimʿon-le-tsaddiq|Shimʿōn（席姆俄¯恩），tsaddīq（察德迪¯刻）]]
+- [[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn（席姆俄¯恩），Yəhūdāh Iskariōtēs（耶胡¯达¯°·怡斯卡喱欧¯泰¯斯）的父亲]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Bāřūkh、Kol-Ḥozèhの息子
+# Bāřūkh（バールーッㇷ）、Kol-Ḥozèh（コㇽ゚＝ʿホゼ）の息子
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bāřūkh* / בָּרוּךְ)は「祝福された」という意味です。
+(*Bāřūkh* / בָּרוּךְ)（バールーッㇷ）は「祝福された」という意味です。
 
 ## 新しい住民の父
 
-村を離れて[[Yerushalayim|Yəřūshālayim]]に住む人々は、くじで決められます。長たちのほうは、自分から進んで住みつきます（*ネヘミヤ記* 11:1）。Bāřūkhの息子[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]は、その一人です（*ネヘミヤ記* 11:5）。
+村を離れて[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む人々は、くじで決められます。長たちのほうは、自分から進んで住みつきます（*ネヘミヤ記* 11:1）。Bāřūkh（バールーッㇷ）の息子[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]（マʿア˘セーヤー）は、その一人です（*ネヘミヤ記* 11:5）。
 
-Bāřūkhの父は、[[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]というめずらしい名を持っています。泉の門を直した[[Shallun|Shallūn]]の父も、同じ名です（*ネヘミヤ記* 3:15）。同じ人なら、Bāřūkhと[[Shallun|Shallūn]]は兄弟です。本文は語っていません。
+Bāřūkh（バールーッㇷ）の父は、[[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]（コㇽ゚＝ʿホゼ）というめずらしい名を持っています。泉の門を直した[[Shallun|Shallūn]]（シャッル゚ーン）の父も、同じ名です（*ネヘミヤ記* 3:15）。同じ人なら、Bāřūkh（バールーッㇷ）と[[Shallun|Shallūn]]（シャッル゚ーン）は兄弟です。本文は語っていません。
 
 ## あわせて読む
 
-家：父[[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]。
+家：父[[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]（コㇽ゚＝ʿホゼ）。
 
-息子：[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]。
+息子：[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]（マʿア˘セーヤー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Barukh|Bāřūkh、Néřiyyāhūの息子]]
-- [[Barukh-fils-de-Zabbay|Bāřūkh、Zabbayの息子]]
-- [[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh、誓約に印を押したkohén]]
+- [[Barukh|Bāřūkh（バールーッㇷ）、Néřiyyāhū（ネーリッヤーフー）の息子]]
+- [[Barukh-fils-de-Zabbay|Bāřūkh（バールーッㇷ）、Zabbay（ザッバィ）の息子]]
+- [[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh（バールーッㇷ）、誓約に印を押したkohén（コヘーン）]]
 
 ## どうして分かるのか
 

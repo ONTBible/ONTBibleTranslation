@@ -1,4 +1,4 @@
-# Řəfāyāh，Yishʿī 的儿子
+# Řəfāyāh（叻法¯雅¯°），Yishʿī（易什依¯）的儿子
 
 ## 读音
 
@@ -8,29 +8,29 @@
 - *ře*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Řəfāyāh* / רְפָיָה）。这个名字的意思是“Yāh 医治了”。*Yāh* 是 **YHWH** 的简短形式，*řāfāʾ* 的意思是医治。
+（*Řəfāyāh* / רְפָיָה）（叻法¯雅¯°）。这个名字的意思是“Yāh 医治了”。*Yāh* 是 **YHWH** 的简短形式，*řāfāʾ*（喇¯法¯′）的意思是医治。
 
 ## “直到今日”住在那里
 
-有四个兄弟率领 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] 支派的五百人，Řəfāyāh 是第三个（*历代志上* 4:42）。
+有四个兄弟率领 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派的五百人，Řəfāyāh（叻法¯雅¯°）是第三个（*历代志上* 4:42）。
 
-他们不是打了就走。打败 [[ʿAmaleq|ʿĂmāléq]] 人以后，他们留了下来：“*他们住在那里，直到今日*”（*历代志上* 4:43）。“今日”，就是写下这几行字的那一天。可见那时候，[[Seʿir|Séʿīř]] 山地里还住着 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] 的家族。
+他们不是打了就走。打败 [[ʿAmaleq|ʿĂmāléq]]（亚˘玛¯莱刻）人以后，他们留了下来：“*他们住在那里，直到今日*”（*历代志上* 4:43）。“今日”，就是写下这几行字的那一天。可见那时候，[[Seʿir|Séʿīř]]（塞依¯尔）山地里还住着 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）的家族。
 
 ## 另见
 
-家人：父亲 [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]。
+家人：父亲 [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]（易什依¯）。
 
-兄弟：[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]、[[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]] 和 [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]]。
+兄弟：[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]（珀拉特雅¯°）、[[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]]（讷亚尔雅¯°）和 [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]]（伍兹济¯埃勒）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh，Zəřubbāvèl 的后代]]
-- [[Refayah-fils-de-Tolaʿ|Řəfāyāh，Tōlāʿ 的儿子]]
-- [[Refayah-fils-de-Ḥur|Řəfāyāh，Ḥūř 的儿子]]
+- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh（叻法¯雅¯°），Zəřubbāvèl（泽噜卜巴¯苇勒）的后代]]
+- [[Refayah-fils-de-Tolaʿ|Řəfāyāh（叻法¯雅¯°），Tōlāʿ（托¯拉¯鄂）的儿子]]
+- [[Refayah-fils-de-Ḥur|Řəfāyāh（叻法¯雅¯°），Ḥūř（户¯尔）的儿子]]
 
 ## 我们从哪里知道
 

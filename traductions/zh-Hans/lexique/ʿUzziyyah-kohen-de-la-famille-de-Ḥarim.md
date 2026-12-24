@@ -1,4 +1,4 @@
-# ʿUzziyyāh，Ḥāřim 家族的 kohén
+# ʿUzziyyāh（伍兹济伊雅¯°），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）
 
 ## 读音
 
@@ -9,22 +9,22 @@
 - *h*：在词尾，不发音。
 - *zz*：在这个字母上停留片刻；z 是浊音，像英语 zoo 的 z。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿUzziyyāh* / עֻזִּיָּה）的意思是“我的力量是 Yāh”。Yāh 是 **YHWH** 的一种简短形式。
+（*ʿUzziyyāh* / עֻזִּיָּה）（伍兹济伊雅¯°）的意思是“我的力量是 Yāh”。Yāh 是 **YHWH** 的一种简短形式。
 
 ## 一个王的名字
 
-三百年前，[[Yehudah|Yəhūdāh]] 有一位 **mèlèkh** 也叫这个名字。有一天，他进圣殿去烧香，而那是只有 **kohănīm** 才能做的事（*历代志下* 26:16-18）。
+三百年前，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）有一位 **mèlèkh**（麦列赫）也叫这个名字。有一天，他进圣殿去烧香，而那是只有 **kohănīm**（科哈˘尼¯姆）才能做的事（*历代志下* 26:16-18）。
 
-在这里，叫这个名字的是一位 **kohén**。[[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] 家有五个人娶了外族女子，ʿUzziyyāh 是最后一个，写在 [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]] 后面（*以斯拉记* 10:21）。
+在这里，叫这个名字的是一位 **kohén**（科亥恩）。[[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]（海¯哩姆）家有五个人娶了外族女子，ʿUzziyyāh（伍兹济伊雅¯°）是最后一个，写在 [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]]（耶希¯埃勒）后面（*以斯拉记* 10:21）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh，ʾŪřīʾél 的儿子]]
-- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh，Zəkhařyāh 的儿子]]
+- [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh（伍兹济伊雅¯°），ʾŪřīʾél（乌¯哩¯埃勒）的儿子]]
+- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh（伍兹济伊雅¯°），Zəkhařyāh（泽桦尔雅¯°）的儿子]]
 
 ## 我们从哪里知道
 

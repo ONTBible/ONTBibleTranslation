@@ -1,4 +1,4 @@
-# Yiddō、Zəkhařyāhūの息子
+# Yiddō（イィッドー）、Zəkhařyāhū（ゼ˘ッハㇽヤーフー）の息子
 
 ## 発音
 
@@ -6,23 +6,23 @@
 
 - *dd*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yiddō* / יִדּוֹ)。この名の意味は分かっていません。
+(*Yiddō* / יִדּוֹ)（イィッドー）。この名の意味は分かっていません。
 
 ## 川の向こう側
 
-[[Menashsheh|Mənashshèh]]の部族は、[[Yarden|Yařdén]]の両岸に住んでいます。[[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]]の息子Yiddōは、東の「[[Gilʿad|Gilʿād]]*に*」住む半分の長です（*歴代誌上* 27:21）。家畜の群れの国です。[[Mosheh|Moshèh]]の時代、家畜をたくさん持つ部族が、そこに住みたいと願い出たのでした（*民数記* 32:1）。Yiddōは、[[Dawid|Dāwid]]のもとで、その子孫を率いています。
+[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）の部族は、[[Yarden|Yařdén]]（ヤㇽデーン）の両岸に住んでいます。[[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）の息子Yiddō（イィッドー）は、東の「[[Gilʿad|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）*に*」住む半分の長です（*歴代誌上* 27:21）。家畜の群れの国です。[[Mosheh|Moshèh]]（モシェ）の時代、家畜をたくさん持つ部族が、そこに住みたいと願い出たのでした（*民数記* 32:1）。Yiddō（イィッドー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとで、その子孫を率いています。
 
 ## あわせて読む
 
-家：父[[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]]。
+家：父[[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Yiddo-de-la-famille-de-Nevo|Yiddō、Nəvōの一族の人]]
+- [[Yiddo-de-la-famille-de-Nevo|Yiddō（イィッドー）、Nəvō（ネ˘ヴォー）の一族の人]]
 
 ## どうして分かるのか
 

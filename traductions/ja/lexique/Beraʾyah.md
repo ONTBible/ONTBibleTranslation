@@ -1,4 +1,4 @@
-# Bəřāʾyāh
+# Bəřāʾyāh（ベ˘ラーʾヤー）
 
 ## 発音
 
@@ -9,21 +9,21 @@
 - *ʾ*：文字としては書きますが、ここでは聞こえません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bəřāʾyāh* / בְּרָאיָה)。この名は「Yāhは創造した」という意味です。*Yāh*は**YHWH**の短い形です。
+(*Bəřāʾyāh* / בְּרָאיָה)（ベ˘ラーʾヤー）。この名は「Yāhは創造した」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 初めの動詞
 
-この名には*bāřāʾ*が聞こえます。聖書の最初の節の動詞です。「*初めに*、**ʾĔlohīm**は*創造した*」（*創世記* 1:1）。両親はこの名を子どもにつけました。その子が誰から来たのかを言うためだったのかもしれません。
+この名には*bāřāʾ*（バーラーʾ）が聞こえます。聖書の最初の節の動詞です。「*初めに*、**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）は*創造した*」（*創世記* 1:1）。両親はこの名を子どもにつけました。その子が誰から来たのかを言うためだったのかもしれません。
 
-この人自身は、ほとんど知られていません。[[Binyamin|Binyāmin]]の部族の[[Shimʿi-pere-de-Yaqim|Shimʿī]]の、八番目の息子です（*歴代誌上* 8:21）。聖書でこの名を持つ人は、彼のほかにいません。
+この人自身は、ほとんど知られていません。[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）の、八番目の息子です（*歴代誌上* 8:21）。聖書でこの名を持つ人は、彼のほかにいません。
 
 ## あわせて読む
 
-家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]。
+家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]、[[Zikhri-fils-de-Shimʿi|Zikhřī]]、[[Zavdi-fils-de-Shimʿi|Zavdī]]、[[ʾEliʿenay|ʾĔlīʿénay]]、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]、[[Shimrat|Shimřāth]]。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（ヤーʿキーㇺ）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（ズィッㇶリー）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（ザヴディー）、[[ʾEliʿenay|ʾĔlīʿénay]]（エ˘リ゚ーʿエーナィ）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（ツィッレ゚˘サ゚ィ）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（ʿア˘ダーヤー）、[[Shimrat|Shimřāth]]（シㇺラーㇲ゚）。
 
 ## どうして分かるのか
 

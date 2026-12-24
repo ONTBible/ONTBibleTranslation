@@ -1,4 +1,4 @@
-# Řivlāh
+# Řivlāh（哩弗拉¯°）
 
 ## 读音
 
@@ -8,33 +8,33 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Řivlāh* / רִבְלָה）。是什么意思，不清楚。
+（*Řivlāh* / רִבְלָה）（哩弗拉¯°）。是什么意思，不清楚。
 
 ## 君王扎营的地方
 
-Řivlāh 离 [[Yerushalayim|Yəřūshālayim]] 很远，在北方，在 [[Ḥamat|Ḥămāth]] 地，今天的叙利亚。那里有一条河，奥龙特斯河，还有一片大平原。一支军队可以在那里喝水，在那里等候。它就在 [[Mitsrayim|Mitsřayim]] 和 [[Bavel|Bāvèl]] 之间的路上。
+Řivlāh（哩弗拉¯°）离 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）很远，在北方，在 [[Ḥamat|Ḥămāth]]（海˘玛¯思）地，今天的叙利亚。那里有一条河，奥龙特斯河，还有一片大平原。一支军队可以在那里喝水，在那里等候。它就在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）和 [[Bavel|Bāvèl]]（巴¯苇勒）之间的路上。
 
-强国的君王在那里驻扎，[[Yehudah|Yəhūdāh]] 的王被带到那里去。
+强国的君王在那里驻扎，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的王被带到那里去。
 
 ## 作王三个月
 
-先来的是 [[Mitsrayim|Mitsřayim]] 的王 [[Nekho|Nəkhō]]。[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] 刚刚被立为王。[[Nekho|Nəkhō]] 在 Řivlāh 给他戴上锁链，然后把他带到 [[Mitsrayim|Mitsřayim]]（*列王纪下* 23:33）。他后来死在那里。
+先来的是 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的王 [[Nekho|Nəkhō]]（讷霍¯）。[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹）刚刚被立为王。[[Nekho|Nəkhō]]（讷霍¯）在 Řivlāh（哩弗拉¯°）给他戴上锁链，然后把他带到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆；*列王纪下* 23:33）。他后来死在那里。
 
 ## 他最后看见的
 
-大约二十年以后，[[Yerushalayim|Yəřūshālayim]] 陷落了。[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] 在夜里逃走。人们在 [[Yeriḥo|Yəřīḥō]] 附近追上他，把他押上 Řivlāh，带到 [[Nevukhadnettsar|Nəvūkhadnètstsař]] 面前。
+大约二十年以后，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）陷落了。[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）在夜里逃走。人们在 [[Yeriḥo|Yəřīḥō]]（耶哩¯豁¯）附近追上他，把他押上 Řivlāh（哩弗拉¯°），带到 [[Nevukhadnettsar|Nəvūkhadnètstsař]]（讷武¯桦德聂茨察尔）面前。
 
-他们当着他的面杀了他的儿子们。然后剜掉他的眼睛，给他戴上锁链，把他带到 [[Bavel|Bāvèl]]（*列王纪下* 25:7）。
+他们当着他的面杀了他的儿子们。然后剜掉他的眼睛，给他戴上锁链，把他带到 [[Bavel|Bāvèl]]（巴¯苇勒；*列王纪下* 25:7）。
 
-后来，[[Nevuzarʾadan|Nəvūzařʾădān]] 又把 **kohănīm** 里居首位的 [[Serayah-fils-d-ʿAzaryah|Səřāyāh]]、居第二位的 [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]，和城里另外一些人带到那里。[[Bavel|Bāvèl]] 的王在那里把他们处死。“*这样，[[Yehudah|Yəhūdāh]] 被掳走，离开了自己的土地*”（25:21）。
+后来，[[Nevuzarʾadan|Nəvūzařʾădān]]（讷武¯扎尔阿˘达¯恩）又把 **kohănīm**（科哈˘尼¯姆）里居首位的 [[Serayah-fils-d-ʿAzaryah|Səřāyāh]]（瑟喇¯雅¯°）、居第二位的 [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（策法恩雅¯°），和城里另外一些人带到那里。[[Bavel|Bāvèl]]（巴¯苇勒）的王在那里把他们处死。“*这样，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）被掳走，离开了自己的土地*”（25:21）。
 
-*民数记* 34:11 提到另一个 Řivlāh，在国土的边界上。大概不是同一个地方。
+*民数记* 34:11 提到另一个 Řivlāh（哩弗拉¯°），在国土的边界上。大概不是同一个地方。
 
 ## 另见
 
-被带来的王：[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]。审判他们的人：[[Nekho|Nəkhō]]、[[Nevukhadnettsar|Nəvūkhadnètstsař]]。**kohănīm**：[[Serayah-fils-d-ʿAzaryah|Səřāyāh]]、[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]。
+被带来的王：[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹）、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）。审判他们的人：[[Nekho|Nəkhō]]（讷霍¯）、[[Nevukhadnettsar|Nəvūkhadnètstsař]]（讷武¯桦德聂茨察尔）。**kohănīm**（科哈˘尼¯姆）：[[Serayah-fils-d-ʿAzaryah|Səřāyāh]]（瑟喇¯雅¯°）、[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（策法恩雅¯°）。
 
 ## 我们从哪里知道
 

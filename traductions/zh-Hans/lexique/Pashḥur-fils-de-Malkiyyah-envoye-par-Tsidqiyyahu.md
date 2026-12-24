@@ -1,4 +1,4 @@
-# Pashḥūř，Malkiyyāh 的儿子，Tsidqiyyāhū 所差的人
+# Pashḥūř（帕什户¯尔），Malkiyyāh（玛勒基伊雅¯°）的儿子，Tsidqiyyāhū（齐德季伊雅¯胡¯）所差的人
 
 ## 读音
 
@@ -9,34 +9,34 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Pashḥūř* / פַּשְׁחוּר）。我们不知道这个名字是什么意思。
+（*Pashḥūř* / פַּשְׁחוּר）（帕什户¯尔）。我们不知道这个名字是什么意思。
 
 ## 他来提问
 
-[[Bavel|Bāvèl]] 的军队攻打 [[Yerushalayim|Yəřūshālayim]]。**mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] 派两个人到 [[Yirmeyahu|Yiřməyāhū]] 那里去：Pashḥūř，和 **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]。也许 **YHWH** 会像从前那样行一件奇事，敌人就会退走（*耶利米书* 21:2）。
+[[Bavel|Bāvèl]]（巴¯苇勒）的军队攻打 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。**mèlèkh**（麦列赫） [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）派两个人到 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）那里去：Pashḥūř（帕什户¯尔），和 **kohén**（科亥恩） [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（策法恩雅¯°）。也许 **YHWH** 会像从前那样行一件奇事，敌人就会退走（*耶利米书* 21:2）。
 
-回答很严厉：**YHWH** 自己要攻打这座城。留在城里的必死。出去向 [[Kasdim|Kasdīm]]，也就是 [[Bavel|Bāvèl]] 的人，投降的，可以保住性命。
+回答很严厉：**YHWH** 自己要攻打这座城。留在城里的必死。出去向 [[Kasdim|Kasdīm]]（卡斯迪¯姆），也就是 [[Bavel|Bāvèl]]（巴¯苇勒）的人，投降的，可以保住性命。
 
 ## 他要求处死他
 
-后来，Pashḥūř 听见 [[Yirmeyahu|Yiřməyāhū]] 对全体百姓又说了同样的话。他和另外三个人一起去见 **mèlèkh**：“*把这个人处死吧*”（*耶利米书* 38:4）。照他们说，他使剩下的士兵手都软了。
+后来，Pashḥūř（帕什户¯尔）听见 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）对全体百姓又说了同样的话。他和另外三个人一起去见 **mèlèkh**（麦列赫）：“*把这个人处死吧*”（*耶利米书* 38:4）。照他们说，他使剩下的士兵手都软了。
 
-[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] 让步了。他们用绳子把 [[Yirmeyahu|Yiřməyāhū]] 放进一个满是淤泥的水窖。当初来求 **YHWH** 一句话的人，如今要叫传这话的人闭嘴。
+[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）让步了。他们用绳子把 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）放进一个满是淤泥的水窖。当初来求 **YHWH** 一句话的人，如今要叫传这话的人闭嘴。
 
 ## 另见
 
-家人：父亲 [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]]。
+家人：父亲 [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]]（玛勒基伊雅¯°）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř，一个 kohănīm 家族的祖先]]
-- [[Pashḥur-fils-d-ʾImmer|Pashḥūř，ʾImméř 的儿子]]
-- [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř，在誓约上盖印的 kohén]]
-- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř，Gədalyāhū 的父亲]]
+- [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř（帕什户¯尔），一个 kohănīm（科哈˘尼¯姆）家族的祖先]]
+- [[Pashḥur-fils-d-ʾImmer|Pashḥūř（帕什户¯尔），ʾImméř（以姆梅尔）的儿子]]
+- [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř（帕什户¯尔），在誓约上盖印的 kohén（科亥恩）]]
+- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř（帕什户¯尔），Gədalyāhū（葛达勒雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 

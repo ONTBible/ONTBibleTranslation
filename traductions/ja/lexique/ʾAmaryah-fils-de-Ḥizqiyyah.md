@@ -1,4 +1,4 @@
-# ʾĂmařyāh、Ḥizqiyyāhの息子
+# ʾĂmařyāh（ア˘マㇽヤー）、Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）の息子
 
 ## 発音
 
@@ -8,32 +8,32 @@
 - *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĂmařyāh* / אֲמַרְיָה)。この名は「Yāhは約束した」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʾĂmařyāh* / אֲמַרְיָה)（ア˘マㇽヤー）。この名は「Yāhは約束した」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 四人の父の中ほどに
 
-[[Tsefanyah|Tsəfanyāh]]の書は、父の名を長く連ねて始まります。[[Kushi-fils-de-Gedalyah|Kūshī]]、[[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]]、ʾĂmařyāh、[[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]]（*ゼファニヤ書* 1:1）。ʾĂmařyāhは曽祖父です。ふつう、この種の書は父の名を挙げ、そこで止まります。
+[[Tsefanyah|Tsəfanyāh]]（ツェ˘ファンヤー）の書は、父の名を長く連ねて始まります。[[Kushi-fils-de-Gedalyah|Kūshī]]（クーシー）、[[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]]（ゲ˘ダㇽ゚ヤー）、ʾĂmařyāh（ア˘マㇽヤー）、[[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]]（ʿヒㇲ゙ʿキッヤー；*ゼファニヤ書* 1:1）。ʾĂmařyāh（ア˘マㇽヤー）は曽祖父です。ふつう、この種の書は父の名を挙げ、そこで止まります。
 
-彼の父[[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]]が、もし同じ名の**mèlèkh**であれば、ʾĂmařyāhは王の息子だったことになります。本文は語っていません。この王にこの名の息子がいたとする書は、ほかにありません。
+彼の父[[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]]（ʿヒㇲ゙ʿキッヤー）が、もし同じ名の**mèlèkh**（メレ゚ッㇸ）であれば、ʾĂmařyāh（ア˘マㇽヤー）は王の息子だったことになります。本文は語っていません。この王にこの名の息子がいたとする書は、ほかにありません。
 
 ## あわせて読む
 
-家：父[[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]]。
+家：父[[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]]（ʿヒㇲ゙ʿキッヤー）。
 
-息子：[[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]]。
+息子：[[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]]（ゲ˘ダㇽ゚ヤー）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh、Bānīの第二の一族の人]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh、Məřāyōthの息子]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh、Shəfatyāhの息子]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh、ʿĂzařyāhの息子]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh、Ḥèvřōnの息子]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh、一族の長であるkohén]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh（ア˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh（ア˘マㇽヤー）、Məřāyōth（メ˘ラーヨーㇲ゚）の息子]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh（ア˘マㇽヤー）、Shəfatyāh（シェ˘ファㇳヤー）の息子]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh（ア˘マㇽヤー）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh（ア˘マㇽヤー）、Ḥèvřōn（ʿヘヴローン）の息子]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh（ア˘マㇽヤー）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
 

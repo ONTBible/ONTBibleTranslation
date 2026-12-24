@@ -1,4 +1,4 @@
-# Shəlomōth、Shimʿīの息子
+# Shəlomōth（シェ˘ロ゚モーㇲ゚）、Shimʿī（シㇺʿイー）の息子
 
 ## 発音
 
@@ -8,25 +8,25 @@
 - *she*：この「エ」はごく短く、ほとんど飲み込むように言います。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Shəlomōth* / שְׁלֹמוֹת)は、何も欠けていない人のあり方、**shālōm**とつながる名です。
+(*Shəlomōth* / שְׁלֹמוֹת)（シェ˘ロ゚モーㇲ゚）は、何も欠けていない人のあり方、**shālōm**（シャーロ゚ーㇺ）とつながる名です。
 
 ## 揺れる母音
 
-Shəlomōthは、[[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]]の三人の息子の一覧の、最初の人です。[[Gereshon|Géřəshōn]]の枝の[[Lewi|Ləwiyyim]]です（*歴代誌上* 23:9）。その名には二通りの書き方があります。本文の文字ではShəlomōth、写した人々が欄外に記した読み方ではShəlomīthです。ヘブライ語では、線が少し長いか短いかで、一方がもう一方に変わります。[[Mosheh|Moshèh]]の子孫の[[Shelomot-fils-de-Zikhri|別のShəlomōth]]は、**YHWH**にささげられた戦利品を守っています（*歴代誌上* 26:26）。
+Shəlomōth（シェ˘ロ゚モーㇲ゚）は、[[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]]（シㇺʿイー）の三人の息子の一覧の、最初の人です。[[Gereshon|Géřəshōn]]（ゲーレ˘ショーン）の枝の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）です（*歴代誌上* 23:9）。その名には二通りの書き方があります。本文の文字ではShəlomōth（シェ˘ロ゚モーㇲ゚）、写した人々が欄外に記した読み方ではShəlomīth（シェ˘ロ゚ミーㇲ゚）です。ヘブライ語では、線が少し長いか短いかで、一方がもう一方に変わります。[[Mosheh|Moshèh]]（モシェ）の子孫の[[Shelomot-fils-de-Zikhri|別のShəlomōth（シェ˘ロ゚モーㇲ゚）]]は、**YHWH**にささげられた戦利品を守っています（*歴代誌上* 26:26）。
 
 ## あわせて読む
 
-家：父[[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]]。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]の先祖かもしれません。
+家：父[[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]]（シㇺʿイー）。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の先祖かもしれません。
 
-兄弟：[[Ḥaziʾel|Ḥăzīʾél]]、[[Haran-fils-de-Shimʿi|Hāřān]]。
+兄弟：[[Ḥaziʾel|Ḥăzīʾél]]（ʿハ˘ズィーエーㇽ゚）、[[Haran-fils-de-Shimʿi|Hāřān]]（ハーラーン）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Shelomot-fils-de-Zikhri|Shəlomōth、Zikhřīの息子]]
+- [[Shelomot-fils-de-Zikhri|Shəlomōth（シェ˘ロ゚モーㇲ゚）、Zikhřī（ズィッㇶリー）の息子]]
 
 ## どうして分かるのか
 

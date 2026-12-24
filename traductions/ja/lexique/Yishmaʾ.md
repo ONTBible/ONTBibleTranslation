@@ -1,4 +1,4 @@
-# Yishmāʾ
+# Yishmāʾ（イィㇱマーʾ）
 
 ## 発音
 
@@ -7,19 +7,19 @@
 - *sh*：「シャ」の最初の音です。
 - *ʾ*：文字としては書きますが、ここでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yishmāʾ* / יִשְׁמָא)。この名の意味は、はっきりとは分かっていません。
+(*Yishmāʾ* / יִשְׁמָא)（イィㇱマーʾ）。この名の意味は、はっきりとは分かっていません。
 
-## ʿÉtāmのあたりで
+## ʿÉtām（ʿエーターㇺ）のあたりで
 
-Yishmāʾは、兄弟の[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]と[[Yidbash|Yidbāsh]]の間に、姉妹とともに挙げられています（*歴代誌上* 4:3）。四人とも、[[Yehudah|Yəhūdāh]]の土地である[[ʿEtam|ʿÉtām]]に結びついています。途方もない力の持ち主[[Shimshon|Shimshōn]]が、[[Pelishtim|Pəlishtīm]]から身を隠しに行ったのは、[[ʿEtam|ʿÉtām]]の岩の裂け目でした（*士師記* 15:8）。同じ場所のことかもしれません。Yishmāʾについては、名しか残っていません。
+Yishmāʾ（イィㇱマーʾ）は、兄弟の[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）と[[Yidbash|Yidbāsh]]（イィㇳ゙バーㇱ）の間に、姉妹とともに挙げられています（*歴代誌上* 4:3）。四人とも、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の土地である[[ʿEtam|ʿÉtām]]（ʿエーターㇺ）に結びついています。途方もない力の持ち主[[Shimshon|Shimshōn]]（シㇺショーン）が、[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）から身を隠しに行ったのは、[[ʿEtam|ʿÉtām]]（ʿエーターㇺ）の岩の裂け目でした（*士師記* 15:8）。同じ場所のことかもしれません。Yishmāʾ（イィㇱマーʾ）については、名しか残っていません。
 
 ## あわせて読む
 
-家：父[[Ḥur-de-Yehudah|Ḥūř]]。
+家：父[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）。
 
-兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]、[[Shoval-fils-de-Ḥur|Shōvāl]]、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]、[[Ḥaref|Ḥāřéf]]、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]、[[Yidbash|Yidbāsh]]、[[ha-Tslelponi|ha-Tslèlpōnī]]、[[Penuʾel-pere-de-Gedor|Pənūʾél]]、[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]。
+兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（ウーリー）、[[Shoval-fils-de-Ḥur|Shōvāl]]（ショーヴァーㇽ゚）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（サㇽ゚マーʾ）、[[Ḥaref|Ḥāřéf]]（ʿハーレーㇷ）、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）、[[Yidbash|Yidbāsh]]（イィㇳ゙バーㇱ）、[[ha-Tslelponi|ha-Tslèlpōnī]]（ハ＝ツレ゚ㇽ゚ポーニー）、[[Penuʾel-pere-de-Gedor|Pənūʾél]]（ペ˘ヌーエーㇽ゚）、[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（ʿエーゼㇽ）。
 
 ## どうして分かるのか
 

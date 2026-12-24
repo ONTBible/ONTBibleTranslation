@@ -1,4 +1,4 @@
-# Tél Ḥařshāʾ
+# Tél Ḥařshāʾ（テーㇽ゚・ʿハㇽシャーʾ）
 
 ## 発音
 
@@ -9,13 +9,13 @@
 - *sh*：「シャ」の最初の音です。
 - *ʾ*：文字としては書きますが、ここでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Tél Ḥařshāʾ* / תֵּל חַרְשָׁא)。*tél*は、古い廃墟が積もってできた丘です。ですから「[[Ḥarshaʾ|Ḥařshāʾ]]の丘」です。ここでの*Ḥařshāʾ*の意味は分かっていません。
+(*Tél Ḥařshāʾ* / תֵּל חַרְשָׁא)（テーㇽ゚・ʿハㇽシャーʾ）。*tél*は、古い廃墟が積もってできた丘です。ですから「[[Ḥarshaʾ|Ḥařshāʾ]]（ʿハㇽシャーʾ）の丘」です。ここでの*Ḥařshāʾ*（ʿハㇽシャーʾ）の意味は分かっていません。
 
 ## 出発の地
 
-捕囚の人々が[[Bavel|Bāvèl]]を離れ、[[Yerushalayim|Yəřūshālayim]]へ帰ります。家族ごとに数えられます。五つの場所から来た一団がいて、[[Tel-Melaḥ|Tél Mèlaḥ]]とTél Ḥařshāʾもその中にあります。この人々には困ったことがありました。「*彼らは自分の父たちの家を言うことができなかった*」（*エズラ記* 2:59）。彼らが[[Yisraʾel|Yisřāʾél]]の者だと証明するものは何もないのです。
+捕囚の人々が[[Bavel|Bāvèl]]（バーヴェㇽ゚）を離れ、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ帰ります。家族ごとに数えられます。五つの場所から来た一団がいて、[[Tel-Melaḥ|Tél Mèlaḥ]]（テーㇽ゚・メラ゚ʿㇵ）とTél Ḥařshāʾ（テーㇽ゚・ʿハㇽシャーʾ）もその中にあります。この人々には困ったことがありました。「*彼らは自分の父たちの家を言うことができなかった*」（*エズラ記* 2:59）。彼らが[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の者だと証明するものは何もないのです。
 
 ==それでも、彼らの名は書き入れられます。==六百五十二人です（*エズラ記* 2:60）。*ネヘミヤ記* 7:61-62は同じ一覧を写していて、六百四十二人と数えています。
 
@@ -23,7 +23,7 @@
 
 ## あわせて読む
 
-もう一つの丘：[[Tel-Melaḥ|Tél Mèlaḥ]]。家族：[[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]]、[[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]]、[[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]。同じ名の人：[[Ḥarshaʾ|Ḥařshāʾ]]。
+もう一つの丘：[[Tel-Melaḥ|Tél Mèlaḥ]]（テーㇽ゚・メラ゚ʿㇵ）。家族：[[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]]（デ˘ラ゚ーヤー）、[[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]]（トーヴィッヤー）、[[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]（ネ˘ʿコーダーʾ）。同じ名の人：[[Ḥarshaʾ|Ḥařshāʾ]]（ʿハㇽシャーʾ）。
 
 ## どうして分かるのか
 

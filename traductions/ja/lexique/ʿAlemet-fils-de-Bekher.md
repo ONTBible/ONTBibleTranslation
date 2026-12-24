@@ -1,4 +1,4 @@
-# ʿĀlèmèth、Bèkhèřの息子
+# ʿĀlèmèth（ʿアーレ゚メㇲ゚）、Bèkhèř（ベッヘㇽ）の息子
 
 ## 発音
 
@@ -7,27 +7,27 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʿĀlèmèth* / עָלֶמֶת)。この名の意味は分かっていません。ある町の名でもあります。
+(*ʿĀlèmèth* / עָלֶמֶת)（ʿアーレ゚メㇲ゚）。この名の意味は分かっていません。ある町の名でもあります。
 
 ## 人と町
 
-ʿĀlèmèthは、[[Binyamin|Binyāmin]]の部族の[[Bekher-fils-de-Binyamin|Bèkhèř]]の、九人の息子の最後です（*歴代誌上* 7:8）。ところで、[[Binyamin|Binyāmin]]には同じ名の町があります。**kohănīm**、聖所で仕える人々に与えられた町の一つです。一覧はこの町を、[[ʿAnatot|ʿĂnāthōth]]のすぐ前に挙げています（*歴代誌上* 6:45 (6:60)）。
+ʿĀlèmèth（ʿアーレ゚メㇲ゚）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）の、九人の息子の最後です（*歴代誌上* 7:8）。ところで、[[Binyamin|Binyāmin]]（ビンヤーミン）には同じ名の町があります。**kohănīm**（コハ˘ニーㇺ）、聖所で仕える人々に与えられた町の一つです。一覧はこの町を、[[ʿAnatot|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）のすぐ前に挙げています（*歴代誌上* 6:45 (6:60)）。
 
-そしてʿĂnāthōthは、まさに彼の[[ʿAnatot-fils-de-Bekher|兄弟]]の名です。つまり、二つの町と二人の兄弟が、組になっているのです。
+そしてʿĂnāthōth（ʿア˘ナーソ゚ーㇲ゚）は、まさに彼の[[ʿAnatot-fils-de-Bekher|兄弟]]の名です。つまり、二つの町と二人の兄弟が、組になっているのです。
 
 ## あわせて読む
 
-家：父[[Bekher-fils-de-Binyamin|Bèkhèř]]。
+家：父[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）。
 
-兄弟：[[Zemirah|Zəmīřāh]]、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]、[[ʿOmri-fils-de-Bekher|ʿOmřī]]、[[Yeremot-fils-de-Bekher|Yəřémōth]]、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]。
+兄弟：[[Zemirah|Zəmīřāh]]（ゼ˘ミーラー）、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（ヨーʿアーㇱ）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（ʿオㇺリー）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth、Yəhōʿaddāhの息子]]
+- [[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth（ʿアーレ゚メㇲ゚）、Yəhōʿaddāh（イェ˘ホーʿアッダー）の息子]]
 
 ## どうして分かるのか
 

@@ -1,33 +1,33 @@
-# Bānī、Nəḥèmyāhの時代の民の長
+# Bānī（バーニー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長
 
 ## 発音
 
 *ba-NI* — *NI*を強く発音します。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Bānī* / בָּנִי)は、動詞*bānāh*（建てる）から来ているのかもしれません。
+(*Bānī* / בָּנִי)（バーニー）は、動詞*bānāh*（バーナー；建てる）から来ているのかもしれません。
 
 ## 五番目の長
 
-**kohănīm**と[[Lewi|Ləwiyyim]]の後に、民の長四十四人が誓約に印を押します。Bānīは五番目です（*ネヘミヤ記* 10:15 (10:14)）。
+**kohănīm**（コハ˘ニーㇺ）と[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の後に、民の長四十四人が誓約に印を押します。Bānī（バーニー）は五番目です（*ネヘミヤ記* 10:15 (10:14)）。
 
-[[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]]という一族が、最初の帰還で[[Bavel|Bāvèl]]から帰っていました。642人です（*エズラ記* 2:10）。彼の前に挙げられている四人の長も、帰還した一族の名を持っています。ですから、めいめいが自分の一族のために印を押しているのかもしれません。けれども本文は、「*民の長たち*」と言うだけです。
+[[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]]（バーニー）という一族が、最初の帰還で[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰っていました。642人です（*エズラ記* 2:10）。彼の前に挙げられている四人の長も、帰還した一族の名を持っています。ですから、めいめいが自分の一族のために印を押しているのかもしれません。けれども本文は、「*民の長たち*」と言うだけです。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Bani-de-la-seconde-famille-de-Bani|Bānī、Bānīの第二の一族の人]]
-- [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī、最初に帰還した一族の先祖]]
-- [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī、Maʿădayの一族の先祖]]
-- [[Bani-fils-de-Shemer|Bānī、Shèmèřの息子]]
-- [[Bani-fils-de-Ḥashavyah|Bānī、Ḥăshavyāhの息子]]
-- [[Bani-le-Gadi|Bānī、Gādī]]
-- [[Bani-pere-d-ʾImri|Bānī、ʾImřīの父]]
-- [[Bani-pere-de-Reḥum|Bānī、Řəḥūmの父]]
-- [[Bani-qui-explique-la-torah|Bānī、tōřāhを説き明かす人]]
-- [[Bani-second-du-nom-sur-les-marches|Bānī、階段の上にいた、この名の二人目]]
+- [[Bani-de-la-seconde-famille-de-Bani|Bānī（バーニー）、Bānī（バーニー）の第二の一族の人]]
+- [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī（バーニー）、最初に帰還した一族の先祖]]
+- [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī（バーニー）、Maʿăday（マʿア˘ダィ）の一族の先祖]]
+- [[Bani-fils-de-Shemer|Bānī（バーニー）、Shèmèř（シェメㇽ）の息子]]
+- [[Bani-fils-de-Ḥashavyah|Bānī（バーニー）、Ḥăshavyāh（ʿハ˘シャヴヤー）の息子]]
+- [[Bani-le-Gadi|Bānī（バーニー）、Gādī（ガーディー）]]
+- [[Bani-pere-d-ʾImri|Bānī（バーニー）、ʾImřī（イㇺリー）の父]]
+- [[Bani-pere-de-Reḥum|Bānī（バーニー）、Řəḥūm（レ˘ʿフーㇺ）の父]]
+- [[Bani-qui-explique-la-torah|Bānī（バーニー）、tōřāh（トーラー）を説き明かす人]]
+- [[Bani-second-du-nom-sur-les-marches|Bānī（バーニー）、階段の上にいた、この名の二人目]]
 
 ## どうして分かるのか
 

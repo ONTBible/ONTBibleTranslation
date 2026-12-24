@@ -1,4 +1,4 @@
-# Giddaltī
+# Giddaltī（ギッダㇽ゚ティー）
 
 ## 発音
 
@@ -7,19 +7,19 @@
 - *g*：いつも「ガ」の最初の音です。「ジ」の音にはなりません。
 - *dd*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Giddaltī* / גִּדַּלְתִּי)は「わたしは大きくした」という意味です。わたしは神の大きさを語った、ということだと受けとられています。
+(*Giddaltī* / גִּדַּלְתִּי)（ギッダㇽ゚ティー）は「わたしは大きくした」という意味です。わたしは神の大きさを語った、ということだと受けとられています。
 
 ## 「わたし」と語る名
 
-「わたし」と言うヘブライ語の名は、多くありません。[[Heman-le-chanteur|Hémān]]の息子たちには、それが三つあります。Giddaltīは「わたしは大きくした」。すぐ次に挙げられる[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]は、「わたしは高くした」で始まります。[[Malloti|Mallōthī]]は「わたしは語った」です（*歴代誌上* 25:4）。どれも歌い手の言葉で、この三人は歌う人です。Giddaltīは二十二番目の組で、終わりのほうの組の一つです（*歴代誌上* 25:29）。
+「わたし」と言うヘブライ語の名は、多くありません。[[Heman-le-chanteur|Hémān]]（ヘーマーン）の息子たちには、それが三つあります。Giddaltī（ギッダㇽ゚ティー）は「わたしは大きくした」。すぐ次に挙げられる[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（ロマㇺティー・ʿエゼㇽ）は、「わたしは高くした」で始まります。[[Malloti|Mallōthī]]（マッロ゚ース゚ィー）は「わたしは語った」です（*歴代誌上* 25:4）。どれも歌い手の言葉で、この三人は歌う人です。Giddaltī（ギッダㇽ゚ティー）は二十二番目の組で、終わりのほうの組の一つです（*歴代誌上* 25:29）。
 
 ## あわせて読む
 
-家：父[[Heman-le-chanteur|Hémān]]。
+家：父[[Heman-le-chanteur|Hémān]]（ヘーマーン）。
 
-兄弟：[[Buqqiyyahu|Buqqiyyāhū]]、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]、[[Yerimot-fils-de-Heman|Yəřīmōth]]、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]、[[Ḥanani-fils-de-Heman|Ḥănānī]]、[[ʾEliʾatah|ʾĔlīʾāthāh]]、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]、[[Yoshbeqashah|Yoshbəqāshāh]]、[[Malloti|Mallōthī]]、[[Hotir|Hōthīř]]、ほか。
+兄弟：[[Buqqiyyahu|Buqqiyyāhū]]（ブッʿキッヤーフー）、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]（マッタンヤーフー）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]（シェ˘ヴゥーエーㇽ゚）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（ʿハ˘ナーニー）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（エ˘リ゚ーアーサ゚ー）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（ロマㇺティー・ʿエゼㇽ）、[[Yoshbeqashah|Yoshbəqāshāh]]（ヨㇱベ˘ʿカーシャー）、[[Malloti|Mallōthī]]（マッロ゚ース゚ィー）、[[Hotir|Hōthīř]]（ホース゚ィーㇽ）、ほか。
 
 ## どうして分かるのか
 

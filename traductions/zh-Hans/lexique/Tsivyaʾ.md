@@ -1,4 +1,4 @@
-# Tsivyāʾ
+# Tsivyāʾ（齐弗雅¯′）
 
 ## 读音
 
@@ -8,19 +8,19 @@
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
 - *ʾ*：写出来，但在这里不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Tsivyāʾ* / צִבְיָא）。这个名字很像 *tsəviyyāh*，“母羚羊”。
+（*Tsivyāʾ* / צִבְיָא）（齐弗雅¯′）。这个名字很像 *tsəviyyāh*，“母羚羊”。
 
 ## 一个男人，叫羚羊的名字
 
-[[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]] 有一个女人，名字差不多一样，叫 [[Tsivyah|Tsivyāh]]。她是王 Yəhōʾāsh 的母亲（*列王纪下* 12:2 (12:1)）。这一个是男人。他是 [[Ḥodesh|Ḥodèsh]] 的第二个儿子，在 [[Yovav-fils-de-Shaḥarayim|Yōvāv]] 之后，生在 [[Moʾav|Mōʾāv]] 的乡间（*历代志上* 8:9）。他和兄弟们都算在 [[Binyamin|Binyāmin]] 支派的家族首领里。关于他，我们只知道这些。
+[[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]（伯埃尔·榭瓦鄂）有一个女人，名字差不多一样，叫 [[Tsivyah|Tsivyāh]]（齐弗雅¯°）。她是王 Yəhōʾāsh 的母亲（*列王纪下* 12:2 (12:1)）。这一个是男人。他是 [[Ḥodesh|Ḥodèsh]]（豁戴什）的第二个儿子，在 [[Yovav-fils-de-Shaḥarayim|Yōvāv]]（约¯瓦¯弗）之后，生在 [[Moʾav|Mōʾāv]]（摩¯阿¯弗）的乡间（*历代志上* 8:9）。他和兄弟们都算在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派的家族首领里。关于他，我们只知道这些。
 
 ## 另见
 
-父母：父亲 [[Shaḥarayim|Shaḥăřayim]]，母亲 [[Ḥodesh|Ḥodèsh]]。
+父母：父亲 [[Shaḥarayim|Shaḥăřayim]]（沙海˘喇易姆），母亲 [[Ḥodesh|Ḥodèsh]]（豁戴什）。
 
-兄弟：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]、[[Malkam|Malkām]]、[[Yeʿuts|Yəʿūts]]、[[Sakheyah|Sākhəyāh]]、[[Mirmah|Miřmāh]]、[[ʾAvituv|ʾĂvītūv]] 和 [[ʾElpaʿal|ʾÈlpaʿal]]。
+兄弟：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]（约¯瓦¯弗）、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]（梅沙¯′）、[[Malkam|Malkām]]（玛勒卡¯姆）、[[Yeʿuts|Yəʿūts]]（耶伍¯茨）、[[Sakheyah|Sākhəyāh]]（萨¯活雅¯°）、[[Mirmah|Miřmāh]]（米尔玛¯°）、[[ʾAvituv|ʾĂvītūv]]（阿˘维¯图¯弗）和 [[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）。
 
 ## 我们从哪里知道
 

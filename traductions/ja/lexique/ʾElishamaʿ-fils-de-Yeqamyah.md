@@ -1,4 +1,4 @@
-# ʾĔlīshāmāʿ、Yəqamyāhの息子
+# ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəqamyāh（イェ˘ʿカㇺヤー）の息子
 
 ## 発音
 
@@ -8,29 +8,29 @@
 - *sh*：「シャ」の最初の音です。
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*ʾĔlīshāmāʿ* / אֱלִישָׁמָע)は「**ʾÉl**は聞いた」という意味です。**ʾÉl**は、単数の形の、神の名です。
+(*ʾĔlīshāmāʿ* / אֱלִישָׁמָע)（エ˘リ゚ーシャーマーʿァ）は「**ʾÉl**（エーㇽ゚）は聞いた」という意味です。**ʾÉl**（エーㇽ゚）は、単数の形の、神の名です。
 
 ## 一覧の終わり
 
-しもべの[[Yarḥaʿ|Yařḥāʿ]]から始まった長い系図は、ここで止まります。[[Yeqamyah-fils-de-Shallum|Yəqamyāh]]の息子ʾĔlīshāmāʿは、十三番目で最後の名です（*歴代誌上* 2:41）。
+しもべの[[Yarḥaʿ|Yařḥāʿ]]（ヤㇽʿハーʿァ）から始まった長い系図は、ここで止まります。[[Yeqamyah-fils-de-Shallum|Yəqamyāh]]（イェ˘ʿカㇺヤー）の息子ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）は、十三番目で最後の名です（*歴代誌上* 2:41）。
 
-一覧は、それが作られた時点で終わることがよくあります。ʾĔlīshāmāʿか、その子どもたちが、どこから来たのかを示す必要があったのかもしれません。[[Sheshan|Shéshān]]の娘を通して、[[Yehudah|Yəhūdāh]]から来たのだ、と。これは推測です。書はすぐに、[[Kalev-fils-de-Ḥetsron|Kālév]]の息子たちに移ります。
+一覧は、それが作られた時点で終わることがよくあります。ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）か、その子どもたちが、どこから来たのかを示す必要があったのかもしれません。[[Sheshan|Shéshān]]（シェーシャーン）の娘を通して、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）から来たのだ、と。これは推測です。書はすぐに、[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）の息子たちに移ります。
 
 ## あわせて読む
 
-家：父[[Yeqamyah-fils-de-Shallum|Yəqamyāh]]。
+家：父[[Yeqamyah-fils-de-Shallum|Yəqamyāh]]（イェ˘ʿカㇺヤー）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ、Dāwidの息子]]
-- [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ、ʿAmmīhūdの息子]]
-- [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ、Yəhōshāfātの時代のkohén]]
-- [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ、Yəhōyāqīmの書記]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ、Nəthanyāhの父]]
+- [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Dāwid（ダーウィㇳ゙）の息子]]
+- [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、ʿAmmīhūd（ʿアㇺミーフーㇳ゙）の息子]]
+- [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代のkohén（コヘーン）]]
+- [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəhōyāqīm（イェ˘ホーヤーʿキーㇺ）の書記]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Nəthanyāh（ネ˘サ゚ンヤー）の父]]
 
 ## どうして分かるのか
 

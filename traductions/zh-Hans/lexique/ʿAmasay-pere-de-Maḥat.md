@@ -1,4 +1,4 @@
-# ʿĂmāsay，Maḥath 的父亲
+# ʿĂmāsay（亚˘玛¯萨伊），Maḥath（玛海思）的父亲
 
 ## 读音
 
@@ -7,25 +7,25 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *s*：像“三”(sān)的 s，夹在两个元音之间也一样。后面的 i 读“衣”。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿĂmāsay* / עֲמָשַׂי）常被人和 *ʿāmas*（背负重担）联系起来。但那个动词写的是另一个字母。意思不能肯定。
+（*ʿĂmāsay* / עֲמָשַׂי）（亚˘玛¯萨伊）常被人和 *ʿāmas*（背负重担）联系起来。但那个动词写的是另一个字母。意思不能肯定。
 
 ## 名单上的第一位父亲
 
-[[Ḥizqiyyahu|Ḥizqiyyāhū]] 刚作王的时候，十四个 [[Lewi|Ləwiyyim]] 起来清理圣殿。第一个是 [[Maḥat-fils-de-ʿAmasay|Maḥath]]，“*ʿĂmāsay 的儿子*”（*历代志下* 29:12）。[[Dawid|Dāwid]] 时代的歌手 [[Heman-le-chanteur|Hémān]]，家谱里已经有一个 Maḥath，也是一个 ʿĂmāsay 的儿子（*历代志上* 6:20 (6:35)）。那是古老得多的祖先，同属 [[Qehat|Qəhāth]] 这一支。可见这个家族喜欢重新用从前的名字。
+[[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）刚作王的时候，十四个 [[Lewi|Ləwiyyim]]（乐威伊易姆）起来清理圣殿。第一个是 [[Maḥat-fils-de-ʿAmasay|Maḥath]]（玛海思），“*ʿĂmāsay（亚˘玛¯萨伊）的儿子*”（*历代志下* 29:12）。[[Dawid|Dāwid]]（达¯威德）时代的歌手 [[Heman-le-chanteur|Hémān]]（亥玛¯恩），家谱里已经有一个 Maḥath（玛海思），也是一个 ʿĂmāsay（亚˘玛¯萨伊）的儿子（*历代志上* 6:20 (6:35)）。那是古老得多的祖先，同属 [[Qehat|Qəhāth]]（客哈¯思）这一支。可见这个家族喜欢重新用从前的名字。
 
 ## 另见
 
-儿子：[[Maḥat-fils-de-ʿAmasay|Maḥath]]。
+儿子：[[Maḥat-fils-de-ʿAmasay|Maḥath]]（玛海思）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[ʿAmasay-chef-des-Trente|ʿĂmāsay，三十人的首领]]
-- [[ʿAmasay-fils-d-ʾElqanah|ʿĂmāsay，ʾÈlqānāh 的儿子]]
-- [[ʿAmasay-kohen-à-la-trompette|ʿĂmāsay，吹号的 kohén]]
+- [[ʿAmasay-chef-des-Trente|ʿĂmāsay（亚˘玛¯萨伊），三十人的首领]]
+- [[ʿAmasay-fils-d-ʾElqanah|ʿĂmāsay（亚˘玛¯萨伊），ʾÈlqānāh（艾勒喀¯纳¯°）的儿子]]
+- [[ʿAmasay-kohen-à-la-trompette|ʿĂmāsay（亚˘玛¯萨伊），吹号的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# ʾŪlām，Shāřèsh 的儿子
+# ʾŪlām（乌¯拉¯姆），Shāřèsh（沙¯咧什）的儿子
 
 ## 读音
 
@@ -8,29 +8,29 @@
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʾŪlām* / אוּלָם）。我们不知道这个名字是什么意思。
+（*ʾŪlām* / אוּלָם）（乌¯拉¯姆）。我们不知道这个名字是什么意思。
 
-## Gilʿād 一支的末尾
+## Gilʿād（吉勒亚¯德）一支的末尾
 
-ʾŪlām 是 [[Sharesh|Shāřèsh]] 的儿子，[[Makhir-fils-de-Menashsheh|Mākhīř]] 的孙子（*历代志上* 7:16）。他的儿子叫 [[Bedan-fils-d-ʾUlam|Bədān]]。
+ʾŪlām（乌¯拉¯姆）是 [[Sharesh|Shāřèsh]]（沙¯咧什）的儿子，[[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔）的孙子（*历代志上* 7:16）。他的儿子叫 [[Bedan-fils-d-ʾUlam|Bədān]]（伯达¯恩）。
 
-书里接着作结：“*这些就是 Gilʿād 的子孙*”（*历代志上* 7:17）。这有点奇怪，因为 [[Gilʿad-fils-de-Makhir|Gilʿād]] 其实是 ʾŪlām 的叔伯。不过 [[Gilʿad|Gilʿād]] 也是一个地方的名字。这句话说的，也许是住在那里的所有人。
+书里接着作结：“*这些就是 Gilʿād（吉勒亚¯德）的子孙*”（*历代志上* 7:17）。这有点奇怪，因为 [[Gilʿad-fils-de-Makhir|Gilʿād]]（吉勒亚¯德）其实是 ʾŪlām（乌¯拉¯姆）的叔伯。不过 [[Gilʿad|Gilʿād]]（吉勒亚¯德）也是一个地方的名字。这句话说的，也许是住在那里的所有人。
 
 ## 另见
 
-家人：父亲 [[Sharesh|Shāřèsh]]。
+家人：父亲 [[Sharesh|Shāřèsh]]（沙¯咧什）。
 
-兄弟：[[Reqem-fils-de-Sharesh|Řèqèm]]。
+兄弟：[[Reqem-fils-de-Sharesh|Řèqèm]]（咧恺姆）。
 
-儿子：[[Bedan-fils-d-ʾUlam|Bədān]]。
+儿子：[[Bedan-fils-d-ʾUlam|Bədān]]（伯达¯恩）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʾUlam-fils-de-ʿEsheq|ʾŪlām，ʿÉshèq 的儿子]]
+- [[ʾUlam-fils-de-ʿEsheq|ʾŪlām（乌¯拉¯姆），ʿÉshèq（蔼榭刻）的儿子]]
 
 ## 我们从哪里知道
 

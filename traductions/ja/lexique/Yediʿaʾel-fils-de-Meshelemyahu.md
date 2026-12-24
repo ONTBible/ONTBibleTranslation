@@ -1,4 +1,4 @@
-# Yədīʿăʾél、Məshèlèmyāhūの息子
+# Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子
 
 ## 発音
 
@@ -8,27 +8,27 @@
 - *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
 - *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yədīʿăʾél* / יְדִיעֲאֵל)は、知るという動詞*yādaʿ*と、神を表す**ʾÉl**とを合わせた名です。「神を知る者」とも「神が知っている者」とも取れます。
+(*Yədīʿăʾél* / יְדִיעֲאֵל)（イェ˘ディーʿア˘エーㇽ゚）は、知るという動詞*yādaʿ*（ヤーダʿァ）と、神を表す**ʾÉl**（エーㇽ゚）とを合わせた名です。「神を知る者」とも「神が知っている者」とも取れます。
 
 ## 助言者の弟
 
-Yədīʿăʾélは、[[Qoraḥ|Qořaḥ]]の一族の門番[[Meshelemyahu|Məshèlèmyāhū]]の次男です（*歴代誌上* 26:2）。長子の[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]は良い助言をすることで知られ、北に自分の受け持ちの門をもらいます（*歴代誌上* 26:14）。次男については、生まれた順のほかは語られません。彼は、この家の息子と兄弟十八人の一人で、「*力ある人々*」に数えられています（*歴代誌上* 26:9）。
+Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）は、[[Qoraḥ|Qořaḥ]]（ʿコラʿㇵ）の一族の門番[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）の次男です（*歴代誌上* 26:2）。長子の[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）は良い助言をすることで知られ、北に自分の受け持ちの門をもらいます（*歴代誌上* 26:14）。次男については、生まれた順のほかは語られません。彼は、この家の息子と兄弟十八人の一人で、「*力ある人々*」に数えられています（*歴代誌上* 26:9）。
 
 ## あわせて読む
 
-家：父[[Meshelemyahu|Məshèlèmyāhū]]。
+家：父[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）。
 
-兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]、[[Yatniʾel|Yathnīʾél]]、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]、[[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]。
+兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]（ゼ˘ヴァㇳ゙ヤーフー）、[[Yatniʾel|Yathnīʾél]]（ヤㇲ゚ニーエーㇽ゚）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（イェ˘ホーʿハーナーン）、[[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]（エㇽ゚イェ˘ホーʿエーナィ）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél、Mənashshèhの千人の長]]
-- [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél、Binyāminの息子]]
-- [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél、Shimřīの息子]]
+- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）、Mənashshèh（メ˘ナッシェ）の千人の長]]
+- [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）、Binyāmin（ビンヤーミン）の息子]]
+- [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）、Shimřī（シㇺリー）の息子]]
 
 ## どうして分かるのか
 

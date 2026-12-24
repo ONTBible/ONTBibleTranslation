@@ -1,4 +1,4 @@
-# Yəʿūsh、Bilhānの息子
+# Yəʿūsh（イェ˘ʿウーㇱ）、Bilhān（ビㇽ゚ハーン）の息子
 
 ## 発音
 
@@ -9,30 +9,30 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *sh*：「シャ」の最初の音です。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yəʿūsh* / יְעוּשׁ)。この名はおそらく「彼は助けに来る」という意味です。
+(*Yəʿūsh* / יְעוּשׁ)（イェ˘ʿウーㇱ）。この名はおそらく「彼は助けに来る」という意味です。
 
 ## 揺れる母音
 
-Yəʿūshは、[[Binyamin|Binyāmin]]の部族の[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]の七人の息子の最初に挙げられています（*歴代誌上* 7:10）。手で写された本文の文字は、むしろYəʿīshとなっています。読み手たちはYəʿūshと読んでいました。
+Yəʿūsh（イェ˘ʿウーㇱ）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（ビㇽ゚ハーン）の七人の息子の最初に挙げられています（*歴代誌上* 7:10）。手で写された本文の文字は、むしろYəʿīsh（イェ˘ʿイーㇱ）となっています。読み手たちはYəʿūsh（イェ˘ʿウーㇱ）と読んでいました。
 
-同じ揺れは、[[Yeʿush-fils-de-ʿEsaw|ʿÉsāwの息子]]の一人にも見られます（*創世記* 36:5）。ずっと後のもう一人の[[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]]も、やはり[[Binyamin|Binyāmin]]の部族の人です（*歴代誌上* 8:39）。
+同じ揺れは、[[Yeʿush-fils-de-ʿEsaw|ʿÉsāw（ʿエーサーゥ）の息子]]の一人にも見られます（*創世記* 36:5）。ずっと後のもう一人の[[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]]（イェ˘ʿウーㇱ）も、やはり[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の人です（*歴代誌上* 8:39）。
 
 ## あわせて読む
 
-家：父[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]。
+家：父[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（ビㇽ゚ハーン）。
 
-兄弟：[[Binyamin-fils-de-Bilhan|Binyāmin]]、[[ʾEhud-fils-de-Bilhan|ʾÉhūd]]、[[Kenaʿanah-fils-de-Bilhan|Kənaʿănāh]]、[[Zetan|Zéthān]]、[[Tarshish-fils-de-Bilhan|Tařshīsh]]、[[ʾAḥishaḥar|ʾĂḥīshāḥař]]。
+兄弟：[[Binyamin-fils-de-Bilhan|Binyāmin]]（ビンヤーミン）、[[ʾEhud-fils-de-Bilhan|ʾÉhūd]]（エーフーㇳ゙）、[[Kenaʿanah-fils-de-Bilhan|Kənaʿănāh]]（ケ˘ナʿア˘ナー）、[[Zetan|Zéthān]]（ゼーサ゚ーン）、[[Tarshish-fils-de-Bilhan|Tařshīsh]]（タㇽシーㇱ）、[[ʾAḥishaḥar|ʾĂḥīshāḥař]]（ア˘ʿヒーシャーʿハㇽ）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Yeʿush-fils-de-Shimʿi|Yəʿūsh、Shimʿīの息子]]
-- [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh、Řəḥavʿāmの息子]]
-- [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh、ʿÉshèqの息子]]
-- [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh、ʿÉsāwの息子]]
+- [[Yeʿush-fils-de-Shimʿi|Yəʿūsh（イェ˘ʿウーㇱ）、Shimʿī（シㇺʿイー）の息子]]
+- [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh（イェ˘ʿウーㇱ）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子]]
+- [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh（イェ˘ʿウーㇱ）、ʿÉshèq（ʿエーシェʿㇰ）の息子]]
+- [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh（イェ˘ʿウーㇱ）、ʿÉsāw（ʿエーサーゥ）の息子]]
 
 ## どうして分かるのか
 

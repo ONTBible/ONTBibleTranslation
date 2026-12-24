@@ -1,4 +1,4 @@
-# Mahălalʾél，Shəfatyāh 的父亲
+# Mahălalʾél（玛哈˘拉勒埃勒），Shəfatyāh（舍法特雅¯°）的父亲
 
 ## 读音
 
@@ -7,23 +7,23 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mahălalʾél* / מַהֲלַלְאֵל）的意思是“对上帝的赞美”。它以 **ʾÉl**，上帝，结尾。
+（*Mahălalʾél* / מַהֲלַלְאֵל）（玛哈˘拉勒埃勒）的意思是“对上帝的赞美”。它以 **ʾÉl**（埃勒），上帝，结尾。
 
 ## 名单上最早的一位
 
-[[Yerushalayim|Yəřūshālayim]] 重新有人居住的时候，介绍 [[ʿAtayah|ʿĂthāyāh]] 时连他的祖先一起列出，从最近的到最远的。Mahălalʾél 是最后一个点名的。再往上，文本一下子跳到 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] 的儿子 [[Perets-fils-de-Yehudah|Pèřèts]]，他活在许多个世纪以前（*尼希米记* 11:4）。这个名字非常古老：圣经里的[[Mahalalʾel|另一个 Mahălalʾél]] 活在 [[Noaḥ]] 时代的大水以前（*创世记* 5:12）。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）重新有人居住的时候，介绍 [[ʿAtayah|ʿĂthāyāh]]（亚˘撒¯雅¯°）时连他的祖先一起列出，从最近的到最远的。Mahălalʾél（玛哈˘拉勒埃勒）是最后一个点名的。再往上，文本一下子跳到 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）的儿子 [[Perets-fils-de-Yehudah|Pèřèts]]（派咧茨），他活在许多个世纪以前（*尼希米记* 11:4）。这个名字非常古老：圣经里的[[Mahalalʾel|另一个 Mahălalʾél（玛哈˘拉勒埃勒）]] 活在 [[Noaḥ]]（诺娅合）时代的大水以前（*创世记* 5:12）。
 
 ## 另见
 
-儿子：[[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh]]。
+儿子：[[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh]]（舍法特雅¯°）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Mahalalʾel|Mahălalʾél，Qénān 的儿子]]
+- [[Mahalalʾel|Mahălalʾél（玛哈˘拉勒埃勒），Qénān（楷纳¯恩）的儿子]]
 
 ## 我们从哪里知道
 

@@ -1,4 +1,4 @@
-# Yiřməyāhū，Gād 的第十位首领
+# Yiřməyāhū（易尔默雅¯胡¯），Gād（加¯德）的第十位首领
 
 ## 读音
 
@@ -9,24 +9,24 @@
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
 - *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yiřməyāhū* / יִרְמְיָהוּ）的意思也许是“Yāhū 解开”。*Yāhū* 是 **YHWH** 的简短形式。
+（*Yiřməyāhū* / יִרְמְיָהוּ）（易尔默雅¯胡¯）的意思也许是“Yāhū 解开”。*Yāhū* 是 **YHWH** 的简短形式。
 
 ## 第十位
 
-“*第十位 Yiřməyāhū，第十一位 [[Makhbannay]]*”（*历代志上* 12:14 (12:13)）。[[Gad-fils-de-Yaʿaqov|Gād]] 首领的名单，就在这两个名字上结束。
+“*第十位 Yiřməyāhū（易尔默雅¯胡¯），第十一位 [[Makhbannay]]*（玛赫巴恩纳伊）”（*历代志上* 12:14 (12:13)）。[[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）首领的名单，就在这两个名字上结束。
 
-第五位首领已经叫 [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]] 了。希伯来文给一个写短的名字，给另一个写长的名字。是碰巧，还是为了不把他们弄混？文本没有说。两人都被称为“*军队的首领*”（*历代志上* 12:15 (12:14)）。
+第五位首领已经叫 [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]]（易尔默雅¯°）了。希伯来文给一个写短的名字，给另一个写长的名字。是碰巧，还是为了不把他们弄混？文本没有说。两人都被称为“*军队的首领*”（*历代志上* 12:15 (12:14)）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Yirmeyahu-de-Livnah|Livnāh 的 Yiřməyāhū]]
-- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū，Binyāmin 的弓箭手]]
-- [[Yirmeyahu|Yiřməyāhū，Ḥilqiyyāhū 的儿子]]
-- [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū，Ḥăvatstsinyāh 的儿子]]
+- [[Yirmeyahu-de-Livnah|Livnāh（利弗纳¯°）的 Yiřməyāhū（易尔默雅¯胡¯）]]
+- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū（易尔默雅¯胡¯），Binyāmin（比恩雅¯米恩）的弓箭手]]
+- [[Yirmeyahu|Yiřməyāhū（易尔默雅¯胡¯），Ḥilqiyyāhū（希勒季伊雅¯胡¯）的儿子]]
+- [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū（易尔默雅¯胡¯），Ḥăvatstsinyāh（海˘瓦茨齐恩雅¯°）的儿子]]
 
 ## 我们从哪里知道
 

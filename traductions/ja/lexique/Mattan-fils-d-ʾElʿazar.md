@@ -1,4 +1,4 @@
-# Mattān、ʾÈlʿāzāřの息子
+# Mattān（マッターン）、ʾÈlʿāzāř（エㇽ゚ʿアーザーㇽ）の息子
 
 ## 発音
 
@@ -7,26 +7,26 @@
 - *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
 - *tt*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Mattān* / מַתָּן | *Matthan* / Ματθάν)。ギリシア語本文は、「贈り物」という意味のヘブライ語の名を写しています。
+(*Mattān* / מַתָּן | *Matthan* / Ματθάν)（マッターン）。ギリシア語本文は、「贈り物」という意味のヘブライ語の名を写しています。
 
-## Yōséfの祖父
+## Yōséf（ヨーセーㇷ）の祖父
 
-Mattānは[[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]の息子で、[[Yaʿaqov-fils-de-Mattan|Yaʿăqov]]の父です（*マタイ福音書* 1:15）。つまり、[[Yosef-epoux-de-Miryam|Yōséf]]の祖父です。
+Mattān（マッターン）は[[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）の息子で、[[Yaʿaqov-fils-de-Mattan|Yaʿăqov]]（ヤʿア˘ʿコヴ）の父です（*マタイ福音書* 1:15）。つまり、[[Yosef-epoux-de-Miryam|Yōséf]]（ヨーセーㇷ）の祖父です。
 
-*ルカ福音書*の一覧は、[[Yosef-epoux-de-Miryam|Yōséf]]に別の祖父を挙げています。[[Mattat-pere-de-ʿEli|Matthat]]です（*ルカ福音書* 3:24）。二つの名は似ていて、同じ人ではないかと言われてきました。けれども、父が違います。一方は[[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]、もう一方は[[Lewi-fils-de-Malki|Léwī]]です。本文からは、決めることができません。
+*ルカ福音書*の一覧は、[[Yosef-epoux-de-Miryam|Yōséf]]（ヨーセーㇷ）に別の祖父を挙げています。[[Mattat-pere-de-ʿEli|Matthat]]（マㇳサ゚ㇳ）です（*ルカ福音書* 3:24）。二つの名は似ていて、同じ人ではないかと言われてきました。けれども、父が違います。一方は[[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）、もう一方は[[Lewi-fils-de-Malki|Léwī]]（レ゚ーウィー）です。本文からは、決めることができません。
 
 ## あわせて読む
 
-家：父[[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]。
+家：父[[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Mattan-kohen-du-Baʿal|Mattān、Baʿalのkohén]]
-- [[Mattan-pere-de-Shefatyah|Mattān、Shəfatyāhの父]]
+- [[Mattan-kohen-du-Baʿal|Mattān（マッターン）、Baʿal（バʿアㇽ゚）のkohén（コヘーン）]]
+- [[Mattan-pere-de-Shefatyah|Mattān（マッターン）、Shəfatyāh（シェ˘ファㇳヤー）の父]]
 
 ## どうして分かるのか
 

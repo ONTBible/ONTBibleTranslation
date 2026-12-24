@@ -1,4 +1,4 @@
-# ʿĂnāmīm
+# ʿĂnāmīm（亚˘纳¯米¯姆）
 
 ## 读音
 
@@ -7,9 +7,9 @@
 - *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
 - *m*：要发出来：先发 *i*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿĂnāmīm* / עֲנָמִים）是一个民族，列国名单把它列在 [[Mitsrayim|Mitsřayim]] 的儿子当中。所以它住在 [[Mitsrayim|Mitsřayim]]，或者离那里很近。==我们知道的就只有这些。==
+（*ʿĂnāmīm* / עֲנָמִים）（亚˘纳¯米¯姆）是一个民族，列国名单把它列在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的儿子当中。所以它住在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆），或者离那里很近。==我们知道的就只有这些。==
 
 有人提出是荒漠里的一大片绿洲，也有人提出是利比亚的海岸。两种说法都没有证据。连名字的写法也不确定。
 
@@ -21,7 +21,7 @@
 
 ## 另见
 
-家人：父亲 [[Mitsrayim|Mitsřayim]]，祖父 [[Ḥam|Ḥām]]；兄弟 [[Loudim|Lūdīm]]、[[Lehavim|Ləhāvīm]]、[[Naftuḥim|Naftuḥīm]]、[[Patrusim|Pathřusīm]]、[[Kasluḥim|Kasluḥīm]] 和 [[Kaftorim|Kaftořīm]]。
+家人：父亲 [[Mitsrayim|Mitsřayim]]（米茨喇易姆），祖父 [[Ḥam|Ḥām]]（海¯姆）；兄弟 [[Loudim|Lūdīm]]（鲁¯迪¯姆）、[[Lehavim|Ləhāvīm]]（乐哈¯维¯姆）、[[Naftuḥim|Naftuḥīm]]（纳夫图希¯姆）、[[Patrusim|Pathřusīm]]（帕思噜西¯姆）、[[Kasluḥim|Kasluḥīm]]（卡斯鲁希¯姆）和 [[Kaftorim|Kaftořīm]]（卡夫托哩¯姆）。
 
 ## 我们从哪里知道
 

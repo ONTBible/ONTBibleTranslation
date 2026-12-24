@@ -1,4 +1,4 @@
-# Mattithyāh，站在 ʿÈzřāʾ 右边的人
+# Mattithyāh（玛特提思雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人
 
 ## 读音
 
@@ -8,25 +8,25 @@
 - *h*：在词尾，不发音。
 - *tt*：在这个字母上停留片刻。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Mattithyāh* / מַתִּתְיָה）的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
+（*Mattithyāh* / מַתִּתְיָה）（玛特提思雅¯°）的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
 
 ## 诵读的人身边的第一个
 
-为了这次诵读，人们特地搭了一座木台。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 登上去。接着文本列出站在“*他旁边*”的人，Mattithyāh 是第一个（*尼希米记* 8:4）。他在右边。
+为了这次诵读，人们特地搭了一座木台。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）登上去。接着文本列出站在“*他旁边*”的人，Mattithyāh（玛特提思雅¯°）是第一个（*尼希米记* 8:4）。他在右边。
 
-在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 的时代，另有一个 [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]] 娶了外族女人（*以斯拉记* 10:43）。第三个是[[Mattityah-fils-de-Shallum|一个 Léwī 族的人]]，为圣殿管铁板上烤的饼（*历代志上* 9:31）。没有什么能说明其中哪一个就是他。
+在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）的时代，另有一个 [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]]（玛特提思雅¯°）娶了外族女人（*以斯拉记* 10:43）。第三个是[[Mattityah-fils-de-Shallum|一个 Léwī（莱威¯）族的人]]，为圣殿管铁板上烤的饼（*历代志上* 9:31）。没有什么能说明其中哪一个就是他。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[Mattityah-de-la-famille-de-Nevo|Nəvō 家族的 Mattithyāh]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh，抽签选出的人]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh，Shallūm 的儿子]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh，Shimʿī 的儿子]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh，ʿĀmōs 的儿子]]
+- [[Mattityah-de-la-famille-de-Nevo|Nəvō（讷沃¯）家族的 Mattithyāh（玛特提思雅¯°）]]
+- [[Mattityah-choisi-par-le-sort|Mattithyāh（玛特提思雅¯°），抽签选出的人]]
+- [[Mattityah-fils-de-Shallum|Mattithyāh（玛特提思雅¯°），Shallūm（沙勒鲁¯姆）的儿子]]
+- [[Mattityah-fils-de-Shimʿi|Mattithyāh（玛特提思雅¯°），Shimʿī（席姆依¯）的儿子]]
+- [[Mattityah-fils-de-ʿAmos|Mattithyāh（玛特提思雅¯°），ʿĀmōs（亚¯摩¯斯）的儿子]]
 
 ## 我们从哪里知道
 

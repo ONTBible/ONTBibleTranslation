@@ -1,4 +1,4 @@
-# Shimřī，Yədīʿăʾél 的父亲
+# Shimřī（席姆哩¯），Yədīʿăʾél（耶迪¯亚˘埃勒）的父亲
 
 ## 读音
 
@@ -8,27 +8,27 @@
 - *m*：要发出来：先发 *i*，再合上嘴唇发 *m*。
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Shimřī* / שִׁמְרִי）来自动词 *shāmař*，“看守”，照看一样东西。
+（*Shimřī* / שִׁמְרִי）（席姆哩¯）来自动词 *shāmař*，“看守”，照看一样东西。
 
 ## 两个儿子去打仗
 
-Shimřī 看着两个儿子离家，[[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] 和 [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]。他们两个都算在 [[Dawid|Dāwid]] 的勇猛的人里（*历代志上* 11:45）。
+Shimřī（席姆哩¯）看着两个儿子离家，[[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]（耶迪¯亚˘埃勒）和 [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]（约海¯′）。他们两个都算在 [[Dawid|Dāwid]]（达¯威德）的勇猛的人里（*历代志上* 11:45）。
 
-至于他自己，我们只知道他的名字，也许还有他的来历：这一家被称为“Tītsī”，这个词现在没有人能解释。圣所的一个守门人也叫 [[Shimri-fils-de-Ḥosah|Shimřī]]（*历代志上* 26:10）。守门人，名字出自“看守”这个动词：真是人如其名。
+至于他自己，我们只知道他的名字，也许还有他的来历：这一家被称为“Tītsī”，这个词现在没有人能解释。圣所的一个守门人也叫 [[Shimri-fils-de-Ḥosah|Shimřī]]（席姆哩¯；*历代志上* 26:10）。守门人，名字出自“看守”这个动词：真是人如其名。
 
 ## 另见
 
-儿女：[[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] 和 [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]。
+儿女：[[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]（耶迪¯亚˘埃勒）和 [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]（约海¯′）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Shimri-descendant-d-ʾElitsafan|Shimřī，ʾĔlītsāfān 的后代]]
-- [[Shimri-fils-de-Shemaʿyah|Shimřī，Shəmaʿyāh 的儿子]]
-- [[Shimri-fils-de-Ḥosah|Shimřī，Ḥosāh 的儿子]]
+- [[Shimri-descendant-d-ʾElitsafan|Shimřī（席姆哩¯），ʾĔlītsāfān（艾˘利¯察¯法¯恩）的后代]]
+- [[Shimri-fils-de-Shemaʿyah|Shimřī（席姆哩¯），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Shimri-fils-de-Ḥosah|Shimřī（席姆哩¯），Ḥosāh（豁萨¯°）的儿子]]
 
 ## 我们从哪里知道
 

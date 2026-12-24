@@ -1,4 +1,4 @@
-# Yəhōḥānān，ʾÈlyāshīv 的儿子
+# Yəhōḥānān（耶荷¯海¯纳¯恩），ʾÈlyāshīv（艾勒雅¯席¯弗）的儿子
 
 ## 读音
 
@@ -9,32 +9,32 @@
 - *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Yəhōḥānān* / יְהוֹחָנָן）的意思是“**YHWH** 施了恩惠”。*Yəhō* 是 **YHWH** 的简短形式。
+（*Yəhōḥānān* / יְהוֹחָנָן）（耶荷¯海¯纳¯恩）的意思是“**YHWH** 施了恩惠”。*Yəhō* 是 **YHWH** 的简短形式。
 
 ## 禁食的房间
 
-[[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv]] 的儿子 Yəhōḥānān，在上帝的殿旁边有一间自己的屋子。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 在众人面前哭过以后，就退到那里。“*他不吃饼，也不喝水*”：流放归来的人不忠，他为此守丧（*以斯拉记* 10:6）。
+[[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv]]（艾勒雅¯席¯弗）的儿子 Yəhōḥānān（耶荷¯海¯纳¯恩），在上帝的殿旁边有一间自己的屋子。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）在众人面前哭过以后，就退到那里。“*他不吃饼，也不喝水*”：流放归来的人不忠，他为此守丧（*以斯拉记* 10:6）。
 
-与此同时，全国的人都被叫来聚集。故事里，Yəhōḥānān 自己什么也没有说。能在那个地方有一间屋子，他大概是 **kohén**。
+与此同时，全国的人都被叫来聚集。故事里，Yəhōḥānān（耶荷¯海¯纳¯恩）自己什么也没有说。能在那个地方有一间屋子，他大概是 **kohén**（科亥恩）。
 
 ## 另见
 
-家人：父亲 [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv]]。
+家人：父亲 [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv]]（艾勒雅¯席¯弗）。
 
 ## 同名的人
 
 另有八个人也叫这个名字。
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|ʾĂmařyāh 家族的 Yəhōḥānān]]
-- [[Yehoḥanan-de-la-famille-de-Bevay|Bévay 家族的 Yəhōḥānān]]
-- [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān，Yəhōshāfāt 的军队首领]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān，Məshèlèmyāhū 的儿子]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān，Tōviyyāh 的儿子]]
-- [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān，出席城墙庆典的人]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān，Yishmāʿéʾl 的父亲]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān，ʿĂzařyāhū 的父亲]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|ʾĂmařyāh（阿˘玛尔雅¯°）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
+- [[Yehoḥanan-de-la-famille-de-Bevay|Bévay（贝瓦伊）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
+- [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān（耶荷¯海¯纳¯恩），Yəhōshāfāt（耶荷¯沙¯法¯特）的军队首领]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（耶荷¯海¯纳¯恩），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān（耶荷¯海¯纳¯恩），Tōviyyāh（托¯维伊雅¯°）的儿子]]
+- [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān（耶荷¯海¯纳¯恩），出席城墙庆典的人]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān（耶荷¯海¯纳¯恩），Yishmāʿéʾl（易什玛¯蔼′勒）的父亲]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān（耶荷¯海¯纳¯恩），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 

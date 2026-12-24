@@ -1,4 +1,4 @@
-# Yishbaḥ
+# Yishbaḥ（イィㇱバʿㇵ）
 
 ## 発音
 
@@ -7,25 +7,25 @@
 - *sh*：「シャ」の最初の音です。
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yishbaḥ* / יִשְׁבַּח)。「彼はほめたたえるだろう」、声に出してよいことを言う、という意味の名です。
+(*Yishbaḥ* / יִשְׁבַּח)（イィㇱバʿㇵ）。「彼はほめたたえるだろう」、声に出してよいことを言う、という意味の名です。
 
-## ʾÈshtəmoaʿの父
+## ʾÈshtəmoaʿ（エㇱテ˘モァʿ）の父
 
-Yishbaḥは「[[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]*の父*」です（*歴代誌上* 4:17）。[[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]は、[[Yehudah|Yəhūdāh]]の山地の町です。ですから彼は、この町を開いた人か、町の人々の先祖です。町は後に、祭壇に仕える**kohănīm**に与えられました（*ヨシュア記* 21:14）。[[Dawid|Dāwid]]は、戦利品の一部をそこへ送りました（*サムエル記上* 30:28）。
+Yishbaḥ（イィㇱバʿㇵ）は「[[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]（エㇱテ˘モァʿ）*の父*」です（*歴代誌上* 4:17）。[[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]（エㇱテ˘モァʿ）は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の山地の町です。ですから彼は、この町を開いた人か、町の人々の先祖です。町は後に、祭壇に仕える**kohănīm**（コハ˘ニーㇺ）に与えられました（*ヨシュア記* 21:14）。[[Dawid|Dāwid]]（ダーウィㇳ゙）は、戦利品の一部をそこへ送りました（*サムエル記上* 30:28）。
 
-節は「*彼女は身ごもった*」と言いますが、母の名を挙げていません。おそらく、次の節が名を挙げる[[Parʿoh-pere-de-Bityah|Pařʿoh]]の娘、[[Bityah|Bithyāh]]でしょう。
+節は「*彼女は身ごもった*」と言いますが、母の名を挙げていません。おそらく、次の節が名を挙げる[[Parʿoh-pere-de-Bityah|Pařʿoh]]（パㇽʿオ）の娘、[[Bityah|Bithyāh]]（ビㇲ゚ヤー）でしょう。
 
 ## あわせて読む
 
-両親：父[[Mered|Mèřèd]]、母[[Bityah|Bithyāh]]。
+両親：父[[Mered|Mèřèd]]（メレㇳ゙）、母[[Bityah|Bithyāh]]（ビㇲ゚ヤー）。
 
-兄弟姉妹：[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]、[[Shammay-fils-de-Mered|Shammay]]、[[Yered-pere-de-Gedor|Yèřèd]]、[[Ḥever-pere-de-Sokho|Ḥèvèř]]、[[Yequtiʾel|Yəqūthīʾél]]。
+兄弟姉妹：[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（ミㇽヤーㇺ）、[[Shammay-fils-de-Mered|Shammay]]（シャㇺマィ）、[[Yered-pere-de-Gedor|Yèřèd]]（イェレㇳ゙）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yequtiʾel|Yəqūthīʾél]]（イェ˘ʿクース゚ィーエーㇽ゚）。
 
-この人の**ʾishshāh**：[[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]]。
+この人の**ʾishshāh**（イッシャー）：[[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]]（ホーディッヤー）。
 
-息子：[[Garmi|Gařmī]]。
+息子：[[Garmi|Gařmī]]（ガㇽミー）。
 
 ## どうして分かるのか
 

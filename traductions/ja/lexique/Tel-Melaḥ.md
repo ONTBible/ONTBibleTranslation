@@ -1,4 +1,4 @@
-# Tél Mèlaḥ
+# Tél Mèlaḥ（テーㇽ゚・メラ゚ʿㇵ）
 
 ## 発音
 
@@ -6,21 +6,21 @@
 
 - *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Tél Mèlaḥ* / תֵּל מֶלַח)。==塩の丘==です。*Mèlaḥ*は塩、*tél*は古い廃墟が積もってできた丘のことです。なぜこの丘がそう呼ばれるのか、本文は語っていません。
+(*Tél Mèlaḥ* / תֵּל מֶלַח)（テーㇽ゚・メラ゚ʿㇵ）。==塩の丘==です。*Mèlaḥ*は塩、*tél*は古い廃墟が積もってできた丘のことです。なぜこの丘がそう呼ばれるのか、本文は語っていません。
 
 ## どこから来たのか
 
-[[Bavel|Bāvèl]]から戻るとき、帰る人々の一覧が作られます。終わりのほうに、Tél Mèlaḥとほかの四つの場所から来た人々が出てきます。彼らは、自分がどの家族の者か、「[[Yisraʾel|Yisřāʾél]]*の者なのかどうか*」を言うことができません（*エズラ記* 2:59）。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）から戻るとき、帰る人々の一覧が作られます。終わりのほうに、Tél Mèlaḥ（テーㇽ゚・メラ゚ʿㇵ）とほかの四つの場所から来た人々が出てきます。彼らは、自分がどの家族の者か、「[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）*の者なのかどうか*」を言うことができません（*エズラ記* 2:59）。
 
-三つの家族の名が挙げられています。[[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]]、[[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]]、[[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]の家族です。なぜ分からなくなったのか、本文は語っていません。それでも彼らは、ほかの人々といっしょに旅をします。
+三つの家族の名が挙げられています。[[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]]（デ˘ラ゚ーヤー）、[[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]]（トーヴィッヤー）、[[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]（ネ˘ʿコーダーʾ）の家族です。なぜ分からなくなったのか、本文は語っていません。それでも彼らは、ほかの人々といっしょに旅をします。
 
-Tél Mèlaḥがどこにあったのかは分かっていません。ペルシア湾の近くの、塩を含んだ土地ではないかと言われています。
+Tél Mèlaḥ（テーㇽ゚・メラ゚ʿㇵ）がどこにあったのかは分かっていません。ペルシア湾の近くの、塩を含んだ土地ではないかと言われています。
 
 ## あわせて読む
 
-もう一つの丘：[[Tel-Ḥarshaʾ|Tél Ḥařshāʾ]]。家族：[[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]]、[[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]]、[[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]。
+もう一つの丘：[[Tel-Ḥarshaʾ|Tél Ḥařshāʾ]]（テーㇽ゚・ʿハㇽシャーʾ）。家族：[[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]]（デ˘ラ゚ーヤー）、[[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]]（トーヴィッヤー）、[[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]（ネ˘ʿコーダーʾ）。
 
 ## どうして分かるのか
 

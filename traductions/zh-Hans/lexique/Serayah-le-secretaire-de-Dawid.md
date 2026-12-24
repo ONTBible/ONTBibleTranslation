@@ -1,4 +1,4 @@
-# Səřāyāh，Dāwid 的书记
+# Səřāyāh（瑟喇¯雅¯°），Dāwid（达¯威德）的书记
 
 ## 读音
 
@@ -8,36 +8,36 @@
 - *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*Səřāyāh* / שְׂרָיָה）。这个名字的意思是“**YHWH** 坚持到底”，“**YHWH** 坚立不动”。它的结尾是 *Yāh*，**YHWH** 的简短形式。
+（*Səřāyāh* / שְׂרָיָה）（瑟喇¯雅¯°）。这个名字的意思是“**YHWH** 坚持到底”，“**YHWH** 坚立不动”。它的结尾是 *Yāh*，**YHWH** 的简短形式。
 
 ## 写字的人
 
-[[Dawid|Dāwid]] 治理整个 [[Yisraʾel|Yisřāʾél]]。文本一个一个列出他的人：一个军队统领，一个负责提醒各样事务的人，两个 **kohănīm**，还有“*Səřāyāh，书记*”（*撒母耳记下* 8:17）。
+[[Dawid|Dāwid]]（达¯威德）治理整个 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）。文本一个一个列出他的人：一个军队统领，一个负责提醒各样事务的人，两个 **kohănīm**（科哈˘尼¯姆），还有“*Səřāyāh（瑟喇¯雅¯°），书记*”（*撒母耳记下* 8:17）。
 
 希伯来文的 *sōféř*，指又写又算的人。在王宫里，信件和名册都经过他的手。可是圣经没有传下他写的任何文字。
 
 ## 一个书记，四个名字
 
-别的名单在同一个职位上写了名字，每次都不一样。*历代志上* 18:16 写的是 Shawshāʾ。*撒母耳记下* 20:25 给出第三种写法，连抄写的人自己都改过。说的大概是同一个人，也许是个外族人，名字很难用希伯来文写出来。
+别的名单在同一个职位上写了名字，每次都不一样。*历代志上* 18:16 写的是 Shawshāʾ（沙邬沙¯′）。*撒母耳记下* 20:25 给出第三种写法，连抄写的人自己都改过。说的大概是同一个人，也许是个外族人，名字很难用希伯来文写出来。
 
-到了 [[Shelomoh|Shəlomoh]] 的时代，轮到两兄弟作书记：[[ʾEliḥoref|ʾĔlīḥořèf]] 和 [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]]，“*Shīshāʾ 的儿子*”（*列王纪上* 4:3）。如果 Shīshāʾ 也是这个名字的一种写法，那么==儿子们接过了父亲的行当==。
+到了 [[Shelomoh|Shəlomoh]]（舍罗摩°）的时代，轮到两兄弟作书记：[[ʾEliḥoref|ʾĔlīḥořèf]]（艾˘利¯豁咧夫）和 [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]]（阿˘希伊雅¯°），“*Shīshāʾ（席¯沙¯′）的儿子*”（*列王纪上* 4:3）。如果 Shīshāʾ（席¯沙¯′）也是这个名字的一种写法，那么==儿子们接过了父亲的行当==。
 
 ## 另见
 
-儿女：[[ʾEliḥoref|ʾĔlīḥořèf]] 和 [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]]。
+儿女：[[ʾEliḥoref|ʾĔlīḥořèf]]（艾˘利¯豁咧夫）和 [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]]（阿˘希伊雅¯°）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh，ʿĂzařyāh 的儿子]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh，Néřiyyāh 的儿子]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh，Qənaz 的儿子]]
-- [[Serayah-fils-de-Tanḥumet|Səřāyāh，Tanḥumèth 的儿子]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh，ʿĂsīʾél 的儿子]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh，和 Zəřubbāvèl 一起回来的人]]
+- [[Serayah-fils-d-ʿAzaryah|Səřāyāh（瑟喇¯雅¯°），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子]]
+- [[Serayah-fils-de-Neriyyah|Səřāyāh（瑟喇¯雅¯°），Néřiyyāh（内哩伊雅¯°）的儿子]]
+- [[Serayah-fils-de-Qenaz|Səřāyāh（瑟喇¯雅¯°），Qənaz（客纳兹）的儿子]]
+- [[Serayah-fils-de-Tanḥumet|Səřāyāh（瑟喇¯雅¯°），Tanḥumèth（塔恩户麦思）的儿子]]
+- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh（瑟喇¯雅¯°），ʿĂsīʾél（亚˘西¯埃勒）的儿子]]
+- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh（瑟喇¯雅¯°），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人]]
 
 ## 我们从哪里知道
 

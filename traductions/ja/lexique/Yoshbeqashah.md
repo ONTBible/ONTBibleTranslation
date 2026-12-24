@@ -1,4 +1,4 @@
-# Yoshbəqāshāh
+# Yoshbəqāshāh（ヨㇱベ˘ʿカーシャー）
 
 ## 発音
 
@@ -9,19 +9,19 @@
 - *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
 - *h*：語の終わりでは聞こえません。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Yoshbəqāshāh* / יׇשְׁבְּקָשָׁה)。この名の意味は分かっていません。ほかにこの名を持つ人はいません。
+(*Yoshbəqāshāh* / יׇשְׁבְּקָשָׁה)（ヨㇱベ˘ʿカーシャー）。この名の意味は分かっていません。ほかにこの名を持つ人はいません。
 
 ## 十七番目の組
 
-Yoshbəqāshāhは、[[Dawid|Dāwid]]の時代の歌の長[[Heman-le-chanteur|Hémān]]の、十四人の息子の十一番目です（*歴代誌上* 25:4）。兄弟たちと同じように、**YHWH**に歌うための教えを受けています。この務めを身につけた人は、全部で288人です（*歴代誌上* 25:7）。彼らは十二人ずつ、二十四の組に分けられます。彼の組は十七番目です（*歴代誌上* 25:24）。
+Yoshbəqāshāh（ヨㇱベ˘ʿカーシャー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代の歌の長[[Heman-le-chanteur|Hémān]]（ヘーマーン）の、十四人の息子の十一番目です（*歴代誌上* 25:4）。兄弟たちと同じように、**YHWH**に歌うための教えを受けています。この務めを身につけた人は、全部で288人です（*歴代誌上* 25:7）。彼らは十二人ずつ、二十四の組に分けられます。彼の組は十七番目です（*歴代誌上* 25:24）。
 
 ## あわせて読む
 
-家：父[[Heman-le-chanteur|Hémān]]。
+家：父[[Heman-le-chanteur|Hémān]]（ヘーマーン）。
 
-兄弟：[[Buqqiyyahu|Buqqiyyāhū]]、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]、[[Yerimot-fils-de-Heman|Yəřīmōth]]、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]、[[Ḥanani-fils-de-Heman|Ḥănānī]]、[[ʾEliʾatah|ʾĔlīʾāthāh]]、[[Giddalti|Giddaltī]]、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]、[[Malloti|Mallōthī]]、[[Hotir|Hōthīř]]、ほか。
+兄弟：[[Buqqiyyahu|Buqqiyyāhū]]（ブッʿキッヤーフー）、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]（マッタンヤーフー）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]（シェ˘ヴゥーエーㇽ゚）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（ʿハ˘ナーニー）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（エ˘リ゚ーアーサ゚ー）、[[Giddalti|Giddaltī]]（ギッダㇽ゚ティー）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（ロマㇺティー・ʿエゼㇽ）、[[Malloti|Mallōthī]]（マッロ゚ース゚ィー）、[[Hotir|Hōthīř]]（ホース゚ィーㇽ）、ほか。
 
 ## どうして分かるのか
 

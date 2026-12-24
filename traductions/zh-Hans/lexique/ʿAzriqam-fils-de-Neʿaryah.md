@@ -1,4 +1,4 @@
-# ʿAzřīqām，Nəʿařyāh 的儿子
+# ʿAzřīqām（亚兹哩¯喀¯姆），Nəʿařyāh（讷亚尔雅¯°）的儿子
 
 ## 读音
 
@@ -9,27 +9,27 @@
 - *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
 - *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿAzřīqām* / עַזְרִיקָם）。里面认得出两个词：*ʿézèř*，帮助；*qūm*，起来。这个名字的意思也许是“我的帮助起来了”。
+（*ʿAzřīqām* / עַזְרִיקָם）（亚兹哩¯喀¯姆）。里面认得出两个词：*ʿézèř*，帮助；*qūm*（窟¯姆），起来。这个名字的意思也许是“我的帮助起来了”。
 
 ## 三兄弟里的最后一个
 
-[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] 是 [[Dawid|Dāwid]] 的后代，有三个儿子，ʿAzřīqām 排第三（*历代志上* 3:23）。以前还有一个 [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]]，就在 [[Yehudah|Yəhūdāh]] 的王身边：他掌管王宫，死在战争里（*历代志下* 28:7）。这份名单上的这一位要晚得多，那时 [[Yerushalayim|Yəřūshālayim]] 已经没有王了。
+[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（讷亚尔雅¯°）是 [[Dawid|Dāwid]]（达¯威德）的后代，有三个儿子，ʿAzřīqām（亚兹哩¯喀¯姆）排第三（*历代志上* 3:23）。以前还有一个 [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]]（亚兹哩¯喀¯姆），就在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的王身边：他掌管王宫，死在战争里（*历代志下* 28:7）。这份名单上的这一位要晚得多，那时 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）已经没有王了。
 
 ## 另见
 
-家人：父亲 [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]。
+家人：父亲 [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（讷亚尔雅¯°）。
 
-兄弟：[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] 和 [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh]]。
+兄弟：[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）和 [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh]]（希兹季伊雅¯°）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām，ʾĀḥāz 家的总管]]
-- [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām，ʾĀtsél 的儿子]]
-- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām，Ḥăshavyāh 的儿子]]
+- [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām（亚兹哩¯喀¯姆），ʾĀḥāz（阿¯海¯兹）家的总管]]
+- [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām（亚兹哩¯喀¯姆），ʾĀtsél（阿¯采勒）的儿子]]
+- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām（亚兹哩¯喀¯姆），Ḥăshavyāh（海˘沙弗雅¯°）的儿子]]
 
 ## 我们从哪里知道
 

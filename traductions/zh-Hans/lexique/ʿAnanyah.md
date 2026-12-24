@@ -1,4 +1,4 @@
-# ʿĂnanyāh
+# ʿĂnanyāh（亚˘纳恩雅¯°）
 
 ## 读音
 
@@ -8,17 +8,17 @@
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
 - *h*：在词尾，不发音。
 
-## **Shém**（名字）
+## **Shém**（谢姆；名字）
 
-（*ʿĂnanyāh* / עֲנַנְיָה）的意思也许是“Yāh 遮盖”，像云那样：*ʿānān* 就是云。Yāh 是 **YHWH** 的简短形式。
+（*ʿĂnanyāh* / עֲנַנְיָה）（亚˘纳恩雅¯°）的意思也许是“Yāh 遮盖”，像云那样：*ʿānān* 就是云。Yāh 是 **YHWH** 的简短形式。
 
 ## 一位祖父，一座城
 
-[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]] 修造自己房子旁边的城墙。那一节写了他的父亲 [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]]，又写了他的祖父 ʿĂnanyāh（*尼希米记* 3:23）。ʿĂnanyāh 也是一座城的名字，有 [[Binyamin|Binyāmin]] 人住在那里，离 [[Yerushalayim|Yəřūshālayim]] 不远（*尼希米记* 11:32）。人和城也许有关系。书里没有说。
+[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]]（亚˘扎尔雅¯°）修造自己房子旁边的城墙。那一节写了他的父亲 [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]]（玛亚˘塞雅¯°），又写了他的祖父 ʿĂnanyāh（亚˘纳恩雅¯°；*尼希米记* 3:23）。ʿĂnanyāh（亚˘纳恩雅¯°）也是一座城的名字，有 [[Binyamin|Binyāmin]]（比恩雅¯米恩）人住在那里，离 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）不远（*尼希米记* 11:32）。人和城也许有关系。书里没有说。
 
 ## 另见
 
-儿子：[[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]]。
+儿子：[[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]]（玛亚˘塞雅¯°）。
 
 ## 我们从哪里知道
 

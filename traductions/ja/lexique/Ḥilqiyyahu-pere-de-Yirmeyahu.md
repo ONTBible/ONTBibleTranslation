@@ -1,4 +1,4 @@
-# Ḥilqiyyāhū、Yiřməyāhūの父
+# Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）、Yiřməyāhū（イィㇽメ˘ヤーフー）の父
 
 ## 発音
 
@@ -10,27 +10,27 @@
 - *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
 - *yy*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ḥilqiyyāhū* / חִלְקִיָּהוּ)は「わたしの分は**YHWH**」という意味です。分とは、一人一人の手に渡る土地や財産の取り分のことです。
+(*Ḥilqiyyāhū* / חִלְקִיָּהוּ)（ʿヒㇽ゚ʿキッヤーフー）は「わたしの分は**YHWH**」という意味です。分とは、一人一人の手に渡る土地や財産の取り分のことです。
 
-## kohănīmの村
+## kohănīm（コハ˘ニーㇺ）の村
 
-*エレミヤ書*は彼の名で始まります。「[[ʿAnatot|ʿĂnāthōth]]*にいた**kohănīm**の一人、Ḥilqiyyāhūの子[[Yirmeyahu|Yiřməyāhū]]の言葉*」（*エレミヤ書* 1:1）。**kohănīm**は聖所で仕えます。彼らの村は[[Binyamin|Binyāmin]]の地にあります。
+*エレミヤ書*は彼の名で始まります。「[[ʿAnatot|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）*にいた**kohănīm**（コハ˘ニーㇺ）の一人、Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）の子[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）の言葉*」（*エレミヤ書* 1:1）。**kohănīm**（コハ˘ニーㇺ）は聖所で仕えます。彼らの村は[[Binyamin|Binyāmin]]（ビンヤーミン）の地にあります。
 
-同じころ、[[Yerushalayim|Yəřūshālayim]]では、別の[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]が**kohén gādōl**、**kohănīm**の筆頭です。同じ名ですが、同じ人だと言うものは何もありません。[[Yirmeyahu|Yiřməyāhū]]の父は、[[ʿAnatot|ʿĂnāthōth]]の人として紹介され、ほかの肩書はありません。
+同じころ、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）では、別の[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]（ʿヒㇽ゚ʿキッヤーフー）が**kohén gādōl**（コヘーン・ガードーㇽ゚）、**kohănīm**（コハ˘ニーㇺ）の筆頭です。同じ名ですが、同じ人だと言うものは何もありません。[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）の父は、[[ʿAnatot|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）の人として紹介され、ほかの肩書はありません。
 
 ## あわせて読む
 
-息子：[[Yirmeyahu|Yiřməyāhū]]。
+息子：[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū、Shallūmの息子]]
-- [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū、Ḥosāhの息子]]
-- [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū、ʾÈlyāqīmの父]]
+- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）、Shallūm（シャッル゚ーㇺ）の息子]]
+- [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）、Ḥosāh（ʿホサー）の息子]]
+- [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）、ʾÈlyāqīm（エㇽ゚ヤーʿキーㇺ）の父]]
 
 ## どうして分かるのか
 

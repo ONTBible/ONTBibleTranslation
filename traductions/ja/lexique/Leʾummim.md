@@ -1,4 +1,4 @@
-# Ləʾummīm
+# Ləʾummīm（レ゚˘ウㇺミーㇺ）
 
 ## 発音
 
@@ -10,24 +10,24 @@
 - *m*：はっきり聞こえます。「イ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
 - *mm*：この音の上で一瞬とどまります。
 
-## **Shém**（名）
+## **Shém**（シェーㇺ；名）
 
-(*Ləʾummīm* / לְאֻמִּים)。同じ語は、ふつうの語として使われると、「もろもろの民」という意味になります。
+(*Ləʾummīm* / לְאֻמִּים)（レ゚˘ウㇺミーㇺ）。同じ語は、ふつうの語として使われると、「もろもろの民」という意味になります。
 
 ## 「もろもろの民」という名の息子
 
-Ləʾummīmは、[[Dedan-fils-de-Yoqshan|Dədān]]の三人の息子の最後、[[ʾAshshurim|ʾAshshūřim]]と[[Letushim|Lətūshīm]]の次に来ます（*創世記* 25:3）。名が挙がるのは、この1回だけです。その名は複数形です。ですから一覧は、おそらく、アラビアの北部にいた家族の集まりのことを言っているのでしょう。
+Ləʾummīm（レ゚˘ウㇺミーㇺ）は、[[Dedan-fils-de-Yoqshan|Dədān]]（デ˘ダーン）の三人の息子の最後、[[ʾAshshurim|ʾAshshūřim]]（アッシューリㇺ）と[[Letushim|Lətūshīm]]（レ゚˘トゥーシーㇺ）の次に来ます（*創世記* 25:3）。名が挙がるのは、この1回だけです。その名は複数形です。ですから一覧は、おそらく、アラビアの北部にいた家族の集まりのことを言っているのでしょう。
 
-二十節先に、ふつうの語のほうが出てきます。[[Rivqah|Řivqāh]]は身ごもっていて、二人の子がおなかの中でぶつかり合います。**YHWH**は彼女に、二つの*ləʾummīm*、二つの民が、あなたから出る、と語ります（*創世記* 25:23）。
+二十節先に、ふつうの語のほうが出てきます。[[Rivqah|Řivqāh]]（リヴʿカー）は身ごもっていて、二人の子がおなかの中でぶつかり合います。**YHWH**は彼女に、二つの*ləʾummīm*（レ゚˘ウㇺミーㇺ）、二つの民が、あなたから出る、と語ります（*創世記* 25:23）。
 
 ## あわせて読む
 
-父：[[Dedan-fils-de-Yoqshan|Dədān]]。ほかの二つの集まり：[[ʾAshshurim|ʾAshshūřim]]と[[Letushim|Lətūshīm]]。
+父：[[Dedan-fils-de-Yoqshan|Dədān]]（デ˘ダーン）。ほかの二つの集まり：[[ʾAshshurim|ʾAshshūřim]]（アッシューリㇺ）と[[Letushim|Lətūshīm]]（レ゚˘トゥーシーㇺ）。
 
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は1回現れます。
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、לְאֻמִּיםの項：Dədānの「息子」の一人。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、לְאֻמִּיםの項：Dədān（デ˘ダーン）の「息子」の一人。
 - [*International Standard Bible Encyclopedia*、「Leummim」](https://www.internationalstandardbible.com/L/leummim.html)：アラビア北部の部族の一つ。
 
 ## Source
