@@ -123,6 +123,9 @@ def read_blocks(data: bytes) -> list[dict]:
 def manifest_entry(lines: list[dict]) -> dict:
     word_count = sum(len(line["w"]) for line in lines)
     return {
+        # La liseuse affiche « Chapitre 12 · Apocalypse de Moïse » : elle coupe
+        # ce nom à sa première part avant « — », « + » ou « - ». L'œuvre doit
+        # donc rester en tête, et sans trait d'union.
         "nom": "Apocalypse de Moïse — le grec de Tischendorf",
         "langue": "grc",
         "temoin": (
