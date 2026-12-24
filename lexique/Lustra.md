@@ -20,7 +20,7 @@ La foule crie dans la langue du pays : « *Les **ʾĕlohīm** se sont faits sem
 
 ## Les couronnes, puis les pierres
 
-Des [[Yehudah|Yəhūdīm]] arrivent d'[[Antiokheia-de-Pisidia|Antiokheia]] et d'[[Ikonion]], d'où il a dû partir peu avant. Ils retournent la foule. On jette des pierres à [[Shaʾul-de-Tarsos|Shāʾūl]], on le traîne hors de la ville, on le croit mort. Les disciples l'entourent. Il se lève et ==rentre dans la ville== (14:19-20). Le lendemain, il part pour [[Derbe|Derbē]]. Le texte ne dit pas combien de temps sépare les couronnes et les pierres.
+Des [[Yehudah|Yəhūdīm]] arrivent d'[[Antiokheia-de-Pisidia|Antiokheia]] et d'[[Ikonion]], d'où [[Shaʾul-de-Tarsos|Shāʾūl]] a dû partir peu avant. Ils retournent la foule. On jette des pierres à [[Shaʾul-de-Tarsos|Shāʾūl]], on le traîne hors de la ville, on le croit mort. Les disciples l'entourent. Il se lève et ==rentre dans la ville== (14:19-20). Le lendemain, il part pour [[Derbe|Derbē]]. Le texte ne dit pas combien de temps sépare les couronnes et les pierres.
 
 ## Il y trouve un compagnon
 

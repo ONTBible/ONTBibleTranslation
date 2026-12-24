@@ -23,7 +23,7 @@ Celui qui tient ʾÉlath tient la route. Alors on se la dispute.
 
 [[ʿUzziyyahu|ʿUzziyyāhū]] la rebâtit et la rend à [[Yehudah|Yəhūdāh]] (*2 Rois* 14:22).
 
-Sous [[ʾAḥaz|ʾĀḥāz]], son petit-fils, [[Retsin-roi-d-ʾAram|Řətsīn]], le roi d'[[ʾAram|ʾĂřām]], la reprend et en chasse les gens de [[Yehudah|Yəhūdāh]]. D'autres viennent y vivre : des gens d'[[ʾEdom|ʾĔdōm]] ou des gens d'[[ʾAram|ʾĂřām]], car le mot est écrit d'une façon et lu d'une autre. Ils y restent « *jusqu'à ce jour* » (*2 Rois* 16:6). ==Le royaume de [[Yehudah|Yəhūdāh]] n'a plus de port sur cette mer.==
+Au temps de son petit-fils [[ʾAḥaz|ʾĀḥāz]], [[Retsin-roi-d-ʾAram|Řətsīn]], le roi d'[[ʾAram|ʾĂřām]], la reprend et en chasse les gens de [[Yehudah|Yəhūdāh]]. D'autres viennent y vivre : des gens d'[[ʾEdom|ʾĔdōm]] ou des gens d'[[ʾAram|ʾĂřām]], car le mot est écrit d'une façon et lu d'une autre. Ils y restent « *jusqu'à ce jour* » (*2 Rois* 16:6). ==Le royaume de [[Yehudah|Yəhūdāh]] n'a plus de port sur cette mer.==
 
 La ville était à la pointe du golfe d'Aqaba. L'Eilat d'aujourd'hui a reçu ce nom en 1949. Elle est tout près, mais pas au même endroit.
 

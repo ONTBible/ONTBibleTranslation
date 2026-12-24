@@ -22,7 +22,7 @@ Or le livre de *Josué* raconte l'histoire d'une [[ʿAkhsah-femme-de-ʿOtniʾel|
 
 Sa maison : [[Kalev-fils-de-Ḥetsron|Kālév]] son père.
 
-Ses frères : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] et [[Tirḥanah|Tiřḥănāh]], et d'autres.
+Ses frères : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] et [[Tirḥanah|Tiřḥănāh]], et d'autres.
 
 ## Le même nom
 

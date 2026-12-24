@@ -16,7 +16,7 @@
 
 ## Nourrir le roi un mois par an
 
-Le roi [[Shelomoh|Shəlomoh]] a douze intendants. Chacun nourrit sa maison pendant un mois de l'année (*1 Rois* 4:7). [[Ben-Ḥesed|Bèn-Ḥèsèd]] se tient à ʾĂřubbōth. Il a aussi une ville, Sokhoh, et tout le pays de [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]] (*1 Rois* 4:10).
+Le roi [[Shelomoh|Shəlomoh]] a douze intendants. Chacun nourrit la maison du roi pendant un mois de l'année (*1 Rois* 4:7). [[Ben-Ḥesed|Bèn-Ḥèsèd]] se tient à ʾĂřubbōth. Il a aussi une ville, Sokhoh, et tout le pays de [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]] (*1 Rois* 4:10).
 
 C'est tout ce qu'on sait du lieu. On le cherche au septentrion de [[Shomron|Shoməřōn]], à Khirbet el-Hamam ou à ʿArraba. D'autres l'ont placé dans le bas pays de [[Yehudah|Yəhūdāh]], parce qu'une ville nommée [[Sokho|Sōkhō]] s'y trouve aussi. Rien n'est prouvé.
 

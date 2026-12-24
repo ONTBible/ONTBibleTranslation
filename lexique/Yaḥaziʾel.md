@@ -11,7 +11,7 @@
 
 (*Yaḥăzīʾél* / יַחֲזִיאֵל) — *ḥāzāh* (חָזָה), ==voir, contempler==, et **ʾÉl** : ==**ʾÉl** voit==, ou ==que **ʾÉl** voie==. Le verbe est celui du **ḥozèh**, celui qui contemple ce qui reste voilé.
 
-Le texte hébreu l'écrit six fois, pour cinq hommes : un guerrier venu rejoindre [[Dāwid]], un **kohén** qui sonne de la trompette devant le coffre de la **bəřīth**, un [[Lewi|Léwī]] des listes, un ancêtre dans la liste d'*Ezra*. Celui dont on parle ici n'est nommé ==qu'une fois== (*2 Chroniques* 20:14).
+Le texte hébreu l'écrit six fois, pour cinq hommes : un guerrier venu rejoindre [[Dāwid]], un **kohén** qui sonne de la trompette devant le coffre de la **bəřīth**, un [[Lewi|Léwī]] des listes, un ancêtre dans la liste d'*Esdras*. Celui dont on parle ici n'est nommé ==qu'une fois== (*2 Chroniques* 20:14).
 
 ## Ce que le texte en fait
 

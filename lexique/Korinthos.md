@@ -14,7 +14,7 @@
 
 ## Une ville entre deux mers
 
-Au midi de la Grèce, une bande de terre étroite sépare deux mers. Korinthos est là, avec des ports des deux côtés. Les petits bateaux passaient d'une mer à l'autre sur la terre, tirés sur des rails de bois. Derrière la ville se dresse un rocher de plus de 500 mètres.
+Au midi de la Grèce, une bande de terre étroite sépare deux mers. Korinthos est là, avec des ports des deux côtés. Les petits bateaux passaient d'une mer à l'autre sur la terre, tirés sur une voie de pierre. Derrière la ville se dresse un rocher de plus de 500 mètres.
 
 Les Romains l'ont détruite en 146 avant notre ère. Jules César l'a relevée cent ans plus tard. Quand [[Shaʾul-de-Tarsos|Shāʾūl]] y arrive, c'est une ville reconstruite, riche, où l'on vient de partout.
 
@@ -42,6 +42,7 @@ Ses gens : [[Stefanas]], [[Krispos]], [[Sostenes|Sōsthenēs]], [[Gaios-hôte-de
 
 - ==Le texte grec==, dans l'édition [SBLGNT](https://sblgnt.com/), 2010. La ville y est nommée six fois, et ses habitants deux fois (*Actes* 18:8 ; *2 Corinthiens* 6:11).
 - [« Corinth », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/C/corinth.html), 1939 : les ports, le passage des bateaux, le rocher, la ville détruite puis relevée, les jeux.
+- [« Diolkos », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Diolkos) : la voie de pierre où l'on tirait les bateaux.
 
 ## Source
 

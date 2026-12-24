@@ -21,7 +21,7 @@ Le nom n'a pas disparu de la famille de [[Yehudah|Yəhūdāh]]. Des génération
 
 Ses parents : [[Kalev-fils-de-Ḥetsron|Kālév]] son père et [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] sa mère.
 
-Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] et [[Tirḥanah|Tiřḥănāh]], et d'autres.
+Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] et [[Tirḥanah|Tiřḥănāh]], et d'autres.
 
 ## Le même nom
 

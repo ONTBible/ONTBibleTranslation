@@ -19,7 +19,7 @@ Yéshèř est nommé le premier des trois fils de [[Kalev-fils-de-Ḥetsron|Kāl
 
 Ses parents : [[Kalev-fils-de-Ḥetsron|Kālév]] son père et [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] sa mère.
 
-Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] et [[Tirḥanah|Tiřḥănāh]], et d'autres.
+Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] et [[Tirḥanah|Tiřḥănāh]], et d'autres.
 
 ## D'où nous le savons
 

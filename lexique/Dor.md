@@ -8,7 +8,7 @@
 
 ## Le **Shém**
 
-(*Dōř* / דּוֹר). C'est le même mot que *dōř*, une génération. On ne sait pas si la ville tient son nom de là. Le texte l'écrit parfois *Doʾř* (*Doʾř* / דֹּאר), avec une lettre de plus.
+(*Dōř* / דּוֹר). C'est le même mot que *dōř*, une génération. On ne sait pas si la ville tient son nom de là. Le texte l'écrit parfois *Doʾř* (*Doʾř* / דֹּאר), avec un *ʾālèf* à la place du *wāw*.
 
 ## Une ville au bord de la mer
 

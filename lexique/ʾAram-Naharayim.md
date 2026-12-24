@@ -32,7 +32,7 @@ Et quand [[Ḥanun-fils-de-Naḥash|Ḥānūn]], roi d'[[ʿAmmon|ʿAmmōn]], se 
 
 ## Voir aussi
 
-Le peuple : [[ʾAram|ʾĂřām]]. Celle qui part de là pour toujours : [[Rivqah|Řivqāh]]. Celui qu'on y fait venir : [[Bilʿam|Bilʿām]].
+Le peuple : [[ʾAram|ʾĂřām]]. Celle qui part de là pour toujours : [[Rivqah|Řivqāh]]. Celui qu'on en fait venir : [[Bilʿam|Bilʿām]].
 
 ## D'où nous le savons
 

@@ -13,7 +13,7 @@
 
 ## Trois fils nommés
 
-Une concubine est une femme unie à un homme avec un rang plus bas que l'épouse. ʿÉfāh est celle de [[Kalev-fils-de-Ḥetsron|Kālév]]. Elle « *enfanta [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]] et [[Gazez-fils-de-Kalev|Gāzéz]]* » (*1 Chroniques* 2:46).
+Une concubine est une femme unie à un homme avec un rang plus bas que l'épouse. ʿÉfāh est celle de [[Kalev-fils-de-Ḥetsron|Kālév]]. Elle « *enfanta [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]] et [[Gazez-fils-de-Kalev|Gāzéz]]* » (*1 Chroniques* 2:46).
 
 Le verset suivant donne une autre série de six noms. L'un d'eux est encore [[ʿEfah-fils-de-Yohday|ʿÉfāh]], mais c'est un fils, celui de [[Yohday]]. Le nom servait donc pour une femme et pour un homme, à une ligne de distance.
 
@@ -21,7 +21,7 @@ Le verset suivant donne une autre série de six noms. L'un d'eux est encore [[ʿ
 
 Son **ʾīsh** : [[Kalev-fils-de-Ḥetsron|Kālév]].
 
-Ses enfants : [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]] et [[Gazez-fils-de-Kalev|Gāzéz]].
+Ses enfants : [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]] et [[Gazez-fils-de-Kalev|Gāzéz]].
 
 ## Le même nom
 

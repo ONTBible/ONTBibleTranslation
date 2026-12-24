@@ -23,7 +23,7 @@ Un scribe du roi [[Dawid|Dāwid]] porte un nom très semblable (*2 Samuel* 20:25
 
 Ses parents : [[Kalev-fils-de-Ḥetsron|Kālév]] son père et [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]] sa mère.
 
-Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] et [[Tirḥanah|Tiřḥănāh]], et d'autres.
+Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] et [[Tirḥanah|Tiřḥănāh]], et d'autres.
 
 Le texte le dit « père » de [[Makhbenah|Makhbénāh]] et de [[Givʿaʾ|Givʿāʾ]], deux noms qui sont peut-être ceux de villages.
 

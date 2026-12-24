@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Tsāfōn* / צָפוֹן). Le mot veut dire « septentrion », le côté du ciel où le soleil ne passe jamais. C'est aussi le nom d'une montagne et celui d'une ville.
+(*Tsāfōn* / צָפוֹן). Le mot veut dire « septentrion », le côté du ciel où, dans ce pays, le soleil ne passe jamais. C'est aussi le nom d'une montagne et celui d'une ville.
 
 ## La montagne
 

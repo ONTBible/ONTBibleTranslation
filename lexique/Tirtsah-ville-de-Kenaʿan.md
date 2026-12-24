@@ -14,7 +14,7 @@
 
 ## La ville des rois
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] bat d'abord le roi de cette ville (*Josué* 12:24). Bien plus tard, le royaume de [[Yisraʾel|Yisřāʾél]] se sépare de [[Yehudah|Yəhūdāh]]. Son premier **mèlèkh**, son roi, est [[Yarovʿam|Yāřovʿām]]. Leur fils est malade. La **ʾishshāh** de [[Yarovʿam|Yāřovʿām]], [[La-femme-de-Yarovʿam|sa femme]], va consulter le **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] pour savoir s'il vivra. Elle rentre à Tiřtsāh. Au moment où elle passe le seuil de la maison, l'enfant meurt (*1 Rois* 14:17).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] bat d'abord le roi de cette ville (*Josué* 12:24). Bien plus tard, le royaume de [[Yisraʾel|Yisřāʾél]] se sépare de [[Yehudah|Yəhūdāh]]. Son premier **mèlèkh**, son roi, est [[Yarovʿam|Yāřovʿām]]. Un de ses fils est malade. La **ʾishshāh** de [[Yarovʿam|Yāřovʿām]], [[La-femme-de-Yarovʿam|sa femme]], va consulter le **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] pour savoir s'il vivra. Elle rentre à Tiřtsāh. Au moment où elle passe le seuil de la maison, l'enfant meurt (*1 Rois* 14:17).
 
 [[Baʿshaʾ|Baʿshāʾ]] y règne vingt-quatre ans et y est enterré (*1 Rois* 15:33 ; 16:6). Son fils [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] y boit jusqu'à l'ivresse chez [[ʾArtsaʾ|ʾAřtsāʾ]], l'intendant du palais. [[Zimri-melekh-pendant-sept-jours|Zimřī]], qui commande la moitié des chars, entre et le tue (*1 Rois* 16:9-10).
 
@@ -26,7 +26,7 @@
 
 ## Belle comme une ville
 
-Un chant d'amour garde le souvenir de sa beauté : « *Tu es belle, mon amie, comme Tiřtsāh, charmante comme [[Yerushalayim|Yəřūshālayim]]* » (*Cantique des cantiques* 6:4).
+Un chant d'amour garde le souvenir de sa beauté : « *Tu es belle, mon amie, comme Tiřtsāh, charmante comme [[Yerushalayim|Yəřūshālayim]]* » (*Cantique* 6:4).
 
 ## Où elle était
 

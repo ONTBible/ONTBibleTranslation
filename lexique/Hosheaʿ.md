@@ -31,7 +31,7 @@ Deux autres hommes portent ce nom sans qu'on raconte rien d'eux : un chef d'[[ʾ
 
 La première parole qu'il reçoit ne lui demande pas de parler. Elle lui demande ==de prendre une **ʾishshāh**== — une femme de prostitutions, [[Gomer-fille-de-Divlayim|Gomèř]] fille de [[Divlayim]] (*Osée* 1:2-3). Ce n'est pas [[Gomèř]] fils de [[Yafet|Yèfèth]] : un autre **shém**, une autre personne.
 
-Trois enfants naissent, et **YHWH** les nomme. [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] — ==**ʾÉl** sème==, le nom d'une vallée où le sang a coulé. [[Loʾ-Ruḥamah|Loʾ-Řuḥāmāh]] — ==celle dont on ne se prend pas aux entrailles==. [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] — ==pas mon peuple== (*Osée* 1:4-9).
+Trois enfants naissent, et **YHWH** les nomme. [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] — ==**ʾÉl** sème==, le nom d'une vallée où le sang a coulé. [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]] — ==celle dont on ne se prend pas aux entrailles==. [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] — ==pas mon peuple== (*Osée* 1:4-9).
 
 Puis les noms se retournent. « *Je dirai à [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] : tu es mon peuple. Et lui dira : mon* **ʾĔlohīm** » (*Osée* 2:25 (2:23)). L'enfant ne change pas. ==C'est la parole sur lui qui change.==
 

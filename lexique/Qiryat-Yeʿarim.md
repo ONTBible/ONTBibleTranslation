@@ -33,7 +33,7 @@ Puis [[Dawid|Dāwid]] monte avec tout [[Yisraʾel|Yisřāʾél]] pour l'emmener 
 
 [[Shoval-fils-de-Ḥur|Shōvāl]] est le père de la ville (*1 Chroniques* 2:50). Ses familles, dont les Yithřī, sont nommées juste après.
 
-Le **nāvīʾ** [[ʾUriyyahu|ʾŪřiyyāhū]] en vient aussi. Il parle contre la ville et contre le pays, comme [[Yirmeyahu|Yiřməyāhū]]. Le roi [[Yehoyaqim|Yəhōyāqīm]] le fait ramener de [[Mitsrayim|Mitsřayim]] et tuer par l'épée (*Jérémie* 26:20-23).
+Le **nāvīʾ** [[ʾUriyyahu|ʾŪřiyyāhū]] en vient aussi. Il parle contre [[Yerushalayim|Yəřūshālayim]] et contre le pays, comme [[Yirmeyahu|Yiřməyāhū]]. Le roi [[Yehoyaqim|Yəhōyāqīm]] le fait ramener de [[Mitsrayim|Mitsřayim]] et tuer par l'épée (*Jérémie* 26:20-23).
 
 Après l'exil, on compte ensemble les gens de trois villes voisines qui reviennent, Qiřyath Yəʿāřīm, [[Kefirah|Kəfīřāh]] et [[Beʾerot|Bəʾéřōth]] : 743 hommes (*Néhémie* 7:29).
 

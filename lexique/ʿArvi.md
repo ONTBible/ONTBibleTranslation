@@ -20,7 +20,7 @@ Leur richesse marche sur quatre pattes. Au roi [[Yehoshafat|Yəhōshāfāt]], il
 
 ## Voisins en paix, voisins en guerre
 
-Sous son fils [[Yoram-fils-de-Yehoshafat|Yəhōřām]], tout change. Ils montent en [[Yehudah|Yəhūdāh]] avec les [[Pelishtim|Pəlishtīm]] et vident la maison du roi. Ils emmènent ses femmes et ses fils, sauf le plus jeune (*2 Chroniques* 21:16-17).
+Sous [[Yoram-fils-de-Yehoshafat|Yəhōřām]], le fils de [[Yehoshafat|Yəhōshāfāt]], tout change. Ils montent en [[Yehudah|Yəhūdāh]] avec les [[Pelishtim|Pəlishtīm]] et vident la maison du roi. Ils emmènent ses femmes et ses fils, sauf le plus jeune (*2 Chroniques* 21:16-17).
 
 Quand [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] relève les murs de [[Yerushalayim|Yəřūshālayim]], l'un d'eux, [[Geshem|Gèshèm]], se moque de lui avec [[Sanvallat|Sanvallat]] et [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] (*Néhémie* 2:19). Les murs montent, et la colère aussi (*Néhémie* 4:1 (4:7)).
 

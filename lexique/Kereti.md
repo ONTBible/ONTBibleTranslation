@@ -22,7 +22,7 @@ Ils vivent au midi, près des [[Pelishtim|Pəlishtīm]]. Un jour, des pillards d
 
 Et pourtant, ==ce sont eux qui gardent le roi==. Avec les [[Peleti|Pəléthī]], ils forment sa troupe personnelle, sous les ordres de [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] (*2 Samuel* 8:18 ; *1 Chroniques* 18:17).
 
-[[Dawid|Dāwid]] avait vécu chez les [[Pelishtim|Pəlishtīm]] quand il fuyait. Il a pu les y connaître. Quand son fils [[ʾAvshalom|ʾAvshālōm]] le chasse de [[Yerushalayim|Yəřūshālayim]], ils partent avec lui (15:18). Et le jour où [[Shelomoh|Shəlomoh]] devient roi, ils sont de ceux qui le font monter sur la mule du roi et le conduisent (*1 Rois* 1:38).
+[[Dawid|Dāwid]] avait vécu chez les [[Pelishtim|Pəlishtīm]] quand il fuyait. Il a pu les y connaître. Quand son fils [[ʾAvshalom|ʾAvshālōm]] le chasse de [[Yerushalayim|Yəřūshālayim]], ils partent avec lui (*2 Samuel* 15:18). Et le jour où [[Shelomoh|Shəlomoh]] devient roi, ils sont de ceux qui le font monter sur la mule du roi et le conduisent (*1 Rois* 1:38).
 
 ## D'où nous le savons
 

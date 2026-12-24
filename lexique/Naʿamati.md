@@ -15,7 +15,7 @@
 
 Un seul homme porte ce surnom : [[Tsofar|Tsofař]], l'un des trois amis d'[[ʾIyyov|ʾIyyōv]]. Quand ils apprennent son malheur, « *ils vinrent, chacun de son lieu* » (*Job* 2:11). Le livre donne ainsi à chaque ami son pays d'origine. [[Tsofar|Tsofař]] vient de Naʿămāh.
 
-Où est-ce ? Il existe une Naʿămāh en [[Yehudah|Yəhūdāh]], dans la plaine (*Josué* 15:41). Mais [[ʾElifaz-le-Temani|ʾĔlīfaz]], un autre des trois amis, vient de [[Teman|Témān]], au pays d'[[ʾEdom|ʾĔdōm]]. [[Tsofar|Tsofař]] venait peut-être aussi de plus loin. La Bible grecque a compris autre chose : elle fait de [[Tsofar|Tsofař]] le roi des Minéens, un peuple d'Arabie. ==Personne ne sait où était sa Naʿămāh.==
+Où est-ce ? Il existe une Naʿămāh en [[Yehudah|Yəhūdāh]], dans les collines basses (*Josué* 15:41). Mais [[ʾElifaz-le-Temani|ʾĔlīfaz]], un autre des trois amis, vient de [[Teman|Témān]], au pays d'[[ʾEdom|ʾĔdōm]]. [[Tsofar|Tsofař]] venait peut-être aussi de plus loin. La Bible grecque a compris autre chose : elle fait de [[Tsofar|Tsofař]] le roi des Minéens, un peuple d'Arabie. ==Personne ne sait où était sa Naʿămāh.==
 
 ## Voir aussi
 

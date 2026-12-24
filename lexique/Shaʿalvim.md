@@ -17,7 +17,7 @@
 
 Shaʿalvīm est donnée à la tribu de [[Dan|Dān]], avec [[ʾAyyalon|ʾAyyālōn]], sa voisine (*Josué* 19:42). Mais les [[ʾEmori|ʾĔmořī]] tiennent la plaine. Ils repoussent les gens de [[Dan|Dān]] dans la montagne et ne les laissent plus descendre (*Juges* 1:34).
 
-Eux restent à [[ʾAyyalon|ʾAyyālōn]] et à Shaʿalvīm. Plus tard, une tribu voisine et plus forte, la maison de [[Yosef-fils-de-Yaʿaqov|Yōséf]], pèse sur eux. Elle ne les chasse pas : ==elle les met à la corvée== (*Juges* 1:35).
+Les [[ʾEmori|ʾĔmořī]] restent à [[ʾAyyalon|ʾAyyālōn]] et à Shaʿalvīm. Plus tard, une tribu voisine et plus forte, la maison de [[Yosef-fils-de-Yaʿaqov|Yōséf]], pèse sur eux. Elle ne les chasse pas : ==elle les met à la corvée== (*Juges* 1:35).
 
 ## Une ville de Shəlomoh
 

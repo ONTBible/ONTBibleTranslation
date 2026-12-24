@@ -27,7 +27,7 @@ Le grec, lui, ne distingue plus rien. *Hébreux* 4:8 et *Actes des apôtres* 7:4
 
 ## Un nom de tout le monde
 
-Il faut se représenter combien il était ordinaire. Le texte hébreu le donne à des familles revenues d'exil (*Esdras* 2:6), à des [[Lewi|Ləwiyyim]] (*Esdras* 2:40), à l'une des classes de **kohănīm**, la neuvième que le sort désigne (*1 Chroniques* 24:11) — et même à une bourgade du midi (*Néhémie* 11:26). Les *ʾIggəřōth* et les *Gəvūřōth ha-Nəvīʾīm* le montrent aussi courant. [[Shaʾul-de-Tarsos|Shāʾūl]] salue un compagnon de travail, « *Yéshūaʿ, qu'on appelle* [[Ioustos-appele-aussi-Yeshuaʿ|Ioustos]] » (Justus) (*Colossiens* 4:11). À [[Kupros|Kupros]] (Chypre), un magicien s'appelle [[Bar-Yeshuaʿ|Bař-Yéshūaʿ]], « fils de Yéshūaʿ » (*Actes des apôtres* 13:6).
+Il faut se représenter combien il était ordinaire. Le texte hébreu le donne à des familles revenues d'exil (*Esdras* 2:6), à des [[Lewi|Ləwiyyim]] (*Esdras* 2:40), à l'une des classes de **kohănīm**, la neuvième que le sort désigne (*1 Chroniques* 24:11) — et même à une bourgade du midi (*Néhémie* 11:26). Les *ʾIggəřōth* et les *Gəvūřōth ha-Nəvīʾīm* le montrent aussi courant. [[Shaʾul-de-Tarsos|Shāʾūl]] transmet le salut d'un compagnon de travail, « *Yéshūaʿ, qu'on appelle* [[Ioustos-appele-aussi-Yeshuaʿ|Ioustos]] » (Justus) (*Colossiens* 4:11). À [[Kupros|Kupros]] (Chypre), un magicien s'appelle [[Bar-Yeshuaʿ|Bař-Yéshūaʿ]], « fils de Yéshūaʿ » (*Actes des apôtres* 13:6).
 
 D'où la manière de le désigner. On ne dit pas seulement « Yéshūaʿ » : on dit ==« Yéshūaʿ de [[Natsrat|Nātsəřath]] »== (*Marc* 1:24 ; 10:47), comme on nomme un homme de village par son village. Le nom ne suffit pas à dire qui ; c'est le lieu qui le dit.
 

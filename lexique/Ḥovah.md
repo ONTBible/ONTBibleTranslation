@@ -14,7 +14,7 @@
 
 Le texte donne un seul indice : Ḥōvāh est « *à gauche de [[Dammeseq|Dammèsèq]]* » (*Genèse* 14:15). À gauche ? Pour s'orienter, l'hébreu se met ==face au levant==. La gauche, c'est donc le septentrion.
 
-On a proposé plusieurs endroits. Au quatrième siècle, Eusèbe connaît un village de ce nom près de [[Dammeseq|Dammèsèq]]. Un rouleau de Qumrân remplace le nom par *Helbon*, une ville de la même région. D'autres pensent au pays d'*Ube*, nommé dans des tablettes égyptiennes. ==Aucune de ces réponses n'est sûre.==
+On a proposé plusieurs endroits. Au quatrième siècle, Eusèbe connaît un village de ce nom près de [[Dammeseq|Dammèsèq]]. Un rouleau de Qumrân remplace le nom par *Helbon*, une ville de la même région. D'autres pensent au pays d'*Ube*, nommé dans des tablettes trouvées en [[Mitsrayim|Mitsřayim]]. ==Aucune de ces réponses n'est sûre.==
 
 ## Jusqu'où il est allé
 

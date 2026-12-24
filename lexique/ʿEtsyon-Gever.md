@@ -19,7 +19,7 @@
 
 Ce port est à la pointe de la mer Rouge, dans le pays d'[[ʾEdom|ʾĔdōm]], à côté d'[[ʾElat|ʾÉlath]]. [[Yisraʾel|Yisřāʾél]] y a campé en venant de [[Mitsrayim|Mitsřayim]] (*Nombres* 33:35).
 
-[[Shelomoh|Shəlomoh]] y construit des bateaux. Ses gens ne connaissent pas la mer. [[Ḥiram-roi-de-Tsor|Ḥīřām]], le roi de [[Tsor|Tsoř]], lui envoie des marins (*1 Rois* 9:26-27). Ils vont à [[ʾOfir|ʾŌfīř]] et rapportent quatre cent vingt *kikkāř* d'or. Un *kikkāř* pèse une trentaine de kilos : cela fait des tonnes (*1 Rois* 9:28).
+[[Shelomoh|Shəlomoh]] y construit des bateaux. Ses gens ne connaissent pas la mer. [[Ḥiram-roi-de-Tsor|Ḥīřām]], le roi de [[Tsor|Tsoř]], lui envoie des marins (*1 Rois* 9:26-27). Ils vont à [[ʾOfir|ʾŌfīř]] et rapportent quatre cent vingt *kikkāř* d'or. Un *kikkāř* pèse plus de trente kilos : cela fait des tonnes (*1 Rois* 9:28).
 
 ## Ceux qui ne sont jamais partis
 

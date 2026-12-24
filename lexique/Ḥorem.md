@@ -27,7 +27,7 @@ Ses voisines sur la liste : [[Yirʾon|Yiřʾōn]], [[Migdal-ʾEl|Migdal-ʾÉl]],
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît une fois. Relu : *Josué* 19:32-39.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֳרֵם : le sens, et un lieu « non reconnu ».
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֳרֵם : le sens, et un lieu « non identifié ».
 - [*International Standard Bible Encyclopedia*, « Horem »](https://www.internationalstandardbible.com/H/horem.html), édition de 1939 : un emplacement proposé, sans certitude.
 
 ## Source

@@ -17,7 +17,7 @@
 
 Deux rois marchent sur [[Yerushalayim|Yəřūshālayim]] : [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** d'[[ʾAram|ʾĂřām]], et [[Peqaḥ|Pèqaḥ]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*Ésaïe* 7:1). Le **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] a peur, et tout son peuple tremble avec lui « *comme les arbres de la forêt devant le vent* » (*Ésaïe* 7:2). [[Yeshaʿyahu|Yəshaʿyāhū]] lui propose un signe. [[ʾAḥaz|ʾĀḥāz]] refuse d'en demander un.
 
-Le signe vient quand même : « *Voici, la jeune femme est enceinte, elle met au monde un fils, et elle l'appelle ʿImmānū-ʾÉl* » (*Ésaïe* 7:14). Avant que ce garçon sache rejeter le **řaʿ** et choisir le **tōv**, la terre des deux rois qui lui font peur sera abandonnée (*Ésaïe* 7:16).
+Le signe vient quand même : « *Voici, la jeune femme est enceinte, elle met au monde un fils, et elle l'appelle ʿImmānū-ʾÉl* » (*Ésaïe* 7:14). Avant que ce garçon sache rejeter le **řaʿ** et choisir le **tōv**, la terre des deux rois qui font peur à [[ʾAḥaz|ʾĀḥāz]] sera abandonnée (*Ésaïe* 7:16).
 
 ## Le nom crié
 

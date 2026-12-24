@@ -20,7 +20,7 @@
 
 ## Une ville qui change de mains
 
-Les gens de [[Reʾuven|Řəʾūvén]] la rebâtissent (*Nombres* 32:37). Elle est ensuite donnée à des gens de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Josué* 21:39). [[Yiftaḥ|Yiftāḥ]] rappelle au roi d'[[ʿAmmon|ʿAmmōn]] que son peuple y vit depuis trois cents ans (*Juges* 11:26).
+Les gens de [[Reʾuven|Řəʾūvén]] la rebâtissent (*Nombres* 32:37). Elle est ensuite donnée à des gens de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Josué* 21:39). [[Yiftaḥ|Yiftāḥ]] rappelle au roi d'[[ʿAmmon|ʿAmmōn]] que [[Yisraʾel|Yisřāʾél]] y vit depuis trois cents ans (*Juges* 11:26).
 
 Puis elle redevient une ville de [[Moʾav|Mōʾāv]]. [[Yeshaʿyahu|Yəshaʿyāhū]] l'entend crier (*Ésaïe* 15:4), et ses champs sont fanés (16:8).
 

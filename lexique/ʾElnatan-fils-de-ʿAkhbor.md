@@ -16,7 +16,7 @@
 
 ʾÈlnāthān fait partie des **sāřīm**, les hauts responsables du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Son père [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] servait déjà la cour au temps de [[Yoʾshiyyahu|Yoʾshiyyāhū]].
 
-[[ʾUriyyahu|ʾŪřiyyāhū]] a parlé contre la ville, puis il s'est enfui. ʾÈlnāthān part avec des hommes le chercher à [[Mitsrayim|Mitsřayim]]. Il le ramène, et le **mèlèkh** le tue (*Jérémie* 26:22-23).
+[[ʾUriyyahu|ʾŪřiyyāhū]] a parlé contre [[Yerushalayim|Yəřūshālayim]], puis il s'est enfui. ʾÈlnāthān part avec des hommes le chercher à [[Mitsrayim|Mitsřayim]]. Il le ramène, et le **mèlèkh** le tue (*Jérémie* 26:22-23).
 
 ## Devant le feu
 
