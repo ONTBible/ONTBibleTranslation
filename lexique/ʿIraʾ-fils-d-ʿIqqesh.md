@@ -16,7 +16,7 @@
 
 ʿĪřāʾ, fils d'[[ʿIqqesh|ʿIqqésh]], compte parmi les Trente, la troupe d'élite de [[Dawid|Dāwid]] (*2 Samuel* 23:26). Il vient de [[Teqoaʿ|Təqōaʿ]], au midi de [[Beit-Leḥem|Béth Lèḥèm]]. [[Dawid|Dāwid]] avait gardé les troupeaux de son père dans la même région.
 
-Deux autres hommes de l'entourage du roi s'appellent aussi ʿĪřāʾ. L'un est [[ʿIraʾ-le-kohen-de-Dawid|son **kohén**]]. L'autre, [[ʿIraʾ-le-Yitri|le Yithřī]], est dans la même troupe que lui. D'où l'utilité de dire chaque fois le père et la ville.
+Deux autres hommes de l'entourage du roi s'appellent aussi ʿĪřāʾ. L'un est [[ʿIraʾ-le-kohen-de-Dawid|son kohén]]. L'autre, [[ʿIraʾ-le-Yitri|le Yithřī]], est dans la même troupe que lui. D'où l'utilité de dire chaque fois le père et la ville.
 
 ## Un mois par an
 

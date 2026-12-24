@@ -17,7 +17,7 @@
 
 Hōshéaʿ est le trentième des chefs du peuple qui scellent l'engagement, devant [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh]] (*Néhémie* 10:24 (10:23)). De lui, on ne sait que cela.
 
-Son nom, lui, a une histoire. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], fils de [[Nun|Nūn]], s'appelait d'abord Hōshéaʿ (*Nombres* 13:16). [[Hosheaʿ|Un **nāvīʾ**]] l'a porté, celui du livre d'*Osée*. Et [[Hosheaʿ-fils-d-ʾElah|le dernier **mèlèkh**]] de [[Yisraʾel|Yisřāʾél]], à [[Shomron|Shoməřōn]], aussi (*2 Rois* 17:1).
+Son nom, lui, a une histoire. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], fils de [[Nun|Nūn]], s'appelait d'abord Hōshéaʿ (*Nombres* 13:16). [[Hosheaʿ|Un nāvīʾ]] l'a porté, celui du livre d'*Osée*. Et [[Hosheaʿ-fils-d-ʾElah|le dernier mèlèkh]] de [[Yisraʾel|Yisřāʾél]], à [[Shomron|Shoməřōn]], aussi (*2 Rois* 17:1).
 
 ## Le même nom
 

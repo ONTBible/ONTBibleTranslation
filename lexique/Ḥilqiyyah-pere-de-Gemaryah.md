@@ -17,7 +17,7 @@
 
 [[Yirmeyahu|Yiřməyāhū]] écrit une lettre aux gens déjà emmenés à [[Bavel|Bāvèl]]. Deux envoyés du **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] la portent. L'un est [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]. L'autre est [[Gemaryah|Gəmařyāh]], « *fils de Ḥilqiyyāh* » (*Jérémie* 29:3).
 
-De ce Ḥilqiyyāh, on ne sait rien d'autre. Deux hommes du même temps portent ce nom. L'un est [[Ḥilqiyyahu-fils-de-Shallum|le **kohén gādōl**]] qui a trouvé le livre de la *tōřāh* dans la maison de **YHWH** (*2 Rois* 22:8). L'autre est [[Ḥilqiyyahu-pere-de-Yirmeyahu|le père de Yiřməyāhū]] (*Jérémie* 1:1). Si c'était le premier, la lettre aurait voyagé avec le fils d'un homme très connu. Mais le texte ne le précise pas.
+De ce Ḥilqiyyāh, on ne sait rien d'autre. Deux hommes du même temps portent ce nom. L'un est [[Ḥilqiyyahu-fils-de-Shallum|le kohén gādōl]] qui a trouvé le livre de la *tōřāh* dans la maison de **YHWH** (*2 Rois* 22:8). L'autre est [[Ḥilqiyyahu-pere-de-Yirmeyahu|le père de Yiřməyāhū]] (*Jérémie* 1:1). Si c'était le premier, la lettre aurait voyagé avec le fils d'un homme très connu. Mais le texte ne le précise pas.
 
 ## Voir aussi
 
