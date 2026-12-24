@@ -2718,9 +2718,9 @@
         {
           "fichier": "lexique/qahal.md",
           "ancre": "Le verbe s'écrit avec les mêmes lettres",
-          "empreinte": "98f66db2d92b3848",
-          "empreinte_le": "2026-09-18",
-          "commit": "68c78491f357"
+          "empreinte": "3349d80006c249fb",
+          "empreinte_le": "2026-12-24",
+          "commit": "ce49f13715c2"
         }
       ],
       "relations": []
@@ -2742,9 +2742,9 @@
         {
           "fichier": "lexique/Ḥanokh-qui-marche-avec-ʾElohim.md",
           "ancre": "Voir aussi",
-          "empreinte": "7c28332677356dab",
-          "empreinte_le": "2026-09-18",
-          "commit": "68c78491f357"
+          "empreinte": "e5e9e95b89e206ea",
+          "empreinte_le": "2026-12-24",
+          "commit": "ce49f13715c2"
         }
       ],
       "relations": []
@@ -2766,9 +2766,9 @@
         {
           "fichier": "CLAUDE.md",
           "ancre": "6.1 Ce que décrit cette section — et ce qu'elle ne décrit pas",
-          "empreinte": "8131eeb4e1213ae0",
-          "empreinte_le": "2026-09-18",
-          "commit": "68c78491f357"
+          "empreinte": "864d3beb535319fa",
+          "empreinte_le": "2026-12-24",
+          "commit": "ce49f13715c2"
         }
       ],
       "relations": []
@@ -2923,9 +2923,9 @@
         {
           "fichier": "sources/README.md",
           "ancre": "Le guèze, et pourquoi il est à part",
-          "empreinte": "dae7cf23f0dd8373",
-          "empreinte_le": "2026-09-18",
-          "commit": "68c78491f357"
+          "empreinte": "a1a83c33237fb27d",
+          "empreinte_le": "2026-12-24",
+          "commit": "ce49f13715c2"
         }
       ],
       "relations": []
@@ -2949,9 +2949,9 @@
         {
           "fichier": "sources/README.md",
           "ancre": "Le latin, et une censure médiévale qu'on ne masque pas",
-          "empreinte": "a7051a3dc6520692",
-          "empreinte_le": "2026-09-18",
-          "commit": "68c78491f357"
+          "empreinte": "6ee45ee82f6a2731",
+          "empreinte_le": "2026-12-24",
+          "commit": "ce49f13715c2"
         }
       ],
       "relations": [
@@ -2972,7 +2972,8 @@
         "MACULA",
         "alignement",
         "grec",
-        "agrégat"
+        "agrégat",
+        "lettre augmentée"
       ],
       "statut": "renvoi_au_document",
       "texte": null,
@@ -2980,9 +2981,9 @@
         {
           "fichier": "sources/README.md",
           "ancre": "`pont-septante/` — un outil de travail, jamais un témoin",
-          "empreinte": "05fce2adde31b881",
-          "empreinte_le": "2026-09-18",
-          "commit": "68c78491f357"
+          "empreinte": "685f37222af2667d",
+          "empreinte_le": "2026-12-24",
+          "commit": "ce49f13715c2"
         }
       ],
       "relations": []
@@ -3027,9 +3028,9 @@
         {
           "fichier": "CLAUDE.md",
           "ancre": "4.11 Restituer les ambiguïtés — ne pas résoudre ce que le texte ne résout pas",
-          "empreinte": "f938bdc0008597ae",
-          "empreinte_le": "2026-09-18",
-          "commit": "68c78491f357"
+          "empreinte": "214a39580c8c6e91",
+          "empreinte_le": "2026-12-24",
+          "commit": "ce49f13715c2"
         }
       ],
       "relations": [
@@ -3105,9 +3106,9 @@
         {
           "fichier": "lexique/Ḥanokh-qui-marche-avec-ʾElohim.md",
           "ancre": "Ce que la Bəřīth Ḥădāshāh en fait",
-          "empreinte": "29bde72a567ec5cd",
-          "empreinte_le": "2026-09-18",
-          "commit": "68c78491f357"
+          "empreinte": "624a58300dafafdf",
+          "empreinte_le": "2026-12-24",
+          "commit": "ce49f13715c2"
         }
       ],
       "relations": []
@@ -3129,9 +3130,9 @@
         {
           "fichier": "CLAUDE.md",
           "ancre": "2.5 Marquage des termes intraduisibles — convention Affinity Publisher",
-          "empreinte": "6a68e7ee8aaf675c",
-          "empreinte_le": "2026-09-20",
-          "commit": "08165e0ffaf1"
+          "empreinte": "121a7d2650b638c4",
+          "empreinte_le": "2026-12-24",
+          "commit": "ce49f13715c2"
         }
       ],
       "relations": [
@@ -3160,9 +3161,9 @@
         {
           "fichier": "lexique/geveret.md",
           "ancre": "Deux mots voisins",
-          "empreinte": "447f9958eb2fb834",
-          "empreinte_le": "2026-09-18",
-          "commit": "68c78491f357"
+          "empreinte": "5879c46973d371c3",
+          "empreinte_le": "2026-12-24",
+          "commit": "ce49f13715c2"
         }
       ],
       "relations": []
@@ -3208,9 +3209,9 @@
         {
           "fichier": "CLAUDE.md",
           "ancre": "7. PASSAGES À TRAITER OBLIGATOIREMENT AVEC L'AUTEUR",
-          "empreinte": "7e55c75d950328d2",
-          "empreinte_le": "2026-09-18",
-          "commit": "68c78491f357"
+          "empreinte": "3a4a238f60d2e2aa",
+          "empreinte_le": "2026-12-24",
+          "commit": "ce49f13715c2"
         }
       ],
       "relations": []
@@ -3225,7 +3226,8 @@
         "verset",
         "méthode",
         "contexte",
-        "cohérence"
+        "cohérence",
+        "paragraphes"
       ],
       "statut": "renvoi_au_document",
       "texte": null,
@@ -3233,9 +3235,9 @@
         {
           "fichier": "CLAUDE.md",
           "ancre": "9. MARCHE À SUIVRE POUR CHAQUE VERSET",
-          "empreinte": "02d50b491c81b662",
-          "empreinte_le": "2026-09-18",
-          "commit": "68c78491f357"
+          "empreinte": "be5b5982747ff944",
+          "empreinte_le": "2026-12-24",
+          "commit": "ce49f13715c2"
         }
       ],
       "relations": [
@@ -3256,7 +3258,9 @@
         "forme",
         "Strong",
         "lexique",
-        "maintenance"
+        "maintenance",
+        "prononciation",
+        "D'où nous le savons"
       ],
       "statut": "renvoi_au_document",
       "texte": null,
@@ -3264,9 +3268,9 @@
         {
           "fichier": "CLAUDE.md",
           "ancre": "2.5 ter Les fiches de lexique — `lexique/<lemme>.md`",
-          "empreinte": "a8e22b3c16f394d7",
-          "empreinte_le": "2026-09-18",
-          "commit": "68c78491f357"
+          "empreinte": "f97379d59ef22960",
+          "empreinte_le": "2026-12-24",
+          "commit": "ce49f13715c2"
         }
       ],
       "relations": []
