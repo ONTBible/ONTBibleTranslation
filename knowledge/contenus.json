@@ -1972,6 +1972,7 @@
     "zh_hans_bihui": {
       "titre": "中国避讳观念的产生与巫术崇拜有关",
       "url": "http://culture.people.com.cn/BIG5/n/2014/0219/c172318-24406845.html",
+      "http_seulement": true,
       "consulte_le": "2026-12-24",
       "attribution": "北京日报, repris par 人民网, 2014",
       "limite": "Article de presse savante, sans apparat."
@@ -1993,6 +1994,7 @@
     "zh_hans_yuezi": {
       "titre": "从非物质文化遗产角度审视中国妇女的“坐月子”习俗",
       "url": "http://health.people.com.cn/n1/2016/0713/c405832-28550280.html",
+      "http_seulement": true,
       "consulte_le": "2026-12-24",
       "attribution": "人民网, rubrique santé, 2016",
       "limite": "Article de vulgarisation ; origines données comme peu claires."
@@ -2035,6 +2037,7 @@
     "zh_hans_duandezhi": {
       "titre": "Article sur la « 中国礼仪之争 », conclusion",
       "url": "http://iwr.cssn.cn/yjly/jdjyj/lw/201105/t20110524_3111622.html",
+      "http_seulement": true,
       "consulte_le": "2026-12-24",
       "attribution": "段德智",
       "limite": "Reprise en ligne ; l'auteur défend le dialogue des religions."

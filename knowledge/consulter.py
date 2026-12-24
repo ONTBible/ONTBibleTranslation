@@ -107,7 +107,9 @@ def verifier(vault):
                     for cle in ("titre", "url", "consulte_le", "attribution", "limite"):
                         if not meta.get(cle):
                             raise ValueError("Provenance incomplète : " + cle)
-                    if not meta["url"].startswith("https://"):
+                    # Un site qui ne répond qu'en http le déclare lui-même.
+                    schemas = ("https://", "http://") if meta.get("http_seulement") else ("https://",)
+                    if not meta["url"].startswith(schemas):
                         raise ValueError("URL de source invalide.")
                 else:
                     ex = section_source(vault, s["fichier"], s["ancre"])
